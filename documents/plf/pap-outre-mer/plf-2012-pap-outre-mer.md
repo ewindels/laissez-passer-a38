@@ -1903,37 +1903,21 @@ Action n° 09 (4,07 %)
 
 La finalité de ce programme est d’améliorer les conditions de vie des populations outre-mer en facilitant l'accès au logement, en participant à l’aménagement des territoires et en concrétisant le principe de continuité territoriale. L’amélioration des conditions de vie se traduit aussi par la définition d’un environnement sanitaire et social adapté et d’un environnement culturel valorisé. Ce programme s’inscrit dans la réalité géographique et économique des collectivités territoriales d’outre-mer, différente de celle des régions métropolitaines en raison notamment de leur isolement, de leur éloignement et de leur dimension réduite. Ces particularités territoriales, associées à une croissance démographique forte, génèrent un certain nombre de déséquilibres qu’il convient de réduire. Ainsi, par exemple, l’offre de logements demeure insuffisante au regard de besoins croissants. De même, l’éloignement représente un handicap structurel, qui peut restreindre l’accès aux services publics, aux échanges éducatifs, sportifs et culturels. Les mesures en faveur de la continuité territoriale répondent dans ce contexte à une attente forte des populations. Ce programme, dont le responsable est le délégué général à l’outre-mer, est géré au travers de 11 budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux. Le présent programme se décline en huit actions :
 
-- Action n°01 : « Logement ». Cette action vise à accroître qualitativement et quantitativement l’offre de logements
+- Action n°01 : « Logement ». Cette action vise à accroître qualitativement et quantitativement l’offre de logements sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique.
 
-sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique.
+- Action n°02 : « Aménagement du territoire ». Elle inclut les mesures relatives à l’animation et au suivi des contrats de projet et conventions de développement, ainsi que la participation à l’ensemble des financements des acteurs publics en matière d’infrastructures et d’aménagement.
 
-- Action n°02 : « Aménagement du territoire ». Elle inclut les mesures relatives à l’animation et au suivi des contrats
+- Action n°03 : « Continuité territoriale ». Elle regroupe des mesures relatives au désenclavement avec la métropole, aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité.
 
-de projet et conventions de développement, ainsi que la participation à l’ensemble des financements des acteurs publics en matière d’infrastructures et d’aménagement.
+- Action n°04 : « Sanitaire, social, culture, jeunesse et sports ». Elle met en œuvre des dispositifs de prévention et d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport.
 
-- Action n°03 : « Continuité territoriale ». Elle regroupe des mesures relatives au désenclavement avec la métropole,
+- Action n°06 : « Collectivités territoriales ». Elle comporte diverses mesures d'accompagnement financier et de dotations au profit des collectivités territoriales d'outre-mer. Elle finance également des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles.
 
-aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité.
+- Action n°07 : « Insertion économique et coopération régionales ». Elle permet la mise en place de contreparties de l'État au financement des actions de coopération territoriale, dans le cadre de l'objectif « coopération territoriale européenne » des fonds structurels, encourage les dispositions permettant aux régions et collectivités d'outre-mer de mieux s'insérer, au plan économique, dans leur espace régional, par des actions conjointes avec les pays de leur zone géographique, et alimente les fonds de coopération régionale.
 
-- Action n°04 : « Sanitaire, social, culture, jeunesse et sports ». Elle met en œuvre des dispositifs de prévention et
+- Action n°08 : « Fonds exceptionnel d’investissement ». Ce fonds vise à permettre la réalisation d’équipements structurants non prévus dans le cadre des contrats de projets et de développement, en vue de favoriser le développement des outre-mer, dans le cadre d’un partenariat financier avec les collectivités territoriales.
 
-d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport.
-
-- Action n°06 : « Collectivités territoriales ». Elle comporte diverses mesures d'accompagnement financier et de
-
-dotations au profit des collectivités territoriales d'outre-mer. Elle finance également des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles.
-
-- Action n°07 : « Insertion économique et coopération régionales ». Elle permet la mise en place de contreparties de
-
-l'État au financement des actions de coopération territoriale, dans le cadre de l'objectif « coopération territoriale européenne » des fonds structurels, encourage les dispositions permettant aux régions et collectivités d'outre-mer de mieux s'insérer, au plan économique, dans leur espace régional, par des actions conjointes avec les pays de leur zone géographique, et alimente les fonds de coopération régionale.
-
-- Action n°08 : « Fonds exceptionnel d’investissement ». Ce fonds vise à permettre la réalisation d’équipements
-
-structurants non prévus dans le cadre des contrats de projets et de développement, en vue de favoriser le développement des outre-mer, dans le cadre d’un partenariat financier avec les collectivités territoriales.
-
-- Action n°09 : « Appui à l’accès aux financements bancaires ». Cette action vise à faciliter la mise en œuvre de
-
-politiques publiques par l’intermédiaire d’une intervention financière ou technique de l’Agence française de développement au profit des collectivités territoriales.
+- Action n°09 : « Appui à l’accès aux financements bancaires ». Cette action vise à faciliter la mise en œuvre de politiques publiques par l’intermédiaire d’une intervention financière ou technique de l’Agence française de développement au profit des collectivités territoriales.
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 123 Conditions de vie outre-mer 65 -->
@@ -1971,9 +1955,7 @@ Pour mieux prendre en compte les particularités de chaque collectivité territo
 
 La situation des départements d’outre-mer en matière de logement se caractérise par une offre insuffisante au regard de besoins en progression constante : une forte croissance démographique associée à l’aspiration croissante des plus jeunes à la décohabitation rendent nécessaire un effort permanent et soutenu en matière de construction. Parallèlement, la qualité de l’habitat impose que soient prises des mesures massives en faveur de l’amélioration des logements (rapidité des dégradations des logements liées aux caractéristiques climatiques, persistance voire développement spontané d’un habitat insalubre, prévention des risques majeurs). Plusieurs mesures visent, d’une part, à accroître l’offre de logements sociaux neufs, et d’autre part à améliorer le parc de logements déjà existant :
 
-- subventions (au titre du logement évolutif social, du logement locatif social et très social, de l’amélioration des
-
-logements existants), - prêts (à taux zéro, à l’accession sociale à la propriété), - allègements fiscaux (baisse du taux de TVA, crédits d’impôts, abattement de la taxe foncière). La pénurie de foncier dans les départements d’outre-mer est un frein à l’accroissement de la production de logements sociaux. Plusieurs outils sont mobilisés pour y faire face :
+- subventions (au titre du logement évolutif social, du logement locatif social et très social, de l’amélioration des logements existants), - prêts (à taux zéro, à l’accession sociale à la propriété), - allègements fiscaux (baisse du taux de TVA, crédits d’impôts, abattement de la taxe foncière). La pénurie de foncier dans les départements d’outre-mer est un frein à l’accroissement de la production de logements sociaux. Plusieurs outils sont mobilisés pour y faire face :
 
 - un meilleur financement de la surcharge foncière (réforme des paramètres de la ligne budgétaire unique (LBU) et des fonds régionaux d’aménagement foncier et urbain (FRAFU), après décision du conseil interministériel de l’outre-mer d’exonérer certaines collectivités territoriales), - la mise en place des nouvelles conventions d’actions foncières (CAFO) prévues par l’instruction ministérielle du
 

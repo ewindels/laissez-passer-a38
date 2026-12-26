@@ -1396,9 +1396,7 @@ Descriptifs des grandes catégories d'effectifs de gestionnaires : - Effectifs a
 
 Périmètre retenu pour les effectifs gérés : Le périmètre retenu intègre : - les agents en position d'activité et imputés sur le plafond d'emplois (dont agents en réorientation professionnelle) - les contractuels (dont les "Berkani" de droit privé et de droit public) - les agents des ministères financiers faisant l'objet d'une gestion partagée, et imputés sur le PAE des ministères :
 
-→ agents MAD sortants, → agents détachés entrants, → agents en position normale d'activité "PNA" entrants, → militaires, → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations
-
-de gestion).
+- agents MAD sortants, → agents détachés entrants, → agents en position normale d'activité "PNA" entrants, → militaires, → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
 
 En revanche ne sont pas comptabilisés : - les personnels de statut d'administration centrale, - les mises à dispositions "entrantes" gratuites, - les mises à dispositions "sortantes" dont la rémunération est imputée sur un autre programme, - les détachés sortants, - les agents en position normale d’activité “PNA” sortants, - les disponibilités, - les positions hors cadre, - les agents en congé de longue durée ou grave maladie, en congé parental, congé formation (non fractionné), en position d'appel de préparation à la défense et de réserve.
 
@@ -4148,13 +4146,9 @@ Ces crédits concernent :
 
 - le financement de diverses études ou frais de fonctionnement du CNoCP (125 000 €) ;
 
-- le remboursement des agents mis à disposition par des organismes extérieurs à l’administration pour les inspections
+- le remboursement des agents mis à disposition par des organismes extérieurs à l’administration pour les inspections (140 000 €) ;
 
-(140 000 €) ;
-
-- le financement d’études et enquêtes sur la pratique des jeux d'argent et de hasard pour l’observatoire des jeux
-
-(80 000 €).
+- le financement d’études et enquêtes sur la pratique des jeux d'argent et de hasard pour l’observatoire des jeux (80 000 €).
 
 ### DÉPENSES DE FONCTIONNEMENT DE L’ARJEL
 

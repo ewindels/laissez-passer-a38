@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 #### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 #### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1630,11 +1636,11 @@ Le décret fixe par ailleurs la liste des dépenses éligibles (transport, manut
 
 #### C – Autres mesures de soutien aux entreprises
 
-#### ●Aide à la rénovation hôtelière CP = 135 691 €
+#### Aide à la rénovation hôtelière CP = 135 691 €
 
 2017 devait marquer la fin du dispositif en termes de versement des derniers crédits de paiement. En effet, conformément à l'article 103 de la loi de finances pour 2015 supprimant cette aide (dont le bénéfice était toutefois maintenu pour toute demande déposée avant le 31 décembre 2014), les derniers engagements au titre de l'aide à la rénovation avaient été réalisés en 2015. Les restes à payer théoriques ne concernent aujourd’hui que la Guyane et Saint-Martin ; l'essentiel des crédits 2017 obtenus en reports sur cette ligne étaient initialement destinés au financement de rénovation , dont les travaux, planifiés durant la basse saison touristique (de mai à octobre), étaient en cours lors du passage de l'ouragan IRMA. En conséquence, un bilan est en cours afin de déterminer si des travaux ont généré des services faits avant le passage de l’ouragan impliquant le règlement des factures correspondantes.
 
-#### ● Développement à l'export AE = 775 000 € CP = 280 454 €
+#### Développement à l'export AE = 775 000 € CP = 280 454 €
 
 Afin de soutenir l’accompagnement à l’international des entreprises des DOM et de Saint-Pierre-et-Miquelon, le ministère des outre-mer a mis en place un partenariat avec Business France, associant également l’Agence française de développement (AFD) et la Banque publique d’investissement (BPI). Les trois partenaires se sont engagés à collaborer en faveur de trois axes :
 
@@ -1677,7 +1683,7 @@ Elles s’inscrivent par ailleurs dans le plan annuel 2017 validé par le minist
 
 280 454 € de CP ont été versés afin de financer l’ensemble des dépenses réalisées au titre de ces actions, inscrites aux conventions 2016 et 2017, dont 86 704 € pour solder l’exercice 2016. Dans la continuité du partenariat avec Business France, le ministère des outre-mer a souhaité réaffirmer son soutien au développement à l’export des entreprises d’outre-mer par la signature le 7 décembre 2017 d’une nouvelle convention. 775 000 €  ont été mobilisés à ce titre en AE.
 
-#### ● Soutien financier en faveur de l'innovation AE = 25 000 € CP = 12 500 €
+- Soutien financier en faveur de l'innovation AE = 25 000 € CP = 12 500 €
 
 Dans le cadre du lancement par le Gouvernement de la 3e vague du programme d'investissements d'avenir (PIA3), un dispositif de soutien à l'innovation a été initié. A titre expérimental, la Martinique et La Réunion sont chargés d'en assurer l'accompagnement. Il s'agit notamment, en lien avec un cabinet spécialisé de réaliser dans un premier temps un diagnostic territorial de l'innovation (identifier les filières à soutenir, les acteurs clés…) puis de favoriser l'émergence de projets susceptibles d'être soutenus.
 
@@ -1692,7 +1698,7 @@ AE = 2 750 496 € CP = 2 085 621 €
 
 #### C – Autres mesures de soutien aux entreprises
 
-#### ● Économie sociale et solidaire (E.S.S.) AE = 2 385 496 € CP = 1 850 621 €
+- Économie sociale et solidaire (E.S.S.) AE = 2 385 496 € CP = 1 850 621 €
 
 Un nouvel appel à projets a été initié en 2017. Cette mesure a été financée en gestion par redéploiements au sein du programme. Elle vise à apporter des réponses concrètes aux besoins des populations ultramarines et permet de disposer d'un important potentiel en termes de création d'activité. 252 projets ont été déposés et 48 lauréats ont été retenus. Les dossiers proposés s'inscrivent dans un ou plusieurs des neuf axes sectoriels suivants : l'auto-construction et l'habitat coopératif, la santé et les services sociaux, la mobilité durable, le numérique, l'économie circulaire, l'environnement et les économies d'énergie, les innovations touristiques, les circuits courts de l'agro-alimentaire et enfin l'intégration des territoires d'Outre-mer dans leur environnement régional. Déclinés selon ces axes, les montants engagés et les premiers versements effectués sont les suivants  (à noter le nombre d’occurrences qui atteint 51, considérant que certaines actions relèvent de deux axes ; le postulat, pour un même projet, a été de répartir par moitié les montants) :
 
@@ -3954,7 +3960,7 @@ La sélection des projets a privilégié des travaux conduisant à favoriser l�
 | Les études engagées sur les années antérieures ont fait l’objet de paiements à hauteur de 622 070,8 €. |
 | La participation du Ministère des Outre-mer à 6 études, effectuées en lien avec l’INSEE, a également donné lieu à engagements et paiements pour 257 377 € : « Logement Guyane » (solde de la convention de 2013), « information et vie quotidienne en Martinique » (solde de la convention de 2014), ainsi que « Migration, famille, vieillissement Mayotte », « Budget des familles dans les DOM », « TIC dans les DOM » et « Cadre de vie-sécurité en Guadeloupe, Martinique et Guyane » (conventions de 2015 et 2016). |
 | Enfin, au niveau local : |
-| › • La Réunion a payé le solde d’une étude de 2014 sur la conservation du littoral (8 000€ en CP) ; • la Polynésie-française a engagé 450 € en AE et mandaté 274 004,26 € en CP pour une étude sanitaire d’imprégnation de la population de Hao et une mission d’assistance à maîtrise d’ouvrage pour la passation de marché des travaux relatifs à la dépollution de Hao. |
+| › La Réunion a payé le solde d’une étude de 2014 sur la conservation du littoral (8 000€ en CP) ; • la Polynésie-française a engagé 450 € en AE et mandaté 274 004,26 € en CP pour une étude sanitaire d’imprégnation de la population de Hao et une mission d’assistance à maîtrise d’ouvrage pour la passation de marché des travaux relatifs à la dépollution de Hao. |
 | Actions en faveur de l’environnement AE =  1 193 230 €    CP =  855 671 € |
 | › L’initiative internationale pour les récifs coralliens (International Coral Reef Initiative -ICRI) : le marché d’assistance technique et administrative auprès du secrétariat de l’ICRI assuré par la France de juin 2016 à juin 2018, engagé pour 149 400 € en 2016, a fait l’objet de paiements en 2017 à hauteur de 72 200 €. |
 | › L’Initiative Française pour les Récifs Coralliens (IFRECOR) :le marché relatif à la mission d’assistance technique et en communication auprès du secrétariat de l’IFRECOR a été engagé pour 61 520 € en 2016. Il a fait l’objet en mai 2017 d’un avenant de prorogation de 6 mois du fait d’un report de la date de la réunion du comité national en raison des échéances électorales, sans incidence sur le plan financier. Les CP ont été consommés (61 520 €). Ce marché sera renouvelé au premier semestre 2018. |

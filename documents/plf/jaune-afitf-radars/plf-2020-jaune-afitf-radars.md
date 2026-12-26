@@ -590,11 +590,31 @@ Le Syndicat des transports d'Ile-de-France peut en outre utiliser ces sommes pou
 
 # ANNEXE 4 : AMENDE FORFAITAIRE, AMENDE FORFAITAIRE MINOREE ET AMENDE FORFAITAIRE MAJOREE
 
-Les infractions aux règles de la circulation et du stationnement sont, dans la majorité des cas, sanctionnées par une amende forfaitaire. L'amende forfaitaire éteint les poursuites pénales en payant une somme forfaitaire. L'amende forfaitaire s'applique à la quasi-totalité des infractions des 4 premières classes. Les différents montants de l'amende : • 4€ pour les contraventions aux dispositions du code de la route commise par les piétons ; • 11€ ou 17€ pour une contravention de 1re classe ; • 35€ pour une contravention de 2e classe ; • 68€ pour une contravention de 3e classe ; • 135€ pour une contravention de 4e classe. Par exemple, un excès de vitesse de moins de 20 km/h hors agglomération est sanctionné d’une contravention de 3e classe. Par contre, un excès de vitesse de moins de 20 km/h en agglomération est sanctionné d’une contravention de 4e classe. Le montant de l'amende forfaitaire est minoré si elle est payée dans les 15 jours qui suivent la date figurant sur l'avis de contravention. Les différents montants de l'amende forfaitaire minorée sont les suivants : • 22€ au lieu de 35€ pour une contravention de 2e classe ; • 45€ au lieu de 68€ pour une contravention de 3e classe ; • 90€ au lieu de 135€ pour une contravention de 4e classe. Les contraventions de 1re classe ne font jamais l’objet d’une minoration. L’amende forfaitaire est majorée dans les cas suivants :
+Les infractions aux règles de la circulation et du stationnement sont, dans la majorité des cas, sanctionnées par une amende forfaitaire. L'amende forfaitaire éteint les poursuites pénales en payant une somme forfaitaire. L'amende forfaitaire s'applique à la quasi-totalité des infractions des 4 premières classes. Les différents montants de l'amende :
 
--En l’absence de paiement ou en cas de paiement partiel de l’amende forfaitaire ; - En l’absence de contestation de l’infraction dans les délais autorisés ; - En cas de rejet de la requête contestant l’infraction ; - En l’absence de désignation d’un autre conducteur ; - En cas de paiement de l’amende forfaitaire minorée au-delà du délai de 15 jours ; - En cas de non-respect du délai de paiement de 45 jours. Les différents montants de l'amende forfaitaire majorée sont les suivants : • 7€ pour les contraventions aux dispositions du code de la route commise par les piétons ; • 33€ au lieu de 11€ ou 17€ pour les autres contraventions de 1re classe ; • 75€ au lieu de 35€ pour les contraventions de 2e classe ; • 180€ au lieu de 68€ pour les contraventions de 3e classe; • 375€ au lieu de 135€ pour les contraventions de 4e classe.
+- 4€ pour les contraventions aux dispositions du code de la route commise par les piétons ;
+- 11€ ou 17€ pour une contravention de 1re classe ;
+- 35€ pour une contravention de 2e classe ;
+- 68€ pour une contravention de 3e classe ;
+- 135€ pour une contravention de 4e classe. Par exemple, un excès de vitesse de moins de 20 km/h hors agglomération est sanctionné d’une contravention de 3e classe. Par contre, un excès de vitesse de moins de 20 km/h en agglomération est sanctionné d’une contravention de 4e classe. Le montant de l'amende forfaitaire est minoré si elle est payée dans les 15 jours qui suivent la date figurant sur l'avis de contravention. Les différents montants de l'amende forfaitaire minorée sont les suivants :
+- 22€ au lieu de 35€ pour une contravention de 2e classe ;
+- 45€ au lieu de 68€ pour une contravention de 3e classe ;
+- 90€ au lieu de 135€ pour une contravention de 4e classe. Les contraventions de 1re classe ne font jamais l’objet d’une minoration. L’amende forfaitaire est majorée dans les cas suivants :
+
+-En l’absence de paiement ou en cas de paiement partiel de l’amende forfaitaire ; - En l’absence de contestation de l’infraction dans les délais autorisés ; - En cas de rejet de la requête contestant l’infraction ; - En l’absence de désignation d’un autre conducteur ; - En cas de paiement de l’amende forfaitaire minorée au-delà du délai de 15 jours ; - En cas de non-respect du délai de paiement de 45 jours. Les différents montants de l'amende forfaitaire majorée sont les suivants :
+
+- 7€ pour les contraventions aux dispositions du code de la route commise par les piétons ;
+- 33€ au lieu de 11€ ou 17€ pour les autres contraventions de 1re classe ;
+- 75€ au lieu de 35€ pour les contraventions de 2e classe ;
+- 180€ au lieu de 68€ pour les contraventions de 3e classe;
+- 375€ au lieu de 135€ pour les contraventions de 4e classe.
 
 <!-- p. 57 -->
 <!-- pied-page: 57 -->
 
-En cas de télépaiement d'une amende majorée dans les 30 jours après la réception de l'amende forfaitaire majorée, le montant est remisé de 20%. Les montants de l’amende majorée par télé-procédure dans les 30 jours sont les suivants : • 26,40€ au lieu de 33€ pour les autres contraventions de 1re classe ; • 60€ au lieu de 75€ pour les contraventions de 2e classe ; • 144€ au lieu de 180€ pour les contraventions de 3e classe; • 300€ au lieu de 375€ pour les contraventions de 4e classe.
+En cas de télépaiement d'une amende majorée dans les 30 jours après la réception de l'amende forfaitaire majorée, le montant est remisé de 20%. Les montants de l’amende majorée par télé-procédure dans les 30 jours sont les suivants :
+
+- 26,40€ au lieu de 33€ pour les autres contraventions de 1re classe ;
+- 60€ au lieu de 75€ pour les contraventions de 2e classe ;
+- 144€ au lieu de 180€ pour les contraventions de 3e classe;
+- 300€ au lieu de 375€ pour les contraventions de 4e classe.

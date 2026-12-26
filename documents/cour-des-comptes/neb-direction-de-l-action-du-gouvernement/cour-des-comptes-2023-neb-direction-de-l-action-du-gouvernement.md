@@ -33,8 +33,6 @@ errata: []
 
 ##### Avril 2024
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -79,8 +77,6 @@ errata: []
   - IV - LES FONDS DE CONCOURS — p. 50
   - ANNEXE — p. 53
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 
@@ -219,8 +215,6 @@ Tableau n° 1 :  crédits ouverts en LFI pour 2023 par programme à périmètre 
 Source : Cour des comptes
 
 À périmètre courant, les crédits inscrits en crédits de paiement (CP) en LFI 2023 sont en diminution par rapport à ceux inscrits en LFI 2022 de 3,2 %, tandis que ceux inscrits en autorisations d’engagement (AE) augmentent de 10,8 %. En LFI 2023, cependant, la mission ne comprend plus que deux programmes, contre trois en LFI 2022, le programme 359, portant les crédits destinés à financer les dépenses de la présidence française de l’Union européenne ayant été supprimé. À périmètre constant (programmes 129 et 308 uniquement), les crédits en LFI augmentent de 13,9 % en AE et de 8,4 % en CP.
-
-•
 
 <!-- p. 13 -->
 
@@ -397,9 +391,7 @@ pour faire face à la hausse de son activité liée aux récentes évolutions l�
 
 - 2 postes en faveur du Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE), afin de doter de moyens le Comité national pilote d’éthique du numérique (CPEN) ;
 
-- 2 postes pour renforcer l’action du Contrôleur général des lieux de privation de liberté
-
-(CGLPL) ;
+- 2 postes pour renforcer l’action du Contrôleur général des lieux de privation de liberté (CGLPL) ;
 
 - création d’un emploi de rapporteur général adjoint à la Commission nationale d’accès aux documents administratifs (CADA).
 
@@ -457,9 +449,7 @@ Les crédits de titre 2 votés en loi de finances initiale pour 2023 s’élève
 
 Les crédits ont été modifiés en cours d’exercice par les mouvements suivants :
 
-- la réserve de précaution : les crédits initialement gelés au titre de la réserve de précaution
-
-(1,41 M€ dont 0,2 M€ de CAS Pensions) ont été intégralement rendus disponibles en fin de gestion ;
+- la réserve de précaution : les crédits initialement gelés au titre de la réserve de précaution (1,41 M€ dont 0,2 M€ de CAS Pensions) ont été intégralement rendus disponibles en fin de gestion ;
 
 - les reports de fonds de concours (1,13 M€), dont 1,09 M€ pour le fonds de concours n° 1- 2- 00534 au bénéfice de la DINUM et 0,04 M€ pour le fonds de concours n° 1- 1- 00501 au bénéfice du SGMER ;
 
@@ -880,9 +870,7 @@ Le schéma d’emplois réarbitré pour le programme 129 s’élevait à + 189 E
 
 - la suppression du cabinet de la secrétaire d’État chargée de l’Économie sociale et solidaire et de la Vie associative, lors du remaniement ministériel intervenu en juillet 2023 (-25 ETP) ;
 
-- la sous-réalisation de son schéma d’emplois par le cabinet de la Première ministre
-
-(- 15 ETP) ;
+- la sous-réalisation de son schéma d’emplois par le cabinet de la Première ministre (- 15 ETP) ;
 
 - la sous-réalisation par le SGG de son schéma d’emplois en raison de nombreux postes vacants en fin d’année (- 7 ETP) ;
 
@@ -1352,8 +1340,6 @@ Par ailleurs l’indicateur « Taux de sites sensibles ayant subi un incident do
 Il n’existe pas de lien immédiat entre les résultats de ces indicateurs et les décisions budgétaires. La dotation des trois services concernés par un indicateur de mission n’est pas directement liée à l’atteinte des objectifs, mais aux moyens nécessaires pour leur fonctionnement et l’exercice de leurs missions. Par ailleurs, si le SGG, le SGAE et le SGDSN jouent un rôle d’impulsion et de coordination, leurs actions demeurent indirectes et de nombreux autres acteurs (les ministères et le Parlement, notamment) interviennent également dans le processus d’application des lois, de transposition des directives ainsi que dans la mise en œuvre de mesures de sécurité des systèmes d’information.
 
 Enfin, comme le souligne la direction du budget, les indicateurs de performance éclairent les choix de budgétisation et orientent le dialogue de gestion. Ils constituent des repères pour les responsables de programme et responsables de budget opérationnel dans la meilleure allocation des moyens à leur disposition afin d’atteindre les cibles identifiées.
-
-•
 
 <!-- p. 45 -->
 

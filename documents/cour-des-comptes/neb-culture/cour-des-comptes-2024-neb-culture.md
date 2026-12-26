@@ -995,9 +995,7 @@ La valorisation du schéma d’emplois exécuté est de 2,50 M€ soit + 2,00 M�
 
 Ces dépenses supplémentaires sont compensées par un :
 
-- solde du glissement vieillesse technicité (GVT, 1,90 M€) inférieur à la prévision
-
-(2,06 M€) ;
+- solde du glissement vieillesse technicité (GVT, 1,90 M€) inférieur à la prévision (2,06 M€) ;
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -1312,9 +1310,7 @@ un tendanciel de dépenses de personnel réévalué (+ 2,6 M€), une compensati
 
 - une revalorisation des subventions versées aux écoles territoriales d’art (+ 3 M€) ;
 
-- un meilleur accompagnement de la stratégie de la lecture portée par le programme 361
-
-(+ 3,1 M€) ;
+- un meilleur accompagnement de la stratégie de la lecture portée par le programme 361 (+ 3,1 M€) ;
 
 - une attention particulière portée aux monuments historiques suivant les annonces faites par le Président de la République (+ 4 M€).
 

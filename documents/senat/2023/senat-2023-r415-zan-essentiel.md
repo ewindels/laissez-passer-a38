@@ -133,13 +133,9 @@ Le Sénat a donc pris l’initiative, en septembre 2022, de constituer une missi
 
 La proposition de loi présentée le 14 décembre dernier répond à deux grands principes.
 
-## ➢ D’une part, ne pas remettre en cause le cadre ou l’esprit général de la politique
+- D’une part, ne pas remettre en cause le cadre ou l’esprit général de la politique de lutte contre l’artificialisation des sols introduite par la loi Climat-résilience. En particulier, elle ne modifie ni l’objectif national de réduction de 50 % de l’artificialisation en 2031 ni l’objectif d’atteinte de la « zéro artificialisation nette » en 2050. Elle ne remet pas non plus en cause l’application de cette politique à l’ensemble du territoire français : l’incontestable urgence climatique et environnementale doit engager l’ensemble de la Nation dans une démarche commune de sobriété foncière.
 
-de lutte contre l’artificialisation des sols introduite par la loi Climat-résilience. En particulier, elle ne modifie ni l’objectif national de réduction de 50 % de l’artificialisation en 2031 ni l’objectif d’atteinte de la « zéro artificialisation nette » en 2050. Elle ne remet pas non plus en cause l’application de cette politique à l’ensemble du territoire français : l’incontestable urgence climatique et environnementale doit engager l’ensemble de la Nation dans une démarche commune de sobriété foncière.
-
-## ➢ D’autre part, adapter, compléter et réinsuffler au texte de la loi Climat-résilience
-
-l’esprit de décentralisation et de différenciation défendu de manière constante par le Sénat, et que les décrets d’application ont contribué à dévoyer. L’aménagement du territoire et l’urbanisme sont, avant tout, des compétences locales, absolument centrales pour les libertés locales, le développement des territoires, et la lutte contre les inégalités. Face à la tentation étatique d’un centralisme déguisé, il est primordial de démontrer que la transition environnementale ne pourra se faire sans les collectivités et sans la décentralisation.
+- D’autre part, adapter, compléter et réinsuffler au texte de la loi Climat-résilience l’esprit de décentralisation et de différenciation défendu de manière constante par le Sénat, et que les décrets d’application ont contribué à dévoyer. L’aménagement du territoire et l’urbanisme sont, avant tout, des compétences locales, absolument centrales pour les libertés locales, le développement des territoires, et la lutte contre les inégalités. Face à la tentation étatique d’un centralisme déguisé, il est primordial de démontrer que la transition environnementale ne pourra se faire sans les collectivités et sans la décentralisation.
 
 <!-- p. 5 -->
 <!-- pied-page: 5 -->
@@ -199,28 +195,28 @@ La commission a également confirmé la rédaction de l’article 3, qui renforc
 
 En outre, la commission spéciale a complété les dispositifs de la proposition de loi afin de répondre aux problèmes pratiques soulevés par la mise en œuvre du « ZAN », en particulier afin de :
 
-## ➢ Faciliter l’évolution des documents d’urbanisme
+## Faciliter l’évolution des documents d’urbanisme
 
 En cohérence avec les simplifications procédurales et de calendrier portées par l’article 1er, la commission a adopté plusieurs amendements visant à :
 
-• rétablir le délai minimal de deux mois pour la mise à disposition du public du projet de modification du SRADDET, afin de favoriser l’appropriation par la population des enjeux de sobriété foncière au niveau local et ainsi renforcer l’acceptabilité de cette dernière (COM-59) ;
+- rétablir le délai minimal de deux mois pour la mise à disposition du public du projet de modification du SRADDET, afin de favoriser l’appropriation par la population des enjeux de sobriété foncière au niveau local et ainsi renforcer l’acceptabilité de cette dernière (COM-59) ;
 
-• permettre aux régions d’utiliser les procédures dérogatoires d’évolution des SRADDET prévues par la proposition de loi pour les modifications concomitantes des autres volets requises par les lois Climat-résilience et « 3DS » (énergies renouvelables, logistique, infrastructures aéroportuaires…), favorisant ainsi la lisibilité de l’action des régions, tout en limitant les coûts (COM-58 et COM-18) ;
+- permettre aux régions d’utiliser les procédures dérogatoires d’évolution des SRADDET prévues par la proposition de loi pour les modifications concomitantes des autres volets requises par les lois Climat-résilience et « 3DS » (énergies renouvelables, logistique, infrastructures aéroportuaires…), favorisant ainsi la lisibilité de l’action des régions, tout en limitant les coûts (COM-58 et COM-18) ;
 
-• introduire, par parallélisme avec la procédure dérogatoire proposée pour les SRADDET, la possibilité d’une consultation simultanée du public et des personnes publiques associées, pour les modifications des SCoT et les PLU(i) relatives à la lutte contre l’artificialisation des sols (COM-60).
+- introduire, par parallélisme avec la procédure dérogatoire proposée pour les SRADDET, la possibilité d’une consultation simultanée du public et des personnes publiques associées, pour les modifications des SCoT et les PLU(i) relatives à la lutte contre l’artificialisation des sols (COM-60).
 
 <!-- p. 7 -->
 <!-- pied-page: 7 -->
 
 Au même article 1er, elle a également souhaité permettre aux collectivités territoriales de saisir la commission départementale de conciliation en matière d’urbanisme, dans les cas où la modification des cartes communales, plans locaux d’urbanisme ou schémas de cohérence territoriale rendue obligatoire par la loi Climat-résilience ferait émerger des divergences problématiques entre l’administration déconcentrée et les élus locaux (COM-61). Il faut sécuriser juridiquement cette phase de modification générale des documents d’urbanisme et apaiser le dialogue.
 
-## ➢ Mieux piloter l’artificialisation liée aux grands projets
+## Mieux piloter l’artificialisation liée aux grands projets
 
 À l’article 4, la commission a prévu qu’une information soit donnée sur l’artificialisation due aux projets d’ampleur nationale et européenne conduits entre 2011 et 2021, et pas seulement entre 2021 et 2031, afin de permettre un suivi effectif de l’artificialisation induite par ces projets (COM-69). Elle a demandé que l’État définisse une trajectoire de réduction de cette artificialisation résultant des « grands projets » (COM-12). Elle a instauré un délai limite de deux mois pour l’avis rendu par la commission régionale de gouvernance sur la qualification des projets d’ampleur nationale ou européenne (COM-68). Enfin elle a inclus les projets relevant d’une concession de service public de l’État parmi ceux qui peuvent recevoir cette qualification (COM-28), dès lors qu’ils relèvent d’un intérêt majeur.
 
 À l’article 5, la commission a prévu que l’artificialisation résultant des projets d’ampleur régionale seraient comptabilisés de manière séparée de celle induite par les autres projets (COM-13). Elle a également prévu un délai limite de deux mois pour les avis rendus au sujet de la qualification de ces projets (COM-72).
 
-## ➢ Clarifier la comptabilisation de l’artificialisation et de la renaturation
+- Clarifier la comptabilisation de l’artificialisation et de la renaturation
 
 À l’article 9, la commission spéciale a adopté un amendement visant à exclure les pelouses situées sur des parcelles affectées à une activité secondaire ou tertiaire des surfaces considérées comme non artificialisées, afin de favoriser la densification industrielle et économique à l’échelle de la parcelle et ne pas pénaliser les projets d’extension (COM-80). Ce même amendement inclut en revanche dans les surfaces non artificialisées les pelouses attenantes aux infrastructures de transport, afin de réduire leur emprise foncière souvent fort importante. La commission spéciale a également adopté un amendement visant à considérer comme artificialisée une surface dont l’état de pollution des sols est incompatible en l’état avec un usage récréatif ou agricole, dans le but d’inciter les porteurs de projets à y conduire les opérations de dépollution préalables à de nouveaux aménagements - qui ne compteraient alors pas pour de l’artificialisation nouvelle - ou des opérations de renaturation afin d’améliorer le solde net d’artificialisation potentielle (COM-81).
 
@@ -228,7 +224,7 @@ Dans un nouvel article 12 bis, la commission a logiquement prévu d’imputer su
 
 À l’article 13, la commission spéciale a adopté un amendement du rapporteur (COM–90) visant à mieux prendre en compte l’artificialisation réelle des surfaces pendant les phases de travaux, afin de ne pas impacter négativement les possibilités des communes de faire usage de leur enveloppe d’artificialisation sur le reste de leur territoire.
 
-## ➢ Préserver la capacité de chaque commune à assurer son développement
+- Préserver la capacité de chaque commune à assurer son développement
 
 ## À l’article 6, la commission a adopté sur proposition du rapporteur un amendement (COM–76) qui améliore la prise en compte des efforts de sobriété foncière
 
@@ -243,13 +239,13 @@ effectués par les collectivités territoriales, lors de la déclinaison des obj
 
 À l’article 8, la commission a adopté un amendement visant à supprimer l’échelon intercommunal l’instauration d’une « part réservée au développement territorial » au niveau intercommunal, tout en la maintenant au niveau du SCoT et du SRADDET (COM-47). Cette modification est gage de simplification et préservera la cohérence au sein du périmètre du SCoT. De plus, afin de garantir un ciblage pertinent de la « part réservée », la commission a renforcé la justification de la qualification des projets concernés : il devra être démontré qu’ils ne pouvaient pas être réalisés au sein des espaces déjà urbanisés (COM-79).
 
-## ➢ Prendre en compte la spécificité des territoires littoraux et ultramarins
+- Prendre en compte la spécificité des territoires littoraux et ultramarins
 
 À l’article 10, la commission spéciale a adopté un amendement visant à garantir que les surfaces artificialisées rendues impropres à l’usage en raison du recul du trait de côte devront faire l’objet d’actions ou d’opérations effectives de restauration pour être considérées comme renaturées au sens du « ZAN » (COM-83). Elle a également adopté un amendement prévoyant que les relocalisations dues au recul du trait de côte fassent l’objet d’une étude préalable de densification, afin de limiter et rationnaliser la consommation de nouveaux espaces (COM-84).
 
 La commission spéciale a également adopté deux amendements identiques (COM-19 et COM-33), dans une logique de souplesse et de différenciation territoriale au bénéfice des territoires ultramarins, afin de préciser que les trajectoires de réduction de l’artificialisation des sols en outre-mer, fixées par les schémas régionaux d’aménagement (SAR), tiennent compte des contraintes auxquelles sont soumises les communes incluses dans le périmètre d’un schéma de mise en valeur de la mer. La prise en compte de ce document, qui détermine les orientations en matière de développement, de protection et d’équipement à l’intérieur du périmètre, et notamment les sujétions particulières nécessaires à la préservation de l’espace marin et littoral, est une mesure qui répond à la volonté de la commission spéciale de tenir compte des efforts passés.
 
-## ➢ Préserver les dispositifs locaux d’observation de l’artificialisation
+- Préserver les dispositifs locaux d’observation de l’artificialisation
 
 Par l’adoption de trois amendements identiques (COM-14, 23 et 85), la commission spéciale a souhaité, à l’article 11, sécuriser les dispositifs locaux d’observation foncière, en précisant que la mise à disposition par l’État des données de consommation d’espaces et d’artificialisation n’est pas exclusive des données leurs trajectoires d’artificialisation.
 
@@ -257,7 +253,7 @@ Par l’adoption de trois amendements identiques (COM-14, 23 et 85), la commissi
 <!-- entete-page: locales que les régions et les autres collectivités pourraient collecter pour suivre -->
 <!-- pied-page: 9 -->
 
-## ➢ Doter les élus locaux de nouveaux outils efficaces pour lutter contre l’artificialisation
+- Doter les élus locaux de nouveaux outils efficaces pour lutter contre l’artificialisation
 
 La commission a amélioré les outils de sursis à statuer et de droit de préemption spécifiques au « ZAN » proposés par l’article 12 du texte. Concernant le droit de préemption, elle a précisé que la renaturation, qui figure parmi les finalités de ce nouveau droit, peut inclure la préservation ou la restauration de continuités écologiques (COM-87). La commission a également adopté une rédaction globale du dispositif de sursis à statuer (COM-88), qui étend notamment sa durée maximale à quatre ans, afin de couvrir l’ensemble de la période de modification des documents d’urbanisme. Il permet aussi aux collectivités couvertes par un SCoT de recourir au sursis à statuer dès l’adoption du SCoT modifié au titre de la loi Climat-résilience, plutôt que de recourir à un plafond communal indicatif, ce qui est gage de simplification.
 
@@ -265,29 +261,23 @@ La commission a amélioré les outils de sursis à statuer et de droit de préem
 
 # POUR EN SAVOIR +
 
-• L’Essentiel sur la proposition de loi résultant des travaux de la mission conjointe de
+- L’Essentiel sur la proposition de loi résultant des travaux de la mission conjointe de contrôle relative à la mise en application du “ZAN”
 
-contrôle relative à la mise en application du “ZAN”
-
-• La page internet de la mission conjointe de contrôle relative à la mise en application du
+- La page internet de la mission conjointe de contrôle relative à la mise en application du
 
 “ZAN”
 
-• L’Essentiel sur les résultats de la consultation en ligne des élus locaux sur l’objectif
+- L’Essentiel sur les résultats de la consultation en ligne des élus locaux sur l’objectif
 
 “ZAN”
 
-• Rapport d’information de Jean-Baptiste Blanc, fait au nom de la commission des
+- Rapport d’information de Jean-Baptiste Blanc, fait au nom de la commission des finances, Les outils financiers pour soutenir l’atteinte de l’objectif de zéro artificialisation nette, déposé le 29 juin 2022
 
-finances, Les outils financiers pour soutenir l’atteinte de l’objectif de zéro artificialisation nette, déposé le 29 juin 2022
-
-• Rapport d’information de Jean-Baptiste Blanc, Anne-Catherine Loisier et Christian
+- Rapport d’information de Jean-Baptiste Blanc, Anne-Catherine Loisier et Christian
 
 Redon-Sarrazy fait au nom de la commission des affaires économiques, L’objectif ZAN à l’épreuve des territoires, déposé le 12 mai 2021
 
-• Rapport sur le projet de loi portant lutte contre le dérèglement climatique et
-
-renforcement de la résilience face à ses effets, de Jean-Baptiste Blanc, Daniel Gremillet, Dominique Estrosi Sassone et Anne-Catherine Loisier, Tome I, fait au nom de la commission des affaires économiques, déposé le 1er juin 2021
+- Rapport sur le projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, de Jean-Baptiste Blanc, Daniel Gremillet, Dominique Estrosi Sassone et Anne-Catherine Loisier, Tome I, fait au nom de la commission des affaires économiques, déposé le 1er juin 2021
 
 COMMISSION SPÉCIALE SUR LA PROPOSITION DE LOI VISANT À FACILITER LA MISE EN ŒUVRE
 

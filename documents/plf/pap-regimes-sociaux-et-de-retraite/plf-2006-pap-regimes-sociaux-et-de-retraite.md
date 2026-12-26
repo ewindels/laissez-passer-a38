@@ -852,7 +852,7 @@ Action n°03 (1,32%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Le régime de sécurité sociale des marins géré par l’Etablissement national des invalides de la marine - ENIM - est un régime spécial, au sens de l’article L. 711.1 du code de la sécurité sociale. Il offre une protection contre :
 
@@ -882,7 +882,7 @@ En 2006, l’ENIM bénéficie :
 
 Le régime social des marins est en déficit structurel (42.000 actifs pour 128.000 pensionnés et 222.000 personnes protégées).
 
-###### • Acteurs et pilotage du programme
+###### Acteurs et pilotage du programme
 
 Le programme est piloté par le directeur de l’Etablissement national des invalides de la marine (ENIM).
 

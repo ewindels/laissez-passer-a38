@@ -44,7 +44,7 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d'affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
 - les crédits annuels (autorisations d'engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
@@ -429,8 +429,6 @@ La trajectoire stratégique poursuivie à moyen terme dans le cadre des nouveaux
 
 - La poursuite de la sécurisation et la modernisation de la chaîne de traitement pour permettre l’évolution réactive des fonctionnalités et la réduction des anomalies ;
 
-### •
-
 <!-- p. 20 -->
 <!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
@@ -535,8 +533,6 @@ Indicateur 1.2.1. « Pourcentage relatif seulement aux immatriculations franç
 - au numérateur : nombre d’avis de contravention envoyés par l’ANTAI au cours de l’année considérée à l’encontre des contrevenants conduisant un véhicule immatriculé en France.
 
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant des véhicules reconnus avec une plaque d’immatriculation française, auquel s’ajoute une estimation des plaques françaises parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction réimmatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque française et estimés avec une plaque française parmi les plaques non reconnues.
-
-•
 
 Indicateur 1.2.2. « Pourcentage relatif aux immatriculations étrangères » :
 

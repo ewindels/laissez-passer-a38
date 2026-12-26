@@ -27,8 +27,6 @@ IMPACTS DU SYSTÈME DE RETRAITES SUR LA COMPÉTITIVITÉ
 
 ##### Avril 2025
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -76,8 +74,6 @@ CONCLUSION .....................................................................
 
 LISTE DES ABRÉVIATIONS ET DÉFINITIONS .......................................................................................... 79
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -107,13 +103,9 @@ Conformément à la demande du Premier ministre, le rapport documente l’impact
 
 du système de retraites, notamment sur la compétitivité de notre économie et sur l’emploi, en particulier des seniors, dans une perspective européenne.
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré le 3 avril 2025 par une formation interchambres présidée par M. Moscovici, Premier président, et composée de Mmes Camby, Thibault et M. Lejeune, présidentes et président de chambre, Mmes de Coincy, Soussia, MM. Giannesini, Duboscq, Guégano, conseillères et conseillers maîtres, ainsi que, en tant que rapporteurs, M. Brouillet, conseiller maître, rapporteur général, M. Jessua, conseiller maître en service extraordinaire, MM. Chevrier et Le Ru et Mme Morzadec, conseillers référendaires en service extraordinaire, et, en tant que contre-rapporteure, Mme Lignot-Leloup, conseillère maître, présidente de section.
 
 Il a ensuite été examiné et approuvé le 8 avril 2025 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général, M. Charpy, Mme Camby, M. Meddah, Mme Mercereau et M. Lejeune, présidentes et présidents de chambre de la Cour, Mme Karbouch, présidente de section et M. Oseredczuk président de section, représentant M. Bertucci et Mme Thibault, président et présidente de chambre de la Cour, M. Strassel, M. Roux, Mme Daussin-Charpantier et Mme Mouysset, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

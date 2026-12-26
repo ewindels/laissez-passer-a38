@@ -2460,9 +2460,7 @@ Les mesures prises pour l’amélioration de la production des connaissances sci
 
 La loi de programme n° 2006-450 du 18 avril 2006 pour la recherche devrait permettre de conserver ce résultat en s’appuyant sur :
 
-- la création des pôles de recherche et d’enseignement supérieur (PRES) et les retombées de l’emprunt national pour favoriser la reconnaissance internationale des établissements d’enseignement supérieur, - la pratique de l’évaluation, assurée par l’agence d’évaluation de la recherche et de l’enseignement supérieur
-
-(AERES).
+- la création des pôles de recherche et d’enseignement supérieur (PRES) et les retombées de l’emprunt national pour favoriser la reconnaissance internationale des établissements d’enseignement supérieur, - la pratique de l’évaluation, assurée par l’agence d’évaluation de la recherche et de l’enseignement supérieur (AERES).
 
 La loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités (LRU) apporte des évolutions substantielles à l’organisation des universités telle qu’elle résultait de la loi n° 84-52 du 26 juin 1984 : des mesures incitatives concernant les enseignants-chercheurs ont été mises en œuvre, comme la majoration du contingent des PES (prime d’excellence scientifique).
 
@@ -4290,9 +4288,7 @@ Au titre de l’exercice budgétaire 2009, 58 associations « Loi 1901 », dont 
 
 - l’Union des Grandes Écoles Indépendantes UGEI : 1.225 €/étudiant (en 2008, 1.230€/étudiant) ; trois établissements affiliés à cette Union, l’École spéciale de mécanique et d’électricité de Paris (ESME SUDRIA) et l’École française d’électronique et d’informatique de Paris (EFREI), toutes les deux exclues du dispositif financier au titre de l’exercice 2008, ainsi que l’école centrale d’électronique de Paris (ECE), financée par l’État jusqu’en 2005, ont été réintégrés dans le périmètre du subventionnement en 2009, pour un montant total de 12,3 M€ en AE et en CP ;
 
-- l’Union des Nouvelles Facultés Libres (UNFL), dont l’association Pour la Promotion de l’Enseignement Libre
-
-(APPESL) : 688 €/étudiant (en 2008, 646€/étudiant), pour un montant total de 1,3 M€ en AE et en CP ;
+- l’Union des Nouvelles Facultés Libres (UNFL), dont l’association Pour la Promotion de l’Enseignement Libre (APPESL) : 688 €/étudiant (en 2008, 646€/étudiant), pour un montant total de 1,3 M€ en AE et en CP ;
 
 - les associations non affiliées : 810 €/étudiant (en 2008, 775 €/étudiant), pour un montant total de 5,1 M€ en AE et en CP. Les crédits obtenus dans le cadre des amendements parlementaires au PLF 2009 ont été ainsi répartis :
 
@@ -4992,9 +4988,7 @@ b- le fonctionnement des établissements « hors modèle » Une dotation de 41,3
 
 - 62 %, soit 25,8 M€, de ces crédits financent le fonctionnement d’opérateurs secondaires du P150 dont :
 
-- 25,5 M€ au titre de la subvention de fonctionnement allouée à l’Etablissement public du musée du quai Branly
-
-(EPMQB) dont 570 000 € pour les acquisitions d’œuvres d’art. En 2009 l’établissement présente une exposition d’anthropologie, cinq expositions dossier, quatre expositions temporaires et un programme d’animation culturelle autour des arts vivants : festivals, théâtre, cinéma et colloques ;
+- 25,5 M€ au titre de la subvention de fonctionnement allouée à l’Etablissement public du musée du quai Branly (EPMQB) dont 570 000 € pour les acquisitions d’œuvres d’art. En 2009 l’établissement présente une exposition d’anthropologie, cinq expositions dossier, quatre expositions temporaires et un programme d’animation culturelle autour des arts vivants : festivals, théâtre, cinéma et colloques ;
 
 - 0,3 M€ accordés au Centre national d’histoire de l’immigration (CNHI).
 
@@ -5427,9 +5421,7 @@ Conférence des directeurs d’IFUM, Conseil national des universités, le fonct
 
 - 5,3 M€ pour l’organisation de certaines agrégations (droit privé, droit public, histoire du droit, sciences économiques, sciences de gestion) et des concours d’entrées aux grandes écoles ;
 
-- 3,5 M€ pour la contribution exceptionnelle au fonctionnement du réseau des œuvres universitaires et scolaires
-
-(CNOUS) ;
+- 3,5 M€ pour la contribution exceptionnelle au fonctionnement du réseau des œuvres universitaires et scolaires (CNOUS) ;
 
 - 2,6 M€ pour la prise en charge des anciens personnels enseignants coopérants à l’étranger ;
 
@@ -9571,9 +9563,7 @@ Le CIACT du 2 février 2009 a prévu d’attribuer en faveur du programme 231 du
 
 - d’accélérer la réalisation des contrats de projets État-régions 2007-2013 en ce qui concerne leur volet logement étudiant (17,02 M€ en AE et 11,45 M€ en CP) ;
 
-- et d’accélérer la réalisation de constructions ou réhabilitations de logements étudiants non prévus dans les CPER
-
-(3,07 M€ en AE). La priorité gouvernementale en faveur du parc social public à destination des étudiants dont la gestion est majoritairement assurée par les CROUS, est ainsi confortée dans le cadre de la mise en œuvre du plan de relance. En effet, en intégrant les crédits versés directement à l’opérateur CNOUS, c’est une enveloppe globale supplémentaire de 47,02 M€ en AE et 21,71 M€ en CP qui est ainsi dédiée au logement étudiant par le plan de relance. La conjugaison des moyens du plan de relance aux moyens publics mobilisés par le ministère de l’enseignement supérieur, a permis dès 2009 de dépasser pour la première fois les objectifs de réhabilitation du Plan Anciaux avec 8.412 chambres réhabilités et de se rapprocher de l’objectif de constructions de 5.000 chambres nouvelles par an
+- et d’accélérer la réalisation de constructions ou réhabilitations de logements étudiants non prévus dans les CPER (3,07 M€ en AE). La priorité gouvernementale en faveur du parc social public à destination des étudiants dont la gestion est majoritairement assurée par les CROUS, est ainsi confortée dans le cadre de la mise en œuvre du plan de relance. En effet, en intégrant les crédits versés directement à l’opérateur CNOUS, c’est une enveloppe globale supplémentaire de 47,02 M€ en AE et 21,71 M€ en CP qui est ainsi dédiée au logement étudiant par le plan de relance. La conjugaison des moyens du plan de relance aux moyens publics mobilisés par le ministère de l’enseignement supérieur, a permis dès 2009 de dépasser pour la première fois les objectifs de réhabilitation du Plan Anciaux avec 8.412 chambres réhabilités et de se rapprocher de l’objectif de constructions de 5.000 chambres nouvelles par an
 
 <!-- p. 211 -->
 <!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 211 -->
@@ -9747,9 +9737,7 @@ La dépense de bourses sur critères sociaux, qui comprend les dépenses relativ
 
 - échelon 0 = 72 609 boursiers - échelon 1 = 93 890 boursiers - échelon 2 = 52 300 boursiers - échelon 3 = 52 712 boursiers - échelon 4 = 51 761 boursiers - échelon 5 = 97 455 boursiers - échelon 6 = 108 342 boursiers Pour ce semestre, les taux annuels des différentes bourses et aides sont les suivants :
 
-- échelon 0 (*) …………………………….. 0 € - échelon 1 ……………………………….. 1.424 € - échelon 2……………………………….. 2.145 € - échelon 3……………………………….. 2.749 € - échelon 4……………………………….. 3.351 € - échelon 5……………………………….. 3 847 € - échelon 6……………………………….. 4 019 €
-
-(*) exonération des droits d’inscription et de sécurité sociale Pour le dernier trimestre 2009, les paiements effectués correspondent au premier trimestre de l’année universitaire 2009/2010. Au 31 décembre 2009, le nombre de boursiers ayant bénéficié d’au moins un premier versement s’élevait à 453 888 (hors échelon 0 sur les 549 219 boursiers), qui se répartissent entre les différents échelons comme suit :
+- échelon 0 (*) …………………………….. 0 € - échelon 1 ……………………………….. 1.424 € - échelon 2……………………………….. 2.145 € - échelon 3……………………………….. 2.749 € - échelon 4……………………………….. 3.351 € - échelon 5……………………………….. 3 847 € - échelon 6……………………………….. 4 019 € (*) exonération des droits d’inscription et de sécurité sociale Pour le dernier trimestre 2009, les paiements effectués correspondent au premier trimestre de l’année universitaire 2009/2010. Au 31 décembre 2009, le nombre de boursiers ayant bénéficié d’au moins un premier versement s’élevait à 453 888 (hors échelon 0 sur les 549 219 boursiers), qui se répartissent entre les différents échelons comme suit :
 
 - échelon 1 = 98 246 boursiers - échelon 2 = 53 365 boursiers - échelon 3 = 53 020 boursiers - échelon 4 = 51.317 boursiers - échelon 5 = 93 739 boursiers - échelon 6 = 104 201 boursiers Pour ce trimestre, les taux annuels des différentes bourses et aides sont les suivants :
 
@@ -13248,9 +13236,7 @@ Le budget primitif du CNRS a été arrêté pour l’année 2009 à 3.367,063 M�
 
 Elle représente 63,6% des dépenses totales (64,5% en 2008) pour 28.008,4 ETPT réalisés : 25.068,9 ETPT titulaires (11.369,1 chercheurs ; 13.593,3 ingénieurs et techniciens ; 106,5 autres emplois titulaires dont des techniciens de physique nucléaire ou TPN) et 2.939,5 ETPT non titulaires (1.353,2 doctorants et post-doctorants ; 1.586,3 autres). Par rapport à l’exécution 2008, l’augmentation de la masse salariale sur les personnels permanents s’explique essentiellement par l’augmentation du taux de cotisation aux pensions civiles (taux porté à 60,76% au 1er janvier 2009 ; +95,000 M€) ; la régularisation du taux de liquidation de la taxe sur les salaires ; mais également par les mesures portant sur la situation des personnels de l’établissement (mise en œuvre du Plan Carrière, création de la prime d’excellence scientifique, revalorisations du point Fonction publique, garantie individuelle du pouvoir d’achat - GIPA, etc.). La masse salariale indicative (« colonne 2 », hors plafond) est arrêtée à 211,287 M€ (contre 188,643 M€ en 2008 et 179,527 M€ en 2007). Elle connaît une augmentation plus marquée (+10,7% en 2009) que celle de la masse salariale des personnels permanents. S’agissant des dotations annuelles de fonctionnement et d’investissement (888,793 M€ contre 793,613 M€ en 2008), les dépenses mandatées se répartissent en :
 
-- 606,447 M€ sur l’agrégat 1 (consommation de 70,5% des crédits ouverts) : 44,732 M€ pour le groupe de discipline
-
-(GD1) « Biologie cellulaire et moléculaire » ; 33,640 M€ pour le GD 2 « Biologie intégrative et neurosciences » ; 20,438 M€ pour le GD 3 « Génétique » ; 3,683 M€ pour le GD 4 « Mathématiques » ; 33,376 M€ pour le GD 5 «STIC » ; 24,934 M€ pour le GD 6 «Physique » ; 44,463 M€ pour le GD 7 « Chimie » ; 22,560 M€ pour le GD 8 « Sciences pour l'ingénieur » ; 28,306 M€ pour le GD 9 « Physique nucléaire et des hautes énergies » ; 42,295 M€ pour le GD 10 « Sciences de la planète et de l'univers » ; 79,363 M€ pour le GD 11 « Sciences de l'environnement » ; 23,777 M€ pour le GD 12 « Sciences de l'homme et de la société » ; 160,283 M€ pour le GD 13 « Interdisciplinaire » et 44,597 M€ « Opérations scientifiques réalisées hors du CNRS » ;
+- 606,447 M€ sur l’agrégat 1 (consommation de 70,5% des crédits ouverts) : 44,732 M€ pour le groupe de discipline (GD1) « Biologie cellulaire et moléculaire » ; 33,640 M€ pour le GD 2 « Biologie intégrative et neurosciences » ; 20,438 M€ pour le GD 3 « Génétique » ; 3,683 M€ pour le GD 4 « Mathématiques » ; 33,376 M€ pour le GD 5 «STIC » ; 24,934 M€ pour le GD 6 «Physique » ; 44,463 M€ pour le GD 7 « Chimie » ; 22,560 M€ pour le GD 8 « Sciences pour l'ingénieur » ; 28,306 M€ pour le GD 9 « Physique nucléaire et des hautes énergies » ; 42,295 M€ pour le GD 10 « Sciences de la planète et de l'univers » ; 79,363 M€ pour le GD 11 « Sciences de l'environnement » ; 23,777 M€ pour le GD 12 « Sciences de l'homme et de la société » ; 160,283 M€ pour le GD 13 « Interdisciplinaire » et 44,597 M€ « Opérations scientifiques réalisées hors du CNRS » ;
 
 - 201,652 M€ sur l’agrégat 2 (91,4% des crédits ouverts), dont 117,218 M€ pour les très grandes infrastructures de recherche - TGIR), 18,878 M€ pour les actions d’IST, 17,574 M€ consacrés à la valorisation de la recherche, 11,145 M€ consacrés à la formation permanente, 4,574 M€ pour l’acquisition d’équipements nationaux et 2,285 M€ pour les échanges internationaux ;
 
@@ -13394,9 +13380,7 @@ Outre les SCSP, le volet « recettes » comptabilise 1,881 M€ (-0,223 M€ ; -
 
 33,5%. Les ressources propres proviennent de sources de financement variées. Les recettes issues de l’Union européenne et de l’ANR représentent respectivement 20,4% et 23,3% des contrats et soutiens finalisés à l’activité de recherche (contre 24,7% et 14,8% en 2008). Les recettes issues de contrats de recherche et de subventions de recherche représentent respectivement 6,1% et 50,2% des ressources propres (contre 35,8% et 24,6% en 2008). L’écart important existant entre la prévision initiale et l’exécution s’explique notamment par des réductions de titres effectuées en fin d’exercice lors du traitement comptable des produits constatés d’avance. Le volet « dépenses » se répartit par nature entre :
 
-- 12,702 M€ de masse salariale (72,9% des dépenses mandatées), dont 11,788 M€ de masse salariale limitative
-
-(178,3 ETPT) et 0,915 M€ de masse salariale indicative (24,1 ETPT) ;
+- 12,702 M€ de masse salariale (72,9% des dépenses mandatées), dont 11,788 M€ de masse salariale limitative (178,3 ETPT) et 0,915 M€ de masse salariale indicative (24,1 ETPT) ;
 
 - 4,730 M€ de charges de fonctionnement et d’investissement annuel (27,1% des dépenses contre 30,9% en 2008). Il se répartit comme suit par destination :
 
@@ -13558,9 +13542,7 @@ Hors produits et charges calculés, le compte financier arrête le montant des r
 
 69,0%. Les recettes contractuelles en provenance de l’Union européenne augmentent de 15,4% et s’élèvent à 12,289 M€ – avec une part importante de financement au titre des projets primés par l’ERC – et celles en provenance de l’ANR augmentent de 10,7% pour atteindre 11,002 M€, progression liée pour une part au renforcement du préciput. Cette évolution est d’autant plus remarquable que le niveau de titrage a été affecté par la progression des produits constatés d’avance (6,616 M€) afin de ne plus rattacher les avances dans les produits de l’exercice. Les recettes liées aux redevances pour brevets et licences diminuent de 41,8% par rapport à l’exercice 2008 et, de manière plus générale, cette tendance vaut pour l’ensemble des produits valorisés de l’activité de recherche et des prestations de service. Les produits financiers diminuent très sensiblement par rapport à 2008 du fait de la décrue des taux d’intérêt. Le volet « dépenses » se répartit par nature entre :
 
-- 141,307 M€ de masse salariale (66,7% des dépenses mandatées), dont 109,672 M€ de masse salariale limitative
-
-(1.666,3 ETP) et 31,630 M€ de masse salariale indicative (888,4 ETP) ;
+- 141,307 M€ de masse salariale (66,7% des dépenses mandatées), dont 109,672 M€ de masse salariale limitative (1.666,3 ETP) et 31,630 M€ de masse salariale indicative (888,4 ETP) ;
 
 - 58,049 M€ de charges de fonctionnement et d’investissement courant (27,4% des dépenses contre 27,8% en
 
@@ -15757,9 +15739,7 @@ Outre l’accueil du public, l’expertise auprès de l’État et des collectiv
 
 Risques » du MEEDDM pour la directive cadre « Inondations » ;
 
-- la géothermie : la mise en place d’une méthodologie d’adaptation des Schémas Régionaux Climat Air Énergie
-
-(SRCAE) à la géothermie ainsi que la poursuite des actions de communication, promotion et de structuration de la filière ;
+- la géothermie : la mise en place d’une méthodologie d’adaptation des Schémas Régionaux Climat Air Énergie (SRCAE) à la géothermie ainsi que la poursuite des actions de communication, promotion et de structuration de la filière ;
 
 - les ressources minérales : la poursuite de l’activité d’intelligence économique pour le compte de l’État avec une demande importante sur la sécurité d’approvisionnement en métaux et substances critiques pour l’industrie européenne et française. Le BRGM a participé à l’exercice de réflexion stratégique lancé par le MEDDM sur ce point. Conception et gestion d’infrastructures pour la recherche et l’appui aux politiques publiques
 
@@ -16612,9 +16592,7 @@ Le volet « dépenses » du budget se répartit en dépenses de personnel, de fo
 
 - 24,148 M€ pour les opérations d’investissement programmé (3,1%). Par destination de dépenses, entre :
 
-- 603,285 M€ de dépenses pour les activités conduites par les unités de recherche et les unités expérimentales
-
-(77,0%) ;
+- 603,285 M€ de dépenses pour les activités conduites par les unités de recherche et les unités expérimentales (77,0%) ;
 
 - 40,291 M€ au titre des actions communes (5,1%) ;
 
@@ -18031,9 +18009,7 @@ Le montant à fin d’exercice des produits exceptionnels s’établit à 16,011
 
 - de la baisse (-12,409 M€) des produits de cessions d’actifs, consécutivement au report de la vente de terrains (Marseille et Toulouse) ;
 
-- de la hausse (+11,890 M€) due aux reprises sur subventions consécutives aux opérations réalisées en cours d’exercice
-
-(1,623 M€ de transfert des titres « CLS » et « Novespace » et sorties d’actifs) ainsi que sur provisions (contentieux « Unilog »).
+- de la hausse (+11,890 M€) due aux reprises sur subventions consécutives aux opérations réalisées en cours d’exercice (1,623 M€ de transfert des titres « CLS » et « Novespace » et sorties d’actifs) ainsi que sur provisions (contentieux « Unilog »).
 
 La valeur à fin d’exercice des charges d’exploitation s’établit à 1.410,283 M€, pour une prévision finale après 2ème décision modificative (« EPRD2 ») de 1.481,107 M€, soit -4,8% et -70,824 M€, comparable à l’écart constaté en fin 2008.
 

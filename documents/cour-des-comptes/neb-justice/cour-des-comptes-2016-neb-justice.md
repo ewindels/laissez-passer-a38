@@ -1478,9 +1478,7 @@ Par ailleurs, 17,24 M€ sont accordés pour la mise en œuvre de mesures catég
 
 ###### Mesures en hors titre 2 du premier volet du plan de lutte contre le terrorisme :
 
-- Prévention et accompagnement des personnes suivies par l’administration
-
-pénitentiaire (1,72 M€ et 1,85 M€ en CP) ;
+- Prévention et accompagnement des personnes suivies par l’administration pénitentiaire (1,72 M€ et 1,85 M€ en CP) ;
 
 - prise en charge des personnes radicalisées (13,93 M€ en AE et 20,04 M€ en
 
@@ -1494,9 +1492,7 @@ CP) ;
 
 - campagne de recrutements (2 M€ en AE et en CP) ;
 
-- moyens complémentaires à l’ENAP pour la formation des personnels
-
-recrutés (1,74 M€ en AE et en CP).
+- moyens complémentaires à l’ENAP pour la formation des personnels recrutés (1,74 M€ en AE et en CP).
 
 ###### Mesures en hors titre 2 du second volet du plan de lutte contre le terrorisme :
 

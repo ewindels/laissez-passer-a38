@@ -1181,7 +1181,9 @@ La subvention de l’État s’élève à 1 537 M€ en autorisations d’engage
 
 #### DÉPENSES D’INTERVENTION
 
-Un montant de 1 411,3 M€ en autorisations d’engagement et 1 425,3 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État : ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
+Un montant de 1 411,3 M€ en autorisations d’engagement et 1 425,3 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État :
+
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
 
 - au financement du régime de solidarité d'indemnisation du chômage (1 116,7 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -1251,7 +1253,7 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 <!-- p. 42 -->
 <!-- entete-page: 42 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-#### ● (C) Allocation de fin de formation (AFF)
+#### (C) Allocation de fin de formation (AFF)
 
 <!-- tableau id=p042-t143 pages=42 -->
 ● (C) Allocation de fin de formation (AFF)
@@ -1263,7 +1265,9 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 | Montants des allocations (3) = (1) x (2) x 365 | 10,1 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’AFF en 2014 passeront 360 jours en moyenne dans le dispositif, soit 1 265 allocataires mandatés. L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’emploi indemnisés par le régime d’assurance chômage qui ont épuisé leurs droits et qui suivent une action de formation prescrite dans le cadre de leur PPAE, de continuer à percevoir une allocation, d’un montant identique à celui de leur allocation d’assurance chômage. Depuis 2006, l’AFF est uniquement attribuée aux demandeurs d’emploi qui entreprennent une action de formation qualifiante permettant d’accéder à un emploi pour lequel sont identifiées des difficultés de recrutement au niveau régional. Après une réactivation de ce dispositif dans le cadre du plan de relance de l’économie (en 2009 et 2010), sous forme d’AFDEF, ce dispositif n’est financé par le fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008. L’extinction de ces anciennes cohortes entraîne une réduction progressive des crédits : 10 M€ en 2014 (comme en 2013 contre 17 M€ en LFI 2012). ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’AFF en 2014 passeront 360 jours en moyenne dans le dispositif, soit 1 265 allocataires mandatés. L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’emploi indemnisés par le régime d’assurance chômage qui ont épuisé leurs droits et qui suivent une action de formation prescrite dans le cadre de leur PPAE, de continuer à percevoir une allocation, d’un montant identique à celui de leur allocation d’assurance chômage. Depuis 2006, l’AFF est uniquement attribuée aux demandeurs d’emploi qui entreprennent une action de formation qualifiante permettant d’accéder à un emploi pour lequel sont identifiées des difficultés de recrutement au niveau régional. Après une réactivation de ce dispositif dans le cadre du plan de relance de l’économie (en 2009 et 2010), sous forme d’AFDEF, ce dispositif n’est financé par le fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008. L’extinction de ces anciennes cohortes entraîne une réduction progressive des crédits : 10 M€ en 2014 (comme en 2013 contre 17 M€ en LFI 2012).
+
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p042-t419 pages=42 -->
 | ASS-ACCRE | PLF 2014 |
@@ -1273,7 +1277,9 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 | Montants des allocations (3) = (1) x (2) x 365 | 42,2 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’ASS-ACCRE en 2014 passeront 349 jours en moyenne dans le dispositif, soit 7 500  allocataires mandatés. L’ASS-ACCRE permet aux bénéficiaires de l'ASS créateurs ou repreneurs d'entreprise bénéficiaires du dispositif ACCRE de continuer à percevoir leur allocation pendant une période de 12 mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois). Environ 7 164 personnes pourraient bénéficier de cette mesure en 2014, pour un coût de 42,2 M€. ● (E) Intéressement ASS
+Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’ASS-ACCRE en 2014 passeront 349 jours en moyenne dans le dispositif, soit 7 500  allocataires mandatés. L’ASS-ACCRE permet aux bénéficiaires de l'ASS créateurs ou repreneurs d'entreprise bénéficiaires du dispositif ACCRE de continuer à percevoir leur allocation pendant une période de 12 mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois). Environ 7 164 personnes pourraient bénéficier de cette mesure en 2014, pour un coût de 42,2 M€.
+
+- (E) Intéressement ASS
 
 <!-- tableau id=p042-t637 pages=42 -->
 | Intéressement ASS | PLF 2014 |
@@ -1288,7 +1294,7 @@ Les effectifs (nombre d’allocataires mandatés) (1), le taux journalier moyen 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 43 -->
 
-#### ● (F) Allocation fonds intermittents
+#### (F) Allocation fonds intermittents
 
 <!-- tableau id=p043-t156 pages=43 -->
 ● (F) Allocation fonds intermittents
@@ -1315,7 +1321,7 @@ Le taux journalier moyen (2) et (4) ainsi que le montant total versé au titre d
 
 #### 2- ALLOCATION EN FAVEUR DES DEMANDEURS D’EMPLOI EN FORMATION (AFDEF) ET RÉMUNÉRATION DE FIN DE FORMATION (R2F)
 
-#### ● L’allocation en faveur des demandeurs d’emploi en formation (AFDEF)
+- L’allocation en faveur des demandeurs d’emploi en formation (AFDEF)
 
 Une allocation en faveur des demandeurs d’emploi en formation (AFDEF) a été créé à titre provisoire pour les formations prescrites en 2009 et en 2010. Cette allocation, qui répond aux mêmes conditions d’octroi que l’ancienne AFF (dont les restes à payer des dernières cohortes sont financés par le fonds de solidarité - cf. supra), est attribuée et versée par Pôle emploi. En application de l’accord État-Fonds Unique de Péréquation (FUP) du 21 avril 2009 sur la mise en œuvre d’un dispositif exceptionnel de formation professionnelle en faveur du maintien de l’emploi et du développement des compétences et après reconduction de celui-ci en 2010 (accord du 15 mars 2010), l’AFDEF a été financée à parité jusqu’au plafond de 160 M€ par les partenaires sociaux.
 
@@ -1332,7 +1338,7 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 <!-- p. 44 -->
 <!-- entete-page: 44 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-#### ● La rémunération de fin de formation (R2F)
+#### La rémunération de fin de formation (R2F)
 
 L’État et les partenaires sociaux ont décidé en 2011 la mise en place d’une rémunération de fin de formation, versée aux demandeurs d’emploi inscrits dans une action de formation conventionnée par Pôle emploi et indemnisés au moment de leur entrée dans le parcours de formation au titre de l’allocation d’aide au retour à l’emploi (ARE), de l’allocation spécifique de reclassement (ASR) ou de l’allocation de transition professionnelle (ATP), lorsque la durée de leur formation excède celle de leur indemnisation. La R2F prend ainsi le relais de l’allocation d’assurance chômage pour assurer aux intéressés un revenu (652,02 euros par mois) jusqu’à la fin de leur formation. Reconduite pour un an lors du sommet social de janvier 2012, cette allocation est financée à parité par l’État et le FPSPP et versée par Pôle Emploi. Les financements apportés par le FPSPP au titre des cohortes 2011, 2012 et 2013 représentent 25 M€. La R2F permet par cohorte annuelle à  environ 35 000 demandeurs d’emploi en formation de bénéficier de ce soutien financier. Le gouvernement a décidé dans un environnement économique dégradé de maintenir ce dispositif en 2014. Cet effort financier sera accompagné par le FPSPP, qui mobilisera 60 M€ supplémentaires en 2014 sur l’ensemble des cohortes de R2F en cours et nouvelles. Il en résulte un coût pour l’État de 70,59 M€ en 2014 au titre de la R2F, auquel vient s’ajouter 0,17 M€ de frais de gestion exposés dans la partie dépense de fonctionnement, soit un coût total de 71,3 M€.
 
@@ -1365,7 +1371,7 @@ Cette dépense constitue un transfert aux ménages.
 
 #### 3- ALLOCATION EQUIVALENT RETRAITE (AER) 2009 ET 2010 ET ALLOCATION TRANSITOIRE DE SOLIDARITÉ (ATS)
 
-#### ● L’allocation équivalent retraite (AER)
+#### L’allocation équivalent retraite (AER)
 
 L’AER a été rétablie (les restes à payer des cohortes antérieures à cette réactivation sont financés par le fonds de solidarité - cf. supra) à titre exceptionnel en 2009, puis en 2010, afin de tenir compte des difficultés économiques subies par de nombreux demandeurs d’emploi ayant validé tous leurs trimestres au titre de l'assurance vieillesse mais ne pouvant percevoir leur pension de retraite, faute d'avoir 60 ans.
 
@@ -1394,7 +1400,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 
 Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs. Les bénéficiaires de l’AER 2010 en 2014 passeront 361 jours en moyenne dans le dispositif, soit 4 463 allocataires mandatés. Cette dépense constitue un transfert aux ménages.
 
-#### ● L’allocation transitoire de solidarité (ATS)
+#### L’allocation transitoire de solidarité (ATS)
 
 Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er janvier 2011. Toutefois, la loi du 9 novembre 2010 portant réforme des retraites prévoit (article 106) que les demandeurs d’emploi qui bénéficient au 31 décembre 2010 de l’AER continuent d’en bénéficier jusqu’au nouvel âge de la retraite. A ce titre, le décret du 2 novembre 2011 a instauré l’allocation transitoire de solidarité (ATS), à titre dérogatoire et ciblé, en faveur des demandeurs d’emplois nés en 1951, 1952 et 1953. La mise en place de ce dispositif (« ATS 2011 ») visait en effet à prendre en compte la situation des seules générations qui pouvaient espérer liquider leur retraite à taux plein à l’âge de 60 ans à l’expiration de leurs droits à l’ARE avant la réforme des retraites. En 2013, le Gouvernement a décidé d’élargir le champ de l’ATS. En effet, les conditions d’éligibilité de l’ATS instaurée en 2011 n’ont pas permis de prendre en compte la situation de certains demandeurs d’emploi. Tel est par exemple le cas des personnes licenciées et indemnisées au titre de l’allocation d’aide au retour à l’emploi (ARE) avant le 31 décembre 2010, ayant validé le nombre de trimestres nécessaire pour pouvoir bénéficier d’une retraite à taux plein et qui pensaient  percevoir l’AER à l’expiration de leur droit à l’assurance chômage jusqu’à ce qu’ils atteignent l’âge légal de départ à la retraite. Afin de remédier à ces situations, le Gouvernement a décidé, d’une part, de modifier les conditions de départ à la retraite pour les personnes ayant commencé à travailler tôt : tel est l’objet du décret du 2 juillet 2012 qui rétablit sous certaines conditions la possibilité d’un départ à la retraite à 60 ans pour ces personnes. Il a prévu, d’autre part, d’élargir les conditions d’accès à l’ATS. Tel est l’objet du décret du 4 mars 2013 instituant à titre exceptionnel une allocation transitoire de solidarité pour certains demandeurs d’emploi (« ATS 2013 »). La nouvelle ATS bénéficiera ainsi désormais aux demandeurs d’emploi nés entre le 1er janvier 1952 et le 31 décembre 1953 et remplissant les conditions suivantes :
 
@@ -1585,7 +1591,7 @@ L’établissement public d’insertion de la défense (EPIDE) organise et gère
 
 Un montant de 4 489,1 M€ en autorisations d’engagement et 4 145,3 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État au titre des dispositifs suivants :
 
-#### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 3 592,8 M€ en autorisation d’engagement et 3 269,2 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 3 592,8 M€ en autorisation d’engagement et 3 269,2 M€ en crédits de paiement :
 
 - les contrats uniques d’insertion (2 362,8 M€ en autorisations d’engagement et 1 943,6 M€ en crédits de paiement) ;
 
@@ -1636,7 +1642,7 @@ Au niveau régional, le préfet et les services de l’emploi disposent d’une 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 53 -->
 
-#### ● Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
+- Le contrat unique d’insertion du secteur non marchand : le contrat d’accompagnement dans l’emploi (CUI-CAE)
 
 Les crédits prévus en PLF 2014 s’élèvent à 2 198,3 M€ en autorisations d’engagement et 1 807,9 M€ en crédits de paiement, permettant de financer le coût des entrées de 2012 et 2013 ainsi que le coût des nouveaux flux d’entrées prévus pour 2014. Une nouvelle procédure de comptabilisation des engagements est mise en œuvre depuis le second semestre 2011. Il en résulte une comptabilité d’engagements pluriannuels pour les cohortes de bénéficiaires entrés dans le dispositif après le 1er juillet 2011.
 
@@ -1681,7 +1687,9 @@ CUI - CAE : coût en 2014 des entrées 2014 – AE ≠CP
 | 340 000 | 152 022 | 717,70€ | 115,74€ | 601,96€ | 10,6 | 8,5 % | 2 171 M€ | 1 004,8 M€ |
 <!-- /tableau -->
 
-Par ailleurs, afin de tenir compte des recrutements exceptionnels de contrats aidés réalisés par le ministère de l’éducation nationale, une provision de 27 M€ en autorisations d’engagement et en crédits de paiement est inscrite en PLF 2014. Son montant a été établi en référence au coût de la part employeur de 12 000 contrats aidés d’une durée de 6 mois. La réforme du financement des structures de l’insertion par l’activité économique (IAE) se traduira par une évolution du mode de financement des ateliers et chantiers d’insertion (ACI) au profit d’une aide au poste. Elle réduira donc les crédits au titre des CUI-CAE pour augmenter ceux de l’IAE. En nomenclature, cette dépense constitue un transfert aux collectivités territoriales et aux autres collectivités. ● Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
+Par ailleurs, afin de tenir compte des recrutements exceptionnels de contrats aidés réalisés par le ministère de l’éducation nationale, une provision de 27 M€ en autorisations d’engagement et en crédits de paiement est inscrite en PLF 2014. Son montant a été établi en référence au coût de la part employeur de 12 000 contrats aidés d’une durée de 6 mois. La réforme du financement des structures de l’insertion par l’activité économique (IAE) se traduira par une évolution du mode de financement des ateliers et chantiers d’insertion (ACI) au profit d’une aide au poste. Elle réduira donc les crédits au titre des CUI-CAE pour augmenter ceux de l’IAE. En nomenclature, cette dépense constitue un transfert aux collectivités territoriales et aux autres collectivités.
+
+- Le contrat unique d’insertion du secteur marchand : le contrat initiative emploi (CUI-CIE)
 
 Les crédits prévus en PLF 2014 s’élèvent à 164,5 M€ en autorisations d’engagement et 135,6 M€ en crédits de paiement, permettant de financer le coût des entrées de 2012 et de 2013 ainsi que le coût des nouveaux flux d’entrées en 2014. Le coût en 2014 des entrées de 2012 est estimé à 1,5 M€ en crédits de paiement.
 
@@ -1788,7 +1796,9 @@ En outre, afin d’assurer l’accompagnement du dispositif, et notamment des b�
 
 #### 3 - LES DISPOSITIFS EMPLOI SPÉCIFIQUES À L’OUTRE-MER
 
-Dans le cadre du PLF 2014, les crédits prévus au titre des contrats aidés d’outre-mer s’élèvent à 34,4 M€ en autorisations d’engagement et en crédits de paiement. ● Le contrat d’accès à l’emploi (CAE DOM)
+Dans le cadre du PLF 2014, les crédits prévus au titre des contrats aidés d’outre-mer s’élèvent à 34,4 M€ en autorisations d’engagement et en crédits de paiement.
+
+- Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer de bénéficier en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. Depuis le 1er janvier 2011, le contrat unique d’insertion dans sa version marchande prend la forme d’un CAE-DOM dans les départements et collectivités d’outre-mer.
 
@@ -1807,7 +1817,7 @@ CAE-DOM
 
 En nomenclature, ces dépenses constituent un transfert aux entreprises.
 
-#### ● Le contrat emploi-solidarité (CES)
+#### Le contrat emploi-solidarité (CES)
 
 Deux ordonnances du 24 novembre 2011 ont étendu et adapté le RSA et le contrat unique d’insertion (CUI) au département de Mayotte. Le contrat emploi-solidarité en vigueur à Mayotte où il subsistait jusqu’en mars 2012, en vertu de l’article L.322-1 du code du travail applicable à cette collectivité, est remplacé progressivement par le contrat d’accompagnement dans l’emploi (CUI-CAE). Les crédits prévus en PLF 2014, s’élèvent à 10 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits sont destinés à couvrir les contrats en cours.
 
@@ -1819,7 +1829,9 @@ Contrat emploi-solidarité (CES)
 | 3 337 | 249,69€ | 10 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-consolidé (CEC)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-consolidé (CEC)
 
 Ce contrat en vigueur à Mayotte où il subsistait jusqu’en mars 2012, en vertu de l’article L.322-1 du code du travail applicable à cette collectivité, est remplacé progressivement par le contrat d’accompagnement dans l’emploi (CUI-CAE). Les crédits prévus en PLF 2014 s’élèvent, à 0,89 M€ en autorisations d’engagement et en crédits de paiement pour couvrir les contrats en cours.
 
@@ -1831,7 +1843,9 @@ Contrat emploi-consolidé (CEC)
 | 158 | 468,70€ | 0,89 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat d’insertion par l’activité (CIA)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat d’insertion par l’activité (CIA)
 
 Le CIA est prévu à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux bénéficiaires du RSA avec une aide de l’État. Les CIA peuvent être prescrits par les services du conseil général ou, par délégation, par Pôle emploi ou tout autre organisme désigné par le département.
 
@@ -1848,13 +1862,17 @@ Contrat d’insertion par l’activité (CIA)
 | 1 905 | 156,19€ | 3,57 M€ |
 <!-- /tableau -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le congé de solidarité
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
-Le congé de solidarité a été mis en place par l’article 15 de la loi n°2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifiée par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Le congé de solidarité est supprimé pour les nouvelles entrées depuis le 1er janvier 2008, ce qui explique la baisse tendancielle de cette dotation. Les entrées antérieures à cette date concernent les départements de Martinique, Guadeloupe et l’Ile de la Réunion. Le PLF 2014, prévoit 5,28 M€ en autorisations d’engagement et en crédits de paiement au titre du financement de ce dispositif. En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le stage de formation et d’insertion professionnelle (SFIP)
+- Le congé de solidarité
+
+Le congé de solidarité a été mis en place par l’article 15 de la loi n°2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifiée par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Le congé de solidarité est supprimé pour les nouvelles entrées depuis le 1er janvier 2008, ce qui explique la baisse tendancielle de cette dotation. Les entrées antérieures à cette date concernent les départements de Martinique, Guadeloupe et l’Ile de la Réunion. Le PLF 2014, prévoit 5,28 M€ en autorisations d’engagement et en crédits de paiement au titre du financement de ce dispositif. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP remplace, uniquement à Saint-Pierre-et-Miquelon, le stage d’insertion et de formation à l’emploi (SIFE entrée individuelle ou collective), dispositif de formation pour les publics éloignés de l’emploi, supprimé par l’article 43 de la loi n°2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. Le maintien d’un dispositif de formation pris en charge par l’État dans cette collectivité était indispensable en l’absence de conseil régional compétent en matière de formation professionnelle. Les crédits prévus en PLF 2014 s’élèvent à 0,14 M€ en autorisations d’engagement et en crédits de paiement. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
-#### ● Les chantiers de développement local (CDL)
+#### Les chantiers de développement local (CDL)
 
 Les CDL dont l’objet est précisé par une circulaire du ministère du travail en date du 15 juillet 1991, concernent Mayotte. Les crédits prévus en PLF 2014 s’élèvent, comme en 2013, à 2,04 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1904,26 +1922,26 @@ Dans le cadre du PLF 2014, l’État mobilise 304,8 M€ en autorisations d’en
 
 - la garantie jeunes (30 M€ en autorisations d’engagement et en crédits de paiement). En plus des dispositifs précités, le programme 102 porte également les mesures suivantes en faveur des jeunes sur l’action 2 :
 
-- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense
-
-(EPIDe) à hauteur de 45,0 M€ en autorisations d’engagement et en crédits de paiement, présenté au niveau des dépenses de fonctionnement ;
+- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense (EPIDe) à hauteur de 45,0 M€ en autorisations d’engagement et en crédits de paiement, présenté au niveau des dépenses de fonctionnement ;
 
 - les emplois d’avenir et les mesures liées à leur accompagnement représentant 1 215,8 M€ en autorisations d’engagement et 1 291,2 M€ en crédits de paiement, présentés au niveau de la sous action 1.
 
-#### ● Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
+- Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
 
 Le réseau des missions locales et des permanences d'accueil, d'information et d'orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du contrat d’insertion dans la vie sociale (CIVIS). Outre l’accompagnement vers l’emploi de l’ensemble des jeunes en demande d’insertion (720 000 en moyenne), ces structures ont pour objectif l’entrée de 160 000 nouveaux jeunes en CIVIS, dont 50 % doivent être de niveau infra V et V sans diplôme. Les crédits prévus en PLF 2014 s’élèvent à 178,80 M€ en autorisations d’engagement et en crédits de paiement pour 466 structures. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-#### ● Allocation aux bénéficiaires d’un contrat d'insertion dans la vie sociale (CIVIS)
+- Allocation aux bénéficiaires d’un contrat d'insertion dans la vie sociale (CIVIS)
 
 Cette allocation est versée au jeune inscrit dans un parcours d’insertion prévu par le CIVIS pendant les périodes durant lesquelles il ne perçoit ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation. L’allocation ne peut excéder 450 € par mois et 1 800 € par an.
 
 Le PLF 2014 repose sur une hypothèse de 135 000 bénéficiaires du CIVIS en 2014 et d’un montant moyen de 370 € par an. Le total de crédits prévus en PLF 2014 au titre de cette allocation est donc de 50 M€ en autorisations d’engagement et en crédits de paiement, en reconduction par rapport à 2013.
 
-En nomenclature, cette dépense constitue un transfert aux ménages. ● Le fonds d’insertion professionnelle des jeunes (FIPJ) et les mesures d’accompagnement
+En nomenclature, cette dépense constitue un transfert aux ménages.
+
+- Le fonds d’insertion professionnelle des jeunes (FIPJ) et les mesures d’accompagnement
 
 Le FIPJ est destiné à financer des actions complémentaires à l’accompagnement personnalisé et renforcé des jeunes confrontés à des obstacles multiples qui peuvent être des freins à leur insertion professionnelle. Les principales actions financées par ce fonds sont les suivantes :
 
@@ -1946,7 +1964,7 @@ Cette dépense constitue un transfert aux autres collectivités.
 <!-- p. 61 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 61 -->
 
-#### ● La garantie jeunes
+#### La garantie jeunes
 
 La « garantie jeunes » a pour objet d’amener les jeunes de 18 à 25 ans révolus en situation de grande précarité qui ne sont ni étudiants, ni en emploi, ni en formation, à l’autonomie par l’organisation d’un parcours intensif individuel et collectif visant un accès à de premières expériences professionnelles et de formation, avec l’appui d’une garantie de ressources.
 
@@ -1988,13 +2006,15 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- p. 62 -->
 <!-- entete-page: 62 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-#### ● La subvention d’accompagnement et de développement versée aux entreprises adaptées
+- La subvention d’accompagnement et de développement versée aux entreprises adaptées
 
 La subvention spécifique versée aux entreprises adaptées a été instituée par la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle a pour vocation de compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées à efficience réduite. Elle est complémentaire à l’aide au poste.
 
 Un montant de 40 M€ en autorisations d’engagement et en crédits de paiement est prévu au titre de la subvention d’accompagnement et de développement versée aux entreprises adaptées.
 
-Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités. ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
+
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2042,7 +2062,7 @@ La réforme du secteur, en cours d’élaboration, prévoit d’harmoniser le fi
 
 #### 4- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’AIDE SOCIALE
 
-#### ● Les exonérations de cotisations sociales pour les structures agréées
+- Les exonérations de cotisations sociales pour les structures agréées
 
 Les structures agréées au titre de l’aide sociale bénéficient d’une exonération de la totalité des cotisations patronales de sécurité sociale soit sur une base forfaitaire de 40 % du SMIC, soit sur la rémunération réelle inférieure au SMIC. Les éléments de justification au premier euro des crédits prévus en PLF 2014, en autorisations d’engagement et en crédits de paiement, sont les suivants :
 
@@ -3568,7 +3588,7 @@ Les crédits à destination des mesures d’âge permettent le financement :
 
 - des conventions de cessation d’activité de certains travailleurs salariés (CATS). En nomenclature, ces dépenses constituent un transfert aux ménages et aux entreprises.
 
-#### ● Les allocations spéciales du fonds national de l’emploi (ASFNE)
+- Les allocations spéciales du fonds national de l’emploi (ASFNE)
 
 Les ASFNE sont des mesures de retraite anticipée octroyées essentiellement dans le cadre des plans sociaux. Elles permettent à leurs bénéficiaires de percevoir environ 65 % de leur salaire brut antérieur (sur 12 mois et jusqu’au plafond de la Sécurité sociale) jusqu’à leur retraite. Elles sont ouvertes aux salariés de plus de 57 ans, voire 56 ans à titre dérogatoire (entreprises en liquidation, salariés peu qualifiés). Le financement est assuré par une participation de l’UNEDIC, de l’État, du salarié et de son employeur. La mesure est gérée par Pôle emploi. L’instruction DGEFP n° 200/29 du 19 décembre 2007 a rappelé le caractère exceptionnel du recours à ce dispositif qui a vu le nombre d’entrées en 2010 réduit à 1 215 personnes (contre 2 182 en 2009). Enfin, un amendement à la loi de finances pour 2012 a définitivement supprimé toute nouvelle entrée dans le dispositif qui est donc en voie d’extinction.
 
@@ -3603,7 +3623,7 @@ Les effectifs (nombre d’allocataires mandatés) (1), le taux journalier moyen 
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-#### ● Les conventions de cessation d’activité de certains travailleurs salariés (CATS)
+- Les conventions de cessation d’activité de certains travailleurs salariés (CATS)
 
 Les CATS ont été mises en place par décret du 9 février 2000. Leurs bénéficiaires perçoivent une allocation de cessation d'activité égale au minimum à 65 % de leur salaire brut antérieur et bénéficient de surcroît d’une protection sociale jusqu'à leur retraite. Le dispositif est ouvert si un accord professionnel national sur la cessation d’activité (accord de branche) a été signé. Depuis 2005, dans le cadre de la politique tendant à restreindre les dispositifs de préretraites, aucun nouvel accord national professionnel ne peut être conclu. Toutefois, les entreprises peuvent continuer à conclure des accords dans le cadre des accords nationaux existants. L'État peut, dans certains cas, participer au financement des allocations et prendre en charge les cotisations obligatoires de retraite complémentaire pour les salariés âgés de plus de 57 ans ayant travaillé pendant plus de 15 ans dans des conditions particulières de pénibilité ou ayant été reconnus travailleurs handicapés. L’accord de branche ou d’entreprise doit prévoir des engagements sur la fixation de la durée du travail à 35 heures et sur des dispositions relatives à la gestion prévisionnelle des emplois et compétences. L’assiette de prise en charge de l’État ne peut excéder 65 % du salaire brut antérieur. Le taux de prise en charge par l’État est variable selon l’âge du bénéficiaire. Le taux moyen de prise en charge est de 46,8 %.
 
@@ -3639,7 +3659,7 @@ Les actions de reclassement des salariés regroupent :
 
 l’activité partielle ; la dotation globale de restructuration et l’allocation temporaire dégressive (ATD) ; le contrat de sécurisation professionnelle (CSP) ; l’exonération de cotisations sociales en bassins d’emplois à redynamiser ; l’exonération de cotisations sociales en zone de restructuration de la défense.
 
-#### ● L’activité partielle
+#### L’activité partielle
 
 L’activité partielle est une aide aux entreprises en cas de retournement brutal de la conjoncture économique ou lors de difficultés exceptionnelles liées à des fermetures pour travaux ou intempéries. Une allocation spécifique (article L. 351-25 du code du travail) est avancée par l’entreprise aux salariés et remboursée par l’État. L’accord national interprofessionnel du 11 janvier 2013 puis la loi de sécurisation de l’emploi du 14 juin 2013 ont induit un certain nombre de modifications du dispositif :
 
@@ -3648,7 +3668,7 @@ la création d’un dispositif unique d’indemnisation par la fusion des régim
 <!-- p. 111 -->
 <!-- entete-page: PLF 2014 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 111 -->
 
-#### ● La dotation globale de restructuration et l’allocation temporaire dégressive (ATD)
+- La dotation globale de restructuration et l’allocation temporaire dégressive (ATD)
 
 La dotation globale de restructuration permet de prévenir les conséquences sociales des restructurations d’entreprises en favorisant le reclassement des salariés dont le licenciement n’a pu être évité. Cette dotation globale est déconcentrée au niveau départemental à hauteur de 23,5 M€ pour permettre une gestion au plus près du terrain et concerne les conventions de formation et d’adaptation du FNE. Par ailleurs, une dotation de 8 M€ assure le financement des cellules d’appui à la sécurisation professionnelle (CASP). Complétant l’offre de service du contrat de sécurisation professionnel (CSP), cette prestation, intervenant en amont des licenciements économiques, est exclusivement destinée aux entreprises de plus de 50 salariés en redressement ou liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés dans le cadre d’un PSE. Ces salariés, dont le licenciement pour motif économique est envisagé, bénéficient le plus en amont possible d’un appui administratif voire psychologique et se voient aider à initier leur projet professionnel dès l’annonce du plan de sauvegarde de l’entreprise (PSE), sans attendre leur licenciement effectif. L’État rembourse à Pôle emploi le montant de la rémunération forfaitaire fixée par le prestataire, pour chaque bénéficiaire de cette prestation.
 
@@ -3668,7 +3688,7 @@ Les crédits prévus en PLF 2014 pour ces deux mesures s’élèvent à 31,5 M�
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-#### ● Le contrat de sécurisation professionnelle (CSP)
+#### Le contrat de sécurisation professionnelle (CSP)
 
 Le contrat de sécurisation professionnelle, qui a pris le relais de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP) depuis  2011, est un dispositif d’accompagnement visant à favoriser le reclassement professionnel des salariés des entreprises de moins de mille salariés, licenciés pour motif économique. Il s'adresse aux salariés qui disposent des droits suffisants pour prétendre à l’allocation de retour à l’emploi (ARE) dont le licenciement économique est envisagé dans une entreprise non soumise à l'obligation de proposer un congé de reclassement. En cas de défaut de proposition de l’employeur, Pôle emploi peut proposer le CSP au salarié qui vient s’inscrire comme demandeur d’emploi. Le CSP, d'une durée maximale de 12 mois, a pour objet le suivi d'un parcours de sécurisation professionnelle pouvant comprendre des mesures d'accompagnement, des périodes de formation et des périodes de travail au sein d'entreprises ou d'organismes publics.
 
@@ -3693,14 +3713,14 @@ l’employeur, qui contribue au financement de l’allocation de sécurisation p
 
 Le coût prévisionnel pour l’État en 2014 est de 120 M€ en autorisations d’engagement et en crédits de paiement. Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
-#### ● L’exonération de cotisations sociales en bassins d’emploi à redynamiser
+- L’exonération de cotisations sociales en bassins d’emploi à redynamiser
 
 L’exonération de cotisations sociales dont bénéficient les employeurs des bassins d’emploi à redynamiser a été créée par l’article 130 de la loi de finances rectificative pour 2006 et vise à relancer l’activité sur ces territoires, marqués par un fort taux de chômage et une déperdition de population et d’emplois. Le dispositif concerne actuellement deux bassins d’emplois (Champagne Ardennes et Midi Pyrénées). Sont exonérées les cotisations patronales d’assurances sociales et d’allocations familiales, le FNAL et le versement transport dans la limite du produit du nombre d’heures rémunérées par le montant du SMIC majoré de 40 %. La loi de finances pour 2012 a prolongé le bénéfice de cette exonération aux implantations réalisées jusqu’au 31 décembre 2013. Par conséquent, à compter de 2014, seul le stock de bénéficiaires continuera à bénéficier de cette exonération. En PLF pour 2014, un montant de 17,1 M€ est prévu en autorisations d’engagement et en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2014 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 113 -->
 
-#### ● L’exonération de cotisations sociales en zone de restructuration de la défense
+- L’exonération de cotisations sociales en zone de restructuration de la défense
 
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales. Les ZRD se répartissent en deux catégories selon le degré de difficulté économique que pourraient rencontrer des territoires concernés par le départ de certaines installations militaires. L’exonération sociale s’applique : 1. dans les ZRD de première catégorie où sont classés les territoires les plus affectés par la réorganisation militaire, définis au 1° du 3 ter de l’article 42 de la loi du 4 février 1995 modifiée. Il s’agit des territoires subissant la perte d’au moins cinquante emplois directs du fait de la réorganisation des unités militaires et couverts par un contrat de redynamisation de site de défense. Ces territoires doivent en outre répondre à divers critères :
 
@@ -3772,7 +3792,9 @@ Les crédits de l’action « Amélioration de l’insertion dans l’emploi par
 | › Crédits de paiement | 6 770 000 | 6 770 000 |
 <!-- /tableau -->
 
-Afin de réduire les inégalités dans l’accès à la formation et à la qualification, l’État finance la validation des acquis de l’expérience (VAE). ● La validation des acquis de l’expérience (VAE)
+Afin de réduire les inégalités dans l’accès à la formation et à la qualification, l’État finance la validation des acquis de l’expérience (VAE).
+
+- La validation des acquis de l’expérience (VAE)
 
 La validation des acquis de l’expérience, instituée par la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale, permet à toute personne de faire valider les acquis de son expérience en vue de l’obtention d’un diplôme ou d’un titre.
 
@@ -3836,7 +3858,9 @@ Clé de lecture du tableau : les crédits prévus pour 2014 devraient permettre 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2014 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 117 -->
 
-Ce besoin de financement nécessite une dotation de 1 401 M€ en autorisations d’engagement et crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Les contrats de professionnalisation
+Ce besoin de financement nécessite une dotation de 1 401 M€ en autorisations d’engagement et crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
+
+- Les contrats de professionnalisation
 
 Les contrats de professionnalisation ont été créés par la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social. Ils permettent à leurs bénéficiaires d’acquérir une certification par l’alternance de périodes de formation et d’activité professionnelle, et de favoriser ainsi leur insertion sur le marché du travail.
 
@@ -3858,7 +3882,9 @@ EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 | 2014 | 167 968 |
 <!-- /tableau -->
 
-Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Le PACTE (parcours d’accès aux carrières des fonctions publiques territoriale, hospitalière et de l'État)
+Cette dépense constitue, en nomenclature, un transfert aux entreprises.
+
+- Le PACTE (parcours d’accès aux carrières des fonctions publiques territoriale, hospitalière et de l'État)
 
 Le PACTE a été créé par l’ordonnance n° 2005-901 du 2 août 2005 relative aux conditions d'âge dans la fonction publique et instituant un nouveau parcours d'accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière et de la fonction publique de l'État.
 
@@ -3901,13 +3927,15 @@ La rémunération moyenne prise en charge par l’État est de 1 129€ par an e
 
 - 138 M€ en AE et en CP pour la rémunération des actions qualifiantes.
 
-Cette dépense constitue, en nomenclature, un transfert aux ménages. ● Subventions à divers organismes
+Cette dépense constitue, en nomenclature, un transfert aux ménages.
+
+- Subventions à divers organismes
 
 Une partie des crédits des contrats de projets État - Régions (CPER) concourent au subventionnement d’associations, pour un montant de 22,82 M€ en autorisations d’engagement et en crédits de paiement. Ils permettent notamment de financer les Centres d’animation et de ressources de l'information sur la formation (CARIF) et les Observatoires régionaux de l'emploi et de la formation (OREF). Ces crédits font l’objet d’une gestion déconcentrée.
 
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
-#### ● Les actions adaptées aux besoins des personnes illettrées et des personnes sous main de justice
+- Les actions adaptées aux besoins des personnes illettrées et des personnes sous main de justice
 
 Ces actions ont pour objectif la pré-qualification ou la qualification des détenus en vue de favoriser leur réinsertion. La justification des crédits demandés au titre de ce dispositif est la suivante :
 
@@ -3926,11 +3954,11 @@ En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres
 <!-- p. 119 -->
 <!-- entete-page: PLF 2014 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 119 -->
 
-#### ● L’aide à la mobilité des jeunes
+#### L’aide à la mobilité des jeunes
 
 Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire. Les crédits prévus à ce titre en 2014 s’élèvent à 0,85 M€ en autorisations d’engagement et en crédits de paiement.. En nomenclature, l’ensemble de ces dépenses constitue un transfert aux autres collectivités.
 
-#### ● Groupement d’intérêt public Europe Éducation France Formation (« 2E2F »)
+- Groupement d’intérêt public Europe Éducation France Formation (« 2E2F »)
 
 La subvention de fonctionnement allouée à cet organisme, auparavant dénommé « Agence Socrate – Leonardo da Vinci », s’élève au titre du PLF 2014 à 0,36 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4027,7 +4055,7 @@ Ces dispositifs correspondent à la compensation des exonérations de cotisation
 
 Les crédits prévus pour la compensation de ces exonérations de cotisations patronales de sécurité sociale reposent sur les prévisions des régimes de sécurité sociale.
 
-#### ● L'exonération de cotisations patronales à l’embauche du 2ème au 50ème salarié dans les zones de revitalisation rurale (ZRR)
+- L'exonération de cotisations patronales à l’embauche du 2ème au 50ème salarié dans les zones de revitalisation rurale (ZRR)
 
 Cette exonération, instituée par la loi n°96-987 du 14 novembre 1996, est d’une durée de 12 mois et porte sur les cotisations dues sur la fraction de la rémunération n’excédant pas 1,5 fois le montant du SMIC. Depuis 2008, l’exonération est dégressive entre 1,5 et 2,4 SMIC, et les cotisations d’accident du travail et de maladie professionnelle (AT-MP) ne sont plus exonérées.
 
@@ -4035,7 +4063,7 @@ Cette exonération, instituée par la loi n°96-987 du 14 novembre 1996, est d�
 
 Cette dépense constitue un transfert aux entreprises.
 
-#### ● L'exonération de cotisations patronales liée aux organismes d’intérêt général situés dans les zones de revitalisation rurale (ZRR)
+- L'exonération de cotisations patronales liée aux organismes d’intérêt général situés dans les zones de revitalisation rurale (ZRR)
 
 Cette exonération a été créée par la loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux (art. 15 et 16). Elle a été fermée aux nouvelles embauches en loi de financement de la Sécurité sociale pour 2008.
 
@@ -4048,7 +4076,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 <!-- p. 122 -->
 <!-- entete-page: 122 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-#### ● L'exonération applicable aux gains et rémunérations des correspondants locaux de presse
+- L'exonération applicable aux gains et rémunérations des correspondants locaux de presse
 
 Cette exonération créée par la loi du 27 janvier 1993 couvre la moitié des cotisations d’assurance maladie et vieillesse. Crédits prévus en PLF pour 2014 : 0,09 M€ en autorisations d’engagement et en crédit de paiement.
 
@@ -4075,7 +4103,7 @@ Les crédits prévus, soit 125,5 M€ en autorisations d’engagement et 113,61 
 
 - l’exonération liée au régime social des micro-entreprises.
 
-#### ● Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
+- Le nouvel accompagnement pour la création et la reprise d’entreprise (NACRE)
 
 Ce dispositif d’aide en faveur des personnes sans emploi ou rencontrant des difficultés d’insertion durable dans l’emploi vise à accompagner les créateurs dans la durée tout au long des phases clefs de la création de leur entreprise :
 
@@ -4088,7 +4116,7 @@ Ce dispositif d’aide en faveur des personnes sans emploi ou rencontrant des di
 <!-- p. 123 -->
 <!-- entete-page: PLF 2014 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 123 -->
 
-#### ● Le fonds de cohésion sociale
+#### Le fonds de cohésion sociale
 
 Le fonds accorde une garantie bancaire à des personnes physiques ou morales (entreprises portées par des publics en difficulté, structures d’insertion par l’activité économique, associations employeurs de contrats aidés…). Les crédits prévus en PLF 2014 s’élèvent à 24 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4108,7 +4136,7 @@ Le fonds accorde une garantie bancaire à des personnes physiques ou morales (en
 
 - 2 M€ au titre de la garantie des microcrédits sociaux. Ces dépenses constituent un transfert aux entreprises.
 
-#### ● L’exonération liée au régime social des micro-entreprises
+#### L’exonération liée au régime social des micro-entreprises
 
 Le dispositif concerne les entreprises affichant un chiffre d'affaires inférieur à 81 500 euros en activité commerciale et à 32 600 euros en prestation de services (régime de l’auto-entrepreneur). Il consiste en un règlement libératoire des cotisations et contributions de sécurité sociale dues par les travailleurs indépendants, égal à un pourcentage de leurs chiffres d’affaires ou de leurs recettes réalisés le mois ou le trimestre précédent. Trois taux libératoires sont appliqués en fonction de l’activité (article 11 de la loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013) :
 
@@ -4122,7 +4150,7 @@ Le dispositif concerne les entreprises affichant un chiffre d'affaires inférieu
 
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 18,57 M€ en autorisations d’engagement et en crédits de paiement.
 
-#### ● Les conventions pour la promotion de l’emploi (CPE)
+#### Les conventions pour la promotion de l’emploi (CPE)
 
 Elles visent à soutenir la création d’un environnement favorable au développement :
 
@@ -4139,11 +4167,11 @@ Les bénéficiaires des interventions retenues sont en priorité les publics fra
 
 D'autres ressources publiques (DGCS, FSE, Caisse des dépôts et consignations) ou privées peuvent cofinancer les projets. Les crédits prévus en PLF pour 2014 sont de 6,67 M€ en autorisations d’engagement et en crédits de paiement, dont 1,08 M€ constituent un transfert aux entreprises et 5,59 M€ un transfert aux autres collectivités.
 
-#### ● Les dispositifs locaux d’accompagnement (DLA)
+#### Les dispositifs locaux d’accompagnement (DLA)
 
 Les DLA sont des structures qui assurent des services d’accompagnement professionnel destinés à la consolidation technique et financière des employeurs associatifs et de l’insertion par l’activité économique. L’activité du DLA, délimitée dans sa durée, comporte cinq étapes : l’accueil, le diagnostic, l’élaboration d’un plan d’accompagnement, la mise en œuvre de l’accompagnement et le suivi de l’accompagnement. Les DLA font l’objet d’un partenariat financier entre de multiples acteurs : l’État, la Caisse des dépôts et consignations, le fonds social européen, les Conseils régionaux, les Conseils généraux, les communes et les structures intercommunales. Les crédits prévus en PLF pour 2014 s’établissent à 10,40 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités.
 
-#### ● Les crédits d’ingénierie et de conseil en promotion de l’emploi
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi
 
 Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études ou de conseils réalisées pour la délégation générale à l’emploi et à la formation professionnelle.
 
@@ -4151,7 +4179,7 @@ Les crédits prévus en PLF 2014 sont de 0,75 M€ en autorisations d’engageme
 
 Ces dépenses constituent un transfert aux entreprises.
 
-#### ● Les subventions de promotion de l’emploi
+#### Les subventions de promotion de l’emploi
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi.
 
@@ -4172,11 +4200,11 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 <!-- p. 125 -->
 <!-- entete-page: PLF 2014 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 125 -->
 
-#### ● Le projet initiative jeune (PIJ création)
+#### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ création bénéficie aux jeunes âgés de dix-huit à trente ans qui créent ou reprennent une entreprise dont le siège ou l’établissement principal se trouve dans un département d’outre-mer, à Saint-Barthélemy, à Saint Martin, Saint Pierre-et-Miquelon et Mayotte et dont ils assurent la direction effective. L’aide consiste en une aide financière en capital, exonérée de charges sociales et fiscales. Le montant maximum de l’aide est de 7 317€. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet). L’aide est effectuée en deux ou trois versements espacés d’au moins 6 mois, à compter de la création ou de la reprise effective de l’entreprise. Le premier versement ne peut pas dépasser 80 % de l’aide accordée. Une partie de l’aide, dans la limite maximale de 15 % de cette dernière, peut être consacrée au financement d’heures de conseil ou d’accompagnement et de formation à la gestion. Dans le cadre du PLF pour 2014, il est prévu d’allouer 1,5 M€ en autorisations d’engagement et en crédits de paiement à ce dispositif. Ces dépenses constituent un transfert aux autres collectivités ● Les primes à la création d’emploi Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon, Saint Barthélémy et Saint Martin,, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650€ avec des versements dégressifs sur dix ans. Les crédits prévus en PLF 2014 s’élèvent à 0,68 M€ en autorisations d’engagement et en crédits de paiement. Ces dépenses constituent  un transfert aux entreprises et aux autres collectivités.
 
-#### ● Les primes à la création d’emploi des jeunes de Mayotte (PEJ)
+- Les primes à la création d’emploi des jeunes de Mayotte (PEJ)
 
 Créée par la loi du 21 juillet 2003 de programme pour l’outre-mer, la prime à la création d’emploi des jeunes de Mayotte vise à encourager la création d’emploi au bénéfice des jeunes dans le secteur marchand. Cette prime est accordée par le représentant de l'Etat à l'occasion du recrutement d'une jeune âgé de seize à vingt-cinq ans révolus, demandeur d'emploi inscrit auprès du service chargé de l'emploi, embauché sous contrat de travail à durée indéterminée à temps complet sur la base de la durée légale du travail et permettant une création nette d'emploi par rapport à l'effectif moyen de l'année civile précédente. L'aide est versée pendant trois ans au plus, le cas échéant, de façon dégressive. La prime est versée aux entreprises dont le siège social et l'établissement principal sont situés à Mayotte qui n'ont procédé à aucun licenciement pour cause économique depuis au moins un an, qui sont à jour du versement de leurs cotisations et contributions sociales, et à condition que le salarié n'ait pas travaillé chez l'employeur dans les douze mois précédant cette embauche, sauf s'il était titulaire d'un contrat à durée déterminée. Les crédits prévus en PLF 2014 s’élèvent à 0,14 M€ en autorisations d’engagement et en crédits de paiement. Ces dépenses constituent  un transfert aux entreprises et aux autres collectivités.
 

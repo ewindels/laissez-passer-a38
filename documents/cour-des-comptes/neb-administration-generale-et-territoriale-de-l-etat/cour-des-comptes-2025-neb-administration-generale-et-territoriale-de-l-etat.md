@@ -120,7 +120,7 @@ En revanche, les crédits de paiement inscrits en LFI 2025 à hauteur de 4947,93
 
 ###### Graphique n° 1 : crédits prévus en LFI et consommés – 2023/2025
 
-###### – Mission Administration générale et territoriale de l’État (AGTE)
+- Mission Administration générale et territoriale de l’État (AGTE)
 
 Source : Cour des comptes
 

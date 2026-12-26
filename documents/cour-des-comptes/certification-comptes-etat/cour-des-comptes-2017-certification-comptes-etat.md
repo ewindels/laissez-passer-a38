@@ -88,8 +88,6 @@ Enfin, le projet est soumis, pour adoption, à la chambre du conseil où siègen
 
 Ne prennent pas part aux délibérations des formations collégiales, quelles qu’elles soient, les magistrats tenus de s’abstenir en raison des fonctions qu’ils exercent ou ont exercées ou pour tout autre motif déontologique.
 
-⁂
-
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Ils sont diffusés par La Documentation Française.
 
 <!-- p. 7 -->
@@ -205,8 +203,6 @@ Aux termes de l’article 31 de la LOLF, la responsabilité de la tenue de la co
 Les états financiers de l’exercice clos sont préparés par le comptable centralisateur des comptes de l’État en application des articles 86 et 169 du décret précité et de l’arrêté du 10 mars 2014, puis arrêtés par le ministre chargé des comptes publics. Ils sont présentés dans un document intitulé « Compte général de l’État » qui comprend (cf. annexes, § A.) un bilan, un compte de résultat, un tableau des flux de trésorerie, un tableau des engagements hors bilan et une annexe qui fournit les informations utiles à la compréhension et à l’interprétation des états précités.
 
 Le compte général de l’État est accompagné d’un rapport de présentation, qui expose les faits marquants de l’exercice et analyse les comptes de manière synthétique, d’un rapport sur le contrôle interne comptable, qui s’attache à décrire les actions réalisées au cours de l’exercice pour renforcer la maîtrise des risques financiers, et d’une plaquette de communication financière, qui présente les comptes en quatre pages. Ces documents sont joints, avec le présent acte de certification, au projet de loi de règlement pour l’exercice écoulé. Ils contribuent à informer l’opinion et le Parlement sur le patrimoine et la situation financière de l’État.
-
-⁂
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->

@@ -1319,9 +1319,7 @@ Source : Cour des comptes d’après RPROG, Tome II du Voies et moyens, RAP et P
 
 Le programme 163 – Jeunesse et vie associative compte onze dépenses fiscales, dont deux sont non chiffrées, pour un montant de 3 364 M€ (3 223 M€ en 2021) représentant plus de cinq fois les crédits ouverts sur le programme. Ces dépenses fiscales peuvent être réparties en deux catégories :
 
-- d’une part, des réductions au titre de l’impôt sur le revenu (IR), de l’impôt sur les sociétés
-
-(IS), de l’impôt sur la fortune immobilière (IFI), et des droits d’enregistrement et de timbre (ou « droits de mutation ») accordées par l’État, au titre des dons de particuliers et du mécénat des entreprises ;
+- d’une part, des réductions au titre de l’impôt sur le revenu (IR), de l’impôt sur les sociétés (IS), de l’impôt sur la fortune immobilière (IFI), et des droits d’enregistrement et de timbre (ou « droits de mutation ») accordées par l’État, au titre des dons de particuliers et du mécénat des entreprises ;
 
 - d’autre part, des mesures d’exonération et d’allègement d’impôts au profit des donateurs aux associations (impôt sur les sociétés, TVA).
 

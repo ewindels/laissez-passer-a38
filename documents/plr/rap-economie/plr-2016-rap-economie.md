@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2714,7 +2720,8 @@ DÉPENSES D’INTERVENTION
 
 Le montant des dépenses d’intervention est de 84 602 € (en AE et en CP) détaillé comme suit :
 
-– 79 602 € en AE et en CP au titre de la contribution annuelle au fonctionnement du CEER (conseil des régulateurs de l’énergie) ; – 5 000 € en AE et en CP au titre de la contribution annuelle au fonctionnement du MEDREG (Association des régulateurs énergie de la zone méditerranée).
+- 79 602 € en AE et en CP au titre de la contribution annuelle au fonctionnement du CEER (conseil des régulateurs de l’énergie) ;
+- 5 000 € en AE et en CP au titre de la contribution annuelle au fonctionnement du MEDREG (Association des régulateurs énergie de la zone méditerranée).
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Développement des entreprises et du tourisme Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
@@ -4797,7 +4804,7 @@ Cette année encore, l’Insee s’est attaché à maintenir la qualité de la p
 
 Enfin, l’Insee s’est efforcé de remplir ses missions dans le respect des moyens votés par le Parlement.
 
-### • Le savoir-faire de l'Insee continue à s'affirmer par l'amélioration permanente des productions et le raccourcissement des délais de production lorsque celui-ci est possible sans perte de qualité.
+- Le savoir-faire de l'Insee continue à s'affirmer par l'amélioration permanente des productions et le raccourcissement des délais de production lorsque celui-ci est possible sans perte de qualité.
 
 Dans le domaine de la statistique d'entreprises, trois indicateurs conjoncturels essentiels ont été produits cette année dans un calendrier avancé de deux semaines. Deux sont des indicateurs trimestriels : la première estimation du PIB et le taux de chômage. Le troisième est mensuel : la première estimation de l'indice des prix à la consommation. Les indices mensuels de chiffres d’affaires ont fait l’objet de nombreuses innovations dans les sources et les méthodes employées : exploitation exhaustive des déclarations mensuelles de TVA des entreprises, prise en compte de la démographie des entreprises, utilisation d’un logiciel libre pour éviter des coûts de licence excessifs.
 
@@ -4810,7 +4817,7 @@ Enfin l'Insee a mis en ligne, dans les délais annoncés, un nouveau site intern
 <!-- p. 127 -->
 <!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Statistiques et études économiques Programme n° 220 127 -->
 
-### • L'Insee adapte ses travaux aux évolutions législatives.
+- L'Insee adapte ses travaux aux évolutions législatives.
 
 La loi n° 2016-1321 du 7 octobre 2016 pour une République numérique est d’ores et déjà entrée dans sa phase de mise en œuvre, avec la publication des premiers décrets d’application. Désormais, la statistique publique peut être construite à partir de trois types de données de base : aux enquêtes et fichiers administratifs s’ajoute un troisième pilier, les données détenues par des entreprises. C’est une évolution majeure qui permet de faire le meilleur usage des « Big Data », dans un cadre juridique sécurisé, pour le service statistique public et pour les entreprises concernées, avec l’appui de l'Autorité de la Statistique Publique et du Conseil national de l'information statistique (CNIS). La première application sera l’élaboration d’une partie de l’indice des prix à partir des données de caisse des réseaux de grande distribution, attendue d'ici deux ans.
 
@@ -4820,7 +4827,7 @@ La loi n° 2016-1048 du 1er août 2016 rénovant les modalités d’inscription 
 
 Enfin les dispositions relatives à la statistique publique dans la loi n° 2017-256 du 28 février 2017 de programmation relative notamment à l'égalité réelle des outre-mer seront analysées avec attention par l'Insee. Elles traduisent des préoccupations qui étaient d'ailleurs déjà présentes depuis plusieurs années dans les travaux de l'Insee. En témoignent les efforts particuliers réalisés dans ces territoires en termes d'enquêtes, de comptes et d'indices de prix qui permettent de bien identifier les marges de progrès possibles, qui passent le plus souvent par l'amélioration de la qualité des données de base, notamment des sources administratives, pour mieux satisfaire les demandes des utilisateurs outre-mer.
 
-### • L'Insee perfectionne ses méthodes et coordonne le service statistique public.
+- L'Insee perfectionne ses méthodes et coordonne le service statistique public.
 
 La collecte par Internet permet de moins solliciter les répondants, de fiabiliser les données produites par un processus de contrôles mieux ciblé et de réduire les coûts. Pour la deuxième année consécutive, la collecte bimodale du recensement de la population a été proposée en 2016 sur tout le territoire. Près de quatre ménages sur dix ont choisi de répondre en ligne, alors qu'un ménage sur trois avait fait ce choix lors de la campagne précédente.
 
@@ -4828,7 +4835,7 @@ La collecte par Internet permet de moins solliciter les répondants, de fiabilis
 
 Au niveau européen, deux projets de règlements cadres essentiels, sur les statistiques d’entreprises et sur les statistiques sociales ont été finalisés. L’enjeu de la comparabilité des statistiques d’un pays à l’autre a été au cœur du colloque organisé par le Conseil national de l'information statistique (CNIS) en mai dernier. La statistique publique, et l'Insee en particulier, jouent un rôle important pour former l’utilisateur aux concepts, aux définitions, à la portée et aux limites des comparaisons internationales, et l’alerter sur les précautions à prendre.
 
-### • L'Insee prépare son organisation et ses activités futures.
+- L'Insee prépare son organisation et ses activités futures.
 
 L’année 2016 était celle du 70e anniversaire de l'Insee. Durant ces décennies se sont édifiées la notoriété et la confiance dont les travaux de l'Institut bénéficient aujourd'hui. Mais l’Insee ne limite pas ses ambitions à la seule consolidation de ses acquis ; il conduit régulièrement des exercices de réflexion stratégique. Une réflexion collective a permis en 2015 de dégager quatre grandes orientations stratégiques : faire parler les chiffres et aller au-devant de tous les publics, innover et être en première ligne sur les sources de données, contribuer activement avec l’ensemble de la statistique publique à la statistique européenne, faire preuve d’agilité et de sobriété. Ces orientations se traduisent par plusieurs dizaines d’actions-clés qui entrent maintenant dans la phase de mise en œuvre. Des groupes de travail sont en cours de constitution pour chacune des actions-clés, un groupe de suivi a été mis en place afin de les coordonner.
 

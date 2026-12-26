@@ -294,9 +294,7 @@ En ce qui concerne la politique du cheval, le nombre d’emplois générés par 
 
 ### OBJECTIF 5 : Mettre en oeuvre les actions des directions départementales de l’agriculture et de la forêt dans des conditions optimales de coût et de qualité de service
 
-- INDICATEUR 5.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt
-
-(DDAF)
+- INDICATEUR 5.1 : Efficience de la masse salariale en Direction départementale de l’agriculture et de la forêt (DDAF)
 
 <!-- p. 15 -->
 <!-- entete-page: PLR 2006 Gestion durable de l’agriculture, de la pêche et développement rural CRÉDITS DU PROGRAMME Programme n° 154 15 -->
@@ -2461,9 +2459,7 @@ La mise en œuvre et le paiement des aides nationales et communautaires ont prin
 
 ### OBJECTIF 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée
-
-(S.A.U).
+- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U).
 
 - INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une Indication géographique protégée (IGP), par type de production.
 

@@ -139,23 +139,11 @@ Transition écologique et énergétique
 
 Transition démographique
 
-→ Redynamiser les centres-
+- Redynamiser les centres-
 
-→ Favoriser le maintien
+- Favoriser le maintien villes et centres-bourgs → Favoriser la sobriété
 
-villes et centres-bourgs → Favoriser la sobriété
-
-→ Réduire les
-
-à domicile → Développer la prévention
-
-consommations énergétiques → Sortir des énergies
-
-foncière et la réhabilitation du bâti existant
-
-à la perte d’autonomie
-
-fossiles
+- Réduire les à domicile → Développer la prévention consommations énergétiques → Sortir des énergies foncière et la réhabilitation du bâti existant à la perte d’autonomie fossiles
 
 Lutter contre la vacance en ruralité
 
@@ -302,9 +290,9 @@ les décisions administratives relatives
 
 7 ans d’action pour le Plan Initiative Copropriétés (PIC)
 
-→ L’enjeu
+- L’enjeu
 
-→ L’Anah agit
+- L’Anah agit
 
 1,5 million de logements situés dans des copropriétés fragiles ou dégradées
 
@@ -548,17 +536,17 @@ Le pacte territorial c’est :
 
 Une contractualisation d’une durée de 4 ans entre l’État et les territoires, pour informer et conseiller les habitants sur la rénovation de leur logement, tout en mobilisant l’écosystème local.
 
-→	 Axe 1 :
+- Axe 1 :
 
-→	 Axe 3 :
+- Axe 3 :
 
 Animation des Espaces Conseil France Rénov'
 
 Partage des données
 
-→	 Axe 4 :
+- Axe 4 :
 
-→	 Axe 2 :
+- Axe 2 :
 
 Accompagnement financier et technique des ménages et des copropriétés
 
@@ -883,17 +871,11 @@ Les pactes territoriaux France Rénov’
 
 Depuis sa création, France Rénov’ confirme son rôle moteur dans l’accompagnement de projets de plus en plus ambitieux et performants. Une dynamique rendue possible grâce à la mobilisation d’un réseau de 2 823 conseillers qui ont permis d’orienter plus de 521 600 ménages en 2025. Le renforcement du service public se poursuit dans le cadre des pactes territoriaux France Rénov’ déployés depuis janvier 2025, qui garantissent un ancrage de proximité.
 
-→ Un service public
+- Un service public
 
-→ Un déploiement
+- Un déploiement accessible à tous, sur l’ensemble du territoire adapté aux contextes locaux, en lien étroit avec les collectivités
 
-accessible à tous, sur l’ensemble du territoire
-
-adapté aux contextes locaux, en lien étroit avec les collectivités
-
-→ Une offre
-
-de service homogène et lisible pour les ménages
+- Une offre de service homogène et lisible pour les ménages
 
 <!-- p. 45 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2025 43 -->

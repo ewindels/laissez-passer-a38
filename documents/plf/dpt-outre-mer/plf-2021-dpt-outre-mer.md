@@ -279,9 +279,9 @@ Le document de politique transversale des outre-mer reflète l’ensemble des po
 
 ### Le document de politique transversale outre-mer a un double objet :
 
-### • décrire les grands axes de la politique transversale de l’État outre-mer en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
+- décrire les grands axes de la politique transversale de l’État outre-mer en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
 
-### • présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
+- présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
 
 Les crédits inscrits dans ce document singulier -les autres régions françaises ne font en effet pas l’objet d’un document territorialisé annexé à la loi de finances, contrairement aux outre-mer-, ne traduisent pas le « coût des outre-mer », mais la mise en œuvre budgétaire des politiques publiques conduites par l’État dans les outre-mer.
 
@@ -295,9 +295,9 @@ En 2021, la politique transversale de l’État outre-mer est portée par 94 pro
 
 - pour 2019, il s’agit des données de l’exécution budgétaire, c'est-à-dire les enveloppes effectivement engagées et mandatées durant l’exercice, telles qu’elles sont présentées par ailleurs dans les rapports annuels de performance des différents programmes budgétaires ;
 
-### • pour 2020, il s’agit des données de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020, c'est- à-dire les enveloppes finalement votées par la représentation nationale ;
+- pour 2020, il s’agit des données de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020, c'est- à-dire les enveloppes finalement votées par la représentation nationale ;
 
-### • pour 2021, il s’agit des données du projet de loi de finances, qui ne préjugent donc pas des effets des amendements à venir lors des débats parlementaires.
+- pour 2021, il s’agit des données du projet de loi de finances, qui ne préjugent donc pas des effets des amendements à venir lors des débats parlementaires.
 
 ### Le document de politique transversale comprend, en annexe, une territorialisation de l’effort budgétaire de l’État.
 
@@ -312,15 +312,15 @@ Ce récapitulatif, qui présente de manière détaillée l’effort financier co
 
 - impôt sur le revenu - réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités territoriales d’outre-mer, avant le 31 décembre 2020 pour les DOM et saint martin et avant le 31 décembre 2025 pour les COM ;
 
-### • impôt sur le revenu - réduction, dans la limite d’un certain montant, pour les contribuables des DOM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane) ;
+- impôt sur le revenu - réduction, dans la limite d’un certain montant, pour les contribuables des DOM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane) ;
 
-### • impôt sur les sociétés - prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les départements d’outre-mer. dispositions applicables jusqu’au 31 décembre 2020 ;
+- impôt sur les sociétés - prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les départements d’outre-mer. dispositions applicables jusqu’au 31 décembre 2020 ;
 
-### • TVA - régime des départements de la Guadeloupe, de la Martinique et de la Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
+- TVA - régime des départements de la Guadeloupe, de la Martinique et de la Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
 
-### • TVA - régime particulier des départements d’outre-mer. déductibilité de la taxe afférente à certains produits exonérés ;
+- TVA - régime particulier des départements d’outre-mer. déductibilité de la taxe afférente à certains produits exonérés ;
 
-### • taxe intérieure de consommation sur les produits énergétiques - exclusion des DOM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
+- taxe intérieure de consommation sur les produits énergétiques - exclusion des DOM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
 
 ### Enfin, l’exercice 2020 constitue la sixième année d’intégration des dépenses sociales dans le DPT outre-mer ce qui permet de présenter l’exhaustivité de la dépense de l’État outre-mer en formant un triptyque budgétaire-fiscal-social de la dépense. les dépenses sociales font l’objet d’une annexe.
 
@@ -3117,7 +3117,7 @@ Effectifs scolaires à la rentrée 2019
 
 (**) Nouvelle Calédonie et Wallis et Futuna ont une rentrée décalée à janvier et un système spécifique de bourse
 
-### • Apprentis (au 31/12/2018) *
+### Apprentis (au 31/12/2018) *
 
 <!-- tableau id=p093-t588 pages=93 -->
 (Les données 2019 ne sont pas encore disponibles)
@@ -3137,7 +3137,7 @@ Effectifs scolaires à la rentrée 2019
 <!-- p. 94 -->
 <!-- entete-page: 94 Outre-mer DPT OFFRIR UNE VÉRITABLE ÉGALITÉ DES CHANCES À LA JEUNESSE OUTRE-MER PLF 2021 -->
 
-### • Effectifs de boursiers du secondaire (année scolaire 2019-2020) :
+- Effectifs de boursiers du secondaire (année scolaire 2019-2020) :
 
 <!-- tableau id=p094-t154 pages=94 -->
 • Effectifs de boursiers du secondaire (année scolaire 2019-2020) :
@@ -7506,7 +7506,7 @@ La contribution du programme 177 à la politique transversale dédié à l’Out
 
 ### LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
 
-### • Action 11
+### Action 11
 
 L’action 11 « Prévention de l’exclusion » du programme 177 regroupe les crédits concourant notamment aux actions de prévention des situations de rupture pour des personnes sans domicile fixe âgées ou en situation de handicap.
 
@@ -8356,8 +8356,6 @@ Les crédits du programme 157 sont utilisés en Outre-mer sur les mêmes disposi
 Ainsi le P157 finance :
 
 - la garantie de ressource du travailleur handicapé (GRTH, action 12) :
-
-•
 
 Source : Extranet ESAT de l’Agence de services et de paiement (consommation 2019)
 

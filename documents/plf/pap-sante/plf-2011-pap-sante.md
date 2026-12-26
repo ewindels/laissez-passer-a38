@@ -672,9 +672,7 @@ La politique réglementaire est structurée par :
 
 - la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie ;
 
-- la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur, - la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires
-
-(HPST) ;
+- la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur, - la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires (HPST) ;
 
 - les lois de financement de la sécurité sociale.
 
@@ -1691,9 +1689,7 @@ Les crédits sollicités seront destinés à hauteur de :
 
 - 0,01 M€ en CP pour la poursuite d’une étude portant sur le développement d’un nouveau biomarqueur permettant d’évaluer l’efficacité de la lutte anti vectorielle,
 
-- 0,10 M€ en AE et en CP pour une subvention à l’ANSES pour le Centre National d’Expertise sur les Vecteurs
-
-(CNEV) (un trimestre) : A fin 2010, sera créé un centre chargé d’une mission d’expertise en entomologie médicale et vétérinaire par les ministères chargés de la santé et de l’agriculture. Il s’agit d’une expérimentation sur 4 ans qui se poursuivra jusqu’à 2013. L’ANSES assure les aspects organisationnel et logistique du CNEV. Tuberculose et vaccinations : 0,05 M€ en AE et CP
+- 0,10 M€ en AE et en CP pour une subvention à l’ANSES pour le Centre National d’Expertise sur les Vecteurs (CNEV) (un trimestre) : A fin 2010, sera créé un centre chargé d’une mission d’expertise en entomologie médicale et vétérinaire par les ministères chargés de la santé et de l’agriculture. Il s’agit d’une expérimentation sur 4 ans qui se poursuivra jusqu’à 2013. L’ANSES assure les aspects organisationnel et logistique du CNEV. Tuberculose et vaccinations : 0,05 M€ en AE et CP
 
 Ces crédits seront consacrés pour :
 
@@ -1952,9 +1948,7 @@ Les crédits de fonctionnement courant ont pour objet en particulier :
 
 - le fonctionnement de la plate-forme de gestion des alertes et le développement d’un outil informatique d’aide à la gestion des alertes ;
 
-- la prise en charge des frais de fonctionnement de la délégation interministérielle à la lutte contre la grippe aviaire
-
-(DILGA) et du comité d’initiative et de vigilance civique (CIVIC) ;
+- la prise en charge des frais de fonctionnement de la délégation interministérielle à la lutte contre la grippe aviaire (DILGA) et du comité d’initiative et de vigilance civique (CIVIC) ;
 
 - la contribution à l’animation technique du réseau national des laboratoires Biotox-Eaux spécialisés dans la recherche des agents de la menace terroriste, des contaminants accidentels et des pathogènes liées aux toxi-infections alimentaires d’origine hydrique. En 2011, les opérations relevant du programme civil de défense (PCD) au titre des missions du haut fonctionnaire de sécurité et de défense ne seront plus directement financées par la direction générale de la santé à partir de l’action 16 mais seront prises en charge et financées par l’intermédiaire de l’EPRUS.
 
@@ -3081,9 +3075,7 @@ Les recettes 2010 de l’INCa se composent de deux subventions pour charges de s
 
 - un soutien financier prévisionnel de 1 200 000 € de la CNAMTS aux actions d’information des publics en matière de dépistage dans le cadre d'une future convention COG ;
 
-- des subventions de l’ARC de 0,8 M€ pour le PAIR CHC et des subventions de l’ARC (0,8 M€) et de la Ligue
-
-(0,8 M€) pour le PAIR Prostate pour l’année 2010 ;
+- des subventions de l’ARC de 0,8 M€ pour le PAIR CHC et des subventions de l’ARC (0,8 M€) et de la Ligue (0,8 M€) pour le PAIR Prostate pour l’année 2010 ;
 
 - une recette de 700 000 € en provenance de la Fédération nationale des centres de lutte contre le cancer (FNCLCC)
 

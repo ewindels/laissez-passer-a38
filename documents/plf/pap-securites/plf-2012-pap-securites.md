@@ -639,9 +639,7 @@ ressources et de contribuer à l’efficacité des services opérationnels dans 
 
 - le DPT « Sécurité routière », dont le délégué à la sécurité et à la circulation routières est le chef de file ;
 
-- le DPT « Politique française de l’immigration et de l’intégration » dont le chef de file est le secrétaire général à l’immigration et à l’intégration - le DPT « Prévention de la délinquance » piloté par le comité interministériel de prévention de la délinquance
-
-(CIPD) ;
+- le DPT « Politique française de l’immigration et de l’intégration » dont le chef de file est le secrétaire général à l’immigration et à l’intégration - le DPT « Prévention de la délinquance » piloté par le comité interministériel de prévention de la délinquance (CIPD) ;
 
 2) sous la responsabilité d’autres ministères :
 
@@ -3809,9 +3807,7 @@ MESURES CATÉGORIELLES
 * La mise en œuvre du PAGRE rénové (plan d’adaptation des grades aux responsabilités exercées) s’achève en 2012 pour la réalisation de la cible des effectifs, mais cette mesure est financée sur 2012 et 2013. Une enveloppe de 40,78 M€ (hors CAS Pensions) est prévue pour les mesures catégorielles et indemnitaires qui concernent les effectifs du programme « Gendarmerie nationale ». Cette enveloppe répond à deux objectifs :
 <!-- /tableau -->
 
-- la poursuite de la mise en œuvre du PAGRE (plan d’adaptation des grades aux responsabilités exercées) rénové
-
-(23,2 M€ hors CAS Pensions), qui fait suite à la mise en place des sept premières annuités du plan dans le cadre de la parité globale entre la police et la gendarmerie, permettra sous plafond des effectifs, un repyramidage du corps des officiers et des sous-officiers par la création de 335 officiers supérieurs. Il permettra d'accélérer le déroulement de carrière des militaires les plus aptes à exercer des responsabilités et de valoriser le parcours des personnels méritants. La mise en œuvre de ce plan est un des éléments de la parité globale entre la police et la gendarmerie ;
+- la poursuite de la mise en œuvre du PAGRE (plan d’adaptation des grades aux responsabilités exercées) rénové (23,2 M€ hors CAS Pensions), qui fait suite à la mise en place des sept premières annuités du plan dans le cadre de la parité globale entre la police et la gendarmerie, permettra sous plafond des effectifs, un repyramidage du corps des officiers et des sous-officiers par la création de 335 officiers supérieurs. Il permettra d'accélérer le déroulement de carrière des militaires les plus aptes à exercer des responsabilités et de valoriser le parcours des personnels méritants. La mise en œuvre de ce plan est un des éléments de la parité globale entre la police et la gendarmerie ;
 
 - l'application des dispositions du nouvel espace statutaire (15,2 M€) : dans le cadre de la parité globale, une évolution simultanée vers le NES est prévue pour le corps d’encadrement et d’application de la police nationale et pour le corps des sous-officiers de gendarmerie en tenant compte de leurs statuts respectifs. Une évolution simultanée est attendue pour les sous-officiers du corps de soutien technique et administratif de la gendarmerie. Par ailleurs une enveloppe de 0,98 M€ est consacrée aux mesures destinées aux personnels civils du programme et une autre de 1,4 M€ pour la dernière annuité des grilles défense destinées aux personnels militaires.
 

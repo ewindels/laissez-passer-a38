@@ -1432,11 +1432,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 140 557 266 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2443,11 +2439,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | -2 720 636 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3645,11 +3637,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 10 901 092 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

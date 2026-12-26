@@ -1108,4 +1108,5 @@ Le ministère des finances fédéral joue tout de même un rôle central dans la
 
 Deux points complémentaires doivent être notés qui viennent renforcer cette décentralisation:
 
-• Les Länders ont eux aussi une capacité de prise de participations ; • La KfW (Kreditanstalt für Wiederaufbau -Établissement de crédit pour la reconstruction) peut également intervenir dans ce domaine.
+- Les Länders ont eux aussi une capacité de prise de participations ;
+- La KfW (Kreditanstalt für Wiederaufbau -Établissement de crédit pour la reconstruction) peut également intervenir dans ce domaine.

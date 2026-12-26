@@ -77,8 +77,6 @@ CONCLUSION GÉNÉRALE ..........................................................
 
 ANNEXES ............................................................................................................................................................ 77
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -287,8 +285,6 @@ Ce prêt conventionné est accordé à un opérateur (organisme HLM, SEM, promot
 
 Ainsi qu’il l’a été précisé au comité d’évaluation et de contrôle de l’Assemblée nationale, cette enquête ne constitue pas une évaluation de politique publique stricto sensu. La Cour a cependant associé la recherche universitaire à ses travaux en confiant à l’Institut des politiques publiques de l’École d’économie de Paris (IPP-PSE), après mise en concurrence, une revue des dispositifs d’aide à l’accession, dont les résultats18 ont conforté ses jugements.
 
-⁂
-
 De manière synthétique, le présent rapport souligne le décalage important entre les enjeux actuels des aides à l’accession (chapitre I) et l’efficacité des instruments utilisés pour la favoriser (chapitre II). Il identifie les pistes d’une nécessaire réforme de ces instruments et appelle à leur meilleure combinaison avec les politiques locales de l’habitat et du logement (chapitre III).
 
 [^17]: 17 Articles R. 331-76-5-1 à R. 331-76-5-4 du code de la construction et de l’habitat. 18 L’IPP-PSE devrait publier, sous sa propre responsabilité, cette étude avant la fin de l’année.
@@ -322,9 +318,7 @@ Les grandes étapes de la politique d’aide à l’accession à la propriété
 
 - De la fin des années 1960 au milieu des années 1970, les incitations financières de l’État, relayées par le Crédit Foncier, se sont poursuivies dans une période caractérisée par un essor général de l’accession à la propriété.
 
-- La loi du 3 janvier 1977 réformant l’aide au logement a institué le prêt d’accession à la propriété
-
-(PAP), afin de financer la construction neuve et l’acquisition de logements anciens en vue de leur réhabilitation, sous condition de travaux et au profit de ménages dont les ressources étaient inférieures à des plafonds fixés selon la situation familiale et le lieu d’implantation du logement.
+- La loi du 3 janvier 1977 réformant l’aide au logement a institué le prêt d’accession à la propriété (PAP), afin de financer la construction neuve et l’acquisition de logements anciens en vue de leur réhabilitation, sous condition de travaux et au profit de ménages dont les ressources étaient inférieures à des plafonds fixés selon la situation familiale et le lieu d’implantation du logement.
 
 - La création du PTZ en 1995, en remplacement du PAP, s’est inscrite dans cette continuité historique.
 
@@ -456,8 +450,6 @@ Toutefois, si le ministère du logement admet la nécessité d’intégrer la ma
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
 23
-
-⁂
 
 En définitive, par-delà le caractère peu documenté ou insuffisamment probant des analyses portant sur leur impact économique, la principale justification des aides à l’accession à la propriété reste l’attachement des ménages à la propriété du logement, qui apparaît profond et durable au vu de toutes les enquêtes d’opinion. Ainsi, 91 % des Français jugent qu’il est préférable d’être propriétaire de sa résidence principale (IFOP, 2013) et 49 % d’entre eux voient dans la propriété du logement un moyen d’aborder sereinement la retraite (Ipsos-Corem, 2009). De même, près de la moitié des locataires souhaitent devenir propriétaires rapidement (CREDOC, 2008). Selon une enquête de 2014 du CREDOC, les demandes des citoyens se partagent de façon égale entre l’aide à l’accession et l’aide au logement social : chacun de ces objectifs est jugé prioritaire par près d’un Français sur cinq37.
 
@@ -889,21 +881,13 @@ La création du PTZ+ au 1er janvier 2011 visait à rendre les instruments d’ai
 
 Qualifié d’universel à l’origine en raison de son absence de plafond de ressources et de son ouverture tant au logement neuf qu’au logement ancien sur tout le territoire, le PTZ+ a fait l’objet entre 2012 et 2015 de multiples modifications :
 
-- dès septembre 2011, il a été assorti de plafonds de ressources, ses tranches ont été
+- dès septembre 2011, il a été assorti de plafonds de ressources, ses tranches ont été ramenées de dix à six et, surtout, il a été restreint à l’acquisition de logements neufs60 ;
 
-ramenées de dix à six et, surtout, il a été restreint à l’acquisition de logements neufs60 ;
+- en 2013, ses paramètres ont été à nouveau modifiés, afin de mieux cibler les ménages aux revenus modestes ;
 
-- en 2013, ses paramètres ont été à nouveau modifiés, afin de mieux cibler les ménages aux
+- à l’automne 2014, dans un contexte de crise de la construction, il a encore été modifié au profit des ménages des classes moyennes dans les zones moins tendues ;
 
-revenus modestes ;
-
-- à l’automne 2014, dans un contexte de crise de la construction, il a encore été modifié au
-
-profit des ménages des classes moyennes dans les zones moins tendues ;
-
-- la LFI pour 2015 a rendu éligibles les logements anciens situés dans un petit nombre de
-
-communes et sous réserve d’une quotité de 25 % de travaux ;
+- la LFI pour 2015 a rendu éligibles les logements anciens situés dans un petit nombre de communes et sous réserve d’une quotité de 25 % de travaux ;
 
 - la LFI pour 2016 a étendu cette éligibilité à l’ensemble du territoire avec un objectif de
 
@@ -1422,8 +1406,6 @@ Tableau n° 10 : comparaison plafonds PSLA / PTZ+ et PAS au 1/01/2015 et au 1/01
 <!-- /tableau -->
 
 Source : USH et DHUP.
-
-⁂
 
 Au total, en raison de la disparité de leurs critères d’éligibilité, le cumul des aides à l’accession à la propriété s’avère très difficile en pratique. Dans ces conditions, l’intervention d’un tiers expert, conseiller de l’ADIL ou conseiller bancaire, s’avère presque toujours déterminante pour éclairer les accédants face à une réglementation extrêmement complexe.
 
@@ -2260,7 +2242,7 @@ ANNEXES
 
 91
 
-• Opérations finançables par le PTZ (en 2016) :
+- Opérations finançables par le PTZ (en 2016) :
 
 Le prêt à taux zéro renforcé peut financer l’acquisition :
 
@@ -2270,13 +2252,13 @@ Le prêt à taux zéro renforcé peut financer l’acquisition :
 
 - d’un logement ancien, dans certaines communes rurales sous condition de travaux, depuis le 1er janvier 2015 ; cette possibilité ayant été élargie à l’ensemble du territoire en LFI 2016.
 
-• Conditions d’accès à un PTZ :
+- Conditions d’accès à un PTZ :
 
 L’emprunteur primo-accédant doit justifier d’un montant total de ressources inférieur ou égal à un plafond, fonction de la localisation du logement (zone A, B1, B2 ou C) et de la composition du ménage (nombre de personnes).
 
 Le montant des revenus pris en compte est celui qui correspond au montant le plus élevé entre d’une part la somme des revenus fiscaux du ou des emprunteurs, au titre de l’année n-1, et d’autre part le coût total de l’opération divisé par 9.
 
-• Montant du PTZ :
+- Montant du PTZ :
 
 Le montant du PTZ correspond au coût total de l’opération, retenu dans la limite d’un plafond, auquel est appliquée une quotité.
 
@@ -2296,7 +2278,7 @@ Par exemple, en 2015, pour l’achat d’un logement neuf, les quotités de PTZ 
 
 Une quotité unique a été portée à 40 % en LFI 2016 pour l’ensemble du territoire.
 
-• Remboursement du PTZ :
+- Remboursement du PTZ :
 
 Le profil de remboursement du PTZ accordé à l’accédant dépend de ses revenus, du nombre de personnes destinées à occuper le logement, de la localisation du logement et du montant de l’opération.
 
@@ -2306,7 +2288,7 @@ L’accédant rembourse son PTZ sur une durée comprise entre 12 et 25 ans. Plus
 <!-- entete-page: 92 COUR DES COMPTES -->
 <!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-• Prêt principal et apport personnel :
+- Prêt principal et apport personnel :
 
 Le montant du PTZ étant plafonné et limité à 50 % du total de l’emprunt, un apport personnel et/ou un prêt complémentaire est nécessaire afin de financer la totalité de l’opération.
 
@@ -2318,13 +2300,11 @@ Le prêt d'accession sociale (PAS) a pour objectif de favoriser l'accession à l
 
 Il est ouvert pour :
 
-• l'achat ou la construction d'un logement neuf, y compris le terrain ;
+- l'achat ou la construction d'un logement neuf, y compris le terrain ;
 
-• l'achat d'un logement ancien ;
+- l'achat d'un logement ancien ;
 
-• effectuer des travaux d'amélioration du logement ou d'économie d’énergie, d'un coût
-
-minimum de 4 000 €.
+- effectuer des travaux d'amélioration du logement ou d'économie d’énergie, d'un coût minimum de 4 000 €.
 
 Le PAS peut permettre de financer la totalité d’une opération immobilière.
 

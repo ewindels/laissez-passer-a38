@@ -3067,9 +3067,7 @@ La part de la sous-mesure « assainissement » relevant du PEI est désormais fi
 
 309 483 €).
 
-- La restructuration complète du réseau d'assainissement communal : station d’épuration, collecte et transfert
-
-(Commune de Sisco - 341 994 €).
+- La restructuration complète du réseau d'assainissement communal : station d’épuration, collecte et transfert (Commune de Sisco - 341 994 €).
 
 - La refonte des refoulements des stations de pompage de Casamozza (Collectivité Territoriale de Corse –
 

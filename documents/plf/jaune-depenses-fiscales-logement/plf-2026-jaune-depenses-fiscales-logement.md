@@ -744,9 +744,7 @@ L’article 71 de la loi de finances pour 2024 a dernièrement apporté plusieur
 <!-- p. 32 -->
 <!-- entete-page: développement et de l’amélioration de l’offre de logements Rapport évaluant l’efficacité des dépenses fiscales en faveur du PLF 2026 32 -->
 
-- Le périmètre d’éligibilité est également élargi. Outre les zones tendues A, A bis et B1, celui-ci recouvre désormais les grandes opérations d’urbanisme (GOU), les opérations programmées d’amélioration de l’habitat
-
-(OPAH), les opérations de requalification de copropriétés dégradées (ORCOD), les territoires de réindustrialisation ainsi que les communes ayant conclu un contrat de projet partenarial d’aménagement (PPA)
+- Le périmètre d’éligibilité est également élargi. Outre les zones tendues A, A bis et B1, celui-ci recouvre désormais les grandes opérations d’urbanisme (GOU), les opérations programmées d’amélioration de l’habitat (OPAH), les opérations de requalification de copropriétés dégradées (ORCOD), les territoires de réindustrialisation ainsi que les communes ayant conclu un contrat de projet partenarial d’aménagement (PPA)
 
 ou une convention d’opération de revitalisation de territoire (ORT) ;
 

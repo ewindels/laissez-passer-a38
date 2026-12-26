@@ -39,8 +39,6 @@ errata: []
 
 ## Députés.
 
-## ——
-
 Voir les numéros :
 
 Sénat : 710, 801, 802 et T.A. 158 (2022-2023) Assemblée nationale : 1528.
@@ -111,17 +109,17 @@ Sénat : 710, 801, 802 et T.A. 158 (2022-2023) Assemblée nationale : 1528.
 
 # AVANT-PROPOS
 
-# ● Depuis 2017, l’objectif du plein emploi mobilise le Gouvernement au travers d’un certain nombre de réformes qui ont, malgré la crise économique, porté leurs fruits.
+- Depuis 2017, l’objectif du plein emploi mobilise le Gouvernement au travers d’un certain nombre de réformes qui ont, malgré la crise économique, porté leurs fruits.
 
 Avec un taux de chômage de 7,2 % au deuxième trimestre 2023, nous pouvons nous féliciter d’avoir inversé une tendance qui a trop longtemps exclu des millions de nos concitoyens du marché du travail en les maintenant dans une situation économique précaire.
 
 Si les bons résultats que nous constatons aujourd’hui sont le produit des réformes que le Gouvernement a conduites, notamment en matière sociale, fiscale et industrielle, l’action de la majorité présidentielle doit résolument se poursuivre afin de proposer à tous les demandeurs d’emploi une solution d’accompagnement globale et individualisée.
 
-● L’urgence est d’autant plus grande que nous constatons, depuis plusieurs mois, de fortes tensions sur le marché du travail avec des difficultés de recrutement dans un grand nombre de secteurs. Dans le même temps, un nombre trop important de nos concitoyens continuent de faire face à l’exclusion et à la grande pauvreté, ce qui n’est pas acceptable.
+- L’urgence est d’autant plus grande que nous constatons, depuis plusieurs mois, de fortes tensions sur le marché du travail avec des difficultés de recrutement dans un grand nombre de secteurs. Dans le même temps, un nombre trop important de nos concitoyens continuent de faire face à l’exclusion et à la grande pauvreté, ce qui n’est pas acceptable.
 
 Le Gouvernement a engagé des réformes pour tenter de mettre fin à cette situation, au nombre desquelles figurent celles portées par la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat, la loi du 21 décembre 2022 portant mesures d’urgence relatives au fonctionnement du marché du travail en vue du plein emploi ou le projet de loi portant transposition de l’accord national interprofessionnel relatif au partage de la valeur au sein de l’entreprise.
 
-# ● Le présent projet de loi, pour sa part, rénove l’accompagnement des demandeurs d’emploi.
+- Le présent projet de loi, pour sa part, rénove l’accompagnement des demandeurs d’emploi.
 
 Avec la création du réseau France Travail, l’ambition est de réunir, dans le respect des compétences et des prérogatives de chacun, l’ensemble des acteurs de l’accompagnement social et professionnel des demandeurs d’emploi. Il s’agira, en particulier, de mieux prendre en charge les bénéficiaires du revenu de solidarité active (RSA), souvent les plus éloignés de l’emploi, en les aidant à lever les freins périphériques au retour sur le marché du travail et à identifier leurs besoins de formation pour garantir leur insertion professionnelle.
 
@@ -140,7 +138,7 @@ Le projet de loi porte, par ailleurs, un ensemble de mesures en faveur de l’in
 
 # Le texte adopté par la commission des affaires sociales comporte dix-neuf articles répartis en six titres.
 
-● Le titre Ier définit un nouveau cadre pour l’orientation et l’accompagnement des personnes sans emploi.
+- Le titre Ier définit un nouveau cadre pour l’orientation et l’accompagnement des personnes sans emploi.
 
 # L’article 1er A, introduit par la commission, réaffirme les grands principes d’accueil, d’information, d’orientation et d’accompagnement des personnes en recherche d’emploi par le service public de l’emploi.
 
@@ -155,7 +153,7 @@ L’article 2 introduit un nouveau contrat d’engagement réciproque commun à 
 
 L’article 3 tire les conclusions, dans le code de l’action sociale et des familles, des nouvelles mesures relatives à l’accompagnement des bénéficiaires du RSA et rénove le régime des droits et des devoirs de ces bénéficiaires en introduisant une nouvelle sanction, plus graduelle dite de « suspension-remobilisation ».
 
-# ● Le titre II réforme le service public de l’emploi afin de mieux coordonner l’action de l’ensemble des acteurs de l’emploi, de la formation et de l’insertion.
+- Le titre II réforme le service public de l’emploi afin de mieux coordonner l’action de l’ensemble des acteurs de l’emploi, de la formation et de l’insertion.
 
 L’article 4 crée le réseau des acteurs de l’insertion et de l’emploi, qui constituera un cadre d’échange et de coordination pour l’ensemble des acteurs qui interviennent dans le parcours des demandeurs d’emploi. Si les opérateurs historiques du service public de l’emploi et les collectivités territoriales feront partie des membres de droit de ce réseau, l’ensemble des acteurs, publics et privés, qui interviennent dans ce domaine pourront également y être associés.
 
@@ -174,7 +172,7 @@ L’article 6 crée une nouvelle catégorie d’organismes spécialisés dans le
 
 L’article 7 améliore la coordination entre les politiques régionales de formation professionnelle et les interventions ponctuelles et subsidiaires de l’État en matière de formations émergentes ou dans le cadre de plans nationaux de formation. Il ouvre également la possibilité de développer, avec l’accord des régions, une offre nationale de formation à distance et aménage, pour la rendre plus accessible, la préparation opérationnelle à l’emploi.
 
-# ● Le titre III rassemble un certain nombre de dispositions qui tendent à favoriser l’accès à l’emploi et le maintien en emploi des personnes en situation de handicap.
+- Le titre III rassemble un certain nombre de dispositions qui tendent à favoriser l’accès à l’emploi et le maintien en emploi des personnes en situation de handicap.
 
 # L’article 8 enrichit la législation sur plusieurs points.
 
@@ -188,16 +186,16 @@ L’article 8 bis B inscrit dans la loi la règle selon laquelle la portabilité
 
 # L’article 9 accorde de nouveaux droits aux personnes handicapées accueillies dans un établissement ou un service d’aide par le travail (Esat).
 
-# ● Unique article du titre III bis, l’article 9 bis, introduit par la commission, charge le Gouvernement de remettre au Parlement un rapport faisant l’évaluation des mesures portées par les trois premiers titres de la loi.
+- Unique article du titre III bis, l’article 9 bis, introduit par la commission, charge le Gouvernement de remettre au Parlement un rapport faisant l’évaluation des mesures portées par les trois premiers titres de la loi.
 
-● L’article 10, premier des deux articles du titre IV, modifie l’architecture de la gouvernance de la politique d’accueil du jeune enfant dans une double perspective : la clarification des rôles et des missions des acteurs aux échelons national et local, d’une part ; l’instauration de nouveaux leviers d’action et la rénovation des leviers existants au profit de ces acteurs, d’autre part.
+- L’article 10, premier des deux articles du titre IV, modifie l’architecture de la gouvernance de la politique d’accueil du jeune enfant dans une double perspective : la clarification des rôles et des missions des acteurs aux échelons national et local, d’une part ; l’instauration de nouveaux leviers d’action et la rénovation des leviers existants au profit de ces acteurs, d’autre part.
 
 <!-- p. 9 -->
 <!-- entete-page: — 9 — -->
 
 # L’article 10 bis, introduit par la commission, rénove le régime d’inspection et de contrôle des modes d’accueil du jeune enfant.
 
-# ● L’article 11, unique article du titre V, habilite le Gouvernement à prendre par ordonnance, dans un délai de six mois à compter de la promulgation de la loi, les mesures nécessaires à son adaptation dans les outre-mer.
+- L’article 11, unique article du titre V, habilite le Gouvernement à prendre par ordonnance, dans un délai de six mois à compter de la promulgation de la loi, les mesures nécessaires à son adaptation dans les outre-mer.
 
 <!-- p. 10 -->
 <!-- entete-page: — 10 — -->
@@ -216,13 +214,13 @@ L’article 8 bis B inscrit dans la loi la règle selon laquelle la portabilité
 
 # Il propose d’insérer deux articles L. 5411-1-1 et L. 5411-1-2 dans le code du travail.
 
-# ● Le nouvel article L. 5411-1-1 prévoit en son I que « la personne en recherche d’un emploi, d’une formation ou d’un conseil professionnel a le droit d’être accueillie, informée, orientée et accompagnée par le service public de l’emploi ».
+- Le nouvel article L. 5411-1-1 prévoit en son I que « la personne en recherche d’un emploi, d’une formation ou d’un conseil professionnel a le droit d’être accueillie, informée, orientée et accompagnée par le service public de l’emploi ».
 
 Aux termes du II, l’accompagnement en matière d’emploi recouvre les prestations utiles pour développer les qualifications professionnelles, pour améliorer l’accès à l’emploi, pour favoriser les éventuelles reconversions et promotions professionnelles et, le cas échéant, pour faciliter la mobilité géographique et professionnelle.
 
 Enfin, le III dispose que les prestations d’accompagnement en matière d’emploi sont individualisées. Elles comprennent notamment la désignation d’un conseiller référent au sein du service public de l’emploi, des entretiens de suivi, une élaboration et une actualisation conjointes du programme de recherche d’emploi ainsi que la proposition d’offres d’emploi, d’aides et de prestations cohérentes avec la réalisation de ce programme.
 
-# ● L’article L. 5411-1-2 inscrit expressément l’obligation de notification et de motivation des décisions concernant les demandeurs d’emploi.
+- L’article L. 5411-1-2 inscrit expressément l’obligation de notification et de motivation des décisions concernant les demandeurs d’emploi.
 
 (1) Amendements AS974 et AS994.
 
@@ -243,7 +241,7 @@ L’article 1er vise d’une part, à inscrire en qualité de demandeurs d’emp
 
 # a. L’inscription comme demandeur d’emploi relève aujourd’hui d’une démarche volontaire
 
-● Aux termes de l’article L. 5411-1 du code du travail, « a la qualité de demandeur d’emploi toute personne qui recherche un emploi et demande son inscription sur la liste des demandeurs d’emploi auprès de Pôle emploi ». Deux conditions doivent donc être réunies pour être demandeur d’emploi :
+- Aux termes de l’article L. 5411-1 du code du travail, « a la qualité de demandeur d’emploi toute personne qui recherche un emploi et demande son inscription sur la liste des demandeurs d’emploi auprès de Pôle emploi ». Deux conditions doivent donc être réunies pour être demandeur d’emploi :
 
 - d’une part, rechercher un emploi. Concrètement, le demandeur d’emploi immédiatement disponible pour occuper un emploi est orienté et accompagné dans sa recherche par Pôle emploi. Il est tenu de participer à la définition et à l’actualisation du projet personnalisé d’accès à l’emploi (PPAE), d’accomplir des actes positifs et répétés de recherche d’emploi et d’accepter les offres raisonnables d’emploi (article L. 5411-6 du code du travail).
 
@@ -260,19 +258,19 @@ L’article L. 5411-2 impose aux demandeurs d’emploi de renouveler périodique
 
 ## Les demandeurs d’emploi sont inscrits à Pôle emploi selon cinq catégories A, B, C, D et E.
 
-## – la catégorie A concerne les personnes sans emploi devant accomplir des actes positifs de recherche d’emploi, à la recherche d’un emploi quel que soit le type de contrat (CDI, CDD, à temps plein, à temps partiel, temporaire ou saisonnier) ;
+- la catégorie A concerne les personnes sans emploi devant accomplir des actes positifs de recherche d’emploi, à la recherche d’un emploi quel que soit le type de contrat (CDI, CDD, à temps plein, à temps partiel, temporaire ou saisonnier) ;
 
-## – la catégorie B concerne les personnes ayant exercé une activité réduite de 78 heures maximum par mois, tenues d’accomplir des actes positifs de recherche d’emploi ;
+- la catégorie B concerne les personnes ayant exercé une activité réduite de 78 heures maximum par mois, tenues d’accomplir des actes positifs de recherche d’emploi ;
 
-## – la catégorie C concerne les personnes ayant exercé une activité réduite de plus de 78 heures par mois, tenues d’accomplir des actes positifs de recherche d’emploi ;
+- la catégorie C concerne les personnes ayant exercé une activité réduite de plus de 78 heures par mois, tenues d’accomplir des actes positifs de recherche d’emploi ;
 
-## – la catégorie D concerne les personnes sans emploi, qui ne sont pas immédiatement disponibles, et qui ne sont pas tenues d’accomplir des actes positifs de recherche d’emploi ;
+- la catégorie D concerne les personnes sans emploi, qui ne sont pas immédiatement disponibles, et qui ne sont pas tenues d’accomplir des actes positifs de recherche d’emploi ;
 
-## – la catégorie E concerne les personnes pourvues d’un emploi et qui ne sont pas tenues d’accomplir des actes positifs de recherche d’emploi.
+- la catégorie E concerne les personnes pourvues d’un emploi et qui ne sont pas tenues d’accomplir des actes positifs de recherche d’emploi.
 
 D’après les données fournies par la Dares, en juillet 2023, les catégories A, B et C, regroupant les demandeurs effectuant des actes positifs de recherche d’emploi, comptaient 5 350 000 inscrits tandis que les catégories D et E en dénombraient 761 000 (1).
 
-# ● Les personnes en recherche d’emploi s’inscrivent auprès de différents opérateurs en fonction de leur situation :
+- Les personnes en recherche d’emploi s’inscrivent auprès de différents opérateurs en fonction de leur situation :
 
 - Pôle emploi est le principal acteur du service public de l’emploi. Aux termes de l’article L. 5311-1 du code du travail, il a pour mission l’accueil, l’orientation, la formation et l’insertion des demandeurs d’emploi ainsi que le placement, le versement d’un revenu de remplacement, l’accompagnement des demandeurs d’emploi et l’aide à la sécurisation des parcours professionnels de tous les salariés.
 
@@ -293,13 +291,13 @@ D’après les données fournies par la Dares, en juillet 2023, les catégories 
 
 # b. Les modalités d’orientation et d’accompagnement diffèrent selon les besoins professionnels et sociaux des personnes sans emploi
 
-# ● Pour les demandeurs d’emploi inscrits volontairement, Pôle emploi propose quatre modalités de suivi ayant vocation à répondre aux besoins divers des demandeurs d’emploi :
+- Pour les demandeurs d’emploi inscrits volontairement, Pôle emploi propose quatre modalités de suivi ayant vocation à répondre aux besoins divers des demandeurs d’emploi :
 
-# – le « suivi et appui à la recherche d’emploi », qui s’adresse aux demandeurs les plus autonomes et proches du marché du travail. Dans ce cadre, les contacts entre le demandeur et son conseiller sont essentiellement dématérialisés ;
+- le « suivi et appui à la recherche d’emploi », qui s’adresse aux demandeurs les plus autonomes et proches du marché du travail. Dans ce cadre, les contacts entre le demandeur et son conseiller sont essentiellement dématérialisés ;
 
-# – l’accompagnement « guidé » pour les demandeurs nécessitant un appui régulier dans leur recherche par des échanges téléphoniques ou physiques ;
+- l’accompagnement « guidé » pour les demandeurs nécessitant un appui régulier dans leur recherche par des échanges téléphoniques ou physiques ;
 
-# – l’accompagnement « renforcé » à destination des personnes les plus éloignées de l’emploi ayant besoin d’entretiens physiques réguliers avec leur conseiller ;
+- l’accompagnement « renforcé » à destination des personnes les plus éloignées de l’emploi ayant besoin d’entretiens physiques réguliers avec leur conseiller ;
 
 (1) Étude d’impact accompagnant le projet de loi, p. 20. (2) Étude d’impact accompagnant le projet de loi, p. 20. (3) Ibid. (4) Drees, Minima sociaux et prestations sociales, 2022.
 
@@ -310,23 +308,23 @@ D’après les données fournies par la Dares, en juillet 2023, les catégories 
 
 Dans leur rapport comparant des services publics de l’emploi de différents pays européens, l’Inspection générale des finances (IGF) et l’Inspection générale des affaires sociales (Igas) notent que la France est le seul pays étudié à proposer des « modes d’accompagnement aussi complexes par leur nombre et par leur dénomination » préconisant, par conséquent, de simplifier ces différents modes d’accompagnement afin qu’ils soient plus compréhensibles pour le public (1).
 
-● Pour les jeunes en particulier les plus exclus qui ne sont ni en formation, ni en emploi, ni en études (2) âgés de 16 à 25 ans révolus – 29 ans pour les jeunes reconnus travailleurs handicapés –, le contrat d’engagement jeune, qui a pris la suite de la garantie jeunes depuis le 1er mars 2022, propose un accompagnement individuel et intensif avec un objectif d’entrée rapide et durable dans l’emploi.
+- Pour les jeunes en particulier les plus exclus qui ne sont ni en formation, ni en emploi, ni en études (2) âgés de 16 à 25 ans révolus – 29 ans pour les jeunes reconnus travailleurs handicapés –, le contrat d’engagement jeune, qui a pris la suite de la garantie jeunes depuis le 1er mars 2022, propose un accompagnement individuel et intensif avec un objectif d’entrée rapide et durable dans l’emploi.
 
 # Ce contrat repose sur :
 
-# – un diagnostic initial approfondi permettant de comprendre la situation économique et sociale du jeune, ses motivations et compétences, les éventuels freins périphériques qu’il rencontre ;
+- un diagnostic initial approfondi permettant de comprendre la situation économique et sociale du jeune, ses motivations et compétences, les éventuels freins périphériques qu’il rencontre ;
 
 - un parcours intensif et personnalisé pouvant durer jusqu’à douze mois avec possibilité de prolonger de six mois pour les jeunes les plus éloignés de l’emploi, avec un minimum de 15 à 20 heures d’activités hebdomadaires tout au long du parcours ;
 
-# – la possibilité de bénéficier de l’ensemble de l’offre de services de Pôle emploi et des missions locales ainsi que d’autres structures comme les écoles de la deuxième chance ou les établissements pour l’insertion dans l’emploi (Epide) ;
+- la possibilité de bénéficier de l’ensemble de l’offre de services de Pôle emploi et des missions locales ainsi que d’autres structures comme les écoles de la deuxième chance ou les établissements pour l’insertion dans l’emploi (Epide) ;
 
-# – un suivi par un conseiller référent dédié organisant des points réguliers avec le jeune ;
+- un suivi par un conseiller référent dédié organisant des points réguliers avec le jeune ;
 
-# – le versement d’une allocation pouvant s’élever jusqu’à 528 euros par mois en fonction de l’âge du bénéficiaire, de ses ressources ou celles de son foyer et à la condition du respect des engagements de son contrat ;
+- le versement d’une allocation pouvant s’élever jusqu’à 528 euros par mois en fonction de l’âge du bénéficiaire, de ses ressources ou celles de son foyer et à la condition du respect des engagements de son contrat ;
 
-# – la mise à disposition d’une application numérique pour faciliter la relation entre le jeune et son conseiller.
+- la mise à disposition d’une application numérique pour faciliter la relation entre le jeune et son conseiller.
 
-# ● L’orientation et l’accompagnement des bénéficiaires du RSA relèvent, en revanche, d’une logique assez distincte :
+- L’orientation et l’accompagnement des bénéficiaires du RSA relèvent, en revanche, d’une logique assez distincte :
 
 (1) IGF-Igas, « Comparaison des services publics de l’emploi de différents pays européens », février 2022, p. 42. (2) Désignés couramment par le terme de « NEET ».
 
@@ -343,11 +341,11 @@ Dans leur rapport comparant des services publics de l’emploi de différents pa
 
 ## Les principaux objectifs de cette expérimentation étaient de :
 
-## – réduire les délais et étapes pour mettre en place un accompagnement personnalisé au plus tôt et améliorer la lisibilité du processus ;
+- réduire les délais et étapes pour mettre en place un accompagnement personnalisé au plus tôt et améliorer la lisibilité du processus ;
 
-## – améliorer la qualité des orientations en remplaçant le calcul du parcours du bénéficiaire par algorithme par un entretien d’orientation socio-professionnel, centré sur la personne ;
+- améliorer la qualité des orientations en remplaçant le calcul du parcours du bénéficiaire par algorithme par un entretien d’orientation socio-professionnel, centré sur la personne ;
 
-## – mobiliser la personne accompagnée dès l’ouverture de droit.
+- mobiliser la personne accompagnée dès l’ouverture de droit.
 
 L’évaluation de cette expérimentation révèle que les entretiens giratoires entraînent une baisse conséquente des délais de prise en charge puisque la date d’ouverture des droits coïncide avec la date d’orientation du bénéficiaire (1). Alors que dans le dispositif de droit commun, une centaine de jours s’écoule entre la demande de RSA et l’entrée en accompagnement, les entretiens giratoires permettent de réduire ce délai à une soixantaine de jours.
 
@@ -366,30 +364,28 @@ D’un point de vue qualitatif, il apparaît que les orientations proposées dif
 
 # c. Un constat largement partagé : un accompagnement insuffisant et inadapté
 
-● D’abord, l’entrée dans le parcours d’insertion professionnelle est loin d’être pleinement satisfaisante. En premier lieu elle pâtit de l’enchevêtrement d’informations à fournir par le demandeur d’emploi, loin de l’objectif « dites-le nous une fois » qui fluidifierait les parcours.
+- D’abord, l’entrée dans le parcours d’insertion professionnelle est loin d’être pleinement satisfaisante. En premier lieu elle pâtit de l’enchevêtrement d’informations à fournir par le demandeur d’emploi, loin de l’objectif « dites-le nous une fois » qui fluidifierait les parcours.
 
 En deuxième lieu, l’étape pourtant fondamentale du diagnostic reste trop souvent une occasion manquée pour la personne en recherche d’emploi d’élaborer un vrai plan d’action, notamment parce que ce plan est rarement effectué directement avec le conseiller.
 
 Enfin, le délai entre l’inscription et la première action d’accompagnement est de toute évidence excessif puisqu’il est en moyenne de trois semaines pour les personnes inscrites à Pôle emploi. Il peut même s’élever jusqu’à cinq mois en moyenne pour les bénéficiaires du RSA, en contradiction avec le délai d’orientation de moins de deux mois inscrit dans la loi (voir commentaire de l’article 3).
 
-# ● Si la loi prévoit bien que l’entrée dans un parcours d’insertion professionnelle s’accompagne d’une orientation vers un organisme accompagnant le bénéficiaire (2), le système actuel est lacunaire pour plusieurs raisons :
+- Si la loi prévoit bien que l’entrée dans un parcours d’insertion professionnelle s’accompagne d’une orientation vers un organisme accompagnant le bénéficiaire (2), le système actuel est lacunaire pour plusieurs raisons :
 
 - un accompagnement insuffisamment personnalisé et intensif. En effet, 80 % des demandeurs d’emploi accompagnés par Pôle emploi le sont selon les modalités « suivi » et « guidé » qui sont, par définition, peu intensives. Plus préoccupant encore, 70 % des bénéficiaires du RSA orientés vers Pôle emploi sont accompagnés selon ces modalités moins engageantes (3) ;
 
-# – le manque de moyens des agents, qui peuvent suivre jusqu’à 100 personnes pour les conseillers en missions locales et près de 450 personnes en moyenne chez Pôle emploi. À titre de comparaison, les conseillers des services
-
-(1) Drees, Minima sociaux et prestations sociales, 2022. (2) Le projet personnalisé d’accès à l’emploi défini à l’article L. 5411-6-1 du code du travail élaboré et actualisé conjointement par le demandeur d’emploi et Pôle emploi retrace ainsi « les actions que Pôle emploi s’engage à mettre en œuvre dans le cadre du service public de l’emploi, notamment en matière d’accompagnement personnalisé et, le cas échéant, de formation et d’aide à la mobilité ». (3) Cour des comptes, Rapport public thématique d’évaluation de politique publique, Le revenu de solidarité active, janvier 2022, p. 42.
+- le manque de moyens des agents, qui peuvent suivre jusqu’à 100 personnes pour les conseillers en missions locales et près de 450 personnes en moyenne chez Pôle emploi. À titre de comparaison, les conseillers des services (1) Drees, Minima sociaux et prestations sociales, 2022. (2) Le projet personnalisé d’accès à l’emploi défini à l’article L. 5411-6-1 du code du travail élaboré et actualisé conjointement par le demandeur d’emploi et Pôle emploi retrace ainsi « les actions que Pôle emploi s’engage à mettre en œuvre dans le cadre du service public de l’emploi, notamment en matière d’accompagnement personnalisé et, le cas échéant, de formation et d’aide à la mobilité ». (3) Cour des comptes, Rapport public thématique d’évaluation de politique publique, Le revenu de solidarité active, janvier 2022, p. 42.
 
 <!-- p. 17 -->
 <!-- entete-page: — 17 — -->
 
 # publics de l’emploi en Allemagne, au Danemark ou en Flandre n’assurent le suivi que de 100 à 150 demandeurs d’emploi (1) ;
 
-# – des parcours d’insertion trop peu orientés vers l’emploi ;
+- des parcours d’insertion trop peu orientés vers l’emploi ;
 
-# – l’absence de visibilité sur l’ensemble des personnes sans emploi en raison de la multiplicité des statuts et des organismes référents.
+- l’absence de visibilité sur l’ensemble des personnes sans emploi en raison de la multiplicité des statuts et des organismes référents.
 
-● Or, l’expérience de la garantie jeunes – et plus encore celle du contrat d’engagement jeune qui l’a remplacée – a démontré une amélioration du taux d’accès à l’emploi de plus de 21 points pour les jeunes bénéficiant de cet accompagnement resserré en comparaison avec les jeunes suivis en mission locale sans être en garantie jeunes (2), plaidant ainsi pour une généralisation de cette démarche d’accompagnement renforcé.
+- Or, l’expérience de la garantie jeunes – et plus encore celle du contrat d’engagement jeune qui l’a remplacée – a démontré une amélioration du taux d’accès à l’emploi de plus de 21 points pour les jeunes bénéficiant de cet accompagnement resserré en comparaison avec les jeunes suivis en mission locale sans être en garantie jeunes (2), plaidant ainsi pour une généralisation de cette démarche d’accompagnement renforcé.
 
 ## 2. Le dispositif proposé par le projet de loi initial
 
@@ -399,7 +395,7 @@ Enfin, le délai entre l’inscription et la première action d’accompagnement
 
 Tout d’abord, l’article 1er refonde la liste d’inscription des demandeurs d’emploi pour y inscrire non plus les seuls demandeurs d’emploi inscrits volontairement mais l’ensemble des personnes sans emploi. Il s’inspire en cela de la proposition de la mission de préfiguration de France Travail préconisant de « permettre une inscription systématique, facilitée et accélérée à France Travail » (3).
 
-# ● Ainsi, le a du 1° du I de l’article 1er réécrit l’article L. 5411-1 du code du travail pour que soient inscrites sur la liste des demandeurs d’emploi auprès du nouvel opérateur France Travail :
+- Ainsi, le a du 1° du I de l’article 1er réécrit l’article L. 5411-1 du code du travail pour que soient inscrites sur la liste des demandeurs d’emploi auprès du nouvel opérateur France Travail :
 
 # 1° La personne en recherche d’emploi qui demande son inscription ;
 
@@ -418,7 +414,7 @@ Tout d’abord, l’article 1er refonde la liste d’inscription des demandeurs 
 
 Le rapporteur partage l’analyse du Conseil d’État qui, dans son avis sur le projet de loi, estime que cet article « transforme ainsi la nature de la liste des demandeurs d’emploi, qui devient un outil de suivi de l’accompagnement de l’ensemble des personnes sans emploi, et non plus seulement de celles qui recherchent un emploi » (1). C’est précisément l’ambition de cette mesure que de permettre à la fois le recensement le plus exhaustif possible des personnes sans emploi et de simplifier les démarches par une inscription automatique, notamment pour les bénéficiaires du RSA qui le seront dès le dépôt de la demande de revenu de solidarité active.
 
-● Pour tenir compte de l’inscription d’un nouveau public plus large que les seuls demandeurs d’emploi, le b du 1° modifie le premier alinéa de l’article L. 5411-2, pour viser expressément « les personnes inscrites sur la liste des demandeurs d’emploi » et non plus les « demandeurs d’emploi ». D’autre part, il prévoit que les modalités de renouvellement périodique de l’inscription seront fixées par arrêté non seulement du ministre chargé de l’emploi, déjà compétent pour prendre cet arrêté, mais également du ministre chargé des solidarités, afin de gérer les modalités d’actualisation spécifiques pour les bénéficiaires du RSA.
+- Pour tenir compte de l’inscription d’un nouveau public plus large que les seuls demandeurs d’emploi, le b du 1° modifie le premier alinéa de l’article L. 5411-2, pour viser expressément « les personnes inscrites sur la liste des demandeurs d’emploi » et non plus les « demandeurs d’emploi ». D’autre part, il prévoit que les modalités de renouvellement périodique de l’inscription seront fixées par arrêté non seulement du ministre chargé de l’emploi, déjà compétent pour prendre cet arrêté, mais également du ministre chargé des solidarités, afin de gérer les modalités d’actualisation spécifiques pour les bénéficiaires du RSA.
 
 Enfin, le c du 1° abroge l’article L. 5411-5 du code du travail, qui prévoit l’impossibilité pour les personnes invalides, bénéficiaires à ce titre d’un avantage social lié à une incapacité totale de travail d’être inscrites sur la liste des demandeurs d’emploi. En effet, ces personnes pouvant cumuler cette pension d’invalidité avec le RSA pourront désormais être inscrites sur la liste des demandeurs d’emploi.
 
@@ -433,7 +429,7 @@ Le 2° du I introduit ainsi une nouvelle section 1 bis au sein du chapitre Ier d
 <!-- p. 19 -->
 <!-- entete-page: — 19 — -->
 
-# ● L’article L. 5411-5 définit les modalités d’orientation des demandeurs d’emploi vers les organismes chargés de leur accompagnement.
+- L’article L. 5411-5 définit les modalités d’orientation des demandeurs d’emploi vers les organismes chargés de leur accompagnement.
 
 Le I prévoit que la personne inscrite sur la liste des demandeurs d’emploi « bénéficie d’un accompagnement vers l’accès ou le retour à l’emploi, le cas échéant par la reprise ou la création d’entreprise, qui peut notamment comporter des aides à la formation, à la mobilité et le cas échéant à visée d’insertion sociale ». Conformément aux préconisations de la mission de préfiguration, l’accent est donc mis sur la visée « emploi » des parcours d’accompagnement (1).
 
@@ -441,11 +437,11 @@ Toutefois, pour les personnes rencontrant des difficultés sociales telles que l
 
 # Le II dresse la liste des organismes qui décident de l’orientation des personnes inscrites sur la liste des demandeurs d’emploi :
 
-# – l’opérateur France Travail, pour toute personne qui n’est pas bénéficiaire du RSA ;
+- l’opérateur France Travail, pour toute personne qui n’est pas bénéficiaire du RSA ;
 
 - le président du conseil départemental pour tous les bénéficiaires du RSA. La compétence exclusive d’orientation des bénéficiaires du RSA par le conseil départemental est ainsi explicitement mentionnée suivant la recommandation de du Conseil d’État (2). Toutefois, cette compétence peut être déléguée par convention à l’opérateur France Travail ;
 
-# – les missions locales pour les personnes qui les sollicitent et ne sont pas bénéficiaires du RSA.
+- les missions locales pour les personnes qui les sollicitent et ne sont pas bénéficiaires du RSA.
 
 Ainsi, le Gouvernement a écarté l’option de confier l’orientation des demandeurs d’emploi à un seul opérateur. En effet, cette option, qui avait le mérite de la simplicité, présentait néanmoins de nombreux inconvénients rappelés par l’étude d’impact (3). Elle aurait tout d’abord réduit le champ des possibilités d’inscription pour les personnes ayant déjà l’habitude de solliciter directement les acteurs spécialisés. Elle n’aurait, par ailleurs, pas permis de valoriser l’expertise des missions locales. Enfin, elle supposait une réorganisation institutionnelle complexe et coûteuse.
 
@@ -464,21 +460,19 @@ L’opérateur France Travail, le président du conseil départemental et les mi
 
 # Le IV établit la liste des organismes vers lesquels les demandeurs d’emploi peuvent être orientés en vue de leur accompagnement :
 
-# – l’opérateur France Travail ;
+- l’opérateur France Travail ;
 
-# – les conseils départementaux ;
+- les conseils départementaux ;
 
-# – les organismes délégataires d’un conseil départemental, dans des conditions fixées par convention, après avis du comité départemental France Travail ;
+- les organismes délégataires d’un conseil départemental, dans des conditions fixées par convention, après avis du comité départemental France Travail ;
 
-# – les missions locales ;
+- les missions locales ;
 
-# – les Cap emploi.
+- les Cap emploi.
 
 Un décret, pris après avis du comité France Travail, fixe les conditions dans lesquelles les demandeurs d’emploi peuvent également être orientés vers d’autres organismes référents, publics ou privés, fournissant des services relatifs au placement, à l’insertion, à la formation, à l’accompagnement et au maintien dans l’emploi des personnes en recherche d’emploi ainsi que les conditions à remplir par les organismes en question. Cette mesure permet de reconnaître l’expertise des organismes déjà compétents aujourd’hui.
 
-# ● L’article L. 5411-5-1 prévoit, en son I, que l’organisme référent chargé d’accompagner le demandeur d’emploi réalise conjointement avec lui un diagnostic global de sa situation, suivant un référentiel défini par le comité national France
-
-(1) Dans son point 7, le Conseil d’État rappelle que l’article 21 de la Constitution permet de confier à une autorité de l’État autre que le Premier ministre le soin de fixer des normes permettant de mettre en œuvre une loi dès lors que cette habilitation ne concerne que des mesures de portée limitée tant par leur champ d’application que par leur contenu.
+- L’article L. 5411-5-1 prévoit, en son I, que l’organisme référent chargé d’accompagner le demandeur d’emploi réalise conjointement avec lui un diagnostic global de sa situation, suivant un référentiel défini par le comité national France (1) Dans son point 7, le Conseil d’État rappelle que l’article 21 de la Constitution permet de confier à une autorité de l’État autre que le Premier ministre le soin de fixer des normes permettant de mettre en œuvre une loi dès lors que cette habilitation ne concerne que des mesures de portée limitée tant par leur champ d’application que par leur contenu.
 
 <!-- p. 21 -->
 <!-- entete-page: — 21 — -->
@@ -487,9 +481,9 @@ Travail. Ce diagnostic global s’inscrit dans la continuité de l’inscription
 
 Il précise, au II, que si la situation de la personne fait apparaître qu’un autre organisme référent serait mieux à même de conduire les actions d’accompagnement nécessaires, l’organisme référent, à la demande de la personne ou de sa propre initiative, saisit, en vue d’une nouvelle décision d’orientation :
 
-# – l’opérateur France Travail lorsque la personne n’est pas bénéficiaire du RSA ;
+- l’opérateur France Travail lorsque la personne n’est pas bénéficiaire du RSA ;
 
-# – le président du conseil départemental du lieu de résidence de la personne lorsque cette dernière est bénéficiaire du RSA.
+- le président du conseil départemental du lieu de résidence de la personne lorsque cette dernière est bénéficiaire du RSA.
 
 # Enfin, un décret précise les modalités d’application de cet article (III).
 
@@ -520,22 +514,20 @@ Sur proposition de la rapporteure, elle a précisé que les décisions de réori
 
 ## 4. Les modifications apportées par la commission
 
-● La commission a tout d’abord précisé que seuls les jeunes accompagnés par les missions locales « en recherche d’emploi » seront inscrits sur la liste des demandeurs d’emploi auprès de l’opérateur France Travail par l’adoption de plusieurs amendements identiques du rapporteur, de M. Ian Boucard et plusieurs de ses collègues du groupe Les Républicains, de MM. Benjamin Saint-Huile et Pierre-André Colombani (groupe Libertés, Indépendants, Outre-mer et Territoires, de Mme Sophie Taillé-Polian et plusieurs de ses collègues du groupe Écologiste - NUPES, de M. Stéphane Viry (groupe Les Républicains), de Mme Christine Decodts et plusieurs de ses collègues du groupe Renaissance, de M. François Gernigon et ses collègues du groupe Horizons et apparentés ainsi que de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (1). En effet, les compétences exercées par les missions locales ne se restreignant pas au seul accompagnement vers l’emploi, il est apparu contreproductif d’inscrire sur la liste des demandeurs d’emploi des jeunes qui souhaiteraient simplement être informés ou auraient vocation à retourner en études ou en formation.
+- La commission a tout d’abord précisé que seuls les jeunes accompagnés par les missions locales « en recherche d’emploi » seront inscrits sur la liste des demandeurs d’emploi auprès de l’opérateur France Travail par l’adoption de plusieurs amendements identiques du rapporteur, de M. Ian Boucard et plusieurs de ses collègues du groupe Les Républicains, de MM. Benjamin Saint-Huile et Pierre-André Colombani (groupe Libertés, Indépendants, Outre-mer et Territoires, de Mme Sophie Taillé-Polian et plusieurs de ses collègues du groupe Écologiste - NUPES, de M. Stéphane Viry (groupe Les Républicains), de Mme Christine Decodts et plusieurs de ses collègues du groupe Renaissance, de M. François Gernigon et ses collègues du groupe Horizons et apparentés ainsi que de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (1). En effet, les compétences exercées par les missions locales ne se restreignant pas au seul accompagnement vers l’emploi, il est apparu contreproductif d’inscrire sur la liste des demandeurs d’emploi des jeunes qui souhaiteraient simplement être informés ou auraient vocation à retourner en études ou en formation.
 
-● Elle a, par ailleurs, supprimé l’abrogation de l’article L. 5411-5 du code du travail, sur proposition de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (2), au motif que les personnes en situation d’invalidité visées par cet article étant reconnues en incapacité de travailler, elles ne devraient pas être inscrites sur la liste des demandeurs d’emploi. En cohérence, elle a également supprimé l’abrogation de l’article L. 5524-1, qui prévoit que l’article L. 5411-5 n’est pas applicable à Mayotte.
+- Elle a, par ailleurs, supprimé l’abrogation de l’article L. 5411-5 du code du travail, sur proposition de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (2), au motif que les personnes en situation d’invalidité visées par cet article étant reconnues en incapacité de travailler, elles ne devraient pas être inscrites sur la liste des demandeurs d’emploi. En cohérence, elle a également supprimé l’abrogation de l’article L. 5524-1, qui prévoit que l’article L. 5411-5 n’est pas applicable à Mayotte.
 
-# ● Sur proposition du rapporteur (3), elle a, en partie, réécrit le second alinéa du I de l’article L. 5411-5-1 afin d’harmoniser sa rédaction avec celle du premier
-
-(1) Amendements AS1470, AS842, AS997, AS1119, AS1238, AS1253, AS1268 et AS1295. (2) Amendement AS70. (3) Amendement AS1471.
+- Sur proposition du rapporteur (3), elle a, en partie, réécrit le second alinéa du I de l’article L. 5411-5-1 afin d’harmoniser sa rédaction avec celle du premier (1) Amendements AS1470, AS842, AS997, AS1119, AS1238, AS1253, AS1268 et AS1295. (2) Amendement AS70. (3) Amendement AS1471.
 
 <!-- p. 23 -->
 <!-- entete-page: — 23 — -->
 
 alinéa du III, ces deux alinéas faisant référence aux difficultés particulières potentiellement rencontrées par le demandeur d’emploi. Elle a ainsi introduit la « garde d’enfant » comme une difficulté pouvant faire temporairement obstacle à la recherche d’emploi ainsi que la « mobilité » par l’adoption d’un sous-amendement de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (1) avec avis favorable du rapporteur. En cohérence, elle a ainsi ajouté parmi les difficultés devant être prises en compte au moment de la décision d’orientation « la situation de proche aidant », sur proposition du rapporteur (2), et la « mobilité », sur propositions identiques de Mme Justine Gruet et plusieurs de ses collègues du groupe Les Républicains ainsi que de MM. Pierre Dharréville et Yannick Monnet (groupe Gauche démocrate et républicaine - NUPES) (3).
 
-● Enfin, s’agissant des critères au fondement de la décision d’orientation, la commission a précisé, malgré un avis défavorable du rapporteur, qu’ils pourraient être définis par des associations représentatives des personnes handicapées et des aidants, sur proposition de M. Thibault Bazin (groupe Les Républicains) (4).
+- Enfin, s’agissant des critères au fondement de la décision d’orientation, la commission a précisé, malgré un avis défavorable du rapporteur, qu’ils pourraient être définis par des associations représentatives des personnes handicapées et des aidants, sur proposition de M. Thibault Bazin (groupe Les Républicains) (4).
 
-● Au demeurant, la commission a adopté onze amendements rédactionnels du rapporteur ainsi que trois amendements identiques (5) du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés relatifs à la nouvelle dénomination de l’opérateur France Travail et du réseau des acteurs de l’insertion et de l’emploi, dont le contenu est détaillé au commentaire de l’article 5.
+- Au demeurant, la commission a adopté onze amendements rédactionnels du rapporteur ainsi que trois amendements identiques (5) du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés relatifs à la nouvelle dénomination de l’opérateur France Travail et du réseau des acteurs de l’insertion et de l’emploi, dont le contenu est détaillé au commentaire de l’article 5.
 
 # * * *
 
@@ -556,7 +548,7 @@ alinéa du III, ces deux alinéas faisant référence aux difficultés particuli
 
 # i. Le projet personnalisé d’accès à l’emploi pour les demandeurs d’emploi.
 
-● Les obligations du demandeur d’emploi en matière de recherche d’emploi sont formalisées dans un projet personnalisé d’accès à l’emploi (PPAE) défini à l’article L. 5411-6-1 du code du travail. Les règles relatives au PPAE sont elles-mêmes définies dans le code du travail depuis la loi du 1er août 2008 relative aux droits et devoirs des demandeurs d’emploi (1). Elles ne sont donc pas régies par les partenaires sociaux dans le cadre de la convention d’assurance chômage.
+- Les obligations du demandeur d’emploi en matière de recherche d’emploi sont formalisées dans un projet personnalisé d’accès à l’emploi (PPAE) défini à l’article L. 5411-6-1 du code du travail. Les règles relatives au PPAE sont elles-mêmes définies dans le code du travail depuis la loi du 1er août 2008 relative aux droits et devoirs des demandeurs d’emploi (1). Elles ne sont donc pas régies par les partenaires sociaux dans le cadre de la convention d’assurance chômage.
 
 La possibilité d’élaborer un PPAE est ouverte à tout demandeur d’emploi. Pôle emploi ou l’organisme participant au service public de l’emploi doit donc inviter chaque demandeur d’emploi à construire un PPAE (2). Néanmoins, en application de l’article L. 5411-6 du code du travail, seuls les demandeurs d’emploi « immédiatement disponibles pour occuper un emploi » sont tenus de participer à la définition et à l’actualisation du PPAE et sont concernés par d’éventuelles sanctions en cas de manquements aux obligations résultant du PPAE.
 
@@ -573,13 +565,13 @@ Dans le détail, le PPAE précise, en tenant compte de la formation du demandeur
 
 # faciliter son retour à l’emploi, notamment en matière d’accompagnement personnalisé et, le cas échéant, de formation et d’aide à la mobilité. Il doit s’agir d’un plan individualisé.
 
-# ● Parmi les actions envisagées, peuvent notamment figurer au PPAE :
+- Parmi les actions envisagées, peuvent notamment figurer au PPAE :
 
-# – des aides à la mobilité (aides aux déplacements, à la double résidence ou au déménagement) ;
+- des aides à la mobilité (aides aux déplacements, à la double résidence ou au déménagement) ;
 
-# – des aides à la formation (actions de formation, aides à la validation des acquis de l’expérience, etc.)
+- des aides à la formation (actions de formation, aides à la validation des acquis de l’expérience, etc.)
 
-# – diverses prestations en nature (ateliers organisés par Pôle emploi, bilans de compétence).
+- diverses prestations en nature (ateliers organisés par Pôle emploi, bilans de compétence).
 
 Le PPAE est actualisé périodiquement. À cette occasion, les éléments constitutifs de l’offre raisonnable d’emploi (ORE) sont révisés, notamment pour accroître les perspectives de retour à l’emploi en application de l’article L. 5411-6-3 du code du travail.
 
@@ -587,15 +579,15 @@ Le PPAE est actualisé périodiquement. À cette occasion, les éléments consti
 
 # ii. Pacea et CEJ pour les jeunes en difficulté âgés de 16 à 25 ans révolus
 
-● Créé par la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (1), le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) est le cadre contractuel de l’accompagnement des jeunes de 16 à 25 ans révolus. Il mentionne :
+- Créé par la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (1), le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) est le cadre contractuel de l’accompagnement des jeunes de 16 à 25 ans révolus. Il mentionne :
 
-# – les phases du parcours, leurs objectifs et leur durée définis par le bénéficiaire et le conseiller en mission locale ;
+- les phases du parcours, leurs objectifs et leur durée définis par le bénéficiaire et le conseiller en mission locale ;
 
 - les engagements de chaque partie au contrat pour chaque phase. Le bénéficiaire s’engage à participer activement aux différentes actions prévues au sein des phases d’accompagnement et garantit le caractère sincère et exact des informations qu’il communique pour se voir attribuer l’allocation ponctuelle prévue à l’article L. 5131-5 du code du travail ;
 
-# – le cas échéant, l’attribution d’une allocation ponctuelle et son montant ne pouvant excéder le montant mensuel du RSA hors forfait logement.
+- le cas échéant, l’attribution d’une allocation ponctuelle et son montant ne pouvant excéder le montant mensuel du RSA hors forfait logement.
 
-# ● Le contrat d’engagement jeune décrit supra (2) repose sur la même logique que le Pacea mais définit plus précisément le plan d’action de l’accompagnement intensif.
+- Le contrat d’engagement jeune décrit supra (2) repose sur la même logique que le Pacea mais définit plus précisément le plan d’action de l’accompagnement intensif.
 
 (1) Article 46 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. (2) Voir commentaire de l’article 1er.
 
@@ -608,23 +600,23 @@ Le PPAE est actualisé périodiquement. À cette occasion, les éléments consti
 
 ## Parmi les éléments positifs, la mission relève :
 
-## – une dynamique incontestable du dispositif avec plus de 300 000 jeunes bénéficiaires, l’estimation du Gouvernement ayant été interprétée comme une cible à atteindre ;
+- une dynamique incontestable du dispositif avec plus de 300 000 jeunes bénéficiaires, l’estimation du Gouvernement ayant été interprétée comme une cible à atteindre ;
 
 - un dispositif qui a rencontré son public s’adressant avant tout aux jeunes non diplômés, des zones prioritaires de la politique de la ville et de revitalisation rurale ainsi qu’aux demandeurs d’emploi en situation de handicap mieux intégrés que dans l’ancien dispositif de garantie jeunes ;
 
-## – un retour positif tant des bénéficiaires que des conseillers sur ce dispositif innovant.
+- un retour positif tant des bénéficiaires que des conseillers sur ce dispositif innovant.
 
 ## S’agissant des points de vigilance, le rapport pointe :
 
-## – une difficulté à aller vers l’intégralité des 900 000 « NEET » puisque 70 % des bénéficiaires du CEJ étaient déjà connus du service public de l’emploi ;
+- une difficulté à aller vers l’intégralité des 900 000 « NEET » puisque 70 % des bénéficiaires du CEJ étaient déjà connus du service public de l’emploi ;
 
-## – s’agissant de l’objectif hebdomadaire de 15 à 20 heures d’activité accompagnée, il apparaît qu’en dépit d’une moyenne d’activité supérieure à 15 heures, 40 % des bénéficiaires n’atteignent pas ce seuil et 20 % sont en dessous de 5 heures ;
+- s’agissant de l’objectif hebdomadaire de 15 à 20 heures d’activité accompagnée, il apparaît qu’en dépit d’une moyenne d’activité supérieure à 15 heures, 40 % des bénéficiaires n’atteignent pas ce seuil et 20 % sont en dessous de 5 heures ;
 
-## – l’entretien hebdomadaire serait réalisé dans moins d’un cas sur deux même s’il faut toutefois nuancer la signification de cette donnée au niveau national puisque l’accompagnement peut se traduire par des modalités différentes localement ;
+- l’entretien hebdomadaire serait réalisé dans moins d’un cas sur deux même s’il faut toutefois nuancer la signification de cette donnée au niveau national puisque l’accompagnement peut se traduire par des modalités différentes localement ;
 
 - une différence de traitement entre le portefeuille des conseillers Pôle emploi, limité nationalement à 30 bénéficiaires du CEJ pour des contrats de six mois par conseiller, tandis que le portefeuille des conseillers en missions locales peut comprendre 50 jeunes en CEJ voire une centaine d’autres dans le cadre du Pacea ;
 
-## – un mécanisme de sanctions qui serait aujourd’hui trop complexe et trop lent.
+- un mécanisme de sanctions qui serait aujourd’hui trop complexe et trop lent.
 
 ## La création du réseau France Travail et d’un contrat d’engagement unique pour toutes les personnes sans emploi est de nature à améliorer ce dispositif encore extrêmement récent.
 
@@ -643,23 +635,23 @@ En application des articles L. 262-35 et L. 262-36 du code de l’action sociale
 
 # i. Pour les demandeurs d’emploi inscrits à Pôle emploi
 
-# ● Pour les demandeurs d’emploi, les motifs de sanction sont de différente nature :
+- Pour les demandeurs d’emploi, les motifs de sanction sont de différente nature :
 
-# – absence à une action de formation ou à un rendez-vous ;
+- absence à une action de formation ou à un rendez-vous ;
 
-# – refus à deux reprises, sans motif légitime, d’une offre raisonnable d’emploi ;
+- refus à deux reprises, sans motif légitime, d’une offre raisonnable d’emploi ;
 
-# – impossibilité de justifier de l’accomplissement d’actes positifs et répétés en vue de retrouver un emploi ;
+- impossibilité de justifier de l’accomplissement d’actes positifs et répétés en vue de retrouver un emploi ;
 
-# – refus, sans motif légitime, d’élaborer ou d’actualiser le PPAE ;
+- refus, sans motif légitime, d’élaborer ou d’actualiser le PPAE ;
 
-# – refus de se soumettre à une visite médicale d’aptitude ;
+- refus de se soumettre à une visite médicale d’aptitude ;
 
-# – fraude ou fausse déclaration.
+- fraude ou fausse déclaration.
 
 # Dans son avis sur le projet de loi, le Conseil d’État rappelle que les engagements souscrits par le demandeur d’emploi dans son PPAE circonscrivent les motifs pour lesquels une sanction peut lui être infligée (1).
 
-# ● La sanction se traduit par la radiation par Pôle emploi.
+- La sanction se traduit par la radiation par Pôle emploi.
 
 # En 2022, 640 000 radiations ont été prononcées, en hausse d’environ 17 % par rapport aux années 2021, 2019 et 2018 – l’année 2020 n’étant pas significative puisque les radiations ont été suspendues du fait de la crise sanitaire.
 
@@ -690,23 +682,23 @@ La radiation entraîne l’impossibilité d’obtenir une nouvelle inscription p
 
 ## Le processus de contestation d’une décision se décline en trois étapes successives :
 
-## – une réclamation en agence ;
+- une réclamation en agence ;
 
-## – une demande de médiation auprès du médiateur régional ;
+- une demande de médiation auprès du médiateur régional ;
 
-## – un éventuel recours contentieux devant le tribunal administratif.
+- un éventuel recours contentieux devant le tribunal administratif.
 
 ## Depuis le 1er juillet 2022, la demande de médiation préalable est obligatoire (MPO) avant de pouvoir saisir le juge administratif (1). Cette demande doit s’exercer dans un délai de deux mois suivant la notification de la décision contestée.
 
 ## Dans son rapport de 2022 (2), le médiateur national de Pôle emploi fait état de la répartition suivante des motifs de saisine :
 
-## – 56 % des demandes de médiation sont relatives à une radiation à la suite d’une absence à une convocation ou à un rendez-vous ;
+- 56 % des demandes de médiation sont relatives à une radiation à la suite d’une absence à une convocation ou à un rendez-vous ;
 
-## – 22 % sont liées à une radiation pour refus de prestations ou insuffisance de recherche d’emploi ;
+- 22 % sont liées à une radiation pour refus de prestations ou insuffisance de recherche d’emploi ;
 
-## – 17 % concernent les radiations pour déclaration inexacte ou mensongère ;
+- 17 % concernent les radiations pour déclaration inexacte ou mensongère ;
 
-## – 5 % concernent le contrôle de la recherche d’emploi.
+- 5 % concernent le contrôle de la recherche d’emploi.
 
 (1) Décret n° 2022-433 du 25 mars 2022 relatif à la procédure de médiation préalable obligatoire applicable à certains litiges de la fonction publique et à certains litiges sociaux.
 
@@ -714,11 +706,9 @@ La radiation entraîne l’impossibilité d’obtenir une nouvelle inscription p
 
 # ii. Pour les jeunes bénéficiant du CEJ ou du Pacea
 
-● Le bénéfice du contrat d’engagement jeune est conditionné au respect d’exigences d’engagement, d’assiduité et de motivation en vertu de l’article L. 5131-6 du code du travail. Un décret du 18 février 2022 prévoit un régime de sanctions graduées applicables en cas de manquement du jeune à ses obligations contractuelles (2) :
+- Le bénéfice du contrat d’engagement jeune est conditionné au respect d’exigences d’engagement, d’assiduité et de motivation en vertu de l’article L. 5131-6 du code du travail. Un décret du 18 février 2022 prévoit un régime de sanctions graduées applicables en cas de manquement du jeune à ses obligations contractuelles (2) :
 
-# – pour les jeunes engagés en CEJ et inscrits comme demandeurs d’emploi, les modalités de sanction spécifiques au contrat d’engagement priment sur celles
-
-(1) Données fournies par Pôle emploi aux rapporteurs. (2) Décret n° 2022-199 du 18 février 2022 relatif au contrat d’engagement jeune et portant diverses mesures d’application de l’article 208 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
+- pour les jeunes engagés en CEJ et inscrits comme demandeurs d’emploi, les modalités de sanction spécifiques au contrat d’engagement priment sur celles (1) Données fournies par Pôle emploi aux rapporteurs. (2) Décret n° 2022-199 du 18 février 2022 relatif au contrat d’engagement jeune et portant diverses mesures d’application de l’article 208 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 29 -->
 <!-- entete-page: — 29 — -->
@@ -729,9 +719,9 @@ La radiation entraîne l’impossibilité d’obtenir une nouvelle inscription p
 
 Dans son rapport précité, l’Igas met en garde contre des dispositifs de sanction « aujourd’hui très incohérents entre eux : comment justifier qu’un bénéficiaire du CEJ qui touche l’ARE n’encoure pas les mêmes sanctions à comportement égal qu’un autre qui touche l’allocation CEJ ? » (1).
 
-# ● Pour les jeunes en Pacea, le contrat d’engagement prend fin en cas de manquement du bénéficiaire à ses obligations contractuelles en vertu de l’article R. 5131-13 du code du travail.
+- Pour les jeunes en Pacea, le contrat d’engagement prend fin en cas de manquement du bénéficiaire à ses obligations contractuelles en vertu de l’article R. 5131-13 du code du travail.
 
-# ● Le régime de sanctions s’appliquant aux bénéficiaires du RSA est détaillé dans le commentaire de l’article 3.
+- Le régime de sanctions s’appliquant aux bénéficiaires du RSA est détaillé dans le commentaire de l’article 3.
 
 ## 2. Les dispositions proposées par le dispositif initial
 
@@ -745,7 +735,7 @@ La création d’un contrat unique intitulé « contrat d’engagement » concr�
 
 L’intitulé de la section 2 du chapitre Ier du titre Ier du livre IV de la cinquième partie du code du travail est ainsi modifié pour mentionner le contrat d’engagement (a du 1° du I). Aux termes du b du 1° du I, les articles L. 5411-6 à L. 5411-6-3 du code du travail sont réécrits.
 
-# ● Le nouvel article L. 5411-6 définit le contenu du contrat d’engagement.
+- Le nouvel article L. 5411-6 définit le contenu du contrat d’engagement.
 
 # Le I dispose que toute personne inscrite sur la liste des demandeurs d’emploi en application de l’article L. 5411-5-2 tel que réécrit par l’article 1er élabore et signe
 
@@ -760,9 +750,9 @@ L’intitulé de la section 2 du chapitre Ier du titre Ier du livre IV de la cin
 
 - les engagements de l’organisme référent, notamment les actions mises en œuvre en matière d’accompagnement personnalisé du demandeur d’emploi et, le cas échéant, de formation et de levée des freins périphériques à l’emploi. Ces engagements comportent la désignation d’un référent unique en son sein, chargé de l’accompagnement du demandeur d’emploi pendant la durée du contrat ;
 
-# – les engagements du demandeur d’emploi, parmi lesquels son assiduité et sa participation active aux actions d’insertion sociale ou professionnelle ;
+- les engagements du demandeur d’emploi, parmi lesquels son assiduité et sa participation active aux actions d’insertion sociale ou professionnelle ;
 
-# – un plan d’action, précisant les objectifs d’insertion sociale ou professionnelle et, le cas échéant, le niveau d’intensité de l’accompagnement requis. Ce plan doit comporter des actions de formation, d’accompagnement et d’appui.
+- un plan d’action, précisant les objectifs d’insertion sociale ou professionnelle et, le cas échéant, le niveau d’intensité de l’accompagnement requis. Ce plan doit comporter des actions de formation, d’accompagnement et d’appui.
 
 Dans son avis sur le projet de loi (1), le Conseil d’État rappelle que les éventuelles carences de l’opérateur du service public de l’emploi dans l’exercice de ses missions d’accompagnement personnalisé sont susceptibles de constituer des fautes de nature à engager sa responsabilité (2). Le rapporteur souscrit à ce rappel et réaffirme son attachement aux obligations d’accompagnement qui incombent aussi aux opérateurs.
 
@@ -770,7 +760,7 @@ Sur le modèle du PPAE, le contrat d’engagement, élaboré en fonction des bes
 
 # Le contrat d’engagement précise les droits du demandeur d’emploi, ainsi que les voies et les délais de recours contre les sanctions susceptibles d’être prononcées en cas d’inobservation de sa part.
 
-● Le I de l’article L. 5411-6-1 reprend les éléments constitutifs de l’offre raisonnable d’emploi tels qu’aujourd’hui définis à savoir « la nature et les caractéristiques de l’emploi ou des emplois recherchés, la zone géographique privilégiée et le niveau de salaire attendu » et précise toutefois les nouvelles conditions dans lesquelles le contrat d’engagement définit ces éléments constitutifs de l’offre raisonnable d’emploi en distinguant deux cas de figure :
+- Le I de l’article L. 5411-6-1 reprend les éléments constitutifs de l’offre raisonnable d’emploi tels qu’aujourd’hui définis à savoir « la nature et les caractéristiques de l’emploi ou des emplois recherchés, la zone géographique privilégiée et le niveau de salaire attendu » et précise toutefois les nouvelles conditions dans lesquelles le contrat d’engagement définit ces éléments constitutifs de l’offre raisonnable d’emploi en distinguant deux cas de figure :
 
 (1) Avis n° 407.112 du Conseil d’État précité, point 8, p. 3. (2) Conseil d’État, 28 décembre 2018, n° 411846.
 
@@ -785,15 +775,15 @@ Les éléments constitutifs de l’ORE peuvent être révisés, comme c’est le
 
 Si le projet professionnel du demandeur d’emploi comporte la reprise ou la création d’entreprise, le contrat d’engagement en définit les éléments essentiels et comporte là aussi les actes que l’intéressé est tenu de réaliser. En cas de « démission-reconversion » telle que visée par l’article L. 5422-1 du code du travail, le contrat d’engagement intègre le projet de reconversion du demandeur d’emploi.
 
-# ● Pour tenir compte de l’impossibilité pour les personnes en parcours social de rechercher un emploi à court terme, le II précise que ces dispositions relatives à l’ORE ne s’appliqueront pas à leurs situations.
+- Pour tenir compte de l’impossibilité pour les personnes en parcours social de rechercher un emploi à court terme, le II précise que ces dispositions relatives à l’ORE ne s’appliqueront pas à leurs situations.
 
-# ● Le c du 1°, le 2° et le 3° du I opèrent les coordinations nécessaires au sein du code du travail, la référence au « contrat d’engagement » se substituant désormais à celle du « projet personnalisé d’accès à l’emploi ».
+- Le c du 1°, le 2° et le 3° du I opèrent les coordinations nécessaires au sein du code du travail, la référence au « contrat d’engagement » se substituant désormais à celle du « projet personnalisé d’accès à l’emploi ».
 
 # b. Le contrôle des engagements des demandeurs d’emploi
 
 Le a du 4° du I renomme la section 1 du chapitre VI du titre II du livre IV de la cinquième partie « Contrôle des engagements des demandeurs d’emploi » tandis que le b réécrit intégralement l’article L. 5426-1 du code du travail relatif au contrôle de la recherche d’emploi.
 
-● Aux termes du I de l’article L. 5426-1, le contrôle des engagements des demandeurs d’emploi est en principe exercé par l’opérateur France Travail, qui sera compétent pour prendre, s’il y a lieu, la mesure de radiation de la liste des demandeurs d’emploi.
+- Aux termes du I de l’article L. 5426-1, le contrôle des engagements des demandeurs d’emploi est en principe exercé par l’opérateur France Travail, qui sera compétent pour prendre, s’il y a lieu, la mesure de radiation de la liste des demandeurs d’emploi.
 
 Lors des auditions, la question des modalités de contrôle a pu être soulevée, certains acteurs plaidant pour une consolidation de l’approche globale du « contrôle de la recherche d’emploi », moins automatique et plus en phase avec la situation propre des demandeurs d’emploi, développée par des équipes spécialisées de Pôle depuis quelques années. Cette ambition rejoint l’une des propositions de la mission de préfiguration préconisant de « déployer des équipes territoriales pluridisciplinaires dédiées au contrôle des engagements afin de rendre le régime de sanctions plus adapté aux situations et plus effectif » (1). En l’état actuel des débats, il n’est, néanmoins, pas apparu opportun de reprendre cette proposition dans le cadre du projet de loi ayant vocation à poser un cadre plus général du régime des droits et devoirs.
 
@@ -812,28 +802,28 @@ Lors de son audition, le haut-commissaire Thibaut Guilluy a mis en garde contre 
 
 - les missions locales assureraient le contrôle des engagements des jeunes qu’elles accompagnement et seraient compétentes pour prononcer les mesures de suspension ou de suppression des allocations versées au titre du Pacea ou de l’allocation CEJ dont elles informeraient France Travail. Elles proposeraient, s’il y a lieu, à ce dernier la mesure de radiation de la liste des demandeurs d’emploi.
 
-● Le II de l’article L. 5426-1 dispose que l’opérateur France Travail, le président du conseil départemental et les missions locales informent le comité départemental France Travail, créé par l’article 4 du projet de loi, chacun pour ce qui les concerne, de la mise en œuvre et des résultats du contrôle des engagements des demandeurs d’emploi.
+- Le II de l’article L. 5426-1 dispose que l’opérateur France Travail, le président du conseil départemental et les missions locales informent le comité départemental France Travail, créé par l’article 4 du projet de loi, chacun pour ce qui les concerne, de la mise en œuvre et des résultats du contrôle des engagements des demandeurs d’emploi.
 
 (1) Proposition n° 68 de la mission de préfiguration France Travail.
 
 <!-- p. 33 -->
 <!-- entete-page: — 33 — -->
 
-# ● Le III précise que l’opérateur France Travail, le président du conseil départemental et les missions locales peuvent, par convention, organiser des modalités conjointes de contrôle.
+- Le III précise que l’opérateur France Travail, le président du conseil départemental et les missions locales peuvent, par convention, organiser des modalités conjointes de contrôle.
 
 # c. L’articulation avec les dispositifs dédiés aux jeunes
 
-# ● Le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea)
+- Le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea)
 
 # Le 1° et le 2° du II modifient les articles L. 5131-4 et L. 5131-5 du code du travail pour mettre en adéquation les dispositions relatives au PACEA avec la création du nouveau contrat d’engagement :
 
-# – d’une part, le diagnostic visé à l’article L. 5131-4 destiné à identifier les besoins du jeune lors de l’élaboration du Pacea est intégré au diagnostic global introduit par l’article 1er du projet de loi ;
+- d’une part, le diagnostic visé à l’article L. 5131-4 destiné à identifier les besoins du jeune lors de l’élaboration du Pacea est intégré au diagnostic global introduit par l’article 1er du projet de loi ;
 
-# – d’autre part, le contrat signé préalablement à l’entrée en Pacea sera désormais, dans une logique d’unification, le contrat d’engagement.
+- d’autre part, le contrat signé préalablement à l’entrée en Pacea sera désormais, dans une logique d’unification, le contrat d’engagement.
 
 # Enfin, la précision selon laquelle le Pacea est conclu avec l’État est supprimée puisqu’en pratique, il est déjà conclu avec la mission locale.
 
-# ● Le contrat d’engagement jeune (CEJ)
+# Le contrat d’engagement jeune (CEJ)
 
 Le 3° du II fait du contrat d’engagement jeune une modalité du contrat d’engagement. Pour rappel, le contrat d’engagement introduit par l’article 2 s’inspire pour une large part du contrat d’engagement jeune, notamment s’agissant de l’intensité de l’accompagnement des bénéficiaires.
 
@@ -847,12 +837,12 @@ Pour chaque demandeur d’emploi dont il assure, à cette date, l’accompagneme
 
 ## 3. Les modifications apportées par le Sénat
 
-# ● Outre des amendements rédactionnels et de coordination, la commission des affaires sociales a, comme sur l’ensemble des articles du projet de loi, modifié la dénomination de l’opérateur France Travail pour maintenir la dénomination actuelle de Pôle emploi.
+- Outre des amendements rédactionnels et de coordination, la commission des affaires sociales a, comme sur l’ensemble des articles du projet de loi, modifié la dénomination de l’opérateur France Travail pour maintenir la dénomination actuelle de Pôle emploi.
 
 <!-- p. 34 -->
 <!-- entete-page: — 34 — -->
 
-# ● Elle a, de surcroît, fait évoluer le texte sur plusieurs points en commission.
+- Elle a, de surcroît, fait évoluer le texte sur plusieurs points en commission.
 
 En premier lieu, elle a adopté un amendement de la rapporteure visant à préciser dans la loi que la durée hebdomadaire d’activité qu’il sera demandé au demandeur d’emploi d’accomplir est « d’au moins quinze heures » au motif que cet objectif fixé par le Gouvernement devait trouver une traduction législative.
 
@@ -860,7 +850,7 @@ En deuxième lieu, elle a adopté un autre amendement de la rapporteure prévoya
 
 Enfin, elle a adopté un amendement de M. Philippe Mouiller (groupe Les Républicains) ouvrant la possibilité à tous les prescripteurs habilités de l’insertion par l’activité économique (IAE), en particulier les nouveaux prescripteurs habilités par la loi du 14 décembre 2020, de prescrire des périodes de mise en situation en milieu professionnel (PMSMP), partant du constat que les personnes engagées dans un parcours d’IAE pouvaient être freinées dans leur projet d’immersion faute de prescripteurs.
 
-# ● En séance publique, les sénateurs ont apporté au texte des modifications complémentaires ayant toutes reçu un avis favorable de la commission.
+- En séance publique, les sénateurs ont apporté au texte des modifications complémentaires ayant toutes reçu un avis favorable de la commission.
 
 Ils ont tout d’abord adopté un amendement de Mme Nathalie Delattre (groupe du Rassemblement Démocratique et Social Européen) visant à préciser que l’organisme référent s’engage dans le contrat d’engagement à mettre en œuvre des actions visant à la « levée des freins périphériques » à l’emploi que peut rencontrer le demandeur.
 
@@ -873,24 +863,22 @@ Enfin, ils ont adopté – avec un avis défavorable du Gouvernement – un amen
 
 ## 4. Les modifications apportées par la commission
 
-● La commission a, tout d’abord, modifié l’intitulé du contrat d’engagement pour le nommer « contrat d’engagement réciproque » sur proposition de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (1) et avec avis favorable du rapporteur, au motif que cette précision traduit bien les engagements du demandeur d’emploi, d’une part, et ceux de l’organisme référent, d’autre part.
+- La commission a, tout d’abord, modifié l’intitulé du contrat d’engagement pour le nommer « contrat d’engagement réciproque » sur proposition de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés (1) et avec avis favorable du rapporteur, au motif que cette précision traduit bien les engagements du demandeur d’emploi, d’une part, et ceux de l’organisme référent, d’autre part.
 
-● Elle a tenu à préciser que la durée hebdomadaire d’activité du demandeur d’emploi qu’il réalisera dans le cadre de son plan d’action est d’au moins 15 heures « si cela s’avère adapté à la situation particulière du demandeur d’emploi et aux difficultés qu’il rencontre ». Cette proposition conjointe du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés (2) vise à tenir compte de la réalité des besoins et de la situation des personnes pour l’ensemble desquelles un tel accompagnement ne sera pas nécessairement adapté et ainsi ne pas mettre en difficulté des personnes qui ont besoin d’un accompagnement plus progressif.
+- Elle a tenu à préciser que la durée hebdomadaire d’activité du demandeur d’emploi qu’il réalisera dans le cadre de son plan d’action est d’au moins 15 heures « si cela s’avère adapté à la situation particulière du demandeur d’emploi et aux difficultés qu’il rencontre ». Cette proposition conjointe du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés (2) vise à tenir compte de la réalité des besoins et de la situation des personnes pour l’ensemble desquelles un tel accompagnement ne sera pas nécessairement adapté et ainsi ne pas mettre en difficulté des personnes qui ont besoin d’un accompagnement plus progressif.
 
-● Sur proposition à nouveau conjointe du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés, la commission est revenue sur l’articulation systématique entre la liste des demandeurs d’emploi et la liste des bénéficiaires du RSA introduite par le Sénat. Cette disposition prévoyait que lorsqu’une mesure de radiation de la liste des bénéficiaires du RSA était prise à l’encontre de celui-ci, le président du conseil départemental en informait l’opérateur France Travail qui, en conséquence, devait procéder à la radiation à la liste des demandeurs d’emploi. Symétriquement, l’opérateur France Travail, lorsque celui-ci est l’organisme référent d’un bénéficiaire du RSA, pouvait proposer au président du conseil départemental, outre les mesures de suspension et de suppression déjà prévues dans le projet de loi, la radiation de la liste des bénéficiaires du RSA. Cette disposition n’apparaissait pas opportune pour faciliter le retour à l’emploi du bénéficiaire du RSA.
+- Sur proposition à nouveau conjointe du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés, la commission est revenue sur l’articulation systématique entre la liste des demandeurs d’emploi et la liste des bénéficiaires du RSA introduite par le Sénat. Cette disposition prévoyait que lorsqu’une mesure de radiation de la liste des bénéficiaires du RSA était prise à l’encontre de celui-ci, le président du conseil départemental en informait l’opérateur France Travail qui, en conséquence, devait procéder à la radiation à la liste des demandeurs d’emploi. Symétriquement, l’opérateur France Travail, lorsque celui-ci est l’organisme référent d’un bénéficiaire du RSA, pouvait proposer au président du conseil départemental, outre les mesures de suspension et de suppression déjà prévues dans le projet de loi, la radiation de la liste des bénéficiaires du RSA. Cette disposition n’apparaissait pas opportune pour faciliter le retour à l’emploi du bénéficiaire du RSA.
 
-● En outre, la commission a complété l’article L. 5426-1 du code du travail, sur proposition du rapporteur (3), pour préciser que « le contrôle des engagements des demandeurs d’emploi effectué par l’opérateur France Travail, le président du conseil départemental et les organismes mentionnés à l’article L. 5314-1 comprend une part minimale de contrôle aléatoire ».
+- En outre, la commission a complété l’article L. 5426-1 du code du travail, sur proposition du rapporteur (3), pour préciser que « le contrôle des engagements des demandeurs d’emploi effectué par l’opérateur France Travail, le président du conseil départemental et les organismes mentionnés à l’article L. 5314-1 comprend une part minimale de contrôle aléatoire ».
 
-# ● Enfin, toujours sur proposition du rapporteur (4), elle a supprimé le 6° de l’article L. 5135-2 du code du travail, introduit par le Sénat, au motif que cette
-
-(1) Amendement AS126. (2) Amendements AS1483, AS1225 et AS1264. (3) Amendement AS1477. (4) Amendement AS1481.
+- Enfin, toujours sur proposition du rapporteur (4), elle a supprimé le 6° de l’article L. 5135-2 du code du travail, introduit par le Sénat, au motif que cette (1) Amendement AS126. (2) Amendements AS1483, AS1225 et AS1264. (3) Amendement AS1477. (4) Amendement AS1481.
 
 <!-- p. 36 -->
 <!-- entete-page: — 36 — -->
 
 disposition visant à permettre aux prescripteurs habilités de l’insertion par l’activité économique de prescrire les périodes de mise en situation en milieu professionnel définies à l’article L. 5135-2 du code du travail est déjà possible dans le cadre d’une convention conclue avec les acteurs du service public de l’insertion et de l’emploi.
 
-● Au demeurant, la commission a adopté sept amendements rédactionnels du rapporteur ainsi que trois amendements identiques (1) du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés relatifs à la nouvelle dénomination de l’opérateur France Travail et du réseau des acteurs de l’insertion et de l’emploi (voir commentaire de l’article 5).
+- Au demeurant, la commission a adopté sept amendements rédactionnels du rapporteur ainsi que trois amendements identiques (1) du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés relatifs à la nouvelle dénomination de l’opérateur France Travail et du réseau des acteurs de l’insertion et de l’emploi (voir commentaire de l’article 5).
 
 # * * *
 
@@ -927,11 +915,11 @@ L’article 3 tire les conséquences dans le code de l’action sociale et des f
 
 Créé par la loi du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion (1) en remplacement du revenu minimum d’insertion (RMI) (2) et de l’allocation de parent isolé (API), le revenu de solidarité active (RSA) repose sur trois objectifs :
 
-# – assurer à ses bénéficiaires des moyens convenables d’existence afin de lutter contre la pauvreté ;
+- assurer à ses bénéficiaires des moyens convenables d’existence afin de lutter contre la pauvreté ;
 
-# – encourager l’exercice ou le retour à une activité professionnelle ;
+- encourager l’exercice ou le retour à une activité professionnelle ;
 
-# – aider à l’insertion sociale des bénéficiaires.
+- aider à l’insertion sociale des bénéficiaires.
 
 La réforme du RSA s’inscrit dans une démarche dite « d’activation » des dépenses sociales qui vise à octroyer un minimum de ressources aux personnes en difficulté tout en incitant à l’activité professionnelle, reposant sur l’idée sous-jacente que le travail doit toujours mieux payer que l’allocation. À la différence du RMI, le RSA prévoit ainsi qu’en cas d’activité professionnelle, le bénéficiaire voit son allocation diminuer non plus du total de ses revenus du travail, mais seulement d’une fraction.
 
@@ -961,15 +949,15 @@ Source : CNAF
 
 ## Le RSA a été conçu comme un dispositif de droit commun, s’adressant à l’ensemble de la population en âge de travailler. Aussi les conditions pour le percevoir sont-elles peu restrictives :
 
-## – être âgé de plus de 25 ans ou sans condition d’âge pour les personnes assumant la charge d’au moins un enfant né ou à naître ou ayant travaillé au moins deux années au cours des trois dernières années ;
+- être âgé de plus de 25 ans ou sans condition d’âge pour les personnes assumant la charge d’au moins un enfant né ou à naître ou ayant travaillé au moins deux années au cours des trois dernières années ;
 
-## – résider en France au moins neuf mois dans l’année ;
+- résider en France au moins neuf mois dans l’année ;
 
-## – être Français ou citoyen de l’Espace économique européen ou Suisse ou avoir un titre de séjour en cours de validité depuis cinq ans minimum ;
+- être Français ou citoyen de l’Espace économique européen ou Suisse ou avoir un titre de séjour en cours de validité depuis cinq ans minimum ;
 
-## – avoir des ressources mensuelles qui ne dépassent pas les plafonds en vigueur ;
+- avoir des ressources mensuelles qui ne dépassent pas les plafonds en vigueur ;
 
-## – faire d’abord valoir ses droits à l’ensemble des autres prestations sociales (allocation de retour à l’emploi, AAH, retraite...)
+- faire d’abord valoir ses droits à l’ensemble des autres prestations sociales (allocation de retour à l’emploi, AAH, retraite...)
 
 Dans les faits, les bénéficiaires du RSA sont autant des femmes que des hommes (1). Ce sont pour plus de la moitié des personnes isolées et pour un tiers des parents isolés dont l’écrasante majorité sont des femmes (96 %). Il serait faux de penser que les bénéficiaires du RSA ne travaillent pas puisque fin 2018, 15 % des bénéficiaires avaient un emploi à cette date et 39 % avaient travaillé au cours de l’année suivante. Néanmoins, les emplois qu’ils occupent sont plus précaires que la moyenne puisque seuls 26 % des bénéficiaires salariés occupent un CDI contre 56 % pour l’ensemble des salariés (2).
 
@@ -990,21 +978,21 @@ Au total, avec une dépense d’allocation s’élevant à 11,7 milliards d’eu
 
 # La section 3 du chapitre II du titre VI du livre II du code de l’action sociale et des familles est consacrée aux « droits et devoirs du bénéficiaire du revenu de solidarité active ».
 
-● L’article L. 262-27 définit d’abord les droits de l’allocataire à bénéficier d’un « accompagnement social et professionnel adapté à ses besoins et organisé par un référent unique ». En contrepartie, l’article L. 262-28 dispose qu’il est « tenu, lorsqu’il est sans emploi ou ne tire de l’exercice d’une activité professionnelle que des revenus inférieurs à une limite fixée par décret, de rechercher un emploi, d’entreprendre les démarches nécessaires à la création de sa propre activité ou d’entreprendre les actions nécessaires à une meilleure insertion sociale ou professionnelle ».
+- L’article L. 262-27 définit d’abord les droits de l’allocataire à bénéficier d’un « accompagnement social et professionnel adapté à ses besoins et organisé par un référent unique ». En contrepartie, l’article L. 262-28 dispose qu’il est « tenu, lorsqu’il est sans emploi ou ne tire de l’exercice d’une activité professionnelle que des revenus inférieurs à une limite fixée par décret, de rechercher un emploi, d’entreprendre les démarches nécessaires à la création de sa propre activité ou d’entreprendre les actions nécessaires à une meilleure insertion sociale ou professionnelle ».
 
 Deux critères alternatifs déterminent donc les personnes soumises aux droits et devoirs : être sans emploi ou avoir des revenus d’activité inférieurs à 500 euros mensuels au cours des trois derniers mois (2). Par conséquent, ces critères ne s’imposent pas aux personnes les plus proches de l’emploi même si dans les faits, ils concernent la quasi-intégralité des bénéficiaires (98 %) (3).
 
 Le RSA étant une allocation familialisée, les mêmes droits et devoirs s’appliquent au bénéficiaire et à son conjoint, concubin ou partenaire lié par un pacte civil de solidarité. Toutefois, chacun signe son propre projet personnalisé d’accès à l’emploi en cas d’orientation vers Pôle emploi ou son propre contrat d’engagement réciproque (4).
 
-● Une fois terminée la phase d’instruction de la demande de RSA et obtenue l’ouverture de droits notifiée au département, s’enclenche le processus d’orientation dont le président du conseil départemental est responsable aux termes de l’article L. 262-29 du code de l’action sociale et des familles.
+- Une fois terminée la phase d’instruction de la demande de RSA et obtenue l’ouverture de droits notifiée au département, s’enclenche le processus d’orientation dont le président du conseil départemental est responsable aux termes de l’article L. 262-29 du code de l’action sociale et des familles.
 
 # L’objectif de l’orientation est triple :
 
-# – permettre d’engager l’accompagnement le plus rapidement possible pour l’ensemble des personnes concernées ;
+- permettre d’engager l’accompagnement le plus rapidement possible pour l’ensemble des personnes concernées ;
 
-# – proposer la modalité d’accompagnement la plus adaptée à la situation de la personne ;
+- proposer la modalité d’accompagnement la plus adaptée à la situation de la personne ;
 
-# – viser prioritairement le retour à l’emploi.
+- viser prioritairement le retour à l’emploi.
 
 (1) Cour des comptes, Le revenu de solidarité active, rapport public thématique précité, pp. 47-48. (2) Article D. 262-65 du code de l’action sociale et des familles. (3) Drees, Minima sociaux et prestations sociales, édition 2022. (4) Article L. 262-27 du code de l’action sociale et des familles.
 
@@ -1017,7 +1005,7 @@ Le RSA étant une allocation familialisée, les mêmes droits et devoirs s’app
 
 - lorsqu’il apparaît que des difficultés tenant notamment aux conditions de logement, à l’absence de logement ou à l’état de santé font temporairement obstacle à l’engagement du bénéficiaire dans une démarche de recherche d’emploi, il est orienté vers les autorités ou organismes compétents en matière d’insertion sociale ;
 
-# – lorsque le bénéficiaire est âgé de moins de 25 ans et que sa situation le justifie, vers les missions locales pour l’insertion professionnelle et sociale des jeunes.
+- lorsque le bénéficiaire est âgé de moins de 25 ans et que sa situation le justifie, vers les missions locales pour l’insertion professionnelle et sociale des jeunes.
 
 #### ORIENTATION DES BÉNÉFICIAIRES SELON LES ORGANISMES
 
@@ -1042,9 +1030,9 @@ Source : Drees, Enquête OARSA, 2021.
 <!-- p. 41 -->
 <!-- entete-page: — 41 — -->
 
-# ● L’organisme vers lequel le bénéficiaire du RSA a été orienté désigne le référent unique chargé de le suivre. La contractualisation des droits et devoirs est formalisée :
+- L’organisme vers lequel le bénéficiaire du RSA a été orienté désigne le référent unique chargé de le suivre. La contractualisation des droits et devoirs est formalisée :
 
-# – si l’organisme est Pôle emploi, par un projet personnalisé d’accès à l’emploi (1) ;
+- si l’organisme est Pôle emploi, par un projet personnalisé d’accès à l’emploi (1) ;
 
 - s’il s’agit d’un autre organisme participant au service public de l’emploi, par un contrat d’engagement réciproque conclu avec le département dans un délai d’un mois, énumérant les engagements réciproques en matière d’insertion professionnelle (article L. 262-35 du code de l’action sociale et des familles) ;
 
@@ -1074,15 +1062,15 @@ Source : commission des affaires sociales.
 <!-- p. 42 -->
 <!-- entete-page: — 42 — -->
 
-# ● En application de l’article L. 262-37 du code de l’action sociale et des familles, la suspension s’applique dans les situations suivantes :
+- En application de l’article L. 262-37 du code de l’action sociale et des familles, la suspension s’applique dans les situations suivantes :
 
-# – lorsque, du fait du bénéficiaire et sans motif légitime, le projet personnalisé d’accès à l’emploi ou le contrat d’engagement n’est pas établi dans les délais prévus ou n’est pas renouvelé ;
+- lorsque, du fait du bénéficiaire et sans motif légitime, le projet personnalisé d’accès à l’emploi ou le contrat d’engagement n’est pas établi dans les délais prévus ou n’est pas renouvelé ;
 
-# – lorsque, sans motif légitime, les dispositions du projet personnalisé d’accès à l’emploi ou les stipulations du contrat d’engagement ne sont pas respectées par le bénéficiaire ;
+- lorsque, sans motif légitime, les dispositions du projet personnalisé d’accès à l’emploi ou les stipulations du contrat d’engagement ne sont pas respectées par le bénéficiaire ;
 
-# – lorsque le bénéficiaire accompagné par Pôle emploi a été radié de la liste des demandeurs d’emploi ;
+- lorsque le bénéficiaire accompagné par Pôle emploi a été radié de la liste des demandeurs d’emploi ;
 
-# – lorsque le bénéficiaire refuse de se soumettre aux contrôles prévus par la loi.
+- lorsque le bénéficiaire refuse de se soumettre aux contrôles prévus par la loi.
 
 La sanction ne peut intervenir sans que le bénéficiaire, assisté à sa demande par une personne de son choix, ait été mis en mesure de faire connaître ses observations aux équipes pluridisciplinaires du conseil départemental dans un délai ne pouvant excéder un mois.
 
@@ -1090,7 +1078,7 @@ La sanction ne peut intervenir sans que le bénéficiaire, assisté à sa demand
 
 # À l’issue de la suspension, le versement du RSA est repris, sur décision du président du conseil départemental, à compter de la date de conclusion d’un PPAE ou d’un CER.
 
-● Au terme de la durée de la suspension, si le bénéficiaire a déjà fait l’objet d’une décision de suspension antérieure, le président du conseil départemental procède à la radiation de la liste des bénéficiaires du RSA, mettant fin au droit à l’allocation (1).
+- Au terme de la durée de la suspension, si le bénéficiaire a déjà fait l’objet d’une décision de suspension antérieure, le président du conseil départemental procède à la radiation de la liste des bénéficiaires du RSA, mettant fin au droit à l’allocation (1).
 
 # Après une radiation faisant suite à une décision de suspension, le bénéfice du RSA est subordonné, dans l’année qui suit la sanction, à la signature préalable d’un PPAE ou d’un CER.
 
@@ -1105,7 +1093,7 @@ La sanction ne peut intervenir sans que le bénéficiaire, assisté à sa demand
 
 # Le rapport d’évaluation sur le RSA publié par la Cour des comptes en janvier 2022 (1) souligne de graves lacunes dans l’orientation et l’accompagnement des bénéficiaires du RSA.
 
-# ● D’une part, l’étape de l’orientation des bénéficiaires est jugée « problématique » car aucun des trois des objectifs identifiés de l’orientation n’est rempli :
+- D’une part, l’étape de l’orientation des bénéficiaires est jugée « problématique » car aucun des trois des objectifs identifiés de l’orientation n’est rempli :
 
 - s’agissant tout d’abord du nombre de personnes orientées. Par construction, la cible de personnes orientées parmi celles soumises aux droits et devoirs est de 100 %. Or, d’après les données de la Drees en 2019, le taux est de 82 % au niveau national et chute à 48 % pour les personnes allocataires depuis moins de six mois, témoignant de la lenteur de la prise en charge.
 
@@ -1135,23 +1123,23 @@ Source : commission des affaires sociales.
 
 Par ailleurs, le nombre de réorientations qui permettraient de corriger une mauvaise trajectoire pour permettre un accompagnement plus cohérent du bénéficiaire est extrêmement résiduel puisque selon la Drees, seules 6 % des personnes ont connu un changement de type d’accompagnement en 2021 (1).
 
-# ● D’autre part, l’accompagnement social et professionnel des bénéficiaires est largement défaillant tant quantitativement que qualitativement.
+- D’autre part, l’accompagnement social et professionnel des bénéficiaires est largement défaillant tant quantitativement que qualitativement.
 
 En effet, seuls 48 % des bénéficiaires orientés disposent effectivement d’un contrat d’engagement réciproque en 2021. Il ne faut pas exclure que les travailleurs sociaux peuvent toutefois réaliser des actions d’accompagnement hors de ce cadre. Quand un tel contrat existe son contenu est très peu engageant – voire « vide de substance » selon les termes de la Cour des comptes – à la fois sur le plan professionnel et social. Selon la Drees, en 2021 :
 
-# – 90 % des CER ne contiennent aucune action visant à trouver des activités, des stages ou de formations à visée professionnelle ;
+- 90 % des CER ne contiennent aucune action visant à trouver des activités, des stages ou de formations à visée professionnelle ;
 
-# – 78 % ne contiennent aucune action visant à inscrire les personnes dans un parcours de recherche d’emploi ;
+- 78 % ne contiennent aucune action visant à inscrire les personnes dans un parcours de recherche d’emploi ;
 
-# – 87 % ne contiennent aucune action visant à faciliter le lien social (développement de l’autonomie sociale, activités collectives, etc.).
+- 87 % ne contiennent aucune action visant à faciliter le lien social (développement de l’autonomie sociale, activités collectives, etc.).
 
 # Au total, la faiblesse du contrat d’engagement réciproque fragilise la portée des droits et des devoirs puisque le non-respect des clauses peut difficilement être retenu comme un motif de sanction comme cela est pourtant prévu par le législateur.
 
-● Enfin, le RSA n’est aujourd’hui pas un tremplin vers l’emploi puisque le taux de retour à l’emploi des bénéficiaires du RSA est de 3,9 % par mois en 2019. Ce taux est nettement inférieur à la moyenne des demandeurs d’emploi (8,2 %) mais aussi à la totalité des publics « sensibles » (6,5 % pour les chômeurs de longue durée, 5,4 % pour les résidents en quartiers prioritaires de la politique de la ville). Seuls les travailleurs handicapés ont un taux plus faible mais voisin de 3,3 %.
+- Enfin, le RSA n’est aujourd’hui pas un tremplin vers l’emploi puisque le taux de retour à l’emploi des bénéficiaires du RSA est de 3,9 % par mois en 2019. Ce taux est nettement inférieur à la moyenne des demandeurs d’emploi (8,2 %) mais aussi à la totalité des publics « sensibles » (6,5 % pour les chômeurs de longue durée, 5,4 % pour les résidents en quartiers prioritaires de la politique de la ville). Seuls les travailleurs handicapés ont un taux plus faible mais voisin de 3,3 %.
 
 # ii. Le RSA a déjà l’objet de plusieurs expérimentations visant à corriger ses défaillances structurelles
 
-● La stratégie nationale de prévention et de lutte contre la pauvreté 2018-2022 qui s’est déroulée dans le cadre d’une contractualisation entre l’État et les départements a posé un premier jalon dans l’accélération de l’orientation et de l’accompagnement des bénéficiaires du RSA.
+- La stratégie nationale de prévention et de lutte contre la pauvreté 2018-2022 qui s’est déroulée dans le cadre d’une contractualisation entre l’État et les départements a posé un premier jalon dans l’accélération de l’orientation et de l’accompagnement des bénéficiaires du RSA.
 
 (1) Drees, Minima sociaux et prestations sociales, édition 2022.
 
@@ -1160,21 +1148,21 @@ En effet, seuls 48 % des bénéficiaires orientés disposent effectivement d’u
 
 # L’une des mesures phares (1) pour renforcer l’accompagnement des bénéficiaires du RSA se traduit par deux objectifs quantitatifs :
 
-# – d’une part, l’orientation de tous les bénéficiaires du RSA en un mois à compter de la notification de l’entrée dans le RSA au conseil départemental – objectif plus ambitieux que les deux mois prévus par le législateur ;
+- d’une part, l’orientation de tous les bénéficiaires du RSA en un mois à compter de la notification de l’entrée dans le RSA au conseil départemental – objectif plus ambitieux que les deux mois prévus par le législateur ;
 
-# – d’autre part, la signature d’un contrat d’engagement pour 100 % des allocataires le mois suivant l’orientation.
+- d’autre part, la signature d’un contrat d’engagement pour 100 % des allocataires le mois suivant l’orientation.
 
 # D’après le troisième rapport annuel du comité d’évaluation de la stratégie nationale de prévention et de lutte contre la pauvreté (2), cette mesure a produit en 2021 les résultats suivants :
 
-# – 56 % des nouveaux entrants sont orientés en moins d’un mois contre 45 % en 2019 ;
+- 56 % des nouveaux entrants sont orientés en moins d’un mois contre 45 % en 2019 ;
 
-# – 59 % des nouveaux entrants dans le RSA ont obtenu un premier rendez-vous d’accompagnement moins de deux semaines après l’orientation contre 19 % en 2019 ;
+- 59 % des nouveaux entrants dans le RSA ont obtenu un premier rendez-vous d’accompagnement moins de deux semaines après l’orientation contre 19 % en 2019 ;
 
-# – 64 % des nouveaux entrants au RSA ont signé leur CER en moins de deux mois contre 22 % en 2019.
+- 64 % des nouveaux entrants au RSA ont signé leur CER en moins de deux mois contre 22 % en 2019.
 
 Cette mesure relativement couronnée de succès s’inscrit, par ailleurs, dans une démarche plus large de création d’un service public de l’insertion et de l’emploi (SPIE) expérimenté depuis le 5 mars 2020. Quatorze territoires expérimentateurs ont été sélectionnés pour mettre en œuvre des actions novatrices permettant de renforcer l’offre de service aux bénéficiaires et de proposer de nouvelles formes de coopération intégrée entre acteurs. Les premières évaluations de cette expérimentation relèvent que « les nouvelles modalités d’entrée en parcours déployées dans les territoires expérimentateurs se traduisent par un changement de posture des bénéficiaires, qui sont davantage impliqués dans le démarrage de leur parcours (3) ».
 
-● La mission de préfiguration France Travail en cours a défini dix-huit territoires pilotes et volontaires pour expérimenter un nouvel accompagnement des bénéficiaires du RSA. Cette mission a vocation à tester les modalités opérationnelles des principes du présent projet de loi sur l’accompagnement renforcé des bénéficiaires du RSA.
+- La mission de préfiguration France Travail en cours a défini dix-huit territoires pilotes et volontaires pour expérimenter un nouvel accompagnement des bénéficiaires du RSA. Cette mission a vocation à tester les modalités opérationnelles des principes du présent projet de loi sur l’accompagnement renforcé des bénéficiaires du RSA.
 
 (1) Mesure 3.8 : pour généraliser l’accompagnement vers l’emploi des allocataires, un État garant du service public de l’insertion : renforcement des droits et devoirs et obligation contractualisée avec les départements de réaliser sous un mois l’instruction de la demande et l’orientation de tout nouveau bénéficiaire. (2) Comité d’évaluation de la stratégie nationale de prévention et de lutte contre la pauvreté, rapport 2022, juillet 2022. (3) Évaluation de l’expérimentation sur 14 territoires d’un service public de l’insertion et de l’emploi (SPIE), mars 2022.
 
@@ -1187,30 +1175,30 @@ La mise en œuvre de cette expérimentation déployée depuis le printemps 2023 
 
 # Cette expérimentation vise plusieurs objectifs spécifiques :
 
-# – modéliser des parcours plus efficaces en matière d’insertion dans l’emploi ;
+- modéliser des parcours plus efficaces en matière d’insertion dans l’emploi ;
 
-# – concrétiser un droit réel à l’accompagnement socio-professionnel intensif, assuré par des tailles de portefeuilles réduites ;
+- concrétiser un droit réel à l’accompagnement socio-professionnel intensif, assuré par des tailles de portefeuilles réduites ;
 
-# – mettre en œuvre la réciprocité des engagements des pouvoirs publics et des bénéficiaires du RSA ;
+- mettre en œuvre la réciprocité des engagements des pouvoirs publics et des bénéficiaires du RSA ;
 
-# – associer les employeurs à chaque étape pour répondre à leurs besoins en s’appuyant sur les compétences des personnes sans emploi.
+- associer les employeurs à chaque étape pour répondre à leurs besoins en s’appuyant sur les compétences des personnes sans emploi.
 
 # Concrètement, les actions prévues par les départements volontaires se manifestent, à droit constant, par :
 
-# – un ciblage exhaustif de l’ensemble des bénéficiaires du RSA sur un bassin de vie donné ;
+- un ciblage exhaustif de l’ensemble des bénéficiaires du RSA sur un bassin de vie donné ;
 
 <!-- p. 48 -->
 <!-- entete-page: — 48 — -->
 
-# – une orientation accélérée et facilitée sur la base d’un référentiel d’orientation partagé ;
+- une orientation accélérée et facilitée sur la base d’un référentiel d’orientation partagé ;
 
-# – un diagnostic socio-professionnel global et approfondi ;
+- un diagnostic socio-professionnel global et approfondi ;
 
-# – un accompagnement individualisé et intensif avec un objectif de 15 à 20 heures d’activité par semaine ;
+- un accompagnement individualisé et intensif avec un objectif de 15 à 20 heures d’activité par semaine ;
 
-# – une coordination opérationnelle de la relation avec les employeurs conduite par Pôle emploi ;
+- une coordination opérationnelle de la relation avec les employeurs conduite par Pôle emploi ;
 
-# – une gouvernance stratégique pour l’expérimentation, sous le pilotage du préfet et du président du conseil départemental, assortie d’un comité de suivi.
+- une gouvernance stratégique pour l’expérimentation, sous le pilotage du préfet et du président du conseil départemental, assortie d’un comité de suivi.
 
 #### UN EXEMPLE : LE PARCOURS DES BÉNÉFICIAIRES DU RSA À TOURCOING
 
@@ -1229,13 +1217,13 @@ Le Gouvernement a fait le choix aux articles 1er et 2 de créer un contrat d’e
 
 # a. L’inscription des engagements des bénéficiaires du RSA dans le droit commun des demandeurs d’emploi
 
-● Tirant les conséquences de la suppression du projet personnalisé d’accès à l’emploi (PPAE) et du contrat d’engagement réciproque (CER) à l’article 2, le a du 3° du I substitue à l’article L. 262-27 du code de l’action sociale et des familles la référence à ces contrats celle au nouveau contrat d’engagement.
+- Tirant les conséquences de la suppression du projet personnalisé d’accès à l’emploi (PPAE) et du contrat d’engagement réciproque (CER) à l’article 2, le a du 3° du I substitue à l’article L. 262-27 du code de l’action sociale et des familles la référence à ces contrats celle au nouveau contrat d’engagement.
 
-# ● En conséquence, la même coordination est assurée aux articles L. 262-38 (b du 10 ° du I) et L. 262-44 (13 ° du I).
+- En conséquence, la même coordination est assurée aux articles L. 262-38 (b du 10 ° du I) et L. 262-44 (13 ° du I).
 
-● Le b du 3° du I prévoit l’inscription automatique du bénéficiaire du RSA et de son conjoint, concubin ou partenaire de pacs sur la liste des demandeurs d’emploi lors de la demande d’allocation, en cohérence avec les dispositions prévues à l’article 1er du projet de loi.
+- Le b du 3° du I prévoit l’inscription automatique du bénéficiaire du RSA et de son conjoint, concubin ou partenaire de pacs sur la liste des demandeurs d’emploi lors de la demande d’allocation, en cohérence avec les dispositions prévues à l’article 1er du projet de loi.
 
-● Le c du 3° du I précise que lorsque le bénéficiaire n’est pas soumis aux droits et devoirs, il peut solliciter chaque année un rendez-vous auprès de l’organisme référent vers lequel il a été orienté pour évoquer les conditions permettant l’amélioration de sa situation professionnelle.
+- Le c du 3° du I précise que lorsque le bénéficiaire n’est pas soumis aux droits et devoirs, il peut solliciter chaque année un rendez-vous auprès de l’organisme référent vers lequel il a été orienté pour évoquer les conditions permettant l’amélioration de sa situation professionnelle.
 
 Les dispositions relatives aux conjoints, concubins ou partenaires de pacs n’évoluent donc pas sur le fond puisque comme aujourd’hui, chacun des membres du couple signera son propre contrat d’engagement et le seuil, fixé par décret au-delà duquel le partenaire n’est pas soumis aux droits et devoirs est inchangé (1).
 
@@ -1256,9 +1244,9 @@ Suivant les préconisations de la mission de préfiguration qui fait le constat 
 
 Aux termes de l’article L. 262-37 réécrit, le président du conseil départemental peut décider la suspension, en tout ou partie et pour une durée qu’il fixe, du versement du revenu de solidarité active lorsque, sauf motif légitime, le bénéficiaire :
 
-# – refuse d’élaborer ou d’actualiser le contrat d’engagement ;
+- refuse d’élaborer ou d’actualiser le contrat d’engagement ;
 
-# – ne respecte pas tout ou partie des obligations énoncées dans ce contrat.
+- ne respecte pas tout ou partie des obligations énoncées dans ce contrat.
 
 # La suspension du versement du RSA ne fera évidemment pas obstacle à la poursuite de l’accompagnement proposé au bénéficiaire.
 
@@ -1270,11 +1258,11 @@ Une fois que le bénéficiaire se sera conformé aux obligations dont la méconn
 
 # Le président du conseil départemental peut toujours décider la suppression en tout ou partie du versement du RSA si le bénéficiaire :
 
-# – persiste dans le manquement qui a donné lieu à une suspension ;
+- persiste dans le manquement qui a donné lieu à une suspension ;
 
-# – réitère, dans un délai fixé par décret en Conseil d’État, un manquement pour lequel il a fait l’objet d’une mesure de suspension ;
+- réitère, dans un délai fixé par décret en Conseil d’État, un manquement pour lequel il a fait l’objet d’une mesure de suspension ;
 
-# – refuse de se soumettre au contrôle du respect de ses engagements.
+- refuse de se soumettre au contrôle du respect de ses engagements.
 
 Afin de clarifier l’articulation entre les deux sanctions, le terme actuel de « suspension » visé aux articles L. 262-19, L. 262-25, L. 262-38 du code de l’action sociale et des familles de l’allocation est remplacé par celui de « suppression » puisque le bénéficiaire ne peut pas récupérer les sommes non perçues lorsqu’il se conforme à ses obligations. Il s’agit donc davantage d’une suppression que d’une suspension. Les 1° et 2° ainsi que le a du 10° du I opèrent cette coordination.
 
@@ -1297,34 +1285,34 @@ En revanche, pour la suppression uniquement, la sanction ne peut intervenir qu�
 
 Pour les bénéficiaires du RSA dont il est l’organisme référent, l’opérateur France Travail peut proposer au président du conseil départemental des sanctions de suspension ou de suppression de l’allocation. La proposition de sanction sera transmise, après que le bénéficiaire, informé par France Travail des faits reprochés et de la sanction encourue, aura été mis en mesure de faire connaître ses observations avec l’assistance, à sa demande, d’une personne de son choix. Il est informé par l’opérateur France Travail de la proposition transmise et des motifs.
 
-# ● Deux cas de figure se présentent ensuite selon la nature de la sanction et le rôle qu’entend jouer le président du conseil départemental :
+- Deux cas de figure se présentent ensuite selon la nature de la sanction et le rôle qu’entend jouer le président du conseil départemental :
 
 - dans le cas d’une suspension, si le président du conseil départemental entend statuer lui-même sur les faits reprochés, il le fait savoir à l’opérateur France Travail dans un délai fixé par décret en Conseil d’État. À défaut, l’opérateur prononcera lui-même la sanction qu’il a proposée et en informera le président du conseil départemental.
 
 Si le président du conseil départemental statue lui-même, il ne pourra prendre une mesure plus sévère que celle proposée par l’opérateur France Travail sans que le bénéficiaire ait été préalablement mis en mesure de faire connaître ses observations ;
 
-# – dans le cas d’une suppression, le président du conseil départemental ne peut prendre une mesure plus sévère que celle proposée par l’opérateur sans que le bénéficiaire ait été préalablement mis en demeure de faire connaître ses observations et que l’avis de l’équipe pluridisciplinaire ait été recueilli.
+- dans le cas d’une suppression, le président du conseil départemental ne peut prendre une mesure plus sévère que celle proposée par l’opérateur sans que le bénéficiaire ait été préalablement mis en demeure de faire connaître ses observations et que l’avis de l’équipe pluridisciplinaire ait été recueilli.
 
 <!-- p. 52 -->
 <!-- entete-page: — 52 — -->
 
 Dans tous les cas où le président du conseil départemental prononcera une sanction à l’égard d’un bénéficiaire du RSA dont l’opérateur France Travail est l’organisme référent, il devra informer ce dernier de la nature, de la durée et du montant de la sanction qu’il a prononcée.
 
-● Le président du conseil départemental peut déléguer à l’opérateur France Travail, pour une durée déterminée et pour l’ensemble des bénéficiaires du RSA résidant dans le département dont l’opérateur est l’organisme référent, le prononcé des mesures de suspension du versement du RSA. L’opérateur France Travail doit alors informer le président du conseil départemental des sanctions qu’il prononce dans ce cadre.
+- Le président du conseil départemental peut déléguer à l’opérateur France Travail, pour une durée déterminée et pour l’ensemble des bénéficiaires du RSA résidant dans le département dont l’opérateur est l’organisme référent, le prononcé des mesures de suspension du versement du RSA. L’opérateur France Travail doit alors informer le président du conseil départemental des sanctions qu’il prononce dans ce cadre.
 
 # Dans son avis sur le projet de loi, le Conseil d’État signale que le pouvoir réglementaire devra veiller à ce qu’un délai suffisant soit laissé au conseil départemental pour se prononcer (1).
 
 # d. Le maintien de la compétence du département dans l’orientation des bénéficiaires du RSA
 
-● L’article L. 262-29 relatif au rôle du président du conseil départemental dans l’orientation des bénéficiaires du RSA est entièrement réécrit par le 4° du I afin d’encadrer l’exercice de cette compétence aux conditions prévues à l’article L. 5411-5 du code du travail. Réécrit par l’article 1er, l’article L. 5411-5 du code du travail définit les modalités d’orientation des demandeurs d’emploi vers les organismes chargés de leur accompagnement dans le cadre du nouveau réseau France Travail.
+- L’article L. 262-29 relatif au rôle du président du conseil départemental dans l’orientation des bénéficiaires du RSA est entièrement réécrit par le 4° du I afin d’encadrer l’exercice de cette compétence aux conditions prévues à l’article L. 5411-5 du code du travail. Réécrit par l’article 1er, l’article L. 5411-5 du code du travail définit les modalités d’orientation des demandeurs d’emploi vers les organismes chargés de leur accompagnement dans le cadre du nouveau réseau France Travail.
 
 L’option de confier la compétence d’orientation pour tous les demandeurs d’emploi à France Travail a ainsi été écartée pour les bénéficiaires du RSA car elle aurait remis en cause la compétence d’orientation reconnue aux présidents des conseils départementaux et ne permettait pas de prendre en compte les améliorations entreprises ces dernières années dans le cadre de la stratégie nationale de lutte contre la pauvreté.
 
 # Si le président du conseil départemental garde une compétence de principe dans l’orientation des bénéficiaires du RSA, l’opérateur France Travail pourra toutefois procéder à cette orientation, par dérogation :
 
-# – soit lorsque le président du conseil départemental lui aura délégué cette compétence ;
+- soit lorsque le président du conseil départemental lui aura délégué cette compétence ;
 
-# – soit lorsque la décision d’orientation ne sera pas intervenue dans un délai prévu par décret.
+- soit lorsque la décision d’orientation ne sera pas intervenue dans un délai prévu par décret.
 
 (1) Avis n° 407.112 du Conseil d’État précité, point 13, p. 6.
 
@@ -1333,23 +1321,23 @@ L’option de confier la compétence d’orientation pour tous les demandeurs d�
 
 # Cette disposition vise à s’assurer d’une orientation accélérée des bénéficiaires du RSA en comparaison avec les délais trop longs et trop hétérogènes selon les départements constatés aujourd’hui.
 
-● Le 5° du I précise, à l’article L. 262-30, que le bénéficiaire du RSA réalise avec son référent unique un diagnostic global de sa situation, sur le fondement du référentiel élaboré par le comité national France Travail. Il abroge, de surcroît, au dernier alinéa de cet article la possibilité pour le président du conseil départemental de désigner un correspondant chargé de suivre les évolutions de la situation des bénéficiaires et d’appuyer les actions des référents.
+- Le 5° du I précise, à l’article L. 262-30, que le bénéficiaire du RSA réalise avec son référent unique un diagnostic global de sa situation, sur le fondement du référentiel élaboré par le comité national France Travail. Il abroge, de surcroît, au dernier alinéa de cet article la possibilité pour le président du conseil départemental de désigner un correspondant chargé de suivre les évolutions de la situation des bénéficiaires et d’appuyer les actions des référents.
 
-● L’article L. 262-31 fait l’objet d’une nouvelle rédaction au 6° du I afin de préciser le parcours du bénéficiaire bénéficiant de l’accompagnement à vocation d’insertion sociale. Si, à l’issue d’un délai de six mois à compter de la signature ou de la révision du contrat d’engagement, pouvant aller jusqu’à douze mois dans des cas fixés par décret, le bénéficiaire n’est pas en mesure de s’engager dans une démarche de recherche d’emploi, sa situation fait l’objet d’un diagnostic réalisé conjointement par l’opérateur France Travail et le référent unique.
+- L’article L. 262-31 fait l’objet d’une nouvelle rédaction au 6° du I afin de préciser le parcours du bénéficiaire bénéficiant de l’accompagnement à vocation d’insertion sociale. Si, à l’issue d’un délai de six mois à compter de la signature ou de la révision du contrat d’engagement, pouvant aller jusqu’à douze mois dans des cas fixés par décret, le bénéficiaire n’est pas en mesure de s’engager dans une démarche de recherche d’emploi, sa situation fait l’objet d’un diagnostic réalisé conjointement par l’opérateur France Travail et le référent unique.
 
 # Au vu de ce diagnostic :
 
-# – soit le président du conseil départemental prend une nouvelle décision d’orientation ;
+- soit le président du conseil départemental prend une nouvelle décision d’orientation ;
 
-# – soit l’organisme avec lequel le contrat d’engagement procède, avec le bénéficiaire, à la révision du contrat.
+- soit l’organisme avec lequel le contrat d’engagement procède, avec le bénéficiaire, à la révision du contrat.
 
-# ● Par cohérence avec ces nouvelles dispositions, le 7° du I abroge les articles suivants du code de l’action sociale et des familles :
+- Par cohérence avec ces nouvelles dispositions, le 7° du I abroge les articles suivants du code de l’action sociale et des familles :
 
-# – l’article L. 262-32 sur la possibilité de conclure une convention portant sur l’orientation et l’accompagnement des bénéficiaires du RSA ;
+- l’article L. 262-32 sur la possibilité de conclure une convention portant sur l’orientation et l’accompagnement des bénéficiaires du RSA ;
 
-# – l’article L. 262-33 sur la convention fixant les objectifs en matière d’accès à l’emploi des bénéficiaires du RSA et les moyens d’y parvenir ;
+- l’article L. 262-33 sur la convention fixant les objectifs en matière d’accès à l’emploi des bénéficiaires du RSA et les moyens d’y parvenir ;
 
-# – les articles L. 262-35 et L. 262-36 relatifs au contrat d’engagement réciproque.
+- les articles L. 262-35 et L. 262-36 relatifs au contrat d’engagement réciproque.
 
 # e. Le partage de données entre acteurs du nouveau réseau France Travail
 
@@ -1360,9 +1348,9 @@ L’article L. 262-42 du code de l’action sociale et des familles est complét
 
 En outre, l’article L. 263-4-1 du même code, introduit par la loi relative à la différenciation, la décentralisation, la déconcentration du 21 février 2022 (1), qui prévoit une action coordonnée des acteurs de l’insertion pour fournir un accompagnement personnalisé aux personnes rencontrant des difficultés sociales et professionnelles ainsi que des échanges de données à caractère personnel entre ces acteurs afin de favoriser la complémentarité des actions engagées est ainsi modifié (14° du I) :
 
-# – la liste des personnes et organismes concernés ne viserait plus les seuls organismes débiteurs de prestations familiales mais l’ensemble des organismes de sécurité sociale (a) ;
+- la liste des personnes et organismes concernés ne viserait plus les seuls organismes débiteurs de prestations familiales mais l’ensemble des organismes de sécurité sociale (a) ;
 
-# – la mention selon laquelle les services numériques créés sont « mis en œuvre par le ministre chargé de l’insertion et, le cas échéant, les ministres chargés de l’emploi ou des affaires sociales » est supprimée (b).
+- la mention selon laquelle les services numériques créés sont « mis en œuvre par le ministre chargé de l’insertion et, le cas échéant, les ministres chargés de l’emploi ou des affaires sociales » est supprimée (b).
 
 # f. L’application du dispositif dans le cadre du RSA recentralisé
 
@@ -1383,9 +1371,9 @@ Le 1° du II prend les dispositions nécessaires pour adapter dans ces collectiv
 
 ## 3. Les modifications apportées par le Sénat
 
-● Outre des amendements rédactionnels et de coordination, la commission des affaires sociales a, comme sur l’ensemble des articles du projet de loi, modifié la dénomination de l’opérateur France Travail pour maintenir la dénomination actuelle de Pôle emploi.
+- Outre des amendements rédactionnels et de coordination, la commission des affaires sociales a, comme sur l’ensemble des articles du projet de loi, modifié la dénomination de l’opérateur France Travail pour maintenir la dénomination actuelle de Pôle emploi.
 
-# ● En commission, elle a fait évoluer le texte sur plusieurs aspects.
+- En commission, elle a fait évoluer le texte sur plusieurs aspects.
 
 Elle a d’abord adopté un amendement de la rapporteure supprimant le mécanisme qui permettait à Pôle emploi (France Travail) de prononcer lui-même la sanction de suspension du RSA concernant un bénéficiaire dont il est l’organisme référent, si le président du conseil départemental ne s’est pas prononcé dans un délai déterminé.
 
@@ -1397,22 +1385,22 @@ Toujours à l’initiative de la rapporteure, elle a limité à trois mois les s
 
 Enfin, elle a adopté un amendement de la rapporteure prévoyant que le décret en Conseil d’État qui doit fixer la durée maximale des sanctions devra également déterminer leur durée minimale car les caisses d’allocations familiales pourraient avoir des difficultés à mettre en œuvre cette nouvelle sanction si la durée de la mesure, fixée par le président du conseil départemental, était trop courte.
 
-● En séance publique, les sénateurs ont adopté un amendement du Gouvernement – avec avis favorable de la commission – rétablissant le principe selon lequel le silence du président du conseil départemental dans un délai donné vaudra accord de la sanction de suspension du RSA.
+- En séance publique, les sénateurs ont adopté un amendement du Gouvernement – avec avis favorable de la commission – rétablissant le principe selon lequel le silence du président du conseil départemental dans un délai donné vaudra accord de la sanction de suspension du RSA.
 
 <!-- p. 56 -->
 <!-- entete-page: — 56 — -->
 
 ## 4. Les modifications apportées par la commission
 
-● La commission a tout d’abord précisé, en cohérence avec les dispositions adoptées à l’article 2, la nature « réciproque » du contrat d’engagement par l’adoption d’un amendement de Mme Marie-Charlotte Garin et plusieurs de ses collègues du groupe Écologiste - NUPES (1), avec avis favorable du rapporteur.
+- La commission a tout d’abord précisé, en cohérence avec les dispositions adoptées à l’article 2, la nature « réciproque » du contrat d’engagement par l’adoption d’un amendement de Mme Marie-Charlotte Garin et plusieurs de ses collègues du groupe Écologiste - NUPES (1), avec avis favorable du rapporteur.
 
-● Elle a, en outre, complété le III de l’article L. 262-37 du code de l’action sociale et des familles afin de préciser « qu’une attention particulière est portée aux bénéficiaires assumant la charge d’un ou de plusieurs enfants » sur proposition de Mme Aude Luquet et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants) (2), avec avis favorable du rapporteur, dans le cadre des sanctions de suspension et de suppression du RSA.
+- Elle a, en outre, complété le III de l’article L. 262-37 du code de l’action sociale et des familles afin de préciser « qu’une attention particulière est portée aux bénéficiaires assumant la charge d’un ou de plusieurs enfants » sur proposition de Mme Aude Luquet et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants) (2), avec avis favorable du rapporteur, dans le cadre des sanctions de suspension et de suppression du RSA.
 
-● Sur proposition du rapporteur (3), elle a complété le VII de l’article L. 262-37 afin de préciser que la notification du président du conseil départemental à destination du bénéficiaire du RSA à l’égard duquel est prononcée une sanction contient, en sus de la nature, de la durée et du montant de la sanction, « les voies et délais de recours contre la sanction prononcée ».
+- Sur proposition du rapporteur (3), elle a complété le VII de l’article L. 262-37 afin de préciser que la notification du président du conseil départemental à destination du bénéficiaire du RSA à l’égard duquel est prononcée une sanction contient, en sus de la nature, de la durée et du montant de la sanction, « les voies et délais de recours contre la sanction prononcée ».
 
-● Toujours sur proposition du rapporteur ainsi que de M. François Gernigon et des membres du groupe Horizons et apparentés (4), la commission a supprimé la radiation automatique de la liste des bénéficiaires du RSA dès lors que ceux-ci sont radiés de la liste des demandeurs d’emploi introduite par le Sénat. Pour les raisons évoquées à l’article 2, cette radiation n’apparaît pas opportune au regard de la différence de nature entre les deux listes concernées et des revenus qui y s’attachent.
+- Toujours sur proposition du rapporteur ainsi que de M. François Gernigon et des membres du groupe Horizons et apparentés (4), la commission a supprimé la radiation automatique de la liste des bénéficiaires du RSA dès lors que ceux-ci sont radiés de la liste des demandeurs d’emploi introduite par le Sénat. Pour les raisons évoquées à l’article 2, cette radiation n’apparaît pas opportune au regard de la différence de nature entre les deux listes concernées et des revenus qui y s’attachent.
 
-● Au demeurant, la commission a adopté vingt amendements rédactionnels dont dix-huit du rapporteur et deux de Mme Emmanuelle Anthoine ainsi que trois amendements identiques (5) du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés relatifs à la nouvelle dénomination de l’opérateur France Travail et du réseau des acteurs de l’insertion et de l’emploi (voir commentaire de l’article 5).
+- Au demeurant, la commission a adopté vingt amendements rédactionnels dont dix-huit du rapporteur et deux de Mme Emmanuelle Anthoine ainsi que trois amendements identiques (5) du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés relatifs à la nouvelle dénomination de l’opérateur France Travail et du réseau des acteurs de l’insertion et de l’emploi (voir commentaire de l’article 5).
 
 # * * *
 
@@ -1441,40 +1429,40 @@ Le service public de l’emploi est assuré à la fois par un opérateur de l’
 
 # i. L’architecture du service public de l’emploi
 
-# ● Le service public de l’emploi est assuré par :
+- Le service public de l’emploi est assuré par :
 
-# – les services de l’État chargés de l’emploi et de l’égalité professionnelle ;
+- les services de l’État chargés de l’emploi et de l’égalité professionnelle ;
 
-# – Pôle emploi (1) ;
+- Pôle emploi (1) ;
 
-# – l’Agence nationale pour la formation professionnelle des adultes (AFPA) (2) ;
+- l’Agence nationale pour la formation professionnelle des adultes (AFPA) (2) ;
 
 (1) Article L. 5312-1 du code du travail. (2) Article L. 5315-1 du code du travail.
 
 <!-- p. 58 -->
 <!-- entete-page: — 58 — -->
 
-# – l’Unedic (1).
+- l’Unedic (1).
 
-# ● D’autres organismes peuvent également participer au service public de l’emploi (2) :
+- D’autres organismes peuvent également participer au service public de l’emploi (2) :
 
-# – les organismes publics ou privés dont l’objet consiste en la fourniture de services relatifs au placement, à l’insertion, à la formation et à l’accompagnement des demandeurs d’emploi ;
+- les organismes publics ou privés dont l’objet consiste en la fourniture de services relatifs au placement, à l’insertion, à la formation et à l’accompagnement des demandeurs d’emploi ;
 
-# – les organismes de placement spécialisés dans l’insertion professionnelle des personnes handicapées, dits « Cap emploi » ;
+- les organismes de placement spécialisés dans l’insertion professionnelle des personnes handicapées, dits « Cap emploi » ;
 
-# – les organismes liés à l’État par une convention relative à l’insertion par l’activité économique de personnes rencontrant des difficultés sociales et professionnelles particulières (3) ;
+- les organismes liés à l’État par une convention relative à l’insertion par l’activité économique de personnes rencontrant des difficultés sociales et professionnelles particulières (3) ;
 
-# – les entreprises de travail temporaire ;
+- les entreprises de travail temporaire ;
 
-# – les missions locales pour l’insertion professionnelle et sociale des jeunes (4).
+- les missions locales pour l’insertion professionnelle et sociale des jeunes (4).
 
 # ii. Les principaux opérateurs du service public de l’emploi
 
-# ● Institution nationale publique dotée de la personnalité morale et de l’autonomie financière (5), Pôle emploi constitue l’acteur principal du service public de l’emploi.
+- Institution nationale publique dotée de la personnalité morale et de l’autonomie financière (5), Pôle emploi constitue l’acteur principal du service public de l’emploi.
 
 Elle est dirigée par un directeur général nommé par décret, après avis de son conseil d’administration (6). Outre une direction générale, son organisation se déploie sur le territoire au travers de directions régionales et d’éventuelles instances paritaires territoriales (7). Son réseau comporte 900 agences (8).
 
-# ● Aux côtés de Pôle emploi, les missions locales pour l’insertion professionnelle et sociale des jeunes (9) sont un maillon essentiel du service public de l’emploi.
+- Aux côtés de Pôle emploi, les missions locales pour l’insertion professionnelle et sociale des jeunes (9) sont un maillon essentiel du service public de l’emploi.
 
 (1) Article L. 5427-1 du code du travail. (2) Article L. 5311-4 du code du travail. (3) Article L. 5132-2 du code du travail. (4) Missions locales pour l’insertion professionnelle et sociale des jeunes, articles L. 5314-1 à L. 5314-4 du code du travail. (5) Article L. 5132-1 du code du travail. (6) Article L. 5312-6 du code du travail. (7) Article L. 5312-10 du code du travail. (8) Étude d’impact accompagnant le projet de loi, p. 75. (9) Article L. 5314-1 du code du travail.
 
@@ -1491,7 +1479,7 @@ Elles accueillent tous les jeunes de 16 à 25 ans et concentrent plus particuli�
 
 # Les missions locales sont plus particulièrement chargées :
 
-# – de contrôler le respect de l’obligation de formation pour les jeunes âgés de 16 à 18 ans (12) ;
+- de contrôler le respect de l’obligation de formation pour les jeunes âgés de 16 à 18 ans (12) ;
 
 (1) Bertrand Schwartz, L’insertion professionnelle et sociale des jeunes : rapport au Premier ministre, Paris, la
 
@@ -1502,7 +1490,7 @@ Documentation française, 1981. (2) Article 4 de l’ordonnance n° 82-273 du 26
 
 - d’accompagner vers l’emploi et l’autonomie les jeunes de 16 à 25 ans révolus en difficulté et confronté à un risque d’exclusion professionnelle (1). Il s’agit alors de la mise en œuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) (2) ou du contrat d’engagement jeune (CEJ) (3).
 
-● Les Cap emploi sont des organismes de placement spécialisés (OPS) dans l’insertion professionnelle des personnes handicapées, exerçant une mission de service public (4). Au nombre de 97 (5), ils sont chargés de « la préparation, de l’accompagnement, du suivi durable et du maintien dans l’emploi des personnes en situation de handicap » (6).
+- Les Cap emploi sont des organismes de placement spécialisés (OPS) dans l’insertion professionnelle des personnes handicapées, exerçant une mission de service public (4). Au nombre de 97 (5), ils sont chargés de « la préparation, de l’accompagnement, du suivi durable et du maintien dans l’emploi des personnes en situation de handicap » (6).
 
 Inscrits dans le code du travail par la loi du 11 février 2005 (7), les organismes de placement spécialisés font l’objet, depuis la loi du 28 juillet 2011 (8), d’une section à part entière dans le code du travail qui définit leurs missions et prévoit leur participation au service public de l’emploi, aux côtés de Pôle emploi.
 
@@ -1510,9 +1498,9 @@ Inscrits dans le code du travail par la loi du 11 février 2005 (7), les organis
 
 # Leur action s’adresse, d’une part, aux demandeurs d’emploi en situation de handicap selon deux axes :
 
-# – l’accompagnement vers l’emploi, qui consiste en un accompagnement spécifique en fonction des difficultés liées au handicap ;
+- l’accompagnement vers l’emploi, qui consiste en un accompagnement spécifique en fonction des difficultés liées au handicap ;
 
-# – l’accompagnement dans l’emploi, destiné à résoudre une inadéquation entre le travail et l’état de santé de la personne ou au regard de son handicap.
+- l’accompagnement dans l’emploi, destiné à résoudre une inadéquation entre le travail et l’état de santé de la personne ou au regard de son handicap.
 
 D’autre part, l’expertise des Cap emploi s’adresse également à l’ensemble des employeurs afin, notamment, de les informer des obligations d’emploi des personnes en situation de handicap, de leur apporter une aide au recensement des postes et la mise en place des conditions d’accueil adaptées ainsi que pour le recrutement et le maintien dans l’emploi des personnes handicapées.
 
@@ -1564,9 +1552,7 @@ Le déploiement, depuis mars 2022, du CEJ a renforcé la coopération entre Pôl
 
 # Compétence départementale (5), l’accompagnement des bénéficiaires du RSA fait l’objet d’une collaboration avec l’État, principalement dans le cadre de deux programmes :
 
-- d’une part, dès 2019, dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté (SNPLP), des conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi 2019-2022 ont été conclues entre les départements et l’État, garantissant un financement supplémentaire de ce dernier en contrepartie de la fixation d’objectifs communs et d’engagements sur les résultats en matière d’accompagnement. Ces conventions visent à améliorer l’insertion professionnelle
-
-(1) Convention cadre entre l’État, l’Agefiph, le FIPHFP, Cheops et Pôle emploi, 4 septembre 2020. (2) Igas, Évaluation du partenariat renforcé entre Pôle emploi et les missions locales, rapport n° 2018-058R, décembre 2018. (3) Accord-cadre sur le partenariat renforcé entre l’État, Pôle emploi, le Conseil national des missions locales et l’Union nationale des missions locales, 2015-2017. (4) Étude d’impact accompagnant le projet de loi, p. 76. (5) Article L. 262-13 du code de l’action sociale et des familles.
+- d’une part, dès 2019, dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté (SNPLP), des conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi 2019-2022 ont été conclues entre les départements et l’État, garantissant un financement supplémentaire de ce dernier en contrepartie de la fixation d’objectifs communs et d’engagements sur les résultats en matière d’accompagnement. Ces conventions visent à améliorer l’insertion professionnelle (1) Convention cadre entre l’État, l’Agefiph, le FIPHFP, Cheops et Pôle emploi, 4 septembre 2020. (2) Igas, Évaluation du partenariat renforcé entre Pôle emploi et les missions locales, rapport n° 2018-058R, décembre 2018. (3) Accord-cadre sur le partenariat renforcé entre l’État, Pôle emploi, le Conseil national des missions locales et l’Union nationale des missions locales, 2015-2017. (4) Étude d’impact accompagnant le projet de loi, p. 76. (5) Article L. 262-13 du code de l’action sociale et des familles.
 
 <!-- p. 63 -->
 <!-- entete-page: — 63 — -->
@@ -1577,22 +1563,22 @@ Le déploiement, depuis mars 2022, du CEJ a renforcé la coopération entre Pôl
 
 # c. La mission de préfiguration de France Travail
 
-● La mission de préfiguration de France Travail, confiée par le ministre du travail, du plein emploi et de l’insertion au haut-commissaire à l’emploi et à l’engagement des entreprises (HC3E) s’inscrit dans le constat d’une baisse importante du chômage, qui s’établit à 7,2 % au deuxième trimestre 2023 (2), et de la persistance de tensions sur le marché du travail entre, d’une part, des employeurs qui peinent à recruter dans certains secteurs (3) et, d’autre part, un certain nombre de personnes qui demeurent durablement éloignées de l’emploi.
+- La mission de préfiguration de France Travail, confiée par le ministre du travail, du plein emploi et de l’insertion au haut-commissaire à l’emploi et à l’engagement des entreprises (HC3E) s’inscrit dans le constat d’une baisse importante du chômage, qui s’établit à 7,2 % au deuxième trimestre 2023 (2), et de la persistance de tensions sur le marché du travail entre, d’une part, des employeurs qui peinent à recruter dans certains secteurs (3) et, d’autre part, un certain nombre de personnes qui demeurent durablement éloignées de l’emploi.
 
 Selon le rapport de la mission (4), « le choix de France Travail est donc celui d’une meilleure coopération, accompagnée des clarifications et simplifications qui sont appelées de leurs vœux par une très grande majorité des parties prenantes, et de la mise en place de communs physiques, numériques et méthodologiques qui permettent d’organiser l’action collective au seul service de la lisibilité et de l’efficacité des services pour les personnes et pour les entreprises. Et in fine, partager les responsabilités pour redonner le pouvoir d’agir et de décider au plus près des réalités du terrain, au niveau de nos bassins d’emploi, de nos bassins de vie. »
 
-● À compter du printemps 2023, dix-huit départements (5) ont été sélectionnés mettre en place un accompagnement renforcé des bénéficiaires du RSA dans le cadre d’une expérimentation de la méthode qui sera mise en œuvre grâce à France Travail. L’objectif repose sur trois séries d’actions :
+- À compter du printemps 2023, dix-huit départements (5) ont été sélectionnés mettre en place un accompagnement renforcé des bénéficiaires du RSA dans le cadre d’une expérimentation de la méthode qui sera mise en œuvre grâce à France Travail. L’objectif repose sur trois séries d’actions :
 
-# – le recensement de l’ensemble des allocataires du RSA sur leur territoire, de façon proactive ;
+- le recensement de l’ensemble des allocataires du RSA sur leur territoire, de façon proactive ;
 
 #### (1) https://travail-emploi.gouv.fr/emploi-et-insertion/service-public-insertion-emploi-spie/article/le-service- public-de-l-insertion-et-de-l-emploi-spie-c-est-quoi (2) Source : Insee. (3) Dares, La situation du marché du travail au 2e trimestre 2023, 28 août 2023. (4) Mission de préfiguration France Travail, France Travail, une transformation profonde de notre action collective pour atteindre le plein emploi et permettre ainsi l’accès de tous à l’autonomie et la dignité par le travail, avril 2023, p. 15. (5) https://travail-emploi.gouv.fr/actualites/presse/communiques-de-presse/article/m-olivier-dussopt-ministre- du-travail-du-plein-emploi-et-de-l-insertion-annonce
 
 <!-- p. 64 -->
 <!-- entete-page: — 64 — -->
 
-# – le diagnostic partagé des besoins sociaux et professionnels de chaque personne en vue de favoriser son retour à l’emploi ;
+- le diagnostic partagé des besoins sociaux et professionnels de chaque personne en vue de favoriser son retour à l’emploi ;
 
-# – la mise en place d’un accompagnement partagé social et professionnel contribuant à la détermination d’un projet professionnel et les moyens pour y parvenir, notamment par un accompagnement renforcé hebdomadaire.
+- la mise en place d’un accompagnement partagé social et professionnel contribuant à la détermination d’un projet professionnel et les moyens pour y parvenir, notamment par un accompagnement renforcé hebdomadaire.
 
 ## L’expérimentation France Travail pour le suivi des bénéficiaires du RSA dans le département du Nord
 
@@ -1610,24 +1596,24 @@ La mise en œuvre des 15 à 20 heures d’actions hebdomadaires obligatoires par
 
 (1) Source : direction régionale de l’économie, de l’emploi, du travail et des solidarités (Dreets) des Hauts-de-France.
 
-# ● La mission de préfiguration a identifié un certain nombre de complexités dans l’accès au service public de l’emploi au regard du cadre législatif et réglementaire actuel ainsi que les pratiques des différents acteurs (1) :
+- La mission de préfiguration a identifié un certain nombre de complexités dans l’accès au service public de l’emploi au regard du cadre législatif et réglementaire actuel ainsi que les pratiques des différents acteurs (1) :
 
-# – un manque de connaissance des offres de services respectives et une collaboration parfois fragile des porteurs de solution qui entraînent des ruptures dans l’accompagnement ;
+- un manque de connaissance des offres de services respectives et une collaboration parfois fragile des porteurs de solution qui entraînent des ruptures dans l’accompagnement ;
 
 (1) Mission de préfiguration France Travail, ibid., p. 31.
 
 <!-- p. 65 -->
 <!-- entete-page: — 65 — -->
 
-# – un « effet de concurrence » ressenti par les opérateurs de l’emploi et de l’insertion ;
+- un « effet de concurrence » ressenti par les opérateurs de l’emploi et de l’insertion ;
 
-# – de trop nombreuses instances existantes impliquant des coûts d’organisation importants dans le partage de données malgré des résultats trop limités ;
+- de trop nombreuses instances existantes impliquant des coûts d’organisation importants dans le partage de données malgré des résultats trop limités ;
 
-# – une logique de financement et d’offre descendante qui ne correspond pas aux besoins des bassins de vie ;
+- une logique de financement et d’offre descendante qui ne correspond pas aux besoins des bassins de vie ;
 
-# – un manque de partage de données et un manque d’interconnexion des systèmes d’information pour prendre les bonnes décisions ;
+- un manque de partage de données et un manque d’interconnexion des systèmes d’information pour prendre les bonnes décisions ;
 
-# – un manque de prise en compte de l’avis des usagers.
+- un manque de prise en compte de l’avis des usagers.
 
 # Ce constat a conduit la mission de préfiguration à proposer une nouvelle organisation du service public de l’emploi dans laquelle la place de l’État et des collectivités territoriales y est redéfinie et déclinée à l’échelon territorial.
 
@@ -1715,7 +1701,7 @@ Le comité national France Travail élabore une charte qui définit les engageme
 
 # La charte d’engagements ne relève pas de la même nature que d’autres actes élaborés dans le cadre du réseau France Travail puisque, selon le Conseil d’État (2), elle :
 
-# – n’a pas vocation à être directement opposable aux personnes morales non-signataires, ou qui ne peuvent être regardées comme engagées par la signature de l’organisme qui les regroupe au niveau national ;
+- n’a pas vocation à être directement opposable aux personnes morales non-signataires, ou qui ne peuvent être regardées comme engagées par la signature de l’organisme qui les regroupe au niveau national ;
 
 - a pour objectif de renforcer la coordination et la complémentarité des actions de ses signataires et contiendra, par conséquent, des engagements allant au-delà de la simple mise en œuvre du socle d’obligations prévu par la loi ou résultants d’actes du comité national France Travail.
 
@@ -1744,15 +1730,15 @@ Le comité national France Travail élabore une charte qui définit les engageme
 
 ## 6° Établir les indicateurs nécessaires à la conduite, au suivi et à l’évaluation de ces actions, et assurer la concertation sur les évaluations réalisées ainsi que sur les résultats observés.
 
-● Le comité a des prérogatives de contrôle sur les opérateurs de France Travail et les organismes qui mettent en œuvre ses missions. Afin de s’assurer du respect de la charte d’engagements et de la qualité de l’offre de service, il peut ainsi faire procéder à des audits :
+- Le comité a des prérogatives de contrôle sur les opérateurs de France Travail et les organismes qui mettent en œuvre ses missions. Afin de s’assurer du respect de la charte d’engagements et de la qualité de l’offre de service, il peut ainsi faire procéder à des audits :
 
-# – des opérateurs du réseau France Travail, c’est-à-dire l’opérateur France Travail et les opérateurs spécialisés ;
+- des opérateurs du réseau France Travail, c’est-à-dire l’opérateur France Travail et les opérateurs spécialisés ;
 
-# – des organismes délégataires des collectivités territoriales mettant en œuvre les missions du réseau France Travail, sous réserve de l’accord de la collectivité concernée sur le principe et les modalités de l’audit.
+- des organismes délégataires des collectivités territoriales mettant en œuvre les missions du réseau France Travail, sous réserve de l’accord de la collectivité concernée sur le principe et les modalités de l’audit.
 
 # Un décret en Conseil d’État détermine les conditions de réalisation des audits (3).
 
-# ● La présidence du comité est assurée par le ministre chargé de l’emploi ou son représentant.
+- La présidence du comité est assurée par le ministre chargé de l’emploi ou son représentant.
 
 (1) Article L. 5411-5 du code du travail dans sa rédaction résultant de l’article 1er du projet de loi. (2) Article L. 5312-3 du code du travail dans sa rédaction résultant de l’article 5 du projet de loi. (3) Id.
 
@@ -1765,13 +1751,13 @@ Le comité national France Travail élabore une charte qui définit les engageme
 
 - des représentants de l’État (1), des représentants nationaux de collectivités territoriales (1) (régions, départements, communes et groupements de communes concernés) et des représentants nationaux des opérateurs du réseau (2) (l’opérateur France Travail, les Cap emploi et les missions locales) ;
 
-## – les organisations syndicales de salariés représentatives au niveau national et interprofessionnel (1) ;
+- les organisations syndicales de salariés représentatives au niveau national et interprofessionnel (1) ;
 
-## – les organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel (1) ;
+- les organisations professionnelles d’employeurs représentatives au niveau national et interprofessionnel (1) ;
 
-## – l’Unedic (2) ;
+- l’Unedic (2) ;
 
-## – les représentants nationaux des membres facultatifs du réseau France Travail (2).
+- les représentants nationaux des membres facultatifs du réseau France Travail (2).
 
 (1) Avec voix délibérative. (2) Avec voix consultative à l’exception des délibérations visant à assurer la concertation entre les membres du réseau sur tout sujet d’intérêt commun.
 
@@ -1796,7 +1782,7 @@ Un décret en Conseil d’État détermine la composition et les modalités d’
 
 # ii. Les comités territoriaux France Travail
 
-# ● Des comités territoriaux sont institués afin de mettre en œuvre les orientations arrêtées par le comité national et d’exercer les missions du réseau France Travail dans les territoires.
+- Des comités territoriaux sont institués afin de mettre en œuvre les orientations arrêtées par le comité national et d’exercer les missions du réseau France Travail dans les territoires.
 
 (1) Avis n° 407.112 du Conseil d’État précité, point 20, p. 10. (2) Il s’agit des actes relatifs aux missions mentionnées aux 3°, 4° et 6° du I de l’article L. 5311-9 du code du travail introduit par l’article 4 du projet de loi. (3) Article L. 5311-11 du code du travail introduit par l’article 4 du projet de loi.
 
@@ -1823,7 +1809,7 @@ Le comité départemental peut faire réaliser des audits au sein des opérateur
 
 # Un décret en Conseil d’État détermine la composition et les modalités d’organisation et de fonctionnement des comités territoriaux (1).
 
-# ● Au niveau régional, le comité territorial est institué au sein du comité régional de l’emploi, de la formation et de l’orientation professionnelles (Crefop) (2).
+- Au niveau régional, le comité territorial est institué au sein du comité régional de l’emploi, de la formation et de l’orientation professionnelles (Crefop) (2).
 
 # Par dérogation, le comité régional France Travail peut, sous réserve de l’accord du représentant de l’État dans la région et du président du conseil régional, se substituer au Crefop. Il exerce alors l’intégralité des missions de ce dernier (3)
 
@@ -1838,9 +1824,9 @@ Le comité régional France Travail est chargé de la concertation relative aux 
 
 # Il est présidé conjointement par le représentant de l’État dans la région et, sous réserve que la région concernée ait signé la charte d’engagements du réseau France Travail, le président du conseil régional.
 
-● Au niveau départemental, le comité est présidé par le représentant de l’État dans le département et, sous réserve que le département concerné ait signé la charte d’engagements du réseau France Travail, le président du conseil départemental.
+- Au niveau départemental, le comité est présidé par le représentant de l’État dans le département et, sous réserve que le département concerné ait signé la charte d’engagements du réseau France Travail, le président du conseil départemental.
 
-● Au niveau local, les comités sont institués dans les limites géographiques arrêtées par le représentant de l’État dans la région en fonction des caractéristiques de chaque territoire, après concertation avec le président du conseil régional et les présidents des conseils départementaux concernés.
+- Au niveau local, les comités sont institués dans les limites géographiques arrêtées par le représentant de l’État dans la région en fonction des caractéristiques de chaque territoire, après concertation avec le président du conseil régional et les présidents des conseils départementaux concernés.
 
 Le comité est présidé conjointement par le représentant de l’État dans le département et, sous réserve que les collectivités concernées aient signé la charte d’engagements du réseau France Travail, par un ou plusieurs représentants de collectivités territoriales ou de groupements de collectivités territoriales, désignés par le représentant de l’État dans la région, après avis des représentants des collectivités membres du comité local.
 
@@ -1869,19 +1855,19 @@ Le chapitre Ier bis inséré par le 2° du I du présent article comprend une se
 
 # Diverses mesures de coordination sont nécessaires afin de supprimer les dispositions rendues obsolètes par la création du réseau France Travail et de préciser la nature de certains organismes qui ont vocation à l’intégrer ou y contribuer.
 
-● Le a du 1° du I complète la définition des organismes de placement spécialisés dans l’insertion professionnelle des personnes handicapés en précisant, après le premier alinéa de l’article L. 5311-7 du code du travail, que « ces organismes sont des opérateurs spécialisés du réseau France Travail [...] et contribuent à la mise en œuvre des missions de ce réseau au bénéfice des demandeurs d’emploi en situation de handicap, et participent à ses instances de gouvernance ».
+- Le a du 1° du I complète la définition des organismes de placement spécialisés dans l’insertion professionnelle des personnes handicapés en précisant, après le premier alinéa de l’article L. 5311-7 du code du travail, que « ces organismes sont des opérateurs spécialisés du réseau France Travail [...] et contribuent à la mise en œuvre des missions de ce réseau au bénéfice des demandeurs d’emploi en situation de handicap, et participent à ses instances de gouvernance ».
 
 # Le b ajuste, en conséquence, la rédaction de l’alinéa suivant.
 
-# ● Le 3° complète la définition des missions locales en précisant, au premier alinéa de l’article L. 5314-2 du code du travail :
+- Le 3° complète la définition des missions locales en précisant, au premier alinéa de l’article L. 5314-2 du code du travail :
 
 - leur rôle d’orientation et d’accompagnement vers la formation professionnelle initiale ou continue ou vers un emploi selon les nouvelles modalités prévues par l’article L. 5411-5 dans sa rédaction résultant de l’article 1er du projet de loi ;
 
-# – leur appartenance, en tant qu’opérateur spécialisé, au réseau France Travail.
+- leur appartenance, en tant qu’opérateur spécialisé, au réseau France Travail.
 
-# ● Le 4° modifie l’organisation des Crefop pour tirer les conséquences de l’institution des comités régionaux France Travail :
+- Le 4° modifie l’organisation des Crefop pour tirer les conséquences de l’institution des comités régionaux France Travail :
 
-# – le a ajoute aux membres du Crefop des représentants des départements de la région concernée ;
+- le a ajoute aux membres du Crefop des représentants des départements de la région concernée ;
 
 - le b prévoit, conformément à l’article L. 5311-10 du code du travail, introduit par le présent article, que le comité régional France Travail est institué au sein du Crefop, sauf dans les cas où il s’y substitue. Il définit également les missions de ce comité, « chargé de la concertation relative aux politiques de l’emploi sur le territoire, de la coordination des acteurs du réseau France Travail défini à l’article L. 5311-7, s’agissant notamment des interventions de la région, de l’État
 
@@ -1890,29 +1876,29 @@ Le chapitre Ier bis inséré par le 2° du I du présent article comprend une se
 
 # et de l’opérateur France Travail en matière de formation professionnelle, ainsi que des autres missions prévues au II de l’article article 5311-10 » ;
 
-# – le c renvoie à un décret en Conseil d’État le soin de fixer la composition, les missions et attributions et le fonctionnement des commissions pouvant être instituées au sein du Crefop.
+- le c renvoie à un décret en Conseil d’État le soin de fixer la composition, les missions et attributions et le fonctionnement des commissions pouvant être instituées au sein du Crefop.
 
-# ● En cohérence avec les nouvelles dispositions insérées dans le code du travail, sont abrogés :
+- En cohérence avec les nouvelles dispositions insérées dans le code du travail, sont abrogés :
 
 - l’article L. 5311-3-1 du code du travail, qui prévoyait la faculté pour l’État de déléguer à la région « la mission de veiller à la complémentarité et de coordonner l’action des différents intervenants, notamment les missions locales, les plans locaux pluriannuels pour l’insertion et l’emploi, Cap emploi et les maisons de l’emploi, ainsi que de mettre en œuvre la gestion prévisionnelle territoriale des emplois et des compétences » ;
 
-# – l’article L. 6123-4 du code du travail, qui permet la signature de conventions régionales pluriannuelles de coordination de l’emploi, de l’orientation et de la formation ;
+- l’article L. 6123-4 du code du travail, qui permet la signature de conventions régionales pluriannuelles de coordination de l’emploi, de l’orientation et de la formation ;
 
-# – l’article 12 de la loi du 21 février 2022 (1), qui permettait la création d’une instance régionale de coordination avec l’action de Pôle emploi.
+- l’article 12 de la loi du 21 février 2022 (1), qui permettait la création d’une instance régionale de coordination avec l’action de Pôle emploi.
 
 # iii. L’entrée en vigueur
 
 # Le présent article entre en vigueur le 1er janvier 2024, à l’exception des articles suivants dont la rédaction résultant du présent article entre en vigueur à une date prévue par décret, et au plus tard le 1er janvier 2025 :
 
-# – l’article L. 5214-3-1, qui définit les Cap emploi comme l’un des opérateurs spécialisés du réseau France Travail ;
+- l’article L. 5214-3-1, qui définit les Cap emploi comme l’un des opérateurs spécialisés du réseau France Travail ;
 
-# – le II de l’article L. 5311-8, qui prévoit la charte d’engagements ;
+- le II de l’article L. 5311-8, qui prévoit la charte d’engagements ;
 
-# – l’article L. 5311-10, relatif aux comités territoriaux ;
+- l’article L. 5311-10, relatif aux comités territoriaux ;
 
-# – l’article L. 5314-2, qui définit les missions locales comme l’un des opérateurs spécialisés du réseau France Travail ;
+- l’article L. 5314-2, qui définit les missions locales comme l’un des opérateurs spécialisés du réseau France Travail ;
 
-# – l’article L. 6123-3 du code du travail, relatif au Crefop.
+- l’article L. 6123-3 du code du travail, relatif au Crefop.
 
 ## 3. Les modifications apportées par le Sénat
 
@@ -1925,13 +1911,13 @@ Le chapitre Ier bis inséré par le 2° du I du présent article comprend une se
 
 # a. Les modifications apportées en commission
 
-# ● La commission des affaires sociales du Sénat a fait évoluer le texte sur plusieurs points.
+- La commission des affaires sociales du Sénat a fait évoluer le texte sur plusieurs points.
 
 # Outre des amendements rédactionnels et de coordination, la commission a, comme sur l’ensemble des articles du projet de loi, modifié la dénomination de l’opérateur France Travail pour maintenir la dénomination actuelle de Pôle emploi.
 
 # Elle a modifié sur plusieurs points les missions, la composition et le fonctionnement du réseau France Travail.
 
-● S’agissant des missions du réseau, la commission a précisé, par l’adoption d’un amendement de sa rapporteure, que le réseau France Travail devra apporter une réponse aux besoins des employeurs, en lien, le cas échéant, avec les acteurs du service public de l’éducation. Cette modification s’inscrit dans la même logique que celle issue de l’amendement de M. Philippe Mouiller (groupe Les Républicains) précisant que les Cap emploi sont compétents pour appuyer les entreprises dans leur recherche.
+- S’agissant des missions du réseau, la commission a précisé, par l’adoption d’un amendement de sa rapporteure, que le réseau France Travail devra apporter une réponse aux besoins des employeurs, en lien, le cas échéant, avec les acteurs du service public de l’éducation. Cette modification s’inscrit dans la même logique que celle issue de l’amendement de M. Philippe Mouiller (groupe Les Républicains) précisant que les Cap emploi sont compétents pour appuyer les entreprises dans leur recherche.
 
 # Le comité national France Travail devra, pour sa part, compte tenu de l’adoption d’un amendement de la rapporteure, identifier les besoins pluriannuels de financement pour que les acteurs du réseau puissent réaliser leurs missions.
 
@@ -1939,7 +1925,7 @@ Par ailleurs, en cohérence avec les modifications apportées à l’article 1er
 
 Afin d’assurer la pleine interopérabilité des systèmes d’information au sein du réseau France Travail, un amendement de la rapporteure confie au comité national France Travail l’élaboration d’un cahier des charges identifiant les besoins des membres du réseau en la matière.
 
-● L’organisation du réseau France Travail a également été modifiée par la commission, principalement par l’adoption un amendement de sa rapporteure qui a ajouté, parmi les personnes morales pouvant intégrer le réseau, les organismes chargés de la mise en œuvre des plans locaux pour l’insertion et l’emploi (1) ainsi que les maisons de l’emploi (2).
+- L’organisation du réseau France Travail a également été modifiée par la commission, principalement par l’adoption un amendement de sa rapporteure qui a ajouté, parmi les personnes morales pouvant intégrer le réseau, les organismes chargés de la mise en œuvre des plans locaux pour l’insertion et l’emploi (1) ainsi que les maisons de l’emploi (2).
 
 Un amendement de Mme Corinne Féret et des membres du groupe Socialiste, Écologiste et Républicain prévoit, par ailleurs, la participation des bénéficiaires des services fournis par les membres du réseau France Travail à la définition et à l’évaluation de leurs actions.
 
@@ -1950,7 +1936,7 @@ Un amendement de Mme Corinne Féret et des membres du groupe Socialiste, Écolog
 
 L’organisation des comités locaux France Travail a également été modifiée lors de l’examen en commission. Un amendement de Mme Françoise Gatel (groupe Union Centriste) confie ainsi au préfet du département, et non plus celui de la région, le soin de délimiter les limites géographiques dans lesquels sont institués les comités locaux France Travail. Il prévoit, en outre, que les associations départementales de maires désignent les représentants des collectivités territoriales dans ces comités, au lieu du préfet de région, après avis des collectivités membres. L’institution des comités sera, enfin, décidée sur proposition du comité régional ou du comité départemental, jugé, par la commission, mieux à même d’identifier la nécessité de leur mise en place.
 
-● Le fonctionnement du réseau France Travail a été modifié par la suppression, à l’initiative de la rapporteure, de la charte d’engagements au motif qu’elle apparaissait, d’une part, superflue dès lors que les acteurs du réseau France Travail doivent déjà coordonner et assurer la complémentarité de leurs actions et, d’autre part, peu respectueuse des compétences des collectivités territoriales dont la coprésidence des comités territoriaux France Travail était subordonnée à la signature de la charte.
+- Le fonctionnement du réseau France Travail a été modifié par la suppression, à l’initiative de la rapporteure, de la charte d’engagements au motif qu’elle apparaissait, d’une part, superflue dès lors que les acteurs du réseau France Travail doivent déjà coordonner et assurer la complémentarité de leurs actions et, d’autre part, peu respectueuse des compétences des collectivités territoriales dont la coprésidence des comités territoriaux France Travail était subordonnée à la signature de la charte.
 
 # b. Les modifications apportées en séance publique
 
@@ -1977,11 +1963,11 @@ Enfin, a été adopté, avec un avis favorable de la commission et du Gouverneme
 
 ## 4. Les modifications apportées par la commission
 
-# ● La commission a adopté cinquante amendements, dont vingt-cinq rédactionnels, tous avec un avis favorable du rapporteur.
+- La commission a adopté cinquante amendements, dont vingt-cinq rédactionnels, tous avec un avis favorable du rapporteur.
 
 Outre des amendements identiques du rapporteur, de Mme Michèle Peyron et plusieurs de ses collègues du groupe Renaissance ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés, visant à modifier la dénomination de Pôle emploi en opérateur France Travail et instituer le réseau des acteurs de l’insertion et de l’emploi (1), la commission a modifié la composition et le fonctionnement du réseau et de ses instances sur plusieurs points.
 
-● Dans la continuité de l’ajout par le Sénat des entreprises adaptées parmi les membres du réseau, la commission y a également ajouté les établissements et services d’aide par le travail (Esat) (2) en adoptant les amendements identiques de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés, de Mme Annie Vidal et plusieurs de ses collègues du groupe Renaissance, de M. Olivier Falorni et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants) ainsi que de M. Didier Le Gac (groupe Renaissance).
+- Dans la continuité de l’ajout par le Sénat des entreprises adaptées parmi les membres du réseau, la commission y a également ajouté les établissements et services d’aide par le travail (Esat) (2) en adoptant les amendements identiques de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés, de Mme Annie Vidal et plusieurs de ses collègues du groupe Renaissance, de M. Olivier Falorni et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants) ainsi que de M. Didier Le Gac (groupe Renaissance).
 
 # La commission a, par ailleurs, précisé que les Cap emploi faisaient partie des membres de droit du réseau en adoptant un amendement du rapporteur qui les exclut de la liste des membres facultatifs.
 
@@ -2006,7 +1992,7 @@ COMPOSITION DU RÉSEAU DES ACTEURS DE L’INSERTION ET DE L’EMPLOI À L’ISSU
 
 (1) Article L. 5314-1 du code du travail. (2) Article L. 5214-3-1 du code du travail. (3) Article L. 5311-4 du code du travail. (4) Article L. 5316-1 du code du travail introduit par l’article 6 du projet de loi. (5) Article L. 5213-13 du code du travail. (6) Article L. 344‑2 du code de l’action sociale et des familles. (7) Article L. 5131-2 du code du travail. (8) Article L. 5313-1 du code du travail. (9) Aux termes du 2° de l’article L. 262-29 du code de l’action sociale et des familles, il s’agit des autorités et organismes vers lesquelles sont orientées les bénéficiaires du RSA lorsque leurs conditions de logement, leur absence de logement ou leur état de santé font temporairement obstacle à l’engagement dans une recherche d’emploi. (10) Aux termes de l’article L. 262-16 du code de l’action sociale et des familles, il s’agit des caisses d’allocations familiales ou, le cas échéant, des caisses de mutualité sociale agricole.
 
-# ● La procédure d’installation des comités locaux du réseau ainsi que la place des communes au sein des instances territoriales a également été précisée.
+- La procédure d’installation des comités locaux du réseau ainsi que la place des communes au sein des instances territoriales a également été précisée.
 
 # D’une part, un amendement du rapporteur est revenu sur le mécanisme introduit au sénat consistant à confier au préfet de département plutôt qu’à celui de la région la création du comité local et aux comités régionaux ou départementaux
 
@@ -2017,7 +2003,7 @@ concernés l’initiative de cette création, instituant une hiérarchie entre l
 
 D’autre part, s’agissant de la désignation du co-président du comité local, un amendement du rapporteur a rétabli le pouvoir du préfet de région qui devra, cependant, prendre en compte l’avis des représentants des collectivités membres du comité local. Dès lors qu’elles n’assureront pas nécessairement la présidence d’un comité territorial, l’amendement garantit la présence de représentants des communes et des groupements de collectivités territoriales, désignés par l’association départementale représentant les communes et intercommunalités, à tous les niveaux de la gouvernance du réseau.
 
-# ● Une série d’amendements modifient les missions et le fonctionnement du réseau :
+- Une série d’amendements modifient les missions et le fonctionnement du réseau :
 
 - un amendement de Mme Anne Bergantz et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants) impose à ses membres de rendre accessibles leurs données collectées dans le cadre des missions du réseau à l’Unedic, afin de faciliter le pilotage du régime d’assurance chômage et l’analyse de l’évolution des trajectoires professionnelles de ses allocataires ;
 
@@ -2027,7 +2013,7 @@ D’autre part, s’agissant de la désignation du co-président du comité loca
 
 - un amendement du rapporteur prévoit la possibilité pour le pouvoir réglementaire, en l’absence de décision du comité national ou en cas de refus du ministre chargé de l’emploi de l’approuver, de fixer les critères d’orientation et les informations nécessaires à l’orientation des personnes.
 
-● La commission a également adopté une série d’amendements identiques du rapporteur, de MM. Pierre Dharréville et Yannick Monnet (groupe Gauche démocrate et républicaine - NUPES), de Mme Christine Decodts et plusieurs de ses collègues du groupe Renaissance, de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés, tendant à clarifier les rôles respectifs des missions locales et de l’opérateur France Travail auprès duquel
+- La commission a également adopté une série d’amendements identiques du rapporteur, de MM. Pierre Dharréville et Yannick Monnet (groupe Gauche démocrate et républicaine - NUPES), de Mme Christine Decodts et plusieurs de ses collègues du groupe Renaissance, de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés ainsi que de M. François Gernigon et ses collègues du groupe Horizons et apparentés, tendant à clarifier les rôles respectifs des missions locales et de l’opérateur France Travail auprès duquel
 
 <!-- p. 82 -->
 <!-- entete-page: — 82 — -->
@@ -2044,9 +2030,9 @@ Enfin, un amendement de M. Sébastien Peytavie et plusieurs de ses collègues du
 
 L’article 4 bis ouvre la faculté pour les employeurs de préciser l’environnement de travail d’un poste proposé dans le système d’information des opérateurs du réseau des acteurs de l’insertion et de l’emploi afin de permettre aux demandeurs d’emploi en situation de handicap de répondre aux offres compatibles avec leur handicap, dont ils pourront également faire état dans leur profil.
 
-● Introduit par l’adoption d’amendements identiques de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés, de Mme Danielle Simonnet et ses collègues du groupe La France insoumise - Nouvelle Union Populaire écologique et sociale et de M. Victor Catteau et plusieurs de ses collègues du groupe Rassemblement National, le présent article tire parti de la mise en œuvre d’un système d’information unifié dans le cadre du réseau des acteurs de l’insertion et de l’emploi par l’opérateur France Travail afin de faciliter l’insertion sur le marché du travail des personnes en situation de handicap.
+- Introduit par l’adoption d’amendements identiques de M. Arthur Delaporte et plusieurs de ses collègues du groupe Socialistes et apparentés, de Mme Danielle Simonnet et ses collègues du groupe La France insoumise - Nouvelle Union Populaire écologique et sociale et de M. Victor Catteau et plusieurs de ses collègues du groupe Rassemblement National, le présent article tire parti de la mise en œuvre d’un système d’information unifié dans le cadre du réseau des acteurs de l’insertion et de l’emploi par l’opérateur France Travail afin de faciliter l’insertion sur le marché du travail des personnes en situation de handicap.
 
-# ● Le présent article complète le chapitre III du titre III du livre Ier de la première du code du travail, portant sur les différences de traitement autorisées, par un nouvel article L. 1133-7.
+- Le présent article complète le chapitre III du titre III du livre Ier de la première du code du travail, portant sur les différences de traitement autorisées, par un nouvel article L. 1133-7.
 
 # Celui-ci dispose que, sans préjudice des dispositions générales concernant l’interdiction des discriminations au travail (1), les systèmes d’information
 
@@ -2073,7 +2059,7 @@ L’article 5 transforme l’opérateur historique du service public de l’empl
 
 ## 1. Le droit en vigueur
 
-# ● Pôle emploi est né de la fusion, opérée par la loi du 13 février 2008 (3) de :
+- Pôle emploi est né de la fusion, opérée par la loi du 13 février 2008 (3) de :
 
 - l’Agence nationale pour l’emploi (ANPE), établissement public créé par l’ordonnance du 13 juillet 1967 (4) dans le cadre de la refonte de la politique de l’emploi, qui exerce notamment la mission d’accompagnement des demandeurs d’emploi ;
 
@@ -2084,7 +2070,7 @@ de son nom de famille, de son lieu de résidence ou de sa domiciliation bancaire
 
 - et des structures relevant de l’association pour l’emploi dans l’industrie et le commerce (Assedic), association créée à la suite de la mise en place de l’assurance chômage par la convention entre partenaires sociaux le 31 décembre 1958, dont elle était chargée de la mise en œuvre.
 
-● Institution nationale publique dotée de la personnalité morale et de l’autonomie financière (1), pôle emploi constitue le principal opérateur du service public de l’emploi qui « a pour mission l’accueil, l’orientation, la formation et l’insertion ; il comprend le placement, le versement d’un revenu de remplacement, l’accompagnement des demandeurs d’emploi et l’aide à la sécurisation des parcours professionnels de tous les salariés » (2).
+- Institution nationale publique dotée de la personnalité morale et de l’autonomie financière (1), pôle emploi constitue le principal opérateur du service public de l’emploi qui « a pour mission l’accueil, l’orientation, la formation et l’insertion ; il comprend le placement, le versement d’un revenu de remplacement, l’accompagnement des demandeurs d’emploi et l’aide à la sécurisation des parcours professionnels de tous les salariés » (2).
 
 (1) Article L. 5312-1 du code du travail. (2) Article L. 5311-1 du code du travail.
 
@@ -2109,7 +2095,7 @@ de son nom de famille, de son lieu de résidence ou de sa domiciliation bancaire
 
 ## 7° Mettre en œuvre le contrat d’engagement jeune et assurer, pour le compte de l’État, l’attribution, la modulation, le versement, la suspension et la suppression des allocations attribuées pour favoriser l’insertion professionnelle des jeunes.
 
-● Depuis 2019, les moyens humains et financiers de Pôle emploi ont été significativement renforcés afin d’accompagner le retour au plein emploi dans le contexte de la mise en œuvre de nouveaux dispositifs d’accompagnement des publics les plus fragiles.
+- Depuis 2019, les moyens humains et financiers de Pôle emploi ont été significativement renforcés afin d’accompagner le retour au plein emploi dans le contexte de la mise en œuvre de nouveaux dispositifs d’accompagnement des publics les plus fragiles.
 
 <!-- p. 86 -->
 <!-- entete-page: — 86 — -->
@@ -2252,9 +2238,7 @@ D’autre part, l’opérateur devra formuler à la CDAPH (2) des propositions e
 
 - en premier lieu, la concertation au sein du Conseil national de l’emploi, de la formation et de l’orientation professionnelles (Cnefop), devenue sans objet avec la suppression de cet organisme par la loi du 5 septembre 2018 (2), est remplacée par une consultation du comité national France Travail (a) ;
 
-# – en second lieu, le comité de suivi de l’application de la convention et d’évaluation de sa mise en œuvre sera désormais également chargé de s’assurer que
-
-(1) Au sens de l’article L. 2113-2 du code de la commande publique. (2) Article 36 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
+- en second lieu, le comité de suivi de l’application de la convention et d’évaluation de sa mise en œuvre sera désormais également chargé de s’assurer que (1) Au sens de l’article L. 2113-2 du code de la commande publique. (2) Article 36 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 91 -->
 <!-- entete-page: — 91 — -->
@@ -2273,22 +2257,20 @@ Enfin, le IV prévoit une entrée en vigueur du présent article au 1er janvier 
 
 ## 3. Les modifications apportées par le Sénat
 
-● Poursuivant la même démarche que sur l’article 4, la commission des affaires sociales du Sénat a maintenu la dénomination de Pôle emploi en adoptant une série d’amendements en ce sens à l’initiative de sa rapporteure. Elle a également procédé à différents ajustements rédactionnels.
+- Poursuivant la même démarche que sur l’article 4, la commission des affaires sociales du Sénat a maintenu la dénomination de Pôle emploi en adoptant une série d’amendements en ce sens à l’initiative de sa rapporteure. Elle a également procédé à différents ajustements rédactionnels.
 
 # La commission a apporté deux modifications de fond au présent article :
 
 - d’une part, elle a ajouté, à l’initiative de M. Philippe Mouiller (groupe Les Républicains), à la nouvelle mission de l’opérateur France Travail en matière d’accompagnement adapté des personnes faisant l’objet d’une reconnaissance de la qualité de travailleur handicapé celle de répondre également aux besoins de recrutement des entreprises ;
 
-# – d’autre part, à l’initiative de sa rapporteure et en cohérence avec l’amendement adopté à l’article 4 prévoyant qu’un cahier des charges identifie les
-
-(1) Ordonnance n° 2005-649 du 6 juin 2005 relative aux marchés passés par certaines personnes publiques ou privées non soumises au code des marchés publics. (2) Ordonnance n° 2015-899 du 23 juillet 2015 relative aux marchés publics.
+- d’autre part, à l’initiative de sa rapporteure et en cohérence avec l’amendement adopté à l’article 4 prévoyant qu’un cahier des charges identifie les (1) Ordonnance n° 2005-649 du 6 juin 2005 relative aux marchés passés par certaines personnes publiques ou privées non soumises au code des marchés publics. (2) Ordonnance n° 2015-899 du 23 juillet 2015 relative aux marchés publics.
 
 <!-- p. 92 -->
 <!-- entete-page: — 92 — -->
 
 besoins des membres du réseau pour assurer l’interopérabilité de leurs systèmes d’information, la commission a précisé que la nouvelle mission de l’opérateur France Travail en matière de conception et de mise à disposition d’outils et services numériques communs devrait respecter ledit cahier des charges.
 
-● En séance publique, les sénateurs ont adopté, avec un avis favorable de la commission, un amendement du Gouvernement associant les personnes morales du réseau France Travail à l’ensemble des missions qu’il met en œuvre au soutien des actions de ce réseau, y compris les fonctions d’appui au comité national et aux comités territoriaux France Travail.
+- En séance publique, les sénateurs ont adopté, avec un avis favorable de la commission, un amendement du Gouvernement associant les personnes morales du réseau France Travail à l’ensemble des missions qu’il met en œuvre au soutien des actions de ce réseau, y compris les fonctions d’appui au comité national et aux comités territoriaux France Travail.
 
 ## 4. Les modifications apportées par la commission
 
@@ -2311,19 +2293,19 @@ Afin de répondre à la critique formulée par le Sénat quant au risque de conf
 
 ## L’article 6 crée, au sein du réseau des acteurs de l’insertion et de l’emploi, une nouvelle catégorie d’organismes chargés du repérage et de l’accompagnement spécifique des personnes les plus éloignées de l’emploi.
 
-● Le repérage, la remobilisation et l’accompagnement renforcés des personnes les plus éloignées de l’emploi relèvent d’organismes divers qui agissent en dehors d’un cadre législatif ou réglementaire unifié. Ils constituent pourtant des piliers essentiels de la stratégie d’« aller vers » au cœur de la logique du réseau France Travail.
+- Le repérage, la remobilisation et l’accompagnement renforcés des personnes les plus éloignées de l’emploi relèvent d’organismes divers qui agissent en dehors d’un cadre législatif ou réglementaire unifié. Ils constituent pourtant des piliers essentiels de la stratégie d’« aller vers » au cœur de la logique du réseau France Travail.
 
 # Dans le cadre du plan d’investissement dans les compétences (PIC), des expérimentations ont été financées pour repérer et accompagner des demandeurs d’emploi de longue durée.
 
 # D’une part, plus d’une centaine de projets (1) ont été mis en œuvre dans le cadre des dispositifs :
 
-# – « 100 % inclusion », avec un objectif de 72 000 personnes accompagnées ;
+- « 100 % inclusion », avec un objectif de 72 000 personnes accompagnées ;
 
-# – « Intégration professionnelle des réfugiés », qui a bénéficié à plus de 27 000 personnes.
+- « Intégration professionnelle des réfugiés », qui a bénéficié à plus de 27 000 personnes.
 
 # D’autre part, 185 projets ont été déployés (2) dans le cadre du contrat d’engagement jeune (CEJ) pour les jeunes très éloignés de l’emploi.
 
-# ● Le présent article institue une nouvelle catégorie d’organismes, au sein du réseau France Travail, chargés du repérage et de l’accompagnement spécifique des personnes les plus éloignées de l’emploi
+- Le présent article institue une nouvelle catégorie d’organismes, au sein du réseau France Travail, chargés du repérage et de l’accompagnement spécifique des personnes les plus éloignées de l’emploi
 
 Le I complète le titre Ier du livre III de la cinquième partie du code du travail par un chapitre VI intitulé « Les organismes chargés du repérage et de l’accompagnement spécifique des personnes les plus éloignées de l’emploi », comprenant les articles L. 5316-1 à L. 5316-3.
 
@@ -2336,11 +2318,11 @@ Le nouvel article L. 5316-1 dispose que des organismes publics ou privés peuven
 
 # S’inspirant des programmes déjà expérimentés, notamment le plan d’investissement dans les compétences, ces organismes déclineront leur action en trois temps :
 
-# – le repérage, qui consiste à identifier les bénéficiaires qui ne sont pas connus des institutions publiques dans une démarche « d’aller vers » ;
+- le repérage, qui consiste à identifier les bénéficiaires qui ne sont pas connus des institutions publiques dans une démarche « d’aller vers » ;
 
-# – la remobilisation, qui vise à mettre en action les bénéficiaires afin de les motiver à débuter un parcours vers l’emploi ;
+- la remobilisation, qui vise à mettre en action les bénéficiaires afin de les motiver à débuter un parcours vers l’emploi ;
 
-# – l’accompagnement, qui implique la coconstruction d’un parcours et la définition d’objectifs fixés conjointement par le bénéficiaire et le référent ayant pour but une insertion durable dans l’emploi.
+- l’accompagnement, qui implique la coconstruction d’un parcours et la définition d’objectifs fixés conjointement par le bénéficiaire et le référent ayant pour but une insertion durable dans l’emploi.
 
 Il est précisé que ces organismes contribuent au dispositif d’insertion professionnelle et d’accompagnement des personnes rencontrant des difficultés sociales et professionnelles particulières mis en œuvre par l’État. À ce titre, ils feront partie du réseau France Travail et mettront en œuvre leurs actions en lien avec les autres membres du réseau.
 
@@ -2350,9 +2332,9 @@ L’article L. 5316-2 précise les conditions dans lesquelles ces organismes son
 
 # Le II prévoit que le présent article entre en vigueur le 1er janvier 2024.
 
-# ● À l’exception d’une correction d’erreur de référence, le Sénat a adopté le présent article sans y apporter d’autre modification.
+- À l’exception d’une correction d’erreur de référence, le Sénat a adopté le présent article sans y apporter d’autre modification.
 
-● À l’initiative du rapporteur, la commission des affaires sociales a adopté quatre amendements de portée rédactionnelle ou visant à rétablir le changement de dénomination de Pôle emploi en opérateur France Travail et rebaptisant le réseau des acteurs de l’insertion et de l’emploi.
+- À l’initiative du rapporteur, la commission des affaires sociales a adopté quatre amendements de portée rédactionnelle ou visant à rétablir le changement de dénomination de Pôle emploi en opérateur France Travail et rebaptisant le réseau des acteurs de l’insertion et de l’emploi.
 
 # * * *
 
@@ -2369,7 +2351,7 @@ L’article 7 améliore la coordination des politiques régionales et nationales
 
 # a. Les compétences subsidiaires et limitées de l’État en matière de formation professionnelle
 
-● Depuis l’acte I de la décentralisation, l’échelon régional a été progressivement conforté dans sa compétence en matière de formation professionnelle des jeunes et des adultes pour laquelle l’État n’intervient plus, juridiquement, que de manière subsidiaire.
+- Depuis l’acte I de la décentralisation, l’échelon régional a été progressivement conforté dans sa compétence en matière de formation professionnelle des jeunes et des adultes pour laquelle l’État n’intervient plus, juridiquement, que de manière subsidiaire.
 
 La loi du 7 janvier 1983 (1) a confié aux régions la compétence de la mise en œuvre des actions d’apprentissage et de formation professionnelle continue. Toutefois, l’État conserve de larges prérogatives puisqu’il peut, après consultation des régions concernées sur le choix et la localisation des actions, « financer et organiser les actions de portée générale intéressant l’apprentissage et la formation professionnelle continue, et relatives soit à des stages assurés par un même organisme dans plusieurs régions, soit à des formations destinées à des apprentis ou à des stagiaires sans considération d’origine régionale, soit encore à des stages créés en application de programmes établis au titre des orientations prioritaires ». Il conserve, en réalité, l’essentiel des crédits alloués à la formation.
 
@@ -2388,17 +2370,17 @@ Enfin, la loi du 5 mars 2014 (3) a défini, au profit des régions, un véritabl
 
 Au demeurant, afin d’assurer l’effectivité du service public régional de la formation, des conventions conclues entre les régions concernées ou, à défaut, un décret fixent les conditions de la prise en charge par la région de résidence du coût de la formation et, le cas échéant, des frais d’hébergement et de restauration, d’une personne accueillie dans une autre région (5).
 
-# ● Les compétences résiduelles de l’État se limitent à :
+- Les compétences résiduelles de l’État se limitent à :
 
-# – la formation professionnelle initiale des jeunes sous statut scolaire et universitaire et en matière de service militaire adapté (6) ;
+- la formation professionnelle initiale des jeunes sous statut scolaire et universitaire et en matière de service militaire adapté (6) ;
 
-# – de manière subsidiaire, l’organisation et le financement de formation faiblement développées ou émergentes (7) ;
+- de manière subsidiaire, l’organisation et le financement de formation faiblement développées ou émergentes (7) ;
 
 - dans le cadre d’un conventionnement avec la région ou, à défaut, de manière subsidiaire, avec Pôle emploi ou les autres opérateurs du service public de l’emploi, à la mise en œuvre d’un programme national destiné à répondre à un besoin additionnel de qualification au profit de jeunes sortis du système scolaire sans qualification et des personnes à la recherche d’emploi disposant d’un niveau de qualification inférieur ou égal au baccalauréat ;
 
-# – le financement des stages visant à faciliter l’accès aux fonctions de chef d’entreprise et d’assurer le perfectionnement et la qualification professionnelle des chefs d’entreprise et de leurs salariés (8) ;
+- le financement des stages visant à faciliter l’accès aux fonctions de chef d’entreprise et d’assurer le perfectionnement et la qualification professionnelle des chefs d’entreprise et de leurs salariés (8) ;
 
-# – la formation des responsables syndicaux ou patronaux (9).
+- la formation des responsables syndicaux ou patronaux (9).
 
 (1) Loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. (2) Article 8 de la loi n° 2004-809 du 13 août 2004 précitée. (3) Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. (4) 4° et 5° du II de l’article L. 6121-2 du code du travail. (5) I de l’article L. 6121-2 du code du travail. (6) Article L. 6121-1 du code du travail. (7) Article L. 6122-1 du code du travail. (8) Article L. 6122-3 du code du travail. (9) Article L. 6122-4 du code du travail.
 
@@ -2411,20 +2393,20 @@ Ces compétences de l’État en matière de formation et de coordination de son
 
 # b. La préparation opérationnelle à l’emploi individuelle
 
-● Issue de la loi du 24 novembre 2009 (2), transposant l’accord national interprofessionnel du 7 janvier 2009 (3), la préparation opérationnelle à l’emploi individuelle (POEI) permet à un demandeur d’emploi ou une personne en insertion professionnelle de bénéficier d’une formation nécessaire à l’acquisition des compétences requises pour occuper un emploi correspondant à une offre déposée par une entreprise auprès de Pôle emploi.
+- Issue de la loi du 24 novembre 2009 (2), transposant l’accord national interprofessionnel du 7 janvier 2009 (3), la préparation opérationnelle à l’emploi individuelle (POEI) permet à un demandeur d’emploi ou une personne en insertion professionnelle de bénéficier d’une formation nécessaire à l’acquisition des compétences requises pour occuper un emploi correspondant à une offre déposée par une entreprise auprès de Pôle emploi.
 
 # Dans le cadre de la POEI, la formation est financée par Pôle emploi. L’opérateur de compétences dont relève l’entreprise concernée peut contribuer au financement du coût pédagogique et des frais annexes de la formation (4).
 
 # Initialement circonscrite aux seuls demandeurs d’emploi, le bénéfice de la POEI a été étendu, par la loi du 5 mars 2014 (5), à différents publics relevant de dispositifs d’insertion. Elle est ainsi ouverte :
 
-# – aux demandeurs d’emploi ;
+- aux demandeurs d’emploi ;
 
 (1) Article L. 6121-4 du code du travail. (2) Article 18 de la loi n° 2009-1437 du 24 novembre 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie. (3) Article 21 de l’accord national interprofessionnel du 7 janvier 2009 sur le développement de la formation tout au long de la vie professionnelle, la professionnalisation et la sécurisation des parcours professionnels. (4) Article L. 6326-2 du code du travail. (5) Article 7 de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 98 -->
 <!-- entete-page: — 98 — -->
 
-# – aux salariés bénéficiaires d’un contrat à durée déterminée (CDD) ou d’un contrat à durée indéterminée (CDI) dans le cadre d’un contrat unique d’insertion (CUI) (1) ;
+- aux salariés bénéficiaires d’un contrat à durée déterminée (CDD) ou d’un contrat à durée indéterminée (CDI) dans le cadre d’un contrat unique d’insertion (CUI) (1) ;
 
 - et aux salariés employés en CDD par une structure d’insertion par l’activité économique pouvant conclure des conventions avec l’État, soit les entreprises d’insertion, les entreprises de travail temporaires d’insertion, les associations intermédiaires et les ateliers et chantiers d’insertion (2).
 
@@ -2432,15 +2414,15 @@ Lorsque la POEI s’adresse à un salarié relevant d’un dispositif d’insert
 
 # À l’issue de la formation dans le cadre de la POEI, le type de contrat de travail qui peut être conclu par l’employeur est encadré par la loi. Il peut s’agir :
 
-# – d’un contrat à durée indéterminée (CDI) ;
+- d’un contrat à durée indéterminée (CDI) ;
 
-# – d’un contrat de professionnalisation d’une durée minimale de douze mois (4) ;
+- d’un contrat de professionnalisation d’une durée minimale de douze mois (4) ;
 
-# – d’un contrat d’apprentissage (5) ;
+- d’un contrat d’apprentissage (5) ;
 
-# – ou d’un contrat à durée déterminée d’une durée minimale de douze mois.
+- ou d’un contrat à durée déterminée d’une durée minimale de douze mois.
 
-● La POEI est un dispositif essentiel dans une période de baisse du taux de chômage qui fait naître des tensions de recrutement dans certains secteurs. Ce dispositif permet en effet de répondre aux besoins de recrutement des employeurs et d’améliorer les qualifications des demandeurs d’emploi au regard des secteurs en besoin de main d’œuvre.
+- La POEI est un dispositif essentiel dans une période de baisse du taux de chômage qui fait naître des tensions de recrutement dans certains secteurs. Ce dispositif permet en effet de répondre aux besoins de recrutement des employeurs et d’améliorer les qualifications des demandeurs d’emploi au regard des secteurs en besoin de main d’œuvre.
 
 Pôle emploi a également mis en œuvre une action de formation préalable au recrutement (AFPR) qui répond à la même logique en s’adressant à des entreprises pouvant proposer des contrats de travail plus courts, en particulier des CDD de six à douze mois.
 
@@ -2455,15 +2437,15 @@ Selon l’étude d’impact du projet de loi, ces formations démontrent une for
 
 # c. Le développement de la formation ouverte à distance
 
-● Distincte du MOOC (2) et du e-learning, qui renvoient à un apprentissage sans formateur et qui repose sur un travail virtuel et solitaire, la formation ouverte à distance (FOAD) est caractérisée par l’usage d’outils numériques au service d’une formation interactive et participative, certifiante ou professionnalisante.
+- Distincte du MOOC (2) et du e-learning, qui renvoient à un apprentissage sans formateur et qui repose sur un travail virtuel et solitaire, la formation ouverte à distance (FOAD) est caractérisée par l’usage d’outils numériques au service d’une formation interactive et participative, certifiante ou professionnalisante.
 
 Le plan d’investissement dans les compétences s’est fixé comme objectif le développement de ce type de formations avec 250 000 entrants supplémentaires (3). La crise sanitaire a renforcé le recours aux FOAD puisque Pôle emploi a mis en place une offre en ce sens, à compter du 25 mars 2020, avec pour résultat 15 000 entrées en 2020 et 25 000 entrées à compter de 2021. Au total, Pôle emploi a investi plus de 325 millions d’euros sur la période 2020-2022 dans ce programme qui a permis de former plus de 62 000 demandeurs d’emploi (4).
 
-● Selon les données transmises par Pôle emploi au rapporteur, la FOAD bénéficie à des publics qui peuvent souffrir de freins importants dans l’accès à des formations classiques. Ainsi, 78 % des stagiaires sont des femmes, contre 51 % pour l’ensemble des formations, les allocataires du RSA représentent près de 23 % des stagiaires en FOAD, soit 4 points de plus que sur l’ensemble, et 72 % du public a moins de 40 ans.
+- Selon les données transmises par Pôle emploi au rapporteur, la FOAD bénéficie à des publics qui peuvent souffrir de freins importants dans l’accès à des formations classiques. Ainsi, 78 % des stagiaires sont des femmes, contre 51 % pour l’ensemble des formations, les allocataires du RSA représentent près de 23 % des stagiaires en FOAD, soit 4 points de plus que sur l’ensemble, et 72 % du public a moins de 40 ans.
 
 # En outre, les formations réalisées permettent de cibler des secteurs qui connaissent des tensions de recrutement et le taux de certification moyen s’établit à 72 %.
 
-# ● Le déploiement de ce type de formation, en complément de l’offre classique, ne pose pas de difficulté au regard des compétences propres de l’État et des collectivités dans ce domaine.
+- Le déploiement de ce type de formation, en complément de l’offre classique, ne pose pas de difficulté au regard des compétences propres de l’État et des collectivités dans ce domaine.
 
 # Une offre de FOAD suppose, en effet, un achat d’un nombre critique de formations afin de disposer d’un catalogue complet à destination de l’ensemble des demandeurs d’emploi sur le territoire national.
 
@@ -2515,7 +2497,7 @@ Le 3° élargit, enfin, le champ des organismes intervenant dans la prescription
 
 ## 3. Les modifications apportées par le Sénat
 
-# ● Outre un amendement visant à maintenir la dénomination actuelle de Pôle emploi, la commission des affaires sociales du Sénat a adopté quatre amendements.
+- Outre un amendement visant à maintenir la dénomination actuelle de Pôle emploi, la commission des affaires sociales du Sénat a adopté quatre amendements.
 
 D’une part, à l’initiative de sa rapporteure, la commission a précisé que l’État devait prendre en compte les besoins identifiés par les comités régionaux de l’emploi, de la formation et de l’orientation professionnelles (Crefop) avant de financer et d’organiser des formations faiblement développées, émergentes ou à distance à destination des demandeurs d’emploi. Cette prise en compte des besoins s’ajoute à la concertation avec les régions, déjà prévue par le texte.
 
@@ -2528,7 +2510,7 @@ D’une part, à l’initiative de sa rapporteure, la commission a précisé que
 
 # Républicain, supprimant la possibilité pour l’État de déployer une offre nationale de formation ouverte ou à distance (FOAD).
 
-● En séance publique, outre un amendement visant à maintenir la dénomination actuelle de Pôle emploi, le Sénat a adopté un amendement de M. Serge Babary (groupe Les Républicains) conférant au conseil d’administration de France compétences la faculté de définir le montant maximal des fonds issus des contributions des entreprises pouvant être affectés à l’État en vue de la formation des demandeurs d’emploi. Cet ajout vise, notamment, à limiter la contribution de France compétence au financement d’un éventuel nouveau plan d’investissement dans les compétences (PIC).
+- En séance publique, outre un amendement visant à maintenir la dénomination actuelle de Pôle emploi, le Sénat a adopté un amendement de M. Serge Babary (groupe Les Républicains) conférant au conseil d’administration de France compétences la faculté de définir le montant maximal des fonds issus des contributions des entreprises pouvant être affectés à l’État en vue de la formation des demandeurs d’emploi. Cet ajout vise, notamment, à limiter la contribution de France compétence au financement d’un éventuel nouveau plan d’investissement dans les compétences (PIC).
 
 ## 4. Les modifications apportées par la commission
 
@@ -2557,7 +2539,7 @@ Depuis le début de la précédente législature, la majorité présidentielle a
 
 C’est à la loi du 5 septembre 2018 (1) que l’on doit, en premier lieu, la refonte – entrée en vigueur le 1er janvier 2020 – du régime de l’obligation d’emploi des travailleurs handicapés (OETH) dans le secteur privé (2), obligation instituée par la loi du 10 juillet 1987 (3), et en particulier :
 
-# – la nécessité pour tous les employeurs de déclarer le nombre de bénéficiaires de l’OETH employés, de sorte que soit mieux connue la réalité de l’emploi des personnes handicapées en France (4) ;
+- la nécessité pour tous les employeurs de déclarer le nombre de bénéficiaires de l’OETH employés, de sorte que soit mieux connue la réalité de l’emploi des personnes handicapées en France (4) ;
 
 - la modification des règles relatives au seuil d’assujettissement à cette obligation, fixé à vingt salariés, qui ne s’apprécie plus au niveau de l’établissement, lorsque l’entreprise en compte plusieurs, mais de l’entreprise elle-même, ce qui a eu pour effet de faire croître significativement le nombre de structures entrant dans le champ d’application du dispositif ;
 
@@ -2567,9 +2549,7 @@ D’après les données de la direction de l’animation de la recherche, des é
 
 Source : Dares, L’obligation d’emploi des travailleurs handicapés en 2020 et 2021, Résultats, n° 54, novembre 2022, p. 1.
 
-- l’aménagement des modalités d’acquittement de l’OETH afin de favoriser l’embauche directe de travailleurs handicapés, quelles que soient la durée et la nature du contrat de travail (contrat à durée indéterminée ou CDI, contrat à durée déterminée ou CDD, contrat d’intérim, stage, mise en situation en milieu
-
-(1) Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. (2) Voir l’article 67 de la loi n° 2018-771 du 5 septembre 2018. (3) Loi n° 87-517 du 10 juillet 1987 en faveur de l’emploi des travailleurs handicapés. (4) Toutefois, seul l’employeur de vingt salariés et plus est tenu d’employer des bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) mentionnés à l’article L. 5212-13 du code du travail dans la proportion minimale de 6 % de l’effectif total de ses salariés, en application des articles L. 5212-2 et L. 5212-4 du même code.
+- l’aménagement des modalités d’acquittement de l’OETH afin de favoriser l’embauche directe de travailleurs handicapés, quelles que soient la durée et la nature du contrat de travail (contrat à durée indéterminée ou CDI, contrat à durée déterminée ou CDD, contrat d’intérim, stage, mise en situation en milieu (1) Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. (2) Voir l’article 67 de la loi n° 2018-771 du 5 septembre 2018. (3) Loi n° 87-517 du 10 juillet 1987 en faveur de l’emploi des travailleurs handicapés. (4) Toutefois, seul l’employeur de vingt salariés et plus est tenu d’employer des bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) mentionnés à l’article L. 5212-13 du code du travail dans la proportion minimale de 6 % de l’effectif total de ses salariés, en application des articles L. 5212-2 et L. 5212-4 du même code.
 
 <!-- p. 104 -->
 <!-- entete-page: — 104 — -->
@@ -2584,21 +2564,21 @@ professionnel, etc.). Ainsi, la loi a ôté à l’employeur la faculté de s’
 
 ## Aux termes de l’article L. 5212-13 du code du travail, bénéficient de l’obligation d’emploi instituée à l’article L. 5212-2 du même code :
 
-## – les travailleurs reconnus handicapés par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) ;
+- les travailleurs reconnus handicapés par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) ;
 
-## – les victimes d’accidents du travail ou de maladies professionnelles ayant entraîné une incapacité permanente au moins égale à 10 % et titulaires d’une rente ;
+- les victimes d’accidents du travail ou de maladies professionnelles ayant entraîné une incapacité permanente au moins égale à 10 % et titulaires d’une rente ;
 
-## – les titulaires d’une pension d’invalidité, à condition que l’invalidité des intéressés réduise au moins de deux tiers leur capacité de travail ou de gain ;
+- les titulaires d’une pension d’invalidité, à condition que l’invalidité des intéressés réduise au moins de deux tiers leur capacité de travail ou de gain ;
 
-## – les anciens militaires et assimilés, titulaires d’une pension militaire d’invalidité ;
+- les anciens militaires et assimilés, titulaires d’une pension militaire d’invalidité ;
 
-## – sous certaines conditions, les veuves et orphelins de guerre, mères veuves non remariées ou mères célibataires d’enfants décédés par fait de guerre, épouses d’invalides internés pour aliénation mentale imputable à un service de guerre ;
+- sous certaines conditions, les veuves et orphelins de guerre, mères veuves non remariées ou mères célibataires d’enfants décédés par fait de guerre, épouses d’invalides internés pour aliénation mentale imputable à un service de guerre ;
 
-## – les sapeurs-pompiers volontaires titulaires d’une allocation ou d’une rente d’invalidité attribuée en cas d’accident survenu ou de maladie contractée en service ;
+- les sapeurs-pompiers volontaires titulaires d’une allocation ou d’une rente d’invalidité attribuée en cas d’accident survenu ou de maladie contractée en service ;
 
-## – les titulaires d’une carte d’invalidité ;
+- les titulaires d’une carte d’invalidité ;
 
-## – les titulaires de l’allocation aux adultes handicapés (AAH).
+- les titulaires de l’allocation aux adultes handicapés (AAH).
 
 # C’est à la même loi que l’on doit, en deuxième lieu, l’assouplissement des dispositions régissant le recours au télétravail pour les bénéficiaires de l’OETH (3)
 
@@ -2619,11 +2599,11 @@ C’est encore à cette loi que l’on doit, en troisième et dernier lieu, la m
 
 - le rapprochement des réseaux de Pôle emploi et de Cap emploi, amorcé au début de l’année 2020 et matérialisé par la mise en place du lieu unique d’accompagnement (LUA) au profit des demandeurs d’emploi en situation de handicap ;
 
-# – le plan de transformation des Esat, présenté en juillet 2021, pour « favoriser les trajectoires vers le milieu ordinaire et renforcer le droit des travailleurs » (4).
+- le plan de transformation des Esat, présenté en juillet 2021, pour « favoriser les trajectoires vers le milieu ordinaire et renforcer le droit des travailleurs » (4).
 
 # c. Des résultats encourageants, des efforts à prolonger
 
-# ● Les mesures déployées tout au long du quinquennat précédent ont produit des résultats encourageants.
+- Les mesures déployées tout au long du quinquennat précédent ont produit des résultats encourageants.
 
 Le nombre de demandeurs d’emploi en situation de handicap a connu une baisse continue depuis 2018. 518 490 bénéficiaires de l’OETH étaient inscrits à Pôle emploi en catégories A, B et C en janvier 2019 (5). Ils n’étaient plus que 472 240 inscrits en janvier 2022 et 457 370 inscrits en janvier 2023 (6). Le nombre de demandeurs d’emploi de longue durée en situation de handicap a, lui aussi,
 
@@ -2682,7 +2662,7 @@ DÉCOMPTE DU NOMBRE DE TRAVAILLEURS HANDICAPÉS DANS LES EFFECTIFS DES ENTREPRIS
 
 p : données provisoires. Lecture : en 2021, le nombre de bénéficiaires de l’OETH employés directement par les entreprises assujetties est de 540 100 équivalents temps plein après prise en compte de la survalorisation des bénéficiaires âgés de 50 ans ou plus, soit un taux d’emploi direct majoré de 4,5 %. Champ : entreprises du secteur privé et entreprises publiques à caractère industriel et commercial, de 20 salariés ou plus, France (hors Mayotte). Source : Dares, L’obligation d’emploi des travailleurs handicapés en 2020 et 2021, Résultats, n° 54, novembre 2022, p. 2.
 
-# ● Ces résultats traduisent l’effort consenti ces dernières années en faveur de l’accès à l’emploi de ce public. Ils ont beau être positifs, ils sont insuffisants tant les marges de progrès demeurent importantes.
+- Ces résultats traduisent l’effort consenti ces dernières années en faveur de l’accès à l’emploi de ce public. Ils ont beau être positifs, ils sont insuffisants tant les marges de progrès demeurent importantes.
 
 # Le taux de chômage des personnes en situation de handicap est certes moins élevé que par le passé mais il reste supérieur à celui de la population générale, proche de 7 % (1).
 
@@ -2703,7 +2683,7 @@ L’article 8 comprend plusieurs mesures favorisant l’insertion professionnell
 
 # a. Étendre à l’ensemble des bénéficiaires de l’obligation d’emploi des travailleurs handicapés (OETH) l’application des dispositifs ouverts aux seuls travailleurs reconnus handicapés
 
-● L’article L. 5213-1 du code du travail énonce la règle selon laquelle « [e]st considérée comme travailleur handicapé toute personne dont les possibilités d’obtenir ou de conserver un emploi sont effectivement réduites par suite de l’altération d’une ou plusieurs fonctions physique, sensorielle, mentale ou psychique ».
+- L’article L. 5213-1 du code du travail énonce la règle selon laquelle « [e]st considérée comme travailleur handicapé toute personne dont les possibilités d’obtenir ou de conserver un emploi sont effectivement réduites par suite de l’altération d’une ou plusieurs fonctions physique, sensorielle, mentale ou psychique ».
 
 # L’article L. 5213-2 du même code précise que la reconnaissance de la qualité de travailleur handicapé (RQTH) relève de la CDAPH (4), installée au sein
 
@@ -2720,23 +2700,21 @@ de la MDPH, et que cette reconnaissance s’accompagne d’une orientation vers 
 
 Ensuite, depuis la loi du 21 février 2022 (1), l’attribution de l’allocation d’éducation de l’enfant handicapé (AEEH) (2) ou de la prestation de compensation du handicap (PCH) (3), de même que le bénéfice d’un projet personnalisé de scolarisation (PPS), valent, pour le mineur âgé d’au moins seize ans, reconnaissance de la qualité de travailleur handicapé.
 
-# ● Le droit en vigueur réserve aux seuls titulaires d’une RQTH le bénéfice de certains dispositifs, parmi lesquels :
+- Le droit en vigueur réserve aux seuls titulaires d’une RQTH le bénéfice de certains dispositifs, parmi lesquels :
 
-# – le dispositif d’emploi accompagné (4) ;
+- le dispositif d’emploi accompagné (4) ;
 
-# – la possibilité d’être recrutés par une entreprise adaptée (5) ;
+- la possibilité d’être recrutés par une entreprise adaptée (5) ;
 
-# – le déplafonnement de l’âge pour être engagé en qualité d’apprenti (6) ;
+- le déplafonnement de l’âge pour être engagé en qualité d’apprenti (6) ;
 
-# – la majoration de la rémunération des stagiaires de la formation professionnelle (7) ;
+- la majoration de la rémunération des stagiaires de la formation professionnelle (7) ;
 
-# – l’accès aux établissements et aux services de réadaptation professionnelle (ESRP) (8).
+- l’accès aux établissements et aux services de réadaptation professionnelle (ESRP) (8).
 
 Pour y être éligibles, les autres bénéficiaires de l’OETH mentionnés à l’article L. 5212-13 du code du travail doivent faire une demande de reconnaissance de la qualité de travailleur handicapé, ce qui génère de l’incompréhension chez les personnes intéressées et, parfois, chez les employeurs.
 
-# ● Le 1° du I de l’article 8, qui insère dans le code du travail un article L. 5212-13-1, met un terme à la différence de traitement entre ces catégories de personnes et étend à l’ensemble des bénéficiaires évoqués ci-dessus l’application
-
-(1) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS). (2) Mentionnée à l’article L. 541-1 du code de la sécurité sociale. (3) Mentionnée à l’article L. 245-1 du code de l’action sociale et des familles. (4) Article L. 5213-2-1 du code du travail. (5) Article L. 5213-13-1 du code du travail. (6) Article L. 6222-2 du code du travail. (7) Article L. 6341-7 du code du travail. (8) Article D. 312-161-30 du code de l’action sociale et des familles.
+- Le 1° du I de l’article 8, qui insère dans le code du travail un article L. 5212-13-1, met un terme à la différence de traitement entre ces catégories de personnes et étend à l’ensemble des bénéficiaires évoqués ci-dessus l’application (1) Loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi 3DS). (2) Mentionnée à l’article L. 541-1 du code de la sécurité sociale. (3) Mentionnée à l’article L. 245-1 du code de l’action sociale et des familles. (4) Article L. 5213-2-1 du code du travail. (5) Article L. 5213-13-1 du code du travail. (6) Article L. 6222-2 du code du travail. (7) Article L. 6341-7 du code du travail. (8) Article D. 312-161-30 du code de l’action sociale et des familles.
 
 <!-- p. 110 -->
 <!-- entete-page: — 110 — -->
@@ -2745,19 +2723,17 @@ des dispositifs qui ne sont aujourd’hui ouverts qu’aux titulaires d’une RQ
 
 # b. Faciliter l’accès des travailleurs reconnus handicapés au marché du travail
 
-● En vertu de l’article L. 5213-2 du code du travail et ainsi qu’il est indiqué plus haut, la reconnaissance de la qualité de travailleur handicapé « s’accompagne d’une orientation vers un établissement ou service d’aide par le travail, vers le marché du travail ou vers un centre de rééducation professionnelle ».
+- En vertu de l’article L. 5213-2 du code du travail et ainsi qu’il est indiqué plus haut, la reconnaissance de la qualité de travailleur handicapé « s’accompagne d’une orientation vers un établissement ou service d’aide par le travail, vers le marché du travail ou vers un centre de rééducation professionnelle ».
 
 Selon l’analyse du Gouvernement, cette disposition a deux conséquences. D’une part, elle conditionne l’insertion sur le marché du travail à une orientation en bonne et due forme. D’autre part, elle favorise la multiplication des démarches, en lien avec les modifications d’orientation, auprès des MDPH. Cela génère un surcroît d’activité pour ces dernières et, conséquence de ce phénomène, des délais d’attente potentiellement préjudiciables à l’accès à l’emploi des personnes handicapées.
 
-● Pour remédier à ces difficultés, le 2° du I de l’article 8, qui réécrit intégralement l’article L. 5213-2, supprime le principe de l’orientation en milieu ordinaire de sorte qu’elle devienne l’orientation de droit commun « ouverte à tous sans validation préalable » (2). Il s’agit là, pour reprendre les termes de l’étude d’impact, d’une mesure de « simplification de l’accès au droit » (3), qui devrait se traduire par une moindre sollicitation des MDPH, mais aussi, et cela mérite d’être souligné, d’une mesure « d’inclusivité sociale et professionnelle hautement symbolique » (4).
+- Pour remédier à ces difficultés, le 2° du I de l’article 8, qui réécrit intégralement l’article L. 5213-2, supprime le principe de l’orientation en milieu ordinaire de sorte qu’elle devienne l’orientation de droit commun « ouverte à tous sans validation préalable » (2). Il s’agit là, pour reprendre les termes de l’étude d’impact, d’une mesure de « simplification de l’accès au droit » (3), qui devrait se traduire par une moindre sollicitation des MDPH, mais aussi, et cela mérite d’être souligné, d’une mesure « d’inclusivité sociale et professionnelle hautement symbolique » (4).
 
 Du reste, l’article L. 5213-2 ne précisera plus que la sortie d’un Esat vers le milieu ordinaire s’effectue dans le cadre d’un parcours renforcé en emploi, cette disposition ayant vocation à figurer dans le code de l’action sociale et des familles (5).
 
 # c. Transférer à l’État la gestion du dispositif d’emploi accompagné
 
-# ● L’article L. 5213-2-1 du code du travail, issu de la loi du 8 août 2016 (6), ouvre aux travailleurs reconnus handicapés par la CDAPH la possibilité de
-
-(1) Ne sont pas concernés par la modification les bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) mentionnés au 5° de l’article L. 5212-13 du code du travail, à savoir les bénéficiaires des emplois réservés mentionnés aux articles L. 241-3 et L. 241-4 du code des pensions militaires d’invalidité et des victimes de guerre. (2) Étude d’impact accompagnant le projet de loi, p. 163. (3) Id. (4) Id. (5) Voir le commentaire de l’article 9 du projet de loi. (6) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
+- L’article L. 5213-2-1 du code du travail, issu de la loi du 8 août 2016 (6), ouvre aux travailleurs reconnus handicapés par la CDAPH la possibilité de (1) Ne sont pas concernés par la modification les bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) mentionnés au 5° de l’article L. 5212-13 du code du travail, à savoir les bénéficiaires des emplois réservés mentionnés aux articles L. 241-3 et L. 241-4 du code des pensions militaires d’invalidité et des victimes de guerre. (2) Étude d’impact accompagnant le projet de loi, p. 163. (3) Id. (4) Id. (5) Voir le commentaire de l’article 9 du projet de loi. (6) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
 <!-- p. 111 -->
 <!-- entete-page: — 111 — -->
@@ -2772,14 +2748,14 @@ Elle conclut aussi avec le travailleur handicapé ou son représentant légal et
 
 Depuis l’année 2022, et suivant les prescriptions de la circulaire du 31 décembre 2021 (3), les structures d’emploi accompagné fonctionnent sous la forme de plateformes départementales de services intégrés mutualisant sur un même territoire les moyens et savoir-faire des acteurs du médico-social et de l’emploi.
 
-● Le dispositif, qui s’adresse principalement aux individus atteints d’un handicap invisible (troubles psychiques, troubles du spectre de l’autisme, troubles cognitifs, etc.), connaît un fort dynamisme. 7 666 personnes étaient accompagnées au 31 décembre 2022, soit 45 % de plus qu’un an plus tôt (4) et 220 % de plus que deux ans plus tôt (5). Il ressort, par ailleurs, des données fournies par le Gouvernement que la proportion de personnes sans emploi diminue en moyenne de 7,3 points par année d’ancienneté dans le dispositif (6).
+- Le dispositif, qui s’adresse principalement aux individus atteints d’un handicap invisible (troubles psychiques, troubles du spectre de l’autisme, troubles cognitifs, etc.), connaît un fort dynamisme. 7 666 personnes étaient accompagnées au 31 décembre 2022, soit 45 % de plus qu’un an plus tôt (4) et 220 % de plus que deux ans plus tôt (5). Il ressort, par ailleurs, des données fournies par le Gouvernement que la proportion de personnes sans emploi diminue en moyenne de 7,3 points par année d’ancienneté dans le dispositif (6).
 
 (1) Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. (2) Un organisme de placement spécialisé dans l’insertion professionnelle des personnes handicapées (Cap emploi – article L. 5214-3-1 du code du travail), Pôle emploi (article L. 5312-1 du code du travail) ou une mission locale pour l’insertion professionnelle et sociale des jeunes (article L. 5314-1 du code du travail). (3) Circulaire n° DGCS/SD3B/SD5A/DGEFP/METH/2021/237 du 31 décembre 2021 relative au fonctionnement et au déploiement des dispositifs emploi accompagné en mode plateforme. (4) Étude d’impact accompagnant le projet de loi, p. 161. (5) Rapport (n° 801, session ordinaire de 2022-2023) précité, p. 94. (6) Étude d’impact accompagnant le projet de loi, p. 162.
 
 <!-- p. 112 -->
 <!-- entete-page: — 112 — -->
 
-● Le 3° du I de l’article 8 modifie le régime juridique du dispositif pour favoriser sa montée en puissance, moyennant la simplification de sa gestion, et faciliter l’établissement de synergies avec les autres solutions déployées pour encourager l’insertion et le maintien en emploi de ce public.
+- Le 3° du I de l’article 8 modifie le régime juridique du dispositif pour favoriser sa montée en puissance, moyennant la simplification de sa gestion, et faciliter l’établissement de synergies avec les autres solutions déployées pour encourager l’insertion et le maintien en emploi de ce public.
 
 En premier lieu, il en confie le pilotage à l’État (a) et la mise en œuvre à des organismes qui devront respecter les conditions d’un cahier des charges prévu par arrêté ministériel et conclure une convention avec l’État d’une part, un organisme de placement spécialisé dans l’insertion professionnelle des personnes handicapées (Cap emploi), l’opérateur France Travail (successeur de Pôle emploi) ou une mission locale pour l’insertion professionnelle et sociale des jeunes d’autre part. L’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapée (Agefiph) et le Fonds pour l’insertion des personnes handicapées dans la fonction publique (Fiphfp) pourront être associés à la convention (a et c).
 
@@ -2816,7 +2792,7 @@ Elle permet à ses salariés d’exercer une activité professionnelle dans un e
 
 # i. Présentation des dispositifs
 
-● L’article 78 autorise une entreprise adaptée, pourvu qu’elle respecte un certain nombre de critères fixés par un cahier des charges national, à conclure un CDD avec un travailleur sans emploi ou qui court le risque de le perdre en raison de son handicap, dans le but de favoriser sa mobilité professionnelle vers les autres entreprises.
+- L’article 78 autorise une entreprise adaptée, pourvu qu’elle respecte un certain nombre de critères fixés par un cahier des charges national, à conclure un CDD avec un travailleur sans emploi ou qui court le risque de le perdre en raison de son handicap, dans le but de favoriser sa mobilité professionnelle vers les autres entreprises.
 
 # Ce contrat obéit à un régime juridique particulier.
 
@@ -2831,9 +2807,9 @@ Si la durée hebdomadaire de travail ne peut en principe être inférieure à vi
 
 # Le contrat peut être suspendu à la demande du salarié afin de lui permettre :
 
-# – en accord avec l’employeur, d’effectuer une période de mise en situation en milieu professionnel (1) ou une action concourant à son insertion professionnelle ;
+- en accord avec l’employeur, d’effectuer une période de mise en situation en milieu professionnel (1) ou une action concourant à son insertion professionnelle ;
 
-# – d’accomplir une période d’essai afférente à une offre d’emploi visant une embauche en contrat de travail à durée indéterminée ou à durée déterminée au moins égale à six mois.
+- d’accomplir une période d’essai afférente à une offre d’emploi visant une embauche en contrat de travail à durée indéterminée ou à durée déterminée au moins égale à six mois.
 
 # En cas d’embauche à l’issue d’une suspension du contrat pour l’un de ces motifs, celui-ci est rompu sans préavis.
 
@@ -2862,7 +2838,7 @@ NOMBRE D’ENTREPRISES ADAPTÉES HABILITÉES À CONCLURE DES « CDD TREMPLIN »
 
 Source : délégation générale à l’emploi et à la formation professionnelle.
 
-● L’article 79 autorise une entreprise adaptée, pourvu qu’elle respecte un certain nombre de critères fixés par un cahier des charges national, à créer une entreprise de travail temporaire (EATT) pour favoriser les transitions professionnelles des travailleurs reconnus handicapés vers les autres entreprises.
+- L’article 79 autorise une entreprise adaptée, pourvu qu’elle respecte un certain nombre de critères fixés par un cahier des charges national, à créer une entreprise de travail temporaire (EATT) pour favoriser les transitions professionnelles des travailleurs reconnus handicapés vers les autres entreprises.
 
 # L’activité exclusive de l’EATT consiste à faciliter l’accès à l’emploi durable de ces travailleurs, dès lors qu’ils sont sans emploi ou qu’ils courent le risque de le perdre en raison de leur handicap, et à conclure avec eux des contrats de missions.
 
@@ -2920,7 +2896,7 @@ Dans un registre identique, le 8° du I modifie l’article L. 5213-19-1 du mêm
 
 ## 3. Les modifications apportées par le Sénat
 
-# ● La commission des affaires sociales du Sénat a fait évoluer le texte sur plusieurs points.
+- La commission des affaires sociales du Sénat a fait évoluer le texte sur plusieurs points.
 
 # En premier lieu, elle a adopté deux amendements de M. Philippe Mouiller (groupe Les Républicains).
 
@@ -2941,7 +2917,7 @@ D’abord, elle a jugé opportun que le dispositif d’emploi accompagné, bien 
 
 Ensuite, elle a préféré différer au 1er janvier 2024 l’entrée en vigueur de la nouvelle rédaction de l’article L. 5213-2 dudit code dans la mesure où c’est à cette date qu’entrera en vigueur la nouvelle rédaction de l’article L. 344-2-5 du code de l’action sociale et des familles (1), dans lequel est transférée la précision, aujourd’hui faite à l’article L. 5213-2, selon laquelle la sortie d’un Esat vers le milieu ordinaire s’effectue dans le cadre d’un parcours renforcé en emploi.
 
-# ● En séance publique, les sénateurs ont apporté au texte des modifications complémentaires ayant toutes reçu un avis favorable de la commission.
+- En séance publique, les sénateurs ont apporté au texte des modifications complémentaires ayant toutes reçu un avis favorable de la commission.
 
 Ils ont adopté un amendement du Gouvernement pour revenir sur la création d’une nouvelle catégorie de bénéficiaires de l’OETH, au motif que cela dégraderait la lisibilité du cadre juridique sans améliorer la situation du public intéressé, et pour prévoir l’application, pour les personnes âgées de seize à vingt ans, et plus seulement les mineurs âgés d’au moins seize ans, du principe de l’équivalence entre attribution de l’allocation d’éducation de l’enfant handicapé (AEEH) ou de la prestation de compensation du handicap (PCH) ou encore bénéfice d’un projet personnalisé de scolarisation (PPS) d’une part et reconnaissance de la qualité de travailleur handicapé (RQTH) d’autre part.
 
@@ -2974,15 +2950,15 @@ Le présent article, issu d’un amendement porté par le Gouvernement en séanc
 
 # Géré par la Caisse des dépôts et consignations, le système, dont les modalités de mise en œuvre relèveront du règlement, sera alimenté par différentes entités :
 
-# – l’État ;
+- l’État ;
 
-# – les collectivités territoriales ;
+- les collectivités territoriales ;
 
-# – l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (Agefiph) ;
+- l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (Agefiph) ;
 
-# – l’employeur ;
+- l’employeur ;
 
-# – toute personne morale ayant mis en place un aménagement ou intervenant dans le champ du handicap, dont la liste sera fixée par décret.
+- toute personne morale ayant mis en place un aménagement ou intervenant dans le champ du handicap, dont la liste sera fixée par décret.
 
 (1) La liste des informations conservées sera définie par arrêté du ministre chargé de la formation professionnelle.
 
@@ -2991,7 +2967,7 @@ Le présent article, issu d’un amendement porté par le Gouvernement en séanc
 
 Chaque titulaire d’un compte personnel de formation (CPF) – dispositif également géré par la Caisse des dépôts – aura la possibilité, sur un espace personnel sécurisé, de déclarer des informations se rapportant à sa situation personnelle, de les consulter et d’en disposer. Ces informations ne pourront être consultées par une tierce personne que sur autorisation du titulaire.
 
-● Traduction législative d’une annonce faite lors de la conférence nationale du handicap du 26 avril 2023, ce nouveau service, baptisé « sac à dos numérique », permettra une mise en œuvre d’aménagements plus fluide et plus rapide au moment de l’entrée de la personne en formation ou en emploi, compte tenu des aménagements déployés par le passé, afin de favoriser son insertion ou son évolution professionnelle. Le service sera alimenté, à titre d’illustration, par le « livret de parcours inclusif », qui propose des réponses pédagogiques aux besoins éducatifs particuliers des élèves, de sorte que soit déterminé le bon niveau de compensation à l’issue de la scolarité de la personne.
+- Traduction législative d’une annonce faite lors de la conférence nationale du handicap du 26 avril 2023, ce nouveau service, baptisé « sac à dos numérique », permettra une mise en œuvre d’aménagements plus fluide et plus rapide au moment de l’entrée de la personne en formation ou en emploi, compte tenu des aménagements déployés par le passé, afin de favoriser son insertion ou son évolution professionnelle. Le service sera alimenté, à titre d’illustration, par le « livret de parcours inclusif », qui propose des réponses pédagogiques aux besoins éducatifs particuliers des élèves, de sorte que soit déterminé le bon niveau de compensation à l’issue de la scolarité de la personne.
 
 ## 2. Les modifications apportées par la commission
 
@@ -3024,21 +3000,21 @@ Le même article précise que ces mesures sont prises sous réserve que leur mis
 
 ## Aux termes de l’article L. 5212-13 du code du travail, bénéficient de l’obligation d’emploi instituée à l’article L. 5212-2 du même code :
 
-## – les travailleurs reconnus handicapés par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) ;
+- les travailleurs reconnus handicapés par la commission des droits et de l’autonomie des personnes handicapées (CDAPH) ;
 
-## – les victimes d’accidents du travail ou de maladies professionnelles ayant entraîné une incapacité permanente au moins égale à 10 % et titulaires d’une rente ;
+- les victimes d’accidents du travail ou de maladies professionnelles ayant entraîné une incapacité permanente au moins égale à 10 % et titulaires d’une rente ;
 
-## – les titulaires d’une pension d’invalidité, à condition que l’invalidité des intéressés réduise au moins de deux tiers leur capacité de travail ou de gain ;
+- les titulaires d’une pension d’invalidité, à condition que l’invalidité des intéressés réduise au moins de deux tiers leur capacité de travail ou de gain ;
 
-## – les anciens militaires et assimilés, titulaires d’une pension militaire d’invalidité ;
+- les anciens militaires et assimilés, titulaires d’une pension militaire d’invalidité ;
 
-## – sous certaines conditions, les veuves et orphelins de guerre, mères veuves non remariées ou mères célibataires d’enfants décédés par fait de guerre, épouses d’invalides internés pour aliénation mentale imputable à un service de guerre ;
+- sous certaines conditions, les veuves et orphelins de guerre, mères veuves non remariées ou mères célibataires d’enfants décédés par fait de guerre, épouses d’invalides internés pour aliénation mentale imputable à un service de guerre ;
 
-## – les sapeurs-pompiers volontaires titulaires d’une allocation ou d’une rente d’invalidité attribuée en cas d’accident survenu ou de maladie contractée en service ;
+- les sapeurs-pompiers volontaires titulaires d’une allocation ou d’une rente d’invalidité attribuée en cas d’accident survenu ou de maladie contractée en service ;
 
-## – les titulaires d’une carte d’invalidité ;
+- les titulaires d’une carte d’invalidité ;
 
-## – les titulaires de l’allocation aux adultes handicapés (AAH).
+- les titulaires de l’allocation aux adultes handicapés (AAH).
 
 ## 2. Le dispositif adopté au Sénat
 
@@ -3078,7 +3054,7 @@ L’article 142 de la loi du 21 février 2022 (3) a prorogé l’expérimentatio
 
 ## Les cas de recours à un salarié temporaire
 
-## ● En application de l’article L. 1251-6 du code du travail, « il ne peut être fait appel à un salarié temporaire que pour l’exécution d’une tâche précise et temporaire dénommée " mission " et seulement dans les cas suivants :
+- En application de l’article L. 1251-6 du code du travail, « il ne peut être fait appel à un salarié temporaire que pour l’exécution d’une tâche précise et temporaire dénommée " mission " et seulement dans les cas suivants :
 
 ## « 1° Remplacement d’un salarié, en cas :
 
@@ -3100,7 +3076,7 @@ L’article 142 de la loi du 21 février 2022 (3) a prorogé l’expérimentatio
 
 « 5° Remplacement du chef d’une exploitation agricole ou d’une entreprise mentionnée aux 1° à 4° de l’article L. 722-1 du code rural et de la pêche maritime, d’un aide familial, d’un associé d’exploitation, ou de leur conjoint, mentionné à l’article L. 722-10 du même code dès lors qu’il participe effectivement à l’activité de l’exploitation agricole ou de l’entreprise. »
 
-## ● En application de l’article L. 1251-7 du code du travail, « la mise à disposition d’un salarié temporaire auprès d’une entreprise utilisatrice peut [aussi] intervenir :
+- En application de l’article L. 1251-7 du code du travail, « la mise à disposition d’un salarié temporaire auprès d’une entreprise utilisatrice peut [aussi] intervenir :
 
 ## « 1° Lorsque la mission de travail temporaire vise, en application de dispositions légales ou d’un accord de branche étendu, à favoriser le recrutement de personnes sans emploi rencontrant des difficultés sociales et professionnelles particulières ;
 
@@ -3127,11 +3103,11 @@ Cette évolution de la législation paraît justifiée, les EATT, elles-aussi cr
 
 ## L’article 9 donne une traduction législative à plusieurs engagements formulés par la conférence nationale du handicap du 26 avril 2023 :
 
-## – confier au service public de l’emploi le soin d’accompagner tous les demandeurs d’emploi, y compris ceux qui sont en situation de handicap ;
+- confier au service public de l’emploi le soin d’accompagner tous les demandeurs d’emploi, y compris ceux qui sont en situation de handicap ;
 
-## – faire converger les droits individuels et collectifs des travailleurs accueillis dans un établissement ou un service d’aide par le travail (Esat) vers ceux que le code du travail garantit aux salariés ;
+- faire converger les droits individuels et collectifs des travailleurs accueillis dans un établissement ou un service d’aide par le travail (Esat) vers ceux que le code du travail garantit aux salariés ;
 
-## – sécuriser les parcours professionnels de ces travailleurs.
+- sécuriser les parcours professionnels de ces travailleurs.
 
 (1) Par exemple, le conjoint, partenaire lié par un pacte civil de solidarité (pacs) ou concubin, ou encore les enfants d’une personne invalide titulaire d’une pension militaire d’invalidité, d’une victime civile de guerre ou d’une victime d’un acte de terrorisme. (2) Voir le commentaire de l’article 8 du projet de loi. (3) Exposé sommaire de l’amendement n° 2030 présenté par le Gouvernement à l’occasion de la discussion à l’Assemblée nationale, en première lecture, du projet de loi pour la liberté de choisir son avenir professionnel.
 
@@ -3142,7 +3118,7 @@ Cette évolution de la législation paraît justifiée, les EATT, elles-aussi cr
 
 # a. Les établissements et services d’aide par le travail (Esat), des structures qui proposent un accompagnement renforcé aux travailleurs handicapés
 
-● Aux termes de l’article L. 344-2 du code de l’action sociale et des familles, les établissements et services d’aide par le travail (Esat), qui appartiennent à la catégorie des établissements médico-sociaux et qui relèvent du milieu protégé de travail, accueillent des personnes handicapées âgées, sauf exception, d’au moins vingt ans (1) pour lesquelles la commission des droits et de l’autonomie des personnes handicapées (CDAPH) de la maison départementale des personnes handicapées (MDPH) a constaté une capacité de travail réduite et la nécessité d’un accompagnement médical, social et médico-social.
+- Aux termes de l’article L. 344-2 du code de l’action sociale et des familles, les établissements et services d’aide par le travail (Esat), qui appartiennent à la catégorie des établissements médico-sociaux et qui relèvent du milieu protégé de travail, accueillent des personnes handicapées âgées, sauf exception, d’au moins vingt ans (1) pour lesquelles la commission des droits et de l’autonomie des personnes handicapées (CDAPH) de la maison départementale des personnes handicapées (MDPH) a constaté une capacité de travail réduite et la nécessité d’un accompagnement médical, social et médico-social.
 
 La décision d’orientation en Esat est prise sur le fondement d’une évaluation, effectuée par l’équipe pluridisciplinaire de la MDPH, des souhaits exprimés par la personne concernée dans son projet de vie (2) et du plan personnalisé de compensation proposé par la même équipe, en vertu de l’article L. 146-9 du code de l’action sociale et des familles. Cette orientation vaut reconnaissance de la qualité de travailleur handicapé (RQTH) (3).
 
@@ -3159,7 +3135,7 @@ Ces personnes peuvent être mises à disposition d’une entreprise, d’une col
 
 (CUI-CAE) (1), un contrat unique d’insertion-contrat initiative-emploi (CUI-CIE) (2), un contrat d’apprentissage (3) ou un contrat de professionnalisation (4), elles peuvent bénéficier d’une convention passée entre l’Esat, l’employeur et, éventuellement, le service d’accompagnement à la vie sociale (SAVS). La convention arrête les modalités de l’aide apportée aux travailleurs handicapés et à leurs employeurs par l’Esat et, le cas échéant, le SAVS. En cas de rupture du contrat de travail ou d’absence de recrutement définitif, les personnes sont réintégrées de plein droit dans l’Esat d’origine ou, à défaut, dans un autre Esat avec lequel un accord a été conclu à cet effet (5).
 
-● Les personnes admises dans un Esat ne sont pas salariées mais usagères de la structure d’accueil. Elles ne lui sont pas liées par un contrat de travail mais par un contrat de soutien et d’aide par le travail au sens de l’article L. 311-4 du code de l’action sociale et des familles (6), dont le contenu répond à des exigences réglementaires (7). Elles ne sont pas placées sous l’autorité du directeur de l’établissement ou du service et ne peuvent donc faire l’objet d’un licenciement.
+- Les personnes admises dans un Esat ne sont pas salariées mais usagères de la structure d’accueil. Elles ne lui sont pas liées par un contrat de travail mais par un contrat de soutien et d’aide par le travail au sens de l’article L. 311-4 du code de l’action sociale et des familles (6), dont le contenu répond à des exigences réglementaires (7). Elles ne sont pas placées sous l’autorité du directeur de l’établissement ou du service et ne peuvent donc faire l’objet d’un licenciement.
 
 En cohérence avec ce qui précède, elles ne sont pas rémunérées sur la base du salaire minimum interprofessionnel de croissance (SMIC). Elles n’en ont pas moins droit à une rémunération garantie, qui se compose d’une part prise en charge par l’établissement ou le service et d’une aide au poste financée par l’État (8), dont le montant est compris entre 55,7 % et 110,7 % du SMIC (9). La rémunération tient compte de la quotité de l’activité exercée.
 
@@ -3170,7 +3146,7 @@ Si elles ne bénéficient pas des droits ouverts aux salariés par le code du tr
 <!-- p. 127 -->
 <!-- entete-page: — 127 — -->
 
-# ● 120 000 personnes handicapées sont aujourd’hui accompagnées par près de 1 400 Esat (1).
+- 120 000 personnes handicapées sont aujourd’hui accompagnées par près de 1 400 Esat (1).
 
 # b. Un secteur en cours de transformation
 
@@ -3180,7 +3156,7 @@ Le secteur des Esat évolue actuellement sous l’effet d’un plan de transform
 
 # La loi du 21 février 2022 (2) a porté deux mesures importantes à des fins de fluidification et, plus généralement, d’amélioration de la qualité des parcours susmentionnés :
 
-# – la première, inscrite à l’article L. 5213-2 du code du travail, vise à faire en sorte que la sortie d’un Esat vers le milieu ordinaire s’effectue dans le cadre d’un parcours renforcé en emploi ;
+- la première, inscrite à l’article L. 5213-2 du code du travail, vise à faire en sorte que la sortie d’un Esat vers le milieu ordinaire s’effectue dans le cadre d’un parcours renforcé en emploi ;
 
 - la seconde, inscrite à l’article L. 344-2 du code de l’action sociale et des familles, autorise les personnes accueillies en Esat à travailler, simultanément et à temps partiel, dans une entreprise ordinaire ou dans une entreprise adaptée ou à exercer, dans les mêmes conditions, une activité professionnelle indépendante, dans la limite de la durée légale de travail.
 
@@ -3241,15 +3217,15 @@ La procédure sera encadrée par une convention, dont le modèle et le contenu s
 
 # b. Conférer de nouveaux droits aux personnes handicapées accueillies dans un établissement ou un service d’aide par le travail (Esat)
 
-● Le 6° du I insère cinq articles dans le code de l’action sociale et des familles (numérotés L. 344-2-6 à L. 344-2-10) aux fins de conférer aux personnes handicapées accueillies en Esat de nouveaux droits individuels et collectifs tout en leur conservant leur statut particulier d’usagers d’un établissement social et médico-social (ESMS).
+- Le 6° du I insère cinq articles dans le code de l’action sociale et des familles (numérotés L. 344-2-6 à L. 344-2-10) aux fins de conférer aux personnes handicapées accueillies en Esat de nouveaux droits individuels et collectifs tout en leur conservant leur statut particulier d’usagers d’un établissement social et médico-social (ESMS).
 
 # i. L’application directe d’un certain nombre de droits garantis aux salariés par le code du travail
 
 # L’article L. 344-2-6 rend directement applicables à ces personnes un ensemble de dispositions bénéficiant aujourd’hui aux salariés en vertu du code du travail :
 
-# – le droit à l’expression directe et collective sur le contenu, les conditions d’exercice et l’organisation du travail (articles L. 2281-1 à L. 2281-4) ;
+- le droit à l’expression directe et collective sur le contenu, les conditions d’exercice et l’organisation du travail (articles L. 2281-1 à L. 2281-4) ;
 
-# – les droits d’alerte et de retrait en cas de danger grave et imminent pour la vie ou la santé des travailleurs (articles L. 4131-1 à L. 4132-5) ;
+- les droits d’alerte et de retrait en cas de danger grave et imminent pour la vie ou la santé des travailleurs (articles L. 4131-1 à L. 4132-5) ;
 
 - le droit d’adhérer à un syndicat professionnel et de s’en retirer (articles L. 2141-1 à L. 2141-3), l’interdiction faite à l’employeur de prélever les cotisations syndicales sur les salaires de son personnel (article L. 2141-6) et l’obligation faite au même employeur d’informer les salariés de la disponibilité des adresses des organisations syndicales représentatives dans la branche dont relève l’entreprise sur le site du ministère du travail (article L. 2141-7-1) ;
 
@@ -3272,7 +3248,7 @@ L’article L. 344-2-8 consacre dans la loi l’existence de l’instance créé
 
 # Deux cas de figure doivent être distingués :
 
-# – dans les établissements comptant onze à quarante-neuf salariés, ils assisteront aux réunions des membres de la délégation du personnel du CSE portant sur la santé, la sécurité et les conditions de travail (2) ;
+- dans les établissements comptant onze à quarante-neuf salariés, ils assisteront aux réunions des membres de la délégation du personnel du CSE portant sur la santé, la sécurité et les conditions de travail (2) ;
 
 - dans les établissements comptant au moins cinquante salariés, ils assisteront aux réunions du CSE portant sur la santé, la sécurité et les conditions de travail et, dès lors qu’elle aura été installée, aux réunions de la commission santé, sécurité et conditions de travail (CSSCT) (3).
 
@@ -3283,7 +3259,7 @@ Enfin, l’article L. 344-2-10 ouvre aux personnes handicapées accueillies en E
 <!-- p. 132 -->
 <!-- entete-page: — 132 — -->
 
-# ● Deux précisions complémentaires méritent d’être apportées.
+- Deux précisions complémentaires méritent d’être apportées.
 
 D’abord, l’extension des droits des personnes handicapées accueillies en Esat supposera, dans certains domaines, l’intervention du seul pouvoir réglementaire –renforcement de la couverture conventionnelle des travailleurs ou réduction de la durée des périodes d’essai, par exemple.
 
@@ -3364,15 +3340,15 @@ Sur proposition de Mme Raymonde Poncet Monge (groupe Écologiste – Solidarité
 
 Issu d’un amendement de M. Nicolas Turquois et plusieurs de ses collègues du groupe Démocrate (MoDem et Indépendants), adopté avec avis favorable de la rapporteure, l’article 9 bis propose que le Gouvernement remette au Parlement, dans un délai de cinq ans à compter de la promulgation de la loi, un rapport visant à évaluer, « à l’aune de l’objectif de plein emploi » :
 
-# – les effets de l’inscription automatique sur la liste des demandeurs d’emploi des personnes qui en sont dépourvues ;
+- les effets de l’inscription automatique sur la liste des demandeurs d’emploi des personnes qui en sont dépourvues ;
 
-# – les effets du contrat d’engagement ;
+- les effets du contrat d’engagement ;
 
-# – les modifications apportées au régime juridique du revenu de solidarité active (RSA) ;
+- les modifications apportées au régime juridique du revenu de solidarité active (RSA) ;
 
-# – la création du réseau France Travail, rebaptisé réseau des acteurs de l’insertion et de l’emploi durant les débats ;
+- la création du réseau France Travail, rebaptisé réseau des acteurs de l’insertion et de l’emploi durant les débats ;
 
-# – les mesures en faveur de l’emploi des personnes en situation de handicap.
+- les mesures en faveur de l’emploi des personnes en situation de handicap.
 
 # * * *
 
@@ -3399,7 +3375,7 @@ La politique d’accueil du jeune enfant se situe au carrefour d’enjeux de soc
 
 En France, la garde des enfants de moins de trois ans relève soit de modes informels, qui reposent sur la participation des parents ou des proches, soit de modes formels, qui impliquent l’intervention de professionnels de la petite enfance exerçant leur activité dans un cadre individuel (assistants maternels, salariés à domicile) ou collectif (établissements d’accueil du jeune enfant (EAJE) ou crèches).
 
-● À la fin de l’année 2020, notre pays comptait 1 307 700 places d’accueil, ce qui correspondait à un taux de couverture de 58,8 places pour 100 enfants. Elles étaient proposées, pour plus de la moitié, par des assistants maternels (54,3 %) et, pour plus du tiers, par des crèches de tous types (36,6 %) (2) (3).
+- À la fin de l’année 2020, notre pays comptait 1 307 700 places d’accueil, ce qui correspondait à un taux de couverture de 58,8 places pour 100 enfants. Elles étaient proposées, pour plus de la moitié, par des assistants maternels (54,3 %) et, pour plus du tiers, par des crèches de tous types (36,6 %) (2) (3).
 
 Cette même année, le taux de couverture reculait d’un point, en raison de l’incidence de la crise sanitaire provoquée par l’épidémie de covid-19 sur l’ouverture de places en crèche, après une progression continue pendant vingt ans, génératrice d’une hausse du taux d’emploi des mères d’enfants de moins de trois ans passé de 55 % en 2003 à 63 % en 2020 (4). Toutefois, la légère hausse constatée entre 2016 et 2019 provenait entièrement de la réduction de la taille des cohortes d’enfants de moins de trois ans puisque la capacité d’accueil théorique diminuait en
 
@@ -3426,7 +3402,7 @@ Cette même année, le taux de couverture reculait d’un point, en raison de l�
 
 Note : la capacité théorique d’accueil correspond au nombre de places offertes pour l’accueil des enfants de moins de 3 ans par les modes de garde formels. Cette capacité théorique est ensuite rapportée au nombre d’enfants âgés de moins de 3 ans pour obtenir la capacité pour 100 enfants. Champ : France entière, hors Mayotte. Source : Direction générale du trésor, Les inégalités d’accès aux crèches et leurs enjeux économiques, n° 322, janvier 2023, p. 3.
 
-# ● À l’heure actuelle, l’offre de modes de garde formels connaît un certain nombre de faiblesses, qui l’empêchent de répondre aux besoins de la population de manière satisfaisante.
+- À l’heure actuelle, l’offre de modes de garde formels connaît un certain nombre de faiblesses, qui l’empêchent de répondre aux besoins de la population de manière satisfaisante.
 
 Elle est inégalement répartie sur le territoire. En 2019, la capacité d’accueil se situait, selon le département, entre 10,7 (Guyane) et 87,6 places (Haute-Loire) pour 100 enfants de moins de trois ans. Six départements sur dix affichaient un taux de couverture supérieur ou égal au taux national (59,8 %). Seules les régions Bretagne et Pays de la Loire enregistraient des taux de couverture nettement supérieurs à ce taux quand, à l’autre extrémité du spectre, le pourtour méditerranéen, la collectivité de Corse et les départements d’outre-mer présentaient une couverture des plus faibles.
 
@@ -3456,7 +3432,7 @@ Les enjeux sont considérables. Selon le Haut Conseil de la famille, de l’enfa
 
 L’offre présente, en outre, une qualité très hétérogène, ainsi qu’il ressort d’un récent rapport de l’Inspection générale des affaires sociales (Igas) (6), du fait, notamment, du manque de personnels. Près de la moitié des crèches collectives sont confrontées à cette difficulté (7) : non remplacements d’auxiliaires de puériculture ou d’éducateurs de jeunes enfants et postes durablement vacants y sont fréquents. Et, nul ne l’ignore plus désormais, la dégradation des conditions de travail dans ces structures est parfois source de maltraitance.
 
-● La France affiche un taux élevé de recours aux modes de garde formels en comparaison de celui qui prévaut dans les pays de l’Organisation de coopération et de développement économiques (OCDE) (8). Mais l’accès à ces modes de garde y est inégalitaire, plus que dans un grand nombre d’États européens (9). Intimement lié aux ressources du foyer, il est l’un des révélateurs des inégalités sociales. 71 % des personnes vivant sous le seuil de pauvreté ne sollicitent aucune solution d’accueil alors que 33 % de l’ensemble des familles avec enfants de moins de trois ans se trouvent dans cette situation (10). Aussi, seuls 5 % des enfants des familles les moins aisées financièrement fréquentent une crèche et 3 % un assistant maternel, contre respectivement 22 % et 37 % des enfants des familles les plus riches (11).
+- La France affiche un taux élevé de recours aux modes de garde formels en comparaison de celui qui prévaut dans les pays de l’Organisation de coopération et de développement économiques (OCDE) (8). Mais l’accès à ces modes de garde y est inégalitaire, plus que dans un grand nombre d’États européens (9). Intimement lié aux ressources du foyer, il est l’un des révélateurs des inégalités sociales. 71 % des personnes vivant sous le seuil de pauvreté ne sollicitent aucune solution d’accueil alors que 33 % de l’ensemble des familles avec enfants de moins de trois ans se trouvent dans cette situation (10). Aussi, seuls 5 % des enfants des familles les moins aisées financièrement fréquentent une crèche et 3 % un assistant maternel, contre respectivement 22 % et 37 % des enfants des familles les plus riches (11).
 
 (1) Il s’agit de crèches financées par la prestation de service unique (PSU). (2) Plusieurs phénomènes expliquent ce résultat : les difficultés liées au financement des projets éprouvées par les collectivités territoriales, l’insuffisance des terrains mobilisables pour la construction des structures, notamment dans les zones géographiques où la pression immobilière est forte, ou encore l’accentuation de la pénurie de professionnels de la petite enfance (étude d’impact accompagnant le projet de loi, p. 193). (3) Étude d’impact accompagnant le projet de loi, p. 192. (4) Direction générale du trésor, op. cit., p. 9. (5) Étude d’impact accompagnant le projet de loi, p. 191. (6) Igas, Qualité de l’accueil et prévention de la maltraitance dans les crèches, mars 2023. (7) Étude d’impact accompagnant le projet de loi, p. 195. (8) En 2019, 60,4 % des enfants de 0 à 2 ans bénéficient d’un mode de garde formel contre 38,9 % en moyenne dans les pays de l’Organisation de coopération et de développement économiques (direction générale du trésor, op. cit., p. 4). (9) Direction générale du trésor, op. cit., p. 5. (10) Étude d’impact accompagnant le projet de loi, pp. 191-192. (11) Direction générale du trésor, op. cit., p. 7.
 
@@ -3473,9 +3449,9 @@ Encourager l’accès à un mode d’accueil est donc « un levier d’investiss
 
 # i. À l’échelon national
 
-● L’État fixe le cadre général de cette politique publique dont le déploiement s’appuie sur la convention d’objectifs et de gestion (COG) qu’il signe avec la Cnaf. Ce document définit, sur une base pluriannuelle, les objectifs relatifs au développement quantitatif et à l’amélioration qualitative de l’offre d’accueil ainsi que les moyens financiers afférents. La COG 2023-2027 (4) traduit la quadruple ambition de la branche Famille de la sécurité sociale dans le contexte de la mise en place annoncée du service public de la petite enfance (5) :
+- L’État fixe le cadre général de cette politique publique dont le déploiement s’appuie sur la convention d’objectifs et de gestion (COG) qu’il signe avec la Cnaf. Ce document définit, sur une base pluriannuelle, les objectifs relatifs au développement quantitatif et à l’amélioration qualitative de l’offre d’accueil ainsi que les moyens financiers afférents. La COG 2023-2027 (4) traduit la quadruple ambition de la branche Famille de la sécurité sociale dans le contexte de la mise en place annoncée du service public de la petite enfance (5) :
 
-# – garantir aux parents un égal accès à l’information et une offre d’orientation et d’accompagnement ;
+- garantir aux parents un égal accès à l’information et une offre d’orientation et d’accompagnement ;
 
 - développer et diversifier les solutions d’accueil pour faire bénéficier les familles d’une offre disponible en tout point du territoire, accessible financièrement et adaptée aux besoins liés au handicap, aux horaires atypiques, à la reprise d’emploi, à la préparation de l’entrée à l’école maternelle, etc. ;
 
@@ -3488,11 +3464,11 @@ familiales, pp. 13-14.
 <!-- p. 141 -->
 <!-- entete-page: — 141 — -->
 
-# – financer les places d’accueil en maîtrisant le reste à charge des collectivités et des familles en fonction de leurs capacités de financement ;
+- financer les places d’accueil en maîtrisant le reste à charge des collectivités et des familles en fonction de leurs capacités de financement ;
 
-# – accompagner et contrôler la qualité de l’offre d’accueil afin de garantir à tous les enfants un accueil au moins conforme aux exigences de la Charte d’accueil du jeune enfant (1).
+- accompagner et contrôler la qualité de l’offre d’accueil afin de garantir à tous les enfants un accueil au moins conforme aux exigences de la Charte d’accueil du jeune enfant (1).
 
-● La branche Famille de la sécurité sociale est le principal financeur des modes d’accueil du jeune enfant (10 milliards d’euros en 2020 (2)), pour lesquels les administrations publiques ont dépensé un peu plus de 14 milliards d’euros en 2020 (3). Elle verse aux EAJE la prestation de service unique (PSU), qui finance leurs dépenses de fonctionnement, et prend en charge la prestation d’accueil du jeune enfant (PAJE), qui soutient les modes d’accueil individuel. Entre 2023 et 2027, les CAF mobiliseront 1,5 milliard d’euros supplémentaires par an pour permettre à chaque enfant de moins de trois ans de bénéficier d’une solution d’accueil individuel ou collectif de qualité.
+- La branche Famille de la sécurité sociale est le principal financeur des modes d’accueil du jeune enfant (10 milliards d’euros en 2020 (2)), pour lesquels les administrations publiques ont dépensé un peu plus de 14 milliards d’euros en 2020 (3). Elle verse aux EAJE la prestation de service unique (PSU), qui finance leurs dépenses de fonctionnement, et prend en charge la prestation d’accueil du jeune enfant (PAJE), qui soutient les modes d’accueil individuel. Entre 2023 et 2027, les CAF mobiliseront 1,5 milliard d’euros supplémentaires par an pour permettre à chaque enfant de moins de trois ans de bénéficier d’une solution d’accueil individuel ou collectif de qualité.
 
 #### DÉPENSES PUBLIQUES LIÉES À LA GARDE D’ENFANTS DE MOINS DE 3 ANS EN 2020
 
@@ -3571,9 +3547,9 @@ Elles participent au financement de la grande majorité des crèches, qu’elles
 
 # Elles peuvent établir un schéma pluriannuel de développement des services aux familles, auquel l’article L. 214-2 du code de l’action sociale et des familles assigne un triple objet :
 
-# – faire l’inventaire des équipements, services et modes d’accueil de toute nature existant pour l’accueil des enfants de moins de six ans, y compris les places d’école maternelle, ainsi que des services de soutien à la parentalité ;
+- faire l’inventaire des équipements, services et modes d’accueil de toute nature existant pour l’accueil des enfants de moins de six ans, y compris les places d’école maternelle, ainsi que des services de soutien à la parentalité ;
 
-# – recenser l’état et la nature des besoins en ces domaines ;
+- recenser l’état et la nature des besoins en ces domaines ;
 
 (1) Ibid., p. 193.
 
@@ -3613,17 +3589,17 @@ Il y a donc lieu de légiférer pour lever ces obstacles et créer les condition
 
 # Le présent article porte un ensemble de mesures qui modifient l’architecture de la gouvernance de la politique d’accueil du jeune enfant. Elles s’orientent autour de deux axes :
 
-# – la clarification des rôles et des missions des acteurs aux plans national et local ;
+- la clarification des rôles et des missions des acteurs aux plans national et local ;
 
-# – l’instauration de nouveaux leviers d’action et la rénovation de leviers existants au profit de ces acteurs.
+- l’instauration de nouveaux leviers d’action et la rénovation de leviers existants au profit de ces acteurs.
 
 # a. Définir une stratégie nationale de l’accueil du jeune enfant
 
-● Le 1° du I de l’article 10 complète l’article L. 214-1 du code de l’action sociale et des familles, qui donne le détail de ce que recouvrent les services aux familles, afin qu’il y soit désormais prévu, dans un II, que la politique d’accueil du jeune enfant est conduite dans le cadre d’une stratégie nationale, adoptée par arrêté du ministre chargé de la famille, qui détermine notamment des priorités et objectifs nationaux pluriannuels en matière :
+- Le 1° du I de l’article 10 complète l’article L. 214-1 du code de l’action sociale et des familles, qui donne le détail de ce que recouvrent les services aux familles, afin qu’il y soit désormais prévu, dans un II, que la politique d’accueil du jeune enfant est conduite dans le cadre d’une stratégie nationale, adoptée par arrêté du ministre chargé de la famille, qui détermine notamment des priorités et objectifs nationaux pluriannuels en matière :
 
-# – de développement quantitatif et qualitatif de l’offre d’accueil du jeune enfant ;
+- de développement quantitatif et qualitatif de l’offre d’accueil du jeune enfant ;
 
-# – d’emplois, de compétences et de qualifications dans ce secteur, ainsi que de besoins nationaux de formation professionnelle qui en découlent.
+- d’emplois, de compétences et de qualifications dans ce secteur, ainsi que de besoins nationaux de formation professionnelle qui en découlent.
 
 #### (1) https://www.caf.fr/partenaires/convention-territoriale-globale
 
@@ -3634,9 +3610,9 @@ Au III du même article, il sera précisé que l’État, les collectivités ter
 
 La solution retenue dans le projet de loi, inspirée de celle qui existe dans le domaine de la santé, répond à la nécessité de doter le secteur de la petite enfance d’un « cap clair et fédérateur » (1), suivant la recommandation formulée par l’Igas dans son rapport sur la qualité de l’accueil et la prévention de la maltraitance dans les crèches.
 
-● Aux termes du quatrième alinéa de l’article L. 214-5 du code de l’action sociale et des familles dans sa rédaction résultant du 6° du I de l’article 10, le schéma départemental des services aux familles devra tenir compte des objectifs nationaux pluriannuels de la stratégie nationale et des besoins territoriaux en matière de services aux familles.
+- Aux termes du quatrième alinéa de l’article L. 214-5 du code de l’action sociale et des familles dans sa rédaction résultant du 6° du I de l’article 10, le schéma départemental des services aux familles devra tenir compte des objectifs nationaux pluriannuels de la stratégie nationale et des besoins territoriaux en matière de services aux familles.
 
-● Par ailleurs, le IV de l’article 10, qui modifie le I de l’article L. 2111-1 du code de la santé publique, fait relever de la même stratégie nationale – et plus de la stratégie nationale de santé – la définition des priorités pluriannuelles d’actions en matière de protection et de promotion de la santé maternelle et infantile pour ce qui concerne la surveillance et le contrôle des EAJE ainsi que le contrôle, la surveillance et l’accompagnement des assistants maternels (2).
+- Par ailleurs, le IV de l’article 10, qui modifie le I de l’article L. 2111-1 du code de la santé publique, fait relever de la même stratégie nationale – et plus de la stratégie nationale de santé – la définition des priorités pluriannuelles d’actions en matière de protection et de promotion de la santé maternelle et infantile pour ce qui concerne la surveillance et le contrôle des EAJE ainsi que le contrôle, la surveillance et l’accompagnement des assistants maternels (2).
 
 # b. Faire des communes les autorités organisatrices de l’accueil du jeune enfant
 
@@ -3644,22 +3620,22 @@ La solution retenue dans le projet de loi, inspirée de celle qui existe dans le
 
 Le 2° du I de l’article 10 insère dans le code de l’action sociale et des familles un article L. 214-1-3 qui encadre l’exercice par les communes, reconnues en tant qu’autorités organisatrices de l’accueil du jeune enfant, de cette nouvelle compétence.
 
-# ● Le I de cet article leur confie un certain nombre de missions :
+- Le I de cet article leur confie un certain nombre de missions :
 
-# – recenser les besoins des enfants de moins de trois ans et de leurs familles en matière de services aux familles ainsi que les modes d’accueil (assistants maternels et EAJE (3)) disponibles sur leur territoire ;
+- recenser les besoins des enfants de moins de trois ans et de leurs familles en matière de services aux familles ainsi que les modes d’accueil (assistants maternels et EAJE (3)) disponibles sur leur territoire ;
 
-# – informer et accompagner les familles ayant un ou plusieurs enfants de moins de trois ans et les futurs parents ;
+- informer et accompagner les familles ayant un ou plusieurs enfants de moins de trois ans et les futurs parents ;
 
 (1) Étude d’impact accompagnant le projet de loi, p. 202. (2) Il s’agit des matières relevant du 4° du II de l’article L. 2111-1 du code de la santé publique. (3) Il s’agit des modes d’accueil mentionnés aux 1° et 2° du I de l’article L. 214-1-1 du code de l’action sociale et des familles.
 
 <!-- p. 147 -->
 <!-- entete-page: — 147 — -->
 
-# – planifier, au vu du recensement des besoins, le développement des modes d’accueil du jeune enfant (1) ;
+- planifier, au vu du recensement des besoins, le développement des modes d’accueil du jeune enfant (1) ;
 
-# – soutenir la qualité des mêmes modes d’accueil (2).
+- soutenir la qualité des mêmes modes d’accueil (2).
 
-# ● Le II du futur article L. 214-1-3 ajuste le périmètre des obligations à la charge des communes en fonction du nombre de leurs habitants.
+- Le II du futur article L. 214-1-3 ajuste le périmètre des obligations à la charge des communes en fonction du nombre de leurs habitants.
 
 # Toutes exerceront obligatoirement les missions touchant au recensement des besoins de la population, d’une part, des modes de garde, d’autre part, et à l’information et l’accompagnement des familles (3).
 
@@ -3669,7 +3645,7 @@ Le 2° du I de l’article 10 insère dans le code de l’action sociale et des 
 
 Pour mettre en œuvre l’information et l’accompagnement des familles, et pour soutenir la qualité des modes d’accueil, les communes de plus de 10 000 habitants devront mettre en place un relais petite enfance (RPE). Celui-ci pourra, sur le fondement de l’article L. 214-2-1 du code de l’action sociale et des familles dans sa rédaction résultant du 4° du I de l’article 10, accomplir des formalités administratives et des déclarations sociales et fiscales liées à l’emploi d’assistants maternels pour le compte des particuliers (5). D’après les données de la Cnaf citées dans l’étude d’impact, 89 % de ces communes, qui comptent en moyenne 421 naissances par an et 1 190 enfants de moins de trois ans, sont d’ores et déjà dotées d’un RPE (6).
 
-● Le III du même article L. 214-1-3 autorise les communes à transférer à un établissement public de coopération intercommunale (EPCI) ou à un syndicat mixte l’intégralité des compétences qu’elles détiendront en tant qu’autorités organisatrices. Le texte exclut donc qu’elles puissent transférer partiellement ces compétences au motif que celui nuirait à la cohérence et à la lisibilité de l’action publique sur un territoire donné.
+- Le III du même article L. 214-1-3 autorise les communes à transférer à un établissement public de coopération intercommunale (EPCI) ou à un syndicat mixte l’intégralité des compétences qu’elles détiendront en tant qu’autorités organisatrices. Le texte exclut donc qu’elles puissent transférer partiellement ces compétences au motif que celui nuirait à la cohérence et à la lisibilité de l’action publique sur un territoire donné.
 
 (1) Il s’agit des modes d’accueil mentionnés au I de l’article L. 214-1-1 du code de l’action sociale et des familles. (2) Id. (3) Les communes de moins de 3 500 habitants comptent en moyenne moins de vingt enfants de moins de trois ans et six naissances par an. (4) Étude d’impact accompagnant le projet de loi, p. 203. (5) Il s’agit des particuliers mentionnés au 4° de l’article L. 133-5-6 du code de la sécurité sociale. (6) Étude d’impact accompagnant le projet de loi, p. 203.
 
@@ -3688,11 +3664,11 @@ Le 3° du I de l’article 10 réécrit l’article L. 214-2 du code de l’acti
 
 # Le schéma aura plusieurs objets :
 
-# – faire l’inventaire des modes d’accueil de toute nature existant pour l’accueil des enfants de moins de trois ans, y compris les places d’école maternelle, ainsi que des services de soutien à la parentalité accessibles aux mêmes enfants ;
+- faire l’inventaire des modes d’accueil de toute nature existant pour l’accueil des enfants de moins de trois ans, y compris les places d’école maternelle, ainsi que des services de soutien à la parentalité accessibles aux mêmes enfants ;
 
-# – recenser les besoins en matière d’accueil du jeune enfant, y compris ceux touchant à la gestion prévisionnelle des emplois et des compétences ;
+- recenser les besoins en matière d’accueil du jeune enfant, y compris ceux touchant à la gestion prévisionnelle des emplois et des compétences ;
 
-# – prévoir les modalités de développement quantitatif et qualitatif ou de redéploiement de l’offre d’accueil, le calendrier de réalisation et le coût prévisionnel des opérations projetées ;
+- prévoir les modalités de développement quantitatif et qualitatif ou de redéploiement de l’offre d’accueil, le calendrier de réalisation et le coût prévisionnel des opérations projetées ;
 
 - préciser les partenariats à développer, par exemple avec l’éducation nationale pour favoriser la transition vers l’école maternelle ou avec les acteurs de l’insertion sociale et professionnelle pour lever les freins au retour à l’emploi, pour permettre aux personnes physiques ou morales qui assurent l’accueil du jeune enfant de s’acquitter de leurs missions (4) ;
 
@@ -3701,7 +3677,7 @@ Le 3° du I de l’article 10 réécrit l’article L. 214-2 du code de l’acti
 <!-- p. 149 -->
 <!-- entete-page: — 149 — -->
 
-# – détailler les modalités d’accompagnement des modes d’accueil implantés localement, notamment en matière de qualité d’accueil et d’amélioration continue des pratiques professionnelles.
+- détailler les modalités d’accompagnement des modes d’accueil implantés localement, notamment en matière de qualité d’accueil et d’amélioration continue des pratiques professionnelles.
 
 Le contenu du schéma, est-il précisé, devra être compatible avec celui du schéma départemental des services aux familles (1) et la durée d’application du premier devra être fixée en cohérence avec celle du second. Le schéma communal et ses actualisations seront transmis au comité départemental des services aux familles (2) dans un délai d’un mois à compter de leur adoption. Sa mise en œuvre fera l’objet d’un bilan intermédiaire et d’un bilan final qui, eux aussi, seront transmis à ce comité.
 
@@ -3717,14 +3693,14 @@ Le 5° du I de l’article 10 réécrit l’article L. 214-3 du code de l’acti
 
 Le I de cet article ouvre au comité départemental des services aux familles la faculté, dans un délai de trois ans à compter de l’adoption de la stratégie nationale susmentionnée, de saisir à tout moment une autorité organisatrice de l’accueil du jeune enfant dans trois cas de figure :
 
-# – s’il constate un manquement à l’obligation d’élaborer le schéma pluriannuel de maintien et de développement de l’offre d’accueil du jeune enfant ou de mettre en place un RPE ;
+- s’il constate un manquement à l’obligation d’élaborer le schéma pluriannuel de maintien et de développement de l’offre d’accueil du jeune enfant ou de mettre en place un RPE ;
 
 (1) Défini à l’article L. 214-5 du code de l’action sociale et des familles. (2) Mentionné à l’article L. 214-5 du code de l’action sociale et des familles. (3) « Tout transfert de compétences entre l’État et les collectivités territoriales s’accompagne de l’attribution de ressources équivalentes à celles qui étaient consacrées à leur exercice. Toute création ou extension de compétences ayant pour conséquence d’augmenter les dépenses des collectivités territoriales est accompagnée de ressources déterminées par la loi. » (4) L’article L. 214-3 du code de l’action sociale et des familles prévoit actuellement que les communes membres d’établissements publics de coopération intercommunale peuvent déléguer à ceux-ci le soin d’établir le schéma pluriannuel de développement des services aux familles.
 
 <!-- p. 150 -->
 <!-- entete-page: — 150 — -->
 
-# – s’il constate une incompatibilité de tout ou partie des dispositions du même schéma avec le schéma départemental des services aux familles ;
+- s’il constate une incompatibilité de tout ou partie des dispositions du même schéma avec le schéma départemental des services aux familles ;
 
 - s’il constate un retard dans l’atteinte des objectifs fixés dans le schéma communal quant au développement quantitatif et qualitatif ou au redéploiement de l’offre d’accueil ainsi qu’au calendrier de réalisation et au coût prévisionnel des opérations projetées.
 
@@ -3736,7 +3712,7 @@ Au vu des réponses formulées, sera-t-il précisé au II de l’article L. 214-
 
 - en cas de manquement à l’obligation d’élaboration du schéma pluriannuel de maintien et de développement de l’offre d’accueil du jeune enfant ou d’incompatibilité entre ce schéma et le schéma départemental des services aux familles, mandater la CAF ou la caisse locale de la MSA aux fins qu’elle établisse un projet de schéma, soumis à l’autorité organisatrice dans un délai de trois mois et, dans un délai de deux mois à compter de sa réception par cette dernière, rendu opposable par le préfet, après avis dudit comité, moyennant d’éventuelles modifications (2) ;
 
-# – en cas de manquement à l’obligation d’installation d’un RPE, mandater la CAF ou la caisse locale de la MSA aux fins qu’elle établisse un projet de création de RPE, soumis à l’approbation de l’autorité organisatrice dans un délai de trois mois.
+- en cas de manquement à l’obligation d’installation d’un RPE, mandater la CAF ou la caisse locale de la MSA aux fins qu’elle établisse un projet de création de RPE, soumis à l’approbation de l’autorité organisatrice dans un délai de trois mois.
 
 # Ces dispositions entreront en vigueur le 1er septembre 2025, conformément au VII de l’article 10.
 
@@ -3744,9 +3720,7 @@ Au vu des réponses formulées, sera-t-il précisé au II de l’article L. 214-
 
 Le 7° du I de l’article 10 insère dans le code de l’action sociale et des familles un article L. 214-5-1 pour confier au préfet une mission consistant, sur le fondement du schéma départemental des services aux familles, dans la détermination :
 
-# – des zones caractérisées par une offre d’accueil du jeune enfant insuffisante ou par des difficultés dans l’accès à l’offre, pour lesquelles des dispositifs d’aide
-
-(1) Étude d’impact accompagnant le projet de loi, p. 206. (2) Ces modifications pourront être apportées par le préfet ou l’autorité organisatrice.
+- des zones caractérisées par une offre d’accueil du jeune enfant insuffisante ou par des difficultés dans l’accès à l’offre, pour lesquelles des dispositifs d’aide (1) Étude d’impact accompagnant le projet de loi, p. 206. (2) Ces modifications pourront être apportées par le préfet ou l’autorité organisatrice.
 
 <!-- p. 151 -->
 <!-- entete-page: — 151 — -->
@@ -3759,9 +3733,9 @@ Le 7° du I de l’article 10 insère dans le code de l’action sociale et des 
 
 # d. Mieux prendre en compte les besoins du secteur de l’accueil du jeune enfant dans les politiques de formation pour lutter contre la pénurie de professionnels
 
-● Le 9° du I de l’article 10 modifie l’article L. 451-2 du code de l’action sociale et des familles pour faire en sorte que les comités départementaux des services aux familles soient, au même titre que les départements, associés par la région (2), dans le cadre de l’élaboration du schéma régional des formations sociales, au recensement des besoins de formation à prendre en compte pour la conduite de l’action sociale et médico-sociale.
+- Le 9° du I de l’article 10 modifie l’article L. 451-2 du code de l’action sociale et des familles pour faire en sorte que les comités départementaux des services aux familles soient, au même titre que les départements, associés par la région (2), dans le cadre de l’élaboration du schéma régional des formations sociales, au recensement des besoins de formation à prendre en compte pour la conduite de l’action sociale et médico-sociale.
 
-● Le II de l’article 10 modifie le 2° du I de l’article L. 214-13 du code de l’éducation pour imposer à la région la prise en compte, à l’occasion de l’élaboration des orientations en matière de formation professionnelle initiale et continue dans les domaines sanitaires et sociaux, des besoins nationaux de formation professionnelle définis par la stratégie nationale de l’accueil du jeune enfant et des besoins prévisionnels en termes de professionnels identifiés au plan local par les comités départementaux des services aux familles.
+- Le II de l’article 10 modifie le 2° du I de l’article L. 214-13 du code de l’éducation pour imposer à la région la prise en compte, à l’occasion de l’élaboration des orientations en matière de formation professionnelle initiale et continue dans les domaines sanitaires et sociaux, des besoins nationaux de formation professionnelle définis par la stratégie nationale de l’accueil du jeune enfant et des besoins prévisionnels en termes de professionnels identifiés au plan local par les comités départementaux des services aux familles.
 
 # e. Faciliter l’implantation sur le territoire de structures d’accueil du jeune enfant
 
@@ -3784,7 +3758,7 @@ L’édification d’un véritable service public de la petite enfance, qui devr
 
 # Le Sénat a fait évoluer le texte de manière substantielle, si bien que son économie générale s’en trouve profondément transformée.
 
-# ● La commission des affaires sociales y a apporté plusieurs modifications proposées par la rapporteure.
+- La commission des affaires sociales y a apporté plusieurs modifications proposées par la rapporteure.
 
 En premier lieu, elle a supprimé les dispositions relatives à l’élaboration par le Gouvernement d’une stratégie nationale au motif qu’elle ne lui serait pas nécessaire pour fixer des orientations stratégiques en matière d’accueil du jeune enfant ou définir des objectifs de développement de l’offre d’accueil. Au surplus, elle a considéré qu’il était contradictoire « de vouloir confier aux communes davantage de prérogatives pour le développement de l’accueil du jeune enfant et d’encadrer l’action des collectivités territoriales par une stratégie prise par arrêté ministériel » (1).
 
@@ -3799,7 +3773,7 @@ En troisième lieu, elle a jugé préférable de reporter au 1er septembre 2026 
 
 # En quatrième et dernier lieu, elle a adopté un amendement rédactionnel.
 
-# ● Puis, en séance publique, les sénateurs ont apporté au texte des modifications complémentaires et rejeté les amendements du Gouvernement tendant à revenir sur les choix faits en commission.
+- Puis, en séance publique, les sénateurs ont apporté au texte des modifications complémentaires et rejeté les amendements du Gouvernement tendant à revenir sur les choix faits en commission.
 
 Ils ont d’abord décidé, sur proposition de la commission des affaires sociales et à la faveur d’un avis de sagesse du Gouvernement, que seules les communes de plus de 10 000 habitants, plutôt que celles de plus de 3 500 habitants, seraient tenues d’élaborer le schéma pluriannuel évoqué ci-dessus, « [a]fin de ne pas faire peser des contraintes excessives » (2) sur les plus petites d’entre elles.
 
@@ -3876,11 +3850,11 @@ La commission a adopté un amendement de la rapporteure visant à subordonner au
 
 L’article 10 bis, issu d’un amendement du Gouvernement adopté par la commission avec avis favorable de la rapporteure, donne une traduction législative à plusieurs recommandations formulées par l’Inspection générale des affaires sociales (Igas) pour répondre à l’insuffisance quantitative et qualitative de l’offre d’accueil du jeune enfant.
 
-# ● Il rend opposables des référentiels nationaux, définis par arrêté du ministre chargé de la famille, déclinant la charte nationale d’accueil du jeune enfant.
+- Il rend opposables des référentiels nationaux, définis par arrêté du ministre chargé de la famille, déclinant la charte nationale d’accueil du jeune enfant.
 
-# ● Il clarifie la procédure d’autorisation d’ouverture d’un établissement d’accueil du jeune enfant (EAJE) et les rôles respectifs de l’autorité organisatrice de l’accueil du jeune enfant et du conseil départemental en la matière :
+- Il clarifie la procédure d’autorisation d’ouverture d’un établissement d’accueil du jeune enfant (EAJE) et les rôles respectifs de l’autorité organisatrice de l’accueil du jeune enfant et du conseil départemental en la matière :
 
-# – la première devra émettre un avis favorable préalablement à la demande d’autorisation au regard des besoins d’accueil recensés sur le territoire ;
+- la première devra émettre un avis favorable préalablement à la demande d’autorisation au regard des besoins d’accueil recensés sur le territoire ;
 
 - le second délivrera l’autorisation d’ouverture à toutes les crèches, publiques et privées, compte tenu du fonctionnement de la structure (projet pédagogique, composition et qualification de l’équipe, conformité du bâtiment, etc.).
 
@@ -3889,7 +3863,7 @@ L’article 10 bis, issu d’un amendement du Gouvernement adopté par la commis
 <!-- p. 157 -->
 <!-- entete-page: — 157 — -->
 
-# ● L’article précise le rôle des acteurs chargés du contrôle des EAJE.
+- L’article précise le rôle des acteurs chargés du contrôle des EAJE.
 
 Ainsi, le président du conseil départemental deviendra la principale autorité chargée du contrôle de leur fonctionnement et de la qualité de leur activité. Il pourra s’appuyer, comme aujourd’hui, sur le service de la protection maternelle et infantile (PMI).
 
@@ -3899,7 +3873,7 @@ Il pourra prononcer des sanctions, adaptées à la gravité des faits constatés
 
 Il sera chargé, en lien avec le président du conseil départemental et le directeur de la CAF, d’établir un plan annuel de contrôle portant sur l’accueil collectif et individuel aux fins de renforcer la coordination de l’action des acteurs dans ce domaine. Ceux-ci effectueront des inspections conjointes et échangeront des informations entre eux ainsi qu’avec les autorités organisatrices de l’accueil du jeune enfant.
 
-● L’article conforte le rôle des organismes débiteurs de prestations familiales dans le contrôle financier des EAJE. Ce contrôle concernera les établissements financés directement par ces organismes mais aussi les micro-crèches recevant des enfants de parents qui bénéficient de la prestation d’accueil du jeune enfant (Paje). Pour améliorer la transparence dans l’utilisation des deniers publics, les CAF et les caisses locales de la MSA se verront remettre par les établissements des documents financiers et comptables.
+- L’article conforte le rôle des organismes débiteurs de prestations familiales dans le contrôle financier des EAJE. Ce contrôle concernera les établissements financés directement par ces organismes mais aussi les micro-crèches recevant des enfants de parents qui bénéficient de la prestation d’accueil du jeune enfant (Paje). Pour améliorer la transparence dans l’utilisation des deniers publics, les CAF et les caisses locales de la MSA se verront remettre par les établissements des documents financiers et comptables.
 
 # * * *
 
@@ -3914,7 +3888,7 @@ Il sera chargé, en lien avec le président du conseil départemental et le dire
 
 ## L’article 11 habilite le Gouvernement à légiférer par voie d’ordonnance pour l’adaptation des dispositions du projet de loi dans les collectivités régies par l’article 73 de la Constitution ainsi qu’à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon.
 
-● Le présent projet de loi est, pour l’essentiel, applicable de plein droit aux collectivités régies par l’article 73 de la Constitution ainsi qu’à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, compte tenu du principe d’identité législative.
+- Le présent projet de loi est, pour l’essentiel, applicable de plein droit aux collectivités régies par l’article 73 de la Constitution ainsi qu’à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, compte tenu du principe d’identité législative.
 
 # Cependant, plusieurs dispositions doivent être adaptées aux spécificités institutionnelles de certains territoires, en particulier des collectivités territoriales uniques instituées en Martinique, en Guyane et à Mayotte.
 
@@ -3922,7 +3896,7 @@ Par ailleurs, à la demande des collectivités, le financement et la gestion du 
 
 # Dans les autres territoires couverts par le champ de l’ordonnance, l’étude d’impact du projet de loi ne mentionne pas de spécificités particulières qui nécessiteraient des adaptations législatives dans l’état actuel du texte.
 
-● Le premier alinéa du présent article habilite, en conséquence, dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement à prendre par voie d’ordonnance les mesures d’adaptation des dispositions de la loi aux collectivités d’outre‑mer régies par l’article 73 de la Constitution, à Saint‑Barthélemy, à Saint‑Martin et à Saint‑Pierre‑et‑Miquelon.
+- Le premier alinéa du présent article habilite, en conséquence, dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement à prendre par voie d’ordonnance les mesures d’adaptation des dispositions de la loi aux collectivités d’outre‑mer régies par l’article 73 de la Constitution, à Saint‑Barthélemy, à Saint‑Martin et à Saint‑Pierre‑et‑Miquelon.
 
 # Les ordonnances devront être promulguées dans un délai de six mois à compter de la promulgation de la loi.
 
@@ -3933,9 +3907,9 @@ Par ailleurs, à la demande des collectivités, le financement et la gestion du 
 
 # Le second alinéa dispose qu’un projet de loi de ratification devra être déposé devant le Parlement dans un délai de six mois à compter de la publication des ordonnances.
 
-# ● Le Sénat n’a apporté aucune modification au présent article.
+- Le Sénat n’a apporté aucune modification au présent article.
 
-# ● La commission des affaires sociales a adopté deux amendements rédactionnels des rapporteurs.
+- La commission des affaires sociales a adopté deux amendements rédactionnels des rapporteurs.
 
 <!-- p. 161 -->
 <!-- entete-page: — 161 — -->
@@ -6670,7 +6644,7 @@ M. le rapporteur. Nous avons déjà débattu des demandes de rapport. Je suis ex
 <!-- p. 301 -->
 <!-- entete-page: — 301 — -->
 
-# – nous avons évoqué tout à l’heure le travail de Stéphane Viry. Je suis défavorable à ces amendements de demandes de rapport, ce qui ne nous exonère pas de conduire nos propres travaux parlementaires.
+- nous avons évoqué tout à l’heure le travail de Stéphane Viry. Je suis défavorable à ces amendements de demandes de rapport, ce qui ne nous exonère pas de conduire nos propres travaux parlementaires.
 
 M. Arthur Delaporte (SOC). Vous avez raison, il y aura des évaluations : on peut espérer qu’un rapport d’évaluation de l’application de la loi sera rédigé et que France Travail pratiquera une forme d’autoévaluation, mais rien n’empêche le Gouvernement d’examiner son dispositif. Je crois en l’indépendance des pouvoirs et au droit de regard d’une institution sur sa propre activité.
 
@@ -12659,75 +12633,75 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 
 # (Dans l’ordre chronologique)
 
-# ➢ Table ronde des organisations syndicales :
+- Table ronde des organisations syndicales :
 
-# – Confédération française démocratique du travail (CFDT) – M. Olivier Guivarch, secrétaire national en charge de la politique de l’emploi et de la sécurisation des parcours, Mme Lydie Nicol, secrétaire nationale en charge de la politique d’insertion et de lutte contre la pauvreté, et Mme Chantal Richard, secrétaire confédérale chargée de l’insertion et de la lutte contre la pauvreté
+- Confédération française démocratique du travail (CFDT) – M. Olivier Guivarch, secrétaire national en charge de la politique de l’emploi et de la sécurisation des parcours, Mme Lydie Nicol, secrétaire nationale en charge de la politique d’insertion et de lutte contre la pauvreté, et Mme Chantal Richard, secrétaire confédérale chargée de l’insertion et de la lutte contre la pauvreté
 
-# – Confédération générale du travail (CGT) – M. Guillaume Bourdic, responsable de la CGT Pôle emploi
+- Confédération générale du travail (CGT) – M. Guillaume Bourdic, responsable de la CGT Pôle emploi
 
-# – Force ouvrière (FO) – M. Michel Beaugas, secrétaire confédéral en charge de l’emploi et des retraites, Mme Laure Doucin, assistante confédérale sur les sujets d’assurance chômage
+- Force ouvrière (FO) – M. Michel Beaugas, secrétaire confédéral en charge de l’emploi et des retraites, Mme Laure Doucin, assistante confédérale sur les sujets d’assurance chômage
 
-# – Confédération française de l’encadrement - Confédération générale des cadres (CFE-CGC) – M. Jean-François Foucard, secrétaire national en charge des parcours professionnels, et M. Johaquim Assedo, conseiller technique en charge de l’emploi
+- Confédération française de l’encadrement - Confédération générale des cadres (CFE-CGC) – M. Jean-François Foucard, secrétaire national en charge des parcours professionnels, et M. Johaquim Assedo, conseiller technique en charge de l’emploi
 
-# – Fédération des entreprises d’insertion * – M. Luc de Gardelle, président, Mme Nadia Landry, cheffe d’entreprise d’insertion et membre du bureau fédéral, et Mme Emmanuelle Daviau, déléguée régionale de la fédération des entreprises d’insertion
+- Fédération des entreprises d’insertion * – M. Luc de Gardelle, président, Mme Nadia Landry, cheffe d’entreprise d’insertion et membre du bureau fédéral, et Mme Emmanuelle Daviau, déléguée régionale de la fédération des entreprises d’insertion
 
-➢ Collectif Handicap * – Mme Sophie Crabette, directrice générale de la FNATH, Mme Axelle Rousseau, chargée de plaidoyer, et M. Thibaut de Martimprey, animateur de la commission éducation, emploi et formation de la CFPSAA
+- Collectif Handicap * – Mme Sophie Crabette, directrice générale de la FNATH, Mme Axelle Rousseau, chargée de plaidoyer, et M. Thibaut de Martimprey, animateur de la commission éducation, emploi et formation de la CFPSAA
 
-# ➢ Caisse nationale des allocations familiales (CNAF) – M. Nicolas Grivel, directeur général
+- Caisse nationale des allocations familiales (CNAF) – M. Nicolas Grivel, directeur général
 
-➢ Conseil national handicap & emploi des organismes de placement spécialisés (Cheops) – M. Jean-Pierre Benazet, président, M. Jean-Jacques Favre, administrateur, et Mme Marlène Cappelle, déléguée générale
+- Conseil national handicap & emploi des organismes de placement spécialisés (Cheops) – M. Jean-Pierre Benazet, président, M. Jean-Jacques Favre, administrateur, et Mme Marlène Cappelle, déléguée générale
 
-➢ Intercommunalités de France – M. Laurent Trogrlic, secrétaire national, président de la commission développement économique et enseignement supérieur, M. Romain Briot, directeur général adjoint en charge du pôle cohésion, Mme Charlotte Sorrin-Descamps, directrice générale adjointe en charge du pôle développement économique, et Mme Marie Morvan, conseillère cohésion sociale
+- Intercommunalités de France – M. Laurent Trogrlic, secrétaire national, président de la commission développement économique et enseignement supérieur, M. Romain Briot, directeur général adjoint en charge du pôle cohésion, Mme Charlotte Sorrin-Descamps, directrice générale adjointe en charge du pôle développement économique, et Mme Marie Morvan, conseillère cohésion sociale
 
 <!-- p. 534 -->
 <!-- entete-page: — 534 — -->
 
-# ➢ Audition commune :
+- Audition commune :
 
-# – Union nationale des entreprises adaptées (UNEA) * – Mme Pamela Bryant, présidente, Mme Hortense de Cacqueray, conseil politique, et M. Sébastien Citerne, délégué général
+- Union nationale des entreprises adaptées (UNEA) * – Mme Pamela Bryant, présidente, Mme Hortense de Cacqueray, conseil politique, et M. Sébastien Citerne, délégué général
 
-# – Réseau GESAT (Groupement d’établissements et services d’aide par le travail et d’entreprises adaptées) – M. Daniel Hauger, président, M. Mehdi Nabti, vice-président, et M. Denis Charrier, directeur général
+- Réseau GESAT (Groupement d’établissements et services d’aide par le travail et d’entreprises adaptées) – M. Daniel Hauger, président, M. Mehdi Nabti, vice-président, et M. Denis Charrier, directeur général
 
-➢ Régions de France – Mme Valérie Debord, première vice-présidente de la région Grand Est, M. Jean-Patrick Gille, vice-président de la région Centre-Val de Loire, M. Emmanuel Georges-Picot, conseiller formation, éducation et emploi, et M. Frédéric Eon, conseiller parlementaire
+- Régions de France – Mme Valérie Debord, première vice-présidente de la région Grand Est, M. Jean-Patrick Gille, vice-président de la région Centre-Val de Loire, M. Emmanuel Georges-Picot, conseiller formation, éducation et emploi, et M. Frédéric Eon, conseiller parlementaire
 
-➢ Association des maires de France (AMF) – Mme Marie Etevenard, adjointe au maire de Besançon, membre du groupe de travail petite enfance, Mme Nelly Jacquemot, responsable du département action sociale, éducation, culture, sport et emploi, et Mme Charlotte de Fontaines, chargée des relations avec le Parlement
+- Association des maires de France (AMF) – Mme Marie Etevenard, adjointe au maire de Besançon, membre du groupe de travail petite enfance, Mme Nelly Jacquemot, responsable du département action sociale, éducation, culture, sport et emploi, et Mme Charlotte de Fontaines, chargée des relations avec le Parlement
 
-➢ Pôle emploi – M. Jean Bassères, directeur général, et Mme Charline Nicolas, directrice générale adjointe en charge de la stratégie et des affaires institutionnelles
+- Pôle emploi – M. Jean Bassères, directeur général, et Mme Charline Nicolas, directrice générale adjointe en charge de la stratégie et des affaires institutionnelles
 
-➢ Union nationale des associations familiales (UNAF) – Mme Marie-Andrée Blanc, présidente, Mme Guillemette Leneveu, directrice générale, et Mme Claire Ménard, chargée des relations parlementaires
+- Union nationale des associations familiales (UNAF) – Mme Marie-Andrée Blanc, présidente, Mme Guillemette Leneveu, directrice générale, et Mme Claire Ménard, chargée des relations parlementaires
 
-➢ Caisse centrale de la Mutualité sociale agricole (CCMSA) – M. Pascal Cormery, président, M. Rodolphe Dumoulin, directeur du développement sanitaire et social, et M. Christophe Simon, chargé des relations parlementaires
+- Caisse centrale de la Mutualité sociale agricole (CCMSA) – M. Pascal Cormery, président, M. Rodolphe Dumoulin, directeur du développement sanitaire et social, et M. Christophe Simon, chargé des relations parlementaires
 
-➢ Unédic – Mme Patricia Ferrand, présidente, M. Jean-Eudes Tesson, vice-président, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
+- Unédic – Mme Patricia Ferrand, présidente, M. Jean-Eudes Tesson, vice-président, M. Christophe Valentie, directeur général, et Mme Clémence Taillan, directrice de cabinet
 
-➢ Départements de France (DF) – M. Frédéric Bierry, vice-président et président de la commission solidarité, santé, travail, président de la collectivité européenne d’Alsace, et M. Éric Bellamy, directeur solidarité, santé, travail
+- Départements de France (DF) – M. Frédéric Bierry, vice-président et président de la commission solidarité, santé, travail, président de la collectivité européenne d’Alsace, et M. Éric Bellamy, directeur solidarité, santé, travail
 
-➢ M. Thibaut Guilluy, Haut-commissaire à l’inclusion dans l’emploi et à l’engagement des entreprises, M. Thibault Romatet, directeur de cabinet, et Mme Charlotte Bertin, cheffe de cabinet
+- M. Thibaut Guilluy, Haut-commissaire à l’inclusion dans l’emploi et à l’engagement des entreprises, M. Thibault Romatet, directeur de cabinet, et Mme Charlotte Bertin, cheffe de cabinet
 
-➢ Collectif alerte – M. Noam Leandri, président, Mme Carole Saleres, conseillère nationale emploi, travail, formation et ressources à l’APF France handicap, M. Daniel Verger, responsable accès au travail et protection sociale au Secours catholique-Caritas France, M. Henri Simore, chargé des questions d’insertion, d’emploi, de logements à ATD Quart Monde, M. Tarek
+- Collectif alerte – M. Noam Leandri, président, Mme Carole Saleres, conseillère nationale emploi, travail, formation et ressources à l’APF France handicap, M. Daniel Verger, responsable accès au travail et protection sociale au Secours catholique-Caritas France, M. Henri Simore, chargé des questions d’insertion, d’emploi, de logements à ATD Quart Monde, M. Tarek
 
 <!-- p. 535 -->
 <!-- entete-page: — 535 — -->
 
 # Daher, directeur général d’Emmaüs France, et Mme Charlotte Penot, conseillère technique lutte contre l’exclusion
 
-➢ Fédération des acteurs de la solidarité * – M. Pascal Brice, président, et Mme Coline Derrey-Favre, chargée de mission emploi-insertion par l’activité économique
+- Fédération des acteurs de la solidarité * – M. Pascal Brice, président, et Mme Coline Derrey-Favre, chargée de mission emploi-insertion par l’activité économique
 
-➢ Ministère du travail, du plein emploi et de l’insertion – Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Bruno Lucas, délégué général
+- Ministère du travail, du plein emploi et de l’insertion – Délégation générale à l’emploi et à la formation professionnelle (DGEFP) – M. Bruno Lucas, délégué général
 
-➢ Union nationale des employeurs de l’économie sociale et solidaire (Udes) * – M. Sébastien Darrigrand, directeur général, M. Patrick Julien, responsable des relations sociales, et Mme Sabina Lindstedt, directrice associée du cabinet Anthenor Public Affairs, conseil de l’Udes
+- Union nationale des employeurs de l’économie sociale et solidaire (Udes) * – M. Sébastien Darrigrand, directeur général, M. Patrick Julien, responsable des relations sociales, et Mme Sabina Lindstedt, directrice associée du cabinet Anthenor Public Affairs, conseil de l’Udes
 
-➢ Direction générale de la cohésion sociale (DGCS) – M. Jean--Benoît Dujol, directeur général, et M. Benjamin Voisin, chef du service des politiques sociales et médico-sociales
+- Direction générale de la cohésion sociale (DGCS) – M. Jean--Benoît Dujol, directeur général, et M. Benjamin Voisin, chef du service des politiques sociales et médico-sociales
 
-# ➢ Table ronde des organisations patronales :
+- Table ronde des organisations patronales :
 
-# – Mouvement des entreprises de France (Medef) * – Mme France Henry-Labordère, responsable du pôle social, Mme Élizabeth Vital-Durand, responsable du pôle affaires publiques, M. Pierre-Matthieu Jourdan, directeur des relations sociales et de la politique de l’emploi, et M. Adrien Chouguiat, directeur de mission affaires publiques
+- Mouvement des entreprises de France (Medef) * – Mme France Henry-Labordère, responsable du pôle social, Mme Élizabeth Vital-Durand, responsable du pôle affaires publiques, M. Pierre-Matthieu Jourdan, directeur des relations sociales et de la politique de l’emploi, et M. Adrien Chouguiat, directeur de mission affaires publiques
 
-# – Confédération des petites et moyennes entreprises (CPME) * – M. Jean-Michel Pottier, mandataire social emploi formation, Mme Karine Jan, responsable formation, M. Philippe Chognard, responsable du pôle conditions de travail, et M. Adrien Dufour, responsable affaires publiques
+- Confédération des petites et moyennes entreprises (CPME) * – M. Jean-Michel Pottier, mandataire social emploi formation, Mme Karine Jan, responsable formation, M. Philippe Chognard, responsable du pôle conditions de travail, et M. Adrien Dufour, responsable affaires publiques
 
-# – Union des entreprises de proximité (U2P) * – M. Pierre Burban, secrétaire général, et Mme Thérèse Note, relations parlementaires
+- Union des entreprises de proximité (U2P) * – M. Pierre Burban, secrétaire général, et Mme Thérèse Note, relations parlementaires
 
-➢ Union nationale des missions locales (UNML) – M. Stéphane Valli, président, M. Ahmed El-Khadiri, délégué général, et M. Jean-Marc Delahaye, responsable des relations institutionnelles
+- Union nationale des missions locales (UNML) – M. Stéphane Valli, président, M. Ahmed El-Khadiri, délégué général, et M. Jean-Marc Delahaye, responsable des relations institutionnelles
 
 ## * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 

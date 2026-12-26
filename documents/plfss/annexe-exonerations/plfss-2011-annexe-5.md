@@ -4470,9 +4470,9 @@ Le PEE est alimenté par :
 
 -- des versements complémentaires de l’employeur, dits abondements. L’abondement versé par l’employeur ne peut se substituer à aucun élément de rémunération. Il ne peut en outre :
 
-· ni excéder le triple des versements du salarié au cours d’une même année civile ;
+- ni excéder le triple des versements du salarié au cours d’une même année civile ;
 
-· ni être supérieur à 8 % du plafond annuel de la sécurité sociale (modification apportée par l’article 19 de la loi n° 2006-1770 du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié. Jusqu’au 1er janvier 2007, ce plafond était fixé, par an et par salarié, à 2 300 €).
+- ni être supérieur à 8 % du plafond annuel de la sécurité sociale (modification apportée par l’article 19 de la loi n° 2006-1770 du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié. Jusqu’au 1er janvier 2007, ce plafond était fixé, par an et par salarié, à 2 300 €).
 
 Sous réserve de remplir les conditions précitées, l’abondement de l’employeur n’entre pas dans l’assiette des cotisations de sécurité sociale. Il est en revanche assujetti à CSG au titre des revenus d’activité et, par voie de conséquence, à CRDS.
 

@@ -102,7 +102,7 @@ L’ampleur des versements de PPV qui auront lieu en 2023, ainsi que le potentie
 
 # Melchior Archibald Fosse, Fabien Guggemos, Hélène Thélot
 
-# ►2. Répartition des versements de PPV au second semestre 2022
+# 2. Répartition des versements de PPV au second semestre 2022
 
 <!-- tableau id=p002-t520 pages=2 -->
 ►2. Répartition des versements de PPV au second semestre 2022

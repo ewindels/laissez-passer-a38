@@ -669,15 +669,11 @@ Pour le programme 166 - Justice judiciaire.
 
 Quatre projets immobiliers ont été livrés en 2021 :
 
-- la construction du tribunal judiciaire d’Aix-en-Provence - site Carnot
-
-(50,70 M€) ;
+- la construction du tribunal judiciaire d’Aix-en-Provence - site Carnot (50,70 M€) ;
 
 - la construction du palais de justice de Mont-de-Marsan (27,73 M€) ;
 
-- la construction de la salle d’audience provisoire des grands procès
-
-(« V13 ») au sein de la salle des pas perdus de la cour d’appel de Paris (10,66 M€) ;
+- la construction de la salle d’audience provisoire des grands procès (« V13 ») au sein de la salle des pas perdus de la cour d’appel de Paris (10,66 M€) ;
 
 - la réhabilitation du palais de justice historique de Cayenne (coût final estimé de 9,16 M€).
 

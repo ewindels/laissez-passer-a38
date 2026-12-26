@@ -297,8 +297,6 @@ Visionnez le motion design des vœux 2023
 
 - Aménagement et attractivité des territoires ;
 
-•
-
 Accès à un logement adapté et décent.
 
 <!-- p. 17 -->
@@ -1384,8 +1382,6 @@ En 2023, l’Anah a augmenté son enveloppe d’autorisations d’engagements à
 Les collectivités et les maîtres d’ouvrage
 
 L’Anah accompagne les collectivités - maîtres d’ouvrage - dans la structuration et la définition de leurs stratégies d’intervention et dans leur mise en œuvre opérationnelle. Cet accompagnement porte :
-
-•
 
 sur une aide à l’ingénierie en phase d’étude – par un financement des études – et en phase opérationnelle – par le financement d’assistants à maître d’ouvrage (AMO) ;
 

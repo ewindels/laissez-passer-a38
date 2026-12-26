@@ -131,9 +131,7 @@ A travers cette mission, le ministère de l’intérieur met en œuvre deux de s
 
 - l’organisation des élections présidentielles et législatives s’est traduite par des coûts moyens par électeur inférieurs aux prévisions. Cette diminution des coûts résulte de l’implication et de la recherche d’efficience affichées par les préfectures pour garantir une organisation optimale des scrutins à moindre coût ;
 
-- la mobilisation des services de la Commission nationale des comptes de campagne et des financements politiques
-
-(CNCCFP), de l’administration centrale du ministère de l’intérieur et des préfectures a également permis le remboursement des dépenses de campagne de près du tiers des candidats dès la fin de l’année 2012 contre seulement 10 % en 2007 ;
+- la mobilisation des services de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), de l’administration centrale du ministère de l’intérieur et des préfectures a également permis le remboursement des dépenses de campagne de près du tiers des candidats dès la fin de l’année 2012 contre seulement 10 % en 2007 ;
 
 - enfin, l’objectif fixé en 2012 à la CNCCFP de faire paraître les comptes des partis politiques au Journal officiel dans les 6 mois suivant leur dépôt a été une nouvelle fois atteint : cette parution est intervenue dans un délai de 5 mois. Pour le programme « Administration territoriale », qui regroupe les moyens des préfectures destinés à leur permettre d’assumer les missions qui leur sont assignées notamment dans les domaines de la sécurité nationale, de la délivrance des titres, du contrôle de légalité, de la coordination des actions ministérielles et des actions de modernisation et de qualité, l’année 2012 s’est traduite par la poursuite des réformes engagées précédemment et par la consolidation des nouvelles organisations et méthodes mises en place :
 
@@ -1079,9 +1077,7 @@ Titre 2 : Par rapport au projet de loi de finances (PAP 2012), la loi de finance
 
 - mise en œuvre du jour de carence (-1,6 M€), impactant les actions 1 à 5 (AN n° II-6) ;
 
-- poursuite du transfert de l’inspection du travail à la Polynésie française (-0,2 M€), imputée sur l’action 5
-
-(Sénat n° 65). Hors Titre 2 : Par rapport au projet de loi de finances (PAP 2012), la loi de finances initiale intègre les amendements votés suivants :
+- poursuite du transfert de l’inspection du travail à la Polynésie française (-0,2 M€), imputée sur l’action 5 (Sénat n° 65). Hors Titre 2 : Par rapport au projet de loi de finances (PAP 2012), la loi de finances initiale intègre les amendements votés suivants :
 
 - annulation de 7 M€ en AE au titre de la mise en œuvre du plan d’économies supplémentaires d’un milliard d’euros annoncé par le Premier ministre le 24 août 2011, imputée sur l’action 2 (AN n° II-502) ;
 
@@ -3052,9 +3048,7 @@ CNCCFP ;
 
 - pour 2,2 M€ au paiement des factures relatives au matériel électoral (enveloppes de propagande et de scrutin, cartes électorales et volets de vote par procuration) commandés fin 2011 dans la perspective des élections présidentielle et législatives ;
 
-- pour 0,3 M€ au paiement de travaux engagés avant 2012 sur des bâtiments cultuels dont l’Etat est propriétaire
-
-en Alsace et en Moselle en application du régime concordataire. Au 31 décembre 2012, les restes à payer s’élèvent à 7,6 M€. Ils correspondent :
+- pour 0,3 M€ au paiement de travaux engagés avant 2012 sur des bâtiments cultuels dont l’Etat est propriétaire en Alsace et en Moselle en application du régime concordataire. Au 31 décembre 2012, les restes à payer s’élèvent à 7,6 M€. Ils correspondent :
 
 - pour 5,8 M€ aux AE engagées par la CNCCFP à l’occasion de la signature de son bail (engagement de 6 années de loyer en mai 2011). Les AE seront couvertes par le paiement successif des loyers de la CNCCFP jusqu’en 2017 ;
 
@@ -3066,9 +3060,7 @@ Alsace et en Moselle ;
 
 - pour 0,5 M€ aux développements engagés pour l’application « Elections » et le développement du projet de dématérialisation des listes électorales ;
 
-- pour 0,2 M€ aux AE engagées en fin d’année 2012 dans le cadre des commandes de matériel électoral
-
-nécessaires au renouvellement des stocks des préfectures (cartes d’électeurs et volets de vote par procuration notamment). Tous ces engagements devraient être couverts par des CP en 2013, à l’exception toutefois des AE engagées dans le cadre du bail de la CNCCFP pour les années 2014 à 2017 (4,7 M€).
+- pour 0,2 M€ aux AE engagées en fin d’année 2012 dans le cadre des commandes de matériel électoral nécessaires au renouvellement des stocks des préfectures (cartes d’électeurs et volets de vote par procuration notamment). Tous ces engagements devraient être couverts par des CP en 2013, à l’exception toutefois des AE engagées dans le cadre du bail de la CNCCFP pour les années 2014 à 2017 (4,7 M€).
 
 <!-- p. 87 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 87 -->

@@ -108,62 +108,38 @@ Récapitulation des crédits 13
 
 La création, au 1er janvier 2008, d’un ministère régalien de plein exercice, en charge de l’immigration, de l'intégration, de l'identité nationale et du développement solidaire répond à une volonté de donner à la France une nouvelle politique en matière d’immigration et d’intégration. Cette nouvelle politique, à la fois équilibrée, juste et ferme, est établie sur la maîtrise des flux migratoires, l’intégration des migrants légaux et la garantie du droit d'asile. Cette politique repose sur trois principes fondateurs. Tout d'abord, un principe de souveraineté : la France a le droit de choisir qui elle veut et qui elle peut accueillir sur son territoire. Ce choix, elle l’exerce notamment dans le cadre d’un dialogue renforcé avec les pays source d’immigration, permettant ainsi une gestion concertée des flux migratoires. Le deuxième principe qui anime cette politique est un principe de justice. Les étrangers en règle au regard du droit au séjour doivent pouvoir considérer que l'égalité des chances est une réalité et bénéficier d'un parcours d’intégration pouvant aller jusqu’à l’accès à la citoyenneté française. Enfin, un principe de légalité : dans un État de droit comme la France, sauf circonstances particulières, tout étranger en situation irrégulière a vocation à être reconduit dans son pays d’origine, autant que possible de manière volontaire ou s’il le faut, de manière contrainte. Ces trois principes fondateurs définissent les objectifs stratégiques de la mission "Immigration, asile et intégration", qui se déclinent selon les axes suivants :
 
-- maîtriser les flux migratoires par le renforcement des efforts dans la lutte contre l’immigration illégale, notamment
+- maîtriser les flux migratoires par le renforcement des efforts dans la lutte contre l’immigration illégale, notamment les filières qui exploitent les étrangers et leur détresse, ou le travail illégal et les fraudes, et par une meilleure organisation de l'immigration légale notamment afin de rééquilibrer les flux migratoires au profit de l’immigration professionnelle.
 
-les filières qui exploitent les étrangers et leur détresse, ou le travail illégal et les fraudes, et par une meilleure organisation de l'immigration légale notamment afin de rééquilibrer les flux migratoires au profit de l’immigration professionnelle.
+- La maîtrise des flux migratoires signifie que les personnes étrangères qui viennent en France y ont été invitées, tel est l’enjeu de l’organisation d’une immigration légale ;
 
-- La maîtrise des flux migratoires signifie que les personnes étrangères qui viennent en France y ont été invitées, tel
+- conduire une politique d’intégration fondée sur l’institution d’un véritable parcours individuel d’intégration pendant les cinq premières années de la présence régulière en France de l’étranger.
 
-est l’enjeu de l’organisation d’une immigration légale ;
+- L'intégration des immigrants en situation régulière s'organise dès leur arrivée en France et dès le pays d’origine pour les migrants familiaux. Elle repose, dans le cadre du contrat d’accueil et d’intégration, sur l’apprentissage de la langue française et un accompagnement adapté favorisant l’accès à l’emploi et au logement. Elle se décline en dispositions spécifiques à destination de certaines populations, telles que les jeunes ou les femmes migrantes ;
 
-- conduire une politique d’intégration fondée sur l’institution d’un véritable parcours individuel d’intégration pendant
+- conforter la politique séculaire d’accueil des réfugiés politiques, la tradition républicaine de l’asile demeurant, pour la France, un impératif juridique autant qu’une exigence morale ;
 
-les cinq premières années de la présence régulière en France de l’étranger.
-
-- L'intégration des immigrants en situation régulière s'organise dès leur arrivée en France et dès le pays d’origine
-
-pour les migrants familiaux. Elle repose, dans le cadre du contrat d’accueil et d’intégration, sur l’apprentissage de la langue française et un accompagnement adapté favorisant l’accès à l’emploi et au logement. Elle se décline en dispositions spécifiques à destination de certaines populations, telles que les jeunes ou les femmes migrantes ;
-
-- conforter la politique séculaire d’accueil des réfugiés politiques, la tradition républicaine de l’asile demeurant, pour
-
-la France, un impératif juridique autant qu’une exigence morale ;
-
-- et par ailleurs, en complément des actions relevant de la mission ministérielle " Immigration, asile et intégration ",
-
-poursuivre une politique de concertation avec les pays d'émigration, notamment au moyen d'accords de gestion concertée des flux migratoires et de développement solidaire avec ces pays (programme 301, "Développement solidaire et migrations" de la mission « Aide publique au développement »).
+- et par ailleurs, en complément des actions relevant de la mission ministérielle " Immigration, asile et intégration ", poursuivre une politique de concertation avec les pays d'émigration, notamment au moyen d'accords de gestion concertée des flux migratoires et de développement solidaire avec ces pays (programme 301, "Développement solidaire et migrations" de la mission « Aide publique au développement »).
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Immigration, asile et intégration 9 -->
 
 Les objectifs stratégiques de la mission "Immigration, asile et intégration" sur la période 2009-2011 sont indissociables du Pacte européen sur l’immigration et l’asile. Adopté le 16 octobre 2008 à l'unanimité par les 27 chefs d'État et de gouvernement lors de la présidence française de l'Union européenne, le Pacte a pour objectif de répondre à une quintuple ambition, dont  la mission "Immigration, asile et intégration" est la traduction :
 
-- organiser l’immigration légale en tenant compte des priorités, des besoins et des capacités d’accueil déterminés
+- organiser l’immigration légale en tenant compte des priorités, des besoins et des capacités d’accueil déterminés par chaque État membre, afin de favoriser l’intégration ;
 
-par chaque État membre, afin de favoriser l’intégration ;
+- lutter contre l’immigration irrégulière, notamment en assurant le retour des étrangers en situation irrégulière dans leur pays d'origine ou vers un pays de transit ;
 
-- lutter contre l’immigration irrégulière, notamment en assurant le retour des étrangers en situation irrégulière dans
+- renforcer l’efficacité des contrôles aux frontières, grâce notamment aux technologies modernes comme la biométrie, à la définition d'objectifs ambitieux pour l’agence Frontex et à une plus grande coopération entre les États membres et les États limitrophes ;
 
-leur pays d'origine ou vers un pays de transit ;
+- bâtir une Europe de l’asile en facilitant les échanges d’information et d’expérience entre les administrations nationales responsables de l’examen des demandes d’asile ;
 
-- renforcer l’efficacité des contrôles aux frontières, grâce notamment aux technologies modernes comme la
-
-biométrie, à la définition d'objectifs ambitieux pour l’agence Frontex et à une plus grande coopération entre les États membres et les États limitrophes ;
-
-- bâtir une Europe de l’asile en facilitant les échanges d’information et d’expérience entre les administrations
-
-nationales responsables de l’examen des demandes d’asile ;
-
-- créer un partenariat global avec les pays d’origine et de transit au service de leur développement, et valoriser la
-
-dimension économique de la migration en offrant des dispositifs qui permettent aux migrants de favoriser l’investissement productif dans leurs pays d’origine.
+- créer un partenariat global avec les pays d’origine et de transit au service de leur développement, et valoriser la dimension économique de la migration en offrant des dispositifs qui permettent aux migrants de favoriser l’investissement productif dans leurs pays d’origine.
 
 ### PRÉSENTATION DE L’ÉVOLUTION PLURIANNUELLE DES CRÉDITS POUR 2009-2011
 
 L’évolution pluriannuelle des crédits pour la période 2009-2011 (les hypothèses initiales) : L’évolution des crédits sur la période 2009-2011 intègre notamment les premières conclusions de la révision générale des politiques publiques, qui s’est traduite par la mise en place d’importantes réformes initiées dès 2009, ainsi que le non remplacement d'un départ à la retraite sur deux. La progression des dépenses, inférieure au rythme prévisionnel d'inflation sur la période 2009-2011, traduit une politique volontariste de maîtrise de la dépense sous tendue, notamment, par l’hypothèse d’une stabilisation de la demande d'asile sur la période, par rapport aux données de l’OFPRA à fin 2007 et une baisse corrélative des durées de procédure d’un mois en 2010 et deux mois en 2011, compte tenu des effets attendus de la réforme de la Cour nationale du droit d’asile (CNDA). Par rapport à la loi de programmation des finances publiques, les crédits de la mission ont été abondés pour les motifs suivants :
 
-- l’allocation temporaire d’attente (ATA) et la subvention pour charges de service public de l’OFPRA : la demande
-
-d’asile a commencé à croître en septembre 2008, progressant de 19,7% sur un an, à la fin 2008. Au 30 juin 2009, la croissance se poursuit sur un rythme annuel de + 16,5%, qui invalide l’hypothèse sur laquelle repose la LPFP. L’augmentation continue de la demande d’asile et l’allongement concomitant des délais de traitement des dossiers des demandeurs d’asile ont une forte incidence sur les dotations de la politique de l’asile et plus globalement de la mission (ils représentent 56 % de cette dernière dans la LFI 2009). Dans le cadre du programme 303 « Immigration et asile », les crédits relatifs à la politique de l’asile se révèlent de ce fait insuffisants par rapport aux inscriptions de la loi de programmation des finances publiques ;
+- l’allocation temporaire d’attente (ATA) et la subvention pour charges de service public de l’OFPRA : la demande d’asile a commencé à croître en septembre 2008, progressant de 19,7% sur un an, à la fin 2008. Au 30 juin 2009, la croissance se poursuit sur un rythme annuel de + 16,5%, qui invalide l’hypothèse sur laquelle repose la LPFP. L’augmentation continue de la demande d’asile et l’allongement concomitant des délais de traitement des dossiers des demandeurs d’asile ont une forte incidence sur les dotations de la politique de l’asile et plus globalement de la mission (ils représentent 56 % de cette dernière dans la LFI 2009). Dans le cadre du programme 303 « Immigration et asile », les crédits relatifs à la politique de l’asile se révèlent de ce fait insuffisants par rapport aux inscriptions de la loi de programmation des finances publiques ;
 
 - le transfert de compétences afin de permettre au ministère chargé de l’immigration de reprendre, au
 
@@ -337,13 +313,9 @@ La maîtrise des flux migratoires, la lutte contre l’immigration clandestine, 
 
 L'immigration à fin d’installation durable en France est désormais tournée vers les ressortissants étrangers susceptibles d’occuper un emploi. Cependant, compte tenu du tissu social, de la conjoncture économique et de la volonté d’aider les personnes résidantes en France à trouver un emploi, l’immigration professionnelle est encadrée. Elle vise en priorité :
 
-- à pourvoir des emplois pour lesquels les entreprises se heurtent à une pénurie structurelle, durable et certaine sur
+- à pourvoir des emplois pour lesquels les entreprises se heurtent à une pénurie structurelle, durable et certaine sur le marché français et communautaire du travail, en évitant tout effet d'éviction sur les personnes privées d'emploi sur le marché du travail français ;
 
-le marché français et communautaire du travail, en évitant tout effet d'éviction sur les personnes privées d'emploi sur le marché du travail français ;
-
-- à faire venir des personnes dont il est avéré que la venue sera favorable au dynamisme et à la création d'emploi
-
-dans notre pays. La lutte contre l'immigration irrégulière est une contrepartie nécessaire de toute politique de maîtrise des flux migratoires et d'intégration. Tout étranger qui vient dans notre pays de manière illégale doit savoir que la loi sera appliquée avec fermeté dans le respect des droits de l'homme. La lutte contre l'immigration irrégulière s'appuie sur les contrôles aux frontières et sur le territoire. Elle se traduit par les éloignements et les non-admissions, qui peuvent être assortis d'incitations financières au retour volontaire. Aujourd'hui, l'accent est mis sur la lutte active contre les filières d’immigration illégale et de travail clandestin, et les fraudes documentaires. L’ensemble de la mise en œuvre des politiques du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire relève d'une administration centrale configurée en une administration d’état-major, sans services déconcentrés et sans corps de fonctionnaires spécifique. Les fonctions de soutien ont été mutualisées afin de permettre aux services de se concentrer sur leur cœur de métier. Cette fonction soutien englobe notamment le pilotage de la performance, la statistique publique, la gestion budgétaire et comptable et la mise en œuvre du schéma directeur informatique du ministère. Ce dernier doit permettre la convergence d’applications interministérielles rénovées et interopérables comme AGDREF 2 (titres de séjours et éloignements), Réseau Mondial Visas (RMV2) et la partie française du Visa Information System européen (visas). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- à faire venir des personnes dont il est avéré que la venue sera favorable au dynamisme et à la création d'emploi dans notre pays. La lutte contre l'immigration irrégulière est une contrepartie nécessaire de toute politique de maîtrise des flux migratoires et d'intégration. Tout étranger qui vient dans notre pays de manière illégale doit savoir que la loi sera appliquée avec fermeté dans le respect des droits de l'homme. La lutte contre l'immigration irrégulière s'appuie sur les contrôles aux frontières et sur le territoire. Elle se traduit par les éloignements et les non-admissions, qui peuvent être assortis d'incitations financières au retour volontaire. Aujourd'hui, l'accent est mis sur la lutte active contre les filières d’immigration illégale et de travail clandestin, et les fraudes documentaires. L’ensemble de la mise en œuvre des politiques du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire relève d'une administration centrale configurée en une administration d’état-major, sans services déconcentrés et sans corps de fonctionnaires spécifique. Les fonctions de soutien ont été mutualisées afin de permettre aux services de se concentrer sur leur cœur de métier. Cette fonction soutien englobe notamment le pilotage de la performance, la statistique publique, la gestion budgétaire et comptable et la mise en œuvre du schéma directeur informatique du ministère. Ce dernier doit permettre la convergence d’applications interministérielles rénovées et interopérables comme AGDREF 2 (titres de séjours et éloignements), Réseau Mondial Visas (RMV2) et la partie française du Visa Information System européen (visas). RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- tableau id=p019-t496 pages=19 -->
 |  |  |
@@ -499,29 +471,17 @@ Le programme "immigration et asile" est l’un des deux programmes de la mission
 
 Le responsable du programme est le Secrétaire général du ministère de l'immigration, de l'intégration, de l'identité nationale et du développement solidaire (MIIINDS). Les acteurs participant à ce programme sont :
 
-- l'administration centrale du ministère de l'immigration, de l'intégration, de l'identité nationale et du développement
+- l'administration centrale du ministère de l'immigration, de l'intégration, de l'identité nationale et du développement solidaire et plus particulièrement la direction de l’immigration, le service de l’asile, le service de la stratégie et le service des affaires générales et financières ;
 
-solidaire et plus particulièrement la direction de l’immigration, le service de l’asile, le service de la stratégie et le service des affaires générales et financières ;
+- les services déconcentrés : préfectures, services de police et de gendarmerie (DCPAF, SCTIP, DGGN…), directions régionales de la jeunesse, des sports et de la cohésion sociale, directions départementales interministérielles ; unités départementales du travail et de l’emploi, ambassades et postes consulaires ;
 
-- les services déconcentrés : préfectures, services de police et de gendarmerie (DCPAF, SCTIP, DGGN…),
+- d’autres acteurs publics : le ministère de l'intérieur, de l'outre-mer et des collectivités territoriales, le ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’Etat, le ministère du travail, des relations sociales, de la famille, de la solidarité et de la ville ; le ministère de la justice et des libertés, le ministère des affaires étrangères et européennes, etc.
 
-directions régionales de la jeunesse, des sports et de la cohésion sociale, directions départementales interministérielles ; unités départementales du travail et de l’emploi, ambassades et postes consulaires ;
+- des opérateurs publics : l’Office français de protection des réfugiés et apatrides (OFPRA), l’Office français de l’immigration et de l’intégration (OFII) résultant de la fusion en 2009 d'une partie des actions de l'agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) et de l'ensemble des activités de l'agence nationale de l'accueil des étrangers et des migrations (ANAEM) ;
 
-- d’autres acteurs publics : le ministère de l'intérieur, de l'outre-mer et des collectivités territoriales, le ministère du
+- une société anonyme d’économie mixte, ADOMA, qui gère notamment des centres d'accueil pour demandeurs d’asile (CADA) et des foyers de travailleurs migrants ;
 
-budget, des comptes publics, de la fonction publique et de la réforme de l’Etat, le ministère du travail, des relations sociales, de la famille, de la solidarité et de la ville ; le ministère de la justice et des libertés, le ministère des affaires étrangères et européennes, etc.
-
-- des opérateurs publics : l’Office français de protection des réfugiés et apatrides (OFPRA), l’Office français de
-
-l’immigration et de l’intégration (OFII) résultant de la fusion en 2009 d'une partie des actions de l'agence nationale pour la cohésion sociale et l'égalité des chances (ACSE) et de l'ensemble des activités de l'agence nationale de l'accueil des étrangers et des migrations (ANAEM) ;
-
-- une société anonyme d’économie mixte, ADOMA, qui gère notamment des centres d'accueil pour demandeurs
-
-d’asile (CADA) et des foyers de travailleurs migrants ;
-
-- des acteurs privés : des associations du secteur social ou d’autres personnes morales de droit privé intervenant
-
-dans l’accueil et l’accompagnement social et/ou juridique des demandeurs d’asile ou des étrangers placés en centres de rétention administrative (CRA).
+- des acteurs privés : des associations du secteur social ou d’autres personnes morales de droit privé intervenant dans l’accueil et l’accompagnement social et/ou juridique des demandeurs d’asile ou des étrangers placés en centres de rétention administrative (CRA).
 
 ### Action législative et réglementaire
 
@@ -534,17 +494,11 @@ Régulation des migrations : le ministère est en charge de l’élaboration et 
 
 Les résultats du programme peuvent être affectés par de multiples facteurs politiques, économiques et sociaux tant en France qu'à l'étranger. Il s’agit :
 
-- au niveau national : de la stabilisation ou de la hausse de la demande d’asile, de la poursuite de la réduction des
+- au niveau national : de la stabilisation ou de la hausse de la demande d’asile, de la poursuite de la réduction des délais de procédure relatifs à l’examen des demandes d’admission au statut de réfugié par l’OFPRA et la Cour nationale du droit d’asile (CNDA), mais aussi de l’atteinte des objectifs dans la lutte contre l’immigration illégale et la politique d’éloignement ;
 
-délais de procédure relatifs à l’examen des demandes d’admission au statut de réfugié par l’OFPRA et la Cour nationale du droit d’asile (CNDA), mais aussi de l’atteinte des objectifs dans la lutte contre l’immigration illégale et la politique d’éloignement ;
+- au niveau de l'Union européenne : de l’élaboration progressive d’une politique européenne en matière d’immigration, d’intégration, d’asile et de co-développement, adopté par les chefs d'États et de gouvernement lors du Conseil européen des 15 et 16 octobre 2008 ;
 
-- au niveau de l'Union européenne : de l’élaboration progressive d’une politique européenne en matière
-
-d’immigration, d’intégration, d’asile et de co-développement, adopté par les chefs d'États et de gouvernement lors du Conseil européen des 15 et 16 octobre 2008 ;
-
-- au plan international : de l’évolution, depuis le début de la décennie, du contrôle des flux migratoires -légaux et
-
-irréguliers- et de la demande d’asile vers l’Europe et plus particulièrement vers la France.
+- au plan international : de l’évolution, depuis le début de la décennie, du contrôle des flux migratoires -légaux et irréguliers- et de la demande d’asile vers l’Europe et plus particulièrement vers la France.
 
 ### Opérateurs
 
@@ -569,17 +523,11 @@ ACTION n° 04 : Soutien
 
 Cette action s'appuie sur la sous-direction des visas qui traite l’ensemble des questions relatives à la délivrance des visas. A ce titre, elle supervise l’activité des services des visas des postes diplomatiques et consulaires français qui, en 2008, ont traité un peu plus de 2 300 000 demandes de visa. La sous-direction se consacre prioritairement :
 
-- au déploiement du système d’enregistrement des données biométriques (portrait et empreintes digitales) lors de la
+- au déploiement du système d’enregistrement des données biométriques (portrait et empreintes digitales) lors de la délivrance des visas ;
 
-délivrance des visas ;
+- à la mise en place d’un visa de long séjour qui dispense le titulaire d’un titre de séjour pendant toute sa durée de validité, soit de quatre à douze mois ; ce type de visa est désormais délivré aux conjoints de français, aux étudiants, et aux travailleurs salariés, ce qui représente un allègement des démarches pour plus de 100 000 personnes par an ;
 
-- à la mise en place d’un visa de long séjour qui dispense le titulaire d’un titre de séjour pendant toute sa durée de
-
-validité, soit de quatre à douze mois ; ce type de visa est désormais délivré aux conjoints de français, aux étudiants, et aux travailleurs salariés, ce qui représente un allègement des démarches pour plus de 100 000 personnes par an ;
-
-- à la représentation de la France au sein des instances de l'Union européenne où sont élaborées les évolutions
-
-normatives de l’espace Schengen, en particulier le code communautaire des visas qui devrait se substituer prochainement aux actuelles instructions consulaires communes. Dans le même temps, elle assure au quotidien une mission d’assistance aux postes diplomatiques et consulaires, notamment pour l’application de la réglementation, les procédures, les liens avec les pays « partenaires Schengen », les échanges avec les autres administrations, l’informatique (le « Réseau mondial visas » et les équipements des consulats), etc. La sous-direction intervient ensuite pour les instructions particulières aux chefs de postes diplomatiques et consulaires qui, en application des dispositions du décret 2008-1176 du 15 novembre 2008, relèvent du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire dans plus de 90% des cas (visas de court séjour sur passeport ordinaire et visas de long séjour pour exercer une activité professionnelle, pour études, pour les conjoints de Français et pour le regroupement familial). Ceci concerne notamment les recours hiérarchiques auprès du ministre compétent et les contentieux relatifs aux refus de visas. Les autres cas, qui relèvent du ministère des affaires étrangères et européennes, sont les visas pour les détenteurs de passeport diplomatique et autres passeports officiels (environ 89 000 visas délivrés en 2008), les visas relatifs aux procédures d’adoption internationale, et les cas individuels relevant de la politique étrangère de la France. Ces derniers doivent toutefois faire l’objet d’une consultation du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. ACTION n° 02 Garantie de l’exercice du droit d’asile
+- à la représentation de la France au sein des instances de l'Union européenne où sont élaborées les évolutions normatives de l’espace Schengen, en particulier le code communautaire des visas qui devrait se substituer prochainement aux actuelles instructions consulaires communes. Dans le même temps, elle assure au quotidien une mission d’assistance aux postes diplomatiques et consulaires, notamment pour l’application de la réglementation, les procédures, les liens avec les pays « partenaires Schengen », les échanges avec les autres administrations, l’informatique (le « Réseau mondial visas » et les équipements des consulats), etc. La sous-direction intervient ensuite pour les instructions particulières aux chefs de postes diplomatiques et consulaires qui, en application des dispositions du décret 2008-1176 du 15 novembre 2008, relèvent du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire dans plus de 90% des cas (visas de court séjour sur passeport ordinaire et visas de long séjour pour exercer une activité professionnelle, pour études, pour les conjoints de Français et pour le regroupement familial). Ceci concerne notamment les recours hiérarchiques auprès du ministre compétent et les contentieux relatifs aux refus de visas. Les autres cas, qui relèvent du ministère des affaires étrangères et européennes, sont les visas pour les détenteurs de passeport diplomatique et autres passeports officiels (environ 89 000 visas délivrés en 2008), les visas relatifs aux procédures d’adoption internationale, et les cas individuels relevant de la politique étrangère de la France. Ces derniers doivent toutefois faire l’objet d’une consultation du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire. ACTION n° 02 Garantie de l’exercice du droit d’asile
 
 65,1 %
 
@@ -598,21 +546,13 @@ a) problème collectif à résoudre et usagers concernés : Conforter la réform
 
 \1. Accueil et hébergement a) problème collectif à résoudre : Assurer l’accueil des demandeurs d'asile et l’hébergement, au titre de l’aide sociale, de ceux qui le demandent pendant toute la durée de la procédure d’instruction. Cette prise en charge intervient sous la forme soit d’un hébergement accompagné en centre d’accueil pour demandeurs d’asile (CADA) pour les demandeurs d’asile remplissant les conditions d’accès à ce dispositif, soit du versement d’une prestation financière, l’allocation temporaire d’attente (ATA), qui peut être associée à un hébergement d’urgence. b) mise en œuvre :
 
-- L’OFII, qui reprend les activités de l’ANAEM concernant la coordination du dispositif national d’accueil (12 480
+- L’OFII, qui reprend les activités de l’ANAEM concernant la coordination du dispositif national d’accueil (12 480 places début 2004, 15 688 début 2005, 17 710 fin 2005 ; 19 689 fin 2006 ; 20 689 depuis fin 2007 ; prévision de 21 689 fin 2010) ;
 
-places début 2004, 15 688 début 2005, 17 710 fin 2005 ; 19 689 fin 2006 ; 20 689 depuis fin 2007 ; prévision de 21 689 fin 2010) ;
+- Préfets de région / secrétaires généraux aux affaires régionales pour la programmation régionale des créations de places d’hébergement, la programmation des financements délégués et la mise en œuvre des mécanismes de péréquation interdépartementale des places de CADA ;
 
-- Préfets de région / secrétaires généraux aux affaires régionales pour la programmation régionale des créations de
+- Préfets de département / services déconcentrés départementaux pour la préparation des admissions en CADA, le financement et le contrôle des CADA ainsi que pour le financement et l’organisation des modalités d'accueil et d’hébergement d’urgence ;
 
-places d’hébergement, la programmation des financements délégués et la mise en œuvre des mécanismes de péréquation interdépartementale des places de CADA ;
-
-- Préfets de département / services déconcentrés départementaux pour la préparation des admissions en CADA, le
-
-financement et le contrôle des CADA ainsi que pour le financement et l’organisation des modalités d'accueil et d’hébergement d’urgence ;
-
-- Associations ou autres organismes gestionnaires de CADA et de plates-formes de services pour le premier
-
-accueil, le conseil, la domiciliation, l’orientation des demandeurs vers les places d’accueil d’urgence. c) actions à conduire : Sur un plan qualitatif, améliorer l’adéquation de l’offre d’hébergement avec les caractéristiques des demandeurs d’asile en attente d’une place en CADA ; poursuivre l’augmentation du taux de prise en charge en CADA ; Améliorer la fluidité du dispositif d’hébergement en poursuivant la réduction des délais de sortie des CADA, et ce faisant, du taux de présence indue des personnes s’étant vues reconnaître la qualité de réfugié ainsi que des personnes déboutées de leur demande d’asile.
+- Associations ou autres organismes gestionnaires de CADA et de plates-formes de services pour le premier accueil, le conseil, la domiciliation, l’orientation des demandeurs vers les places d’accueil d’urgence. c) actions à conduire : Sur un plan qualitatif, améliorer l’adéquation de l’offre d’hébergement avec les caractéristiques des demandeurs d’asile en attente d’une place en CADA ; poursuivre l’augmentation du taux de prise en charge en CADA ; Améliorer la fluidité du dispositif d’hébergement en poursuivant la réduction des délais de sortie des CADA, et ce faisant, du taux de présence indue des personnes s’étant vues reconnaître la qualité de réfugié ainsi que des personnes déboutées de leur demande d’asile.
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Immigration et asile Programme n° 303 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
@@ -699,13 +639,9 @@ Précisions méthodologiques
 
 Le flux de demandeurs a augmenté de manière significative en 2008 (+19,9%). Cette augmentation se poursuit en 2009. Les conséquences de cette tendance à la hausse du flux de demandeurs d’asile devraient cependant pouvoir être relativisées en 2010 grâce à la création, à mi-année, de 1 000 nouvelles places d’hébergement en centre d’accueil pour demandeurs d’asile (CADA) et à la diminution prévue des délais d’instruction à l’OFPRA et à la CNDA. La prise en charge sociale des demandeurs d’asile, que l’État est tenu d’assurer, intervient sous la forme d’un hébergement accompagné en CADA ou, à défaut de place disponible en CADA, sous la forme du versement d’une prestation financière, l’allocation temporaire d’attente (ATA) et, le cas échéant et en l’absence de toute autre solution, d’un hébergement dans des structures d’urgence. L’hébergement dans les CADA répond mieux que d'autres modes de prise en charge (accueil collectif, hôtels) aux normes minimales d’accueil prévues par la réglementation européenne. Aussi, l’objectif est-il d’augmenter le taux d’hébergement dans ces centres en diminuant la durée moyenne de séjour en CADA, d’une part par la réduction des délais d’instruction des demandes d’asile et, d’autre part, par des progrès en matière d’organisation de la sortie de ces centres des déboutés et des réfugiés (respect des délais légaux de sortie de ces centres des déboutés et des réfugiés). La réalisation des objectifs affichés dans ce domaine, dont un déterminant externe est l’évolution de la demande d’asile adressée à la France, résultera de la conjugaison de plusieurs actions coordonnées :
 
-- la réduction des délais d’instruction des demandes d’asile par l’Office français de protection des réfugiés et
+- la réduction des délais d’instruction des demandes d’asile par l’Office français de protection des réfugiés et apatrides (OFPRA) et la Cour nationale du droit d’asile (CNDA), qui doit générer un accroissement mécanique de la capacité d’accueil en CADA par la réduction de la durée de séjour des demandeurs d’asile ;
 
-apatrides (OFPRA) et la Cour nationale du droit d’asile (CNDA), qui doit générer un accroissement mécanique de la capacité d’accueil en CADA par la réduction de la durée de séjour des demandeurs d’asile ;
-
-- l’amélioration du taux de rotation des personnes hébergées en CADA, avec la mise sous tension des délais
-
-d’entrée et de sortie des centres, limitée par la difficulté de sortie vers d'autres dispositifs des réfugiés et des déboutés. Des efforts sensibles ont été réalisés dans ce domaine grâce au pilotage du dispositif national d’accueil exercé par le Ministère de l’immigration auprès des préfets. Toutefois, dans le contexte d’une augmentation de la demande d’asile, les personnes en attente d’entrée en CADA sont nombreuses ; il est donc essentiel de soutenir les efforts, notamment par une proposition systématique de l’aide au retour volontaire et, le cas échéant, par l’exécution de mesures d’éloignement à l’encontre des déboutés sans titre de séjour. En outre, les dispositifs d’accueil généralistes (hébergement d’urgence ou hébergement d’insertion) doivent être mobilisés en faveur des personnes régularisées. En ce qui concerne les réfugiés, les mesures d’accès à l’emploi et au logement doivent être privilégiées pour améliorer la fluidité du dispositif national d’accueil, notamment dans le cadre de l’application de l’article 30 de la loi n°2007-1631 du 20 novembre 2007 relative à la maîtrise de l’immigration, à l’intégration et à l’asile. L’indicateur n° 2.1, “Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure remplissant les conditions d’accès à cet hébergement”, permet d’apprécier la part des demandeurs d’asile pris en charge en CADA sur l’ensemble des demandeurs d’asile en cours de procédure et pouvant prétendre à un hébergement en CADA (les demandeurs d’asile sous convocation Dublin, ou en procédure prioritaire ne remplissent pas les conditions d’accès au CADA, et peuvent, le cas échéant, être pris en charge dans des dispositifs d’hébergement d’urgence).
+- l’amélioration du taux de rotation des personnes hébergées en CADA, avec la mise sous tension des délais d’entrée et de sortie des centres, limitée par la difficulté de sortie vers d'autres dispositifs des réfugiés et des déboutés. Des efforts sensibles ont été réalisés dans ce domaine grâce au pilotage du dispositif national d’accueil exercé par le Ministère de l’immigration auprès des préfets. Toutefois, dans le contexte d’une augmentation de la demande d’asile, les personnes en attente d’entrée en CADA sont nombreuses ; il est donc essentiel de soutenir les efforts, notamment par une proposition systématique de l’aide au retour volontaire et, le cas échéant, par l’exécution de mesures d’éloignement à l’encontre des déboutés sans titre de séjour. En outre, les dispositifs d’accueil généralistes (hébergement d’urgence ou hébergement d’insertion) doivent être mobilisés en faveur des personnes régularisées. En ce qui concerne les réfugiés, les mesures d’accès à l’emploi et au logement doivent être privilégiées pour améliorer la fluidité du dispositif national d’accueil, notamment dans le cadre de l’application de l’article 30 de la loi n°2007-1631 du 20 novembre 2007 relative à la maîtrise de l’immigration, à l’intégration et à l’asile. L’indicateur n° 2.1, “Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure remplissant les conditions d’accès à cet hébergement”, permet d’apprécier la part des demandeurs d’asile pris en charge en CADA sur l’ensemble des demandeurs d’asile en cours de procédure et pouvant prétendre à un hébergement en CADA (les demandeurs d’asile sous convocation Dublin, ou en procédure prioritaire ne remplissent pas les conditions d’accès au CADA, et peuvent, le cas échéant, être pris en charge dans des dispositifs d’hébergement d’urgence).
 
 [^2]: 2 Le motif "visiteur" impose normalement de ne pas travailler. Pour des raisons de classification, certains étrangers admis au motif économique se voient octroyer un titre de séjour avec ce statut.
 
@@ -730,9 +666,7 @@ Sources des données : OFII, OFPRA, CNDA. Production annuelle Le taux est appré
 
 - soit une diminution du besoin global d’hébergement, ce qui est positif ;
 
-- soit une augmentation des demandeurs d’asile ne remplissant pas les conditions d’entrée en CADA (demandeurs d’asile en procédure prioritaire
-
-ou sous convocation Dublin). En outre, cet indicateur est directement impacté par l’évolution du flux de la demande d’asile : ainsi, une augmentation du flux entraînera une baisse mécanique du taux. L’augmentation du nombre de places (1 000 places à mi-année en 2010) et le travail important conduit par le service de l’asile en matière de pilotage et d’amélioration de la fluidité du dispositif, notamment en ce qui concerne la sortie des réfugiés et des déboutés, doit permettre de continuer à accroître le nombre de demandeurs d'asile hébergés en CADA et par conséquent d’augmenter le taux par un accroissement du numérateur pour atteindre l'objectif fixé de 70% en 2012.
+- soit une augmentation des demandeurs d’asile ne remplissant pas les conditions d’entrée en CADA (demandeurs d’asile en procédure prioritaire ou sous convocation Dublin). En outre, cet indicateur est directement impacté par l’évolution du flux de la demande d’asile : ainsi, une augmentation du flux entraînera une baisse mécanique du taux. L’augmentation du nombre de places (1 000 places à mi-année en 2010) et le travail important conduit par le service de l’asile en matière de pilotage et d’amélioration de la fluidité du dispositif, notamment en ce qui concerne la sortie des réfugiés et des déboutés, doit permettre de continuer à accroître le nombre de demandeurs d'asile hébergés en CADA et par conséquent d’augmenter le taux par un accroissement du numérateur pour atteindre l'objectif fixé de 70% en 2012.
 
 ### INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure
 
@@ -889,17 +823,11 @@ Le programme 303 regroupe l’ensemble des effectifs du ministère et comprend 6
 
 Le plafond d’emplois en 2009 était de 613 ETPT. Celui pris en compte pour 2010 conduit à supprimer 8 ETPT (soit 13 ETP). Cependant plusieurs mesures de transfert impactent le niveau des emplois :
 
-- transfert de 3 ETPT de catégorie A en faveur de la commission de recours contre les décisions de refus de visa
+- transfert de 3 ETPT de catégorie A en faveur de la commission de recours contre les décisions de refus de visa d'entrée en France (CRRV) et en provenance du programme 124 de la mission "Solidarité, insertion et égalité des chances", du programme 166 de la mission "Justice" et du programme 176 de la mission "Sécurité" ;
 
-d'entrée en France (CRRV) et en provenance du programme 124 de la mission "Solidarité, insertion et égalité des chances", du programme 166 de la mission "Justice" et du programme 176 de la mission "Sécurité" ;
+- transfert de 1 ETPT de catégorie A, 1 ETPT de catégorie B et 1 ETPT de catégorie C dans le cadre de la gestion des centres de rétention administrative (CRA) et en provenance du programme 176 de la mission "Sécurité" ;
 
-- transfert de 1 ETPT de catégorie A, 1 ETPT de catégorie B et 1 ETPT de catégorie C dans le cadre de la gestion
-
-des centres de rétention administrative (CRA) et en provenance du programme 176 de la mission "Sécurité" ;
-
-- transfert de 4 ETPT de catégorie C affectés au cabinet du Ministre et en provenance du programme 176 de la
-
-mission "Sécurité". Au total, en 2010, le plafond d’emplois du ministère est de 615 ETPT. Après la phase de construction du ministère en 2008, les effectifs se sont stabilisés en 2009. Le nombre d’arrivées et de départs s’équilibre en termes numériques. Toutefois les mouvements ont accentué les différences dans la répartition entre les catégories au profit des emplois d’état-major. Tous les départs pourront ne pas donner lieu systématiquement à des remplacements. Cet ajustement sera facilité par l’augmentation du taux de renouvellement des agents qui est passé de 3% en 2008 à environ 14% en 2009 et qui devrait conserver un niveau légèrement inférieur en 2010. Au vu de la situation spécifique des effectifs du ministère, notamment la taille de son plafond d’emploi par rapport à celui d'un ministère classique, les ratios usuels de gestion des ressources humaines ne peuvent s'appliquer qu'avec réserve (notamment pour le GVT ou les hypothèses entrées/sorties). L'âge moyen des agents du ministère est 47 ans.
+- transfert de 4 ETPT de catégorie C affectés au cabinet du Ministre et en provenance du programme 176 de la mission "Sécurité". Au total, en 2010, le plafond d’emplois du ministère est de 615 ETPT. Après la phase de construction du ministère en 2008, les effectifs se sont stabilisés en 2009. Le nombre d’arrivées et de départs s’équilibre en termes numériques. Toutefois les mouvements ont accentué les différences dans la répartition entre les catégories au profit des emplois d’état-major. Tous les départs pourront ne pas donner lieu systématiquement à des remplacements. Cet ajustement sera facilité par l’augmentation du taux de renouvellement des agents qui est passé de 3% en 2008 à environ 14% en 2009 et qui devrait conserver un niveau légèrement inférieur en 2010. Au vu de la situation spécifique des effectifs du ministère, notamment la taille de son plafond d’emploi par rapport à celui d'un ministère classique, les ratios usuels de gestion des ressources humaines ne peuvent s'appliquer qu'avec réserve (notamment pour le GVT ou les hypothèses entrées/sorties). L'âge moyen des agents du ministère est 47 ans.
 
 <!-- tableau id=p038-t457 pages=38 -->
 |  | Catégorie | Age moyen |
@@ -1264,17 +1192,11 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses regroupent d’une part les crédits relatifs au fonctionnement hôtelier des centres de rétention administrative (CRA), d’autre part les frais permettant d’éloigner les migrants en situation irrégulière. 1. Fonctionnement hôtelier des centres de rétention administrative : Par interprétation à contrario de l’article R.553-9 du Code d’entrée et du séjour des étrangers et des demandeurs d’asile (CESEDA), les dépenses de fonctionnement courant des CRA sont prises en charge sur le budget du ministère et couvrent les frais d’hébergement et de restauration des personnes en rétention administrative. Pour la mise en œuvre de ces attributions, le ministère a conclu des conventions de gestion avec le ministère de l’intérieur (direction générale de la police nationale et direction générale de la gendarmerie nationale). Le coût moyen par place pour l'ensemble des dépenses et des sites est estimé en 2009 à 38,84 €. Le montant de la dotation prévue pour 2010 est de 31 384 240 € en AE=CP, déterminée en fonction :
 
-- de la capacité prévisionnelle en 2010 (2 058 places), valorisée au regard du coût journalier moyen de chaque
+- de la capacité prévisionnelle en 2010 (2 058 places), valorisée au regard du coût journalier moyen de chaque place. Concernant ce paramètre, la valeur de 38,84 € prévue l’an dernier est actualisée en fonction de l’inflation anticipée en 2010 (+ 1,2%) et atteint 39,31 € ;
 
-place. Concernant ce paramètre, la valeur de 38,84 € prévue l’an dernier est actualisée en fonction de l’inflation anticipée en 2010 (+ 1,2%) et atteint 39,31 € ;
+- d’une durée moyenne de rétention identique à celle de 2009, soit 10 jours. Cette durée était de 9,6 jours en 2007 et en 2008 elle atteignait 10,36 jours ;
 
-- d’une durée moyenne de rétention identique à celle de 2009, soit 10 jours. Cette durée était de 9,6 jours en 2007
-
-et en 2008 elle atteignait 10,36 jours ;
-
-- de la résorption de restes à payer, correspondant à des factures des années 2006 et 2007 (1,8 M€) non soldées
-
-au 1er janvier 2008. En effet, à partir de cette date, les dépenses de fonctionnement hôtelier des CRA ont été prises en charge par le budget du ministère alors qu’antérieurement elles relevaient du budget du ministère de l’intérieur.
+- de la résorption de restes à payer, correspondant à des factures des années 2006 et 2007 (1,8 M€) non soldées au 1er janvier 2008. En effet, à partir de cette date, les dépenses de fonctionnement hôtelier des CRA ont été prises en charge par le budget du ministère alors qu’antérieurement elles relevaient du budget du ministère de l’intérieur.
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 51 -->
@@ -1392,13 +1314,9 @@ AGDREF 2 ET EURODAC
 
 Le projet AGDREF2, anciennement GREGOIRE, procède à une refonte totale de l’application AGDREF de gestion des dossiers des ressortissants étrangers en France, créée en mars 1993. Il vise les objectifs suivants :
 
-- le traitement interministériel des dossiers des étrangers par les préfectures, avec un périmètre étendu aux
+- le traitement interministériel des dossiers des étrangers par les préfectures, avec un périmètre étendu aux consulats, services de police et unités de gendarmerie, opérateurs (OFII, OFPRA), organismes sociaux, Pôle Emploi, d’une manière générale tous les organismes dont la mission nécessite la vérification préalable de la régularité du séjour d’un étranger ;
 
-consulats, services de police et unités de gendarmerie, opérateurs (OFII, OFPRA), organismes sociaux, Pôle Emploi, d’une manière générale tous les organismes dont la mission nécessite la vérification préalable de la régularité du séjour d’un étranger ;
-
-- l’introduction de la biométrie à des fins de lutte contre la fraude et conformément aux règlements européens en la
-
-matière, notamment le règlement 1030/2002/CE du 13 juin 2002, modifié par le règlement 380/2008/CE du 18 avril 2008 pour uniformiser le titre de séjour biométrique ;
+- l’introduction de la biométrie à des fins de lutte contre la fraude et conformément aux règlements européens en la matière, notamment le règlement 1030/2002/CE du 13 juin 2002, modifié par le règlement 380/2008/CE du 18 avril 2008 pour uniformiser le titre de séjour biométrique ;
 
 - la constitution d’une base de données statistique sur l’évolution des flux migratoires.
 

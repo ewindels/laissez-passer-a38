@@ -1214,9 +1214,7 @@ Les crédits hors-titre 2 ont été abondés des crédits de fonds de concours e
 
 1,88 M€ en AE et 0,82 M€ en CP de remboursement d’avance effectuée en 2013 ;
 
-- 26,03 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules
-
-(SIV) en sus des reports (5,53 M€ en AE et CP) ;
+- 26,03 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules (SIV) en sus des reports (5,53 M€ en AE et CP) ;
 
 - 17,51 M€ de fonds de concours CNI correspondant au remboursement par l’ANTS des dépenses avancées par le programme au titre de la production de la CNI en sus des reports (2,4 M€ en AE) ;
 
@@ -1236,9 +1234,7 @@ AE et CP ont été annulés par les décrets d’annulation du n° 2014-1059 du 
 
 - 17,44 M€ en AE et 15,80 M€ en CP de fonds de concours CNI ;
 
-- 20,28 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules
-
-(SIV) versés à l’ANTS ;
+- 20,28 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules (SIV) versés à l’ANTS ;
 
 - 3,32 M€ en AE et 0,80 M€ en CP de fonds de concours au titre des titres de séjour électroniques ;
 
@@ -1611,11 +1607,20 @@ Le montant des CP hors titre 2 consommés en 2014 est de 226 M€ dont 22,80 M�
 
 Ces 22,80 M€ se décomposent comme suit :
 
-– 0,19 M€ de dépenses relatives au fonctionnement des services ; – 0,08 M€ de dépenses de communication et représentation ; – 21,36 M€ d’opérations immobilières dont le PNE ; – 0,79 M€ d’informatique dont le PNI ; – 0,37 M€ de dépenses des mesures d’externalisation des fonctions logistiques, immobilières et résidentielles (EFLIR) et de suppression des gardes statiques (SGS).
+- 0,19 M€ de dépenses relatives au fonctionnement des services ;
+- 0,08 M€ de dépenses de communication et représentation ;
+- 21,36 M€ d’opérations immobilières dont le PNE ;
+- 0,79 M€ d’informatique dont le PNI ;
+- 0,37 M€ de dépenses des mesures d’externalisation des fonctions logistiques, immobilières et résidentielles (EFLIR) et de suppression des gardes statiques (SGS).
 
 Le montant des CP 2015 nécessaires aux engagements restant à couvrir au 31 décembre 2014 s’élève à 24,39 M€ et comprend :
 
-– 0,44 M€ de dépenses relatives au fonctionnement des services ; – 0,15 M€ de dépenses de communication et représentation ; – 21,54 M€ d’opérations immobilières dont le PNE ; – 0,07 M€ de dépenses relatives aux titres ; – 2,10 M€ d’informatique dont le PNI ; – 0,09 M€ de dépenses des mesures d’externalisation des fonctions logistiques, immobilières et résidentielles (EFLIR) et de suppression des gardes statiques (SGS).
+- 0,44 M€ de dépenses relatives au fonctionnement des services ;
+- 0,15 M€ de dépenses de communication et représentation ;
+- 21,54 M€ d’opérations immobilières dont le PNE ;
+- 0,07 M€ de dépenses relatives aux titres ;
+- 2,10 M€ d’informatique dont le PNI ;
+- 0,09 M€ de dépenses des mesures d’externalisation des fonctions logistiques, immobilières et résidentielles (EFLIR) et de suppression des gardes statiques (SGS).
 
 Le montant des CP nécessaires après 2015 portent principalement sur les opérations immobilières de préfectures.
 

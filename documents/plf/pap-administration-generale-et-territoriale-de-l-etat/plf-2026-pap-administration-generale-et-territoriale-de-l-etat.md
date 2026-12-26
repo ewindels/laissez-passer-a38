@@ -155,7 +155,7 @@ Le montant des crédits pour 2026 est fixé en autorisations d’engagements (AE
 
 Sur le plan des moyens humains, après la décision du ministre d’État, ministre de l’intérieur de mettre en œuvre un redéploiement interne au ministère de 101 ETP au profit de l’ATE en 2025, le schéma d’emplois est fixé à +50 ETP pour 2026. La masse salariale hors contribution au CAS « Pensions » est ainsi rehaussée à 1 559,5 M€, permettant également la mise en œuvre de plans de renforts au profit des services « étrangers » des préfectures et des centres d’expertise et de ressources dédiés à l’instruction des demandes de titres (CERT). S’agissant des dépenses hors personnel (594,1 M€), le responsable de programme 354 poursuit ses objectifs de stabilisation des dépenses de fonctionnement, ce qui constitue un effort financier à hauteur de l’inflation pour les préfectures, sous-préfectures, directions départementales interministérielles et direction régionales et d’augmentation des investissements dans le numérique et l’immobilier, notamment pour améliorer l’efficacité du service rendu, mais aussi pour assurer la soutenabilité à moyen-terme du programme.
 
-##### • Programme 232 « Vie politique » (299,6 M€ AE et 300,9 M€ CP)
+##### Programme 232 « Vie politique » (299,6 M€ AE et 300,9 M€ CP)
 
 Le ministère de l’intérieur garantit l’exercice des droits des citoyens dans le domaine des élections. Les crédits nécessaires à l’exercice de ces missions sont portés par le programme « Vie politique ».
 
@@ -170,7 +170,7 @@ Outre l’organisation des élections, le ministère participe également au fin
 
 La Commission nationale des comptes de campagne et des financements politiques (CNCCFP), dont les crédits de fonctionnement sont inscrits sur le programme, tient également un rôle déterminant dans l’exercice de la vie démocratique. Cette autorité administrative indépendante, créée par la loi du 15 janvier 1990 relative à la limitation des dépenses électorales et à la clarification du financement des activités politiques, contrôle en effet le respect, par les candidats aux élections et les partis politiques, des dispositions relatives à la transparence financière de la vie politique. L’année 2026 verra la tenue des élections municipales et des élections sénatoriales après une année 2025 sans échéance électorale nationale, ce qui explique l’augmentation des crédits du programme.
 
-##### • Programme 216 « Conduite et pilotage des politiques de l’intérieur » (1 926,0 M€ en AE et 2 060,6 M€ en CP)
+- Programme 216 « Conduite et pilotage des politiques de l’intérieur » (1 926,0 M€ en AE et 2 060,6 M€ en CP)
 
 Le programme « Conduite et pilotage des politiques de l’intérieur » porte les fonctions de pilotage du ministère de l’intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il anime les fonctions de pilotage du ministère et maintient la cohérence des fonctions support transversales assurées par le secrétariat général du ministère, y compris au niveau déconcentré, en particulier par l’intermédiaire des secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI), ainsi qu’au niveau interministériel.
 

@@ -144,7 +144,12 @@ fiscales :
 
 ###### Principaux opérateurs :
 
-• Institut national du sport, de l’expertise et de la performance (INSEP) • 17 centres de ressource, d’expertise et de performance sportive (CREPS) • Centre national pour le développement du sport (CNDS) • École nationale des sports de montagne (ENSM) • École nationale de voile et des sports nautiques (EVSN) • Musée nationale du sport (MNS)
+- Institut national du sport, de l’expertise et de la performance (INSEP)
+- 17 centres de ressource, d’expertise et de performance sportive (CREPS)
+- Centre national pour le développement du sport (CNDS)
+- École nationale des sports de montagne (ENSM)
+- École nationale de voile et des sports nautiques (EVSN)
+- Musée nationale du sport (MNS)
 
 1 664
 
@@ -407,9 +412,7 @@ Pour le programme 219 – Sport, il est à noter qu’un certain nombre de dispo
 
 - la redevance à la Ville de Paris pour le terrain de l’INSEP (0,55 M€ en AE-CP) ;
 
-- les loyers du contrat de partenariat relatif à la rénovation de l’INSEP
-
-(11,40 M€ en AE et 13,10 M€ en CP) ;
+- les loyers du contrat de partenariat relatif à la rénovation de l’INSEP (11,40 M€ en AE et 13,10 M€ en CP) ;
 
 - les indemnités aux conseillers techniques sportifs (3,05 M€ en
 

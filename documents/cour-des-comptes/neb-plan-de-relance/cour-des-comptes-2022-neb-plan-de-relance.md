@@ -831,9 +831,7 @@ Cinq opérateurs concentrent à eux seuls l’essentiel des montants transféré
 
 - l’AFIT France, à hauteur de 3,06 Md€40, dont 2,70 Md€ sur le programme 362 pour le financement de projets d’infrastructures ferroviaires, portuaires et routières et de projets en faveur des mobilités du quotidien ;
 
-- Bpifrance, à hauteur de 2,22 Md€ sur le programme 362, qui finance des appels à projets
-
-(AAP) au titre du soutien aux filières aéronautique, automobile, le Projet important d'intérêt européen commun (PIIEC) sur le développement de l'hydrogène décarboné, un appel à projet « Usines du futur », ainsi que des AAP pour des ETI, PME, TPE, start-up du secteur de l’agroéquipement et du biocontrôle ;
+- Bpifrance, à hauteur de 2,22 Md€ sur le programme 362, qui finance des appels à projets (AAP) au titre du soutien aux filières aéronautique, automobile, le Projet important d'intérêt européen commun (PIIEC) sur le développement de l'hydrogène décarboné, un appel à projet « Usines du futur », ainsi que des AAP pour des ETI, PME, TPE, start-up du secteur de l’agroéquipement et du biocontrôle ;
 
 - l’Agence nationale de l’habitat (ANAH), à hauteur de 1,98 Md€, pour amplifier le dispositif
 

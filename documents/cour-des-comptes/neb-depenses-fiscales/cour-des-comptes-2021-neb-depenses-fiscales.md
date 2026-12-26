@@ -944,9 +944,7 @@ Les articles 29 et 136 de la loi de finances pour 2020 ont contribué à accentu
 
 En outre, l’article 29 de la loi de finances pour 2020 prévoyait expressément des évaluations pour plusieurs dépenses fiscales en 2021 ; ces dernières ont été réalisées :
 
-- le deuxième rapport du Centre national du cinéma et de l'image animée
-
-(CNC) évaluant les crédits d'impôt mentionnés aux articles L. 331-1, L. 331-3 et L. 331-4 du code du cinéma et de l'image animée27, au regard des objectifs qu'ils poursuivent, a été remis au Gouvernement et au Parlement en septembre 2021 (après un premier rapport remis en septembre 2020) ;
+- le deuxième rapport du Centre national du cinéma et de l'image animée (CNC) évaluant les crédits d'impôt mentionnés aux articles L. 331-1, L. 331-3 et L. 331-4 du code du cinéma et de l'image animée27, au regard des objectifs qu'ils poursuivent, a été remis au Gouvernement et au Parlement en septembre 2021 (après un premier rapport remis en septembre 2020) ;
 
 - un rapport d’évaluation du crédit d’impôt famille28 (n° 210308) a été présenté en 2021. Ce rapport indique que le crédit d’impôt famille a permis d’augmenter le nombre de places en crèche, notamment dans le secteur privé. Ce dispositif est néanmoins complexe et souffre d’un défaut de pilotage, en raison de sa nature fiscale. Il semble en outre accroître les inégalités d’accès aux places en crèche. Toutefois, dans un contexte où la crise sanitaire a fragilisé les entreprises de crèches privées, la mission considère que le niveau de dépenses occasionnées par le crédit d’impôt famille ne justifie pas de remise en cause de ce dernier à court terme. Le rapport préconise ainsi un maintien du champ et des dispositions actuelles du dispositif, le temps de disposer de davantage d’informations permettant de préciser son évaluation.
 

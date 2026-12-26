@@ -1419,11 +1419,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 439 049 740 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5675,8 +5671,6 @@ Le solde des transferts s’élève à -4,5 M€ en AE et de -4,8 M€ en CP et 
 
 - cinq transferts pour un total de 0,6 M€ en AE/CP avec le programme 152 « Gendarmerie nationale » dont 1,4 M€ en AE/CP au titre du remboursement des dépenses dans le cadre des accords de Sandhurts et -0,9 M€ en AE/CP pour l’acquisition de postes de radiocommunication.
 
-•
-
 ##### Décrets de virement
 
 Le solde des virements s’élève à -7,6 M€ en AE et de -46,8 M€ en CP et concerne principalement :
@@ -5763,11 +5757,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 22 264 263 665 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8374,7 +8364,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea u | Description | AE › LFI (1) | AE › Engagemen t hors TF (2) | AE › Écart utilisation/ prévision (3) = (2) - (1 ) | CP › LFI (1) | CP › Consommatio n (2) | CP › Écart Consommation /prévision (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| OB | Démantèlemen t des munitions | 6 173 870 | 5 446 899 | -726 971 | 5 819 859 | 935 256 | • 4 884 603 |
+| OB | Démantèlemen t des munitions | 6 173 870 | 5 446 899 | -726 971 | 5 819 859 | 935 256 | 4 884 603 |
 <!-- /tableau -->
 
 Les éliminations de leurres aéronautiques et navales se sont poursuivies, permettant de regagner de la capacité de stockage au sein des dépôts. En revanche, le démantèlement des sections hydrauliques de missiles, programmé en 2024, n’a pu être réalisé, induisant une moindre consommation en AE de 0,7 M€. En effet, le marché a été déclaré sans suite et une nouvelle consultation sera initiée en 2025.
@@ -12442,11 +12432,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 3 773 568 403 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -17541,11 +17527,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 37 980 983 253 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

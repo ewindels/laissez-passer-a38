@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -488,9 +491,9 @@ Dans ce cadre, le ministère de la culture se donne notamment pour objectifs :
 
 - de renforcer la lutte contre le trafic de biens culturels, en particulier en contribuant à nourrir l’initiative européenne d’un contrôle douanier à l’importation et en poursuivant une collaboration étroite avec les partenaires nationaux (office central de lutte contre le trafic des biens culturels [OCBC], douanes, police et gendarmerie, etc.) et internationaux (Unesco, Conseil international des musées [ICOM], Interpol, etc.) du ministère ;
 
-### • d’assurer la qualité scientifique et les moyens nécessaires à la réalisation des opérations d’archéologie préventive ;
+- d’assurer la qualité scientifique et les moyens nécessaires à la réalisation des opérations d’archéologie préventive ;
 
-### • d’œuvre à la conservation des archives nativement numériques, grâce au développement du programme VITAM.
+- d’œuvre à la conservation des archives nativement numériques, grâce au développement du programme VITAM.
 
 L'objectif de transmission du patrimoine aux générations futures s'appuie sur l'élaboration de programmes pluriannuels d'entretien et de restauration du patrimoine de l’État et sur la participation technique et financière de l’État aux travaux sur les monuments historiques appartenant aux collectivités territoriales et aux propriétaires privés. Dans ce cadre, l’élaboration de stratégies pluriannuelles régionales d’intervention en matière de monuments historiques sera poursuivie.
 
@@ -8532,7 +8535,7 @@ Le ministère de la Culture a également mis en place des aides individuelles (1
 
 ### Transferts aux collectivités territoriales (catégorie 63) : 24,8 M€ en AE et 21,2 M€ en CP
 
-### • Crédits déconcentrés d’intervention en fonctionnement : 12 M€ en AE=CP
+- Crédits déconcentrés d’intervention en fonctionnement : 12 M€ en AE=CP
 
 Ces crédits, en reconduction par rapport à 2017, sont destinés au fonctionnement des écoles d’art. Le réseau des écoles supérieures d’art comprend 44 établissements : 10 établissements publics nationaux sous tutelle (cf. supra catégorie 32) et 34 établissements sous tutelle des collectivités territoriales. 30 de ces écoles ont un statut d’établissement public de coopération culturelle (EPCC). On compte également trois écoles en régie municipale et une association (Le Fresnoy - Studio national des arts contemporains). Trois des EPCC sont par ailleurs des établissements pluridisciplinaires : l’Institut supérieur des arts de Toulouse (ISDAT), la Haute école des arts du Rhin (HEAR, Strasbourg – Mulhouse) et l’Ecole supérieure d’art de Lorraine (Metz-Epinal).
 
@@ -8540,7 +8543,7 @@ L’ensemble de ces établissements, hors ceux en régie pour lesquels des équi
 
 1 M€ est consacré à la structuration de la recherche dans les écoles d’art afin de répondre aux recommandations du Haut conseil de l’évaluation, de la recherche et de l’enseignement supérieur (HCERES) et du conseil national de l’enseignement supérieur et de la recherche (CNESER).
 
-### • Crédits déconcentrés d’intervention en investissement : 12,8 M€ en AE et 9,2 M€ en CP
+- Crédits déconcentrés d’intervention en investissement : 12,8 M€ en AE et 9,2 M€ en CP
 
 Ces crédits sont principalement destinés à poursuivre différentes opérations territoriales déjà engagées, parmi lesquelles : la poursuite du renouvellement des équipements et matériels du Fresnoy - Studio national des arts contemporains, dans les Hauts-de-France ainsi que de l’école, les travaux de rénovation du Plus petit cirque du monde, de l’école et du centre des arts du cirque de Bagneux, la restructuration de l’école européenne supérieure de l’image, mais également les travaux et les besoins en équipement des différents pôles d’enseignement supérieur du spectacle vivant : constitution du pôle d’enseignement Bretagne – Pays-de-la-Loire qui s’appuie sur l’extension du Centre de formation des enseignants de musique et danse (CEFEDEM) de Pays de-la-Loire, etc. Ces crédits sont également destinés aux projets de construction de l’institut d’enseignement supérieure de la musique (IESM) à Aix-en-Provence (1 M€ en AE=CP) et de l’école d’art de Toulon Chalucet (4,6 M€ en AE et 1,2 M€ en CP), opération inscrite au CPER 2015-2020. Transferts aux autres collectivités (catégorie 64) : 39,53 M€ en AE et 41,18 M€ en CP
 
@@ -8697,7 +8700,7 @@ Outre les crédits d’intervention, les moyens consacrés à l’EAC en 2018 in
 
 ### Axe 1 : développer les pratiques artistiques et culturelles à l’école et hors l’école : 44,5 M€, soit une augmentation de 11,5 M€ par rapport à 2017
 
-● Renforcement des moyens des conservatoires territoriaux
+- Renforcement des moyens des conservatoires territoriaux
 
 Les moyens des conservatoires territoriaux seront renforcés afin de faciliter l’accès de tous les jeunes à un apprentissage de la musique, de la pratique orchestrale, et tout particulièrement du chant choral (en lien avec l’objectif d’une chorale par établissement scolaire) :
 
@@ -8708,91 +8711,91 @@ Les moyens des conservatoires territoriaux seront renforcés afin de faciliter l
 <!-- p. 241 -->
 <!-- entete-page: PLF 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 241 -->
 
-● Soutien aux pratiques artistiques et culturelles des jeunes hors temps scolaire
+- Soutien aux pratiques artistiques et culturelles des jeunes hors temps scolaire
 
 Les moyens nouveaux en PLF 2018 seront destinés à des actions relatives au développement de l’éveil culturel et artistique du jeune enfant dans le cadre de la nouvelle convention signée en 2017 entre le ministère de la Culture et le ministère en charge de la Famille. Des aides seront allouées pour soutenir les pratiques artistiques et culturelles des jeunes hors temps scolaire, dans toutes les disciplines : soutien aux initiatives des ateliers de fabrique artistique, encouragement aux pratiques amateurs, participation des jeunes aux chantiers archéologiques ou aux chantiers monuments historiques, « La Classe, l’œuvre », etc.
 
-● Soutien aux pratiques artistiques et culturelles en milieu scolaire
+- Soutien aux pratiques artistiques et culturelles en milieu scolaire
 
 Le soutien aux pratiques artistiques en milieu scolaire se caractérise par le renforcement de la présence des jeunes artistes en milieu scolaire. Ainsi, l’appel à projets « Création en cours » piloté par l’EPCC Clichy-Montfermeil consiste par exemple à accueillir chaque année 150 artistes en résidence dans les écoles et collèges éloignés de l’offre culturelle (quartiers de la politique de la ville, zones rurales et périurbaines, territoires de montagne, outremer, etc.). En PLF 2018, 2 M€ sont consacrés à la poursuite de cette opération.Le dispositif « projets classes » (15,79 M€ en AE=CP dont 8,79 M€ de mesures nouvelles en PLF 2018), permet quant à lui à un groupe restreint de jeunes d’œuvrer en faveur de l’expression sous toutes ses formes. Ces actions peuvent être mises en œuvre sur le temps scolaire, périscolaire ou extrascolaire, dans des établissements scolaires du premier et du second degré (éducation nationale, enseignement agricole) ou dans des instituts médico-éducatifs, des unités PJJ, etc. Elles peuvent prendre la forme d’ateliers artistiques, de classes culturelles, de classes à projet artistique et culturel (PAC), ou encore d’opérations telles que « architecture au collège » et « école, collège et lycéens au cinéma ». Enfin, 23,37 M€ en AE=CP dont 8,17 M€ de mesures nouvelles en PLF 2018 seront consacrés à encourager l’inscription de volets culturels dans les projets d’établissements. Rédigés par la direction et les équipes d’un établissement scolaire, ceux-ci peuvent englober le soutien aux jumelages, aux résidences d’artistes au sein d’un établissement, ou tout autre projet fédérateur.
 
-● Soutien aux pratiques artistiques et culturelles des jeunes pendant les vacances scolaires
+- Soutien aux pratiques artistiques et culturelles des jeunes pendant les vacances scolaires
 
 Les moyens nouveaux en PLF 2018 seront notamment orientés vers le développement d’une offre culturelle pour les enfants et les jeunes pendant les vacances scolaires par la mobilisation des réseaux labellisés ou soutenus par le ministère. L’appui aux actions conduites par les associations et notamment le réseau de l’éducation populaire sera renforcé. Des efforts seront entrepris pour soutenir le développement des pratiques artistiques des jeunes pendant les vacances scolaires (en particulier l’été). Les lieux culturels resteront ouverts plus longtemps (scènes nationales, scène conventionnées, SMAC, conservatoires, musées, monuments historiques, archives, chantiers de fouilles, bibliothèques etc.). De même, les opérations nationales, telles que l’opération estivale « C’est mon patrimoine », seront renforcées à hauteur de 3,62 M€.
 
-● Création d’un fonds handicap pour favoriser l’accès aux enfants en situation de handicap
+- Création d’un fonds handicap pour favoriser l’accès aux enfants en situation de handicap
 
 Une attention particulière est portée en faveur des enfants et des jeunes en situation spécifique. Ainsi, un fonds handicap destiné à développer l’accessibilité du spectacle vivant pour les enfants en situation de handicap sera doté de 1 M€. Par ailleurs, une mesure nouvelle de 1 M€ est destinée à mieux accompagner les enfants sous mains de justice ou hospitalisés, en accompagnement l’équipement des structures en dispositifs adaptés.
 
 ### Axe 2 : développer le goût de la lecture : 13,41 M€, soit une augmentation de 8,41 M€ par rapport à 2017
 
-● Développement des contrats territoires lectures (CTL) au service de l’EAC
+- Développement des contrats territoires lectures (CTL) au service de l’EAC
 
 Dispositif partenarial, dont l’objet principal est d’assurer le développement de la lecture et de l’accès aux usages numériques de la culture, les CTL s’adressent en premier lieu aux «territoires prioritaires» à savoir les territoires ruraux et péri-urbains relevant de la politique de la ville. Ils feront l’objet d’une mesure nouvelle à hauteur de 0,8 M€.
 
 <!-- p. 242 -->
 <!-- entete-page: 242 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-● Amplification de deux dispositifs spécifiques autour du livre et de la lecture
+- Amplification de deux dispositifs spécifiques autour du livre et de la lecture
 
 Cette action participera au renforcement de dispositifs favorisant la découverte du livre (Première pages, Des livres à soi…) en cohérence avec la nouvelle convention signée en 2017 entre le ministère de la Culture et le ministère en charge de la Famille destinée à développer l’éveil culturel et artistique du jeune enfant (Premières pages, Des livres à soi…).
 
-● Renforcement des actions autour de la pratique de la lecture
+- Renforcement des actions autour de la pratique de la lecture
 
 Pour redonner goût à la lecture aux jeunes, les actions de soutien au livre, à la lecture et à l’écriture seront renforcées dans les écoles (les « rendez-vous bibliothèques » par exemple) et dans le cadre de manifestations hors école.
 
 ### Axe 3 : décrypter le monde et digitaliser la médiation : 13,10 M€, soit une hausse de 5,10 M€ par rapport à 2017
 
-● Renforcement des actions d’éducation à l’image, aux médias et à l’information, notamment en lien avec les médias professionnels et les médias de proximité
+- Renforcement des actions d’éducation à l’image, aux médias et à l’information, notamment en lien avec les médias professionnels et les médias de proximité
 
 Le ministère s’attachera à resserrer les liens entre les acteurs culturels et l’écosystème de l’innovation.
 
-● Amplification du dispositif « Journalistes en résidence »
+- Amplification du dispositif « Journalistes en résidence »
 
 Ces résidences qui ont pour vocation de venir en soutien à des projets portés par les territoires devront s’adresser à des journalistes professionnels dans le cadre de l'éducation aux médias et à l'information et se dérouler principalement dans des territoires prioritaires (quartiers relevant de la politique de la Ville ou zones rurales) ;
 
-● Soutien des initiatives en faveur de l’entrepreneuriat culturel :
+- Soutien des initiatives en faveur de l’entrepreneuriat culturel :
 
 Il s’agit, à partir du succès du forum national « Entreprendre dans la culture », de développer les actions (tutoriels, conférences, séminaires, hackaton etc.) et de mieux former les acteurs. Les start-up créent de nouvelles manières et de nouveaux outils pour appréhender la culture, dans tous les secteurs. Il est prévu de généraliser les forums régionaux et de créer un fonds de soutien pour la professionnalisation des entrepreneurs.
 
-● Développement des outils numériques pédagogiques et des initiatives et actions en faveur de l’utilisation de nouvelles technologies au service de l’EAC
+- Développement des outils numériques pédagogiques et des initiatives et actions en faveur de l’utilisation de nouvelles technologies au service de l’EAC
 
 ### Axe 4 : former les acteurs de l’EAC : 11 M€ dont 5 M€ de mesures nouvelles en PLF 2018
 
-● Soutien au recrutement de chargés de développement de l’EAC
+- Soutien au recrutement de chargés de développement de l’EAC
 
 Au titre du PLF 2018, les mesures nouvelles permettront de renforcer de façon significative les actions de formation mais aussi d’accompagner le développement des nouvelles conventions avec les collectivités territoriales par le soutien au recrutement de chargés de développement de l’EAC, en priorité dans les zones déficitaires.
 
-● Renforcement du soutien aux services éducatifs des institutions labellisées (tous secteurs culturels)
+- Renforcement du soutien aux services éducatifs des institutions labellisées (tous secteurs culturels)
 
 Au niveau central, le soutien à la formation et au développement des ressources documentaires correspond au soutien à des associations ou des fédérations nationales qui œuvrent pour le développement des programmes d’éducation artistique et culturelle partenariaux en milieu scolaire, extra-scolaire et universitaire. Ces crédits financent des opérations transversales telles que l’organisation de colloques, la création d’outils et de ressources propres à faciliter et enrichir le travail les acteurs sur l’ensemble du territoire. Ces crédits permettent également de financer des actions de formation, essentielles à une mobilisation accrue des acteurs du monde culturel et à la qualité de l’EAC sur l’ensemble du territoire national. Cet enjeu central inclut la formation initiale et continue de l’ensemble des acteurs de l'éducation artistique et culturelle : enseignants, artistes, médiateurs, animateurs, etc.
 
 <!-- p. 243 -->
 <!-- entete-page: PLF 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 243 -->
 
-● Soutien à la formation conjointe des acteurs
+- Soutien à la formation conjointe des acteurs
 
 Au niveau déconcentré, les directions régionales des affaires culturelles soutiennent les formations conjointes d’acteurs (professionnels de la culture et de l’éducation, futurs professionnels en formation au sein d’établissements d’enseignement supérieur culture), par le biais notamment des financements apportés aux centres de formation de musiciens intervenants (CFMI) qui délivrent le diplôme universitaire de musicien intervenant (DUMI). Les moyens mobilisés à l’échelon déconcentré contribuent également à la mise en œuvre de partenariats avec les Écoles supérieures du professorat pour former les futurs enseignants au projet d’EAC ainsi qu’au développement de modules de formation à destination des futurs professionnels de la culture.
 
-● Soutien à la réalisation d’outils pédagogiques et de ressources numériques
+- Soutien à la réalisation d’outils pédagogiques et de ressources numériques
 
 Le ministère accorde des aides à la réalisation d’outils pédagogiques, à la conception de ressources numériques susceptibles d’intégrer le site internet Histoire des arts (www.histoiredesarts.fr), l’achat de droits permettant la diffusion d’œuvres en milieu éducatif, ainsi que les pôles de ressources pour l'éducation artistique et culturelle (PREAC). Ces pôles ont une mission de constitution et de diffusion de ressources ainsi que de conception et de mise en œuvre de formations initiales et continues.
 
 ### Axe 5 : renforcer les partenariats avec l’ensemble des acteurs et pour tous les âges : 23 M€, dont 11 M€ de mesures nouvelles
 
-● Généralisation les volets EAC des conventions de développement culturel dans les territoires déficitaires
+- Généralisation les volets EAC des conventions de développement culturel dans les territoires déficitaires
 
 Cette action visera la poursuite des conventionnements avec les collectivités territoriales avec l’objectif de mettre en place 100 nouvelles conventions.
 
-● Soutien aux projets innovants d'irrigation artistique et culturelle
+- Soutien aux projets innovants d'irrigation artistique et culturelle
 
 Ce soutien permet de répondre aux enjeux d'éloignements géographique ou symbolique de l’offre culturelle dans tous les secteurs disciplinaires pour les enfants et les jeunes en zones rurales isolées, dans les quartiers relevant de la politique de la ville et dans les Outre mers. Cette action est à mener à travers le conventionnement avec les institutions culturelles et les collectivités territoriales, avec l'objectif de favoriser, au service de l'EAC, la mobilité des artistes, des œuvres et des jeunes publics
 
-● Mise en place d'un plan en faveur de la petite enfance
+- Mise en place d'un plan en faveur de la petite enfance
 
 Ce plan favorise le soutien aux projets culturels dans les Établissements d’accueil des jeunes enfants (EAJE) avec la branche famille du ministère des solidarités et de la santé et le développement à la maternelle, en zone déficitaire, de l’éveil artistique pluridisciplinaire dans la continuité des actions développées dans les différents lieux de la petite enfance (lien entre pré-scolarisation et scolarisation)
 
-● Mise en place d'un plan en faveur des jeunes publics spécifiques (jeunes sous mains de justice, hospitalisés, en situation de handicap, etc.)
+- Mise en place d'un plan en faveur des jeunes publics spécifiques (jeunes sous mains de justice, hospitalisés, en situation de handicap, etc.)
 
 ### Axe n° 6 : faire aboutir le parcours d’EAC par l’acquisition du Pass’Culture (5 M€ en AE=CP)
 
@@ -8807,7 +8810,7 @@ La mise en place de ce dispositif fera l’objet d’une montée en charge progr
 
 Dans le cadre de l’objectif de généralisation de l’accès à la culture, le ministère poursuivra son action en direction des territoires et des populations qui demeurent éloignées de l’offre culturelle.
 
-● Politiques en faveur des publics en situation spécifique (projet à dominante adulte) : 4 M€ en AE=CP
+- Politiques en faveur des publics en situation spécifique (projet à dominante adulte) : 4 M€ en AE=CP
 
 Ces dispositifs concernent les personnes en situation de handicap, les personnes placées sous-main de justice et les personnes hospitalisées.
 
@@ -8830,7 +8833,7 @@ Dans le domaine de la santé, plusieurs DRAC mettent en place des appels à proj
 
 Les jumelages sont encouragés entre les établissements hospitaliers et les équipements culturels (musées, centres d’art, conservatoire, bibliothèque...).  Ces actions peuvent également se dérouler dans les structures relevant du domaine médico-social comme les instituts médico-éducatifs ou les établissements d’aide aux personnes âgées (EHPAD).
 
-● Politique territoriale et cohésion sociale : 44,54 M€ en AE=CP
+- Politique territoriale et cohésion sociale : 44,54 M€ en AE=CP
 
 Actions en faveur des populations en territoires politique de la ville et ruraux :
 
@@ -8871,7 +8874,7 @@ L’ensemble de ces structures nationales ont vu leur convention pluriannuelle d
 
 Enfin, considérant le tourisme culturel tant comme vecteur de démocratisation culturelle que facteur d’attractivité des territoires, le ministère en fait une de ses priorités. Une nouvelle convention-cadre interministérielle entre le ministère de la Culture et les ministères en charge du Tourisme visant à soutenir et promouvoir la filière du tourisme culturel en France sera signée. L’un des principaux objectifs de ce partenariat est d’accroître les synergies entre les deux mondes professionnels de la culture et du tourisme.  Il permettra grâce à la mobilisation de crédits centraux et déconcentrés d’accompagner la structuration de nouvelles filières touristiques, de développer et structurer l'offre de tourisme culturel dans les territoires ultramarins et les territoires ruraux et de renforcer les liens entre tourisme culturel et tourisme social et solidaire (via le partenariat avec l'UNAT, Union nationale des associations de tourisme et de plein air).
 
-● L’encadrement et le développement des pratiques artistiques en amateur : 4,5 M€ en AE=CP
+- L’encadrement et le développement des pratiques artistiques en amateur : 4,5 M€ en AE=CP
 
 En administration centrale, ces crédits (1,3 M€ en AE=CP) sont destinés :
 
@@ -8894,11 +8897,11 @@ Ces crédits financent notamment :
 <!-- p. 247 -->
 <!-- entete-page: PLF 2018 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 247 -->
 
-● Soutien aux échanges et à la diffusion des cultures de l’Outre-mer : 0,30 M€ en AE=CP
+- Soutien aux échanges et à la diffusion des cultures de l’Outre-mer : 0,30 M€ en AE=CP
 
 Le ministère de la Culture finance, à partie égale avec le ministère chargé des Outre-Mer, le fonds d’aide aux échanges artistiques et culturels pour l’Outre-mer (FEAC). Ce fonds a pour objectif de favoriser la circulation des œuvres et des artistes et de développer les échanges artistiques et culturels entre l’Outre-mer et la métropole, l’Europe et les pays situés dans leur environnement régional (Amérique latine, Caraïbes, Océan Indien et Pacifique sud).
 
-● Soutien à la transition et à l’innovation numériques : 4 M€ en AE=CP
+- Soutien à la transition et à l’innovation numériques : 4 M€ en AE=CP
 
 ### Numérisation : 1 M€ en AE=CP
 

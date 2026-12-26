@@ -102,8 +102,6 @@ errata: []
   - ANNEXES — p. 79
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 
 ## Synthèse
@@ -154,8 +152,6 @@ principalement portée par le programme 110. Les mécanismes de reports de trés
 Cette tension intervient alors que la trajectoire d’APD a déjà été fragilisée. Les écarts entre programmation pluriannuelle, budgétisation initiale et exécution se sont fortement creusés. L’objectif de 0,7 % du revenu national brut (RNB), initialement visé pour 2025, a été reporté à 2030 par le comité interministériel de la coopération internationale et du développement (CICID) de juillet 2023. La loi de programmation des finances publiques (LPFP) 2023-2027 fixait un plafond de 6,4 Md€ en CP pour 2025, très supérieur aux crédits votés en LFI (4,4 Md€) et à l’exécution constatée, traduisant un décrochage qui excède les seuls ajustements infra-annuels. Dans le même temps, la doctrine de « partenariats internationaux » densifie les priorités (concentration des dons, objectifs sectoriels, redevabilité, soutien à l’Ukraine)
 
 L’écart entre les objectifs affichés, la programmation et les moyens effectivement mobilisables en CP s’accroît, tandis que les engagements multilatéraux demeurent structurellement rigides. Dans un cadre budgétaire contraint et instable, une révision explicite des objectifs et/ou des scénarios de priorisation devient difficilement évitable.
-
-⁂
 
 En définitive, l’exercice 2025 marque un changement d’échelle : la mission Aide publique au développement ne se trouve plus seulement confrontée à un ralentissement, mais à une contraction qui, combinée à la rigidité des engagements, accroît les risques de tensions de soutenabilité et d’instabilité de mise en œuvre. La crédibilité de la politique d’APD suppose désormais une clarification explicite des priorités et de la trajectoire, fondée sur une lecture consolidée des engagements et sur une programmation réaliste des crédits de paiement, seule à même de concilier les ambitions affichées avec les contraintes de finances publiques.
 
@@ -245,8 +241,6 @@ INTRODUCTION
 Dépenses de fonctionnement Dépenses d'intervention Dépenses d'opérations financières
 
 Source : Cour des comptes d’après données Chorus * La mission ne comprend plus de dépenses de personnels, les crédits de T2 du programme 209 ayant été transférés au programme 105.
-
-•
 
 <!-- p. 15 -->
 
@@ -393,8 +387,6 @@ En 2025, dans un contexte de nouvelle baisse de crédits, la provision pour cris
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-⁂
-
 En définitive, l’exercice 2025 confirme que la budgétisation de la mission APD est de plus en plus dominée par la recherche d’un équilibre entre engagements pluriannuels et soutenabilité en CP, dans un contexte de baisse des moyens et de recomposition interne. L’amélioration de la lisibilité permise en 2024 par l’extension de l’AE≠CP sur certaines lignes du programme 209 ne peut plus être appréciée isolément à ce niveau en 2025, du fait du transfert des fonds verticaux vers le programme 384. L’analyse de l’exécution devra, en conséquence, être conduite à périmètre constant et à l’échelle consolidée des programmes 110, 209 et 384, en documentant les restes à payer ou à verser et les calendriers de reconstitution, afin de sécuriser la soutenabilité et la prévisibilité de la contribution française aux dispositifs multilatéraux et de préserver, autant que possible, les marges de réponse aux crises.
 
 ### II - La gestion des crédits et sa régularité
@@ -499,8 +491,6 @@ Le programme 110 a subi 241,1 M€ d’annulations en AE et 64,1 M€ en CP, soi
 - LFG du 8 décembre 2025 : 105,7 M€ en AE et 19,1 M€ en CP.
 
 Ces annulations ont été opérées principalement sur des crédits gelés (réserve et surgels), la DG Trésor indiquant qu’environ 58 % de la réserve AE (en comptabilisant le surgel de 100 M€) et 54 % de la réserve CP ont été annulés.
-
-⁂
 
 Sur l’ensemble de la mission, les annulations en début de gestion se sont élevées à 371 M€ en AE et 153 M€ en CP, dont 129,9 M€ en AE et 88,8 M€ en CP pour le programme 209, soit 35 % des annulations en AE et 58 % en CP. Le programme 110 a supporté le solde (65 % en AE et 42 % en CP).
 
@@ -1565,8 +1555,6 @@ Cette régulation s’est traduite, d’une part, par le décret n° 2025-374 du
 Dans le même temps, la mission conserve des postes relativement « protégés » par leur nature : le programme 365 (renforcement des fonds propres de l’AFD) demeure doté en LFI 2025 de 145,0 M€ en AE = CP, tandis que le programme 370 (restitution des biens mal acquis) est doté de 32,0 M€ en AE et 0,0 M€ en CP. Enfin, la réorganisation de maquette intervenue à compter du 1er janvier 2025, avec le regroupement des crédits de personnel concourant au programme 209 sur le programme 105 (action 08), modifie la lecture des arbitrages internes au programme 209, désormais composé quasi exclusivement de dépenses d’intervention.
 
 Les efforts de meilleur ciblage de l’APD ont permis de préserver les engagements internationaux formels de la France, tout en adaptant les dépenses aux nouvelles contraintes budgétaires. Toutefois, la pression budgétaire sur l’APD devrait encore s’intensifier en 2026 et en 2027, et nécessitera la poursuite de ces efforts.
-
-•
 
 <!-- p. 67 -->
 

@@ -439,8 +439,6 @@ Source : Cour des comptes, d’après données d’exécution hors titre 2 des c
 
 La fongibilité infra-annuelle entre fonds de concours et crédits budgétaires a été de nouveau mobilisée, par exemple pour couvrir des dépenses devant être soutenues en fonds de concours par l’AFITF, l’Agence n’étant pas en mesure de le faire à ce moment-là, faute de recettes suffisantes. Une alerte avait été faite par le CBCM en 2018 (cf. NEB précédente). La pratique a été réduite cette année, une partie des recettes de la TICPE ayant été versée plus tôt. La Cour invite le MTES à cesser cette pratique.
 
-⁂
-
 La gestion infra-annuelle des crédits de la mission s’est encore améliorée par rapport à 2018.
 
 Les programmes de la mission ont globalement fait bon usage de l’auto-assurance face à des aléas divers.
@@ -1534,9 +1532,7 @@ Sur la période 2008-2019, les dépenses fiscales de la mission ont toujours ét
 
 - la création, en 2015, du taux réduit de taxe intérieure de consommation sur la fourniture d'électricité (TICFE) pour l'électricité consommée par les transports collectifs ferroviaires et routiers, dont le coût s’élève à 198 M€ en 2019 ;
 
-- l’évolution du coût du crédit d’impôt développement durable
-
-(CIDD), devenu crédit d’impôt pour la transition énergétique (CITE), dont le coût a évolué de 2 100 M€ en 2008 à 1 135 M€ en 2019, avec un pic à 2 763 M€ en 2009 et un creux à 619 M€ en 2014 (fin du CIDD) ;
+- l’évolution du coût du crédit d’impôt développement durable (CIDD), devenu crédit d’impôt pour la transition énergétique (CITE), dont le coût a évolué de 2 100 M€ en 2008 à 1 135 M€ en 2019, avec un pic à 2 763 M€ en 2009 et un creux à 619 M€ en 2014 (fin du CIDD) ;
 
 - la création, en 2013, du tarif réduit de taxe intérieure de consommation pour les produits énergétiques utilisés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS84, dont le coût est passé de 13 M€ en 2014 à 903 M€ en 2019.
 

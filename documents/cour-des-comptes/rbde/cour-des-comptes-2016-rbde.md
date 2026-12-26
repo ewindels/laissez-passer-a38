@@ -31,8 +31,6 @@ errata: []
 
 ##### Mai 2017
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Le budget de l'État en 2016 Résultats et gestion – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -112,8 +110,6 @@ Annexes ........................................................................
 
 Réponse du ministre de l’action  et des comptes publics ........................211
 
-•
-
 <!-- p. 7 -->
 <!-- pied-page: Le budget de l'État en 2016 Résultats et gestion – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -149,8 +145,6 @@ La contradiction implique que toutes les constatations et
 appréciations ressortant d’un contrôle, d’une enquête ou de vérifications, de même que toutes les observations et recommandations formulées ensuite, sont systématiquement soumises aux responsables des administrations ou organismes concernés ; elles ne peuvent être rendues définitives qu’après prise en comptes des réponses reçues et, s’il y a lieu, après audition des responsables concernés. La publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses accompagnent le texte de la Cour.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle, enquête ou vérification est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme tous les projets ultérieurs d’observations et de recommandations, provisoires et définitifs, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats, dont l’un assure le rôle de contre-rapporteur, chargé notamment de veiller à la qualité des travaux. Le contenu des projets de publication est défini, et leur élaboration est suivie, par le comité du rapport public et des programmes, constitué du Premier président, du Procureur général et des présidents de chambre de la Cour, dont l’un exerce la fonction de rapporteur général. Enfin, les projets de rapport sont soumis, pour adoption, à la chambre du conseil, en formation plénière, où siègent, sous la présidence du Premier président et en présence du Procureur général, les présidents de chambre de la Cour, les conseillers maîtres et les conseillers maîtres en service extraordinaire. Ne prennent pas part aux délibérations des formations collégiales, quelles qu’elles soient, les magistrats tenus de s’abstenir en raison des fonctions qu’ils exercent ou ont exercées, ou pour tout autre motif déontologique.
-
-⁂
 
 Le rapport de la Cour des comptes sur le budget de l’État, ainsi que les analyses par mission et par programme, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Le rapport est également diffusé par La documentation française.
 
@@ -317,8 +311,6 @@ Dans l’hypothèse où la remontée des taux amorcée fin 2016 se poursuivrait 
 20
 
 COUR DES COMPTES
-
-⁂
 
 L’exercice 2016 apparaît comme une occasion manquée. Le contexte propice que constituaient la baisse de la charge de la dette et la forte réduction des prélèvements sur recettes a été insuffisamment mis à profit pour progresser dans le rétablissement des finances de l’État. À l’inverse, cet exercice se caractérise par l’émergence de facteurs d’accélération durable de la dépense qui sont susceptibles de compromettre à court et à moyen terme le retour à l’équilibre des comptes.
 
@@ -573,8 +565,6 @@ Le compte d’avances aux collectivités territoriales affiche un excédent éle
 
 Hors opération avec l’AFD, le compte Prêts à des États étrangers enregistre un déficit de 95 M€, inférieur de 363 M€ à la LFI, principalement en raison du report de l’annulation de la dette de la Somalie et du Zimbabwe dans le cadre du Club de Paris (- 181 M€) et du décalage de la mise en œuvre de certains contrats commerciaux à l’exportation (- 109 M€).
 
-⁂
-
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 <!-- pied-page: Le budget de l'État en 2016 Résultats et gestion – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -764,8 +754,6 @@ LES RÉSULTATS 39
 ###### Graphique n° 9 : solde primaire constaté et solde primaire stabilisant (2000-2016, en % du PIB)
 
 Source : Cour des comptes (données : AFT, direction du budget et Insee)
-
-⁂
 
 La réduction affichée du déficit budgétaire de l’État par rapport à 2015 (- 1,5 Md€) contraste avec son augmentation en comptabilité nationale (+ 2,5 Md€) et en comptabilité générale (+ 7,7 Md€, hors charges financières nettes). Sur moyenne période, aucune de ces trois comptabilités ne permet de constater d’amélioration sensible des finances de l’État depuis 2013, et le déficit reste beaucoup trop élevé pour stabiliser le poids de la dette dans le PIB.
 
@@ -1098,8 +1086,6 @@ c) Des décaissements étalés jusqu’en 2025 pour les PIA 1 et 2
 Les deux premiers PIA représentent un montant de 34 Md€ de crédits disponibles, y compris les intérêts des dotations non consommables. 16,7 Md€ ont été décaissés à fin 2016. Les restes à payer (extrabudgétaires) des deux premiers PIA représentaient donc 17,3 Md€ à cette date. Les dépenses correspondantes seront réalisées par les opérateurs des deux programmes jusqu’en 2025.
 
 Le 21 juin 2016, les pouvoirs publics ont de plus annoncé un troisième PIA d’un montant de 10 Md€. Celui-ci doit être inscrit sur le budget général par tranche annuelle d’AE de 2 Md€. La première a été mise en place par la LFI 2017. Les premiers décaissements interviendront en 201818.
-
-⁂
 
 La tenue des objectifs budgétaires pour 2017 est rendue plus compliquée par l’augmentation sensible des reports de charges.
 
@@ -2024,8 +2010,6 @@ Les années 2015 et 2016 marquent un retour à une élasticité positive, proche
 
 Au total, après une forte augmentation entre 2011 et 2013 (+ 29 Md€), le niveau des recettes fiscales s’est stabilisé : le montant encaissé en 2016 (284,1 M€) est équivalent à celui de 2013 en euros courants (+ 0,1 Md€).
 
-⁂
-
 L’année 2016 a été marquée par des recettes fiscales inférieures aux prévisions (- 3,8 M€) en raison d’une évolution spontanée moins importante que prévue en LFI. Cette sous-exécution est particulièrement marquée pour l’impôt sur les sociétés, en raison d’un bénéfice fiscal 2015 des entreprises très inférieur à la prévision. L’élasticité des recettes au PIB est néanmoins restée proche de l’unité, comme en 2015.
 
 Ceci conduit de nouveau la Cour à recommander de présenter, dans l’annexe Voies et Moyens du projet de loi de finances, d’une part, les méthodes et le processus de prévision des recettes pour les principaux impôts en précisant, impôt par impôt, les hypothèses d’élasticité et de bases taxables et, d’autre part, des analyses approfondies des écarts entre prévision et exécution des recettes fiscales.
@@ -2151,8 +2135,6 @@ Le résultat du fonds d’épargne est en hausse de 263 M€. Ce bon résultat s
 
 Le prélèvement sur le fonds d’épargne reste toutefois inférieur à son niveau moyen avant la crise financière, du fait de la mise en place d’un cadre prudentiel adapté, mais aussi de l’érosion de sa performance financière particulièrement affectée par le contexte de taux bas.
 
-⁂
-
 Les recettes non fiscales sont en progression sensible en 2016, à la fois par rapport à la LFI et à 2015, en dépit d’une baisse des dividendes versés en numéraire. Ceci résulte d’une augmentation très forte des autres recettes non fiscales qui tient pour l’essentiel à des facteurs non pérennes.
 
 ## II - Des prélèvements sur recettes en forte baisse par rapport en 2015 et inférieurs aux prévisions
@@ -2263,8 +2245,6 @@ D’autres mesures favorables aux collectivités monteront en charge au cours de
 
 LES RECETTES 93
 
-⁂
-
 Au total, l’ensemble des transferts financiers de l’État aux collectivités locales diminue de 1,2 Md€ entre 2015 et 2016. Cette diminution sensiblement plus faible que celle de l’enveloppe normée résulte des effets conjugués de l’augmentation de la fiscalité transférée - versée en contrepartie de compétences transférées - et des contreparties de dégrèvements d’impôts locaux.
 
 #### B - Une nouvelle baisse du PSR au profit de l’Union européenne en 2016, des incertitudes au-delà
@@ -2364,8 +2344,6 @@ Ces prévisions ne prennent pas en compte les conséquences des négociations po
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 <!-- pied-page: Le budget de l'État en 2016 Résultats et gestion – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-⁂
 
 En 2016, la réduction des PSR au profit des collectivités territoriales prévue par la LPFP 2014-2019 a été réalisée, même si l’objectif a été révisé à la baisse pour 2017. Elle s’est accompagnée d’une économie de constatation sur le fonds de compensation de la TVA (FCTVA).
 
@@ -2599,8 +2577,6 @@ Ainsi, le crédit d’impôt recherche (CIR) (5,4 Md€) n’a jamais fait l’o
 Les dépenses fiscales sont par ailleurs formellement incluses dans le champ des revues de dépenses instaurées par l’article 22 de la LPFP pour 2014-2019, mais sans aucun objectif en termes de nombre de dépenses fiscales à examiner chaque année. En 2016, une revue de dépenses a examiné les dispositifs associés aux zones franches d’activité (ZFA) outre-mer, qui représentent un enjeu de 90 M€. La mission a estimé qu’il pourrait être envisagé de proroger le dispositif, tout en en réexaminant les modalités et en réorientant les contreparties vers des actions de formation adaptées.
 
 La Cour recommande de relancer un programme ambitieux d’évaluation des dépenses fiscales dans le cadre de la prochaine programmation pluriannuelle.
-
-⁂
 
 L’exercice 2016 constitue une étape supplémentaire dans le desserrement progressif des contraintes sur l’évolution des dépenses fiscales. Après une stabilisation entre 2010 et 2013, la montée en charge du CICE a provoqué une forte augmentation en 2014 et 2015 qui était cependant pratiquement concentrée sur ce seul dispositif. L’exercice 2016 enregistre, au contraire, une pause dans l’augmentation du CICE, mais une reprise de l’augmentation des autres dépenses fiscales, signant l’échec des instruments actuels de maîtrise de ces dépenses.
 
@@ -3336,8 +3312,6 @@ Enfin, les CAP et FNP de la mission ont augmenté de 374 M€, dont 256 M€ cor
 
 La forte diminution affichée de dépenses de la mission Agriculture, alimentation et affaires rurales entre 2015 et 2016 masque ainsi en fait une dynamique des dépenses orientée à la hausse.
 
-⁂
-
 Derrière des résultats apparemment satisfaisants, la dynamique réelle des dépenses de l’État est restée forte en 2016. En effet, la dépense a été contenue au prix de reports de charges et de contournements de la charte de budgétisation, et non réellement maîtrisée en s’appuyant sur des économies structurelles fondées sur des choix explicites de politiques publiques.
 
 <!-- p. 136 -->
@@ -3721,8 +3695,6 @@ Les missions Défense et Sécurités représentent l’essentiel de cette augmen
 Ce dynamisme des dépenses d’investissement est confirmé par l’accroissement des factures non parvenues (+ 0,3 Md€), sensible notamment pour les missions Défense et Recherche et enseignement supérieur.
 
 Enfin, les dépenses de cette catégorie ont aussi été réduites par quelques contournements de la charte de budgétisation (pour 0,2 Md€). Le plus significatif est le financement d’investissements routiers sous la maîtrise d’ouvrage de l’État par les concessionnaires d’autoroutes en contrepartie de la prolongation de leurs concessions (« plan de relance autoroutier » : 100 M€ en 2016).
-
-⁂
 
 La dépense n’a été contenue en 2016 qu’au prix d’une augmentation des charges à payer et des factures non parvenues ainsi que de nombreux contournements de la charte de budgétisation. L’exercice laisse de plus apparaître des points de tension qui subsisteront en 2017. Le plus important est l’accélération de la croissance des dépenses de personnel qui marque une véritable rupture de tendance qu’il sera difficile d’inverser à court terme, compte tenu notamment des effets différés du protocole PPCR. L’augmentation des dépenses de la politique de l’emploi dans le cadre d’un plan reposant sur des engagements pluriannuels avec les régions et l’accroissement des investissements des missions Défense et Sécurités s’inscrivent également dans une perspective de moyen terme.
 

@@ -98,8 +98,6 @@ errata: []
   - ANNEXES — p. 91
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -116,8 +114,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier, pour exercice de leur droit de réponse, aux ministres, directeurs d’administration centrale ou chefs de service intéressés (selon les cas) et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Leurs réponses sont présentées en annexe du rapport publié par la Cour.
-
-⁂
 
 L’évaluation des politiques publiques est une des missions de la Cour aux termes de l’article 47-2 de la Constitution, qui dispose « qu’elle assiste le Parlement et le Gouvernement » notamment « dans l’évaluation des politiques publiques ». Le code des juridictions financières (article L.111-13) en précise les modalités et fixe également les conditions dans lesquelles les présidents de l’Assemblée nationale et du Sénat peuvent saisir la Cour d’une demande d’évaluation (L. 132-6). Dans ses évaluations, la Cour s’attache principalement à apprécier les résultats de la politique publique examinée au regard des objectifs poursuivis (efficacité) et des moyens mis en œuvre (efficience).
 
@@ -158,13 +154,9 @@ d’entreprises n’étaient pas enregistrées dans les bases de la DGFiP en tan
 
 Par ailleurs, le Conseil supérieur du notariat a réalisé auprès d’un échantillon de notaires une enquête sur les pactes Dutreil reçus dans leurs études, ce qui a fourni des informations qualitatives permettant d’enrichir l’évaluation.
 
-⁂
-
 Le projet de rapport provisoire a été délibéré le 26 juin 2025 par la première chambre, présidée par Mme Camby et composée de MM. Barbé, Boudy, Giannesini, Blondy, Mme Lignot-Leloup, M. Vareille, Mme Bacache-Beauvallet, MM. Gobelet, Vareille et Mme Rosenwald, ainsi que, en tant que rapporteurs, M. Von Lennep, conseiller maître, Mme Chaffard, conseillère référendaire, M. Trouvé, vérificateur, et en tant que contre-rapporteure, Mme Bouzanne des Mazery, conseillère maître.
 
 Il a été examiné et approuvé, le 6 octobre 2025, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général, Mme Camby, M. Bertucci, M. Meddah, Mme Mercereau, M. Cazé, présidentes et présidents de chambre de la Cour, M. Fulachier, président de section, représentant M. Lejeune, M. Oseredczuk, président de section, représentant Mme Thibault, M. Albertini, M. Strassel, Mme Mouysset, Mme Daussin-Charpantier et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -371,8 +363,6 @@ Après un premier chapitre consacré à la place des entreprises familiales dans
 (chapitre II)
 
 - Quel est le montant de la dépense fiscale associée au pacte Dutreil ? (chapitre III) - Quels sont les effets économiques du pacte Dutreil ? (chapitre IV) - Le dispositif fiscal est-il bien conçu au regard de ses objectifs ? (chapitre V)
-
-•
 
 4https://www.ipp.eu/publication/limpact-economique-des-transmissions-dentreprises-realisees-avec-un-pacte-dutreil/
 
@@ -1083,8 +1073,6 @@ Le nombre de transmissions recensées par la DGFiP est en augmentation au cours 
 La médiane de l’actif transmis par donataire est de 0,4 M€, et sa moyenne de 1,8 M€ du fait d’une concentration marquée sur les donataires du dernier décile, qui représente 75 % de l’actif transmis.
 
 Les entreprises concernées sont assez représentatives de l’économie française : de la petite entreprise au grand groupe international, de l’agriculture à l’industrie, du transport au commerce et aux hôtels-cafés restaurants. L’ensemble des entreprises transmises sous pacte Dutreil emploie en moyenne, sur la période 2018-2024, 523 000 salariés, dont plus de la moitié sont employés par des groupes de plus de 5 000 salariés en France. Le commerce est sur-représenté, avec 44 % de la valeur ajoutée et 35 % de l’emploi. Les entreprises industrielles, souvent décrites comme la cible prioritaire du dispositif, ne représentent que 13 % des transmissions, 21 % de la valeur ajoutée et 23 % de l’emploi.
-
-•
 
 <!-- p. 53 -->
 <!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

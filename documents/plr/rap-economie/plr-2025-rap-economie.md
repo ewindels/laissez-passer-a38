@@ -202,7 +202,7 @@ Au niveau local, la direction générale des entreprises (DGE), en lien avec ses
 
 ##### Au niveau international, dans le cadre de la dynamique de réforme structurelle de l’État et de ses opérateurs, une réflexion a été engagée sur l’optimisation des réseaux internationaux d’accompagnement des entreprises. b/ Une aide au financement et à l’innovation
 
-##### • Financement des entreprises
+##### Financement des entreprises
 
 La direction générale du Trésor (DG Trésor), en lien avec la Banque publique d’investissement (Bpifrance), a poursuivi en 2025 son action en faveur de l’accès des entreprises au financement. Grâce à la mobilisation de dispositifs de garanties publiques, ces interventions ont contribué à sécuriser les financements bancaires et à faciliter l’accès au crédit pour les entreprises. Ce soutien a notamment permis de favoriser la poursuite de projets d’innovation et de transfert technologique.
 
@@ -211,13 +211,13 @@ La direction générale du Trésor (DG Trésor), en lien avec la Banque publique
 
 La DG Trésor a également poursuivi en 2025 ses missions d’élaboration et de mise en œuvre de la régulation des institutions financières, des entreprises et intermédiaires d’assurance, ainsi que de la politique de régulation de l’épargne, de l’investissement et de la politique de financement des entreprises et du logement. Chargée de la mise en œuvre de la politique en matière d’économie sociale, solidaire et responsable (ESSR), la DG Trésor a apporté des financements, sous forme de subventions, visant au développement de l’ESSR et au soutien à l’investissement à impact social (IIS).
 
-##### • Soutien à l’innovation et à l’entrepreneuriat
+##### Soutien à l’innovation et à l’entrepreneuriat
 
 La DGE a poursuivi le renforcement de l’écosystème d’innovation français, notamment à travers les actions de la Mission French Tech. Le programme French Tech Next40/120, destiné à accompagner les start-ups françaises à fort potentiel de croissance, a en outre été reconduit. Il s’inscrit aux côtés du dispositif French Tech 2030, créé en 2023 afin d’accompagner les entreprises innovantes contribuant aux grandes priorités technologiques et industrielles du plan France 2030.
 
 Le soutien à l’innovation repose également sur les pôles de compétitivité, relabellisés dans le cadre de la phase V (2023-2026). Ces structures rassemblent entreprises, centres de recherche et organismes de formation autour de projets collaboratifs innovants. Dans ce cadre, des conventions annuelles de transfert des crédits d’animation ont été signées avec les régions, l’État demeurant garant de la délivrance et de la qualité du label « pôle de compétitivité ».
 
-##### • Promotion de la diffusion de l’information économique
+##### Promotion de la diffusion de l’information économique
 
 L’Institut national de la statistique et des études économiques a contribué à renforcer sa mission d’éducation sur le fonctionnement des enjeux économiques et sociaux. D’une part, l’Institut a poursuivi la modernisation de la production statistique et de son système d’information, notamment par le développement d’outils d’analyse statistique open source et de solutions de datascience. D’autre part, il a également renforcé ses actions de communication, de manière à toucher des publics diversifiés. Cette dynamique s’est traduite par la poursuite de la modernisation du site internet, l’enrichissement de l’offre thématique et le développement de la présence sur les réseaux sociaux. L’expérimentation de nouvelles rencontres citoyennes a aussi contribué à renforcer le dialogue avec le public sur le rôle des statistiques publiques dans la vie quotidienne.
 
@@ -775,9 +775,7 @@ Modalités de calcul :
 
 Pour l’ensemble des prêts garantis octroyés une année donnée, deux indicateurs sont ici calculés :
 
-- L’effet de levier des dispositifs de garantie rapporte les montants garantis par Bpifrance au montant correspondant de dotation immobilisé
-
-sur les fonds de garantie (estimé grâce aux coefficients multiplicateurs des fonds) ;
+- L’effet de levier des dispositifs de garantie rapporte les montants garantis par Bpifrance au montant correspondant de dotation immobilisé sur les fonds de garantie (estimé grâce aux coefficients multiplicateurs des fonds) ;
 
 - L’effet d’entraînement des dispositifs de garantie rapporte le montant total des prêts garantis par Bpifrance (y compris la part non couverte par la garantie) au montant couvert par la garantie sur ces mêmes prêts.
 
@@ -1864,11 +1862,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 1 450 714 608 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3888,11 +3882,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 641 579 896 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4956,11 +4946,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 46 766 087 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5031,13 +5017,16 @@ La consommation figurant dans Chorus s’élève à 10,5 M€ en AE et à 10,1 M
 
 CRÉDITS RELATIFS AU RECENSEMENT DE LA POPULATION (5,0 M€ en AE et 5,3 M€ en CP) : Les dépenses relatives au recensement de la population comprennent :
 
-· 1,6 M€ en AE et 1,7 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ; · 2,0 M€ en AE et 2,1 M€ en CP pour les frais de déplacement répartis en 1,1 M€ en AE et 1,2 M€ en CP de dépenses de location de véhicules et 0,9 M€ en AE et en CP d’indemnités de déplacement des superviseurs ;
+- 1,6 M€ en AE et 1,7 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ;
+- 2,0 M€ en AE et 2,1 M€ en CP pour les frais de déplacement répartis en 1,1 M€ en AE et 1,2 M€ en CP de dépenses de location de véhicules et 0,9 M€ en AE et en CP d’indemnités de déplacement des superviseurs ;
 
-· 1,4 M€ en AE et 1,5 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication). DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (5,5 M€ en AE et 4,8 M€ en CP) :
+- 1,4 M€ en AE et 1,5 M€ en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication). DÉPENSES DE FONCTIONNEMENT ET D’INFORMATIQUE HORS RECENSEMENT (5,5 M€ en AE et 4,8 M€ en CP) :
 
 Les dépenses concernant les autres activités relatives à cette action, telles que l’élaboration de l’indice des prix à la consommation, la gestion du fichier électoral, de celui de l’état-civil et du répertoire des entreprises et établissements (SIRENE) ou la diffusion de l’information statistique, se ventilent comme suit : · 0,5 M€ en AE et CP pour l’affranchissement et les prestations d’impression ;
 
-· 0,7 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ; · 4,0 M€ en AE et 3,5 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels, téléphonie…) ; · 0,3 M€ en AE et 0,1 M€ en CP de dépenses diverses (mobilier, fournitures, formation, communication).
+- 0,7 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ;
+- 4,0 M€ en AE et 3,5 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels, téléphonie…) ;
+- 0,3 M€ en AE et 0,1 M€ en CP de dépenses diverses (mobilier, fournitures, formation, communication).
 
 <!-- p. 139 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
@@ -5177,9 +5166,11 @@ Ces dépenses correspondent aux frais généraux liés à la réalisation des en
 
 Les dépenses de fonctionnement de cette action, soit 4,0 M€ en AE et 4,6 M€ en CP comprennent essentiellement :
 
-· 0,3 M€ en AE et CP pour les frais d’affranchissement ; · 0,3 M€ en AE et en CP pour l’impression et la documentation ; · 2,1 M€ en AE et en CP pour les frais de déplacement des enquêteurs (y compris la location de véhicules) ;
+- 0,3 M€ en AE et CP pour les frais d’affranchissement ;
+- 0,3 M€ en AE et en CP pour l’impression et la documentation ;
+- 2,1 M€ en AE et en CP pour les frais de déplacement des enquêteurs (y compris la location de véhicules) ;
 
-· 0,7 M€ en AE et 1, 2 M€ en CP pour les dépenses informatiques et études ; . 0,6 M€ en AE et 0,7 M€ en CP pour les dépenses diverses, comprenant notamment des frais de communication et de formation.
+- 0,7 M€ en AE et 1, 2 M€ en CP pour les dépenses informatiques et études ; . 0,6 M€ en AE et 0,7 M€ en CP pour les dépenses diverses, comprenant notamment des frais de communication et de formation.
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT
 
@@ -6279,11 +6270,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 12 370 658 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6909,11 +6896,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

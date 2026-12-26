@@ -251,9 +251,7 @@ La performance énergétique de la France peut être évaluée par deux paramèt
 
 ### OBJECTIF 3 : Contribuer de manière efficiente à une meilleure maîtrise de la consommation d’énergie
 
-- INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats) - INDICATEUR 3.2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie
-
-(ADEME) en matière d’utilisation rationnelle de l’énergie (énergie économisée grâce aux programmes de l’ADEME relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapportée au coût de ces programmes)
+- INDICATEUR 3.1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats) - INDICATEUR 3.2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) en matière d’utilisation rationnelle de l’énergie (énergie économisée grâce aux programmes de l’ADEME relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapportée au coût de ces programmes)
 
 ### OBJECTIF 4 : Développer l’usage des énergies renouvelables
 

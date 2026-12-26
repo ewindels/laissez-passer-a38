@@ -644,15 +644,11 @@ Le plafond des emplois autorisés du programme 167 en 2012 s’élève à 1 587 
 
 - des suppressions d’emplois à hauteur de -148 ETPT dont -110 ETPT au titre de l’extension en année pleine des suppressions réalisées en 2011 et -38 ETPT au titre des suppressions d’emplois 2012 ;
 
-- des transferts à destination des programmes de la mission "Défense" pour un solde de -378 ETPT
-
-(-378 sorties).
+- des transferts à destination des programmes de la mission "Défense" pour un solde de -378 ETPT (-378 sorties).
 
 A ce titre, les principaux transferts concernent :
 
-- le complément du transfert effectué au LFI 2011 au profit des groupements de soutien des bases de défense
-
-(-60 ETPT au profit du programme 178) ;
+- le complément du transfert effectué au LFI 2011 au profit des groupements de soutien des bases de défense (-60 ETPT au profit du programme 178) ;
 
 - le transfert au bureau central d'archives administratives militaires des personnels en charge de la gestion des archives de la DSN (-287 ETPT au profit du programme 212) ;
 
@@ -3378,9 +3374,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. Les effectifs sous plafond évoluent en 2012 du fait :
 
-- de la poursuite de l’effort de rationalisation de l’office prévue dans son contrat d’objectifs et de moyens 2009-2013
-
-(-44 emplois) ;
+- de la poursuite de l’effort de rationalisation de l’office prévue dans son contrat d’objectifs et de moyens 2009-2013 (-44 emplois) ;
 
 - de la poursuite de l’externalisation de l’entretien des nécropoles et hauts lieux de mémoire (-10 emplois).
 

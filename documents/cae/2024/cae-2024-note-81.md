@@ -31,11 +31,11 @@ D’importants moyens ont donc été mobilisés ces dernières années pour cont
 
 #### Cette Note se donne donc plusieurs objectifs :
 
-#### • estimer la contribution de la rénovation des loge-ments à l’atteinte des objectifs climatiques ;
+- estimer la contribution de la rénovation des loge-ments à l’atteinte des objectifs climatiques ;
 
-#### • définir le périmètre de l’action publique en matière de rénovation des logements privés ;
+- définir le périmètre de l’action publique en matière de rénovation des logements privés ;
 
-#### • expertiser les instruments de politiques publiques à l’aune des enjeux environnementaux et de justice sociale.
+- expertiser les instruments de politiques publiques à l’aune des enjeux environnementaux et de justice sociale.
 
 #### À partir d’une modélisation fine du parc des logements, il apparaît qu’en raison des nombreuses barrières à l’inves-
 
@@ -77,7 +77,7 @@ Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note
 
 ment important de la rénovation des logements, inciter les ménages à faire cet unique geste conduirait non seulement à des économies d’énergie plus limitées pour les ménages, mais poserait également des risques spécifiques :
 
-#### • sur le climat : les gains carbone sont moins élevés à long terme que dans un logement également isolé, et ne per-mettent pas d’atteindre les objectifs de décarbonation ;
+- sur le climat : les gains carbone sont moins élevés à long terme que dans un logement également isolé, et ne per-mettent pas d’atteindre les objectifs de décarbonation ;
 
 - sur le système électrique : à l’échelle nationale, la moindre économie de consommation d’énergie fait peser un risque important sur le système électrique, et l’instal-lation généralisée de PAC sans isolation est incompatible avec les scénarios RTE sur l’avenir du système électrique6 ;
 

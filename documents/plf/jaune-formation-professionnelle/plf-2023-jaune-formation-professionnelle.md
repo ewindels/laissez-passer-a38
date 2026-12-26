@@ -218,13 +218,13 @@ Ces mesures ont permis de maintenir le dynamisme du développement de l’appren
 
 Le Premier ministre a présenté le 25 septembre 2017 un grand plan d’investissement ayant vocation à mobiliser 57 Mds € sur la durée du quinquennat. Un des objectifs de ce plan est de rehausser le niveau d’emploi en édifiant une société de compétences : à cet effet, 15 Mds €, dont 13,8 Mds € portés par la mission Travail et Emploi, financent des actions visant à développer les compétences vers les demandeurs d’emploi faiblement qualifiés et des jeunes sans qualification. Sur le champ de la mission Travail et Emploi, ce plan d’investissement dans les compétences (PIC) est d’une part axé sur la formation et l’accompagnement des demandeurs d’emploi faiblement qualifiés (parcours de formation mêlant actions de formations et séquences d’accompagnement avant, pendant et après la formation pour réduire les ruptures et cheminer vers la qualification, actions de préparation aux dispositifs d’alternance, tests de positionnement, parcours intégrés déployés sous forme d’appels à projets compétitifs), d’autre part axé vers l’accélération de la transformation du système de formation professionnelle (nouvelles pratiques d’achat public, simplifications administratives, investissement dans les systèmes d’information, les outils d’évaluation, l’appui à la transformation des branches professionnelles pour l’adaptation de leurs référentiels de compétences, etc.). Ce plan vise un effet structurel prononcé en s’appuyant sur les leviers suivants :
 
-• Une exigence sur les publics : le financement de l’État est réorienté vers ceux qui ont le plus de difficulté sur le marché du travail, les demandeurs d’emploi peu ou pas qualifiés ;
+- Une exigence sur les publics : le financement de l’État est réorienté vers ceux qui ont le plus de difficulté sur le marché du travail, les demandeurs d’emploi peu ou pas qualifiés ;
 
-• Une exigence sur le contenu, avec d’une part un accent sur les formations longues et les formations certifiantes, qui garantissent plus durablement l’accès à l’emploi que les formations courtes, et d’autre part une meilleure prise en compte du numérique et de la digitalisation des activités professionnelles par l’appareil de formation, tant du point de vue du contenu des formations proposées que de celui des modalités d’apprentissage développées ;
+- Une exigence sur le contenu, avec d’une part un accent sur les formations longues et les formations certifiantes, qui garantissent plus durablement l’accès à l’emploi que les formations courtes, et d’autre part une meilleure prise en compte du numérique et de la digitalisation des activités professionnelles par l’appareil de formation, tant du point de vue du contenu des formations proposées que de celui des modalités d’apprentissage développées ;
 
-• Une attention portée à l’accompagnement des publics ciblés, demandeurs d’emploi et jeunes, avant, pendant et après leur formation ;
+- Une attention portée à l’accompagnement des publics ciblés, demandeurs d’emploi et jeunes, avant, pendant et après leur formation ;
 
-• Une vision pluriannuelle avec les collectivités régionales, à travers les Pactes régionaux et ultramarins d’investissement dans les compétences.
+- Une vision pluriannuelle avec les collectivités régionales, à travers les Pactes régionaux et ultramarins d’investissement dans les compétences.
 
 Après une année d’amorçage, le plan est entré dans un régime de croisière en 2019 avec le déploiement de la trentaine de programmes définie dans ce cadre. Toutefois, la crise sanitaire persistante a freiné l’ensemble des initiatives. Pour autant, les objectifs ambitieux de formation ont été maintenus pour entretenir l’employabilité des chômeurs au moment du retour de la croissance. Dans ce cadre, la DGEFP a conduit durant l’année 2021, un intense travail de déploiement des mesures exceptionnelles prévues dans les Plans de relance et notamment un effort complémentaire de 100 000 formations qualifiantes à destination des jeunes de 16 à 29 ans, orientées vers les métiers d’avenir, et une priorisation sectorielle plus affirmée et alignée sur les priorités du Plan de relance des formations portées par les Pactes régionaux d’investissement dans les compétences. 1.5 Les acteurs au niveau national 1.5.1 L’Etat maintient son investissement massif pour faire face aux besoins nés des crises
 
@@ -239,28 +239,28 @@ Dès 2017, l’Etat avait nettement augmenté son effort pour la formation des d
 
 Créé par la loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018, et mis en place le 1 er janvier 2019, France compétences a pour mission d’assurer le financement, la régulation, le contrôle et l’évaluation du système de la formation professionnelle et de l’apprentissage. Son action promeut le développement des compétences, l’acquisition de certifications ainsi qu’une égalité d’accès à la formation professionnelle de l’ensemble des actifs. France compétences est chargé de répartir l’ensemble des fonds mutualisés de la formation professionnelle et de l’alternance entre les différents financeurs des dispositifs. Pour une régulation efficiente de la formation professionnelle et de l’apprentissage, France compétences a la charge de réguler et d’harmoniser les coûts, les règles de prise en charge et la qualité des actions de formation financées par les opérateurs publics. À ce titre, des avis et recommandations sont émis, notamment, sur la base des informations transmises par les financeurs et prestataires de formation. France compétences doit également garantir la pertinence des certifications et leur adéquation avec les besoins de l’économie. Elle effectue un travail d’enregistrement, de mise à jour et de lisibilité des certifications inscrites au Répertoire national des certifications professionnelles (RNCP) et au Répertoire spécifique des certifications et des habilitations (RSCH). France compétences organise et finance le CEP dont tout actif peut bénéficier gratuitement pour s’orienter et construire un projet professionnel pour l’ensemble des actifs occupés (hors agents publics). L’établissement a sélectionné pour cela des opérateurs régionaux via un marché public qui a été lancé le 5 avril 2019. L’essentiel des opérateurs ont été retenus au cours du dernier trimestre 2019, ce qui a leur permis d’être pleinement opérationnel au 1er janvier 2020. Par ailleurs, France compétences assure, au niveau national et dans les territoires, un travail de coordination entre acteurs, notamment par un suivi des contrats de plan régionaux de développement des formations et de l’orientation professionnelles (CPRDFOP). Dans le cadre de la Convention d’Objectifs et de Performance (COP) 2020-2022 conclue avec l’Etat, France compétences a assuré la répartition annuelle de l’ensemble de ses ressources budgétaires auprès des différents opérateurs (opérateurs de compétences, caisse des dépôts et consignations, associations de transitions professionnelles, régions, …), tout en remplissant son rôle de péréquation inter branches. France compétences a par ailleurs assuré son rôle de régulateur à différents niveaux :
 
-• Lancement des campagnes de détermination des niveaux de prise en charge des contrats d’apprentissage en lien avec les branches avec pour objectif la convergence de coûts ;
+- Lancement des campagnes de détermination des niveaux de prise en charge des contrats d’apprentissage en lien avec les branches avec pour objectif la convergence de coûts ;
 
-• Constitution d’une base de données des coûts des contrats d’apprentissage à partir de la remontée des données de la comptabilité analytique des centres de formation d’apprentis (CFA) ;
+- Constitution d’une base de données des coûts des contrats d’apprentissage à partir de la remontée des données de la comptabilité analytique des centres de formation d’apprentis (CFA) ;
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2023 Formation professionnelle 15 -->
 
 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
-• Rationalisation du Répertoire National des Certifications Professionnelles et renouvellement du Répertoire Spécifique pour avoir des certifications professionnelles plus en phase avec les besoins économiques ;
+- Rationalisation du Répertoire National des Certifications Professionnelles et renouvellement du Répertoire Spécifique pour avoir des certifications professionnelles plus en phase avec les besoins économiques ;
 
-• Harmonisation des règles de prise en charge pratiques par les associations de transitions professionnelles et instauration d’un SI unique ;
+- Harmonisation des règles de prise en charge pratiques par les associations de transitions professionnelles et instauration d’un SI unique ;
 
-• Sélection des opérateurs privés du conseil en évolution professionnelle (CEP) des actifs occupés, promotion et animation du dispositif et du réseau.
+- Sélection des opérateurs privés du conseil en évolution professionnelle (CEP) des actifs occupés, promotion et animation du dispositif et du réseau.
 
 France compétences a assuré la conduite d’études et des travaux de mutualisation permettant aux acteurs de la formation de prendre des décisions éclairées :
 
-• Elaboration d’une grande bibliothèque des observatoires prospectifs des métiers et des qualifications ;
+- Elaboration d’une grande bibliothèque des observatoires prospectifs des métiers et des qualifications ;
 
-• Production d’un guide méthodologique sur le rapport d’utilisation des fonds ;
+- Production d’un guide méthodologique sur le rapport d’utilisation des fonds ;
 
-• Réalisation d’enquêtes flash, par exemple, de satisfaction de l’offre de service des OPCO auprès des entreprises qui sera prochainement publiée.
+- Réalisation d’enquêtes flash, par exemple, de satisfaction de l’offre de service des OPCO auprès des entreprises qui sera prochainement publiée.
 
 Enfin, France compétences a rempli sa mission en participant activement aux travaux de transfert de la collecte des contributions des entreprises aux URSAFF et à la MSA, collecte effective depuis janvier 2022 qui doit être répartie par l’établissement public aux différents opérateurs. 1.5.3 Les OPCO 11 opérateurs de compétences (OPCO) ont été agréés par arrêtés du 29 mars 2019 à la suite des accords de désignation des branches professionnelles et à la fusion de 20 OPCA-OCTA, dans une logique de cohérence et de pertinence économique de leurs champs d’intervention. 2020 a été la première année d’installation pleine et entière des OPCO avec toutes leurs missions, notamment de financement des contrats d’apprentissage, mission qui est venue s’ajouter à celles relatives au financement du plan de développement des compétences dans les entreprises de moins de 50 salariés, au financement des contrats de professionnalisation et de reconversion et promotion par l’alternance. Les OPCO assurent par ailleurs un service de proximité pour les TPE PME, et ont un rôle en matière d’appui technique pour l’élaboration des politiques d’alternance et des certifications professionnelles. Durant la crise et la période de confinement, ces organismes paritaires sont parvenus à assurer la continuité de leur service tout en achevant leur transformation interne. Depuis 2020, ils sont également des partenaires clés de la gestion du FNE Formation, par délégation de l’Etat via des partenariats stratégiques. Ces partenariats ont été renouvelés en 2021 (plan de relance) et en 2022 (plan compétences). En 2021, les OPCO ont financé la formation de plus de 5 millions de stagiaires pour environ 13 Mds€, tous dispositifs et sources de financement confondus. Les OPCO continueront bien évidemment à jouer un rôle dans le déploiement des actions de sécurisation des parcours professionnels notamment avec la sensibilisation des entreprises sur les enjeux liés au développement durable et leur accompagnement dans leurs projets d'adaptation à la transition écologique.
 
@@ -331,15 +331,16 @@ LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES
 
 Le Premier ministre a présenté le 25 septembre 2017 un grand plan d’investissement ayant vocation à mobiliser 57 Mds€ sur la durée du quinquennat. Le ministère chargé du travail porte la partie du Grand Plan d’investissement dite « plan d’investissement dans les compétences » (PIC) qui vise à favoriser l’insertion dans l’emploi des jeunes et le retour des demandeurs d’emploi sur le marché du travail en rehaussant le niveau de qualification. Doté de 13,8 Mds€ sur la période 2018-2022, le PIC doit permettre de former et d’accompagner deux millions de jeunes et demandeurs d’emploi supplémentaires, tout en accélérant, par l’investissement, la transformation du système de formation professionnelle continue.
 
-•
-
 Le Plan d’investissement dans les compétences traduit la volonté nouvelle du gouvernement dans l’action publique en matière d’investissement dans le capital humain. Partant du constat que les compétences constituent le déterminant essentiel à la fois de la compétitivité des entreprises et de la sécurisation des parcours des actifs, dans un contexte de forte transformation des métiers, il poursuit trois objectifs :
 
-• Démultiplier et intensifier les parcours de formation vers l’emploi ciblés sur les personnes vulnérables rencontrant des difficultés d’accès à un emploi (jeunes ni en emploi, ni en formation, demandeurs d’emploi peu qualifiés) ; • Répondre aux besoins de compétences de l’économie (évolution, nouvelles compétences dans le numérique et la transition écologique…) ; • Transformer notre façon de former et d’acquérir des compétences : moderniser et digitaliser la formation, pour la rendre plus accessible, lutter contre la fracture numérique
+- Démultiplier et intensifier les parcours de formation vers l’emploi ciblés sur les personnes vulnérables rencontrant des difficultés d’accès à un emploi (jeunes ni en emploi, ni en formation, demandeurs d’emploi peu qualifiés) ;
+- Répondre aux besoins de compétences de l’économie (évolution, nouvelles compétences dans le numérique et la transition écologique…) ;
+- Transformer notre façon de former et d’acquérir des compétences : moderniser et digitaliser la formation, pour la rendre plus accessible, lutter contre la fracture numérique
 
 Le déploiement du PIC répond à de nouvelles logiques d’intervention :
 
-• Une logique de contractualisation sur objectifs ; • Une logique d’expérimentations par appels à projets ; Une exigence d’évaluation embarquée de tous les programmes (budget de 18 M€ sanctuarisé sur les 5 ans, mise en place d’un comité scientifique indépendant).
+- Une logique de contractualisation sur objectifs ;
+- Une logique d’expérimentations par appels à projets ; Une exigence d’évaluation embarquée de tous les programmes (budget de 18 M€ sanctuarisé sur les 5 ans, mise en place d’un comité scientifique indépendant).
 
 Le PIC est cofinancé par l’État et le fonds de concours de France compétences (abondé par contribution des entreprises) à travers un financement dédié prévu par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Une partie importante de sa mise en œuvre est confiée aux conseils régionaux, compétents en matière de formation professionnelle des jeunes et des demandeurs d’emplois. Des programmes nationaux ainsi que des appels à projet visant à soutenir des démarches innovantes complètent ces interventions.
 
@@ -368,7 +369,7 @@ Les préparations opérationnelles à l’emploi collectives (POEC) qui proposen
 
 A cela, il faut ajouter le programme « hébergement, orientation, parcours vers l’emploi des réfugiés » (HOPE), qui oriente ces personnes vers les métiers en tension (POEC, contrat de professionnalisation)
 
-• « Valoriser son image professionnelle » (VSI) qui permet à un bénéficiaire de travailler la dimension du savoir-être professionnel dans sa démarche d’accès à l’emploi (notamment pour réussir ses entretiens professionnels), de lui permettre de mieux connaître, de développer et/ou valoriser ses propres savoir-être professionnels et in fine, d’être d’évoluer avec aisance en milieu professionnel.
+- « Valoriser son image professionnelle » (VSI) qui permet à un bénéficiaire de travailler la dimension du savoir-être professionnel dans sa démarche d’accès à l’emploi (notamment pour réussir ses entretiens professionnels), de lui permettre de mieux connaître, de développer et/ou valoriser ses propres savoir-être professionnels et in fine, d’être d’évoluer avec aisance en milieu professionnel.
 
 84 M€ en autorisations d’engagement seront également déployés au titre du plan de réduction des tensions de recrutement sur le volet demandeurs d’emploi de longue durée (DELD). Ces crédits financeront des actions de POEI et d’AFEST (action de formation en situation de travail) ciblées vers le public DELD.
 
@@ -564,13 +565,13 @@ Enfin, l’exonération de cotisations salariales dont bénéficiaient les appre
 
 Les sources de financements et les dispositifs de la formation professionnelle sont nombreux et ne dépendent pas seulement de la loi de finances. Les autres acteurs participant au paysage de la formation professionnelle sont notamment :
 
-• Pôle emploi pour la formation des demandeurs d’emploi. La condition est d’être inscrit à Pôle emploi et d’avoir validé son projet de formation avec un conseiller Pôle emploi ;
+- Pôle emploi pour la formation des demandeurs d’emploi. La condition est d’être inscrit à Pôle emploi et d’avoir validé son projet de formation avec un conseiller Pôle emploi ;
 
-• Le Conseil Régional pour la formation des personnes qui ne sont pas indemnisées par Pôle emploi ;
+- Le Conseil Régional pour la formation des personnes qui ne sont pas indemnisées par Pôle emploi ;
 
-• L’Agefiph pour la formation des travailleurs handicapés. Pôle emploi et la Région peuvent également être financeurs ;
+- L’Agefiph pour la formation des travailleurs handicapés. Pôle emploi et la Région peuvent également être financeurs ;
 
-• Le Conseil Régional, via les Missions Locales pour la formation des jeunes de moins de 25 ans. Pôle emploi peut également être financeur si la personne est demandeur d’emploi.
+- Le Conseil Régional, via les Missions Locales pour la formation des jeunes de moins de 25 ans. Pôle emploi peut également être financeur si la personne est demandeur d’emploi.
 
 ###### Collectivité locale
 
@@ -595,7 +596,11 @@ Pôle emploi participe également au financement des demandeurs d’emploi dans 
 
 Instance centrale de gouvernance et de financement de la formation professionnelle et de l’apprentissage, France compétences a remplacé les instances de gouvernance nationales (Copanef, Cnefop) et absorbé le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de certification professionnelle (CNCP). France compétences assure la répartition et le versement des fonds mutualisés de la formation professionnelle et de l’alternance :
 
-• aux opérateurs de compétences (OPCO) pour le financement des contrats d’apprentissage, de professionnalisation et de reconversion ou promotion par alternance (Pro-A) et pour l’aide au développement des compétences au bénéfice des entreprises de moins de 50 salariés ; • aux Régions pour le financement des centres de formation des apprentis (CFA) et pour des besoins d’aménagement du territoire et de développement économique ; • à la Caisse des dépôts et consignations, pour le financement du compte personnel de formation (CPF) ; • aux Association Transitions Pro pour le financement des projets de transition professionnelle ; • à l’État pour la formation des demandeurs d’emploi.
+- aux opérateurs de compétences (OPCO) pour le financement des contrats d’apprentissage, de professionnalisation et de reconversion ou promotion par alternance (Pro-A) et pour l’aide au développement des compétences au bénéfice des entreprises de moins de 50 salariés ;
+- aux Régions pour le financement des centres de formation des apprentis (CFA) et pour des besoins d’aménagement du territoire et de développement économique ;
+- à la Caisse des dépôts et consignations, pour le financement du compte personnel de formation (CPF) ;
+- aux Association Transitions Pro pour le financement des projets de transition professionnelle ;
+- à l’État pour la formation des demandeurs d’emploi.
 
 Elle organise et finance le Conseil en évolution professionnelle (CEP) à destination des actifs occupés, hors agents publics. Enfin, elle assure la veille, l’observation et la transparence des coûts et des règles des niveaux de prise en charge en matière de formation professionnelle.
 
@@ -1758,7 +1763,7 @@ Cette convention d’objectifs et de performance a été signée entre le minist
 
 1) Le développement de l’accompagnement des actifs occupés dans leur évolution professionnelle, notamment via le conseil en évolution professionnelle financé par l’établissement ;
 
-✔ Indicateurs / Jalons : 1. Progression annuelle de la mobilisation par les actifs occupés du CEP délivrés par les opérateurs sélectionnés par France compétences (148 842 actifs occupés ont bénéficié du CEP en 2021, soit 18 823 de plus que l’objectif initial, soit une progression annuelle de 47,7%) ; 2. Taux de satisfaction des usagers du CEP (91% pour la prestation de niveau 1 en 2021) ; 3. Ediction en 2021 d’une recommandation complémentaire de France compétences sur les règles, priorités et modalités de prise en charge des financements alloués au titre des projets de transition professionnelle et suivi de ces recommandations. 2) L’amélioration de l’identification des besoins en compétences des entreprises, notamment en animant les travaux des observatoires des branches ;
+- Indicateurs / Jalons : 1. Progression annuelle de la mobilisation par les actifs occupés du CEP délivrés par les opérateurs sélectionnés par France compétences (148 842 actifs occupés ont bénéficié du CEP en 2021, soit 18 823 de plus que l’objectif initial, soit une progression annuelle de 47,7%) ; 2. Taux de satisfaction des usagers du CEP (91% pour la prestation de niveau 1 en 2021) ; 3. Ediction en 2021 d’une recommandation complémentaire de France compétences sur les règles, priorités et modalités de prise en charge des financements alloués au titre des projets de transition professionnelle et suivi de ces recommandations. 2) L’amélioration de l’identification des besoins en compétences des entreprises, notamment en animant les travaux des observatoires des branches ;
 
 Indicateurs / Jalons : 4. Un événement avec les observatoires de branches au travers de 3 webinaires en janvier 2021 regroupant plus de 200 participants ; 5. Réaliser une « enquête flash » auprès d’entreprises s’agissant de leurs attentes à l’égard de l’offre de services des OPCO et leur niveau de satisfaction, la collecte des données de l'enquête Formation Employeurs conjointe DARES-CEREQ-France compétences, portant sur l'année 2020, a été finalisée fin 2021. Elle permettra d'exploiter les réponses sur la satisfaction de 15 000 entreprises sur l'offre de services à l'égard de leurs OPCO avec une présentation des premiers résultats au cours du premier trimestre 2022.
 
@@ -2539,7 +2544,7 @@ Ce sont, dès lors, des règles d’alimentation en données d’Agora par les d
 
 L’UNEDIC contribue financièrement à l’accès des demandeurs d’emploi à la formation selon deux modalités : la prise en charge du revenu de remplacement des demandeurs d’emploi indemnisés (AREF) et la contribution au budget de Pôle emploi.
 
-###### • L'aide au retour à l'emploi-formation (AREF)
+###### L'aide au retour à l'emploi-formation (AREF)
 
 Au cours de l’année 2021, le nombre moyen de bénéficiaires de l’AREF était de 135 225, soit 5 % des demandeurs d’emploi indemnisés (contre respectivement 108 208 et 3,8 % en 2020).
 
@@ -3601,9 +3606,9 @@ Opérateur de l’Etat, l’EPIDE se voit appliquer un plafond autorisé d’emp
 
 En 2023, le PLF 2023 prévoit un maintien de la subvention pour charges de service public (SCSP) au niveau de la LFI 2022 et un effort substantiel pour soutenir l’investissement de l’EPIDE. Ainsi, l’établissement bénéficiera de 116,7 M€ de SCSP (dont 77,8 M€ du P102 et 38,9 M€ du P147) et de 2,05 M€ en autorisations d’engagement et 11,7 M€ en crédits de paiement de subvention pour charges d’investissement du P102, dont :
 
-#### • 2,05 M€ en AE=CP pour les travaux de mise aux normes accessibilité des centres ;
+- 2,05 M€ en AE=CP pour les travaux de mise aux normes accessibilité des centres ;
 
-#### • 9,7 M€ en CP uniquement pour le projet immobilier financé sur des crédits du Plan d’investissement dans les compétences relatif à l’ouverture d’un centre en Seine Saint-Denis.
+- 9,7 M€ en CP uniquement pour le projet immobilier financé sur des crédits du Plan d’investissement dans les compétences relatif à l’ouverture d’un centre en Seine Saint-Denis.
 
 #### 1.1.4.3. « Déclic pour l’action ».
 
@@ -4002,7 +4007,9 @@ Mise en œuvre du dispositif Pro-A par OPCO au titre de l'année 2022 (au 02/09/
 
 Le nombre de parcours Pro-A a progressé sous l’effet combiné de trois dynamiques :
 
-• En premier lieu, les Pro-A effectuées dans le cadre du plan de relance bénéficient de modalités de financement par les opérateurs de compétences plus favorables que les Pro-A de droit commun. • En second lieu, au 1er septembre 2022, 134 accords de branche en matière de reconversion ou promotion par alternance ont été étendus permettant ainsi le déploiement du dispositif dans les entreprises appartenant à ces branches.  Par ailleurs, 20 accords sont en cours d’extension. • En dernier lieu, les parcours sont de plus en plus nombreux car les partenaires sociaux, les salariés et les employeurs commencent à réellement s’approprier ce dispositif encore récent.
+- En premier lieu, les Pro-A effectuées dans le cadre du plan de relance bénéficient de modalités de financement par les opérateurs de compétences plus favorables que les Pro-A de droit commun.
+- En second lieu, au 1er septembre 2022, 134 accords de branche en matière de reconversion ou promotion par alternance ont été étendus permettant ainsi le déploiement du dispositif dans les entreprises appartenant à ces branches. Par ailleurs, 20 accords sont en cours d’extension.
+- En dernier lieu, les parcours sont de plus en plus nombreux car les partenaires sociaux, les salariés et les employeurs commencent à réellement s’approprier ce dispositif encore récent.
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 130 -->
@@ -4705,7 +4712,8 @@ L'établissement est parvenu à maintenir des évènements de grande envergure e
 | • | les rendez-vous de la DGFIP au cours desquels plus de 11 000 agents territoriaux ont pu prendre connaissance des réformes de fonds intéressant les finances publiques locales, du nouveau référentiel comptable M57 au compte financier unique, |
 <!-- /tableau -->
 
-• les Rencontres territoriales de la santé publique, co-construites avec le réseau national des Centres de planification et d’éducation familiale, avec pour thème « Santé sexuelle, planification familiale et éducation : histoire, actualité… et demain ? » a rassemblé 1 359 participants ; • l’édition 2021 des Rencontres nationales de l’ingénierie territoriale (RNIT), programmées les 4 et 5 mai sur le thème « Les transitions numériques au cœur des politiques publiques territoriales durables » ont rassemblé 1 300 participants lors de 2 conférences plénières et 27 ateliers développés tout à distance ;
+- les Rencontres territoriales de la santé publique, co-construites avec le réseau national des Centres de planification et d’éducation familiale, avec pour thème « Santé sexuelle, planification familiale et éducation : histoire, actualité… et demain ? » a rassemblé 1 359 participants ;
+- l’édition 2021 des Rencontres nationales de l’ingénierie territoriale (RNIT), programmées les 4 et 5 mai sur le thème « Les transitions numériques au cœur des politiques publiques territoriales durables » ont rassemblé 1 300 participants lors de 2 conférences plénières et 27 ateliers développés tout à distance ;
 
 <!-- tableau id=p149-t374 pages=149 -->
 |  |  |
@@ -5091,7 +5099,8 @@ A fin juin 2022, plus de 9 000 DELD ont pu bénéficier de cette aide depuis no
 
 Le Plan permet à la fois d’augmenter le nombre de ces formations et d’en simplifier le recours pour les entreprises :
 
-• Le recours à ces formations est simplifié : dématérialisation des demandes, amélioration de la prise en charge, assouplissement des durées de formation. • La formation a lieu en situation de travail (AFEST) à chaque fois que cela est possible, ce qui permet aux deux parties, entreprise et demandeur d’emploi, de profiter de la période formative pour confirmer l’intérêt d’une embauche postérieure et garantit à l’employeur une formation tournée vers ses enjeux. Pour accompagner cette ambition, un marché AFEST innovant est mis en place par Pôle emploi avec des démarrages de formation qui seront mis en œuvre dès septembre 2022 et un objectif de 4 200 entrées sous cette forme.
+- Le recours à ces formations est simplifié : dématérialisation des demandes, amélioration de la prise en charge, assouplissement des durées de formation.
+- La formation a lieu en situation de travail (AFEST) à chaque fois que cela est possible, ce qui permet aux deux parties, entreprise et demandeur d’emploi, de profiter de la période formative pour confirmer l’intérêt d’une embauche postérieure et garantit à l’employeur une formation tournée vers ses enjeux. Pour accompagner cette ambition, un marché AFEST innovant est mis en place par Pôle emploi avec des démarrages de formation qui seront mis en œuvre dès septembre 2022 et un objectif de 4 200 entrées sous cette forme.
 
 <!-- p. 164 -->
 <!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 164 -->
@@ -5129,7 +5138,7 @@ Les montants des prestations versées de 2016 à 2021 sont les suivants :
 
 ###### 1.5.2.2. La rémunération pendant la formation
 
-• La rémunération des demandeurs d’emploi indemnisés
+- La rémunération des demandeurs d’emploi indemnisés
 
 ###### L'aide au retour à l'emploi-formation (AREF)
 
@@ -5147,7 +5156,7 @@ Au cours de l’année 2021, le nombre moyen de bénéficiaires de l’ASS – F
 
 Le montant des prestations versées par Pôle emploi en 2021 au titre de l’ASS-F s’élève à 23,9 M€ (contre 20,8 M€ en 2020).
 
-• La rémunération des demandeurs d’emploi non indemnisés
+- La rémunération des demandeurs d’emploi non indemnisés
 
 Il existe le Régime public de rémunération des demandeurs d’emploi en formation (RFPE) qui permet à des chômeurs non-indemnisés mais inscrits à Pôle Emploi de percevoir une rémunération versée par Pôle Emploi pendant une formation. La condition principale est que la formation doit être conventionnée par Pôle Emploi (dans le cadre d’une AIF, une POE, une AFPR ou une AFC).
 
@@ -5160,7 +5169,11 @@ Le RPS est exclusif du bénéfice de l'assurance chômage et concerne donc les d
 
 Depuis le 1er mai 2021, le montant de la RPS est revalorisé et le barème simplifié :
 
-• 200 € pour les jeunes de 16 à 18 ans (mineurs) ; • 500 € pour les jeunes de 18 à 25 ans révolus ; • 685 € pour tous les stagiaires de plus de 25 ans ; • 685 € pour les personnes veuves, divorcées, séparées, abandonnées ou célibataires et qui assument seules la charge effective et permanente d'un ou plusieurs enfants résidant en France ainsi que les femmes seules en état de grossesse ayant effectué la déclaration de grossesse et les examens prénataux prévus par la loi âgées de moins de 26 ans, les mères de famille ayant eu trois enfants, âgées de moins de 26 ans, et les femmes divorcées, veuves, séparées judiciairement depuis moins de trois ans, âgées de moins de 26 ans ; • 685€ pour les travailleurs handicapés en recherche d’emploi qui n’ont pas exercé d’activité dans les 24 mois précédents et les jeunes handicapés à la recherche d'un premier emploi.
+- 200 € pour les jeunes de 16 à 18 ans (mineurs) ;
+- 500 € pour les jeunes de 18 à 25 ans révolus ;
+- 685 € pour tous les stagiaires de plus de 25 ans ;
+- 685 € pour les personnes veuves, divorcées, séparées, abandonnées ou célibataires et qui assument seules la charge effective et permanente d'un ou plusieurs enfants résidant en France ainsi que les femmes seules en état de grossesse ayant effectué la déclaration de grossesse et les examens prénataux prévus par la loi âgées de moins de 26 ans, les mères de famille ayant eu trois enfants, âgées de moins de 26 ans, et les femmes divorcées, veuves, séparées judiciairement depuis moins de trois ans, âgées de moins de 26 ans ;
+- 685€ pour les travailleurs handicapés en recherche d’emploi qui n’ont pas exercé d’activité dans les 24 mois précédents et les jeunes handicapés à la recherche d'un premier emploi.
 
 En complément des dispositions adoptées au travers les précédents décrets et afin de prendre en compte de manière pérenne l’évolution du taux de l’inflation. Le décret n°2022-477 paru le 4 avril 2022, précise que la rémunération des stagiaires de la formation professionnelle sera, à compter de 2023, revalorisée chaque année en fonction de l’évolution moyenne annuelle des prix à la consommation, hors tabac.
 
@@ -5564,7 +5577,7 @@ Dans les résultats présentés par la suite, seules sont considérés les certi
 
 Les titres délivrés par les chambres consulaires, les organismes de formation privés et les Commissions paritaires nationales de l’emploi (CPNE) ne sont donc pas couverts par cette analyse.
 
-• Un nombre de candidats à la VAE orienté à la hausse en 2021 après la crise sanitaire de 2020, mais qui s’inscrit sur une tendance baissière sur la dernière décennie
+- Un nombre de candidats à la VAE orienté à la hausse en 2021 après la crise sanitaire de 2020, mais qui s’inscrit sur une tendance baissière sur la dernière décennie
 
 En 2021, on compte plus de 50 000 candidats jugés recevables pour l’obtention d’un diplôme ou d’un titre délivré par l’État (hors MESR) via la VAE, soit +31 % par rapport à 2020 et -8 % par rapport à 2019 (Graphique 1, Tableau 1). Près de 31 000 candidats se sont présentés devant un jury de VAE39, soit une hausse de 14 % par rapport à 2020. Parmi ces derniers, un peu plus de 18 000 candidats ont obtenu la certification visée (validation totale) (+12 % par rapport à 2020), soit un taux de réussite de 59 %. Cette évolution peut s’expliquer par les difficultés d’accès à la VAE pendant la crise sanitaire : certains candidats n’ayant pas pu entamer ou poursuivre les démarches en 2020, auraient repris celles-ci en 2021.
 
@@ -5609,7 +5622,7 @@ Source : ministères certificateurs – traitement Dares.
 
 Champ : candidats recevables, présentés et reçus à une certification délivrée par un ministère hors ministère de la Culture– traitement Dares.
 
-• Une hausse surtout portée par les deux principaux pourvoyeurs de VAE, le ministère chargé de la Santé et des Affaires Sociales et celui de l’Éducation nationale
+- Une hausse surtout portée par les deux principaux pourvoyeurs de VAE, le ministère chargé de la Santé et des Affaires Sociales et celui de l’Éducation nationale
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 181 -->
@@ -5720,7 +5733,7 @@ Taux de validation totale Taux de validation partielle
 
 Source : ministères certificateurs– traitement Dares Champ : candidats présentés à un jury de VAE pour une certification délivrée par un ministère hors MESR.
 
-• Une répartition des candidats reçus concentrée dans trois régions
+- Une répartition des candidats reçus concentrée dans trois régions
 
 En 2020, le nombre de candidats reçus a diminué de façon homogène dans l’ensemble des régions. En 2021, ce même nombre a augmenté dans la quasi-totalité des régions, à l’exception de la Bourgogne-Franche-Comté et de la Bretagne.
 
@@ -5755,7 +5768,7 @@ Source : ministères certificateurs– traitement Dares. Champ : candidats pr�
 <!-- p. 183 -->
 <!-- entete-page: PLF 2023 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 183 -->
 
-• Des certifications de niveau plus élevé
+- Des certifications de niveau plus élevé
 
 En moyenne sur l’ensemble des ministères, les candidats visent principalement des certifications de niveau CAP-BEP (36 % en 2021) et de niveau bac+2 (34 %). Au cours des dix dernières années, la proportion de candidats présentés pour un CAP, un BEP ou un titre de niveau équivalent a diminué en faveur des certifications de niveau supérieur au bac. Le même scénario est observé pour l’évolution du nombre de candidats reçus.
 
@@ -6075,7 +6088,7 @@ La crise sanitaire a modifié durablement l’organisation du travail et l’off
 <!-- p. 191 -->
 <!-- entete-page: PLF 2023 LES ORGANISMES DE FORMATION Formation professionnelle 191 -->
 
-• Entrées en formation et heures de formation dispensées :
+- Entrées en formation et heures de formation dispensées :
 
 Après une baisse significative en 2020, le nombre d’actifs entrés en formation remonte en 2021 : 99 915 actifs sont entrés en formation (+21 % par rapport à 2020), dont 61 364 demandeurs d’emploi (+7 %), 36 935 salariés (+54 %) et 1 616 stagiaires non-affectés.
 
@@ -6225,14 +6238,14 @@ Les objectifs du contrôle de la formation professionnelle n’ont pas été fon
 
 Cette compétence de contrôle induit d’autres activités :
 
-• Les services déconcentrés (services régionaux de contrôle – voir §1.2 ci-dessous) assurent le traitement et le suivi des déclarations des organismes de formation : 25 548 demandes de nouveaux organismes ont été traitées en 2021 dont 22 311 ont été enregistrées et 3 237 demandes ont été refusées, 83 504 bilans pédagogiques et financiers ont été transmis et réceptionnés par les services dont 9 713 néants  ; enfin 9 479 caducités de déclarations ont été prononcées.
+- Les services déconcentrés (services régionaux de contrôle – voir §1.2 ci-dessous) assurent le traitement et le suivi des déclarations des organismes de formation : 25 548 demandes de nouveaux organismes ont été traitées en 2021 dont 22 311 ont été enregistrées et 3 237 demandes ont été refusées, 83 504 bilans pédagogiques et financiers ont été transmis et réceptionnés par les services dont 9 713 néants ; enfin 9 479 caducités de déclarations ont été prononcées.
 
 En 2021, dans le prolongement de la mise en place en 2019 de la télé-déclaration des bilans pédagogiques et financiers, le système d’information des services a été modifié pour permettre aux organismes de procéder à la télé-déclaration de leur demande d’enregistrement comme organisme de formation. Cette évolution est venue compléter la phase de dématérialisation des procédures.
 
 <!-- p. 198 -->
 <!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 198 -->
 
-• Ils fournissent, dans le cadre de leur champ d’intervention, toutes les informations nécessaires aux prestataires de formation lors des différentes phases déclaratives inhérentes à la vie d’un organisme de formation (enregistrement, modification des éléments de la déclaration d’activité, bilan pédagogique et financier, obligations juridiques et comptables, droits des stagiaires et documents à leur remettre) et assurent l’information du public sur les questions d’accès à la formation.
+- Ils fournissent, dans le cadre de leur champ d’intervention, toutes les informations nécessaires aux prestataires de formation lors des différentes phases déclaratives inhérentes à la vie d’un organisme de formation (enregistrement, modification des éléments de la déclaration d’activité, bilan pédagogique et financier, obligations juridiques et comptables, droits des stagiaires et documents à leur remettre) et assurent l’information du public sur les questions d’accès à la formation.
 
 ###### 1.2. Les services de l’État en charge du contrôle
 
@@ -6246,7 +6259,12 @@ Pour mener à bien ces missions, les SRC et la MOC regroupent, au 30 juin 2022, 
 
 Les contrôles s’exercent dans le cadre d’une procédure contradictoire prévue par le code du travail :
 
-• le contrôle peut se dérouler sur pièces ou sur place. Lors des vérifications sur place, le contrôle est en général précédé d’un avis de contrôle (facultatif). En cas de contrôle sur place, un avis de fin de période d’instruction est adressé à l’organisme ou à l’employeur ; • le rapport de contrôle identifie les écarts entre les situations examinées et les règles de droit, il peut formuler des recommandations et proposer aux autorités des sanctions administratives ou financières ; • l’intéressé dispose d’au moins 30 jours pour présenter ses observations écrites et peut demander à être entendu ; • sur la base du rapport de contrôle et des observations éventuellement formulées par l’intéressé, le préfet de région ou le ministre peut prononcer des sanctions administratives ou financières ; • en cas de désaccord avec la décision, une réclamation doit être formulée par l’intéressé auprès de son signataire. Une seconde décision sera prise suite à la réclamation ; • si le désaccord persiste, l’intéressé peut exercer un recours contentieux auprès du tribunal administratif.
+- le contrôle peut se dérouler sur pièces ou sur place. Lors des vérifications sur place, le contrôle est en général précédé d’un avis de contrôle (facultatif). En cas de contrôle sur place, un avis de fin de période d’instruction est adressé à l’organisme ou à l’employeur ;
+- le rapport de contrôle identifie les écarts entre les situations examinées et les règles de droit, il peut formuler des recommandations et proposer aux autorités des sanctions administratives ou financières ;
+- l’intéressé dispose d’au moins 30 jours pour présenter ses observations écrites et peut demander à être entendu ;
+- sur la base du rapport de contrôle et des observations éventuellement formulées par l’intéressé, le préfet de région ou le ministre peut prononcer des sanctions administratives ou financières ;
+- en cas de désaccord avec la décision, une réclamation doit être formulée par l’intéressé auprès de son signataire. Une seconde décision sera prise suite à la réclamation ;
+- si le désaccord persiste, l’intéressé peut exercer un recours contentieux auprès du tribunal administratif.
 
 Le contrôle des opérations cofinancées par le Fonds social européen fait l’objet d’une procédure contradictoire spécifique (cf. point 2.3).
 
@@ -6290,7 +6308,14 @@ Les priorités de contrôle portaient en 2021 sur la vérification sur pièces o
 
 Les critères à retenir dans les programmations régionales de contrôle étaient les suivants :
 
-• La mise en œuvre d’action de formation dans le cadre des dispositifs d’alternance et de professionnalisation (contrats et périodes de professionnalisation, POE, formations réalisées en externe ou en interne, formations peu ou pas qualifiantes) ; • Les organismes qui dispensent des actions réalisées dans le cadre du compte personnel de formation ; • Les formations directement réglées aux organismes de formation par les organismes gestionnaires de fonds mutualisés ; • Les organismes présentant une évolution importante du chiffre d’affaires ; • Les organismes de formation qui font fortement appel à la sous-traitance ; • Les organismes qui interviennent majoritairement pour le compte d’autres prestataires de formation ; • Les publicités, notamment en matière d’actions éligibles au compte personnel de formation (CPF) ou de certification qualité • Les actions financées par les fonds de la formation susceptibles de poursuivre d’autres buts que ceux assignés à la formation professionnelle continue.
+- La mise en œuvre d’action de formation dans le cadre des dispositifs d’alternance et de professionnalisation (contrats et périodes de professionnalisation, POE, formations réalisées en externe ou en interne, formations peu ou pas qualifiantes) ;
+- Les organismes qui dispensent des actions réalisées dans le cadre du compte personnel de formation ;
+- Les formations directement réglées aux organismes de formation par les organismes gestionnaires de fonds mutualisés ;
+- Les organismes présentant une évolution importante du chiffre d’affaires ;
+- Les organismes de formation qui font fortement appel à la sous-traitance ;
+- Les organismes qui interviennent majoritairement pour le compte d’autres prestataires de formation ;
+- Les publicités, notamment en matière d’actions éligibles au compte personnel de formation (CPF) ou de certification qualité
+- Les actions financées par les fonds de la formation susceptibles de poursuivre d’autres buts que ceux assignés à la formation professionnelle continue.
 
 Les signalements effectués par les organismes gestionnaires des fonds de la formation et les financeurs publics ainsi que les plaintes devaient faire l’objet d’un traitement prioritaire, notamment celles provenant des personnes ayant mobilisé leur compte personnel de formation.
 
@@ -6436,15 +6461,15 @@ Au total, 79 audits opérations cofinancées par les Fonds européens ont été 
 
 Ils se répartissent ainsi :
 
-• 51 audits d’opérations cofinancées par le FSE dans le cadre du programme national FSE Emploi et Inclusion. Les dépenses auditées s’élèvent 118 701 257,08 euros.
+- 51 audits d’opérations cofinancées par le FSE dans le cadre du programme national FSE Emploi et Inclusion. Les dépenses auditées s’élèvent 118 701 257,08 euros.
 
 Les dépenses irrégulières ont été comptabilisées à hauteur de 1 061 678,26 euros, soit 0,89 % des sommes vérifiées. Elles concernent 36 opérations sur les 51 audits.
 
-• 9 opérations dans le cadre de l’initiative pour l’emploi des jeunes (IEJ) ont été auditées en 2021. Les dépenses vérifiées s’élèvent à 97 338 905,23 euros.
+- 9 opérations dans le cadre de l’initiative pour l’emploi des jeunes (IEJ) ont été auditées en 2021. Les dépenses vérifiées s’élèvent à 97 338 905,23 euros.
 
 Les dépenses irrégulières ont été comptabilisées à hauteur de 132 373,21 euros, soit 0,14 % des sommes vérifiées. Elles concernent 3 opérations sur les 9 audits.
 
-• Enfin 19 opérations relevant des programmes opérationnels des départements d’outre-mer portaient sur 32 136 857,80 euros. Le montant des dépenses irrégulières retenues concerne 14 audits et il s’élève à 951 239,03 euros, soit 2,96 % des sommes vérifiées.
+- Enfin 19 opérations relevant des programmes opérationnels des départements d’outre-mer portaient sur 32 136 857,80 euros. Le montant des dépenses irrégulières retenues concerne 14 audits et il s’élève à 951 239,03 euros, soit 2,96 % des sommes vérifiées.
 
 La plupart des audits relèvent des dépenses non rattachables à l’opération soit par nature soit par défaut de justificatifs.
 
@@ -6452,7 +6477,11 @@ La plupart des audits relèvent des dépenses non rattachables à l’opération
 
 L’activité de contrôle génère une activité contentieuse à la fois dans les services régionaux de contrôle (traitement du contentieux de première instance pour le compte du préfet de région) et au sein de la mission de l’organisation des contrôles de la Délégation générale à l’emploi et à la formation professionnelle.
 
-En 2021, la mission de l’organisation des contrôles a relevé 32 décisions rendues par les juridictions administratives dans le domaine du contrôle de la formation professionnelle : • 5 décisions du Conseil d’Etat (2 défavorables à l'administration et 3 non-admissions du pourvoi en cassation présenté par le justiciable) ; • 10 arrêts de cours administratives d’appel (dont 9 favorables et 1 partiellement favorable) ; • 17 jugements de tribunaux administratifs (dont 11 favorables, 3 partiellement favorables et 3 défavorables).
+En 2021, la mission de l’organisation des contrôles a relevé 32 décisions rendues par les juridictions administratives dans le domaine du contrôle de la formation professionnelle :
+
+- 5 décisions du Conseil d’Etat (2 défavorables à l'administration et 3 non-admissions du pourvoi en cassation présenté par le justiciable) ;
+- 10 arrêts de cours administratives d’appel (dont 9 favorables et 1 partiellement favorable) ;
+- 17 jugements de tribunaux administratifs (dont 11 favorables, 3 partiellement favorables et 3 défavorables).
 
 <!-- p. 204 -->
 <!-- entete-page: PLF 2023 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 204 -->
@@ -6479,7 +6508,10 @@ La certification peut également être délivrée par une des 7 instances de lab
 
 Les textes d’application de l’article 6 de la loi ont été publiés en juin 2019 :
 
-• décret n° 2019-564 du 6 juin 2019 relatif à la qualité des actions de la formation professionnelle ; • décret n° 2019-565 du 6 juin 2019 relatif au référentiel national sur la qualité des actions concourant au développement des compétences ; • arrêté du 6 juin 2019 relatif aux exigences pour l’accréditation des organismes certificateurs prévues à l’article R. 6316-3 du code du travail ; • arrêté du 6 juin 2019 relatif aux modalités d’audit associées au référentiel national mentionné à l’article D. 6316-1-1 du code du travail.
+- décret n° 2019-564 du 6 juin 2019 relatif à la qualité des actions de la formation professionnelle ;
+- décret n° 2019-565 du 6 juin 2019 relatif au référentiel national sur la qualité des actions concourant au développement des compétences ;
+- arrêté du 6 juin 2019 relatif aux exigences pour l’accréditation des organismes certificateurs prévues à l’article R. 6316-3 du code du travail ;
+- arrêté du 6 juin 2019 relatif aux modalités d’audit associées au référentiel national mentionné à l’article D. 6316-1-1 du code du travail.
 
 Un guide de lecture du référentiel national qualité a été conçu et publié sur le site du Ministère dans un esprit pédagogique, pour une meilleure lecture et appropriation des indicateurs du référentiel par les prestataires de formation et les certificateurs. Il apporte des précisions sur les modalités d’audit, en indiquant pour chaque indicateur le niveau attendu, les éléments de preuves et le traitement des non conformités.
 
@@ -6556,7 +6588,7 @@ en million d'euros
 
 NB :
 
-⇨ Ces montants diffèrent de ceux enregistrés dans les comptes des OPCO qui prennent en compte également les régularisations au titre des années antérieures ⇨ Ces montants correspondent au recouvrement des contributions appelées en mars 2021, arrêté fin avril 2021.
+- Ces montants diffèrent de ceux enregistrés dans les comptes des OPCO qui prennent en compte également les régularisations au titre des années antérieures ⇨ Ces montants correspondent au recouvrement des contributions appelées en mars 2021, arrêté fin avril 2021.
 
 <!-- p. 210 -->
 <!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 210 -->
@@ -7117,7 +7149,7 @@ Une commission paritaire interprofessionnelle régionale est agréée par régio
 
 Cette annexe présente successivement les sources statistiques concernant les principaux programmes publics de formation professionnelle, la méthodologie de l’estimation de la dépense globale de la formation professionnelle, les fiches de synthèse d'exploitation des principales sources d'information traitées et la définition des indicateurs utilisés.
 
-• Principales sources
+- Principales sources
 
 ###### Actions relevant des Régions
 
@@ -7172,7 +7204,7 @@ La rémunération Les informations sont établies par la Mission du financement,
 
 Les exonérations de cotisations sociales La principale source est constituée du rapport annuel de l'Agence centrale des organismes de sécurité sociale (ACOSS).
 
-• Le bilan économique de la formation professionnelle
+- Le bilan économique de la formation professionnelle
 
 Les sources du bilan économique : La comptabilité publique de la mission « Travail et emploi » et les rapports annuels de performance (RAP) des missions « Travail et emploi » et « Enseignement scolaire » pour les dépenses budgétaires et les mesures fiscales de l’État à l’exception de certaines données fournies par Pôle emploi (Allocation spécifique de solidarité – formation, aide forfaitaire à l’employeur pour les contrats de professionnalisation). Le compte de l’Éducation (ministère de l’Éducation nationale) pour les dépenses d’apprentissage.
 
@@ -7192,7 +7224,7 @@ Le Compte de l'éducation Élaboré par la Direction des Études, de la Prospect
 <!-- p. 235 -->
 <!-- entete-page: PLF 2023 Formation professionnelle ANNEXES 235 -->
 
-• Principaux traitements ou fichiers concernant la formation professionnelle
+- Principaux traitements ou fichiers concernant la formation professionnelle
 
 ###### L'observation des organismes de formation : la déclaration d’activité et le bilan pédagogique et financier
 
@@ -7227,7 +7259,7 @@ Cet état statistique et financier (ESF) est constitué d’informations permett
 
 Le portail disponible sur mesdemarches.emploi.gouv.fr, qui remplace PACTOLE (Portail des Applications du Contrôle et de Télédéclaration des Organismes ColLEcteurs) depuis 2017, permet l’échange entre les organismes collecteurs et les services de l’État des formulaires qui composent l’ESF : chaque organisme télécharge via le portail les formulaires à renseigner concernant son activité, et retourne ensuite ces formulaires complétés grâce à cette application à fins de contrôle et d’exploitation par les services de l’État.
 
-• Définition des indicateurs utilisés
+- Définition des indicateurs utilisés
 
 ###### Rappel des définitions
 

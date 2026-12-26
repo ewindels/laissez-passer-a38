@@ -597,11 +597,11 @@ La stratégie de prévention et de lutte contre la pauvreté présentée en sept
 
 Dans ce contexte, les crédits déployés localement visent à soutenir prioritairement les actions suivantes :
 
-·  La poursuite de l’accompagnement des structures accueillant des stagiaires en formation dans les filières du travail social ;
+- La poursuite de l’accompagnement des structures accueillant des stagiaires en formation dans les filières du travail social ;
 
-·  Le financement du processus de certification professionnelle du travail social et l’accompagnement du changement de ses modalités ;
+- Le financement du processus de certification professionnelle du travail social et l’accompagnement du changement de ses modalités ;
 
-·  Des actions complémentaires visant à maintenir l’appui au réseau des établissements de formation en travail social, en vue de faire évoluer la structuration de l’appareil de formation en travail social et d’améliorer la qualité pédagogique des formations délivrées.
+- Des actions complémentaires visant à maintenir l’appui au réseau des établissements de formation en travail social, en vue de faire évoluer la structuration de l’appareil de formation en travail social et d’améliorer la qualité pédagogique des formations délivrées.
 
 ### PROTECTION JURIDIQUE DES MAJEURS
 
@@ -2536,18 +2536,18 @@ NB : A compter du PAP 2016, pour des raisons de lisibilité, les bénéficiaire
 
 Le montant de la dotation 2020 pour le financement de l’allocation aux adultes handicapés s’élève à 10  563 M€ et intègre :
 
-·  l’évolution du nombre de bénéficiaires (« effet volume »), en particulier celle des bénéficiaires présentant un taux d’incapacité permanente compris entre 50 % et 80 % et une restriction substantielle et durable pour l’accès à l’emploi (RSDAE) (bénéficiaires de l’AAH-2), calculée à partir des données d’exécution disponibles et des prévisions de la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) et de la caisse nationale des allocations familiales (CNAF) ;
+- l’évolution du nombre de bénéficiaires (« effet volume »), en particulier celle des bénéficiaires présentant un taux d’incapacité permanente compris entre 50 % et 80 % et une restriction substantielle et durable pour l’accès à l’emploi (RSDAE) (bénéficiaires de l’AAH-2), calculée à partir des données d’exécution disponibles et des prévisions de la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) et de la caisse nationale des allocations familiales (CNAF) ;
 
 - les effets de la revalorisation exceptionnelle en deux temps de l’allocation (« effet prix » et « effet volume ») : montant mensuel à taux plein porté à 860 € en novembre 2018 puis à 900 € en novembre 2019 ;
 
-·  l’impact des autres réformes que celles mentionnées précédemment, mises en œuvre en 2017 et 2018 relatives à la simplification et à l’harmonisation des minimas sociaux. Plusieurs mesures simplifiant les parcours et procédures des bénéficiaires ont été mises en œuvre telles que la refonte des formulaires, l’allongement de la durée de l’allocation pour les personnes présentant un taux d’incapacité permanente égal ou supérieur à 80  % en cas de handicap insusceptible d’évolution favorable, la suppression de l’obligation de liquider l’ASPA pour les bénéficiaires de l’AAH-1 atteignant l’âge légal de la retraite après le 1er janvier 2017 ;
+- l’impact des autres réformes que celles mentionnées précédemment, mises en œuvre en 2017 et 2018 relatives à la simplification et à l’harmonisation des minimas sociaux. Plusieurs mesures simplifiant les parcours et procédures des bénéficiaires ont été mises en œuvre telles que la refonte des formulaires, l’allongement de la durée de l’allocation pour les personnes présentant un taux d’incapacité permanente égal ou supérieur à 80 % en cas de handicap insusceptible d’évolution favorable, la suppression de l’obligation de liquider l’ASPA pour les bénéficiaires de l’AAH-1 atteignant l’âge légal de la retraite après le 1er janvier 2017 ;
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-·  il prend également en compte les effets induits par la rénovation du pilotage de la prestation qui résultera de la création d’une mission nationale de contrôle et d’audit. A cet égard, la secrétaire d’État chargée des personnes handicapées a confié en avril 2019 à l’IGAS la mission de définir les contours possibles de cette mission, avec un focus particulier sur l’AAH, afin de rénover le pilotage de la prestation et d’améliorer le fonctionnement et l’organisation des MDPH.
+- il prend également en compte les effets induits par la rénovation du pilotage de la prestation qui résultera de la création d’une mission nationale de contrôle et d’audit. A cet égard, la secrétaire d’État chargée des personnes handicapées a confié en avril 2019 à l’IGAS la mission de définir les contours possibles de cette mission, avec un focus particulier sur l’AAH, afin de rénover le pilotage de la prestation et d’améliorer le fonctionnement et l’organisation des MDPH.
 
-·  l’impact de la stabilisation du niveau de ressources garanti à un couple comptant un bénéficiaire de l’AAH à 1  629 €, correspondant à un peu plus de 1,8 fois le plafond d’une personne seule en novembre 2019. Les effets de la fusion des deux compléments à l’AAH au profit de la majoration pour la vie autonome à compter de décembre 2019.
+- l’impact de la stabilisation du niveau de ressources garanti à un couple comptant un bénéficiaire de l’AAH à 1 629 €, correspondant à un peu plus de 1,8 fois le plafond d’une personne seule en novembre 2019. Les effets de la fusion des deux compléments à l’AAH au profit de la majoration pour la vie autonome à compter de décembre 2019.
 
 ### L’aide au poste au titre de la garantie de rémunération des travailleurs handicapés - GRTH (1 375 M€)
 
@@ -4806,7 +4806,7 @@ Les dépenses de communication peuvent être réparties en trois catégories :
 
 - Les dépenses transversales, correspondent aux prestations de communication venant en appui de l’activité de l’ensemble des services tout au long de l’année. Elles sont récurrentes et recouvrent la production et la diffusion de documents imprimés ou en ligne (tels le projet de loi de financement de la sécurité sociale 2020, les chiffres clés de la Direction de la sécurité sociale, les dossiers de presse thématiques) ; la gestion des sites internet des ministères et secrétariats d’Etat (maintenance, évolutions techniques, animation éditoriale) ; la fourniture de services audiovisuels et photographiques, les abonnements à des services d’agence de presse ou de veille média et réseaux sociaux.
 
-### – Les dépenses de communication pour accompagner les réformes et faire connaître les politiques publiques :
+- Les dépenses de communication pour accompagner les réformes et faire connaître les politiques publiques :
 
 Ces dépenses permettent d'informer les citoyens sur les réformes en cours ou sur des sujets de santé publique plus largement. Par ailleurs, ces crédits intègrent une part de plus en plus importante de dépenses liées à l'organisation de concertations citoyennes dans le cadre de l'élaboration des projets de réforme du gouvernement.
 

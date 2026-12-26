@@ -43,8 +43,6 @@ Rapporteur Général,
 
 Député.
 
-——
-
 # ANNEXE N° 32
 
 # RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
@@ -225,13 +223,13 @@ Dans un projet de budget caractérisé par la maîtrise des dépenses de l’Ét
 
 L’effort total en faveur de ce secteur progresse de 1,8 milliard d’euros en autorisations d’engagement par rapport à la loi de finances initiale pour 2007 (1 646 millions d’euros en crédits de paiement) soit une progression de 7,8 %.
 
-● Les autorisations d’engagement demandées pour la recherche en 2008 s’élèvent à 9,23 milliards d’euros, en progression de 4,1 %. Les crédits de paiement demandés s’élèvent à 9,07 milliards d’euros, soit une progression de 3,4 %. À structure constante, les moyens des établissements et dispositifs de recherche relevant de la mission interministérielle Recherche et enseignement supérieur (« MIRES ») progressent de 1 156 millions d’euros, se répartissant en 792 millions d’euros pour l’enseignement supérieur et 364 millions d’euros pour la recherche.
+- Les autorisations d’engagement demandées pour la recherche en 2008 s’élèvent à 9,23 milliards d’euros, en progression de 4,1 %. Les crédits de paiement demandés s’élèvent à 9,07 milliards d’euros, soit une progression de 3,4 %. À structure constante, les moyens des établissements et dispositifs de recherche relevant de la mission interministérielle Recherche et enseignement supérieur (« MIRES ») progressent de 1 156 millions d’euros, se répartissant en 792 millions d’euros pour l’enseignement supérieur et 364 millions d’euros pour la recherche.
 
-● Les crédits alloués aux deux agences de financement sur projets - l’Agence nationale de la recherche et Oséo Innovation – progressent de leur côté de 190 millions d’euros, soit 16 % de progression pour l’ANR et 37 % pour Oséo. La volonté de développer la composante financement sur projets, à côté du financement des structures, est donc bien confirmée.
+- Les crédits alloués aux deux agences de financement sur projets - l’Agence nationale de la recherche et Oséo Innovation – progressent de leur côté de 190 millions d’euros, soit 16 % de progression pour l’ANR et 37 % pour Oséo. La volonté de développer la composante financement sur projets, à côté du financement des structures, est donc bien confirmée.
 
-● Après trois années de forte priorité donnée à l’emploi scientifique, avec 6 200 emplois créés de 2005 à 2007, celui-ci est stabilisé en 2008, les plafonds d’emplois temps plein travaillé (ETPT) n’évoluant qu’à hauteur de l’impact des créations d’emplois intervenues en fraction d’année 2007. La volonté du Gouvernement est, aujourd’hui, d’améliorer l’environnement matériel des chercheurs.
+- Après trois années de forte priorité donnée à l’emploi scientifique, avec 6 200 emplois créés de 2005 à 2007, celui-ci est stabilisé en 2008, les plafonds d’emplois temps plein travaillé (ETPT) n’évoluant qu’à hauteur de l’impact des créations d’emplois intervenues en fraction d’année 2007. La volonté du Gouvernement est, aujourd’hui, d’améliorer l’environnement matériel des chercheurs.
 
-● Enfin, des mesures significatives, notamment fiscales, ont pour objectif d’encourager la recherche et l’innovation : allègement de la fiscalité des brevets, création du statut de la jeune entreprise universitaire et, surtout, réforme du crédit d’impôt recherche (CIR).
+- Enfin, des mesures significatives, notamment fiscales, ont pour objectif d’encourager la recherche et l’innovation : allègement de la fiscalité des brevets, création du statut de la jeune entreprise universitaire et, surtout, réforme du crédit d’impôt recherche (CIR).
 
 Les dépenses fiscales supplémentaires s’élèvent ainsi à 455 millions d’euros, dont 390 millions d’euros pour le crédit d’impôt recherche et 65 millions d’euros pour dynamiser le financement de l’enseignement supérieur.
 

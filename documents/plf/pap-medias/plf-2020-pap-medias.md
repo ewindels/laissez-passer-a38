@@ -958,7 +958,7 @@ Les « aides à la modernisation » regroupent les dispositifs destinés à fa
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION (39,39 M€)
 
-### • Sous-action n° 1-1 : Aide au portage de la presse (26,50 M€)
+### Sous-action n° 1-1 : Aide au portage de la presse (26,50 M€)
 
 L’aide au portage est destinée à soutenir le développement de ce mode de distribution qui présente un intérêt évident pour les abonnés, mais auquel sont liées des contraintes lourdes, qu’impose une distribution régulière et très matinale.
 
@@ -976,7 +976,7 @@ Le nombre de titres bénéficiaires s’est établi à 115 en 2018 (112 en 2017)
 
 Le montant total de la dotation pour financer le fonds d’aide au portage de la presse s’élève, pour 2020, à 26,5  M€, comme en 2019, contre 31,5 M€ en 2018 et 36 M€ en 2017. Cette dotation, cohérente avec la baisse relative des volumes portés constatée depuis quelques années pour les titres éligibles, doit permettre au dispositif de conserver sa pleine efficience.
 
-### • Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (12,89 M€)
+- Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (12,89 M€)
 
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs-colporteurs (VCP) et porteurs de presse. La mesure conduit à compenser à la Sécurité sociale l’exonération de charges patronales sur les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail au noir » et d’accompagner l’aide au portage.
 
@@ -999,7 +999,7 @@ L’exonération de cotisations patronales représente pour 2020 un taux de 20,9
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME (16,03 M€)
 
-### • Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (13,16 M€)
+- Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (13,16 M€)
 
 L’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires vise à soutenir, d’une part, les titres qui bénéficient structurellement de recettes publicitaires faibles compte tenu de leur positionnement éditorial et, d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières.
 
@@ -1051,7 +1051,7 @@ Le montant de crédits alloués en totalité en 2020 aux deux sections du fonds 
 | TOTAL | 46 | 4 000 000 € | 86 956 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces (QFRPA) a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés.
 
@@ -1078,7 +1078,7 @@ Le nombre de bénéficiaires devrait rester stable en 2019 par rapport à 2018, 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
-### • Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
+- Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
 L’aide au pluralisme de la presse périodique régionale et locale (PPR) est destinée à conforter les titres de la presse d’information politique et générale (IPG) dont le maintien est utile au pluralisme d’expression et à la cohésion du tissu économique et social.
 
@@ -1109,7 +1109,7 @@ Pour les deux premières sections, le nombre de bénéficiaires prévus et le mo
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION (55,51 M€)
 
-### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (0,15 M€)
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (0,15 M€)
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004, a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé dans les imprimeries de la presse quotidienne nationale, régionale et départementale. Il est destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. Il s’agit d’une dépense de guichet qui diminue progressivement avec la démographie des départs en retraite de ses bénéficiaires.
 
@@ -1117,7 +1117,7 @@ Les crédits ouverts en 2020 au titre de la participation de l’État au coût 
 
 Depuis 2006, 434 salariés de la presse quotidienne nationale (PQN) ont adhéré au dispositif et 1  334 salariés pour la presse quotidienne régionale (PQR) et départementale (PQD). L’entrée dans le dispositif est close depuis le 31 décembre 2011.
 
-### • Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (27,85 M€)
+- Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (27,85 M€)
 
 L’aide à la distribution de la presse a été réformée et divisée en deux sections par le décret n°  2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1130,11 +1130,11 @@ Dans le cadre du protocole de conciliation homologué par le Tribunal de commerc
 
 La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,85 M€ en 2020, correspond à l’aide à la distribution de la presse française à l’étranger. Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (Afrique sub-saharienne, Europe hors UE et Maghreb) et ne concerne désormais que la seule presse d’information politique et générale.
 
-### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
 
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser ou moderniser le mobilier de leur point de vente. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs de presse, dont la situation reste préoccupante, dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Les conditions d’accès à l’aide ont été assouplies en 2015. En 2020, c’est une enveloppe de 6 M€ qui sera consacrée au dispositif, tout comme l’année précédente (environ 1 800 subventions sont accordées avec une aide moyenne de 2 700 € par projet).
 
-### • Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (16,51 M€)
+- Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (16,51 M€)
 
 Créé par le décret n° 2012-484 du 13 avril 2012, le fonds stratégique pour le développement de la presse (FSDP) a été réformé par le décret n° 2014-659 du 23 juin 2014 qui a réaménagé son fonctionnement, en fusionnant les anciennes sections du fonds ; les principes d’attribution des aides ont également été revus. Le décret n° 2016-1161 du 26 août 2016 a par ailleurs porté les taux de subvention de 30 à 40 % et a ainsi renforcé l’attractivité du fonds. Un taux bonifié de 60 % est appliqué aux projets collectifs ou innovants pour le secteur, ainsi qu’aux PME de moins de 25 personnes et aux titres les plus fragiles. Un taux « super-bonifié » de 70 % a enfin été créé pour les entreprises émergentes (moins de 25 salariés et moins de 3 ans).
 
@@ -1144,7 +1144,7 @@ L’ensemble des dossiers d’aide antérieurs issus soit de l’ancien fonds d�
 
 En 2020, le FSDP est doté d’une enveloppe de 16,51 M€ en AE et en CP. Cette enveloppe doit permettre de couvrir, d’une part, les nouveaux projets sollicitant le soutien du fonds et, d’autre part, les paiements des projets des années antérieures selon le calendrier d’exécution de chaque projet.
 
-### • Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€)
+- Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€)
 
 Le décret n° 2012-484 du 13 avril 2012 a été modifié par le décret n° 2016-1161 du 26 août 2016 qui crée un fonds de soutien à l’émergence et à l’innovation dans la presse, doté d’une enveloppe de 5  M€ en AE et en CP en 2020, comme les trois années précédentes.
 
@@ -1828,9 +1828,9 @@ En matière de lecture publique, le ministère de la culture soutient l’action
 
 La Bpi est une bibliothèque de référence implantée au sein du Centre national d’art et de culture Georges Pompidou  ; ses missions statutaires sont :
 
-· d’offrir à tous, et dans toute la mesure du possible en libre accès, un choix constamment tenu à jour de collections françaises et étrangères de documents d’information générale et d’actualité ;
+- d’offrir à tous, et dans toute la mesure du possible en libre accès, un choix constamment tenu à jour de collections françaises et étrangères de documents d’information générale et d’actualité ;
 
-· de constituer un centre de recherche documentaire en liaison avec les autres centres, bibliothèques et établissements culturels.
+- de constituer un centre de recherche documentaire en liaison avec les autres centres, bibliothèques et établissements culturels.
 
 Pour l’essentiel, cependant, l’action de l’État en faveur de la lecture publique et de son développement passe par le soutien apporté aux collectivités territoriales. Ainsi, les projets de bibliothèques municipales, intercommunales et départementales peuvent bénéficier des crédits d’investissement du concours particulier « bibliothèques » de la dotation générale de décentralisation, inscrits sur la mission « Relations avec les collectivités territoriales » du ministère de l’intérieur (programme 119 « concours particulier aux collectivités territoriales et à leurs groupements »). Ce concours particulier, doté de 80,4 M€ depuis 2008, a bénéficié d’un abondement de 8 M€ supplémentaires en 2018, reconduit en 2019. Il a permis de soutenir 1 156 opérations en région en 2018. Depuis 2016, il aide aussi les collectivités territoriales qui décident d’élargir les horaires d’ouverture de leurs bibliothèques pour les rendre plus accessibles aux actifs, notamment le soir et le week-end. Sur ce sujet prioritaire, le grand débat national sur la lecture, organisé en 2018 autour de la mission confiée à Erik Orsenna, a débouché sur la mise en œuvre d’un plan Bibliothèques, destiné à mieux accompagner les collectivités territoriales désireuses d’ « ouvrir plus » leurs bibliothèques et d’ « offrir plus » de services aux habitants. La dynamique d’extension des horaires d’ouverture s’en est trouvée notablement renforcée, grâce notamment à l’augmentation de 8 M€ de ce concours particulier, avec le soutien apporté en 2019 à 231 projets d’extension des horaires d’ouverture.
 
@@ -1960,11 +1960,11 @@ public (catégorie 32)
 
 Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et des collections » et 4 « Économie du livre », correspondent principalement aux prévisions de dépenses liées :
 
-· à la participation au Salon du livre et de la presse jeunesse de Seine-Saint Denis à Montreuil ;
+- à la participation au Salon du livre et de la presse jeunesse de Seine-Saint Denis à Montreuil ;
 
-· à la réalisation et à la diffusion de publications annuelles, telles que les rapports annuels de synthèse de l’activité des bibliothèques municipales et départementales à partir des statistiques résultant de l’enquête annuelle effectuée auprès de ces établissements ou le baromètre des prêts de livres en bibliothèques, comme d’études ponctuelles sur le livre et la lecture ;
+- à la réalisation et à la diffusion de publications annuelles, telles que les rapports annuels de synthèse de l’activité des bibliothèques municipales et départementales à partir des statistiques résultant de l’enquête annuelle effectuée auprès de ces établissements ou le baromètre des prêts de livres en bibliothèques, comme d’études ponctuelles sur le livre et la lecture ;
 
-· au droit de prêt en bibliothèque (9,4 M€). Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6  % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009). Ces dépenses, précédemment inscrites en dépenses d’intervention, sont exécutées depuis 2017 en dépenses de fonctionnement.
+- au droit de prêt en bibliothèque (9,4 M€). Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009). Ces dépenses, précédemment inscrites en dépenses d’intervention, sont exécutées depuis 2017 en dépenses de fonctionnement.
 
 ### Subventions pour charges de service public et dotations en fonds propres (246,1 M€ en AE et 244,5 M€ en CP)
 
@@ -2058,13 +2058,13 @@ Par ailleurs, des crédits d’intervention sont destinés à différentes struc
 
 Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et au soutien d’associations d’envergure nationale, ayant vocation à favoriser la diffusion de l’offre et des pratiques de lecture publique, en particulier à travers la professionnalisation et l’animation du réseau des bibliothèques. Le montant des subventions attribuées varie entre 5 000 € et 65 000 €. Parmi les principales actions ainsi financées, peuvent être cités :
 
-· l’amélioration de la connaissance des professionnels de la lecture publique en matière d’offre de documentaires audiovisuels mais aussi, plus globalement, la contribution à l’élargissement de l’audience du film documentaire en bibliothèques et à un meilleur signalement des fonds audiovisuels des bibliothèques de lecture publique ;
+- l’amélioration de la connaissance des professionnels de la lecture publique en matière d’offre de documentaires audiovisuels mais aussi, plus globalement, la contribution à l’élargissement de l’audience du film documentaire en bibliothèques et à un meilleur signalement des fonds audiovisuels des bibliothèques de lecture publique ;
 
-· l’animation des réseaux de professionnels des bibliothèques, à travers deux associations qui organisent des journées d’études et de formation : l’association des bibliothécaires de France (ABF) et l’association des bibliothécaires départementaux (ABD) ;
+- l’animation des réseaux de professionnels des bibliothèques, à travers deux associations qui organisent des journées d’études et de formation : l’association des bibliothécaires de France (ABF) et l’association des bibliothécaires départementaux (ABD) ;
 
-· l’accueil de professionnels étrangers et notamment de bibliothécaires, grâce à l’action du comité français IFLA (International Federation of Library Associations) ;
+- l’accueil de professionnels étrangers et notamment de bibliothécaires, grâce à l’action du comité français IFLA (International Federation of Library Associations) ;
 
-· le partenariat avec l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), sous tutelle du ministère de l’Enseignement supérieur, de la recherche et de l’innovation.
+- le partenariat avec l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), sous tutelle du ministère de l’Enseignement supérieur, de la recherche et de l’innovation.
 
 ### Crédits déconcentrés (5,1 M€)
 
@@ -2079,13 +2079,13 @@ Dans le domaine patrimonial, ces crédits d’intervention déconcentrés subven
 
 Par ailleurs, depuis la LFI 2018, sont financées par le programme 224 les actions relatives au livre et à la lecture, qui contribuent aux objectifs du plan ministériel en faveur de l’éducation artistique et culturelle. Peuvent être cités :
 
-· le soutien aux manifestations littéraires et aux associations. En complément de l’action du Centre national du livre (Cnl) dont le soutien se concentre sur les manifestations littéraires de qualité à rayonnement national, les DRAC ont pour mission d’aider des manifestations littéraires de qualité dont le rayonnement territorial est avéré et qui, de préférence, sont organisées en synergie avec d’autres disciplines (salons littéraires, accueil d’écrivains en résidence dès lors que ce séjour s’accompagne d’actions de rencontres avec la population du bassin d’accueil) ;
+- le soutien aux manifestations littéraires et aux associations. En complément de l’action du Centre national du livre (Cnl) dont le soutien se concentre sur les manifestations littéraires de qualité à rayonnement national, les DRAC ont pour mission d’aider des manifestations littéraires de qualité dont le rayonnement territorial est avéré et qui, de préférence, sont organisées en synergie avec d’autres disciplines (salons littéraires, accueil d’écrivains en résidence dès lors que ce séjour s’accompagne d’actions de rencontres avec la population du bassin d’accueil) ;
 
-· le développement des Contrats territoire lecture (CTL) et des contrats départementaux lecture-itinérance (CDLI) ;
+- le développement des Contrats territoire lecture (CTL) et des contrats départementaux lecture-itinérance (CDLI) ;
 
-· le déploiement des programmes nationaux « Premières Pages » et « Des Livres à soi » pour promouvoir la lecture auprès des enfants et des jeunes éloignés de la lecture ;
+- le déploiement des programmes nationaux « Premières Pages » et « Des Livres à soi » pour promouvoir la lecture auprès des enfants et des jeunes éloignés de la lecture ;
 
-· le soutien à des structures de rayonnement national voire international, telles que la Cité internationale de la bande dessinée et de l’image d’Angoulême (CIBDI) et l’Institut de la mémoire de l’édition contemporaine (IMEC).
+- le soutien à des structures de rayonnement national voire international, telles que la Cité internationale de la bande dessinée et de l’image d’Angoulême (CIBDI) et l’Institut de la mémoire de l’édition contemporaine (IMEC).
 
 ### SOUS-ACTION 04 : EDITION, LIBRAIRIE ET PROFESSIONS DU LIVRE
 
@@ -2093,21 +2093,21 @@ Par ailleurs, depuis la LFI 2018, sont financées par le programme 224 les actio
 
 Ces crédits ont vocation à être mobilisés pour soutenir le secteur de l’édition et des librairies, à travers divers organismes au premier rang desquels figurent :
 
-· la Centrale de l’édition, groupement d’intérêt économique chargé à la fois de favoriser l’exportation à l’étranger des livres en langue française et de permettre l’application dans les DOM de la loi de 1981 sur le prix du livre, grâce à la mutualisation et à la prise en charge partielle ou totale des coûts de transport ;
+- la Centrale de l’édition, groupement d’intérêt économique chargé à la fois de favoriser l’exportation à l’étranger des livres en langue française et de permettre l’application dans les DOM de la loi de 1981 sur le prix du livre, grâce à la mutualisation et à la prise en charge partielle ou totale des coûts de transport ;
 
-· le Syndicat de la librairie française, qui regroupe aujourd’hui près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure l’amélioration de la connaissance par les acteurs du secteur des principes inscrits dans la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire.
+- le Syndicat de la librairie française, qui regroupe aujourd’hui près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure l’amélioration de la connaissance par les acteurs du secteur des principes inscrits dans la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire.
 
-· le Bureau international de l’édition française qui est chargé de faciliter et d’encourager les exportations et les échanges de droits pour les 280 maisons et groupes d’édition française qui en sont membres, par des actions de promotion de la production éditoriale française sur les salons et foires du livre à l’international, par une activité de veille et d’analyse des marchés étrangers et par une mise en réseau des éditeurs français avec leurs homologues étrangers dans le cadre de rencontres professionnelles. Jusqu’en 2018, il était soutenu par le Cnl.
+- le Bureau international de l’édition française qui est chargé de faciliter et d’encourager les exportations et les échanges de droits pour les 280 maisons et groupes d’édition française qui en sont membres, par des actions de promotion de la production éditoriale française sur les salons et foires du livre à l’international, par une activité de veille et d’analyse des marchés étrangers et par une mise en réseau des éditeurs français avec leurs homologues étrangers dans le cadre de rencontres professionnelles. Jusqu’en 2018, il était soutenu par le Cnl.
 
 ### Crédits déconcentrés (2,2 M€)
 
 Ces crédits ont principalement vocation à :
 
-· favoriser le maintien et le développement d’un réseau de librairies dense et diversifié contribuant à l’aménagement culturel et commercial du territoire, par des soutiens apportés sous forme de subventions à des projets de création, de développement et de modernisation de ces commerces ;
+- favoriser le maintien et le développement d’un réseau de librairies dense et diversifié contribuant à l’aménagement culturel et commercial du territoire, par des soutiens apportés sous forme de subventions à des projets de création, de développement et de modernisation de ces commerces ;
 
-· accompagner des maisons d’édition établies en régions dans leur développement économique ainsi que dans leurs projets de publication, afin de concourir au maintien d’une diversité d’acteurs dans ce secteur, condition de la diversité éditoriale ;
+- accompagner des maisons d’édition établies en régions dans leur développement économique ainsi que dans leurs projets de publication, afin de concourir au maintien d’une diversité d’acteurs dans ce secteur, condition de la diversité éditoriale ;
 
-· soutenir l’organisation de manifestations littéraires de qualité à un niveau local, associant des acteurs de la filière (libraires et éditeurs), et qui contribuent à valoriser la création éditoriale et les auteurs en assurant la visibilité de la production des éditeurs, notamment des plus petits d’entre eux, pour lesquels ces salons constituent des lieux privilégiés pour la diffusion de leurs ouvrages.
+- soutenir l’organisation de manifestations littéraires de qualité à un niveau local, associant des acteurs de la filière (libraires et éditeurs), et qui contribuent à valoriser la création éditoriale et les auteurs en assurant la visibilité de la production des éditeurs, notamment des plus petits d’entre eux, pour lesquels ces salons constituent des lieux privilégiés pour la diffusion de leurs ouvrages.
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->

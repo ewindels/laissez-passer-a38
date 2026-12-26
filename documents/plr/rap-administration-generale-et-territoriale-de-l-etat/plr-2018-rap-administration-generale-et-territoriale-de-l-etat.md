@@ -55,11 +55,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2889,7 +2895,7 @@ PASSAGE DU PLF À LA LFI
 
 Dans le cadre du vote de la loi de finances pour 2018, les crédits du programme 232 « Vie politique, cultuelle et associative » ont été amendés comme suit :
 
-– Amendement n° II-2 : rétablissement de crédits à hauteur de 332 000 € en titre 2 dans le cadre du protocole Parcours professionnels, carrières et rémunération (PPCR) et annulation de 169 533 € en hors titre 2 au titre de la taxation interministérielle.
+- Amendement n° II-2 : rétablissement de crédits à hauteur de 332 000 € en titre 2 dans le cadre du protocole Parcours professionnels, carrières et rémunération (PPCR) et annulation de 169 533 € en hors titre 2 au titre de la taxation interministérielle.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
@@ -2898,15 +2904,19 @@ Dans le cadre du vote de la loi de finances pour 2018, les crédits du programme
 
 #### Décret de transfert :
 
-– 1 278 128 € en AE et en CP de crédits hors titre 2 ont été transférés du programme 123 « conditions de vie outre-mer » par décret n° 2018-447, au titre du remboursement par le ministère des outre-mer des crédits avancés par le ministère de l’intérieur pour le financement de la mission d’observation du processus d’établissement des listes électorales en Nouvelle-Calédonie menée, à la demande du Premier ministre, par l’Organisation des Nations unies dans le cadre de la préparation du référendum prévu par les accords de Nouméa ; – 329 832 € en AE et en CP de crédits de hors titre 2 et 3 646 € de crédits de titre 2 ont été transférés par décret n° 2018-1050 du 28 novembre 2018 sur le programme 151 « Français à l’étranger et affaires consulaires ». Ce transfert a été réalisé au titre de la compensation des dépenses engagées par le ministère de l’Europe et des affaires étrangères pour l’organisation des élections politiques dans le cadre de la participation des Français de l’étranger ; – 51 389 € en AE et en CP de crédits hors titre 2 ont été transférés par décret n° 2018-1111 du 10 décembre 2018 sur le programme 185 « diplomatie culturelle et d’influence » dans le cadre de la mission extérieure de l’État « Action extérieure de l’État ». Ce transfert s’inscrit dans le cadre du versement de la contribution française 2018 au fonds international pour la protection du patrimoine culturel en péril en période de conflit armé.
+- 1 278 128 € en AE et en CP de crédits hors titre 2 ont été transférés du programme 123 « conditions de vie outre-mer » par décret n° 2018-447, au titre du remboursement par le ministère des outre-mer des crédits avancés par le ministère de l’intérieur pour le financement de la mission d’observation du processus d’établissement des listes électorales en Nouvelle-Calédonie menée, à la demande du Premier ministre, par l’Organisation des Nations unies dans le cadre de la préparation du référendum prévu par les accords de Nouméa ;
+- 329 832 € en AE et en CP de crédits de hors titre 2 et 3 646 € de crédits de titre 2 ont été transférés par décret n° 2018-1050 du 28 novembre 2018 sur le programme 151 « Français à l’étranger et affaires consulaires ». Ce transfert a été réalisé au titre de la compensation des dépenses engagées par le ministère de l’Europe et des affaires étrangères pour l’organisation des élections politiques dans le cadre de la participation des Français de l’étranger ;
+- 51 389 € en AE et en CP de crédits hors titre 2 ont été transférés par décret n° 2018-1111 du 10 décembre 2018 sur le programme 185 « diplomatie culturelle et d’influence » dans le cadre de la mission extérieure de l’État « Action extérieure de l’État ». Ce transfert s’inscrit dans le cadre du versement de la contribution française 2018 au fonds international pour la protection du patrimoine culturel en péril en période de conflit armé.
 
 #### Décrets de virement :
 
-– 2 449 990 € en AE et 2 516 390 € en CP de crédits hors titre 2 ont fait l’objet d ‘un décret de virement (n° 2018-929 du 29/10/2018) sur le programme 303 « Asile et immigration » au titre du financement du dispositif de prise en charge des demandeurs d’asile.
+- 2 449 990 € en AE et 2 516 390 € en CP de crédits hors titre 2 ont fait l’objet d ‘un décret de virement (n° 2018-929 du 29/10/2018) sur le programme 303 « Asile et immigration » au titre du financement du dispositif de prise en charge des demandeurs d’asile.
 
 #### Arrêtés de report :
 
-– 480 071 € en AE de crédits hors titre 2 ont été reportés par l’arrêté du 2 février 2018 au titre des autorisations d’engagement affectées sur une tanche fonctionnelle pour servir de support à une opération d’investissement et non engagées ; – 61 237 141 en AE et 65 354 958 € en CP de crédits hors titre 2 ont fait l’objet de reports anticipés sur le programme par l’arrêté du 1er mars 2018, afin de couvrir le solde des dépenses liées aux élections organisées en 2017 ; – 6 742 354 € en AE et 6 971 670 € en CP de crédits de hors titre 2 ont été reportés sur le programme par l’arrêté du 27 mars 2018 afin de couvrir le soldes des dépenses liées aux élections organisées en 2017 (reports généraux).
+- 480 071 € en AE de crédits hors titre 2 ont été reportés par l’arrêté du 2 février 2018 au titre des autorisations d’engagement affectées sur une tanche fonctionnelle pour servir de support à une opération d’investissement et non engagées ;
+- 61 237 141 en AE et 65 354 958 € en CP de crédits hors titre 2 ont fait l’objet de reports anticipés sur le programme par l’arrêté du 1er mars 2018, afin de couvrir le solde des dépenses liées aux élections organisées en 2017 ;
+- 6 742 354 € en AE et 6 971 670 € en CP de crédits de hors titre 2 ont été reportés sur le programme par l’arrêté du 27 mars 2018 afin de couvrir le soldes des dépenses liées aux élections organisées en 2017 (reports généraux).
 
 #### Loi de finances rectificative du 10 décembre 2018 :
 
@@ -3164,7 +3174,17 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 Au 31 décembre 2018, les restes à payer s’élèvent à 10 265 760 € :
 
-– 2,4 M€ au titre des deux dernières années du bail de 9 ans, conclu en 2011 par la CNCCFP en lien avec France Domaine ; – 0,6 M€ de frais de la commission de propagande ; – 0,1 M€ de transferts aux communes ; – 0,5 M€ d’acheminement de la propagande électorale ; – 3,8 M€ au titre des campagnes audiovisuelles des élections de 2017 et 2018 ; – 0,9 M€ de commande de matériel électoral ( cartes électorales, enveloppes de propagande, enveloppes de scrutin, etc) ; – 0,5 M€ au titre des diverses dépenses de l’administration centrale et des préfectures ; – 0,6 M€ au titre des dépenses informatiques ; – 0,3 M€ de subventions aux cultes ; – 0,5 M€ liés aux opérations immobilières engagées sur des bâtiments cultuels dont l’État est propriétaire dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ; – 0,05 M€ au titre des dépenses liées au « Répertoire national des associations ».
+- 2,4 M€ au titre des deux dernières années du bail de 9 ans, conclu en 2011 par la CNCCFP en lien avec France Domaine ;
+- 0,6 M€ de frais de la commission de propagande ;
+- 0,1 M€ de transferts aux communes ;
+- 0,5 M€ d’acheminement de la propagande électorale ;
+- 3,8 M€ au titre des campagnes audiovisuelles des élections de 2017 et 2018 ;
+- 0,9 M€ de commande de matériel électoral ( cartes électorales, enveloppes de propagande, enveloppes de scrutin, etc) ;
+- 0,5 M€ au titre des diverses dépenses de l’administration centrale et des préfectures ;
+- 0,6 M€ au titre des dépenses informatiques ;
+- 0,3 M€ de subventions aux cultes ;
+- 0,5 M€ liés aux opérations immobilières engagées sur des bâtiments cultuels dont l’État est propriétaire dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ;
+- 0,05 M€ au titre des dépenses liées au « Répertoire national des associations ».
 
 <!-- p. 83 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 83 -->
@@ -3240,12 +3260,19 @@ Les crédits consommés en 2018 sont supérieurs au montant des crédits inscrit
 
 Les dépenses de fonctionnement ont principalement concerné les dépenses liées :
 
-– au scrutin présidentiel (41,8 M€ en AE et 42,9 M€ en CP) dont les remboursements forfaitaires des candidats (41,3 M€ en AE et en CP) ; – aux élections législatives (39,9 M€ en AE et 41,6 M€ en CP) dont les remboursements forfaitaires des candidats (39,4 M€ en AE et en CP) ; – aux élections sénatoriales (2,9 M€ en AE et en CP) ; – aux élections ultramarines et à l’organisation de la consultation en Nouvelle-Calédonie sur l’accession à la pleine souveraineté (4,1 M€ en AE et 4,9 M€ en CP) ;
+- au scrutin présidentiel (41,8 M€ en AE et 42,9 M€ en CP) dont les remboursements forfaitaires des candidats (41,3 M€ en AE et en CP) ;
+- aux élections législatives (39,9 M€ en AE et 41,6 M€ en CP) dont les remboursements forfaitaires des candidats (39,4 M€ en AE et en CP) ;
+- aux élections sénatoriales (2,9 M€ en AE et en CP) ;
+- aux élections ultramarines et à l’organisation de la consultation en Nouvelle-Calédonie sur l’accession à la pleine souveraineté (4,1 M€ en AE et 4,9 M€ en CP) ;
 
 <!-- p. 85 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 85 -->
 
-– à l’organisation des élections européennes de 2019 (0,6 M€ en AE et 0,004 M€ en CP) ; – au règlement des élections de l’Assemblée de Corse en décembre 2017 (0,7 M€ en AE et 1,1 M€ en CP) ; – aux élections partielles (2,2 M€ en AE et en CP) ; – aux dépenses communes de l’administration centrale et des préfectures (2,5 M€ en AE et en CP) ; – aux transferts aux collectivités locales (1 M€ en AE et 0,9 M€ en CP).
+- à l’organisation des élections européennes de 2019 (0,6 M€ en AE et 0,004 M€ en CP) ;
+- au règlement des élections de l’Assemblée de Corse en décembre 2017 (0,7 M€ en AE et 1,1 M€ en CP) ;
+- aux élections partielles (2,2 M€ en AE et en CP) ;
+- aux dépenses communes de l’administration centrale et des préfectures (2,5 M€ en AE et en CP) ;
+- aux transferts aux collectivités locales (1 M€ en AE et 0,9 M€ en CP).
 
 Enfin, 1,3 M€ en AE et 0,9 M€ en CP ont été consommés au titre du maintien en condition opérationnelle et au développement des applications informatiques liées aux élections (e-propagande, élections, e-listelec, répertoire électoral unique et référendum d’initiative partagée).
 
@@ -3327,7 +3354,10 @@ ACTION N° 04 Cultes
 
 Les crédits consommés sur l’action 04 « Cultes » se répartissent de la manière suivante :
 
-– 1,2 M€ en AE et en CP de subventions versées aux établissements publics du culte et aux communes, pour la rénovation d’édifices cultuels dont les communes sont propriétaires dans le cadre du régime concordataire en vigueur dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ; – 0,6 M€ en AE et 0,9 M€ en CP d’opérations immobilières au profit d’implantations cultuelles dont l’État est propriétaire dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ; – 0,7 M€ en AE et 0,8 M€ en CP de dépenses prévues dans le cadre du plan de lutte contre le terrorisme et destinées au financement d’études universitaires en sciences islamiques et sur l’islam de France et aux subventions accordées aux diplômes universitaires de formation civile et civique ; – 5 300€ en AE et 11 300 € en CP dans le cadre de reliquats versées dans le cadre de la réserve parlementaire.
+- 1,2 M€ en AE et en CP de subventions versées aux établissements publics du culte et aux communes, pour la rénovation d’édifices cultuels dont les communes sont propriétaires dans le cadre du régime concordataire en vigueur dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ;
+- 0,6 M€ en AE et 0,9 M€ en CP d’opérations immobilières au profit d’implantations cultuelles dont l’État est propriétaire dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle ;
+- 0,7 M€ en AE et 0,8 M€ en CP de dépenses prévues dans le cadre du plan de lutte contre le terrorisme et destinées au financement d’études universitaires en sciences islamiques et sur l’islam de France et aux subventions accordées aux diplômes universitaires de formation civile et civique ;
+- 5 300€ en AE et 11 300 € en CP dans le cadre de reliquats versées dans le cadre de la réserve parlementaire.
 
 <!-- p. 87 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 87 -->
@@ -3374,7 +3404,8 @@ DÉPENSES D’INTERVENTION
 
 Les crédits d’intervention consommés en 2018 sur cette action correspondent :
 
-– aux subventions versées aux établissements publics du culte, et aux communes pour la rénovation d’édifices cultuels dont elles sont propriétaires dans le cadre du régime concordataire en vigueur en Alsace et en Moselle ; – aux dépenses réalisées dans le cadre du plan de lutte contre le terrorisme.
+- aux subventions versées aux établissements publics du culte, et aux communes pour la rénovation d’édifices cultuels dont elles sont propriétaires dans le cadre du régime concordataire en vigueur en Alsace et en Moselle ;
+- aux dépenses réalisées dans le cadre du plan de lutte contre le terrorisme.
 
 Les dépenses réalisées dans le cadre du plan de lutte contre le terrorisme pour un montant total de 0,7 M€ en AE et 0,8 M€ en CP ont été consacrées au financement d’études universitaires en sciences islamiques et sur l’islam de France (0,4 M€ en AE et 0,3 M€ en CP) ainsi qu’aux subventions accordées aux dix-huit diplômes universitaires de formation civile et civique (0,3 M€ en AE et 0,4 M€ en CP). Cette consommation comprend également des dépenses liées au fonctionnement telles que des frais de déplacement, etc.
 

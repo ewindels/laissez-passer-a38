@@ -2837,9 +2837,7 @@ Au 31 décembre 2022 :
 
 - Une centaine d’associations ont été agréées pour la mise en œuvre du parcours de sortie de la prostitution ;
 
-- 643 parcours de sortie de la prostitution sont en cours, autorisés par décision préfectorale
-
-(446 au 31/12/2021).
+- 643 parcours de sortie de la prostitution sont en cours, autorisés par décision préfectorale (446 au 31/12/2021).
 
 Depuis 2017, 1 242 personnes ont bénéficié d’un parcours de sortie de prostitution.
 

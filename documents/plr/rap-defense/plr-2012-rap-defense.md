@@ -2041,9 +2041,7 @@ DÉPENSES D’INTERVENTION
 
 L’année 2012 a été marquée par :
 
-- la confirmation du rôle du Comité de cohérence de la recherche stratégique et de la prospective de défense
-
-(CCRP) en matière de gouvernance ministérielle, sur la base notamment de ses travaux préparatoires à la réactualisation du Livre blanc sur la défense et la sécurité nationale ;
+- la confirmation du rôle du Comité de cohérence de la recherche stratégique et de la prospective de défense (CCRP) en matière de gouvernance ministérielle, sur la base notamment de ses travaux préparatoires à la réactualisation du Livre blanc sur la défense et la sécurité nationale ;
 
 - la suite de la montée en puissance de l’Institut de recherche stratégique de l’école militaire (IRSEM), en parallèle et sous l'autorité fonctionnelle du CCRP ;
 
@@ -3050,9 +3048,7 @@ Ces mouvements portent la ressource disponible en AE et CP à 41,54 M€.
 
 Les crédits d’activités et de fonctionnement des armées, pour cette action, comprennent :
 
-- les budgets alloués aux PPE et le paiement de certaines dépenses réalisées à leur profit à l’échelon central
-
-(7 M€) ;
+- les budgets alloués aux PPE et le paiement de certaines dépenses réalisées à leur profit à l’échelon central (7 M€) ;
 
 - l’aide conventionnelle versée au gouvernement de la République de Djibouti en raison de l’implantation de forces permanentes françaises sur son territoire (18,5 M€) ;
 
@@ -5486,7 +5482,11 @@ Les données présentées relatives à la réalisation des effectifs sont issues
 
 Le programme 178 rassemble 88 % des effectifs du ministère de la défense. Il se décompose en 16,5 % de personnel civil et 83,5 % de militaires. Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à -7 540 ETPT en LFI décomposés en :
 
-❑ -3 570 ETPT au titre des extensions en année pleine des économies de 2011, ❑ -3 472 ETPT au titre des économies en 2012, ❑ - 503 ETPT au titre des transferts internes, ❑ - 34 ETPT au titre des transferts externes, ❑ +39 ETPT au titre des créations d'emplois Cyberdéfense y compris la mesure de périmètre des créations
+- -3 570 ETPT au titre des extensions en année pleine des économies de 2011,
+- -3 472 ETPT au titre des économies en 2012,
+- - 503 ETPT au titre des transferts internes,
+- - 34 ETPT au titre des transferts externes,
+- +39 ETPT au titre des créations d'emplois Cyberdéfense y compris la mesure de périmètre des créations
 
 <!-- tableau id=p144-t272 pages=144 -->
 2010 et 2011. Le tableau suivant présente la répartition des effectifs militaires selon les responsables organiques.
@@ -6537,9 +6537,7 @@ OB « DIRISI - Équipements hors domaine SIC » Cette opération budgétaire a p
 
 - le déménagement du fédérateur de l’intradef sécurisé (0,4 M€) ;
 
-- la protection électronique des locaux de transit et de desserte SIC de l'opérateur DIRISI en base de défense
-
-(0,3 M€). OB « Moyens interarmées du CEMA/SIC » Les principales dépenses réalisées sur cette OB en 2012 ont permis d’acheter du matériel pour des extensions de réseaux internationaux (0,2 M€). Compte tenu des priorités, les autres opérations ont été reportées en 2013.
+- la protection électronique des locaux de transit et de desserte SIC de l'opérateur DIRISI en base de défense (0,3 M€). OB « Moyens interarmées du CEMA/SIC » Les principales dépenses réalisées sur cette OB en 2012 ont permis d’acheter du matériel pour des extensions de réseaux internationaux (0,2 M€). Compte tenu des priorités, les autres opérations ont été reportées en 2013.
 
 ### OPERATION STRATEGIQUE : EPM (ENTRETIEN PROGRAMME DES MATERIELS)
 
@@ -6735,9 +6733,7 @@ Cette opération stratégique regroupe l’ensemble des crédits liés à la pr�
 
 - le positionnement des dépenses générées par les célébrations du 14 juillet et du 11 novembre, considérées comme des activités opérationnelles, sur cette OB (2 M€) ;
 
-- la prise en compte sur cette OB des crédits « métier » du Centre expert des ressources humaines et de la solde
-
-(CERHS) et d’une partie des crédits d’activités des organismes de formations de l’armée de Terre programmée sur l’OB Soutien des ressources humaines.
+- la prise en compte sur cette OB des crédits « métier » du Centre expert des ressources humaines et de la solde (CERHS) et d’une partie des crédits d’activités des organismes de formations de l’armée de Terre programmée sur l’OB Soutien des ressources humaines.
 
 <!-- p. 174 -->
 <!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -6885,9 +6881,7 @@ Le périmètre des équipements d’accompagnement (EAC) recouvre :
 <!-- p. 179 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 179 -->
 
-- pour 3 % des ressources, des expérimentations et évaluations de la Section technique de l’armée de Terre
-
-(STAT), ainsi que la montée en puissance des systèmes d’information nécessaires à la maintenance et aux équipements de préparation opérationnelle ;
+- pour 3 % des ressources, des expérimentations et évaluations de la Section technique de l’armée de Terre (STAT), ainsi que la montée en puissance des systèmes d’information nécessaires à la maintenance et aux équipements de préparation opérationnelle ;
 
 - pour 3 % des ressources, les dépenses d’infrastructure en opérations extérieures (groupes électrogènes notamment). 2. Aspects financiers
 
@@ -7696,9 +7690,7 @@ Cette opération regroupe les acquisitions et la maintenance des équipements et
 
 La consommation sur cette ligne est supérieure de 54,5 M€ en AE et de 55,2 M€ en CP à la prévision. Cet écart s’explique tout d’abord par l’augmentation de l'activité hospitalière sur l'ensemble des 9 hôpitaux militaires, (+5,4% de séjours hospitaliers par rapport à 2011) qui a généré un accroissement des charges variables hospitalières (consommables santé, médicaments, dispositifs médicaux…) pour un surcoût estimé à 12 M€. L’effet volume (hausse du nombre de patients) se conjugue à une augmentation des prix sur ce poste notamment pour les dispositifs à usage unique stériles et les médicaments. Au regard du nombre croissant de prises en charge de patients dans les services d’oncologie, un recours à des molécules onéreuses a généré un surcoût à hauteur de 2 M€ par rapport à la prévision. De même, l’augmentation de 14 % des actes radiologiques induit un surcoût de 1 M€. Par ailleurs, les retards pris dans le déploiement du système d’information logistique ont incité la chaîne du ravitaillement à augmenter les stocks en début d’exercice (9 M€ en AE). Enfin, l’application de la norme ISO 15189 relative aux exigences de qualités et de compétences propres aux laboratoires de biologie médicale a entraîné un coût de 5 M€ (achat de réactifs et étalonnement des machines). Enfin, le reliquat de l’écart constaté par rapport à la prévision correspond à une évaluation insuffisante en PAP des conséquences de l’augmentation de l’activité liée à l’annualité 2012 du plan d’action hospitalier sur les ressources à consacrer à l’activité « Acquisitions et distribution de produits spécifiques au SSA ». OB Mobilité des personnels : Cette opération budgétaire est consacrée aux dépenses induites par les mutations avec changement de résidence. Les montants exécutés sur cette OB, supérieurs aux prévisions de 0,7 M€, correspondent aux consommations constatées en 2011 sur le même périmètre. Ils illustrent la difficulté à contraindre les dépenses liées à la mobilité dans le cadre de la réorganisation actuelle du SSA. OB Subventions et transferts : Cette opération regroupe les subventions accordées par le SSA. L’écart constaté (+1 M€ en AE) s’explique par :
 
-- le versement en 2012 des fonds européens destinés au projet de recherche ANTIBOTABE coordonné par le SSA
-
-(0,5 M€). Les dépenses relatives à un projet de recherche de cette nature sont fonction de l’état d’avancement du projet et peuvent difficilement être planifiées avec précision ;
+- le versement en 2012 des fonds européens destinés au projet de recherche ANTIBOTABE coordonné par le SSA (0,5 M€). Les dépenses relatives à un projet de recherche de cette nature sont fonction de l’état d’avancement du projet et peuvent difficilement être planifiées avec précision ;
 
 - l’imputation sur cette OB de la participation aux frais de fonctionnement des crèches (0,5 M€). Cette subvention était imputée jusqu’en 2011 sur l’activité « fonctionnement des hôpitaux ». L’imputation sur l’OB subventions et transferts est conforme à l’objet et à la nature de la dépense et permet d’améliorer la qualité de l’information budgétaire. Cette évolution a été entérinée dans le cadre du PAP 2013. OB Communication et relations publiques : Cette OB regroupe les actions de communication (participation à des salons professionnels, publication de brochures, etc.) et le poste « documentation générale et abonnements ». La réalisation est conforme à la prévision. OB Soutien des matériels communs : Cette OB finance principalement l’acquisition et le maintien en condition des matériels routiers (dont les ambulances) dont la gestion n’a pas été confiée aux bases de défense. L’écart constaté entre la consommation et la prévision (+0,1 M€ en AE) correspond à l’absence de prise en compte en programmation des dépenses de réparation des véhicules de service accidentés. La surconsommation en CP résulte de la résorption d’un reste à payer sur des engagements antérieurs OB Fonctionnement courant : Cette OB comprend principalement :
 
@@ -7881,9 +7873,7 @@ OB « compensatrice SNCF » Cette OB finance la quote-part des BdD à la compens
 
 Brest pour un montant de 28 M€. La notification de ce marché initialement prévue en 2013 a du être avancée en 2012 pour permettre au titulaire de réaliser les investissements indispensables préalables au début d’exécution en 2013 ;
 
-- la mise en œuvre de mesures de restrictions (annulation de missions…) sur les déplacements du personnel
-
-(-3,0 M€ en AE et CP). Par ailleurs, l’engagement du marché de transport sur la rade de Brest (fin décembre 2012) n’a pas permis de procéder au paiement de l’avance forfaitaire en 2012. OB « fonctionnement courant » Les dépenses exécutées sur cette OB recouvrent des domaines divers, d’un montant financier conséquent :
+- la mise en œuvre de mesures de restrictions (annulation de missions…) sur les déplacements du personnel (-3,0 M€ en AE et CP). Par ailleurs, l’engagement du marché de transport sur la rade de Brest (fin décembre 2012) n’a pas permis de procéder au paiement de l’avance forfaitaire en 2012. OB « fonctionnement courant » Les dépenses exécutées sur cette OB recouvrent des domaines divers, d’un montant financier conséquent :
 
 - les produits pétroliers non opérationnels pour les véhicules non tactiques (33,4 M€) ;
 
@@ -9794,7 +9784,12 @@ SCHEMA D’EMPLOIS
 <!-- p. 262 -->
 <!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-Les données présentées relatives à la réalisation des effectifs sont issues de l’outil interministériel de décompte des emplois INDIA-ODE. Le programme 212 rassemble 4,5 % des effectifs du ministère de la défense. Il se décompose en 76,5 % de personnel civil et 23,5 % de militaires. Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à +554 ETPT en LFI décomposés en : ❑ -130 ETPT au titre des extensions en année pleine des économies de 2011 ; ❑ -114 ETPT au titre des économies en 2012 ; ❑ + 873 ETPT au titre des transferts internes ; ❑ - 75 ETPT au titre des transferts externes.
+Les données présentées relatives à la réalisation des effectifs sont issues de l’outil interministériel de décompte des emplois INDIA-ODE. Le programme 212 rassemble 4,5 % des effectifs du ministère de la défense. Il se décompose en 76,5 % de personnel civil et 23,5 % de militaires. Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à +554 ETPT en LFI décomposés en :
+
+- -130 ETPT au titre des extensions en année pleine des économies de 2011 ;
+- -114 ETPT au titre des économies en 2012 ;
+- + 873 ETPT au titre des transferts internes ;
+- - 75 ETPT au titre des transferts externes.
 
 ### FLUX DE SORTIES ET D’ENTREES
 
@@ -10361,9 +10356,7 @@ Les ressources nécessaires au financement de cette redevance, dans la durée, s
 
 - des loyers acquittés pour la DGA à Bagneux (16 M€ par an de 2016 à 2041) ;
 
-- des dépenses de personnel hors pensions correspondant aux activités de soutien de l’administration centrale
-
-(34 M€ par an de 2014 à 2041) ;
+- des dépenses de personnel hors pensions correspondant aux activités de soutien de l’administration centrale (34 M€ par an de 2014 à 2041) ;
 
 - des loyers budgétaires des emprises parisiennes du ministère, hors Balard, pouvant être affectés au financement de l’opération (13 M€ par an de 2011 à 2015) ;
 
@@ -11038,11 +11031,7 @@ Cette OB regroupe les frais de transport et de déplacement des personnels. La p
 
 Cette OB comprend les dépenses relatives :
 
-- aux dépenses de télécommunication (0,13 M€ en AE et 0,17 M€ en CP), - à l’approvisionnement et au maintien en condition des matériels de télématique, informatique et bureautique
-
-(0,48 M€ en AE/CP), - à l’entretien courant du parc immobilier incluant le nettoyage des locaux, le gardiennage, la collecte des déchets et l’entretien des espaces verts (0,52 M€ en AE et 0,46 M€ en CP), - ainsi que le fonctionnement des bâtiments comprenant les dépenses d’eau, de gaz, d’électricité et de chauffage
-
-(0,23 M€ en AE et 0,31 M€ en CP). L’écart constaté en AE sur cette OB (-0,13 M€) provient de corrections d’engagements juridiques (EJ) sur gestions antérieures à 2012 qui ont générés une minoration de la consommation des AE de l’année 2012.
+- aux dépenses de télécommunication (0,13 M€ en AE et 0,17 M€ en CP), - à l’approvisionnement et au maintien en condition des matériels de télématique, informatique et bureautique (0,48 M€ en AE/CP), - à l’entretien courant du parc immobilier incluant le nettoyage des locaux, le gardiennage, la collecte des déchets et l’entretien des espaces verts (0,52 M€ en AE et 0,46 M€ en CP), - ainsi que le fonctionnement des bâtiments comprenant les dépenses d’eau, de gaz, d’électricité et de chauffage (0,23 M€ en AE et 0,31 M€ en CP). L’écart constaté en AE sur cette OB (-0,13 M€) provient de corrections d’engagements juridiques (EJ) sur gestions antérieures à 2012 qui ont générés une minoration de la consommation des AE de l’année 2012.
 
 ### OPERATION STRATEGIQUE : DISSUASION
 
@@ -12181,9 +12170,7 @@ Ce programme porte sur :
 
 - l’installation d’un centre de détection et de contrôle de type ARS16 à Cinq-Mars-La-Pile ;
 
-- les travaux préalables d’infrastructure sur de multiples sites pour l’installation de radars haute et moyenne portée
-
-(HMA), de radars 2D ou 3D, de radars d’atterrissage de nouvelle génération, et pour le déplacement de moyens d’aide à la navigation (ILS17) ;
+- les travaux préalables d’infrastructure sur de multiples sites pour l’installation de radars haute et moyenne portée (HMA), de radars 2D ou 3D, de radars d’atterrissage de nouvelle génération, et pour le déplacement de moyens d’aide à la navigation (ILS17) ;
 
 - l’installation d’un centre multi-missions (CMM) sur la base aérienne 118 de Mont-de-Marsan.
 
@@ -12640,9 +12627,7 @@ Seules les opérations d'infrastructure connexes sont décrites ci-dessous. Le p
 
 Les objectifs poursuivis sont les suivants :
 
-- accompagnement de la délégation pour le regroupement des états-majors et services centraux de la défense
-
-(DRESD) ayant permis de notifier le PPP dans les délais demandés ;
+- accompagnement de la délégation pour le regroupement des états-majors et services centraux de la défense (DRESD) ayant permis de notifier le PPP dans les délais demandés ;
 
 - relogement des entités déménagées sur les sites d'Arcueil, Balard (parcelle Est), Villacoublay et Vanves, tout en respectant le calendrier imposé.
 
@@ -12841,16 +12826,12 @@ Microsoft, SAP - Business Objects et Oracle (28,87 M€ en AE) ;
 
 - la continuation du déploiement du système de solde interarmées LOUVOIS (8,07 M€ en AE) ;
 
-- le lancement de la réalisation du système d'information du soutien de l'homme et des matériels communs
-
-(ARES : 3,93 M€ en AE) ;
+- le lancement de la réalisation du système d'information du soutien de l'homme et des matériels communs (ARES : 3,93 M€ en AE) ;
 
 <!-- p. 327 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 327 -->
 
-- la préparation de la mise en service progressive du système de carte d'identité multiservices du ministère
-
-(CIMS) offrant un accès simplifié à un bouquet de services (accès aux applications informatiques, aux sites de la défense, carte unique pour la restauration…), au travers d'un badge sécurisé (0,38 M€ en AE) ;
+- la préparation de la mise en service progressive du système de carte d'identité multiservices du ministère (CIMS) offrant un accès simplifié à un bouquet de services (accès aux applications informatiques, aux sites de la défense, carte unique pour la restauration…), au travers d'un badge sécurisé (0,38 M€ en AE) ;
 
 - la poursuite de la phase d'achèvement du nouveau système d'information pour la gestion et l'administration des licences d'exportation (SIGALE) devant remplacer à l'horizon 2013 le système d'information du contrôle des exportations (SIEX_V2), soit 4,94 M€ en AE.
 
@@ -16635,7 +16616,11 @@ Le programme 146 rassemble 4 % des effectifs du ministère de la défense. Il se
 
 Le schéma d’emplois 2012 (au périmètre du PMEA) est fixé à -496 ETPT décomposés en :
 
-❑ -150 ETPT au titre des extensions en année pleine des économies de 2011, ❑ -159 ETPT au titre des économies en 2012, ❑ -230 ETPT au titre des transferts internes, ❑ -1 ETPT au titre des transferts externes, ❑ +44 ETPT au titre des créations cyberdéfense y compris la mesure de périmètre des créations 2010 et 2011.
+- -150 ETPT au titre des extensions en année pleine des économies de 2011,
+- -159 ETPT au titre des économies en 2012,
+- -230 ETPT au titre des transferts internes,
+- -1 ETPT au titre des transferts externes,
+- +44 ETPT au titre des créations cyberdéfense y compris la mesure de périmètre des créations 2010 et 2011.
 
 ### FLUX DE SORTIES ET D’ENTRÉES
 
@@ -16994,9 +16979,7 @@ Les mesures indemnitaires en faveur du personnel civil du programme 146 ont perm
 
 - l'augmentation de la prime de rendement des personnels techniques ;
 
-- l’augmentation de la rémunération des ingénieurs et techniciens du cadre technico-commercial
-
-(ICT/TCT) ;
+- l’augmentation de la rémunération des ingénieurs et techniciens du cadre technico-commercial (ICT/TCT) ;
 
 S’agissant du personnel militaire, le plan catégoriel a permis le financement de l’effet report de l’harmonisation de l’IRE qui s’est traduite par le passage du nombre de groupe de grade de 30 à 18 ainsi que la poursuite de la réforme de l’indemnité de résidence à l’étranger par la mise en application du versement de l’ISSE au premier jour et la création d’une nouvelle circonscription territoriale d'IRE propre à Stavanger en Norvège.
 
@@ -18408,9 +18391,7 @@ Cette sous-action comprend les prestations et fournitures suivantes :
 
 - la constitution de deux plates-formes de référence étatiques ;
 
-- l’acquisition et l’installation des matériels et progiciels sur les porteurs en service et les centres à terre
-
-(181 configurations pour l’ensemble des sites) ;
+- l’acquisition et l’installation des matériels et progiciels sur les porteurs en service et les centres à terre (181 configurations pour l’ensemble des sites) ;
 
 - la documentation et la formation initiale ;
 
@@ -19512,9 +19493,7 @@ ROEM TACTIQUE (CATIZ et STERNES) : Le projet ROEM Tactique a pour objectif :
 
 - de réaliser les stations de guerre électronique CATIZ intégrées sur Véhicule de l’Avant Blindé ;
 
-- de concevoir et réaliser des charges utiles de guerre électronique à intégrer sur différents porteurs des armées
-
-(STERNES).
+- de concevoir et réaliser des charges utiles de guerre électronique à intégrer sur différents porteurs des armées (STERNES).
 
 #### SDT/SDAM
 
@@ -23034,9 +23013,7 @@ La cible de l’opération M2000D Rénovation à mi-vie sera précisée lors du 
 
 MIDE : Le MIDE est un missile air-air doté d'un autodirecteur électromagnétique actif et d'une propulsion à statoréacteur. Il est développé en coopération en vue de son intégration sur Rafale. Mirage 2000D Rénovation à mi-vie : cette opération vise à moderniser les Mirage 2000D pour leur permettre de contribuer à la tenue des contrats opérationnels au-delà de 2020 (traitement d’obsolescences, améliorations fonctionnelles…). AVSIMAR : l’opération comprend plusieurs phases :
 
-- phase 1 : la transformation en cours de réalisation de 4 « Falcon 50 » en avions de surveillance maritime
-
-(SURMAR) ;
+- phase 1 : la transformation en cours de réalisation de 4 « Falcon 50 » en avions de surveillance maritime (SURMAR) ;
 
 - phases ultérieures : acquisition d’une capacité de surveillance et d’intervention maritime en cohérence avec le besoin de l’action de l’Etat en mer à l’horizon 2015. SECOIA :
 
@@ -24153,9 +24130,7 @@ L'activité de la CPPE en 2012 a conduit à la réalisation de projets dont les 
 
 - l'IPER adaptation M51 du SNLE « Le Vigilant » ;
 
-- les engins et embarcations (EDA-R, ECUME, RP30, bâtiments de soutien et d'assistance hauturiers
-
-(BSAH), chalands multi-missions (CMM), etc.).
+- les engins et embarcations (EDA-R, ECUME, RP30, bâtiments de soutien et d'assistance hauturiers (BSAH), chalands multi-missions (CMM), etc.).
 
 ### 2. ASPECTS FINANCIERS
 
@@ -24170,9 +24145,7 @@ Autorisations d'engagement et crédits de paiement (en€)
 
 L’OB « fonctionnement courant » se divise en quatre activités :
 
-- L’activité « Produits pétroliers non opérationnels » est principalement impactée par l’activité des flottes montantes
-
-(NH90 et Rafale) et les prix croissants du baril de pétrole qui contribuent à la forte augmentation des coûts du mètre cube à ressource constante.
+- L’activité « Produits pétroliers non opérationnels » est principalement impactée par l’activité des flottes montantes (NH90 et Rafale) et les prix croissants du baril de pétrole qui contribuent à la forte augmentation des coûts du mètre cube à ressource constante.
 
 - L’activité « Fonctionnement courant » recouvre le renouvellement et l’entretien du matériel commun, les équipements et produits industriels, ainsi que l’achat de quincaillerie, matériels électriques et outillages.
 

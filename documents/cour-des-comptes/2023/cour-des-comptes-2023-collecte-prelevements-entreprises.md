@@ -27,8 +27,6 @@ errata: []
 
 ##### Juin 2023
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -86,8 +84,6 @@ errata: []
 - Annexes — p. 127
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -111,8 +107,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-⁂
-
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L. 143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
 Le rapport a été préparé par une formation interchambres relative à la collecte des prélèvements versés par les entreprises, commune aux 1ère et 6ème chambres.
@@ -122,8 +116,6 @@ L’instruction a été menée auprès des principaux services et organismes en 
 Par ailleurs, un comité de suivi a été constitué, comprenant des acteurs en lien avec le sujet de l’enquête (dirigeants d’entreprises, juristes, éditeurs de logiciel, experts-comptables). Il a été auditionné par la formation interchambres à deux reprises, au début des travaux et une fois l’instruction avancée.
 
 Des éléments de comparaison internationale ont été repris de publications de l’Organisation de coopération et de développement économiques (OCDE).
-
-⁂
 
 Le projet de rapport  a été préparé, puis délibéré le 6 avril 2023, par la formation interchambres relative à la collecte des prélèvements versés par les entreprises, présidée par M. Laboureix, conseiller maître, et composée de MM. Belluteau, Kesler, Mme Lignot-Leloup, M. Fourrier, conseillers maîtres, ainsi que, en tant que rapporteur général, M. Louis-Paul Pelé, conseiller maître en service extraordinaire, en tant que rapporteurs, M. Perrin, conseiller référendaire, Mme Chaffard, M. Vacchino, conseillers référendaires en service extraordinaire et, en tant que contre-rapporteur, M. Jean-Pierre Viola, conseiller maître.
 
@@ -137,8 +129,6 @@ PROCÉDURES ET MÉTHODES
 Il a été examiné le 18 avril 2023 par le comité du rapport public et
 
 des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, Mme Podeur, M. Charpy, Mmes Camby et Démier, M. Bertucci, Mme Hamayon, M. Meddah, présidentes et présidents de chambre de la Cour, M. Michaut, M. Advielle, M. Lejeune et Mme Renet, présidente et présidents de chambre régionale des comptes, et M. Gautier, procureur général, entendu en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1195,8 +1185,6 @@ Par ailleurs, la mesure ne permet pas de garantir une meilleure sécurité jurid
 
 En revanche, les entreprises souhaitent bénéficier de plus d’explications en amont du contrôle, tout particulièrement lors de son lancement, pour comprendre ce qui va être contrôlé et être tenues informées, au fur et à mesure de la procédure, des points traités et des conclusions provisoires des inspecteurs. La charte du cotisant contrôlé (dans la sphère sociale)93 et la charte des droits et obligations du contribuable vérifié (dans la sphère fiscale)94 doivent à cet égard toujours être mentionnées et explicitées lors des contrôles. Ces deux documents, très régulièrement actualisés par les administrations, ont des visées informatives et pédagogiques. Ils présentent les types de contrôles et leur déroulement, mais aussi les sanctions encourues par les entreprises, notamment en cas d’obstruction de leur part. L’appropriation de ces chartes par les entreprises est cependant partielle et il revient à l’administration qui lance le contrôle d’en expliciter l’application.
 
-⁂
-
 [^91]: 91 L’article L. 52 du Livre des procédures fiscales limite à 3 mois la durée de vérification sur place dans le cadre d’un contrôle. 92 Article L. 243-13 du code de la sécurité sociale modifié. 93 Visée à l’article R. 243-59 du code de la sécurité sociale. 94 Mentionnée à l’article L. 47 du code des procédures fiscales.
 
 <!-- p. 71 -->
@@ -1807,8 +1795,6 @@ Dans le même esprit, il conviendrait aussi que l’organisation convenue entre 
 
 Enfin, alors que les réponses apportées aux éditeurs de logiciels et aux entreprises ont pâti de délais parfois excessifs et de difficultés de coordination lors des tests organisés en 2022, la mise en œuvre d’une conduite de changement apportant des réponses rapides et concertées serait elle aussi indispensable.
 
-⁂
-
 La Cour recommande ainsi de mener à bien le transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés, dans le cadre d’une organisation cible associant l’Agirc-Arrco et garantissant la prise en compte des mêmes montants de salaires pour calculer les cotisations exigibles et les points de retraite complémentaire. Il permettrait de mettre fin à la grave anomalie que constitue l’absence de contrôle de l’assiette des cotisations Agirc-Arrco et d’appliquer les dispositions de l’article L. 243-7 du code de la sécurité sociale en les intégrant aux contrôles effectués par les Urssaf. Quel que soit le calendrier qui serait retenu pour ce transfert, les travaux engagés par l’Acoss, l’Agirc-Arrco et la direction de la sécurité sociale pour fiabiliser les déclarations et mettre en place des retours coordonnés vers les déclarants doivent être menés à leur terme.
 
 <!-- p. 106 -->
@@ -1917,8 +1903,6 @@ Cette utilisation des données de « Portailpro » laisse augurer de potentialit
 En procurant une vue d’ensemble des situations des entreprises vis-à-vis des réseaux de collecte, la « vue agent » pourrait également être utile à la détection des difficultés financières des entreprises dans les instances en charge de l’accompagnement des entreprises en difficulté.
 
 En 2023, une première expérimentation de ce projet de vision consolidée doit être menée par la MFR, à droit constant, afin d’éclairer les possibles gains d’usage et d’efficacité. Douze cas « métier » correspondant à l’application de certaines procédures ont été retenus. L’extension du périmètre de l’expérimentation nécessitera des adaptations informatiques, organisationnelles et juridiques en matière de respect des règles de confidentialité et de partage des données.
-
-⁂
 
 Au vu des enjeux et des potentialités de cet outil, les travaux de développement de « Portailpro » devraient être poursuivis, sous le pilotage de la mission France Recouvrement. Toutefois, bien que la DGFiP ait indiqué à la Cour qu’elle avait proposé de prolonger la mission jusqu’à fin 2025, son mandat prend fin au 31 décembre 2023 en application des textes en vigueur145. Il convient dès lors de prolonger le mandat de la MFR, en le recentrant sur l’extension des fonctionnalités de « portailpro.gouv.fr » pour les entreprises et la mutualisation des informations relatives aux entreprises entre les administrations de collecte.
 
@@ -2070,8 +2054,6 @@ Afin d’harmoniser les délais maximaux de recouvrement des créances entre les
 
 Cette unification des systèmes juridiques de recouvrement forcé des créances fiscales et sociales favoriserait en retour la mutualisation d’une partie des actions de recouvrement forcé entre les deux réseaux de collecte, pour lesquels les justifications des différences procédurales doivent être réexaminés. Cela permettrait notamment de prévenir une duplication de leurs efforts respectifs à l’égard de certains débiteurs.
 
-⁂
-
 Le renforcement des coopérations entre le réseau de la DGFiP et celui des Urssaf constitue un enjeu stratégique pour améliorer l'exercice de leurs obligations déclaratives par les entreprises, le contrôle de l’exhaustivité des assiettes déclarées, l’efficacité des actions de recouvrement des sommes exigibles et l’accompagnement des entreprises en difficulté. Les échanges entre la DGFiP et l’Acoss se sont développés au cours de la période récente. Toutefois, la « feuille de route » commune qui en constitue la matrice ne comporte pas de calendrier, ni d’échéances précises, au risque que les chantiers engagés ou envisagés soient suspendus par manque de ressources à leur consacrer ou par désintérêt par rapport à des enjeux internes aux deux réseaux.
 
 Alors que la convention d’objectifs et de gestion de l’Acoss pour les années 2018 à 2022 et le contrat d’objectifs et de moyens de la DGFiP pour les années 2020 à 2022 n’abordaient aucunement les coopérations avec l’autre réseau, il conviendrait pour l’avenir de reconnaître un caractère stratégique à leur développement dans le cadre d’un projet structuré.
@@ -2118,8 +2100,6 @@ La Cour formule les recommandations suivantes :
 \9. amplifier les coopérations entre la DGFiP et les Urssaf en matière de fiabilisation des populations de déclarants, de contrôle, de recouvrement et d’accompagnement des entreprises en difficulté et doter ces coopérations d’une gouvernance de projet structurée (ministère des comptes publics, ministère de la santé et de la prévention, Acoss) ;
 
 \10. progresser dans l’harmonisation des procédures de recouvrement forcé entre les administrations fiscale et sociale de collecte, en priorité sur les saisies auprès de tiers détenteurs, les délais de prescription, les délais maximaux de recouvrement et la flagrance sociale (ministère des comptes publics, ministère de la santé et de la prévention, Acoss).
-
-•
 
 <!-- p. 123 -->
 <!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

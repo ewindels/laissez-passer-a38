@@ -576,7 +576,7 @@ Dans son rapport de juillet 2024, la Cour des comptes dresse un bilan positif de
 
 ###### L’État, un actionnaire de long terme
 
-###### – les entreprises en difficulté dont la disparition pourrait entraîner un risque systémique ou une perte d’indépendance.
+- les entreprises en difficulté dont la disparition pourrait entraîner un risque systémique ou une perte d’indépendance.
 
 L’Agence des participations de l’État incarne et exerce les missions de l’État actionnaire, dans le cadre des orientations fixées par le Gouvernement et dans les entreprises de son périmètre, définies par l’annexe au décret n° 2004‑963 du 9 septembre 2004. La création de l’Agence en qualité de service à compétence nationale répondait à la nécessité d’incarner au sein de l’État le rôle d’actionnaire et celui de promotion de ses intérêts patrimoniaux, distinct des fonctions régulatrices, de prélèvement d’impôts, de tutelle sectorielle ou d’acheteur que l’État exerce par ailleurs.
 
@@ -675,7 +675,7 @@ Les trois Cercles entreprises (RSE, Achats et RH) sont des communautés d’expe
 
 - Marque employeur
 
-###### • 36 témoignages d’entreprises
+###### 36 témoignages d’entreprises
 
 - Trajectoire de décarbonation
 
@@ -1006,7 +1006,7 @@ Finalement,  le 19 juin 2025, l’État a également annoncé sa participation, 
 
 Le tableau ci-dessous présente les principaux indicateurs de la performance financière du portefeuille, agrégés selon 3 méthodes distinctes :
 
-###### – Méthode économique : cette méthode
+###### Méthode économique : cette méthode
 
 consiste à utiliser les comptes combinés en réintégrant les quotes-parts de participation dans les entreprises mises en équivalence ;
 
@@ -1169,7 +1169,7 @@ Les investissements de SNCF se sont élevés à 8,8 Md€ (8,1 Md€ en 2023). I
 | 8% 6% | 8% 9% 6% 5% |
 | › 23% | 22% 21% |
 | › 63% | 64% 66% |
-| › 2022 ■EDF | 2023 2024 ■SNCF ■ RATP ■Autres |
+| › 2022 ■EDF | - 2023 2024 ■SNCF<br>- RATP ■Autres |
 <!-- /tableau -->
 
 80
@@ -1804,13 +1804,13 @@ L’année 2024 a été marquée par d’excellents résultats sur le plan opér
 
 ###### Quelques faits notables en 2024-2025 :
 
-– RTE a publié en février 2025 les principales orientations de son schéma décennal de développement du réseau, qui intègre une trajectoire d’investissements de 100 Md€2024 à horizon 2040 ;
+- RTE a publié en février 2025 les principales orientations de son schéma décennal de développement du réseau, qui intègre une trajectoire d’investissements de 100 Md€2024 à horizon 2040 ;
 
-– La Commission de Régulation de l’Énergie (CRE) a publié en mars 2025 sa décision sur le tarif d’utilisation des réseaux publics d’électricité pour la période 2025-2028. Cela s’est traduit par une augmentation de 9,6 % du tarif de transport au 1er février 2025 ;
+- La Commission de Régulation de l’Énergie (CRE) a publié en mars 2025 sa décision sur le tarif d’utilisation des réseaux publics d’électricité pour la période 2025-2028. Cela s’est traduit par une augmentation de 9,6 % du tarif de transport au 1er février 2025 ;
 
 Si cette hausse des investissements s’est accompagnée d’une augmentation de la dette nette de l’entreprise (11,8 Md€ à fin 2024, en hausse de 1,3Md€), S&P a maintenu la notation financière de RTE à A, un très bon niveau reflétant notamment sa bonne situation financière et son modèle d’affaires résilient.
 
-– RTE a conclu plusieurs contrats d’ampleur pour sécuriser ses approvisionnements en matériels stratégiques. En mai 2024, un contrat de 4,5 Md€ a été conclu avec Chantiers de l’Atlantique et Hitachi Energy pour la construction de 3 plateformes électriques en mer. En octobre 2024, RTE a réservé 5200km de câbles souterrains pour environ 1 Md€.
+- RTE a conclu plusieurs contrats d’ampleur pour sécuriser ses approvisionnements en matériels stratégiques. En mai 2024, un contrat de 4,5 Md€ a été conclu avec Chantiers de l’Atlantique et Hitachi Energy pour la construction de 3 plateformes électriques en mer. En octobre 2024, RTE a réservé 5200km de câbles souterrains pour environ 1 Md€.
 
 Certains évènements exogènes (notamment un faible prix des enchères de capacité et de moindres recettes aux interconnexions) ont pesé sur les résultats comptables de l’entreprise en 2024, mais cela n’emportera pas de conséquence à terme pour RTE, qui sera compensée dès l’année prochaine à due concurrence.
 

@@ -58,7 +58,11 @@ Nombre de dépenses fiscales : 6
 
 Opérateurs de la mission :
 
-• Musée de l’air et de l’espace, musée de l’armée, musée national de la marine. • École nationale supérieure de techniques avancées Bretagne, École nationale supérieure de techniques avancées Paris Tech, École navale, École polytechnique, Institut supérieur de l’aéronautique et de l’espace. • Office national d’études et de recherches aérospatiales (ONERA) • Établissement de communication et de production audiovisuelles de la défense (ECPAD) • Service hydrographique et océanographique de la marine (SHOM)
+- Musée de l’air et de l’espace, musée de l’armée, musée national de la marine.
+- École nationale supérieure de techniques avancées Bretagne, École nationale supérieure de techniques avancées Paris Tech, École navale, École polytechnique, Institut supérieur de l’aéronautique et de l’espace.
+- Office national d’études et de recherches aérospatiales (ONERA)
+- Établissement de communication et de production audiovisuelles de la défense (ECPAD)
+- Service hydrographique et océanographique de la marine (SHOM)
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
@@ -1127,17 +1131,17 @@ Enfin, l’État a mis en place un contrat d’objectifs et de performance (COP)
 
 La mission Défense comporte les dépenses fiscales suivantes :
 
-• dépense fiscale 120127 : « exonération de l’impôt sur le revenu des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat » ;
+- dépense fiscale 120127 : « exonération de l’impôt sur le revenu des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat » ;
 
-• dépense fiscale 120140 : « exonération de l’impôt sur le revenu du pécule modulable d'incitation au départ des militaires » ;
+- dépense fiscale 120140 : « exonération de l’impôt sur le revenu du pécule modulable d'incitation au départ des militaires » ;
 
-• dépense fiscale 120141 : « exonération de l’impôt sur le revenu de l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense » ;
+- dépense fiscale 120141 : « exonération de l’impôt sur le revenu de l'indemnité de départ volontaire versée dans le cadre d'une restructuration ou d'une réorganisation du ministère de la défense » ;
 
-• dépense fiscale 23060549 : « exonération de l’impôt sur le revenu et de l’impôt sur les sociétés du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense » ;
+- dépense fiscale 23060549 : « exonération de l’impôt sur le revenu et de l’impôt sur les sociétés du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense » ;
 
-• dépense fiscale 090201 : « crédit d'impôt (cotisation foncière des entreprises) pour les micro-entreprises implantées en zone de restructuration de la défense » ;
+- dépense fiscale 090201 : « crédit d'impôt (cotisation foncière des entreprises) pour les micro-entreprises implantées en zone de restructuration de la défense » ;
 
-• dépense fiscale 120144 « exonération de l'impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015 », créée par l’article 6 de la loi de finances pour 2017. Leur montant et le nombre de leurs bénéficiaires sont présentés dans le tableau n° 9 ci-après.
+- dépense fiscale 120144 « exonération de l'impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015 », créée par l’article 6 de la loi de finances pour 2017. Leur montant et le nombre de leurs bénéficiaires sont présentés dans le tableau n° 9 ci-après.
 
 [^49]: 49 La dépense fiscale n° 230605 a été modifiée par amendement en loi de finances 2017: la durée de l'exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense (ZRD) a été augmentée de 3 à 6 ans.
 

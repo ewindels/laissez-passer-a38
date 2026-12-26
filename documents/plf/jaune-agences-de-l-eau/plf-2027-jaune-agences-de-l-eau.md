@@ -261,7 +261,7 @@ La mise en œuvre des 12es programmes d’intervention 2025-2030 est au cœur de
 
 ## Ils s’appuient, d’une part, sur les lettres de cadrage du 17 mai 2023 qui définissent les principales orientations :
 
-## • Atteindre le bon état des masses d’eau en 2027 :
+- Atteindre le bon état des masses d’eau en 2027 :
 
 o Faire le lien avec les SDAGE et les PDM 2022-2027 ; o Concentrer l’action dans les territoires à enjeux ;
 
@@ -593,13 +593,13 @@ Les engagements relatifs aux interventions réalisés en 2025 se répartissent c
 
 - 104,4 M€ (114,6 M€ prévus initialement), soit 192,5 M€ à périmètre constant (190,9 M€ prévus et 187,0 M€ en 2024) dans le domaine 1 « actions de connaissance, de planification et de gouvernance », soit un total engagé de 16,9 % des dotations prévues sur six ans ;
 
-## • 720,7 M€ (906,4 M€ en 2024) dans le domaine 2 « mesures générales de gestion de l’eau », soit 14,8 % des engagements prévus sur 2025-2030 ;
+- 720,7 M€ (906,4 M€ en 2024) dans le domaine 2 « mesures générales de gestion de l’eau », soit 14,8 % des engagements prévus sur 2025-2030 ;
 
 - 1 106,5 M€ (1 417,3 M€ en 2024) dans le domaine 3 « mesures territoriales de gestion de l’eau et de la biodiversité », soit 16,5 % des dotations globales des 12es programmes, et dont 382,5 M€ (366,0 M€ en 2024) pour la restauration et gestion des milieux ;
 
-## • 47 M€ (112,6 M€ en 2024) dans le cadre des actions Fonds vert financées par le programme 380 ;
+- 47 M€ (112,6 M€ en 2024) dans le cadre des actions Fonds vert financées par le programme 380 ;
 
-## • 4,9 M€ (15,1 M€ en 2024) au titre des crédits fléchés Stratégie Nationale Biodiversité du programme 113 ;
+- 4,9 M€ (15,1 M€ en 2024) au titre des crédits fléchés Stratégie Nationale Biodiversité du programme 113 ;
 
 - 5,0 M€ pour le fonds biodiversité éolien en mer (agence de l’eau Seine-Normandie) ;
 

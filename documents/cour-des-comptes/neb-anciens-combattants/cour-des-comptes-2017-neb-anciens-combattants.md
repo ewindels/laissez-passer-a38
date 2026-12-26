@@ -211,11 +211,11 @@ C / La place du programme 158 au sein de la mission est très modeste (100,8M€
 
 ministérielle. Le programme 158 est destiné à financer trois dispositifs d’indemnisation mis en place par les décrets suivants :
 
-♦ le décret n°99-778 du 10 septembre 1999 instituant une Commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation (CIVS). Ce dispositif, préconisé par le rapport de la « mission Mattéoli » de 1999, conduit à indemniser les victimes de spoliations ou leurs ayants droit, sur la base d’une estimation du préjudice subi ;
+- le décret n°99-778 du 10 septembre 1999 instituant une Commission pour l’indemnisation des victimes de spoliations intervenues du fait des législations antisémites en vigueur pendant l’Occupation (CIVS). Ce dispositif, préconisé par le rapport de la « mission Mattéoli » de 1999, conduit à indemniser les victimes de spoliations ou leurs ayants droit, sur la base d’une estimation du préjudice subi ;
 
-♦ le décret n°2000-657 du 13 juillet 2000 instituant une mesure de réparation, sous la forme de rentes ou d’un capital, pour les orphelins dont les parents ont été victimes de persécutions antisémites ;
+- le décret n°2000-657 du 13 juillet 2000 instituant une mesure de réparation, sous la forme de rentes ou d’un capital, pour les orphelins dont les parents ont été victimes de persécutions antisémites ;
 
-♦ le décret n°2004-751 du 27 juillet 2004 instituant une aide financière, sous la forme de rentes ou d’un capital, en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde Guerre mondiale.
+- le décret n°2004-751 du 27 juillet 2004 instituant une aide financière, sous la forme de rentes ou d’un capital, en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d’actes de barbarie durant la Seconde Guerre mondiale.
 
 Concernant les spoliations, après plus de 15 ans de travaux, la Commission des victimes de spoliations a rempli une grande partie de sa mission et un fléchissement du nombre de demandes enregistrées est constaté. Il faut souligner la confidentialité qui entoure l’instruction de ces différents dispositifs par la commission et par les services du Premier ministre ce qui, associé à une certaine prudence, ne facilite pas le travail de prévision budgétaire. Mais aujourd’hui, les sommes en jeu sont réduites. Concernant les indemnisations des orphelins, l’évolution du nombre de crédirentiers vivants est fondée sur des tables de mortalité statistiques dont la fiabilité a pu être prise en défaut. Par ailleurs, de nouvelles demandes continuent d’être déposées, même si elles sont peu nombreuses au regard du nombre de bénéficiaires présents dans les dispositifs. Ceux-ci n’ayant pas vocation à être soumis à un dispositif de forclusion, il est peu vraisemblable que la dépense s’infléchisse à moyen terme.
 
@@ -296,7 +296,7 @@ Pour le programme 158, celle-ci est inchangée pour les différents dispositifs 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-♦ Économies et évolution tendancielle - La subvention pour charges de service public de l’ONACVG est réduite de 0,35 M€ en LFI 2017 par rapport à la LFI 2016, suite à une diminution du nombre des emplois de l’opérateur (- 6 ETPT), pour s’établir à 56,8 M€.
+- Économies et évolution tendancielle - La subvention pour charges de service public de l’ONACVG est réduite de 0,35 M€ en LFI 2017 par rapport à la LFI 2016, suite à une diminution du nombre des emplois de l’opérateur (- 6 ETPT), pour s’établir à 56,8 M€.
 
 - L’évolution tendancielle des crédits de la mission est essentiellement portée par la dette viagère. Ainsi, les crédits relatifs aux pensions militaires d’invalidité (PMI) diminuent de 48,4 M€ en LFI 2017 (1 141,4 M€) par rapport à la LFI 2016 (1 189,7 M€) et ceux de la retraite du combattant baissent de 8,6 M€ (748 M€ en LFI 2017). Cette évolution des crédits de la dette viagère est la conséquence de la baisse tendancielle des effectifs bénéficiaires. ♦ Périmètre et transfert Transfert de 41 173 € vers le programme 148 « Fonction publique » pour l’intégration de l’ONACVG dans le champ de l'action sociale interministérielle. ♦ Passage de la LFI 2016 à la LFI 2017
 

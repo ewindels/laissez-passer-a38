@@ -87,8 +87,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur le fondement du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
 La Cour des comptes a été saisie par le président de la commission des affaires sociales du Sénat, par lettre du 2 juillet 2025, en application de l’article LO 132-3-1 du code des juridictions financières, d’une demande d’enquête relative aux aides à l’installation versées aux médecins libéraux, directes et fiscales, dans un contexte où ce sujet avait été initialement proposé et soutenu par un nombre important de citoyens sur la plateforme de participation citoyenne ouverte par la Cour.
@@ -105,13 +103,9 @@ Le rapport a été préparé par la sixième chambre de la Cour des comptes. L�
 
 Des travaux quantitatifs ont été réalisés sur les données fiscales des médecins libéraux, de même que sur les aides à l’installation versées par l’assurance maladie, par les agences régionales de santé et par le Centre national de gestion. Les aides versées par les collectivités territoriales (régions, départements, communes et intercommunalités) ont été recensées à partir d’une revue de la littérature, à défaut d’autre source disponible. Des notes des conseillers sociaux des ambassades de France en Allemagne, au Canada, au Danemark, en Espagne, en Finlande, en Italie, en Norvège et en Suède ont aussi été exploitées.
 
-⁂
-
 Le projet de rapport a été préparé puis délibéré le 23 octobre 2025, par la sixième chambre présidée par M. Lejeune, président, composée de M. Machard, président de section, Mmes Régis et Soussia, présidentes de section, MM. Bessette, Guegano et Moguerou, conseillers maîtres, ainsi que M. Descrozaille, conseiller maître en service extraordinaire, MM. Causse et Grignon, conseillers référendaires en service extraordinaire, Mme Chabot et M. Lalaguë, data scientists, en tant que rapporteurs et, en tant que contre-rapporteur, M. Yves Colcombet, conseiller maître.
 
 Le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général, Mme Camby, M. Meddah, Mme  Mercereau, M. Lejeune et M. Cazé, présidentes et présidents de chambre de la Cour, M. Oseredczuk, président de section, représentant Mme Thibault, présidente de la cinquième chambre, M. Savy et Mme Karbouche, présidente et président de section, représentant M. Bertucci, président de la chambre du contentieux, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset, Mme Daam, présidentes et présidents de chambre régionale des comptes, Mme Hamayon, Procureure générale, a été consulté sur le projet de rapport le 30 octobre 2025. Le Premier président en a approuvé la publication le 7 novembre 2025.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1650,9 +1644,7 @@ Cette concertation pourrait alors associer :
 
 - le préfet de département qui est en relation permanente avec tous les échelons territoriaux, qui peut mobiliser les crédits d’intervention à l’appui des investissements des collectivités territoriales, mais aussi déclencher un contrôle de légalité sur des délibérations discutables ;
 
-- l’association des maires du département, composante de l’Association des maires de France
-
-(AMF), en complémentarité avec l’Association des maires ruraux de France (ARMF), - la région, à laquelle le code général des collectivités territoriales (CGCT art. L. 4221-1)
+- l’association des maires du département, composante de l’Association des maires de France (AMF), en complémentarité avec l’Association des maires ruraux de France (ARMF), - la région, à laquelle le code général des collectivités territoriales (CGCT art. L. 4221-1)
 
 donne compétence pour « promouvoir le développement économique, social, sanitaire, culturel et scientifique de la région et l’aménagement de son territoire » et « l’aménagement de son territoire », et qui exerce des responsabilités importantes dans le domaine des formations sanitaires et sociales, notamment paramédicales (code de la santé publique, articles L. 4383-2 et suivants) ;
 

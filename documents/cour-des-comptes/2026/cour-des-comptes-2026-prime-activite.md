@@ -98,8 +98,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
@@ -141,13 +139,9 @@ Ces deux études visent notamment à mieux cerner le niveau de connaissance et d
 
 Un travail de parangonnage des dispositifs mis en place dans sept pays de l’Organisation de coopération et de développement économiques (OCDE), comparables à la France, a enfin été conduit.
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré le vendredi 13 mars 2026, par une formation interchambres, présidée par Mme Thibault, présidente de la 5ème chambre, et composée de Mmes Soussia et de Coincy, conseillères maîtres et présidentes de section, MM. Aulin et Grévoul, conseillers maîtres, Mme Caroli, conseillère maître, de M. Robert, conseiller référendaire, et de Mme Cotis, conseillère référendaire en service extraordinaire, en tant que rapporteurs, et, en tant que contre-rapporteur, de M. Oseredczuk, conseiller maître président de section.
 
 Il a été examiné et approuvé, le 7 avril 2026, par le comité du rapport public et des programmes de la Cour des comptes, composé de Mme Carine Camby, doyenne des présidents de chambre, M. Hayez, rapporteur général, M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé, présidentes et présidents de chambre de la Cour, M. Glimet, président par intérim de la chambre du contentieux, M. Albertini, M. Vught, M. Roux, Mme Daussin-Charpantier, Mme Renet et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis. Lors de l’examen de cette publication, Mme de Montchalin, Première présidente, a décidé de se déporter et n’a pas présidé cette séance.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -169,8 +163,6 @@ La Cour s’est appuyée, pour établir ses conclusions et recommandations, sur 
 - un parangonnage des dispositifs d’incitation à l’emploi dans huit pays de l’Organisation de coopération et de développement économiques (OCDE).
 
 Le présent rapport intègre l’ensemble des conclusions de ces études et synthétise également les conclusions de travaux antérieurs quand il en existait, notamment sur les effets de la prime d’activité sur le niveau de revenu et de pauvreté de ses bénéficiaires.
-
-⁂
 
 Jusqu’en 2016, deux mécanismes d’incitation au retour à l’emploi coexistaient : la prime pour l’emploi (PPE), crédit d’impôt créé en 2001 et le volet « activité » du revenu de solidarité active (RSA), généralisé en 2009 en même temps que le « socle » du RSA, qui s’est substitué au revenu minimum d’insertion (RMI). Ces deux dispositifs présentaient des défauts importants (faible ciblage social et réactivité réduite pour la PPE, non-recours important pour le RSA activité).
 
@@ -316,8 +308,6 @@ Le sondage réalisé par la Cour auprès de bénéficiaires de la prestation mon
 Cette plus grande opacité est notamment due au fait que, dans l’arbitrage entre équité et simplicité, l’avantage a été donné à la première au détriment de la seconde. Ainsi, la recherche de la plus grande équité, qui se traduit notamment par le fait que la formule de calcul, le barème et la base ressources de la prime d’activité tiennent compte d’un grand nombre de particularités individuelles, s’est faite en partie au détriment de la clarté du dispositif.
 
 Ces différents résultats appellent à accroître l’efficacité de la prime d’activité en matière d’emploi, en renforçant la clarté des incitations à travailler. Ce renforcement du message selon lequel il est financièrement plus avantageux de travailler que de ne pas travailler, y compris pour de faibles quotités de travail, pourrait passer par le fait de faire démarrer le bonus individuel au premier euro ou, de manière alternative, par le fait d’accroître le coefficient d’intéressement à l’activité (aujourd’hui fixé à 59,85 %). En tout état de cause, cette augmentation des incitations à l’emploi devrait être réalisée sans accroissement du coût global de la prestation.
-
-⁂
 
 Au terme de cette évaluation, les résultats de la prime d’activité sont contrastés. Deux succès importants doivent être notés. Elle a permis de soutenir les revenus des ménages dans des proportions importantes, les foyers situés dans les quatre premiers déciles de revenus disponibles en bénéficiant massivement. Sortent ainsi de la pauvreté tous les foyers dans lesquels les personnes travaillent à temps plein au SMIC, en particulier les familles monoparentales, quel que soit le nombre d’enfants. Elle a également permis, dans le prolongement des améliorations déjà apportées par le RSA activité, de mettre fin à la plupart des situations dans lesquelles « le travail ne paie pas ».
 
@@ -706,9 +696,7 @@ Le décret n° 2026-222 revalorise à compter du 1er avril 2026 le bonus individ
 
 d'activité pour chaque membre du foyer bénéficiaire dont les revenus professionnels sont supérieurs à 1 SMIC, selon une logique proche dans l’esprit de la réforme de 2019 :
 
-- le montant maximum du bonus individuel est augmenté de 29,101 % à 37,7 % du montant forfaitaire
-
-(soit une augmentation maximum de 54 €) ;
+- le montant maximum du bonus individuel est augmenté de 29,101 % à 37,7 % du montant forfaitaire (soit une augmentation maximum de 54 €) ;
 
 - le seuil à partir duquel ce montant est atteint est augmenté à 1,15 SMIC, contre 1 SMIC aujourd’hui.
 
@@ -873,9 +861,7 @@ La réforme de 2019 ne suffit cependant pas à expliquer entièrement la dynamiq
 
 - en 2023, l’augmentation des dépenses de prime d’activité s’explique principalement par la plus forte concentration des salaires observée au voisinage du SMIC et par la hausse des montants forfaitaires qui a plus que compensé la baisse du nombre de bénéficiaires ;
 
-- enfin, l’année 2024 s’est caractérisée par une légère baisse des dépenses de prime d’activité
-
-(- 0,8 % par rapport aux dépenses exécutées en 2023). Celle-ci s’explique par l’augmentation des ressources des ménages et l’impact à la baisse de l’utilisation généralisée du montant net social qui ont plus que compensé les effets haussiers de l’augmentation du barème de la prestation et de la croissance de l’emploi salarié.
+- enfin, l’année 2024 s’est caractérisée par une légère baisse des dépenses de prime d’activité (- 0,8 % par rapport aux dépenses exécutées en 2023). Celle-ci s’explique par l’augmentation des ressources des ménages et l’impact à la baisse de l’utilisation généralisée du montant net social qui ont plus que compensé les effets haussiers de l’augmentation du barème de la prestation et de la croissance de l’emploi salarié.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -2255,9 +2241,7 @@ Sorbonne, chercheuse associée à l’OFCE, présidente du comité scientifique 
 
 - Yvan RICORDEAU, secrétaire national de la CFDT, chargé de la formation professionnelle, de la politique internationale et européenne et de la politique organisationnelle interne ;
 
-- Antoine RODE, chargé de recherche à l’observatoire des non-recours aux droits et services
-
-(ODENORE) ;
+- Antoine RODE, chargé de recherche à l’observatoire des non-recours aux droits et services (ODENORE) ;
 
 - Alexandra ROULET, économiste, assistant professor à l’INSEAD, research fellow au
 

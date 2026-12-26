@@ -31,8 +31,6 @@ errata: []
 
 ##### Avril 2025
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -90,8 +88,6 @@ errata: []
 - Annexes — p. 141
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -106,8 +102,6 @@ Prévu par le 4° de l’article 58 de la loi organique relative aux lois de fin
 - le rapport sur la situation et les perspectives des finances publiques, préliminaire au débat sur les finances publiques (3° de l’article 58 de la LOLF), rendu public environ deux mois après celui sur le budget de l’État : son champ est plus large puisqu’il porte sur l’ensemble des administrations publiques et analyse à la fois l’exercice antérieur, l’exercice en cours et les exercices à venir ;
 
 - le (ou les) rapport(s) sur les ouvertures de crédits par décret d’avance en cours d’exercice (6° de l’article 58 de la LOLF), qui accompagne(nt) le projet de loi de finances comportant la demande de leur ratification.
-
-⁂
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
@@ -127,8 +121,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 <!-- p. 7 -->
 <!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -144,15 +136,11 @@ Le rapporteur général était M. Vareille, conseiller maître, assisté de Mme 
 
 Le contre-rapporteur était M. Giannesini, conseiller maître.
 
-⁂
-
 Le projet de rapport a été examiné le 1er avril 2025 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Hayez, rapporteur général, M. Charpy, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
 
 Le présent rapport repose notamment sur 61 notes d’exécution budgétaire (NEB) qui constituent des analyses par mission et par programme de l’exécution des crédits, trois analyses de l’exécution des recettes fiscales, des recettes non fiscales et des dépenses fiscales, et deux analyses de l’exécution des prélèvements sur recettes au profit des collectivités territoriales et de l’Union européenne.
 
 Ces documents contiennent une analyse approfondie de l’exécution budgétaire par grande politique publique. Ils sont assortis de recommandations et complètent le diagnostic global.
-
-⁂
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
@@ -1322,9 +1310,7 @@ Source : Cour des comptes
 
 L’écart entre la réalisation des recettes fiscales nettes pour 2023 et son évaluation révisée s’explique notamment par un rendement très inférieur aux attentes de :
 
-- la contribution sur la rente infra-marginale de la production
-
-d’électricité (CRI) (- 3,1 Md€)51 ;
+- la contribution sur la rente infra-marginale de la production d’électricité (CRI) (- 3,1 Md€)51 ;
 
 - l’impôt sur les sociétés (- 4,5 Md€), pénalisé par des versements de
 
@@ -1555,8 +1541,6 @@ La Cour formule les recommandations suivantes :
 \2. compte tenu de leur poids croissant et de leur volatilité, engager des études sur les principales « autres recettes fiscales » afin d’améliorer l’exercice de prévision (recommandation nouvelle) ;
 
 \3. réintégrer l’ensemble des dépenses fiscales relatives à la TVA, y compris pour les parts attribuées à d’autres administrations publiques que l’État, dans le montant total des dépenses fiscales figurant dans le projet de loi de finances (recommandation reformulée).
-
-•
 
 <!-- p. 81 -->
 <!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->

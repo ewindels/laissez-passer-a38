@@ -5877,9 +5877,7 @@ Sources des données : les données sont issues du suivi d'activité des service
 
 - au numérateur : pour se conformer à la définition interministérielle des fonctions support, il exclut la fonction de pilotage. Les fonctions retenues comprennent les fonctions support du répertoire interministériel des métiers de l'État suivantes : les fonctions RH, les fonctions budgétaires et comptables, les fonctions logistiques et immobilières, les fonctions informatiques, les fonctions d'accueil de l'usager, les fonctions juridiques. Dans le souci de poursuivre les mutualisations, il intègre pour l'échelon régional les effectifs locaux de FranceAgriMer, en charge de fonctions support ;
 
-- au dénominateur, pour l'échelon régional, il intègre l'ensemble des effectifs des services régionaux (y compris ceux des services régionaux de
-
-l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer). Explication des prévisions : les valeurs cibles retenues sont cohérentes avec celles fixées dans le cadre des travaux et orientations interministérielles conduites par le secrétariat général du Gouvernement.
+- au dénominateur, pour l'échelon régional, il intègre l'ensemble des effectifs des services régionaux (y compris ceux des services régionaux de l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer). Explication des prévisions : les valeurs cibles retenues sont cohérentes avec celles fixées dans le cadre des travaux et orientations interministérielles conduites par le secrétariat général du Gouvernement.
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 215 Conduite et pilotage des politiques de l’agriculture 173 -->

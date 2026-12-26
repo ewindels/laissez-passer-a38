@@ -505,7 +505,7 @@ Les fonds de concours reçus en 2012 s’élèvent à 24,51 M€ en AE et 28,48 
 
 b) Les mouvements opérés en cours d’année
 
-• Les mouvements de crédits opérés par voie législative
+- Les mouvements de crédits opérés par voie législative
 
 Les ouvertures de crédits opérées en LFR, d’un montant très modeste de 311 000 € en AE=CP, l’ont été principalement au titre de la réserve parlementaire. L’exercice 2012 marque, de ce point de vue, une rupture avec l’exercice 2011 où les deux LFR avaient au contraire majoré les crédits de la mission Culture de 121,9 M€ en AE et de 38,4 M€ en CP.
 
@@ -514,7 +514,7 @@ Les ouvertures de crédits opérées en LFR, d’un montant très modeste de 311
 
 Les trois lois de finances rectificatives des 14 mars, 16 août et 29 décembre 2012 ont minoré les crédits de la mission Culture de 34,1 M€ en AE et de 36,1 M€ en CP. Cette annulation représente 1,31 % des crédits ouverts en loi de finances initiale en AE et 1,32 % en CP. La diminution de crédits a prioritairement affecté le programme 175 - Patrimoines avec une diminution de 21,1 M€ en AE et 23,1 M€ en CP, suivi par le programme 224 – Transmission des savoirs et démocratisation de la culture avec une minoration de 10,66 M€ en AE=CP et, dans une bien moindre mesure, le programme 131 – Création, qui demeure relativement épargné avec une annulation de 3,5 M€ en AE=CP. La majeure partie de ces annulations a porté sur les subventions pour charges de service public attribuées par le ministère à ses opérateurs.
 
-• Les mouvements de crédits opérés par voie administrative
+- Les mouvements de crédits opérés par voie administrative
 
 Les mouvements administratifs en gestion se sont traduits par un solde négatif de 13,28 M€ en AE (13,31 M€  en 2011) et de 20,89 M€ en CP (1,34 M€ en 2011). Cette diminution de crédits en gestion est majoritairement imputable à l’annulation intervenue par le biais du décret d’avance du 30 novembre 2012 (-12,7 M€ en AE et -22,31 M€ en CP).
 

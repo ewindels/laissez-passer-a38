@@ -1950,9 +1950,7 @@ Elle recouvre à la fois des crédits dédiés aux actions de communication, vis
 
 Institutions similaires dans le monde ;
 
-- participer au développement de l’Association internationale des Conseils économiques et sociaux et institutions similaires
-
-(AICESIS) dont le Secrétariat général est basé à Paris ;
+- participer au développement de l’Association internationale des Conseils économiques et sociaux et institutions similaires (AICESIS) dont le Secrétariat général est basé à Paris ;
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 126 Conseil économique, social et environnemental 65 -->

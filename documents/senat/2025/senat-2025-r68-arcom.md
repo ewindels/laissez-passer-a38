@@ -2074,7 +2074,7 @@ SFR
 
 *  *
 
-## – Contributions écrites –
+## Contributions écrites –
 
 Commission européenne, Direction générale des réseaux de communication, du contenu et des technologies (DG Connect)
 

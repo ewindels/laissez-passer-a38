@@ -12490,9 +12490,7 @@ S'agissant des développements locaux réalisés de façon autonome dans les Caf
 
 Globalement le projet défini par la CNAF vise des objectifs suivants :
 
-- accroître la capacité de développement en opérant un redéploiement
-
-interne des compétences,
+- accroître la capacité de développement en opérant un redéploiement interne des compétences,
 
 <!-- p. 568 -->
 <!-- entete-page: 600 COUR DES COMPTES -->

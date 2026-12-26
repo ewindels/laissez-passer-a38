@@ -507,14 +507,20 @@ Précisions méthodologiques
 
 Nombre d’incidents ou infractions au cadre général d’activité Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 21 -->
 
 Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information. Cette évaluation est retranscrite par une note allant de 1 à 4 :
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information. Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
 - note 1 le dispositif existant permet de couvrir de manière satisfaisante les risques identifiés engendrés par les opérations de l’agence ;
 
@@ -1087,7 +1093,9 @@ source : Agence France Trésor
 
 Entre 2014 (révisé) et 2015, la configuration différerait (voir les graphiques ci-dessus), avec, hors effet « calendaire » résiduel :
 
-– un effet « volume » restant défavorable (+1,4 Md€), concentré sur la dette à moyen et long terme et lié à la progression de l’encours (l’encours des BTF devrait, quant à lui, rester stable) ; – un effet « taux » toujours favorable (-1,1 Md€), mais moins qu’en 2014 ; – un effet « inflation » défavorable (+0,8 Md€), en lien avec le retour attendu de l’inflation à un niveau moins bas que celui enregistré en 2014.
+- un effet « volume » restant défavorable (+1,4 Md€), concentré sur la dette à moyen et long terme et lié à la progression de l’encours (l’encours des BTF devrait, quant à lui, rester stable) ;
+- un effet « taux » toujours favorable (-1,1 Md€), mais moins qu’en 2014 ;
+- un effet « inflation » défavorable (+0,8 Md€), en lien avec le retour attendu de l’inflation à un niveau moins bas que celui enregistré en 2014.
 
 ### ÉVOLUTION DE L’ENCOURS DE LA DETTE NÉGOCIABLE
 

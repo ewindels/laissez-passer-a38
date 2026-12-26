@@ -2421,9 +2421,7 @@ DÉPENSES D’INTERVENTION
 
 La différence entre la consommation de crédits de titre 6 indiquée ci-dessus et les éléments déclinés est due à une erreur d’imputation entre les titres 3 et 6 à hauteur de 0,24 M€ en CP Les crédits d’intervention destinés au cabinet du Ministre représentaient en prévision 0,88  M€ en AE et en CP. Consommation AE : 0,80 M€ Consommation CP : 0,80 M€ L’essentiel de la dotation (0,78 M€) a été consacrée aux subventions à des associations. Trois grands domaines d’intervention ont caractérisé la politique de subvention du Cabinet :
 
-- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales
-
-(0,37 M€, soit 47% des crédits) ;
+- le renforcement de l’action diplomatique de la France dans le cadre de relations bilatérales ou multilatérales (0,37 M€, soit 47% des crédits) ;
 
 - les associations représentatives des expatriés (0,23 M€, soit 29% des subventions) ;
 
@@ -6782,9 +6780,7 @@ En matière de performance, ces actions se déclinent autour de l’unique objec
 <!-- p. 191 -->
 <!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 151 Français à l’étranger et affaires consulaires 191 -->
 
-- L’aide à la scolarité des élèves français inscrits au sein du réseau de l’AEFE par l’octroi de bourses
-
-(24 700 bénéficiaires en 2011) ainsi que la prise en charge des enfants français élèves dans les classes de lycée (7 680 attribuées). Cette dépense est la plus importante du Programme 151 si on excepte les dépenses en personnel. En 2011 le financement de l’aide à la scolarité a nécessité le dégel partiel de la réserve de précaution. Comme lors des exercices budgétaires précédents l’année 2011 a confirmé la tendance du poids croissant de l’aide à la scolarité sur le budget du Programme 151 qui pose à terme la question de son financement pour ne pas mettre en péril son équilibre budgétaire. A travers leurs activités nombreuses et diversifiées, les services consulaires assurent une véritable mission de service public en faveur des Français résidants ou de passage à l’étranger et des étrangers désirant se rendre en France (service des visas). Ils œuvrent en particulier pour la sécurité de nos compatriotes à l’étranger qui demeure une priorité constante des Pouvoirs publics. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- L’aide à la scolarité des élèves français inscrits au sein du réseau de l’AEFE par l’octroi de bourses (24 700 bénéficiaires en 2011) ainsi que la prise en charge des enfants français élèves dans les classes de lycée (7 680 attribuées). Cette dépense est la plus importante du Programme 151 si on excepte les dépenses en personnel. En 2011 le financement de l’aide à la scolarité a nécessité le dégel partiel de la réserve de précaution. Comme lors des exercices budgétaires précédents l’année 2011 a confirmé la tendance du poids croissant de l’aide à la scolarité sur le budget du Programme 151 qui pose à terme la question de son financement pour ne pas mettre en péril son équilibre budgétaire. A travers leurs activités nombreuses et diversifiées, les services consulaires assurent une véritable mission de service public en faveur des Français résidants ou de passage à l’étranger et des étrangers désirant se rendre en France (service des visas). Ils œuvrent en particulier pour la sécurité de nos compatriotes à l’étranger qui demeure une priorité constante des Pouvoirs publics. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### OBJECTIF 1 Assurer un service consulaire de qualité
 
@@ -7885,9 +7881,7 @@ S’agissant de l’activité par type d’allocation : Le montant des allocatio
 
 Français inscrits au registre en 2011 est en diminution (5.582 en 2010). Leur montant total est en baisse par rapport à 2010 (0,80 M€) ;
 
-- on constate également une forte diminution (0,06 M€ en 2010) des dépenses au titre des aides exceptionnelles
-
-(Français non-inscrits, de passage ou détenus) et du nombre d’aides accordées (260 en 2010). Cette enveloppe a principalement bénéficié aux Français de passage en difficulté. Le MAEE rappelle régulièrement aux postes consulaires qu’il convient d’utiliser toutes les alternatives à l’aide publique (avances remboursables, aide des familles, de la communauté française ou des associations locales) avant de recourir à l’enveloppe d’aides ponctuelles pour secourir cette population.
+- on constate également une forte diminution (0,06 M€ en 2010) des dépenses au titre des aides exceptionnelles (Français non-inscrits, de passage ou détenus) et du nombre d’aides accordées (260 en 2010). Cette enveloppe a principalement bénéficié aux Français de passage en difficulté. Le MAEE rappelle régulièrement aux postes consulaires qu’il convient d’utiliser toutes les alternatives à l’aide publique (avances remboursables, aide des familles, de la communauté française ou des associations locales) avant de recourir à l’enveloppe d’aides ponctuelles pour secourir cette population.
 
 Par ailleurs, en 2011, 0,31 M€ (contre 0,29 M€ en 2010) ont été attribués à nos compatriotes des pays de l’Union Européenne (hors nouveaux États membres) et de l’AELE sous forme de secours occasionnels. Ces aides sont destinées à compenser le faible montant des prestations sociales servies localement à nos compatriotes, principalement en Italie, en Grèce, en Espagne et au Portugal, pays particulièrement touchés par la crise économique.
 
@@ -8644,9 +8638,7 @@ CSA (Conseil Sondage Analyse) a réalisé une enquête auto administrée en lign
 
 Les manifestations les plus appréciées sont les sommets G20 et G8. Ces deux sommets se sont tenus sans que l’on puisse noter d’incidents comparables à ceux qui avaient émaillé les réunions précédentes, notamment les violences aux biens ou aux personnes :
 
-- le sommet de Deauville recueille une note globale de 80 % de satisfaction. Cet avis est partagé par les délégués
-
-(82 % globalement satisfaits) et les journalistes (79 % satisfaits) ;
+- le sommet de Deauville recueille une note globale de 80 % de satisfaction. Cet avis est partagé par les délégués (82 % globalement satisfaits) et les journalistes (79 % satisfaits) ;
 
 - le sommet de Cannes recueille pour sa part 75 % des suffrages, en raison d’une appréciation un peu plus réservée par les journalistes (73 %) que par les délégués (81 %), ce qui reste néanmoins très proche de l’objectif. On peut considérer que l’aménagement d’un important centre de presse sur le parking de l’hippodrome de Deauville, représentant l’un des postes budgétaires les plus importants de ce sommet, a été apprécié par les journalistes, qui n’ont pas observé pareil effort spécifiquement tourné vers la presse à Cannes, où il a été possible d’utiliser les ressources préexistantes du Palais des festivals. Pour les deux sommets, les points forts qui ont été relevés portent sur l’accueil (89 % et 78 %) la restauration (89 % et 75 %), les équipements mis à disposition des participants (79 % de satisfaits sur les deux sommets). Les points les plus réservés sont l’hébergement (56 % pour les deux sommets) et les transports (45 % et 40 %). Sur ces deux points, qui ont un impact important à la baisse sur le taux global, il faut souligner que l’appréciation concerne d’avantage les infrastructures de transport et d’hébergement propres à la ville accueillant la réunion, que l’efficience ou la pertinence des moyens spécifiquement mis en œuvre pour l’hébergement ou l’organisation des déplacements induits par les sommets. Pour les autres réunions (ministérielles Affaires étrangères et Finances), le nombre de participants satisfaits est moins élevé (46 et 68 % globalement). Là aussi, les points forts sont la restauration (61 et 60 %) et l’accueil (56 et 83 %) ainsi que les équipements mis à disposition (62 % et 71 %). L’appréciation sur les transports et l’hébergement est également mitigée (42 et 63 %). Il convient de relever que les questionnaires ont été remplis pour les ¾ par les journalistes qui, le plus souvent (c'est-à-dire pour 3 des 4 réunions, à l’exception de la ministérielle Finances), expriment une opinion moins favorable que celle des délégués. Cette plus forte présence des journalistes dans les réponses s’explique par le fait que les enquêteurs du CSA avaient principalement accès aux salles où étaient présents ces derniers, et ont eu moins de facilités pour distribuer et expliquer les questionnaires aux délégués. OBJECTIF n° 2 : Accroitre la notoriété de la France et de ses positions
 

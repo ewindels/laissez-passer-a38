@@ -19,7 +19,7 @@ errata: []
 
 <!-- p. 1 -->
 
-###### — Octobre 2026 —
+###### Octobre 2026 —
 
 ###### ENVIRONNEMENT
 
@@ -193,7 +193,7 @@ Au niveau européen, 21 États membres de l’Union européenne, dont la France,
 
 ## 1 / Les impacts de la pollution de l’air
 
-###### • La pollution atmosphérique a de multiples conséquences sur la santé, l’environnement mais également sur notre économie.
+- La pollution atmosphérique a de multiples conséquences sur la santé, l’environnement mais également sur notre économie.
 
 - Les connaissances sur les effets sanitaires et environnementaux de la pollution atmosphérique sont à l’origine de recommandations ou de réglementations pour certains polluants.
 
@@ -255,11 +255,11 @@ Selon la dernière estimation de Santé publique France (SPF)9 publiée en 2021,
 
 Pour la première fois, SPF a estimé l’impact de l’exposition à long terme à la pollution de l’air (PM2,5 et NO2) sur la survenue de maladies chroniques en France hexagonale et en région. Réalisés dans le cadre du projet Emapec de l’OMS, ces travaux publiés en 2025 ont porté sur l’incidence de huit maladies pour lesquelles un lien est scientifiquement avéré avec l’exposition aux PM2,5 et/ou au NO2, sur la période 2016-2019 :
 
-● quatre maladies respiratoires : cancer du poumon, bronchopneumopathie chronique obstructive, asthme de l'enfant et de l'adulte, pneumopathies et infections aiguës des voies respiratoires inférieures (grippe exclue) ;
+- quatre maladies respiratoires : cancer du poumon, bronchopneumopathie chronique obstructive, asthme de l'enfant et de l'adulte, pneumopathies et infections aiguës des voies respiratoires inférieures (grippe exclue) ;
 
-● trois maladies cardiovasculaires : accident vasculaire cérébral, infarctus aigu du myocarde, hypertension artérielle ;
+- trois maladies cardiovasculaires : accident vasculaire cérébral, infarctus aigu du myocarde, hypertension artérielle ;
 
-● une maladie métabolique : diabète de type 2.
+- une maladie métabolique : diabète de type 2.
 
 Au-delà du nombre de nouveaux cas survenus sur la période étudiée, SPF a notamment estimé le nombre de nouveaux cas qui auraient pu être évités si les valeurs guides annuelles de l’OMS avaient été respectées. Une estimation des impacts économiques annuels a également été réalisée.
 
@@ -275,15 +275,15 @@ Les valeurs guides de qualité de l’air ambiant de l’OMS, qui n’ont pas un
 
 La réglementation européenne fixe des normes de qualité de l’air pour la protection de la santé humaine ainsi que pour la protection de la végétation. Ces normes, fondées sur les connaissances scientifiques, sont le fruit de négociations entre les États membres. Il existe différents types de normes :
 
-● les valeurs limites qui ont un caractère contraignant et qui doivent être respectées impérativement dans un délai donné pour protéger la santé humaine et/ou l’environnement. Elles correspondent à « des niveaux fixés sur la base des connaissances scientifiques, dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans un délai donné et à ne pas dépasser une fois atteint » ;
+- les valeurs limites qui ont un caractère contraignant et qui doivent être respectées impérativement dans un délai donné pour protéger la santé humaine et/ou l’environnement. Elles correspondent à « des niveaux fixés sur la base des connaissances scientifiques, dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans un délai donné et à ne pas dépasser une fois atteint » ;
 
-● les valeurs cibles qui sont à atteindre dans la mesure du possible pour protéger la santé humaine et/ou l’environnement. Elles correspondent à « des niveaux fixés dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans la mesure du possible sur une période donnée ». « Les États membres prennent toutes les mesures nécessaires n’entraînant pas de coûts disproportionnés pour veiller à ce que les valeurs cibles soient atteintes » ;
+- les valeurs cibles qui sont à atteindre dans la mesure du possible pour protéger la santé humaine et/ou l’environnement. Elles correspondent à « des niveaux fixés dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans la mesure du possible sur une période donnée ». « Les États membres prennent toutes les mesures nécessaires n’entraînant pas de coûts disproportionnés pour veiller à ce que les valeurs cibles soient atteintes » ;
 
-● le seuil d’information et de recommandation et le seuil d’alerte qui permettent d’informer le public et de déclencher des actions pour protéger la population en cas d’épisode de pollution de l’air. Quand ces seuils sont dépassés ou risquent de l’être, des procédures préfectorales sont déclenchées afin de protéger la population ;
+- le seuil d’information et de recommandation et le seuil d’alerte qui permettent d’informer le public et de déclencher des actions pour protéger la population en cas d’épisode de pollution de l’air. Quand ces seuils sont dépassés ou risquent de l’être, des procédures préfectorales sont déclenchées afin de protéger la population ;
 
-● les objectifs à long terme qui correspondent à : « des niveaux à atteindre à long terme, sauf lorsque cela n’est pas réalisable par des mesures proportionnées, afin d’assurer une protection efficace de la santé humaine et de l’environnement ». « Les États membres prennent toutes les mesures nécessaires n’entraînant pas de coûts disproportionnés pour veiller à ce que les objectifs à long terme soient atteints » ;
+- les objectifs à long terme qui correspondent à : « des niveaux à atteindre à long terme, sauf lorsque cela n’est pas réalisable par des mesures proportionnées, afin d’assurer une protection efficace de la santé humaine et de l’environnement ». « Les États membres prennent toutes les mesures nécessaires n’entraînant pas de coûts disproportionnés pour veiller à ce que les objectifs à long terme soient atteints » ;
 
-● les niveaux critiques qui ont une visée écologique pour protéger spécifiquement la végétation et les écosystèmes naturels et qui sont définis pour quelques polluants.
+- les niveaux critiques qui ont une visée écologique pour protéger spécifiquement la végétation et les écosystèmes naturels et qui sont définis pour quelques polluants.
 
 Seules les normes réglementaires de qualité de l’air pour la protection de la santé humaine sont étudiées dans ce bilan. Elles seront désignées par « normes réglementaires de qualité de l’air » par la suite.
 
@@ -311,7 +311,7 @@ Les États membres doivent ainsi communiquer tous les quatre ans à la Commissio
 
 En France, la mise en œuvre de ces obligations réglementaires s’appuie sur des réseaux de mesure existants. Depuis les premières transmissions de données en 2018-2019, qui portaient exclusivement sur les écosystèmes forestiers, les données de réseaux et sites de mesure supplémentaires ont été progressivement incorporées afin de pouvoir représenter les différentes régions biogéographiques de la France hexagonale et couvrir davantage de types d’écosystèmes. En 2026, début du troisième cycle de rapportage, des informations sur les sites de mesure ont été communiquées à propos des réseaux suivants (carte 1) :
 
-● réseau national de suivi à long terme des écosystèmes forestiers (RENECOFOR) coordonné par l’Office national des forêts (ONF) – (contribution française au programme européen ICP Forests de niveau II) ;
+- réseau national de suivi à long terme des écosystèmes forestiers (RENECOFOR) coordonné par l’Office national des forêts (ONF) – (contribution française au programme européen ICP Forests de niveau II) ;
 
 ###### >>>
 
@@ -323,7 +323,9 @@ En France, la mise en œuvre de ces obligations réglementaires s’appuie sur d
 
 ###### >>>
 
-● biosurveillance des retombées atmosphériques métalliques par les mousses (BRAMM) coordonné par le Muséum national d’histoire naturelle (MNHN) -–(contribution française au programme européen ICP Vegetation) ; ● mesure et évaluation en zone rurale de la pollution atmosphérique à longue distance (MERA) coordonné par l’Institut Mines-Télécom Nord Europe (IMT Nord Europe) - (contribution française au European monitoring and evaluation programme (programme EMEP) et surveillance nationale de la pollution de fond en zone rurale selon la directive européenne sur la qualité de l’air) ; ● réseau de référence pérenne (RRP) coordonné par l’Office français de la biodiversité (OFB) – (suivi à long terme des conditions de référence dans les cours et plans d’eau selon la directive-cadre européenne sur l’eau). CARTE 1 : sites de mesure pris en compte en 2026 pour la surveillance des effets de la pollution atmosphérique sur les écosystèmes
+- biosurveillance des retombées atmosphériques métalliques par les mousses (BRAMM) coordonné par le Muséum national d’histoire naturelle (MNHN) -–(contribution française au programme européen ICP Vegetation) ;
+- mesure et évaluation en zone rurale de la pollution atmosphérique à longue distance (MERA) coordonné par l’Institut Mines-Télécom Nord Europe (IMT Nord Europe) - (contribution française au European monitoring and evaluation programme (programme EMEP) et surveillance nationale de la pollution de fond en zone rurale selon la directive européenne sur la qualité de l’air) ;
+- réseau de référence pérenne (RRP) coordonné par l’Office français de la biodiversité (OFB) – (suivi à long terme des conditions de référence dans les cours et plans d’eau selon la directive-cadre européenne sur l’eau). CARTE 1 : sites de mesure pris en compte en 2026 pour la surveillance des effets de la pollution atmosphérique sur les écosystèmes
 
 Sources : ONF ; MNHN ; IMT Nord Europe ; OFB. Traitements : Ineris/LCSQA
 
@@ -406,7 +408,7 @@ Le financement21 alloué aux organismes qui assurent la surveillance de la quali
 
 ## 2 / L’évolution des émissions et des concentrations
 
-###### • La baisse des émissions, amorcée il y a plusieurs années à la suite de la mise en place de stratégies et plans d’action, a permis une amélioration globale de la qualité de l’air en France.
+- La baisse des émissions, amorcée il y a plusieurs années à la suite de la mise en place de stratégies et plans d’action, a permis une amélioration globale de la qualité de l’air en France.
 
 - Des fluctuations interannuelles peuvent être observées pour certains polluants en lien notamment avec les conditions météorologiques. Ces dernières peuvent être favorables à la dispersion atmosphérique ou, à l’inverse, engendrer l’accumulation de polluants dans l’air, notamment lors d’épisodes de pollution.
 
@@ -504,9 +506,9 @@ Notes : les données de 2025 sont une estimation préliminaire ; l’industrie r
 
 Le transport maritime international constitue une source importante de SO2. Ces émissions, qui proviennent de la combustion de fioul lourd, ont baissé depuis 2000 et plus fortement depuis 2020 (- 91 % entre 2019 et 2025) – (graphique 3). Cette tendance s’explique par la mise en œuvre de différentes mesures dans le cadre de l’annexe VI de la convention internationale pour la prévention de la pollution des navires (Marpol). Cette convention a notamment mis en place des zones de contrôle des émissions (dites ECA – Emission control area) au sein desquelles la surveillance des émissions de SO2 est plus rigoureuse et les normes d’émissions imposées aux navires plus strictes. Ces zones couvrent les côtes est et ouest des États-Unis et du Canada, la zone maritime caraïbe des États-Unis, la mer du Nord, la mer Baltique ainsi que le bassin méditerranéen depuis mai 2025. La convention Marpol limite également la teneur en soufre du fioul lourd :
 
-● 0,1 % depuis 2015 pour les zones de contrôle des émissions d’oxydes de soufre. Auparavant, la teneur en soufre dans ces zones était limitée à 1 % de 2010 à 2014 ;
+- 0,1 % depuis 2015 pour les zones de contrôle des émissions d’oxydes de soufre. Auparavant, la teneur en soufre dans ces zones était limitée à 1 % de 2010 à 2014 ;
 
-● 3,5 % pour les autres zones de 2012 à 2019 puis passage à 0,5 % en 2020.
+- 3,5 % pour les autres zones de 2012 à 2019 puis passage à 0,5 % en 2020.
 
 Les navires peuvent ne pas utiliser de fioul lourd répondant à ces critères mais doivent dans ce cas être équipés d’un dispositif de traitement des gaz d’échappement ou de tout autre système permettant de limiter les émissions de SO2.
 
@@ -626,11 +628,11 @@ Les principes fondamentaux de la loi LAURE, intégrés au sein du Code de l’en
 
 La loi LAURE fixe des normes en matière de qualité de l’air découlant de celles de l’Union européenne, dont des seuils d’alerte et des valeurs limites, et prévoit les différents leviers afin de les suivre et les respecter :
 
-● un dispositif de surveillance sur l’ensemble du territoire et une information du public dont la mise en œuvre est confiée à des organismes agréés ;
+- un dispositif de surveillance sur l’ensemble du territoire et une information du public dont la mise en œuvre est confiée à des organismes agréés ;
 
-● des plans d’action fixant les orientations et mesures visant à prévenir ou réduire localement la pollution atmosphérique, notamment dans les agglomérations de plus de 250 000 habitants et dans les zones où les normes sont dépassées ;
+- des plans d’action fixant les orientations et mesures visant à prévenir ou réduire localement la pollution atmosphérique, notamment dans les agglomérations de plus de 250 000 habitants et dans les zones où les normes sont dépassées ;
 
-● des mesures d’urgence à déployer en cas de pic de pollution.
+- des mesures d’urgence à déployer en cas de pic de pollution.
 
 [^28]: 28 Directive 96/62/CE du conseil du 27 septembre 1996 concernant l'évaluation et la gestion de la qualité de l'air ambiant ; Directive 2008/50/CE du Parlement européen et du Conseil du 21 mai 2008 concernant la qualité de l’air ambiant et un air pur pour l’Europe ; Directive (UE) 2024/2881 du Parlement européen et du Conseil du 23 octobre 2024 concernant la qualité de l’air ambiant et un air pur pour l’Europe (refonte).
 
@@ -672,13 +674,13 @@ sans atténuation du changement climatique pourrait entraîner une dégradation 
 
 La directive européenne révisée (2024/2881) concernant la qualité de l’air ambiant et un air pur pour l’Europe, entrée en vigueur en fin d’année 2024, doit être transposée dans le droit national avant la fin 2026. Parmi les changements apportés, elle abaisse le nombre de jours de dépassement autorisés de la valeur cible pour l’O3 (passage de 25 jours actuellement à 18 jours à compter de 2030) sans en changer la valeur. Elle impose également l’établissement de plans d’action spécifiques en cas de niveaux d’O3 supérieurs à celles-ci. Ces évolutions permettront de renforcer la lutte contre la pollution à l’O3, ainsi que contre le changement climatique. Afin de se préparer à ces enjeux, le Conseil national de l’air (CNA)33, réunissant experts et parties prenantes, a publié plusieurs recommandations concernant la pollution à l’O3 :
 
-● l’amélioration des connaissances scientifiques et techniques ainsi que le renforcement des travaux de recherche, notamment dans l’optique d’améliorer la surveillance et la compréhension de ce polluant à la chimie complexe, ainsi que ses impacts sur la santé et la biodiversité et ses liens avec le changement climatique ;
+- l’amélioration des connaissances scientifiques et techniques ainsi que le renforcement des travaux de recherche, notamment dans l’optique d’améliorer la surveillance et la compréhension de ce polluant à la chimie complexe, ainsi que ses impacts sur la santé et la biodiversité et ses liens avec le changement climatique ;
 
-● la mise en œuvre et l’expérimentation de mesures visant à réduire les concentrations d’O3 par la réduction des émissions de ses précurseurs ;
+- la mise en œuvre et l’expérimentation de mesures visant à réduire les concentrations d’O3 par la réduction des émissions de ses précurseurs ;
 
-● la coordination et le dialogue entre les acteurs à plusieurs échelles : locale, régionale, nationale et internationale ;
+- la coordination et le dialogue entre les acteurs à plusieurs échelles : locale, régionale, nationale et internationale ;
 
-● l’adoption d’une stratégie cohérente de communication, de formation et de sensibilisation des acteurs et des citoyens à propos de l’O3.
+- l’adoption d’une stratégie cohérente de communication, de formation et de sensibilisation des acteurs et des citoyens à propos de l’O3.
 
 [^33]: 33 Le CNA est une instance consultative placée auprès du ministre chargé de la Transition écologique. Il réunit des représentants de l’État, des collectivités, des experts et des parties prenantes pour émettre des avis sur les politiques publiques relatives à la qualité de l’air.
 
@@ -689,9 +691,9 @@ La directive européenne révisée (2024/2881) concernant la qualité de l’air
 
 ### 3 / Les dépassements des normes réglementaires dans les agglomérations
 
-###### • La qualité de l’air s’est améliorée depuis 2000.
+- La qualité de l’air s’est améliorée depuis 2000.
 
-###### • Toutefois, des dépassements des normes réglementaires de qualité de l’air persistent dans certaines agglomérations.
+- Toutefois, des dépassements des normes réglementaires de qualité de l’air persistent dans certaines agglomérations.
 
 - Le nombre d’agglomérations concernées a néanmoins baissé pour le NO2 et les PM10. Et la population exposée a fortement diminué en Île-de-France et sur la métropole de Lyon pour le NO2.
 
@@ -806,7 +808,7 @@ Sur la base des connaissances scientifiques les plus récentes, l’OMS a publi�
 
 Ce texte impose des évolutions majeures en ce qui concerne notamment les normes réglementaires de qualité de l’air à respecter, les moyens de surveillance et l'information du public. Ces évolutions nécessiteront une adaptation importante du droit national concerné.
 
-###### ● Nouvelles normes réglementaires de qualité de l’air
+###### Nouvelles normes réglementaires de qualité de l’air
 
 Cette directive rend les normes réglementaires de qualité de l'air actuelles plus strictes. Pour les particules (PM10, PM2,5), le NO2, l'O3, le SO2 et le benzène, les valeurs des normes réglementaires sont abaissées. Les normes réglementaires des métaux et métalloïdes (As, Cd, Ni, Pb) et du B[a]P (valeurs cibles, normes à atteindre dans la mesure du possible) deviennent des valeurs limites (normes à ne pas dépasser).
 
@@ -824,21 +826,21 @@ Cette directive impose aussi de vérifier l’obligation de réduction de l’ex
 
 ###### >>>
 
-###### ● Nouveaux seuils d'évaluation et zonage de surveillance
+###### Nouveaux seuils d'évaluation et zonage de surveillance
 
 La surveillance de la qualité de l'air repose sur un dispositif proportionné aux enjeux prenant notamment en compte les niveaux de pollution et la densité de la population. 71 zones de surveillance sont ainsi définies et leur nombre passera à 73 au 1er janvier 202735 pour tenir compte des risques de dépassement de valeurs limites en 2030, malgré la mise en œuvre des mesures de maîtrise des émissions.
 
 Les seuils d’évaluation qui fixent les méthodes de surveillance à utiliser sont abaissés dans la nouvelle directive, ce qui nécessitera dans certaines zones le recours à des méthodes de mesure permettant un suivi plus précis et continu, mais plus lourdes à mettre en œuvre.
 
-###### ● Utilisation renforcée de la modélisation
+###### Utilisation renforcée de la modélisation
 
 Les outils de modélisation, déjà utilisés pour cartographier les concentrations de polluants afin d’évaluer les populations et surfaces de végétation exposées aux dépassements de valeurs limites ou cibles, verront leur utilisation élargie. Ils serviront à déterminer les zones de représentativité des points de mesure et à localiser, le cas échéant, les dépassements de valeurs limites situés en dehors de ces zones. Si des mesures ne sont pas réalisées pour confirmer ou infirmer ces dépassements, les concentrations modélisées devront être utilisées pour évaluer la qualité de l'air.
 
-###### ● « Super sites » de mesures
+###### « Super sites » de mesures
 
 La nouvelle directive introduit des « super sites » destinés à recueillir des données sur le long terme pour mieux comprendre les effets des polluants sur la santé et l’environnement. Ces données contribueront au réexamen périodique des polluants à surveiller et des normes associées. En France, une douzaine de « super sites » seront implantés dans des zones représentatives de la pollution de fond rurale et urbaine (pour plus de détails sur les « super sites », voir la partie 4).
 
-###### ● Information du public
+###### Information du public
 
 La nouvelle directive impose également un indice de qualité de l'air horaire basé sur l'indice européen, qui a été révisé en 2025.
 
@@ -1341,9 +1343,9 @@ Lecture : en moyenne sur la période 2023-2025, l’agglomération de Besançon 
 
 ## 4 / Les épisodes de pollution en 2025
 
-###### • L’année 2025 a été marquée par trois épisodes de pollution à l’O3 d’ampleur nationale en France hexagonale.
+- L’année 2025 a été marquée par trois épisodes de pollution à l’O3 d’ampleur nationale en France hexagonale.
 
-###### • Plusieurs épisodes de pollution aux PM10 (d’ampleur nationale et locaux) ont touché la France hexagonale ainsi que les Antilles et la Guyane.
+- Plusieurs épisodes de pollution aux PM10 (d’ampleur nationale et locaux) ont touché la France hexagonale ainsi que les Antilles et la Guyane.
 
 <!-- p. 54 -->
 <!-- entete-page: 4 / LES ÉPISODES DE POLLUTION EN 2025 -->
@@ -2021,9 +2023,9 @@ Au sein de l’Union européenne, quinze États membres, dont la France, font ac
 
 ### Annexes
 
-##### • POUR ALLER PLUS LOIN
+##### POUR ALLER PLUS LOIN
 
-##### • SIGLES ET ABRÉVIATIONS
+##### SIGLES ET ABRÉVIATIONS
 
 <!-- p. 78 -->
 <!-- entete-page: ANNEXES -->
@@ -2035,11 +2037,11 @@ Au sein de l’Union européenne, quinze États membres, dont la France, font ac
 
 Le site du service des données et études statistiques fournit, en fonction des données disponibles pour chaque polluant, l’évolution des émissions dans l’air des différents secteurs d’activité depuis 2000, l’évolution des concentrations moyennes, l’évolution du pourcentage de stations ne respectant pas la réglementation européenne pour la protection de la santé humaine et le détail de certains épisodes de pollution. Ces informations sont regroupées dans les pages suivantes :
 
-● Les rejets de polluants dans l’air : données détaillées du bilan de la qualité de l’air extérieur en France en 2025 (à paraître)
+- Les rejets de polluants dans l’air : données détaillées du bilan de la qualité de l’air extérieur en France en 2025 (à paraître)
 
-● Les niveaux de polluants dans l’air : données détaillées du bilan de la qualité de l’air extérieur en France en 2025 (à paraître)
+- Les niveaux de polluants dans l’air : données détaillées du bilan de la qualité de l’air extérieur en France en 2025 (à paraître)
 
-● Émissions et concentrations de polluants dans l’air en Europe entre 2000 et 2024 (à paraître)
+- Émissions et concentrations de polluants dans l’air en Europe entre 2000 et 2024 (à paraître)
 
 Par ailleurs, pour en savoir plus sur l’élaboration des inventaires d’émissions de polluants atmosphériques, la méthodologie utilisée est détaillée par le Citepa via le lien suivant : www.citepa.org/fr/ominea
 
@@ -2047,9 +2049,9 @@ Par ailleurs, pour en savoir plus sur l’élaboration des inventaires d’émis
 
 La surveillance de la qualité de l’air est confiée par l’État, dans chaque région, à des Aasqa, dont les Conseils d’administration réunissent les services de l’État, des collectivités, des entreprises émettrices des substances surveillées et des associations. Le LCSQA apporte un appui stratégique, technique et scientifique au dispositif. Il est le laboratoire national de référence requis par les directives européennes et assure la coordination technique du dispositif national de surveillance. L’Institut national de l’environnement industriel et des risques (Ineris), au travers du LCSQA, est responsable de la gestion de la base de données nationale Geod’air. L’Ineris est également en charge de l’élaboration de cartographies couvrant l’ensemble du territoire sur la base des données Prév’air (plateforme nationale de prévision de la qualité de l’air, coordonnée par l’Ineris et faisant aussi intervenir Météo-France, le CNRS et le LCSQA dans le cadre d’un consortium et faisant partie du dispositif national de surveillance). L’Ineris est aussi responsable des données de Geod’air, de leur expertise et de leur diffusion en open data.
 
-● La qualité de l’air en France métropolitaine cartographiée de 2000 à aujourd’hui par l’Ineris
+- La qualité de l’air en France métropolitaine cartographiée de 2000 à aujourd’hui par l’Ineris
 
-● Geod’air
+- Geod’air
 
 En 2025, un réseau de 542 stations de mesures, complété par des outils de modélisation, permet de surveiller la qualité de l’air sur l’ensemble du territoire. Douze de ces stations font également partie du dispositif MERA. Ce dernier constitue la contribution française au dispositif européen de suivi des pollutions atmosphériques longues distances et transfrontières (European Monitoring and Evaluation Programme - EMEP).
 
@@ -2059,9 +2061,9 @@ En 2025, un réseau de 542 stations de mesures, complété par des outils de mod
 
 Plusieurs articles détaillent ce dispositif de surveillance :
 
-● Le dispositif de surveillance de la qualité de l’air en France
+- Le dispositif de surveillance de la qualité de l’air en France
 
-● Surveiller, évaluer et prévoir la qualité de l’air
+- Surveiller, évaluer et prévoir la qualité de l’air
 
 L’arrêté du 16 avril 2021 relatif au dispositif national de surveillance de la qualité de l’air ambiant précise l’organisation du dispositif de surveillance Français.
 
@@ -2069,21 +2071,15 @@ L’arrêté du 16 avril 2021 relatif au dispositif national de surveillance de 
 
 Afin de faire face aux enjeux sanitaires et économiques, des réglementations et des actions destinées à réduire les sources de pollution dans différents secteurs sont mises en œuvre :
 
-● Au niveau européen : le droit européen fixe des plafonds annuels nationaux d’émission et des normes
-
-réglementaires de qualité de l’air. Des réglementations sectorielles (émissions industrielles, qualité des carburants, émissions des transports, etc.) sont également élaborées :
+- Au niveau européen : le droit européen fixe des plafonds annuels nationaux d’émission et des normes réglementaires de qualité de l’air. Des réglementations sectorielles (émissions industrielles, qualité des carburants, émissions des transports, etc.) sont également élaborées :
 
 ###### environment.ec.europa.eu/topics/air_en?prefLang=fr
 
-●  Au niveau national : l’État élabore les politiques nationales de surveillance de la qualité de l’air, de
-
-réduction des émissions polluantes et de diminution de l’exposition de la population aux polluants au quotidien et lors des épisodes de pollution. Il combine mesures réglementaires, fiscales, incitatives, outils de planification à destination des collectivités et sensibilisation des acteurs.
+- Au niveau national : l’État élabore les politiques nationales de surveillance de la qualité de l’air, de réduction des émissions polluantes et de diminution de l’exposition de la population aux polluants au quotidien et lors des épisodes de pollution. Il combine mesures réglementaires, fiscales, incitatives, outils de planification à destination des collectivités et sensibilisation des acteurs.
 
 ###### www.ecologie.gouv.fr/politiques-publiques/agir-reduire-pollution-lair#agir-au-niveau-national-0
 
-●  Au niveau local : les préfets adoptent et mettent en œuvre des PPA, après concertation avec les
-
-collectivités locales et les parties prenantes, dans toutes les zones en dépassement et dans les agglomérations de plus de 250 000 habitants. Ces plans couvrent près de la moitié de la population française.
+- Au niveau local : les préfets adoptent et mettent en œuvre des PPA, après concertation avec les collectivités locales et les parties prenantes, dans toutes les zones en dépassement et dans les agglomérations de plus de 250 000 habitants. Ces plans couvrent près de la moitié de la population française.
 
 Les préfets mettent également en œuvre des mesures d’urgence pendant les épisodes de pollution pour réduire les émissions et l’exposition des populations.
 
@@ -2133,17 +2129,17 @@ La nouvelle directive européenne assure un cadre commun pour l’évaluation et
 
 Les définitions des objectifs des normes réglementaires de qualité de l’air sont précisées dans la directive 2008/50/CE ainsi que dans le Code de l’environnement :
 
-● objectif de qualité et objectif à long terme : « un niveau à atteindre à long terme, sauf lorsque cela n’est pas réalisable par des mesures proportionnées, afin d’assurer une protection efficace de la santé humaine et de l’environnement » ;
+- objectif de qualité et objectif à long terme : « un niveau à atteindre à long terme, sauf lorsque cela n’est pas réalisable par des mesures proportionnées, afin d’assurer une protection efficace de la santé humaine et de l’environnement » ;
 
-● niveau critique : « un niveau fixé sur la base des connaissances scientifiques, au-delà duquel des effets nocifs directs peuvent se produire sur certains récepteurs, tels que les arbres, les autres plantes ou les écosystèmes naturels, mais pas sur des êtres humains » ;
+- niveau critique : « un niveau fixé sur la base des connaissances scientifiques, au-delà duquel des effets nocifs directs peuvent se produire sur certains récepteurs, tels que les arbres, les autres plantes ou les écosystèmes naturels, mais pas sur des êtres humains » ;
 
-● valeur cible : « un niveau fixé dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans la mesure du possible sur une période donnée » ;
+- valeur cible : « un niveau fixé dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans la mesure du possible sur une période donnée » ;
 
-● valeur limite : « un niveau fixé sur la base des connaissances scientifiques, dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans un délai donné et à ne pas dépasser une fois atteint » ;
+- valeur limite : « un niveau fixé sur la base des connaissances scientifiques, dans le but d’éviter, de prévenir ou de réduire les effets nocifs sur la santé humaine et/ou l’environnement dans son ensemble, à atteindre dans un délai donné et à ne pas dépasser une fois atteint » ;
 
-● seuil d’information et de recommandation : « un niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine des groupes particulièrement sensibles de la population et pour lequel des informations immédiates et adéquates sont nécessaires » ;
+- seuil d’information et de recommandation : « un niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine des groupes particulièrement sensibles de la population et pour lequel des informations immédiates et adéquates sont nécessaires » ;
 
-● seuil d’alerte : « un niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine de l’ensemble de la population et à partir duquel les États membres doivent immédiatement prendre des mesures ».
+- seuil d’alerte : « un niveau au-delà duquel une exposition de courte durée présente un risque pour la santé humaine de l’ensemble de la population et à partir duquel les États membres doivent immédiatement prendre des mesures ».
 
 <!-- p. 82 -->
 <!-- entete-page: ANNEXES -->

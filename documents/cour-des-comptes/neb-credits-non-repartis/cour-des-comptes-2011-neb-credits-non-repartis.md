@@ -99,13 +99,9 @@ La dotation pour dépenses accidentelles ou imprévisibles n’a pas donné lieu
 
 La Cour formule deux principales recommandations au titre de l’exercice 2011 :
 
-- Modifier la dénomination de la mission à l’occasion de la prochaine
+- Modifier la dénomination de la mission à l’occasion de la prochaine loi de finances.
 
-loi de finances.
-
-- Préciser la doctrine d’emploi des différentes composantes de la
-
-mission à l’occasion de la prochaine loi de programmation des finances publiques.
+- Préciser la doctrine d’emploi des différentes composantes de la mission à l’occasion de la prochaine loi de programmation des finances publiques.
 
 <!-- p. 9 -->
 <!-- entete-page: MISSION PROVISIONS 9 -->

@@ -1630,13 +1630,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### Amendements Assemblée nationale :
 
-1) numéro II-10 – Plan de retour à l’équilibre des finances publiques : • −40 693 781 € en AE et CP • +173 500 € en AE et CP au titre de la réserve parlementaire à titre non reconductible et conformément au souhait de la commission des finances.
+1) numéro II-10 – Plan de retour à l’équilibre des finances publiques :
 
-2) numéro II-24 – ACNUSA : • −17 248 € en AE et CP
+- −40 693 781 € en AE et CP
+- +173 500 € en AE et CP au titre de la réserve parlementaire à titre non reconductible et conformément au souhait de la commission des finances.
+
+2) numéro II-24 – ACNUSA :
+
+- −17 248 € en AE et CP
 
 Cette minoration a, en fait, été imputée sur les crédits de l’action 14 « Soutien, régulation et contrôle dans les domaines fluviaux, maritimes et aériens ».
 
-3) numéro II-291 – Plan de retour à l’équilibre des finances publiques : • −58 000 000 € en AE et CP
+3) numéro II-291 – Plan de retour à l’équilibre des finances publiques :
+
+- −58 000 000 € en AE et CP
 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 203 Infrastructures et services de transports 51 -->
@@ -1645,13 +1652,13 @@ Cette minoration a, en fait, été imputée sur les crédits de l’action 14 «
 
 1) numéro II-176 – Transfert de compétence et de service aux collectivités territoriales : crédits minorés au titre de la réforme de la tarification ferroviaire :
 
-• −985 910 € en AE et CP
+- −985 910 € en AE et CP
 
 Cette réforme a été mise en place dans le but de rapprocher la structure des redevances de celle des coûts. Les accroissements de charges résultant de la mise en œuvre de cette réforme ont été compensés aux  régions, compétentes en matière d’organisation des services ferroviaires régionaux de voyageurs. Cette compensation a été initialement calculée sur la base de données provisoires (estimation du trafic 2009). Les données définitives conduisent à une actualisation du droit à compensation des régions et des crédits inscrits à ce titre sur le budget général de l’État.
 
 2) à titre non reconductible :
 
-#### • 7 000 € en AE et CP au titre de la réserve parlementaire
+#### 7 000 € en AE et CP au titre de la réserve parlementaire
 
 Le tableau ci-dessous présente la répartition par action et titre du passage du PLF à la LFI 2012 :
 
@@ -2290,9 +2297,7 @@ Les dépenses hors contrats de projets concernent principalement les plans rail 
 
 Les crédits de cette action concourent à l’équilibre de la gestion du réseau ferré national. Ces concours sont versés par type d'activité, pour les activités dont les recettes de péages perçues par RFF sont insuffisantes pour couvrir le coût complet de l'utilisation du réseau par les trains de ces activités (trains de fret, trains régionaux de voyageurs hors Île-de-France, trains classiques de voyageurs). Conformément aux dispositions de la réforme de la tarification qui a pris effet à partir des grilles tarifaires pour l’horaire de service 2010, les concours de l'État (2 334,8 M€) ont été répartis à hauteur de :
 
-- 1 560,2 M€ pour le concours relatif à l'utilisation du réseau ferré national par les trains régionaux de voyageurs
-
-(« TER »), hors Île-de-France ;
+- 1 560,2 M€ pour le concours relatif à l'utilisation du réseau ferré national par les trains régionaux de voyageurs (« TER »), hors Île-de-France ;
 
 - 454,5 M€ pour le concours relatif à l'utilisation du réseau ferré national par les trains nationaux classiques de voyageurs (« Intercités ») ;
 
@@ -5375,11 +5380,9 @@ Les taux d’actifs mesurés chaque année résultent d’une enquête annuelle 
 
 Les résultats de 2012 ne peuvent donc se comparer que de deux façons suivantes à ceux des années précédentes :
 
-• - en ne prenant en compte que les élèves issus des LPM, comparaison qui fait l’objet de l’analyse ci-dessus ;
+- - en ne prenant en compte que les élèves issus des LPM, comparaison qui fait l’objet de l’analyse ci-dessus ;
 
-• - en reprenant pour l’ENSM, les données de l’année précédente, qui permet de calculer la valeur globale de l’indicateur global (*), mais dont l’analyse, en l’absence complète de données, ne paraît pas opportune.
-
-•
+- - en reprenant pour l’ENSM, les données de l’année précédente, qui permet de calculer la valeur globale de l’indicateur global (*), mais dont l’analyse, en l’absence complète de données, ne paraît pas opportune.
 
 Source des données : direction des affaires maritimes.
 
@@ -6348,9 +6351,7 @@ Les dépenses de fonctionnement du dispositif Polmar-Terre s’élèvent à 0,79
 
 - 0,06 M€ en AE et en CP ont été mis à disposition du CETMEF pour la réalisation d’études techniques.
 
-- une partie des investissements réalisés par le CETMEF à hauteur de 0,14 M€ en AE et 0,06 M€ en CP a été
-
-exécutée en fonctionnement. Subventions pour charge de service public :
+- une partie des investissements réalisés par le CETMEF à hauteur de 0,14 M€ en AE et 0,06 M€ en CP a été exécutée en fonctionnement. Subventions pour charge de service public :
 
 0,05 M€ en AE et en CP de subvention pour charge de service public correspondent à un défaut d’imputation comptable. Il s’agit de la subvention au centre de documentation, de recherches et d’expérimentations sur les pollutions marines accidentelles des eaux (Cedre).
 
@@ -6464,9 +6465,7 @@ La mobilisation des ressources de l’action 5 s’est faite de la manière suiv
 
 - 0,18 M€ en AE et en CP ont été consommés pour le marché avec l’Imprimerie Nationale en charge de l’impression des brevets et diplômes ;
 
-- 0,28 M€ en AE et 0,30 M€ en CP ont été consommés pour l’édition et l’expédition des permis « plaisance » par
-
-l’intermédiaire de l’Imprimerie Nationale. Enfin, des rétablissements de crédits, non retracés dans les prévisions ci-dessus, à hauteur de 0,64 M€ en AE et en CP sont venus diminuer la consommation sur l’action 5 (annulation de dépenses), mais sont analysés comme une ressource supplémentaire dans le tableau ci-dessus.
+- 0,28 M€ en AE et 0,30 M€ en CP ont été consommés pour l’édition et l’expédition des permis « plaisance » par l’intermédiaire de l’Imprimerie Nationale. Enfin, des rétablissements de crédits, non retracés dans les prévisions ci-dessus, à hauteur de 0,64 M€ en AE et en CP sont venus diminuer la consommation sur l’action 5 (annulation de dépenses), mais sont analysés comme une ressource supplémentaire dans le tableau ci-dessus.
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -7553,9 +7552,7 @@ Outre la subvention pour charges de service public versée au titre du programme
 
 - pour la contribution française à l’organisation européenne pour les satellites de météorologie EUMETSAT, une subvention du programme 193 « Recherche spatiale » de la mission interministérielle « Recherche et enseignement supérieur », fixée en fonction de l’avancement des programmes de l’organisation EUMETSAT ;
 
-- dans le cadre de conventions particulières, conclues avec la Direction Générale de la Prévention des Risques
-
-(DGPR) du MEDDE, relatives d’une part au fonctionnement de la Direction Interrégionale Sud-Est en sa qualité de service de prévisions des crues (SPC) et, d’autre part, au fonctionnement du réseau hydro-météorologique (réseau d’observation au sol et radars), des crédits en provenance du programme 181 « Prévention des risques ».
+- dans le cadre de conventions particulières, conclues avec la Direction Générale de la Prévention des Risques (DGPR) du MEDDE, relatives d’une part au fonctionnement de la Direction Interrégionale Sud-Est en sa qualité de service de prévisions des crues (SPC) et, d’autre part, au fonctionnement du réseau hydro-météorologique (réseau d’observation au sol et radars), des crédits en provenance du programme 181 « Prévention des risques ».
 
 - dans le cadre de conventions particulières, conclues avec la DGALN du MEDDE, des crédits du programme 113
 
@@ -9719,9 +9716,7 @@ Les services de l’État dans les collectivités d’outre - mer, qui relèvent
 
 - « Te manao te moana » pour la protection des tortues marines (Polynésie française) ;
 
-- FRAG - ILES, le comité de protection pêche/milieux aquatiques, la Maison de la nature et de l’environnement
-
-(Saint - Pierre et Miquelon).
+- FRAG - ILES, le comité de protection pêche/milieux aquatiques, la Maison de la nature et de l’environnement (Saint - Pierre et Miquelon).
 
 Les consommations réalisées en services déconcentrés s’élèvent quant à elles à 10,48 M€ en AE et 10,16 M€ en CP et ont été réalisées notamment en Provence - Alpes - Côte d’Azur (dont des conventions avec le Conservatoire botanique de Gap - Charance, le Parc national de Port - Cros ou encore le Conservatoire régional des espaces naturels), à la Réunion (conservatoire botanique), la Guyane (IFREMER), Midi - Pyrénées (dont le Conservatoire botanique pyrénéen) et  en Ile de France (Muséum d’histoire naturelle). Elles portent notamment sur la participation au fonctionnement des CBN ainsi qu’à des actions d’inventaires et d’expertises. Matières premières minérales non énergétiques : 0,68 M€ en AE et 0,79 M€ en CP
 
@@ -11922,13 +11917,9 @@ Poste.
 
 - la couverture du territoire par la base de données Parcellaire en mode vecteur a atteint fin 2012 le chiffre symbolique de 75 % (objectif prévu 73 %) couvrant plus de 90 % de la population française.
 
-- l’IGN et la direction générale des finances publiques ont testé une représentation parcellaire cadastrale unique
+- l’IGN et la direction générale des finances publiques ont testé une représentation parcellaire cadastrale unique (RPCU) sur sept départements. Cette expérimentation vise à définir puis à produire une représentation du plan cadastral cohérente avec les référentiels géographiques et le terrain, à l’échelle nationale.
 
-(RPCU) sur sept départements. Cette expérimentation vise à définir puis à produire une représentation du plan cadastral cohérente avec les référentiels géographiques et le terrain, à l’échelle nationale.
-
-- des tests d’utilisation des images issues du premier satellite pléiades ont été effectués sur trois départements
-
-(Lozère, Hautes-Alpes, Martinique).
+- des tests d’utilisation des images issues du premier satellite pléiades ont été effectués sur trois départements (Lozère, Hautes-Alpes, Martinique).
 
 <!-- p. 315 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 159 Information géographique et cartographique 315 -->
@@ -12667,9 +12658,7 @@ Mode de calcul
 
 - numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1)
 
-- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs
-
-(N2 = N1 + N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange et rouge non pertinente, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections).
+- dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1 + N3 + N4, où N3 est le nombre de tronçons publiés avec une couleur orange et rouge non pertinente, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections).
 
 ### ANALYSE DES RÉSULTATS
 
@@ -13916,9 +13905,7 @@ Dans le domaine des risques chroniques, la DGPR a consacré 1 210 208 € en AE 
 
 780 000 € en CP ont permis de payer le solde de la convention pour l’étude ELFE à l’unité mixte INED/INSERM. L’étude longitudinale française depuis L’enfance (ELFE) est une cohorte qui permettra de disposer d’informations sur l’évolution de la contamination des nouveaux nés, et d’observer le lien avec l’apparition de certaines pathologies chez les enfants (asthme…). Elle permettra de développer les liens entre contamination des enfants et apparition de pathologies, et complète l’étude de biosurveillance pilotée par l’InVS.;
 
-- une subvention de 430 130 € en AE et 725 995 € en CP a été allouée à l’association française de normalisation
-
-(AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle ;
+- une subvention de 430 130 € en AE et 725 995 € en CP a été allouée à l’association française de normalisation (AFNOR) pour la poursuite de ses travaux de normalisation dans le domaine des pollutions d’origine industrielle ;
 
 - 14 352 € d’AE et 118 175 € de CP ont été consacrés à des actions d’amélioration du contrôle de la qualité de l’air avec le CITEPA ;
 

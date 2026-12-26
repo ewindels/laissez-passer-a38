@@ -3190,11 +3190,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 774 253 483 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6206,11 +6202,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 4 454 939 791 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8547,11 +8539,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 72 772 607 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8624,7 +8612,7 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (61,2 M€ EN AE ET 55,5 M€ EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 25,4 M€ EN AE ET 25,5 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 25,4 M€ EN AE ET 25,5 M€ EN CP
 
 Ces dépenses correspondent au financement direct de la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et au financement des dépenses indirectes qui sont assimilables à des charges de structure (charges de déplacement du personnel, charges de télécommunication et informatique, etc.). Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, sont exclues de ces dépenses les charges salariales et les frais de gestion des directions interrégionales ou territoriales et de l’administration centrale.
 
@@ -8657,7 +8645,7 @@ La consommation sur le secteur public hors immobilier est répartie de la maniè
 
 - les autres charges de fonctionnement et divers achats : 5 M€. Elles englobent les dépenses de prestation de service, de mobiliers et déménagements, d'achats de fournitures et de petits équipements destinés à la mise en œuvre des actions éducatives.
 
-##### • IMMOBILIER - DÉPENSES DE L'OCCUPANT : 32,3 M€ EN AE ET 27 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT : 32,3 M€ EN AE ET 27 M€ EN CP
 
 Ces dépenses sont liées aux locaux des établissements et services prenant en charge les mineurs confiés par décision judiciaire. Il s’agit de biens spécifiques au regard de la politique immobilière de l’État, hormis les unités éducatives de milieu ouvert (UEMO), considérées comme des immeubles de bureaux avec des particularités liées à l’accueil des mineurs sous main de justice et de leurs familles et reconnues comme des biens « particuliers ».
 
@@ -8699,7 +8687,7 @@ En raison de la persistance des risques sanitaires, l’amélioration du nettoya
 
 La crise sanitaire a fait émerger des problématiques liées aux prestations de nettoyage. Au-delà de la réponse immédiate à la situation créée par la pandémie, qui a nécessité d’augmenter très significativement certaines mesures d’hygiène et de nettoyage, une réflexion a été menée en 2020 afin d’évaluer le niveau et la qualité des prestations au sein des structures de la PJJ. Elle a conduit à rehausser, dans les BOP 2021, le niveau de ressource alloué au nettoyage en distinguant les besoins pérennes et les besoins au titre des prestations covid-19 pour l’année 2021. Plusieurs marchés de nettoyage ont été réengagés en 2021.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 3,4 M€ EN AE ET 3 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 3,4 M€ EN AE ET 3 M€ EN CP
 
 Ces dépenses correspondent aux études, diagnostics préalables et frais annexes aux opérations d’investissement conduites par les départements immobiliers des directions interrégionales du secrétariat général ; mais également à des interventions de dépollution, désamiantage, déplombage ou de traitement antiparasitaire nécessaires dans le cadre de certaines de ces opérations.
 
@@ -8707,7 +8695,7 @@ Ces dépenses intègrent celles liées aux opérations d’entretien lourd réal
 
 ##### TITRE 5 : DÉPENSES D'INVESTISSEMENT (20,7 M€ EN AE ET CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 2,6 M€ EN AE ET 3,4 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 2,6 M€ EN AE ET 3,4 M€ EN CP
 
 - Les dépenses de parc automobile imputées sur cette brique budgétaire concernent l’acquisition de véhicules de mission, soit 2,9 M€ en AE et 3,3 M€ en CP.
 
@@ -8715,7 +8703,7 @@ Le parc automobile de la PJJ représente près de la moitié du parc du ministè
 
 - Les dépenses de fonctionnement du secteur public : -0,3 M€ en AE. Ces dépenses correspondent à des erreurs d’imputation sur le titre 5. Elles devraient relever de la brique de secteur public hors immobilier titre 3.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 17,6 M€ EN AE ET 17,3 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 17,6 M€ EN AE ET 17,3 M€ EN CP
 
 Les montants d’exécution constatés en 2021, en hausse par rapport à l’exercice précédent et de manière particulièrement sensible s’agissant des paiements réalisés, confirment la dynamique engagée en vue de l’amélioration du patrimoine de la PJJ.
 
@@ -8730,13 +8718,13 @@ Sur les BOP des services déconcentrés de la PJJ, la dynamique enclenchée en 2
 
 Parmi les opérations ainsi réalisées en 2021, il peut être mentionné, à titre d’exemple, le changement des huisseries du CEF de Liévin et de l’UEHDR de Poitiers et la poursuite de la mise aux normes bâtimentaires et sécuritaires de l’UEAJ du Mans.
 
-##### • IMMOBILIER - DÉPENSES DE L'OCCUPANT: 0,5 M€ EN AE ET 0,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT: 0,5 M€ EN AE ET 0,1 M€ EN CP
 
 Ces dépenses correspondent à des erreurs d’imputation sur le titre 5 de travaux d’entretien courant relevant de la brique de l’occupant titre 3. Elles peuvent correspondre à l’achat de bornes pour les véhicules électriques qui ont été immobilisés.
 
 ##### TITRE 6 : DÉPENSES D’INTERVENTION (248,4 M€ EN AE ET 247,5 M€ EN CP)
 
-##### • SECTEUR ASSOCIATIF HABILITÉ : 233,5 M€ EN AE ET 232,5 M€ EN CP
+- SECTEUR ASSOCIATIF HABILITÉ : 233,5 M€ EN AE ET 232,5 M€ EN CP
 
 L’exécution des dépenses du SAH s'élève en 2021 à 233,5 M€ en AE et 232,5 M€ en CP. Ces dépenses correspondent aux prestations réalisées par les établissements et services du secteur habilité justice à la demande des juges des enfants, des juges d’instruction et des magistrats du parquet. Les établissements et services sont financés par les produits de la tarification couvrant toutes les dépenses correspondant aux mesures mises en place  : personnel, fonctionnement, frais de siège, investissement, provisions et charges financières.
 
@@ -8807,7 +8795,7 @@ Il est à noter que plusieurs facteurs ont par ailleurs ralenti la recherche d�
 
 En conclusion, l’année 2021, également marquée par la crise sanitaire, n’a pas permis d’atteindre le niveau d’activité qui était celui de 2019. Néanmoins, la reprise d’activité constatée, ainsi que la mise en œuvre des projets d’extension et de création de nouveaux services – services d’investigation éducative, crédits justice de proximité et programme CEF –, confortent la trajectoire en hausse du secteur associatif habilité, tant en termes d’activité que de volume financier.
 
-##### • SECTEUR PUBLIC - INTERVENTION T6 : 15,7 M€ EN AE ET 15,5 M€ EN CP
+- SECTEUR PUBLIC - INTERVENTION T6 : 15,7 M€ EN AE ET 15,5 M€ EN CP
 
 Les dépenses d’intervention du programme comprennent :
 
@@ -8869,7 +8857,7 @@ Les dépenses imputées sur l'action 3 - Soutien concernent la fonction support 
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (23 M€ EN AE ET 24,3 M€ EN AE)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 15,9 M€ EN AE ET 15,3 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 15,9 M€ EN AE ET 15,3 M€ EN CP
 
 Les charges imputées sur le titre 3 secteur public hors immobilier sont relatives aux dépenses de fonctionnement des directions interrégionales, des directions territoriales et de l’administration centrale. L’exécution sur la brique budgétaire du secteur public hors immobilier est en hausse de +12 % par rapport à la programmation à cause d’une reprise plus marquée des activités des fonctions supports qu’en 2020. La programmation avait été légèrement sous-estimée à cause des effets de la situation sanitaire qui restaient encore incertains. Les principales dépenses de fonctionnement du secteur public hors immobilier couvrent :
 
@@ -8885,7 +8873,7 @@ Les charges imputées sur le titre 3 secteur public hors immobilier sont relativ
 
 - les charges de fonctionnement et achats divers: 4,7 M€.
 
-##### • IMMOBILIER - DÉPENSES DE L'OCCUPANT : 6,8 M€ EN AE ET 8,7 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT : 6,8 M€ EN AE ET 8,7 M€ EN CP
 
 Ces dépenses sont liées aux locaux des directions interrégionales (DIR) et des directions territoriales (DT). Elles comprennent les loyers, mais aussi les dépenses de travaux d’entretien courant (TEC), les fluides, le nettoyage et le gardiennage. Elles intègrent également certaines dépenses mutualisées en soutien et qui relèvent de marchés régionaux comme, par exemple, des contrôles techniques obligatoires pour l’ensemble des établissements et services du ressort d’une direction interrégionale.
 
@@ -8898,23 +8886,23 @@ Les dépenses en AE de nettoyage et de gardiennage sont en diminution par rappor
 <!-- p. 231 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 231 -->
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,3 M€ EN AE ET EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,3 M€ EN AE ET EN CP
 
 Elles correspondent à des dépenses d’assistance à maîtrise d’ouvrage et, sur les BOP des DIR PJJ, à des opérations d’entretien lourd imputées par erreur sur le titre 3.
 
 ##### TITRE 5 : DÉPENSES D'INVESTISSEMENT (5,2 M€ EN AE ET 3,4 M€ EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 1,2 M€ EN AE ET 1,4 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 1,2 M€ EN AE ET 1,4 M€ EN CP
 
 Les dépenses sur cette brique budgétaire concernent l’acquisition de véhicules des fonctions supports des 9  directions interrégionales et des 55 directions territoriales.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 3,8 M€ EN AE ET 1,9 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 3,8 M€ EN AE ET 1,9 M€ EN CP
 
 Ces montants intègrent principalement l’extension et le réaménagement de la DIRPJJ Sud, le relogement de la DTPJJ Paris et la relocalisation de la DTPJJ Poitou-Charentes.
 
 Ils intègrent aussi une opération imputée par erreur sur l’action 3 alors qu’elle relève de l’action 1 (2,7  M€ en AE et 0,1 M€ en CP).
 
-##### • IMMOBILIER - DÉPENSES DE L'OCCUPANT: 0,2 M€ EN AE ET 0,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT: 0,2 M€ EN AE ET 0,1 M€ EN CP
 
 Comme pour l’action 1, ces dépenses sont des erreurs d’imputation sur le titre 5 de travaux d’entretien courant relevant de la brique de l’occupant titre 3. Elles peuvent correspondre à l’achat de bornes pour les véhicules électriques pour lesquelles certains DAEBC ont demandé une immobilisation.
 
@@ -8960,7 +8948,7 @@ Cette action regroupe les dépenses liées à la formation assurée par l'École
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (11,6 M€ EN AE ET 10,2 M€ EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 8,4 M€ EN AE ET 7,5 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 8,4 M€ EN AE ET 7,5 M€ EN CP
 
 Le montant des dépenses sur cette brique est légèrement inférieur à la prévision initiale, essentiellement en CP (-0,4 M€).
 
@@ -8970,7 +8958,7 @@ Le niveau des dépenses de fonctionnement (5,4 M€ en AE et 4,8 M€ en CP) e
 
 Il convient d'ajouter à ces dépenses 0,1 M€ pour la réalisation des bilans individuels de compétences et la participation des professionnels de la PJJ au diplôme universitaire « adolescents difficiles » .
 
-##### • IMMOBILIER : DÉPENSES DE L'OCCUPANT : 3,2 M€ EN AE ET 2,7 M€ EN CP
+- IMMOBILIER : DÉPENSES DE L'OCCUPANT : 3,2 M€ EN AE ET 2,7 M€ EN CP
 
 Ces dépenses sont liées aux locaux de l’École nationale de protection judiciaire de la jeunesse (ENPJJ) et à ceux des pôles territoriaux de formation (PTF).
 
@@ -8981,7 +8969,7 @@ Elles comprennent les loyers, les charges et impôts (0,9 M€ en AE et 1,2 M�
 
 ##### TITRE 5 : DÉPENSES D'INVESTISSEMENT (0,2 M€ EN AE ET 0,6 M€ EN CP)
 
-##### • IMMOBILIER : DÉPENSES DU PROPRIÉTAIRE: 0,2 M€ EN AE ET 0,6 M€ EN CP
+- IMMOBILIER : DÉPENSES DU PROPRIÉTAIRE: 0,2 M€ EN AE ET 0,6 M€ EN CP
 
 Ces dépenses correspondent à des travaux d’aménagement du pôle territorial de formation (PTF) de Toulouse.
 
@@ -9757,11 +9745,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9832,15 +9816,15 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 
 1 – les avocats qui ont été rétribués, via les caisses des règlements pécuniaires des avocats (CARPA), pour leurs interventions :
 
-● au titre de l'aide juridictionnelle au sens strict,
+- au titre de l'aide juridictionnelle au sens strict,
 
-● au cours de gardes à vue, de retenues et d'auditions libres,
+- au cours de gardes à vue, de retenues et d'auditions libres,
 
-● en matière de médiation et composition pénales et lors de présentations devant le procureur de la
+- en matière de médiation et composition pénales et lors de présentations devant le procureur de la
 
 République,
 
-● en matière d’assistance aux détenus ;
+- en matière d’assistance aux détenus ;
 
 <!-- p. 258 -->
 <!-- entete-page: 258 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2021 -->
@@ -9914,9 +9898,9 @@ L'augmentation du coût moyen d'une mission observée depuis 2015 résulte des 
 
 - dans une moindre mesure :
 
-● de la revalorisation du nombre d’unités de valeur allouées à certains contentieux, comme les hospitalisations d’office,
+- de la revalorisation du nombre d’unités de valeur allouées à certains contentieux, comme les hospitalisations d’office,
 
-● du resserrement des catégories de barreaux qui servaient à moduler la rétribution des avocats en fonction de leur barreau d'appartenance et qui sont passées de 10 à 3 en 2016, puis de la disparition de ces catégories à partir du 1er janvier 2017.
+- du resserrement des catégories de barreaux qui servaient à moduler la rétribution des avocats en fonction de leur barreau d'appartenance et qui sont passées de 10 à 3 en 2016, puis de la disparition de ces catégories à partir du 1er janvier 2017.
 
 Après une augmentation sensible du nombre de missions rétribuées entre 2018 et 2019 qui tenait, pour l'essentiel, à la dynamique, d'une part, du contentieux des divorces (après un recul les deux années précédentes marquées par la création du divorce par consentement mutuel sous seing privé) et, d'autre part, aux contentieux spécifiques aux personnes étrangères, l’année 2020 avait connu un fort recul du nombre de missions en raison d’une grève des avocats en début d’année et de la diminution de l’activité de l’ensemble des juridictions lors du printemps en raison de la crise sanitaire.
 
@@ -10311,15 +10295,15 @@ Sur les 29 084 500 € d'AE et de CP ouverts en loi de finances initiale pour
 
 - 26 650 000 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 4 950 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
+- 4 950 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
 
-● 21 700 000 € pour :
+- 21 700 000 € pour :
 
-○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
+- pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
 
-○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme », en développant dans chaque cour d'appel un dispositif pluridisciplinaire d'aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
+- suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme », en développant dans chaque cour d'appel un dispositif pluridisciplinaire d'aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
 
-○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
+- continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
 
 - 2 434 500 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national.
 
@@ -10360,30 +10344,30 @@ La décomposition de dépenses pour les actions menées hors des BAV est la suiv
 
 - 15 117 236 € (contre 14 786 971 € en 2020, soit une progression de 2,2 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale, y compris lors de procès qualifiés d’hors norme en raison du nombre élevé de parties civiles ou lors de procès sensibles signalés. Parmi ces dépenses :
 
-○ 788 159 € ont été alloués pour assurer des interventions en urgence principalement à destination des victimes de violences conjugales et intrafamiliales et de leurs enfants ;
+- 788 159 € ont été alloués pour assurer des interventions en urgence principalement à destination des victimes de violences conjugales et intrafamiliales et de leurs enfants ;
 
-○ 217 000 € ont financé des interventions d'associations dans des hôpitaux au sein d’unités de victimologie, de pôles d’accueil médico-judiciaires – dont certains agissent en faveur des victimes de violences conjugales – au sein d’unités d'accueil pédiatriques enfants en danger (UAPED) ;
+- 217 000 € ont financé des interventions d'associations dans des hôpitaux au sein d’unités de victimologie, de pôles d’accueil médico-judiciaires – dont certains agissent en faveur des victimes de violences conjugales – au sein d’unités d'accueil pédiatriques enfants en danger (UAPED) ;
 
-○ 91 358 € ont été consacrés à la prise en charge des victimes à la suite d'événements intervenus en 2021, et à l’accompagnement des victimes et des parties civiles dans le cadre de procès exceptionnels, hors procès pour terrorisme mentionné ci-dessous ;
+- 91 358 € ont été consacrés à la prise en charge des victimes à la suite d'événements intervenus en 2021, et à l’accompagnement des victimes et des parties civiles dans le cadre de procès exceptionnels, hors procès pour terrorisme mentionné ci-dessous ;
 
 - 1 147 146 € (contre 1 241 781 € en 2020) au titre de leur action en faveur des victimes d'acte de terrorisme :
 
-○ 661 146 € pour une prise en charge pluridisciplinaire et sur la durée de ces victimes, en particulier au sein des espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris et de Nice, et à l’occasion du procès d'assises qui fait suite aux actes terroristes perpétrés à Paris et à Saint-Denis au 14 novembre 2015;
+- 661 146 € pour une prise en charge pluridisciplinaire et sur la durée de ces victimes, en particulier au sein des espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris et de Nice, et à l’occasion du procès d'assises qui fait suite aux actes terroristes perpétrés à Paris et à Saint-Denis au 14 novembre 2015;
 
-○ 486 000 € (dépense stable) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
+- 486 000 € (dépense stable) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
 
 - 3 764 165 € (contre 3 014 093 € en 2020) au titre de leur action dans le cadre de dispositifs spécialisés :
 
-○ 1 685 900 € pour l’accompagnement de bénéficiaires du dispositif EVVI. La nouvelle progression annuelle de ce type de dépense (16 %) témoigne de la volonté gouvernementale de lutter contre les violences conjugales, qui a conduit à rendre systématique une évaluation du danger encouru par les victimes afin de mettre en place rapidement des mesures de protection ;
+- 1 685 900 € pour l’accompagnement de bénéficiaires du dispositif EVVI. La nouvelle progression annuelle de ce type de dépense (16 %) témoigne de la volonté gouvernementale de lutter contre les violences conjugales, qui a conduit à rendre systématique une évaluation du danger encouru par les victimes afin de mettre en place rapidement des mesures de protection ;
 
 <!-- p. 270 -->
 <!-- entete-page: 270 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2021 -->
 
-○ 1 469 573 € pour le suivi des victimes bénéficiant du dispositif TGD. Ce type de dépense a augmenté de 41,8 % en un an en raison de la croissance du nombre de téléphones déployés (cf. supra) ;
+- 1 469 573 € pour le suivi des victimes bénéficiant du dispositif TGD. Ce type de dépense a augmenté de 41,8 % en un an en raison de la croissance du nombre de téléphones déployés (cf. supra) ;
 
-○ 408 890 € pour les mesures de justice restaurative. Le recul (– 22,1 % par rapport à 2020) de ce type de dépenses résulte de la diminution des rencontres entre auteur et victime en raison de la crise sanitaire qui s’est prolongée en 2021 ;
+- 408 890 € pour les mesures de justice restaurative. Le recul (– 22,1 % par rapport à 2020) de ce type de dépenses résulte de la diminution des rencontres entre auteur et victime en raison de la crise sanitaire qui s’est prolongée en 2021 ;
 
-○ 199 802 € pour l’évaluation et l’accompagnement des victimes bénéficiaires du dispositif du bracelet anti-rapprochement – BAR –, à l'occasion de la remise du dispositif, puis tout au long de la mesure de protection renforcée.
+- 199 802 € pour l’évaluation et l’accompagnement des victimes bénéficiaires du dispositif du bracelet anti-rapprochement – BAR –, à l'occasion de la remise du dispositif, puis tout au long de la mesure de protection renforcée.
 
 ##### Soutien des fédérations et associations intervenant au niveau national et des actions de niveau national (2,19 M€ en AE et en CP)
 
@@ -10451,12 +10435,12 @@ Sur les 9 660 051 € en AE et en CP ouverts par la LFI pour 2021, étaient p
 
 - 9 524 051 € en AE et CP pour financer le réseau d'associations locales couvrant le territoire national :
 
-● 3 324 051 € pour les structures locales de médiation familiale subventionnées par les comités locaux des financeurs. Ces crédits incluaient le financement de la troisième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). En vertu de cette expérimentation menée dans onze tribunaux judiciaires, un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, sont obligatoirement précédées d’une tentative de médiation familiale. Les crédits ouverts permettaient également de couvrir les conséquences financières de l’article 3 de la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice qui a introduit la possibilité pour le juge statuant sur l’autorité parentale de proposer une mesure de médiation ou d'enjoindre les parties de rencontrer un médiateur, y compris dans la décision statuant définitivement sur les modalités d'exercice de l'autorité parentale.
+- 3 324 051 € pour les structures locales de médiation familiale subventionnées par les comités locaux des financeurs. Ces crédits incluaient le financement de la troisième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). En vertu de cette expérimentation menée dans onze tribunaux judiciaires, un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, sont obligatoirement précédées d’une tentative de médiation familiale. Les crédits ouverts permettaient également de couvrir les conséquences financières de l’article 3 de la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice qui a introduit la possibilité pour le juge statuant sur l’autorité parentale de proposer une mesure de médiation ou d'enjoindre les parties de rencontrer un médiateur, y compris dans la décision statuant définitivement sur les modalités d'exercice de l'autorité parentale.
 
 <!-- p. 272 -->
 <!-- entete-page: 272 Accès au droit et à la justice Programme n° 101 Justification au premier euro PLR 2021 -->
 
-● 6 200 000 € pour les structures locales d'espaces de rencontre. Les crédits alloués traduisent la volonté gouvernementale de faire face, aux côtés des caisses d'allocations familiales, à la complexité croissante des prises en charge par les espaces de rencontre et à l'allongement progressif des délais d'attente qu'entraîne la saturation de ces structures.
+- 6 200 000 € pour les structures locales d'espaces de rencontre. Les crédits alloués traduisent la volonté gouvernementale de faire face, aux côtés des caisses d'allocations familiales, à la complexité croissante des prises en charge par les espaces de rencontre et à l'allongement progressif des délais d'attente qu'entraîne la saturation de ces structures.
 
 - 136 000 € en AE et CP pour le partenariat avec les fédérations et les associations nationales de médiation familiale ou d’espaces de rencontre.
 
@@ -12388,11 +12372,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 277 584 691 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12848,9 +12828,7 @@ Les dépenses d’investissement concernent principalement les dépenses pour im
 
 ##### LES SERVICES APPLICATIFS
 
-- le domaine des personnes placées sous-main de justice
-
-(APPI, Genesis, Romeo, TIG 360°, IPRO360°, DOT, CAR, PRINCE, Maintenance applicative métier, NED)
+- le domaine des personnes placées sous-main de justice (APPI, Genesis, Romeo, TIG 360°, IPRO360°, DOT, CAR, PRINCE, Maintenance applicative métier, NED)
 
 De nombreux projets visent à moderniser les applications ou à fournir de nouveaux outils permettant la gestion des personnes placées sous-main de justice (PPSMJ), que ce soit dans le domaine de la détention ou dans le suivi et la mise en œuvre des autres formes de peines (surveillance électronique, TIG…).
 
@@ -12867,17 +12845,13 @@ Le périmètre PPSMJ a fait l’objet d’un renouvellement de marché début 20
 <!-- p. 329 -->
 <!-- entete-page: PLR 2021 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 329 -->
 
-- le domaine de la justice civile
-
-(Portalis, Maintenance applicative métier)
+- le domaine de la justice civile (Portalis, Maintenance applicative métier)
 
 Le projet PORTALIS est développé dans la section « Grands projets informatiques ».
 
 Les anciennes applications Civiles sont maintenues en attendant leur remplacement par PORTALIS ce qui entraine des dépenses d’adaptation pour prendre en compte les évolutions réglementaires liées à la mise en œuvre de la LPJ.
 
-- le domaine de la justice pénale
-
-(Cassiopée, PPN, Maintenance applicative métier)
+- le domaine de la justice pénale (Cassiopée, PPN, Maintenance applicative métier)
 
 Le projet PPN est développé dans la section « Grands projets informatiques ».
 
@@ -12897,9 +12871,7 @@ Les LMP (Logiciels Métier Parquet) sont trois outils mis à disposition du parq
 
 LMP s’enrichit au fil des besoins fonctionnels et réglementaires.
 
-- Le domaine du casier judiciaire
-
-(Astrea, NCJv2, Fijais, Fijait, Redex)
+- Le domaine du casier judiciaire (Astrea, NCJv2, Fijais, Fijait, Redex)
 
 ASTREA est le principal projet du domaine. Il a vocation à remplacer, NCJv2, l’application historique du casier judiciaire pour les personnes physiques, ainsi que celle du casier judiciaire pour les personnes morales, toutes deux conçues au début des années 1990, désormais obsolètes. 2021 a vu la mise en production des évolutions qui permettent l'enregistrement, la gestion et la restitution des décisions prononcées à l'encontre des personnes morales. Il reprend l'intégralité des données, qui sont stockées et gérées dans ASTREA, de l’application personnes morales historique qui pourra être décommissionnée en 2022.
 
@@ -12922,9 +12894,7 @@ Concernant l’application REDEX, diverses évolutions demandées par le Casier 
 
 L’année 2021 a enfin porté des travaux SSI conséquents sur ASTREA, FIJAIS et FIJAIT (homologations, audits, intrusions, correctifs, etc.).
 
-- le domaine des ressources humaines
-
-(Harmonie, Maintenance applicative RH, Origine, Maintenance applicative métier)
+- le domaine des ressources humaines (Harmonie, Maintenance applicative RH, Origine, Maintenance applicative métier)
 
 Grâce à l'application HARMONIE, dont le déploiement est achevé depuis 2012 pour la partie gestion administrative, le ministère de la justice est doté d’un système d’information en matière de gestion des ressources humaines pour l’ensemble de ses agents. La principale réalisation en 2021 a été la montée de version du SIRH HaRmonie sur SAP HANA. L’évolution concernant le module « mobilité des agents », qui était également prévue en 2021, sera réalisée ultérieurement.
 
@@ -12945,9 +12915,7 @@ Par ailleurs la migration de la plate-forme de production de l’application PJJ
 <!-- p. 331 -->
 <!-- entete-page: PLR 2021 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 331 -->
 
-- le domaine transverse
-
-(SIAJ, SIVAC, Maintenance applicative référentiels, SID, Domaine applicatif SG, Maintenance applicative pilotage)
+- le domaine transverse (SIAJ, SIVAC, Maintenance applicative référentiels, SID, Domaine applicatif SG, Maintenance applicative pilotage)
 
 Le projet SIAJ est développé dans la section « Grands projets informatiques ».
 
@@ -12984,9 +12952,7 @@ Enfin, des chantiers techniques de mise à niveau des plates-formes décisionnel
 
 ##### LES SERVICES MUTUALISÉS
 
-- les investissements pour le socle technique
-
-(Qualité de service, Maintenance applicative métier)
+- les investissements pour le socle technique (Qualité de service, Maintenance applicative métier)
 
 Les projets relatifs au socle technique améliorent la fiabilité et la sécurité des infrastructures informatiques pour permettre aux utilisateurs de réaliser leurs missions régaliennes et aux justiciables de bénéficier d’un service public numérique efficace. Les investissements en matériel (réseau, stockage, serveurs) profitent aussi bien à l’évolution des centres informatiques exploitant les services et applications métier du ministère qu’aux infrastructures locales dans la perspective d'un fonctionnement 24 heures sur 24 et 7 jours sur 7. Les nouvelles obligations fortes liées au télétravail apparues avec la crise sanitaire imposent d’investir de manière plus importante dans les matériels liés au réseau et à la sécurité associée.
 
@@ -12994,9 +12960,7 @@ Dans le cadre de la stratégie de transformation des centres informatiques condu
 
 Les projets relatifs au développement de la téléphonie sur IP et de la visioconférence se poursuivent également avec les adaptations des plateformes centrales concernées.
 
-- le pilotage du SI
-
-(Assistance à maîtrise d'ouvrage, Assistance à maîtrise d’œuvre)
+- le pilotage du SI (Assistance à maîtrise d'ouvrage, Assistance à maîtrise d’œuvre)
 
 Le ministère de la Justice continue la mise en œuvre de son plan de transformation numérique.
 
@@ -14197,11 +14161,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 21 150 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

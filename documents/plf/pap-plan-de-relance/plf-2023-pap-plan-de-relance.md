@@ -186,7 +186,7 @@ Si la responsabilité des trois programmes est centralisée sous l’autorité d
 
 Le PLF 2023 prévoit l’ouverture de 4,4 Md€ de crédits de paiement pour couvrir les décaissements associés aux engagements déjà réalisés ou qui doivent encore l’être d’ici la fin de l’année 2022. Dans ce contexte, la mission Plan de Relance, par nature temporaire, est maintenue en 2023, en notant que  :
 
-##### • aucun engagement nouveau n’est prévu dans le cadre des ouvertures portées par le PLF 2023 ;
+- aucun engagement nouveau n’est prévu dans le cadre des ouvertures portées par le PLF 2023 ;
 
 - les ouvertures de crédits 2023 concernent moins de la moitié des dispositifs de la mission Plan de relance pour lesquels des crédits avaient été ouverts en LFI 2022 ;
 

@@ -158,9 +158,10 @@ I.2. Les amendes majorées issues du contrôle automatisé (188,65 M€) se rép
 
 II. L’affectation des autres amendes de la police de circulation (965,1 M€) Les autres amendes de la police de circulation sont affectées de la façon suivante :
 
--Une fraction est prélevée au profit du budget général (45 M€). Cette fraction était prélevée initialement au profit de l’Agence nationale pour l’Égalité des Chances (ACSé) afin de financer le fonds interministériel de prévention de la délinquance. La suppression de l’ACSé et la budgétisation des crédits de cette agence en 2016 sur un programme du budget général a modifié le prélèvement de 45 M€ vers l’ACSé en un prélèvement vers le budget général du même montant. - Une seconde fraction est prélevée pour financer le déploiement du procès-verbal électronique (26,2 M€) ; ▪ le solde des recettes (893,9 M€) est ensuite réparti entre deux bénéficiaires : Les collectivités
+-Une fraction est prélevée au profit du budget général (45 M€). Cette fraction était prélevée initialement au profit de l’Agence nationale pour l’Égalité des Chances (ACSé) afin de financer le fonds interministériel de prévention de la délinquance. La suppression de l’ACSé et la budgétisation des crédits de cette agence en 2016 sur un programme du budget général a modifié le prélèvement de 45 M€ vers l’ACSé en un prélèvement vers le budget général du même montant. - Une seconde fraction est prélevée pour financer le déploiement du procès-verbal électronique (26,2 M€) ;
 
-territoriales pour 53 % des recettes (473,8 M€) ; ▪ l’État pour 47 % des recettes afin de contribuer à son désendettement (420,1 M€). Ainsi, l’affectation des autres amendes de la police de circulation a été la suivante pour l’année 2017 :
+- le solde des recettes (893,9 M€) est ensuite réparti entre deux bénéficiaires : Les collectivités territoriales pour 53 % des recettes (473,8 M€) ;
+- l’État pour 47 % des recettes afin de contribuer à son désendettement (420,1 M€). Ainsi, l’affectation des autres amendes de la police de circulation a été la suivante pour l’année 2017 :
 
 ## Affectation des autres amendes de la police de circulation pour 2017 :
 
@@ -480,11 +481,30 @@ Le Syndicat des transports d'Ile-de-France peut en outre utiliser ces sommes pou
 
 # ANNEXE 4 : Amende forfaitaire, amende forfaitaire minorée et amende forfaitaire
 
-majorée Les infractions aux règles de la circulation et du stationnement sont, dans la majorité des cas, sanctionnées par une amende forfaitaire. L'amende forfaitaire éteint les poursuites pénales en payant une somme forfaitaire. L'amende forfaitaire s'applique à la quasi-totalité des infractions des 4 premières classes. Les différents montants de l'amende : • 4€ pour les contraventions aux dispositions du code de la route commise par les piétons ; • 11€ ou 17€ pour une contravention de 1re classe ; • 35€ pour une contravention de 2e classe ; • 68€ pour une contravention de 3e classe ; • 135€ pour une contravention de 4e classe. Par exemple, un excès de vitesse de moins de 20 km/h hors agglomération est sanctionné d’une contravention de 3e classe. Par contre, un excès de vitesse de moins de 20 km/h en agglomération est sanctionné d’une contravention de 4e classe. Le montant de l'amende forfaitaire est minoré si elle est payée dans les 15 jours qui suivent la date figurant sur l'avis de contravention. Les différents montants de l'amende forfaitaire minorée sont les suivants : • 22€ au lieu de 35€ pour une contravention de 2e classe ; • 45€ au lieu de 68€ pour une contravention de 3e classe ; • 90€ au lieu de 135€ pour une contravention de 4e classe. Les contraventions de 1re classe ne font jamais l’objet d’une minoration. L’amende forfaitaire est majorée dans les cas suivants :
+majorée Les infractions aux règles de la circulation et du stationnement sont, dans la majorité des cas, sanctionnées par une amende forfaitaire. L'amende forfaitaire éteint les poursuites pénales en payant une somme forfaitaire. L'amende forfaitaire s'applique à la quasi-totalité des infractions des 4 premières classes. Les différents montants de l'amende :
+
+- 4€ pour les contraventions aux dispositions du code de la route commise par les piétons ;
+- 11€ ou 17€ pour une contravention de 1re classe ;
+- 35€ pour une contravention de 2e classe ;
+- 68€ pour une contravention de 3e classe ;
+- 135€ pour une contravention de 4e classe. Par exemple, un excès de vitesse de moins de 20 km/h hors agglomération est sanctionné d’une contravention de 3e classe. Par contre, un excès de vitesse de moins de 20 km/h en agglomération est sanctionné d’une contravention de 4e classe. Le montant de l'amende forfaitaire est minoré si elle est payée dans les 15 jours qui suivent la date figurant sur l'avis de contravention. Les différents montants de l'amende forfaitaire minorée sont les suivants :
+- 22€ au lieu de 35€ pour une contravention de 2e classe ;
+- 45€ au lieu de 68€ pour une contravention de 3e classe ;
+- 90€ au lieu de 135€ pour une contravention de 4e classe. Les contraventions de 1re classe ne font jamais l’objet d’une minoration. L’amende forfaitaire est majorée dans les cas suivants :
 
 -En l’absence de paiement ou en cas de paiement partiel de l’amende forfaitaire ; - En l’absence de contestation de l’infraction dans les délais autorisés ; - En cas de rejet de la requête contestant l’infraction ; - En l’absence de désignation d’un autre conducteur ; - En cas de paiement de l’amende forfaitaire minorée au-delà du délai de 15 jours ; - En cas de non-respect du délai de paiement de 45 jours.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Utilisation par l’AFITF et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « contrôle de la circulation et du stationnement routiers » PLF 2019 -->
 
-Les différents montants de l'amende forfaitaire majorée sont les suivants : • 7€ pour les contraventions aux dispositions du code de la route commise par les piétons ; • 33€ au lieu de 11€ ou 17€ pour les autres contraventions de 1re classe ; • 75€ au lieu de 35€ pour les contraventions de 2e classe ; • 180€ au lieu de 68€ pour les contraventions de 3e classe; • 375€ au lieu de 135€ pour les contraventions de 4e classe. En cas de télépaiement d'une amende majorée dans les 30 jours après la réception de l'amende forfaitaire majorée, le montant est remisé de 20%. Les montants de l’amende majorée par télé-procédure dans les 30 jours sont les suivants : • 26,40€ au lieu de 33€ pour les autres contraventions de 1re classe ; • 60€ au lieu de 75€ pour les contraventions de 2e classe ; • 144€ au lieu de 180€ pour les contraventions de 3e classe; • 300€ au lieu de 375€ pour les contraventions de 4e classe.
+Les différents montants de l'amende forfaitaire majorée sont les suivants :
+
+- 7€ pour les contraventions aux dispositions du code de la route commise par les piétons ;
+- 33€ au lieu de 11€ ou 17€ pour les autres contraventions de 1re classe ;
+- 75€ au lieu de 35€ pour les contraventions de 2e classe ;
+- 180€ au lieu de 68€ pour les contraventions de 3e classe;
+- 375€ au lieu de 135€ pour les contraventions de 4e classe. En cas de télépaiement d'une amende majorée dans les 30 jours après la réception de l'amende forfaitaire majorée, le montant est remisé de 20%. Les montants de l’amende majorée par télé-procédure dans les 30 jours sont les suivants :
+- 26,40€ au lieu de 33€ pour les autres contraventions de 1re classe ;
+- 60€ au lieu de 75€ pour les contraventions de 2e classe ;
+- 144€ au lieu de 180€ pour les contraventions de 3e classe;
+- 300€ au lieu de 375€ pour les contraventions de 4e classe.

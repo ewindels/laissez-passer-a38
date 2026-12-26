@@ -1549,9 +1549,7 @@ Les crédits ouverts en loi de finance initiale (LFI) se sont vu appliquer une m
 
 2011 : 3 400 000 € en AE et 4 347 739 € en CP.
 
-- trois mesures d’annulation de crédits dans le cadre des lois de finances rectificatives (LFR) du 29 juillet 2011
-
-(2 261 464 € en AE et CP en HT2, dont 652 093 € en AE et CP sur la réserve de précaution), du 19 septembre 2011 (1 854 000 € en AE et CP HT2 intégralement annulés sur la réserve de précaution) et du 28 décembre 2011 (996 416 € en AE et CP sur le titre 2, 4 543 340 € en AE HT2 et 4 347 739 € en CP HT2, intégralement annulés sur la réserve de précaution).
+- trois mesures d’annulation de crédits dans le cadre des lois de finances rectificatives (LFR) du 29 juillet 2011 (2 261 464 € en AE et CP en HT2, dont 652 093 € en AE et CP sur la réserve de précaution), du 19 septembre 2011 (1 854 000 € en AE et CP HT2 intégralement annulés sur la réserve de précaution) et du 28 décembre 2011 (996 416 € en AE et CP sur le titre 2, 4 543 340 € en AE HT2 et 4 347 739 € en CP HT2, intégralement annulés sur la réserve de précaution).
 
 Au 31 décembre 2011, le reliquat de la réserve de précaution était de 226 143 € en AE et CP sur le titre 2 et de 2 318 519 € en AE et 1 172 966 € en CP en hors titre 2. Gel « Fonds État exemplaire »
 
@@ -4953,9 +4951,7 @@ Les crédits ouverts en loi de finances initiale (LFI) se sont vu appliquer une 
 
 annulation de 164 283 € en AE et CP sur le tire 2 et 2 259 404 € en AE et 696 337 € en CP en hors titre 2 ;
 
-- trois mesures d’annulation de crédits dans le cadre des lois de finances rectificatives (LFR) du 29 juillet 2011
-
-(347 233 € en AE et CP en HT2, dont 103 360 € annulés sur la réserve de précaution), du 19 septembre 2011 (280 000 € en AE et CP en HT2 intégralement annulés sur la réserve de précaution) et du 28 décembre 2011 (100 000 € en AE et CP sur le titre 2 et, sur le hors titre 2, 2 000 100 € en AE et 800 000 € en CP, toutes ces annulations ayant été opérées sur la réserve de précaution).
+- trois mesures d’annulation de crédits dans le cadre des lois de finances rectificatives (LFR) du 29 juillet 2011 (347 233 € en AE et CP en HT2, dont 103 360 € annulés sur la réserve de précaution), du 19 septembre 2011 (280 000 € en AE et CP en HT2 intégralement annulés sur la réserve de précaution) et du 28 décembre 2011 (100 000 € en AE et CP sur le titre 2 et, sur le hors titre 2, 2 000 100 € en AE et 800 000 € en CP, toutes ces annulations ayant été opérées sur la réserve de précaution).
 
 Au 31 décembre 2011, la réserve de précaution a été intégralement annulée. Gel « Fonds État exemplaire »
 
@@ -6196,7 +6192,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 
 - les DDI ont progressivement accès aux marchés souscrits par le service des achats de l’État, ainsi que ceux préparés par le responsable ministériel des services du Premier ministre. Ils permettront à terme des économies substantielles sur les dépenses de fonctionnement courant ;
 
-### – la mutualisation des actions de formations au niveau régional. Ces actions initiées au cours de l’année 2011 porteront leurs fruits dès l’exercice 2012. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- la mutualisation des actions de formations au niveau régional. Ces actions initiées au cours de l’année 2011 porteront leurs fruits dès l’exercice 2012. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### OBJECTIF 1 Optimiser les dépenses de fonctionnement
 
@@ -7133,7 +7129,7 @@ Les crédits consommés représentent 33 % de l’action 02 :
 
 - Les assurances liées aux bâtiments pour un montant de 1 M€ qui portent principalement sur les résidences préfectorales et les logements de fonction ;
 
-### – La collecte et le traitement des déchets pour un montant de 1,4 M€ ;
+- La collecte et le traitement des déchets pour un montant de 1,4 M€ ;
 
 - Les indemnités dommages pour un montant de 6,2 M€ en AE. Elles se composent principalement d’indemnités de fin de bail, en cas de résiliation, de 4,2 M€ pour la région Île-de-France et de 1,2 M€ pour la région Rhône-Alpes ;
 

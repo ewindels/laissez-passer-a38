@@ -1892,11 +1892,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 679 893 612 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4140,11 +4136,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 794 250 182 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5223,11 +5215,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 37 192 312 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5414,7 +5402,7 @@ Au titre de cette action, 1 122 ETPT ont été consommés, répartis en 46 
 
 Ces dépenses correspondent à des frais généraux liés aux enquêtes auprès des ménages, aux impressions de documents et à l’achat de fichiers de données pour 1,7 M€ en AE et 1,9 M€ en CP :
 
-· achat de fichiers de données et dépenses informatiques : 0,1 M€ en AE et  0,4 M€ en CP ;
+- achat de fichiers de données et dépenses informatiques : 0,1 M€ en AE et 0,4 M€ en CP ;
 
 - frais de déplacement y compris les déplacements des enquêteurs : 1,1 M€ en AE et en CP ;
 
@@ -5478,31 +5466,31 @@ Les dépenses de fonctionnement au titre de cette action s’élèvent à 34,1�
 
 \1. les dépenses liées à l’occupation des locaux pour un montant de 15,3 M€ en AE et 13,4 M€ en CP ventilées en :
 
-· 7,3 M€ en AE et 5,5 M€ en CP de loyers et charges ;
+- 7,3 M€ en AE et 5,5 M€ en CP de loyers et charges ;
 
-· 1,8 M€ en AE et 1,6 M€ en CP pour l’entretien des bâtiments ;
+- 1,8 M€ en AE et 1,6 M€ en CP pour l’entretien des bâtiments ;
 
-· 2,6 M€ en AE et 1,8 M€ en CP de nettoyage et de gardiennage des locaux ;
+- 2,6 M€ en AE et 1,8 M€ en CP de nettoyage et de gardiennage des locaux ;
 
-· 0,8 M€ en AE et en CP pour l’achat et la location d’équipement et de fournitures et mobilier ;
+- 0,8 M€ en AE et en CP pour l’achat et la location d’équipement et de fournitures et mobilier ;
 
-· 0,2 M€ en AE et 0,9 M€ en CP de dépenses de fluides ;
+- 0,2 M€ en AE et 0,9 M€ en CP de dépenses de fluides ;
 
 . 2,6 M€ en AE et 2,8 M€ en CP d’impôts et taxes.
 
 \2. les dépenses informatiques, à hauteur de 10,9 M€ en AE et 12,1 M€ en CP ventilées en :
 
-· 5,3 M€ en AE et 6,7 M€ en CP d’achat, de location et de maintenance de matériel informatique ;
+- 5,3 M€ en AE et 6,7 M€ en CP d’achat, de location et de maintenance de matériel informatique ;
 
-· 5,1 M€ en AE et 4,7 M€ en CP d’études, d’assistance et de redevance ;
+- 5,1 M€ en AE et 4,7 M€ en CP d’études, d’assistance et de redevance ;
 
 . 0,5 M€ et 0,7 M€ en CP de saisie, achat de fichiers.
 
 \3. les frais de déplacement et les dépenses de formation pour un montant de 1,9 M€ en AE et 2,1 M€ en CP :
 
-· 1,3 M€ en AE et 1,6 M€ en CP pour les frais de déplacement dont 0,4 M€ pour les frais de changement de résidence et les congés bonifiés. Le montant des frais de déplacement est important pour cette action car si, en gestion, les indemnités de déplacement sont ventilées sur toutes les actions, le coût du transport est par convention affecté uniquement à l’action transversale de soutien du fait des modalités de facturation du marché « voyagiste » ;
+- 1,3 M€ en AE et 1,6 M€ en CP pour les frais de déplacement dont 0,4 M€ pour les frais de changement de résidence et les congés bonifiés. Le montant des frais de déplacement est important pour cette action car si, en gestion, les indemnités de déplacement sont ventilées sur toutes les actions, le coût du transport est par convention affecté uniquement à l’action transversale de soutien du fait des modalités de facturation du marché « voyagiste » ;
 
-· 0,6 M€ en AE et 0,5 M€ en CP pour la formation.
+- 0,6 M€ en AE et 0,5 M€ en CP pour la formation.
 
 \4. les dépenses diverses de fonctionnement courant à concurrence de 2,2 M€ en AE et 2,2 M€ en CP qui couvrent des dépenses d’impression, de documentation, de frais de communication et les subventions aux restaurants administratifs.
 
@@ -6670,11 +6658,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 7 679 749 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

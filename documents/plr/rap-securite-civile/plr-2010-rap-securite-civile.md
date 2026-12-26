@@ -1604,9 +1604,7 @@ Les crédits de fonctionnement de l'action 3 relative au secours à personne par
 
 - le carburant des hélicoptères de la sécurité civile ;
 
-- les taxes aéronautiques qui sont traitées dans la partie relative aux coûts synthétiques transversaux
-
-(0,04 M€ en AE et en CP).
+- les taxes aéronautiques qui sont traitées dans la partie relative aux coûts synthétiques transversaux (0,04 M€ en AE et en CP).
 
 <!-- p. 49 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 49 -->
@@ -1731,9 +1729,7 @@ Les crédits d'investissement de l'action 4 couvrent l'acquisition de matériels
 
 Le programme de renouvellement et de modernisation des équipements s’est décomposé pour 2010 de la façon suivante :
 
-- pour la levée de doute et la destruction d’objets suspects : l’acquisition de tenues spécifiques pour les démineurs
-
-(11 tenues légères et 10 tenues lourdes), 10 dislocateurs avec les cartouches associées destinés à neutraliser les colis suspects, pour un montant de 0,7 M€ ;
+- pour la levée de doute et la destruction d’objets suspects : l’acquisition de tenues spécifiques pour les démineurs (11 tenues légères et 10 tenues lourdes), 10 dislocateurs avec les cartouches associées destinés à neutraliser les colis suspects, pour un montant de 0,7 M€ ;
 
 - pour la lutte contre la menace NRBC : l’acquisition de pochettes de lingettes décontaminantes, de la diphotérine et des bacs de stockage spécifiques, pour un montant de 0,4 M€ et 0,2M€ en CP.
 

@@ -1086,11 +1086,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1265,7 +1261,7 @@ Le programme 114 a notamment poursuivi la mise en œuvre des dispositifs de gara
 
 - Mis en place pour faire face aux conséquences économiques résultant de la crise sanitaire :
 
-##### • Prêts garantis par l’État
+##### Prêts garantis par l’État
 
 Pour faire face au choc économique lié à la crise du coronavirus, le Gouvernement a mis en œuvre, dès le début de la crise sanitaire, un dispositif exceptionnel de garanties permettant de soutenir le financement bancaire des entreprises, à hauteur de 300 Md€.
 
@@ -1273,7 +1269,7 @@ Le dispositif a été ouvert à toutes les entreprises partout sur le territoire
 
 Le dispositif des PGE Covid a pris fin le 30 juin 2022, tandis que celui des PGE Résilience a pris fin le 31 décembre 2023. En 2025, un montant d’appels en garantie de 1 120 M€ a été versé au titre des prêts garantis par l’État.
 
-##### • Prêts participatifs Relance (PPR) et obligations Relance (OR) octroyés à des PME et ETI
+- Prêts participatifs Relance (PPR) et obligations Relance (OR) octroyés à des PME et ETI
 
 Ce dispositif de garantie a été créé par l’article 209 de la loi de finances pour 2021 pour renforcer le bilan des entreprises françaises, et soutenir leur capacité d’investissement dans le cadre de la relance en mobilisant jusqu’à 20 Md€ de financements privés. Il prend la forme de prêts participatifs d’une durée de huit ans et d’un différé d’amortissement d’au moins quatre ans.
 
@@ -1282,17 +1278,17 @@ L’État apporte jusqu’au 31 décembre 2023 une garantie aux investisseurs qu
 <!-- p. 43 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
-##### • Fonds de garantie paneuropéen de la Banque européenne d’investissement (BEI)
+- Fonds de garantie paneuropéen de la Banque européenne d’investissement (BEI)
 
 Le 26 mai 2020, le Conseil d’administration de la BEI a approuvé la structure et la documentation juridique du nouveau Fonds de garantie paneuropéen pour faire face aux conséquences économiques de la pandémie de Covid-19, mis en place au bénéfice du Groupe BEI. La création du fonds avait préalablement été approuvée dans son principe par le Conseil européen du 23 avril dans le cadre du programme global prévu par l’UE face à la crise sanitaire. En 2025, la dépense constatée s’est élevée à 103 M€.
 
-##### • Liés au développement international de l’économie française
+##### Liés au développement international de l’économie française
 
 L’objectif principal de ces garanties publiques est d’apporter un appui financier aux entreprises françaises exportatrices. L’intervention de l’État au moyen de garanties dans la structuration financière des contrats à l’étranger et dans les démarches de prospection des entreprises se révèle souvent nécessaire en raison de la durée de ces contrats, de leur montant et du risque de contrepartie, que le marché privé ne peut ou ne veut pas prendre en charge seul.
 
 Ces garanties sont retracées sur le compte de commerce 915 « Soutien financier au commerce extérieur », créé par la loi de finances pour 2017 et qui reproduit la présentation de l’action 04 du programme 114. Des abondements depuis le programme 114 viennent compenser les sections déficitaires sur l’année précédente du compte de commerce, en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres. En 2025, ces abondements se sont élevés à 71,3 M€.
 
-##### • Liée au soutien au domaine social et au logement
+##### Liée au soutien au domaine social et au logement
 
 Le programme 114 met en œuvre la garantie de l’accession sociale à la propriété (10M € en 2025). En effet, dans le cadre de son action en faveur du logement, l’État encourage l’accession à la propriété ou la rénovation du logement en accordant notamment, et sous certaines conditions, sa garantie aux dispositifs suivants :
 
@@ -1912,11 +1908,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2693,11 +2685,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3042,11 +3030,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3355,11 +3339,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 1 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3572,11 +3552,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3676,7 +3652,8 @@ Ainsi, au 31 décembre 2025, le fonds de soutien est engagé à hauteur d’un m
 
 - 913 prêts détenus par 555 collectivités relèvent du dispositif d’aide au titre du remboursement anticipé pour un montant d’aide global définitif de 2 414,82 M€. A noter que parmi ces prêts bénéficiaires de ce régime d’aide : → 11 (RAU) prêts ont bénéficié en 2015 d’un versement d’aide en une seule fois à hauteur de 47,92 M€ ;
 
-→ 277 prêts ont été soldés à hauteur de 15,8 M€ entre octobre 2018 et octobre 2019 suite à la mise en œuvre de la première campagne de versements en une fois du solde des aides de « petits montant » ; → 97 prêts ont été soldés à hauteur de 9,90 M€ entre février 2022 et juillet 2023 à l’issue de la seconde campagne d’aides de « petits montants ».
+- 277 prêts ont été soldés à hauteur de 15,8 M€ entre octobre 2018 et octobre 2019 suite à la mise en œuvre de la première campagne de versements en une fois du solde des aides de « petits montant » ;
+- 97 prêts ont été soldés à hauteur de 9,90 M€ entre février 2022 et juillet 2023 à l’issue de la seconde campagne d’aides de « petits montants ».
 
 - 89 prêts détenus par 55 collectivités relèvent du dispositif de prise en charge des intérêts dégradés pour un montant d’aide plafond de 92,66 M€ (45 échéances de 33 prêts ont bénéficié en 2025 d’une prise en charge de dégradation de taux à hauteur de 1,726 M€ au bénéfice de 23 collectivités). → A noter que parmi les prêts relevant du dispositif d’aide dérogatoire, 16 prêts détenus par 16 collectivités ont été totalement remboursés.
 
@@ -4007,11 +3984,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 507 428 532 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4332,11 +4305,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation des CP 2026 sur engagements non couverts au 31/12/2025 (P5) Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

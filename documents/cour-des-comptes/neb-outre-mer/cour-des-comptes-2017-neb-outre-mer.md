@@ -702,17 +702,13 @@ Pour les autres dispositifs du programme 123 – Conditions de vie outre-mer, le
 
 - action n° 4 « Sanitaire, social, culture, jeunesse et sports » : 2,5 M€ ;
 
-- action n° 6 « Collectivités territoriales » : 174 M€ (- 3,1 % par
-
-rapport à 2016);
+- action n° 6 « Collectivités territoriales » : 174 M€ (- 3,1 % par rapport à 2016);
 
 - action n° 7 « Insertion économique et coopération régionale » :
 
 1,1 M€ ;
 
-- action n° 8 « Fonds exceptionnel d’investissement » : 127,3 M€
-
-(+ 14,9 % par rapport à 2016) ;
+- action n° 8 « Fonds exceptionnel d’investissement » : 127,3 M€ (+ 14,9 % par rapport à 2016) ;
 
 - action n° 9 « Appui à l’accès aux financements bancaires » : 156,7
 
@@ -1169,9 +1165,7 @@ Réunion ;
 
 Laurent-du-Maroni (Guyane) ;
 
-- la rénovation de la zone des ateliers de maintenance du régiment
-
-de la Réunion.
+- la rénovation de la zone des ateliers de maintenance du régiment de la Réunion.
 
 ### 2.5 Le financement de l’opérateur
 
@@ -1432,9 +1426,7 @@ Dans ce cadre, les autorités françaises étaient tenues de transmettre à la c
 
 S’agissant de l’aide fiscale à l’investissement productif, le champ de l’évaluation avait retenu deux mesures :
 
-- la « défiscalisation » (Article 199 undecies A du CGI ; Article 199
-
-undecies B du CGI ; Article 217 undecies du CGI) ;
+- la « défiscalisation » (Article 199 undecies A du CGI ; Article 199 undecies B du CGI ; Article 217 undecies du CGI) ;
 
 - le « crédit d’impôt » (Article 244 quater W du CGI).
 

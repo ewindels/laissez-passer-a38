@@ -523,9 +523,7 @@ Le programme 135 a reçu 715 M€ de fonds de concours en AE et 349 M€ en CP, 
 
 - 666 535 € en AE et CP sur le Fdc 368, montant en forte baisse du fait de la fin du marché de la délégation interministérielle de la transformation publique (DITP) d’assistance à maitrise d’ouvrage pour le compte de l’Anah ;
 
-- 483 059 € en AE et CP de la part du GIP SNE, montant également en forte diminution
-
-(1,6 M€ en 2022), consécutif à la prise en charge par le GIP SNE de ses compétences en matière de maîtrise d’œuvre et de maîtrise d’ouvrage, auparavant exercées pour son compte par les services de l’État ;
+- 483 059 € en AE et CP de la part du GIP SNE, montant également en forte diminution (1,6 M€ en 2022), consécutif à la prise en charge par le GIP SNE de ses compétences en matière de maîtrise d’œuvre et de maîtrise d’ouvrage, auparavant exercées pour son compte par les services de l’État ;
 
 - 18 564 € pour le financement d’une étude par la commission européenne.
 
@@ -613,9 +611,7 @@ Source : Cour des comptes
 
 Les dégels suivants ont été effectués en gestion :
 
-- pour le programme 135, afin d’apporter un complément de crédits aux contentieux Dalo
-
-(6 M€ en AE et CP) et aux commissions DALO (1 M€ en AE), pour abonder le financement d’opérations sur les quartiers liés aux gares du Grand Paris Express (5M € en AE et 2 M€ en CP) et l’engagement pour le renouveau du bassin minier (ERBM, 3 M€ en AE et CP).
+- pour le programme 135, afin d’apporter un complément de crédits aux contentieux Dalo (6 M€ en AE et CP) et aux commissions DALO (1 M€ en AE), pour abonder le financement d’opérations sur les quartiers liés aux gares du Grand Paris Express (5M € en AE et 2 M€ en CP) et l’engagement pour le renouveau du bassin minier (ERBM, 3 M€ en AE et CP).
 
 [^21]: 21 À l’exception des subventions pour charges de service public des opérateurs, auxquelles est appliqué un taux proratisé, représentatif de la part de charges de personnel dans leurs dépenses.
 
@@ -1359,9 +1355,7 @@ La LFI pour 2023 a ouvert 598 M€ en AE et CP, en augmentation de 40 M€ par r
 
 - une augmentation de 7,2 M€ soit + 21 % par rapport à 2022, de l’action 2 en raison du transfert de 7,7 M€ en provenance du programme 102 (alimentant notamment l’augmentation de près de 10 % de la subvention pour charges de service public versée à l’Épide en 2023) et des compensations d’exonération de charges (- 0,5 M€) ;
 
-- une reconduction à l’identique des crédits des actions 3, imputés désormais en titre 2
-
-(18,9 M€) et 4 (15 M€ pour la subvention à l’Anru).
+- une reconduction à l’identique des crédits des actions 3, imputés désormais en titre 2 (18,9 M€) et 4 (15 M€ pour la subvention à l’Anru).
 
 Le programme a été crédité de report de crédits de 2022 (221 € en AE et 1,4 M€ en CP), d’un fonds de concours de 550 000 € de l’Ancv, d’une fongibilité asymétrique de 1,18 M€ en AE et en CP permettant le remboursement des administrations hors fonction publique d’État assurant la mise à disposition d’agents dans le cadre du dispositif des délégués des préfets.
 
@@ -2006,9 +2000,7 @@ Depuis la loi « ELAN », la commission de péréquation et de réorganisation a
 
 La loi « ALUR » a confié trois missions supplémentaires :
 
-- le financement du groupement d’intérêt public gérant le système national d’enregistrement
-
-(SNE) de la demande de logements sociaux ;
+- le financement du groupement d’intérêt public gérant le système national d’enregistrement (SNE) de la demande de logements sociaux ;
 
 - le financement et la gestion du Fonds de soutien pour l’innovation (FSI) dans le secteur du logement social ;
 
@@ -2271,9 +2263,7 @@ Source : Cour des comptes d’après DHUP
 
 Le code de la construction et de l’habitat 108prévoit que le Fnal est financé par :
 
-- les cotisations employeurs qui financent uniquement les allocations de logement sociale
-
-(ALS). Ces recettes sont en hausse depuis la sortie de la crise sanitaire : elles étaient de 2 600 M€ en 2021, elles atteignent 2 820 M€ en 2023 (soit + 138 M€ par rapport à 2022, hausse de 5 %). Les cotisations employeurs dépassent ainsi leur niveau d’avant la crise sanitaire (2 772 M€ en 2019) ;
+- les cotisations employeurs qui financent uniquement les allocations de logement sociale (ALS). Ces recettes sont en hausse depuis la sortie de la crise sanitaire : elles étaient de 2 600 M€ en 2021, elles atteignent 2 820 M€ en 2023 (soit + 138 M€ par rapport à 2022, hausse de 5 %). Les cotisations employeurs dépassent ainsi leur niveau d’avant la crise sanitaire (2 772 M€ en 2019) ;
 
 - une fraction de la taxe sur les bureaux en Ile-de-France. Le montant est plafonné à 66 M€ et chaque année le montant de la ressource est celui du plafond ;
 

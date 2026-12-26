@@ -2026,17 +2026,11 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de la r
 
 - Axe 1 : inciter les agriculteurs et les autres acteurs à supprimer les atteintes à l'environnement ;
 
-- Axe 2 : mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives
+- Axe 2 : mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives par l'action réglementaire ;
 
-par l'action réglementaire ;
+- Axe 3 : améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme ;
 
-- Axe 3 : améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et
-
-le pilotage à long terme ;
-
-- Axe 4 : porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence
-
-nitrates » ;
+- Axe 4 : porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence nitrates » ;
 
 - Axe 5 : lutter contre la prolifération des algues vertes en application du « plan algues vertes » du 5 février 2010. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2230,9 +2224,7 @@ La mise en œuvre de ce plan s’articule autour des axes suivants :
 
 - Axe 2 : Surveiller l’état de santé des populations et améliorer la connaissance des effets sur la santé ;
 
-- Axe 3 : Poursuivre la réduction de l’exposition des populations, assurer la qualité de la production alimentaire
-
-locale et soutenir les agriculteurs, pêcheurs et aquaculteurs ;
+- Axe 3 : Poursuivre la réduction de l’exposition des populations, assurer la qualité de la production alimentaire locale et soutenir les agriculteurs, pêcheurs et aquaculteurs ;
 
 - Axe 4 : Gérer les milieux contaminés et assurer l’information de la population.
 

@@ -1995,11 +1995,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4134,11 +4130,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6054,11 +6046,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8075,11 +8063,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8324,7 +8308,7 @@ Ces dépenses ont permis le financement des dispositifs de bourses et de fonds s
 
 L’écart avec la LFI (-5,5 M€) s’explique, pour l’essentiel, par un nombre de bénéficiaires des bourses moins élevé que prévu aux rentrées scolaires 2022 et 2023. La dépense se répartit comme suit sur l’année civile :
 
-##### – Dispositif bourses de collèges : 17 600 506 € en CP ;
+- Dispositif bourses de collèges : 17 600 506 € en CP ;
 
 - Dispositif bourses de lycées : 42 527 812 € en CP ;
 
@@ -10587,11 +10571,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 459 044 600 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10810,7 +10790,7 @@ Les dépenses de fonctionnement s’élèvent à 7 660 753 € en AE et 7 567 00
 <!-- tableau id=p279-t513 pages=279-280 -->
 | Rubriques | CP | Principales réalisations 2023 |
 | --- | --- | --- |
-| Organisation de campagnes de communication institutionnelles, d’évènements et de salons | 5 775 155 € | Campagne recrutement des professeurs : • Campagne d’image et de promotion du métier de professeur « Un professeur ça change la vie » diffusée en juin-juillet 2023 (2 293 449 €) ; • Campagne média pour soutenir la période d’inscription aux concours 2024 diffusée de septembre à décembre 2023 et programme relationnel à destination des inscrits (1 525 929 €) |
+| Organisation de campagnes de communication institutionnelles, d’évènements et de salons | 5 775 155 € | Campagne recrutement des professeurs :<br>- Campagne d’image et de promotion du métier de professeur « Un professeur ça change la vie » diffusée en juin-juillet 2023 (2 293 449 €) ;<br>- Campagne média pour soutenir la période d’inscription aux concours 2024 diffusée de septembre à décembre 2023 et programme relationnel à destination des inscrits (1 525 929 €) |
 | › |  | Salon européen de l’éducation (207 865 €) |
 | ›› |  | Campagne de lutte contre le harcèlement à l’école, clips de sensibilisation et évènement de mobilisation (134 214 €) |
 | ›› |  | Cycle de webinaires à grande échelle à destination des chefs d’établissement pour la mise en œuvre des réformes dont la réforme des lycées professionnels (92 049 €) |
@@ -12127,7 +12107,7 @@ L’exécution totale des dépenses d’intervention est de 11 624 098 € en AE
 
 - Polynésie française L’État contribue au financement des opérations d’investissement dans les établissements scolaires du second degré en Polynésie française sous forme de subventions annuelles, définies dans le cadre de la convention signée le 22 octobre 2016 pour une durée de 10 ans, à compter de 2017. En 2023, 2,5 M€ d’AE et 2,93 M€ de CP ont été consommés.
 
-##### • Saint-Martin
+##### Saint-Martin
 
 La construction d’un nouveau collège a consommé 6,97 M€ en CP. Cette opération est financée dans le cadre de la convention du 22 novembre 2019 prévoyant un financement de 15 M€ sur le programme 214 dont 7,5 M€ transférés en 2019 depuis le programme 123 « Conditions de vie outre-mer » du ministère chargé des Outre-mer (MIOM). L’évolution de la consommation des dépenses est en lien avec le rythme d’avancement des opérations. Dans ce cadre, 2,17 M€ et 4,80 M€ ont été versés sous la forme de subventions d’investissement aux services de l’Éducation nationale en fonction des rapports d’exécution validés en 2023.
 
@@ -14546,7 +14526,10 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | \+18,00 | -2,00 | -21,48 | \+61,48 | \+16,47 | \+45,01 |
 <!-- /tableau -->
 
-Le plafond d’emplois du programme 143 a été exécuté à hauteur de 99,96 % avec une consommation de 15 210 équivalents temps plein travaillés (ETPT) pour un plafond fixé à 15 215 ETPT en LFI. Cette consommation intègre les agents décomptés dans l’outil CHORUS auxquels s’ajoutent 466 ETPT correspondant à la fongibilité asymétrique réalisée au titre de l’enseignement privé (dite « article 44 »). La subvention dite « article 44 » est régie par l’article R.813-40 du code rural et de la pêche maritime et est versée aux établissements d’enseignement agricole privés sous contrat dits « du temps plein ». L’article 44 est divisé en deux composantes : • la part « structurelle », qui correspond à des moyens permanents ; • la part « conjoncturelle », qui correspond à des moyens de remplacement de courte durée.
+Le plafond d’emplois du programme 143 a été exécuté à hauteur de 99,96 % avec une consommation de 15 210 équivalents temps plein travaillés (ETPT) pour un plafond fixé à 15 215 ETPT en LFI. Cette consommation intègre les agents décomptés dans l’outil CHORUS auxquels s’ajoutent 466 ETPT correspondant à la fongibilité asymétrique réalisée au titre de l’enseignement privé (dite « article 44 »). La subvention dite « article 44 » est régie par l’article R.813-40 du code rural et de la pêche maritime et est versée aux établissements d’enseignement agricole privés sous contrat dits « du temps plein ». L’article 44 est divisé en deux composantes :
+
+- la part « structurelle », qui correspond à des moyens permanents ;
+- la part « conjoncturelle », qui correspond à des moyens de remplacement de courte durée.
 
 ##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
@@ -14756,11 +14739,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

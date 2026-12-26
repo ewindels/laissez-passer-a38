@@ -61,17 +61,11 @@ errata: []
 
 L’exercice par la Cour de sa mission de certification des comptes de l’État fait application des trois principes fondamentaux qui gouvernent l’organisation et l’activité de la Cour des comptes et des chambres régionales et territoriales des comptes :
 
-- l’indépendance institutionnelle des juridictions financières
+- l’indépendance institutionnelle des juridictions financières et l’indépendance statutaire de leurs membres ;
 
-et l’indépendance statutaire de leurs membres ;
+- la contradiction avec les administrations ou organismes concernés, s’il y a lieu après audition ;
 
-- la contradiction avec les administrations ou organismes concernés,
-
-s’il y a lieu après audition ;
-
-- la collégialité, qui intervient pour conclure les principales étapes
-
-des procédures de contrôle et de publication.
+- la collégialité, qui intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 Les vérifications ont été conduites conformément à ces principes, sous la responsabilité d’un magistrat, rapporteur général.
 
@@ -80,8 +74,6 @@ Le projet de rapport soumis à la chambre du conseil a été préparé par la fo
 Le projet de rapport a été examiné et approuvé, le 2 avril 2024, par le comité du rapport public et des programmes de la Cour des comptes.
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil.
-
-⁂
 
 L’acte de certification des comptes de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 
@@ -138,13 +130,9 @@ En outre, la Cour constate que, tout en étant affectés des mêmes problèmes q
 
 Conformément aux normes ISA, l’auditeur doit exprimer une opinion avec réserve dans l’un ou l’autre des cas suivants :
 
-- lorsqu’il conclut, après avoir obtenu des éléments probants suffisants
+- lorsqu’il conclut, après avoir obtenu des éléments probants suffisants et appropriés, que les anomalies constatées sont significatives, prises individuellement ou collectivement, mais qu’elles n’ont pas d’incidence généralisée sur les états financiers ;
 
-et appropriés, que les anomalies constatées sont significatives, prises individuellement ou collectivement, mais qu’elles n’ont pas d’incidence généralisée sur les états financiers ;
-
-- lorsqu’il n’est pas en mesure d’obtenir des éléments probants
-
-suffisants et appropriés sur lesquels fonder son opinion, mais qu’il conclut que les incidences éventuelles des anomalies non détectées sur les états financiers, si anomalies il y a, pourraient être significatives, mais non généralisées.
+- lorsqu’il n’est pas en mesure d’obtenir des éléments probants suffisants et appropriés sur lesquels fonder son opinion, mais qu’il conclut que les incidences éventuelles des anomalies non détectées sur les états financiers, si anomalies il y a, pourraient être significatives, mais non généralisées.
 
 La Cour a constaté que, dans cinq cas, les comptes de l’État de l’exercice 2023 sont affectés d’anomalies significatives (A). Dans 11 autres cas, elle ne dispose pas de suffisamment d’éléments probants pour pouvoir se prononcer, avec une assurance raisonnable, sur l’absence d’anomalies significatives (B).
 
@@ -154,13 +142,9 @@ Ces anomalies et insuffisances d’éléments probants sont détaillées ci-apr�
 
 Une anomalie est un écart entre :
 
-- le montant, le classement ou la présentation d’un élément dans les
+- le montant, le classement ou la présentation d’un élément dans les comptes audités ou les informations qui y sont fournies à son sujet ;
 
-comptes audités ou les informations qui y sont fournies à son sujet ;
-
-- et le montant, le classement, la présentation ou les informations exigés
-
-pour cet élément selon les normes comptables applicables.
+- et le montant, le classement, la présentation ou les informations exigés pour cet élément selon les normes comptables applicables.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -213,21 +197,13 @@ Depuis 2006, la section générale de la CDC est présentée dans les comptes de
 
 Cependant, l’État exerce des pouvoirs de contrôle importants :
 
-- l’organisation de la CDC est fixée par décret en Conseil d’État ; son
+- l’organisation de la CDC est fixée par décret en Conseil d’État ; son directeur général est nommé en conseil des ministres et voit son action encadrée par une lettre de mission signée par le ministre chargé de l’économie et des finances ;
 
-directeur général est nommé en conseil des ministres et voit son action encadrée par une lettre de mission signée par le ministre chargé de l’économie et des finances ;
+- le groupe doit remplir des missions d’intérêt général « en appui des politiques publiques conduites par l’État et les collectivités territoriales » ;
 
-- le groupe doit remplir des missions d’intérêt général « en appui des
+- l’État ne détient pas la majorité des droits de vote dans la commission de surveillance, mais peut s’opposer aux décisions d’investissement du comité exécutif et rejeter le budget ;
 
-politiques publiques conduites par l’État et les collectivités territoriales » ;
-
-- l’État ne détient pas la majorité des droits de vote dans la commission
-
-de surveillance, mais peut s’opposer aux décisions d’investissement du comité exécutif et rejeter le budget ;
-
-- une partie du résultat de l’activité pour compte propre de la CDC
-
-revient à l’État qui le classe budgétairement dans la catégorie des « dividendes et recettes assimilées ».
+- une partie du résultat de l’activité pour compte propre de la CDC revient à l’État qui le classe budgétairement dans la catégorie des « dividendes et recettes assimilées ».
 
 [^1]: 1 C’est-à-dire des obligations « hybrides » qui offrent des options de remboursement et de rémunération sous le seul contrôle d’EDF.
 
@@ -325,13 +301,9 @@ La valeur « à neuf » du réseau routier en service est déterminée en appliq
 
 Cependant, pour arrêter les comptes de l’État de l’exercice 2023 :
 
-- aucun rapprochement n’a été réalisé entre ces données, devenues
+- aucun rapprochement n’a été réalisé entre ces données, devenues théoriques, et les coûts de construction observés dans la période récente afin de confirmer qu’elles sont toujours pertinentes ;
 
-théoriques, et les coûts de construction observés dans la période récente afin de confirmer qu’elles sont toujours pertinentes ;
-
-- la valeur de l’indice d’août 2023 a été utilisée, alors même que celle de
-
-décembre était disponible, ce qui conduit à une sous-évaluation de 1,1 Md€ de la valeur nette des deux réseaux, toutes choses égales par ailleurs.
+- la valeur de l’indice d’août 2023 a été utilisée, alors même que celle de décembre était disponible, ce qui conduit à une sous-évaluation de 1,1 Md€ de la valeur nette des deux réseaux, toutes choses égales par ailleurs.
 
 Dans le cas des infrastructures routières non concédées, une dépréciation a été constatée à hauteur de 4 % de leur valeur brute au 31 décembre 2023. Ce faible taux semble traduire un excellent état physique, pourtant démenti par une enquête récente de la Cour8. Il n’a été justifié par aucune documentation probante.
 
@@ -378,13 +350,9 @@ Pour apprécier la fiabilité des comptes des participations contrôlées par l�
 
 15,7 Md€ à l’actif du bilan de l’État9, n’avaient pu être obtenus pour l’exercice 2023 ; toutefois, les rapports disponibles pour les exercices précédents faisaient état d’une certification sans réserve ;
 
-- pour 27 entités figurant pour 34,6 Md€ au bilan de l’État, les rapports
+- pour 27 entités figurant pour 34,6 Md€ au bilan de l’État, les rapports des commissaires aux comptes pour l’exercice 2023 font état de réserves, et d’une impossibilité de certifier pour deux d’entre elles ;
 
-des commissaires aux comptes pour l’exercice 2023 font état de réserves, et d’une impossibilité de certifier pour deux d’entre elles ;
-
-- s’agissant des 358 entités, évaluées à 26,0 Md€, dont les comptes
-
-ne sont pas soumis à la certification d’un commissaire aux comptes, les éléments portés à la connaissance de la Cour font apparaître des insuffisances sur le plan comptable dans près de la moitié des cas.
+- s’agissant des 358 entités, évaluées à 26,0 Md€, dont les comptes ne sont pas soumis à la certification d’un commissaire aux comptes, les éléments portés à la connaissance de la Cour font apparaître des insuffisances sur le plan comptable dans près de la moitié des cas.
 
 #### 5 - La valeur des stocks militaires
 
@@ -400,13 +368,9 @@ Par ailleurs, dans la mesure où l’état physique des stocks du ministère des
 
 S’agissant en particulier des stocks aéronautiques, qui représentent près de la moitié des stocks militaires en valeur nette, soit 12,4 Md€ au 31 décembre 2022 :
 
-- l’absence de liaison informatique entre le système d’information
+- l’absence de liaison informatique entre le système d’information financière Chorus et les applications logistiques utilisées par l’administration oblige, pour comptabiliser les stocks, à extraire de nombreux fichiers d’inventaire et à consolider, à l’aide d’un simple tableur, un volume de données très important ; ces opérations manuelles présentent des risques élevés d’erreurs, de nature à affecter l’exhaustivité et l’évaluation des stocks comptabilisés ;
 
-financière Chorus et les applications logistiques utilisées par l’administration oblige, pour comptabiliser les stocks, à extraire de nombreux fichiers d’inventaire et à consolider, à l’aide d’un simple tableur, un volume de données très important ; ces opérations manuelles présentent des risques élevés d’erreurs, de nature à affecter l’exhaustivité et l’évaluation des stocks comptabilisés ;
-
-- de plus, les systèmes d’information logistique utilisés ne permettent
-
-pas de déterminer la valeur brute des stocks selon l’une des deux méthodes (« premier entré, premier sorti » ou coût unitaire moyen pondéré) prévues par les normes comptables applicables à l’État.
+- de plus, les systèmes d’information logistique utilisés ne permettent pas de déterminer la valeur brute des stocks selon l’une des deux méthodes (« premier entré, premier sorti » ou coût unitaire moyen pondéré) prévues par les normes comptables applicables à l’État.
 
 #### 6 - La valeur des créances fiscales
 
@@ -439,9 +403,7 @@ En 2022, l’État a décidé de plafonner la hausse des prix de l’électricit
 
 Dans les comptes de l’État de 2023, les charges nettes des reprises de provisions relatives aux boucliers tarifaires représentent 21,7 Md€. Ce montant est cependant affecté de plusieurs incertitudes :
 
-- les provisions pour charges de 10,1 Md€ comptabilisées fin 2022 ont
-
-été reprises en totalité, mais les charges constatées définitivement se sont élevées à seulement 5,4 Md€, sans que cet écart important ait pu être expliqué ; de ce fait, le solde des opérations de l’exercice a été dégradé de 4,7 Md€ en 2022 et amélioré du même montant en 2023 ;
+- les provisions pour charges de 10,1 Md€ comptabilisées fin 2022 ont été reprises en totalité, mais les charges constatées définitivement se sont élevées à seulement 5,4 Md€, sans que cet écart important ait pu être expliqué ; de ce fait, le solde des opérations de l’exercice a été dégradé de 4,7 Md€ en 2022 et amélioré du même montant en 2023 ;
 
 [^10]: 10 Article 181 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 ; décret n° 2022-514 du 9 avril 2022 relatif à l’aide en faveur de l’habitat collectif résidentiel face à l’augmentation du prix du gaz naturel ; décret n° 2022-967 du 1er juillet 2022 instituant une aide visant à compenser la hausse des coûts d’approvisionnement de gaz naturel et d’électricité des entreprises particulièrement affectées par les conséquences économiques et financières de la guerre en Ukraine ; décret n° 2022-1764 du 30 décembre 2022 relatif à l’aide en faveur de l’habitat collectif résidentiel face à l’augmentation du prix de l’électricité au second semestre.
 
@@ -449,17 +411,11 @@ Dans les comptes de l’État de 2023, les charges nettes des reprises de provis
 <!-- entete-page: 22 COUR DES COMPTES -->
 <!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- des provisions pour charges ont été comptabilisées fin 2023 à hauteur
+- des provisions pour charges ont été comptabilisées fin 2023 à hauteur de 26,4 Md€ en se fondant sur des hypothèses de consommation et de prix arrêtées au 30 juin 2023, ce qui pourrait conduire à une surévaluation de cette provision ;
 
-de 26,4 Md€ en se fondant sur des hypothèses de consommation et de prix arrêtées au 30 juin 2023, ce qui pourrait conduire à une surévaluation de cette provision ;
+- des charges de 10 Md€ ont été constatées d’avance à l’actif, mais ce montant n’a pas pu être réconcilié avec les versements constatés au cours de l’exercice ;
 
-- des charges de 10 Md€ ont été constatées d’avance à l’actif, mais ce
-
-montant n’a pas pu être réconcilié avec les versements constatés au cours de l’exercice ;
-
-- des engagements hors bilan pris par l’État pour 1,3 Md€ sont peu
-
-justifiés.
+- des engagements hors bilan pris par l’État pour 1,3 Md€ sont peu justifiés.
 
 Par ailleurs, les informations communiquées à la Cour ne lui ont pas permis de s’assurer de la réalité et de l’exhaustivité des produits à recevoir de 5,6 Md€ et des charges de 6,9 Md€ constatées d’avance au 31 décembre 2023 s’agissant des dispositifs de soutien au développement des énergies renouvelables11 regroupés sous l’appellation « charges de service public de l’énergie » (CSPE).
 
@@ -494,13 +450,9 @@ En comptabilité générale, cette situation oblige à réaliser des traitements
 
 En dépit du risque élevé d’erreurs dans les comptes que cette situation fait courir :
 
-- les produits enregistrés en matière d’impôts sur les sociétés et sur le
+- les produits enregistrés en matière d’impôts sur les sociétés et sur le revenu ne sont pas rapprochés des données issues des déclarations fiscales, comme l’administration le fait dans le cas, par exemple, du produit brut de la taxe sur la valeur ajoutée ;
 
-revenu ne sont pas rapprochés des données issues des déclarations fiscales, comme l’administration le fait dans le cas, par exemple, du produit brut de la taxe sur la valeur ajoutée ;
-
-- des réconciliations annuelles entre les enregistrements comptables du
-
-progiciel Chorus et les informations des applications de gestion fiscale à l’origine de ces enregistrements ne sont complètement réalisées que dans le cas de Médoc.
+- des réconciliations annuelles entre les enregistrements comptables du progiciel Chorus et les informations des applications de gestion fiscale à l’origine de ces enregistrements ne sont complètement réalisées que dans le cas de Médoc.
 
 En outre, les dispositifs de contrôle interne ne couvrent pas l’ensemble des traitements automatisés et des procédures d’évaluation des écritures de fin d’exercice.
 
@@ -512,13 +464,9 @@ Par ailleurs, suite à la réforme qui a conduit en 2023 à remplacer la cotisat
 <!-- entete-page: 24 COUR DES COMPTES -->
 <!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- la fraction de TVA d’environ 4,7 Md€ qui a été versée en janvier 2024
+- la fraction de TVA d’environ 4,7 Md€ qui a été versée en janvier 2024 aux collectivités territoriales au titre des déclarations du mois de décembre 2023 n’a pas été enregistrée en dettes au 31 décembre 2023 ;
 
-aux collectivités territoriales au titre des déclarations du mois de décembre 2023 n’a pas été enregistrée en dettes au 31 décembre 2023 ;
-
-- les acomptes de CVAE de 2023 ont été comptabilisés en produits
-
-régaliens à hauteur de 4,1 Md€, au lieu d’être enregistrés en dettes non financières dans l’attente des déclarations définitives.
+- les acomptes de CVAE de 2023 ont été comptabilisés en produits régaliens à hauteur de 4,1 Md€, au lieu d’être enregistrés en dettes non financières dans l’attente des déclarations définitives.
 
 #### 11 - Le montant de l’engagement de l’État au titre des prêts garantis dans le cadre de la crise sanitaire
 
@@ -557,29 +505,19 @@ Conformément à l’arrêté du Premier président n° 24-205 du 25 mars 2024 p
 
 Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 2023, les normes suivantes n’ont pas trouvé à s’appliquer, pour tout ou partie de leurs dispositions :
 
-- ISA 210 « Accord sur les termes des missions d’audit », qui n’est que
-
-partiellement applicable du fait des dispositions de la loi organique du 1er août 2001 relative aux lois de finances qui fondent le caractère obligatoire de la mission de certification de la Cour ;
+- ISA 210 « Accord sur les termes des missions d’audit », qui n’est que partiellement applicable du fait des dispositions de la loi organique du 1er août 2001 relative aux lois de finances qui fondent le caractère obligatoire de la mission de certification de la Cour ;
 
 - ISA 220 « Contrôle qualité d’un audit d’états financiers » et ISQC 1
 
 « Contrôle qualité des cabinets réalisant des missions d’audit ou d’examen limité d’états financiers, et d’autres missions d’assurance et de services connexes », qui ne sont que partiellement applicables pour ce qui concerne les dispositions relatives à la traçabilité des divergences internes, en partie contraires aux dispositions du CJF en matière de secret des délibérations ;
 
-- ISA 402 « Facteurs à considérer pour l’audit d’une entité faisant appel
+- ISA 402 « Facteurs à considérer pour l’audit d’une entité faisant appel à une société de services », en l’absence d’externalisation, auprès d’entités tierces, d’aspects significatifs de processus, d’activités ou de fonctions internes à l’État ;
 
-à une société de services », en l’absence d’externalisation, auprès d’entités tierces, d’aspects significatifs de processus, d’activités ou de fonctions internes à l’État ;
+- ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
-- ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette
+- ISA 570 « Continuité de l’exploitation », cette notion étant inapplicable à l’État ;
 
-norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
-
-- ISA 570 « Continuité de l’exploitation », cette notion étant
-
-inapplicable à l’État ;
-
-- ISA 800 « Aspects particuliers : audits d’états financiers établis
-
-conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d’états financiers pris isolément et d’éléments, de comptes ou de rubriques spécifiques d’un état financier » et ISA 810 « Missions ayant pour but d’émettre un rapport sur des états financiers résumés », ces trois normes concernant des missions sans équivalent dans le cadre de la certification des comptes de l’État.
+- ISA 800 « Aspects particuliers : audits d’états financiers établis conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d’états financiers pris isolément et d’éléments, de comptes ou de rubriques spécifiques d’un état financier » et ISA 810 « Missions ayant pour but d’émettre un rapport sur des états financiers résumés », ces trois normes concernant des missions sans équivalent dans le cadre de la certification des comptes de l’État.
 
 <!-- p. 27 -->
 <!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -594,17 +532,11 @@ Conformément aux normes internationales d’audit, en particulier la norme ISA 
 
 À cette fin, il incombe notamment à l’auditeur :
 
-- d’identifier et d’évaluer les risques d’anomalies significatives dans les
+- d’identifier et d’évaluer les risques d’anomalies significatives dans les états financiers ;
 
-états financiers ;
+- de concevoir et de mettre en œuvre des réponses adaptées à son évaluation des risques d’anomalies significatives afin d’obtenir des éléments probants suffisants et appropriés concernant ces risques ;
 
-- de concevoir et de mettre en œuvre des réponses adaptées à son
-
-évaluation des risques d’anomalies significatives afin d’obtenir des éléments probants suffisants et appropriés concernant ces risques ;
-
-- de répondre de manière appropriée aux cas d’erreurs ou de fraudes
-
-avérées ou suspectées identifiés au cours de l’audit ;
+- de répondre de manière appropriée aux cas d’erreurs ou de fraudes avérées ou suspectées identifiés au cours de l’audit ;
 
 - de faire preuve d’esprit critique tout au long de l’audit.
 
@@ -665,13 +597,9 @@ Les états financiers de l’exercice clos sont préparés par le comptable cent
 
 En particulier :
 
-- les services gestionnaires sont chargés des opérations courantes et des
+- les services gestionnaires sont chargés des opérations courantes et des opérations d’inventaire en fin d’exercice ;
 
-opérations d’inventaire en fin d’exercice ;
-
-- les comptables sont responsables de la comptabilisation des opérations
-
-et garants de leur fiabilité : en administration centrale, ce rôle est assuré par les contrôleurs budgétaires et comptables ministériels ; en administrations déconcentrées, ce rôle revient aux directeurs régionaux ou départementaux des finances publiques ;
+- les comptables sont responsables de la comptabilisation des opérations et garants de leur fiabilité : en administration centrale, ce rôle est assuré par les contrôleurs budgétaires et comptables ministériels ; en administrations déconcentrées, ce rôle revient aux directeurs régionaux ou départementaux des finances publiques ;
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -691,17 +619,11 @@ Ces vérifications portent, en particulier, sur le progiciel de gestion intégr�
 
 S’agissant de Chorus, des facteurs de risque pèsent sur la fiabilité des enregistrements comptables :
 
-- environ 2,3 million d’enregistrements dans Chorus17 sont le fait de
+- environ 2,3 million d’enregistrements dans Chorus17 sont le fait de saisies manuelles, qui sont, par nature, une source potentielle d’erreurs ; pour prévenir leur survenance, des contrôles automatisés au sein du progiciel alertent les utilisateurs et, dans certains cas, bloquent la saisie d’écritures erronées, mais leur mise en place n’a pas été précédée d’une analyse systématique des risques relatifs aux enregistrements manuels ;
 
-saisies manuelles, qui sont, par nature, une source potentielle d’erreurs ; pour prévenir leur survenance, des contrôles automatisés au sein du progiciel alertent les utilisateurs et, dans certains cas, bloquent la saisie d’écritures erronées, mais leur mise en place n’a pas été précédée d’une analyse systématique des risques relatifs aux enregistrements manuels ;
+- près de 65 000 utilisateurs ont accès à Chorus ; or, les vérifications destinées à limiter les risques résultant de la réalisation, par une même personne, d’opérations qui relèvent de fonctions distinctes (par exemple, autorisation, enregistrement et contrôle d’une dépense) restent insuffisantes ;
 
-- près de 65 000 utilisateurs ont accès à Chorus ; or, les vérifications
-
-destinées à limiter les risques résultant de la réalisation, par une même personne, d’opérations qui relèvent de fonctions distinctes (par exemple, autorisation, enregistrement et contrôle d’une dépense) restent insuffisantes ;
-
-- les schémas comptables mis en œuvre pour enregistrer les opérations
-
-effectuées par l’État font appel à de multiples comptes intermédiaires, ce qui est peu propice à un suivi satisfaisant des opérations comptables ; la documentation des schémas, qui sont antérieurs pour la plupart à la mise en place du progiciel et n’ont pas été réexaminés depuis lors, est insuffisante ; de surcroît, les fonctionnalités de rapprochement des écritures comptables n’offrent pas la possibilité d’analyser a posteriori le correct dénouement des soldes et, le cas échéant, de s’assurer de leur bien-fondé.
+- les schémas comptables mis en œuvre pour enregistrer les opérations effectuées par l’État font appel à de multiples comptes intermédiaires, ce qui est peu propice à un suivi satisfaisant des opérations comptables ; la documentation des schémas, qui sont antérieurs pour la plupart à la mise en place du progiciel et n’ont pas été réexaminés depuis lors, est insuffisante ; de surcroît, les fonctionnalités de rapprochement des écritures comptables n’offrent pas la possibilité d’analyser a posteriori le correct dénouement des soldes et, le cas échéant, de s’assurer de leur bien-fondé.
 
 [^17]: 17 Soit 2 % environ du nombre total des enregistrements, mais 10 % des montants des mouvements comptables qu’ils entraînent.
 
@@ -724,13 +646,9 @@ La Cour examine les modalités de gouvernance et de mise en œuvre du contrôle 
 
 En 2023, après avoir examiné le contrôle interne de la rémunération des agents civils titulaires de l’État, la Cour relève que :
 
-- les contrôles sont réalisés et formalisés selon des modalités variables
+- les contrôles sont réalisés et formalisés selon des modalités variables entre services d’un même ministère et, a fortiori, d’un ministère à l’autre ;
 
-entre services d’un même ministère et, a fortiori, d’un ministère à l’autre ;
-
-- les résultats des contrôles ne sont pas toujours collectés et exploités, ni
-
-présentés au comité ministériel des risques ou au directeur d’administration centrale concerné ; de ce fait, les ministères ne fondent pas systématiquement leur analyse des risques sur des éléments probants (fréquence et portée financière des anomalies détectées, notamment) propres à permettre une correcte appréhension du niveau de risque réel ;
+- les résultats des contrôles ne sont pas toujours collectés et exploités, ni présentés au comité ministériel des risques ou au directeur d’administration centrale concerné ; de ce fait, les ministères ne fondent pas systématiquement leur analyse des risques sur des éléments probants (fréquence et portée financière des anomalies détectées, notamment) propres à permettre une correcte appréhension du niveau de risque réel ;
 
 [^18]: 18 Décret du 22 avril 2022 relatif au contrôle et à l’audit internes de l’État ; arrêté du 18 décembre 2018 relatif au cadre de référence interministériel du contrôle interne financier applicable aux contrôles internes budgétaire et comptable de l’État. 19 La norme ISA 315 définit le contrôle interne comme « le système dont la conception, la mise en place et le maintien sont assurés par les responsables de la gouvernance, la direction et d’autres membres du personnel et dont l’objet est de fournir une assurance raisonnable quant à la réalisation des objectifs de l’entité en ce qui concerne la fiabilité de son information financière, l’efficacité et l’efficience de ses activités et la conformité aux textes légaux et réglementaires applicables ».
 
@@ -738,13 +656,9 @@ présentés au comité ministériel des risques ou au directeur d’administrati
 <!-- entete-page: 32 COUR DES COMPTES -->
 <!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-- des tests d’efficacité des contrôles internes se rencontrent surtout dans
+- des tests d’efficacité des contrôles internes se rencontrent surtout dans la sphère comptable, de manière non systématique et, le cas échéant, selon des modalités qui ne permettent pas de déterminer des taux d’erreurs résiduelles représentatifs ;
 
-la sphère comptable, de manière non systématique et, le cas échéant, selon des modalités qui ne permettent pas de déterminer des taux d’erreurs résiduelles représentatifs ;
-
-- le risque est néanmoins faible que des erreurs significatives ne soient
-
-pas détectées.
+- le risque est néanmoins faible que des erreurs significatives ne soient pas détectées.
 
 Les lacunes qui persistent, en revanche, dans d’autres domaines rendent indispensables, lors de l’audit, des travaux approfondis, tels que décrits ci-après, sur les enregistrements comptables et les données de gestion sous-jacentes.
 
@@ -769,13 +683,9 @@ COMPTE RENDU DES VÉRIFICATIONS
 
 La Cour a examiné la correcte intégration des comptes des Pouvoirs publics à ceux de l’État et la fiabilité des données reprises à cette occasion au titre de l’exercice clos le 31 décembre 2023. À cet égard :
 
-- les comptes des assemblées parlementaires sont audités21 chaque
+- les comptes des assemblées parlementaires sont audités21 chaque année par la Cour ;
 
-année par la Cour ;
-
-- les comptes du Conseil constitutionnel font, chaque année, l’objet
-
-d’un examen limité réalisé par son conseiller financier.
+- les comptes du Conseil constitutionnel font, chaque année, l’objet d’un examen limité réalisé par son conseiller financier.
 
 Certains sujets significatifs, nouveaux ou récurrents, ont donné lieu à des vérifications approfondies, parmi lesquels :
 
@@ -789,13 +699,9 @@ Certains sujets significatifs, nouveaux ou récurrents, ont donné lieu à des v
 
 - la trésorerie ;
 
-- l’impact de l’évolution des prix de l’énergie sur le coût du service
+- l’impact de l’évolution des prix de l’énergie sur le coût du service public de l’énergie ;
 
-public de l’énergie ;
-
-- la retraite des fonctionnaires civils de l’État et des militaires ; compte
-
-tenu des enjeux financiers qui s’y attachent, ce sujet continuera de faire l’objet de vérifications approfondies au cours des prochaines campagnes de certification.
+- la retraite des fonctionnaires civils de l’État et des militaires ; compte tenu des enjeux financiers qui s’y attachent, ce sujet continuera de faire l’objet de vérifications approfondies au cours des prochaines campagnes de certification.
 
 Afin d’apprécier l’organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l’État, la Cour s’est appuyée sur les rapports des commissaires aux comptes de ces entités lorsqu’ils étaient disponibles, ainsi que sur les rapports des audits réalisés par la mission « risques et audits » de la DGFiP et par le contrôle général économique et financier (CGefi).
 
@@ -840,13 +746,9 @@ d’erreurs significatives dans les comptes afin d’adapter, en mission finale,
 
 Au terme des vérifications intermédiaires, la Cour a notamment adressé :
 
-- sur le fondement de l’article R. 143-19 du CJF, au chef du service de la
+- sur le fondement de l’article R. 143-19 du CJF, au chef du service de la fonction financière et comptable de l’État au sein de la DGFiP, 6 rapports d’audit comportant 45 recommandations et cinq synthèses par ministère, comportant 71 recommandations, de l’évaluation du contrôle interne de la rémunération des agents civils titulaires de l’État ;
 
-fonction financière et comptable de l’État au sein de la DGFiP, 6 rapports d’audit comportant 45 recommandations et cinq synthèses par ministère, comportant 71 recommandations, de l’évaluation du contrôle interne de la rémunération des agents civils titulaires de l’État ;
-
-- sur le fondement de l’article R. 143-20 du CJF, au directeur général
-
-des finances publiques, à la directrice du budget et au directeur général du Trésor, une synthèse des rapports et synthèses précités.
+- sur le fondement de l’article R. 143-20 du CJF, au directeur général des finances publiques, à la directrice du budget et au directeur général du Trésor, une synthèse des rapports et synthèses précités.
 
 #### 2 - À l’issue de la mission finale
 
@@ -856,9 +758,7 @@ Au terme des vérifications sur les comptes de l’exercice 2023, auront été c
 
 - 43 observations d’audit ;
 
-- 5 rapports d’audit détaillant les vérifications réalisées et leurs
-
-résultats.
+- 5 rapports d’audit détaillant les vérifications réalisées et leurs résultats.
 
 Les anomalies détectées dans les comptes dont le montant individuel était inférieur à 300 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP en vue d’en obtenir la correction.
 

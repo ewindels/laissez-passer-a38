@@ -523,9 +523,7 @@ L’évolution du soutien à la distribution de la presse reste également au c�
 
 Ainsi, il a décidé que les taux d’évolution annuelle des tarifs postaux, avant prise en compte de l’inflation, seraient les suivants :
 
-- en 2016, 0 % pour les quotidiens nationaux d’information politique et générale à faibles ressources publicitaires
-
-(QFRP) et pour les quotidiens régionaux, départementaux et locaux à faibles ressources de petites annonces (QFRPA), 1 % pour les autres publications d’information politique et générale (IPG) et 3 % pour les autres publications reconnues par la commission paritaire des publications et agences de presse (CPPAP) ;
+- en 2016, 0 % pour les quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (QFRP) et pour les quotidiens régionaux, départementaux et locaux à faibles ressources de petites annonces (QFRPA), 1 % pour les autres publications d’information politique et générale (IPG) et 3 % pour les autres publications reconnues par la commission paritaire des publications et agences de presse (CPPAP) ;
 
 - sur la période 2017-2022, 0 % pour les publications QFRP et QFRPA, 1 % pour les publications IPG, 3 % pour les publications de la connaissance et du savoir et 5 % pour les publications de loisir et de divertissement.
 
@@ -1195,9 +1193,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 S’agissant des engagements 2015 et antérieurs non couverts par des paiements au 31/12/2015, le montant de 60,66 M€ s’explique comme suit :
 
-- 16,4 M€ correspondant aux engagements pris dans le cadre de l’ancien fonds d’aide à la modernisation de la presse
-
-(FDM) et de l’ancienne 1re section du fonds stratégique pour le développement de la presse (FSDP) ;
+- 16,4 M€ correspondant aux engagements pris dans le cadre de l’ancien fonds d’aide à la modernisation de la presse (FDM) et de l’ancienne 1re section du fonds stratégique pour le développement de la presse (FSDP) ;
 
 - 13,5 M€ correspondant aux engagements pris dans le cadre de l’ancien fonds d’aide au développement des services de presse en ligne (SPEL) et de l’ancienne 2e section du FSDP ;
 
@@ -3976,6 +3972,9 @@ En 2015, 97,6 % des radios associatives autorisées ayant sollicité l’aide du
 
 En 2015, le montant des subventions attribuées aux radios locales associatives s’est élevé à 29 M€ et se décompose comme suit :
 
-·         0,16 M € au titre de la subvention d’installation (en faveur de 10 radios), contre 0,14 M € en 2014 ; ·         0,88 M€ au titre de la subvention d’équipement (en faveur de 165 radios), contre 0,73 M€ en 2014 ; ·         23,83 M€ au titre de la subvention d’exploitation (en faveur de 665 radios), contre 23,47 M€ en 2014 ; ·         4,1 M€ au titre de la subvention sélective à l’action radiophonique (en faveur de 375 radios), contre 4,4 M€ en 2014.
+- 0,16 M € au titre de la subvention d’installation (en faveur de 10 radios), contre 0,14 M € en 2014 ;
+- 0,88 M€ au titre de la subvention d’équipement (en faveur de 165 radios), contre 0,73 M€ en 2014 ;
+- 23,83 M€ au titre de la subvention d’exploitation (en faveur de 665 radios), contre 23,47 M€ en 2014 ;
+- 4,1 M€ au titre de la subvention sélective à l’action radiophonique (en faveur de 375 radios), contre 4,4 M€ en 2014.
 
 La différence entre le montant des aides accordées au titre de 2015, 28,8 M€, et le montant des crédits consommés, 29 M€, correspond à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui finançait le FSER jusqu’au 31 décembre 2008. La gestion stricte des subventions a permis de réduire ce décalage de trésorerie : ainsi, comme en 2013 et en 2014, 3,4 M€ d’aides accordées ont été versées en 2015 au titre de l’année précédente (contre 3,9 M€ en 2012).

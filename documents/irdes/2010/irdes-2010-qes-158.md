@@ -410,13 +410,13 @@ Institut de recherche et documentation en économie de la santé
 
 ### http://www.irdes.fr
 
-##### • Toutes les publications de l’Irdes sont mises en ligne dès leur parution.
+- Toutes les publications de l’Irdes sont mises en ligne dès leur parution.
 
 - La Lettre d’information mensuelle de l’Irdes, qui présente les dernières actualités en économie de la santé (publications, séminaires et colloques, 3 questions à un chercheur, graphique du mois...), est envoyée par courriel sur simple inscription.
 
-##### • Les bases de données Eco-Santé, outils d’analyse retrospective des statistiques de santé, sont conçues pour créer des tableaux, des graphiques ou réaliser des cartes à partir de données officielles récentes.
+- Les bases de données Eco-Santé, outils d’analyse retrospective des statistiques de santé, sont conçues pour créer des tableaux, des graphiques ou réaliser des cartes à partir de données officielles récentes.
 
-##### • Des produits documentaires élaborés par la Documentation : le bulletin bibliographique Quoi de neuf, Doc ?, des dossiers thématiques, le glossaire spécialisé français/anglais...
+- Des produits documentaires élaborés par la Documentation : le bulletin bibliographique Quoi de neuf, Doc ?, des dossiers thématiques, le glossaire spécialisé français/anglais...
 
 ##### Le site est disponible en français et en anglais.
 

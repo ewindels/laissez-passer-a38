@@ -128,7 +128,7 @@ En lien avec l’Agence nationale de la cohésion des territoires (ANCT) dont el
 
 #### La politique d’aménagement du territoire est construite autour de cinq principes :
 
-#### • le principe de répartition : assurer la meilleure distribution possible des activités et services sur le territoire ;
+- le principe de répartition : assurer la meilleure distribution possible des activités et services sur le territoire ;
 
 - le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
 
@@ -136,7 +136,7 @@ En lien avec l’Agence nationale de la cohésion des territoires (ANCT) dont el
 
 - le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
 
-#### • le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
+- le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
 
 #### Les axes stratégiques de la politique d’égalité et de cohésion des territoires
 
@@ -146,7 +146,7 @@ En lien avec l’Agence nationale de la cohésion des territoires (ANCT) dont el
 
 Ces programmes ne sont pas tous spécifiquement consacrés à la politique d’aménagement, de développement et de cohésion des territoires mais certains de leurs dispositifs y concourent. Au sein de chaque programme, une analyse a été conduite pour identifier, parmi les objectifs et indicateurs de performance et les crédits inscrits sur les actions et sous-actions, les données directement concernées et à ce titre devant être intégrées au DPT, à partir des trois critères suivants :
 
-#### • cofinancement d’une politique conduite par la DGCL et l’ANCT ;
+- cofinancement d’une politique conduite par la DGCL et l’ANCT ;
 
 - mise en œuvre d’une politique discriminante entre territoires selon leurs caractéristiques ;
 
@@ -215,7 +215,7 @@ La réforme des zones de revitalisation rurale (ZRR), adoptée en loi de finance
 
 #### Grâce à cette réforme :
 
-#### • 17 700 communes sont zonées France Ruralités Revitalisation (FRR) ;
+- 17 700 communes sont zonées France Ruralités Revitalisation (FRR) ;
 
 - 13 départements sont intégralement zonés ;
 
@@ -2430,7 +2430,7 @@ Le ministère de la Culture est résolument engagé aux côtés de l’ensemble 
 
 Le ministère de la Culture est impliqué dans les QPV depuis de nombreuses années et son action passe par plusieurs canaux :
 
-→ Au niveau national, l’action du ministère à destination des QPV s’inscrit d’une part dans le cadre d’une convention d’objectifs triennale avec le ministère chargé de la ville et d’autre part dans les engagements pris au sein du comité interministériel des villes (CIV) d’octobre 2023 au sein duquel il porte 5 mesures :
+- Au niveau national, l’action du ministère à destination des QPV s’inscrit d’une part dans le cadre d’une convention d’objectifs triennale avec le ministère chargé de la ville et d’autre part dans les engagements pris au sein du comité interministériel des villes (CIV) d’octobre 2023 au sein duquel il porte 5 mesures :
 
 - « Étendre les horaires d’ouverture des bibliothèques dans les quartiers par un abondement exceptionnel de la dotation globale de décentralisation pour 500 bibliothèques et neuf heures d’ouverture supplémentaire par semaine en moyenne. »
 
@@ -2444,7 +2444,7 @@ Le ministère de la Culture est impliqué dans les QPV depuis de nombreuses ann�
 
 - « Lancement d’un concours d’architectes « Quartiers de demain » : cette mesure est quant à elle co-portée avec le MTECT.
 
-→ Au niveau local, les DRAC/DAC interviennent selon plusieurs modalités : contrats de ville, financement de projets, contractualisations, mobilisation des équipements et structures culturelles.
+- Au niveau local, les DRAC/DAC interviennent selon plusieurs modalités : contrats de ville, financement de projets, contractualisations, mobilisation des équipements et structures culturelles.
 
 <!-- p. 101 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->

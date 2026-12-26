@@ -207,7 +207,7 @@ Le renforcement des moyens alloués à l’AIFE a permis de :
 
 - lancer la migration du système d’information Chorus, , visant à améliorer la performance et l’ergonomie de l’outil tout en garantissant sa maintenabilité et son évolutivité ;
 
-##### • poursuivre le chantier de transformation numérique de la commande publique qui vise à dématérialiser totalement la chaîne de la commande publique.
+- poursuivre le chantier de transformation numérique de la commande publique qui vise à dématérialiser totalement la chaîne de la commande publique.
 
 ##### Renforcement de la qualité de service aux agents, aux usagers et aux partenaires
 
@@ -689,7 +689,7 @@ Comme l’a confirmé l’inspection générale des finances (IGF) dans son « 
 
 ##### Plus de trois quarts des objectifs fixés par le PAP atteints en 2022, contre un peu moins de deux tiers en 2021
 
-##### • Améliorer l’efficacité de la lutte contre la fraude fiscale
+##### Améliorer l’efficacité de la lutte contre la fraude fiscale
 
 Dans le domaine du contrôle fiscal, la programmation des contrôles issus du data mining a continué sa progression (52,36 % en 2022 contre 44,85 % en 2021). Ce type de programmation a par ailleurs renouvelé en profondeur les méthodes de sélection des dossiers à contrôler. Par exemple, ce procédé a permis l’envoi de courriers automatiques visant des contribuables ayant omis de mentionner des revenus sur leur déclaration de revenus de l’année 2020. Ainsi, plus de 3 000 courriers types ont été envoyés au cours de l’année 2022.
 
@@ -698,7 +698,7 @@ En outre, l’amélioration du taux de recouvrement des créances de contrôle f
 <!-- p. 23 -->
 <!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Bilan stratégique Programme n° 156 23 -->
 
-##### • Améliorer l’efficacité du traitement des dépenses et des recettes publiques et la qualité des comptes
+- Améliorer l’efficacité du traitement des dépenses et des recettes publiques et la qualité des comptes
 
 La DGFIP a poursuivi en 2022 les rapprochements entre les services facturiers (SFACT) de la sphère de l’État et les centres de services partagés au sein des centres de gestion financière (CGF) qui permettront, par la suppression de contrôles redondants et en assurant une meilleure fluidité de la chaîne de la dépense, d’améliorer l’efficacité de celle-ci. Fin 2022, 23 CGF ont été installés contre 21 initialement prévus.
 
@@ -708,7 +708,7 @@ Dans le domaine de la qualité des comptes locaux, l’année 2022 a vu l’appl
 
 Les premiers comptes financiers uniques (CFU) ont été mis en place en 2022 et ont ainsi été produits sur les comptes 2021 par 75 collectivités expérimentatrices. Au total, 275 CFU ont été produits, compte-tenu des budgets annexes des collectivités concernées. Le premier bilan, réalisé en 2022, s’est révélé encourageant, avec des retours positifs de l’ensemble des acteurs.
 
-##### • Renforcer la qualité de service au profit des usagers et des partenaires
+- Renforcer la qualité de service au profit des usagers et des partenaires
 
 La DGFiP s’est engagée à construire un nouveau réseau de proximité (NRP) des finances publiques afin de renforcer sa présence dans les territoires tout en modernisant l’organisation de ses services. En 2022, le nombre de communes intégrant un accueil de proximité de la DGFIP a augmenté de 50 % par rapport à 2019.
 
@@ -720,7 +720,7 @@ En outre, dans le domaine de la relation de confiance et de l’accompagnement d
 
 Dans son rôle d’opérateur de référence de la fonction financière et comptable publique et de conseil aux collectivités locales, la DGFIP a poursuivi ses efforts de renforcement de cette position. Ainsi, le taux de satisfaction des collectivités locales quant aux prestations rendues par les conseillers aux décideurs locaux (CDL) atteint un niveau très élevé (88,3 %) soit une hausse de 1,6 point par rapport à 2021, malgré l’augmentation du nombre de CDL en fonction. En effet, quant à ce dernier point, si les premiers CDL étaient issus de métiers en prise directe avec les problématiques propres aux collectivités locales, la hausse de leur nombre a impliqué un recrutement élargi, nécessitant une formation plus longue.
 
-##### • Simplifier le recouvrement et la gestion fiscale
+##### Simplifier le recouvrement et la gestion fiscale
 
 En 2022, le service « Gérer mes biens immobiliers » s’est enrichi d’une nouvelle fonctionnalité : le parcours déclaratif. Il permettra aux propriétaires de réaliser à compter de 2023, à partir de leur espace sécurisé, leur déclaration foncière sans se déplacer.
 
@@ -1867,9 +1867,7 @@ L’écart en emplois entre la réalisation et la LFI 2022 (après transferts en
 
 Entre 2021 et 2022, l’évolution de la consommation d’emplois à périmètre constant est de -1 683 ETPT contre une prévision initiale de -1 439 ETPT et traduit :
 
-- l’évolution de la consommation du plafond d’emplois corrigé des transferts en gestion entre 2021 et 2022
-
-(-2 199 ETPT) ;
+- l’évolution de la consommation du plafond d’emplois corrigé des transferts en gestion entre 2021 et 2022 (-2 199 ETPT) ;
 
 - la neutralisation de l’effet des mesures de transfert actées en LFI 2022 (-151 ETPT) ;
 
@@ -1993,21 +1991,21 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Le programme comprend 93 025 ETPT :
 
-— L’action n° 01 « Fiscalité des grandes entreprises » comporte 1 273 ETPT qui correspondent à 1,37 % de l’ensemble des ETPT du programme.
+- L’action n° 01 « Fiscalité des grandes entreprises » comporte 1 273 ETPT qui correspondent à 1,37 % de l’ensemble des ETPT du programme.
 
-— L’action n° 02 « Fiscalité des PME » comporte 18 740 ETPT qui correspondent à 20,15 % de l’ensemble des ETPT du programme.
+- L’action n° 02 « Fiscalité des PME » comporte 18 740 ETPT qui correspondent à 20,15 % de l’ensemble des ETPT du programme.
 
-— L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 29 252 ETPT qui correspondent à 31,43 % de l’ensemble des ETPT du programme.
+- L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 29 252 ETPT qui correspondent à 31,43 % de l’ensemble des ETPT du programme.
 
-— L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 11 253 ETPT qui correspondent à 12,10 % de l’ensemble des ETPT du programme.
+- L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 11 253 ETPT qui correspondent à 12,10 % de l’ensemble des ETPT du programme.
 
-— L’action n° 06 « Gestion des pensions » comporte 1 097 ETPT qui correspondent à 1,18 % de l’ensemble des ETPT du programme.
+- L’action n° 06 « Gestion des pensions » comporte 1 097 ETPT qui correspondent à 1,18 % de l’ensemble des ETPT du programme.
 
-— L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 922 ETPT qui correspondent à 19,27 % de l’ensemble des ETPT du programme.
+- L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 922 ETPT qui correspondent à 19,27 % de l’ensemble des ETPT du programme.
 
-— L’action n° 08 « Gestion des fonds déposés » comporte 826 ETPT qui correspondent à 0,89 % de l’ensemble des ETPT du programme.
+- L’action n° 08 « Gestion des fonds déposés » comporte 826 ETPT qui correspondent à 0,89 % de l’ensemble des ETPT du programme.
 
-— L’action n° 09 « Soutien » comporte 12 464 ETPT qui correspondent à 13,40 % de l’ensemble des ETPT du programme.
+- L’action n° 09 « Soutien » comporte 12 464 ETPT qui correspondent à 13,40 % de l’ensemble des ETPT du programme.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 Justification au premier euro PLR 2022 -->
@@ -2047,13 +2045,13 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps pl
 
 ##### Descriptifs des grandes catégories d’effectifs de gestionnaires :
 
-— Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires.
+- Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires.
 
-— Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
+- Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
 
-— Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
+- Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
 
-— Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
+- Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2022 Gestion fiscale et financière de l'État et du secteur public local Justification au premier euro Programme n° 156 51 -->
@@ -2062,11 +2060,11 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps pl
 
 Le périmètre retenu intègre :
 
-— les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ;
+- les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ;
 
-— les contractuels ;
+- les contractuels ;
 
-— les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
+- les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
 
 - agents MAD sortants ;
 
@@ -2748,11 +2746,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 394 929 218 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4073,7 +4067,7 @@ Le programme a poursuivi de nombreux chantiers de modernisation et de transforma
 
 ##### Une action interministérielle au cœur de la modernisation financière de l’État
 
-##### • La mise à disposition de systèmes d’information supports de la transformation
+- La mise à disposition de systèmes d’information supports de la transformation
 
 Le renforcement des moyens alloués à l’AIFE a permis notamment :
 
@@ -4081,7 +4075,7 @@ Le renforcement des moyens alloués à l’AIFE a permis notamment :
 
 - de poursuivre le chantier de transformation numérique de la commande publique (TNCP) qui vise à dématérialiser totalement la chaîne de la commande publique. Ce projet facilite l’émergence d’une nouvelle économie des marchés publics, entièrement numérique et capitalisant sur la donnée, ce qui est de nature à sécuriser les procédures et les achats.
 
-##### • Une activité toujours soutenue en matière de contrôle, de lutte contre la fraude financière et de promotion de la conformité
+- Une activité toujours soutenue en matière de contrôle, de lutte contre la fraude financière et de promotion de la conformité
 
 En 2022, TRACFIN a fixé sa nouvelle trajectoire pour la période 2023-2025 dans son projet TRAC25. Il succède ainsi au projet de service 2021-2023 et vise à mieux adapter l’organisation du service à de nouveaux enjeux :
 
@@ -4099,7 +4093,7 @@ Sur le plan opérationnel, en 2022, TRACFIN s’est particulièrement impliqué�
 
 En 2022, l’AFA a poursuivi la mise en œuvre de son action de conseil aux acteurs publics et économiques et de contrôle de la qualité et de l’efficacité des dispositifs anticorruption. Elle a ainsi engagé 36 nouveaux contrôles, dont certains se poursuivront en 2023, portant à 198 le nombre total de contrôles ouverts depuis sa création (129 contrôles d’acteurs économiques, dont 8 en exécution d’une mesure judiciaire, 69 contrôles d’acteurs publics et associatifs). Elle a également pris part à la préparation du plan national pluriannuel de lutte contre la corruption 2023-2025, ainsi qu’à la préparation des évaluations de la France par les différentes organisations internationales (OCDE, groupe d’action financière, etc.) et au suivi de leurs recommandations.
 
-##### • La qualité de l’information financière a été rehaussée, notamment grâce à une amélioration de sa lisibilité
+- La qualité de l’information financière a été rehaussée, notamment grâce à une amélioration de sa lisibilité
 
 La direction du budget a entrepris plusieurs actions visant à disposer d’une meilleure information financière :
 
@@ -4114,7 +4108,7 @@ La direction du budget a entrepris plusieurs actions visant à disposer d’une 
 
 ##### La coordination des chantiers de modernisation internes aux MEF
 
-##### • L’amélioration des conditions d’emploi des personnels
+##### L’amélioration des conditions d’emploi des personnels
 
 La mise en œuvre de la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique, s’est poursuivie en 2022 et a été déclinée au niveau ministériel autour des axes de réforme suivants :
 
@@ -4144,14 +4138,14 @@ La mise en œuvre de la loi n° 2019-828 du 6 août 2019 de transformation de
 
 Portée par le Secrétariat général, la réforme de l’action sociale ministérielle s’est traduite en 2022 par la réorganisation du réseau de l’action sociale avec l’installation des services régionaux de l’action sociale et, pour le volet prestations, par la mise en place de la nouvelle offre de vacances loisirs et l’évolution du dispositif d’aide à la parentalité. Dans ce contexte, on peut noter le maintien à haut niveau des indicateurs de résultats associés, avec près de 3/4 des agents des MEF ayant accès à une solution de restauration collective et un soutien toujours aussi important apporté aux agents les plus modestes (90 % des logements sociaux réservés et 51 % des prestations de vacances-enfants).
 
-##### • Le fonds de transformation ministériel (FTM) assure un rôle essentiel dans la promotion de l’innovation et la modernisation des outils de travail des agents du MEFSIN
+- Le fonds de transformation ministériel (FTM) assure un rôle essentiel dans la promotion de l’innovation et la modernisation des outils de travail des agents du MEFSIN
 
 Le FTM, piloté par le Secrétariat général, est dédié à l’accompagnement financier des projets de modernisation et d’innovation numérique des directions. Depuis son démarrage en 2018, ce fonds a permis le lancement de plus de 200 projets (dont 63 projets en 2022), pour un montant moyen de 360 k€. La mise en œuvre de ces projets s’est poursuivie en 2022, en cohérence avec les objectifs numériques du MEFSIN : accompagnement des start-ups d’État, politique de la donnée et usages avancés du big data, mise en œuvre de l’intelligence artificielle et du RPA (robotic process automation) pour l’automatisation des tâches répétitives, évolution vers le cloud computing, dématérialisation des procédures et modalités de travail innovantes des services. Coup de pouce essentiel au lancement de ces projets, le FTM a été pérennisé dans le cadre du budget quinquennal 2023-2027 avec une dotation annuelle de 10 M€.
 
 <!-- p. 99 -->
 <!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Bilan stratégique Programme n° 218 99 -->
 
-##### • La poursuite de la modernisation des fonctions support dans un objectif de plus grande efficacité des services
+- La poursuite de la modernisation des fonctions support dans un objectif de plus grande efficacité des services
 
 Les services et directions du programme 218 s’inscrivent dans la dynamique interministérielle de réforme de la politique des achats portée par la DAE, qui a poursuivi, en lien avec la DB et la direction interministérielle de transformation publique, la conduite du plan achat de l’État, projet gouvernemental qui vise comme objectif majeur de renforcer la fonction achat au sein de l’administration. En 2022, ont été poursuivies les actions de transformation de la fonction achat, en termes de stratégie, de processus et d’organisation, conformément à l’ambition du plan achat de l’État conduit par la DAE.
 
@@ -5734,11 +5728,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 133 154 887 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6445,32 +6435,32 @@ DÉPENSES DE PROJETS ET ÉVOLUTIONS : 31,4 M€ EN AE ET 31,1 M€ EN CP
 
 Les principales évolutions entre la prévision et l’exécution concernent les lignes suivantes :
 
-##### • Dématérialisation
+##### Dématérialisation
 
 Le portail de services a été déployé en 2022. Les AE ont été engagées sur 2021 et les CP consommées en 2022 compte tenu des modalités de réalisation des prestations.
 
 Les difficultés techniques rencontrées dans la mise à disposition du service ont conduit à revoir à la baisse les évolutions prévues pour concentrer les efforts sur la qualité et la stabilité du nouveau du service, ce qui explique un niveau d’engagement inférieur aux prévisions sur l’exercice.
 
-##### • Évolutions métier et réglementaires
+##### Évolutions métier et réglementaires
 
 La consommation, supérieure aux prévisions, traduit un niveau d’évolution plus soutenu que prévu et la finalisation de l’interface FIORI permettant d’améliorer l’expérience utilisateurs sur le module «  Gestion des actifs (RE-FX) » à destination de la direction de l’immobilier de l’État.
 
-##### • Gestion des déplacements temporaires des agents de l’État
+##### Gestion des déplacements temporaires des agents de l’État
 
 La mise en production des dernières évolutions de la nouvelle version de la solution «  chorus déplacements temporaires » incluant les fonctionnalités de gestion des indemnités de changement de résidence a été réalisée. Sur les CP, la réalisation supérieure aux prévisions s’explique par une prise en charge en 2022 des droits d’usage 2021.
 
-##### • Décisionnel
+##### Décisionnel
 
 Les AE sont en retrait par rapport aux prévisions. Le projet SAP Analytics Cloud prévu en 2022 n’a en effet pas été réalisé du fait d’un prototype (POC) non concluant.
 
-##### • SI marché et Plan de de transformation numérique de la commande publique
+- SI marché et Plan de de transformation numérique de la commande publique
 
 Les difficultés rencontrées sur les travaux de stabilisation de la plateforme PLACE en 2021 avaient conduit à décaler sur 2022 un nombre important d’évolutions majeures concernant le SI marché et les services prévus dans le cadre de la transformation numérique de la commande publique (TNCP). Celles-ci n’ont pu être intégralement réalisées en 2022, compte tenu notamment de la nécessité de stabiliser le socle technique. Même si les services n’ont pu être ouverts sur l’exercice, les travaux de conception se sont poursuivis tout au long de l’année sur les différents chantiers, notamment pour pouvoir finaliser en 2023 la mise en œuvre des formulaires d’avis de publicité ainsi que des services de passation et de dépôt des offres. La consommation en AE et en CP a été au regard de ces éléments inférieure aux prévisions.
 
 <!-- p. 149 -->
 <!-- entete-page: PLR 2022 Conduite et pilotage des politiques économiques et financières Justification au premier euro Programme n° 218 149 -->
 
-##### • Travaux techniques requis
+##### Travaux techniques requis
 
 Cette rubrique recouvre les travaux liés à la migration de Chorus vers S/4HANA, qui ont été réalisés conformément au planning prévisionnel. Ils ont concerné les opérations techniques (préparation et construction des environnements de développement et de recette) et applicatives (prise en compte des besoins dans le cadre des ateliers ministériels d’élaboration du parcours utilisateurs). Le projet a ainsi démarré, dans ses différentes dimensions, avec toutes les parties prenantes : équipes techniques et applicatives de l’AIFE, prestataires en charge de la réalisation du projet, et les ministères. La fin de l’année 2022 a été consacrée aux travaux de cadrage du projet, à la conception des applications Fiori, et à la migration du premier palier Chorus (environnement de développement). La mise en production de la solution S/4HANA est planifiée début mai 2024 pour une ouverture aux utilisateurs prévue mi-mai.
 
@@ -8189,11 +8179,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 148 235 844 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

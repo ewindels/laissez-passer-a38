@@ -1171,9 +1171,7 @@ Elles comprennent :
 
 - la poursuite de la politique de revalorisation des régimes indemnitaires afin de garantir l’attractivité du ministère de l’intérieur (3,99 M€) ;
 
-- la revalorisation des rémunérations des hauts-fonctionnaires en application du plan de rattrapage initié en 2008
-
-(0,71 M€).
+- la revalorisation des rémunérations des hauts-fonctionnaires en application du plan de rattrapage initié en 2008 (0,71 M€).
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
@@ -2292,9 +2290,7 @@ Les 41 ETPT de la Commission nationale des comptes de campagne et des financemen
 
 - Les collaborateurs permanents sont :
 
-- des agents titulaires de la fonction publique d’État détachés sur contrat, - des agents contractuels (CDD de 1 à 3 ans et CDI). La commission compte parmi ses effectifs permanents (34 agents permanents) un fort pourcentage de cadres A
-
-(60%).
+- des agents titulaires de la fonction publique d’État détachés sur contrat, - des agents contractuels (CDD de 1 à 3 ans et CDI). La commission compte parmi ses effectifs permanents (34 agents permanents) un fort pourcentage de cadres A (60%).
 
 - Les collaborateurs occasionnels sont recrutés par voie de contrat à durée déterminée (contrat de 1 à 5 mois).
 
@@ -3369,21 +3365,7 @@ CPPI (hors vacataires)
 
 0
 
-- de
-
-de 26
-
-de 31
-
-de 36
-
-de 41
-
-de 46
-
-de 51
-
-de 56
+- de de 26 de 31 de 36 de 41 de 46 de 51 de 56
 
 + de
 
@@ -3444,21 +3426,7 @@ ans
 
 0
 
-- de
-
-de 26
-
-de 31
-
-de 36
-
-de 41
-
-de 46
-
-de 51
-
-de 56
+- de de 26 de 31 de 36 de 41 de 46 de 51 de 56
 
 + de
 
@@ -3873,9 +3841,7 @@ Pour l’essentiel, ces crédits sont destinés à assurer le maintien en condit
 
 - le fonctionnement du réseau général de données (RGT) au moyen de liaisons louées d’un coût de 11 M€ ;
 
-- la maintenance, le renouvellement et l’équipement à neuf pour les nouveaux sites en commutateurs téléphoniques
-
-(PABX) : 8 M€ ;
+- la maintenance, le renouvellement et l’équipement à neuf pour les nouveaux sites en commutateurs téléphoniques (PABX) : 8 M€ ;
 
 - les opérations de câblage : 5,3 M€.
 
@@ -4335,13 +4301,9 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » est à 
 
 \2. un déversement de crédits immobiliers et/ou de fonctionnement provenant de l’action 5 vers les 5 missions précitées :
 
-- la mission « Administration générale et territoriale de l’État » : programmes 307 (action 1 à 4) et 232
+- la mission « Administration générale et territoriale de l’État » : programmes 307 (action 1 à 4) et 232 (actions 2) ;
 
-(actions 2) ;
-
-- la mission « Sécurité civile » : programmes 161 précité (actions 1 à 4) et 128 « Coordination des moyens
-
-de secours » (actions 1 et 2) ;
+- la mission « Sécurité civile » : programmes 161 précité (actions 1 à 4) et 128 « Coordination des moyens de secours » (actions 1 et 2) ;
 
 - la mission « Relations avec les collectivités territoriales » : programme 122 (action 2) ;
 

@@ -835,7 +835,11 @@ Deux annulations sont intervenues au cours de l’exercice 2015 concernant le pr
 
 Le décret n° 2015-639 du 9 juin 2015 portant annulation de crédits a annulé 12 M€ en CP. Cette annulation en CP a été répartie comme suit :
 
-– 3 M€ sur la « dotation d’équipement des territoires ruraux » ; – 2,5 M€ sur la « dotation politique de la ville » ; – 5,9 M€ sur la « dotation globale d’équipement des départements » ; – 0,54 M€ sur la « dotation titres sécurisés » ; – 37 074 € sur la « DGD collectivité territoriale de Corse ».
+- 3 M€ sur la « dotation d’équipement des territoires ruraux » ;
+- 2,5 M€ sur la « dotation politique de la ville » ;
+- 5,9 M€ sur la « dotation globale d’équipement des départements » ;
+- 0,54 M€ sur la « dotation titres sécurisés » ;
+- 37 074 € sur la « DGD collectivité territoriale de Corse ».
 
 Le décret n° 2015-1467 portant transfert de crédits du 10 novembre 2015 a transféré 5 M€ en AE et 16,8 M€ en CP du programme 119, sous-action DGD « concours des services communaux d’hygiène et de santé » vers le programme 122. Ce transfert a été rendu nécessaire par l’importance et l’urgence des besoins au titre des calamités publiques et de la sous-action « aides aux communes pour restructuration défense » en raison de la multiplication d’événements climatiques au cours des deux dernières années.
 
@@ -1190,11 +1194,13 @@ DÉPENSES D’INTERVENTION
 
 Le montant total des crédits inscrits sur cette action en loi de finances 2015 s’élève à 265,3 M€ en AE et en CP. Ces crédits ont été majorés en cours de gestion à hauteur de :
 
-– 1,26 M€ en AE et CP au titre de crédits ouverts tardivement en 2014 en LFR de fin d’année et reportés sur 2015 ; – 0,5 M€ en AE et en CP ouverts en loi de finances rectificative du 29 décembre 2015.
+- 1,26 M€ en AE et CP au titre de crédits ouverts tardivement en 2014 en LFR de fin d’année et reportés sur 2015 ;
+- 0,5 M€ en AE et en CP ouverts en loi de finances rectificative du 29 décembre 2015.
 
 Au total, 267 M€ en AE et CP ont ainsi été ouverts en 2015 sur l’action 4 du programme 119. Ces crédits ont été répartis entre les lignes de cette action de la façon suivante :
 
-– 265,6 M€ en AE et en CP ont été ouverts au titre de la DGD des départements (sous-action 01) ; – 1,5 M€ en AE et en CP ont été ouverts au titre de la DGD fluviale de la Guyane (sous-action 01).
+- 265,6 M€ en AE et en CP ont été ouverts au titre de la DGD des départements (sous-action 01) ;
+- 1,5 M€ en AE et en CP ont été ouverts au titre de la DGD fluviale de la Guyane (sous-action 01).
 
 ### DOTATION GÉNÉRALE DE DÉCENTRALISATION (DGD) DE DROIT COMMUN DES DÉPARTEMENTS
 
@@ -1236,7 +1242,9 @@ DÉPENSES D’INTERVENTION
 
 Au total, 992,5 M€ en AE et CP ont été inscrits en loi de finances pour 2015. Ils ont été abondés par des crédits ouverts en loi de finances rectificative de fin d’année en 2014 et reportés en 2015, à hauteur de 1,32 M€ en AE et en CP. 0,04 M€ de CP ont, en outre, été annulés sur cette action dans le cadre du décret d’annulation du 9 juin 2015. En fin d’exercice 2015, 1,07 M€ d’AE et de CP ont été ouverts tardivement en loi de finances rectificative sur cette action. Les crédits ouverts au titre de l’action 5 ont ainsi été portés à 994,9 M€ en AE et en CP, dont la répartition entre les trois sous-action se fait comme suit :
 
-– 589,9 M€ en AE et en CP au titre de la DGD des régions de droit commun ; – 276,9 M€ en AE et en CP au titre de la DGD de la collectivité territoriale de Corse ; – 128,1 M€ en AE et en CP au titre de la DGD STIF.
+- 589,9 M€ en AE et en CP au titre de la DGD des régions de droit commun ;
+- 276,9 M€ en AE et en CP au titre de la DGD de la collectivité territoriale de Corse ;
+- 128,1 M€ en AE et en CP au titre de la DGD STIF.
 
 La consommation 2015 s’est élevée à 993,79 M€ en AE et CP, soit la totalité des crédits disponibles, hors crédits ouverts en loi de finances rectificative du 29 décembre 2015, qui seront reportés sur 2016.
 
@@ -1244,9 +1252,9 @@ La consommation 2015 s’est élevée à 993,79 M€ en AE et CP, soit la totali
 
 Le montant des crédits inscrits au titre de la DGD des régions en loi de finances initiale pour 2015 s’est élevé à 587,5 M€ en AE et en CP. Ce montant a été abondé en cours de gestion par les mouvements suivants :
 
-– 1,3 M€ en AE et CP de la DGD de droit commun de crédits ouverts tardivement en loi de finances rectificative du 29 décembre 2014 et reportés sur 2015, afin de procéder à des ajustements de compensations financières allouées aux régions au titre de compétences transférées et qui ne sont pas financées par l’affectation d’une fraction de taxe intérieure de consommation sur les produits énergétiques ;
+- 1,3 M€ en AE et CP de la DGD de droit commun de crédits ouverts tardivement en loi de finances rectificative du 29 décembre 2014 et reportés sur 2015, afin de procéder à des ajustements de compensations financières allouées aux régions au titre de compétences transférées et qui ne sont pas financées par l’affectation d’une fraction de taxe intérieure de consommation sur les produits énergétiques ;
 
-– 1,05 M€ en AE et en CP a été ouvert par la loi de finances rectificative du 29 décembre 2015 pour la DGD de droit commun des régions, correspondant à l’ajustement des compensations allouées aux régions d’outre-mer au titre de la réforme du diplôme d’État infirmier, des transferts de compétences résultant de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et, à titre complémentaire, du transfert des services des parcs de l’équipement.
+- 1,05 M€ en AE et en CP a été ouvert par la loi de finances rectificative du 29 décembre 2015 pour la DGD de droit commun des régions, correspondant à l’ajustement des compensations allouées aux régions d’outre-mer au titre de la réforme du diplôme d’État infirmier, des transferts de compétences résultant de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et, à titre complémentaire, du transfert des services des parcs de l’équipement.
 
 Au total, le montant des crédits ouverts en 2015 s’est élevé à 589,87 M€ en AE et en CP. Au 31 décembre 2015, le montant des crédits disponibles s’élève à 1,05 M€ en AE et en CP, ce qui correspond aux crédits ouverts par la  loi de finances rectificative pour 2015 et qui ont fait l’objet d’une demande de report sur 2015.
 
@@ -2083,9 +2091,7 @@ Précisions méthodologiques
 
 Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode de calcul :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées, au numérateur, les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 

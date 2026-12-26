@@ -483,7 +483,7 @@ PERSPECTIVES
 
 EN CHIFFRES
 
-→  Développer des solutions pour
+- Développer des solutions pour
 
 700 copropriétés conseillées depuis le début du dispositif 300 copropriétés accompagnées en 2024
 
@@ -491,13 +491,9 @@ EN CHIFFRES
 
 les petites copropriétés.
 
-→  Étendre le réseau d’entreprises
+- Étendre le réseau d’entreprises partenaires.
 
-partenaires.
-
-→ Créer des fiches pratiques
-
-pour favoriser la réplicabilité et la projection des futurs projets : adaptation au changement climatique, estimation des coûts.
+- Créer des fiches pratiques pour favoriser la réplicabilité et la projection des futurs projets : adaptation au changement climatique, estimation des coûts.
 
 <!-- p. 29 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 2 -->
@@ -566,19 +562,13 @@ RÉSULTATS
 
 Respect des contraintes patrimoniales : réalisation d’une fiche d’intégration paysagère et patrimoniale en lien avec les Architectes des bâtiments de France (ABF).
 
-→  Un centre-ville plus accueillant
+- Un centre-ville plus accueillant et attractif pour les habitants et les visiteurs.
 
-et attractif pour les habitants et les visiteurs.
-
-→  Grâce au programme Action Cœur
-
-de Ville : 101 logements réhabilités sur le centre ancien de Foix, dont 46 logements en sortie de vacance.
+- Grâce au programme Action Cœur de Ville : 101 logements réhabilités sur le centre ancien de Foix, dont 46 logements en sortie de vacance.
 
 Réalisation d’études pré-opérationnelles : mobilisation du cabinet Urbanis dès 2016 pour l'identification des îlots, puis en tant qu’AMO pour mener à bien le projet.
 
-→  2 autres opérations similaires en cours
-
-sur Foix, rue du Rival (12 logements) et Cours Gabriel Fauré (9 logements).
+- 2 autres opérations similaires en cours sur Foix, rue du Rival (12 logements) et Cours Gabriel Fauré (9 logements).
 
 Préservation de l’activité économique : chantier interrompu de fin mai à début octobre entre 2020 et 2022.
 
@@ -607,19 +597,15 @@ PERSPECTIVES
 
 EN CHIFFRES
 
-→  Poursuite de la procédure Plein Ciel,
+- Poursuite de la procédure Plein Ciel,
 
 1  911  380 € d’engagement Anah depuis 2018 dont 1,5 M € de subventions travaux et 411 380 € de subventions en ingénierie
 
 dépôt du dossier de DUP au printemps 2025.
 
-→  Poursuite de la stratégie de
+- Poursuite de la stratégie de redressement des copropriétés Les Peupliers-Camus.
 
-redressement des copropriétés Les Peupliers-Camus.
-
-→  Restitution de l'étude de calibrage
-
-de la copropriété Delacroix en mai / juin 2025.
+- Restitution de l'étude de calibrage de la copropriété Delacroix en mai / juin 2025.
 
 <!-- p. 37 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2024 37 -->
@@ -771,21 +757,15 @@ France services : l’atout proximité
 
 Depuis son lancement, le partenariat avec France services a permis de répondre aux attentes des usagers, notamment ceux les plus éloignés du numérique et de l’administration. En 2024, l’analyse des données a permis d’objectiver l’impact de ce partenariat :
 
-→ 25 % des usagers se rendent
-
-dans un espace France services pour s’informer sur la rénovation énergétique.
+- 25 % des usagers se rendent dans un espace France services pour s’informer sur la rénovation énergétique.
 
 ## «
 
 Pour relever les défis qui nous sont confiés, nous devons mobiliser le réseau, animer l’écosystème, consolider la confiance et renforcer les relations avec les professionnels. »
 
-→ 10 % sont ensuite orientés
+- 10 % sont ensuite orientés vers un Espace conseil France Rénov’ pour un rendez-vous approfondi.
 
-vers un Espace conseil France Rénov’ pour un rendez-vous approfondi.
-
-→ 60 % sollicitent un appui
-
-pour le dépôt de dossier ou le paiement du solde.
+- 60 % sollicitent un appui pour le dépôt de dossier ou le paiement du solde.
 
 Alé Sall directeur du programme France Rénov’ à l’Anah
 
@@ -908,13 +888,13 @@ PERSPECTIVES
 
 EN CHIFFRES +1  000 habitants en 5 ans, une attractivité renouvelée
 
-→  Réhabilitation
+- Réhabilitation
 
 262 logements rénovés en 2024 grâce à l'Anah dans le cadre d’Action Cœur de Ville
 
 de 7 îlots dans le cadre du programme Action Cœur de Ville.
 
-→ Création
+- Création
 
 « Ce projet répond exactement
 
@@ -922,9 +902,7 @@ d’un comité mal-logement.
 
 aux enjeux de la rénovation du cœur de ville : agir sur l’habitat en restaurant des bâtiments vacants en mauvais état pour en faire des logements neufs mais aussi pour dynamiser le commerce. »
 
-→  Rénovation des
-
-espaces publics et du patrimoine.
+- Rénovation des espaces publics et du patrimoine.
 
 Sébastien Eugène  maire et président de l'agglomération
 
@@ -1003,13 +981,11 @@ Le 16 octobre 2024, l’Anah a lancé la première émission de radio France Ré
 
 LES 3 PILIERS DE LA MOBILISATION DES PROFESSIONNELS
 
-→  Partager avec
+- Partager avec
 
-→  Accroître la
+- Accroître la
 
-→  Accompagner
-
-les filières pros les objectifs politiques et stratégiques.
+- Accompagner les filières pros les objectifs politiques et stratégiques.
 
 pédagogie des professionnels dans le recours aux aides.
 
@@ -1048,19 +1024,17 @@ Réseau Actimmo13 : un réseau de plus de 240 partenaires qui renvoient vers Fra
 
 PERSPECTIVES
 
-→ Maintenir la dynamique sur les copropriétés :
+- Maintenir la dynamique sur les copropriétés :
 
 +120 % de projets en copropriété en 2024, une dynamique amenée à se poursuivre avec de nouveaux projets entrants.
 
 Comité technique France Rénov’ : réunion des professionnels pour discuter des orientations locales du service public.
 
-→ Poursuivre la formation des conseillers
+- Poursuivre la formation des conseillers
 
 France Rénov’ à la mobilisation des pros de l’immobilier.
 
-→ Intensifier les formations dans les agences
-
-bancaires et immobilières à destination des pros (46 formations en 2024).
+- Intensifier les formations dans les agences bancaires et immobilières à destination des pros (46 formations en 2024).
 
 [^3]: 3 325 participants
 

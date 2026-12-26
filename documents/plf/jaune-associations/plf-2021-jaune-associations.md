@@ -335,7 +335,9 @@ Le programme 169 porte les subventions de fonctionnement des associations d’an
 
 Le programme 144 « Environnement et prospective de la politique de défense » a vocation à éclairer la ministre des armées sur l’environnement international au présent et à l’avenir, afin d’élaborer et de conduire la politique de défense de la France. Cette action est menée par des politiques :
 
-• d’aide à la publication sous la forme de subventions dans le domaine de la stratégie et des questions internationales, dans le but d’accroître le rayonnement de la pensée stratégique française ; • de soutien, en subventionnant des actions en faveur des PME-PMI stratégiques pour la défense. Ces actions ont été lancées notamment dans le cadre de partenariats avec les organisations professionnelles, les acteurs locaux du développement économique ou des associations représentatives de PME technologiques ; • de soutien, au moyen de subventions d’études à des fondations reconnues d’utilité publique, pour des travaux portant sur l’entretien de la pensée stratégique de défense dans le domaine de l’armement, des technologies et de la base industrielle et technologique de défense (BITD).
+- d’aide à la publication sous la forme de subventions dans le domaine de la stratégie et des questions internationales, dans le but d’accroître le rayonnement de la pensée stratégique française ;
+- de soutien, en subventionnant des actions en faveur des PME-PMI stratégiques pour la défense. Ces actions ont été lancées notamment dans le cadre de partenariats avec les organisations professionnelles, les acteurs locaux du développement économique ou des associations représentatives de PME technologiques ;
+- de soutien, au moyen de subventions d’études à des fondations reconnues d’utilité publique, pour des travaux portant sur l’entretien de la pensée stratégique de défense dans le domaine de l’armement, des technologies et de la base industrielle et technologique de défense (BITD).
 
 En 2019, 43 subventions ont été versées pour un montant total de 3,4 M€.
 
@@ -377,7 +379,10 @@ LES PERSPECTIVES ET LES PROPOSITIONS
 
 Dans le cadre de la gestion des crédits d’intervention « spécifiques », regroupés sur le programme 147, et pour faciliter l’octroi de subvention, un nouveau portail des aides Dauphin a été mis en ligne dès la campagne 2019, avec 4 objectifs :
 
-• Simplifier le dépôt des 40 000 demandes annuelles de subvention par les 11 000 porteurs de projets : dépôt unique dématérialisé du dossier ; • Simplifier le suivi de la vie du dossier de demande de subvention : les allers-retours entre les 11 000 porteurs et le chef de projet, jusqu’à sa finalisation, la notification de l’état d’avancement du dossier ; • Co-instruire et dématérialiser le tour de table financier (avec un accès immédiat à l’ensemble des dossiers déposés grâce à un moteur de recherche performant) ; • Sécuriser la programmation d’un projet par les financeurs (visibilité, transparence, gestion efficiente des fonds publics, traçabilité).
+- Simplifier le dépôt des 40 000 demandes annuelles de subvention par les 11 000 porteurs de projets : dépôt unique dématérialisé du dossier ;
+- Simplifier le suivi de la vie du dossier de demande de subvention : les allers-retours entre les 11 000 porteurs et le chef de projet, jusqu’à sa finalisation, la notification de l’état d’avancement du dossier ;
+- Co-instruire et dématérialiser le tour de table financier (avec un accès immédiat à l’ensemble des dossiers déposés grâce à un moteur de recherche performant) ;
+- Sécuriser la programmation d’un projet par les financeurs (visibilité, transparence, gestion efficiente des fonds publics, traçabilité).
 
 Ce portail Dauphin est composé d’un espace « usagers » pour chaque porteur de projet, et d’un espace « agents » dédié aux services déconcentrés de l’État, collectivités territoriales, caisses d’allocations familiales, etc. Cet outil propose un module de co-instruction et de programmation partagée avec l’ensemble des financeurs des contrats de ville.
 
@@ -395,9 +400,9 @@ Il est rappelé qu’en 2012, le choix a été fait de ramener les postes de 7 3
 
 Dans le cadre de la mobilisation nationale pour les quartiers, la feuille de route du 18 juillet 2018 remplace le soutien aux acteurs de terrain apporté par le programme 147, notamment à la vie associative grâce :
 
-• Au doublement du nombre de postes FONJEP de coordonnateurs associatifs dans les quartiers prioritaires dès 2019 (1 520 postes contre 760 aujourd’hui), afin de soutenir l’emploi associatif et contribuer à la consolidation des interventions au plus près des habitants ; en outre, le soutien à ces postes dans les quartiers sera revalorisé à hauteur de 7 000 € par an ;
+- Au doublement du nombre de postes FONJEP de coordonnateurs associatifs dans les quartiers prioritaires dès 2019 (1 520 postes contre 760 aujourd’hui), afin de soutenir l’emploi associatif et contribuer à la consolidation des interventions au plus près des habitants ; en outre, le soutien à ces postes dans les quartiers sera revalorisé à hauteur de 7 000 € par an ;
 
-• À l’attribution de 15 M€ supplémentaires aux associations nationales les plus structurantes qui permettront de mobiliser celles qui sont implantées dans les quartiers, afin qu’elles amplifient et déploient davantage leurs actions. Les associations de proximité implantées dans ces mêmes quartiers seront également confortées grâce à des partenariats sous forme de conventions pluriannuelles d’objectifs (CPO) sécurisant leurs financements.
+- À l’attribution de 15 M€ supplémentaires aux associations nationales les plus structurantes qui permettront de mobiliser celles qui sont implantées dans les quartiers, afin qu’elles amplifient et déploient davantage leurs actions. Les associations de proximité implantées dans ces mêmes quartiers seront également confortées grâce à des partenariats sous forme de conventions pluriannuelles d’objectifs (CPO) sécurisant leurs financements.
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2021 -->
@@ -408,7 +413,9 @@ La création de postes d’adultes-relais est destinée à améliorer les relati
 
 L’enquête que réalisait annuellement le CGET, désormais intégré au sein de l’agence nationale de la cohésion des territoires (ANCT) créée au 1er janvier 200, auprès des structures employeuses d’adultes-relais montre la prédominance du secteur associatif (77 %), suivi par celui des collectivités (15 %). Les employeurs des adultes -relais sont principalement des structures de taille modeste :
 
-• 50 % de ces organismes comptent moins de 10 salariés et plus particulièrement des associations (60 %) ; • 91 % ont au moins un bénévole (23 bénévoles en moyenne) ; • 48 % appartiennent à un réseau national, et en particulier à la fédération des centres sociaux (25 %).
+- 50 % de ces organismes comptent moins de 10 salariés et plus particulièrement des associations (60 %) ;
+- 91 % ont au moins un bénévole (23 bénévoles en moyenne) ;
+- 48 % appartiennent à un réseau national, et en particulier à la fédération des centres sociaux (25 %).
 
 Dans un rapport  de novembre 2016, la commission des finances du Sénat met en évidence l’intérêt et l’efficacité du dispositif, particulièrement sur le plan de la cohésion sociale qui est au cœur de nos préoccupations pour les quartiers de la politique de la ville. Elle propose notamment de maintenir un montant significatif d’aide pour préserver l’attractivité du dispositif pour les employeurs et de garantir aux adultes-relais un vrai parcours de formation.
 
@@ -418,7 +425,8 @@ Le programme 112 « Impulsion et coordination de la politique d’aménagement d
 
 Il se caractérise par une forte dimension interministérielle tant dans les réflexions préparatoires que dans la nature des actions engagées. Il concourt, dans le cadre d’une vision nationale et dans une perspective de développement durable, à la réalisation de deux objectifs :
 
-• renforcer l’attractivité économique et la compétitivité des territoires ; • assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
+- renforcer l’attractivité économique et la compétitivité des territoires ;
+- assurer la cohésion et l’équilibre des territoires et favoriser leur développement.
 
 Depuis le 1er janvier 2020, le programme 112 est placé sous la responsabilité du directeur général des collectivités locales (DGCL) et géré par la nouvelle sous-direction de la cohésion et de l’aménagement du territoire (SDCAT). Pour mener à bien son action, la DGCL travaille étroitement avec l’Agence nationale de la cohésion des territoires (ANCT) et s’appuie, en région, sur les secrétaires généraux aux affaires régionales (SGAR) ainsi que sur les commissaires de massifs. Le soutien aux associations nationales pour le développement des territoires
 
@@ -433,7 +441,11 @@ Le programme 112 participe également à la politique de soutien aux association
 
 Le programme 177 subventionne des associations et fédérations œuvrant dans les domaines suivants :
 
-• Action sociale, • Hébergement d’urgence des demandeurs d’asile, • Accompagnement social réfugiés, • Conduite et animation politiques hébergement et inclusion sociale, • Ingénierie et outils de la gouvernance.
+- Action sociale,
+- Hébergement d’urgence des demandeurs d’asile,
+- Accompagnement social réfugiés,
+- Conduite et animation politiques hébergement et inclusion sociale,
+- Ingénierie et outils de la gouvernance.
 
 En 2019, la DGCS a subventionné 46 associations ou fédérations pour un montant total de 8,1 M€.
 
@@ -525,7 +537,9 @@ Pour le reste, les subventions versées relèvent principalement des domaines su
 
 Les subventions allouées par la DGAFP concernent tous les domaines d’activés du P148, à savoir :
 
-• l’action sociale interministérielle avec le financement des restaurants administratifs, la réservation de berceaux, le logement d’urgence. • La formation professionnelle, avec la réservation de salles pour l’organisation des concours d’accès aux IRA, le financement de divers organismes dispensant des formations, • La promotion du rôle de DRH de l’État en nouant des partenariats avec des organismes promouvant des démarches innovantes en matière de gestion des ressources humaines de formation professionnelle et d’amélioration des conditions de travail.
+- l’action sociale interministérielle avec le financement des restaurants administratifs, la réservation de berceaux, le logement d’urgence.
+- La formation professionnelle, avec la réservation de salles pour l’organisation des concours d’accès aux IRA, le financement de divers organismes dispensant des formations,
+- La promotion du rôle de DRH de l’État en nouant des partenariats avec des organismes promouvant des démarches innovantes en matière de gestion des ressources humaines de formation professionnelle et d’amélioration des conditions de travail.
 
 ## MINISTÈRE DE L’INTÉRIEUR
 
@@ -564,14 +578,14 @@ La politique de prévention conduite par la sécurité routière est marquée pa
 
 Les associations constituent un appui indispensable pour mener à bien les multiples missions qui incombent au ministère de la justice. Divers types d’associations sont ainsi appelés au soutien des politiques menées par le ministère : Programme 101 « Accès au droit et à la justice » : le service de l’accès au droit et à la justice et de l’aide aux victimes (SADJAV) finance deux types de dépenses d’intervention au bénéfice d’associations :
 
-• Des dépenses sur droits constatés (dépenses dites « de guichet »). Ce sont les rétributions des auxiliaires de justice pour les missions qu’ils ont effectuées au profit de justiciables bénéficiant de l’aide juridictionnelle, dans le cadre de la loi du 91-647 du 10 juillet 1991 sur l’aide juridique. Cela concerne, d’une part, 122 caisses des règlements judiciaires des avocats (CARPA), qui paient les avocats pour leurs missions d’aide
+- Des dépenses sur droits constatés (dépenses dites « de guichet »). Ce sont les rétributions des auxiliaires de justice pour les missions qu’ils ont effectuées au profit de justiciables bénéficiant de l’aide juridictionnelle, dans le cadre de la loi du 91-647 du 10 juillet 1991 sur l’aide juridique. Cela concerne, d’une part, 122 caisses des règlements judiciaires des avocats (CARPA), qui paient les avocats pour leurs missions d’aide
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT 25 -->
 
 ### juridictionnelle (380,6 M€) et, d’autre part, 246 associations diverses réalisant directement des prestations au titre de l’aide juridictionnelle (1,9 M€).
 
-• Des dépenses discrétionnaires dans le cadre soit de la commande publique soit de l’article 9-1 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations. En 2019, les versements (pour 99 % des subventions) ont concerné 49 associations au titre de l’aide juridictionnelle (2,1 M€), 11 associations au titre de l’accès au droit (0,1 M€) ; 209 associations au titre de l’aide aux victimes (26,4 M€) et 288 associations au titre de l’apaisement des différends familiaux (7,7 M€). Programme 107 « Administration pénitentiaire » : la direction de l’administration pénitentiaire (DAP) fait intervenir plusieurs associations menant des actions de maintien des liens familiaux, la lutte contre les addictions, de lutte contre l'indigence et de réinsertion mais aussi de préparation à la sortie. À ce titre, la DAP organise des réunions en présence de l’ensemble des associations en vue d’échanger sur différentes thématiques ou questionnements des associations. Par ailleurs, la DAP associe ces structures à différents groupes de travail (amélioration des relations des personnes détenues avec leur famille, lutte contre la pauvreté, développement de lieux d’hébergement, accompagnement des personnes bénéficiant d’un aménagement de peine pour raison médicale, statut des intervenants, modalités d’intervention du secteur associatif au sein des établissements pénitentiaires, etc.). Programme 166 « Justice judiciaire » : la direction des services judiciaires (DSJ) verse notamment des subventions au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France. Programme 182 « Protection judiciaire de la jeunesse » : la direction de la protection judiciaire de la jeunesse (DPJJ) contribue au soutien d’associations qui réalisent des actions visant à enrichir le contenu des mesures éducatives et favoriser l’éducation et/ou l’insertion des mineurs sous protection judiciaire, dans les domaines de la citoyenneté, du sport, de l’insertion, de la culture, de la santé, ou de la protection de l’enfance. L’éducation aux médias et à l’information ainsi que l’accès à la santé sont des domaines faisant l’objet d’une attention particulière du ministère de la justice. Programme 310 « Conduite et pilotage politique de la justice » : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen, via le versement de subventions, la commande de prestations et plus rarement le règlement des cotisations auprès des associations dont le ministère de la Justice est membre. En 2019, environ 488 associations ont bénéficié de versements de crédits pour un montant à hauteur de 15,8 M€, contre 12,9 M€ en 2018. Cette évolution de plus de 22 %, en 2019, est majoritairement imputable à l’activité logement de la Fondation d’Aguesseau, en effet, l’objectif était d’aménager des logements dans une logique de colocation.
+- Des dépenses discrétionnaires dans le cadre soit de la commande publique soit de l’article 9-1 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations. En 2019, les versements (pour 99 % des subventions) ont concerné 49 associations au titre de l’aide juridictionnelle (2,1 M€), 11 associations au titre de l’accès au droit (0,1 M€) ; 209 associations au titre de l’aide aux victimes (26,4 M€) et 288 associations au titre de l’apaisement des différends familiaux (7,7 M€). Programme 107 « Administration pénitentiaire » : la direction de l’administration pénitentiaire (DAP) fait intervenir plusieurs associations menant des actions de maintien des liens familiaux, la lutte contre les addictions, de lutte contre l'indigence et de réinsertion mais aussi de préparation à la sortie. À ce titre, la DAP organise des réunions en présence de l’ensemble des associations en vue d’échanger sur différentes thématiques ou questionnements des associations. Par ailleurs, la DAP associe ces structures à différents groupes de travail (amélioration des relations des personnes détenues avec leur famille, lutte contre la pauvreté, développement de lieux d’hébergement, accompagnement des personnes bénéficiant d’un aménagement de peine pour raison médicale, statut des intervenants, modalités d’intervention du secteur associatif au sein des établissements pénitentiaires, etc.). Programme 166 « Justice judiciaire » : la direction des services judiciaires (DSJ) verse notamment des subventions au Conseil national des barreaux (CNB) et à la Fédération des conciliateurs de France. Programme 182 « Protection judiciaire de la jeunesse » : la direction de la protection judiciaire de la jeunesse (DPJJ) contribue au soutien d’associations qui réalisent des actions visant à enrichir le contenu des mesures éducatives et favoriser l’éducation et/ou l’insertion des mineurs sous protection judiciaire, dans les domaines de la citoyenneté, du sport, de l’insertion, de la culture, de la santé, ou de la protection de l’enfance. L’éducation aux médias et à l’information ainsi que l’accès à la santé sont des domaines faisant l’objet d’une attention particulière du ministère de la justice. Programme 310 « Conduite et pilotage politique de la justice » : ce programme participe à la politique du gouvernement en faveur du développement de la vie associative et de l’engagement citoyen, via le versement de subventions, la commande de prestations et plus rarement le règlement des cotisations auprès des associations dont le ministère de la Justice est membre. En 2019, environ 488 associations ont bénéficié de versements de crédits pour un montant à hauteur de 15,8 M€, contre 12,9 M€ en 2018. Cette évolution de plus de 22 %, en 2019, est majoritairement imputable à l’activité logement de la Fondation d’Aguesseau, en effet, l’objectif était d’aménager des logements dans une logique de colocation.
 
 ## MINISTÈRE DE LA MER
 
@@ -586,7 +600,8 @@ Les subventions attribuées en 2019 par le ministère des outre-mer s’élèven
 
 Sur le programme 123 « conditions de vie outre-mer », 17 M€ de subventions ont été accordés, ces subventions couvrent à titre principal :
 
-• les missions de soutien au secteur sanitaire, social et culturel. Il s’agit d’aides à la création ultramarine et à la diffusion, à l’organisation de manifestations nationales ou locales, de soutien à la santé, • l’accompagnement des citoyens dans leurs démarches pour accéder à un logement social.
+- les missions de soutien au secteur sanitaire, social et culturel. Il s’agit d’aides à la création ultramarine et à la diffusion, à l’organisation de manifestations nationales ou locales, de soutien à la santé,
+- l’accompagnement des citoyens dans leurs démarches pour accéder à un logement social.
 
 Sur le programme 138 « emploi outre-mer », 4,1 M€ de subventions ont été accordées, elles couvrent à titre principal, le champ du micro-crédit et les associations contribuant au fonctionnement des régiments du service militaire adapté.
 
@@ -605,7 +620,10 @@ Les subventions accordées par le Premier ministre sur le programme 129 sont des
 
 Le programme 304 subventionne des associations et fédérations œuvrant dans les domaines suivants :
 
-• Développement d’expérimentations innovantes, favorisant l’inclusion sociale, financière ou numérique des personnes en situation de précarité ; • Dispositif d’aide alimentaire pour faire face aux situations d’insécurité alimentaire, elles-mêmes liées à des situations de pauvreté ou d’exclusion sociale ; • Qualification des professionnels du travail social qui interviennent auprès des personnes en situation de fragilité ; • Protection des enfants, des jeunes et des familles vulnérables.
+- Développement d’expérimentations innovantes, favorisant l’inclusion sociale, financière ou numérique des personnes en situation de précarité ;
+- Dispositif d’aide alimentaire pour faire face aux situations d’insécurité alimentaire, elles-mêmes liées à des situations de pauvreté ou d’exclusion sociale ;
+- Qualification des professionnels du travail social qui interviennent auprès des personnes en situation de fragilité ;
+- Protection des enfants, des jeunes et des familles vulnérables.
 
 En 2019, la DGCS à subventionné 71 associations ou fédérations pour un montant total de 16,2 M€.
 

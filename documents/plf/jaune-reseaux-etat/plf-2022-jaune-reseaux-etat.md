@@ -308,7 +308,10 @@ Cette réforme de mutualisation des moyens de support des services des ambassade
 
 ### d) Réforme des réseaux et crise de la Covid-19
 
-En période de crise de la Covid-19, la réforme a contribué à aider à la continuité et à l’efficacité de la gestion des moyens supports des ambassades sous l’autorité du chef/fe de poste : • la chaine de décision au sein de l’ambassade a été plus réactive. Depuis le début de la crise de la Covid-19, les SGA ont recensé et géré les besoins liés à la Covid-19 de l’ensemble des agents des postes, toutes administrations comprises. Les pratiques entre services au sein d’une même ambassade ont été ipso facto unifiées sur la base des décisions des chefs de poste et des propositions des SGA. Cette centralisation a permis aux autres services (attaché de défense, conseiller économique,etc.) de se concentrer sur leur cœur de métier ; • les SGA ont systématiquement couvert les besoins en conséquence de la Covid-19, selon les instructions du ministère avec le double objectif :
+En période de crise de la Covid-19, la réforme a contribué à aider à la continuité et à l’efficacité de la gestion des moyens supports des ambassades sous l’autorité du chef/fe de poste :
+
+- la chaine de décision au sein de l’ambassade a été plus réactive. Depuis le début de la crise de la Covid-19, les SGA ont recensé et géré les besoins liés à la Covid-19 de l’ensemble des agents des postes, toutes administrations comprises. Les pratiques entre services au sein d’une même ambassade ont été ipso facto unifiées sur la base des décisions des chefs de poste et des propositions des SGA. Cette centralisation a permis aux autres services (attaché de défense, conseiller économique,etc.) de se concentrer sur leur cœur de métier ;
+- les SGA ont systématiquement couvert les besoins en conséquence de la Covid-19, selon les instructions du ministère avec le double objectif :
 
 - d’adopter toutes les mesures de précaution sanitaire : fourniture en masques et de gel hydro-alcoolique, renforcement des prestations de nettoyage, aménagement des espaces de travail et d’accueil du public (Plexiglass notamment) ;
 

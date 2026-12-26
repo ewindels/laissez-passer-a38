@@ -1073,11 +1073,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 39 083 340 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2441,11 +2437,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 7 566 595 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2476,7 +2468,7 @@ Le montant des CP consommés en 2020 sur engagements antérieurs à 2020, soit 1
 
 Le montant des engagements non couverts par des paiements au 31/12/2020, soit 19 502 003 €, se décompose principalement comme suit :
 
-- · 933 000 € au titre des travaux de réaménagement du quadrilatère Richelieu de la Bibliothèque nationale de France, engagés jusqu’en 2020 ;
+- 933 000 € au titre des travaux de réaménagement du quadrilatère Richelieu de la Bibliothèque nationale de France, engagés jusqu’en 2020 ;
 
 - 5 113 711 € au titre des travaux relatifs au projet de rénovation de la Bibliothèque publique d’information ;
 
@@ -2672,8 +2664,6 @@ Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et
 - l’accueil de professionnels étrangers et notamment de bibliothécaires, grâce notamment au comité français IFLA (International Federation of Library Associations) ;
 
 - le partenariat avec l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), sous tutelle du ministère de l’enseignement supérieur, de la recherche et de l’innovation.
-
-•
 
 #### 4) Soutien exceptionnel au syndicat national de l’édition (SNE) (256 441 € en AE et CP):
 

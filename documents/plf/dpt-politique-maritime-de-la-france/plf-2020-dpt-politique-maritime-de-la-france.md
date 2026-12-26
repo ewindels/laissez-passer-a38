@@ -1471,9 +1471,9 @@ P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENT
 
 LES ACTIONS DU PROGRAMME 119 DU MINISTÈRE DE L'INTÉRIEUR VISENT DEUX OBJECTIFS PRINCIPAUX :
 
-## • IDENTIFIER LES SUBVENTIONS VERSÉES PAR L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES EN VUE DE LES SOUTENIR DANS LEURS PROJETS D’INVESTISSEMENT,
+- IDENTIFIER LES SUBVENTIONS VERSÉES PAR L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES EN VUE DE LES SOUTENIR DANS LEURS PROJETS D’INVESTISSEMENT,
 
-## • RETRACER LES CRÉDITS DE COMPENSATION ALLOUÉS AUX COLLECTIVITÉS TERRITORIALES AU TITRE D’UN TRANSFERT, D’UNE CRÉATION OU D’UNE EXTENSION DE COMPÉTENCES.
+- RETRACER LES CRÉDITS DE COMPENSATION ALLOUÉS AUX COLLECTIVITÉS TERRITORIALES AU TITRE D’UN TRANSFERT, D’UNE CRÉATION OU D’UNE EXTENSION DE COMPÉTENCES.
 
 L’action 6  (Dotation générale de décentralisation concours particuliers) de ce programme 119 apporte le concours particulier en faveur des ports maritimes, qui permet la compensation financière du transfert aux départements, au 1 er janvier 1984, des ports maritimes de commerce et de pêche (à l’exception des ports autonomes). À ce titre, les départements concernés bénéficient d’une compensation au travers d’un concours particulier identifié au sein de la dotation globale de décentralisation (DGD).
 

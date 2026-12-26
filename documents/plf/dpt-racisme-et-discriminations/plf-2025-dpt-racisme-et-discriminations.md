@@ -164,15 +164,15 @@ La DILCRAH représente également la France dans les groupes de travail au nivea
 
 Le plan de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine (2023-2026) est le fruit d’un processus de concertation qui a impliqué la société civile (plus de 35 associations, fondations, lieux de mémoire et d’histoire), les différents ministères et des hautes autorités administratives indépendantes comme la Commission nationale consultative des droits de l’Homme (CNCDH), le Défenseur des droits et l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM). Le plan se décline en 23 objectifs stratégiques et 48 objectifs opérationnels répartis en 5 axes prioritaires, qui orientent l’action des ministères sur les prochaines années :
 
-#### • Axe 1 – Affirmer la réalité du racisme et de notre modèle universaliste ;
+- Axe 1 – Affirmer la réalité du racisme et de notre modèle universaliste ;
 
-#### • Axe 2 – Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations ;
+- Axe 2 – Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations ;
 
-#### • Axe 3 – Mieux éduquer et mieux former ;
+- Axe 3 – Mieux éduquer et mieux former ;
 
-#### • Axe 4 – Sanctionner les auteurs ;
+- Axe 4 – Sanctionner les auteurs ;
 
-#### • Axe 5 – Accompagner les victimes.
+- Axe 5 – Accompagner les victimes.
 
 #### Les principaux objectifs du Plan 2023-2027 sont les suivants : Axe 1 : Affirmer la réalité du racisme et de notre modèle universaliste
 
@@ -180,22 +180,22 @@ L’universalisme républicain consacre l’existence d’une unité du genre hu
 
 #### Ce premier axe est articulé autour de quatre grands objectifs stratégiques :
 
-#### • Conforter le modèle républicain et l’égalité des droits et des chances ;
+- Conforter le modèle républicain et l’égalité des droits et des chances ;
 
-#### • Forger et promouvoir le récit historique ;
+- Forger et promouvoir le récit historique ;
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### • Mobiliser le secteur culturel ;
+- Mobiliser le secteur culturel ;
 
-#### • Mieux investir le sport. Plusieurs mesures phares sont à souligner, notamment :
+- Mieux investir le sport. Plusieurs mesures phares sont à souligner, notamment :
 
 - Organiser une visite historique ou mémorielle liée au racisme, l’antisémitisme ou l’antitsiganisme pour chaque élève durant sa scolarité ;
 
 - Renforcer la connaissance de l’Histoire ;
 
-#### • Augmenter le nombre de hauts fonctionnaires Diversités et établir un socle commun de leurs missions. Axe 2 : Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations
+- Augmenter le nombre de hauts fonctionnaires Diversités et établir un socle commun de leurs missions. Axe 2 : Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations
 
 La lutte contre les phénomènes de racisme, d’antisémitisme et de discriminations exige d’être en capacité de les objectiver et de les quantifier. Les données chiffrées provenant des différents ministères sont des sources importantes qui permettent de mesurer l’évolution des discours et actes à caractère raciste, antisémite ou discriminatoire. Parmi ces données, les principales sont celles issues des statistiques du ministère de l’Intérieur, notamment celles provenant de la plateforme d’harmonisation, d’analyse, de regroupement et d’orientation (PHAROS) et de celles du ministère de la Justice. S’agissant des discriminations, plusieurs enquêtes de victimation ont été réalisées. Celles-ci permettent de mesurer le ressenti discriminatoire. C’est le cas des baromètres réalisés annuellement par le Défenseur des droits ou encore les enquêtes comme TeO1 et TeO2. En parallèle, la pratique du testing permet d’objectiver les pratiques discriminatoires, notamment en matière d’accès à l’emploi ou d’accès au logement.
 
@@ -209,7 +209,7 @@ Pour autant, ces données ne reflètent qu’imparfaitement la réalité et l’
 
 - Créer de la donnée sur la haine en ligne ;
 
-#### • Développer la recherche. Parmi les mesures phares figurent notamment :
+- Développer la recherche. Parmi les mesures phares figurent notamment :
 
 - Renforcer les moyens et modalités d’actions de l’Observatoire de la haine en ligne ;
 
@@ -240,15 +240,15 @@ La formation occupe un rôle essentiel dans la lutte contre le racisme, l’anti
 
 #### Parmi les mesures phares figurent notamment :
 
-#### • Organiser une journée obligatoire de formation pour tous les enseignants et personnels des établissements scolaires sur les enjeux du racisme, de l’antisémitisme, de l’antitsiganisme et des discriminations ;
+- Organiser une journée obligatoire de formation pour tous les enseignants et personnels des établissements scolaires sur les enjeux du racisme, de l’antisémitisme, de l’antitsiganisme et des discriminations ;
 
-#### • Former 100 % des agents de la Fonction publique à la lutte contre le racisme, l’antisémitisme, et les discriminations à horizon 2026 ;
+- Former 100 % des agents de la Fonction publique à la lutte contre le racisme, l’antisémitisme, et les discriminations à horizon 2026 ;
 
-#### • Désignation d’une personne référente « racisme, antisémitisme » parmi les enseignants, chercheurs, enseignants-chercheurs ou autres personnels de chaque établissement de l’enseignement supérieur ;
+- Désignation d’une personne référente « racisme, antisémitisme » parmi les enseignants, chercheurs, enseignants-chercheurs ou autres personnels de chaque établissement de l’enseignement supérieur ;
 
-#### • Renforcer la formation des responsables du recrutement en entreprises ;
+- Renforcer la formation des responsables du recrutement en entreprises ;
 
-#### • Intégrer des contenus de lutte contre le racisme, l’antisémitisme, l’antitsiganisme dans les formations des encadrants du sport.
+- Intégrer des contenus de lutte contre le racisme, l’antisémitisme, l’antitsiganisme dans les formations des encadrants du sport.
 
 #### Axe 4 : Sanctionner les auteurs
 
@@ -283,7 +283,7 @@ Le faible nombre de sanctions procède, pour une part importante, du non-recours
 
 #### Ce cinquième axe s’articule autour cinq grands objectifs stratégiques :
 
-#### • Être au service des victimes ;
+- Être au service des victimes ;
 
 - Soutenir l’engagement des entreprises ;
 
@@ -291,7 +291,7 @@ Le faible nombre de sanctions procède, pour une part importante, du non-recours
 
 - Mieux lutter contre la haine en ligne ;
 
-#### • Encourager les stratégies locales et accompagner les collectivités. Parmi les mesures phrases figurent notamment :
+- Encourager les stratégies locales et accompagner les collectivités. Parmi les mesures phrases figurent notamment :
 
 - Mieux protéger et mieux accompagner les salariés et les entreprises face aux situations de racisme, d’antisémitisme et de discriminations ;
 

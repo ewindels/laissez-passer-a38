@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 #### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -6009,7 +6012,7 @@ Depuis sa création en 2012, le programme ne concernait que les crédits des ter
 
 - l'accompagnement des mutualisations en région que doivent impulser les préfets de région et qui sont facilitées par le regroupement des crédits de soutien sur le programme 333. Le responsable de programme conduit en lien avec les SGAR des actions favorisant de nouveaux champs de mutualisations et d'économies (gestion du parc automobile, outils partagés de gouvernance des mutualisations régionales, par exemple) ;
 
-#### • le suivi des projets immobiliers et des initiatives des préfets de région pour engager des regroupements immobiliers, notamment sur des sites en multi-occupation ;
+- le suivi des projets immobiliers et des initiatives des préfets de région pour engager des regroupements immobiliers, notamment sur des sites en multi-occupation ;
 
 - le pilotage et la gestion budgétaires qui se doivent d'être conformes à la nouvelle organisation territoriale, donnant une pleine responsabilisation au préfet de région, RBOP, par des pré-notifications des crédits en début d'exercice et une délégation complète des crédits dès l'obtention des visas des BOP par les contrôleurs budgétaires régionaux (CBR) afin de donner, d'une part, une meilleure visibilité budgétaire aux services départementaux et régionaux, et, d'autre part, une plus grande capacité de pilotage aux responsables budgétaires ;
 

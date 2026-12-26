@@ -39,8 +39,6 @@ AU NOM DE LA COMMISSION DES FINANCES, DE L’ÉCONOMIE GÉNÉRALE ET DU CONTRÔL
 
 # Rapporteur Général, Député.
 
-# ——
-
 # ANNEXE N° 33
 
 # RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
@@ -294,11 +292,11 @@ Le deuxième changement de périmètre vient de la budgétisation de 140 million
 
 # Ces mesures de périmètre modifient le montant de la structure constante des programmes comme suit :
 
-# – + 42,5 millions d’euros pour le programme 172 soit 0,86 % du montant du programme ;
+- + 42,5 millions d’euros pour le programme 172 soit 0,86 % du montant du programme ;
 
-# – + 146,5 millions d’euros pour le programme 190 soit 11,93 % du montant du programme ;
+- + 146,5 millions d’euros pour le programme 190 soit 11,93 % du montant du programme ;
 
-# – + 140 millions d’euros pour le programme 190 soit 14,95 % du montant du programme.
+- + 140 millions d’euros pour le programme 190 soit 14,95 % du montant du programme.
 
 # Les budgets initiaux des établissements pour 2010 ont été construits, conformément à la décision du Premier ministre prise en application de l’article 51-4 bis de la loi organique relative aux lois de finances, avec une mise en réserve de crédits.
 
@@ -401,11 +399,11 @@ Les dépenses en faveur de l’enseignement supérieur et de la recherche s’é
 
 # La répartition par objet devrait être la suivante :
 
-# – 10 milliards d’euros sont ouverts au titre de l’enseignement supérieur et de la formation universitaire ;
+- 10 milliards d’euros sont ouverts au titre de l’enseignement supérieur et de la formation universitaire ;
 
-# – 7,9 milliards d’euros sont ouverts dans le secteur de la recherche pour financer la création d’un fonds national de valorisation de la recherche et différents organismes contribuant à la valorisation de la recherche (3,5 milliards), le financement de laboratoires et d’équipements d’excellence (2 milliards), ainsi que le financement de la recherche dans le secteur de la santé et des biotechnologies (2,4 milliards) ;
+- 7,9 milliards d’euros sont ouverts dans le secteur de la recherche pour financer la création d’un fonds national de valorisation de la recherche et différents organismes contribuant à la valorisation de la recherche (3,5 milliards), le financement de laboratoires et d’équipements d’excellence (2 milliards), ainsi que le financement de la recherche dans le secteur de la santé et des biotechnologies (2,4 milliards) ;
 
-# – enfin, 0,5 milliard d’euros sont ouverts au titre de la recherche spatiale pour financer de grands projets spatiaux.
+- enfin, 0,5 milliard d’euros sont ouverts au titre de la recherche spatiale pour financer de grands projets spatiaux.
 
 # D’autres dépenses (3,5 milliards d’euros) auront un impact sur les autres ministères dans le périmètre de la MIRES.
 
@@ -477,9 +475,9 @@ PROGRAMMES D’INVESTISSEMENTS D’AVENIR DONT L’OPÉRATEUR EST L’ANR
 
 # La réforme de 2008 comportait trois éléments :
 
-# – l’assiette du CIR était ainsi étendue à 100 % des dépenses de recherche. Le taux du crédit d’impôt était quant à lui porté à 30 % des dépenses de recherche jusqu’à 100 millions, et, à 5 % au-delà ;
+- l’assiette du CIR était ainsi étendue à 100 % des dépenses de recherche. Le taux du crédit d’impôt était quant à lui porté à 30 % des dépenses de recherche jusqu’à 100 millions, et, à 5 % au-delà ;
 
-# – la majoration du taux du crédit d’impôt, jusqu’à 50 % la première année, puis 40 % la deuxième année, pour les entreprises qui en bénéficient pour la première fois et pour celles qui n’en ont pas bénéficié depuis cinq ans.
+- la majoration du taux du crédit d’impôt, jusqu’à 50 % la première année, puis 40 % la deuxième année, pour les entreprises qui en bénéficient pour la première fois et pour celles qui n’en ont pas bénéficié depuis cinq ans.
 
 - les dépenses de personnel afférentes aux salariés exclusivement affectés aux opérations de recherche scientifique et technique qui sont par ailleurs titulaires d'un doctorat ou d'un diplôme équivalent, sont prises en compte pour le double de leur montant pendant les vingt-quatre premiers mois qui suivent leur premier recrutement à condition que le contrat de travail soit à durée indéterminée et que l'effectif salarié de l'entreprise ne soit pas inférieur à celui de l'année précédente. En outre, les dépenses de fonctionnement qui se rapportent à des personnes titulaires d'un doctorat ou d'un diplôme équivalent sont fixées forfaitairement à 200 % des dépenses de personnel afférentes à ces personnes dans les mêmes conditions.
 
@@ -654,9 +652,9 @@ Reprenant les propositions de la Mission d’évaluation et de contrôle, adapt�
 
 # Il s’agissait d’apporter les correctifs suivants :
 
-# – supprimer les majorations de taux applicables au titre des deux premières années ;
+- supprimer les majorations de taux applicables au titre des deux premières années ;
 
-# – fixer le montant des dépenses de fonctionnement diverses à 50 % des dépenses de personnel, y compris pour les dépenses de personnel au titre de jeunes chercheurs qui sont retenues pour le double de leur montant ;
+- fixer le montant des dépenses de fonctionnement diverses à 50 % des dépenses de personnel, y compris pour les dépenses de personnel au titre de jeunes chercheurs qui sont retenues pour le double de leur montant ;
 
 - d’imposer la réalisation par l’entreprise elle-même d’au moins la moitié des dépenses de recherche déclarées pour éviter la création par des entreprises, notamment étrangères, de filiales « boites aux lettres » ayant pour seul objet l’optimisation fiscale du CIR au titre de dépenses réalisées à l’étranger.
 
@@ -753,9 +751,9 @@ Elles doivent contribuer à positionner les universités au cœur du système de
 
 # Les quatre premières alliances créées recouvrent les trois axes prioritaires de la stratégie nationale de recherche et d’innovation :
 
-# – AVIESAN autour de l’axe « santé, bien-être et biotechnologies » ;
+- AVIESAN autour de l’axe « santé, bien-être et biotechnologies » ;
 
-# – ANCRE et AllEnvi autour de l’axe « urgence environnemental et écotechnologies », la première s’intéressant plus particulièrement à l’énergie ;
+- ANCRE et AllEnvi autour de l’axe « urgence environnemental et écotechnologies », la première s’intéressant plus particulièrement à l’énergie ;
 
 - Allistene autour de l’axe « information, communication et nanotechnologies ».
 
@@ -976,7 +974,7 @@ Le programme 172 Recherches scientifiques et technologiques pluridisciplinaires,
 
 - l’ajustement des crédits d’intervention et de fonctionnement du ministère, soit une diminution de 45,5 millions d’euros en autorisations d’engagement et de 16,53 millions d’euros en crédits de paiement. Cette diminution s’explique en partie par le fait que les actions relevant du Grenelle de l’environnement ne sont plus budgétées sur ce programme en 2011 et sont relayées par le programme Investissements d’avenir ;
 
-# – la réduction des subventions ou dotations versées aux organismes de recherche : ils recevront au total 68,32 millions d’euros de moins ; il est vrai qu’ils avaient reçu une dotation supplémentaire de 110 millions d’euros pour 2010 ;
+- la réduction des subventions ou dotations versées aux organismes de recherche : ils recevront au total 68,32 millions d’euros de moins ; il est vrai qu’ils avaient reçu une dotation supplémentaire de 110 millions d’euros pour 2010 ;
 
 - l’actualisation des contributions françaises aux organismes internationaux (CERN, ESO…), avec une augmentation de 5,6 millions d’euros ;
 
@@ -1044,18 +1042,18 @@ Toutefois, le projet de loi de finances manque de sincérité budgétaire en sou
 
 # En effet, les données figurant dans le PAP indiquent que le CNRS augmentera en 2011 le montant de sa contribution à plusieurs TGIR et notamment :
 
-# – Soleil (+ 6,7 millions d’euros) ;
+- Soleil (+ 6,7 millions d’euros) ;
 
-# – Ganil-Spiral 2 (+ 3,8 millions d’euros) ;
+- Ganil-Spiral 2 (+ 3,8 millions d’euros) ;
 
 <!-- p. 47 -->
 <!-- entete-page: — 47 — -->
 
-# – Xfel-FAIR (+ 2 millions d’euros) ;
+- Xfel-FAIR (+ 2 millions d’euros) ;
 
-# – EGO-VIRGO (+ 1 million d’euros) ;
+- EGO-VIRGO (+ 1 million d’euros) ;
 
-# – IODP/ECORD (+ 0,8 million d’euros).
+- IODP/ECORD (+ 0,8 million d’euros).
 
 Ces dépenses nouvelles représentent au total 18 millions d’euros de ressources supplémentaires à allouer aux TGIR. Afin de respecter l’enveloppe à y consacrer selon le PAP (186,9 millions d’euros soit 4,5 millions de moins qu’en 2010), ces dépenses nouvelles ont été gagées par des « économies » à hauteur de 22,5 millions d’euros, qui, pour la plupart, n’en seront pas puisqu’elles consistent principalement à faire sortir de l’agrégat budgétaire TGIR des dépenses qui en tout état de cause devront être assumées par le CNRS ou à ne pas prévoir la ressource incompressible nécessaire aux équipements pour qu’ils fonctionnent.
 
@@ -1065,9 +1063,9 @@ D’autres montants indiqués dans le PAP, et permettant de réaliser « l’éc
 
 - au LLB-Orphée qui ne serait que de 6 millions d’euros en 2011 selon le bleu alors que la dépense obligatoire (fonctionnement, équipement et masse salariale) va atteindre 7,8 millions d’euros (soit 1,8 million de sous-budgétisation) comme en 2010 ;
 
-# – au Large synoptic survey telescope (LSST) qui est nulle alors que le projet va mobiliser, en 2011, 1,9 million d’euros de crédits (masse salariale incluse) ;
+- au Large synoptic survey telescope (LSST) qui est nulle alors que le projet va mobiliser, en 2011, 1,9 million d’euros de crédits (masse salariale incluse) ;
 
-# – à IODP/ECORD est prévue à 4,66 millions d’euros alors que la dépense incompressible est de 4,96 millions (soit une impasse de 0,3 million).
+- à IODP/ECORD est prévue à 4,66 millions d’euros alors que la dépense incompressible est de 4,96 millions (soit une impasse de 0,3 million).
 
 C’est au prix de cette sous-budgétisation que le PAP peut afficher des crédits accrus, notamment pour Soleil et pour Ganil-Spiral 2, tout en faisant apparaître une enveloppe consacrée aux TGIR inférieure de 4,5 millions d’euros entre 2010 et 2011.
 
@@ -1099,7 +1097,7 @@ Pour 2011, l’ANR a élaboré une proposition de programmation en procédant à
 
 - répondre à des enjeux importants du point de vue de la société : enjeux économiques et sociaux (compétitivité, productivité, emploi, sécurité, enjeux industriels, politiques publiques), enjeux écologiques et environnementaux (pollutions, dégradations des écosystèmes, lutte contre l’effet de serre, notamment) ;
 
-# – répondre à des enjeux de science : avancement des connaissances, nouveaux domaines et nouvelles thématiques, nouveaux outils, ainsi qu’à des enjeux technologiques.
+- répondre à des enjeux de science : avancement des connaissances, nouveaux domaines et nouvelles thématiques, nouveaux outils, ainsi qu’à des enjeux technologiques.
 
 L’année 2009 a été la troisième année de versement du « préciput » pour un montant de 54,26 millions d’euros (50,2 millions d’euros en 2008) répartis sur trois exercices. Comme en 2008, le préciput est attribué à l’établissement public ou la fondation reconnus d’utilité publique dans lequel les porteurs de projets financés par l’ANR exercent leur fonction (tutelle hébergeante).
 
@@ -1190,15 +1188,15 @@ Ce nouveau contrat va permettre de consolider les résultats déjà obtenus et d
 
 Le « Plan à moyen terme (PMT) multilatéral 2009-2015 » glissant de l’établissement (dans sa version présentée au conseil d’administration du 6 juillet 2010) fixe de manière prévisionnelle le montant de l’annuité 2011 du programme spatial national à 1 218,7 millions d’euros :
 
-# – 321 millions (26,3 %) pour l’accès à l’espace (lanceurs) ;
+- 321 millions (26,3 %) pour l’accès à l’espace (lanceurs) ;
 
-# – 764,5 millions (62,7 %) pour l’utilisation de l’espace (Ressources mutualisées, Grand public, Terre, environnement, climat, Sciences spatiales et préparation de l’avenir ; Sécurité et défense ;
+- 764,5 millions (62,7 %) pour l’utilisation de l’espace (Ressources mutualisées, Grand public, Terre, environnement, climat, Sciences spatiales et préparation de l’avenir ; Sécurité et défense ;
 
-# – 46,6 millions d’euros (3,8 %) pour les directions centrales ;
+- 46,6 millions d’euros (3,8 %) pour les directions centrales ;
 
 - 77,3 millions d’euros (6,4 %) de TVA non déductible (dont 23,2 millions de « régularisation » sur les satellites et instruments sortant de la production interne immobilisée et dont la mise en service est prévue en 2010) ;
 
-# – 9,3 millions d’euros (0,8 %) de taxe sur les salaires et d’indemnités de fin de carrière.
+- 9,3 millions d’euros (0,8 %) de taxe sur les salaires et d’indemnités de fin de carrière.
 
 Dans le cadre des dépenses d’investissements d’avenir financées par le Grand emprunt, la loi de finances rectificative pour 2010 du 9 mars 2010 a ouvert une subvention pour charges de service public de 500 millions d’euros au CNES (action 03 Espace du programme Projets thématiques d’excellence) destinée à financer les études et démonstrateurs technologiques pour préparer la mise au point des futurs lanceurs « Ariane 6 » et des projets de satellites déterminants pour le savoir faire et la compétitivité de la filière française, choisis après avis du Commissariat général à l’investissement, sur le fondement notamment de leur utilité économique et sociale.
 
@@ -1244,13 +1242,13 @@ Le présent projet de loi prévoit une dotation de 297,62 millions d’euros en 
 
 # Le programme 142 connaît des évolutions sensibles sur les crédits demandés hors titre 2.
 
-# ● L’action 1 Enseignement supérieur voit ses crédits augmenter légèrement à 261,44 millions d’euros.
+- L’action 1 Enseignement supérieur voit ses crédits augmenter légèrement à 261,44 millions d’euros.
 
 # Pour les établissements de l’enseignement supérieur public, les évolutions se décomposent comme suit :
 
 - hors contrats de plan État-région : la dotation a été établie dans le respect de la règle transversale de maîtrise des dépenses de fonctionnement Une attention particulière devra être portée à la dotation de base pour le fonctionnement afin de ne pas pénaliser l’activité d’enseignement des établissements. La part dédiée aux investissements devra être ajustée pour tenir compte de cette mesure. L’ordre des priorités dans les programmes de travaux sera donc modifié par rapport aux prévisions initiales ;
 
-# – pour les contrats de projets État-régions : les crédits ont été prévus de manière à respecter la mesure transversale visant à couvrir 75 % des CPER initiaux sur la période 2011-2013 ;
+- pour les contrats de projets État-régions : les crédits ont été prévus de manière à respecter la mesure transversale visant à couvrir 75 % des CPER initiaux sur la période 2011-2013 ;
 
 - pour les bourses sur critères sociaux, l’augmentation est due à la prise en compte de mesures nouvelles prises par le ministère de l’Enseignement supérieur et de la recherche et que le ministère de l’Agriculture, de l’alimentation et de la pêche souhaite appliquer à ses étudiants, comme le « dixième mois » de bourse, par exemple.
 
@@ -1261,7 +1259,7 @@ Pour les établissements de l’enseignement supérieur privé, la dotation 2010
 <!-- p. 56 -->
 <!-- entete-page: — 56 — -->
 
-# ● L’action 02 Recherche, développement et transfert de technologie
+- L’action 02 Recherche, développement et transfert de technologie
 
 # L’ensemble des sous-actions de cette action est concerné par la mesure transversale de réduction de 5 % des dépenses de fonctionnement.
 
@@ -1296,7 +1294,7 @@ Le plus souvent, cette formation par la recherche s’effectue au sein d'unités
 
 # Au titre du programme 142, une somme de 3,7 millions d’euros est prévue pour ce domaine d’activité.
 
-# ● La recherche finalisée
+# La recherche finalisée
 
 La recherche finalisée est effectuée dans les trois organismes de recherche dont le ministère assure la cotutelle : l'Institut national de la recherche agronomique ; le Centre national du machinisme agricole, du génie rural, des eaux et des forêts ; l'Institut français de recherche pour l'exploitation de la mer enfin. Elle s’exerce aussi au sein de la nouvelle Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses). Par ailleurs, le Cirad, qui n'est pas placé sous la tutelle du ministère, mène également des travaux de recherche finalisée dans le champ de l'agronomie.
 
@@ -1311,7 +1309,7 @@ Le consortium national pour l'agriculture, l'alimentation, la santé animale et 
 
 L'INRA fait actuellement l'objet d'une évaluation par l'AERES. Les recommandations de Agence devront être prises en compte dans le cadre du prochain plan stratégique, lequel sera lié au nouveau contrat d'objectifs à passer entre l'État et l'INRA pour la période 2010-2013, ainsi qu'une convention entre le ministère et l’organisme pour la même période.
 
-# ● La recherche appliquée et l’innovation
+# La recherche appliquée et l’innovation
 
 Le ministère met en œuvre la gestion administrative du programme national pluriannuel de développement agricole et rural (PNDAR). Ces actions sont financées par une taxe sur le chiffre d'affaires des exploitations agricole dont 85 % du produit est versé sur le compte d'affectation spéciale Développement agricole et rural.
 
@@ -2286,14 +2284,14 @@ L'entreprise qualifiée de JEI est exonérée de cotisations sociales patronales
 
 # Cette exonération est également ouverte aux mandataires sociaux relevant du régime général de sécurité sociale. Cela concerne :
 
-# – les gérants minoritaires de sociétés à responsabilité limitée et de sociétés d'exercice libéral à responsabilité limitée ;
+- les gérants minoritaires de sociétés à responsabilité limitée et de sociétés d'exercice libéral à responsabilité limitée ;
 
 <!-- p. 99 -->
 <!-- entete-page: — 99 — -->
 
-# – les présidents directeurs généraux et directeurs généraux de sociétés anonymes ;
+- les présidents directeurs généraux et directeurs généraux de sociétés anonymes ;
 
-# – les présidents et dirigeants de sociétés par actions simplifiées.
+- les présidents et dirigeants de sociétés par actions simplifiées.
 
 # L'exonération totale de cotisations patronales de sécurité sociale ne peut se cumuler avec une autre mesure d'exonération de cotisations patronales ou avec une aide de l'État à l'emploi.
 
@@ -2509,16 +2507,16 @@ Cette affectation d’une part des crédits Recherche à l’enseignement supér
 
 # ANNEXE : LISTE DES AUDITIONS RÉALISÉES PAR LE RAPPORTEUR SPÉCIAL
 
-# – M. Alain FUCHS, Président du CNRS
+# M. Alain FUCHS, Président du CNRS
 
-# – M. Jean-François DHAINAUT, Président de l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES)
+- M. Jean-François DHAINAUT, Président de l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES)
 
-# – M. Yannick d’ESCATHA, directeur général du CNES
+# M. Yannick d’ESCATHA, directeur général du CNES
 
-# – M. André SYROTA, directeur général de l’INSERM, ainsi que M. Victor DEMARIA-PESCE, chargé des relations avec le Parlement et M. Hervé DOUCHIN, directeur général délégué de l’Inserm en charge de l’administration
+- M. André SYROTA, directeur général de l’INSERM, ainsi que M. Victor DEMARIA-PESCE, chargé des relations avec le Parlement et M. Hervé DOUCHIN, directeur général délégué de l’Inserm en charge de l’administration
 
-# – M. Philippe GILLET, directeur de cabinet, et Mme Charline AVENEL, directrice adjointe du cabinet de Mme Valérie PÉCRESSE
+- M. Philippe GILLET, directeur de cabinet, et Mme Charline AVENEL, directrice adjointe du cabinet de Mme Valérie PÉCRESSE
 
 - M. Jean-Richard CYTERMANN, directeur adjoint à la direction générale de la recherche et de l’innovation au Ministère de l’enseignement supérieur et de la recherche, et de M. Maurice CARABONI, Service de la performance, du financement et de la contractualisation avec les organismes de recherche
 
-# – M. Michel LEBOUCHÉ, chef du département des organismes transversaux et grandes infrastructures de recherche au ministère de la Recherche, et M. Dany VANDROMME, chargé de mission
+- M. Michel LEBOUCHÉ, chef du département des organismes transversaux et grandes infrastructures de recherche au ministère de la Recherche, et M. Dany VANDROMME, chargé de mission

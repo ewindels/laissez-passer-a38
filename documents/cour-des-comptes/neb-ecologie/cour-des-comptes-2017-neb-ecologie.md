@@ -1098,24 +1098,18 @@ La diminution du plafond d’emplois commun aux programmes 181, 217 et 337 est d
 
 Les principales raisons de cette diminution sont :
 
-- L’effet des schémas d’emplois 2016 (effet année pleine) et 2017 (effet
-
-année courante) pour – 792 ETPT ;
+- L’effet des schémas d’emplois 2016 (effet année pleine) et 2017 (effet année courante) pour – 792 ETPT ;
 
 - L’effet de la décentralisation pour – 740 ETPT ;
 
-- Les transferts entrants internes au budget de l’État (+ 419 ETPT), dont
-
-les plus importants sont le transfert de 277 ETPT en provenance du programme 215 – Conduite et pilotage des politiques de l’agriculture dans le cadre de la politique de « décroisement » conduite principalement dans le domaine de l’eau et le transfert de 129 ETPT en provenance du programme 134 – Développement des entreprises et du tourisme (mission Économie) au titre du transfert des effectifs de la commission de régulation de l’énergie ;
+- Les transferts entrants internes au budget de l’État (+ 419 ETPT), dont les plus importants sont le transfert de 277 ETPT en provenance du programme 215 – Conduite et pilotage des politiques de l’agriculture dans le cadre de la politique de « décroisement » conduite principalement dans le domaine de l’eau et le transfert de 129 ETPT en provenance du programme 134 – Développement des entreprises et du tourisme (mission Économie) au titre du transfert des effectifs de la commission de régulation de l’énergie ;
 
 [^26]: 26 Si la demande d’intégration est présentée au plus tard le 31 août, l’intégration prend effet au 1er janvier de l’année suivante. Si elle est présentée entre le 1er septembre et le 31 décembre, l’intégration prend effet au 1er janvier de la deuxième année suivant la demande.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-- L’impact du recrutements d’apprentis en 2016 (+ 100 ETPT, sous
-
-forme de correction technique du plafond d’emplois autorisé). La consommation s’élève à 41 088 ETPT.
+- L’impact du recrutements d’apprentis en 2016 (+ 100 ETPT, sous forme de correction technique du plafond d’emplois autorisé). La consommation s’élève à 41 088 ETPT.
 
 La mission présente donc une sous-exécution du plafond d’emplois de - 970 ETPT, ce qui représente 2,4 % des emplois exécutés.
 
@@ -1198,11 +1192,7 @@ Source : ministère.
 
 En gestion, le schéma d’emploi a été fixé à - 670 compte tenu :
 
-- du report de la sur-exécution du schéma d’emplois de 2016 à hauteur
-
-de + 20 ETP de catégorie A, - d’une aggravation du schéma d’emploi à hauteur de -30 ETP de
-
-catégorie C, correspondant à la reprise d’une partie des moyens de soutien supplémentaires octroyés pour les cabinets des ministres de l’aménagement du territoire, de la ruralité et des collectivités territoriales en 201629.
+- du report de la sur-exécution du schéma d’emplois de 2016 à hauteur de + 20 ETP de catégorie A, - d’une aggravation du schéma d’emploi à hauteur de -30 ETP de catégorie C, correspondant à la reprise d’une partie des moyens de soutien supplémentaires octroyés pour les cabinets des ministres de l’aménagement du territoire, de la ruralité et des collectivités territoriales en 201629.
 
 Ce schéma d’emploi a été de nouveau exécuté au-delà de sa cible puisque la diminution des effectifs à périmètre constant atteint - 722 ETP, soit une sur-exécution de 52 ETP.
 
@@ -2689,13 +2679,9 @@ L’estimation actualisée de leur coût pour 2017 s’élève à 3 692 M€, en
 
 Ces évolutions résultent de plusieurs facteurs :
 
-- L’augmentation du coût des trois principales dépenses fiscales
+- L’augmentation du coût des trois principales dépenses fiscales reposant sur la TICPE (taxe intérieure de consommation sur les produits énergétiques) : le remboursement d’une fraction de TICPE sur le gazole utilisé par certains véhicules routiers (+ 333 M€, + 78 %), le remboursement d’une fraction de TICPE sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs (+ 51 M€, + 61 %) et le taux réduit de TICPE au profit des installations intensives en énergie et soumises au régime des quotas d’émission de gaz à effet de serre au sens de la directive 2003/87/CE (+ 122 M€, + 9 %). Cependant, l’augmentation des dépenses fiscales applicables à la TICPE résulte notamment de l’augmentation de la composante carbone de ces TIC, qui est elle-même la conséquence des orientations arrêtées par la loi relative à la transition énergétique pour la croissance verte s’agissant de l’évolution du prix de la tonne de CO2.
 
-reposant sur la TICPE (taxe intérieure de consommation sur les produits énergétiques) : le remboursement d’une fraction de TICPE sur le gazole utilisé par certains véhicules routiers (+ 333 M€, + 78 %), le remboursement d’une fraction de TICPE sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs (+ 51 M€, + 61 %) et le taux réduit de TICPE au profit des installations intensives en énergie et soumises au régime des quotas d’émission de gaz à effet de serre au sens de la directive 2003/87/CE (+ 122 M€, + 9 %). Cependant, l’augmentation des dépenses fiscales applicables à la TICPE résulte notamment de l’augmentation de la composante carbone de ces TIC, qui est elle-même la conséquence des orientations arrêtées par la loi relative à la transition énergétique pour la croissance verte s’agissant de l’évolution du prix de la tonne de CO2.
-
-- La très légère diminution de l’estimation du coût du CITE entre 2016
-
-et 2017 (-3 M€). Ces dépenses représentent plus du tiers (38,4 %) des crédits de paiement votés en loi de finances initiale pour la mission. 68 % de ces dépenses fiscales relèvent du programme 174 – Énergie, climat et après-mines (en baisse de 10 points par rapport à 2016), tandis que 31 % relèvent du programme 203 – Infrastructures et services de transports (en augmentation de 11 points par rapport à 2016). À lui seul, le crédit d’impôt pour la transition énergétique représente plus de 45 % du coût total des dépenses fiscales de la mission.
+- La très légère diminution de l’estimation du coût du CITE entre 2016 et 2017 (-3 M€). Ces dépenses représentent plus du tiers (38,4 %) des crédits de paiement votés en loi de finances initiale pour la mission. 68 % de ces dépenses fiscales relèvent du programme 174 – Énergie, climat et après-mines (en baisse de 10 points par rapport à 2016), tandis que 31 % relèvent du programme 203 – Infrastructures et services de transports (en augmentation de 11 points par rapport à 2016). À lui seul, le crédit d’impôt pour la transition énergétique représente plus de 45 % du coût total des dépenses fiscales de la mission.
 
 [^89]: 89 Soit 9 % du nombre total des dépenses fiscales du budget général.
 
@@ -3095,11 +3081,7 @@ Elle repose sur deux objectifs de mission, assortis de quatre indicateurs et sur
 
 Les deux objectifs les plus représentatifs de la mission sont :
 
-- l’objectif de développement des modes de transport autres que
-
-routiers, suivi par trois sous-indicateurs exposant la part des transports terrestres collectifs, des transports ferroviaires et des transports fluviaux) - l’objectif de limiter l’exposition aux risques technologiques et réduire
-
-l’impact des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement, suivi par un indicateur consistant en le nombre total pondéré de contrôle des installations classées sur effectif de l’inspection (en ETPT). Compte tenu de l’étendue du ministère et de la diversité des politiques publiques qu’il met en œuvre, il semble que le choix, s’il devait intervenir, d’un indicateur unique refléterait nécessairement une option politique car il serait en effet probablement délicat de déterminer un indicateur synthétique dont les variations résulteraient de politiques menées très diverses.
+- l’objectif de développement des modes de transport autres que routiers, suivi par trois sous-indicateurs exposant la part des transports terrestres collectifs, des transports ferroviaires et des transports fluviaux) - l’objectif de limiter l’exposition aux risques technologiques et réduire l’impact des pollutions industrielles et agricoles sur les personnes, les biens et l’environnement, suivi par un indicateur consistant en le nombre total pondéré de contrôle des installations classées sur effectif de l’inspection (en ETPT). Compte tenu de l’étendue du ministère et de la diversité des politiques publiques qu’il met en œuvre, il semble que le choix, s’il devait intervenir, d’un indicateur unique refléterait nécessairement une option politique car il serait en effet probablement délicat de déterminer un indicateur synthétique dont les variations résulteraient de politiques menées très diverses.
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->

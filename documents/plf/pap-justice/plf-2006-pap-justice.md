@@ -4030,9 +4030,7 @@ Au titre des moyens de gestion, les principaux postes correspondent aux dépense
 
 o fonctionnement courant (locaux, fluides, télécommunications pour les directions régionales, petit matériel et fournitures). A noter que les dépenses ci-dessus sont assumées en administration centrale par le
 
-- 95 385 869
-
-programme « conduite et pilotage de la politique de justice et organismes rattachés » ;
+- 95 385 869 programme « conduite et pilotage de la politique de justice et organismes rattachés » ;
 
 o déplacements des personnels pénitentiaires (notamment centralisation des congés bonifiés). A noter que les dépenses ci-dessus sont assumées en administration centrale par le programme « conduite et pilotage de la politique de justice et organismes rattachés » ;
 
@@ -4342,7 +4340,7 @@ La plupart des services éducatifs (PJJ et secteur associatif) peuvent se voir c
 
 Cette action concerne la mise en œuvre des mesures éducatives exercées dans le cadre d’une décision pénale lorsqu’elles sont appliquées à des mineurs délinquants. Elle inclut également les interventions auprès des mineurs incarcérés.
 
-###### • Les textes de référence
+###### Les textes de référence
 
 Pour cette action, les modalités d’intervention des services éducatifs sont régies par l’ordonnance n° 45-174 du 2 février 1945, modifiée, relative à l’enfance délinquante qui établit les principes de l’action éducative auprès des mineurs délinquants.
 
@@ -4360,7 +4358,7 @@ Cette action est intégralement financée par l’Etat quel que soit le secteur 
 
 Cette action concerne les mesures éducatives exercées dans le cadre d’une décision d’assistance éducative pour les mineurs en danger ou dans le cadre de la protection des jeunes majeurs pour les jeunes de 18 à 21 ans ayant demandé une poursuite de l’action éducative.
 
-###### • Les textes de référence
+###### Les textes de référence
 
 Pour cette action, les modalités d’intervention des services éducatifs sont régies :
 

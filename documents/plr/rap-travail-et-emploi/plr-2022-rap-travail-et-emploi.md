@@ -1581,11 +1581,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 1 373 520 466 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1646,7 +1642,7 @@ Les crédits inscrits en LFI 2022 pour les dépenses d’intervention étaient d
 
 Ces crédits couvrent la participation de l’État :
 
-##### ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 1926,1 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 1926,1 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 1925,6 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1654,7 +1650,7 @@ Ces crédits couvrent la participation de l’État :
 
 - à la contribution exceptionnelle de solidarité pour un montant de 0,1 M€ en AE et en CP.
 
-##### ● au niveau de la sous-action 2 « coordination du service public de l’emploi » pour un montant effectif de 7,4 M€ en autorisations d’engagement et 6,2 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » pour un montant effectif de 7,4 M€ en autorisations d’engagement et 6,2 M€ en crédits de paiement :
 
 - au financement des maisons de l’emploi pour un montant de 4,77 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -2145,7 +2141,7 @@ Au total, la consommation des crédits du FDI s’établit à 1,7 M€ en autor
 
 En outre, depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, bénéficient d’un appui financier spécifique du ministère du travail, de l’emploi et de l’insertion visant à soutenir leur essaimage au niveau national.
 
-##### • Convergence
+##### Convergence
 
 Cette expérimentation vise à adapter et renforcer l’accompagnement des personnes en situation de grande exclusion (ayant notamment connu un parcours de rue). Elle s’est développée en 2022 sur 2 nouveaux territoires (Marseille et Rouen).
 
@@ -2153,7 +2149,7 @@ Initialement présent uniquement à Paris, dans 5 ateliers et chantiers d’inse
 
 En 2022, l’association Convergence a perçu des financements à hauteur de 4 807 321 €.
 
-##### • SEVE Emploi
+##### SEVE Emploi
 
 Il s’agit d’un dispositif qui vise à renforcer le retour à l’emploi durable de salariés en insertion en passant par la formation-action de SIAE aux techniques de médiation active. La médiation active repose sur le développement de partenariats entre structures d’insertion et entreprises de droit commun afin de proposer des mises en situation professionnelle aux salariés.
 
@@ -2166,7 +2162,7 @@ En 2022, SEVE Emploi a perçu des financements à hauteur de 6 935 000 €.
 <!-- p. 57 -->
 <!-- entete-page: PLR 2022 Justification au premier euro Accès et retour à l'emploi Programme n° 102 57 -->
 
-##### • Travail alternatif payé à la journée (TAPAJ)
+##### Travail alternatif payé à la journée (TAPAJ)
 
 TAPAJ est un programme d’insertion globale à destination des jeunes entre 16 et 25 ans en situation de très grande précarité, désocialisés et souffrant de problèmes d’addiction. En raison de l’impact de la crise sanitaire, le déploiement a pris du retard en 2020. Ce retard n’a pas pu être rattrapé en 2021 ni en 2022. TAPAJ est déployé à fin 2022 au sein de 63 sites (soit 7 nouveaux sites en 2022) au lieu de 85 sites fixés par la convention. TAPAJ bénéficiera d’une année supplémentaire afin d’atteindre cet objectif de 85 sites à fin 2023.
 
@@ -2246,7 +2242,7 @@ La dotation initiale inscrite en LFI pour 2022 au titre des entreprises adaptée
 
 L’exécution s’établit à 371,40 M€ en autorisations d’engagement et 371,56 M€ en crédits de paiement soit un écart de 83,1 M€ en autorisations d’engagement et en crédits de paiement par rapport aux crédits disponibles intégrant la contribution de l’Agefiph, laquelle s’est finalement élevée à 25 M€ en autorisations d’engagement et en crédits de paiement.
 
-##### ● L’aide au poste dans les entreprises adaptées (EA)
+##### L’aide au poste dans les entreprises adaptées (EA)
 
 Les crédits finançant l’aide au poste s’élevaient en LFI 2022 à 425 M€ en autorisations d’engagement et en crédits de paiement, auxquels devaient s’ajouter 50 M€ en autorisations d’engagement et crédits de paiement versés par l’Agefiph. Sur ces crédits, 417,9 M€ devaient être consacrés aux aides au poste classiques, 3,5 M€ aux mises à disposition (MAD), 34,8 M€ aux CDD tremplins, 5,6 M€ aux EATT, 2,3 M€ aux EA pénitentiaires et 9,4 M€ au FATEA. Ils devaient financer 32 701 ETP, dont 27 331 ETP au titre du modèle « classique » des entreprises adaptées (emplois en CDI) et 5 220 ETP au titre des expérimentations de nouvelles formes de mise à l’emploi dont le «  CDD tremplin », l’entreprise adaptée de travail temporaire (EATT) et la mise à disposition (MAD). Les crédits votés en LFI 2022 devaient également permettre le financement de 150 ETP pour l’entreprise adaptée en établissement pénitentiaire.
 
@@ -2289,7 +2285,7 @@ Il n’y a pas eu de nouvel appel à projets du Fonds d’accompagnement à la t
 
 Cette dépense constitue un transfert aux entreprises.
 
-##### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des plans régionaux d’insertion professionnelle des travailleurs handicapés (PRITH) dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2299,7 +2295,7 @@ L’exécution s’élève à 3,77 M€ en autorisations d’engagement et 3,94
 
 ##### 4 – Accompagnement renforcé des jeunes vers l’emploi
 
-##### ● Actions de parrainage
+##### Actions de parrainage
 
 Le parrainage vise à faciliter l’accès ou le maintien dans l’emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, en particulier les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
@@ -2307,7 +2303,7 @@ La dépense s’élève à 4,80 M€ en autorisations d’engagement et 4,75 M
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-##### ● Missions locales
+##### Missions locales
 
 Les missions locales sont chargées de l’accompagnement des jeunes les plus éloignés du marché du travail. Elles mettent en œuvre un accompagnement global des jeunes accueillis, en prenant en compte les freins professionnels et les freins « périphériques » à l’emploi (liés au logement, à la mobilité à la santé etc.). Les missions locales sont notamment chargées de mettre en œuvre le Parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) ainsi que le Contrat d’engagement jeune (CEJ).
 
@@ -2330,7 +2326,7 @@ Les dépenses 2022 en faveur des missions locales s’élèvent donc à 671,8 M
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-##### ● Accompagnement APEC
+##### Accompagnement APEC
 
 L’Agence pour l’emploi des cadres a lancé en septembre 2020 un plan d’accompagnement des jeunes diplômés intitulé #ObjectifPremierEmploi, face au constat des difficultés très fortes d’accès au marché du travail de ce public dans le contexte de la sortie de crise sanitaire. Ce « plan jeune » Apec était soutenu par l’État en cohérence et en articulation avec le plan gouvernemental #1jeune1solution et avec le plan France relance.
 
@@ -2345,7 +2341,7 @@ L’exécution 2022 s’élève à 3,0 M€ en autorisations d’engagement et 
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-##### ● Mentorat
+##### Mentorat
 
 Le mentorat consiste en l’accompagnement d’un jeune par un mentor. Le binôme se rencontre plusieurs heures par mois, pendant au moins six mois. Il est encadré par une structure, le plus souvent une association.
 
@@ -2363,7 +2359,7 @@ L’exécution 2022 s’élève à 850 000 € en autorisations d’engagement
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités
 
-● Allocation ponctuelle accompagnement Pôle emploi et au titre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA)
+- Allocation ponctuelle accompagnement Pôle emploi et au titre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA)
 
 Dans le cadre de la réforme des modalités d’accompagnement des jeunes par Pôle emploi et les missions locales en lien avec la mise en place du contrat d’engagement jeune (CEJ), le droit à bénéficier d’une allocation ponctuelle pour faciliter l’insertion dans l’emploi a été ouvert pour les jeunes accueillis par Pôle emploi, tout comme pour les jeunes accompagnés en missions locales dans le cadre d’un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA).
 
@@ -3192,7 +3188,7 @@ Tout au long de l’année 2022, les services centraux et déconcentrés du mini
 
 Au-delà des actions de re-création et de maintien d’emplois financées par les contributions de revitalisation des entreprises, l’État a contribué à renforcer l’accompagnement, l’animation et le pilotage du dispositif grâce à la diffusion d’outils et de mesures d’appui au pilotage régional du dispositif. L’année 2022 a également été marquée par la finalisation de travaux d’évaluation de l’impact du dispositif dont les résultats, présentés à l’occasion du vingtième anniversaire de l’obligation de revitalisation des territoires, soulignent l’efficacité de cet outil et ont permis de définir des axes d’amélioration. Par ailleurs, comme en 2021, des actions nationales de revitalisation, ont été déployées dans un double objectif de péréquation entre territoires et maximisation de l’impact des contributions des entreprises.
 
-##### • Anticiper et accompagner les conséquences des mutations économiques
+- Anticiper et accompagner les conséquences des mutations économiques
 
 ##### Le programme 103 finance l’accompagnement des branches professionnelles et des entreprises afin de répondre aux besoins en compétences, liés notamment aux transitions numérique et écologique, dans le cadre d’engagements de
 
@@ -3205,7 +3201,7 @@ En 2022, les EDEC nationaux ont couvert notamment les branches professionnelles 
 
 Par ailleurs, des dispositifs innovants et partenariaux se développent en parallèle des EDEC, tels que la start-up d’État Place des entreprises, en lien avec la direction générale des entreprises (DGE), un laboratoire de recherche-action nommé LaborIA qui étudie l’impact de la diffusion de l’intelligence artificielle sur l’emploi et les compétences, ou encore la prestation de conseil en ressources humaines (PCRH). Co-financée par l’État, cette dernière permet d’accompagner les TPE/PME dans le déploiement d’une GPEC ou l’adaptation de leur politique de ressources humaines face aux mutations socio-économiques. En 2022, un partenariat avec les conseillers de Pôle Emploi a été mis en place pour favoriser l’orientation des entreprises éligibles vers cette prestation.
 
-##### • Le compte personnel de formation
+##### Le compte personnel de formation
 
 Réaffirmant le droit d’initiative individuelle à la formation, la loi du 5 septembre 2018 a fait évoluer les règles d’alimentation et les modalités d’utilisation du compte personnel de formation (CPF), dispositif considéré alors peu lisible, pour le simplifier et inciter les individus à être acteurs de leur parcours professionnel.
 
@@ -3217,7 +3213,7 @@ Au 31 décembre 2022, près de 5,62 millions de titulaires ont accepté une form
 
 Les organismes de formation doivent satisfaire à plusieurs critères de conformité afin de pouvoir être référencés par l’application, notamment détenir un numéro de déclaration d’activité, la certification Qualiopi et lorsque c’est requis être habilités à former. Les formations éligibles au financement par le CPF sont les formations enregistrées au répertoire national des certifications professionnelles (RNCP) ou au répertoire spécifique (RS), garantissant au salarié l’acquisition d’une certification ou d’un titre professionnel, ainsi que des actions dont l’éligibilité au CPF est reconnue par la loi. En 2022, l’État, France compétences et la Caisse des dépôts et consignations ont lancé de nombreuses campagnes de contrôles sur les actions éligibles au CPF.
 
-##### • Édifier une société de compétences
+##### Édifier une société de compétences
 
 Lancé en 2018, le plan d’investissement dans les compétences (PIC) a conduit à consacrer plus de 14  Md€ sur la période 2018-2023 pour la formation à destination des jeunes et des demandeurs d’emploi faiblement qualifiés. Ce plan d’investissement constitue un instrument majeur au service de l’insertion professionnelle de ces publics, dans le cadre d’un effort financier coordonné sans précédent. Plus largement, le PIC répond aux besoins en compétences des entreprises et concourt à la transformation de l’offre de formation, grâce à un travail d’analyse territoriale et à une offre plus agile.
 
@@ -3230,7 +3226,7 @@ Par ailleurs, le « Plan de réduction des tensions de recrutement », mis en 
 
 Ce Plan a activement contribué à l’augmentation de l’effort de formation en direction des plus éloignés de l’emploi et notamment les jeunes. Il a également permis d’amorcer la transformation du marché de la formation professionnelle et a été moteur en matière d’expérimentations grâce aux différents appels à projets. En effet, cette approche par le « faire » a ouvert l’opportunité à des associations, collectivités, établissements publics de tester des nouvelles modalités d’accompagnement sur des aspects aujourd’hui peu ou insuffisamment pris en compte, et de pouvoir faire évoluer les projets pour qu’ils correspondent au mieux à la réalité vécue par les usagers. A ce titre, cette démarche concourt à la modernisation de l’État qui, par ce biais, se dote des moyens nécessaires pour nourrir la réflexion en matière de construction de politiques publiques.
 
-##### • Soutien au maintien et au développement des compétences dans les entreprises
+- Soutien au maintien et au développement des compétences dans les entreprises
 
 Le programme 103 a soutenu le FNE formation dont l’objectif général est d’assurer le maintien dans l’emploi et de favoriser l’employabilité des salariés et d’accompagner les entreprises face aux mutations économiques et soutenir leur compétitivité.
 
@@ -3244,7 +3240,7 @@ L’année 2022 a également été marquée par la poursuite d’un fort dynamis
 
 Par ailleurs, le dispositif de déduction forfaitaire des cotisations sociales patronales au titre des rémunérations relatives aux heures supplémentaires (1,5 € par heure supplémentaire), réservé depuis le 1er septembre 2012 aux employeurs dont l’effectif est inférieur à 20 salariés, a été élargi aux entreprises de 20 à 249 salariés pour les heures supplémentaires effectuées à compter du 1er octobre 2022 (loi n° 2022-1158 portant Mesures d’Urgence pour la Protection du Pouvoir d’Achat promulguée le 16 août 2022). Cet élargissement s’est traduit par une hausse des montants à compenser au titre de cette exonération.
 
-##### • Faciliter et renforcer l’insertion dans l’emploi par le développement de l’alternance
+- Faciliter et renforcer l’insertion dans l’emploi par le développement de l’alternance
 
 Le développement de l’apprentissage notamment aux premiers niveaux de qualification constitue un enjeu essentiel des politiques publiques de formation et d’emploi.
 
@@ -3263,7 +3259,7 @@ L’ensemble des secteurs de l’économie ont recours à l’apprentissage ains
 
 La dynamique observée du marché du travail bénéficie également aux apprentis. En effet, le taux d’insertion des apprentis six mois après leur sortie de formation initiale a progressé de près de cinq points (65  % pour des jeunes sortis d’apprentissage en 2021 contre 60 % en 2021 pour des jeunes sortis d’apprentissage en 2020) après une relative stabilité entre 2020 et 2021.
 
-##### • Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la ville par la généralisation des emplois francs
+- Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la ville par la généralisation des emplois francs
 
 En 2022, l’État a réaffirmé une intensification de son action en direction des habitants des quartiers prioritaires de la politique de la ville (QPV) par la mobilisation du dispositif emplois francs. Lancée en 2018, cette aide à l’embauche de personnes résidentes en QPV en contrat à durée indéterminée (CDI) ou contrat à durée déterminée (CDD) de plus de 6 mois apporte une réponse aux barrières à l’emploi que peuvent rencontrer de nombreux habitants des quartiers populaires.
 
@@ -3292,7 +3288,7 @@ France compétences assure également la tenue des Répertoires nationaux des ce
 
 - le répertoire spécifique.
 
-##### • L’Agence pour la formation professionnelle des adultes (Afpa)
+- L’Agence pour la formation professionnelle des adultes (Afpa)
 
 L’Afpa est un contributeur essentiel du service public de l’emploi orienté vers une société apprenante. L’État exerce, depuis sa transformation en établissement public industriel et commercial (EPIC) le 1 er janvier 2017, un contrôle administratif, stratégique et financier sur l’opérateur.
 
@@ -3310,7 +3306,7 @@ Le programme 103 permet le financement des missions de service public de l’age
 
 - l’appui aux opérateurs chargés du conseil en évolution professionnelle (CEP) et la contribution à l’égal accès sur l’ensemble du territoire aux services publics de l’emploi et de la formation professionnelle et à la promotion de la mixité des métiers. L’Afpa, pour promouvoir l’insertion et la qualification des publics, déploie une offre de service visant un accompagnement renforcé permettant une sécurisation des parcours. Cette offre spécifique touche de nombreux publics fragiles : les jeunes (15 000 jeunes accueillis pour 19 000 places dans 9 ateliers) ; les primo-arrivants intégrés dans deux promotions de Hope ; les résidents de QPV (1 600 ateliers et rendez-vous individualisés). L’Afpa promeut également la mixité des métiers par des actions de sensibilisation, l’organisation des Trophées pour elle et la tenue d’ateliers mixité pour les stagiaires de la formation présents dans les centres. Enfin, l’agence, pour soutenir les initiatives territoriales et les projets d’insertion et de qualification des publics fragiles menés par les DREETS/DDETS, propose un appui à l’ingénierie de parcours, la réalisation de diagnostics territoriaux ou la conception d’outils partagés. Dans ce cadre, et pour accompagner les dynamiques expérimentales des SPIE dans les territoires, l’Afpa propose également un appui à l’ingénierie et à la compréhension du territoire.
 
-##### • Centre Inffo
+##### Centre Inffo
 
 Centre Inffo est un opérateur du ministère du travail, qui constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle. Il élabore, capitalise et diffuse l’information et la documentation d’intérêt national, plus particulièrement, aux pouvoirs publics, partenaires sociaux et professionnels de l’orientation et de la formation. Il réalise cette mission en liaison avec les dispositifs régionaux d’information, en particulier les CARIF-OREF.
 
@@ -4550,11 +4546,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 4 162 580 257 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7041,11 +7033,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 8 779 796 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9160,11 +9148,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 10 509 449 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9814,7 +9798,7 @@ Les dépenses de titre 2 (26 386 € en AE et CP) et de titre 6 (80 968 € 
 
 Les dépenses de fonctionnement effectuées sur l’action n° 13 s’élèvent à 24,99 M€ en AE et 25,51 M€ en CP et se décomposent de la façon suivante :
 
-##### • Les dépenses de fonctionnement hors SCSP : 11,44 M€ en AE et 11,96 M€ en CP
+- Les dépenses de fonctionnement hors SCSP : 11,44 M€ en AE et 11,96 M€ en CP
 
 <!-- tableau id=p248-t674 pages=248 -->
 • Les dépenses de fonctionnement hors SCSP : 11,44 M€ en AE et 11,96 M€ en CP
@@ -9853,7 +9837,7 @@ Le dispositif d’appui aux réorganisations et aux évolutions managériales en
 
 En 2022, l’accompagnement des nouvelles structures issues de la réforme OTE s’est poursuivi.  Les premiers accompagnements initiés en 2020 ont été complétés en fonction des premiers diagnostics réalisés. Ce chantier va se poursuivre en 2023. En parallèle, il a été commencé un accompagnement des directions d’administration centrale impactées par une réorganisation (DAJ, DGT).
 
-##### • La SCSP versée à l’INTEFP : 13,55 M€ en AE et en CP
+##### La SCSP versée à l’INTEFP : 13,55 M€ en AE et en CP
 
 Opérateur de l’État, l’INTEFP est en charge de la formation initiale des inspecteurs du travail et de la formation continue des agents rémunérés sur le programme 155 et affectés dans les D(R)(I)EETS et, à ce titre, il bénéficie d’une subvention pour charges de service public destinée à financer chaque année son fonctionnement, sa masse salariale et son activité. En 2022, la SCSP allouée à ce titre s’élève à 13 080 218 € en AE et en CP.
 

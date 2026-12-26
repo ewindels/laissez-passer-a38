@@ -6772,11 +6772,14 @@ L’exonération est limitée à une durée maximum de 119 jours ouvrés conséc
 
 Le dispositif transitoire mis en place pour les années 2019-2020, puis jusqu’à fin 2022 a consisté à aligner le champ des cotisations exonérées sur celui des allègements généraux et la modification du plateau d’exonération dans les conditions suivantes :
 
-· exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019) ; · puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019) ;
+- exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019) ;
+- puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019) ;
 
-· et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC. L’annonce du Gouvernement du relèvement du plateau d’exonération à 1.25 SMIC à partir de mai 2024 modifie la courbe de dégressivité de la manière suivante :
+- et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC. L’annonce du Gouvernement du relèvement du plateau d’exonération à 1.25 SMIC à partir de mai 2024 modifie la courbe de dégressivité de la manière suivante :
 
-· exonération totale pour une rémunération mensuelle inférieure ou égale à 1,25 SMIC mensuel ; · puis dégressive pour les rémunérations comprises entre 1,25 SMIC mensuel et 1,6 SMIC ; · et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
+- exonération totale pour une rémunération mensuelle inférieure ou égale à 1,25 SMIC mensuel ;
+- puis dégressive pour les rémunérations comprises entre 1,25 SMIC mensuel et 1,6 SMIC ;
+- et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
 
 ###### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

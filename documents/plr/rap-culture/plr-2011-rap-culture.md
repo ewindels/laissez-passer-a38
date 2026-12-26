@@ -211,13 +211,9 @@ Indicateur 224-2.1 : Part des enfants et adolescents ayant bénéficié d’une 
 
 L’indicateur permettant d’illustrer l’action du ministère en matière de politique patrimoniale est la « fréquentation des institutions patrimoniales et architecturales ». Le ministère entend en effet conforter le niveau élevé de fréquentation de ses institutions observé au cours des dernières années. Il faut cependant noter que le résultat de cet indicateur est également très sensible à la conjoncture nationale et internationale, comme l'influence de la crise économique et financière l'a démontré encore en 2010. L’indicateur du programme « Création » retenu au niveau de la mission est le «renouvellement des bénéficiaires des dispositifs de soutien à la création » qui se décline en deux sous-indicateurs : « part des artistes bénéficiant pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État » et « taux d’entrée des équipes artistiques dans les dispositifs de conventionnement et d’aides à projet ». Les cibles proposées visent un maintien du niveau de renouvellement des bénéficiaires, socle jugé satisfaisant. Dans le domaine de la transmission des savoirs (à travers l’action des établissements d'enseignement supérieur du ministère) et dans celui de la démocratisation de l'accès à la culture (notamment par le biais de l'éducation artistique et culturelle), les indicateurs qui permettent d’illustrer l’action du ministère en la matière sont :
 
-### – le « taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture » : une enquête
+- le « taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture » : une enquête nationale annuelle menée par le ministère montre que l’insertion des diplômés est satisfaisante, atteignant, 3 ans après le diplôme, un niveau de plus de 80 % dans un emploi en rapport avec la formation reçue ;
 
-nationale annuelle menée par le ministère montre que l’insertion des diplômés est satisfaisante, atteignant, 3 ans après le diplôme, un niveau de plus de 80 % dans un emploi en rapport avec la formation reçue ;
-
-### – la « part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle » dont
-
-le niveau en augmentation en 2011 à nouveau souligne le dynamisme des actions locales.
+- la « part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle » dont le niveau en augmentation en 2011 à nouveau souligne le dynamisme des actions locales.
 
 <!-- p. 13 -->
 <!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Culture 13 -->
@@ -1716,9 +1712,7 @@ Les dépenses de fonctionnement correspondent à :
 
 AE et 12,9 M€ en CP versés en catégorie 31 auxquels s’ajoutent 0,7 M€ en AE=CP versé en titre 6) et par le Centre des monuments nationaux (5,5 M€ en AE=CP versés en catégorie 32), soit un total de 13,3 M€ en AE et 19,1 M€ en CP ;
 
-- des dépenses de rénovation des monuments historiques de l’État, assurés par les opérateurs sur leurs bâtiments
-
-(7,89 M€ en AE=CP versés en catégorie 32) et par le Centre des monuments nationaux (13,3 M€ en AE et 12,9 M€ en CP).
+- des dépenses de rénovation des monuments historiques de l’État, assurés par les opérateurs sur leurs bâtiments (7,89 M€ en AE=CP versés en catégorie 32) et par le Centre des monuments nationaux (13,3 M€ en AE et 12,9 M€ en CP).
 
 ### Dépenses de fonctionnement courant : 7,13 M€ en AE et 12,92 M€ en CP
 
@@ -4022,9 +4016,7 @@ L'écart entre les crédits votés en LFI 2011 et l'exécution sur le programme 
 
 - la réserve de précaution appliquée à l'opérateur (162 K€ en AE=CP) ;
 
-- le versement d'une subvention complémentaire d'investissement pour le financement des travaux du musée d'Ennery
-
-(350 K€ en CP et 850 K€ en AE) ;
+- le versement d'une subvention complémentaire d'investissement pour le financement des travaux du musée d'Ennery (350 K€ en CP et 850 K€ en AE) ;
 
 - la compensation de la gratuité de l'accès aux collections permanentes pour les 18-25 ans (93 K€) et pour les enseignants (37 K€).
 
@@ -4281,9 +4273,7 @@ Parallèlement, la RMN-GP a amorcé une refonte importante de son système d’i
 
 Au-delà de ce travail de consolidation, l’établissement a obtenu de bons résultats tant dans ses activités culturelles et numériques que dans ses activités commerciales. De ce point de vue, 2011 a été marquée par :
 
-- une progression de la fréquentation payante de 2 % dans les nouveaux établissements publics sous convention
-
-(Fontainebleau, Orangerie, Sèvres) et une légère diminution dans les musées nationaux à statut de services à compétence nationale. Au total, les expositions organisées par la RMN-GP en 2011 ont attiré 2,5 millions de visites, dont 1,5 millions pour le Grand Palais ;
+- une progression de la fréquentation payante de 2 % dans les nouveaux établissements publics sous convention (Fontainebleau, Orangerie, Sèvres) et une légère diminution dans les musées nationaux à statut de services à compétence nationale. Au total, les expositions organisées par la RMN-GP en 2011 ont attiré 2,5 millions de visites, dont 1,5 millions pour le Grand Palais ;
 
 - un dynamisme des acquisitions d’œuvres sur « mécénat fiscal » (19,2 M€) ;
 
@@ -5619,9 +5609,7 @@ Les crédits dépensés ont permis de soutenir les pôles de ressource, de reche
 
 - dans le domaine chorégraphique (1,5 M€) : la Cinémathèque de la danse (0,40 M€, auxquels il faut ajouter 0,35 M€ imputés de manière erronée sur l’action 02) dont l’installation dans les locaux du Centre national de la danse devrait accroître la visibilité et permettre le développement de projets partenariaux ;
 
-- dans le domaine théâtral, à hauteur de 2,38 M€ : le Centre national du théâtre (2,07 M€), la Maison Jean Vilar
-
-(0,22 M€) ou encore la Société d'histoire du théâtre (0,09 M€) ;
+- dans le domaine théâtral, à hauteur de 2,38 M€ : le Centre national du théâtre (2,07 M€), la Maison Jean Vilar (0,22 M€) ou encore la Société d'histoire du théâtre (0,09 M€) ;
 
 - dans le domaine du cirque et des arts de la rue : l’association Hors les Murs (0,86 M€). Festivals et résidences : 9,97 M€ en AE=CP consommés, au-delà de la prévision initiale de 9,86 M€ en AE=CP Les crédits dépensés concernent les huit festivals emblématiques suivis par l’administration centrale, dont notamment ceux d’Avignon (3,62 M€), d’Aix-en-Provence (3,57 M€) et d’Automne (1,25 M€), ainsi que le Printemps de Bourges (0,34 M€) ou encore Musica (0,82 M€). Structuration des professions et de l'économie du secteur du spectacle vivant : 9,32 M€ en AE=CP, légèrement en-deçà de la prévision budgétaire initiale, d’un montant de 9,46 M€ en AE=CP
 
@@ -5633,9 +5621,7 @@ Ces crédits regroupent les crédits relatifs au fonds de professionnalisation e
 
 - le fonds de professionnalisation et de solidarité prévu dans le cadre du protocole d'accord 2006 pour les annexes VIII et X de l'assurance chômage, avec une subvention de l’État d’un montant de 3,67 M€ ;
 
-- le soutien aux contenus culturels discographiques qui regroupe les aides à Musiques françaises d’aujourd’hui
-
-(0,18 M€) et au Bureau export du disque (0,5 M€). Par son réseau de correspondants, présents dans des pays-clés pour le marché de la musique, le bureau export, financé en partenariat avec les professionnels, contribue au rayonnement de nos artistes et à la diffusion de la création musicale française à l’étranger.
+- le soutien aux contenus culturels discographiques qui regroupe les aides à Musiques françaises d’aujourd’hui (0,18 M€) et au Bureau export du disque (0,5 M€). Par son réseau de correspondants, présents dans des pays-clés pour le marché de la musique, le bureau export, financé en partenariat avec les professionnels, contribue au rayonnement de nos artistes et à la diffusion de la création musicale française à l’étranger.
 
 ### Les dépenses d’intervention – investissement gérées en administration centrale
 
@@ -8502,9 +8488,7 @@ Partant d’une exécution 2010 hors CAS Pensions d’un montant de 449,38 M€,
 
 - l’apurement d’un report de charge de 2009 relatif à la mise en place d’un nouveau cadre de gestion pour les agents titulaires (-1,23 M€) ;
 
-- le report sur 2011 d’une charge de l’année 2010 relative au reclassement de certains agents non titulaires
-
-(+0,22 M€). A contrario, sont réintégrées dans le socle les recettes exceptionnelles venues en réduction de la dépense 2010. D’un montant total de 6,47 M€, celles-ci correspondent essentiellement aux remboursements de mises à disposition d’agents du ministère au profit d’autres ministères ou d’organismes distincts de l’État ou aux remboursements de trop-perçus par des agents ou des organismes sociaux. La ligne « Autres » figurant au bas du tableau des facteurs d’évolution de la masse salariale comprend notamment :
+- le report sur 2011 d’une charge de l’année 2010 relative au reclassement de certains agents non titulaires (+0,22 M€). A contrario, sont réintégrées dans le socle les recettes exceptionnelles venues en réduction de la dépense 2010. D’un montant total de 6,47 M€, celles-ci correspondent essentiellement aux remboursements de mises à disposition d’agents du ministère au profit d’autres ministères ou d’organismes distincts de l’État ou aux remboursements de trop-perçus par des agents ou des organismes sociaux. La ligne « Autres » figurant au bas du tableau des facteurs d’évolution de la masse salariale comprend notamment :
 
 - le rachat des jours déposés sur les comptes épargne temps (1,52 M€) ;
 
@@ -8682,9 +8666,7 @@ Poitiers-Angoulême. L’opération devrait s’achever en 2012. Sur l’action 
 
 - 0,15 M€ en AE=CP en Bretagne pour la numérisation du patrimoine linguistique et culturel breton ;
 
-- 0,09 M€ en CP en Martinique pour le programme régional de la banque numérique des savoirs martiniquais
-
-(BNSM);
+- 0,09 M€ en CP en Martinique pour le programme régional de la banque numérique des savoirs martiniquais (BNSM);
 
 - 0,07 M€ en CP en Alsace pour le centre éducatif du musée Lalique. L’opération s’est achevée en 2011 ;
 

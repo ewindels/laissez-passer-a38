@@ -29,8 +29,6 @@ errata: []
 
 ##### Mai 2018
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
@@ -114,8 +112,6 @@ errata: []
 - Annexes — p. 201
 - Réponse du ministre de l’action et des comptes publics — p. 221
 <!-- /sommaire -->
-
-•
 
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->

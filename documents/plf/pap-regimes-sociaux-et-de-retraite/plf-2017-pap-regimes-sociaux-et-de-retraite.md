@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets pour chaque action et programme de politique publique et de leur méthode de calcul.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets pour chaque action et programme de politique publique et de leur méthode de calcul.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -330,13 +334,13 @@ Cet accord permet ainsi à certaines catégories de bénéficiaires remplissant 
 
 L’article 88-1 de la loi du 21 décembre 2011 portant financement de la sécurité sociale – qui a anticipé d’une génération l’entrée en vigueur de la réforme de 2010 – a toutefois modifié l’équilibre économique de l’accord de 2011. Ce déséquilibre a débouché sur les accords du 11 mars 2014 portant aménagement du CFA pour les conducteurs de transports de marchandises qui :
 
-— portent de 25 à 26 ans le nombre d’années requis pour bénéficier du régime sur la période du 1 er avril 2014 au 1er avril 2015 ;
+- portent de 25 à 26 ans le nombre d’années requis pour bénéficier du régime sur la période du 1 er avril 2014 au 1er avril 2015 ;
 
-— introduisent l’obligation du remplacement d’un salarié par un salarié cotisant au dispositif CFA dans le cadre des contreparties d’embauche ;
+- introduisent l’obligation du remplacement d’un salarié par un salarié cotisant au dispositif CFA dans le cadre des contreparties d’embauche ;
 
-— plafonnent le montant de l’allocation à 1 fois le plafond annuel de la sécurité sociale (contre 1,5 fois précédemment) ;
+- plafonnent le montant de l’allocation à 1 fois le plafond annuel de la sécurité sociale (contre 1,5 fois précédemment) ;
 
-— suppriment la dérogation « carrières longues » introduite par l’accord du 30 mai 2011.
+- suppriment la dérogation « carrières longues » introduite par l’accord du 30 mai 2011.
 
 Ces accords ont été étendus par deux arrêtés du 29 septembre 2015.
 
@@ -400,9 +404,9 @@ Mode de calcul : cet indicateur rapporte l’ensemble des coûts de gestion (fra
 
 Les coûts de gestion prévisionnels augmentent jusqu’en 2016 et diminuent à l’horizon 2017 en raison :
 
-— de l’évolution des salaires et des cotisations patronales qui auront pour effet d’augmenter le coût moyen par agent, contrecarrant ainsi la baisse des effectifs prévue par la COG ;
+- de l’évolution des salaires et des cotisations patronales qui auront pour effet d’augmenter le coût moyen par agent, contrecarrant ainsi la baisse des effectifs prévue par la COG ;
 
-— de la diminution des frais de fonctionnement.
+- de la diminution des frais de fonctionnement.
 
 L’écart entre la prévision (24,7) en PAP 2016 et la réalisation (22,9) du coût de gestion de 2015 s’explique par une erreur de facturation des charges patronales par la SNCF au détriment de la caisse ainsi que par des postes vacants plus importants que prévu.
 
@@ -880,9 +884,10 @@ Pour l’année 2017, le nombre de pensionnés devrait être de 52 982et le nomb
 
 L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la retraite spécifiques au secteur des transports terrestres et plusieurs autres régimes de retraite :
 
-— le congé de fin d’activité des conducteurs routiers (CFA) ; — le complément de pension des conducteurs routiers ; — les pensions des anciens agents des chemins de fer d’Afrique du Nord et d’outre-mer ; — les pensions de certains anciens agents des chemins de fer secondaires au travers de l’ancienne Caisse
-
-autonome mutuelle de retraite (CAMR).
+- le congé de fin d’activité des conducteurs routiers (CFA) ;
+- le complément de pension des conducteurs routiers ;
+- les pensions des anciens agents des chemins de fer d’Afrique du Nord et d’outre-mer ;
+- les pensions de certains anciens agents des chemins de fer secondaires au travers de l’ancienne Caisse autonome mutuelle de retraite (CAMR).
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2017 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
@@ -906,9 +911,7 @@ L’État contribue au financement du congé de fin d’activité (CFA) institu�
 
 Le montant de 79,4 M€ inscrit pour 2017 tient compte :
 
-— du report de 55 à 57 ans de l’âge d’entrée dans les régimes de CFA, — de la répartition de 50 % entre l’État et les partenaires sociaux du surcoût issu de la modification par la loi de financement de la sécurité sociale pour 2012 du calendrier de la réforme des retraites issu de la loi du 9 novembre 2010, — de la suppression par les accords du 11 mars 2014 de la dérogation « carrières longues » introduite par l’accord
-
-du 30 mai 2011.
+- du report de 55 à 57 ans de l’âge d’entrée dans les régimes de CFA, — de la répartition de 50 % entre l’État et les partenaires sociaux du surcoût issu de la modification par la loi de financement de la sécurité sociale pour 2012 du calendrier de la réforme des retraites issu de la loi du 9 novembre 2010, — de la suppression par les accords du 11 mars 2014 de la dérogation « carrières longues » introduite par l’accord du 30 mai 2011.
 
 Pour l’année 2017, le nombre de bénéficiaires devrait être de 8 026 pour le FONGECFA et de 1 041 pour l’AGECFA.
 
@@ -977,7 +980,8 @@ Le programme « Régimes de retraite et de sécurité sociale des marins » port
 
 Depuis le décret n°2010-1009 du 30 août 2010 relatif à l’organisation administrative et financière de l’ Établissement National des Invalides de la Marine (ENIM), le régime social des marins est un établissement public administratif, placé sous la triple tutelle des ministres chargés du budget, de la sécurité sociale et de la mer. Le régime de sécurité sociale des marins géré par l’ENIM est un régime spécial, au sens de l’article L. 711.1 du code de la sécurité sociale, qui offre une protection contre :
 
-– les risques maladie, accident, invalidité (liés ou non à la profession), maternité et décès, assurés par la Caisse générale de prévoyance (régie par le décret du 17 juin 1938 modifié) ; – le risque vieillesse, assuré par la Caisse de retraites des marins (régie par le code des pensions de retraite des marins).
+- les risques maladie, accident, invalidité (liés ou non à la profession), maternité et décès, assurés par la Caisse générale de prévoyance (régie par le décret du 17 juin 1938 modifié) ;
+- le risque vieillesse, assuré par la Caisse de retraites des marins (régie par le code des pensions de retraite des marins).
 
 L’ENIM développe également une action sanitaire et sociale en direction du monde maritime en servant des prestations aux marins, pensionnés et ayants droit, ainsi qu’en subventionnant des institutions sociales œuvrant dans les domaines de la prévention des risques liés à leur activité et de l’amélioration des conditions de vie des gens de mer.
 
@@ -1095,7 +1099,8 @@ Rapport entre la durée moyenne d’activité et la durée moyenne de service de
 
 Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension peut être appréhendé à partir des décès de l’année. Sa baisse résulte de deux phénomènes allant dans le même sens :
 
-– une diminution constante de la durée d’activité au titre du régime -17 % depuis 2000 ; – une augmentation de la durée de perception de la pension +20 % depuis 2000.
+- une diminution constante de la durée d’activité au titre du régime -17 % depuis 2000 ;
+- une augmentation de la durée de perception de la pension +20 % depuis 2000.
 
 En fait, les données relatives à la durée moyenne d’activité résultent de l’addition de deux sous populations très différentes : d’une part les marins qui ont effectué l’essentiel de leur activité à la mer ; d’autre part, ceux pour qui le régime de retraite des marins a été un régime de « passage » dans une carrière professionnelle et dont l’essentiel des droits à retraite relèvent d’autres régimes, notamment le régime général. Ces données font l’objet d’une fiabilisation rétroactive chaque année.
 
@@ -1126,7 +1131,8 @@ Les deux premiers indicateurs de cet objectif sont déclinés autour de la maît
 
 Pour ces deux indicateurs, les prévisions des coûts de soutien se basent sur le budget primitif, ce qui peut entraîner des écarts avec le réalisé :
 
-— la recherche de la performance se fera sur l’acte le plus complexe à savoir la primo liquidation d’une pension, dont on peut calculer le coût unitaire en divisant les coûts de personnel de l’action par le nombre de dossiers traités. Ces coûts de personnel s’entendent comme les agents affectés directement à la liquidation mais aussi la quote-part de la gestion « vieillesse » rattachable aux restes des activités de l’établissement (recouvrement, comptabilité, juridique, informatique…). Il est à noter que le travail à fournir pour la liquidation d’une première pension est très variable selon les régimes de retraite. En effet, la reconstitution de la carrière du futur pensionné de L’ENIM est complexe eu égard au mode de décompte des droits retraites (au jour le jour), à la multiplicité des métiers qu’il a pu être amené à exercer successivement (salarié, patrons, services à terre, saisonnier, pêche / commerce) et à la non linéarité de sa carrière ; — un ratio global divisant le montant des dépenses de soutien (dépenses de personnel et frais de fonctionnement) par le montant des dépenses de l’action permet, en ramenant à l’euro dépensé, de mesurer les coûts de gestion de l’action.
+- la recherche de la performance se fera sur l’acte le plus complexe à savoir la primo liquidation d’une pension, dont on peut calculer le coût unitaire en divisant les coûts de personnel de l’action par le nombre de dossiers traités. Ces coûts de personnel s’entendent comme les agents affectés directement à la liquidation mais aussi la quote-part de la gestion « vieillesse » rattachable aux restes des activités de l’établissement (recouvrement, comptabilité, juridique, informatique…). Il est à noter que le travail à fournir pour la liquidation d’une première pension est très variable selon les régimes de retraite. En effet, la reconstitution de la carrière du futur pensionné de L’ENIM est complexe eu égard au mode de décompte des droits retraites (au jour le jour), à la multiplicité des métiers qu’il a pu être amené à exercer successivement (salarié, patrons, services à terre, saisonnier, pêche / commerce) et à la non linéarité de sa carrière ;
+- un ratio global divisant le montant des dépenses de soutien (dépenses de personnel et frais de fonctionnement) par le montant des dépenses de l’action permet, en ramenant à l’euro dépensé, de mesurer les coûts de gestion de l’action.
 
 Le troisième indicateur retrace l’efficacité de l’établissement dans le recouvrement des cotisations. C’est un objectif de performance sur une action déterminante – la contribution des bénéficiaires du régime – pour la légitimité d’appel à la solidarité nationale et inter-régimes. L’efficacité du recouvrement (hors départements d’outre-mer) est mesurée par le calcul du taux de recouvrement global, qui met en évidence la différence entre les recettes potentielles et les recettes réelles de l’établissement, tout en indiquant l’efficacité globale des services chargés de collecter les recettes.
 

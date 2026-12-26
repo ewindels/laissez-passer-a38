@@ -31,11 +31,11 @@ errata: []
 
 ###### La mission Midy, c'est...
 
-###### → Une mission auprès du Gouvernement d’une durée de six mois lancée en janvier 2023 par la
+- Une mission auprès du Gouvernement d’une durée de six mois lancée en janvier 2023 par la
 
 ###### Première ministre Elisabeth Borne.
 
-###### → Une mission sur le soutien à l’investissement dans les start-ups et PME innovantes qui doit donner lieu à un rapport assorti de propositions concrètes en vue d’une mise en œuvre effective à partir de 2024.
+- Une mission sur le soutien à l’investissement dans les start-ups et PME innovantes qui doit donner lieu à un rapport assorti de propositions concrètes en vue d’une mise en œuvre effective à partir de 2024.
 
 ###### Auprès des ministres :
 
@@ -129,7 +129,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 #### 2.
 
-###### → aide pour embaucher : élargit l’exonération de charges
+- aide pour embaucher : élargit l’exonération de charges
 
 ###### Alors que notre écosystème est
 
@@ -157,7 +157,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### transition écologique et la réindustria-
 
-###### → aide pour lever des fonds : incite les particuliers à investir
+- aide pour lever des fonds : incite les particuliers à investir
 
 ###### ou une JEIR, c'est participer à l'innovation,
 
@@ -191,7 +191,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### d’emplois se fait dans les jeunes entreprises.
 
-###### → aide en trésorerie : permet aux JEIC et JEIR de toucher
+- aide en trésorerie : permet aux JEIC et JEIR de toucher
 
 ###### nos PME, nos territoires et nos diversités.
 
@@ -205,7 +205,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### plus d’emplois indirects. Pour atteindre le plein
 
-###### → aide pour accéder à la commande publique : permet
+- aide pour accéder à la commande publique : permet
 
 ###### par le contexte géopolitique et la montée
 
@@ -710,7 +710,7 @@ En 2012, Bpifrance, naît de la fusion d’Oséo, de CDC Entreprises, du Fond st
 
 Parmi les plus importants, nous pouvons notam-ment citer Station F, lancée en 2017 par Xavier Niel. Depuis sa création, Station F a accueilli plus de 5 000 start-ups, dont un tiers étrangères, et 35 administrations publiques. Plus de la moitié des en-treprises du CAC 40 ont mis en place une structure d’incubation de start-up.
 
-→ La Bourse French Tech destinée aux en-trepreneurs accompagnés par des accéléra-teurs et aux jeunes pousses de moins d’un an, avec des subventions pouvant couvrir jusqu’à 70% des dépenses éligibles dans la limite de 30 000 €.
+- La Bourse French Tech destinée aux en-trepreneurs accompagnés par des accéléra-teurs et aux jeunes pousses de moins d’un an, avec des subventions pouvant couvrir jusqu’à 70% des dépenses éligibles dans la limite de 30 000 €.
 
 ###### D. Beaucoup a déjà été fait en faveur de l’écosystème des start-ups
 
@@ -724,7 +724,7 @@ développant un réseau d’entreprises numériques, et portant un projet ambiti
 
 ###### a. Bpifrance, un succès
 
-→ Des aides financières lors de la phase de recherche et de développement comme l’Aide pour la Faisabilité de l’Innovation (AFI) ou l’Aide pour le Développement de l’Innova-tion (ADI), une avance remboursable en cas de succès ou un prêt à taux zéro pour l’Inno-vation pouvant atteindre 3 M€.
+- Des aides financières lors de la phase de recherche et de développement comme l’Aide pour la Faisabilité de l’Innovation (AFI) ou l’Aide pour le Développement de l’Innova-tion (ADI), une avance remboursable en cas de succès ou un prêt à taux zéro pour l’Inno-vation pouvant atteindre 3 M€.
 
 Depuis sa création en 2012, la Banque publique d’in-vestissement (Bpifrance) a soutenu plus de 535 000 TPE-PME-ETI et grandes entreprises en contribuant à injecter 260 Md€ de financement/investissement et 190 Md€ d’assurance-crédit à l’export. Dans le cadre de la relance économique suite à la crise sanitaire, Bpifrance a mobilisé plus de 50 Md€ pour les entre-prises. Grâce à des accords avec la Banque européenne d’investissement (BEI), elle a levé 4,5 Md€ pour finan-cer les PME et ETI innovantes. Au total, Bpifrance a accompagné la création de 350 000 entreprises et a permis à 1 700 PME de devenir des ETI.
 
@@ -732,7 +732,7 @@ Depuis sa création en 2012, la Banque publique d’in-vestissement (Bpifrance) 
 
 Fondée en 2013, la Mission French Tech, présente dans 119 villes (43 en France et 63 à l’internatio-nal) réparties entre 49 pays est un pilier sur lequel l’écosystème peut s’appuyer pour favoriser son déve-loppement. Elle dispose de trois leviers d’interven-tion. Elle labellise les écosystèmes métropolitains
 
-→ Des prêts d’amorçage, des prêts d’amor-çage investissement pouvant atteindre 500 000 € et des prêts « innovation » allant jusqu’à 5 M€.18
+- Des prêts d’amorçage, des prêts d’amor-çage investissement pouvant atteindre 500 000 € et des prêts « innovation » allant jusqu’à 5 M€.18
 
 \14. IEA, Net Zero by 2050. A Roadmap for the Global Energy Sector, mai 2021 15. https://www.institutmontaigne.org/analyses/technologies-numeriques-comprendre-le-retard-croissant-de-leurope-en-huit-graphiques https://www.institutmontaigne.org/analyses/technologies-numeriques-comprendre-le-retard-croissant-de-leurope-en-huit-graphiques ; AUSSILLOUX Vincent, GOUARDO Christophe, Mobiliser l'épargne pour le financement des start-ups, France Stratégie, janvier 2017 16. Ministère délégué chargé des PME, de l'Innovation et de l'Économie numérique, L'initiative « French Tech ». Pour la croissance et le rayonnement de l'écosystème numérique français, 27 novembre 2013 ; https://www.economie.gouv.fr/la-mission-french-tech-reaffirme-le-role-central-des-capitales-et-communautes-dans-son https://www.economie.gouv.fr/la-mission-french-tech-reaffirme-le-role-central-des-capitales-et-communautes-dans-son
 
@@ -830,7 +830,7 @@ AGRICULTURE, AGROALIMENTAIRE ET FORÊT 80,4 millions €
 
 Le Président de la République, Emmanuel Macron, dévoilait en 2022 le plan d’investisse-ment France 2030 qui doit permettre de rattra-per le retard industriel français, d’investir mas-sivement dans les technologies innovantes ou encore de soutenir la transition écologique.
 
-###### → produire en France, d’ici 2030, le premier avion bas-carbone
+- produire en France, d’ici 2030, le premier avion bas-carbone
 
 PRODUCTION D’ÉNERGIE DÉCARBONÉE 105 millions €
 
@@ -842,7 +842,7 @@ MATIÈRES PREMIÈRES 132,3 millions €
 
 FRANCE 2030 RÉGIONALISÉ 397,6 millions €
 
-→ investir dans une alimentation saine, durable et traçable, afin d’accélérer la révolution agri-cole et alimentaire sur laquelle la France est un pays leader
+- investir dans une alimentation saine, durable et traçable, afin d’accélérer la révolution agri-cole et alimentaire sur laquelle la France est un pays leader
 
 TECHNOLOGIES NUMÉRIQUES 645,9 millions €
 
@@ -852,7 +852,7 @@ FORMATIONS ET ENSEIGNEMENT 495,1 millions €
 
 ###### 10 priorités ont dans ce cadre été dégagées pour mieux comprendre, mieux vivre et mieux produire, à l’horizon 2030.
 
-→ produire en France au minimum 20 biomédi-caments, en particulier contre les cancers, les maladies chroniques, dont celles liées à l’âge et créer les dispositifs médicaux de demain
+- produire en France au minimum 20 biomédi-caments, en particulier contre les cancers, les maladies chroniques, dont celles liées à l’âge et créer les dispositifs médicaux de demain
 
 ###### c. Scale-Up Europe
 
@@ -862,37 +862,37 @@ et à combler les lacunes en matière d’accès au fi-nancement, notamment pour
 
 En 2021, le Président Emmanuel Macron annon-çait le lancement de « Scale-Up Europe », une ini-tiative européenne visant à créer des champions européens de la tech. Scale-Up Europe est une communauté de plus de 150 fondateurs, investis-seurs, cadres et scientifiques européens.
 
-###### → favoriser l’émergence d’une offre française de petits réacteurs modulaires (SMR) d’ici 2035, et soutenir l’innovation de rupture dans la filière
+- favoriser l’émergence d’une offre française de petits réacteurs modulaires (SMR) d’ici 2035, et soutenir l’innovation de rupture dans la filière
 
-###### → placer la France en tête de la production des contenus culturels et créatifs
+- placer la France en tête de la production des contenus culturels et créatifs
 
 ###### d. Programmes transverses
 
-###### → devenir le leader de l’hydrogène vert et des énergies renouvelables en 2030
+- devenir le leader de l’hydrogène vert et des énergies renouvelables en 2030
 
 ###### Mieux comprendre
 
 La France a mis en place certains programmes transverses comme le plan « Deep Tech » lancé en 2019 avec un budget de 2,5 Md€ sur 5 ans. Ce plan, mis en œuvre par Bpifrance, comporte trois leviers : stimuler la création, accompagner la croissance et dynamiser les écosystèmes d’innovation sur les ter-ritoires et par filières. Depuis son lancement, il a contribué à la création de 200 start-ups.
 
-→ décarboner notre industrie afin de respecter l’engagement de baisser, entre 2015 et 2030, 35% de nos émissions de gaz à effet de serre dans ce secteur
+- décarboner notre industrie afin de respecter l’engagement de baisser, entre 2015 et 2030, 35% de nos émissions de gaz à effet de serre dans ce secteur
 
-###### → prendre toute notre part dans l’aventure spatiale
+- prendre toute notre part dans l’aventure spatiale
 
 ###### L’initiative se concentre sur quatre thématiques :
 
-###### → l’attraction et la formation des talents
+- l’attraction et la formation des talents
 
-###### → investir dans le champ des grands fonds marins
+- investir dans le champ des grands fonds marins
 
-###### → l’accès au financement
+- l’accès au financement
 
-###### → la collaboration entre les start-ups et les grands
+- la collaboration entre les start-ups et les grands
 
-###### → produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides
+- produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides
 
 ###### groupes
 
-###### → le développement des technologies de rupture
+- le développement des technologies de rupture
 
 ###### 4. Les start-ups, PME innovantes et PME de croissance peuvent aussi bénéficier de nom-breux dispositifs fiscaux et sociaux
 
@@ -1169,21 +1169,21 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ### 1 million de start-ups
 
-###### → Ce sont des jeunes entreprises qui innovent
+###### Ce sont des jeunes entreprises qui innovent
 
-###### → Ce sont déjà 5 à 10% des emplois
+###### Ce sont déjà 5 à 10% des emplois
 
 ###### et qui sont capables de fortes croissance
 
-###### → Ce sont des emplois dans tous les territoires :
+- Ce sont des emplois dans tous les territoires :
 
-###### → Ce sont des TPE, PME et ETI
+###### Ce sont des TPE, PME et ETI
 
 ###### 70% sont hors d’Île-de-France
 
-###### → Ce sont aussi 30 « licornes » valorisées à plus
+###### Ce sont aussi 30 « licornes » valorisées à plus
 
-###### → Ce sont des emplois de tous les types,
+- Ce sont des emplois de tous les types,
 
 ###### de 1Md€ dans tous les secteurs et des services utilisés régulièrement par les Français comme :
 
@@ -1612,7 +1612,7 @@ vente commerciale ne remonte pas à plus de 7 ans. De plus, une exemption d’im
 
 ###### Il faut mobiliser l’épargne privée dormante, en s’inspirant des écosystèmes les plus avancés en la matière.
 
-###### • Le Royaume-Uni
+###### Le Royaume-Uni
 
 ###### C’est le premier écosystème de start-ups en Europe. Il y existe trois dispositifs d’investissements directs et indirects dans les start-ups et PME innovantes.
 
@@ -1712,7 +1712,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 29 -->
 
-###### • La Suède
+###### La Suède
 
 Le gouvernement fédéral a mis en place depuis 2013 des subventions des investissements privés dans des start-ups avec le programme « INVEST - Subvention pour le capital-risque », lointain équi-valent du SEIS/EIS en moins poussé. Ce dispositif a d’ailleurs été élargi depuis le 6 février 2023. À ce titre, les Business Angels peuvent recevoir une sub-vention non-imposable représentant 25% de leur investissement via des acquisitions directes d’ac-tions (contre 20% avant 2023) ou des prêts conver-tibles (contre 10 % avant 2023), s’ils investissent au moins 10 000 € (contre 25 000 € avant 2023) et au plus 200 000 € en capital-risque dans des start-ups. Un plafond d’investissement total de 400 000 € par investisseur est néanmoins fixé.
 
@@ -1756,7 +1756,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 30 -->
 
-###### • L’Espagne
+###### L’Espagne
 
 1 % de ces fondations, représentant 5 à 6 % des fonds ou investissements concernés, ont aussi été créés par l’administration gouvernementale, comme la Fon-dation pour la recherche stratégique (SSF avec un capital sous gestion de 700 M€), la Fondation pour le développement du savoir et des qualifications (KKS, 400 M€), la Fondation pour la recherche straté-gique sur l’environnement (MISTRA, 300 M€). Ces diverses fondations, et en particulier la sphère Wallenberg regroupant 16 fondations, allouent leurs dividendes à la recherche appliquée et à des projets stratégiques et permettent de financer les start-ups de l’amorçage au capital développement. Parmi ces fon-dations, il convient de mentionner la fondation Knut et Alice Wallenberg (KAW) qui octroie actuellement à elle seule 200 M€ par an et est ainsi l’un des plus grands financeurs privés de la recherche en Europe.
 
@@ -1820,7 +1820,7 @@ Par ailleurs, chaque M£ investi via l’EIS permet de créer au moins 4 emplois
 
 Comme conséquence naturelle de ces dispositifs, la communauté de Business Angels britanniques est sept fois plus développée qu’en France avec près de 37 000 Business Angels contre 5 500 en France46. En effet, plus de 97% des Business Angels britanniques sondés par l’association « UK Business Angels » dans son rapport de 2022 ont recours à au moins un des dispositifs, EIS ou SEIS, et plus de 50% ont même recours aux deux dispositifs.
 
-###### • Les États-Unis
+###### Les États-Unis
 
 Dans l’ensemble des mesures soutenant les start-ups aux États-Unis, il existe un dispositif d’incitation fis-cale pour les particuliers pour financer les start-ups : le « Qualified Small Business Stock ». Si l’action est détenue pendant plus de cinq ans, la plus-va-lue n’est pas imposée tandis que le particulier est exonéré de l’impôt sur le revenu, de l’impôt mini-mum de remplacement et de l’impôt de 3,8 % sur le revenu net d’investissement. Afin d’être éligible, il faut que l’investissement ait été effectué dans une société dont les actifs sont inférieurs à 50 M$, que les actions soient acquises en échange d’argent ou de biens, ou en rémunération de services fournis à la société. De plus, la société doit exercer une acti-vité autre qu’une activité de services personnels, de banque, d’assurance, de financement, de location
 
@@ -2023,19 +2023,19 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Les réductions d’impôts doivent pourvoir être obtenues par 3 modalités différentes :
 
-###### • L’option de fonds professionnels labellisés à cet effet devrait aussi être envisagée.
+- L’option de fonds professionnels labellisés à cet effet devrait aussi être envisagée.
 
 Proposition 1c : Jeunes Entreprises - Aide pour lever, pour démocratiser l’investissement dans les start-ups & PME innovantes, nous proposons que pour le premier 1 000€ investis dans une JEIC ou une JEIR, chaque Français puisse bénéficier d’une réduction d’impôt de 50%
 
 utilisé pour des investissements non risqués et peu créateurs d’emplois, comme de la gestion d’actifs immobiliers tels que les sociétés hôtelières ou en-core l’achat d’actions de grandes entreprises cotées. L’objectif de cette proposition est de mettre à profit un dispositif déjà existant afin d’en exclure les actifs peu risqués, peu créateurs de valeur et d’emplois, et qui ne nécessitent pas le concours d’un avantage fis-cal, qui plus est quand il est aussi fort que le « 150-0 B Ter ». De même, la temporalité du dispositif doit être assoupli, afin de laisser le temps aux utilisa-teurs de faire des investissements avisés. Il est donc proposé de passer de 2 à 4 ans le délai d’investisse-ment ouvert par le « 150-0 B Ter ». Initialement mis en œuvre pour lutter contre les abus et les fraudes, son objectif a été en partie dévoyé et peut être utile-ment orienté vers l’investissement productif. Enfin, les BSA-AIR pourront être éligibles au 150-0 B Ter et à la défiscalisation à hauteur de 30 et 50%.
 
-###### → Investissement en direct : le particulier inves-
+###### Investissement en direct : le particulier inves-
 
 Concernant les bons de souscription d’actions (BSA) et BSA-AIR (Accord d’Investissement Rapide), ins-truments financiers d’intéressement au capital social d’une société, il est proposé de les rendre éligibles au volet fiscal du dispositif « Jeunes Entreprises ».
 
 ###### tit directement dans la JEIC ou la JEIR.
 
-###### → Investissement groupé « club deal » : la
+###### Investissement groupé « club deal » : la
 
 mission propose que les investissements dans une SAS qui investirait elle-même à 100% dans des JEIC soient éligibles eux-même à la réduc-tion fiscale de 30%, et à 50% si la SAS investit à 100% dans les JEIR. Il conviendrait par ailleurs de supprimer le frottement fiscal sur l’impôt sur les sociétés pour ces SAS spécifiquement.
 
@@ -2045,7 +2045,7 @@ Dans un second temps, il pourrait être envisagé de réfléchir à la mise en p
 
 Afin d’attirer de nouveaux investisseurs, notam-ment les plus éloignés de ce genre d’investisse-ments, les premiers 1 000 euros investis dans une JEIC pourront faire l’objet d’une réduction fiscale de 50%. Pour exemple, un particulier qui n’a jamais investi d’argent dans une start-up ou PME innovante, pourra investir son 1er 1 000 euros dans une JEIC ou une JEIR et bénéficiera d’une réduction d’im-pôt de 500€. L’investissement de ce 1er 1 000 euros devra faire l’objet d’une procédure administrative la plus simplifiée possible.
 
-###### → Investissement au travers de fonds :
+- Investissement au travers de fonds :
 
 - Les fonds Bpifrance, notamment du type Ave-nir qui participent à la démocratisation de l’in-vestissement dans l’innovation auprès du grand public et qui doivent être fortement soutenus ;
 
@@ -2124,9 +2124,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ### JEIR = Jeune Entreprise d’Innovation de Rupture
 
-###### → Ce sont nos PME de moins de 12 ans capables d’innovation de rupture, parfois appelées Deep Tech.
+- Ce sont nos PME de moins de 12 ans capables d’innovation de rupture, parfois appelées Deep Tech.
 
-###### → Ce sont nos PME de moins de 8 ans capables d’innovation et/ou de forte croissance. Un concept élargi par rapport aux JEI pour prendre en compte tous les types d’innovation.
+- Ce sont nos PME de moins de 8 ans capables d’innovation et/ou de forte croissance. Un concept élargi par rapport aux JEI pour prendre en compte tous les types d’innovation.
 
 SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE 77 76
 
@@ -2258,33 +2258,33 @@ Les propositions du dispositif « Jeunes Entreprises » doivent stimuler l�
 
 ###### 95,9% de votes pour la proposition
 
-###### → Développer le nombre de Business Angels en ac-
+###### Développer le nombre de Business Angels en ac-
 
 ###### 94,3% de votes pour la proposition
 
 ###### compagnant les particuliers intéressés à l’inves-tissement dans des associations dédiées sur tout le territoire
 
-###### → Identifier les jeunes entreprises à potentiel et les accompagner vers le statut JEIC ou JEIR
+- Identifier les jeunes entreprises à potentiel et les accompagner vers le statut JEIC ou JEIR
 
-###### → Inciter les particuliers à investir grâce au disposi-
+###### Inciter les particuliers à investir grâce au disposi-
 
-###### → Mieux utiliser le CII pour engager les PME de
+###### Mieux utiliser le CII pour engager les PME de
 
 ###### tif « Jeunes Entreprises » et notamment la réduc-tion d’impôt de 500€ pour le 1er 1 000€ investis dans une JEIC ou JEIR
 
 ###### plus de 8 ans vers l’innovation et la croissance
 
-###### → Généraliser les rapprochements entre PME à po-
+###### Généraliser les rapprochements entre PME à po-
 
 ###### Laboratoire de la start-up Exotrail, acteur de la logistique dans l'espace
 
-###### → Développer le crowdfunding
+###### Développer le crowdfunding
 
 ###### tentiel et laboratoires sur le modèle de la SATT Paris-Saclay
 
-###### → Renforcer l’éducation financière des jeunes dès
+###### Renforcer l’éducation financière des jeunes dès
 
-###### → Rendre éligible l’incitation fiscale du dispositif
+###### Rendre éligible l’incitation fiscale du dispositif
 
 ###### le lycée
 
@@ -2320,7 +2320,7 @@ Enfin, pour démocratiser l'investissement dans les start-ups et PME innovantes 
 
 La mission s’est aussi saisie de l’attractivité de cet écosystème et de ses entreprises à travers les outils de rémunérations qu’il utilise, en particulier les BSPCE et les BSA. Ces dispositifs doivent bénéficier le plus largement possible aux salariés des start-ups.
 
-###### → Formuler que pour le premier 1 000€ investis
+###### Formuler que pour le premier 1 000€ investis
 
 ###### Guillaume Lerouge, Thales Cyber@Station F
 
@@ -2328,11 +2328,11 @@ La mission s’est aussi saisie de l’attractivité de cet écosystème et de s
 
 La mission propose de réviser certains paramètres des Bons de Souscription de Parts de Créateur d’Entre-prise (BSPCE), pour motiver les salariés et les associer à la réussite de l'entreprise. Le code général des impôts (CGI) limite le recours aux BSPCE aux sociétés dont le capital est détenu directement ou indirectement à 25 % par des personnes physiques. Dans un écosys-tème ayant mûri, avec des structures d’actionnariat plus diluées avec l’entrée de nombreux fonds notam-ment, il apparaît pertinent de revoir les niveaux exi-gés par le passé. Ainsi, la mission suggère de passer à 10 % de détention. De même, seules les entreprises de moins de 15 ans peuvent attribuer des BSPCE. Relever l’âge maximal à 30 ans permettrait de sou-tenir le développement d’entreprises innovantes et de croissance qui sont toujours dans leur phase d’hy-per-croissance afin de conserver et d’attirer des ta-lents dans une concurrence mondiale. Le gain réali-sé lors de la cession des titres souscrits en exercice de BSPCE est soumis au prélèvement forfaitaire unique (PFU), sous réserve que le bénéficiaire exerce son activité dans la société depuis 3 ans. La mission pro-pose de revoir le critère d’ancienneté, pour passer de 3 à 1 an, afin d’accroître la capacité de recrutement des entreprises, l’intéressement des salariés et l'équité entre les différents salariés.
 
-###### → Dans du crowdfunding visant des JEIC ou JEIR, assouplir certaines contraintes limitantes (présidence des SAS, comportement en SA, pu-blicité, etc.)
+- Dans du crowdfunding visant des JEIC ou JEIR, assouplir certaines contraintes limitantes (présidence des SAS, comportement en SA, pu-blicité, etc.)
 
 Des programmes de qualité existent ou sont en cours de mise en œuvre. Si ces initiatives sont ex-cellentes la mission note que le point précis de l’in-clusion et de la diversité dans les start-ups et PME innovantes pourraient faire en soi l’objet d’un tra-vail d’envergure pour formuler des recommanda-tions fortes qui permettraient d’avancer sur ce sujet. La mission tenait toutefois à mettre en avant deux programmes déjà lancés ou en cours d’élaboration qui vont dans la bonne direction.
 
-###### → Rendre les fonds éligibles au crowdfunding comme au Royaume-Uni en assouplissant la législation européenne
+- Rendre les fonds éligibles au crowdfunding comme au Royaume-Uni en assouplissant la législation européenne
 
 ###### Proposition 2c : Embarquer tous les publics – Féminisation, diversités
 
@@ -2340,15 +2340,15 @@ Des programmes de qualité existent ou sont en cours de mise en œuvre. Si ces i
 
 - Le 7 mars 2023, à la veille de la journée inter-nationale des droits des femmes, la Première mi-nistre Elisabeth Borne annonçait le déploiement d’un plan interministériel pour l’égalité entre les femmes et les hommes, grande cause des deux quinquennats du Président de la République. Ce plan pluriannuel s’étalant de 2023 à 2027 pré-voit notamment la création d’un programme d’accompagnement financier pour former 10 000 jeunes filles aux métiers de la tech.
 
-###### → Élargir la base d’entrepreneurs en élargissant la base d’investisseurs à tous les particuliers grâce à la composante fiscale du dispositif « Jeunes Entreprises » accessible à tous
+- Élargir la base d’entrepreneurs en élargissant la base d’investisseurs à tous les particuliers grâce à la composante fiscale du dispositif « Jeunes Entreprises » accessible à tous
 
-###### → Rendre obligatoire la signature du « Pacte Parité »
+###### Rendre obligatoire la signature du « Pacte Parité »
 
 ###### French Tech pour obtenir le statut JEIC ou JEIR
 
-###### → Développer les bourses tech Femmes
+###### Développer les bourses tech Femmes
 
-###### → Développer le programme French Tech Tremplin
+###### Développer le programme French Tech Tremplin
 
 Comme alternative à l’évolution de ces seuils, la mis-sion recommande d’autoriser l’émission de BSPCE pour une entreprise qui ne remplirait pas les condi-tions du régime actuel, en adaptant la fiscalité. La fiscalité pour les entreprises émettant les BSPCE sans pour autant respecter les seuils du régime actuel pourrait être celle non pas du régime des BSPCE mais celle des attributions gratuites d'actions (AGA).
 
@@ -2458,11 +2458,11 @@ Proposition 4 : Mobiliser les grandes entreprises - Obtenir un engagement de n
 
 ###### 89,6% de votes pour la proposition
 
-###### → Des engagements chiffrés
+###### Des engagements chiffrés
 
 Au-delà de mobiliser les moyens des entreprises, il faut s’appuyer sur les universités françaises, portail entre le monde scientifique et celui de l’entreprise. La France dispose de plusieurs fonds universitaires
 
-###### → Une aide à la décision d'achat auprès des start- ups et PME innovantes sur le modèle de l'Euro-pean Champions Alliance
+- Une aide à la décision d'achat auprès des start- ups et PME innovantes sur le modèle de l'Euro-pean Champions Alliance
 
 SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE 91 90
 
@@ -2488,7 +2488,7 @@ Budget pluriannuel - Programme InvestEU
 
 ###### en leur facilitant l’accès à la commande publique à travers de nombreuses plateformes dédiées et appuyé par une vaste campagne de communication.
 
-###### → Mettre en place un index de la commande pu-
+###### Mettre en place un index de la commande pu-
 
 blique envers nos start-ups et PME pour rendre l'acheteur public plus exemplaire et réfléchir à un système de bonus / malus budgétaire entre nos administrations
 
@@ -2496,13 +2496,13 @@ La mission formule plusieurs propositions, en plus du dispositif des « achats i
 
 ###### © Jérémy Barande
 
-###### → Mettre en place un vrai « Buy European Tech Act » et être proactifs face aux blocs américains et chinois
+- Mettre en place un vrai « Buy European Tech Act » et être proactifs face aux blocs américains et chinois
 
 ###### Proposition 7a : Mettre en place un index de la commande publique
 
 ###### Visite du Drahi X-Novation Center (91) et de la start-up EpiLab
 
-###### → Mettre au moins 1Md€ parmi les 400Md€ du
+###### Mettre au moins 1Md€ parmi les 400Md€ du
 
 ###### 95,2% de votes pour la proposition
 
@@ -2510,7 +2510,7 @@ budget de la Défense d'ici 2030 dans nos start-ups et PME, à moitié pour abon
 
 La mission propose la mise en d’un « Bonus / ma-lus » à destination des administrations les moins tournées vers nos PME, et rendre l'acheteur public plus exemplaire.
 
-###### → Réfléchir à la mise en place de Forces d’acquisi- tion rapide dans les ministères sur le modèle du Ministère des Armées
+- Réfléchir à la mise en place de Forces d’acquisi- tion rapide dans les ministères sur le modèle du Ministère des Armées
 
 Pour les achats de montants réduits (par exemple de logiciels), une simplification doit être mise en œuvre. Autre sujet identifié par la mission et la consulta-tion, la culture et la connaissance des acheteurs pu-blics en matière d’innovation et de jeune entreprise. Il faut développer et encourager ces pratiques, et ne pas faire porter le risque pris lors de l’entrée d’un nouveau fournisseur sur le gestionnaire.
 
@@ -2590,17 +2590,17 @@ Ce produit d’épargne est un outil pertinent pour l’investissement de long t
 
 À l’obligation de présentation du label, la mission propose d’ajouter une obligation de présentation d’une gestion pilotée (gestion sous mandat confiée au gestionnaire du contrat). Au sein de cette ges-tion pilotée, on pourra inscrire une part de fonds labellisés EIC (entreprise innovante et de crois-sance) et/ou de capital-investissement. Cette part de fonds EIC pourra être modulée selon la typo-logie de l’épargnant et sa recherche de rendement. Par exemple, elle pourra représenter 5 % pour un profil « dynamique ».
 
-###### → La communication est règlementée et se révèle
+###### La communication est règlementée et se révèle
 
 trop lourde pour les gestionnaires52 : elle inter-vient lors de l'investissement en « Euro-Crois-sance », 3 mois avant l'échéance et à l'échéance de la garantie
 
-###### → Les modalités de calcul sont fixées par arrêté51.
+- Les modalités de calcul sont fixées par arrêté51.
 
 Les fonds « Euro-Croissance » s'appuient sur la ga-rantie en capital (totale ou partielle) promise par l'assureur, comme pour le fonds Euro, mais elle n'est acquise par le souscripteur ou adhérent qu'au terme d'une durée de détention minimale. Le code des assurances fixe à 8 ans la durée de détention minimale (à compter du premier versement), mais un assureur (ou le souscripteur) peut choisir une échéance plus lointaine. Certains fonds prévoient une échéance à 10, 20, 30 voire 40 ans. L'argent déposé n'est pas bloqué jusqu'à l'échéance choisie, mais avant cette échéance, il n’est pas garanti.
 
 Il décrit la manière dont l’assureur doit commu-niquer annuellement sur la richesse transférée ainsi que sur les impacts sur la richesse des fonds en euros. Il est prévu un calcul sur la clôture an-nuelle, consigne génératrice de difficultés lors d’une année comme 2022, avec une forte hausse des taux.
 
-###### → Il est proposé d'alléger l'information à pro-
+###### Il est proposé d'alléger l'information à pro-
 
 duire : une communication sur un pourcentage en phase précontractuelle, une indication sur le montant garanti dans le relevé d'opération d'investissement sur ledit support ou encore une information en pourcentage sur l'ensemble des documents communiqués à l’assuré
 
@@ -2610,9 +2610,9 @@ Afin de développer l’« Euro-Croissance », la sup-pression de l’obligation
 
 ###### Il faut pouvoir acter une prorogation par défaut dans l’« Euro-Croissance » au terme du contrat.
 
-###### → S’agissant des contrats PER, la loi PACTE pré-
+###### S’agissant des contrats PER, la loi PACTE pré-
 
-###### → Dès la souscription du contrat, le souscripteur (ou
+###### Dès la souscription du contrat, le souscripteur (ou
 
 La remise en titres doit être simplifiée. Ouverte par la loi Macron du 6 août 2015, elle présente encore des limites dans sa mise en œuvre. En particulier, l’accord préalable du bénéficiaire est une source de délai et de risque sur la gestion d’un portefeuille ac-tif. Il doit être supprimé afin de faciliter les transmis-sions et la gestion continue des actifs sous-jacents.
 
@@ -2622,7 +2622,7 @@ voit une gestion des fonds « Euro-Croissance » en dehors du canton retraite. I
 
 l’adhérent) et l’assureur doivent pouvoir convenir de la possibilité d’une option de sortie possible en « Euro-Croissance » par défaut. Cela permet de pérenniser l’investissement des assurés au sein de l’« euro croissance » à l’issue de l’échéance initiale.
 
-###### → Aujourd’hui, le code des assurances53 prévoit que
+###### Aujourd’hui, le code des assurances53 prévoit que
 
 l’option contractuelle de sortie par défaut soit un support dont le SRI est inférieur ou égal à 2 et ne permet pas le maintien dans l’« Euro-Crois-sance » au terme du contrat initial. Il faut donc ajouter l’ « euro croissance » comme option de sortie possible.
 
@@ -2636,19 +2636,19 @@ Afin de corriger les difficultés opérationnelles ren-contrées par les gestion
 
 ###### Le mécanisme de réserve de l’Euro-Croissance, la provision collective de diversification différée (PCDD), doit être amélioré.
 
-###### → Il est proposé de relever le niveau de la réassu-
+###### Il est proposé de relever le niveau de la réassu-
 
 De même, dans le cadre de la gestion des fonds Retail, il faut permettre au gestionnaire de contrat de faire des appels progressifs pour le compte du client. Cette mesure répond à la difficulté pour les gestionnaires de conserver le temps suffisant ces investissements.
 
-###### → Le PCDD est l’équivalent de l’ensemble des diffé-
+###### Le PCDD est l’équivalent de l’ensemble des diffé-
 
 ###### rance au-delà des 10 % actuels des risques gérés dans une comptabilité auxiliaire d’affectation. Le niveau à fixer doit faire l’objet d’une discussion
 
 ###### rentes réserves des fonds en euros.54
 
-###### → Le transfert de la richesse latente depuis les fonds
+###### Le transfert de la richesse latente depuis les fonds
 
-###### → Les taux d’intérêts à la hausse impactent négati-
+###### Les taux d’intérêts à la hausse impactent négati-
 
 ###### en euros est possible lorsque le rendement des ac-tifs de ces fonds est supérieur au rendement des
 
@@ -2674,7 +2674,7 @@ L'épargne salariale est un système d'épargne col-lectif mis en place au sein 
 
 Sauf mention contraire de la part du bénéficiaire, la gestion des sommes versées sur le PER se fait sui-vant le principe de la « gestion pilotée ». Cela si-gnifie que l'épargne peut être investie sur des actifs plus risqués et plus rémunérateurs selon l’horizon du départ à la retraite et le choix formulé par le bénéficiaire du PER. À l'approche de l'âge de la re-traite, l'épargne est progressivement orientée vers des supports moins risqués.
 
-###### → S’il est possible d’abonder via les fonds propres
+###### S’il est possible d’abonder via les fonds propres
 
 de l’assureur dans l’ « Euro-Croissance », la re-prise d’un abondement n’est possible que dans le cas où cet abondement intervient dans le cadre de la constitution d’une provision pour garantie à terme (PGT)55. Dans ce cas, il conviendrait de permettre un abondement dans le fonds « Euro-Croissance » de manière discrétionnaire, en dotation de la PCDD, et pourrait également être repris discrétionnairement sur celle-ci.
 
@@ -2912,17 +2912,17 @@ Si ces montants importants ne constituent pas une manne disponible pour l’inve
 
 ###### La mission propose une série des mesures sur le PEA-PME afin de maximiser son effet et élargir les entreprises financées par ce dernier.
 
-###### → Parts de fonds commun de placement (OPCVM,
+- Parts de fonds commun de placement (OPCVM,
 
 Sicav, etc.) dont le capital est composé à plus de 75 % de titres d’entreprise de taille intermédiaire (ETI), dont au moins 2 tiers sont des actions, des parts so-ciales, des certificats d'investissement, ou des obliga-tions convertibles ou remboursables en actions ;
 
 ###### Proposition 11a : Simplifier l’inscription de titres sur le PEA-PME
 
-###### → Il faut permettre l’investissement de ces caisses
+###### Il faut permettre l’investissement de ces caisses
 
 dans les fonds d’entreprises non cotées. Pour cela, il faut adapter le décret applicable aux caisses de retraite définissant leurs actifs éligibles et régu-lant les modalités de co-investissement ;
 
-###### → Parts d'organismes de placements collectifs
+###### Parts d'organismes de placements collectifs
 
 ###### 97,8% de votes pour la proposition
 
@@ -2932,7 +2932,7 @@ La procédure d’inscription d’une PME au sein de son plan PEA-PME se révèl
 
 La fongibilité du PEA et du PEA-PME a pour but de rendre possible l’utilisation des deux comptes espèces pour investir indifféremment dans l’un ou l’autre des plans. Ceci permettrait notamment de drainer les liquidités du compte espèces PEA pour acquérir des titres éligibles au PEA-PME.
 
-###### → Concernant spécifiquement le FRR, et compte tenu de ses moyens (~27 Mds€ d’encours), il faut renforcer ses capacités d’investissement dans les fonds de capital-investissement.
+- Concernant spécifiquement le FRR, et compte tenu de ses moyens (~27 Mds€ d’encours), il faut renforcer ses capacités d’investissement dans les fonds de capital-investissement.
 
 Cette condition d’actionnariat de fonds et orga-nismes de placements se révèle trop contraignant, la structure d’un véhicule d’investissements se faisant tout au long de sa durée et non ab initio.
 
@@ -2942,15 +2942,15 @@ Cette condition d’actionnariat de fonds et orga-nismes de placements se révè
 
 ###### 97,8% de votes pour la proposition
 
-###### → Exonérer d’impôt les plus-values de cessions ré- alisées si celles-ci sont intégralement réinvesties dans un PEA-PME (modèle du 150-0 B Ter) ;
+- Exonérer d’impôt les plus-values de cessions ré- alisées si celles-ci sont intégralement réinvesties dans un PEA-PME (modèle du 150-0 B Ter) ;
 
 Aujourd’hui les plafonds du PEA et du PEA-PME ne peuvent dépasser à eux deux les 225k€. C’est-à-dire que si un PEA sature son plafond de 150k€57, alors le PEA-PME est de facto limité à 75k€.
 
-###### → Rendre éligibles au dispositif IR-PME les inves- tissements réalisés au sein d’un PEA-PME ;
+- Rendre éligibles au dispositif IR-PME les inves- tissements réalisés au sein d’un PEA-PME ;
 
 Afin de délier ces deux façons d’investir, la mission propose de revoir le plafond du PEA-PME, à hau-teur de 300k€, soit en cas de saturation du PEA à 150k€, un maximum de 150k€ aussi pour le PEA-PME. Sans PEA, il s’agit d’un relèvement net de 75k€, qui répond à notre objectif de mobilisation de l’épargne privée dans nos PME.
 
-###### → Rendre éligibles des titres tels que les actions de préférence nécessaires.
+- Rendre éligibles des titres tels que les actions de préférence nécessaires.
 
 \58. Fonds de réserve pour les retraites (FRR), Agirc-Arrco, Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec), Banque de France, Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN), Caisse de retraite du personnel navigant professionnel de l’aéronautique civile (CRPNPAC), Régime additionnel de retraite des enseignants du privé, Régime additionnel de la fonction publique (Rafp), Régime complémentaire des indépendants (RCI), Caisse nationale d’assurance vieillesse des professions libérales (CNAVPL), Caisse d’assurance vieillesse des officiers ministériels (Cavom), Caisse autonome de retraite des médecins de France (CARMF), Caisse autonome de retraite des chirurgiens-dentistes et des sages-femmes (CARCDSF), Caisse d’assurance vieillesse des pharmaciens (CAVP), Caisse des infirmiers, kinésithérapeutes et autres paramédicaux (Carpimko), Caisse autonome de retraite et de prévoyance des vétérinaires (CARPV), Caisse des agents généraux d’assurance (Cavamac), Caisse d’assurance vieillesse des experts comptables (Cavec), Caisse des architectes et autres professions libérales (Cipav), Caisse de retraite des notaires (CRN), Caisse nationale des barreaux français (CNBF), Caisse des artistes auteurs d’oeuvres originales (Ircec), Régime d’allocation viagère des gérants de débits de tabac (RAVGDT).
 
@@ -3156,9 +3156,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Damien Adam,
 
-###### — Cabinet du Président de la République
+###### Cabinet du Président de la République
 
-###### — Cabinet du Ministre de la Transformation
+###### Cabinet du Ministre de la Transformation
 
 ###### Député de la 1ère circonscription des Yvelines
 
@@ -3196,7 +3196,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Victor Blonde, conseiller technique participations
 
-###### — Cabinet du Ministre délégué aux Comptes
+###### Cabinet du Ministre délégué aux Comptes
 
 ###### o Alexis Izard, Député de la
 
@@ -3236,13 +3236,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Administrations publiques françaises Administrations publiques françaises
 
-###### — Cabinet du Ministre délégué à l’Industrie :
+- Cabinet du Ministre délégué à l’Industrie :
 
 ###### o Éric Paridimal, conseiller électronique,
 
-###### — Cabinet de la Première ministre
+###### Cabinet de la Première ministre
 
-###### — Secrétariat général pour l’investissement (SGPI)
+###### Secrétariat général pour l’investissement (SGPI)
 
 ###### o Lara Joutard, attachée numérique au service éco-
 
@@ -3262,9 +3262,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Industrie et Numérique (chef de pôle)
 
-###### — Direction générale des Entreprises (DGE)
+###### Direction générale des Entreprises (DGE)
 
-###### — Cabinet du Ministre délégué à la Transition
+###### Cabinet du Ministre délégué à la Transition
 
 ###### o Pascal Werner, directeur financements et inves-
 
@@ -3294,9 +3294,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### numérique et financement de l’innovation
 
-###### — Direction générale du Trésor (DGT)
+###### Direction générale du Trésor (DGT)
 
-###### — Cabinet du Ministre de l’Économie,
+- Cabinet du Ministre de l’Économie,
 
 ###### o Sarah Royon, chargée de mission financement de
 
@@ -3326,11 +3326,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Malo Carton, directeur adjoint de cabinet
 
-###### — Cabinet de la Ministre déléguée chargée
+###### Cabinet de la Ministre déléguée chargée
 
 ###### o Edouard Durand, adjoint au chef d'unité finance-
 
-###### — Direction générale des Finances publiques
+###### Direction générale des Finances publiques
 
 ###### o Benjamin Buffault, conseiller en charge
 
@@ -3376,7 +3376,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Florence Lebat, sous-directrice chargée
 
-###### — Cabinet de la Ministre de l’Enseignement
+###### Cabinet de la Ministre de l’Enseignement
 
 ###### financier
 
@@ -3384,7 +3384,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### du contentieux des impôts professionnels
 
-###### — Cabinet du Ministre des Armées :
+- Cabinet du Ministre des Armées :
 
 ###### o Rodolph Baroukh, adjoint au chef du bureau
 
@@ -3392,7 +3392,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Clément Le Gouellec, conseiller industrie
 
-###### — Direction de la Législation fiscale (DLF)
+###### Direction de la Législation fiscale (DLF)
 
 ###### parlementaire, élus, prospective et discours
 
@@ -3450,7 +3450,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 60 -->
 
-###### — Mission French Tech
+###### Mission French Tech
 
 ###### o Sam Dahmani, directeur général French Tech Lille
 
@@ -3460,9 +3460,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Diane Renaud, directrice générale French Tech
 
-###### — France Angels
+###### France Angels
 
-###### — Ernst & Young
+###### Ernst & Young
 
 ###### Aix-Marseille
 
@@ -3474,7 +3474,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Nicolas Desruelles, chef de projet French Tech
 
-###### — Direction générale de la recherche
+###### Direction générale de la recherche
 
 ###### o Alain Bommelaer, CEO
 
@@ -3490,7 +3490,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Pierre-Louis Autin, chef du service Innovation,
 
-###### — Lazard
+###### Lazard
 
 ###### Réglementaires
 
@@ -3504,13 +3504,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Stéphanie Mercier-Arrabal, cheffe du départe-
 
-###### — Femmes Business Angels
+###### Femmes Business Angels
 
 ###### Londres
 
 ###### ment du transfert de technologie
 
-###### — Accuracy
+###### Accuracy
 
 ###### o Florence Richardson, présidente
 
@@ -3522,7 +3522,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Catherine Abonnenc, vice-présidente
 
-###### — Cercle d’Outre-Manche
+###### Cercle d’Outre-Manche
 
 ###### o Cécile Bassot, vice-présidente
 
@@ -3532,11 +3532,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Domitille Tabary, vice-présidente o Françoise Huguet-Devallet, vice-présidente
 
-###### — Croissance Plus
+###### Croissance Plus
 
-###### — HM Treasury
+###### HM Treasury
 
-###### — Department for Business,
+- Department for Business,
 
 ###### o Thibault Baranger, responsable des affaires pu-
 
@@ -3544,7 +3544,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Will Willis, venture capital schemes policy adviser
 
-###### — France Invest
+###### France Invest
 
 ###### bliques
 
@@ -3560,19 +3560,19 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Alexis Dupont, directeur général
 
-###### — HM Revenue & Customs (HMRC)
+###### HM Revenue & Customs (HMRC)
 
 ###### o Edith Letournel
 
 ###### o Caroline Steil, directrice policy, juridique et
 
-###### — British Business Bank
+###### British Business Bank
 
 ###### o Alex Buckley, SEIS/EIS policy lead
 
 ###### fiscale
 
-###### — The Galion Project
+###### The Galion Project
 
 ###### o Wyndham North, directeur politique et stratégie
 
@@ -3586,9 +3586,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### et stratégie
 
-###### — Association pour le développement
+###### Association pour le développement
 
-###### — France Digitale
+###### France Digitale
 
 ###### des actifs numériques (ADAN)
 
@@ -3602,7 +3602,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Mélodie Ambroise, directrice de la stratégie et
 
-###### — European Investment Fund (FEI)
+###### European Investment Fund (FEI)
 
 ###### o Olya Ranguelova
 
@@ -3616,13 +3616,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Yann Boulay, responsable des affaires publiques
 
-###### — Association française des entreprises
+###### Association française des entreprises
 
-###### — Commission européenne, Direction générale
+###### Commission européenne, Direction générale
 
 ###### privées (Afep)
 
-###### — Start Industrie
+###### Start Industrie
 
 ###### de la concurrence
 
@@ -3640,7 +3640,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### fiscales
 
-###### — France FinTech
+###### France FinTech
 
 ###### o Shandira Son, directrice adjointe des affaires
 
@@ -3652,17 +3652,17 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Victor Delavaud, chargé des affaires publiques
 
-###### — Numeum
+###### Numeum
 
-###### — Bpifrance
+###### Bpifrance
 
-###### — Autorité des marchés financiers (AMF)
+###### Autorité des marchés financiers (AMF)
 
 ###### o Nicolas Dufourcq, directeur général
 
 ###### o Marie-Anne Barbat-Layani, présidente
 
-###### — Association française de gestion (AFG)
+###### Association française de gestion (AFG)
 
 ###### o Grégory Pascal, administrateur
 
@@ -3702,7 +3702,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### des études et de la prospective
 
-###### — Comité Richelieu
+###### Comité Richelieu
 
 ###### o  Jeanne Veopaseuth, superviseur au sein de la
 
@@ -3732,15 +3732,15 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### épargne retraite
 
-###### — Le cercle des fiscalistes
+###### Le cercle des fiscalistes
 
 ###### o Pierre Cejka, chargé de mission relations
 
-###### — Autorité de contrôle prudentiel et de résolution
+###### Autorité de contrôle prudentiel et de résolution
 
 ###### o Jean-Yves Mercier
 
-###### — Tech For Good
+###### Tech For Good
 
 ###### institutionnelles et médias
 
@@ -3768,13 +3768,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 61 -->
 
-###### — Impact Business Angels
+###### Impact Business Angels
 
-###### — Accellency
+###### Accellency
 
-###### — R4innov
+###### R4innov
 
-###### — Raise
+###### Raise
 
 ###### o Axel Paugam, délégué général
 
@@ -3784,11 +3784,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Gonzague Le Barbier de Blignières, co-fondateur o Noé Gersanois, directeur Raise Sherpas
 
-###### — Leaders League
+###### Leaders League
 
-###### — Ondra Partners
+###### Ondra Partners
 
-###### — HCVC
+###### HCVC
 
 ###### o Anne-Sophie Gervais, directrice Raise Sherpas
 
@@ -3798,13 +3798,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Alexis Houssou, founder et managing partner
 
-###### — Jolt Capital
+###### Jolt Capital
 
-###### — European Champions Alliance
+###### European Champions Alliance
 
-###### — La place stratégique
+###### La place stratégique
 
-###### — Galion.exe
+###### Galion.exe
 
 ###### o Jean Schmitt, managing partner
 
@@ -3818,9 +3818,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Gadjendra Sarma, délégué général
 
-###### — Rexecode
+###### Rexecode
 
-###### — 123 Investment Managers
+###### 123 Investment Managers
 
 ###### o Philippe Perez, directeur des affaires publiques
 
@@ -3828,23 +3828,23 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Marc Guittet, directeur général
 
-###### — Medef
+###### Medef
 
-###### — Quadrille
+###### Quadrille
 
 ###### o Alexis Kasbarian, directeur innovation du Medef
 
 ###### o Xavier Anthonioz, président du directoire
 
-###### — Agirc-Arrco
+###### Agirc-Arrco
 
 ###### o Jérôme Chevalier, partner
 
 ###### o François-Xavier Selleret, directeur général
 
-###### — Pacte PME
+###### Pacte PME
 
-###### — Supernova Invest
+###### Supernova Invest
 
 ###### o Henri de Perignon, partner
 
@@ -3854,13 +3854,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Brice Delome, partner
 
-###### — Auxiga o Arben Bora, CEO
+###### Auxiga o Arben Bora, CEO
 
-###### — CPME
+###### CPME
 
-###### — Andera Partners
+###### Andera Partners
 
-###### — Otium Capital
+###### Otium Capital
 
 ###### o Jean-Eudes du Mesnil, secrétaire général
 
@@ -3868,7 +3868,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o François Durvye, CEO
 
-###### — Viva Technology
+###### Viva Technology
 
 ###### o Lionel Vignaud, directeur des affaires écono-
 
@@ -3878,23 +3878,23 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### miques, juridiques et fiscales
 
-###### — Sofinnova Partners
+###### Sofinnova Partners
 
-###### — Alexeo Capital
+###### Alexeo Capital
 
 ###### o Adrien Dufour, responsable affaires publiques
 
 ###### o Simon Turner, associé
 
-###### — Ioda Consulting
+###### Ioda Consulting
 
 ###### o Mathieu Viallard, membre fondateur
 
 ###### o Marie-Laure Guidi, dirigeante
 
-###### — Sistafund
+###### Sistafund
 
-###### — Cedar Mundi Ventures
+###### Cedar Mundi Ventures
 
 ###### o Tatiana Jama, partner
 
@@ -3902,13 +3902,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Matthieu Ruatti, operating partner
 
-###### — ISAI gestion
+###### ISAI gestion
 
-###### — EIS Association
+###### EIS Association
 
-###### — UK Business Angels Association
+###### UK Business Angels Association
 
-###### — Technofounders
+###### Technofounders
 
 ###### o Jean-David Chamboredon, CEO
 
@@ -3918,13 +3918,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Pierre Le Blainvaux, co-fondateur
 
-###### — Innovacom
+###### Innovacom
 
 ###### o Philip Hare, fondateur
 
 ###### o Olivier Le Blainvaux, co-fondateur et directeur
 
-###### — British Private Equity & Venture Capital
+###### British Private Equity & Venture Capital
 
 ###### général
 
@@ -3932,13 +3932,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Association
 
-###### — Tech UK
+###### Tech UK
 
 ###### o Michael Moore, managing director
 
-###### — Eurazeo
+###### Eurazeo
 
-###### — Rise partners
+###### Rise partners
 
 ###### o Ed Bevan, chef de la section engagement des PME
 
@@ -3948,11 +3948,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Benoist Grossmann, CEO
 
-###### — Tech Nation
+###### Tech Nation
 
-###### — Mobilians
+###### Mobilians
 
-###### — OneRagtime
+###### OneRagtime
 
 ###### o Gerard Grech, CEO
 
@@ -3964,7 +3964,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### publiques
 
-###### — Daphni
+###### Daphni
 
 ###### o Edwige Girard-Chauvin, Chargée de projets
 
@@ -3974,17 +3974,17 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Pierre-Yves Meerschman, co-fondateur o Pierre-Eric Leibovici, co-fondateur
 
-###### — Partech
+###### Partech
 
-###### — Ventech Capital
+###### Ventech Capital
 
-###### — Sowefund
+###### Sowefund
 
 ###### o Philippe Collombel, managing partner
 
 ###### o Audrey Soussan, general partner
 
-###### — Ring Capital
+###### Ring Capital
 
 ###### o Georges Viglietti, co-fondateur et Président
 
@@ -3994,7 +3994,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Benjamin Wattinne, co-fondateur et directeur
 
-###### — Revaia
+###### Revaia
 
 ###### général
 
@@ -4002,13 +4002,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Anna Elina Berrebi, partner
 
-###### — Kima ventures o Jean de La Rochebrochard, managing director
+###### Kima ventures o Jean de La Rochebrochard, managing director
 
-###### — Entrepreneur Invest
+###### Entrepreneur Invest
 
-###### — SideAngels
+###### SideAngels
 
-###### — 2050
+###### 2050
 
 ###### o Frédéric Zablocki, CEO
 
@@ -4016,13 +4016,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Marie Ekeland, fondatrice
 
-###### — Elaia Partners o Xavier Lazarus, partner
+###### Elaia Partners o Xavier Lazarus, partner
 
 ###### o Olivier Mathiot, managing director
 
-###### — LiTA
+###### LiTA
 
-###### — CapHorn
+###### CapHorn
 
 ###### o Eva Sadoun, CEO
 
@@ -4036,9 +4036,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Guillaume Dupont, associé
 
-###### — Eldorado
+###### Eldorado
 
-###### — Founders Future
+###### Founders Future
 
 ###### juridique & ESG
 
@@ -4046,9 +4046,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Marc Menasé, CEO
 
-###### — Permira
+###### Permira
 
-###### — Omnes
+###### Omnes
 
 ###### o Thomas Bajas, chief of staff
 
@@ -4062,21 +4062,21 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Incubateurs Incubateurs
 
-###### — I.O Media
+###### I.O Media
 
-###### — Mantu
+###### Mantu
 
 ###### o Albin Serviant, CEO
 
 ###### o Olivier Brourhant, CEO
 
-###### — Antler
+###### Antler
 
-###### — Station F
+###### Station F
 
-###### — SiPearl
+###### SiPearl
 
-###### — Precogn
+###### Precogn
 
 ###### o Antoine Poirson, partner
 
@@ -4092,17 +4092,17 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### director
 
-###### — Innovation Loop
+###### Innovation Loop
 
-###### — Preligens
+###### Preligens
 
-###### — SATT Paris-Saclay
+###### SATT Paris-Saclay
 
 ###### o Marc Loher, CEO
 
 ###### o Arnaud Guérin, CEO
 
-###### — Paris-Saclay Hardware Accelerator
+###### Paris-Saclay Hardware Accelerator
 
 ###### o Xavier Apolinarski, président
 
@@ -4112,19 +4112,19 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o François Bourrier-Soifer, directeur général délégué
 
-###### — Systematic Paris-Region
+###### Systematic Paris-Region
 
 ###### o Christian Van Gysel, co-fondateur
 
 ###### o Marc Antoine, directeur des affaires publiques
 
-###### — Jungle
+###### Jungle
 
 ###### o Fabrice Baron, coordinateur collectivités territoriales
 
 ###### o Nicolas Seguy, co-CEO
 
-###### — Ivalua
+###### Ivalua
 
 ###### o Gilles Dreyfus, co-CEO
 
@@ -4134,15 +4134,15 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Arnaud Khuat-Duy, CEO
 
-###### — Ninti
+###### Ninti
 
-###### — Blablacar
+###### Blablacar
 
-###### — Artefact
+###### Artefact
 
 ###### o Fatoumata Ly, CEO
 
-###### — Iten
+###### Iten
 
 ###### o Frédéric Mazzella, président
 
@@ -4154,13 +4154,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Sviatoslav Beysens, directeur des affaires pu-
 
-###### — Exotrail
+###### Exotrail
 
 ###### bliques
 
-###### — Fixter
+###### Fixter
 
-###### — Lunettes pour tous
+###### Lunettes pour tous
 
 ###### o Jean-Luc Maria, CEO
 
@@ -4168,15 +4168,15 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Paul Morlet, CEO
 
-###### — Lydia
+###### Lydia
 
-###### — Clever Cloud
+###### Clever Cloud
 
 ###### o Cyril Chiche, CEO
 
-###### — Showcase
+###### Showcase
 
-###### — CrunchDAO
+###### CrunchDAO
 
 ###### o Quentin Adam, CEO
 
@@ -4188,15 +4188,15 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Daphne Barthelet, CFO
 
-###### — PhotoRoom
+###### PhotoRoom
 
-###### — WeatherMind
+###### WeatherMind
 
-###### — Equinix
+###### Equinix
 
 ###### o Matthieu Rouif, CEO
 
-###### — OVH
+###### OVH
 
 ###### o Mehdi Gaaied, co-fondateur
 
@@ -4204,11 +4204,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Michel Paulin, CEO
 
-###### — Verkor
+###### Verkor
 
-###### — Hopways
+###### Hopways
 
-###### — CELESTE
+###### CELESTE
 
 ###### o Blandine Eggrickx, responsable des affaires pu-
 
@@ -4224,17 +4224,17 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Théo Bérard, responsable des affaires publiques
 
-###### — Spheric
+###### Spheric
 
-###### — Medadom
+###### Medadom
 
-###### — Cafeyn
+###### Cafeyn
 
 ###### o Niccolo Diana, CTO
 
 ###### o Elie-Dan Mimouni, CEO
 
-###### — Qonto
+###### Qonto
 
 ###### o Ari Assuied, CEO
 
@@ -4242,7 +4242,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Alexandre Prot, CEO
 
-###### — Centreon
+###### Centreon
 
 ###### o Julia Ayme, directrice des affaires publiques,
 
@@ -4258,13 +4258,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Jane Newman, directrice des affaires publiques
 
-###### — NAPO
+###### NAPO
 
-###### — Mes Acquisitions
+###### Mes Acquisitions
 
-###### — Euveka
+###### Euveka
 
-###### — Voodoo
+###### Voodoo
 
 ###### o Jean-Philippe Doumeng, CEO
 
@@ -4274,13 +4274,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Alexandre Yazdi, CEO
 
-###### — Le Salon
+###### Le Salon
 
-###### — AML Factory
+###### AML Factory
 
 ###### o Oriane Mainard, chief of staff
 
-###### — Scality
+###### Scality
 
 ###### o Jean-Michel Chalayer, CEO
 
@@ -4288,15 +4288,15 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Jérôme Lecat, CEO
 
-###### — Ynsect
+###### Ynsect
 
-###### — Vestpod
+###### Vestpod
 
-###### — Caravel
+###### Caravel
 
 ###### o Antoine Hubert, CEO
 
-###### — Murfy
+###### Murfy
 
 ###### o Emilie Bellet, founder
 
@@ -4304,15 +4304,15 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Guy Pezaku, CEO
 
-###### — Veepee
+###### Veepee
 
-###### — Princess Sam
+###### Princess Sam
 
-###### — Rosaly
+###### Rosaly
 
 ###### o Xavier Court, directeur général délégué
 
-###### — Reevive
+###### Reevive
 
 ###### o Sébastien Branche, CEO
 
@@ -4322,13 +4322,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Vianney Bernard, CEO
 
-###### — Kriptown
+###### Kriptown
 
-###### — La mètis
+###### La mètis
 
-###### — Innovafeed
+###### Innovafeed
 
-###### — Klaxit
+###### Klaxit
 
 ###### o Mark Kepeneghian, CEO
 
@@ -4340,11 +4340,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Clément Ray, CEO
 
-###### — iEx.ec Blockchain Computing
+- iEx.ec Blockchain Computing
 
-###### — Sweep 
+###### Sweep
 
-###### — LinkByCar
+###### LinkByCar
 
 ###### o Gilles Fedak, CEO
 
@@ -4360,9 +4360,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 63 -->
 
-###### — Openclassrooms
+###### Openclassrooms
 
-###### — Cosmo Connected
+###### Cosmo Connected
 
 ###### Banques, compagnies d’assurance Banques, compagnies d’assurance
 
@@ -4370,13 +4370,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Romain Afflelou, CEO
 
-###### — France Assureurs
+###### France Assureurs
 
-###### — Fédération bancaire française
+###### Fédération bancaire française
 
 ###### o Florenc Diesler, VP programmes publics
 
-###### — Menta
+###### Menta
 
 ###### o Philippe Taffin, directeur finance
 
@@ -4394,9 +4394,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### relations institutionnelles
 
-###### — Alan
+###### Alan
 
-###### — Fleet
+###### Fleet
 
 ###### de personnes
 
@@ -4404,7 +4404,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Alexandre Berriche, CEO
 
-###### — BNP Paribas
+###### BNP Paribas
 
 ###### officer
 
@@ -4414,7 +4414,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Vincent Hirsch, directeur des affaires publiques
 
-###### — Zeplug
+###### Zeplug
 
 ###### publiques
 
@@ -4422,13 +4422,13 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Nicolas Banchet, CEO
 
-###### — Younited
+###### Younited
 
 ###### o Laurent Monet, senior advisor épargne,
 
 ###### o Jérôme Princet, directeur exécutif affaires
 
-###### — AXA
+###### AXA
 
 ###### banque commerciale en France
 
@@ -4440,7 +4440,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Pierre-Marin Campenon, managing director
 
-###### — Société Générale
+###### Société Générale
 
 ###### épargne, retraite et prévoyance individuelles
 
@@ -4458,9 +4458,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Marianne Auvray-Magnin, directrice des relations de place
 
-###### — Safran
+###### Safran
 
-###### — Orano
+###### Orano
 
 ###### o Florent Illat, directeur général Safran Corporate
 
@@ -4470,17 +4470,17 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Ventures
 
-###### — SNCF
+###### SNCF
 
 ###### o Aurélie Girou, directrice des coopérations externes
 
-###### — Anacofi
+###### Anacofi
 
-###### — Bird & Bird
+###### Bird & Bird
 
 ###### o Lucas Rudolf, head of venture capital 574 Invest
 
-###### — SEB
+###### SEB
 
 ###### o Jean-Louis Picollo, président de la section finance
 
@@ -4488,27 +4488,27 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### d'entreprise
 
-###### — Groupe ADP
+###### Groupe ADP
 
 ###### o Paul Chifflet, general manager Seb Alliance
 
-###### — Latham & Watkins
+###### Latham & Watkins
 
 ###### o Clement Ruaud, corporate VC investor
 
 ###### o David Charlet, président du directoire
 
-###### — Valéo
+###### Valéo
 
 ###### o Pierre-Louis Cléro, avocat
 
-###### — Criteo
+###### Criteo
 
-###### — Chambre nationale des conseils en gestion
+###### Chambre nationale des conseils en gestion
 
 ###### o Loan My Descourvieres, strategic partnerships
 
-###### — Gide Loyrette Nouel
+###### Gide Loyrette Nouel
 
 ###### o Nathalie Laneret, vice-président en charge des
 
@@ -4538,11 +4538,11 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Karen Fiol, vice-présidente
 
-###### — Atos
+###### Atos
 
-###### — Scality
+###### Scality
 
-###### — Jeantet Avocat
+###### Jeantet Avocat
 
 ###### o Emmanuelle Morice, Senior Vice-President
 
@@ -4550,7 +4550,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Xavier Pernot, avocat
 
-###### — Milestone
+###### Milestone
 
 ###### o Jules Caron, chef de cabinet du CEO
 
@@ -4558,9 +4558,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Guillaume Fornier, avocat
 
-###### — Orange o Jérome Berger, directeur général Orange ventures
+###### Orange o Jérome Berger, directeur général Orange ventures
 
-###### — Talan
+###### Talan
 
 ###### o Pascal Badier, directeur général
 
@@ -4572,7 +4572,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Personnalités qualifiées Personnalités qualifiées
 
-###### — Arianegroup
+###### Arianegroup
 
 ###### o Philippe Tibi
 
@@ -4584,7 +4584,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Brent Hoberman o David Gurle
 
-###### — Université Paris-Saclay
+###### Université Paris-Saclay
 
 ###### o Bruno Cattan, directeur de l’entrepreneuriat
 
@@ -4594,7 +4594,7 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Estelle Iacona, présidente o Catherine Descours, directrice du cabinet de la
 
-###### — OCDE
+###### OCDE
 
 ###### présidente
 
@@ -4602,9 +4602,9 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### o Michel Mariton, vice-président développement économique
 
-###### — Audencia o Benjamin Le Pendeven, titulaire de chaire
+###### Audencia o Benjamin Le Pendeven, titulaire de chaire
 
-###### — Ecole Polytechnique
+###### Ecole Polytechnique
 
 ###### Finance pour l'innovation
 
@@ -4622,183 +4622,183 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Annexe 3 : Bibliographie
 
-###### • AFG, Capital-Investissement : le rôle des FIP et FCPI dans le financement de l’économie, février 2023
+- AFG, Capital-Investissement : le rôle des FIP et FCPI dans le financement de l’économie, février 2023
 
-###### • AFG, Éducation financière. Des épargnants éclairés, acteurs de l’économie de demain, septembre 2019
+- AFG, Éducation financière. Des épargnants éclairés, acteurs de l’économie de demain, septembre 2019
 
-###### • ANWAR Osman, PATES Rebecca and PLEKHANOV Sergei, Interim Evaluation of British Patient Capital British Business Bank, février 2023
+- ANWAR Osman, PATES Rebecca and PLEKHANOV Sergei, Interim Evaluation of British Patient Capital British Business Bank, février 2023
 
-###### • AUDIREP, AMF, Baromètre 2022 de l’épargne et de l’investissement, 19 décembre 2022
+- AUDIREP, AMF, Baromètre 2022 de l’épargne et de l’investissement, 19 décembre 2022
 
-###### • AUSSILLOUX Vincent, GOUARDO Christophe, Mobiliser l'épargne pour le financement des start-ups, France Stratégie, janvier 2017
+- AUSSILLOUX Vincent, GOUARDO Christophe, Mobiliser l'épargne pour le financement des start-ups, France Stratégie, janvier 2017
 
-###### • AVIERINOS Caroline, Le financement des startups par Bpifrance, Bpifrance, 22 avril 2015
+- AVIERINOS Caroline, Le financement des startups par Bpifrance, Bpifrance, 22 avril 2015
 
-###### • BABINET Gilles, COSTE Olivier, Technologies numériques : comprendre le retard croissant de l'Europe en huit graphiques, Institut Montaigne, 30 novembre 2022
+- BABINET Gilles, COSTE Olivier, Technologies numériques : comprendre le retard croissant de l'Europe en huit graphiques, Institut Montaigne, 30 novembre 2022
 
-###### • Banque de France, Présentation trimestrielle de l’épargne des ménages 2022 T4, 11 mai 2023.
+- Banque de France, Présentation trimestrielle de l’épargne des ménages 2022 T4, 11 mai 2023.
 
-###### • La Banque mondiale, Données des comptes nationaux de la Banque mondiale et fichiers de données des comptes nationaux de l'OCDE, Valeur ajoutée de l’agriculture
+- La Banque mondiale, Données des comptes nationaux de la Banque mondiale et fichiers de données des comptes nationaux de l'OCDE, Valeur ajoutée de l’agriculture
 
-###### • BCG, RaiseLab, Corporate Venture Capital et startups : comment prolonger le coup de foudre ?, juin 2022
+- BCG, RaiseLab, Corporate Venture Capital et startups : comment prolonger le coup de foudre ?, juin 2022
 
-###### • BEAU Denis, « Le retour de l’inflation dans la zone euro et les réponses de la politique monétaire », Discours à la Faculté d’économie gestion d’Orléans, 1er février 2023
+- BEAU Denis, « Le retour de l’inflation dans la zone euro et les réponses de la politique monétaire », Discours à la Faculté d’économie gestion d’Orléans, 1er février 2023
 
-###### • Beauhurst, The State of UK Equity Crowdfunding in 2022, 23 juin 2022
+- Beauhurst, The State of UK Equity Crowdfunding in 2022, 23 juin 2022
 
-###### • BERNARD René-François, DELPEUCH, Jean-Luc, HAVARD Henri, Croissance des petites et moyennes entreprises et leur transformation en entreprises de taille intermédiaire, Conseil général de l’économie, de l’industrie de l’énergie et des transports, novembre 2015
+- BERNARD René-François, DELPEUCH, Jean-Luc, HAVARD Henri, Croissance des petites et moyennes entreprises et leur transformation en entreprises de taille intermédiaire, Conseil général de l’économie, de l’industrie de l’énergie et des transports, novembre 2015
 
-###### • BNN Bloomberg, Stanford Tops Harvard as Biggest Fundraiser With $1.39 Billion, 16 février 2022
+- BNN Bloomberg, Stanford Tops Harvard as Biggest Fundraiser With $1.39 Billion, 16 février 2022
 
-###### • Bpifrance, L’impact des 10 premières années de l’action Bpifrance sur l’économie française et son tissu productif, 20 avril 2023
+- Bpifrance, L’impact des 10 premières années de l’action Bpifrance sur l’économie française et son tissu productif, 20 avril 2023
 
-###### • Bpifrance, Récapitulatif des principales aides spécifiques aux projets innovants, juin 2020
+- Bpifrance, Récapitulatif des principales aides spécifiques aux projets innovants, juin 2020
 
-###### • BOUVART Coline, CHRISTOPHE Kymble, DIAGNE Marième, DILLIES, Valentin FAURE, Anne, GRUFFAT Céline, L’emploi dans les start-up françaises, France Stratégie & Direction Générale des Entreprises, octobre 2021
+- BOUVART Coline, CHRISTOPHE Kymble, DIAGNE Marième, DILLIES, Valentin FAURE, Anne, GRUFFAT Céline, L’emploi dans les start-up françaises, France Stratégie & Direction Générale des Entreprises, octobre 2021
 
-###### • BRUN Matthieu, MASSON Emmanuelle, 10 ans d’impact. 2013-2023, Bpifrance, 24 avril 2023
+- BRUN Matthieu, MASSON Emmanuelle, 10 ans d’impact. 2013-2023, Bpifrance, 24 avril 2023
 
-###### • British Business Bank, Supporting sustainable recovery across the UK, septembre 2022
+- British Business Bank, Supporting sustainable recovery across the UK, septembre 2022
 
-###### • CALVINO Flavio, CRISCUOLO Chiara, MENON Carlo, Cross-country evidence on start-up dynamics, OECD Science, Technology and Industry Working Papers, juin 2015
+- CALVINO Flavio, CRISCUOLO Chiara, MENON Carlo, Cross-country evidence on start-up dynamics, OECD Science, Technology and Industry Working Papers, juin 2015
 
-###### • CHELOUDKO Pierre, CHEPTITSKI Aliette, HAGÈGE Claire, HUBERT Orlane, Début 2021, 92 % des avoirs patrimoniaux sont détenus par la moitié des ménages, INSEE Focus, 25 janvier 2023
+- CHELOUDKO Pierre, CHEPTITSKI Aliette, HAGÈGE Claire, HUBERT Orlane, Début 2021, 92 % des avoirs patrimoniaux sont détenus par la moitié des ménages, INSEE Focus, 25 janvier 2023
 
-###### • COLAHAN Matt, COWLING Marc, HIGTON John, JOYCE Lucy, KLAHR Rebecca and NAVIN SHAH Jayesh, The use and impact of venture capital schemes, IPSOS Mori, Social Research Institute, février 2016
+- COLAHAN Matt, COWLING Marc, HIGTON John, JOYCE Lucy, KLAHR Rebecca and NAVIN SHAH Jayesh, The use and impact of venture capital schemes, IPSOS Mori, Social Research Institute, février 2016
 
-###### • COLLOMBEL Philippe, PATERNOT Benjamin, Start-ups, Scale-ups, Licornes : Quel rôle dans l’économie de demain ?, Compte-rendu par Wavestone, jeudi 14 octobre 2021
+- COLLOMBEL Philippe, PATERNOT Benjamin, Start-ups, Scale-ups, Licornes : Quel rôle dans l’économie de demain ?, Compte-rendu par Wavestone, jeudi 14 octobre 2021
 
-###### • CORBIER Marie-Christine, « La fondation de l'école Polytechnique lève 87,3 millions d'euros », Les Échos, 24 septembre 2021
+- CORBIER Marie-Christine, « La fondation de l'école Polytechnique lève 87,3 millions d'euros », Les Échos, 24 septembre 2021
 
-###### • Dealroom.co, French Startups and venture capital on record track in 2021, novembre 2021
+- Dealroom.co, French Startups and venture capital on record track in 2021, novembre 2021
 
-###### • Dealroom.co, Business Sweden, Swedish Institute, Swedish Agency for Economic and Regional Growth, Startup Sweden, Vinnova, Sweden Tech Ecosystem: Report 2021, février 2022
+- Dealroom.co, Business Sweden, Swedish Institute, Swedish Agency for Economic and Regional Growth, Startup Sweden, Vinnova, Sweden Tech Ecosystem: Report 2021, février 2022
 
-###### • Dealroom.co, Tech Nation, 2022: UK tech ecosystem year in review, janvier 2023
+- Dealroom.co, Tech Nation, 2022: UK tech ecosystem year in review, janvier 2023
 
-###### • DE PANAFIEU Olivier, « Créer un ‘Mittelstand à la française’ », Mettre les PME au cœur de l’économie française, Think:Act, Roland Berger, 22 janvier 2018
+- DE PANAFIEU Olivier, « Créer un ‘Mittelstand à la française’ », Mettre les PME au cœur de l’économie française, Think:Act, Roland Berger, 22 janvier 2018
 
-###### • DEWEZ Alexandre, The State of the French Tech Ecosystem 2022, Overlooked, janvier 2023
+- DEWEZ Alexandre, The State of the French Tech Ecosystem 2022, Overlooked, janvier 2023
 
-###### • DEWEZ Alexandre, INVERNIZZI Pietro, The Future of Angel Investing in France, janvier 2023
+- DEWEZ Alexandre, INVERNIZZI Pietro, The Future of Angel Investing in France, janvier 2023
 
-###### • EISA, « Reigniting the UK’s entrepreneurial ecosystem », EISA report into the impact of Covid-19 on accessing finance for young, small & innovative companies
+- EISA, « Reigniting the UK’s entrepreneurial ecosystem », EISA report into the impact of Covid-19 on accessing finance for young, small & innovative companies
 
-###### • EKELAND Marie, LANDIER Augustin, TIROLE Jean, Renforcer le capital-risque français, Rapport du CAE, juillet 2016
+- EKELAND Marie, LANDIER Augustin, TIROLE Jean, Renforcer le capital-risque français, Rapport du CAE, juillet 2016
 
-###### • European Commission, Effectiveness of tax incentives for venture capital and business angels to foster the investment of SMEs and start-ups, juin 2017
+- European Commission, Effectiveness of tax incentives for venture capital and business angels to foster the investment of SMEs and start-ups, juin 2017
 
-###### • EY-France Digitale, Baromètre 2022 - Social and economic performance of french digital startups, septembre 2022
+- EY-France Digitale, Baromètre 2022 - Social and economic performance of french digital startups, septembre 2022
 
-###### • FARIA, Ana Paula, BARBOSA Natália, « Does venture capital really foster innovation? », Economics Letters, Elsevier, vol. 122(2), 2014
+- FARIA, Ana Paula, BARBOSA Natália, « Does venture capital really foster innovation? », Economics Letters, Elsevier, vol. 122(2), 2014
 
-###### • Fédération Nationale des Business Angels, Pour un soutien efficace à l'investissement privé dans les startups françaises, février 2023
+- Fédération Nationale des Business Angels, Pour un soutien efficace à l'investissement privé dans les startups françaises, février 2023
 
-###### • Fédération Nationale des Business Angels, Les Business Angels, élément mineur de l'économie française, février 2022
+- Fédération Nationale des Business Angels, Les Business Angels, élément mineur de l'économie française, février 2022
 
-###### • France Invest, S1 2022 - Activité des acteurs français du capital-investissement, octobre 2022
+- France Invest, S1 2022 - Activité des acteurs français du capital-investissement, octobre 2022
 
-###### • France Invest, Attractivité et impact de l'écosystème français du venture & growth, février 2023
+- France Invest, Attractivité et impact de l'écosystème français du venture & growth, février 2023
 
-###### • France Invest, AFG, Levées de capitaux par les FIP et les FCPI, 14ème édition, mars 2023
+- France Invest, AFG, Levées de capitaux par les FIP et les FCPI, 14ème édition, mars 2023
 
-###### • France Invest, Supporting long-term growth through long-term investments Solvency II, juin 2022
+- France Invest, Supporting long-term growth through long-term investments Solvency II, juin 2022
 
-###### • France Invest, Tableaux comparatifs des disposiitons applicables aux fonds de capital investisssement français et des dispositions du règlement européen ELTIF 2, juin 2023
+- France Invest, Tableaux comparatifs des disposiitons applicables aux fonds de capital investisssement français et des dispositions du règlement européen ELTIF 2, juin 2023
 
-###### • France Invest, 2021 - Levées de capitaux par les FCPI et les FIP, mars 2022
+- France Invest, 2021 - Levées de capitaux par les FCPI et les FIP, mars 2022
 
-###### • France Invest, 2021 - Performance nette des acteurs français du capital-investissement, 28ème édition, 28 juin 2022
+- France Invest, 2021 - Performance nette des acteurs français du capital-investissement, 28ème édition, 28 juin 2022
 
 SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE 129 128
 
 <!-- p. 66 -->
 
-###### • France Invest, EY, Croissance et création d’emplois. Dans les entreprises accompagnées par les acteurs français du capital-investissement, 19ème édition, 14 décembre 2022
+- France Invest, EY, Croissance et création d’emplois. Dans les entreprises accompagnées par les acteurs français du capital-investissement, 19ème édition, 14 décembre 2022
 
-###### • France Invest, Grant Thornton, Activité des acteurs français du capital-investissement, 36ème édition, mars 2023
+- France Invest, Grant Thornton, Activité des acteurs français du capital-investissement, 36ème édition, mars 2023
 
-###### • France Stratégie, Mobiliser l’épargne pour le financement des startups, janvier 2017
+- France Stratégie, Mobiliser l’épargne pour le financement des startups, janvier 2017
 
-###### • GIRAUDET Thomas, « Bpifrance a soutenu 113 startups en early stage depuis 10 ans », Maddyness, 31 mars 2022
+- GIRAUDET Thomas, « Bpifrance a soutenu 113 startups en early stage depuis 10 ans », Maddyness, 31 mars 2022
 
-###### • HULL Lindsay, LAVENDER Jonathan, MOORE Conor, Venture Pulse Q4 2022. Global analysis of venture funding, KPMG, 18 janvier 2023
+- HULL Lindsay, LAVENDER Jonathan, MOORE Conor, Venture Pulse Q4 2022. Global analysis of venture funding, KPMG, 18 janvier 2023
 
-###### • IEA, Net Zero by 2050. A Roadmap for the Global Energy Sector, mai 2021
+- IEA, Net Zero by 2050. A Roadmap for the Global Energy Sector, mai 2021
 
-###### • INSEE, Créations d’entreprises. Données trimestrielles du T4-2000 au T1-2023, Répertoire des entreprises et des établissements (Sirene), 25 avril 2023
+- INSEE, Créations d’entreprises. Données trimestrielles du T4-2000 au T1-2023, Répertoire des entreprises et des établissements (Sirene), 25 avril 2023
 
-###### • INSEE Références, Les entreprises en France, édition 2022, 7 décembre 2022
+- INSEE Références, Les entreprises en France, édition 2022, 7 décembre 2022
 
-###### • INSEE Références, Tableaux de l’économie française, édition 2020, 27 octobre 2022
+- INSEE Références, Tableaux de l’économie française, édition 2020, 27 octobre 2022
 
-###### • KIRCHNER Aloïs et TARDIVO Rémi, L'incidence des prélèvements obligatoires sur le capital sur les comportements des ménages, Rapport particulier du Conseil des prélèvements obligatoires, mai 2017
+- KIRCHNER Aloïs et TARDIVO Rémi, L'incidence des prélèvements obligatoires sur le capital sur les comportements des ménages, Rapport particulier du Conseil des prélèvements obligatoires, mai 2017
 
-###### • Klein Blue, Le corporate venture capital en France, septembre 2021
+- Klein Blue, Le corporate venture capital en France, septembre 2021
 
-###### • KPMG, Rémunération fondée sur les commissions ou sur les honoraires : y a-t-il un modèle plus pertinent pour les investisseurs de détail ?, novembre 2021
+- KPMG, Rémunération fondée sur les commissions ou sur les honoraires : y a-t-il un modèle plus pertinent pour les investisseurs de détail ?, novembre 2021
 
-###### • KUMAR Bhavik, Structural differences in EU vs UK vs US, Challenge.org, décembre 2018
+- KUMAR Bhavik, Structural differences in EU vs UK vs US, Challenge.org, décembre 2018
 
-###### • LAGLEIZE Jean-Luc, PINEL Sylvia, Mission d'information sur l'avenir du secteur aéronautique en France, 12 janvier 2022
+- LAGLEIZE Jean-Luc, PINEL Sylvia, Mission d'information sur l'avenir du secteur aéronautique en France, 12 janvier 2022
 
-###### • LEWINER Jacques, STEPHAN Ronan, DISTINGUIN Stéphane, DUBERTRET Julien, Les aides à l'innovation, mars 2018
+- LEWINER Jacques, STEPHAN Ronan, DISTINGUIN Stéphane, DUBERTRET Julien, Les aides à l'innovation, mars 2018
 
-###### • MAYO-SIMBSLER Séverine, « L’effort de recherche et développement en France », État de l'Enseignement supérieur, de la Recherche et de l'Innovation en France n°15, Ministère de l’Enseignement supérieur et de la Recherche
+- MAYO-SIMBSLER Séverine, « L’effort de recherche et développement en France », État de l'Enseignement supérieur, de la Recherche et de l'Innovation en France n°15, Ministère de l’Enseignement supérieur et de la Recherche
 
-###### • Mazars, Financement Participatif France, Baromètre du crowdfunding en France 2023, février 2023
+- Mazars, Financement Participatif France, Baromètre du crowdfunding en France 2023, février 2023
 
-###### • Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, France 2030 :
+- Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, France 2030 :
 
 ###### un plan d'investissement pour la France, 18 novembre 2022
 
-###### • Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, La Mission French Tech réaffirme le rôle central des Capitales et Communautés dans son développement, 23 septembre 2022
+- Ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, La Mission French Tech réaffirme le rôle central des Capitales et Communautés dans son développement, 23 septembre 2022
 
-###### • Mission French Tech, Promotion 2023 du programme French Tech Next 40/120, 20 février 2023
+- Mission French Tech, Promotion 2023 du programme French Tech Next 40/120, 20 février 2023
 
-###### • MORENILLAS Noémie, La filière aéronautique et spatiale en France en 2020, édition décembre 2021
+- MORENILLAS Noémie, La filière aéronautique et spatiale en France en 2020, édition décembre 2021
 
-###### • Numeum, Découvrez le premier baromètre mensuel de l’emploi dans les startups en France, 30 janvier 2023
+- Numeum, Découvrez le premier baromètre mensuel de l’emploi dans les startups en France, 30 janvier 2023
 
-###### • Observatoire économique de la commande publique, Rapport d'évaluation sur l'application du dispositif ex- périmental issu du décret du 24 décembre 2018 relatif aux achats innovants, Direction des Affaires juridiques du Ministère de l'Économie, des Finances et de la Relance, juin 2021
+- Observatoire économique de la commande publique, Rapport d'évaluation sur l'application du dispositif ex- périmental issu du décret du 24 décembre 2018 relatif aux achats innovants, Direction des Affaires juridiques du Ministère de l'Économie, des Finances et de la Relance, juin 2021
 
-###### • OCDE, Panorama de l’entrepreneuriat, édition 2014, mars 2015
+###### OCDE, Panorama de l’entrepreneuriat, édition 2014, mars 2015
 
-###### • PERRAIN Laurent, « Le crédit d'impôt recherche, dispositif de soutien à la R&D des entreprises », État de l'Enseignement supérieur, de la Recherche et de l'Innovation en France n°15, Ministère de l’Enseignement supérieur et de la Recherche
+- PERRAIN Laurent, « Le crédit d'impôt recherche, dispositif de soutien à la R&D des entreprises », État de l'Enseignement supérieur, de la Recherche et de l'Innovation en France n°15, Ministère de l’Enseignement supérieur et de la Recherche
 
-###### • PAOLI-GAGIN Vanina, Transformer l'essai de l'innovation : un impératif pour réindustrialiser la France, Rapport d’information du Sénat n° 655, 8 juin 2022
+- PAOLI-GAGIN Vanina, Transformer l'essai de l'innovation : un impératif pour réindustrialiser la France, Rapport d’information du Sénat n° 655, 8 juin 2022
 
-###### • QUANTIN Simon, BUNEL Simon, LENOIR Clémence, Évaluation du dispositif Jeune entreprise innovante.
+- QUANTIN Simon, BUNEL Simon, LENOIR Clémence, Évaluation du dispositif Jeune entreprise innovante.
 
 ###### Un exemple d'application du modèle d'analyse de sensibilité de Rosenbaum, INSEE, octobre 2021
 
-###### • Roland Berger, Baromètre d'impact des entreprises du French Tech Next40/120, juin 2021
+- Roland Berger, Baromètre d'impact des entreprises du French Tech Next40/120, juin 2021
 
-###### • Roland Berger, Opus 1 - Mettre les PME au cœur de l'économie française, Think:Act, janvier 2018
+- Roland Berger, Opus 1 - Mettre les PME au cœur de l'économie française, Think:Act, janvier 2018
 
-###### • Roland Berger, Opus 2 - Mettre les PME au cœur de l'économie française, Think:Act, avril 2018
+- Roland Berger, Opus 2 - Mettre les PME au cœur de l'économie française, Think:Act, avril 2018
 
-###### • SCIDE/SDI/SDP3E, Financer efficacement et durablement les acteurs innovants : le soutien fiscal à l’innovation, juillet 2022
+- SCIDE/SDI/SDP3E, Financer efficacement et durablement les acteurs innovants : le soutien fiscal à l’innovation, juillet 2022
 
-###### • SEBAG Franck, CHEZELLE Vivien, Baromètre EY du capital risque en France : Bilan annuel 2022, EY, janvier 2023
+- SEBAG Franck, CHEZELLE Vivien, Baromètre EY du capital risque en France : Bilan annuel 2022, EY, janvier 2023
 
-###### • Select Committee on Olympic and Paralympic Legacy, Keeping the flame alive: the Olympic and Paralympic Legacy, novembre 2013
+- Select Committee on Olympic and Paralympic Legacy, Keeping the flame alive: the Olympic and Paralympic Legacy, novembre 2013
 
-###### • The Galion Project, Kit BSPCE, mars 2018
+###### The Galion Project, Kit BSPCE, mars 2018
 
-###### • Toute l’Europe, « Numérique : le retard européen », 15 mars 2018
+- Toute l’Europe, « Numérique : le retard européen », 15 mars 2018
 
-###### • UK Government, EIS/SEIS & Social Investment Tax Relief: Commentary 2021, mai 2021
+- UK Government, EIS/SEIS & Social Investment Tax Relief: Commentary 2021, mai 2021
 
-###### • UK Government, EIS/SEIS & Social Investment Tax Relief: Commentary 2022, mai 2022
+- UK Government, EIS/SEIS & Social Investment Tax Relief: Commentary 2022, mai 2022
 
-###### • UKBAA, Angel investiment in diversity, décembre 2021
+###### UKBAA, Angel investiment in diversity, décembre 2021
 
-###### • UKBAA, The Climate for Angel Investing, février 2023
+###### UKBAA, The Climate for Angel Investing, février 2023
 
-###### • WILSON Nick, KACER Marek, Equity Finance Provision in the UK and the Impact of the Global Pandemic, Credit Management Research Centre University of Leeds, Enterprise Investment Scheme Association, novembre 2020
+- WILSON Nick, KACER Marek, Equity Finance Provision in the UK and the Impact of the Global Pandemic, Credit Management Research Centre University of Leeds, Enterprise Investment Scheme Association, novembre 2020
 
-###### • UKBAA, Women Angel Insights: The impact of female angels on the UK economy, septembre 2022
+- UKBAA, Women Angel Insights: The impact of female angels on the UK economy, septembre 2022
 
 SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANCE 131 130
 

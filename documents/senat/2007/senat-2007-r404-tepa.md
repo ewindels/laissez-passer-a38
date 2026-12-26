@@ -95,7 +95,7 @@ Le présent projet de loi en faveur du travail, de l’emploi et du pouvoir d’
 
 S’il tend à mettre en œuvre le programme sur lequel celui-ci a été élu, il traduit aussi une nouvelle conception de la politique économique faisant, au delà des priorités affichées, plus de place au volontarisme économique.
 
-##  Inciter les Français à travailler plus
+## Inciter les Français à travailler plus
 
 Par son intitulé même, il renvoie au cœur de l’engagement présidentiel en faveur du plein emploi et de l’augmentation du pouvoir d’achat. Il tend, dans cette perspective, à réhabiliter le travail comme moyen d’enrichissement individuel et collectif.
 
@@ -120,7 +120,7 @@ Il convient, en effet, de faire disparaître les trappes à inactivité résulta
 
 Dans le même esprit de promotion du travail, on peut mentionner l’article 2 du présent projet de loi qui instaure l’exonération d’impôt sur le revenu des salaires perçus par les étudiants dans la limite de trois fois le SMIC.
 
-##  Favoriser la constitution et la fluidité des patrimoines
+## Favoriser la constitution et la fluidité des patrimoines
 
 D’autres mesures du texte procèdent d’une logique distincte mais dont l’idée générale est qu’il faut favoriser la constitution de patrimoine. C’est dans cette catégorie que l’on rangera d’abord la mesure en faveur de l’accession à la propriété.
 
@@ -168,7 +168,7 @@ Sur proposition de votre rapporteur général, elle, a, à ce stade, accepté de
 
 Eu égard à la complexité du dispositif mais aussi à des raisons de principe selon lesquelles il ne faudrait pas que le mécanisme soit détourné et aboutisse à faciliter la commercialisation d’un simple produit de défiscalisation, il a été décidé de mandater votre rapporteur général pour qu’il réfléchisse à des mécanismes spécifiques : ceux-ci devraient faciliter la constitution de « clubs d’investisseurs » regroupant des redevables de l’ISF, ainsi que la définition d’un régime spécifique de fonds d’investissement de proximité.
 
-##  Encadrer les pratiques qui nuisent à l’image de l’entreprise
+## Encadrer les pratiques qui nuisent à l’image de l’entreprise
 
 Enfin, ce texte comporte des mesures de moralisation de la vie économique. Il s’agit d’une part et principalement de l’obligation de subordonner à certaines conditions de performance appréciées par le conseil d’administration le versement de rémunérations différées à certains grands patrons, dites « golden parachutes ».
 
@@ -183,7 +183,7 @@ En revanche, votre commission des finances propose de supprimer l’article 6 bi
 
 Ces mesures périphériques par rapport au texte s’inscrivent néanmoins dans une démarche tendant à réconcilier nos compatriotes avec le monde de l’entreprise.
 
-##  Bref, remotiver la France et les Français !
+## Bref, remotiver la France et les Français !
 
 A cet égard, comme l’ensemble du texte, il relève bien de l’idée générale qu’il faut rétablir la confiance et re-motiver la France et les Français. C’est la justification majeure du coût du présent projet de loi (13,6 milliards d’euros en année pleine et 10,6 milliards d’euros pour l’année 2007) pour les finances publiques.
 

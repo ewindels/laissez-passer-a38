@@ -1424,11 +1424,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | -242 732 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1867,7 +1863,7 @@ DÉPENSES D’INTERVENTION
 
 - Crédits centraux : 0,9 M€ en AE=CP, soit une sous-exécution de -0,4 M€ par rapport à la LFI 2023 Ces crédits ont majoritairement permis d’aider des associations agissant en faveur de la valorisation, de la conservation et de la diffusion des archives. Il s’agit notamment du soutien aux projets d’archivage numérique menés au niveau national (appel à projet DIAMAN) et au niveau territorial (appel à projet ANET).
 
-##### • Crédits déconcentrés : 9,5 M€ en AE et 7,1 M€ en CP, soit +1,5 M€ en AE et -0,9 M€ en CP à la LFI 2023
+- Crédits déconcentrés : 9,5 M€ en AE et 7,1 M€ en CP, soit +1,5 M€ en AE et -0,9 M€ en CP à la LFI 2023
 
 Interventions en fonctionnement : 2,7 M€ en AE et 2,7 M€ en CP, soit +1,8 M€ en AE=CP par rapport à la LFI 2023. Ces crédits ont été destinés au financement d’opérations de restauration, de conservation, de numérisation, d’encodage d’instruments de recherche et de valorisation du patrimoine archivistique en région, ainsi qu’au volet régional des commémorations et célébrations nationales. Interventions en investissement : 7,7 M€ en AE et 5,3 M€ en CP, soit +0,7 M€ en AE et -1,7 M€ en CP par rapport à la LFI 2023.
 
@@ -6891,13 +6887,13 @@ Le programme 131 « Création » soutient la diversité et le renouvellement de 
 
 L’année 2023 a été marquée d’une part par le retour de la fréquentation dans les lieux de spectacle vivant et d’expositions d’arts visuels à un niveau équivalent à la période d’avant crise sanitaire, d’autre part par le maintien d’un taux d’inflation élevé qui a fortement grevé les budgets artistiques des structures tant nationales que locales. Le ministère de la Culture a conduit en 2023 les actions suivantes en faveur de la création artistique :
 
-##### • Un renforcement des politiques de la création artistique dans un contexte de forte inflation
+- Un renforcement des politiques de la création artistique dans un contexte de forte inflation
 
 L’État a poursuivi son action en 2023 en faveur des politiques de la création dans tous les territoires en consolidant les moyens accordés aux équipes, artistes, labels et autres lieux en région, dans le domaine du spectacle vivant et des arts visuels. Ainsi, la priorité a été donnée au soutien des marges artistiques des labels, fragilisées par l’inflation élevée et à la mise au plancher des labellisations déjà actées.
 
 Face à une forte augmentation des prix de l’énergie, le ministère de la Culture est également venu en soutien à plus d’une centaine de lieux labellisés, en débloquant une enveloppe exceptionnelle de 3,5 M€ permettant de prendre en charge une partie du surcoût de l’énergie, au-delà des mesures transversales mises en place par le gouvernement. L’engagement financier de l’État en faveur des festivals s’est également poursuivi en 2023 avec 31,9 M€ de crédits consommés sur le P131, permettant d’accompagner 595 manifestations culturelles dans le développement de leurs projets artistiques et/ou culturels dans tous les territoires.
 
-##### • Le soutien à l’emploi artistique et aux artistes auteurs
+##### Le soutien à l’emploi artistique et aux artistes auteurs
 
 En 2023, le Ministère a renforcé son soutien à l’emploi artistique et aux artistes-auteurs. Des crédits complémentaires ont ainsi été mobilisés en gestion 2023 pour assurer le paiement de l’ensemble des aides du Fonds national pour l’emploi pérenne dans le spectacle (Fonpeps), pour un montant total de 58,9 M€ (en LFI 2023, les crédits budgétés s’élevaient à 29,4 M€). Ce dispositif réformé au 1er janvier 2023 vise à favoriser les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant.
 
@@ -6914,7 +6910,7 @@ Enfin, les versements réalisés au bénéfice de l’ACOSS ont été supérieur
 
 - Le renforcement des moyens des opérateurs nationaux et établissements assimilés A l’instar des autres lieux de la création en régions, les établissements nationaux du spectacle vivant et des arts visuels ont connu une reprise de la fréquentation de leurs publics et ont été également fortement impactés par l’inflation des coûts de fonctionnement. Les moyens des opérateurs nationaux ont été renforcés en 2023 afin d’assurer le maintien de leurs marges artistiques dans le domaine chorégraphique, musical, lyrique ou théâtral. Les capacités d’investissement de l’EPPGHV, établissement en charge du Parc de la Villette, ont également renforcées en 2023, donnant ainsi à cet établissement les moyens de poursuivre la rénovation des installations de ce parc de près de 55 hectares, en vue des Jeux Olympiques et Paralympiques de Paris 2024. La stratégie nationale en faveur du secteur de l’artisanat d’art a été lancée en mai 2023 pour 3 ans. Porté conjointement par le ministère de la Culture et le ministère en charge de l’Économie, le plan métiers d’art vise à renforcer le soutien des pouvoirs publics du secteur à travers des mesures concrètes autour de cinq grands axes : jeunesse, formation, territoires, innovation et international. Ce plan, qui mobilise les Manufactures nationales (Cité de la céramique de Sèvres et Limoges, établissement public du Mobilier national) doit se poursuivre en 2024.
 
-##### • La poursuite des projets de rénovation des équipements de la création artistique
+- La poursuite des projets de rénovation des équipements de la création artistique
 
 Le ministère a poursuivi les chantiers de travaux en cours, notamment par le démarrage des travaux de rénovation complète de la salle Jean Vilar au Théâtre national de Chaillot en janvier 2023, qui devraient s’achever en 2026. Ces travaux permettront d’améliorer la performance énergétique globale du bâtiment et de réaliser des économies d’énergie. La construction du nouveau bâtiment devant réunir les services administratifs de l’EPPGHV s’est achevée fin 2023, permettant aux équipes de l’établissement d’intégrer un bâtiment à haute performance énergétique, en remplacement des différents bâtiments modulaires très vétustes.
 
@@ -7777,11 +7773,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 127 457 146 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8468,7 +8460,7 @@ Les dépenses déconcentrées d’intervention en investissement ont été exéc
 <!-- p. 210 -->
 <!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
-##### • Crédits consommés dans le cadre du CPER
+##### Crédits consommés dans le cadre du CPER
 
 Dans le cadre de la génération de CPER (2015-2020) : Les travaux d’aménagement pour réhabilitation de la Halle aux Blés à Clermont-Ferrand qui accueillera le FRAC Auvergne Rhône-Alpes ont pris fin en 2023 avec le paiement du solde d’1 M€ en CP.
 
@@ -13372,11 +13364,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 34 272 528 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18361,11 +18349,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | -26 869 814 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -1015,9 +1015,7 @@ L'ensemble des rapports de fouilles archéologiques (programmées et préventive
 
 Le titre II du livre V du code du patrimoine organise l'archéologie préventive en deux étapes :
 
-- les diagnostics, financés par la redevance d'archéologie préventive (RAP) et confiés à des opérateurs publics
-
-(INRAP ou services agréés de collectivités territoriales), visent à attester l'existence de vestiges sur l'emprise des travaux projetés et à évaluer la nécessité de leurs fouilles préalables ;
+- les diagnostics, financés par la redevance d'archéologie préventive (RAP) et confiés à des opérateurs publics (INRAP ou services agréés de collectivités territoriales), visent à attester l'existence de vestiges sur l'emprise des travaux projetés et à évaluer la nécessité de leurs fouilles préalables ;
 
 - les fouilles archéologiques, financées par les aménageurs au prix du marché, peuvent être confiées à l'INRAP ou à d'autres opérateurs publics ou privés agréés. Par ailleurs, le département des recherches archéologiques subaquatiques et sous-marines (DRASSM) a pour vocation de gérer le patrimoine archéologique subaquatique et sous-marin. A ce titre, il a pour mission d’inventorier, d’étudier, de protéger, de conserver et de promouvoir le patrimoine archéologique national subaquatique et sous-marin. Il assure également une mission de conseil et de contrôle scientifique et technique sur tous les chantiers archéologiques dans les domaines relevant de sa compétence. Les actions de réforme sont :
 
@@ -7563,9 +7561,7 @@ Les 125 établissements d'enseignement supérieur placés sous sa tutelle ou son
 
 - l'architecture, le patrimoine et les musées, 19 245 étudiants, dont les 17 599 étudiants des 20 écoles d'architecture, en 2008-2009, qui constituent le secteur le plus important en termes d'effectifs, et l'École de Chaillot (100 étudiants) ; 1 546 étudiants pour le patrimoine et les musées : Institut national du patrimoine (INP) (73 étudiants) ; École du Louvre (1 473 étudiants). L'enseignement de l'architecture, aligné sur le LMD depuis 2005, connaît une évolution rapide et structurante grâce à de nombreux partenariats universitaires et à la vitalité du secteur recherche des écoles d’architecture. Le doctorat en architecture est ainsi proposé dans 11 des 20 écoles d'architecture et concerne 100 doctorants en 2009-2010. Le diplôme de restaurateur du patrimoine délivré par l'Institut national du patrimoine (INP), reconnu au grade de master en 2005, et le diplôme de seconde année de deuxième cycle de l’École du Louvre en 2006, sont actuellement en cours de renouvellement, à l'issue de l'expertise de l'Agence d'évaluation de la recherche et de l'enseignement supérieur (AERES) ;
 
-- les arts plastiques, 10 250 étudiants, avec les 5 écoles (1 510 étudiants) préparant à des diplômes spécifiques
-
-(ENSBA, ENSAD, ENSCI, ENSP à Arles, Le Fresnoy) ; 6 écoles nationales supérieures d’art en région (1 100 étudiants), et les 47 écoles territoriales accueillant 7 637 étudiants. S'agissant des diplômes de sortie des écoles d'art, l’AERES a organisé en 2010 plusieurs campagnes d'évaluation des formations dispensées dans les écoles, le premier arrêté de reconnaissance au grade de master étant attendu courant 2010 ;
+- les arts plastiques, 10 250 étudiants, avec les 5 écoles (1 510 étudiants) préparant à des diplômes spécifiques (ENSBA, ENSAD, ENSCI, ENSP à Arles, Le Fresnoy) ; 6 écoles nationales supérieures d’art en région (1 100 étudiants), et les 47 écoles territoriales accueillant 7 637 étudiants. S'agissant des diplômes de sortie des écoles d'art, l’AERES a organisé en 2010 plusieurs campagnes d'évaluation des formations dispensées dans les écoles, le premier arrêté de reconnaissance au grade de master étant attendu courant 2010 ;
 
 - le spectacle vivant, 3 830 étudiants, avec les 2 conservatoires nationaux supérieurs de musique et danse (Paris et
 

@@ -13480,9 +13480,7 @@ M€ pour « ISS -Exploitation, coûts fixes et variables »  et 69,672 M€ pou
 <!-- p. 404 -->
 <!-- entete-page: 404 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-- pour les Etats membres (194,959 M€), dont 29,752 M€ (contre 23,065 M€ en 2008) de contribution française
-
-(29,082 M€ pour les programmes obligatoires et 0,670 M€ pour le programme facultatif « Jason 2 ») ;
+- pour les Etats membres (194,959 M€), dont 29,752 M€ (contre 23,065 M€ en 2008) de contribution française (29,082 M€ pour les programmes obligatoires et 0,670 M€ pour le programme facultatif « Jason 2 ») ;
 
 - pour les Etats coopérants (3,939 M€). Le paiement de la contribution française pour 2009 se répartit entre 27,210 M€ de transfert inscrit au programme 193 et 2,542 M€ complémentaires apportés par Météo-France sur son budget propre. Le budget d'EUMETSAT ne représente qu'une partie de l'effort nécessaire pour la réalisation des satellites météorologiques, environ 65% des coûts de développement du segment spatial étant pris en compte par l'ESA ou directement par le CNES sur certains instruments particuliers (par exemple, le sondeur vertical infrarouge « IASI », embarqué sur « Metop »). Avec le développement des nouvelles générations de satellites, le budget de l’Organisation devrait connaître un nouveau pic dans les années à venir.
 
@@ -13963,9 +13961,7 @@ En conformité avec l’actualisation du PMT pour la période 2008-2014, présen
 
 - au sein du secteur « Accès à l’espace : lanceurs » (473,700 M€, soit 34,3%), la priorité dirigée vers la réussite de l’implantation du lanceur « Soyouz » à Kourou et le développement des démonstrateurs, au premier rang desquels figurent « Aldébaran » et « P80 », ainsi que le site du CSG (investissements : patrimoine immobilier et « mission régaliennes - socle de sécurité » ; « structure opérationnelle » : financement des 2/3 des charges fixes par l’ESA, en incluant les programmes « Soyouz » et « Véga » ; « Mission Guyane » : participation du CNES au CPER) ;
 
-- au sein du secteur « Ressources mutualisées » (117,100 M€, soit 8,5%), la poursuite des programmes
-
-(« Protéus » et « Myriade ») et des investissements du Centre spatial de Toulouse (systèmes d’information, soutien technique des projets) ;
+- au sein du secteur « Ressources mutualisées » (117,100 M€, soit 8,5%), la poursuite des programmes (« Protéus » et « Myriade ») et des investissements du Centre spatial de Toulouse (systèmes d’information, soutien technique des projets) ;
 
 - pour le secteur « Grand public » (43,800 M€, soit 3,2%), le regroupement de la filière « Argos » (démarrage de la phase B du projet « Argos (génération) 4 ») et l’identification budgétaire du programme « Comaco » (ingénierie système et sol pour les applications « large bande ») ;
 
@@ -18384,7 +18380,7 @@ Reste à payer fin 2008*
 
 Total 0,0
 
-·          Engagements – paiements effectués au 31/12/2008
+- Engagements – paiements effectués au 31/12/2008
 
 Paiements associés 2009 2010 2011 2012 Après 2012 Total
 
@@ -18459,7 +18455,7 @@ Reste à payer fin
 
 Total 0,0
 
-·          Engagements – paiements effectués au 31/12/2008
+- Engagements – paiements effectués au 31/12/2008
 
 Paiements associés 2009 2010 2011 2012 Après 2012 Total
 
@@ -18554,7 +18550,7 @@ Reste à payer fin 2008*
 
 Total 0,0
 
-·          Engagements – paiements effectués au 31/12/2008
+- Engagements – paiements effectués au 31/12/2008
 
 Paiements associés 2009 2010 2011 2012 Après 2012 Total
 
@@ -18632,7 +18628,7 @@ Reste à payer fin 2008*
 
 Total 0,0
 
-·          Engagements – paiements effectués au 31/12/2008
+- Engagements – paiements effectués au 31/12/2008
 
 Paiements associés 2009 2010 2011 2012 Après 2012 Total
 

@@ -2902,11 +2902,11 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 
 ### - crédits d’accompagnement (8,3 M€) :
 
-### · acquisition d’une licence nationale pour l’abonnement courant à une ressource scientifique majeure
+- acquisition d’une licence nationale pour l’abonnement courant à une ressource scientifique majeure
 
 Cette action, en permettant des économies d’échelle conséquentes pour l’ensemble des communautés de recherche, s'inscrit dans la démarche plus globale de constitution de collections documentaires accessibles par tous les chercheurs de tous les établissements. Elle poursuit l'achat de ressources rétrospectives, dans le cadre du projet Initiative d’excellence en Information scientifique et technique (ISTEX). Cette licence nationale permet d'offrir un accès identique à tous les chercheurs au sein des unités mixtes de recherche, partagées entre des universités et des organismes. Elle apporte ainsi une solution simple et efficace aux questions d'irrigation documentaire. Elle couvre l'intégralité des établissements de l'enseignement supérieur et de la recherche, de nombreux établissements hospitaliers publics et des agences, ainsi que la Bibliothèque nationale de France. Le périmètre des établissements desservis passe ainsi de 147 établissements à plus de 600, assurant une égalité d'accès pour tous les chercheurs sur tout le territoire. Elle préserve l'avenir par l’acquisition définitive des contenus. Elle est financée pour 19,7 M€ au titre des crédits de fonctionnement versés à l’ABES, en tant qu’opérateur national (cf. ci-dessus).
 
-### · 6,3 M€ au titre du soutien au réseau documentaire
+### 6,3 M€ au titre du soutien au réseau documentaire
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -2924,7 +2924,7 @@ La politique nationale menée en faveur de la documentation et de l’informatio
 
 En complément de l’effort fait par l’ensemble des établissements pour améliorer l’accès des étudiants aux ressources documentaires, un soutien particulier est apporté depuis 2010 à certains établissements afin de structurer un élargissement très significatif  des horaires d’ouverture par sites géographiques.
 
-### · 1 M€ au titre de la bibliothèque scientifique numérique (BSN)
+- 1 M€ au titre de la bibliothèque scientifique numérique (BSN)
 
 Le dispositif BSN a pour objectif majeur de permettre à l’ensemble des acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un indispensable instrument de travail pour tous les chercheurs et les étudiants du territoire. À ce titre, la BSN intervient sur les axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique, préservation des données numériques à long terme (avec le CINES, centre informatique national de l'enseignement supérieur). Un comité de pilotage a été mis en place en 2010, dans lequel sont représentées les universités, les organismes de recherche, ainsi que le ministère de la culture et de la communication. Des groupes de travail ont instruit en 2012 et 2013 des schémas d’organisation sur les 10 segments définis dans BSN.
 
@@ -2933,7 +2933,7 @@ Cette action de coopération concerne  le programme BSN pour 0,5 M€ et PERSEE 
 <!-- p. 94 -->
 <!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### · 1 M€ au titre du soutien à la formation initiale et continue des personnels
+- 1 M€ au titre du soutien à la formation initiale et continue des personnels
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (CFCB, au nombre de 12) pour 0,6 M€ et les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€.
 
@@ -2947,11 +2947,11 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 ### Les dépenses d’intervention sur cette action s’élèvent à 1 M€ dont :
 
-·        0,54 M€ destinés au fonctionnement des bibliothèques de l’Institut de France
+- 0,54 M€ destinés au fonctionnement des bibliothèques de l’Institut de France
 
-·        0,38 M€ destinés au centre international de l’ISSN (CIEPS, centre international d'enregistrement des publications en série) qui attribue et gère les numéros d’identification (ISSN) des publications en série sur le plan international
+- 0,38 M€ destinés au centre international de l’ISSN (CIEPS, centre international d'enregistrement des publications en série) qui attribue et gère les numéros d’identification (ISSN) des publications en série sur le plan international
 
-·        0,06 M€ destinés à l’AFNOR pour la normalisation dans le domaine documentaire.
+- 0,06 M€ destinés à l’AFNOR pour la normalisation dans le domaine documentaire.
 
 ACTION N° 13 0,8 %
 
@@ -3073,13 +3073,13 @@ Les crédits immobiliers sont imputés selon des modalités destinées à assure
 
 - titre 3 catégorie 32 : subventions pour charges de service public au titre :
 
-·         de la masse salariale des établissements ·         de la maintenance et de la logistique immobilière intégrées dans la dotation globale de fonctionnement, ·         de la mise en sécurité (au sens des remises aux normes, y compris certaines dépenses réalisées par l’établissement public d’aménagement universitaire de la région Île-de-France - EPAURIF), ·         des contributions que l’État verse aux universités bénéficiant de la dévolution du patrimoine immobilier ;
+- de la masse salariale des établissements · de la maintenance et de la logistique immobilière intégrées dans la dotation globale de fonctionnement, · de la mise en sécurité (au sens des remises aux normes, y compris certaines dépenses réalisées par l’établissement public d’aménagement universitaire de la région Île-de-France - EPAURIF), · des contributions que l’État verse aux universités bénéficiant de la dévolution du patrimoine immobilier ;
 
 - titre 5 - catégorie 51 : dépenses d’investissement de l’État portant sur les constructions, extensions et/ou réhabilitations réalisées sous maîtrise d’ouvrage de l’État dans le cadre des CPER ou hors CPER ;
 
 - titre 7 - catégorie 72 : participations - dotations en fonds propres – correspondant :
 
-·         au financement de constructions et/ou réhabilitations réalisées dans le cadre des CPER ou hors CPER et dont la maîtrise d’ouvrage est confiée à un opérateur ou une collectivité territoriale, ·         aux subventions de premier équipement versées aux établissements bénéficiaires d’une opération de construction et/ou réhabilitation, quel qu’en soit son maître d’ouvrage, ·         au financement de la part « investissement » des contrats de partenariat public-privé (PPP) dont le pouvoir adjudicateur est un opérateur. La dépense globale hors titre 2 de l’action Immobilier s’élève à 1 255,96 M€ en autorisations d’engagement (AE) et 1 141,92 M€ en crédits de paiement (CP) dont la ventilation par titre et par type d’opérations est présentée dans un tableau récapitulatif ci-après.
+- au financement de constructions et/ou réhabilitations réalisées dans le cadre des CPER ou hors CPER et dont la maîtrise d’ouvrage est confiée à un opérateur ou une collectivité territoriale, · aux subventions de premier équipement versées aux établissements bénéficiaires d’une opération de construction et/ou réhabilitation, quel qu’en soit son maître d’ouvrage, · au financement de la part « investissement » des contrats de partenariat public-privé (PPP) dont le pouvoir adjudicateur est un opérateur. La dépense globale hors titre 2 de l’action Immobilier s’élève à 1 255,96 M€ en autorisations d’engagement (AE) et 1 141,92 M€ en crédits de paiement (CP) dont la ventilation par titre et par type d’opérations est présentée dans un tableau récapitulatif ci-après.
 
 ### Ventilation de la dépense immobilière [en M€]
 
@@ -8144,13 +8144,21 @@ Soutenues par les financements industriels et ceux des PIA (hors programme 329 �
 
 Au titre du PIA, le budget 2015 inscrit, outre la subvention de 205,1 M€, destinée à financer les projets RJH et Astrid à partir du programme 329 et HPC à partir du programme 409, les recettes externes qui intègrent 117,7 M€ (-10,4 M€) de financements attendus des partenaires IA. Parmi l’ensemble des recettes externes, certaines sont envisagées à la baisse, notamment celles provenant des industriels du nucléaire (-15,4 %), des fonds incitatifs nationaux (-5,1 %) et de l’Institut de Radioprotection et de Sûreté Nucléaire (IRSN) (-9,7%). Les recettes prévisionnelles des Fonds dédiés (civil et UP1) sont fixées à 595,2 M€ (597,5 M€ en 2014). Sur le Fonds dédié civil, le budget des opérations pour 2015 est prévu à la hausse et s’établit à 363,3 M€ (+4,0 M€, +1,1 %). Le Fonds dédié UP1 est prévu à 231,9 M€ (-6,3 M€, -2,6 %). Par destination, les dépenses prévisionnelles des programmes civils (en coûts directs) sont affichées à 2.234,200 M€ (-2,900 M€, -0,1%) et se répartissent de la manière suivante :
 
-·         Énergie bas carbone et activités associées (66,6% du budget) : 1.488,0 M€ (-42,2 M€,-2,8%) ; ·         Technologies de l’information et de la santé (24,6% du budget) : 550,2 M€ (+39,6 M€, +7,8%) ; ·         Recherche fondamentale en lien avec les TGIR : 76,3 M€ (-0,8 M€, -1,0%) et accès aux TGIR et TGE : 77,1 (+0,2 M€, +0,3%) soit 6,9% du budget ; ·         enseignement relevant de l’Institut national des sciences et techniques nucléaires, INSTN (1,4% du budget) : 31,1 M€ (+0,1 M€, +0,3%) ; ·         programme NRBC de lutte contre le terrorisme nucléaire, radiologique, biologique et chimique (0,5% du budget) : reconduction, à 11,4 M€.
+- Énergie bas carbone et activités associées (66,6% du budget) : 1.488,0 M€ (-42,2 M€,-2,8%) ;
+- Technologies de l’information et de la santé (24,6% du budget) : 550,2 M€ (+39,6 M€, +7,8%) ;
+- Recherche fondamentale en lien avec les TGIR : 76,3 M€ (-0,8 M€, -1,0%) et accès aux TGIR et TGE : 77,1 (+0,2 M€, +0,3%) soit 6,9% du budget ;
+- enseignement relevant de l’Institut national des sciences et techniques nucléaires, INSTN (1,4% du budget) : 31,1 M€ (+0,1 M€, +0,3%) ;
+- programme NRBC de lutte contre le terrorisme nucléaire, radiologique, biologique et chimique (0,5% du budget) : reconduction, à 11,4 M€.
 
 Pour information, les dépenses d’enseignement et de formation regroupent les contrats de thèse financés partiellement ou totalement par le CEA et le budget de fonctionnement de l’INSTN.
 
 Les autres dépenses par segment recouvrent :
 
-·         le soutien général (incluant les coûts de structure, d’entretien du patrimoine), à 527,7 M€ (-5,3 M€, -1,0%) et 18,4% du budget ; ·         la sous-traitance (interne) des activités défense par les unités civiles, à -1,5 M€ ; ·         le projet ITER, à 85,3 M€ et 2,9% du budget ; ·         le Calcul Haute Performance (HPC) pour 18 M€ et 0,6% du budget ; ·         le TGCC, à 9,1 M€ et 0,3% du budget.
+- le soutien général (incluant les coûts de structure, d’entretien du patrimoine), à 527,7 M€ (-5,3 M€, -1,0%) et 18,4% du budget ;
+- la sous-traitance (interne) des activités défense par les unités civiles, à -1,5 M€ ;
+- le projet ITER, à 85,3 M€ et 2,9% du budget ;
+- le Calcul Haute Performance (HPC) pour 18 M€ et 0,6% du budget ;
+- le TGCC, à 9,1 M€ et 0,3% du budget.
 
 Par nature, les dépenses du secteur civil évoluent comme suit :
 
@@ -8160,7 +8168,10 @@ du fait de la hausse de la masse salariale à 934,0 M€ (+18,1 M€, +2,0%).
 
 Cette évolution est liée :
 
-·         à la variation des effectifs (+26 ETPT, essentiellement liés au développement des Plates-formes Régionales de Transfert Technologique : PRTT) ; ·         à la variation de la rémunération moyenne des personnels en place (RMPP) ; ·         à la différence de niveau salarial entre les flux d’effectifs arrivants et sortants (« effet noria ») ; ·         à l’incidence des évolutions de dispositifs tels que l’intéressement, le compte épargne temps et l’épargne salariale (plan d’épargne entreprise et Perco).
+- à la variation des effectifs (+26 ETPT, essentiellement liés au développement des Plates-formes Régionales de Transfert Technologique : PRTT) ;
+- à la variation de la rémunération moyenne des personnels en place (RMPP) ;
+- à la différence de niveau salarial entre les flux d’effectifs arrivants et sortants (« effet noria ») ;
+- à l’incidence des évolutions de dispositifs tels que l’intéressement, le compte épargne temps et l’épargne salariale (plan d’épargne entreprise et Perco).
 
 En outre, les départs en retraite qui doivent intervenir en 2015, ainsi que les cessations anticipées d’activité (CAA), ont un coût prévisionnel de 45,9 M€ (+6,2%). L’effectif prévu en 2015 pour le CEA Civil s’élève à 11 478 ETPT.
 
@@ -8173,7 +8184,10 @@ Le budget 2015 comprend des dépenses d’investissements sur les programmes à 
 
 Les principales opérations patrimoniales sont les suivantes :
 
-·         mise en conformité réglementaire, sûreté, sécurité et santé : o    mise aux normes des restaurants d’entreprise de Fontenay-Aux-Roses et de Saclay ; o    santé et sécurité au travail (ascenseurs, réfection vestiaires, respect de la loi sur l’eau) ; o    radioprotection avec la surveillance de l’environnement et les contrôles sur l’eau ; o    sûreté et sécurité des sites ; o    environnement, gestion des déchets, des effluents et des rejets ; ·         amélioration de la Performance énergétique : o    poursuite des programmes de rénovation thermique de bâtiments sur tous les centres ; o    mise en œuvre du nouvel Atelier de traitement du linge (NATL), sur le site de Marcoule, prévue en septembre 2015, contribuera à l’amélioration de l’efficacité énergétique et à la réduction de l’impact environnemental ; o    aménagements au titre du PAPE (Plan d’Amélioration des Performances Energétiques) ; ·         ouverture des centres dans leur environnement : o    sur le centre de Saclay, aménagement sud-est, favorisant les échanges sur le plateau de Saclay ; o    sur le centre de Cadarache, construction, dans la zone de la « Cité de la Grande Bastide », des infrastructures qui permettront à la DRT d’accueillir de nouvelles activités ; ·         autres projets patrimoniaux : assainissement du Fort des Quatre Seigneurs à Grenoble.
+- mise en conformité réglementaire, sûreté, sécurité et santé : o mise aux normes des restaurants d’entreprise de Fontenay-Aux-Roses et de Saclay ; o santé et sécurité au travail (ascenseurs, réfection vestiaires, respect de la loi sur l’eau) ; o radioprotection avec la surveillance de l’environnement et les contrôles sur l’eau ; o sûreté et sécurité des sites ; o environnement, gestion des déchets, des effluents et des rejets ;
+- amélioration de la Performance énergétique : o poursuite des programmes de rénovation thermique de bâtiments sur tous les centres ; o mise en œuvre du nouvel Atelier de traitement du linge (NATL), sur le site de Marcoule, prévue en septembre 2015, contribuera à l’amélioration de l’efficacité énergétique et à la réduction de l’impact environnemental ; o aménagements au titre du PAPE (Plan d’Amélioration des Performances Energétiques) ;
+- ouverture des centres dans leur environnement : o sur le centre de Saclay, aménagement sud-est, favorisant les échanges sur le plateau de Saclay ; o sur le centre de Cadarache, construction, dans la zone de la « Cité de la Grande Bastide », des infrastructures qui permettront à la DRT d’accueillir de nouvelles activités ;
+- autres projets patrimoniaux : assainissement du Fort des Quatre Seigneurs à Grenoble.
 
 ### Perspectives 2016
 
@@ -8845,21 +8859,20 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Le budget 2015 s’inscrit dans le cadre du nouveau contrat d’objectifs signé entre l’État et l’Ifremer en août 2014. Le montant global des ressources disponibles s’établit à 222,263 M€ :
 
-·         217,238 M€ au compte de résultat (produits) ;
+- 217,238 M€ au compte de résultat (produits) ;
 
-#### · 5,025 M€ au tableau de financement
+#### 5,025 M€ au tableau de financement
 
 Le montant global des charges alloué au budget principal s’établit à 222,263 M€, égal aux ressources :
 
-·         208,666 M€ au compte de résultat (charges) ; ·         13,597 M€ au tableau de financement (emplois).
+- 208,666 M€ au compte de résultat (charges) ;
+- 13,597 M€ au tableau de financement (emplois).
 
 La subvention pour charge de service public est notifiée à 145 626 833 € après déduction de la mise en réserve de précaution. La prévision de produits s’établit à 217,238 M€ (-11,897 M€ par rapport au budget 2014, soit -5,2%). La prévision de charges s’établit à 208,666 M€ (-20,469 M€ par rapport au budget 2014, soit -9%). Le compte prévisionnel de résultat présente un total de produits qui s’établit à 217,238 M€ et se compose :
 
 - de subventions et transferts (programmes 172, 113, 205 et 206) : 151,571 M€ ;
 
-- de ressources contractuelles de fonctionnement qui se décomposent en autres subventions d’exploitation
-
-(24,414 M€), ventes et prestations de services (17,592 M€) et produits de gestion courante et produits financiers (0,861 M€) ;
+- de ressources contractuelles de fonctionnement qui se décomposent en autres subventions d’exploitation (24,414 M€), ventes et prestations de services (17,592 M€) et produits de gestion courante et produits financiers (0,861 M€) ;
 
 - de produits calculés (22,800 M€). Les charges inscrites au compte de résultat prévisionnel s’élèvent à 208,666 M€ et se répartissent entre :
 
@@ -9355,9 +9368,7 @@ En CP, les crédits sont ouverts à hauteur de 31,411 M€ (-1,470 M€, -4,5 %)
 
 - 5,642 M€ (-0,575 M€, -9,2 %) sur les moyens informatiques communs. Les moyens programmés concernent uniquement des opérations en cours:
 
-- les opérations CPER qui doivent s’achever en 2015, auxquelles il faut associer l’opération
-
-structurante de Clermont du dispositif « Phase » (Département de physiologie animale et systèmes d’élevage) ainsi que l’opération de Poligny (Dijon) ;
+- les opérations CPER qui doivent s’achever en 2015, auxquelles il faut associer l’opération structurante de Clermont du dispositif « Phase » (Département de physiologie animale et systèmes d’élevage) ainsi que l’opération de Poligny (Dijon) ;
 
 - les autres opérations, relevant de travaux d’entretien immobilier, et de réhabilitation des sites.
 
@@ -10125,18 +10136,26 @@ Le budget initial pour 2015 s’élève à 113,341 M€ (retraité net de mise e
 
 Présentées nettes de réserve de précaution au budget, les subventions récurrentes s’établissent à 80,347 M€ :
 
-·         58,615 M€ sur le programme 172, MENESR ; ·         21,732 M€ sur le programme 142, MAAF. La dotation relevant du programme 172 et correspondant à la répartition du dispositif post-doctoral ministériel s’établit à 4 contrats (-3) et 0,140 M€ (-0,104 M€). Par rapport au budget 2014 voté, le montant des ressources propres, à 31,304 M€, affiche une augmentation de +11,2 % (+3,141 M€). Elles sont issues :
+- 58,615 M€ sur le programme 172, MENESR ;
+- 21,732 M€ sur le programme 142, MAAF. La dotation relevant du programme 172 et correspondant à la répartition du dispositif post-doctoral ministériel s’établit à 4 contrats (-3) et 0,140 M€ (-0,104 M€). Par rapport au budget 2014 voté, le montant des ressources propres, à 31,304 M€, affiche une augmentation de +11,2 % (+3,141 M€). Elles sont issues :
 
-·         des contrats et soutiens finalisés à la recherche  (R2) : 26, 815 M€ (+3,300 M€, soit +14%) : cette augmentation concerne essentiellement la ligne « Subventions de fonctionnement sur projets de recherche »
+- des contrats et soutiens finalisés à la recherche (R2) : 26, 815 M€ (+3,300 M€, soit +14%) : cette augmentation concerne essentiellement la ligne « Subventions de fonctionnement sur projets de recherche »
 
 <!-- p. 286 -->
 <!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2016 -->
 
 (+3,640 M€, soit +23,5 %) et est expliquée par une meilleure prise en compte dès le budget initial de recettes prévues au titre de nouveaux projets ou programme de recherche ; ·         des produits de l’activité de recherche et prestations de services (R3) : 2,110 M€ (-0,229 M€, soit -9,8%) ; ·         des autres subventions et produits (R4) : 2,379 M€ (+0,070 M€, soit +3%). L’équilibre du budget initial 2015 est réalisé au moyen d’un prélèvement sur le fonds de roulement de 1,550 M€, soit 1,4% des crédits ouverts au budget. Les dépenses annuelles de fonctionnement (hors masse salariale) et d’investissement s’élèvent à 24,340 M€, en forte hausse par rapport au BI 2014 (+5,811 M€ et +31,4%). Sur l’agrégat 1 (activités des UR), les « dotations de base » aux unités de recherche sont reconduites. Pour information, la dotation de soutien de base reste fixée à 1 650 € par an et par agent. L’agrégat 1, doté de 14,864 M€, affiche une hausse par rapport au BI 2014 (+2,500 M€, soit +20,2 %), qui correspond à l’augmentation des ressources propres dans les unités de recherche. L’agrégat 2 (actions communes), doté de 2,220 M€ (+0,824 M€, soit +59 % par rapport au BI 2014 et -0,129 M€ soit -5,5 % par rapport au BR 3 2014) affiche une augmentation de crédits sur les lignes de destination suivantes : « Valorisation de la recherche », à 0,574 M€, « Echanges internationaux », à 0,120 M€ , « Information scientifique et technique », à 0,870 M€, et « Formation permanente », à 0,656 M€. Enfin, la hausse des crédits dédiés à l’agrégat 3 (fonctions support), à 7,256 M€ (+2,487 M€, soit + 52,1% par rapport au BI 2014 et -0,858 M€, soit -10,6% par rapport au BR 3 2014) s’explique essentiellement par l’augmentation observée sur les lignes « Action sociale », à 1,056 M€, « Moyens informatiques communs  », à 2,077 M€, (-0,403 M€), « Moyens de la Direction générale », à 2,373 M€ et « Opérations financières », à 0,026 M€. Les opérations d’investissement programmé s’élèvent à 0,798 M€ en AE et 4,252 M€ en CP. Elles recouvrent les investissements immobiliers, majoritairement inscrits aux CPER. La ligne « Grands équipements scientifiques » (agrégat 2 : 2,536 M€ en CP) intègre :
 
-·         la poursuite des projets importants « GéoSud », pour 0,820 M€ correspondant à la mise à disposition pour l’ensemble de la communauté scientifique d’une couverture satellitaire ; ·         la part « équipement scientifique » du projet CPER Languedoc-Roussillon, pour 0,692 M€ ; ·         la part « équipement scientifique » du projet CPER Rhône Alpes, pour 0,714 M€ ; ·         l’inscription du projet BIORARE (projet d’investissement d’avenir, PIA), pour 0,059 M€ ; ·         l’inscription du projet de réalisation d’une zone de rejet végétalisée à Lyon, pour 0,250 M€. Les autres financements concernent les investissements pluriannuels immobiliers relevant des CPER (agrégat 3 : 1,636 M€) : ·         « RnBio » (Risques naturels et biodiversité environnemental), pour 0,440 M€ (Rhône-Alpes) ; ·         « GeoSud, extension de la Maison de la télédétection », pour 1,196 M€ (Languedoc-Roussillon). La masse salariale totale, à 84,749 M€, est en baisse par rapport au budget 2014 (-0,431 M€, soit -0,5%), la masse salariale limitative étant stable, à 74,039 M€ (+0,049 M€, soit 0,1%), tandis que la masse salariale indicative affiche une légère baisse, à 10,710 M€ (-0,480 M€, soit -4,3 %). La masse salariale représente 74,8% des crédits ouverts au budget (contre 78,9% en 2014), répartie de la façon suivante : 72,497 M€ en agrégat 1 (85,5%), 2,475 M€ en agrégat 2 (2,9%), 9,776 M€ en agrégat 3 (11,5%). Les emplois représentent 1 274,3 ETPT (-7,5 ETPT, intégralement hors plafond) :
+- la poursuite des projets importants « GéoSud », pour 0,820 M€ correspondant à la mise à disposition pour l’ensemble de la communauté scientifique d’une couverture satellitaire ;
+- la part « équipement scientifique » du projet CPER Languedoc-Roussillon, pour 0,692 M€ ;
+- la part « équipement scientifique » du projet CPER Rhône Alpes, pour 0,714 M€ ;
+- l’inscription du projet BIORARE (projet d’investissement d’avenir, PIA), pour 0,059 M€ ;
+- l’inscription du projet de réalisation d’une zone de rejet végétalisée à Lyon, pour 0,250 M€. Les autres financements concernent les investissements pluriannuels immobiliers relevant des CPER (agrégat 3 : 1,636 M€) :
+- « RnBio » (Risques naturels et biodiversité environnemental), pour 0,440 M€ (Rhône-Alpes) ;
+- « GeoSud, extension de la Maison de la télédétection », pour 1,196 M€ (Languedoc-Roussillon). La masse salariale totale, à 84,749 M€, est en baisse par rapport au budget 2014 (-0,431 M€, soit -0,5%), la masse salariale limitative étant stable, à 74,039 M€ (+0,049 M€, soit 0,1%), tandis que la masse salariale indicative affiche une légère baisse, à 10,710 M€ (-0,480 M€, soit -4,3 %). La masse salariale représente 74,8% des crédits ouverts au budget (contre 78,9% en 2014), répartie de la façon suivante : 72,497 M€ en agrégat 1 (85,5%), 2,475 M€ en agrégat 2 (2,9%), 9,776 M€ en agrégat 3 (11,5%). Les emplois représentent 1 274,3 ETPT (-7,5 ETPT, intégralement hors plafond) :
 
-·         1 037,7 ETPT (920,4 titulaires et 117,3 non titulaires) sous plafond d’emplois, masse salariale limitative ; ·         236,6 ETPT hors plafond d’emploi, masse salariale indicative (financée intégralement sur ressources propres).
+- 1 037,7 ETPT (920,4 titulaires et 117,3 non titulaires) sous plafond d’emplois, masse salariale limitative ;
+- 236,6 ETPT hors plafond d’emploi, masse salariale indicative (financée intégralement sur ressources propres).
 
 <!-- p. 287 -->
 <!-- entete-page: PLF 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 287 -->
@@ -12368,9 +12387,7 @@ A ces activités prioritaires d’expertises, s’ajoutent les travaux récurren
 
 10 ans supplémentaires ;
 
-- l’analyse des réexamens de sûreté des INB n°98 (FBFC), 55 (Laboratoire d’examens des combustibles actifs) 56
-
-(Parc d’entreposage des déchets radioactifs), 118 (station de traitement des effluents liquides et des déchets solide de l’usine de La Hague), 149 (centre de stockage de l’Aube), 39 (réacteur MASURCA) ;
+- l’analyse des réexamens de sûreté des INB n°98 (FBFC), 55 (Laboratoire d’examens des combustibles actifs) 56 (Parc d’entreposage des déchets radioactifs), 118 (station de traitement des effluents liquides et des déchets solide de l’usine de La Hague), 149 (centre de stockage de l’Aube), 39 (réacteur MASURCA) ;
 
 - l’examen de la demande de mise en service de l’installation ICEDA (Installation de conditionnement et d'entreposage de déchets activés) ;
 

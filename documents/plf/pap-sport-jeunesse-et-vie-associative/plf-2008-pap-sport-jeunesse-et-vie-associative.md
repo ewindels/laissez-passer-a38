@@ -1700,9 +1700,7 @@ La stratégie du programme « jeunesse et vie associative » s’organise selon 
 
 ## OBJECTIF 3 : Soutenir les collectivités territoriales dans la réalisation de leurs projets éducatifs locaux
 
-- INDICATEUR 3.1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine
-
-(DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale
+- INDICATEUR 3.1 : Pourcentage de crédits dévolus aux communes éligibles à la Dotation de solidarité urbaine (DSU) ou à la Dotation de solidarité rurale (DSR-1) par rapport à l’enveloppe budgétaire totale
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2008 PROJET ANNUEL DE PERFORMANCES Programme n° 163 Jeunesse et vie associative 65 -->

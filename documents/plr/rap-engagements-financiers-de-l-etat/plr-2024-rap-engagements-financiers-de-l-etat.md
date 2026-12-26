@@ -1119,11 +1119,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1265,9 +1261,9 @@ Du fait des contraintes fortes qui pèsent sur le responsable de programme et de
 
 Le programme 114 a notamment poursuivi la mise en œuvre des dispositifs de garantie de l’État :
 
-##### • Mis en place pour faire face aux conséquences économiques résultant de la crise sanitaire :
+- Mis en place pour faire face aux conséquences économiques résultant de la crise sanitaire :
 
-##### • Prêts garantis par l’État
+##### Prêts garantis par l’État
 
 <!-- p. 43 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
@@ -1286,7 +1282,7 @@ L’État apporte jusqu’au 31 décembre 2023 une garantie aux investisseurs qu
 
 Ces garanties sont retracées sur le compte de commerce 915 « Soutien financier au commerce extérieur », créé par la loi de finances pour 2017 et qui reproduit la présentation de l’action 04 du programme 114. Des abondements depuis le programme 114 viennent compenser les sections déficitaires sur l’année précédente du compte de commerce, en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres. En 2024, ces abondements se sont élevés à 74,7 M€.
 
-##### • Liée au soutien au domaine social et au logement
+##### Liée au soutien au domaine social et au logement
 
 Le programme 114 met en œuvre la garantie de l’accession sociale à la propriété (5M € en 2024). En effet, dans le cadre de son action en faveur du logement, l’État encourage l’accession à la propriété ou la rénovation du logement en accordant notamment, et sous certaines conditions, sa garantie aux dispositifs suivants :
 
@@ -1912,11 +1908,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2633,11 +2625,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2951,11 +2939,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3252,11 +3236,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 1 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3465,11 +3445,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3555,9 +3531,10 @@ Toutefois, certaines évolutions législatives et réglementaires ont fait évol
 
 Ainsi, au 31 décembre 2024, le fonds de soutien assure la gestion de 999 prêts détenus par 578 collectivités et est engagé à hauteur d’un montant définitif d’aides notifiées de 2 510 M€ (hors aides à la gestion à hauteur de 0,097 M€) : -915 prêts détenus par 558 collectivités relèvent du dispositif d’aide au titre du remboursement anticipé pour un montant d’aide global définitif de 2 413,78 M€. A noter que parmi ces prêts bénéficiaires de ce régime d’aide : → 11 prêts ont bénéficié en 2015 d’un versement d’aide en une seule fois à hauteur de 47,92 M€ ;
 
-→ 277 prêts ont été soldés à hauteur de 15,8 M€ entre octobre 2018 et octobre 2019 suite à la mise en œuvre de la première campagne de versements en une fois du solde des aides de « petits montant » ; → 97 prêts ont été soldés à hauteur de 9,90 M€ entre février 2022 et juillet 2023 à l’issue de la seconde campagne d’aides de « petits montants ». -84 prêts détenus par 52 collectivités relèvent du dispositif de prise en charge des intérêts dégradés pour un montant d’aide plafond de 95,75 M€ (35 prêts ont bénéficié en 2024 d’une prise en charge de dégradation de taux à hauteur de 1 272 859,02 €).
+- 277 prêts ont été soldés à hauteur de 15,8 M€ entre octobre 2018 et octobre 2019 suite à la mise en œuvre de la première campagne de versements en une fois du solde des aides de « petits montant » ;
+- 97 prêts ont été soldés à hauteur de 9,90 M€ entre février 2022 et juillet 2023 à l’issue de la seconde campagne d’aides de « petits montants ». -84 prêts détenus par 52 collectivités relèvent du dispositif de prise en charge des intérêts dégradés pour un montant d’aide plafond de 95,75 M€ (35 prêts ont bénéficié en 2024 d’une prise en charge de dégradation de taux à hauteur de 1 272 859,02 €).
 
-→ A noter que parmi les prêts relevant du dispositif d’aide dérogatoire, 13 prêts détenus par 13 collectivités ont été totalement remboursés. Depuis l’ouverture du fonds, le montant d’aide global versé aux bénéficiaires s’élève à 1 711,18 M€ dont 47,95 M€ en 2015, 210,78 M€ en 2016, 174,25 M€ en 2017, 194,82 M€ en 2018, 182,24 M€ en 2019, 177,81 M€ en 2020, 179,17 M€ en 2021, 186,17 M€ en 2022, 179,59 M€ en 2023 et 178,40 M€ en 2024.
+- A noter que parmi les prêts relevant du dispositif d’aide dérogatoire, 13 prêts détenus par 13 collectivités ont été totalement remboursés. Depuis l’ouverture du fonds, le montant d’aide global versé aux bénéficiaires s’élève à 1 711,18 M€ dont 47,95 M€ en 2015, 210,78 M€ en 2016, 174,25 M€ en 2017, 194,82 M€ en 2018, 182,24 M€ en 2019, 177,81 M€ en 2020, 179,17 M€ en 2021, 186,17 M€ en 2022, 179,59 M€ en 2023 et 178,40 M€ en 2024.
 
 ##### Impacts sur la gestion 2025 et orientations stratégiques pour 2026
 
@@ -3881,11 +3858,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 691 787 323 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4211,11 +4184,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 150 053 512 089 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

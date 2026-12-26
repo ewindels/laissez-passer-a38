@@ -128,9 +128,9 @@ En 2014, l’action du ministère des outre-mer s’est inscrite dans la mise en
 
 #### Ces priorités ont trouvé leur traduction budgétaire en 2014, ainsi qu’en témoigne l’analyse de l’exécution budgétaire des deux programmes de la mission « Outre-mer » :
 
-– l’exécution du programme 138 « Emploi outre-mer » rend compte, d’une part, du soutien apporté aux entreprises ultramarines afin notamment de favoriser leur compétitivité, au travers des compensations des exonérations de cotisations sociales, d’une nouvelle action pluriannuelle en faveur du développement de l’emploi et de la création d’activités mise en œuvre dans les départements d’outre-mer, ainsi que des aides spécifiques (aides au fret et aide à la rénovation hôtelière), d’autre part, de la poursuite de la politique d’insertion et de formation professionnelle en faveur des jeunes ultramarins, au travers notamment du projet « SMA 6000 » qui vise à doubler le nombre de jeunes stagiaires formés dans le cadre du service militaire adapté ;
+- l’exécution du programme 138 « Emploi outre-mer » rend compte, d’une part, du soutien apporté aux entreprises ultramarines afin notamment de favoriser leur compétitivité, au travers des compensations des exonérations de cotisations sociales, d’une nouvelle action pluriannuelle en faveur du développement de l’emploi et de la création d’activités mise en œuvre dans les départements d’outre-mer, ainsi que des aides spécifiques (aides au fret et aide à la rénovation hôtelière), d’autre part, de la poursuite de la politique d’insertion et de formation professionnelle en faveur des jeunes ultramarins, au travers notamment du projet « SMA 6000 » qui vise à doubler le nombre de jeunes stagiaires formés dans le cadre du service militaire adapté ;
 
-– sur le programme 123 « Conditions de vie outre-mer », les priorités accordées au logement social et au programme de rattrapage des investissements structurants ont constitué les axes d’intervention prioritaires du ministère des outre-mer et ont permis de lancer de nombreuses opérations d’investissement marquant ainsi le soutien à l’activité économique. L’appui aux collectivités publiques s’est également poursuivi par la mise en place de dispositifs spécifiques, comme en Polynésie française, et le financement de bonification d’intérêts pour leurs investissements structurants.
+- sur le programme 123 « Conditions de vie outre-mer », les priorités accordées au logement social et au programme de rattrapage des investissements structurants ont constitué les axes d’intervention prioritaires du ministère des outre-mer et ont permis de lancer de nombreuses opérations d’investissement marquant ainsi le soutien à l’activité économique. L’appui aux collectivités publiques s’est également poursuivi par la mise en place de dispositifs spécifiques, comme en Polynésie française, et le financement de bonification d’intérêts pour leurs investissements structurants.
 
 <!-- p. 9 -->
 <!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Outre-mer Mission 9 -->
@@ -3263,11 +3263,11 @@ Cette action vise à contribuer au développement économique et social des terr
 
 Cette intervention se concrétise par :
 
-– la politique contractuelle État-collectivités : elle concerne, d’une part, les contrats de projets État-régions signés en 2007 avec les départements d’outre-mer, et qui se sont achevés à la fin de l’année 2014, auxquels la mission outre-mer participe en partenariat avec les autres départements ministériels. Elle concerne, d’autre part, les contrats de développement et les conventions avec les autres collectivités (Saint-Pierre-et-Miquelon, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna et Saint-Martin). Depuis 2011, la participation de l’État (hors opérateurs) est, pour l’essentiel des opérations contractuelles, rattachée à la mission « Outre-mer » ;
+- la politique contractuelle État-collectivités : elle concerne, d’une part, les contrats de projets État-régions signés en 2007 avec les départements d’outre-mer, et qui se sont achevés à la fin de l’année 2014, auxquels la mission outre-mer participe en partenariat avec les autres départements ministériels. Elle concerne, d’autre part, les contrats de développement et les conventions avec les autres collectivités (Saint-Pierre-et-Miquelon, Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna et Saint-Martin). Depuis 2011, la participation de l’État (hors opérateurs) est, pour l’essentiel des opérations contractuelles, rattachée à la mission « Outre-mer » ;
 
-– le financement d’actions, hors politique contractuelle, répondant à des problématiques spécifiques des territoires ultramarins (prévention des risques naturels, équipements communaux, contrats de village à Wallis-et-Futuna) ;
+- le financement d’actions, hors politique contractuelle, répondant à des problématiques spécifiques des territoires ultramarins (prévention des risques naturels, équipements communaux, contrats de village à Wallis-et-Futuna) ;
 
-– le financement d’actions dans le domaine de la protection de l’environnement et de préservation de la biodiversité ou du développement économique.
+- le financement d’actions dans le domaine de la protection de l’environnement et de préservation de la biodiversité ou du développement économique.
 
 À cette action sont également rattachés les crédits relatifs aux travaux d’études et d’évaluation des politiques publiques.
 
@@ -3724,9 +3724,7 @@ Après retraitement des erreurs d’imputation des engagements et des paiements,
 
 L’écart constaté entre les montants programmés en LFI et l’exécution de l’action 03 est imputable :
 
-- en AE/CP, à l’abondement réalisé en fin de gestion sur le fonds de continuité territoriale au profit de LADOM
-
-(14,9 M€) ;
+- en AE/CP, à l’abondement réalisé en fin de gestion sur le fonds de continuité territoriale au profit de LADOM (14,9 M€) ;
 
 - en AE, à un report de crédits de 2013 sur l’exercice 2014 (2,2 M€) ;
 
@@ -4383,14 +4381,14 @@ En 2014, la consommation de la Réunion au titre du Fonds de coopération régio
 
 Dans le cadre des trois principales thématiques, peuvent être cités les projets suivants :
 
-– Santé : 90 000 euros ont été versés pour l’accompagnement et la formation des personnels de santé de l’Union des Comores, des Seychelles et de Madagascar et 10 600 euros pour le projet porté par l’association « Le sourire d’Onja » qui vise à créer et à pérenniser une filière de soins pour les enfants paralysés cérébraux à Madagascar ;
+- Santé : 90 000 euros ont été versés pour l’accompagnement et la formation des personnels de santé de l’Union des Comores, des Seychelles et de Madagascar et 10 600 euros pour le projet porté par l’association « Le sourire d’Onja » qui vise à créer et à pérenniser une filière de soins pour les enfants paralysés cérébraux à Madagascar ;
 
-– Agriculture : le CIRAD a porté un programme de gestion durable des terres de la forêt de Moya à Anjouan (Union des Comores) pour un total de 14 570 €, et 9825 € ont été accordés à l’association ARMEFLHOR dans le cadre d’un projet de coopération entre le gouvernorat de l’île de Ngazidja et le conseil général de la Réunion, pour mettre en œuvre des pratiques et des cultures agricoles durables, dans un contexte d’agriculture familiale ;
+- Agriculture : le CIRAD a porté un programme de gestion durable des terres de la forêt de Moya à Anjouan (Union des Comores) pour un total de 14 570 €, et 9825 € ont été accordés à l’association ARMEFLHOR dans le cadre d’un projet de coopération entre le gouvernorat de l’île de Ngazidja et le conseil général de la Réunion, pour mettre en œuvre des pratiques et des cultures agricoles durables, dans un contexte d’agriculture familiale ;
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-– Culture : un projet de coopération artistique entre la compagnie Cirquons Flex (La Réunion), le Chapitô Metisy (Madagascar) et le Zip Zap Circus (Afrique du Sud) pour un montant de 15 000 €.
+- Culture : un projet de coopération artistique entre la compagnie Cirquons Flex (La Réunion), le Chapitô Metisy (Madagascar) et le Zip Zap Circus (Afrique du Sud) pour un montant de 15 000 €.
 
 #### Mayotte
 

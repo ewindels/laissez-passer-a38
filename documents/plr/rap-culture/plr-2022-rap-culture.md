@@ -1437,7 +1437,7 @@ Le budget du programme a été minoré par voie de décrets de transferts et vir
 
 - un mouvement destiné au financement de la prime inflation, crédits de titre 2, d’un montant de 566 700 € en AE et CP à destination du programme 175 (hors titre 2) « Patrimoines » de la mission « Culture » ;
 
-##### – 6 532 451 € en AE et – 6 689 769 € en CP par décret n° 2022-1260 du 27 septembre 2022 :
+- 6 532 451 € en AE et – 6 689 769 € en CP par décret n° 2022-1260 du 27 septembre 2022 :
 
 - un virement de crédits permettant le financement des mesures de compensation des effets des mesures sanitaires annoncées face à la cinquième vague de Covid-19 ainsi que le financement de l’alliance internationale pour la protection du patrimoine dans les zones en conflit (ALIPH).
 
@@ -1566,11 +1566,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 623 680 158 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1682,11 +1678,11 @@ Ces crédits se décomposent comme suit :
 
 ##### 1. Dépenses d’investissement : 76,11 M€ en AE et 73,49 M€ en CP
 
-##### • Les crédits centraux : 21,76 M€ en AE et 20,84 M€ en CP
+##### Les crédits centraux : 21,76 M€ en AE et 20,84 M€ en CP
 
 Ces crédits, principalement versés à l’OPPIC, ont notamment permis de couvrir les besoins en matière de rénovation des monuments occupés par les services à compétence nationale (SCN) ainsi que des établissements publics abrités dans des monuments historiques. On peut citer, à titre d’exemple, les opérations suivantes : les travaux de reconstruction du grand bassin du domaine de Saint-Germain-en-Laye, les travaux de restauration de la Petite Écurie du Roy à Versailles – Aile de Sceaux et les travaux d’intervention d’urgence avant les Jeux Olympiques du Palais de Chaillot (3,2 M€ en AE et 1,1 M€ en CP).
 
-##### • Les crédits déconcentrés : 54,35 M€ en AE et 52,66 M€ en CP
+##### Les crédits déconcentrés : 54,35 M€ en AE et 52,66 M€ en CP
 
 Il s’agit des crédits déconcentrés d’investissement finançant la restauration des monuments historiques sous maîtrise d’ouvrage de l’État en région. Peuvent être cités, à titre d’exemples, les travaux de restauration de la cathédrale de Reims, de la cathédrale Notre-Dame du Puy-en-Velay, ou encore de la cathédrale de Moulins.
 
@@ -1746,11 +1742,11 @@ Les dotations des pouvoirs publics correspondent à un versement de 0,36 M€ e
 
 ##### 1. Dépenses de fonctionnement : 4,49 M€ en AE et 4,32 M€ en CP
 
-##### • Les crédits centraux : 3,14 M€ en AE et 2,82 M€ en CP
+##### Les crédits centraux : 3,14 M€ en AE et 2,82 M€ en CP
 
 Les crédits de fonctionnement courant centraux ont été sur-exécutés par rapport à la LFI afin de de couvrir les dépenses de fonctionnement des services à compétence nationale (Médiathèque de l’architecture et du patrimoine, laboratoire de recherche des monuments historiques), ainsi qu’à diverses études et prestations de service.
 
-##### • Les crédits déconcentrés : 1,35 M€ en AE et 1,50 M€ en CP
+##### Les crédits déconcentrés : 1,35 M€ en AE et 1,50 M€ en CP
 
 Ces dépenses ont permis l’organisation de manifestations publiques destinées à la promotion du patrimoine monumental et le financement de plusieurs études associées.
 
@@ -1770,7 +1766,7 @@ L’écart entre la LFI et l’exécution des crédits s’élève à 4,9 M€ 
 
 - Les crédits centraux : 0,12 M€ en AE et 0,21 M€ en CP ont été exécutés au titre des investissements courants des SCN du champ patrimonial (conservation, restauration des collections et numérisation de documents d’archives).
 
-##### • Les crédits déconcentrés : 0,04 M€ en CP.
+- Les crédits déconcentrés : 0,04 M€ en CP.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
@@ -1783,7 +1779,7 @@ Ce poste de dépense intègre la subvention de fonctionnement versée à l’ét
 
 Ce poste de dépenses intègre par ailleurs diverses subventions liées à la promotion du patrimoine monumental comme Union Rempart (0,2 M€) et l’ICCROM (0,18 M€).
 
-##### • Les crédits déconcentrés : 1,76 M€ en AE et CP
+##### Les crédits déconcentrés : 1,76 M€ en AE et CP
 
 Ces subventions, versées aux associations sur l’ensemble du territoire, visent à soutenir et à promouvoir le patrimoine monumental.
 
@@ -8765,11 +8761,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 138 134 006 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9561,7 +9553,7 @@ Les écarts constatés entre la LFI et les crédits exécutés concernent princi
 
 Les dépenses déconcentrées d’intervention en investissement ont été exécutées à hauteur de 5,65 M€ en AE et 6,08 M€ en CP, contre 7,33 M€ en AE et 5,47 M€ en CP prévus dans la LFI.
 
-##### • Crédits consommés dans le cadre du CPER
+##### Crédits consommés dans le cadre du CPER
 
 La consommation des crédits CPER s’est élevée à 0,68 M€ en AE et 1,70 M€ en CP, contre une prévision de 0,78 M€ en AE et 2,85 M€ en CP.
 
@@ -9589,7 +9581,7 @@ Pour cette génération de CPER, le seul engagement a été réalisé pour la cr
 
 La Martinique a effectué 2 diagnostics pour des travaux se traduisant par la consommation de CP. L’un pour l’installation d’un FRAC à hauteur de 0,09 M€ en AE et l’autre pour le Patrimoine culturel immatériel (PCI) des métiers d’art pour 0,09 M€ en AE également.
 
-##### • Crédits consommés hors CPER
+##### Crédits consommés hors CPER
 
 La consommation de ces crédits s’est élevée à 4,97 M€ en AE et 4,38 M€ en CP contre une prévision en LFI de 4,43 M€ en AE et 2,50 M€en CP.
 
@@ -14961,11 +14953,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 45 065 882 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20764,11 +20752,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 11 659 853 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

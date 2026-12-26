@@ -153,9 +153,7 @@ principalement entre :
 
 d’accompagnement des victimes mineures (0,07 Md€) ;
 
-### • les forces de sécurité intérieure (0,6 Md€) : fonctionnement des brigades et des maisons de protection des familles, de l’office des mineurs et ses antennes territoriales
-
-ou encore de la plateforme de signalement ;
+- les forces de sécurité intérieure (0,6 Md€) : fonctionnement des brigades et des maisons de protection des familles, de l’office des mineurs et ses antennes territoriales ou encore de la plateforme de signalement ;
 
 - les ministères sociaux (0,3 Md€) : mise en œuvre de la stratégie nationale de prévention
 
@@ -1113,7 +1111,7 @@ Les inclusions du volet « Timoun Puberté » se sont achevées à l’été 202
 
 ### II. Actions relatives à l’offre de soin – Direction générale de l’offre de soin
 
-### • Pédopsychiatrie
+### Pédopsychiatrie
 
 La santé mentale des enfants et adolescents en France s’est significativement dégradée ces dernières années, confirmée par de nombreux indicateurs épidémiologiques et alertes professionnelles. Selon l’Inserm, environ 1,6 million de mineurs souffrent de troubles psychiques (Inserm, 2022). Depuis la crise sanitaire, les professionnels de santé constatent une hausse des symptômes anxieux, dépressifs, des comportements suicidaires et d’automutilation, avec une apparition plus précoce. L’enquête EnCLASS 2022 révèle que seulement la moitié des collégiens et lycéens présentent un bon niveau de bien-être mental (Santé publique France, 2024). Le baromètre Ipsos 2025 indique que 40 % des adolescents présentent des signes dépressifs, et 25 % des symptômes d’anxiété généralisée (Ipsos, 2025). Il faut souligner également l’augmentation des troubles sévères dès le plus jeune âge : la pédopsychiatrie de secteur observe une montée des hospitalisations complètes pour troubles de l’humeur chez les 10–14 ans, en particulier chez les filles. En parallèle, les équipes de terrain rapportent une augmentation des troubles somatoformes et du repli scolaire. Ces signaux faibles traduisent une transformation des expressions symptomatiques, moins bruyantes mais cliniquement préoccupantes.
 
@@ -1146,7 +1144,7 @@ Enfin, certaines PASS ont des activités spécifiques : psychiatriques, mère-en
 <!-- p. 60 -->
 <!-- pied-page: 60 -->
 
-### • Enfance en danger
+### Enfance en danger
 
 Conformément aux engagements du plan de lutte contre les violences faites aux enfants 2020-2022 et de l’instruction du 3 novembre 2021 relative aux parcours de soins des enfants victimes de violences, les unités pédiatriques d’accueil enfants en danger (UAPED) ont été déployées sur l’ensemble du territoire, avec un accompagnement financier correspondant à une UAPED par département. Les UAPED regroupent, dans un centre hospitalier, des ressources soignantes spécialisées en santé de l’enfant et de l’adolescent (pédiatrie, urgences pédiatriques, pédopsychiatrie) et une salle d’audition adaptée. L’objectif poursuivi dans le plan de lutte contre les violences faites aux enfants 2023-2027 est d’une unité par juridiction, soit 164. À ce jour 154 UAPED sont ouvertes ou en projet. L’État a mobilisé en 2025 environ 29,36M€ (ONDAM-FIR et P304 piloté par la DGCS), dont 4M€ de crédits nouveaux délégués en 2025.
 
@@ -1249,7 +1247,7 @@ Cette offre de repérage et de remobilisation (O2R) a donné lieu au lancement d
 
 ### 3.5.6 Programme 103 « Accompagnement des mutations économiques et développement de l’emploi »
 
-### • Promo 16-18
+### Promo 16-18
 
 L’obligation de formation, entrée en vigueur en septembre 2020, s’impose aux jeunes de 16 à 18 ans, qui ne sont ni en études, ni en formation, ni en emploi.
 
@@ -1693,7 +1691,7 @@ Le Fonds Equipe France (ex FSPI) est le dispositif phare du financement de l’a
 
 Les projets FEF portés par les services de coopération des ambassades ou l’administration centrale se déclinent en 4 catégories :
 
-✓ FEF : projets de 2 ans jusqu’à 1 M€ ✓ FEF-Création : projets de 2 ans jusqu’à 1 M€ ✓ FEF-OSC (à destination de la société civile) : projets de 2 ans jusqu’à 1 M€ ✓ FEF-Rapide (FEF-R) : projets d’1 an jusqu’à 100 000 € Les fonds FEF ne visent pas directement l’enfance mais disposent d’une cible prioritaire et transversale autour de la jeunesse. Plusieurs thématiques peuvent être associées à la thématique « politiques de l’enfance » : éducation, santé (et en particulier santé sexuelle et reproductive), le sport et autres services sociaux et culturels. En 2024, 2025 et 2026, 13 projets Fonds Equipe France à destination de l’enfance et de la jeunesse ont été financé à travers les budgets du P209. Les thématiques principales sont la santé (sexuelle et reproductive, nutrition), l’éducation et le sport, pour un total de 2 803 728 € dédiés en 2026. 13 FEF en cours :
+- FEF : projets de 2 ans jusqu’à 1 M€ ✓ FEF-Création : projets de 2 ans jusqu’à 1 M€ ✓ FEF-OSC (à destination de la société civile) : projets de 2 ans jusqu’à 1 M€ ✓ FEF-Rapide (FEF-R) : projets d’1 an jusqu’à 100 000 € Les fonds FEF ne visent pas directement l’enfance mais disposent d’une cible prioritaire et transversale autour de la jeunesse. Plusieurs thématiques peuvent être associées à la thématique « politiques de l’enfance » : éducation, santé (et en particulier santé sexuelle et reproductive), le sport et autres services sociaux et culturels. En 2024, 2025 et 2026, 13 projets Fonds Equipe France à destination de l’enfance et de la jeunesse ont été financé à travers les budgets du P209. Les thématiques principales sont la santé (sexuelle et reproductive, nutrition), l’éducation et le sport, pour un total de 2 803 728 € dédiés en 2026. 13 FEF en cours :
 
 - FEF 2024-009 Brésil - Soutien à la réduction de la mortalité maternelle et des besoins non satisfaits en matière de planning familial, et à la lutte contre la violence basée sur le genre, dans les états du Roraima et de l'Amazonas, au Brésil
 

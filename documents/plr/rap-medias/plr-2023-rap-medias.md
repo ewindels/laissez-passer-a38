@@ -979,11 +979,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 27 742 887 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1397,13 +1393,13 @@ Le programme 334 « Livre et industries culturelles » regroupe les moyens budg�
 
 Dans ces différents domaines, l’intervention publique vise à favoriser tout à la fois la valorisation des œuvres patrimoniales, la diversité et le renouvellement de la création et l’accès des publics les plus larges à l’offre culturelle. En 2023, l’action publique en faveur de l’économie du livre a été particulièrement mobilisée autour des axes suivants. Le soutien aux auteurs a été renforcé notamment par deux actions emblématiques :
 
-– sous l’égide du ministère de la Culture, dans la continuité de l’accord de décembre 2022, des discussions entre auteurs et éditeurs ont été organisées. Elles ont permis d’identifier de nouveaux points d’amélioration dans l’équilibre de leurs relations contractuelles, qui mériteraient d’être généralisés à l’avenir. – le protocole de rémunération des dédicaces dans les festivals de bande dessinée (BD) a été étendu à de nouveaux festivals de BD, soutenus par les services déconcentrés.
+- sous l’égide du ministère de la Culture, dans la continuité de l’accord de décembre 2022, des discussions entre auteurs et éditeurs ont été organisées. Elles ont permis d’identifier de nouveaux points d’amélioration dans l’équilibre de leurs relations contractuelles, qui mériteraient d’être généralisés à l’avenir. – le protocole de rémunération des dédicaces dans les festivals de bande dessinée (BD) a été étendu à de nouveaux festivals de BD, soutenus par les services déconcentrés.
 
 De même, l’État a approfondi son soutien aux librairies à travers la poursuite de la mise en œuvre de la loi n° 2021-1901 du 30 décembre 2021 visant à conforter l’économie du livre et à renforcer l’équité et la confiance entre ses acteurs :
 
-– l’arrêté du 4 avril 2023 relatif au montant minimal de tarification du service de livraison du livre : entré en vigueur en octobre 2023, prévoit que les frais de livraison soient au minimum de 3 € en cas de commande de livres neufs inférieure à 35 € ;
+- l’arrêté du 4 avril 2023 relatif au montant minimal de tarification du service de livraison du livre : entré en vigueur en octobre 2023, prévoit que les frais de livraison soient au minimum de 3 € en cas de commande de livres neufs inférieure à 35 € ;
 
-– le décret n° 2023-497 du 22 juin 2023 relatif aux modalités de communication au public du prix des offres de livres neufs et de livres d’occasion donne une définition du livre d’occasion et précise les conditions d’affichage des prix par les détaillants et les plateformes de vente en ligne. Dans l’esprit de la loi « Lang », ces règles nouvelles restaurent une concurrence plus équilibrée dans le secteur du livre.
+- le décret n° 2023-497 du 22 juin 2023 relatif aux modalités de communication au public du prix des offres de livres neufs et de livres d’occasion donne une définition du livre d’occasion et précise les conditions d’affichage des prix par les détaillants et les plateformes de vente en ligne. Dans l’esprit de la loi « Lang », ces règles nouvelles restaurent une concurrence plus équilibrée dans le secteur du livre.
 
 En complément de ces mesures, la poursuite de la généralisation du dispositif « Jeunes en librairie (JEL) » a été assurée par les services déconcentrés dans la plupart des régions durant l’année scolaire 2022-2023, dont la Guyane pour la première fois. À partir de l’année scolaire 2023-2024, le financement par l’État relève des crédits du programme 334 et l’articulation avec le pass Culture a été précisée pour mieux utiliser sa part collective.
 
@@ -1931,11 +1927,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 45 696 066 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

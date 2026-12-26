@@ -1809,9 +1809,7 @@ Le plan de relance a permis de financer 250 opérations sur le programme Patrimo
 
 - la restauration des portails saint Romain et saint Jean de la façade occidentale de la cathédrale de Rouen en région Haute-Normandie (2 M€ en AE et 0,5M€ en CP) : restauration du décor historié des portails occidentaux de la cathédrale, qui compte parmi les plus riches et les plus précieux du pays ;
 
-- la restauration du chapitre et de la façade sud du transept sud de la cathédrale de Beauvais en région Picardie
-
-(1 M€ en AE et 0,8M€ en CP) ;
+- la restauration du chapitre et de la façade sud du transept sud de la cathédrale de Beauvais en région Picardie (1 M€ en AE et 0,8M€ en CP) ;
 
 - la restauration de l'aile sud du cloître de l'abbaye d'Ambronay en région Rhône-Alpes (0,849 M€ en AE et 1,064 M€ en CP). Le plan de relance a également permis d’accélérer certains chantiers en cours, tels que :
 
@@ -1888,9 +1886,7 @@ Le programme a bénéficié de fonds de concours pour un montant total de 31,6 M
 
 - aux fonds de concours rattachés tardivement au programme (1,5 M€ en AE et 4 M€ en CP) ;
 
-- à une partie des crédits du plan du patrimoine antique, inscrits tardivement sur le programme par décret de transfert
-
-(0,6 M€ en AE et 1 M€ en CP) ;
+- à une partie des crédits du plan du patrimoine antique, inscrits tardivement sur le programme par décret de transfert (0,6 M€ en AE et 1 M€ en CP) ;
 
 - au très faible montant de crédits n’ayant pu faire l’objet de mandatement dans les services déconcentrés en raison de l’arrivée tardive des factures (0,2 M€ en CP). GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -3861,9 +3857,7 @@ qui comprend, notamment, les personnels du CMN et des DRAC, et les crédits de f
 
 - l’action 175.2 passe de 30 M€ à 66 M€. Ce doublement a deux origines principales :
 
-- 25 M€ de l’action 224.7 pour le déversement des coûts de personnel et de fonctionnement des STAP
-
-(Services territoriaux à l’architecture et au patrimoine), - 4 M€ de l’action 224.7 pour le déversement des coûts des fonctions de soutien de l’action, - 7 M€ pour le "rétro-transfert" du programme 217.
+- 25 M€ de l’action 224.7 pour le déversement des coûts de personnel et de fonctionnement des STAP (Services territoriaux à l’architecture et au patrimoine), - 4 M€ de l’action 224.7 pour le déversement des coûts des fonctions de soutien de l’action, - 7 M€ pour le "rétro-transfert" du programme 217.
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2009 -->
@@ -5423,9 +5417,7 @@ Théâtre national populaire de Villeurbanne à hauteur de 6,7 M€ restant à c
 
 Auvergne) ;
 
-- la modernisation des scènes nationales : construction du nouveau bâtiment pour la scène nationale de Sénart
-
-(2 M€ engagés), réhabilitation du Bateau-Feu à Dunkerque (0,58 M€ engagés) ;
+- la modernisation des scènes nationales : construction du nouveau bâtiment pour la scène nationale de Sénart (2 M€ engagés), réhabilitation du Bateau-Feu à Dunkerque (0,58 M€ engagés) ;
 
 - le développement des scènes de musiques actuelles (Grenoble, Romans, Oignies et Rouen) pour un total de 3 M€ ;
 

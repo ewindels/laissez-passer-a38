@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -554,7 +560,7 @@ C’est dans ce contexte très spécifique, auquel s’est ajouté celui des cru
 
 - la fréquentation des publics scolaires enregistre un recul de 15 % par rapport à 2015 ;
 
-### – la fréquentation des publics de moins de 26 ans reste globalement stable en proportion, en passant de 14 à 15 % de la fréquentation totale pour les moins de 18 ans et en se maintenant à 10 % de la fréquentation des collections permanentes pour les 18-25 ans.
+- la fréquentation des publics de moins de 26 ans reste globalement stable en proportion, en passant de 14 à 15 % de la fréquentation totale pour les moins de 18 ans et en se maintenant à 10 % de la fréquentation des collections permanentes pour les 18-25 ans.
 
 Compte tenu des effets de cette baisse sur les établissements concernés plusieurs mesures ont été prises :
 
@@ -726,9 +732,9 @@ Les orientations stratégiques pour l’année 2017 s’articulent autour des ax
 
 - la poursuite de la mise en œuvre de la stratégie nationale pour l’architecture et des mesures prévues dans la loi LCAP avec, par exemple, le développement des « journées nationales de l’architecture » et de la « journée d’architecture dans les classes » ou le développement de l’expérimentation du « permis de faire » ;
 
-### – l’articulation des politiques patrimoniales et des politiques en faveur du tourisme avec notamment la promotion des musées et monuments auprès des touristes et la sécurisation des établissements ;
+- l’articulation des politiques patrimoniales et des politiques en faveur du tourisme avec notamment la promotion des musées et monuments auprès des touristes et la sécurisation des établissements ;
 
-### – la préparation de l’année européenne du patrimoine prévue en 2018.
+- la préparation de l’année européenne du patrimoine prévue en 2018.
 
 <!-- p. 33 -->
 <!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 33 -->
@@ -2219,7 +2225,7 @@ Initialement prévus en « transferts aux autres collectivités » à hauteur de
 <!-- p. 72 -->
 <!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### • Crédits centraux : 1,48 M€ en AE=CP
+### Crédits centraux : 1,48 M€ en AE=CP
 
 Les crédits centraux concernent principalement la rubrique « transfert aux autres collectivités » à hauteur de 1,31 M€ en AE=CP, mais également la rubrique « transferts aux entreprises » à hauteur de 0,17 M€ en AE=CP. Parmi eux, 0,90 M€ en AE=CP ont ainsi contribué à la promotion, à la diffusion et à la sensibilisation de l'architecture au niveau national. Par ailleurs, 0,58 M€ en AE=CP ont financé le Groupement d’intérêt public l'Atelier international du Grand Paris (AIGP).
 
@@ -2784,7 +2790,7 @@ DÉPENSES D’INTERVENTION
 
 Les dépenses d'intervention, consommées à hauteur de 2,67 M€ en AE et 2,51 M€ en CP, permettent de contribuer à l’enrichissement des collections publiques n’appartenant pas à l’État et notamment aux musées territoriaux. Transferts aux collectivités territoriales  : 2,55 M€ en AE et 2,39 M€ en CP
 
-### • Crédits centraux : 1,49 M€ en AE et 1,47 M€ en CP
+### Crédits centraux : 1,49 M€ en AE et 1,47 M€ en CP
 
 Ces crédits ont notamment permis les acquisitions suivantes à hauteur de :
 
@@ -10831,11 +10837,11 @@ Le détail des transferts en gestion figurant en colonne (4)est présenté ci-de
 
 Le schéma d’emplois prévu en LFI 2016 s’établissait à -30 ETP :
 
-·         45 suppressions,  réparties entre 40 suppressions au titre de l’effort de maîtrise des dépenses publiques et la reprise de 5 des 60 créations d’emplois obtenues en LFI 2015 pour l’ouverture des musées 7 jours sur 7 faisant suite à la redéfinition du projet. En effet, le projet d’ « ouverture des musées 7 jours sur 7 » lancé en 2015 a été requalifié en 2016 en projet d’ « accueil privilégié des publics scolaires et des
+- 45 suppressions, réparties entre 40 suppressions au titre de l’effort de maîtrise des dépenses publiques et la reprise de 5 des 60 créations d’emplois obtenues en LFI 2015 pour l’ouverture des musées 7 jours sur 7 faisant suite à la redéfinition du projet. En effet, le projet d’ « ouverture des musées 7 jours sur 7 » lancé en 2015 a été requalifié en 2016 en projet d’ « accueil privilégié des publics scolaires et des publics les plus éloignés de la culture le 7e jour » et redimensionné à 55 ETP ; · 15 créations d’emplois d’enseignants chercheurs pour les écoles nationales supérieures d’architecture. Le schéma d’emplois prévisionnel de l’année 2016 a été ajusté en début d’exercice, de façon à finaliser les 55 recrutements prévus au titre de l’ouverture des musées le 7e jour par le report des 32 entrées non réalisées en 2015 (soit la dotation initiale du projet en 2015 dont sont déduits les 5 ETP repris au titre du redimensionnement du projet en PLF 2016 et les 23 recrutements déjà effectués en 2015 à ce titre). Il s’établissait donc à +7 ETP, répartis entre :
 
-publics les plus éloignés de la culture le 7e jour » et redimensionné à 55 ETP ; ·         15 créations d’emplois d’enseignants chercheurs pour les écoles nationales supérieures d’architecture. Le schéma d’emplois prévisionnel de l’année 2016 a été ajusté en début d’exercice, de façon à finaliser les 55 recrutements prévus au titre de l’ouverture des musées le 7e jour par le report des 32 entrées non réalisées en 2015 (soit la dotation initiale du projet en 2015 dont sont déduits les 5 ETP repris au titre du redimensionnement du projet en PLF 2016 et les 23 recrutements déjà effectués en 2015 à ce titre). Il s’établissait donc à +7 ETP, répartis entre :
-
-·        40 suppressions au titre de l’effort de maîtrise des dépenses publiques ; ·        15 créations d’emplois d’enseignants chercheurs pour les écoles nationales supérieures d’architecture ; ·        32 créations au titre de l’ouverture des musées le 7e jour.
+- 40 suppressions au titre de l’effort de maîtrise des dépenses publiques ;
+- 15 créations d’emplois d’enseignants chercheurs pour les écoles nationales supérieures d’architecture ;
+- 32 créations au titre de l’ouverture des musées le 7e jour.
 
 Il a été exécuté à hauteur de +4 ETP, car les 32 recrutements prévus pour l’ouverture des musées le 7 e jour ont été réalisés à hauteur de 29 ETP.
 
@@ -11639,9 +11645,7 @@ Il est à noter qu’une partie des crédits inscrits en dépenses de fonctionne
 
 - des dépenses de fonctionnement dans le cadre du projet « Palmyre » (0,03 M€ en AE et 0,02 M€ en CP) ;
 
-- les premières « Rencontres du tourisme culturel » qui se sont tenues le 16 décembre 2016 au Centre Pompidou
-
-(0,1 M€ en AE et 0,06 M€ en CP) dans le cadre du plan de relance du tourisme initié par le Gouvernement. Ce colloque, organisé par le ministère de la Culture et de la Communication, avait pour objectif de renforcer la coopération entre les professionnels du tourisme, ceux du monde de la culture, les collectivités territoriales et les élus, en partageant les réflexions autour d’un partenariat culture-tourisme;
+- les premières « Rencontres du tourisme culturel » qui se sont tenues le 16 décembre 2016 au Centre Pompidou (0,1 M€ en AE et 0,06 M€ en CP) dans le cadre du plan de relance du tourisme initié par le Gouvernement. Ce colloque, organisé par le ministère de la Culture et de la Communication, avait pour objectif de renforcer la coopération entre les professionnels du tourisme, ceux du monde de la culture, les collectivités territoriales et les élus, en partageant les réflexions autour d’un partenariat culture-tourisme;
 
 - l’exposition « football de légendes, une histoire européenne » dans le cadre de l’organisation par la France de l’« Euro 2016 » de football. Cette exposition, qui a associé football, culture et Europe, a présenté les portraits de 30 footballeurs européens de légende à travers des photos du journal l’Équipe et des textes rédigés par 30 auteurs européens.
 

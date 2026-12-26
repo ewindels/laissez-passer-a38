@@ -5855,17 +5855,11 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 
 Les coûts complets sont constitués des charges (hors immobilisation), des charges à payer nettes (charges à payer 2013 – charges à payer 2012), des dotations aux amortissements ainsi que des provisions pour charges nettes. Les règles de déversement sont identiques pour les charges à celles utilisées pour les dépenses. Les écarts de l’exécution 2013 par rapport à l’exécution 2012 portent sur les montants suivants :
 
-- les dotations aux amortissements (0,37 M€), qui se répartissent notamment entre l’action 02 (0,04 M€) et l’action 03
+- les dotations aux amortissements (0,37 M€), qui se répartissent notamment entre l’action 02 (0,04 M€) et l’action 03 (0,29 M€) ;
 
-(0,29 M€) ;
+- les dotations aux provisions qui s’élèvent à 1,56 M€ et qui se répartissent entre l’action 02 (0,44 M€), l’action 03 (0,98 M€) et l’action 09 (0,14 M€). Les dotations aux provisions 2013 correspondent à des provisions pour charges de comptes épargne temps pour la CNIL, le DDD et le CSA ainsi qu’à des provisions pour litiges pour la CNIL ;
 
-- les dotations aux provisions qui s’élèvent à 1,56 M€ et qui se répartissent entre l’action 02 (0,44 M€), l’action 03
-
-(0,98 M€) et l’action 09 (0,14 M€). Les dotations aux provisions 2013 correspondent à des provisions pour charges de comptes épargne temps pour la CNIL, le DDD et le CSA ainsi qu’à des provisions pour litiges pour la CNIL ;
-
-- les charges à payer de l’exercice 2013, qui s’élèvent à 0,06 M€ et qui se répartissent notamment sur l’action 02
-
-(0,75 M€), l’action 06 (-0,11 M€) (0,75 M€), et l’action 09 (0,10 M€).
+- les charges à payer de l’exercice 2013, qui s’élèvent à 0,06 M€ et qui se répartissent notamment sur l’action 02 (0,75 M€), l’action 06 (-0,11 M€) (0,75 M€), et l’action 09 (0,10 M€).
 
 <!-- p. 165 -->
 <!-- entete-page: PROGRAMME 333 -->

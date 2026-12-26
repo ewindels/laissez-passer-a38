@@ -83,8 +83,6 @@ LE BILAN DES AMENDES FORFAITAIRES DÉLICTUELLES
 - ANNEXES — p. 95
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
@@ -101,8 +99,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte, que la Cour se propose de publier, aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -128,13 +124,9 @@ Pour compléter ces contrôles sur place, des questionnaires ont été envoyés 
 
 Après avoir été délibéré par la quatrième chambre, un relevé d’observations provisoires a été adressé, le 17 décembre 2025, à la défenseure des droits, au secrétaire général du ministère de l’intérieur, au préfet de Police de Paris, au directeur général de la police nationale, au directeur général de la gendarmerie nationale, au directeur général de l’agence nationale de traitement automatisé des infractions, à la secrétaire générale du ministère de la justice, à la directrice des affaires criminelles et des grâces, à la directrice du budget, à la directrice générale des finances publiques et au contrôleur budgétaire et comptable du ministère des finances.
 
-⁂
-
 Le rapport définitif a ensuite été examiné et approuvé le 19 février 2026 par la quatrième chambre présidée par M. Cazé, et composée de M. Boudy, M. Antoine, M. Frentz, Mme Casas, M. Ledroit et Mme Boutereau-Tichet, conseillers maîtres, de Mme Bilger, conseillère référendaire en service extraordinaire, et Mme Le Teuff-Lefrère, vérificatrice, en tant que rapporteures, et en tant que contre-rapporteure, Mme Mattei, conseillère maître.
 
 Il a été examiné et approuvé, le 9 mars 2026 au comité du rapport public et des programmes de la Cour des comptes, composé de Mme de Montchalin, Première présidente, M. Hayez, rapporteur général, Mme Camby, M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé, présidentes et présidents de chambre de la Cour, M. Glimet, président par intérim de la chambre du contentieux, M. Albertini, M. Roux, M. Vught, Mme Daussin-Charpantier, Mme Renet et Mme Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1842,8 +1834,6 @@ La Cour formule les recommandations suivantes :
 \11. mettre en place un contrôle interne aux forces de sécurité intérieure sur les amendes forfaitaires délictuelles émises par les agents verbalisateurs (direction générale de la police nationale, direction générale de la gendarmerie nationale, préfecture de Police - échéance fin 2027) ;
 
 \12. définir des modalités permettant à l’usager d’être informé tout au long de la procédure (direction des affaires criminelles et des grâces, direction générale de la police nationale, direction générale de la gendarmerie nationale, préfecture de Police, agence nationale de traitement automatisé des infractions - échéance fin 2027.
-
-•
 
 <!-- p. 91 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->

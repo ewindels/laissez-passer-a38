@@ -2031,9 +2031,7 @@ ANNEXES
 
 79
 
-- de la fraction accordée aux régions au titre des instituts de formation des soins infirmiers
-
-(IFSI) ;
+- de la fraction accordée aux régions au titre des instituts de formation des soins infirmiers (IFSI) ;
 
 - de la fraction attribuée à la collectivité européenne d’Alsace, pour la gestion des routes nationales transférées.
 

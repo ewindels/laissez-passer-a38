@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1511,13 +1514,13 @@ La ligne « Autres » de la catégorie de dépenses « Autres variations », d�
 
 - un ajustement lié à la création de l'agence du numérique de la sécurité civile (+ 0,17 M€).
 
-### ● GIPA – Mesures bas salaires :
+- GIPA – Mesures bas salaires :
 
 Il est prévu de verser au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat (décret n° 2008-539 du 6 juin 2008) un montant de 1,0 M€ au bénéfice de 1 000 agents.
 
 Le montant prévisionnel des mesures bas salaires s’élève à 1,2 M€ au bénéfice de 8 650 agents.
 
-### ● Glissement Vieillesse-Technicité (GVT) :
+- Glissement Vieillesse-Technicité (GVT) :
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles. Il est estimé à 1,1 % de la masse salariale hors CAS pension en 2019, ce qui représente une progression de la masse salariale, hors CAS pensions, de 68,4 M€ (pour un taux de GVT indiciaire de 1,395%).
 
@@ -1624,11 +1627,11 @@ Les moyens consacrés à l’action sociale comprennent :
 
 La politique en faveur du logement des agents du ministère de l’intérieur est exercée par la direction des ressources et des compétences de la police nationale, financée sur le programme et comporte deux volets :
 
-● La réservation de logements locatifs à tarif social ou intermédiaire, en particulier en région parisienne, au bénéfice de l’ensemble des personnels du ministère.
+- La réservation de logements locatifs à tarif social ou intermédiaire, en particulier en région parisienne, au bénéfice de l’ensemble des personnels du ministère.
 
 Cette prestation vise à proposer une offre de logements sociaux spécifiquement réservés aux agents du ministère. Le besoin exprimé en matière de logement est en hausse ces dernières années, en partie lié à l’augmentation des recrutements au sein du périmètre police nationale.
 
-● La mise en œuvre des prêts bonifiés, à taux zéro %, en faveur de l’accession à la propriété des personnels affectés soit en région parisienne soit dans l’un des sept départements de province suivants : les Alpes-Maritimes, les Bouches-du-Rhône, la Gironde, le Nord, le Bas-Rhin, le Rhône et le Var.
+- La mise en œuvre des prêts bonifiés, à taux zéro %, en faveur de l’accession à la propriété des personnels affectés soit en région parisienne soit dans l’un des sept départements de province suivants : les Alpes-Maritimes, les Bouches-du-Rhône, la Gironde, le Nord, le Bas-Rhin, le Rhône et le Var.
 
 L’accord cadre relatif au prêt à taux zéro % du ministère de l’intérieur, renouvelé en janvier 2017, qui a élargi les conditions d’éligibilité des agents rencontre une forte demande qui devrait se poursuivre en 2019.
 
@@ -2223,7 +2226,7 @@ Ces crédits de soutien, en augmentation de 5,40 % en AE et de 5,17 % en CP par 
 
 - les dépenses de formation (19,01 M€ en AE=CP) ●Les dépenses de recrutement et de formation Outre ses activités traditionnelles en formation initiale et en formation continue, la direction du recrutement et de la formation de la police nationale assurera, en 2019, des charges nouvelles liées aux priorités ministérielles.
 
-● Le recrutement Avec un objectif de recrutement particulièrement élevé : 3 881 pour les élèves gardiens de la paix et 3 600 adjoints de sécurité et cadets de la République, il conviendra, en 2019 :
+- Le recrutement Avec un objectif de recrutement particulièrement élevé : 3 881 pour les élèves gardiens de la paix et 3 600 adjoints de sécurité et cadets de la République, il conviendra, en 2019 :
 
 - d’intensifier et diversifier les actions de promotion des métiers afin d’optimiser les viviers de recrutement, en développant de nouveaux partenariats, de nouveaux vecteurs et supports de communication (modernisation du site internet) et en accroissant les présentations des métiers de la police dans le monde universitaire.
 
@@ -2234,7 +2237,7 @@ Ces crédits de soutien, en augmentation de 5,40 % en AE et de 5,17 % en CP par 
 
 Par ailleurs, les nouveaux tests psychotechniques du concours de gardiens de la paix nécessiteront de renouveler la totalité des supports d’épreuves, d’adapter les outils de lecture et de former les psychologues. De même, l’accroissement du nombre de postes ouverts au recrutement des officiers imposera de redimensionner les moyens humains et logistiques déployés pour l’organisation des épreuves.
 
-● La formation Les orientations concernent la formation initiale des gardiens de la paix, avec la rénovation de leur scolarité, tenant compte du référentiel-emploi réalisé en 2017, de l’évolution du contexte sécuritaire, de la doctrine de la PSQ, de la mise en place d’un socle d’apprentissages partagés entre les 3 corps actifs de la Police, de l’utilisation de moyens technologiques modernes tel que NEO. La nouvelle architecture de cette scolarité de 24 mois (12 mois actuellement) s’articulera autour de 8 mois en école et 16 de formation continuée dans le service d’affectation.
+- La formation Les orientations concernent la formation initiale des gardiens de la paix, avec la rénovation de leur scolarité, tenant compte du référentiel-emploi réalisé en 2017, de l’évolution du contexte sécuritaire, de la doctrine de la PSQ, de la mise en place d’un socle d’apprentissages partagés entre les 3 corps actifs de la Police, de l’utilisation de moyens technologiques modernes tel que NEO. La nouvelle architecture de cette scolarité de 24 mois (12 mois actuellement) s’articulera autour de 8 mois en école et 16 de formation continuée dans le service d’affectation.
 
 Elles visent aussi la formation continue et promotionnelle, notamment dans le domaine des systèmes d’informations. Outre le développement du e-learning qui tend à faire évoluer les méthodes pédagogiques (introduction de 5 semaines en distanciel sur 14 semaines de formation OPJ), les orientations 2019 consistent à développer des formations dédiées aux pratiques et outils numériques qui tiennent compte du plan de modernisation des outils de la police nationale (rédaction des procédures pénales, traitement des contraventions, renouvellement des systèmes de communication dans les centres d’information et de communication, …). L’accent sera donné en 2019 sur le développement des formations dédiées à l’investigation numérique et à la lutte contre la cybercriminalité.
 
@@ -4571,7 +4574,8 @@ Formation (13,1 M€ en AE et en CP) Les besoins en matière de formation s’é
 
 Dépl acements (65,3 M€ en AE et en CP) En 2019, la gendarmerie consacrera jusqu’à 65,5 M€ (transferts inclus) aux frais de déplacement de ses personnels, soit une augmentation de 11,2 M€ (AE et CP) par rapport à 2018. Cette hausse résulte notamment de :
 
-– l’augmentation des dotations de la gendarmerie mobile pour 1,5 M€, rendue nécessaire par un niveau d'engagement des escadrons particulièrement soutenu ; – la hausse des ressources dédiées au financement du fonctionnement de la réserve opérationnelle (+9,5 M€).
+- l’augmentation des dotations de la gendarmerie mobile pour 1,5 M€, rendue nécessaire par un niveau d'engagement des escadrons particulièrement soutenu ;
+- la hausse des ressources dédiées au financement du fonctionnement de la réserve opérationnelle (+9,5 M€).
 
 Changements de résidence (40,8 M€ en AE et en CP) La dotation prévue pour cette dépense n’augmente pas entre 2018 et 2019. L’effort de maîtrise du nombre de changements de résidence et d’optimisation des durées d’affectation se poursuit. A l’instar de l’an dernier, la dotation de 40,8 M€ (AE et CP) répondra aux contraintes du programme qui devra faire face à d’importants volumes d'affectation en sortie d'école, à la politique de transformation de postes et aux mesures d'organisation des unités.
 
@@ -4579,7 +4583,8 @@ Alimentation des forces mobiles (31,9 M€ en AE et en CP) Cette dépense concer
 
 Alimentation des autres forces (39,3 M€ en AE et en CP) La dotation qui s'élève à 39,3 M€ en AE et en CP est identique à la LFI 2018 et concerne :
 
-– les militaires à solde mensuelle des corps de soutien de la gendarmerie placés dans l’obligation de prendre leurs repas sur place du fait des astreintes de service ; – les gendarmes adjoints volontaires, sous forme d’une prestation en deniers.
+- les militaires à solde mensuelle des corps de soutien de la gendarmerie placés dans l’obligation de prendre leurs repas sur place du fait des astreintes de service ;
+- les gendarmes adjoints volontaires, sous forme d’une prestation en deniers.
 
 Frais d'investigation, de renseignement, de protection ou d'intervention (0,5 M€ en AE et en CP) Ce poste concerne les frais directement liés à l’enquête et non rattachés à une autre activité (déplacements...). Comme en 2018, il s’élève à 0,5 M€ (AE et CP).
 
@@ -4608,7 +4613,8 @@ Achat, location et entretien de matériels (14 M€ en AE et 15 M€ en CP) Cett
 
 Habillement (9,2 M€ en AE et 45,5 M€ en CP) Cette dotation concerne :
 
-– les moyens de protection et d’intervention consacrés aux missions quotidiennes des gendarmes d’active et de la réserve opérationnelle (renouvellement gilets pare-balles, menottes, bâtons de défense, effets pare-coups, casques motocyclistes…) pour 9,2 M€ en AE et 10,1 M€ en CP ; – les dépenses d’habillement consacrées aux dotations individuelles des gendarmes et aux commandes institutionnelles (paquetages écoles et réservistes) pour 35,4 M€ en CP (les AE du nouveau marché externalisé 2018 couvrent la période 2019-2022).
+- les moyens de protection et d’intervention consacrés aux missions quotidiennes des gendarmes d’active et de la réserve opérationnelle (renouvellement gilets pare-balles, menottes, bâtons de défense, effets pare-coups, casques motocyclistes…) pour 9,2 M€ en AE et 10,1 M€ en CP ;
+- les dépenses d’habillement consacrées aux dotations individuelles des gendarmes et aux commandes institutionnelles (paquetages écoles et réservistes) pour 35,4 M€ en CP (les AE du nouveau marché externalisé 2018 couvrent la période 2019-2022).
 
 Dépenses pour la police technique et scientifique (5,2 M€ en AE et en CP) 5,2 M€ en AE et en CP permettront l’acquisition de divers kits (prélèvements buccaux, prélèvements biologiques, kits de dépistage salivaire et urinaire…). Cette dotation n’évolue pas entre 2018 et 2019.
 
@@ -4616,11 +4622,16 @@ SYSTÈMES D'INFORMATION ET DE COMMUNICATION (77,3 M€ en AE et 85,6 M€ en CP)
 
 Télécom T3 (41,8 M€ en AE et 62,2 M€ en CP) Ces crédits permettront :
 
-– l’acquisition et le financement de moyens de télécommunication ; – le financement des liaisons louées (RIE, liaison intersites fibre noire...), des abonnements téléphoniques (y compris ceux liés à NEOGEND), des mises à niveau des réseaux informatiques locaux ; – le financement des locations annuelles des matériels NEOGEND ; – le maintien en condition opérationnelle des moyens de télécommunication, principalement pour ce qui relève de l'entretien et du fonctionnement du réseau RUBIS. Une évolution importante par rapport à 2018 consiste en l’imputation sur cette sous-unité de budgétisation des locations des « points hauts » nécessaires au fonctionnement des relais-radio qui étaient auparavant imputés sur l’activité loyers (7,2 M€ en AE et en CP).
+- l’acquisition et le financement de moyens de télécommunication ;
+- le financement des liaisons louées (RIE, liaison intersites fibre noire...), des abonnements téléphoniques (y compris ceux liés à NEOGEND), des mises à niveau des réseaux informatiques locaux ;
+- le financement des locations annuelles des matériels NEOGEND ;
+- le maintien en condition opérationnelle des moyens de télécommunication, principalement pour ce qui relève de l'entretien et du fonctionnement du réseau RUBIS. Une évolution importante par rapport à 2018 consiste en l’imputation sur cette sous-unité de budgétisation des locations des « points hauts » nécessaires au fonctionnement des relais-radio qui étaient auparavant imputés sur l’activité loyers (7,2 M€ en AE et en CP).
 
 Informatique T3 (27,7 M€ en AE et 11,5 M€ en CP) Cette dotation concerne :
 
-– l’acquisition de serveurs, et de moyens destinés à l’évolution de la plate-forme informatique sécurisée (IPMS) ; – le maintien en condition opérationnelle d’une trentaine de systèmes informatiques différents (applications métiers, FAED, serveurs, plate-forme cartographique…) ; – les concessions, brevets et licences liés aux applications utilisées.
+- l’acquisition de serveurs, et de moyens destinés à l’évolution de la plate-forme informatique sécurisée (IPMS) ;
+- le maintien en condition opérationnelle d’une trentaine de systèmes informatiques différents (applications métiers, FAED, serveurs, plate-forme cartographique…) ;
+- les concessions, brevets et licences liés aux applications utilisées.
 
 Applications T3 (0 M€ en AE et 1,9 M€ en CP) 1,9 M€ en CP permettront de financer le reste à payer des AE engagées avant 2017 sur ce poste de dépenses.
 
@@ -4631,7 +4642,9 @@ Maintenance applicative T3 (5,1 M€ en AE et 5,5 M€ en CP) Ces crédits perme
 
 Informatique individuelle T3 (2,7 M€ en AE et 4,5 M€ en CP) Ces crédits permettront de :
 
-– répondre aux travaux urgents et imprévisibles ; – acquérir de petits matériels par les régions de gendarmerie ; – de financer le reste à payer des AE engagées avant 2017 pour les postes informatiques et les périphériques.
+- répondre aux travaux urgents et imprévisibles ;
+- acquérir de petits matériels par les régions de gendarmerie ;
+- de financer le reste à payer des AE engagées avant 2017 pour les postes informatiques et les périphériques.
 
 ### IMMOBILIER (1 390 M€ en AE et 641 M€ en CP)
 
@@ -4641,7 +4654,12 @@ Loyers budgétaires Dans le cadre de la nouvelle politique immobilière de l’�
 
 Loyers de droit commun (1 092,2 M€ en AE et 506 M€ en CP) Le logement du personnel en caserne conditionne le fonctionnement du service de la gendarmerie. Les coûts induits par l’ensemble du parc locatif sont ici regroupés, hors loyers budgétaires. Les locations immobilières de la gendarmerie nationale s’articulent suivant plusieurs dispositifs :
 
-– casernes ou annexes de casernement louées sur la base du décret n° 93-130 du 28 janvier 1993 dont le loyer est invariable durant 9 ans ; – casernes ou annexes de casernement louées sur la base du décret n° 2016-1884 du 26 décembre 2016 dont le loyer est invariable durant 9 ans ; – casernes ou annexes de casernements sur les baux « loi de 1948 » dont le taux évolue chaque année par décret ; – casernes ou annexes de casernements sur baux HLM (habitations à loyers modérés) ; – casernes ou annexes de casernements sur baux dit « libres » ; – casernes ou annexes de casernements sur baux emphytéotiques administratifs (BEA). Les logements hors caserne sont soumis à l’indice de référence des loyers (IRL). Le reste des baux est soumis à l’indice du coût de la construction (ICC).
+- casernes ou annexes de casernement louées sur la base du décret n° 93-130 du 28 janvier 1993 dont le loyer est invariable durant 9 ans ;
+- casernes ou annexes de casernement louées sur la base du décret n° 2016-1884 du 26 décembre 2016 dont le loyer est invariable durant 9 ans ;
+- casernes ou annexes de casernements sur les baux « loi de 1948 » dont le taux évolue chaque année par décret ;
+- casernes ou annexes de casernements sur baux HLM (habitations à loyers modérés) ;
+- casernes ou annexes de casernements sur baux dit « libres » ;
+- casernes ou annexes de casernements sur baux emphytéotiques administratifs (BEA). Les logements hors caserne sont soumis à l’indice de référence des loyers (IRL). Le reste des baux est soumis à l’indice du coût de la construction (ICC).
 
 L'écart entre les AE et les CP s'explique par la gestion pluriannuelle des AE. En effet, la gendarmerie nationale a une gestion dynamique des baux : environ 1 500 nouveaux contrats par an du fait des mutations (substitution de logement selon les charges de famille), des renforts d'unité, des livraisons de nouvelles casernes et des évolutions organisationnelles. Par ailleurs, le changement de la réglementation au 1 er janvier 2019, qui intègre les baux renouvelés à la gestion pluriannuelle des AE, explique l’augmentation sensible de la dotation (+498,4 M€ en AE). L’augmentation de la dotation CP s’explique par la prise en compte de l’inflation pour 8,9 M€ et le coût de l’hébergement lié aux nouveaux recrutements (2 M€). Par ailleurs, les locations des « points hauts » nécessaires au fonctionnement des relais-radio qui étaient auparavant imputés sur les loyers (7,2 M€ en AE et en CP) sont désormais comptabilisées avec les dépenses de télécom T3.
 
@@ -4664,15 +4682,15 @@ Carburant des hélicoptères (2,8 M€ en AE et en CP) D’un montant de 2,8 M�
 
 Maintien en condition opérationnelle aéronautique (20,9 M€ en AE et 21,9 M€ en CP) 20,9 M€ en AE et 21,9 M€ en CP seront consacrés au MCO des hélicoptères de la gendarmerie (-1,4 M€ en AE et + 0,9 M€ en CP par rapport à l'an passé).
 
-———
-
 ### TITRE 5 : DÉPENSES D'INVESTISSEMENT (170 M€ en AE et 174 M€ en CP)
 
 ### MOYENS MOBILES (65 M€ en AE et 65 M€ en CP)
 
 La gendarmerie s’appuie sur un parc de véhicules qui dimensionne sa capacité d’intervention. Ainsi, en 2019 :
 
-– 61 M€ seront consacrés à l’acquisition d’environ 2 800 véhicules 2 et 4 roues ; – 2 M€ seront par ailleurs consacrés à l’acquisition de moyens nautiques permettant ainsi de poursuivre le renouvellement d'équipements devenus obsolètes ; – 2 M€ permettront l’acquisition de véhicules lourds et de débuter le renouvellement des véhicules de maintien de l’ordre.
+- 61 M€ seront consacrés à l’acquisition d’environ 2 800 véhicules 2 et 4 roues ;
+- 2 M€ seront par ailleurs consacrés à l’acquisition de moyens nautiques permettant ainsi de poursuivre le renouvellement d'équipements devenus obsolètes ;
+- 2 M€ permettront l’acquisition de véhicules lourds et de débuter le renouvellement des véhicules de maintien de l’ordre.
 
 ÉQUIPEMENT (0 M€ en AE et 0,1 M€ en CP) 0,1 M€ seront consacrés à la couverture des restes à payer issus d’engagements relatifs à l’acquisition de matériels lourds et de police technique et scientifique (lampes criminalistiques, microscopes de laboratoire…) ainsi que de moyens techniques d’investigation et de renseignement.
 
@@ -4693,19 +4711,20 @@ Opérations immobilières PPP – Investissement (0 M€ en AE et 8 M€ en CP) 
 
 MOYENS LOURDS DE PROJECTION ET D'INTERVENTION (0 M€ en AE et CP) Aucun investissement nouveau n'est prévu sur ce périmètre.
 
-———
-
 ### TITRE 6 : DÉPENSES D'INTERVENTION (5,5 M€ en AE et 7 M€ en CP)
 
 En application du décret n° 93-130 du 28 janvier 1993, une subvention d’investissement peut être accordée aux collectivités territoriales qui financent des opérations immobilières de construction de casernements de gendarmerie. Cette aide en capital représente 20 % des coûts plafonds des opérations réalisées par les communes dont la population est inférieure ou égale à 10 000 habitants et qui ne bénéficient pas du concours financier d’une ou plusieurs autres collectivités. Le programme est alors limité à 20 EUL (équivalents unité-logement). Elle est de 18 % dans les autres cas, le programme ne pouvant alors excéder 40 EUL. Le coût de référence utilisé pour le calcul de la subvention est le coût-plafond de l’EUL, il est revalorisé trimestriellement selon l’indice INSEE du coût de la construction (ICC). Cet EUL correspond à un logement nu pour 75 % et à une quote-part de locaux de service et techniques pour 25 %. Il est compté un EUL par gendarme d’active et un EUL par fraction de trois gendarmes-adjoints volontaires. L’autorisation juridique correspond au montant de subvention attribué à la collectivité territoriale, sur demande de celle-ci, avant le début des travaux. Les modalités de paiement peuvent prendre deux formes. La première est un paiement en deux fractions (les deux tiers sont réglés à la mise hors d’eau des bâtiments et le tiers restant à la livraison). La seconde est un paiement global à la livraison. En 2019, la livraison de 31 opérations comportant 312 logements et 49 hébergements destinés aux gendarmes adjoints volontaires est prévue.
-
-———
 
 ### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS (134,6 M€ dont 99,8 M€ de T2 et 34,8 M€ de HT2)
 
 En titre 2, le montant des attributions de produits est estimé à 99,8 M€ CAS pensions compris. Les effectifs mis à disposition de divers organismes extérieurs qui ne participent pas directement à la performance du programme (EDF, Banque de France…) donnent lieu au remboursement des dépenses de personnel pour les prestations fournies. En hors titre 2, 34,8 M€ en AE et en CP devraient être perçus au cours de l'exercice 2019 sur les fonds de concours et attributions de produits du programme 152. Ces abondements concernent :
 
-– la rémunération des prestations (EDF, Banque de France,...) (26 M€ en AE et en CP) ; – le remboursement des prestations de services d'ordre et de relations publiques (4,5 M€ en AE et en CP) ; – le remboursement des dépenses supplémentaires engagées par la gendarmerie à l’occasion de sa participation à des missions non spécifiques (1,0 M€ en AE et en CP) ; – la participation des partenaires publics et privés au financement d'actions de formation et de lutte contre l'insécurité (2,2 M€ en AE et en CP) ; – la participation contractuelle au financement de divers travaux d'équipement (0,6 M€ en AE et en CP) ; – la rémunération des prestations fournies par la DGGN - outre-mer et étranger (0,5 M€ en AE et en CP).
+- la rémunération des prestations (EDF, Banque de France,...) (26 M€ en AE et en CP) ;
+- le remboursement des prestations de services d'ordre et de relations publiques (4,5 M€ en AE et en CP) ;
+- le remboursement des dépenses supplémentaires engagées par la gendarmerie à l’occasion de sa participation à des missions non spécifiques (1,0 M€ en AE et en CP) ;
+- la participation des partenaires publics et privés au financement d'actions de formation et de lutte contre l'insécurité (2,2 M€ en AE et en CP) ;
+- la participation contractuelle au financement de divers travaux d'équipement (0,6 M€ en AE et en CP) ;
+- la rémunération des prestations fournies par la DGGN - outre-mer et étranger (0,5 M€ en AE et en CP).
 
 ACTION N° 05 1,4 %
 
@@ -4815,11 +4834,11 @@ Si le Comité interministériel de la sécurité routière invite chaque citoyen
 
 Pour conduire l’ensemble des missions, le programme 207 est structuré en trois actions :
 
-➔ l’action n° 01 « Observation, prospective, réglementation et soutien au programme » porte les crédits nécessaires à la réalisation d’études et d’expérimentations concernant les risques relatifs à l’insécurité routière, la diffusion de l’information et des recommandations utiles vers le public ainsi que l’évaluation de l’efficacité des actions menées ;
+- l’action n° 01 « Observation, prospective, réglementation et soutien au programme » porte les crédits nécessaires à la réalisation d’études et d’expérimentations concernant les risques relatifs à l’insécurité routière, la diffusion de l’information et des recommandations utiles vers le public ainsi que l’évaluation de l’efficacité des actions menées ;
 
-➔ l’action n° 02 « Démarches interministérielles et communication » regroupe les crédits de communication vers le public par des actions de sensibilisation et de mobilisation, d’animation et d’évaluation de la politique interministérielle de sécurité routière et de pilotage des évolutions de la réglementation routière ;
+- l’action n° 02 « Démarches interministérielles et communication » regroupe les crédits de communication vers le public par des actions de sensibilisation et de mobilisation, d’animation et d’évaluation de la politique interministérielle de sécurité routière et de pilotage des évolutions de la réglementation routière ;
 
-➔ l’action n° 03 « Éducation routière » permet le financement de la formation à la sécurité routière pour l’ensemble de nos concitoyens (épreuves du permis de conduire, permis probatoire, enseignements et attestations délivrés en milieu scolaire…).
+- l’action n° 03 « Éducation routière » permet le financement de la formation à la sécurité routière pour l’ensemble de nos concitoyens (épreuves du permis de conduire, permis probatoire, enseignements et attestations délivrés en milieu scolaire…).
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Sécurité et éducation routières Programme n° 207 133 -->

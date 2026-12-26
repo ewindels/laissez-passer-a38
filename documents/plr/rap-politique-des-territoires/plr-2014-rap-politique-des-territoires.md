@@ -2710,7 +2710,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La réserve du programme s'est construite de la manière suivante :
 
-– Réserve de précaution initiale : 2 577 981 € en AE et 2 662 049 € en CP; – Surgel de fin d'année : 5 € en AE et 18 849 241 € en CP. En gestion, seuls les crédits de la réserve initiale ont fait l'objet d'une annulation dans le cadre de la loi de finances rectificatives du 30 décembre 2014.
+- Réserve de précaution initiale : 2 577 981 € en AE et 2 662 049 € en CP;
+- Surgel de fin d'année : 5 € en AE et 18 849 241 € en CP. En gestion, seuls les crédits de la réserve initiale ont fait l'objet d'une annulation dans le cadre de la loi de finances rectificatives du 30 décembre 2014.
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 

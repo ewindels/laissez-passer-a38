@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -469,11 +472,17 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 
 Précisions méthodologiques Nombre d’incidents ou infractions au cadre général d’activité Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information.
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information.
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
@@ -1547,9 +1556,7 @@ Les crédits inscrits sur cette action permettent le financement des appels en g
 
 - les avances remboursables sans intérêt accordées aux personnes sans emploi ou rencontrant des difficultés pour s’insérer durablement dans l’emploi qui créent ou reprennent une entreprise, à partir des ressources du fonds d’épargne, dans la limite de 500 M€ (dispositif Nacre) comme prévu par l’article 101 de la loi n° 2009-1674 du 30 décembre 2009 de finances rectificative pour 2009 modifié par l'article 81 de la loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, par l’article 85 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 et par l'article 87 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 ;
 
-- les encours de prêts accordés à la société 2IDE qui finance l’Établissement public d’insertion de la Défense
-
-(EPIDe), centre de formation à destination des jeunes majeurs en difficulté, dans la limite de 540 M€ comme institué à l’article 144 de la loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006 ;
+- les encours de prêts accordés à la société 2IDE qui finance l’Établissement public d’insertion de la Défense (EPIDe), centre de formation à destination des jeunes majeurs en difficulté, dans la limite de 540 M€ comme institué à l’article 144 de la loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006 ;
 
 - l’emprunt souscrit par l’UNESCO pour la rénovation de son siège à Paris, comme prévu par l’article 82 de la loi n° 2003-1312 de finances rectificative pour 2003. L’encours en capital restant dû au 31 décembre 2017 s’élevait à 13 M€.
 
@@ -3143,7 +3150,7 @@ Concernant l’estimation des restes à payer au 31 décembre 2018 : L’évalua
 
 - un montant d’autorisations d’engagement de 2 504,265 M€ ouvertes et effectivement consommées mais non couvertes par des paiements au 31 décembre 2017, duquel sont déduits :
 
-✔ 11,5 M€ correspondant aux AE non fléchées « fonds de concours » qui devront être techniquement désengagées en 2019 pour permettre l’engagement de 11,5 M€ d'AE fléchées « fonds de concours » – ces mouvements restant toutefois neutres sur le montant total des engagements dont bénéficié le programme ;
+- 11,5 M€ correspondant aux AE non fléchées « fonds de concours » qui devront être techniquement désengagées en 2019 pour permettre l’engagement de 11,5 M€ d'AE fléchées « fonds de concours » – ces mouvements restant toutefois neutres sur le montant total des engagements dont bénéficié le programme ;
 
 - le reste à charge est diminué des crédits de paiement au titre de la gestion 2018 pour un montant de 195 430 465 € qui correspond aux crédits votés en loi de finances initiale pour 2018 (soit 183,917 M€), aux crédits fonds de concours (soit 11,5 M€) et aux crédits reportés de 2017 sur 2018 (soit 13 703 €) ;
 

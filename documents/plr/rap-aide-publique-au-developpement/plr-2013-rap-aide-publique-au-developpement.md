@@ -2913,7 +2913,7 @@ Pour la justification au premier euro, les erreurs d’imputation relatives à l
 
 Un total de 112 dossiers de subventions a été instruit par les directions centrales du ministère, pour un montant global de 78 472 180 €. Les subventions sont réparties sur les actions 2 et 5 du programme et dans les secteurs suivants :
 
-– Le montant moyen des subventions accordées sur le programme 209 est de 700 644 €, pour des subventions allant de 2 000 € à 20 000 000 €.
+- Le montant moyen des subventions accordées sur le programme 209 est de 700 644 €, pour des subventions allant de 2 000 € à 20 000 000 €.
 
 Les subventions bénéficient notamment à Canal France International (13 099 887 €), à France Volontaires (6 685 910 €), à l’UNICEF- Fonds des Nations Unies pour le secours à l’Enfance (8 765 000 €), à des partenariats en matière de droits de l’Homme et de développement, y compris dans le domaine du codéveloppement nouvellement confié au ministère, ainsi qu’à des actions de développement liées aux domaines de l’eau, de la santé, du genre, de la criminalité organisée et de l’urgence humanitaire.
 

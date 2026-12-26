@@ -265,9 +265,9 @@ Le document de politique transversale des Outre-mer reflète l’ensemble des po
 
 ### Le document de politique transversale outre-mer a un double objet :
 
-### • décrire les grands axes de la politique transversale de l’État outre-mer en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
+- décrire les grands axes de la politique transversale de l’État outre-mer en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
 
-### • présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
+- présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
 
 Les crédits inscrits dans ce document singulier -les autres régions françaises ne font en effet pas l’objet d’un document territorialisé annexé à la loi de finances, contrairement aux Outre-mer-, ne traduisent pas le « coût des outre-mer », mais la mise en œuvre budgétaire des politiques publiques conduites par l’État dans les outre-mer.
 
@@ -281,9 +281,9 @@ En 2020, la politique transversale de l’État outre-mer est portée par 90 pro
 
 - pour 2018, il s’agit des données de l’exécution budgétaire, c'est-à-dire les enveloppes effectivement engagées et mandatées durant l’exercice, telles qu’elles sont présentées par ailleurs dans les rapports annuels de performance des différents programmes budgétaires ;
 
-### • pour 2019, il s’agit des données de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019, c'est-à-dire les enveloppes finalement votées par la représentation nationale ;
+- pour 2019, il s’agit des données de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019, c'est-à-dire les enveloppes finalement votées par la représentation nationale ;
 
-### • pour 2020, il s’agit des données du projet de loi de finances, qui ne préjugent donc pas des effets des amendements à venir lors des débats parlementaires.
+- pour 2020, il s’agit des données du projet de loi de finances, qui ne préjugent donc pas des effets des amendements à venir lors des débats parlementaires.
 
 Le document de politique transversale comprend, en annexe, une territorialisation de l’effort budgétaire de l’Etat. Pour l’appréciation des comparaisons inter-territoriales qui peuvent être réalisées sur cette base, il convient là encore, de prendre en compte les différences de nature entre les données budgétaires fournies pour chaque exercice (cf. ci-dessus) mais aussi le fait que certaines dépenses ne peuvent pas être déclinées par territoire. En effet certaines dépenses, notamment les dépenses « de guichet » ou encore certaines dépenses d’intervention, ne peuvent faire l’objet, à ce stade, d’une répartition territoriale dans la mesure où il est impossible de préjuger des demandes qui seront présentées ou des décisions restant à intervenir.
 
@@ -300,15 +300,15 @@ Ce récapitulatif, qui présente de manière détaillée l’effort financier co
 
 - Impôt sur le revenu - Réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités territoriales d’outre-mer, avant le 31 décembre 2020 pour les DOM et Saint Martin et avant le 31 décembre 2025 pour les COM ;
 
-### • Impôt sur le revenu - Réduction, dans la limite d’un certain montant, pour les contribuables des DOM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane) ;
+- Impôt sur le revenu - Réduction, dans la limite d’un certain montant, pour les contribuables des DOM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane) ;
 
-### • Impôt sur les sociétés - Prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les départements d’outre-mer. Dispositions applicables jusqu’au 31 décembre 2020 ;
+- Impôt sur les sociétés - Prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les départements d’outre-mer. Dispositions applicables jusqu’au 31 décembre 2020 ;
 
-### • TVA - Régime des départements de la Guadeloupe, de la Martinique et de la Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
+- TVA - Régime des départements de la Guadeloupe, de la Martinique et de la Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
 
-### • TVA - Régime particulier des départements d’outre-mer. Déductibilité de la taxe afférente à certains produits exonérés ;
+- TVA - Régime particulier des départements d’outre-mer. Déductibilité de la taxe afférente à certains produits exonérés ;
 
-### • Taxe intérieure de consommation sur les produits énergétiques - Exclusion des DOM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
+- Taxe intérieure de consommation sur les produits énergétiques - Exclusion des DOM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
 
 ### Enfin, l’exercice 2020 constitue la sixième année d’intégration des dépenses sociales dans le DPT Outre-mer ce qui permet de présenter l’exhaustivité de la dépense de l’État outre-mer en formant un triptyque budgétaire-fiscal-social de la dépense. Les dépenses sociales font l’objet d’une annexe.
 
@@ -997,8 +997,6 @@ Dans ce cadre contractuel, les prestations fournies par l’IEDOM sont les suiva
 - la responsabilité du traitement automatisé des comptes ouverts à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, dans le cadre du « fichier des comptes d’outre-mer » (FICOM) ;
 
 - le service bancaire de caisse rendu par les agences IEDOM aux accrédités domiens du Trésor.
-
-•
 
 Les prestations fournies par l’IEOM sont les suivantes :
 
@@ -3849,13 +3847,13 @@ Cette action recouvre le désenclavement : la finalité poursuivie est de facili
 
 1/ du fonds de continuité territoriale (FCT) : Il est composé des dispositifs ci-après dont certains ont été introduits par la loi EROM du 28 février 2017 :
 
-·  l’aide à la continuité territoriale (ACT), destinée à financer une partie des titres de transport des personnes résidant outre-mer pour leurs trajets entre leur collectivité de résidence et le territoire métropolitain. Elle comporte également un volet funéraire permettant la contribution au financement du transport du corps et de certains proches du défunt. Enfin, elle peut également venir abonder les aides régionales versées aux particuliers pour les déplacements aériens intérieurs en raison de difficultés particulières d’accès comme en Guyane;
+- l’aide à la continuité territoriale (ACT), destinée à financer une partie des titres de transport des personnes résidant outre-mer pour leurs trajets entre leur collectivité de résidence et le territoire métropolitain. Elle comporte également un volet funéraire permettant la contribution au financement du transport du corps et de certains proches du défunt. Enfin, elle peut également venir abonder les aides régionales versées aux particuliers pour les déplacements aériens intérieurs en raison de difficultés particulières d’accès comme en Guyane;
 
-### · le passeport mobilité études (PME) ;
+- le passeport mobilité études (PME) ;
 
-### · le passeport mobilité formation professionnelle (PMFP) - volet transport ;
+- le passeport mobilité formation professionnelle (PMFP) - volet transport ;
 
-·  le passeport pour la mobilité en stage professionnel (PMSP) est destiné aux élèves et étudiants inscrits en terminale professionnelle, en institut universitaire de technologie, en licence professionnelle ou en master qui, dans le cadre de leurs études, doivent effectuer un stage pour lequel le référentiel de formation impose une mobilité hors du territoire de la collectivité ou l’intéressé réside ou que le tissu économique local n’offre pas le stage recherche dans le champ d’activité et le niveau de responsabilité correspondant à la formation. Elle n’est pas cumulable avec le PME ni avec le PMFP.
+- le passeport pour la mobilité en stage professionnel (PMSP) est destiné aux élèves et étudiants inscrits en terminale professionnelle, en institut universitaire de technologie, en licence professionnelle ou en master qui, dans le cadre de leurs études, doivent effectuer un stage pour lequel le référentiel de formation impose une mobilité hors du territoire de la collectivité ou l’intéressé réside ou que le tissu économique local n’offre pas le stage recherche dans le champ d’activité et le niveau de responsabilité correspondant à la formation. Elle n’est pas cumulable avec le PME ni avec le PMFP.
 
 Le montant du fonds de continuité territoriale, inscrit en loi de finances pour l'année 2019, est de 31,4 millions d'euros en AE=CP. En exécution, les montants consommés pour les périmètres DOM et COM confondus, se sont élevés, à 28,2 M€ en AE=CP. Ces crédits ont permis de financer 41 816 mesures de déplacement dans les départements d’outre-mer. Ils ont également permis de faciliter le déplacement de 5 122 ressortissants des collectivités d’outre-mer.
 

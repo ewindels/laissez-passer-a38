@@ -156,7 +156,7 @@ Elle fait partie des priorités d’action de l’État et du Gouvernement, avec
 
 La politique de la ville intervient de manière territorialisée et mobilise autour d’elle de nombreux acteurs publics et privés ainsi que la société civile. La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine prévoit diverses dispositions permettant d’outiller ce cadre d’intervention :
 
-### • Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires ;
+- Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires ;
 
 - Une contractualisation : 435 contrats de ville, pour la plupart intercommunaux, signés en 2015 et prorogés jusqu’en 2022 par la loi de finances pour 2019. Bâti sur trois piliers (cohésion sociale ; cadre de vie et renouvellement urbain ; développement économique et emploi), le contrat de ville constitue le cadre unique de l’intervention des pouvoirs publics dans les QPV. Conclus entre l’État et ses établissements publics, l’intercommunalité, les communes, le département et la région, ainsi que les autres acteurs institutionnels (organismes de protection sociale, acteurs du logement, acteurs économiques,...), ils formalisent l’ensemble des engagements des signataires au bénéfice des habitants des quartiers.
 
@@ -5564,13 +5564,13 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 |  |  |
 | --- | --- |
 | Exonération de CFE et de CVAE articles 1466 A I quater, quinquies et sexies du CGI article 1586 nonies III et V du CGI | Bénéficiaires, avantages, obligations |
-| › | • sont concernées les entreprises employant au plus 50 salariés au 1er janvier 2006 (ZFU-TE 1ère, 2e et 3e générations) ou à la date de leur création ou de leur implantation si elle est postérieure (art. 1466 A I sexies du CGI) ; • sont concernés les établissements créés ou étendus avant le 1er janvier 2015 ; • dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 79 661 € pour 2020 et 80 617 € pour 2021 ; • dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 387 059 € pour 2019 et 385 898 € pour 2020. |
+| › | - sont concernées les entreprises employant au plus 50 salariés au 1er janvier 2006 (ZFU-TE 1ère, 2e et 3e générations) ou à la date de leur création ou de leur implantation si elle est postérieure (art. 1466 A I sexies du CGI) ;<br>- sont concernés les établissements créés ou étendus avant le 1er janvier 2015 ;<br>- dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 79 661 € pour 2020 et 80 617 € pour 2021 ;<br>- dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 387 059 € pour 2019 et 385 898 € pour 2020. |
 | › | Coût estimé pour l’État |
-| ›› | CVAE : • ZFU-TE 2006 : 1M€ en 2020, 2021 et 2022. CFE : • ZFU-TE 97 : ε en 2020 et 2021, sans incidence à compter de 2022. • ZFU-TE 2004 : ε en 2020, sans incidence à compter de 2021. • ZFU-TE 2006 : ε en 2020, 2021 et 2022. |
+| ›› | CVAE :<br>- ZFU-TE 2006 : 1M€ en 2020, 2021 et 2022. CFE :<br>- ZFU-TE 97 : ε en 2020 et 2021, sans incidence à compter de 2022.<br>- ZFU-TE 2004 : ε en 2020, sans incidence à compter de 2021.<br>- ZFU-TE 2006 : ε en 2020, 2021 et 2022. |
 | › Exonération d’impôt sur les bénéfices (impôt sur les sociétés et impôt sur le revenu) articles 44 octies et 44 octies A du CGI | Bénéficiaires, avantages, obligations |
-| ›› | • sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ; • dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu'au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
+| ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu'au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
-| › | Exonération d’impôt sur les bénéfices : • 44 octies : 6 M€ en 2020, sans incidence à compter de 2021. • 44 octies A : 163 M€ en 2020, 145 M€ en 2021 et 154 M€ en 2022. |
+| › | Exonération d’impôt sur les bénéfices :<br>- 44 octies : 6 M€ en 2020, sans incidence à compter de 2021.<br>- 44 octies A : 163 M€ en 2020, 145 M€ en 2021 et 154 M€ en 2022. |
 <!-- /tableau -->
 
 Source : DGFIP

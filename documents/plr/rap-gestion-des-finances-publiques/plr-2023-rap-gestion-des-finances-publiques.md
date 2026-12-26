@@ -1833,11 +1833,11 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Le programme comprend 91 797 ETPT :
 
-— L’action n° 01 « Fiscalité des grandes entreprises » comporte 1 343 ETPT qui correspondent à 1,46 % de l’ensemble des ETPT du programme. — L’action n° 02 « Fiscalité des PME » comporte 18 842 ETPT qui correspondent à 20,52 % de l’ensemble des ETPT du programme.
+- L’action n° 01 « Fiscalité des grandes entreprises » comporte 1 343 ETPT qui correspondent à 1,46 % de l’ensemble des ETPT du programme. — L’action n° 02 « Fiscalité des PME » comporte 18 842 ETPT qui correspondent à 20,52 % de l’ensemble des ETPT du programme.
 
-— L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 28 009 ETPT qui correspondent à 30,51 % de l’ensemble des ETPT du programme. — L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 12 507 ETPT qui correspondent à 13,62 % de l’ensemble des ETPT du programme. — L’action n° 06 « Gestion des pensions » comporte 1 127 ETPT qui correspondent à 1,23 % de l’ensemble des ETPT du programme.
+- L’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » comporte 28 009 ETPT qui correspondent à 30,51 % de l’ensemble des ETPT du programme. — L’action n° 05 « Gestion financière de l’État hors fiscalité » comporte 12 507 ETPT qui correspondent à 13,62 % de l’ensemble des ETPT du programme. — L’action n° 06 « Gestion des pensions » comporte 1 127 ETPT qui correspondent à 1,23 % de l’ensemble des ETPT du programme.
 
-— L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 795 ETPT qui correspondent à 19,39 % de l’ensemble des ETPT du programme. — L’action n° 08 « Gestion des fonds déposés » comporte 860 ETPT qui correspondent à 0,94 % de l’ensemble des ETPT du programme. — L’action n° 09 « Soutien » comporte 11 114 ETPT qui correspondent à 12,11 % de l’ensemble des ETPT du programme.
+- L’action n° 07 « Gestion financière du secteur public local hors fiscalité » comporte 17 795 ETPT qui correspondent à 19,39 % de l’ensemble des ETPT du programme. — L’action n° 08 « Gestion des fonds déposés » comporte 860 ETPT qui correspondent à 0,94 % de l’ensemble des ETPT du programme. — L’action n° 09 « Soutien » comporte 11 114 ETPT qui correspondent à 12,11 % de l’ensemble des ETPT du programme.
 
 - L’action n° 10 « Élaboration de la législation fiscale » comporte 200 ETPT qui correspondent à 0,22 % de l’ensemble des ETPT du programme.
 
@@ -1879,11 +1879,14 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps plei
 
 Descriptifs des grandes catégories d’effectifs de gestionnaires : — Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires. — Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
 
-— Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ; — Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
+- Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
+- Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 Périmètre retenu pour les effectifs gérés Le périmètre retenu intègre :
 
-— les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ; — les contractuels ; — les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
+- les agents en position d’activité et imputés sur le plafond d’emplois des ministères (dont agents en réorientation professionnelle, Berkani de droit privé et de droit public) ;
+- les contractuels ;
+- les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
 
 - agents MAD sortants ;
 
@@ -2512,11 +2515,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 540 303 899 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3787,7 +3786,7 @@ Le renforcement des moyens alloués à l’AIFE a permis de poursuivre les trava
 
 En 2023, les principaux travaux ont concerné :
 
-##### • la migration de la solution cœur du système d’information Chorus vers la version S/4 Hana qui permettra d’améliorer la performance et l’ergonomie de l’outil ;
+- la migration de la solution cœur du système d’information Chorus vers la version S/4 Hana qui permettra d’améliorer la performance et l’ergonomie de l’outil ;
 
 - la conception du portail public de facturation électronique interentreprises, en collaboration avec la direction générale des finances publiques ;
 
@@ -3796,7 +3795,7 @@ En 2023, les principaux travaux ont concerné :
 <!-- p. 97 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
-##### • le renforcement de la sécurité des systèmes d’information dans le contexte d’accroissement des risques de cyberattaque.
+- le renforcement de la sécurité des systèmes d’information dans le contexte d’accroissement des risques de cyberattaque.
 
 ##### b) Une activité soutenue en matière de contrôle, de lutte contre la fraude financière et de promotion de la conformité
 
@@ -5342,11 +5341,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 137 924 296 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7068,11 +7063,14 @@ Décret n° 2023-511 du 27 juin 2023 portant transfert de crédits en titre 2 d�
 
 - six mouvements entrant et destinés au financement de prestations d’hébergement dans le Centre serveur des Douanes à Osny :
 
-– un transfert de crédits hors titre 2 d’un montant de 572 553 € en AE et CP en provenance du programme 214 « Soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire » ; – un transfert de crédits hors titre 2 d’un montant de 495 815 € en AE et CP en provenance du programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice » ; – un transfert de crédits hors titre 2 d’un montant de 294 539 € en AE et CP en provenance du programme 148 « Fonction publique » de la mission « Transformation et fonction publiques » ;
+- un transfert de crédits hors titre 2 d’un montant de 572 553 € en AE et CP en provenance du programme 214 « Soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire » ;
+- un transfert de crédits hors titre 2 d’un montant de 495 815 € en AE et CP en provenance du programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice » ;
+- un transfert de crédits hors titre 2 d’un montant de 294 539 € en AE et CP en provenance du programme 148 « Fonction publique » de la mission « Transformation et fonction publiques » ;
 
-– un transfert de crédits hors titre 2 d’un montant de 217 694 € en AE et CP en provenance du programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture » ; – un transfert de crédits hors titre 2 d’un montant de 35 218 € en AE et CP en provenance du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » ;
+- un transfert de crédits hors titre 2 d’un montant de 217 694 € en AE et CP en provenance du programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture » ;
+- un transfert de crédits hors titre 2 d’un montant de 35 218 € en AE et CP en provenance du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » ;
 
-– un transfert de crédits hors titre 2 d’un montant de 24 949 € en AE et CP en provenance du programme 164 « Cour des comptes et autres juridictions financières » de la mission « Conseil et contrôle de l’État » ;
+- un transfert de crédits hors titre 2 d’un montant de 24 949 € en AE et CP en provenance du programme 164 « Cour des comptes et autres juridictions financières » de la mission « Conseil et contrôle de l’État » ;
 
 <!-- p. 173 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
@@ -7093,11 +7091,13 @@ Décret n° 2023-510 du 27 juin 2023 portant virement de crédits hors titre 2 d
 
 - cinq mouvements entrant destinés au financement de prestations d’hébergement dans le Centre serveur des Douanes à Osny :
 
-– un virement de crédits hors titre 2 d’un montant de 51 933 € en AE et CP en provenance du programme 134 « Développement des entreprises et régulations » de la mission « Économie » pour le compte de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et de la direction générale des entreprises (DGE) ;
+- un virement de crédits hors titre 2 d’un montant de 51 933 € en AE et CP en provenance du programme 134 « Développement des entreprises et régulations » de la mission « Économie » pour le compte de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et de la direction générale des entreprises (DGE) ;
 
-– un virement de crédits hors titre 2 d’un montant de 20 910 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » pour le compte de l’Autorité nationale des jeux (ANJ) ; – un virement de crédits hors titre 2 d’un montant de 53 765 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » pour le compte de TRACFIN ;
+- un virement de crédits hors titre 2 d’un montant de 20 910 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » pour le compte de l’Autorité nationale des jeux (ANJ) ;
+- un virement de crédits hors titre 2 d’un montant de 53 765 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » pour le compte de TRACFIN ;
 
-– un virement de crédits hors titre 2 d’un montant de 148 220 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » pour le compte du Service du numérique ; – un virement de crédits hors titre 2 d’un montant de 129 001 € en AE et CP en provenance du programme 220 « Statistiques et études économiques » de la mission « Économie » pour le compte de l’Institut national de la statistique et des études économiques (INSEE).
+- un virement de crédits hors titre 2 d’un montant de 148 220 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » pour le compte du Service du numérique ;
+- un virement de crédits hors titre 2 d’un montant de 129 001 € en AE et CP en provenance du programme 220 « Statistiques et études économiques » de la mission « Économie » pour le compte de l’Institut national de la statistique et des études économiques (INSEE).
 
 <!-- p. 174 -->
 <!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
@@ -7541,7 +7541,10 @@ L’exécution 2023 s’est élevée à 904,4 M€ hors CAS « Pensions », soit
 
 - Les mesures générales décidées par le Gouvernement courant 2023 pour un montant de 8,5 M€ en exécution 2023 :
 
-– augmentation du point d’indice de la fonction publique (+1,5 % au 1er juillet 2023) pour 5,4 M€ ; – prime « Pouvoir d’achat » pour 2,0 M€ (décret n° 2023-702 du 31 juillet 2023) attribuée à environ 5 900 agents ; – relèvement des « Bas de grille » pour 0,9 M€ ; – revalorisation de 50 % à 75 % de la prise en charge des frais de transport pour 0,2 M€ ;
+- augmentation du point d’indice de la fonction publique (+1,5 % au 1er juillet 2023) pour 5,4 M€ ;
+- prime « Pouvoir d’achat » pour 2,0 M€ (décret n° 2023-702 du 31 juillet 2023) attribuée à environ 5 900 agents ;
+- relèvement des « Bas de grille » pour 0,9 M€ ;
+- revalorisation de 50 % à 75 % de la prise en charge des frais de transport pour 0,2 M€ ;
 
 - L’augmentation du socle d’exécution 2022, retraité du point d’indice, de 5,2 M€ hors CAS « Pensions » par rapport au socle 2022 de la LFI 2023 notamment en raison de l’augmentation du GVT solde 2022 ;
 
@@ -7556,13 +7559,15 @@ L’exécution 2023 s’est élevée à 904,4 M€ hors CAS « Pensions », soit
 
 - Le rebasage de dépenses au profil atypique :
 
-– La hausse des indemnités au titre du compte épargne temps (CET) de 1 M€ ; – L’augmentation de 0,7 M€ des mesures de restructuration ; – L’augmentation des autres rebasages correspondant à l’indemnité télétravail, supérieure de 0,4 M€ et aux ruptures conventionnelles, supérieure de 0,3 M€.
+- La hausse des indemnités au titre du compte épargne temps (CET) de 1 M€ ;
+- L’augmentation de 0,7 M€ des mesures de restructuration ;
+- L’augmentation des autres rebasages correspondant à l’indemnité télétravail, supérieure de 0,4 M€ et aux ruptures conventionnelles, supérieure de 0,3 M€.
 
 - La rubrique « Autres variations »
 
-– Le remboursement du retard des cotisations sociales de Mayotte à hauteur de 0,7 M€ ;
+- Le remboursement du retard des cotisations sociales de Mayotte à hauteur de 0,7 M€ ;
 
-– De moindres rétablissements de crédits de l’ordre de 1,7 M€ entre le PAP (0,8 M€) et le RAP (2,5 M€) ;
+- De moindres rétablissements de crédits de l’ordre de 1,7 M€ entre le PAP (0,8 M€) et le RAP (2,5 M€) ;
 
 - Le versement du « forfait mobilités durables » (décret n° 2020-543 du 9 mai 2020) attribué à 2 311 agents pour un coût de 0,6 M€ ;
 
@@ -7743,11 +7748,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 167 053 812 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

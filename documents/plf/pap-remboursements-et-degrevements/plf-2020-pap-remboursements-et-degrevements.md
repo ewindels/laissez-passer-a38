@@ -1662,11 +1662,11 @@ Admission en non valeur d'impôts locaux
 
 L’action retrace les dépenses consécutives aux constats d’irrecouvrabilité des impôts locaux, liés à :
 
-### · la disparition des redevables
+- la disparition des redevables
 
 Pour la recherche des redevables, les comptables du Trésor bénéficient de l’exercice du droit de communication prévu aux articles L. 81 et suivants du Livre des procédures fiscales. Toutefois l’identification certaine peut être impossible et conduire à constater la « disparition », pour des motifs divers.
 
-### · l’absence de gage du Trésor réalisable
+- l’absence de gage du Trésor réalisable
 
 Le patrimoine constitue le gage que le Trésor public peut réaliser de manière forcée lorsque le redevable ne paie pas l’impôt.
 

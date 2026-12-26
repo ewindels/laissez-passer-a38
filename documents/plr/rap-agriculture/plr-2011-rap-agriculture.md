@@ -9041,9 +9041,7 @@ Le plafond d’emplois en ETPT du programme 215 – « Conduite et pilotage des 
 
 - +2 ETPT au titre du plan espoir banlieue, en provenance de ministère de la solidarité, de l’insertion et de l’égalité des chances ;
 
-- -1 ETPT vers les services du Premier Ministre au titre de la direction interministérielle des systèmes d’information et de communication de l’État
-
-(DISIC) et de la mission « Etalab » chargée de la création d’un portail unique interministériel des données publiques. Cette consommation intègre les agents décomptés dans l’outil de décompte des emplois (ODE) à hauteur de 9 678 ETPT auxquels s’ajoutent 184 ETPT au titre de la neutralisation des rétablissements de crédits et 152 ETPT au titre des mises à disposition remboursées, soit 10 014 ETPT. Le solde des mesures de décentralisation, transferts et corrections techniques (colonne 6) comprend :
+- -1 ETPT vers les services du Premier Ministre au titre de la direction interministérielle des systèmes d’information et de communication de l’État (DISIC) et de la mission « Etalab » chargée de la création d’un portail unique interministériel des données publiques. Cette consommation intègre les agents décomptés dans l’outil de décompte des emplois (ODE) à hauteur de 9 678 ETPT auxquels s’ajoutent 184 ETPT au titre de la neutralisation des rétablissements de crédits et 152 ETPT au titre des mises à disposition remboursées, soit 10 014 ETPT. Le solde des mesures de décentralisation, transferts et corrections techniques (colonne 6) comprend :
 
 - -13 ETPT par la LFR du 28 décembre 2011 au titre de la décentralisation de l’aménagement foncier (-9 ETPT) et des voies d’eau d’Alsace (-4
 
@@ -9426,9 +9424,7 @@ Ministère de l'Agriculture (4,7 M€) ;
 
 - les marchés de logistique de l’administration centrale et des services déconcentrés dont l’engagement est réalisé en fin d’année pour 4,7 M€ (dont le marché nettoyage, le marché impression, les marchés gardiennage et celui relatif aux déplacements des agents) ;
 
-- le remboursement des personnels mis à la disposition du ministère de l’agriculture par les établissements publics
-
-(1,7 M€) et par les caisses de mutuelle sociale agricole (1,4 M€) ;
+- le remboursement des personnels mis à la disposition du ministère de l’agriculture par les établissements publics (1,7 M€) et par les caisses de mutuelle sociale agricole (1,4 M€) ;
 
 - les études en cours (0,8 M€) ;
 

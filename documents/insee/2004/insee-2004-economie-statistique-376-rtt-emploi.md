@@ -178,8 +178,6 @@ Sur la base de ces paramètres l’aide d’équilibre s’établit à : ∆t = 
 
 Dans l’équation (2), le premier terme correspond aux cotisations sociales employeurs supplémentaires ; le
 
-##### 
-
 <!-- p. 6 -->
 <!-- pied-page: 30 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
@@ -281,8 +279,6 @@ Dans les scénarios où la RTT n’est pas accompagnée de réorganisations et o
 <!-- /tableau -->
 
 Source : Dares.
-
-##### 
 
 <!-- p. 9 -->
 <!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 33 -->
@@ -503,8 +499,6 @@ Les méthodes utilisées tentent de prendre en compte le fait que les variables 
 Afin de prendre en compte ce biais, l’estimation des changements induits par la mise en place d’une RTT sur les entreprises a, par exemple, été effectuée dans Fiole, Passeron et Roger (2000) et Fiole et Roger (2002) en utilisant le modèle causal étudié par Rubin et Rosembaum (1983). L’impact de la RTT y est alors estimé par une méthode en deux étapes. La première étape consiste en l’estimation de la probabilité qu’une firme décide de mettre en place une politique de RTT. La seconde étape consiste en l’étude des effets propres de la mesure.
 
 Les états associés à la mise en place ou l’absence de mise en place d’une politique de RTT sont notés respecti-vement « 1 » et « 0 ». Les variables d’intérêt (emploi notamment) correspondant à chacune des situations sont données, pour chaque établissement, par Yi0 et Yi1. Pour un établissement i, l’évolution observée des variables
-
-##### 
 
 \1.  Pour une présentation détaillée des problèmes de biais de sélectivité lors de l’évaluation des programmes de politiques de l’emploi, se reporter aux travaux de Heckman, Lalonde et Smith (1999) et ceux de Brodaty, Crépon et Fougère (2002).
 
@@ -730,8 +724,6 @@ En %
 Smic légal hors RTT Coup de pouce Effet RTT
 
 Lecture : il s’agit de l’augmentation du Smic au 1er janvier de chaque année. Source : Dares.
-
-##### 
 
 <!-- p. 22 -->
 <!-- pied-page: 46 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->

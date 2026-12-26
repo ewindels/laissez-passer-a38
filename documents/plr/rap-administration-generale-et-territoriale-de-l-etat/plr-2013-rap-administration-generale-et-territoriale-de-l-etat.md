@@ -976,9 +976,7 @@ Titre 2 Par rapport au projet de loi de finances, la loi de finances votée int�
 
 - le transfert à la ville de Paris des services de l’État en charge de la compétence en matière de délivrance des autorisations de changement d’usage des locaux destinés à l’habitation, prévu par l’article 13 de la loi de modernisation de l’économie (LME) pour –2 ETPT et – 0,08 M€ ;
 
-- le transfert des compétences « urbanisme, construction, habitation et logement » à la collectivité de Saint-Martin
-
-(-1 ETPT et -0,05 M€).
+- le transfert des compétences « urbanisme, construction, habitation et logement » à la collectivité de Saint-Martin (-1 ETPT et -0,05 M€).
 
 Hors Titre 2 : Par rapport au projet de loi de finances, la loi de finances intègre l’amendement voté suivant :
 
@@ -1046,9 +1044,7 @@ Titre 2 Les crédits de titre 2 du programme ont été abondés des crédits sui
 
 - 9,3 M€ de fonds de concours FEDER et PRESAGE en sus des reports (16,1 M€ en AE et 8,8 M€ en CP) ;
 
-- 26,2 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules
-
-(SIV) en sus des reports (14 M€ en AE et 12,6 M€ en CP) ;
+- 26,2 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules (SIV) en sus des reports (14 M€ en AE et 12,6 M€ en CP) ;
 
 - 19 M€ de fonds de concours CNI correspondant au remboursement par l’ANTS des dépenses avancées par le programme au titre de la production de la CNI en sus des reports (4,4 M€ en AE) ;
 
@@ -1056,9 +1052,7 @@ Titre 2 Les crédits de titre 2 du programme ont été abondés des crédits sui
 
 - 10,6 M€ en AE et 8,5 M€ en CP de fonds de concours FEDER et PRESAGE ;
 
-- 34.7 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules
-
-(SIV) versés à l’ANTS ;
+- 34.7 M€ d’attribution de produit de la redevance de l’acheminement des certificats d’immatriculation des véhicules (SIV) versés à l’ANTS ;
 
 - 3,7 M€ en AE et 3,9 M€ en CP de fonds de concours correspondant à la part des recettes des titres de séjour électroniques (TSE) reversée à la DMAT ;
 
@@ -1068,9 +1062,7 @@ Titre 2 Les crédits de titre 2 du programme ont été abondés des crédits sui
 
 - 14,8 M€ en AE et 9,6 M€ en CP de fonds de concours FEDER et PRESAGE ;
 
-- 5,5 M€ d’attribution de produits de la redevance de l’acheminement des certificats d’immatriculation des véhicules
-
-(SIV) en raison de rattachements tardifs ;
+- 5,5 M€ d’attribution de produits de la redevance de l’acheminement des certificats d’immatriculation des véhicules (SIV) en raison de rattachements tardifs ;
 
 - 2,4 M€ en AE de fonds de concours CNI correspondant au remboursement par l’ANTS des dépenses avancées par le programme au titre de la production de la CNI ;
 
@@ -1655,9 +1647,7 @@ DÉPENSES D’INTERVENTION
 
 Les crédits transférés aux collectivités territoriales relèvent d’imputations erronées. Les crédits transférés aux autres collectivités concernent :
 
-- le versement de subventions à des associations au titre de l’action sociale (0,06 M€), – le versement de subventions à des organismes de formation (0,01 M€), – le remboursement au territoire de Wallis et Futuna à des dépenses communes liées aux logements des expatriés
-
-(0,01 M€).
+- le versement de subventions à des associations au titre de l’action sociale (0,06 M€), – le versement de subventions à des organismes de formation (0,01 M€), – le remboursement au territoire de Wallis et Futuna à des dépenses communes liées aux logements des expatriés (0,01 M€).
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2013 -->

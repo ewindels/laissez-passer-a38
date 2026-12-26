@@ -25,8 +25,6 @@ errata: []
 
 ##### Février 2021
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
@@ -73,8 +71,6 @@ errata: []
   - ANNEXES — p. 87
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
@@ -92,8 +88,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
 Le président de la commission des finances du Sénat a saisi le Premier président de la Cour des comptes le  20 janvier 2020, d’une demande d’enquête portant sur la mise en œuvre de de l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains, en application de l’article 58-2 de la loi organique relative aux lois de finances. Cette demande a été acceptée par le Premier président par une lettre du 22 janvier 2020, il a annoncé une remise de la communication au mois de janvier 2021. Ce courrier a été suivi d’une note de cadrage adressée par la doyenne des présidents de chambre faisant fonction de Premier président, le 19 février 2020, afin de préciser le contenu de l’enquête.
@@ -109,8 +103,6 @@ Cette saisine au titre de l’article 58-2 de la loi organique a été précéd�
 Pour conduire l’ensemble de ces travaux, les rapporteurs, outre l’exploitation des réponses à leurs nombreux questionnaires, ont mené une soixantaine d’entretiens avec les représentants des principales administrations de l’État concernées, au plan national comme au plan local, avec les associations d’élus, avec de nombreux maires et des représentants d’intercommunalités, avec des représentants des bailleurs sociaux, d’établissements publics fonciers et d’aménagement, de la Caisse des dépôts, et des milieux associatifs.
 
 Des enquêtes sur place ont été réalisées au sein de cinq départements : Alpes-Maritimes, Charente-Maritime, Hauts-de-Seine, Nord et Val-de-Marne.
-
-⁂
 
 Le rapport définitif a été délibéré le 18 décembre 2020 par la cinquième chambre présidée par M. Terrien, président de chambre et en formation composée de MM., Cabourdin, Giannesini, Oseredczuk, Champomier, conseillers maîtres et de M. Brottes, conseiller maître en service extraordinaire, et en tant que rapporteurs MM. Bouvier, Duguépéroux, conseillers maîtres et en tant que contre-rapporteur, M. Berthomier, conseiller maître.
 
@@ -645,9 +637,9 @@ Les communes placées dans le champ de la loi qui ne disposent pas de 25 % de lo
 
 Ce rythme imposé aux communes se décline en une double obligation :
 
-• elle est d’abord quantitative, s’agissant du nombre de logements sociaux à financer ou à mettre en service sur la période triennale ;
+- elle est d’abord quantitative, s’agissant du nombre de logements sociaux à financer ou à mettre en service sur la période triennale ;
 
-• elle est ensuite qualitative, s’agissant de la répartition équilibrée des logements sociaux à financer sur la période triennale : il convient de produire au minimum 30 % de logements bénéficiant de prêts locatifs aidés d’intégration (PLAI) et au maximum 30 % de prêts locatifs sociaux (PLS).
+- elle est ensuite qualitative, s’agissant de la répartition équilibrée des logements sociaux à financer sur la période triennale : il convient de produire au minimum 30 % de logements bénéficiant de prêts locatifs aidés d’intégration (PLAI) et au maximum 30 % de prêts locatifs sociaux (PLS).
 
 [^13]: 13 CE, 1er juillet 2019, n° 418 568. 14 Agde (Hérault, 28 000 habitants), Leucate (Aude, 4 400 habitants), Marseillan (Hérault, 7 800 habitants) et Méréville (Essonne, 3 100 habitants).
 
@@ -1554,8 +1546,6 @@ LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
 Enfin, la problématique est autant celle d’une augmentation quantitative de l’offre de logements que celle de l’accès aux logements (solvabilité des ménages) et de la fluidité des parcours résidentiels. Afin d’être en mesure de loger les ménages les plus pauvres, la loi relative à l’égalité et à la citoyenneté de janvier 2017 impose désormais une quotité minimale de PLAI (30 %) et maximale de PLS (30 %) aux communes soumises à l’article 55 de la loi SRU99.
 
-⁂
-
 ###### Schéma n° 5 : caractérisation des logements sociaux pris en compte par la loi SRU selon leur mode de financement
 
 Source : Cour des comptes
@@ -1869,13 +1859,13 @@ Sous-directeurs des politiques de l'habitat Sous-directeur des politiques de l�
 
 Adjointe au sous-directeur des politiques de l’habitat Cheffe du bureau des politiques locales, de l’habitat et du renouvellement urbain
 
-• Adjoint au chef du bureau de la planification urbaine et rurale et du cadre de vie
+- Adjoint au chef du bureau de la planification urbaine et rurale et du cadre de vie
 
 ###### DIRECTION GÉNÉRALE DES COLLECTIVITÉS LOCALES
 
-• Directeur général
+- Directeur général
 
-• Cheffe du bureau de la domanialité
+- Cheffe du bureau de la domanialité
 
 ###### COMMISSION NATIONALE DE LA LOI SRU
 
@@ -1887,23 +1877,23 @@ Secrétaire général à l’action régionale et membre de la commission SRU
 
 ASSOCIATION DES MAIRES DE FRANCE ET DES PRÉSIDENTS D'INTERCOMMUNALITÉS
 
-• Maire de Coudekerque-Village et membre de la commission nationale de la loi SRU
+- Maire de Coudekerque-Village et membre de la commission nationale de la loi SRU
 
-• Maire de Vitry-le-François
+- Maire de Vitry-le-François
 
-• Conseiller technique logement
+- Conseiller technique logement
 
-• Responsable département aménagement du territoire
+- Responsable département aménagement du territoire
 
-• Responsable du département de l’action sociale, éducative, sportive et culturelle
+- Responsable du département de l’action sociale, éducative, sportive et culturelle
 
 ###### ASSEMBLÉE DES COMMUNAUTÉS DE FRANCE
 
-• Conseillère finances, fiscalité et habitat
+- Conseillère finances, fiscalité et habitat
 
 ###### FRANCE URBAINE
 
-• Présidente de la commission logement, Présidente du Grand Reims
+- Présidente de la commission logement, Présidente du Grand Reims
 
 Directeur de la cohésion sociale et du développement urbain
 
@@ -1920,71 +1910,67 @@ ANNEXES
 
 ###### CGEDD
 
-• M. Alain WEBER, co-auteur du rapport d’expertise 2015-2016 sur l’application de
-
-l’article 55 de la loi SRU et membre de la commission nationale de la loi SRU
+- M. Alain WEBER, co-auteur du rapport d’expertise 2015-2016 sur l’application de l’article 55 de la loi SRU et membre de la commission nationale de la loi SRU
 
 DIRECTION RÉGIONALE ET INTERDÉPARTEMENTALE DE L'HÉBERGEMENT ET DU LOGEMENT (Drihl)
 
-• Directrice régionale
+- Directrice régionale
 
-• Directrice régionale adjointe
+- Directrice régionale adjointe
 
-• Chef du service du développement et de l'amélioration de l'offre de logement et
-
-d'hébergement
+- Chef du service du développement et de l'amélioration de l'offre de logement et d'hébergement
 
 ###### DÉPLACEMENT DANS LES ALPES MARITIMES
 
-• Mme Dominique Estrosi-Sassone, sénatrice des Alpes-Maritimes, adjointe au maire de
+- Mme Dominique Estrosi-Sassone, sénatrice des Alpes-Maritimes, adjointe au maire de
 
 Nice et conseillère métropolitaine déléguée de la métropole Nice Côte d’Azur
 
 ###### - Préfecture
 
-• Préfet des Alpes-Maritimes
+- Préfet des Alpes-Maritimes
 
-• Secrétaire générale sous-préfète de Grasse
+- Secrétaire générale sous-préfète de Grasse
 
-• Sous-Préfet de Nice-Montagne
+- Sous-Préfet de Nice-Montagne
 
 ###### - Services de la DDTM
 
-• Service Habitat et Renouvellement Urbain
+- Service Habitat et Renouvellement Urbain
 
-• Service d’Appui Territorial
+- Service d’Appui Territorial
 
-• Service Aménagement Urbanisme Paysage
+- Service Aménagement Urbanisme Paysage
 
 ###### - Autres organismes
 
-• EPA Plaine du Var
+- EPA Plaine du Var
 
-• EPF PACA
+- EPF PACA
 
-• Dreal PACA
+- Dreal PACA
 
-• Côte d’Azur Habitat
+- Côte d’Azur Habitat
 
-• OPH Cannes
+- OPH Cannes
 
-• CDC Habitat
+- CDC Habitat
 
-• Habitat 06
+- Habitat 06
 
-• Grand Delta
+- Grand Delta
 
 ###### - EPCI et communes
 
-• Métropole Nice Côte d’Azur (MNCA) et ville de Nice
+- Métropole Nice Côte d’Azur (MNCA) et ville de Nice
 
-• Communauté d’Agglomération Sophia Antipolis (CASA) et ville d’Antibes
+- Communauté d’Agglomération Sophia Antipolis (CASA) et ville d’Antibes
 
-• Communauté d’Agglomération Cannes Pays de Lérins (CACPL) et ville de Cannes
+- Communauté d’Agglomération Cannes Pays de Lérins (CACPL) et ville de Cannes
 
-• Communauté d’Agglomération du Pays de Grasse (CAPG) et ville de Grasse
+- Communauté d’Agglomération du Pays de Grasse (CAPG) et ville de Grasse
 
-• Commune de Mandelieu
+- Commune de Mandelieu
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
@@ -1994,61 +1980,61 @@ Commune Le Cannet
 
 ###### DÉPLACEMENT DANS LES HAUTS-DE-SEINE
 
-• Préfet des Hauts-de-Seine
+- Préfet des Hauts-de-Seine
 
-• Directrice de l’unité territoriale de la Drihl
+- Directrice de l’unité territoriale de la Drihl
 
-• Direction de la citoyenneté et de la légalité
+- Direction de la citoyenneté et de la légalité
 
 ###### DÉPLACEMENT DANS LE VAL-DE-MARNE
 
 ###### - Préfecture et services déconcentrés
 
-• Préfet du Val-de-Marne
+- Préfet du Val-de-Marne
 
-• Adjointe chef de bureau mixité sociale et suivi des bailleurs
+- Adjointe chef de bureau mixité sociale et suivi des bailleurs
 
-• Directrice de l’UD Drihl 94
+- Directrice de l’UD Drihl 94
 
-• Directeur de l’UD DRIEA 94
+- Directeur de l’UD DRIEA 94
 
-• DDFiP 94
+- DDFiP 94
 
 ###### - Autres organismes
 
-• Valophis (bailleur social)
+- Valophis (bailleur social)
 
-• Immobilière 3F (bailleur social)
+- Immobilière 3F (bailleur social)
 
-• EPFIF
+- EPFIF
 
 ###### - EPCI et communes
 
-• EPT 10
+- EPT 10
 
-• Commune de Nogent-sur-Marne
+- Commune de Nogent-sur-Marne
 
-• Commune de Marolles-en-Brie
+- Commune de Marolles-en-Brie
 
-• Commune du Perreux-sur-Marne
+- Commune du Perreux-sur-Marne
 
-• Commune de Vincennes
+- Commune de Vincennes
 
 ###### DÉPLACEMENT DANS LE NORD
 
 ###### - Préfecture et DDTM
 
-• Préfet de région, préfet du Nord
+- Préfet de région, préfet du Nord
 
-• Préfet délégué à l’égalité des chances
+- Préfet délégué à l’égalité des chances
 
-• Secrétaire générale
+- Secrétaire générale
 
-• DDTM
+- DDTM
 
-• Responsable du service habitat
+- Responsable du service habitat
 
-• Responsable politique locale de l’habitat au service habitat
+- Responsable politique locale de l’habitat au service habitat
 
 <!-- p. 91 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
@@ -2059,39 +2045,39 @@ ANNEXES
 
 ###### - Bailleurs sociaux
 
-• Vilogia
+- Vilogia
 
-• SRCJ
+- SRCJ
 
-• Notre logis
+- Notre logis
 
-• Partenord habitat
+- Partenord habitat
 
-• EH-Habitat du Nord
+- EH-Habitat du Nord
 
 ###### - EPCI et communes
 
-• Métropole Européenne de Lille
+- Métropole Européenne de Lille
 
-• Commune de Bondues
+- Commune de Bondues
 
-• Commune de Lambersart
+- Commune de Lambersart
 
 ###### RÉGION NOUVELLE AQUITAINE
 
 ###### - Charente-Maritime
 
-• Préfet de la Charente-Maritime
+- Préfet de la Charente-Maritime
 
-• Direction départementale des territoires et de la mer
+- Direction départementale des territoires et de la mer
 
-• Représentants des bailleurs
+- Représentants des bailleurs
 
-• Représentants des intercommunalités
+- Représentants des intercommunalités
 
-• Maire de Saujon
+- Maire de Saujon
 
-• Maire de Châtelaillon
+- Maire de Châtelaillon
 
 ###### - Grand Poitiers
 
@@ -2101,11 +2087,11 @@ Délégué du président pour l’urbanisme et l’aménagement de l'espace -Com
 
 - Métropole de Lyon
 
-• Chef du service du développement et du renouvellement de l’offre et de l’habitat
+- Chef du service du développement et du renouvellement de l’offre et de l’habitat
 
-• Maire de Millery
+- Maire de Millery
 
-• Maire de Sainte Foy-lès-Lyon
+- Maire de Sainte Foy-lès-Lyon
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->

@@ -353,29 +353,19 @@ Ces crédits sont généralement imputés sur les programmes qui portent de la m
 
 Les subventions attribuées en 2018 par le ministère couvrent l'ensemble de ses missions, dont, principalement :
 
-• l'économie et le développement durable des entreprises agricoles et forestières : actions en faveur du
+- l'économie et le développement durable des entreprises agricoles et forestières : actions en faveur du développement local et des dynamiques territoriales ; de recherche et d'innovation pour l'adaptation au changement climatique, l'amélioration de la compétitivité de la filière et l'introduction de nouveaux produits adaptés aux marchés de la construction et de l'ameublement ;
 
-développement local et des dynamiques territoriales ; de recherche et d'innovation pour l'adaptation au changement climatique, l'amélioration de la compétitivité de la filière et l'introduction de nouveaux produits adaptés aux marchés de la construction et de l'ameublement ;
+- la sécurité et la qualité sanitaires de l'alimentation : actions de normalisation, d'amélioration de la traçabilité, de veille sanitaire et de promotion d'une alimentation de qualité ;
 
-• la sécurité et la qualité sanitaires de l'alimentation : actions de normalisation, d'amélioration de la traçabilité,
-
-de veille sanitaire et de promotion d'une alimentation de qualité ;
-
-• l'enseignement technique et supérieur : subventions aux établissements d'enseignement agricole privés et aux
-
-organismes de formation d'enseignants.
+- l'enseignement technique et supérieur : subventions aux établissements d'enseignement agricole privés et aux organismes de formation d'enseignants.
 
 Ces subventions couvrent aussi :
 
-• la recherche appliquée et l'innovation en agriculture : subventions de programmes annuels et d'actions
+- la recherche appliquée et l'innovation en agriculture : subventions de programmes annuels et d'actions sélectionnées par appel à projets ;
 
-sélectionnées par appel à projets ;
+- l'action sociale du ministère : subventions à l'ASMA et aux différentes associations de gestion de restaurants inter-administratifs ; aux Académies d'agriculture de France et vétérinaire de France ;
 
-• l'action sociale du ministère : subventions à l'ASMA et aux différentes associations de gestion de restaurants
-
-inter-administratifs ; aux Académies d'agriculture de France et vétérinaire de France ;
-
-• aux organisations syndicales, à l'association des membres du mérite agricole, au Réseau d'Information
+- aux organisations syndicales, à l'association des membres du mérite agricole, au Réseau d'Information
 
 Comptable Agricole.
 
@@ -414,17 +404,11 @@ Le programme 144 « Environnement et prospective de la politique de défense » 
 
 Cette action est menée :
 
-• Par une politique d’aide à la publication sous la forme de subventions dans le domaine de la stratégie et des
+- Par une politique d’aide à la publication sous la forme de subventions dans le domaine de la stratégie et des questions internationales, dans le but d’accroître le rayonnement de la pensée stratégique française.
 
-questions internationales, dans le but d’accroître le rayonnement de la pensée stratégique française.
+- Par une politique de soutien par subvention des actions en faveur des PME-PMI stratégiques pour la défense, lancées notamment dans le cadre de partenariats avec les organisations professionnelles, les acteurs locaux du développement économique ou des associations représentatives de PME technologiques.
 
-• Par une politique de soutien par subvention des actions en faveur des PME-PMI stratégiques pour la défense,
-
-lancées notamment dans le cadre de partenariats avec les organisations professionnelles, les acteurs locaux du développement économique ou des associations représentatives de PME technologiques.
-
-• Par une politique de soutien, au moyen de subventions d’études à des fondations reconnues d’utilité publique,
-
-pour des travaux portant sur l’entretien de la pensée stratégique de défense dans le domaine de l’armement, des technologies et de la base industrielle et technologique de défense (BITD).
+- Par une politique de soutien, au moyen de subventions d’études à des fondations reconnues d’utilité publique, pour des travaux portant sur l’entretien de la pensée stratégique de défense dans le domaine de l’armement, des technologies et de la base industrielle et technologique de défense (BITD).
 
 En 2018, 42 subventions ont été versées pour un montant total de 3,6 M€.
 
@@ -457,21 +441,13 @@ C’est notamment pour cette raison que la circulaire portant sur les orientatio
 
 Dans le cadre de la gestion des crédits d’intervention « spécifiques », regroupés sur le programme 147, et pour faciliter l’octroi de subvention, un nouveau portail des aides Dauphin a été mis en ligne dès la campagne 2019, avec 4 objectifs :
 
-• simplifier le dépôt des 40 000 demandes annuelles de subvention par les 11 000 porteurs de projets : dépôt
+- simplifier le dépôt des 40 000 demandes annuelles de subvention par les 11 000 porteurs de projets : dépôt unique dématérialisé du dossier ;
 
-unique dématérialisé du dossier ;
+- simplifier le suivi de la vie du dossier de demande de subvention : les allers-retours entre les 11 000 porteurs et le chef de projet, jusqu’à sa finalisation, la notification de l’état d’avancement du dossier ;
 
-• simplifier le suivi de la vie du dossier de demande de subvention : les allers-retours entre les 11 000 porteurs
+- co-instruire et dématérialiser le tour de table financier (avec un accès immédiat à l’ensemble des dossiers déposés grâce à un moteur de recherche performant) ;
 
-et le chef de projet, jusqu’à sa finalisation, la notification de l’état d’avancement du dossier ;
-
-• co-instruire et dématérialiser le tour de table financier (avec un accès immédiat à l’ensemble des dossiers
-
-déposés grâce à un moteur de recherche performant) ;
-
-• sécuriser la programmation d’un projet par les financeurs (visibilité, transparence, gestion efficiente des fonds
-
-publics, traçabilité).
+- sécuriser la programmation d’un projet par les financeurs (visibilité, transparence, gestion efficiente des fonds publics, traçabilité).
 
 Ce portail Dauphin est un espace usagers pour chaque porteur de projet et un espace agents dédié aux services déconcentrés de l’État, collectivités territoriales, caisses d’allocations familiales, etc. Cet outil propose un module de co-instruction et de programmation partagée avec l’ensemble des financeurs des contrats de ville.
 
@@ -531,13 +507,13 @@ Les subventions versées à des associations concourant à des actions de soutie
 
 Les associations nationales (et, par extension, les réseaux associatifs qu’elles constituent avec les associations locales qui leur sont respectivement affiliées) peuvent être réparties en quatre groupes, selon leur origine ou leur spécialisation :
 
-• 2 associations purement consuméristes : l’Union Fédérale des Consommateurs - Que Choisir (UFC Que Choisir), organisée autour d’un solide réseau associatif et de son magazine Que Choisir, qui publie des tests et essais comparatifs sur les produits. Egalement très active, la Confédération de la Consommation, du logement et du cadre de vie (CLCV) défend des orientations voisines.
+- 2 associations purement consuméristes : l’Union Fédérale des Consommateurs - Que Choisir (UFC Que Choisir), organisée autour d’un solide réseau associatif et de son magazine Que Choisir, qui publie des tests et essais comparatifs sur les produits. Egalement très active, la Confédération de la Consommation, du logement et du cadre de vie (CLCV) défend des orientations voisines.
 
-• 6 associations appartenant au mouvement familial : Familles Rurales (FR), Familles de France (FF), la Confédération nationale des associations familiales catholiques (CNAFC), la Confédération syndicale des familles (CSF) et le Conseil national des associations familiales laïques (CNAFAL). Ces 5 associations aux sensibilités variées sont regroupées dans l’Union nationale des associations familiales (UNAF), qui bénéficie également de l’agrément en tant qu’association de consommateurs, du fait d’une disposition législative.
+- 6 associations appartenant au mouvement familial : Familles Rurales (FR), Familles de France (FF), la Confédération nationale des associations familiales catholiques (CNAFC), la Confédération syndicale des familles (CSF) et le Conseil national des associations familiales laïques (CNAFAL). Ces 5 associations aux sensibilités variées sont regroupées dans l’Union nationale des associations familiales (UNAF), qui bénéficie également de l’agrément en tant qu’association de consommateurs, du fait d’une disposition législative.
 
-• 3 associations adossées à des syndicats de salariés : l’Association Force Ouvrière Consommateurs (AFOC), l’Association pour l’information et la défense des consommateurs salariés de la CGT (INDECOSA) et l’Association de défense, d’éducation et d’information du consommateur (ADEIC, liée à l’UNSA).
+- 3 associations adossées à des syndicats de salariés : l’Association Force Ouvrière Consommateurs (AFOC), l’Association pour l’information et la défense des consommateurs salariés de la CGT (INDECOSA) et l’Association de défense, d’éducation et d’information du consommateur (ADEIC, liée à l’UNSA).
 
-• 4 associations spécialisées : la Fédération nationale des associations d’usagers des transports (FNAUT), la Confédération nationale du logement (CNL), la Confédération générale du logement (CGL) et l’Association Léo Lagrange pour la défense des consommateurs (ALLDC), spécialisée, pour sa part, dans le domaine de l’éducation du jeune consommateur.
+- 4 associations spécialisées : la Fédération nationale des associations d’usagers des transports (FNAUT), la Confédération nationale du logement (CNL), la Confédération générale du logement (CGL) et l’Association Léo Lagrange pour la défense des consommateurs (ALLDC), spécialisée, pour sa part, dans le domaine de l’éducation du jeune consommateur.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Effort financier de l’État en faveur des associations POLITIQUES MINISTÉRIELLES DE SUBVENTIONNEMENT PLF 2020 -->
@@ -652,19 +628,13 @@ Parallèlement, les contextes socio-économiques des Outre-mer accentuent certai
 
 Le programme 304 subventionne des associations et fédérations œuvrant dans les domaines suivants :
 
-• Développement d’expérimentations innovantes, favorisant l’inclusion sociale, financière ou numérique des
+- Développement d’expérimentations innovantes, favorisant l’inclusion sociale, financière ou numérique des personnes en situation de précarité ;
 
-personnes en situation de précarité ;
+- Dispositif d’aide alimentaire pour faire face aux situations d’insécurité alimentaire, elles-mêmes liées à des situations de pauvreté ou d’exclusion sociale ;
 
-• Dispositif d’aide alimentaire pour faire face aux situations d’insécurité alimentaire, elles-mêmes liées à des
+- Qualification des professionnels du travail social qui interviennent auprès des personnes en situation de fragilité ;
 
-situations de pauvreté ou d’exclusion sociale ;
-
-• Qualification des professionnels du travail social qui interviennent auprès des personnes en situation de
-
-fragilité ;
-
-• Protection des enfants, des jeunes et des familles vulnérables.
+- Protection des enfants, des jeunes et des familles vulnérables.
 
 En 2018, la DGCS à subventionné 65 associations ou fédérations pour un montant total de 18,7 M€.
 

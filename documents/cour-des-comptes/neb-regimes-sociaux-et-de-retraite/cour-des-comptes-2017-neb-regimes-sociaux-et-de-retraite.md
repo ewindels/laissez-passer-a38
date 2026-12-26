@@ -63,7 +63,7 @@ errata: []
 
 ###### Opérateur :
 
-###### • ENIM
+###### ENIM
 
 #### Les principales observations sur l’exécution
 

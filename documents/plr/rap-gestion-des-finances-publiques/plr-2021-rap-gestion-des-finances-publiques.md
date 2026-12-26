@@ -743,7 +743,7 @@ Concernant la lutte contre la fraude fiscale, la part des contrôles ciblés ave
 
 Enfin, si l'importance de l’activité législative à laquelle la DGFiP a dû continuer à faire face en 2021 ne lui a pas permis d’atteindre la prévision de 75 % des instructions fiscales publiées dans les six mois après l’entrée en vigueur du texte appliqué, une amélioration de près de trois points est néanmoins enregistrée (61,1 % contre 58,2%).
 
-##### • Renforcer la qualité de service au profit des usagers et des partenaires
+- Renforcer la qualité de service au profit des usagers et des partenaires
 
 Le nouveau réseau de proximité (NRP) des Finances publiques vise à renforcer la présence de la DGFiP dans les territoires tout en modernisant l’organisation de ses services. La démarche, inédite, partenariale et pluriannuelle engagée en 2019 comprend un volet commun à tous les départements, visant notamment l’accompagnement et la proximité pour les particuliers et le conseil pour les élus. Fin 2021, la DGFiP assure une présence de proximité dans plus de 2 670 communes et 445 conseillers aux décideurs locaux (CDL) ont pris leurs fonctions. En complément, plus de 12 000 buralistes (soit quasiment un buraliste sur deux en France) répartis dans l’ensemble des départements ont été agréés au paiement de proximité.
 
@@ -772,7 +772,7 @@ En matière de politique immobilière de l’État, la Direction de l'immobilier
 
 Par ailleurs, à la faveur d'une dématérialisation des échanges qui s'est intensifiée à la fois dans la sphère de l'État et dans celle du secteur public local, les délais de paiement des dépenses ont été maintenus à des niveaux très satisfaisants.
 
-##### • Maîtriser les coûts de gestion au profit d'une efficience accrue
+- Maîtriser les coûts de gestion au profit d'une efficience accrue
 
 Le taux d’intervention sur l’impôt se dégrade légèrement (+0,03 point), consécutivement à la diminution des recettes de TVA brute (-10 %) durant la crise sanitaire et à la suppression progressive de la taxe d’habitation. En revanche, les taux d’intervention sur la dépense publique et d’évolution de la productivité globale s’améliorent, à la faveur d’une diminution des coûts de gestion de la DGFiP (-2,3 %) et de la reprise d’activité (+5,17 % de hausse des charges).
 
@@ -2534,11 +2534,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 385 564 169 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5528,11 +5524,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 83 211 365 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7901,11 +7893,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 135 951 922 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

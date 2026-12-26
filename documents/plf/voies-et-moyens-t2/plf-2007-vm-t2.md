@@ -51,7 +51,11 @@ Le contrôle fiscal 243
 <!-- p. 5 -->
 <!-- entete-page: P.L.F. 2007 Voies et Moyens II 7 -->
 
-En application de l'article 32 de la loi de finances pour 1980, les dépenses fiscales sont publiées chaque année dans le fascicule budgétaire des « Voies et moyens » annexé au projet de loi de finances. Ce document destiné au Parlement et à l'ensemble des citoyens indique la nature et le coût des dispositions dérogatoires en matière fiscale qui impliquent un coût pour le budget de l'Etat. Le présent fascicule recense les dépenses fiscales et comporte : ♦ une présentation générale ; ♦ une liste des dépenses fiscales par nature d'impôt ; ♦ un regroupement synthétique des dépenses fiscales :
+En application de l'article 32 de la loi de finances pour 1980, les dépenses fiscales sont publiées chaque année dans le fascicule budgétaire des « Voies et moyens » annexé au projet de loi de finances. Ce document destiné au Parlement et à l'ensemble des citoyens indique la nature et le coût des dispositions dérogatoires en matière fiscale qui impliquent un coût pour le budget de l'Etat. Le présent fascicule recense les dépenses fiscales et comporte :
+
+- une présentation générale ;
+- une liste des dépenses fiscales par nature d'impôt ;
+- un regroupement synthétique des dépenses fiscales :
 
 - par mission et programme concernés ;
 
@@ -12526,14 +12530,23 @@ Exonération du gaz naturel utilisé pour le chauffage des immeubles à usage pr
 
 _____________
 
-L'article 66 de la loi de finances pour 1976 prévoit que les résultats du contrôle fiscal seront publiés en annexe du fascicule des voies et moyens. Comme les années précédentes, le bilan de l'action menée par les services en 2005 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement : ♦ des résultats des opérations de contrôle ; ♦ du recouvrement des impositions émises ; ♦ des poursuites pénales ; ♦ des plaintes pour escroquerie fiscale ; ♦ des procédures d’opposition à fonction.
+L'article 66 de la loi de finances pour 1976 prévoit que les résultats du contrôle fiscal seront publiés en annexe du fascicule des voies et moyens. Comme les années précédentes, le bilan de l'action menée par les services en 2005 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement :
+
+- des résultats des opérations de contrôle ;
+- du recouvrement des impositions émises ;
+- des poursuites pénales ;
+- des plaintes pour escroquerie fiscale ;
+- des procédures d’opposition à fonction.
 
 <!-- p. 244 -->
 <!-- entete-page: P.L.F. 2007 246 -->
 
 ## I. Résultats des opérations de contrôle.
 
-Le tableau ci-après fait apparaître les résultats obtenus en matière de contrôle fiscal depuis 2001. Il est précisé que : ♦ les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ; ♦ les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
+Le tableau ci-après fait apparaître les résultats obtenus en matière de contrôle fiscal depuis 2001. Il est précisé que :
+
+- les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
+- les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
 #### 1. Résultats du contrôle fiscal en droits nets
 
@@ -12654,36 +12667,36 @@ Le tableau suivant présente la répartition des rappels d'impôts de 2005 en fo
 | Par tranche de rappels (droits nets) | Directions des services fiscaux › nombre | Directions des services fiscaux › montant | DIRCOFI › nombre | DIRCOFI › montant | Directions nationales › nombre | Directions nationales › montant | Total › nombre | Total › montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -1 103 |  | -586 |  | -34 |  | -1 721 |
-| › ♦ De 0 € à 1 500 € |  | 1 300 |  | 342 |  | 12 |  | 1 654 |
-| › ♦ De 1 500 € à 7 500 € |  | 14 666 |  | 3 603 |  | 224 |  | 18 493 |
-| › ♦ De 7 500 € à 30 000 € |  | 73 112 |  | 16 348 |  | 1 240 |  | 90 699 |
-| › ♦ De 30 000 € à 75 000 € |  | 105 285 |  | 24 461 |  | 3 781 |  | 133 528 |
-| › ♦ Supérieur à 75 000 € |  | 283 703 |  | 155 931 |  | 148 900 |  | 588 533 |
+| › Inférieur à zéro (1) |  | -1 103 |  | -586 |  | -34 |  | -1 721 |
+| › De 0 € à 1 500 € |  | 1 300 |  | 342 |  | 12 |  | 1 654 |
+| › De 1 500 € à 7 500 € |  | 14 666 |  | 3 603 |  | 224 |  | 18 493 |
+| › De 7 500 € à 30 000 € |  | 73 112 |  | 16 348 |  | 1 240 |  | 90 699 |
+| › De 30 000 € à 75 000 € |  | 105 285 |  | 24 461 |  | 3 781 |  | 133 528 |
+| › Supérieur à 75 000 € |  | 283 703 |  | 155 931 |  | 148 900 |  | 588 533 |
 | Total |  | 476 964 |  | 200 100 |  | 154 123 |  | 831 186 |
 | Impôt sur les sociétés : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -2 435 |  | -15 749 |  | -9 723 |  | -27 906 |
-| › ♦ De 0 € à 7 500 € |  | 10 900 |  | 6 056 |  | 121 |  | 17 077 |
-| › ♦ De 7 500 € à 30 000 € |  | 41 195 |  | 32 030 |  | 1 251 |  | 74 476 |
-| › ♦ De 30 000 € à 75 000 € |  | 63 540 |  | 57 294 |  | 4 548 |  | 125 381 |
-| › ♦ De 75 000 € à 150 000 € |  | 60 094 |  | 65 142 |  | 9 427 |  | 134 663 |
-| › ♦ Supérieur à 150 000 € |  | 118 132 |  | 432 319 |  | 1 821 275 |  | 2 371 726 |
+| › Inférieur à zéro (1) |  | -2 435 |  | -15 749 |  | -9 723 |  | -27 906 |
+| › De 0 € à 7 500 € |  | 10 900 |  | 6 056 |  | 121 |  | 17 077 |
+| › De 7 500 € à 30 000 € |  | 41 195 |  | 32 030 |  | 1 251 |  | 74 476 |
+| › De 30 000 € à 75 000 € |  | 63 540 |  | 57 294 |  | 4 548 |  | 125 381 |
+| › De 75 000 € à 150 000 € |  | 60 094 |  | 65 142 |  | 9 427 |  | 134 663 |
+| › Supérieur à 150 000 € |  | 118 132 |  | 432 319 |  | 1 821 275 |  | 2 371 726 |
 | Total |  | 291 427 |  | 577 092 |  | 1 826 898 |  | 2 695 417 |
 | Taxe sur la valeur ajoutée : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -718 |  | -456 |  | -12 |  | -1 186 |
-| › ♦ De 0 € à 7 500 € |  | 20 424 |  | 7 099 |  | 403 |  | 27 925 |
-| › ♦ De 7 500 € à 30 000 € |  | 138 246 |  | 43 826 |  | 1 948 |  | 184 019 |
-| › ♦ De 30 000 € à 75 000 € |  | 200 333 |  | 87 844 |  | 3 578 |  | 291 755 |
-| › ♦ De 75 000 € à 100 000 € |  | 62 633 |  | 37 008 |  | 3 010 |  | 102 652 |
-| › ♦ Supérieur à 100 000 € |  | 402 859 |  | 654 542 |  | 567 889 |  | 1 625 290 |
+| › Inférieur à zéro (1) |  | -718 |  | -456 |  | -12 |  | -1 186 |
+| › De 0 € à 7 500 € |  | 20 424 |  | 7 099 |  | 403 |  | 27 925 |
+| › De 7 500 € à 30 000 € |  | 138 246 |  | 43 826 |  | 1 948 |  | 184 019 |
+| › De 30 000 € à 75 000 € |  | 200 333 |  | 87 844 |  | 3 578 |  | 291 755 |
+| › De 75 000 € à 100 000 € |  | 62 633 |  | 37 008 |  | 3 010 |  | 102 652 |
+| › Supérieur à 100 000 € |  | 402 859 |  | 654 542 |  | 567 889 |  | 1 625 290 |
 | Total |  | 823 776 |  | 829 863 |  | 576 816 |  | 2 230 454 |
 | Total (2) : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) | 112 | -554 | 33 | -1 309 | 17 | -2 708 | 162 | -4 571 |
-| › ♦ De 0 € à 7 500 € | 10 820 | 21 851 | 3 785 | 5 875 | 557 | 482 | 15 162 | 28 209 |
-| › ♦ De 7 500 € à 30 000 € | 10 574 | 182 361 | 3 422 | 60 607 | 159 | 2 603 | 14 155 | 245 572 |
-| › ♦ De 30 000 € à 75 000 € | 7 325 | 348 197 | 3 405 | 168 505 | 214 | 10 868 | 10 944 | 527 569 |
-| › ♦ De 75 000 € à 150 000 € | 3 095 | 322 808 | 2 260 | 241 012 | 207 | 22 946 | 5 562 | 586 766 |
-| › ♦ Supérieur à 150 000 € | 2 361 | 893 346 | 2 888 | 1 638 479 | 992 | 2 940 853 | 6 241 | 5 472 678 |
+| › Inférieur à zéro (1) | 112 | -554 | 33 | -1 309 | 17 | -2 708 | 162 | -4 571 |
+| › De 0 € à 7 500 € | 10 820 | 21 851 | 3 785 | 5 875 | 557 | 482 | 15 162 | 28 209 |
+| › De 7 500 € à 30 000 € | 10 574 | 182 361 | 3 422 | 60 607 | 159 | 2 603 | 14 155 | 245 572 |
+| › De 30 000 € à 75 000 € | 7 325 | 348 197 | 3 405 | 168 505 | 214 | 10 868 | 10 944 | 527 569 |
+| › De 75 000 € à 150 000 € | 3 095 | 322 808 | 2 260 | 241 012 | 207 | 22 946 | 5 562 | 586 766 |
+| › Supérieur à 150 000 € | 2 361 | 893 346 | 2 888 | 1 638 479 | 992 | 2 940 853 | 6 241 | 5 472 678 |
 | Total | 34 287 | 1 768 009 | 15 793 | 2 113 169 | 2 146 | 2 975 045 | 52 226 | 6 856 222 |
 <!-- /tableau -->
 
@@ -12866,16 +12879,16 @@ Ensemble des émissions effectuées au cours des années antérieures (2001-2003
 |  | Impôt sur le revenu › Situation au 31/12/04 | Impôt sur le revenu › Situation au 31/12/05 | Impôt sur les sociétés › Situation au 31/12/04 | Impôt sur les sociétés › Situation au 31/12/05 | Total › Situation au 31/12/04 | Total › Situation au 31/12/05 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| ♦ Emissions | 3 922 | 3 922 | 7 014 | 7 014 | 10 936 | 10 936 |
-| ♦ Majorations et frais de poursuites | 296 | 296 | 405 | 405 | 701 | 701 |
+| Emissions | 3 922 | 3 922 | 7 014 | 7 014 | 10 936 | 10 936 |
+| Majorations et frais de poursuites | 296 | 296 | 405 | 405 | 701 | 701 |
 | Total A | 4 218 | 4 218 | 7 419 | 7 419 | 11 637 | 11 637 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| ♦ en % | 33,07 | 28,78 | 20,16 | 14,96 | 24,84 | 19 97 |
-| ♦ en montant (en millions €) | 1 395 | 1 214 | 1 496 | 1 110 | 2 891 | 2 324 |
+| en % | 33,07 | 28,78 | 20,16 | 14,96 | 24,84 | 19 97 |
+| en montant (en millions €) | 1 395 | 1 214 | 1 496 | 1 110 | 2 891 | 2 324 |
 | Total B |  |  |  |  |  |  |
 | › C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › ♦ Paiements effectifs | 1 151 | 1 215 | 3 252 | 3 332 | 4 403 | 4 547 |
-| › ♦ Dégrèvements et admissions en non-valeur | 895 | 1 249 | 2 218 | 2 740 | 3 113 | 3 989 |
+| › Paiements effectifs | 1 151 | 1 215 | 3 252 | 3 332 | 4 403 | 4 547 |
+| › Dégrèvements et admissions en non-valeur | 895 | 1 249 | 2 218 | 2 740 | 3 113 | 3 989 |
 | Total C | 2 046 | 2 464 | 5 470 | 6 072 | 7 516 | 8 536 |
 | D. Restes à recouvrer (en millions €) | 2 172 | 1 754 | 1 949 | 1 347 | 4 121 | 3 101 |
 | E. Taux de recouvrement brut (C/A) [%]... | 48,51 | 58,42 | 73,73 | 81,84 | 64,59 | 73,35 |
@@ -12884,16 +12897,27 @@ Ensemble des émissions effectuées au cours des années antérieures (2001-2003
 
 #### Taux de recouvrement constatés au 31 décembre 2005 sur les années 2001 à 2003.
 
-Au cours de l'année 2005, le taux de recouvrement brut sur les émissions des années antérieures (2001 à 2003) a progressé par rapport à l'année 2004 : ♦ de 9,91 points pour l'impôt sur le revenu (58,42 % contre 48,51 %) , ♦ de 8,11 points pour l'impôt sur les sociétés (81,84 % contre 73,73 %) , ♦ de 8,77 points globalement (73,35 % contre 64,59 %).
+Au cours de l'année 2005, le taux de recouvrement brut sur les émissions des années antérieures (2001 à 2003) a progressé par rapport à l'année 2004 :
+
+- de 9,91 points pour l'impôt sur le revenu (58,42 % contre 48,51 %) ,
+- de 8,11 points pour l'impôt sur les sociétés (81,84 % contre 73,73 %) ,
+- de 8,77 points globalement (73,35 % contre 64,59 %).
 
 <!-- p. 252 -->
 <!-- entete-page: P.L.F. 2007 254 -->
 
-Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à 2004 : ♦ de 9,55 points pour l’impôt sur le revenu (82,02 % contre 72,48 %), ♦ de 3,89 point pour l’impôt sur les sociétés (96,24 % contre 92,35 %), ♦ de 5,72 points globalement (91,66 % contre 85,94 %) Le montant des paiements effectifs au 31 décembre 2005 progresse de 144 M€ par rapport à celui observé au 31 décembre 2004.
+Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à 2004 :
+
+- de 9,55 points pour l’impôt sur le revenu (82,02 % contre 72,48 %),
+- de 3,89 point pour l’impôt sur les sociétés (96,24 % contre 92,35 %),
+- de 5,72 points globalement (91,66 % contre 85,94 %) Le montant des paiements effectifs au 31 décembre 2005 progresse de 144 M€ par rapport à celui observé au 31 décembre 2004.
 
 #### Réclamations suspensives de paiement, redressements et liquidations judiciaires.
 
-La fraction des émissions en suspension légale de poursuites représente environ au 31 décembre 2005 : ♦ 29 % des prises en charge pour l'impôt sur le revenu ; ♦ 15 % pour l'impôt sur les sociétés. Ces impositions pour lesquelles le recouvrement est légalement suspendu s’élèvent à  2 324 M€ et représentent près de 75 % du total des restes à recouvrer.
+La fraction des émissions en suspension légale de poursuites représente environ au 31 décembre 2005 :
+
+- 29 % des prises en charge pour l'impôt sur le revenu ;
+- 15 % pour l'impôt sur les sociétés. Ces impositions pour lesquelles le recouvrement est légalement suspendu s’élèvent à 2 324 M€ et représentent près de 75 % du total des restes à recouvrer.
 
 #### Situation des restes à recouvrer sur les émissions de 2001 à 2003 au 31 décembre 2005 :
 
@@ -12905,15 +12929,18 @@ Situation des restes à recouvrer sur les émissions de 2001 à 2003 au 31 déce
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 79,95 | 58,42 | 86,93 | 81,84 | 83,46 | 73,35 |
 | C. Cotes restant à solder | 20,05 | 41,58 | 13,07 | 18,16 | 16,54 | 26,65 |
-| ♦ Réclamations suspensives | 42,95 | 64,71 | 39,29 | 54,12 | 41,50 | 60,11 |
-| ♦ Productions aux redressements et liquidations judiciaires | 5,95 | 4,45 | 30,10 | 28,29 | 15,54 | 14,80 |
-| ♦ Admissions en non-valeur | 1,82 | 1,60 | 1,66 | 1,04 | 1,75 | 1,35 |
-| ♦ Dégrèvements en instance | 0,60 | 0,29 | 0,49 | 0,37 | 0,56 | 0,32 |
-| ♦ Moratoires imposés | 0,84 | 0,74 | 0,56 | 0,45 | 0,73 | 0,61 |
-| ♦ Poursuites et délais en cours | 47,84 | 28,22 | 27,90 | 15,74 | 39,92 | 22,80 |
+| Réclamations suspensives | 42,95 | 64,71 | 39,29 | 54,12 | 41,50 | 60,11 |
+| Productions aux redressements et liquidations judiciaires | 5,95 | 4,45 | 30,10 | 28,29 | 15,54 | 14,80 |
+| Admissions en non-valeur | 1,82 | 1,60 | 1,66 | 1,04 | 1,75 | 1,35 |
+| Dégrèvements en instance | 0,60 | 0,29 | 0,49 | 0,37 | 0,56 | 0,32 |
+| Moratoires imposés | 0,84 | 0,74 | 0,56 | 0,45 | 0,73 | 0,61 |
+| Poursuites et délais en cours | 47,84 | 28,22 | 27,90 | 15,74 | 39,92 | 22,80 |
 <!-- /tableau -->
 
-Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre : ♦ pour l'impôt sur le revenu 41,5 % des cotes, en montant, restent à recouvrer, ce qui représente 20 % du nombre des émissions ; ♦ pour l'impôt sur les sociétés 18 % des cotes, en montant, restent à recouvrer ce qui représente 13 % du nombre des émissions.
+Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre :
+
+- pour l'impôt sur le revenu 41,5 % des cotes, en montant, restent à recouvrer, ce qui représente 20 % du nombre des émissions ;
+- pour l'impôt sur les sociétés 18 % des cotes, en montant, restent à recouvrer ce qui représente 13 % du nombre des émissions.
 
 <!-- p. 253 -->
 <!-- entete-page: P.L.F. 2007 Voies et Moyens II 255 -->
@@ -12928,16 +12955,16 @@ Les émissions de 2004
 |  | Impôt sur le revenu › Situation au 31/12/04 | Impôt sur le revenu › Situation au 31/12/05 | Impôt sur les sociétés › Situation au 31/12/04 | Impôt sur les sociétés › Situation au 31/12/05 | Total › Situation au 31/12/04 | Total › Situation au 31/12/05 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| ♦ Emissions | 1 457 | 1 457 | 1 528 | 1 528 | 2 985 | 2 985 |
-| ♦ Majorations et frais de poursuites | 87 | 97 | 101 | 106 | 188 | 203 |
+| Emissions | 1 457 | 1 457 | 1 528 | 1 528 | 2 985 | 2 985 |
+| Majorations et frais de poursuites | 87 | 97 | 101 | 106 | 188 | 203 |
 | Total A | 1 544 | 1 554 | 1 629 | 1 634 | 3 173 | 3 188 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| ♦ en % | 23,70 | 35,59 | 37,63 | 30,60 | 30,85 | 33,03 |
-| ♦ en montant (en millions €) | 366 | 553 | 613 | 500 | 979 | 1 053 |
+| en % | 23,70 | 35,59 | 37,63 | 30,60 | 30,85 | 33,03 |
+| en montant (en millions €) | 366 | 553 | 613 | 500 | 979 | 1 053 |
 | Total B | 366 | 553 | 613 | 500 | 979 | 1 053 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| ♦ Paiements effectifs (C1) | 186 | 309 | 365 | 423 | 551 | 732 |
-| ♦ Dégrèvements et admissions en non-valeur | 100 | 457 | 141 | 571 | 241 | 1 028 |
+| Paiements effectifs (C1) | 186 | 309 | 365 | 423 | 551 | 732 |
+| Dégrèvements et admissions en non-valeur | 100 | 457 | 141 | 571 | 241 | 1 028 |
 | dont dégrèvements (C2) | 75 | 169 | 85 | 246 | 160 | 415 |
 | Total C | 286 | 766 | 506 | 994 | 792 | 1 760 |
 | D. Taux de recouvrement brut (C/A) [%]... | 18,52 | 49,29 | 31,06 | 60,83 | 24,96 | 55,21 |
@@ -12961,16 +12988,16 @@ Les émissions de 2005.
 |  | Situation au 31/12/05 › Impôt sur le revenu * | Situation au 31/12/05 › Autres impôts d'Etat ** | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| ♦ Emissions | 1 391 | 155 | 1 546 |  |
-| ♦ Majorations et frais de poursuites | 78 | 4 | 82 |  |
+| Emissions | 1 391 | 155 | 1 546 |  |
+| Majorations et frais de poursuites | 78 | 4 | 82 |  |
 | Total A | 1 469 | 159 | 1 628 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| ♦ en % | 21,51 | 9,43 |  | 20,33 |
-| ♦ en montant (en millions €) | 316 | 15 | 331 |  |
+| en % | 21,51 | 9,43 |  | 20,33 |
+| en montant (en millions €) | 316 | 15 | 331 |  |
 | Total B | 316 | 15 | 331 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| ♦ Paiements effectifs (C1) | 208 | 88 | 296 | 80,65 |
-| ♦ Dégrèvements et admissions en non-valeur | 59 | 12 | 71 | 19,35 |
+| Paiements effectifs (C1) | 208 | 88 | 296 | 80,65 |
+| Dégrèvements et admissions en non-valeur | 59 | 12 | 71 | 19,35 |
 | dont dégrèvements (C2) | 39 | 12 | 51 |  |
 | Total C | 267 | 100 | 367 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%]... | 18,18 | 62,89 |  | 22,54 |
@@ -13145,11 +13172,11 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Condamnations prononcées | 1 188 | 1 135 | 1 058 | 1 125 | 1 172 | 1 230 | 1 271 |
 | dont condamnations définitives | 660 | 604 | 523 | 596 | 514 | 617 | 650 |
 | Peines de prison : |  |  |  |  |  |  |  |
-| ♦ avec sursis | 589 | 536 | 471 | 519 | 456 | 544 | 544 |
-| ♦ sans sursis | 59 | 37 | 37 | 33 | 31 | 41 | 71 |
+| avec sursis | 589 | 536 | 471 | 519 | 456 | 544 | 544 |
+| sans sursis | 59 | 37 | 37 | 33 | 31 | 41 | 71 |
 | Peines d'amendes : |  |  |  |  |  |  |  |
-| ♦ avec sursis | 9 | 7 | 7 | 15 | 8 | 16 | 20 |
-| ♦ sans sursis | 315 | 269 | 225 | 292 | 214 | 246 | 267 |
+| avec sursis | 9 | 7 | 7 | 15 | 8 | 16 | 20 |
+| sans sursis | 315 | 269 | 225 | 292 | 214 | 246 | 267 |
 | Interdiction d'exercer une profession commerciale ou libérale1. | 53 | 41 | 41 | 46 | 59 | 41 | 33 |
 <!-- /tableau -->
 
@@ -13180,12 +13207,12 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Nature des décisions | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- |
 | Condamnations prononcées | 67 | 35 | 60 | 51 |
-| ♦ dont condamnations définitives | 25 | 19 | 29 | 21 |
+| dont condamnations définitives | 25 | 19 | 29 | 21 |
 | Sanctions définitivement appliquées |  |  |  |  |
 | Peine d'emprisonnement | 11 | 11 | 17 | 9 |
-| ♦ dont ferme | 6 | 7 | 5 | 3 |
+| dont ferme | 6 | 7 | 5 | 3 |
 | Peine d'emprisonnement avec amende | 13 | 7 | 12 | 8 |
-| ♦ dont ferme | 4 | 4 | 9 | 4 |
+| dont ferme | 4 | 4 | 9 | 4 |
 | Amende | 1 | 1 | 0 | 1 |
 <!-- /tableau -->
 
@@ -13197,7 +13224,7 @@ Les montants des dommages et intérêts accordés à l'État depuis 2002 sont pr
 |  | Montants en millions € › 2002 | Montants en millions € › 2003 | Montants en millions € › 2004 | Montants en millions € › 2005 |
 | --- | --- | --- | --- | --- |
 | Dommages-intérêts accordés | 33,9 | 49,0 | 30,2 | 13,2 |
-| ♦ dont définitivement | 6,9 | 25,2 | 27,2 | 1,7 |
+| dont définitivement | 6,9 | 25,2 | 27,2 | 1,7 |
 <!-- /tableau -->
 
 ## V. Procédures d’opposition à fonction (1).

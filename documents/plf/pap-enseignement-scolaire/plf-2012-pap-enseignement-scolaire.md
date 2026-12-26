@@ -890,9 +890,7 @@ Source: MENJVA-DGESCO Champ : Enseignement public. France métropolitaine + DOM 
 
 - le taux de couverture des notifications d’affectation en CLIS (140 2.6) ;
 
-- le pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de formation
-
-(140 3.1). Enseignement à l’extérieur de l’école
+- le pourcentage de postes spécialisés en CLIS occupés par des enseignants spécialisés ou en cours de formation (140 3.1). Enseignement à l’extérieur de l’école
 
 La continuité du cursus scolaire d’élèves momentanément ou durablement éloignés de l’école doit être assurée en leur dispensant un enseignement, soit à domicile, soit dans un établissement sanitaire ou médico-éducatif. L’élève peut bénéficier de l’intervention d’un enseignant rémunéré en heures supplémentaires dans le cadre du service d’assistance pédagogique à domicile (SAPAD). L’élève peut aussi avoir besoin d’une prise en charge globale dans un établissement sanitaire ou médico-éducatif. Au sein de ces établissements, les enseignements sont assurés par des enseignants du premier degré, titulaires du CAPA-SH et affectés sur des postes attribués à l’établissement par l’inspecteur d'académie, directeur des services départementaux de l'éducation nationale.
 
@@ -2685,9 +2683,7 @@ Source : MEN-DEPP Champ : Public + privé. France métropolitaine jusqu’en 199
 
 - Décret n° 2010-100 relatif aux enseignements du second degré des voies générales et technologique, information et orientation (modification du code de l’éducation – partie réglementaire livre III), - Arrêtés du 27 janvier 2010 relatifs à l’organisation et aux horaires de la classe de seconde générale et technologique et au cycle terminal sanctionné par le baccalauréat général, - Arrêtés du 27 mai 2010 relatifs à l’organisation et aux horaires du cycle terminal sanctionné par les baccalauréats technologique STI2D, STL et STD2A, - Circulaire n° 2010-011 du 29 janvier 2010 sur le tutorat au lycée, - Circulaire n° 2010-013 du 29 janvier 2010 relative à l’accompagnement personnalisé au lycée d’enseignement général et technologique, - Circulaire n° 2010-010 du 29 janvier 2010 relative à la mise en place des stages de remise à niveau et des stages passerelles à compter de la rentrée 2010, - Circulaire n° 2011-021 du 18 février 2011 relative à la mise en réseau des lycées, - BO spécial n° 4 du 17 mars 2011 relatif aux programmes d’enseignement des nouvelles séries technologiques, - BO spécial n° 4 du 29 avril 2010 relatif aux enseignements d’exploration, - BO spécial n° 6 du 24 juin 2010 relatif à la réforme du lycée. Education prioritaire:
 
-- Arrêté du 21 juin 2011 fixant la liste des écoles, collèges, et lycées pour l’ambition, l’innovation et la réussite
-
-(ECLAIR),
+- Arrêté du 21 juin 2011 fixant la liste des écoles, collèges, et lycées pour l’ambition, l’innovation et la réussite (ECLAIR),
 
 <!-- p. 88 -->
 <!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
@@ -2994,9 +2990,7 @@ Source : MENJVA-DEPP Champ : Enseignement public, France métropolitaine + DOM P
 
 - accroître la part des bacheliers dans chaque génération ;
 
-- atteindre, dans un délai rapproché, 50 % d’une classe d’âge possédant un diplôme d’enseignement supérieur
-
-(42 % actuellement) ;
+- atteindre, dans un délai rapproché, 50 % d’une classe d’âge possédant un diplôme d’enseignement supérieur (42 % actuellement) ;
 
 - rééquilibrer les flux d’élèves notamment par l’augmentation du pourcentage d’élèves en filières scientifiques et technologiques industrielles et de la proportion de filles dans ces mêmes formations ;
 
@@ -7914,9 +7908,7 @@ L’enseignement y est organisé en deux cycles :
 
 - accroître la part des bacheliers dans chaque génération ;
 
-- atteindre, dans un délai rapproché, 50 % d’une classe d’âge possédant un diplôme d’enseignement supérieur
-
-(42 % actuellement) ;
+- atteindre, dans un délai rapproché, 50 % d’une classe d’âge possédant un diplôme d’enseignement supérieur (42 % actuellement) ;
 
 - rééquilibrer les flux d’élèves notamment par l’augmentation du pourcentage d’élèves en filières scientifiques et technologiques industrielles et de la proportion de filles dans ces mêmes formations ;
 
@@ -11618,9 +11610,7 @@ Ces subventions couvrent une partie des dépenses de rémunération et de foncti
 <!-- p. 344 -->
 <!-- entete-page: 344 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-- le Centre national de documentation pédagogique (CNDP) et les Centres régionaux de documentation pédagogique
-
-(CRDP). Leur dotation 2012 s’élève à 97 453 585 € en AE et en CP ;
+- le Centre national de documentation pédagogique (CNDP) et les Centres régionaux de documentation pédagogique (CRDP). Leur dotation 2012 s’élève à 97 453 585 € en AE et en CP ;
 
 - le Centre d’études et de recherches sur les qualifications (CEREQ). Sa dotation 2012 s’élève à 7 139 565 € en AE et en CP ;
 
@@ -12154,9 +12144,7 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Enfin, s’agissant de la subvention pour charges de service public, elle évolue globalement entre LFI 2011 et PLF 2012 de -0,15 M€. Cette diminution se décompose en :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État
-
-(-0,065 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État (-0,065 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
 
 - des mesures dites « techniques » (-0,084 M€) couvrant le financement de la revalorisation du CAS pensions et des transferts d’emplois liée à l’ajustement de la délégation de gestion d’emplois conclue entre le MENJVA et l’INSEE.
 
@@ -12305,9 +12293,7 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) voté Les subventions de l'État mentionnées dans le compte de résultat peuvent comprendre outre les subventions pour charges de service public, d'autres subventions plus ponctuelles. Au budget prévisionnel, une réserve de précaution est appliquée à la subvention pour charge de service public. La subvention pour charges de service public évolue globalement entre LFI 2011 et PLF 2012 de -0,156 M€. Cette diminution se décompose en :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État
-
-(-0,146 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État (-0,146 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
 
 - des mesures dites « techniques » (-0,010 M€) couvrant le financement de la revalorisation du CAS pensions et des transferts d’emplois liée à un transfert d’activités vers un autre opérateur de l’État (CNDP).
 
@@ -12414,9 +12400,7 @@ Cet effet d’aubaine conjoncturel ne se reproduit pas sur l’exercice 2011. Pa
 
 S’agissant de la subvention pour charges de service public, elle est stable entre LFI 2011 et PLF 2012. Cette stabilité est en réalité le résultat de deux effets en sens contraire :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État
-
-(-0,76 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État (-0,76 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
 
 - des mesures dites « techniques » (+0,76 M€) couvrant le financement de la revalorisation du CAS pensions et des transferts d’emplois.
 
@@ -12547,9 +12531,7 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Les subventions de l'État mentionnées dans le compte de résultat peuvent comprendre outre les subventions pour charges de service public, d'autres subventions plus ponctuelles. Au budget prévisionnel, une réserve de précaution est appliquée à la subvention pour charge de service public. La subvention pour charges de service public évolue globalement entre LFI 2011 et PLF 2012 de -0,057 M€. Cette diminution se décompose en :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État
-
-(-0,274 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État (-0,274 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
 
 - des mesures dites « techniques » (+0,217 M€) couvrant le financement de la revalorisation du CAS pensions.
 
@@ -12653,9 +12635,7 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) voté Les subventions de l'État mentionnées dans le compte de résultat peuvent comprendre outre les subventions pour charges de service public, d'autres subventions plus ponctuelles. Au budget prévisionnel, une réserve de précaution est appliquée à la subvention pour charge de service public. La subvention pour charges de service public évolue globalement entre LFI 2011 et PLF 2012 de +1,864 M€. Cette évolution se décompose en :
 
-- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État
-
-(-0,820 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
+- des mesures liées à l’effort de maîtrise des dépenses publiques auquel sont soumis les opérateurs de l’État (-0,820 M€) : une mesure de suppressions d’emplois (non remplacement d’un départ à la retraite sur deux), le retour catégoriel associé (50 % du montant des suppressions) et une mesure d’économie sur le fonctionnement ;
 
 - des mesures dites « techniques » (+2,684 M€) couvrant le financement de la revalorisation du CAS pensions et des transferts d’emplois liés principalement à la dissolution de l’Institut national de recherche pédagogique (INRP), le décret n° 2010-1650 du 28 décembre 2010 relatif au Centre national de documentation pédagogique (CNDP) ayant transféré les droits, obligations et biens afférents au Musée national de l’éducation, alors service de l’INRP, au CNDP à compter du 1er janvier 2011.
 
@@ -13327,9 +13307,7 @@ Mode de calcul : sont prises en compte les réponses des personnes diplômées l
 
 Explications des prévisions : les prévisions sont basées, au regard de la conjoncture économique, sur des objectifs de stabilité de l’insertion jusqu’en 2011, puis sur une reprise ensuite de + 0,5 point par an pour les Bacs professionnels et CAPA, et une augmentation plus importante pour les BTSA permettant de se rapprocher du niveau d’insertion qui préexistait. Les cibles 2013 ont été revues dans le PAP 2012 pour les BTSA (75 % au lieu de 79 % initialement) et les BEPA-CAPA (55,5 % au lieu de 52 % initialement) du fait des réalisations 2010. Il est à noter que les professionnels participant aux concertations pour l’écriture des référentiels de formation qui sont ainsi mieux adaptés au monde du travail et permettent une meilleure insertion professionnelle des diplômés. De plus, le pôle d’observation économique et statistique des DRAAF mène une analyse pour adapter le contenu des formations aux besoins de recrutement du bassin d’emploi. 2. Insertion longue (33 mois) Sources des données : l’enquête est effectuée auprès des diplômés de l’enseignement agricole par voie scolaire et par apprentissage. Les personnes sont interrogées sur leur situation au regard de l’emploi au 1er février de l’année n. L’enquête bénéficie du label d’intérêt général et de qualité statistique du CNIS. Les modalités d’enquête évoluent sur deux points à partir de 2010 :
 
-- les jeunes sont interrogés 33 mois après la sortie, et non plus 45 mois comme précédemment, ceci pour s’harmoniser avec l’enquête CEREQ à
-
-améliorer les relances et les taux de réponse.
+- les jeunes sont interrogés 33 mois après la sortie, et non plus 45 mois comme précédemment, ceci pour s’harmoniser avec l’enquête CEREQ à améliorer les relances et les taux de réponse.
 
 Ainsi, dans le tableau de présentation des indicateurs, pour une année donnée le taux d’insertion n’est renseigné que pour le diplôme enquêté cette année-là :
 
@@ -14041,9 +14019,7 @@ Le niveau de la dépense résulte du nombre d’élèves de l’enseignement tec
 
 - Primes : montants fixes versés aux élèves boursiers présentant des caractéristiques particulières durant leur parcours de formation. Il faut distinguer la prime d’équipement, la prime de qualification, la prime d’internat, la prime d’entrée en seconde, la prime d’entrée en première et la prime d’entrée en terminale.
 
-- Bourses au mérite : montant fixe versé aux élèves boursiers issus de 3 ème ayant obtenu une mention « Bien » ou « Très bien » au diplôme national du brevet ou aux élèves boursiers issus de 3
-
-ème dont le mérite est particulièrement reconnu, et s’engageant à poursuivre leur scolarité jusqu’au baccalauréat ou au brevet de technicien.
+- Bourses au mérite : montant fixe versé aux élèves boursiers issus de 3 ème ayant obtenu une mention « Bien » ou « Très bien » au diplôme national du brevet ou aux élèves boursiers issus de 3 ème dont le mérite est particulièrement reconnu, et s’engageant à poursuivre leur scolarité jusqu’au baccalauréat ou au brevet de technicien.
 
 - Aides particulières : elles regroupent le crédit complémentaire spécial et la remise de principe d’internat. Le crédit complémentaire spécial permet de répondre à des situations exceptionnelles qui n’ont pas, pour diverses raisons (nouveaux élèves, nouvelles situations familiales, cas particuliers), fait l’objet de décisions d’attribution de bourses au 1 er trimestre de l’année scolaire. La remise de principe d’internat est établie en fonction de la composition de la famille et consiste en une réduction, totale ou partielle, des frais d’internat lorsque plusieurs enfants de la même famille sont internes ou demi-pensionnaires durant l’année scolaire dans des établissements d’enseignement public.
 
@@ -14160,9 +14136,7 @@ Financement des actions de portée générale en matière d’apprentissage et d
 
 Ces actions financent :
 
-- l’accompagnement de la régionalisation du Centre de formation d’apprentis santé animale de la région PACA
-
-(0,1 M€) ;
+- l’accompagnement de la régionalisation du Centre de formation d’apprentis santé animale de la région PACA (0,1 M€) ;
 
 - l’appui au développement de l’apprentissage, de la pédagogie et de l’alternance ;
 

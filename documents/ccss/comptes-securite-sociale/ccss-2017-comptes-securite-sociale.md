@@ -548,7 +548,7 @@ Les recettes du régime général et du FSV devraient s’élever à 377 Md€ e
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 16 -->
 
 <!-- tableau id=p016-t054 pages=16 -->
-| Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) |
+| Tableau 7 ● Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2014-2018) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En milliards d'euros |  |  |  |  |  |  |  |
 |  | 2014 | 2015 % | 2016 certifié |  | 2016 PUMa | 2017 (t) % | 2018 (t) % |
@@ -1643,13 +1643,13 @@ En 2017, les dispositifs non compensés atteindraient 1,4 Md€ et ne représent
 
 ###### Les exonérations portent essentiellement sur les cotisations des branches maladie et vieillesse
 
-● 49% de l’ensemble des exonérations compensées portent sur la branche maladie. Après une augmentation de 0,9% en 2015, elles ont reculé de 2,9% en 2016, hors prise en compte de la compensation de la baisse du taux des exploitants agricoles.
+- 49% de l’ensemble des exonérations compensées portent sur la branche maladie. Après une augmentation de 0,9% en 2015, elles ont reculé de 2,9% en 2016, hors prise en compte de la compensation de la baisse du taux des exploitants agricoles.
 
-● Les exonérations compensées sur la branche vieillesse, qui représentent 40% des exonérations, ont légèrement reculé en 2016. Ce repli d’ensemble masque des évolutions différenciées selon les catégories d’allégements : à l’instar de la branche maladie, les exonérations sur les heures supplémentaires dans les petites entreprises et celles en faveur de certaines zones géographiques sont en baisse alors que les allégements en faveur de l’emploi à domicile sont en forte hausse.
+- Les exonérations compensées sur la branche vieillesse, qui représentent 40% des exonérations, ont légèrement reculé en 2016. Ce repli d’ensemble masque des évolutions différenciées selon les catégories d’allégements : à l’instar de la branche maladie, les exonérations sur les heures supplémentaires dans les petites entreprises et celles en faveur de certaines zones géographiques sont en baisse alors que les allégements en faveur de l’emploi à domicile sont en forte hausse.
 
-● Les cotisations compensées à la branche famille (14%) ont augmenté après avoir fortement baissé pendant deux années suite à la baisse du taux de cotisation famille. Elles sont reparties à la hausse (+3,9%) en 2016, portées par les mêmes dispositifs que les autres branches.
+- Les cotisations compensées à la branche famille (14%) ont augmenté après avoir fortement baissé pendant deux années suite à la baisse du taux de cotisation famille. Elles sont reparties à la hausse (+3,9%) en 2016, portées par les mêmes dispositifs que les autres branches.
 
-● Mise à part l’exonération de cotisations au titre des heures supplémentaires et les déductions forfaitaires en faveur de l’emploi à domicile à partir de 2016, la branche accidents du travail est très peu concernée par les exonérations prises en charge par l’Etat. Elles ont atteint 115 M€ en 2016 et ont été ralenties par la baisse du taux AT-MP.
+- Mise à part l’exonération de cotisations au titre des heures supplémentaires et les déductions forfaitaires en faveur de l’emploi à domicile à partir de 2016, la branche accidents du travail est très peu concernée par les exonérations prises en charge par l’Etat. Elles ont atteint 115 M€ en 2016 et ont été ralenties par la baisse du taux AT-MP.
 
 ##### 1.2 • Les cotisations
 
@@ -2104,7 +2104,7 @@ montants en milliards d’euros
 | Dont cotisations des salariés |  |  |  | du secteur privé |  |  |  |  |  |  |  |  |  | 161 |  | 1,5 |  |  |  |  |  |  |  |  | 162 | 1,2 |  |  |  | 162 |  | 167 | 3,0 |  |  | 173 | 3,4 |  |
 | CSg sur les revenus d'activité |  |  |  |  |  |  |  |  |  |  |  |  |  | 66 |  | 2,4 |  |  |  | 62% |  |  |  |  | 68 | 1,9 | 63% |  |  | 68 | 63% | 69 | 1,5 | 63% |  | 70,3 | 2,6 | 63% |
 | Dont CSG sur les salaires du secteur privé ource : DSS/SDEPF/6A |  |  |  |  |  |  |  |  |  |  |  |  |  | 41 |  | 3,3 |  |  |  |  |  |  |  |  | 43 | 3,6 |  |  |  | 43 |  | 43 | 1,8 |  |  | 45 | 3,0 |  |
-| Graphique | 1 | ● | Evolution |  |  |  |  |  |  |  | de l’emploi |  |  |  |  |  |  |  | et |  | de |  | la |  |  |  | Graphique 2 ● Masse |  |  |  |  |  | salariale et |  | encaissements |  |  |  |
+| Graphique | 1 | ● | Evolution |  |  |  |  |  |  |  | de l’emploi |  |  |  |  |  |  |  | et |  | de |  | la |  |  |  | - Graphique 2<br>- Masse |  |  |  |  |  | salariale et |  | encaissements |  |  |  |
 | masse salariale |  |  |  | du |  |  | secteur |  |  |  |  |  | privé |  |  |  |  |  |  |  |  |  |  |  |  |  | du secteur privé |  |  |  |  |  |  |  |  |  |  |  |
 | 4,00 3,50 3,00 2,50 2,00 1,50 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 8,0 7,0 6,0 5,0 4,0 3,0 |  |  |  |  |  |  |  |  |  |  |
 | › 1,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2,0 |  |  |  |  |  |  |  |  |  |  |
@@ -3371,7 +3371,7 @@ L’ensemble des indemnités journalières maternité et paternité ont représe
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 83 -->
 
 <!-- tableau id=p083-t054 pages=83 -->
-| Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) |
+| Tableau 1 ● Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) | - Tableau 1<br>- Décomposition des prestations hors ONDAM (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2014 | 2015 % | 2016 % certifié | 2016 | 2017(p) % | contrib | 2018(p) % |
 | PRESTATIONS SOCIALES HORS ONDAM | 15 813 | 16 094 1,8 | 16 212 0,7 | 16 866 | 17 282 2,5 2,5 |  | 17 335 0,3 |
@@ -3713,7 +3713,7 @@ Tableau 5 ● Les retraites anticipées pour carrières longues
 | Ensemble des régimes de base |  |  |  |  |  |  |
 | › Masses de pensions RACL en M€ | 4 929 | 10 | 5 590 13 | 6 274 | 12 | 6 225 -1 |
 | › Contribution de la RACL à l'évolution des DP ource : DSS/SDEPF/6A – régimes de retraite | 0,2 |  | 0,3 | 0,3 |  | -0,1 |
-| › phique 2 ● Flux total de départs au régime |  | Graphique 3 ● Flux de départs |  |  |  | en retraite |
+| › phique 2 ● Flux total de départs au régime |  | - Graphique 3<br>- Flux de départs |  |  |  | en retraite |
 | › éral |  | anticipée au régime général |  |  |  |  |
 <!-- /tableau -->
 
@@ -4001,39 +4001,25 @@ Par rapport au point haut de 2013 (10,3 Md€) illustré sur le graphique n°1 i
 
 L’évolution des dépenses de gestion au cours des exercices depuis 2013 reflète la mise en œuvre des orientations de gestion prévues par les COG, en particulier :
 
-• la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
+- la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-branche ;
+- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016 et enfin 1,7% en 2017;
 
-• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
-
-taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016 et enfin 1,7% en 2017;
-
-###### • l’encadrement des autres dépenses de fonctionnement courant, qui auront diminué de 15% sur la
-
-période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
+- l’encadrement des autres dépenses de fonctionnement courant, qui auront diminué de 15% sur la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
 
 Pour faire face à ces contraintes, le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
-• le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats
-
-de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
+- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
 ##### 2.8 • La gestion administrative
 
-• le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national d’appui
+- le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national d’appui à la production à la CNAF et PHARE « programme harmonisé d’aide au réseau » à la CNAMTS) ;
 
-à la production à la CNAF et PHARE « programme harmonisé d’aide au réseau » à la CNAMTS) ;
+- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager, permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèce de la branche maladie) ou le développement d’échanges de données.
 
-• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager,
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
-permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèce de la branche maladie) ou le développement d’échanges de données.
-
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
-
-en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
-
-###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
@@ -4041,15 +4027,11 @@ URSSAF ;
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 99 -->
 
-• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la LMDE
+- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la LMDE à la CNAM ;
 
-à la CNAM ;
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l’acquisition à la source des informations même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes de dépense des autres dépenses de fonctionnement (hors personnel) ;
 
-###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
-
-dématérialisation et l’acquisition à la source des informations même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes de dépense des autres dépenses de fonctionnement (hors personnel) ;
-
-• la rationalisation des achats constitue également un vecteur d’économie de gestion.
+- la rationalisation des achats constitue également un vecteur d’économie de gestion.
 
 ###### Tableau 1 ● Evolution 2015-2017 des dépenses de gestion du régime général (hors investissement)
 
@@ -5731,7 +5713,7 @@ Enfin, la généralisation progressive de la facturation individuelle directe à
 Encadré 1 • Méthodologie d’évaluation de la sous-déclaration Les dépenses supportées par la branche maladie qui auraient dû être imputées à la branche AT-MP sont estimées à travers la mesure de l’écart entre le nombre de cas théoriquement imputables à l’activité professionnelle et le nombre de cas effectivement reconnus par la branche. Le nombre de cas théoriques repose sur des données épidémiologiques. Il s’agit de données mesurant la prévalence d’une pathologie ou d’un sinistre (nombre de personnes atteintes d’une pathologie pour une période et une population donnée), ou bien leur incidence (nombre de nouveaux cas d’une pathologie pendant une période donnée dans une population donnée). A ces données est appliqué un coût moyen transversal ou longitudinal. Le coût transversal est estimé en rapportant l’ensemble des coûts des sinistres de l’année considérée au nombre de sinistres ayant engendré ces coûts la même année. Le coût longitudinal est obtenu en rapportant le coût des prestations de trois années de sinistres au nombre de sinistres ayant engendré ces coûts. Ces différents coûts associés aux pathologies étudiées sont transmis par la direction des risques professionnels de la CNAMTS pour l’asthme, les affections périarticulaires et celles du rachis lombaire, les dermatoses, la surdité et les BPCO. Jusqu’à la commission de 2014, l’évaluation du coût lié à la sous-déclaration des cancers professionnels reposait sur une méthodologie fondée sur l’actualisation du coût total des cancers en France issu d’une étude menée par l’institut national du cancer (INCA) en mars 2007. Pour la commission 2017, ce sont les données plus récentes de la cartographie des groupes de pathologies réalisée par la CNAMTS et présentée chaque année dans son rapport sur les charges et produits qui ont été utilisée. Elles permettent de déterminer un coût moyen qui, une fois multiplié par le nombre de cas d’origine professionnelle estimé, permet d’évaluer un coût global auquel on retranche le coût effectivement supporté par la branche AT-MP pour obtenir la fourchette du montant sous-déclaré.
 
 <!-- tableau id=p129-t299 pages=129 -->
-| Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 | Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 | Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 › Nombre de cas | Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 › Coût moyen | Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 | Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 › Coût total de la sous- |
+| Tableau 1 ● Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 | - Tableau 1<br>- Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 | - Tableau 1<br>- Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 › Nombre de cas | - Tableau 1<br>- Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 › Coût moyen | - Tableau 1<br>- Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 | - Tableau 1<br>- Évaluation de la sous-déclaration des accidents du travail et maladies professionnelles e 2017 › Coût total de la sous- |
 | --- | --- | --- | --- | --- | --- |
 | Pathologies professionnelles |  |  |  |  |  |
 |  |  | sous-déclarés | annuel |  | déclaration |
@@ -6038,7 +6020,7 @@ Les recettes assises sur les revenus du capital repartiraient à la hausse (+2,0
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2017 • 137 -->
 
 <!-- tableau id=p137-t054 pages=137 -->
-| Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | Tableau 4 ● Produits consolidés du régime général et du FSV (M€) |
+| Tableau 4 ● Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 4<br>- Produits consolidés du régime général et du FSV (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2015 % | 2016 % certifié | 2016 | 2017(p) % | 2018(p) % |  |
 | PRODUITS NETS | 338 447 1,8 | 342 917 1,3 | 364 954 | 377 000 3,3 | 385 830 2,3 |  |
@@ -6339,7 +6321,7 @@ en millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2015 % | 2016 % | 2017(p) % |  | 2018(p) % |  | • LescomptesdelabrancheAT-MP |
+|  | 2015 % | 2016 % | 2017(p) % |  | 2018(p) % |  | LescomptesdelabrancheAT-MP |
 | CHARGES NETTES | 11 858 1,8 | 11 800 -0,5 | 11 958 1,3 |  | 12 315 3,0 |  |  |
 | PRESTATIONS SOCIALES NETTES | 8 811 0,7 | 8 759 -0,6 | 8 889 1,5 |  | 9 144 2,9 |  |  |
 | Prestations ONDAM nettes | 3 847 3,5 | 3 868 0,6 | 4 029 4,2 |  | 4 266 5,9 |  |  |
@@ -7344,7 +7326,7 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2016
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |  |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |  |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |  |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |  |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |  |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● | régimes de base |
 | Banque de France | Personnel titulaire de la Banque de France |  | ● | ● |  |
 | Fonds commun des accidents du travail (FCAT) *** | Salariés des professions non agricoles |  | ● |  |  |
@@ -7363,8 +7345,8 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2016
 | Préfecture du haut-Rhin |  |  |  | ● |  |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |  |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |  |
-| Sous total autres régimes spéciaux | 18 régimes | 2 | 3 ● / 4 ○ | 11 | s |
-| Total régimes de base** d Note de lecture : Les tableaux reposent sur la notion de branche et non de risque Il en résulte notamment que le risque invalidité est | 35 régimes | 12 ● / 4 ○ | 10 ● / 5 ○ | 27 | e |
+| Sous total autres régimes spéciaux | 18 régimes | 2 | - 3<br>- / 4 ○ | 11 | s |
+| Total régimes de base** d Note de lecture : Les tableaux reposent sur la notion de branche et non de risque Il en résulte notamment que le risque invalidité est | 35 régimes | - 12<br>- / 4 ○ | - 10<br>- / 5 ○ | 27 | e |
 <!-- /tableau -->
 
 ##### 5.1 • Vue d’ensemble des régimes de base
@@ -9963,7 +9945,7 @@ Source : DSS/SDEPF/6A et RATP.
 <!-- tableau id=p229-t582 pages=229 -->
 Tableau 6 ● Taux de cotisation de la branche vieillesse
 
-| Taux de cotisations salariales dont hausse loi retraite de janvier 2014 dont hausse AGIRC-ARRCO dont hausse décrêt du 2 juillet 2012 | 2014 › 12,20% 0,15% 0,05% | 2015 › 12,30% 0,05% 0,05% | 2016 › 12,35% 0,05% | 2017 › 12,50% 0,05% 0,10% | 2018 › 12,55% 0,05% | 6.9 • Régime spécial des agents de la RATP |
+| Taux de cotisations salariales dont hausse loi retraite de janvier 2014 dont hausse AGIRC-ARRCO dont hausse décrêt du 2 juillet 2012 | 2014 › 12,20% 0,15% 0,05% | 2015 › 12,30% 0,05% 0,05% | 2016 › 12,35% 0,05% | 2017 › 12,50% 0,05% 0,10% | 2018 › 12,55% 0,05% | - 6.9<br>- Régime spécial des agents de la RATP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de cotisations patronales* | 18,39% | 18,56% | 19,0% | 18,97% | 18,92% |  |
 <!-- /tableau -->
@@ -11105,7 +11087,13 @@ En points
 
 Source : DSS/SDEPF/6A
 
-Encadré 2 ● Impacts des mesures affectant la CNAVPL Une série de mesures ont été prises entre 2012 et 2015 dans le but de rééquilibrer le régime. Elles consistent en plusieurs hausses de taux et élargissements d’assiette des cotisations. ● Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PSS), le taux de cotisation est passé de 8,63% à 9,75% en 2013, puis à 10,10% en 2014. ● Sur la tranche des revenus supérieurs au seuil de 85% du PSS, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014. ● A compter de 2015, le plafond de la première tranche est relevé à 100% du PSS et le plancher de la seconde abaissé à 0% du PSS. ● En 2016, le calendrier d’appel a été modifié, les cotisations sont désormais appelées sur la base du revenu N-1 et non plus N-2. Cela a conduit à comptabiliser une régularisation au titre de l’appel des cotisations N-2 et une autre au titre de l’appel des cotisations N-1. En 2017 ne demeure plus qu’une seule régularisation, au titre de l’appel des cotisations N-1. ● A partir de 2018, les nouveaux auto-entrepreneurs ne cotisent plus pour la vieillesse à la CNAVPL mais sont transférés au RSI.
+Encadré 2 ● Impacts des mesures affectant la CNAVPL Une série de mesures ont été prises entre 2012 et 2015 dans le but de rééquilibrer le régime. Elles consistent en plusieurs hausses de taux et élargissements d’assiette des cotisations.
+
+- Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PSS), le taux de cotisation est passé de 8,63% à 9,75% en 2013, puis à 10,10% en 2014.
+- Sur la tranche des revenus supérieurs au seuil de 85% du PSS, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014.
+- A compter de 2015, le plafond de la première tranche est relevé à 100% du PSS et le plancher de la seconde abaissé à 0% du PSS.
+- En 2016, le calendrier d’appel a été modifié, les cotisations sont désormais appelées sur la base du revenu N-1 et non plus N-2. Cela a conduit à comptabiliser une régularisation au titre de l’appel des cotisations N-2 et une autre au titre de l’appel des cotisations N-1. En 2017 ne demeure plus qu’une seule régularisation, au titre de l’appel des cotisations N-1.
+- A partir de 2018, les nouveaux auto-entrepreneurs ne cotisent plus pour la vieillesse à la CNAVPL mais sont transférés au RSI.
 
 ##### 6.14 • Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -11254,7 +11242,7 @@ en millions d’euros
 | Fonds commun des accidents du travail - FCAT * | 0 | 0 | 0 |  |  |
 | Régime d’indemnisation des sapeurs-pompiers volontaires - RISP | -1 | 0 | 0 | 0 |  |
 | Régime de retraites des personnels de la Comédie Française - CRRPCF | 0 | 0 | 0 | 0 |  |
-| Caisse de retraites des régies férroviares d'outre-mer - CRRFOM | 0 | 0 | 0 | 0 | 6.15 • Les autres régimes |
+| Caisse de retraites des régies férroviares d'outre-mer - CRRFOM | 0 | 0 | 0 | 0 | - 6.15<br>- Les autres régimes |
 | Caisse de prévoyance du port autonome de Bordeaux - CPPAB ** | 1 | 1 |  |  |  |
 | Rentes accidents du travail de la mairie de Paris - M-PARIS | 0 | 0 | 0 | 0 |  |
 | Rentes accidents de travail de l'assistance publique de Paris - A-PARIS | 0 | 0 | 0 | 0 |  |
@@ -11798,7 +11786,7 @@ Tableau 3 ● Passif (en M€)
 | › PASSIF FINANCIER | 173 103,1 | 181 570,0 | 181 569,4 | -8 466,9 |  |
 | Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 161 180,3 20 413,0 29 420,2 111 347,1 5 198,6 - 3 813,4 381,8 1 003,4 1 066,8 1 066,8 466,5 466,5 5 191,0 11,4 34,2 5 145,4 | 165 217,8 27 372,3 26 729,5 111 116,0 10 619,8 4 000,0 4 553,2 1 063,1 1 003,5 1 136,6 1 136,6 10,0 10,0 4 585,9 5,6 23,8 4 556,4 | 165 217,8 27 372,3 26 729,5 111 116,0 10 619,8 4 000,0 4 553,2 1 063,1 1 003,5 1 136,6 1 136,6 10,0 10,0 4 585,2 5,6 23,2 4 556,4 | -4 037,5 - 6 959,3 2 690,7 231,0 - 5 421,2 - 4 000,0 - 739,8 - 681,3 - 0,1 - 69,8 - 69,8 456,5 456,5 605,1 5,7 10,4 589,0 |  |
 | › PASSIF CIRCULANT | 54 923,3 | 54 944,0 | 54 745,8 | -20,7 |  |
-| Dettes à l'égard des bénéficiaires de prestations (yc CAP) Dettes à l'égard des cotisants (yc CAP) Dettes à l'égard de l'Etat, autres entités publiques et organismes de sécu. (yc CAP) Autres passifs (créditeurs divers, comptes d'attente et de régul.) (yc CAP) | 28 829,5 1 999,6 8 819,4 15 274,8 | 27 439,5 2 559,5 10 691,1 14 253,9 | 27 429,3 2 559,5 10 542,5 14 214,5 | 1 390,0 - 559,8 - 1 871,7 1 020,9 | 7.3 • La situation patrimoniale des organismes de sécurité sociale |
+| Dettes à l'égard des bénéficiaires de prestations (yc CAP) Dettes à l'égard des cotisants (yc CAP) Dettes à l'égard de l'Etat, autres entités publiques et organismes de sécu. (yc CAP) Autres passifs (créditeurs divers, comptes d'attente et de régul.) (yc CAP) | 28 829,5 1 999,6 8 819,4 15 274,8 | 27 439,5 2 559,5 10 691,1 14 253,9 | 27 429,3 2 559,5 10 542,5 14 214,5 | 1 390,0 - 559,8 - 1 871,7 1 020,9 | - 7.3<br>- La situation patrimoniale des organismes de sécurité sociale |
 | TOTAL DU PASSIF | 142 399,8 | 143 087,8 | 142 682,4 | -688,0 |  |
 <!-- /tableau -->
 
@@ -12024,7 +12012,11 @@ en millions d’euros
 
 Source : DSS/CADES
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant la part de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 16,8 Md€ pour l’année 2016, devraient atteindre 17,0 Md€ en 2017 (+1,7%).
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant la part de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 16,8 Md€ pour l’année 2016, devraient atteindre 17,0 Md€ en 2017 (+1,7%).
 
 ##### 7.5 • Les comptes de la CADES
 
@@ -13181,7 +13173,10 @@ Source:DSS/SDEPF/6A
 
 #### 8.6 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base. Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoute : ● la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ; ● la pension supplémentaires, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de la section des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
+Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base. Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoute :
+
+- la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ;
+- la pension supplémentaires, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de la section des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
 
 ###### Données générales ● CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 

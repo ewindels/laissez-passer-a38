@@ -636,7 +636,7 @@ D’autres outils complémentaires à cette nomencla-ture permettent également 
 
 ###### Concernant le classement de certains objets spécifiques :
 
-###### • Les parcs et jardins publics : leurs surfaces végétali-sées quel que soit le type de couvert (boisé ou her-bacé) pourront être considérées comme étant non artificialisées.
+- Les parcs et jardins publics : leurs surfaces végétali-sées quel que soit le type de couvert (boisé ou her-bacé) pourront être considérées comme étant non artificialisées.
 
 - Les panneaux photovoltaïques (PV) : les PV sup-portés par un bâtiment sont considérés comme ac-cessoire audit bâtiment et l’ensemble qui en résulte comme une surface artificialisée. Les PV posés au sol sont, par défaut, également considérés comme des surfaces artificialisées (surface herbacée à usage de production secondaire). Cependant, tel ne sera pas le cas si ces installations n’affectent pas durablement les fonctions écologiques du sol, son potentiel agro-nomique, et, dans l’hypothèse où le terrain est à voca-tion agricole, qu’elles ne sont pas incompatibles avec l’activité agricole. Pour ce faire, la pose des panneaux doit respecter les conditions fixées par le décret et son arrêté d’application, lequel fixe notamment des règles de hauteur et d’espacement pour la pose des modules, et organise un dispositif de remontée d’in-formations de l’emplacement et de l’état du sol pour les terrains concernés (voir fascicule "Mesure de la consommation effective d'ENAF").
 
@@ -656,7 +656,7 @@ D’autres outils complémentaires à cette nomencla-ture permettent également 
 
 ###### Délaissé routier (en rouge, figurent les surfaces artificialisées et en vert celles non artificialisées).
 
-###### • Les éoliennes ne seront pas détectées étant donné leur faible emprise au sol.
+- Les éoliennes ne seront pas détectées étant donné leur faible emprise au sol.
 
 - Les carrières et mines en exploitation : les surfaces exploitées et en activité des carrières et des mines sont considérées comme non artificialisées, car elles sont destinées à être renaturées après exploitation. Les bâtiments et les voies d’accès sont identifiés comme des surfaces artificialisées.
 

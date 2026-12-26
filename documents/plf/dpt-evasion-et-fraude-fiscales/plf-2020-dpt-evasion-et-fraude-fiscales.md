@@ -160,7 +160,7 @@ Dans un contexte de fraude complexe et croissante, la DGDDI a érigé la lutte c
 
 - la lutte contre les fraudes à l’importation et à l’exportation en matière de TVA, via le renforcement des contrôles du dédouanement. Le renforcement du contrôle du fret express et postal sera aussi consolidé en vue de répondre aux enjeux du développement du e-commerce. Ce renforcement accompagne les évolutions législatives de l’Union européenne devant entrer en vigueur en 2021 (mise en œuvre du paquet TVA e-commerce) ;
 
-### • la recherche des fausses déclarations en douane (espèce, valeur, origine), pour tenir compte des menaces pesant sur la perception des ressources propres traditionnelles et la fiscalité nationale.
+- la recherche des fausses déclarations en douane (espèce, valeur, origine), pour tenir compte des menaces pesant sur la perception des ressources propres traditionnelles et la fiscalité nationale.
 
 La DGDDI a notamment fait évoluer son système de ciblage informatisé de manière à renforcer ses capacités de ciblage de la sous-évaluation en douane des marchandises. Enfin, le développement de l’exploitation des sciences de la donnée (datamining, textmining…) doit permettre l’investissement de nouvelles méthodes d’analyse de risque et de ciblage
 
@@ -2192,12 +2192,12 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2014-2015
 | › 1. Majorations et frais de poursuites | 233 | 233 | 1 | 1 | 234 | 234 |
 | Total A | 3 149 | 3 149 | 114 | 114 | 3 263 | 3 263 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 28,73 | 27,43 | 0,22 | 0,33 | 27,73 | 26,49 |
-| › • en montant (en millions €) | 905 | 864 | 0 | 0 |  |  |
+| › en % | 28,73 | 27,43 | 0,22 | 0,33 | 27,73 | 26,49 |
+| › en montant (en millions €) | 905 | 864 | 0 | 0 |  |  |
 | Total B | 905 | 864 | 0 | 0 |  |  |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 909 | 991 | 17 | 19 | 926 | 1 010 |
-| › • Dégrèvements et admissions en non-valeur | 366 | 532 | 90 | 90 | 456 | 622 |
+| › Paiements effectifs | 909 | 991 | 17 | 19 | 926 | 1 010 |
+| › Dégrèvements et admissions en non-valeur | 366 | 532 | 90 | 90 | 456 | 622 |
 | Total C | 1 275 | 1 523 | 107 | 109 | 1 382 | 1 632 |
 | D. Restes à recouvrer (en millions €) | 1 874 | 1 626 | 7 | 5 | 1 881 | 1 631 |
 | E. Taux de recouvrement brut (C/A) [%] | 40,46 | 48,36 | 93,86 | 95,83 | 42,32 | 50,01 |
@@ -2245,12 +2245,12 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 64,46 | 48,36 | 90,56 | 95,83 | 64,76 | 50,01 |
 | C. Cotes restant à solder | 35,54 | 51,64 | 9,44 | 4,17 | 35,24 | 49,99 |
-| • Réclamations suspensives | 28,64 | 48,44 | 16,84 | 7,23 | 28,60 | 48,32 |
-| • Productions aux redressements et liquidations judiciaires | 7,28 | 4,68 | 5,26 | 0,63 | 7,27 | 4,66 |
-| • Admissions en non-valeur | 1,81 | 2,18 | 0 | 0 | 1,80 | 2,17 |
-| • Dégrèvements en instance | 0,18 | 0,04 | 0 | 0 | 0,18 | 0,04 |
-| • Moratoires imposés | 2,15 | 0,96 | 0 | 0 | 2,14 | 0,96 |
-| • Poursuites et délais en cours | 59,94 | 43,71 | 77,89 | 92,14 | 60,00 | 43,85 |
+| Réclamations suspensives | 28,64 | 48,44 | 16,84 | 7,23 | 28,60 | 48,32 |
+| Productions aux redressements et liquidations judiciaires | 7,28 | 4,68 | 5,26 | 0,63 | 7,27 | 4,66 |
+| Admissions en non-valeur | 1,81 | 2,18 | 0 | 0 | 1,80 | 2,17 |
+| Dégrèvements en instance | 0,18 | 0,04 | 0 | 0 | 0,18 | 0,04 |
+| Moratoires imposés | 2,15 | 0,96 | 0 | 0 | 2,14 | 0,96 |
+| Poursuites et délais en cours | 59,94 | 43,71 | 77,89 | 92,14 | 60,00 | 43,85 |
 <!-- /tableau -->
 
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu'en nombre. Pour l'impôt sur le revenu et les prélèvements sociaux, 51,6 % des cotes, en montant, restent à recouvrer, ce qui représente 35,5 % du nombre des émissions. Pour les autres impôts, 4,2 % des cotes, en montant, restent à recouvrer, ce qui représente 9,4 % du nombre des émissions.
@@ -2263,16 +2263,16 @@ LES ÉMISSIONS EFFECTUÉES au cours des années 2017 et 2018.
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2017 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2018 | Autres impôts d’État › Situation au 31/12/2017 | Autres impôts d’État › Situation au 31/12/2018 | Total › Situation au 31/12/2017 | Total › Situation au 31/12/2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 1 424 | 1 424 | 31 | 31 | 1 455 | 1 455 |
-| › • Majorations et frais de poursuites | 85 | 118 | 0 | 1 | 85 | 119 |
+| › Émissions | 1 424 | 1 424 | 31 | 31 | 1 455 | 1 455 |
+| › Majorations et frais de poursuites | 85 | 118 | 0 | 1 | 85 | 119 |
 | Total A | 1 509 | 1 542 | 31 | 32 | 1 540 | 1 574 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 17,49 | 28,46 | 1,45 | 1,84 | 17,17 | 27,93 |
-| › • en montant (en millions €) | 264 | 439 | 0 | 1 | 264 | 440 |
+| › en % | 17,49 | 28,46 | 1,45 | 1,84 | 17,17 | 27,93 |
+| › en montant (en millions €) | 264 | 439 | 0 | 1 | 264 | 440 |
 | Total B | 264 | 439 | 0 | 1 | 264 | 440 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 241 | 379 | 23 | 26 | 264 | 405 |
-| › • Dégrèvements et admissions en non-valeur | 29 | 138 | 0 | 1 | 29 | 139 |
+| › Paiements effectifs (C1) | 241 | 379 | 23 | 26 | 264 | 405 |
+| › Dégrèvements et admissions en non-valeur | 29 | 138 | 0 | 1 | 29 | 139 |
 | › dont dégrèvements (C2) | 28 | 91 | 0 | 1 | 28 | 92 |
 | Total C | 270 | 517 | 23 | 27 | 293 | 544 |
 | D. Taux de recouvrement brut (C/A) [%] | 17,90 | 33,65 | 76,61 | 84,75 | 19,08 | 34,57 |
@@ -2299,16 +2299,16 @@ En écartant les suspensions légales de paiements des émissions 2017, sur lesq
 |  | Situation au Impôt sur le revenu et prélèvements sociaux | 31/12/2018 Autres impôts d’État | Total Montant | En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › • Émissions | 1 549 | 10 | 1 559 |  |
-| › • Majorations et frais de poursuites | 94 | 0 | 94 |  |
+| › Émissions | 1 549 | 10 | 1 559 |  |
+| › Majorations et frais de poursuites | 94 | 0 | 94 |  |
 | Total A | 1 643 | 10 | 1 653 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 18,39 | 2,44 |  | 18,29 |
-| › • en montant (en millions €) | 302 | 0 | 302 |  |
+| › en % | 18,39 | 2,44 |  | 18,29 |
+| › en montant (en millions €) | 302 | 0 | 302 |  |
 | Total B | 302 | 0 | 302 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 304 | 6 | 310 | 89,95 |
-| › • Dégrèvements et admissions en non-valeur | 34 | 0 | 34 | 10,05 |
+| › Paiements effectifs (C1) | 304 | 6 | 310 | 89,95 |
+| › Dégrèvements et admissions en non-valeur | 34 | 0 | 34 | 10,05 |
 | › dont dégrèvements (C2) | 31 | 0 | 31 |  |
 | Total C | 338 | 6 | 344 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%] | 20,59 | 57,24 |  | 20,81 |

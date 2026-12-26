@@ -1025,9 +1025,7 @@ En effet en 2019, un groupe de travail visant à mettre en place un dispositif d
 
 En 2020, plusieurs temps de travail se sont tenus entre la direction des sports, le cabinet du ministre des comptes publics et la direction de la sécurité sociale. Ces différents temps de travail ont mis en évidence :
 
-- La nécessité préalable d’inscrire l’obligation de déclaration dans la loi
-
-(LFSS) ;
+- La nécessité préalable d’inscrire l’obligation de déclaration dans la loi (LFSS) ;
 
 - Le recours à une (ou plusieurs) plateforme d’intermédiation préalablement habilitée ou labellisée, sur la base d’un cahier des charges ;
 
@@ -1315,9 +1313,7 @@ Ces dépenses fiscales peuvent être réparties en deux catégories :
 
 Elles sont très concentrées, puisque quatre d’entre elles représentent près de 93% du total (2 758 M€) :
 
-- Réduction d’impôt au titre des dons, pour l’IR, estimée à 1 545 M€
-
-(5,2 millions de ménages bénéficiaires en 2019) ;
+- Réduction d’impôt au titre des dons, pour l’IR, estimée à 1 545 M€ (5,2 millions de ménages bénéficiaires en 2019) ;
 
 - Réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général, représentant 954 M€ en 2019 (817 M€ en 2018), montant reconduit en 2020 à ce stade (85 727 entreprises bénéficiaires en 2019 selon la DGFIP) ;
 

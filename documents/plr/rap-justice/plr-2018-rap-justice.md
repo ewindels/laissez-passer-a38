@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4846,9 +4852,7 @@ La maintenance, l’adaptation et la mise aux normes réglementaires du patrimoi
 
 - le financement des travaux liés à la requalification de quartiers actuels en structures d’accompagnement vers la sortie(3,7 M€ en AE et 1,3 M€ en CP) ;
 
-- la création des premiers quartiers de prise en charge de la radicalisation (QPR) et unités pour détenus violents
-
-(UDV), pour 0,7 M€ en AE et 0,9 M€ en CP.
+- la création des premiers quartiers de prise en charge de la radicalisation (QPR) et unités pour détenus violents (UDV), pour 0,7 M€ en AE et 0,9 M€ en CP.
 
 ### Les opérations conduites par l’Agence publique pour l’immobilier de la justice (APIJ)
 
@@ -7115,9 +7119,9 @@ Source des données :
 
 - pour les dépenses recouvrables de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
+- dépenses relatives à l’intervention des autres auxiliaires de justice : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
 
 Mode de calcul : rapport du montant des titres validés dans l’application CHORUS pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
 
@@ -8012,9 +8016,9 @@ Sur les 26 065 000 € d'AE et de CP ouverts en loi de finances initiale pour 20
 
 - 24 415 000 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
+- 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux de grande instance, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
 
-● 20 215 000 € pour : ○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ; ○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme » et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ; ○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
+- 20 215 000 € pour : ○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ; ○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme » et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ; ○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
 
 - 1 650 000 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national.
 
@@ -8053,9 +8057,11 @@ Progression observée sur
 
 La décomposition de dépenses pour les actions menées hors des BAV est la suivante :
 
-● 14 385 997€ (contre 13 322 999 € en 2017, soit une progression de 8,0 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale ; ● 2 216 466 € au titre de leur action en faveur des victimes d'acte de terrorisme : ○ 1 738 666 € (contre 1 566 747 € en 2017, soit une progression de 11,0 %) pour une prise en charge pluridisciplinaire et sur la durée de ces victimes, en particulier au sein des 4 espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris, de Nice, de Carcassonne et de Strasbourg ; ○ 477 800 € (contre 483 000 € en 2017, soit une diminution de 1,1 %) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ; ● 2 268 487 € au titre de leur action dans le cadre de dispositifs spécialisés : ○ 1 011 321 € (contre 1 009 232 € en 2017, soit une progression de 0,2 %) pour l'EVVI ; ○ 664 843 € (contre 399 743 € en 2017, soit une progression de 66,3 %) pour le suivi des victimes bénéficiant du dispositif TGD ; ○ 592 323 € (contre 557 580 € en 2017, soit une diminution de 6,2 %) pour les mesures de justice restaurative ;
+- 14 385 997€ (contre 13 322 999 € en 2017, soit une progression de 8,0 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale ;
+- 2 216 466 € au titre de leur action en faveur des victimes d'acte de terrorisme : ○ 1 738 666 € (contre 1 566 747 € en 2017, soit une progression de 11,0 %) pour une prise en charge pluridisciplinaire et sur la durée de ces victimes, en particulier au sein des 4 espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris, de Nice, de Carcassonne et de Strasbourg ; ○ 477 800 € (contre 483 000 € en 2017, soit une diminution de 1,1 %) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
+- 2 268 487 € au titre de leur action dans le cadre de dispositifs spécialisés : ○ 1 011 321 € (contre 1 009 232 € en 2017, soit une progression de 0,2 %) pour l'EVVI ; ○ 664 843 € (contre 399 743 € en 2017, soit une progression de 66,3 %) pour le suivi des victimes bénéficiant du dispositif TGD ; ○ 592 323 € (contre 557 580 € en 2017, soit une diminution de 6,2 %) pour les mesures de justice restaurative ;
 
-● 159 263 € pour la prise en charge des personnes sinistrées après le passage de l’ouragan IRMA, des personnes sinistrées par les inondations dans le département de l'Aude et des personnes touchées par des effondrements d'immeubles à Marseille ou par les évacuations qui ont suivi (en 2017, 238 558 € avaient été dépensés en faveur des personnes sinistrées par IRMA).
+- 159 263 € pour la prise en charge des personnes sinistrées après le passage de l’ouragan IRMA, des personnes sinistrées par les inondations dans le département de l'Aude et des personnes touchées par des effondrements d'immeubles à Marseille ou par les évacuations qui ont suivi (en 2017, 238 558 € avaient été dépensés en faveur des personnes sinistrées par IRMA).
 
 ### Soutien des fédérations et associations intervenant au niveau national et des actions de niveau national (2,09 M€)
 
@@ -8124,12 +8130,12 @@ Sur les 6 252 900 € en AE et en CP ouverts par la loi de finances initiale pou
 
 - 6 132 900 € en AE et CP pour financer le réseau d'associations locales couvrant le territoire national :
 
-● 2 852 900 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs. Cette somme inclut le financement de la deuxième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, qui est menée sur trois ans dans onze tribunaux de grande instance, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale.
+- 2 852 900 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs. Cette somme inclut le financement de la deuxième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, qui est menée sur trois ans dans onze tribunaux de grande instance, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale.
 
 <!-- p. 214 -->
 <!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-● 3 280 000 € pour les associations locales d'espaces de rencontre.
+- 3 280 000 € pour les associations locales d'espaces de rencontre.
 
 - 120 000 € en AE et CP pour le partenariat avec les fédérations et les associations nationales de médiation familiale ou d’espaces de rencontre.
 

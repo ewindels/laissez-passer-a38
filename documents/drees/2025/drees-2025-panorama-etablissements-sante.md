@@ -3108,9 +3108,9 @@ Le recueil d’informations médicalisé en psychiatrie (RIM-P), mis en place en
 
 - ambulatoire : consultation en centre médico-psychologique (CMP), centre d’accueil thérapeu­ tique à temps partiel (CATTP), visite à domicile, en établissement social ou médico-social, en éta­ blissement médico-éducatif ou de protection maternelle et infantile (PMI), en milieu scolaire ou en unité d’hospitalisation somatique (y compris le service des urgences). Ces dernières renvoient au cumul de deux modalités de lieux de prise en charge du RIM-P : d’une part les unités d’hos­ pitalisation de médecine, chirurgie, obstétrique et odontologie (MCO), de soins médicaux et de réadaptation (SMR) et les unités de soins de longue durée (USLD) ; d’autre part les unités d’accueil des urgences psychiatriques et la psychiatrie de liaison aux urgences.
 
-###### • à temps complet : hospitalisation à temps plein, hospitalisation à domicile, séjour thérapeu­ tique, accueil familial thérapeutique, appartement thérapeutique, centre de crise et centre de postcure.
+- à temps complet : hospitalisation à temps plein, hospitalisation à domicile, séjour thérapeu­ tique, accueil familial thérapeutique, appartement thérapeutique, centre de crise et centre de postcure.
 
-###### • à temps partiel : hospitalisation de jour, hospitalisation de nuit et atelier thérapeutique.
+- à temps partiel : hospitalisation de jour, hospitalisation de nuit et atelier thérapeutique.
 
 ###### > Durée moyenne d’hospitalisation : nombre de journées d’hospitalisation rapporté au nombre de patients hospitalisés.
 
@@ -6497,7 +6497,7 @@ Ces missions peuvent être réalisées, sans que cela constitue une obligation, 
 
 - des obligations dans le fonctionnement de l’établissement, afin d’en rendre la gestion plus transparente (transmission des comptes) et de prendre en compte la parole des usa­ gers (participation des usagers à la gouver­ nance de l’établissement) ;
 
-###### – des garanties contribuant à la qualité et à l’accessibilité des soins au niveau des territoires.
+- des garanties contribuant à la qualité et à l’accessibilité des soins au niveau des territoires.
 
 ###### Les groupements de coopération sanitaire
 
@@ -6527,7 +6527,7 @@ Les personnels intervenant dans les établissements publics sont en grande major
 
 - des personnels titulaires relevant, au titre de leurs fonctions universitaires, de la fonction publique d’État – professeurs des universités-praticiens hospitaliers (PU-PH) et maîtres de conférences des universités-praticiens hospitaliers (MCU-PH) –, qui sont des fonc­ tionnaires en leur qualité de personnels ensei­ gnants titulaires des universités ;
 
-###### – des praticiens hospitaliers universitaires (PHU), qui exercent leurs fonctions à titre temporaire ;
+- des praticiens hospitaliers universitaires (PHU), qui exercent leurs fonctions à titre temporaire ;
 
 - des personnels non titulaires – chefs de cli­ nique des universités-assistants des hôpitaux (CCU-AH) et assistants hospitaliers universi­ taires (AHU).
 
@@ -6680,11 +6680,11 @@ tion de la réponse du système de santé en cas de situation sanitaire exceptio
 
 - il fixe les objectifs quantitatifs et qualitatifs de l’offre de soins, précisés par activité de soins et par équipement de matériel lourd (EML), les créations et suppressions d’activités de soins et d’EML, et enfin les transforma­ tions, les regroupements et les coopérations entre les établissements de santé ;
 
-###### – il fixe les objectifs quantitatifs et qualitatifs de l’offre des établissements et services médico-sociaux, sur la base d’une évaluation des besoins ;
+- il fixe les objectifs quantitatifs et qualitatifs de l’offre des établissements et services médico-sociaux, sur la base d’une évaluation des besoins ;
 
 - il définit l’offre d’examens de biologie médi­ cale, en fonction des besoins de la population. Les objectifs quantitatifs de l’offre de soins sont définis sur la base des zones du SRS donnant lieu à la répartition des activités de soins et d’EML soumis à autorisation. Pour l’offre de biologie médicale, la répartition se fait sur la base des zones du schéma définies pour l’application aux laboratoires de biologie médicale des règles de territorialité. Ces deux zonages ne doivent pas être confondus avec les zones caractérisées par une offre de soins insuffisante ou particulière­ ment élevée, mentionnées à l’article L. 1434-4 du CSP, qui concernent les professionnels de santé de ville. Le PRS est soumis à concertation et consul­ tation auprès notamment des instances de démocratie sanitaire. En effet, cette démo­ cratie sanitaire vise à associer l’ensemble des représentants des acteurs de la santé, des représentants de l’État, des élus et des usagers au sein d’instances, pour élaborer et mettre en œuvre les politiques de santé. L’objectif de ces instances est de favoriser la concertation et le débat public, d’améliorer l’implication de tous et de promouvoir le respect des droits indivi­ duels et collectifs des usagers. Ces instances sont présentes à deux échelles :
 
-###### – à l’échelle régionale, via la conférence régio­ nale de la santé et de l’autonomie (CRSA) [article L. 1432-4 du CSP] ;
+- à l’échelle régionale, via la conférence régio­ nale de la santé et de l’autonomie (CRSA) [article L. 1432-4 du CSP] ;
 
 - à l’échelle territoriale, via les conseils territoriaux de santé (CTS) [articles L. 1434-10 et L. 1434-11 du CSP], installés par les ARS sur les territoires de démocratie sanitaire (TDS) qu’elles ont arrêtés à l’échelle infrarégionale.
 
@@ -6718,7 +6718,7 @@ Une évolution progressive des modalités de financement des établissements de
 
 urgences prend mieux en compte l’intensité des prises en charge au travers de forfaits selon l’âge du patient. Depuis 2023, les modalités de financement des SMR permettent également de mieux valoriser les moyens mobilisés pour les prises en charge spécialisées ;
 
-###### – des financements à l’activité basés sur des classifications revues ou améliorées (par exemple, prise en compte de la lourdeur pour les urgences, classification rénovée en SMR) ;
+- des financements à l’activité basés sur des classifications revues ou améliorées (par exemple, prise en compte de la lourdeur pour les urgences, classification rénovée en SMR) ;
 
 ###### Encadré 2 Le financement des établissements de santé en 2023 : la sécurisation modulée à l’activité remplace la garantie de financement introduite en 2020
 
@@ -6746,7 +6746,7 @@ Il conjugue une proportion de financement au montant de référence (à hauteur 
 
 - des financements ciblés pour soutenir l’in­ novation, la recherche, ainsi que les activités dites d’expertise ou de recours. Par ailleurs, le Ségur de la santé, intervenu en 2020, est venu massivement revaloriser et consolider les ressources des établissements en sus de ces engagements pluriannuels, avec en particulier la mobilisation de :
 
-###### – près de 6,9 milliards d’euros destinés aux revalorisations salariales et à la restauration de l’attractivité au bénéfice des professionnels opérant en établissements de santé ;
+- près de 6,9 milliards d’euros destinés aux revalorisations salariales et à la restauration de l’attractivité au bénéfice des professionnels opérant en établissements de santé ;
 
 - près de 19 milliards d’euros destinés à la consolidation financière et à la restauration des capacités des établissements à réaliser les investissements nécessaires sur les dix prochaines années.
 
@@ -6768,13 +6768,9 @@ désormais en trois compartiments, comprenant le financement à l’activité (T
 
 La réforme du financement pour les urgences Jusqu’au 31 décembre 2020, le financement des services d’urgence (SU) autorisés reposait principalement sur l’activité réalisée : il combi­ nait un financement forfaitaire, le forfait annuel urgences, calibré sur le nombre de passages de l’année précédente, avec un financement à l’activité associant un forfait « accueil et traite­ ment des urgences » (ATU) et une facturation des actes réalisés pour les passages non suivis d’une hospitalisation. Les passages suivis d’une hospitalisation, que ce soit dans une unité d’hospitalisation de courte durée (UHCD) ou dans une unité d’hospitalisation, faisaient l’ob­ jet d’une facturation T2A. Le service mobile d’urgence et de réanimation (SMUR) était pour sa part financé par des crédits de missions d’intérêt général (MIG) et par des facturations de tickets modérateurs aux patients ou à leur organisme complémentaire, en complément du financement opéré par l’Assurance maladie. Depuis 2021, les structures de médecine d’ur­ gence bénéficient d’un nouveau modèle de financement combiné. Ce modèle se compose :
 
-###### – d’une dotation populationnelle allouée aux régions sur la base de critères ayant un impact direct sur le recours aux services de médecine
+- d’une dotation populationnelle allouée aux régions sur la base de critères ayant un impact direct sur le recours aux services de médecine d’urgence et au SMUR : elle est donc dissociée de l’activité effectivement réalisée. Le directeur général de l’ARS fixe ensuite annuellement le montant alloué à chaque établissement, sous la forme d’une dotation socle déterminée en fonction de critères définis au niveau régional ;
 
-d’urgence et au SMUR : elle est donc dissociée de l’activité effectivement réalisée. Le directeur général de l’ARS fixe ensuite annuellement le montant alloué à chaque établissement, sous la forme d’une dotation socle déterminée en fonction de critères définis au niveau régional ;
-
-###### – d’un compartiment de financement à l’ac­ tivité qui vise à mieux prendre en compte l’intensité des prises en charge avec la mise en
-
-place de forfaits (urgentistes, imagerie, biolo­ gie, spécialistes) et suppléments dépendant notamment de l’âge du patient et de ses carac­ téristiques. Par ailleurs, un forfait patient unique pour les passages aux urgences non suivis d’une hospitalisation a été mis en place en 2022, en remplacement des tickets modérateurs, et constitue maintenant le reste à charge dû par les patients ou leur organisme complémentaire, en complément des financements couverts par l’Assurance maladie obligatoire (AMO) ;
+- d’un compartiment de financement à l’ac­ tivité qui vise à mieux prendre en compte l’intensité des prises en charge avec la mise en place de forfaits (urgentistes, imagerie, biolo­ gie, spécialistes) et suppléments dépendant notamment de l’âge du patient et de ses carac­ téristiques. Par ailleurs, un forfait patient unique pour les passages aux urgences non suivis d’une hospitalisation a été mis en place en 2022, en remplacement des tickets modérateurs, et constitue maintenant le reste à charge dû par les patients ou leur organisme complémentaire, en complément des financements couverts par l’Assurance maladie obligatoire (AMO) ;
 
 - d’un compartiment dédié à l’amélioration de la qualité et de l’organisation des prises en charge, qui représente environ 2 % du financement de la médecine d’urgence. En pratique, ce compartiment complète le modèle avec une valorisation de la progres­ sion observée de l’établissement de santé sur des indicateurs spécifiques permettant, par exemple, d’inciter à l’amélioration de l’ex­ haustivité et de la qualité des données d’ac­ tivité remontées par les services d’urgences. En parallèle, l’expérimentation du forfait de réo­ rientation a démarré en mai 2021. Il vise à orien­ ter vers une consultation de ville, les patients pour lesquels une prise en charge par le plateau technique de la structure des urgences n’est pas nécessaire. Cette expérimentation, d’une durée de deux ans, met en place une incitation finan­ cière pour les établissements de santé, dont l’objectif est de favoriser le lien ville-hôpital et d’apporter une réponse pertinente à la demande de soins de patients ne requérant pas une prise en charge de médecine d’urgence. 36 établissements expérimentateurs ont été sélectionnés, la liste de ces établissements ainsi que le cahier des charges de l’expérimentation ont été publiés par arrêté le 23 février 2021.
 
@@ -6794,7 +6790,7 @@ L’article 78 de la LFSS pour 2016 a introduit un nouveau modèle de financemen
 
 - une dotation populationnelle, répartie sur la base de critères démographiques et épi­ démiologiques ayant un impact direct sur le recours aux activités de SMR,
 
-###### – un financement à la qualité à travers le dis­ positif Ifaq adapté au champ des soins médi­ caux et de réadaptation.
+- un financement à la qualité à travers le dis­ positif Ifaq adapté au champ des soins médi­ caux et de réadaptation.
 
 ###### La réforme du financement des activités de psychiatrie
 
@@ -6804,7 +6800,7 @@ Jusqu’en 2021, les établissements publics et la majeure partie des établisse
 
 - une dotation à la file active pour valoriser l’ac­ tivité des établissements, vecteur majoritaire du modèle de financement pour les établis­ sements privés à but lucratif, répartie entre les établissements selon leur file active quantifiée à partir du nombre de journées, pour l’hospi­ talisation à temps plein ou à temps partiel, ou du nombre d’actes annuels, en ambulatoire, affectés à un patient sur une année civile ;
 
-###### – un compartiment d’activités spécifiques pour reconnaître et financer certaines activi­ tés à portée suprarégionale ;
+- un compartiment d’activités spécifiques pour reconnaître et financer certaines activi­ tés à portée suprarégionale ;
 
 <!-- p. 203 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
@@ -6910,15 +6906,13 @@ Ondam : objectif national des dépenses d’assurance maladie ; ODMCO : objectif
 
 santé », afin d’améliorer la lisibilité et le suivi des dépenses hospitalières. Le niveau de l’Ondam établissements de santé est voté chaque année par le Parlement, dans le cadre du vote de la LFSS. Ce nouveau sous-objectif unique évolue, en lien avec les modalités de financement des établissements. Ainsi en 2023, ce sous-objectif est composé de :
 
-###### – l’ODMCO (objectif national des dépenses de médecine, chirurgie, obstétrique et odontologie), qui recouvre l’ensemble des dépenses d’assurance maladie correspondant à la masse tarifaire MCO, incluant la T2A et les deux compartiments dotations MS et OSP, à
-
-celle de l’hospitalisation à domicile (HAD), aux forfaits annuels et aux dépenses de médica­ ments et de dispositifs médicaux inscrits sur la liste en sus ;
+- l’ODMCO (objectif national des dépenses de médecine, chirurgie, obstétrique et odontologie), qui recouvre l’ensemble des dépenses d’assurance maladie correspondant à la masse tarifaire MCO, incluant la T2A et les deux compartiments dotations MS et OSP, à celle de l’hospitalisation à domicile (HAD), aux forfaits annuels et aux dépenses de médica­ ments et de dispositifs médicaux inscrits sur la liste en sus ;
 
 - l’ODSMR (objectif national des dépenses de soins médicaux et de réadaptation), qui recouvre l’ensemble des dépenses de ces établissements, notamment la dotation populationnelle, la T2A et les Migac ;
 
 - l’Odam (objectif des dépenses d’assurance maladie), qui agrège les dépenses des établis­ sements de MCO et de psychiatrie sous DAF, ainsi que celles des USLD ;
 
-###### – l’ODPSY en psychiatrie.
+- l’ODPSY en psychiatrie.
 
 ###### Tableau 2 Les dépenses hospitalières dans l’Ondam depuis 2009
 
@@ -6957,7 +6951,7 @@ L’Ondam établissements de santé voté initiale­ ment au titre de l’année
 
 ###### Au sein d’un autre sous-objectif spécifique de l’Ondam, sont également à signaler :
 
-###### – le Fonds de modernisation pour l’investisse­ ment en santé (FMIS), qui contribue au finan­ cement de l’investissement hospitalier ;
+- le Fonds de modernisation pour l’investisse­ ment en santé (FMIS), qui contribue au finan­ cement de l’investissement hospitalier ;
 
 - Le Fonds d’intervention régional (FIR), qui contribue également, entre autres, au finan­ cement des dépenses des établissements de santé pour des activités bien identifiées et
 

@@ -966,7 +966,7 @@ DÉPENSES D’INTERVENTION
 
 Les interventions financées par cette action sont les suivantes :
 
-#### • La veille sociale : 51 000 000 € (AE = CP)
+#### La veille sociale : 51 000 000 € (AE = CP)
 
 La veille sociale recouvre les missions remplies par les plates-formes de veille sociale : nover sans abri « 115 », SAMU sociaux et autres équipes mobiles, accueils de jour et services d’accueil et d’orientation (SAO). La veille sociale permet de réaliser le premier contact et le premier accueil des personnes sans abri, de leur procurer des aides matérielles (douche, vestiaire, restauration...) et une orientation vers un hébergement. La dotation pour 2010 prévoit le financement :
 
@@ -981,7 +981,7 @@ La veille sociale recouvre les missions remplies par les plates-formes de veille
 
 - des équipes d'écoutants « 115 » : 17 138 400 €. Par ailleurs, ces structures bénéficient d’un cofinancement apporté par les collectivités territoriales. En 2010, le financement du fonctionnement de la mise en place du Groupement opérationnel de coordination de l’hébergement d’urgence (GOCHU) en Île-de-France est poursuivi. Ce dispositif rassemble les principales structures impliquées dans l’hébergement d’urgence (SAMU social, FNARS, associations gestionnaires du « 115 » et de centres d’accueil) avec comme objectif la mise en place d’un système d’information partagé du « 115 », permettant de mutualiser la gestion de l’offre d’hébergement. Le financement s’élève à 6 M€ dont une partie est déjà intégrée à travers le financement des structures évoquées supra.
 
-#### • L’hébergement d’urgence : 214 000 000 € (AE =CP)
+#### L’hébergement d’urgence : 214 000 000 € (AE =CP)
 
 En 2009 ont été financées, 12 142 places d’hébergement d’urgence, 4 281 places de stabilisation, 11 555 places d’hôtels, 5 349 places hivernales (hiver 2008-2009) et 56 places de résidences hôtelières à vocation sociale. La politique engagée depuis trois ans vise à sortir d’une logique centrée essentiellement sur l’urgence, pour privilégier l’accueil des personnes sans domicile dans des structures permettant leur réinsertion. La dotation 2010 prévoit :
 
@@ -993,11 +993,11 @@ En 2009 ont été financées, 12 142 places d’hébergement d’urgence, 4 281 
 
 - le financement de 5 431 nuits d'hôtel (32 537 121 €). Le renforcement en 2010 du dispositif d’intermédiation locative permettra la limitation du recours aux nuitées d’hôtels. Il convient de noter que ces financements ne couvrent pas la totalité des coûts, puisqu’une partie de ces places (7 282 au 30 juin 2009) bénéficient également de l’ALT.
 
-#### • Les centres d’hébergement et de réinsertion sociale : 615 600 000 € (AE = CP)
+- Les centres d’hébergement et de réinsertion sociale : 615 600 000 € (AE = CP)
 
 Les CHRS sont des établissements sociaux au sens du code de l’action sociale et des familles. Ils permettent l’accueil, l’hébergement et l’insertion des personnes en très grande difficulté. Les crédits 2010 s’élèvent à 615 600 000 €. Ils permettront de financer, par le versement de dotations aux établissements, les places existant au 31 décembre 2009, soit 39 447 places (dont 800 ont été créées en 2009 dans le cadre du plan de relance). Cette enveloppe prend en compte des mesures d’économies. Le constat d’une hétérogénéité des coûts et d’importants écarts entre établissements, provenant notamment des taux d’encadrement et des prestations offertes, rend nécessaire la production de référentiels de coûts au regard notamment des prestations, qui devra permettre une tarification plus juste et plus efficiente. À cet effet, des travaux sont en cours, qui devraient aboutir fin 2009.
 
-#### • L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT) et l’intermédiation locative : 50 000 000 € (AE = CP) dont 41 000 000 € pour l’ALT et 9 000 000 € pour l’intermédiation locative.
+- L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT) et l’intermédiation locative : 50 000 000 € (AE = CP) dont 41 000 000 € pour l’ALT et 9 000 000 € pour l’intermédiation locative.
 
 L’ALT est financée à parité par l’État (50%) et les organismes de protection sociale (CNAF : 48% et MSA : 2%) et liquidée par les caisses d’allocations familiales. Ces crédits recouvrent :
 
@@ -1008,7 +1008,7 @@ L’ALT est financée à parité par l’État (50%) et les organismes de protec
 
 - d'autre part, l'aide aux communes gérant des aires d'accueil des gens du voyage (ALT2) : l'aide est forfaitaire et varie en fonction du nombre d'emplacements installés. L’évaluation des besoins pourra être ajustée en fonction du rythme effectif de montée en charge du dispositif dans le cadre des schémas départementaux d’accueil des gens du voyage (11 112 en 2007, 14 682 en 2008, prévision de 20 659 en 2009). Le montant forfaitaire reste fixé en 2009 à 132,45 € par mois, par emplacement, 50% étant à la charge de l’État. En 2010, les moyens affectés à l'ALT seront de 41 000 000 €. 9 000 000 € sont prévus en outre pour renforcer l’intermédiation locative. Celle-ci permet d’aider des associations ou des organismes de logement social à prendre à bail des logements du parc privé et à les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés qui sont en capacité d’occuper un logement. À la fin de 2009, un engagement à hauteur de 4 368 logements aura été pris par les opérateurs par convention avec l’État, dont 1 137 en mandats de gestion (coût moyen estimé à environ 3 750 € par logement) et 3 231 € en sous-location (coût moyen estimé à environ 8 000 € par logement). Ce dispositif sera poursuivi en 2010. La dépense couvrira le différentiel de loyer entre un loyer social et le prix du marché (en sous-location), ainsi que l’ensemble des charges de fonctionnement pour les opérateurs (prospection, prise à bail, gestion sociale, équipement des logements) et l’accompagnement social des ménages bénéficiaires.
 
-#### • L’aide alimentaire et secours d’urgence : 14 100 000 € (AE = CP)
+- L’aide alimentaire et secours d’urgence : 14 100 000 € (AE = CP)
 
 ##### 1. Le montant consacré à l’aide alimentaire en 2010 est de 12 000 000 € :
 
@@ -1018,9 +1018,7 @@ Ces crédits tiennent compte du soutien exceptionnel du Gouvernement à la moder
 
 - 10 000 000 € seront transférés :
 
-- pour une part, à France AgriMer en charge de la mise en œuvre du programme national d'aide alimentaire
-
-(PNAA). Ce programme assure l'achat de denrées (protéines animales, fruits et légumes notamment) non fournies par le programme européen d'aide aux plus démunis (PEAD). Cet établissement public réalisera les appels d'offre et gèrera ce dispositif. Les denrées ainsi achetées seront mises à disposition des têtes de réseaux associatives œuvrant dans le champ de l'aide alimentaire, qui sont désignées par le Gouvernement.
+- pour une part, à France AgriMer en charge de la mise en œuvre du programme national d'aide alimentaire (PNAA). Ce programme assure l'achat de denrées (protéines animales, fruits et légumes notamment) non fournies par le programme européen d'aide aux plus démunis (PEAD). Cet établissement public réalisera les appels d'offre et gèrera ce dispositif. Les denrées ainsi achetées seront mises à disposition des têtes de réseaux associatives œuvrant dans le champ de l'aide alimentaire, qui sont désignées par le Gouvernement.
 
 - pour une autre part, ces crédits seront destinés à soutenir les actions associatives visant à collecter et mettre à disposition des autres réseaux les denrées surproduites ou invendues.
 
@@ -1041,7 +1039,7 @@ Le montant des subventions versées va de quelques milliers d'euros pour une act
 
 Les services pérennes et professionnalisés sont passés en 2007 sous statut CHRS et émargent désormais dans l'unité de budgétisation correspondante.
 
-#### • Les dispositifs développant des modes de logement adaptés : 60 000 000 € (AE=CP) dont 50 000 000 € (AE=CP) pour les maisons-relais/pensions de famille et 10 000 000 € (AE=CP) pour l’aide à la gestion locative sociale (AGLS).
+- Les dispositifs développant des modes de logement adaptés : 60 000 000 € (AE=CP) dont 50 000 000 € (AE=CP) pour les maisons-relais/pensions de famille et 10 000 000 € (AE=CP) pour l’aide à la gestion locative sociale (AGLS).
 
 Les maisons-relais/pensions de famille, forme de logement adapté, associent des logements privatifs et des locaux collectifs en offrant un cadre de vie convivial et chaleureux notamment grâce à la présence quotidienne d’un hôte. Elles permettent une réadaptation à la vie sociale et visent à faire retrouver à des personnes, jusque là en situation de grande exclusion, tous les aspects de la citoyenneté. La dépense prise en charge par ces crédits est la participation au financement du fonctionnement se traduisant par le financement d’un hôte (ou d’un couple d’hôtes) dont le montant est passé à 16 € par jour et par place au 1er janvier 2007. L'objectif est au total de 15 000 places fin 2011. Pour 2010, 50 000 000 € sont affectés au fonctionnement des maisons relais. La répartition des crédits se décompose de la manière suivante :
 
@@ -1049,7 +1047,7 @@ Les maisons-relais/pensions de famille, forme de logement adapté, associent des
 
 - 13 505 840 € affectés au fonctionnement des places mises en services courant 2009 et 2010.
 
-#### • L’aide à la gestion locative sociale (AGLS) : 10 000 000 M€ en AE et CP
+- L’aide à la gestion locative sociale (AGLS) : 10 000 000 M€ en AE et CP
 
 Pour 2010, le montant inscrit en LFI pour l’AGLS est de 10 000 000 €, soit le double du montant inscrit en LFI 2009, de façon à favoriser les créations de places de résidences sociales et par là même les sorties des structures d’hébergement.
 
@@ -1092,7 +1090,7 @@ DÉPENSES D’INTERVENTION
 
 Les dépenses d’intervention concernent :
 
-#### • L’ingénierie, l’animation et l’expérimentation d'outils : 10,61 M€ (AE = CP)
+- L’ingénierie, l’animation et l’expérimentation d'outils : 10,61 M€ (AE = CP)
 
 #### - Ces crédits permettent de financer le soutien financier aux têtes de réseaux intervenant dans le domaine de
 
@@ -1109,11 +1107,11 @@ Les crédits attribués aux fédérations régionales et départementales des ce
 
 La subvention moyenne s’établit à 28 457 € par centre. Elle est calculée en fonction du nombre de centres sociaux reconnus et agrées par la FCSF, des crédits ouverts en LFI, soit 426 857 €, et du nombre de régions concernées (15).
 
-#### • La contribution au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) : 9 484 012 € (AE = CP)
+- La contribution au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) : 9 484 012 € (AE = CP)
 
 Dans le cadre du dispositif interministériel du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP), la DGAS finance 1 284 postes qui constituent des aides au projet associatif par l’emploi de professionnels qualifiés. Ceux-ci font l’objet de cofinancements au niveau local, contribuant à l’animation de territoires notamment par les centres sociaux et les foyers de jeunes travailleurs. Les actions entreprises constituent des interventions concourant à la prévention de l’exclusion et au maintien d’actions dans les domaines spécifiques tels que l’insertion des bénéficiaires de minima sociaux, l’insertion et l’autonomie des jeunes, le logement des plus démunis, le développement de la vie sociale dans un quartier ou en milieu rural,  les points d’appui à la vie associative. Les crédits versés au fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) aident les associations à salarier des personnels permanents qui exercent principalement des fonctions d’encadrement et jouent un rôle dynamique de développement des actions de terrain menées par les associations. Par leurs actions de nature très diverse et reconnues comme étant de grande qualité, les associations jouent un rôle essentiel dans les territoires et contribuent efficacement au maintien de la cohésion sociale. Ces crédits permettront de financer 1 284 postes à hauteur de 7 367 € par poste dont 56 € de frais de gestion par poste.
 
-#### • La qualification en travail social : 2 708 674 € (AE = CP)
+#### La qualification en travail social : 2 708 674 € (AE = CP)
 
 La qualification en travail social recouvre des actions de développement des ressources pédagogiques nationales et d’appui au développement de l’emploi social, dont :
 
@@ -1150,13 +1148,13 @@ DÉPENSES D’INTERVENTION
 
 Les crédits d’intervention de cette action recouvrent les dépenses suivantes :
 
-#### • Désendettement des rapatriés réinstallés : 1,9 M€.
+- Désendettement des rapatriés réinstallés : 1,9 M€.
 
 L’ensemble des dossiers des rapatriés réinstallés dans une profession non salariée reconnus éligibles au dispositif du décret du 4 juin 1999 (724 dossiers éligibles sur 3 145 demandes) a fait l’objet d’un examen par la commission nationale de désendettement (CNAIR) qui s’est achevé en 2008. Sur ce total, 348 plans d’apurement déposés ont reçu un avis favorable dont 342 assortis d’une aide exceptionnelle de l’État, 296 dossiers ont donné lieu au paiement d’une aide de l’État et 46 dossiers en attente de pièces justificatives devraient être réglés avant la fin 2009. S’agissant des dossiers reconnus éligibles mais n’ayant pu aboutir à un plan d’apurement, le Gouvernement a demandé qu’un réexamen soit diligenté en 2008, dans le cadre du droit de réformation ouvert par l’article 12 du décret du 4 juin 1999. À ce titre, 308 dossiers ont été repris dont 34 d’entre eux ont à ce jour reçu un avis favorable. Une dotation initiale en 2010 de 1 M€ est prévue pour le règlement de ces dossiers finalisés en 2009 mais non réglés sur l’exercice, ainsi que de secours exceptionnels qui seraient accordés par les préfets pour sauvegarder des toits familiaux, en vertu du décret du 23 mars 2007, pour des rapatriés surendettés et n’ayant pu bénéficier des dispositifs précédents de surendettement.
 
 D’autre part, l’entrée en vigueur de la LOLF a conduit à rattacher aux budgets opérationnels des charges qui étaient précédemment imputées au budget des charges communes. Il en est ainsi, pour l’action rapatriés, de dettes contractées par l’État au titre de bonifications d’intérêts, de remises de prêts ou de la mise en jeu de la garantie de l’État sur des emprunts de réinstallation ainsi que de la prise en charge de cotisations retraites (MSA, CNAV, ORGANIC, CNBF) pour 0,9 M€. Ces dépenses constituent un transfert aux ménages
 
-#### • Allocation de reconnaissance et aux orphelins (articles 6 et 9 de la loi du 23 février 2005) : 16,2 M€
+- Allocation de reconnaissance et aux orphelins (articles 6 et 9 de la loi du 23 février 2005) : 16,2 M€
 
 Depuis 2003, les harkis et leur veuves, âgés de 60 ans et plus (12 385 personnes) domiciliés dans un État de l’Union européenne bénéficient d’une allocation de reconnaissance indexée (au 1er octobre de chaque année) sur l’indice des prix à la consommation. Dans le cadre de la loi du 23 février 2005, les bénéficiaires ont pu opter pour :
 
@@ -1171,7 +1169,7 @@ Depuis 2003, les harkis et leur veuves, âgés de 60 ans et plus (12 385 personn
 
 Option 1 (rente revalorisée) : 660 bénéficiaires * 3 021 = 1 993 860 € Option 2 (rente maintenue) : 5 570 bénéficiaires * 2 005 = 11 167 850 € Le montant prévisionnel est donc de 13 200 000 €. Le versement de cette allocation est financé sur avance remboursable du CAS pensions imputée sur le programme 743 « pensions militaires d’invalidité et des victimes de guerre et autres pensions ». La loi du 23 février 2005 a également prévu, sous certaines conditions, le versement aux orphelins d’anciens supplétifs d’un capital de 20 000 €  par fratrie. Il a été prévu de servir cette allocation en 2008 et 2009, selon l’année de naissance de l’ancien supplétif décédé. 2 150 demandes ont été déposées avant la date limite du 18 mai 2007, sur lesquelles 925 fratries ont été reconnues éligibles au titre de 2008 et l’examen en cours des demandes au titre de 2009, pourraient conduire à retenir 485 fratries. Les paiements relatifs à cette seconde tranche doivent intervenir sur 2009, mais un report sur 2010 du versement de 150 allocations est à envisager, faute pour les bénéficiaires d’avoir fourni l’intégralité des pièces justificatives ; ceci conduit à prévoir un besoin de financement, à ce titre, de 3 M€ sur 2010. Ces dépenses constituent un transfert aux ménages
 
-#### • Plan Harkis : 1,9 M€
+#### Plan Harkis : 1,9 M€
 
 Les mesures en faveur des harkis et de leurs familles ont  fait l’objet de la loi du 23 février 2005. Elles ont été renforcées, à partir de 2008, à la demande du  Président de la République, par un plan national ambitieux visant à placer les enfants de harkis, vis-à-vis de l’accès à l’emploi, dans une situation identique à celle de l’ensemble des demandeurs d’emploi. À ce titre des aides à la formation professionnelle et un dispositif d’accompagnement renforcé vers l’emploi associant acteurs publics, organisations professionnelles et  agents économiques concernés a été mobilisé. Outre l’allocation de reconnaissance et l’allocation aux orphelins, la loi du 23 février 2005  prévoit la prolongation, jusqu’au 31 décembre 2009, des aides au logement mises en place par la loi du 11 juin 1994, des actions en faveur de l’insertion professionnelle des enfants et de mesures telles les compléments de bourses scolaires. Les aides au logement concernent des aides à l’acquisition, l’amélioration de la résidence principale pouvant respectivement atteindre 12 200 € et 7 600 €, ainsi que des aides exceptionnelles au titre du désendettement immobilier. Ces diverses actions seront engagées jusqu’à la fin 2009 et génèreront des paiements sur l’exercice 2010 évalués à 1,3 M€. À ces actions doivent être ajoutées les mesures pérennes telles l’aide spécifique aux conjoints survivants de harkis décédés et certains secours d’urgence, pour un montant évalué pour 2010 à 0,6 M€. Ces dépenses constituent un transfert aux ménages.
 
@@ -4272,7 +4270,7 @@ Le programme finance aussi différents dispositifs d’insertion qui permettent 
 
 L’action «stratégie, ressources et évaluation» sert de cadre à l’ensemble des fonctions d’animation de la politique de la ville. Cette action est mise en œuvre, au niveau central, par le secrétariat général du comité interministériel des villes ; au niveau local, par les préfets en partenariat avec les collectivités locales et le tissu associatif. Cette action comprend :
 
-#### • L’animation de la politique de la ville
+#### L’animation de la politique de la ville
 
 Conformément aux préconisations du comité de modernisation des politiques publiques, le gouvernement a modifié la gouvernance de la politique de la ville afin d’en renforcer l’efficacité en l’organisant autour d’une instance de consultation (le conseil national des villes), d’une instance de décision (le comité interministériel des villes) et d’une instance de préparation et d’exécution (le secrétariat  général du comité interministériel des villes).
 
@@ -4293,7 +4291,7 @@ Créé en 1993, le centre de ressources du SG-CIV a vocation à être un lieu d�
 
 Les 19 centres de ressources régionaux sont des structures support de la politique de la ville, financés par l’État et d’autres partenaires (collectivités, caisse des dépôts et consignations, etc.). Ils s’adressent à tous les acteurs de la politique de la ville: chefs de projet, agents des services de l’État et des collectivités locales, agents d’organismes publics, élus locaux et responsables associatifs. Ils participent à l’animation de la politique de la ville dans les régions : diffusion de l’information, formation et qualification des acteurs, organisation de rencontres et capitalisation des expériences. Capables de travailler sur les champs social et urbain, ils permettent d’accompagner la mise en œuvre des contrats urbains de cohésion sociale et sont un interlocuteur privilégié de l’ACSÉ et de l’ANRU.
 
-#### • L’évaluation de la politique de la ville
+#### L’évaluation de la politique de la ville
 
 Cette sous-action permet de financer le fonctionnement de l’observatoire national des zones urbaines sensibles (ONZUS), créé par la loi n°2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine et dont le secrétariat est assuré par le SG-CIV. Cet observatoire assure le suivi des indicateurs socio-économiques définis par cette loi ; il produit à cet effet un rapport annuel. Un renforcement de l’équipe de l’ONZUS et de son activité a été réalisé afin de mieux évaluer l’effet des politiques publiques qui se déploient dans les quartiers de la politique de la ville, et de mener des enquêtes spécifiques nécessaires pour une meilleure connaissance de ces quartiers. Depuis 2009, les travaux d’observation de l’ONZUS sont renforcés dans les quartiers prioritaires des CUCS. Adossée notamment à ces travaux d’observation, l’évaluation nationale de la politique de la ville doit permettre d’en apprécier les résultats. ACTION n° 04 Rénovation urbaine et amélioration du cadre de vie
 
@@ -5206,16 +5204,12 @@ Ces crédits concernent :
 
 a). Emploi et développement économique : 32,2 M€ Les projets visent à favoriser le développement économique des territoires prioritaires, à renforcer la mixité fonctionnelle des quartiers les plus fragiles et à favoriser l’insertion professionnelle de leurs habitants. La situation économique conduit à accroître le montant des crédits affectés à ce type d’action. Ils se décomposent en moyens consacrés :
 
-- au financement du volet « développement économique et emploi » des contrats urbains de cohésion sociale
-
-(27,2 M€) afin d’accompagner des actions portées par les communes et les associations. Il s’agit de déployer des dispositifs articulés avec le droit commun permettant notamment de faciliter l’accueil de proximité des personnes en recherche d’emploi dans les quartiers, de développer l’information, l’orientation, le suivi et l’accompagnement de premier niveau des personnes en recherche d’emploi, de favoriser la découverte des métiers et d’accompagnement vers l’emploi, de renforcer les actions avec les entreprises (prospection, accompagnement, forums…) et de lutte contre les freins dans l’accès à l’emploi (déplacements, garde d’enfants…) ; il s’agit également du soutien au développement du microcrédit et de la sensibilisation des acteurs locaux à la création d’entreprises par des publics issus des quartiers, et enfin du soutien du commerce.
+- au financement du volet « développement économique et emploi » des contrats urbains de cohésion sociale (27,2 M€) afin d’accompagner des actions portées par les communes et les associations. Il s’agit de déployer des dispositifs articulés avec le droit commun permettant notamment de faciliter l’accueil de proximité des personnes en recherche d’emploi dans les quartiers, de développer l’information, l’orientation, le suivi et l’accompagnement de premier niveau des personnes en recherche d’emploi, de favoriser la découverte des métiers et d’accompagnement vers l’emploi, de renforcer les actions avec les entreprises (prospection, accompagnement, forums…) et de lutte contre les freins dans l’accès à l’emploi (déplacements, garde d’enfants…) ; il s’agit également du soutien au développement du microcrédit et de la sensibilisation des acteurs locaux à la création d’entreprises par des publics issus des quartiers, et enfin du soutien du commerce.
 
 <!-- p. 176 -->
 <!-- entete-page: 176 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2010 -->
 
-- à l’accompagnement des mesures mises en œuvre par le ministère de l’emploi en priorisant quatre programmes
-
-(4,1 M€) : l’insertion par l’activité économique et l’accompagnement individualisé des personnes dans les chantiers d’insertion, notamment dans les territoires de la rénovation urbaine ; l’accompagnement vers l’emploi et le soutien au parrainage ; l’accompagnement à la création d’activité ; l’aide à la formation et à la mobilité.
+- à l’accompagnement des mesures mises en œuvre par le ministère de l’emploi en priorisant quatre programmes (4,1 M€) : l’insertion par l’activité économique et l’accompagnement individualisé des personnes dans les chantiers d’insertion, notamment dans les territoires de la rénovation urbaine ; l’accompagnement vers l’emploi et le soutien au parrainage ; l’accompagnement à la création d’activité ; l’aide à la formation et à la mobilité.
 
 - à la lutte contre les discriminations à l’emploi qui s’appuie sur plusieurs programmes soutenus par l’agence, notamment les plans territoriaux de lutte contre les discriminations sur le marché du travail (70 collectivités locales soutenues en 2009), et à l’accompagnement de la mise en œuvre de la charte de la diversité portée par les entreprises (2 500 entreprises impliquées) ; pour 0,9 M€. b). Programmation des mesures de la dynamique espoir banlieues : 3 M€. Ces crédits concernent le développement des Écoles de la 2ème Chance (E2C) pour 3 M€ ; les E2C sont des structures partenariales de statut privé, créées par les collectivités territoriales et chambres consulaires, dans un objectif d’insertion professionnelle. L’objectif est d’offrir aux jeunes (16-25 ans) qui ont quitté le système éducatif sans qualification ou qui sont exclus du marché du travail et du circuit de la formation, la possibilité de se réinsérer dans la vie professionnelle grâce à un cadre innovant alternant formation théorique et stages en entreprises (30 écoles en 2010 ; 1 200 places d’ici 2012).
 

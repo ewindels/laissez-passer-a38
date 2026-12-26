@@ -5739,8 +5739,6 @@ France 2030
 | 2014. |
 <!-- /tableau -->
 
-•
-
 - Programme 424 :
 
 -Action 01 : Convention du 2 juin 2021 entre l'Etat et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action « Programmes et équipements prioritaires de recherche ») ; convention du 14 août 2025 portant avenant à la convention du 2 juin 2021 entre l’Etat et l’Agence nationale de la recherche relative au programme d’investissements d’avenir (action « Programmes et équipements prioritaires de recherche ») ; projet d’avenant relatif aux retours sur investissement en cours de rédactionAction 02 : convention du 2 juin 2021 entre l'Etat, l'Agence nationale de la recherche, l'ADEME, l'EPIC Bpifrance et la société anonyme Bpifrance relative au programme d'investissements d'avenir (action
@@ -5778,10 +5776,6 @@ France 2030
 | Bpifrance Investissement relative au plan France 2030 (action « Accélération de la croissance [fonds propres] »), relative au volet « Fonds national d’amorçage n° 3 » ; projet d’avenant relatif aux retours sur investissement en cours de rédaction |
 <!-- /tableau -->
 
-➢
-
-➢
-
 -Action 06 : convention du 16 mars 2022 entre l’Etat, l’ADEME, l’Agence nationale de la recherche, la Caisse des dépôts et consignations, l’EPIC Bpifrance et la société anonyme Bpifrance relative au programme d’investissements d’avenir (action « Industrialisation et déploiement »). projet d’avenant relatif aux retours sur investissement en cours de rédaction
 
 - Programme 425 :
@@ -5798,8 +5792,6 @@ France 2030
 | programme d'investissements d'avenir (action « Aides à l'innovation bottom-up », volet « Aides guichet ») ; Convention du 14 mai 2021 entre l'Etat, l'EPIC Bpifrance et la société anonyme Bpifrance relative au programme d'investissements d'avenir (action « aides à l'innovation bottom-up », volet « aides nationales ») ; avenant n° 1 du 17 mars 2022 ; projet d’avenant relatif aux retours sur investissement en cours de rédaction ; Convention du 13 août 2021 entre l’Etat, l’EPIC Bpifrance, la société anonyme Bpifrance et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action «Aides à l’innovation “Bottom-up”», volet «PIA régionalisé») ; convention portant avenant du 6 décembre 2024 entre l’Etat, l’EPIC Bpifrance, la société anonyme Bpifrance et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action « Aides à l’innovation « |
 | Bottom-up », volet « France 2030 régionalisé ») ; |
 <!-- /tableau -->
-
-### ➢ ➢ ➢
 
 -Action 03 - Aides à l’innovation « fonds propres » :
 
@@ -5824,10 +5816,6 @@ France 2030
 | “bottom-up” (fonds propres) » - volet « Scale-up Europe ») ; projet d’avenant relatif aux retours sur investissement en cours de rédaction ; Convention du 12 avril 2024 entre l’Etat et la Caisse des dépôts et consignations relative au Plan |
 | France 2030 (action « Aides à l’innovation “bottom-up” (fonds propres) », volet « Entrepreneurs du vivant ») ; projet d’avenant relatif aux retours sur investissement en cours de rédaction ; |
 <!-- /tableau -->
-
-➢
-
-➢
 
 - Conventions financières :
 

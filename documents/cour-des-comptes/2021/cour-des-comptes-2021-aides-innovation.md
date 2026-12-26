@@ -29,8 +29,6 @@ errata: []
 
 Avril 2021
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Les aides publiques à l'innovation des entreprises - mai 2021 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -82,8 +80,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
-⁂
-
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
 Le président de la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale a saisi le Premier président le 23 juin 2020, en application du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001, d’une demande d’enquête sur les aides publiques à l’innovation des entreprises.
@@ -107,8 +103,6 @@ Afin de compléter leur appréciation des effets du soutien public à l’innova
 Des déplacements et rencontres ont eu lieu en septembre et octobre à Lille, Strasbourg, Paris et Saint-Nazaire pour échanger avec les collectivités territoriales (régions et métropoles le cas échéant), les antennes régionales de Bpifrance, des entreprises aidées, des réseaux d’entreprises, incubateurs, pôles de compétitivité…
 
 Les données relatives aux aides versées par entreprise et aux investissements en fonds propres ont été obtenues auprès de Bpifrance pour la période 2016 à 2019 afin d’analyser les caractéristiques du soutien de Bpifrance. Elles ont été croisées avec trois autres types d’aides et sources de données par entreprise sur la même période : les aides versées par l’Ademe, les dispositifs de soutien fiscal et d’exonération de cotisations sociales (données des crédit d’impôt recherche et crédit d’impôt innovation obtenues auprès de la direction générale des finances publiques et du dispositif jeunes entreprises innovantes obtenues auprès de l’agence centrale des organismes de sécurité sociale) et les aides versées par les régions.
-
-⁂
 
 Le projet de rapport a été délibéré, le 8 avril 2021, par la première chambre, présidée par M. Charpy, et composée de MM. Soubeyran, Tersen, Mme Mercereau, MM. Courson, Turenne, conseillers-maîtres, ainsi que, en tant que rapporteurs, M. Angermann, Mme Lignot-Leloup, conseillers maître, et M. Sapène, rapporteur extérieur, et en tant que contre-rapporteure, Mme Bouygard, conseillère maître.
 

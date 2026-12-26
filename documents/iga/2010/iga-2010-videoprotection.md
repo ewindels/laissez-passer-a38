@@ -3113,11 +3113,7 @@ province et grande couronne
 <!-- p. 110 -->
 <!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 110 -->
 
-- Cambriolages – total des index 29 – 30
-
-(non compris les cambriolages de locaux d’habitation principales
-
-et de résidences secondaires)
+- Cambriolages – total des index 29 – 30 (non compris les cambriolages de locaux d’habitation principales et de résidences secondaires)
 
 <!-- tableau id=p110-t170 pages=110 -->
 Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
@@ -6889,11 +6885,7 @@ province, petite et grande couronnes
 <!-- p. 216 -->
 <!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 217 -->
 
-- Cambriolages – total des index 29 – 30
-
-(non compris les cambriolages de locaux d’habitation principales
-
-et de résidences secondaires)
+- Cambriolages – total des index 29 – 30 (non compris les cambriolages de locaux d’habitation principales et de résidences secondaires)
 
 Tableau 1 : Faits constatés - TOUTES CSP
 

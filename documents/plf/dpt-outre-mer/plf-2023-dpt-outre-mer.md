@@ -206,9 +206,9 @@ Le document de politique transversale des outre-mer reflète l’ensemble des po
 
 Le ministère en charge des outre-mer contribue, au-delà de la gestion de ses propres crédits ministériels, à l’impulsion, à la définition, à la coordination et à l’évaluation des politiques de l’État, en diffusant un véritable « réflexe outre-mer », dans l’ensemble des ministères sectoriels. Ce document de politique transversale poursuit ainsi un double objectif :
 
-##### • décrire les grands axes de la politique transversale de l’État en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
+- décrire les grands axes de la politique transversale de l’État en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
 
-##### • présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
+- présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
 
 ##### Les crédits inscrits dans ce document singulier – les autres régions françaises ne font pas l’objet d’un document territorialisé annexé à la loi de finances - ne traduisent pas le « coût des outre-mer », mais la mise en œuvre budgétaire des politiques publiques conduites par l’État.
 
@@ -231,15 +231,15 @@ Le document permet également d’apprécier la trajectoire budgétaire sur la p
 
 - impôt sur le revenu - réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités territoriales d’outre-mer, avant le 31 décembre 2020 pour les DROM et Saint-Martin et avant le 31 décembre 2025 pour les COM ;
 
-##### • impôt sur le revenu - réduction, dans la limite d’un certain montant, pour les contribuables des DROM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et La Réunion ; 40 % en Guyane) ;
+- impôt sur le revenu - réduction, dans la limite d’un certain montant, pour les contribuables des DROM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et La Réunion ; 40 % en Guyane) ;
 
-##### • impôt sur les sociétés - prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les DROM - dispositions applicables jusqu’au 31 décembre 2020 ;
+- impôt sur les sociétés - prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les DROM - dispositions applicables jusqu’au 31 décembre 2020 ;
 
-##### • TVA - régime des départements de la Guadeloupe, de la Martinique et de La Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
+- TVA - régime des départements de la Guadeloupe, de la Martinique et de La Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
 
-##### • TVA - régime particulier des départements d’outre-mer avec une déductibilité de la taxe afférente à certains produits exonérés ;
+- TVA - régime particulier des départements d’outre-mer avec une déductibilité de la taxe afférente à certains produits exonérés ;
 
-##### • taxe intérieure de consommation sur les produits énergétiques - exclusion des DROM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
+- taxe intérieure de consommation sur les produits énergétiques - exclusion des DROM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
 
 ##### Les dépenses fiscales étant estimées pour le PLF 2023 à 6,82 Md€, l’effort global de l’État au profit des territoires ultramarins devrait donc s’élever à près de 26,9 Md€ en AE et 28,5 Md€ en CP.
 
@@ -305,23 +305,23 @@ Cet axe permet d’embrasser l’effort de l’État en faveur des outre-mer dan
 
 - la partie rédactionnelle, qui concernait dans les éditions précédentes la totalité des programmes contributeurs est circonscrite dans le DPT 2023 aux seuls programmes budgétaires mettant en œuvre des dispositifs spécifiques dans les territoires ultramarins. 57 programmes sont concernés, dont ceux mobilisés au travers des contrats de convergence et de transformation ;
 
-##### • le nombre d’annexes est réduit (5 annexes, qui fournissaient des informations disponibles dans d’autres documents budgétaires, sont supprimées) ;
+- le nombre d’annexes est réduit (5 annexes, qui fournissaient des informations disponibles dans d’autres documents budgétaires, sont supprimées) ;
 
-##### • la présentation des crédits par titres est limitée à la distinction Titre 2/Hors Titre 2 ;
+- la présentation des crédits par titres est limitée à la distinction Titre 2/Hors Titre 2 ;
 
-##### • la présentation des crédits par axes stratégiques a été simplifiée, avec 6 axes dans le DPT 2023 :
+- la présentation des crédits par axes stratégiques a été simplifiée, avec 6 axes dans le DPT 2023 :
 
-##### • Axe 1 : développer l’emploi, la production et l’investissement outre-mer ;
+- Axe 1 : développer l’emploi, la production et l’investissement outre-mer ;
 
-##### • Axe 2 : promouvoir l’égalité des chances outre-mer ;
+- Axe 2 : promouvoir l’égalité des chances outre-mer ;
 
-##### • Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ;
+- Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ;
 
-##### • Axe 4 : promouvoir un aménagement durable et la transition écologique des territoires ultramarins ;
+- Axe 4 : promouvoir un aménagement durable et la transition écologique des territoires ultramarins ;
 
-##### • Axe 5 : relations avec les collectivités territoriales ;
+- Axe 5 : relations avec les collectivités territoriales ;
 
-##### • Axe 6 : plan d’urgence face à la crise sanitaire/plan de relance
+- Axe 6 : plan d’urgence face à la crise sanitaire/plan de relance
 
 Pour faciliter la saisie et réduire les risques d’erreurs, chaque programme budgétaire contribuant à la politique transversale est rattaché à un axe stratégique unique, à la seule exception des deux programmes de la mission budgétaire outre-mer, dont les dispositifs variés sont répartis sur les axes concernés.
 
@@ -338,19 +338,19 @@ La rédaction du document de politique transversale est un travail interministé
 
 - comparaison des données chiffrées globales avec les données produites les années antérieures, afin de détecter les évolutions les plus importantes et d’en connaître les causes (mesures nouvelles, projets d’investissement, mesure d’économie, modification de la politique publique) ;
 
-##### • comparaison de la répartition des données chiffrées par territoires avec les données produites les années antérieures ;
+- comparaison de la répartition des données chiffrées par territoires avec les données produites les années antérieures ;
 
-##### • comparaison des textes produits avec ceux des années antérieures.
+- comparaison des textes produits avec ceux des années antérieures.
 
 Ce contrôle de cohérence permet de déceler des erreurs matérielles manifestes, qui sont rectifiées par des échanges techniques entre services. Les chiffres produits par les différents responsables de programme le sont sous leur responsabilité, le ministère chargé des outre-mer, chef de file pour l’élaboration du DPT, ne disposant pas d’un accès direct aux données budgétaires des programmes contributeurs.
 
 ##### La direction générale des outre-mer a également mis en œuvre une revue des contributions transmises afin de s’assurer en lien avec les responsables de programme :
 
-##### • de la complétude des données envoyées;
+- de la complétude des données envoyées;
 
-##### • de la cohérence d’ensemble du document (via des aides à la saisie et en s’assurant de l’adéquation de la donnée budgétaire avec les informations littéraires fournies par ailleurs) ;
+- de la cohérence d’ensemble du document (via des aides à la saisie et en s’assurant de l’adéquation de la donnée budgétaire avec les informations littéraires fournies par ailleurs) ;
 
-##### • d’une restitution fidèle des données validées par les différents responsables de programme grâce à une automatisation de la collecte des informations afin de minimiser les erreurs de saisies.
+- d’une restitution fidèle des données validées par les différents responsables de programme grâce à une automatisation de la collecte des informations afin de minimiser les erreurs de saisies.
 
 ##### Le DPT fait également l’objet d’une relecture par la direction du budget qui effectue également un contrôle de cohérence des données du DPT.
 
@@ -360,11 +360,11 @@ Ce contrôle de cohérence permet de déceler des erreurs matérielles manifeste
 
 ##### Le DPT présente les crédits sur trois exercices successifs :
 
-##### • pour l’exercice N-2 (2021 dans le DPT 2023), les chiffres communiqués sont ceux de l’exécution budgétaire ;
+- pour l’exercice N-2 (2021 dans le DPT 2023), les chiffres communiqués sont ceux de l’exécution budgétaire ;
 
-##### • pour l’exercice N-1 (2022 dans le DPT 2023), les chiffres communiqués sont deux de la loi de finances initiale
+- pour l’exercice N-1 (2022 dans le DPT 2023), les chiffres communiqués sont deux de la loi de finances initiale
 
-##### • pour l’exercice N (2023 dans le DPT 2023), les chiffres communiqués sont ceux du projet de loi de finances.
+- pour l’exercice N (2023 dans le DPT 2023), les chiffres communiqués sont ceux du projet de loi de finances.
 
 Les comparaisons inter-annuelles doivent donc être réalisées en prenant en compte cette différence de nature entre les trois exercices, et le fait que certaines dépenses (notamment les dépenses de guichet) ne peuvent, par nature, faire l’objet d’une répartition territoriale dans le cadre du projet de loi de finances. De même, il y a lieu de tenir compte, pour le DPT 2023, de l’effet du plan de relance, qui a naturellement conduit à une sur-mobilisation de crédits sur 2021 et 2022, en autorisations d’engagements, mais aussi en crédits de paiement.
 
@@ -3383,7 +3383,7 @@ Les étudiants ultramarins bénéficient de l’ensemble des aides accordées au
 
 ##### INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
-##### • LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
+##### LES INVESTISSEMENTS STRUCTURANTS DU PROGRAMME OUTRE-MER
 
 La production de logements étudiants en outre-mer est soutenue via la coordination demandée par le Plan 60  000, portée conjointement par le ministère de l’enseignement supérieur et de la recherche et celui de la transition écologique, chargé du logement. Une vingtaine de logements étudiants a été livrée en 2018 pour la Guadeloupe (Maison Universitaire de la Caraïbe sur le site de Fouillole).
 
@@ -3400,7 +3400,7 @@ Seule l’académie de La Réunion est concernée par le programme 231 dans le c
 | › La Réunion | 2 500 000 € | 1 882 970 € | 1 428 553 € | 1 428 553 € |
 <!-- /tableau -->
 
-##### • LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
+##### LES DISPOSITIFS D’INTERVENTION DU PROGRAMME OUTRE-MER
 
 L’ensemble des crédits relatifs aux aides directes accordées aux étudiants boursiers relèvent du titre 6.
 

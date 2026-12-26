@@ -2105,17 +2105,13 @@ Dans le cadre du décret n°2009-119 du 30 janvier 2009, modifiant le décret n�
 
 Les crédits de fonctionnement alloués au Centre d’analyse stratégique et aux organismes qui lui sont associés (Conseil de l’emploi, des revenus et de la cohésion sociale, Conseil d’orientation pour l’emploi, Conseil d’analyse économique, Conseil d’orientation des retraites et Conseil d’analyse de la société) s’élèvent en 2010 à 7 206 852 € en AE et en CP. Ils sont destinés à couvrir les dépenses liées respectivement au fonctionnement courant (2 622 000 €), à l’immobilier (3 798 852 €), ainsi qu’à l’informatique et aux télécommunications (786 000 €). Rattachés au Premier ministre, le Centre d’analyse stratégique, tout comme les cinq organismes qui lui sont associés, ont pour mission d’éclairer le Gouvernement dans la définition et la mise en œuvre de ses orientations stratégiques en matière économique, sociale, environnementale ou culturelle. Les principales dépenses de fonctionnement courant, orientées vers l’accomplissement des missions de veille, d’expertise et d’aide à la décision, visent à financer :
 
-- les recherches documentaires (300 000 €), mais aussi la participation aux missions (110 000 €) et colloques
-
-(350 000 €) ;
+- les recherches documentaires (300 000 €), mais aussi la participation aux missions (110 000 €) et colloques (350 000 €) ;
 
 - les commandes d’études réalisées par des personnalités extérieures, ainsi que l’organisation de séminaires et journées d’études (550 000 €) ;
 
 - la diffusion des travaux (367 000 €), qui génère notamment des frais d’impression, de traduction en langues étrangères et d’expédition, mais aussi des dépenses pour l’animation des sites Internet qui leur sont dédiés ;
 
-- les autres frais de fonctionnement courant (614 500 €) recouvrent notamment la prise en charge des stagiaires
-
-(53 000 €) et des personnels mis à disposition par une autre personne morale (270 000 €), ainsi que la subvention aux œuvres sociales (7 500 €). Une dotation de 3 798 852 € est prévue en 2010 pour les dépenses immobilières, qui englobent notamment :
+- les autres frais de fonctionnement courant (614 500 €) recouvrent notamment la prise en charge des stagiaires (53 000 €) et des personnels mis à disposition par une autre personne morale (270 000 €), ainsi que la subvention aux œuvres sociales (7 500 €). Une dotation de 3 798 852 € est prévue en 2010 pour les dépenses immobilières, qui englobent notamment :
 
 - les loyers budgétaires (2 444 500 €) pour trois immeubles situés à Paris : les services du Centre d’analyse stratégique, ainsi que ceux du Conseil d’orientation des retraites, du Conseil d’orientation pour l’emploi, du Conseil d’analyse économique, du Conseil d’analyse de la société et du Conseil de l’emploi, des revenus et de la cohésion sociale occupent deux bâtiments situés dans le septième arrondissement au 16 rue de Martignac (2 410 m² de surface utile) et au 113 rue de Grenelle (2 105 m² de surface utile) ; l’immeuble situé dans le treizième arrondissement au 140 rue du Chevaleret est quant à lui occupé par les associations CREDOC (Centre de recherche pour l’étude et l’observation des conditions de vie), CEPREMAP (Centre pour la recherche économique et ses applications) et CEREBE (Centre de recherche sur le bien-être) ;
 
@@ -3089,9 +3085,7 @@ L’action « Soutien » comprend les crédits :
 
 - de fonctionnement dont la gestion est mutualisée ;
 
-- d’exploitation et d’investissement nécessaires à l’entretien du parc immobilier, ainsi que les loyers du parc
-
-domanial (loyers budgétaires) et privés (pris à bail). 2) fournies à d’autres programmes
+- d’exploitation et d’investissement nécessaires à l’entretien du parc immobilier, ainsi que les loyers du parc domanial (loyers budgétaires) et privés (pris à bail). 2) fournies à d’autres programmes
 
 Les crédits de l’action « Soutien » du programme contribuent également par l’intermédiaire de la DSAF au soutien de cinq programmes. Au sein de la mission « Direction de l’action du gouvernement », il s’agit du programme « Protection des droits et libertés » en fonction du soutien que la DSAF apporte à chacune des autorités concernées (cela concerne les actions « Contrôleur général des lieux de privation de liberté », « Autres autorités indépendantes » et « Sécurité et protection des libertés » de ce programme). En dehors de la mission « Direction de l’action du Gouvernement », la DSAF concoure au soutien des quatre programmes suivants :
 
@@ -3107,9 +3101,7 @@ Les crédits de l’action « Soutien » du programme contribuent également par
 
 - au titre de la mission « Anciens combattants, mémoire et liens avec la nation » :
 
-- du programme « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la
-
-seconde guerre mondiale ». A ce titre, la commission pour l’indemnisation des victimes de spoliations (CIVS) bénéficie du soutien de la DSAF en matière de ressources humaines. Par ailleurs, l’action « Administration territoriale » (nouveau) du présent programme comprend les crédits :
+- du programme « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ». A ce titre, la commission pour l’indemnisation des victimes de spoliations (CIVS) bénéficie du soutien de la DSAF en matière de ressources humaines. Par ailleurs, l’action « Administration territoriale » (nouveau) du présent programme comprend les crédits :
 
 - de la rémunération des secrétaires généraux pour les affaires régionales (SGAR), de leurs adjoints (nouveau), des chargés de mission sectoriels, des personnels des plateformes régionales de gestion des ressources humaines (nouveau), ainsi que des chargés de mission pour les nouvelles technologies de l’information et de la télécommunication ;
 
@@ -3154,9 +3146,7 @@ Les déversements en provenance de l’action « Soutien » du programme ont res
 
 Les règles de déversement sont identiques à celles appliquées à l’intérieur de programme « Coordination du travail gouvernemental ». Cependant pour :
 
-- l’action « Contrôleur général des lieux de privation de liberté » du programme « Protection des droits et libertés », - l’action « État-major et politiques transversales » du programme « Conduite et pilotage des politiques économique
-
-et financière », la règle de déversement de la masse salariale est différente, la DSAF n’assurant qu’un soutien en ressources humaines au profit de ces actions. Ainsi, le montant du soutien apporté par la DSAF a été déterminé sur la seule base de la masse salariale des agents de la sous-direction des ressources humaines.
+- l’action « Contrôleur général des lieux de privation de liberté » du programme « Protection des droits et libertés », - l’action « État-major et politiques transversales » du programme « Conduite et pilotage des politiques économique et financière », la règle de déversement de la masse salariale est différente, la DSAF n’assurant qu’un soutien en ressources humaines au profit de ces actions. Ainsi, le montant du soutien apporté par la DSAF a été déterminé sur la seule base de la masse salariale des agents de la sous-direction des ressources humaines.
 
 ### COMMENTAIRE DES RÉSULTATS OBTENUS
 

@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -3171,14 +3174,14 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 
 - crédits d’accompagnement (10,3 M€)
 
-### · Plan bibliothèques ouvertes + : 2 M€
+### Plan bibliothèques ouvertes + : 2 M€
 
 Dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été recherché pour développer l’ouverture en semaine de 19 à 22 heures, le samedi après-midi et le dimanche, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant la recherche de synergie entre établissements. Trente-quatre dossiers ont été au total retenus et bénéficient d’une aide depuis la rentrée 2016.Cet effort est prolongé à compter de 2018 pour favoriser l’ouverture de bibliothèques universitaires le dimanche à Paris, qui souffre d’un déficit chronique d’offre de places de lecture le dimanche pour les étudiants. Parallèlement, le MESRI examine les projets d’extension d’ouverture qui n’ont pu être soumis dans le cadre des appels à projet lancés jusqu’ici.
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### · Soutien au réseau documentaire : 6,3 M€
+### Soutien au réseau documentaire : 6,3 M€
 
 La politique nationale menée en faveur de la documentation et de l’information scientifique et technique repose sur une double orientation : le soutien aux politiques d’établissement et le soutien à des projets nationaux qui impliquent l’ensemble de la communauté universitaire et permettent de faire face aux mutations du domaine.
 
@@ -3188,11 +3191,11 @@ La politique nationale menée en faveur de la documentation et de l’informatio
 
 - le Centre technique du livre pour l’enseignement supérieur (CTLES), en charge de la conservation partagée des collections sur support papier ;
 
-### · Soutien au Comité pour la science ouverte (COSO, ex-BSN) : 1 M€
+- Soutien au Comité pour la science ouverte (COSO, ex-BSN) : 1 M€
 
 Le dispositif BSN a pour objectif majeur de permettre à l’ensemble des acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre constitue un indispensable instrument de travail pour tous les chercheurs et les étudiants du territoire. À ce titre, sont accompagnés les axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique, préservation des données numériques à long terme (avec le CINES).
 
-### · Soutien à la formation initiale et continue des personnels : 1 M€
+- Soutien à la formation initiale et continue des personnels : 1 M€
 
 L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (CFCB, au nombre de 12) pour 0,6 M€, les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€.
 
@@ -3204,9 +3207,9 @@ Toutes ces structures, qui fonctionnent en réseaux parallèles, sont engagées 
 
 ### Les dépenses d’intervention sur cette action s’élèvent à 1 M€ dont :
 
-·          0,5 M€ destinés au fonctionnement des bibliothèques de l’Institut de France ;
+- 0,5 M€ destinés au fonctionnement des bibliothèques de l’Institut de France ;
 
-·          0,4 M€ destinés au centre international de l’ISSN (CIEPS) qui attribue et gère les numéros d’identification (ISSN) des publications en série sur le plan international ;
+- 0,4 M€ destinés au centre international de l’ISSN (CIEPS) qui attribue et gère les numéros d’identification (ISSN) des publications en série sur le plan international ;
 
 .        0,1 M€ destinés au soutien des associations professionnelles : ABF (Association des bibliothèques
 
@@ -3950,7 +3953,7 @@ Les emplois rémunérés par l’Etat concernent les emplois de titulaires des �
 
 La catégorie des « Autres opérateurs d'enseignement supérieur et de recherche » regroupe des établissements dont le fonctionnement et les missions sont diverses mais qui partagent la particularité de participer à l’enseignement supérieur et à la recherche publique. Cette catégorie comprend 36 établissements qui assurent des missions d’enseignement supérieur et de recherche sous différents statuts :
 
-·         22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
+- 22 établissements publics à caractère scientifique, culturel et professionnel (EPSCP) :
 
 - 5 écoles françaises à l’étranger : École française d’Athènes, École française de Rome, École française d’Extrême-Orient, la Casa de Velasquez et l’Institut français d’archéologie orientale du Caire ;
 
@@ -3958,7 +3961,7 @@ La catégorie des « Autres opérateurs d'enseignement supérieur et de recherch
 
 - 13 grands établissements : l’École nationale supérieure des sciences de l'information et des bibliothèques (ENSSIB) ; l'École pratique des hautes études (EPHE); l’École des hautes études en sciences sociales (EHESS) ; l’Institut national des langues et civilisations orientales (INALCO) ; l’Institut national d’histoire de l’art (INHA) ; l’Institut de physique du globe de Paris (IPGP) ; le Muséum national d'histoire naturelle (MNHN) ; l’Observatoire de Paris ; l’Université de Paris-Dauphine ; l’École nationale des Chartes ; le Collège de France ; le Conservatoire national des arts et métiers (CNAM) ; l’Institut d'études politiques de Paris (IEP de Paris).
 
-·         12 établissements publics à caractère administratifs (EPA) :
+- 12 établissements publics à caractère administratifs (EPA) :
 
 - L'Institut national supérieur de formation et de recherche pour l'éducation des jeunes handicapés et les enseignements adaptés (INSHEA) ;
 
@@ -5473,8 +5476,6 @@ Le CNOUS, tête de réseau assurant des fonctions de pilotage, impulse sur l’e
 Le prochain contrat d’objectifs et de performance (2019-2022) de l’opérateur mettra l’accent sur le partenariat avec les universités dans le cadre des politiques de site mais aussi sur l’engagement du réseau à améliorer la performance, par la formation de ses agents, le développement des mutualisations entre CROUS, et une maîtrise des coûts renforcée.
 
 - de l'observatoire de la vie étudiante (OVE) : cette instance, adossée au CNOUS, est chargée de fournir des données et des informations complètes et détaillées sur les conditions de vie des étudiants et sur la manière dont ils appréhendent le déroulement de leurs études, de manière à éclairer la réflexion politique et sociale et aider la prise de décisions.
-
-•
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9401,7 +9402,8 @@ Le Centre national d’études spatiales (CNES) est un établissement public à 
 
 -une politique spatiale à dimensions européenne et internationale : que ce soit dans le cadre de l’ESA (Ariane 6 et Véga C pour les lanceurs, Cosmic Vision pour les grands programmes scientifiques, d’EOEP (Earth Observation Envelop Program) pour l’observation scientifique du « système Terre », en coopération bilatérale ou dans le cadre de l’Union européenne (Galileo, Copernicus, surveillance de l’espace recherche technologique H2020) ; -des objectifs opérationnels:
 
-·        réussir l’étape décisionnelle de fin 2017 afin d’atteindre l’objectif du premier lancement d’Ariane 6 en 2020 et concourir au développement de Vega C ; ·        scientifiquement : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique). Concernant la sécurité et la défense, le CNES poursuivra ses travaux pour la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et développera, dans un cadre européen, des projets destinés à la sécurité et le plein usage de la dualité des technologies. Les programmes d’avenir sont : Composante Spatiale Optique (CSO) Musis, Capacité de renseignement électronique spatial (CERES), Syracuse 4 ou encore Telemak. Dans les deux domaines que constituent l’accès à l’espace et son utilisation, le CNES se positionne dorénavant au sein d’une stratégie globale impliquant l’Union européenne et l’ESA. Les années 2017-2018 ont été marquées par certains événements significatifs parmi lesquels :
+- réussir l’étape décisionnelle de fin 2017 afin d’atteindre l’objectif du premier lancement d’Ariane 6 en 2020 et concourir au développement de Vega C ;
+- scientifiquement : réussir les projets Microscope et Taranis ; conduire ou poursuivre le développement des contributions françaises aux missions communes avec des partenaires étrangers tels que la Chine pour Space Variable Object Monitor (SVOM) ou l’ESA pour Juice et Plato ; poursuivre les développements des nouvelles filières avancées en observation de la Terre (optique active) et en télécoms (satellite électrique, charge utile THD numérique). Concernant la sécurité et la défense, le CNES poursuivra ses travaux pour la direction générale de l’armement dans les domaines de l’observation de la terre, l’écoute électromagnétique, les télécommunications par satellites, la navigation, l’alerte avancée, la R&T (recherche et technologie) ainsi que les démonstrateurs et développera, dans un cadre européen, des projets destinés à la sécurité et le plein usage de la dualité des technologies. Les programmes d’avenir sont : Composante Spatiale Optique (CSO) Musis, Capacité de renseignement électronique spatial (CERES), Syracuse 4 ou encore Telemak. Dans les deux domaines que constituent l’accès à l’espace et son utilisation, le CNES se positionne dorénavant au sein d’une stratégie globale impliquant l’Union européenne et l’ESA. Les années 2017-2018 ont été marquées par certains événements significatifs parmi lesquels :
 
 - Ariane 6 : La production du premier exemplaire de vol a débuté. La revue sur les conditions de l’exploitation d’Ariane 6 s’est déroulée avec succès fin 2017. A propos des moyens « sol » en Guyane, la revue critique de définition du pas de tir ELA4 s’est tenue mi-décembre 2017 à Toulouse et les différentes installations de la zone de production au Centre spatial Guyanais (CSG) se développent : début du montage du portique mobile, le bâtiment d’assemblage lanceur (BAL) est presque achevé et prêt à recevoir les moyens industriels d’ArianeGroup, le carneau est creusé et est en cours de bétonnage.
 
@@ -10451,7 +10453,7 @@ Dans un contexte marqué par une forte demande d’expertise, par un questionnem
 
 Le financement des activités de l’IRSN au titre de la sous action 11-02 du programme 190 relève de quatre domaines d’activités. La subvention versée à l’IRSN au titre de l’exercice 2019 est en hausse de +1,2 M€, afin de renforcer son activité de recherche et missions de service public.
 
-### – Recherche et missions de service public (108,63 M€)
+### Recherche et missions de service public (108,63 M€)
 
 L’IRSN, par son positionnement dans le domaine de la gouvernance des risques nucléaires et radiologiques, identifie les besoins de R&D relatifs aux questions de sûreté nucléaire et de radioprotection, qu’il s’agisse d’études, de recherches finalisées ou de travaux plus fondamentaux. Ce positionnement le conduit à définir des priorités de recherche qui sont mises en débat avec les parties prenantes et les autorités publiques, notamment l’ASN, via le comité d’orientation des recherches (COR) mais également au sein des structures de programmation de la recherche au niveau européen dans le cadre de la définition des agendas stratégiques de recherche. Les programmes de recherche que l’IRSN met en œuvre ou auxquels il s’associe répondent aux besoins d’acquisition et de développement de connaissances nouvelles nécessaires au regard des enjeux actuels et futurs en matière d’évaluation des risques nucléaires et radiologiques. Ces programmes sont pour la plupart menés dans un cadre collaboratif à l’échelle nationale, européenne ou internationale en partenariat avec des organismes de recherche, des acteurs du secteur académique et, le cas échéant, des industriels.
 
@@ -10483,13 +10485,13 @@ Les travaux de recherche entrepris dans le domaine de la dosimétrie seront dép
 
 Enfin et conformément aux missions d’intérêt public qui lui sont confiées en matière de veille permanente en radioprotection, l’IRSN réalisera avec l’ensemble de ses systèmes d’observation déployés sur le territoire national les actions de surveillance radiologique dont il a la charge et mettra à disposition du public les résultats correspondant, notamment dans le cadre du réseau national de mesure de la radioactivité.
 
-### – Appui aux pouvoirs publics (4,26 M€)
+### Appui aux pouvoirs publics (4,26 M€)
 
 L’appui aux pouvoirs publics couvre des activités relevant du domaine de la santé, de l’environnement, de la gestion des situations d’urgence et de la protection des travailleurs contre les rayonnements ionisants. Ces activités sont programmées au moyen de conventions pluriannuelles et de protocoles annuels liant l’IRSN aux directions ministérielles qui sollicitent son appui technique.
 
 À la suite de la publication en juin 2018 des décrets d’application de la transposition de la directive européenne 2013/59 du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l'exposition aux rayonnements ionisants, l’IRSN, en lien avec les administrations concernées, poursuivra ses missions d’appui technique pour l’élaboration des textes réglementaires afférents. L’IRSN assurera ses missions de concours technique (surveillance de l’exposition des travailleurs aux rayonnements ionisants et gestion de l’inventaire national des sources de rayonnements ionisants) tout en déployant, pour ses bases de données et outils informatiques, les modifications introduites par ces nouvelles dispositions réglementaires. L’IRSN restera également impliqué dans la réalisation des actions de la feuille de route associée au plan national de réponse à un accident nucléaire ou radiologique majeur, à celles du PNSE3 pour les volets concernant le radon et à celles du Plan national d’action 2016-2019 pour la gestion du risque lié au radon, que ce soit dans l’habitat ou sur les lieux de travail.
 
-### – Appui à l’Autorité de sûreté nucléaire (ASN) (41,36 M€)
+### Appui à l’Autorité de sûreté nucléaire (ASN) (41,36 M€)
 
 Les activités menées par l’IRSN dans le cadre de l’appui technique qu’il apporte à l’ASN concernent la sûreté et la radioprotection des réacteurs (les 58 réacteurs de puissance en fonctionnement, les réacteurs d’expérimentation et ceux en phase de construction, dont le réacteur EPR de Flamanville), des usines du cycle du combustible, des laboratoires et installations de recherche, des opérations de démantèlement et de gestion des déchets radioactifs. Ces activités d’appui à l’ASN couvrent également les domaines de la radioprotection de l’homme et de l’environnement ainsi que la gestion des situations d’urgence radiologique ou nucléaire et post accidentelles.
 
@@ -10510,7 +10512,7 @@ Les activités de l’IRSN en appui à l’ASN s’inscrivent, depuis plusieurs 
 
 Dans le domaine de la radioprotection de l’homme et de l’environnement, il convient de noter les travaux portant sur les demandes d’autorisation de rejets et de prélèvements d’eau, l’examen technique des demandes d’autorisation et d’agrément des laboratoires de mesure de la radioactivité dans l’environnement, l’exploitation et la maintenance du Réseau national de mesure de la radioactivité dans l’environnement.
 
-### – Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (17,38 M€)
+- Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (17,38 M€)
 
 L’IRSN fournit un appui et un concours techniques au délégué à la sûreté nucléaire et à la radioprotection pour les activités et installations intéressant la défense (DSND), au haut fonctionnaire de défense et de sécurité du ministère chargé de l’énergie (HFDS du MTES), au haut fonctionnaire de défense et de sécurité du ministère chargé de l’industrie ainsi qu’au Comité technique Euratom.
 
@@ -11318,7 +11320,7 @@ Le soutien au développement des PME innovantes et à la diffusion de l’innova
 
 Le dispositif d’exonération de cotisations sociales à destination des jeunes entreprises innovantes permet de soutenir le développement de ces entreprises. Ce dispositif a été renforcé en 2014 avec une extension aux personnels affectés à des activités de prototypage et de conception de lignes pilotes de produits nouveaux, ainsi qu’une suppression de la dégressivité des exonérations pour accompagner dans la durée le développement de ces entreprises. La loi de finances pour 2017 a prolongé ce dispositif jusqu’en 2019.
 
-### • CAP’TRONIC
+### CAP’TRONIC
 
 Le programme CAP’TRONIC constitue une action structurante de diffusion des technologies du numérique, permettant aux TPE et PME de l’ensemble des secteurs industriels d’augmenter la valeur ajoutée de leur produits et d’améliorer leur compétitivité. L’action du programme est ciblée sur les technologies de l’électronique et du logiciel embarqué. L’intervention prend la forme d’un soutien par le conseil en innovation, mobilisant le savoir-faire et l’expérience du réseau territorial des ingénieurs CAP’TRONIC. En 2017, 3 441 PME ont bénéficié de l’aide du programme CAP’TRONIC.
 
@@ -12706,9 +12708,11 @@ Le LNE réalise des études, des recherches et des prestations relatives à la q
 
 Les grands axes du contrat d’objectifs du LNE 2017-2020 sont les suivants :
 
-· Axe 1 :maintenir le Réseau national de la métrologie française aux premiers rangs mondiaux, en appui aux entreprises et à la société : assurer une position de premier plan du Réseau dans la gouvernance européenne et mondiale de la métrologie, développer de nouvelles références et méthodes primaires dans le cadre de la redéfinition des unités du système international prévue pour la conférence générale des poids et mesures de 2018 et pour répondre aux besoins de l’industrie et de la société ;
+- Axe 1 :maintenir le Réseau national de la métrologie française aux premiers rangs mondiaux, en appui aux entreprises et à la société : assurer une position de premier plan du Réseau dans la gouvernance européenne et mondiale de la métrologie, développer de nouvelles références et méthodes primaires dans le cadre de la redéfinition des unités du système international prévue pour la conférence générale des poids et mesures de 2018 et pour répondre aux besoins de l’industrie et de la société ;
 
-·  Axe 2 :  développer des outils au service de la compétitivité des entreprises et d’un monde plus sûr : développer des référentiels et des méthodes d’essais et des référentiels de certification répondant aux besoins de l’industrie ; accroître le transfert de connaissances vers l’industrie ; · Axe 3 : pérenniser les actions spécifiques de soutien aux politiques publiques, en apportant l’expertise du LNE aux pouvoirs publics en matière de métrologie légale11, de réglementation, de normalisation et de surveillance du marché ; · Axe 4 : améliorer le pilotage et la performance de l’établissement en matière d’organisation, de ressources humaines, de politique marketing et commerciale et de rentabilité.
+- Axe 2 : développer des outils au service de la compétitivité des entreprises et d’un monde plus sûr : développer des référentiels et des méthodes d’essais et des référentiels de certification répondant aux besoins de l’industrie ; accroître le transfert de connaissances vers l’industrie ;
+- Axe 3 : pérenniser les actions spécifiques de soutien aux politiques publiques, en apportant l’expertise du LNE aux pouvoirs publics en matière de métrologie légale11, de réglementation, de normalisation et de surveillance du marché ;
+- Axe 4 : améliorer le pilotage et la performance de l’établissement en matière d’organisation, de ressources humaines, de politique marketing et commerciale et de rentabilité.
 
 La rationalisation des achats se poursuit en 2018 : suivi strict des engagements, mutualisation des achats et professionnalisation de la fonction achat grâce à l’accompagnement de la direction des achats de l’État.
 

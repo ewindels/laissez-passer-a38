@@ -391,9 +391,7 @@ Le programme « Patrimoines » vise à favoriser le développement d'une approch
 
 (rapprochement du Service national des travaux (SNT) avec l’Établissement de maîtrise d’ouvrage des travaux culturels (EMOC), achèvement de la réforme de la maîtrise d’ouvrage au sein du ministère, rapprochement de la Réunion des Musées Nationaux (RMN) avec les musées services à compétence nationale, transformation de certains musées jusqu’à présent services à compétence nationale en établissements publics), réflexion stratégique sur les activités commerciales de la RMN ;
 
-- la poursuite des opérations démarrées dans le cadre du plan de relance, dont la grande majorité concerne le
-
-programme Patrimoines et le lancement des opérations nouvelles rendues possibles par l’augmentation de 100 millions d’euros des crédits consacrés à la restauration et l’entretien des Monuments Historiques. En matière de conservation patrimoniale et de protection des espaces, le ministère élabore les règles communes et, plus généralement, vise à assurer la cohérence scientifique et technique de la politique d’ensemble menée dans les différents domaines du patrimoine. En outre, il entend renforcer les actions entreprises à des fins préventives. Ainsi, les programmes d'entretien des monuments et des sites archéologiques, de conservation préventive et de restauration dans le domaine des musées et de numérisation des archives sont poursuivis. Le Code du Patrimoine définit les procédures de protection des collections des musées disposant de l’appellation « Musées de France ». Son application exige que les musées poursuivent en 2010 les efforts réalisés au cours des dernières années notamment pour la réalisation du récolement décennal. Le secteur des monuments historiques a fait également l'objet d'une réforme de modernisation des procédures d’intervention qui vise à centrer les missions de l’État sur le contrôle scientifique et technique des travaux de restauration et d’entretien sur les objets et immeubles protégés. Cette réforme a été engagée par l'ordonnance n° 2005-1128 du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés. Les décrets d’application de cette ordonnance, en date du 22 juin 2009, ont été publiés au Journal officiel du 23 juin 2009 (décret relatif à l’assistance à maîtrise d’ouvrage des services de l’État chargés des monuments historiques, décret relatif à la maîtrise d’œuvre sur les immeubles classés au titre des monuments historiques, décret relatif au contrôle scientifique et technique des services de l’État sur la conservation des monuments historiques classés ou inscrits). Le décret relatif aux missions et aux rémunérations des techniciens-conseils agréés pour les orgues protégées au titre des monuments historiques visant, entre autres, le décret relatif au contrôle scientifique et technique précité, a également été publié le 23 juin 2009. Dans le cadre du Grenelle de l’environnement, le ministère de la culture et de la communication met en œuvre les politiques culturelles relatives à la qualité architecturale et paysagère des constructions et des projets d'aménagement et protège, conserve et valorise le patrimoine dans un objectif de développement durable et de qualité des territoires. Par ailleurs, dans le cadre des travaux du Grenelle de la mer, le ministère est également associé à la définition de la position de la France en matière de politique maritime pour les prochaines décennies. Enfin, le programme poursuivra en 2010 les chantiers de réalisation et de préparation de l’ouverture du nouveau site des Archives nationales à Pierrefitte-sur-Seine. La politique de préservation des patrimoines trouve son prolongement dans une démarche active de diffusion auprès du public et des gestionnaires du patrimoine. Conformément aux engagements ministériels, le programme entend renforcer son intervention en faveur de la démocratisation et de l’éducation artistique et culturelle. La valorisation des patrimoines emprunte deux voies distinctes et complémentaires. Le ministère encourage la fréquentation du public et favorise l'accès aux collections, notamment via les nouvelles technologies, même si les nouveaux supports ne peuvent remplacer le contact physique de l’« œuvre » ou du document. L'action du ministère vise donc à améliorer, grâce à une politique des publics active, la fréquentation des institutions et des sites patrimoniaux, en portant une attention toute particulière au jeune public – en particulier avec la nouvelle mesure de gratuité en vigueur depuis avril 2009 pour les jeunes de l'Union européenne âgés entre 18 et 25 ans – et aux publics à mobilité réduite, en mettant en œuvre des mesures spécifiques d'accès. Des événements sont par ailleurs organisés régulièrement pour sensibiliser le grand public à la richesse et à la diversité des patrimoines sur l'ensemble du territoire : « les journées européennes du patrimoine », « la nuit des musées », « les portes du temps » ou « une ville, une œuvre » constituent des moments privilégiés, des occasions de rencontre avec le public. Un autre enjeu du ministère consiste à mobiliser de nouvelles sources d’enrichissement dans l’intérêt de la sauvegarde de notre patrimoine. Le ministère de la culture et de la communication entend en effet développer toutes formes de partenariat, notamment par une recherche active de mécénats tant pour la réalisation de travaux que pour l’acquisition de biens culturels. Enfin, des efforts comparables dans le domaine de la gestion publique ainsi que dans le pilotage des réseaux, en particulier des opérateurs du programme, doivent être poursuivis. La contractualisation avec les opérateurs du programme doit ainsi être généralisée, ainsi que l’envoi de lettres de mission pour chaque directeur d’établissement public nouvellement nommé. Dans le cadre de la mise en œuvre de la révision générale des politiques publiques (RGPP), les services relevant du programme Patrimoines ont été appelés à travailler à la réduction du nombre de directions centrales et à leur recentrage sur des missions de pilotage, de stratégie et d'expertise s'appuyant sur la référence aux métiers de la culture. La future direction générale des patrimoines, qui sera créée avant la fin de l’année 2009, sera issue de la fusion des actuelles direction de l’architecture et du patrimoine, direction des archives de France et direction des musées de France. La direction du livre et de la lecture rejoindra la nouvelle direction générale des médias et des industries culturelles et la délégation générale à la langue française et aux langues de France sera rattachée directement au ministre. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- la poursuite des opérations démarrées dans le cadre du plan de relance, dont la grande majorité concerne le programme Patrimoines et le lancement des opérations nouvelles rendues possibles par l’augmentation de 100 millions d’euros des crédits consacrés à la restauration et l’entretien des Monuments Historiques. En matière de conservation patrimoniale et de protection des espaces, le ministère élabore les règles communes et, plus généralement, vise à assurer la cohérence scientifique et technique de la politique d’ensemble menée dans les différents domaines du patrimoine. En outre, il entend renforcer les actions entreprises à des fins préventives. Ainsi, les programmes d'entretien des monuments et des sites archéologiques, de conservation préventive et de restauration dans le domaine des musées et de numérisation des archives sont poursuivis. Le Code du Patrimoine définit les procédures de protection des collections des musées disposant de l’appellation « Musées de France ». Son application exige que les musées poursuivent en 2010 les efforts réalisés au cours des dernières années notamment pour la réalisation du récolement décennal. Le secteur des monuments historiques a fait également l'objet d'une réforme de modernisation des procédures d’intervention qui vise à centrer les missions de l’État sur le contrôle scientifique et technique des travaux de restauration et d’entretien sur les objets et immeubles protégés. Cette réforme a été engagée par l'ordonnance n° 2005-1128 du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés. Les décrets d’application de cette ordonnance, en date du 22 juin 2009, ont été publiés au Journal officiel du 23 juin 2009 (décret relatif à l’assistance à maîtrise d’ouvrage des services de l’État chargés des monuments historiques, décret relatif à la maîtrise d’œuvre sur les immeubles classés au titre des monuments historiques, décret relatif au contrôle scientifique et technique des services de l’État sur la conservation des monuments historiques classés ou inscrits). Le décret relatif aux missions et aux rémunérations des techniciens-conseils agréés pour les orgues protégées au titre des monuments historiques visant, entre autres, le décret relatif au contrôle scientifique et technique précité, a également été publié le 23 juin 2009. Dans le cadre du Grenelle de l’environnement, le ministère de la culture et de la communication met en œuvre les politiques culturelles relatives à la qualité architecturale et paysagère des constructions et des projets d'aménagement et protège, conserve et valorise le patrimoine dans un objectif de développement durable et de qualité des territoires. Par ailleurs, dans le cadre des travaux du Grenelle de la mer, le ministère est également associé à la définition de la position de la France en matière de politique maritime pour les prochaines décennies. Enfin, le programme poursuivra en 2010 les chantiers de réalisation et de préparation de l’ouverture du nouveau site des Archives nationales à Pierrefitte-sur-Seine. La politique de préservation des patrimoines trouve son prolongement dans une démarche active de diffusion auprès du public et des gestionnaires du patrimoine. Conformément aux engagements ministériels, le programme entend renforcer son intervention en faveur de la démocratisation et de l’éducation artistique et culturelle. La valorisation des patrimoines emprunte deux voies distinctes et complémentaires. Le ministère encourage la fréquentation du public et favorise l'accès aux collections, notamment via les nouvelles technologies, même si les nouveaux supports ne peuvent remplacer le contact physique de l’« œuvre » ou du document. L'action du ministère vise donc à améliorer, grâce à une politique des publics active, la fréquentation des institutions et des sites patrimoniaux, en portant une attention toute particulière au jeune public – en particulier avec la nouvelle mesure de gratuité en vigueur depuis avril 2009 pour les jeunes de l'Union européenne âgés entre 18 et 25 ans – et aux publics à mobilité réduite, en mettant en œuvre des mesures spécifiques d'accès. Des événements sont par ailleurs organisés régulièrement pour sensibiliser le grand public à la richesse et à la diversité des patrimoines sur l'ensemble du territoire : « les journées européennes du patrimoine », « la nuit des musées », « les portes du temps » ou « une ville, une œuvre » constituent des moments privilégiés, des occasions de rencontre avec le public. Un autre enjeu du ministère consiste à mobiliser de nouvelles sources d’enrichissement dans l’intérêt de la sauvegarde de notre patrimoine. Le ministère de la culture et de la communication entend en effet développer toutes formes de partenariat, notamment par une recherche active de mécénats tant pour la réalisation de travaux que pour l’acquisition de biens culturels. Enfin, des efforts comparables dans le domaine de la gestion publique ainsi que dans le pilotage des réseaux, en particulier des opérateurs du programme, doivent être poursuivis. La contractualisation avec les opérateurs du programme doit ainsi être généralisée, ainsi que l’envoi de lettres de mission pour chaque directeur d’établissement public nouvellement nommé. Dans le cadre de la mise en œuvre de la révision générale des politiques publiques (RGPP), les services relevant du programme Patrimoines ont été appelés à travailler à la réduction du nombre de directions centrales et à leur recentrage sur des missions de pilotage, de stratégie et d'expertise s'appuyant sur la référence aux métiers de la culture. La future direction générale des patrimoines, qui sera créée avant la fin de l’année 2009, sera issue de la fusion des actuelles direction de l’architecture et du patrimoine, direction des archives de France et direction des musées de France. La direction du livre et de la lecture rejoindra la nouvelle direction générale des médias et des industries culturelles et la délégation générale à la langue française et aux langues de France sera rattachée directement au ministre. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
@@ -707,20 +705,14 @@ La mise en œuvre de cette politique s’appuie sur :
 
 - le contrôle scientifique et technique assuré par le personnel d’État mis à disposition des Archives départementales ;
 
-- le réseau des directions régionales des affaires culturelles (DRAC), qui agissent en partenariat étroit avec les
+- le réseau des directions régionales des affaires culturelles (DRAC), qui agissent en partenariat étroit avec les collectivités territoriales et les acteurs culturels régionaux. Les DRAC exercent une fonction de conseil, d’expertise, d’analyse, d’impulsion et de soutien financier à des projets ou à des structures. Au sein des DRAC, les services patrimoniaux des DRAC, constitués des conservations régionales des monuments historiques, des services régionaux de l’archéologie et des conseillers pour l’ethnologie ont pour mission d’étudier, de protéger, de conserver et de mettre en valeur les monuments historiques ainsi que les patrimoines archéologique et ethnologique, qu’ils appartiennent ou non à l’État. Les 100 services départementaux de l’architecture et du patrimoine (SDAP) exercent quant à eux une mission de conseil et de promotion d’une architecture et d’un urbanisme de qualité auprès des collectivités territoriales et des particuliers, ils sont chargés de la délivrance d’avis sur les projets modifiant les espaces protégés – bâtis ou naturels et de la conservation des palais nationaux et des monuments historiques affectés au ministère chargé de la culture. Ils assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques. Enfin, les conseillers pour les musées auprès des DRAC sont chargés de veiller au respect des dispositions du code du patrimoine relatives aux musées de France et d'apporter leur soutien aux responsables des musées de France pour la mise en œuvre de leurs missions. La politique patrimoniale s’appuie enfin sur :
 
-collectivités territoriales et les acteurs culturels régionaux. Les DRAC exercent une fonction de conseil, d’expertise, d’analyse, d’impulsion et de soutien financier à des projets ou à des structures. Au sein des DRAC, les services patrimoniaux des DRAC, constitués des conservations régionales des monuments historiques, des services régionaux de l’archéologie et des conseillers pour l’ethnologie ont pour mission d’étudier, de protéger, de conserver et de mettre en valeur les monuments historiques ainsi que les patrimoines archéologique et ethnologique, qu’ils appartiennent ou non à l’État. Les 100 services départementaux de l’architecture et du patrimoine (SDAP) exercent quant à eux une mission de conseil et de promotion d’une architecture et d’un urbanisme de qualité auprès des collectivités territoriales et des particuliers, ils sont chargés de la délivrance d’avis sur les projets modifiant les espaces protégés – bâtis ou naturels et de la conservation des palais nationaux et des monuments historiques affectés au ministère chargé de la culture. Ils assurent également la maîtrise d’œuvre des travaux d’entretien des édifices classés au titre des monuments historiques. Enfin, les conseillers pour les musées auprès des DRAC sont chargés de veiller au respect des dispositions du code du patrimoine relatives aux musées de France et d'apporter leur soutien aux  responsables des musées de France pour la mise en œuvre de leurs missions. La politique patrimoniale s’appuie enfin sur :
-
-- un réseau d'opérateurs sous tutelle : les Arts Décoratifs, la Bibliothèque Nationale de France, le Centre des
-
-monuments nationaux (CMN), la cité de l’architecture et du patrimoine (CAPA), le CNAC Georges Pompidou, le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’établissement public de maîtrise d’ouvrage des travaux culturels (EMOC), l’établissement public du musée et du domaine national de Versailles (EPV), l'Institut National d'Histoire de l'Art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée d'Orsay, le musée du Quai Branly, le musée Rodin et la Réunion des musées nationaux (RMN) ;
+- un réseau d'opérateurs sous tutelle : les Arts Décoratifs, la Bibliothèque Nationale de France, le Centre des monuments nationaux (CMN), la cité de l’architecture et du patrimoine (CAPA), le CNAC Georges Pompidou, le Domaine national de Chambord, l'établissement public du château de Fontainebleau, l’établissement public de maîtrise d’ouvrage des travaux culturels (EMOC), l’établissement public du musée et du domaine national de Versailles (EPV), l'Institut National d'Histoire de l'Art (INHA), l’Institut national de recherches archéologiques préventives (INRAP), le musée Guimet, le musée Gustave Moreau, le musée Jean-Jacques Henner, le musée du Louvre, le musée d'Orsay, le musée du Quai Branly, le musée Rodin et la Réunion des musées nationaux (RMN) ;
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 175 Patrimoines 31 -->
 
-- un réseau de services à compétence nationale sous contrôle du ministère : le Service national des travaux (SNT),
-
-les vingt-et-un musées nationaux, ainsi que l'Aquarium de la Porte Dorée, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherches sur les monuments historiques (LRMH), le service des bibliothèques, des archives et de la documentation générale des musées de France, la Médiathèque de l’Architecture et du Patrimoine, le Département des recherches archéologiques subaquatiques et sous-marines (DRASSM), le Musée des Plans-reliefs et les trois services d’Archives nationales : les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
+- un réseau de services à compétence nationale sous contrôle du ministère : le Service national des travaux (SNT), les vingt-et-un musées nationaux, ainsi que l'Aquarium de la Porte Dorée, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherches sur les monuments historiques (LRMH), le service des bibliothèques, des archives et de la documentation générale des musées de France, la Médiathèque de l’Architecture et du Patrimoine, le Département des recherches archéologiques subaquatiques et sous-marines (DRASSM), le Musée des Plans-reliefs et les trois services d’Archives nationales : les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
 
 ### Coordination du programme
 
@@ -757,25 +749,17 @@ Le ministère de la culture et de la communication poursuit une double mission :
 
 - recenser, étudier et valoriser auprès des publics les plus larges et divers possibles ces patrimoines. Le patrimoine archéologique, monumental, mobilier, architectural, urbain et paysager apparaît de plus en plus comme un facteur nécessaire d'identité culturelle et de développement local et social. Il contribue également au rayonnement de la France, à l’économie touristique et à l’attractivité des territoires. Une importante démarche de modernisation a été engagée, dont les grandes orientations ont été fixées par le Plan national pour le patrimoine adopté en septembre 2003 par le Gouvernement, en Conseil des ministres, laissant à l’État un rôle de garant d’une politique nationale forte dans le domaine des monuments historiques. Ce plan prévoit notamment :
 
-- de développer des incitations juridiques et fiscales permettant de favoriser l'action des propriétaires privés et des
-
-associations. Les avantages fiscaux de la loi n° 2003-709 du 1er août 2003 relative au mécénat, aux associations et aux fondations ont été étendus en 2006 aux propriétaires de monuments historiques privés et viennent s’ajouter aux exonérations fiscales existantes, notamment en ce qui concerne les travaux de conservation ou de restauration ;
+- de développer des incitations juridiques et fiscales permettant de favoriser l'action des propriétaires privés et des associations. Les avantages fiscaux de la loi n° 2003-709 du 1er août 2003 relative au mécénat, aux associations et aux fondations ont été étendus en 2006 aux propriétaires de monuments historiques privés et viennent s’ajouter aux exonérations fiscales existantes, notamment en ce qui concerne les travaux de conservation ou de restauration ;
 
 - de simplifier les procédures en matière de protection et d’autorisations de travaux sur les monuments historiques.
 
 C’est l’objet de l’ordonnance n° 2005-1128 du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés ;
 
-- d’encourager l'intervention des collectivités territoriales en faveur du patrimoine par des mesures de
+- d’encourager l'intervention des collectivités territoriales en faveur du patrimoine par des mesures de décentralisation, ce volet ayant été concrétisé par la loi du 13 août 2004 relative aux libertés et aux responsabilités locales, qui consacre la reconnaissance du rôle des collectivités territoriales (services de l’inventaire en région transférés au 1er février 2007. 69 monuments historiques appartenant à l’État ont fait l’objet d’une demande de transfert de propriété à titre gratuit prévu dans l’article 97 de la loi. 56 conventions de transfert ont été signées et 9 sont en cours de signature ;
 
-décentralisation, ce volet ayant été concrétisé par la loi du 13 août 2004 relative aux libertés et aux responsabilités locales, qui consacre la reconnaissance du rôle des collectivités territoriales (services de l’inventaire en région transférés au 1er février 2007. 69 monuments historiques appartenant à l’État ont fait l’objet d’une demande de transfert de propriété à titre gratuit prévu dans l’article 97 de la loi. 56 conventions de transfert ont été signées et 9 sont en cours de signature ;
+- d’encourager l'intervention des propriétaires publics (autres que l’État) et privés ou affectataires domaniaux de monuments historiques, en réaffirmant que la maîtrise d’ouvrage est une de leurs compétences. L’ordonnance précitée du 8 septembre 2005, qui rappelle ce principe, modernise en conséquence le régime de maîtrise d’œuvre en instituant pour les propriétaires autres que l’État la liberté de choix du maître d’œuvre parmi les catégories de professionnels habilités à intervenir sur les monuments classés. Les décrets d’application ont été publiés au Journal officiel du 23 juin 2009 (décret relatif à l’assistance à maîtrise d’ouvrage des services de l’État chargés des monuments historiques, décret relatif à la maîtrise d’œuvre sur les immeubles classés au titre des monuments historiques). Le décret relatif aux missions et aux rémunérations des techniciens-conseils agréés pour les orgues protégées au titre des monuments historiques visant, entre autres, le décret relatif au contrôle scientifique et technique précité, a également été publié le 23 juin 2009.
 
-- d’encourager l'intervention des propriétaires publics (autres que l’État) et privés ou affectataires domaniaux de
-
-monuments historiques, en réaffirmant que la maîtrise d’ouvrage est une de leurs compétences. L’ordonnance précitée du 8 septembre 2005, qui rappelle ce principe, modernise en conséquence le régime de maîtrise d’œuvre en instituant pour les propriétaires autres que l’État la liberté de choix du maître d’œuvre parmi les catégories de professionnels habilités à intervenir sur les monuments classés. Les décrets d’application ont été publiés au Journal officiel du 23 juin 2009 (décret relatif à l’assistance à maîtrise d’ouvrage des services de l’État chargés des monuments historiques, décret relatif à la maîtrise d’œuvre sur les immeubles classés au titre des monuments historiques). Le décret relatif aux missions et aux rémunérations des techniciens-conseils agréés pour les orgues protégées au titre des monuments historiques visant, entre autres, le décret relatif au contrôle scientifique et technique précité, a également été publié le 23 juin 2009.
-
-- Dans le prolongement de ces mesures de modernisation, a été lancé en 2007 un important chantier visant à
-
-rationaliser la maîtrise d’ouvrage de l’État qui a abouti à des préconisations à mettre en œuvre  à compter de 2009, notamment le transfert de la maîtrise d'ouvrage au Centre des monuments nationaux (CMN) des travaux de restauration et d'entretien des monuments nationaux qui lui sont remis en dotation (en application de l'article 48 de la loi de finances pour 2007).
+- Dans le prolongement de ces mesures de modernisation, a été lancé en 2007 un important chantier visant à rationaliser la maîtrise d’ouvrage de l’État qui a abouti à des préconisations à mettre en œuvre à compter de 2009, notamment le transfert de la maîtrise d'ouvrage au Centre des monuments nationaux (CMN) des travaux de restauration et d'entretien des monuments nationaux qui lui sont remis en dotation (en application de l'article 48 de la loi de finances pour 2007).
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 175 Patrimoines 33 -->
@@ -792,17 +776,11 @@ La protection des immeubles, des objets mobiliers et des orgues protégées au t
 
 Le ministère de la culture et de la communication soutient les actions qui favorisent le développement de la fréquentation par le public des lieux patrimoniaux et architecturaux, grâce à une politique active, au travers, notamment, de multiples événements tels que l'organisation des “ Journées du patrimoine ” ou les actions du Centre des monuments nationaux (CMN), ainsi qu’au travers de sa participation aux politiques nationales d'éducation artistique et culturelle à l'école et à la politique de la ville. Une attention toute particulière est portée dans ce cadre au jeune public et aux publics à mobilité réduite. Le ministère de la culture et de la communication s’est engagé parallèlement dans une politique active de développement de l’accès au patrimoine via les nouvelles technologies de l’information. L’action du ministère de la culture et de la communication en faveur de la diffusion s'appuie sur :
 
-- trois établissements publics : le Centre des monuments nationaux (CMN), le Domaine national de Chambord et
+- trois établissements publics : le Centre des monuments nationaux (CMN), le Domaine national de Chambord et l’Institut national de recherches archéologiques préventives (INRAP) ;
 
-l’Institut national de recherches archéologiques préventives (INRAP) ;
+- des services à compétence nationale (la Médiathèque de l’architecture et du patrimoine, le Musée des plans et reliefs) et des services tels que le Centre national de la préhistoire ;
 
-- des services à compétence nationale (la Médiathèque de l’architecture et du patrimoine, le Musée des plans et
-
-reliefs) et des services tels que le Centre national de la préhistoire ;
-
-- de nombreuses collaborations internationales, notamment en Europe (cf. le programme 224 « Transmission des
-
-savoirs et démocratisation de la culture »).
+- de nombreuses collaborations internationales, notamment en Europe (cf. le programme 224 « Transmission des savoirs et démocratisation de la culture »).
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2010 -->
@@ -819,17 +797,11 @@ Entre autres illustrations de cette politique, les services du ministère sont p
 
 La mise en œuvre de cet axe passe par la création et la gestion des espaces protégés. Le ministère de la culture et de la communication, outre sa participation à la gestion des sites protégés au titre de la loi de 1930 sur les sites, intervient directement sur les trois autres grandes familles d’espaces protégés distinguées par la réglementation :
 
-- les abords des monuments historiques : la loi impose un droit de regard de l’architecte des bâtiments de France sur
+- les abords des monuments historiques : la loi impose un droit de regard de l’architecte des bâtiments de France sur toute intervention envisagée à l’intérieur d’un périmètre de protection de 500 mètres de rayon autour des monuments historiques. Depuis la loi du 13 décembre 2000 dite “ solidarité et renouvellement urbain ” (SRU), complétée par l’ordonnance du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés, le périmètre de 500 mètres peut soit être modifié soit directement céder la place au moment de la protection d’un édifice au titre des monuments historiques à un périmètre de protection adapté, après accord de la commune ;
 
-toute intervention envisagée à l’intérieur d’un périmètre de protection de 500 mètres de rayon autour des monuments historiques. Depuis la loi du 13 décembre 2000 dite “ solidarité et renouvellement urbain ” (SRU), complétée par l’ordonnance du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés, le périmètre de 500 mètres peut soit être modifié soit directement céder la place au moment de la protection d’un édifice au titre des monuments historiques à un périmètre de protection adapté, après accord de la commune ;
+- les secteurs sauvegardés : la procédure prévue par la loi du 4 août 1962, dite “ loi Malraux ”, permet de préserver des ensembles urbains constitués. Ces secteurs sont choisis au regard de leur qualité architecturale et urbaine pour leur intérêt historique, esthétique et culturel. Depuis la décentralisation, le plan de sauvegarde et de mise en valeur (PSMV) est le seul document d’urbanisme dont l’élaboration et la gestion restent de la compétence de l’État ;
 
-- les secteurs sauvegardés : la procédure prévue par la loi du 4 août 1962, dite “ loi Malraux ”, permet de préserver
-
-des ensembles urbains constitués. Ces secteurs sont choisis au regard de leur qualité architecturale et urbaine pour leur intérêt historique, esthétique et culturel. Depuis la décentralisation, le plan de sauvegarde et de mise en valeur (PSMV) est le seul document d’urbanisme dont l’élaboration et la gestion restent de la compétence de l’État ;
-
-- les zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) : cette procédure instituée par la
-
-loi de décentralisation du 7 janvier 1983, vise à donner aux communes un rôle actif dans la protection, la gestion et la mise en valeur de leur patrimoine. Cette procédure a été complétée par l’ordonnance du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés qui a placé la responsabilité de la création des ZPPAUP entre les mains des collectivités territoriales (communes ou groupements de communes). Les services départementaux de l’architecture et du patrimoine (SDAP) prennent part à la mise en place de la protection de ces espaces et à la définition des prescriptions et recommandations qui y seront appliquées ; ils sont chargés de la mise en œuvre de ces dernières. Par ailleurs, le soutien et le développement de la qualité architecturale passent par la qualité de la réalisation des équipements publics. Cette politique est conduite par la direction générale des patrimoines et la mission interministérielle pour la qualité des constructions publiques (MIQCP), qui résulte d’une coopération entre les ministères chargés de l’équipement, du logement et de la culture. Elle développe des actions d’assistance à la maîtrise d’ouvrage, participe à l’évolution des textes législatifs et réglementaires (notamment européens), mène des actions de sensibilisation et de formation des maîtres d’ouvrage publics et des professionnels. Le Plan national pour le patrimoine et le Plan d’action en faveur de l’architecture annoncé par le Président de la République, lors de l’inauguration de la Cité de l’architecture et du patrimoine, le 17 septembre 2007, mettent l’accent, entre autres chantiers, sur le développement de l’architecture et du patrimoine et sur le renforcement des actions de sensibilisation des publics, en particulier des jeunes.
+- les zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) : cette procédure instituée par la loi de décentralisation du 7 janvier 1983, vise à donner aux communes un rôle actif dans la protection, la gestion et la mise en valeur de leur patrimoine. Cette procédure a été complétée par l’ordonnance du 8 septembre 2005 relative aux monuments historiques et aux espaces protégés qui a placé la responsabilité de la création des ZPPAUP entre les mains des collectivités territoriales (communes ou groupements de communes). Les services départementaux de l’architecture et du patrimoine (SDAP) prennent part à la mise en place de la protection de ces espaces et à la définition des prescriptions et recommandations qui y seront appliquées ; ils sont chargés de la mise en œuvre de ces dernières. Par ailleurs, le soutien et le développement de la qualité architecturale passent par la qualité de la réalisation des équipements publics. Cette politique est conduite par la direction générale des patrimoines et la mission interministérielle pour la qualité des constructions publiques (MIQCP), qui résulte d’une coopération entre les ministères chargés de l’équipement, du logement et de la culture. Elle développe des actions d’assistance à la maîtrise d’ouvrage, participe à l’évolution des textes législatifs et réglementaires (notamment européens), mène des actions de sensibilisation et de formation des maîtres d’ouvrage publics et des professionnels. Le Plan national pour le patrimoine et le Plan d’action en faveur de l’architecture annoncé par le Président de la République, lors de l’inauguration de la Cité de l’architecture et du patrimoine, le 17 septembre 2007, mettent l’accent, entre autres chantiers, sur le développement de l’architecture et du patrimoine et sur le renforcement des actions de sensibilisation des publics, en particulier des jeunes.
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 175 Patrimoines 35 -->
@@ -838,17 +810,11 @@ loi de décentralisation du 7 janvier 1983, vise à donner aux communes un rôle
 
 L’enjeu de cette politique est de faire émerger une véritable culture architecturale et urbaine. Pour cela, trois démarches complémentaires sont poursuivies :
 
-- la création d’événements tels que le grand prix national de l’architecture, l’opération nationale “ Vivre les Villes ” qui
+- la création d’événements tels que le grand prix national de l’architecture, l’opération nationale “ Vivre les Villes ” qui permet au public le plus large d’être sensibilisé à l’architecture et à l’urbanisme ;
 
-permet au public le plus large d’être sensibilisé à l’architecture et à l’urbanisme ;
+- le développement des manifestations existantes (Prix grand public de l’architecture ; Nouveaux albums des jeunes architectes) ;
 
-- le développement des manifestations existantes (Prix grand public de l’architecture ; Nouveaux albums des jeunes
-
-architectes) ;
-
-- la formation et la sensibilisation du public et des acteurs de l’aménagement et de la construction par des actions
-
-ponctuelles, notamment auprès des scolaires (notamment dans le cadre de l’introduction de l’histoire des arts à la l’école à la rentrée 2009), des élus et des maîtres d’ouvrage (sensibilisation à l’architecture contemporaine). La Cité de l’architecture et du patrimoine (CAPA) joue un rôle de tête de réseau à même de promouvoir des partenariats avec les institutions de diffusion de l’architecture et du patrimoine. Cette politique vise aussi à développer les actions des conseillers pour l’architecture en DRAC, ainsi que les services de proximité que constituent les services départementaux de l’architecture et du patrimoine (SDAP) :
+- la formation et la sensibilisation du public et des acteurs de l’aménagement et de la construction par des actions ponctuelles, notamment auprès des scolaires (notamment dans le cadre de l’introduction de l’histoire des arts à la l’école à la rentrée 2009), des élus et des maîtres d’ouvrage (sensibilisation à l’architecture contemporaine). La Cité de l’architecture et du patrimoine (CAPA) joue un rôle de tête de réseau à même de promouvoir des partenariats avec les institutions de diffusion de l’architecture et du patrimoine. Cette politique vise aussi à développer les actions des conseillers pour l’architecture en DRAC, ainsi que les services de proximité que constituent les services départementaux de l’architecture et du patrimoine (SDAP) :
 
 - veiller à la sensibilisation des autorités et administrations locales et du public à la qualité des constructions et à la mise en valeur des espaces naturels et bâtis ;
 
@@ -885,21 +851,15 @@ Le ministère de la culture et de la communication s’appuie sur :
 
 - des outils destinés à une meilleure connaissance des publics et de leurs pratiques culturelles ;
 
-- une politique volontariste de diffusion culturelle reposant sur le développement de services des publics, sur une
+- une politique volontariste de diffusion culturelle reposant sur le développement de services des publics, sur une offre adaptée aux différents publics et sur le recours aux technologies de la communication ;
 
-offre adaptée aux différents publics et sur le recours aux technologies de la communication ;
-
-- une politique tarifaire et des mesures élargies d'accès gratuit aux musées contribuant aux objectifs d'égal accès
-
-de tous à la culture et de développement de l'éducation artistique. Le ministère de la culture et de la communication vise à faire du musée un outil d’aménagement culturel du territoire en promouvant le rééquilibrage des territoires, en prenant en compte les politiques patrimoniales mises en œuvre par les collectivités territoriales. Les projets de création ou de rénovation de musées ont notamment pour objectif de renforcer les pôles muséaux dans les villes moyennes et de créer une offre culturelle plus équilibrée et mieux répartie.
+- une politique tarifaire et des mesures élargies d'accès gratuit aux musées contribuant aux objectifs d'égal accès de tous à la culture et de développement de l'éducation artistique. Le ministère de la culture et de la communication vise à faire du musée un outil d’aménagement culturel du territoire en promouvant le rééquilibrage des territoires, en prenant en compte les politiques patrimoniales mises en œuvre par les collectivités territoriales. Les projets de création ou de rénovation de musées ont notamment pour objectif de renforcer les pôles muséaux dans les villes moyennes et de créer une offre culturelle plus équilibrée et mieux répartie.
 
 ### La réorganisation des musées nationaux et de la Réunion des musées nationaux
 
 La modernisation des liens entre la direction générale des patrimoines, la RMN et les services à compétence nationale (SCN) doit permettre la réalisation de trois objectifs :
 
-- renforcer la capacité de pilotage stratégique de la direction générale des patrimoines (détermination des objectifs
-
-et des priorités) ;
+- renforcer la capacité de pilotage stratégique de la direction générale des patrimoines (détermination des objectifs et des priorités) ;
 
 - poursuivre la responsabilisation des SCN, véritables « opérateurs » de la politique nationale ;
 
@@ -915,16 +875,12 @@ Une réflexion stratégique est également en cours dans le cadre de la RGPP con
 
 Le patrimoine archivistique constitue un élément essentiel de la mémoire et de l’histoire. La conservation des archives est assurée aussi bien pour la documentation historique de la recherche que pour les besoins de la gestion et de la justification des droits des personnes physiques ou morales, publiques ou privées. Le ministère de la culture et de la communication a pour mission d’élaborer les règles applicables aux archives et d’en contrôler l’application, exception faite des ministères des affaires étrangères et de la défense, d’exercer le contrôle scientifique et technique sur l’ensemble des archives publiques, d’assurer le contrôle et la conservation des archives courantes, de veiller à la sauvegarde des archives privées présentant, du point de vue de l’histoire, un intérêt public, enfin, de favoriser l’accès des publics aux archives. La loi relative aux archives modifiant le code du Patrimoine a été promulguée le 15 juillet 2008. Elle poursuit trois objectifs :
 
-- faciliter l’accès aux archives : cela se traduit par l’affirmation du principe de libre communication des archives
-
-publiques, et, pour les documents dont le contenu correspond à des secrets protégés par la loi, par un abaissement des délais de communication. On remarque, un an après son adoption, une réduction de moitié des demandes de dérogations ;
+- faciliter l’accès aux archives : cela se traduit par l’affirmation du principe de libre communication des archives publiques, et, pour les documents dont le contenu correspond à des secrets protégés par la loi, par un abaissement des délais de communication. On remarque, un an après son adoption, une réduction de moitié des demandes de dérogations ;
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 175 Patrimoines 37 -->
 
-- mieux protéger les archives publiques et privées : en réaffirmant, notamment, le caractère public des archives des
-
-hommes politiques, et, en autorisant le recours à des sociétés privées d’archivage pour la conservation des archives courantes et intermédiaires dans des conditions d’encadrement strictes ;
+- mieux protéger les archives publiques et privées : en réaffirmant, notamment, le caractère public des archives des hommes politiques, et, en autorisant le recours à des sociétés privées d’archivage pour la conservation des archives courantes et intermédiaires dans des conditions d’encadrement strictes ;
 
 - renforcer les sanctions qui punissent les atteintes aux archives. La politique du ministère de la culture et de la communication s’articule autour de deux axes majeurs :
 
@@ -952,9 +908,7 @@ Afin de permettre au public de s’orienter dans la masse des documents conserv�
 
 En se fondant sur le patrimoine archivistique, l’objectif est d’engager des actions scientifiques, culturelles, pédagogiques, civiques, sur les thèmes pouvant répondre aux attentes du public le plus large. Les Archives nationales sont regroupées en trois services à compétence nationale (SCN) :
 
-- le SCN Archives Nationales est implanté sur trois sites : Paris, Fontainebleau et Pierrefitte-sur-Seine dont
-
-l’ouverture est prévue en 2012. Ce nouvel équipement permettra de répondre aux enjeux de stockage et aux nouvelles normes de conservation et d’accessibilité au public, aux enjeux de modernisation grâce à la mise en place d’un système d’information archivistique qui optimisera la gestion des archives et permettra de fluidifier l’information grâce à un accès Internet notamment.
+- le SCN Archives Nationales est implanté sur trois sites : Paris, Fontainebleau et Pierrefitte-sur-Seine dont l’ouverture est prévue en 2012. Ce nouvel équipement permettra de répondre aux enjeux de stockage et aux nouvelles normes de conservation et d’accessibilité au public, aux enjeux de modernisation grâce à la mise en place d’un système d’information archivistique qui optimisera la gestion des archives et permettra de fluidifier l’information grâce à un accès Internet notamment.
 
 - le SCN Archives nationales d’Outre-mer situé à Aix-en-Provence ;
 
@@ -973,33 +927,21 @@ En matière de patrimoine écrit, le ministère de la culture et de la communica
 
 L’action patrimoniale de la BnF s’exerce d’abord sur les collections dont elle a la garde : plus de 12 millions de documents imprimés, 1 million de documents audiovisuels, plusieurs centaines de milliers de manuscrits, 13 millions d’estampes et de photographies, 600 000 cartes et plans, près de 1 million de partitions musicales, 600 000 monnaies, médailles et antiques. Elle comprend plusieurs volets complémentaires :
 
-- une politique nationale d'acquisition et de conservation, en particulier dans le cadre du dépôt légal (code du
+- une politique nationale d'acquisition et de conservation, en particulier dans le cadre du dépôt légal (code du patrimoine et décret du 31 décembre 1993 modifié en juin 2006) - qui permet de collecter chaque année plus de 60 000 nouvelles monographies et 62 000 titres de périodiques dans les collections de l’État - mais aussi à travers des programmes spécifiques de conservation préventive, de restauration, de reproduction, de sauvegarde et de numérisation ou encore de sûreté portant sur tout ou partie des collections. Comme suite à la loi du 1er août 2006 sur le droit d'auteur et les droits voisins dans la société de l'information, les années 2010, 2011 et 2012 verront la poursuite de la mise en place d'un circuit complet de traitement des documents numériques avec la réalisation du système de préservation et d'archivage SPAR et la création d'un dépôt légal du Web, en concertation avec l'Institut national de l'audiovisuel ; une politique de signalement à travers le développement de bases documentaires nationales (Catalogue général des imprimés de la BnF, catalogue des manuscrits « Archives et manuscrits ») offrant aujourd’hui près de 9 millions de notices bibliographiques en ligne et constituant pour certaines un réservoir bibliographique à destination des autres bibliothèques françaises ;
 
-patrimoine et décret du 31 décembre 1993 modifié en juin 2006) - qui permet de collecter chaque année plus de 60 000 nouvelles monographies et 62 000 titres de périodiques dans les collections de l’État - mais aussi à travers des programmes spécifiques de conservation préventive, de restauration, de reproduction, de sauvegarde et de numérisation ou encore de sûreté portant sur tout ou partie des collections. Comme suite à la loi du 1er août 2006 sur le droit d'auteur et les droits voisins dans la société de l'information, les années 2010, 2011 et 2012 verront la poursuite de la mise en place d'un circuit complet de traitement des documents numériques avec la réalisation du système de préservation et d'archivage SPAR et la création d'un dépôt légal du Web, en concertation avec l'Institut national de l'audiovisuel ; une politique de signalement à travers le développement de bases documentaires nationales (Catalogue général des imprimés de la BnF, catalogue des manuscrits « Archives et manuscrits ») offrant aujourd’hui près de 9 millions de notices bibliographiques en ligne et constituant pour certaines un réservoir bibliographique à destination des autres bibliothèques françaises ;
+- une politique de diffusion avec le développement de la bibliothèque numérique Gallica et le lancement de nouveaux programmes de numérisation (livres rares, documents spécialisés, presse), notamment dans le cadre de marchés de numérisation soutenus par le Centre national du Livre ;
 
-- une politique de diffusion avec le développement de la bibliothèque numérique Gallica et le lancement de nouveaux
-
-programmes de numérisation (livres rares, documents spécialisés, presse), notamment dans le cadre de marchés de numérisation soutenus par le Centre national du Livre ;
-
-- une politique de communication au public dans le respect des impératifs de la conservation : environ 1,2 million de
-
-documents sont communiqués chaque année dans les différentes salles de lecture de l’établissement ;
+- une politique de communication au public dans le respect des impératifs de la conservation : environ 1,2 million de documents sont communiqués chaque année dans les différentes salles de lecture de l’établissement ;
 
 - une politique de mise en valeur intégrant l’organisation de grandes expositions nationales, y compris virtuelles. L’action de la BnF passe aussi par une politique de coopération développée depuis plusieurs années en direction des autres bibliothèques françaises, municipales mais également universitaires ou spécialisées. Cette politique de réseau se décline à travers un éventail élargi d’actions de coopération en matière de :
 
 - conservation partagée (exercice conjoint du dépôt légal imprimeur) ;
 
-- signalement (poursuite de la modernisation du Catalogue collectif de France en 2010 et 2011 avec l'intégration de
+- signalement (poursuite de la modernisation du Catalogue collectif de France en 2010 et 2011 avec l'intégration de nouvelles bases : portail des manuscrits, portail de la Presse, base RISM-France pour les fonds musicaux, etc.) ;
 
-nouvelles bases : portail des manuscrits, portail de la Presse, base RISM-France pour les fonds musicaux, etc.) ;
+- numérisation et mise en valeur des fonds avec le développement de portails thématiques de documents numérisés (Sciences juridiques, histoire de l'art, histoire coloniale, histoire du monde ouvrier, etc.) ;
 
-- numérisation et mise en valeur des fonds avec le développement de portails thématiques de documents numérisés
-
-(Sciences juridiques, histoire de l'art, histoire coloniale, histoire du monde ouvrier, etc.) ;
-
-- développement de la fonction d'expertise et offre de formation auprès des bibliothèques françaises dans différents
-
-domaines : numérisation, conservation et plans d'urgence, catalogage de documents spécialisés, etc.
+- développement de la fonction d'expertise et offre de formation auprès des bibliothèques françaises dans différents domaines : numérisation, conservation et plans d'urgence, catalogage de documents spécialisés, etc.
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 175 Patrimoines 39 -->
@@ -1008,15 +950,11 @@ domaines : numérisation, conservation et plans d'urgence, catalogage de documen
 
 L’action patrimoniale du ministère de la culture et de la communication en direction des bibliothèques territoriales s’effectue d’abord dans le cadre du décret du 9 novembre 1988 relatif au contrôle technique de l’État sur les bibliothèques des communes, repris dans le Code général des collectivités territoriales. Ce contrôle porte sur « les conditions de constitution, de gestion, de traitement, de conservation et de communication des collections » (article 9). Plus particulièrement, le ministère de la culture et de la communication :
 
-- veille à promouvoir l’usage des meilleures pratiques en matière de conservation et de nouvelles technologies en
-
-rédigeant et en diffusant des notes techniques à l’intention des bibliothèques territoriales ;
+- veille à promouvoir l’usage des meilleures pratiques en matière de conservation et de nouvelles technologies en rédigeant et en diffusant des notes techniques à l’intention des bibliothèques territoriales ;
 
 - soutient les opérations de restauration des documents patrimoniaux les plus précieux ;
 
-- favorise le signalement des collections des bibliothèques françaises en vue de leur mise à disposition auprès du
-
-public par le développement de grandes entreprises catalographiques : achèvement et informatisation des catalogues régionaux des incunables (projet 2010-2012), création d'un Portail national des manuscrits (projet 2009-2012, en partenariat avec le ministère de l'enseignement supérieur, l'Institut de recherche et d'histoire des textes et la BnF). Il favorise également l’élaboration de normes internationales ou nationales de description diffusées dans toutes les bibliothèques : sur le plan français dans le cadre de l’AFNOR (Association française de normalisation), sur le plan international dans celui de l’ISO (International Organization for standarization). Est ainsi étudiée en 2010-2011 l'homologation ISO du format XML Epub, propre aux livres numériques, développé aux USA et adopté par de nombreux éditeurs européens. Depuis 2004, ces différentes actions sont pour la plupart regroupées dans un cadre commun, le Plan d’action pour le patrimoine écrit (PAPE) qui a établi en 2007 le constat d'un patrimoine écrit en région d'une richesse exceptionnelle mais globalement moins bien signalé et moins bien conservé que le patrimoine présent dans les grandes institutions nationales. Après la mise en place d'un dispositif de financement des projets patrimoniaux des collectivités territoriales (appel à projets Patrimoine écrit, 2007) et la réalisation d'une première version d'un Observatoire du patrimoine écrit en région, les années 2009-2012 verront le développement de cet observatoire : mise à jour, outils de cartographie, liens avec le Catalogue collectif de France, développement d'outils interactifs Web 2.0 permettant aux établissements de saisir directement leurs données. Enfin, l’action patrimoniale de l’État s’exerce par la mise à disposition d'une centaine de conservateurs de la fonction publique d’État auprès des 54 bibliothèques municipales classées. La redéfinition du rôle de ces personnels d'État en 2007-2008 a remis le patrimoine au centre de leurs missions ; la période 2010-2011 verra la stabilisation du nouveau dispositif avec la signature de conventions précisant les conditions d’emploi de ces personnels. ACTION n° 06 Patrimoine cinématographique
+- favorise le signalement des collections des bibliothèques françaises en vue de leur mise à disposition auprès du public par le développement de grandes entreprises catalographiques : achèvement et informatisation des catalogues régionaux des incunables (projet 2010-2012), création d'un Portail national des manuscrits (projet 2009-2012, en partenariat avec le ministère de l'enseignement supérieur, l'Institut de recherche et d'histoire des textes et la BnF). Il favorise également l’élaboration de normes internationales ou nationales de description diffusées dans toutes les bibliothèques : sur le plan français dans le cadre de l’AFNOR (Association française de normalisation), sur le plan international dans celui de l’ISO (International Organization for standarization). Est ainsi étudiée en 2010-2011 l'homologation ISO du format XML Epub, propre aux livres numériques, développé aux USA et adopté par de nombreux éditeurs européens. Depuis 2004, ces différentes actions sont pour la plupart regroupées dans un cadre commun, le Plan d’action pour le patrimoine écrit (PAPE) qui a établi en 2007 le constat d'un patrimoine écrit en région d'une richesse exceptionnelle mais globalement moins bien signalé et moins bien conservé que le patrimoine présent dans les grandes institutions nationales. Après la mise en place d'un dispositif de financement des projets patrimoniaux des collectivités territoriales (appel à projets Patrimoine écrit, 2007) et la réalisation d'une première version d'un Observatoire du patrimoine écrit en région, les années 2009-2012 verront le développement de cet observatoire : mise à jour, outils de cartographie, liens avec le Catalogue collectif de France, développement d'outils interactifs Web 2.0 permettant aux établissements de saisir directement leurs données. Enfin, l’action patrimoniale de l’État s’exerce par la mise à disposition d'une centaine de conservateurs de la fonction publique d’État auprès des 54 bibliothèques municipales classées. La redéfinition du rôle de ces personnels d'État en 2007-2008 a remis le patrimoine au centre de leurs missions ; la période 2010-2011 verra la stabilisation du nouveau dispositif avec la signature de conventions précisant les conditions d’emploi de ces personnels. ACTION n° 06 Patrimoine cinématographique
 
 1,7 %
 
@@ -1071,13 +1009,9 @@ La politique d'enrichissement des collections publiques, qu’elles appartiennen
 
 1921 modifiée par la loi du 10 juillet 2000) ;
 
-- les moyens d'acquérir directement auprès des propriétaires, par voie de dation en paiement, des œuvres
+- les moyens d'acquérir directement auprès des propriétaires, par voie de dation en paiement, des œuvres d'importance patrimoniale majeure (loi du 31 décembre 1968) ;
 
-d'importance patrimoniale majeure (loi du 31 décembre 1968) ;
-
-- le concours financier d'entreprises pour l'acquisition de “trésors nationaux” et de biens culturels d’intérêt majeur
-
-(articles 238 bis OA et 238 bis OAB du Code général des impôts). Dans le cadre de sa politique d’acquisition, le ministère de la culture et de la communication favorise également le développement du mécénat pour l’acquisition d’œuvres (trésors nationaux et œuvres présentant un intérêt majeur pour le patrimoine). Il encourage également les politiques d’acquisition des collectivités territoriales, soit par des actions de veille et d’expertise technique soit par un soutien financier au travers des crédits du fonds du patrimoine. Dans certaines régions l'aide aux acquisitions des collectivités locales bénéficie d'un financement croisé via des fonds régionaux d’acquisitions des bibliothèques (FRAB) ou des fonds régionaux d’acquisitions pour les musées (FRAM), tous cofinancés par les conseils régionaux.
+- le concours financier d'entreprises pour l'acquisition de “trésors nationaux” et de biens culturels d’intérêt majeur (articles 238 bis OA et 238 bis OAB du Code général des impôts). Dans le cadre de sa politique d’acquisition, le ministère de la culture et de la communication favorise également le développement du mécénat pour l’acquisition d’œuvres (trésors nationaux et œuvres présentant un intérêt majeur pour le patrimoine). Il encourage également les politiques d’acquisition des collectivités territoriales, soit par des actions de veille et d’expertise technique soit par un soutien financier au travers des crédits du fonds du patrimoine. Dans certaines régions l'aide aux acquisitions des collectivités locales bénéficie d'un financement croisé via des fonds régionaux d’acquisitions des bibliothèques (FRAB) ou des fonds régionaux d’acquisitions pour les musées (FRAM), tous cofinancés par les conseils régionaux.
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 175 Patrimoines 43 -->
@@ -1681,15 +1615,11 @@ DÉPENSES D’INTERVENTION
 
 L’action patrimoine monumental et archéologique est présentée depuis le PAP 2007 sous trois rubriques :
 
-- une rubrique consacrée aux monuments historiques, qui retrace la programmation puis l’exécution des crédits
-
-d’entretien et de restauration des monuments historiques ;
+- une rubrique consacrée aux monuments historiques, qui retrace la programmation puis l’exécution des crédits d’entretien et de restauration des monuments historiques ;
 
 - une rubrique consacrée à l’archéologie ;
 
-- et une rubrique consacrée aux autres crédits du patrimoine monumental, qui détaille essentiellement les moyens de
-
-fonctionnement accordées aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine. Pour mémoire, les chantiers de restauration des monuments historiques émargeant au volet Culture du Plan de relance seront, comme en 2009, financés par transfert de crédits en gestion 2010 depuis la mission « Plan de relance de l’économie ». Les crédits de paiement prévus à cet effet en 2010 (20% des autorisations d’engagement prévues en 2009) ne figurent donc pas dans le projet de loi de finances pour 2010.
+- et une rubrique consacrée aux autres crédits du patrimoine monumental, qui détaille essentiellement les moyens de fonctionnement accordées aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine. Pour mémoire, les chantiers de restauration des monuments historiques émargeant au volet Culture du Plan de relance seront, comme en 2009, financés par transfert de crédits en gestion 2010 depuis la mission « Plan de relance de l’économie ». Les crédits de paiement prévus à cet effet en 2010 (20% des autorisations d’engagement prévues en 2009) ne figurent donc pas dans le projet de loi de finances pour 2010.
 
 ### I. CRÉDITS MONUMENTS HISTORIQUES
 
@@ -1812,13 +1742,9 @@ Est par ailleurs prévu en cours de gestion 2010 un transfert à partir du progr
 
 Les dépenses d’intervention déconcentrées se décomposent de la façon suivante :
 
-- des subventions de fonctionnement versées à des collectivités locales ou à des propriétaires privés pour les
+- des subventions de fonctionnement versées à des collectivités locales ou à des propriétaires privés pour les travaux d’entretien qu’ils réalisent sur les monuments historiques, orgues et objets mobiliers, dont ils sont propriétaires : 21,71 M€ en AE=CP. Ces crédits sont destinés en priorité au patrimoine classé. Le taux d’aide de l’État varie de 20 à 50 %. Une partie de ces crédits est également destinée à aider des associations qui organisent des chantiers de bénévoles participant à la restauration d’un monument historique classé ou inscrit. Une centaine d’opérations de ce type sont aidées chaque année. Le taux de l’aide est de l’ordre de 20 % ;
 
-travaux d’entretien qu’ils réalisent sur les monuments historiques, orgues et objets mobiliers, dont ils sont propriétaires : 21,71 M€ en AE=CP. Ces crédits sont destinés en priorité au patrimoine classé. Le taux d’aide de l’État varie de 20 à 50 %. Une partie de ces crédits est également destinée à aider des associations qui organisent des chantiers de bénévoles participant à la restauration d’un monument historique classé ou inscrit. Une centaine d’opérations de ce type sont aidées chaque année. Le taux de l’aide est de l’ordre de 20 % ;
-
-- des subventions d’investissement pour les opérations de restauration engagées par les collectivités locales ou
-
-les propriétaires privés, dont ils assurent eux-mêmes la maîtrise d’ouvrage : 106,65 M€ en AE et 145,41 M€ en CP. Le montant de la participation de l'État est généralement compris entre 30 et 50% du coût des travaux qui peuvent être subventionnés pour les monuments historiques classés, et entre 15 et 25% pour les monuments inscrits. On peut citer pour 2010 la restauration des halles du Boulingrin de Reims, de l’escalier monumental d’Auch et des couvertures de l’église Saint-Géry de Cambrai. Le nombre d’opérations de subventions d’investissement ayant fait l’objet d’un mouvement comptable par les DRAC en 2008 se ventile de la façon suivante :
+- des subventions d’investissement pour les opérations de restauration engagées par les collectivités locales ou les propriétaires privés, dont ils assurent eux-mêmes la maîtrise d’ouvrage : 106,65 M€ en AE et 145,41 M€ en CP. Le montant de la participation de l'État est généralement compris entre 30 et 50% du coût des travaux qui peuvent être subventionnés pour les monuments historiques classés, et entre 15 et 25% pour les monuments inscrits. On peut citer pour 2010 la restauration des halles du Boulingrin de Reims, de l’escalier monumental d’Auch et des couvertures de l’église Saint-Géry de Cambrai. Le nombre d’opérations de subventions d’investissement ayant fait l’objet d’un mouvement comptable par les DRAC en 2008 se ventile de la façon suivante :
 
 <!-- tableau id=p062-t491 pages=62 -->
 | Montant de la part État | Nombre d’opérations |
@@ -2226,9 +2152,7 @@ Opérateur TOTAL Fonctionnement Investissement
 
 1 Le musée du Quai Branly est financé pour un montant identique par le ministère de l’éducation nationale et celui de l’enseignement supérieur et de la recherche. Leurs missions principales sont de trois ordres :
 
-- la conservation et le développement de la connaissance scientifique des œuvres constituant les collections
-
-publiques ;
+- la conservation et le développement de la connaissance scientifique des œuvres constituant les collections publiques ;
 
 - la présentation au public de ces œuvres ;
 
@@ -2324,13 +2248,9 @@ Les dépenses d’investissement (crédits centraux) s’élèvent à 28 116 336
 
 Ces crédits sont destinés à financer :
 
-- la poursuite des projets de rénovation ou d'extension des musées nationaux : engagement de la deuxième tranche
+- la poursuite des projets de rénovation ou d'extension des musées nationaux : engagement de la deuxième tranche des travaux au musée Adrien Dubouché à Limoges, finalisation des études de maîtrise d'œuvre à la suite des découvertes archéologiques au musée de la coopération franco-américaine de Blérancourt et engagement des travaux relatifs au nouveau projet ;
 
-des travaux au musée Adrien Dubouché à Limoges, finalisation des études de maîtrise d'œuvre à la suite des découvertes archéologiques au musée de la coopération franco-américaine de Blérancourt et engagement des travaux relatifs au nouveau projet ;
-
-- les programmes de mise aux normes pour la sûreté et la sécurité (poursuite des opérations pour les bâtiments des
-
-collections et publics à Cluny, Compiègne, Bois-Préau, C2RMF, etc.) et de mise en accessibilité (engagement des travaux d’accessibilité liés aux diagnostics réalisés en 2009 à Compiègne, Malmaison, etc.) ;
+- les programmes de mise aux normes pour la sûreté et la sécurité (poursuite des opérations pour les bâtiments des collections et publics à Cluny, Compiègne, Bois-Préau, C2RMF, etc.) et de mise en accessibilité (engagement des travaux d’accessibilité liés aux diagnostics réalisés en 2009 à Compiègne, Malmaison, etc.) ;
 
 - le développement de l’offre muséale et l’amélioration des conditions d’accueil du public (réouverture du musée de
 
@@ -2454,9 +2374,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement courant (crédits centraux) sont constituées des dépenses relatives au fonctionnement des services d’archives nationales (5,82 M€ en AE=CP) et des dépenses de conditionnement des archives (0,30 M€ en AE=CP). Les services d’archives sont les suivants :
 
-- les services à compétence nationale créés au 1er janvier 2007 : le service des Archives Nationales (AN) issu de la
-
-fusion des trois sites franciliens (le centre historique des Archives nationales à Paris (CHAN), le centre des Archives contemporaines à Fontainebleau (CAC) et le futur site de Pierrefitte-sur-seine), le service des Archives
+- les services à compétence nationale créés au 1er janvier 2007 : le service des Archives Nationales (AN) issu de la fusion des trois sites franciliens (le centre historique des Archives nationales à Paris (CHAN), le centre des Archives contemporaines à Fontainebleau (CAC) et le futur site de Pierrefitte-sur-seine), le service des Archives
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 77 -->
@@ -2534,17 +2452,11 @@ La convention de mandat de Pierrefitte sera également financée en cours de ges
 
 La construction du bâtiment s’accompagne de chantiers dits connexes, préparatoires à l’installation à Pierrefitte-sur-Seine, et qui sont entrés en phase opérationnelle :
 
-- la conception et réalisation du système d’information archivistique (SIA). Outil de gestion, outil
+- la conception et réalisation du système d’information archivistique (SIA). Outil de gestion, outil documentaire et outil de publication, le SIA assure entre autres la gestion des kilomètres d'archives conservées et collectées au sein du bâtiment ainsi que la valorisation, la production des instruments de recherche et la communication des archives aux lecteurs sur tous supports. Il sera utilisé par près de 600 utilisateurs en interne et sera déployé sur les 3 sites franciliens. Le marché de conception et déploiement d’une durée de 5 ans a été notifié en décembre 2008 ;
 
-documentaire et outil de publication, le SIA assure entre autres la gestion des kilomètres d'archives conservées et collectées au sein du bâtiment ainsi que la valorisation, la production des instruments de recherche et la communication des archives aux lecteurs sur tous supports. Il sera utilisé par près de 600 utilisateurs en interne et sera déployé sur les 3 sites franciliens. Le marché de conception et déploiement d’une durée de 5 ans a été notifié en décembre 2008 ;
+- la dématérialisation des instruments de recherche. L’enjeu de ce chantier est la mise en ligne, à l’ouverture du site, d'une salle des inventaires virtuelle. Cette innovation technologique particulièrement attendue par la communauté scientifique offrira un service leur permettant de consulter à distance les instruments de recherche des archives nationales (portail Internet). En lien étroit avec le SIA, la salle des inventaires virtuelle sera alimentée par les instruments de recherche produits dans le cadre du système d’information et les instruments de recherche dématérialisés. 6000 instruments de recherche ont été traités depuis le démarrage du chantier en 2008 ;
 
-- la dématérialisation des instruments de recherche. L’enjeu de ce chantier est la mise en ligne, à l’ouverture
-
-du site, d'une salle des inventaires virtuelle. Cette innovation technologique particulièrement attendue par la communauté scientifique offrira un service leur permettant de consulter à distance les instruments de recherche des archives nationales (portail Internet). En lien étroit avec le SIA, la salle des inventaires virtuelle sera alimentée par les instruments de recherche produits dans le cadre du système d’information et les instruments de recherche dématérialisés. 6000 instruments de recherche ont été traités depuis le démarrage du chantier en 2008 ;
-
-- le chantier des fonds et du déménagement. Ce chantier se décompose en deux grandes phases : la phase
-
-préparatoire au déménagement puis le déménagement lui même. La phase préparatoire consiste en la préparation des fonds : reconditionnement et dépoussiérage (30 kilomètres), bilan sanitaire et climatique, numérisation et microfilmage. Depuis le démarrage du chantier, 10 kilomètres d’archives ont été reconditionnés. Le déménagement, qui porte sur 200 kilomètres, durera 14 mois et est conçu avec la volonté d’en limiter l’impact sur la communication des fonds aux chercheurs. Il est lui-même en interconnexion forte avec les chantiers bâtiment et système d’information. Autres travaux
+- le chantier des fonds et du déménagement. Ce chantier se décompose en deux grandes phases : la phase préparatoire au déménagement puis le déménagement lui même. La phase préparatoire consiste en la préparation des fonds : reconditionnement et dépoussiérage (30 kilomètres), bilan sanitaire et climatique, numérisation et microfilmage. Depuis le démarrage du chantier, 10 kilomètres d’archives ont été reconditionnés. Le déménagement, qui porte sur 200 kilomètres, durera 14 mois et est conçu avec la volonté d’en limiter l’impact sur la communication des fonds aux chercheurs. Il est lui-même en interconnexion forte avec les chantiers bâtiment et système d’information. Autres travaux
 
 Le montant des autres investissements s’élève à 2,23 M€ d’AE et 3,08 M€ de CP. Parmi ces autres chantiers, peuvent être signalés la poursuite de la modernisation du système de sécurité incendie du site de Fontainebleau des archives nationales, menée par le Service national des travaux (SNT) pour laquelle 1,7 M€ en CP sont prévus au PLF 2010 :
 
@@ -2798,25 +2710,15 @@ Les crédits d'intervention destinés à assurer les missions de la délégation
 
 Ces crédits permettent à la DGLFLF d'exercer les missions suivantes :
 
-- la diffusion du français dans l'ensemble des domaines auxquels s'applique le cadre légal de la délégation (secteurs
+- la diffusion du français dans l'ensemble des domaines auxquels s'applique le cadre légal de la délégation (secteurs économique, scientifique, éducatif, culturel, de la santé, du travail, etc.), par le soutien aux projets des associations et organismes de promotion de la langue française ;
 
-économique, scientifique, éducatif, culturel, de la santé, du travail, etc.), par le soutien aux projets des associations et organismes de promotion de la langue française ;
+- l'enrichissement et la modernisation de la langue française, grâce à l'appui du travail de recherche en terminologie et en néologie. L’accent est mis sur le développement de la diffusion des vocabulaires recommandés par le biais de la base de données FranceTerme ;
 
-- l'enrichissement et la modernisation de la langue française, grâce à l'appui du travail de recherche en terminologie
+- la promotion des langues de France, au moyen d'actions de soutien à la mise en valeur de ces langues dans le champ de la création (théâtre, chanson, livre, etc.) et à la constitution de corpus oraux ;
 
-et en néologie. L’accent est mis sur le développement de la diffusion des vocabulaires recommandés par le biais de la base de données FranceTerme ;
+- la sensibilisation de la société aux enjeux liés à la langue française et à la diversité linguistique, par des manifestations telles que le salon Expolangues en début d’année, la Semaine de la langue française au printemps et la Journée européenne des langues fin septembre ;
 
-- la promotion des langues de France, au moyen d'actions de soutien à la mise en valeur de ces langues dans le
-
-champ de la création (théâtre, chanson, livre, etc.) et à la constitution de corpus oraux ;
-
-- la sensibilisation de la société aux enjeux liés à la langue française et à la diversité linguistique, par des
-
-manifestations telles que le salon Expolangues en début d’année, la Semaine de la langue française au printemps et la Journée européenne des langues fin septembre ;
-
-- la maîtrise de la langue française, que la délégation générale contribue tout particulièrement à favoriser dans le
-
-champ de l'éducation populaire et de la formation professionnelle continue ;
+- la maîtrise de la langue française, que la délégation générale contribue tout particulièrement à favoriser dans le champ de l'éducation populaire et de la formation professionnelle continue ;
 
 - la promotion du multilinguisme, dans le prolongement de la résolution du Conseil de l'Union européenne du 21
 
@@ -2892,21 +2794,13 @@ Les dépenses de fonctionnement s’élèvent à 4 837 489 € en AE=CP et compr
 
 À titre indicatif, et concernant les musées nationaux ayant le statut d’opérateurs, d’autres sources de financement viennent compléter ces crédits. Il s’agit de dotations complémentaires, de pourcentage des recettes de droits d’entrée, de mécénat propre aux établissements, de contribution des sociétés d'amis, etc., qui participent ainsi à la poursuite du programme d’acquisition d'œuvres pour le compte de l'État :
 
-- sur leurs budgets propres, les opérateurs ont consacré, en 2008, 31,57 M€ à leurs acquisitions. Sur ce total, les
+- sur leurs budgets propres, les opérateurs ont consacré, en 2008, 31,57 M€ à leurs acquisitions. Sur ce total, les contributions des sociétés d'amis se sont élevées à 6,6 M€, dont des participations d'un niveau exceptionnel de la société des amis du Louvre et de la société des amis du Centre Pompidou ;
 
-contributions des sociétés d'amis se sont élevées à 6,6 M€, dont des participations d'un niveau exceptionnel de la société des amis du Louvre et de la société des amis du Centre Pompidou ;
+- le mécénat d'entreprise au titre de l'article 238 bis 0A du Code général des Impôts, dont le montant total collecté pour les acquisitions de trésors nationaux et œuvres d'intérêt patrimonial majeur s'est élevé en 2008 à 24 M€, tous bénéficiaires confondus, a contribué à enrichir les collections des opérateurs pour un montant de 17,42 M€ ;
 
-- le mécénat d'entreprise au titre de l'article 238 bis 0A du Code général des Impôts, dont le montant total collecté
+- les œuvres reçues en dation en 2008 et affectées dans les établissements publics ont une valeur identifiée au titre du paiement des droits de succession d'un montant de 17,17 M€ ;
 
-pour les acquisitions de trésors nationaux et œuvres d'intérêt patrimonial majeur s'est élevé en 2008 à 24 M€, tous bénéficiaires confondus, a contribué à enrichir les collections des opérateurs pour un montant de 17,42 M€ ;
-
-- les œuvres reçues en dation en 2008 et affectées dans les établissements publics ont une valeur identifiée au titre
-
-du paiement des droits de succession d'un montant de 17,17 M€ ;
-
-- les dons et legs d'œuvres, dont la valorisation et l'inscription au bilan des opérateurs n'ont été rendues obligatoires
-
-qu'à compter de 2009, ne sont pas valorisées pour 2008.
+- les dons et legs d'œuvres, dont la valorisation et l'inscription au bilan des opérateurs n'ont été rendues obligatoires qu'à compter de 2009, ne sont pas valorisées pour 2008.
 
 - le fonds du patrimoine (cf. infra).
 
@@ -2922,24 +2816,16 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement s’élèvent à 6 390 895 € en AE=CP (crédits centraux). Ils comprennent :
 
-- les crédits d’acquisition de la direction de l’architecture et du patrimoine. Les acquisitions concernent notamment
-
-les trésors qui dépendent des cathédrales, propriété de l’État ;
+- les crédits d’acquisition de la direction de l’architecture et du patrimoine. Les acquisitions concernent notamment les trésors qui dépendent des cathédrales, propriété de l’État ;
 
 <!-- p. 86 -->
 <!-- entete-page: 86 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-- une dotation versée à la RMN lui permettant de financer des acquisitions pour le compte de 19 musées nationaux
+- une dotation versée à la RMN lui permettant de financer des acquisitions pour le compte de 19 musées nationaux et Service des bibliothèques, des archives et de la documentation générale ayant le statut de SCN. À l’instar des musées nationaux opérateurs de l’état, les SCN bénéficient également d’autres ressources de financement. À titre d’exemple, le musée de la Renaissance à Ecouen a reçu 2,25 M€ pour une œuvre acquise dans le cadre du mécénat d'entreprise au titre de l'article 238 bis OA du CGI ;
 
-et Service des bibliothèques, des archives et de la documentation générale ayant le statut de SCN. À l’instar des musées nationaux opérateurs de l’état, les SCN bénéficient également d’autres ressources de financement. À titre d’exemple, le musée de la Renaissance à Ecouen a reçu 2,25 M€ pour une œuvre acquise dans le cadre du mécénat d'entreprise au titre de l'article 238 bis OA du CGI ;
+- la dotation de la direction des archives de France pour l’acquisition de documents au profit des centres d’archives nationales ;
 
-- la dotation de la direction des archives de France pour l’acquisition de documents au profit des centres d’archives
-
-nationales ;
-
-- le fonds du Patrimoine, géré par la direction des musées de France, dont les ressources bénéficient à tous les
-
-domaines d’intervention du programme (patrimoine, architecture, musées, archives, livre et cinéma). Le Fonds du Patrimoine est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de « trésor national » (biens culturels ayant fait l’objet d’un refus de certificat de libre circulation).
+- le fonds du Patrimoine, géré par la direction des musées de France, dont les ressources bénéficient à tous les domaines d’intervention du programme (patrimoine, architecture, musées, archives, livre et cinéma). Le Fonds du Patrimoine est réservé aux acquisitions d’œuvres qui ont une grande importance patrimoniale, en particulier les œuvres qualifiées de « trésor national » (biens culturels ayant fait l’objet d’un refus de certificat de libre circulation).
 
 <!-- tableau id=p086-t273 pages=86 -->
 | Bénéficiaire/projet (en M€) | Bénéficiaire/projet (en M€) | PLF 2010 › AE=CP |
@@ -2968,9 +2854,7 @@ Ces crédits permettent de contribuer à l’enrichissement des collections publ
 
 Les crédits d’intervention centraux sont répartis de la manière suivante :
 
-- le Fonds du Patrimoine, géré par la direction des musées de France. Il effectue également des acquisitions pour les
-
-musées de France ne relevant pas de l’État (musées des collectivités territoriales, musées régis par des associations, des fondations, etc.) ;
+- le Fonds du Patrimoine, géré par la direction des musées de France. Il effectue également des acquisitions pour les musées de France ne relevant pas de l’État (musées des collectivités territoriales, musées régis par des associations, des fondations, etc.) ;
 
 - les crédits d’acquisition des archives au profit des centres départementaux et communaux d’archives ;
 
@@ -3180,13 +3064,9 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement | 3 878 |  | Prélèvement sur le fonds de roulement |  | 3 753 |
 <!-- /tableau -->
 
-- En investissement, le poste autres ressources comprend essentiellement les ressources en provenance du CNL pour la numérisation des collections. La
+- En investissement, le poste autres ressources comprend essentiellement les ressources en provenance du CNL pour la numérisation des collections. La différence entre l'exécuté 2008 et le budget prévisionnel 2009 sur les dépenses de fonctionnement s'explique par une dépense exceptionnelle de 10 M€ liée au financement partiel d'un contentieux sur le bâtiment Tolbiac dans le cadre d'une transaction. Cette dépense avait été compensée par des subventions de l'État.
 
-différence entre l'exécuté 2008 et le budget prévisionnel 2009 sur les dépenses de fonctionnement s'explique par une dépense exceptionnelle de 10 M€ liée au financement partiel d'un contentieux sur le bâtiment Tolbiac dans le cadre d'une transaction. Cette dépense avait été compensée par des subventions de l'État.
-
-- Les ressources propres de la BnF sont constituées principalement de cartes d'entrées dans les salles de lecture, de ressources tirées de reprographie ou
-
-des éditions, de mécénat et de location d'espace.
+- Les ressources propres de la BnF sont constituées principalement de cartes d'entrées dans les salles de lecture, de ressources tirées de reprographie ou des éditions, de mécénat et de location d'espace.
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3844,21 +3724,15 @@ DRAC ont également été répartis au prorata des effectifs : effectifs globaux
 
 - Les crédits de fonctionnement :
 
-- des SDAP ont été intégralement ventilés vers l’action “ Architecture ”, en raison de l’activité des SDAP, très
-
-largement tournée vers l’architecture ;
+- des SDAP ont été intégralement ventilés vers l’action “ Architecture ”, en raison de l’activité des SDAP, très largement tournée vers l’architecture ;
 
 - des établissements constructeurs ont été ventilés au prorata de la dépense directe par action hors personnel ;
 
 - les crédits d’informatique sont répartis globalement au prorata des effectifs par action ;
 
-- les crédits de communication ont fait l’objet d’une imputation directe pour toutes les opérations qu’il était
+- les crédits de communication ont fait l’objet d’une imputation directe pour toutes les opérations qu’il était possible d’attribuer intégralement à une action (exemple : les crédits dédiés à la nuit des musées déversés sur l’action “ Patrimoine des musées de France ”, les crédits dédiés aux journées du Patrimoine ont été déversés sur l’action “ Patrimoine monumental et archéologique ”). Le reliquat concerne des crédits transversaux (impression, espaces publicitaires, veille de la presse, etc.) et a été réparti au prorata de la dépense directe par action hors personnel ;
 
-possible d’attribuer intégralement à une action (exemple : les crédits dédiés à la nuit des musées déversés sur l’action “ Patrimoine des musées de France ”, les crédits dédiés aux journées du Patrimoine ont été déversés sur l’action “ Patrimoine monumental et archéologique ”). Le reliquat concerne des crédits transversaux (impression, espaces publicitaires, veille de la presse, etc.) et a été réparti au prorata de la dépense directe par action hors personnel ;
-
-- les frais de justice et de réparations civiles, les crédits d'études, contenus dans l’action “ fonctions de soutien
-
-du ministère ” ont été ventilés au prorata de la dépense directe par action hors personnel. Les études dont le coût est intégré à l’action “ fonctions de soutien du ministère ” correspondent aux études menées par le département des études, de la prospective et des statistiques. L’ensemble de ces études a pour vocation la plus grande transversalité et il serait donc contraire à la politique choisie au sein du programme “ Transmission des savoirs et démocratisation de la culture ” de chercher à sectoriser ces études. Un traitement dans leur globalité s’avère donc plus pertinent que leur découpage arbitraire par secteur.
+- les frais de justice et de réparations civiles, les crédits d'études, contenus dans l’action “ fonctions de soutien du ministère ” ont été ventilés au prorata de la dépense directe par action hors personnel. Les études dont le coût est intégré à l’action “ fonctions de soutien du ministère ” correspondent aux études menées par le département des études, de la prospective et des statistiques. L’ensemble de ces études a pour vocation la plus grande transversalité et il serait donc contraire à la politique choisie au sein du programme “ Transmission des savoirs et démocratisation de la culture ” de chercher à sectoriser ces études. Un traitement dans leur globalité s’avère donc plus pertinent que leur découpage arbitraire par secteur.
 
 ### Commentaires des résultats obtenus après l’ensemble des déversements internes et externes
 

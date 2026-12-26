@@ -9052,7 +9052,7 @@ Objectif national de dépenses de l’Assurance maladie, Ondam > Direction de la
 <!-- entete-page: Annexe 2 Annexe 2 > Sources et méthodes -->
 <!-- pied-page: 224 Les dépenses de santé en 2025 > Édition 2026 > Drees -->
 
-##### • Sources et méthodes
+##### Sources et méthodes
 
 ###### Mesurer la dépense courante de santé au sens international
 
@@ -9880,7 +9880,7 @@ Sources > Drees, comptes de la santé ; Insee et Statistique mensuelle de la Cna
 <!-- entete-page: Annexe 5 Annexe 5 > Liste des sigles utilisés -->
 <!-- pied-page: 246 Les dépenses de santé en 2025 > Édition 2026 > Drees -->
 
-##### • Liste des sigles utilisés
+##### Liste des sigles utilisés
 
 ###### A ________________________
 
@@ -9972,7 +9972,7 @@ VIH : virus de l’immunodéficience humaine VPH : véhicule pour personne en si
 <!-- entete-page: Annexe 6 Annexe 6 > Glossaire -->
 <!-- pied-page: Les dépenses de santé en 2025 > Édition 2026 > Drees 249 -->
 
-##### • Glossaire
+##### Glossaire
 
 ###### Activités techniques et auxiliaires
 

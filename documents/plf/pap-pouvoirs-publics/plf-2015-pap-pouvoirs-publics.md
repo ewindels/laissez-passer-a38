@@ -362,9 +362,7 @@ Comme pour les années précédentes, cette demande ne couvre pas l’ensemble d
 
 Les tendances suivantes se dégagent :
 
-- les charges de la section de fonctionnement sont prévues pour 518 426 787 € soit une hausse de 534 214 €
-
-(+0,10 %) par rapport au budget 2014, dont 200 000 € sont liés au transfert à l’Assemblée nationale de la gestion financière de l’Office parlementaire d’évaluation des choix scientifiques et technologiques. Il s’agit par ailleurs d’un niveau de charges quasiment identique à la dépense exécutée en 2013.
+- les charges de la section de fonctionnement sont prévues pour 518 426 787 € soit une hausse de 534 214 € (+0,10 %) par rapport au budget 2014, dont 200 000 € sont liés au transfert à l’Assemblée nationale de la gestion financière de l’Office parlementaire d’évaluation des choix scientifiques et technologiques. Il s’agit par ailleurs d’un niveau de charges quasiment identique à la dépense exécutée en 2013.
 
 - les charges regroupées dans la section d’investissement sont prévues pour un montant de 18 525 193 € soit une baisse de 1 407 000 € (-7,06 %) par rapport à 2014. Ce montant intègre une provision pour dépenses imprévues à hauteur de 3 544 393 € relative à des travaux dont la réalisation dépendra de la durée effective de l’inter-session.
 

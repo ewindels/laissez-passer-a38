@@ -142,9 +142,7 @@ Sur les dix-sept mesures placées sous la responsabilité du secrétariat géné
 
 - Clarification de la responsabilité en matière de visas entre le ministère des affaires étrangères et européennes et le ministère chargé de l’immigration ;
 
-- Passation d’un contrat d’objectifs et de moyens avec l’Office français de protection des réfugiés et apatrides
-
-(OFPRA) ;
+- Passation d’un contrat d’objectifs et de moyens avec l’Office français de protection des réfugiés et apatrides (OFPRA) ;
 
 - Simplification des démarches de réunification familiale des réfugiés ;
 
@@ -1734,9 +1732,7 @@ L'exécution 2011 s'établit à 8,015 M€ en AE et à 12,403 M€ en CP. Les di
 
 Un montant de 1 039 292 € a été rattaché en 2011, en provenance des quatre fonds européens relevant du programme SOLID « Solidarité et gestion des flux migratoires » et de la Commission européenne au titre de sa participation au réseau européen des migrations (REM) :
 
-- 140 000 € au titre de l’assistance technique des fonds européens pour le retour (FR) et pour les frontières extérieures
-
-(FFE) ;
+- 140 000 € au titre de l’assistance technique des fonds européens pour le retour (FR) et pour les frontières extérieures (FFE) ;
 
 - 245 943 € au titre de l’assistance technique du Fonds européen pour les réfugiés (FER) ;
 
@@ -2245,9 +2241,7 @@ L'écart constaté en 2011 (155 M€) entre les coûts complets (801 M€) et le
 
 - de la non prise en compte des dépenses d'immobilisation, essentiellement d'investissements informatiques, qui n'entrent pas dans le champ des coûts complets (-5 M€) ;
 
-- du montant des dotations aux provisions pour charges d'intervention relatif au dispositif de l'allocation temporaire d'attente" (+123 M€) - de la variation importante des charges à payer (+37 M€) principalement au titre de l'allocation temporaire d'attente
-
-(ATA)
+- du montant des dotations aux provisions pour charges d'intervention relatif au dispositif de l'allocation temporaire d'attente" (+123 M€) - de la variation importante des charges à payer (+37 M€) principalement au titre de l'allocation temporaire d'attente (ATA)
 
 <!-- p. 62 -->
 
@@ -3816,9 +3810,7 @@ Entre l'exercice 2010 et 2011, le programme 104 enregistre la disparition de l'a
 
 - une consommation de crédits de fonds de concours moins importante que celle envisagée (-2 M€) ;
 
-- des déversements en crédits externes notamment en provenance du programme 303 inférieurs à ceux attendus
-
-(-8 M€).
+- des déversements en crédits externes notamment en provenance du programme 303 inférieurs à ceux attendus (-8 M€).
 
 <!-- p. 105 -->
 <!-- entete-page: PLR 2011 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 105 -->

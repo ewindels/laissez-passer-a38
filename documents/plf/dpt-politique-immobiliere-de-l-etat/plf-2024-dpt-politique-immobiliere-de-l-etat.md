@@ -6045,7 +6045,7 @@ Cette action s’insère dans les orientations stratégiques du SNIA 2030 et not
 
 ##### EMPLOIS ET CRÉDITS DU PROGRAMME CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
-##### • Management de l’énergie
+##### Management de l’énergie
 
 L’année 2022 a été fortement marquée par le plan de sobriété énergétique qui fixe comme objectif une baisse de consommation d’énergie de 10 % à la fin de 2024. Les données de consommation à la fin de 2022 montrent une baisse de 11,7 % de consommation énergétique entre l’année de référence du plan de sobriété (2019) et l’année 2022.
 
@@ -6057,7 +6057,7 @@ Il est à noter également que pour les quatre sites ou bâtiments SNIA et/ou GT
 
 L’année 2023 devrait être marquée par la réalisation d’un projet photovoltaïque d’envergure (puissance de 1 MWc) en partenariat avec AGILE sur le site le plus consommateur de la DGAC : la DTI à Toulouse.
 
-##### • Faits marquants
+##### Faits marquants
 
 Sur le plan de la stratégie immobilière, l’année 2022 a été marquée par l’approbation par la DIE du SPSI 2021-2025 de la DGAC. Les recommandations de la DIE et du CIE sur ce dernier ont été prises en compte par la DGAC et la stratégie immobilière de la DGAC s’articule dès 2023 autour de cinq axes :
 

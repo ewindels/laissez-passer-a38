@@ -1865,11 +1865,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 125 669 903 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2562,7 +2558,7 @@ Les dépenses ont été réparties comme suit :
 | ›› DÉPENSES HORS EDI | AE (M€) | CP (M€) |
 | ››› - Bureau des concours et examens professionnels | 0.42 | 0.41 |
 | ››› - Bureau des Stages et de l’Apprentissage • Gratification des stagiaires | 0.24 | 0.24 |
-| ›› • Frais liés à l’apprentissage | 0.58 | 0.56 |
+| ›› Frais liés à l’apprentissage | 0.58 | 0.56 |
 <!-- /tableau -->
 
 Certaines prestations de formation (apprentissage par exemple) se déroulant selon un « rythme scolaire », ont entrainé un rythme de consommation plus important en fin d’année. De nombreuses dépenses n’ont ainsi été finalisées qu’en fin de gestion, créant l’écart entre AE et CP. Une grande partie de la consommation en CP du E-learning vient d’engagements effectués en 2022, voire en 2021, mais qui n’ont été soldés que dans le courant de l’année 2023. Il s’agit du transfert des données de la plateforme de langue MAEL en fin de vie vers MOODLE. 0,39 M€ utilisés proviennent de l’ADP 2-2-00582 et ont permis de financer le CHEID (administration centrale et postes), l’ADE, la formation TREMPLIN et une grande partie des besoins pour la délégation à l’encadrement supérieur.
@@ -3141,7 +3137,7 @@ La Feuille de route pour la transformation numérique du réseau de coopération
 
 Les actions s’inscrivent en cohérence avec la Feuille de route de l’influence :
 
-##### • Revenir sur le podium des pays les plus attractifs pour les étudiants étrangers
+- Revenir sur le podium des pays les plus attractifs pour les étudiants étrangers
 
 Avec un nombre record de 400 000 étudiants internationaux recensés pour l’année universitaire 2022/2023, le Ministère a poursuivi sa politique d’attractivité, en ciblant particulièrement les zones géographiques prioritaires :
 
@@ -3160,7 +3156,7 @@ Avec un nombre record de 400 000 étudiants internationaux recensés pour l’an
 
 Notre diplomatie scientifique porte également sur le rayonnement des sciences sociales françaises et francophones et le soutien aux jeunes chercheurs au travers d’un réseau, unique au monde, de 27 UMIFRE présentes dans 33 pays.
 
-##### • Mettre l’archéologie et le patrimoine au service de la stabilité et du développement
+- Mettre l’archéologie et le patrimoine au service de la stabilité et du développement
 
 Le Ministère cofinance les missions archéologiques à l’étranger au titre de la Commission consultative des recherches archéologiques à l’étranger (167 missions archéologiques dans 75 pays). Son action est déterminante pour la mobilisation de l’expertise française sur tout projet relatif au patrimoine ancien. La contribution renouvelée de la France à l’ALIPH a constitué un axe fort de cette politique.
 
@@ -3180,7 +3176,7 @@ En matière d’expertise culturelle, la demande croissante adressée à la Fran
 
 Via Business France, la direction a poursuivi son accompagnement des entreprises françaises, notamment par l’organisation de forums d’affaires, en s’attachant particulièrement à promouvoir l’offre des entreprises ultramarines auprès de pays voisins.
 
-##### • Promouvoir l’attractivité économique de la France
+##### Promouvoir l’attractivité économique de la France
 
 ##### Selon le baromètre de l’attractivité du cabinet EY, la France a conservé en 2023 la première place européenne pour
 
@@ -4928,11 +4924,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5877,7 +5869,7 @@ En 2023, la diplomatie économique française a poursuivi trois objectifs compl�
 <!-- p. 163 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
-##### ► Renforcer l’attractivité économique de la France
+##### Renforcer l’attractivité économique de la France
 
 Financée par le Ministère à hauteur de 300 000 €, la 6e édition du sommet Choose France a réuni le 15 mai 2023 au Château de Versailles, plus de 200 chefs d’entreprises de plus de 50 nationalités. Cet événement s’est conclu par l’annonce de 28 projets d’investissements pour un total de 13 Mds€, confirmant la première place de la France en Europe en matière d’investissements étrangers. Par ailleurs, le Ministère a continué à promouvoir la Destination France au travers de différentes campagnes de communication et de promotion :
 
@@ -6818,17 +6810,17 @@ Responsable du programme n° 151 : Français à l'étranger et affaires consulai
 
 ##### En prenant en compte ces mouvements, les crédits disponibles s’établissaient à 142 M€ en AE et 142,8 M€ en CP. 98,4 % de ces crédits (139,5 M€ en AE et 140,5 M€ en CP) ont été consommés au cours d’un exercice budgétaire marqué par les éléments suivants :
 
-##### • Bourses scolaires
+##### Bourses scolaires
 
 Compte tenu de la situation économique mondiale dégradée, la dotation des bourses scolaires a été renforcée à 104,5 M€ afin de soutenir au mieux les familles. Par ailleurs, l’AEFE a été autorisée à utiliser le reliquat de la soulte comptable (figurant dans sa trésorerie) pour compléter ces crédits.
 
 - Aides sociales S’agissant des aides sociales directes, une augmentation de 1 M€ a permis de soutenir nos compatriotes les plus démunis affectés par une situation économique mondiale dégradée. Sur les 16,2 M€ inscrits en LFI 2023, la Commission permanente pour la protection sociale des Français de l’étranger (CPPSFE) a pu attribuer 15,3 M€ d’aides sociales.
 
-##### • Modernisation de l’administration consulaire Les crédits ont été renforcés, notamment pour les deux projets prioritaires suivants :
+- Modernisation de l’administration consulaire Les crédits ont été renforcés, notamment pour les deux projets prioritaires suivants :
 
 -Le registre de l’état civil électronique (RECE) : 0,8 M€ (+0,55 M€). Après la dématérialisation de la délivrance des actes d’état civil depuis mars 2021 (taux de dématérialisation à ce jour de 95 %), la phase de modernisation de l’outil de gestion de l’état civil s’est poursuivie grâce à des développements engagés depuis 2022. Ce budget prévu a été revu à la hausse en cours d’exercice (+0,3 M€) en raison de coûts supplémentaires liés à une sous-estimation initiale du coût de ces développements. - Le Service France Consulaire (SFC) : 1,9 M€ (+1 M€). Il couvrait, en fin d’année 2023, 34 pays européens soit 47,4 % des Français inscrits au Registre.
 
-##### • Élections
+##### Élections
 
 Les décisions du Conseil constitutionnel ayant conduit à l’annulation de l’élection des députés des 2e, 8e et 9e circonscriptions des Français de l’étranger, des élections législatives partielles ont dû être organisées en avril 2023 et les crédits (initialement de 450 k€ hors VPI) ont été renforcés, notamment grâce aux deux transferts en gestion du MIOM (1,77 M€ en AE et 1,84 M € en CP).
 
@@ -7646,11 +7638,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 66 647 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

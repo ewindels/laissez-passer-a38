@@ -226,9 +226,9 @@ M. d’Albis, conseiller maître en service extraordinaire, Mme Dayries, conseil
 
 ## Des progrès tangibles
 
-###  Les services publics d’eau et d’assainissement : des évolutions encourageantes
+### Les services publics d’eau et d’assainissement : des évolutions encourageantes
 
-###  Les organismes faisant appel à la générosité publique
+### Les organismes faisant appel à la générosité publique
 
 <!-- p. 17 -->
 
@@ -610,7 +610,7 @@ Enfin, lorsque les compétences sont transférées aux structures intercommunale
 
 ###### Trois séries d’arguments, d’ordre technique, économique et juridique, sont mis en avant par les collectivités pour justifier le faible recours à l’intercommunalité :
 
-###### • des arguments d’ordre technique :
+- des arguments d’ordre technique :
 
 ###### − l’existence de nombreux bassins versants serait source de
 
@@ -623,7 +623,7 @@ difficultés, par exemple si les zones de captage de l’eau sont situées hors 
 <!-- p. 34 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### • des arguments d’ordre économique :
+- des arguments d’ordre économique :
 
 ###### − les élus locaux craignent que l’uniformisation du prix, qui va de
 
@@ -906,11 +906,11 @@ Ce dispositif devrait  permettre  d'écarter  les déficiences en matière  de t
 
 ###### La Cour évoque trois séries d'arguments d'ordre technique, économique et juridique :
 
-###### • les arguments d'ordre technique :
+- les arguments d'ordre technique :
 
 Ces arguments portent sur l'existence de nombreux bassins versants pour lesquels les zones de captages peuvent être situées hors du territoire de I'EPCI, ce qui constituerait un obstacle au transfert de compétences aux groupements. On observera sur ce point  que le fait que les zones de captage d'eau soient situées hors du territoire de l'EPCI n'est pas en soi un frein au développement de l'intercommunalité. D'une part, il n’est pas interdit qu'un groupement puisse intervenir en dehors de son propre territoire, pour des raisons  d'intérêt général. Par ailleurs, une telle situation  est l'exemple  même d'une nécessaire rationalisation du périmètre intercommunal par l'adjonction des territoires concernés pour un exercice efficient de la compétence en cause. La loi du 16 décembre 2010 devrait permettre d'y concourir.
 
-###### • les arguments économiques :
+- les arguments économiques :
 
 La Cour souligne que les équipements mis en commun, les services rendus et, en conséquence, les tarifs pratiqués d'une commune à l'autre peuvent être disparates, ce qui constitue un frein à la mutualisation dont l'intercommunalité est porteuse.
 
@@ -928,7 +928,7 @@ Sur l'uniformisation des contrats: des modes de gestion différents peuvent  êt
 
 Le renouvellement des contrats permet cette harmonisation. Il peut être préconisé de jouer sur la durée des nouveaux contrats qui devront  être établis à l'occasion de l'arrivée à péremption des contrats en cours de manière à faire concorder leur date d'expiration.
 
-###### • Les arguments d'ordre juridique
+###### Les arguments d'ordre juridique
 
 La Cour souligne la réorganisation lourde qu'implique notamment le passage à une gestion  intercommunale des services d'eau  et d'assainissement. Elle cite notamment  le cas où des communes doivent se retirer  des syndicats pour  rejoindre un EPCI à fiscalité propre. Cette obligation  concerne les EPCI très  intégrés que sont les communautés d'agglomération, les communautés urbaines et les métropoles. Les communautés de communes et les syndicats n'y sont pas soumis, le transfert de compétences s'accompagnant pour elles d'une substitution aux communes dans les syndicats dont elles faisaient partie.
 
@@ -1412,19 +1412,19 @@ Par ailleurs et ainsi que vous pourrez le constater à la lecture de mon rapport
 
 ## Des avancées prometteuses
 
-###  La « décristallisation » des pensions des ressortissants
+### La « décristallisation » des pensions des ressortissants
 
 ### des territoires autrefois sous souveraineté française
 
-###  Les autorités de régulation financière
+### Les autorités de régulation financière
 
-###  Les services centraux chargés de l’outre-mer
+### Les services centraux chargés de l’outre-mer
 
-###  Le Bureau des recherches géologiques et minières
+### Le Bureau des recherches géologiques et minières
 
 ### (BRGM)
 
-###  Les personnels de contrôle de la navigation aérienne
+### Les personnels de contrôle de la navigation aérienne
 
 <!-- p. 75 -->
 
@@ -2442,11 +2442,11 @@ Si le protocole devait être appliqué, la Cour serait attentive à ce que les m
 
 - D'autre part, sur la nécessaire simplification à apporter à ce système. Consciente que des évolutions doivent encore être apportées à ce système, la direction générale de l'aviation civile vient de lancer le groupe de travail, prévu au protocole et chargé d'élaborer le nouveau système en prenant en considération les axes suivants qui répondent aux préoccupations de la Cour :
 
-###### • Simplification du système ;
+- Simplification du système ;
 
-###### • Harmonisation nationale et convergence européenne au niveau FABEC ;
+- Harmonisation nationale et convergence européenne au niveau FABEC ;
 
-###### • Les fonctions, la performance et les problématiques d'effectifs.
+- Les fonctions, la performance et les problématiques d'effectifs.
 
 ###### 2 - Sur le contrôle des présences et le suivi des heures
 
@@ -2520,7 +2520,7 @@ Il est vrai que par le passé, la méthode protocolaire a pu entraîner une dér
 
 ## Des réformes à accélérer
 
-###  Le CNRS dans le nouveau paysage de la
+### Le CNRS dans le nouveau paysage de la
 
 ### recherche
 
@@ -3135,27 +3135,27 @@ Le deuxième axe de travail vise à parfaire les pratiques administratives de l'
 
 ## Des évolutions à amplifier
 
-###  La préparation et le suivi de l’exécution du budget de
+### La préparation et le suivi de l’exécution du budget de
 
 ### l’Etat
 
-###  Les effets de la certification des comptes de l’Etat
+### Les effets de la certification des comptes de l’Etat
 
-###  Les mesures législatives concernant la sécurité sociale
+### Les mesures législatives concernant la sécurité sociale
 
 ### et les retraites
 
-###  La COFACE
+### La COFACE
 
-###  La réorganisation de la collecte de la taxe
+### La réorganisation de la collecte de la taxe
 
 ### d’apprentissage dans le secteur des transports et de la logistique
 
-###  Le GIP Habitat et interventions sociales pour les mal-
+### Le GIP Habitat et interventions sociales pour les mal-
 
 ### logés et les sans-abri
 
-###  L’Ecole nationale de la voile et des sports nautiques
+### L’Ecole nationale de la voile et des sports nautiques
 
 <!-- p. 167 -->
 
@@ -3944,7 +3944,7 @@ Nous vous remercions de nous avoir transmis, par courrier en date du 16 décembr
 
 De façon générale, nous tenons à souligner que les dispositions de la loi de financement de la sécurité  sociale  (LFSS)  pour  2011 permettent  des avancées  importantes  en faveur  de  la maîtrise des finances sociales et de l'équité  des prélèvements,  en phase avec  les recommandations  formulées  par  la Cour.  Des  progrès  significatifs sont  à  observer,  qu'il s'agisse d'assurer  dans des conditions  claires le financement  des déficits passés du  régime général  sans affecter  la gestion  des besoins de trésorerie par 1'ACOSS,  de développer  les outils de nature à sécuriser le respect de l'ONDAM  ou encore de réduire les niches sociales dont la légitimité socio-économique n'a pu être démontrée. Pour la seule année 2011, c'est  au total un effort de 8 milliards d'euros qui est ainsi réalisé par rapport au solde tendanciel du régime général.
 
-###### • Le financement des déficits
+###### Le financement des déficits
 
 La LFSS pour 2011 répond à une préoccupation récurrente de la Cour: le schéma de reprise de dette adopté par la représentation nationale conduit à soulager durablement la trésorerie de l 'ACOSS, ce qui se traduit concrètement  par l'abaissement  de son plafond d'emprunt à 20 Md€  à compter du 1er juin 2011, soit un montant  cohérent avec sa  mission centrée  sur la couverture des besoins de trésorerie courants.
 
@@ -3957,7 +3957,7 @@ En outre, la Cour porte une attention particulière aux modalités de financemen
 
 Ce transfert de recettes est, en grande partie, rendu possible par la poursuite de la stratégie de réduction des niches fiscales et sociales, axe central de la politique menée par le Gouvernement en matière de prélèvements obligatoires, et qui compte par ailleurs parmi les objectifs également poursuivis par la Cour. Cette approche, qui est celle à laquelle a souscrit la représentation nationale,  est préférable à 1'augmentation généralisée des  impositions de toute nature, d'autant qu'il est essentiel de préserver, dans un contexte de sortie de crise, les revenus des ménages et les moteurs de la croissance économique.
 
-###### • Le suivi et la maîtrise des dépenses encadrées par l'ONDAM
+###### Le suivi et la maîtrise des dépenses encadrées par l'ONDAM
 
 Dans le champ de l'assurance maladie, nous tenons en premier lieu à souligner, avec la Cour, l'amélioration   de  l'exécution   de  l'objectif national  de  dépenses   d'assurance   maladie (ONDAM) au cours des dernières années. Pour la première fois depuis 1997, l 'objectif voté en LFSS pour 2010 devrait être tenu.
 
@@ -3984,7 +3984,7 @@ l'ONDAM vis-à- vis de l'ensemble des acteurs ; rénover la gouvernance de l'OND
 
 Ces différents éléments montrent à quel point le pilotage de 1'équilibre financier de la branche maladie a fait l'objet  d'évolutions tout à fait structurantes. D'une part, les différents vecteurs juridiques (loi organique, loi de programmation, LFSS) ont été mobilisés en ce sens. D'autre part, les pratiques administratives, évoquées par la Cour et qui s'inscrivent désormais dans un cadre fortement rénové, ont d'ores et déjà été significativement  améliorées.
 
-###### • La réduction des niches sociales
+###### La réduction des niches sociales
 
 Si  comme  la Cour, et ce  depuis plusieurs  années,  le Gouvernement  considère  tout  à fait central  de  mener  une  politique volontariste  en  matière  de  « niches  sociales »,  nous  ne partageons pas la teneur générale  des réserves  exprimées  par la Cour au sujet des  progrès réalisés ces dernières années.
 
@@ -4004,7 +4004,7 @@ LES MESURES LEGISLATIVES CONCERNANT LA SECURITE SOCIALE ET LES RETRAITES 199
 
 Gouvernement  de procéder à une simple mesure d'ajustement technique, fondée sur la recherche d'une plus grande équité entre  salariés.  Il  ne s'agit  en   aucun  cas  de  remettre   en  cause  ce  dispositif   général d'allègement, ce qui aurait des effets négatifs sur Je coût du travail déjà très élevé en France et,  plus globalement,  sur  la  compétitivité  des entreprises  françaises.  D'ailleurs,  une  telle mesure   ne   ferait qu'accroître  la  concentration   des   allègements   sur   certains secteurs, conséquence que la Cour a largement analysée. A l'inverse, elle réduirait la part revenant  à l'industrie,  ce  qui  serait  en contradiction  avec  les  efforts  menés  par  le  gouvernement  en matière de compétitivité.
 
-###### • La suppression de la compensation démographique généralisée pour la branche maladie
+- La suppression de la compensation démographique généralisée pour la branche maladie
 
 Comme nous nous y étions engagés auprès de la Cour en réponse à son rapport sur la sécurité sociale de septembre 2010, la LFSS pour 2011 supprime la compensation généralisée pour les régimes d'assurance maladie.  Nous tenons à souligner  que cette  mesure de simplification, ayant  pour  effet de faire disparaître  les flux  croisés entre régimes  et ainsi de  renforcer  la lisibilité  de leur financement,  a été calibrée de façon à assurer  la neutralité  financière  de 1'opération pour les régimes.
 
@@ -4012,7 +4012,7 @@ Comme nous nous y étions engagés auprès de la Cour en réponse à son rapport
 
 La Cour a fait le choix de concentrer  sur quelques aspects son analyse relative à la réforme des retraites adoptée en novembre 2010 par la représentation  nationale. Or, nous souhaitons rappeler  que  la  loi portant  réforme  des  retraites  reflète  un  projet  beaucoup  plus  vaste  et ambitieux  de  nature  à permettre  un retour  à l'équilibre à l'horizon 2018.  Aussi il serait  intéressant  que la Cour,  compte tenu de son autorité et de sa légitimité,  puisse aborder, ces prochaines années, la question  des retraites et de son financement  dans sa globalité  dans la mesure où ce sujet, complexe, ne peut être qu'imparfaitement appréhendé par une approche segmentée.
 
-###### • La réforme des compensations démographiques
+###### La réforme des compensations démographiques
 
 Il convient sur ce sujet de rappeler tout d'abord qu'avec la suppression à échéance de 2012 de la compensation spécifique entre régimes spéciaux de retraite, le système des compensations sera nettement simplifié.
 
@@ -4025,13 +4025,13 @@ Les évolutions sont  plus délicates  concernant  la compensation généralisé
 
 ###### La commission de compensation est, aux termes de l'article 4 de la loi qui prévoit sa consultation, l'instance appropriée pour engager ces réflexions entre les régimes et entre les administrations.
 
-###### • L'harmonisation des barèmes entre invalidité et handicap
+###### L'harmonisation des barèmes entre invalidité et handicap
 
 Sur cette question du rapprochement entre les modalités de prise en charge de l 'invalidité et celles relatives au handicap, nous avons déjà eu l'occasion de faire état de la nécessité d 'une étude  plus  approfondie des différentes  options  proposées  par la  Cour.  En application  de l' article 80 de la loi portant réforme des retraites, le Gouvernement mènera cette réflexion au cours  de  l'année   2011,  en  se  concentrant notamment  sur  l 'harmonisation  des  barèmes d'attribution  de ces deux dispositifs ainsi que sur les moyens de renforcer l'homogénéité des pratiques à l'échelon  local du service médical d'assurance maladie.
 
 ###### En raison de la diversité des thèmes abordés et de la nécessité de mobiliser des savoirs médicaux, les services pourront solliciter à cette fin un pilotage de l'Inspection générale des affaires sociales.
 
-###### • La convergence entre les règles applicables au régime général et celles en vigueur dans la fonction publique
+- La convergence entre les règles applicables au régime général et celles en vigueur dans la fonction publique
 
 Cette convergence constitue, avec l'augmentation de la durée d'activité, l'une des principales orientations  de la loi portant  réforme des retraites  du 9 novembre 201O.  Cette orientation s'inscrit   dans le prolongement  de  la réforme  de 2003  qui avait  aligné  les régimes  de la fonction  publique  sur  le régime général en  matière  de durée d'assurance, de décote  et  de surcote, et de celle de 2008 qui a procédé à un alignement identique pour les autres régimes spéciaux.
 
@@ -4645,11 +4645,11 @@ Ainsi, l'AFT ne possède plus aucune participation, ni directement, ni indirecte
 
 ###### 11 est à noter toutefois que suite au précédent contrôle de la Cour, les autorités de tutelle ont diligenté trois contrôles complémentaires :
 
-###### • un par la DGEFP sur la collecte de Taxe d'Apprentissage ;
+- un par la DGEFP sur la collecte de Taxe d'Apprentissage ;
 
-###### • un par l'Autorité de la Concurrence sur les relations avec les auto-écoles ;
+- un par l'Autorité de la Concurrence sur les relations avec les auto-écoles ;
 
-###### • un par la direction générale des finances Publiques sur le respect des règles fiscales par l'AFT.
+- un par la direction générale des finances Publiques sur le respect des règles fiscales par l'AFT.
 
 ###### Aucun de ces trois contrôles approfondis n'a remis en cause le fonctionnement actuel de l'AFT.
 
@@ -5239,15 +5239,15 @@ En tout état de cause, la réflexion se poursuit pour utiliser plus largement, 
 
 ## Des urgences à fort enjeu
 
-###  Chorus et les systèmes d’information
+### Chorus et les systèmes d’information
 
 ### financière de l’Etat
 
-###  Le Centre national de la fonction publique
+### Le Centre national de la fonction publique
 
 ### territoriale (CNFPT)
 
-###  Le Grand port maritime de Marseille :
+### Le Grand port maritime de Marseille :
 
 ### blocage social et déclin
 
@@ -6964,15 +6964,15 @@ La Direction du GPMM continuera de porter plainte systématiquement, chaque fois
 
 ## Des changements nécessaires
 
-###  Les agences comptables des lycées et
+### Les agences comptables des lycées et
 
 ### collèges publics
 
-###  L’établissement public d’insertion de la
+### L’établissement public d’insertion de la
 
 ### défense (EPIDE)
 
-###  La participation de la France aux corps
+### La participation de la France aux corps
 
 ### militaires européens permanents
 

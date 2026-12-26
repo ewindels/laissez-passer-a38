@@ -447,8 +447,6 @@ Provision LFI Autres financements (dont FdC ONU) Ouvertures de crédits Redéplo
 
 Note : les « ouvertures de crédits » s’entendent sur les programmes budgétaires 178 et 212, porteurs des provisions OPEX-MISSINT. Elles peuvent être résulter de la mise en œuvre de la clause de solidarité interministérielle prévue par les LPM successives, mais aussi d’annulations de crédits mis en réserve sur les autres programmes de la mission Défense. De même les « redéploiements internes » sont à comprendre au sein des programmes 178 et 212. Source : Cour des comptes d’après données du ministère des armées
 
-###### ⁂
-
 [^12]: 12 On peut en outre se poser la question de l’opportunité d’une application automatique et complète du mécanisme de solidarité interministérielle, dans la mesure où les documents internes au ministère des armées relatifs au bouclage des travaux de LPM indiquent qu’en 2024 et 2025, une partie de l’activité aérienne prévue pour les forces a été remplacée par la moitié de l’activité OPEX : cette dernière répond donc non seulement à la volonté politique d’engager les armées au service de la sécurité nationale, qui sous-tend le mécanisme d’abondement prévu par la LPM, mais aussi très directement au maintien des compétences des pilotes.
 
 <!-- p. 20 -->
@@ -1622,8 +1620,6 @@ En outre, le ministère des armées a constaté durant tout l’exercice budgét
 
 - la prise en compte de la base indiciaire la plus récente à disposition du ministère des armées.
 
-⁂
-
 La Cour constatait, l’an dernier, que le ministère des armées était confronté à une double dynamique contradictoire. D’une part, le financement de mesures catégorielles sous enveloppe de crédits, grâce à la sous-exécution du schéma d’emplois en 2023, faculté désormais pérennisée par les dispositions normatives de la LPM 2024-203076, tendait à grever la capacité future du ministère à rattraper la trajectoire d’effectifs ambitieuse que lui fixe la LPM. D’autre part, le respect de cette trajectoire conditionne la réalisation de l’ambition portée par la LPM pour les armées aux horizons 2030 et 2035, à savoir : se mettre en mesure de répondre pleinement, à terme, aux contrats opérationnels qui leur sont fixés.
 
 Cette dynamique commence à porter de premiers effets en 2024 : alors que la tendance des départs et des arrivées était bonne tout au long de l’année, le ministère des armées n’a pas pu réévaluer son schéma d’emplois, ni pour retrouver l’ambition qui lui était fixée par la LPM (+700 ETP) ni a fortiori pour rattraper les fortes baisses d’effectifs qu’il a subies lors des exercices budgétaires précédents. En effet, les mesures catégorielles qu’il a continué à prendre, si elles favoriseront davantage encore l’attractivité des emplois au profit de la mission Défense, ne lui ont laissé aucune marge de manœuvre budgétaire compte tenu par ailleurs de la sous-programmation chronique des surcoûts liés aux engagements opérationnels des armées.
@@ -1643,9 +1639,7 @@ Hors titre 2, les dépenses du programme 212 couvrent :
 
 - les dépenses d’infrastructure relatives à la politique du logement familial, à l’hébergement en enceinte militaire, aux locaux de travail (dont Balard) et aux réseaux d’intérêt général (OS Infrastructures de défense) ;
 
-- les crédits dédiés aux systèmes d’information d’administration et de gestion du ministère
-
-(OS Équipement d’accompagnement) ;
+- les crédits dédiés aux systèmes d’information d’administration et de gestion du ministère (OS Équipement d’accompagnement) ;
 
 - plus modestement, les études de l’institut de radioprotection et de sûreté nucléaire (IRSN)
 

@@ -3236,15 +3236,15 @@ Conformément à la loi d’orientation et de programmation pour la refondation 
 
 ### Transferts entre programmes : +479 emplois (+479 ETPT)
 
-• 466 emplois (+466 ETPT) de personnels enseignants sur postes adaptés de longue durée sont transférés en provenance du programme 214 « Soutien de la politique de l’éducation nationale », où ils figuraient dans le plafond d’emplois du Centre national d’enseignement à distance (CNED) ;
+- 466 emplois (+466 ETPT) de personnels enseignants sur postes adaptés de longue durée sont transférés en provenance du programme 214 « Soutien de la politique de l’éducation nationale », où ils figuraient dans le plafond d’emplois du Centre national d’enseignement à distance (CNED) ;
 
-• 6 emplois (+6 ETPT) de personnels enseignants sont transférés en provenance du programme 140 « Enseignement scolaire public du premier degré » ;
+- 6 emplois (+6 ETPT) de personnels enseignants sont transférés en provenance du programme 140 « Enseignement scolaire public du premier degré » ;
 
-• 40 emplois (+40 ETPT) de personnels enseignants sont transférés en provenance du programme 139 « Enseignement privé du premier et du second degrés » ;
+- 40 emplois (+40 ETPT) de personnels enseignants sont transférés en provenance du programme 139 « Enseignement privé du premier et du second degrés » ;
 
-• 23 emplois de personnels enseignants, 1 emploi de personnel d’encadrement et 4 emplois de personnels administratifs (-28 ETPT) sont transférés vers le programme 214 « Soutien de la politique de l’éducation nationale » et seront principalement consacrés aux délégués académiques au numérique ;
+- 23 emplois de personnels enseignants, 1 emploi de personnel d’encadrement et 4 emplois de personnels administratifs (-28 ETPT) sont transférés vers le programme 214 « Soutien de la politique de l’éducation nationale » et seront principalement consacrés aux délégués académiques au numérique ;
 
-• 5 emplois (-5 ETPT) de personnels enseignants sont transférés vers le programme 230 « Vie de l’élève ».
+- 5 emplois (-5 ETPT) de personnels enseignants sont transférés vers le programme 230 « Vie de l’élève ».
 
 Ces mesures correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
 
@@ -3254,9 +3254,10 @@ Transferts de 16 emplois sur le programme 217 « Conduite et pilotage des politi
 
 ### EXTENSION EN ANNEE PLEINE
 
-L’extension en année pleine sur 2015 des mesures engagées en 2014 s’élève à 1 681 ETPT : • +3 236 ETPT de personnels enseignants stagiaires du second degré ; • -1 555 ETPT de personnels enseignants du second degré au titre principalement de la suppression du dispositif
+L’extension en année pleine sur 2015 des mesures engagées en 2014 s’élève à 1 681 ETPT :
 
-transitoire des décharges de service accordées aux enseignants qui ont pris leur fonction en 2014.
+- +3 236 ETPT de personnels enseignants stagiaires du second degré ;
+- -1 555 ETPT de personnels enseignants du second degré au titre principalement de la suppression du dispositif transitoire des décharges de service accordées aux enseignants qui ont pris leur fonction en 2014.
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 109 -->
@@ -9822,9 +9823,7 @@ Cette action regroupe :
 
 - les crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…) ;
 
-- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération
-
-(DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers ;
+- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers ;
 
 - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en matière d’éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs » du programme ;
 
@@ -9856,9 +9855,7 @@ Les finalités de cette action sont :
 
 Les crédits de fonctionnement (265 262 € en AE et en CP) financent :
 
-- l’animation et la formation du réseau des délégations académiques aux relations européennes et internationales
-
-(DAREIC), ainsi que les dépenses de la délégation aux relations européennes et internationales et à la coopération (organisation de colloques, frais de traduction, d’interprétariat, documentation) ;
+- l’animation et la formation du réseau des délégations académiques aux relations européennes et internationales (DAREIC), ainsi que les dépenses de la délégation aux relations européennes et internationales et à la coopération (organisation de colloques, frais de traduction, d’interprétariat, documentation) ;
 
 - deux actions confiées au CIEP : préparation et supervision d’épreuves spécifiques dans le cadre de l’organisation du baccalauréat option internationale (OIB) britannique, américain et japonais et partenariat stratégique franco-brésilien axé principalement sur des projets de mobilité et d’accueil menés par les établissements ;
 

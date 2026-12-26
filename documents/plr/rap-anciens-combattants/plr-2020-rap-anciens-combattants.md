@@ -845,11 +845,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 081 685 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1991,11 +1987,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 19 101 476 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2778,9 +2770,7 @@ du PAP
 
 -1 -2 -3 (4) =(3) - (1)
 
-- (2) -1 -2 -3 (4) = (3) - (1) -
-
-(2)
+- (2) -1 -2 -3 (4) = (3) - (1) - (2)
 
 Indemnité, pécules frais de voyages sur les tombes
 
@@ -2899,9 +2889,7 @@ du PAP
 
 -1 -2 -3 (4) =(3) - (1)
 
-- (2) -1 -2 -3 (4) = (3) - (1) -
-
-(2)
+- (2) -1 -2 -3 (4) = (3) - (1) - (2)
 
 OB Subventions de fonctionnement
 
@@ -4482,11 +4470,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

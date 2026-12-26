@@ -327,9 +327,7 @@ Cette hausse des crédits de personnels s’explique principalement par l’impa
 
 En outre, en LFI 2022, 134 postes ont été créés se décomposant comme suit :
 
-- +94 ETP au profit du SGDSN, dont +17 ETP au Groupement interministériel de contrôle
-
-(GIC), +50 ETP à l’Agence nationale de la sécurité des systèmes d'information (ANSSI) et à l'Opérateur des systèmes d'information interministériels classifiés et +27 ETP pour les autres services du SGDSN. L'ensemble de ces créations de postes permettront la montée en charge de VIGINUM, service en charge de la lutte contre les manipulations de l'information ;
+- +94 ETP au profit du SGDSN, dont +17 ETP au Groupement interministériel de contrôle (GIC), +50 ETP à l’Agence nationale de la sécurité des systèmes d'information (ANSSI) et à l'Opérateur des systèmes d'information interministériels classifiés et +27 ETP pour les autres services du SGDSN. L'ensemble de ces créations de postes permettront la montée en charge de VIGINUM, service en charge de la lutte contre les manipulations de l'information ;
 
 - +25 ETP pour le secrétariat général pour l’investissement (SGPI), créés par amendement au PLF ;
 
@@ -364,13 +362,9 @@ Les mesures nouvelles retenues ont essentiellement concerné :
 
 - le renforcement des moyens du SGDSN : augmentation des capacités techniques interministérielles (+2 M€ en AE et CP), nouveaux projets métier pour le GIC (+1,6 M€ en AE et CP) et financement de divers travaux immobiliers (9 M€ en AE et 1 M€ en CP), dont notamment la rénovation des menuiseries de l’Hôtel national des Invalides ;
 
-- la finalisation de l’acquisition de la future antenne de l’Agence de l’ANSSI à Rennes
+- la finalisation de l’acquisition de la future antenne de l’Agence de l’ANSSI à Rennes (+13,12 M€ en CP) ;
 
-(+13,12 M€ en CP) ;
-
-- le service de vigilance et de protection contre les ingérences numériques étrangères
-
-(« VIGINUM »), créé par le décret n° 2021-922 du 13 juillet 2021 (+6,63 M€ en AE et +7,18 M€ en CP) ;
+- le service de vigilance et de protection contre les ingérences numériques étrangères (« VIGINUM »), créé par le décret n° 2021-922 du 13 juillet 2021 (+6,63 M€ en AE et +7,18 M€ en CP) ;
 
 - la prise en compte du nombre croissant de victimes des essais nucléaires français devant bénéficier d’une indemnisation de la part du CIVEN (+1,8 M€ en AE et CP) ;
 
@@ -419,9 +413,7 @@ Source : x
 
 Les crédits de titre 2 votés en loi de finances initiale pour 2022 s’élèvent à 249,8 M€ en AE et CP, dont 35,6 M€ de CAS Pensions. Ces crédits ont été modifiés en cours d‘exercice par les mouvements suivants :
 
-- la réserve de précaution : les crédits initialement gelés au titre de la réserve de précaution
-
-(1,3 M€ dont 0,2 M€ de CAS Pensions) ont été intégralement rendus disponibles en fin de gestion ;
+- la réserve de précaution : les crédits initialement gelés au titre de la réserve de précaution (1,3 M€ dont 0,2 M€ de CAS Pensions) ont été intégralement rendus disponibles en fin de gestion ;
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -703,9 +695,7 @@ ETPT au Secrétariat général pour l'investissement et de 2 ETPT au Haut consei
 
 Durant l’exercice 2022, les transferts entrants ont eu pour conséquence d’augmenter de 8 ETPT le plafond d’emplois du programme 129 :
 
-- 5 ETPT pour l’intendance de l’hôtel Rothelin-Charolais, en provenance du programme 218
-
-(Conduite et pilotage des politiques économiques et financières) ;
+- 5 ETPT pour l’intendance de l’hôtel Rothelin-Charolais, en provenance du programme 218 (Conduite et pilotage des politiques économiques et financières) ;
 
 - 1 ETPT depuis le programme 152 (Gendarmerie nationale) au profit de l'Opérateur des systèmes d'information interministériels classifiés ;
 
@@ -777,9 +767,7 @@ Source : SGG
 
 Le schéma d’emplois du programme 129 arbitré en LFI 2022 était de +134 ETP, hors transferts d’emplois entre ministères. Ce schéma d’emplois reflétait les priorités données aux orientations stratégiques du gouvernement, tout en maintenant un effort de rationalisation à l’échelle des services du Premier ministre. Il correspond aux éléments suivants :
 
-- +94 ETP au profit du SGDSN, dont 17 ETP au Groupement interministériel de contrôle
-
-(GIC), +50 ETP à l’ANSSI et à l’OSIIC, et +27 ETP pour les autres services du SGDSN. L’ensemble de ces créations de postes devait permettre la montée en charge de VIGINUM, service en charge de la lutte contre les manipulations de l’information ;
+- +94 ETP au profit du SGDSN, dont 17 ETP au Groupement interministériel de contrôle (GIC), +50 ETP à l’ANSSI et à l’OSIIC, et +27 ETP pour les autres services du SGDSN. L’ensemble de ces créations de postes devait permettre la montée en charge de VIGINUM, service en charge de la lutte contre les manipulations de l’information ;
 
 - +25 ETP pour le Secrétariat général pour l'investissement ;
 

@@ -650,11 +650,11 @@ Les indicateurs fixés par décret couvriront simultanément la situation des se
 
 Six thèmes ont été identifiés à ce stade : accès à l’emploi, accès à la formation, parcours dans l’entreprise, conditions de travail, départ de l’entreprise et mesures de prévention. Les entreprises devront donc améliorer les conditions de travail de leur salariés, et notamment les salariés seniors.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -915,11 +915,11 @@ Sans objet.
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -1264,11 +1264,11 @@ Au total, la mesure de décalage de l’âge d’ouverture des droits de 62 à 6
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Le présent article participe au retour à l’équilibre financier du régime de retraite, pour le bénéfice de tous, y compris des personnes jeunes : il permet ainsi de maintenir la confiance des nouvelles générations dans notre système de retraite par répartition.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Cet article ne porte pas sur les âges de départ anticipés concernant les personnes inaptes et invalides, ou encore celles se trouvant en situation de handicap. L’article 8 crée un âge de départ anticipé pour différentes catégories d’assurés, parmi lesquelles se trouvent les personnes en situation de handicap.
 
@@ -1932,11 +1932,11 @@ Sans objet
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 La création d’un nouvel âge de départ anticipé à destination des inaptes et des invalides préserve la possibilité pour les assurés concernés de partir au taux plein à 62 ans, soit deux ans avant le nouvel âge légal. Par ailleurs, la possibilité d’un départ anticipé à 55 ans sera maintenue pour les personnes en situation de handicap, sous réserve de justifier d’une durée minimale d’assurance cotisée, ainsi que pour les bénéficiaires d’une retraite pour incapacité permanente.
 
@@ -2574,11 +2574,11 @@ De plus, la publication de l’enquête de la Fédération hospitalière de Fran
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 La prévention de l’usure professionnelle de ces métiers a vocation à renforcer leur attractivité pour les actifs et les plus jeunes, et permettra d’organiser des parcours de carrières adaptés. Ainsi, les jeunes seront davantage incités à exercer un métier exigeant sur le plan physique en début de carrière s’ils ont la perspective de pouvoir se reconvertir au cours de leur vie professionnelle sur des métiers moins pénibles.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Au-delà des mesures visant à renforcer la prévention de l’usure professionnelle, qui peuvent permettre de prévenir des situations de handicap, les mesures qui contribueront à faciliter l’accès des assurés aux dispositifs de retraite anticipée pour incapacité permanente et de retraite pour inaptitude sont des mesures favorables aux personnes en situation de handicap qui sont susceptibles d’être concernées.
 
@@ -2873,13 +2873,13 @@ La présente mesure vise donc à compléter les mesures de lutte contre le non-r
 
 ###### b) Autres options possibles
 
-###### • Sur la revalorisation des petites retraites
+###### Sur la revalorisation des petites retraites
 
 La mesure choisie vise une augmentation de minima de pension et non de l’allocation de solidarité aux personnes âgées (ASPA), dans un objectif de valorisation de l’effort contributif. L’ASPA, qui est en 2023 fixé à 961€ par mois, a déjà bénéficié d’une revalorisation de son montant de 100€ entre 2018 et 2020. Or, le MICO n’offre à une personne seule qu’un très faible avantage financier par rapport au minimum social : pour un salarié à la carrière complète rémunéré à 80 % du SMIC, sa pension de retraite relevée du MICO majoré ne dépasse le montant de l’ASPA que de 532 € par an1.
 
 Une autre option aurait pu consister à revaloriser uniquement le MICO majoré. Lors des évolutions prévues par les décrets n°2005-1770 du 30 décembre 2005 relatif à la revalorisation du minimum de pension vieillesse et n° 2007-1899 du 26 décembre 2007 revalorisant le minimum de pension vieillesse, seul le MICO majoré avait ainsi bénéficié d’une revalorisation supérieure à l’inflation. Néanmoins, l’augmentation prévue des deux bornes de minima permet, contrairement aux revalorisations antérieures, d’assurer que les assurés ne justifiant pas de 120 trimestres cotisés bénéficient d’une augmentation de leur prestation. Cette option permet de revaloriser également les retraites des assurés justifiant du taux plein en l’absence d’une carrière complète (invalides ou inaptes).
 
-###### • Sur la revalorisation du seuil de la récupération sur succession des bénéficiaires de l’ASPA
+- Sur la revalorisation du seuil de la récupération sur succession des bénéficiaires de l’ASPA
 
 Il n’est pas apparu pertinent de remettre en cause le principe même de récupération sur succession des bénéficiaires de l’ASPA. En effet, cette allocation se substitue à la solidarité familiale, ce qui justifie qu’elle soit récupérée au décès du bénéficiaire lorsque les ressources le permettent. En outre, de nombreuses mesures sont venues assouplir ce principe afin de préserver les droits des héritiers les moins aisés et d’inciter au recours à l’ASPA ; en particulier, le recouvrement sur la part de succession attribuée au conjoint de l’allocataire ou à une personne âgée ou invalide à sa charge est systématiquement différé jusqu'au décès de ce dernier. En outre, en gestion, les organismes de retraite ont également aménagé certaines procédures : par exemple, dès lors que les héritiers apportent des éléments caractérisant la faiblesse de leurs revenus, un échéancier de règlement peut être élaboré (sans frais ni majoration).
 
@@ -3067,11 +3067,11 @@ Source : Cnav - Modèle PRISME 2022
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Le minimum contributif et la revalorisation exceptionnelle des pensions liquidées avant le 1er janvier 2023 sont attribués sous condition de taux plein par la durée d’assurance ou du fait de l’appartenance à une catégorie spécifique. Son relèvement bénéficiera ainsi aux assurés invalides, inaptes ou justifiant des conditions permettant d’ouvrir droit à une retraite anticipée pour handicapés, ces derniers bénéficiant du taux plein de manière automatique même s’ils ne justifient pas d’une carrière complète.
 
@@ -3131,23 +3131,23 @@ L’impact sur la trajectoire d’emploi des caisses donnera lieu à discussion 
 
 En application de la présente mesure, un décret :
 
-• fixera les montants du minimum contributif et de sa majoration et supprimera de la partie règlementaire les règles de revalorisation du minimum contributif majoré  (article D. 351-2-1 du code de la sécurité sociale) ;
+- fixera les montants du minimum contributif et de sa majoration et supprimera de la partie règlementaire les règles de revalorisation du minimum contributif majoré (article D. 351-2-1 du code de la sécurité sociale) ;
 
-• modifiera les règles d’éligibilité du minimum contributif majoré pour y intégrer des trimestres d’AVPF (article D. 351-2-2 du code de la sécurité sociale) ;
+- modifiera les règles d’éligibilité du minimum contributif majoré pour y intégrer des trimestres d’AVPF (article D. 351-2-2 du code de la sécurité sociale) ;
 
-• fixera le montant d'actif net à partir duquel il est procédé au recouvrement sur la succession de l'allocataire des arrérages servis à ce dernier au titre de l'allocation de solidarité aux personnes âgées et introduira une règle de revalorisation (article D. 815-4 du code de la sécurité sociale) ;
+- fixera le montant d'actif net à partir duquel il est procédé au recouvrement sur la succession de l'allocataire des arrérages servis à ce dernier au titre de l'allocation de solidarité aux personnes âgées et introduira une règle de revalorisation (article D. 815-4 du code de la sécurité sociale) ;
 
-• modifiera les articles D.732-154 et D.732-154-1 du code rural et de la pêche maritime pour permettre l’assouplissement de l’accès aux mesures de revalorisation des petites retraites agricoles ;
+- modifiera les articles D.732-154 et D.732-154-1 du code rural et de la pêche maritime pour permettre l’assouplissement de l’accès aux mesures de revalorisation des petites retraites agricoles ;
 
-• fixera le montant du plafond de la pension majorée de référence (article D. 732-111 du code rural et de la pêche maritime) ;
+- fixera le montant du plafond de la pension majorée de référence (article D. 732-111 du code rural et de la pêche maritime) ;
 
-• fixera le montant du minimum contributif et de sa majoration applicable à Mayotte et modifiera les règles de revalorisation du minimum contributif majoré  à Mayotte (article 15 du décret du 1er juillet 2003 portant application des dispositions du titre II (Assurance vieillesse) et du chapitre Ier du titre VI (Allocation spéciale pour les personnes âgées) de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte) ;
+- fixera le montant du minimum contributif et de sa majoration applicable à Mayotte et modifiera les règles de revalorisation du minimum contributif majoré à Mayotte (article 15 du décret du 1er juillet 2003 portant application des dispositions du titre II (Assurance vieillesse) et du chapitre Ier du titre VI (Allocation spéciale pour les personnes âgées) de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte) ;
 
 <!-- p. 114 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
 <!-- pied-page: 114 • PLFRSS 2023 -->
 
-• fixera les valeurs prévues au V.
+- fixera les valeurs prévues au V.
 
 ###### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -3488,11 +3488,11 @@ Sans objet.
 
 ###### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 La mesure vise à rattraper pour le calcul de la retraite des périodes de stage réalisés pour l’insertion dans l’emploi.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -3590,7 +3590,10 @@ Actuellement, l’assurance vieillesse des parents au foyer (AVPF), qui est à l
 
 Pour son volet aidant, l’AVPF est aujourd’hui ouverte :
 
-• aux bénéficiaires de l’allocation journalière de présence parentale (AJPP), pour les parents qui cessent ponctuellement leur activité pour s’occuper d’un enfant atteint d'une maladie, d'un handicap ou victime d'un accident d'une particulière gravité ; • aux bénéficiaires de l’allocation journalière du proche aidant (AJPA), d’un congé de proche aidant (CPA), et aux travailleurs non-salariés et chômeurs qui aident un proche dans les mêmes conditions que les bénéficiaires d’un CPA, pour un an au maximum ; • aux parents qui ont réduit ou interrompu leur activité professionnelle à condition qu’ils aient la charge d’un enfant en situation de handicap dont le taux d’incapacité (TI) est égal ou supérieur à 80 % ; • aux aidants de personnes adultes s’ils ont assumé la charge, au foyer familial, d’un adulte en situation de handicap ayant un taux d’incapacité égal ou supérieur à 80 % dont l’état nécessite une assistance ou une présence reconnue par la commission des droits et de l'autonomie des personnes handicapées (CDAPH).
+- aux bénéficiaires de l’allocation journalière de présence parentale (AJPP), pour les parents qui cessent ponctuellement leur activité pour s’occuper d’un enfant atteint d'une maladie, d'un handicap ou victime d'un accident d'une particulière gravité ;
+- aux bénéficiaires de l’allocation journalière du proche aidant (AJPA), d’un congé de proche aidant (CPA), et aux travailleurs non-salariés et chômeurs qui aident un proche dans les mêmes conditions que les bénéficiaires d’un CPA, pour un an au maximum ;
+- aux parents qui ont réduit ou interrompu leur activité professionnelle à condition qu’ils aient la charge d’un enfant en situation de handicap dont le taux d’incapacité (TI) est égal ou supérieur à 80 % ;
+- aux aidants de personnes adultes s’ils ont assumé la charge, au foyer familial, d’un adulte en situation de handicap ayant un taux d’incapacité égal ou supérieur à 80 % dont l’état nécessite une assistance ou une présence reconnue par la commission des droits et de l'autonomie des personnes handicapées (CDAPH).
 
 L’AVPF couvre ainsi deux publics très distincts (parents élevant leurs enfants d’une part, aidants d’une personne handicapée ou en perte d’autonomie), ce qui altère largement la lisibilité du dispositif actuel. Le financement des cotisations versées à la branche vieillesse est par ailleurs réparti entre branche famille (pour l’ensemble des affiliations hors CPA et AJPA) et branche autonomie (pour les affiliations au titre du CPA et de l’AJPA).
 
@@ -3709,11 +3712,11 @@ D’après l’étude de France Stratégie sur les salariés aidants, une mauvai
 
 Le rôle des proches aidants est croissant et de mieux en mieux reconnu, de même que les impacts potentiellement négatifs de l’aide qu’ils apportent sur leur santé, leurs ressources, leur qualité de vie et leur carrière. Certains d’entre eux sont contraints ou décident de réduire ou d’interrompre leur activité professionnelle, avec des conséquences négatives sur leurs revenus mais aussi sur leurs droits à la retraite. L’AVA permettra de mieux prendre en compte les périodes consacrées à s’occuper d’un proche pour le calcul des droits à la retraite, en augmentant le montant global de la pension et permettant un départ à taux plein plus tôt par rapport à une cessation d’activité.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 L’ouverture de l’AVA aux aidants non-cohabitants devrait permettre de mieux prendre en compte la situation des jeunes aidants qui continuent d’aider leurs proches, même s’ils ne vivent plus avec eux.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 La création de l’AVA permettra aux aidants de personnes en situation de handicap de mieux identifier leurs droits, mais aussi de bénéficier d’améliorations de ceux-ci.
 
@@ -4143,11 +4146,11 @@ La mesure devrait conduire à un accroissement du taux d’activité des seniors
 
 L’assouplissement de la retraite progressive devrait permettre à un plus grand nombre d’assurés d’en bénéficier et ainsi leur assurer une transition plus douce entre l’emploi et la retraite. La constitution de droits nouveaux en cumul emploi-retraite permettra d’améliorer la retraite des assurés concernés.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -4659,15 +4662,15 @@ Le coefficient de minoration n'est pas applicable aux fonctionnaires handicapés
 
 ###### Toutefois, est pris en compte comme du temps plein :
 
-###### – le temps partiel de droit pour élever un enfant mentionné à l’article L. 9 ;
+- le temps partiel de droit pour élever un enfant mentionné à l’article L. 9 ;
 
-###### – le temps partiel exercé dans le cadre du congé de présence parentale mentionné à l’article L. 9 ;
+- le temps partiel exercé dans le cadre du congé de présence parentale mentionné à l’article L. 9 ;
 
-###### – le cas échéant, dans les conditions prévues par les textes qui le prévoient, le temps partiel accordé sur le fondement du 2° de l’article L. 9 ;
+- le cas échéant, dans les conditions prévues par les textes qui le prévoient, le temps partiel accordé sur le fondement du 2° de l’article L. 9 ;
 
-###### – le temps partiel exercé dans le cadre du congé de proche aidant mentionné à l’article L. 634-2 du code général de la fonction publique ;
+- le temps partiel exercé dans le cadre du congé de proche aidant mentionné à l’article L. 634-2 du code général de la fonction publique ;
 
-###### – le temps partiel thérapeutique mentionné à l’article L. 823-1 de ce même code.
+- le temps partiel thérapeutique mentionné à l’article L. 823-1 de ce même code.
 
 ###### Article L. 14 du code des pensions civiles et militaires de
 

@@ -3678,9 +3678,7 @@ Depuis 1995, le fonds initial de l’INA s’est enrichi, à destination des pub
 
 - pour l'archivage professionnel : par les chaînes publiques de radio et de télévision. A ce titre, le département « Droits et archives » conserve, gère et exploite actuellement un patrimoine d’environ 917 800 heures de télévision, 758 000 heures de radio et plus de 1 200 000 photos ;
 
-- pour le dépôt légal : par les chaînes nationales de télévision privées et publiques et les réseaux nationaux de programmes radiophoniques, depuis le 1
-
-er janvier 1995. A ce titre, l’Inathèque de France conserve un patrimoine de 1 334 000 heures de télévision et 1 925 000 heures de radio, mis à la disposition des usagers.
+- pour le dépôt légal : par les chaînes nationales de télévision privées et publiques et les réseaux nationaux de programmes radiophoniques, depuis le 1 er janvier 1995. A ce titre, l’Inathèque de France conserve un patrimoine de 1 334 000 heures de télévision et 1 925 000 heures de radio, mis à la disposition des usagers.
 
 Par ailleurs, la loi n° 2006-961 du 1er août 2006 relative au droit d'auteur et droits voisins dans la société de l'information, dite loi DADVSI, portant modification des dispositions du code du patrimoine, confie le dépôt légal d'Internet « organismes dépositaires mentionnés à l’article L. 132-3 » lesquels « procèdent, conformément aux objectifs définis à l’article L. 131-1, auprès des personnes mentionnées au i de l’article L. 132-2, à la collecte des signes, signaux, écrits, images, sons ou messages de toute nature ».
 

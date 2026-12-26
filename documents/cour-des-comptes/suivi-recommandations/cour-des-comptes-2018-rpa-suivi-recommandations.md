@@ -29,8 +29,6 @@ errata: []
 
 ## Tome II Le suivi des recommandations
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
@@ -3973,9 +3971,7 @@ Cette politique seulement incitative a eu des résultats médiocres, à l’exce
 
 - La majorité des volontaires est de sexe féminin (59 % en 2016).
 
-- L’âge moyen est stable, autour de 21 ans. La part des mineurs reste faible
-
-(4 % en 2015).
+- L’âge moyen est stable, autour de 21 ans. La part des mineurs reste faible (4 % en 2015).
 
 - Leur niveau de formation est proche de la moyenne nationale de cette classe d’âge : 35 % ont un niveau supérieur au bac, 39 % un niveau bac et 17 % sont sans qualification.
 

@@ -660,11 +660,11 @@ Mode de calcul :
 
 Le nombre de retours aidés exécutés comptabilise :
 
-· les retours aidés qui concernent les ressortissants de pays tiers à l’encontre desquels une mesure d’éloignement a été prononcée, et qui bénéficient d’aides au retour (financements, dispositif d’aide à la réinsertion, etc) ;
+- les retours aidés qui concernent les ressortissants de pays tiers à l’encontre desquels une mesure d’éloignement a été prononcée, et qui bénéficient d’aides au retour (financements, dispositif d’aide à la réinsertion, etc) ;
 
-· les renvois aidés qui concernent les ressortissants de l’UE ayant bénéficié d’une aide au retour ;
+- les renvois aidés qui concernent les ressortissants de l’UE ayant bénéficié d’une aide au retour ;
 
-· les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
+- les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
 
 <!-- p. 25 -->
 <!-- entete-page: PLR 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
@@ -1086,11 +1086,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 172 655 971 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1249,7 +1245,7 @@ En dernier lieu, le déploiement de dispositifs pouvant entraîner des économie
 
 Les frais de gestion de l'allocation s’élèvent à 6,02 M€ contre 4,8 M€ en 2019. Cette progression s’explique par le renouvellement du marché du prestataire de l’ASP, le remplacement de l’intégralité des cartes en circulation, ainsi que par les coûts induits pour adapter les systèmes d’information au passage d’une carte de retrait à une carte de paiement.
 
-### • Allocation temporaire d’attente (ATA) :
+- Allocation temporaire d’attente (ATA) :
 
 ### Exécution 2020 : 3,61 M€ en AE et en CP
 
@@ -2506,11 +2502,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 902 938 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

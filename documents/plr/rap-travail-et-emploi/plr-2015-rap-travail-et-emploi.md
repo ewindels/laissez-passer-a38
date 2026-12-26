@@ -1506,7 +1506,7 @@ Les crédits inscrits en LFI 2015 étaient de 1 901 M€ en autorisations d’en
 
 Ces crédits couvrent la participation de l’État :
 
-### ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 2 082,15 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 2 082,15 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 1 767,15 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ;
 
@@ -1520,7 +1520,7 @@ Ces crédits couvrent la participation de l’État :
 
 - à l’indemnisation du différé intermittents de 117,41M€ en autorisations d’engagement et en crédits de paiement ;
 
-### ● au niveau de la sous-action 2 « coordination du service public de l’emploi »
+- au niveau de la sous-action 2 « coordination du service public de l’emploi »
 
 - au financement des maisons de l’emploi pour un montant de 18,99 M€ en autorisations d’engagement et de 22,81 M€ en crédits de paiement.
 
@@ -1556,7 +1556,7 @@ Par ailleurs, l’exécution 2015 a été marquée par l’apurement des dettes 
 
 Les éléments de justification, par dispositif, de la participation de l’État au financement du régime de solidarité d’indemnisation du chômage sont détaillés ci-après, notamment à partir des coûts globaux identifiés dans le compte financier du Fonds de Solidarité.
 
-### ● (A) L’allocation de solidarité spécifique (ASS)
+### (A) L’allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p049-t483 pages=49 -->
 ● (A) L’allocation de solidarité spécifique (ASS)
@@ -1599,7 +1599,7 @@ L’attribution de l’ASS est subordonnée notamment à une condition de ressou
 
 La dépense 2015 s’établit à 2 649,84M€, soit 24,77 M€ au-dessus des crédits prévus en LFI. La différence entre budgétisation et exécution provient de l’augmentation du nombre moyen de bénéficiaires sur l’année 2015 au titre de l’allocation spécifique de solidarité (ASS). Cette croissance s’explique principalement par une hausse des flux d’entrée.
 
-### ● (B) L’allocation équivalent retraite (AER)
+### (B) L’allocation équivalent retraite (AER)
 
 <!-- tableau id=p050-t276 pages=50 -->
 ● (B) L’allocation équivalent retraite (AER)
@@ -1615,7 +1615,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi.
 
 Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. En 2015, les bénéficiaires de l’AER ont passé en moyenne 363 jours dans le dispositif. L’AER n’enregistre plus d’entrées depuis le 1 er janvier 2009. La dépense est conforme aux crédits prévus en loi de finances initiale.
 
-### ● (C) L’allocation fin de formation (AFF) / L’allocation de solidarité spécifique – Formation (ASS-F)
+- (C) L’allocation fin de formation (AFF) / L’allocation de solidarité spécifique – Formation (ASS-F)
 
 <!-- tableau id=p050-t456 pages=50 -->
 ● (C) L’allocation fin de formation (AFF) / L’allocation de solidarité spécifique – Formation (ASS-F)
@@ -1644,7 +1644,7 @@ Jusqu’en 2013, les cotisations sociales étaient retranscrites dans un tableau
 <!-- p. 51 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p051-t152 pages=51 -->
 ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
@@ -1664,7 +1664,7 @@ Les bénéficiaires de l’ASS-ACCRE en 2015 ont passé 344 jours en moyenne dan
 
 La dépense est inférieure aux crédits prévus en loi de finances initiale, du fait d’un nombre de bénéficiaires très inférieur à celui prévu en LFI.
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 <!-- tableau id=p051-t348 pages=51 -->
 ● (E) Intéressement ASS
@@ -1683,7 +1683,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi.
 
 L’évolution de ce dispositif est fonction de l’évolution de l’ASS. Comme pour ce dispositif, la dépense est supérieure aux crédits prévus en loi de finances initiale du fait d’une augmentation du stock moyen de bénéficiaires en cours d’année.
 
-### ● (F) L’allocation fonds intermittents
+### (F) L’allocation fonds intermittents
 
 <!-- tableau id=p051-t534 pages=51 -->
 ● (F) L’allocation fonds intermittents
@@ -1748,7 +1748,7 @@ Cette dépense constitue un transfert aux ménages.
 
 ### 3. ALLOCATION ÉQUIVALENT RETRAITE (AER) 2009 ET 2010 ET ALLOCATION TRANSITOIRE DE SOLIDARITÉ (ATS)
 
-### ● L’allocation équivalent retraite (AER)
+### L’allocation équivalent retraite (AER)
 
 Les dépenses dont le détail est présenté ci-dessous ont été engagées afin de couvrir les soldes de paiement au titre des cohortes 2009 et 2010 (rétablissement exceptionnel du dispositif, les cohortes antérieures à cette période sont retracées dans les dépenses du Fonds de solidarité), les entrées dans le dispositif étant clôturées depuis le 1 er janvier 2011.
 
@@ -1785,7 +1785,7 @@ Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’a
 
 Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AER 2010 en 2015 ont passé 361 jours en moyenne dans le dispositif. Cette dépense constitue un transfert aux ménages.
 
-### ● L’allocation transitoire de solidarité (ATS)
+### L’allocation transitoire de solidarité (ATS)
 
 Afin de prendre en compte la situation des demandeurs d’emploi seniors les plus concernés par la réforme des retraites de novembre 2010 et d’éviter notamment que des situations négociées avant cette réforme ne soient remises en cause par celle-ci, une allocation transitoire de solidarité (ATS 2011) a été instaurée par décret du 2 novembre 2011.
 
@@ -1804,7 +1804,7 @@ La dépense 2015 s’est élevée à 1,69M€ en autorisations d’engagement et
 <!-- p. 54 -->
 <!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### ● La prime transitoire de solidarité (PTS)
+### La prime transitoire de solidarité (PTS)
 
 Dans le cadre des mesures d’accompagnement des demandeurs d’emploi âgés de plus de 60 ans, le Gouvernement a décidé d’instaurer une prime transitoire de solidarité (PTS) vers la retraite d’un montant de 300 euros par mois instituée par le décret n°2015-860 du 15 juillet. Les modalités de financement du dispositif sont définies dans une convention entre l’État et Pôle emploi. La finalisation du conventionnement entre l’État et Pôle emploi ayant abouti en 2016, aucun versement n’a été réalisé en 2015, entraînant un report de charge sur l’exercice 2016.
 
@@ -1838,7 +1838,7 @@ Cette dépense constitue un transfert aux ménages.
 
 ### 5. PARTICIPATION DE L’ÉTAT À L’INDEMNISATION DE CERTAINES CATÉGORIES DE PUBLICS (ALLOCATION COMPLÉMENTAIRE ET INTERMITTENTS)
 
-● Allocation complémentaire (ACO) L’allocation complémentaire est versée à des demandeurs d’emploi qui ont atteint l’âge de liquidation de leur pension à taux plein dans un régime de retraite, mais qui ne peuvent percevoir qu’une partie de leur pension parce qu’ils ont effectué une partie de leur carrière dans une profession pour laquelle le régime de retraite de base prévoit un âge de départ plus tardif pour bénéficier du taux plein.
+- Allocation complémentaire (ACO) L’allocation complémentaire est versée à des demandeurs d’emploi qui ont atteint l’âge de liquidation de leur pension à taux plein dans un régime de retraite, mais qui ne peuvent percevoir qu’une partie de leur pension parce qu’ils ont effectué une partie de leur carrière dans une profession pour laquelle le régime de retraite de base prévoit un âge de départ plus tardif pour bénéficier du taux plein.
 
 Les crédits inscrits en LFI pour 2015s’élevaient à 0,48 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1849,7 +1849,7 @@ La dépense 2015 s’est établie à 0,51 M€ en autorisations d’engagement e
 
 Ce dispositif constitue un transfert aux ménages.
 
-### ● Intermittents
+### Intermittents
 
 L’État s’est engagé à compenser le coût pour le régime d’assurance chômage de la non application du différé issue de la convention de 2014 jusqu’en décembre 2014. Ainsi, un versement de crédits à hauteur de 2,50 M€ en autorisations d’engagement et en crédits de paiement avait été prévu en LFI 2015 en faveur des intermittents qui ne bénéficient pas de l’aide au retour à l’emploi.
 
@@ -1961,7 +1961,9 @@ DÉPENSES D’INTERVENTION
 
 La dotation inscrite en LFI pour 2015 s’établissait à 4 429,86 M€ en autorisations d’engagement et à 4 121,55 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. La consommation finale au titre des dépenses d’intervention de cette action s’établit à en 5 387,15 M€ autorisations d’engagement et à 4 757,83 M€ en crédits de paiement. Toutefois, après retraitement des erreurs d’imputation, la consommation s’élève à 5 391,46 M€ en autorisations d’engagement et 4 761,72 M€ en crédits de paiement.
 
-Ces crédits couvrent la participation de l’État : ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »pour un montant de 3 848,41 M€ en autorisations d’engagement et de 3 244,01 M€ en crédits de paiement :
+Ces crédits couvrent la participation de l’État :
+
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »pour un montant de 3 848,41 M€ en autorisations d’engagement et de 3 244,01 M€ en crédits de paiement :
 
 - aux contrats uniques d’insertion pour un montant de 2 311,12M€ en autorisations d’engagement et de 1 893,31 M€ en crédits de paiement ;
 
@@ -1971,7 +1973,7 @@ Ces crédits couvrent la participation de l’État : ● au niveau de la sous-a
 
 L'association de gestion du fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH) et le fonds pour l'insertion professionnelle des personnes handicapées dans la fonction publique (FIPHFP) ont contribué au financement des contrats aidés à hauteur de 29 M€ chacun. Ces financements ont été directement versés à l'ASP.
 
-● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »pour un montant de 1 523,26M€ en autorisations d’engagement et de 1 498,18 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »pour un montant de 1 523,26M€ en autorisations d’engagement et de 1 498,18 M€ en crédits de paiement :
 
 - à l’accompagnement renforcé des jeunes vers l’emploi pour un montant de 368,30 M€ en autorisations d’engagement et de 343,07 M€ en crédits de paiement ;
 
@@ -2006,7 +2008,7 @@ La dépense relative aux CIE s’élève à 336,84 M€ en autorisations d’eng
 
 Il convient de préciser que le taux de prise en charge du SMIC effectivement constaté dans les contrats prescrits est supérieur à celui utilisé lors de la construction de la LFI du fait notamment de la création des CIE starter (34,3 % en moyenne en 2015 contre 30,7 % en LFI). La durée moindre et le cofinancement des conseils généraux compensent néanmoins en partie cet effet.
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p059-t719 pages=59 -->
 ● Autorisations d’engagement
@@ -2023,7 +2025,7 @@ Il convient de préciser que le taux de prise en charge du SMIC effectivement co
 
 Au regard des paramètres des contrats 2015, le niveau théorique d’engagements au titre des contrats de 2015 aurait dû s’élever à 324,88 M€. L’écart entre ce calcul estimatif et l’engagement réalisé au titre des CIE (336,84 M€) s’explique par la part de la contribution du FIPHFP et de l'AGEFIPH affectée au financement des CIE, soit 2,48 M€, et des contrats 2014 enregistrés en 2015.
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p060-t210 pages=60 -->
 ● Crédits de paiement
@@ -2057,7 +2059,7 @@ L’écart entre la prévision et la réalisation sur les CAE s’explique par p
 <!-- p. 61 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p061-t138 pages=61 -->
 ● Autorisations d’engagement
@@ -2071,7 +2073,7 @@ L’écart entre la prévision et la réalisation sur les CAE s’explique par p
 
 Au regard des paramètres des contrats 2015, le niveau théorique d’engagement au titre des contrats de 2015 aurait dû s’élever à 1 813,10 M€. L’écart entre ce calcul estimatif et l’engagement effectivement réalisé au titre des CAE (1 958,11 M€) s’explique par la contribution du FIPHFP et de l'AGEFIPH au financement des CAE à hauteur de 48,36 M€ et le décalage en N+1 des engagements du mois de décembre N.
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p061-t321 pages=61 -->
 ● Crédits de paiement
@@ -2115,7 +2117,7 @@ L’écart entre la prévision et la réalisation s’explique par plusieurs fac
 
 - Les modalités de versements de l’État à l’ASP conduisent à des écarts entre la budgétisation et la réalité de la dépense pour l’État.
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p062-t296 pages=62 -->
 ● Autorisations d’engagement
@@ -2129,7 +2131,7 @@ L’écart entre la prévision et la réalisation s’explique par plusieurs fac
 
 Au regard des paramètres des contrats 2015, le niveau théorique d’engagement au titre des contrats de 2015 aurait dû s’élever à 1 448,54 M€ hors emplois d’avenir professeur (18,82 M€ d’engagements théoriques) L’écart entre ce calcul estimatif et l’engagement réalisé au titre des emplois d’avenir (1 505,37 M€) s’explique par un certain nombre de contrats de l’année 2015 enregistrés et comptabilisés en année 2016.
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p062-t462 pages=62 -->
 ● Crédits de paiement
@@ -2152,7 +2154,7 @@ La gestion des contrats aidés d’outre-mer a été confiée au ministère char
 
 ### 3.1.DISPOSITIFS GÉRÉS PAR L'ADMINISTRATION CENTRALE (DGEFP)
 
-### ● Le contrat d’accès à l’emploi (CAE DOM)
+### Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer (ainsi que de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon) de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. L'ordonnance n°2015-1578 du 3 décembre 2015, prise en application de la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, prévoit le remplacement du CAE-DOM par le contrat initiative-emploi mentionné à l'article L. 5134-65 du code du travail à compter du 1er janvier 2016. L'enveloppe prévue en LFI 2015 était de 12,73 M€ en autorisations d'engagement et en crédits de paiement. Aucun crédit budgétaire n'a été consommé en 2015 au titre de ce dispositif. En effet, les créances de l'État existantes sur ce dispositif ont été mobilisés pour couvrir les dépenses de l'ASP. Le nombre d'entrées dans le dispositif s'est élevé en 2015 à 3 776 et le stock de bénéficiaires au 31 décembre 2015 était de 3 037, contre 3 748 un an plus tôt. Flux et stocks se répartissent comme suit :
 
@@ -2173,17 +2175,17 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 
 ### 3.2.DISPOSITIFS GÉRÉS PAR LES DIRECTIONS RÉGIONALES (DIECCTE)
 
-### ● Le stage de formation et d’insertion professionnelle (SFIP)
+### Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP est un dispositif propre à Mayotte et à Saint-Pierre et Miquelon qui prend la forme d'un stage d’insertion et de formation à l’emploi pour les publics éloignés de l’emploi. Aucun crédit n'était inscrit en LFI 2015 au titre de ce dispositif. La consommation des crédits s’élève à 0,08 M€ en autorisations d’engagement et en crédits de paiement. En nomenclature ces dépenses constituent un transfert aux ménages et aux collectivités.
 
-### ● Les chantiers de développement local (CDL)
+### Les chantiers de développement local (CDL)
 
 Les CDL sont un dispositif propre à Mayotte, dont l’objet est précisé par une circulaire du ministère du Travail en date du 15 juillet 1991. Ils visent à favoriser l’insertion professionnelle et à procurer une aide financière (durée moyenne : un mois et demi) à des personnes âgées de plus de 26 ans à la recherche d’un emploi en contrepartie d’un travail d’intérêt général. L’enveloppe prévue en LFI 2015 était de 2,04 M€ en autorisations d’engagement et en crédits de paiement. La dépense constatée s’établit à 2,70 M€ en autorisations d’engagement et 2,39 M€ en crédits de paiement. Ces crédits sont gérés au niveau déconcentré. Une partie des dépenses ayant été imputés par erreur sur le titre 3, la dépense réelle s'élève à 2,73 M€ en autorisations d'engagement et 2,41 M€ en crédits de paiement. En nomenclature, ces dépenses constituent un transfert aux ménages.
 
 ### 3.3.DISPOSITIFS EN EXTINCTION
 
-### ● Le congé de solidarité
+### Le congé de solidarité
 
 Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n° 2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008. Aucun crédit budgétaire n'était prévue en LFI 2015 pour ce dispositif.
 
@@ -2192,7 +2194,7 @@ Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2
 
 La dépense, qui relève d’une gestion déconcentrée, s’établit à 0,43 M€ en autorisations d’engagement et en crédits de paiement. Cependant, une grande partie des dépenses ont été imputés par erreur sur le titre 3 : la dépense réelle s'élève donc à 1,59 M€ en autorisations d'engagement et en crédits de paiement. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
-### ● Le contrat d’insertion par l’activité (CIA)
+### Le contrat d’insertion par l’activité (CIA)
 
 Le CIA est décrit à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux allocataires du RSA, leur conjoint, leur partenaire lié par un PACS ou leur concubin. L'aide de l’État est de 344 € par mois. Les CIA peuvent être prescrits par les services du conseil général ou, par délégation, par Pôle emploi ou tout autre organisme désigné par le département. En 2015, le dispositif n'a pas été mobilisé par les directions régionales. La loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques a prévu la suppression par ordonnance du CIA dans un délai d'un an à compter de la promulgation de la loi. L'enveloppe prévue en LFI 2015 était de 3,70 M€ en autorisations et en crédits de paiement. Aucune dépense n’a été constatée en 2015.En effet, les créances de l'État existantes sur ce dispositif ont été mobilisées pour couvrir les dépenses de l'ASP liées au stock de bénéficiaires. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
@@ -3256,11 +3258,12 @@ L’indicateur relatif au taux de reclassement à l’issue des dispositifs d’
 
 Le résultat en 2015 est conforme à la cible actualisée, mais demeure en deçà de la prévision initiale en raison de deux facteurs :
 
-– la persistance d’une conjoncture économique et d’une situation du marché du travail moroses, alors qu’une amélioration était anticipée ; – la cible fixée ne prenait pas en compte l’amélioration du taux de renseignement des motifs de sortie passé d’un peu plus de 40 % à plus de 90 % pour les cohortes terminées, qui a eu un effet sur le taux de reclassement. En effet, la plupart des motifs non-renseignés concernaient des bénéficiaires qui avaient terminé leur CSP sans solution et dont les dossiers n’avaient pas été clos par les opérateurs du CSP (Pôle emploi et prestataires privés). La cible a donc été fixée à un niveau trop élevé sans anticiper l’effet de la réintégration des données dans l’outil de suivi.
+- la persistance d’une conjoncture économique et d’une situation du marché du travail moroses, alors qu’une amélioration était anticipée ;
+- la cible fixée ne prenait pas en compte l’amélioration du taux de renseignement des motifs de sortie passé d’un peu plus de 40 % à plus de 90 % pour les cohortes terminées, qui a eu un effet sur le taux de reclassement. En effet, la plupart des motifs non-renseignés concernaient des bénéficiaires qui avaient terminé leur CSP sans solution et dont les dossiers n’avaient pas été clos par les opérateurs du CSP (Pôle emploi et prestataires privés). La cible a donc été fixée à un niveau trop élevé sans anticiper l’effet de la réintégration des données dans l’outil de suivi.
 
 Par ailleurs, cet indicateur ne prend pas en compte :
 
-– les reclassements durables intervenus à l’issue du dispositif alors même que la plupart des bénéficiaires du CSP s’engagent dans un parcours de retour à l’emploi impliquant une reconversion professionnelle, et donc généralement une formation longue pouvant dépasser le terme du CSP. – les reprises d’activité sous statut d’auto entrepreneur.
+- les reclassements durables intervenus à l’issue du dispositif alors même que la plupart des bénéficiaires du CSP s’engagent dans un parcours de retour à l’emploi impliquant une reconversion professionnelle, et donc généralement une formation longue pouvant dépasser le terme du CSP. – les reprises d’activité sous statut d’auto entrepreneur.
 
 De plus, si les partenaires sociaux ont renégocié une convention relative au CSP en janvier 2015, seules certaines évolutions sont entrées en vigueur dès 2015, en particulier la prime de reclassement et l’indemnité différentielle. En revanche, les nouvelles modalités d’accompagnement ne sont entrées en vigueur qu’en mars 2016, compte tenu des délais de passation de nouveau marché de sous-traitance de Pôle emploi. Les effets attendus sur le taux de reclassement ne pourront se mesurer qu’au terme du parcours d’accompagnement des premières cohortes de bénéficiaires au printemps 2017.
 
@@ -4273,11 +4276,11 @@ Instauré par la loi n°2013-185 en date du 1er mars 2013, le contrat de génér
 
 - agir sur la qualité de l’emploi de trois manières :
 
-· privilégier les recrutements en CDI pour les jeunes pour permettre leur insertion durable dans l’emploi,
+- privilégier les recrutements en CDI pour les jeunes pour permettre leur insertion durable dans l’emploi,
 
-· favoriser le maintien en emploi et le recrutement des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail et en valorisant leurs savoir-faire et leurs compétences ;
+- favoriser le maintien en emploi et le recrutement des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail et en valorisant leurs savoir-faire et leurs compétences ;
 
-· organiser la transmission des compétences au sein de l’entreprise que ce soit des seniors vers les jeunes, ou également des jeunes vers les seniors, ainsi que dans le cadre d’une transmission d’entreprise.
+- organiser la transmission des compétences au sein de l’entreprise que ce soit des seniors vers les jeunes, ou également des jeunes vers les seniors, ainsi que dans le cadre d’une transmission d’entreprise.
 
 Le contrat de génération s’adresse à l’ensemble des entreprises et de leurs salariés selon deux modalités différentes d’incitation :
 
@@ -4299,9 +4302,10 @@ Des nouvelles modalités financières ont été mises en œuvre en 2014 afin de 
 
 - S’agissant de l’aide contrat de génération :
 
-·         dans le cadre de la transmission d’entreprise de moins de 50 salariés, la limite d’âge maximale pour le jeune, fixée jusqu’alors à 26 ans, est relevée à 30 ans ;
+- dans le cadre de la transmission d’entreprise de moins de 50 salariés, la limite d’âge maximale pour le jeune, fixée jusqu’alors à 26 ans, est relevée à 30 ans ;
 
-·         les conditions d’attribution de l’aide financière contrat de génération sont assouplies en ce qui concerne les recrutements de jeunes en CDI à l’issue d’un contrat d’apprentissage. L’âge du jeune est pris en compte au début de la période d’apprentissage et non au début de l’exécution du contrat en CDI comme dans le droit commun ; ·         le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans. ·         pour les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l'aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
+- les conditions d’attribution de l’aide financière contrat de génération sont assouplies en ce qui concerne les recrutements de jeunes en CDI à l’issue d’un contrat d’apprentissage. L’âge du jeune est pris en compte au début de la période d’apprentissage et non au début de l’exécution du contrat en CDI comme dans le droit commun ;
+- le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans. · pour les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l'aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
@@ -4586,11 +4590,11 @@ Les crédits d’intervention prévus en LFI pour 2015 pour cette action s’él
 
 Ces crédits ont été utilisés pour couvrir la participation de l’État dans les dispositifs suivants :
 
-### ● au niveau de la sous action 1 : « reconnaissance des compétences acquises par les personnes » :
+- au niveau de la sous action 1 : « reconnaissance des compétences acquises par les personnes » :
 
 - la validation des acquis de l’expérience (VAE), à hauteur de 0,83 M€ en autorisations d’engagement et 1,43 M€ en crédits de paiement.
 
-### ● au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
+- au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
 
 - les dispositifs de développement de l’alternance à tous les âges, à hauteur de 1 252,22 M€ en autorisations d’engagement et 1 308,43 M€ en crédits de paiement ;
 
@@ -4714,9 +4718,7 @@ Les crédits en faveur de la réduction des inégalités dans l’accès à la f
 
 - la rémunération des stagiaires de la formation professionnelle (2.1) ;
 
-- les subventions à divers organismes de formation professionnelle dans le cadre des contrats de plan État-région
-
-(2.2) ;
+- les subventions à divers organismes de formation professionnelle dans le cadre des contrats de plan État-région (2.2) ;
 
 <!-- p. 128 -->
 <!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2015 -->

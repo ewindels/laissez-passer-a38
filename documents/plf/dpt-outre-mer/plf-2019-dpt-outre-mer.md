@@ -395,8 +395,6 @@ L’amélioration de la compétitivité des entreprises et le renforcement de la
 
 La politique de soutien à l’emploi se traduit également par plusieurs actions visant à corriger les déséquilibres du marché du travail.
 
-•
-
 En effet, la compétitivité des entreprises ultramarines est également soutenue, en second lieu, par la compensation des surcoûts engendrés par les spécificités structurelles liées au caractère ultrapériphérique et insulaire de ces territoires, au moyen de dispositifs budgétaires tels que l’aide au fret et l’aide à l’accès au financement des entreprises.
 
 Le dispositif « grappes d’entreprises », tout comme les pôles d’excellence rurale (PER) localisés en Guadeloupe, Guyane, Martinique et sur La Réunion, participent au renforcement de la compétitivité des territoires ultramarins. Le ministère du travail de l’emploi et du dialogue social, en lien avec plusieurs opérateurs (Pôle Emploi, agence de services et de paiement - ASP, etc.) et certains services déconcentrés (missions locales, conseils généraux et régionaux) participe grandement à la lutte contre le chômage et au développement de l’emploi local à travers la mise en place de dispositifs tels que la garantie jeunes, les contrats uniques d’insertion.
@@ -4551,7 +4549,8 @@ Les dépenses réalisées en territoire d’outre-mer sont de même nature que c
 
 En termes d’investissement, il s’agit essentiellement :
 
-⇨ pour les AE : réhabilitation et rénovation de logements et de bâtiments en Guadeloupe, Guyane et à la Réunion ; ⇨ pour les CP : poursuite et finalisation de l’opération de réhabilitation des anciens bâtiments de la base aérienne BA 365 pour le transfert du siège de la direction à la Martinique.
+- pour les AE : réhabilitation et rénovation de logements et de bâtiments en Guadeloupe, Guyane et à la Réunion ;
+- pour les CP : poursuite et finalisation de l’opération de réhabilitation des anciens bâtiments de la base aérienne BA 365 pour le transfert du siège de la direction à la Martinique.
 
 <!-- tableau id=p137-t451 pages=137 -->
 |  | Exécution 2017 › AE | Exécution 2017 › CP | 2018 › AE | 2018 › CP | PLF 2019 › AE | PLF 2019 › CP |
@@ -4698,7 +4697,7 @@ Cet indicateur mesure le niveau de préparation aux crises des préfectures appr
 
 L’indicateur est donc constitué de deux sous-indicateurs :
 
-– l’un assurant un suivi spécifique des risques technologiques des sites disposant d’un plan particulier d’intervention (PPI), conservé pour des impératifs liés au droit communautaire. Cet indicateur mesure le respect par le préfet de l’obligation réglementaire (décret n°2005-1158 du 13 septembre 2005) d’organiser au moins une fois tous les trois ou cinq ans, en fonction du type d’installation, un exercice de sécurité civile. Le préfet est chargé d’établir le programme des exercices de sécurité civile. Ainsi il est possible de mesurer réellement la préparation aux crises des services au regard de l’effectivité des PPI qui sont établis en vue de la protection des populations, des biens et de l’environnement pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe ;
+- l’un assurant un suivi spécifique des risques technologiques des sites disposant d’un plan particulier d’intervention (PPI), conservé pour des impératifs liés au droit communautaire. Cet indicateur mesure le respect par le préfet de l’obligation réglementaire (décret n°2005-1158 du 13 septembre 2005) d’organiser au moins une fois tous les trois ou cinq ans, en fonction du type d’installation, un exercice de sécurité civile. Le préfet est chargé d’établir le programme des exercices de sécurité civile. Ainsi il est possible de mesurer réellement la préparation aux crises des services au regard de l’effectivité des PPI qui sont établis en vue de la protection des populations, des biens et de l’environnement pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe ;
 
 - l’autre mesurant le taux de préfecture ayant activéleurcentre opérationnel départementalplus de quatre jours dans l’année pour des exercices. Cet indicateur a été modifié à l’occasion du PLF 2015 afin d’être recentré sur la mesure des exercices en excluant les activations pour motif de crises réelles. Celles-ci pouvaient conduire à un pilotage de la gestion de crise sous-estimant l’intérêt et le recul que donnent les exercices. Pour valoriser une approche programmée, la cible a été fixée à 4 jours.
 
@@ -5563,7 +5562,7 @@ Il s’agit à la fois d’éviter l’incarcération par le prononcé d’un am
 
 ##### Commentaires sur les choix des indicateurs :
 
-#### ● Indicateur n°1 - Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte
+- Indicateur n°1 - Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte
 
 L’indicateur permet de mesurer le rythme de développement des mesures de sorties encadrées (aménagement de peine et libération sous contrainte). Il dépend de l’évolution du nombre de personnes condamnées sous écrou et du nombre de personnes éligibles à un aménagement de peine ou à la libération sous contrainte au regard de la durée de la condamnation ou du reliquat de peine. Les aménagements de peines et la libération sous contrainte sont accordés par l’autorité judiciaire et non l’administration pénitentiaire.
 
@@ -5642,7 +5641,7 @@ Ces difficultés ont conduit à des situations de précarité qui nécessitent u
 
 Dans ce cadre, une attention particulière est portée sur :
 
-#### •le secteur sanitaire et social ; •la justice ; •les politiques en faveur de l’habitat.
+#### le secteur sanitaire et social ; •la justice ; •les politiques en faveur de l’habitat.
 
 Cette politique de construction de nouveaux logements s’accompagne d’un effort budgétaire soutenu pour réhabiliter le cadre de vie des habitants des quartiers les plus dégradés et pour résorber l’habitat insalubre.
 
@@ -6266,8 +6265,6 @@ Actions en faveur de Saint-Barthélemy et Saint-Martin et à proximité de la Gu
 - dépenses de gestion de crise Maria : 313 k€.
 
 Les crédits alloués par le programme 204  sont à hauteur de 3,47 M€
-
-•
 
 #### PROTECTION MALADIE(N° 183)
 
@@ -9036,11 +9033,11 @@ Pour mettre en œuvre certaines de ces actions, le ministère des Outre-mer conv
 
 Ces partenariats répondent à plusieurs objectifs:
 
-✔ construire avec les acteurs concernés une stratégie fixant les priorités de développement touristique ;
+- construire avec les acteurs concernés une stratégie fixant les priorités de développement touristique ;
 
-✔ favoriser l’émergence de nouvelles offres touristiques créatrices de valeur et de différenciation (nature, culture, événementiel) et concrétiser différents projets d’investissement emblématiques aptes à incarner un positionnement touristique à forte valeur ajoutée;
+- favoriser l’émergence de nouvelles offres touristiques créatrices de valeur et de différenciation (nature, culture, événementiel) et concrétiser différents projets d’investissement emblématiques aptes à incarner un positionnement touristique à forte valeur ajoutée;
 
-✔ réinvestir les marchés cibles internationaux et les filières porteuses (comme celle de la croisière) pour reconquérir des parts de marché et s’adapter aux mutations des conditions de desserte aérienne et aux exigences renforcées en matière de qualité.
+- réinvestir les marchés cibles internationaux et les filières porteuses (comme celle de la croisière) pour reconquérir des parts de marché et s’adapter aux mutations des conditions de desserte aérienne et aux exigences renforcées en matière de qualité.
 
 Ponctuellement, des actions d'appui pour une destination spécifique peuvent être menées. Ainsi,  en Guyane à la suite de l’Accord de Guyane du 21 avril 2017 - Protocole « Pou Lagwiyann dékolé », a été conclue avec Atout France une convention relative à la campagne de communication exceptionnelle pour la promotion touristique de la Guyane et dont le terme a été fixé au 30 juin 2018. 500 000 € ont été engagés en 2017. Ce partenariat a fait suite aux mouvements sociaux du début d’avril 2017 en Guyane. Menée sur le marché national, cette campagne exceptionnelle était destinée à relancer les activités de l’ensemble de la filière touristique guyanaise.
 
@@ -9053,7 +9050,11 @@ Le Livre bleu des outre-mer accorde également une place de premier ordre à ce 
 
 - Le rayonnement culturel : Cette activité permet l’aide à la création et au fonctionnement :
 
-✔ d'institutions culturelles ultramarines ; ✔ d'organisation de manifestations nationales et de participation à des événements internationaux ; ✔ des fonds d’échanges culturels ; ✔ des associations culturelles ultramarines de métropole, notamment au moyen de subventions ; ✔ du fonds d’aide à la diffusion par voie hertzienne terrestre en mode numérique des services de télévision ultramarins en clair à vocation locale (chaînes privées locales) mis en place en 2011.
+- d'institutions culturelles ultramarines ;
+- d'organisation de manifestations nationales et de participation à des événements internationaux ;
+- des fonds d’échanges culturels ;
+- des associations culturelles ultramarines de métropole, notamment au moyen de subventions ;
+- du fonds d’aide à la diffusion par voie hertzienne terrestre en mode numérique des services de télévision ultramarins en clair à vocation locale (chaînes privées locales) mis en place en 2011.
 
 - La promotion de la jeunesse et du sport Le ministère des Outre-mer accorde des subventions à certaines associations sur la base de projets relatifs aux sports et à la jeunesse. Il participe également au financement de grandes manifestations sportives ultra-marines et s’inscrivant dans l’environnement géographique des collectivités des Outre-mer.
 
@@ -14854,7 +14855,7 @@ L’aide sociale départementale, qui relève des compétences des conseils dép
 
 Note : Les bénéficiaires de l'ACTP (Allocation compensatrice pour tierce personne) et de la PCH (Prestation de compensation du handicap) qui sont âgés de 60 ans ou plus sont comptabilisés dans les bénéficiaires de l'aide aux personnes handicapées. Les effectifs de bénéficiaires ne sont ici pas corrigés des doubles comptes : le nombre de personnes physiques bénéficiaires peut donc être légèrement inférieur aux chiffres indiqués dans ce tableau, car une même personne peut être bénéficiaire de plusieurs aides à une même date. (*) Les contrats aidés regroupent les contrats uniques d'insertion (CUI), les contrats à durée déterminée d'insertion (CDDI) et les contrats d’avenir dont bénéficient les allocataires du RSA. Champ : DROM, hors Mayotte. Sources :
 
-✔ Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), enquêtes Aide sociale. ✔ Caisse nationale des allocations familiales (CNAF), Mutualité sociale agricole (MSA) pour les allocataires du Revenu de solidarité active (RSA). ✔ Direction de l'Animation de la Recherche, des Études et des Statistiques (DARES) pour les contrats aidés.
+- Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), enquêtes Aide sociale. ✔ Caisse nationale des allocations familiales (CNAF), Mutualité sociale agricole (MSA) pour les allocataires du Revenu de solidarité active (RSA). ✔ Direction de l'Animation de la Recherche, des Études et des Statistiques (DARES) pour les contrats aidés.
 
 Au 31 décembre 2016, près de 218 000 mesures d’aide au titre de l’insertion étaient prises en charge par les départements et régions d’outre-mer (hors Mayotte) , soit une baisse de 4 % par rapport à l’année précédente. Il s'agit de la première diminution du nombre de bénéficiaires de cette prestation depuis sa création. Les allocations du Revenu de solidarité active (RSA), du Revenu de solidarité outre-mer (RSO) et les contrats aidés constituent 76 % des mesures d’aide sociale départementale, une baisse de 2 points en un an après quatre années consécutives de stabilité.
 

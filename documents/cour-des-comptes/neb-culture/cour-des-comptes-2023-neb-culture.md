@@ -395,13 +395,7 @@ Les dégels des réserves de précaution ont permis de couvrir les principaux be
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
-- assurer le renouvellement des marchés de fluides des services à compétence nationale
-
-(SCN) (14,1 M€ en AE et 4,8 M€ en CP), - couvrir les tensions sur le versement des subventions pour la gestion du Pass Culture
-
-(32,8 M€ en AE et en CP lors du dégel anticipé en novembre, 6,9 M€ en AE et 6,8 M€ en CP en décembre, 26,1 M€ en AE et en CP en ouverture de crédits en loi de fin de gestion), - honorer la participation de la France à l’Alliance internationale pour la protection du
-
-patrimoine dans les zones de conflit (ALIPH) et également pour organiser les Etats généraux de l’information souhaités par le Président de la République (3 M€ en AE et 2 M€ en CP).
+- assurer le renouvellement des marchés de fluides des services à compétence nationale (SCN) (14,1 M€ en AE et 4,8 M€ en CP), - couvrir les tensions sur le versement des subventions pour la gestion du Pass Culture (32,8 M€ en AE et en CP lors du dégel anticipé en novembre, 6,9 M€ en AE et 6,8 M€ en CP en décembre, 26,1 M€ en AE et en CP en ouverture de crédits en loi de fin de gestion), - honorer la participation de la France à l’Alliance internationale pour la protection du patrimoine dans les zones de conflit (ALIPH) et également pour organiser les Etats généraux de l’information souhaités par le Président de la République (3 M€ en AE et 2 M€ en CP).
 
 Comme l’an dernier, la Cour émet néanmoins des réserves sur le dégel tardif des crédits au cours de la gestion 2023 en raison des difficultés pour la gestion des dispositifs de guichet FONPEPS et Pass Culture, dont les risques avaient été identifiés dès la programmation (cf. avis du CBCM).
 
@@ -830,9 +824,7 @@ La catégorie 31 comprend également beaucoup de dépenses « métier » qui ne 
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
-- le suivi des achats de prestations intellectuelles par le comité ministériel d’engagement
-
-(CME). En 2023, le ministère a réalisé une économie de 32% par rapport à l’objectif cible assigné sur 8 types de prestations intellectuelles. Un nouvel objectif devrait être fixé par la direction du budget pour 2024.
+- le suivi des achats de prestations intellectuelles par le comité ministériel d’engagement (CME). En 2023, le ministère a réalisé une économie de 32% par rapport à l’objectif cible assigné sur 8 types de prestations intellectuelles. Un nouvel objectif devrait être fixé par la direction du budget pour 2024.
 
 ###### 4 - Les dépenses d’intervention (titre 6)
 

@@ -306,9 +306,7 @@ Les mesures nouvelles pérennes (+ 699,6 M€) portent notamment sur :
 
 Les mesures nouvelles exceptionnelles s’élèvent à 119,3 M€ et couvrent :
 
-- sur le programme 102, le versement de l’allocation de professionnalisation et de solidarité
-
-(APS) pour 94,4 M€ contre moins de 1 M€ les années précédentes, avec la bascule de nombreux intermittents sur cette allocation, à la suite de la fin de leur année blanche ; une dotation d’investissement de 14 M€ pour l’agence de services et de paiement ;
+- sur le programme 102, le versement de l’allocation de professionnalisation et de solidarité (APS) pour 94,4 M€ contre moins de 1 M€ les années précédentes, avec la bascule de nombreux intermittents sur cette allocation, à la suite de la fin de leur année blanche ; une dotation d’investissement de 14 M€ pour l’agence de services et de paiement ;
 
 [^3]: 3 La fraction de TVA est affectée aux caisses de sécurité sociale pour solde de tout compte. 4 Amendement n°II-2420 du 3 novembre 2023 et amendement n°931 du 10 décembre 2021.
 
@@ -342,9 +340,7 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 S’agissant du programme 103, l’évolution tendancielle couvre de véritables inflexions dans les choix de budgétisation qui ne sont cependant pas commentés dans le projet annuel de performance et ne constituent pas des mesures nouvelles :
 
-- une baisse de près de 400 M€ pour l’aide de droit commun aux employeurs d’apprentis
-
-(505 M€ en 2022 contre 899 M€ en 2021), l’effet d’éviction de l’aide exceptionnelle ayant été pris en compte différemment de l’année précédente et mieux anticipé7 ;
+- une baisse de près de 400 M€ pour l’aide de droit commun aux employeurs d’apprentis (505 M€ en 2022 contre 899 M€ en 2021), l’effet d’éviction de l’aide exceptionnelle ayant été pris en compte différemment de l’année précédente et mieux anticipé7 ;
 
 - une baisse de 291 M€ des crédits affectés au déploiement du PIC (y compris le plan de réduction des tensions de recrutement8), soit un retour à la situation de 2020, le choix de ne pas réallouer les mêmes montants qu’en 2021 n’étant pas explicité et semblant discrétionnaire ;
 
@@ -783,9 +779,7 @@ Pour le reste, il s’agit de sous-consommations mineures, en particulier lorsqu
 
 À l’échelle de l’ensemble du programme, l’analyse de la consommation 2022 par rapport à 2021 est faussée par le double effet :
 
-- d’une part, de l’augmentation des subventions exceptionnelles à France compétence
-
-(4 Md€ en 2022 contre 2 Md€ en 2021 sur le programme 103)27, liée à l’aggravation d’un déficit de l’opérateur qui n’est pas spécifiquement lié à l’exécution 2022, mais trouve sa source dans le décalage entre le montage budgétaire initial de l’opérateur à sa création et les décisions prises notamment à partir de 2020 par le Gouvernement en matière de soutien exceptionnel à l’apprentissage (ainsi que les effets du recours facilité au CPF sans reste à charge pour le bénéficiaire) ;
+- d’une part, de l’augmentation des subventions exceptionnelles à France compétence (4 Md€ en 2022 contre 2 Md€ en 2021 sur le programme 103)27, liée à l’aggravation d’un déficit de l’opérateur qui n’est pas spécifiquement lié à l’exécution 2022, mais trouve sa source dans le décalage entre le montage budgétaire initial de l’opérateur à sa création et les décisions prises notamment à partir de 2020 par le Gouvernement en matière de soutien exceptionnel à l’apprentissage (ainsi que les effets du recours facilité au CPF sans reste à charge pour le bénéficiaire) ;
 
 - d’autre part, par l’inscription sur le programme 103, en LF1 et LFR2, des crédits afférents aux aides exceptionnelles à l’apprentissage, et pour un montant beaucoup plus modeste aux contrats de professionnalisation, qui étaient précédemment inscrits, en 2021 et jusqu’à l’été 2022, sur le programme 364.
 
@@ -2412,9 +2406,7 @@ Le plan de réduction des tensions de recrutement a été lancé fin septembre 2
 
 - les salariés en poste en entreprise, en accompagnant les mutations économiques, la transformation de certaines filières traditionnelles, tout en répondant aux besoins croissants liés au vieillissement de la population et en accompagnant l’apparition de nouvelles activités liées à la transition écologique et numérique ;
 
-- les demandeurs d’emploi, et en particulier les demandeurs d’emplois de longue durée
-
-(DELD), y compris depuis plus de deux ans (demandeurs d’emploi de très longue durée) : il s’agit de réaliser un travail de remobilisation de ce public et de renforcement de son accès aux dispositifs de formation, afin de le faire bénéficier du contexte de reprise économique et de tensions sur le marché du travail, favorable à l’élargissement et à l’assouplissement des critères d’embauches des employeurs.
+- les demandeurs d’emploi, et en particulier les demandeurs d’emplois de longue durée (DELD), y compris depuis plus de deux ans (demandeurs d’emploi de très longue durée) : il s’agit de réaliser un travail de remobilisation de ce public et de renforcement de son accès aux dispositifs de formation, afin de le faire bénéficier du contexte de reprise économique et de tensions sur le marché du travail, favorable à l’élargissement et à l’assouplissement des critères d’embauches des employeurs.
 
 Un montant de 1,4 Md€ a été prévu pour le financement de ce plan sur la période 2021-2023, dont 900 M€ en AE et 420 M€ en CP ouverts dans le cadre de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
@@ -2477,9 +2469,7 @@ Le « plan DELD » a fortement mobilisé les agences de Pôle emploi, en particu
 
 Mais les budgets prévus au titre des différentes prestations et formations ont été largement sous-consommés :
 
-- les prestations de remobilisation ne sont exécutées qu’à hauteur de 55 % des crédits prévus
-
-(23 M€ sur 42 M€) ;
+- les prestations de remobilisation ne sont exécutées qu’à hauteur de 55 % des crédits prévus (23 M€ sur 42 M€) ;
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
@@ -2667,9 +2657,7 @@ Si la majorité des dépenses de formation professionnelle est prise en charge p
 
 - une aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation (sur le modèle de l’aide exceptionnelle aux employeurs d’apprentis), financée sur les crédits du plan de relance en 2021 ;
 
-- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi
-
-(FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
+- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi (FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
 
 - les subventions pour charge de service public (SCSP) versées à l’agence nationale pour la formation professionnelle des adultes (Afpa) et à Centre Inffo ;
 

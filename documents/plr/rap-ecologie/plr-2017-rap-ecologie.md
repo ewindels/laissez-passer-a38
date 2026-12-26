@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -12398,9 +12404,7 @@ Ces annulations ont été effectuées pour partie par décrets et dans le cadre 
 
 - 11 000 000 € en AE et 6 500 000 € en CP par décret d’avance n° 2017-1639 du 30 novembre 2017
 
-- 50 800 000 € en AE et CP dans le cadre de la LFR du 28/12/2017
-
-et ont impacté toutes les actions du programme. En LFR 2017, les 50,8 M€ annulés concernent un redéploiement intervenu dans le cadre des PIA de l’ADEME dont le P181 est chef de file, après rétablissement de crédits.
+- 50 800 000 € en AE et CP dans le cadre de la LFR du 28/12/2017 et ont impacté toutes les actions du programme. En LFR 2017, les 50,8 M€ annulés concernent un redéploiement intervenu dans le cadre des PIA de l’ADEME dont le P181 est chef de file, après rétablissement de crédits.
 
 Outre ces annulations de crédits budgétaires, des annulations d’un montant total 173 774 € en AE et 173 374 € en CP ont porté sur le fonds de concours Plan Loire Grandeur Nature (PLGN) pour un trop perçu sur des rattachements antérieurs à 2017 dans le cadre des décrets 2017-1256 du 08/08/2017, 2017-1696 du 15/12/2017 et 2018-54 du 31/01/2018.
 

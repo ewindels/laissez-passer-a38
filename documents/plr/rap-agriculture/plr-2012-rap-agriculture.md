@@ -1299,9 +1299,7 @@ Les crédits de paiement (CP) consommés en 2012 ont été destinés, pour 71 % 
 
 - la prise en charge de cotisation sociale à la suite de la crise dans la filière fruits et légumes en 2011 : 8,7 M€ ;
 
-- la dotation aux associations départementales pour l’aménagement des structures des exploitations agricoles
-
-(ADASEA) : 2 M€ ;
+- la dotation aux associations départementales pour l’aménagement des structures des exploitations agricoles (ADASEA) : 2 M€ ;
 
 - une partie des aides à la pêche et à l’aquaculture. Plusieurs dispositifs mis en œuvre par le MAAF sont pluriannuels et génèrent le plus souvent des besoins de CP sur une période allant de 2 à 5 ans (les charges de bonification se caractérisent cependant par des échéanciers de paiement beaucoup plus étalés, pouvant aller jusqu’à 15 années pour les engagements les plus anciens). Le solde des engagements non couverts par des paiements au 31 décembre 2012 concernent notamment, pour un montant total de 1 895 M€ (hors pêche), les dispositifs suivants :
 
@@ -1489,9 +1487,7 @@ La réglementation communautaire autorise la France à accorder une aide au sect
 
 - 20 170 000 € en AE et 16 950 000 € en CP délégués à l’ASP au titre de l'aide de soutien logistique aux industries sucrières exportant des sucres vers les ports de l'Union européenne (1 113 dossiers en 2012),
 
-- 1 900 000 € en AE=CP délégués à l’ASP au titre de l’aide à la S.A. Sucreries et Rhumeries de Marie-Galante
-
-(SRMG) destinée à compenser le handicap supplémentaire lié à la double insularité.
+- 1 900 000 € en AE=CP délégués à l’ASP au titre de l’aide à la S.A. Sucreries et Rhumeries de Marie-Galante (SRMG) destinée à compenser le handicap supplémentaire lié à la double insularité.
 
 <!-- p. 49 -->
 <!-- entete-page: PLR 2012 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 49 -->
@@ -1506,9 +1502,7 @@ Les crédits réellement exécutés s’élèvent à 13 882 940 € en AE et CP.
 
 - 401 540 € en AE=CP au titre d’une convention avec l’Agence française pour le développement international des entreprises (Ubifrance) pour le financement des études sur les marchés à l’exportation ;
 
-- 581 400 € en AE=CP au titre d’une convention avec le Centre national des expositions et concours agricoles
-
-(CENECA) pour financer le salon international de l’agriculture et plus particulièrement le Concours général agricole.
+- 581 400 € en AE=CP au titre d’une convention avec le Centre national des expositions et concours agricoles (CENECA) pour financer le salon international de l’agriculture et plus particulièrement le Concours général agricole.
 
 Il s’agit de conventions passées avec des organismes nationaux dont l’objet est la réalisation d’actions de promotion collectives et d’appui à l’exportation, afin de permettre aux entreprises françaises d’augmenter leurs parts de marché à l’export et de faire face à la compétition mondiale.
 
@@ -1545,9 +1539,7 @@ Les crédits inscrits en LFI 2012 (189 647 500 € AE et 182 447 500 € CP) ont
 
 - financement d’opérations d’hydraulique agricole (846 000 € en AE et CP) mises en œuvre par l’agence de service et de paiement (ASP) ;
 
-- financement d’une aide à la reconversion des exploitants agricoles dans le cadre du retrait du chlordécone
-
-(100 500 € en AE et CP) mise en œuvre par l’ASP ;
+- financement d’une aide à la reconversion des exploitants agricoles dans le cadre du retrait du chlordécone (100 500 € en AE et CP) mise en œuvre par l’ASP ;
 
 - financement de primes animales (3 800 000 € en AE et CP) mises en œuvre par l’ASP (crédits redéployés vers
 
@@ -1643,15 +1635,11 @@ Les crédits réellement exécutés s’élèvent à 310 600 € en AE et CP. Un
 
 Ces crédits financent des opérations de coopération technique bilatérale afin d’assurer les conventions passées avec des organismes œuvrant pour le développement des échanges internationaux de produits avec des pays en voie de développement ou des pays en transition économique.
 
-- 20 000 en AE=CP au titre d’une convention avec l’Association Agriculteurs français et développement international
-
-(AFDI) ;
+- 20 000 en AE=CP au titre d’une convention avec l’Association Agriculteurs français et développement international (AFDI) ;
 
 - 220 000 € en AE=CP au titre de la participation française au fonds fiduciaire pour l'agriculture et la sécurité alimentaire auprès de l’Organisation des nations unies pour l’alimentation et l’agriculture (FAO) ;
 
-- 10 000 € en AE=CP au titre d’une convention avec la Fondation pour l’agriculture et la ruralité dans le monde
-
-(FARM) ;
+- 10 000 € en AE=CP au titre d’une convention avec la Fondation pour l’agriculture et la ruralité dans le monde (FARM) ;
 
 - 12 800 € en AE=CP au titre d’une convention avec l’Office international des épizooties (OIE) ;
 
@@ -1671,13 +1659,9 @@ Il s’agit de contributions obligatoires du ministère en charge de l’agricul
 
 - 642 896 € en AE=CP au titre de la contribution à l’Organisation internationale de la vigne et du vin (OIV) ;
 
-- 220 478 € en AE=CP au titre de la contribution à l’Union internationale pour la protection des obtentions végétales
+- 220 478 € en AE=CP au titre de la contribution à l’Union internationale pour la protection des obtentions végétales (UPOV) ;
 
-(UPOV) ;
-
-- 87 318 € en AE=CP au titre de la contribution à l’Organisation pour la coopération et le développement économique
-
-(OCDE) ;
+- 87 318 € en AE=CP au titre de la contribution à l’Organisation pour la coopération et le développement économique (OCDE) ;
 
 - 75 622 € en AE=CP au titre de la contribution à « Droit de paissance en Pays de Quint » ;
 
@@ -6729,9 +6713,7 @@ Dépenses en administration centrale : 268 856 € en AE ; 63 828 € en CP. Dé
 
 - une convention avec l' « Inventaire forestier national » (IFN, fusionné avec l’IGN) (25 000 € en AE=CP) ;
 
-- une dotation à l'Office national des forêts (220 000 € en AE=CP) et au Centre national de la propriété forestière
-
-(250 000 € en AE=CP) pour leur participation au réseau des correspondants observateurs ;
+- une dotation à l'Office national des forêts (220 000 € en AE=CP) et au Centre national de la propriété forestière (250 000 € en AE=CP) pour leur participation au réseau des correspondants observateurs ;
 
 - le versement d'une contribution à ICP Forests (International Co-operative Programme on Assessment and Monitoring of Air Pollution Effects on Forests), organe de la convention de Genève relative à la pollution atmosphérique à longue distance (13 886 € en AE=CP). Suivi des risques sanitaires et phytosanitaires – FREDON - LFI : 7 900 000 € en AE=CP - Exécution : 9 561 265 € en AE ; 9 255 997 € en CP
 
@@ -6784,9 +6766,7 @@ AE et 8 174 € en CP) ;
 
 1 conventions SNGTV, couvrant, avec la surveillance, des aspects liés au mandat sanitaire (112 876 € en AE et 76 438 € en CP), 2  convention COOP de France (40 000 € en AE=CP) ;
 
-- surveillance et suivi dans la filière porcine notamment au titre de la lutte contre la peste porcine classique
-
-(480 612 € en AE et 265 609 € en CP) avec :
+- surveillance et suivi dans la filière porcine notamment au titre de la lutte contre la peste porcine classique (480 612 € en AE et 265 609 € en CP) avec :
 
 1  convention ANSES relative à l’étude de phénomènes grippaux porcins (50 422 € en AE=CP), 2  convention ANSES LNR influenza porcin (78 000 € en AE et 43 500 € en CP), 3  conventions ASP missions sanitaires (352 190 € en AE et 171 687 € en CP).
 
@@ -6889,9 +6869,7 @@ Transfert aux entreprises = 13 845 € en AE=CP Transfert aux autres collectivit
 
 Transfert aux ménages : 805 € en AE=CP Transfert aux entreprises : 290 496 € en AE=CP Transfert aux collectivités territoriales : 468 012 € en AE=CP Transfert aux autres collectivités : 8 947 428 € en AE ; 5 423 483 € en CP Les dépenses gérées par l’administration centrale concernent notamment :
 
-- ne convention conclue avec l’institut de l’élevage relative à la mise en place et au fonctionnement des systèmes d’identification des espèces bovines, ovines et caprines (1 549 700 € en AE et 1 470 373 € en CP), - ne convention conclue avec l’Agence de services et de paiements relative à l’identification des ruminants
-
-(3 354 633 € en AE), - ne convention INTERBEV ovins relative à la  mise en place de la base de données professionnelle et du système d’information agréé des mouvements d’ovins et caprins (687 200 € en AE et 461 000 € en CP). Dépenses en administration centrale : 6 267 206 € en AE et 2 743 262 € en CP. Les autres dépenses concernent des subventions annuelles accordées aux établissements départementaux d’élevage (EdE) pour l’exercice de leurs missions de service public (saisie et traitement des notifications de mouvement d’animaux, distribution des repères d’identification, visites d’élevage, actions de communication locales relatives à l’identification et à la traçabilité des animaux de rente et, plus généralement, pour toute action nécessaire au maintien de l’identification des animaux en département). Dépenses en services déconcentrés : 3 439 534 € en AE et 3 439 534 € en CP.
+- ne convention conclue avec l’institut de l’élevage relative à la mise en place et au fonctionnement des systèmes d’identification des espèces bovines, ovines et caprines (1 549 700 € en AE et 1 470 373 € en CP), - ne convention conclue avec l’Agence de services et de paiements relative à l’identification des ruminants (3 354 633 € en AE), - ne convention INTERBEV ovins relative à la mise en place de la base de données professionnelle et du système d’information agréé des mouvements d’ovins et caprins (687 200 € en AE et 461 000 € en CP). Dépenses en administration centrale : 6 267 206 € en AE et 2 743 262 € en CP. Les autres dépenses concernent des subventions annuelles accordées aux établissements départementaux d’élevage (EdE) pour l’exercice de leurs missions de service public (saisie et traitement des notifications de mouvement d’animaux, distribution des repères d’identification, visites d’élevage, actions de communication locales relatives à l’identification et à la traçabilité des animaux de rente et, plus généralement, pour toute action nécessaire au maintien de l’identification des animaux en département). Dépenses en services déconcentrés : 3 439 534 € en AE et 3 439 534 € en CP.
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -7334,9 +7312,7 @@ Les crédits d’intervention du programme 206 versés à des opérateurs l’on
 
 - ASP : 3,5 M€ en AE pour l’identification des ruminants ;
 
-- IFREMER, principalement pour des actions de surveillance sanitaire des zones conchylicoles et actions du LNR
-
-(3,4 M€ en AE et 2,3 M€ en CP). Au-delà de la subvention pour charges de service public versée à l’Anses, et du versement à FranceAgriMer mentionné ci-dessus, les crédits exécutés sur la catégorie 32 relèvent d’erreurs d’imputation. CONSOLIDATION DES EMPLOIS
+- IFREMER, principalement pour des actions de surveillance sanitaire des zones conchylicoles et actions du LNR (3,4 M€ en AE et 2,3 M€ en CP). Au-delà de la subvention pour charges de service public versée à l’Anses, et du versement à FranceAgriMer mentionné ci-dessus, les crédits exécutés sur la catégorie 32 relèvent d’erreurs d’imputation. CONSOLIDATION DES EMPLOIS
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
@@ -7460,9 +7436,7 @@ Les recettes s’établissent à 133,86 M€ contre 132,71 M€ prévus initiale
 
 - 11,1 M€ au titre des taxes perçues sur les produits phytopharmaceutiques, et leurs adjuvants, matières fertilisantes et supports de culture. La forte augmentation par rapport à l’an dernier (9,1 M€ de recette en 2011) et par rapport au budget initial (9,6 M€ prévus au BP 2012) trouve son explication dans l’entrée en vigueur du nouveau règlement européen, qui définit trois zones géographiques au sein de l’Europe, avec une position reconnue de la France dans la zone sud. L’agence a ainsi reçu 1910 dossiers en 2012 contre 1394 en 2011 ;
 
-- 1 M€ au titre des redevances sur les produits biocides. Ces recettes sont en forte augmentation par rapport à 2011
-
-(0,32 M€ en 2011), le nombre de dépôt de dossiers de demande d’autorisation étant en train d’augmenter ;
+- 1 M€ au titre des redevances sur les produits biocides. Ces recettes sont en forte augmentation par rapport à 2011 (0,32 M€ en 2011), le nombre de dépôt de dossiers de demande d’autorisation étant en train d’augmenter ;
 
 - 2 M€ au titre des taxes radiofréquences. Le montant des autres subventions et ressources propres s’élève à 17,9 M€ et représente 13,4 % du total des recettes. Il comprend :
 

@@ -2713,9 +2713,7 @@ L’enveloppe que l’État a consacrée au volet « enseignement supérieur » 
 
 Le renforcement de l’effort en faveur des structures de recherche et structures d’enseignement supérieur constitue une thématique prioritaire de l’axe « compétitivité et attractivité des territoires » dans les contrats de projets État-Régions 2007-2013. L’enveloppe concernant l’enseignement supérieur a été ajustée à l’occasion des révisions à mi-parcours à un montant de 2 260,42 M€ dont :
 
-- immobilier universitaire : 2 121,52 M€ répartis entre 1 936,1 M€ sur le programme 150, 16,7 M€ sur le P723
-
-(CAS Immobilier) et 168,7 M€ sur le programme 231 ;
+- immobilier universitaire : 2 121,52 M€ répartis entre 1 936,1 M€ sur le programme 150, 16,7 M€ sur le P723 (CAS Immobilier) et 168,7 M€ sur le programme 231 ;
 
 - équipements scientifiques pour la recherche universitaire : 138,9 M€ sur le programme 150.
 
@@ -2880,17 +2878,11 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 Le solde des engagements ouverts non couverts par des paiements, au 31 décembre 2014, est de 1 061,2 M€. Ce solde provient essentiellement de l’exécution de l’action « immobilier » pour un montant de 1 048,9 M€ qui se décompose de la façon suivante :
 
-- 580,0 M€ au titre de l’opération Campus et des contrats de partenariat public-privé (692,6 M€ d’AE engagées
+- 580,0 M€ au titre de l’opération Campus et des contrats de partenariat public-privé (692,6 M€ d’AE engagées pour une couverture en CP de 112,64 M€ au 31 décembre 2014) ;
 
-pour une couverture en CP de 112,64 M€ au 31 décembre 2014) ;
+- 380,4 M€ pour les opérations de construction et/ou de restructuration inscrites dans les contrats État-régions (CPER), essentiellement engagées au titre des contrats de projets Etat-régions 2007-2013 ;
 
-- 380,4 M€ pour les opérations de construction et/ou de restructuration inscrites dans les contrats État-régions
-
-(CPER), essentiellement engagées au titre des contrats de projets Etat-régions 2007-2013 ;
-
-- 17,8 M€ pour les opérations hors contrat de projets Etat-régions comme le relogement de la Maison des
-
-sciences de l’Homme (MSH) Paris, l’École des hautes études en sciences sociales (EHESS) et l’École pratique des hautes études (EPHE) dans le bâtiment « le France », la réalisation des contrats triennaux « Strasbourg ville européenne » ou la construction d’un amphithéâtre au profit du CUFR de Mayotte ;
+- 17,8 M€ pour les opérations hors contrat de projets Etat-régions comme le relogement de la Maison des sciences de l’Homme (MSH) Paris, l’École des hautes études en sciences sociales (EHESS) et l’École pratique des hautes études (EPHE) dans le bâtiment « le France », la réalisation des contrats triennaux « Strasbourg ville européenne » ou la construction d’un amphithéâtre au profit du CUFR de Mayotte ;
 
 - 70,8 M€ qui représentent la couverture en CP des AE ouvertes pour les travaux de rénovation du campus de
 
@@ -3226,9 +3218,7 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 - 0,4 M€ pour le fonctionnement du CIEPS (Centre international d’enregistrement des publications en série de l’ISSN) ;
 
-- 0,7 M€ de transferts divers, parmi lesquels les crédits de soutien aux associations professionnelles : ABF
-
-(Association des bibliothèques françaises), correspondant à une aide à l’organisation du congrès annuel des bibliothécaires de France, ADBU (Association des directeurs de BU) pour le développement d'un site web collaboratif s'appuyant sur un référentiel de compétences, CFIBD (Comité français international bibliothèques et documentation - IFLA) pour l’organisation du congrès international qui s’est tenu à Lyon en 2014.
+- 0,7 M€ de transferts divers, parmi lesquels les crédits de soutien aux associations professionnelles : ABF (Association des bibliothèques françaises), correspondant à une aide à l’organisation du congrès annuel des bibliothécaires de France, ADBU (Association des directeurs de BU) pour le développement d'un site web collaboratif s'appuyant sur un référentiel de compétences, CFIBD (Comité français international bibliothèques et documentation - IFLA) pour l’organisation du congrès international qui s’est tenu à Lyon en 2014.
 
 ### ACTION N° 06 Recherche universitaire en sciences de la vie, biotechnologies et santé
 
@@ -3762,7 +3752,7 @@ OPÉRATIONS HORS CPER : 21,77 M€ en AE et 47,25 M€ en CP Les crédits allou�
 
 - sur le titre 7 : 15, 53 M€ en AE et 22,19 M€ en CP pour des opérations réalisées avec une maîtrise d’ouvrage établissements dont :
 
-·         la mise en œuvre du plan de rénovation du muséum national d’histoire naturelle pour lequel l’établissement bénéficie d’un soutien de l’État (14 M€ en AE et CP), ·         la deuxième tranche de rénovation du quadrilatère Richelieu qui prévoit, pour l’enseignement supérieur, l’installation des bibliothèques de recherche de l’Institut national de l’histoire de l’art (INHA) et de l’école nationale des Chartes dans le quadrilatère Richelieu ainsi que les activités d’enseignement et d’administration de l’école des Chartes au 65 rue Richelieu et qui fait l’objet d’une convention de mandat de maîtrise d’ouvrage entre l’État et l’opérateur du patrimoine et des projets immobiliers pour la culture (OPPIC)  (0,13 M€ d’AE et 5,20 M€ en CP imputés sur le hors CPER), ·         une subvention au titre du premier équipement de la nouvelle faculté de médecine de l’université de Saint-Etienne (0,7 M€ en AE et 0,24 M€ en CP) ·         la contribution de l’État, hors CPER, au financement du surcoût de l’opération de construction de la MSH Paris-Nord (Paris 13) inscrite par ailleurs au CPER (0,7 M€ en AE et 2,6 M€ en CP).
+- la mise en œuvre du plan de rénovation du muséum national d’histoire naturelle pour lequel l’établissement bénéficie d’un soutien de l’État (14 M€ en AE et CP), · la deuxième tranche de rénovation du quadrilatère Richelieu qui prévoit, pour l’enseignement supérieur, l’installation des bibliothèques de recherche de l’Institut national de l’histoire de l’art (INHA) et de l’école nationale des Chartes dans le quadrilatère Richelieu ainsi que les activités d’enseignement et d’administration de l’école des Chartes au 65 rue Richelieu et qui fait l’objet d’une convention de mandat de maîtrise d’ouvrage entre l’État et l’opérateur du patrimoine et des projets immobiliers pour la culture (OPPIC) (0,13 M€ d’AE et 5,20 M€ en CP imputés sur le hors CPER), · une subvention au titre du premier équipement de la nouvelle faculté de médecine de l’université de Saint-Etienne (0,7 M€ en AE et 0,24 M€ en CP) · la contribution de l’État, hors CPER, au financement du surcoût de l’opération de construction de la MSH Paris-Nord (Paris 13) inscrite par ailleurs au CPER (0,7 M€ en AE et 2,6 M€ en CP).
 
 Fonds de concours Dans les montants alloués aux opérations de construction et restructuration réalisées sous maîtrise d’ouvrage de l’État et imputées sur le titre 5, sont compris des crédits rattachés provenant de collectivités territoriales et d’autres organismes, tels que les universités ou les centres régionaux des œuvres universitaires, ainsi que du Fonds européen de développement régional (FEDER). Ces crédits représentent 19,6 M€ en AE (dont 3,9 M€ pour le FEDER) et 29,1 M€ en CP (dont 1,3 M€ pour le FEDER). Les opérations bénéficiant de fonds de concours relèvent majoritairement des contrats passés entre l’État et les régions (CPER) mais peuvent correspondre également à des participations hors CPER. La totalité des AE ouvertes sur fonds de concours a été mise en place. Sur le total des CP rattachés, 16,4 M€ ont été versés en 2014 et le solde de 12,7 M€ fait l’objet d’un report sur 2015. OPÉRATIONS RÉALISÉES EN CONTRAT DE PARTENARIAT PUBLIC-PRIVÉ (PPP) ET CAMPUS FINANCEES SUR CREDITS BUDGETAIRES (PPP et MOP) : 35,22 M€ en AE et 24,16 M€ en CP Le descriptif détaillé des partenariats public-privé est présenté dans la partie relative aux éléments transversaux du programme. Les crédits ont été consommés à hauteur de 35,22 M€ en AE et 24,16 M€ en CP de la façon suivante :
 
@@ -4672,9 +4662,7 @@ Cette catégorie regroupe des établissements dont le fonctionnement et les miss
 
 - 4 écoles normales supérieures (Paris, Lyon, Cachan et Rennes) ;
 
-- 12 grands établissements : l’École nationale supérieure des sciences de l'information et des bibliothèques
-
-(ENSSIB); l'École pratique des hautes études (EPHE); l’École des hautes études en sciences sociales (EHESS); l’Institut national des langues et civilisations orientales (INALCO); l’Institut national d’histoire de l’art (INHA); l’Institut de physique du globe de Paris (IPGP) ; le Muséum national d'histoire naturelle (MNHN); l’Observatoire de Paris; l’Université de technologie en sciences des organisations et de la décision de Paris-Dauphine; l’École nationale des Chartes ; le Collège de France; le Conservatoire national des arts et métiers (CNAM).
+- 12 grands établissements : l’École nationale supérieure des sciences de l'information et des bibliothèques (ENSSIB); l'École pratique des hautes études (EPHE); l’École des hautes études en sciences sociales (EHESS); l’Institut national des langues et civilisations orientales (INALCO); l’Institut national d’histoire de l’art (INHA); l’Institut de physique du globe de Paris (IPGP) ; le Muséum national d'histoire naturelle (MNHN); l’Observatoire de Paris; l’Université de technologie en sciences des organisations et de la décision de Paris-Dauphine; l’École nationale des Chartes ; le Collège de France; le Conservatoire national des arts et métiers (CNAM).
 
 <!-- p. 134 -->
 <!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2014 -->
@@ -8954,9 +8942,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 1 119,586 M€ en AE :
 
-- CNRS : 528,321 M€, - INSERM : 484,605 M€, - CEA : 103,368 M€, - GENOPOLE : 2,839 M€, - ABES : 0,453 M€,
-
-et 1 092,561 M€ en CP :
+- CNRS : 528,321 M€, - INSERM : 484,605 M€, - CEA : 103,368 M€, - GENOPOLE : 2,839 M€, - ABES : 0,453 M€, et 1 092,561 M€ en CP :
 
 - CNRS : 502,141 M€, - INSERM : 484,605 M€, - CEA : 102,523 M€, - GENOPOLE : 2,839 M€, - ABES : 0,453 M€.
 
@@ -9029,9 +9015,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 523,347 M€ en AE :
 
-- CNRS : 270,145 M€, - INRIA : 93,011 M€, - CEA : 160,191 M€,
-
-et 508,652 M€ en CP :
+- CNRS : 270,145 M€, - INRIA : 93,011 M€, - CEA : 160,191 M€, et 508,652 M€ en CP :
 
 - CNRS : 256,758 M€, - INRIA : 93,011 M€, - CEA : 158,883 M€.
 
@@ -9091,9 +9075,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 579,568 M€ en AE :
 
-- CNRS : 509,119 M€, - CEA : 70,449 M€,
-
-et 553,764 M€ en CP :
+- CNRS : 509,119 M€, - CEA : 70,449 M€, et 553,764 M€ en CP :
 
 - CNRS : 483,890 M€, - CEA : 69,874 M€.
 
@@ -9157,9 +9139,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 225,104 M€ en AE :
 
-- CNRS : 181,828 M€, - CEA : 43,276 M€,
-
-et 215,741 M€ en CP :
+- CNRS : 181,828 M€, - CEA : 43,276 M€, et 215,741 M€ en CP :
 
 - CNRS : 172,818 M€, - CEA : 42,923 M€.
 
@@ -9215,9 +9195,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 282,133 M€ en AE :
 
-- CNRS : 246,767 M€, - CEA : 28,683 M€, - IPEV : 6,683 M€,
-
-et 269,670 M€ en CP :
+- CNRS : 246,767 M€, - CEA : 28,683 M€, - IPEV : 6,683 M€, et 269,670 M€ en CP :
 
 - CNRS : 234,538 M€, - CEA : 28,449 M€, - IPEV : 6,683 M€.
 
@@ -9421,9 +9399,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 228,323 M€ en AE :
 
-- CNRS : 136,737 M€, - CEA : 77,082 M€, - IPEV : 14,204 M€, - INRIA : 0,300 M€,
-
-et 220,917 M€ en CP :
+- CNRS : 136,737 M€, - CEA : 77,082 M€, - IPEV : 14,204 M€, - INRIA : 0,300 M€, et 220,917 M€ en CP :
 
 - CNRS : 129,961 M€, - CEA : 76,452 M€, - IPEV : 14,204 M€, - INRIA : 0,300 M€.
 
@@ -9530,9 +9506,7 @@ Le montant des crédits votés en LFI 2014 à destination des opérateurs était
 
 Les crédits finalement versés aux opérateurs en 2014 au titre des dépenses de fonctionnement s’élèvent à 470,611 M€ en AE :
 
-- CNRS : 289,363 M€, - INSERM : 112,757 M€, - INRIA : 55,888 M€, - INED : 5,718 M€, - CEA : 0,802 M€, - IPEV : 0,944 M€, - ABES : 5,138 M€,
-
-et 456,057 M€ en CP :
+- CNRS : 289,363 M€, - INSERM : 112,757 M€, - INRIA : 55,888 M€, - INED : 5,718 M€, - CEA : 0,802 M€, - IPEV : 0,944 M€, - ABES : 5,138 M€, et 456,057 M€ en CP :
 
 - CNRS : 274,816 M€, - INSERM : 112,757 M€, - INRIA : 55,888 M€, - INED : 5,718 M€, - CEA : 0,795 M€, - IPEV : 0,944 M€, - ABES : 5,138 M€.
 
@@ -13187,15 +13161,15 @@ Les membres de l’UMS Flotte ont, sur la suggestion du MENESR, pris la décisio
 
 Les principaux éléments de l’exécution du budget 2014 hors opérations internes sont les suivants.
 
-·                Le compte de résultat affiche un solde bénéficiaire de 2,64 M€. Ce solde résulte d’un niveau de charges de 188,31 M€ pour des produits comptabilisés à hauteur de 190,95 M€. ·                L’écart entre les moyens mobilisés pour contribuer au financement d’équipements et d’opérations d’investissement et les dépenses d’investissement effectives est de 1,13 M€. Il résulte de dépenses s’élevant à 19,15 M€, pour des ressources à hauteur de 20,27 M€. Le niveau des ressources constatées en fin d’exercice tient compte d'une levée de réserve budgétaire de 1,50 M€ en décembre 2014. Les taux d’exécution des dépenses et ressources révèlent des efforts de maîtrise des coûts et la mise en place progressive d’un dialogue de gestion efficace. L'institut achevait 2013 avec un résultat négatif de -1,34 M€. Le résultat de 2014, s'il vient améliorer la situation de l'institut, ne remet pas en cause les principaux constats formulés depuis trois ans, concernant la situation financière tendue de l’établissement. L’exécution 2014 est pour partie conjoncturelle (décalage de certains projets, effort particulier de recouvrement des recettes, maîtrise de la gestion et politique de réduction des dépenses, maîtrise de la masse salariale…) et doit donc s'apprécier dans une perspective pluriannuelle.
+- Le compte de résultat affiche un solde bénéficiaire de 2,64 M€. Ce solde résulte d’un niveau de charges de 188,31 M€ pour des produits comptabilisés à hauteur de 190,95 M€. · L’écart entre les moyens mobilisés pour contribuer au financement d’équipements et d’opérations d’investissement et les dépenses d’investissement effectives est de 1,13 M€. Il résulte de dépenses s’élevant à 19,15 M€, pour des ressources à hauteur de 20,27 M€. Le niveau des ressources constatées en fin d’exercice tient compte d'une levée de réserve budgétaire de 1,50 M€ en décembre 2014. Les taux d’exécution des dépenses et ressources révèlent des efforts de maîtrise des coûts et la mise en place progressive d’un dialogue de gestion efficace. L'institut achevait 2013 avec un résultat négatif de -1,34 M€. Le résultat de 2014, s'il vient améliorer la situation de l'institut, ne remet pas en cause les principaux constats formulés depuis trois ans, concernant la situation financière tendue de l’établissement. L’exécution 2014 est pour partie conjoncturelle (décalage de certains projets, effort particulier de recouvrement des recettes, maîtrise de la gestion et politique de réduction des dépenses, maîtrise de la masse salariale…) et doit donc s'apprécier dans une perspective pluriannuelle.
 
 Ressources consolidées (opérations internes incluses): 234,478 M€ (par rapport à 226,995 M€ en 2013). Le niveau des subventions pour charges de service public (SCSP) de l’État et des transferts (titre 6), comptabilisés à hauteur de 153,981 M€, évolue compte tenu des éléments suivants :
 
-·                une subvention relevant du programme 187 « Recherche dans le domaine de la gestion des milieux et des ressources » (MENESR) qui s’élève à un total de 149,384 M€, en repli par rapport à 2013 (-1,33 %); cette évolution tient, pour l’essentiel, au niveau des crédits mis en réserve lors des votes des budgets initiaux. L’établissement a bénéficié depuis de levées partielles de ces réserves (1,5 M€) ;
+- une subvention relevant du programme 187 « Recherche dans le domaine de la gestion des milieux et des ressources » (MENESR) qui s’élève à un total de 149,384 M€, en repli par rapport à 2013 (-1,33 %); cette évolution tient, pour l’essentiel, au niveau des crédits mis en réserve lors des votes des budgets initiaux. L’établissement a bénéficié depuis de levées partielles de ces réserves (1,5 M€) ;
 
-·                une subvention du MENESR (stabilisée à 0,111 M€ par rapport à 2013) au titre du dispositif post-doctoral, pour 3 contrats;
+- une subvention du MENESR (stabilisée à 0,111 M€ par rapport à 2013) au titre du dispositif post-doctoral, pour 3 contrats;
 
-·                un fléchissement des transferts de programmes (titre 6) portés par les autres ministères de tutelle (MEDDE et MAAF) de -2,700 M€, à compléter toutefois, de cofinancements complémentaires alloués dans le cadre de la gestion des programme 113 « Paysages, eau et biodiversité » (MEDDE), programme 205 « Sécurité et affaires maritimes, pêche et aquaculture » (MEDDE) et programme 206 « Sécurité et qualité sanitaires de l’alimentation » (MAAF), mais inscrits dans l’exécution budgétaire de l’établissement au titre de produits (ressources contractuelles).
+- un fléchissement des transferts de programmes (titre 6) portés par les autres ministères de tutelle (MEDDE et MAAF) de -2,700 M€, à compléter toutefois, de cofinancements complémentaires alloués dans le cadre de la gestion des programme 113 « Paysages, eau et biodiversité » (MEDDE), programme 205 « Sécurité et affaires maritimes, pêche et aquaculture » (MEDDE) et programme 206 « Sécurité et qualité sanitaires de l’alimentation » (MAAF), mais inscrits dans l’exécution budgétaire de l’établissement au titre de produits (ressources contractuelles).
 
 Les ressources contractuelles de fonctionnement s’établissent à 54,515 M€ (soient à +10,891 M€ par rapport à 2013). Cette augmentation intègre pour 3,366 M€ des ressources des services du MEDDE et du MAAF en complément des transferts.
 

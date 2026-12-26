@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1161,7 +1164,7 @@ Par ailleurs, le décret n° 2016-1161 du 26 août 2016 a créé un fonds de sou
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION (45,74 M€)
 
-### • Sous-action n° 1-1 : Aide au portage de la presse (31,50 M€)
+### Sous-action n° 1-1 : Aide au portage de la presse (31,50 M€)
 
 L’aide au portage est destinée à soutenir le développement de ce mode de distribution des journaux qui présente, en particulier pour la presse quotidienne, un intérêt évident, mais auquel sont liées des contraintes logistiques lourdes, qu’impose une distribution régulière et très matinale.
 
@@ -1182,7 +1185,7 @@ Le montant total de la dotation pour financer le fonds d’aide au portage de la
 <!-- p. 45 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
-### • Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (14,24 M€)
+- Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (14,24 M€)
 
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs-colporteurs (VCP) et porteurs de presse. La mesure conduit à compenser à la Sécurité sociale l’exonération de charges patronales sur les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail au noir » et d’accompagner l’aide au portage.
 
@@ -1204,7 +1207,7 @@ L’exonération de cotisations patronales, qui représente pour 2018 un taux de
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME (16,03 M€)
 
-### • Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (13,16 M€)
+- Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (13,16 M€)
 
 L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires a été étendue en 2015 aux titres nationaux d’information politique et générale de toutes périodicités. Son intitulé est devenu en conséquence « aide aux publications nationales d’information politique et générale à faibles ressources publicitaires » (PFRP).
 
@@ -1242,7 +1245,7 @@ Le montant total de crédits alloués en 2018 aux cinq sections du fonds d’aid
 | TOTAL | 52 | 13 155 000 € | 252 981 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces (QFRPA) a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux QFRPA sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. L’aide est attribuée sous enveloppe. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles. En 2010, le décret n° 2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, Polynésie française et dans les îles Wallis-et-Futuna a admis au bénéfice du fonds les journaux édités dans les collectivités d’outre-mer.
 
@@ -1261,7 +1264,7 @@ Le nombre de bénéficiaires devrait rester stable en 2018 par rapport à 2017, 
 | TOTAL | 15 | 1 400 000 € | 93 333 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
+- Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
 L’aide au pluralisme de la presse périodique régionale et locale (PPR) est destinée à conforter les titres de la presse d’information politique et générale (IPG) dont le maintien est utile au pluralisme d’expression et à la cohésion du tissu économique et social.
 
@@ -1289,7 +1292,7 @@ Pour les deux premières sections, le nombre de bénéficiaires prévus et le mo
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION (57,66 M€)
 
-### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (0,5 M€)
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (0,5 M€)
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004, a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé dans les imprimeries de la presse quotidienne nationale, régionale et départementale. Il est destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles.
 
@@ -1305,7 +1308,7 @@ Depuis 2006, 434 salariés de la presse quotidienne nationale (PQN) ont adhéré
 
 Le nombre d’allocataires prévu en 2018 s’élève à 11 pour la PQN et à 21 pour la PQR/PQD, après prise en compte de l’impact de la réforme des retraites sur les effectifs.
 
-### • Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (18,85 M€)
+- Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (18,85 M€)
 
 L’aide à la modernisation de la distribution de la presse a été réformée et divisée en deux sections par le décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1320,7 +1323,7 @@ La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,
 
 Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (en 2017, Afrique sub-saharienne, Europe hors UE et Maghreb). Depuis 2008, les crédits destinés à cet objectif sont ciblés sur la seule presse d’information politique et générale.
 
-### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
 
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser ou moderniser le mobilier de leur point de vente. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro.
 
@@ -1338,7 +1341,7 @@ Pour financer ces mesures, le budget de l’aide a été porté à 6 M€ en 201
 
 Avec une aide moyenne par projet évaluée en 2016 à 2 700 €, 1 775 subventions ont été attribuées, pour un montant de 4,8 M€ hors frais de gestion (commission de 7,0 % des crédits versés au titre de la rémunération de l’organisme gestionnaire de l’aide, conformément à la convention de délégation de service public du 17 avril 2015). En moyenne, en 2016, les projets mobiliers représentent un quart du nombre de subventions attribuées et les projets informatiques les trois quarts. En outre, une aide plus importante est consentie depuis 2014 pour l’informatisation des kiosques.
 
-### • Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (27,31 M€)
+- Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (27,31 M€)
 
 La création du fonds stratégique pour le développement de la presse (FSDP) par le décret n° 2012-484 du 13 avril 2012 résulte des travaux de l’instance de concertation sur la réforme des aides à la presse, réunie à l’initiative du ministre chargé de la culture à l’issue de la remise du rapport Cardoso en 2010.
 
@@ -1355,7 +1358,7 @@ Les aides du FSDP sont versées sous forme de subventions ou d’avances rembour
 
 En 2018, le FSDP est doté d’une enveloppe de 27,3 M€ en AE et en CP, soit une quasi-stabilité des crédits par rapport à 2017. Ce montant doit permettre de couvrir, d’une part les nouveaux projets sollicitant le soutien du fonds, d’autre part les paiements des projets des années antérieures selon le calendrier d’exécution de chaque projet.
 
-### • Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5,00 M€)
+- Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5,00 M€)
 
 Le décret n° 2012-484 du 13 avril 2012 a été modifié par le décret n° 2016-1161 du 26 août 2016 qui crée un fonds de soutien à l’émergence et à l’innovation dans la presse, doté d’une enveloppe de 5 M€ en AE et en CP en 2018, comme en 2017.
 

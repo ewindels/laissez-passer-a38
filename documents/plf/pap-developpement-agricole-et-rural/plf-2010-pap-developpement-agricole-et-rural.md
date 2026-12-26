@@ -856,7 +856,7 @@ Le programme « Recherche et innovation en agriculture » est chargé de :
 
 A ce titre, le programme 776 assure le financement de :
 
-### ● Programmes pluriannuels de recherche et de développement agricole et rural des instituts techniques qualifiés: AE : 41,00 M€ ; CP : 43,50 M€ :
+- Programmes pluriannuels de recherche et de développement agricole et rural des instituts techniques qualifiés: AE : 41,00 M€ ; CP : 43,50 M€ :
 
 Ce mode de financement concerne les projets de recherche à moyen et long terme, développés par les instituts techniques et coordonnés par l'ACTA, dans le cadre de programmes pluriannuels. Ces programmes répondent aux quatre orientations prioritaires du programme national de développement agricole et rural (PNDAR) et du contrat d’objectifs signé le 16 juillet 2008 entre l’ACTA et le ministère chargé de l’agriculture pour la période 2009-2013 :
 
@@ -877,7 +877,7 @@ Ce mode de financement concerne les projets de recherche à moyen et long terme,
 <!-- p. 41 -->
 <!-- entete-page: PLF 2010 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
 
-### ● Projets portant sur des thématiques émergentes en accompagnement des programmes annuels des instituts : AE : 5,00 M€ ; CP : 5,00 M€ :
+- Projets portant sur des thématiques émergentes en accompagnement des programmes annuels des instituts : AE : 5,00 M€ ; CP : 5,00 M€ :
 
 En complément des programmes pluriannuels, le CAS DAR soutient des actions correspondant à des thématiques innovantes. Ces thématiques peuvent être liées à :
 
@@ -885,7 +885,7 @@ En complément des programmes pluriannuels, le CAS DAR soutient des actions corr
 
 - la nécessité d'adapter rapidement les structures et les activités de production à une évolution technologique ou réglementaire.
 
-### ● Appels à projets : AE : 13,00 M€ ; CP : 16,00 M€ :
+- Appels à projets : AE : 13,00 M€ ; CP : 16,00 M€ :
 
 Les appels à projets portent sur les thèmes prioritaires définis par le ministre et répondant aux principes de durabilité des pratiques agricoles confirmées lors du « Grenelle de l’environnement », en tenant compte des attentes des filières professionnelles, en privilégiant la coordination entre acteurs de la recherche, du développement et de la formation (incluant les réseaux mixtes technologiques).
 
@@ -906,7 +906,7 @@ Le montant prévu en 2010 pour le financement des appels à projets, conforméme
 <!-- p. 42 -->
 <!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### ● Plan de professionnalisation personnalisé (PPP) relatif à l’installation des jeunes agriculteurs : AE : 3,00 M€ ; CP : 3,00 M€
+- Plan de professionnalisation personnalisé (PPP) relatif à l’installation des jeunes agriculteurs : AE : 3,00 M€ ; CP : 3,00 M€
 
 Les actions prévues concernent le financement de l’élaboration des plans de professionnalisation personnalisés et des stages de formation de 21 h s’inscrivant dans le cadre de la politique d’installation en agriculture.
 

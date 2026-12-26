@@ -1528,9 +1528,13 @@ DÉPENSES D’INTERVENTION
 
 Les crédits inscrits en LFI 2013 étaient de 1 120,9 M€ en autorisations d’engagement et de 1 129,9 M€ en crédits de paiement. L’exécution s’établit à 1 538,81 M€ en autorisations d’engagement et 1 550,34 M€ en crédits de paiement. A cette dépense constatée en titre 6 sur l’action, doivent être ajoutées d’autres consommations de crédits imputées par erreur dans Chorus. Après retraitement de ces erreurs, la consommation s’élève à 1 541,43 M€ en autorisations d’engagement et 1 552,85 M€ en crédits de paiement.
 
-Ces crédits couvrent la participation de l’État : ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1 465,33 M€ en autorisations d’engagement et en crédits de paiement :
+Ces crédits couvrent la participation de l’État :
 
--du régime de solidarité d'indemnisation du chômage pour un montant de 1 128,20 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ; - des allocations en faveur des demandeurs d’emploi en formation (AFDEF) et de la rémunération de fin de formation (R2F) pour un montant de 121,81 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations équivalent retraite (AER) et allocations transitoires de solidarité (ATS) pour un montant de 171,72 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations temporaires d’attente pour un montant de 42,63 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations complémentaires pour un montant de 0,97 M€ en autorisations d’engagement et en crédits de paiement ; ● au niveau de la sous-action 2 « coordination du service public de l’emploi » pour un montant de 76,10 M€ en autorisations d’engagement et de 87,52 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1 465,33 M€ en autorisations d’engagement et en crédits de paiement :
+
+-du régime de solidarité d'indemnisation du chômage pour un montant de 1 128,20 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ; - des allocations en faveur des demandeurs d’emploi en formation (AFDEF) et de la rémunération de fin de formation (R2F) pour un montant de 121,81 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations équivalent retraite (AER) et allocations transitoires de solidarité (ATS) pour un montant de 171,72 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations temporaires d’attente pour un montant de 42,63 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations complémentaires pour un montant de 0,97 M€ en autorisations d’engagement et en crédits de paiement ;
+
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » pour un montant de 76,10 M€ en autorisations d’engagement et de 87,52 M€ en crédits de paiement :
 
 -de l’accompagnement formation des demandeurs d’emploi pour un montant de 34,23 M€ en autorisations d’engagement et en crédits de paiement ; - des maisons de l'emploi pour un montant de 41,87 M€ en autorisations d’engagement et de 53,29 M€ en crédits de paiement.
 
@@ -1555,7 +1559,9 @@ Le Fonds de solidarité rassemble les moyens de financement des allocations de s
 * Compte financier 2013 du Fonds de Solidarité. Les crédits inscrits en LFI 2013 s’élevaient à 834,2 M€ en autorisations d’engagement et en crédits de paiement. Les crédits versés en 2013 au Fonds de solidarité s’établissent au total à 1 128,20 M€.
 <!-- /tableau -->
 
-Les éléments de justification, par dispositif, de la participation de l'État au financement du régime de solidarité d'indemnisation du chômage sont détaillés ci-après, notamment à partir des coûts globaux identifiés dans le compte financier du Fonds de Solidarité. ● (A) L’allocation de solidarité spécifique (ASS)
+Les éléments de justification, par dispositif, de la participation de l'État au financement du régime de solidarité d'indemnisation du chômage sont détaillés ci-après, notamment à partir des coûts globaux identifiés dans le compte financier du Fonds de Solidarité.
+
+- (A) L’allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p044-t470 pages=44 -->
 | Allocation de solidarité spécifique (ASS) | LFI 2013 | Réalisé 2013 |
@@ -1570,7 +1576,9 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 <!-- p. 45 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 45 -->
 
-L’attribution de l’ASS est subordonnée notamment à une condition de ressources, celles-ci ne devant pas excéder un plafond, calculé à partir du montant journalier de l’ASS, fixé pour un mois de 30 jours à : - 70 fois le montant journalier de l’ASS au taux simple, soit 1113 € pour une personne seule ; - 110 fois le montant journalier de l’ASS au taux simple, soit 1749 € pour un couple. La dépense 2013 s’établit à 2 361,7 M€, soit près de 250 M€ au-dessus des crédits prévus en LFI. La différence entre budgétisation et exécution provient de l’augmentation du nombre de bénéficiaires moyens sur l’année 2013 au titre de l’allocation spécifique de solidarité (ASS). Cette croissance s’explique à la fois par une hausse des flux d’entrée ainsi que par une chute des taux de sortie du dispositif. ● (B) L’allocation équivalent retraite (AER)
+L’attribution de l’ASS est subordonnée notamment à une condition de ressources, celles-ci ne devant pas excéder un plafond, calculé à partir du montant journalier de l’ASS, fixé pour un mois de 30 jours à : - 70 fois le montant journalier de l’ASS au taux simple, soit 1113 € pour une personne seule ; - 110 fois le montant journalier de l’ASS au taux simple, soit 1749 € pour un couple. La dépense 2013 s’établit à 2 361,7 M€, soit près de 250 M€ au-dessus des crédits prévus en LFI. La différence entre budgétisation et exécution provient de l’augmentation du nombre de bénéficiaires moyens sur l’année 2013 au titre de l’allocation spécifique de solidarité (ASS). Cette croissance s’explique à la fois par une hausse des flux d’entrée ainsi que par une chute des taux de sortie du dispositif.
+
+- (B) L’allocation équivalent retraite (AER)
 
 <!-- tableau id=p045-t283 pages=45 -->
 | Allocation équivalent retraite (AER) (Stock antérieur à 2009 uniquement) | LFI 2013 | Réalisé 2013 |
@@ -1580,7 +1588,9 @@ L’attribution de l’ASS est subordonnée notamment à une condition de ressou
 | Montants des allocations (3) = (1) x (2) x 365 | 129 M€ | 121 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AER en 2013 ont passé 361 jours en moyenne dans le dispositif. L’AER n’enregistre plus d’entrées depuis le 1er janvier 2009. La dépense est conforme aux crédits prévus en loi de finances initiale. ● (C) L’allocation de fin de formation (AFF)
+Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AER en 2013 ont passé 361 jours en moyenne dans le dispositif. L’AER n’enregistre plus d’entrées depuis le 1er janvier 2009. La dépense est conforme aux crédits prévus en loi de finances initiale.
+
+- (C) L’allocation de fin de formation (AFF)
 
 <!-- tableau id=p045-t462 pages=45 -->
 | AFF (Stock uniquement) | LFI 2013 | Réalisé 2013 |
@@ -1590,7 +1600,9 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 | Montants des allocations (3) = (1) x (2) x 365 | 10 M€ | 11 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AFF en 2013 ont passé 360 jours en moyenne dans le dispositif, soit 1 862 allocataires mandatés. La dépense est légèrement supérieure aux crédits prévus en loi de finances initiale. Une surestimation du taux journalier moyen des allocations payées aux bénéficiaires a toutefois compensé l’effet volume. ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AFF en 2013 ont passé 360 jours en moyenne dans le dispositif, soit 1 862 allocataires mandatés. La dépense est légèrement supérieure aux crédits prévus en loi de finances initiale. Une surestimation du taux journalier moyen des allocations payées aux bénéficiaires a toutefois compensé l’effet volume.
+
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p045-t652 pages=45 -->
 | ASS-ACCRE | LFI 2013 | Réalisé 2013 |
@@ -1605,7 +1617,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 <!-- p. 46 -->
 <!-- entete-page: 46 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 <!-- tableau id=p046-t139 pages=46 -->
 ● (E) Intéressement ASS
@@ -1657,7 +1669,9 @@ L’écart entre LFI et l’exécution 2013 résulte d’un stock de bénéficia
 
 Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AFDEF en 2013 ont passé 333 jours en moyenne dans le dispositif, soit 5 971 allocataires mandatés.
 
-Cette dépense constitue un transfert aux ménages. ● La rémunération de fin de formation (R2F)
+Cette dépense constitue un transfert aux ménages.
+
+- La rémunération de fin de formation (R2F)
 
 Le dispositif AFDEF a été supprimé à compter du 31 décembre 2010. L’incitation des demandeurs d’emplois à entrer en formation a pris la forme l’année 2011, d’une rémunération de fin de formation (R2F). Le dispositif a finalement été prorogé en 2012 et 2013, prévoyant des cohortes d’environ 30 000 - 35 000 bénéficiaires par an.
 
@@ -1701,7 +1715,9 @@ Pôle emploi a versé aux bénéficiaires de l’AER 129 M€ (54 M€ pour l’
 | Montants des allocations (3) = (1) x (2) x 365 | 110 M€ | 129,3 M€ |
 <!-- /tableau -->
 
-Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AER 2009 et 2010 en 2013 ont passé 357 jours en moyenne dans le dispositif, soit 11 329 allocataires mandatés. ● L’allocation transitoire de solidarité (ATS)
+Le taux journalier moyen (2) ainsi que le montant total versé au titre de l’allocation (3) sont fournis par Pôle emploi. Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture avec les éléments exposés en LFI. Les bénéficiaires de l’AER 2009 et 2010 en 2013 ont passé 357 jours en moyenne dans le dispositif, soit 11 329 allocataires mandatés.
+
+- L’allocation transitoire de solidarité (ATS)
 
 Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er janvier 2011. Toutefois, la loi du 9 novembre 2010 portant réforme des retraites (article 106) prévoit que les demandeurs d’emploi qui bénéficient au 31 décembre 2010 de l’AER continuent d’en bénéficier jusqu’au nouvel âge de la retraite. A ce titre, l’allocation transitoire de solidarité (ATS) a été mise en place, à titre dérogatoire et ciblé.
 
@@ -1898,12 +1914,14 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 25 000 000 |  | 25 000 000 |  |
 <!-- /tableau -->
 
-La dotation inscrite en LFI pour 2013 s’établissait à 5 115,9 M€ en autorisations d’engagement et à 2 999,82 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. La consommation finale au titre des dépenses d’intervention de cette action s’établit à 4 739,48 M€ en autorisations d’engagement et à 2 784,16 M€ en crédits de paiement. Toutefois, après retraitement des erreurs d’imputation, la consommation s’élève à 4 745,54 M€ en autorisations d’engagement et 2 790,57 M€ en crédits de paiement. Ces crédits couvrent la participation de l’État : ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 3 943,22 M€ en autorisations d’engagement et de 1 985,07 M€ en crédits de paiement : - aux contrats aidés en extinction pour un montant de 0,07 M€ en autorisations d’engagement et de 0,09 M€ en crédits de paiement. - aux contrats uniques d’insertion pour un montant de 2 258,28 M€ en autorisations d’engagement et de 1 641,26 M€ en crédits de paiement ; - aux emplois d’avenir pour un montant de 1 660,15 M€ en autorisations d’engagement et de 319,10 M€ en crédits de paiement ; - aux contrats aidés en faveur des départements d’outre-mer pour un montant de 24,72 M€ en autorisations d’engagement et de 24,62 M€ en crédits de paiement.
+La dotation inscrite en LFI pour 2013 s’établissait à 5 115,9 M€ en autorisations d’engagement et à 2 999,82 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. La consommation finale au titre des dépenses d’intervention de cette action s’établit à 4 739,48 M€ en autorisations d’engagement et à 2 784,16 M€ en crédits de paiement. Toutefois, après retraitement des erreurs d’imputation, la consommation s’élève à 4 745,54 M€ en autorisations d’engagement et 2 790,57 M€ en crédits de paiement. Ces crédits couvrent la participation de l’État :
+
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 3 943,22 M€ en autorisations d’engagement et de 1 985,07 M€ en crédits de paiement : - aux contrats aidés en extinction pour un montant de 0,07 M€ en autorisations d’engagement et de 0,09 M€ en crédits de paiement. - aux contrats uniques d’insertion pour un montant de 2 258,28 M€ en autorisations d’engagement et de 1 641,26 M€ en crédits de paiement ; - aux emplois d’avenir pour un montant de 1 660,15 M€ en autorisations d’engagement et de 319,10 M€ en crédits de paiement ; - aux contrats aidés en faveur des départements d’outre-mer pour un montant de 24,72 M€ en autorisations d’engagement et de 24,62 M€ en crédits de paiement.
 
 <!-- p. 55 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 55 -->
 
-● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » pour un montant de 802,30 M€ en autorisations d’engagement et de 805,48 M€ en crédits de paiement : - de l’accompagnement renforcé des jeunes vers l’emploi pour un montant de 266,79 M€ en autorisations d’engagement et de 269,68 M€ en crédits de paiement ; - de mesures en faveur de l’emploi des personnes handicapées pour un montant de 332,76 M€ en autorisations d’engagement et de 333,05 M€ en crédits de paiement ; - de mesures en faveur de l’insertion par l’activité économique pour un montant de 202,75 M€ en autorisations d’engagement et en crédits de paiement.
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » pour un montant de 802,30 M€ en autorisations d’engagement et de 805,48 M€ en crédits de paiement : - de l’accompagnement renforcé des jeunes vers l’emploi pour un montant de 266,79 M€ en autorisations d’engagement et de 269,68 M€ en crédits de paiement ; - de mesures en faveur de l’emploi des personnes handicapées pour un montant de 332,76 M€ en autorisations d’engagement et de 333,05 M€ en crédits de paiement ; - de mesures en faveur de l’insertion par l’activité économique pour un montant de 202,75 M€ en autorisations d’engagement et en crédits de paiement.
 
 ### SOUS ACTION 1 – INSERTION DANS L’EMPLOI AU MOYEN DES CONTRATS AIDÉS
 
@@ -1930,7 +1948,7 @@ Il convient de préciser que le taux de prise en charge du SMIC effectivement co
 <!-- p. 56 -->
 <!-- entete-page: 56 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p056-t139 pages=56 -->
 ● Autorisations d’engagement
@@ -1946,7 +1964,7 @@ Au regard des paramètres des contrats 2013, le niveau théorique d’engagement
 
 L’écart entre ce calcul estimatif et l’engagement effectivement réalisé au titre des CIE (125,88 M€) s’explique par un certain nombre de contrats de l’année 2013 enregistrés et comptabilisés en 2014.
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p056-t349 pages=56 -->
 ● Crédits de paiement
@@ -1972,7 +1990,7 @@ Une enveloppe supplémentaire de 92 000 contrats a été décidée par le Gouver
 <!-- p. 57 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 57 -->
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p057-t139 pages=57 -->
 ● Autorisations d’engagement
@@ -1988,7 +2006,7 @@ Au regard des paramètres des contrats 2013, le niveau théorique d’engagement
 
 L’écart entre ce calcul estimatif et l’engagement réalisé au titre des CAE (2 132,4 M€) s’explique par un certain nombre de contrats de l’année 2013 enregistrés et comptabilisés en 2014.
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p057-t348 pages=57 -->
 ● Crédits de paiement
@@ -2018,7 +2036,9 @@ La dépense 2013 s’élève à 1 660,15 M€ en autorisations d’engagement et
 
 La prescription d’emplois d’avenir en 2013 s’élève à 92 385 (dont environ 6 000 emplois d’avenir professeurs).
 
-L’écart entre la prévision et la réalisation s’explique par la moindre réalisation sur le dispositif correspondant à une montée en charge progressive, s’agissant de la première année de mise en œuvre. De plus, les délais pouvant exister entre le moment de la prescription du contrat par le conseiller de la mission locale et la prise en charge financière par l’ASP expliquent également cette sous-réalisation financière. En ce qui concerne les paramètres de prise en charge, le coût unitaire diminue entre les premières prescriptions de 2012 et celles de 2013 sous un double effet : - une durée qui dépassait les 24 mois en 2012 et qui s’est progressivement établie autour de 23 mois ; - l’effet de la hausse du poids des contrats prescrits dans le secteur marchand durant l’année 2013. En effet, la LFI prévoyait une part de 12,5 % de contrats marchand, quand cette part s’établit à près de 18 % fin 2013. Le taux de prise en charge du SMIC dans le secteur marchand étant moins élevé que dans le secteur non marchand (35 % contre 75 %), le coût unitaire se réduit mécaniquement. ● Autorisations d’engagement
+L’écart entre la prévision et la réalisation s’explique par la moindre réalisation sur le dispositif correspondant à une montée en charge progressive, s’agissant de la première année de mise en œuvre. De plus, les délais pouvant exister entre le moment de la prescription du contrat par le conseiller de la mission locale et la prise en charge financière par l’ASP expliquent également cette sous-réalisation financière. En ce qui concerne les paramètres de prise en charge, le coût unitaire diminue entre les premières prescriptions de 2012 et celles de 2013 sous un double effet : - une durée qui dépassait les 24 mois en 2012 et qui s’est progressivement établie autour de 23 mois ; - l’effet de la hausse du poids des contrats prescrits dans le secteur marchand durant l’année 2013. En effet, la LFI prévoyait une part de 12,5 % de contrats marchand, quand cette part s’établit à près de 18 % fin 2013. Le taux de prise en charge du SMIC dans le secteur marchand étant moins élevé que dans le secteur non marchand (35 % contre 75 %), le coût unitaire se réduit mécaniquement.
+
+- Autorisations d’engagement
 
 <!-- tableau id=p058-t426 pages=58 -->
 | Cohorte | Entrées en EAv (1) | Durée constatée de prescription des contrats (2) | Coût unitaire moyen mensuel total (3) | Coût total prévisionnel de l'engagement Pluriannuel (6)=(1)*(2)*(3) |
@@ -2030,7 +2050,9 @@ L’écart entre la prévision et la réalisation s’explique par la moindre r�
 
 Au regard des paramètres des contrats 2013, le niveau théorique d’engagement au titre des contrats de 2013 aurait du s’élever à hauteur de 1 827,7 M€.
 
-L’écart entre ce calcul estimatif et l’engagement réalisé au titre des emplois d’avenir (1 660,15 M€) s’explique par un certain nombre de contrats de l’année 2013 enregistrés et comptabilisés en 2014. ● Crédits de paiement
+L’écart entre ce calcul estimatif et l’engagement réalisé au titre des emplois d’avenir (1 660,15 M€) s’explique par un certain nombre de contrats de l’année 2013 enregistrés et comptabilisés en 2014.
+
+- Crédits de paiement
 
 <!-- tableau id=p058-t617 pages=58 -->
 | Cohorte | Entrées en EAv | Nombre moyen mensuel de dossiers payés par l'ASP (1) | Coût mensuel moyen unitaire (2) | Coût total 2013 (3)=(1)*(2)*12 |
@@ -2052,7 +2074,9 @@ En nomenclature, ces dépenses constituent un transfert aux entreprises et aux a
 
 ### 4 - LES CONTRATS AIDÉS D’OUTRE-MER
 
-La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1er janvier 2008. Les crédits prévus en LFI 2013 au titre de ces dispositifs s’établissaient à 35,91 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’est élevée à 24,72 M€ en autorisations d’engagement et à 24,62 M€ en crédits de paiement. ● Le contrat d’accès à l’emploi (CAE DOM)
+La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1er janvier 2008. Les crédits prévus en LFI 2013 au titre de ces dispositifs s’établissaient à 35,91 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’est élevée à 24,72 M€ en autorisations d’engagement et à 24,62 M€ en crédits de paiement.
+
+- Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer (ainsi que de Saint-Martin, de Saint-Barthélemy et Saint-Pierre-et-Miquelon) de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat.
 
@@ -2062,38 +2086,48 @@ La consommation des crédits en 2013 s’élève à 14,26 M€ en autorisations 
 
 La dépense réelle de l’agence de service et de paiement (ASP), organisme gestionnaire du dispositif, à l’exception de St Pierre et Miquelon, s’établit à 15,69 M€ en 2013.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-solidarité (CES)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-solidarité (CES)
 
 Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Ce dispositif est remplacé en 2012 par le CAE de droit commun.
 
 La dépense s’élève en 2013 à 2,94 M€ en autorisations d’engagement et 3,03 M€ en crédits de paiement, pour une budgétisation initiale de 10 M€ en autorisations d’engagement et en crédits de paiement en raison d’une extinction du dispositif plus rapide qu’initialement escompté. La dépense de l’Agence de service et de paiement (ASP), organisme gestionnaire du dispositif, s’établit à 2,04 M€ en 2013.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-consolidé (CEC)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-consolidé (CEC)
 
 Le CEC est maintenu applicable, d’une part, dans les DOM et Saint-Pierre-et-Miquelon par l'art 47-III de la loi du 18 janvier 2005, jusqu’au 31 décembre 2005, et, d’autre part, à Mayotte en vertu de l’article L.322-7 du code du travail applicable à cette collectivité. Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte, où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Ce dispositif est remplacé en 2012 par le CAE de droit commun.
 
 La dépense 2013 s’élève à 0,46 M€ en autorisations d’engagement et en crédits de paiement, pour une budgétisation initiale de 0,91 M€ en autorisations d’engagement et en crédits de paiement.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Contrat d’accompagnement dans l’emploi (CAE) DOM
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Contrat d’accompagnement dans l’emploi (CAE) DOM
 
 Le contrat d’accompagnement dans l’emploi est destiné aux personnes sans emploi rencontrant des difficultés sociales et professionnelles d’accès à l’emploi dans le secteur non-marchand. La dépense s’établit à 0,05 M€ en autorisations d’engagement et en crédits de paiement qui correspondent à des restes à payer sur le dispositif. En nomenclature, cette dépense constitue un transfert aux autres collectivités
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ● Le congé de solidarité
+### Le congé de solidarité
 
 Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008.
 
 La dépense, qui relève d’une gestion déconcentrée, s’établit à 4,61 M€ en autorisations d’engagement et 4,8 M€ en crédits de paiement, pour une budgétisation initiale de 7 M€ en autorisations d’engagement et en crédits de paiement. Trois départements d’outre-mer sont concernés : Martinique, Guadeloupe et La Réunion.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le stage de formation et d’insertion professionnelle (SFIP)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP, applicable à Mayotte et à Saint-Pierre-et-Miquelon, est un stage d’insertion et de formation à l’emploi pour les publics éloignés de l’emploi.
 
 La consommation des crédits s’élève à 0,12 M€ en autorisations d’engagement et en crédits de paiement, pour une budgétisation initiale 2013 de 0,15 M€ en autorisations d’engagement et en crédits de paiement.
 
-En nomenclature ces dépenses constituent un transfert aux ménages et aux collectivités. ● Les chantiers de développement local (CDL)
+En nomenclature ces dépenses constituent un transfert aux ménages et aux collectivités.
+
+- Les chantiers de développement local (CDL)
 
 Les CDL, dont l’objet est précisé par une circulaire du ministère du travail en date du 15 juillet 1991, concernent Mayotte.
 
@@ -4388,9 +4422,9 @@ Au-delà de la ressource de la loi de finances, cette dépense a été couverte 
 
 Ces crédits ont été utilisés pour couvrir la participation de l’État dans les dispositifs suivants :
 
-● au niveau de la sous action 1 : «reconnaissance des compétences acquises par les personnes » : - la validation des acquis de l’expérience (VAE), à hauteur de 3,56 M€ en autorisations d’engagement et 3,61 M€ en crédits de paiement.
+- au niveau de la sous action 1 : «reconnaissance des compétences acquises par les personnes » : - la validation des acquis de l’expérience (VAE), à hauteur de 3,56 M€ en autorisations d’engagement et 3,61 M€ en crédits de paiement.
 
-● au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » : - les dispositifs de développement de l’alternance à tous les âges, à hauteur de 1 164,47 M€ en autorisations d’engagement et en crédits de paiement ; - la réduction des inégalités dans l’accès à la formation et à la qualification, à hauteur de 179,07 M€ en autorisations d’engagement et 187,51 M€ en crédits de paiement ; - le programme annuel de service public de l’association pour la formation professionnelle des adultes (AFPA), à hauteur de 15,75 M€ en autorisations d’engagement et 32,97 M€ en crédits de paiement ; - le groupement d’intérêt public Europe Éducation France Formation (dit « 2e2f »), à hauteur de 0,34 M€ en autorisations d’engagement et 0,52 M€ en crédits de paiement ; - les dotations de décentralisation, à hauteur de 1 452,82 M€ en autorisations d’engagement et en crédits de paiement.
+- au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » : - les dispositifs de développement de l’alternance à tous les âges, à hauteur de 1 164,47 M€ en autorisations d’engagement et en crédits de paiement ; - la réduction des inégalités dans l’accès à la formation et à la qualification, à hauteur de 179,07 M€ en autorisations d’engagement et 187,51 M€ en crédits de paiement ; - le programme annuel de service public de l’association pour la formation professionnelle des adultes (AFPA), à hauteur de 15,75 M€ en autorisations d’engagement et 32,97 M€ en crédits de paiement ; - le groupement d’intérêt public Europe Éducation France Formation (dit « 2e2f »), à hauteur de 0,34 M€ en autorisations d’engagement et 0,52 M€ en crédits de paiement ; - les dotations de décentralisation, à hauteur de 1 452,82 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
@@ -4535,7 +4569,7 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux a
 <!-- p. 127 -->
 <!-- entete-page: PLR 2013 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 127 -->
 
-### ● Compétences clés
+### Compétences clés
 
 Les dépenses au titre des Compétences clés relèvent principalement du titre 3 mais des imputations de cette dépense en titre 6 conduisent à une consommation en à hauteur de 9,61 M€ en autorisations d’engagement et de 15,63 M€ en crédits de paiement.
 
@@ -4662,12 +4696,12 @@ Les dépenses d’intervention 2013 au titre de cette action se sont élevées �
 
 Ces crédits couvrent la participation de l’État aux dispositifs suivants :
 
-● au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» : - les exonérations spécifiques en fonction des territoires ou des secteurs d’activité, à hauteur de 170,03 M€ en autorisations d’engagement et en crédits de paiement ; - l’aide ATPE à hauteur de 32,67 M€ en autorisations d’engagement et en crédits de paiement ;
+- au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» : - les exonérations spécifiques en fonction des territoires ou des secteurs d’activité, à hauteur de 170,03 M€ en autorisations d’engagement et en crédits de paiement ; - l’aide ATPE à hauteur de 32,67 M€ en autorisations d’engagement et en crédits de paiement ;
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-● au niveau de la sous action 2 : « promotion de l’activité » : - les aides à la création et à la reprise d’entreprise à hauteur de 93,66 M€ en autorisations d’engagement et de 93,79 M€ en crédits de paiement ; - le développement des nouvelles formes d’emploi à hauteur de 26,76 M€ en autorisations d’engagement et 26,94 M€ en crédits de paiement ; - les dispositifs propres à l’outre-mer, à hauteur de 0,94 M€ en autorisations d’engagement et 1,85 M€ en crédits de paiement.
+- au niveau de la sous action 2 : « promotion de l’activité » : - les aides à la création et à la reprise d’entreprise à hauteur de 93,66 M€ en autorisations d’engagement et de 93,79 M€ en crédits de paiement ; - le développement des nouvelles formes d’emploi à hauteur de 26,76 M€ en autorisations d’engagement et 26,94 M€ en crédits de paiement ; - les dispositifs propres à l’outre-mer, à hauteur de 0,94 M€ en autorisations d’engagement et 1,85 M€ en crédits de paiement.
 
 ### SOUS ACTION 1 : « BAISSE DU COÛT DU TRAVAIL POUR FACILITER LE DÉVELOPPEMENT DE TERRITOIRES ET DE SECTEURS À FORTS POTENTIELS D’EMPLOIS
 
@@ -4792,7 +4826,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 L’exécution de la dépense 2013, en crédits d’intervention, s’élève à 0,94 M€ en autorisations d’engagement et 1,85 M€ en crédits de paiement pour une budgétisation initiale en LFI 2013 de 2,32 M€ en autorisations d’engagement et en crédits de paiement. Par type d’aide, la justification se décline de la façon suivante :
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ création consiste en une aide financière en capital, exonérée de charge sociale ou fiscale. Le montant maximum de l’aide est de 7 317 €. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide).
 
@@ -4815,7 +4849,7 @@ La dépense réalisée par l’opérateur, hors Saint-Pierre et Miquelon, s’é
 <!-- p. 134 -->
 <!-- entete-page: 134 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ● Les primes à la création d’emploi
+### Les primes à la création d’emploi
 
 Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. Par ailleurs, créée par la loi du 21 juillet 2003 de programme pour l’outre-mer, la prime à la création d’emploi des jeunes de Mayotte vise à encourager la création d’emploi au bénéfice des jeunes (âgés de seize à vingt-cinq ans révolus) dans le secteur marchand. Cette prime, accordée à l’occasion d’une embauche sous contrat de travail à durée indéterminée à temps complet, est versée aux entreprises (dont le siège social et l'établissement principal sont situés à Mayotte) n'ayant procédé à aucun licenciement pour cause économique depuis au moins un an.
 

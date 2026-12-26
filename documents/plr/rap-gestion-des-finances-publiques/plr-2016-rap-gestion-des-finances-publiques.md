@@ -56,11 +56,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 #### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 #### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2696,9 +2702,7 @@ Les effectifs affectés à l’action n° 03 “Fiscalité des particuliers et f
 <!-- p. 76 -->
 <!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-- aux personnels chargés des missions cadastrales des particuliers dans les CDIF, les brigades régionales foncières
-
-(BRF) et au service de la documentation nationale du cadastre (SDNC) ;
+- aux personnels chargés des missions cadastrales des particuliers dans les CDIF, les brigades régionales foncières (BRF) et au service de la documentation nationale du cadastre (SDNC) ;
 
 - aux personnels des centres d’encaissement, des centres prélèvement service, de la direction impôts service (DIS), des centres de contacts, des ESI, de la direction des créances spéciales du Trésor (DCST), de la DRESG, des DSCF (ou DIRCOFI) et des services centraux contribuant à la mise en œuvre de cette action.
 
@@ -4705,9 +4709,7 @@ L’exécution des crédits de titre 2 hors CAS pensions du programme s’est é
 
 - -1,9 M€ représentant le transfert en gestion, non régularisé en PLF 2017, du cabinet chargé des collectivités territoriales ;
 
-- -0,9 M€ liés à la suppression de l’indemnité exceptionnelle compensatrice de CSG en application du
-
-décret n° 2015-492 du 29 avril 2015 ;
+- -0,9 M€ liés à la suppression de l’indemnité exceptionnelle compensatrice de CSG en application du décret n° 2015-492 du 29 avril 2015 ;
 
 - -0,4 M€ de rétablissements de crédits ;
 

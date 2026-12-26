@@ -2010,9 +2010,7 @@ Ces charges s'élèvent à 3 814 808 € en AE et en CP Elles comprennent :
 
 - les affranchissements pour la distribution (1 055 151 €) et les envois par transporteurs (116 400 €) ;
 
-- les rémunérations et les honoraires relatifs à la réalisation d'un baromètre de satisfaction et aux études marketing
-
-(100 000 €), les frais de publicité et de propagande dans le cadre de partenariats avec les médias et la réalisation de campagnes publicitaires (1 300 000 €) ainsi que les coûts liés à la participation aux foires et salons (230 220 €).
+- les rémunérations et les honoraires relatifs à la réalisation d'un baromètre de satisfaction et aux études marketing (100 000 €), les frais de publicité et de propagande dans le cadre de partenariats avec les médias et la réalisation de campagnes publicitaires (1 300 000 €) ainsi que les coûts liés à la participation aux foires et salons (230 220 €).
 
 ### AUTRES CHARGES DE GESTION COURANTE
 

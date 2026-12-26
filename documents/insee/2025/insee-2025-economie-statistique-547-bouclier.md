@@ -1667,8 +1667,6 @@ Tableau A2‑2 – Calibration des paramètres d’ajustement
 | › λTM | 0,5 |
 <!-- /tableau -->
 
-➔
-
 <!-- p. 27 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 <!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 49 -->

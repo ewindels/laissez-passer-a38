@@ -2681,9 +2681,7 @@ Les autorisations d’engagement destinées aux autres instruments sont maintenu
 
 - 54 M€ pour les subventions aux ONG (gérées par l’AFD depuis 2010) ;
 
-- 50 M€ pour les projets FSP dont 25 M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5
-
-(« engagement Muskoka ») ;
+- 50 M€ pour les projets FSP dont 25 M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5 (« engagement Muskoka ») ;
 
 - 47,3 M€ au titre de l’assistance technique (dont 0,3 M€ correspondent au transfert de l’assistance technique, soit 2
 

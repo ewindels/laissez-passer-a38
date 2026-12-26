@@ -2502,11 +2502,11 @@ Loi de finances rectificative 1999
 
 - Élargissement de l’assiette :
 
-– à la défense des brevets, plafonnée à 60 000 euros ;
+- à la défense des brevets, plafonnée à 60 000 euros ;
 
-– à la veille technologique, plafonnée à 60 000 euros ;
+- à la veille technologique, plafonnée à 60 000 euros ;
 
-– aux factures émanant d’organismes publics de recherche, d’universités ou de centres techniques industriels, qui sont prises en compte pour le double de leur montant.
+- aux factures émanant d’organismes publics de recherche, d’universités ou de centres techniques industriels, qui sont prises en compte pour le double de leur montant.
 
 - Plafond porté de 6,1 à 8 millions d’euros.
 
@@ -2644,31 +2644,23 @@ Des taux majorés :
 
 2) Renforcement des conditions pour en bénéficier :
 
-▪ il n’existe aucun lien de dépendance avec une autre entreprise ayant bénéficié du
+- il n’existe aucun lien de dépendance avec une autre entreprise ayant bénéficié du
 
 CIR au cours de la même période cinq années ;
 
-▪ le capital de l’entreprise non détenu à 25 % au moins par un associé détenant ou
+- le capital de l’entreprise non détenu à 25 % au moins par un associé détenant ou ayant détenu au cours des cinq dernières années au moins 25 % du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de cinq ans ;
 
-ayant détenu au cours des cinq dernières années au moins 25 % du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de cinq ans ;
+- l’exploitant individuel de l’entreprise :
 
-▪ l’exploitant individuel de l’entreprise :
+- n’a pas bénéficié du CIR au cours des cinq dernières années dans le cadre de l’exploitation d’une autre entreprise individuelle n’ayant plus d’activité effective ;
 
-– n’a pas bénéficié du CIR au cours des cinq dernières années dans le cadre de l’exploitation d’une autre entreprise individuelle n’ayant plus d’activité effective ;
+- ne détient pas ou n’a pas détenu au cours de la même période de cinq années au moins 25 % du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de cinq années.
 
-– ne détient pas ou n’a pas détenu au cours de la même période de cinq années au moins 25 % du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de cinq années.
+- Frais de fonctionnement : modification de l’assiette (50 % pour les dépenses de personnel, 75 % pour les dotations aux amortissements).
 
-▪ Frais de fonctionnement : modification de l’assiette (50 % pour les dépenses de
+- Plafonnement des dépenses confiées à des organismes privés à trois fois le montant total des autres dépenses éligibles.
 
-personnel, 75 % pour les dotations aux amortissements).
-
-▪ Plafonnement des dépenses confiées à des organismes privés à trois fois le
-
-montant total des autres dépenses éligibles.
-
-▪ Obligation, pour les entreprises qui engagent plus de 100 millions d’euros de
-
-dépenses de R & D, de joindre à la déclaration de CIR un dossier justificatif (description et état d’avancement de leurs travaux de R & D en cours, descriptif et localisation des moyens matériels et humains). Sanction en cas de manquement à l’obligation (amende de 1 500 euros).
+- Obligation, pour les entreprises qui engagent plus de 100 millions d’euros de dépenses de R & D, de joindre à la déclaration de CIR un dossier justificatif (description et état d’avancement de leurs travaux de R & D en cours, descriptif et localisation des moyens matériels et humains). Sanction en cas de manquement à l’obligation (amende de 1 500 euros).
 
 ###### 2012
 
@@ -2688,9 +2680,9 @@ dépenses de R & D, de joindre à la déclaration de CIR un dossier justificatif
 
 - La loi de finances rectificatives pour 2013 prévoit une modification de la date limite de paiement du solde de l’impôt sur les sociétés pour les entreprises qui arrêtent leurs comptes au 31 décembre (report du 15 avril au 15 mai). Cette modification législative a deux conséquences concernant le CIR pour les entreprises qui clôturent leurs comptes au 31 décembre :
 
-– la date limite de dépôt de la déclaration CIR est le 15 mai n+1 (au lieu du 15 avril) ;
+- la date limite de dépôt de la déclaration CIR est le 15 mai n+1 (au lieu du 15 avril) ;
 
-– la date limite de dépôt d’une demande de rescrit CIR est le 15 novembre n (au lieu du 15 octobre n).
+- la date limite de dépôt d’une demande de rescrit CIR est le 15 novembre n (au lieu du 15 octobre n).
 
 - Par ailleurs, la loi permet la cession de la créance CIR à des organismes de titrisation.
 
@@ -2826,9 +2818,9 @@ dépenses de sous−traitance pour les dépenses exposées lorsque figurent des 
 
 LFI 2021 supprime la majoration de taux du CIR (50 %) :
 
-▪ Le taux est fixé à 35 % pour les moyennes entreprises ;
+- Le taux est fixé à 35 % pour les moyennes entreprises ;
 
-▪ Le taux est fixé à 40 % pour les petites entreprises.
+- Le taux est fixé à 40 % pour les petites entreprises.
 
 ‒ En outre, la demande de rescrit CIR est simplifiée. À compter du 1er janvier 2021 seul le MESRI (Sittar C1 et DRARI) pourra donc désormais se prononcer sur les demandes de rescrit CIR. ‒ Enfin, nécessité de procéder via un droit de communication pour sécuriser la
 

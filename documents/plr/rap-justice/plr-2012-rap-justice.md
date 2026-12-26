@@ -1886,7 +1886,7 @@ OP Dépenses exceptionnelles 0,3% L’exécution des dépenses de titre 3 en cr�
 
 Cette stabilité dans l’exécution des dépenses est corroborée par le double constat suivant :
 
-### – Une stabilité du poids de chaque opération programmée dans l’ensemble des dépenses
+- Une stabilité du poids de chaque opération programmée dans l’ensemble des dépenses
 
 <!-- tableau id=p050-t499 pages=50 -->
 À périmètre constant, chaque opération programmée (OP) a conservé le même poids entre 2011 et 2012 comme l’illustre le tableau suivant :
@@ -1908,7 +1908,7 @@ Cette stabilité dans l’exécution des dépenses est corroborée par le double
 | › FC T3 | 100,0% | 100,0% |
 <!-- /tableau -->
 
-### – Une compensation des variations 2012/2011 observées au sein des opérations programmées
+- Une compensation des variations 2012/2011 observées au sein des opérations programmées
 
 Chaque opération programmée a peu varié, notamment grâce à une compensation interne entre les opérations budgétaires (OB).
 
@@ -3821,9 +3821,9 @@ Ainsi, les crédits de titre 2 inscrits directement à l’action 8 « Support �
 
 En matière de crédits de fonctionnement courant, la somme de 1 826 777 € a été déversée au bénéfice du programme « Accès au droit et à la justice » au titre du financement des dépenses liées à l’activité au sens large (dépenses d’activité, d’équipement, relatives à la formation et à l’informatique) ainsi que des dépenses de structure et d’entretien immobilier des services en charge des missions dévolues à ce programme. Ces montants ont été calculés à partir de coûts moyens :
 
-– pour les dépenses liées à l’activité au sens large : sur la base des ETPT consommés en 2012 au titre de l’action 8 « Support à l'accès au droit et à la justice » ;
+- pour les dépenses liées à l’activité au sens large : sur la base des ETPT consommés en 2012 au titre de l’action 8 « Support à l'accès au droit et à la justice » ;
 
-– pour les dépenses de structure et d’entretien immobilier : sur la base des superficies mises à disposition des services rattachés au programme 101.
+- pour les dépenses de structure et d’entretien immobilier : sur la base des superficies mises à disposition des services rattachés au programme 101.
 
 Ce montant fait l’objet d’une répartition sur les actions « Traitement et jugement des contentieux civils », « Conduite de la politique pénale et jugement des affaires pénales » et « Cassation », au prorata des crédits du titre 3, hors frais de justice, et 5 du présent programme inscrits sur ces actions, soit respectivement 47,15 %, 50,60 % et 2,26 %. Ce prorata tient compte de la ventilation interne préalable des crédits inscrits sur les actions « Soutien » et « Formation ». Fonctions de soutien ministérielles et modalités de ventilation des dépenses
 
@@ -3845,13 +3845,13 @@ Ces crédits sont répartis sur les cinq actions de politique publique du progra
 
 -les autres crédits en provenance du programme « Conduite et pilotage de la politique de la justice (Mission « Justice ») » ont été répartis sur les actions du programme « Justice judiciaire » au prorata des ETPT de chacune de ces actions après ventilation interne des actions « Soutien » et « Formation », soit :
 
-– 52,8 % pour l’action « Traitement et jugement des contentieux civils »,
+- 52,8 % pour l’action « Traitement et jugement des contentieux civils »,
 
-– 44,6 % pour l’action « Conduite de la politique pénale et jugement des affaires pénales »,
+- 44,6 % pour l’action « Conduite de la politique pénale et jugement des affaires pénales »,
 
-– 1,8 % pour l’action « Cassation »,
+- 1,8 % pour l’action « Cassation »,
 
-– 0,8 % pour l’action « Enregistrement des décisions judiciaires ». Déversement du programme « Entretien des bâtiments de l’État » de la mission « Gestion des finances publiques et des ressources humaines »
+- 0,8 % pour l’action « Enregistrement des décisions judiciaires ». Déversement du programme « Entretien des bâtiments de l’État » de la mission « Gestion des finances publiques et des ressources humaines »
 
 Ce programme a pour finalité de regrouper, sur un programme unique dédié, les crédits d‘entretien lourd des bâtiments de l’État afin d’en améliorer la programmation. Cela se traduit en analyse de coûts par le versement de 54 398 € en provenance de ce programme.
 
@@ -7838,9 +7838,7 @@ Ces dépenses consacrées à l’acquisition de véhicules principalement et de 
 
 Ces dépenses sont destinées aux opérations immobilières de la PJJ rattachées aux actions n° 01 et 05. La consommation des crédits d’investissement immobiliers se situe très en-deçà de la prévision budgétaire. En effet, cette dernière intégrait le programme de transformation de 20 UEHC en CEF établi à 30 M€ en AE et 10 M€ en CP. Comme indiqué supra, ce programme a fait l’objet d’un moratoire en attente des conclusions de la mission d’évaluation sur les CEF demandée par le Garde des Sceaux en septembre 2012. Toutefois, trois opérations de restructuration, déjà engagées, sur des UEHC ont été menées à leur terme (Bures-sur-Yvette, Laon) ou sont en cours (Angoulême). Par ailleurs, la réhabilitation d’UEHC susceptibles d’être restructurées en CEF a été privilégiée (Villeneuve d’Ascq, Chartres, Epernay et Saint-Genis-les-Ollières). De manière plus globale, les dépenses d’investissement ont financé :
 
-- 24 opérations de travaux structurants comme le passage à 12 places des unités éducatives d'hébergement collectif
-
-(UEHC) et des centres éducatifs fermés (CEF) décidé dans le cadre de la révision générale des politiques publiques ou le changement d’affectation des bâtiments (transformation d’UEHC en UEHDR par exemple) ; Elles ont aussi concerné l’application de politiques publiques (désamiantage, développement durable …). Elles s’élèvent à 6,4 M€ en AE et 4,6 M€ en CP ;
+- 24 opérations de travaux structurants comme le passage à 12 places des unités éducatives d'hébergement collectif (UEHC) et des centres éducatifs fermés (CEF) décidé dans le cadre de la révision générale des politiques publiques ou le changement d’affectation des bâtiments (transformation d’UEHC en UEHDR par exemple) ; Elles ont aussi concerné l’application de politiques publiques (désamiantage, développement durable …). Elles s’élèvent à 6,4 M€ en AE et 4,6 M€ en CP ;
 
 - 20 opérations d’entretien lourd (réhabilitations / rénovation) au titre des activités de jour dans les unités éducatives d’hébergement collectif et les unités éducatives d'activité de jour (UEAJ entre autres). Elles s’élèvent à 4,5 M€ en AE et 3,1 M€ en CP.
 
@@ -10760,9 +10758,7 @@ Il s’agit des dépenses liées au fonctionnement des sites parisiens et des pl
 <!-- p. 275 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 275 -->
 
-- les rémunérations des personnels mis à disposition auprès de l’administration centrale par les organismes
-
-(ASP-CNASEA, RATP, SNCF) représentent 175 150 € pour un semestre. La réalité du coût 2012 de ces rémunérations avoisine 350 000 € ;
+- les rémunérations des personnels mis à disposition auprès de l’administration centrale par les organismes (ASP-CNASEA, RATP, SNCF) représentent 175 150 € pour un semestre. La réalité du coût 2012 de ces rémunérations avoisine 350 000 € ;
 
 - la gratification des stagiaires pour 37 562 €.
 
@@ -11139,9 +11135,7 @@ La dotation 2012 pour l’action sociale hors titre 2, correspond à des prestat
 
 - Médecine de prévention : 0,95 M€ ont été dépensés pour :
 
-- le paiement des visites prévues dans le cadre de conventions passées avec des organismes de médecine du travail
-
-(836 745 €) ;
+- le paiement des visites prévues dans le cadre de conventions passées avec des organismes de médecine du travail (836 745 €) ;
 
 - le fonctionnement et l’équipement des cabinets des médecins de prévention du ministère rémunérés par le département des ressources humaines de l'administration centrale (111 778 €).
 

@@ -535,9 +535,7 @@ Trois actions sont portées par le CAS DAR sur cette thématique :
 
 - fiabilité et impartialité des évaluations génétiques (4,9 M€) : maintien de la cohésion collective du dispositif génétique français et garantie de la fiabilité des informations mises à la disposition des éleveurs, notamment par la participation au financement du système d'information génétique national. En 2013, ont été financés l’encadrement technique national et les missions réglementaires des instituts techniques, la maintenance évolutive des chaînes génétiques, l’indexation nationale, le service public d'enregistrement et de contrôle de performance des animaux ;
 
-- programme national (2010-2013) d’amélioration génétique pour la résistance à la tremblante classique du mouton
-
-(PNAGRT) (0,7 M€) : financement des tests effectués par les organismes de sélection et de leur interprétation.
+- programme national (2010-2013) d’amélioration génétique pour la résistance à la tremblante classique du mouton (PNAGRT) (0,7 M€) : financement des tests effectués par les organismes de sélection et de leur interprétation.
 
 ### ACTION n° 02 : Fonction support
 

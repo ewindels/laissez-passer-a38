@@ -833,11 +833,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 316 599 312 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1916,11 +1912,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 538 166 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2534,7 +2526,7 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes : · la formation des fonctionnaires ; · l’action sociale interministérielle ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 La DGAFP conduit la modernisation du statut des fonctionnaires pour permettre aux agents et aux administrations d’exercer pleinement leurs missions. Elle accompagne les employeurs publics sur tous les champs de la politique RH et, en qualité de DRH de l’État, pilote les politiques de ressources humaines. S’agissant de la formation des fonctionnaires (action 01), les crédits portés par le programme correspondent essentiellement au financement de la formation initiale des fonctionnaires à travers la subvention pour charges de service public versée aux instituts régionaux d’administration (IRA) en charge de la formation initiale des futurs attachés d’administration. À ce titre, l’année 2025 a été consacrée à la mise en œuvre de la réforme de la scolarité des IRA. Celle-ci s’accompagne de l’ouverture d’un nouveau site de l’IRA de Lille à Nanterre, qui a accueilli sa première promotion le 1er octobre 2025, afin d’attirer davantage d’étudiants franciliens qui représentent un vivier important en termes de recrutement. L’année 2025 a été marquée par l’annonce de la future fusion des IRA au 1er janvier 2027 au sein d’un établissement unique, le Groupe des instituts du service public (G-ISP), et par la préparation de cette évolution majeure. Par ailleurs, une part de ces crédits est consacrée à la formation continue des agents afin de favoriser le développement des politiques de professionnalisation selon une logique de « métiers ». Cette politique est complétée par de nouveaux instruments de coordination de l’utilisation des crédits ministériels en matière de formation continue transverse.
 
@@ -3228,11 +3220,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 21 449 844 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4641,11 +4629,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

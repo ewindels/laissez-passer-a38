@@ -4746,9 +4746,7 @@ Structuration en actions : Les cinq actions du programme permettent d’appréhe
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
 <!-- pied-page: 169 -->
 
-- les recettes diverses, telles le remboursement par le Fonds de solidarité vieillesse (FSV) des majorations de pensions au titre du minimum vieillesse, la récupération des indus sur pensions et le versement de provisions par le ministère de la
-
-défense afin de financer le fonds des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
+- les recettes diverses, telles le remboursement par le Fonds de solidarité vieillesse (FSV) des majorations de pensions au titre du minimum vieillesse, la récupération des indus sur pensions et le versement de provisions par le ministère de la défense afin de financer le fonds des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 #### Présentation des actions
 

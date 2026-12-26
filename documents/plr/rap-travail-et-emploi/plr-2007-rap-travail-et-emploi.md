@@ -377,9 +377,7 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 
 ##### OBJECTIF 2 : Promouvoir, par l’accompagnement, la création d’activités et d’emplois nouveaux
 
-- INDICATEUR 2.1 : Nombre d’emplois crées par des demandeurs d’emplois bénéficiant de mesures ACCRE - INDICATEUR 2.2 : Taux de survie ou de pérennité, à 3 ans, des entreprises créées grâce aux mesures "emploi"
-
-(ACCRE, EDEN) ou de structures accompagnées par les dispositifs locaux d’accompagnement (DLA)
+- INDICATEUR 2.1 : Nombre d’emplois crées par des demandeurs d’emplois bénéficiant de mesures ACCRE - INDICATEUR 2.2 : Taux de survie ou de pérennité, à 3 ans, des entreprises créées grâce aux mesures "emploi" (ACCRE, EDEN) ou de structures accompagnées par les dispositifs locaux d’accompagnement (DLA)
 
 ##### OBJECTIF 3 : Améliorer l’efficience dans la délivrance des aides aux chômeurs créateurs ou repreneurs d’entreprise
 

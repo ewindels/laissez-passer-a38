@@ -244,9 +244,7 @@ La loi de finances initiale pour 2014 devrait avoir un impact positif de 0,5 Md�
 
 - la montée en charge des mesures de fiscalité écologique (+2,0 Md€), dont principalement l’introduction d’une composante carbone dans les taxes pesant sur les carburants ;
 
-- le contrecoup de la majoration à 10,7 % de la contribution exceptionnelle à l’impôt sur les sociétés
-
-(-1,7 Md€) ;
+- le contrecoup de la majoration à 10,7 % de la contribution exceptionnelle à l’impôt sur les sociétés (-1,7 Md€) ;
 
 - le contrecoup partiel de la réforme de l’imposition des plus-values immobilières (+0,3 Md€).
 
@@ -378,39 +376,39 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 | + | 10 800 |  |  |  | 10 800 |
 | 1499 Recettes diverses ♦ Prélèvement sur le fonds de roulement des chambres de commerce et d’industrie en 2014 (contrecoup) |  | 5 773 |  | 296 910 | 302 683 |
 | + |  |  |  | -170 000 | -170 000 |
-| ♦ Prélèvement exceptionnel de 500 M€ sur les chambres de commerce |  |  |  |  |  |
+| Prélèvement exceptionnel de 500 M€ sur les chambres de commerce |  |  |  |  |  |
 | › et d’industrie |  |  |  | 500 000 | 500 000 |
-| ♦ Fixation des plafonds 2015 des taxes affectées aux opérateurs et à |  |  |  |  |  |
+| Fixation des plafonds 2015 des taxes affectées aux opérateurs et à |  |  |  |  |  |
 | › divers organismes de service public |  |  |  | -33 090 | -33 090 |
-| ♦ Fixation en loi de finances de la dotation globale de compensation |  |  |  |  |  |
+| Fixation en loi de finances de la dotation globale de compensation |  |  |  |  |  |
 | › (DGC) de la collectivité de Saint-Barthélemy |  | 5 773 |  |  | 5 773 |
 | › 1501 Taxe intérieure de consommation sur les produits énergétiques |  | -253 711 |  | -807 000 | -1 060 711 |
-| › ♦ Affectation d’une part de TICPE à l’AFITF |  |  |  | -807 000 | -807 000 |
-| ♦ Compensation des transferts de compétences aux départements et aux |  |  |  |  |  |
+| › Affectation d’une part de TICPE à l’AFITF |  |  |  | -807 000 | -807 000 |
+| Compensation des transferts de compétences aux départements et aux |  |  |  |  |  |
 | › régions |  | -947 |  |  | -947 |
-| ♦ Compensation aux départements des charges résultant de la mise en |  |  |  |  |  |
+| Compensation aux départements des charges résultant de la mise en |  |  |  |  |  |
 | › oeuvre du revenu de solidarité active (RSA) et à Mayotte des charges résultant du processus de départementalisation |  | -15 380 |  |  | -15 380 |
-| ♦ Affectation d’une part du produit de la TICPE en vue de la constitution |  |  |  |  |  |
+| Affectation d’une part du produit de la TICPE en vue de la constitution |  |  |  |  |  |
 | › de la ressource régionale pour l’apprentissage et actualisation de la fraction du tarif de la TICPE relative à la compensation financière des primes à l’apprentissage |  | -284 000 |  |  | -284 000 |
-| ♦ Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
+| Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
 | › pérennes des compensations RSA pour 2014 (contrecoup) |  | 26 616 |  |  | 26 616 |
-| › ♦ Transfert à Mayotte en 2014 (contrecoup) |  | 20 000 |  |  | 20 000 |
+| › Transfert à Mayotte en 2014 (contrecoup) |  | 20 000 |  |  | 20 000 |
 | › 1601 Taxe sur la valeur ajoutée ♦ Relations financières entre l’Etat et la sécurité sociale - impact des mesures de transfert et de périmètre | -17 800 |  | 1 681 000 |  | 1 663 200 |
 | + |  |  | 1 681 000 |  | 1 681 000 |
-| ♦ Changements relatifs au versement de la TVA au titre de la mise en |  |  |  |  |  |
+| Changements relatifs au versement de la TVA au titre de la mise en |  |  |  |  |  |
 | › oeuvre du décret "Gares" | -12 500 |  |  |  | -12 500 |
-| › ♦ Externalisations au sein de la mission "Défense" - impact TVA | 1 200 |  |  |  | 1 200 |
-| ♦ Assujettissement à la TVA du Bureau de recherches géologiques et |  |  |  |  |  |
+| › Externalisations au sein de la mission "Défense" - impact TVA | 1 200 |  |  |  | 1 200 |
+| Assujettissement à la TVA du Bureau de recherches géologiques et |  |  |  |  |  |
 | › minières (BRGM) | -6 500 |  |  |  | -6 500 |
 | › 1785 Produits des jeux exploités par la Française des jeux (hors paris |  |  |  |  |  |
 | › sportifs) |  |  |  | 5 800 | 5 800 |
-| ›› ♦ Fixation du plafond 2015 des ressources affectées au CNDS |  |  |  | 5 800 | 5 800 |
+| ›› Fixation du plafond 2015 des ressources affectées au CNDS |  |  |  | 5 800 | 5 800 |
 | › 1721 Timbre unique |  |  |  | -10 750 | -10 750 |
-| ›› ♦ Fixation du plafond 2015 des ressources affectées à l’ANTS |  |  |  | -10 750 | -10 750 |
+| ›› Fixation du plafond 2015 des ressources affectées à l’ANTS |  |  |  | -10 750 | -10 750 |
 | › 1799 Autres taxes ♦ Fixation des plafonds 2015 des taxes affectées aux opérateurs et à divers organismes de service public |  |  |  | 22 092 | 22 092 |
 | + |  |  |  | 22 092 | 22 092 |
 | › 1788 Prélèvement sur les paris sportifs |  |  |  | -3 600 | -3 600 |
-| ›› ♦ Fixation du plafond 2015 des ressources affectées au CNDS |  |  |  | -3 600 | -3 600 |
+| ›› Fixation du plafond 2015 des ressources affectées au CNDS |  |  |  | -3 600 | -3 600 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -419,15 +417,15 @@ Enfin, comme précédemment mentionné, la ligne de recettes 1714 change d’int
 <!-- tableau id=p015-t125 pages=15 unite="(en milliers d’euros)" -->
 |  |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | 1797 Taxe sur les transactions financières ♦ Fixation du plafond 2015 de la taxe sur les transactions financières |  |  |  | -30 000 | -30 000 |
+|  | - 1797 Taxe sur les transactions financières<br>- Fixation du plafond 2015 de la taxe sur les transactions financières |  |  |  | -30 000 | -30 000 |
 | + | affectée à l’aide publique au développement |  |  |  | -30 000 | -30 000 |
 | Recettes non fiscales |  |  |  |  | 220 000 | 220 000 |
-|  | 2698 Produits divers ♦ Prélèvement en 2015 sur le Fonds national de péréquation et d’action |  |  |  | 220 000 | 220 000 |
+|  | - 2698 Produits divers<br>- Prélèvement en 2015 sur le Fonds national de péréquation et d’action |  |  |  | 220 000 | 220 000 |
 | + | professionnelle des chambres d’agriculture au titre de la participation au redressement des finances publiques |  |  |  | 45 000 | 45 000 |
-|  | ♦ Prélèvement en 2015 sur le fonds de roulement des Agences de l’eau |  |  |  |  |  |
+|  | Prélèvement en 2015 sur le fonds de roulement des Agences de l’eau |  |  |  |  |  |
 | › | au titre de la participation au redressement des finances publiques |  |  |  | 175 000 | 175 000 |
 | ›› Prélèvements sur les recettes de l’État |  |  | -7 538 |  |  | -7 538 |
-| › | 3101 Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement ♦ Recentralisation sanitaire et transfert du financement du Centre |  | -7 538 |  |  | -7 538 |
+| › | - 3101 Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement<br>- Recentralisation sanitaire et transfert du financement du Centre |  | -7 538 |  |  | -7 538 |
 | + | d’information, sexuellement transmissibles (CIDDIST) à l’Assurance-maladie de dépistage, et de diagnostic des infections |  | -7 538 |  |  | -7 538 |
 <!-- /tableau -->
 
@@ -643,9 +641,7 @@ Les mesures nouvelles sont au contraire venues augmenter le produit de l’impô
 
 - le gain net de la barémisation des intérêts et dividendes (+0,5 Md€) ;
 
-- la réduction de 15 % d’un ensemble de crédits et réductions d’impôt sur le revenu décidée en LFI 2012
-
-(+0,5 Md€).
+- la réduction de 15 % d’un ensemble de crédits et réductions d’impôt sur le revenu décidée en LFI 2012 (+0,5 Md€).
 
 ##### RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2014
 
@@ -697,9 +693,7 @@ Les mesures nouvelles antérieures au présent PLF viennent par ailleurs majorer
 
 - le contrecoup partiel de la réforme du régime d’imposition des plus-values mobilières et des plus-values immobilières, intervenue en LFI 2014 (+0,4 Md€) ;
 
-- l’impact en IR de la loi garantissant l’avenir et la justice du système de retraites, votée en janvier 2014
-
-(-0,3 Md€) ;
+- l’impact en IR de la loi garantissant l’avenir et la justice du système de retraites, votée en janvier 2014 (-0,3 Md€) ;
 
 - l’impact en 2015 de la suppression du crédit d’impôt sur les intérêts d’emprunt dans le cadre de la réforme de l’accession à la propriété de LFI 2011 (+0,5 Md€).
 
@@ -1111,7 +1105,7 @@ Elle tient compte des mesures votées avant le PLF 2015 (les mesures proposées 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2015 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 37 -->
 
-♦ Création d’une taxe exceptionnelle de solidarité sur les hautes rémunérations versées par les entreprises.La taxe est assise sur la fraction supérieure à 1 million d’euros des rémunérations versées aux dirigeants et salariés. Son taux est fixé à 50%. La taxe est plafonnée à 5% du chiffre d’affaires.Taxe
+- Création d’une taxe exceptionnelle de solidarité sur les hautes rémunérations versées par les entreprises.La taxe est assise sur la fraction supérieure à 1 million d’euros des rémunérations versées aux dirigeants et salariés. Son taux est fixé à 50%. La taxe est plafonnée à 5% du chiffre d’affaires.Taxe
 
 -90 000 due sur les rémunérations 2013 et 2014.Impact en impôt sur les sociétés
 
@@ -1189,7 +1183,7 @@ presse.Modification du 1 de l’article 39 bis A du CGI
 
 Mesures de la loi de finances pour 2005
 
-♦ Création d’un crédit d’impôt en faveur de la première accession à la propriété (art. 244 quater J) (impôt sur les sociétés imputé).
+- Création d’un crédit d’impôt en faveur de la première accession à la propriété (art. 244 quater J) (impôt sur les sociétés imputé).
 
 85 000
 
@@ -1974,13 +1968,13 @@ L’estimation pour 2015 est de 4,2 Md€ et tient notamment compte des élémen
 
 vers les contrats ou supports permettant un meilleur financement de l’économie mais pour lesquels le prélèvement des prélèvements sociaux au couru est impossible.
 
-♦ Pérennisation de l’exonération des SIIC de la contribution additionnelle à l’impôt sur les sociétés de 3 % au titre des montants distribués. Dispositions applicables aux sommes mises en paiement à compter du 1er janvier 2014. Modification du 3° du I de l’article 235 ter ZCA du code général des impôts.
+- Pérennisation de l’exonération des SIIC de la contribution additionnelle à l’impôt sur les sociétés de 3 % au titre des montants distribués. Dispositions applicables aux sommes mises en paiement à compter du 1er janvier 2014. Modification du 3° du I de l’article 235 ter ZCA du code général des impôts.
 
 0
 
 Mesures de loi de finances initiale pour 2013
 
-♦ Renforcement de la portée de la taxe sur les logements vacants (TLV) : - application de la TLV aux logements vacants depuis plus d’un an (au lieu de deux) ; - taux de la TLV maintenu à 12,5 % la première année d’imposition, puis porté à 25 % à compter de la deuxième (au lieu de 15 % la deuxième année et 20 % à compter de la troisième année). - n’est pas considéré comme vacant un logement dont la durée d’occupation est supérieure à 90 jours consécutifs (au lieu de 30 sur chacune des deux années) ; - révision des agglomérations d’application de la taxe: zones d’urbanisation continue de plus de cinquante mille habitants, au lieu de 200 000 habitants. Modification de l’article 232 du code général des impôts
+- Renforcement de la portée de la taxe sur les logements vacants (TLV) : - application de la TLV aux logements vacants depuis plus d’un an (au lieu de deux) ; - taux de la TLV maintenu à 12,5 % la première année d’imposition, puis porté à 25 % à compter de la deuxième (au lieu de 15 % la deuxième année et 20 % à compter de la troisième année). - n’est pas considéré comme vacant un logement dont la durée d’occupation est supérieure à 90 jours consécutifs (au lieu de 30 sur chacune des deux années) ; - révision des agglomérations d’application de la taxe: zones d’urbanisation continue de plus de cinquante mille habitants, au lieu de 200 000 habitants. Modification de l’article 232 du code général des impôts
 
 19 000
 
@@ -2160,11 +2154,11 @@ Les recouvrements sont estimés à 0,13 Md€ pour 2015, cette prévision tenant
 
 et taux de la tranche marginale (31,25% au lieu de 25%) du même prélèvement. Dispositions applicables aux contrats dénoués par décès intervenus à compter du 1er janvier 2014.
 
-♦ Abaisser à 700 000 euros le seuil de la tranche marginale de la taxe sui generis prévue à l’article 990 I du code général des impôts.
+- Abaisser à 700 000 euros le seuil de la tranche marginale de la taxe sui generis prévue à l’article 990 I du code général des impôts.
 
 3 000
 
-♦ Report de six mois de l’entrée en vigueur du nouveau barème du prélèvement sui generis prévu à l’article 990 I du code général des impôts. Entrée en vigueur au 1er juillet 2014.
+- Report de six mois de l’entrée en vigueur du nouveau barème du prélèvement sui generis prévu à l’article 990 I du code général des impôts. Entrée en vigueur au 1er juillet 2014.
 
 2 000
 
@@ -2359,7 +2353,7 @@ Pour 2015, les recettes s’établiraient à 0,49 Md€, soit une stabilité par
 
 Mesures de la loi de finances rectificative pour 2013
 
-♦ Relèvement du taux du prélèvement sur le produit brut des paris hippiques. Le taux est fixé par décret entre 4,6% et 5,7%. Modification de l’article 302 bis ZG du code général des impôts.
+- Relèvement du taux du prélèvement sur le produit brut des paris hippiques. Le taux est fixé par décret entre 4,6% et 5,7%. Modification de l’article 302 bis ZG du code général des impôts.
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2015 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 71 -->
@@ -5233,42 +5227,42 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | › Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France Organisme bénéficiaire : ♦ Union d’économie sociale du logement (UESL) Textes législatifs : ♦ Art 231 ter du Code général des impôts. Affectation partielle votée en LFI 2006 (Art.57-II-1) | 133 | 133 | 133 |
 | › Taxes spéciales d’équipement | 511 | 550 | 617 |
 | ›› Organisme bénéficiaire : ♦ Etablissement public foncier de Lorraine | 26 | 25 | 25 |
-| ›› ♦ Etablissement public foncier de Normandie | 15 | 14 | 22 |
-| ›› ♦ Etablissement public d’aménagement en Guyane | 3 | 3 |  |
-| ›› ♦ Etablissement public foncier de l’Ouest Rhône-Alpes | 22 | 31 | 31 |
-| ›› ♦ Etablissement public foncier de Provence-Alpes-Côte d’Azur | 56 | 55 | 84 |
-| ›› ♦ Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 4 | 5 |
-| ›› ♦ Etablissement public foncier local du Dauphiné | 10 | 11 | 11 |
-| ›› ♦ Etablissement public foncier local de la Réunion | 14 | 14 | 14 |
-| ›› ♦ Etablissement public foncier local du département de la Haute-Savoie | 6 | 6 | 7 |
-| ›› ♦ Etablissement public foncier local des collectivités de Côte-d’Or | 4 | 4 | 4 |
-| ›› ♦ Etablissement public foncier de la région Ile-de-France | 82 | 119 | 125 |
-| ›› ♦ Etablissement public foncier des Hauts-de-Seine | 18 | 18 | 27 |
-| ›› ♦ Etablissement public foncier des Yvelines | 24 | 23 | 24 |
-| ›› ♦ Etablissement public foncier Nord-Pas-de-Calais | 97 | 88 | 80 |
-| ›› ♦ Etablissement public foncier local du Pays basque | 3 | 7 | 7 |
-| ›› ♦ Etablissement public foncier local de l’Ain | 5 | 5 | 5 |
-| ›› ♦ Etablissement public foncier local de la Savoie | 3 | 3 | 4 |
-| ›› ♦ Etablissement public foncier local du Doubs | 4 | 4 | 4 |
-| ›› ♦ Etablissement public foncier du Val d’Oise | 13 | 13 | 20 |
-| ›› ♦ Etablissement public foncier local des Landes | 2 | 2 | 2 |
-| ›› ♦ Etablissement public foncier local de Perpignan-Méditerranée | 4 | 4 | 4 |
-| ›› ♦ Etablissement public foncier local du Grand Toulouse | 16 | 16 | 16 |
-| ›› ♦ Etablissement public foncier local du département de l’Oise | 7 | 7 | 7 |
-| ›› ♦ Etablissement public foncier de Poitou Charentes | 15 | 12 | 12 |
-| ›› ♦ Etablissement public foncier de Languedoc Roussillon | 19 | 19 | 32 |
-| ›› ♦ Etablissement public foncier de Bretagne | 22 | 22 | 22 |
-| ›› ♦ Etablissement public foncier de Vendée | 8 | 8 | 8 |
-| ›› ♦ Etablissement public foncier local du Bas Rhin | 3 | 3 | 3 |
-| ›› ♦ Etablissement public foncier local de Montauban | 0 | 0 | 0 |
-| ›› ♦ Etablissement public foncier local du Loiret | 2 | 2 | 2 |
-| ›› ♦ Etablissement public foncier local Béarn - Pyrénées | 1 | 1 | 2 |
-| ›› ♦ Etablissement public foncier local de Castre Mazamet | 0 | 0 | 0 |
-| ›› ♦ Etablissement public foncier local d’Agen | 0 | 0 | 0 |
-| ›› ♦ Etablissement public foncier local de Martinique | 3 | 4 | 4 |
-| ›› ♦ Etablissement public foncier local de Loire Atlantique | 0 | 0 | 0 |
-| ›› ♦ Etablissement public foncier local de Guadeloupe | 0 | 3 | 4 |
-| ›› ♦ Etablissement public foncier local de Mayenne | 0 | 0 | 0 |
+| ›› Etablissement public foncier de Normandie | 15 | 14 | 22 |
+| ›› Etablissement public d’aménagement en Guyane | 3 | 3 |  |
+| ›› Etablissement public foncier de l’Ouest Rhône-Alpes | 22 | 31 | 31 |
+| ›› Etablissement public foncier de Provence-Alpes-Côte d’Azur | 56 | 55 | 84 |
+| ›› Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 4 | 5 |
+| ›› Etablissement public foncier local du Dauphiné | 10 | 11 | 11 |
+| ›› Etablissement public foncier local de la Réunion | 14 | 14 | 14 |
+| ›› Etablissement public foncier local du département de la Haute-Savoie | 6 | 6 | 7 |
+| ›› Etablissement public foncier local des collectivités de Côte-d’Or | 4 | 4 | 4 |
+| ›› Etablissement public foncier de la région Ile-de-France | 82 | 119 | 125 |
+| ›› Etablissement public foncier des Hauts-de-Seine | 18 | 18 | 27 |
+| ›› Etablissement public foncier des Yvelines | 24 | 23 | 24 |
+| ›› Etablissement public foncier Nord-Pas-de-Calais | 97 | 88 | 80 |
+| ›› Etablissement public foncier local du Pays basque | 3 | 7 | 7 |
+| ›› Etablissement public foncier local de l’Ain | 5 | 5 | 5 |
+| ›› Etablissement public foncier local de la Savoie | 3 | 3 | 4 |
+| ›› Etablissement public foncier local du Doubs | 4 | 4 | 4 |
+| ›› Etablissement public foncier du Val d’Oise | 13 | 13 | 20 |
+| ›› Etablissement public foncier local des Landes | 2 | 2 | 2 |
+| ›› Etablissement public foncier local de Perpignan-Méditerranée | 4 | 4 | 4 |
+| ›› Etablissement public foncier local du Grand Toulouse | 16 | 16 | 16 |
+| ›› Etablissement public foncier local du département de l’Oise | 7 | 7 | 7 |
+| ›› Etablissement public foncier de Poitou Charentes | 15 | 12 | 12 |
+| ›› Etablissement public foncier de Languedoc Roussillon | 19 | 19 | 32 |
+| ›› Etablissement public foncier de Bretagne | 22 | 22 | 22 |
+| ›› Etablissement public foncier de Vendée | 8 | 8 | 8 |
+| ›› Etablissement public foncier local du Bas Rhin | 3 | 3 | 3 |
+| ›› Etablissement public foncier local de Montauban | 0 | 0 | 0 |
+| ›› Etablissement public foncier local du Loiret | 2 | 2 | 2 |
+| ›› Etablissement public foncier local Béarn - Pyrénées | 1 | 1 | 2 |
+| ›› Etablissement public foncier local de Castre Mazamet | 0 | 0 | 0 |
+| ›› Etablissement public foncier local d’Agen | 0 | 0 | 0 |
+| ›› Etablissement public foncier local de Martinique | 3 | 4 | 4 |
+| ›› Etablissement public foncier local de Loire Atlantique | 0 | 0 | 0 |
+| ›› Etablissement public foncier local de Guadeloupe | 0 | 3 | 4 |
+| ›› Etablissement public foncier local de Mayenne | 0 | 0 | 0 |
 | Textes législatifs : ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du code général des impôts; art. L321-1 et |  |  |  |
 | › L324-1 du code de l’urbanisme |  |  |  |
 | › Participation des employeurs à l’effort de construction (PEEC) Organisme bénéficiaire : ♦ Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation Textes législatifs : ♦ Art. L. 313-1 du code de la construction et de l’habitation | 1 493 | 1 512 | 1 540 |
@@ -5317,52 +5311,52 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | État |  |  |  |  |  |
 | Impôt net sur le revenu Loi garantissant l’avenir et la justice du système de retraites ♦ Impact en impôt sur le revenu de la loi garantissant l’avenir et la justice du système de retraites Mesures de la loi de finances rectificative pour 2014 (I) ♦ Création d’une réduction exceptionnelle d’impôt sur le revenu en faveur des ménages modestes. Disposition applicable au titre des revenus 2013. Impact brut ♦ Création d’une réduction exceptionnelle d’impôt sur le revenu en faveur des ménages modestes. Disposition applicable au titre des revenus 2013. Impact R&D Mesures de la loi de finances rectificative pour 2013 ♦ Prorogation d’un an du crédit d’impôt maître-restaurateur. Modification de l’article 244 quater Q du code général des impôts. ♦ Prolongation d’un an de la possibilité actuellement offerte aux adhérents des régimes PREFON et assimilés de déduire de leur revenu imposable un montant supplémentaire de cotisations correspondant aux rachats de droits antérieurs, et ce dans la limite de deux années de cotisations. Modification du c du 2 du I de l’article 163 quatervicies du code général des impôts. ♦ Prorogation d’un an de l’exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aides à finalité régionales. Modification de l’article 44 sexies du code général des impôts. ♦ Prorogation d’un an de l’exonération d’impôt sur les bénéfices dans les zones de revitalisation rurale. Modification de l’article 44 quindecies du code général des impôts. ♦ Prorogation de trois ans de la réduction d’impôt pour acquisitions forestières et certaines cotisations d’assurance. Exclusion des travaux et des contrats de gestion du champ de la réduction d’impôt. Dispositions applicables aux dépenses réalisées entre le 1er janvier 2014 et le 31 décembre 2017. Modification de l’article 199 decies H du code général des impôts. ♦ Création d’un crédit d’impôt pour dépenses de travaux forestiers et de contrats de gestion. Dispositions applicables aux dépenses réalisées entre le 1er janvier 2014 et le 31 décembre 2017. Création de l’article 220 quindecies du code général des impôts. ♦ Augmentation de l’obligation de distribution des SIIC. Les revenus issus des loyers doivent être distribués à hauteur de 95%, les plus-values à hauteur de 60% sur deux ans. Dispositions applicables aux exercices clos à compter du 31 décembre 2013. Modification du II de l’article 208 C du code général des impôts. ♦ Prorogation d’un an de l’exonération des bénéfices des entreprises situées dans un bassin d’emploi à redynamiser. Modification du 1er alinéa du I de l’article 44 duodecies du code général des impôts. Impôt net sur les sociétés Mesures de la loi de financement rectificative de la sécurité sociale pour 2014 ♦ Baisse des cotisations sociales des employeurs et des travailleurs indépendants - impact en IS ♦ Suppression à l’horizon 2017 de la contribution sociale de solidarité sur les sociétés (C3S) - impact en IS | 0 -992 -357 0 -15 0 0 0 0 0 0 0 0 | -300 0 0 -1 0 -4 -1 -2 -8 2 0 633 138 | -300 0 0 0 0 -8 -1 -2 -8 2 -1 2 300 500 | -300 0 0 0 0 -7 -1 -2 -8 2 -2 2 900 1 100 | -300 0 0 0 0 -5 -1 0 0 2 0 2 400 1 900 |
 | Mesures de la loi de finances rectificative pour 2014 (I) |  |  |  |  |  |
-| ♦ Prorogation d’un an de la contribution exceptionnelle à l’impôt sur les sociétés. | 0 | 2 018 | 400 | 0 | 0 |
+| Prorogation d’un an de la contribution exceptionnelle à l’impôt sur les sociétés. | 0 | 2 018 | 400 | 0 | 0 |
 | Modification de l’article 235 ter ZAA du code général des impôts |  |  |  |  |  |
 | › Mesures de la loi de finances rectificative pour 2013 |  |  |  |  |  |
-| › ♦ Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fonds professionnels de capital investissement ou de sociétés de capital-risque dont l’actif est constitué à hauteur d’un certain pourcentage de titres ou parts de PME innovantes. L’entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l’article 217 octies du code général des impôts | -8 | -30 | -60 | -90 | -120 |
-| › ♦ Prorogation d’un an de la provision spéciale prévue en faveur des entreprises de presse. Modification de l’article 39 bis A du code général des impôts. | 0 | -7 | 0 | 0 | 0 |
-| › ♦ Prorogation d’un an du crédit d’impôt maître-restaurateur. Modification de l’article 244 quater Q du code général des impôts. | 0 | -2 | 0 | 0 | 0 |
-| › ♦ Etendre à 72 mois le délai d’obtention de l’agrément définitif en matière de crédit d’impôt jeux vidéos. Dispositions applicables aux crédits d’impôt calculés au titre des exercices ouverts à compter du 1er janvier 2014. Modification des articles 220 x et 220 terdecies du code général des impôts. | 0 | -2 | -2 | -2 | -2 |
-| › ♦ Prise en compte dans les dépenses éligibles au crédit d’impôt jeux vidéos des | 0 | -1 | -1 | -1 | -1 |
-| › ♦ Ouverture aux jeux pour adultes, dits "AAA", du crédit d’impôt jeux vidéos. salaires des personnels indirectement employés à la création du jeu vidéo. Dispositions applicables à compter des exercices ouverts au 1er janvier 2014. Modification de l’article 220 terdecies du code général des impôts. | 0 | -3 | -3 | -3 | -3 |
+| › Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fonds professionnels de capital investissement ou de sociétés de capital-risque dont l’actif est constitué à hauteur d’un certain pourcentage de titres ou parts de PME innovantes. L’entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l’article 217 octies du code général des impôts | -8 | -30 | -60 | -90 | -120 |
+| › Prorogation d’un an de la provision spéciale prévue en faveur des entreprises de presse. Modification de l’article 39 bis A du code général des impôts. | 0 | -7 | 0 | 0 | 0 |
+| › Prorogation d’un an du crédit d’impôt maître-restaurateur. Modification de l’article 244 quater Q du code général des impôts. | 0 | -2 | 0 | 0 | 0 |
+| › Etendre à 72 mois le délai d’obtention de l’agrément définitif en matière de crédit d’impôt jeux vidéos. Dispositions applicables aux crédits d’impôt calculés au titre des exercices ouverts à compter du 1er janvier 2014. Modification des articles 220 x et 220 terdecies du code général des impôts. | 0 | -2 | -2 | -2 | -2 |
+| › Prise en compte dans les dépenses éligibles au crédit d’impôt jeux vidéos des | 0 | -1 | -1 | -1 | -1 |
+| › Ouverture aux jeux pour adultes, dits "AAA", du crédit d’impôt jeux vidéos. salaires des personnels indirectement employés à la création du jeu vidéo. Dispositions applicables à compter des exercices ouverts au 1er janvier 2014. Modification de l’article 220 terdecies du code général des impôts. | 0 | -3 | -3 | -3 | -3 |
 | › Dispositions applicables à compter des exercices ouverts à compter du 1er janvier 2014. Modification du III de l’article 220 terdecies du code général des impôts. |  |  |  |  |  |
-| › ♦ Prorogation d’un an de l’exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aides à finalité régionales. Modification de l’article 44 sexies du code général des impôts. | 0 | -4 | -9 | -8 | -5 |
-| › ♦ Prorogation d’un an de l’exonération des bénéfices réalisés au cours des 24 | 0 | -1 | -5 | 0 | 0 |
-| › ♦ Prorogation d’un an de l’exonération d’impôt sur les bénéfices dans les zones mois suivant leur création par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté. Modification de l’article 44 septies du code général des impôts. | 0 | -2 | -2 | -2 | -2 |
+| › Prorogation d’un an de l’exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aides à finalité régionales. Modification de l’article 44 sexies du code général des impôts. | 0 | -4 | -9 | -8 | -5 |
+| › Prorogation d’un an de l’exonération des bénéfices réalisés au cours des 24 | 0 | -1 | -5 | 0 | 0 |
+| › Prorogation d’un an de l’exonération d’impôt sur les bénéfices dans les zones mois suivant leur création par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté. Modification de l’article 44 septies du code général des impôts. | 0 | -2 | -2 | -2 | -2 |
 | › de revitalisation rurale. Modification de l’article 44 quindecies du code général des impôts. |  |  |  |  |  |
-| › ♦ Réactivation de la majoration du taux d’amortissement dégressif pour certains matériels des entreprises de première transformation du bois acquis ou fabriqués entre le 13 novembre 2013 et le 31 décembre 2016. Modification de l’article 39 AA quater du code général des impôts. | 0 | -1 | -2 | -3 | -2 |
-| › ♦ Augmentation de l’obligation de distribution des SIIC. Les revenus issus des | 0 | 14 | 22 | 22 | 22 |
-| › ♦ Majoration du taux du crédit d’impôt pour dépenses de production d’oeuvres loyers doivent être distribués à hauteur de 95%, les plus-values à hauteur de 60% sur deux ans. Dispositions applicables aux exercices clos à compter du 31 décembre 2013. Modification du II de l’article 208 C du code général des impôts. | 0 | -7 | -7 | -7 | -7 |
+| › Réactivation de la majoration du taux d’amortissement dégressif pour certains matériels des entreprises de première transformation du bois acquis ou fabriqués entre le 13 novembre 2013 et le 31 décembre 2016. Modification de l’article 39 AA quater du code général des impôts. | 0 | -1 | -2 | -3 | -2 |
+| › Augmentation de l’obligation de distribution des SIIC. Les revenus issus des | 0 | 14 | 22 | 22 | 22 |
+| › Majoration du taux du crédit d’impôt pour dépenses de production d’oeuvres loyers doivent être distribués à hauteur de 95%, les plus-values à hauteur de 60% sur deux ans. Dispositions applicables aux exercices clos à compter du 31 décembre 2013. Modification du II de l’article 208 C du code général des impôts. | 0 | -7 | -7 | -7 | -7 |
 | › cinématographiques à 30 % pour les oeuvres cinématographiques dont le budget de production est inférieur à 4 millions d’euros. Dispositions applicables à compter des exercices ouverts à compter du 1er janvier 2014. Modification du 1 du III de l’article 220 sexies du code général des impôts. |  |  |  |  |  |
-| › ♦ Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fonds professionnels de capital investissement ou de sociétés de capital-risque dont l’actif est constitué à hauteur d’un certain pourcentage de titres ou parts de PME innovantes. L’entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l’article 217 octies du code général des impôts | -2 | -10 | -20 | -30 | -40 |
-| › ♦ Prorogation d’un an de l’exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense. Modification de l’article 44 terdecies du code général des impôts. | 0 | 0 | -1 | -1 | -1 |
-| › ♦ Prorogation d’un an de l’exonération des bénéfices des entreprises situées dans un bassin d’emploi à redynamiser. Modification du 1er alinéa du I de l’article 44 duodecies du code général des impôts. | 0 | 0 | -2 | -4 | 0 |
+| › Amortissement sur 5 ans des sommes versées pour la souscription en numéraire au capital de PME innovantes ou pour la souscription en numéraire de parts ou actions de fonds communs de placement à risques, de fonds professionnels de capital investissement ou de sociétés de capital-risque dont l’actif est constitué à hauteur d’un certain pourcentage de titres ou parts de PME innovantes. L’entreprise ne doit pas détenir plus de 20% du capital ou des droits de vote de la PME innovante dans laquelle elle investit. Création de l’article 217 octies du code général des impôts | -2 | -10 | -20 | -30 | -40 |
+| › Prorogation d’un an de l’exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense. Modification de l’article 44 terdecies du code général des impôts. | 0 | 0 | -1 | -1 | -1 |
+| › Prorogation d’un an de l’exonération des bénéfices des entreprises situées dans un bassin d’emploi à redynamiser. Modification du 1er alinéa du I de l’article 44 duodecies du code général des impôts. | 0 | 0 | -2 | -4 | 0 |
 | › Taxe nette sur la valeur ajoutée |  |  |  |  |  |
 | › Mesures de la loi de finances rectificative pour 2013 |  |  |  |  |  |
-| › ♦ Maintien du bénéfice du taux de TVA de 7 % pour les travaux de rénovation | -273 | 0 | 0 | 0 | 0 |
-| › ♦ Relèvement du taux des prélèvements sur les paris hippiques. des logements, autres que de rénovation énergétique, ayant fait l’objet d’un acompte de 30 % avant le 1er janvier 2014 et d’un solde encaissé avant le 15 mars 2014 | 6 | 6 | 6 | 6 | 6 |
+| › Maintien du bénéfice du taux de TVA de 7 % pour les travaux de rénovation | -273 | 0 | 0 | 0 | 0 |
+| › Relèvement du taux des prélèvements sur les paris hippiques. des logements, autres que de rénovation énergétique, ayant fait l’objet d’un acompte de 30 % avant le 1er janvier 2014 et d’un solde encaissé avant le 15 mars 2014 | 6 | 6 | 6 | 6 | 6 |
 | › Autres impôts directs et taxes assimilées |  |  |  |  |  |
 | › Mesures de la loi de finances rectificative pour 2014 (I) |  |  |  |  |  |
-| › ♦ Exonération de taxe d’habitation pour les personnes de condition modeste | -31 | 0 | 0 | 0 | 0 |
-| › ♦ Exonération de taxe d’habitation pour les personnes de condition modeste âgées de plus de 60 ans ou veuves ayant bénéficié au titre de 2013 d’une exonération de la taxe d’habitation âgées de plus de 60 ans ou veuves ayant bénéficié au titre de 2013 d’une exonération de la taxe d’habitation | 57 | 0 | 0 | 0 | 0 |
+| › Exonération de taxe d’habitation pour les personnes de condition modeste | -31 | 0 | 0 | 0 | 0 |
+| › Exonération de taxe d’habitation pour les personnes de condition modeste âgées de plus de 60 ans ou veuves ayant bénéficié au titre de 2013 d’une exonération de la taxe d’habitation âgées de plus de 60 ans ou veuves ayant bénéficié au titre de 2013 d’une exonération de la taxe d’habitation | 57 | 0 | 0 | 0 | 0 |
 | › Mesures de la loi de finances rectificative pour 2013 |  |  |  |  |  |
-| › ♦ Application d’un abattement supplémentaire de 20% au titre du prélèvement | 3 | 6 | 6 | 6 | 6 |
+| › Application d’un abattement supplémentaire de 20% au titre du prélèvement | 3 | 6 | 6 | 6 | 6 |
 | › sui generis prévu à l’article 990 I du code général des impôts sur les sommes inscrites sur les nouveaux contrats d’assurance-vie mono-supports libellés en unités de compte portant des investissements dans certains secteurs déterminés jugés particulièrement utiles au développement de l’économie du pays. Modification des seuils et taux de la tranche marginale (31,25% au lieu de 25%) du même prélèvement. Dispositions applicables aux contrats dénoués par décès intervenus à compter du 1er janvier 2014. |  |  |  |  |  |
-| › ♦ Création d’un prélèvement ad hoc de 0,32% sur les sommes transférées, au moment de leur transfert, vers les contrats ou supports permettant un meilleur financement de l’économie mais pour lesquels le prélèvement des prélèvements sociaux au couru est impossible. | 16 | 32 | 32 | 32 | 32 |
-| › ♦ Abaisser à 700 000 euros le seuil de la tranche marginale de la taxe sui generis prévue à l’article 990 I du code général des impôts. | 2 | 5 | 5 | 5 | 5 |
-| › ♦ Report de six mois de l’entrée en vigueur du nouveau barème du prélèvement sui generis prévu à l’article 990 I du code général des impôts. Entrée en vigueur au 1er juillet 2014. | -2 | 0 | 0 | 0 | 0 |
-| › ♦ Harmonisation des modalités déclaratives de la TICGN, de la TICC et de la | -63 | -13 | -16 | 0 | 0 |
+| › Création d’un prélèvement ad hoc de 0,32% sur les sommes transférées, au moment de leur transfert, vers les contrats ou supports permettant un meilleur financement de l’économie mais pour lesquels le prélèvement des prélèvements sociaux au couru est impossible. | 16 | 32 | 32 | 32 | 32 |
+| › Abaisser à 700 000 euros le seuil de la tranche marginale de la taxe sui generis prévue à l’article 990 I du code général des impôts. | 2 | 5 | 5 | 5 | 5 |
+| › Report de six mois de l’entrée en vigueur du nouveau barème du prélèvement sui generis prévu à l’article 990 I du code général des impôts. Entrée en vigueur au 1er juillet 2014. | -2 | 0 | 0 | 0 | 0 |
+| › Harmonisation des modalités déclaratives de la TICGN, de la TICC et de la | -63 | -13 | -16 | 0 | 0 |
 | › TICFE. Fréquence trimestrielle et non plus mensuelle du dépôt des déclarations et de leur paiement. Modification des articles 266 quinquies, 266 quinquies B et 266 quinquies C du code des douanes. |  |  |  |  |  |
-| › ♦ Augmentation de l’obligation de distribution des SIIC. Les revenus issus des loyers doivent être distribués à hauteur de 95%, les plus-values à hauteur de 60% sur deux ans. Dispositions applicables aux exercices clos à compter du 31 décembre 2013. Modification du II de l’article 208 C du code général des impôts. | 12 | 18 | 18 | 18 | 18 |
-| › ♦ Modification de la redevance pour les contrôles liés à la circulation | 0 | 1 | 1 | 1 | 1 |
-| › ♦ Ecrêtement à 500 € de la contribution foncière des entreprises au titre de 2013 intracommunautaire et à l’exportation dans le domaine phytosanitaire | -100 | 0 | 0 | 0 | 0 |
-| › ♦ Relèvement du taux du prélèvement sur le produit brut des paris hippiques. Le des entreprises relevant du régime micro ou spécial BNC et dont le chiffre d’affaires est inférieur à 10 000 €. | 76 | 76 | 76 | 76 | 76 |
+| › Augmentation de l’obligation de distribution des SIIC. Les revenus issus des loyers doivent être distribués à hauteur de 95%, les plus-values à hauteur de 60% sur deux ans. Dispositions applicables aux exercices clos à compter du 31 décembre 2013. Modification du II de l’article 208 C du code général des impôts. | 12 | 18 | 18 | 18 | 18 |
+| › Modification de la redevance pour les contrôles liés à la circulation | 0 | 1 | 1 | 1 | 1 |
+| › Ecrêtement à 500 € de la contribution foncière des entreprises au titre de 2013 intracommunautaire et à l’exportation dans le domaine phytosanitaire | -100 | 0 | 0 | 0 | 0 |
+| › Relèvement du taux du prélèvement sur le produit brut des paris hippiques. Le des entreprises relevant du régime micro ou spécial BNC et dont le chiffre d’affaires est inférieur à 10 000 €. | 76 | 76 | 76 | 76 | 76 |
 | › taux est fixé par décret entre 4,6% et 5,7%. Modification de l’article 302 bis ZG du code général des impôts. |  |  |  |  |  |
-| › ♦ Adaptation au droit de l’environnement de la taxe générale sur les activités polluantes sur les déchets | -21 | -21 | -21 | -21 | -21 |
-| › ♦ Pérennisation de l’exonération des SIIC de la contribution additionnelle à l’impôt sur les sociétés de 3 % au titre des montants distribués. Dispositions applicables aux sommes mises en paiement à compter du 1er janvier 2014. Modification du 3° du I de l’article 235 ter ZCA du code général des impôts. | -48 | -48 | -48 | -48 | -48 |
-| › ♦ Prorogation d’un an du crédit d’impôt pour les micro-entreprises implantées en zone de restructuration de la défense. Modification du 3 ter de l’article 42 de la loi n°95-115. | 0 | 0 | -1 | -1 | 0 |
-| › ♦ Création de taux de TGAP spécifiques pour les installations de stockage situées en Guyane et à Mayotte jusqu’en 2018 | -4 | -4 | -4 | -4 | -4 |
+| › Adaptation au droit de l’environnement de la taxe générale sur les activités polluantes sur les déchets | -21 | -21 | -21 | -21 | -21 |
+| › Pérennisation de l’exonération des SIIC de la contribution additionnelle à l’impôt sur les sociétés de 3 % au titre des montants distribués. Dispositions applicables aux sommes mises en paiement à compter du 1er janvier 2014. Modification du 3° du I de l’article 235 ter ZCA du code général des impôts. | -48 | -48 | -48 | -48 | -48 |
+| › Prorogation d’un an du crédit d’impôt pour les micro-entreprises implantées en zone de restructuration de la défense. Modification du 3 ter de l’article 42 de la loi n°95-115. | 0 | 0 | -1 | -1 | 0 |
+| › Création de taux de TGAP spécifiques pour les installations de stockage situées en Guyane et à Mayotte jusqu’en 2018 | -4 | -4 | -4 | -4 | -4 |
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -5381,15 +5375,15 @@ L'article 66 de la loi de finances pour 1976 prévoit que les résultats du cont
 
 Comme les années précédentes, le bilan de l'action menée par les services en 2013 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement :
 
-♦ des résultats des opérations de contrôle ;
+- des résultats des opérations de contrôle ;
 
-♦ du recouvrement des impositions émises ;
+- du recouvrement des impositions émises ;
 
-♦ des poursuites pénales ;
+- des poursuites pénales ;
 
-♦ des plaintes pour escroquerie fiscale ;
+- des plaintes pour escroquerie fiscale ;
 
-♦ des procédures d’opposition à fonction.
+- des procédures d’opposition à fonction.
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
@@ -5400,9 +5394,9 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 
 Il est précisé que :
 
-♦ les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
+- les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
 
-♦ les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
+- les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
 ##### 1. RÉSULTATS DU CONTRÔLE FISCAL
 
@@ -5429,17 +5423,17 @@ Enfin, au-delà des nouvelles mesures législatives adoptées en 2013, les moyen
 
 ##### 2. LE CONTRÔLE EXTERNE
 
-♦ Une présence sur place stable maintenue
+- Une présence sur place stable maintenue
 
 En 2013, la présence en contrôle externe est en légère augmentation : 52 378 opérations réalisées contre 52 337 l’année précédente, dans un contexte où la durée des procédures est allongée par le recours croissant des contribuables à la faculté de prorogation du délai de réponse, ouverte depuis le 1er janvier 2008.
 
-♦ La poursuite de la lutte contre les fraudes les plus graves
+- La poursuite de la lutte contre les fraudes les plus graves
 
 Cette action se traduit par un taux d’opérations répressives, portant sur des fraudes significatives, qui atteint 31,4 % en 2013, identique à celui de 2012, pour un objectif fixé à 29 %.
 
 Cette stabilité des résultats à un niveau élevé montre l’efficacité de l’organisation et des méthodes de travail de la mission de contrôle fiscal dans la détection et le traitement des circuits frauduleux et confirme la consolidation du positionnement des services de recherche à l’origine de 58,5 % de ces affaires.
 
-♦ Une orientation vers les enjeux budgétaires les plus importants
+- Une orientation vers les enjeux budgétaires les plus importants
 
 Les droits nets rappelés sont en retrait et atteignent 8,47 milliards d’euros (auxquels s’ajoutent 3,13 milliards de pénalités) en 2013 contre 9,08 milliards d’euros (auxquels s’ajoutent 3,24 milliards de pénalités) en 2012.
 
@@ -5502,7 +5496,7 @@ Le tableau suivant présente la répartition des rectifications en fonction de l
 <!-- p. 197 -->
 <!-- entete-page: PLF 2015 Résultats du contrôle fiscal Voies et Moyens I 197 -->
 
-♦ Des délais de contrôle en diminution
+- Des délais de contrôle en diminution
 
 L’amélioration des relations avec les contribuables vérifiés est complémentaire à la lutte contre les comportements les plus frauduleux. Elle constitue l’un des axes majeurs de la mission de contrôle fiscal.
 
@@ -5520,7 +5514,7 @@ Par ailleurs, le recours à la procédure de régularisation offerte depuis 2005
 
 A l’instar du contrôle fiscal externe, le contrôle sur pièces (CSP) évolue vers une démarche davantage fondée sur l’initiative et la sélectivité des dossiers à contrôler à partir d’une analyse des zones d’enjeux et de risques pour assurer une couverture harmonieuse et équilibrée du tissu fiscal. L'objectif est de mieux détecter les dossiers frauduleux présentant des enjeux importants en vue notamment de la programmation du contrôle fiscal externe, tout en continuant le cas échéant à rectifier rapidement du bureau les situations qui le permettent.
 
-♦ CSP des professionnels
+- CSP des professionnels
 
 Pour les impôts professionnels, l’objectif est de combiner l’amélioration de l’assiette de l’impôt avant contrôle, la couverture du tissu fiscal et le recentrage sur les enjeux importants.
 
@@ -5534,7 +5528,7 @@ La part des droits issus du contrôle de la liquidation de l’impôt automatiqu
 
 En matière de taxes sur le chiffre d’affaires, le nombre de dossiers redressés continue en 2013 de décroître, même si cette baisse ralentit (-1,7 %), tandis que les droits rappelés progressent (4,3 %).
 
-♦ CSP des particuliers
+- CSP des particuliers
 
 En impôt sur le revenu, les résultats de l’année 2013 se caractérisent par une augmentation des droits rappelés et des pénalités (7 %), ainsi que du nombre de dossiers contrôlés (4 %).
 
@@ -5715,22 +5709,22 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2010-2011
 
 Au cours de l'année 2013, le taux de recouvrement brut sur les émissions des années 2010 et 2011 a augmenté par rapport à l'année 2012 (émissions des années 2009 et 2010) :
 
-♦ de 8,94 points pour l'impôt sur le revenu et les émissions des prélèvements sociaux (63,29 % contre 54,35 %) ;
+- de 8,94 points pour l'impôt sur le revenu et les émissions des prélèvements sociaux (63,29 % contre 54,35 %) ;
 
-♦ de 3,06 points pour les autres impôts d’État (87,00 % contre 83,94 %) ;
+- de 3,06 points pour les autres impôts d’État (87,00 % contre 83,94 %) ;
 
 <!-- p. 202 -->
 <!-- entete-page: 202 Résultats du contrôle fiscal Voies et Moyens I PLF 2015 -->
 
-♦ de 8,89 points globalement (63,50 % contre 54,61 %).
+- de 8,89 points globalement (63,50 % contre 54,61 %).
 
 Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à l’année 2012 :
 
-♦ de 7,42 points pour l’impôt sur le revenu et les prélèvements sociaux (77,35 % contre 69,93 %) ;
+- de 7,42 points pour l’impôt sur le revenu et les prélèvements sociaux (77,35 % contre 69,93 %) ;
 
-♦ de 2,28 points pour les autres impôts d’État (92,77 % contre 90,49 %) ;
+- de 2,28 points pour les autres impôts d’État (92,77 % contre 90,49 %) ;
 
-♦ de 7,37 points globalement (77,51 % contre 70,14 %).
+- de 7,37 points globalement (77,51 % contre 70,14 %).
 
 Le montant des paiements effectifs au 31 décembre 2013 progresse de 66 M€ par rapport à celui observé au 31 décembre 2012.
 
@@ -5773,7 +5767,7 @@ Pour les autres impôts d’État, le poids des restes à recouvrer dans les ém
 
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2012 ET 2013.
 
-♦ Les émissions de 2012 Impôt sur le revenu et prélèvements sociaux
+- Les émissions de 2012 Impôt sur le revenu et prélèvements sociaux
 
 <!-- tableau id=p203-t180 pages=203 -->
 Autres impôts d’État Total

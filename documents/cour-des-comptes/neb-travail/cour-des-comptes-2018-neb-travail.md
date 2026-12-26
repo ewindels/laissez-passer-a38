@@ -64,11 +64,9 @@ Le périmètre budgétaire de la mission a connu une évolution importante, int�
 
 Contrairement à 2017, aucune reprogrammation de crédits n’a été nécessaire en cours d’exercice pour faire face à des sous-budgétisations initiales. Les marges de manœuvre ont été trouvées via les mécanismes d’auto-assurance, au sein de chaque programme (redéploiement de crédits) et entre programmes, sans recours à la réserve de précaution. Deux facteurs ont concouru au respect des ouvertures de crédits initiales :
 
-• l’abaissement à 3 % du taux de mise en réserve initiale (reconduction
+- l’abaissement à 3 % du taux de mise en réserve initiale (reconduction d’un taux à 0,5 % pour les crédits du titre 2) par la LPFP 2018-2022 ;
 
-d’un taux à 0,5 % pour les crédits du titre 2) par la LPFP 2018-2022 ;
-
-• les sous-réalisations, principalement sur les contrats aidés (- 262 M€ de
+- les sous-réalisations, principalement sur les contrats aidés (- 262 M€ de
 
 CP sur le programme 102), la prime à l’embauche en TPE-PME (- 344 M€ de CP sur le programme 103) et le plan d’investissement dans les compétences (PIC)2, tant sur la garantie jeunes (- 39 M€ de CP sur le programme 102) que les actions de formations (- 37 M€ de CP sur le programme 103).
 
@@ -83,13 +81,9 @@ Alors que les contrats aidés avaient été sous-budgétés en 2017, les niveaux
 
 À l’inverse, le programme 103 a été marqué par deux difficultés de pilotage :
 
-• la première, récurrente, au titre de la couverture des besoins structurels
+- la première, récurrente, au titre de la couverture des besoins structurels de trésorerie de l’Afpa, ce qui a nécessité de verser 141 M€ de subventions exceptionnelles en complément de la subvention pour charges de service public (110 M€ en AE et en CP dans la LFI). La Cour réitère ses observations quant aux risques que la situation financière de l’Afpa fait peser sur le budget de l’État ;
 
-de trésorerie de l’Afpa, ce qui a nécessité de verser 141 M€ de subventions exceptionnelles en complément de la subvention pour charges de service public (110 M€ en AE et en CP dans la LFI). La Cour réitère ses observations quant aux risques que la situation financière de l’Afpa fait peser sur le budget de l’État ;
-
-• la seconde sur les compensations d’exonérations de charges sociales, qui
-
-s’est traduite par un besoin de financement complémentaire de l’ordre de 188 M€ en AE et en CP sur les dispositifs TEPA6, ACCRE7 et les contrats d’alternants8. Le poids des compensations d’exonérations de charges sociales dans le programme 103 (4 537 M€ en 2018) s’est accru, passant d’une année sur l’autre de 57 % à 68 % des CP exécutés. Or, l’exercice 2018 a confirmé les observations faites en 2017 par la Cour quant à l’absence de véritable justification au premier euro, en prévision comme en exécution, dans le cadre des documents budgétaires élaborés par les responsables de programme.
+- la seconde sur les compensations d’exonérations de charges sociales, qui s’est traduite par un besoin de financement complémentaire de l’ordre de 188 M€ en AE et en CP sur les dispositifs TEPA6, ACCRE7 et les contrats d’alternants8. Le poids des compensations d’exonérations de charges sociales dans le programme 103 (4 537 M€ en 2018) s’est accru, passant d’une année sur l’autre de 57 % à 68 % des CP exécutés. Or, l’exercice 2018 a confirmé les observations faites en 2017 par la Cour quant à l’absence de véritable justification au premier euro, en prévision comme en exécution, dans le cadre des documents budgétaires élaborés par les responsables de programme.
 
 [^3]: 3 Créé par la circulaire du 11 janvier 2018, le fonds d’inclusion dans l’emploi regroupe les crédits relatifs aux parcours emploi compétences (PEC) et à l’insertion par l’activité économique (IAE). 4 Agence nationale pour la formation professionnelle des adultes 5 Aide aux chômeurs créateurs ou repreneurs d’entreprise 6 Dispositif d’exonération des cotisations sociales patronales au titre des rémunérations relatives aux heures supplémentaires. 7 Dispositif d’exonération de cotisations sociales destiné à soutenir la création ou la reprise d’entreprises par des demandeurs d’emploi. 8 Exonérations de cotisations sociales sur les contrats d’apprentissage et de professionnalisation.
 
@@ -198,15 +192,13 @@ Introduction ...................................................................
 
 La mission Travail et emploi comprend quatre programmes, pour un total de crédits ouverts en loi de finances initiale (LFI) pour 2018 de 13 872 M€ en AE et 15 362 M€ en CP :
 
-• le programme 102 Accès et retour à l’emploi (7 154 M€ en AE et
+- le programme 102 Accès et retour à l’emploi (7 154 M€ en AE et
 
 7 833 M€ en CP en LFI 2018) regroupe surtout le financement des contrats aidés, l’allocation de solidarité spécifique (ASS), la subvention pour charge de service public (SCSP) versée à Pôle emploi, le soutien de l’État à l’insertion par l’activité économique et la garantie jeunes (mesures d’accompagnement et allocations), qui est un des dispositifs financés par le PIC.
 
 La principale dépense fiscale rattachée au programme est celle relative à l’exonération de charges sociales des associations intermédiaires10 conventionnées avec l’État, pour un coût total estimé à 89 M€ en 2018
 
-• le programme 103 Accompagnement des mutations économiques et
-
-développement de l’emploi (5 876 M€ en AE et 6 758 M€ en CP) finance à titre principal :
+- le programme 103 Accompagnement des mutations économiques et développement de l’emploi (5 876 M€ en AE et 6 758 M€ en CP) finance à titre principal :
 
 - les mesures temporaires adoptées en 2016 dans le cadre du plan d’urgence pour l’emploi (prime à l’embauche en TPE-PME et plan « 500 000 formations », qui a fait l’objet d’une prolongation en 2017 pour un volume de 180 000 formations supplémentaires) ;
 
@@ -227,17 +219,13 @@ Douze dépenses fiscales sont rattachées à ce programme pour un coût total es
 
 La déléguée générale à l’emploi et à la formation professionnelle (DGEFP) est la responsable des programmes 102 et 103, qui portent près de 95 % des crédits de la mission.
 
-• le programme 111 Amélioration de la qualité de l’emploi et des relations
-
-de travail (155 M€ en AE et 87 M€ en CP) vise à améliorer les conditions d’emploi et de travail, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit (contrôles de l’inspection du travail, notamment), ainsi que le dialogue social et la démocratie sociale.
+- le programme 111 Amélioration de la qualité de l’emploi et des relations de travail (155 M€ en AE et 87 M€ en CP) vise à améliorer les conditions d’emploi et de travail, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit (contrôles de l’inspection du travail, notamment), ainsi que le dialogue social et la démocratie sociale.
 
 Sept dépenses fiscales sont rattachées à ce programme pour un coût estimé à 1 679 M€ en 2018 au titre notamment du taux réduit de taxe sur la valeur ajoutée (TVA) dont bénéficie le secteur de la restauration collective.
 
 Le responsable du programme 111 est le directeur général du travail (DGT).
 
-• le programme 155 « Conception, gestion et évaluation des politiques
-
-publiques de l’emploi et du travail » (687 M€ en AE et 683 M€ en CP) est le programme-support de la mission.
+- le programme 155 « Conception, gestion et évaluation des politiques publiques de l’emploi et du travail » (687 M€ en AE et 683 M€ en CP) est le programme-support de la mission.
 
 La responsable de programme est la directrice des finances, des achats et des services (DFAS) au sein du secrétariat général des ministères chargés des affaires sociales (SGMAS).
 
@@ -258,13 +246,9 @@ Les dépenses exécutées en 2018 sur la mission s’élèvent à 13 953 M€ en
 
 Dans son avis rendu le 9 février 2018, le contrôleur budgétaire et comptable ministériel (CBCM) identifie des risques ponctuels dans la programmation des crédits de la mission :
 
-• principalement en AE (100 M€) sur le programme 102 (emplois aidés et
+- principalement en AE (100 M€) sur le programme 102 (emplois aidés et insertion par l’activité économique) au sein du fonds d’inclusion dans l’emploi (FIE)12 ;
 
-insertion par l’activité économique) au sein du fonds d’inclusion dans l’emploi (FIE)12 ;
-
-• en AE et en CP sur le programme 103 au titre des exonérations de
-
-cotisations sociales relatives au dispositif ACCRE (92 M€), compte tenu des difficultés de prévision au moment de l’élaboration du projet de loi de finances. En outre et sans être en mesure d’évaluer le risque de dépassement budgétaire associé, le CBCM souligne qu’il n’existe pas de marge de manœuvre pour faire face à un éventuel besoin supplémentaire au titre de l’Afpa. Les besoins de financement en CP liés au plan « 500 000 formations » (90 M€) et au plan d’investissement dans les compétences (250 M€) devaient être couverts respectivement par des reports de CP et par le rattachement d’un fonds de concours en provenance du Fonds paritaire de sécurisation des parcours professionnels (FPSPP). Sur ce point, le CBCM précise qu’il est « important pour l’équilibre du programme de ne pas lancer les opérations financées par le fonds de concours […] sans avoir effectivement rattaché celui-ci au programme ».
+- en AE et en CP sur le programme 103 au titre des exonérations de cotisations sociales relatives au dispositif ACCRE (92 M€), compte tenu des difficultés de prévision au moment de l’élaboration du projet de loi de finances. En outre et sans être en mesure d’évaluer le risque de dépassement budgétaire associé, le CBCM souligne qu’il n’existe pas de marge de manœuvre pour faire face à un éventuel besoin supplémentaire au titre de l’Afpa. Les besoins de financement en CP liés au plan « 500 000 formations » (90 M€) et au plan d’investissement dans les compétences (250 M€) devaient être couverts respectivement par des reports de CP et par le rattachement d’un fonds de concours en provenance du Fonds paritaire de sécurisation des parcours professionnels (FPSPP). Sur ce point, le CBCM précise qu’il est « important pour l’équilibre du programme de ne pas lancer les opérations financées par le fonds de concours […] sans avoir effectivement rattaché celui-ci au programme ».
 
 Les sous-budgétisations identifiées par la Cour en juin 2017 dans le cadre de son audit des finances publiques portaient principalement sur deux dispositifs :
 
@@ -273,13 +257,9 @@ Les sous-budgétisations identifiées par la Cour en juin 2017 dans le cadre de 
 <!-- p. 15 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
-• les contrats aidés, avec un dépassement de 301 M€ à fin 2017 par rapport
+- les contrats aidés, avec un dépassement de 301 M€ à fin 2017 par rapport aux ouvertures de crédits initiales. La diminution de 40 % des CP ouverts dans la LFI 2018 au titre des contrats aidés s’explique par la redéfinition plus restrictive du dispositif, renommé Parcours emploi compétence (PEC) : limitation du périmètre des employeurs éligibles au seul secteur non marchand et réduction du taux de prise en charge par l’État à 50 % du SMIC brut (contre un taux moyen de cofinancement de 68 % en 2017)
 
-aux ouvertures de crédits initiales. La diminution de 40 % des CP ouverts dans la LFI 2018 au titre des contrats aidés s’explique par la redéfinition plus restrictive du dispositif, renommé Parcours emploi compétence (PEC) : limitation du périmètre des employeurs éligibles au seul secteur non marchand et réduction du taux de prise en charge par l’État à 50 % du SMIC brut (contre un taux moyen de cofinancement de 68 % en 2017)
-
-• le plan « 500 000 formations », lancé en 2016 et prolongé en 2017 pour
-
-un volume supplémentaire de 180 000 formations, avait nécessité un complément de crédits (+ 494 M€) deux fois et demi supérieur à la prévision initiale en LFI 2017 (196 M€). Le niveau d’ouverture de crédits en LFI 2018 (225 M€) a été plus cohérente avec le niveau d’exécution constaté en fin d’exercice (255 M€).
+- le plan « 500 000 formations », lancé en 2016 et prolongé en 2017 pour un volume supplémentaire de 180 000 formations, avait nécessité un complément de crédits (+ 494 M€) deux fois et demi supérieur à la prévision initiale en LFI 2017 (196 M€). Le niveau d’ouverture de crédits en LFI 2018 (225 M€) a été plus cohérente avec le niveau d’exécution constaté en fin d’exercice (255 M€).
 
 #### 1.1.1 Les crédits de paiement (CP)
 
@@ -289,17 +269,13 @@ La LFI 2018 s’inscrit en légère baisse de 96 M€ par rapport à la LFI 2017
 
 Le périmètre de budgétisation de la LFI 2018 a augmenté sur trois programmes de la mission :
 
-• 1 116 M€ sur le programme 102, du fait de la substitution de l’État au
+- 1 116 M€ sur le programme 102, du fait de la substitution de l’État au
 
 Fonds de solidarité dans le versement de l’allocation de solidarité spécifique (ASS). Le fonds, liquidé le 31 décembre 2017, était financé à titre principal par la cotisation exceptionnelle de solidarité (CES), elle-même supprimée par la LFI 2018, et une subvention d’équilibre budgétée sur le programme 102 (1 333 M€ en LFI 2017). Depuis la LFI 2018, le programme 102 intègre la totalité des crédits nécessaires au versement de l’ASS (2 449 M€) ;
 
-• 160 M€ sur le programme 103 correspondant au rebasage sur douze mois
+- 160 M€ sur le programme 103 correspondant au rebasage sur douze mois des compensations budgétaires d’exonérations de cotisations sociales (ACCRE, services d’aide à domicile)13 ;
 
-des compensations budgétaires d’exonérations de cotisations sociales (ACCRE, services d’aide à domicile)13 ;
-
-• 7,8 M€ sur le programme 111 afin de prendre en charge le dispositif du
-
-défenseur syndical.
+- 7,8 M€ sur le programme 111 afin de prendre en charge le dispositif du défenseur syndical.
 
 [^13]: 13 Etablies sur la base d’une comptabilité de caisse, les compensations versées par l’État aux organismes de sécurité sociale avaient été calculées sur onze mois en 2017, première année de leur budgétisation sur le programme 103.
 
@@ -308,15 +284,11 @@ défenseur syndical.
 
 En sens inverse, la mutualisation des crédits de fonctionnement sous l’égide du secrétariat général des ministères sociaux s’est traduite par de nouveaux transferts depuis le programme 155 vers :
 
-• le programme 124 (36,8 M€) « Conduite et soutien des politiques
+- le programme 124 (36,8 M€) « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (mission Solidarité, insertion et égalité des chances), afin de pérenniser le transfert de crédits opéré chaque année depuis 2014 en gestion ;
 
-sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (mission Solidarité, insertion et égalité des chances), afin de pérenniser le transfert de crédits opéré chaque année depuis 2014 en gestion ;
+- le programme 333 (0,6 M€) « Moyens mutualisés des administrations déconcentrées » (mission « Direction de l’action du Gouvernement) au titre des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (Direccte) ;
 
-• le programme 333 (0,6 M€) « Moyens mutualisés des administrations
-
-déconcentrées » (mission « Direction de l’action du Gouvernement) au titre des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (Direccte) ;
-
-• le programme 129 (0,3 M€) « Coordination du travail gouvernemental »
+- le programme 129 (0,3 M€) « Coordination du travail gouvernemental »
 
 (mission « Direction de l’action du Gouvernement) pour financer le plan LGBT14.
 
@@ -377,41 +349,31 @@ L’évolution tendancielle de la dépense entre la LFI 2017 et la LFI 2018 est 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-• - 826 M€ au titre de la mise en extinction de la prime à l’embauche en
+- - 826 M€ au titre de la mise en extinction de la prime à l’embauche en
 
 TPE-PME, clôturée par anticipation le 30 juin 201715 ;
 
-• - 49 M€ au titre du contrat génération, en voie d’extinction depuis l’arrêt
+- - 49 M€ au titre du contrat génération, en voie d’extinction depuis l’arrêt des entrées en septembre 201716 ;
 
-des entrées en septembre 201716 ;
-
-• - 23 M€ au titre des compensations d’exonérations territoriales de
-
-cotisations sociales (ZRR, ZRD et BER) ;
+- - 23 M€ au titre des compensations d’exonérations territoriales de cotisations sociales (ZRR, ZRD et BER) ;
 
 En sens inverse et sur la base d’une hausse prévisionnelle du nombre de bénéficiaires des dispositifs concernés :
 
-• + 59 M€ au titre des aides versées aux TPE qui recrutent des apprentis
+- + 59 M€ au titre des aides versées aux TPE qui recrutent des apprentis mineurs ;
 
-mineurs ;
+- + 55 M€ au titre des compensations d’exonérations de cotisations sociales sur différents dispositifs (contrats d’apprentissage et de professionnalisation, TEPA et particuliers employeurs) ;
 
-• + 55 M€ au titre des compensations d’exonérations de cotisations
-
-sociales sur différents dispositifs (contrats d’apprentissage et de professionnalisation, TEPA et particuliers employeurs) ;
-
-• + 10 M€ pour le financement de l’activité partielle.
+- + 10 M€ pour le financement de l’activité partielle.
 
 S’y ajoutent - 456 M€ sur le programme 102, dont - 582 M€ au titre du stock des contrats d’accompagnement dans l’emploi, des contrats initiative emploi, des emplois d’avenir et des contrats d’accès à l’emploi en Outre-mer conclus antérieurement et produisant encore des effets en 2018.
 
 En sens inverse et sur la base d’une hausse prévisionnelle du nombre de bénéficiaires des dispositifs concernés :
 
-• + 83 M€ au titre de la garantie jeunes avec l’objectif d’atteindre
+- + 83 M€ au titre de la garantie jeunes avec l’objectif d’atteindre
 
 100 000 bénéficiaires à travers le PIC ;
 
-• + 48 M€ au titre des aides au poste (insertion par l’activité économique
-
-et dispositif en faveur des travailleurs handicapés), dont 42 M€ au titre de l’IAE.
+- + 48 M€ au titre des aides au poste (insertion par l’activité économique et dispositif en faveur des travailleurs handicapés), dont 42 M€ au titre de l’IAE.
 
 Enfin, sur le programme 111, l’évolution tendancielle de 0,21 M€ est liée aux variations des cycles de dépenses pour + 0,99 M€ et aux mesures d’économies demandées par le Gouvernement pour - 0,77 M€.
 
@@ -430,17 +392,13 @@ Les mesures nouvelles inscrites en LFI 2018 portent quasi exclusivement sur le p
 
 En sens inverse, le programme 102 concentre les mesures d’économies de la mission (- 436 M€), dont :
 
-• - 371 M€ au titre des PEC avec un nombre d’entrées prévisionnel en
+- - 371 M€ au titre des PEC avec un nombre d’entrées prévisionnel en
 
 2018 limité à 200 000 contre 280 000 en 2017 ;
 
-• - 50 M€ au titre de la diminution de la subvention pour charge de service
+- - 50 M€ au titre de la diminution de la subvention pour charge de service public de Pôle emploi ;
 
-public de Pôle emploi ;
-
-• - 13 M€ au titre des allocations PACEA pour tenir compte du niveau
-
-observé de consommation de l’aide sur les premiers mois de l’année 2017.
+- - 13 M€ au titre des allocations PACEA pour tenir compte du niveau observé de consommation de l’aide sur les premiers mois de l’année 2017.
 
 ##### Graphique n° 2 : De la LFI 2017 à la LFI 2018 (CP en M€)
 
@@ -533,11 +491,9 @@ Sur le programme 111, le montant des reports de 2017 sur 2018 est de 2,3 M€ de
 
 Sur le programme 155, il convient de distinguer :
 
-• un report sur fonds de concours de 3 M€ en AE et 7,6 M€ en CP relatif
+- un report sur fonds de concours de 3 M€ en AE et 7,6 M€ en CP relatif à l’assistance technique de la programmation 2014-2020 du fonds social européen (FSE) ;
 
-à l’assistance technique de la programmation 2014-2020 du fonds social européen (FSE) ;
-
-• un report hors fonds de concours de 3,7 M€ en AE et 0,5 M€ en CP.
+- un report hors fonds de concours de 3,7 M€ en AE et 0,5 M€ en CP.
 
 ###### 1.2.1.2 Les fonds de concours et attributions de produits
 
@@ -611,11 +567,9 @@ Les crédits en AE et en CP mis en réserve sur le programme 111 ont été inté
 
 En fin de gestion, la réserve s’établit à 13 M€ en AE et 295 M€ en CP, soit :
 
-• 282 M€ de CP sur le programme 103 ;
+- 282 M€ de CP sur le programme 103 ;
 
-• 13 M€ en AE et en CP sur le programme 155 correspondant à des crédits
-
-de masse salariale non consommés à l’issue de la préliquidation de la paye de décembre.
+- 13 M€ en AE et en CP sur le programme 155 correspondant à des crédits de masse salariale non consommés à l’issue de la préliquidation de la paye de décembre.
 
 ###### 1.2.2.2 Les virements
 
@@ -632,21 +586,21 @@ Aucun décret d’avance ou d’annulation n’a été pris au cours de l’exer
 
 Les annulations de crédits intervenues en LFR se sont élevées à 359 M€ en CP et correspondent au montant de la réserve de fin de gestion, notamment :
 
-• 327 M€ sur les contrats aidés et les parcours emploi compétence ;
+- 327 M€ sur les contrats aidés et les parcours emploi compétence ;
 
-• 31 M€ sur les allocations pour les demandeurs d’emploi.
+- 31 M€ sur les allocations pour les demandeurs d’emploi.
 
 ###### 1.2.3.2 Sur le programme 103
 
 La LFR a conduit à l’ouverture de 173 M€ d’AE et à l’annulation de 117 M€ de CP
 
-• en AE,
+- en AE,
 
 - 35 M€ ont été mobilisés au titre des subventions exceptionnelles versées à l’Afpa, en complément de la SCSP prévue en LFI ;
 
 - 138 M€ ont couvert les besoins complémentaires de financement des compensations d’exonérations de charges sociales, en particulier l’aide au chômeur créant ou reprenant une entreprise (ACCRE) et l’apprentissage ;
 
-• en CP, l’annulation porte sur des crédits mis en réserve.
+- en CP, l’annulation porte sur des crédits mis en réserve.
 
 ###### 1.2.3.3 Sur les programmes 111 et 155
 
@@ -667,54 +621,34 @@ Les crédits consommés sur le programme 102 s’établissent à 6 943 M€ en A
 
 La principale source de sous-exécution sont les contrats aidés et les parcours emplois compétence (1 192 M€ dépensés contre 1 454 M€ de CP inscrits en LFI). Elle s’explique :
 
-• pour 147 M€ par la sous-exécution constatée sur les PEC
+- pour 147 M€ par la sous-exécution constatée sur les PEC (727 M€ exécutés contre 875 M€ en LFI), du fait de volumes réalisés sur l’année (128 056 PEC) inférieurs à la cible prévue en LFI (200 000 PEC), le déficit en volume ayant en revanche été partiellement compensé par des paramètres financiers plus coûteux que ceux prévus (ex : durée moyenne à 11 mois au lieu de 10,2 et taux de cofinancement à 10,7% au lieu de 19,5%) et un coût de stock plus élevé qu’anticipé ;
 
-(727 M€ exécutés contre 875 M€ en LFI), du fait de volumes réalisés sur l’année (128 056 PEC) inférieurs à la cible prévue en LFI (200 000 PEC), le déficit en volume ayant en revanche été partiellement compensé par des paramètres financiers plus coûteux que ceux prévus (ex : durée moyenne à 11 mois au lieu de 10,2 et taux de cofinancement à 10,7% au lieu de 19,5%) et un coût de stock plus élevé qu’anticipé ;
+- pour 108 M€ par la sous-exécution constatée sur les emplois d’avenir (445 M€ exécutés contre 553 M€ prévus en LFI), du fait d’une attrition du stock plus rapide que prévue ;
 
-• pour 108 M€ par la sous-exécution constatée sur les emplois d’avenir
-
-(445 M€ exécutés contre 553 M€ prévus en LFI), du fait d’une attrition du stock plus rapide que prévue ;
-
-• pour 6,6 M€ par la sous-exécution constatée sur les CUI-CIE
-
-(20 M€ exécutés contre 26 M€ prévus en LFI), du fait là aussi d’une attrition du stock plus rapide que prévue.
+- pour 6,6 M€ par la sous-exécution constatée sur les CUI-CIE (20 M€ exécutés contre 26 M€ prévus en LFI), du fait là aussi d’une attrition du stock plus rapide que prévue.
 
 S’y ajoutent diverses autres sources de sous-exécution :
 
-• au titre de la rémunération de fin de formation (R2F), la dépense s’établit
+- au titre de la rémunération de fin de formation (R2F), la dépense s’établit à 90 M€ en AE et en CP, contre 132 M€ en LFI, soit un niveau de consommation des crédits comparable à celui des exercices précédents ;
 
-à 90 M€ en AE et en CP, contre 132 M€ en LFI, soit un niveau de consommation des crédits comparable à celui des exercices précédents ;
+- au titre de la garantie jeunes, la sous exécution concerne principalement le volet accompagnement avec une dépense qui s’établit à 118 M€ en CP contre 149 M€ prévus en LFI. L’écart est lié à l’objectif fixé qui était de 100 000 entrées, pour un volume finalement conventionné de 93 664 ;
 
-• au titre de la garantie jeunes, la sous exécution concerne principalement
+- au titre de l’allocation de solidarité spécifique (ASS), la dépense s’établit à 2 358 M€ contre 2 449 M€ prévus en LFI
 
-le volet accompagnement avec une dépense qui s’établit à 118 M€ en CP contre 149 M€ prévus en LFI. L’écart est lié à l’objectif fixé qui était de 100 000 entrées, pour un volume finalement conventionné de 93 664 ;
-
-• au titre de l’allocation de solidarité spécifique (ASS), la dépense s’établit
-
-à 2 358 M€ contre 2 449 M€ prévus en LFI
-
-• au titre de l’établissement pour l'insertion dans l'emploi (EPIDE), la
-
-dépense s’établit à 52 M€ en AE et en CP contre 55 M€ prévus en LFI ;
+- au titre de l’établissement pour l'insertion dans l'emploi (EPIDE), la dépense s’établit à 52 M€ en AE et en CP contre 55 M€ prévus en LFI ;
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
-• au titre des écoles de la deuxième chance, la dépense s’établit à 20 M€
+- au titre des écoles de la deuxième chance, la dépense s’établit à 20 M€ en AE et en CP contre 24 M€ prévus en LFI ;
 
-en AE et en CP contre 24 M€ prévus en LFI ;
-
-• au titre de l’expérimentation territoire zéro chômeur de longue durée, le
-
-montant des crédits consommés est de 9 M€ sur le 18 M€ prévus en LFI.
+- au titre de l’expérimentation territoire zéro chômeur de longue durée, le montant des crédits consommés est de 9 M€ sur le 18 M€ prévus en LFI.
 
 A l’inverse, des aléas de gestion ont été constatés à hauteur de :
 
-• + 18 M€ au titre des dispositifs en faveur des travailleurs handicapés
+- + 18 M€ au titre des dispositifs en faveur des travailleurs handicapés (396 M€ exécutés contre 378 M€ prévus en LFI), principalement pour les aides au poste des entreprises adaptées (+ 11 M€ en AE et en CP) et les subventions aux entreprises adaptées (+ 9,3 M€ en AE et en CP) ;
 
-(396 M€ exécutés contre 378 M€ prévus en LFI), principalement pour les aides au poste des entreprises adaptées (+ 11 M€ en AE et en CP) et les subventions aux entreprises adaptées (+ 9,3 M€ en AE et en CP) ;
-
-• + 6 M€ (16 M€ exécutés en AE et en CP contre 10 M€ prévus en LFI)
+- + 6 M€ (16 M€ exécutés en AE et en CP contre 10 M€ prévus en LFI)
 
 au titre de l’allocation PACEA (CIVIS).
 
@@ -739,60 +673,42 @@ Le principal dépassement par rapport aux crédits ouverts en LFI correspond aux
 
 S’y ajoutent d’autres aléas de gestion, de moindre ampleur, notamment :
 
-• + 78 M€ en AE et en CP au titre des exonérations de charges sociales
+- + 78 M€ en AE et en CP au titre des exonérations de charges sociales pour les chômeurs créateurs ou repreneurs d’activité (dispositif ACCRE21);
 
-pour les chômeurs créateurs ou repreneurs d’activité (dispositif ACCRE21);
+- + 69 M€ en AE et en CP pour la déduction forfaitaire de cotisations sociales patronales sur les heures supplémentaires (TEPA) ;
 
-• + 69 M€ en AE et en CP pour la déduction forfaitaire de cotisations
+- + 41 M€ d’AE et en CP au titre de la compensation des exonérations de cotisations sociales sur les contrats d’apprentissage et de professionnalisation ;
 
-sociales patronales sur les heures supplémentaires (TEPA) ;
+- + 30 M€ de CP correspondant au remboursement des coûts des formations contractualisées avec les régions et Pôle emploi dans le cadre du plan « 500 000 formations » et de sa prolongation en 2017 ;
 
-• + 41 M€ d’AE et en CP au titre de la compensation des exonérations de
-
-cotisations sociales sur les contrats d’apprentissage et de professionnalisation ;
-
-• + 30 M€ de CP correspondant au remboursement des coûts des
-
-formations contractualisées avec les régions et Pôle emploi dans le cadre du plan « 500 000 formations » et de sa prolongation en 2017 ;
-
-• + 27 M€ en AE et en CP au titre des dispositifs territoriaux (ZRR, BER)
+- + 27 M€ en AE et en CP au titre des dispositifs territoriaux (ZRR, BER)
 
 d’exonération de cotisations sociales ;
 
-• + 12 M€ d’AE et en CP au titre de la déduction forfaitaire de cotisations
-
-patronales au bénéfice des particuliers employeurs.
+- + 12 M€ d’AE et en CP au titre de la déduction forfaitaire de cotisations patronales au bénéfice des particuliers employeurs.
 
 En sens inverse, plusieurs sous-réalisations ont été constatées :
 
-• - 344 M€ de CP sur le dispositif de prime à l’embauche en TPE-PME,
+- - 344 M€ de CP sur le dispositif de prime à l’embauche en TPE-PME, en voie d’extinction à la suite de la décision prise d’interrompre l’admission des nouveaux dossiers au 30 juin 2017 ;
 
-en voie d’extinction à la suite de la décision prise d’interrompre l’admission des nouveaux dossiers au 30 juin 2017 ;
+- - 159 M€ en AE et - 8 M€ en CP au titre du dispositif des emplois francs, qui a été lancé en 2018 ;
 
-• - 159 M€ en AE et - 8 M€ en CP au titre du dispositif des emplois francs,
+- - 164 M€ d’AE et - 37 M€ de CP au titre du PIC ;
 
-qui a été lancé en 2018 ;
+- - 26 M€ en AE et en CP au titre de l’activité partielle ;
 
-• - 164 M€ d’AE et - 37 M€ de CP au titre du PIC ;
+- - 14 M€ de CP et - 8,2 M€ d’AE au titre du CPF / CPA ;
 
-• - 26 M€ en AE et en CP au titre de l’activité partielle ;
-
-• - 14 M€ de CP et - 8,2 M€ d’AE au titre du CPF / CPA ;
-
-• - 13 M€ en AE et en CP pour le contrat de sécurisation professionnelle ;
+- - 13 M€ en AE et en CP pour le contrat de sécurisation professionnelle ;
 
 [^21]: 21 Depuis le 1er janvier 2019, l'ACCRE (aide aux demandeurs d’emploi créant ou reprenant une entreprise) est devenue l'ACRE (aide aux créateurs et repreneurs d’entreprise) et est étendue à tous les créateurs et repreneurs d'entreprise.
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 31 -->
 
-• - 12 M€ de CP au titre du contrat de génération, qui a été supprimé par
+- - 12 M€ de CP au titre du contrat de génération, qui a été supprimé par l’ordonnance du 22 septembre 2017 relative à la prévisibilité et la sécurisation des relations de travail ;
 
-l’ordonnance du 22 septembre 2017 relative à la prévisibilité et la sécurisation des relations de travail ;
-
-• - 34 M€ d’AE et - 7,4 M€ de CP au titre de l’aide versée aux TPE pour
-
-aider au recrutement d’un jeune apprenti.
+- - 34 M€ d’AE et - 7,4 M€ de CP au titre de l’aide versée aux TPE pour aider au recrutement d’un jeune apprenti.
 
 ###### 1.2.4.3 Sur le programme 111
 
@@ -800,13 +716,9 @@ La consommation de crédits sur le programme 111 s’établit à 140 M€ en AE 
 
 Cet écart traduit des sous-exécutions liées :
 
-• aux dépenses affectées à la formation des conseillers des prud’hommes
+- aux dépenses affectées à la formation des conseillers des prud’hommes pour 7,8 M€ en CP, soit 57 % de la prévision en LFI. La consommation en CP constatée en 2018 correspond aux deux premiers versements rattachés aux conventions engagées en 2018, ainsi qu’au versement du solde 2017 dont le montant s’est avéré très faible.
 
-pour 7,8 M€ en CP, soit 57 % de la prévision en LFI. La consommation en CP constatée en 2018 correspond aux deux premiers versements rattachés aux conventions engagées en 2018, ainsi qu’au versement du solde 2017 dont le montant s’est avéré très faible.
-
-• aux dépenses affectées au défenseur syndical (7,8 M€ en AE et CP
-
-prévus en LFI), créé par la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, pour lequel aucune dépense n’a été enregistrée en 2018.
+- aux dépenses affectées au défenseur syndical (7,8 M€ en AE et CP prévus en LFI), créé par la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, pour lequel aucune dépense n’a été enregistrée en 2018.
 
 Aucune sous-budgétisation n’a été constatée sur le programme 111.
 
@@ -851,34 +763,24 @@ Les crédits consommés en 2018 sur la mission Travail et emploi s’établissen
 
 La forte diminution des AE (-1 675 M€, soit – 11 %) traduit principalement :
 
-• la baisse des engagements nouveaux (627 M€ d’AE engagées en 2018
+- la baisse des engagements nouveaux (627 M€ d’AE engagées en 2018 contre 2 458 M€ en 2017) consécutifs au recentrage des contrats aidés vers le secteur non marchand et à la diminution du taux de prise en charge par l’État (50 % contre 68 % en moyenne précédemment) ;
 
-contre 2 458 M€ en 2017) consécutifs au recentrage des contrats aidés vers le secteur non marchand et à la diminution du taux de prise en charge par l’État (50 % contre 68 % en moyenne précédemment) ;
-
-• l’extinction de dispositifs, tels que l’aide à l’embauche dans les TPE-
+- l’extinction de dispositifs, tels que l’aide à l’embauche dans les TPE-
 
 PME arrêtée au 30 juin 2017 (2 077 M€ d’AE engagées en 2017), le plan « 500 000 formations » (505 M€ d’AE engagées en 2017), le contrat de génération supprimé en septembre 2017 (99 M€ d’AE engagées en 2017) ou encore l’aide financière en faveur des jeunes d’application unique en 2017 (49 M€ d’AE engagées en 2017) ;
 
-• le niveau de recours aux dispositifs de guichet, comme pour la prime à
-
-l’embauche d’un apprenti en TPE, dont le volume d’AE engagées est passé de 237 M€ en 2017 à 192 M€ en 2018 ; En sens inverse, les engagements d’AE ont été importants sur :
+- le niveau de recours aux dispositifs de guichet, comme pour la prime à l’embauche d’un apprenti en TPE, dont le volume d’AE engagées est passé de 237 M€ en 2017 à 192 M€ en 2018 ; En sens inverse, les engagements d’AE ont été importants sur :
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 35 -->
 
-• le PIC, via la garantie jeunes sur le programme 102 (+ 115 M€ d’AE engagées en 2018) et les actions de formations sur le programme 103 (+ 916 M€) ;
+- le PIC, via la garantie jeunes sur le programme 102 (+ 115 M€ d’AE engagées en 2018) et les actions de formations sur le programme 103 (+ 916 M€) ;
 
-• l’ASS, en raison du changement de son périmètre de budgétisation
+- l’ASS, en raison du changement de son périmètre de budgétisation (+ 1 189 M€ d’AE) ;
 
-(+ 1 189 M€ d’AE) ;
+- les compensations d’exonérations de cotisations sociales pour les emplois à domicile, qui ont été calculées sur 12 mois en 2018 contre 11 mois en 2017 (+ 245 M€ d’AE) ;
 
-• les compensations d’exonérations de cotisations sociales pour les
-
-emplois à domicile, qui ont été calculées sur 12 mois en 2018 contre 11 mois en 2017 (+ 245 M€ d’AE) ;
-
-• les dispositifs ACCRE et TEPA, suite à des aléas de gestion
-
-(+ 209 M€ d’AE).
+- les dispositifs ACCRE et TEPA, suite à des aléas de gestion (+ 209 M€ d’AE).
 
 #### 1.3.2 À périmètre constant
 
@@ -914,9 +816,9 @@ La mission Travail et emploi à travers ses programmes 102 et 103 participe nota
 
 La politique de l’emploi qui vise à lutter contre le chômage est financée au niveau national par :
 
-• des crédits du budget général de l’État (aides à l’emploi) ;
+- des crédits du budget général de l’État (aides à l’emploi) ;
 
-• des allègements de charges sociales :
+- des allègements de charges sociales :
 
 - généraux sur les bas salaires ;
 
@@ -924,25 +826,17 @@ La politique de l’emploi qui vise à lutter contre le chômage est financée a
 
 - ciblés et non compensés (contrats aidés) ;
 
-• les financements des programmes européens (fonds social européen,
+- les financements des programmes européens (fonds social européen, initiative pour l’emploi des jeunes au titre du programme 102, fonds européen d’ajustement à la mondialisation au titre du programme 103) ;
 
-initiative pour l’emploi des jeunes au titre du programme 102, fonds européen d’ajustement à la mondialisation au titre du programme 103) ;
-
-• les cofinancements des partenaires sociaux (contrat de sécurisation
-
-professionnelle, activité partielle).
+- les cofinancements des partenaires sociaux (contrat de sécurisation professionnelle, activité partielle).
 
 ###### 1.3.3.2 Politique de la formation professionnelle
 
 La politique de la formation professionnelle, qui vise à couvrir deux types de besoins :
 
-• celui des entreprises, afin d’adapter les compétences des actifs aux
+- celui des entreprises, afin d’adapter les compétences des actifs aux postes de travail ;
 
-postes de travail ;
-
-• celui des actifs (salariés ou demandeurs d’emploi23), afin de développer
-
-et d’adapter leurs compétences pour garantir leur employabilité.
+- celui des actifs (salariés ou demandeurs d’emploi23), afin de développer et d’adapter leurs compétences pour garantir leur employabilité.
 
 La politique de formation professionnelle est financée par :
 
@@ -953,41 +847,27 @@ La politique de formation professionnelle est financée par :
 <!-- p. 37 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 37 -->
 
-• une contribution spécifique des entreprises, versée aux opérateurs de
+- une contribution spécifique des entreprises, versée aux opérateurs de compétences24, dont le taux varie selon le nombre de salariés (0,55 % de la masse salariale pour les entreprises de moins de 10 salariés, 1 % au-delà). Le produit est majoritairement destiné aux salariés mais une partie fait l’objet d’une péréquation au niveau de France compétences25;
 
-compétences24, dont le taux varie selon le nombre de salariés (0,55 % de la masse salariale pour les entreprises de moins de 10 salariés, 1 % au-delà). Le produit est majoritairement destiné aux salariés mais une partie fait l’objet d’une péréquation au niveau de France compétences25;
+- des crédits du budget général de l’État (EDEC26, plan « 500 000 formations » et sa prolongation en 2017, plan d’investissement dans les compétences, financement de l’Afpa) ;
 
-• des crédits du budget général de l’État (EDEC26, plan « 500 000 formations » et sa prolongation en 2017, plan d’investissement dans les compétences, financement de l’Afpa) ;
+- des crédits rattachés au budget de l’État par voie de fonds de concours versés par le FPSPP (puis par France compétences) ;
 
-• des crédits rattachés au budget de l’État par voie de fonds de concours
+- un crédit d’impôt sur les dépenses engagées pour la formation du chef d’entreprise ;
 
-versés par le FPSPP (puis par France compétences) ;
+- des concours financiers de Pôle emploi sur ses ressources propres (SCSP versée par le ministère du travail et fonds apportés par l’Unédic) ;
 
-• un crédit d’impôt sur les dépenses engagées pour la formation du chef
+- des fonds européens (fonds social européen,) ;
 
-d’entreprise ;
-
-• des concours financiers de Pôle emploi sur ses ressources propres (SCSP
-
-versée par le ministère du travail et fonds apportés par l’Unédic) ;
-
-• des fonds européens (fonds social européen,) ;
-
-• des financements portés par les collectivités territoriales, au premier rang
-
-desquelles les régions.
+- des financements portés par les collectivités territoriales, au premier rang desquelles les régions.
 
 ###### 1.3.3.3 Assurance chômage
 
 Il s’agit de l’ensemble des interventions visant à protéger les salariés du secteur privé en cas de perte d’emploi. Les financements relèvent de deux logiques :
 
-• la logique assurantielle, consistant à verser des allocations de retour à
+- la logique assurantielle, consistant à verser des allocations de retour à l’emploi financées par des cotisations sociales et, désormais, par la CSG ;
 
-l’emploi financées par des cotisations sociales et, désormais, par la CSG ;
-
-• la logique de solidarité consistant qui repose principalement sur l’ASS
-
-lorsque la personne a épuisé ses droits au chômage. Jusqu’en 2017, l’ASS était financée en majorité par la contribution exceptionnelle de solidarité (CES). La suppression de la CES a conduit l’État à budgéter l’intégralité des crédits de l’ASS sur le programme 102 de la mission Travail et emploi (+ 1 222 M€ de CP exécutés par rapport à 2017).
+- la logique de solidarité consistant qui repose principalement sur l’ASS lorsque la personne a épuisé ses droits au chômage. Jusqu’en 2017, l’ASS était financée en majorité par la contribution exceptionnelle de solidarité (CES). La suppression de la CES a conduit l’État à budgéter l’intégralité des crédits de l’ASS sur le programme 102 de la mission Travail et emploi (+ 1 222 M€ de CP exécutés par rapport à 2017).
 
 [^24]: 24 Créés par l’article 39 de la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, les opérateurs de compétences ont succédé aux organismes paritaires collecteurs agréés (OPCA). 25 Opérateur créé par l’article 36 de la loi du 5 septembre 2018, France compétences se substitue au FPSPP à compter du 1er janvier 2019 26 Engagement développement compétence : dispositif public d’anticipation des mutations économiques venant financer des actions d’anticipation, de soutien et de développement de l’emploi et des compétences.
 
@@ -1000,36 +880,24 @@ D’autres financements publics sont mobilisés indirectement via, d’une part,
 
 L’apprentissage repose sur le principe de l’alternance entre enseignement théorique en centre de formation des apprentis (CFA) et formation au métier chez l’employeur avec lequel l’apprenti a signé son contrat. Plusieurs sources de financement sont mobilisées pour soutenir cette politique publique :
 
-• une taxe d’apprentissage versée par les entreprises27 aux organismes
+- une taxe d’apprentissage versée par les entreprises27 aux organismes collecteurs de taxe d’apprentissage (OCTA)28 à destination des CFA mais aussi des régions (51 % du produit) via le CAS FNDMA ;
 
-collecteurs de taxe d’apprentissage (OCTA)28 à destination des CFA mais aussi des régions (51 % du produit) via le CAS FNDMA ;
+- des crédits du budget général de l’État, principalement la compensation des exonérations de cotisations sociales sur les contrats d’apprentissage et de professionnalisation ;
 
-• des crédits du budget général de l’État, principalement la compensation
+- des dépenses fiscales (exonération d’impôt sur le revenu pour les apprentis, crédit d’impôt pour les employeurs) ;
 
-des exonérations de cotisations sociales sur les contrats d’apprentissage et de professionnalisation ;
-
-• des dépenses fiscales (exonération d’impôt sur le revenu pour les
-
-apprentis, crédit d’impôt pour les employeurs) ;
-
-• les dépenses assurées par les régions (subventions de fonctionnement
-
-versées aux CFA, dépenses d’investissement, aides individuelles versées aux employeurs d’apprentis et compensées financièrement par l’État, via un partage du produit de la taxe intérieure de consommation des produits énergétiques).
+- les dépenses assurées par les régions (subventions de fonctionnement versées aux CFA, dépenses d’investissement, aides individuelles versées aux employeurs d’apprentis et compensées financièrement par l’État, via un partage du produit de la taxe intérieure de consommation des produits énergétiques).
 
 La loi du 5 septembre 2018 fait évoluer en profondeur les modalités de financement et le périmètre d’intervention des acteurs :
 
-• une aide unique aux employeurs d’apprentis pour les nouveaux contrats
-
-conclus à compter du 1er janvier 2019 est versée par l’État, en remplacement des aides versées par les régions (prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire), de l’aide à l’embauche d’un apprenti en TPE et du crédit d’impôt dont bénéficiait jusqu’ici l’employeur ;
+- une aide unique aux employeurs d’apprentis pour les nouveaux contrats conclus à compter du 1er janvier 2019 est versée par l’État, en remplacement des aides versées par les régions (prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire), de l’aide à l’embauche d’un apprenti en TPE et du crédit d’impôt dont bénéficiait jusqu’ici l’employeur ;
 
 [^27]: 27 La taxe a fusionné avec la contribution à la formation professionnelle en vertu de l’article 37 de la loi du 5 septembre 2018. 28 Les opérateurs de compétences se sont substitué aux organismes collecteurs de taxe d’apprentissag le 1er janvier 2019 en vertu de l’article 39 de la loi du 5 septembre 2018
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 39 -->
 
-• le périmètre d’intervention des régions va devenir résiduel au profit des
-
-opérateurs de compétences à partir du 1er janvier 2020. Les interventions seront limitées à des interventions ponctuelles en fonctionnement (participation au financement des contrats d’apprentissage) et en investissement.
+- le périmètre d’intervention des régions va devenir résiduel au profit des opérateurs de compétences à partir du 1er janvier 2020. Les interventions seront limitées à des interventions ponctuelles en fonctionnement (participation au financement des contrats d’apprentissage) et en investissement.
 
 L’effort financier total en faveur de l’apprentissage est détaillé dans la note d’exécution budgétaire relative au compte d’affectation spéciale (CAS) Financement national du développement et de modernisation de l’apprentissage (FNDMA).
 
@@ -1041,21 +909,13 @@ L’effort financier total en faveur de l’apprentissage est détaillé dans la
 
 Les CP non consommés fin 2018 s’élèvent à 710 M€, dont 413 M€ de CP ouverts et non consommés et 295 M€ de CP mis en réserve et non annulés en fin de gestion. Le montant des CP 2018 reportés sur 2019 s’élève à 541 M€, soit :
 
-• 400 M€ en CP sur le programme 103, essentiellement au titre des crédits
+- 400 M€ en CP sur le programme 103, essentiellement au titre des crédits non consommés du PIC ;
 
-non consommés du PIC ;
+- 119 M€ en CP sur le programme 102, provenant principalement, des crédits non utilisés au titre du PIC (garantie jeunes) et d’autres allocations de solidarité ;
 
-• 119 M€ en CP sur le programme 102, provenant principalement, des
+- 19 M€ sur le programme 155, correspondant à des fonds de concours, dont les deux principaux sont l’assistance technique FSE (10,2 M€) et le PIC (8 M€) ;
 
-crédits non utilisés au titre du PIC (garantie jeunes) et d’autres allocations de solidarité ;
-
-• 19 M€ sur le programme 155, correspondant à des fonds de concours,
-
-dont les deux principaux sont l’assistance technique FSE (10,2 M€) et le PIC (8 M€) ;
-
-• 2,5 M€ sur le programme 111, dont 1,3 M€ au titre du financement des
-
-formations communes.
+- 2,5 M€ sur le programme 111, dont 1,3 M€ au titre du financement des formations communes.
 
 Ces montants sont en hausse de 60 % par rapport aux reports intervenus entre 2017 et 2018 (339 M€), ce qui reflète le poids croissant des fonds de concours dans le financement de la mission Travail et emploi.
 
@@ -1066,15 +926,13 @@ Ces montants sont en hausse de 60 % par rapport aux reports intervenus entre 201
 
 Les charges à payer s’élèvent à 105 M€ :
 
-• 68 M€ sur le programme 102 principalement au titre du PACEA garantie
+- 68 M€ sur le programme 102 principalement au titre du PACEA garantie jeunes
 
-jeunes
-
-• 35 M€ sur le programme 103, principalement au titre des dispositifs
+- 35 M€ sur le programme 103, principalement au titre des dispositifs
 
 TEPA et de la prime embauche en PME ;
 
-• 2,1 M€ sur le programme 155, en diminution de 43 % par rapport à fin
+- 2,1 M€ sur le programme 155, en diminution de 43 % par rapport à fin
 
 2017, mais un niveau proche de celui observé fin 2016 (2,3 M€). Contrairement à 2017, aucune annulation de crédits n’est intervenue en cours de gestion, ce qui a facilité le pilotage.
 
@@ -1084,19 +942,15 @@ TEPA et de la prime embauche en PME ;
 
 Les restes à payer s’élèvent à 5,6 Md€, dont
 
-• 2,1 Md€ sur le programme 102, au titre les emplois d’avenir
+- 2,1 Md€ sur le programme 102, au titre les emplois d’avenir (915 M€), les CUI-CAE non marchands (851 M€) et les CUI-CIE (165 M€) ;
 
-(915 M€), les CUI-CAE non marchands (851 M€) et les CUI-CIE (165 M€) ;
+- 3,4 Md€ sur le programme 103, au titre de l’aide à l’embauche PME (2,2 Md€), du PIC (524 M€), du contrat de génération (256 M€) et de l’aide TPE jeunes apprentis (188 M€).
 
-• 3,4 Md€ sur le programme 103, au titre de l’aide à l’embauche PME
-
-(2,2 Md€), du PIC (524 M€), du contrat de génération (256 M€) et de l’aide TPE jeunes apprentis (188 M€).
-
-• 78 M€ sur le programme 111, dont 68 M€ correspondent aux tranches
+- 78 M€ sur le programme 111, dont 68 M€ correspondent aux tranches
 
 CP 2019 et 2020 de la contribution de l’État au Fonds paritaire national pour 65,2 M€ et aux instituts du travail dans le cadre de leur activité de formation syndicale pour 2,8 M€ ;
 
-• 24 M€ sur le programme 155.
+- 24 M€ sur le programme 155.
 
 Un premier travail de toilettage des restes à payer avec les engagements réels de l’État a abouti à 2,2 Md€ de retraits d’engagement, en coopération avec l’ASP, avant tout sur les cohortes de contrats aidés et d’emplois d’avenir, Une nouvelle évaluation sera conduite en 2019, qui donnera lieu à de nouveaux retraits d’engagement.
 
@@ -1107,17 +961,11 @@ Les AE ouvertes non consommées fin 2018 – et donc susceptibles d’être repo
 <!-- p. 41 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
-• 152 M€ sur le programme 102, provenant principalement, des crédits
+- 152 M€ sur le programme 102, provenant principalement, des crédits non utilisés au titre du PIC (garantie jeunes) et d’autres allocations de solidarité ;
 
-non utilisés au titre du PIC (garantie jeunes) et d’autres allocations de solidarité ;
+- 292 M€ sur le programme 103, essentiellement au titre des crédits non consommés du PIC ;
 
-• 292 M€ sur le programme 103, essentiellement au titre des crédits non
-
-consommés du PIC ;
-
-• 15 M€ sur le programme 155, dont 13 M€ de fonds de concours
-
-(assistance technique FSE et PIC).
+- 15 M€ sur le programme 155, dont 13 M€ de fonds de concours (assistance technique FSE et PIC).
 
 ###### 1.4.2.3 Les autres risques
 
@@ -1174,13 +1022,11 @@ Source : DFAS.
 
 La LFI 2018 prévoyait une diminution du plafond d’emploi de 272 ETPT par rapport à la LFI 2017. Cet objectif impliquait :
 
-• une réduction de 184 ETPT dans le cadre du schéma d’emploi soit
+- une réduction de 184 ETPT dans le cadre du schéma d’emploi soit
 
 - 46 ETPT au titre de l’extension en année pleine du schéma d’emplois 2017 sur 2018 et - 138 ETPT au titre de l’impact du schéma d’emplois 2018 sur 2018.
 
-• une correction technique de - 88 ETPT au titre du resserrement des
-
-cabinets ministériels intervenu au printemps 2017 et - 58 ETPT au titre des mesures de périmètre intervenues en 2017 (- 43 ETPT pour la décentralisation de la formation professionnelle prévue par la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et - 15 ETPT pour celle du dispositif d’accompagnement et de conseil à la création/reprise d’entreprise (NACRE) prévue par la loi n°2015-991 du 7 août 2015 portant nouvelle organisation de la République).
+- une correction technique de - 88 ETPT au titre du resserrement des cabinets ministériels intervenu au printemps 2017 et - 58 ETPT au titre des mesures de périmètre intervenues en 2017 (- 43 ETPT pour la décentralisation de la formation professionnelle prévue par la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et - 15 ETPT pour celle du dispositif d’accompagnement et de conseil à la création/reprise d’entreprise (NACRE) prévue par la loi n°2015-991 du 7 août 2015 portant nouvelle organisation de la République).
 
 Par ailleurs, le plafond d’emplois de la mission, initialement fixé à 9 251 ETPT, a été réduit à 9 091 ETPT en LFR après l’application de l’article 11 de la LPFP29. Cette diminution de 160 ETPT supplémentaires a eu pour conséquence d’accroître l’écart entre le plafond 2017 et le nouveau plafond 2018, qui s’est élevé à - 432 ETPT.
 
@@ -1195,17 +1041,13 @@ L’écart au plafond 2018 (corrigé postérieurement à la LFR), après les tra
 
 Cet écart de 1,4 % par rapport plafond autorisé après transferts s’explique principalement par :
 
-• le taux de vacance frictionnel habituellement observé sur le plafond
+- le taux de vacance frictionnel habituellement observé sur le plafond d’emplois du programme 155 ;
 
-d’emplois du programme 155 ;
-
-• la réserve de précaution qui empêche le recrutement d’environ
+- la réserve de précaution qui empêche le recrutement d’environ
 
 46 ETPT ;
 
-• la sous-consommation au titre du recrutement des apprentis dans le cadre
-
-du plan de développement de l'apprentissage dans la fonction publique d'État.
+- la sous-consommation au titre du recrutement des apprentis dans le cadre du plan de développement de l'apprentissage dans la fonction publique d'État.
 
 Bien que le plafond d’emploi ait été respecté, le solde des entrées et des sorties ne l’a pas été en raison d’entrées plus nombreuses que prévu (+ 15).
 
@@ -1215,15 +1057,11 @@ Les crédits de titre 2 exécutés en 2018 sur la mission Travail et emploi s’
 
 Le schéma d’emplois s’est traduit par une diminution de la masse salariale à hauteur de 8,1 M€ (hors contribution au CAS Pensions), dont - 2,5 M€ au titre de l’extension en année pleine du schéma d’emplois 2017 et - 5,6 M€ au titre du schéma d’emploi 2018. À l’inverse, les crédits ont augmenté de 4,4 M€, dont :
 
-• 0,6 M€ au titre des mesures nouvelles catégorielles (dont 0,45 M€ liés
+- 0,6 M€ au titre des mesures nouvelles catégorielles (dont 0,45 M€ liés au plan de requalification de l’inspection du travail) ;
 
-au plan de requalification de l’inspection du travail) ;
+- 0,3 M€ de mesures nouvelles générales (dont 0,2 M€ de revalorisation du point d’indice) ;
 
-• 0,3 M€ de mesures nouvelles générales (dont 0,2 M€ de revalorisation
-
-du point d’indice) ;
-
-• 2,4 M€ au titre du GVT (solde net positif).
+- 2,4 M€ au titre du GVT (solde net positif).
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
@@ -1421,13 +1259,9 @@ Source : DGEFP
 
 La doctrine de gestion des stocks et des flux de contrats aidés consiste :
 
-• pour les stocks (qui ne peuvent plus être pilotés en année n) en une
+- pour les stocks (qui ne peuvent plus être pilotés en année n) en une budgétisation qui prend en compte le coût effectif de ces contrats. La budgétisation intègre ainsi les paramètres financiers observés (taux de prise en charge, durée hebdomadaire, durée totale du contrat, taux de cofinancement) ainsi qu’un taux de rupture. La budgétisation inclut également depuis la LFI 2019 le décalage de facturation issu des factures de l’ASP qui conduit à encore avoir des engagements en N sur le stock de contrats N-1 ;
 
-budgétisation qui prend en compte le coût effectif de ces contrats. La budgétisation intègre ainsi les paramètres financiers observés (taux de prise en charge, durée hebdomadaire, durée totale du contrat, taux de cofinancement) ainsi qu’un taux de rupture. La budgétisation inclut également depuis la LFI 2019 le décalage de facturation issu des factures de l’ASP qui conduit à encore avoir des engagements en N sur le stock de contrats N-1 ;
-
-• pour les flux : la notification des crédits adressée aux Direccte / Dieccte est
-
-fondée sur les éléments de calcul inscrits en LFI dans la justification au premier euro (notamment le taux de prise en charge et la durée des contrats). Les programmations du FIE effectuées par les Direccte/Dieccte reposent sur le nombre de contrats envisagés dans la région, leurs coûts et les arbitrages réalisés en matière de fongibilité des crédits au profit de l’insertion par l’activité économique ou les initiatives territoriales.
+- pour les flux : la notification des crédits adressée aux Direccte / Dieccte est fondée sur les éléments de calcul inscrits en LFI dans la justification au premier euro (notamment le taux de prise en charge et la durée des contrats). Les programmations du FIE effectuées par les Direccte/Dieccte reposent sur le nombre de contrats envisagés dans la région, leurs coûts et les arbitrages réalisés en matière de fongibilité des crédits au profit de l’insertion par l’activité économique ou les initiatives territoriales.
 
 En 2018, les emplois aidés ont été recentrés vers le secteur non marchand et les personnes les plus éloignées du marché du travail à travers le dispositif des parcours emploi compétences. L’enveloppe prévue en LFI reposait sur l’hypothèse d’un nombre d’entrées nouvelles en PEC limité à 200 000 (contre 280 000 en 2017 et 380 000 en moyenne entre 2012 et 2016) destinés en priorité aux jeunes en insertion, aux demandeurs d’emploi de longue durée, aux territoires ultra-marins et ruraux, aux secteurs de l’urgence sanitaire et sociale et à l’accompagnement des enfants handicapés en milieu scolaire.
 
@@ -1436,7 +1270,7 @@ En 2018, les emplois aidés ont été recentrés vers le secteur non marchand et
 
 La sous-exécution budgétaire constatée est liée à plusieurs facteurs.
 
-##### • Pour les Parcours Emplois compétences (PEC), la sous-
+##### Pour les Parcours Emplois compétences (PEC), la sous-
 
 consommation est de 149 M€ en AE et 147 M€ par rapport aux crédits inscrits en LFI 2018.
 
@@ -1448,16 +1282,12 @@ Enfin, l’exécution budgétaire s’explique par le rythme de prescription lui
 
 La sous-réalisation pour les PEC a été en partie atténuée par un surcoût de 126 M€ en AE et 53 M€ en CP sur le stock des contrats aidés du secteur non marchand (contrat d'accompagnement dans l'emploi - CAE) prescrits avant le 1er janvier 2018. Ce surcoût est principalement dû à la non-prise en compte des modalités de facturation par l’ASP dans la construction de la LFI 2018. En effet, la facturation à terme échu conduit à assumer sur les crédits 2018 les dépenses de l’ASP de décembre 2017 tandis que les dépenses de décembre 2018, plus basses que celles de 2017, sont imputées sur les crédits 2019.
 
-##### • Pour les contrat unique d'insertion-contrat initiative emploi
-
-(CUI-CIE) : la sur-exécution est de 1,2 M€ en AE et la sous-consommation est de 6,6 M€ en CP. La dépense en AE correspond aux contrats prescrits en décembre 2017 et aux 2 530 CIE financés dans les DOM grâce à la fongibilité. La sous-exécution en CP s’explique principalement par un coût du stock moins important qu’en LFI (en LFI la prévision de contrats prescrits en 2017 s’établissait à 31 600 pour un coût moyen mensuel de 443 € par contrat contre un réalisé de 28 360 pour un coût moyen mensuel de 439 €).
+- Pour les contrat unique d'insertion-contrat initiative emploi (CUI-CIE) : la sur-exécution est de 1,2 M€ en AE et la sous-consommation est de 6,6 M€ en CP. La dépense en AE correspond aux contrats prescrits en décembre 2017 et aux 2 530 CIE financés dans les DOM grâce à la fongibilité. La sous-exécution en CP s’explique principalement par un coût du stock moins important qu’en LFI (en LFI la prévision de contrats prescrits en 2017 s’établissait à 31 600 pour un coût moyen mensuel de 443 € par contrat contre un réalisé de 28 360 pour un coût moyen mensuel de 439 €).
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-• Pour les Emplois d’avenir : la dépense 2018 est supérieure de 15 M€
-
-en AE et inférieure de 108 M€ en CP aux crédits prévus en LFI 2018. Le surcoût en AE est dû pour une part aux modalités de facturations (12 M€) et pour une autre part aux renouvellements de contrats : 686 emplois d’avenir ont été renouvelés en 2018 afin de permettre l’achèvement d’une action de formation en cours ou à la fin du contrat33. En ce qui concerne les CP, la sous-exécution est dû à un coût du stock moins important qu’anticipé en LFI 2018 en raison d’une durée totale du contrat observé moins longue qu’anticipée (notamment 16,5 mois contre 18,2 mois en 2016, 18,2 mois contre 20,3 en 2017).
+- Pour les Emplois d’avenir : la dépense 2018 est supérieure de 15 M€ en AE et inférieure de 108 M€ en CP aux crédits prévus en LFI 2018. Le surcoût en AE est dû pour une part aux modalités de facturations (12 M€) et pour une autre part aux renouvellements de contrats : 686 emplois d’avenir ont été renouvelés en 2018 afin de permettre l’achèvement d’une action de formation en cours ou à la fin du contrat33. En ce qui concerne les CP, la sous-exécution est dû à un coût du stock moins important qu’anticipé en LFI 2018 en raison d’une durée totale du contrat observé moins longue qu’anticipée (notamment 16,5 mois contre 18,2 mois en 2016, 18,2 mois contre 20,3 en 2017).
 
 ###### 2.3.1.2 Les dépenses d’allocation
 
@@ -1465,16 +1295,14 @@ Contrairement à 2017, aucune sous-budgétisation n’a été constatée pour l�
 
 Le programme 102 finance diverses allocations pour un montant total de 2 459 M€ en AE et en CP. Ces dépenses sont en hausse de 87 % par rapport à 2017 (1 317 M€ en AE et en CP) en raison de la budgétisation intégrale de l’allocation de solidarité spécifique en contrepartie de la subvention d’équilibre versée au Fonds de solidarité, dont la liquidation a été prononcée fin 2017.
 
-• L’allocation temporaire d’attente (ATA), financée sur le programme 102 pour la part correspondant aux bénéficiaires anciens détenus ou anciens salariés expatriés – a été supprimée au 1er septembre 2017 en application du décret n°2017-826 du 5 mai 2017. Pôle emploi ne gère plus que le stock des bénéficiaires de l’ATA, le dispositif étant en voie d’extinction. La dette de l’État (ministère de l’Intérieur) vis-à-vis de Pôle emploi s’élevait en janvier 2018 à 9,7 M€ (gestion du stock) hors régularisation des frais de gestion, pour lesquels il était prévu un conventionnement entre Pôle emploi et le ministère de l’Intérieur. Cette dette contractée par l’État vis-à-vis de Pôle emploi a été apurée en totalité34.
+- L’allocation temporaire d’attente (ATA), financée sur le programme 102 pour la part correspondant aux bénéficiaires anciens détenus ou anciens salariés expatriés – a été supprimée au 1er septembre 2017 en application du décret n°2017-826 du 5 mai 2017. Pôle emploi ne gère plus que le stock des bénéficiaires de l’ATA, le dispositif étant en voie d’extinction. La dette de l’État (ministère de l’Intérieur) vis-à-vis de Pôle emploi s’élevait en janvier 2018 à 9,7 M€ (gestion du stock) hors régularisation des frais de gestion, pour lesquels il était prévu un conventionnement entre Pôle emploi et le ministère de l’Intérieur. Cette dette contractée par l’État vis-à-vis de Pôle emploi a été apurée en totalité34.
 
 [^33]: 33 Condition de prolongation du contrat au-delà de la durée maximale de 36 mois prévue par l’article L. 5134-113 du code du travail 34 L’avenant n°1 à la convention État-Pôle emploi du 15 septembre 2009 relative à la gestion de l’allocation temporaire d’attente (ATA) signé le 21 novembre 2018 et approuvé par le conseil d’administration de Pôle emploi du 21 novembre 2018 a décrit les modalités de cet apurement.
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 55 -->
 
-##### • Concernant la rémunération de fin de formation (R2F), le montant
-
-consommé est de 90 M€ en AE et CP, montant inférieur aux 132 M€ prévus en LFI par anticipation de l’effet du plan d’investissement des compétences (PIC) et qui ne s’est pas réalisé à cette hauteur en 2018. Il a été en effet décidé que le PIC serait sollicité pour contribuer à hauteur de 42 M€ pour le financement de la dépense prévisionnelle représentant un total de 201 M€. La participation du PIC s’explique notamment par l’impact haussier progressif du plan sur la R2F au vu de l’augmentation significative des actions de formation attendues au bénéfice prioritairement des demandeurs d’emploi peu qualifiés et des jeunes. Par ailleurs, une mission IGAS a été mandatée par les ministres du travail et de la santé en 2018 sur l’évolution de la R2F. Leur rapport est attendu pour le début de l’année 2019, et doit porter en priorité sur les formations dans les secteurs sanitaire, social et médico-social, qui concentrent 75 % des moyens financiers consacrés au dispositif. La mission doit formuler des recommandations et proposer des pistes d’amélioration du financement et de la performance du dispositif.
+- Concernant la rémunération de fin de formation (R2F), le montant consommé est de 90 M€ en AE et CP, montant inférieur aux 132 M€ prévus en LFI par anticipation de l’effet du plan d’investissement des compétences (PIC) et qui ne s’est pas réalisé à cette hauteur en 2018. Il a été en effet décidé que le PIC serait sollicité pour contribuer à hauteur de 42 M€ pour le financement de la dépense prévisionnelle représentant un total de 201 M€. La participation du PIC s’explique notamment par l’impact haussier progressif du plan sur la R2F au vu de l’augmentation significative des actions de formation attendues au bénéfice prioritairement des demandeurs d’emploi peu qualifiés et des jeunes. Par ailleurs, une mission IGAS a été mandatée par les ministres du travail et de la santé en 2018 sur l’évolution de la R2F. Leur rapport est attendu pour le début de l’année 2019, et doit porter en priorité sur les formations dans les secteurs sanitaire, social et médico-social, qui concentrent 75 % des moyens financiers consacrés au dispositif. La mission doit formuler des recommandations et proposer des pistes d’amélioration du financement et de la performance du dispositif.
 
 Par ailleurs, un montant de 5 M€ a été annulé en AE et en CP au titre du report du différé d’indemnisation pour les intermittents du spectacle (rétablissement de crédits35).
 
@@ -1493,11 +1321,9 @@ Les aides au poste incluent une part forfaitaire dont le montant varie fortement
 
 En exécution, l’enveloppe prévue en LFI a été abondée grâce à la fongibilité des crédits PEC vers l’IAE qui s’est exercée au cours de l’année en deux vagues:
 
-• la première à hauteur de 30 M€ est intervenue au moment de la
+- la première à hauteur de 30 M€ est intervenue au moment de la programmation initiale au premier semestre et a permis en premier lieu de maintenir les ETP au niveau 2017. En effet, la notification initiale 2018 (811 M€) ayant été inférieure aux crédits disponibles 2017 (824 M€) du fait de l’imputation d’une mise en réserve, elle ne permettait pas de maintenir l’activité au niveau 2017 La capacité à faire 2018 était ainsi inférieure de 1 000 ETP, soit 66 100 ETP, par rapport à l’exécuté 2017 de 67 100 ETP. En plus du maintien au niveau de 2017, cette première vague a également permis de programmer environ 1 300 ETP supplémentaires soit un total d’environ 68 400 ETP.
 
-programmation initiale au premier semestre et a permis en premier lieu de maintenir les ETP au niveau 2017. En effet, la notification initiale 2018 (811 M€) ayant été inférieure aux crédits disponibles 2017 (824 M€) du fait de l’imputation d’une mise en réserve, elle ne permettait pas de maintenir l’activité au niveau 2017 La capacité à faire 2018 était ainsi inférieure de 1 000 ETP, soit 66 100 ETP, par rapport à l’exécuté 2017 de 67 100 ETP. En plus du maintien au niveau de 2017, cette première vague a également permis de programmer environ 1 300 ETP supplémentaires soit un total d’environ 68 400 ETP.
-
-• une seconde vague de fongibilité est intervenue au mois de septembre
+- une seconde vague de fongibilité est intervenue au mois de septembre
 
 2018 et a complété le premier abondement par un accroissement des ETP programmés portant la programmation à 70 400 ETP. Cette seconde vague a été favorisée :
 
@@ -1566,15 +1392,11 @@ Les résultats obtenus en termes d’insertion dans l’emploi à la sortie des 
 
 Les dépenses de l’État en faveur des personnes reconnues travailleurs handicapés s’établissent en 2018 à 396 M€ en AE et en CP, soit + 6 % par rapport à 2017 et + 5 % par rapport à la LFI. Ces dépenses recouvrent:
 
-• des aides au poste dans les entreprises adaptées (350 M€) ;
+- des aides au poste dans les entreprises adaptées (350 M€) ;
 
-• des subventions versées aux entreprises adaptées en fonction de leurs
+- des subventions versées aux entreprises adaptées en fonction de leurs effectifs et de divers projets (maintien en emploi des travailleurs âgés, projets de modernisation, etc.) (43 M€) ;
 
-effectifs et de divers projets (maintien en emploi des travailleurs âgés, projets de modernisation, etc.) (43 M€) ;
-
-• les plans régionaux d’insertion des travailleurs handicapés (PRITH) et
-
-les aides individuelles, qui correspondent aux moyens mis à disposition du service public de l’emploi pour mener divers plans d’actions en faveur de l’emploi et de la formation professionnelle des personnes reconnues travailleurs handicapés (3,3 M€).
+- les plans régionaux d’insertion des travailleurs handicapés (PRITH) et les aides individuelles, qui correspondent aux moyens mis à disposition du service public de l’emploi pour mener divers plans d’actions en faveur de l’emploi et de la formation professionnelle des personnes reconnues travailleurs handicapés (3,3 M€).
 
 ##### La réforme des entreprises adaptées
 
@@ -1668,11 +1490,11 @@ La poursuite du déploiement de l’expérimentation s’accompagne de la recher
 
 Par ailleurs, le programme 102 est le principal financeur :
 
-• de Pôle emploi et de l’EPIDE (voir ci-dessous) ;
+- de Pôle emploi et de l’EPIDE (voir ci-dessous) ;
 
-• des Écoles de la 2ème chance (21 M€ de CP versés en 2018) ;
+- des Écoles de la 2ème chance (21 M€ de CP versés en 2018) ;
 
-• des Maisons de l’emploi (10 M€).
+- des Maisons de l’emploi (10 M€).
 
 #### 2.3.2 Les principaux dispositifs du programme 103
 
@@ -1712,11 +1534,9 @@ Une des deux mesures du plan d’urgence pour l’emploi initié en 2016 consist
 
 Au total, cette mesure a représenté un coût de 1 345 M€, dont :
 
-• 952 M€ de CP au titre de 2016 (contre 999 M€ d’AE engagées
+- 952 M€ de CP au titre de 2016 (contre 999 M€ d’AE engagées initialement), pour 367 982 formations supplémentaires par rapport au socle de 2015 établi à 537 082 formations. Dans le détail, les régions ont réalisé 70 % de l’objectif consolidé de formations supplémentaires conventionnés. La sous-réalisation des régions a été compensée par la sur-exécution de l’objectif de Pôle emploi : l’opérateur a financé 281 782 formations supplémentaires, soit 136 % de l’objectif initial fixé dans la convention nationale.
 
-initialement), pour 367 982 formations supplémentaires par rapport au socle de 2015 établi à 537 082 formations. Dans le détail, les régions ont réalisé 70 % de l’objectif consolidé de formations supplémentaires conventionnés. La sous-réalisation des régions a été compensée par la sur-exécution de l’objectif de Pôle emploi : l’opérateur a financé 281 782 formations supplémentaires, soit 136 % de l’objectif initial fixé dans la convention nationale.
-
-• 395 M€ de CP au titre de 2017 (sur 493 M€ d’AE engagés), pour 179 896 formations supplémentaires par rapport au niveau de référence de 2015. Un nombre moins important de régions se sont réengagés sur l’ensemble de l’année : certains ne se sont engagés que sur un semestre, d’autres n’ont pas souhaité s’engager avec l’État en 2017, ce qui a conduit à transférer à Pôle emploi les objectifs de formation correspondants. Les régions ont été plus performantes, avec un taux de réalisation de leur objectif de 84 % (29 389 formations supplémentaires). Pôle emploi a quasiment financé l’intégralité des formations supplémentaires sur lesquelles elle s’était engagée (144 300 formations supplémentaires pour un objectif conventionné à 144 808).
+- 395 M€ de CP au titre de 2017 (sur 493 M€ d’AE engagés), pour 179 896 formations supplémentaires par rapport au niveau de référence de 2015. Un nombre moins important de régions se sont réengagés sur l’ensemble de l’année : certains ne se sont engagés que sur un semestre, d’autres n’ont pas souhaité s’engager avec l’État en 2017, ce qui a conduit à transférer à Pôle emploi les objectifs de formation correspondants. Les régions ont été plus performantes, avec un taux de réalisation de leur objectif de 84 % (29 389 formations supplémentaires). Pôle emploi a quasiment financé l’intégralité des formations supplémentaires sur lesquelles elle s’était engagée (144 300 formations supplémentaires pour un objectif conventionné à 144 808).
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
@@ -1754,9 +1574,9 @@ La deuxième mesure du plan d’urgence consistait en une prime à l’embauche 
 
 2 860 M€ ont été versés depuis le début du dispositif. On constate une perte entre le niveau d’engagement et le niveau de décaissement réel, compte tenu :
 
-• d’un taux de chute de 8,8 % entre les demandes adressées à l’ASP, gestionnaire du dispositif, et celles validées ;
+- d’un taux de chute de 8,8 % entre les demandes adressées à l’ASP, gestionnaire du dispositif, et celles validées ;
 
-• de la part des contrats éligibles rompus avant leur fin prévisionnelle (11,2 % au bout de six mois et 22,3 % au bout d’un an)46. Ce taux de chute est probablement sous-estimé car il n’est basé que sur les déclarations de rupture faites à l’ASP par les employeurs.
+- de la part des contrats éligibles rompus avant leur fin prévisionnelle (11,2 % au bout de six mois et 22,3 % au bout d’un an)46. Ce taux de chute est probablement sous-estimé car il n’est basé que sur les déclarations de rupture faites à l’ASP par les employeurs.
 
 Les dernières demandes d’aide étant arrivées au plus tard six mois après la clôture du dispositif (soit le 31 décembre 2017), la LFI 2018 ne prévoyait aucune nouvelle AE. Par conséquent, l’enjeu budgétaire sur ce dispositif est de mandater les restes à payer, sur la base des remontées de dépenses et des pièces justificatives transmises par les employeurs à l’ASP.
 
@@ -1806,28 +1626,22 @@ Les dispositifs visant à favoriser la création d’emplois ont représenté en
 
 Cette forte augmentation (+ 34,7 %) s’explique par la hausse des compensations d’exonérations de charges sociales, en raison de la conjonction de plusieurs facteurs :
 
-• la budgétisation sur douze mois (au lieu de onze en 2017) des aides à
+- la budgétisation sur douze mois (au lieu de onze en 2017) des aides à domicile auprès des particuliers fragiles (1 792 M€ de CP contre 1 547 M€ de CP en 2017) et du dispositif d’aide à la création et la reprise d’entreprises par des demandeurs d’emploi - ACCRE (18 M€ selon l’estimation retenue en LFI) ;
 
-domicile auprès des particuliers fragiles (1 792 M€ de CP contre 1 547 M€ de CP en 2017) et du dispositif d’aide à la création et la reprise d’entreprises par des demandeurs d’emploi - ACCRE (18 M€ selon l’estimation retenue en LFI) ;
-
-• la mensualisation des cotisations sociales suite au passage à la DSN le
+- la mensualisation des cotisations sociales suite au passage à la DSN le
 
 1er janvier 2018. L’effet de ce changement des règles de liquidation sur l’exonération forfaitaire de cotisations sociales patronales au titre des rémunérations relatives aux heures supplémentaires (« TEPA ») est estimé à 38 M€, soit environ un tiers de l’augmentation du niveau de consommation de ce dispositif par rapport à 2017 ;
 
-• l’augmentation tendancielle du coût du dispositif TEPA (+81 M€)
+- l’augmentation tendancielle du coût du dispositif TEPA (+81 M€)
 
 compte tenu de l’augmentation de la masse salariale et des effectifs ;
 
-• une difficulté particulière de budgétisation sur le dispositif ACCRE
-
-(295 M€ de CP en 2018 contre 217 M€ de CP en LFI 2018), en hausse de + 44,2 % par rapport à l’année dernière. La difficulté est liée à la définition du montant de cotisations théoriques auquel s’impute l’exonération. Cette incertitude s’est mécaniquement répercutée sur le calcul du manque à gagner pour les régimes découlant de l’exonération, et donc sur l’estimation du montant de la compensation de l’État. Le coût de l’exonération a été révisé à la hausse courant 2018 : pour l’exercice 2017, la dette de l’État à l’égard de la sécurité sociale a été actualisée de 65 M€ à 93 M€ (pour la seule ligne ACCRE) et pour l’exercice 2018, la prévision d’exécution s’est accrue de 136 M€, soit une augmentation de + 62,7 % par rapport à la LFI. Compte tenu des besoins de documentation complémentaire du responsable de programme sur les sous-jacents de cette évolution, il a été décidé, en accord avec la direction du budget, que la facture supplémentaire de 136 M€ ne serait honorée qu’à hauteur de 78 M€. Des travaux avec les régimes seront réalisés en 2019 pour affiner la compréhension des montants à compenser. À ce stade, la prévision relative à l’exonération de charges au titre de l’ACCRE dont bénéficient les travailleurs indépendants est assurée par la CNDSSTI50. Des travaux sont en cours pour mieux comprendre la source des écarts entre la prévision et les montants effectivement constatés sur l’année 2018. Cette prévision sera confiée à l’Acoss dans le cadre de la suppression du RSI, au plus tard début 2020. Selon l’Acoss, le rapprochement des équipes qui seront chargées de cette prévision des données fines devrait être de nature à en faciliter l’élaboration. Pour la DGEFP, le pilotage de la dépense se heurte cependant à une double difficulté : les ordres de grandeur financiers pertinents pour la gestion de la Sécurité sociale sont très largement supérieurs à ceux nécessaires au pilotage du budget des programmes 102 et 103 ; de ce fait, les travaux de prévision réalisés par les organismes de sécurité sociale pour leurs propres besoins ne sont pas toujours suffisants pour répondre à ceux de la DGEFP. De plus, la DGEFP ne dispose pas de la tutelle sur ces organismes, qui collectent les données relatives aux cotisations et réalisent les prévisions, si bien qu’il lui est difficile d’obtenir les données et de développer ses propres modèles. Le projet de révision de la convention liant l’État et l’Acoss, qui doit intervenir courant 2019, devrait constituer notamment le support pour  approfondir la relation financière entre l’État et la sécurité sociale  ;
+- une difficulté particulière de budgétisation sur le dispositif ACCRE (295 M€ de CP en 2018 contre 217 M€ de CP en LFI 2018), en hausse de + 44,2 % par rapport à l’année dernière. La difficulté est liée à la définition du montant de cotisations théoriques auquel s’impute l’exonération. Cette incertitude s’est mécaniquement répercutée sur le calcul du manque à gagner pour les régimes découlant de l’exonération, et donc sur l’estimation du montant de la compensation de l’État. Le coût de l’exonération a été révisé à la hausse courant 2018 : pour l’exercice 2017, la dette de l’État à l’égard de la sécurité sociale a été actualisée de 65 M€ à 93 M€ (pour la seule ligne ACCRE) et pour l’exercice 2018, la prévision d’exécution s’est accrue de 136 M€, soit une augmentation de + 62,7 % par rapport à la LFI. Compte tenu des besoins de documentation complémentaire du responsable de programme sur les sous-jacents de cette évolution, il a été décidé, en accord avec la direction du budget, que la facture supplémentaire de 136 M€ ne serait honorée qu’à hauteur de 78 M€. Des travaux avec les régimes seront réalisés en 2019 pour affiner la compréhension des montants à compenser. À ce stade, la prévision relative à l’exonération de charges au titre de l’ACCRE dont bénéficient les travailleurs indépendants est assurée par la CNDSSTI50. Des travaux sont en cours pour mieux comprendre la source des écarts entre la prévision et les montants effectivement constatés sur l’année 2018. Cette prévision sera confiée à l’Acoss dans le cadre de la suppression du RSI, au plus tard début 2020. Selon l’Acoss, le rapprochement des équipes qui seront chargées de cette prévision des données fines devrait être de nature à en faciliter l’élaboration. Pour la DGEFP, le pilotage de la dépense se heurte cependant à une double difficulté : les ordres de grandeur financiers pertinents pour la gestion de la Sécurité sociale sont très largement supérieurs à ceux nécessaires au pilotage du budget des programmes 102 et 103 ; de ce fait, les travaux de prévision réalisés par les organismes de sécurité sociale pour leurs propres besoins ne sont pas toujours suffisants pour répondre à ceux de la DGEFP. De plus, la DGEFP ne dispose pas de la tutelle sur ces organismes, qui collectent les données relatives aux cotisations et réalisent les prévisions, si bien qu’il lui est difficile d’obtenir les données et de développer ses propres modèles. Le projet de révision de la convention liant l’État et l’Acoss, qui doit intervenir courant 2019, devrait constituer notamment le support pour approfondir la relation financière entre l’État et la sécurité sociale ;
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-• dans une moindre mesure, l’augmentation des crédits consommés
-
-(7 M€ de CP par rapport à 2017) au titre des exonérations territoriales de charges sociales dans les zones de revitalisation rurales (ZRR) et les bassins d’emploi à redynamiser (BER).
+- dans une moindre mesure, l’augmentation des crédits consommés (7 M€ de CP par rapport à 2017) au titre des exonérations territoriales de charges sociales dans les zones de revitalisation rurales (ZRR) et les bassins d’emploi à redynamiser (BER).
 
 La Cour réitère le constat que ces dépenses, bien que rattachées à la mission Travail et emploi, ne sont pas pilotées par le responsable de programme, comme l’a mis en évidence l’aléa de gestion rencontré sur la compensation de l’exonération ACCRE. Le suivi de ces dispositifs par la DGEFP se limite aux appels de fonds transmis par les organismes de Sécurité sociale en cours d’année. La DSS va faire évoluer le format des fiches transmises trimestriellement aux responsables de programmes afin d’expliciter par dispositif d’exonération les hypothèses sous-jacentes utilisées accompagnant l’envoi des chiffres. Par ailleurs, il convient de s’interroger sur l’évolution de ces dispositifs spécifiques pour tenir compte du renforcement des allègements généraux avec la pérennisation du crédit d’impôt pour la compétitivité et l’emploi (CICE). Toutefois, dans sa réponse, la DGEFP pointe un décalage entre ses propres besoins circonscrits aux dispositifs faisant l’objet d’une compensation via le programme 103 et les volumes financiers auxquels sont confrontés les organismes de sécurité sociale.
 
@@ -1842,13 +1656,9 @@ La Cour réitère le constat que ces dépenses, bien que rattachées à la missi
 
 Le programme 103 participe au financement de deux systèmes d’information dans le champ de la formation professionnelle :
 
-• celui consacré au compte personnel de formation (CPF)51, qui recense
+- celui consacré au compte personnel de formation (CPF)51, qui recense les droits à formation acquis tout au long de la vie active et les formations dont peut bénéficier le titulaire. Depuis le 1er janvier 2019, le CPF est alimenté en euros et non plus en heures52 ;
 
-les droits à formation acquis tout au long de la vie active et les formations dont peut bénéficier le titulaire. Depuis le 1er janvier 2019, le CPF est alimenté en euros et non plus en heures52 ;
-
-• celui consacré au compte personnel d’activité (CPA)53, qui se compose
-
-du CPF, du compte professionnel de prévention (C2P) et du compte d’engagement citoyen (C2C). Chacun de ses comptes permet d’acquérir des droits à formation.
+- celui consacré au compte personnel d’activité (CPA)53, qui se compose du CPF, du compte professionnel de prévention (C2P) et du compte d’engagement citoyen (C2C). Chacun de ses comptes permet d’acquérir des droits à formation.
 
 Les deux systèmes d’information CPF et CPA ont fusionné en 2018.
 
@@ -1871,19 +1681,15 @@ En 2018, la dépense exécutée au titre du CPF s’est élevée à 16 M€ en A
 
 Les dépenses d’intervention (titre 6) sur le programme 111 s’établissent en 2018 à 113 M€ en AE et 47 M€ en CP, en baisse de 11,3 % par rapport à 2017. Elles concernent à titre principal le financement du dialogue social (33 M€ en CP), dans le cadre du fonds paritaire de financement des organisations syndicales et patronales issu de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. S’y ajoutent notamment :
 
-• la formation des conseillers prud’homaux (8,6 M€ en AE et 7,6 M€ en
+- la formation des conseillers prud’homaux (8,6 M€ en AE et 7,6 M€ en
 
 CP ; en hausse par rapport à 2017) ;
 
-• les études (2,6 M€ en AE et 2,7 M€ en CP) ;
+- les études (2,6 M€ en AE et 2,7 M€ en CP) ;
 
-• le développement du dialogue social et de la négociation collective,
+- le développement du dialogue social et de la négociation collective, notamment dans les petites entreprises, l’artisanat ou encore le secteur agricole (1,5 M€ en AE et 1,6 M€ en CP) ;
 
-notamment dans les petites entreprises, l’artisanat ou encore le secteur agricole (1,5 M€ en AE et 1,6 M€ en CP) ;
-
-• le fonds d’amélioration des conditions de travail (FACT) (1,2 M€ en AE
-
-et en CP), géré par l’agence nationale d’amélioration des conditions de travail (ANACT), et qui finance, à l’initiative des employeurs et des projets d’expérimentation dans ce domaine.
+- le fonds d’amélioration des conditions de travail (FACT) (1,2 M€ en AE et en CP), géré par l’agence nationale d’amélioration des conditions de travail (ANACT), et qui finance, à l’initiative des employeurs et des projets d’expérimentation dans ce domaine.
 
 <!-- p. 73 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 73 -->
@@ -1947,29 +1753,17 @@ Les montants les plus significatifs en matière de dépenses fiscales se concent
 
 Avec 12 dispositifs pour un coût estimé à 6 665 M€ en 2018, le programme 103 concentre 52 % des dépenses fiscales et 79 % de leur coût. Les dépenses fiscales concernent majoritairement le secteur des services à la personne :
 
-• réduction ou crédit d’impôt sur le revenu (IR) au titre de l’emploi d’un
+- réduction ou crédit d’impôt sur le revenu (IR) au titre de l’emploi d’un salarié à domicile (pour un coût estimé à 4 665 M€ en 2018) ;
 
-salarié à domicile (pour un coût estimé à 4 665 M€ en 2018) ;
+- exonération de TVA pour les services rendus aux personnes physiques par les associations agrées en application de l’article L.7232-1 du code du travail (553 M€) ;
 
-• exonération de TVA pour les services rendus aux personnes physiques
+- taux réduit de TVA pour certains services d’aide à la personne (223 M€) ;
 
-par les associations agrées en application de l’article L.7232-1 du code du travail (553 M€) ;
+- exonération de TVA pour les activités de garde d’enfants de moins de trois ans (70 M€) ;
 
-• taux réduit de TVA pour certains services d’aide à la personne
+- exonération d’impôt sur les sociétés (IS) pour les associations fournissant des services à la personne (40 M€) ;
 
-(223 M€) ;
-
-• exonération de TVA pour les activités de garde d’enfants de moins de
-
-trois ans (70 M€) ;
-
-• exonération d’impôt sur les sociétés (IS) pour les associations
-
-fournissant des services à la personne (40 M€) ;
-
-• exonération d’IR au titre des aides versées aux salariés par les
-
-employeurs ou les comités d’entreprise pour financer des services à la personne (35 M€).
+- exonération d’IR au titre des aides versées aux salariés par les employeurs ou les comités d’entreprise pour financer des services à la personne (35 M€).
 
 Jusqu’en 2017, l’objectif indiqué pour ces différents dispositifs était de « développer les emplois de service à la personne ». Toutefois, les documents budgétaires ne fournissent aucune indication quant au nombre d’emplois concernés, ni a fortiori quant à la performance du dispositif en termes de sauvegarde ou de création d’emplois. Les autres objectifs éventuellement poursuivis par le dispositif (faciliter la garde des jeunes enfants, répondre aux besoins des personnes vulnérables, etc.) – et qui pourraient justifier un rattachement au moins subsidiaire à d’autres programmes – ne sont pas davantage évalués.
 
@@ -1978,23 +1772,17 @@ Jusqu’en 2017, l’objectif indiqué pour ces différents dispositifs était d
 
 S’y ajoutent notamment plusieurs dispositifs en faveur du développement de l’alternance et de la formation professionnelle :
 
-• exonération du salaire des apprentis et des gratifications versées aux
+- exonération du salaire des apprentis et des gratifications versées aux stagiaires (à compter du 12 juillet 2014) (455 M€) ;
 
-stagiaires (à compter du 12 juillet 2014) (455 M€) ;
+- crédit d’IS ou d’IR en faveur de l’apprentissage (211 M€) ;
 
-• crédit d’IS ou d’IR en faveur de l’apprentissage (211 M€) ;
-
-• crédit d’IS ou d’IR au titre de la formation des chefs d’entreprise
-
-(50 M€).
+- crédit d’IS ou d’IR au titre de la formation des chefs d’entreprise (50 M€).
 
 #### 3.1.2 Sur le programme 111
 
 Sept dépenses fiscales sont rattachées au programme 111, pour un coût estimé à 1 679 M€ en 2018. Les deux principaux dispositifs concernent le secteur de la restauration collective :
 
-• Taux réduit de TVA sur la fourniture de repas par les cantines
-
-d’entreprises ou d’administration et les cantines scolaires (975 M€) :
+- Taux réduit de TVA sur la fourniture de repas par les cantines d’entreprises ou d’administration et les cantines scolaires (975 M€) :
 
 L’objectif du dispositif est d’améliorer le cadre de travail des salariés en leur permettant de bénéficier d’une offre de restauration à moindre coût que l’offre autour des lieux où ils travaillent. Aussi, le choix de l’entreprise de proposer une offre de restauration indépendante est assorti d’un taux de TVA réduit à 10%.
 
@@ -2002,9 +1790,7 @@ L'exercice d'évaluation demeure complexe car il existe une forte asymétrie d'i
 
 De ce fait, la mesure du caractère incitatif de ces mesures et de son intensité apparaît délicate, notamment pour définir la norme qui peut motiver l’éventuelle limitation ou suppression de la dépense fiscale.
 
-• Exonération d’IR au titre de la participation des employeurs au
-
-financement des titres-restaurant (396 M€) :
+- Exonération d’IR au titre de la participation des employeurs au financement des titres-restaurant (396 M€) :
 
 Le rattachement de ces dépenses au programme 111 n’est pas lié à une décision du responsable de programme mais aux finalités de celui-ci, indépendamment du fait qu’elles constituent ou non un levier d’action pour la mise en œuvre du programme. Le responsable de programme ne pilote pas ces dépenses. Les résultats obtenus de cette mesure en terme de chiffrage ne peuvent être que constatés par le programme 111, a posteriori, lors de l’élaboration des rapports annuels de performance.
 
@@ -2077,13 +1863,9 @@ L’exécution 2018 supérieure au montant prévu en LFI (51 M€) a visé à co
 
 Le montant total des subventions versées à l’Afpa en 2018 s’est élevé à 250 M€ :
 
-• 109 M€ au titre de la SCSP56 afin de financer les activités de service
+- 109 M€ au titre de la SCSP56 afin de financer les activités de service public confiées à l’Afpa (présence territoriale afin d’assurer l’égalité d’accès à la formation professionnelle, ingénierie de certification professionnelle pour le compte de l’État, appui aux opérateurs du conseil en évolution professionnelle et incubateur des formations aux métiers et compétences émergentes) ;
 
-public confiées à l’Afpa (présence territoriale afin d’assurer l’égalité d’accès à la formation professionnelle, ingénierie de certification professionnelle pour le compte de l’État, appui aux opérateurs du conseil en évolution professionnelle et incubateur des formations aux métiers et compétences émergentes) ;
-
-• 141 M€ de subventions exceptionnelles, couvertes par des
-
-redéploiements de crédits au sein du programme 103 et un virement d’AE depuis le programme 102, afin d’éviter une cessation de paiement. Les versements ont été fractionnés tout au long de l’année, en fonction des besoins réels de trésorerie. Des comités de trésorerie sont organisés mensuellement puis bimensuellement en fin d’année pour que la couverture des besoins financiers soit la plus précise possible.
+- 141 M€ de subventions exceptionnelles, couvertes par des redéploiements de crédits au sein du programme 103 et un virement d’AE depuis le programme 102, afin d’éviter une cessation de paiement. Les versements ont été fractionnés tout au long de l’année, en fonction des besoins réels de trésorerie. Des comités de trésorerie sont organisés mensuellement puis bimensuellement en fin d’année pour que la couverture des besoins financiers soit la plus précise possible.
 
 [^55]: 55 L’Agence nationale pour la formation professionnelle des adultes (Afpa) : une réforme impérative, rapport public annuel, Cour des comptes, février 2019 56 109 M€ ont été versés sur les 110 M€ prévus en LFI 2018, au vu des justificatifs attestant de la réalisation effective des missions de service public.
 
@@ -2140,16 +1922,14 @@ Entre 2017 et 2018, le montant des subventions versées à l’EPIDE est passé 
 
 Cette baisse globale de la subvention effectivement versée est toutefois le résultat de deux mouvements contraires :
 
-• La subvention pour charges de service public a augmenté d’environ
+- La subvention pour charges de service public a augmenté d’environ
 
 1 M€ (de 50,9M€ en 2017 à 51,8M€ en 2018), traduisant notamment l’augmentation du nombre de places en 2019 avec l’extension du 19ème centre (+ 60 places) et tenant compte par ailleurs des besoins financiers réels de l’établissement au vu de l’occupation des places ouvertes globalement dans les centres ;
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-• Le non-versement de dotations en fonds propres en 2018, alors qu’un
-
-paiement de 2,9 M€ avait été effectué en 2017 soldant ainsi les dépenses liées aux créations des 19e et 20e centres. En ce qui concerne les emplois, le nombre d’ETPT 2018 est en augmentation par rapport à l’année 2017 (+ 20 ETPT) du fait des recrutements effectués pour accompagner la montée en charge du 19e centre. L’exécution de 1 090 ETPT est conforme au plafond fixé par la LFI 2018 et retraité du report de l’ouverture du 20e centre (1157 ETPT en 2018 desquels sont déduits 53 ETPT nécessaires au fonctionnement du 20e centre soit 1 104 ETPT).
+- Le non-versement de dotations en fonds propres en 2018, alors qu’un paiement de 2,9 M€ avait été effectué en 2017 soldant ainsi les dépenses liées aux créations des 19e et 20e centres. En ce qui concerne les emplois, le nombre d’ETPT 2018 est en augmentation par rapport à l’année 2017 (+ 20 ETPT) du fait des recrutements effectués pour accompagner la montée en charge du 19e centre. L’exécution de 1 090 ETPT est conforme au plafond fixé par la LFI 2018 et retraité du report de l’ouverture du 20e centre (1157 ETPT en 2018 desquels sont déduits 53 ETPT nécessaires au fonctionnement du 20e centre soit 1 104 ETPT).
 
 ###### 3.2.4.2 Centre Inffo
 
@@ -2201,13 +1981,9 @@ Les crédits mobilisés sur le programme 102 sont concentrés sur la Garantie je
 
 Le programme 103 est mobilisé à travers le financement :
 
-• d’un million d’actions de formations en direction des demandeurs
+- d’un million d’actions de formations en direction des demandeurs d’emploi faiblement qualifiés, auxquelles s’ajoute 250 000 actions de formation ouvertes à distance (FOAD) ;
 
-d’emploi faiblement qualifiés, auxquelles s’ajoute 250 000 actions de formation ouvertes à distance (FOAD) ;
-
-• de 470 000 actions de formation en direction des jeunes décrocheurs,
-
-auxquelles s’ajoutent 330 000 actions de préparation aux dispositifs d’alternance.
+- de 470 000 actions de formation en direction des jeunes décrocheurs, auxquelles s’ajoutent 330 000 actions de préparation aux dispositifs d’alternance.
 
 Par comparaison avec les précédents plans exceptionnels en faveur de la formation professionnelle58, le PIC met l’accent sur les formations longues et qualifiantes ainsi que sur l’accompagnement des bénéficiaires avant, pendant et après l’action de formation.
 
@@ -2215,15 +1991,11 @@ La mise en œuvre du PIC prend trois formes.
 
 D’une part, la signature de conventions d’amorçage avec 18 régions et Pôle emploi, en prélude des futurs pactes pluriannuels d’investissement dans les compétences (PRIC) en cours de négociation. Les signataires ont pris trois engagements :
 
-• maintenir leur effort propre d’entrées en formation au niveau
+- maintenir leur effort propre d’entrées en formation au niveau d’engagement constaté en 2015 ;
 
-d’engagement constaté en 2015 ;
+- réserver 50 % de ce « socle » aux personnes peu ou pas qualifiées ou à certaines formations (remise à niveau, maîtrise des savoirs de base, remobilisation, aide à l’élaboration de projet) ;
 
-• réserver 50 % de ce « socle » aux personnes peu ou pas qualifiées ou à
-
-certaines formations (remise à niveau, maîtrise des savoirs de base, remobilisation, aide à l’élaboration de projet) ;
-
-• réaliser un volume de formations supplémentaire, au cours de l’années
+- réaliser un volume de formations supplémentaire, au cours de l’années
 
 2018, à destination des mêmes publics ou formations-cibles.
 
@@ -2259,22 +2031,16 @@ Les crédits rattachés au PIC dérogent aux règles de gestion budgétaire à t
 
 Le plan de financement du PIC repose à la fois sur :
 
-• des crédits du budget général de l’État, par redéploiement au sein de la
+- des crédits du budget général de l’État, par redéploiement au sein de la mission Travail et emploi (600 M€);
 
-mission Travail et emploi (600 M€);
-
-• des contributions des employeurs, rattachées par voie de fonds de
-
-concours à la mission Travail et emploi, par le biais de versements effectués par le FPSPP (250 M€ en 2018, dont 242 M€ rattachés au programme 103 et 8 M€ au programme 155), puis chaque année à partir de 2019, par France compétences 60 ;
+- des contributions des employeurs, rattachées par voie de fonds de concours à la mission Travail et emploi, par le biais de versements effectués par le FPSPP (250 M€ en 2018, dont 242 M€ rattachés au programme 103 et 8 M€ au programme 155), puis chaque année à partir de 2019, par France compétences 60 ;
 
 [^60]: 60 Institution nationale publique créée par la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, France compétences s’est substituée au FPSPP le 1er janvier 2019.
 
 <!-- p. 87 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 87 -->
 
-• marginalement, des financements européens (FSE et IEJ). Un fonds de
-
-concours de 6,1 M€ a été rattaché en 2018 au programme 102 au titre du cofinancement de la garantie jeunes.
+- marginalement, des financements européens (FSE et IEJ). Un fonds de concours de 6,1 M€ a été rattaché en 2018 au programme 102 au titre du cofinancement de la garantie jeunes.
 
 La Cour s’interroge sur la régularité des fonds de concours versés par les entreprises via le FPSPP en 2018, puis France compétences à partir de 2019. L’article 17 de la loi organique relative aux lois de finances61 dispose en effet que « les fonds de concours sont constitués (…) par des fonds à caractère non fiscal versés par des personnes morales ou physiques pour concourir à des dépenses d’intérêt public(…). L’emploi des fonds doit être conforme à l’intention de la partie versante ».
 
@@ -2282,11 +2048,9 @@ Or, en l’occurrence, les ressources rattachées sont issues d’un prélèveme
 
 En outre, le caractère volontaire du versement est discutable :
 
-• le fonds de concours de 250 M€ provenant d’un versement du FPSPP a
+- le fonds de concours de 250 M€ provenant d’un versement du FPSPP a été inscrit dès l’été 2017 dans le projet de loi de finances 2018 alors que les discussions entre l’État et les partenaires sociaux n’avaient pas encore été engagées. Selon la direction du budget, le caractère volontaire du versement est bien vérifié dans la mesure où il a été ultérieurement inscrit dans l’annexe financière 2017 du FPSPP, document de nature conventionnelle signé par l’État et le FPSPP. Par ailleurs, l’emploi des fonds serait bien conforme à l’intention de la partie versante dans la mesure où les fonds ont été rattachés au programme 103, qui porte sur les dépenses de formation professionnelle. Toutefois, la négociation de l’annexe financière à la convention-cadre du FPSPP liant l’État et les partenaires sociaux s’est déroulée alors que la suppression du FPSPP avait déjà été annoncée dans le cadre de la future réforme de la formation professionnelle. Par ailleurs, la contribution des partenaires sociaux aux plans précédents en faveur de la formation professionnelle n’a jamais transité par le budget de l’État et a toujours financé des dispositifs institués par les partenaires sociaux et non les conventions conclues entre l’État et les régions.
 
-été inscrit dès l’été 2017 dans le projet de loi de finances 2018 alors que les discussions entre l’État et les partenaires sociaux n’avaient pas encore été engagées. Selon la direction du budget, le caractère volontaire du versement est bien vérifié dans la mesure où il a été ultérieurement inscrit dans l’annexe financière 2017 du FPSPP, document de nature conventionnelle signé par l’État et le FPSPP. Par ailleurs, l’emploi des fonds serait bien conforme à l’intention de la partie versante dans la mesure où les fonds ont été rattachés au programme 103, qui porte sur les dépenses de formation professionnelle. Toutefois, la négociation de l’annexe financière à la convention-cadre du FPSPP liant l’État et les partenaires sociaux s’est déroulée alors que la suppression du FPSPP avait déjà été annoncée dans le cadre de la future réforme de la formation professionnelle. Par ailleurs, la contribution des partenaires sociaux aux plans précédents en faveur de la formation professionnelle n’a jamais transité par le budget de l’État et a toujours financé des dispositifs institués par les partenaires sociaux et non les conventions conclues entre l’État et les régions.
-
-• l’article L.6123-5 du code du travail issu de la loi du 5 septembre 2018 prévoit que France compétences a notamment pour mission d’assurer des 61 Loi organique n° 2001-692 du 1er août 2011 relative aux lois de finances. 62 Code du travail, art. L.6131-2.
+- l’article L.6123-5 du code du travail issu de la loi du 5 septembre 2018 prévoit que France compétences a notamment pour mission d’assurer des 61 Loi organique n° 2001-692 du 1er août 2011 relative aux lois de finances. 62 Code du travail, art. L.6131-2.
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
@@ -2304,13 +2068,9 @@ Recommandation n°8 (DB, DGEFP) : Présenter dans les documents budgétaires (PA
 
 Concernant le volet performance, le PIC fait l’objet d’un suivi à travers trois indicateurs spécifiques :
 
-• l’indicateur 3 .4 « Taux de sortie positive vers l’emploi et l’autonomie
+- l’indicateur 3 .4 « Taux de sortie positive vers l’emploi et l’autonomie des jeunes ayant bénéficié de la garantie jeunes » du programme 102, apparu dans le PAP 2018, dont la cible prévisionnelle de réalisation est passée de 60 % à 72 % dans le PAP 2019 ;
 
-des jeunes ayant bénéficié de la garantie jeunes » du programme 102, apparu dans le PAP 2018, dont la cible prévisionnelle de réalisation est passée de 60 % à 72 % dans le PAP 2019 ;
-
-• les indicateurs 5.1 « Part des personnes en recherche d’emploi
-
-bénéficiaires de la formation professionnelle » (cible 2020 : 38 %) et 5 .2  « Part des personnes en recherche d’emploi peu ou faiblement qualifiées bénéficiaires d’au moins une action de formation professionnelle » (la cible varie selon les publics-cibles de 56 à 68 %) apparus dans le PAP 2019 sous l’objectif n°5 « Edifier une société de la compétence : contribution du programme d’investissement dans les compétences ».
+- les indicateurs 5.1 « Part des personnes en recherche d’emploi bénéficiaires de la formation professionnelle » (cible 2020 : 38 %) et 5 .2 « Part des personnes en recherche d’emploi peu ou faiblement qualifiées bénéficiaires d’au moins une action de formation professionnelle » (la cible varie selon les publics-cibles de 56 à 68 %) apparus dans le PAP 2019 sous l’objectif n°5 « Edifier une société de la compétence : contribution du programme d’investissement dans les compétences ».
 
 ### 3.4 Les programmes d’investissements d’avenir
 
@@ -2318,13 +2078,9 @@ bénéficiaires de la formation professionnelle » (cible 2020 : 38 %) et 5 .2  
 
 La LFR 2010 relative au programme d’investissement d’avenir (PIA) a créé, en faveur de l’alternance (contrat d’apprentissage et contrat de professionnalisation), un programme doté de 500 M€, articulé autour de deux actions :
 
-• la création, l’extension ou la reconversion de centres et organismes
+- la création, l’extension ou la reconversion de centres et organismes de formation (250 M€) ;
 
-de formation (250 M€) ;
-
-• la création ou la consolidation de solutions d’hébergement
-
-(250 M€).
+- la création ou la consolidation de solutions d’hébergement (250 M€).
 
 Cette enveloppe a été ramenée à 450 M€ après redéploiement.
 
@@ -2360,13 +2116,9 @@ Source : Cour des comptes
 
 On constate plusieurs effets périmètre budgétaire au cours des dernières années :
 
-• pour les dépenses fiscales, la forte diminution observée en 2016 est liée
+- pour les dépenses fiscales, la forte diminution observée en 2016 est liée à l’extinction de la prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité, qui a été remplacée par la prime d’activité à compter du 1er janvier 2016. La forte augmentation des dépenses fiscales depuis deux ans (+ 19 % entre 2017 et 2018) est liée à la généralisation du crédit d’impôt au titre de l’emploi d’un salarié à domicile (+ 1 160 M€) ;
 
-à l’extinction de la prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité, qui a été remplacée par la prime d’activité à compter du 1er janvier 2016. La forte augmentation des dépenses fiscales depuis deux ans (+ 19 % entre 2017 et 2018) est liée à la généralisation du crédit d’impôt au titre de l’emploi d’un salarié à domicile (+ 1 160 M€) ;
-
-• pour les dépenses budgétaires, la forte augmentation constatée en 2017
-
-(+ 20 %) traduit l’impact du plan d’urgence pour l’emploi (+ 1 332 M€) et la budgétisation de nouvelles compensations d’exonération de cotisations sociales au titre des aides à domicile (1 547 M€).
+- pour les dépenses budgétaires, la forte augmentation constatée en 2017 (+ 20 %) traduit l’impact du plan d’urgence pour l’emploi (+ 1 332 M€) et la budgétisation de nouvelles compensations d’exonération de cotisations sociales au titre des aides à domicile (1 547 M€).
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
@@ -2381,17 +2133,11 @@ Le développement relatif à la performance s’intègre dans l’engagement pri
 
 Pour la mission Travail et emploi, la DGEFP distingue trois types d’indicateurs63 :
 
-• les indicateurs de performance, inscrits dans la loi organique n°2001-962
+- les indicateurs de performance, inscrits dans la loi organique n°2001-962 du 1er août 2001 relative aux lois de finances (LOLF), qui sont, dans la mesure du possible, mis en cohérence avec les indicateurs retenus dans les contrats d’objectifs et de performance des opérateurs, notamment Pôle emploi ;
 
-du 1er août 2001 relative aux lois de finances (LOLF), qui sont, dans la mesure du possible, mis en cohérence avec les indicateurs retenus dans les contrats d’objectifs et de performance des opérateurs, notamment Pôle emploi ;
+- les indicateurs de pilotage des politiques de l’emploi, extraits du système d’information décisionnel de la DGEFP et renseignés grâce à l’extranet POP64 alimenté par les opérateurs (notamment l’ASP pour les contrats aidés) ;
 
-• les indicateurs de pilotage des politiques de l’emploi, extraits du système
-
-d’information décisionnel de la DGEFP et renseignés grâce à l’extranet POP64 alimenté par les opérateurs (notamment l’ASP pour les contrats aidés) ;
-
-• les indicateurs utilisés dans le cadre du dialogue de gestion avec les
-
-services déconcentrés ou, au niveau régional, avec les missions locales. Seuls ces derniers sont utilisés dans un cadre budgétaire, pour moduler les crédits alloués entre structures d’un même réseau.
+- les indicateurs utilisés dans le cadre du dialogue de gestion avec les services déconcentrés ou, au niveau régional, avec les missions locales. Seuls ces derniers sont utilisés dans un cadre budgétaire, pour moduler les crédits alloués entre structures d’un même réseau.
 
 Pour la première catégorie d’indicateurs, les objectifs de performance figurant dans les projets et rapports annuels de performance (PAP et RAP) rattachés à la mission Travail et emploi sont restés stables depuis 2011. Le nombre d’indicateurs a été cependant fortement réduit depuis 2015 (47 indicateurs en 2011 contre 33 en 2015 et 2016, 32 en 2017 et 34 en 2018) afin de les recentrer sur les grandes orientations stratégiques.
 
@@ -2468,17 +2214,11 @@ Les cinq premiers indicateurs relatifs aux objectifs 1 « Favoriser l’accès e
 
 Les indicateurs évoluent fortement à l’occasion de chaque renégociation triennale de la convention tripartite. Cette situation peut créer des difficultés pour renseigner les indicateurs des PAP et des RAP, car les maquettes sont figées sur un triennal budgétaire, créant des décalages de calendrier :
 
-• Le triennal budgétaire n’est généralement pas aligné sur la durée des
+- Le triennal budgétaire n’est généralement pas aligné sur la durée des conventions tripartites. Par exemple : le triennal budgétaire 2015-2017 ne coïncide pas avec la période de la convention tripartite actuelle sur 4 ans (2015-2018). Ainsi, le prochain triennal 2018-2020 se trouve décalé par rapport à la prochaine convention tripartite qui prendra effet en 2019. Lorsque des indicateurs tripartites évoluent, cela implique en théorie de continuer à produire les anciens indicateurs pour les PAP-RAP, ce qui n’est pas toujours possible en cas d’évolution de la source d’information ou du mode de calcul.
 
-conventions tripartites. Par exemple : le triennal budgétaire 2015-2017 ne coïncide pas avec la période de la convention tripartite actuelle sur 4 ans (2015-2018). Ainsi, le prochain triennal 2018-2020 se trouve décalé par rapport à la prochaine convention tripartite qui prendra effet en 2019. Lorsque des indicateurs tripartites évoluent, cela implique en théorie de continuer à produire les anciens indicateurs pour les PAP-RAP, ce qui n’est pas toujours possible en cas d’évolution de la source d’information ou du mode de calcul.
+- De plus, les RAP d’une année N sont rédigés en N+1 et les PAP d’une année N+1 sont rédigés en N, ce qui implique d’avoir une visibilité suffisante sur les années passées et à venir. Ce facteur peut compliquer le choix des indicateurs et leur renseignement dans les maquettes PAP-RAP.
 
-• De plus, les RAP d’une année N sont rédigés en N+1 et les PAP d’une
-
-année N+1 sont rédigés en N, ce qui implique d’avoir une visibilité suffisante sur les années passées et à venir. Ce facteur peut compliquer le choix des indicateurs et leur renseignement dans les maquettes PAP-RAP.
-
-• Enfin, les cibles des indicateurs de la convention tripartite sont en
-
-général fixées par un comité de suivi tripartite décisionnaire, en juillet de l’année N, pour l’année N+1. Ces cibles font donc l’objet de négociations, et ne sont pas fixées unilatéralement. Les signataires de la convention tripartite n’ont donc pas nécessairement de visibilité sur l’horizon prévu par le triennal budgétaire. Cela peut parfois impliquer pour l’État de renseigner des cibles hypothétiques, sans que celles-ci aient été validées au niveau tripartite.
+- Enfin, les cibles des indicateurs de la convention tripartite sont en général fixées par un comité de suivi tripartite décisionnaire, en juillet de l’année N, pour l’année N+1. Ces cibles font donc l’objet de négociations, et ne sont pas fixées unilatéralement. Les signataires de la convention tripartite n’ont donc pas nécessairement de visibilité sur l’horizon prévu par le triennal budgétaire. Cela peut parfois impliquer pour l’État de renseigner des cibles hypothétiques, sans que celles-ci aient été validées au niveau tripartite.
 
 ###### 3.6.2.1 L’objectif de favoriser l’accès et le retour à l’emploi
 
@@ -2487,11 +2227,11 @@ L’atteinte de l’objectif est suivie à travers deux indicateurs : l’indica
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-##### • Évolution des indicateurs dans le temps
+##### Évolution des indicateurs dans le temps
 
 De nouveaux indicateurs figurant dans les PAP et RAP ont été choisis fin 2014 parmi ceux négociés par l’État, l’Unédic et Pôle emploi. Ces indicateurs ont été mis en production en 2015 par Pôle emploi. Certains des anciens indicateurs tripartites ont continué à être produits pendant un temps, d’autres ont été supprimés. Ainsi l’indicateur « Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription », a été supprimé et l’indicateur 1.1. « Évolution du nombre de retours à l’emploi » a été ajouté.
 
-##### • Modalités de calcul des indicateurs et analyse des résultats
+##### Modalités de calcul des indicateurs et analyse des résultats
 
 L’indicateur du nombre de retours à l’emploi vise à suivre l’amélioration de la performance de Pôle emploi en faveur du retour à l’emploi des demandeurs d’emploi depuis l’année de référence 2014 (3 613 870 retours à l’emploi) et à conjoncture constante. Le nombre de retours à l’emploi a augmenté de 3 729 507 en 2015 à 4 135 046 en septembre 2017, dépassant ainsi de 110 000 retours à l’emploi la cible annuelle fixée67.
 
@@ -2517,7 +2257,7 @@ Si les prévisions pour 2018 montrent une amélioration des résultats de l’in
 
 Si la DGEFP souhaite suivre de manière détaillée ces publics cibles, Pôle emploi considère qu’ils ne constituent pas des objectifs spécifiques mais plutôt de données d’éclairage issues de l’indicateur de retour à l’emploi. Ces objectifs n’ont d’ailleurs pas fait l’objet de négociation entre Pôle emploi et l’État et ne sont pas suivis, en tant que tel, dans le pilotage de l’activité de Pôle emploi, ce qui interroge sur l’intérêt de suivre dans le PAP un indicateur par public que l’opérateur ne considère pas comme une clé d’entrée pour évaluer sa propre performance.
 
-##### • Fiabilité des indicateurs et limites méthodologiques
+##### Fiabilité des indicateurs et limites méthodologiques
 
 L’indicateur « nombre de retours à l’emploi » prend en compte le nombre de demandeurs d’emploi en catégorie A et B (au cours du mois M-1) qui sont repérés comme reprenant un emploi de plus d’un mois (CDD ou CDI) au cours du mois M. Les reprises d’emploi sont identifiées soit à la suite de l’actualisation pour reprise d’emploi du demandeur, soit par le changement de catégorie du demandeur, soit par l’identification d’une déclaration préalable à l’embauche (DPAE) pour ces demandeurs d'emploi. Même si le degré de fiabilité de l’indicateur est jugé satisfaisant par Pôle emploi, un point de fragilité méthodologique est que les DPAE constituent une intention d’embauche qui peut dans certains cas ne pas déboucher sur une embauche effective, même si ces cas sont relativement limités. Par ailleurs, le champ de la DPAE n’est pas exhaustif.
 
@@ -2536,11 +2276,11 @@ Par ailleurs, si les indicateurs rattachés à l’objectif visant à favoriser 
 
 L’atteinte de l’objectif est suivie à travers trois indicateurs : l’indicateur 2.1. « Taux d’accès à l’emploi durable 6 mois après la fin d’une formation prescrite par Pôle emploi » (ICT04), l’indicateur 2.2. « Taux de satisfaction des services rendus par l’opérateur aux usagers » (ICT05 pour les demandeurs d’emploi et ICT12 pour les entreprises), l’indicateur 2.3. « Temps consacré au suivi et à l’accompagnement personnalisé des demandeurs d’emploi » (ICT14).
 
-##### • Évolution des indicateurs dans le temps
+##### Évolution des indicateurs dans le temps
 
 Dans le PAP 2015, l’indicateur 2.4 « Volume d’ETP fonctions supports dans les effectifs de Pôle emploi » a été supprimé car jugé redondant avec l’indicateur « Part des effectifs consacrés au suivi et à l’accompagnement des demandeurs d’emplois » et moins lisible en termes de performance.
 
-##### • Modalités de calcul des indicateurs et analyse des résultats
+##### Modalités de calcul des indicateurs et analyse des résultats
 
 L’indicateur 2.1 calcule le ratio entre le nombre de demandeurs d’emploi ayant achevé une formation prescrite et indemnisée par Pôle emploi an mars de l’année N et qui ont eu une activité entre les mois M+1 et M+6 après la sortie de formation et le nombre de demandeurs d’emploi ayant achevé en mars de l’année N une formation prescrite et indemnisée par Pôle emploi. Les résultats de cet indicateur sont relativement stables depuis 2015 (entre 28 % et 30 %). La cible de l’indicateur a baissé entre 2017 (31,1 %) et 2018 (28,3 %) car il s’agit d’un indicateur ayant une forte sensibilité à la structure des formations et au type de demandeurs d’emploi entrant en formation. Les conditions de mise en place d’un plan d’investissement dans les compétences en 2018, privilégiant l’accompagnement des personnes les plus éloignées de l’emploi, n’ont pas été jugées suffisamment connues au moment de la négociation de la cible 2018 pour permettre un ciblage contraint d’un plan national de formation.
 
@@ -2553,7 +2293,7 @@ L’indicateur 2.2. « Taux de satisfaction des services rendus par Pôle emploi
 
 L’indicateur 2.3. « Temps consacré au suivi et à l’accompagnement personnalisé des demandeurs d’emploi » est construit sur la base de l’outil de planification utilisé dans l’ensemble des agences Pôle emploi (RDVA). Il s’agit du seul indicateur pour lequel l’objectif de fin de convention a été fixé dès le début de la convention tripartite. Il vise à répondre à une demande forte de la DGEFP de recentrer les conseillers de Pôle emploi sur leur cœur de métier, l’accompagne des demandeurs d’emploi. Pôle emploi s’est engagé à redéployer 2 000 ETP vers l’accompagnement personnalisé des demandeurs d’emploi entre 2015 et 2018. Le décompte en ETP est issu des données de la planification des agences saisie dans un logiciel dédié. Le service comptabilité analytique assure ensuite l’agrégation de ces données et leur transformation en ETP. Cet indicateur d’efficience et de moyen est particulièrement suivi dans le cadre du dialogue de gestion et il est connu sur toute la chaîne hiérarchique jusqu’aux conseillers en agence. Il est donc d’une utilisation très opérationnelle. Les résultats (12 404 ETPT pour le prévisionnel 2017) devront faire l’objet d’un suivi renforcé dans un contexte de baisse prévisionnelle des effectifs de Pôle emploi.
 
-##### • Fiabilité des indicateurs et limites méthodologiques
+##### Fiabilité des indicateurs et limites méthodologiques
 
 Pour l’indicateur 2.1., il n’est pas possible d’évaluer ce qui relève de la conjoncture économique de l’action de Pôle emploi par ce seul indicateur. Pour évaluer l’impact sur le chômage structurel de l’accompagnement de Pôle emploi et de la formation qu’il prescrit aux demandeurs d’emploi, il serait donc nécessaire de corriger cet indicateur des effets de la conjoncture ou de comparer ces résultats avec la situation de demandeurs d’emploi similaires qui n’ont pas eu d’accompagnement ou de formation prescrites par Pôle emploi. De plus, Pôle emploi considère la fiabilité de l’indicateur insatisfaisante car il est difficile pour l’opérateur de tracer précisément le caractère durable des reprises d’emploi. En effet, les DPAE ne permettent pas de retracer l’ensemble des reprises d’emploi durables, un CDD transformé par la suite en CDI n’apparaîtra dans les statistiques qu’au titre de la 1ère embauche, c’est-à-dire uniquement en tant que CDD. Des études recourant à la DSN pourraient permettre d’explorer de nouvelles pistes.
 
@@ -2575,13 +2315,13 @@ L’atteinte de l’objectif est suivi à travers quatre indicateurs, dont les t
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
 
-##### • Évolution des indicateurs dans le temps
+##### Évolution des indicateurs dans le temps
 
 Ces indicateurs sont particulièrement délicats à suivre dans le temps car les dispositifs peuvent évoluer sensiblement selon les choix politiques. Ainsi, la transformation des contrats aidés en parcours emploi compétences, concernant uniquement le secteur non marchand, crée une rupture dans le suivi de l’indicateur et l’interprétation des résultats.
 
 Par ailleurs, il n’est pas toujours aisé pour la DGEFP d’obtenir les informations nécessaires de la part des opérateurs, comme en témoigne l’absence de renseignement du taux d’insertion dans l’emploi à la sortie d’un EPIDe depuis 2012. C’est la raison pour laquelle l’indicateur ne figure plus dans le PAP à partir de 2015.
 
-##### • Modalités de calcul des indicateurs et analyse des résultats
+##### Modalités de calcul des indicateurs et analyse des résultats
 
 Les résultats des contrats aidés sont mesurés par quatre sous-indicateurs portant sur les taux d'insertion dans l'emploi, et dans l’emploi durable, à l'issue d'un contrat d’accompagnement dans l’emploi (contrat unique d’insertion du secteur non-marchand) et d’un contrat initiative emploi (contrat unique d’insertion du secteur marchand). Le taux de retour à l’emploi des contrats aidés est basé sur des enquêtes réalisées par l’Agence de services et de paiement directement auprès des bénéficiaires, six mois après la fin de leur contrat aidé, et exploitées par la DARES.
 
@@ -2628,7 +2368,7 @@ L’indicateur relatif à la performance de la garantie jeunes a été construit
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-##### • Fiabilité des indicateurs et limites méthodologiques
+##### Fiabilité des indicateurs et limites méthodologiques
 
 Les modalités de renseignement des indicateurs de résultat des dispositifs (taux d’insertion/de sortie positive/d’emploi à la sortie d’un dispositif ou 6 mois après la sortie) sont à questionner. Ces indicateurs reposent en effet sur des enquêtes différentes réalisées sur les bénéficiaires sortants de dispositifs. Le taux de réponse à ces enquêtes demeure relativement faible : à titre d’exemple 35 % des sortants de contrats aidés ont réponse à l’enquête menée par la DARES en 2014.
 
@@ -2641,13 +2381,11 @@ Plusieurs expérimentations ont été menées par la DARES pour fiabiliser ces i
 <!-- p. 107 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 107 -->
 
-• auprès des sortants d’emploi d’avenir de septembre et octobre 2014 :
+- auprès des sortants d’emploi d’avenir de septembre et octobre 2014 :
 
 taux de réponse de 38 % sur Internet et de 22 % par papier ;
 
-• auprès des sortants de CUI de mars 2016, âgés de 26 ans et plus : taux
-
-de réponse de 47 % sur Internet et de 35 % par papier.
+- auprès des sortants de CUI de mars 2016, âgés de 26 ans et plus : taux de réponse de 47 % sur Internet et de 35 % par papier.
 
 Cette plus grande complétude des réponses s’était également accompagnée d’une différence dans la structure des réponses apportées : les personnes qui répondaient aux questionnaires en ligne n’étant pas forcément les mêmes que celles qui répondaient aux enquêtes papier. À ce stade, il n’a pas encore été déterminé de méthode totalement satisfaisante pour pallier ces difficultés.
 
@@ -2664,11 +2402,9 @@ Plus largement, la DGEFP a entamé une étude large en 2018 visant à étudier l
 
 Le programme 103 est couvert par neuf indicateurs, qui visent à mesurer l’action du ministère sur deux problématiques principales :
 
-• l’accompagnement des salariés en amont (anticipation) et en aval
+- l’accompagnement des salariés en amont (anticipation) et en aval (mesures de reclassement) des mutations économiques, en amont ;
 
-(mesures de reclassement) des mutations économiques, en amont ;
-
-• l’insertion professionnelle grâce à l’alternance.
+- l’insertion professionnelle grâce à l’alternance.
 
 Le taux de saisie des indicateurs reste relativement faible, compte tenu de l’indisponibilité des données au moment de la rédaction des PAP et RAP. Le taux moyen de complétude s’établit ainsi à 60,7 % dans les RAP 2014 à 2017 contre 69,6 % à l’échelle de la mission.
 
@@ -2676,52 +2412,40 @@ Le taux de saisie des indicateurs reste relativement faible, compte tenu de l’
 
 L’atteinte de l’objectif est suivie par deux indicateurs : l’indicateur 3.1 « Taux d’appropriation de la revitalisation par les entreprises » et l’indicateur 3.2 « Taux de reclassement à l’issue des dispositifs d’accompagnement des licenciés économiques ».
 
-##### • Évolution des indicateurs dans le temps
+##### Évolution des indicateurs dans le temps
 
 Reformulé dans le PAP 2018, l’indicateur 3.1 décomposé en trois sous-indicateurs :
 
-• le nombre d’emplois créés par rapport au nombre d’emplois supprimés,
+- le nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation (indicateur historique) ;
 
-à l’échéance des conventions de revitalisation (indicateur historique) ;
+- le taux de recouvrement par le Trésor public des titres de perception relatifs à la revitalisation, qui permet de mesurer l’implication des services dans les relations avec les entreprises, à travers la négociation de la convention de revitalisation ou encore la diffusion de portefeuille de projets afin de limiter la part des contributions versées par les entreprises pour absence de convention ;
 
-• le taux de recouvrement par le Trésor public des titres de perception
-
-relatifs à la revitalisation, qui permet de mesurer l’implication des services dans les relations avec les entreprises, à travers la négociation de la convention de revitalisation ou encore la diffusion de portefeuille de projets afin de limiter la part des contributions versées par les entreprises pour absence de convention ;
-
-• le taux de recours formés par les entreprises à l’encontre des décisions
-
-d’assujettissement des services, l’objectif étant de réduire ce taux grâce à la sécurisation accrue des décisions prises par les préfets de département.
+- le taux de recours formés par les entreprises à l’encontre des décisions d’assujettissement des services, l’objectif étant de réduire ce taux grâce à la sécurisation accrue des décisions prises par les préfets de département.
 
 L’indicateur 3.2 est resté stable depuis sa première apparition dans le PAP 2013.
 
 <!-- p. 109 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 109 -->
 
-##### • Modalités de calcul des indicateurs et analyse des résultats
+##### Modalités de calcul des indicateurs et analyse des résultats
 
 Les modalités de calcul des deux indicateurs sont relativement simples. Les deux indicateurs sont alimentés :
 
-• pour l’indicateur 3.1, par une enquête en ligne auprès des Direccte ;
+- pour l’indicateur 3.1, par une enquête en ligne auprès des Direccte ;
 
-• pour l’indicateur 3.2, par la saisie des données administratives sur un
-
-extranet dédié par les prestataires du CSP opérant pour le compte de l’État (Pôle emploi, opérateurs privés de placement, OPCA, FPSPP) pour l’indicateur 3.2.
+- pour l’indicateur 3.2, par la saisie des données administratives sur un extranet dédié par les prestataires du CSP opérant pour le compte de l’État (Pôle emploi, opérateurs privés de placement, OPCA, FPSPP) pour l’indicateur 3.2.
 
 Les résultats pour l’indicateur 3.1 présentent trois limites. D’une part, ils apparaissent relativement fixes dans le temps. Ainsi, on constate ainsi tous les ans que les emplois créés au terme des conventions de revitalisation représentent 80 % des emplois supprimés. D’autre part, le taux de réalisation est proche ou égal à la cible, ce qui aurait dû amener soit à supprimer l’indicateur, soit à revoir la valeur de la cible. Enfin, les résultats sont indisponibles pour l’année 2016 alors qu’il figurait pour le premier sous-indicateur dans le RAP 2017.
 
 Le taux de reclassement à l’issue d’un CSP est en progression sur la période, passant de 24,1 % en 2014 à 30 % en 2017. Néanmoins, dans le même temps, la valeur-cible a été revue à la baisse, passant de 50 % dans le PAP 2014 à 30 % dans le PAP 2017, sur le fondement d’une conjoncture macroéconomique défavorable, avant d’être ajustée à la hausse à la suite de la refonte du CSP dans un sens plus favorable à la reprise d’un emploi73 : création d’une prime de reclassement égale à 50 % des droits restant au titre de l’allocation de sécurisation professionnelle en cas de retour à un emploi durable (CDI ou CDD d’une durée au moins égale à 6 mois), financement de formations plus qualifiantes, etc. La valeur-cible de l’indicateur est remontée à 35 % dans le PAP 2018 et été fixée à 38 % à l’horizon 2020
 
-##### • Fiabilité des indicateurs et limites méthodologiques
+##### Fiabilité des indicateurs et limites méthodologiques
 
 L’indicateur 3.1 présente deux limites méthodologiques pouvant nuire à sa fiabilité :
 
-• il est calculé à partir des données « supposées exhaustives transmises par
+- il est calculé à partir des données « supposées exhaustives transmises par toutes les Direccte ». Le risque de non saisie ou de saisie partielle n’est pas marginal.
 
-toutes les Direccte ». Le risque de non saisie ou de saisie partielle n’est pas marginal.
-
-• Le bilan des emplois créés à l’échéance des conventions de revitalisation
-
-est réalisé lors de la clôture de celles-ci. Or, à ce stade, les emplois comptabilisés n’ont pas encore été effectivement créés. L’entreprise signataire ne peut obtenir quitus que lorsque la totalité des emplois à recréer le sont effectivement.
+- Le bilan des emplois créés à l’échéance des conventions de revitalisation est réalisé lors de la clôture de celles-ci. Or, à ce stade, les emplois comptabilisés n’ont pas encore été effectivement créés. L’entreprise signataire ne peut obtenir quitus que lorsque la totalité des emplois à recréer le sont effectivement.
 
 [^73]: 73 Voir convention CSP du 26 janvier 2015 et circulaire Unédic du 27 janvier 2016
 
@@ -2736,7 +2460,7 @@ Aucun biais méthodologique n’est identifié dans les PAP et RAP concernant l�
 
 L’atteinte de l’objectif est suivie par deux indicateurs : l’indicateur 4.1 « Taux d’insertion dans l’emploi des salariés ayant bénéficié d’un contrat d’apprentissage » et l’indicateur 4.2 « Taux d’insertion dans l’emploi des salariés ayant bénéficié d’un contrat de professionnalisation »
 
-##### • Évolution des indicateurs dans le temps
+##### Évolution des indicateurs dans le temps
 
 Les deux indicateurs sont historiques et sont restés stables dans leur définition depuis 2011. Depuis le PAP 2015, l’indicateur 4.1 a toutefois été enrichi par un deuxième sous-indicateur portant sur « la part des apprentis préparant un diplôme de niveau IV74 et V75 » afin d’améliorer le pilotage des actions en faveur de ce public-cible. En effet, le constat d’une baisse de la part des premiers niveaux de qualification dans les effectifs d’apprentis avait amené le Gouvernement a créé des dispositifs d’incitation financière à destination des employeurs davantage ciblés sur l’embauche de ce profil d’apprentis ainsi que sur les petites entreprises, principaux employeurs d’apprentis des premiers niveaux de qualification.
 
@@ -2747,15 +2471,13 @@ L’indicateur 4.2 est composé de trois sous-indicateurs afin de préciser les 
 <!-- p. 111 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 111 -->
 
-##### • Modalités de calcul des indicateurs et analyse des résultats
+##### Modalités de calcul des indicateurs et analyse des résultats
 
 L’indicateur 4.1 est alimenté par deux enquêtes :
 
-• pour le premier sous-indicateur, par une enquête sur l’insertion
+- pour le premier sous-indicateur, par une enquête sur l’insertion professionnelles des apprentis (IPA) réalisée par la direction de l’évaluation, de la prospective et de la performance (DEPP)76, visant à rendre compte de la première insertion professionnelle des sortants de formations professionnelles et d’apprentissage, sept mois après la fin de leur formation.
 
-professionnelles des apprentis (IPA) réalisée par la direction de l’évaluation, de la prospective et de la performance (DEPP)76, visant à rendre compte de la première insertion professionnelle des sortants de formations professionnelles et d’apprentissage, sept mois après la fin de leur formation.
-
-• pour le second sous-indicateur, par une enquête de la DEPP auprès des
+- pour le second sous-indicateur, par une enquête de la DEPP auprès des
 
 CFA et des sections d’apprentissage, sur les effectifs d’apprentis au 31 décembre de l’année précédente.
 
@@ -2770,19 +2492,15 @@ L’indicateur 4.2 est également alimenté par une enquête qui est réalisée 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
 
-##### • Fiabilité des indicateurs et limites méthodologiques
+##### Fiabilité des indicateurs et limites méthodologiques
 
 La principale limite méthodologique tient au fait que la réalisation des enquêtes prend du temps et que les données d’exécution sont disponibles avec trois ans de retard.
 
 De plus, on constate une divergence de définition temporelle entre les deux indicateurs :
 
-• la valeur de l’indicateur 4.1 (contrats d’apprentissage) l’année N
+- la valeur de l’indicateur 4.1 (contrats d’apprentissage) l’année N (par exemple 2014) est relatif à la situation en février N (2014) des apprentis sortis au cours de l’année N-1 (donc 2013) ;
 
-(par exemple 2014) est relatif à la situation en février N (2014) des apprentis sortis au cours de l’année N-1 (donc 2013) ;
-
-• la valeur de l’indicateur 4.2 (contrats de professionnalisation) l’année N
-
-concerne les sortants de l’année de la même année.
+- la valeur de l’indicateur 4.2 (contrats de professionnalisation) l’année N concerne les sortants de l’année de la même année.
 
 Par conséquent, la valeur 2016 de l’indicateur 4.1 a pu être renseignée dans le PAP 2018 alors que pour celle de l’indicateur 4.2, il est indiqué qu’à « mi-2016, les données 2015 ne sont pas disponibles – l’enquête de terrain n’étant pas encore terminée ».
 

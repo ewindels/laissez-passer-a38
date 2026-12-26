@@ -2504,11 +2504,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 4 681 210 642 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5450,11 +5446,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 37 497 817 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7197,11 +7189,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 30 317 688 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -11125,11 +11113,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 5 928 427 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -11610,11 +11594,11 @@ Cinq axes prioritaires ont été identifiés dans ce nouveau COP :
 
 - Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux.
 
-##### ► Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
+- Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
 
 - Innover et anticiper les nouveaux besoins de services. Météo-France continue à automatiser certaines de ses productions afin de permettre aux prévisionnistes de l’établissement de se consacrer aux expertises aux enjeux les plus importants et aux interactions avec ses usagers et clients. L’établissement poursuivra sa politique de données publiques au service de la croissance et de l’innovation.
 
-##### ► Stimuler la réactivité et l’innovation.
+- Stimuler la réactivité et l’innovation.
 
 - Affirmer la responsabilité sociétale de l’établissement. En 2023, les principales réalisations de l’établissement contribuant à la mise en œuvre de ce COP ont été les suivantes :
 
@@ -12711,8 +12695,6 @@ Mode de calcul :
 
 - dénominateur = nombre total de passage en vigilance crues jaune, orange ou rouge (N2) ;
 
-•
-
 Source des données : SCHAPI.
 
 ##### ANALYSE DES RÉSULTATS
@@ -13701,11 +13683,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 544 082 690 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16367,11 +16345,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 30 387 121 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18490,11 +18464,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20378,11 +20348,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 448 377 420 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -21979,11 +21945,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -22404,11 +22366,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 1 197 905 270 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

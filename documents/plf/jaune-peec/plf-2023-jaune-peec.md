@@ -86,11 +86,11 @@ Le Parlement a habilité le Gouvernement à prendre des mesures relevant du doma
 
 L’ordonnance n°2016-1408 du 20 octobre 2016 relative à la réorganisation de la collecte de la PEEC prévoit que le groupe Action Logement remplace l’Union des entreprises et des salariés pour le logement (UESL) et les Comités interprofessionnels du logement (CIL). L’ordonnance crée ainsi un groupe Action Logement composé :
 
-• d’une structure faîtière dite « Action Logement Groupe » (ALG), au statut associatif, chargée du pilotage du groupe Action Logement, des relations avec l’État et de la communication institutionnelle. Elle a notamment pour mission de conclure les conventions quinquennales avec l’État relatives aux emplois de la PEEC ;
+- d’une structure faîtière dite « Action Logement Groupe » (ALG), au statut associatif, chargée du pilotage du groupe Action Logement, des relations avec l’État et de la communication institutionnelle. Elle a notamment pour mission de conclure les conventions quinquennales avec l’État relatives aux emplois de la PEEC ;
 
-• d’un « pôle services » dit « Action Logement Services » (ALS), qui assure la collecte de la PEEC1 et la distribution de ses emplois. ALS est tenue d’intervenir de façon équitable et non discriminatoire aussi bien auprès des offices publics de l’habitat (OPH) que des entreprises sociales de l’habitat (ESH), contrôlées ou non par Action Logement. Action Logement Services est réputée agréée en tant que société de financement et est soumise au contrôle de l’Autorité de contrôle prudentiel et de résolution (ACPR) ;
+- d’un « pôle services » dit « Action Logement Services » (ALS), qui assure la collecte de la PEEC1 et la distribution de ses emplois. ALS est tenue d’intervenir de façon équitable et non discriminatoire aussi bien auprès des offices publics de l’habitat (OPH) que des entreprises sociales de l’habitat (ESH), contrôlées ou non par Action Logement. Action Logement Services est réputée agréée en tant que société de financement et est soumise au contrôle de l’Autorité de contrôle prudentiel et de résolution (ACPR) ;
 
-• d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI), qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci.
+- d’un « pôle immobilier » dit « Action Logement Immobilier » (ALI), qui détient l’ensemble des participations dans des sociétés immobilières (notamment ESH). Cette entité est chargée de veiller à la mise en œuvre par ses filiales immobilières de la politique immobilière définie par ALG, tout en respectant l’ancrage local et l’autonomie de gestion de celles-ci.
 
 L’ordonnance du 19 janvier 2017, ratifiée par la loi ELAN intègre au groupe :
 
@@ -152,19 +152,19 @@ Par ailleurs, la négociation de la prochaine convention quinquennale devra teni
 
 La Convention quinquennale du 16 janvier 2018 entre l’État et Action Logement a défini des priorités fortes pour la période 2018-2022, que sont venues abonder les mesures prises dans le cadre de la convention du 25 avril 2019 relative au plan d’investissement volontaire valant avenant à la convention quinquennale (détaillées dans le paragraphe suivant) et de l’avenant dit "relance"2 du 15 février 2021 :
 
-• Renforcer la qualité de vie dans les quartiers à travers le soutien au Nouveau programme national de renouvellement urbain (NPNRU), dont le financement a été porté à 12 Md€ d’équivalents subventions à la suite de l’avenant relance ;
+- Renforcer la qualité de vie dans les quartiers à travers le soutien au Nouveau programme national de renouvellement urbain (NPNRU), dont le financement a été porté à 12 Md€ d’équivalents subventions à la suite de l’avenant relance ;
 
-• Accentuer la lutte contre les fractures territoriales en participant au programme ACV à hauteur de 1,5 Md€ sur 5 ans, au bénéfice de la construction, la réhabilitation ou la démolition de logements et d’immeubles ;
+- Accentuer la lutte contre les fractures territoriales en participant au programme ACV à hauteur de 1,5 Md€ sur 5 ans, au bénéfice de la construction, la réhabilitation ou la démolition de logements et d’immeubles ;
 
-• Accélérer la production de logements sociaux et intermédiaires : abondement du FNAP à hauteur de 50 M€ par en 2018 et 2019 puis de 350 M€ par an de 2020 à 2022, financement de prêts à la production de logements sociaux à hauteur d’environ 2 800 M€ et de subventions pour ALI au titre des dotations en fonds propres à ses filiales de logement social à hauteur de 350 M€ (70 M€ par an), et prêts pour le logement intermédiaire pour 250 M€ et subventions à ALI au titre des dotations en fonds propres à ses filiales de logement intermédiaire à hauteur de 350 M€ (70 M€/an). L’avenant relance est venu apporter des financements complémentaires en 2021 et 2022 : 250 M€ de prêts bonifiés et 450 M€ de subventions pour les PLUS et PLAI, et 320 M€ de dotations en fonds propres pour les filiales HLM d’ALI, dans le cadre de l’objectif de production de 250 000 logements abordables sur 2021-2022.
+- Accélérer la production de logements sociaux et intermédiaires : abondement du FNAP à hauteur de 50 M€ par en 2018 et 2019 puis de 350 M€ par an de 2020 à 2022, financement de prêts à la production de logements sociaux à hauteur d’environ 2 800 M€ et de subventions pour ALI au titre des dotations en fonds propres à ses filiales de logement social à hauteur de 350 M€ (70 M€ par an), et prêts pour le logement intermédiaire pour 250 M€ et subventions à ALI au titre des dotations en fonds propres à ses filiales de logement intermédiaire à hauteur de 350 M€ (70 M€/an). L’avenant relance est venu apporter des financements complémentaires en 2021 et 2022 : 250 M€ de prêts bonifiés et 450 M€ de subventions pour les PLUS et PLAI, et 320 M€ de dotations en fonds propres pour les filiales HLM d’ALI, dans le cadre de l’objectif de production de 250 000 logements abordables sur 2021-2022.
 
-• Consolider le parcours résidentiel et professionnel des jeunes : l’État et Action Logement s’engagent à cofinancer 40 000 logements au bénéfice des jeunes sur les 5 années de la convention ; l’avenant relance consacre une enveloppe dédiée de 75 M€ de subventions et 145 M€ de prêts pour accélérer la production de logements pour les jeunes et les étudiants ; la caution locative « VISALE » a également été étendue à l’ensemble des étudiants sans distinction. L’avenant relance a également acté la création d’une aide « Mon Job, Mon Logement » pour faciliter l’entrée dans le logement et l’emploi des jeunes salariés de moins de 25 ans ainsi que des salariés en formation ou ayant retrouvé un emploi.
+- Consolider le parcours résidentiel et professionnel des jeunes : l’État et Action Logement s’engagent à cofinancer 40 000 logements au bénéfice des jeunes sur les 5 années de la convention ; l’avenant relance consacre une enveloppe dédiée de 75 M€ de subventions et 145 M€ de prêts pour accélérer la production de logements pour les jeunes et les étudiants ; la caution locative « VISALE » a également été étendue à l’ensemble des étudiants sans distinction. L’avenant relance a également acté la création d’une aide « Mon Job, Mon Logement » pour faciliter l’entrée dans le logement et l’emploi des jeunes salariés de moins de 25 ans ainsi que des salariés en formation ou ayant retrouvé un emploi.
 
-• Sécuriser le parcours locatif des salariés par l’extension de la garantie locative gratuite VISALE aux salariés modestes de plus de 30 ans gagnant moins de 1500 € net mensuels, prévue dans l’avenant relance et effective dès juin 2021 ;
+- Sécuriser le parcours locatif des salariés par l’extension de la garantie locative gratuite VISALE aux salariés modestes de plus de 30 ans gagnant moins de 1500 € net mensuels, prévue dans l’avenant relance et effective dès juin 2021 ;
 
-• Renforcer les interventions en matière de lutte contre l’habitat indigne et dégradé ainsi que de soutien à la mixité sociale, grâce à une enveloppe supplémentaire inscrite dans l’avenant relance de 250 M€ en prêts et en subventions pour l’Association Foncière Logement ;
+- Renforcer les interventions en matière de lutte contre l’habitat indigne et dégradé ainsi que de soutien à la mixité sociale, grâce à une enveloppe supplémentaire inscrite dans l’avenant relance de 250 M€ en prêts et en subventions pour l’Association Foncière Logement ;
 
-• La promotion de l’accession à la propriété avec la mise en place d’une prime de 10 000 € pour 20 000 ménages, lancée dès le troisième trimestre 2021.
+- La promotion de l’accession à la propriété avec la mise en place d’une prime de 10 000 € pour 20 000 ménages, lancée dès le troisième trimestre 2021.
 
 La réduction significative et durable des frais de fonctionnement du réseau étant un des objectifs importants de la réforme d’Action Logement, la convention quinquennale 2018-2022 fixait en outre un objectif de réduction de 10 % des frais de fonctionnement en euros constants sur la durée de la convention.
 
@@ -178,19 +178,19 @@ La réduction significative et durable des frais de fonctionnement du réseau é
 
 Le plan d’investissement volontaire, signé entre l’État et Action Logement le 25 avril 2019, a permis de mobiliser une enveloppe supplémentaire de 9 milliards d’euros sur la période 2019-2022. L’avenant relance du 15 février 2021 (cf. infra) a modifié certaines lignes de ce plan, dans le cadre de redéploiements au profit du soutien à la relance. Le plan d’investissement volontaire s’articule autour de sept axes :
 
-• subventions aux propriétaires bailleurs et occupants pour la rénovation énergétique des logements, comprenant un recyclage de certaines lignes de dépenses de la convention quinquennale initiale, et aux travaux d’adaptation au vieillissement des logements privés (1,50 à 1,75 Md€) ;
+- subventions aux propriétaires bailleurs et occupants pour la rénovation énergétique des logements, comprenant un recyclage de certaines lignes de dépenses de la convention quinquennale initiale, et aux travaux d’adaptation au vieillissement des logements privés (1,50 à 1,75 Md€) ;
 
-• primes à la mobilité au bénéfice des salariés en vue d’accompagner un rapprochement entre leur logement et leur lieu de travail (150 M€) ;
+- primes à la mobilité au bénéfice des salariés en vue d’accompagner un rapprochement entre leur logement et leur lieu de travail (150 M€) ;
 
-• création d’une foncière dédiée à la rénovation des EHPAD publics (350 M€) ;
+- création d’une foncière dédiée à la rénovation des EHPAD publics (350 M€) ;
 
-• création d’une foncière pour transformer des bâtiments de bureaux et locaux vacants en logements sociaux et intermédiaires, en zone tendue (1,2 Md€) ;
+- création d’une foncière pour transformer des bâtiments de bureaux et locaux vacants en logements sociaux et intermédiaires, en zone tendue (1,2 Md€) ;
 
-• investissements massifs au profit du logement dans les territoires ultra-marins prenant en compte leurs contraintes spécifiques (1,5 Md€) ;
+- investissements massifs au profit du logement dans les territoires ultra-marins prenant en compte leurs contraintes spécifiques (1,5 Md€) ;
 
-• financements pour soutenir la croissance de l’offre de logements sociaux et intermédiaires adaptée aux besoins de chacun, et pour accompagner le mouvement HLM dans son effort de restructuration (2,69 à 2,79 Md€) ;
+- financements pour soutenir la croissance de l’offre de logements sociaux et intermédiaires adaptée aux besoins de chacun, et pour accompagner le mouvement HLM dans son effort de restructuration (2,69 à 2,79 Md€) ;
 
-• financement de la lutte contre l’habitat dégradé voire indigne, et démolition des logements sociaux obsolètes dans les zones détendues (1 Md€).
+- financement de la lutte contre l’habitat dégradé voire indigne, et démolition des logements sociaux obsolètes dans les zones détendues (1 Md€).
 
 Cette enveloppe de 9 Md€ incluait également la contribution au FNAP à hauteur de 300 M€ annuels de 2020 à 2022 (soit 900 M€ au total) mentionnée au 1.
 

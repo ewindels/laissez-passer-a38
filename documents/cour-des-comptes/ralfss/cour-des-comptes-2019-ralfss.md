@@ -29,8 +29,6 @@ errata: []
 
 ##### Octobre 2019
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
@@ -192,8 +190,6 @@ errata: []
 - Liste des abréviations — p. 425
 - Réponses des administrations et des organismes concernés — p. 433
 <!-- /sommaire -->
-
-•
 
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
@@ -542,8 +538,6 @@ Par ailleurs, les caisses de sécurité sociale ont réalisé des gains de produ
 Néanmoins, de nombreuses démarches ne peuvent encore être effectuées en ligne. Les obligations déclaratives à la charge des assurés restent nombreuses, y compris au titre d’informations déjà détenues par d’autres administrations. Les modes de contact traditionnels (visites, appels téléphoniques et courriers) demeurent largement utilisés. La qualité de service reste perfectible, s’agissant notamment des appels téléphoniques (temps d’attente et qualité de la réponse) et des courriels (délai de réponse).
 
 Ainsi, il convient de poursuivre la dématérialisation des démarches des assurés. En outre, les données relatives aux assurés acquises par les administrations devraient être plus largement mutualisées entre elles - en particulier par l’exploitation de celles relatives aux ressources, rassemblées dans la base des ressources mensuelles - afin de réduire les obligations déclaratives des assurés, le non-recours aux droits et les erreurs dans l’attribution et le calcul des prestations. Par ailleurs, les caisses de sécurité sociale devraient renforcer l’accompagnement des assurés dans l’utilisation des outils numériques qu’elles mettent à leur disposition. Enfin, les modes traditionnels de contact devraient être rendus plus efficients, en spécialisant davantage les accueils physiques en fonction des besoins des assurés, en développant les rendez-vous à distance (téléphone, web-rendez-vous) et en améliorant la qualité de la réponse téléphonique.
-
-⁂
 
 Alors que la sécurité sociale était sur le point de revenir à l’équilibre financier, pour la première fois depuis 2001, cette perspective s’est éloignée. Ce retour n’interviendrait pas avant 2023.
 
@@ -1661,8 +1655,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour le FSV, et commissaires aux comptes agissant en tant qu’auditeurs contractuels pour certains régimes74).
 
-⁂
-
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2018 établis par la direction de la sécurité sociale, qui seront soumis à l’approbation du Parlement à l’article premier du projet de loi de financement de la sécurité sociale pour 2020.
 
 À l’issue de ces vérifications et sur le fondement des éléments d’information qui lui ont été communiqués par la direction de la sécurité sociale, la Cour estime que les tableaux d’équilibre précités fournissent une représentation cohérente des recettes, des dépenses et du solde qui en découle. Elle formule néanmoins les [trois] observations suivantes :
@@ -1853,13 +1845,9 @@ En 2018, les capitaux propres se sont améliorés de 11,6 Md€, après 12,8 Md�
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif79 et l’actif financiers80, atteint 86,8 Md€ au 31 décembre 2018. Pour la troisième fois depuis la création du tableau patrimonial, en 2009, il connaît une réduction (de 16,1 Md€ par rapport à 2017), sous l’effet combiné de :
 
-- la diminution de l’endettement financier net du régime général
+- la diminution de l’endettement financier net du régime général (-5,2 Md€), qui s’établit à 26,1 Md€ au 31 décembre 2018, dont 21,3 Md€ portés par l’ACOSS81 ;
 
-(-5,2 Md€), qui s’établit à 26,1 Md€ au 31 décembre 2018, dont 21,3 Md€ portés par l’ACOSS81 ;
-
-- la diminution de l’endettement financier net de la CADES
-
-(-13,7 Md€), qui s’établit à 106,6 Md€ au 31 décembre 2018. Ses passifs financiers ont baissé de 16,5 Md€, notamment sur les postes relatifs aux papiers commerciaux émis en devises (-7,2 Md€), aux emprunts obligataires (-9,5 Md€) et aux dépôts de garantie reçus (+0,2 Md€). La dégradation de la trésorerie nette de la CADES (-1,9 Md€, contre -1,5 Md€ en 2017) s’explique principalement par les flux de trésorerie liés aux émissions et remboursements de dettes financières (-17,3 Md€ nets, contre -16,4 Md€ en 2017) dans le contexte de l’absence de reprise de nouveaux déficits par cet organisme depuis 2017 (après 23,6 Md€ en 2016). Dans le cadre de l’élaboration du tableau patrimonial, les créances nettes au titre des instruments financiers incluent par ailleurs 0,2 Md€ de dépôts de garantie versés correspondant à des appels de marge (contre 1,1 Md€ en 2017), reclassés du poste « Immobilisations » au poste « Actifs financiers ».
+- la diminution de l’endettement financier net de la CADES (-13,7 Md€), qui s’établit à 106,6 Md€ au 31 décembre 2018. Ses passifs financiers ont baissé de 16,5 Md€, notamment sur les postes relatifs aux papiers commerciaux émis en devises (-7,2 Md€), aux emprunts obligataires (-9,5 Md€) et aux dépôts de garantie reçus (+0,2 Md€). La dégradation de la trésorerie nette de la CADES (-1,9 Md€, contre -1,5 Md€ en 2017) s’explique principalement par les flux de trésorerie liés aux émissions et remboursements de dettes financières (-17,3 Md€ nets, contre -16,4 Md€ en 2017) dans le contexte de l’absence de reprise de nouveaux déficits par cet organisme depuis 2017 (après 23,6 Md€ en 2016). Dans le cadre de l’élaboration du tableau patrimonial, les créances nettes au titre des instruments financiers incluent par ailleurs 0,2 Md€ de dépôts de garantie versés correspondant à des appels de marge (contre 1,1 Md€ en 2017), reclassés du poste « Immobilisations » au poste « Actifs financiers ».
 
 #### B - Avis de la Cour
 
@@ -1887,8 +1875,6 @@ Les rapports d’audit émis par les commissaires aux comptes de la caisse natio
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2019 – octobre 2019 -->
 
 L’ensemble des éléments communiqués à la Cour par les commissaires aux comptes de la CNDSSTI fournissent une assurance raisonnable quant à la correcte ventilation des actifs et passifs de la CNDSSTI entre les régimes de base intégrés au tableau patrimonial et ceux des régimes complémentaires qui n’en relèvent pas.
-
-⁂
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur le projet de tableau patrimonial au 31 décembre 2018 établi par la direction de la sécurité sociale, qui figurera à l’annexe A soumise à l’approbation du Parlement à l’article 2 du projet de loi de financement de la sécurité sociale pour 2020, ainsi que sur les éléments d’information qui seront intégrés aux annexes A et 4 du projet de loi de financement de la sécurité sociale pour cette même année.
 
@@ -8785,11 +8771,11 @@ C’est avec le plus grand intérêt que la Haute Autorité de santé a pris con
 
 Les extraits dont la Haute Autorité de santé a été destinataire appellent les commentaires suivants :
 
-###### • Chapitre indemnités journalières :
+- Chapitre indemnités journalières :
 
 Ce rapport n’appelle pas de remarque particulière de la part de la Haute Autorité de santé.
 
-###### • Chapitre greffe :
+- Chapitre greffe :
 
 Il est mentionné des difficultés de financement pour les tests HLA dans le cadre de la greffe de moelle osseuse et la nécessité de revoir la tarification NABM. Or cela ne reflète qu’une vision partielle d’un problème plus complexe qui n’implique d’ailleurs pas uniquement la CNAM mais également la DGOS. En effet, en fonction de la situation, un test HLA peut être financé par de multiples modalités budgétaires (NABM, RIHN, liste complémentaire, forfait greffe (FAG)…).
 
@@ -8802,7 +8788,7 @@ RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 451
 
 À ce stade, il n’est pas certain que la modalité « acte NABM » soit la plus adéquate.
 
-###### • Chapitre assistance médicale à la procréation :
+- Chapitre assistance médicale à la procréation :
 
 Nous sommes en accord avec la Cour quant à la nécessité d’un remboursement rapide des actes de vitrification / réchauffement et d’un déremboursement des actes de congélation lente. La HAS a d’ailleurs été informée par la CNAM de son intention d’inscrire ou radier les actes en question par un courrier du 25 avril 2019. L’UNOCAM a également pris acte de cette décision dans son avis du 17 mai. La publication de la décision UNCAM au Journal officiel devrait donc être prochaine. Nous rappelons néanmoins que l’avis de la HAS a été rendu le 19 juillet 2017 (avec une ASA de niveau III pour les actes de vitrification).
 

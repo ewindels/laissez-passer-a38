@@ -12248,9 +12248,7 @@ Pour ce transfert de service, il a été constaté que 0,5 ETP participe à l’
 
 - 0,4 ETP provenant du ministère du travail correspondant à une masse salariale de 18 889 € et 1 118 € coût « sac à dos »,
 
-- 0,1 ETP provenant du ministère de la justice correspondant à une masse salariale de 4 925 € et 280 € coût « sac à dos »,
-
-soit un total de 25 212 €.
+- 0,1 ETP provenant du ministère de la justice correspondant à une masse salariale de 4 925 € et 280 € coût « sac à dos », soit un total de 25 212 €.
 
 ##### Pour ce qui concerne la suppression de la compensation de l’Etat aux régions et collectivités relative à la prime de l’apprentissage (III)
 
@@ -26240,9 +26238,9 @@ Enfin, afin d’éviter à l’avenir que l’évolution des différents taux de
 |  | micro-BIC achat-vente | micro-BIC autres activités | micro-BNC prestations de service - CIPAV |
 | --- | --- | --- | --- |
 | Taux micro-entrepreneurs 2019 | 12,8% | 22,0% | 22,0% |
-| › • Dont cotisations entrant dans l’exonération ACRE* | 7,05% | 12,13% | 9,9% |
-| › • Dont CSG-CRDS | 3,7% | 6,37% | 7,70% |
-| › • Dont cotisation de retraite complémentaire | 2,05% | 3,50% | 4,4% |
+| › Dont cotisations entrant dans l’exonération ACRE* | 7,05% | 12,13% | 9,9% |
+| › Dont CSG-CRDS | 3,7% | 6,37% | 7,70% |
+| › Dont cotisation de retraite complémentaire | 2,05% | 3,50% | 4,4% |
 | › Taux de cotisation actuel après application de l’ACRE en 2019 1ère année (75 % d’exonération) | 3,20% | 5,50% | 5,50% |
 | › Cotisation de retraite complémentaire et CSG-CRDS exonérées | 2,55% | 4,37% | 6,60% |
 | › Taux de cotisation due après application de la mesure proposée 1ère année (50 % d’exonération) | 6,40% | 11,00% | 11,00% |

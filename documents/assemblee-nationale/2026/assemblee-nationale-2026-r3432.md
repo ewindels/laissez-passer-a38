@@ -131,7 +131,7 @@ Le texte adopté par le Sénat préserve plusieurs avancées auxquelles l’Asse
 
 - en cas de délégation de ces pouvoirs, le produit des amendes est intégralement versé à la commune, à la métropole ou à l’EPCI ;
 
-# – le délai de saisine de la commission départementale de conciliation pour contester le complément de loyer passe de trois mois à un an.
+- le délai de saisine de la commission départementale de conciliation pour contester le complément de loyer passe de trois mois à un an.
 
 Le Sénat a, en outre, introduit un article 1er bis A destiné à améliorer l’appareil statistique. Celui-ci avance de 2029 à 2027 la date à laquelle la collecte des loyers par l’administration fiscale doit être opérée, prévoit leur déclaration hors charges en distinguant, le cas échéant, loyer de base et complément de loyer, et organise la transmission de ces données aux services du ministère chargé du logement ainsi qu’à l’Agence nationale pour l’information sur le logement (Anil). Cette avancée utile répond aux recommandations de la Cour des comptes et de la mission d’évaluation présentées ci-après. Sa portée dépendra de la qualité, de l’actualisation et de l’accessibilité effective des informations recueillies.
 
@@ -233,7 +233,7 @@ Article 1er Pérennisation et amélioration du dispositif d’encadrement des lo
 
 I.  LE DISPOSITIF ADOPTÉ PAR L’ASSEMBLÉE NATIONALE
 
-● L’encadrement des loyers est mis en œuvre, à titre expérimental, sur le fondement de l’article 140 de la loi Élan de 2018. Prévue initialement pour cinq ans, l’expérimentation a été portée à huit ans par la loi 3DS, qui a également rouvert jusqu’en novembre 2022 le délai de candidature des collectivités. Elle arrive à son terme le 23 novembre 2026.
+- L’encadrement des loyers est mis en œuvre, à titre expérimental, sur le fondement de l’article 140 de la loi Élan de 2018. Prévue initialement pour cinq ans, l’expérimentation a été portée à huit ans par la loi 3DS, qui a également rouvert jusqu’en novembre 2022 le délai de candidature des collectivités. Elle arrive à son terme le 23 novembre 2026.
 
 Le dispositif repose sur la candidature des établissements publics de coopération intercommunale compétents en matière d’habitat, de la Ville de Paris, des établissements publics territoriaux de la métropole du Grand Paris et des métropoles de Lyon et d’Aix-Marseille-Provence, situés en zone tendue. Un décret délimite ensuite le territoire concerné. L’encadrement s’applique aujourd’hui dans soixante-dix communes relevant de neuf collectivités, de Paris au Pays basque en passant par Lille, Lyon, Montpellier, Bordeaux et Grenoble.
 
@@ -242,7 +242,7 @@ Sur ces territoires, le préfet fixe chaque année par arrêté un loyer de réf
 <!-- p. 14 -->
 <!-- entete-page: — 14 — -->
 
-● L’article 1er, tel que modifié et adopté par l’Assemblée nationale le 11 décembre 2025, pérennisait l’encadrement des loyers en supprimant son caractère expérimental et sa durée limitée. Il procédait, en outre, à une réforme d’ensemble du dispositif, reprenant l’essentiel des recommandations de la mission d’information « flash » conduite par votre rapporteur et notre collègue Annaïg Le Meur (1) :
+- L’article 1er, tel que modifié et adopté par l’Assemblée nationale le 11 décembre 2025, pérennisait l’encadrement des loyers en supprimant son caractère expérimental et sa durée limitée. Il procédait, en outre, à une réforme d’ensemble du dispositif, reprenant l’essentiel des recommandations de la mission d’information « flash » conduite par votre rapporteur et notre collègue Annaïg Le Meur (1) :
 
 - Élargissement et décentralisation du dispositif afin de permettre aux EPCI (avec l’avis conforme des communes) ou aux communes (si l’EPCI le refuse) de le mettre en œuvre par délibération, sans candidature ni décret, au-delà des seules zones tendues (communes soumises à la taxe sur les logements vacants, communes limitrophes et communes justifiant, par une délibération motivée, d’un déséquilibre entre l’offre et la demande de logements) ;
 
@@ -260,9 +260,7 @@ Sur ces territoires, le préfet fixe chaque année par arrêté un loyer de réf
 
 II.  LES MODIFICATIONS ADOPTÉES PAR LE SÉNAT
 
-● Estimant que les conditions d’une pérennisation n’étaient pas réunies, faute notamment d’une évaluation des effets du dispositif sur l’offre locative, et
-
-(1)  Mission d’information « flash » sur l’évaluation de l’expérimentation de l’encadrement des loyers, commission des affaires économiques de l’Assemblée nationale, septembre 2025.
+- Estimant que les conditions d’une pérennisation n’étaient pas réunies, faute notamment d’une évaluation des effets du dispositif sur l’offre locative, et (1) Mission d’information « flash » sur l’évaluation de l’expérimentation de l’encadrement des loyers, commission des affaires économiques de l’Assemblée nationale, septembre 2025.
 
 <!-- p. 15 -->
 <!-- entete-page: — 15 — -->
@@ -275,7 +273,7 @@ Les autres modifications adoptées par l’Assemblée nationale n’ont pas ét�
 
 La commission du Sénat a également adopté un amendement de la rapporteure alignant sur une durée unique d’un an les délais ouverts au locataire : le délai de prescription de l’action en diminution de loyer est ainsi ramené de trois ans à un an, tandis que le délai de contestation du complément de loyer est porté de trois mois à un an à compter de la signature du bail.
 
-● En séance publique, le Sénat a adopté deux amendements de la rapporteure :
+- En séance publique, le Sénat a adopté deux amendements de la rapporteure :
 
 - l’amendement n° 48 précise la procédure de sortie anticipée de l’expérimentation. Lorsqu’un EPCI ou la métropole de Lyon demande la fin du dispositif, sa décision est notifiée sous quinze jours aux maires des communes concernées, dont le conseil municipal peut, dans un délai de deux mois, demander le maintien de l’encadrement sur son territoire. Une commune peut également demander la fin du dispositif sur son territoire, sa décision étant alors notifiée à l’EPCI. La sortie résulte de l’abrogation du décret délimitant le territoire concerné ;
 

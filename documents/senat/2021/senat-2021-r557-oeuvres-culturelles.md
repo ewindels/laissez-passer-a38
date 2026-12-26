@@ -220,9 +220,9 @@ a) Préserver les droits d’auteur
 
 La création du nouvel organisme ne s’accompagne pas d’une révolution, mais d’une évolution des outils de lutte contre le piratage. En particulier, deux dispositifs complémentaires, déjà présents dans le projet de loi de décembre 2019, seraient créés :
 
-➢ une « liste noire » des sites contrevenants, dans une optique d’assèchement de leurs ressources ;
+- une « liste noire » des sites contrevenants, dans une optique d’assèchement de leurs ressources ;
 
-➢ la lutte contre les « sites miroir », qui reproduisent des sites internet bloqués sur décision de justice.
+- la lutte contre les « sites miroir », qui reproduisent des sites internet bloqués sur décision de justice.
 
 Ces deux nouvelles procédures s’insèrent dans un continuum de réponse à la piraterie en ligne. L’inscription sur une liste noire constitue chronologiquement la première réponse, suivie d’une éventuelle décision judiciaire accélérée par cette inscription, avant si nécessaire, la fermeture des sites « miroir ».
 
@@ -369,11 +369,11 @@ L’article 1er du projet de loi modifie le code de la propriété intellectuell
 
 L’article 1er modifie quatre supports législatifs :
 
-✔ pour l’essentiel, le code de la propriété intellectuelle (CPI), dans le I du présent article ;
+- pour l’essentiel, le code de la propriété intellectuelle (CPI), dans le I du présent article ;
 
-✔ de manière beaucoup plus mineure, la loi pour la confiance dans l’économie numérique (LCEN) du 21 juin 2004 (II) ;
+- de manière beaucoup plus mineure, la loi pour la confiance dans l’économie numérique (LCEN) du 21 juin 2004 (II) ;
 
-✔ et les codes des postes et des communications électroniques (III) et du cinéma et de l’image animée (IV) pour des mesures de coordination.
+- et les codes des postes et des communications électroniques (III) et du cinéma et de l’image animée (IV) pour des mesures de coordination.
 
 ### I. – Une fusion dans la continuité : une large réécriture d’une partie du code de la propriété intellectuelle
 
@@ -474,7 +474,7 @@ Les missions de la nouvelle Autorité en matière de piratage évolueraient peu 
 
 Cependant, la nouvelle rédaction présente deux divergences essentielles :
 
-## ➢ Une mission de protection des œuvres étendue et
+## Une mission de protection des œuvres étendue et
 
 ## symboliquement placée en première position
 
@@ -487,7 +487,7 @@ Le champ d’intervention serait par ailleurs étendu et précisé. Il couvrirai
 
 Au titre de cette mission, l’Autorité aurait compétence pour mener des actions de sensibilisation, notamment auprès des publics scolaires.
 
-## ➢ Un accent mis sur le « droit souple »
+## Un accent mis sur le « droit souple »
 
 Le dernier alinéa de l’article L. 331-12 établit une liste d’initiatives que l’Autorité serait en mesure de prendre, sans pouvoir contraignant, dans une logique propre au monde du numérique de « soft law » ou « droit souple », très développé ces dernières années1. L’Autorité dispose d’un ensemble de mesures (« guides de bonnes pratiques », « modèles de clause », « codes de conduite » etc..) visant :
 
@@ -519,9 +519,9 @@ Selon le dernier « Baromètre de la réponse graduée1 » publié en 2019, la m
 
 Cependant, la réponse graduée souffre de deux limites majeures :
 
-➢ elle ne concerne que le piratage de « pair à pair », devenu marginal et supplanté par d’autres usages moins susceptibles d’être détectés, comme le streaming ;
+- elle ne concerne que le piratage de « pair à pair », devenu marginal et supplanté par d’autres usages moins susceptibles d’être détectés, comme le streaming ;
 
-➢ les suites judiciaires pour les contrevenants sont extrêmement rares en raison principalement de l’encombrement des tribunaux.
+- les suites judiciaires pour les contrevenants sont extrêmement rares en raison principalement de l’encombrement des tribunaux.
 
 En dépit de ces éléments, le choix a été fait de conserver la réponse graduée et de l’adapter à la marge, notamment en raison de ses vertus pédagogiques et de l’attachement des représentants des ayants droit. La procédure serait dorénavant définie aux articles L. 331-18 à L. 331-23 du CPI.
 
@@ -623,9 +623,9 @@ Cependant, comme le mentionne le rapport précité de la Hadopi, les sites ont s
 
 L’usage de la « liste noire » peut diverger suivant deux approches, même si la logique d’assèchement des ressources demeure prioritaire :
 
-➢ d’une part, elle peut être accessible aux seuls acteurs volontaires, principalement ceux du monde de la publicité, qui cherchent alors à rompre leurs liens commerciaux. Tel est le cas par exemple au Royaume-Uni, avec la liste établie par le service spécialisé de la police de Londres qui tient à disposition des partenaires volontaires la liste des sites massivement contrefaisants, et a la capacité de prévenir les autres acteurs de leur éventuelle responsabilité de complice au non-respect des droits d’auteur ;
+- d’une part, elle peut être accessible aux seuls acteurs volontaires, principalement ceux du monde de la publicité, qui cherchent alors à rompre leurs liens commerciaux. Tel est le cas par exemple au Royaume-Uni, avec la liste établie par le service spécialisé de la police de Londres qui tient à disposition des partenaires volontaires la liste des sites massivement contrefaisants, et a la capacité de prévenir les autres acteurs de leur éventuelle responsabilité de complice au non-respect des droits d’auteur ;
 
-➢ d’autre part, la liste peut être rendue publique, comme aux États-Unis, dans une logique de « name and shame » qui peut s’avérer utile non seulement pour les intermédiaires publicitaires, mais également pour les internautes qui ne sont pas toujours pleinement conscients du caractère illicite de leur démarche.
+- d’autre part, la liste peut être rendue publique, comme aux États-Unis, dans une logique de « name and shame » qui peut s’avérer utile non seulement pour les intermédiaires publicitaires, mais également pour les internautes qui ne sont pas toujours pleinement conscients du caractère illicite de leur démarche.
 
 L’article L. 331-24 a pour objectif de définir un cadre national pour l’établissement et l’usage de la liste noire. Sa logique emprunte à la fois à l’approche dite « follow the money », mais également de « name and shame ».
 
@@ -639,14 +639,14 @@ L’inscription d’un site sur cette liste obéit à une procédure stricte en 
 
 Elle repose sur l’interaction entre :
 
-✔ le rapporteur indépendant nommé par le vice-président du Conseil d’État en application de l’article 42-7 de la loi du 30 septembre 1986 pour une durée de quatre ans. Ce rapporteur, distinct du collège, a été institué afin de garantir l’impartialité ;
+- le rapporteur indépendant nommé par le vice-président du Conseil d’État en application de l’article 42-7 de la loi du 30 septembre 1986 pour une durée de quatre ans. Ce rapporteur, distinct du collège, a été institué afin de garantir l’impartialité ;
 
 <!-- p. 27 -->
 <!-- entete-page: - 27 - -->
 
-✔ le collège de l’Autorité ;
+- le collège de l’Autorité ;
 
-✔ les agents de l’Autorité assermentés et habilités en application de l’article L. 331-14 du CPI, dotés pour l’occasion de pouvoirs supplémentaires (voir supra).
+- les agents de l’Autorité assermentés et habilités en application de l’article L. 331-14 du CPI, dotés pour l’occasion de pouvoirs supplémentaires (voir supra).
 
 Première étape, le rapporteur initie l’instruction préalable en mandatant les seuls agents habilités et assermentés de l’Autorité. L’identification des sites contrevenants implique nécessairement une connaissance étendue de cet écosystème, ainsi que la participation des ayants droit.
 
@@ -667,13 +667,13 @@ Sixième étape, le site peut demander à être retiré de la liste, mais doit p
 
 Les conséquences de l’inscription sur la liste noire sont doubles.
 
-## ➢ La liste étant publique, l’inscription d’un site constitue
+## La liste étant publique, l’inscription d’un site constitue
 
 ## pour les internautes une information permettant de signaler le caractère délictueux de l’activité, dans une logique de « name and shame » qui emprunte au modèle américain.
 
 Néanmoins, l’efficacité de la mesure repose d’une part sur le « civisme » des utilisateurs, qui sont supposés se détourner « naturellement » de solutions qu’ils découvrent illégales, d’autre part de la connaissance qu’ils ont de cette liste et de leur volonté de la consulter. Des dispositions proches sont mises en œuvre par l’Autorité des marchés financiers (AMF), qui publie et actualise en permanence quatre listes noires thématiques des sites ayant fait l’objet d’une mise en garde, la différence étant que nul n’a intérêt à confier des fonds à un site potentiellement criminel, alors que tel pourrait ne pas être le cas pour le téléchargement d’œuvres où la sanction est bien moindre et plus incertaine.
 
-## ➢ Le V de l’article prévoit un mécanisme qui vise non plus l’aval,
+- Le V de l’article prévoit un mécanisme qui vise non plus l’aval,
 
 ## c’est-à-dire les internautes, mais l’amont, avec les financeurs.
 
@@ -696,9 +696,9 @@ a) L’inefficacité du cadre actuel
 
 Face à un site proposant de manière illégale des contenus couverts par le droit d’auteur, les titulaires des droits ou leurs représentants disposent de deux instruments juridiques :
 
-➢ en application de l’article L. 336-2 du CPI, le président du tribunal judiciaire peut, à la demande des titulaires de droits sur les œuvres et objets protégés, de leurs ayants droit, ou des organismes de défense professionnelle, ordonner « toutes mesures propres à prévenir ou à faire cesser une atteinte à un droit d’auteur ou un droit voisin ». Cette demande est adressée « à l’encontre de toute personne susceptible de contribuer à y remédier ». Cette procédure est en pratique la plus utilisée pour lutter contre les sites internet contrefaisants ;
+- en application de l’article L. 336-2 du CPI, le président du tribunal judiciaire peut, à la demande des titulaires de droits sur les œuvres et objets protégés, de leurs ayants droit, ou des organismes de défense professionnelle, ordonner « toutes mesures propres à prévenir ou à faire cesser une atteinte à un droit d’auteur ou un droit voisin ». Cette demande est adressée « à l’encontre de toute personne susceptible de contribuer à y remédier ». Cette procédure est en pratique la plus utilisée pour lutter contre les sites internet contrefaisants ;
 
-➢ en application du 8. du I de l’article 6 de la LCEN du 21 juin 2004, l’autorité judiciaire peut prescrire en référé ou sur requête, à l’hébergeur et à défaut au fournisseur d’accès, « toutes mesures propres à prévenir un dommage ou à faire cesser un dommage occasionné par le contenu d’un service de communication au public en ligne. » Cette voie de recours est cependant moins usitée en matière de droits d’auteur.
+- en application du 8. du I de l’article 6 de la LCEN du 21 juin 2004, l’autorité judiciaire peut prescrire en référé ou sur requête, à l’hébergeur et à défaut au fournisseur d’accès, « toutes mesures propres à prévenir un dommage ou à faire cesser un dommage occasionné par le contenu d’un service de communication au public en ligne. » Cette voie de recours est cependant moins usitée en matière de droits d’auteur.
 
 La mesure prise sur l’un ou l’autre de ces fondements consiste dans la grande majorité des cas en un déréférencement du site ou bien la fin de son indexation par les moteurs de recherche.
 
@@ -748,11 +748,11 @@ La procédure est donc spécifique ; il ne s’agit :
 
 D’autre part, les deux nouvelles procédures introduites par le présent article, constitution d’une liste noire et lutte contre les sites miroirs, ont vocation à s’insérer dans une succession de réponses à la piraterie en ligne :
 
-✔ l’inscription sur une liste noire devrait chronologiquement constituer la première réponse, avec ses conséquences éventuelles et espérées d’assèchement des ressources.
+- l’inscription sur une liste noire devrait chronologiquement constituer la première réponse, avec ses conséquences éventuelles et espérées d’assèchement des ressources.
 
-✔ elle pourrait être suivie d’une décision judiciaire en application de l’article L. 336-2, elle-même accélérée par la présence du site sur la « liste noire ».
+- elle pourrait être suivie d’une décision judiciaire en application de l’article L. 336-2, elle-même accélérée par la présence du site sur la « liste noire ».
 
-✔ enfin, et si nécessaire, la fermeture des sites « miroirs » a vocation à rendre plus effective la décision judiciaire.
+- enfin, et si nécessaire, la fermeture des sites « miroirs » a vocation à rendre plus effective la décision judiciaire.
 
 Cette succession repose cependant sur la coopération volontaire des prestataires des sites contrefaisants, qu’il n’est pas prévu de sanctionner.
 
@@ -815,11 +815,11 @@ Concrètement, lorsque le comportement délictueux répété de l’internaute n
 
 Cette mesure, très attendue par les ayants droit, présente trois avantages :
 
-✔ premier avantage, elle met un terme au sentiment d’impunité des internautes « pirates », qui peuvent actuellement commettre leur forfait sans jamais encourir la moindre sanction. Symboliquement, et alors que le projet de loi fait peser de nouvelles responsabilités sur les sites, il est nécessaire de responsabiliser également les internautes ;
+- premier avantage, elle met un terme au sentiment d’impunité des internautes « pirates », qui peuvent actuellement commettre leur forfait sans jamais encourir la moindre sanction. Symboliquement, et alors que le projet de loi fait peser de nouvelles responsabilités sur les sites, il est nécessaire de responsabiliser également les internautes ;
 
-✔ deuxième avantage, elle renforce et complète la réponse graduée. Même d’un montant relativement faible, elle constitue donc une ultime étape dont la vocation est moins de s’appliquer que de crédibiliser l’approche pédagogique ;
+- deuxième avantage, elle renforce et complète la réponse graduée. Même d’un montant relativement faible, elle constitue donc une ultime étape dont la vocation est moins de s’appliquer que de crédibiliser l’approche pédagogique ;
 
-✔ enfin, troisième avantage, elle pourrait soulager les tribunaux en permettant à l’internaute d’éteindre en amont le travail de la justice.
+- enfin, troisième avantage, elle pourrait soulager les tribunaux en permettant à l’internaute d’éteindre en amont le travail de la justice.
 
 Sur cette base, la commission a jugé que l’article 1er offrait un cadre adapté à la nouvelle Autorité.
 
@@ -842,11 +842,11 @@ Adopté à l’unanimité à l’initiative de notre ancien collègue Jean-Pierr
 
 Cependant, les décrets d’application ne sont jamais parus. Le ministère de la culture avait souligné en 2016 trois points d’attention.
 
-➢ Un risque de non-conformité au droit communautaire. La Cour de justice de l’Union européenne avait jugé, dans un arrêt Niels Svensson du 13 février 2014, que l’insertion de liens hypertextes cliquables vers une œuvre protégée par le droit d’auteur – en l’espèce, un article de presse – ne nécessitait pas l’autorisation préalable du titulaire des droits, sous réserve que cette œuvre soit librement accessible sur un autre site. Cette position a été réitérée par la suite à de nombreuses reprises, en particulier dans l’arrêt Soulier et Doke du 16 novembre 2016 qui a interdit le dispositif français de reproduction numérique des livres « indisponibles ». La CJUE a de fait conclu à l’incompatibilité avec le droit communautaire de la gestion collective obligatoire ;
+- Un risque de non-conformité au droit communautaire. La Cour de justice de l’Union européenne avait jugé, dans un arrêt Niels Svensson du 13 février 2014, que l’insertion de liens hypertextes cliquables vers une œuvre protégée par le droit d’auteur – en l’espèce, un article de presse – ne nécessitait pas l’autorisation préalable du titulaire des droits, sous réserve que cette œuvre soit librement accessible sur un autre site. Cette position a été réitérée par la suite à de nombreuses reprises, en particulier dans l’arrêt Soulier et Doke du 16 novembre 2016 qui a interdit le dispositif français de reproduction numérique des livres « indisponibles ». La CJUE a de fait conclu à l’incompatibilité avec le droit communautaire de la gestion collective obligatoire ;
 
-➢ le risque que le dispositif ne se retourne in fine contre les auteurs et les créateurs en entraînant le déférencement de leurs œuvres ;
+- le risque que le dispositif ne se retourne in fine contre les auteurs et les créateurs en entraînant le déférencement de leurs œuvres ;
 
-➢ enfin, l’impossibilité pour un auteur qui aurait opté pour une licence libre de se soustraire au système de gestion collective obligatoire. Ces trois raisons ont justifié, depuis plus de cinq ans, que l’article 30 de la LCAP reste lettre morte.
+- enfin, l’impossibilité pour un auteur qui aurait opté pour une licence libre de se soustraire au système de gestion collective obligatoire. Ces trois raisons ont justifié, depuis plus de cinq ans, que l’article 30 de la LCAP reste lettre morte.
 
 ### II. – Enfin une solution ?
 
@@ -940,7 +940,7 @@ L’attitude de Google a finalement évolué, face à une double pression.
 <!-- p. 39 -->
 <!-- entete-page: - 39 - -->
 
-## ➢ La plainte devant l’Autorité de la concurrence
+## La plainte devant l’Autorité de la concurrence
 
 Face au refus de se lancer dans une négociation, une plainte contre Google a été déposée par l’Alliance de la presse d’information générale (APIG), le Syndicat des éditeurs de la presse magazine (SEPM) et l’Agence France-Presse (AFP) auprès de l’Autorité de la concurrence pour abus de position dominante en novembre 2019.
 
@@ -952,7 +952,7 @@ Dans sa décision du 9 avril 2020, l’Autorité a considéré que Google était
 
 L’Autorité de la concurrence doit se prononcer prochainement sur les suites données aux mesures conservatoires d’avril 20201.
 
-## ➢ La contestation mondiale de la position dominante des grandes
+- La contestation mondiale de la position dominante des grandes
 
 ## plateformes et le précédent australien
 
@@ -1281,15 +1281,15 @@ Pour ce faire, cinq alinéas seraient ajoutés, qui correspondent à autant de d
 
 Ils concernent les missions en lien avec la protection de la propriété intellectuelle :
 
-✔ le bilan de la mise en œuvre de ses missions générales telles que définies à l’article L. 331-121 du code précité ;
+- le bilan de la mise en œuvre de ses missions générales telles que définies à l’article L. 331-121 du code précité ;
 
-✔ un compte rendu du développement de l’offre légale (article L. 331-17) ;
+- un compte rendu du développement de l’offre légale (article L. 331-17) ;
 
-✔ les éventuelles préconisations de l’Autorité en matière de lutte contre les nouvelles modalités technologiques de piratage (article L. 331-17) ;
+- les éventuelles préconisations de l’Autorité en matière de lutte contre les nouvelles modalités technologiques de piratage (article L. 331-17) ;
 
-✔ la présentation d’indicateurs synthétiques sur la partie pédagogique de la procédure de riposte graduée (article L. 331-19) ;
+- la présentation d’indicateurs synthétiques sur la partie pédagogique de la procédure de riposte graduée (article L. 331-19) ;
 
-✔ un bilan de son efficacité dans l’évaluation des mesures de protection des œuvres.
+- un bilan de son efficacité dans l’évaluation des mesures de protection des œuvres.
 
 ### II. – La position de la commission
 
@@ -1744,9 +1744,9 @@ Dans certains cas limitatifs, en lien avec les obligations de financement de la 
 
 Tout d’abord, il pourrait concerner des faits ou des périodes déjà couverts par une mise en demeure. Dans ce cas, cependant, la procédure suivie par l’Autorité devra être sensiblement différente et plus encadrée afin de respecter le droit à un procès impartial. Ainsi :
 
-➢ la mise en demeure initiale doit être décidée par une formation restreinte composée de trois membres, à l’exception du Président, deux au moins devant être présents ;
+- la mise en demeure initiale doit être décidée par une formation restreinte composée de trois membres, à l’exception du Président, deux au moins devant être présents ;
 
-➢ la sanction est actée par les quatre autres membres, président compris, trois au moins devant être présents.
+- la sanction est actée par les quatre autres membres, président compris, trois au moins devant être présents.
 
 <!-- p. 76 -->
 <!-- entete-page: - 76 - -->

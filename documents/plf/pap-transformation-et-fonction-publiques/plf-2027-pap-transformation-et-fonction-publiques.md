@@ -884,7 +884,7 @@ Les crédits prévus en 2027 permettront de financer la maintenance de la platef
 
 Ainsi, en 2027, le programme 349 accompagnera une transformation publique fondée sur trois exigences complémentaires :
 
-##### • des services publics plus simples, accessibles et efficaces ;
+- des services publics plus simples, accessibles et efficaces ;
 
 - une administration capable de transformer ses pratiques tout en maîtrisant ses coûts ;
 
@@ -1014,17 +1014,17 @@ Source des données :
 
 Les différentes données sont issues de plusieurs dispositifs :
 
-● Via une page de statistiques d’usage et d’impact spécifique à chaque produit numérique ;
+- Via une page de statistiques d’usage et d’impact spécifique à chaque produit numérique ;
 
-● Via le comité d’investissement semestriel ou annuel ;
+- Via le comité d’investissement semestriel ou annuel ;
 
-● Via des outils de mesure de la satisfaction utilisateur comme le bouton « Je Donne mon Avis » ;
+- Via des outils de mesure de la satisfaction utilisateur comme le bouton « Je Donne mon Avis » ;
 
-● Via des outils d’analytiques web, par exemple via stats.data.gouv.fr ;
+- Via des outils d’analytiques web, par exemple via stats.data.gouv.fr ;
 
-● Via des indicateurs de qualité produit, suivis par le tableau de bord https ://dashlord.incubateur.net
+- Via des indicateurs de qualité produit, suivis par le tableau de bord https ://dashlord.incubateur.net
 
-● Via l’observatoire « Vos démarches essentielles » pour les fonds relatifs à l’accessibilité.
+- Via l’observatoire « Vos démarches essentielles » pour les fonds relatifs à l’accessibilité.
 
 Mode de calcul :
 
@@ -1819,13 +1819,13 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires et notamment la subvention versée au Groupe des instituts du service public (G-ISP), issu de la fusion au
+- la formation des fonctionnaires et notamment la subvention versée au Groupe des instituts du service public (G-ISP), issu de la fusion au
 
 1er janvier 2027 des cinq instituts régionaux d’administration, au titre de la formation des attachés d’administration de l’État ;
 
-· l’action sociale interministérielle ;
+- l’action sociale interministérielle ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 

@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1122,9 +1126,9 @@ Une enveloppe de 14 M€ a été prévue, en PLF, pour l’accompagnement et la 
 
 L’accompagnement social des personnes en CRA recouvre deux prestations :
 
-— l’assistance humanitaire aux étrangers, ainsi que l’assistance aux mineurs étrangers isolés de moins de 13 ans maintenus en zone d’attente à Roissy, assurées par la Croix Rouge Française, dans le cadre d’une nouvelle convention signée en 2014 pour 1,56 M€ et actualisée en 2016 à un montant annuel de 1,60 M€.
+- l’assistance humanitaire aux étrangers, ainsi que l’assistance aux mineurs étrangers isolés de moins de 13 ans maintenus en zone d’attente à Roissy, assurées par la Croix Rouge Française, dans le cadre d’une nouvelle convention signée en 2014 pour 1,56 M€ et actualisée en 2016 à un montant annuel de 1,60 M€.
 
-— l’accompagnement juridique des retenus dans les CRA. L’article R. 553-14 du CESEDA pris pour l’application de l’article L. 553-6 du CESEDA prévoit que « pour permettre l’exercice effectif de leurs droits par les étrangers maintenus dans un centre de rétention administrative, le ministre chargé de l’immigration conclut une convention avec une ou plusieurs personnes morales ayant pour mission d’informer les étrangers et de les aider à exercer leurs droits ». Le marché de 4,56 M€ conclu en 2014 avec des associations (ASSFAM, Cimade, FTDA, Ordre de Malte, Forum des réfugiés) a été reconduit jusqu’à fin 2017 pour 4,63 M€ après révision.
+- l’accompagnement juridique des retenus dans les CRA. L’article R. 553-14 du CESEDA pris pour l’application de l’article L. 553-6 du CESEDA prévoit que « pour permettre l’exercice effectif de leurs droits par les étrangers maintenus dans un centre de rétention administrative, le ministre chargé de l’immigration conclut une convention avec une ou plusieurs personnes morales ayant pour mission d’informer les étrangers et de les aider à exercer leurs droits ». Le marché de 4,56 M€ conclu en 2014 avec des associations (ASSFAM, Cimade, FTDA, Ordre de Malte, Forum des réfugiés) a été reconduit jusqu’à fin 2017 pour 4,63 M€ après révision.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 41 -->
@@ -1173,9 +1177,9 @@ Cette action regroupe une partie des moyens nécessaires au fonctionnement de la
 
 Ces moyens permettent de poursuivre deux objectifs principaux :
 
-— doter les services de moyens de fonctionnement appropriés et optimisés pour mener à bien les orientations et projets des deux programmes de la mission « Immigration, asile et intégration » ;
+- doter les services de moyens de fonctionnement appropriés et optimisés pour mener à bien les orientations et projets des deux programmes de la mission « Immigration, asile et intégration » ;
 
-— assurer la modernisation des systèmes d’information et leur maintien en condition opérationnelle.
+- assurer la modernisation des systèmes d’information et leur maintien en condition opérationnelle.
 
 Depuis le 1er janvier 2016, une partie des dépenses de fonctionnement ont été transférées sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
@@ -1202,7 +1206,10 @@ Depuis le 1er janvier 2016, une partie des dépenses de fonctionnement ont été
 
 Cette dotation couvre notamment les principaux postes de fonctionnement suivants :
 
-— les frais d’études, d’enquêtes statistiques et les achats de documentation (0,53 M€) ; — les frais de déplacement, de transport et de représentation (0,53 M€) ; — les dépenses de formation, d’action sociale et de communication (0,31 M€) ; — les contributions à des organismes internationaux ou la prise en charge des frais dans le cadre des missions réfugiés conduites à l’étranger (0,06 M€).
+- les frais d’études, d’enquêtes statistiques et les achats de documentation (0,53 M€) ;
+- les frais de déplacement, de transport et de représentation (0,53 M€) ;
+- les dépenses de formation, d’action sociale et de communication (0,31 M€) ;
+- les contributions à des organismes internationaux ou la prise en charge des frais dans le cadre des missions réfugiés conduites à l’étranger (0,06 M€).
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 43 -->
@@ -1219,25 +1226,33 @@ AGDREF (gestion administrative des dossiers des ressortissants étrangers) 1,65 
 
 Pour 2017, le financement couvre :
 
-— les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire ; — la maintenance corrective ; — l’infogérance et l’hébergement.
+- les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire ;
+- la maintenance corrective ;
+- l’infogérance et l’hébergement.
 
 SBNA (Système Biométrique National d’AGDREF) 1,00 M€ en AE et 1,25 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— la maintenance corrective ; — la maintenance évolutive ; — l’assistance au pilotage opérationnel du système ; — l’infogérance et l’hébergement.
+- la maintenance corrective ;
+- la maintenance évolutive ;
+- l’assistance au pilotage opérationnel du système ;
+- l’infogérance et l’hébergement.
 
 EURODAC (base de données des empreintes des demandeurs d’asile et immigrants illégaux) 2,80 M€ en AE et 2,70 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— le déploiement des bornes et capteurs multi-doigts dans le cadre du « pacte de sécurité » ; — les évolutions réglementaires et la maintenance ; — l’infogérance et l’hébergement.
+- le déploiement des bornes et capteurs multi-doigts dans le cadre du « pacte de sécurité » ;
+- les évolutions réglementaires et la maintenance ;
+- l’infogérance et l’hébergement.
 
 SICC (gestion des données financières et administratives des Centres d’Accueil pour Demandeurs d’Asile) 0,10 M€ en AE et 0,10 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— l’infogérance et l’hébergement ; — les évolutions fonctionnelles de l’application.
+- l’infogérance et l’hébergement ;
+- les évolutions fonctionnelles de l’application.
 
 ### 2) Visas biométriques et contrôle
 
@@ -1245,36 +1260,57 @@ RMV ET VISANET (réseau mondial de la délivrance des visas) 1,20 M€ en AE et 
 
 Pour 2017, le financement couvre :
 
-— l’assistance au pilotage opérationnel du système ; — la maintenance des plates-formes d’intégration et d’exploitation ; — les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire ; — les adaptations relatives aux modifications du VIS ;
+- l’assistance au pilotage opérationnel du système ;
+- la maintenance des plates-formes d’intégration et d’exploitation ;
+- les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire ;
+- les adaptations relatives aux modifications du VIS ;
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— les adaptations du système à France-Visas ; — l’infogérance et l’hébergement ; — la contribution française pour l’utilisation du réseau SISNET.
+- les adaptations du système à France-Visas ;
+- l’infogérance et l’hébergement ;
+- la contribution française pour l’utilisation du réseau SISNET.
 
 BIONET (externalisation du recueil de données biométriques) et BIODEV (client de recueil de données biométriques en consulat – SENB) 2,70 M€ en AE et 2,50 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— l’assistance au pilotage opérationnel du système ; — la maintenance applicative ; — la maintenance des plates-formes d’intégration et d’exploitation ; — les évolutions liées à la rationalisation de la politique de sécurité et l’achèvement du déploiement dans les derniers postes à externaliser ; — l’infogérance et l’hébergement.
+- l’assistance au pilotage opérationnel du système ;
+- la maintenance applicative ;
+- la maintenance des plates-formes d’intégration et d’exploitation ;
+- les évolutions liées à la rationalisation de la politique de sécurité et l’achèvement du déploiement dans les derniers postes à externaliser ;
+- l’infogérance et l’hébergement.
 
 NVIS (passerelle d’échange entre VISABIO, RMV, CVIS) 0,60 M€ en AE et 0,60 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— l’assistance au pilotage opérationnel du système ; — la maintenance des plates-formes d’intégration et d’exploitation ; — les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire ; — l’infogérance et l’hébergement.
+- l’assistance au pilotage opérationnel du système ;
+- la maintenance des plates-formes d’intégration et d’exploitation ;
+- les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire ;
+- l’infogérance et l’hébergement.
 
 VISABIO Base de données (base de données des informations biométriques relatives aux passeports, visas et titres de séjour) 3,20 M€ en AE et 3,10 M€ en CP
 
 Pour 2017, le financement couvre principalement :
 
-— l’assistance au pilotage opérationnel du système ; — la maintenance des plates-formes d’intégration et d’exploitation ; — la maintenance applicative corrective du système central ; — les évolutions pour maintenir la conformité réglementaire du système central ; — la fin de la mise à niveau des serveurs et des versions applicatives des bases de données et le renouvellement des capteurs ; — l’infogérance et l’hébergement.
+- l’assistance au pilotage opérationnel du système ;
+- la maintenance des plates-formes d’intégration et d’exploitation ;
+- la maintenance applicative corrective du système central ;
+- les évolutions pour maintenir la conformité réglementaire du système central ;
+- la fin de la mise à niveau des serveurs et des versions applicatives des bases de données et le renouvellement des capteurs ;
+- l’infogérance et l’hébergement.
 
 VISABIO Contrôle (applications de contrôle des passeports, visas et titres de séjour) 4,55 M€ en AE et 4,73 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— la maintenance applicative des applications clientes ; — les évolutions pour maintenir la conformité réglementaire des applications clientes ; — la maintenance des outils historiques « COVADIS » ; — la modernisation des outils de contrôle transfrontière en aubette avec la poursuite de l’effort engagé en 2016 pour la résorption de la dette technologique, la mise en conformité au code frontières Schengen, l’aide au renforcement et à la systématisation des contrôles, l’amélioration des performances et des temps d’attente aux frontières ; — la conception d’outils mobiles pour assurer le contrôle réglementaire lors du rétablissement du contrôle aux frontières intérieures, les contrôles volants à bord des trains, aux portes d’avion, sur l’emprise des gares, aérogares et dans la zone de 20 km.
+- la maintenance applicative des applications clientes ;
+- les évolutions pour maintenir la conformité réglementaire des applications clientes ;
+- la maintenance des outils historiques « COVADIS » ;
+- la modernisation des outils de contrôle transfrontière en aubette avec la poursuite de l’effort engagé en 2016 pour la résorption de la dette technologique, la mise en conformité au code frontières Schengen, l’aide au renforcement et à la systématisation des contrôles, l’amélioration des performances et des temps d’attente aux frontières ;
+- la conception d’outils mobiles pour assurer le contrôle réglementaire lors du rétablissement du contrôle aux frontières intérieures, les contrôles volants à bord des trains, aux portes d’avion, sur l’emprise des gares, aérogares et dans la zone de 20 km.
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 45 -->
@@ -1283,7 +1319,12 @@ PARAFE (SAS automatique pour les passages aux frontières dans les aéroports) 1
 
 Pour 2017, le financement couvre :
 
-— L’assistance à maîtrise d’ouvrage ; — Le support applicatif et la maintenance applicative ; — Le support et la maintenance matérielle des équipements acquis par l’État ; — Les évolutions du référentiel technique comportant le « Cahier des exigences minimales » ; — L’évaluation d’une extension du schéma de voyageurs préenregistrés pour voyageurs fréquents ; — L’infogérance et l’hébergement.
+- L’assistance à maîtrise d’ouvrage ;
+- Le support applicatif et la maintenance applicative ;
+- Le support et la maintenance matérielle des équipements acquis par l’État ;
+- Les évolutions du référentiel technique comportant le « Cahier des exigences minimales » ;
+- L’évaluation d’une extension du schéma de voyageurs préenregistrés pour voyageurs fréquents ;
+- L’infogérance et l’hébergement.
 
 ### 3) Naturalisation
 
@@ -1291,7 +1332,10 @@ PRENAT (gestion des dossiers liés à l’acquisition de la nationalité frança
 
 Pour 2017, le financement couvre :
 
-— la maintenance des plates-formes d’intégration et d’exploitation ; — les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire (gestion des déclarations en consulats) ; — le traitement de spécifications fonctionnelles détaillées ; — l’infogérance et l’hébergement.
+- la maintenance des plates-formes d’intégration et d’exploitation ;
+- les maintenances applicatives et les évolutions pour maintenir la conformité réglementaire (gestion des déclarations en consulats) ;
+- le traitement de spécifications fonctionnelles détaillées ;
+- l’infogérance et l’hébergement.
 
 ### 4) Modernisation du SI
 
@@ -1299,13 +1343,22 @@ FRANCE VISAS (DOMAINE VISAS) 3,78 M€ en AE et 4,78 M€ en CP
 
 Pour 2017, le financement couvre :
 
-— l’assistance à la maîtrise d’ouvrage du projet ; — la réalisation, la recette et le déploiement du Back Office (palier 2) ; — les tests de montée en charge ; — les évolutions du Front Office et la poursuite de son déploiement ; — la conduite du changement ; — la réalisation et la recette de modules Back Office complémentaires (statistiques,…) ; — les coûts de MCO pour le Back Office et le Front-Office dans les postes déployés ; — les coûts d’infrastructure du réseau mis à niveau pour la dématérialisation des dossiers.
+- l’assistance à la maîtrise d’ouvrage du projet ;
+- la réalisation, la recette et le déploiement du Back Office (palier 2) ;
+- les tests de montée en charge ;
+- les évolutions du Front Office et la poursuite de son déploiement ;
+- la conduite du changement ;
+- la réalisation et la recette de modules Back Office complémentaires (statistiques,…) ;
+- les coûts de MCO pour le Back Office et le Front-Office dans les postes déployés ;
+- les coûts d’infrastructure du réseau mis à niveau pour la dématérialisation des dossiers.
 
 AUTRES DOMAINES (ASILE, SEJOUR, NATURALISATION) 1,00 M€ en AE et en CP
 
 Pour 2017, le financement couvre :
 
-— l’assistance à maîtrise d’ouvrage ; — les études générales et détaillées ; — le développement du système et son hébergement.
+- l’assistance à maîtrise d’ouvrage ;
+- les études générales et détaillées ;
+- le développement du système et son hébergement.
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -1316,7 +1369,8 @@ Pour 2017, le financement couvre :
 
 Pour 2017, le financement couvre :
 
-— l’assistance au pilotage pour les applications et projets de la DGEF ; — l’assistance pour la gestion des fonds européens.
+- l’assistance au pilotage pour les applications et projets de la DGEF ;
+- l’assistance pour la gestion des fonds européens.
 
 ### 6) Soutien informatique de la DGEF
 
@@ -1741,9 +1795,9 @@ Dans le cadre de la nouvelle réglementation, il est possible de mesurer le taux
 
 La variation du coût de gestion de la formation entre 2015 et 2016 s’explique :
 
-— d’une part, par une augmentation du nombre global d’heures de formation due au rehaussement du niveau de connaissance du français : A1 au lieu de A1.1. Il entraîne de façon mécanique une augmentation du nombre de bénéficiaires de cette formation et donc du volume d’heures prescrites ;
+- d’une part, par une augmentation du nombre global d’heures de formation due au rehaussement du niveau de connaissance du français : A1 au lieu de A1.1. Il entraîne de façon mécanique une augmentation du nombre de bénéficiaires de cette formation et donc du volume d’heures prescrites ;
 
-— d’autre part, par une diminution du tarif horaire (5,83 € au lieu de 6,13 €), et la baisse du parcours moyen passé de 160 heures à 153 heures en 2016 avec en contrepartie un renforcement de l’ingénierie pédagogique pour un apprentissage plus efficace du français avec 3 types de parcours (50, 100 et 200 heures).
+- d’autre part, par une diminution du tarif horaire (5,83 € au lieu de 6,13 €), et la baisse du parcours moyen passé de 160 heures à 153 heures en 2016 avec en contrepartie un renforcement de l’ingénierie pédagogique pour un apprentissage plus efficace du français avec 3 types de parcours (50, 100 et 200 heures).
 
 ### OBJECTIF N° 2
 
@@ -2223,7 +2277,8 @@ Le plan de traitement des foyers de travailleurs migrants (PTFTM) a pour objecti
 
 Transformer les foyers en résidences sociales permet aux travailleurs migrants de bénéficier :
 
-– d’un logement individuel et autonome conçu dans les normes actuelles de logement ; – d’un accompagnement social pour faciliter leur intégration, l’accès aux soins et plus généralement aux droits.
+- d’un logement individuel et autonome conçu dans les normes actuelles de logement ;
+- d’un accompagnement social pour faciliter leur intégration, l’accès aux soins et plus généralement aux droits.
 
 Ce plan a permis depuis sa création en 1979 le traitement de 412 foyers. Sa poursuite est une priorité du fait du nombre important de foyers restant à réhabiliter (200 environ) et de la nécessité de renforcer l’accompagnement social des résidents, notamment en faveur des plus âgés.
 

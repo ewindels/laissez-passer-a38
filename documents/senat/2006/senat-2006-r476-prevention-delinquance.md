@@ -863,7 +863,7 @@ L’injonction thérapeutique ne semblant pas en mesure d’intégrer des préoc
 <!-- p. 42 -->
 <!-- entete-page: - 42 - -->
 
-● En outre, l’injonction thérapeutique proprement dite n’intervient qu’au stade de l’alternative aux poursuites, alors qu’il serait nécessaire de prévoir une orientation sanitaire ou psychosociale, quelle que soit la sanction pénale par ailleurs, à tout stade de la procédure. La distinction opérée avec les obligations de soin, qui interviennent aux stades sentenciel et postsentenciel, parait à cet égard assez artificielle.
+- En outre, l’injonction thérapeutique proprement dite n’intervient qu’au stade de l’alternative aux poursuites, alors qu’il serait nécessaire de prévoir une orientation sanitaire ou psychosociale, quelle que soit la sanction pénale par ailleurs, à tout stade de la procédure. La distinction opérée avec les obligations de soin, qui interviennent aux stades sentenciel et postsentenciel, parait à cet égard assez artificielle.
 
 En l’absence de données nationales, il est difficile de juger le développement des orientations socio-sanitaires aux différents stades de la filière pénale. Cependant, l’Office français des drogues et des toxicomanies1 a étudié un échantillon constitué des seules données produites par les parquets franciliens (à l’exception de la Seine-et-Marne).
 
@@ -895,7 +895,7 @@ Source : Ministère de la Justice
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
 
-● Au regard de ces chiffres, la commission d’enquête sénatoriale avait estimé que l’objectif d’orientation socio-sanitaire –certes louable- s’était avant tout traduit par une diminution de la répression de l’usage de produits stupéfiants, particulièrement dommageable s’agissant des mineurs.
+- Au regard de ces chiffres, la commission d’enquête sénatoriale avait estimé que l’objectif d’orientation socio-sanitaire –certes louable- s’était avant tout traduit par une diminution de la répression de l’usage de produits stupéfiants, particulièrement dommageable s’agissant des mineurs.
 
 Elle avait donc préconisé, afin de rappeler l’interdit, une sanction systématique - par le biais de poursuites pénales ou d’une procédure alternative aux poursuites, et graduée.
 
@@ -1970,7 +1970,7 @@ La loi n° 99-5 du 6 janvier 1999 relative aux animaux dangereux et errants et �
 
 ## Le paragraphe I de cet article modifie le code rural.
 
-● La rédaction proposée par le 1° pour le II de l’article L. 211-11 du code rural précise que, par principe, un chien appartenant à la première catégorie dite des chiens d’attaque ou à la deuxième catégorie dite des chiens de garde et de défense1 représente un danger grave et immédiat dès lors :
+- La rédaction proposée par le 1° pour le II de l’article L. 211-11 du code rural précise que, par principe, un chien appartenant à la première catégorie dite des chiens d’attaque ou à la deuxième catégorie dite des chiens de garde et de défense1 représente un danger grave et immédiat dès lors :
 
 - que l’animal se trouve dans un lieu qui lui est interdit ou circule sur la voie publique sans être muselé ou tenu en laisse ;
 
@@ -1978,7 +1978,7 @@ La loi n° 99-5 du 6 janvier 1999 relative aux animaux dangereux et errants et �
 
 La circonstance de danger grave et immédiat permet au maire, en vertu de l’article L. 211-11 en vigueur, de faire procéder sans délai à l’euthanasie du chien après avis d’un vétérinaire spécialement désigné. Cet avis doit être donné dans les quarante-huit heures. A défaut, l’avis est réputé favorable.
 
-● Le 2° tend à compléter l’article L. 211-14 relatif à l’obligation de déclaration en mairie des chiens de première et de deuxième catégories. La loi du 6 janvier 1999 précitée dispose qu’il est donné récépissé de cette déclaration, pour les chiens de première catégorie, sur présentation d’un certificat de stérilisation de l’animal.
+- Le 2° tend à compléter l’article L. 211-14 relatif à l’obligation de déclaration en mairie des chiens de première et de deuxième catégories. La loi du 6 janvier 1999 précitée dispose qu’il est donné récépissé de cette déclaration, pour les chiens de première catégorie, sur présentation d’un certificat de stérilisation de l’animal.
 
 Toutefois, le respect de cette obligation n’a pas été pleinement satisfaisant.
 
@@ -1989,7 +1989,7 @@ Par conséquent, le projet de loi prévoit qu’en cas de défaut de déclaratio
 <!-- p. 92 -->
 <!-- entete-page: - 92 - -->
 
-● Le 3° tend à modifier les sanctions pénales applicables en cas d’infractions à la législation sur les chiens dangereux.
+- Le 3° tend à modifier les sanctions pénales applicables en cas d’infractions à la législation sur les chiens dangereux.
 
 Ainsi, il est proposé de sanctionner les infractions prévues à l’article L. 215-1 du code rural d’une peine de six mois d’emprisonnement et de 7.500 euros d’amende (au lieu de trois mois d’emprisonnement et 3.750 euros d’amende). Cet article réprime le fait pour une personne qui relève de l’une des catégories de personne qui ne sont pas autorisées à détenir un chien de première ou de deuxième catégorie d’en détenir précisément un. Ce quantum de peine devrait permettre de juger, le cas échéant, ces infractions dans le cadre de la procédure de comparution immédiate en cas de flagrance (article 395 du code de procédure pénale) et de prévoir des peines complémentaires de confiscation de l’animal et d’interdiction de détenir un chien de première ou deuxième catégorie.
 
@@ -2141,7 +2141,7 @@ Le tableau suivant permet de mettre en évidence la triple échelle de peine qui
 | ››› Violences ayant entraîné une incapacité totale de travail inférieure à huit jours ou n’ayant pas entraîné d’incapacité de travail (art. 222-13) | 1.500 euros d’amende | 3 ans d’emprisonnement et 45.000 euros d’amende | 5 ans d’emprisonnement et 75.000 euros d’amende |
 <!-- /tableau -->
 
-● Le 2° du présent article tend à assurer une coordination à l’article 222-15 du code pénal afin de viser le nouvel article 222-14-1. L’article 222-15 applique à l’administration de substances de nature à nuire à la santé un régime de peines identique à celui retenu pour les différentes infractions de violence (même principe de différenciation du niveau de la peine selon la gravité de l’atteinte portée à la personne et mêmes quanta de peines).
+- Le 2° du présent article tend à assurer une coordination à l’article 222-15 du code pénal afin de viser le nouvel article 222-14-1. L’article 222-15 applique à l’administration de substances de nature à nuire à la santé un régime de peines identique à celui retenu pour les différentes infractions de violence (même principe de différenciation du niveau de la peine selon la gravité de l’atteinte portée à la personne et mêmes quanta de peines).
 
 La coordination permet de prévoir que l’administration de substances nuisibles par le conjoint, concubin ou partenaire de la victime serait punie de la même manière que les violences habituelles dès lors qu’elle présenterait un caractère répété.
 
@@ -2154,7 +2154,7 @@ Votre commission a observé que le Parlement avait adopté, au terme de débats 
 
 Votre commission vous soumet en conséquence un amendement de suppression du 1° et du 2° de cet article.
 
-● Le 3° de cet article vise à appliquer aux auteurs de violences (visées par les articles 222-8, 222-10, 222-12, 222-13 du code pénal ainsi que par le nouvel article 222-14-1, qui serait créé par le présent projet de loi) au sein du couple la peine de suivi socio-judiciaire.
+- Le 3° de cet article vise à appliquer aux auteurs de violences (visées par les articles 222-8, 222-10, 222-12, 222-13 du code pénal ainsi que par le nouvel article 222-14-1, qui serait créé par le présent projet de loi) au sein du couple la peine de suivi socio-judiciaire.
 
 Institué par la loi du 17 juin 1998 relative à la prévention et à la répression des infractions sexuelles ainsi qu’à la protection des mineurs, le suivi socio-judiciaire constitue une peine permettant de placer une personne sous surveillance et en particulier de la soumettre à une injonction de soins.
 
@@ -2227,7 +2227,7 @@ Article 16 (art. 226-14 du code pénal ; art. 48-5 de la loi du 29 juillet 1881 
 
 L’efficacité de la répression des violences au sein du couple est affaiblie par la réticence des victimes à se manifester. Les deux dispositions proposées par cet article visent précisément à surmonter les effets de cette « loi du silence ».
 
-● Le I du présent article tend ainsi à compléter le 2° de l’article 226-14 du code pénal afin de permettre au médecin de porter à la connaissance du procureur de la République sans que l’accord de la victime soit nécessaire, les sévices ou privations qu’il a constatés.
+- Le I du présent article tend ainsi à compléter le 2° de l’article 226-14 du code pénal afin de permettre au médecin de porter à la connaissance du procureur de la République sans que l’accord de la victime soit nécessaire, les sévices ou privations qu’il a constatés.
 
 En l’état du droit, le médecin est délié de l’obligation de secret professionnel lorsque les sévices et les privations qu’il a constatés dans l’exercice de sa profession lui « permettent de présumer que des violences physiques, sexuelles ou psychiques de toutes natures ont été commises ». Il en informe alors le procureur de la République avec l’accord de la victime. Toutefois, cet accord n’est pas nécessaire lorsque la victime est mineure. Cette exception au principe de l’accord vaudrait aussi désormais, aux termes des dispositions proposées par cet article, quand la victime a fait savoir au médecin qu’elle a été victime de violences commises par son conjoint, son concubin ou son partenaire lié à elle par un pacte civil de solidarité ou par son « ex » conjoint, concubin ou partenaire.
 
@@ -2235,7 +2235,7 @@ Votre commission s’est longuement interrogée sur cette disposition. Plusieurs
 
 Cependant, selon les représentants des associations chargées de la défense des victimes de violences au sein du couple entendus par votre rapporteur, la volonté des personnes victimes de telles violences apparaît à ce point brisée que l’application du secret médical en la matière pourrait s’assimiler à non assistance à personne en danger.
 
-● Le II de cet article vise, quant à lui, à compléter l’article 48-5 de la loi du 29 juillet 1881 afin de permettre aux associations actuellement visées par cet article –associations régulièrement déclarées depuis au moins cinq ans à la date des faits dont l’objet social est de combattre les violences ou les discriminations fondées sur le sexe ou d’assister les victimes de ces discriminations– de se porter partie civile pour les délits de provocation concernant les crimes ou délits d’agression sexuelle ou les crimes ou délits commis au sein du couple.
+- Le II de cet article vise, quant à lui, à compléter l’article 48-5 de la loi du 29 juillet 1881 afin de permettre aux associations actuellement visées par cet article –associations régulièrement déclarées depuis au moins cinq ans à la date des faits dont l’objet social est de combattre les violences ou les discriminations fondées sur le sexe ou d’assister les victimes de ces discriminations– de se porter partie civile pour les délits de provocation concernant les crimes ou délits d’agression sexuelle ou les crimes ou délits commis au sein du couple.
 
 <!-- p. 103 -->
 <!-- entete-page: - 103 - -->
@@ -2336,7 +2336,7 @@ En revanche, le non respect de la signalétique pour les autres documents ne con
 
 ## 2. Protéger les mineurs utilisant Internet
 
-● Le II du présent article tend à insérer un nouvel article après l’article 222-22 du code pénal afin d’incriminer spécifiquement le fait pour un majeur de faire des propositions sexuelles à un mineur de quinze ans en utilisant un moyen de communication électronique.
+- Le II du présent article tend à insérer un nouvel article après l’article 222-22 du code pénal afin d’incriminer spécifiquement le fait pour un majeur de faire des propositions sexuelles à un mineur de quinze ans en utilisant un moyen de communication électronique.
 
 Cette nouvelle disposition vise plus particulièrement les pédophiles qui utilisent Internet pour identifier et abuser de leurs victimes. Il n’existe pas actuellement de moyens de réprimer de tels comportements.
 
@@ -2357,7 +2357,7 @@ Le projet de loi prévoit pour ce nouveau délit une peine de deux ans d’empri
 <!-- p. 108 -->
 <!-- entete-page: - 108 - -->
 
-● Le III du présent article cherche à renforcer la lutte contre les comportements délictueux dont les mineurs peuvent être victimes par le biais d’Internet en renforçant les moyens d’en réunir les preuves et d’en identifier les responsables.
+- Le III du présent article cherche à renforcer la lutte contre les comportements délictueux dont les mineurs peuvent être victimes par le biais d’Internet en renforçant les moyens d’en réunir les preuves et d’en identifier les responsables.
 
 A cette fin, et sur le modèle des opérations d’infiltration prévues par la loi du 9 mars 2004 pour lutter contre la grande criminalité, le projet de loi prévoit que les officiers ou agents de police judiciaire peuvent, sans être pénalement responsables, prendre trois types d’initiatives :
 
@@ -2377,7 +2377,7 @@ Ensuite, les méthodes considérées ne peuvent être mises en œuvre que par de
 
 Enfin, comme le prévoit d’ailleurs la procédure prévue pour les opérations d’infiltration dans le cadre de la lutte contre la criminalité organisée, les actes entrepris par la police judiciaire ne peuvent, sous peine de nullité, constituer une incitation à commettre les infractions qu’il s’agit de réprimer.
 
-● Le IV et le V permettent l’utilisation de ces méthodes dans le cadre de l’enquête préliminaire ainsi que des commissions rogatoires.
+- Le IV et le V permettent l’utilisation de ces méthodes dans le cadre de l’enquête préliminaire ainsi que des commissions rogatoires.
 
 Par souci de simplification votre commission vous soumet un amendement tendant à insérer le dispositif proposé au paragraphe III du présent article, après l’article 706-47-2 du code de procédure pénale, au titre XIX du code de procédure pénale qui fixe les dispositions communes à la procédure applicable aux infractions sexuelles à la protection des mineurs victimes. Ainsi, il s’appliquerait ipso facto dans le cadre de l’enquête sur infraction flagrante, de l’enquête préliminaire ou des commissions rogatoires sans qu’il soit nécessaire de le mentionner pour chacune de ces procédures.
 
@@ -2492,7 +2492,7 @@ En revanche, il apparaît souhaitable de préciser d’une part, que les autorit
 
 Votre commission vous propose un amendement en ce sens.
 
-● Le II du présent article permet par ailleurs la consultation du fichier qui serait ainsi créé par le préfet dans le cadre de la réglementation concernant l’acquisition ou la possession de certaines armes (article L. 2336-3 du code de la défense).
+- Le II du présent article permet par ailleurs la consultation du fichier qui serait ainsi créé par le préfet dans le cadre de la réglementation concernant l’acquisition ou la possession de certaines armes (article L. 2336-3 du code de la défense).
 
 Le traitement concernant les hospitalisations d’office pourrait ainsi être consulté à deux titres :
 
@@ -2503,7 +2503,7 @@ Le traitement concernant les hospitalisations d’office pourrait ainsi être co
 
 - dans le cadre de la déclaration de détention d’armes des 5ème et 7ème catégories (armes de chasse et leurs munitions ; armes de tir, de foire ou de salon et leurs munitions).
 
-● Le III du présent article renvoie à un décret en Conseil d’Etat les modalités mises en œuvre de ce fichier. Ce décret sera soumis à l’avis de la CNIL. Le  projet de loi précise certaines des dispositions que devra comprendre le décret et donc les points sur lesquels la CNIL sera appelée à se prononcer :
+- Le III du présent article renvoie à un décret en Conseil d’Etat les modalités mises en œuvre de ce fichier. Ce décret sera soumis à l’avis de la CNIL. Le projet de loi précise certaines des dispositions que devra comprendre le décret et donc les points sur lesquels la CNIL sera appelée à se prononcer :
 
 - nature des données à caractère personnel enregistrées ;
 
@@ -2574,7 +2574,7 @@ Selon le rapport précité, ce dispositif en deux temps permettrait de mettre la
 <!-- p. 117 -->
 <!-- entete-page: - 117 - -->
 
-## • Premier temps : l’initiative du maire (article L. 3213-1)
+## Premier temps : l’initiative du maire (article L. 3213-1)
 
 Dans la nouvelle rédaction proposée, l’article L. 3213-1 prévoit ainsi que le maire ou, à Paris, le commissaire de police prononce par arrêté motivé au vu d’un certificat médical ou, en cas d’urgence, d’un avis médical, l’hospitalisation d’office. Si la nouvelle formulation ne requiert plus un certificat médical circonstancié elle précise –ce qui n’est actuellement pas le cas pour les mesures provisoires prises par le maire– que l’arrêté du maire doit être motivé.
 
@@ -2599,7 +2599,7 @@ En tout état de cause, la mesure devient caduque, si le préfet ne confirme par
 <!-- p. 118 -->
 <!-- entete-page: - 118 - -->
 
-## • Deuxième temps : confirmation par le préfet (article L. 3213-2)
+- Deuxième temps : confirmation par le préfet (article L. 3213-2)
 
 La décision du préfet doit être éclairée par l’avis médical. Son information repose dès la première phase de la procédure sur l’établissement de deux certificats médicaux successifs. En effet, le directeur de l’établissement dans lequel a été hospitalisée la personne doit transmettre au représentant de l’Etat et à la commission départementale des hospitalisations psychiatriques un premier certificat médical dans un délai de 24 heures suivant la décision d’hospitalisation du maire.
 
@@ -2763,14 +2763,14 @@ Le projet de loi tend à réformer cette mesure, inadaptée et largement inutili
 
 ## 1- Le droit en vigueur
 
-● L’article L. 3413-1 du code de la santé publique prévoit que lorsque le procureur de la République, par application de l’article L. 3423-1, enjoint à une personne ayant fait un usage illicite de stupéfiants de suivre une cure de désintoxication ou de se placer sous surveillance médicale, il en informe l’autorité sanitaire compétente, à savoir la DDASS.
+- L’article L. 3413-1 du code de la santé publique prévoit que lorsque le procureur de la République, par application de l’article L. 3423-1, enjoint à une personne ayant fait un usage illicite de stupéfiants de suivre une cure de désintoxication ou de se placer sous surveillance médicale, il en informe l’autorité sanitaire compétente, à savoir la DDASS.
 
 Celle-ci fait procéder à un examen médical et à une enquête sur la vie familiale, professionnelle et sociale de l’intéressé.
 
 <!-- p. 125 -->
 <!-- entete-page: - 125 - -->
 
-● L’article L. 3413-2 du code de la santé publique vise le cas où l’examen médical révèle que la personne est intoxiquée. L’autorité sanitaire lui enjoint alors de se présenter dans un établissement agréé choisi par l’intéressé ou à défaut désigné d’office pour suivre une cure de désintoxication.
+- L’article L. 3413-2 du code de la santé publique vise le cas où l’examen médical révèle que la personne est intoxiquée. L’autorité sanitaire lui enjoint alors de se présenter dans un établissement agréé choisi par l’intéressé ou à défaut désigné d’office pour suivre une cure de désintoxication.
 
 Au contraire, l’article L. 3413-3 du code de la santé publique vise le cas où l’examen médical montre que l’état de la personne ne nécessite pas une cure de désintoxication. L’autorité sanitaire lui enjoint alors de se placer le temps nécessaire sous surveillance médicale soit d’un médecin choisi par elle soit d’un dispensaire d’hygiène sociale ou d’un établissement sanitaire agréé, public ou privé.
 
@@ -2782,7 +2782,7 @@ La DDASS est donc actuellement investie d’un rôle d’orientation et de relai
 
 ## 2- Les modifications apportées par le projet de loi
 
-● L’article 27 du projet de loi modifie tout d’abord l’article L. 3413-1 du code de la santé publique :
+- L’article 27 du projet de loi modifie tout d’abord l’article L. 3413-1 du code de la santé publique :
 
 - en remplaçant la référence au procureur de la République par celle à l’autorité judiciaire, par coordination avec la possibilité introduite par l’article 29 du projet de loi de prononcer une injonction thérapeutique pour une personne mise en examen ou condamnée, à titre de mesure pré-sentencielle, de peine complémentaire ou de mesure d’application. De même est supprimée la référence à l’article L. 3423-1 du code de la santé publique, relatif au seul procureur de la République ;
 
@@ -2795,7 +2795,7 @@ La DDASS est donc actuellement investie d’un rôle d’orientation et de relai
 
 - en instaurant un médecin-relais chargé de réaliser l’examen médical. Si la DDASS demeure responsable de faire procéder à l’examen médical, le bénéficiaire de l’injonction thérapeutique en rend désormais directement compte à l’autorité judiciaire.
 
-● L’article L. 3413-2 du code de la santé publique modifié par le projet de loi précise ensuite les compétences du médecin relais.
+- L’article L. 3413-2 du code de la santé publique modifié par le projet de loi précise ensuite les compétences du médecin relais.
 
 Il est chargé de la mise en œuvre de la mesure d’injonction thérapeutique, d’en proposer les modalités et d’en contrôler le suivi sur le plan sanitaire.
 
@@ -2805,7 +2805,7 @@ Le médecin-relais est donc investi de missions auparavant dévolues aux DDASS. 
 
 Sa mise en place devrait permettre de pallier la disparition de l’enquête sur la vie familiale, sociale et professionnelle de l’intéressé.
 
-● L’article L. 3413-3 du code de la santé publique modifié par le projet de loi substitue par ailleurs à la notion d’intoxication celle de dépendance, qu’elle soit physique ou psychologique.
+- L’article L. 3413-3 du code de la santé publique modifié par le projet de loi substitue par ailleurs à la notion d’intoxication celle de dépendance, qu’elle soit physique ou psychologique.
 
 Si l’examen médical confirme l’état de dépendance, le médecin relais invite l’intéressé à se présenter auprès d’un établissement agréé ou d’un médecin de son choix ou à défaut désigné d’office pour suivre un traitement médical ou pour faire l’objet d’une surveillance médicale adaptée.
 
@@ -2813,7 +2813,7 @@ Dès la mise en place de la mesure, l’intéressé adresse au médecin relais u
 
 Le médecin relais contrôle le déroulement de la mesure. Il informe l’autorité judiciaire de l’évolution de la situation médicale de l’intéressé. En cas d’interruption du suivi à l’initiative de l’intéressé, ou de tout autre incident survenant au cours de la mesure, il en informe immédiatement l’autorité judiciaire.
 
-● Le projet de loi insère enfin un nouvel article L. 3413-4 du code de la santé publique qui prévoit que les modalités d’application des dispositions du présent chapitre seront précisées par décret en Conseil d’Etat.
+- Le projet de loi insère enfin un nouvel article L. 3413-4 du code de la santé publique qui prévoit que les modalités d’application des dispositions du présent chapitre seront précisées par décret en Conseil d’Etat.
 
 <!-- p. 127 -->
 <!-- entete-page: - 127 - -->
@@ -2836,7 +2836,7 @@ Le projet de loi complète le dispositif de lutte contre la toxicomanie afin de 
 
 Le 1° de cet article complète ainsi tout d’abord l’article L. 3421-1 du code de la santé publique, qui prévoit que l’usage illicite de stupéfiants est puni d’un an d’emprisonnement et de 3.750 euros d’amende.
 
-● Il prévoit que si cette infraction est commise dans l’exercice ou à l’occasion de l’exercice de ses fonctions, par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public, les peines sont portées à cinq ans d’emprisonnement et 75.000 euros d’amende.
+- Il prévoit que si cette infraction est commise dans l’exercice ou à l’occasion de l’exercice de ses fonctions, par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public, les peines sont portées à cinq ans d’emprisonnement et 75.000 euros d’amende.
 
 <!-- p. 128 -->
 <!-- entete-page: - 128 - -->
@@ -2847,13 +2847,13 @@ La notion de personne chargée d’une mission de service public apparaît de m�
 
 Le durcissement des sanctions apparaît très important et l’on peut douter que des amendes d’un montant de 75.000 euros soient effectivement prononcées. Cependant, sur le plan des principes, une telle circonstance aggravante parait tout à fait justifiée.
 
-● En outre, le projet de loi prévoit que si cette infraction est commise par les personnels d’une entreprise de transport public de voyageurs, terrestres, maritimes ou aériens, dans l’exercice ou à l’occasion de l’exercice de leurs fonctions, sont également encourues les peines complémentaires d’interdiction définitive d’exercer une profession ayant trait au transport public de voyageurs et l’obligation d’accomplir, le cas échéant à leurs frais, un stage de sensibilisation aux dangers de l’usage des produits stupéfiants.
+- En outre, le projet de loi prévoit que si cette infraction est commise par les personnels d’une entreprise de transport public de voyageurs, terrestres, maritimes ou aériens, dans l’exercice ou à l’occasion de l’exercice de leurs fonctions, sont également encourues les peines complémentaires d’interdiction définitive d’exercer une profession ayant trait au transport public de voyageurs et l’obligation d’accomplir, le cas échéant à leurs frais, un stage de sensibilisation aux dangers de l’usage des produits stupéfiants.
 
 Un décret en Conseil d’Etat fixe la liste des personnels des entreprises de transport public de voyageurs concernés.
 
 Si le code du travail ne donne pas de définition précise des postes à risque, les postes de conduite d’engins, les postes de réparation, de maintenance de matériel ou les postes de production dont le mauvais fonctionnement est susceptible de mettre en cause la sécurité des autres salariés, mais aussi la sécurité générale interne ou externe à l’entreprise ou la sécurité des personnes et biens transportés, peuvent entrer dans cette catégorie.
 
-## ● La position de votre commission
+## La position de votre commission
 
 La consommation de produits stupéfiants au travail, longtemps occultée, est aujourd’hui avérée et en pleine expansion, notamment s’agissant du cannabis. 60 % des usagers de drogues occupent un emploi à temps plein.
 
@@ -2880,7 +2880,7 @@ Le 3° de cet article complète en outre le code de la santé publique afin d’
 
 Depuis 1982, l’administration américaine peut ainsi réaliser des contrôles inopinés auprès du personnel navigant de tout avion atterrissant sur le sol des Etats-Unis. Les compagnies aériennes ont donc mis en place des protocoles de dépistage.
 
-● Actuellement, le code du travail offre trois possibilités pour appréhender la toxicomanie au travail : le pouvoir disciplinaire de l’employeur, l’état de santé du salarié toxicomane et la responsabilité générale qui pèse sur l’employeur en matière d’application des règles d’hygiène et de sécurité.
+- Actuellement, le code du travail offre trois possibilités pour appréhender la toxicomanie au travail : le pouvoir disciplinaire de l’employeur, l’état de santé du salarié toxicomane et la responsabilité générale qui pèse sur l’employeur en matière d’application des règles d’hygiène et de sécurité.
 
 <!-- p. 130 -->
 <!-- entete-page: - 130 - -->
@@ -2898,7 +2898,7 @@ Si l’employeur n’a juridiquement aucun moyen d’exiger un examen particulie
 <!-- p. 131 -->
 <!-- entete-page: - 131 - -->
 
-● Ces dispositions paraissent désormais insuffisantes. Le nouvel article L. 3421-5 du code de la santé publique les renforce donc, tout en les encadrant strictement. Les nouvelles modalités de dépistage de l’usage de produits stupéfiants dans les lieux où s’exerce le transport public de voyageurs doivent donc :
+- Ces dispositions paraissent désormais insuffisantes. Le nouvel article L. 3421-5 du code de la santé publique les renforce donc, tout en les encadrant strictement. Les nouvelles modalités de dépistage de l’usage de produits stupéfiants dans les lieux où s’exerce le transport public de voyageurs doivent donc :
 
 - se faire sur réquisitions du procureur de la République. Ces réquisitions sont écrites, présentées aux personnes intéressées à leur demande, et précisent qu’elles ont pour but la recherche de l’infraction d’usage de produits stupéfiants. Elles sont prises pour une durée maximum d’un mois et précisent les locaux où se déroulera l’opération de contrôle ainsi que les dates et heures de chaque intervention. Les mesures font l’objet d’un procès-verbal remis à l’intéressé ;
 
@@ -2931,7 +2931,7 @@ Les personnes physiques coupables de ce délit encourent également les peines c
 
 - l’obligation d’accomplir un stage de sensibilisation aux dangers de l’usage de produits stupéfiants.
 
-## ● L’influence de la loi du 3 février 2003
+## L’influence de la loi du 3 février 2003
 
 Ces dispositions s’inspirent très largement de celles introduites par la loi n° 2003-87 du 3 février 2003 relative à la conduite sous l’influence de substances ou plantes classées comme stupéfiants, dite « loi Marilou », du nom d’une petite fille tuée par un conducteur sous l’emprise de cannabis.
 
@@ -2958,7 +2958,7 @@ La loi n° 2003-495 du 12 juin 2003 a ajouté deux nouvelles peines complémenta
 
 - l’interdiction de conduire certains véhicules terrestres à moteur, y compris c l’obligation d’accomplir à ses frais un stage de sensibilisation à la sécurité routière.
 
-## ● La position de votre commission
+## La position de votre commission
 
 Les tests de dépistage de l’usage de produits stupéfiants présentent désormais une grande fiabilité. L’urine permet de mettre en évidence une consommation de cannabis, sans préjuger du temps écoulé entre le moment de la dernière consommation et celui du recueil d’urine, le délai maximum de détection étant de 2 à 7 jours pour une consommation occasionnelle et de 7 à 21 jours pour une consommation régulière, contre 2 à 8 heures dans le sang. Son coût est d’environ 25 euros, auquel s’ajoute le coût des honoraires des médecins (30 euros). Tout résultat positif doit obligatoirement être confirmé par une analyse de sang qui permet d’estimer le temps écoulé entre le moment de la dernière consommation et celui de la prise de sang. La recherche et le dosage dans le sang sont facturés 241,48 euros. Enfin, les cheveux reflètent des expositions répétées et permettent à ce titre d’établir un calendrier d’exposition : chaque centimètre de cheveu représente grossièrement la pousse d’un mois. L’analyse de segments permet ainsi de mettre en évidence des consommateurs chroniques et d’établir un niveau (faible, moyen, important) de consommation.
 
@@ -2987,7 +2987,7 @@ Votre commission vous propose enfin de compléter, par coordination, les peines 
 
 ## 3- La répression de la provocation à l’usage ou au trafic de stupéfiants
 
-● Le 2° de l’article 28 du projet de loi complète l’article L. 3421-4 du code de la santé publique, qui prévoit que la provocation à l’usage ou au trafic de produits stupéfiants, alors même que cette provocation n’a pas été suivie d’effet, ou le fait de présenter ces infractions sous un jour favorable, est punie de cinq ans d’emprisonnement et de 75.000 euros d’amende.
+- Le 2° de l’article 28 du projet de loi complète l’article L. 3421-4 du code de la santé publique, qui prévoit que la provocation à l’usage ou au trafic de produits stupéfiants, alors même que cette provocation n’a pas été suivie d’effet, ou le fait de présenter ces infractions sous un jour favorable, est punie de cinq ans d’emprisonnement et de 75.000 euros d’amende.
 
 [^1]: 1 Le décret n° 2003-293 du 31 mars 2003 relatif à la sécurité routière et modifiant le code de procédure pénale et le code de la route a modifié l’article R. 235-9 : « L'officier ou l'agent de police judiciaire adresse les deux échantillons biologiques prélevés, accompagnés des résultats des épreuves de dépistage, à un expert inscrit sous une rubrique spéciale en toxicologie, sur la liste de la cour d'appel, dans les conditions prévues par l'article R. 32 du code des débits de boissons et des mesures contre l'alcoolisme, ou à un laboratoire de police technique et scientifique. »
 
@@ -2998,7 +2998,7 @@ Le projet de loi insère un alinéa afin de prévoir que ces provocations, lorsq
 
 De plus, le projet de loi prévoit que les personnes coupables de ces délits de provocation ou de présentation sous un jour favorable des produits stupéfiants encourent également la peine complémentaire d’obligation d’accomplir, le cas échéant à leurs frais, un stage de sensibilisation aux dangers de l’usage de produits stupéfiants.
 
-● Or, le droit en vigueur réprime déjà de tels comportements.
+- Or, le droit en vigueur réprime déjà de tels comportements.
 
 L’article 227-18 du code pénal prévoit que le fait de provoquer directement un mineur à faire un usage illicite de stupéfiants est puni de cinq ans d’emprisonnement et de 100.000 euros d’amende. Lorsqu’il s’agit d’un mineur de moins de quinze ans ou que les faits sont commis à l’intérieur d’un établissement scolaire ou éducatif ou à l’occasion des entrées et sorties des élèves, aux abords d’un tel établissement, l’infraction est punie de sept ans d’emprisonnement et de 150.000 euros d’amende.
 
@@ -3021,7 +3021,7 @@ Enfin, l’article 222-39 du code pénal prévoit que la cession ou l’offre il
 | ››› provocation au trafic envers un mineur de moins de 15 ans ou aux abords d’une école | 10 ans et 300.000 euros | 10 ans et 100.000 euros Stage de sensibilisation |  |
 <!-- /tableau -->
 
-## ● La position de votre commission
+## La position de votre commission
 
 La coexistence de dispositions réprimant la provocation à l’usage et au trafic de produits stupéfiants (les unes consacrées aux majeurs victimes, dans le code de la santé publique et les autres consacrées aux mineurs victimes, dans le code pénal) induit une indéniable complexité.
 
@@ -3077,7 +3077,7 @@ Le projet de loi fusionne donc sous l’appellation d’injonction thérapeutiqu
 
 ## Chapitre III Injonction thérapeutique par le procureur de la République
 
-## ● Le droit en vigueur
+## Le droit en vigueur
 
 L’actuel article L. 3423-1 du code de la santé publique prévoit que le procureur de la République peut enjoindre à la personne ayant fait un usage illicite de stupéfiants de subir une cure de désintoxication ou de se placer sous surveillance médicale.
 
@@ -3090,7 +3090,7 @@ Néanmoins, cet abandon de l’exercice de l’action publique n’est automatiq
 
 L’article L. 3423-1 du code de la santé publique prévoit enfin que la confiscation des plantes et substances saisies est prononcée s’il y a lieu par ordonnance du président du tribunal de grande instance sur la réquisition du procureur de la République.
 
-## ● Les modifications proposées par le projet de loi
+## Les modifications proposées par le projet de loi
 
 Désormais, la mesure d’injonction thérapeutique est décrite comme une mesure de soins ou de surveillance médicale, et il n’est donc plus fait référence à la cure de désintoxication. Le projet de loi procède donc à quelques adaptations terminologiques.
 
@@ -3109,7 +3109,7 @@ Le nouvel article L. 3423-2 du code de la santé publique introduit par le proje
 <!-- p. 140 -->
 <!-- entete-page: - 140 - -->
 
-## ● La position de votre commission
+## La position de votre commission
 
 Votre commission vous propose par amendement de supprimer la limitation de la durée de l'injonction thérapeutique à six mois renouvelables une fois introduite par le projet de loi, une telle limitation n'ayant pas de sens s'agissant d'un traitement médical au cours duquel les rechutes sont courantes. Il apparaît très difficile d’évaluer le temps nécessaire à la prise en charge de la personne.
 
@@ -3119,13 +3119,13 @@ Actuellement, le chapitre IV est consacré aux pouvoirs du juge d’instruction 
 
 Le projet de loi scinde ces dispositions en deux chapitres, l’un consacré à l’injonction thérapeutique par le juge d’instruction et le juge des enfants (chapitre IV), l’autre à l’injonction thérapeutique par la juridiction de jugement (chapitre V).
 
-## ● Le droit en vigueur
+## Le droit en vigueur
 
 L’article L. 3424-1 du code de la santé publique prévoit que les personnes mises en examen pour usage illicite de produits stupéfiants, lorsqu’il est établi qu’elles relèvent d’un traitement médical, peuvent être astreintes par ordonnance du juge d’instruction ou du juge des enfants, à subir une cure de désintoxication accompagnée de toutes les mesures de surveillance médicale et de réadaptation appropriées à leur état.
 
 Il est précisé que l’exécution de cette ordonnance se poursuit s’il y a lieu après la clôture de l’information.
 
-## ● Les modifications apportées par le projet de loi
+## Les modifications apportées par le projet de loi
 
 Le projet de loi précise tout d’abord qu’il s’agit alors d’une mesure d’injonction thérapeutique relevant des articles L. 3413-1 à L. 3413-3 du code de la santé publique et procède par coordination à certaines adaptations terminologiques (en supprimant la référence à la cure de désintoxication notamment).
 
@@ -3138,7 +3138,7 @@ En outre, il indique que cette mesure peut également s’appliquer au délit co
 
 Le projet de loi insère donc un nouveau chapitre comprenant les articles L. 3425-1 et L. 3425-2 nouveaux du code de la santé publique, qui reprennent largement les dispositions des actuels articles L. 3424-2 à L. 3424-5 du code de la santé publique, abrogés.
 
-● Le nouvel article L. 3425-1 prévoit que la juridiction de jugement peut, à titre de peine complémentaire, astreindre les usagers de produits stupéfiants à se soumettre à une mesure d’injonction thérapeutique. Dans ce cas, l’autorité judiciaire compétente pour le suivi de la mesure est le juge d’application des peines.
+- Le nouvel article L. 3425-1 prévoit que la juridiction de jugement peut, à titre de peine complémentaire, astreindre les usagers de produits stupéfiants à se soumettre à une mesure d’injonction thérapeutique. Dans ce cas, l’autorité judiciaire compétente pour le suivi de la mesure est le juge d’application des peines.
 
 Le nouvel article L. 3425-2 du code de la santé publique reprend les dispositions de l’article L. 3424-2 et prévoit que le fait de se soustraire à l’exécution de la décision ayant ordonné une injonction thérapeutique est puni des peines prévues pour usage de produits stupéfiants. En outre, une peine complémentaire d’injonction thérapeutique peut être prononcée.
 
@@ -3146,11 +3146,11 @@ Toutefois, comme actuellement, ces sanctions ne sont pas applicables lorsque l�
 
 Les dispositions de l’actuel article L. 3424-2 du code de la santé publique prévoyant que lorsque la juridiction de jugement confirme l’ordonnance du juge d’instruction concernant la cure ou en prolonge les effets, la mesure est déclarée exécutoire par provision à titre de mesure de protection ne sont pas reprises, ceci étant déjà prévu de manière générale par le code de procédure pénale.
 
-● Le 2° de cet article abroge en outre l’article L. 3842-2 de la santé publique, relatif à l’application du dispositif d’injonction thérapeutique en Nouvelle-Calédonie et en Polynésie française, afin de l’aligner totalement sur le droit commun s’agissant de la Polynésie française.
+- Le 2° de cet article abroge en outre l’article L. 3842-2 de la santé publique, relatif à l’application du dispositif d’injonction thérapeutique en Nouvelle-Calédonie et en Polynésie française, afin de l’aligner totalement sur le droit commun s’agissant de la Polynésie française.
 
 Votre commission vous propose d’adopter un amendement de coordination.
 
-● Le II de cet article complète enfin le 3° de l’article 132-45 du code pénal relatif aux obligations que peuvent imposer au condamné la juridiction de condamnation ou le juge de l’application des peines dans le cadre d’un sursis avec mise à l’épreuve.
+- Le II de cet article complète enfin le 3° de l’article 132-45 du code pénal relatif aux obligations que peuvent imposer au condamné la juridiction de condamnation ou le juge de l’application des peines dans le cadre d’un sursis avec mise à l’épreuve.
 
 Il est déjà prévu que le condamné peut être soumis à des mesures d’examen médical, de traitement ou de soins, même sous le régime de l’hospitalisation. Le projet de loi précise simplement que cette mesure peut consister en une injonction thérapeutique lorsque les circonstances de fait ou de droit font apparaître que le condamné fait usage de stupéfiants ou a une consommation habituelle et excessive de boissons alcooliques.
 
@@ -3165,7 +3165,7 @@ Article 30 (art. 41-2 du code de procédure pénale) Extension des mesures de co
 
 Le projet de loi élargit l’éventail des sanctions pouvant être prononcées dans le cadre d’une composition pénale et l’étend aux mineurs de plus de treize ans, alors qu’elle est aujourd’hui réservée aux majeurs.
 
-● L’article 41-2 du code de procédure pénale prévoit que le procureur de la République peut, tant que l’action publique n’a pas été mise en mouvement, proposer une composition pénale à une personne physique qui reconnaît avoir commis un ou plusieurs délits punis d’une peine d’emprisonnement de cinq ans maximum.
+- L’article 41-2 du code de procédure pénale prévoit que le procureur de la République peut, tant que l’action publique n’a pas été mise en mouvement, proposer une composition pénale à une personne physique qui reconnaît avoir commis un ou plusieurs délits punis d’une peine d’emprisonnement de cinq ans maximum.
 
 Les infractions liées aux produits stupéfiants et entrant dans ce champ d’application sont notamment l’usage de stupéfiants, passible d’un an d’emprisonnement et de 3.750 euros d’amende (article L. 3421-1 du code de la santé publique) ; la nouvelle circonstance aggravante d’usage par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public, passible de 5 ans d’emprisonnement et de 75.000 euros d’amende (article L. 3421-1 du code de la santé publique) ; le fait de refuser de se soumettre à un test de dépistage pour une personne travaillant dans une entreprise de transport de voyageurs, passible de deux ans d’emprisonnement et de 30.000 euros d’amende (nouvel article L. 3421-6 du code de la santé publique) ; la conduite sous l’emprise de produits stupéfiants et le refus de se soumettre à des tests de dépistage ; ainsi que la cession ou l’offre de produits stupéfiants à une personne en vue de sa consommation personnelle et le fait de ne pouvoir justifier de ses ressources tout en vivant avec un trafiquant.
 
@@ -3174,7 +3174,7 @@ Depuis sa création par la loi n° 99-515 du 23 juin 1999, la composition pénal
 <!-- p. 143 -->
 <!-- entete-page: - 143 - -->
 
-● Le 1° de cet article ajoute aux diverses sanctions déjà existantes trois mesures :
+- Le 1° de cet article ajoute aux diverses sanctions déjà existantes trois mesures :
 
 - l’obligation d’accomplir, le cas échéant à ses frais, un stage de sensibilisation aux dangers de l’usage des produits stupéfiants ;
 
@@ -3186,7 +3186,7 @@ Cette dernière disposition paraît tout à fait pertinente et rejoint la préco
 
 Ainsi, le contentieux de l’usage de produits stupéfiants pourra être traité de manière individualisée par le biais de la composition pénale, s’agissant de personnes nécessitant une orientation sanitaire.
 
-● Enfin, le 2° de l’article 30 du projet de loi opère une coordination avec les dispositions de l’article 35 du projet de loi modifiant l’article 7-2 de l’ordonnance n° 45-174 du 2 février 1945 relative à l’enfance délinquante en autorisant la procédure de composition pénale pour les mineurs âgés d’au moins treize ans.
+- Enfin, le 2° de l’article 30 du projet de loi opère une coordination avec les dispositions de l’article 35 du projet de loi modifiant l’article 7-2 de l’ordonnance n° 45-174 du 2 février 1945 relative à l’enfance délinquante en autorisant la procédure de composition pénale pour les mineurs âgés d’au moins treize ans.
 
 Actuellement, la composition pénale est interdite s’agissant de mineurs, de délits de presse, de délits politiques ou d’homicides involontaires.
 
@@ -3203,7 +3203,7 @@ Article 31 (art. 495 du code de procédure pénale) Traitement de l’usage de s
 
 ## Le projet de loi prévoit d’étendre la procédure de l’ordonnance pénale aux délits d’usage de stupéfiants prévus par l’article L. 3421-1 du code de la santé publique.
 
-● Créée en 1972 pour traiter certaines contraventions, l’ordonnance pénale a été étendue par la loi n° 2002-1138 du 9 septembre 2002 aux délits prévus par le code de la route et aux contraventions connexes prévues par ce code, puis par la loi n° 2004-04 du 9 mars 2004 aux délits en matière de réglementations relatives aux transports terrestres et par la loi n° 2005-882 du 2 août 2005 aux délits prévus au titre IV du livre IV du code de commerce pour lesquels une peine d’emprisonnement n’est pas encourue1.
+- Créée en 1972 pour traiter certaines contraventions, l’ordonnance pénale a été étendue par la loi n° 2002-1138 du 9 septembre 2002 aux délits prévus par le code de la route et aux contraventions connexes prévues par ce code, puis par la loi n° 2004-04 du 9 mars 2004 aux délits en matière de réglementations relatives aux transports terrestres et par la loi n° 2005-882 du 2 août 2005 aux délits prévus au titre IV du livre IV du code de commerce pour lesquels une peine d’emprisonnement n’est pas encourue1.
 
 Elle a concerné en 2004 13 % des affaires poursuivies et constitue un moyen efficace de traiter le contentieux de masse lié à la délinquance routière.
 
@@ -3215,7 +3215,7 @@ Le président statue sans débat préalable par une ordonnance pénale portant r
 
 Le prévenu a toujours la possibilité de s’opposer à l’ordonnance pénale, ce qui a pour effet de renvoyer l’affaire à l’audience correctionnelle selon la procédure de jugement classique. Le délai pour former opposition est de 45 jours à compter de la date de la notification de l’ordonnance pénale.
 
-## ● La position de votre commission
+## La position de votre commission
 
 Si les syndicats de police entendus par votre rapporteur se sont félicités de cette mesure, qui permettra selon eux de mettre fin aux classements sans suite, les représentants des avocats ont au contraire craint que cette procédure n’empêche une véritable orientation sanitaire et psychologique.
 
@@ -3247,7 +3247,7 @@ Cet article tend à simplifier la procédure permettant aux enquêteurs de proc�
 <!-- p. 146 -->
 <!-- entete-page: - 146 - -->
 
-## ● Le droit en vigueur
+## Le droit en vigueur
 
 La loi du 9 mars 2004 a abrogé à compter du 1er octobre 2004 l’article 706-32 du code de procédure pénale, qui autorisait les enquêteurs à procéder à des coups d’achat, aux seules fins de lutter contre le trafic de stupéfiants, tout en élargissant son champ d’application à l’ensemble de la criminalité et de la délinquance organisées (articles 706-73 et 706-81 à 706-87 du code de procédure pénale).
 
@@ -3288,7 +3288,7 @@ Or, si ce dispositif a étendu les pouvoirs de la police judiciaire en ne se lim
 
 - l’infiltration fait l’objet d’un rapport rédigé par l’officier de police judiciaire ayant coordonné l’opération.
 
-## ● Les dispositions du projet de loi :
+- Les dispositions du projet de loi :
 
 Cette procédure apparaît donc trop lourde s’agissant d’intervenir dans le cadre des petits trafics de stupéfiants et de procéder ponctuellement à des coups d’achat.
 
@@ -3309,7 +3309,7 @@ République ou d’un juge d’instruction saisi des faits qui en avise préalab
 
 A peine de nullité, l’autorisation du procureur de la République ou du juge d’instruction qui peut être donnée par tout moyen est mentionnée ou versée au dossier de la procédure (ce qui constitue une nouveauté) et les actes autorisés ne peuvent constituer une invitation à commettre une infraction.
 
-## ● La position de votre commission
+## La position de votre commission
 
 Si votre commission rejoint la préoccupation exprimée par le projet de loi, à savoir lutter efficacement contre les petits trafics de stupéfiants, elle regrette néanmoins que deux procédures puissent s’appliquer aux mêmes faits, d’autant plus que la différence d’encadrement est flagrante : alors que les articles 706-81 et 706-83 du code de procédure pénale prévoient une autorisation écrite, spécialement motivée, mentionnant l’infraction justifiant cette procédure, la durée –limitée- de l’infiltration et l’identité de l’officier de police judiciaire responsable, et devant être versée au dossier, le projet de loi tend à prévoir uniquement l’autorisation du procureur de la République ou du juge d’instruction, donnée par tout moyen, et pouvant n’être que mentionnée au dossier.
 
@@ -3334,11 +3334,11 @@ Article 33 (art. 131-35-1, 221-8, 223-18, 222-39, 222-44,
 
 Le projet de loi crée une nouvelle peine de stage de sensibilisation aux dangers de l’usage de produits stupéfiants.
 
-● Le 1° de cet article complète l’article 131-35-1 du code pénal afin de préciser que lorsqu’elle est encourue à titre de peine complémentaire, l’obligation de suivre un stage de sensibilisation aux dangers de l’usage des produits stupéfiants, toute comme celle relative au stage de sensibilisation à la sécurité routière, est exécutée aux frais du condamné dans un délai de six mois à compter de la date à laquelle la condamnation est définitive.
+- Le 1° de cet article complète l’article 131-35-1 du code pénal afin de préciser que lorsqu’elle est encourue à titre de peine complémentaire, l’obligation de suivre un stage de sensibilisation aux dangers de l’usage des produits stupéfiants, toute comme celle relative au stage de sensibilisation à la sécurité routière, est exécutée aux frais du condamné dans un délai de six mois à compter de la date à laquelle la condamnation est définitive.
 
 Votre commission, tout en approuvant cette disposition, vous propose par amendement de la déplacer à l’article 44 du projet de loi, qui prévoit également de modifier l’article 131-35-1 du code pénal, dans un souci de clarté.
 
-● Les 2°, 4°, 5° et 6° de cet article ajoutent le stage de sensibilisation aux dangers de l’usage de produits stupéfiants aux peines complémentaires encourues en cas, respectivement :
+- Les 2°, 4°, 5° et 6° de cet article ajoutent le stage de sensibilisation aux dangers de l’usage de produits stupéfiants aux peines complémentaires encourues en cas, respectivement :
 
 - d’atteintes à la vie des personnes et de mise en danger d’autrui (articles 221-8 et 223-18 du code pénal) ;
 
@@ -3348,7 +3348,7 @@ Votre commission, tout en approuvant cette disposition, vous propose par amendem
 
 - de destructions, dégradations et détériorations (article 322-15 du code pénal).
 
-● Le 3° de cet article modifie l’article 222-39 du code pénal relatif à la cession ou l’offre de stupéfiants à des mineurs en vue de leur consommation personnelle, dans des centres d’enseignement ou d’éducation ou dans les locaux de l’administration. Le projet de loi tend à réprimer également ces infractions lorsqu’elles sont commises lors des entrées et des sorties de personnes aux abords de ces locaux.
+- Le 3° de cet article modifie l’article 222-39 du code pénal relatif à la cession ou l’offre de stupéfiants à des mineurs en vue de leur consommation personnelle, dans des centres d’enseignement ou d’éducation ou dans les locaux de l’administration. Le projet de loi tend à réprimer également ces infractions lorsqu’elles sont commises lors des entrées et des sorties de personnes aux abords de ces locaux.
 
 Votre commission, outre une coordination rédactionnelle, vous propose de prévoir par amendement à titre de peine complémentaire l’obligation d’accomplir un stage de sensibilisation aux dangers de l’usage de produits stupéfiants.
 
@@ -3365,7 +3365,7 @@ Le projet de loi prévoit d’instituer une circonstance aggravante lorsque cert
 
 ## 1- Les dispositions du projet de loi
 
-● Le 1° de l’article 34 du projet de loi complète ainsi la liste des circonstances aggravantes au délit de violences ayant entraîné une incapacité totale de travail pendant plus de huit jours (article 222-12 du code pénal). Punies de trois ans d’emprisonnement et de 45.000 euros d’amende, ces violences sont punies de cinq ans d’emprisonnement et de 75.000 euros d’amende lorsqu’elles sont commises :
+- Le 1° de l’article 34 du projet de loi complète ainsi la liste des circonstances aggravantes au délit de violences ayant entraîné une incapacité totale de travail pendant plus de huit jours (article 222-12 du code pénal). Punies de trois ans d’emprisonnement et de 45.000 euros d’amende, ces violences sont punies de cinq ans d’emprisonnement et de 75.000 euros d’amende lorsqu’elles sont commises :
 
 - sur un mineur de moins de quinze ans ;
 
@@ -3408,7 +3408,7 @@ Les peines encourues sont portées à dix ans d'emprisonnement et à 150.000 eur
 
 Le fait d’avoir commis cette infraction sous l’emprise manifeste d’un produit stupéfiant ou en état d’ivresse manifeste devient donc également une circonstance aggravante.
 
-● Le 2° de cet article complète en outre la liste des circonstances aggravantes au délit de violences ayant entraîné une incapacité de travail inférieure ou égale à huit jours ou n’ayant entraîné aucune incapacité de travail (article 222-13 du code pénal), punies de trois ans d’emprisonnement et de 45.000 euros d’amende lorsqu'elles sont commises dans les mêmes conditions que celles de l’article 222-12 du code pénal.
+- Le 2° de cet article complète en outre la liste des circonstances aggravantes au délit de violences ayant entraîné une incapacité de travail inférieure ou égale à huit jours ou n’ayant entraîné aucune incapacité de travail (article 222-13 du code pénal), punies de trois ans d’emprisonnement et de 45.000 euros d’amende lorsqu'elles sont commises dans les mêmes conditions que celles de l’article 222-12 du code pénal.
 
 Les peines encourues sont portées à cinq ans d'emprisonnement et à 75.000 euros d'amende lorsque l'infraction est commise sur un mineur de quinze ans par un ascendant légitime, naturel ou adoptif ou par toute autre personne ayant autorité sur le mineur. Les peines sont également portées à cinq ans d'emprisonnement et 75.000 euros d'amende lorsque cette infraction, ayant entraîné une incapacité totale de travail inférieure ou égale à huit jours, est commise dans deux des circonstances aggravantes prévues. Les peines sont portées à sept ans d'emprisonnement et 100.000 euros d'amende lorsqu'elle est commise dans trois de ces circonstances.
 
@@ -3417,7 +3417,7 @@ Les peines encourues sont portées à cinq ans d'emprisonnement et à 75.000 eur
 
 Le fait d’avoir commis cette infraction sous l’emprise manifeste d’un produit stupéfiant ou en état d’ivresse manifeste devient donc également une circonstance aggravante.
 
-● Le 3° de cet article complète l’article 222-14 du code pénal, qui prévoit que les violences habituelles sur un mineur de quinze ans ou sur une personne dont la particulière vulnérabilité, due à son âge, à une maladie, à une infirmité, à une déficience physique ou psychique ou à un état de grossesse est apparente ou connue de leur auteur, sont punies :
+- Le 3° de cet article complète l’article 222-14 du code pénal, qui prévoit que les violences habituelles sur un mineur de quinze ans ou sur une personne dont la particulière vulnérabilité, due à son âge, à une maladie, à une infirmité, à une déficience physique ou psychique ou à un état de grossesse est apparente ou connue de leur auteur, sont punies :
 
 - de trente ans de réclusion criminelle lorsqu'elles ont entraîné la mort de la victime ;
 
@@ -3431,7 +3431,7 @@ Ces violences seraient punies de cinq d’emprisonnement et de 75.000 euros d’
 
 La logique de cette disposition n’apparaissant pas clairement, votre commission vous propose d’adopter un amendement de clarification.
 
-● Le 4° de cet article complète l’article 222-24 du code pénal, qui prévoit que le viol est puni de vingt ans de réclusion criminelle :
+- Le 4° de cet article complète l’article 222-24 du code pénal, qui prévoit que le viol est puni de vingt ans de réclusion criminelle :
 
 - lorsqu'il a entraîné une mutilation ou une infirmité permanente ;
 
@@ -3460,7 +3460,7 @@ La logique de cette disposition n’apparaissant pas clairement, votre commissio
 
 Il prévoit que la commission de cette infraction en état d’ivresse manifeste ou sous l’emprise manifeste de produits stupéfiants constitue une circonstance aggravante au même titre que celles précédemment énumérées.
 
-● Le 5° de cet article complète l’article 222-28 du code pénal, qui prévoit que les agressions sexuelles autres que le viol sont punies de sept ans d'emprisonnement et de 100.000 euros d'amende :
+- Le 5° de cet article complète l’article 222-28 du code pénal, qui prévoit que les agressions sexuelles autres que le viol sont punies de sept ans d'emprisonnement et de 100.000 euros d'amende :
 
 - lorsqu'elles ont entraîné une blessure ou une lésion ;
 
@@ -3478,7 +3478,7 @@ Il prévoit que la commission de cette infraction en état d’ivresse manifeste
 
 Il prévoit que la commission de cette infraction en état d’ivresse manifeste ou sous l’emprise manifeste de produits stupéfiants constitue une circonstance aggravante au même titre que celles précédemment énumérées.
 
-● Le 6° de cet article complète l’article 222-30 du code pénal, qui prévoit que les agressions sexuelles autres que le viol imposées à des mineurs de moins de quinze ans ou à des personnes dont la particulière vulnérabilité due à l’âge, la malade, une infirmité, une déficience physique ou psychique ou la grossesse était apparente ou connue de l’auteur, normalement punies de sept ans d’emprisonnement et de 100.000 euros d’amende, sont punies de dix ans d’emprisonnement et de 150.000 euros d’amende :
+- Le 6° de cet article complète l’article 222-30 du code pénal, qui prévoit que les agressions sexuelles autres que le viol imposées à des mineurs de moins de quinze ans ou à des personnes dont la particulière vulnérabilité due à l’âge, la malade, une infirmité, une déficience physique ou psychique ou la grossesse était apparente ou connue de l’auteur, normalement punies de sept ans d’emprisonnement et de 100.000 euros d’amende, sont punies de dix ans d’emprisonnement et de 150.000 euros d’amende :
 
 - lorsqu'elles ont entraîné une blessure ou une lésion ;
 
@@ -3497,7 +3497,7 @@ Il prévoit que la commission de cette infraction en état d’ivresse manifeste
 
 Il prévoit que la commission de cette infraction en état d’ivresse manifeste ou sous l’emprise manifeste de produits stupéfiants constitue une circonstance aggravante au même titre que celles précédemment énumérées.
 
-● Le 7° de cet article complète l’article 227-26 du code pénal, qui prévoit que le fait par un majeur d’exercer sans violence, contrainte, menace ni surprise une atteinte sexuelle sur la personne d’un mineur de quinze ans, normalement punie de cinq ans d’emprisonnement et de 75.000 euros d’amende, est punie de dix ans d'emprisonnement et de 150000 euros d'amende :
+- Le 7° de cet article complète l’article 227-26 du code pénal, qui prévoit que le fait par un majeur d’exercer sans violence, contrainte, menace ni surprise une atteinte sexuelle sur la personne d’un mineur de quinze ans, normalement punie de cinq ans d’emprisonnement et de 75.000 euros d’amende, est punie de dix ans d'emprisonnement et de 150000 euros d'amende :
 
 - lorsqu'elle est commise par un ascendant légitime, naturel ou adoptif ou par toute autre personne ayant autorité sur la victime ;
 
@@ -3511,7 +3511,7 @@ Il prévoit que la commission de cette infraction en état d’ivresse manifeste
 
 ## 2- La position de votre commission
 
-● Sur le plan des principes, il convient de s’interroger sur la pertinence de cette circonstance aggravante, puisqu’à une époque on a considéré au contraire que cette emprise a aboli le discernement.
+- Sur le plan des principes, il convient de s’interroger sur la pertinence de cette circonstance aggravante, puisqu’à une époque on a considéré au contraire que cette emprise a aboli le discernement.
 
 L’article 122-1 du code pénal prévoit que n’est pas pénalement responsable la personne qui était atteinte, au moment des faits, d’un trouble psychique ou neuropsychique ayant aboli son discernement ou le contrôle de ses actes. Si ce trouble n’a qu’altéré son discernement ou entravé le contrôle de ses actes, la personne demeure punissable, mais la juridiction en tient compte lorsqu’elle détermine la peine et en fixe le régime.
 
@@ -3526,7 +3526,7 @@ Lorsque la personne boit en connaissance des effets de l’alcool et commet ensu
 
 Cette solution semble devoir être appliquée a fortiori à l’usage volontaire de produits stupéfiants, illicite en tant que telle, contrairement à la consommation d’alcool.
 
-● Votre commission s’interroge cependant sur les conséquences de cette disposition sur la hiérarchie des peines.
+- Votre commission s’interroge cependant sur les conséquences de cette disposition sur la hiérarchie des peines.
 
 Ainsi, un viol sera réprimé de la même manière qu’il soit commis en état d’ivresse ou par un ascendant légitime.
 
@@ -3634,7 +3634,7 @@ Cet article modifie l’article 8 de l’ordonnance n° 45-174 du 2 février 194
 
 1- Le 1° de cet article complète la liste des mesures pouvant être prises par le juge des enfants afin de parvenir à la manifestation de la vérité et à la connaissance de la personnalité du mineur ainsi que des moyens appropriés à sa rééducation, en cours de procédure.
 
-## ● Actuellement, le juge :
+- Actuellement, le juge :
 
 - peut décerner tous mandats utiles ou prescrire le contrôle judiciaire ;
 
@@ -3647,13 +3647,13 @@ Cet article modifie l’article 8 de l’ordonnance n° 45-174 du 2 février 194
 <!-- p. 160 -->
 <!-- entete-page: - 160 - -->
 
-● Le projet de loi prévoit en outre la possibilité pour le juge des enfants de prescrire une mesure d’activité de jour. Cette mesure, insérée à l’article 16 ter de l’ordonnance par l’article 39 du projet de loi, consiste en la participation du mineur à des activités d’insertion professionnelle ou scolaire, pendant une période maximale de douze mois.
+- Le projet de loi prévoit en outre la possibilité pour le juge des enfants de prescrire une mesure d’activité de jour. Cette mesure, insérée à l’article 16 ter de l’ordonnance par l’article 39 du projet de loi, consiste en la participation du mineur à des activités d’insertion professionnelle ou scolaire, pendant une période maximale de douze mois.
 
-● Votre commission vous propose d’adopter un amendement de rectification d’erreur matérielle.
+- Votre commission vous propose d’adopter un amendement de rectification d’erreur matérielle.
 
 2- Le projet de loi modifie ensuite le même article afin de compléter les mesures éducatives pouvant être ordonnées par le juge des enfants par jugement en chambre du conseil.
 
-● Actuellement, le juge des enfants peut :
+- Actuellement, le juge des enfants peut :
 
 - relaxer le mineur s’il estime que l’infraction n’est pas établie ;
 
@@ -3671,7 +3671,7 @@ Le juge des enfants peut également prescrire que le mineur soit placé jusqu’
 
 Précisons toutefois que ces mesures ne peuvent s’appliquer aux mineurs âgés de seize ans révolus encourant une peine supérieure ou égale à sept ans d’emprisonnement, qui doivent être jugés par le tribunal des enfants.
 
-● Le projet de loi procède à deux modifications :
+- Le projet de loi procède à deux modifications :
 
 - tout d’abord, le 2° de l’article 36 complète cette énumération par la possibilité pour le juge des enfants de prescrire une mesure d’activité de jour ;
 
@@ -3682,7 +3682,7 @@ Précisons toutefois que ces mesures ne peuvent s’appliquer aux mineurs âgés
 
 ## identique ou assimilée au regard des règles de la récidive commise moins d’un an avant la commission de la nouvelle infraction.
 
-## ● La position de votre commission
+## La position de votre commission
 
 Cette limitation a été critiquée par certaines des personnes entendues par votre rapporteur, au motif que la personnalité des mineurs est en mutation constante, et qu’il appartient aux juges des enfants d’apprécier librement la pertinence de la sanction, sans leur adresser d’injonction.
 
@@ -3882,7 +3882,7 @@ Cet article modifie des dispositions du chapitre III de l’ordonnance du 2 fév
 
 1- Le 1° de cet article modifie l’article 15 de l’ordonnance, relatif aux mesures prononcées par le tribunal pour enfants à l’égard d’un mineur de moins de treize ans.
 
-● Actuellement, peuvent être prononcés :
+- Actuellement, peuvent être prononcés :
 
 - une remise à ses parents, à son tuteur, à la personne qui en avait la garde ou à une personne digne de confiance ;
 
@@ -3894,11 +3894,11 @@ Cet article modifie des dispositions du chapitre III de l’ordonnance du 2 fév
 
 - un placement dans un internat approprié aux mineurs délinquants d’âge scolaire.
 
-● Le projet de loi ajoute la possibilité de prononcer la nouvelle mesure d’activité de jour.
+- Le projet de loi ajoute la possibilité de prononcer la nouvelle mesure d’activité de jour.
 
 2- Le 2° de cet article complète les dispositions de l’article 15-1 de l’ordonnance, consacré aux sanctions éducatives pouvant être prononcées contre des mineurs d’au moins 10 ans par le tribunal pour enfants par décision motivée.
 
-● Rappelons que cette catégorie intermédiaire entre les mesures éducatives et les peines a été introduite par la loi n° 2002-1138 du 9 septembre 2002 d’orientation et de programmation pour la justice.
+- Rappelons que cette catégorie intermédiaire entre les mesures éducatives et les peines a été introduite par la loi n° 2002-1138 du 9 septembre 2002 d’orientation et de programmation pour la justice.
 
 Auparavant, seuls les mineurs de plus de treize ans pouvaient être condamnés pénalement. Les mineurs de moins de treize ans ne pouvaient faire l’objet que de mesures de protection, d’assistance, de surveillance et d’éducation. Ces mesures éducatives recouvrent des actions très diverses, en particulier l’admonestation, le placement sous le régime de la liberté surveillée, l’action éducative en milieu ouvert (AEMO), permettant à un éducateur d’intervenir auprès d’un mineur et de sa famille à leur domicile, la mesure d’aide ou de réparation ou encore le placement du mineur dans une structure d’hébergement de la protection judiciaire de la jeunesse.
 
@@ -3921,7 +3921,7 @@ Les sanctions éducatives pouvant être prononcées (et se cumuler pour un même
 
 En tant que condamnations pénales, ces sanctions éducatives sont prises en compte pour l’appréciation de la récidive.
 
-● Le projet de loi ajoute quatre nouvelles sanctions éducatives :
+- Le projet de loi ajoute quatre nouvelles sanctions éducatives :
 
 - une mesure de placement pour une durée d’un mois dans une institution ou un établissement public ou privé d’éducation habilité permettant la mise en œuvre d’un travail psychologique,éducatif et social portant sur les faits commis et situé en dehors du lieu de résidence habituel ;
 
@@ -3933,7 +3933,7 @@ En tant que condamnations pénales, ces sanctions éducatives sont prises en com
 
 Rappelons qu’en cas de non respect par le mineur des sanctions éducatives prononcées à son encontre, le tribunal pour enfants peut prononcer une mesure de placement.
 
-## ● La position de votre commission
+## La position de votre commission
 
 - La commission d’enquête du Sénat sur la délinquance des mineurs s’était prononcée en faveur d’un élargissement de la gamme des mesures applicables aux enfants de moins de treize ans, notamment en préconisant qu’une mesure d’éloignement de brève durée, « qui ne serait pas un placement mais une sanction éducative », permette d’effectuer un travail sur le comportement du mineur.
 
@@ -3967,7 +3967,7 @@ En outre, les internats de réussite éducative prévus par la loi n° 2005-32 d
 
 3- Le 3° de l’article 39 du projet de loi modifie l’article 16 de l’ordonnance qui prévoit les mesures pouvant être prononcées par le tribunal pour enfants par décision motivée s’agissant d’un mineur âgé de plus de treize ans.
 
-● Actuellement, peuvent être prononcés :
+- Actuellement, peuvent être prononcés :
 
 - une remise à parents ;
 
@@ -3977,11 +3977,11 @@ En outre, les internats de réussite éducative prévus par la loi n° 2005-32 d
 
 - un placement dans une institution publique d’éducation surveillée ou d’éducation corrective.
 
-● Le projet de loi ajoute la possibilité de prononcer un avertissement solennel et une mesure d’activité de jour.
+- Le projet de loi ajoute la possibilité de prononcer un avertissement solennel et une mesure d’activité de jour.
 
 4- Le 4° de l’article 39 du présent projet de loi insère enfin un article 16 ter, qui définit la mesure d’activité de jour nouvellement créée.
 
-● Elle consiste en la participation du mineur à des activités d’insertion professionnelle ou scolaire, soit auprès d’une personne morale de droit public, soit auprès d’une personne morale de droit privé exerçant une mission de service public ou d’une association habilitées à organiser de telles activités, soit au sein du service de la protection judiciaire de la jeunesse auquel il est confié.
+- Elle consiste en la participation du mineur à des activités d’insertion professionnelle ou scolaire, soit auprès d’une personne morale de droit public, soit auprès d’une personne morale de droit privé exerçant une mission de service public ou d’une association habilitées à organiser de telles activités, soit au sein du service de la protection judiciaire de la jeunesse auquel il est confié.
 
 Cette mesure peut être ordonnée par le juge des enfants (article 8 de l’ordonnance modifié par l’article 36 du projet de loi) ou par le tribunal des enfants (articles 15 et 16 de l’ordonnance modifiés par l’article 39 du projet de loi) à l’égard d’un mineur en matière correctionnelle.
 
@@ -3998,7 +3998,7 @@ Un décret en Conseil d’Etat détermine les modalités d’application de la m
 
 - sont habilitées les personnes morales et les associations.
 
-## ● La position de votre commission
+## La position de votre commission
 
 Cette mesure éducative centrée sur l’activité assignée au mineur et structurée sur un accueil à la journée parait très positive.
 
@@ -4031,7 +4031,7 @@ Article 41 (art. 33 de l’ordonnance du 2 février 1945) Placement à l’exté
 
 ## Le projet de loi complète les attributions des centres éducatifs fermés (CEF).
 
-● Créés par la loi d’orientation et de programmation pour la justice du 9 septembre 2002, les CEF accueillent des mineurs de 13 à 18 ans ayant commis des crimes ou des délits, placés sous contrôle judiciaire ou condamnés à une peine assortie d’un sursis avec mise à l’épreuve. La loi d’adaptation de la justice aux évolutions de la criminalité du 9 mars 2004 a étendu les hypothèses de placement dans un CEF au cadre de la libération conditionnelle, à partir du 1er janvier 2005.
+- Créés par la loi d’orientation et de programmation pour la justice du 9 septembre 2002, les CEF accueillent des mineurs de 13 à 18 ans ayant commis des crimes ou des délits, placés sous contrôle judiciaire ou condamnés à une peine assortie d’un sursis avec mise à l’épreuve. La loi d’adaptation de la justice aux évolutions de la criminalité du 9 mars 2004 a étendu les hypothèses de placement dans un CEF au cadre de la libération conditionnelle, à partir du 1er janvier 2005.
 
 La plupart des jeunes sont accueillis dans le cadre d’un contrôle judiciaire, et y restent après leur condamnation en sursis avec mise à l’épreuve. Les hypothèses de placement en CEF dans le cadre de libérations conditionnelles restent rares. La prise en charge est normalement de six mois renouvelable une fois. Le mineur peut être placé en détention provisoire ou incarcéré en cas de violation de ses obligations.
 
@@ -4042,7 +4042,7 @@ On compte actuellement 17 CEF offrant une capacité de 166 places (pour 133 plac
 
 Un premier bilan des Centres éducatifs fermés
 
-● Une évaluation interne de l’activité des premiers CEF a été dressée après un an de fonctionnement. Le rapport, rendu public en janvier 2005, couvre une partie des mineurs accueillis jusqu’au 30 avril 2004 dans quatre CEF1. Cette évaluation, pour intéressante qu’elle soit, doit être appréciée avec prudence du fait de biais méthodologiques2.
+- Une évaluation interne de l’activité des premiers CEF a été dressée après un an de fonctionnement. Le rapport, rendu public en janvier 2005, couvre une partie des mineurs accueillis jusqu’au 30 avril 2004 dans quatre CEF1. Cette évaluation, pour intéressante qu’elle soit, doit être appréciée avec prudence du fait de biais méthodologiques2.
 
 Les jeunes accueillis sont des mineurs multirécidivistes ou multiréitérants. 30 % avaient été incarcérés avant leur placement en CEF (45 % des mineurs âgés de 16 à 18 ans). 90 % avaient déjà été condamnés ou poursuivis. 70 % avaient fait l’objet d’une mesure de protection administrative avant leur placement et 76 % d’un placement judiciaire (plus de trois fois pour 33 % d’entre eux). 50 % étaient en rupture scolaire depuis plus de six mois.
 
@@ -4050,9 +4050,9 @@ Tout en reconnaissant un lancement du programme difficile, le rapport juge adapt
 
 Le rapport déplore cependant un manque de relais à la sortie, susceptible d’hypothéquer les fragiles progrès réalisés en CEF.
 
-● Plus intéressante est l’étude du panel de 291 mineurs sortis du dispositif au 23 octobre 2005. 16 % ont bénéficié d’une remise à niveau scolaire leur permettant d’être réintégrés dans un dispositif de droit commun, 32 % d’un retour direct dans un cursus de scolarité classique, 27 % d’un pré-apprentissage ou d’un apprentissage, 25 % d’une formation professionnelle. A la sortie, 53 % des jeunes ont été placés dans une structure d’hébergement classique de la protection judiciaire de la jeunesse, en famille d’accueil ou en lieu de vie. Ce résultat appelle une appréciation nuancée, puisqu’il s’agit souvent d’une solution par défaut. 31,8 % sont rentrés dans leur famille avec suivi éducatif, 13,2 % ont été incarcérés avec un suivi de la protection judiciaire de la jeunesse et 2 % ont été hospitalisés en service pédo-psychiatrique avec un suivi de la protection judiciaire de la jeunesse.
+- Plus intéressante est l’étude du panel de 291 mineurs sortis du dispositif au 23 octobre 2005. 16 % ont bénéficié d’une remise à niveau scolaire leur permettant d’être réintégrés dans un dispositif de droit commun, 32 % d’un retour direct dans un cursus de scolarité classique, 27 % d’un pré-apprentissage ou d’un apprentissage, 25 % d’une formation professionnelle. A la sortie, 53 % des jeunes ont été placés dans une structure d’hébergement classique de la protection judiciaire de la jeunesse, en famille d’accueil ou en lieu de vie. Ce résultat appelle une appréciation nuancée, puisqu’il s’agit souvent d’une solution par défaut. 31,8 % sont rentrés dans leur famille avec suivi éducatif, 13,2 % ont été incarcérés avec un suivi de la protection judiciaire de la jeunesse et 2 % ont été hospitalisés en service pédo-psychiatrique avec un suivi de la protection judiciaire de la jeunesse.
 
-● Le projet de loi étend encore ce cadre au placement extérieur.
+- Le projet de loi étend encore ce cadre au placement extérieur.
 
 Le placement à l’extérieur –et non placement extérieur- constitue une modalité d’exécution des peines privatives de liberté.
 
@@ -4067,7 +4067,7 @@ Pour les mineurs déjà placés en centre éducatif fermé, le placement à l’
 
 Pour les mineurs ne bénéficiant pas de cette mesure éducative, la possibilité de placer en centre éducatif fermé dans le cadre d’un aménagement de peine, prononcé ab initio ou en cours d’incarcération, permet en outre d’élargir les possibilités concrètes de mise en œuvre des décisions d’aménagement de peine par le juge des enfants et d’éviter une sortie de détention sans suivi éducatif, afin de mieux lutter contre la récidive.
 
-● Votre commission juge cette mesure parait très pertinente, et vous propose d’adopter un amendement rédactionnel, puis d’adopter l’article 41 ainsi modifié.
+- Votre commission juge cette mesure parait très pertinente, et vous propose d’adopter un amendement rédactionnel, puis d’adopter l’article 41 ainsi modifié.
 
 # CHAPITRE VIII DISPOSITIONS ORGANISANT LA SANCTION-RÉPARATION ET LE TRAVAIL D’INTÉRÊT GÉNÉRAL
 
@@ -4150,7 +4150,7 @@ Le projet de loi ajoute l’accomplissement d’un stage de responsabilité pare
 
 \2. Le 1° du II de cet article complète l’article 131-16  du code pénal, qui prévoit les peines complémentaires pouvant être prévues par le règlement réprimant une contravention à l’encontre d’un coupable personne physique.
 
-● Actuellement, ces peines peuvent consister en :
+- Actuellement, ces peines peuvent consister en :
 
 - la suspension du permis de conduire, pour une durée de trois ans au plus ;
 
@@ -4171,7 +4171,7 @@ Le projet de loi ajoute l’accomplissement d’un stage de responsabilité pare
 
 - l’obligation d’accomplir le cas échéant à ses frais un stage de citoyenneté.
 
-● Le projet de loi ajoute l’obligation d’accomplir à ses frais un stage de responsabilité parentale, dans les conditions prévues à l’article 131-35-1 du code pénal, c’est-à-dire à ses frais et dans un délai de six mois à compter de la date à laquelle la condamnation est définitive.
+- Le projet de loi ajoute l’obligation d’accomplir à ses frais un stage de responsabilité parentale, dans les conditions prévues à l’article 131-35-1 du code pénal, c’est-à-dire à ses frais et dans un délai de six mois à compter de la date à laquelle la condamnation est définitive.
 
 3- Le 2°du II de cet article complète l’article 131-35-1 du code pénal introduit par la loi n° 2003-495 du 12 juin 2003, qui précise que lorsqu’elle est encourue à titre de peine complémentaire, l’obligation d’accomplir un stage de sensibilisation à la sécurité routière est effectuée aux frais du condamné, dans un délai de six mois à compter de la date à laquelle la condamnation est définitive. Le projet de loi précise que cela s’applique également pour le stage de responsabilité parentale.
 
@@ -4179,7 +4179,7 @@ Votre commission vous propose par amendement de réintroduire la mention du stag
 
 4- Le 3° du II de cet article complète l’article 222-45 du code pénal, relatif aux peines complémentaires encourues par les personnes physiques coupables d’atteintes volontaires à l’intégrité de la personne (tortures et actes de barbarie, violences, menaces), d’agressions sexuelles et de trafic de stupéfiants.
 
-● Actuellement, ces peines sont :
+- Actuellement, ces peines sont :
 
 - l’interdiction des droits civiques, civils et de famille ;
 
@@ -4189,14 +4189,14 @@ Votre commission vous propose par amendement de réintroduire la mention du stag
 
 - l’obligation d’accomplir un stage de citoyenneté.
 
-● Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale, dans les conditions prévues à l’article 131-35-1 du code pénal.
+- Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale, dans les conditions prévues à l’article 131-35-1 du code pénal.
 
 5- Le 4° du II de cet article complète l’article 223-18 du code pénal, relatif aux peines complémentaires encourues par les personnes physiques coupables de l’infraction prévue à l’article 223-1, c’est-à-dire le fait d’exposer directement autrui à un risque immédiat de mort ou de blessures de nature à entraîner une mutilation ou une infirmité permanente par la violation manifestement délibérée d’une obligation particulière de sécurité ou de prudence imposée par la loi ou le règlement.
 
 <!-- p. 181 -->
 <!-- entete-page: - 181 - -->
 
-● Actuellement, ces peines sont :
+- Actuellement, ces peines sont :
 
 - l’interdiction d'exercer l'activité professionnelle ou sociale dans l'exercice ou à l'occasion de l'exercice de laquelle l'infraction a été commise ;
 
@@ -4208,11 +4208,11 @@ Votre commission vous propose par amendement de réintroduire la mention du stag
 
 - lorsque l'infraction a été commise à l'occasion de la conduite d'un véhicule terrestre à moteur : l'interdiction de conduire certains véhicules terrestres à moteur, y compris ceux pour la conduite desquels le permis de conduire n'est pas exigé, pour une durée de cinq ans au plus ; l'obligation d'accomplir, à leurs frais, un stage de sensibilisation à la sécurité routière ; l'immobilisation, pendant une durée d'un an au plus, du véhicule dont le condamné s'est servi pour commettre l'infraction, s'il en est le propriétaire ; la confiscation du véhicule dont le condamné s'est servi pour commettre l'infraction, s'il en est le propriétaire
 
-● L’article 33 du projet de loi prévoit d’insérer un 4° bis relatif à l’obligation d’accomplir un stage de sensibilisation aux dangers de l’usage de produits stupéfiants. L’article 44 introduit l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
+- L’article 33 du projet de loi prévoit d’insérer un 4° bis relatif à l’obligation d’accomplir un stage de sensibilisation aux dangers de l’usage de produits stupéfiants. L’article 44 introduit l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
 
 6- Le 5° du II de cet article complète l’article 224-9 du code pénal relatif aux peines complémentaires encourues par les personnes physiques coupables d’atteintes aux libertés des personnes (enlèvement, séquestration et détournement d’un moyen de transport).
 
-● Actuellement, ces peines sont :
+- Actuellement, ces peines sont :
 
 - l’interdiction des droits civiques, civils et de famille ;
 
@@ -4223,15 +4223,15 @@ Votre commission vous propose par amendement de réintroduire la mention du stag
 
 - l’interdiction, pour une durée de cinq ans au plus, de détenir ou de porter une arme soumise à autorisation.
 
-● Le projet de loi prévoit en outre une nouvelle peine complémentaire concernant les seules hypothèses d’enlèvement et de séquestration : l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
+- Le projet de loi prévoit en outre une nouvelle peine complémentaire concernant les seules hypothèses d’enlèvement et de séquestration : l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
 
-● Ces infractions sont de nature criminelle et distinctes de la non-présentation d’enfant et de l’enlèvement d’un enfant par l’un de ses parents pour le soustraire à l’autre parent, infractions réprimées aux articles 227-5 à 227-11 du code pénal au titre des atteintes à l’autorité parentale, et pour lesquelles un stage de responsabilité parentale est déjà prévu par le 7° du II de cet article.
+- Ces infractions sont de nature criminelle et distinctes de la non-présentation d’enfant et de l’enlèvement d’un enfant par l’un de ses parents pour le soustraire à l’autre parent, infractions réprimées aux articles 227-5 à 227-11 du code pénal au titre des atteintes à l’autorité parentale, et pour lesquelles un stage de responsabilité parentale est déjà prévu par le 7° du II de cet article.
 
 Néanmoins, cette disposition peut conserver une utilité dans l’hypothèse par exemple de l’enlèvement d’un enfant par l’ancien compagnon d’un des parents.
 
 7- Le 6° du II de cet article complète l’article 225-20 du code pénal relatif aux peines complémentaires encourues par les personnes physiques coupables de traite des êtres humains, de proxénétisme et des infractions qui en résultent, de recours à la prostitution de mineurs ou de personnes particulièrement vulnérables et d’exploitation de la mendicité.
 
-● Actuellement, sont prévues :
+- Actuellement, sont prévues :
 
 - l’interdiction des droits civiques, civils et de famille ;
 
@@ -4247,7 +4247,7 @@ Néanmoins, cette disposition peut conserver une utilité dans l’hypothèse pa
 
 - l’interdiction d'exercer, soit à titre définitif, soit pour une durée de dix ans au plus, une activité professionnelle ou bénévole impliquant un contact habituel avec des mineurs (loi nº 2006-399 du 4 avril 2006).
 
-● Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
+- Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
 
 <!-- p. 183 -->
 <!-- entete-page: - 183 - -->
@@ -4256,7 +4256,7 @@ Néanmoins, cette disposition peut conserver une utilité dans l’hypothèse pa
 
 Sont visés le délaissement de mineur, l’abandon de famille, les atteintes à l’exercice de l’autorité parentale (non-représentation d’enfant, non-notification d’un déménagement par un parent à l’autre), ainsi que les atteintes à la filiation (provocation d’un parent à abandonner son enfant, substitution ou dissimulation d’enfant), la mise en péril de mineurs par la privation d’aliments ou de soins de la part de la personne ayant l’autorité parentale, le fait de compromettre la santé, la sécurité, la moralité ou l’éducation de son enfant mineur en se soustrayant sans motif légitime à ses obligations légales, le non respect de l’obligation scolaire, la provocation d’un mineur à l’usage de stupéfiants ou d’alcool ou au trafic, la provocation à commettre un crime ou un délit, le fait de favoriser la corruption de mineur, la pédopornographie, ainsi que les relations sexuelles avec un mineur de moins de quinze ans.
 
-● Actuellement, peuvent être prononcées :
+- Actuellement, peuvent être prononcées :
 
 - l’interdiction des droits civiques, civils et de famille ;
 
@@ -4270,11 +4270,11 @@ Sont visés le délaissement de mineur, l’abandon de famille, les atteintes à
 
 - l'interdiction, soit à titre définitif, soit pour une durée de dix ans au plus, d'exercer une activité professionnelle ou bénévole impliquant un contact habituel avec des mineurs.
 
-● Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1. Cette peine complémentaire prend ici tout son sens.
+- Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1. Cette peine complémentaire prend ici tout son sens.
 
 9- Le 8° du II de cet article complète l’article 321-9 du code pénal relatif aux peines complémentaires pour les personnes physiques coupables de recel ou d’infractions assimilées au recel ou voisines de celles-ci (dont le fait pour une personne ayant autorité sur un mineur qui vit avec elle et se livre habituellement à des crimes ou délits contre les biens d’autrui de ne pouvoir justifier de ressources correspondant à son train de vie).
 
-● Actuellement, elles encourent :
+- Actuellement, elles encourent :
 
 - l'interdiction des droits civiques, civils et de famille ;
 
@@ -4297,13 +4297,13 @@ Sont visés le délaissement de mineur, l’abandon de famille, les atteintes à
 
 - l'affichage ou la diffusion de la décision prononcée.
 
-● Le projet de loi prévoit de compléter cette liste en y insérant l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
+- Le projet de loi prévoit de compléter cette liste en y insérant l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
 
 Le recel pourra notamment être opposé aux parents d’un mineur s’étant rendu coupable de vol.
 
 \10. Le 1° du III de cet article modifie l’article L. 3353-4 du code de la santé publique, qui punit le fait de faire boire un mineur jusqu’à l’ivresse de 3.750 euros d’amende, les personnes coupables de cette infraction encourant également la peine complémentaire de déchéance de l’autorité parentale.
 
-● Le projet de loi ajoute la nouvelle peine complémentaire d’obligation d’accomplir un stage de responsabilité parentale et opère une mesure de coordination tardive avec la loi n° 96-604 du 5 juillet 1996, qui a remplacé la déchéance de l’autorité parentale par son retrait.
+- Le projet de loi ajoute la nouvelle peine complémentaire d’obligation d’accomplir un stage de responsabilité parentale et opère une mesure de coordination tardive avec la loi n° 96-604 du 5 juillet 1996, qui a remplacé la déchéance de l’autorité parentale par son retrait.
 
 Rappelons qu’en vertu de l’article 378-1 du code civil, peuvent se voir retirer totalement l’autorité parentale en dehors de toute condamnation pénale les père et mère qui, soit par des mauvais traitements, soit par une consommation habituelle et excessive de boissons alcooliques ou un usage de stupéfiants, soit par une inconduite notoire ou des comportements délictueux, soit par un défaut de soins ou un manque de direction, mettent manifestement en danger la sécurité, la santé ou la moralité de l’enfant.
 
@@ -4312,9 +4312,9 @@ Rappelons qu’en vertu de l’article 378-1 du code civil, peuvent se voir reti
 <!-- p. 185 -->
 <!-- entete-page: - 185 - -->
 
-● Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale.
+- Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale.
 
-● Votre commission vous propose par amendement de prévoir l'obligation d'accomplir un stage de responsabilité parentale en cas de vente ou d'offre de boissons alcoolisées à des mineurs de moins de 16 ans (article L. 3353-3 du code pénal), tout en supprimant cette peine pour les autres infractions relatives à la répression de l’ivresse publique et à la protection des mineurs, qui ne paraissent pas nécessiter de stage de responsabilité parentale.
+- Votre commission vous propose par amendement de prévoir l'obligation d'accomplir un stage de responsabilité parentale en cas de vente ou d'offre de boissons alcoolisées à des mineurs de moins de 16 ans (article L. 3353-3 du code pénal), tout en supprimant cette peine pour les autres infractions relatives à la répression de l’ivresse publique et à la protection des mineurs, qui ne paraissent pas nécessiter de stage de responsabilité parentale.
 
 12- Le 3° du III de cet article complète enfin l’article L. 3819-11 du code de la santé publique, applicable à la collectivité départementale de Mayotte, qui prévoit que les personnes ayant fait boire jusqu'à l'ivresse un mineur encourent la peine complémentaire de déchéance de l'autorité parentale, en ajoutant l’obligation d’accomplir un stage de responsabilité parentale.
 

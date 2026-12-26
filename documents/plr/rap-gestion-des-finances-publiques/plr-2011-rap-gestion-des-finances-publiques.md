@@ -2858,9 +2858,7 @@ c) les dépenses de fonctionnement du SRE (8,76 M€ en AE et 6,72 M€ en CP) d
 
 - un redéploiement de crédits de fonctionnement vers l’investissement informatique pour un montant de 0,35 M€ en AE et 0,14 M€ en CP ;
 
-- des dépenses à hauteur de 5,6 M€ en AE et de 3,11 M€ en CP au profit de marchés d’assistance à maîtrise
-
-d’ouvrage d’animation interministérielle autour du compte individuel retraite ayant pour objectif l’enrichissement des comptes individuels de retraite. d) +0,28 M€ en AE et +0,27 M€ en CP correspondent par ailleurs à diverses imputations erronées relevant en réalité de l’action soutien.
+- des dépenses à hauteur de 5,6 M€ en AE et de 3,11 M€ en CP au profit de marchés d’assistance à maîtrise d’ouvrage d’animation interministérielle autour du compte individuel retraite ayant pour objectif l’enrichissement des comptes individuels de retraite. d) +0,28 M€ en AE et +0,27 M€ en CP correspondent par ailleurs à diverses imputations erronées relevant en réalité de l’action soutien.
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7553,9 +7551,7 @@ Ces dépenses recouvrent :
 
 - 0,28 M€ en AE et CP pour le fonctionnement du groupement d’intérêt public (GIP) que constitue le centre d’accueil de la presse étrangère (CAPE) soit un écart de -0,03 M€ par rapport à la prévision initiale LFI (0,31 M€) ;
 
-- 0,02 M€ en AE et CP pour le fonctionnement du conseil supérieur de la formation et de la recherche stratégique
-
-(CSFRS) non prévue initialement ;
+- 0,02 M€ en AE et CP pour le fonctionnement du conseil supérieur de la formation et de la recherche stratégique (CSFRS) non prévue initialement ;
 
 - 0,5 M€ en AE et CP au titre du versement de la subvention de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) non prévue initialement.
 
@@ -7837,9 +7833,7 @@ Les actions du programme portent les fonctions de soutien mutualisées des minis
 
 - la répartition de la fonction « immobilière » (gestion du parc de l’administration centrale) est effectuée au prorata de la surface utilisée. Celle- ci correspond à la somme de la surface de bureaux, pondérée des surfaces communes réparties entre les directions et services au prorata de leur surface de bureaux ;
 
-- la répartition de la fonction « gestion financière » est effectuée au prorata du nombre de dossiers traités pour chacun des services
-
-prescripteurs ; 2) Pour les fonctions d’appui ministériel :
+- la répartition de la fonction « gestion financière » est effectuée au prorata du nombre de dossiers traités pour chacun des services prescripteurs ; 2) Pour les fonctions d’appui ministériel :
 
 - la fonction d’appui dans le domaine immobilier « assistance immobilière » est répartie au prorata du poids des prestations d’assistance de l’année 2011 exprimé en pourcentage du temps de travail consacré ;
 
@@ -7853,9 +7847,7 @@ Les déversements tant internes qu’externes se concentrent sur les fonctions s
 
 - 20,51 M€ de dépenses relevant du dispositif de communication institutionnelle des ministères économique et financier inscrit à l’action 03 ;
 
-- 451,33 M€ de dépenses inscrites à l’action 05 correspondant aux fonctions d’appui et de support assurées par
-
-le secrétariat général des ministères économique et financier et le service commun des laboratoires. La prévision des dépenses relatives aux différentes fonctions support exercées par le secrétariat général des ministères économique et financier à destination des différentes structures du programme s’est affinée sensiblement au fil des exercices budgétaires, ce qui explique le moindre écart entre prévision et exécution 2011. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- 451,33 M€ de dépenses inscrites à l’action 05 correspondant aux fonctions d’appui et de support assurées par le secrétariat général des ministères économique et financier et le service commun des laboratoires. La prévision des dépenses relatives aux différentes fonctions support exercées par le secrétariat général des ministères économique et financier à destination des différentes structures du programme s’est affinée sensiblement au fil des exercices budgétaires, ce qui explique le moindre écart entre prévision et exécution 2011. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p215-t570 pages=215 -->
 | Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
@@ -13022,9 +13014,7 @@ Sur ses territoires, l’État a réorganisé ses réseaux pour rendre un servic
 
 2010, a été généralisé en 2011 afin de permettre la mutualisation des fonctions support de toutes les implantations des bases de défense. Au total, un soutien de même qualité mais mobilisant 10 000 personnes de moins sera apporté aux unités et formations. À l’été 2011, un premier retour d’expérience fait apparaître des résultats très encourageants, avec une majorité d’unités satisfaites, 90 % des postes honorés, et la réussite du soutien apporté à l’opération Harmattan en Libye.
 
-- La réforme du réseau des douanes a été achevée fin 2011 avec la fermeture de 30 % des bureaux des douanes
-
-(180 bureaux seront encore actifs). Ces bureaux ont été reconfigurés afin d’être plus adaptés aux enjeux à traiter. Parallèlement, le temps moyen de dédouanement est passé de 12 à 6 minutes entre 2007 et 2010, gage de la qualité du service rendu aux entreprises.
+- La réforme du réseau des douanes a été achevée fin 2011 avec la fermeture de 30 % des bureaux des douanes (180 bureaux seront encore actifs). Ces bureaux ont été reconfigurés afin d’être plus adaptés aux enjeux à traiter. Parallèlement, le temps moyen de dédouanement est passé de 12 à 6 minutes entre 2007 et 2010, gage de la qualité du service rendu aux entreprises.
 
 Le rattachement des deux forces de sécurité intérieure, police nationale et gendarmerie nationale, sous la même autorité hiérarchique, le ministre de l’intérieur, annoncé en novembre 2007, est effectif depuis la loi du 3 août 2009. Cela a permis la révision de la répartition des zones de compétences territoriales entre police et gendarmerie et la création des polices d’agglomération à Paris, ainsi qu’à Lyon et Marseille. De nombreuses synergies ont également été mises en œuvre telles que la mutualisation des formations continues, la création d’un service des systèmes d’information commun, ou encore l’harmonisation des règles et des pratiques de police technique et scientifique. L’État réorganise par ailleurs ses écoles afin de les rendre plus performantes et mieux reconnues, contribuant également à la réduction des dépenses publiques (création de l’école nationale des finances publiques, réorganisation du réseau des écoles de formation initiale des forces de sécurité et mutualisation de nombreuses formations continues entre la police et la gendarmerie, réforme des centres d’éducation populaire et de sport (CREPS) au ministère des sports). Les mutualisations et les rapprochements sont également en cours au ministère de la défense et des anciens combattants, où quatre écoles militaires de formation ont été regroupées. En particulier, l’école de santé de Lyon a, depuis le 1er juillet 2011, le monopole de la formation militaire et générale des futurs médecins, pharmaciens, vétérinaires et chirurgiens-dentistes des armées ; au ministère de l’écologie, du développement durable, des transports et du logement, la nouvelle école d’aviation civile (ENAC), née de l’intégration de différentes formations, est devenue un nouveau pôle d’excellence au niveau mondial. L’État rationalise enfin ses réseaux à l’étranger.
 
@@ -13141,9 +13131,7 @@ Après réorganisation de l’administration centrale du ministère, dès le 1er
 
 - de poursuivre l'effort de rationalisation des fonctions support déjà largement anticipée, notamment en matière de systèmes d'information, de politique des achats et en lien étroit avec les démarches interministérielles de réforme des services déconcentrés ;
 
-- d’intégrer la mission d’audit, d’évaluation et de contrôle des organismes de protection sociale agricole
-
-(MAECOPSA) dans la MNC ;
+- d’intégrer la mission d’audit, d’évaluation et de contrôle des organismes de protection sociale agricole (MAECOPSA) dans la MNC ;
 
 - de redéfinir l’organisation du CGAAER pour mieux l’adapter aux enjeux du ministère. Le plan de rationalisation s'articule avec les chantiers interministériels tels que l'opérateur national de paye (ONP), le service des achats de l'État (SAE) ou France Domaine. Exécution du calendrier
 
@@ -14924,9 +14912,7 @@ La mise en place de l’unité de commandement à l’échelle des principaux ba
 
 - la fusion de circonscriptions de sécurité publique (CSP) et la rationalisation du réseau territorial de la DCRI ;
 
-- les transferts de compétences territoriales entre zone de police nationale (ZPN) et zone de gendarmerie nationale
-
-(ZGN), à travers d'une part, la mise en œuvre de polices d’agglomération qui permettent d’importants gains d’efficience, principalement sur les fonctions support et d’état major, et d'autre part par la mise en œuvre de la police des territoires avec la suppression de petites circonscriptions de sécurité publique isolées. Exécution du calendrier
+- les transferts de compétences territoriales entre zone de police nationale (ZPN) et zone de gendarmerie nationale (ZGN), à travers d'une part, la mise en œuvre de polices d’agglomération qui permettent d’importants gains d’efficience, principalement sur les fonctions support et d’état major, et d'autre part par la mise en œuvre de la police des territoires avec la suppression de petites circonscriptions de sécurité publique isolées. Exécution du calendrier
 
 Installée le 14 septembre 2009 à Paris et dans la petite couronne, la police d’agglomération a été déclinée en 2011 à Lille, Lyon, Marseille et Bordeaux. Malgré les difficultés inhérentes aux transferts de compétences territoriales (délais d’obtention des avis des conseils municipaux, procédure administrative des décrets en Conseil d’État, modalités pratiques – signalétique, immobilier, etc.), l’ensemble des mouvements s’est terminé fin 2011. Il se traduit par le transfert en ZPN de 11 communes et le transfert en ZGN de 7 circonscriptions de sécurité publique. Le tableau ci-dessous en fournit le détail.
 
@@ -15139,9 +15125,7 @@ A compter de février 2008, plusieurs textes réglementaires ont été publiés,
 
 - le 1er janvier 2009 pour les tribunaux de commerce (55 suppressions et création de 5 tribunaux de commerce et d’un tribunal mixte de commerce) ;
 
-- le 1er février 2009 pour quelques tribunaux d’instance, juridictions de proximité et greffes détachés
-
-(14 suppressions et 1 création de tribunal d’instance et de juridiction de proximité) ;
+- le 1er février 2009 pour quelques tribunaux d’instance, juridictions de proximité et greffes détachés (14 suppressions et 1 création de tribunal d’instance et de juridiction de proximité) ;
 
 - le 1er octobre 2009 pour deux tribunaux de grande instance (Belley et Millau) ;
 
@@ -15442,9 +15426,7 @@ La mesure devait permettre sur ces bases de :
 
 Le schéma cible (engagement juridique hebdomadaire et paiement mensuel rattachés à un petit nombre d’engagements semestriels) est actuellement en cours de mise en œuvre. Évaluation des résultats opérationnels
 
-- Retracer dans les comptes de l’État son engagement vis-à-vis des employeurs signataires de contrats aidés
-
-(1,1 milliard d’euros fin 2010), ces engagements devant être retracés au plus près du fait générateur (la signature du contrat).
+- Retracer dans les comptes de l’État son engagement vis-à-vis des employeurs signataires de contrats aidés (1,1 milliard d’euros fin 2010), ces engagements devant être retracés au plus près du fait générateur (la signature du contrat).
 
 - Assurer le respect de l’autorisation parlementaire d’engagement et de paiement de l’État. Impact budgétaire de la mesure
 

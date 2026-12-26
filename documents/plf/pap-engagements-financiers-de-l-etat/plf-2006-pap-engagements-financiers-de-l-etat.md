@@ -356,7 +356,7 @@ Le programme se décompose en trois actions, relatives à :
 
 En termes financiers, les actions présentées correspondent principalement aux crédits suivants :
 
-###### • 41,48 Mds€ pour la gestion de la dette négociable soit la charge liée aux :
+- 41,48 Mds€ pour la gestion de la dette négociable soit la charge liée aux :
 
 -titres à long terme (obligations assimilables - OAT - et autres emprunts d’État à long terme) ;
 
@@ -558,7 +558,7 @@ La maîtrise du risque suppose aussi un contrôle des modalités de liaison avec
 
 Au-delà des partenaires naturels, que sont la Banque de France et les SVT, l’Agence France Trésor utilise pour le paiement de la plupart des opérations financières les systèmes de règlement livraison d’Euroclear. Elle est également en contact quotidien avec les services de l’Agence Comptable Centrale du Trésor qui assure la comptabilisation des opérations.
 
-###### • Les principes d’organisation mis en œuvre
+###### Les principes d’organisation mis en œuvre
 
 ###### Un contrôle interne à deux niveaux
 
@@ -868,9 +868,9 @@ L’écart entre la cible d’un solde en fin de journée de 100 M€ et le rés
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : Banque de France.
+- Sources des données : Banque de France.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 [^3]: 3 Les mouvements initiés par les comptables publics outre mer font en effet chaque jour l’objet d’un nivellement, c’est à dire d’une consolidation financière et comptable sur le compte du Trésor. Pour des raisons techniques tenant à l’éloignement géographique, ces opérations sont en pratique connues en J+1 mais imputés financièrement sur le compte du Trésor en J, date à laquelle elles ont été effectivement exécutées par les comptables. Leur imputation fait par conséquent peser un risque sur le niveau du compte alors qu’il n’est plus possible de prendre des mesures de correction. En pratique, ce risque était couvert en laissant chaque soir une encaisse de précaution sur le compte de l’État.
 
@@ -2129,7 +2129,7 @@ Ainsi les dépenses retracées dans ce programme découlent-elles, le plus souve
 
 D’autre part, il n’y a pas d’unité des dispositifs, qui couvrent des catégories et des périmètres très différents d’engagements, ce qui rend difficile une appréciation globale de leur performance.
 
-###### • Finalités du programme
+###### Finalités du programme
 
 Les garanties n’ont pas à proprement parler de finalités distinctes des politiques auxquelles elles peuvent se rattacher. Elles sont un instrument parmi d’autres des politiques d’intervention sectorielles de l’Etat.
 
@@ -2151,7 +2151,7 @@ En 2004, de nouveaux emprunts ont été comptabilisés, notamment  ALSTOM (pour 
 
 Le montant des amortissements d'emprunts s'élève à 2.079,5 M€, dont : Agence française de développement (pour 608,5 M€), ouverture de crédits ou de prêts à la construction et l'amélioration de l'habitat (514,3 M€), Crédit d'Equipement des Petites et Moyennes Entreprises (439,2 M€) et ERAP (pour 250 M€).
 
-###### • Environnement du programme
+###### Environnement du programme
 
 Le programme s’inscrit dans un environnement essentiellement technique. Les établissements financiers et les entreprises d’assurance sont les interlocuteurs normaux du responsable de programme.
 
@@ -2159,7 +2159,7 @@ Ces établissements sont directement ou indirectement bénéficiaires de la gara
 
 Il en est ainsi de la CCR ou de Coface lorsqu’elles interviennent dans le cadre des missions d’intérêt général qui leur sont dévolues.
 
-###### • Modalités de gestion du programme
+###### Modalités de gestion du programme
 
 Le programme est piloté par le directeur général du Trésor et de la politique économique, dont les services sont les techniciens habituels de ce type d’engagements financiers.
 
@@ -2169,7 +2169,7 @@ Les budgets opérationnels de programme (BOP) sont au nombre de deux : l’un co
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
 <!-- pied-page: 55 -->
 
-###### • Présentation de la structuration en actions
+###### Présentation de la structuration en actions
 
 La structuration en actions reprend les grands domaines sectoriels pour lesquels des dispositifs de garantie explicite de l’Etat ont été mis en place :
 
@@ -2243,11 +2243,11 @@ Par ailleurs, ces mêmes organismes ont pu être garantis lorsqu’ils se refina
 
 ##### Action n° 04 : Développement international de l’économie française
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action est à rapprocher de celles qui figurent dans d’autres programmes et qui concourent au développement des échanges internationaux, qu’elle complète en permettant aux entreprises de mieux maîtriser les risques liés à l’internationalisation.
 
-###### • Mise en oeuvre de l’action
+###### Mise en oeuvre de l’action
 
 L’article L432-2 du code des assurances prévoit que « La garantie de l'Etat peut être accordée en totalité ou en partie à la Compagnie française du commerce extérieur : a) Pour ses opérations d'assurances des risques commerciaux, politiques, monétaires, catastrophiques et de certains risques dits extraordinaires ; b) Pour ses garanties spécifiques couvrant les risques de non-paiement, dans des conditions prévues par décret ; c) Pour les opérations de gestion des droits et obligations afférents aux opérations et garanties mentionnées aux a et b ». La Coface, privatisée en 1994 (propriété intégrale de Natexis Banques Populaires depuis 2004),  gère ces activités institutionnelles parallèlement à l’activité pour son compte propre.
 
@@ -2259,7 +2259,7 @@ La DGTPE veille à garantir les risques à l’exportation dans un souci de comp
 
 La DGTPE doit s’assurer, en liaison avec la direction du budget, que le compte Etat de ces risques dégage un solde net positif à moyen terme. Compte tenu des récupérations sur sinistres passés, le solde annuel net des garanties au commerce extérieur est aujourd’hui positif, comme pour une majorité d’assureurs crédits de pays industrialisés. Depuis 1995, l'assurance-crédit présente en effet un solde excédentaire, le cumul de ces excédents étant d'un peu moins de 8 Mds€.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 L’action «développement international de l’économie française» se décompose en 5 domaines, qui correspondent chacun à un instrument mis à la disposition des exportateurs par l’Etat. Ces garanties sont pour eux des instruments essentiels qui leur permettent de se prémunir contre des risques difficiles que le marché privé ne peut pas prendre en charge en général.
 
@@ -2319,7 +2319,7 @@ La procédure de soutien public au financement de crédits consentis en euros ou
 
 Cette action est susceptible de retracer les dépenses liées à la mise en jeu de la garantie de l’Etat dans le cadre de dispositifs divers difficilement rattachables à un secteur économique donné.
 
-###### • Modalités d’action
+###### Modalités d’action
 
 Certains dispositifs tiennent aux missions d’intérêt général confiées à certaines entités. C’est par exemple le cas de la garantie dont bénéficie la Caisse Centrale de Réassurance (CCR) au titre de son activité de d’assureur ou de réassureur des risques non assurables par le marché. La CCR est ainsi habilitée à pratiquer des opérations d’assurance et de réassurance des risques résultant de faits à caractère exceptionnel, tels que :
 
@@ -2991,7 +2991,7 @@ Action n°02 (0,75%)
 
 ### Présentation du programme
 
-###### • Finalités du programme
+###### Finalités du programme
 
 Ce programme comporte les crédits d’intervention assurant le financement des primes d’épargne logement et de divers instruments de soutien au financement du logement.
 
@@ -3005,19 +3005,19 @@ Les produits de l’épargne réglementée et de l’épargne logement bénéfic
 
 - Différents dispositifs de soutien au financement du logement induisent en outre une dépense budgétaire pour l’Etat : il s’agit des bonifications de certains prêts HLM, de reliquats des prêts spéciaux du Crédit Foncier de France accordés avant 1977, des prêts consentis aux fonctionnaires, des subventions pour travaux de suppression d’insalubrité et des prêts aidés pour l’accession à la propriété.
 
-###### • Partenariats et co-financements
+###### Partenariats et co-financements
 
 Le programme implique de nombreux acteurs (CDC, établissements de crédit, organismes de logement social, collectivités territoriales…) répartis sur tout le territoire national.
 
 Certains prêts sociaux en faveur du logement (Prêt à l’Accession Sociale par exemple) sont régulés par le ministère chargé de l’économie, qui assure le contrôle de leur sinistralité et détermine leur calibrage technique.
 
-###### • Pilotage et acteurs
+###### Pilotage et acteurs
 
 Le pilotage du programme est assuré par le directeur général du Trésor et de la politique économique.
 
 La direction générale du Trésor et de la politique économique fixe, en concertation avec la direction du budget et la direction générale des impôts, certaines caractéristiques techniques des produits d’épargne décrits plus haut, agissant ainsi sur les dépenses fiscales et budgétaire évoquées.
 
-###### • Présentation des actions
+###### Présentation des actions
 
 Le programme comprend deux actions :
 
@@ -3053,11 +3053,11 @@ Encours à fin décembre 2004
 
 ##### Action n° 01 : Épargne logement
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action porte sur le dispositif d’épargne logement, piloté par la direction générale du trésor et de la politique économique, en concertation avec les autres directions compétentes du ministère de l’économie, des finances et de l’industrie.
 
-###### • Mise en œuvre
+###### Mise en œuvre
 
 Les produits d’épargne logement sont le compte épargne logement (CEL) et le plan épargne logement (PEL). Ils donnent à leur détenteur le droit à l’octroi d’un prêt épargne logement, dont les caractéristiques sont déterminées en fonction de celles de la phase d’épargne, notamment le montant du prêt, qui varie en fonction des intérêts acquis. Ces deux produits permettent également d’obtenir une prime versée par l’Etat, dont le montant est plafonné et calculé en fonction des intérêts acquis pendant la phase d’épargne, dans certaines conditions (notamment souscription d’un prêt épargne logement, sauf pour les PEL souscrits avant le 12 décembre 2002). La principale différence entre un CEL et un PEL est leur liquidité : les dépôts du titulaire d’un contrat PEL sont bloqués pendant au moins trois ans, et le seul retrait possible est celui de l’intégralité des fonds déposés. Les retraits peuvent être partiels pour le CEL.
 
@@ -3075,11 +3075,11 @@ L’efficacité du dispositif vis-à-vis du financement du logement doit être r
 
 ##### Action n° 02 : Instruments de financement du logement
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action finance, d’une part, des bonifications de prêts à l’accession individuelle ou aux organismes HLM, accordées dans le cadre de dispositifs aujourd’hui abandonnés et, d’autre part, des dispositifs de garantie.
 
-###### • Mise en œuvre
+###### Mise en œuvre
 
 Les partenaires de l’Etat sont la Caisse des dépôts et consignations et la Compagnie de financement foncier (société de crédit foncier créée en application des articles L.515.13 et suivants du Code monétaire et financier, filiale du Crédit Foncier de France), qui reçoivent bonifications et subventions de l’Etat pour mener à bien leurs actions.
 
@@ -3089,7 +3089,7 @@ Les partenaires de l’Etat sont la Caisse des dépôts et consignations et la C
 
 L’Etat assure également d’éventuelles dotations d’équilibre du fonds de garantie des prêts aidés gérés par le Crédit foncier.
 
-###### • Présentation des dispositifs :
+- Présentation des dispositifs :
 
 o Bonification HLM
 
@@ -3123,15 +3123,15 @@ Le programme présente le système des fonds d’épargne : en contrepartie des 
 
 Les objectifs suivants ne se restreignent pas à ces deux actions, mais se rattachent plus globalement à la politique de l’épargne, qui doit permettre de :
 
-###### • Favoriser l’accès des organismes de logement social à une ressource financière attractive
+- Favoriser l’accès des organismes de logement social à une ressource financière attractive
 
 Il s’agit de s’assurer de l’accès privilégié des organismes de logement social à une ressource attractive. Les dispositifs de financement du logement social par l’épargne réglementée pilotés par le ministère chargé de l’économie doivent poursuivre cet objectif.
 
-###### • Optimiser les conditions de financement de l’accession à la propriété
+- Optimiser les conditions de financement de l’accession à la propriété
 
 Il s’agit de s’assurer de l’efficacité des dispositifs d’accession à la propriété que sont le Prêt Social de Location Accession (pour sa partie financée sur ressource Fonds d’épargne), le Prêt à l’Accession Sociale (contrôle des sinistres), et les produits d’épargne logement (paiement des primes).
 
-###### • Veiller à l’équilibre financier des dispositifs d’épargne réglementée
+- Veiller à l’équilibre financier des dispositifs d’épargne réglementée
 
 ###### Il s’agit de s’assurer que le dispositif de l’épargne réglementée permet à la fois de maintenir une rémunération attractive pour l’épargnant et de procurer une ressource avantageuse aux emprunteurs des fonds d’épargne pour financer des missions d’intérêt
 
@@ -3673,7 +3673,7 @@ L’action « majorations des rentes en réparation du préjudice causé par un 
 
 ##### Action n° 01 : Participation de l’État aux majorations de rentes viagères
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’Etat rembourse chaque année une partie des majorations légales de rentes viagères versées au cours de l’année précédente par les organismes assureurs (entreprises d’assurance régies par le code des assurances et mutuelles régies par le code de la mutualité) aux personnes physiques ayant souscrit ou adhéré à un contrat de rente viagère avant 1987.
 
@@ -3681,7 +3681,7 @@ L’Etat rembourse chaque année une partie des majorations légales de rentes v
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
 <!-- pied-page: 96 -->
 
-###### • Mise en œuvre
+###### Mise en œuvre
 
 Le versement par l’Etat de la part des majorations légales de rentes viagères à sa charge s’effectue dans les conditions définies par la loi n°49-1098 du 2 août 1949 et son décret d’application°70-104 du 31 janvier 1970, à savoir :
 

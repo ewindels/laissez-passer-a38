@@ -213,23 +213,13 @@ Commentaires
 
 En second lieu, la date de prise en compte de la consommation d'espace est importante. À titre d'exemple, un terrain agricole converti en lotissement est-il considéré comme consommé à partir du moment où :
 
-•
-
 Le terrain n'est plus exploité par l'agriculteur ?
-
-•
 
 Le terrassement est réalisé ?
 
-•
-
 La voirie et les aménagements sont réalisés ?
 
-•
-
 La première maison individuelle est construite ?
-
-•
 
 La dernière maison individuelle est construite ?
 
@@ -395,35 +385,19 @@ Les traitements décrits ci-dessous présentent l'ensemble de la chaîne de prod
 
 ### Principales évolutions du millésime 2011–2025 vs 2011–2024
 
-•
-
 Périmètre temporel recalé : suppression des flux 2009–2010 et 2010–2011 (hors périmètre ZAN) ; ajout du flux 2024–2025.
-
-•
 
 Référentiel administratif : passage au COG 2025 sur toute la série (EPCI, communes, surfaces communales).
 
-•
-
 Cumuls : nouvelle période de référence (par ex. naf11art25 , art11hab25 ).
-
-•
 
 ###### Aires d'attraction des villes (AAV 2020) : champs renommés et enrichis.
 
-•
-
 Socio-économie : millésimes 2015/2021 remplacés par 2011, 2016 et 2022, avec un intervalle supplémentaire.
-
-•
 
 Indicateurs d'efficacité : trois périodes désormais disponibles (2011–2016, 2016–2022, 2011–2022) au lieu d'une seule.
 
-•
-
 Traitements nouveaux ou renforcés : neutralisation pré-2011, redressement par l'année de construction, redressement RPG, neutralisation photovoltaïque, suppression des < 50 m², abaissement du seuil de contrôle manuel de 10 à 5 ha.
-
-•
 
 Nouvelle couche parcellaire téléchargeable (ayants-droits FF), avec indice de confirmation par événement.
 
@@ -459,21 +433,13 @@ Pour la période 2021-2031, on raisonne en consommation d'espaces. La consommati
 
 La mesure de la consommation d'espaces à partir des Fichiers fonciers est diffusée sur le portail national de l'artificialisation (https://artificialisation.developpement-durable.gouv.fr). Outre cette méthodologie technique, destinée aux techniciens et chercheurs expérimentés souhaitant connaître très précisément la méthodologie utilisée, plusieurs ressources sont disponibles :
 
-•
-
 Un rapport sur les questions de définition et sur les apports et limites des Fichiers fonciers pour l'observation de la consommation d'espaces. Ce rapport recense notamment les limites de la donnée et les définitions utilisées dans ce cadre.
 
 La lecture du rapport sur les définitions est un préalable indispensable à la bonne compréhension de la démarche méthodologique.
 
-•
-
 Les données elles-mêmes, accompagnées d'outils de visualisation en ligne (cartes et tableaux de bord).
 
-•
-
 Des études thématiques et des analyses nationales pour mieux connaître le phénomène.
-
-•
 
 Outre les données de consommation issues des fichiers fonciers et l'OCSGE, dont l'utilisation est recommandée par l'État, un recensement d'autres sources de données complémentaires potentiellement utilisables.
 
@@ -550,11 +516,7 @@ Cette présente méthodologie a pour objectif de créer des données de consomma
 
 Pour chaque année (2011-2012 correspond à la période entre le 1er janvier 2011 et le 1er janvier 2012), on dispose donc :
 
-•
-
 De la consommation d'espaces
-
-•
 
 De la consommation selon 6 usages (habitat, activité, mixte, inconnu, fer et route).
 
@@ -574,32 +536,20 @@ Dans le rapport, nous utiliserons les termes « NAF » (naturel, agricole ou for
 
 Le rapport contient la méthode de calcul de la consommation d'espaces. Elle s'appuie sur deux traitements préalables explicités en annexe, à savoir :
 
-•
-
 l'affectation de l'usage de la parcelle (c'est-à-dire habitat, activité et mixte) à la parcelle (annexe 2),
 
 <!-- p. 23 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 21 / 131 -->
 
-•
-
 l'établissement d'une table multi-millésime (annexe 1).
 
 Le corps du rapport se concentre sur la transformation de données multi-millésime contenant l'usage de la parcelle. À partir de ces données, il va s'agir de :
 
-•
-
 A – calculer le flux de consommation d'espaces, c'est-à-dire les transformations entre urbanisé, NAF et non cadastré (Étape A),
-
-•
 
 B – calculer le flux usage, à savoir les transformations, au sein de l'urbanisé, entre usage d'habitat, d'activité et mixte (Étape B),
 
-•
-
 C – réaliser les post-traitements (Étape C),
-
-•
 
 D – produire les données finales (Étape D).
 
@@ -617,44 +567,26 @@ millésime 5 contenant les surfaces liées aux différents usages (activité, ha
 
 chaque îlot 6, nous aurons donc les informations suivantes pour le millésime N et le millésime N+1 :
 
-•
-
 surface totale cadastrée
-
-•
 
 surface urbanisée.
 
 La surface urbanisée est elle-même divisée entre les éléments suivants :
 
-•
-
 urbanisé à usage d'habitat,
-
-•
 
 urbanisé à usage d'habitat extrapolé 7,
 
-•
-
 urbanisé à usage d'activité,
-
-•
 
 urbanisé à usage d'activité extrapolé,
 
 <!-- p. 24 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 22 / 131 -->
 
-•
-
 urbanisé à usage mixte,
 
-•
-
 urbanisé à usage mixte extrapolé,
-
-•
 
 <!-- tableau id=p024-t170 pages=24 -->
 urbanisé non affecté.
@@ -676,11 +608,7 @@ Outre cette donnée d'entrée, le traitement s'appuie sur plusieurs données exo
 
 Dans la suite du rapport, nous allons utiliser deux notions :
 
-•
-
 Les deltas sont les différences de stock entre deux millésimes. Ainsi, si la surface urbanisée vaut 10 ha en 2011 et 12 ha en 2012, le delta consommé 2011-2012 vaudra 12 – 10 = 2 ha.
-
-•
 
 Les flux sont les transferts entre deux grandeurs et entre deux millésimes. Ainsi le flux NAF–Urba 2011-2012 est égal au nombre d'hectares qui étaient en NAF en 2011 et en urbanisé en 2012.
 
@@ -703,45 +631,25 @@ Dans un deuxième temps, au sein de l'urbanisé, les flux entre habitat, mixte e
 
 Nous avons donc en entrée :
 
-•
-
 la surface totale de l'îlot de l'année N,
-
-•
 
 la surface totale de l'îlot de l'année N+1,
 
-•
-
 la surface urbanisée de l'îlot de l'année N,
-
-•
 
 la surface urbanisée de l'îlot de l'année N+1.
 
 Il s'agit de définir, en sortie, 6 flux :
 
-•
-
 Urbanisé vers NAF,
-
-•
 
 NAF vers urbanisé,
 
-•
-
 Urbanisé vers Non cadastré,
-
-•
 
 Non cadastré vers Urbanisé,
 
-•
-
 NAF vers Non cadastré,
-
-•
 
 Non cadastré vers NAF.
 
@@ -752,31 +660,19 @@ Non cadastré vers NAF.
 
 Les calculs de consommation d'espaces se heurtent à plusieurs problèmes :
 
-•
-
 En 2015, les golfs ont été classés en tant que « urbanisés » par l'administration fiscale, et ce même s'ils existaient auparavant. Dans ce contexte, en prenant les données brutes, on constate une forte augmentation de la consommation d'espaces entre 2014 et 2015, cela étant dû à un nouveau classement fiscal et non d'un changement d'usage des sols.
 
-•
-
 Les terrains militaires ont tendance à changer de classement cadastral entre deux millésimes, et ce sans modification d'usage du sol. Ces changements aléatoires nécessitent donc des retraitements.
-
-•
 
 Sur certaines parcelles, la surface est mal renseignée : la surface totale des suf est ainsi
 
 différente de la surface totale de la parcelle 8.
 
-•
-
 Une création de carrière fait passer un terrain d'un espace NAF vers un espace urbanisé. Cependant, les carrières étant exclues du calcul de l'artificialisation par la loi Climat et Résilience, par souci de cohérence l'État recommande de les exclure aussi du calcul de la consommation d'espaces.
 
 Ces parcelles ont été ciblées pour deux raisons :
 
-•
-
 Elles concentrent les erreurs qui peuvent se trouver dans les Fichiers fonciers,
-
-•
 
 Des surfaces importantes sont en jeu. À titre d'illustration, si le camp de Canjuers (35 000 ha) changeait d'occupation des sols pour des raisons fiscales, cela reviendrait à doubler la consommation d'espaces au niveau national.
 
@@ -809,15 +705,9 @@ Les remembrements et rectifications fiscales consistent, pour les services des i
 
 Les remembrements concernent souvent un grand nombre de parcelles. Pour les exclure du total, plusieurs filtres ont été réalisés :
 
-•
-
 Lorsque, après reconstitution de l'évolution des parcelles (étape 6 de la méthode de reconstitution multi-millésimes, cf. annexe 1) il reste plus de 30 parcelles avant et après le millésime, ces parcelles sont exclues du calcul.
 
-•
-
 Lorsque, après reconstitution de l'évolution des parcelles (étape 6 de la méthode de reconstitution multi-millésimes, cf. annexe 1) il reste plus de 50 parcelles l'année N ou plus de 50 parcelles l'année N+1, ces parcelles sont exclues du calcul.
-
-•
 
 Lorsque, entre deux millésimes et sur une commune, plus de 500 parcelles ont subi une modification sans changement de nom, ces parcelles sont exclues du calcul de consommation d'espaces.
 
@@ -897,44 +787,26 @@ L'objectif est ainsi de créer, à partir des données d'entrée, des flux de so
 
 ###### 3 flux de « création », constitué de :
 
-•
-
 création de surface à usage d'habitat,
 
-•
-
 création de surface à usage d'activité,
-
-•
 
 création de surface à usage mixte.
 
 ###### 6 flux de transferts entre habitat, mixte et activité, composé de :
 
-•
-
 transfert entre habitat et activité (la parcelle est à usage d'habitat l'année N, et à usage d'activité l'année N+1),
 
-•
-
 transfert entre activité et habitat,
-
-•
 
 transfert entre mixte et habitat,
 
 <!-- p. 30 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 28 / 131 -->
 
-•
-
 transfert entre habitat et mixte,
 
-•
-
 transfert entre activité et mixte,
-
-•
 
 transfert entre mixte et activité.
 
@@ -1000,15 +872,9 @@ Illustration 8 : Exemple de surface après application de Kejaune. Les données 
 
 Une fois ces structures modifiées, il s'agit de déterminer les flux. Au final, nous avons 3 données en entrée :
 
-•
-
 la différence d'habitat entre deux millésimes,
 
-•
-
 la différence d'activité entre deux millésimes,
-
-•
 
 la différence de mixte entre deux millésimes.
 
@@ -1029,21 +895,13 @@ En d'autres termes, on différencie pour ces cas l'affectation directe, plus fia
 
 Le traitement est basé sur plusieurs principes :
 
-•
-
 Si l'enveloppe est stable, on postule que les flux de création seront égaux à 0. Les flux de transferts seront répartis selon l'algorithme Kaver (cf. étape A-2 et annexe 3).
-
-•
 
 S'il n'y a que des surfaces extrapolées sur le premier millésime, et que l'enveloppe reste la même, on considère que tous les flux sont égaux à 0 (aucun changement interne ou externe).
 
 En dehors de ces cas, on applique l'algorithme Korange, qui répartit :
 
-•
-
 les flux de création en fonction du flux entre NAF et Urba,
-
-•
 
 les flux internes en fonction des différences de stock entre urbanisé et NAF.
 
@@ -1064,15 +922,9 @@ Cependant, les données issues de la BD Topo (tables « tronçon de route » et 
 <!-- p. 34 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 32 / 131 -->
 
-•
-
 Buffer égal à la largeur de la chaussée + 4 m pour les routes. Les objets dont le champ « nature » est égal à 'Chemin', 'Escalier', 'Sentier', 'Route empierrée' et 'Piste cyclable' ont été exclus du total.
 
-•
-
 Buffer égal à 30 m autour des LGV.
-
-•
 
 Buffer égal au nombre de voies multiplié par 6 m pour les autres voies ferrées. Les voies hors service, ainsi que les objets dont le champ « nature » est égal à 'Métro', 'Funiculaire ou crémaillère', 'Tramway', 'Sans objet' sont exclus du total.
 
@@ -1153,15 +1005,9 @@ Illustration 10 : Îlots avec rebond après correction
 
 Chaque ligne du tableau correspond à une commune du référentiel INSEE de l'année de production (ex : 2023 pour les données 2009-2022). Il faut cependant noter les différences suivantes :
 
-•
-
 Les communes de l'île-de-Sein et de l'île-Molène (codes INSEE 29 083 et 29 084) ne sont pas assujetties à l'impôt foncier. En conséquent, ne disposant d'aucune information sur ces territoires, ces communes ont été exclues du calcul.
 
-•
-
 La commune de Suzan est fusionnée avec la commune de La Bastide-de-Sérou 15.
-
-•
 
 Pour conserver un périmètre constant sur toute la période, les séparations de communes entre l'année 2009 et l'année de production ne sont pas prises en compte. En d'autres termes, si deux communes ont dé-fusionnées en 2012, elles seront toujours
 
@@ -1175,15 +1021,9 @@ Les chiffres sont présentés de manière annuelle, sur la période considérée
 
 Les données finales comportent les flux suivants :
 
-•
-
 1 flux de consommation d'espaces,
 
-•
-
 5 flux d'usage (habitat, activité, mixte, fer, route),
-
-•
 
 1 flux d'usage sur le non-affecté.
 
@@ -1196,15 +1036,9 @@ Ces flux sont présentés entre chaque bi-millésime.
 
 Lors de la livraison du produit, des données exogènes ont été ajoutées. Il s'agit à ce stade de données INSEE, à savoir :
 
-•
-
 Des données de localisation : EPCI, département, région, aire d'attraction des villes…
 
-•
-
 Caractéristiques de la commune : population, ménages et emplois.
-
-•
 
 Surface géométrique communale.
 
@@ -1365,15 +1199,9 @@ Sur la période 2011–2022, le traitement neutralise environ 300 ha de consomma
 
 La méthode de détection par comparaison de millésimes Fichiers Fonciers génère un grand nombre d'îlots de très faible surface. Ces micro-consommations posent plusieurs problèmes :
 
-•
-
 Elles correspondent fréquemment à des corrections fiscales ponctuelles ou à des parcelles situées dans le tissu urbain déjà constitué, sans lien avec une consommation d'espace au sens de la loi Climat et Résilience.
 
-•
-
 Elles ne sont pas détectées par l'OCS GE, dont l'Unité Minimale d'Interprétation (UMI) est fixée à 500 m² en zone construite et 2 500 m² hors zone construite.
-
-•
 
 Elles échappent au cadre légal de régulation (en deçà du seuil de déclaration préalable de travaux de 5 m² ou du seuil de permis de construire de 20 m²).
 
@@ -1406,11 +1234,7 @@ Le contrôle porte désormais sur les ensembles de consommations et non plus sur
 
 Le clustering regroupe les îlots géographiquement proches en clusters cohérents. Un cluster est signalé pour contrôle dès lors qu'il contient au moins un îlot dont la surface consommée dépasse le seuil de 5 ha. L'ensemble du cluster - y compris les îlots de surface inférieure au seuil - est alors soumis à la revue manuelle par photographies aériennes. Ce mécanisme remplit deux fonctions :
 
-•
-
 Détection des opérations fragmentées : une opération d'aménagement dont aucun îlot individuel ne dépasse 5 ha, mais dont la surface cumulée le franchit au sein d'un même cluster spatial, est désormais soumise à contrôle.
-
-•
 
 Cohérence du contrôle : l'examinateur dispose du contexte spatial complet de l'opération, et non d'un unique îlot isolé de son environnement parcellaire.
 
@@ -1523,11 +1347,7 @@ L'ensemble des parcelles constitue le plan cadastral.
 
 La parcelle est constituée :
 
-•
-
 D'une géométrie. Il s'agit ainsi du contour inscrit dans le plan cadastral. La majeure partie de ce plan cadastral est maintenant numérisée dans un produit nommé le PCI Vecteur. Toutes les parcelles ne sont cependant pas numérisées.
-
-•
 
 D'informations littérales, qui sont les caractéristiques fiscales de cette parcelle. Celles-ci
 
@@ -1535,40 +1355,24 @@ sont collectées dans la base de données dite « MAJIC » 18, servant au calcul
 
 ###### Enfin, une parcelle possède un identifiant, codé sur 14 caractères 19, composé :
 
-•
-
 du code INSEE de la commune sur les 5 premiers caractères,
-
-•
 
 dans le cas d'une fusion de commune, les 3 derniers chiffres du code INSEE de la commune absorbée,
 
 <!-- p. 50 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 48 / 131 -->
 
-•
-
 de la section cadastrale, généralement codée sur 2 lettres. Cependant, certaines sections peuvent comporter des chiffres (section « 0B » par exemple, ou sections cadastrales en Alsace-Moselle),
-
-•
 
 du numéro de la parcelle.
 
 Par exemple, la parcelle 59 001 000 AA 0022 :
 
-•
-
 appartient à la commune 59 001,
-
-•
 
 n'a pas fait l'objet d'une fusion de commune,
 
-•
-
 appartient à la section cadastrale AA,
-
-•
 
 et porte le numéro 0022.
 
@@ -1576,11 +1380,7 @@ et porte le numéro 0022.
 
 L'évolution d'une commune est globalement de deux ordres :
 
-•
-
 fusion (cas commun : en 2017, on compte ainsi 1283 communes de moins qu'en 2009),
-
-•
 
 rétablissement ou séparation (cas rare : on compte ainsi 6 procédures de dé-fusion entre 2009 et 2022).
 
@@ -1605,11 +1405,7 @@ Les remembrements et modifications fiscales sont une opération de restructurati
 
 Nous traiterons ainsi des deux bases de données :
 
-•
-
 Fichiers fonciers pour obtenir les informations sur les parcelles,
-
-•
 
 DFI pour traiter des évolutions de parcelles.
 
@@ -1636,23 +1432,13 @@ Le fichier contient donc, pour chaque département, l'historique des opérations
 
 Les DFI sont retraités par le Cerema, afin d'obtenir une base de données contenant les colonnes suivantes :
 
-•
-
 numéro de la transformation (appelé aussi identifiant de DFI),
-
-•
 
 parcelle mère,
 
-•
-
 parcelle fille,
 
-•
-
 date,
-
-•
 
 type de transformation.
 
@@ -1674,26 +1460,16 @@ Illustration 13 : Exemple de filiation
 
 Les DFI contiennent les transformations suivantes :
 
-•
-
 division de parcelle : une parcelle mère A se divise en plusieurs parcelles filles (relation 1→N),
-
-•
 
 réunion de parcelle : plusieurs parcelles mères se réunissent en une seule parcelle fille (relation N→1),
 
-•
-
 transfert : une parcelle devient une autre parcelle (relation 1→1),
-
-•
 
 extraction du domaine public : une parcelle est créée à partir du non-cadastré (relation 0→1),
 
 <!-- p. 53 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 51 / 131 -->
-
-•
 
 transfert vers le domaine public : une parcelle passe en non-cadastré. Elle « disparaît » donc de la base (relation 1→0).
 
@@ -1703,11 +1479,7 @@ Chaque transformation est exclusive des autres. En d'autres termes, si une parce
 
 Lorsque deux communes fusionnent, les numéros de parcelles de la commune absorbée modifient leurs 8 premiers caractères. Ainsi, si deux communes fusionnent le 1er juin 2013, on trouvera :
 
-•
-
 l'ancien numéro de la parcelle dans les Fichiers fonciers 2013 : ex. 59001000AA0025
-
-•
 
 le nouveau numéro dans les Fichiers fonciers 2014 : ex. 59002001AA0025.
 
@@ -1729,14 +1501,10 @@ Les données sont mises à jour annuellement. À la date d'écriture de ce rappo
 
 L'objectif du traitement est de réaliser l'appariement entre deux millésimes, c'est-à-dire :
 
-•
-
 De faire une liaison entre une ou plusieurs parcelles du millésime N0 avec une ou plusieurs parcelles du millésime N1.
 
 <!-- p. 54 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 52 / 131 -->
-
-•
 
 De faire l'agglomérat le plus petit possible entre les deux entités. Par exemple, si la parcelle A reste la parcelle A, il n'y a aucune raison de la réunir avec une autre parcelle.
 
@@ -1800,15 +1568,9 @@ On traite ensuite les évolutions simples de parcelles, c'est-à-dire les parcel
 
 Il faut ainsi vérifier :
 
-•
-
 si l'intégralité des parcelles mères est présente dans le millésime N0,
 
-•
-
 si l'intégralité des parcelles filles est présente dans le millésime N1,
-
-•
 
 si ces parcelles sont reliées par une seule et unique filiation.
 
@@ -1818,11 +1580,7 @@ si ces parcelles sont reliées par une seule et unique filiation.
 
 Par définition, le non cadastré ne peut être présent dans les parcelles. On classe ensuite les parcelles :
 
-•
-
 Dont on retrouve la parcelle mère dans le millésime N0 et dont une filiation indique qu'elle passe en non-cadastré cette année.
-
-•
 
 Ou dont on retrouve la parcelle fille dans le millésime N1 et dont une filiation indique qu'elle est issue du non-cadastré.
 
@@ -1908,15 +1666,9 @@ Dans notre cas précédent, nous ne retrouvons pas la parcelle « G » dans le m
 
 Dans le peu de parcelles restantes, on observe parfois le phénomène suivant. Une parcelle A est présente en 2011, absente en 2012, puis à nouveau présente, sous la même forme, en 2013. Ce phénomène peut se présenter sous diverses variantes :
 
-•
-
 Saut simple : une parcelle A est présente en 2011, absente en 2012 puis la parcelle A réapparaît en 2013.
 
-•
-
 Saut avec modification : selon les DFI, la parcelle A est censée se séparer en B et C. On retrouve A dans le millésime 2011, et B et C dans le millésime 2013. On ne retrouve cependant ni A, ni B, ni C dans le millésime 2012.
-
-•
 
 Saut partiel avec modification : Nous avons, dans le millésime 2011 la parcelle A, qui est censée se séparer en B et C. Nous retrouvons B en 2012. Cependant, il faut attendre 2013 pour retrouver C.
 
@@ -1939,11 +1691,7 @@ classDef ff fill:#6baed6,stroke:#3182bd,color:#000 classDef abs fill:#ffffff,str
 
 À ce stade, il reste plusieurs éléments :
 
-•
-
 des disparitions ou fusions de parcelles pour lesquelles on ne retrouve pas de filiation dans les DFI. Ces disparitions peuvent concerner tout type de modification.
-
-•
 
 ###### Des remembrements.
 
@@ -2092,11 +1840,7 @@ Les évolutions cadastrales représentent un défi important dans l'exploitation
 
 En parallèle de ce traitement, des champs thématiques présents dans les Fichiers fonciers pourront être inclus. En particulier, il est possible d'inclure des champs relatifs à la consommation des espaces naturels, agricoles et forestiers. Cette méthodologie a été notamment utilisée dans 2 études présentes sur le portail national de la consommation d'espaces :
 
-•
-
 L'étude de la densité des opérations d'aménagement 25.
-
-•
 
 L'étude de la contribution du logement social à la consommation d'espaces 26.
 
@@ -2181,11 +1925,7 @@ Tous les sommets sont colorés : l'algorithme s'arrête.
 
 Notre graphe a plusieurs propriétés :
 
-•
-
 Il est constitué de très nombreux graphes connexes. En d'autres termes, il est très éparpillé, et il résultera de cet algorithme un très grand nombre de composantes connexes.
-
-•
 
 Notre graphe est stocké dans une base de données relationnelles, qui rend plus difficile le parcours systématique en profondeur. En particulier, le parcours du graphe par récurrence s'avère plus complexe et moins rapide.
 
@@ -2245,15 +1985,9 @@ flowchart TD START(["Arc courant\n(sans couleur)"]) C1{"Sommets\ndéjà étiquet
 
 Ce rapport vise à établir, pour chaque parcelle cadastrale considérée comme urbanisée, l'usage de cette parcelle. En d'autres termes, l'objectif est de classer chaque parcelle dans une des catégories suivantes :
 
-•
-
 habitat,
 
-•
-
 activité,
-
-•
 
 mixte.
 
@@ -2284,13 +2018,9 @@ Cet enrichissement a été repris et adapté pour permettre le classement des pa
 
 En préalable de ce rapport, il est conseillé de lire les documents relatifs à ces deux travaux, à savoir :
 
-•
-
 Cerema Nord-Picardie, Perrine Rutkowski, Martin Bocquet, Qualification de l'usage des zones US 235 de l'OCS GE par les Fichiers fonciers – Étude exploratoire à l'échelle de la
 
 commune, février 2017 28
-
-•
 
 Cerema Nord-Picardie, Perrine Rutkowski, Martin Bocquet, Qualification de l'usage des zones US 235 de l'OCS GE par les Fichiers fonciers - Étude d'approfondissement à
 
@@ -2336,22 +2066,14 @@ l'échelle de la TUP 33, celle-ci n'étant pas présente dans les premiers mill�
 
 On assigne à chaque parcelle une typologie en fonction de l'usage déclaré des locaux qu'elle contient. La typologie peut prendre 4 valeurs :
 
-•
-
 ###### résidentiel,
-
-•
 
 ###### activité,
 
 <!-- p. 73 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 71 / 131 -->
 
-•
-
 mixte (parcelles contenant à la fois de l'activité et de l'habitat),
-
-•
 
 non affecté (parcelles urbanisées, mais ne contenant pas de local. L'objectif de cette méthode sera de minimiser le nombre de parcelles appartenant à cette catégorie).
 
@@ -2361,19 +2083,11 @@ Chaque parcelle aura une et une seule affectation.
 
 Pour chaque entité, on regarde le nombre de locaux à usage de logements ou d'activités. On distingue quatre cas :
 
-•
-
 L'entité ne contient que des locaux d'un seul type. Il s'agit du cas majoritaire : dans ce cas, il n'y a aucune ambiguïté pour assigner un usage.
-
-•
 
 L'entité possède des locaux à usage industriel.
 
-•
-
 ###### L'entité possède un commerce avec boutique.
-
-•
 
 ###### Les autres cas.
 
@@ -2383,27 +2097,15 @@ Pour chacun des cas, si un des usages (activité ou résidentiel) est largement 
 
 Pour rappel, le travail est réalisé sur la table des parcelles. On crée une nouvelle table, à l'échelle de la parcelle pour fournir, sur chaque entité :
 
-•
-
 le nombre de locaux à usage d'habitation 35,
-
-•
 
 le nombre de locaux à usage d'activité,
 
-•
-
 la surface corrigée des locaux d'activités : on ne compte dans celle-ci que les locaux dont la surface est supérieure à 20 m² : les locaux de moins de 20 m² sont supprimés ;
-
-•
 
 la surface corrigée des locaux d'habitation : on ne compte dans celle-ci que les locaux dont la surface est supérieure à 20 m² : les locaux de moins de 20 m² sont supprimés ;
 
-•
-
 la valeur locative 36 des locaux à usage d'habitation,
-
-•
 
 la valeur locative des locaux à usage d'activité.
 
@@ -2416,15 +2118,9 @@ Ces différentes informations permettront ainsi de bâtir les critères permetta
 
 Dans le décompte précédent, on exclut les locaux de type suivant :
 
-•
-
 chantiers,
 
-•
-
 transformateurs,
-
-•
 
 antennes téléphoniques 37.
 
@@ -2438,15 +2134,9 @@ En premier lieu, s'il y a uniquement des locaux résidentiels / d'activités, la
 
 S'il y a des parcelles avec des locaux résidentiels et d'activités, on distingue alors trois cas :
 
-•
-
 Cas 1 : il y a au moins un local à usage industriel 38,
 
-•
-
 Cas 2 : il y a au moins un commerce avec boutique,
-
-•
 
 Cas 3 : le reste.
 
@@ -2458,11 +2148,7 @@ Lors de cette étape, on calcule des scores permettant de déterminer si la parc
 
 Pour chaque parcelle, on détermine deux types de score :
 
-•
-
 Le score « normal » correspond à un faisceau d'indices permettant de savoir si la parcelle est plutôt à usage d'activités. Il s'agit de seuils relativement larges (ex : la surface d'habitation est supérieure à 4 fois la surface d'activités).
-
-•
 
 La prédominance permet de savoir si une variable est très présente par rapport aux autres. Il s'agit de seuils très discriminants (ex : la surface d'habitation est supérieure à 20 fois la surface d'activités).
 
@@ -2475,17 +2161,11 @@ Chaque parcelle aura ainsi un score entre 0 et 3 permettant de déterminer l'aff
 
 Pour chaque parcelle, on calcule les éléments suivants :
 
-•
-
 test de densité : la densité d'habitation de la parcelle est faible (c'est-à-dire inférieure à
 
 10 logements par ha) 39,
 
-•
-
 test de surface : la surface des locaux professionnels est prépondérante (la surface professionnelle représente plus de 80 % de la surface totale),
-
-•
 
 test de valeur locative : la valeur locative liée aux locaux professionnels est prépondérante (la valeur locative professionnelle représente plus de 80 % de la valeur locative totale).
 
@@ -2497,25 +2177,15 @@ Pour certains cas, les données présentées pour les activités économiques so
 
 La parcelle est ainsi classée en « prédominance forte de l'activité » si elle répond à au moins un des critères suivants :
 
-•
-
 test de densité : la densité d'habitat de la parcelle est très faible (c'est-à-dire inférieure à 1 logement par ha),
 
-•
-
 test de surface : la surface des locaux professionnels est fortement prépondérante (la surface professionnelle représente plus de 95 % de la surface totale),
-
-•
 
 test de valeur locative : la valeur locative liée aux locaux professionnels est fortement prépondérante (la surface professionnelle représente plus de 95 % de la surface totale).
 
 La parcelle est ainsi classée en « prédominance forte de l'habitat » si elle répond à au moins un des critères suivants :
 
-•
-
 test de surface : la surface des locaux résidentiels est fortement prépondérante (la surface professionnelle représente plus de 95 % de la surface totale),
-
-•
 
 test de valeur locative : la valeur locative liée aux locaux résidentiels est fortement prépondérante (la surface professionnelle représente plus de 95 % de la surface totale).
 
@@ -2538,15 +2208,9 @@ On présume donc que la parcelle est par nature à usage d'activités, sauf si d
 
 Le score normal est croisé avec le nombre de locaux d'habitation présents sur la parcelle :
 
-•
-
 si la parcelle ne possède qu'un seul local d'habitation, il s'agit en général d'une loge de gardien. Dans ce cas, la parcelle est classée en « activités »,
 
-•
-
 si la parcelle possède plus de 10 locaux d'habitation, on peut être sur une parcelle « mixte ». Dans ce cas, on ne classe en activités que si l'on est certain de la prédominance de l'activité (score maximal de 3). De plus, s'il y a beaucoup de logements, il se peut que l'usage soit résidentiel. Dans ce cas, on regarde s'il y a une forte prédominance de l'habitat. Si c'est le cas, la parcelle est classée en « habitat ». Il y a en effet la possibilité (minime) que des locaux soient considérés à tort comme industriels,
-
-•
 
 dans les cas intermédiaires (de 2 à 9 logements), il est nécessaire d'avoir une forte présomption de la prédominance d'activité (score de 2 ou plus) pour la classer en « activité ».
 
@@ -2571,11 +2235,7 @@ Pour les cas intermédiaires, on regarde si on a une prédominance forte de l'ac
 
 En d'autres termes :
 
-•
-
 on classe en « activités » s'il y a prédominance forte de l'activité ou si le score est égal à 3,
-
-•
 
 on classe en « mixte » sinon.
 
@@ -2590,11 +2250,7 @@ Le cas 3 correspond aux autres parcelles. Dans les faits, il s'agit souvent de p
 
 Il est donc nécessaire de tester 2 hypothèses :
 
-•
-
 la parcelle est essentiellement à usage d'activité, et le logement n'est qu'un cas isolé (loge de gardien, logement de fonction, etc.),
-
-•
 
 la parcelle est essentiellement à usage de logements, et le local d'activité n'est qu'un cas isolé (profession libérale dans un grand immeuble, présence d'un garage classé comme à usage professionnel au sein d'une résidence, etc.).
 
@@ -2633,14 +2289,10 @@ On considère ainsi toutes les parcelles publiques 41, qui croisent 42 un point 
 
 À ce stade, nous possédons donc une liste de parcelles. Au sein de celles-ci :
 
-•
-
 une partie bénéficie d'une affectation,
 
 <!-- p. 80 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 78 / 131 -->
-
-•
 
 une partie est encore classée en non-bâti.
 
@@ -2650,27 +2302,15 @@ L'objectif est donc d'arriver à affecter ces parcelles non-bâties mais urbanis
 
 Les parcelles urbanisées sans local peuvent regrouper plusieurs cas :
 
-•
-
 Jardins de propriétés - espaces associés aux logements,
-
-•
 
 ###### Routes, places et espaces communs - voiries et espaces publics,
 
-•
-
 Parcelles multi-bâtiment - le local est sur une parcelle et les autres apparaissent comme non bâties,
-
-•
 
 ###### Locaux publics ou agricoles isolés - cas relativement rare,
 
-•
-
 ###### Parcellaire en cours d'aménagement - pas encore totalement construit,
-
-•
 
 Grandes surfaces sans locaux par nature - pistes d'aéroport, carrières, champs photovoltaïques.
 
@@ -2699,19 +2339,13 @@ L'influence des typologies voisines du polygone « non affecté » est caractér
 
 Un polygone « non affecté » est affecté à l'aide d'un type voisin si (et seulement si) ces deux points sont vérifiés :
 
-•
-
 Le type voisin occupe plus de 65 % du contour du polygone « non affecté » touché par des polygones affectés.
 
 ###### ET
 
-•
-
 Le type voisin occupe plus de 20 % du contour total du polygone « non affecté »
 
 ###### OU
-
-•
 
 Le type voisin occupe plus de 20 m² du contour du polygone (40 m linéaires pour un buffer de 0,5 m).
 
@@ -2730,19 +2364,13 @@ On effectue donc une deuxième affectation pour la seule typologie « Mixte ». 
 
 Les critères à vérifier sont donc les deux suivants :
 
-•
-
 Le type voisin occupe entre 40 et 65 % du contour du polygone « non affecté » touché par des polygones affectés.
 
 ###### ET
 
-•
-
 Le type voisin occupe plus de 20 % du contour total du polygone « non affecté »
 
 ###### OU
-
-•
 
 Le type voisin occupe plus de 20 m du contour du polygone.
 
@@ -2784,15 +2412,9 @@ La première affectation (ci-dessus) était réalisée en prenant un buffer de 0
 
 Le traitement est à réaliser plusieurs fois, avec des buffers de :
 
-•
-
 ###### 10 m,
 
-•
-
 ###### 20 m,
-
-•
 
 ###### 50 m.
 
@@ -2824,11 +2446,7 @@ Identifiant parcellaire Surface totale Affectation Fiabilité
 
 Chaque parcelle se voit assigner un score de fiabilité, égal au buffer utilisé :
 
-•
-
 Les parcelles avec une fiabilité de « 0 » sont celles bénéficiant d'une affectation directe (étape 1).
-
-•
 
 Les autres nombres correspondent au buffer utilisé : une fiabilité de « 20 » (affectation en prenant des buffers de 20 m) est donc moindre qu'une affectation de « 0,5 » (utilisation d'un buffer de 0,5 m, soit une affectation à l'aide d'une parcelle adjacente).
 
@@ -2976,15 +2594,9 @@ Type de schéma possible (à gauche) et type de transfert rendu impossible par l
 
 Ces éléments étant posés, on calcule le système précédent en distinguant 3 cas :
 
-•
-
 si les trois deltas sont nuls, tous les flux seront nuls (cas trivial),
 
-•
-
 si un des deltas est égal à 0, on considère uniquement le flux entre les deux deltas non nuls,
-
-•
 
 si aucun des deltas est égal à 0, nous aurons deux deltas de signe positif, et l'un de signe
 
@@ -3025,11 +2637,7 @@ avec Σ deltas = consommation nette totale ≠ 0
 
 On réalise ici les mêmes postulats que pour Kaver, à savoir :
 
-•
-
 ###### deux flux contraires ne peuvent exister,
-
-•
 
 hypothèse de simplicité des flux : on minimise le nombre de flux, et on postule qu'un usage ne peut avoir que des flux du même signe (tous les flux sont entrants ou tous les flux sont sortants).
 
@@ -3037,11 +2645,7 @@ hypothèse de simplicité des flux : on minimise le nombre de flux, et on postul
 
 L'application des hypothèses supplémentaires de Kaver permet d'obtenir des solutions uniques dans les cas suivants :
 
-•
-
 Cas 1 : tous les deltas sont du même signe : dans ce cas, on ne retrouve que les deltas externes. Si Delta Act = 200, Delta Hab = 500 et Delta mix = 100, on aura donc uniquement des flux de création (3 flux externes). Il n'y a pas de flux internes (transferts entre catégories). Ce cas est de loin le plus répandu.
-
-•
 
 Cas 2 : un des deltas est positif, les deux autres sont négatifs, et le total est positif : Dans ce cas, l'apport de consommation d'espaces est assigné au delta positif. On applique ensuite Kaver pour déterminer les flux internes.
 
@@ -3056,15 +2660,9 @@ Cas 2 : un des deltas est positif, les deux autres sont négatifs, et le total e
 
 Les deux premiers cas peuvent se résoudre de manière non ambiguë avec les postulats de Kaver. Cependant, il existe un troisième cas pour lequel :
 
-•
-
 ###### deux deltas sont positifs,
 
-•
-
 ###### un delta est négatif,
-
-•
 
 ###### la somme des deltas est positive 46.
 
@@ -3083,21 +2681,13 @@ Pour ce cas, il existe plusieurs solutions pouvant répondre au problème, tout 
 
 Ce cas doit donc être traité à part. Dans ce cadre, il est souhaitable d'ajouter des contraintes. Plusieurs solutions peuvent exister :
 
-•
-
 il est possible de privilégier une catégorie parmi les autres : par exemple, on pourrait considérer qu'il serait souhaitable de maximiser le flux de mixte, puis le flux d'activité.
-
-•
 
 De la même manière, il serait possible de privilégier certains flux internes par rapport à d'autres.
 
 Cependant, pour des raisons thématiques, il n'y a aucune raison de privilégier une catégorie ou un flux par rapport à d'autres. Dans ce cadre, ces solutions ne seront pas mises en place. Il est donc souhaitable de mettre en place une solution symétrique, par exemple selon les flux suivants :
 
-•
-
 le flux interne est réparti équitablement entre les autres postes,
-
-•
 
 le flux externe est réparti équitablement entre les postes.
 
@@ -4176,11 +3766,7 @@ Lorsqu'un local présent sur un îlot consommé dispose d'une année de construc
 
 Ce traitement corrige deux biais symétriques fréquents :
 
-•
-
 les anticipations fiscales : déclaration d'un terrain comme urbanisé avant que la construction soit effective
-
-•
 
 les rattrapages fiscaux : déclaration tardive d'une construction déjà ancienne
 
@@ -4197,11 +3783,7 @@ Les consommations détectées sur des parcelles encore déclarées à la PAC en 
 
 ###### Règles appliquées :
 
-•
-
 îlot totalement recouvert par une déclaration RPG → exclusion temporaire, réintégration à la date de sortie du RPG
-
-•
 
 îlot partiellement recouvert → consommation maintenue (les deux usages peuvent coexister)
 
@@ -4236,21 +3818,13 @@ Le millésime 2011-2025 introduit la diffusion des données à l'échelle de l'�
 
 Elle comprend notamment :
 
-•
-
 les surfaces consommées par destination à l'îlot (en m²)
-
-•
 
 les quatre indicateurs de qualité ( qual_evolpar , qual_difnbat , qual_evol_idprocte ,
 
 qual_sitadel )
 
-•
-
 l'indice de confirmation synthétique ( indice_confirmation , normalisé entre 50 et 99%)
-
-•
 
 trois géométries complémentaires ( geompar , geomloc , geometry )
 
@@ -4262,26 +3836,16 @@ La série est étendue d'un pas de temps annuel : le flux 2024-2025 est désorma
 
 ### 5. Ce qui ne change pas
 
-•
-
 La méthode de base (algorithme Krainbow, Fichiers Fonciers) reste inchangée
 
 <!-- p. 132 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 130 / 131 -->
 
-•
-
 Les conventions de nommage des champs de flux ( naf{AA}art{AA+1} , art{AA}hab{AA+1} …) sont identiques
-
-•
 
 Les périodes préagrégées (2011-2021, 2011-2022, 2016-2022…) sont recalculées mais conservent les mêmes noms
 
-•
-
 La structure des fichiers (CSV, SHP, GeoParquet) est identique
-
-•
 
 Le COG de référence pour les communes, départements et régions reste le même (seul l'EPCI passe de 2024 à 2025)
 
@@ -4305,21 +3869,13 @@ Le COG de référence pour les communes, départements et régions reste le mêm
 
 ### 7. Recommandations pour les utilisateurs existants
 
-•
-
 Mettre à jour les jointures sur le champ EPCI : remplacer epci24 / epci24txt par epci25 / epci25txt
 
 <!-- p. 133 -->
 <!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 131 / 131 -->
 
-•
-
 Ne pas comparer directement les totaux du millésime 2011-2025 avec ceux du millésime 2011-2024 sur les années communes : des écarts sont attendus sur l'ensemble de la série du fait des retraitements rétroactifs
 
-•
-
 Prendre avec précaution les chiffres de la dernière année (2024-2025), structurellement sous-estimés, et attendre 2 à 3 millésimes pour leur stabilisation
-
-•
 
 Pour les bilans réglementaires (trajectoires ZAN, rapports triennaux) : utiliser les données du millésime courant (2011-2025), qui remplace intégralement le précédent et constitue la référence officielle

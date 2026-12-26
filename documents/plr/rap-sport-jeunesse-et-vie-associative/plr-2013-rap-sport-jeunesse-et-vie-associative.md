@@ -1013,9 +1013,9 @@ En 2013, le volume d’activité correspondant aux secteurs prioritaires est com
 
 - Les formations relatives à des secteurs en tension :
 
-• soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ;
+- soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ;
 
-• soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
+- soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
 
 - Les autres activités prioritaires : nouveaux diplômes de niveau III et II (DE/DES JEPS) ; formations biqualifiantes ; formations préparatoires à des diplômes délivrés par d’autres ministères ayant trait aux activités physiques et sportives (permis mer, secourisme, BNSSA…) ; formations préparatoires à la délivrance des diplômes fédéraux ; formations non diplômantes telles que la préparation aux sélections et aux examens du champ jeunesse et sport et le recyclage (remises à niveau des professionnels le plus souvent en lien avec la sécurité) ; préparations aux concours de la fonction publique ; stages inscrits aux plans national et régionaux de formation des personnels (PNF/PRF) ainsi que ceux à destination des cadres techniques ; formation initiale statutaire ; journées d'accueil ; regroupement de dirigeants, de cadres de direction, de cadres sportifs ou d’animateurs ; l’accompagnement des candidats à la validation des acquis de l’expérience.
 
@@ -1474,9 +1474,7 @@ Le montant contractuel initial de 2,8 M€ pour les CPER 2007-2013 concerne deux
 
 Saumur. Cette subvention a été intégralement versée à l’établissement dès 2010 ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). Les opérations de restructuration du CREPS ont été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013. Aussi, le fonds de concours a pu être rattaché au programme 219 pour un montant de 2,75 M€ (en AE). Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'Etat à fin 2013. Les travaux engagés se poursuivent en 2014. Ils permettront la livraison des hébergements au début de l'année 2015 et de l'unité de restauration soit fin 2015 soit début 2016.
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS ont été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013. Aussi, le fonds de concours a pu être rattaché au programme 219 pour un montant de 2,75 M€ (en AE). Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'Etat à fin 2013. Les travaux engagés se poursuivent en 2014. Ils permettront la livraison des hébergements au début de l'année 2015 et de l'unité de restauration soit fin 2015 soit début 2016.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->

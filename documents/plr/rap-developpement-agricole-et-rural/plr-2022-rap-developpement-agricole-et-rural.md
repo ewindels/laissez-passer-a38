@@ -661,11 +661,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 2 955 240 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -718,11 +714,11 @@ Les ressources disponibles en 2022 sur l’action 1 ont été de 63 447 619 €
 
 ##### Tous les programmes prévus ont pu être engagés en 2022 :
 
-· les programmes des chambres d’agriculture (38,60 M€) ;
+- les programmes des chambres d’agriculture (38,60 M€) ;
 
 - les programmes mis en œuvre par les ONVAR (7,72 M€) ;
 
-· le programme d’appui à la génétique animale (8 M€).
+- le programme d’appui à la génétique animale (8 M€).
 
 Les appels à projets ont été engagés à hauteur de :
 
@@ -1253,11 +1249,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 38 589 569 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

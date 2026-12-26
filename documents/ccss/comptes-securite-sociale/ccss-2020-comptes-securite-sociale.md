@@ -446,7 +446,7 @@ La commission des comptes du 16 juin 2020 avait affiché une prévision de défi
 
 Avec la révision des hypothèses économiques associées aux projets de lois financières pour 2021, dans le sens d’une récession légèrement moins forte et d’une contraction un peu moins marquée de la masse salariale soumise à cotisations, la prévision de déficit se réduirait de 7,3 Md€, passant de -52,0 Md€ à -44,7 Md€ en 2020. Cette amélioration relative de 7,3 Md€ se décompose en trois éléments principaux :
 
-➢ +4,5 Md€ de recettes principalement liées à la révision du cadrage macroéconomique :
+- +4,5 Md€ de recettes principalement liées à la révision du cadrage macroéconomique :
 
 -+3,4 Md€ dus à la contraction moins forte de la masse salariale (+2,5 Md€) avec des effets induits sur les allègements généraux de charges sociales (+0,9 Md€) ;
 
@@ -458,13 +458,9 @@ Avec la révision des hypothèses économiques associées aux projets de lois fi
 
 -+0,7 Md€ de réévaluation en hausse de la CSG remplacement (+0,2 Md€), des produits provenant des particuliers employeurs (+0,1 Md€) et d’un ajustement au bénéfice de l’ACOSS dans ses relations financières avec l’Unédic et l’Agirc-Arrco (0,4 Md€).
 
-➢ +5 Md€ de produit exceptionnel liée au versement par le FRR à la CNAV de la soulte des industries
+- +5 Md€ de produit exceptionnel liée au versement par le FRR à la CNAV de la soulte des industries électriques et gazières (IEG) dont il avait la gestion et qui sera comptabilisé en une fois sur l’exercice 2020, en vertu des dispositions de la loi du 7 août 2020 relative à la dette sociale et à l’autonomie.
 
-électriques et gazières (IEG) dont il avait la gestion et qui sera comptabilisé en une fois sur l’exercice 2020, en vertu des dispositions de la loi du 7 août 2020 relative à la dette sociale et à l’autonomie.
-
-➢ 2,2 Md€ de dépenses supplémentaires concernant pour l’essentiel les prestations couvertes par
-
-l’ONDAM (voir infra). Le coût de la revalorisation exceptionnelle de l’allocation de rentrée scolaire versée par la branche famille et l’évolution plus rapide des dépenses de la branche vieillesse seraient de facto compensés par une moindre charge de compensation démographique du régime général, en raison de la forte baisse de la masse salariale qui constitue l’un des principaux déterminants des calculs de la compensation.
+- 2,2 Md€ de dépenses supplémentaires concernant pour l’essentiel les prestations couvertes par l’ONDAM (voir infra). Le coût de la revalorisation exceptionnelle de l’allocation de rentrée scolaire versée par la branche famille et l’évolution plus rapide des dépenses de la branche vieillesse seraient de facto compensés par une moindre charge de compensation démographique du régime général, en raison de la forte baisse de la masse salariale qui constitue l’un des principaux déterminants des calculs de la compensation.
 
 #### Synthèse
 
@@ -667,29 +663,27 @@ Cette estimation retrace les mesures exceptionnelles décidées pour faire face 
 
 ###### Des mesures exceptionnelles d’un coût brut de 15 Md€
 
-➢ 4,8 Md€ de dotation supplémentaire à l’Agence nationale de santé publique (Santé publique France),
+- 4,8 Md€ de dotation supplémentaire à l’Agence nationale de santé publique (Santé publique France), soit +0,3 Md€ par rapport à l’estimation juin dernier. Elle couvre notamment des achats de masques, d’équipement de protection individuelle pour les professionnels de santé, de respirateurs et molécules utilisés en réanimation et de réactifs pour les tests PCR.
 
-soit +0,3 Md€ par rapport à l’estimation juin dernier. Elle couvre notamment des achats de masques, d’équipement de protection individuelle pour les professionnels de santé, de respirateurs et molécules utilisés en réanimation et de réactifs pour les tests PCR.
+- 5,5 Md€ pour le sous-objectif de soins de ville qui se décomposent de la façon suivante :
 
-➢ 5,5 Md€ pour le sous-objectif de soins de ville qui se décomposent de la façon suivante :
+- 2,0 Md€ d’indemnités journalières au titre des arrêts de travail. De nouvelles indemnités journalières ont été versées aux personnes dans l’incapacité de poursuivre leur activité professionnelle du fait du confinement. Le bénéfice d’indemnités d’arrêts de travail pendant la durée de la crise a également été étendu aux professionnels libéraux. Enfin, la période de carence au titre de la prise en charge financière des arrêts de travail (correspondant aux trois premiers jours d’arrêt dans le droit commun) a été supprimée ;
 
-• 2,0 Md€ d’indemnités journalières au titre des arrêts de travail. De nouvelles indemnités journalières ont été versées aux personnes dans l’incapacité de poursuivre leur activité professionnelle du fait du confinement. Le bénéfice d’indemnités d’arrêts de travail pendant la durée de la crise a également été étendu aux professionnels libéraux. Enfin, la période de carence au titre de la prise en charge financière des arrêts de travail (correspondant aux trois premiers jours d’arrêt dans le droit commun) a été supprimée ;
-
-• 2 Md€ au titre des tests et de surcoûts divers :
+- 2 Md€ au titre des tests et de surcoûts divers :
 
 - 1,5 Md€ pour les tests diagnostiques effectués dans les laboratoires de biologie médicale de ville. L’hypothèse retenue est le maintien de l’objectif fixé par le gouvernement d’un million de tests par semaine (chiffre atteint fin août) jusqu’à la fin de l’année, soit 850 000 tests/semaine en laboratoires de ville. Ces tests sont pris en charge à 100% ;
 
 - 0,5 Md€ d’autre surcoûts, dont 0,2 Md€ liés à l’exonération de ticket modérateur pour les téléconsultations et à la mise en place d’une consultation longue pour les personnes vulnérables, 0,2 Md€ pour les frais de distribution de masques dans les pharmacies et 0,1 Md€ au titre de l’annulation ou du report de plusieurs mesures d’économies ;
 
-• 1,4 Md€ d’aide financière au bénéfice des professionnels de santé, destinée à couvrir une partie de leurs charges fixes. Les médecins généralistes, infirmiers et sages-femmes ont bénéficié en outre d’une aide forfaitaire de 700 € au titre de la couverture des frais d’adaptation de leur activité. L’estimation du coût de ce dispositif pour l’assurance maladie repose sur des hypothèses qui restent à confirmer.
+- 1,4 Md€ d’aide financière au bénéfice des professionnels de santé, destinée à couvrir une partie de leurs charges fixes. Les médecins généralistes, infirmiers et sages-femmes ont bénéficié en outre d’une aide forfaitaire de 700 € au titre de la couverture des frais d’adaptation de leur activité. L’estimation du coût de ce dispositif pour l’assurance maladie repose sur des hypothèses qui restent à confirmer.
 
-➢ 4,7 Md€ de financements supplémentaires pour les établissements sanitaires, médico-sociaux et le fonds d’intervention régional :
+- 4,7 Md€ de financements supplémentaires pour les établissements sanitaires, médico-sociaux et le fonds d’intervention régional :
 
-• 1,8 Md€ pour assurer la couverture des charges exceptionnelles, dont 1,0 Md€ dans les établissements de santé et 0,7 Md€ dans les établissements médico-sociaux (achat de matériel, réorganisation des établissements, frais de logistique des personnels, recrutements) ;
+- 1,8 Md€ pour assurer la couverture des charges exceptionnelles, dont 1,0 Md€ dans les établissements de santé et 0,7 Md€ dans les établissements médico-sociaux (achat de matériel, réorganisation des établissements, frais de logistique des personnels, recrutements) ;
 
-• 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (1,6 Md€ dans le champ de l’ONDAM hospitalier, 0,8 Md€ pour ce qui relève de l’ONDAM médico-social). Ces mesures concernent la prime de 1500 € à l’hôpital et en EHPAD dans 40 départements, les primes de 1000 € en EHPAD et de 500 € à l’hôpital ailleurs et les majorations des heures supplémentaires de 50% ;
+- 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (1,6 Md€ dans le champ de l’ONDAM hospitalier, 0,8 Md€ pour ce qui relève de l’ONDAM médico-social). Ces mesures concernent la prime de 1500 € à l’hôpital et en EHPAD dans 40 départements, les primes de 1000 € en EHPAD et de 500 € à l’hôpital ailleurs et les majorations des heures supplémentaires de 50% ;
 
-• 0,5 Md€ pour diverses mesures, dont 0,3 Md€ pour la prise en charge de tests diagnostiques dans les établissements de santé, 0,1 Md€ d’annulation de la hausse du ticket modérateur pour les actes et consultations externes faisant suite à une prise en charge en urgence et 0,2 Md€ d’augmentation de la dotation l’assurance maladie au fonds d’intervention régional.
+- 0,5 Md€ pour diverses mesures, dont 0,3 Md€ pour la prise en charge de tests diagnostiques dans les établissements de santé, 0,1 Md€ d’annulation de la hausse du ticket modérateur pour les actes et consultations externes faisant suite à une prise en charge en urgence et 0,2 Md€ d’augmentation de la dotation l’assurance maladie au fonds d’intervention régional.
 
 #### Synthèse
 
@@ -701,19 +695,13 @@ soit +0,3 Md€ par rapport à l’estimation juin dernier. Elle couvre notammen
 
 ###### Une sous-exécution de 4,5 Md€ des soins de ville par rapport à l’objectif initial (hors surcoûts COVID)
 
-➢ 2,1 Md€ environ de moindres remboursements au titre des honoraires médicaux et dentaires. Avec
+- 2,1 Md€ environ de moindres remboursements au titre des honoraires médicaux et dentaires. Avec la forte baisse du volume d’activité pendant la période du confinement, les dépenses de médecine générale seraient en sous-exécution de 0,5 Md€, celle de spécialistes comme de dentistes serait encore plus marquée, respectivement -1,0 Md€ et -0,6 Md€. Les honoraires des sages-femmes seraient légèrement inférieurs à l’objectif initial ;
 
-la forte baisse du volume d’activité pendant la période du confinement, les dépenses de médecine générale seraient en sous-exécution de 0,5 Md€, celle de spécialistes comme de dentistes serait encore plus marquée, respectivement -1,0 Md€ et -0,6 Md€. Les honoraires des sages-femmes seraient légèrement inférieurs à l’objectif initial ;
+- 0,9 Md€ environ de diminution des remboursements d’honoraires des auxiliaires médicaux. Par exception, les remboursements de soins infirmiers seraient conformes à la LFSS pour 2020, le volume d’activité des infirmiers n’ayant pas connu de baisse significative pendant le confinement. A l’inverse, la plupart des cabinets de masseurs-kinésithérapeutes ont fermé pendant le confinement et ne semblent pas avoir retrouvé une activité normale à fin juillet, conduisant à de moindres remboursements de l’ordre de 0,8 Md€ par rapport à la prévision de loi de financement. De même, les versements aux orthophonistes seraient en sous-exécution de 0,2 Md€ ;
 
-➢ 0,9 Md€ environ de diminution des remboursements d’honoraires des auxiliaires médicaux. Par
+- 0,6 Md€ environ de moindres remboursements de transports, affectés par les effets du confinement en particulier sur l’activité hospitalière ;
 
-exception, les remboursements de soins infirmiers seraient conformes à la LFSS pour 2020, le volume d’activité des infirmiers n’ayant pas connu de baisse significative pendant le confinement. A l’inverse, la plupart des cabinets de masseurs-kinésithérapeutes ont fermé pendant le confinement et ne semblent pas avoir retrouvé une activité normale à fin juillet, conduisant à de moindres remboursements de l’ordre de 0,8 Md€ par rapport à la prévision de loi de financement. De même, les versements aux orthophonistes seraient en sous-exécution de 0,2 Md€ ;
-
-➢ 0,6 Md€ environ de moindres remboursements de transports, affectés par les effets du confinement
-
-en particulier sur l’activité hospitalière ;
-
-➢ 0,8 Md€ de moindres remboursements d’autres soins de ville, dont 0,3 Md€ de dispositifs médicaux,
+- 0,8 Md€ de moindres remboursements d’autres soins de ville, dont 0,3 Md€ de dispositifs médicaux,
 
 0,2 Md€ de médicaments, 0,1 Md€ de biologie médicale hors tests-PCR, 0,2 Md€ d’autres prestations comprenant notamment les cures thermales et les pédicures-podologues.
 
@@ -1353,7 +1341,7 @@ Tableau 18 ● Population couverte par les régimes de base en 2020
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● |
 | Assemblée Nationale | Députés et personnel de l'Aseemblée Nationale | ● |  | ● |
 | Sénat ** | Sénateurs et personnel du Sénat | ● |  | ● |
@@ -1370,8 +1358,8 @@ Tableau 18 ● Population couverte par les régimes de base en 2020
 | Préfecture du haut-Rhin |  |  |  | ● |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |
-| Sous total autres régimes spéciaux * | 16 régimes | 3 | 1 ● / 4 ○ | 12 |
-| Total régimes de base | 32 régimes | 12 ● / 4 ○ | 10 ● / 5 ○ | 26 |
+| Sous total autres régimes spéciaux * | 16 régimes | 3 | - 1<br>- / 4 ○ | 12 |
+| Total régimes de base | 32 régimes | - 12<br>- / 4 ○ | - 10<br>- / 5 ○ | 26 |
 <!-- /tableau -->
 
 Note de lecture : Les tableaux reposent sur la notion de branche, et non de risque. Il en résulte notamment que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes avant l’âge légal de départ à la retraite, et dans la branche vieillesse après. Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluses dans les comptes de la branche, la case est notée du symbole "○". Les risques couverts correspondent dans les tableaux à une case notée du symbole « ● », les risques non couverts à une case vide. Par exemple, les fonctionnaires civils de l’État sont assurés à la CNAM en maladie. Ils sont affiliés à un régime spécial en AT / MP et en vieillesse. * Cette catégorie comprend le personnel de la banque de France, les ouvriers civils des établissements militaires, les employés de l'industrie des tabacs et allumettes, les sapeurs-pompiers volontaires, le personnel des théâtres nationaux (Opéra de Paris, Comédie Française), les ministres des cultes d'Alsace-Moselle, les agents des chemins de fer d'Ethiopie et d'Outre-mer, le personnel du conseil général, de la mairie et de l'assistance publique de Paris ** Le régime parlementaire du Sénat, qui n’était plus traité dans les rapports de la CCSS depuis 1997, l’est de nouveau dans les rapports de la CCSS de septembre. Celui de l’Assemblée nationale l’est de nouveau depuis la CCSS de septembre 2018.
@@ -2948,13 +2936,13 @@ Avant mesures nouvelles des lois financières, les exonérations ciblées chuter
 
 Les analyses qui suivent détaillent les dispositifs par secteur, sur le champ des régimes de base (cf. tableau 3) :
 
-● Les mesures ciblant des publics particuliers ont baissé en 2019 (-0,9 Md€). Cette diminution s’explique par le basculement des mesures d’allègements spécifiques pour les contrats d’apprentissage, les contrats de professionnalisation et les contrats aidés du secteur privé dans le dispositif de la réduction générale, devenu plus favorable. En revanche, la généralisation de l’aide à la création ou à la reprise d'entreprise (ACRE), instaurée par la LFSS pour 2018, entraîne une forte augmentation de ces exonérations (+0,2 Md€). En 2020, la baisse de ces exonérations (-11,8%) serait tirée par la réforme de l’ACRE, entrée en vigueur le 1er janvier 2020, limitant l’exonération à un an pour tous les bénéficiaires et diminuant le taux d'exonération de cotisations sociales de 75% à 50%. Elle serait aussi portée par la baisse des contrats aidés sur le secteur public (-0,1 Md€) en raison de la baisse du nombre d’entrées dans le dispositif. Les entreprises qui recrutent dans le cadre du parcours emploi compétences (PEC), qui a remplacé les contrats d’accompagnement dans l’emploi (CUI-CAE), bénéficient d’un taux de prise en charge par l’Etat plus faible que précédemment, associé à des objectifs en accompagnement et formation plus élevés pour le bénéficiaire.
+- Les mesures ciblant des publics particuliers ont baissé en 2019 (-0,9 Md€). Cette diminution s’explique par le basculement des mesures d’allègements spécifiques pour les contrats d’apprentissage, les contrats de professionnalisation et les contrats aidés du secteur privé dans le dispositif de la réduction générale, devenu plus favorable. En revanche, la généralisation de l’aide à la création ou à la reprise d'entreprise (ACRE), instaurée par la LFSS pour 2018, entraîne une forte augmentation de ces exonérations (+0,2 Md€). En 2020, la baisse de ces exonérations (-11,8%) serait tirée par la réforme de l’ACRE, entrée en vigueur le 1er janvier 2020, limitant l’exonération à un an pour tous les bénéficiaires et diminuant le taux d'exonération de cotisations sociales de 75% à 50%. Elle serait aussi portée par la baisse des contrats aidés sur le secteur public (-0,1 Md€) en raison de la baisse du nombre d’entrées dans le dispositif. Les entreprises qui recrutent dans le cadre du parcours emploi compétences (PEC), qui a remplacé les contrats d’accompagnement dans l’emploi (CUI-CAE), bénéficient d’un taux de prise en charge par l’Etat plus faible que précédemment, associé à des objectifs en accompagnement et formation plus élevés pour le bénéficiaire.
 
 #### 1.6 • Les dispositifs d’exonération en faveur de l’emploi
 
-● Les exonérations orientées vers des secteurs économiques spécifiques ont fortement augmenté en 2019 (+1,5 Md€). Cette hausse est essentiellement due au rétablissement de l’exonération de cotisations salariales sur les heures supplémentaires (+1,7 Md€). Par ailleurs, l’alignement de plusieurs dispositifs d’exonération sur les allègements généraux a des effets contrastés : négatif sur les montants correspondants aux dispositifs à destination des associations intermédiaires et des ateliers et chantiers d'insertion (-186 M€) ou positif pour ce qui est des travailleurs occasionnels demandeurs d’emploi (+52 M€). En 2020 et 2021, les évolutions résulteraient principalement de la mise en place des exonérations exceptionnelles (cf. supra).
+- Les exonérations orientées vers des secteurs économiques spécifiques ont fortement augmenté en 2019 (+1,5 Md€). Cette hausse est essentiellement due au rétablissement de l’exonération de cotisations salariales sur les heures supplémentaires (+1,7 Md€). Par ailleurs, l’alignement de plusieurs dispositifs d’exonération sur les allègements généraux a des effets contrastés : négatif sur les montants correspondants aux dispositifs à destination des associations intermédiaires et des ateliers et chantiers d'insertion (-186 M€) ou positif pour ce qui est des travailleurs occasionnels demandeurs d’emploi (+52 M€). En 2020 et 2021, les évolutions résulteraient principalement de la mise en place des exonérations exceptionnelles (cf. supra).
 
-● Les exonérations en faveur de zones géographiques particulières ont diminué de 18 M€ en 2019. Les exonérations ZRR ont diminué de 18 M€, leur périmètre étant réduit par la diminution du taux maladie de 6 points. L’extinction progressive à compter de 2014 du dispositif applicable aux zones franches urbaines (ZFU) a entraîné une baisse de 14 M€ de ces exonérations. A l’inverse, l’élargissement de l’exonération en faveur des entreprises dans les DOM se traduit par une augmentation de 18 M€. En 2020, la baisse des exonérations zonées (-6,9%) serait tirée par le recul des exonérations outre-mer (-65 M€) en raison de la contraction des assiettes du secteur privé et des non-salariés.
+- Les exonérations en faveur de zones géographiques particulières ont diminué de 18 M€ en 2019. Les exonérations ZRR ont diminué de 18 M€, leur périmètre étant réduit par la diminution du taux maladie de 6 points. L’extinction progressive à compter de 2014 du dispositif applicable aux zones franches urbaines (ZFU) a entraîné une baisse de 14 M€ de ces exonérations. A l’inverse, l’élargissement de l’exonération en faveur des entreprises dans les DOM se traduit par une augmentation de 18 M€. En 2020, la baisse des exonérations zonées (-6,9%) serait tirée par le recul des exonérations outre-mer (-65 M€) en raison de la contraction des assiettes du secteur privé et des non-salariés.
 
 [^1]: 1 Les modalités d’application de l’ensemble des mesures d’exonération présentées ici sont détaillées dans l’annexe 5 au PLFSS. 2 Les aides au paiement ne sont pas retracées dans les comptes des branches, car elles font l’objet d’une compensation directe de l’Etat à l’Acoss, cette dernière notifiant ensuite aux quatre branches un montant de cotisations total, intégrant la compensation par l’Etat des aides au paiement. Elles sont comptabilisées ici parmi les dispositifs d’exonération en faveur de l’emploi, mais pas parmi les exonérations ciblées.
 
@@ -3368,35 +3356,35 @@ Encadré 2 ● Précisions méthodologiques sur les prévisions de l’ONDAM 202
 
 En ville, des surcoûts de l’ordre de 5,5 Md€ liés à la crise sanitaire qui se décomposent ainsi :
 
-• 2,0 Md€ d’indemnités journalières au titre des arrêts de travail (y compris ceux versés pour les malades). Le Gouvernement a mis en place des nouvelles indemnités journalières pour indemniser les personnes dans l’incapacité de poursuivre leur activité professionnelle du fait du confinement : parents d’enfants sans solution de garde (du fait des fermetures des crèches et des écoles) et personnes considérées particulièrement à risque face à la maladie (ou vivant avec ces personnes vulnérables). Il a également étendu aux professionnels libéraux le bénéfice d’indemnités d’arrêts de travail pendant la durée de la crise (avant la crise, parmi les travailleurs indépendants, seuls les artisans, commerçants et exploitants agricoles bénéficiaient d’indemnités journalières en cas d’arrêt de travail pour cause de maladie). Enfin la période de carence au titre de la prise en charge financière des arrêts de travail (correspondant aux trois premiers jours d’arrêt dans le droit commun) a été supprimée. Depuis 1er mai, les salariés parents d’enfants et les personnes vulnérables ne perçoivent plus d’indemnités journalières et relèvent en contrepartie de l’activité partielle (financée par l’Etat et l’assurance chômage) ;
+- 2,0 Md€ d’indemnités journalières au titre des arrêts de travail (y compris ceux versés pour les malades). Le Gouvernement a mis en place des nouvelles indemnités journalières pour indemniser les personnes dans l’incapacité de poursuivre leur activité professionnelle du fait du confinement : parents d’enfants sans solution de garde (du fait des fermetures des crèches et des écoles) et personnes considérées particulièrement à risque face à la maladie (ou vivant avec ces personnes vulnérables). Il a également étendu aux professionnels libéraux le bénéfice d’indemnités d’arrêts de travail pendant la durée de la crise (avant la crise, parmi les travailleurs indépendants, seuls les artisans, commerçants et exploitants agricoles bénéficiaient d’indemnités journalières en cas d’arrêt de travail pour cause de maladie). Enfin la période de carence au titre de la prise en charge financière des arrêts de travail (correspondant aux trois premiers jours d’arrêt dans le droit commun) a été supprimée. Depuis 1er mai, les salariés parents d’enfants et les personnes vulnérables ne perçoivent plus d’indemnités journalières et relèvent en contrepartie de l’activité partielle (financée par l’Etat et l’assurance chômage) ;
 
-• 1,5 Md€ pour les tests diagnostiques effectués dans les laboratoires de biologie médicale de ville. Le gouvernement a en effet fixé un objectif de 700 000 tests-PCR par semaine puis l’a augmenté à 1 million de tests par semaine dans le courant du mois d’août (ville + hôpital). Les tests réalisés en ville représentent environ 85% de l’ensemble des tests. Entre mars et fin août, environ 7 millions de tests PCR ont été réalisés en laboratoires de ville. L’hypothèse retenue ici est le maintien de l’objectif fixé par le gouvernement d’un million de tests par semaine (chiffre atteint fin août) jusqu’à la fin de l’année, soit 850 000 tests/semaine en laboratoires de ville. Ces tests ne nécessitent pas d’ordonnance depuis le 25 juillet et sont pris en charge à 100% par l’assurance maladie pour un tarif de 54 € par test auxquels s’ajoutent des forfaits de prélèvement et d’analyses pour environ 18 €/test.
+- 1,5 Md€ pour les tests diagnostiques effectués dans les laboratoires de biologie médicale de ville. Le gouvernement a en effet fixé un objectif de 700 000 tests-PCR par semaine puis l’a augmenté à 1 million de tests par semaine dans le courant du mois d’août (ville + hôpital). Les tests réalisés en ville représentent environ 85% de l’ensemble des tests. Entre mars et fin août, environ 7 millions de tests PCR ont été réalisés en laboratoires de ville. L’hypothèse retenue ici est le maintien de l’objectif fixé par le gouvernement d’un million de tests par semaine (chiffre atteint fin août) jusqu’à la fin de l’année, soit 850 000 tests/semaine en laboratoires de ville. Ces tests ne nécessitent pas d’ordonnance depuis le 25 juillet et sont pris en charge à 100% par l’assurance maladie pour un tarif de 54 € par test auxquels s’ajoutent des forfaits de prélèvement et d’analyses pour environ 18 €/test.
 
 <!-- p. 77 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2020 • 77 -->
 
-• 0,2 Md€ de surcoûts liés à l’exonération de ticket modérateur pour les téléconsultations et à la mise en place d’une consultation longue pour les personnes vulnérables. Les téléconsultations, particulièrement adaptées au confinement et à la distanciation sociale ont fortement augmenté dès le 16 mars et représentées jusqu’à 25% de l’ensemble des consultations médicales au cours de cette période. Par ailleurs, en réponse à l’éloignement de certains patients vulnérables du système de soins pendant le confinement, l’assurance maladie a mis en place une consultation longue, au tarif majoré (46 €) et prise en charge à 100%, pour les patients ALD et senior n’ayant pas vu leur médecin traitant pendant la période de confinement ;
+- 0,2 Md€ de surcoûts liés à l’exonération de ticket modérateur pour les téléconsultations et à la mise en place d’une consultation longue pour les personnes vulnérables. Les téléconsultations, particulièrement adaptées au confinement et à la distanciation sociale ont fortement augmenté dès le 16 mars et représentées jusqu’à 25% de l’ensemble des consultations médicales au cours de cette période. Par ailleurs, en réponse à l’éloignement de certains patients vulnérables du système de soins pendant le confinement, l’assurance maladie a mis en place une consultation longue, au tarif majoré (46 €) et prise en charge à 100%, pour les patients ALD et senior n’ayant pas vu leur médecin traitant pendant la période de confinement ;
 
-• 0,2 Md€ pour les frais de distribution de masques dans les pharmacies : Les pharmaciens d’officine distribuent depuis le début de la crise des masques aux professionnels de santé, en fonction des quantités et conditions prévues réglementairement. Dans le cadre du déconfinement, les masques sont également distribués par les pharmaciens aux malades atteint de la covid19, aux cas contacts et aux personnes vulnérables.
+- 0,2 Md€ pour les frais de distribution de masques dans les pharmacies : Les pharmaciens d’officine distribuent depuis le début de la crise des masques aux professionnels de santé, en fonction des quantités et conditions prévues réglementairement. Dans le cadre du déconfinement, les masques sont également distribués par les pharmaciens aux malades atteint de la covid19, aux cas contacts et aux personnes vulnérables.
 
-• 0,1 Md€ au titre de l’annulation ou du report de plusieurs mesures d’économies prévues dans la construction de l’ONDAM 2020, dont certaines baisses de prix de produits de santé et la hausse du ticket modérateur sur les nouveaux honoraires de dispensation des pharmaciens ;
+- 0,1 Md€ au titre de l’annulation ou du report de plusieurs mesures d’économies prévues dans la construction de l’ONDAM 2020, dont certaines baisses de prix de produits de santé et la hausse du ticket modérateur sur les nouveaux honoraires de dispensation des pharmaciens ;
 
-• environ 1,4 Md€ au titre de l’ aide financière au bénéfice des professionnels de santé, destinée à couvrir une partie de leurs charges fixes. Cette aide est fonction de la perte d’activité déclarée par chaque professionnel par rapport à 2019 et d’un taux moyen de charges fixes estimé par l’assurance maladie pour chaque profession. Cette aide n’est pas cumulable avec les montants versés au titre de l’activité partielle (puisque venant diminuer les charges fixes), ni avec les aides versées par le fonds de solidarité pour les travailleurs indépendants (auxquelles certains professionnels libéraux ont pu être éligibles). Les médecins généralistes, infirmiers et sages-femmes ont bénéficié en outre d’une aide forfaitaire de 700 € au titre de la couverture des frais d’adaptation de leur activité aux mesures de distanciation et d’achats de masques notamment. L’estimation du coût de ce dispositif pour l’assurance maladie est fragile car elle dépend à la fois du recours aux aides créées par ailleurs et déduites de l’aide de l’assurance maladie, de la perte d’activité des professionnels de santé ainsi que du taux de recours au dispositif. Les prévisions établies sur le fondement des acomptes déjà versés tablent sur un coût d’environ 1,4 Md€ sur l’année 2020.
+- environ 1,4 Md€ au titre de l’ aide financière au bénéfice des professionnels de santé, destinée à couvrir une partie de leurs charges fixes. Cette aide est fonction de la perte d’activité déclarée par chaque professionnel par rapport à 2019 et d’un taux moyen de charges fixes estimé par l’assurance maladie pour chaque profession. Cette aide n’est pas cumulable avec les montants versés au titre de l’activité partielle (puisque venant diminuer les charges fixes), ni avec les aides versées par le fonds de solidarité pour les travailleurs indépendants (auxquelles certains professionnels libéraux ont pu être éligibles). Les médecins généralistes, infirmiers et sages-femmes ont bénéficié en outre d’une aide forfaitaire de 700 € au titre de la couverture des frais d’adaptation de leur activité aux mesures de distanciation et d’achats de masques notamment. L’estimation du coût de ce dispositif pour l’assurance maladie est fragile car elle dépend à la fois du recours aux aides créées par ailleurs et déduites de l’aide de l’assurance maladie, de la perte d’activité des professionnels de santé ainsi que du taux de recours au dispositif. Les prévisions établies sur le fondement des acomptes déjà versés tablent sur un coût d’environ 1,4 Md€ sur l’année 2020.
 
 4,7 Md€ de financements supplémentaires pour les établissements sanitaires, médico-sociaux et le fonds d’intervention régional :
 
-• 1,8 Md€ de délégations complémentaires pour assurer la couverture des charges exceptionnelles dues à la crise sanitaire, essentiellement l’achat de matériel, la réorganisation des établissements, les frais de transport et de logement des personnels ainsi que les recrutements (1 Md€ pour les établissements de santé et 0,7 Md€ pour les établissements médico-sociaux) ;
+- 1,8 Md€ de délégations complémentaires pour assurer la couverture des charges exceptionnelles dues à la crise sanitaire, essentiellement l’achat de matériel, la réorganisation des établissements, les frais de transport et de logement des personnels ainsi que les recrutements (1 Md€ pour les établissements de santé et 0,7 Md€ pour les établissements médico-sociaux) ;
 
-• 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (en particulier dans les EHPAD). Les dépenses dans le champ de l’ONDAM hospitalier augmenteraient de 1,6 Md€ et de 0,8 Md€ dans l’ONDAM médico-social. Il s’agit essentiellement du versement d’une prime de 1500 € pour l’ensemble des personnels à l’hôpital et en EHPAD dans les 40 départements les plus exposés à l’épidémie. Dans les autres départements, les primes s’élèvent à 1000 € pour les personnels en EHPAD et à 500 € pour les salariés à l’hôpital. Durant toute la durée de l’état de crise sanitaire, les heures supplémentaires des personnels soignants médicaux et non médicaux sont également majorées de 50% ;
+- 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (en particulier dans les EHPAD). Les dépenses dans le champ de l’ONDAM hospitalier augmenteraient de 1,6 Md€ et de 0,8 Md€ dans l’ONDAM médico-social. Il s’agit essentiellement du versement d’une prime de 1500 € pour l’ensemble des personnels à l’hôpital et en EHPAD dans les 40 départements les plus exposés à l’épidémie. Dans les autres départements, les primes s’élèvent à 1000 € pour les personnels en EHPAD et à 500 € pour les salariés à l’hôpital. Durant toute la durée de l’état de crise sanitaire, les heures supplémentaires des personnels soignants médicaux et non médicaux sont également majorées de 50% ;
 
 #### 2.2 • L’ONDAM en 2019, 2020 et 2021
 
-• 0,3 Md€ pour la prise en charge de tests diagnostiques réalisés dans les établissements de santé, sur l’ensemble de l’année 2020. On estime que 2 millions de tests PCR ont été réalisés en laboratoires publics entre le 1er mars et fin août, et que le nombre de tests hebdomadaires sur les quatre derniers mois de l’année 2020 sera d’environ 150 000 tests (environ 15 % de l’ensemble des tests-PCR sont réalisés en laboratoires hospitaliers, sur un objectif de 1 million de tests hebdomadaires).
+- 0,3 Md€ pour la prise en charge de tests diagnostiques réalisés dans les établissements de santé, sur l’ensemble de l’année 2020. On estime que 2 millions de tests PCR ont été réalisés en laboratoires publics entre le 1er mars et fin août, et que le nombre de tests hebdomadaires sur les quatre derniers mois de l’année 2020 sera d’environ 150 000 tests (environ 15 % de l’ensemble des tests-PCR sont réalisés en laboratoires hospitaliers, sur un objectif de 1 million de tests hebdomadaires).
 
-• 0,1 Md€ de surcoût pour l’assurance maladie au titre de l’annulation de la hausse, prévue dans la construction initiale de l’ONDAM 2020, du ticket modérateur pour les actes et consultations externes faisant suite à une prise en charge en urgence ;
+- 0,1 Md€ de surcoût pour l’assurance maladie au titre de l’annulation de la hausse, prévue dans la construction initiale de l’ONDAM 2020, du ticket modérateur pour les actes et consultations externes faisant suite à une prise en charge en urgence ;
 
-• 0,2 Md€ d’augmentation de la dotation l’assurance maladie au fonds d’intervention régional. Il s’agit essentiellement de dépenses supplémentaires dans le cadre de la gestion locale de la crise sanitaire et du renforcement de la permanence des soins.
+- 0,2 Md€ d’augmentation de la dotation l’assurance maladie au fonds d’intervention régional. Il s’agit essentiellement de dépenses supplémentaires dans le cadre de la gestion locale de la crise sanitaire et du renforcement de la permanence des soins.
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Les dépenses -->
@@ -4010,7 +3998,7 @@ Enfin, certains régimes ont, a contrario, une structure démographique jeune. C
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2020 • 97 -->
 
 <!-- tableau id=p097-t054 pages=97 -->
-| Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues |
+| Tableau 3 ● Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues |
 | --- | --- | --- | --- | --- |
 |  | 2018 % | 2019 % | 2020 (p) % | 2021 (p) % |
 | Régime général |  |  |  |  |
@@ -4279,15 +4267,11 @@ L’évolution des dépenses de gestion au cours des exercices depuis 2013 refl�
 
 #### 2.7 • La gestion administrative
 
-• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-• un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+- un encadrement croissant des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019 et 2020 (en attendant l’aboutissement des négociations sur une nouvelle classification professionnelle des employés et cadres);
 
-taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018, 2019 et 2020 (en attendant l’aboutissement des négociations sur une nouvelle classification professionnelle des employés et cadres);
-
-###### • l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la
-
-réalisation des projets informatiques), qui ont diminué de 14,3% sur l’ancienne période conventionnelle. Cette diminution s’est prolongée en 2019 (-12% par rapport à 2017).
+- l’encadrement des autres dépenses de fonctionnement courant (à l’exception de celles concourant à la réalisation des projets informatiques), qui ont diminué de 14,3% sur l’ancienne période conventionnelle. Cette diminution s’est prolongée en 2019 (-12% par rapport à 2017).
 
 Le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l’efficience des organismes.
 
@@ -4361,37 +4345,23 @@ Note de lecture : les chiffres de la branche maladie intègrent les effectifs du
 
 Les conventions négociées entre l’État et les caisses nationales mobilisent à cet égard des leviers variés :
 
-###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
+- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d’éditique de la CNAM, de l’ACOSS et de la MSA, à partir de 2021, dans le cadre du projet CEREUS), au niveau local ou national voire en interbranches. La branche maladie a retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
-rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d’éditique de la CNAM, de l’ACOSS et de la MSA, à partir de 2021, dans le cadre du projet CEREUS), au niveau local ou national voire en interbranches. La branche maladie a retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
+- le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
 
-###### • le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d’échanges de données ;
 
-d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
-• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
-
-permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèces de la branche maladie) ou le développement d’échanges de données ;
-
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés,
-
-en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
-
-###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
-• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
+- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles d’étudiants puis la suppression depuis le 1er trimestre 2020, des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
 
-des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles d’étudiants puis la suppression depuis le 1er trimestre 2020, des délégations de gestion des organismes conventionnés de la sécurité sociale des travailleurs indépendants ;
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
 
-###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
-
-dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
-
-• la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de
-
-marchés nationaux gérés par l’UCANSS dans de très nombreux domaines (une vingtaine d’accords-cadres nationaux gérés par la centrale d’achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l’acheminement d’électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives est nouvellement mutualisée dans le cadre de marchés nationaux. Par ailleurs, des réflexions sont en cours sur les possibilités de proposer de nouveaux accords-cadres notamment dans les domaines de l’externalisation de certaines activités support et de la flotte automobile à faible émission de CO2. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d’éditique, un marché commun portant sur l’affranchissement porté par la CNAM sera conclu en 2021 de façon à en réduire le coût unitaire.
+- la rationalisation des achats constitue également un vecteur d’économies de gestion, avec l’extension de marchés nationaux gérés par l’UCANSS dans de très nombreux domaines (une vingtaine d’accords-cadres nationaux gérés par la centrale d’achats UCANSS qui concernent notamment les fournitures de bureau, les titres-restaurant, la fourniture et l’acheminement d’électricité et de gaz…), ce qui allège les procédures administratives et garantit des prix compétitifs. En 2019, la fourniture de carburant par cartes accréditives est nouvellement mutualisée dans le cadre de marchés nationaux. Par ailleurs, des réflexions sont en cours sur les possibilités de proposer de nouveaux accords-cadres notamment dans les domaines de l’externalisation de certaines activités support et de la flotte automobile à faible émission de CO2. Enfin, dans le cadre du projet CEREUS de mutualisation des capacités d’éditique, un marché commun portant sur l’affranchissement porté par la CNAM sera conclu en 2021 de façon à en réduire le coût unitaire.
 
 #### 2.7 • La gestion administrative
 
@@ -4997,7 +4967,7 @@ conduire à une diminution de la valeur de marché de certaines obligations dét
 La crise sanitaire et le confinement se sont traduits par une baisse significative de l’activité des travailleurs indépendants. Si le Gouvernement a mis en place un fonds de solidarité pour venir en aide aux travailleurs indépendants ainsi qu’un fonds spécifique à destination des professionnels de santé libéraux affectés par la crise, les instances gestionnaires des caisses de retraite des travailleurs indépendants et des professions libérales ont souhaité compléter ces dispositifs d’aide en finançant des aides exceptionnelles à destination des cotisants, à l’aide des réserves des régimes de retraite complémentaires ou d’invalidité-décès qu’elles gèrent. L’article 10 de la loi d’urgence du 17 juin 2020 (cf. encadré n° 2) a autorisé les caisses de retraite des travailleurs indépendants et libéraux à utiliser leurs réserves de façon dérogatoire et exceptionnelle en 2020 pour financer des mesures d’aide dans le cadre de la crise sanitaire.
 
 <!-- tableau id=p125-t353 pages=125 -->
-| Tableau 5 ● Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | Tableau 5 ● Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | Tableau 5 ● Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | Tableau 5 ● Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | Tableau 5 ● Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants |
+| Tableau 5 ● Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | - Tableau 5<br>- Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | - Tableau 5<br>- Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | - Tableau 5<br>- Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants | - Tableau 5<br>- Montants des mesures exceptionnelles de soutien en faveur des travailleurs indépendants |
 | --- | --- | --- | --- | --- |
 | Réserves des Exécuté Réserves Régimes Ensemble au 30 juin vieillesse Invalidité (M€) 2020 (M€) Décès (M€) (M€) |  |  |  |  |
 | RCI | 1 017 | - | 1 017 | 926 |
@@ -6431,7 +6401,7 @@ en millions d’euros
 | - sur cotisations | -569 |  | -701 |  | -1 644 |  | -707 |  |  |
 | \+ reprises sur provisions sur cotisations | 263 |  | 135 |  | 198 |  | 184 |  |  |
 | - dotations aux provisions sur cotisations | -101 |  | -71 |  | -1 046 |  | -95 |  |  |
-| - pertes sur créances irrécouvrables sur cotisations | -731 |  | -764 |  | -797 |  | -797 |  | 4.4 • Les comptes de la branche vieillesse |
+| - pertes sur créances irrécouvrables sur cotisations | -731 |  | -764 |  | -797 |  | -797 |  | - 4.4<br>- Les comptes de la branche vieillesse |
 | TRANSFERTS NETS | 29 026 | -2,0 | 28 936 | -0,3 | 34 512 | 19,3 | 29 113 | -15,6 |  |
 | Transferts entre régimes de base | 11 763 | 0,2 | 11 911 | 1,3 | 16 576 | 39,2 | 11 671 | -29,6 |  |
 | Transfert de compensation RG-Acoss | 0 | - | 117 | - | 100 | -13,9 | 52 | -48,0 |  |
@@ -10566,9 +10536,7 @@ Tableau 1 ● Le passage entre résultat en droits constatés et variation de tr
 
 - 46,0
 
-- 48,0
-
-(*) Hors reprise de dette par la CADES, hors versement au FRR et hors apurement de la dette par l'Etat. Source : Acoss.
+- 48,0 (*) Hors reprise de dette par la CADES, hors versement au FRR et hors apurement de la dette par l'Etat. Source : Acoss.
 
 [^1]: 1 En revanche sont exclus de cette analyse les effets de remboursements des prestations maladie (soins de ville ou hôpitaux), la variabilité des délais rendant difficile l’estimation de ces décalages.
 
@@ -11002,7 +10970,11 @@ en millions d’euros
 
 Source : DSS/CADES
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5 %. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Les lois relatives à la dette sociale et à l’autonomie de 2020 ont modifié les ressources affectées à la caisse. La fraction de toutes les assiettes de contribution sociale généralisée (CSG) – à l’exception de celle sur le produit des jeux – sera diminuée de 0,15 point (soit 0,45 à compter de 2024 contre 0,6 auparavant) et le versement annuel par le FRR a été réduit pour s’élever à 1,45 Md€ dès 2025. Au total, les ressources de la caisse, qui se sont élevées à 18,3 Md€ pour l’année 2019 sont constituées de :
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5 %. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Les lois relatives à la dette sociale et à l’autonomie de 2020 ont modifié les ressources affectées à la caisse. La fraction de toutes les assiettes de contribution sociale généralisée (CSG) – à l’exception de celle sur le produit des jeux – sera diminuée de 0,15 point (soit 0,45 à compter de 2024 contre 0,6 auparavant) et le versement annuel par le FRR a été réduit pour s’élever à 1,45 Md€ dès 2025. Au total, les ressources de la caisse, qui se sont élevées à 18,3 Md€ pour l’année 2019 sont constituées de :
 
 - 7,6 Md€ de CRDS ;
 
@@ -11143,9 +11115,9 @@ Les actifs du portefeuille se répartissaient, au 31 décembre 2019, à hauteur 
 
 Cette performance résulte de la dissipation des deux risques qui étaient apparus au dernier trimestre 2018 :
 
-▪ le positionnement assez restrictif des banques centrales, qui avait poussé les taux d’intérêt à des niveaux assez élevés (à plus de 3% pour les taux à 10 ans américains) ;
+- le positionnement assez restrictif des banques centrales, qui avait poussé les taux d’intérêt à des niveaux assez élevés (à plus de 3% pour les taux à 10 ans américains) ;
 
-▪ la crainte de l’attitude protectionniste des Etats-Unis vis-à-vis de la Chine, de l’Europe et du Japon.
+- la crainte de l’attitude protectionniste des Etats-Unis vis-à-vis de la Chine, de l’Europe et du Japon.
 
 Dès janvier 2019, les banques centrales (la Fed en particulier) sont devenues plus neutres et leurs discours se sont montrés accommodants à la fin du 1er semestre. Par ailleurs, en fin d’année, les Etats-Unis et la Chine ont signé un accord commercial qui a mis fin à l’augmentation des droits de douane.
 
@@ -11181,7 +11153,7 @@ Source : FRR
 <!-- pied-page: 270 • Les Comptes de la Sécurité Sociale - septembre 2020 -->
 
 <!-- tableau id=p270-t054 pages=270 -->
-| Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › (en millions d’euros) | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2016 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2016 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2017 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2017 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2018 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2018 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2019 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2019 | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2020(p) | Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 › 2020(p) |
+| Tableau 2 ● Comptes définitifs 2016-2019 et prévisionnels 2020 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › (en millions d’euros) | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2016 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2016 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2017 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2017 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2018 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2018 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2019 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2019 | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2020(p) | - Tableau 2<br>- Comptes définitifs 2016-2019 et prévisionnels 2020 › 2020(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PRODUITS NETS |  | 3445 |  | 4026 |  | 3083 |  | 3231 |  | 3218 |
 |  | Abondements |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
@@ -12019,7 +11991,10 @@ Source : DSS/SDEPF/6A
 
 ### 8.5 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 - Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base (cf. tableau 8 pour une description par régime). Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent : ● la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ; ● la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
+Encadré 1 - Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base (cf. tableau 8 pour une description par régime). Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent :
+
+- la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ;
+- la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
 
 ###### Tableau 1 ● Données générales – Régimes d’assurance vieillesse complémentaire obligatoire (RCO)
 

@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -606,7 +609,7 @@ S’agissant du secteur ferroviaire, l’année 2018 a été marquée par l’ad
 
 - la remise à plat du cadre social et l’arrêt du recrutement au statut :pour mettre en place progressivement un cadre social équitable entre les différents opérateurs, la date de l’arrêt du recrutement au statut est fixée, par la loi, au 1er janvier 2020. Cette mesure s’accompagne de la négociation, d’ici fin 2019 d’une convention collective de branche afin de doter le secteur ferroviaire d’un cadre social commun ;
 
-### • l’objectif d’une trajectoire économique soutenable : la loi encadre la détermination des redevances d’infrastructure, afin d’assurer à SNCF Réseau un niveau de recettes qui couvre ses coûts tout en favorisant le
+- l’objectif d’une trajectoire économique soutenable : la loi encadre la détermination des redevances d’infrastructure, afin d’assurer à SNCF Réseau un niveau de recettes qui couvre ses coûts tout en favorisant le
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Infrastructures et services de transports Programme n° 203 25 -->
@@ -1394,11 +1397,11 @@ Le ministère de l’écologie, de l’énergie, du développement durable et de
 
 Outre le programme fonctionnel, et en cohérence avec la procédure « haute qualité environnementale » retenue, les objectifs principaux de performance assignés au partenaire privé retenus dans le cadre du projet sont les suivants :
 
-· gestion de l’énergie : les bâtiments sont éligibles au label BBC (bâtiment basse consommation) ;
+- gestion de l’énergie : les bâtiments sont éligibles au label BBC (bâtiment basse consommation) ;
 
-· entretien et maintenance des ouvrages et équipements afin d’assurer un niveau de service constant, notamment en matière  environnementale ;
+- entretien et maintenance des ouvrages et équipements afin d’assurer un niveau de service constant, notamment en matière environnementale ;
 
-· pérennité des ouvrages afin d’assurer à l’État un investissement durable.
+- pérennité des ouvrages afin d’assurer à l’État un investissement durable.
 
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
@@ -4631,7 +4634,7 @@ L’évaluation de l’état écologique des masses d’eau est effectuée deux 
 
 La gestion intégrée de la ressource en eau est organisée en premier lieu par l'intervention des opérateurs du programme (les agences de l’eau en métropole, les offices de l’eau en outre-mer ainsi que l’agence française pour la biodiversité – AFB). Les agences et les offices de l'eau :
 
-– assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur », – procèdent à la collecte et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – aident les collectivités territoriales à appliquer la directive « eaux résiduaires urbaines » (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'AFB développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
+- assurent la perception de redevances pour le financement de projets selon les principes de « pollueur payeur », – procèdent à la collecte et à la mise à disposition de certaines données, – participent à la planification en liaison avec les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) compétentes sur les bassins hydrographiques, – aident les collectivités territoriales à appliquer la directive « eaux résiduaires urbaines » (DERU), notamment pour le maintien du niveau d’efficacité des systèmes d’assainissement pour le temps sec et l’amélioration des performances en matière de gestion et de traitement des eaux collectées par temps de pluie pour les années à venir. L'AFB développe les savoirs sur l’eau et les milieux aquatiques (orientation des programmes de recherche), informe sur l'état des ressources, des milieux aquatiques et leurs usages, acquiert des données de terrain et assure des missions de contrôle des usages de l'eau en collaborant avec les services de l’État en département.
 
 Pour maintenir ou restaurer le bon état des eaux et atteindre les objectifs des directives sectorielles (ex: nitrates), une police de l’environnement avec des prérogatives adaptées et des compétences techniques reconnues est nécessaire.
 
@@ -5318,7 +5321,7 @@ La politique des sites bénéficiera en 2018 d’une dotation de 3,41 M€ (AE=C
 
 La politique des sites résulte d’une législation mise en place par la loi du 21 avril 1906 organisant la protection des sites et monuments naturels de caractère artistique et confortée par la loi du 2 mai 1930 relative à la protection des monuments naturels et des sites (articles L. 341-1 à 22 du code de l’environnement). Cette politique des sites d’exception comprend plusieurs phases : la préservation avec l’inscription ou le classement, puis la valorisation et la gestion du site au niveau national ou international avec respectivement les « Opérations grands sites » (OGS) ou l’inscription sur la liste du patrimoine mondial.
 
-● La préservation :
+- La préservation :
 
 Le classement a vocation à assurer une protection pérenne des parties naturelles d’un site. Sur le modèle de la législation relative aux monuments historiques, la législation sur la protection des sites comporte un niveau de protection complémentaire au classement : l’inscription. Celle-ci permet de surveiller l’évolution des ensembles bâtis constitués inclus dans les limites du site. Le site inscrit fait l’objet d’une surveillance plus légère, sous forme d’un avis de l’architecte des bâtiments de France sur les travaux qui y sont entrepris.
 
@@ -5329,7 +5332,7 @@ La législation en vigueur permis de reconnaître 2 867 sites classés au 27 ao�
 <!-- p. 164 -->
 <!-- entete-page: 164 Paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-● La valorisation et la gestion :
+- La valorisation et la gestion :
 
 Les sites protégés, qui constituent les plus beaux fleurons du patrimoine paysager de la France, sont souvent les plus visités. Ils sont aussi le siège d’activités traditionnelles agricoles, pastorales, forestières, conchylicoles, ou de loisirs. Pour conserver les valeurs qui assurent leur attractivité et qui sont la source du développement local, ils doivent faire l’objet d’une mise en valeur patrimoniale et d’une gestion irréprochable. Dans le cadre de la politique d’inscription et de gestion des biens inscrits sur la liste du Patrimoine mondial de l'UNESCO, des études contribuant à la définition du bien ou à la clarification des actions à mener en matière de gestion peuvent être nécessaires. Une enveloppe de 1,74 M€ (AE=CP) est consacrée à ces actions.
 
@@ -7942,7 +7945,8 @@ Ces orientations sont décrites dans le schéma directeur de la recherche et des
 
 Dépenses de fonctionnement : Ces crédits sont consacrés au développement des usages de l’information géographique, notamment dans le cadre de la mise en œuvre des exigences de la directive européenne INSPIRE pour laquelle un pré-contentieux a été ouvert fin 2015 par la Commission européenne contre la France. Les dépenses correspondent à la poursuite ou à la mise en œuvre de diverses actions :
 
-– le fonctionnement du Géocatalogue, mis en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment le fonctionnement, la maintenance corrective et évolutive du Géocatalogue ainsi que l’assistance aux utilisateurs qui font l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 278 000 € en AE et en CP ; – l’animation du projet national Prodige de plate-formes régionales de partage et de mutualisation de l’information géographique, permettant ainsi de respecter les exigences de la directive Inspire. Cette action concerne notamment la maintenance corrective et évolutive de l’outil Prodige. Elle nécessite un financement de 164 000 € en AE et en CP en 2019.
+- le fonctionnement du Géocatalogue, mis en œuvre par le Bureau de recherches géologiques et minières (BRGM), permettant de cataloguer les métadonnées et donc de rechercher les informations géographiques sur Internet grâce à un moteur de recherche, conformément aux obligations de la directive européenne Inspire. Cette action concerne notamment le fonctionnement, la maintenance corrective et évolutive du Géocatalogue ainsi que l’assistance aux utilisateurs qui font l’objet d’une convention entre le ministère et le BRGM, par laquelle le ministère s’engage à financer la prestation réalisée par le BRGM à hauteur de 278 000 € en AE et en CP ;
+- l’animation du projet national Prodige de plate-formes régionales de partage et de mutualisation de l’information géographique, permettant ainsi de respecter les exigences de la directive Inspire. Cette action concerne notamment la maintenance corrective et évolutive de l’outil Prodige. Elle nécessite un financement de 164 000 € en AE et en CP en 2019.
 
 #### Dépenses d’intervention :
 
@@ -8298,7 +8302,7 @@ La prévision 2019 des emplois sous plafond de Météo-France tient compte d’u
 
 L’IGN est un établissement public de l’État à caractère administratif, placé sous la tutelle des ministres chargés respectivement du développement durable et des forêts. Son cadre juridique et économique est actuellement fixé par le décret n°2011-1371 du 27 octobre 2011 modifié. Sa vocation est de décrire, d’un point de vue géométrique et physique, la surface du territoire national et l’occupation de son sol, d’élaborer et de mettre à jour l’inventaire permanent des ressources forestières nationales, d’archiver et de diffuser les informations correspondantes, de mener des activités de formation, de recherche et de développement dans ses domaines de compétence. Sur demande du ministère chargé de la défense, l'institut contribue également à la préparation, au développement et à la mise en œuvre de l'infrastructure de données géographiques nécessaires aux missions des armées et aux programmes d’armement. Il apporte un soutien à la définition, à la mise en œuvre et à l’évaluation des politiques publiques dans différents secteurs liés au territoire : aménagement, urbanisme, développement durable et protection de l’environnement, défense et sécurité nationale, prévention des risques, agriculture, foresterie, énergie, transports, éducation, santé, loisirs, tourisme, culture… Il contribue directement au développement de la politique d’information géographique et de la politique forestière en France et au niveau international. A l’heure de la révolution numérique, la puissance publique doit être en mesure de préserver les conditions d’exercice de sa souveraineté, au sens de sa capacité à agir de manière indépendante et à exercer son autorité. La donnée géographique symbolise les mutations en cours dans la société numérique et le risque de « disruption » de la puissance publique par des acteurs internationaux, tels que les majors de l'Internet qui maîtrisent et exploitent d’immenses quantités de données. Il est donc plus que jamais essentiel que la puissance publique conserve la maîtrise des données géographiques qui fondent ses décisions. Dans le cadre du mandat « Action publique 2022 » que le ministre d’État, ministre de la transition écologique et solidaire a confié en décembre 2017 au directeur général de l’IGN, ce dernier a proposé les orientations principales d’un projet d’établissement permettant de répondre à ces nouveaux défis. Le projet présenté centre ainsi les missions de l’institut pour :
 
-·         devenir l’opérateur interministériel unique en matière de données géographiques souveraines ·         devenir une pièce maîtresse de l’Etat-plateforme pour l’information géographique ·         accompagner l’avance technologique de la puissance publique dans son domaine
+- devenir l’opérateur interministériel unique en matière de données géographiques souveraines · devenir une pièce maîtresse de l’Etat-plateforme pour l’information géographique · accompagner l’avance technologique de la puissance publique dans son domaine
 
 <!-- p. 252 -->
 <!-- entete-page: 252 Expertise, information géographique et météorologie Programme n° 159 OPÉRATEURS PLF 2019 -->
@@ -9593,7 +9597,7 @@ De manière plus spécifique, l’action vise également à réduire les risques
 
 - perturbateurs endocriniens (1 M€) : il s’agira de poursuivre la mise en œuvre de la stratégie nationale sur les perturbateurs endocriniens et du plan d’action prévu par le ministre le 4 juillet 2017. Des crédits sont prévus pour les actions suivantes :
 
-✔ le renforcement des actions de recherche sur les perturbateurs endocriniens, notamment menées par l’Anses, ✔ la mise en place d’une campagne de communication et d’un site Internet d’information du grand public, menés par l’agence Santé publique France.
+- le renforcement des actions de recherche sur les perturbateurs endocriniens, notamment menées par l’Anses, ✔ la mise en place d’une campagne de communication et d’un site Internet d’information du grand public, menés par l’agence Santé publique France.
 
 <!-- p. 286 -->
 <!-- entete-page: 286 Prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
@@ -11067,7 +11071,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 1 « prévention des risques technologiques et des pollutions » :
 
-– « Installations classées » et « risques chroniques » :
+- « Installations classées » et « risques chroniques » :
 
 - surveillance et métrologie des polluants dans les environnements ouverts et intérieurs, y compris sur les matériaux de taille nanométrique ; modélisation des expositions dues aux transferts environnementaux [Mo-dul'ERS] ; prévision d’épisodes de pollution de l’air (Prev’air) ; biodisponibilité pour l’homme et biomonitoring des espèces ; amélioration des outils et procédures d’analyse et de détection des polluants ; interopérabilité des données spatialisées (INS : Inventaire National Spatialisé), des émissions de polluants industriels (ICPE) et autres (naturels et anthropiques) ; inégalités environnementales et plans nationaux santé-environnement (PNSE) successifs, expérimentations pilotes, notamment pour la mise en œuvre des directives ;
 
@@ -11077,7 +11081,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - cellule d’aide aux situations d’urgence (CASU) ; poursuite de l’adaptation et de la mise en œuvre de la poli-tique de prévention des risques technologiques : amélioration de l’appui à la gestion de situations acciden-telles locales.
 
-– « Sécurité industrielle » :
+- « Sécurité industrielle » :
 
 - études pour adapter la réglementation de l'hygiène et de la sécurité au travail dans les industries extrac-tives ; analyse et gestion des risques liés à la présence d'anciennes exploitations minières ; risque profession-nel sur les poussières de carrières ; études de sécurité industrielle sur les stockages souterrains (hydrocar-bures, CO2, déchets) en phase d'exploitation et après abandon, veille technologique sur les risques liés aux hydrocarbures non conventionnels,
 
@@ -11085,7 +11089,7 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 - accompagnement des technologies émergentes de stockage de l’énergie tant à des fins de mobilité (batte-ries et piles à combustible pour véhicules) que stationnaire (super-capacités, stockage souterrain d’air compri - mé ou d’hydrogène, STEP…) et tout au long du cycle de vie, y compris recyclage.
 
-– « substances et produits chimiques »  :
+- « substances et produits chimiques » :
 
 - appui scientifique et technique à la détection et à la gestion des risques émergents (perturbateurs endocri-niens, radiofréquences, nanotechnologies…) ; appui à la reconnaissance de méthodes permettant de caracté-riser ces risques émergents tant en termes chroniques qu’accidentels ; appui à la validation de méthodes al-ternatives en expérimentation animale ;
 
@@ -11096,11 +11100,11 @@ L’accompagnement de l’innovation technologique (nanomatériaux, nouvelles te
 
 ### Action 10 « prévention des risques naturels et hydrauliques » :
 
-– « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui à la mise en œuvre des suites du récent Plan National Cavités au travers notamment de l’appui au lancement des PAPRICA (Plans d’action pour la prévention du risque cavités) ;
+- « travaux de prévention des risques naturels » : travaux d’évaluation et de maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol (mouvements de terrain, gaz, eau) ; appui à la mise en œuvre des suites du récent Plan National Cavités au travers notamment de l’appui au lancement des PAPRICA (Plans d’action pour la prévention du risque cavités) ;
 
 - appui technique au service technique de l’énergie électrique, des grands barrages et de l’hydraulique (ou-vrages hydrauliques, conduites forcées…) ;
 
-– appui technique au service central d'hydrométéorologie et d’appui à la prévention des inondations (SCHAPI).
+- appui technique au service central d'hydrométéorologie et d’appui à la prévention des inondations (SCHAPI).
 
 ### P 174 « ÉNERGIE ET APRÈS-MINES »
 
@@ -11112,15 +11116,15 @@ L’INERIS assure la coordination de ce laboratoire auquel collaborent égalemen
 
 Le contrat d’objectifs 2016-2020 de l’INERIS décline l’activité de recherche suivant les cinq objectifs suivants :
 
-– viser l’excellence et la pertinence de la recherche appliquée ;
+- viser l’excellence et la pertinence de la recherche appliquée ;
 
-– développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
+- développer les connaissances sur la sécurité, l’impact et l’efficacité environnementale des innovations technologiques nécessaires à la transition énergétique et au développement de l’économie circulaire ;
 
-– sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
+- sécuriser l’innovation en enrichissant, dès les premiers signaux, les connaissances sur les questions émergentes ;
 
-– analyser et spatialiser les expositions et les risques pour aider à la décision à l’échelle d’un site industriel ou d’un territoire ;
+- analyser et spatialiser les expositions et les risques pour aider à la décision à l’échelle d’un site industriel ou d’un territoire ;
 
-– développer les connaissances sur les propriétés et le comportement des substances et produits dans les organismes et les milieux.
+- développer les connaissances sur les propriétés et le comportement des substances et produits dans les organismes et les milieux.
 
 ### FINANCEMENT DE L’ÉTAT
 
@@ -12095,7 +12099,11 @@ Ses priorités stratégiques sont pour l’essentiel transverses à l’organisa
 
 La première priorité stratégique – conduire la transformation de l’agence – est à la fois un préalable et un accompagnement pour la réussite des 5 autres :
 
-·         placer l’environnement et le dialogue avec la société au cœur de notre action ; ·         réussir collectivement Cigéo, projet de centre de stockage profond des déchets radioactifs ; ·         confirmer l’excellence industrielle de l’Andra et contribuer à celle de la filière ; ·         développer, capitaliser et transmettre les connaissances ; ·         asseoir le modèle d’une agence publique faisant référence et autorité, pour une gestion des déchets sûre et proportionnée aux enjeux.
+- placer l’environnement et le dialogue avec la société au cœur de notre action ;
+- réussir collectivement Cigéo, projet de centre de stockage profond des déchets radioactifs ;
+- confirmer l’excellence industrielle de l’Andra et contribuer à celle de la filière ;
+- développer, capitaliser et transmettre les connaissances ;
+- asseoir le modèle d’une agence publique faisant référence et autorité, pour une gestion des déchets sûre et proportionnée aux enjeux.
 
 <!-- p. 360 -->
 <!-- entete-page: 360 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLF 2019 -->

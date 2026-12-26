@@ -4295,8 +4295,6 @@ Le programme 147 vise principalement, à travers le dispositif des contrats de v
 
 - à favoriser la pleine intégration des quartiers dans leur unité urbaine.
 
-•
-
 #### ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTES (REPRENANT LES ACTIONS CONCOURANT A LA POLITIQUE TRANSVERSALE)
 
 Le programme 147 mobilise des moyens conséquents en faveur de la jeunesse des quartiers prioritaires, structurés autour de plusieurs dispositifs portés par les contrats de ville. Ceux-ci placent la jeunesse au cœur de leurs priorités en soutenant la scolarité (12 M€ en 2025), à travers des programmes ciblés d’accompagnement scolaire tels que les cordées de la réussite (3 M€), la lutte contre le décrochage scolaire (3 M€) ou encore l’aide aux stages et le développement de la découverte professionnelle au collège (0,8 M€). À ces crédits s’ajoutent les moyens dédiés aux programmes de réussite éducative (62 M€) et aux cités éducatives (81 M€), qui complètent l’offre éducative de proximité. Au-delà du champ scolaire, les contrats de ville portent des actions de prévention en santé et santé mentale à destination des jeunes, ainsi qu’un ensemble de mesures visant à améliorer le cadre de vie des quartiers : renforcement de la tranquillité et de la sécurité publiques, verdissement et végétalisation, amélioration de l’accessibilité en transport, vigilance sur la qualité de l’eau et promotion du bien manger pour favoriser le bon développement des jeunes. Enfin, les pratiques sportives, culturelles et la mobilité des jeunes sont encouragées, notamment via le dispositif Quartiers d’été (12,4 M€), Explore Europe (1 M€), et, « C mon patrimoine » (0,4 M€).

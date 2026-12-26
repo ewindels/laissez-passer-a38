@@ -458,7 +458,10 @@ La méthodologie de déversement est reconduite entre le PLF 2015 et le PLF 2016
 
 Les crédits de soutien sont ventilés sur les quatre actions métier du programme au prorata des ETPT par action :
 
-·  38,0 % pour l’action « Infrastructure statistique » ; ·  16,8 % pour l’action « Information sur les entreprises et synthèses économiques » ; ·  27,3 % pour l’action « Information démographique et sociale » ; ·  17,9 % pour l’action « Action régionale ».
+- 38,0 % pour l’action « Infrastructure statistique » ;
+- 16,8 % pour l’action « Information sur les entreprises et synthèses économiques » ;
+- 27,3 % pour l’action « Information démographique et sociale » ;
+- 17,9 % pour l’action « Action régionale ».
 
 ### Modalité de ventilation interne au programme 134 pour les actions de politiques publiques de la Direction générale des entreprises et vers le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la Mission « Recherche et enseignement supérieur »
 
@@ -1936,17 +1939,11 @@ La dotation de fonctionnement de l’ARCEP pour 2016 s’inscrit dans la poursui
 
 Les dépenses relatives à l’activité de l’ARCEP incluent :
 
-- les marchés d’expertises et d’études externes sur cahiers des charges spécifiques et les études multi-clients
+- les marchés d’expertises et d’études externes sur cahiers des charges spécifiques et les études multi-clients (725 K€) qui sont maîtrisés grâce à une priorisation accrue ;
 
-(725 K€) qui sont maîtrisés grâce à une priorisation accrue ;
+- les moyens consacrés à la formation continue et à la communication institutionnelle (449 K€) dont la baisse est rendue possible par l’organisation de sessions collectives assurant une meilleure rentabilité, par la réduction du format du rapport annuel d’activité, des publications, des colloques et des manifestations au niveau européen (groupe des régulateurs européens - BEREC télécoms et GRE postal) ;
 
-- les moyens consacrés à la formation continue et à la communication institutionnelle (449 K€) dont la baisse est
-
-rendue possible par l’organisation de sessions collectives assurant une meilleure rentabilité, par la réduction du format du rapport annuel d’activité, des publications, des colloques et des manifestations au niveau européen (groupe des régulateurs européens - BEREC télécoms et GRE postal) ;
-
-- le coût de déplacement des membres du Collège et des agents en France et à l’étranger
-
-(200 K€) ;
+- le coût de déplacement des membres du Collège et des agents en France et à l’étranger (200 K€) ;
 
 - les dépenses sociales (260 K€) qui regroupent les frais relatifs à la médecine de prévention, à la restauration collective et l’hygiène et sécurité au travail, et à l’association du personnel. Dépenses immobilières (3,33 M€ en AE et en CP)
 

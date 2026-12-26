@@ -5628,14 +5628,14 @@ Comme en 2024, le budget de fonctionnement de l’AFE intègre l’organisation 
 
 ##### Pôle Service public consulaire : 9,7 M€ (+2,1 M€)
 
-##### • Fonctionnement courant de la DFAE : 309 k€
+##### Fonctionnement courant de la DFAE : 309 k€
 
 <!-- p. 160 -->
 <!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 Cette rubrique regroupe les frais de représentation et de mission de la directrice des Français à l’étranger et de l’administration consulaire et de ses collaborateurs, tous services confondus, ainsi que les gratifications versées aux stagiaires accueillis dans les services de la DFAE.
 
-##### • Achats de documents consulaires et acheminement des titres sécurisés : 799 k€ (+19 k€)
+- Achats de documents consulaires et acheminement des titres sécurisés : 799 k€ (+19 k€)
 
 ##### Achat de documents sécurisés : 570 k€ (+10 k€)
 
@@ -5659,7 +5659,7 @@ La lutte contre la fraude, qui touche l’ensemble des secteurs de l’activité
 
 Les crédits alloués sont utilisés pour l’achat ou le renouvellement des équipements de détection de la fraude documentaire, la vérification d’actes d’état civil étrangers, la rédaction d’études juridiques par les avocats conseils des postes et l’abonnement à des plateformes de vérifications (comptes bancaires, registre des sociétés).
 
-##### • Adoption internationale (fonctionnement) : 53 k€
+##### Adoption internationale (fonctionnement) : 53 k€
 
 <!-- p. 161 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
@@ -5734,7 +5734,7 @@ La loi n° 2024-538 du 13 juin 2024 visant à poursuivre la dématérialisation 
 
 Dans ce cadre, une accélération des principaux développements informatiques est nécessaire afin de généraliser la création d’actes d’état civil électroniques, d’assurer l’ouverture de nouvelles démarches en ligne pour les usagers et de consolider la migration des données d’état civil vers les nouvelles bases applicatives. Pour sécuriser ces chantiers, le budget du projet est porté à 3,3 M€ en 2025.
 
-##### • Vote par internet : 850 k€ en AE et 1,115 M€ en CP
+##### Vote par internet : 850 k€ en AE et 1,115 M€ en CP
 
 <!-- p. 164 -->
 <!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
@@ -5773,7 +5773,7 @@ DÉPENSES D’INTERVENTION
 
 Comme en 2024, la priorité en 2025 portera sur les projets de recherche des origines conformément aux recommandations du rapport de la mission d’inspection interministérielle relative aux pratiques illicites dans l’adoption internationale en France.
 
-##### • Adoption internationale - projets de coopération : 220 k€
+##### Adoption internationale - projets de coopération : 220 k€
 
 L’article R148-8 du code de l’action sociale et des familles prévoit que l’autorité centrale française conduit des missions de coopération internationale, bilatérale ou multilatérale, en matière d’adoption ou de protection de l’enfance. Les crédits de coopération dont dispose la MAI sont, d’une part, destinés à consolider les échanges entre autorités centrales prescrits par l’article 7 de la convention de La Haye et, d’autre part, dédiés à la promotion des principes éthiques fondamentaux de la convention. En 2024, l’appel à projets de coopération diffusé auprès des ambassades a été réorienté pour soutenir des activités d’accompagnement de la recherche des origines menées par des associations locales agissant avec professionnalisme et dans le respect des réglementations locales. Dix projets ont ainsi été sélectionnés afin d’accompagner un nombre de cinq à dix adoptés par pays d’origine (Bulgarie, Côte d’Ivoire, Éthiopie, Guatemala, Madagascar, Népal, Philippines, Roumanie, Salvador, Sri Lanka).
 
@@ -5795,7 +5795,7 @@ Les OLES, associations locales œuvrant au soutien des Français installés à l
 
 Il est souhaitable de continuer à soutenir les OLES, constamment mobilisés pour venir en aide à nos compatriotes les plus vulnérables, en préservant le soutien financier qui leur est apporté et afin de répondre, dans le contexte inflationniste actuel, aux difficultés que rencontrent les Français les plus démunis à l’étranger ou en situation de détresse.
 
-##### • Caisse des Français de l’Étranger : 380 k€
+##### Caisse des Français de l’Étranger : 380 k€
 
 <!-- p. 166 -->
 <!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
@@ -5847,7 +5847,7 @@ L’action 2 « Accès des élèves français au réseau de l’AEFE et à la la
 
 En 2024, la baisse de l’indice de parité de pouvoir d’achat (IPPA) dans plusieurs pays a également conduit à réduire les prévisions de dépenses 2024 pour les bourses scolaires. Ces baisses ont été compensées par la décision prise en juin 2024 de revenir à une contribution progressive de solidarité (CPS) à 2 points, après la hausse de 2 à 7 points qui était intervenue en 2023. Dans ce contexte, les crédits alloués aux bourses scolaires pour l’exercice 2025 s’élèvent à 111,5 M€.
 
-##### • Aide à la scolarisation des élèves en situation de handicap : 2 M€
+- Aide à la scolarisation des élèves en situation de handicap : 2 M€
 
 L’enveloppe allouée aux élèves à besoins éducatifs particuliers permet de venir en aide aux élèves français inscrits dans un établissement de l’AEFE qui, du fait de leur handicap, ont besoin d’un ASESH (accompagnant à la scolarité d’un élève en situation de handicap) pour suivre leur scolarité dans de bonnes conditions. A sa création en 2018, ce dispositif ne concernait que les élèves boursiers. Dans un souci de promotion de l’éducation inclusive, le dispositif a été étendu, depuis le 1er septembre 2021, à tous les élèves scolarisés dans un établissement de l’AEFE, qu’ils soient boursiers ou non.
 

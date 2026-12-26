@@ -1385,11 +1385,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 2 422 935 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3416,11 +3412,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 308 935 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4518,11 +4510,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 394 425 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6318,11 +6306,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 84 013 432 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6651,7 +6635,7 @@ L’action n°12 porte l’ensemble des dépenses immobilières de l’administr
 
 ### L’écart constaté (+16,1 M€ en AE et -4,1 M€ en CP) entre la LFI 2020 et l’exécution, sur l’ensemble des dépenses immobilières de l’action 12, s’explique principalement par :
 
-### • un décalage, de fin 2019 à 2020, du renouvellement pour 5 ans du bail du site avenue de France ;
+- un décalage, de fin 2019 à 2020, du renouvellement pour 5 ans du bail du site avenue de France ;
 
 - une sous-exécution de la dotation dédiée aux dépenses s’inscrivant dans le cadre du SPSI (1,4 M€ en AE et 0,8 M€ en CP ont été consommés sur les 6 M€ en AE et les 1,9 M€ en CP provisionnés en LFI 2020), en raison de la poursuite des échanges entre l’État et la ville de Malakoff sur les modalités d’aménagement du site. Néanmoins, une procédure de déclaration de projet a été mise en œuvre en novembre 2020 avec la publication de la déclaration d’intention. Cette procédure d’urbanisme permet à l’État de poursuivre son projet et au Préfet, à l’issue de la procédure, de prendre un arrêté de mise en compatibilité du PLU.
 

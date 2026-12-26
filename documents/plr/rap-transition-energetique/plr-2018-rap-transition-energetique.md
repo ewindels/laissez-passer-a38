@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,7 +59,10 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- le bilan stratégique du programme ;
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -279,11 +283,11 @@ Laurent MICHEL Directeur général de l'énergie et du climat Responsable du pro
 
 Lutter contre le dérèglement climatique et réduire la facture énergétique de la France par la transformation du modèle énergétique national offrent au pays l’opportunité de valoriser de nouvelles technologies et de conquérir de nouveaux marchés dans le domaine des énergies renouvelables et de l’efficacité énergétique. Le programme « Soutien à la transition énergétique » s’articule autour de plusieurs finalités :
 
-### · Soutenir le développement des énergies renouvelables
+### Soutenir le développement des énergies renouvelables
 
 Le soutien au développement des énergies renouvelables (EnR) est un axe majeur de la loi relative à la transition énergétique pour la croissance verte, qui a notamment acté l’objectif de porter à 32 % la part des EnR dans la consommation énergétique finale en 2030. Pour l’électricité, l’objectif est de porter la part des EnR à 40% de la production d’électricité en 2030. Concernant le gaz naturel, l’objectif fixé par la loi relative à la transition énergétique pour la croissance verte est de porter la part des énergies renouvelables à 10 % de la consommation à l’horizon 2030. Cet objectif passe notamment par un développement de l’injection du biométhane dans les réseaux de transport et de distribution de gaz naturel. La programmation pluriannuelle de l’énergie en vigueur prévoit l’injection annuelle d’environ 8 TWh de biométhane à l’horizon 2023. Les résultats prévisionnels des indicateurs 1.1 et 2.1 sont conformes à la trajectoire attendue permettant l’atteinte des objectifs révisés en 2023 et en 2030 : la part des EnR dans la production française devrait sensiblement augmenter en 2018 suite aux nouvelles capacités installées depuis 2016 notamment. Les capacités de production de biométhane injecté s’élèvent fin 2018 à 1,2 TWh par an, un niveau inférieur de 30 % à l'objectif fixé par la première programmation pluriannuelle de l'énergie pour fin 2018 mais cependant en forte croissance.
 
-### · Soutenir le développement des effacements de consommation
+### Soutenir le développement des effacements de consommation
 
 Les effacements de consommation d’électricité représentent des moyens efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de production de pointe émetteurs de CO2. En outre ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables, en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe. Enfin, ils peuvent permettre des économies d’énergie, qui se traduisent par des baisses de factures, notamment pour les ménages. Des appels d’offres annuels sont organisés à partir de début 2018 pour développer les capacités d’effacement, conformément à la loi de transition énergétique pour la croissance verte.
 

@@ -104,7 +104,7 @@ Aucun crédit n’a été dispensé de gel ni n’a donné lieu à un dégel dè
 
 L’exécution budgétaire de la mission est notamment caractérisée depuis 2015 par une augmentation des reports en AE. L’augmentation de ces reports tient principalement aux mesures de régulation mises en œuvre en cours et en fin d’exercice, en particulier au titre de la fixation de cibles de fin de gestion.
 
-###### • Une baisse significative des dépenses de personnel
+###### Une baisse significative des dépenses de personnel
 
 L’exécution des dépenses du titre 2 en 2016 se caractérise par une baisse de 1,5 % par rapport à 2015, supérieure à celle qui avait déjà été observée en 2015.
 

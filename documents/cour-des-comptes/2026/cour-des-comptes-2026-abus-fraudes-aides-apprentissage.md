@@ -90,8 +90,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier, pour exercice de leur droit de réponse, aux ministres, directeurs d’administration centrale ou chefs de service intéressés (selon les cas) et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Leurs réponses sont présentées en annexe du rapport publié par la Cour.
 
-⁂
-
 Le présent rapport public thématique est issu d’une enquête conduite sur le fondement des articles L. 111-2, L. 111-3 et L.111-6 du code des juridictions financières. Il est rendu public en vertu des dispositions de l’article L. 143-6 du même code.
 
 Cette enquête, préparée par la cinquième chambre de la Cour des comptes, a porté principalement sur les exercices 2021 à 2025. Elle avait pour objet d’apprécier la capacité de l’ensemble de la chaîne de gestion des aides à l’apprentissage à prévenir, détecter et traiter les irrégularités, les abus et les fraudes, ainsi qu’à en mesurer les incidences financières.
@@ -114,8 +112,6 @@ Des traitements statistiques ont été réalisés à partir des données nationa
 
 À l’issue de la contradiction écrite, la délégation générale à l’emploi et à la formation professionnelle a été entendue par la Cour le 3 juillet 2026.
 
-⁂
-
 Le projet de rapport public thématique a été préparé, puis délibéré le 16 juillet 2026, par la cinquième chambre, présidée par Mme Thibault, présidente de la cinquième chambre, et composée de Mmes de Coincy et Lajus, conseillères maîtres et M. Duboscq, conseiller maître ainsi que, en tant que rapporteurs, M. Rabaté, conseiller maître, Mme Crifo, conseillère maître, et M. Gomet, conseiller référendaire en service extraordinaire, et, en tant que contre-rapporteur, M. Chatelain, conseiller maître.
 
 <!-- p. 7 -->
@@ -128,8 +124,6 @@ PROCÉDURES ET MÉTHODES
 Il a été examiné et approuvé, le 29 septembre 2026, par le comité du rapport public et des
 
 programmes de la Cour des comptes, composé de Mme de Montchalin, Première présidente, M. Hayez, rapporteur général, Mmes Camby, Thibault, MM. Cazé, Lejeune et Glimet, présidentes et présidents de chambre de la Cour, Mme de Mazières, présidente par intérim de la 3ème chambre, Mme Laure Engel, représentant la 2ème chambre, MM. Albertini, Vught, Mmes Daussin-Charpantier, Renet et Daam, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

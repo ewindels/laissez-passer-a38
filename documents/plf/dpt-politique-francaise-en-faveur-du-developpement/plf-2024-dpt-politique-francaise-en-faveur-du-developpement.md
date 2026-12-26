@@ -1927,9 +1927,7 @@ Le programme 110 est mis en œuvre par le service des affaires multilatérales 
 
 \1. Les crédits de bonification de prêts bilatéraux et multilatéraux, pour lesquels la dépense budgétaire en elle-même n’est pas éligible à l’APD : pour chaque prêt, c’est en effet son équivalent-don, calculé selon la formule du CAD de l’OCDE, et non sa bonification, qui est comptabilisable en APD. La déclaration de cette APD liée aux prêts est faite par l’organisme prêteur, notamment l’AFD. Ainsi, les dépenses budgétaires non comptabilisables en APD comprennent :
 
-- principalement, les bonifications accordées à l’AFD au titre des prêts octroyés aux États étrangers
-
-(265,9 M€ en 2022) et aux collectivités publiques et aux PME de l’outre-mer (3,6 M€ en 2022)[1] ;
+- principalement, les bonifications accordées à l’AFD au titre des prêts octroyés aux États étrangers (265,9 M€ en 2022) et aux collectivités publiques et aux PME de l’outre-mer (3,6 M€ en 2022)[1] ;
 
 - les bonifications au titre des prêts octroyés par l’AFD au FMI pour le fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC), dont le montant s’élève à 0,9 M€ en 2022 ;
 

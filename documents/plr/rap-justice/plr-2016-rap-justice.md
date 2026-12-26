@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -8193,9 +8199,9 @@ Source des données :
 
 - pour les dépenses recouvrables de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés ;
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application CHORUS sur la composition détaillée de la programmation / exécution des dépenses en AE et CP.
 
 Mode de calcul : rapport du montant des titres validés dans CHORUS pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
 
@@ -9024,7 +9030,7 @@ Sur les 24 404 750 € d'AE et de CP inscrits en loi de finances initiale pour 2
 
 - 562 477 € (contre 167 460 € en 2015 soit progression de 235,9 %) ont été versés à des associations ayant agi dans le cadre de mesures de justice restaurative ;
 
-- – 476 000 € ont été dépensés pour la constitution d’un réseau départemental de 119 référents « victimes d’acte de terrorisme » au sein de 112 associations locales d'aide aux victimes. Formés avec le concours de l'INAVEM, ces référents sont chargés d'identifier les partenaires locaux appelés à intervenir auprès des victimes de terrorisme, de créer et d'animer le réseau de contacts dédiés au niveau départemental.
+- 476 000 € ont été dépensés pour la constitution d’un réseau départemental de 119 référents « victimes d’acte de terrorisme » au sein de 112 associations locales d'aide aux victimes. Formés avec le concours de l'INAVEM, ces référents sont chargés d'identifier les partenaires locaux appelés à intervenir auprès des victimes de terrorisme, de créer et d'animer le réseau de contacts dédiés au niveau départemental.
 
 <!-- p. 226 -->
 <!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2016 -->

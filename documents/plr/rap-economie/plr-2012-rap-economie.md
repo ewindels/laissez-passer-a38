@@ -1917,9 +1917,7 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 L’exécution hors CAS Pensions pour 2012 est supérieure de +4,3 M€  à la LFI en raison notamment :
 
-- du schéma d'emplois réalisé à hauteur de -114 ETPT au lieu de -137 ETPT, générant de moindres économies
-
-(1,6 M€) ;
+- du schéma d'emplois réalisé à hauteur de -114 ETPT au lieu de -137 ETPT, générant de moindres économies (1,6 M€) ;
 
 - des montants plus importants versés au titre du catégoriel (1,3 M€) ;
 
@@ -2301,9 +2299,7 @@ Les crédits octroyés aux organismes assurant des fonctions de tête de réseau
 
 - 0,18 M€ aux chambres régionales de commerce et d’industrie (CRCI) pour le financement des stages d’initiation à la gestion des créateurs ;
 
-- 0,28 M€ en AE et 0,21 M€ en CP à l’assemblée permanente des chambres de métiers et de l’artisanat
-
-(APCMA).
+- 0,28 M€ en AE et 0,21 M€ en CP à l’assemblée permanente des chambres de métiers et de l’artisanat (APCMA).
 
 ### Le développement des réseaux associatifs d’appui aux entreprises (0,7 M€ en AE et en CP) et des Business Angels (0,10 M€ en AE/CP)
 
@@ -8127,9 +8123,7 @@ Remboursement des missions d’intérêt général exécutées par la Banque de 
 
 - le secrétariat des commissions de surendettement des particuliers ;
 
-- la participation à la gestion du fichier central des chèques dans les DOM et du fichier des comptes d’outre-mer
-
-(FICOM) à Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon ;
+- la participation à la gestion du fichier central des chèques dans les DOM et du fichier des comptes d’outre-mer (FICOM) à Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon ;
 
 - la tenue du compte de l’État ainsi que les prestations bancaires qui s’y attachent ;
 

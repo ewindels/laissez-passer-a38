@@ -259,7 +259,7 @@ Le programme 361 « Transmission des savoirs et démocratisations de la Culture 
 
 - la poursuite des chantiers en matière de transition écologique, comme la formation des professionnels ou la mise en œuvre de Services Publics Écoresponsables chez les opérateurs ;
 
-##### • la promotion de l’égalité, de la diversité et la lutte contre les discriminations, via différents plans triennaux comme le plan d’égalité professionnelle femmes-hommes, renouvelé en 2026, ou le plan Emploi-Handicap.
+- la promotion de l’égalité, de la diversité et la lutte contre les discriminations, via différents plans triennaux comme le plan d’égalité professionnelle femmes-hommes, renouvelé en 2026, ou le plan Emploi-Handicap.
 
 Le plafond d’emplois du ministère de la Culture et de ses opérateurs s’établit à 29 115 ETPT pour 2027, dont 26 006 ETPT pour la mission Culture, parmi lesquels 8 867 ETPT relèvent du plafond d’emplois du ministère. Le schéma d’emplois pour 2027 s’établit à -41 ETP par rapport à la LFI 2026, auquel s’ajoute une hausse de 15 ETP liée à la réinternalisation des emplois numériques, soit -26 ETP au total.
 
@@ -606,13 +606,13 @@ Le programme 175 « Patrimoines » constitue l’un des principaux instruments d
 
 Le programme poursuit trois orientations stratégiques :
 
-##### • Assurer la transmission du patrimoine aux générations futures :
+- Assurer la transmission du patrimoine aux générations futures :
 
 Le ministère définit des règles communes et garantit la cohérence scientifique et technique des politiques patrimoniales, en intégrant la dimension de développement durable et les enjeux de sûreté. Ses principaux objectifs sont de restaurer et d’entretenir le patrimoine de l’État tout en soutenant les collectivités et les propriétaires privés ; protéger et valoriser le patrimoine architectural, urbain, paysager et mobilier, y compris les domaines nationaux et l’architecture récente ; contrôler l’exportation des biens culturels et lutter contre leur trafic ; développer l’accès aux archives numériques (notamment via le programme VITAM) ; assurer la qualité de l’archéologie préventive ; de renforcer la sûreté des établissements patrimoniaux et des lieux de conservation de biens culturels (via le plan d’action lancé en 2026), et soutenir la transmission du patrimoine culturel immatériel.
 
 - Favoriser l’appropriation par l’ensemble des publics de toutes les formes de patrimoine et d’architecture : Cette deuxième orientation stratégique vise notamment à mieux prendre en compte la diversité des publics (jeunes, scolaires, publics du champ social…) via des partenariats et la valorisation des collections publiques pour développer l’appropriation du patrimoine et de l’architecture pour tous les citoyens. Ceci passe également par la promotion du patrimoine mondial, l’amélioration de la qualité de l’accueil et de la médiation, avec des services éducatifs adaptés et le renforcement des conditions de sureté et de sécurité. Dans le cadre de son action en faveur de la promotion et de la valorisation du patrimoine mondial, le ministère coordonne les programmes européens « Label du patrimoine européen » et « Itinéraires culturels du Conseil de l’Europe.
 
-##### • Œuvrer pour la cohésion et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale :
+- Œuvrer pour la cohésion et le développement des territoires à travers leur mise en valeur patrimoniale et architecturale :
 
 La participation de l’État à la politique patrimoniale répond à un fort enjeu de fierté et de cohésion nationale. Le patrimoine, du fait de sa présence sur l’ensemble du territoire, demeure le domaine culturel le plus accessible à toute la population qui y est fortement attachée. Vecteur essentiel d’accès à la culture sur l’ensemble du territoire, le programme 175 « Patrimoines » s’inscrit pleinement dans la mission « Culture » du budget de l’État. Le patrimoine et l’architecture constituent des moteurs économiques majeurs pour les territoires, en particulier dans les zones rurales où les monuments patrimoniaux structurent souvent l’attractivité touristique locale. Les monuments bénéficiant d’une valorisation touristique génèrent en effet des revenus importants pour le tissu économique, de nombreux emplois créés, ainsi qu’un véritable effet d’entraînement sur les territoires, en dynamisant l’artisanat local, les services et l’économie de proximité.
 
@@ -3568,7 +3568,7 @@ L’État accompagnera également des projets d’investissements structurants e
 
 - Le soutien au secteur de la création artistique, pour le spectacle vivant et les arts visuels L’orientation majeure de la politique du ministère de la Culture pour le secteur de la création artistique reste consacrée à la consolidation de l’écosystème de production et de diffusion actuel autour des valeurs de coopération, de partage des outils, et de responsabilité écologique et sociétale des institutions culturelles, ceci dans l’esprit du plan « Mieux produire, mieux diffuser » (MPMD) initié en 2024. En 2027, 390,32 M€, soit 40 % du programme Création, sont destinés à garantir, à la fois le fonctionnement régulier des labels et appellations qui constituent les lieux, salles de spectacle et d’exposition, producteurs et diffuseurs, porteur de la circulation des œuvres, et celui des équipes artistiques de la création sur le territoire. Dans le respect d’une compétence partagée avec les collectivités locales, il s’agira de poursuivre le dialogue avec ces dernières et de consolider les engagements des financeurs publics afin de définir des priorités et une cohérence d’action en matière de soutien à la création dans chaque territoire.
 
-##### • Le soutien à l’emploi artistique et aux artistes-auteurs
+##### Le soutien à l’emploi artistique et aux artistes-auteurs
 
 Le ministère de la Culture apporte un soutien financier à l’emploi artistique au travers notamment du financement des aides du Fonds national pour l’emploi pérenne dans le spectacle (Fonpeps). Ce dispositif vise à favoriser les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant et enregistré ainsi que le respect des normes sociales légales et des accords collectifs. Prorogé en 2026, ce dispositif entrera dans sa seconde année de réforme permettant de mieux cibler le soutien aux contrats longs dans le spectacle vivant. Le ministère poursuivra également la mise en œuvre des 15 actions du plan artistes-auteurs, visant à soutenir le développement des droits sociaux fondamentaux des artistes-auteurs, à améliorer leur situation économique et enfin donner aux artistes-auteurs les moyens d’être mieux représentés et mieux associés aux réflexions et négociations qui les concernent.
 
@@ -8989,7 +8989,7 @@ Les crédits hors titre 2 de l’action 7 sont des dépenses contraintes et obli
 
 ##### Dépenses de fonctionnement
 
-##### • Crédits centraux
+##### Crédits centraux
 
 ##### Dépenses immobilières et frais liés aux locaux
 
@@ -9060,11 +9060,11 @@ Parallèlement à ces travaux d’études et de recherche, le DEPS pilote plusie
 
 De plus, l’année 2027 marque le début de l’enquête nationale sur les pratiques culturelles menée par le DEPS depuis 1973. Cette enquête qui a lieu tous les huit à dix ans permet de documenter les évolutions structurelles des rapports à la culture en France, d’orienter les politiques publiques culturelles et d’alimenter le débat public. En effet, depuis les années 1970, cette série d’enquêtes de statistique publique – labellisée par le Conseil national de l’information statistique (CNIS) et validée par l’Insee - s’est imposée comme la référence, en France comme à l’étranger, en matière d’observation des pratiques culturelles. C’est en effet le seul dispositif d’observation en France abordant de manière transversale l’ensemble des champs de la vie culturelle, comme les loisirs, la consommation des produits des industries culturelles et médiatiques, les sorties et la fréquentation des équipements culturels, ou encore les pratiques artistiques en amateur, et les mettant en lien avec les propriétés économiques et sociales des individus. C’est aussi le dispositif le plus longitudinal, permettant de suivre les évolutions des pratiques et de leurs publics avec une telle profondeur historique (6 éditions à ce jour, plus de 50 ans d’observation). La prochaine édition de l’enquête est notamment très attendue pour saisir l’effet du numérique sur les comportements culturels, dans un contexte post-COVID où la numérisation s’est étendue à l’ensemble des pratiques sociales.
 
-##### • Crédits déconcentrés
+##### Crédits déconcentrés
 
 Ces crédits correspondent au fonctionnement courant des services déconcentrés non pris en compte sur le périmètre du programme 354 « Administration territoriale de l’État » tels que les crédits formations métiers, les crédits liés aux spécificités des DRAC et DAC (documentation, communication et études propres aux métiers de la Culture, numérique, etc.). Certains crédits sociaux sont déconcentrés en gestion, tels que les frais de restauration collective, les dépenses liées au financement dans le domaine de la santé et de la sécurité au travail (convention de médecine de prévention par exemple), les prises en charge des frais des agents en situation de handicap, les indemnités de stages, etc.
 
-##### • Subventions pour charges de service public
+##### Subventions pour charges de service public
 
 Ces crédits sont destinés à l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). La justification au premier euro des crédits de l’OPPIC est détaillée dans la partie opérateurs du PAP. En application d’un principe de destination des crédits, ceux relatifs aux opérations d’investissement sous convention de mandat sont ventilés entre les différentes actions concourant à chacun des quatre programmes de la mission « Culture » et au programme 334 « Livre et industries culturelles » de la mission « Médias, livres et industries culturelles » (cf. actions concernées).
 

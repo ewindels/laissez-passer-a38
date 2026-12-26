@@ -323,9 +323,7 @@ Un certain nombre d’autres transferts sont prévus au présent PLF, et sont co
 
 Les modifications de périmètre relatives aux recettes fiscales du budget général de l’État représentent un montant de 43 millions d’euros. Elles se décomposent de la façon suivante :
 
-- la rebudgétisation des prélèvements sur les jeux auparavant affectés au centre des musées nationaux
-
-(+5 M€), ainsi que la rebudgétisation des taxes affectées à la haute autorité de santé (10 M€) ;
+- la rebudgétisation des prélèvements sur les jeux auparavant affectés au centre des musées nationaux (+5 M€), ainsi que la rebudgétisation des taxes affectées à la haute autorité de santé (10 M€) ;
 
 - la compensation de TVA au titre d’externalisations a un impact de 0,7 millions d’euros ;
 
@@ -352,39 +350,39 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 | Recettes fiscales | 43 357 | -1 797 032 |  | 143 000 | -1 610 675 |
 | Autres impôts directs perçus par voie d’émission de rôles ♦ Affectation de nouvelles ressources dynamiques aux régions en substitution de la dotation générale de décentralisation liée à la « formation professionnelle » |  | -1 430 710 |  |  | -1 430 710 |
 | + |  | -600 710 |  |  | -600 710 |
-| ♦ Mise en oeuvre du Pacte de confiance et de responsabilité entre l’Etat |  |  |  |  |  |
+| Mise en oeuvre du Pacte de confiance et de responsabilité entre l’Etat |  |  |  |  |  |
 | › et les collectivités locales pour les départements et renforcement de la péréquation |  | -830 000 |  |  | -830 000 |
 | › Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de |  |  |  |  |  |
 | › stockage |  |  |  | -136 000 | -136 000 |
-| ›› ♦ Relèvement du plafond de taxe affectée à la Société du Grand Paris |  |  |  | -136 000 | -136 000 |
+| ›› Relèvement du plafond de taxe affectée à la Société du Grand Paris |  |  |  | -136 000 | -136 000 |
 | › Recettes diverses ♦ Prélèvement sur le fonds de roulement des chambres de commerce et d’industrie |  |  |  | 150 000 | 150 000 |
 | + |  |  |  | 170 000 | 170 000 |
-| ♦ Fixation des plafonds 2014 des taxes affectées aux opérateurs et à |  |  |  |  |  |
+| Fixation des plafonds 2014 des taxes affectées aux opérateurs et à |  |  |  |  |  |
 | › divers organismes chargés de missions de service public |  |  |  | -20 000 | -20 000 |
 | › Taxe intérieure de consommation sur les produits énergétiques ♦ Transfert aux départements au titre de la correction de leur droit à compensation RSA |  | -366 322 |  |  | -366 322 |
 | + |  | -17 991 |  |  | -17 991 |
-| ♦ Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
+| Transfert aux départements afin de procéder à des ajustements non |  |  |  |  |  |
 | › pérennes des compensations RSA |  | -26 616 |  |  | -26 616 |
-| › ♦ Transfert à Mayotte |  | -20 000 |  |  | -20 000 |
-| ♦ Transfert aux régions au titre de l’acte II de la décentralisation hors |  |  |  |  |  |
+| › Transfert à Mayotte |  | -20 000 |  |  | -20 000 |
+| Transfert aux régions au titre de l’acte II de la décentralisation hors |  |  |  |  |  |
 | › RSA |  | -1 715 |  |  | -1 715 |
-| ♦ Affectation de nouvelles ressources dynamiques aux régions en |  |  |  |  |  |
+| Affectation de nouvelles ressources dynamiques aux régions en |  |  |  |  |  |
 | › substitution de la dotation générale de décentralisation liée à la « formation professionnelle » |  | -300 000 |  |  | -300 000 |
 | › Taxe sur la valeur ajoutée | 38 357 |  |  |  | 38 357 |
-| › ♦ Compensation de la TVA au titre d’externalisations | 737 |  |  |  | 737 |
-| ♦ Assujettissement à la TVA des collaborateurs occasionnels de la |  |  |  |  |  |
+| › Compensation de la TVA au titre d’externalisations | 737 |  |  |  | 737 |
+| Assujettissement à la TVA des collaborateurs occasionnels de la |  |  |  |  |  |
 | › justice | 24 439 |  |  |  | 24 439 |
-| › ♦ Réforme de la tarification ferroviaire | 3 181 |  |  |  | 3 181 |
-| ♦ Rebudgétisation des taxes affectées à la haute autorité de la santé - |  |  |  |  |  |
+| › Réforme de la tarification ferroviaire | 3 181 |  |  |  | 3 181 |
+| Rebudgétisation des taxes affectées à la haute autorité de la santé - |  |  |  |  |  |
 | › impact TVA | 10 000 |  |  |  | 10 000 |
 | › Timbre unique |  |  |  | 47 000 | 47 000 |
-| ›› ♦ Plafonnement des ressources affectées à l’OFII et l’ANTS |  |  |  | 47 000 | 47 000 |
+| ›› Plafonnement des ressources affectées à l’OFII et l’ANTS |  |  |  | 47 000 | 47 000 |
 | › Autres taxes |  |  |  | 72 000 | 72 000 |
-| ›› ♦ Écrêtements de taxes affectées - impact des plafonnements PLF 2014 |  |  |  | 72 000 | 72 000 |
+| ›› Écrêtements de taxes affectées - impact des plafonnements PLF 2014 |  |  |  | 72 000 | 72 000 |
 | › Taxe générale sur les activités polluantes |  |  |  | 50 000 | 50 000 |
-| ›› ♦ Plafonnement des ressources affectées à l’ADEME |  |  |  | 50 000 | 50 000 |
+| ›› Plafonnement des ressources affectées à l’ADEME |  |  |  | 50 000 | 50 000 |
 | › Prélèvement sur les jeux de cercle en ligne | 5 000 |  |  |  | 5 000 |
-| ›› ♦ Rebudgétisation des prélèvements sur les jeux affectés au CMN | 5 000 |  |  |  | 5 000 |
+| ›› Rebudgétisation des prélèvements sur les jeux affectés au CMN | 5 000 |  |  |  | 5 000 |
 | › Taxe sur les transactions financières ♦ Affectation d’une fraction de la taxe sur les transactions financières à l’aide publique au développement |  |  |  | -40 000 | -40 000 |
 | + |  |  |  | -40 000 | -40 000 |
 <!-- /tableau -->
@@ -398,7 +396,7 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 | Prélèvements sur les recettes de l’État |  |  |  |  | -871 | -871 |
 |  | Prélèvement sur les recettes de l’État au titre de la dotation globale de |  |  |  |  |  |
 |  | fonctionnement |  |  |  | -871 | -871 |
-| › | ♦ Recentralisation sanitaire |  |  |  | -871 | -871 |
+| › | Recentralisation sanitaire |  |  |  | -871 | -871 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -627,9 +625,7 @@ Les mesures nouvelles antérieures au présent PLF viennent majorer le produit n
 
 - Le contrecoup négatif de l’acompte sur PFO (-3,6 Md€) ;
 
-- Le gain d’imposition au barème de l’IR des intérêts de placement à revenu fixe et de dividendes
-
-(+3,3 Md€) ;
+- Le gain d’imposition au barème de l’IR des intérêts de placement à revenu fixe et de dividendes (+3,3 Md€) ;
 
 - L’impact de la fiscalisation des heures supplémentaires à compter du 1er août 2012 (+0,8 Md€) ;
 
@@ -641,9 +637,7 @@ Le présent projet de loi de finances prévoit par ailleurs la mise en place de 
 
 2012 (-0,6 Md€) ainsi que de la revalorisation de la décote de 5% au-delà de l’inflation (-0,2 Md€) ;
 
-- de la suppression de l'exonération d'impôt sur le revenu des majorations de pension pour charges de famille
-
-(+1,2 Md€) ;
+- de la suppression de l'exonération d'impôt sur le revenu des majorations de pension pour charges de famille (+1,2 Md€) ;
 
 - de l’abaissement du plafond à 1500 € de l’avantage procuré par le quotient familial (+1,0 Md€) ;
 
@@ -875,14 +869,14 @@ Prime pour l’emploi : 01
 
 Mesures de la loi en faveur du travail, de l’emploi et du pouvoir d’achat (2007)
 
-♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de 20 000 l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3.750 € pour une personne célibataire, veuve ou divorcée et de 7.500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3.750 € est porté à 7.500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7.500 € est porté à 15.000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI.
+- Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de 20 000 l’acquisition ou de la construction de l’habitation principale. Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3.750 € pour une personne célibataire, veuve ou divorcée et de 7.500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3.750 € est porté à 7.500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7.500 € est porté à 15.000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Partie restituée. Création de l’article 200 quaterdecies du CGI.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2014 -->
 
 Mesures de la loi de finances pour 2000
 
-♦ Suppression progressive de la contribution annuelle représentative du droit de bail : remboursement anticipé du droit de bail et de la TADB afférents à la période du 01/01/98 au 30/09/98
+- Suppression progressive de la contribution annuelle représentative du droit de bail : remboursement anticipé du droit de bail et de la TADB afférents à la période du 01/01/98 au 30/09/98
 
 -1 524
 
@@ -1890,7 +1884,7 @@ Mesures antérieures au présent PLF -25 000
 
 Mesures de loi de finances initiale pour 2013
 
-♦ Lutte contre la fraude -25 000
+- Lutte contre la fraude -25 000
 
 ### Mutations à titre gratuit par décès (ligne 1706)
 
@@ -2623,9 +2617,9 @@ Mesures antérieures au présent PLF -350 000
 
 Mesures de la loi de finances rectificative pour 2011 (I)
 
-♦ Abrogation du droit à restitution des impositions directes à compter des impôts directs payés en 2011 et 2012 au titre des revenus réalisés en 2011. -130 000
+- Abrogation du droit à restitution des impositions directes à compter des impôts directs payés en 2011 et 2012 au titre des revenus réalisés en 2011. -130 000
 
-♦ Autoliquidation obligatoire en 2012 du droit à restitution acquis au 1er janvier sur l’ISF 2012 pour les redevables de cet impôt.
+- Autoliquidation obligatoire en 2012 du droit à restitution acquis au 1er janvier sur l’ISF 2012 pour les redevables de cet impôt.
 
 -220 000
 
@@ -3961,9 +3955,7 @@ Les dotations concernées sont, par impôt, les suivantes :
 
 (iii) Cotisation foncière des entreprises (CFE) :
 
-- abattement de 50 % de réduction pour création d’établissement
-
-(iv) Contribution économique territoriale (CFE et CVAE) :
+- abattement de 50 % de réduction pour création d’établissement (iv) Contribution économique territoriale (CFE et CVAE) :
 
 - exonération dans les zones franches urbaines ;
 
@@ -5089,38 +5081,38 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L’URBANISME | 2 882 | 2 945 | 2 827 |
 | Taxes spéciales d’équipement | 438 | 448 | 443 |
 | Organisme bénéficiaire : ♦ Etablissement public foncier de Lorraine | 23 | 23 | 23 |
-| ♦ Etablissement public foncier de Normandie | 13 | 20 | 13 |
-| ♦ Etablissement public d’aménagement en Guyane | 2 | 2 | 2 |
-| ♦ Etablissement public foncier de l’Ouest Rhône-Alpes | 18 | 18 | 18 |
-| ♦ Etablissement public foncier de Provence-Alpes-Côte d’Azur | 50 | 50 | 50 |
-| ♦ Etablissement public foncier-SMAF, département du Puy-de-Dôme | 3 | 3 | 4 |
-| ♦ Etablissement public foncier local de la région grenobloise | 8 | 9 | 9 |
-| ♦ Etablissement public foncier de la Réunion | 13 | 13 | 13 |
-| ♦ Etablissement public foncier local du département de la Haute-Savoie | 4 | 5 | 5 |
-| ♦ Etablissement public foncier local des collectivités de Côte-d’Or | 3 | 3 | 3 |
-| ♦ Etablissement public foncier de la région Ile-de-France | 72 | 72 | 72 |
-| ♦ Etablissement public foncier des Hauts-de-Seine | 16 | 16 | 16 |
-| ♦ Etablissement public foncier des Yvelines | 21 | 21 | 21 |
-| ♦ Etablissement public foncier Nord-Pas-de-Calais | 80 | 80 | 80 |
-| ♦ Etablissement public foncier local du Pays basque | 3 | 2 | 2 |
-| ♦ Etablissement public foncier de l’Ain | 4 | 4 | 4 |
-| ♦ Etablissement public foncier local de la Savoie | 2 | 2 | 3 |
-| ♦ Etablissement public foncier local du Doubs | 4 | 4 | 4 |
-| ♦ Etablissement public foncier du Val d’Oise | 12 | 12 | 12 |
-| ♦ Etablissement public foncier local des Landes | 0 | 1 | 1 |
-| ♦ Etablissement public foncier local de Perpignan-Méditerranée | 4 | 4 | 4 |
-| ♦ Etablissement public foncier local du Grand Toulouse | 14 | 14 | 15 |
-| ♦ Etablissement public foncier local du département de l’Oise | 6 | 7 | 7 |
-| ♦ Etablissement public foncier de Poitou Charentes | 14 | 14 | 12 |
-| ♦ Etablissement public foncier de Languedoc Roussillon | 18 | 18 | 18 |
-| ♦ Etablissement public foncier de Bretagne | 20 | 20 | 20 |
-| ♦ Etablissement public foncier de Vendée | 7 | 7 | 7 |
-| ♦ Etablissement public foncier local du Bas Rhin | 2 | 2 | 3 |
-| ♦ Etablissement public foncier local de Montauban | 0 | 0 | 0 |
-| ♦ Etablissement public foncier local du Loiret | 1 | 1 | 1 |
-| ♦ Etablissement public foncier local Béarn - Pyrénées | 1 | 1 | 1 |
-| ♦ Etablissement public foncier local de Castre Mazamet | 0 | 0 | 0 |
-| ♦ Etablissement public foncier local d’Agen | 0 | 0 | 0 |
+| Etablissement public foncier de Normandie | 13 | 20 | 13 |
+| Etablissement public d’aménagement en Guyane | 2 | 2 | 2 |
+| Etablissement public foncier de l’Ouest Rhône-Alpes | 18 | 18 | 18 |
+| Etablissement public foncier de Provence-Alpes-Côte d’Azur | 50 | 50 | 50 |
+| Etablissement public foncier-SMAF, département du Puy-de-Dôme | 3 | 3 | 4 |
+| Etablissement public foncier local de la région grenobloise | 8 | 9 | 9 |
+| Etablissement public foncier de la Réunion | 13 | 13 | 13 |
+| Etablissement public foncier local du département de la Haute-Savoie | 4 | 5 | 5 |
+| Etablissement public foncier local des collectivités de Côte-d’Or | 3 | 3 | 3 |
+| Etablissement public foncier de la région Ile-de-France | 72 | 72 | 72 |
+| Etablissement public foncier des Hauts-de-Seine | 16 | 16 | 16 |
+| Etablissement public foncier des Yvelines | 21 | 21 | 21 |
+| Etablissement public foncier Nord-Pas-de-Calais | 80 | 80 | 80 |
+| Etablissement public foncier local du Pays basque | 3 | 2 | 2 |
+| Etablissement public foncier de l’Ain | 4 | 4 | 4 |
+| Etablissement public foncier local de la Savoie | 2 | 2 | 3 |
+| Etablissement public foncier local du Doubs | 4 | 4 | 4 |
+| Etablissement public foncier du Val d’Oise | 12 | 12 | 12 |
+| Etablissement public foncier local des Landes | 0 | 1 | 1 |
+| Etablissement public foncier local de Perpignan-Méditerranée | 4 | 4 | 4 |
+| Etablissement public foncier local du Grand Toulouse | 14 | 14 | 15 |
+| Etablissement public foncier local du département de l’Oise | 6 | 7 | 7 |
+| Etablissement public foncier de Poitou Charentes | 14 | 14 | 12 |
+| Etablissement public foncier de Languedoc Roussillon | 18 | 18 | 18 |
+| Etablissement public foncier de Bretagne | 20 | 20 | 20 |
+| Etablissement public foncier de Vendée | 7 | 7 | 7 |
+| Etablissement public foncier local du Bas Rhin | 2 | 2 | 3 |
+| Etablissement public foncier local de Montauban | 0 | 0 | 0 |
+| Etablissement public foncier local du Loiret | 1 | 1 | 1 |
+| Etablissement public foncier local Béarn - Pyrénées | 1 | 1 | 1 |
+| Etablissement public foncier local de Castre Mazamet | 0 | 0 | 0 |
+| Etablissement public foncier local d’Agen | 0 | 0 | 0 |
 | Textes législatifs : ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du code général des impôts; art. L321-1 et |  |  |  |
 | › L324-1 du code de l’urbanisme |  |  |  |
 | › Participation des employeurs à l’effort de construction (PEEC) Organisme bénéficiaire : ♦ Organismes collecteurs divers prévus à l’article R. 313-21 et suivants du code de la construction et de l’habitation Textes législatifs : ♦ Art. L. 313-1 du code de la construction et de l’habitation | 1 475 | 1 540 | 1 421 |
@@ -5165,8 +5157,8 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |
 | Impôt net sur le revenu Mesures de loi de finances rectificative pour 2012 (III) ♦ Prorogation d’un an de la possibilité offerte aux adhérents des régimes PREFON et assimilés de déduire de leur revenu imposable un montant de cotisations correspondant aux rachats de droits antérieurs et ce dans la limite de deux années de cotisations. Modification du c du 2 du I de l’article 163 quatervicies du CGI ♦ Prorogation de deux ans du crédit d’impôt en faveur de l’agriculture biologique. Dispositions applicables aux dépenses réalisées jusqu’au 31/12/2014. Modification du I de l’article 244 quater L du code général des impôts. ♦ Prorogation d’un an du crédit d’impôt en faveur des maîtres restaurateurs. Modification de l’article 244 quater Q du code général des impôts. ♦ Prorogation de deux ans du crédit d’impôt en faveur de l’agriculture biologique. Dispositions applicables aux dépenses réalisées jusqu’au 31/12/2014. Modification du I de l’article 244 quater L du code général des impôts. ♦ Création du crédit d’impôt en faveur de la compétitivité et de l’emploi. Impact en IR net Impôt net sur les sociétés Mesures de loi de finances rectificative pour 2012 (III) ♦ Création d’un crédit d’impôt en faveur de la compétitivité et de l’emploi. Impact en IS net Taxe nette sur la valeur ajoutée Mesures de loi de finances rectificative pour 2012 (III) ♦ Relèvement des taux de TVA de 7% et de 19,6% à respectivement 7% et 20%. Modification des articles 278, 278-0 bis, 278 bis, 297 et 298 quater du code général des impôts. Entrée en vigueur aux opérations pour lesquelles la TVA est exigible à compter du 1er janvier 2014. Taux de TVA maintenu à 7% pour certaines opérations visées par l’article 278 sexies du code général des impôts qui ont fait l’objet d’une décision, d’un agrément ou d’un apport avant le 1er janvier 2014. TICPE nette Mesures de loi de finances rectificative pour 2012 (III) ♦ Sortie progressive du dispositif de baisse de TICPE instauré au dernier trimestre 2012 ♦ Sortie progressive du dispositif de baisse de TICPE instauré au dernier trimestre 2012 Autres recettes fiscales nettes Mesures de loi de finances rectificative pour 2012 (III) ♦ Exonération des montants distribués par les SIIC de la contribution additionnelle à l’impôt sur les sociétés de 3%. Dispositions applicables aux montants dont la mise en paiement intervient entre le 1er janvier et le 31 décembre 2013. Modification de l’article 235 ter ZCA du code général des impôts. | 0 0 0 0 0 0 0 20 15 -50 | -30 -5 -3 -18 -385 -9 371 5 155 45 0 0 | 0 -5 0 -18 -585 -15 171 5 710 45 0 0 | 0 18 0 -18 -585 -16 721 5 760 45 0 0 | 0 18 0 -18 -585 -18 271 5 765 45 0 0 |
-| ♦ Exonération de CFE due au titre de l’année 2012 des auto-entrepreneurs exonérés au titre des années 2010 et 2011 | -64 | 0 | 0 | 0 | 0 |
-| ♦ Autoriser les communes et les EPCI à revenir sur les délibérations fixant la base de calcul de la cotisation minimale de CFE au titre des exercices 2012 et 2013. A défaut de nouvelle délibération, le montant de base minimum applicable aux contribuables dont le chiffre d’affaires est compris entre 100 et 250 k€ est le montant fixé par des délibérations antérieures pour les contribuables dont le montant de chiffre d’affaires est supérieur à 100 k€. Modification du dernier alinéa du I de l’article 1639 A du code général des impôts. | -75 | 0 | 0 | 0 | 0 |
+| Exonération de CFE due au titre de l’année 2012 des auto-entrepreneurs exonérés au titre des années 2010 et 2011 | -64 | 0 | 0 | 0 | 0 |
+| Autoriser les communes et les EPCI à revenir sur les délibérations fixant la base de calcul de la cotisation minimale de CFE au titre des exercices 2012 et 2013. A défaut de nouvelle délibération, le montant de base minimum applicable aux contribuables dont le chiffre d’affaires est compris entre 100 et 250 k€ est le montant fixé par des délibérations antérieures pour les contribuables dont le montant de chiffre d’affaires est supérieur à 100 k€. Modification du dernier alinéa du I de l’article 1639 A du code général des impôts. | -75 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- p. 182 -->
@@ -5192,15 +5184,15 @@ L'article 66 de la loi de finances pour 1976 prévoit que les résultats du cont
 
 Comme les années précédentes, le bilan de l'action menée par les services en 2012 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement :
 
-♦ des résultats des opérations de contrôle ;
+- des résultats des opérations de contrôle ;
 
-♦ du recouvrement des impositions émises ;
+- du recouvrement des impositions émises ;
 
-♦ des poursuites pénales ;
+- des poursuites pénales ;
 
-♦ des plaintes pour escroquerie fiscale ;
+- des plaintes pour escroquerie fiscale ;
 
-♦ des procédures d’opposition à fonction.
+- des procédures d’opposition à fonction.
 
 <!-- p. 186 -->
 <!-- entete-page: 186 Résultats du contrôle fiscal Voies et Moyens I PLF 2014 -->
@@ -5211,9 +5203,9 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 
 Il est précisé que :
 
-♦ les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
+- les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
 
-♦ les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
+- les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
 ##### 1. RÉSULTATS DU CONTRÔLE FISCAL (DROITS NETS ET PÉNALITÉS)
 
@@ -5286,19 +5278,19 @@ Les nouvelles mesures adoptées en 2012 incitent également les contribuables à
 
 ##### 2. LE CONTRÔLE EXTERNE
 
-♦ Une présence sur place stable sur l’ensemble du tissu fiscal
+- Une présence sur place stable sur l’ensemble du tissu fiscal
 
 En 2012, la présence en contrôle externe est en légère augmentation : 52 337 opérations réalisées contre 51 441 l’année précédente, dans un contexte où la durée des procédures est allongée par le recours croissant des contribuables à la faculté de prorogation du délai de réponse, ouverte depuis le 1er janvier 2008.
 
 Les objectifs fixés aux directions en la matière ont été remplis en 2012.
 
-♦ La poursuite de la lutte contre les fraudes les plus graves
+- La poursuite de la lutte contre les fraudes les plus graves
 
 Cette action se traduit par la hausse de la part des opérations répressives, portant sur des fraudes significatives. Elle atteint 31,4 % en 2012, contre 29,9 % en 2011, pour un objectif fixé à 29 %.
 
 Cette progression démontre l’efficacité des méthodes et de l’organisation de la DGFiP dans la détection et le traitement des circuits frauduleux. En particulier, elle confirme le positionnement des services de recherche en la matière : ces derniers sont à l’origine de 58,9 % de ces affaires.
 
-♦ Une orientation vers les enjeux budgétaires les plus importants
+- Une orientation vers les enjeux budgétaires les plus importants
 
 Les droits nets rappelés ont progressé passant de 8,35 milliards d’euros (auxquels s’ajoutent 2,47 milliards de pénalités) en 2011 à 9,08 milliards d’euros (auxquels s’ajoutent 3,24 milliards de pénalités) en 2012.
 
@@ -5356,7 +5348,7 @@ Le tableau suivant présente la répartition des rectifications en fonction de l
 
 (1) Dégrèvements résultant, pour l’essentiel, de compensation entre l’impôt sur le revenu et l’impôt sur les sociétés. (2) Total tous impôts confondus, y compris les impositions directes locales, les droits d’enregistrement et les autres impôts.
 
-♦ Un contrôle mieux accepté L’amélioration des relations avec les contribuables vérifiés est complémentaire à la lutte contre les comportements les plus frauduleux. Elle constitue l’un des axes majeurs de la mission de contrôle fiscal. S’agissant des délais d’intervention, la part des opérations dont la durée sur place est inférieure à 9 mois se maintient à un haut niveau, respectivement 88,1 % pour les grandes entreprises et 98,4 % pour les PME, participant ainsi à la limitation des contraintes qu’impose la vérification pour les contribuables. La part des contrôles ciblés est en léger recul de 0,5 point pour représenter 23,2 % des opérations réalisées en 2012. Ces interventions, plus rapides, s'inscrivent dans la démarche d'allégement des contraintes pour les contribuables concernés, tout en renforçant la réactivité de l’administration face aux pratiques frauduleuses mais également en assurant une présence fiscale sur l’ensemble du territoire. La conséquence de cette volonté d’adapter le temps passé dans l’entreprise en fonction des enjeux ou des risques est, sur plusieurs années, une diminution de la durée moyenne des contrôles externes (vérification de comptabilité et examen de la situation fiscale personnelle), qui est passée de 255 jours en 2001 à 228 jours en 2012. Par ailleurs, la procédure de régularisation offerte depuis 2005 dans le cadre des vérifications de comptabilité des entreprises est en léger recul pour atteindre 6,8 % des contrôles réalisés en 2012 : 3 575 entreprises de bonne foi et respectueuses de leurs obligations déclaratives ont pu régulariser leur situation fiscale en cours de contrôle moyennant le paiement immédiat des impositions dues et d’un intérêt de retard réduit pour un montant global de plus de 473 millions d’euros, soit 5,2 % des rappels totaux. Le contrôle est ainsi terminé plus rapidement pour le contribuable et les sommes plus rapidement encaissées par l’État. 3. LE CONTRÔLE SUR PIÈCES
+- Un contrôle mieux accepté L’amélioration des relations avec les contribuables vérifiés est complémentaire à la lutte contre les comportements les plus frauduleux. Elle constitue l’un des axes majeurs de la mission de contrôle fiscal. S’agissant des délais d’intervention, la part des opérations dont la durée sur place est inférieure à 9 mois se maintient à un haut niveau, respectivement 88,1 % pour les grandes entreprises et 98,4 % pour les PME, participant ainsi à la limitation des contraintes qu’impose la vérification pour les contribuables. La part des contrôles ciblés est en léger recul de 0,5 point pour représenter 23,2 % des opérations réalisées en 2012. Ces interventions, plus rapides, s'inscrivent dans la démarche d'allégement des contraintes pour les contribuables concernés, tout en renforçant la réactivité de l’administration face aux pratiques frauduleuses mais également en assurant une présence fiscale sur l’ensemble du territoire. La conséquence de cette volonté d’adapter le temps passé dans l’entreprise en fonction des enjeux ou des risques est, sur plusieurs années, une diminution de la durée moyenne des contrôles externes (vérification de comptabilité et examen de la situation fiscale personnelle), qui est passée de 255 jours en 2001 à 228 jours en 2012. Par ailleurs, la procédure de régularisation offerte depuis 2005 dans le cadre des vérifications de comptabilité des entreprises est en léger recul pour atteindre 6,8 % des contrôles réalisés en 2012 : 3 575 entreprises de bonne foi et respectueuses de leurs obligations déclaratives ont pu régulariser leur situation fiscale en cours de contrôle moyennant le paiement immédiat des impositions dues et d’un intérêt de retard réduit pour un montant global de plus de 473 millions d’euros, soit 5,2 % des rappels totaux. Le contrôle est ainsi terminé plus rapidement pour le contribuable et les sommes plus rapidement encaissées par l’État. 3. LE CONTRÔLE SUR PIÈCES
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Résultats du contrôle fiscal Voies et Moyens I PLF 2014 -->
@@ -5365,7 +5357,7 @@ A l’instar du contrôle fiscal externe, le contrôle sur pièces (CSP) met en 
 
 L'objectif est de mieux détecter les dossiers frauduleux présentant des enjeux importants en vue notamment de la programmation du contrôle fiscal externe, tout en continuant à rectifier rapidement du bureau les situations qui le permettent.
 
-♦ Le CSP des professionnels
+- Le CSP des professionnels
 
 Pour les impôts professionnels, l’objectif est de combiner l’amélioration de l’assiette de l’impôt avant contrôle, la couverture du tissu fiscal et le recentrage sur les enjeux importants.
 
@@ -5377,7 +5369,7 @@ S’agissant des résultats, le CSP de l’impôt sur les sociétés progresse l
 
 En matière de taxes sur le chiffre d’affaires, le nombre de dossiers redressés continue en 2012 de décroître mais dans une moindre mesure qu’en 2011 (respectivement −3,8 % et −20,6 %), tandis que les droits progressent (4,1 %).
 
-♦ Le CSP des particuliers
+- Le CSP des particuliers
 
 En impôt sur le revenu, les résultats de l’année 2012 se caractérisent par une légère augmentation des droits rappelés (3 %) alors même que le nombre de dossiers continuent de décroître (−4 %). Le montant des pénalités augmente de 18 % par rapport à 2011.
 
@@ -5542,12 +5534,12 @@ LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2009-2010)
 | 2. Majorations et frais de poursuites | 178 | 178 | 1 | 1 | 179 | 179 |
 | Total A | 2 540 | 2 540 | 24 | 24 | 2 564 | 2 564 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| ♦ en % | 22,61 | 20,4 | 8,67 | 2,29 | 22,47 | 20,22 |
-| ♦ en montant (en millions €) | 574 | 518 | 2 | 1 | 576 | 519 |
+| en % | 22,61 | 20,4 | 8,67 | 2,29 | 22,47 | 20,22 |
+| en montant (en millions €) | 574 | 518 | 2 | 1 | 576 | 519 |
 | Total B | 574 | 518 | 2 | 1 | 576 | 519 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| ♦ Paiements effectifs | 806 | 870 | 12 | 13 | 818 | 883 |
-| ♦ Dégrèvements et admissions en non-valeur | 615 | 750 | 7 | 9 | 622 | 759 |
+| Paiements effectifs | 806 | 870 | 12 | 13 | 818 | 883 |
+| Dégrèvements et admissions en non-valeur | 615 | 750 | 7 | 9 | 622 | 759 |
 | Total C | 1 421 | 1 620 | 19 | 22 | 1 440 | 1 642 |
 | D. Restes à recouvrer (en millions €) | 1 119 | 920 | 6 | 3 | 1 125 | 923 |
 | E. Taux de recouvrement brut (C/A) [%] | 55,96 | 63,80 | 79,16 | 87,59 | 56,18 | 64,03 |
@@ -5558,22 +5550,22 @@ LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2009-2010)
 
 Au cours de l'année 2012, le taux de recouvrement brut sur les émissions des années 2009 et 2010 a augmenté par rapport à l'année 2011 :
 
-♦ de 7,84 points pour l'impôt sur le revenu et les prélèvements sociaux (63,80 % contre 55,96 %) ;
+- de 7,84 points pour l'impôt sur le revenu et les prélèvements sociaux (63,80 % contre 55,96 %) ;
 
-♦ de 8,43 points pour les autres impôts d’État (87,59 % contre 79,16 %) ;
+- de 8,43 points pour les autres impôts d’État (87,59 % contre 79,16 %) ;
 
-♦ de 7,85 points globalement (64,03 % contre 56,18 %).
+- de 7,85 points globalement (64,03 % contre 56,18 %).
 
 Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à l’année 2011 :
 
-♦ de 7,84 points pour l’impôt sur le revenu et les prélèvements sociaux (80,15 % contre 72,31 %) ;
+- de 7,84 points pour l’impôt sur le revenu et les prélèvements sociaux (80,15 % contre 72,31 %) ;
 
-♦ de 2,97 points pour les autres impôts d’État (89,64 % contre 86,67 %) ;
+- de 2,97 points pour les autres impôts d’État (89,64 % contre 86,67 %) ;
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2014 Résultats du contrôle fiscal Voies et Moyens I 195 -->
 
-♦ de 7,79 points globalement (80,26 % contre 72,47 %).
+- de 7,79 points globalement (80,26 % contre 72,47 %).
 
 Le montant des paiements effectifs au 31 décembre 2012 progresse de 64 M€ par rapport à celui observé au 31 décembre 2011.
 
@@ -5597,21 +5589,21 @@ Impôt sur le revenu et prélèvements sociaux Autres impôts d’État * Total
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 77,14 | 63,80 | 91,07 | 87,59 | 77,22 | 64,03 |
 | C. Cotes restant à solder | 22,86 | 36,20 | 8,93 | 12,41 | 22,78 | 35,97 |
-| ♦ Réclamations suspensives | 35,84 | 50,95 | 24,00 | 5,11 | 35,82 | 50,80 |
-| ♦ Productions aux redressements et liquidations judiciaires | 7,41 | 5,40 | 8,00 | 13,37 | 7,42 | 5,43 |
-| ♦ Admissions en non-valeur | 2,59 | 2,67 | 0,00 | 0,00 | 2,58 | 2,66 |
-| ♦ Dégrèvements en instance | 0,96 | 0,37 | 0,00 | 0,00 | 0,96 | 0,37 |
-| ♦ Moratoires imposés | 2,32 | 1,26 | 0,00 | 0,00 | 2,31 | 1,25 |
-| ♦ Poursuites et délais en cours | 50,88 | 39,35 | 68,00 | 81,52 | 50,91 | 39,49 |
+| Réclamations suspensives | 35,84 | 50,95 | 24,00 | 5,11 | 35,82 | 50,80 |
+| Productions aux redressements et liquidations judiciaires | 7,41 | 5,40 | 8,00 | 13,37 | 7,42 | 5,43 |
+| Admissions en non-valeur | 2,59 | 2,67 | 0,00 | 0,00 | 2,58 | 2,66 |
+| Dégrèvements en instance | 0,96 | 0,37 | 0,00 | 0,00 | 0,96 | 0,37 |
+| Moratoires imposés | 2,32 | 1,26 | 0,00 | 0,00 | 2,31 | 1,25 |
+| Poursuites et délais en cours | 50,88 | 39,35 | 68,00 | 81,52 | 50,91 | 39,49 |
 <!-- /tableau -->
 
 * y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
 
 Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre :
 
-♦ pour l'impôt sur le revenu et les prélèvements sociaux, 36,2 % des cotes, en montant, restent à recouvrer, ce qui représente 22,9 % du nombre des émissions ;
+- pour l'impôt sur le revenu et les prélèvements sociaux, 36,2 % des cotes, en montant, restent à recouvrer, ce qui représente 22,9 % du nombre des émissions ;
 
-♦ pour les autres impôts d’État, 12,4 % des cotes, en montant, restent à recouvrer, soit 8,9 % du nombre des émissions.
+- pour les autres impôts d’État, 12,4 % des cotes, en montant, restent à recouvrer, soit 8,9 % du nombre des émissions.
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Résultats du contrôle fiscal Voies et Moyens I PLF 2014 -->
@@ -5624,16 +5616,16 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 |  | Situation au 31/12/2011 | Situation au 31/12/2012 | Situation au 31/12/2011 | Situation au 31/12/2012 | Situation au 31/12/2011 | Situation au 31/12/2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › ♦ Émissions | 1 195 | 1 195 | 16 | 16 | 1 211 | 1 211 |
-| › ♦ Majorations et frais de poursuites | 61 | 90 | 0 | 0 | 61 | 90 |
+| › Émissions | 1 195 | 1 195 | 16 | 16 | 1 211 | 1 211 |
+| › Majorations et frais de poursuites | 61 | 90 | 0 | 0 | 61 | 90 |
 | Total A | 1 256 | 1 285 | 16 | 16 | 1 272 | 1 301 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › ♦ en % | 17,06 | 24,81 | 3,98 | 8,54 | 16,89 | 24,60 |
-| › ♦ en montant (en millions €) | 214 | 319 | 1 | 1 | 215 | 320 |
+| › en % | 17,06 | 24,81 | 3,98 | 8,54 | 16,89 | 24,60 |
+| › en montant (en millions €) | 214 | 319 | 1 | 1 | 215 | 320 |
 | Total B | 214 | 319 | 1 | 1 | 215 | 320 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 267 | 408 | 9 | 13 | 276 | 421 |
-| › ♦ Dégrèvements et admissions en non-valeur | 31 | 147 | 1 | 1 | 31 | 148 |
+| › Paiements effectifs (C1) | 267 | 408 | 9 | 13 | 276 | 421 |
+| › Dégrèvements et admissions en non-valeur | 31 | 147 | 1 | 1 | 31 | 148 |
 | › dont dégrèvements (C2) | 27 | 88 | 1 | 1 | 28 | 89 |
 | Total C | 298 | 555 | 10 | 14 | 307 | 569 |
 | D. Taux de recouvrement brut (C/A) [ %] | 23,70 | 43,20 | 58,73 | 87,09 | 24,15 | 43,76 |
@@ -5658,7 +5650,7 @@ La proportion du montant des suspensions légales de poursuites représente 24,6
 <!-- p. 197 -->
 <!-- entete-page: PLF 2014 Résultats du contrôle fiscal Voies et Moyens I 197 -->
 
-♦ Les émissions de 2012 :
+- Les émissions de 2012 :
 
 <!-- tableau id=p197-t161 pages=197 -->
 Situation au 31/12/2012 Total
@@ -5666,16 +5658,16 @@ Situation au 31/12/2012 Total
 |  | Impôt sur le revenu et prélèvements sociaux | Autres impôts d'État * | Montant | En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › ♦ Émissions | 1 470 | 25 | 1 495 |  |
-| › ♦ Majorations et frais de poursuites | 83 | 1 | 84 |  |
+| › Émissions | 1 470 | 25 | 1 495 |  |
+| › Majorations et frais de poursuites | 83 | 1 | 84 |  |
 | Total A | 1 553 | 26 | 1 579 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › ♦ en % | 24,33 | 4,82 |  | 24,01 |
-| › ♦ en montant (en millions €) | 378 | 1 | 379 |  |
+| › en % | 24,33 | 4,82 |  | 24,01 |
+| › en montant (en millions €) | 378 | 1 | 379 |  |
 | Total B | 378 | 1 | 379 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 307 | 13 | 320 | 92,42 |
-| › ♦ Dégrèvements et admissions en non-valeur | 26 | 1 | 27 | 7,58 |
+| › Paiements effectifs (C1) | 307 | 13 | 320 | 92,42 |
+| › Dégrèvements et admissions en non-valeur | 26 | 1 | 27 | 7,58 |
 | › dont dégrèvements (C2) | 21 | 1 | 22 |  |
 | Total C | 333 | 14 | 347 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [ %] | 21,44 | 54,11 |  | 21,98 |
@@ -5852,11 +5844,11 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Condamnations prononcées | 1 230 | 1 271 | 1 252 | 1 333 | 1 355 | 1 267 | 1 207 | 1 110 | 1 130 |
 | dont condamnations définitives | 617 | 650 | 697 | 667 | 716 | 629 | 606 | 602 | 564 |
 | Peines de prison : |  |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 544 | 544 | 615 | 588 | 594 | 513 | 496 | 495 | 412 |
-| › ♦ sans sursis | 41 | 71 | 73 | 65 | 59 | 66 | 68 | 67 | 75 |
+| › avec sursis | 544 | 544 | 615 | 588 | 594 | 513 | 496 | 495 | 412 |
+| › sans sursis | 41 | 71 | 73 | 65 | 59 | 66 | 68 | 67 | 75 |
 | Peines d'amendes : |  |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 16 | 20 | 7 | 23 | 9 | 18 | 10 | 11 | 10 |
-| › ♦ sans sursis | 246 | 267 | 243 | 246 | 268 | 208 | 201 | 182 | 164 |
+| › avec sursis | 16 | 20 | 7 | 23 | 9 | 18 | 10 | 11 | 10 |
+| › sans sursis | 246 | 267 | 243 | 246 | 268 | 208 | 201 | 182 | 164 |
 | › Interdiction d'exercer une profession commerciale ou libérale (1) | 41 | 33 | 44 | 38 | 55 | 49 | 57 | 54 | 74 |
 <!-- /tableau -->
 
@@ -5889,12 +5881,12 @@ La répartition des décisions de justice (y compris pour les affaires d’escro
 | Nature des décisions | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Condamnations prononcées | 44 | 46 | 90 | 150 | 123 | 87 |
-| ♦ dont condamnations définitives | 17 | 30 | 56 | 66 | 62 | 42 |
+| dont condamnations définitives | 17 | 30 | 56 | 66 | 62 | 42 |
 | Sanctions définitivement appliquées |  |  |  |  |  |  |
 | Peine d'emprisonnement sans amende | 20 | 14 | 24 | 42 | 46 | 31 |
-| ♦ dont ferme | 6 | 4 | 9 | 15 | 15 | 9 |
+| dont ferme | 6 | 4 | 9 | 15 | 15 | 9 |
 | Peine d’emprisonnement avec amende | 7 | 12 | 29 | 16 | 11 | 7 |
-| ♦ dont ferme | 7 | 1 | 7 | 4 | 4 | 1 |
+| dont ferme | 7 | 1 | 7 | 4 | 4 | 1 |
 | Amende seule | 0 | 2 | 3 | 6 | 5 | 4 |
 <!-- /tableau -->
 

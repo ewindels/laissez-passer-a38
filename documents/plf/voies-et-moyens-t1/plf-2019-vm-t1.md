@@ -327,50 +327,50 @@ Enfin, il rebudgétise ou ajuste les plafonds de diverses taxes affectées.
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 11 152 540 | 106 018 | -25 094 285 | 173 366 | -13 662 361 |
 | 1101 Impôt sur le revenu | 11 152 540 |  |  |  | 11 152 540 |
-| › ♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 11 152 540 |  |  |  | 11 152 540 |
+| › Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 11 152 540 |  |  |  | 11 152 540 |
 | 1499 Recettes diverses |  |  |  | 204 100 | 204 100 |
-| › ♦ Baisse du plafond de la taxe additionnelle à la cotisation foncière des entreprises affectée aux chambres de commerce et d'industrie. |  |  |  | 100 000 | 100 000 |
-| › ♦ Plafonnement des quotas carbone affectés à l'Agence nationale de l'habitat. |  |  |  | 18 600 | 18 600 |
-| › ♦ Rebudgétisation de la taxe sur les opérateurs de communications électroniques (TOCE) affectée au compte de concours financier "avances à l'audiovisuel public". |  |  |  | 85 500 | 85 500 |
+| › Baisse du plafond de la taxe additionnelle à la cotisation foncière des entreprises affectée aux chambres de commerce et d'industrie. |  |  |  | 100 000 | 100 000 |
+| › Plafonnement des quotas carbone affectés à l'Agence nationale de l'habitat. |  |  |  | 18 600 | 18 600 |
+| › Rebudgétisation de la taxe sur les opérateurs de communications électroniques (TOCE) affectée au compte de concours financier "avances à l'audiovisuel public". |  |  |  | 85 500 | 85 500 |
 | 1428 Prélèvement social sur les revenus du patrimoine |  |  | 3 320 772 |  | 3 320 772 |
-| › ♦ Affectation à l'État du produit du prélèvement sur les revenus du patrimoine jusqu'alors affecté aux administrations de Sécurité sociale. |  |  | 3 320 772 |  | 3 320 772 |
+| › Affectation à l'État du produit du prélèvement sur les revenus du patrimoine jusqu'alors affecté aux administrations de Sécurité sociale. |  |  | 3 320 772 |  | 3 320 772 |
 | 1429 Prélèvement social sur les produits de placement |  |  | 4 038 505 |  | 4 038 505 |
-| › ♦ Affectation à l'État du produit du prélèvement sur les produits de placement jusqu'alors affecté aux administrations de Sécurité sociale. |  |  | 4 038 505 |  | 4 038 505 |
+| › Affectation à l'État du produit du prélèvement sur les produits de placement jusqu'alors affecté aux administrations de Sécurité sociale. |  |  | 4 038 505 |  | 4 038 505 |
 | 1501 Taxe intérieure de consommation sur les produits énergétiques |  | 106 018 |  | -257 734 | -151 716 |
-| ♦ Relèvement du transfert de TICPE au profit de l'Agence de financement des infrastructures de transport de France (AFITF) en 2019. |  |  |  | -177 651 | -177 651 |
+| Relèvement du transfert de TICPE au profit de l'Agence de financement des infrastructures de transport de France (AFITF) en 2019. |  |  |  | -177 651 | -177 651 |
 | ♦ |  |  |  |  |  |
 | › Affectation d'une part de TICPE au financement du compte d'affectation |  |  |  |  |  |
 | › spéciale "Transition énergétique". |  |  |  | -80 083 | -80 083 |
 | ♦ |  |  |  |  |  |
 | › Recentralisation du revenu de solidarité active (RSA) en Guyane et à |  |  |  |  |  |
 | › Mayotte. |  | 110 228 |  |  | 110 228 |
-| › ♦ Réforme de la formation des masseurs-kinésithérapeutes. |  | -4 210 |  |  | -4 210 |
+| › Réforme de la formation des masseurs-kinésithérapeutes. |  | -4 210 |  |  | -4 210 |
 | › 1601 Taxe sur la valeur ajoutée ♦ Ajustement du transfert de TVA au profit des organismes de sécurité sociale. ♦ Mesure de transfert pour les prises en charge des contentieux du ministère des solidarités et de la santé. |  |  | -32 453 562 -32 464 841 11 279 |  | -32 453 562 -32 464 841 11 279 |
 | › 1714 Prélèvement sur les sommes versées par les organismes d'assurances et assimilés à raison des contrats d'assurances en cas de décès |  |  |  | -100 000 | -100 000 |
-| ›› ♦ Affectation d'une fraction de taxe sur les conventions d'assurances (TSCA) à Action Logement Services. |  |  |  | -100 000 | -100 000 |
+| ›› Affectation d'une fraction de taxe sur les conventions d'assurances (TSCA) à Action Logement Services. |  |  |  | -100 000 | -100 000 |
 | › 1799 Autres taxes |  |  |  | 57 000 | 57 000 |
-| ›› ♦ Diminution du plafond qui s'applique aux taxes et redevances perçues par les agences de l'eau. |  |  |  | 57 000 | 57 000 |
+| ›› Diminution du plafond qui s'applique aux taxes et redevances perçues par les agences de l'eau. |  |  |  | 57 000 | 57 000 |
 | › 1797 Taxe sur les transactions financières |  |  |  | 270 000 | 270 000 |
-| ›› ♦ Rebudgétisation de la fraction de la taxe sur les transactions financières (TTF) affectée à l'Agence française de développement (AFD). |  |  |  | 270 000 | 270 000 |
+| ›› Rebudgétisation de la fraction de la taxe sur les transactions financières (TTF) affectée à l'Agence française de développement (AFD). |  |  |  | 270 000 | 270 000 |
 | ›› Remboursements et dégrèvements | 11 152 540 |  |  |  | 11 152 540 |
 | ›› Remboursements et restitutions liés à la mécanique de l'impôt | 100 000 |  |  |  | 100 000 |
-| ›› ♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 100 000 |  |  |  | 100 000 |
+| ›› Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 100 000 |  |  |  | 100 000 |
 | ›› Remboursements et dégrèvements liés à des politiques publiques | 11 152 540 |  |  |  | 11 152 540 |
-| ›› ♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 5 639 540 |  |  |  | 5 639 540 |
-| ›› ♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 5 513 000 |  |  |  | 5 513 000 |
+| ›› Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 5 639 540 |  |  |  | 5 639 540 |
+| ›› Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 5 513 000 |  |  |  | 5 513 000 |
 | ›› Remboursements et dégrèvements liés à la gestion des produits de l’État | -100 000 |  |  |  | -100 000 |
-| ›› ♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | -200 000 |  |  |  | -200 000 |
-| ›› ♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 100 000 |  |  |  | 100 000 |
+| ›› Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | -200 000 |  |  |  | -200 000 |
+| ›› Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant. | 100 000 |  |  |  | 100 000 |
 | ›› Recettes non fiscales | -882 381 |  | 160 000 |  | -722 381 |
 | ›› 2209 Paiement par les administrations de leurs loyers budgétaires | -882 381 |  |  |  | -882 381 |
-| ›› ♦ Suppression des loyers budgétaires | -882 381 |  |  |  | -882 381 |
+| ›› Suppression des loyers budgétaires | -882 381 |  |  |  | -882 381 |
 | ›› 2303 Autres frais d'assiette et de recouvrement |  |  | 160 000 |  | 160 000 |
-| ›› ♦ Frais d’assiette et de recouvrement perçus au titre du transfert de TVA aux organismes de sécurité sociale |  |  | 160 000 |  | 160 000 |
+| ›› Frais d’assiette et de recouvrement perçus au titre du transfert de TVA aux organismes de sécurité sociale |  |  | 160 000 |  | 160 000 |
 | ›› Prélèvements sur les recettes de l'État |  | -14 397 |  |  | -14 397 |
 | ›› 3101 Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement |  | -6 274 |  |  | -6 274 |
-| ›› ♦ Diminution au titre de la recentralisation du RSA en Guyane et à Mayotte ainsi qu'au titre d'une recentralisation sanitaire dans un département. |  | -6 274 |  |  | -6 274 |
+| ›› Diminution au titre de la recentralisation du RSA en Guyane et à Mayotte ainsi qu'au titre d'une recentralisation sanitaire dans un département. |  | -6 274 |  |  | -6 274 |
 | ›› 3111 Fonds de mobilisation départementale pour l'insertion |  | -8 123 |  |  | -8 123 |
-| ›› ♦ Diminution au titre de la recentralisation du RSA en Guyane et à Mayotte. |  | -8 123 |  |  | -8 123 |
+| ›› Diminution au titre de la recentralisation du RSA en Guyane et à Mayotte. |  | -8 123 |  |  | -8 123 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -386,33 +386,33 @@ Enfin, il rebudgétise ou ajuste les plafonds de diverses taxes affectées.
 | --- | --- | --- |
 |  | Recettes fiscales | -3 222 530 |
 | 1101 | Impôt sur le revenu | -5 837 000 |
-| › | ♦ Abaissement des plafonds de la réduction d'impôt sur le revenu prévue en faveur des contribuables domiciliés dans les départements d'outre-mer. | 23 000 |
-| › | ♦ Prélèvement à la source. Encaissement en janvier 2020 par l'État d'une partie des recettes prélevées au mois de décembre 2019. Sans impact en comptabilité nationale. | -5 860 000 |
+| › | Abaissement des plafonds de la réduction d'impôt sur le revenu prévue en faveur des contribuables domiciliés dans les départements d'outre-mer. | 23 000 |
+| › | Prélèvement à la source. Encaissement en janvier 2020 par l'État d'une partie des recettes prélevées au mois de décembre 2019. Sans impact en comptabilité nationale. | -5 860 000 |
 | 1301 | Impôt sur les sociétés | 1 420 000 |
-| › | ♦ Modification du régime des acomptes d’impôt sur les sociétés pour les grandes entreprises ("5ème acompte"). | 1 500 000 |
-| › | ♦ Réforme du régime de l'intégration fiscale. | -80 000 |
+| › | Modification du régime des acomptes d’impôt sur les sociétés pour les grandes entreprises ("5ème acompte"). | 1 500 000 |
+| › | Réforme du régime de l'intégration fiscale. | -80 000 |
 | 1499 | Recettes diverses | -7 530 |
-| › | ♦ Suppression de taxes à faible rendement. | -7 530 |
+| › | Suppression de taxes à faible rendement. | -7 530 |
 | 1501 | Taxe intérieure de consommation sur les produits énergétiques | 980 000 |
-| › | ♦ Suppression progressive de l’avantage lié au tarif réduit de TICPE sur le gazole non routier. | 980 000 |
+| › | Suppression progressive de l’avantage lié au tarif réduit de TICPE sur le gazole non routier. | 980 000 |
 | 1601 | Taxe sur la valeur ajoutée | 162 000 |
-| › | ♦ Suppression de la TVA non perçue récupérable (TVA NPR). | 100 000 |
-| › | ♦ Mise en conformité du régime de TVA des services à la personne. | 62 000 |
+| › | Suppression de la TVA non perçue récupérable (TVA NPR). | 100 000 |
+| › | Mise en conformité du régime de TVA des services à la personne. | 62 000 |
 | 1714 | Prélèvement sur les sommes versées par les organismes d'assurances et assimilés à raison des contrats d'assurances en cas de décès | 100 000 |
-| › | ♦ Suppression de l'exonération de taxe sur les conventions d'assurances (TSCA) sur la garantie décès des contrats d'assurance emprunteur. | 100 000 |
+| › | Suppression de l'exonération de taxe sur les conventions d'assurances (TSCA) sur la garantie décès des contrats d'assurance emprunteur. | 100 000 |
 | 1774 | Taxe spéciale sur la publicité télévisée | -40 000 |
-| › | ♦ Fusion des taxes sur la publicité audiovisuelle. | -40 000 |
+| › | Fusion des taxes sur la publicité audiovisuelle. | -40 000 |
 |  | Remboursements et dégrèvements |  |
 | › | Recettes non fiscales | 4 500 |
 | › 2698 | Produits divers | 4 500 |
-| › | ♦ Prélèvement sur ressources accumulées de la Chambre nationale de la batellerie artisanale (CNBA) | 4 500 |
+| › | Prélèvement sur ressources accumulées de la Chambre nationale de la batellerie artisanale (CNBA) | 4 500 |
 | › | Prélèvements sur les recettes de l’État | -144 123 |
 | › 3122 | Dotation de compensation de la réforme de la taxe professionnelle | -65 000 |
-| ›› | ♦ Diminution au titre de la minoration des variables d'ajustement. | -65 000 |
+| ›› | Diminution au titre de la minoration des variables d'ajustement. | -65 000 |
 | › 3123 | Dotation pour transferts de compensations d'exonérations de fiscalité directe locale | -30 000 |
-| ›› | ♦ Diminution au titre de la minoration des variables d'ajustement. | -30 000 |
+| ›› | Diminution au titre de la minoration des variables d'ajustement. | -30 000 |
 | › 3134 | Dotation de garantie des reversements des fonds départementaux de taxe professionnelle | -49 123 |
-| ›› | ♦ Diminution au titre de la minoration des variables d'ajustement. | -49 123 |
+| ›› | Diminution au titre de la minoration des variables d'ajustement. | -49 123 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -740,7 +740,7 @@ Effet de l'évolution spontanée 0
 
 Mesures nouvelles, de périmètre ou de transfert 100 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 100 000
 
@@ -786,7 +786,7 @@ Effet de l'évolution spontanée 0
 
 Mesures nouvelles, de périmètre ou de transfert 5 513 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 5 513 000
 
@@ -800,7 +800,7 @@ Effet de l'évolution spontanée -137 000
 
 Mesures nouvelles, de périmètre ou de transfert -200 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 -200 000
 
@@ -1399,10 +1399,10 @@ Depuis le 1er janvier 2018, une fraction de TVA est affectée aux régions en re
 | --- | --- |
 | Effet de l'évolution spontanée de la TVA brute | 6 626 535 |
 | Mesures nouvelles, de périmètre ou de transfert | -32 291 562 |
-| ♦ Suppression de la TVA non perçue récupérable (TVA NPR). | 100 000 |
-| ♦ Mise en conformité du régime de TVA des services à la personne. | 62 000 |
-| ♦ Ajustement du transfert de TVA au profit des organismes de sécurité sociale. | -32 464 841 |
-| ♦ Mesuredetransfertpourlesprisesenchargedescontentieuxduministèredessolidaritésetdelasanté | 11 279 |
+| Suppression de la TVA non perçue récupérable (TVA NPR). | 100 000 |
+| Mise en conformité du régime de TVA des services à la personne. | 62 000 |
+| Ajustement du transfert de TVA au profit des organismes de sécurité sociale. | -32 464 841 |
+| Mesuredetransfertpourlesprisesenchargedescontentieuxduministèredessolidaritésetdelasanté | 11 279 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -2321,11 +2321,11 @@ Mesures antérieures au présent PLF 681 430
 
 Mesures de loi de finances rectificative pour 2017 (II)
 
-♦ Recentrer le périmètre des taux réduits de la taxe intérieure sur la consommation finale d’électricité (TICFE) accordé à raison d’une activité industrielle sur les seuls opérateurs disposant au moins d’une installation industrielle caractérisée par son autonomie.Modification du a du C du 8 de l’article 266 quinquies C du code des douanes.Dispositions applicables aux consommations d’électricité dont le fait générateur intervient à compter d'une date fixée par décret et au plus tard au 1er juillet 2018.
+- Recentrer le périmètre des taux réduits de la taxe intérieure sur la consommation finale d’électricité (TICFE) accordé à raison d’une activité industrielle sur les seuls opérateurs disposant au moins d’une installation industrielle caractérisée par son autonomie.Modification du a du C du 8 de l’article 266 quinquies C du code des douanes.Dispositions applicables aux consommations d’électricité dont le fait générateur intervient à compter d'une date fixée par décret et au plus tard au 1er juillet 2018.
 
 Mesures de la loi de finances initiale pour 2018
 
-♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022
+- Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022
 
 ### Autres droits et recettes accessoires (ligne 1754)
 
@@ -2486,7 +2486,7 @@ La prévision est s’établit à 3 M€ en 2019, en tenant compte de l’impact
 | --- | --- |
 | Effet de l'évolution spontanée | 2 000 |
 | Mesures nouvelles, de périmètre ou de transfert | -40 000 |
-| ♦ Fusion des taxes sur la publicité audiovisuelle. | -40 000 |
+| Fusion des taxes sur la publicité audiovisuelle. | -40 000 |
 <!-- /tableau -->
 
 ### Redevances sanitaires d'abattage et de découpage (ligne 1776)
@@ -2776,7 +2776,7 @@ La prévision s’établit à 500 M€ en 2019, en tenant compte de la baisse du
 | --- | --- |
 | Effet de l'évolution spontanée | 128 000 |
 | Mesures nouvelles, de périmètre ou de transfert | 57 000 |
-| ♦ Diminution du plafond qui s'applique aux taxes et redevances perçues par les agences de l'eau. | 57 000 |
+| Diminution du plafond qui s'applique aux taxes et redevances perçues par les agences de l'eau. | 57 000 |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2955,7 +2955,7 @@ Effet de l'évolution spontanée 0
 
 Mesures nouvelles, de périmètre ou de transfert 100 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 100 000
 
@@ -2994,7 +2994,7 @@ Remboursements et dégrèvements liés à des politiques publiques
 <!-- p. 75 -->
 <!-- entete-page: PLF 2019 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 75 -->
 
-♦ Réduction homothétique de 10% des réductions et crédits d'impôt qui entrent dans le champ du plafonnement prévu à l’article 200-0 A du code général des impôts à l'exclusion du crédit d'impôt au titre des sommes versées pour l'emploi d'un salarié à domicile (199 sexdecies), du crédit d'impôt au titre des frais de garde des jeunes enfants, (200 quater B) et de la réduction d'impôt pour investissement locatif dans les DOM (199 undecies C).
+- Réduction homothétique de 10% des réductions et crédits d'impôt qui entrent dans le champ du plafonnement prévu à l’article 200-0 A du code général des impôts à l'exclusion du crédit d'impôt au titre des sommes versées pour l'emploi d'un salarié à domicile (199 sexdecies), du crédit d'impôt au titre des frais de garde des jeunes enfants, (200 quater B) et de la réduction d'impôt pour investissement locatif dans les DOM (199 undecies C).
 
 47 000
 
@@ -3044,7 +3044,7 @@ Effet de l'évolution spontanée 0
 
 Mesures nouvelles, de périmètre ou de transfert 5 513 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 5 513 000
 
@@ -3058,7 +3058,7 @@ Effet de l'évolution spontanée -137 000
 
 Mesures nouvelles, de périmètre ou de transfert -200 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 -200 000
 
@@ -3131,7 +3131,7 @@ Effet de l'évolution spontanée 0
 
 Mesures nouvelles, de périmètre ou de transfert 100 000
 
-♦ Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
+- Effet sur la décomposition de l'IR induit par la mise en oeuvre du prélèvement à la source et de la nouvelle nomenclature comptable l'accompagnant.
 
 100 000
 
@@ -3498,7 +3498,7 @@ Pour 2019, la suppression du dispositif de facturation des loyers budgétaires p
 | --- | --- |
 | Effet de l'évolution spontanée | -7 119 |
 | Mesures nouvelles, de périmètre ou de transfert | -882 381 |
-| ♦ Suppression des loyers budgétaires | -882 381 |
+| Suppression des loyers budgétaires | -882 381 |
 <!-- /tableau -->
 
 ### Produit de la cession d'éléments du patrimoine immobilier de l'État (ligne 2211)
@@ -3581,7 +3581,7 @@ Pour 2019, la prévision s’établit à 811 M€, en augmentation de 179 M€ p
 | --- | --- |
 | Effet de l'évolution spontanée | 18 951 |
 | Mesures nouvelles, de périmètre ou de transfert | 160 000 |
-| ♦ Frais d’assiette et de recouvrement perçus au titre du transfert de TVA aux organismes de sécurité sociale | 160 000 |
+| Frais d’assiette et de recouvrement perçus au titre du transfert de TVA aux organismes de sécurité sociale | 160 000 |
 <!-- /tableau -->
 
 ### Rémunération des prestations assurées par les services du Trésor Public au titre de la collecte de l'épargne (ligne 2304)
@@ -4337,7 +4337,7 @@ Effet de l'évolution spontanée -199 095
 
 Mesures nouvelles, de périmètre ou de transfert 4 500
 
-♦ Prélèvement sur ressources accumulées de la Chambre nationale de la batellerie artisanale (CNBA) 4 500
+- Prélèvement sur ressources accumulées de la Chambre nationale de la batellerie artisanale (CNBA) 4 500
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Recettes non fiscales Voies et Moyens I DIVERS PLF 2019 -->
@@ -4603,7 +4603,7 @@ Loi du 28 février 2017 de programmation relative à l'égalité réelle outre-m
 
 sociale et économique
 
-♦ Augmentation liée à l'évolution de la part d'octroi de mer revenant au Département (article 141 de la loin° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique).
+- Augmentation liée à l'évolution de la part d'octroi de mer revenant au Département (article 141 de la loin° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique).
 
 [^8]: 8 000
 
@@ -4664,7 +4664,7 @@ Loi du 28 février 2017 de programmation relative à l'égalité réelle outre-m
 
 sociale et économique
 
-♦ Augmentation liée à l'évolution de la part d'octroi de mer affectée à la collectivité territoriale de Guyane (article 141 de la loin° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique).
+- Augmentation liée à l'évolution de la part d'octroi de mer affectée à la collectivité territoriale de Guyane (article 141 de la loin° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique).
 
 9 000
 
@@ -5700,41 +5700,41 @@ L’exercice 2019 est également marqué par l’affectation à l’État du pro
 | SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L'URBANISME | 3 357 | 3 468 | 3 576 |
 | Taxes spéciales d'équipement | 539 | 564 | 607 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public foncier local -SMAF, Auvergne | 4 | 6 | 6 |
-| › ♦ Etablissement public foncier local du Dauphiné | 12 | 12 | 12 |
-| › ♦ Etablissement public foncier local de la Réunion | 13 | 13 | 13 |
-| › ♦ Etablissement public foncier local du département de la Haute-Savoie | 7 | 8 | 8 |
-| › ♦ Etablissement public foncier local des collectivités de Côte-d'Or | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Pays basque | 6 | 6 | 6 |
-| › ♦ Etablissement public foncier local de l'Ain | 5 | 5 | 5 |
-| › ♦ Etablissement public foncier local de la Savoie | 4 | 5 | 5 |
-| › ♦ Etablissement public foncier local du Doubs | 5 | 7 | 7 |
-| › ♦ Etablissement public foncier local des Landes | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier local de Perpignan-Méditerranée | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Grand Toulouse | 17 | 18 | 18 |
-| › ♦ Etablissement public foncier local Alsace (ex du Bas Rhin) | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local de Montauban | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local interdépartement cœur de France (ex du Loiret) | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier local Béarn - Pyrénées | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Tarn (ex de Castre Mazamet ) | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier local d'Agen | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier local de Martinique | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local de Loire Atlantique | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier local de Mayenne | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier de l'Oise | 7 | 7 | 7 |
-| › ♦ Etablissement public foncier de la Guadeloupe | 6 | 6 | 6 |
-| › ♦ Etablissement public foncier de Lorraine | 23 | 23 | 24 |
-| › ♦ Etablissement public foncier de Normandie | 13 | 13 | 14 |
-| › ♦ Etablissement public foncier de l'Ouest Rhône-Alpes | 29 | 29 | 30 |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côte d'Azur | 51 | 50 | 56 |
-| › ♦ Etablissement public foncier de la région Ile-de-France | 182 | 177 | 191 |
-| › ♦ Etablissement public foncier Nord-Pas-de-Calais | 71 | 68 | 71 |
-| › ♦ Etablissement public foncier de Nouvelle-Aquitaine | 9 | 23 | 35 |
-| › ♦ Etablissement public foncier d'Occitanie | 18 | 31 | 33 |
-| › ♦ Etablissement public foncier de Bretagne | 20 | 20 | 21 |
-| › ♦ Etablissement public foncier de Vendée | 9 | 9 | 9 |
-| › ♦ Etablissement public foncier et d'aménagement de Guyane | 3 | 3 | 4 |
-| › ♦ Etablissement public foncier et d'aménagement de Mayotte | 0 | 0 | 1 |
+| › Etablissement public foncier local -SMAF, Auvergne | 4 | 6 | 6 |
+| › Etablissement public foncier local du Dauphiné | 12 | 12 | 12 |
+| › Etablissement public foncier local de la Réunion | 13 | 13 | 13 |
+| › Etablissement public foncier local du département de la Haute-Savoie | 7 | 8 | 8 |
+| › Etablissement public foncier local des collectivités de Côte-d'Or | 4 | 4 | 4 |
+| › Etablissement public foncier local du Pays basque | 6 | 6 | 6 |
+| › Etablissement public foncier local de l'Ain | 5 | 5 | 5 |
+| › Etablissement public foncier local de la Savoie | 4 | 5 | 5 |
+| › Etablissement public foncier local du Doubs | 5 | 7 | 7 |
+| › Etablissement public foncier local des Landes | 0 | 0 | 0 |
+| › Etablissement public foncier local de Perpignan-Méditerranée | 4 | 4 | 4 |
+| › Etablissement public foncier local du Grand Toulouse | 17 | 18 | 18 |
+| › Etablissement public foncier local Alsace (ex du Bas Rhin) | 4 | 4 | 4 |
+| › Etablissement public foncier local de Montauban | 1 | 1 | 1 |
+| › Etablissement public foncier local interdépartement cœur de France (ex du Loiret) | 2 | 2 | 2 |
+| › Etablissement public foncier local Béarn - Pyrénées | 4 | 4 | 4 |
+| › Etablissement public foncier local du Tarn (ex de Castre Mazamet ) | 2 | 2 | 2 |
+| › Etablissement public foncier local d'Agen | 0 | 0 | 0 |
+| › Etablissement public foncier local de Martinique | 4 | 4 | 4 |
+| › Etablissement public foncier local de Loire Atlantique | 0 | 0 | 0 |
+| › Etablissement public foncier local de Mayenne | 0 | 0 | 0 |
+| › Etablissement public foncier de l'Oise | 7 | 7 | 7 |
+| › Etablissement public foncier de la Guadeloupe | 6 | 6 | 6 |
+| › Etablissement public foncier de Lorraine | 23 | 23 | 24 |
+| › Etablissement public foncier de Normandie | 13 | 13 | 14 |
+| › Etablissement public foncier de l'Ouest Rhône-Alpes | 29 | 29 | 30 |
+| › Etablissement public foncier de Provence-Alpes-Côte d'Azur | 51 | 50 | 56 |
+| › Etablissement public foncier de la région Ile-de-France | 182 | 177 | 191 |
+| › Etablissement public foncier Nord-Pas-de-Calais | 71 | 68 | 71 |
+| › Etablissement public foncier de Nouvelle-Aquitaine | 9 | 23 | 35 |
+| › Etablissement public foncier d'Occitanie | 18 | 31 | 33 |
+| › Etablissement public foncier de Bretagne | 20 | 20 | 21 |
+| › Etablissement public foncier de Vendée | 9 | 9 | 9 |
+| › Etablissement public foncier et d'aménagement de Guyane | 3 | 3 | 4 |
+| › Etablissement public foncier et d'aménagement de Mayotte | 0 | 0 | 1 |
 | › Textes législatifs : ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme |  |  |  |
 | › Participation des employeurs à l'effort de construction (PEEC) Organisme bénéficiaire : ♦ Action Logement Services Textes législatifs : ♦ Art. L. 313-1 du Code de la construction et de l'habitation | 1 749 | 1 843 | 1 752 |
 | › Taxe d'aéroport Organisme bénéficiaire : ♦ Personnes publiques ou privées exploitant des aérodromes dont le trafic embarqué ou débarqué s'élève au cours de la dernière année civile connue à plus de 5000 unités de trafic (UDT) Textes législatifs : ♦ Art. 1609 quatervicies du CGI | 1 022 | 1 012 | 1 028 |
@@ -5785,24 +5785,24 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |
 | Impôt net sur le revenu Mesures de loi de finances rectificative pour 2017 (II) ♦ Exonération d’impôt sur les bénéfices totale les deux premières années, puis s’appliquant à 75 %, 50 % et 25 % de l’assiette les trois années suivantes pour les PME créées entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser.L'exonération est réservée aux entreprises dont au moins la moitié des salariés réside dans le bassin minier.Création de l'article 44 sexdecies du code général des impôts. ♦ Prorogation de trois ans de la réduction d'impôt pour investissements et cotisation d'assurance de bois et forêts jusqu'au 31 décembre 2020.Modification de l'article 199 decies H du code général des impôts. ♦ Prorogation de trois ans du crédit d'impôt pour travaux forestiers et rémunérations versées pour la réalisation de contrats de gestion de bois et forêts jusqu'au 31 décembre 2020.Modification de l'article 200 quindecies du code général des impôts. ♦ Prorogation de trois ans du crédit d'impôt pour travaux forestiers et rémunérations versées pour la réalisation de contrats de gestion de bois et forêts jusqu'au 31 décembre 2020.Modification de l'article 200 quindecies du code général des impôts. ♦ Prorogation des exonérations existantes des plus-values immobilières en faveur des cessions directes ou indirectes réalisées au profit d’organismes en charge du logement social jusqu’au 31 décembre 2020.Modification du 7°, du 8° et du 9° du II de l'article 150 U du code général des impôts. Mesures de la loi de finances initiale pour 2018 ♦ Mise en oeuvre du prélèvement forfaitaire unique de droit commun au taux de 12,8% en IR et de 17,2% en PS sur les RCM et les PVM avec option pour la taxation au barème.L'abattement de 40% sur les dividendes est supprimé en cas de taxation au PFU ainsi que l'abattement de droit commun applicable aux PVM. Les PVM des dirigeants qui partent à la retraite bénéficient d'un abattement de 500 000 € ou de l'abattement pour durée de détention si ce dernier est plus avantageux. Application du PFU aux primes versés à compter du 27 septembre 2017 lorsque le montant total des encours est supérieur à 150 k€ (taxation de ces produits au prorata de l'encours dépassant 150 k€). Extension du champ des RCM aux intérêts des nouveaux PEL et CEL ouverts à compter du 1er janvier 2018.Entrée en vigueur au 1er janvier 2018. ♦ Imposition des plus-values professionnelles à l'impôt sur le revenu au taux de 12,8% au lieu de 16% ♦ Augmentation des seuils des régimes d'imposition des micro-entreprises. Relèvement du seuil à 170 000 € pour les activités de ventes et à 70 000 € pour les prestations de service et les activités non commerciales. Les seuils du micro-entrepreneur et du micro-social augmentent dans les mêmes proportions.Modification des articles 50-0 et 102 ter du CGI. Dispositions applicables aux exercices clos à compter du 31 décembre 2017. ♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 ♦ Maintenir jusqu’au 31 décembre 2019 les effets du classement des communes en ZRR pour celles qui en sont sorties au 1er juillet 2017 et qui ne sont pas des communes de montagne. Introduction d'un critère alternatif à la densité de population pour qu’une commune soit classée en ZRR, à savoir le déclin démographique depuis quarante ans dans les arrondissements à dominante rurale. | 0 0 0 0 0 -1 540 -25 -3 -72 0 | -4 -5 -3 -1 -10 -1 869 -25 -3 -156 -1 | -7 -5 -4 -1 -10 -1 869 -25 -3 -227 -2 | -10 -5 -4 -1 0 -1 869 -25 -3 -299 -4 | -8 0 -1 0 0 -1 869 -25 -3 -351 -4 |
-| ♦ Déductibilité à l'IR du supplément de contribution sociale généralisée résultant de l'augmentation de son taux.Majoration de 1,7 point de la part de CSG déductible des différentes catégories de revenus imposés au barème de l'impôt sur le revenu.Baisse des cotisations sociales.Modification de l'article 154 quinquies du CGI. Dispositions applicables à compter de l'imposition des revenus 2018.Impact avant prise en compte du PAS. ♦ Prorogation de 4 ans et recentrage de la réduction d'impôt en faveur de l'investissement locatif intermédiaire (dispositif "Pinel"). Dispositif réservé à compter du 1er janvier 2018 aux seules acquisitions ou constructions de logements réalisées dans les zones A, A bis et B1 du territoire.Modification de l'article 199 novovicies du CGI. Porogation jusqu'aux investissements réalisés au 31 décembre 2021. ♦ Maintenir le bénéfice du dispositif « Pinel » pour tous les logements situés dans des communes de la zone B2 ou C bénéficiant d’un agrément, dès lors que les permis de construire ont été délivrés au plus tard le 31 décembre 2017 et à la condition que ces logements soient acquis par les contribuables au plus tard le 31 décembre 2018.Modification de l'article 199 novovicies du CGI. ♦ Majoration à 25% du taux de la réduction d'impôt Madelin au titre des revenus 2018. Limitation de l'avantage fiscal accordé au titre des souscriptions au capital de fonds à la part du fonds effectivement investie dans les PME éligibles. Transposition à la réduction d’impôt « Madelin » du mécanisme de plafonnement des frais facturés par les intermédiaires en vigueur pour le dispositif « ISF-PME ».Dispositions conditionnées à l'autorisation de la commission européenne. ♦ Prorogation de trois ans de la réduction d'impôt SOFICA jusqu'en 2020.Modification de l'article 199 unvicies du code général des impôts. ♦ Prorogation d'un an de la réduction d'impôt Censi-Bouvard jusqu'en 2018. ♦ Prorogation d'un an et réforme du crédit d'impôt pour une transition énergétique. Exclusion des chaudières au fioul avec maintien du crédit d'impôt sur les chaudières à très haute performance énergétique jusqu'au 30 juin 2018. Maintien du crédit d'impôt sur les fenêtres à simple vitrage jusqu'au 30 juin 2018, le taux étant réduit à 15%. Exclusion des portes et des volets dès le 1er janvier. Extension du crédit aux équipements de raccordement à des réseaux de chaleur ou de froid et à la réalisation d'un audit énergétique comprenant des propositions permettant d'atteindre un très haut niveau énergétique. Maintien des dispositifs applicables auparavant dès lors qu'un devis a été signé et un acompte versé avant soit le 1er janvier, soit le 1 juillet 2018. Modification de l'article 200 quater du code général des impôts. ♦ Prorogation d'un an et réforme du crédit d'impôt pour une transition énergétique. Exclusion des chaudières au fioul avec maintien du crédit d'impôt sur les chaudières à très haute performance énergétique jusqu'au 30 juin 2018. Maintien du crédit d'impôt sur les fenêtres à simple vitrage jusqu'au 30 juin 2018, le taux étant réduit à 15%. Exclusion des portes et des volets dès le 1er janvier. Extension du crédit aux équipements de raccordement à des réseaux de chaleur ou de froid et à la réalisation d'un audit énergétique comprenant des propositions permettant d'atteindre un très haut niveau énergétique. Maintien des dispositifs applicables auparavant dès lors qu'un devis a été signé et un acompte versé avant soit le 1er janvier, soit le 1 juillet 2018. Modification de l'article 200 quater du code général des impôts. ♦ Prorogation de trois ans jusqu'en 2020 du crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes. Elargissement du champ aux dépenses liées à l’adaptation des logements à la perte d’autonomie ou au handicap.Modification de l'article 200 quater A du code général des impôts. ♦ Prorogation de trois ans jusqu'en 2020 du crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes. Elargissement du champ aux dépenses liées à l’adaptation des logements à la perte d’autonomie ou au handicap.Modification de l'article 200 quater A du code général des impôts. ♦ Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019.Modification puis abrogation de l'article 244 quater C du CGI. ♦ Prorogation de trois ans jusqu'en 2020 du crédit d'impôt en faveur de l'agriculture biologique et relèvement du montant du crédit d'impôt à 3 500 €.Modifications de l'article 244 quater L du code général des impôts.Dispositions applicables à compter des crédits d'impôt calculés à compter du 1er janvier 2018. ♦ Déductibilité à l'IR du supplément de contribution sociale généralisée résultant de l'augmentation de son taux. Majoration de 1,7 point de la part de CSG déductible des différentes catégories de revenus imposés au barème de l'impôt sur le revenu. Baisse des cotisations sociales. Modification de l'article 154 quinquies du CGI. Dispositions applicables à compter de l'imposition des revenus 2018. Interaction entre bascule CSG - cotisations sociales et passage au PAS. | 0 0 0 0 0 0 0 0 0 0 0 0 0 | -775 -59 -2 -60 -28 -9 -509 -370 -31 -36 143 -62 902 | -10 -159 -4 0 -28 -9 0 0 -31 -36 1 014 -62 -121 | -10 -360 -7 0 -28 -9 0 0 -31 -36 1 014 -62 435 | -10 -566 -7 0 0 -9 0 0 0 0 1 014 0 0 |
+| Déductibilité à l'IR du supplément de contribution sociale généralisée résultant de l'augmentation de son taux.Majoration de 1,7 point de la part de CSG déductible des différentes catégories de revenus imposés au barème de l'impôt sur le revenu.Baisse des cotisations sociales.Modification de l'article 154 quinquies du CGI. Dispositions applicables à compter de l'imposition des revenus 2018.Impact avant prise en compte du PAS. ♦ Prorogation de 4 ans et recentrage de la réduction d'impôt en faveur de l'investissement locatif intermédiaire (dispositif "Pinel"). Dispositif réservé à compter du 1er janvier 2018 aux seules acquisitions ou constructions de logements réalisées dans les zones A, A bis et B1 du territoire.Modification de l'article 199 novovicies du CGI. Porogation jusqu'aux investissements réalisés au 31 décembre 2021. ♦ Maintenir le bénéfice du dispositif « Pinel » pour tous les logements situés dans des communes de la zone B2 ou C bénéficiant d’un agrément, dès lors que les permis de construire ont été délivrés au plus tard le 31 décembre 2017 et à la condition que ces logements soient acquis par les contribuables au plus tard le 31 décembre 2018.Modification de l'article 199 novovicies du CGI. ♦ Majoration à 25% du taux de la réduction d'impôt Madelin au titre des revenus 2018. Limitation de l'avantage fiscal accordé au titre des souscriptions au capital de fonds à la part du fonds effectivement investie dans les PME éligibles. Transposition à la réduction d’impôt « Madelin » du mécanisme de plafonnement des frais facturés par les intermédiaires en vigueur pour le dispositif « ISF-PME ».Dispositions conditionnées à l'autorisation de la commission européenne. ♦ Prorogation de trois ans de la réduction d'impôt SOFICA jusqu'en 2020.Modification de l'article 199 unvicies du code général des impôts. ♦ Prorogation d'un an de la réduction d'impôt Censi-Bouvard jusqu'en 2018. ♦ Prorogation d'un an et réforme du crédit d'impôt pour une transition énergétique. Exclusion des chaudières au fioul avec maintien du crédit d'impôt sur les chaudières à très haute performance énergétique jusqu'au 30 juin 2018. Maintien du crédit d'impôt sur les fenêtres à simple vitrage jusqu'au 30 juin 2018, le taux étant réduit à 15%. Exclusion des portes et des volets dès le 1er janvier. Extension du crédit aux équipements de raccordement à des réseaux de chaleur ou de froid et à la réalisation d'un audit énergétique comprenant des propositions permettant d'atteindre un très haut niveau énergétique. Maintien des dispositifs applicables auparavant dès lors qu'un devis a été signé et un acompte versé avant soit le 1er janvier, soit le 1 juillet 2018. Modification de l'article 200 quater du code général des impôts. ♦ Prorogation d'un an et réforme du crédit d'impôt pour une transition énergétique. Exclusion des chaudières au fioul avec maintien du crédit d'impôt sur les chaudières à très haute performance énergétique jusqu'au 30 juin 2018. Maintien du crédit d'impôt sur les fenêtres à simple vitrage jusqu'au 30 juin 2018, le taux étant réduit à 15%. Exclusion des portes et des volets dès le 1er janvier. Extension du crédit aux équipements de raccordement à des réseaux de chaleur ou de froid et à la réalisation d'un audit énergétique comprenant des propositions permettant d'atteindre un très haut niveau énergétique. Maintien des dispositifs applicables auparavant dès lors qu'un devis a été signé et un acompte versé avant soit le 1er janvier, soit le 1 juillet 2018. Modification de l'article 200 quater du code général des impôts. ♦ Prorogation de trois ans jusqu'en 2020 du crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes. Elargissement du champ aux dépenses liées à l’adaptation des logements à la perte d’autonomie ou au handicap.Modification de l'article 200 quater A du code général des impôts. ♦ Prorogation de trois ans jusqu'en 2020 du crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes. Elargissement du champ aux dépenses liées à l’adaptation des logements à la perte d’autonomie ou au handicap.Modification de l'article 200 quater A du code général des impôts. ♦ Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019.Modification puis abrogation de l'article 244 quater C du CGI. ♦ Prorogation de trois ans jusqu'en 2020 du crédit d'impôt en faveur de l'agriculture biologique et relèvement du montant du crédit d'impôt à 3 500 €.Modifications de l'article 244 quater L du code général des impôts.Dispositions applicables à compter des crédits d'impôt calculés à compter du 1er janvier 2018. ♦ Déductibilité à l'IR du supplément de contribution sociale généralisée résultant de l'augmentation de son taux. Majoration de 1,7 point de la part de CSG déductible des différentes catégories de revenus imposés au barème de l'impôt sur le revenu. Baisse des cotisations sociales. Modification de l'article 154 quinquies du CGI. Dispositions applicables à compter de l'imposition des revenus 2018. Interaction entre bascule CSG - cotisations sociales et passage au PAS. | 0 0 0 0 0 0 0 0 0 0 0 0 0 | -775 -59 -2 -60 -28 -9 -509 -370 -31 -36 143 -62 902 | -10 -159 -4 0 -28 -9 0 0 -31 -36 1 014 -62 -121 | -10 -360 -7 0 -28 -9 0 0 -31 -36 1 014 -62 435 | -10 -566 -7 0 0 -9 0 0 0 0 1 014 0 0 |
 | › Impôt net sur les sociétés Mesures de loi de finances rectificative pour 2017 (II) ♦ Exonération d’impôt sur les bénéfices totale les deux premières années, puis s’appliquant à 75 %, 50 % et 25 % de l’assiette les trois années suivantes pour les PME créées entre le 1er janvier 2018 et le 31 décembre 2020 dans un bassin urbain à dynamiser.L'exonération est réservée aux entreprises dont au moins la moitié des salariés réside dans le bassin minier.Création de l'article 44 sexdecies du code général des impôts. Mesures de loi de finances rectificative pour 2017 (I) ♦ Institution d'une contribution exceptionnelle sur l'impôt sur les sociétés pour les sociétés réalisant plus de 1 Md€ de chiffre d'affaires et d'une contribution additionnelle à cette dernière pour les sociétés réalisant plus de 3 Md€ de chiffre d'affaires.Le taux des deux contributions est de 15%. Un acompte de 95% est versé avec l'acompte dû en décembre 2017. | 0 -5 111 | -4 -4 895 | -7 -4 895 | -10 -4 895 | -8 -4 895 |
-| › ♦ Mise en place d'un lissage du taux des contribution exceptionnelle et additionnelle pour respectivement les entreprises dont le chiffre d’affaires est compris entre 1 et 1,1 milliard d’euros et les entreprises dont le chiffre d'affaires est compris entre 3 et 3,1 milliards d’euros. | -33 | 39 | 39 | 39 | 39 |
+| › Mise en place d'un lissage du taux des contribution exceptionnelle et additionnelle pour respectivement les entreprises dont le chiffre d’affaires est compris entre 1 et 1,1 milliard d’euros et les entreprises dont le chiffre d'affaires est compris entre 3 et 3,1 milliards d’euros. | -33 | 39 | 39 | 39 | 39 |
 | Mesures de la loi de finances initiale pour 2018 |  |  |  |  |  |
-| › ♦ Diminution du taux normal de l'impôt sur les sociétés. | -1 170 | -3 570 | -6 654 | -8 882 | -10 974 |
-| › ♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 | -169 | -364 | -529 | -697 | -819 |
-| › ♦ Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL.Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | -2 | -6 | -9 | -12 | -15 |
-| › ♦ Prorogation de trois ans de l'application du taux réduit d'IS de 19% aux plus-values réalisées lors de la cession de locaux professionnels en vue de leur transformation en logements dans un délai de quatre ans. Extension du taux réduit d'IS aux cessions de terrains à bâtir lorsque le cessionnaire s'engage à y construire des logements dans le délai de quatre ans et recentrage du dispositif sur les zones géographiques les plus tendues.Modification de l'article 210 F du CGI et du III de l'article 10 de la loi de finances pour 2015. | 0 | -2 | -2 | -2 | 0 |
-| › ♦ Prorogation de trois ans jusqu'en 2020 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser.Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | 0 | -1 | -2 | -3 | -3 |
-| › ♦ Prorogation et réforme du prêt à taux zéro (PTZ). Le PTZ est prorogé de 4 ans aux prêts émis du 1er janvier 2018 au 31 décembre 2021. Le champ du PTZ est progressivement restreint pour les logements neufs aux zones les plus tendues selon le calendrier suivant: exclusion de la zone C en 2018 et de la zone B2 en 2019. Recentrage du PTZ sur l'ancien sur les zones les moins tendues (B2 et C). Evolutions réalisées à plafond de dépense générationnelle constant, soit 2,1 Md€.Modification du V de l'article 90 de la loi de finances pour 2011 et des articles .31-10-2 et L.31-10-3 du code de la construction et de l'habitation. | 0 | -161 | -395 | -624 | -855 |
-| › ♦ Maintenir le PTZ dans le neuf dans les zones B2 et C jusqu'en 2019 et maintenir le PTZ dans les communes couvertes par un contrat de redynamisation de sites de défense (CRSD). | 0 | -24 | -76 | -97 | -97 |
-| › ♦ Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019.Modification puis abrogation de l'article 244 quater C du CGI. | 0 | 361 | 2 410 | 2 410 | 2 410 |
-| › ♦ Effet retour - bascule CICE baisse de cotisations | 0 | 1 962 | 7 542 | 5 275 | 5 053 |
-| › ♦ Suppression du taux supérieur de 20% de la taxe sur les salaires. Modification du 2 bis de l'article 231 du CGI. Disposition applicable à la taxe sur les salaires due à raison des rémunérations versées à compter du 1er janvier 2018. | 0 | 60 | 30 | 30 | 30 |
-| › ♦ Suppression du crédit d’impôt pour dépenses de prospection commerciale.Suppression de l'article 244 quater H du code général des impôts.Dispositions applicables aux exercices ouverts à compter du 1er janvier 2018. | 0 | 18 | 18 | 18 | 18 |
-| › ♦ Suppression du crédit d’impôt pour dépenses de prospection commerciale.Suppression de l'article 244 quater H du code général des impôts.Dispositions applicables aux exercices ouverts à compter du 1er janvier 2018. | 0 | 4 | 4 | 4 | 4 |
-| › ♦ Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 0 | 542 | 3 615 | 3 615 | 3 615 |
-| › ♦ Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 0 | 648 | 4 323 | 7 667 | 13 875 |
+| › Diminution du taux normal de l'impôt sur les sociétés. | -1 170 | -3 570 | -6 654 | -8 882 | -10 974 |
+| › Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 | -169 | -364 | -529 | -697 | -819 |
+| › Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL.Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | -2 | -6 | -9 | -12 | -15 |
+| › Prorogation de trois ans de l'application du taux réduit d'IS de 19% aux plus-values réalisées lors de la cession de locaux professionnels en vue de leur transformation en logements dans un délai de quatre ans. Extension du taux réduit d'IS aux cessions de terrains à bâtir lorsque le cessionnaire s'engage à y construire des logements dans le délai de quatre ans et recentrage du dispositif sur les zones géographiques les plus tendues.Modification de l'article 210 F du CGI et du III de l'article 10 de la loi de finances pour 2015. | 0 | -2 | -2 | -2 | 0 |
+| › Prorogation de trois ans jusqu'en 2020 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser.Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | 0 | -1 | -2 | -3 | -3 |
+| › Prorogation et réforme du prêt à taux zéro (PTZ). Le PTZ est prorogé de 4 ans aux prêts émis du 1er janvier 2018 au 31 décembre 2021. Le champ du PTZ est progressivement restreint pour les logements neufs aux zones les plus tendues selon le calendrier suivant: exclusion de la zone C en 2018 et de la zone B2 en 2019. Recentrage du PTZ sur l'ancien sur les zones les moins tendues (B2 et C). Evolutions réalisées à plafond de dépense générationnelle constant, soit 2,1 Md€.Modification du V de l'article 90 de la loi de finances pour 2011 et des articles .31-10-2 et L.31-10-3 du code de la construction et de l'habitation. | 0 | -161 | -395 | -624 | -855 |
+| › Maintenir le PTZ dans le neuf dans les zones B2 et C jusqu'en 2019 et maintenir le PTZ dans les communes couvertes par un contrat de redynamisation de sites de défense (CRSD). | 0 | -24 | -76 | -97 | -97 |
+| › Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019.Modification puis abrogation de l'article 244 quater C du CGI. | 0 | 361 | 2 410 | 2 410 | 2 410 |
+| › Effet retour - bascule CICE baisse de cotisations | 0 | 1 962 | 7 542 | 5 275 | 5 053 |
+| › Suppression du taux supérieur de 20% de la taxe sur les salaires. Modification du 2 bis de l'article 231 du CGI. Disposition applicable à la taxe sur les salaires due à raison des rémunérations versées à compter du 1er janvier 2018. | 0 | 60 | 30 | 30 | 30 |
+| › Suppression du crédit d’impôt pour dépenses de prospection commerciale.Suppression de l'article 244 quater H du code général des impôts.Dispositions applicables aux exercices ouverts à compter du 1er janvier 2018. | 0 | 18 | 18 | 18 | 18 |
+| › Suppression du crédit d’impôt pour dépenses de prospection commerciale.Suppression de l'article 244 quater H du code général des impôts.Dispositions applicables aux exercices ouverts à compter du 1er janvier 2018. | 0 | 4 | 4 | 4 | 4 |
+| › Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 0 | 542 | 3 615 | 3 615 | 3 615 |
+| › Baisse du taux du CICE à 6% en 2018 et suppression du crédit d'impôt pour les rémunérations versées à compter de 2019. Modification puis abrogation de l'article 244 quater C du CGI. | 0 | 648 | 4 323 | 7 667 | 13 875 |
 | Taxe nette sur la valeur ajoutée Mesures de la loi de finances initiale pour 2018 ♦ Extension de l'exonération de TVA applicable aux psychothérapeutes et psychologues. Extension de l'exonération de TVA aux soins dispensés par les psychologues et psychothérapeutes qui se voient reconnaître les qualifications professionnelles requises pour l'usage du titre.Modification du 1° du 4 de l'article 261 du CGI. Dispositions applicables aux faits générateurs intervenus à compter du 1er janvier 2018. ♦ Relèvement de 5,5% à 10% du taux de TVA applicable aux opérations d’acquisitions de terrains à bâtir, de construction (LASM) ou vente des logements locatifs neufs (i.e. hors accession ou secteur médico-social) ou de travaux de rénovation portant sur ces mêmes immeubles. Réduction du délai de liquidation des LASM portant sur ces immeubles à 3 mois à compter de l’achèvement de l’immeuble. Entrée en vigueur pour toutes les opérations dont l’achèvement intervient à compter du 1er janvier 2018.Modification de l'article 278 sexies du code général des impôts. ♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 ♦ Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL.Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. | -14 800 341 10 | -15 950 670 27 | -15 615 988 41 | -15 615 1 306 54 | -15 615 1 542 68 |
 | › TICPE nette Mesures de la loi de finances initiale pour 2018 ♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 ♦ Suppression de l'exonération de TICPE dont bénéficie le GPL des indices 31 et 32 pour leur utilisation à des fins de combustible. Un remboursement partiel accordé aux exploitants agricoles au delà de 0,91 € par centaine de kilogrammes nets de GPL.Modification de l'article 265 du code des douanes et du II de l'article 32 la loi de finances pour 2014. ♦ Compensation des transferts de compétences aux régions et aux départements par attribution d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) ♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 | 3 263 80 -55 -282 | 6 036 197 -35 -887 | 8 796 275 -16 -1 426 | 11 551 357 -16 -1 966 | 13 284 440 -16 -2 389 |
 | Autres impôts directs et taxes assimilées Mesures de loi de finances rectificative pour 2017 (II) ♦ Recentrer le périmètre des taux réduits de la taxe intérieure sur la consommation finale d’électricité (TICFE) accordé à raison d’une activité industrielle sur les seuls opérateurs disposant au moins d’une installation industrielle caractérisée par son autonomie.Modification du a du C du 8 de l’article 266 quinquies C du code des douanes.Dispositions applicables aux consommations d’électricité dont le fait générateur intervient à compter d'une date fixée par décret et au plus tard au 1er juillet 2018. Mesures de la loi de finances initiale pour 2018 ♦ Trajectoire de la composante carbone pour la période 2018-2022 et conséquences en matière de tarifs des taxes intérieures de consommation. Valeur de la tonne de carbone fixée à 44,6 € en 2018, 55 € en 2019, 65,4 € en 2020, 75,8 € en 2021 et 86,2 € en 2022.Fixation du tarif de CSPE sur la période 2018-2022 ♦ Dégrèvement de la taxe d'habitation de la résidence principale des foyers dont les revenus n'excèdent pas 27 000 € de rfr pour une part majorés de 8 000 € pour les deux demi-parts suivantes puis de 6 000 € par demi-part suivante.Le droit à dégrèvement est dégressif pour les foyers dont les ressources se situent entre ces limites et celles de 28 000 € pour une part, majorés de 8 500 € pour les deux demi-parts suivantes puis de 6 000 € par demi-part supplémentaire. Le dégrèvement est de 30% en 2018, 65% en 2019 et de 100 % à compter de 2018.Création de l'article 1414 C du CGI, modification des articles 1413 bis, 1414 A et 1414B du CGI. ♦ Dégrèvement à 100% de la cotisation de taxe d’habitation établie au titre de 2018 ou de 2019 pour les contribuables qui respecte les conditions de revenu pour l’application du nouveau dégrèvement de taxe d’habitation prévu à l’article 1414 C du CGI et qui bénéficient, au titre de ces années, des dispositions du 2° du I bis de l’article 1414 du CGI. Ces dispositions s’appliquent également, sous les mêmes conditions de revenus, aux contribuables qui ont bénéficié du maintien de l’exonération au titre de 2017 susmentionné | 60 581 -3 040 -210 | 120 1 202 -6 590 -410 | 120 1 775 -10 130 0 | 120 2 345 -10 130 0 | 120 2 915 -10 130 0 |

@@ -1268,11 +1268,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1758,11 +1754,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2385,8 +2377,6 @@ Les investissements correspondant aux acquisitions d’immobilisations prévues 
 
 - Les investissements hors réhabilitation (moyens techniques, développements numériques, patrimoine mobilier et immobilier) s’élèvent à 50,7 M€ en 2022 (en hausse de +6,4 M€ par rapport à 2021 notamment sur les investissements au sein de la Maison de la radio, les SI métiers & gestion et les développements numériques) et ceux liés à la sécurité informatique à 1,6 M€ ;
 
-•
-
 - Le montant des investissements consacrés aux travaux de la réhabilitation s’élève à 33,6 M€, dont 13,1 M€ au titre des nouvelles opérations, soit un niveau en hausse par rapport à 2021 (+10 M€) et en ligne avec le Budget Initial 2022. Ces investissements sont notamment financés par :
 
 - une dotation d’investissement inscrite en base prise sur la CAP de 10,4 M€ ;
@@ -2442,11 +2432,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2606,11 +2592,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses «  tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord  » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2621,7 +2607,7 @@ RF I
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses «  tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -3478,11 +3464,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4219,11 +4201,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4818,11 +4796,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

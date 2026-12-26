@@ -2493,16 +2493,16 @@ Le parc de CPH devrait compter à fin 2021 8 710 financées sur le programme 10
 
 En complément des centres provisoires d’hébergement répartis sur tout le territoire, des dispositifs d’hébergement spécifiques ayant pour objectif de contribuer à la fluidité du dispositif national d’accueil dans des régions en tension sont financés, principalement en Île-de-France, Ils visent à favoriser les sorties des bénéficiaires d’une protection internationale des centres d’accueil pour demandeurs d’asile (CADA) et des centres provisoires d’hébergement (CPH) :
 
-— le dispositif provisoire d’hébergement des réfugiés statutaires (DPHRS), mis en place par France terre d’asile (FTDA) à Paris en 2003. Ce dispositif permet l’accompagnement vers l’autonomie des ménages de réfugiés, non francophones et en difficulté sociale, Il contribue ainsi de manière significative à la fluidité globale du dispositif d’hébergement ;
+- le dispositif provisoire d’hébergement des réfugiés statutaires (DPHRS), mis en place par France terre d’asile (FTDA) à Paris en 2003. Ce dispositif permet l’accompagnement vers l’autonomie des ménages de réfugiés, non francophones et en difficulté sociale, Il contribue ainsi de manière significative à la fluidité globale du dispositif d’hébergement ;
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-— le dispositif d’accueil, d’hébergement et d’accompagnement des réfugiés (DAHAR) géré par France terre d’asile et France fraternités dans les Yvelines et en Seine-et-Marne. Ce dispositif mis en place en 2019 a pour finalité de favoriser le parcours d’inclusion sociale et d’intégration des bénéficiaires d’une protection internationale n’ayant pas acquis de stabilité en matière d’hébergement ;
+- le dispositif d’accueil, d’hébergement et d’accompagnement des réfugiés (DAHAR) géré par France terre d’asile et France fraternités dans les Yvelines et en Seine-et-Marne. Ce dispositif mis en place en 2019 a pour finalité de favoriser le parcours d’inclusion sociale et d’intégration des bénéficiaires d’une protection internationale n’ayant pas acquis de stabilité en matière d’hébergement ;
 
-— le centre d'accueil et d'insertion des réfugiés (CAIR) géré par Aurore. Ce centre de 200 places, créé en 2019 à Paris, prend en charge des bénéficiaires de la protection internationale qui sont insérés professionnellement ou en voie de l’être mais qui sont sans solution d’hébergement. Ce centre permet, en particulier, de favoriser l’accès de ce public à des dispositifs d’intermédiation locative et au logement.
+- le centre d'accueil et d'insertion des réfugiés (CAIR) géré par Aurore. Ce centre de 200 places, créé en 2019 à Paris, prend en charge des bénéficiaires de la protection internationale qui sont insérés professionnellement ou en voie de l’être mais qui sont sans solution d’hébergement. Ce centre permet, en particulier, de favoriser l’accès de ce public à des dispositifs d’intermédiation locative et au logement.
 
-— le dispositif d’hébergement et d’accompagnement transitoire géré par Solidarité Mayotte. Ce centre de 20 places a été créé en 2019 nà Mayotte à destination des réfugiés et des protégés subsidiaires les plus vulnérables afin de les accompagner vers l'autonomie.
+- le dispositif d’hébergement et d’accompagnement transitoire géré par Solidarité Mayotte. Ce centre de 20 places a été créé en 2019 nà Mayotte à destination des réfugiés et des protégés subsidiaires les plus vulnérables afin de les accompagner vers l'autonomie.
 
 Cette enveloppe contribue également à la prise en charge de publics LGBTI par la spécialisation d’une structure d’hébergement dans les Pays-de-la Loire.
 

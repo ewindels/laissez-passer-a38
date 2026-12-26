@@ -6373,7 +6373,7 @@ C’est dans ce cadre que le MESRI porte la campagne de schémas pluriannuels de
 
 Les faits marquants des opérateurs du programme 150 suivis dans le cadre du DPT sont présentés ci-dessous :
 
-### • UNIVERSITÉ DE LIMOGES
+### UNIVERSITÉ DE LIMOGES
 
 Les principaux projets immobiliers en cours pour cette université sont inscrits dans le contrat de plan État-région Nouvelle-Aquitaine 2015-2020 dont :
 
@@ -6383,7 +6383,7 @@ Les principaux projets immobiliers en cours pour cette université sont inscrits
 
 L’université de Limoges a demandé en 2018 un délai pour déposer son SPSI en raison de la validation d’un nouveau projet stratégique impactant fortement sa stratégie immobilière et nécessitant préalablement la refonte de son schéma directeur immobilier qui sera finalisé au cours de l’année 2020 et qui prévoit le développement du la technopole Ester, avec notamment la création d’une nouvelle école d’ingénieurs regroupant les formations déjà présentes sur le site. Les opérations proposées par l’université dans le cadre du prochain CPER 2021-2027 (en cours de négociation) reposeront sur la stratégie définie dans ce schéma directeur immobilier.
 
-### • UNIVERSITÉ PICARDIE JULES VERNE
+### UNIVERSITÉ PICARDIE JULES VERNE
 
 L’université a bénéficié du projet « la Citadelle, une opération immobilière d’envergure (21 000 m²), portée par Amiens Métropole. Ce projet, d’un coût total de 120 M€ financés dans les CPER 2007-2014 et 2015-2020, a consisté en la requalification d’un ancien site militaire au nord de la ville au profit des activités de formation et de recherche en sciences humaines et sociales (lettres, langues, histoire et géographie). Ce nouveau site mis en service depuis la rentrée universitaire 2018-2019 a libéré des locaux sur le Campus du Thil, situé au sud, à proximité du CHU.
 
@@ -6404,7 +6404,7 @@ Le SPSI de l’université remis en 2020 définit sa stratégie patrimoniale aut
 
 Les opérations du prochain CPER 2021-2027 (en cours de négociation) s’inscriront dans ces axes.
 
-### • UNIVERSITÉ D’ANGERS
+### UNIVERSITÉ D’ANGERS
 
 L’université d’Angers dispose d’un patrimoine dans un état assez satisfaisant car plus jeune que la moyenne des autres universités françaises (20 ans en moyenne).
 
@@ -6422,7 +6422,7 @@ Les enjeux de l’université pour les prochaines années seront un nouvel amén
 
 Par ailleurs, l’université a envisagé de se porter candidate à la dévolution du patrimoine lors de la prochaine vague qui pourrait être lancée d’ici la fin 2020.
 
-### • UNIVERSITÉ DE BESANÇON
+### UNIVERSITÉ DE BESANÇON
 
 Dans son SPSI validé en 2019, l’université de Besançon a rappelé sa volonté de maintenir toutes les implantations territoriales dans une logique d’aménagement du territoire en Franche-Comté et ses objectifs d’optimisation des usages des locaux, d’efficience énergétique, de mise aux normes des bâtiments exploités (sécurité, accessibilité, isolation thermique) et de valorisation du patrimoine classé.
 
@@ -6441,7 +6441,7 @@ Des réflexions sont en cours avec l’agglomération du Grand Besançon pour re
 
 Le futur CPER 2021-2027 (en cours de négociation) devra permettre à l’université de poursuivre sa stratégie immobilière.
 
-### • UNIVERSITÉ DE BRETAGNE OCCIDENTALE – BREST (UBO)
+### UNIVERSITÉ DE BRETAGNE OCCIDENTALE – BREST (UBO)
 
 La stratégie décrite par l’UBO dans le SPSI remis en juillet 2019 est la poursuite de la mise en œuvre de son schéma directeur immobilier élaboré en 2012 qui a pour objectif une meilleure maîtrise du parc immobilier. Ainsi, la préservation incluant la mise aux normes et l’optimisation sont ses priorités en vue d’exploiter dans de bonnes conditions le patrimoine et de le valoriser. L’université prévoit également d’adapter ses locaux aux évolutions pédagogiques et aux besoins de recherche, tout en prenant en compte la dimension environnementale et énergétique.
 
@@ -6457,7 +6457,7 @@ Par ailleurs, l’université travaille avec la métropole brestoise sur la dess
 
 Le prochain CPER 2021-2027 (en cours de négociation) pourrait permettre l’inscription des opérations envisagées dans ce cadre.
 
-### • UNIVERSITÉ DE CAEN
+### UNIVERSITÉ DE CAEN
 
 L’université de Caen fait partie des quatre universités retenues fin 2016 pour la mise en œuvre d’une deuxième vague de dévolution du patrimoine immobilier, décidée sur la base d’un rapport IGF-IGAENR de septembre 2016.
 
@@ -6478,7 +6478,7 @@ L’université continuera à bénéficier de financement dans le cadre des cont
 <!-- p. 171 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 171 DPT -->
 
-### • UNIVERSITÉ DE NANTES
+### UNIVERSITÉ DE NANTES
 
 L’université de Nantes déploie depuis 2012 une stratégie immobilière visant à développer et rationaliser son patrimoine, qu’elle a confirmé dans son SDIA élaboré en 2015 et son SPSI validé en 2019. Cette stratégie, qui a sous-tendu le choix des opérations inscrites au CPER 2015-2020 et la mise en œuvre de l’Opération Campus prometteur dont a bénéficié l’université, se décline selon trois axes :
 
@@ -6506,7 +6506,7 @@ Les études préalables de ces deux opérations (nouvelle faculté de santé et 
 
 L’université de Nantes a affiché son intention de se porter candidate lors la prochaine nouvelle vague de dévolution qui pourrait être lancée d’ici fin 2020.
 
-### • UNIVERSITÉ D’ORLÉANS
+### UNIVERSITÉ D’ORLÉANS
 
 L’université d’Orléans souhaite mettre en œuvre une stratégie immobilière de l’université qui repose sur trois objectifs majeurs, qui devraient être repris par l’université dans son SPSI, en cours de finalisation :
 
@@ -6529,7 +6529,7 @@ Les opérations inscrites au CPER 2015-2020, qui s’inscrivent dans cette strat
 
 Par ailleurs, l’université bénéficiera d’un projet à fort enjeu urbain : l’opération « Madeleine » à Orléans. Ce projet de 14 300 m² utiles vise au transfert de la composante droit-économie-gestion (4 200 étudiants) installée actuellement sur le campus de la Source vers la ZAC Carme-Madeleine, qui est constituée par une emprise foncière en centre-ville libérée par un ancien hôpital. Il comprendra la réhabilitation de l’ancien hôpital pour y accueillir un Learning center et l’administration ainsi que des bâtiments neufs à construire pour les amphithéâtres et salles d’enseignement. Le projet d’un coût estimé à 67 M€ sera financé sur deux générations de CPER, l’actuel et le prochain (en cours de négociation), avec un soutien financier important des collectivités locales.
 
-### • UNIVERSITÉ PARIS V – DESCARTES (NECKER)
+### UNIVERSITÉ PARIS V – DESCARTES (NECKER)
 
 L’université Paris V a fusionné au 1er janvier 2020 avec l’université Paris VII-Diderot et l’institut de physique du Globe (IPGP) pour devenir l’université de Paris. La nouvelle université fusionnée a demandé un report du dépôt de son SPSI au 2e semestre 2020 afin de définir sa stratégie immobilière.
 
@@ -6541,7 +6541,7 @@ Par ailleurs, l’ex-université Paris V bénéficie de plusieurs opérations im
 
 - la réhabilitation du site des Saints - Pères (site dédié à la santé) avec un financement CPER 2015-2020 de 7,8 M€.
 
-### • UNIVERSITÉ DE REIMS
+### UNIVERSITÉ DE REIMS
 
 Dans le cadre de son SPSI remis en 2019, l’université de Reims présente sa stratégie immobilière « Campus 3.0 », qui a pour objet de conforter l’université sur 3 sites à Reims :
 
@@ -6566,7 +6566,7 @@ Ce projet est défini dans un schéma directeur d’aménagement urbain et immob
 
 Le prochain CPER 2021-2027 (en cours de négociation) devrait permettre à l’université de poursuivre sa stratégie immobilière « Campus 3.0 ». Par ailleurs, sur les sites délocalisés de l’université (Charleville-Mézières, Châlons-en-Champagne et Troyes), des opérations immobilières sont en cours, financées hors CPER par les collectivités locales, qui permettent de rationaliser les besoins immobiliers et réduire les coûts d’exploitation.
 
-### • UNIVERSITÉ DE ROUEN
+### UNIVERSITÉ DE ROUEN
 
 La stratégie de l’université de Rouen, définie dans son SPSI validé en 2019, part du constat qu’une partie de son patrimoine, construit il y a une cinquantaine d’années, est dans l’état dégradé nécessitant une remise à niveau. Cette stratégie se décline donc en trois axes :
 
@@ -6586,7 +6586,7 @@ Les opérations du CPER 2015-2020 en cours, que l’université complète par de
 
 Le prochain CPER (en cours de négociation) devra permettre à l’université de poursuivre ses efforts en matière de remise à niveau de son patrimoine avec notamment la rénovation du patrimoine vétuste des années 1960 (Evreux et Mont-Saint-Aignan), la construction d’une nouvelle et unique bibliothèque sur le campus de Mont-Saint-Aignan, préalablement à la déconstruction des deux anciennes très vétustes, le développement du campus du Madrillet en lien avec les collectivités locales (schéma directeur immobilier et d’aménagement en cours).
 
-### • UNIVERSITÉ DE SAINT-ETIENNE
+### UNIVERSITÉ DE SAINT-ETIENNE
 
 L’université a envisagé un schéma directeur immobilier en phase avec sa stratégie de développement qui prévoit une organisation recentrée sur trois campus principaux thématiques, se recentrant ainsi le long de l’axe Nord/Sud de la ligne de tramway, proche des commerces, des logements et de la gare de Saint-Etienne, afin d’être plus attractive :
 
@@ -6606,7 +6606,7 @@ Les opérations prévues au CPER 2015-2020 traduisent la stratégie immobilière
 
 Dans le prochain CPER 2021-2027 (en cours de négociation), l’université souhaite mettre l’accent sur la transition énergétique et écologique de son parc immobilier.
 
-### • UNIVERSITÉ DE TOURS
+### UNIVERSITÉ DE TOURS
 
 L’université de Tours fait partie des quatre universités retenues fin 2016 pour la mise en œuvre d’une deuxième vague de dévolution du patrimoine immobilier.
 
@@ -6637,7 +6637,7 @@ Les opérations inscrites au CPER 2015-2020 s’inscrivent dans cette politique�
 
 Le prochain CPER 2021-2027 (en cours de négociation) permettra à l’université de poursuivre sa stratégie immobilière.
 
-### • UNIVERSITÉ DE DIJON
+### UNIVERSITÉ DE DIJON
 
 Dans son SPSI validé en 2020, l’université de Dijon a présenté sa stratégie immobilière qui consiste à conforter le campus dijonnais et rationaliser ses implantations délocalisées. Ces objectifs seront assurés par la réalisation des opérations inscrites dans le contrat de plan État-région Bourgogne-Franche-Comté 2015-2020, structurantes sur le plan régional, qui permettent d’améliorer les performances énergiques des bâtiments et leur mise en accessibilité.
 
@@ -6649,7 +6649,7 @@ Les deux opérations en cours financées dans le cadre du CPER les plus signific
 
 Dans le cadre du futur CPER 2021-2027 (en cours de négociation), l’université prévoit de mettre l’accent sur la poursuite de la rénovation énergique de son parc immobilier, ainsi que de moderniser les locaux de formation en santé. Par ailleurs, l’université a bénéficié du label campus innovant dans le cadre de l’Opération Campus lancée en 2008. Elle a signé dans ce cadre en 2013 un marché de partenariat d’une durée d’exploitation de 25 ans à partir de la mise à disposition des locaux intervenue mi 2015. Les investissements réalisés d’un coût de 24,8  M€ ont permis la rénovation énergétique du bâtiment Mirande, la construction de trois bâtiments (institut Marey / maison de la métallurgie, espace multiplex destiné à la vie étudiante, maison internationale des chercheurs-MIC). Le MESRI met en place annuellement des crédits pour contribuer au financement des redevances du PPP (de l’ordre de 0,7  M€ au titre de l’investissement et 0,9 M€ pour les frais financiers et de fonctionnement en 2020).
 
-### • UNIVERSITÉ PARIS X - PARIS NANTERRE
+### UNIVERSITÉ PARIS X - PARIS NANTERRE
 
 Les opérations inscrites au CPER 2015-2020 s’inscrivent dans la stratégie immobilière de l’université Paris X Nanterre dont l’axe fort est le développement durable et la transition environnementale :
 
@@ -6664,7 +6664,7 @@ Les opérations inscrites au CPER 2015-2020 s’inscrivent dans la stratégie im
 
 L’université envisage dans le cadre du prochain CPER 2021-2027 (en cours de négociation) de renforcer ses capacités d’accueil pour faire face à l’augmentation des effectifs étudiants.
 
-### • UNIVERSITÉ RENNES 1
+### UNIVERSITÉ RENNES 1
 
 L’université Rennes 1 a fait de la transition énergétique l’axe fort de sa politique immobilière, reposant sur une démarche de développement durable qui porte sur la qualité patrimoniale, l’optimisation des surfaces et la diminution des consommations énergétiques (efficacité et sobriété énergétiques, performance et énergies renouvelables, réhabilitations). Les opérations prévues dans le CPER 2015-2020 (44,8 M€ dont 19,7 M€ financés par l’État) s’inscrivent dans cette politique, l’université ayant intégré un volet énergétique aux projets de réhabilitation.
 
@@ -6692,7 +6692,7 @@ Dans le cadre de sa politique de maîtrise de ses consommations énergétiques, 
 
 L’université Rennes 1 dispose d’un bâtiment construit dans le cadre du campus prometteur breton C@mpus numérique, le pôle numérique du campus Beaulieu qui accueille les étudiants et enseignants de différentes activités liées au numérique (formation, co-working…).
 
-### • UNIVERSITÉ JEAN JAURÈS TOULOUSE 2
+### UNIVERSITÉ JEAN JAURÈS TOULOUSE 2
 
 L’enjeu de l’université a été ces quinze dernières années la restructuration-réhabilitation de son site principal, le campus du Mirail en l’intégrant dans le cadre d’un projet urbain plus vaste visant, notamment, à mieux articuler le campus avec les quartiers avoisinants et améliorer sa desserte en transports en commun. Ce campus a été édifié entre la fin des années 1960 et le début des années 1970. Extrêmement novateur dans sa conception, il s’est très rapidement avéré d’une capacité d’accueil insuffisante et a présenté, dès le départ, des dysfonctionnements importants en raison notamment de divers défauts de construction.
 
@@ -6707,7 +6707,7 @@ Ce projet a été réalisé en trois phases dont :
 
 Le MESRI met en place annuellement des crédits pour contribuer au financement des redevances du PPP (5,8 M€ au titre de l’investissement et 6,9 M€ pour les frais financiers et de fonctionnement en 2020). L’université a lancé des réflexions sur le refinancement du marché de partenariat du campus du Mirail et souhaite redéployer une part des économies ainsi générées sur la réhabilitation énergétique de son parc immobilier, en complément des opérations demandées dans le cadre du CPER 2021-2027 (en cours de négociation).
 
-### • UNIVERSITÉ DE CERGY-PONTOISE (CY CERGY UNIVERSITÉ)
+### UNIVERSITÉ DE CERGY-PONTOISE (CY CERGY UNIVERSITÉ)
 
 La politique immobilière de l’université, définie dans son SPSI en cours de validation, se décline en trois objectifs :
 
@@ -6727,7 +6727,7 @@ Dans le cadre de l’opération « campus Innovant », elle a prévu la créat
 
 Dans le cadre du CPER 2021-2027 (en cours de négociation), CY université envisage une opération d’ampleur, très structurante, qui consiste à réhabiliter et densifier la parcelle Hirsch à Cergy, site central mais aujourd’hui très vétuste.
 
-### • UNIVERSITÉ DE LA ROCHELLE
+### UNIVERSITÉ DE LA ROCHELLE
 
 L’université de La Rochelle est confrontée à un patrimoine vieillissant et énergivore. Consciente que le patrimoine est un véritable enjeu, l’axe fort de sa stratégie patrimoniale est la rénovation énergétique des bâtiments. À cet effet, il est prévu, dans le CPER 2015-2020, une opération de réhabilitation énergétique et thermique d’un montant de 5,15  M€ (dont 1,96 M€ financés par l’État) qui s’appuie sur les conclusions de l’audit énergétique pour cinq bâtiments.
 
@@ -6735,7 +6735,7 @@ Par ailleurs, la construction de la 2e tranche de l’Institut du Littoral, insc
 
 Le prochain CPER 2021-2027 (en cours de négociation) permettra à l’université de poursuivre la réhabilitation énergétique de son patrimoine immobilier.
 
-### • AIX-MARSEILLE UNIVERSITÉ
+### AIX-MARSEILLE UNIVERSITÉ
 
 Aix-Marseille université est une des quatre universités qui avaient été retenues fin 2016 pour la mise en œuvre d’une deuxième vague de dévolution du patrimoine immobilier. À l’issue d’un travail préparatoire qui l’a conduite à définir le périmètre des biens immobiliers à transférer sur la base d’une connaissance renforcée de son patrimoine et à élaborer un SPSI très développé aussi bien sur la partie diagnostic que la partie stratégie, l’université est passée à la dévolution depuis la signature de la décision de transfert par le MACP et le MESRI et de la convention de dévolution entre l’université et le MESRI le 18 avril 2019.
 
@@ -6764,7 +6764,7 @@ Les principales opérations immobilières de l’université, qu’elles soient 
 
 Le prochain CPER 2021-2027 (en cours de négociation) permettra à l’université de poursuivre la mise en œuvre de la stratégie immobilière définie dans son SPSI.
 
-### • UNIVERSITÉ DE BORDEAUX
+### UNIVERSITÉ DE BORDEAUX
 
 L’université de Bordeaux est une des quatre universités qui avaient été retenues fin 2016 pour la mise en œuvre d’une deuxième vague de dévolution du patrimoine immobilier. À l’issue d’un travail préparatoire qui l’a conduite à définir le périmètre des biens immobiliers à transférer sur la base d’une connaissance renforcée de son patrimoine et à élaborer un SPSI très développé, tant sur la partie diagnostic que la partie stratégie, l’université est passée à la dévolution depuis la signature de la décision de transfert par le MACP et le MESRI et de la convention de dévolution entre l’université et le MESRI le 15 juillet 2019.
 
@@ -6791,7 +6791,7 @@ L’opération Campus de Bordeaux présente un montage particulier avec une fil
 
 Le prochain CPER 2021-2027 (en cours de négociation) permettra à l’université de poursuivre la mise en œuvre de la stratégie immobilière définie dans son SPSI avec un accent sur la réhabilitation énergétique et la modernisation des espaces de recherche.
 
-### • UNIVERSITÉ GRENOBLE ALPES (UGA)
+### UNIVERSITÉ GRENOBLE ALPES (UGA)
 
 L’université Grenoble Alpes, issue de la fusion des trois ex-universités, Université Joseph Fourier, Université Pierre Mendès-France, Université Stendhal, est née le 1er janvier 2016. La fusion a permis à l’UGA d’avoir une vision globale et prospective au niveau du site, de favoriser une politique d’aménagement et de simplifier les relations entre les établissements.
 
@@ -6824,7 +6824,7 @@ Par ailleurs, l’université bénéfice d’opérations inscrites dans le CPER 
 
 L’UGA travaille depuis 2 ans à l’élaboration d’un programme conjoint d’actions et d’investissements ciblés sur l’amélioration de la performance énergétique des bâtiments existants et la décarbonation des campus. Certaines opérations de ce programme très ambitieux pourront être financées dans le cadre du prochain CPER 2021-2027 (en cours de négociation).
 
-### • UNIVERSITÉ DE CLERMONT-AUVERGNE
+### UNIVERSITÉ DE CLERMONT-AUVERGNE
 
 L’Université de Clermont Auvergne, créée le 1er janvier 2017, est la fusion des universités d’Auvergne Clermont 1 et Clermont 2. La particularité de cette université est qu’elle est propriétaire d’une partie de du patrimoine qu’elle occupe et qui correspond aux biens immobiliers de l’ancienne université Clermont 1.
 
@@ -6846,7 +6846,7 @@ L’axe « développement durable » se décline de façon opérationnelle de 
 
 Dans le SPSI remis mi 2020, l’université prévoit de poursuivre la rénovation énergétique mais aussi la politique de mutualisation et optimisation de ses locaux, notamment ceux dédiés à la recherche et de mise en conformité de son parc immobilier. Elle souhaite également développer les lieux de vie étudiante, insuffisants aujourd’hui. Le futur CPER 2021-2027 (en cours de négociation) devra lui permettre de répondre à ces objectifs.
 
-### • UNIVERSITÉ DE LILLE
+### UNIVERSITÉ DE LILLE
 
 L’Université de Lille est née en 2018 de la fusion des trois ex-universités lilloises Lille 1, Lille 2 et Lille 3. Elle a été labellisée « plan campus », en 2008, qui a permis la réalisation de grands chantiers immobiliers avec le soutien des collectivités territoriales :
 
@@ -6881,7 +6881,7 @@ Dans le cadre d’un avenant au CPER 2015-2020, l’université a souhaité enga
 
 Dans le cadre du prochain CPER 2021-2027 (en cours de négociation), l’université de Lille souhaite transformer ses campus en éco-quartiers et revaloriser son patrimoine bâti (réhabilitation énergétique et mise en conformité).
 
-### • ÉCOLE NATIONALE SUPÉRIEURE DES ARTS ET MÉTIERS (ENSAM)
+### ÉCOLE NATIONALE SUPÉRIEURE DES ARTS ET MÉTIERS (ENSAM)
 
 L’école nationale supérieure des Arts et Métiers (ENSAM) présente la particularité d’être au niveau de ses implantations : 11 sites dont 1 à Paris et 10 en régions : Aix-en Provence (13), Bastia (2B), Angers (49), Bordeaux-Talence (33), Châlons-en-Champagne (51), Cluny (71), Châlons-sur-Saône (71), Lille (59), Metz (57) et Le Bourget du Lac (73). Cette situation a constitué pendant plusieurs années un vrai handicap par manque de synthèse au niveau national. La création d’une direction chargée de l’immobilier a pour objectif d’y remédier.
 
@@ -6893,11 +6893,11 @@ L’établissement bénéficie par ailleurs de quatre opérations dans le CPER 2
 
 Dans son SPSI validé en 2020, l’ENSAM souhaite poursuivre une stratégie immobilière cohérente en s’engageant dans une démarche d’optimisation et de rationalisation des surfaces, d’amélioration du fonctionnement des installations et de la qualité d’accueil des étudiants, de réhabilitation énergétique. Les opérations envisagées dans le cadre du futur CPER 2021-2027 (en cours de négociation) devraient lui permettre de répondre à ces objectifs.
 
-### • INSTITUT DE PHYSIQUE DU GLOBE (IPG)
+### INSTITUT DE PHYSIQUE DU GLOBE (IPG)
 
 L’institut de physique du Globe a fusionné au 1er janvier 2020 avec les universités Paris V René Descartes et l’institut de physique du Globe immobilière. L’IPG, qui dispose de locaux neufs sur le site Cuvier, n’a aucune opération immobilière prévue à court terme.
 
-### • UNIVERSITÉ LYON 1 – CLAUDE BERNARD
+### UNIVERSITÉ LYON 1 – CLAUDE BERNARD
 
 L’université Lyon 1, dans son SPSI validé en 2020, a défini les grands axes de sa stratégie patrimoniale :
 
@@ -6938,7 +6938,7 @@ Par ailleurs, les crédits CPER ont également permis à l’université de dév
 
 Le prochain CPER 2021-2027 (en cours de négociation) devrait permettre à l’université de poursuivre la réhabilitation de son parc immobilier en traitant les sites qui n’étaient pas inclus dans le périmètre de l’Opération Campus ou dont la rénovation n’a pas été financée par le CPER actuel.
 
-### • INSTITUT NATIONAL DES SCIENCES APPLIQUÉES DE LYON (INSA LYON)
+- INSTITUT NATIONAL DES SCIENCES APPLIQUÉES DE LYON (INSA LYON)
 
 L’INSA de Lyon bénéficie de l’opération Campus Lyon qui comporte un certain nombre d’opérations d’envergure pour améliorer son patrimoine et les conditions de vie sur le Campus Lyontech La Doua où il est implanté :
 
@@ -6950,7 +6950,7 @@ L’INSA de Lyon bénéficie de l’opération Campus Lyon qui comporte un certa
 
 Dans le cadre du futur CPER 2021-2027 (en cours de négociation), l’INSA souhaite poursuivre sa réhabilitation notamment énergétique de son parc immobilier et son campus.
 
-### • UNIVERSITÉ LYON 2
+### UNIVERSITÉ LYON 2
 
 Dans le cadre de l’opération campus, l’université Lyon 2 a bénéficié d’un projet d’ampleur permettant la réhabilitation des bâtiments du site des Quais – Berges du Rhône afin de les remettre à niveau, notamment dans le domaine de la sécurité et de l’accessibilité et d’améliorer leur performance énergétique. Ce projet qui concerne également l’université Lyon 3 a porté sur 15 bâtiments représentant une surface totale de 68 000 m² pour un coût de 57,2 M€. L’opération campus a aussi permis la rénovation du Musée des Moulages (5,6 M€).
 
@@ -6963,7 +6963,7 @@ Dans son SPSI validé en 2019, l’université a présenté une stratégie immob
 
 Les opérations projetées pour le futur CPER 2021-2027 (en cours de négociation) s’ancrent dans cette stratégie, notamment la poursuite de la requalification du campus de la Porte des Alpes qui s’appuie sur un « plan guide », schéma directeur de développement du site élaboré en concertation avec les partenaires locaux.
 
-### • UNIVERSITÉ DE STRASBOURG
+### UNIVERSITÉ DE STRASBOURG
 
 L’université de Strasbourg bénéficie d’opérations structurantes dans le cadre du CPER et de l’opération Campus, qui lui permettent de réhabiliter une partie de son patrimoine en lieux cohérents et attractifs.
 
@@ -6977,7 +6977,7 @@ Dans son SPSI validé fin 2019, l’université de Strasbourg a axé sa stratég
 
 S’appuyant sur les conclusions d’un schéma directeur immobilier élaboré en 2019, l’université a prévu de candidater à la dévolution de son patrimoine dès l’annonce d’une prochaine vague.
 
-### • UNIVERSITÉ DE LORRAINE
+### UNIVERSITÉ DE LORRAINE
 
 L’université de Lorraine a bénéficié d’opérations structurantes dans le cadre du CPER et du plan Campus qui lui ont permis de structurer son patrimoine en pôles forts, visibles et attractifs.
 
@@ -7002,7 +7002,7 @@ Les opérations inscrites dans le CPER 2015-2020 représentent une enveloppe de 
 
 Dans le cadre du prochain CPER 2021-2027 (en cours de négociation), l’université de Lorraine envisage de poursuivre la rationalisation de ses sites nancéens avec la restructuration du Campus des Aiguillettes et du campus Lettres et sciences humaines.
 
-### • UNIVERSITÉ DE MONTPELLIER
+### UNIVERSITÉ DE MONTPELLIER
 
 Les orientations immobilières retenues dans le SPSI de l’université de Montpellier, validé en 2020, ont pour objectif d’améliorer les conditions de travail, d’études et de vie, de rendre les sites de l’université plus lisibles et cohérents, d’optimiser les surfaces et renforcer les mutualisations, de valoriser le parc immobilier en lui octroyant une dimension durable et responsable, de développer des projets innovants, de favoriser la lisibilité de ses formations et de prendre en compte le développement de sa recherche.
 
@@ -7541,7 +7541,7 @@ Aujourd’hui, sur le plan immobilier, le programme 155 ne porte plus de crédit
 
 (en m² de SUB) au 31.12.2019 - Source de données : Chorus RE-Fx
 
-### • VENTILATION PAR OCCUPANT ET PAR PROPRIÉTAIRE
+### VENTILATION PAR OCCUPANT ET PAR PROPRIÉTAIRE
 
 L’État et ses opérateurs occupent un parc immobilier de 96 795 576 m² SUB, réparti en France et à l'étranger, soit 59 487 707 m² occupés par l’État (61 %) et 30 602 427 m² (32 %) occupés par ses opérateurs.
 
@@ -7682,7 +7682,7 @@ L’État reste très majoritairement propriétaire des immeubles occupés par s
 
 La prise en compte des mouvements de biens (transferts de biens aux collectivités territoriales ou à des opérateurs, par exemple) et résiduellement les travaux d'amélioration continue de la qualité des données, menés par la direction de l'immobilier de l’État, constituent autant de facteurs d'évolution permanente des données entre deux exercices.
 
-### • VENTILATION PAR MINISTÈRE ET PAR PROPRIÉTAIRE
+### VENTILATION PAR MINISTÈRE ET PAR PROPRIÉTAIRE
 
 L’État reste très majoritairement propriétaire des immeubles qu'il occupe (79 % des surfaces). Les ministères des Armées et de l'Intérieur occupent respectivement 42 % et 24 % de la superficie totale à disposition des services de l’État.
 
@@ -7774,7 +7774,7 @@ En 2019, l’évolution à la hausse des surfaces du parc domanial s’explique 
 <!-- p. 202 -->
 <!-- entete-page: 202 Politique immobilière de l'État DPT ANNEXES PLF 2021 -->
 
-### • VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
+### VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 La part des biens situés en France représente 96 % des surfaces, dont 91 % en France métropolitaine et 4 % en Outre-mer. Les régions Île-de-France et Grand-Est concentrent presque un tiers des surfaces occupées par l'État.
 
@@ -7867,7 +7867,7 @@ La part des biens situés en France représente 96 % des surfaces, dont 91 % e
 <!-- p. 204 -->
 <!-- entete-page: 204 Politique immobilière de l'État DPT ANNEXES PLF 2021 -->
 
-### • VENTILATION PAR TYPE DE BÂTIMENT ET PAR PROPRIÉTAIRE
+### VENTILATION PAR TYPE DE BÂTIMENT ET PAR PROPRIÉTAIRE
 
 Les surfaces occupées par l'État sont majoritairement des immeubles à usage professionnel. Les locaux d'activité (commerces, bâtiments sanitaires ou sociaux, bâtiments techniques,  bâtiments agricoles ou d'élevage) représentent 31 %, les bureaux 30 % et les logements 26 %.
 
@@ -7923,7 +7923,7 @@ Les surfaces occupées par l'État sont majoritairement des immeubles à usage p
 
 (en m² de SUB) au 31.12.2019 - Source de données : Chorus RE-Fx
 
-### • VENTILATION PAR MINISTÈRE DE RATTACHEMENT ET PAR PROPRIÉTAIRE
+- VENTILATION PAR MINISTÈRE DE RATTACHEMENT ET PAR PROPRIÉTAIRE
 
 Les opérateurs de l’État occupent majoritairement des surfaces qui sont la propriété de l’État (63 %). Les opérateurs sous tutelle du ministère de l'Éducation nationale, de l'Enseignement supérieur, de la Recherche et de l'Innovation représentent 64 % du parc immobilier occupé par des opérateurs (il s'agit principalement du parc des universités et des CROUS - Centres régionaux des œuvres universitaires et scolaires).
 
@@ -8004,7 +8004,7 @@ Les variations à la baisse constatées entre 2018 et 2019 concernent principale
 <!-- p. 207 -->
 <!-- entete-page: PLF 2021 Politique immobilière de l'État ANNEXES 207 DPT -->
 
-### • VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
+### VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 Les surfaces occupées par les opérateurs de l'État sont majoritairement la propriété de l’État (63  %) et sont principalement situées en France (98 % dont 96 % en France métropolitaine et 2 % en Outre-mer).
 
@@ -8156,7 +8156,7 @@ Les surfaces occupées par les opérateurs de l'État sont majoritairement des b
 
 A. IMMEUBLES DE BUREAUX OCCUPÉS PAR L’ÉTAT
 
-### • VENTILATION PAR MINISTÈRE ET PAR PROPRIÉTAIRE
+### VENTILATION PAR MINISTÈRE ET PAR PROPRIÉTAIRE
 
 Le parc immobilier de type « bureau » est principalement occupé par le ministère de l'Intérieur (23 %), le ministère de l'Économie et des Finances (19 %) et le ministère des Armées (18 %). L'État est majoritairement propriétaire du parc immobilier de type « bureau » qu'il occupe (70 %).
 
@@ -8236,7 +8236,7 @@ Le parc immobilier de type « bureau » est principalement occupé par le minist
 <!-- p. 213 -->
 <!-- entete-page: PLF 2021 Politique immobilière de l'État ANNEXES 213 DPT -->
 
-### • VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
+### VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 <!-- tableau id=p213-t168 pages=213-214 -->
 Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (27 %).
@@ -8328,7 +8328,7 @@ Plus du quart du parc immobilier de type « bureau » occupé par l’État est 
 
 B. IMMEUBLES DE BUREAUX OCCUPÉS PAR LES OPÉRATEURS
 
-### • VENTILATION PAR MINISTÈRE DE RATTACHEMENT ET PROPRIÉTAIRE
+### VENTILATION PAR MINISTÈRE DE RATTACHEMENT ET PROPRIÉTAIRE
 
 Le parc immobilier de type « bureau » est majoritairement occupé par les opérateurs sous la tutelle du MESRI (37  %) et sous la tutelle du ministère des Affaires sociales et du travail (33 %), notamment Pôle emploi et l’AFPA. Les opérateurs de l'État sont propriétaires du parc immobilier de type « bureau » qu'ils occupent à hauteur de 35  % (45 % autres propriétaires, 27 % État et 4 % collectivités territoriales).
 
@@ -8434,7 +8434,7 @@ Les services de l’État se mobilisent pour assurer, via le module FI-AA de Cho
 
 ### A. TOUT TYPE DE BIENS
 
-### • VENTILATION PAR MINISTÈRE
+### VENTILATION PAR MINISTÈRE
 
 La ventilation par ministère résulte du rattachement des immobilisations aux différents programmes budgétaires. La répartition par propriétaire autre que l’État est réalisée au moyen de la catégorie d'immobilisation « mise à disposition ». La valeur du parc contrôlé par l'État et occupé par le ministère des Armées, par le ministère de la Justice et par le ministère de l’Intérieur représente plus de la moitié (67 %) de la valeur totale du parc immobilier contrôlé par l'État.
 
@@ -8512,7 +8512,7 @@ Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l�
 <!-- p. 218 -->
 <!-- entete-page: 218 Politique immobilière de l'État DPT ANNEXES PLF 2021 -->
 
-### • VENTILATION PAR RÉGION
+### VENTILATION PAR RÉGION
 
 La valeur du parc immobilier contrôlé par l'État en Île-de-France représente 41 % de la valeur totale. En 2018, l’Île-de-France a fait l’objet de la principale augmentation de la valeur totale, en raison notamment de la mise en service de la Direction régionale de la police judiciaire, dans le quartier des Batignolles à Paris, pour 162 500 000 € qui masque les effets liés à la cession à Paris d’une partie de l’îlot Saint Germain, rue Saint Dominique et de l’Hôtel de Vogüé, sis 18 rue de Martignac, valorisés respectivement à 29 millions d’euros et 27 millions d’euros dans Chorus. Au cours de l’année 2019, l’Île-de-France concentre la majorité des réévaluations à la hausse du parc contrôlé par l’État (site du Grand Balard + 153 M€, site de Bercy + 74 M€, notamment).
 
@@ -8670,7 +8670,7 @@ La part des bâtiments à usage de bureau représente 42 % du patrimoine immobi
 
 ### B. PARC CONTRÔLÉ DE TYPE BUREAU
 
-### • VENTILATION PAR MINISTÈRE
+### VENTILATION PAR MINISTÈRE
 
 La valeur du parc domanial de type « bureau » contrôlé par l’État dépend majoritairement du ministère de l’Économie et des Finances (27 %).
 
@@ -8747,7 +8747,7 @@ A contrario, la valeur du parc de type « bureau » mis à la disposition de l�
 <!-- p. 223 -->
 <!-- entete-page: PLF 2021 Politique immobilière de l'État ANNEXES 223 DPT -->
 
-### • VENTILATION PAR RÉGION
+### VENTILATION PAR RÉGION
 
 La région Île-de-France regroupe assez logiquement la majorité du parc immobilier de bureaux contrôlé par l'État, soit 59 %.
 

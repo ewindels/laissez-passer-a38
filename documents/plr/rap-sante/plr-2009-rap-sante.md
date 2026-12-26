@@ -2220,9 +2220,7 @@ L’écart constaté entre le montant des crédits de paiement inscrits en loi d
 
 - l’annulation de la réserve de précaution constituée sur les opérateurs à hauteur de 5 708 464 € ;
 
-- l’adaptation du montant de la subvention pour charges de service public du GIP ADALIS à ses besoins réels
-
-(-1 700 000 €).
+- l’adaptation du montant de la subvention pour charges de service public du GIP ADALIS à ses besoins réels (-1 700 000 €).
 
 <!-- p. 75 -->
 <!-- entete-page: PLR 2009 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 75 -->
@@ -5187,9 +5185,7 @@ Hors apurement de la dette à la CNAM à fin 2008 (à hauteur de 278 514 983€)
 
 - par des économies inférieures aux prévisions sous-jacentes à la loi de finances pour 2009 ;
 
-- et principalement par un taux d’accroissement important des dépenses d’AME de droit commun par rapport à 2008
-
-(+13,3% contre +1,5% en 2008). Cette hausse s’élève à +14,7% pour les dépenses hospitalières (71% des dépenses d’AME en 2009) contre +10,1% pour les dépenses de prestations de ville. Les différentes hypothèses (amélioration de la facturation des hôpitaux, aggravation de l’état de santé moyen des bénéficiaires, meilleure détection des bénéficiaires de l’AME, accroissement du recours aux soins…) expliquant ces évolutions sont actuellement étudiées en lien avec les services de la CNAMTS. 2°) Deuxième poste de dépenses de l’action AME, une dotation forfaitaire est, depuis 2004, versée par l’État à la CNAMTS au titre des dépenses de soins urgents dispensés par les hôpitaux aux étrangers résidant en France en situation irrégulière sans justifier d’une résidence ininterrompue de plus de trois mois, conformément à l’article L. 254-1 du code de l’action sociale et des familles. La dotation forfaitaire versée en 2008 et 2009 pour le remboursement des soins urgents a été de 40 M€ pour une dépense de 86M€ en 2008 et de 84 M€ en 2009 (en date de facturation des hôpitaux). 3°) Enfin, un dernier poste de dépenses de l’action AME regroupe les délégations de crédits accordées aux préfets (via les DDASS/DRASS), il a représenté une consommation globale de crédits de 6 357 761,01€ (contre 10,78M€ en 2008). Il s’est décomposé comme suit :
+- et principalement par un taux d’accroissement important des dépenses d’AME de droit commun par rapport à 2008 (+13,3% contre +1,5% en 2008). Cette hausse s’élève à +14,7% pour les dépenses hospitalières (71% des dépenses d’AME en 2009) contre +10,1% pour les dépenses de prestations de ville. Les différentes hypothèses (amélioration de la facturation des hôpitaux, aggravation de l’état de santé moyen des bénéficiaires, meilleure détection des bénéficiaires de l’AME, accroissement du recours aux soins…) expliquant ces évolutions sont actuellement étudiées en lien avec les services de la CNAMTS. 2°) Deuxième poste de dépenses de l’action AME, une dotation forfaitaire est, depuis 2004, versée par l’État à la CNAMTS au titre des dépenses de soins urgents dispensés par les hôpitaux aux étrangers résidant en France en situation irrégulière sans justifier d’une résidence ininterrompue de plus de trois mois, conformément à l’article L. 254-1 du code de l’action sociale et des familles. La dotation forfaitaire versée en 2008 et 2009 pour le remboursement des soins urgents a été de 40 M€ pour une dépense de 86M€ en 2008 et de 84 M€ en 2009 (en date de facturation des hôpitaux). 3°) Enfin, un dernier poste de dépenses de l’action AME regroupe les délégations de crédits accordées aux préfets (via les DDASS/DRASS), il a représenté une consommation globale de crédits de 6 357 761,01€ (contre 10,78M€ en 2008). Il s’est décomposé comme suit :
 
 <!-- tableau id=p164-t718 pages=164 -->
 | En € | 2007 | 2008 | 2009 |

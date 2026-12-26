@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -3408,13 +3414,13 @@ Au sein de la mission « Action extérieure de l’État », le programme 185 re
 
 - le développement économique et touristique.
 
-### • L’enseignement français à l’étranger
+### L’enseignement français à l’étranger
 
 Cette politique est mise en œuvre et coordonnée par l’agence pour l’enseignement français à l’étranger (AEFE), en partenariat avec le réseau associatif, dont la mission laïque française.
 
 Ce réseau de qualité, unique à l'échelle internationale, est un atout précieux pour notre rayonnement culturel et économique. Particulièrement apprécié des communautés françaises expatriées, provisoirement ou de longue date, et des entreprises françaises dont il accompagne le développement international, l'enseignement français à l’étranger accueille aussi plus de 65 % d'enfants étrangers, issus des pays d'implantation des établissements ou de pays tiers. Il participe ainsi activement au développement de la francophonie pour bâtir l’influence de long terme de la France dans le monde. L'augmentation forte et régulière de ses effectifs (+2 %/an en moyenne ces dernières années) témoigne de sa forte attractivité grâce à la qualité reconnue de l'enseignement français et au taux de réussite très élevé de ses élèves, en particulier au baccalauréat (97 %), qui garantit l'accès des élèves aux meilleures universités mondiales. A la rentrée 2017, le réseau d’enseignement français à l’étranger, qui s’autofinance à hauteur de 60 % en moyenne, scolarisait 350 000 élèves au sein de 492 établissements scolaires français homologués dans 137 pays. Il dispose d'un potentiel d'attractivité dans un monde où la demande en formation internationale croît fortement, avec des acteurs privés très dynamiques (anglophones mais aussi chinois et turcs notamment).
 
-### • La langue française à travers le monde
+### La langue française à travers le monde
 
 La promotion de la langue française dans le monde constitue un axe majeur tout autant qu'une politique transversale de la diplomatie culturelle et d’influence de la France. Mise en œuvre en particulier par le réseau culturel français à l’étranger, composé de 98 instituts français et leurs 132 annexes, et de plus de 800 Alliances françaises dont 388 conventionnées avec le MEAE (c'est à dire bénéficiant d’un soutien financier ou de mises à disposition de personnel), la politique de promotion de la langue française dans le monde permet la formation, hors réseau des établissements scolaires français, d'environ un million d’apprenants de français.
 
@@ -3429,7 +3435,7 @@ Le ministère promeut également l’usage de la langue française dans les inst
 
 La promotion du français dans la vie économique internationale se poursuit. Outre le développement du français professionnel et des certifications de français à visée professionnelle avec l’Institut français et la chambre de commerce et d’industrie de Paris – Île de France, l’accent continue d'être mis sur la promotion du tourisme linguistique en France grâce à l’application mobile « Immersion France », lancée début 2016 et développée par Campus France. En mars 2017, le MEAE a célébré les 10 ans du label Qualité FLE, qui permet au grand public d’identifier une école de langue en France conforme aux meilleurs standards de qualité, à travers l'organisation d'une table ronde réunissant les acteurs institutionnels et les centres de langue labellisés, en présence de représentants d’ambassades étrangères et de collectivités territoriales.
 
-### • Attractivité universitaire et rayonnement scientifique de la France
+- Attractivité universitaire et rayonnement scientifique de la France
 
 Les grands objectifs de notre politique sont le soutien à l’internationalisation de notre enseignement supérieur pour accroître son attractivité et attirer un nombre croissant d'étudiants de qualité qui seront les cadres de leur pays demain, et d'assurer l'excellence de la recherche française en facilitant les coopérations internationales. Cette politique sert les intérêts de notre économie et contribue à notre influence et à la réalisation de nos objectifs en matière d'aide au développement.
 
@@ -3457,7 +3463,7 @@ Dans le domaine scientifique, le ministère a poursuivi les programmes de prise 
 <!-- p. 93 -->
 <!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 93 -->
 
-### • La préservation du patrimoine et la lutte contre le trafic illicite des biens culturels
+- La préservation du patrimoine et la lutte contre le trafic illicite des biens culturels
 
 Le ministère soutient l’échange d’expertise, contribue à l’élaboration d’un cadre juridique international adapté et sensibilise les pays dont le patrimoine est en danger. Il a ainsi soutenu des actions de sauvegarde du patrimoine en péril en Irak et en Syrie. Il poursuit, par le biais de la commission consultative des recherches archéologiques à l'étranger, son soutien à 159 missions de fouilles sur les cinq continents.
 
@@ -3467,7 +3473,7 @@ Le ministère a également porté, avec ses partenaires italiens, la résolution
 
 Au niveau européen, le ministère est également très engagé sur les questions de préservation du patrimoine et de lutte contre le trafic illicite de biens culturels. La France soutient les initiatives portées par les différentes instances européennes en la matière (projet de règlement européen relatif aux trafics de biens culturels, année européenne du patrimoine…).
 
-### • La promotion de l’influence culturelle et intellectuelle de la France
+- La promotion de l’influence culturelle et intellectuelle de la France
 
 Dans un contexte mondialisé très concurrentiel, l’action du MEAE en faveur de la promotion de la création française et de nos industries culturelles et créatives (ICC) à l’étranger s'appuie principalement sur les services de coopération et d'action culturelle des ambassades et sur les réseaux d'instituts français et d'alliances françaises. L'action du ministère s’articule étroitement avec la politique menée dans ce domaine par le ministère de la culture (MC). Pour mémoire, le poids économique direct de la culture (soit la valeur ajoutée de l’ensemble des branches culturelles) représentait, en 2016, 44,5 milliards d’euros, portant la part de la culture dans l’ensemble de l’économie française à 2,2 % (in Culture chiffres 2018/1 – ministère de la culture). S’agissant de l’export, la filière musicale a généré à l’international 628 millions d’euros et le cinéma français a engrangé 241,5 millions d’euros de recettes dans les salles étrangères. Dans le secteur de l’édition, le chiffre d’affaires à l’export représente 18,5 % des ventes de livres de l’édition française et les cessions de droits de traduction comptent pour 5 à 7 % du chiffre d’affaires des maisons d’édition. Le chiffre d’affaires réalisé à l’international par le jeu-vidéo français est quant à lui passé de 37,8 % en 2015 à 42,6 % en 2016. En dialogue permanent avec les acteurs institutionnels et professionnels de la culture française engagés à l’international, le MEAE et ses attachés spécialisés (arts visuels, spectacle vivant, livre et débats d'idées, audiovisuel) contribuent à la définition de stratégies-pays dans tous les secteurs artistiques afin de renforcer la présence française sur les marchés les plus porteurs et prescripteurs, mais également pour soutenir l’attractivité artistique de la France, la défense et la promotion des auteurs et de la création dans le cadre de la diplomatie par le droit. A titre d’exemple, on notera qu’à la suite de l’amélioration du crédit d’impôt international, on compte une quarantaine de films étrangers tournés en France en 2016, contre 22 en 2015.
 
@@ -3484,14 +3490,14 @@ L'IF a continué à se mobiliser en faveur du numérique, qui est au cœur de se
 
 Enfin, l’Institut français a poursuivi sa politique à destination des professionnels étrangers (résidences d’artistes à la cité internationale des arts, invitation à des rencontres professionnelles) et à destination des jeunes personnalités d’avenir (programmes CultureLab, LabCitoyen et SafirLab).
 
-### • Les objectifs de développement durable et la préservation des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité femmes/hommes)
+- Les objectifs de développement durable et la préservation des biens publics mondiaux (environnement, santé, éducation, stabilité financière et économique, sécurité alimentaire, diffusion de la connaissance, égalité femmes/hommes)
 
 Le programme 185 finance des tickets d'entrée dans des plates-formes thématiques qui servent de levier pour faire valoir les positions françaises, comme des actions de présentation de l’approche française lors des débats sur ces sujets dans les enceintes internationales et auprès des pays partenaires (participation à des forums, campagnes de mobilisation sur les problématiques environnementales, formations, etc.). Ces actions permettent de diffuser les orientations stratégiques françaises en matière d'aide publique au développement (APD) ainsi que les projets et les programmes opérationnels de ce champ, en lien avec les acteurs de la société civile et les organisations internationales pertinentes.
 
 <!-- p. 95 -->
 <!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Diplomatie culturelle et d'influence Programme n° 185 95 -->
 
-### • La diplomatie d'influence s'appuie également sur le réseau de coopération et les opérateurs
+- La diplomatie d'influence s'appuie également sur le réseau de coopération et les opérateurs
 
 Son pilotage stratégique en 2017 a donné lieu à des redéploiements importants dans l’optique d’une hiérarchisation accrue des priorités géographiques dans l’allocation des moyens.pour mieux tenir compte des priorités politiques (par exemple Iran, Comores, Irak). Le réseau culturel de la France évolue et se réorganise à la faveur de la mise en place de formats plus resserrés : passage de 154 services de coopération et d’action culturelle (SCAC) à 131 en quatre ans, du fait de la fermeture des SCAC dans les postes à présence diplomatique (PPD). Une coopération hors les murs est de plus en plus souvent promue par les Instituts français, en favorisant les projets entre institutions locales et françaises. En outre, le processus de révision de la carte de nos implantations se poursuit. Ces réorganisations tendent à rationaliser notre action, et facilitent les synergies entre les différents acteurs relevant de la diplomatie d’influence, du développement, des enjeux globaux et de la diplomatie économique. 2017 a vu se poursuivre l’approfondissement de l’appropriation de l’outil dématérialisé de contrôle interne budgétaire et comptable dans les établissements dotés de l’autonomie financière (EAF), qui va se poursuivre en 2018. A ce jour, 95,9 % de la masse budgétaire des EAF est couverte pour 2017.
 
@@ -3499,7 +3505,7 @@ En ce qui concerne le soutien apporté à la fondation Alliance française (FAF)
 
 Le pilotage des opérateurs s'est traduit par la finalisation des contrats d’objectifs et de moyens (COM) de l’Institut français (IF), de France Médias Monde (FMM) et de Campus France (CF). Le COM de l'IF a été signé le 9 mai 2017. Le COM de FMM a été signé le 14 avril 2017. Un avenant à ce COM relatif à la filialisation de Canal France International (CFI) a été adopté par le conseil d'administration de FMM le 11 juillet 2017. En effet, CFI, l'agence de coopération dans le secteur des médias, est devenue à cette date une filiale de FMM à la suite du transfert du capital de France Télévisions et d'Arte France vers FMM. Cette évolution souhaitée par le MEAE, en accord avec le ministère de la culture, l'agence des participations de l’État et la direction du budget, vise à regrouper les vecteurs d'influence de la France dans le secteur des médias afin d'en accroître l'efficacité. Le COM 2018-2020 de CF a été finalisé en 2017 et devrait être approuvé définitivement au premier semestre 2018.
 
-### • La diplomatie économique et touristique
+### La diplomatie économique et touristique
 
 ### L’année 2017 a été marquée par des changements substantiels concernant le commerce extérieur, à commencer par une nouvelle direction (bicéphale) à la tête de l’opérateur Business France.
 

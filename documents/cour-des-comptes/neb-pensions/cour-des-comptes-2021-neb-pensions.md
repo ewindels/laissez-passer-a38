@@ -1186,9 +1186,7 @@ Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien
 
 ###### Les pensions de retraite des fonctionnaires : des évolutions à poursuivre
 
-- Rapport de la Cour des Comptes – 6 octobre 2016
-
-https://www.ccomptes.fr/fr/publications/les-pensions-de-retraite-des-fonctionnaires-des-evolutions-poursuivre
+- Rapport de la Cour des Comptes – 6 octobre 2016 https://www.ccomptes.fr/fr/publications/les-pensions-de-retraite-des-fonctionnaires-des-evolutions-poursuivre
 
 <!-- p. 58 -->
 

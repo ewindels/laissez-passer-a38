@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2015 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2015 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -3466,7 +3467,9 @@ En application de l’article 53-I de la loi n° 86-1067 du 30 septembre 1986 re
 
 En 2015, l’INA s’est attaché à poursuivre les objectifs qui ont été entérinés par le COM, à savoir :
 
-– le renforcement des missions patrimoniales l’INA par la poursuite du plan de sauvegarde numérique ; – le renforcement de l’ambition commerciale de l’institut en améliorant son offre, et en diversifiant ses clients et en investissant de nouveaux marchés ; – l’affirmation de l’INA comme un laboratoire des médias, des contenus, des usages et des métiers de l’audiovisuel, – la transformation de l’entreprise en réformant les fonctions support afin d’optimiser la gestion de l’institut.
+- le renforcement des missions patrimoniales l’INA par la poursuite du plan de sauvegarde numérique ;
+- le renforcement de l’ambition commerciale de l’institut en améliorant son offre, et en diversifiant ses clients et en investissant de nouveaux marchés ;
+- l’affirmation de l’INA comme un laboratoire des médias, des contenus, des usages et des métiers de l’audiovisuel, – la transformation de l’entreprise en réformant les fonctions support afin d’optimiser la gestion de l’institut.
 
 Les objectifs du COM 2015-2019 seront traduits dans les indicateurs du rapport annuel de performance 2016. Pour cet exercice, il a été conservé les mêmes indicateurs que ceux du projet annuel de performance 2015.
 

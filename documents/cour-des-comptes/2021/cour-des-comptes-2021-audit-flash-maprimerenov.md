@@ -152,11 +152,11 @@ MaPrimeRénov’ s’adresse à la quasi-totalité des propriétaires, sans gain
 
 # RECOMMANDATIONS
 
-###### • Recommandation 1 Organiser, en direction des usagers, une communication rigoureuse sur le dispositif MaPrimeRénov’ (Ministère chargé du logement)
+- Recommandation 1 Organiser, en direction des usagers, une communication rigoureuse sur le dispositif MaPrimeRénov’ (Ministère chargé du logement)
 
-###### • Recommandation 2 Garantir un financement stable et pérenne du dispositif au-delà de 2022 (Ministère de l’économie, des finances et de la relance ; Ministère de la transition écologique)
+- Recommandation 2 Garantir un financement stable et pérenne du dispositif au-delà de 2022 (Ministère de l’économie, des finances et de la relance ; Ministère de la transition écologique)
 
-###### • Recommandation 3 Évaluer, avant la fin 2021, les gains énergétiques de MaPrimeRénov’ (Ministère chargé du logement ; Ministère de la transition écologique)
+- Recommandation 3 Évaluer, avant la fin 2021, les gains énergétiques de MaPrimeRénov’ (Ministère chargé du logement ; Ministère de la transition écologique)
 
 - Recommandation 4 Évaluer, en 2023, l’impact de MaPrimeRénov’ dans la lutte contre la précarité énergétique des ménages les plus modestes (Ministère chargé du logement ; Ministère de la transition écologique)
 

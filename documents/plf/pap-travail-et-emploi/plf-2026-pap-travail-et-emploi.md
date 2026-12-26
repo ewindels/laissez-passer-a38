@@ -887,7 +887,12 @@ Précisions méthodologiques
 
 Source des données : Opérateur France Travail, Système d’information décisionnelle statistiques et pilotage (SISP) + DSN des demandeurs d’emploi ayant été inscrits à France travail + GAEC
 
-Champ : Toutes les offres de 30 jours ou plus, en emploi salarié (avec ou sans service) : • Y compris intérim • Hors employeur particulier • Hors offres non conformes et frauduleuses • Hors offres clôturées pour motif disparition du besoin (ces offres ne peuvent être pourvues)
+Champ : Toutes les offres de 30 jours ou plus, en emploi salarié (avec ou sans service) :
+
+- Y compris intérim
+- Hors employeur particulier
+- Hors offres non conformes et frauduleuses
+- Hors offres clôturées pour motif disparition du besoin (ces offres ne peuvent être pourvues)
 
 France entière avec des déclinaisons (régions, territoires, agences)
 
@@ -1522,21 +1527,21 @@ Elles s’élèvent pour 2026 à 2 060,90 M€ en autorisations d’engagement e
 <!-- p. 50 -->
 <!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
-→ Le taux journalier moyen (2) est fourni par France Travail. → Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
+- Le taux journalier moyen (2) est fourni par France Travail. → Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
-##### ● (A) Allocation de solidarité spécifique (ASS)
+##### (A) Allocation de solidarité spécifique (ASS)
 
 L’ASS est versée aux allocataires de l’allocation d’aide au retour à l’emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d’activité salariée, ressources, etc.).
 
 Il est prévu un montant de dépenses pour 2026 de 1 988,45 M€ en autorisations d’engagement et en crédits de paiement, correspondant à un effectif de 292 138 allocataires en moyenne annuelle sur l’exercice.
 
-##### ● (B) Allocation équivalent retraite (AER)
+##### (B) Allocation équivalent retraite (AER)
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
 
 Il est prévu un montant de dépenses pour 2026 de 0,02 M€ en autorisations d’engagement et en crédits de paiement.
 
-● (C) Allocation de solidarité spécifique formation (ASS-F) L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
+- (C) Allocation de solidarité spécifique formation (ASS-F) L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
 
 - Aux bénéficiaires de l’ASS qui suivent une formation inscrite dans leur projet personnalisé d’accès à l’emploi (PPAE) et ne peuvent bénéficier d’aucune autre rémunération de formation ;
 
@@ -1545,11 +1550,13 @@ Il est prévu un montant de dépenses pour 2026 de 0,02 M€ en autorisations d�
 <!-- p. 51 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
-Il est prévu un montant de dépenses pour 2026 de 27,37 M€ en autorisations d’engagement et en crédits de paiement. ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+Il est prévu un montant de dépenses pour 2026 de 27,37 M€ en autorisations d’engagement et en crédits de paiement.
+
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 L’ASS-ACCRE permet aux bénéficiaires de l’ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de douze mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois). Il est prévu un montant de dépenses pour 2026 de 43,88 M€ en autorisations d’engagement et en crédits de paiement sur le PLF 2026.
 
-##### ● (E) Allocation fonds intermittents
+##### (E) Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle comprend en 2026 :
 
@@ -1889,7 +1896,7 @@ Les contrats passerelles ciblent en premier lieu les personnes les plus fragiles
 
 Les crédits prévus pour les ACI passerelles en 2026 sont de 26 k€ en autorisations d’engagement et en crédits de paiement. Aucun crédit n’est prévu pour les EI passerelles en 2026. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-##### ► Les ACI et les EI en milieu pénitentiaire
+##### Les ACI et les EI en milieu pénitentiaire
 
 Les ACI et les EI peuvent s’implanter dans les établissements pénitentiaires afin de proposer un parcours d’insertion associant mise en situation de travail et actions d’accompagnement social et professionnel aux personnes détenues ayant signé un acte d’engagement.
 
@@ -1905,7 +1912,7 @@ En 2026, les crédits consacrés à cette aide s’élèvent à 24,0 M€ en aut
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-##### ► Les expérimentations
+##### Les expérimentations
 
 En 2026, 22,2 M€ en autorisations d’engagement et 22,4 M€ en crédits de paiement seront dédiés au financement d’expérimentations dans le secteur de l’insertion par l’activité économique. Depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté (2019-2022), bénéficient d’un appui financier spécifique du Ministère du travail, visant à soutenir leur essaimage au niveau national. Cet appui est renforcé dans le cadre du Pacte des solidarités présenté par la Première Ministre le 18 septembre 2023.
 
@@ -1936,7 +1943,7 @@ Le programme vise des jeunes entre 16 et 25 ans en situation de très grande pr�
 
 Ce programme bénéficiera d’une dotation de 2,7 M€ en autorisations d’engagement et crédits de paiement en 2026.
 
-##### ► Le fonds de développement de l’inclusion (FDI)
+##### Le fonds de développement de l’inclusion (FDI)
 
 <!-- p. 63 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
@@ -1980,7 +1987,7 @@ Le financement des mesures en faveur de l’emploi des personnes handicapées s�
 
 - Accompagnement dans l’emploi des personnes en situation de handicap dans le cadre de la mise en œuvre de la mesure de du 18 décembre 2023 pour le plein emploi « Détermination de l’environnement professionnel le plus adapté » pour un montant de 472 500 € en CP.
 
-##### ● L’aide au poste dans les entreprises adaptées (EA)
+##### L’aide au poste dans les entreprises adaptées (EA)
 
 Le montant des crédits budgétaires inscrits en projet de loi de finances pour financer les aides au poste des entreprises adaptées s’élèvent à 431,6 M€ en AE et à 427,8 M€ en CP. Il est prévu que ce montant soit complété par une contribution de l’Agefiph à hauteur de 50 M€ en autorisations d’engagement et en crédits de paiement, dont les modalités seront à définir par une convention signée entre l’État, l’Agefiph et l’Agence de services et de paiement (ASP). Au total, les EA bénéficieront d’un financement à hauteur de 481,6 M€ en autorisations d’engagement et 477,8 M€ en crédits de paiement. Comme chaque année, la répartition des crédits sera précisée en fonction des orientations établies par la circulaire annuelle relative au fonds d’inclusion dans l’emploi.
 
@@ -2035,7 +2042,7 @@ Cette enveloppe de 463,7 M€ en autorisations d’engagement et de 459,9 M€ e
 
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-##### ● Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
+- Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
 
 <!-- p. 66 -->
 <!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
@@ -2153,7 +2160,7 @@ Le CEJ est ainsi mis en œuvre depuis le 1er mars 2022 par les missions locales 
 
 En 2026, les crédits prévus en PLF pour le programme 102 permettront le financement de 188 840 nouveaux jeunes accompagnés en CEJ par les missions locales, et le financement de 80 000 jeunes accompagnés en CEJ par France Travail, soit un financement total de 268 840 entrées en CEJ.
 
-##### ● Allocation versée dans le cadre du CEJ
+##### Allocation versée dans le cadre du CEJ
 
 L’accompagnement en contrat d’engagement jeune peut, sous conditions, ouvrir le bénéfice à une allocation pour les jeunes. Pouvant s’élever jusqu’à 561,68 € par mois, l’allocation est conditionnée à l’assiduité et à l’engagement du jeune dans son parcours. L’éligibilité à l’allocation et la détermination de son montant mensuel dépendent de la situation fiscale du jeune, de son âge et des ressources qu’il a pu percevoir le mois précédent, certaines ressources pouvant venir se retrancher en intégralité ou en partie, selon leur nature, du montant forfaitaire :
 

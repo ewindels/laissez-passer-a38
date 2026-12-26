@@ -995,8 +995,6 @@ Le programme prévoit :
 
 - l’insertion dans le club des PVD, facilitant l’identification des financements, le partage d’expériences et l’échange entre pairs.
 
-•
-
 Le plan «  Action Cœur de Ville  »  : lancé en décembre 2017, Action cœur de ville est un programme national destiné à renforcer et développer l’attractivité des villes « moyennes », en faisant le choix d’investir prioritairement dans la revitalisation des centres-villes. Dans cette perspective, le programme prévoit la mobilisation de 5 Md€ sur cinq ans et accompagne 222 territoires, représentant 242 communes.
 
 Grâce à la mobilisation de l’État, des trois principaux partenaires nationaux (Banque des territoires, Agence nationale de l’habitat – Anah, Action logement) et des élus locaux, le bilan d’Action Cœur de ville (ACV) est favorable, avec 6 Md€ engagés depuis 2018, soit un milliard d’euros de plus que l’enveloppe prévue initialement :
@@ -1178,13 +1176,7 @@ Le PTIC se décline autour de trois grands axes principaux :
 
 le développement et l’aménagement des principaux centres urbains de l’île
 
-➢
-
-➢
-
 la modernisation et le développement des grandes infrastructures de transport
-
-➢
 
 l’amélioration de la résilience du territoire dans un objectif de développement durable.
 

@@ -201,13 +201,9 @@ En 2017, on relève également une mesure de périmètre de + 36,10 M€, corres
 
 Enfin, des transferts en base sont intervenus :
 
-- un premier transfert, d'un montant total de 193 440 € en AE/CP, des
+- un premier transfert, d'un montant total de 193 440 € en AE/CP, des programmes 163 - Jeunesse et vie associative (pour 121 140 €) et 219 – Sport (pour 72 300 €), à destination du programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de la mission Solidarité, insertion et égalité des chances (décret n°2017-1222 du 1er août 2017), pour financier trois opérations : la mise en place de la nouvelle version de l'application SIAM (système informatique de déclaration des accueils de mineurs), la refonte de l'application RES (recensement des équipements sportifs) et l'opération « Egéries du sport féminin » ;
 
-programmes 163 - Jeunesse et vie associative (pour 121 140 €) et 219 – Sport (pour 72 300 €), à destination du programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de la mission Solidarité, insertion et égalité des chances (décret n°2017-1222 du 1er août 2017), pour financier trois opérations : la mise en place de la nouvelle version de l'application SIAM (système informatique de déclaration des accueils de mineurs), la refonte de l'application RES (recensement des équipements sportifs) et l'opération « Egéries du sport féminin » ;
-
-- par ailleurs, un transfert en base d’un montant de 67 255 € en AE/CP
-
-de la DRDJS de Franche-Comté (programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative vers le CREPS de Dijon (programme 219 – Sport) a été réalisé en 2017. Il s’agit d’un transfert de la masse salariale correspondant à la rémunération d’un cadre du CREPS.
+- par ailleurs, un transfert en base d’un montant de 67 255 € en AE/CP de la DRDJS de Franche-Comté (programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative vers le CREPS de Dijon (programme 219 – Sport) a été réalisé en 2017. Il s’agit d’un transfert de la masse salariale correspondant à la rémunération d’un cadre du CREPS.
 
 ###### 1.1.1.2 L’évolution tendancielle des dépenses
 
@@ -332,23 +328,15 @@ Source : DFAS
 
 En cours de gestion, la réserve du programme 163 – Jeunesse et vie associative a été levée en trois temps.
 
-- en avril 2017, dégel de 0,6 M€ au bénéfice de la fondation « La France
+- en avril 2017, dégel de 0,6 M€ au bénéfice de la fondation « La France s’engage » ;
 
-s’engage » ;
+- en juillet 2017, dégel de 35,22 M€ en AE et 64,35 M€ en CP, au bénéfice de l’Agence du service civique (30,38 M€ en AE et 58,73 M€ en CP), des organismes internationaux2 (1,10 M€) et du FONJEP (2,51 M€) ; en outre, 1,13 M€ en AE et 2,01 M€ ont été dégelés au titre des reports ;
 
-- en juillet 2017, dégel de 35,22 M€ en AE et 64,35 M€ en CP, au
-
-bénéfice de l’Agence du service civique (30,38 M€ en AE et 58,73 M€ en CP), des organismes internationaux2 (1,10 M€) et du FONJEP (2,51 M€) ; en outre, 1,13 M€ en AE et 2,01 M€ ont été dégelés au titre des reports ;
-
-- en fin de gestion, dégel du reliquat (2,7 M€ en AE et en CP) pour
-
-permettre le financement de la mise en place du système d’information « Compte d’engagement citoyen », à l’exception de 0,3 M€ en AE et 0,1 M€ en CP qui ont été annulés en LFR.
+- en fin de gestion, dégel du reliquat (2,7 M€ en AE et en CP) pour permettre le financement de la mise en place du système d’information « Compte d’engagement citoyen », à l’exception de 0,3 M€ en AE et 0,1 M€ en CP qui ont été annulés en LFR.
 
 S’agissant du programme 219 – Sport, le montant de la réserve initiale a évolué (dégel et surgel) en plusieurs étapes au cours de l’année :
 
-- en février, un dégel de 3,61 M€ en AE et 3,75 M€ en CP, dont 2,8 M€
-
-en AE=CP au titre des mesures du Comité interministériel à l’égalité et la citoyenneté (plan « Citoyens du sport ») et 0,81 M€ en AE et 0,89 M€ en CP au titre du PPP de l’INSEP ;
+- en février, un dégel de 3,61 M€ en AE et 3,75 M€ en CP, dont 2,8 M€ en AE=CP au titre des mesures du Comité interministériel à l’égalité et la citoyenneté (plan « Citoyens du sport ») et 0,81 M€ en AE et 0,89 M€ en CP au titre du PPP de l’INSEP ;
 
 [^2]: 2 Office franco-allemand pour la jeunesse, Office franco-québécois pour la jeunesse et CONFEJES.
 
@@ -359,13 +347,9 @@ en AE=CP au titre des mesures du Comité interministériel à l’égalité et l
 
 1,39 M€ en CP, et un autre de 10,2 M€, imputé pour 9 M€ sur le dispositif de compensation arbitres et pour 1,2 M€ sur le dispositif de retraite des sportifs de haut niveau ;
 
-- en juillet, un dégel pour annulation de 16,79 M€ en AE et 17,09 M€
+- en juillet, un dégel pour annulation de 16,79 M€ en AE et 17,09 M€ en CP (décret d’avance du 20 juillet 2017) ;
 
-en CP (décret d’avance du 20 juillet 2017) ;
-
-- en fin de gestion, un solde de surgel pour le schéma de fin de gestion
-
-de 0,73 M€ en AE et 1,88 M€ en CP et parallèlement l’annulation du solde (7,75 M€ en AE et 7,74 M€ en CP) par le décret d’avance du 30 novembre 2017.
+- en fin de gestion, un solde de surgel pour le schéma de fin de gestion de 0,73 M€ en AE et 1,88 M€ en CP et parallèlement l’annulation du solde (7,75 M€ en AE et 7,74 M€ en CP) par le décret d’avance du 30 novembre 2017.
 
 Sur les 2,12 M€ de crédits Sauvadet initialement gelés, 0,33 M€ ont financé le dispositif (dégel en novembre) ; le solde de 1,79 M€ a été annulé dans le cadre du décret de novembre 2017.
 
@@ -424,13 +408,9 @@ Au final, 1,32 M€ en AE (dont 0,85 M€ d’AE réellement disponibles et donc
 
 L’exécution 2017 des crédits du programme 163 – Jeunesse et vie associative s’établit à 540,6 M€ en AE et 540,2 M€ en CP. Hors « réserve parlementaire » et fonds de concours (soit hors crédits « fléchés »), l’exécution 2017 est de 532,6 M€ en AE et 532,5 M€ en CP soit 99,5 % et 99,4 % des crédits disponibles (535,2 M€ en AE et 535,6 M€ en CP). Le montant resté disponible en AE au 31 décembre 2017 soit 3,1 M€ en AE et 4 M€ en CP (hors réserve parlementaire) s’explique comme suit :
 
-- en premier lieu, un montant de 2,4 M€ (en AE=CP), destiné au
+- en premier lieu, un montant de 2,4 M€ (en AE=CP), destiné au financement de la mise en place du Compte d’engagement citoyen4, est resté disponible à l’issue de la gestion. La mobilisation et la liquidation des droits nécessitant des développements informatiques conséquents par la Caisse des dépôts et Consignation, future gestionnaire du système, le financement avait été acté dès 2017 des systèmes d’information (SI). C’est pourquoi un dégel de la réserve de précaution du programme avait été acté. Néanmoins, la complexité des travaux à conduire à amener l’administration à revoir les modalités opérationnelles du déploiement du CEC et repousser ceux-ci au début de l’exercice 2018.
 
-financement de la mise en place du Compte d’engagement citoyen4, est resté disponible à l’issue de la gestion. La mobilisation et la liquidation des droits nécessitant des développements informatiques conséquents par la Caisse des dépôts et Consignation, future gestionnaire du système, le financement avait été acté dès 2017 des systèmes d’information (SI). C’est pourquoi un dégel de la réserve de précaution du programme avait été acté. Néanmoins, la complexité des travaux à conduire à amener l’administration à revoir les modalités opérationnelles du déploiement du CEC et repousser ceux-ci au début de l’exercice 2018.
-
-- en second lieu, 0,6 M€ en AE et 0,9 M€ en CP de crédits issus des
-
-fonds de concours sont restés disponibles.
+- en second lieu, 0,6 M€ en AE et 0,9 M€ en CP de crédits issus des fonds de concours sont restés disponibles.
 
 Le solde résiduel (0,1 M€ en AE et 0,7 M€ en CP) correspond à une moindre exécution de la dépense constatée.
 
@@ -541,9 +521,7 @@ S’agissant du programme 219 –Sport, le plafond de la LPFP actualisé pour 20
 
 Par la suite, plusieurs évolutions ont affecté le montant du PLF 2017 :
 
-- l’ouverture de crédits de 36,10 M€ pour financer pour la première fois
-
-la compensation auprès de l’ACOSS des exonérations de charges sociales accordées au titre de la rémunération des juges et arbitres sportifs (cette mesure est traitée comme une mesure de périmètre dans le cadre du PLF 2017) ;
+- l’ouverture de crédits de 36,10 M€ pour financer pour la première fois la compensation auprès de l’ACOSS des exonérations de charges sociales accordées au titre de la rémunération des juges et arbitres sportifs (cette mesure est traitée comme une mesure de périmètre dans le cadre du PLF 2017) ;
 
 <!-- p. 25 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 25 -->
@@ -619,25 +597,17 @@ La Cour a eu l’occasion à de nombreuses reprises de relever le nombre importa
 
 A Cour a cependant relevé, notamment :
 
-- un avenant n° 9, conclu en 2013, par lequel le partenaire privé a
+- un avenant n° 9, conclu en 2013, par lequel le partenaire privé a renoncé, au profit de l’INSEP, à toute activité commerciale, en échange d’un dédommagement et de l’abandon des redevances correspondantes, ayant entraîné pour l’Etat un coût supplémentaire de 3,18 M€ ;
 
-renoncé, au profit de l’INSEP, à toute activité commerciale, en échange d’un dédommagement et de l’abandon des redevances correspondantes, ayant entraîné pour l’Etat un coût supplémentaire de 3,18 M€ ;
+- un avenant n° 12, conclu en 2015, afin de prendre en compte la construction et l’exploitation de la Cellule de performance olympique et paralympique pour un montant total de 0,26 M€ ;
 
-- un avenant n° 12, conclu en 2015, afin de prendre en compte la
-
-construction et l’exploitation de la Cellule de performance olympique et paralympique pour un montant total de 0,26 M€ ;
-
-- un avenant n° 14, conclu en 2016, précisant les modalités de prise en
-
-charge des prestations de sécurité-sûreté complémentaires au contrat (dans le cadre d’un renforcement du plan Vigipirate). Son impact financier en 2016 a été évalué à 0,40 M€ environ, sachant que ces dispositions ont été reconduites en 2017 pour un montant équivalent.
+- un avenant n° 14, conclu en 2016, précisant les modalités de prise en charge des prestations de sécurité-sûreté complémentaires au contrat (dans le cadre d’un renforcement du plan Vigipirate). Son impact financier en 2016 a été évalué à 0,40 M€ environ, sachant que ces dispositions ont été reconduites en 2017 pour un montant équivalent.
 
 En 2017, trois avenants sont intervenus :
 
 - un avenant n° 15 relatif à l'offre de service hôtelier ;
 
-- un avenant n° 16 visant à déterminer les modalités de financement des
-
-dégradations non évoquées dans le contrat et à régulariser les remises en état effectuées à ce titre depuis 2012 – cette régularisation s’est traduite par une facture de 0,04 M€ à la charge de l’Etat ;
+- un avenant n° 16 visant à déterminer les modalités de financement des dégradations non évoquées dans le contrat et à régulariser les remises en état effectuées à ce titre depuis 2012 – cette régularisation s’est traduite par une facture de 0,04 M€ à la charge de l’Etat ;
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -826,13 +796,9 @@ Au titre des dépenses « de guichet », on compte :
 
 Consortium Stade de France, après redevance due par le concessionnaire, à la charge de l’Etat, en application du contrat de concession conclu le 29 avril 1995. Toutefois, cette dépense est suspendue depuis 2014 et jusqu’au 30 juin 2018, compte tenu de la convention conclue entre la FFR et le Consortium. L’économie induite est évaluée à 16 M€ par an, soit 80 M€ pour la période (cinq saisons sportives, y compris 2017-2018).
 
-- le versement de la compensation à l’ACOSS de la prise en charge des
+- le versement de la compensation à l’ACOSS de la prise en charge des trimestres au titre de la retraite des sportifs de haut niveau9. Le nombre relativement faible de dossiers (1 087) déposés par les demandeurs la première année (2013, au titre de la campagne 2012) avait expliqué l’absence de versement entre 2014 et 2016, une provision de (5,7 M€10) ayant été versée en 2013. Cependant, une prévision de versement a nécessité qu’une nouvelle provision soit versée en 2017.
 
-trimestres au titre de la retraite des sportifs de haut niveau9. Le nombre relativement faible de dossiers (1 087) déposés par les demandeurs la première année (2013, au titre de la campagne 2012) avait expliqué l’absence de versement entre 2014 et 2016, une provision de (5,7 M€10) ayant été versée en 2013. Cependant, une prévision de versement a nécessité qu’une nouvelle provision soit versée en 2017.
-
-- deux nouvelles dépenses aux titre du dispositif de couverture des
-
-accidents du travail et des maladies professionnelles des sportifs de haut niveau (création au 1er juillet 2016, premier versement en 2016) et celui du dispositif de compensation aux arbitres et juges professionnels ‘mis en place au PLF 2017).
+- deux nouvelles dépenses aux titre du dispositif de couverture des accidents du travail et des maladies professionnelles des sportifs de haut niveau (création au 1er juillet 2016, premier versement en 2016) et celui du dispositif de compensation aux arbitres et juges professionnels ‘mis en place au PLF 2017).
 
 Enfin les dotations règlementées sont les primes aux médaillés aux Jeux olympiques et paralympiques d’hiver et d’été. Sauf rattrapages, elles sont donc versées les seules années paires.
 
@@ -1062,32 +1028,22 @@ Le coût total des dépenses fiscales s’élevait à 1 457 M€ en 2009 et est 
 
 S’agissant du programme 219 – Sport, le nombre de dépenses fiscales était resté stable jusqu’en 2016, les plus importantes étant :
 
-- le « taux de 5,5 % des droits d’entrée aux réunions sportives non
+- le « taux de 5,5 % des droits d’entrée aux réunions sportives non soumises à l’impôt sur les spectacles », évaluée à 75 M€ pour 2017 ;
 
-soumises à l’impôt sur les spectacles », évaluée à 75 M€ pour 2017 ;
-
-- l’« exonération, dans la limite de 14,5 % d’un plafond révisable
-
-chaque année, des sommes perçues par les arbitres et les juges sportifs », chiffrée à 19 M€ pour 2017.
+- l’« exonération, dans la limite de 14,5 % d’un plafond révisable chaque année, des sommes perçues par les arbitres et les juges sportifs », chiffrée à 19 M€ pour 2017.
 
 Au PLF 2017 a été créée l’« Etalement sur quatre ans de l’imposition du montant des primes versées par l’État aux sportifs médaillés aux Jeux olympiques et paralympiques et à leur guide », corolaire de cette imposition décidée avant les Jeux de Rio de 2016 (article 4 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017).
 
 Quant au programme 163 – Jeunesse et vie associative, il concentre l’essentiel des dépenses fiscales associées à la mission (96,9 %), soit plus de cinq fois les crédits ouverts sur le programme 163 (546 M€). Les plus importantes sont :
 
-- la « réduction d’impôt au titre des dons » pour l’impôt sur le revenu,
+- la « réduction d’impôt au titre des dons » pour l’impôt sur le revenu, estimée à 1 400 M€ pour 2017 ;
 
-estimée à 1 400 M€ pour 2017 ;
-
-- la « réduction d’import au titre des dons » pour l’impôt de solidarité
-
-sur la fortune, estimée à 152 M€ pour 2017 ;
+- la « réduction d’import au titre des dons » pour l’impôt de solidarité sur la fortune, estimée à 152 M€ pour 2017 ;
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 47 -->
 
-- la « réduction d’impôt au titre des dons faits par les entreprises à des
-
-œuvres ou organismes d’intérêt général », estimée à 680 M€ pour 2017.
+- la « réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général », estimée à 680 M€ pour 2017.
 
 La dépense fiscale « Exonération du droit d’enregistrement de 1,20 % pour les ventes publiques d’objet d’art (…) réalisées au profit de certains organismes d’intérêt général ayant une vocation humanitaire d’assistance ou de bienfaisance », rattachée au programme en 2015 n’y figure plus à compter de 2017. Par ailleurs, le ministère considère que le rattachement de la dépense n° 300211 « Exonération en matière d'impôt sur les sociétés des revenus patrimoniaux perçus par les fondations reconnues d'utilité publique et les fonds de dotation au titre des activités non lucratives » est contestable, dans la mesure où les bénéficiaires ne relèvent pas de la « vie associative » qui, par définition, ne concerne que les associations et non toutes les formes juridiques d’organismes avec ou sans but lucratif.
 

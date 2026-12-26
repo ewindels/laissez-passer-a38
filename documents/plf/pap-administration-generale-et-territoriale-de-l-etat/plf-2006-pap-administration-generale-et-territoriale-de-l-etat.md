@@ -505,7 +505,7 @@ Le développement de la prévention des risques en matière de sécurité civile
 
 La prévention en matière de sécurité civile couvre des domaines multiples. Il a été décidé de retenir les thèmes suivants :
 
-###### • la prévention des risques naturels
+- la prévention des risques naturels
 
 Il est apparu pertinent de retenir un indicateur sur le taux de plans de prévention des risques naturels (PPRN) approuvés afin de mesurer la capacité du préfet à faire approuver les PPRN prescrits.
 
@@ -513,7 +513,7 @@ Le plan de prévention des risques naturels est un document élaboré par l'Etat
 
 Les principaux risques naturels sont les inondations, les mouvements de terrain, les avalanches, les incendies de forêt, les séismes, les éruptions volcaniques, les tempêtes ou les cyclones.
 
-###### • la prévention des risques d’incendie et de panique dans les établissements recevant du public (ERP)
+- la prévention des risques d’incendie et de panique dans les établissements recevant du public (ERP)
 
 Des visites de la commission de sécurité sont périodiquement organisées dans les ERP pour s’assurer de leur conformité aux normes de sécurité préventive contre les risques d’incendie et de panique. La périodicité des visites varie en fonction de la catégorie et du type d’établissement.
 
@@ -523,7 +523,7 @@ A l’issue des délais impartis, une nouvelle visite de la commission est organ
 
 Il a été décidé de combiner deux indicateurs : un sur le taux de respect du programme de visites périodiques des ERP soumis à obligation de contrôle (1ère, 2ème, 3ème et 4ème catégories ainsi que les locaux à sommeil de 5ème catégorie) et un sur le taux d’avis défavorables levés. Le premier permet d’apprécier le sérieux dans le suivi du contrôle effectué par l’administration et le second les efforts entrepris de manière concertée pour mettre aux normes les établissements concernés. L’accent a été mis sur les établissements susceptibles d’accueillir le plus grand nombre de personnes (1ère catégorie).
 
-###### • la prévention des risques technologiques
+- la prévention des risques technologiques
 
 L’indicateur choisi est le taux d’installations soumises à plan particulier d’intervention (PPI) ayant fait l’objet d’un exercice de sécurité civile dans les délais réglementaires. Il est apparu judicieux d’exercer un suivi particulier des exercices de sécurité civile réalisés pour les installations SEVESO II seuil haut, qui présentent les risques les plus importants.
 
@@ -1015,21 +1015,7 @@ Pyramide des âges - Juin 2005 Agents administratifs affectés en préfectures
 
 0
 
-- de 26 ans
-
-de 26 à 30 ans
-
-de 31 à 35 ans
-
-de 36 à 40 ans
-
-de 41 à 45 ans
-
-de 46 à 50 ans
-
-de 51 à 55 ans
-
-de 56 à 60 ans
+- de 26 ans de 26 à 30 ans de 31 à 35 ans de 36 à 40 ans de 41 à 45 ans de 46 à 50 ans de 51 à 55 ans de 56 à 60 ans
 
 + de 60 ans
 
@@ -1055,21 +1041,7 @@ Pyramide des âges - Juin 2005 Agents techniques affectés en préfectures (hors
 
 0
 
-- de 26 ans
-
-de 26 à 30 ans
-
-de 31 à 35 ans
-
-de 36 à 40 ans
-
-de 41 à 45 ans
-
-de 46 à 50 ans
-
-de 51 à 55 ans
-
-de 56 à 60 ans
+- de 26 ans de 26 à 30 ans de 31 à 35 ans de 36 à 40 ans de 41 à 45 ans de 46 à 50 ans de 51 à 55 ans de 56 à 60 ans
 
 + de 60 ans
 
@@ -3460,21 +3432,7 @@ Personnels administratifs affectés en administration centrale (hors hauts fonct
 
 0 50 100 150 200 250 300 350 400 450
 
-- de 26 ans
-
-de 26 à 30 ans
-
-de 31 à 35 ans
-
-de 36 à 40 ans
-
-de 41 à 45 ans
-
-de 46 à 50 ans
-
-de 51 à 55 ans
-
-de 56 à 60 ans
+- de 26 ans de 26 à 30 ans de 31 à 35 ans de 36 à 40 ans de 41 à 45 ans de 46 à 50 ans de 51 à 55 ans de 56 à 60 ans
 
 + de 60 ans
 
@@ -3500,21 +3458,7 @@ Personnels techniques affectés en administration centrale (hors hauts fonctionn
 
 0
 
-- de 26 ans
-
-de 26 à 30 ans
-
-de 31 à 35 ans
-
-de 36 à 40 ans
-
-de 41 à 45 ans
-
-de 46 à 50 ans
-
-de 51 à 55 ans
-
-de 56 à 60 ans
+- de 26 ans de 26 à 30 ans de 31 à 35 ans de 36 à 40 ans de 41 à 45 ans de 46 à 50 ans de 51 à 55 ans de 56 à 60 ans
 
 + de 60 ans
 

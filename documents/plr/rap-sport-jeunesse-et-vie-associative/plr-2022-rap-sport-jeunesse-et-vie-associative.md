@@ -163,7 +163,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 La mission « sport, jeunesse et vie associative » est sous la responsabilité du ministère chargé de l’éducation nationale (pour la partie jeunesse) et du ministère chargé des sports (pour les questions relevant des sports et de la préparation des jeux olympiques et paralympiques 2024). Le secrétariat général commun au MENJ, MESR et MSJOP assurent la coordination budgétaire de la mission.
 
-##### • SPORT ET JEUX OLYMPIQUES ET PARALYMPIQUES
+##### SPORT ET JEUX OLYMPIQUES ET PARALYMPIQUES
 
 La politique sportive développée au sein du programme « Sport » s’est organisée, en 2022, dans le contexte exceptionnel et mobilisateur de l’organisation par la France des Jeux Olympiques et Paralympiques à Paris en 2024. La politique publique sportive est portée par l’élan des Jeux, dans l’ensemble de ses dimensions  : celle du haut niveau et de la haute performance, celle de l’éthique et de l’intégrité sportives, et enfin celle du développement des pratiques physiques et sportives et du maillage territorial des équipements sportifs avec l’ambition que ces Jeux laissent un héritage durable pour notre pays.
 
@@ -177,7 +177,7 @@ Concernant le programme 350 « Jeux Olympiques et Paralympiques 2024 », l’a
 
 En 2022, le COJO a mis en œuvre son modèle de livraison des Jeux. Les équipes ont été renforcées en vue de la forte montée en puissance de l’activité du COJO sur les deux prochaines années.Le dernier trimestre 2022 a également été marqué par la dernière révision budgétaire pluriannuelle avant la tenue des Jeux, révision ayant permis de recaler et d’affiner la trajectoire du comité du Comité olympique et d’actualiser un budget en augmentation de +10 % par rapport à 2021.
 
-##### • JEUNESSE ET VIE ASSOCIATIVE
+##### JEUNESSE ET VIE ASSOCIATIVE
 
 Les orientations de la vie associative, définies selon une dynamique partenariale, reposent actuellement sur deux axes majeurs :
 
@@ -1689,11 +1689,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 37 380 833 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4189,11 +4185,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5430,11 +5422,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 72 889 758 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

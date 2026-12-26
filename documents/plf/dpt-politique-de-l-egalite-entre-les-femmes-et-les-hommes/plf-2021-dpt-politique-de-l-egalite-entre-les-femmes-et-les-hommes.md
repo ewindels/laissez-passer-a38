@@ -219,23 +219,23 @@ Les plus forts contributeurs au DPT Égalité en 2021 sont, en matière d’inte
 
 Cet effort budgétaire se traduit également dans le budget du ministère en charge de l’Égalité entre les femmes et les hommes. Alors que ses crédits ont vocation à servir de levier en engageant des acteurs et des financements non seulement nationaux (ministères, instituts de recherche) mais aussi européens, régionaux, départementaux et locaux, le programme 137 voit son budget augmenter de 40% en 2021, soit une augmentation de 11.3  M€. Cette hausse permettra de mieux :
 
-### • répondre aux besoins d’information des femmes sur leurs droits
+- répondre aux besoins d’information des femmes sur leurs droits
 
-### • écouter, accueillir et accompagner les femmes victimes de violences
+- écouter, accueillir et accompagner les femmes victimes de violences
 
-### • prévenir la violence conjugale et sa récidive par l’ouverture de centres de prise en charge des auteurs de violences conjugales sur l’ensemble du territoire national
+- prévenir la violence conjugale et sa récidive par l’ouverture de centres de prise en charge des auteurs de violences conjugales sur l’ensemble du territoire national
 
-### • soutenir l’entreprenariat féminin et de promouvoir la mixité des métiers
+- soutenir l’entreprenariat féminin et de promouvoir la mixité des métiers
 
-### • guider les femmes dans leur insertion professionnelle et particulièrement pour celles qui sont les plus éloignées de l’emploi
+- guider les femmes dans leur insertion professionnelle et particulièrement pour celles qui sont les plus éloignées de l’emploi
 
 ### Les orientations du Gouvernement en matière d’Égalité entre les femmes et les hommes s’inscrivent dans le cadre de la grande cause et plus spécifiquement dans 3 domaines d’action :
 
-### • la prévention et la lutte contre les violences faites aux femmes ;
+- la prévention et la lutte contre les violences faites aux femmes ;
 
-### • l’autonomie économique des femmes ;
+- l’autonomie économique des femmes ;
 
-### • l’accès aux droits et la diffusion de la culture de l’Égalité.
+- l’accès aux droits et la diffusion de la culture de l’Égalité.
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 13 -->
@@ -260,7 +260,7 @@ A l’issue de cette phase lors de laquelle les cas de violences intrafamiliales
 
 - dans le cadre d’un marché public lancé en fin 2020, de déployer une plateforme d’écoute téléphonique pour les femmes victimes de violences H24 avec meilleure accessibilité aux femmes des territoires ultramarins et des femmes en situation de handicap. Cette évolution répondra également aux obligations fixées par la convention d’Istanbul, préconisant la mise en place d’une permanence nationale gratuite accessible 24H/24, 7J/7 sur toutes les violences faites aux femmes,
 
-### • d’accroître le soutien financier aux associations informant les femmes sur leurs droits ainsi qu’aux lieux accueillant et accompagnant les femmes victimes de violences au plus près de leur domicile,
+- d’accroître le soutien financier aux associations informant les femmes sur leurs droits ainsi qu’aux lieux accueillant et accompagnant les femmes victimes de violences au plus près de leur domicile,
 
 - de compléter, par l’ouverture de 15 nouveaux centres (offre complémentaire, à dissocier des stages de responsabilisation (programme 107)), le dispositif de prise en charge des auteurs de violences conjugales dont la mise en œuvre a démarré fin 2020.
 

@@ -2186,7 +2186,7 @@ Grâce à sa certification Qualiopi, le Cned garantit la conformité de ses parc
 <!-- tableau id=p080-t389 pages=80 -->
 | Type de financement | Dispositifs concernés | Publics cibles |
 | --- | --- | --- |
-| Financements publics et mutualisés Financements par les branches et fonds d'assurance Financements privés | • Compte Personnel de Formation (CPF) via MonCompteFormation • France Travail • Financements des collectivités et administrations publiques • OPCO (Opérateurs de Compétences) • Transition Pro (projets de reconversion) • Fonds d'assurance formation (FAF) • Financement direct par l'employeur • Autofinancement individuel | • Salariés, demandeurs d'emploi • Demandeurs d'emploi • Agents publics, publics spécifiques • Salariés du secteur privé • Salariés en reconversion • Travailleurs indépendants • Entreprises et structures privées • Particuliers |
+| Financements publics et mutualisés Financements par les branches et fonds d'assurance Financements privés | - Compte Personnel de Formation (CPF) via MonCompteFormation<br>- France Travail<br>- Financements des collectivités et administrations publiques<br>- OPCO (Opérateurs de Compétences)<br>- Transition Pro (projets de reconversion)<br>- Fonds d'assurance formation (FAF)<br>- Financement direct par l'employeur<br>- Autofinancement individuel | - Salariés, demandeurs d'emploi<br>- Demandeurs d'emploi<br>- Agents publics, publics spécifiques<br>- Salariés du secteur privé<br>- Salariés en reconversion<br>- Travailleurs indépendants<br>- Entreprises et structures privées<br>- Particuliers |
 <!-- /tableau -->
 
 Sur la totalité des stagiaires de la formation professionnelle formés par le Cned, les particuliers qui se financent à leurs propres frais ainsi que les actifs en reconversion ou en montée en compétences constituent le cœur de cible, l'opérateur ayant totalisé 150 000 inscriptions globales au cours de l'exercice
@@ -3143,17 +3143,9 @@ L’ANFH met en œuvre depuis janvier 2013 le dispositif du développement profe
 
 L’ensemble des établissements de la FPH versent à l’ANFH :
 
-- de manière obligatoire : ▸ 0,2 % de leur masse salariale des personnels non médicaux (PNM) pour le financement du
+- de manière obligatoire : ▸ 0,2 % de leur masse salariale des personnels non médicaux (PNM) pour le financement du congé de formation professionnelle, du bilan de compétences et de la validation des acquis de l’expérience, ▸ 0,6 % de leur masse salariale des personnels non médicaux pour le financement des études promotionnelles.
 
-congé de formation professionnelle, du bilan de compétences et de la validation des acquis de l’expérience, ▸ 0,6 % de leur masse salariale des personnels non médicaux pour le financement des études
-
-promotionnelles.
-
-- de manière volontaire : ▸ 2,1 % de leur masse salariale des personnels non médicaux pour le financement de leur
-
-plan de formation. ▸ 0,5% ou 0,75% de la masse salariale des personnels médicaux (PM) pour le développement
-
-professionnel continu des médecins, pharmaciens et odontologistes des établissements publics de santé. Le montant total collecté au titre de 2025 (hors cotisations sur exercices antérieurs, et dont ESAT) s’élève à 1 143 876 K€ en hausse de +1,5 % par rapport à l’exercice précédent.
+- de manière volontaire : ▸ 2,1 % de leur masse salariale des personnels non médicaux pour le financement de leur plan de formation. ▸ 0,5% ou 0,75% de la masse salariale des personnels médicaux (PM) pour le développement professionnel continu des médecins, pharmaciens et odontologistes des établissements publics de santé. Le montant total collecté au titre de 2025 (hors cotisations sur exercices antérieurs, et dont ESAT) s’élève à 1 143 876 K€ en hausse de +1,5 % par rapport à l’exercice précédent.
 
 De plus, la mobilisation de financements complémentaires constitue un levier important pour développer les prestations en direction des établissements adhérents et de la formation de leurs agents. Ainsi, ont été mobilisés de façon complémentaire par l’ANFH en 2025 :
 

@@ -475,7 +475,7 @@ Les cotisations sociales perçues par le régime général et le FSV s’élève
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2018 • 13 -->
 
 <!-- tableau id=p013-t054 pages=13 -->
-| Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) | Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) | Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) | Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) | Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) | Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) |
+| Tableau 7 ● Composition des recettes du régime général et du FSV (2016-2019) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2016-2019) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2016-2019) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2016-2019) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2016-2019) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2016-2019) |
 | --- | --- | --- | --- | --- | --- |
 |  | 2016 | 2017 | 2017 | 2018 (p) | 2019 (p) |
 |  | Md€ | Md€ % | proforma | Md€ % | Md€ % |
@@ -1151,7 +1151,7 @@ ATMP
 <!-- pied-page: 28 • Les Comptes de la Sécurité Sociale - septembre 2018 -->
 
 <!-- tableau id=p028-t054 pages=28 -->
-| Tableau 15 ● Population couverte par les régimes de base en 2018 › Régime › Régime général | Tableau 15 ● Population couverte par les régimes de base en 2018 › Population couverte › Salariés du secteur privé › Employés de maison (EPM) › Agents non titulaires des fonctions publiques d'Etat, territoriale et hospitalières | Tableau 15 ● Population couverte par les régimes de base en 2018 › Maladie-invalidité* › ● | Tableau 15 ● Population couverte par les régimes de base en 2018 › AT/MP* › ● | Tableau 15 ● Population couverte par les régimes de base en 2018 › Vieillesse › ● |
+| Tableau 15 ● Population couverte par les régimes de base en 2018 › Régime › Régime général | - Tableau 15<br>- Population couverte par les régimes de base en 2018 › Population couverte › Salariés du secteur privé › Employés de maison (EPM) › Agents non titulaires des fonctions publiques d'Etat, territoriale et hospitalières | - Tableau 15<br>- Population couverte par les régimes de base en 2018 › Maladie-invalidité* › ● | - Tableau 15<br>- Population couverte par les régimes de base en 2018 › AT/MP* › ● | - Tableau 15<br>- Population couverte par les régimes de base en 2018 › Vieillesse › ● |
 | --- | --- | --- | --- | --- |
 |  | Artistes auteurs |  |  |  |
 |  | Professions artisanales, industrielles et commerciales * |  |  |  |
@@ -1180,7 +1180,7 @@ ATMP
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● |
 | Assemblée Nationale | Députés et personnel de l'Aseemblée Nationale | ● |  | ● |
 | Banque de France | Personnel titulaire de la Banque de France |  | ● | ● |
@@ -1197,8 +1197,8 @@ ATMP
 | Préfecture du haut-Rhin |  |  |  | ● |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |
-| Sous total autres régimes spéciaux | 16 régimes | 2 | 1 ● / 4 ○ | 11 |
-| Total régimes de base** | 32 régimes | 11 ● / 4 ○ | 10 ● / 5 ○ | 25 |
+| Sous total autres régimes spéciaux | 16 régimes | 2 | - 1<br>- / 4 ○ | 11 |
+| Total régimes de base** | 32 régimes | - 11<br>- / 4 ○ | - 10<br>- / 5 ○ | 25 |
 
 Note de lecture : Les tableaux reposent sur la notion de branche et non de risque Il en résulte notamment que le risque invalidité est
 <!-- /tableau -->
@@ -2829,15 +2829,15 @@ Les autres allègements généraux progresseraient également en 2018 et 2019. P
 
 En 2017, les exonérations accordées dans le cadre des dispositifs ciblés1 se sont élevées à 7,7 Md€ (-1,1%). Elles baisseraient nettement en 2018 (-8,7%), avant de connaître un léger rebond en 2019 (+3,0%).
 
-● Les mesures ciblant des publics particuliers poursuivraient leur baisse en 2018 (-11,5% en 2018, après -6,5% en 2017). Ces évolutions s’expliquent par la baisse des entrées dans les contrats d’accompagnement dans l’emploi, les contrats uniques d’insertion et les emplois d’avenir en 2017 et 2018, alors que les exonérations au titre de l’apprentissage resteraient dynamiques en 2018. Ces tendances se poursuivraient en 2019. Par ailleurs, les exonérations en faveur des demandeurs d'emploi créant ou reprenant une entreprise (dispositif ACCRE) progresseraient fortement en 2018, les produits à recevoir (PAR) comptabilisés fin 2017 ayant été sous-estimés. Le rebond prévu en 2018 s’explique par le contrecoup de la sous-estimation des PAR 2017. En 2019, la généralisation du dispositif, instaurée par la LFSS pour 2018, à toutes les personnes reprenant ou créant une entreprise expliquerait la forte augmentation prévue (+234 M€).
+- Les mesures ciblant des publics particuliers poursuivraient leur baisse en 2018 (-11,5% en 2018, après -6,5% en 2017). Ces évolutions s’expliquent par la baisse des entrées dans les contrats d’accompagnement dans l’emploi, les contrats uniques d’insertion et les emplois d’avenir en 2017 et 2018, alors que les exonérations au titre de l’apprentissage resteraient dynamiques en 2018. Ces tendances se poursuivraient en 2019. Par ailleurs, les exonérations en faveur des demandeurs d'emploi créant ou reprenant une entreprise (dispositif ACCRE) progresseraient fortement en 2018, les produits à recevoir (PAR) comptabilisés fin 2017 ayant été sous-estimés. Le rebond prévu en 2018 s’explique par le contrecoup de la sous-estimation des PAR 2017. En 2019, la généralisation du dispositif, instaurée par la LFSS pour 2018, à toutes les personnes reprenant ou créant une entreprise expliquerait la forte augmentation prévue (+234 M€).
 
-● Les exonérations orientées vers des secteurs économiques spécifiques ont légèrement reculé en 2017 (-1,1%) mais les évolutions des différents dispositifs ont été contrastées. Les exonérations au titre des heures supplémentaires ont progressé de 5,0% en 2017 en raison de la hausse des effectifs concernés. Elles ralentiraient ensuite en 2018 puis en 2019. De même, les exonérations relatives à la déduction forfaitaire pour les particuliers employeurs, qui avaient fortement progressé en 2016 suite à l’effet en année pleine de l’extension à compter du 1er décembre 2015 de la déduction forfaitaire de 2 € par heure à l’ensemble des activités de l’emploi à domicile, ont continué à croître à un rythme soutenu en 2017 (+2,7%). Elles seraient en légère baisse en 2018 puis se stabiliseraient en 2019.
+- Les exonérations orientées vers des secteurs économiques spécifiques ont légèrement reculé en 2017 (-1,1%) mais les évolutions des différents dispositifs ont été contrastées. Les exonérations au titre des heures supplémentaires ont progressé de 5,0% en 2017 en raison de la hausse des effectifs concernés. Elles ralentiraient ensuite en 2018 puis en 2019. De même, les exonérations relatives à la déduction forfaitaire pour les particuliers employeurs, qui avaient fortement progressé en 2016 suite à l’effet en année pleine de l’extension à compter du 1er décembre 2015 de la déduction forfaitaire de 2 € par heure à l’ensemble des activités de l’emploi à domicile, ont continué à croître à un rythme soutenu en 2017 (+2,7%). Elles seraient en légère baisse en 2018 puis se stabiliseraient en 2019.
 
 ##### 1.6 • Les dispositifs d’exonération en faveur de l’emploi
 
 A l’inverse, les montants comptabilisés au titre de la compensation des exonérations « aide à domicile employé par un particulier fragile » ont été ponctuellement faibles en 2017, en raison d’une sous-estimation des PAR (produisant un rebond en 2018). L’évolution en 2019 retrouverait un rythme quasi-stable.
 
-● Le montant des exonérations en faveur de zones géographiques particulières a nettement augmenté en 2017 (+12,5%) mais se replierait en 2018 (-2,5%). La hausse observée en 2017 s’explique par le contrecoup d’une surestimation des exonérations comptabilisées en 2015 au titre des entreprises implantées en outre-mer, qui avait entraîné une correction à la baisse sur les montants comptabilisés en 2016. Le montant de ces exonérations augmenterait en 2018, mais à un rythme plus modéré (+1,6%). Il accélèrerait légèrement en 2019 pour progresser de 2,2%. Enfin, compte tenu de la fermeture progressive, depuis 2014, du dispositif applicable aux zones franches urbaines (ZFU), leur montant a diminué de 17 M€ en 2017. Il se réduirait encore en 2018 et 2019 pour atteindre 28 M€ puis 18 M€.
+- Le montant des exonérations en faveur de zones géographiques particulières a nettement augmenté en 2017 (+12,5%) mais se replierait en 2018 (-2,5%). La hausse observée en 2017 s’explique par le contrecoup d’une surestimation des exonérations comptabilisées en 2015 au titre des entreprises implantées en outre-mer, qui avait entraîné une correction à la baisse sur les montants comptabilisés en 2016. Le montant de ces exonérations augmenterait en 2018, mais à un rythme plus modéré (+1,6%). Il accélèrerait légèrement en 2019 pour progresser de 2,2%. Enfin, compte tenu de la fermeture progressive, depuis 2014, du dispositif applicable aux zones franches urbaines (ZFU), leur montant a diminué de 17 M€ en 2017. Il se réduirait encore en 2018 et 2019 pour atteindre 28 M€ puis 18 M€.
 
 [^1]: 1 Les modalités d’application de l’ensemble des mesures d’exonérations présentées ici sont détaillées dans l’annexe 5 au PLFSS.
 
@@ -2912,15 +2912,15 @@ En 2017, les cotisations compensées par dotation budgétaire de l’Etat ont pr
 
 Les cotisations compensées seraient en diminution de 3,5% en 2018 (6,2 Md€), avant de reprendre leur croissance en 2019 (+5,3%). Ces mouvements masquent des évolutions contrastées entre les branches :
 
-● Les cotisations compensées par l’Etat pour la branche maladie (3,1 Md€ en 2017) ont représenté 48% des exonérations compensées. Elles ont fortement augmenté en 2017 car la perte de cotisations pour la branche maladie, en application d’un abattement de 7 points du taux de cotisation maladie des exploitants agricoles en 2016, a été compensée en 2017 par une dotation budgétaire (alors qu’elle l’était auparavant par affectation de produits de TVA). Cette hausse provient également des mesures de compensation de nouvelles exonérations évoquées ci-dessus. En 2018, la suppression de l’abattement de cotisations maladie des exploitants agricoles (au profit d’un alignement sur le barème des autres travailleurs indépendants) conduirait les compensations d’exonération de la branche maladie à se contracter de 11,9%. En 2019, la croissance des exonérations serait proche de celle de la masse salariale (3,5%).
+- Les cotisations compensées par l’Etat pour la branche maladie (3,1 Md€ en 2017) ont représenté 48% des exonérations compensées. Elles ont fortement augmenté en 2017 car la perte de cotisations pour la branche maladie, en application d’un abattement de 7 points du taux de cotisation maladie des exploitants agricoles en 2016, a été compensée en 2017 par une dotation budgétaire (alors qu’elle l’était auparavant par affectation de produits de TVA). Cette hausse provient également des mesures de compensation de nouvelles exonérations évoquées ci-dessus. En 2018, la suppression de l’abattement de cotisations maladie des exploitants agricoles (au profit d’un alignement sur le barème des autres travailleurs indépendants) conduirait les compensations d’exonération de la branche maladie à se contracter de 11,9%. En 2019, la croissance des exonérations serait proche de celle de la masse salariale (3,5%).
 
 ##### 1.6 • Les dispositifs d’exonération en faveur de l’emploi
 
-● Les cotisations prises en charge par l’Etat pour la branche vieillesse ont fortement progressé pour s’établir à 2,4 Md€ en 2017 (soit 38% des exonérations compensées). En 2018 puis 2019, la forte hausse de la compensation de l’exonération ACCRE conduirait à une nouvelle augmentation des cotisations prise en charge.
+- Les cotisations prises en charge par l’Etat pour la branche vieillesse ont fortement progressé pour s’établir à 2,4 Md€ en 2017 (soit 38% des exonérations compensées). En 2018 puis 2019, la forte hausse de la compensation de l’exonération ACCRE conduirait à une nouvelle augmentation des cotisations prise en charge.
 
-● Les cotisations prises en charge par l’Etat pour la branche famille (13% des exonérations compensées en 2017) ont augmenté de manière importante en écho à l’élargissement du champ de la compensation des exonérations. Elles seraient en diminution en 2018 (-10,3%), en lien avec l’allègement de cotisation famille des travailleurs indépendants mis en place par la LFSS 2018. Les prises en charge retrouveraient un certain dynamisme en 2019 (+1,2%).
+- Les cotisations prises en charge par l’Etat pour la branche famille (13% des exonérations compensées en 2017) ont augmenté de manière importante en écho à l’élargissement du champ de la compensation des exonérations. Elles seraient en diminution en 2018 (-10,3%), en lien avec l’allègement de cotisation famille des travailleurs indépendants mis en place par la LFSS 2018. Les prises en charge retrouveraient un certain dynamisme en 2019 (+1,2%).
 
-● La branche accidents du travail a vu son montant d’exonérations compensées par dotation budgétaire fortement chuter en 2017 (de 115 à 54 M€). Cette diminution a pour cause une modification des clés de répartition entre branches de l’exonération au titre des heures supplémentaires, intervenue en 2017 mais elle est sans impact sur le solde de la branche puisque des ajustements symétriques ont été opérés sur la répartition des compensations de ces exonérations par l’Etat.
+- La branche accidents du travail a vu son montant d’exonérations compensées par dotation budgétaire fortement chuter en 2017 (de 115 à 54 M€). Cette diminution a pour cause une modification des clés de répartition entre branches de l’exonération au titre des heures supplémentaires, intervenue en 2017 mais elle est sans impact sur le solde de la branche puisque des ajustements symétriques ont été opérés sur la répartition des compensations de ces exonérations par l’Etat.
 
 Par convention, dans le compte tendanciel présenté ici, l’effet de la réduction de 6 points des cotisations patronales maladie, net de l’impact positif pour le régime général du renforcement des allègements généraux (cf. encadré 2), est supposé compensé en 2019 par une recette fiscale indéterminée. Le PLFSS pour 2019 précisera les modalités de cette compensation.
 
@@ -3871,7 +3871,7 @@ Enfin, certains régimes ont, a contrario, une structure démographique jeune. C
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2018 • 89 -->
 
 <!-- tableau id=p089-t054 pages=89 -->
-| Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues | Tableau 3 ● Les retraites anticipées pour carrières longues |
+| Tableau 3 ● Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues |
 | --- | --- | --- | --- | --- |
 |  | 2016 % | 2017 % | 2018 (p) % | 2019 (p) % |
 | Régime général |  |  |  |  |
@@ -4161,51 +4161,35 @@ Par rapport au point haut de 2013 (10,3 Md€) illustré sur le graphique n°1 i
 
 L’évolution des dépenses de gestion au cours des exercices depuis 2013 reflète la mise en œuvre des orientations de gestion contractualisées, en particulier :
 
-• la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
+- la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-• la maîtrise de l’évolution de la masse salariale qui a permis de fixer, compte tenu de la faible inflation, le
+- la maîtrise de l’évolution de la masse salariale qui a permis de fixer, compte tenu de la faible inflation, le taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018 ;
 
-taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, à 1,7% en moyenne sur 2015 et 2016, 1,7% en 2017 et 1,5% en 2018 ;
-
-###### • l’encadrement des autres dépenses de fonctionnement courant, qui auront diminué de 14,3% sur
-
-l’ancienne période conventionnelle à l’exception de celles concourant à la réalisation des projets informatiques.
+- l’encadrement des autres dépenses de fonctionnement courant, qui auront diminué de 14,3% sur l’ancienne période conventionnelle à l’exception de celles concourant à la réalisation des projets informatiques.
 
 Le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants, tout en respectant ce cadre financier contraint, nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
-###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des
-
-rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
+- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
 ##### 2.7 • La gestion administrative
 
-###### • le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+- le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
 
-d’appui à la production à la CNAF et PHARE, programme harmonisé d’aide au réseau, à la CNAM) ;
+- l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèce de la branche maladie) ou le développement d’échanges de données ;
 
-• l’essor du numérique : la dématérialisation accrue des processus de production et de la relation à l’usager
-
-permet des gains de productivité grâce à une automatisation croissante (ex : liquidation en partie automatique de la prime d’activité à la CNAF), une réingénierie des processus (ex : gestion des prestations en espèce de la branche maladie) ou le développement d’échanges de données ;
-
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges
-
-dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
 <!-- p. 97 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2018 • 97 -->
 
-###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
+- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les
 
 URSSAF ;
 
-• l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle
+- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la Mutuelle des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles étudiantes puis la suppression, à fin 2020 au plus tard, des délégations de gestion des OC du RSI ;
 
-des Étudiants à la CNAM, la reprise progressive des activités de gestion déléguée des mutuelles de fonctionnaires et d’agents hospitaliers, la suppression le 1er septembre 2019 des délégations de gestion de l’ensemble des mutuelles étudiantes puis la suppression, à fin 2020 au plus tard, des délégations de gestion des OC du RSI ;
-
-###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur la
-
-dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l’acquisition à la source des informations, même si l’éditique et l’affranchissement continuent de représenter l’un des premiers postes des dépenses de fonctionnement, hors personnel ;
 
 <!-- tableau id=p097-t212 pages=97 -->
 Tableau 1 ● Evolution 2016-2018 des dépenses de gestion du régime général (hors investissement)
@@ -4864,7 +4848,7 @@ Tableau 2  ●  Prix plafond et prix de revient moyen des EAJE
 <!-- pied-page: 114 • Les Comptes de la Sécurité Sociale - septembre 2018 -->
 
 <!-- tableau id=p114-t054 pages=114 -->
-| Encadré 2 ● Participation financière demandée aux familles pour une heure d’accueil en EAJE › Les EAJE qui bénéficient du financement PSU doivent appliquer une facturation des heures d’accueil aux familles conforme au barème établi par la CNAF. La participation financière horaire des familles est définie par un taux d’effort applicable à leurs revenus imposables (RI) de l’année N-2, modulé en fonction du nombre d’enfants, dans la limite d’un plancher (687 € en 2018) et d’un plafond (4 8745 €) annuels. Les gestionnaires d’EAJE ont la possibilité de prévoir un plafond supérieur pour l’application du taux d’effort. Par exemple, pour une famille avec 1 enfant à charge, dont les revenus équivalent à 2 Smic (soit un RI 2016 de 28 402 €), la participationparheurepourlagarded’unenfants’établità142€(006%x28402/12= 142). | Encadré 2 ● Participation financière demandée aux familles pour une heure d’accueil en EAJE › Nombre d'enfants | Encadré 2 ● Participation financière demandée aux familles pour une heure d’accueil en EAJE › Taux appliqué aux ressources des familles |
+| Encadré 2 ● Participation financière demandée aux familles pour une heure d’accueil en EAJE › Les EAJE qui bénéficient du financement PSU doivent appliquer une facturation des heures d’accueil aux familles conforme au barème établi par la CNAF. La participation financière horaire des familles est définie par un taux d’effort applicable à leurs revenus imposables (RI) de l’année N-2, modulé en fonction du nombre d’enfants, dans la limite d’un plancher (687 € en 2018) et d’un plafond (4 8745 €) annuels. Les gestionnaires d’EAJE ont la possibilité de prévoir un plafond supérieur pour l’application du taux d’effort. Par exemple, pour une famille avec 1 enfant à charge, dont les revenus équivalent à 2 Smic (soit un RI 2016 de 28 402 €), la participationparheurepourlagarded’unenfants’établità142€(006%x28402/12= 142). | - Encadré 2<br>- Participation financière demandée aux familles pour une heure d’accueil en EAJE › Nombre d'enfants | - Encadré 2<br>- Participation financière demandée aux familles pour une heure d’accueil en EAJE › Taux appliqué aux ressources des familles |
 | --- | --- | --- |
 |  | 1 enfant | 0,06% |
 |  | 2 enfants | 0,05% |
@@ -5923,7 +5907,7 @@ Les recettes fiscales bondiraient de près de 46%. En plus de la compensation fi
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2018 • 135 -->
 
 <!-- tableau id=p135-t054 pages=135 -->
-| Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) |
+| Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) |
 | --- | --- | --- | --- | --- | --- |
 |  | 2016 | 2017 % | 2017 pro forma | 2018(p) % | 2019(p) % |
 | PRODUITS NETS | 364 954 | 376 513 3,2 | 381 489 | 395 317 3,6 | 406 502 2,8 |
@@ -6148,7 +6132,7 @@ En millions d’euros
 | › Autres transferts | 201 | 186 | -7,2 | 186 | 86 | -- | 86 | 0,0 |  |
 | › Excédent de la CMU-C | 21 | 24 | 17,8 | 24 | 0 | -- | 0 |  |  |
 | › AUTRES PRODUITS NETS | 3 860 | 4 034 | 4,5 | 4 103 | 4 269 | 4,0 | 4 211 | -1,4 |  |
-| › Recours contre tiers net Remboursements nets des soins des étrangers par le CLEISS Remise conventionnelle sur médicaments et DM Prestations indues à récupérer | 829 821 1 387 228 | 774 -6,6 886 7,9 1 401 1,1 250 9,7 |  | 777 959 1 401 250 | 799 2,9 910 -5,1 1 661 18,6 249 -0,6 |  | 848 6,1 952 4,7 1 558 -6,2 249 0,0 |  | • L |
+| › Recours contre tiers net Remboursements nets des soins des étrangers par le CLEISS Remise conventionnelle sur médicaments et DM Prestations indues à récupérer | 829 821 1 387 228 | 774 -6,6 886 7,9 1 401 1,1 250 9,7 |  | 777 959 1 401 250 | 799 2,9 910 -5,1 1 661 18,6 249 -0,6 |  | 848 6,1 952 4,7 1 558 -6,2 249 0,0 |  | L |
 | › Autres produits techniques nets | 9 | 88 ++ |  | 81 | 98 21,7 |  | 98 | 0,0 |  |
 | › Produits financiers Produits de gestion courante Produits exceptionnels | 82 360 147 | 130 ++ 398 10,6 107 -27,1 |  | 130 398 107 | 44 --401 0,7 107 0,2 |  | 0 --399 -0,5 107 0,0 |  |  |
 | › RESULTAT NET ource:DSS/SDEPF/6A | -4 782 | -4 888 |  | -4 872 | -861 |  | -3 481 |  |  |
@@ -6198,7 +6182,7 @@ en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2016 % | 2017 % |  | 2018(p) % |  | 2019(t) % |  | • Les comptes de la branche AT-MP |
+|  | 2016 % | 2017 % |  | 2018(p) % |  | 2019(t) % |  | Les comptes de la branche AT-MP |
 | CHARGES NETTES | 11 800 -0,5 | 11 728 -0,6 |  | 11 967 2,0 |  | 12 306 2,8 |  |  |
 | PRESTATIONS SOCIALES NETTES | 8 759 -0,6 | 8 766 0,1 |  | 8 965 2,3 |  | 9 321 4,0 |  |  |
 | Prestations ONDAM nettes | 3 868 0,6 | 3 890 0,6 |  | 4 007 3,0 |  | 4 265 6,4 |  |  |
@@ -6403,7 +6387,7 @@ en millions d’euros
 | › Au titre du service national | 26 | 28 | 5,9 | 30 | 30 | 1,1 | 31 | 1,8 | p |
 | › Autres (stagiaires formation professionnelle, apprentis) Prises en charge de prestations par le FSV Au titre du minimum vieillesse | 228 5 416 2 295 | 203 -11,0 4 503 -16,9 2 275 -0,9 |  | 203 4 626 2 325 | 248 21,9 4 035 -13 2 445 5,1 |  | 252 1,8 3 528 -12,6 2 643 8,1 |  | com |
 | › Au titre du minimum contributif | 3 093 | 2 228 | -28,0 | 2 301 | 1 590 | -30,9 | 885 | -44,3 | s |
-| › Au titre des majorations de pensions Autres transferts Autres transferts | 28 10 9 | 0 --4 --8 -13,5 |  | 0 4 8 | 0 - 8 ++ 8 0,0 |  | 0 - 10 31,0 8 0,0 |  | 4 • Le |
+| › Au titre des majorations de pensions Autres transferts Autres transferts | 28 10 9 | 0 --4 --8 -13,5 |  | 0 4 8 | 0 - 8 ++ 8 0,0 |  | 0 - 10 31,0 8 0,0 |  | - 4<br>- Le |
 | › AUTRES PRODUITS NETS | 276 | 284 2,8 |  | 338 | 318 -6,0 |  | 304 -4,3 |  |  |
 | › RÉSULTAT NET | 883 | 1 797 |  | 1 797 | 1 070 |  | -290 |  |  |
 <!-- /tableau -->
@@ -7374,7 +7358,7 @@ en millions d’euros
 | › TRANSFERTS NETS | 627 | 630 0,4 | 672 6,7 | 665 -1,0 | 641 -3,6 |  |
 | › Tranferts entre régimes de base | 609 | 619 1,7 | 652 5,2 | 645 -1,1 | 621 -3,7 |  |
 | › Transferts de cotisations de la CNAV au titre de la validation de services auxiliaires | 37 | 39 5,7 | 83 ++ | 86 2,7 | 86 0,0 | e |
-| › Transferts "décentralisation" au titre des cotisations Prise en charge de prestations Transferts de cotisations des complémentaires au titre de la validation de services | 572 10 8 | 580 1,4 1 --9 5,7 | 568 -2,1 1 -10,1 19 ++ | 559 -1,6 1 -7,7 20 2,7 | 535 -4,3 1 0,0 20 0,0 | .3 • Régim |
+| › Transferts "décentralisation" au titre des cotisations Prise en charge de prestations Transferts de cotisations des complémentaires au titre de la validation de services | 572 10 8 | 580 1,4 1 --9 5,7 | 568 -2,1 1 -10,1 19 ++ | 559 -1,6 1 -7,7 20 2,7 | 535 -4,3 1 0,0 20 0,0 | - .3<br>- Régim |
 | › AUTRES PRODUITS NETS | 22 | 21 -2,4 | 23 7,8 | 22 -2,2 | 22 0,0 |  |
 | › Résultat net | 0 | 0 | 0 | 0 | 0 |  |
 | So rce:DSS/SDEPF/6A-SREetDirectiond b d et |  |  |  |  |  |  |
@@ -11066,7 +11050,11 @@ en millions d’euros
 
 Source : DSS/CADES
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant la part de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 17,2 Md€ pour l’année 2017 :
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant la part de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 17,2 Md€ pour l’année 2017 :
 
 ##### 7.5 • Les comptes de la CADES
 
@@ -11699,9 +11687,7 @@ Encadré 3 ● Evolution des transferts reçus de l’AGFF La réforme des retra
 
 - premièrement, le montant des pensions prises en charge par l’AGFF, au titre des pensions versées avant l’âge du taux plein, diminue au fur et à mesure que l’âge légal de départ en retraite se rapproche de l’âge du taux plein. A compter de 2016, le relèvement de 65 à 67 ans de l’âge du taux plein automatique se traduit par une hausse des prises en charge de l’AGFF ;
 
-- deuxièmement, la baisse des charges de l’AGFF permet au fonds de dégager un excédent à compter de 2011. L’excédent de 2011 a servi à apurer la dette accumulée par le fonds. Depuis 2012, les excédents sont reversés à l’AGIRC et à l’ARRCO au prorata des prestations versées par chacun des régimes aux retraités de moins de 65 ans. A compter de 2019, l’AGFF est supprimée, entraînant la suppression de la cotisation dont elle bénéficiait ; celle-ci est fusionnée avec la garantie minimale de points (GMP) au sein d’une contribution générale d’équilibre (CEG, cf. tableau 5), modulée par tranche en fonction du plafond de la sécurité sociale. Graphique 1 ● Transferts de l’AGFF vers l’AGIRC-ARRCO et évolution du résultat de l’AGFF
-
-en milliards d’euros
+- deuxièmement, la baisse des charges de l’AGFF permet au fonds de dégager un excédent à compter de 2011. L’excédent de 2011 a servi à apurer la dette accumulée par le fonds. Depuis 2012, les excédents sont reversés à l’AGIRC et à l’ARRCO au prorata des prestations versées par chacun des régimes aux retraités de moins de 65 ans. A compter de 2019, l’AGFF est supprimée, entraînant la suppression de la cotisation dont elle bénéficiait ; celle-ci est fusionnée avec la garantie minimale de points (GMP) au sein d’une contribution générale d’équilibre (CEG, cf. tableau 5), modulée par tranche en fonction du plafond de la sécurité sociale. Graphique 1 ● Transferts de l’AGFF vers l’AGIRC-ARRCO et évolution du résultat de l’AGFF en milliards d’euros
 
 Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 
@@ -12117,7 +12103,10 @@ montants en millions d’euros
 
 #### 8.5 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base. Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent : ● la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ; ● la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
+Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la protection sociale des professions libérales assurée par les régimes de base. Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent :
+
+- la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire ;
+- la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. Par ailleurs, un régime d'assurance invalidité-décès est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
 
 ###### Données générales ● CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 

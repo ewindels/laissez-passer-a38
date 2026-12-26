@@ -8162,8 +8162,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | --- | --- | --- | --- |
 | Emplois (ETPT) rémunérés par l’opérateur hors plafond d’emplois du ministère | 1,05 | 1 | 0,60 |
 | Autres emplois en fonction dans l’opérateur (ETPT) |  |  |  |
-| › • Ministère de Justice | 4,8 | 4,8 | 4,8 |
-| › • CNRS | 3 | 3 | 3 |
+| › Ministère de Justice | 4,8 | 4,8 | 4,8 |
+| › CNRS | 3 | 3 | 3 |
 | Totaux | 8,85 | 8,8 | 8,40 |
 <!-- /tableau -->
 

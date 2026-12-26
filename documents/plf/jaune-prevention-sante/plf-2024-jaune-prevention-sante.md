@@ -481,12 +481,14 @@ L’enseignement technique agricole, piloté par la direction générale de l’
 <!-- p. 21 -->
 <!-- pied-page: 21 -->
 
-· des semaines à thèmes « éducation à la santé et à la sexualité » (57 heures sur deux ans) sont mises en œuvre pour toutes les classes de 4e et de 3e de l’enseignement agricole ; · un stage collectif de 30 heures « éducation à la santé et au développement durable » est mis en œuvre en seconde professionnelle ; · un stage de 30 heures « éducation à la santé et au développement durable » est mis en œuvre au cours du cycle terminal du baccalauréat professionnel ;
+- des semaines à thèmes « éducation à la santé et à la sexualité » (57 heures sur deux ans) sont mises en œuvre pour toutes les classes de 4e et de 3e de l’enseignement agricole ;
+- un stage collectif de 30 heures « éducation à la santé et au développement durable » est mis en œuvre en seconde professionnelle ;
+- un stage de 30 heures « éducation à la santé et au développement durable » est mis en œuvre au cours du cycle terminal du baccalauréat professionnel ;
 
 <!-- p. 22 -->
 <!-- pied-page: 22 -->
 
-· un stage de 30 heures en « éducation à la santé et au développement durable » en cycle terminal du baccalauréat technologique. La DGER a mis en place deux réseaux d’acteurs de prévention dans le domaine de la santé et des conduites addictives avec le Réseau d'éducation pour la santé, l'écoute et le développement de l'adolescent (RESEDA) et le réseau des personnels infirmiers. La volonté de faire de l'éducation pour la santé et de la prévention des conduites addictives une question partagée par tous, incite à mobiliser l'ensemble des professions de l'enseignement agricole ainsi que des partenaires exté-rieurs, dont des professionnels de la santé et d'autres réseaux d'éducation pour la santé. Ces ac-teurs se regroupent régulièrement pour des temps de formation et de construction collective des projets pédagogiques de prévention mis en œuvre concrètement dans les établissements. L’ani-mation des réseaux, les frais de fonctionnement et les actions menées représentent un coût total d’environ 258 000 € en 2023 et 263 000 € en 2024. Par ailleurs, la DGER mettra en service, au dernier trimestre 2023, une plateforme numérique rela-tive à la promotion de la santé en établissement scolaire et au développement et renforcement des compétences psychosociales des jeunes (pour un coût d’environ 46 000 € en 2023 et 2024). Enfin, la DGER et la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA) ont signé fin 2022 une convention sur le financement d’un programme destiné à com-battre les conduites addictives en milieu professionnel avec une participation financière à hauteur de 150 000 €. La contribution annuelle prévue en 2024 est de 50 000 €.
+- un stage de 30 heures en « éducation à la santé et au développement durable » en cycle terminal du baccalauréat technologique. La DGER a mis en place deux réseaux d’acteurs de prévention dans le domaine de la santé et des conduites addictives avec le Réseau d'éducation pour la santé, l'écoute et le développement de l'adolescent (RESEDA) et le réseau des personnels infirmiers. La volonté de faire de l'éducation pour la santé et de la prévention des conduites addictives une question partagée par tous, incite à mobiliser l'ensemble des professions de l'enseignement agricole ainsi que des partenaires exté-rieurs, dont des professionnels de la santé et d'autres réseaux d'éducation pour la santé. Ces ac-teurs se regroupent régulièrement pour des temps de formation et de construction collective des projets pédagogiques de prévention mis en œuvre concrètement dans les établissements. L’ani-mation des réseaux, les frais de fonctionnement et les actions menées représentent un coût total d’environ 258 000 € en 2023 et 263 000 € en 2024. Par ailleurs, la DGER mettra en service, au dernier trimestre 2023, une plateforme numérique rela-tive à la promotion de la santé en établissement scolaire et au développement et renforcement des compétences psychosociales des jeunes (pour un coût d’environ 46 000 € en 2023 et 2024). Enfin, la DGER et la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA) ont signé fin 2022 une convention sur le financement d’un programme destiné à com-battre les conduites addictives en milieu professionnel avec une participation financière à hauteur de 150 000 €. La contribution annuelle prévue en 2024 est de 50 000 €.
 
 ## La santé et sécurité au travail dans les filières professionnelles
 
@@ -1542,9 +1544,9 @@ Le bruit constitue une nuisance très présente dans la vie quotidienne des fran
 
 # Santé-environnement Les crédits sont utilisés pour la prévention dans les domaines suivants :
 
-# • La mise en œuvre progressive du Plan National Santé Environnement 4 (PNSE4) (Cf. point spécifique PNSE4 infra),
+- La mise en œuvre progressive du Plan National Santé Environnement 4 (PNSE4) (Cf. point spécifique PNSE4 infra),
 
-# • Les actions du quatrième plan Chlordécone (2021 - 2027) pour veiller à la réduction de l’exposition de la population à ce toxique et renforcer la surveillance de ses effets sur la santé (Cf. point spécifique plan chlordécone infra),
+- Les actions du quatrième plan Chlordécone (2021 - 2027) pour veiller à la réduction de l’exposition de la population à ce toxique et renforcer la surveillance de ses effets sur la santé (Cf. point spécifique plan chlordécone infra),
 
 - La deuxième stratégie nationale sur les perturbateurs endocriniens (SNPE) pour le développement de la recherche, la surveillance sanitaire et environnementale, la caractérisation des dangers, la gestion des risques, la formation, l’information de la population et des professionnels (Cf. point sur les PE supra),
 
@@ -1554,9 +1556,9 @@ Le bruit constitue une nuisance très présente dans la vie quotidienne des fran
 
 - Les actions de prévention menées par Fredon France concernant les ambroisies et les chenilles processionnaires ; le financement du Réseau national de surveillance aérobiologique (RNSA) et de l’Association des Pollinariums Sentinelles de France (APSF) qui délivrent des messages d’alerte et des recommandations sur les pollens et les allergies polliniques;
 
-# • La lutte contre l’insalubrité et la promotion d’un habitat favorable à la santé, notamment à travers les règles sanitaires d’hygiène et de salubrité des locaux d’habitation et assimilés, la prévention des expositions au monoxyde de carbone et du saturnisme reste indispensable ;
+- La lutte contre l’insalubrité et la promotion d’un habitat favorable à la santé, notamment à travers les règles sanitaires d’hygiène et de salubrité des locaux d’habitation et assimilés, la prévention des expositions au monoxyde de carbone et du saturnisme reste indispensable ;
 
-# • La promotion des mobilités actives (marche, vélo…) prévue dans les plans nutrition-santé, santé environnement et cancer (Cf. point sur l’activité physique et sportive supra).
+- La promotion des mobilités actives (marche, vélo…) prévue dans les plans nutrition-santé, santé environnement et cancer (Cf. point sur l’activité physique et sportive supra).
 
 - L’extension des activités de l’Anses envisagée sur les cosmétiques (cosmétovigilance et évaluation des substances) et la qualité des environnements intérieurs (observatoire de la qualité des environnements intérieurs)).
 
@@ -1567,40 +1569,40 @@ L’Organisation mondiale de la santé (OMS) estime que 23 % des décès et 25 %
 <!-- p. 87 -->
 <!-- pied-page: 87 -->
 
-# • Permettre à chacun, jeunes, citoyens, élus, professionnels, d’être mieux informé et d’agir pour protéger sa santé et celle de son environnement ;
+- Permettre à chacun, jeunes, citoyens, élus, professionnels, d’être mieux informé et d’agir pour protéger sa santé et celle de son environnement ;
 
-# • Réduire les expositions environnementales aux agents chimiques, physiques et biologiques et leur impact sur la santé et celle des écosystèmes ;
+- Réduire les expositions environnementales aux agents chimiques, physiques et biologiques et leur impact sur la santé et celle des écosystèmes ;
 
-# • Impliquer davantage les collectivités, pour que la santé environnement se décline dans les territoires au plus près des besoins de chacun ;
+- Impliquer davantage les collectivités, pour que la santé environnement se décline dans les territoires au plus près des besoins de chacun ;
 
 - Grâce à la recherche, mieux connaître les expositions tout au long de la vie et comprendre les effets des pollutions de l’environnement sur la santé. En plus des ministères de la santé et de l’écologie qui assurent le co-pilotage du plan, les ministères chargés de la recherche, de l’économie, de l’éducation nationale, de l’enseignement supérieur, de l’agriculture, etc. contribuent largement à sa mise en œuvre. En complément du PNSE 4, des plans ou stratégies sectoriels permettent de traiter des thématiques spécifiques (radon, perturbateurs endocriniens, biodiversité, pesticides, antibiorésistance, stratégie décennale de lutte contre le cancer, etc.). Le budget prévisionnel du PNSE 4 pour la période 2021-2025 est estimé à 168 M€, dont 90 M€ pour financer des programmes de recherche scientifique et 40 M€ issus du plan de relance pour la réhabilitation des friches industrielles et des sites et sols pollués. La contribution du ministère de la santé, incluant le financement de Santé publique France, est estimée sur la période à 15 M€. La gouvernance du plan, initiée en 2021, repose sur comité de pilotage interministériel, le Groupe Santé Environnement présidé par la député Anne Cécile Violland, des groupes de suivi des actions du plan et comité d’animation des territoires coprésidé par Véronique Garnier, élue de la ville de Croissy sur Seine et Richard Chemla, adjoint au maire de Nice en charge de la santé et de l'écologie. À partir de 2022, le PNSE sera décliné en Plan Régional Santé Environnement (PRSE) dans chaque région. Un objectif d’achèvement des PRSE à échéance de fin 2023 a été fixé. En 2022, les actions suivantes sont prioritairement développées par le ministère chargé de la santé, en lien avec ses opérateurs (Anses, SpF, HCSP) :
 
-# • Le transfert du service numérique Recosanté vers une structure pouvant en assurer le portage dans la durée pour permettre à chacun de connaître la qualité de son environnement immédiat (qualité de l’air extérieur, risque allergique aux pollens, etc.) et les bons gestes à adopter ;
+- Le transfert du service numérique Recosanté vers une structure pouvant en assurer le portage dans la durée pour permettre à chacun de connaître la qualité de son environnement immédiat (qualité de l’air extérieur, risque allergique aux pollens, etc.) et les bons gestes à adopter ;
 
-# • L’amélioration de la lisibilité de l’étiquetage des produits ménagers pour réduire les risques liés à leur utilisation ;
+- L’amélioration de la lisibilité de l’étiquetage des produits ménagers pour réduire les risques liés à leur utilisation ;
 
-# • Le renforcement de la formation des professionnels de santé par la formation initiale et continue, en lien avec le ministère de l’enseignement supérieur ;
+- Le renforcement de la formation des professionnels de santé par la formation initiale et continue, en lien avec le ministère de l’enseignement supérieur ;
 
-# • Le développement d’outils à destination des professionnels de santé permettant de mieux prendre en charge les populations exposées à des polluants comme l’arsenic ou le cadmium, notamment à proximité de sites et sols pollués ;
+- Le développement d’outils à destination des professionnels de santé permettant de mieux prendre en charge les populations exposées à des polluants comme l’arsenic ou le cadmium, notamment à proximité de sites et sols pollués ;
 
-# • L’identification, l’évaluation et l’expérimentation de méthodes de détection et de lutte durable contre les punaises de lit ;
+- L’identification, l’évaluation et l’expérimentation de méthodes de détection et de lutte durable contre les punaises de lit ;
 
 <!-- p. 88 -->
 <!-- pied-page: 88 -->
 
-# • L’essor de L'Observatoire des Espèces à Enjeux pour la Santé Humaine porté par Fredon-France qui fait suite à l’Observatoire des ambroisies afin d’étendre son champ d’action à d’autres espèces à enjeux pour la santé humaine, comme la chenille processionnaire du pin ou du chêne ;
+- L’essor de L'Observatoire des Espèces à Enjeux pour la Santé Humaine porté par Fredon-France qui fait suite à l’Observatoire des ambroisies afin d’étendre son champ d’action à d’autres espèces à enjeux pour la santé humaine, comme la chenille processionnaire du pin ou du chêne ;
 
-# • L’amélioration de la compréhension des cas de légionellose et leur prévention ;
+- L’amélioration de la compréhension des cas de légionellose et leur prévention ;
 
-# • Le développement de sonomètres d’utilisation simplifiée pour faciliter le repérage des nuisances sonores dont les bruits de voisinage et contribuer à l’amélioration de la tranquillité des citoyens ;
+- Le développement de sonomètres d’utilisation simplifiée pour faciliter le repérage des nuisances sonores dont les bruits de voisinage et contribuer à l’amélioration de la tranquillité des citoyens ;
 
-# • La surveillance de l’exposition de la population aux champs électromagnétiques liée au déploiement de la technologie de communication « 5G » et les éventuels effets sanitaires associés ;
+- La surveillance de l’exposition de la population aux champs électromagnétiques liée au déploiement de la technologie de communication « 5G » et les éventuels effets sanitaires associés ;
 
-# • La mise en œuvre du nouveau programme national de biosurveillance (imprégnation aux substances chimiques), à la suite de l’étude Esteban pilotée par SpF et en coordination avec les travaux européens (programme PARC) ;
+- La mise en œuvre du nouveau programme national de biosurveillance (imprégnation aux substances chimiques), à la suite de l’étude Esteban pilotée par SpF et en coordination avec les travaux européens (programme PARC) ;
 
-# • La revue du dispositif d’amélioration de la surveillance de l’air intérieur dans certains établissements recevant du public, notamment les établissements d’enseignement ;
+- La revue du dispositif d’amélioration de la surveillance de l’air intérieur dans certains établissements recevant du public, notamment les établissements d’enseignement ;
 
-# • Le renforcement de la surveillance de la santé animale dans le contexte de la crise sanitaire pour prévenir le développement des maladies infectieuses d’origine animale ;
+- Le renforcement de la surveillance de la santé animale dans le contexte de la crise sanitaire pour prévenir le développement des maladies infectieuses d’origine animale ;
 
 - La contribution au financement de l’appel général du programme national de recherche santé environnement de l’Anses.
 
@@ -1863,15 +1865,11 @@ DGCS
 
 L’objectif global du programme 157 « Handicap et dépendance », piloté par la Direction générale de la cohésion sociale, est de permettre aux personnes en situation de handicap et aux personnes âgées en perte d’autonomie de participer pleinement à la société et de pouvoir choisir librement leur mode de vie, ce qui engage notamment à leur faciliter l’accès aux espaces de vie de droit commun, avec l’appui d’un accompagnement gradué et adapté à leurs besoins. Une partie des crédits du programme 157 contribue à la politique de prévention en santé, et plus particulièrement sur le volet du « bien vieillir ». On peut notamment citer les actions suivantes :
 
-- Une convention pluriannuelle d’objectifs 2020-2022 (CPO) à hauteur de 115 000€ avec le Ré-seau francophone villes amies des aînés (RFVAA) pour l’élaboration du label « villes amies des aînés » fait état d’un respect par le porteur des objectifs qualitatifs de la CPO : - La construction d’un label de grande qualité (outil numérique de plus de 111 critères,
-
-processus de labellisation structuré avec un audit sur place et un comité de labellisa- tion, des formations et référentiels mis en place)
+- Une convention pluriannuelle d’objectifs 2020-2022 (CPO) à hauteur de 115 000€ avec le Ré-seau francophone villes amies des aînés (RFVAA) pour l’élaboration du label « villes amies des aînés » fait état d’un respect par le porteur des objectifs qualitatifs de la CPO : - La construction d’un label de grande qualité (outil numérique de plus de 111 critères, processus de labellisation structuré avec un audit sur place et un comité de labellisa- tion, des formations et référentiels mis en place)
 
 -La réalisation en amont d’une évaluation de la démarche villes amies des aînés s’ap-puyant sur la participation directe des acteurs et des personnes âgées lors d’ateliers sur les territoires et dont les enseignements peuvent être utiles à l’ensemble des volets du « bien vieillir » Le bilan fait aussi état d’un retard dans la mise en place effective du label (septembre 2021) lié notamment à la crise sanitaire, conduisant à un faible nombre de collectivités labellisées (20 à date contre un objectif de 100 inscrit en CPO). Le projet permet néanmoins d’accompagner les terri-toires dans la construction de politiques de l’âge partenariales et plaçant en leur cœur la partici-pation des personnes âgées, abordant la prévention sous tous ses aspects (santé, habitat, social, adaptation de l’environnement etc.). C’est pourquoi le renouvellement de la CPO est prévu pour 2023-2025 à hauteur de 25 000€ par an pour accompagner la montée en charge de la labellisation.
 
-- Une CPO 2021-2023 à hauteur de 90 000€ (30 000€ chaque année) a également été mise en place pour soutenir France Silver Eco, présidé par Luc BROUSSY, pour le déploiement de l’Observatoire de la Silver économie. Celui doit être : - Un outil de vulgarisation scientifique et de diffusion de la connaissance auprès des ac-
-
-teurs de la filière pour une meilleure compréhension des sujets en lien directement ou indirectement avec le vieillissement de la population,
+- Une CPO 2021-2023 à hauteur de 90 000€ (30 000€ chaque année) a également été mise en place pour soutenir France Silver Eco, présidé par Luc BROUSSY, pour le déploiement de l’Observatoire de la Silver économie. Celui doit être : - Un outil de vulgarisation scientifique et de diffusion de la connaissance auprès des ac- teurs de la filière pour une meilleure compréhension des sujets en lien directement ou indirectement avec le vieillissement de la population,
 
 Un espace de réflexion et un outil d’aide à la décision à destination des acteurs de la filière Silver économie. Le bilan de la CPO est prévu pour la fin de l’année 2023.
 

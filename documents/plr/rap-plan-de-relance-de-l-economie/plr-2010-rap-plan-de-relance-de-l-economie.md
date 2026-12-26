@@ -1122,9 +1122,7 @@ Le fonds exceptionnel d’investissement (action 8 du programme 123) a été abo
 
 construction d’un établissement pour personnes âgées à Saint Barthélémy, construction d’un restaurant scolaire à Saint Martin et à La Réunion (4,06 M€ de CP), mise aux normes des écoles à Mayotte, construction d’un médipôle en Nouvelle-Calédonie (3,75 M€ de CP), restructuration du campus universitaire du camp Jacob en Guadeloupe (1,76 M€ CP) par exemple ; nouvelle opération engagée en 2010, portant sur la réalisation d’une cuisine centrale (Communauté de communes Nord Grande Terre en Guadeloupe) pour 0,3 M€ en AE ; subvention exceptionnelle d’investissement accordée en 2010 à l’ARS de Wallis et Futuna pour 1,1 M€ en AE et CP ;
 
-- l’accélération du désenclavement des territoires ultra-marins (réalisation et réfection d’infrastructures routières
-
-(6,3 M€ de CP), réalisation de l’appontement du bac international en Guyane par exemple). A ce titre, l’opération nouvelle de la rue des Fontaines sur la ZAC Saint-Maurice à Saint-Laurent du Maroni en Guyane a fait l’objet d’engagements à hauteur de 2 M€ ;
+- l’accélération du désenclavement des territoires ultra-marins (réalisation et réfection d’infrastructures routières (6,3 M€ de CP), réalisation de l’appontement du bac international en Guyane par exemple). A ce titre, l’opération nouvelle de la rue des Fontaines sur la ZAC Saint-Maurice à Saint-Laurent du Maroni en Guyane a fait l’objet d’engagements à hauteur de 2 M€ ;
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
@@ -1741,9 +1739,7 @@ Crédits transférés par la mission Relance vers le programme 144 de la mission
 
 - à l’aéronautique de combat (11,2 M€ de paiements 2009-2010) ;
 
-- à l’électronique embarquée (27,8 M€ de paiements 2009-2010), navale (9,8 M€ de paiements 2009-2010), terrestre
-
-(6,2 M€ de paiements 2009-2010) et de défense (9,3 M€ de paiements 2009-2010) ;
+- à l’électronique embarquée (27,8 M€ de paiements 2009-2010), navale (9,8 M€ de paiements 2009-2010), terrestre (6,2 M€ de paiements 2009-2010) et de défense (9,3 M€ de paiements 2009-2010) ;
 
 - au démonstrateur de guerre des mines (11,7 M€ de paiements 2009-2010) ;
 
@@ -2027,9 +2023,7 @@ Au 31 décembre 2010, les dépenses s’établissent à 187 M€ au titre des op
 
 - la direction centrale du service de soutien de la flotte (DCSSF) ;
 
-- la structure intégrée du maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense
-
-(SIMMAD). Le remboursement des crédits transférés au programme, qui intervient en déduction de ce qui est programmé au titre de la LPM, s’échelonne sur les budgets 2011 et 2012. Bilan au 31 décembre 2010 194 M€ d’AE au titre du plan de relance de l’économie ont été engagés en 2009 et 194 M€ de CP ont été mis en place et consommés sur les années 2009 et 2010. Au terme de la gestion 2010, 100 % de la dotation transférée au programme a été programmée.
+- la structure intégrée du maintien en condition opérationnelle des matériels aéronautiques du ministère de la défense (SIMMAD). Le remboursement des crédits transférés au programme, qui intervient en déduction de ce qui est programmé au titre de la LPM, s’échelonne sur les budgets 2011 et 2012. Bilan au 31 décembre 2010 194 M€ d’AE au titre du plan de relance de l’économie ont été engagés en 2009 et 194 M€ de CP ont été mis en place et consommés sur les années 2009 et 2010. Au terme de la gestion 2010, 100 % de la dotation transférée au programme a été programmée.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
@@ -3865,9 +3859,7 @@ Afin de soutenir la demande dans le secteur des services à la personne, une aid
 
 - des bénéficiaires au 1er mars 2009 de l’allocation personnalisée d’autonomie (APA) ;
 
-- des bénéficiaires au titre des mois de janvier février ou mars 2009 de l’allocation d’éducation de l’enfant handicapé
-
-(AEEH) ;
+- des bénéficiaires au titre des mois de janvier février ou mars 2009 de l’allocation d’éducation de l’enfant handicapé (AEEH) ;
 
 - des bénéficiaires au titre des mois de janvier février ou mars 2009 du complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant mentionné au 4e de l’article L. 531-1 du code de la sécurité sociale (CMG) sous certaines conditions de ressources.
 

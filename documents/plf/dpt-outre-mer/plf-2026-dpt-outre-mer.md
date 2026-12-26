@@ -228,9 +228,9 @@ Le DPT outre-mer doit prendre en compte deux objectifs ambitieux : présenter de
 
 - Axe 1 : développer l’emploi, la production et l’investissement outre-mer ;
 
-#### • Axe 2 : promouvoir l’égalité des chances outre-mer ; • Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ; • Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ;
+- Axe 2 : promouvoir l’égalité des chances outre-mer ; • Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ; • Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ;
 
-#### • Axe 5 : accompagner les collectivités territoriales.
+- Axe 5 : accompagner les collectivités territoriales.
 
 <!-- p. 13 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
@@ -261,7 +261,7 @@ Le document fait également l’objet d’une relecture par la direction du budg
 
 #### 3- Points d’attention Le DPT présente les crédits sur trois exercices successifs : • pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ;
 
-#### • pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ; • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
+- pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ; • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
 
 Les comparaisons interannuelles doivent donc être réalisées en prenant en compte les différences entre les trois exercices et le fait que certaines dépenses ne peuvent, par nature, faire l’objet d’une répartition territoriale dans le cadre du projet de loi de finances. Dans le corps du document, les données budgétaires présentées dans les tableaux introductifs des programmes sont exprimées en euros et tous titres confondus.
 
@@ -5386,8 +5386,6 @@ De ce fait c’est un niveau de zéro charges patronales qui est atteint au nive
 | avec un point de sortie fixé à 2,2 SMIC pour toutes les entreprises de moins de 11 salariés et pour les employeurs de plus de onze salariés et relevant des secteurs du bâtiment et des travaux publics, du transport aérien, maritime et fluvial (pour les personnels assurant la desserte des départements d’outre-mer, de Saint-Martin et Saint-Barthélemy) et pour les employeurs des secteurs éligibles aux régimes de compétitivité renforcée ou d’innovation et de croissance, qui ne respectent pas les conditions d’effectifs (moins de 250 salariés) ou de chiffres d’affaires annuel (moins de 50 M€) ; Régime de compétitivité renforcée : exonération totale jusqu’à 2 SMIC suivie d’une dégressivité avec un |
 | point de sortie fixé à 2,7 SMIC pour les employeurs occupant moins de 250 salariés, ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€ et qui : soit relèvent des secteurs de l’environnement, de l’industrie, de l’agronutrition, des énergies • renouvelables, des nouvelles technologies de l’information et de la communication, des centres d’appel, de la pêche et des cultures marines, de l’aquaculture, de l’agriculture, du tourisme (y compris les activités de loisirs s’y rapportant, du nautisme, de l’hôtellerie, de la recherche et du développement), de la presse (depuis le 1er janvier 2020) et de la production audiovisuelle (depuis le 1er janvier 2021) ; soit, sont situés en Guyane et exercent une activité principale relevant de l’un des secteurs • d’activité éligibles à la réduction d’impôt prévue à l’article 199 undecies B du code général des impôts, ou correspondant à l’une des activités suivantes : comptabilité, conseil aux entreprises, ingénierie ou études techniques ; |
 <!-- /tableau -->
-
-•
 
 <!-- p. 195 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 195 -->

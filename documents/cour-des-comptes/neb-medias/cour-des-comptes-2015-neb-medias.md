@@ -101,7 +101,11 @@ dépenses d’investissement dépenses d’opérations financières dépenses de
 
 ##### Principaux opérateurs :
 
-• Bibliothèque de France (BnF) • Bibliothèque publique d’information (BPI) • Centre national du livre (CNL) • Centre national du cinéma et de l’image animée (CNC) • Cinémathèque française
+- Bibliothèque de France (BnF)
+- Bibliothèque publique d’information (BPI)
+- Centre national du livre (CNL)
+- Centre national du cinéma et de l’image animée (CNC)
+- Cinémathèque française
 
 ##### Plafonds d'emploi et exécution en ETPT des opérateurs :
 

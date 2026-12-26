@@ -1092,9 +1092,7 @@ Commentaires techniques
 
 * les réalisations de 2008 portent sur les contrats actuels du plan de cohésion sociale  CAE/CAV et CIE/CI-RMA Les données de base de l’indicateur sont issues de l’enquête auprès des sortants de contrats aidés réalisée par l’ASP dont le périmètre a été élargi pour tenir compte de l’entrée en vigueur du contrat unique d’insertion (CUI). Il s’agit, pour les sortants de contrat unique d’insertion (fin de l’aide de l’Etat) de l’année considérée, des ratios :
 
-- Pour les sortants de CUI en emploi durable : (Nombre de personnes en CDI ou CDD de plus de 6 mois, fonctionnaires ou travailleurs indépendants,
-
-sortie de CUI) / (nombre total de sortants de CUI). Pour tenir compte du taux élevé de non réponses à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse. Sources des données : ASP / DARES (enquête sortants de contrats aidés)
+- Pour les sortants de CUI en emploi durable : (Nombre de personnes en CDI ou CDD de plus de 6 mois, fonctionnaires ou travailleurs indépendants, sortie de CUI) / (nombre total de sortants de CUI). Pour tenir compte du taux élevé de non réponses à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse. Sources des données : ASP / DARES (enquête sortants de contrats aidés)
 
 [^6]: 6 mois après la sortie de CUI) / (nombre total de sortants de CUI). - Pour les sortants de CUI en emploi : (Nombre de personnes en contrats aidés, en intérim / vacation, en CDD de moins de 6 mois, 6 mois après la
 
@@ -1209,9 +1207,7 @@ S’agissant de la mise en œuvre du CIVIS, 213 000 jeunes sont entrés dans le 
 
 - augmentation du montant moyen des versements de 17 % (165 € contre 141 € en 2009) ;
 
-- progression de 34 % du montant annuel moyen perçu par les jeunes ayant touché l’allocation au moins une fois
-
-(409 € contre 305 € en 2009).
+- progression de 34 % du montant annuel moyen perçu par les jeunes ayant touché l’allocation au moins une fois (409 € contre 305 € en 2009).
 
 ### Le fonds d’insertion professionnelle des jeunes (FIPJ)
 
@@ -1227,7 +1223,8 @@ service public de l’emploi territorial (UNML) ;
 
 ### Mise en œuvre des dispositifs de « deuxième chance »
 
-● L’établissement public d’insertion de la défense (EPIDE) En décembre 2010, l’EPIDE comportait 20 centres  qui accueillaient 2 235 jeunes, soit 99,8 % de l’objectif fixé par le Contrat d’Objectif et de Moyens (COM) signé le 02/02/2009 entre l’établissement et ses ministères de tutelles. Le taux de sorties positives (CDD de moins de 6 mois, intérim, formation) de ce dispositif atteignait 39 % sur le total des jeunes sortis en octobre 2010 (3 019) avec une baisse du taux de départ prématuré entre 2009 et 2010 de -4 points (de 38 à 34%). Le taux d’accès à l’emploi durable (CDD de plus de 6 mois, CDI) était de 22 %. ● Mise en œuvre du contrat d’autonomie pour les jeunes dans une zone couverte par un contrat urbain de cohésion sociale Depuis le début du programme, plus de 36 000 jeunes ont signé un contrat d’autonomie dont 3 040 en 2008, 17 700 en 2009 et 15 260 en 2010. 49 % des bénéficiaires ont un niveau de formation infra V, avec cependant des écarts importants selon les opérateurs. Les jeunes orientés par le service public de l’emploi (SPE) représentent 34 % des entrées, contre plus de 50 % début 2009.
+- L’établissement public d’insertion de la défense (EPIDE) En décembre 2010, l’EPIDE comportait 20 centres qui accueillaient 2 235 jeunes, soit 99,8 % de l’objectif fixé par le Contrat d’Objectif et de Moyens (COM) signé le 02/02/2009 entre l’établissement et ses ministères de tutelles. Le taux de sorties positives (CDD de moins de 6 mois, intérim, formation) de ce dispositif atteignait 39 % sur le total des jeunes sortis en octobre 2010 (3 019) avec une baisse du taux de départ prématuré entre 2009 et 2010 de -4 points (de 38 à 34%). Le taux d’accès à l’emploi durable (CDD de plus de 6 mois, CDI) était de 22 %.
+- Mise en œuvre du contrat d’autonomie pour les jeunes dans une zone couverte par un contrat urbain de cohésion sociale Depuis le début du programme, plus de 36 000 jeunes ont signé un contrat d’autonomie dont 3 040 en 2008, 17 700 en 2009 et 15 260 en 2010. 49 % des bénéficiaires ont un niveau de formation infra V, avec cependant des écarts importants selon les opérateurs. Les jeunes orientés par le service public de l’emploi (SPE) représentent 34 % des entrées, contre plus de 50 % début 2009.
 
 [^3]: 3 Données provisoires disponibles pour 2010
 
@@ -1242,7 +1239,9 @@ service public de l’emploi territorial (UNML) ;
 
 - 10 000 jeunes qui ont accédé à une sortie positive : un emploi durable (65 %), une formation qualifiante (32%) ou ont créé une entreprise (3%). Sur 2010, la part des sorties positives dans l’ensemble des sorties atteint ainsi 46 % et est en constante progression depuis le début du programme. Mise en œuvre des autres mesures jeunes au titre du plan de relance
 
-● Prime à l’embauche de jeunes stagiaires Le dispositif a été prorogé avec des embauches jusqu’au 30 juin 2010, afin d’en faire bénéficier aussi les jeunes ayant fait un stage jusqu’au 30 septembre 2009. A fin septembre 2010 (derniers chiffres disponibles), 7 263 jeunes ont fait bénéficier leur entreprise de la prime, parvenant ainsi à entrer en emploi en CDI. ● Contrat d’accompagnement formation Les premières entrées de jeunes ont eu lieu en septembre 2009. Ce dispositif, initialement prévu jusqu’au 30 juin 2010, a été prolongé jusqu’à fin 2010 afin d’atteindre l’objectif cible de 50 000. Toutefois, ce comptage n’est pas définitif. La saisie des données par Pôle emploi se poursuit jusqu’à fin février 2011, ce qui permettra alors de disposer d’un bilan définitif en mars. ● Écoles de la 2e chance Depuis 2009, le réseau des E2C s’est ainsi développé de façon soutenue, afin d’atteindre l’objectif cible de 12 000 places fixé par le Président de la République. Au titre des crédits alloués pour 2009 et 2010, près de 5 100 places ont été conventionnées ; ces places s'ajoutent à l'offre initiale avant l'impulsion présidentielle, soit une capacité d’accueil de près de 9 800 places à fin 2010. L’objectif cible de 12 000 places est atteint à près de 82 %. Les places ainsi conventionnées, dont certaines en toute fin d’année, ont permis d’accueillir près de 7 700 jeunes à fin 2010. En termes d’évolution des effectifs, le nombre de stagiaires accueillis a ainsi augmenté de 62 % depuis 2008. Le maillage territorial s’est également nettement développé, soit par création de nouvelles écoles, soit par création de nouveaux sites rattachés à une école plus ancienne. Plusieurs territoires ont également procédé à des extensions de places dans des écoles préexistantes. A fin décembre 2010, 25 écoles, 81 sites sont en activité dans 15 régions et 39 départements, auxquels s’ajoute plus d’une cinquantaine de projets.
+- Prime à l’embauche de jeunes stagiaires Le dispositif a été prorogé avec des embauches jusqu’au 30 juin 2010, afin d’en faire bénéficier aussi les jeunes ayant fait un stage jusqu’au 30 septembre 2009. A fin septembre 2010 (derniers chiffres disponibles), 7 263 jeunes ont fait bénéficier leur entreprise de la prime, parvenant ainsi à entrer en emploi en CDI.
+- Contrat d’accompagnement formation Les premières entrées de jeunes ont eu lieu en septembre 2009. Ce dispositif, initialement prévu jusqu’au 30 juin 2010, a été prolongé jusqu’à fin 2010 afin d’atteindre l’objectif cible de 50 000. Toutefois, ce comptage n’est pas définitif. La saisie des données par Pôle emploi se poursuit jusqu’à fin février 2011, ce qui permettra alors de disposer d’un bilan définitif en mars.
+- Écoles de la 2e chance Depuis 2009, le réseau des E2C s’est ainsi développé de façon soutenue, afin d’atteindre l’objectif cible de 12 000 places fixé par le Président de la République. Au titre des crédits alloués pour 2009 et 2010, près de 5 100 places ont été conventionnées ; ces places s'ajoutent à l'offre initiale avant l'impulsion présidentielle, soit une capacité d’accueil de près de 9 800 places à fin 2010. L’objectif cible de 12 000 places est atteint à près de 82 %. Les places ainsi conventionnées, dont certaines en toute fin d’année, ont permis d’accueillir près de 7 700 jeunes à fin 2010. En termes d’évolution des effectifs, le nombre de stagiaires accueillis a ainsi augmenté de 62 % depuis 2008. Le maillage territorial s’est également nettement développé, soit par création de nouvelles écoles, soit par création de nouveaux sites rattachés à une école plus ancienne. Plusieurs territoires ont également procédé à des extensions de places dans des écoles préexistantes. A fin décembre 2010, 25 écoles, 81 sites sont en activité dans 15 régions et 39 départements, auxquels s’ajoute plus d’une cinquantaine de projets.
 
 ### POLITIQUE D’EMPLOI ET DE FORMATION PROFESSIONNELLE DES TRAVAILLEURS HANDICAPÉS
 
@@ -1555,7 +1554,7 @@ Les crédits inscrits en LFI 2010 étaient de 1 679,19 M€ en autorisations d�
 
 Ces crédits couvrent la participation de l’Etat :
 
-### ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1 255,21M€ en autorisations d’engagement et de 1 257,25 M€ en crédits de paiement au financement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1 255,21M€ en autorisations d’engagement et de 1 257,25 M€ en crédits de paiement au financement :
 
 - du régime de solidarité d'indemnisation du chômage pour un montant de 1 187,44 M€ en autorisations d’engagement et 1 188,48 M€ en crédits de paiement au titre des seules dépenses d’intervention ;
 
@@ -1770,9 +1769,7 @@ Le nombre de bénéficiaires concernés par le dispositif a été de 206 entrée
 
 Source CNAV Une erreur d’imputation et un retrait d’AE conduisent au final à une consommation négative de -0,13M€ sur cette dotation. SOUS ACTION 2 - COORDINATION DU SERVICE PUBLIC DE L’EMPLOI 1. AFPA (FONCTIONNEMENT) Il était prévu de verser à l’Association nationale pour la formation professionnelle des adultes (AFPA) un montant de 109,20 M€ en autorisations d’engagement et en crédits de paiement au titre de l’action de rapprochement de l’offre et de la demande d’emploi menée par cet organisme dans le cadre de son programme d’activité de service public. La consommation s’est élevée à 71,57 M€ en autorisations d’engagement et crédits de paiement. Elle correspond à la dotation de la LFI, diminuée du transfert à compter du 1er avril 2010 de la prise en charge des services d’orientation des demandeurs d’emploi  de l’AFPA vers Pôle Emploi pour 37,63 M€. La dépense a permis de financer :
 
-- l’orientation des demandeurs d’emplois vers une formation professionnelle du 1er Janvier 2010 au 31 Mars 2010
-
-(26,8 M€) ;
+- l’orientation des demandeurs d’emplois vers une formation professionnelle du 1er Janvier 2010 au 31 Mars 2010 (26,8 M€) ;
 
 - l’atténuation des effets des licenciements économiques (21,09 M€) ;
 
@@ -2017,9 +2014,7 @@ Le montant des dépenses pour charges de service public inscrites sur l’action
 
 - d’une part, les frais de gestion payés à l’ASP (1) au titre de la gestion des mesures qui lui sont confiées pour un montant de 37,35 M€ en autorisations d’engagement et en crédits de paiement ;
 
-- d’autre part, la subvention pour charge de service public versée à l’établissement public d’insertion de la défense
-
-(EPIDe) (2), pour un montant de 48,51 M€ en autorisations d’engagement et en crédits de paiement.
+- d’autre part, la subvention pour charge de service public versée à l’établissement public d’insertion de la défense (EPIDe) (2), pour un montant de 48,51 M€ en autorisations d’engagement et en crédits de paiement.
 
 ### 1- FRAIS DE GESTION DE L’AGENCE DE SERVICE ET DE PAIEMENT (ASP)
 
@@ -2029,9 +2024,7 @@ La LFI pour 2010 a prévu une subvention pour charges de service public à l’A
 
 - 278 relatifs aux fonctions transversales de l'établissement. La subvention versée s’établit à 37,35 M€ en autorisations d’engagement et de crédits de paiement, soit un montant inférieur de 2,75 M à celui prévu par la LFI pour 2010. La convention entre l’Etat et l’ASP stipule que les versements de la subvention s’effectuent par deux avances de montant équivalent correspondant à 90 % de la subvention inscrite en LFI en année N, le solde intervenant l’année suivante, au vu du compte financier et des résultats de suivi analytique. A partir de ces éléments d’information, il a été payé en 2010 :
 
-- 36,99 M€ au titre de la subvention 2010, soit 90% de la LFI auxquels s’ajoutent 90% du redéploiement de gestion
-
-(1M€);
+- 36,99 M€ au titre de la subvention 2010, soit 90% de la LFI auxquels s’ajoutent 90% du redéploiement de gestion (1M€);
 
 - 0,36 M€ au titre du solde de la subvention de gestion 2007 (dette contractée dans le cadre du transfert DEGEOM-
 
@@ -2064,7 +2057,9 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 25 000 000 |  | 25 000 000 |  |
 <!-- /tableau -->
 
-La dotation inscrite en LFI pour 2010 s’établissait à 2 474,77 M€ en autorisations d’engagement et à 2 509,85 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. A cette dotation s’ajoute le montant des décrets de transfert intervenus depuis le programme 316 au titre du Plan de relance de l’économie, à hauteur de 1 126 M€ en autorisations d’engagement et en crédits de paiement. La consommation finale au titre des dépenses d’intervention de cette action qui intègre les dépenses réalisées au titre du plan de relance s’établit à 4 369,52 M€ en autorisation d’engagement et 4 384,46 M€ en crédits de paiement, dont 989 M€ financés par transfert depuis le plan de relance. Ces crédits couvrent la participation de l’Etat : ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »
+La dotation inscrite en LFI pour 2010 s’établissait à 2 474,77 M€ en autorisations d’engagement et à 2 509,85 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. A cette dotation s’ajoute le montant des décrets de transfert intervenus depuis le programme 316 au titre du Plan de relance de l’économie, à hauteur de 1 126 M€ en autorisations d’engagement et en crédits de paiement. La consommation finale au titre des dépenses d’intervention de cette action qui intègre les dépenses réalisées au titre du plan de relance s’établit à 4 369,52 M€ en autorisation d’engagement et 4 384,46 M€ en crédits de paiement, dont 989 M€ financés par transfert depuis le plan de relance. Ces crédits couvrent la participation de l’Etat :
+
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »
 
 - aux contrats aidés en extinction ;
 
@@ -2118,13 +2113,15 @@ Une dotation de 39,96 M€ en autorisations d’engagement et en crédits de pai
 <!-- p. 71 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 71 -->
 
-### ● Primes des contrats initiative emploi (CIE)
+### Primes des contrats initiative emploi (CIE)
 
 La durée de l’aide de l’État aux employeurs de CIE était, jusqu’à l’entrée en vigueur de la loi de programmation pour la cohésion sociale, fixée à 36 ou 60 mois en fonction des caractéristiques des publics embauchés.
 
 Au total, une dotation de 6,67 M€ en autorisations d’engagement et en crédits de paiement étaient prévus en LFI pour 2010 au titre des aides à l'embauche des CIE conclus entre 2004 à 2005. La dépense s’établit à 8,73 M€ en autorisations d’engagement et en crédits de paiement ce qui traduit une sous-estimation du stock de bénéficiaires de la mesure en 2010. Il a pu être fait recours, pour compenser ce dépassement de la dotation initiale, à la sous-exécution relative des autres contrats aidés en extinction par fongibilité.
 
-En nomenclature, cette dépense constitue un transfert aux entreprises. ● Aide aux employeurs associatifs et publics au titre du programme nouveaux services – emplois jeunes (NS - EJ)
+En nomenclature, cette dépense constitue un transfert aux entreprises.
+
+- Aide aux employeurs associatifs et publics au titre du programme nouveaux services – emplois jeunes (NS - EJ)
 
 Les crédits prévus en LFI pour 2010 au titre des emplois jeunes s’élevaient à 4,01 M€ en autorisations d’engagement et en crédits de paiement. La consommation s’établit à 3,71 M€ en autorisations d’engagement et en crédits de paiement. Cette dépense intègre l’ensemble des dispositifs emplois jeunes financés par le ministère de l’emploi :
 
@@ -2134,15 +2131,19 @@ Les crédits prévus en LFI pour 2010 au titre des emplois jeunes s’élevaient
 
 - des conventions pluriannuelles dégressives consistant à proroger, pour une durée supplémentaire de trois ans, l’aide forfaitaire initiale de l’État versée pendant cinq ans.
 
-### ● Soutien à l’emploi des jeunes en entreprises (SEJE)
+### Soutien à l’emploi des jeunes en entreprises (SEJE)
 
-Le SEJE a été supprimé pour les nouvelles entrées à compter du 1er janvier 2008. Les crédits consommés sur la période correspondent par conséquent à la couverture des engagements antérieurs à cette date. Le montant des crédits inscrits en LFI pour 2010 au titre du financement des dépenses liées au SEJE s’élève à 8,72 M€ en autorisations d’engagement et en crédits de paiement. L‘exécution de cette dépense, établie à 6,66 M€ en autorisations d’engagement et en crédits de paiement a permis la couverture du besoin identifié au titre des primes CIE. ● Régime spécifique d'exonérations de cotisations patronales de sécurité sociale associé aux CIE
+Le SEJE a été supprimé pour les nouvelles entrées à compter du 1er janvier 2008. Les crédits consommés sur la période correspondent par conséquent à la couverture des engagements antérieurs à cette date. Le montant des crédits inscrits en LFI pour 2010 au titre du financement des dépenses liées au SEJE s’élève à 8,72 M€ en autorisations d’engagement et en crédits de paiement. L‘exécution de cette dépense, établie à 6,66 M€ en autorisations d’engagement et en crédits de paiement a permis la couverture du besoin identifié au titre des primes CIE.
+
+- Régime spécifique d'exonérations de cotisations patronales de sécurité sociale associé aux CIE
 
 16,10 M€ en autorisations d’engagement et en crédits de paiement étaient prévus en LFI au titre du régime d’exonérations de cotisations patronales de sécurité sociale associé aux CIE.
 
 La consommation finale des crédits en 2010 s’est élevée à 15,29 M€ en autorisations d’engagement et en crédits de paiement soit la dotation LFI après mise en réserve, correspondant aux versements prévus dans les conventions signées entre l’Etat et les différents organismes de sécurité sociale concernés
 
-Cette dépense constitue un transfert aux entreprises. ● Régime spécifique d'exonérations de cotisations patronales de sécurité sociale associé aux contrats de retour à l'emploi (CRE)
+Cette dépense constitue un transfert aux entreprises.
+
+- Régime spécifique d'exonérations de cotisations patronales de sécurité sociale associé aux contrats de retour à l'emploi (CRE)
 
 2,0 M€ en autorisations d’engagement et en crédits de paiement étaient prévus en LFI au titre du régime d’exonérations de cotisations patronales de sécurité sociale associé aux CRE.
 
@@ -2153,7 +2154,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- p. 72 -->
 <!-- entete-page: 72 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ● Actions préparatoires au recrutement (APR)
+### Actions préparatoires au recrutement (APR)
 
 ### Enfin, on constate une dépense à hauteur de 0,10 M€ en autorisations d’engagement et en crédits de paiement au titre des actions préparatoires au recrutement.
 
@@ -2345,30 +2346,42 @@ La gestion des contrats aidés d’outre-mer a été confiée au ministère char
 <!-- p. 79 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 79 -->
 
-### ● Le contrat d’accès à l’emploi (CAE DOM)
+### Le contrat d’accès à l’emploi (CAE DOM)
 
-Le CAE DOM est une mesure permettant  aux employeurs des départements d’outrer mer de bénéficier en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. L’aide forfaitaire de l’État est égale à 152 ou 305 € par mois selon les catégories de bénéficiaires. Si une formation est organisée au profit du salarié, une aide à la formation peut être accordée à l’entreprise, d’un montant maximal de 7,62 € par heure de formation dans la limite de 1000 heures. La consommation des crédits en 2010 s’élève à 9,56 M€ en autorisations d’engagement et 10,46 M€ en crédits de paiement pour une budgétisation initiale de 16,71 M€ en autorisations d’engagement et en crédits de paiement. La dépense réelle de l’agence de service et de paiement (ASP), organisme gestionnaire du dispositif (sauf pour St Pierre et Miquelon), s’établit à 10,43 M€ en 2010. Cet écart sera couvert par le système des versements mensuels qui régularisent l’état définitif des mois précédents. ● Le soutien à l’emploi des jeunes diplômés (SEJD)
+Le CAE DOM est une mesure permettant  aux employeurs des départements d’outrer mer de bénéficier en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. L’aide forfaitaire de l’État est égale à 152 ou 305 € par mois selon les catégories de bénéficiaires. Si une formation est organisée au profit du salarié, une aide à la formation peut être accordée à l’entreprise, d’un montant maximal de 7,62 € par heure de formation dans la limite de 1000 heures. La consommation des crédits en 2010 s’élève à 9,56 M€ en autorisations d’engagement et 10,46 M€ en crédits de paiement pour une budgétisation initiale de 16,71 M€ en autorisations d’engagement et en crédits de paiement. La dépense réelle de l’agence de service et de paiement (ASP), organisme gestionnaire du dispositif (sauf pour St Pierre et Miquelon), s’établit à 10,43 M€ en 2010. Cet écart sera couvert par le système des versements mensuels qui régularisent l’état définitif des mois précédents.
 
-Le SEJD s’adresse aux entreprises de moins de 20 salariés du secteur marchand des départements d’outre-mer ou de Saint-Pierre-et-Miquelon recrutant sous contrat à durée indéterminée un jeune titulaire d’un diplôme sanctionnant au moins deux ans de formation post secondaire ou de formation professionnelle de niveau comparable. L’aide est supprimée pour les embauches à compter du 1er janvier 2008. L’aide versée à l’employeur s’étend sur une durée de trois ans et s’élève à 225 € pour un SMIC à temps plein (jusqu’à 1,3 SMIC, soit 292,5€). Les crédits prévus en LFI 2010 étaient de 0,21 M€ en crédits de paiement, permettant de couvrir ce qui initialement était identifié comme engagements antérieurs. Les financements avant 2010 ont en réalité permis de couvrir ce besoin. La dépense pour 2010 est donc de nulle (à la réserve près d’un retrait d’engagement comptable de -1,6 M€). ● Le contrat emploi-solidarité (CES)
+- Le soutien à l’emploi des jeunes diplômés (SEJD)
 
-Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du Travail applicable dans cette collectivité. La dépense s’élève en 2010 à 4,13 M€ en autorisations d’engagement et 4,88 M€ en crédits de paiement, pour une budgétisation initiale de 8,81 M€ en autorisations d’engagement et 11,76 M€ en crédits de paiement. ● Le contrat emploi-consolidé (CEC)
+Le SEJD s’adresse aux entreprises de moins de 20 salariés du secteur marchand des départements d’outre-mer ou de Saint-Pierre-et-Miquelon recrutant sous contrat à durée indéterminée un jeune titulaire d’un diplôme sanctionnant au moins deux ans de formation post secondaire ou de formation professionnelle de niveau comparable. L’aide est supprimée pour les embauches à compter du 1er janvier 2008. L’aide versée à l’employeur s’étend sur une durée de trois ans et s’élève à 225 € pour un SMIC à temps plein (jusqu’à 1,3 SMIC, soit 292,5€). Les crédits prévus en LFI 2010 étaient de 0,21 M€ en crédits de paiement, permettant de couvrir ce qui initialement était identifié comme engagements antérieurs. Les financements avant 2010 ont en réalité permis de couvrir ce besoin. La dépense pour 2010 est donc de nulle (à la réserve près d’un retrait d’engagement comptable de -1,6 M€).
 
-Le CEC est maintenu applicable d’une part dans les DOM et Saint-Pierre-et-Miquelon par l'art 47-III de la loi du 18 janvier 2005, jusqu’au 31 décembre 2005, et d’autre part à Mayotte en vertu de l’article L.322-7 du code du travail applicable à cette collectivité. Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte, où il subsiste en vertu de l’article L.322-1 du code du Travail applicable dans cette collectivité. La dépense s’élève à 1,74 M€ en autorisations d’engagement et 1,78 M€ en crédits de paiement, soit un écart par rapport à l’enveloppe prévue en LFI pour 2010 (0,56 M€ en autorisations d’engagement et 2,8 M€ en crédits de paiement). L’écart sur les autorisations d’engagement est dû à une insuffisance d’engagement des années antérieures. ● Le contrat d’insertion par l’activité (CIA)
+- Le contrat emploi-solidarité (CES)
+
+Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du Travail applicable dans cette collectivité. La dépense s’élève en 2010 à 4,13 M€ en autorisations d’engagement et 4,88 M€ en crédits de paiement, pour une budgétisation initiale de 8,81 M€ en autorisations d’engagement et 11,76 M€ en crédits de paiement.
+
+- Le contrat emploi-consolidé (CEC)
+
+Le CEC est maintenu applicable d’une part dans les DOM et Saint-Pierre-et-Miquelon par l'art 47-III de la loi du 18 janvier 2005, jusqu’au 31 décembre 2005, et d’autre part à Mayotte en vertu de l’article L.322-7 du code du travail applicable à cette collectivité. Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte, où il subsiste en vertu de l’article L.322-1 du code du Travail applicable dans cette collectivité. La dépense s’élève à 1,74 M€ en autorisations d’engagement et 1,78 M€ en crédits de paiement, soit un écart par rapport à l’enveloppe prévue en LFI pour 2010 (0,56 M€ en autorisations d’engagement et 2,8 M€ en crédits de paiement). L’écart sur les autorisations d’engagement est dû à une insuffisance d’engagement des années antérieures.
+
+- Le contrat d’insertion par l’activité (CIA)
 
 Le CIA est décrit à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux allocataires du RMI et géré par l’agence départementale d’insertion (ADI). La consommation s’établit à 3,03 M€ en autorisations d’engagement et 3,32 M€ en crédits de paiement, pour une budgétisation initiale de 6,34 M€ en autorisations d’engagement et 11,98 M€ en crédits de paiement. Ces crédits sont gérés au niveau déconcentré. L’écart s’explique principalement par une baisse des contrats signés.
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ● Le contrat emploi-jeune (stock et consolidation)
+### Le contrat emploi-jeune (stock et consolidation)
 
-Le contrat emploi-jeune a été supprimé, en flux d’entrées, en 2002 et les renouvellements ne sont plus possibles depuis le 20 janvier 2005. Toutefois, un plan spécifique à l’outre-mer de consolidation des postes d’emploi jeunes dont le contrat arrive à terme a été mis en place par la circulaire du ministère de l’outre-mer du 9 décembre 2002. Il s’agit principalement d’un dispositif d’épargne consolidée pour les organismes de droit privé à but non lucratif, et à titre dérogatoire, pour certaines collectivités locales ou établissements publics, qui pérennisent l’emploi créé. La dépense s’élève à 0,005M€ en crédits de paiement, pour une budgétisation initiale de 0€ en autorisations d’engagement et de 7,98 M€ en crédits de paiement. ● Le congé de solidarité
+Le contrat emploi-jeune a été supprimé, en flux d’entrées, en 2002 et les renouvellements ne sont plus possibles depuis le 20 janvier 2005. Toutefois, un plan spécifique à l’outre-mer de consolidation des postes d’emploi jeunes dont le contrat arrive à terme a été mis en place par la circulaire du ministère de l’outre-mer du 9 décembre 2002. Il s’agit principalement d’un dispositif d’épargne consolidée pour les organismes de droit privé à but non lucratif, et à titre dérogatoire, pour certaines collectivités locales ou établissements publics, qui pérennisent l’emploi créé. La dépense s’élève à 0,005M€ en crédits de paiement, pour une budgétisation initiale de 0€ en autorisations d’engagement et de 7,98 M€ en crédits de paiement.
 
-Le congé de solidarité a été mis en place par l’article 15 de la loi n°2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues d’une part entre l’Etat, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et d’autre part entre l’Etat et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008. La dépense, qui relève d’une gestion déconcentrée, s’établit à 22,72 M€ en autorisations d’engagement et 24,44M€ en crédits de paiement, pour une budgétisation initiale de 16 M€ en autorisations d’engagement et de 31,1M€ en crédits de paiement. Elle concerne trois départements d’outre-mer : la Martinique, la Guadeloupe et La Réunion. L’écart entre la budgétisation initiale et la consommation d’autorisations d’engagement est lié à un report de crédits de 2009. L’écart sur les crédits de paiement s’explique par un ajustement des prévisions réalisées par Pôle emploi dans ces départements, au cours de l’exercice 2010, ce dernier étant gestionnaire de la mesure. ● Le stage de formation et d’insertion professionnelle (SFIP)
+- Le congé de solidarité
+
+Le congé de solidarité a été mis en place par l’article 15 de la loi n°2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues d’une part entre l’Etat, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et d’autre part entre l’Etat et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008. La dépense, qui relève d’une gestion déconcentrée, s’établit à 22,72 M€ en autorisations d’engagement et 24,44M€ en crédits de paiement, pour une budgétisation initiale de 16 M€ en autorisations d’engagement et de 31,1M€ en crédits de paiement. Elle concerne trois départements d’outre-mer : la Martinique, la Guadeloupe et La Réunion. L’écart entre la budgétisation initiale et la consommation d’autorisations d’engagement est lié à un report de crédits de 2009. L’écart sur les crédits de paiement s’explique par un ajustement des prévisions réalisées par Pôle emploi dans ces départements, au cours de l’exercice 2010, ce dernier étant gestionnaire de la mesure.
+
+- Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP remplace, uniquement à Mayotte et à Saint-Pierre-et-Miquelon, le stage d’insertion et de formation à l’emploi (SIFE entrée individuelle ou collective), dispositif de formation pour les publics éloignés de l’emploi, supprimé par l’article 43 de la loi n°2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. Le transfert de la compétence de la formation professionnelle à la collectivité locale est réalisée en 2009.Le maintien d’un dispositif de formation pris en charge par l’Etat à St Pierre et Miquelon était indispensable en l’absence de compétence dévolue en matière de formation professionnelle à la collectivité territoriale. La consommation des crédits s’élève à 0,10 M€ en autorisations d’engagement et 0,13 M€ en crédits de paiement, soit un niveau proche de l’enveloppe prévue en LFI 2010 (0,16 M€ en autorisations d’engagement et 0,16M€ en crédits de paiement).
 
-### ● Les chantiers de développement local (CDL)
+### Les chantiers de développement local (CDL)
 
 Les CDL ont été créés par une circulaire du ministère du travail en date du 15 juillet 1991 et ne concernent en 2010 que le territoire de Mayotte. La dépense s’établit à 2,08 M€ en autorisations d’engagement et à 2,09M€ en crédits de paiement. L’enveloppe prévue en LFI 2010 était de 2,67 M€ en autorisations d’engagement et 2,63M€ en crédits de paiement). Ces crédits sont gérés au niveau déconcentré.
 
@@ -5389,9 +5402,7 @@ Les crédits d’intervention prévus en LFI pour 2010 pour cette action se mont
 
 Les dispositifs d’aide concernés sont les suivants :
 
-- l’exonération de cotisations patronales à l’embauche du 2e au 50e salarié dans les zones de revitalisation urbaines
-
-(ZRU) et rurales (ZRR) (1.1) ;
+- l’exonération de cotisations patronales à l’embauche du 2e au 50e salarié dans les zones de revitalisation urbaines (ZRU) et rurales (ZRR) (1.1) ;
 
 - l’exonération de cotisations patronales pour les organismes d’intérêt général des zones de revitalisation rurales (ZRR
 
@@ -5519,9 +5530,11 @@ Les nouvelles aides à la création d’entreprise résultent de la réforme, ef
 
 - le chèque conseil.
 
-Pour l’ensemble de ces dispositifs (NACRE, EDEN et Chèque conseil), la dépense s’est élevée à 14,92 M€ en autorisations d’engagement et 14,78 M€ en crédits de paiement pour une budgétisation initiale de 40,0 M€ en autorisations d’engagement et en crédits de paiement en LFI 2010. ● Une enveloppe de 0,5 M€ était prévue en LFI pour couvrir les soldes restant à la charge de l’Etat en 2010 au titre des dispositifs EDEN et chèque-conseil. La consommation de cette dotation s’est établie à 0,28 M€ en crédits de paiement pour le seul dispositif EDEN. A noter en outre une correction d’engagement sur les deux dispositifs à hauteur de -0,17 M€.
+Pour l’ensemble de ces dispositifs (NACRE, EDEN et Chèque conseil), la dépense s’est élevée à 14,92 M€ en autorisations d’engagement et 14,78 M€ en crédits de paiement pour une budgétisation initiale de 40,0 M€ en autorisations d’engagement et en crédits de paiement en LFI 2010.
 
-● Une enveloppe de 39,5 M€ était budgétée en LFI pour 2010 au titre des nouvelles aides à la création d’entreprise. La consommation de ces crédits en 2010 a été de 15,10 M€ en autorisations d’engagement et de 14,50 M€ en crédits de paiement. Le faible niveau de consommation sur ce dispositif résulte principalement de la durée de l’accompagnement proposé par le dispositif nacre qui peut varier entre 36 et 48 mois, en fonction de la maturité du projet de création d’entreprise comme des difficultés vis-à-vis de l’emploi rencontrées par les bénéficiaires.  Cependant, les entrées dans le dispositif se poursuivent en 2010 à un rythme relativement soutenu : le nombre de personnes entrées dans le parcours Nacre en 2010 s’établit à 28 799 contre un objectif annuel initial de 20 000.
+- Une enveloppe de 0,5 M€ était prévue en LFI pour couvrir les soldes restant à la charge de l’Etat en 2010 au titre des dispositifs EDEN et chèque-conseil. La consommation de cette dotation s’est établie à 0,28 M€ en crédits de paiement pour le seul dispositif EDEN. A noter en outre une correction d’engagement sur les deux dispositifs à hauteur de -0,17 M€.
+
+- Une enveloppe de 39,5 M€ était budgétée en LFI pour 2010 au titre des nouvelles aides à la création d’entreprise. La consommation de ces crédits en 2010 a été de 15,10 M€ en autorisations d’engagement et de 14,50 M€ en crédits de paiement. Le faible niveau de consommation sur ce dispositif résulte principalement de la durée de l’accompagnement proposé par le dispositif nacre qui peut varier entre 36 et 48 mois, en fonction de la maturité du projet de création d’entreprise comme des difficultés vis-à-vis de l’emploi rencontrées par les bénéficiaires. Cependant, les entrées dans le dispositif se poursuivent en 2010 à un rythme relativement soutenu : le nombre de personnes entrées dans le parcours Nacre en 2010 s’établit à 28 799 contre un objectif annuel initial de 20 000.
 
 #### 1.2. Fonds de cohésion sociale
 
@@ -5598,7 +5611,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 L’exécution de la dépense 2010, en crédits d’intervention, s’élève à 4,15 M€ en autorisations d’engagement et 5,22 M€ en crédits de paiement pour une budgétisation initiale en LFI 2010 de 7,6 M€ en autorisations d’engagement et en crédits de paiement. Par type d’aide, la justification se décline de la façon suivante :
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ création consiste en une aide financière en capital, exonérée de charge sociale ou fiscale. Le montant maximum de l’aide est de 7 317 €. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet, et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide). La dépense s’est élevée à 3,95 M€ en autorisations d’engagement et 4,82 M€ en crédits de paiement, soit un montant inférieur à la prévision de la LFI (6,78 M€ en autorisations d’engagement et en crédits de paiement). La dépense de l’organisme gestionnaire du dispositif, l’agence de service et de paiement (ASP), a été de 5,11M€, auquel doit être ajouté le montant de St Pierre et Miquelon de 0,03M€. La dépense Etat se répartit de la manière suivante :
 
@@ -5616,7 +5629,9 @@ Le dispositif du PIJ création consiste en une aide financière en capital, exon
 
 Source données ASP ● Les primes à la création d’emploi (PCE)
 
-Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. La dépense s’établit à 0,17 M€ en autorisations d’engagement et 0,37 M€ en crédits de paiement pour une budgétisation initiale de 0,82 M€ en autorisations d’engagement et en crédits de paiement. ● Les primes à la création d’emploi des jeunes de Mayotte
+Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. La dépense s’établit à 0,17 M€ en autorisations d’engagement et 0,37 M€ en crédits de paiement pour une budgétisation initiale de 0,82 M€ en autorisations d’engagement et en crédits de paiement.
+
+- Les primes à la création d’emploi des jeunes de Mayotte
 
 Les crédits prévus en LFI étaient de 0,1M€ en AE et en CP. La dépense s’établit à 0,03 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits sont gérés au niveau déconcentré.
 
@@ -8481,9 +8496,7 @@ DÉPENSES D’INFORMATIQUE
 
 En 2010, les principales actions ont concerné : * les projets visant à harmoniser les outils informatiques dans le cadre de la mise en place des DIRECCTE :
 
-- réalisation d’un plan de transformation des processus d’exploitation du centre de support de l’infrastructure nationale
-
-(CESIAN) ;
+- réalisation d’un plan de transformation des processus d’exploitation du centre de support de l’infrastructure nationale (CESIAN) ;
 
 - modernisation des serveurs bureautiques pour promouvoir le travail collaboratif ;
 
@@ -9067,10 +9080,6 @@ technique
 ET REFORME DE L’ETAT
 
 MISSION GESTION DES FINANCES PUBLIQUES ET DES
-
-–
-
-–
 
 RESSOURCES HUMAINES
 

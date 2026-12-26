@@ -5711,9 +5711,7 @@ Les crédits ouverts en loi de finances initiale 2009, hors crédits de personne
 
 - du décret n° 2009-1460 du 27 novembre 2009 portant transfert de crédits (- 583 591 € en AE et en CP) au profit du programme 150 « Formations supérieures et recherche universitaire ». Ce transfert a eu pour objet de compenser le coût de la gratuité accordée aux enseignants dans les musées et monuments nationaux relevant du ministère de l’enseignement supérieur et de la recherche ;
 
-- du décret n° 2009-1368 du 9 novembre 2009 portant ouverture et annulation de crédits à titre d’avance
-
-(-1 797 480 € en AE et - 892 216 € en CP). Ce décret était destiné à financer plusieurs dépenses urgentes ;
+- du décret n° 2009-1368 du 9 novembre 2009 portant ouverture et annulation de crédits à titre d’avance (-1 797 480 € en AE et - 892 216 € en CP). Ce décret était destiné à financer plusieurs dépenses urgentes ;
 
 - du décret n° 2009-1500 du 7 décembre 2009 portant transfert de crédits (- 3 225 938 € en AE et en CP) au profit des programmes 175 « Patrimoines » et 131 « Création » de la mission « Culture ». Ce transfert a eu pour objet de compenser le coût de la gratuité accordée aux enseignants dans les musées et monuments nationaux relevant du ministère de la culture et de la communication ;
 
@@ -5725,9 +5723,7 @@ Les crédits ouverts en loi de finances initiale 2009, hors crédits de personne
 
 8 400 000 € en CP. Compte tenu des mouvements de fongibilité asymétrique entre le titre 2 et le hors titre 2, le montant des crédits disponibles sur le hors titre 2 est de 2 055 757 283 € en autorisations d’engagement et 2 055 755 969 € en crédits de paiement. Ces mouvements en AE et en CP ont concerné :
 
-- la rémunération pour 2009 des personnels territoriaux de Mayotte non encore intégrés aux rentrées 2008 et 2009
-
-(1 504 928 €) ;
+- la rémunération pour 2009 des personnels territoriaux de Mayotte non encore intégrés aux rentrées 2008 et 2009 (1 504 928 €) ;
 
 - des mesures de fongibilité effectuées, au niveau local, par 4 académies et pour un montant total de 213 816 €, au titre de la compensation de la rémunération des AVSI dont la gestion est assurée par les associations dans le cadre de la continuité de l’accompagnement d’élèves handicapés. La mise en réserve initiale des crédits s’est élevée à 37,8 M€. Ce montant a été calculé sur la base d’un taux de mise en réserve de 5 %, et tient compte d’un double abattement :
 
@@ -9047,7 +9043,9 @@ Source des données : SG-SAAM
 
 Commentaires techniques
 
-Source des données : • Sources des données : SG-DAF.
+Source des données :
+
+- Sources des données : SG-DAF.
 
 - L’indicateur est construit par enquêtes annuelles faites auprès des services « payes » des rectorats. Il mesure le délai de prise en charge complète des personnels titulaires et stagiaires nouvellement nommés (mutés, réintégrés et nouveaux recrutés) à la rentrée scolaire. La date d’observation est le 31 octobre de chaque année.
 
@@ -9663,9 +9661,7 @@ L’écart entre le PLF et la LFI s’explique par :
 
 - transferts de crédits : 67 232 975 € en AE et 54 732 975 € en CP dont 67 M€ en AE et 54,5 M€ en CP au titre du plan de relance de l’économie (écoles numériques rurales et avances sur marchés). Les autres transferts concernent le FIAH et la présidence de l’Union européenne. Des annulations en AE et en CP sont venues réduire les crédits disponibles :
 
-- décret n° 2009-446 du 20 avril 2009 portant répartition des crédits ouverts et annulés par la LFR n° 2009-431
-
-(-13 490 744 €  en AE et -16 033 281 € en CP),
+- décret n° 2009-446 du 20 avril 2009 portant répartition des crédits ouverts et annulés par la LFR n° 2009-431 (-13 490 744 € en AE et -16 033 281 € en CP),
 
 - décret n° 2009-862 du 13 juillet 2009 portant ouverture et annulation de crédits à titre d’avance (-2 390 991 € en
 
@@ -12957,9 +12953,7 @@ En réalité, la dépense est en AE=CP sur ce dispositif, mais paraît artificie
 
 - l'appui au développement de l’apprentissage, de la pédagogie de l’alternance, des formations d’apprentis juniors ;
 
-- l'individualisation des parcours de formation et le développement de la validation des acquis de l’expérience
-
-(VAE) ;
+- l'individualisation des parcours de formation et le développement de la validation des acquis de l’expérience (VAE) ;
 
 - la modernisation, l'appui à la démarche qualité, l'ingénierie, la mise en place d’études, l'enseignement à distance et les centres de ressources ;
 

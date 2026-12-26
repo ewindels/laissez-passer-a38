@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2016 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2016 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,7 +59,10 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- le bilan stratégique du programme ;
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -745,7 +749,7 @@ ACTION N° 01 Dispositifs de contrôle
 
 L’action 01 se décline en trois grands postes de dépense :
 
-### – maintien en condition opérationnelle (46,46 M€ en AE et 52,09 M€ en CP contre 60,08 M€ en AE=CP en LFI)
+- maintien en condition opérationnelle (46,46 M€ en AE et 52,09 M€ en CP contre 60,08 M€ en AE=CP en LFI)
 
 La justification au premier euro du budget de maintenance du parc des radars avait été notamment arrêtée par le niveau élevé de vandalisme des radars fixes observé depuis plusieurs exercices budgétaires. La dépense du traitement du vandalisme est en baisse mais reste élevée de l’ordre de 6,79 M€ contre 8,30 M€ en 2015. En revanche, si le nombre d’actes de vandalisme a baissé, le vandalisme lourd a fortement augmenté en 2016. Par ailleurs, comme en 2015, certaines opérations relevant de la « vie du parc » initialement programmées n’ont pas pu être menées à bien, le mainteneur ayant dû redéployer une partie de ses équipes vers deux chantiers jugés plus prioritaires :
 
@@ -753,11 +757,11 @@ La justification au premier euro du budget de maintenance du parc des radars ava
 
 - l’équipement d’une partie du parc de radars fixes de la fonctionnalité « double sens ».
 
-### – déploiement de nouveaux dispositifs (20,70 M€ en AE et 23,57 M€ en CP contre 22,75 M€ en AE=CP en LFI)
+- déploiement de nouveaux dispositifs (20,70 M€ en AE et 23,57 M€ en CP contre 22,75 M€ en AE=CP en LFI)
 
 La sous consommation en AE par rapport à la prévision est principalement liée au retard observé dans la passation du marché emplacements qui a limité la possibilité de déploiement d’itinéraires (18 itinéraires opérationnels au 31 décembre 2016 contre 100 itinéraires prévus). Autre conséquence, le déploiement de radars autonomes sur ces itinéraires a donc été également impacté.
 
-### – pilotage (29,69 M€ en AE et 27,04 M€ en CP contre 21,91 M€ en AE=CP en LFI)
+- pilotage (29,69 M€ en AE et 27,04 M€ en CP contre 21,91 M€ en AE=CP en LFI)
 
 L’écart en AE entre l’exécution et la prévision provient essentiellement de la notification de plusieurs nouveaux marchés dès la fin de l’année 2016 (AMOA, Panneaux). À noter que le champ de compétence du nouvel AMOA a été étendu à l’ensemble des radars contrairement au précédent marché compétent sur les seuls radars fixes.
 
@@ -1408,7 +1412,7 @@ Les écarts entre la LFI 2016 et la consommation 2016 s'expliquent à la fois pa
 
 Ont été prises en charge :
 
-### – les dépenses relatives à l’envoi de lettres de notification de points : 13 779 545 € en AE et 13 223 935 € en CP
+- les dépenses relatives à l’envoi de lettres de notification de points : 13 779 545 € en AE et 13 223 935 € en CP
 
 Le montant des dépenses liées à l’édition et l’affranchissement des lettres de retrait et de restitution de points s’est élevé, en 2016, à 13,78 M€ en AE et 13,22 M€ en CP, respectivement en baisse de 3 % et 11 % par rapport au précédent exercice.
 

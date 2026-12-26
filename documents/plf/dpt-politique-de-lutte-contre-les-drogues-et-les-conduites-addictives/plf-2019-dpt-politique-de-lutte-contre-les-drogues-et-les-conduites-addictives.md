@@ -149,17 +149,17 @@ La lutte contre les drogues et les conduites addictives constitue une priorité 
 
 ### Le plan fixe un cadre ambitieux et pragmatique pour l’action publique à venir afin de répondre à six grands défis :
 
-### • Protéger dès le plus jeune âge,
+- Protéger dès le plus jeune âge,
 
-### • Mieux répondre aux conséquences des addictions pour les citoyens et la société,
+- Mieux répondre aux conséquences des addictions pour les citoyens et la société,
 
-### • Améliorer l’efficacité de la lutte contre le trafic,
+- Améliorer l’efficacité de la lutte contre le trafic,
 
-### • Renforcer les connaissances et favoriser leur diffusion,
+- Renforcer les connaissances et favoriser leur diffusion,
 
-### • Observer et agir aussi au-delà de nos frontières,
+- Observer et agir aussi au-delà de nos frontières,
 
-### • Créer les conditions de l’efficacité de l’action publique au sein des territoires, par une coordination renforcée des services de l’Etat et l’association des collectivités et de la société civile.
+- Créer les conditions de l’efficacité de l’action publique au sein des territoires, par une coordination renforcée des services de l’Etat et l’association des collectivités et de la société civile.
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2019 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT 11 -->
@@ -1346,7 +1346,7 @@ Pour la période concernée, 2 missions canal 1 et 10 projets canal 2 ont été 
 
 - Mission 17SANIN157 : appui à l’élaboration du protocole d’étude sur les UDI au Laos, première étude épidémiologique à ce jour sur ce groupe de populations clés. La mission a été approuvée en 2017 et le développement du protocole effectué en 2018 sera soumis pour discussion au comité de l’ANRS en septembre puis mis en œuvre par les autorités du Laos. Ces résultats orienteront les choix stratégiques d’intervention dans le cadre de la nouvelle subvention du FM qui a débuté en janvier 2018. Le montant engagé pour cette mission s’élève à 158 806 €. Il n'y a pas de montant prévisionnel en 2019 pour l'instant
 
-### · Dans le cadre du canal 2 (appels à projets) :
+- Dans le cadre du canal 2 (appels à projets) :
 
 - Projet 14SANIN201 : projet de Médecins du Monde en Côte d’Ivoire pour l'«Accès aux usagers de drogues précaires à Abidjan : vers une politique nationale adaptée aux besoins VIH/Sida» mis en œuvre en partenariat avec La Croix Bleue, L'Espace Confiance et ASAPSU, sur 30 mois et qui s'est achevé en mars 2018, pour un montant total de 840 000 €. Les montants décaissés par année sont : 354 931 € en 2016 et 312 901,17 € en 2017. Il n'y a donc pas de décaissements ou de prévisions pour l’année 2019 mais une deuxième phase du projet a été validée en novembre 2017 (voir ci-après le projet numéro 17SANIN208). Il s’agit, pour cette deuxième phase, de l’ouverture d’un centre communautaire pour les usagers de drogues (UD), qui offrira des services de prise en charge des UD et des thérapies de substitution.
 

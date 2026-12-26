@@ -201,7 +201,7 @@ Dans le cadre de cette activité, le SG-CIPDR vise en particulier deux cibles :
 
 - A l’attention des acteurs publics et des partenaires associatifs : il offre des outils pédagogiques permettant d’expliquer le sens de ces valeurs et de les incarner dans des expériences individuelles ;
 
-#### • A l’attention des internautes : il diffuse sur les réseaux sociaux des vidéos s’attachant à montrer en quoi la liberté, égalité et fraternité sont des réalités concrètes de la vie quotidienne. Le financement de ces politiques
+- A l’attention des internautes : il diffuse sur les réseaux sociaux des vidéos s’attachant à montrer en quoi la liberté, égalité et fraternité sont des réalités concrètes de la vie quotidienne. Le financement de ces politiques
 
 Depuis 2017, les crédits du FIPD sont isolés au sein du programme 0216 « conduite et pilotage des politiques de l’intérieur », programme support de l’administration centrale du ministère de l’intérieur, qui porte les fonctions de pilotage du ministère au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. L’action 1 « état-major et services centraux » porte notamment les effectifs du secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation. Les crédits sur cette action concernent en premier lieu la masse salariale (titre 2). Le soutien des agents et le fonctionnement quotidien du SG-CIPDR est porté par cette action.
 

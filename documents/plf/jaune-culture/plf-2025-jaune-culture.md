@@ -3937,7 +3937,7 @@ et Mayotte).
 
 Les principaux projets financés en 2023 sont les suivants :
 
-► Pour la Guyane :
+- Pour la Guyane :
 
 - Festival FIFAC volet professionnel 2023 – Porteur du projet : Association du festival
 
@@ -3973,7 +3973,7 @@ Il s’agit d’une rencontre de l’association Energia Pura de Macapa avec cel
 
 fleuve Amazone situé au nord du Brésil.
 
-► Pour La Réunion :
+- Pour La Réunion :
 
 - Formation spécialisée 2D/3D à Maurice destinée à 12 stagiaires sur 6 mois – Porteur de projet :
 
@@ -3987,7 +3987,7 @@ fleuve Amazone situé au nord du Brésil.
 
 #### engagé : Madagascar – FCR alloué : 6 300€
 
-► Pour La Martinique :
+- Pour La Martinique :
 
 - Coopération culturelle, linguistique et éducative entre La Trinité et Linvingston – Porteur du
 
@@ -4013,7 +4013,7 @@ fleuve Amazone situé au nord du Brésil.
 
 #### alloué : 3000 €
 
-► Pour Mayotte :
+- Pour Mayotte :
 
 - Programme d'accompagnement de jeunes créateurs artistiques et culturels de Mayotte et des
 
@@ -4801,7 +4801,7 @@ Chapitre 2. Les dépenses fiscales
 
 11 dépenses fiscales, évaluées à un total de 589 M€ au PAP 2024 sont rattachées au programme 131 (cf. tableau listant les 11 mesures en fin de fiche). La majorité des mesures fiscales portées au PLF 2024 par la DGCA a déjà été obtenue en LFI 2024 :
 
-### • prorogation du crédit d’impôts en faveur des métiers d’art (CIMA) jusqu’au 31 décembre 2026 ;
+- prorogation du crédit d’impôts en faveur des métiers d’art (CIMA) jusqu’au 31 décembre 2026 ;
 
 - prorogation du crédit d’impôt spectacle vivant musique (CISV-musique) jusqu’au 31 décembre 2027, avec un assouplissement des critères pour permettre aux producteurs de bénéficier d'une date dérogatoire dépassant la jauge définie par décret pour les concerts de musiques actuelles (application aux demandes d’agrément à titre provisoire déposées à compter du 1er janvier 2024) ;
 
@@ -4809,13 +4809,13 @@ Chapitre 2. Les dépenses fiscales
 
 ### Dans le cadre du PLF 2025, les demandes de la DGCA portées en conférence fiscale du 28 mai dernier sont les suivantes :
 
-### • Une augmentation du taux de la taxe de +0,5% sur les spectacles pour la musique et les variétés sur le périmètre du CNM (hors ASTP)
+- Une augmentation du taux de la taxe de +0,5% sur les spectacles pour la musique et les variétés sur le périmètre du CNM (hors ASTP)
 
 Cette taxe sur les spectacles de variétés a été construite avec les professionnels du champ des musiques actuelles et des variétés selon un principe de solidarité interprofessionnelle qui s’opère via une redistribution d’une partie de la taxe, assise sur les représentations (billetterie) ou les contrats de cession (en cas d’absence de billetterie – gratuité). Aujourd’hui, la taxe est de 3,5%, ce qui représente un total d’environ 32 M€ à 35 M€ de financement direct du CNM (en année hors Covid). Une demande pour un taux à 4% a été présentée en conférence fiscale et n’a pas fait l’objet d’opposition ni de la part de la DB ni de la DLF.
 
 ### Le périmètre du théâtre (pour la taxe affectée à l’ASTP) est exclu de cette demande d’augmentation de taxe, le modèle économique du secteur théâtral étant différent de celui de la musique.
 
-### • Une demande de relèvement du plafond de recettes de la taxe affectée à l'ASTP de +2 M€ (10 M€ au lieu de 8 M€) portée en conférence de budgétisation
+- Une demande de relèvement du plafond de recettes de la taxe affectée à l'ASTP de +2 M€ (10 M€ au lieu de 8 M€) portée en conférence de budgétisation
 
 Le plafond des recettes pour la taxe affectée à l'ASTP est fixé à 8 M€. Jusqu'à présent, le rendement de la taxe était inférieur à ce plafond ; il atteignait 6,5 M€ en moyenne par an. Depuis 2022, la taxe a permis de collecter 7,7 M€ grâce d'une part, à l'amélioration de la perception de la taxe par l'ASTP et d'autre part, à l'élargissement des aides aux théâtres en région (conditionnées par le paiement de la taxe). La hausse de la perception se confirme en 2023 pour atteindre 8,025 M€ et devrait se poursuivre dans les années à venir.
 
@@ -4827,9 +4827,9 @@ Le plafond des recettes pour la taxe affectée à l'ASTP est fixé à 8 M€. Ju
 
 ### ASTP, tout redevable, sans condition d'adhésion, peut bénéficier de droits à reversement proportionnels au montant de la taxe. Afin de permettre à l'ASTP de recevoir les fonds nécessaires au financement des droits à reversement et plus généralement des aides aux théâtres privés, il est demandé un relèvement du plafond de +2 M€ pour atteindre 10 M€ au PLF 2025.
 
-### • Demande de suppression des gages prévus aux II et III de l'article 58 de la LFI 2024 (prorogation du CISV et du CI théâtre) qui constitue une scorie dans la version de la LFI 2024, issue du vote de la LFI par l'article 49.3. Cette mention devrait être corrigée par la DLF dans une prochaine LFR.
+- Demande de suppression des gages prévus aux II et III de l'article 58 de la LFI 2024 (prorogation du CISV et du CI théâtre) qui constitue une scorie dans la version de la LFI 2024, issue du vote de la LFI par l'article 49.3. Cette mention devrait être corrigée par la DLF dans une prochaine LFR.
 
-### • Par ailleurs, la DGCA est en attente de la mise en œuvre effective par la DLF de deux mesures fiscales en faveur des artistes-auteurs et qui font partie des mesures de simplification administrative retenues en CITP en avril 2024 :
+- Par ailleurs, la DGCA est en attente de la mise en œuvre effective par la DLF de deux mesures fiscales en faveur des artistes-auteurs et qui font partie des mesures de simplification administrative retenues en CITP en avril 2024 :
 
 ### o clarification de la rédaction du BOFIP relative à l'exonération de CFE étendue
 
@@ -4853,11 +4853,11 @@ Les 11 dépenses fiscales sont détaillées ci-dessous par type d’impôts (TVA
 
 Le dispositif est destiné à inciter les entreprises à acquérir des œuvres contemporaines, ce qui est à la fois favorable à la création en arts plastiques, à l’économie du marché de l’art et à la présence de l’art contemporain dans les entreprises. L'obligation d'exposition au public confère aux entreprises concernées un rôle dans la sensibilisation du public et de leurs salariés aux œuvres d'art de leur temps. Ce dispositif a un effet d’entraînement sur la constitution de collections d'entreprises et la mise en œuvre de projets de mécénat. En loi de finances pour 2023, le dispositif a été prorogé jusqu’au 31 décembre 2025.
 
-### • Crédits d’impôt en faveur des métiers d’art (CIMA)
+### Crédits d’impôt en faveur des métiers d’art (CIMA)
 
 Le dispositif permet de soutenir l’innovation et la création dans le secteur fragile des métiers d'art, dont les entreprises (51 000) sont à 99 % constituées de PME. Il permet de maintenir le savoir-faire français. Le taux du crédit d’impôt est de 10% des dépenses éligibles. Ce taux est porté à 15% pour les entreprises labellisées Entreprise du patrimoine vivant (EPV). Le crédit d’impôt est plafonné à 30 000€ par an et par entreprise. En loi de finances pour 2024, le dispositif a été prorogé jusqu’au 31 décembre 2026.
 
-### • Crédit d’impôt au titre des dépenses de création, d’exploitation et de numérisation d’un spectacle vivant musical (CISV musique)
+- Crédit d’impôt au titre des dépenses de création, d’exploitation et de numérisation d’un spectacle vivant musical (CISV musique)
 
 En vigueur depuis le 1er janvier 2016, le crédit d’impôt pour dépenses de production de spectacle vivant (CISV) a été créé pour soutenir les petites et moyennes entreprises de spectacles qui sont les premières pourvoyeuses d’innovation et d’artistes émergents. Le taux du crédit d’impôt est égal à 15%, porté à 30% pour les TPE/PME, des dépenses éligibles. Le crédit d’impôt est plafonné à 750 000€ par entreprise et par exercice. En loi de finances pour 2024, le dispositif a été prorogé jusqu’au 31 décembre 2027 et a été assoupli pour permettre aux producteurs de bénéficier d'une date dérogatoire dépassant la jauge définie par décret pour les concerts de musiques actuelles (application aux demandes d’agrément à titre provisoire déposées à compter du 1er janvier 2024).
 

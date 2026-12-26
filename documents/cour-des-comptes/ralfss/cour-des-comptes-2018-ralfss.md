@@ -3050,13 +3050,9 @@ pour 2016 des branches maladie (4,8 Md€) et famille (1 Md€), partiellement c
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif65 et l’actif financiers66, atteint 102,9 Md€ au 31 décembre 2017. Pour la troisième fois depuis la création du tableau patrimonial en 2009, il connaît une réduction (de 15,1 Md€), sous l’effet combiné de :
 
-- l’augmentation de l’endettement financier net du régime général
+- l’augmentation de l’endettement financier net du régime général (+6,6 Md€), qui s’établit à 31,3 Md€ au 31 décembre 2017, dont 27,2 Md€ portés par l’ACOSS67. Une réduction de 10,8 Md€ avait été enregistrée l’année précédente du fait, notamment, d’une reprise de dette par la CADES (à hauteur de 23,6 Md€) ;
 
-(+6,6 Md€), qui s’établit à 31,3 Md€ au 31 décembre 2017, dont 27,2 Md€ portés par l’ACOSS67. Une réduction de 10,8 Md€ avait été enregistrée l’année précédente du fait, notamment, d’une reprise de dette par la CADES (à hauteur de 23,6 Md€) ;
-
-- la diminution de l’endettement financier net de la CADES
-
-(-20,7 Md€), qui s’établit à 120,3 Md€ au 31 décembre 2017. Ses passifs financiers ont en effet baissé de 21,2 Md€, notamment sur les postes relatifs aux papiers commerciaux émis en devises (-6,1 Md€), aux emprunts obligataires (-9,5 Md€) et aux dépôts de garantie reçus (-5,1 Md€). La moindre dégradation de la trésorerie nette de la CADES (-1,5 Md€ en 2017 contre -6,1 Md€ en 2016) s’explique
+- la diminution de l’endettement financier net de la CADES (-20,7 Md€), qui s’établit à 120,3 Md€ au 31 décembre 2017. Ses passifs financiers ont en effet baissé de 21,2 Md€, notamment sur les postes relatifs aux papiers commerciaux émis en devises (-6,1 Md€), aux emprunts obligataires (-9,5 Md€) et aux dépôts de garantie reçus (-5,1 Md€). La moindre dégradation de la trésorerie nette de la CADES (-1,5 Md€ en 2017 contre -6,1 Md€ en 2016) s’explique
 
 [^64]: 64 Le fait générateur, qui était la date de versement du salaire, est devenu en 2017 la période d’emploi au titre de laquelle les salaires sont versés. Dans son avis n° 2018-04, le CNoCP a recommandé que les organismes de sécurité sociale comptabilisent en situation d’ouverture, sur l’exercice d’application des dispositions modifiant le fait générateur (2017 en l’espèce), les produits de cotisations et de contributions sociales assises sur les salaires versés à compter du 1er janvier au titre de périodes de travail antérieures à cette date. 65 Pour l’essentiel, l’endettement social porté par la CADES et par l’ACOSS. 66 Les actifs financiers sont principalement détenus par le FRR (36,5 Md€), la CADES (4,4 Md€ dont 1 Md€ de titres d’État), le régime de retraites de la Banque de France (4 Md€), le CNRACL (1,1 Md€) et la MSA (0,5 Md€). 67 L’endettement financier net de l’ACOSS au 31 décembre 2017 correspond au montant de ses dettes financières (27,9 Md€), déduction faite du solde de ses disponibilités au bilan (1,1 Md€) et de ses instruments financiers au passif (0,5 Md€). À titre principal, les dettes financières comprennent des titres émis sur les marchés financiers (27,3 Md€, contre 20,4 Md€ en 2016).
 
@@ -4032,9 +4028,7 @@ LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À EN
 
 173
 
-- une organisation spécifique : les prestations ambulatoires en
-
-chirurgie et en médecine sont délivrées dans des structures identifiées dotées de moyens humains et matériels spécifiques ;
+- une organisation spécifique : les prestations ambulatoires en chirurgie et en médecine sont délivrées dans des structures identifiées dotées de moyens humains et matériels spécifiques ;
 
 - des caractéristiques particulières des ressources humaines engagées : le personnel exerçant dans les structures de soins alternatives à l’hospitalisation doit être formé aux spécificités des prises en charge ambulatoires et la présence permanente d’une équipe pluri-professionnelle (médecin et infirmier diplômé d’État a minima) est requise.
 
@@ -9957,9 +9951,7 @@ La Direction de la CGSS de la Guadeloupe ainsi que son Conseil d’Administratio
 
 En effet, 70 ans après leur création, la question de la pertinence et l’efficacité du modèle de gestion de la protection sociale outre-mer confiée à deux organismes la CAF et la CGSS rattachés à 5 organismes nationaux et à la question de leur place dans les réseaux de caisses redouble d’acuité au vu des réformes organisationnelles en cours au niveau des réseaux des différentes Branches de Sécurité Sociale.
 
-- Des constats et des analyses reconnus par la CGSS de la Guadeloupe
-
-o « Une CGSS : une grande complexité de pilotage et de gestion... »
+- Des constats et des analyses reconnus par la CGSS de la Guadeloupe o « Une CGSS : une grande complexité de pilotage et de gestion... »
 
 La complexité du pilotage administratif, comptable, budgétaire d’une CGSS, la gestion séparée par branche avec des systèmes informatiques cloisonnés qui ne favorisent pas les synergies internes, les difficultés à développer une stratégie commune et à offrir un service complet de qualité à ses ressortissants, le décalage dans l’atteinte des objectifs nationaux, ce sont autant de réalités incontestables.
 

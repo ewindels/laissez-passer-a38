@@ -21,8 +21,6 @@ errata: []
 
 # N° 276
 
-###### ——
-
 # ASSEMBLÉE NATIONALE
 
 CONSTITUTION DU 4 OCTOBRE 1958
@@ -53,16 +51,12 @@ Rapporteur général,
 
 Député.
 
-——
-
 <!-- p. 3 -->
 <!-- entete-page: — 3 — -->
 
 # SOMMAIRE
 
 # ____
-
-##### —
 
 ##### ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE, DE LA DEUXIÈME PARTIE
 
@@ -156,22 +150,22 @@ ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET D
 
 | DISCUSSION | VOTES |
 | --- | --- |
-| Mardi 30 octobre (matin) : – Relations avec les collectivités territoriales ; compte spécial : Avances aux collectivités territoriales......................................... | • Vote sur les crédits de la mission Relations avec les collectivités territoriales ; • Vote sur l’article 48 ; • Vote sur le compte spécial : Avances aux collectivités territoriales. |
-| › Mardi 30 octobre (après-midi) : – Pouvoirs publics ; Conseil et contrôle de l’État ....................... | • Vote sur les crédits de la mission Pouvoirs publics ; • Vote sur les crédits de la mission Conseil et contrôle de l’État. |
-| › – Administration générale et territoriale de l’État....................... | • Vote sur les crédits de la mission Administration générale et territoriale de l’État. |
-| › Mardi 30 octobre (soir) : – Sécurité civile........................................................................... | • Vote sur les crédits de la mission Sécurité civile. |
+| Mardi 30 octobre (matin) : – Relations avec les collectivités territoriales ; compte spécial : Avances aux collectivités territoriales......................................... | - Vote sur les crédits de la mission Relations avec les collectivités territoriales ;<br>- Vote sur l’article 48 ;<br>- Vote sur le compte spécial : Avances aux collectivités territoriales. |
+| › Mardi 30 octobre (après-midi) : – Pouvoirs publics ; Conseil et contrôle de l’État ....................... | - Vote sur les crédits de la mission Pouvoirs publics ;<br>- Vote sur les crédits de la mission Conseil et contrôle de l’État. |
+| › – Administration générale et territoriale de l’État....................... | Vote sur les crédits de la mission Administration générale et territoriale de l’État. |
+| › Mardi 30 octobre (soir) : – Sécurité civile........................................................................... | Vote sur les crédits de la mission Sécurité civile. |
 | Mercredi 31 octobre (matin) : – Immigration, asile et intégration (début).................................. |  |
-| › Mercredi 31 octobre (après-midi) : – Immigration, asile et intégration (suite) ................................... | • Vote sur les crédits de la mission Immigration, asile et intégration ; • Vote sur l’article 45. |
-| ›› – Pilotage de l’économie française ; compte spécial : Accords monétaires internationaux .......................................................... | • Vote sur les crédits de la mission Pilotage de l’économie française ; |
-| ›› Mardi 6 novembre (matin) : – Santé (début) ............................................................................ | • Vote sur le compte spécial : Accords monétaires internationaux. |
-| › Mardi 6 novembre (après-midi) : – Santé (suite).............................................................................. | • Vote sur les crédits de la mission Santé. |
+| › Mercredi 31 octobre (après-midi) : – Immigration, asile et intégration (suite) ................................... | - Vote sur les crédits de la mission Immigration, asile et intégration ;<br>- Vote sur l’article 45. |
+| ›› – Pilotage de l’économie française ; compte spécial : Accords monétaires internationaux .......................................................... | Vote sur les crédits de la mission Pilotage de l’économie française ; |
+| ›› Mardi 6 novembre (matin) : – Santé (début) ............................................................................ | Vote sur le compte spécial : Accords monétaires internationaux. |
+| › Mardi 6 novembre (après-midi) : – Santé (suite).............................................................................. | Vote sur les crédits de la mission Santé. |
 | – Outre mer (début)..................................................................... Mardi 6 novembre (soir) : |  |
-| › – Outre mer (suite) ...................................................................... | • Vote sur les crédits de la mission Outre mer. |
-| ›› Mercredi 7 novembre (matin) : – Sport, jeunesse et vie associative ............................................. | • Vote sur les crédits de la mission Sport, jeunesse et vie |
+| › – Outre mer (suite) ...................................................................... | Vote sur les crédits de la mission Outre mer. |
+| ›› Mercredi 7 novembre (matin) : – Sport, jeunesse et vie associative ............................................. | Vote sur les crédits de la mission Sport, jeunesse et vie |
 | ›› Mercredi 7 novembre (après-midi) : – Travail et emploi (début) ......................................................... | associative. |
-| ›› Mercredi 7 novembre (soir) : – Travail et emploi (suite)........................................................... | • Vote sur les crédits de la mission Travail et emploi ; • Vote sur les articles 52, 53, 54, 55, 56, 57, 58 et 59. |
-| ›› – Sécurité sanitaire ...................................................................... | • Vote sur les crédits de la mission Sécurité sanitaire. |
-| › Jeudi 8 novembre (matin) : – Action extérieure de l’État .................................................... | • Vote sur les crédits de la mission Action extérieure de l’État. |
+| ›› Mercredi 7 novembre (soir) : – Travail et emploi (suite)........................................................... | - Vote sur les crédits de la mission Travail et emploi ;<br>- Vote sur les articles 52, 53, 54, 55, 56, 57, 58 et 59. |
+| ›› – Sécurité sanitaire ...................................................................... | Vote sur les crédits de la mission Sécurité sanitaire. |
+| › Jeudi 8 novembre (matin) : – Action extérieure de l’État .................................................... | Vote sur les crédits de la mission Action extérieure de l’État. |
 <!-- /tableau -->
 
 <!-- p. 8 -->
@@ -180,24 +174,24 @@ ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET D
 | — 8 — | — 8 — |
 | --- | --- |
 | Jeudi 8 novembre (après-midi) : – Anciens combattants, mémoire et liens avec la Nation (début) |  |
-| › Jeudi 8 novembre (soir) : – Anciens combattants, mémoire et liens avec la Nation (suite) | • Vote sur les crédits de la mission Anciens combattants, |
+| › Jeudi 8 novembre (soir) : – Anciens combattants, mémoire et liens avec la Nation (suite) | Vote sur les crédits de la mission Anciens combattants, |
 | ›› Vendredi 9 novembre (matin) : – Direction de l’action du Gouvernement ; budget annexe : | mémoire et liens avec la Nation. |
-| › Publications officielles et information administrative.............. | • Vote sur les crédits de la mission Direction de l’action |
-| › – Écologie, développement et aménagement durables ; budget annexe : Contrôle et exploitation aériens, compte spécial : Contrôle et sanction automatisés des infractions au code de la route (début)................................................................................ | du Gouvernement ; • Vote sur le budget annexe : Publications officielles et information administrative ; |
+| › Publications officielles et information administrative.............. | Vote sur les crédits de la mission Direction de l’action |
+| › – Écologie, développement et aménagement durables ; budget annexe : Contrôle et exploitation aériens, compte spécial : Contrôle et sanction automatisés des infractions au code de la route (début)................................................................................ | - du Gouvernement ;<br>- Vote sur le budget annexe : Publications officielles et information administrative ; |
 | Vendredi 9 novembre (après-midi) : – Écologie, développement et aménagement durables ; budget annexe : Contrôle et exploitation aériens, compte spécial : Contrôle et sanction automatisés des infractions au code de la |  |
-| › route (suite) ................................................................................. | • Vote sur les crédits de la mission Écologie, |
-| › Mardi 13 novembre (après-midi) : – Agriculture, pêche, forêt et affaires rurales ; compte spécial : | développement et aménagement durables ; • Vote sur l’article 44 ; • Vote sur le budget annexe : Contrôle et exploitation aériens ; • Vote sur le compte spécial : Contrôle et sanction automatisés des infractions au code de la route. |
+| › route (suite) ................................................................................. | Vote sur les crédits de la mission Écologie, |
+| › Mardi 13 novembre (après-midi) : – Agriculture, pêche, forêt et affaires rurales ; compte spécial : | - développement et aménagement durables ;<br>- Vote sur l’article 44 ;<br>- Vote sur le budget annexe : Contrôle et exploitation aériens ;<br>- Vote sur le compte spécial : Contrôle et sanction automatisés des infractions au code de la route. |
 | Développement agricole et rural (début)..................................... |  |
 | Mardi 13 novembre (soir) : – Agriculture, pêche, forêt et affaires rurales ; compte spécial : |  |
-| › Développement agricole et rural (suite) ..................................... | • Vote sur les crédits de la mission Agriculture, pêche, |
-| ›› Mercredi 14 novembre (matin) : – Engagements financiers de l’État ; Provisions ; Remboursements et dégrèvements ; compte spéciaux : Participations financières de l’État, Avances à divers services de | forêt et affaires rurales ; • Vote sur l’article 41 ; • Vote sur le compte spécial : Développement agricole et rural. |
-| ›› l’État ou organismes gérant des services publics ..................... | • Vote sur les crédits de la mission Engagements |
-| ›› Mercredi 14 novembre (après-midi) : – Défense (début)........................................................................ | financiers de l’État ; • Vote sur les crédits de la missions Provisions ; • Vote sur les crédits de la mission Remboursements et dégrèvements ; • Vote sur le compte spécial : Participations financières de l’État ; • Vote sur le compte spécial : Avances à divers services de l’État ou organismes gérant des services publics. |
-| › Mercredi 14 novembre (soir) : – Défense (suite) ......................................................................... | • Vote sur les crédits de la mission Défense. |
+| › Développement agricole et rural (suite) ..................................... | Vote sur les crédits de la mission Agriculture, pêche, |
+| ›› Mercredi 14 novembre (matin) : – Engagements financiers de l’État ; Provisions ; Remboursements et dégrèvements ; compte spéciaux : Participations financières de l’État, Avances à divers services de | - forêt et affaires rurales ;<br>- Vote sur l’article 41 ;<br>- Vote sur le compte spécial : Développement agricole et rural. |
+| ›› l’État ou organismes gérant des services publics ..................... | Vote sur les crédits de la mission Engagements |
+| ›› Mercredi 14 novembre (après-midi) : – Défense (début)........................................................................ | - financiers de l’État ;<br>- Vote sur les crédits de la missions Provisions ;<br>- Vote sur les crédits de la mission Remboursements et dégrèvements ;<br>- Vote sur le compte spécial : Participations financières de l’État ;<br>- Vote sur le compte spécial : Avances à divers services de l’État ou organismes gérant des services publics. |
+| › Mercredi 14 novembre (soir) : – Défense (suite) ......................................................................... | Vote sur les crédits de la mission Défense. |
 | Jeudi 15 novembre (matin) : – Justice (début) .......................................................................... |  |
-| › Jeudi 15 novembre (après-midi) : – Justice (suite)............................................................................ | • Vote sur les crédits de la mission Justice. |
+| › Jeudi 15 novembre (après-midi) : – Justice (suite)............................................................................ | Vote sur les crédits de la mission Justice. |
 | – Enseignement scolaire (début) ................................................. |  |
-| › Jeudi 15 novembre (soir) : – Enseignement scolaire (suite)................................................... | • Vote sur les crédits de la mission Enseignement scolaire. |
+| › Jeudi 15 novembre (soir) : – Enseignement scolaire (suite)................................................... | Vote sur les crédits de la mission Enseignement scolaire. |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -206,19 +200,19 @@ ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET D
 | — 9 — | — 9 — |
 | --- | --- |
 | Vendredi 16 novembre (matin, après-midi et soir) : – Crédits ayant fait l’objet d’un examen en commission élargie : |  |
-| › Aide publique au développement ; compte spécial : Prêts à des États étrangers............................................................................. | • Vote sur les crédits de la mission Aide publique au développement ; • Vote sur le compte spécial : Prêts à des États étrangers. |
-| ›› – Culture ; compte spécial : Cinéma, audiovisuel et expression radiophonique locale ................................................................... | • Vote sur les crédits de la mission Culture ; • Vote sur le compte spécial : Cinéma, audiovisuel et expression radiophonique locale. |
-| ›› – Développement et régulation économiques.............................. | • Vote sur les crédits de la mission Développement et régulation économiques ; • Votes sur les articles 42 et 43. |
-| ›› – Gestion des finances publiques et des ressources humaines ; - Gestion des finances publiques et des ressources humaines : programme : Fonction publique ; - Régimes sociaux et de retraite ; - comptes spéciaux : Gestion du patrimoine immobilier de l’État ; Prêts et avances à des particuliers ou à des organismes privés ; Pensions ......................................................................... | • Vote sur les crédits de la mission Gestion des finances publiques et des ressources humaines ; • Vote sur le compte spécial : Gestion du patrimoine immobilier de l’État ; • Vote sur le compte spécial : Prêts et avances à des particuliers ou à des organismes privés. • Vote sur les crédits de la mission Régimes sociaux et de retraite ; • Vote sur le compte spécial : Pensions. |
-| ›› – Médias ; compte spécial : Avances à l’audiovisuel public....... | • Vote sur les crédits de la mission Médias ; • Vote sur le compte spécial : Avances à l’audiovisuel public. |
-| ›› – Politique des territoires ............................................................ | • Vote sur les crédits de la mission Politique des territoires. |
-| ›› – Recherche et enseignement supérieur ...................................... | • Vote sur les crédits de la mission Recherche et enseignement supérieur ; • Votes sur les articles 46 et 47. |
-| ›› – Sécurité..................................................................................... | • Vote sur les crédits de la mission Sécurité. |
-| ›› – Solidarité, insertion et égalité des chances............................... | • Vote sur les crédits de la mission Solidarité, insertion et égalité des chances ; • Votes sur les articles 49, 50 et 51. |
-| ›› – Ville et logement...................................................................... | • Vote sur les crédits de la mission Ville et logement ; • Vote sur l’article 60. |
-| ›› Vendredi 16 novembre (après-midi et soir) : – Articles non rattachés............................................................... | • Votes sur les articles 37 à 40 ; • Votes sur les articles 33 (et état B annexé), 34 (et état C annexé), 35 (et état D annexé) et 36 (et état E annexé). |
-| ›› Éventuellement, Lundi 19 novembre (après-midi et soir) : – Articles non rattachés (suite).................................................... | • Votes sur les articles 37 à 40 ; |
-| › Mardi 20 novembre Explications de vote et vote par scrutin public sur l’ensemble du projet de loi de finances. | • Votes sur les articles 33 (et état B annexé), 34 (et état C annexé), 35 (et état D annexé) et 36 (et état E annexé). |
+| › Aide publique au développement ; compte spécial : Prêts à des États étrangers............................................................................. | - Vote sur les crédits de la mission Aide publique au développement ;<br>- Vote sur le compte spécial : Prêts à des États étrangers. |
+| ›› – Culture ; compte spécial : Cinéma, audiovisuel et expression radiophonique locale ................................................................... | - Vote sur les crédits de la mission Culture ;<br>- Vote sur le compte spécial : Cinéma, audiovisuel et expression radiophonique locale. |
+| ›› – Développement et régulation économiques.............................. | - Vote sur les crédits de la mission Développement et régulation économiques ;<br>- Votes sur les articles 42 et 43. |
+| ›› – Gestion des finances publiques et des ressources humaines ; - Gestion des finances publiques et des ressources humaines : programme : Fonction publique ; - Régimes sociaux et de retraite ; - comptes spéciaux : Gestion du patrimoine immobilier de l’État ; Prêts et avances à des particuliers ou à des organismes privés ; Pensions ......................................................................... | - Vote sur les crédits de la mission Gestion des finances publiques et des ressources humaines ;<br>- Vote sur le compte spécial : Gestion du patrimoine immobilier de l’État ;<br>- Vote sur le compte spécial : Prêts et avances à des particuliers ou à des organismes privés.<br>- Vote sur les crédits de la mission Régimes sociaux et de retraite ;<br>- Vote sur le compte spécial : Pensions. |
+| ›› – Médias ; compte spécial : Avances à l’audiovisuel public....... | - Vote sur les crédits de la mission Médias ;<br>- Vote sur le compte spécial : Avances à l’audiovisuel public. |
+| ›› – Politique des territoires ............................................................ | Vote sur les crédits de la mission Politique des territoires. |
+| ›› – Recherche et enseignement supérieur ...................................... | - Vote sur les crédits de la mission Recherche et enseignement supérieur ;<br>- Votes sur les articles 46 et 47. |
+| ›› – Sécurité..................................................................................... | Vote sur les crédits de la mission Sécurité. |
+| ›› – Solidarité, insertion et égalité des chances............................... | - Vote sur les crédits de la mission Solidarité, insertion et égalité des chances ;<br>- Votes sur les articles 49, 50 et 51. |
+| ›› – Ville et logement...................................................................... | - Vote sur les crédits de la mission Ville et logement ;<br>- Vote sur l’article 60. |
+| ›› Vendredi 16 novembre (après-midi et soir) : – Articles non rattachés............................................................... | - Votes sur les articles 37 à 40 ;<br>- Votes sur les articles 33 (et état B annexé), 34 (et état C annexé), 35 (et état D annexé) et 36 (et état E annexé). |
+| ›› Éventuellement, Lundi 19 novembre (après-midi et soir) : – Articles non rattachés (suite).................................................... | Votes sur les articles 37 à 40 ; |
+| › Mardi 20 novembre Explications de vote et vote par scrutin public sur l’ensemble du projet de loi de finances. | Votes sur les articles 33 (et état B annexé), 34 (et état C annexé), 35 (et état D annexé) et 36 (et état E annexé). |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -777,9 +771,9 @@ Source : Ministère du Budget, des comptes publics et de la fonction publique.
 
 # Suivant l’avis du Rapporteur général, la Commission a rejeté :
 
-# – un amendement présenté par le Président Didier Migaud tendant à poser le principe d’un impôt minimal calculé par application d’un barème spécifique minoré au revenu imposable ;
+- un amendement présenté par le Président Didier Migaud tendant à poser le principe d’un impôt minimal calculé par application d’un barème spécifique minoré au revenu imposable ;
 
-# – un second amendement du même auteur établissant le barème spécifique au calcul de l’impôt minimal ;
+- un second amendement du même auteur établissant le barème spécifique au calcul de l’impôt minimal ;
 
 - un amendement présenté par M. Jérôme Cahuzac tendant à plafonner à une diminution maximale de 40 % du revenu imposable brut l’effet cumulé des déductions et réductions portant sur le revenu imposable, à l’exception de la déduction pour frais professionnels et de la déduction des cotisations sociales ;
 
@@ -787,7 +781,7 @@ Source : Ministère du Budget, des comptes publics et de la fonction publique.
 
 - un second amendement présenté par M. Charles de Courson tendant à établir le même plafonnement que l’amendement précédent, mais en excluant du champ du plafonnement les dépenses fiscales afférentes aux investissements outre-mer ;
 
-# – un amendement présenté par M. Jérôme Cahuzac tendant à plafonner à 7 500 euros l’effet cumulé des réductions et crédits d’impôt, à l’exception du mécanisme du quotient familial.
+- un amendement présenté par M. Jérôme Cahuzac tendant à plafonner à 7 500 euros l’effet cumulé des réductions et crédits d’impôt, à l’exception du mécanisme du quotient familial.
 
 # * * *
 
@@ -1001,7 +995,7 @@ Or, ce dispositif présente plusieurs limites importantes : il ne bénéficie qu
 
 # Bénéficient du crédit d’impôt recherche, en application du I de l’article 244 quater B du code général des impôts :
 
-# – les entreprises industrielles et commerciales ou agricoles imposées à l’impôt sur le revenu ou l’impôt sur les sociétés d’après leur bénéfice réel (1) ;
+- les entreprises industrielles et commerciales ou agricoles imposées à l’impôt sur le revenu ou l’impôt sur les sociétés d’après leur bénéfice réel (1) ;
 
 - et certaines entreprises exonérées d’impôt sur le revenu ou d’impôt sur les sociétés : entreprises nouvelles (exonérées en application de l’article 44 sexies), jeunes entreprises innovantes (44 sexies A), entreprises créées pour la reprise d’une entreprise en difficulté (44 septies), entreprises qui exercent ou créent des activités dans les zones franches urbaines (44 octies) ou en Corse (44 decies) et entreprises implantées dans la zone de recherche et de développement d’un pôle de compétitivité qui participent à un projet de recherche et de développement (44 undecies).
 
@@ -1028,7 +1022,7 @@ Constituent des opérations de développement expérimental les opérations effe
 
 # Les dépenses prises en compte, limitativement énumérées par le II de l’article 244 quater B (3), sont :
 
-# – les dotations aux amortissements des immobilisations, créées ou acquises à l’état neuf et directement affectées aux opérations de recherche, y compris la réalisation de prototypes ou d’installations pilotes ;
+- les dotations aux amortissements des immobilisations, créées ou acquises à l’état neuf et directement affectées aux opérations de recherche, y compris la réalisation de prototypes ou d’installations pilotes ;
 
 (1) Le résultat d’une recherche appliquée consiste en un modèle probatoire de produit, d’opération ou de méthode. (2) Par amélioration substantielle, on entend les modifications qui ne découlent pas d’une simple utilisation des techniques existantes et qui présentent un caractère de nouveauté. Les opérations de développement expérimental représentent le stade final de la recherche. Au contraire, les opérations de conception et de production sont exclues du domaine de la recherche. (3) Ces dispositions ont été commentées et précisées par les instructions fiscales 4 A-1-00 du 21 janvier 2000,
 
@@ -1039,15 +1033,15 @@ Constituent des opérations de développement expérimental les opérations effe
 
 - les dépenses de personnel (rémunérations et cotisations sociales obligatoires correspondantes) afférentes aux chercheurs et techniciens de recherche directement ou exclusivement affectés aux opérations de recherche, à l’exclusion du personnel de soutien (secrétariat, entretien des équipements…) (1) ;
 
-# – les dépenses de fonctionnement exposées dans les opérations de recherche, forfaitairement évaluées à 75 % des dépenses de personnel précitées (2) ;
+- les dépenses de fonctionnement exposées dans les opérations de recherche, forfaitairement évaluées à 75 % des dépenses de personnel précitées (2) ;
 
-# – les frais de prise, de maintenance et de défense des brevets et des certificats d’obtention végétale (3) ;
+- les frais de prise, de maintenance et de défense des brevets et des certificats d’obtention végétale (3) ;
 
-# – les dotations aux amortissements des brevets, et des certificats d’obtention végétale, acquis en vue de réaliser des opérations de recherche ;
+- les dotations aux amortissements des brevets, et des certificats d’obtention végétale, acquis en vue de réaliser des opérations de recherche ;
 
-# – les dépenses de veille technologique (abonnements à des revues scientifiques, frais de participation à des congrès scientifiques…) exposées lors de la réalisation d’opérations de recherche dans la limite de 60 000 euros par an ;
+- les dépenses de veille technologique (abonnements à des revues scientifiques, frais de participation à des congrès scientifiques…) exposées lors de la réalisation d’opérations de recherche dans la limite de 60 000 euros par an ;
 
-# – les dépenses exposées à raison de la participation des salariés aux réunions officielles de normalisation afférentes aux produits de l’entreprise ;
+- les dépenses exposées à raison de la participation des salariés aux réunions officielles de normalisation afférentes aux produits de l’entreprise ;
 
 - le coût des opérations de recherche sous-traitées soit à des organismes de recherche publics, à des universités ou à des centres techniques exerçant une mission d’intérêt général (ces dépenses sont retenues pour le double de leur montant en l’absence de liens de dépendance entre l’entreprise et l’organisme ou l’université prestataire), soit à des organismes de recherche privés agréés par le ministre chargé de la recherche ou à des experts scientifiques et techniques agréés dans les mêmes conditions. Ces dépenses sont prises en compte dans la limite globale de 10 millions d’euros par an en l’absence de lien de dépendance entre l’entreprise et l’organisme prestataire, et de 2 millions dans le cas contraire.
 
@@ -1087,9 +1081,9 @@ Source : Déclaration CIR 2004, traitement DGRI
 
 # Aux termes des trois premiers alinéas du I de l’article 244 quater B, ce crédit d’impôt a deux composantes :
 
-# – une part en volume égale à 10 % des dépenses de recherche exposées au cours de l’année (2) ;
+- une part en volume égale à 10 % des dépenses de recherche exposées au cours de l’année (2) ;
 
-# – et une part en accroissement égale à 40 % de la différence entre les dépenses de l’année et la moyenne des dépenses des deux années précédentes (3), revalorisées de la hausse des prix à la consommation hors tabac.
+- et une part en accroissement égale à 40 % de la différence entre les dépenses de l’année et la moyenne des dépenses des deux années précédentes (3), revalorisées de la hausse des prix à la consommation hors tabac.
 
 # Jusqu’en 2004, le crédit d’impôt recherche était uniquement calculé « en accroissement », au taux de 50 %. L’article 87 de la loi de finances pour 2004 a créé une « part en volume » (au taux de 5 %) à côté de la part calculée
 
@@ -1250,7 +1244,7 @@ Afin d’inciter les entreprises à entrer dans le dispositif et de maintenir l�
 
 # En application du texte proposé pour le deuxième alinéa du I de l’article 244 quater B, le taux de 30 % sera porté à 50 % la première année (le taux de 5 % étant maintenu sur la fraction de dépenses qui excède 100 millions d’euros) :
 
-# – lorsque l’entreprise n’a pas bénéficié d’un crédit d’impôt au titre d’aucune des cinq années précédentes ;
+- lorsque l’entreprise n’a pas bénéficié d’un crédit d’impôt au titre d’aucune des cinq années précédentes ;
 
 - et à condition qu’il n’existe aucun lien de dépendance au sens du 12 de l’article 39 du code général des impôts entre cette entreprise et une autre entreprise ayant bénéficié du crédit d’impôt au cours de la même période. Cette condition est destinée à faire échec à des mécanismes d’optimisation fiscale qui consisteraient pour des entreprises existantes à filialiser leurs activités afin que les nouvelles entités créées puissent bénéficier d’un taux majoré de 50 %. Des liens de dépendance sont réputés exister entre deux entreprises lorsque l’une détient directement ou par personne interposée la majorité du capital social de l’autre ou y exerce en fait le pouvoir de décision, ou lorsqu’elles sont placées sous le contrôle d’une même tierce entreprise.
 
@@ -1387,7 +1381,7 @@ Le 2° du B du I du présent article tend, par coordination avec la suppression 
 
 - les dispositions relatives aux modalités particulières de calcul du montant de la part en accroissement et de la part en volume pris en compte pour le calcul du crédit d’impôt imputable par la société mère lorsque le crédit d’impôt d’une société membre excède le plafond seront supprimées ;
 
-# – et les dispositions relatives aux modalités spécifiques d’option pour le crédit d’impôt recherche applicables aux groupes de sociétés.
+- et les dispositions relatives aux modalités spécifiques d’option pour le crédit d’impôt recherche applicables aux groupes de sociétés.
 
 ## G.– L’entrée en vigueur et le coût des dispositions du présent article
 
@@ -1647,13 +1641,13 @@ Pour bénéficier du qualificatif de JEI au titre d’un exercice, elle doit avo
 
 # Son capital doit être détenu de manière continue à 50 % au moins :
 
-# – par des personnes physiques ;
+- par des personnes physiques ;
 
-# – ou par une PME remplissant les critères de taille et de chiffre d’affaire ou de total de bilan requis pour prétendre à la qualification de JEI, et qui est elle-même détenue à 50 % au moins par des personnes physiques ;
+- ou par une PME remplissant les critères de taille et de chiffre d’affaire ou de total de bilan requis pour prétendre à la qualification de JEI, et qui est elle-même détenue à 50 % au moins par des personnes physiques ;
 
 - ou par des sociétés de capital-risque (SCR), des fonds communs de placement à risques (FCPR), des sociétés de développement régional (SDR), des sociétés financières d’innovation ou des sociétés unipersonnelles d’investissement à risque (SUIR) à la condition qu’il n’existe pas de lien de dépendance au sens des deuxième à quatrième alinéas du 12 de l’article 39 entre l’entreprise en cause et ces dernières sociétés ou ces fonds (2) ;
 
-# – ou par des associations ou fondations reconnues d’utilité publique à caractère scientifique ou des établissements publics de recherche et d’enseignement ou leurs filiales.
+- ou par des associations ou fondations reconnues d’utilité publique à caractère scientifique ou des établissements publics de recherche et d’enseignement ou leurs filiales.
 
 (1) A l’exclusion des charges engagées auprès d’autres jeunes entreprises innovantes réalisant des projets de recherche et de développement afin d’éviter une double prise en compte. (2) Un lien de dépendance est réputé exister entre deux entreprises lorsque l’une détient directement ou par personne interposée la majorité du capital social de l’autre ou y exerce en fait le pouvoir de décision ou, encore, lorsqu’une tierce entreprise détient directement ou par personne interposée la majorité du capital social des deux entreprises ou y exerce en fait le pouvoir de décision.
 
@@ -1670,9 +1664,9 @@ Pour bénéficier du qualificatif de JEI au titre d’un exercice, elle doit avo
 
 # La qualification de JEI est applicable à toutes les formes d’entreprises. Sont ainsi concernés, s’ils satisfont aux autres conditions prévues par le texte :
 
-# – les entrepreneurs individuels relevant de l’impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux ou des bénéfices non commerciaux ;
+- les entrepreneurs individuels relevant de l’impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux ou des bénéfices non commerciaux ;
 
-# – les sociétés de personnes ou groupements assimilés mentionnés aux articles 8, 8 ter, 239 quater et 239 quater C ;
+- les sociétés de personnes ou groupements assimilés mentionnés aux articles 8, 8 ter, 239 quater et 239 quater C ;
 
 - les sociétés soumises à l’impôt sur les sociétés de plein droit ou sur option, ainsi que l’ensemble des redevables de cet impôt au taux normal sur tout ou partie de leurs résultats (associations, fondations, régies, établissements publics, sociétés étrangères disposant d’un établissement stable, etc.).
 
@@ -1705,9 +1699,9 @@ L’exonération prévue à l’article 44 sexies A porte sur les bénéfices r�
 
 # En application du II de l’article 44 sexies A, l’exonération ne s’applique pas :
 
-# – aux produits des actions ou parts de société (1), et aux résultats de sociétés de personnes mentionnées à l’article 8 du code général des impôts (2) ;
+- aux produits des actions ou parts de société (1), et aux résultats de sociétés de personnes mentionnées à l’article 8 du code général des impôts (2) ;
 
-# – aux produits correspondant aux subventions, libéralités et abandons de créances (3) ;
+- aux produits correspondant aux subventions, libéralités et abandons de créances (3) ;
 
 - et aux produits de créances et d’opérations financières pour le montant qui excède celui des frais financiers engagés au cours du même exercice ou de la période d’imposition. (1) Dividendes perçus de sociétés dans lesquelles la JEI détient des titres et plus-values de cession de ces titres. (2) L’exonération ne s’applique pas à la quote-part de résultat qui revient à la JEI à raison des droits sociaux qu’elle détient dans une société ou un groupement relevant du régime fiscal des sociétés de personnes. (3) Ces produits comprennent les subventions d’exploitation, d’équilibre ou d’équipement accordées par l’État, les collectivités publiques ou les tiers.
 
@@ -1749,16 +1743,16 @@ L’exonération de taxe professionnelle ne s’applique qu’à la taxe profess
 
 Afin de favoriser l’apport de fonds propres extérieurs, favorable à la création et au développement des JEI, les cessions de titres des JEI peuvent, sur option du contribuable, bénéficier du régime d’exonération des plus-values de cession de valeurs mobilières en application du 7 du III de l’article 150-0 A. Cette exonération est accordée sous trois conditions :
 
-# – les parts ou actions cédées doivent avoir été souscrites à compter du 1er janvier 2004 ;
+- les parts ou actions cédées doivent avoir été souscrites à compter du 1er janvier 2004 ;
 
-# – le cédant doit avoir conservé les titres de la JEI, depuis leur libération, pendant une période d’au moins 3 ans au cours de laquelle l’entreprise a effectivement bénéficié de ce statut ;
+- le cédant doit avoir conservé les titres de la JEI, depuis leur libération, pendant une période d’au moins 3 ans au cours de laquelle l’entreprise a effectivement bénéficié de ce statut ;
 
 (1) Exonération en faveur des entreprises nouvelles (article 1464 B), exonération en faveur des médecins, des auxiliaires médicaux et des vétérinaires (1464 D), exonération dans les zones éligibles à la prime d’aménagement du territoire pour les projets industriels et dans les territoires ruraux de développement prioritaire (1465), exonération dans les ZRR (1465 A), exonération des PME dans les zones éligibles à la prime d’aménagement du territoire pour les seuls projets tertiaires (1465 B), exonération dans les zones urbaines sensibles, les zones de redynamisation urbaine et les zones franches urbaines (1466 A), exonération en zone franche de Corse (1466 B), aide à l’investissement en Corse (1466 C), exonération en faveur des entreprises participant à un projet de recherche et de développement (1466 E). (2) Exonérations en faveur des entreprises nouvelles ou des immeubles implantés dans les zones franches urbaines prévues aux articles 1383 A, 1383 B, 1383 C, 1383 C bis.
 
 <!-- p. 70 -->
 <!-- entete-page: — 70 — -->
 
-# – le cédant et sa famille (1) ne doivent pas avoir détenu, directement ou indirectement, plus de 25 % des droits de vote et des droits dans les bénéfices de la JEI depuis la souscription des titres cédés.
+- le cédant et sa famille (1) ne doivent pas avoir détenu, directement ou indirectement, plus de 25 % des droits de vote et des droits dans les bénéfices de la JEI depuis la souscription des titres cédés.
 
 À partir du moment où la société dans laquelle il détient une participation perd le statut de JEI, le contribuable dispose d’un délai de cinq ans pour procéder à la cession de ses titres et bénéficier de l’exonération de la plus-value. Le contribuable ne bénéficie de l’exonération que s’il en manifeste expressément la volonté dans sa déclaration de revenus de l’année au cours de laquelle la cession est réalisée. Le cumul de l’exonération des plus-values de cession avec la réduction d’impôt accordée au moment de la souscription dite réduction « Madelin » (article 199 terdecies-O A) étant interdit, il appartient au contribuable de choisir l’option la plus favorable en fonction du montant de la plus-value réalisée : soit opter pour l’exonération de cette dernière, et rembourser alors la réduction d’impôt qui lui a été accordée lors de la souscription, soit conserver cette réduction d’impôt et renoncer à l’exonération sur les plus-values de cession.
 
@@ -1912,9 +1906,9 @@ M. Laurent Hénart a confirmé que, dans le domaine du spectacle, les établisse
 
 # La Commission a ensuite examiné :
 
-# – un amendement présenté par M. Dominique Baert, tendant à porter l’abattement dont bénéficient les associations sur la taxe sur les salaires, de 5 185 euros à 10 900 euros pour les rémunérations versées en 2007 ;
+- un amendement présenté par M. Dominique Baert, tendant à porter l’abattement dont bénéficient les associations sur la taxe sur les salaires, de 5 185 euros à 10 900 euros pour les rémunérations versées en 2007 ;
 
-# – un amendement présenté par M. Jérôme Cahuzac, tendant à porter cet abattement à 12 000 euros pour les rémunérations versées à compter du 1er janvier 2008 ;
+- un amendement présenté par M. Jérôme Cahuzac, tendant à porter cet abattement à 12 000 euros pour les rémunérations versées à compter du 1er janvier 2008 ;
 
 - un amendement présenté par M. Dominique Baert, tendant à porter cet abattement à 10 000 euros pour les associations à but non lucratif de caractère éducatif, culturel, sportif, social, humanitaire ou intervenant dans les services à la personne.
 
@@ -1974,7 +1968,7 @@ La Commission a examiné un amendement présenté par M. Jérôme Cahuzac modifi
 
 # Suivant l’avis du Rapporteur général, la Commission a successivement rejeté :
 
-# – un amendement présenté par M. Michel Vergnier tendant à fixer à 1 % le taux du plafonnement en fonction de la valeur ajoutée de la taxe professionnelle des entreprises de travaux agricoles, ruraux et forestiers ;
+- un amendement présenté par M. Michel Vergnier tendant à fixer à 1 % le taux du plafonnement en fonction de la valeur ajoutée de la taxe professionnelle des entreprises de travaux agricoles, ruraux et forestiers ;
 
 - un amendement présenté par M. Jérôme Cahuzac prévoyant que le calcul de la participation des collectivités territoriales à la réforme du plafonnement de la taxe professionnelle en fonction de la valeur ajoutée est calculée par référence aux taux votés en 2005 ;
 
@@ -2012,11 +2006,11 @@ M. Charles de Courson a jugé que cet amendement d’appel n’est évidemment p
 
 # La Commission a examiné :
 
-# – deux amendements identiques présentés respectivement par MM. Michel Bouvard et Jérôme Cahuzac, tendant à revaloriser pour 2008 de 1,6 % les valeurs locatives foncières servant de bases à la fiscalité directe locale ;
+- deux amendements identiques présentés respectivement par MM. Michel Bouvard et Jérôme Cahuzac, tendant à revaloriser pour 2008 de 1,6 % les valeurs locatives foncières servant de bases à la fiscalité directe locale ;
 
-# – un amendement présenté par M. Marc Laffineur, tendant à fixer ce taux de revalorisation à 1,8 % ;
+- un amendement présenté par M. Marc Laffineur, tendant à fixer ce taux de revalorisation à 1,8 % ;
 
-# – et un amendement présenté par M. Jérôme Cahuzac, tendant à fixer ce taux à 2 %.
+- et un amendement présenté par M. Jérôme Cahuzac, tendant à fixer ce taux à 2 %.
 
 M. Michel Bouvard a précisé que le premier amendement a pour objet de revaloriser les valeurs locatives foncières à hauteur du taux prévisionnel d’inflation associé au projet de loi de finances alors que le second a pour objet de les revaloriser à hauteur d’un taux plus proche de l’évolution d’un indice du prix des dépenses communales, appelé « panier du maire ».
 
@@ -2049,11 +2043,11 @@ Suivant l’avis défavorable du Rapporteur général, la Commission a rejeté t
 
 - un amendement présenté par M. Henri Emmanuelli, tendant à majorer les taux des droits d’enregistrement et de taxe de publicité foncière de 1 point et à affecter le produit supplémentaire à un fonds de péréquation au profit des départements ;
 
-# – un amendement présenté par M. Jérôme Cahuzac, tendant à abaisser le tarif de la taxe d’habitation sur les résidences mobiles terrestres de 25 à 15 euros par mètre carré ;
+- un amendement présenté par M. Jérôme Cahuzac, tendant à abaisser le tarif de la taxe d’habitation sur les résidences mobiles terrestres de 25 à 15 euros par mètre carré ;
 
-# – un amendement présenté par M. Jean-Pierre Balligand, tendant à supprimer la contribution additionnelle de 0,4 % pour frais d’assiette et de recouvrement perçue par l’État sur les impositions directes locales ;
+- un amendement présenté par M. Jean-Pierre Balligand, tendant à supprimer la contribution additionnelle de 0,4 % pour frais d’assiette et de recouvrement perçue par l’État sur les impositions directes locales ;
 
-# – un amendement présenté par M. Jean-Pierre Balligand, tendant à diminuer de moitié cette contribution.
+- un amendement présenté par M. Jean-Pierre Balligand, tendant à diminuer de moitié cette contribution.
 
 # * * *
 
@@ -2110,7 +2104,7 @@ La Commission a rejeté un amendement présenté par M. Henri Emmanuelli tendant
 
 - un amendement présenté par M. Louis Giscard d'Estaing tendant à ce que le Gouvernement présente, avant le 30 juin 2008, un rapport examinant les possibilités de modification du dispositif de déductibilité de la TVA s’agissant de produits à forte valeur ajoutée en main-d’œuvre, provenant de pays situés en dehors de l’Union européenne ayant un fort différentiel de régimes de protection sociale ;
 
-# – un amendement présenté par M. Jean-Pierre Brard tendant à prévoir la présentation par le Gouvernement, avant le 30 juin 2008, d’un rapport sur l’impact du régime du bénéfice mondial consolidé ;
+- un amendement présenté par M. Jean-Pierre Brard tendant à prévoir la présentation par le Gouvernement, avant le 30 juin 2008, d’un rapport sur l’impact du régime du bénéfice mondial consolidé ;
 
 - deux amendements de M. Joël Giraud tendant à prévoir la présentation par le Gouvernement d’un rapport spécifique sur la prise en compte de l’augmentation des taux de cotisation employeur des opérateurs de l’État dans la fixation de leurs dotations budgétaires.
 
@@ -3252,7 +3246,7 @@ M. Patrice Martin-Lalande, Rapporteur spécial, a expliqué que l’amendement r
 
 <!-- p. 127 -->
 
-#### — 127 —
+#### 127 —
 
 ### TABLEAU COMPARATIF
 
@@ -3300,7 +3294,7 @@ Sans modification.
 
 <!-- p. 128 -->
 
-#### — 128 —
+#### 128 —
 
 ##### Texte du projet de loi
 
@@ -3356,7 +3350,7 @@ Sans modification.
 
 <!-- p. 129 -->
 
-#### — 129 —
+#### 129 —
 
 ##### Texte du projet de loi
 
@@ -5094,7 +5088,7 @@ PROPOSITIONS DE LA COMMISSION
 <!-- p. 188 -->
 <!-- entete-page: — 188 — -->
 
-##### • Mission Recherche et enseignement supérieur
+##### Mission Recherche et enseignement supérieur
 
 - Recherche Amendements nos II-201 et II-203 (Rapport spécial de M. Daniel Garrigue, annexe n° 32)
 
@@ -6611,9 +6605,9 @@ Les deuxième à dernier alinéas du 5° de l’article 1605 bis du code génér
 
 # Sont indiqués, assortis d’une brève explication, les montants :
 
-# – des modifications affectant le solde des missions (en gras). Compte tenu de l’article 40 de la Constitution, le solde ne peut être modifié qu’à la baisse ;
+- des modifications affectant le solde des missions (en gras). Compte tenu de l’article 40 de la Constitution, le solde ne peut être modifié qu’à la baisse ;
 
-# – des redéploiements entre programmes sans effet sur le solde des missions [entre crochets].
+- des redéploiements entre programmes sans effet sur le solde des missions [entre crochets].
 
 # Sauf mention contraire, les montants indiqués concernent les autorisations d’engagement (AE) et les crédits de paiement (CP).
 
@@ -6635,7 +6629,7 @@ MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
 | › 23 oct. | Sécurité | – |  |
 | › 24 oct. | Médias CCF Avances à l’audiovisuel public Conseil et contrôle de l’État Pilotage de l’économie française CCF Accords monétaires internationaux Défense : Environnement et prospective de la politique de la défense ; Équipement des forces Défense : Préparation et emploi des forces ; Soutien de la politique de défense Relations avec les collectivités territoriales CCF Avances aux collectivités territoriales Action extérieure de l’État | – – – – – – 0,5 [0,5] – 0,5 [0,5] – – – | Art. additionnel prorogeant le dégrèvement de redevance audiovisuelle pour les personnes invalides Réduction des crédits du programme Environnement…, partiellement réalloués au programme Équipement des forces Réduction des crédits du programme Soutien…, partiellement réalloués au programme Préparation et emploi des forces |
 | › 25 oct. | Écologie, développement et aménagement durables : Protection de l’environnement et prévention des risques ; Conduite et pilotage… Justice Pouvoirs publics Travail et emploi : politique du travail et de l’emploi | – – – [0,2] | Redéploiement au profit de l’évaluation des politiques de l’emploi (Centre d’études de l’emploi) |
-| 30 oct. | Culture CAS Cinéma, audiovisuel et expression radiophonique locale Travail et emploi : Accompagnement des mutations économiques et développement de l’emploi Direction de l’action du Gouvernement Budget annexe Publications officielles et information administrative | – – [6,8] – – | • Redéploiement de 3,4 M€ au profit de l’évaluation des politiques de l’emploi (DARES) • Redéploiement de 3,4 M€ au profit de l’aide à la reprise d’activité des femmes après un congé maternité • Art. 55 : maintien des exonérations de charges spécifiques en faveur de certains prestataires de services à la personne auprès de publics fragiles |
+| 30 oct. | Culture CAS Cinéma, audiovisuel et expression radiophonique locale Travail et emploi : Accompagnement des mutations économiques et développement de l’emploi Direction de l’action du Gouvernement Budget annexe Publications officielles et information administrative | – – [6,8] – – | - Redéploiement de 3,4 M€ au profit de l’évaluation des politiques de l’emploi (DARES)<br>- Redéploiement de 3,4 M€ au profit de l’aide à la reprise d’activité des femmes après un congé maternité<br>- Art. 55 : maintien des exonérations de charges spécifiques en faveur de certains prestataires de services à la personne auprès de publics fragiles |
 <!-- /tableau -->
 
 (1) Le cas échéant, les programmes sont indiqués en italique.
@@ -6647,7 +6641,7 @@ MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
 | Date › 30 oct. | Mission › Enseignement scolaire Sport, jeunesse et vie associative Anciens combattants, mémoire et liens avec la Nation Outre-mer Remboursements et dégrèvements Sécurité sanitaire | Montant › [9,6] – [38] – – – | Motivation › Trois redéploiements au profit de l’enseignement technique agricole Art. additionnel étendant à la vidéo à la demande la contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives Redéploiement au profit d’une revalorisation de la retraite du combattant |
 | --- | --- | --- | --- |
 | 31 oct. | Politique des territoires | – |  |
-|  | Développement et régulation économiques | [89,3 AE 92,9 CP] | • Création d’un programme Tourisme • Art. 43 : exclusion des prothésistes dentaires du champ de la taxe au profit des centres techniques industriels • Art. additionnel : élargissement des conditions d’accès aux chèques vacances dans les entreprises de moins de 50 salariés |
+|  | Développement et régulation économiques | [89,3 AE 92,9 CP] | - Création d’un programme Tourisme<br>- Art. 43 : exclusion des prothésistes dentaires du champ de la taxe au profit des centres techniques industriels<br>- Art. additionnel : élargissement des conditions d’accès aux chèques vacances dans les entreprises de moins de 50 salariés |
 | › 6 nov. | Solidarité, insertion et égalité des chances | – |  |
 |  | Écologie, développement et aménagement durables (transports fluviaux et maritimes) routiers, ferroviaires, | – |  |
 |  | CAS Contrôle et sanction automatisés des infractions au code de la route | – |  |
@@ -6670,7 +6664,7 @@ MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
 <!-- entete-page: — 232 — -->
 
 <!-- tableau id=p232-t083 pages=232 -->
-| Date › 8 nov. | Mission › Recherche et enseignement supérieur Ville et logement | Montant › [73,4 AE 57,4 CP] [15] | Motivation › • Redéploiement de 30 M€ de crédits du Fonds de compétitivité des entreprises au profit de la recherche dans le domaine de l’énergie • Redéploiement de 5 M€ de crédits du Fonds de compétitivité des entreprises au profit des établissements privés d’enseignement supérieur • Redéploiement de 5 M€ de crédits de l’École des mines au profit des Instituts universitaires de technologie • Redéploiement de 2,4 M€ de crédits du programme Recherche industrielle au profit des établissements privés d’enseignement supérieur agricole • Redéploiement de 11 M€ de crédits dédiés à la politique immobilière de l’enseignement supérieur au profit du logement étudiant • Transfert de 20 M€ d’AE et de 4 M€ de CP de crédits dédiés au logement étudiant du programme Formations supérieures et recherche universitaire vers le programme Vie étudiante • Réduction des crédits de personnel du programme Développement et amélioration de l’offre de logement et majoration des crédits alloués aux centres d’hébergement et de réinsertion sociale • Art. additionnel (Gvt) prorogeant le délai de réalisation d’aires d’accueil des gens du voyage par les communes et les EPCI |
+| Date › 8 nov. | Mission › Recherche et enseignement supérieur Ville et logement | Montant › [73,4 AE 57,4 CP] [15] | - Motivation ›<br>- Redéploiement de 30 M€ de crédits du Fonds de compétitivité des entreprises au profit de la recherche dans le domaine de l’énergie<br>- Redéploiement de 5 M€ de crédits du Fonds de compétitivité des entreprises au profit des établissements privés d’enseignement supérieur<br>- Redéploiement de 5 M€ de crédits de l’École des mines au profit des Instituts universitaires de technologie<br>- Redéploiement de 2,4 M€ de crédits du programme Recherche industrielle au profit des établissements privés d’enseignement supérieur agricole<br>- Redéploiement de 11 M€ de crédits dédiés à la politique immobilière de l’enseignement supérieur au profit du logement étudiant<br>- Transfert de 20 M€ d’AE et de 4 M€ de CP de crédits dédiés au logement étudiant du programme Formations supérieures et recherche universitaire vers le programme Vie étudiante<br>- Réduction des crédits de personnel du programme Développement et amélioration de l’offre de logement et majoration des crédits alloués aux centres d’hébergement et de réinsertion sociale<br>- Art. additionnel (Gvt) prorogeant le délai de réalisation d’aires d’accueil des gens du voyage par les communes et les EPCI |
 | --- | --- | --- | --- |
 | 13 nov. |  |  |  |
 | › TOTAL | Mouvements internes aux missions | [363,3 AE 351,9 CP] |  |
@@ -6679,7 +6673,7 @@ MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
 
 # À titre de comparaison :
 
-# – les mouvements de crédits intra-missions votés par la commission des Finances avaient atteint 3 830 millions d’euros en projet de loi de finances pour 2006 (1) et 2 955 millions d’euros en projet de loi de finances pour 2007 (2) ;
+- les mouvements de crédits intra-missions votés par la commission des Finances avaient atteint 3 830 millions d’euros en projet de loi de finances pour 2006 (1) et 2 955 millions d’euros en projet de loi de finances pour 2007 (2) ;
 
 - pris ensemble, les crédits des missions avaient été diminués par la commission des Finances de 212 millions d’euros d’AE et de 231 millions d’euros de CP en projet de loi de finances pour 2006 (3) et de 40 millions d’euros d’AE et de CP en projet de loi de finances pour 2007.
 

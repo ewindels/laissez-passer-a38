@@ -126,7 +126,7 @@ dépenses d’investissement dépenses de fonctionnement dépenses de personnel
 
 ###### Principaux opérateurs :
 
-###### • École nationale de la magistrature • École nationale de l’administration pénitentiaire
+- École nationale de la magistrature • École nationale de l’administration pénitentiaire
 
 - Agence pour l’immobilier de la justice Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 

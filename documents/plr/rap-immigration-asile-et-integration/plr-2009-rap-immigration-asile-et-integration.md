@@ -1190,9 +1190,7 @@ Le programme 303 « Immigration et asile» comporte quatre actions regroupant ma
 
 Les crédits du PLF 2009, qui s’élevaient à 433,24 M€ en AE et 436,04 M€ en CP, dont 35,98 M€ en AE/CP de crédits de personnel (titre 2), ont été abondés d’un montant de 1,46 M€ en AE/CP, résultante de deux amendements intervenus lors de la procédure parlementaire :
 
-- le premier amendement adopté en vue de recentrer l'agence nationale de l'accueil des étrangers et des migrations
-
-(ANAEM) et l'établissement public appelé à lui succéder sur ses missions a réduit de 1,50 M€ (AE/CP) la subvention pour charges de service public destinée à l’ANAEM et redéployé ces crédits sur la subvention à l’Office français pour les réfugiés et apatrides (OFPRA) qui faisait déjà face à une forte croissance de la demande d’asile ;
+- le premier amendement adopté en vue de recentrer l'agence nationale de l'accueil des étrangers et des migrations (ANAEM) et l'établissement public appelé à lui succéder sur ses missions a réduit de 1,50 M€ (AE/CP) la subvention pour charges de service public destinée à l’ANAEM et redéployé ces crédits sur la subvention à l’Office français pour les réfugiés et apatrides (OFPRA) qui faisait déjà face à une forte croissance de la demande d’asile ;
 
 - le second amendement correspondait à une minoration des crédits du titre 2, d’un montant de 0,04 M€. La LFI 2009 a ainsi été arrêtée à 434,70 M€ en AE et 437,50 M€ en CP, dont 35,94 M€ de crédits de titre 2 (AE/CP).
 

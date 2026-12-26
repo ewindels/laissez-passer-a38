@@ -3482,8 +3482,6 @@ Le dispositif 17Cyber s’inscrit dans la continuité de l’investissement impo
 
 - Le schéma opérationnel de lutte contre la corruption (SOCC)
 
-•
-
 La police nationale poursuit son engagement dans le cadre du Schéma Opérationnel de Lutte Contre la Corruption (SOCC), qui a été mis en place pour coordonner et structurer les actions des différentes autorités dans la prévention, la détection, et la répression de la corruption. Ainsi, les unités spécialisées de la sous-direction de la lutte contre la criminalité organisée et la délinquance financière (SDLCODF) et de la brigade de répression de la délinquance financière (BRD) sont chargées d’enquêter sur des affaires complexes de corruption, blanchiment d’argent, fraude. Ces services jouent un rôle opérationnel majeur dans la détection, l’enquête et la répression des faits de corruption, en intervenant de façon régulière dans les affaires complexes avec un volet financier important et en travaillant en réseau avec les autres acteurs publics pour maximiser l’efficacité de la lutte contre la corruption. Les services de police reçoivent et traitent les signalements de faits de corruption, effectuent des enquêtes préliminaires pour vérifier les éléments d’infraction, collaborent avec d’autres services (gendarmerie, autorités judiciaires, AFA, services fiscaux et douaniers). Des groupes de travail dédiés à la lutte anticorruption sont mis en place dans le cadre du SOCC. Un Plan national de lutte contre la corruption 2024-2027a été élaboré afin de renforcer les efforts en la matière.
 
 <!-- p. 120 -->

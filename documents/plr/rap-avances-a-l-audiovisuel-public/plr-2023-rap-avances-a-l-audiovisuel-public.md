@@ -1222,11 +1222,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1724,11 +1720,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2359,11 +2351,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2532,11 +2520,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord  » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -2544,7 +2532,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -3288,11 +3276,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3995,11 +3979,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4512,11 +4492,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2018 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,7 +59,10 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- le bilan stratégique du programme ;
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -119,11 +123,14 @@ Afin de préserver la diversité de l'agriculture et sa capacité à produire, l
 
 Le compte d'affectation spéciale « développement agricole et rural », qui permet la mise en œuvre de cet objectif, est composé de deux programmes :
 
-✔ le programme 775 pour le volet « développement et transfert en agriculture »: orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire (c’est-à-dire vers l’agro-écologie) ; ✔ le programme 776 pour le volet « recherche appliquée et innovation en agriculture »: augmenter l’autonomie et améliorer la compétitivité des agriculteurs et des exploitations françaises, promouvoir la diversité des modèles agricoles et des systèmes de production et améliorer les capacités d’anticipation et de pilotage stratégique des agriculteurs et des acteurs des territoires. Ces deux programmes sont définis en cohérence avec les priorités du Programme national de développement agricole et rural (PNDAR 2014-2020) qui consistent à « conforter le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire ».
+- le programme 775 pour le volet « développement et transfert en agriculture »: orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire (c’est-à-dire vers l’agro-écologie) ;
+- le programme 776 pour le volet « recherche appliquée et innovation en agriculture »: augmenter l’autonomie et améliorer la compétitivité des agriculteurs et des exploitations françaises, promouvoir la diversité des modèles agricoles et des systèmes de production et améliorer les capacités d’anticipation et de pilotage stratégique des agriculteurs et des acteurs des territoires. Ces deux programmes sont définis en cohérence avec les priorités du Programme national de développement agricole et rural (PNDAR 2014-2020) qui consistent à « conforter le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire ».
 
 Le programme 775 soutient les chambres d’agriculture, les coopératives agricoles (Coop de France), les organismes chargés de la sélection génétique des animaux d’élevage et certains organismes nationaux à vocation agricole et rurale (ONVAR). Outre les appels à projets sur ces thématiques, trois appels  à projets transversaux ont été mis en place sur :
 
-✔ l'appui à l'animation des groupements d'intérêt économique et environnemental (GIEE) ; ✔ l'animation régionale des partenariats pour l'innovation et le développement agricole ; ✔ l'assistance technique régionalisée.
+- l'appui à l'animation des groupements d'intérêt économique et environnemental (GIEE) ;
+- l'animation régionale des partenariats pour l'innovation et le développement agricole ;
+- l'assistance technique régionalisée.
 
 Le programme 776 finance quant à lui des programmes annuels de développement agricole et rural des instituts techniques, des actions d’accompagnement en appui de ces programmes annuels,  et des projets de recherche, d’innovation et de partenariats, sélectionnés dans le cadre d’appels à projets, qui se déroulent, en moyenne, sur 3,5 ans. Pour inciter les acteurs du développement agricole, de la recherche et de la formation à travailler ensemble, deux outils sont mis en œuvre : l'unité mixte technologique (UMT)regroupant les organismes de recherche et les instituts techniques, et le réseau mixte technologique (RMT) piloté par un organisme de développement (chambre d'agriculture, centre ou institut technique) en partenariat avec les organismes de recherche et de formation.
 
@@ -131,7 +138,8 @@ Le programme 776 finance quant à lui des programmes annuels de développement a
 
 L'objectif principal de la mission est ainsi décliné par programme :
 
-✔ Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire. L'indicateur associé, le « pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 », s'établit à 68,7 % (donnée provisoire) ; ✔ Renforcer l’orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l’agriculture. Les valeurs-cibles des indicateurs fixées dans le PAP 2018 ont été atteintes :
+- Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire. L'indicateur associé, le « pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 », s'établit à 68,7 % (donnée provisoire) ;
+- Renforcer l’orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l’agriculture. Les valeurs-cibles des indicateurs fixées dans le PAP 2018 ont été atteintes :
 
 - pour les programmes pluriannuels, la « part des financements portant principalement sur des problématiques de développement durable pour la compétitivité de l'agriculture » s'établit à 92 % ;
 
@@ -264,9 +272,9 @@ Ainsi, afin de préserver la diversité de notre agriculture et sa capacité à 
 
 Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le programme 775 consiste à « orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire (c’est à dire vers l’agro-écologie) ». Pour atteindre cet objectif, deux thématiques prioritaires ont été identifiées :
 
-✔ Conception et conduite de systèmes de production diversifiés et économiquement viables dans tous les territoires, basés sur les principes de l’agro-écologie en valorisant l’approche systémique ;
+- Conception et conduite de systèmes de production diversifiés et économiquement viables dans tous les territoires, basés sur les principes de l’agro-écologie en valorisant l’approche systémique ;
 
-✔ Anticipation et adaptation aux dynamiques globales de changement.
+- Anticipation et adaptation aux dynamiques globales de changement.
 
 A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
@@ -275,9 +283,9 @@ A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP
 
 Il faut noter :
 
-✔ qu'à partir de 2016, des appels à projets régionaux en faveur de l’animation des groupements d’intérêt économique et environnemental (GIEE) ont été introduits dans le programme 775. Ces appels à projets ont été mis en œuvre par les DRAAF conformément à l'instruction technique DGPE/SDPE/2016-100 du 10/02/2016 en déclinant un guide national d’aide à la rédaction des appels à projets élaboré par la DGPE. En 2018, 2,8 millions d'euros de crédits du programme 775 ont ainsi été consacrés au financement de ces projets d'appui à l'animation des GIEE.
+- qu'à partir de 2016, des appels à projets régionaux en faveur de l’animation des groupements d’intérêt économique et environnemental (GIEE) ont été introduits dans le programme 775. Ces appels à projets ont été mis en œuvre par les DRAAF conformément à l'instruction technique DGPE/SDPE/2016-100 du 10/02/2016 en déclinant un guide national d’aide à la rédaction des appels à projets élaboré par la DGPE. En 2018, 2,8 millions d'euros de crédits du programme 775 ont ainsi été consacrés au financement de ces projets d'appui à l'animation des GIEE.
 
-✔ qu'en 2017 a été introduit dans le programme 775 un nouvel appel à projets intitulé « Animation régionale des partenariats pour l'innovation et le développement agricole » (pour 1,5 millions d'euros). Il a été reconduit en 2018, pour un montant de 2 millions d'euros
+- qu'en 2017 a été introduit dans le programme 775 un nouvel appel à projets intitulé « Animation régionale des partenariats pour l'innovation et le développement agricole » (pour 1,5 millions d'euros). Il a été reconduit en 2018, pour un montant de 2 millions d'euros
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1122,7 +1130,11 @@ Les engagements et paiements se répartissent comme suit : 1 ) programmes pluria
 
 Un premier groupe de 5 ATT a été mis en place depuis 2015 au sein du réseau des instituts techniques agricoles :
 
-✔ Biodiversité et biocontrôle en partenariat avec l’Institut technique du végétal (ARVALIS), l’institut technique de l’horticulture (ASTREDHOR), l’institut français des productions cidricoles (IFPC), l’institut français de la vigne et du vin (IFV) et l’institut technique de l’agriculture biologique (ITAB) ; ✔ Économie circulaire en partenariat avec ASTREDHOR, l’institut français du porc (IFIP), IFV, l’institut de l’élevage (IDELE), l’institut technique des filières avicole, cunicole et piscicole (ITAVI) et l’institut technique de la betterave (ITB) ; ✔ SYPRE - mise au point et évaluation de systèmes de production performants et respectueux de l’environnement en partenariat avec l’institut technique des oléoprotéagineux et du chanvre (Terre Inovia), ARVALIS et ITB ; ✔ Élevage demain en partenariat avec IFIP, IDELE, ITAVI ; ✔ Agriculture biologique - lever les verrous techniques - en partenariat avec ARVALIS, ASTREDHOR, Terre Inovia, l’institut technique des plants de pommes de terre (FN3PT), IFIP, IFPC, IFV, IDELE, ITAB, ITAVI et l’institut technique des plantes aromatiques, médicinales et à parfum (ITEIPMAI).
+- Biodiversité et biocontrôle en partenariat avec l’Institut technique du végétal (ARVALIS), l’institut technique de l’horticulture (ASTREDHOR), l’institut français des productions cidricoles (IFPC), l’institut français de la vigne et du vin (IFV) et l’institut technique de l’agriculture biologique (ITAB) ;
+- Économie circulaire en partenariat avec ASTREDHOR, l’institut français du porc (IFIP), IFV, l’institut de l’élevage (IDELE), l’institut technique des filières avicole, cunicole et piscicole (ITAVI) et l’institut technique de la betterave (ITB) ;
+- SYPRE - mise au point et évaluation de systèmes de production performants et respectueux de l’environnement en partenariat avec l’institut technique des oléoprotéagineux et du chanvre (Terre Inovia), ARVALIS et ITB ;
+- Élevage demain en partenariat avec IFIP, IDELE, ITAVI ;
+- Agriculture biologique - lever les verrous techniques - en partenariat avec ARVALIS, ASTREDHOR, Terre Inovia, l’institut technique des plants de pommes de terre (FN3PT), IFIP, IFPC, IFV, IDELE, ITAB, ITAVI et l’institut technique des plantes aromatiques, médicinales et à parfum (ITEIPMAI).
 
 Ces ATT sont conduites en mode projet. Le rôle de chef de file est assuré par l’ACTA. Le financement de ce groupe d’ATT ( 2,2 M€ en AE) est réalisé par redéploiement du financement des programmes annuels des instituts techniques concernés.
 

@@ -655,15 +655,11 @@ Finalité :
 
 - poursuivre le renforcement de la cohérence d’ensemble des actions menées par la France en Afghanistan et continuer, à travers un dispositif de coopération civile bilatérale dont l’action est conduite en concertation avec les autorités afghanes, à œuvrer en faveur de la stabilisation du pays. Perspectives :
 
-- poursuivre l’action de la France dans le cadre de la mission de la Force Internationale d’Assistance et de Sécurité
-
-(FIAS) jusqu’au terme de son mandat à la fin de l’année 2014 et la réalisation complète du transfert des responsabilités de sécurité aux forces nationales afghanes ;
+- poursuivre l’action de la France dans le cadre de la mission de la Force Internationale d’Assistance et de Sécurité (FIAS) jusqu’au terme de son mandat à la fin de l’année 2014 et la réalisation complète du transfert des responsabilités de sécurité aux forces nationales afghanes ;
 
 - prendre en compte l’adaptation de l’action de la France à une situation sécuritaire qui devrait continuer à demeurer difficile, dans un contexte d’accélération du calendrier de retrait des troupes de la Coalition ;
 
-- assurer un suivi attentif de l’évolution des questions électorales dans la perspective des élections présidentielles
-
-(2014) et législatives (2015) afghanes, qui seront une étape importante pour la transition politique du pays ;
+- assurer un suivi attentif de l’évolution des questions électorales dans la perspective des élections présidentielles (2014) et législatives (2015) afghanes, qui seront une étape importante pour la transition politique du pays ;
 
 - suivre et contribuer aux réflexions internationales sur le règlement politique du conflit ;
 
@@ -852,9 +848,7 @@ Le taux de hauts responsables étrangers en activité, formés par la France sou
 
 France (stages à la carte) par une reprise des stages dans les écoles nationales à vocation régionale (ENVR) au Mali ;
 
-- augmenter en 2014 (prévision 2 300) grâce à la montée en puissance du dispositif de formation au Burkina Faso
-
-(ENVR Sécurité Civile) et en République de Côte d’Ivoire (RCI), si pour cette dernière le dispositif se met en place conformément aux prévisions ;
+- augmenter en 2014 (prévision 2 300) grâce à la montée en puissance du dispositif de formation au Burkina Faso (ENVR Sécurité Civile) et en République de Côte d’Ivoire (RCI), si pour cette dernière le dispositif se met en place conformément aux prévisions ;
 
 - se stabiliser en 2015 (prévision 2 300) compte tenu de la déflation prévisible du nombre de stagiaires étrangers accueillis à l’Ecole de guerre que pourrait compenser la formation des cadres au Burkina Faso et en RCI, si pour cette dernière le dispositif de formation se met en place conformément aux prévisions.
 
@@ -2436,13 +2430,9 @@ Les frais de représentation des directions (restaurant, traiteur etc.) sont est
 
 - des abonnements à des revues pour la bibliothèque pour 40 000 € ;
 
-- des achats sur marchés publics pour 575 000 € : il s’agit de dépenses d’achat de livres pour la bibliothèque
+- des achats sur marchés publics pour 575 000 € : il s’agit de dépenses d’achat de livres pour la bibliothèque (70 000 €), de fournitures de conservation préventive (10 000 €), de sélection des documents d’archives et présentation critique et rédigée en vue de la publication dans la collection « Documents diplomatiques français » (170 000 €), de la publication de cette collection (80 000 €), du microfilmage et numérisation d’archives (65 000 €), de reliure et restauration d’archives (70 000 €), des prestations de classement et d’archivage (60 000 €), et de rayonnages (50 000 €) ;
 
-(70 000 €), de fournitures de conservation préventive (10 000 €), de sélection des documents d’archives et présentation critique et rédigée en vue de la publication dans la collection « Documents diplomatiques français » (170 000 €), de la publication de cette collection (80 000 €), du microfilmage et numérisation d’archives (65 000 €), de reliure et restauration d’archives (70 000 €), des prestations de classement et d’archivage (60 000 €), et de rayonnages (50 000 €) ;
-
-- des achats hors marchés pour 175 000 € : il s’agit des dépenses de fonctionnement des ateliers photos et reliure
-
-(20 000 €), de fournitures diverses (40 000 €), du contrat d’entretien du matériel (15 000 €), d’achats exceptionnels d’archives et de livres (20 000 €), de publication spécifiques (50 000 €), et de reliure et restauration d’archives (30 000 €) ;
+- des achats hors marchés pour 175 000 € : il s’agit des dépenses de fonctionnement des ateliers photos et reliure (20 000 €), de fournitures diverses (40 000 €), du contrat d’entretien du matériel (15 000 €), d’achats exceptionnels d’archives et de livres (20 000 €), de publication spécifiques (50 000 €), et de reliure et restauration d’archives (30 000 €) ;
 
 - des colloques, expositions et actions de communication pour 30 000 €. En 2014, la direction des archives prévoit d’importantes opérations de numérisation des fonds d’archives (spoliations commises pendant la seconde guerre mondiale, collection des télégrammes, etc.), de catalogage et classement (domaine qui fait l’objet d’un nouvel appel d’offre) et de restauration de documents. Par ailleurs, les sites nantais doivent être réaménagés par suite du transfert sur le site de Casterneau des archives conservées au dépôt d’Orvault, dont le bail a été résilié. De nouveaux rayonnages doivent être installés, opération qui sera financée sur plusieurs années via une tranche fonctionnelle sur un marché public géré par le service immobilier. Un budget de 0,77 M€ en AE et CP est alloué aux frais de justice et destiné pour l’essentiel au paiement des contentieux liés à des refus de visas.
 
@@ -4637,9 +4627,7 @@ Plusieurs instruments permettent à la France d’être un acteur important dans
 
 - des actions de veille et de valorisation de la science française, confiées aux services scientifiques des ambassades et aux centres de recherche en sciences humaines et sociales ;
 
-- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales
-
-(Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales (Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- tableau id=p133-t500 pages=133 -->
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |

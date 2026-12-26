@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1040,7 +1046,7 @@ Il vise principalement à :
 
 - doter les acteurs d’outils de pilotage, d’évaluation et d’adaptation des politiques publiques dans ces domaines,
 
-- • réduire les coûts de fonctionnement.
+- réduire les coûts de fonctionnement.
 
 <!-- p. 35 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 35 -->
@@ -1792,9 +1798,7 @@ En 2018, le programme 303 a financé deux opérateurs :
 
 - l’OFPRA qui a bénéficié d’une subvention pour charges de service public de 67,88 M€ ;
 
-- l’OFII qui a bénéficié d’une part d’une subvention pour charges de service public de 7,13 M€ (4,06 M€ de frais de gestion de l’allocation pour demandeur d’asile (ADA) + 1,15 M€ de frais d’interprétariat + 1,92 M€ de fonds britanniques dans le cadre des opérations de démantèlement du camp de Calais), et d’autre part de crédits d’intervention à hauteur de 420,78 M€ (419,51 M€ au titre de l’ADA + 0,66 M€ de frais de gestion 2017 de l’ADA + 0,61 M€ de remboursement de frais d’interprétariat dans les guichets uniques de demande d’asile
-
-(GUDA).
+- l’OFII qui a bénéficié d’une part d’une subvention pour charges de service public de 7,13 M€ (4,06 M€ de frais de gestion de l’allocation pour demandeur d’asile (ADA) + 1,15 M€ de frais d’interprétariat + 1,92 M€ de fonds britanniques dans le cadre des opérations de démantèlement du camp de Calais), et d’autre part de crédits d’intervention à hauteur de 420,78 M€ (419,51 M€ au titre de l’ADA + 0,66 M€ de frais de gestion 2017 de l’ADA + 0,61 M€ de remboursement de frais d’interprétariat dans les guichets uniques de demande d’asile (GUDA).
 
 Il convient de noter des erreurs d’imputation en AE = CP qui conduisent à faire figurer de façon erronée 1,03 M€ de subvention pour charges de service public (cf. action 2 pour 1,13 M€ et action 4 pour -0,10 M€) et 0,10 M€ de dotation en fonds propres (cf. action 4).
 

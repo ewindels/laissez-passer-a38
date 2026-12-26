@@ -7648,11 +7648,11 @@ Les dépenses d'intervention portent sur : 1 – les rétributions des avocats v
 
 - de leurs autres interventions :
 
-● lors de gardes à vue, d’auditions libres ou de retenues ;
+- lors de gardes à vue, d’auditions libres ou de retenues ;
 
-● au cours de présentations devant le procureur de la République ou en matière de médiation et de composition pénales ;
+- au cours de présentations devant le procureur de la République ou en matière de médiation et de composition pénales ;
 
-● en matière d’assistance aux détenus.
+- en matière d’assistance aux détenus.
 
 2 – les rétributions des autres auxiliaires au titre de l’aide juridictionnelle stricto sensu ;
 
@@ -7907,29 +7907,29 @@ Le financement du suivi des victimes par les associations locales, en progressio
 
 - 21,70 M€ pour :
 
-● pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, parfaire la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein de commissariats, de brigades de gendarmerie ou d'hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat, s’il s’en produit ;
+- pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, parfaire la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein de commissariats, de brigades de gendarmerie ou d'hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat, s’il s’en produit ;
 
-● suivre spécifiquement les victimes d’acte de terrorisme et d'accidents collectifs :
+- suivre spécifiquement les victimes d’acte de terrorisme et d'accidents collectifs :
 
-○ en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'acte ;
+- en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'acte ;
 
-○ en développant au sein de chaque cour d'appel un dispositif pluridisciplinaire d'aide aux victimes en urgence, que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de police (ce type de dépenses concerne aussi bien les victimes d'attentat que celles d'accident collectif, de violence conjugale, d'atteinte à l'intégrité physique ou d'un autre acte traumatisant) ;
+- en développant au sein de chaque cour d'appel un dispositif pluridisciplinaire d'aide aux victimes en urgence, que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de police (ce type de dépenses concerne aussi bien les victimes d'attentat que celles d'accident collectif, de violence conjugale, d'atteinte à l'intégrité physique ou d'un autre acte traumatisant) ;
 
-○ en consolidant le réseau national de référents départementaux « actes de terrorisme », également mobilisables en cas d'accidents collectifs, et en étendant son champ de compétences (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
+- en consolidant le réseau national de référents départementaux « actes de terrorisme », également mobilisables en cas d'accidents collectifs, et en étendant son champ de compétences (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
 
-● développer les dispositifs spécifiques :
+- développer les dispositifs spécifiques :
 
-○ évaluation des besoins particuliers de protection des victimes (EVVI) ;
+- évaluation des besoins particuliers de protection des victimes (EVVI) ;
 
-○ accompagnement des victimes bénéficiant de la téléprotection des personnes en grave danger (TGD) et de celles dont le conjoint violent s'est vu imposer un bracelet anti-rapprochement (BAR) ;
+- accompagnement des victimes bénéficiant de la téléprotection des personnes en grave danger (TGD) et de celles dont le conjoint violent s'est vu imposer un bracelet anti-rapprochement (BAR) ;
 
-○ justice restaurative ;
+- justice restaurative ;
 
-○ unités d'accueil pédiatriques enfants en danger (UAPED) ;
+- unités d'accueil pédiatriques enfants en danger (UAPED) ;
 
-● développer les grandes thématiques d'aide aux victimes (mineurs victimes, personnes vulnérables, victimes de violence routière, etc) ;
+- développer les grandes thématiques d'aide aux victimes (mineurs victimes, personnes vulnérables, victimes de violence routière, etc) ;
 
-● accompagner des victimes étrangères ou résidant à l'étranger pour des faits commis en France ou bien des victimes françaises pour des faits commis à l'étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’acte de terrorisme.
+- accompagner des victimes étrangères ou résidant à l'étranger pour des faits commis en France ou bien des victimes françaises pour des faits commis à l'étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’acte de terrorisme.
 
 ### 2 – Interventions en faveur des associations et fédérations intervenant au niveau national – actions de dimension nationale (2,44 M€)
 
@@ -7937,16 +7937,16 @@ Il s'agira :
 
 - de renouveler pour un an, les conventions d’objectifs conclues par le ministère de la justice avec les fédérations et les associations nationales :
 
-● qui participent à des instances de concertation ou à des groupes de travail chargés de faire des propositions d’amélioration de l'aide aux victimes, dont l’aide aux victimes d’attentat ;
+- qui participent à des instances de concertation ou à des groupes de travail chargés de faire des propositions d’amélioration de l'aide aux victimes, dont l’aide aux victimes d’attentat ;
 
 <!-- p. 210 -->
 <!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-● ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’acte de terrorisme ;
+- ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’acte de terrorisme ;
 
-● ou qui participent à des travaux de réflexion sur la prise en charge des victimes ;
+- ou qui participent à des travaux de réflexion sur la prise en charge des victimes ;
 
-● ou qui interviennent dans des domaines particuliers (ex : violence routière, violences faites aux femmes, enfants témoins de violences conjugales, agressions et crimes sexuels contre des mineurs, discriminations, racisme et antisémitisme, justice restaurative, terrorisme, accidents collectifs, etc.) ;
+- ou qui interviennent dans des domaines particuliers (ex : violence routière, violences faites aux femmes, enfants témoins de violences conjugales, agressions et crimes sexuels contre des mineurs, discriminations, racisme et antisémitisme, justice restaurative, terrorisme, accidents collectifs, etc.) ;
 
 - de mener des actions de modernisation de la politique d’aide aux victimes, y compris dans le domaine de la communication (communication sur les dispositifs existants, sur la justice restaurative, etc.) ;
 

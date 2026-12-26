@@ -179,7 +179,7 @@ Ces mesures ont permis de s’appuyer sur des acteurs et des dispositifs efficie
 
 Ces concours financiers validés doivent permettre la réalisation de projets estimés à plus de 41,6 Md€ au 31 décembre 2022, tous financeurs confondus. Ce sont des dizaines de milliers d’opérations d’investissements qui vont se traduire dans le quotidien des habitants. L’ambition initiale, en termes de volumétrie des opérations, sera réalisée et même dépassée, puisque les investissements validés prévoient déjà de financer :
 
-#### • 114 000 démolitions de logements sociaux ;
+- 114 000 démolitions de logements sociaux ;
 
 - 95 000 reconstructions de logements sociaux ;
 
@@ -4699,7 +4699,7 @@ Bénéficiaires, avantages, obligations
 | Coût estimé pour l’État |
 | › CVAE : • ZFU-TE 2006 : 5 M€ en 2023, 4 M€ en 2024 et 2 M€ en 2025 CFE : • ZFU-TE 2006 : ε en 2023, 2024 et 2025 |
 | Bénéficiaires, avantages, obligations |
-| › • sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ; • dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu’au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
+| › sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ; • dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu’au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | Coût estimé pour l’État |
 | 120 M€ en 2023, 102 M€ en 2024 et 2025 |
 <!-- /tableau -->

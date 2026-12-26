@@ -31,8 +31,6 @@ errata: []
 
 ##### Avril 2024
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -63,8 +61,6 @@ errata: []
   - IV - LA REVUE DE DÉPENSES ET LES ÉCONOMIES STRUCTURELLES — p. 26
   - V - LES CRÉDITS CONSACRÉS AUX JEUNES DE 15 À 25 ANS — p. 27
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 
@@ -192,8 +188,6 @@ Dépenses d'investissement
 Dépenses d'opérations financières
 
 Source : Cour des comptes
-
-•
 
 <!-- p. 11 -->
 

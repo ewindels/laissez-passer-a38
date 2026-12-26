@@ -1409,11 +1409,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 909 917 299 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5731,11 +5727,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 11 618 956 650 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12639,11 +12631,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 451 243 188 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -17756,11 +17744,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 30 902 335 532 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

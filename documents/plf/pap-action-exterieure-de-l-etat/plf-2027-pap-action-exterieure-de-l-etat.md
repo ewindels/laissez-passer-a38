@@ -3314,9 +3314,9 @@ Au cours des quatre dernières années, le réseau des EAF et des centres binati
 
 |  | OUVERTURES | FERMETURES |
 | --- | --- | --- |
-| 2023 | • Irak : début des aménagements de l’ICFA d’Erbil. • Kirghizstan : création de l’IF (arrêté du 1er septembre 2023). |  |
-| 2024 | • Albanie et Kosovo : création des deux IF (arrêté du 26 février 2024). • Canada (hors Québec) : création de l’IF (arrêté du 5 avril 2024). | • Libye : suppression de l’antenne de Benghazi. • Algérie : suppression de l’antenne de Tizi-Ouzou. • Inde : suppression de l’antenne de Jaïpur transformée en Alliance Française. • Dissolution du centre culturel franco-nigérien (CCFN) au Niger. • Japon : suppression de l’antenne de Yokohama pour fusion avec celle de Tokyo et fermeture de l’annexe d’Okinawa de l’antenne de Kyushu. |
-| 2025 | • Arabie Saoudite : création de l’IF (arrêté du 6 mars 2025). • Pologne : création de l’IRECA (convention du 27 juin 2024), adossé à l’IF Pologne à compter de 2025. | • Indonésie : suppression de l’antenne de Dili, et fusion de l’antenne de Thamrin avec celle de Jakarta. |
+| 2023 | - Irak : début des aménagements de l’ICFA d’Erbil.<br>- Kirghizstan : création de l’IF (arrêté du 1er septembre 2023). |  |
+| 2024 | - Albanie et Kosovo : création des deux IF (arrêté du 26 février 2024).<br>- Canada (hors Québec) : création de l’IF (arrêté du 5 avril 2024). | - Libye : suppression de l’antenne de Benghazi.<br>- Algérie : suppression de l’antenne de Tizi-Ouzou.<br>- Inde : suppression de l’antenne de Jaïpur transformée en Alliance Française.<br>- Dissolution du centre culturel franco-nigérien (CCFN) au Niger.<br>- Japon : suppression de l’antenne de Yokohama pour fusion avec celle de Tokyo et fermeture de l’annexe d’Okinawa de l’antenne de Kyushu. |
+| 2025 | - Arabie Saoudite : création de l’IF (arrêté du 6 mars 2025).<br>- Pologne : création de l’IRECA (convention du 27 juin 2024), adossé à l’IF Pologne à compter de 2025. | Indonésie : suppression de l’antenne de Dili, et fusion de l’antenne de Thamrin avec celle de Jakarta. |
 <!-- /tableau -->
 
 <!-- p. 100 -->
@@ -3381,8 +3381,8 @@ Plafond des agents de droit local employés par les EAF :
 |  | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par le réseau des IF/IFRE : |  |  |
-| • sous plafond d’emplois ministériel | 0 | 0 |
-| • hors plafond (agents de droit local) | 3 411 | 3 411 |
+| sous plafond d’emplois ministériel | 0 | 0 |
+| hors plafond (agents de droit local) | 3 411 | 3 411 |
 <!-- /tableau -->
 
 Les emplois rémunérés par les EAF sont tous occupés par des agents de droit local.
@@ -4464,8 +4464,6 @@ Comme en 2026, le budget de fonctionnement de l’AFE intègre l’organisation 
 
 - Indemnités des conseillers des Français de l’étranger : 2,05 M€
 
-•
-
 Les 433 conseillers des Français de l’étranger reçoivent deux indemnités semestrielles fixées par décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire, ainsi qu’une allocation d’assurance annuelle. La dotation reste stable en 2027. Pôle Service public consulaire : 3,28 M€ en AE (+16,6 k€) et 3,30 M€ en CP (+11,7 k€)
 
 - Fonctionnement de l’administration centrale : 328 k€ (=)
@@ -4571,7 +4569,7 @@ Le rythme soutenu des développements informatiques doit être maintenu en 2027 
 
 L’élection législative partielle d’octobre 2025 dans la 5e circonscription et les élections consulaires de mai 2026 ont confirmé l’attachement des Français établis hors de France au vote par internet, plus de 85 % des votants ayant choisi cette modalité de vote. La dotation, en baisse pour 2027, sera prioritairement destinée aux différentes phases d’homologation, de tests, d’audits et de préparation de l’ensemble du dispositif en vue d’éventuelles élections législatives anticipées en 2027. Elle permettra également de maintenir en condition d’utilisation la nouvelle solution de vote par internet développée, qui intègre l’identité numérique certifiée comme modalité d’authentification de l’électeur sur le portail de vote et des outils de vérifiabilité individuelle et universelle, essentiels à la confiance dans cette modalité de vote.
 
-##### • Autres projets informatiques : 16 k€ (+7 k€)
+##### Autres projets informatiques : 16 k€ (+7 k€)
 
 Cette dotation permettra de financer diverses licences informatiques.
 
@@ -4636,15 +4634,15 @@ Cette enveloppe permet de verser des aides mensuelles à environ 3 600 compatrio
 
 Afin de continuer à protéger nos compatriotes en difficultés dans un contexte d’inflation persistante, et de prendre en compte les besoins croissants liés à la perte d’autonomie de nos concitoyens les plus âgés, l’enveloppe des aides sociales pour 2027 sera réhaussée de 160 k€ permettant de maintenir le meilleur niveau d’accompagnement social des Français de l’étranger.
 
-##### • Organismes locaux d’entraide et de solidarité (OLES) : 1,4 M€ (=)
+- Organismes locaux d’entraide et de solidarité (OLES) : 1,4 M€ (=)
 
 Les OLES, associations locales œuvrant au soutien des Français installés à l’étranger, sont des partenaires et des relais essentiels de l’action de l’État en faveur de nos compatriotes les plus démunis à l’étranger. Le plus souvent dirigés par des bénévoles, les OLES jouent un rôle complémentaire de l’action de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des aides sociales directes. Le maintien de la dotation de 1,4 M€ permettra de garantir le versement de subventions à ces associations.
 
-##### • Caisse des Français de l’Étranger : 380 k€ (=)
+##### Caisse des Français de l’Étranger : 380 k€ (=)
 
 La Caisse des Français de l’étranger (CFE) est une caisse de sécurité sociale de droit privé assurant une mission de service public et placée sous la tutelle des ministères en charge du budget et de la santé. La loi de modernisation sociale du 17 janvier 2002 a confié à la CFE l’instauration d’un dispositif d’aide à l’accès à l’assurance maladie destiné à nos compatriotes résidant à l’étranger (hors espace économique européen) dont les ressources sont inférieures à la moitié du plafond fixé par la sécurité sociale. Ce dispositif, dit de la « catégorie aidée », est financé par la CFE sur ses fonds propres et par un concours de l’État, sur les crédits du programme 151, l’assuré acquittant pour sa part une cotisation à un tarif préférentiel (cotisation forfaitaire trimestrielle de 228 €).
 
-##### • Centres médico-sociaux (CMS) : 210 k€ (=)
+##### Centres médico-sociaux (CMS) : 210 k€ (=)
 
 Les CMS sont au nombre de 10 en 2026 : 7 sont soutenus financièrement par le programme 151 et seront dotés de 210 k€ en 2027, soit un budget stable par rapport à 2026. Les 3 autres CMS ont un budget à l’équilibre et n’ont donc pas sollicité de subvention.
 

@@ -257,13 +257,17 @@ Or, selon le PAP 2020, « en 2018, 10,8 % des dossiers d’AME ont été contrô
 
 Intervenue par voie d’amendement en cours de discussion du PLF, en déclinaison de la remise du rapport IGF-IGAS d’octobre 2019, la réforme de l’aide médicale d’Etat au 1er janvier 20209 comprend deux mesures comportant un effet de transfert de périmètre de l’assurance maladie vers l’aide médicale d’Etat :
 
-• l’instauration d’un délai de carence de 3 mois pour les demandeurs d’asile avant de pouvoir accéder à la protection universelle maladie (PUMa) pour la prise en charge de leurs dépenses de santé ; • la réduction à 6 mois, au lieu d’un an, de la durée de maintien des droits à l’assurance maladie pour les assurés dont le titre de séjour a expiré, ce qui conduirait une partie des personnes concernées, restées sur le territoire, à recourir à l’AME.
+- l’instauration d’un délai de carence de 3 mois pour les demandeurs d’asile avant de pouvoir accéder à la protection universelle maladie (PUMa) pour la prise en charge de leurs dépenses de santé ;
+- la réduction à 6 mois, au lieu d’un an, de la durée de maintien des droits à l’assurance maladie pour les assurés dont le titre de séjour a expiré, ce qui conduirait une partie des personnes concernées, restées sur le territoire, à recourir à l’AME.
 
 L’impact de ces mesures a été estimé à + 15 M€ sur l’AME de droit commun et + 30 M€ sur l’AME soins urgents.
 
 En moindres dépenses, la réforme comprend des mesures de régulation et de lutte contre la fraude, dont :
 
-• la condition de justifier de 3 mois d’irrégularité du séjour (à la place d’un séjour de 3 mois et d’une situation irrégulière), ce qui évite le détournement des visas touristiques pour accéder à l’AME immédiatement à leur expiration ; • l’obligation de dépôt physique de la demande de bénéfice de l’AME de droit commun dans un organisme (CPAM, établissement de santé) qui en assure l’instruction ; • l’intensification des contrôles a priori et a posteriori ; • la mise en place d'un accord préalable de la Sécurité sociale pour certains soins programmés non urgents10 pour les bénéficiaires d’une ancienneté de moins de 9 mois.
+- la condition de justifier de 3 mois d’irrégularité du séjour (à la place d’un séjour de 3 mois et d’une situation irrégulière), ce qui évite le détournement des visas touristiques pour accéder à l’AME immédiatement à leur expiration ;
+- l’obligation de dépôt physique de la demande de bénéfice de l’AME de droit commun dans un organisme (CPAM, établissement de santé) qui en assure l’instruction ;
+- l’intensification des contrôles a priori et a posteriori ;
+- la mise en place d'un accord préalable de la Sécurité sociale pour certains soins programmés non urgents10 pour les bénéficiaires d’une ancienneté de moins de 9 mois.
 
 [^9]: 9 Articles 264 et 265 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 10 La liste de ces soins fait l’objet du décret d’application n° 2020-1325 du 30 octobre 2020 relatif à l'aide médicale de l'Etat et aux conditions permettant de bénéficier du droit à la prise en charge des frais de santé pour les assurés qui cessent d'avoir une résidence régulière en France. A titre d’exemples peuvent être cités certains actes de chirurgie oculaire, plastique, les prothèses ou certains actes de kinésithérapie. Le même décret fixe l’entrée en vigueur de cette mesure au 1er janvier 2021.
 

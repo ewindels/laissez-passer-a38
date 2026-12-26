@@ -101,9 +101,7 @@ Elle est également publiée en application de l’article 128 de la loi de fina
 
 Cette annexe comprend trois parties :
 
-- la première partie présente de manière générale l’investissement public en France ainsi que son
-
-cadre de gouvernance, avec une mise en perspective internationale ;
+- la première partie présente de manière générale l’investissement public en France ainsi que son cadre de gouvernance, avec une mise en perspective internationale ;
 
 - la deuxième partie synthétise les résultats de l’inventaire réalisé en 2026 ;
 

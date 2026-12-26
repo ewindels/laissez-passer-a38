@@ -2979,11 +2979,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 582 331 410 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5595,11 +5591,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 4 217 072 847 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7884,11 +7876,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 79 245 919 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7964,7 +7952,7 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (60,3 M€ EN AE ET 51,3 M€ EN CP)
 
-### • SECTEUR PUBLIC HORS IMMOBILIER : 23,2 M€ EN AE ET 22,6 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 23,2 M€ EN AE ET 22,6 M€ EN CP
 
 Ces dépenses correspondent au financement direct de la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et au financement des dépenses indirectes qui sont assimilables à des charges de structure (charges de déplacement du personnel, charges de télécommunication et informatique, etc.). Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, elles ne prennent pas en compte les charges salariales et les frais de gestion des directions interrégionales ou territoriales et de l’administration centrale.
 
@@ -7997,7 +7985,7 @@ Programmées à hauteur de 32,8 M€ de CP, les dépenses relevant du secteur p
 <!-- p. 203 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 203 -->
 
-### • IMMOBILIER - DÉPENSES DE L'OCCUPANT : 34,2 M€ EN AE ET 26,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT : 34,2 M€ EN AE ET 26,1 M€ EN CP
 
 Ces dépenses qui sont liées aux locaux des établissements et services prenant en charge les mineurs confiés par décision judiciaire. Il s’agit de biens spécifiques au regard de la politique immobilière de l’État, hormis les unités éducatives de milieu ouvert (UEMO) considérées comme des immeubles de bureaux qui ont cependant des particularités liées à l’accueil des mineurs sous main de justice et de leurs familles.
 
@@ -8018,7 +8006,7 @@ En ce qui concerne les dépenses de nettoyage et de gardiennage (4,3 M€ en AE
 <!-- p. 204 -->
 <!-- entete-page: 204 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 2,9 M€ EN AE ET 2,6 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 2,9 M€ EN AE ET 2,6 M€ EN CP
 
 Ces dépenses correspondent aux études, diagnostics préalables et frais annexes au lancement d’opérations d’investissement et à des travaux de maintenance lourde connexes aux opérations d’investissement réalisées par les départements immobiliers des directions interrégionales du secrétariat général. Elles correspondent également à des interventions de dépollution, désamiantage, déplombage ou de traitement antiparasitaire nécessaires dans le cadre de certaines opérations.
 
@@ -8026,17 +8014,17 @@ Ces dépenses intègrent également celles liées aux opérations d’entretien 
 
 ### TITRE 5 : DÉPENSES D’INVESTISSEMENT (20,7 M€ EN AE ET 11,2 M€ EN CP)
 
-### • SECTEUR PUBLIC HORS IMMOBILIER : 2,6 M€ EN AE ET 2,1 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 2,6 M€ EN AE ET 2,1 M€ EN CP
 
 Les dépenses sur cette brique budgétaire concernent l’acquisition de véhicules.
 
 Le parc automobile de la PJJ représente près de la moitié du parc du ministère de la justice. Cela s’explique par la nature des missions confiées à la PJJ qui nécessitent des déplacements fréquents (visites à domicile, transport de jeunes, audiences...) mais également par la dispersion des services implantés sur l’ensemble du territoire national. Les véhicules représentent pour l’essentiel des outils « cœur de métier » nécessaires au transport des jeunes.
 
-### • IIMMOBILIER – DÉPENSES DE L’OCCUPANT : 0,08 M€ EN AE ET 0,1 M€ EN CP
+- IIMMOBILIER – DÉPENSES DE L’OCCUPANT : 0,08 M€ EN AE ET 0,1 M€ EN CP
 
 Ces dépenses sont des erreurs d’imputation sur la brique de l’occupant de travaux rattachés à de petites opérations (inférieures à 60 000 €). Ces erreurs d’imputations sont toutefois en nette diminution par rapport à 2019 (0,3  M€ en AE et CP).
 
-### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 18 M€ EN AE ET 9 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 18 M€ EN AE ET 9 M€ EN CP
 
 Les montants d’exécution constatés en 2020, en hausse sensible par rapport à l’exercice précédent, confirment, dans le prolongement des deux années précédentes, la dynamique engagée en vue de l’amélioration du patrimoine de la PJJ avec le passage en phase travaux de nouvelles opérations d’envergure, en particulier la construction du CEF de Bergerac (coût final estimé "CFE" de 4,4 M€), la restructuration de l’UEHC de Bagneux (CFE de 4,4 M€), la démolition et la reconstruction de l’UEHC de Béthune  (CFE de 3,2 M€) ou encore la réhabilitation des locaux de l’UEMO-UEHD de Béthune (CFE de 2,2 M€).
 
@@ -8051,7 +8039,7 @@ Sur les BOP des DIR PJJ, compte tenu des remarques précédentes sur les erreurs
 
 ### TITRE 6 : DÉPENSES D’INTERVENTION (231,4 M€ EN AE ET 234,4 M€ EN CP)
 
-### • SECTEUR ASSOCIATIF HABILITÉ : 223,9 M€ EN AE ET 227,3 M€ EN CP
+- SECTEUR ASSOCIATIF HABILITÉ : 223,9 M€ EN AE ET 227,3 M€ EN CP
 
 L’exécution des dépenses du SAH s'élève en 2020 à 223,9 M€ en AE et 227,3 M€ en CP. Ces dépenses correspondent aux prestations réalisées par les établissements et services du secteur habilité justice à la demande des juges des enfants, des juges d’instruction et des magistrats du parquet. Les établissements et services sont financés par les produits de la tarification couvrant toutes les dépenses correspondant aux mesures mises en place  : personnel, fonctionnement, frais de siège, investissement, provisions et charges financières.
 
@@ -8133,7 +8121,7 @@ En conclusion, en dépit d’un contexte de gestion 2020 hors norme, la mobilisa
 
 La baisse de la consommation constatée en 2020 ne doit ainsi pas masquer la tendance de fond d’augmentation des moyens alloués au SAH, dédiés à la réalisation de ses missions et au développement de la pluralité des prises en charge.
 
-### • SECTEUR PUBLIC - INTERVENTION T6 : 7,2 M€ EN AE ET 6,9 M€ EN CP
+- SECTEUR PUBLIC - INTERVENTION T6 : 7,2 M€ EN AE ET 6,9 M€ EN CP
 
 Les dépenses d’intervention du programme comprennent :
 
@@ -8197,7 +8185,7 @@ Les dépenses imputées sur l'action "Soutien" sont relatives à la fonction sup
 
 Ces dépenses couvrent le fonctionnement des directions interrégionales, des directions territoriales et le budget opérationnel de programme de l’administration centrale.
 
-### • SECTEUR PUBLIC HORS IMMOBILIER : 19,8 M€ EN AE ET 19,2 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 19,8 M€ EN AE ET 19,2 M€ EN CP
 
 Les principales dépenses de fonctionnement du secteur public hors immobilier couvrent :
 
@@ -8220,7 +8208,7 @@ Les principales dépenses de fonctionnement du secteur public hors immobilier co
 
 Des dépenses éducatives pour les jeunes ont été imputées à tort à hauteur de 0,1 M€ sur l'action 3 au lieu de l'action 1 "mise en œuvre des décisions judiciaires".
 
-### • IMMOBILIER - DÉPENSES DE L'OCCUPANT : 13,7 M€ EN AE ET 8,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT : 13,7 M€ EN AE ET 8,1 M€ EN CP
 
 Ces dépenses sont liées aux locaux des directions interrégionales (DIR) et des directions territoriales (DT).
 
@@ -8232,7 +8220,7 @@ Les dépenses de nettoyage et de gardiennage ont également progressé en raison
 
 Les dépenses de gardiennage s’expliquent par la nécessité de protéger certains sites importants de la PJJ en zone urbaine (Marseille Chutes-Lavie, Savigny-sur-Orge, Bures-sur-Yvette) mais également certains biens remis aux services des domaines (non encore vendus et qui restent sous la responsabilité de la DPJJ) lesquels sont fréquemment occupés illégalement.
 
-### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,5 M€ EN AE ET CP
+### IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,5 M€ EN AE ET CP
 
 Elles correspondent à des dépenses d’assistance à maîtrise d’ouvrage et sur les BOP des DIR PJJ à des opérations d’entretien lourd imputées par erreur sur le titre 3.
 
@@ -8241,11 +8229,11 @@ Elles correspondent à des dépenses d’assistance à maîtrise d’ouvrage et 
 
 ### TITRE 5 : DÉPENSES D’INVESTISSEMENT (2,5 M€ EN AE ET 1,7 M€ EN CP)
 
-### • SECTEUR PUBLIC HORS IMMOBILIER : 1,2 M€ EN AE ET CP
+### SECTEUR PUBLIC HORS IMMOBILIER : 1,2 M€ EN AE ET CP
 
 Ces dépenses concernent l'acquisition de véhicules pour un montant de 1,2 M€. Elles sont légèrement supérieures à la prévision initiale de 0,2 M€.
 
-### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 1,3 M€ EN AE ET 0,5 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 1,3 M€ EN AE ET 0,5 M€ EN CP
 
 Ces montants intègrent principalement l’extension de la DIR PJJ Sud à Labège, l’opération d’acquisition en vue de l'extension de la DT de Perpignan ainsi que le relogement de la DT d'Auxerre.
 
@@ -8293,7 +8281,7 @@ Cette action regroupe les dépenses liées à la formation assurée par l'École
 
 ### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (7,5 M€ EN AE ET 8,7 M€ EN CP)
 
-### • SECTEUR PUBLIC HORS IMMOBILIER : 6,1 M€ EN AE ET 5,8 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 6,1 M€ EN AE ET 5,8 M€ EN CP
 
 Le montant des dépenses de fonctionnement sur cette brique est inférieur à la prévision initiale tant en AE (-3,1  M€) qu'en CP (-2,4 M€). L'ENPJJ et les PTF ont été particulièrement touchés dans leur activité par la crise sanitaire qui a fortement impacté le programme de la formation initiale et continue en présentiel.
 
@@ -8303,7 +8291,7 @@ Les charges de fonctionnement courant s'élèvent à 1,8 M€ en CP dont 0,7 M
 
 Il convient d'ajouter à ces dépenses 0,1 M€ pour la réalisation des bilans individuels de compétences et la participation des professionnels de la PJJ au diplôme universitaire "adolescents difficiles".
 
-### • IMMOBILIER - DÉPENSES DE L'OCCUPANT : 1,4 M€ EN AE ET 2,9 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L'OCCUPANT : 1,4 M€ EN AE ET 2,9 M€ EN CP
 
 Ces dépenses sont liées aux locaux de l’École nationale de protection judiciaire de la jeunesse (ENPJJ) et à ceux des pôles territoriaux de formation (PTF).
 
@@ -8313,11 +8301,11 @@ Pour l’École et les PTF les dépenses de nettoyage gardiennage sont restées 
 
 ### TITRE 5 : DÉPENSES D’INVESTISSEMENT (0,6 M€ EN AE ET 0,07 M€ EN CP)
 
-### • SECTEUR PUBLIC HORS IMMOBILIER : 0,04 M€ EN AE ET CP
+### SECTEUR PUBLIC HORS IMMOBILIER : 0,04 M€ EN AE ET CP
 
 Ces dépenses recouvrent l'achat de 4 véhicules légers destinés aux pôles territoriaux de formation. Ces véhicules servent au transport des formateurs chargés de s'assurer du bon déroulement de la formation pratique des stagiaires directeurs et éducateurs.
 
-### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,6 M€ EN AE ET 0,03 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,6 M€ EN AE ET 0,03 M€ EN CP
 
 Ces dépenses correspondent à des travaux d’aménagement du pôle territorial de formation (PTF) de Labège.
 
@@ -9036,11 +9024,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 310 034 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9094,17 +9078,17 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 
 1 – les avocats qui ont reçu, via les caisses des règlements pécuniaires des avocats (CARPA), d’une part,
 
-● une avance exceptionnelle versée à ceux d’entre eux qui ont demandé à bénéficier d’un soutien financier en raison du recul de leur activité dans le cadre de la loi sur l’aide juridique provoqué par la crise sanitaire ;
+- une avance exceptionnelle versée à ceux d’entre eux qui ont demandé à bénéficier d’un soutien financier en raison du recul de leur activité dans le cadre de la loi sur l’aide juridique provoqué par la crise sanitaire ;
 
 et, d’autre part, les rétributions versées pour leurs interventions :
 
-● au titre de l'aide juridictionnelle au sens strict,
+- au titre de l'aide juridictionnelle au sens strict,
 
-● au cours de gardes à vue, de retenues et d'auditions libres,
+- au cours de gardes à vue, de retenues et d'auditions libres,
 
-● en matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
+- en matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
 
-● en matière d’assistance aux détenus ;
+- en matière d’assistance aux détenus ;
 
 <!-- p. 233 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 233 -->
@@ -9208,9 +9192,9 @@ L'augmentation du coût moyen d'une mission observée depuis 2015 résulte des 
 
 - dans une moindre mesure :
 
-● de la revalorisation du nombre d’unités de valeur alloué à certains contentieux, comme les hospitalisations d’office,
+- de la revalorisation du nombre d’unités de valeur alloué à certains contentieux, comme les hospitalisations d’office,
 
-● du resserrement des catégories de barreaux qui servaient à moduler la rétribution des avocats en fonction de leur barreau d'appartenance et qui sont passées de 10 à 3 en 2016, puis de la disparition de ces catégories à partir du 1er janvier 2017.
+- du resserrement des catégories de barreaux qui servaient à moduler la rétribution des avocats en fonction de leur barreau d'appartenance et qui sont passées de 10 à 3 en 2016, puis de la disparition de ces catégories à partir du 1er janvier 2017.
 
 Après une augmentation sensible du nombre de missions rétribuées entre 2018 et 2019 qui tenait, pour une part importante, à la dynamique, d'une part, du contentieux des divorces (après un recul les deux années précédentes marquées par la création du divorce par consentement mutuel sous seing privé) et, d'autre part, aux contentieux impliquant une personne étrangère, l’année 2020 a connu un fort recul du nombre de missions en raison d’une grève des avocats en début d’année et de la diminution de l’activité de l’ensemble des juridictions lors du printemps en raison de la crise sanitaire.
 
@@ -9557,15 +9541,15 @@ Sur les 26 900 000 € d'AE et de CP ouverts en loi de finances initiale pour
 
 - 25 035 000 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribubaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
+- 4 200 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribubaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d'appel ou lors de procès d'assises ;
 
-● 20 835 000 € pour :
+- 20 835 000 € pour :
 
-○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
+- pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
 
-○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes  en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme », en développant dans chaque cour d'appel un dispositif pluridisciplinaire d'aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
+- suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'actes en consolidant le réseau national de référents départementaux « victimes d'acte de terrorisme », en développant dans chaque cour d'appel un dispositif pluridisciplinaire d'aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.) ;
 
-○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
+- continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l'accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), ou encore les mesures de « justice restaurative » ;
 
 - 1 865 000 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national.
 
@@ -9604,27 +9588,27 @@ Le montant versé en 2020 traduit les progressions suivantes par rapport aux ann
 
 La décomposition de dépenses pour les actions menées hors des BAV est la suivante :
 
-● 14 786 971 € (contre 14 665 220 € en 2019, soit une progression de 0,4 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale, y compris lors de procès qualifiés d’hors normes en raison de nombre élevé de parties civiles ou lors de procès se tenant à l’étranger. Parmi ces dépenses,
+- 14 786 971 € (contre 14 665 220 € en 2019, soit une progression de 0,4 %) au titre de l'action généraliste en faveur des victimes d'infraction pénale, y compris lors de procès qualifiés d’hors normes en raison de nombre élevé de parties civiles ou lors de procès se tenant à l’étranger. Parmi ces dépenses,
 
-○ 330 750 € ont été alloués pour garantir la continuité de l’activité des associations en dépit de la crise sanitaire, en appliquant les normes édictées pour protéger le public et le personnel travaillant dans des lieux recevant du public, et en développant la téléconsultation ;
+- 330 750 € ont été alloués pour garantir la continuité de l’activité des associations en dépit de la crise sanitaire, en appliquant les normes édictées pour protéger le public et le personnel travaillant dans des lieux recevant du public, et en développant la téléconsultation ;
 
-○ 215 845 € ont financé des interventions d'associations dans des hôpitaux au sein d’unités de victimologie, de pôles d’accueil médico-judiciaires – dont certains agissent en faveur des victimes de violences conjugales –, et au sein d’unités d'accueil pédiatriques enfants en danger (UAPED) ;
+- 215 845 € ont financé des interventions d'associations dans des hôpitaux au sein d’unités de victimologie, de pôles d’accueil médico-judiciaires – dont certains agissent en faveur des victimes de violences conjugales –, et au sein d’unités d'accueil pédiatriques enfants en danger (UAPED) ;
 
-○ 62 500 € ont été consacrés à la prise en charge des personnes sinistrées à la suite d'événements intervenus en 2020 (intempéries dans les Alpes-Maritimes) ou 2019 (incendie dans l’usine Lubrizol) ;
+- 62 500 € ont été consacrés à la prise en charge des personnes sinistrées à la suite d'événements intervenus en 2020 (intempéries dans les Alpes-Maritimes) ou 2019 (incendie dans l’usine Lubrizol) ;
 
-● 1 241 781 € (contre 1 809 756 € en 2019) au titre de leur action en faveur des victimes d'acte de terrorisme :
+- 1 241 781 € (contre 1 809 756 € en 2019) au titre de leur action en faveur des victimes d'acte de terrorisme :
 
-○ 755 781 € (diminution annuelle de 23,8 %) pour une prise en charge de ces victimes pluridisciplinaire et sur la durée, en particulier au sein des espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris et de Nice ;
+- 755 781 € (diminution annuelle de 23,8 %) pour une prise en charge de ces victimes pluridisciplinaire et sur la durée, en particulier au sein des espaces d’information et d’accompagnement des victimes d'acte de terrorisme de Paris et de Nice ;
 
-○ 486 000 € (dépense stable) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
+- 486 000 € (dépense stable) pour l’animation du réseau des 119 référents « victimes d’acte de terrorisme » appartenant à 112 associations locales d’aide aux victimes ;
 
-●  3 014 093 € (contre 2 403 783 € en 2019) au titre de leur action dans le cadre de dispositifs spécialisés :
+- 3 014 093 € (contre 2 403 783 € en 2019) au titre de leur action dans le cadre de dispositifs spécialisés :
 
-○ 1 453 190 € pour l’accompagnement de bénéficiaires du dispositif EVVI. La progression annuelle de ce type de dépense (38,6 %) témoigne de la volonté gouvernementale de lutter contre les violences conjugales, qui a conduit à rendre systématique une évaluation du danger encouru par les victimes afin de mettre en place rapidement des mesures de protection ;
+- 1 453 190 € pour l’accompagnement de bénéficiaires du dispositif EVVI. La progression annuelle de ce type de dépense (38,6 %) témoigne de la volonté gouvernementale de lutter contre les violences conjugales, qui a conduit à rendre systématique une évaluation du danger encouru par les victimes afin de mettre en place rapidement des mesures de protection ;
 
-○ 1 036 048 € pour le suivi des victimes bénéficiant du dispositif TGD. Ce type de dépense a augmenté de 34,6 % en un an en raison de la croissance du nombre de téléphones déployés (cf. supra) ;
+- 1 036 048 € pour le suivi des victimes bénéficiant du dispositif TGD. Ce type de dépense a augmenté de 34,6 % en un an en raison de la croissance du nombre de téléphones déployés (cf. supra) ;
 
-○ 524 855 € pour les mesures de justice restaurative. Le recul (– 10 %) de ce type de dépenses résulte de la crise sanitaire qui a réduit les possibilités de rencontres entre auteur et victime.
+- 524 855 € pour les mesures de justice restaurative. Le recul (– 10 %) de ce type de dépenses résulte de la crise sanitaire qui a réduit les possibilités de rencontres entre auteur et victime.
 
 ### Soutien des fédérations et associations intervenant au niveau national et des actions de niveau national (2,20 M€ en AE et en CP)
 
@@ -9698,9 +9682,9 @@ Sur les 8 753 682 € en AE et en CP ouverts par la LFI pour 2020, étaient p
 
 - 8 633 682 € en AE et CP pour financer le réseau d'associations locales couvrant le territoire national :
 
-● 3 133 682 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs. Ces crédits incluaient le financement de la troisième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, menée jusqu’en 2020 dans onze tribunaux judiciaires avec une extension à un plus grand nombre de tribunaux prévue en 2021, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale. Les crédits ouverts permettaient également de couvrir les conséquences financières de l’article 3 de la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice qui a introduit la possibilité pour le juge statuant sur l’autorité parentale de proposer une mesure de médiation ou d'enjoindre les parties de rencontrer un médiateur, y compris dans la décision statuant définitivement sur les modalités d'exercice de l'autorité parentale.
+- 3 133 682 € pour les associations locales de médiation familiale subventionnées par les comités locaux des financeurs. Ces crédits incluaient le financement de la troisième année de l'expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, menée jusqu’en 2020 dans onze tribunaux judiciaires avec une extension à un plus grand nombre de tribunaux prévue en 2021, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale. Les crédits ouverts permettaient également de couvrir les conséquences financières de l’article 3 de la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice qui a introduit la possibilité pour le juge statuant sur l’autorité parentale de proposer une mesure de médiation ou d'enjoindre les parties de rencontrer un médiateur, y compris dans la décision statuant définitivement sur les modalités d'exercice de l'autorité parentale.
 
-● 5 500 000 € pour les associations locales d'espaces de rencontre. Les crédits alloués traduisent la volonté gouvernementale de faire face, aux côtés des caisses d'allocations familiales, à la complexité croissante des prises en charge par les espaces de rencontre et à l'allongement progressif des délais d'attente qu'entraîne la saturation de ces structures.
+- 5 500 000 € pour les associations locales d'espaces de rencontre. Les crédits alloués traduisent la volonté gouvernementale de faire face, aux côtés des caisses d'allocations familiales, à la complexité croissante des prises en charge par les espaces de rencontre et à l'allongement progressif des délais d'attente qu'entraîne la saturation de ces structures.
 
 - 120 000 € en AE et CP pour le partenariat avec les fédérations et les associations nationales de médiation familiale ou d’espaces de rencontre.
 
@@ -11486,11 +11470,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 268 451 484 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13367,11 +13347,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 420 736 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -85,17 +85,17 @@ L’annexe Voies et Moyens tome II associée au projet de loi de finances pour 2
 
 La partie « Chiffres-clés » de la présente annexe permet d’obtenir une vision globale du coût des dépenses fiscales et de son évolution depuis le dernier PLF. Elle comporte :
 
-– le montant total des dépenses fiscales, qui détaille l’objectif de dépenses fiscales, également présenté en exposé des motifs de l’article 1er du projet de loi de finances. A titre informatif, une répartition du coût et du nombre de dépenses fiscales par mission et par impôt est aussi présentée ;
+- le montant total des dépenses fiscales, qui détaille l’objectif de dépenses fiscales, également présenté en exposé des motifs de l’article 1er du projet de loi de finances. A titre informatif, une répartition du coût et du nombre de dépenses fiscales par mission et par impôt est aussi présentée ;
 
-– le bilan des nouvelles mesures législatives depuis le précédent projet de loi de finances (PLF) ou proposées dans le présent PLF impactant le coût des dépenses fiscales ;
+- le bilan des nouvelles mesures législatives depuis le précédent projet de loi de finances (PLF) ou proposées dans le présent PLF impactant le coût des dépenses fiscales ;
 
-– les dépenses fiscales les plus coûteuses pour les finances publiques, qui représentent à elles seules plus de la moitié du coût total des dépenses fiscales.
+- les dépenses fiscales les plus coûteuses pour les finances publiques, qui représentent à elles seules plus de la moitié du coût total des dépenses fiscales.
 
 La partie « Évolution depuis le précédent PLF » permet de détailler :
 
-– les créations/suppressions de dépenses fiscales ;
+- les créations/suppressions de dépenses fiscales ;
 
-– les classements/déclassements de dépenses fiscales : les comparaisons du coût ou du nombre total de dépenses fiscales portant sur plusieurs années doivent en effet prendre en compte ces « variations de périmètre ». Dans cette optique, l’annexe de ce document détaille et estime le coût de l’ensemble des dépenses fiscales déclassées.
+- les classements/déclassements de dépenses fiscales : les comparaisons du coût ou du nombre total de dépenses fiscales portant sur plusieurs années doivent en effet prendre en compte ces « variations de périmètre ». Dans cette optique, l’annexe de ce document détaille et estime le coût de l’ensemble des dépenses fiscales déclassées.
 
 La partie « Évolution proposée dans le présent PLF » rend compte des mesures fiscales proposées par le Gouvernement qui sont susceptibles d’impacter l’évolution des dépenses fiscales.
 
@@ -157,21 +157,21 @@ L’impôt est calculé au niveau du foyer fiscal et, dans une logique de redist
 
 Plusieurs mesures à caractère général sont également considérées comme faisant partie intégrante des modalités particulières de calcul de l’impôt, alors même qu’elles ont pour effet d’atténuer la progressivité de l’impôt. Elles ne sont par conséquent pas considérées comme des dépenses fiscales. Il s’agit notamment :
 
-– des mécanismes de décote, intrinsèques au caractère progressif et redistributif de l’impôt, de même que les dispositions accordant un régime particulier en dessous d’un montant minimal de revenu ou d’impôt calculé ;
+- des mécanismes de décote, intrinsèques au caractère progressif et redistributif de l’impôt, de même que les dispositions accordant un régime particulier en dessous d’un montant minimal de revenu ou d’impôt calculé ;
 
-– des dispositions destinées à éviter une double taxation, par exemple, en matière de taxation des revenus distribués par une société soumise à l’impôt sur les sociétés ;
+- des dispositions destinées à éviter une double taxation, par exemple, en matière de taxation des revenus distribués par une société soumise à l’impôt sur les sociétés ;
 
-– des dispositions différant l’imposition dans le temps et permettant un report ou un sursis ;
+- des dispositions différant l’imposition dans le temps et permettant un report ou un sursis ;
 
-– des modalités de taxation des revenus à caractère exceptionnel, dont la nature diffère des autres revenus, en particulier lorsqu’ils résultent de la cession définitive de valeurs mobilières et de biens immobiliers. Soumis à un taux forfaitaire, ces revenus peuvent faire l’objet d’une exonération de principe à caractère général, par exemple lorsqu’il s’agit d’une plus-value réalisée sur la vente d’une résidence principale, ou d’un abattement tenant compte de la durée de détention.
+- des modalités de taxation des revenus à caractère exceptionnel, dont la nature diffère des autres revenus, en particulier lorsqu’ils résultent de la cession définitive de valeurs mobilières et de biens immobiliers. Soumis à un taux forfaitaire, ces revenus peuvent faire l’objet d’une exonération de principe à caractère général, par exemple lorsqu’il s’agit d’une plus-value réalisée sur la vente d’une résidence principale, ou d’un abattement tenant compte de la durée de détention.
 
 #### L’IMPÔT SUR LES SOCIÉTÉS
 
 L’impôt sur les sociétés touche l’ensemble des bénéfices réalisés en France par les sociétés et autres personnes morales, soit :
 
-– au taux normal de 33, 1/3 % ;
+- au taux normal de 33, 1/3 % ;
 
-– au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
+- au taux réduit de 15 % pour une fraction des bénéfices sous réserve de respecter plusieurs conditions dont un plafond de chiffre d’affaires, qui fait partie intégrante de la norme, dans la mesure où elle prend ainsi en compte la capacité contributive particulière et les charges des plus petites entreprises.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2016 Le concept de dépense fiscale Voies et Moyens II 9 -->
@@ -180,13 +180,13 @@ Par ailleurs, les modalités de calcul de l’IS intègrent plusieurs dispositio
 
 Il s’agit essentiellement des mesures à caractère général, traduisant une réalité comptable, aussi bien qu’économique :
 
-– les dispositions visant à éliminer les doubles impositions. Elles font partie du système de référence de l’impôt dans la mesure où leur objet n’est pas incitatif mais purement fiscal et vise à éviter une double imposition des revenus. Elles ne peuvent par conséquent pas être considérées comme une dépense fiscale. Il s’agit principalement du régime « mères-filles » et du régime d’intégration fiscale, de l’abattement de 40 % sur les dividendes versés ;
+- les dispositions visant à éliminer les doubles impositions. Elles font partie du système de référence de l’impôt dans la mesure où leur objet n’est pas incitatif mais purement fiscal et vise à éviter une double imposition des revenus. Elles ne peuvent par conséquent pas être considérées comme une dépense fiscale. Il s’agit principalement du régime « mères-filles » et du régime d’intégration fiscale, de l’abattement de 40 % sur les dividendes versés ;
 
-– les dispositions s’analysant comme des reports d’impositions et non comme des exonérations, qui confèrent certes un avantage aux contribuables et ont un coût pour l’État en termes de trésorerie, mais qui ne conduisent pas à une perte de recettes définitive. C’est le cas par exemple en matière de plus-values issues d’opérations visant la restructuration de l’entreprise ou de son capital, mais également pour la déduction de certaines cotisations versées au titre de l'épargne individuelle et facultative ;
+- les dispositions s’analysant comme des reports d’impositions et non comme des exonérations, qui confèrent certes un avantage aux contribuables et ont un coût pour l’État en termes de trésorerie, mais qui ne conduisent pas à une perte de recettes définitive. C’est le cas par exemple en matière de plus-values issues d’opérations visant la restructuration de l’entreprise ou de son capital, mais également pour la déduction de certaines cotisations versées au titre de l'épargne individuelle et facultative ;
 
-– les dispositifs d’amortissement qui s’inscrivent dans les règles de dépréciation des actifs (par opposition aux mécanismes d’amortissement accélérés qui sont des dépenses fiscales) ;
+- les dispositifs d’amortissement qui s’inscrivent dans les règles de dépréciation des actifs (par opposition aux mécanismes d’amortissement accélérés qui sont des dépenses fiscales) ;
 
-– la déduction des pertes antérieures, par report des déficits, qui permet une égalité de traitement entre les entreprises notamment lorsqu'elles rencontrent une activité cyclique ou supportent d’importantes immobilisations (déduction des charges d'intérêts pendant plusieurs exercices successifs et réalisation d'un gain au moment de la cession des biens).
+- la déduction des pertes antérieures, par report des déficits, qui permet une égalité de traitement entre les entreprises notamment lorsqu'elles rencontrent une activité cyclique ou supportent d’importantes immobilisations (déduction des charges d'intérêts pendant plusieurs exercices successifs et réalisation d'un gain au moment de la cession des biens).
 
 #### L’IMPÔT DE SOLIDARITÉ SUR LA FORTUNE
 
@@ -213,11 +213,11 @@ Ainsi, conformément à l’article 98 de la directive précitée, peuvent être
 
 En France sont définis plusieurs taux :
 
-– le taux normal de 20% ;
+- le taux normal de 20% ;
 
-– les taux réduits de 10%, 5,5 % et de 2,1 % sur certaines catégories de produits ;
+- les taux réduits de 10%, 5,5 % et de 2,1 % sur certaines catégories de produits ;
 
-– des taux spécifiques sont également appliqués dans les départements d’outre-mer et en Corse.
+- des taux spécifiques sont également appliqués dans les départements d’outre-mer et en Corse.
 
 Dès lors que l’application de taux réduit de TVA ne résulte pas d’une obligation communautaire, c’est le caractère incitatif de l’application du taux réduit qui déterminera si la mesure est classée ou non en dépense fiscale.
 
@@ -513,11 +513,11 @@ Les dépenses fiscales créées et supprimées depuis le dernier PLF ont été i
 
 Une mise à jour de la liste des dépenses fiscales est ainsi effectuée chaque année et permet d’identifier certaines mesures qui, jusqu’alors recensées comme des dépenses fiscales, peuvent être considérées comme des modalités de calcul de l’impôt constituant la norme et déclassées de la liste des dépenses fiscales. Le déclassement d’une dépense fiscale existante a principalement trois explications possibles :
 
-– la mesure peut être assimilée au barème de l’impôt ;
+- la mesure peut être assimilée au barème de l’impôt ;
 
-– la mesure peut être dictée par l’application du droit conventionnel ;
+- la mesure peut être dictée par l’application du droit conventionnel ;
 
-– la mesure correspond à des reports d’imposition ou est destinée à éviter certains « frottements fiscaux ».
+- la mesure correspond à des reports d’imposition ou est destinée à éviter certains « frottements fiscaux ».
 
 Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, à la suppression d’une mesure particulière et, d’autre part à la création d’une dépense fiscale.
 

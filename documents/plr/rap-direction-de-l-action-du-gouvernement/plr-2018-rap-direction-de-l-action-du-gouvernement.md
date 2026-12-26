@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -123,7 +129,7 @@ DIRECTION DE L'ACTION DU GOUVERNEMENT
 
 ### Les programmes qui la composent sont les suivants :
 
-### • le programme 129 « Coordination du travail gouvernemental » ; • le programme 308 « Protection des droits et libertés » • le programme 333 « Moyens mutualises des administrations déconcentrées ».
+- le programme 129 « Coordination du travail gouvernemental » ; • le programme 308 « Protection des droits et libertés » • le programme 333 « Moyens mutualises des administrations déconcentrées ».
 
 Depuis la mise en œuvre de la loi organique relative aux lois de finances, le programme 129 « Coordination du travail gouvernemental » fédère les fonctions d’état-major, de stratégie, de prospective et de coordination permettant le soutien du Premier ministre dans sa responsabilité de direction de l’action du Gouvernement.
 
@@ -6237,7 +6243,7 @@ Le programme 333 est donc intégralement consacré à l’administration territo
 
 - l'accompagnement des mutualisations en région que doivent impulser les préfets de région et qui sont facilitées par le regroupement des crédits de soutien sur le programme 333. Le responsable de programme conduit en lien avec les SGAR des actions favorisant de nouveaux champs de mutualisations et d'économies (gestion du parc automobile, outils partagés de gouvernance des mutualisations régionales, par exemple) ;
 
-### • le suivi des projets immobiliers et des initiatives des préfets de région pour engager des regroupements immobiliers, notamment sur des sites en multi-occupation ;
+- le suivi des projets immobiliers et des initiatives des préfets de région pour engager des regroupements immobiliers, notamment sur des sites en multi-occupation ;
 
 - le pilotage et la gestion budgétaires qui, conformément à la charte de déconcentration, donnent une pleine responsabilisation aux préfets de région, responsables de BOP, notamment par des notifications et délégations de crédit dès le début de gestion assurant une meilleure visibilité budgétaire aux services départementaux et régionaux et une plus grande capacité de pilotage aux responsables budgétaires ;
 
@@ -6248,19 +6254,19 @@ Le programme 333 est donc intégralement consacré à l’administration territo
 
 ### L’année 2018 du programme 333 a été marquée par les faits majeurs suivant :
 
-### • la consolidation de l’élargissement du périmètre du programme 333 à l’ensemble des dépenses de fonctionnement courant des directions régionales sous l’autorité des préfets de région mis en place en 2017.
+- la consolidation de l’élargissement du périmètre du programme 333 à l’ensemble des dépenses de fonctionnement courant des directions régionales sous l’autorité des préfets de région mis en place en 2017.
 
-### • la poursuite de l’expérimentation du BOP 333 en Martinique mise en place en 2017, conformément à la réunion inter-services du 27 juin 2018.
+- la poursuite de l’expérimentation du BOP 333 en Martinique mise en place en 2017, conformément à la réunion inter-services du 27 juin 2018.
 
-### • le déploiement de l’harmonisation des subventions accordées au titre de la restauration collective des agents en DDI et DR(D)JSCS à l’ensemble des régions.
+- le déploiement de l’harmonisation des subventions accordées au titre de la restauration collective des agents en DDI et DR(D)JSCS à l’ensemble des régions.
 
 - le financement de quatre projets expérimentaux sur deux régions relatifs à la médecine de prévention. Les régions Auvergne-Rhône-Alpes et Normandie ont mis en place deux projets chacune sur deux territoires. Ces projets sont pilotés par la DGAFP.
 
-### • la poursuite du portage budgétaire des appels à projets du plan d’investissement d’avenir (PIA).
+- la poursuite du portage budgétaire des appels à projets du plan d’investissement d’avenir (PIA).
 
-### • la mise en place d’une collaboration resserrée avec la Direction de l’immobilier de l’État dans le cadre de la gouvernance immobilière.
+- la mise en place d’une collaboration resserrée avec la Direction de l’immobilier de l’État dans le cadre de la gouvernance immobilière.
 
-### • le transfert des crédits du RIE détenus par les ministères et l'amorçage du plan de financement de la remise à niveau des infrastructures RIE dans les DDI.
+- le transfert des crédits du RIE détenus par les ministères et l'amorçage du plan de financement de la remise à niveau des infrastructures RIE dans les DDI.
 
 ### Dans le contexte de transformation que connaissent les services de l’État, la stratégie du programme a été adaptée aux nouveaux enjeux tout en veillant à l'atteinte des deux objectifs visant à apprécier le bon usage des crédits alloués sous l’angle de l’efficience de gestion :
 

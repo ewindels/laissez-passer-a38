@@ -112,7 +112,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 #### L’objectif de la politique transversale de sécurité routière est de réduire le nombre d’accidents et de personnes tuées et blessées sur les routes de France. Au-delà de ces indicateurs, la performance globale de la politique de sécurité routière répond à plusieurs enjeux :
 
-#### • un enjeu humain lié à la souffrance engendrée par la perte ou le handicap d’un proche, sachant que pour une personne tuée sur les routes, on estime à 5 celles qui sont gravement blessées ;
+- un enjeu humain lié à la souffrance engendrée par la perte ou le handicap d’un proche, sachant que pour une personne tuée sur les routes, on estime à 5 celles qui sont gravement blessées ;
 
 - un enjeu social lié à la disparition ou au handicap d’une partie des forces vives de la société, notamment les jeunes, alors que 36 % des tués, 48 % des blessés graves et 51 % des blessés qui gardent des séquelles un an après l’accident ont moins de 35 ans ;
 
@@ -151,7 +151,7 @@ Afin d’éclairer leurs décisions, les pouvoirs publics et le CISR bénéficie
 
 #### Le comité interministériel de sécurité routière (CISR) du 17 juillet 2023 prolonge et amplifie la démarche mise en œuvre par les CISR précédents avec les axes suivants :
 
-#### • éduquer pour mieux partager la route ;
+- éduquer pour mieux partager la route ;
 
 - mieux détecter, évaluer et suivre les inaptitudes à la conduite ;
 
@@ -200,15 +200,15 @@ La réforme engagée en 2019 se prolongera en 2026 pour offrir un meilleur accè
 
 #### Afin d’augmenter l’offre de place d’examens pour réduire le délai de présentation à l’examen pratique du permis de conduire, la Délégation à la sécurité routière a déployé depuis 2024, plusieurs leviers d’action qui se poursuivront en 2026 :
 
-#### • la mise à disposition d’agents de la Poste comme examinateurs du permis de conduire de la catégorie B (recrutement d’une nouvelle cohorte envisagée pour 2026) ;
+- la mise à disposition d’agents de la Poste comme examinateurs du permis de conduire de la catégorie B (recrutement d’une nouvelle cohorte envisagée pour 2026) ;
 
-#### • une offre d’examens supplémentaires assurés volontairement par les inspecteurs du permis de conduire ; • la mobilisation des inspecteurs retraités toujours titulaires de leur qualification professionnelle (30 conventions signées en 2025).
+- une offre d’examens supplémentaires assurés volontairement par les inspecteurs du permis de conduire ; • la mobilisation des inspecteurs retraités toujours titulaires de leur qualification professionnelle (30 conventions signées en 2025).
 
 De surcroît, 53 postes d’inspecteurs du permis de conduire et de la sécurité routière (IPCSR) supplémentaires ont été créés en 2023 et 2024. Afin de combler au mieux les postes vacants, les recrutements par concours en 2025 se sont réalisés à un niveau élevé (103 lauréats) avec l’organisation d’un concours exceptionnel en juin. 10 postes d’IPCSR supplémentaires sont prévus en 2026. LES RÉSULTATS DE L’ACCIDENTALITÉ
 
 #### En 2024, 3 432 personnes ont perdu la vie sur les routes de France métropolitaine et d’outre-mer. Ce bilan est supérieur de 1 % par rapport à 2023, mais inférieur de -1,9 % par rapport à 2019, année de référence sur la décennie 2020-2030.
 
-#### • La France métropolitaine
+#### La France métropolitaine
 
 #### En France métropolitaine, 3 193 personnes sont décédées en 2024, soit 26 tués de plus qu’en 2023 (+0,8 %). Par rapport à 2019 la tendance est à la baisse (-1,6 %).
 
@@ -233,24 +233,24 @@ Ainsi, en 2024, alors qu’on compte en moyenne 48 tués par million d’habitan
 
 - 84 tués par million d’habitants chez les seniors de 85 ans ou plus ;
 
-#### • 74 tués par million d’habitants chez les seniors de 75-84 ans ; • 57 tués par million d’habitants chez les 25-34 ans.
+- 74 tués par million d’habitants chez les seniors de 75-84 ans ; • 57 tués par million d’habitants chez les 25-34 ans.
 
 Les déplacements les plus à risque de blessures permanentes sont ceux réalisés dans un véhicule non protégé par un habitacle :
 
 - les déplacements en modes doux (piétons, cyclistes, EDPm) représentent 22 % de la mortalité, 34 % des blessés graves et 45 % des blessés qui garderont des séquelles un an après l’accident. 456 piétons sont décédés, soit +4 % par rapport à 2023, 224 cyclistes (dont 32 sur un Vélo à Assistance électrique), soit +1 %, et 45 utilisateurs d’engin de déplacement personnel motorisé (EDPm), soit +2 %.
 
-#### • les déplacements en deux-roues motorisé représentent 23 % de la mortalité, 32 % des blessés graves, et 36 % des blessés qui garderont des séquelles. 720 usagers de deux-roues motorisé sont décédés (dont 123 en cyclomoteur, 81 en motocyclette légère et 495 en motocyclette lourde), soit +2 %.
+- les déplacements en deux-roues motorisé représentent 23 % de la mortalité, 32 % des blessés graves, et 36 % des blessés qui garderont des séquelles. 720 usagers de deux-roues motorisé sont décédés (dont 123 en cyclomoteur, 81 en motocyclette légère et 495 en motocyclette lourde), soit +2 %.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### • les déplacements en véhicule de tourisme représentent 48 % de la mortalité, 30 % des blessés graves, et 15 % des blessés qui garderont des séquelles. 1 518 occupants de véhicule de tourisme sont décédés, un résultat stable.
+- les déplacements en véhicule de tourisme représentent 48 % de la mortalité, 30 % des blessés graves, et 15 % des blessés qui garderont des séquelles. 1 518 occupants de véhicule de tourisme sont décédés, un résultat stable.
 
-#### • 120 personnes sont décédées en véhicule utilitaire, 30 en poids lourd, 7 en bus ou car, 31 en quad ou tracteur agricole, 34 en voiturette.
+- 120 personnes sont décédées en véhicule utilitaire, 30 en poids lourd, 7 en bus ou car, 31 en quad ou tracteur agricole, 34 en voiturette.
 
 Parmi les 16 000 blessés graves, 2 000 étaient piétons (stable), 2 600 cyclistes (+1 %), 830 utilisateurs d’EDPm (+5 %), 4 800 occupants de véhicule de tourisme (stable), 5 100 en 2RM (-6 %). 3 161 personnes sont identifiées comme présumées responsables d’accidents mortels (2 019 sont décédées, 414 blessées et 728 indemnes). 48 % sont conducteurs de véhicule de tourisme, 18 % de deux-roues motorisé, 14 % de véhicule utilitaire, poids lourd, bus ou car.
 
-#### • Les outre-mer
+#### Les outre-mer
 
 239 personnes sont décédées sur les routes en outre-mer en 2024 (198 hommes et 41 femmes), un résultat en augmentation de 3 % par rapport à 2023 mais inférieur de -6 % par rapport à 2019. Le nombre de blessés enregistrés par les forces de l’ordre est en hausse de 2 % par rapport à 2023 et 17 % par rapport à 2019. Parmi ces tués, 160 personnes sont décédées dans les départements et régions d’outre-mer (+19 % par rapport à 2023 et -1 % par rapport à 2019) et 79 dans les collectivités d’outre-mer ou en Nouvelle Calédonie (respectivement -18 % et -14 %), alors que les routes ont été bloquées une partie de l’année en Nouvelle Calédonie.
 
@@ -456,11 +456,11 @@ En l’absence de vecteur législatif adapté, l’âge d’accès à ce mode d�
 
 L’apprentissage anticipé de la conduite, accessible dès 15 ans, constitue le mode d’apprentissage le plus vertueux qu’il convient de préserver. Il s’agit de conduire durant un an minimum, sur 3 000 kilomètres, avec un accompagnateur afin d’acquérir de l’expérience. L’AAC présente de très nombreux avantages :
 
-· Une bonne pratique de la conduite dans une multitude de situations et de conditions permet de gagner en confiance pour l’examen et en tant que futur conducteur. · Un taux de réussite à l’examen supérieur : 75 % contre 59 % pour la filière classique. · Un coût de formation réduit.
+- Une bonne pratique de la conduite dans une multitude de situations et de conditions permet de gagner en confiance pour l’examen et en tant que futur conducteur. · Un taux de réussite à l’examen supérieur : 75 % contre 59 % pour la filière classique. · Un coût de formation réduit.
 
-· Un risque d’accident réduit : les jeunes conducteurs issus de la conduite accompagnée ont moins d’accidents que ceux issus de la filière classique. · Une période probatoire réduite de 3 à 2 ans, permettant aux jeunes conducteurs d’obtenir leurs 12 points sur le permis plus rapidement. · Des tarifs préférentiels pour l’assurance de leur véhicule : certains assureurs proposent des tarifs préférentiels pour les jeunes conducteurs ayant suivi la conduite accompagnée, réduisant ainsi la surprime appliquée aux conducteurs novices.
+- Un risque d’accident réduit : les jeunes conducteurs issus de la conduite accompagnée ont moins d’accidents que ceux issus de la filière classique. · Une période probatoire réduite de 3 à 2 ans, permettant aux jeunes conducteurs d’obtenir leurs 12 points sur le permis plus rapidement. · Des tarifs préférentiels pour l’assurance de leur véhicule : certains assureurs proposent des tarifs préférentiels pour les jeunes conducteurs ayant suivi la conduite accompagnée, réduisant ainsi la surprime appliquée aux conducteurs novices.
 
-· L’obtention par équivalence (à l’issue des 20h de conduite) de la catégorie AM du permis de conduire option quadricycle à moteur pour conduire seul une voiturette.
+- L’obtention par équivalence (à l’issue des 20h de conduite) de la catégorie AM du permis de conduire option quadricycle à moteur pour conduire seul une voiturette.
 
 Il apparaît nécessaire de redynamiser les différents modes de conduite accompagnée, en identifiant un vecteur législatif pour permettre la conduite supervisée dès 17 ans (18 ans à date) et en poursuivant les campagnes de communication sur la conduite accompagnée. 3/ Le permis de conduire deux-roues motorisé
 

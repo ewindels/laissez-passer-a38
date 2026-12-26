@@ -174,15 +174,15 @@ Le plan de lutte contre le racisme, l’antisémitisme et les discriminations li
 
 #### Le plan se décline en 23 objectifs stratégiques et 48 objectifs opérationnels répartis en 5 axes prioritaires, qui orientent l’action des ministères sur les prochaines années :
 
-#### • Axe 1 – Affirmer la réalité du racisme et de notre modèle universaliste ;
+- Axe 1 – Affirmer la réalité du racisme et de notre modèle universaliste ;
 
-#### • Axe 2 – Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations ;
+- Axe 2 – Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations ;
 
-#### • Axe 3 – Mieux éduquer et mieux former ;
+- Axe 3 – Mieux éduquer et mieux former ;
 
-#### • Axe 4 – Sanctionner les auteurs ;
+- Axe 4 – Sanctionner les auteurs ;
 
-#### • Axe 5 – Accompagner les victimes.
+- Axe 5 – Accompagner les victimes.
 
 #### Les principaux objectifs du Plan 2023-2027 sont les suivants :
 
@@ -190,22 +190,22 @@ Axe 1 : Affirmer la réalité du racisme et de notre modèle universaliste L’u
 
 #### Ce premier axe est articulé autour de quatre grands objectifs stratégiques :
 
-#### • Conforter le modèle républicain et l’égalité des droits et des chances ;
+- Conforter le modèle républicain et l’égalité des droits et des chances ;
 
-#### • Forger et promouvoir le récit historique ;
+- Forger et promouvoir le récit historique ;
 
-#### • Mobiliser le secteur culturel ;
+- Mobiliser le secteur culturel ;
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### • Mieux investir le sport. Plusieurs mesures phares sont à souligner, notamment :
+- Mieux investir le sport. Plusieurs mesures phares sont à souligner, notamment :
 
-#### • Organiser une visite historique ou mémorielle liée au racisme, l’antisémitisme ou l’antitsiganisme pour chaque élève durant sa scolarité ;
+- Organiser une visite historique ou mémorielle liée au racisme, l’antisémitisme ou l’antitsiganisme pour chaque élève durant sa scolarité ;
 
-#### • Renforcer la connaissance de l’Histoire ;
+- Renforcer la connaissance de l’Histoire ;
 
-#### • Augmenter le nombre de hauts fonctionnaires Diversités et établir un socle commun de leurs missions.
+- Augmenter le nombre de hauts fonctionnaires Diversités et établir un socle commun de leurs missions.
 
 Axe 2 : Mesurer les phénomènes de racisme, d’antisémitisme et les discriminations La lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine exige d’être en capacité de les objectiver et de les quantifier. Les données chiffrées provenant des différents ministères sont des sources importantes qui permettent de mesurer l’évolution des discours et actes à caractère raciste, antisémite ou discriminatoire. Parmi ces données, les principales sont celles issues des statistiques du ministère de l’Intérieur et de celles du ministère de la Justice. S’agissant des discriminations, plusieurs enquêtes de victimation ont été réalisées. Celles-ci permettent de mesurer le ressenti discriminatoire. C’est le cas des baromètres réalisés annuellement par le Défenseur des droits ou encore les enquêtes comme TeO1 et TeO2. En parallèle, le développement de la pratique du testing doit permettre de mieux objectiver les pratiques discriminatoires, notamment en matière d’accès à l’emploi ou d’accès au logement. Pour autant, ces données ne reflètent qu’imparfaitement la réalité et l’ampleur des phénomènes ciblés. Il existe de très nombreux actes qui ne font l’objet d’aucune déclaration ou de plainte. Cette carence est particulièrement forte s’agissant de la haine en ligne. Les instruments actuels sont insuffisants au regard de l’ampleur des paroles de haine diffusées souvent impunément sur les plateformes et réseaux sociaux.
 
@@ -213,19 +213,19 @@ Axe 2 : Mesurer les phénomènes de racisme, d’antisémitisme et les discrimin
 
 #### Ce second axe est articulé autour de trois grands objectifs stratégiques :
 
-#### • Mieux quantifier les phénomènes ;
+- Mieux quantifier les phénomènes ;
 
-#### • Créer de la donnée sur la haine en ligne ;
+- Créer de la donnée sur la haine en ligne ;
 
-#### • Développer la recherche.
+- Développer la recherche.
 
 #### Parmi les mesures phares figurent notamment :
 
-#### • Renforcer les moyens et modalités d’actions de l’Observatoire de la haine en ligne ;
+- Renforcer les moyens et modalités d’actions de l’Observatoire de la haine en ligne ;
 
-#### • Renforcer les données issues des enquêtes de victimation ;
+- Renforcer les données issues des enquêtes de victimation ;
 
-#### • Développer des outils d’analyse et d’évaluation de la diversité dans le cinéma et le spectacle vivant (théâtre, danse, musique) et publier les résultats.
+- Développer des outils d’analyse et d’évaluation de la diversité dans le cinéma et le spectacle vivant (théâtre, danse, musique) et publier les résultats.
 
 <!-- p. 13 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
@@ -234,27 +234,27 @@ Axe 3 – Mieux éduquer et mieux former La formation occupe un rôle essentiel 
 
 #### Ce troisième axe est articulé autour de six grands objectifs stratégiques :
 
-#### • Recenser les outils existants ;
+- Recenser les outils existants ;
 
-#### • Renforcer la formation dans le secteur de l’emploi privé ;
+- Renforcer la formation dans le secteur de l’emploi privé ;
 
-#### • Mieux former les agents du secteur public ;
+- Mieux former les agents du secteur public ;
 
-#### • Renforcer l’éducation et la formation des jeunes ;
+- Renforcer l’éducation et la formation des jeunes ;
 
-#### • Cibler les étudiants ;
+- Cibler les étudiants ;
 
-#### • Éduquer à la citoyenneté en ligne.
+- Éduquer à la citoyenneté en ligne.
 
 #### Parmi les mesures phares figurent notamment
 
-#### • Organiser une journée obligatoire de formation pour tous les enseignants et personnels des établissements scolaires sur les enjeux du racisme, de l’antisémitisme, de l’antitsiganisme et des discriminations ;
+- Organiser une journée obligatoire de formation pour tous les enseignants et personnels des établissements scolaires sur les enjeux du racisme, de l’antisémitisme, de l’antitsiganisme et des discriminations ;
 
-#### • Former 100 % des agents de la Fonction publique à la lutte contre le racisme, l’antisémitisme, et les discriminations à horizon 2026 ;
+- Former 100 % des agents de la Fonction publique à la lutte contre le racisme, l’antisémitisme, et les discriminations à horizon 2026 ;
 
-#### • Désignation d’une personne référente « racisme, antisémitisme » parmi les enseignants, chercheurs, enseignants-chercheurs ou autres personnels de chaque établissement de l’enseignement supérieur ;
+- Désignation d’une personne référente « racisme, antisémitisme » parmi les enseignants, chercheurs, enseignants-chercheurs ou autres personnels de chaque établissement de l’enseignement supérieur ;
 
-#### • Renforcer la formation des responsables du recrutement en entreprises ;
+- Renforcer la formation des responsables du recrutement en entreprises ;
 
 - Intégrer des contenus de lutte contre le racisme, l’antisémitisme, l’antitsiganisme dans les formations des encadrants du sport. Axe 4 : Sanctionner les auteurs
 
@@ -267,46 +267,46 @@ Il existe aujourd’hui un décalage manifeste entre l’ampleur du racisme, de 
 
 #### Ce quatrième axe s’articule autour de cinq grands objectifs stratégiques :
 
-#### • Lutter contre le non-recours ;
+- Lutter contre le non-recours ;
 
-#### • Renforcer l’efficacité de la réponse pénale ;
+- Renforcer l’efficacité de la réponse pénale ;
 
-#### • Améliorer la réparation civile ;
+- Améliorer la réparation civile ;
 
-#### • Renforcer la protection dans le monde du travail ;
+- Renforcer la protection dans le monde du travail ;
 
-#### • Déployer des mesures de réparation et responsabilisation. Parmi les mesures phares figurent notamment :
+- Déployer des mesures de réparation et responsabilisation. Parmi les mesures phares figurent notamment :
 
-#### • Permettre l’émission de mandat d’arrêt en cas d’infractions graves à caractère raciste ou antisémite ;
+- Permettre l’émission de mandat d’arrêt en cas d’infractions graves à caractère raciste ou antisémite ;
 
-#### • Systématiser les testings sur les discriminations à l’embauche et dans le monde du travail pour mieux les identifier et ainsi mieux les combattre ;
+- Systématiser les testings sur les discriminations à l’embauche et dans le monde du travail pour mieux les identifier et ainsi mieux les combattre ;
 
-#### • Créer une amende dissuasive susceptible d’abonder un fonds dédié pour la réparation des victimes au civil.
+- Créer une amende dissuasive susceptible d’abonder un fonds dédié pour la réparation des victimes au civil.
 
 #### Axe 5 – Accompagner les victimes
 
 Le faible nombre de sanctions procède, pour une part importante, du non-recours des victimes. S’engager dans une démarche de recours est souvent difficile. Cette démarche peut être douloureuse. La victime peut également méconnaître les démarches à effectuer, les personnes vers qui se tourner, ou manquer d’éléments de preuve pour appuyer sa réclamation. De nombreuses enquêtes le démontrent : beaucoup de victimes se résignent et se refusent à agir face à une parole ou un acte raciste, antisémite ou discriminatoire. Renforcer l’accompagnement des victimes et améliorer la prise en charge de leur plainte est donc une nécessité pour lutter contre le renoncement, synonyme d’injustice et d’impunité. Ce cinquième axe s’articule autour cinq grands objectifs stratégiques :
 
-#### • Être au service des victimes ;
+- Être au service des victimes ;
 
-#### • Soutenir l’engagement des entreprises ;
+- Soutenir l’engagement des entreprises ;
 
-#### • Accompagner les salariés ;
+- Accompagner les salariés ;
 
-#### • Mieux lutter contre la haine en ligne ;
+- Mieux lutter contre la haine en ligne ;
 
-#### • Encourager les stratégies locales et accompagner les collectivités.
+- Encourager les stratégies locales et accompagner les collectivités.
 
 #### Parmi les mesures phrases figurent notamment :
 
-#### • Mieux protéger et mieux accompagner les salariés et les entreprises face aux situations de racisme, d’antisémitisme et de discriminations ;
+- Mieux protéger et mieux accompagner les salariés et les entreprises face aux situations de racisme, d’antisémitisme et de discriminations ;
 
 <!-- p. 15 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
-#### • Améliorer le recueil et le traitement des plaintes par les forces de l’ordre ;
+- Améliorer le recueil et le traitement des plaintes par les forces de l’ordre ;
 
-#### • Responsabiliser et accompagner les territoires sous le pilotage des préfets et procureurs de la République.
+- Responsabiliser et accompagner les territoires sous le pilotage des préfets et procureurs de la République.
 
 L’ensemble de ces mesures est appelé à être décliné jusque 2026 par l’ensemble des ministères pilotes. Ce DPT permet de valoriser et de rendre visible plus largement l’ensemble des actions et programmes menés au sein des différents ministères dans la lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine.
 

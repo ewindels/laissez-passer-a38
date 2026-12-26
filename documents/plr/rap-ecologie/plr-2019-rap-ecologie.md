@@ -1967,11 +1967,11 @@ La liaison L2 est une voie rapide urbaine reliant les autoroutes A7 au Nord et A
 
 La rocade L2 doit notamment répondre aux besoins suivants :
 
-· reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
+- reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
 
-· améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
+- améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
 
-· permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
+- permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
@@ -2002,11 +2002,11 @@ c) Les coûts de fonctionnement, financés par l’État seul : ces coûts sont
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants :
 
-· entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2  afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
+- entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
 
-· respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
+- respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
 
-· faciliter l’exercice des missions de service public par l’exploitant.
+- faciliter l’exercice des missions de service public par l’exploitant.
 
 <!-- p. 57 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 57 -->
@@ -2040,11 +2040,11 @@ Par un jugement du 6 novembre 2014, le tribunal administratif de Cergy-Pontoise 
 
 Outre le programme fonctionnel, et en cohérence avec la procédure « haute qualité environnementale » retenue, les objectifs principaux de performance assignés au partenaire privé retenus dans le cadre du projet sont les suivants :
 
-· gestion de l’énergie : les bâtiments sont éligibles au label BBC (bâtiment basse consommation) ;
+- gestion de l’énergie : les bâtiments sont éligibles au label BBC (bâtiment basse consommation) ;
 
-· entretien et maintenance des ouvrages et équipements afin d’assurer un niveau de service constant, notamment en matière environnementale ;
+- entretien et maintenance des ouvrages et équipements afin d’assurer un niveau de service constant, notamment en matière environnementale ;
 
-· pérennité des ouvrages afin d’assurer à l’État un investissement durable.
+- pérennité des ouvrages afin d’assurer à l’État un investissement durable.
 
 L’atteinte des performances par le futur titulaire s’apprécie par rapport au nombre d’anomalies recensées au regard des exigences détaillées fixées contractuellement pour chacun des différents thèmes.
 
@@ -2096,11 +2096,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 2 920 346 559 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2338,9 +2334,7 @@ Les principales opérations financées en 2019 dans le cadre du programme d’am
 
 - Aménagements sur routes à fortes pentes (1,35 M€) ;
 
-- Lutte contre les prises à contresens par le renforcement de la signalisation au niveau
-
-des échangeurs et des aires de repos et de service (0,4 M€) ;
+- Lutte contre les prises à contresens par le renforcement de la signalisation au niveau des échangeurs et des aires de repos et de service (0,4 M€) ;
 
 - Lutte contre l’hypovigilance, en particulier par l’installation de barrettes sonores en rive(0,3 M€)
 
@@ -2356,40 +2350,26 @@ Les principales actions financées en 2019 dans le cadre du programme d'actions 
 
 - (1 M€)
 
-- Achèvement et mise en service de la voie réservée aux bus sur l’A51-A516 à l’entrée
-
-sud d’Aix-en-Provence (0,1 M€)
+- Achèvement et mise en service de la voie réservée aux bus sur l’A51-A516 à l’entrée sud d’Aix-en-Provence (0,1 M€)
 
 <!-- p. 65 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 65 -->
 
-- Travaux d’extension de la régulation dynamique des vitesses sur l’A25 au droit de la
+- Travaux d’extension de la régulation dynamique des vitesses sur l’A25 au droit de la métropole lilloise (1,25M€)
 
-métropole lilloise (1,25M€)
-
-- Travaux de mise en place d’équipements de comptage pour l’information sur la
-
-disponibilité de places de stationnement poids-lourds au droit de la métropole de
+- Travaux de mise en place d’équipements de comptage pour l’information sur la disponibilité de places de stationnement poids-lourds au droit de la métropole de
 
 Bordeaux (0,2 M€)
 
-- Poursuite des travaux pour améliorer l'exploitation et la surveillance des réseaux
+- Poursuite des travaux pour améliorer l'exploitation et la surveillance des réseaux routiers, notamment sur la rocade de Nantes (0,60 M€) et au droit de l’agglomération brestoise (0,57 M€)
 
-routiers, notamment sur la rocade de Nantes (0,60 M€) et au droit de l’agglomération brestoise (0,57 M€)
+- Travaux d’aménagement d’une voie d’entrecroisement sur le pont de Cheviré à Nantes (0,33 M€)
 
-- Travaux d’aménagement d’une voie d’entrecroisement sur le pont de Cheviré à Nantes
-
-(0,33 M€)
-
-- Études pour l’élaboration de schémas directeurs d’agglomération et de la gestion du
-
-trafic à Aix-Marseille, Bordeaux, Nantes, Rennes et Toulouse (1,1 M€)
+- Études pour l’élaboration de schémas directeurs d’agglomération et de la gestion du trafic à Aix-Marseille, Bordeaux, Nantes, Rennes et Toulouse (1,1 M€)
 
 - Evolution des systèmes d’aide à la gestion du trafic des DIR (2,5 M€)
 
-- Poursuite de la modernisation du système d’information et d’exploitation francilien et
-
-travaux de remplacement de caméras – SIRIUS (13,8 M€)
+- Poursuite de la modernisation du système d’information et d’exploitation francilien et travaux de remplacement de caméras – SIRIUS (13,8 M€)
 
 - Rénovation de stations de comptage temps différé – macro-sectionnement (1 M€)
 
@@ -5024,11 +5004,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 9 415 908 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6670,11 +6646,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 54 173 370 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10811,11 +10783,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 7 842 154 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13582,11 +13550,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 143 259 040 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16349,11 +16313,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 88 336 380 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16818,17 +16778,17 @@ Conformément aux articles L. 221-3 et R. 221-9 à R. 221-14 du Code de l’envi
 
 Les missions confiées par l’État aux AASQA sont fixées par l’arrêté du 19 avril 2017 relatif au dispositif national de surveillance de la qualité de l’air ambiant. Ces missions consistent notamment à :
 
-·  surveiller et évaluer la qualité de l’air ambiant pour les polluants réglementés ;
+- surveiller et évaluer la qualité de l’air ambiant pour les polluants réglementés ;
 
-·  prévoir la qualité de l’air pour certains polluants ;
+- prévoir la qualité de l’air pour certains polluants ;
 
-·  informer quotidiennement les préfets sur la qualité de l’air observée et prévisible, en cas d’épisode de pollution atmosphérique ;
+- informer quotidiennement les préfets sur la qualité de l’air observée et prévisible, en cas d’épisode de pollution atmosphérique ;
 
-·  informer quotidiennement le public sur la qualité de l’air observée et prévisible, relayer, le cas échéant sur délégation du préfet, les informations et recommandations préfectorales relatives aux épisodes de pollution ;
+- informer quotidiennement le public sur la qualité de l’air observée et prévisible, relayer, le cas échéant sur délégation du préfet, les informations et recommandations préfectorales relatives aux épisodes de pollution ;
 
-·  réaliser un inventaire régional spatialisé des émissions primaires des polluants atmosphériques ;
+- réaliser un inventaire régional spatialisé des émissions primaires des polluants atmosphériques ;
 
-·  pour les régions concernées, évaluer l’impact sur la qualité de l’air ambiant des réductions d’émissions de polluants atmosphériques générées par les plans de protection de l’atmosphère lors de leur élaboration, évaluation ou révision.
+- pour les régions concernées, évaluer l’impact sur la qualité de l’air ambiant des réductions d’émissions de polluants atmosphériques générées par les plans de protection de l’atmosphère lors de leur élaboration, évaluation ou révision.
 
 b) Laboratoire central de surveillance de la qualité de l’air (LCSQA) (426 735 € en AE et en CP)
 
@@ -18052,11 +18012,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 585 856 454 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -19900,11 +19856,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 650 128 392 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

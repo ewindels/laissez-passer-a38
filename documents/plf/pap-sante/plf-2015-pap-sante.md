@@ -332,9 +332,7 @@ La démarche de performance du projet de loi de finances pour 2015 constitue une
 
 Dans cette perspective et conformément aux recommandations de la Cour des Comptes, une première étape de rationalisation a été engagée en 2015, portant notamment sur :
 
-- le recentrage sur deux objectifs, qui constituent les deux volets des interventions financées par le programme
-
-(Améliorer l'état de santé de la population et réduire les inégalités territoriales  et sociales de santé et Prévenir et maîtriser les risques sanitaires) ;
+- le recentrage sur deux objectifs, qui constituent les deux volets des interventions financées par le programme (Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé et Prévenir et maîtriser les risques sanitaires) ;
 
 - le passage de 14 indicateurs à 9, avec rétablissement de l'indicateur relatif au tabagisme, à la demande de Cour des comptes et l'actualisation de l'indicateur relatif aux urgences sanitaires par l'introduction d'un indicateur d'efficience sur le délai de traitement des déclarations d'urgence. OBJECTIF n° 1 : Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
@@ -1327,9 +1325,7 @@ Autres maladies chroniques : 1,9M€ en AE et en CP Ces crédits seront consacr�
 
 - des acteurs de la plate-forme maladies rares et Orphanet pour la diffusion d’informations relatives aux maladies rares ;
 
-- des associations têtes de réseau national contribuant au développement d’outils d’information du public et
-
-des professionnels sur les dispositifs réglementaires concernant les soins palliatifs et la fin de vie, ainsi qu’aux actions en matière de lutte contre la douleur chronique des associations têtes de réseau national contribuant à la promotion de la prévention des maladies chroniques ainsi qu’à l’accompagnement des personnes atteintes de maladies chroniques et leurs proches, plus particulièrement les actions favorisant l’accès des populations précaires aux programmes et actions d’éducation thérapeutique du patient. ACTION n° 15 Prévention des risques liés à l’environnement, au travail et à l’alimentation
+- des associations têtes de réseau national contribuant au développement d’outils d’information du public et des professionnels sur les dispositifs réglementaires concernant les soins palliatifs et la fin de vie, ainsi qu’aux actions en matière de lutte contre la douleur chronique des associations têtes de réseau national contribuant à la promotion de la prévention des maladies chroniques ainsi qu’à l’accompagnement des personnes atteintes de maladies chroniques et leurs proches, plus particulièrement les actions favorisant l’accès des populations précaires aux programmes et actions d’éducation thérapeutique du patient. ACTION n° 15 Prévention des risques liés à l’environnement, au travail et à l’alimentation
 
 <!-- tableau id=p050-t672 pages=50 -->
 3,5 %

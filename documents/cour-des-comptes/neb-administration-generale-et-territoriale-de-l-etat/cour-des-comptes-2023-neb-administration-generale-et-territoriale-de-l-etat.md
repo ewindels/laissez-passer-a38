@@ -31,8 +31,6 @@ errata: []
 
 ##### Avril 2024
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -80,8 +78,6 @@ errata: []
 II - LE CNAPS ..................................................................................................................................................... 66 III - L’ANTS ET LES TAXES AFFECTÉES DE LA MISSION .................................................................... 68
 
 ANNEXES ............................................................................................................................................................ 71
-
-•
 
 <!-- p. 5 -->
 
@@ -255,8 +251,6 @@ P.232 P.216 P.354 Total mission
 
 Source : Cour des comptes
 
-•
-
 <!-- p. 15 -->
 
 # Chapitre I
@@ -373,9 +367,7 @@ Concernant les crédits de hors titre 2, les responsables de programmes (RPROG) 
 
 - dépenses de contentieux, avec des points d’attention sur le programme 216 concernant les postes de dépenses « refus de concours de la force publique » suite à la programmation d’un décret de transfert de 10 M€ depuis les crédits du ministère chargé du logement10, et « attroupements » compte tenu des risques liés aux éventuelles condamnations de l’État dans l’un des six contentieux engagés par les sociétés autoroutières (suite au mouvement des gilets jaunes) ;
 
-- transfert à l’agence des communications mobiles opérationnelles de sécurité et de secours
-
-(ACMOSS), créée par le décret n° 2023-225 du 30 mars 2023 pour mettre en œuvre et opérer le réseau radio du futur (RRF), des crédits afférents à ce projet (ce qui a fait l’objet d’un accompagnement spécifique du département du contrôle budgétaire du CBCM).
+- transfert à l’agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS), créée par le décret n° 2023-225 du 30 mars 2023 pour mettre en œuvre et opérer le réseau radio du futur (RRF), des crédits afférents à ce projet (ce qui a fait l’objet d’un accompagnement spécifique du département du contrôle budgétaire du CBCM).
 
 Le programme 232 a quant à lui recueilli un avis favorable du CBCM concernant les crédits de hors titre 2 compte-tenu de la soutenabilité de la programmation.
 
@@ -600,9 +592,7 @@ Si le programme 354 a un taux d’exécution de consommation d’AE plus élevé
 
 - des estimations erronées sur le besoin en AE pluriannuelles pour les loyers (-43 M€) ;
 
-- des diminutions d'engagement sur l'entretien courant et les contrats de maintenance
-
-(- 17,4 M€) ;
+- des diminutions d'engagement sur l'entretien courant et les contrats de maintenance (- 17,4 M€) ;
 
 - des décisions locales de réaliser des économies sur l'immobilier du propriétaire (- 22 M€) ;
 
@@ -910,9 +900,7 @@ En ce qui concerne les mises à disposition, les emplois rémunérés sur le pro
 
 S’agissant de la masse salariale du programme 354, celle-ci s’est exécutée à 1 449,7 M€ HCAS en 2023. Les dépenses sont marquées par des facteurs d’évolution qui ne sont pas forcément liés au programme et notamment :
 
-- des mesures catégorielles à hauteur de 13 M€ dont la réforme de la haute fonction publique
-
-(11,6 M€) et les mesures de bas de grilles pour les agents de catégorie B (1,4 M€) ;
+- des mesures catégorielles à hauteur de 13 M€ dont la réforme de la haute fonction publique (11,6 M€) et les mesures de bas de grilles pour les agents de catégorie B (1,4 M€) ;
 
 - des mesures générales de 31,9 M€ comprenant le rebasage de la garantie individuelle de pouvoir d’achat (GIPA, 2,5 M€), l’extension en année pleine de la revalorisation du point d’indice de 3,5 % en 2022 (17,8 M€) et l’augmentation en 2023 du point d’indice (7,9 M€) ainsi que les mesures bas salaires (3,7 M€) ;
 
@@ -1670,8 +1658,6 @@ Les dépenses du projet « identité numérique régalienne » dans son ensemble
 
 Le niveau de trésorerie au 31 décembre 2023 est de 90,1M €, en baisse par rapport à 2022 (113,24 M€) ; il représente 99 jours de dépenses. Au regard du montant élevé de la trésorerie, la nécessité d’attribuer par anticipation une SCSP de 15 M€ en fin de gestion 2023 pouvait interroger (un seuil de 50 M€ de trésorerie apparaissant suffisant pour assurer la gestion quotidienne de l’agence).
 
-•
-
 <!-- p. 71 -->
 
 ## Annexes
@@ -1742,8 +1728,6 @@ ANNEXES
 | --- | --- | --- | --- |
 | 4 | (RPROG 354 – Administration territoriale de l’Etat) : Retracer les moyens extrabudgétaires portés par le budget spécial de la préfecture de police (Ville de Paris) relevant des actions du programme 354-Administration territoriale de l’Etat. | La rebudgétisation des dépenses de la préfecture de police fait partie des chantiers sur lesquels une discussion ne pourrait être lancée qu'à l'issue des Jeux olympiques et paralympiques 2024. | Non mise en œuvre |
 <!-- /tableau -->
-
-•
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->

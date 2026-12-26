@@ -4215,9 +4215,7 @@ Le calendrier général prévoit le démarrage du système d’information sur s
 
 - le choix du PGI et des outils associés a été réalisé en 2006 et le marché éditeur a été notifié en mars au titulaire retenu après appel d’offre, SAP ;
 
-- le choix des intégrateurs a été opéré en avril 2007 et le marché d’intégration, qui se décline en quatre lots
-
-(Système cœur Chorus, Infocentre, Système d’échange et Architecture technique), porte sur la construction de la solution Chorus, l’expérimentation dans le cadre de « pilotes », la maintenance sur la durée du marché « Construction, pilotes et maintenance (CPM) » ;
+- le choix des intégrateurs a été opéré en avril 2007 et le marché d’intégration, qui se décline en quatre lots (Système cœur Chorus, Infocentre, Système d’échange et Architecture technique), porte sur la construction de la solution Chorus, l’expérimentation dans le cadre de « pilotes », la maintenance sur la durée du marché « Construction, pilotes et maintenance (CPM) » ;
 
 - le choix des prestataires chargés du déploiement de Chorus sur l’ensemble du territoire national à partir d’un accord cadre notifié le 31 octobre 2008 qui a pour objet l’accompagnement et l’assistance au déploiement et à la conduite du changement permettant la mise en œuvre de l’application Chorus auprès des utilisateurs ministériels. Cet accord-cadre est composé de quatre lots couvrant l’ensemble des prestations de déploiement de la solution Chorus (Déploiement interministériel, Assistance opérationnelle au déploiement, Raccordement technique, Formation et assistance au démarrage).
 
@@ -5134,9 +5132,7 @@ Les engagements nouveaux en 2010 sont estimés à 28 134 687 € pour la solutio
 
 - hébergement de Chorus (1 660 743 €) ;
 
-- intégration des développements et accompagnement à la mise en production de nouvelles versions V5 et V6
-
-(3 600 000 €), nécessaires pour sécuriser le déploiement de Chorus. Les crédits de paiement demandés en 2010 pour couvrir la tranche annuelle de ces engagements nouveaux sont estimés à 14 155 201 € qui se répartissent de la manière suivante :
+- intégration des développements et accompagnement à la mise en production de nouvelles versions V5 et V6 (3 600 000 €), nécessaires pour sécuriser le déploiement de Chorus. Les crédits de paiement demandés en 2010 pour couvrir la tranche annuelle de ces engagements nouveaux sont estimés à 14 155 201 € qui se répartissent de la manière suivante :
 
 - 2 767 233 € pour la maintenance annuelle et le support du PGI SAP et des outils associés, - 3 185 658 € pour l’architecture technique, - 5 873 550 € pour les évolutions, - 788 760 € pour l’hébergement, - 1 540 000 € pour l’intégration et l’accompagnement à la mise en production de nouvelles versions, Les besoins 2010 en crédits de paiement sur engagements antérieurs sont estimés à 128 947 290 € déclinés comme suit :
 
@@ -9437,9 +9433,7 @@ Les crédits d’investissement dédiés à l’action n° 06 comportent des cr�
 
 b) du financement des investissements informatiques : 5,8 millions d’euros en AE et 6,12 millions d’euros en CP (y compris le SIRH susmentionné). Ces crédits seront consacrés notamment au développement :
 
-- de la migration de la téléphonie classique vers la téléphonie internet pour un montant de 0,58 millions d’euros
-
-(AE=CP) ;
+- de la migration de la téléphonie classique vers la téléphonie internet pour un montant de 0,58 millions d’euros (AE=CP) ;
 
 - de l’informatique décisionnelle pour un montant de 1,05 million d’euros (AE=CP) ;
 

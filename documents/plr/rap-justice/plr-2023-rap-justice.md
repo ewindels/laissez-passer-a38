@@ -2495,11 +2495,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 2 034 973 325 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5220,11 +5216,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 6 574 195 576 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6965,7 +6957,7 @@ S’agissant des dépenses de personnel, les crédits de masse salariale sont r�
 
 ##### COÛTS DU PLACEMENT ÉDUCATIF PAR TYPE DE STRUCTURE DU SECTEUR PUBLIC
 
-##### • CENTRES ÉDUCATIFS FERMÉS (CEF)
+##### CENTRES ÉDUCATIFS FERMÉS (CEF)
 
 En 2023, la DPJJ dispose de 18 CEF relevant du secteur public. Pour chacun d’entre eux, 26,5 ETP sont affectés dont 1 directeur, 2 responsables d’unité éducative, 1 adjoint administratif, 16 éducateurs, 1 psychologue, 4 adjoints techniques et 1,5 personnels de santé. En 2023, les dépenses de titre 2 s’élèvent à 33,8 M€ soit 86,2 % du coût budgétaire total. Les dépenses du hors titre 2 s’élèvent à 5,4 M€ dont 23 % au titre des dépenses éducatives. L’exécution budgétaire d’un CEF au titre de l’année 2023 s’élève à 1,9 M€ en T2 et 0,3 M€ en HT2, soit au total 2,2 M€ en moyenne.
 
@@ -6973,7 +6965,7 @@ En 2023, la DPJJ dispose de 18 CEF relevant du secteur public. Pour chacun d’e
 
 ##### Exécution 2023 / CEF
 
-##### • CENTRES ÉDUCATIFS RENFORCÉS (CER)
+##### CENTRES ÉDUCATIFS RENFORCÉS (CER)
 
 Ils sont gréés à hauteur de 11 ETP dont 1 responsable d’unité éducative, 1 adjoint administratif, et 9 éducateurs affectés à chacun des 4 CER. En 2023 les dépenses sur le titre 2 s’élèvent à 3,4 M€ soit 86 % du coût budgétaire total. Les dépenses hors titre 2 s’élèvent à 0,6 M€ dont 16 % au titre des dépenses éducatives.
 
@@ -6986,7 +6978,7 @@ L’exécution budgétaire d’un CER au titre de l’année 2023 s’élève à
 
 ##### Exécution 2023 /CER
 
-##### • UNITÉS ÉDUCATIVES D’HÉBERGEMENT COLLECTIF (UEHC)
+##### UNITÉS ÉDUCATIVES D’HÉBERGEMENT COLLECTIF (UEHC)
 
 20 ETP dont 1 responsable d’unité éducative, 1 adjoint administratif, 14 éducateurs, 1 psychologue, 3 adjoints techniques sont affectés à chacune des 66 UEHC. En 2023, les dépenses de titre 2 s’élèvent à 120,8 M€ soit 86 % du coût budgétaire total. L’écart constaté avec les prévisions de charges s’explique notamment par la revalorisation du point d’indice qui n’avait pas été pris en compte dans le PAP 2023. Les dépenses de hors titre 2 s’élèvent à 19,3 M€ dont 27 % au titre des dépenses éducatives.
 
@@ -7495,11 +7487,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 80 686 918 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7574,7 +7562,7 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT : (71,7 M€ EN AE ET 65 M€ EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 33,4 M€ EN AE ET 30 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 33,4 M€ EN AE ET 30 M€ EN CP
 
 Ces dépenses correspondent aux coûts directement imputables à la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et aux coûts induits par les structures de prise en charge (frais liés aux déplacements du personnel, frais de télécommunication et d’informatique, etc.) Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, sont exclues de ces dépenses les charges de masse salariale et les frais de gestion des directions interrégionales et territoriales ainsi que ceux de l’administration centrale.
 
@@ -7597,7 +7585,7 @@ Les dépenses indirectes indispensables à la prise en charge des jeunes. Elles 
 
 - les dépenses d’entretien du parc informatique et téléphonique représentent 3,4 M€ en AE et 1,8 M€ en CP.
 
-##### • CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 34,5 M€ EN AE ET 31,5 M€ EN CP
+- CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 34,5 M€ EN AE ET 31,5 M€ EN CP
 
 Ces dépenses sont liées aux locaux des établissements et services prenant en charge les mineurs confiés à la PJJ par décision judiciaire. Il s’agit de biens spécifiques au regard de la politique immobilière de l’État, hormis les unités et services éducatifs de milieu ouvert (UEMO et STEMO), considérés comme des immeubles de bureaux avec des particularités liées à l’accueil des mineurs sous-main de justice et de leurs familles et reconnues, à ce titre, comme des biens « particuliers ».
 
@@ -7639,15 +7627,15 @@ La consommation atteint 52 % des prévisions en AE (-2 M€) et 89 % en CP (-0,4
 
 Cette sous-exécution en AE et en CP s’explique par deux facteurs. S’agissant des AE, un marché de nettoyage quadriennal a pu être engagé par anticipation en fin de gestion 2022 mobilisant des AE 2022 (à hauteur de 2,2 M€) avec pour conséquence une baisse des engagements au titre de l’année 2023. Par ailleurs, la programmation était volontairement prudente en anticipant l’effet de revalorisation salariale des entreprises prestataires du secteur. Cependant la hausse du SMIC intervenue en 2023 et la révision des tarifs équivalente, voire supérieure, n’a pas eu d’impact avant la fin de gestion.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 3,4 M€ EN AE ET 3,1 M€ EN CP :
+- IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 3,4 M€ EN AE ET 3,1 M€ EN CP :
 
 Ces dépenses correspondent aux études, diagnostics préalables et frais annexes aux opérations d’investissement conduites par les départements immobiliers des directions interrégionales du secrétariat général à destination des structures d’accueil et de placement de leur ressort ; mais également à des interventions de dépollution, désamiantage, déplombage ou de traitements antiparasitaires nécessaires dans le cadre de certaines de ces opérations. Leur exécution (3,4 M€ en AE et 3,1 M€ en CP) est liée aux opérations d’entretien lourd réalisées pour les BOP par le Service de l’Immobilier Ministériel (SIM) ou les DIR PJJ elles-mêmes.
 
-##### • BRIQUE T6 - INTERVENTION : 1,1 M€ EN AE/CP :
+- BRIQUE T6 - INTERVENTION : 1,1 M€ EN AE/CP :
 
 Les crédits de titre 3 imputés sur cette brique ont permis de financer les dépenses de fonctionnement liées à l’organisation des manifestations nationales ainsi que la prise en charge de certaines dépenses afférentes aux jeunes placées en familles d’accueil.
 
-##### • SECTEUR ASSOCIATIF HABILITE : -0,7 M€ EN AE/CP :
+- SECTEUR ASSOCIATIF HABILITE : -0,7 M€ EN AE/CP :
 
 Cette dépense correspond à la correction d’une erreur d’imputation.
 
@@ -7656,11 +7644,11 @@ Cette dépense correspond à la correction d’une erreur d’imputation.
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT : (28,6 M€ EN AE ET 24,7 EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 4,7 M€ EN AE ET 5,5 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 4,7 M€ EN AE ET 5,5 M€ EN CP
 
 Les dépenses imputées sur cette brique budgétaire concernent l’acquisition de véhicules de la fonction éducative en remplacement des véhicules de plus de 7 ans d’âge avec un objectif de 90 % du renouvellement en véhicules électriques en application des orientations gouvernementales conformément à la circulaire du Premier Ministre n° 6225/SG du 13 novembre 2020 relative à la nouvelle gestion des mobilités pour l’État. Le parc automobile de la PJJ représente près de la moitié du parc automobile du ministère de la justice. Cela s’explique par la nature des missions confiées à la PJJ qui nécessitent des déplacements fréquents (visites à domicile, transport de jeunes, audiences...) mais également par la dispersion des services implantés sur l’ensemble du territoire national. Les véhicules représentent pour l’essentiel des outils « cœur de métier » nécessaires au transport des jeunes. La sous-exécution par rapport à la prévision (7 M€) s’explique par l’imputation de certaines dépenses sur l’action 3.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 23,1 M€ EN AE ET 18,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 23,1 M€ EN AE ET 18,1 M€ EN CP
 
 Ces crédits financent les opérations immobilières des bâtiments éducatifs afin de garantir les conditions d’accueil des mineurs, les conditions de travail des professionnels ainsi que le respect des normes, tant techniques qu’éducatives. L’exécution budgétaire de cette brique s’élève à 23,1 € en AE (hors AEANE) et 18,1 M€ en CP.
 
@@ -7668,13 +7656,13 @@ S’agissant des AE, la consommation de cette brique reflète notamment l’entr
 
 La consommation de CP reflète la livraison d’opérations importantes, telles que la démolition-reconstruction de l’UEHC de Béthune (coût de 3,7 M€), la deuxième phase des travaux de rénovation des voiries et réseaux du site de Savigny-sur-Orge (coût total de 3,4 M€), la construction des locaux de l’UEAJ de Rouen (1,9 M€ financé par le P.182) et la réhabilitation de l’UEHC de Corenc (coût de 1,5 M€ financé par le P.182), la relocalisation de l’UEMO de Mont-de-Marsan (1,3 M€ financé par le P.182) ou la poursuite de travaux, comme ceux de construction du CEF de Rochefort (paiements de 2,9 M€), démolition et reconstruction de l’UEHC La Cale à Toulouse (2,3 M€), restructuration de l’UEHC de Bagneux (1,1 M€) et de démolition partielle - reconstruction du CER de Cuinchy (947 k€).
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,8 M€ EN AE ET 1,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,8 M€ EN AE ET 1,1 M€ EN CP
 
 Ces dépenses correspondent aux dépenses d’assistance à maîtrise d’ouvrage ou de maîtrise d’œuvre des opérations immobilières.
 
 ##### TITRE 6 : DÉPENSES D’INTERVENTION : (288,7 M€ EN AE ET 288,3 M€ EN CP)
 
-##### • SECTEUR ASSOCIATIF HABILITE (273,7 M€ EN AE ET 274 M€ EN CP)
+##### SECTEUR ASSOCIATIF HABILITE (273,7 M€ EN AE ET 274 M€ EN CP)
 
 L’exécution des dépenses du SAH s’élève, en 2023, à 273,7 M€ en AE et 274 M€ en CP. Ces dépenses correspondent aux prestations réalisées par les établissements et services du secteur habilité justice à la demande des juges des enfants, des juges d’instruction et des magistrats du parquet. Les établissements et services sont financés par les produits de la tarification, qui couvrent toutes les dépenses correspondant aux mesures mises en place : personnel, fonctionnement, frais de siège, investissement, provisions et charges financières.
 
@@ -7737,7 +7725,7 @@ Enfin, d’autres facteurs peuvent impacter l’activité : à l’échelle loca
 
 En conclusion, l’année 2023 confirme le retour constaté à une activité normalisée en 2022.
 
-##### • SECTEUR PUBLIC - INTERVENTION T6 : 14,6 M€ EN AE ET 13,8 M€ EN CP
+- SECTEUR PUBLIC - INTERVENTION T6 : 14,6 M€ EN AE ET 13,8 M€ EN CP
 
 Les dépenses d’intervention du programme comprennent :
 
@@ -7752,7 +7740,7 @@ Les dépenses d’intervention du programme comprennent :
 
 - la rémunération des stagiaires de la formation professionnelle (« transfert aux ménages ») : 2,3 M€ en AE/CP. Pour la mise en paiement de la rémunération et de la protection sociale des stagiaires, la PJJ a recours aux services de l’Agence de services et de paiement (ASP). La convention signée le 23 avril 2015 entre la DPJJ et l’ASP a été actualisée par avenants. Les crédits non consommés au 31 décembre de l’année N-1 constituent une avance de trésorerie pour faire la jonction avec le mois de janvier de l’année N, évitant ainsi toute interruption de rémunération pour les jeunes.
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 0,4 M€ EN AE/CP
+##### SECTEUR PUBLIC HORS IMMOBILIER : 0,4 M€ EN AE/CP
 
 Ce montant recouvre certaines dépenses de fonctionnement imputées par erreur sur du titre 6.
 
@@ -7798,7 +7786,7 @@ S’agissant du titre 2, l’écart entre les dépenses programmées et exécut�
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (37,6 M€ EN AE ET 27,6 M€ EN AE)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 23,1 M€ EN AE ET 17,3 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 23,1 M€ EN AE ET 17,3 M€ EN CP
 
 Les charges imputées sur le titre 3 secteur public hors immobilier sont relatives aux dépenses de fonctionnement des directions interrégionales, des directions territoriales et de l’administration centrale. Elles sont en hausse de 1,5 M€ en AE et 2,6 M€ en CP par rapport à 2022. Les principales dépenses de fonctionnement du secteur public hors immobilier sur cette action couvrent :
 
@@ -7812,7 +7800,7 @@ Les charges imputées sur le titre 3 secteur public hors immobilier sont relativ
 
 - Les frais de formation s’élèvent quant à eux à 0,3 M en AE et CP ;
 
-##### • CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 14,1 M€ EN AE ET 10,1 M€ EN CP
+- CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 14,1 M€ EN AE ET 10,1 M€ EN CP
 
 Ces dépenses sont liées aux locaux des directions interrégionales (DIRPJJ) et des directions territoriales (DTPJJ). Il s’agit, essentiellement, d’immeubles de bureau.
 
@@ -7853,18 +7841,18 @@ Elles correspondent à des dépenses d’assistance à maîtrise d’ouvrage et 
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT (3,7 M€ EN AE ET 3,8 EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 1,6 M€ EN AE ET 1,2 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 1,6 M€ EN AE ET 1,2 M€ EN CP
 
 Les dépenses d’investissement imputées sur cette brique concernent essentiellement l’acquisition de véhicules automobiles.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 1,8 M€ EN AE ET 2,4 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 1,8 M€ EN AE ET 2,4 M€ EN CP
 
 Ces montants intègrent principalement la réfection des toitures de la DIRPJJ Sud, les travaux liés au relogement provisoire de la DIRPJJ Île-de-France Outre-mer et l’acquisition de locaux pour la DT Yonne-Nièvre, ainsi que l’acquisition de locaux pour l’UEAJ de Bourges (constituant une erreur d’imputation de 658 k€ en AE et CP).
 
 <!-- p. 216 -->
 <!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,3 M€ € EN AE ET 0,2 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,3 M€ € EN AE ET 0,2 M€ EN CP
 
 Comme pour l’action 1, des dépenses mineures en TEC de 0,3 M€ en AE et de 0,2 M€ en CP sont le fait d’erreurs d’imputation sur le titre 5 de travaux d’entretien courant relevant de la brique de l’occupant titre 3. Elles correspondent à l’achat de bornes pour des véhicules électriques pour lesquelles certains DAEBC ont demandé une immobilisation.
 
@@ -7912,7 +7900,7 @@ L’écart constaté entre la prévision et l’exécution des dépenses de titr
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT : (11,8 M€ EN AE ET 12,6 M€ EN AE)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 10,2 M€ EN AE ET 9,5 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 10,2 M€ EN AE ET 9,5 M€ EN CP
 
 Le niveau d’exécution de cette brique est légèrement supérieur aux crédits inscrit au PLF. Cette enveloppe recouvre les dépenses relatives à la formation initiale et continue et plus particulièrement celles :
 
@@ -7922,27 +7910,27 @@ Le niveau d’exécution de cette brique est légèrement supérieur aux crédit
 
 - Il convient d’ajouter à ces dépenses 0,1 M€ en AE/CP pour la réalisation des bilans individuels de compétences et la participation des professionnels de la DPJJ au diplôme universitaire « adolescents difficiles ».
 
-##### • CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 1,4 M€ EN AE ET 3,1 M€ EN CP
+- CRÉDITS IMMOBILIERS - DÉPENSES DE L’OCCUPANT : 1,4 M€ EN AE ET 3,1 M€ EN CP
 
 La consommation de cette brique de budgétisation n’atteint que 50 % en AE (-1,3 M€) mais 95 % en CP (-0,16 M€) de la prévision.
 
 La sous-exécution en AE concerne essentiellement les loyers, pour lesquels l’engagement du bail du PTF Dijon, budgété à 0,77 M€ n’a pas pu être réalisé en 2023. Par ailleurs, comme pour les actions 1 et 3, les engagements sur l’OB nettoyage-gardiennage, ont été programmés en tenant compte de facteurs de hausse qui ne se sont pas encore réalisés (cf. supra action 1).
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 0,2 M€ EN AE
+##### IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 0,2 M€ EN AE
 
 Ces dépenses correspondent à l’engagement d’études préalables aux travaux d’investissement sur des PTF ainsi qu’à l’ENPJJ.
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT : (0,1 M€ EN AE /CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 0,01 M€ EN AE ET 0,02 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 0,01 M€ EN AE ET 0,02 M€ EN CP
 
 Cette exécution concerne les dépenses d’achat de véhicules automobiles à destination de l’ENPJJ et PTF.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 0,1 M€ EN CP
+##### IMMOBILIER - DÉPENSES DU PROPRIETAIRE : 0,1 M€ EN CP
 
 Il s’agit du paiement de dépenses concernant des travaux d’entretien et de maintenance du site de l’ENPJJ ainsi que des travaux d’aménagement du pôle territorial de formation (PTF) de Toulouse.
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,03 M€ EN AE ET 0,01 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,03 M€ EN AE ET 0,01 M€ EN CP
 
 Ces dépenses correspondent à des erreurs d’imputation sur le titre 5.
 
@@ -8016,11 +8004,13 @@ L’aide aux victimes d’infractions pénales est une composante majeure de l�
 
 Les subventions versées aux associations locales intervenant auprès de victimes d’infractions pénales, qui mettent en œuvre la politique publique au plus près des usagers, ont pour la première fois dépassé 31 millions d’euros. Les victimes ont bénéficié d’un accompagnement renforcé en 2023, selon des modalités adaptées :
 
-– l’agrément mis en place par le ministère de la justice a constitué un outil au service de la professionnalisation et de l’identification des actions des associations par les victimes, notamment de violences sexistes et sexuelles, qui continuent de constituer une part importante du public accompagné par les associations ;
+- l’agrément mis en place par le ministère de la justice a constitué un outil au service de la professionnalisation et de l’identification des actions des associations par les victimes, notamment de violences sexistes et sexuelles, qui continuent de constituer une part importante du public accompagné par les associations ;
 
-– le recours à l’évaluation approfondie des victimes les plus vulnérables (EVVI) s’est poursuivi ; – la déclinaison du référentiel publié en avril 2022 a notamment permis d’améliorer l’accueil et l’accompagnement des victimes mineures en juridiction, tandis que l’équipement des nouvelles unités d’accueil pédiatrique enfant en danger (UAPED) a contribué à la construction d’un lieu adapté de recueil de leur parole ;
+- le recours à l’évaluation approfondie des victimes les plus vulnérables (EVVI) s’est poursuivi ;
+- la déclinaison du référentiel publié en avril 2022 a notamment permis d’améliorer l’accueil et l’accompagnement des victimes mineures en juridiction, tandis que l’équipement des nouvelles unités d’accueil pédiatrique enfant en danger (UAPED) a contribué à la construction d’un lieu adapté de recueil de leur parole ;
 
-– des dispositifs d’urgence, telles des astreintes, ont pu être mis en place afin de réduire les délais d’intervention auprès des victimes ; – le ministère de la justice a en outre favorisé le déploiement de la justice restaurative et des chiens d’assistance judiciaire.
+- des dispositifs d’urgence, telles des astreintes, ont pu être mis en place afin de réduire les délais d’intervention auprès des victimes ;
+- le ministère de la justice a en outre favorisé le déploiement de la justice restaurative et des chiens d’assistance judiciaire.
 
 <!-- p. 222 -->
 <!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
@@ -8717,11 +8707,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8790,14 +8776,15 @@ Les crédits consommés pour l’aide juridictionnelle se décomposent de la man
 
 Les dépenses de l’action « aide juridictionnelle » concernent : 1 – les avocats qui ont été rétribués, via les caisses des règlements pécuniaires des avocats (CARPA), pour leurs interventions :
 
-● à l’occasion d’un contentieux porté devant une juridiction, d’une médiation ou d’un divorce par consentement mutuel sous seing privé, ● au cours de gardes à vue, de retenues et d’auditions libres,
+- à l’occasion d’un contentieux porté devant une juridiction, d’une médiation ou d’un divorce par consentement mutuel sous seing privé,
+- au cours de gardes à vue, de retenues et d’auditions libres,
 
 <!-- p. 242 -->
 <!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
-● en matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
+- en matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
 
-● en matière d’assistance aux détenus ; 2 – les autres auxiliaires de justice rétribués pour leurs interventions à l’occasion d’un contentieux porté devant une juridiction ;
+- en matière d’assistance aux détenus ; 2 – les autres auxiliaires de justice rétribués pour leurs interventions à l’occasion d’un contentieux porté devant une juridiction ;
 
 3 – des barreaux pour la mise en œuvre d’une convention locale relative à l’aide juridique ; 4 – l’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats.
 
@@ -9016,9 +9003,11 @@ La loi de finances initiale pour 2023 avait ouvert 200 000 € d’AE et de CP p
 
 Les crédits consommés, 228 305 € d’AE et 226 273 € de CP, ont servi :
 
-– à remplacer dans des MJD, du mobilier vétuste ou des équipements informatiques obsolètes ou à acquérir du mobilier supplémentaire dans le cadre de projets d’agrandissement ou de déménagement. Environ 100 des 149 MJD (soit 67 %) ont bénéficié de ces crédits en 2023 (221 989 € d’AE et 223 789 € de CP) ; – à expérimenter un agenda partagé (1 020 € d’AE et de CP) ;
+- à remplacer dans des MJD, du mobilier vétuste ou des équipements informatiques obsolètes ou à acquérir du mobilier supplémentaire dans le cadre de projets d’agrandissement ou de déménagement. Environ 100 des 149 MJD (soit 67 %) ont bénéficié de ces crédits en 2023 (221 989 € d’AE et 223 789 € de CP) ;
+- à expérimenter un agenda partagé (1 020 € d’AE et de CP) ;
 
-– à acheter des produits de représentation en vue d’une opération de communication (3 831 € d’AE) ; – à organiser, à l’occasion de la journée nationale de l’accès au droit de 2023, une conférence sur l’accès au droit des personnes sourdes et malentendantes en partenariat avec l’association Droit Pluriel (1 464 € d’AE et de CP).
+- à acheter des produits de représentation en vue d’une opération de communication (3 831 € d’AE) ;
+- à organiser, à l’occasion de la journée nationale de l’accès au droit de 2023, une conférence sur l’accès au droit des personnes sourdes et malentendantes en partenariat avec l’association Droit Pluriel (1 464 € d’AE et de CP).
 
 Bien que les dépenses de renouvellement du mobilier et du matériel informatique des MJD aient augmenté (plus de 60 % des MJD ayant été créées il y a plus de 20 ans, leur mobilier d’origine doit être remplacé progressivement), les paiements ont diminué de 7,1 % en un an parce qu’en 2022 avaient été organisées des campagnes de communication nationale qui n’ont pas été renouvelées en 2023.
 
@@ -9028,9 +9017,11 @@ Bien que les dépenses de renouvellement du mobilier et du matériel informatiqu
 
 La loi de finances initiale pour 2023 avait ouvert 14 467 860 € d’AE et de CP, se décomposant en :
 
-– 11 979 110 € pour soutenir les programmes d’action annuels des conseils départementaux de l’accès au droit (CDAD), des conseils de l’accès au droit (CAD) et des associations spécialisées intervenant en matière d’accès au droit dans des collectivités d’outre-mer ;
+- 11 979 110 € pour soutenir les programmes d’action annuels des conseils départementaux de l’accès au droit (CDAD), des conseils de l’accès au droit (CAD) et des associations spécialisées intervenant en matière d’accès au droit dans des collectivités d’outre-mer ;
 
-– 135 000 €, pour soutenir l’aménagement de maisons de justice et du droit par les collectivités territoriales ; – 153 750 €, pour soutenir des actions nationales en matière d’accès au droit ; – 2 200 000 € pour soutenir le Fonds nationale France services.
+- 135 000 €, pour soutenir l’aménagement de maisons de justice et du droit par les collectivités territoriales ;
+- 153 750 €, pour soutenir des actions nationales en matière d’accès au droit ;
+- 2 200 000 € pour soutenir le Fonds nationale France services.
 
 <!-- p. 248 -->
 <!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
@@ -9172,9 +9163,9 @@ Sur les 35 375 000 € d’AE et de CP ouverts en loi de finances initiale pour 
 
 - 32 875 000 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 6 400 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d’appel ou lors de procès d’assises ;
+- 6 400 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d’appel ou lors de procès d’assises ;
 
-● 26 475 000 € pour : ○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ; ○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d’actes en consolidant le réseau national de référents départementaux « victimes d’actes de terrorisme », en développant dans chaque cour d’appel un dispositif pluridisciplinaire d’aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d’expériences, développement de nouveaux partenariats, etc.) ; ○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l’accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), les mesures de « justice restaurative » ou encore l’équipement des unités d’accueil pédiatriques enfance en danger ;
+- 26 475 000 € pour : ○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ; ○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d’actes en consolidant le réseau national de référents départementaux « victimes d’actes de terrorisme », en développant dans chaque cour d’appel un dispositif pluridisciplinaire d’aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d’expériences, développement de nouveaux partenariats, etc.) ; ○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l’accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), les mesures de « justice restaurative » ou encore l’équipement des unités d’accueil pédiatriques enfance en danger ;
 
 - 2 500 000 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national.
 
@@ -11129,11 +11120,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 253 385 718 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13130,11 +13117,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 6 279 026 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

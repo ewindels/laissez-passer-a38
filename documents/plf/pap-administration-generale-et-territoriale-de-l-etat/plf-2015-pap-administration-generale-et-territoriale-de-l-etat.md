@@ -788,9 +788,7 @@ Le plafond d’emplois du programme « Administration territoriale » est fixé 
 
 - transfert entrant de 2 ETPT en provenance du programme 216 suite à la création de 2 postes de commissaires au développement productif outre-mer (Martinique, Mayotte) ;
 
-- transfert sortant de 3 ETPT au profit du programme 176 au titre de la bascule de la gestion des payes des agents des préfectures outre-mer
-
-(Guadeloupe, Martinique, Guyane, Réunion) ;
+- transfert sortant de 3 ETPT au profit du programme 176 au titre de la bascule de la gestion des payes des agents des préfectures outre-mer (Guadeloupe, Martinique, Guyane, Réunion) ;
 
 - transfert sortant de 30 ETPT au profit du programme 156 au titre du renforcement des services facturiers de la DGFIP.
 

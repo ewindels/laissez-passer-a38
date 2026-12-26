@@ -89,11 +89,11 @@ ACCOMPAGNEMENT
 
 Comme pour l’ensemble des demandeurs d’emploi inscrit à France Travail, dans les 30 jours suivants l'inscription, un contrat d’engagement est signé entre France Travail (ou autre organisme référent) et l’allocataire.
 
-➢ Au plus tard à 4 mois d’indemnisation, France Travail identifie les demandeurs d'emploi ayant besoin d'une remobilisation (ex. : peu d’actes de recherche d’emploi, manque d’assiduité aux différents entretiens et ateliers proposés par l’opérateur).
+- Au plus tard à 4 mois d’indemnisation, France Travail identifie les demandeurs d'emploi ayant besoin d'une remobilisation (ex. : peu d’actes de recherche d’emploi, manque d’assiduité aux différents entretiens et ateliers proposés par l’opérateur).
 
 ➔Au besoin, un entretien est réalisé avec le conseiller recherche d’emploi pour mettre en place des actions de remobilisation, en vue de relancer sa recherche d’emploi.
 
-➢ Au plus tard à 7 mois d’indemnisation, un premier bilan sur les avancées du demandeur d’emploi est effectué afin d’adapter si nécessaire les modalités d’accompagnement.
+- Au plus tard à 7 mois d’indemnisation, un premier bilan sur les avancées du demandeur d’emploi est effectué afin d’adapter si nécessaire les modalités d’accompagnement.
 
 4 Impact ex ante de la réduction de la durée de droit post rupture conventionnelle
 
@@ -179,9 +179,9 @@ PROFILS CONCERNÉS
 
 Les personnes impactées par la réduction de la durée des droits sont les allocataires indemnisés après une rupture conventionnelle à la suite d’un contrat long et qui ont consommé une part importante de leur droit (plus de 15 mois pour les moins de 55 ans).
 
-## → Environ la moitié des personnes qui ouvrent un droit à la suite d’une rupture conventionnelle seraient impactées via une diminution du nombre de jours indemnisés dans les 5 ans qui suivent. Pour plus de la moitié d’entre eux, la diminution du nombre de jours indemnisés est de 3 mois.
+- Environ la moitié des personnes qui ouvrent un droit à la suite d’une rupture conventionnelle seraient impactées via une diminution du nombre de jours indemnisés dans les 5 ans qui suivent. Pour plus de la moitié d’entre eux, la diminution du nombre de jours indemnisés est de 3 mois.
 
-## → Cela représente un peu moins de 10 % de l’ensemble des allocataires qui ouvriront un droit à l’assurance chômage.
+- Cela représente un peu moins de 10 % de l’ensemble des allocataires qui ouvriront un droit à l’assurance chômage.
 
 S’agissant des seniors, l’impact sur eux dépend du recours  au prolongement et donc de la part de droits prolongés ou non à la suite de l’examen prévu au 12e mois.
 
@@ -255,7 +255,7 @@ EFFET EMPLOI ?
 
 # Pas de consensus économique sur l’effet emploi total
 
-## ▪Il existe un consensus scientifique dans la littérature internationale sur le fait que la baisse de la durée de droit se traduit par une réduction de la durée passée au chômage des personnes concernées.
+## Il existe un consensus scientifique dans la littérature internationale sur le fait que la baisse de la durée de droit se traduit par une réduction de la durée passée au chômage des personnes concernées.
 
 - Les résultats sont cependant très variés selon les pays et les méthodes utilisées par les chercheurs : pour la France, les élasticités de la durée du droit sur la durée de chômage indemnisé, estimées sur des données d’avant 2012, sont comprises entre 0,1 et 0,6.
 

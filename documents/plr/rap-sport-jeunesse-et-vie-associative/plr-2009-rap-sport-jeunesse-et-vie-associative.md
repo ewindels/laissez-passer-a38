@@ -3779,7 +3779,7 @@ Le programme « Conduite et pilotage des politiques du sport, de la jeunesse et 
 <!-- p. 116 -->
 <!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2009 -->
 
-→ La ventilation de ces actions vers le programme 163 « Jeunesse et vie associative » est de 32% (les 68 % restants concernent le programme 219 « Sport »). → Elle obéit à une clef de répartition établie lors des enquêtes-temps menées dans le cadre du PLF 2006, qui sont reproduites en l’état pour le présent RAP, mais qui ont vocation à être réactualisées ultérieurement. Un travail sera mené en ce sens sur le choix de la méthode appropriée. C/ Enfin, une ventilation au sein de chaque action du programme 163 est ensuite opérée de la façon suivante :
+- La ventilation de ces actions vers le programme 163 « Jeunesse et vie associative » est de 32% (les 68 % restants concernent le programme 219 « Sport »). → Elle obéit à une clef de répartition établie lors des enquêtes-temps menées dans le cadre du PLF 2006, qui sont reproduites en l’état pour le présent RAP, mais qui ont vocation à être réactualisées ultérieurement. Un travail sera mené en ce sens sur le choix de la méthode appropriée. C/ Enfin, une ventilation au sein de chaque action du programme 163 est ensuite opérée de la façon suivante :
 
 vers l’action 01 : « développement de la vie associative et promotion de l’engagement citoyen » : 9 % vers l’action 02 : Promotion des actions en faveur de la jeunesse : 53 % vers l’action 03 : Promotion des actions en faveur de l’éducation populaire : 10 % vers l’action 04 : Promotion de l’animation et de l’encadrement associatif : 28 % ANALYSE DES RÉSULTATS
 

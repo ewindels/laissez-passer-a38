@@ -2100,13 +2100,13 @@ La ligne « Autres » de la catégorie de dépenses « Autres variations de d
 
 La ligne « Prestations sociales et allocations diverses -catégorie 23- » de la catégorie de dépenses « Autres variations de dépenses de personnel » demeure stable avec une variation de dépense de +0,69 M€ au titre de 2024.
 
-##### • GIPA - Mesures bas salaires
+##### GIPA - Mesures bas salaires
 
 Il est prévu de verser au titre de l’indemnité de garantie individuelle de pouvoir d’achat (décret du 6 juin 2008) un montant de 2 M€ pouvant concerner environ 4000 agents.
 
 Le montant prévisionnel des mesures bas salaires s’élève à 17,01 M€ et correspond à l’effet année pleine sur 2024 des mesures bas salaires mises en œuvre en 2023. Les mesures bas salaire bénéficient à environ 40 000 agents du programme « Police nationale ». Il s’agit notamment des policiers adjoints, ainsi que des premiers échelons de la catégorie B et C des personnels administratifs, techniques, et scientifiques ainsi que les premiers échelons du corps d’encadrement et d’application, et les élèves et stagiaires du corps de commandement.
 
-##### • Glissement Vieillesse Technicité (GVT)
+##### Glissement Vieillesse Technicité (GVT)
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles. Il est estimé à 1,80 % de la masse salariale hors CAS Pensions en 2024, ce qui représente une progression de la masse salariale, hors CAS Pensions de 101,44 M€ (pour un taux GVT indiciaire de 1,80 %).
 
@@ -3638,9 +3638,7 @@ Concernant les homicides, la gendarmerie nationale :
 
 Concernant plus spécifiquement la lutte contre les atteintes à l’environnement, la gendarmerie nationale :
 
-- priorise les missions des unités traditionnelles et de celles ayant un contrat opérationnel orienté, en tout ou partie, sur l’environnement. De plus, la gendarmerie a créé un commandement pour l’environnement et la santé
-
-(CESAN) le 1er juillet 2023, traduisant la mise en place d’une gendarmerie de l’environnement sous la forme d’un commandement spécialisé ayant une autorité fonctionnelle de conception, d’animation et de contrôle sur les missions environnementales de toute la gendarmerie ;
+- priorise les missions des unités traditionnelles et de celles ayant un contrat opérationnel orienté, en tout ou partie, sur l’environnement. De plus, la gendarmerie a créé un commandement pour l’environnement et la santé (CESAN) le 1er juillet 2023, traduisant la mise en place d’une gendarmerie de l’environnement sous la forme d’un commandement spécialisé ayant une autorité fonctionnelle de conception, d’animation et de contrôle sur les missions environnementales de toute la gendarmerie ;
 
 - assure le reporting et le suivi local par les BDRIJ et par les officiers adjoints chargés de la police judiciaire (OAPJ) ;
 

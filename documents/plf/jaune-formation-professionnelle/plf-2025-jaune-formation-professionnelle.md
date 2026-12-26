@@ -4923,12 +4923,12 @@ Comme pour les cohortes précédentes, le CAP Accompagnant éducatif petite enfa
 
 Source : rapport d’activité du CNFPT, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autres : titulaires sans filière, contractuels, emplois aidés, inconnus
 
-##### ► Répartition de l’activité en JFS par catégorie d’agents (source : bilan d’activité 2023 du CNFPT)
+- Répartition de l’activité en JFS par catégorie d’agents (source : bilan d’activité 2023 du CNFPT)
 
 <!-- p. 174 -->
 <!-- entete-page: PLF 2025 Formation professionnelle 174 -->
 
-##### ► Répartition de l’activité de formation 2023 par type de collectivité (source : bilan d’activité 2023 du CNFPT)
+- Répartition de l’activité de formation 2023 par type de collectivité (source : bilan d’activité 2023 du CNFPT)
 
 Source : rapports d’activité du CNFPT
 

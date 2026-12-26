@@ -481,9 +481,7 @@ Pour mémoire, ce programme créé en 2022 isolait la fraction de dette « covid
 
 Ce programme 369 nuisait à la lisibilité du budget général sans avoir d’utilité :
 
-- les 165,0 Md€ ont été entièrement inscrits en AE pour 2022, ce qui provoque un écart
-
-majeur entre les AE et CP de la mission Engagements financiers de l’État et en réduit la lisibilité budgétaire ;
+- les 165,0 Md€ ont été entièrement inscrits en AE pour 2022, ce qui provoque un écart majeur entre les AE et CP de la mission Engagements financiers de l’État et en réduit la lisibilité budgétaire ;
 
 - l’amortissement de la dette constitue une charge de trésorerie au sens de l’article 25 de la
 
@@ -589,9 +587,7 @@ d’amélioration de la performance énergétique des logements anciens, que la 
 
 Les dépenses fiscales favorables prévues au PLF 2024 s’élèvent à 0,23 Md€, ce qui représente 3,5 % des 6,59 Md€ de dépenses fiscales cotées pour la mission. Leur montant a crû par rapport à celui de la LFI 2023 (0,16 Md€). Elles couvrent trois dépenses fiscales du programme 145 – Épargne cotées favorables sur l’axe « atténuation climat », pour lesquelles des quotes-parts sont déterminées sur la base de l’encours associés aux trois livrets d’épargne4:
 
-- l’exonération des intérêts des livrets de développement durable (LDDS) est estimée
-
-favorable à 35 %, soit à 131,3 M€ en PLF 2024 en ce qu’elle facilite l’orientation de l’épargne vers le financement de PME innovantes et la réalisation de projets en faveur de l’environnement et de la transition énergétique ;
+- l’exonération des intérêts des livrets de développement durable (LDDS) est estimée favorable à 35 %, soit à 131,3 M€ en PLF 2024 en ce qu’elle facilite l’orientation de l’épargne vers le financement de PME innovantes et la réalisation de projets en faveur de l’environnement et de la transition énergétique ;
 
 - l’exonération des intérêts des livrets A, à hauteur de 10 %, pour 90,6 M€ ;
 
@@ -1025,13 +1021,9 @@ structurés à risque
 
 Ce fonds, engagé à hauteur de 2,51 Md€ au 31 décembre 2024, recouvre :
 
-- une aide « de droit commun » aux collectivités ayant remboursé par anticipation ces
+- une aide « de droit commun » aux collectivités ayant remboursé par anticipation ces emprunts structurés à risque, dont le versement fractionné sera effectué par l’agence de services et de paiement (ASP) jusqu’en 2028. Au 31 décembre 2024, elle concerne 904 prêts (en hausse depuis fin 2020 du fait des campagne de versement anticipé des prêts de petit montant) détenus par 553 collectivités pour un montant de 177,13 M€ en 2024 et un montant définitif cumulé de 2,37 Md€ ;
 
-emprunts structurés à risque, dont le versement fractionné sera effectué par l’agence de services et de paiement (ASP) jusqu’en 2028. Au 31 décembre 2024, elle concerne 904 prêts (en hausse depuis fin 2020 du fait des campagne de versement anticipé des prêts de petit montant) détenus par 553 collectivités pour un montant de 177,13 M€ en 2024 et un montant définitif cumulé de 2,37 Md€ ;
-
-- à titre dérogatoire et subsidiaire, la prise en charge d’une partie des intérêts dus sur les
-
-échéances dégradées au-delà du taux d’usure du contrat au titre duquel le fonds de soutien intervient. Cette aide triennale31, reconductible jusqu’au terme du contrat ou jusqu’en 2028 sur demande expresse de la collectivité n’est pas applicable aux emprunts indexés sur la parité EUR/CHF. Elle concerne 71 prêts détenus par 43 collectivités pour un montant plafond de 94,06 M€ et a été sollicitée en 2024 à hauteur de 1,27 M€ pour 35 prêts de 26 collectivités ;
+- à titre dérogatoire et subsidiaire, la prise en charge d’une partie des intérêts dus sur les échéances dégradées au-delà du taux d’usure du contrat au titre duquel le fonds de soutien intervient. Cette aide triennale31, reconductible jusqu’au terme du contrat ou jusqu’en 2028 sur demande expresse de la collectivité n’est pas applicable aux emprunts indexés sur la parité EUR/CHF. Elle concerne 71 prêts détenus par 43 collectivités pour un montant plafond de 94,06 M€ et a été sollicitée en 2024 à hauteur de 1,27 M€ pour 35 prêts de 26 collectivités ;
 
 - l’aide à la gestion de l’encours de dette structurée, limitée à 2,5 M€ par an pour les
 
@@ -1280,15 +1272,11 @@ Le rattachement en PLF 2025 de la dépense n°120508 « imposition au taux forfa
 
 - Cour des comptes, La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques, rapport public annuel, février 2018 ;
 
-- Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur
-
-utilisation, communication à la commission des finances de l’Assemblée nationale, juillet 2021 ;
+- Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur utilisation, communication à la commission des finances de l’Assemblée nationale, juillet 2021 ;
 
 - Cour des comptes, Le déploiement des prêts garantis par l’État, rapport public annuel, février 2022 ;
 
-- Cour des comptes, La gestion de la dette publique et l’efficience du financement de l’État
-
-par l’Agence France Trésor, communication à la commission des finances de l’Assemblée nationale, février 2022 ;
+- Cour des comptes, La gestion de la dette publique et l’efficience du financement de l’État par l’Agence France Trésor, communication à la commission des finances de l’Assemblée nationale, février 2022 ;
 
 - Cour des comptes, L’épargne réglementée, observations définitives, juin 2022 ;
 
@@ -1358,9 +1346,7 @@ Le programme 114 – Appels en garantie de l’État comprend cinq actions auxqu
 
 désendettement des exploitants agricoles installés en Corse ;
 
-- l’action n° 2 « Soutien au domaine social, logement, santé », qui porte sur les garanties
-
-associées aux prêts à l’accession sociale (PAS), prêts à taux zéro (PTZ, NPTZ, PTZ+, éco-prêt) et au fonds d’épargne ;
+- l’action n° 2 « Soutien au domaine social, logement, santé », qui porte sur les garanties associées aux prêts à l’accession sociale (PAS), prêts à taux zéro (PTZ, NPTZ, PTZ+, éco-prêt) et au fonds d’épargne ;
 
 ###### - l’action n° 3 « Financement des entreprises et industrie » qui regroupe les appels en
 

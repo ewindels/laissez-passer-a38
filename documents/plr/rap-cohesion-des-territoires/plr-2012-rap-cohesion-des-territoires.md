@@ -1340,9 +1340,7 @@ Les crédits exécutés pour cette unité budgétaire se répartissent comme sui
 
 - Le coût pour l’État de l’accueil de jour professionnalisé, c'est-à-dire disposant au moins d'un temps de travail salarié a été de 30 870 780 € en CP pour 2012, soit une légère baisse de 1 % (pour mémoire 31 044 407 € en CP pour 2011). Il s’agit d’un dispositif cofinancé par les collectivités locales, alors que les SAMU sociaux, les SAO et les 115 sont, eux, très majoritairement financés par l'État.
 
-- S’agissant des SAMU sociaux ou des équipes mobiles, la consommation de crédit s’est élevée à 18 648 778 € en CP
-
-(19 818 800 € en CP en 2011), soit une baisse de 6 % par rapport à 2011.
+- S’agissant des SAMU sociaux ou des équipes mobiles, la consommation de crédit s’est élevée à 18 648 778 € en CP (19 818 800 € en CP en 2011), soit une baisse de 6 % par rapport à 2011.
 
 - En revanche, le nouveau dispositif SIAO, la consommation de crédits s’est élevée à 17 285 176 € en CP, soit une hausse de 40 % par rapport à 2011 (pour mémoire en 2011, 12 371 969 € en CP ont été consommés, soit une hausse de 128 % par rapport à 2010).
 
@@ -1494,9 +1492,7 @@ Pour 2012, 22 884 200 M€ étaient inscrits en LFI (AE=CP) dont 299 200 M€ su
 
 11 053 800 € (achat de denrées, protéines animales, fruits et légumes, oléagineux notamment, en complément de celles fournies par le PEAD). L’établissement public sous tutelle du ministère de l’Agriculture réalise les appels d’offre et gère ce dispositif. Les denrées ainsi achetées sont mises à disposition des têtes de réseaux associatives œuvrant dans le champ de l’aide alimentaire, désignées par le Gouvernement.
 
-- la mise en œuvre du programme alimentation et insertion (PAI), déclinaison du Programme national nutrition santé
-
-(PNNS) pour les personnes les plus démunies la participation, à hauteur de 55 000 € par subvention accordée à l’ANIA (Association nationale de l’industrie agroalimentaire).
+- la mise en œuvre du programme alimentation et insertion (PAI), déclinaison du Programme national nutrition santé (PNNS) pour les personnes les plus démunies la participation, à hauteur de 55 000 € par subvention accordée à l’ANIA (Association nationale de l’industrie agroalimentaire).
 
 - la subvention de 344 759 € à la Fédération des paniers de la mer pour le développement de leur activité et l’achat de produits de la mer aux fins de mise à disposition aux associations distribuant l’aide alimentaire.
 
@@ -4539,9 +4535,7 @@ Des déversements ont lieu au sein des programmes de la mission. Le programme 13
 
 intégralement déversés sur l'action 2 « Information relative au logement et accompagnement des publics en difficulté » du programme 109 « Aide à l'accès au logement » ;
 
-- au déversement des charges de personnels œuvrant pour ces programmes et reçues dans le déversement du programme 217 ; à ce titre,
-
-déversement du programme 217.
+- au déversement des charges de personnels œuvrant pour ces programmes et reçues dans le déversement du programme 217 ; à ce titre, déversement du programme 217.
 
 [^462]: 462 ETPT sont affectés au programme 109 et 313 ETPT au programme 147 ; - au déversement de la quote-part de charges de support correspondant à ces mêmes charges de personnel et reçues également dans le
 

@@ -145,9 +145,9 @@ Ainsi, cette mesure se traduira par :
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
 <!-- pied-page: 8 • PLFSS 2025 - Annexe 9 -->
 
-✓ actuellement : 3,32 % au titre de l’assurance vieillesse individuelle (AVI) pour la retraite forfaitaire + 13,91 % au titre de l’assurance vieillesse agricole (AVA) pour la retraite proportionnelle (dont 11,55 % pour l’AVA plafonnée et 2,36 % pour l’AVA déplafonnée1) soit 17,23 % jusqu’au PASS, puis 2,36 % au-delà ;
+- actuellement : 3,32 % au titre de l’assurance vieillesse individuelle (AVI) pour la retraite forfaitaire + 13,91 % au titre de l’assurance vieillesse agricole (AVA) pour la retraite proportionnelle (dont 11,55 % pour l’AVA plafonnée et 2,36 % pour l’AVA déplafonnée1) soit 17,23 % jusqu’au PASS, puis 2,36 % au-delà ;
 
-✓ projet : fusion des cotisations d’AVI et d’AVA et augmentation du taux de la cotisation fusionnée à 17,87 % sous le PASS et 0,72 % au-delà (le taux de la cotisation déplafonnée baissera donc de 2,36 % à 0,72 %) ;
+- projet : fusion des cotisations d’AVI et d’AVA et augmentation du taux de la cotisation fusionnée à 17,87 % sous le PASS et 0,72 % au-delà (le taux de la cotisation déplafonnée baissera donc de 2,36 % à 0,72 %) ;
 
 - pour les chefs d’exploitation à titre secondaire, actuellement non redevables de la cotisation AVI, ils ne s’acquittent que d’un taux de cotisation sous le PASS équivalent à 13,91 %, la réforme entrainera donc une hausse de 3,96 points de leur effort contributif pour s’aligner sur le taux cible de 17,87 % ;
 
@@ -301,11 +301,11 @@ De même, l’ouverture de l’intégralité du régime de retraite de base agri
 
 Enfin, l’alignement du montant de l’assiette de la cotisation forfaitaire, due par les chefs d’exploitation pour chaque aide familial et chaque collaborateur d’exploitation, sur le montant de la cotisation minimale de retraite de base (600 SMIC horaires au lieu de 400 SMIC horaires actuellement) entrainera une augmentation des droits acquis par ces non-salariés.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -551,11 +551,11 @@ Les dispositifs d’exonération ne conduisent pas à obérer les droits sociaux
 <!-- entete-page: Article 4 – Pérennisation du dispositif d’exonération de cotisations patronales lié à l’emploi des travailleurs occasionnels et demandeurs d’emploi (TO-DE) et relèvement du plafond d’exonération totale de 1,20 SMIC à 1,25 SMIC -->
 <!-- pied-page: PLFSS 2025 - Annexe 9 • 19 -->
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -745,7 +745,7 @@ Cette mesure pourrait entrainer une baisse de cotisations maladie et d’allocat
 
 Sans objet
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Cette mesure contribuera à l’accompagnement des besoins d’investissement des jeunes chefs d’exploitation ou d’entreprise agricole, âgés entre 18 et 40 ans à la date de leur installation, pour relever les défis d’attractivité et de renouvellement des générations en agriculture.
 
@@ -753,7 +753,7 @@ Cette mesure contribuera à l’accompagnement des besoins d’investissement de
 <!-- entete-page: Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille -->
 <!-- pied-page: 24 • PLFSS 2025 - Annexe 9 -->
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -1441,13 +1441,13 @@ La suppression de l’exonération des cotisations patronales pour ces entrepris
 
 ##### b) impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 ###### Mesure n°1 : assujettissement de la rémunération des apprentis à la CSG et la CRDS au-delà de 50 % du SMIC
 
 L’assujettissement partiel à CSG-CRDS aurait un impact négatif d’environ 9,7 % sur la part de la rémunération   des apprentis supérieure de 50 % du SMIC brut (soit 883 € par mois au 1er janvier 2024). Cela représenterait une perte de salaire de 49 € par mois dans le cas d’un apprenti rémunéré à 79 % du SMIC au 1er janvier 2024, soit 1 395 € brut.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -1697,11 +1697,11 @@ Sans objet.
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -1970,13 +1970,13 @@ ce montant ne peuvent se voir appliquer le taux forfaitaire prévu au troisième
 
 ##### a) Problèmes à résoudre
 
-###### • Concernant la clause de sauvegarde sur le champ des dispositifs médicaux dite Z
+- Concernant la clause de sauvegarde sur le champ des dispositifs médicaux dite Z
 
 Face au dynamisme de la dépense des dispositifs médicaux, notamment ceux pris en charge en sus des prestations d’hospitalisation (croissance annuelle de l’ordre de 4 % entre 2012 et 2018), la LFSS pour 2020 a créé une clause de sauvegarde sur ces dispositifs médicaux hospitaliers financés en sus. Elle s’appuie sur les dépenses remboursées par l’assurance maladie (contrairement à la clause de sauvegarde du médicament qui s’appuie pour l’instant sur les chiffres d’affaires déclarés). Chaque année, la détermination du montant Z s’appuie sur l’évolution prévue des dépenses remboursées.
 
 Afin de clarifier les modalités de calcul de l’assiette de la clause de sauvegarde, il est proposé de préciser que les montants des dépenses remboursées s’entendent hors Taxe sur la Valeur Ajoutée (TVA) et de l’intégrer dans la détermination du montant Z pour l’année 2025.
 
-###### • Concernant la clause de sauvegarde sur le champ des médicaments dite M
+- Concernant la clause de sauvegarde sur le champ des médicaments dite M
 
 L’originalité de la clause de sauvegarde tient dans sa structure collective, qui s’articule mal avec une procédure déclarative de chiffre d’affaires. Jusqu’à présent, la clause de sauvegarde du médicament s’appuyait sur les chiffres d’affaires bruts déclarés par chacun des laboratoires. Par conséquent, tout retard ou erreur de déclaration d’un laboratoire a des conséquences sur l’ensemble du calendrier de calcul et d’appel de la clause de sauvegarde, ce qui rend difficile la prévision avant la fin de l’année suivante des montants dont les entreprises doivent s’acquitter au titre de l’année précédente.
 
@@ -2026,13 +2026,13 @@ Enfin, dans de très rares cas, la contribution des laboratoires peut être nég
 
 ##### b) Mesure proposée
 
-###### • Concernant la clause Z
+###### Concernant la clause Z
 
 Cette mesure explicite l’exclusion de la TVA de l’assiette de calcul de la contribution de la clause de sauvegarde Z.
 
 En effet, si les textes parlent du périmètre comme étant le montant remboursé par l’assurance maladie net des différentes remises consenties par les acteurs industriels (remises conventionnelles au CEPS, mais également aux établissements hospitaliers), rien n’est précisé concernant l’intégration de la TVA. Cette clarification est d’autant plus nécessaire que le taux de TVA est variable selon les modalités d’inscription des dispositifs médicaux (5,5 % ou 20 %).
 
-###### • Concernant la clause M
+###### Concernant la clause M
 
 La mesure vise à sécuriser le premier appel de la clause de sauvegarde en montant remboursé en :
 
@@ -2052,7 +2052,7 @@ Par ailleurs, il est proposé de toiletter et simplifier certaines dispositions 
 
 Enfin, il est proposé de supprimer du code de la sécurité sociale les dispositions désormais obsolètes concernant l’hépatite C.
 
-###### • Fixer les montants de déclenchement des clauses de sauvegarde pour les médicaments et les dispositifs médicaux pour l’année 2025
+- Fixer les montants de déclenchement des clauses de sauvegarde pour les médicaments et les dispositifs médicaux pour l’année 2025
 
 Le montant « M » et le montant « Z » au-delà desquels les clauses de sauvegarde médicaments et produits et prestations se déclencheront pour 2025 doivent être fixés.
 
@@ -2160,11 +2160,11 @@ Cette mesure n’a pas d’impact économique supplémentaire par rapport à l�
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -2549,11 +2549,11 @@ Sans objet
 
 Sans objet
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -2745,11 +2745,11 @@ La mesure pourrait limiter la croissance du revenu des professionnels de santé 
 
 La mesure pourrait se traduire par la mise en place d’actions de maîtrise médicalisée, afin de réduire le nombre d’examens sans ou à faible valeur ajoutée réalisés. Au-delà de leur impact sur les dépenses d’assurance maladie, ces actions peuvent permettre de réduire les délais de rendez-vous pour les examens les plus importants.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -2929,7 +2929,7 @@ Collectivités d'outre-mer
 
 #### 1. Impact financier global
 
-###### • S’agissant des actes de biologie
+###### S’agissant des actes de biologie
 
 La mesure pourrait être appliquée dans un premier temps :
 
@@ -2939,7 +2939,7 @@ La mesure pourrait être appliquée dans un premier temps :
 
 -aux examens cytobactériologiques des urines (ECBU), qui représentent une dépense annuelle de 121 M€. Le mésusage, entendu comme la réalisation de cet acte en dehors des recommandations et référentiels de bonnes pratiques est évalué autour de 36 M€. En considérant que la mise en place de la mesure pourrait permettre de réduire ce mésusage de 83 % – le reste reposant sur des actions de maîtrise médicalisée – la mesure génèrerait une économie de 30 M€.
 
-###### • S’agissant des transports de patients
+###### S’agissant des transports de patients
 
 Une expérimentation conduite dans le Val de Marne, qui consistait en l’accompagnement renforcé des médecins généralistes sur les sujets relatifs aux prescriptions de transport, a permis un report de 10 % de prescriptions des trajets en ambulances vers du transport assis professionnalisé (TAP) et un report de 10 % de trajets en TAP vers des trajets en véhicule personnel. Elle est proche de ce qui est envisagé au travers de la présente disposition.
 
@@ -2984,11 +2984,11 @@ Sans objet.
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -3260,11 +3260,11 @@ Sans objet.
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -3506,11 +3506,11 @@ La mesure vise à limiter les dépenses d’intérim non-médicales, au profit d
 
 L’objectif de la mesure est de limiter la concurrence salariale entre les établissements publics sanitaires, sociaux et médico-sociaux et les entreprises de travail temporaires s’agissant de missions identiques, afin de favoriser l’attractivité de la fonction publique hospitalière et renforcer la cohésion des équipes soignantes.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -3779,11 +3779,11 @@ Sans objet.
 
 Cette mesure a un impact social en termes de lutte contre les pénuries d’antibiotiques et également un impact dans le cadre de l’antibiorésistance et du bon usage du médicament.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -4076,11 +4076,11 @@ La mesure pourra avoir un impact sur les entreprises de distribution au détail 
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -4343,11 +4343,11 @@ En étendant ce régime adapté de financement à un nombre plus important d’E
 
 Sans objet.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -4835,11 +4835,11 @@ Que ce soit à court ou à long terme, la mesure génère une augmentation de la
 
 ##### b) Impacts sociaux
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Le présent dispositif devrait, selon les travaux de la commission portant sur l’examen de la proposition de loi du député Julien Dive, rendre plus attractif le régime d’assurance vieillesse des non-salariés agricoles et offrirait notamment des perspectives plus favorables pour les jeunes agriculteurs qui s’installent.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet.
 
@@ -5743,11 +5743,11 @@ Cette mesure conduira à une baisse relative du niveau de vie des bénéficiaire
 
 A titre illustratif, en 2025, la pension moyenne mensuelle d’un retraité monopensionné, à carrière complète (un peu plus élevée que la pension moyenne de l’ensemble des assurés), se serait élevée à 2 166 € en l’absence de réforme (en tenant compte de la pension de base et de la pension complémentaire). Cela aurait représenté une hausse moyenne de sa pension de l’ordre de 43 € par rapport à 2024. Avec la mesure, en 2025, sa pension s’élèverait à 2 147 € en moyenne sur l’année, soit une progression de 23 € par rapport à sa pension moyenne 2024.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Sans objet
 
@@ -6018,11 +6018,11 @@ La mesure proposée permet d’améliorer les modalités de couverture des assur
 
 - La mesure vise à clarifier le périmètre de la rente ATMP tout en améliorant les modalités de couverture pour une grande majorité des assurés du régime général en cas d’accident du travail et maladie professionnelle.
 
-###### • Impact sur les jeunes
+###### Impact sur les jeunes
 
 Sans objet.
 
-###### • Impact sur les personnes en situation de handicap
+###### Impact sur les personnes en situation de handicap
 
 Les victimes d’accident du travail ou de maladie professionnelle peuvent connaître une situation de handicap. Aussi, l’amélioration de l’indemnisation de leur incapacité permanente aura un effet positif pour ces victimes.
 

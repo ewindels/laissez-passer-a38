@@ -181,9 +181,7 @@ Les autres recettes fiscales nettes s’établiraient à 19,7 Md€, soit une di
 
 En 2015, les recettes non fiscales s’établissent à 14,1 Md€, en baisse de - 0,2 Md€ par rapport à la loi de finances initiale. Cette évolution masque de fortes variations, avec d’une part une révision à la hausse de 1,3 Md€ des amendes prononcées par les autorités de la concurrence ; et d’autre part des révisions à la baisse de l’ordre de 1,4 Md€ :
 
-- révision à la baisse (- 0,5 Md€) du reversement attendu de la Compagnie française du commerce extérieur
-
-(COFACE) ;
+- révision à la baisse (- 0,5 Md€) du reversement attendu de la Compagnie française du commerce extérieur (COFACE) ;
 
 - révision à la baisse (- 0,5 Md€) des dividendes des sociétés non financières ;
 
@@ -275,9 +273,7 @@ La troisième loi de finances rectificative pour 2012 devrait minorer les recett
 
 Les autres mesures antérieures qui contribuent à l’évolution des recettes fiscales ont un im pact global de + 0,6 Md€ sur les recettes de l’État en 2016. Il s’agit notamment :
 
-- des baisses de cotisations patronales et de la réduction de la contribution sociale de solidarité des sociétés
-
-(C3S), décidées dans le cadre du Pacte de responsabilité et de solidarité (+ 1,8 Md€ d’impact en IS) ;
+- des baisses de cotisations patronales et de la réduction de la contribution sociale de solidarité des sociétés (C3S), décidées dans le cadre du Pacte de responsabilité et de solidarité (+ 1,8 Md€ d’impact en IS) ;
 
 - du contrecoup du plafonnement de la déductibilité des charges financières (- 0,7 Md€), adopté en LFI 2013 ;
 
@@ -356,38 +352,38 @@ Aucune modification des traitements comptables n’est envisagée pour 2016.
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 115 130 | -45 950 | 148 465 | -50 403 | 167 242 |
 | 1101 Impôt sur le revenu | 4 800 |  |  |  | 4 800 |
-| › ♦ Imposition à l'impôt sur le revenu des militaires de Djibouti | 4 800 |  |  |  | 4 800 |
+| › Imposition à l'impôt sur le revenu des militaires de Djibouti | 4 800 |  |  |  | 4 800 |
 | 1499 Recettes diverses |  |  |  | -460 000 | -460 000 |
-| › ♦ Contrecoup du prélèvement exceptionnel sur les chambres de commerce et d'industrie en 2015 |  |  |  | -500 000 | -500 000 |
-| › ♦ Plafonnement de la taxe annuelle sur les logements vacants affectée à l'ANAH |  |  |  | 40 000 | 40 000 |
+| › Contrecoup du prélèvement exceptionnel sur les chambres de commerce et d'industrie en 2015 |  |  |  | -500 000 | -500 000 |
+| › Plafonnement de la taxe annuelle sur les logements vacants affectée à l'ANAH |  |  |  | 40 000 | 40 000 |
 | 1501 Taxe intérieure de consommation sur les produits énergétiques |  | -45 950 |  | 424 000 | 378 050 |
-| › ♦ Affectation d'une part du produit de la TICPE en vue de la constitution de la ressource régionale pour l'apprentissage et actualisation de la fraction du tarif de la TICPE relative à la compensation financière des primes à l'apprentissage |  | 20 000 |  |  | 20 000 |
-| › ♦ Plafonnement du transfert de TICPE au profit de l'AFITF en 2016 |  |  |  | 424 000 | 424 000 |
-| › ♦ Compensation des transferts de compétences aux régions et aux départements par attribution d'une part du produit de la TICPE |  | -65 950 |  |  | -65 950 |
+| › Affectation d'une part du produit de la TICPE en vue de la constitution de la ressource régionale pour l'apprentissage et actualisation de la fraction du tarif de la TICPE relative à la compensation financière des primes à l'apprentissage |  | 20 000 |  |  | 20 000 |
+| › Plafonnement du transfert de TICPE au profit de l'AFITF en 2016 |  |  |  | 424 000 | 424 000 |
+| › Compensation des transferts de compétences aux régions et aux départements par attribution d'une part du produit de la TICPE |  | -65 950 |  |  | -65 950 |
 | 1601 Taxe sur la valeur ajoutée |  |  | 148 465 |  | 148 465 |
-| › ♦ Ajustement du transfert de TVA au profit des organismes de Sécurité sociale |  |  | 148 465 |  | 148 465 |
+| › Ajustement du transfert de TVA au profit des organismes de Sécurité sociale |  |  | 148 465 |  | 148 465 |
 | 1785 Produits des jeux exploités par la Française des jeux (hors paris sportifs) |  |  |  | 7 050 | 7 050 |
-| › ♦ Plafonnement du prélèvement sur les jeux exploités par la FdJ hors paris sportifs affecté au CNDS |  |  |  | 7 050 | 7 050 |
+| › Plafonnement du prélèvement sur les jeux exploités par la FdJ hors paris sportifs affecté au CNDS |  |  |  | 7 050 | 7 050 |
 | 1721 Timbre unique |  |  |  | 2 500 | 2 500 |
-| › ♦ Plafonnement 2016 des taxes affectées à l'ANTS et à l'OFII |  |  |  | 2 500 | 2 500 |
+| › Plafonnement 2016 des taxes affectées à l'ANTS et à l'OFII |  |  |  | 2 500 | 2 500 |
 | 1799 Autres taxes | 139 000 |  |  | -6 253 | 132 747 |
 | ♦ |  |  |  |  |  |
 | › Fixation des plafonds 2016 des taxes affectées aux opérateurs et à |  |  |  |  |  |
 | › divers organismes de service public |  |  |  | 8 747 | 8 747 |
-| › ♦ Plafonnement 2016 des taxes affectées à l'AMF et à l'ACP |  |  |  | -15 000 | -15 000 |
+| › Plafonnement 2016 des taxes affectées à l'AMF et à l'ACP |  |  |  | -15 000 | -15 000 |
 | ♦ |  |  |  |  |  |
 | › Réforme de l'aide juridique - réaffectation au budget général de l'Etat de |  |  |  |  |  |
 | › la taxe forfaitaire sur les actes des huissiers de justice | 21 000 |  |  |  | 21 000 |
-| › ♦ Rebudgétisation de la taxe sur l'archéologie préventive | 118 000 |  |  |  | 118 000 |
+| › Rebudgétisation de la taxe sur l'archéologie préventive | 118 000 |  |  |  | 118 000 |
 | › 1758 Droit de licence sur la rémunération des débitants de tabac | -28 670 |  |  |  | -28 670 |
-| ›› ♦ Impact droit licence sur la rémunération des débitants de tabac | -28 670 |  |  |  | -28 670 |
+| ›› Impact droit licence sur la rémunération des débitants de tabac | -28 670 |  |  |  | -28 670 |
 | › 1788 Prélèvement sur les paris sportifs |  |  |  | 2 300 | 2 300 |
-| ›› ♦ Plafonnement du prélèvement sur les paris sportifs en ligne de la FdJ et des nouveaux opérateurs agréés affecté au CNDS |  |  |  | 2 300 | 2 300 |
+| ›› Plafonnement du prélèvement sur les paris sportifs en ligne de la FdJ et des nouveaux opérateurs agréés affecté au CNDS |  |  |  | 2 300 | 2 300 |
 | › 1797 Taxe sur les transactions financières |  |  |  | -20 000 | -20 000 |
-| › ♦ Fixation du plafond 2016 de la taxe sur les transactions financières affectée à l'aide publique au développement |  |  |  | -20 000 | -20 000 |
+| › Fixation du plafond 2016 de la taxe sur les transactions financières affectée à l'aide publique au développement |  |  |  | -20 000 | -20 000 |
 | › Recettes non fiscales |  |  |  | 365 000 | 365 000 |
 | › 2698 Produits divers |  |  |  | 365 000 | 365 000 |
-| › ♦ Prélèvement en 2016 sur l'Agence de l'environnement et de la maîtrise de l'énergie au titre de la participation au redressement des finances publiques |  |  |  | 90 000 | 90 000 |
+| › Prélèvement en 2016 sur l'Agence de l'environnement et de la maîtrise de l'énergie au titre de la participation au redressement des finances publiques |  |  |  | 90 000 | 90 000 |
 | ♦ |  |  |  |  |  |
 | › Prélèvement en 2016 sur la Caisse de garantie du logement locatif social |  |  |  |  |  |
 | › au titre de la participation au redressement des finances publiques |  |  |  | 100 000 | 100 000 |
@@ -396,8 +392,8 @@ Aucune modification des traitements comptables n’est envisagée pour 2016.
 | › au redressement des finances publiques |  |  |  | 175 000 | 175 000 |
 | › Prélèvements sur les recettes de l'État | 1 592 |  |  |  | 1 592 |
 | › 3101 Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement | 1 592 |  |  |  | 1 592 |
-| ›› ♦ Recentralisation sanitaire et transfert du financement du Centre d'information, de dépistage, et de diagnostic des infections sexuellement transmissibles (CIDDIST) à l'Assurance-maladie | -908 |  |  |  | -908 |
-| ›› ♦ Suppression des missions de préfiguration MGP (métropole du Grand Paris) et MAMP (métropole Aix-Marseille Provence) - débasage du P307 à hauteur des montants qui avaient été pris sur la DGF en LFI 2014 | 2 500 |  |  |  | 2 500 |
+| ›› Recentralisation sanitaire et transfert du financement du Centre d'information, de dépistage, et de diagnostic des infections sexuellement transmissibles (CIDDIST) à l'Assurance-maladie | -908 |  |  |  | -908 |
+| ›› Suppression des missions de préfiguration MGP (métropole du Grand Paris) et MAMP (métropole Aix-Marseille Provence) - débasage du P307 à hauteur des montants qui avaient été pris sur la DGF en LFI 2014 | 2 500 |  |  |  | 2 500 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -413,26 +409,26 @@ Aucune modification des traitements comptables n’est envisagée pour 2016.
 | --- | --- | --- |
 |  | Recettes fiscales | -2 077 700 |
 | › 1101 | Impôt sur le revenu | -2 100 000 |
-| › | ♦ Baisse de l'impôt sur le revenu des ménages aux revenus moyens et modestes et indexation du barème | -2 100 000 |
+| › | Baisse de l'impôt sur le revenu des ménages aux revenus moyens et modestes et indexation du barème | -2 100 000 |
 | › 1301 | Impôt sur les sociétés | -2 700 |
-| › | ♦ Augmentation du plafond de la provision déductible de l'IS des groupements d'employeurs en pourcentage de la masse salariale | -2 000 |
-| › | ♦ Prorogation de l'amortissement accéléré pour les robots industriels | -700 |
+| › | Augmentation du plafond de la provision déductible de l'IS des groupements d'employeurs en pourcentage de la masse salariale | -2 000 |
+| › | Prorogation de l'amortissement accéléré pour les robots industriels | -700 |
 | › 1499 | Recettes diverses | 50 000 |
-| › | ♦ Relèvement du taux de la taxe spécifique assurant la contribution des banques au financement du fonds de soutien aux collectivités territoriales | 50 000 |
+| › | Relèvement du taux de la taxe spécifique assurant la contribution des banques au financement du fonds de soutien aux collectivités territoriales | 50 000 |
 | › 1601 | Taxe sur la valeur ajoutée | 5 000 |
-| › | ♦ Régime des ventes à distance : abaissement du seuil de 100 000 euros à 35 000 euros | 5 000 |
+| › | Régime des ventes à distance : abaissement du seuil de 100 000 euros à 35 000 euros | 5 000 |
 | › 1756 | Taxe générale sur les activités polluantes | -25 000 |
-| › | ♦ Suppression de la TGAP ICPE (taxe générale sur les activités polluantes pesant sur les installations classées pour la protection de l'environnement) | -25 000 |
+| › | Suppression de la TGAP ICPE (taxe générale sur les activités polluantes pesant sur les installations classées pour la protection de l'environnement) | -25 000 |
 | › 1782 | Taxes sur les stations et liaisons radioélectriques privées | -5 000 |
-|  | ♦ Suppression de la taxe administrative pesant sur les opérateurs de communications | -5 000 |
+|  | Suppression de la taxe administrative pesant sur les opérateurs de communications | -5 000 |
 | électroniques |  |  |
 |  | Remboursements et dégrèvements | 800 |
 | › 200-12-06 | Contribution à l'audiovisuel public | -3 200 |
-| › | ♦ Actualisation de la garantie des ressources de l'audiovisuel public | -3 200 |
+| › | Actualisation de la garantie des ressources de l'audiovisuel public | -3 200 |
 | › 201-01-01 | Autres dégrèvements | 2 000 |
-| › | ♦ Exonération temporaire de TFPB et de CFE - Dégrèvement exceptionnel au titre des impositions 2015 pour les activités pionnières de méthanisation agricole | 2 000 |
+| › | Exonération temporaire de TFPB et de CFE - Dégrèvement exceptionnel au titre des impositions 2015 pour les activités pionnières de méthanisation agricole | 2 000 |
 | › 201-02-01 | Autres dégrèvements | 2 000 |
-| › | ♦ Exonération temporaire de TFPB et de CFE - Dégrèvement exceptionnel au titre des impositions 2015 pour les activités pionnières de méthanisation agricole | 2 000 |
+| › | Exonération temporaire de TFPB et de CFE - Dégrèvement exceptionnel au titre des impositions 2015 pour les activités pionnières de méthanisation agricole | 2 000 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -657,9 +653,7 @@ Les mesures nouvelles antérieures au présent PLF viennent par ailleurs majorer
 
 - la transformation de la prime pour l’emploi dans le cadre de l’instauration de la prime d’activité (+ 2,0 Md€ dont + 1,8 Md€ sur la partie restituée de la prime pour l’emploi et + 0,2 Md€ sur la part restituée) ;
 
-- la montée en charge du crédit d’impôt pour la transition énergétique (CITE), mis en place en LFI 2015
-
-(- 0,4 Md€) ;
+- la montée en charge du crédit d’impôt pour la transition énergétique (CITE), mis en place en LFI 2015 (- 0,4 Md€) ;
 
 - l’impact en 2016 de la suppression du crédit d’impôt sur les intérêts d’emprunt dans le cadre de la réforme de l’accession à la propriété prévue en LFI 2011 (+ 0,5 Md€).
 
@@ -720,8 +714,8 @@ source : ORISON, fichier définitif, revenu 2013, LFR2014, incluant la réductio
 | --- | --- |
 | Effet de l'évolution spontanée de l'IR brut | 2 838 668 |
 | Mesures nouvelles, de périmètre ou de transfert | -2 095 200 |
-| ♦ Baisse de l'impôt sur le revenu des ménages aux revenus moyens et modestes et indexation du barème | -2 100 000 |
-| ♦ Imposition à l'impôt sur le revenu des militaires de Djibouti | 4 800 |
+| Baisse de l'impôt sur le revenu des ménages aux revenus moyens et modestes et indexation du barème | -2 100 000 |
+| Imposition à l'impôt sur le revenu des militaires de Djibouti | 4 800 |
 <!-- /tableau -->
 
 [^2]: 2 Législation applicable aux revenus de 2013 incluant la réduction d’impôt exceptionnelle en faveur des ménages modestes (art.1 de la LFR 2014-2) et la baisse du quotient familial à 1 500 €
@@ -947,9 +941,7 @@ Les mesures fiscales hors contentieux ont par ailleurs fortement impacté l’IS
 
 - la création du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE) a eu un effet budgétaire sur les recettes d’IS net de - 6,1 Md€ en 2014 ;
 
-- les restitutions de créances du crédit impôt recherche se sont établies en hausse par rapport à 2013
-
-(- 2,0 Md€), ce qui est la conséquence des mesures du plan de relance de 2009 ;
+- les restitutions de créances du crédit impôt recherche se sont établies en hausse par rapport à 2013 (- 2,0 Md€), ce qui est la conséquence des mesures du plan de relance de 2009 ;
 
 - les mesures d’élargissement d’assiette adoptées en loi de finances initiale pour 2013 ont eu un contrecoup en 2014, notamment la limitation de la déductibilité des charges financières (- 1,3 Md€) ainsi que le calcul de la quote-part pour frais et charges sur les plus-values brutes de cession de titres de participation et non plus les plus-values nettes (- 1,0 Md€) ;
 
@@ -980,9 +972,7 @@ Au total, une fois retraitée des recettes exceptionnelles de contentieux qui se
 
 - la limitation de la déductibilité des charges financières (+ 1,3 Md€) ;
 
-- l’impact des différentes mesures relatives à la contribution exceptionnelle à l’impôt sur les sociétés
-
-(- 0,7 Md€ au total) ;
+- l’impact des différentes mesures relatives à la contribution exceptionnelle à l’impôt sur les sociétés (- 0,7 Md€ au total) ;
 
 - l’impact des mesures fiscales adoptées en LFR 2 pour 2014 (+ 1,0 Md€), notamment la non-déductibilité à l’IS de plusieurs taxes.
 
@@ -1191,11 +1181,11 @@ La prévision de CSB nette pour 2016 s’établit ainsi à 1,03 Md€ (dont 1,19
 <!-- p. 41 -->
 <!-- entete-page: PLF 2016 CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS Recettes fiscales nettes Voies et Moyens I 41 -->
 
-♦ Non déductibilité du résultat fiscal des contributions versées par les établissements bancaires au fonds de garantie des dépôts et de résolution (FGDR) en 2015 et au fonds de résolution unique à compter de 2016. Ajout d'un X à l'article 209 du code général des impôts.
+- Non déductibilité du résultat fiscal des contributions versées par les établissements bancaires au fonds de garantie des dépôts et de résolution (FGDR) en 2015 et au fonds de résolution unique à compter de 2016. Ajout d'un X à l'article 209 du code général des impôts.
 
 3 903
 
-♦ Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. Impact CSB
+- Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. Impact CSB
 
 -3 903
 
@@ -1475,15 +1465,15 @@ Cette prévision repose sur les hypothèses suivantes :
 
 Mesures de la loi de finances initiale pour 2014
 
-♦ Entrée en vigueur progresive du relèvement à 20% du taux de TVA applicable aux activités des centres équestres. 2 082
+- Entrée en vigueur progresive du relèvement à 20% du taux de TVA applicable aux activités des centres équestres. 2 082
 
-♦ Abaissement à 5,5% du taux de TVA applicable à la construction et à la rénovation de logements sociaux. Suppression du taux réduit de TVA sur la construction de logements sociaux situés entre 300 mètres et 500 mètres d'une zone ANRU pour les opérations pour lesquelles aucun permis de construire n'a été déposé avant le 31 décembre 2013 ou qui ne sont pas réalisées en application d'une convention d'aménagement. Dispositions applicables aux opérations dont le fait générateur intervient à compter du 1er janvier 2014. Modification de l'article 278 sexies du code général des impôts
+- Abaissement à 5,5% du taux de TVA applicable à la construction et à la rénovation de logements sociaux. Suppression du taux réduit de TVA sur la construction de logements sociaux situés entre 300 mètres et 500 mètres d'une zone ANRU pour les opérations pour lesquelles aucun permis de construire n'a été déposé avant le 31 décembre 2013 ou qui ne sont pas réalisées en application d'une convention d'aménagement. Dispositions applicables aux opérations dont le fait générateur intervient à compter du 1er janvier 2014. Modification de l'article 278 sexies du code général des impôts
 
 -138 000
 
-♦ Aménagement des taxes intérieures de consommation sur les produits énergétiques. Impact en TVA. 157 000
+- Aménagement des taxes intérieures de consommation sur les produits énergétiques. Impact en TVA. 157 000
 
-♦ Introduction du taux intermédiaire de TVA, au bénéfice des investisseurs institutionnels, pour la construction de logements intermédiaires réalisées dans le cadre d'opérations de contruction mixtes dans des ensembles immobiliers comprenant au moins 25% de surface de logements sociaux. L'opération doit avoir fait l'objet d'un agrément préalable. Création de l'article 279-0 bis A du code général des impôts. Dispositions applicables aux opérations pour lesquelles l'ouverture du chantier est intervenue à compter du 1er janvier 2014.
+- Introduction du taux intermédiaire de TVA, au bénéfice des investisseurs institutionnels, pour la construction de logements intermédiaires réalisées dans le cadre d'opérations de contruction mixtes dans des ensembles immobiliers comprenant au moins 25% de surface de logements sociaux. L'opération doit avoir fait l'objet d'un agrément préalable. Création de l'article 279-0 bis A du code général des impôts. Dispositions applicables aux opérations pour lesquelles l'ouverture du chantier est intervenue à compter du 1er janvier 2014.
 
 -3 727
 
@@ -2090,7 +2080,7 @@ En 2016, le niveau des recettes devrait s’élever à 268 M€. La forte hausse
 | --- | --- |
 | Effet de l'évolution spontanée | 52 325 |
 | Mesures nouvelles, de périmètre ou de transfert | 2 500 |
-| ♦ Plafonnement 2016 des taxes affectées à l'ANTS et à l'OFII | 2 500 |
+| Plafonnement 2016 des taxes affectées à l'ANTS et à l'OFII | 2 500 |
 <!-- /tableau -->
 
 ### Autres taxes intérieures (ligne 1753)
@@ -2207,7 +2197,7 @@ En 2016, la prévision de recettes au titre du droit de licence sur la rémunér
 | --- | --- |
 | Effet de l'évolution spontanée | 750 |
 | Mesures nouvelles, de périmètre ou de transfert | -28 670 |
-| ♦ Impact droit licence sur la rémunération des débitants de tabac | -28 670 |
+| Impact droit licence sur la rémunération des débitants de tabac | -28 670 |
 <!-- /tableau -->
 
 ### Taxe de l'aviation civile (ligne 1780)
@@ -2222,7 +2212,7 @@ Taxe de l'aviation civile (ligne 1780)
 |  | Deuxième loi de finances rectificative pour 2014 |  |
 <!-- /tableau -->
 
-♦ Application d'une exonération de 50% de taxe d'aviation civile sur les passagers en correspondance à compter du 1er avril 2015 et exonération à compter de 2016. Modification de l'article 302 bis K du code général des impôts. -29 000
+- Application d'une exonération de 50% de taxe d'aviation civile sur les passagers en correspondance à compter du 1er avril 2015 et exonération à compter de 2016. Modification de l'article 302 bis K du code général des impôts. -29 000
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2016 -->
@@ -2248,7 +2238,7 @@ Les recouvrements sont estimés à 26 M€ pour 2016, en baisse par rapport au r
 | --- | --- |
 | Effet de l'évolution spontanée | 750 |
 | Mesures nouvelles, de périmètre ou de transfert | -5 000 |
-| ♦ Suppression de la taxe administrative pesant sur les opérateurs de communications électroniques | -5 000 |
+| Suppression de la taxe administrative pesant sur les opérateurs de communications électroniques | -5 000 |
 <!-- /tableau -->
 
 ### Produits des jeux exploités par la Française des jeux (hors paris sportifs) (ligne 1785)
@@ -2270,7 +2260,7 @@ En 2016, le produit des jeux exploités par la Française des jeux est attendu e
 | --- | --- |
 | Effet de l'évolution spontanée | 52 560 |
 | Mesures nouvelles, de périmètre ou de transfert | 7 050 |
-| ♦ Plafonnement du prélèvement sur les jeux exploités par la FdJ hors paris sportifs affecté au CNDS | 7 050 |
+| Plafonnement du prélèvement sur les jeux exploités par la FdJ hors paris sportifs affecté au CNDS | 7 050 |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2389,7 +2379,7 @@ En 2016, les recettes de taxe sur les transactions financières devraient s’é
 | --- | --- |
 | Effet de l'évolution spontanée | 42 750 |
 | Mesures nouvelles, de périmètre ou de transfert | -20 000 |
-| ♦ Fixation du plafond 2016 de la taxe sur les transactions financières affectée à l'aide publique au développement | -20 000 |
+| Fixation du plafond 2016 de la taxe sur les transactions financières affectée à l'aide publique au développement | -20 000 |
 <!-- /tableau -->
 
 ### Impositions forfaitaires sur les entreprises de réseaux (affectation temporaire à l'Etat en 2010) (ligne 1798)
@@ -2818,7 +2808,7 @@ Taxe intérieure sur les produits pétroliers : 04
 | --- | --- |
 | Effet de l'évolution spontanée | 0 |
 | Mesures nouvelles, de périmètre ou de transfert | -3 200 |
-| ♦ Actualisation de la garantie des ressources de l'audiovisuel public | -3 200 |
+| Actualisation de la garantie des ressources de l'audiovisuel public | -3 200 |
 | Remboursements et dégrèvements liés à la gestion des produits de l’État |  |
 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01 | (en milliers d'euros) |
 | › Effet de l'évolution spontanée | 17 000 |
@@ -5340,43 +5330,43 @@ L’organisation du classement par catégorie du Secteur local et en différents
 | › SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L'URBANISME | 3 270 | 3 297 | 3 428 |
 | › Taxes spéciales d'équipement | 494 | 508 | 593 |
 | Organisme bénéficiaire : |  |  |  |
-| › ♦ Etablissement public foncier de Lorraine | 23 | 23 | 25 |
-| › ♦ Etablissement public foncier de Normandie | 13 | 13 | 14 |
-| › ♦ Etablissement public d'aménagement en Guyane | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier de l'Ouest Rhône-Alpes | 28 | 28 | 31 |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côte d'Azur | 50 | 50 | 84 |
-| › ♦ Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Dauphiné | 10 | 12 | 12 |
-| › ♦ Etablissement public foncier local de la Réunion | 13 | 13 | 13 |
-| › ♦ Etablissement public foncier local du département de la Haute-Savoie | 5 | 9 | 9 |
-| › ♦ Etablissement public foncier local des collectivités de Côte-d'Or | 3 | 3 | 3 |
-| › ♦ Etablissement public foncier de la région Ile-de-France | 108 | 109 | 193 |
-| › ♦ Etablissement public foncier des Hauts-de-Seine | 16 | 16 |  |
-| › ♦ Etablissement public foncier des Yvelines | 21 | 21 |  |
-| › ♦ Etablissement public foncier Nord-Pas-de-Calais | 80 | 80 | 80 |
-| › ♦ Etablissement public foncier local du Pays basque | 6 | 6 | 6 |
-| › ♦ Etablissement public foncier local de l'Ain | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local de la Savoie | 3 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Doubs | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier du Val d'Oise | 12 | 12 |  |
-| › ♦ Etablissement public foncier local des Landes |  | 2 | 2 |
-| › ♦ Etablissement public foncier local de Perpignan-Méditerranée | 5 | 5 | 5 |
-| › ♦ Etablissement public foncier local du Grand Toulouse | 15 | 15 | 15 |
-| › ♦ Etablissement public foncier local du département de l'Oise | 6 | 7 | 7 |
-| › ♦ Etablissement public foncier de Poitou Charentes | 11 | 9 | 10 |
-| › ♦ Etablissement public foncier de Languedoc Roussillon | 16 | 16 | 20 |
-| › ♦ Etablissement public foncier de Bretagne | 22 | 20 | 22 |
-| › ♦ Etablissement public foncier de Vendée | 7 | 8 | 8 |
-| › ♦ Etablissement public foncier local du Bas Rhin |  |  | 3 |
-| › ♦ Etablissement public foncier local de Montauban | 0 | 1 | 1 |
-| › ♦ Etablissement public foncier local du Loiret | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier local Béarn - Pyrénées | 1 | 3 | 3 |
-| › ♦ Etablissement public foncier local de Castre Mazamet | 0 | 1 | 1 |
-| › ♦ Etablissement public foncier local d'Agen | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier local de Martinique | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local de Loire Atlantique |  | 0 | 0 |
-| › ♦ Etablissement public foncier local de Guadeloupe |  | 2 | 2 |
-| › ♦ Etablissement public foncier local de Mayenne |  | 0 | 0 |
+| › Etablissement public foncier de Lorraine | 23 | 23 | 25 |
+| › Etablissement public foncier de Normandie | 13 | 13 | 14 |
+| › Etablissement public d'aménagement en Guyane | 2 | 2 | 2 |
+| › Etablissement public foncier de l'Ouest Rhône-Alpes | 28 | 28 | 31 |
+| › Etablissement public foncier de Provence-Alpes-Côte d'Azur | 50 | 50 | 84 |
+| › Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 4 | 4 |
+| › Etablissement public foncier local du Dauphiné | 10 | 12 | 12 |
+| › Etablissement public foncier local de la Réunion | 13 | 13 | 13 |
+| › Etablissement public foncier local du département de la Haute-Savoie | 5 | 9 | 9 |
+| › Etablissement public foncier local des collectivités de Côte-d'Or | 3 | 3 | 3 |
+| › Etablissement public foncier de la région Ile-de-France | 108 | 109 | 193 |
+| › Etablissement public foncier des Hauts-de-Seine | 16 | 16 |  |
+| › Etablissement public foncier des Yvelines | 21 | 21 |  |
+| › Etablissement public foncier Nord-Pas-de-Calais | 80 | 80 | 80 |
+| › Etablissement public foncier local du Pays basque | 6 | 6 | 6 |
+| › Etablissement public foncier local de l'Ain | 4 | 4 | 4 |
+| › Etablissement public foncier local de la Savoie | 3 | 4 | 4 |
+| › Etablissement public foncier local du Doubs | 4 | 4 | 4 |
+| › Etablissement public foncier du Val d'Oise | 12 | 12 |  |
+| › Etablissement public foncier local des Landes |  | 2 | 2 |
+| › Etablissement public foncier local de Perpignan-Méditerranée | 5 | 5 | 5 |
+| › Etablissement public foncier local du Grand Toulouse | 15 | 15 | 15 |
+| › Etablissement public foncier local du département de l'Oise | 6 | 7 | 7 |
+| › Etablissement public foncier de Poitou Charentes | 11 | 9 | 10 |
+| › Etablissement public foncier de Languedoc Roussillon | 16 | 16 | 20 |
+| › Etablissement public foncier de Bretagne | 22 | 20 | 22 |
+| › Etablissement public foncier de Vendée | 7 | 8 | 8 |
+| › Etablissement public foncier local du Bas Rhin |  |  | 3 |
+| › Etablissement public foncier local de Montauban | 0 | 1 | 1 |
+| › Etablissement public foncier local du Loiret | 2 | 2 | 2 |
+| › Etablissement public foncier local Béarn - Pyrénées | 1 | 3 | 3 |
+| › Etablissement public foncier local de Castre Mazamet | 0 | 1 | 1 |
+| › Etablissement public foncier local d'Agen | 0 | 0 | 0 |
+| › Etablissement public foncier local de Martinique | 4 | 4 | 4 |
+| › Etablissement public foncier local de Loire Atlantique |  | 0 | 0 |
+| › Etablissement public foncier local de Guadeloupe |  | 2 | 2 |
+| › Etablissement public foncier local de Mayenne |  | 0 | 0 |
 | › Textes législatifs : ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du code général des impôts; art. L321-1 et L324-1 du code de l'urbanisme |  |  |  |
 | › Participation des employeurs à l'effort de construction (PEEC) Organisme bénéficiaire : ♦ Organismes collecteurs divers prévus à l'article R. 313-21 et suivants du code de la construction et de l'habitation Textes législatifs : ♦ Art. L. 313-1 du code de la construction et de l'habitation | 1 679 | 1 651 | 1 651 |
 | › Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France Organisme bénéficiaire : ♦ Union d'économie sociale du logement (UESL) Textes législatifs : ♦ Art 231 ter du Code général des impôts. Affectation partielle votée en LFI 2006 (Art.57-II-1) | 133 | 133 | 133 |
@@ -5429,30 +5419,30 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | État |  |  |  |  |  |
 | Impôt net sur le revenu |  |  |  |  |  |
 | Deuxième loi de finances rectificative pour 2014 |  |  |  |  |  |
-| › ♦ Suppression de la prime pour l’emploi. Abrogation de l'article 200 sexies du code général des impôts. Dispositions applicables à compter de l’imposition des revenus de l’année 2015. | 0 | 150 | 150 | 150 | 150 |
-| › ♦ Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | 0 | -4 | -16 | -25 | -25 |
-| › ♦ Prorogation d'un an de l'exonération sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises avant le 31 décembre 2015. Modification de l'article 44 quindecies du code général des impôts. | 0 | -1 | -1 | -1 | -1 |
-| › ♦ Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou implantent une activité dans une ZFU territoire entrepreneur entre le 1er janvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. | 0 | -5 | -17 | -29 | -29 |
-| › ♦ Prorogation de trois ans jusqu'en 2017 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser. Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | 0 | -1 | -1 | -2 | -2 |
-| › ♦ Prorogation de quatre ans jusqu'en 2020 du crédit d'impôt pour investissement en Corse et suppression de la réduction de moitié du taux prévue à compter des exercices ouverts à partir du | 0 | -2 | -2 | -4 | -4 |
+| › Suppression de la prime pour l’emploi. Abrogation de l'article 200 sexies du code général des impôts. Dispositions applicables à compter de l’imposition des revenus de l’année 2015. | 0 | 150 | 150 | 150 | 150 |
+| › Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | 0 | -4 | -16 | -25 | -25 |
+| › Prorogation d'un an de l'exonération sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises avant le 31 décembre 2015. Modification de l'article 44 quindecies du code général des impôts. | 0 | -1 | -1 | -1 | -1 |
+| › Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou implantent une activité dans une ZFU territoire entrepreneur entre le 1er janvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. | 0 | -5 | -17 | -29 | -29 |
+| › Prorogation de trois ans jusqu'en 2017 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser. Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | 0 | -1 | -1 | -2 | -2 |
+| › Prorogation de quatre ans jusqu'en 2020 du crédit d'impôt pour investissement en Corse et suppression de la réduction de moitié du taux prévue à compter des exercices ouverts à partir du | 0 | -2 | -2 | -4 | -4 |
 | › 1er janvier 2015. Modification du premier alinéa de l'article 244 quater E du code général des impôts, abrogation du 2° du II et suppression de la dernière phrase du III de l'article 39 de la loi n°2011-1978. |  |  |  |  |  |
-| › ♦ Suppression de la prime pour l’emploi. Abrogation de l'article 200 sexies du code général des impôts. Dispositions applicables à compter de l’imposition des revenus de l’année 2015. | 0 | 1 825 | 1 825 | 1 825 | 1 825 |
+| › Suppression de la prime pour l’emploi. Abrogation de l'article 200 sexies du code général des impôts. Dispositions applicables à compter de l’imposition des revenus de l’année 2015. | 0 | 1 825 | 1 825 | 1 825 | 1 825 |
 | › Impôt net sur les sociétés Loi de financement de la sécurité sociales pour 2016. ♦ Pacte: effet en impôt sur les sociétés des allègements 2016 Loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques. ♦ Mesure de suramortissement pour les entreprises Deuxième loi de finances rectificative pour 2014 ♦ Non déductibilité du résultat fiscal de la taxe sur les locaux à usage commercial ou de bureaux d’Ile-de-France. Ajout d'un IX à l'article 231 ter du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. ♦ Non déductibilité du résultat fiscal de la taxe sur les excédents de provisions des entreprises d’assurances de dommages. Ajout d'un alinéa à l'article 235 ter X du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. ♦ Non déductibilité du résultat fiscal de la taxe de risque systémique. Ajout d'un 3 au V de l'article 235 ter ZE du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. ♦ Non déductibilité du résultat fiscal des contributions versées par les établissements bancaires au fonds de garantie des dépôts et de résolution (FGDR) en 2015 et au fonds de résolution unique à compter de 2016. Ajout d'un X à l'article 209 du code général des impôts. ♦ Prorogation de six ans jusqu'en 2020 de l'exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d'aide à finalité régionale. Modification de l'article 44 sexies du code général des impôts. | 0 -380 83 24 286 348 0 | 434 -530 283 33 370 436 -4 | 434 -530 179 27 329 474 -16 | 434 -530 179 27 334 488 -25 | 434 -530 179 27 334 488 -25 |
-| › ♦ Prorogation de six ans jusqu'en 2020 de l'exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté. Modification de l'article 44 septies du code général des impôts. | 0 | -2 | -10 | -14 | -14 |
-| › ♦ Prorogation d'un an de l'exonération sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises avant le 31 décembre 2015. Modification de l'article 44 quindecies du code général des impôts. | 0 | -1 | -1 | -1 | -1 |
-| › ♦ Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou | 0 | -3 | -11 | -20 | -20 |
+| › Prorogation de six ans jusqu'en 2020 de l'exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté. Modification de l'article 44 septies du code général des impôts. | 0 | -2 | -10 | -14 | -14 |
+| › Prorogation d'un an de l'exonération sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises avant le 31 décembre 2015. Modification de l'article 44 quindecies du code général des impôts. | 0 | -1 | -1 | -1 | -1 |
+| › Prorogation de six ans de l'exonération du bénéfice réalisé par les entreprises qui créent ou | 0 | -3 | -11 | -20 | -20 |
 | › implantent une activité dans une ZFU territoire entrepreneur entre le 1er janvier 2015 et le 31 décembre 2020. Abaissement du plafond de bénéfice exonéré à 50 000 € au lieu de 100 000 €. |  |  |  |  |  |
 | › Dénomination "Zone franche urbaine - territoire entrepreneur". Modification de l'article 44 octies A du code général des impôts. |  |  |  |  |  |
-| › ♦ Réforme du crédit d’impôt en faveur de la production phonographique qui est prorogé de trois | 0 | -2 | -13 | -13 | -13 |
+| › Réforme du crédit d’impôt en faveur de la production phonographique qui est prorogé de trois | 0 | -2 | -13 | -13 | -13 |
 | › ans. Réduction à 1 an du critère d'ancienneté pour être éligible au crédit d'impôt. Possibilité dans certains cas de prendre en compte une partie du gérant pour les PME et micro-entreprises. Pour les autres entreprises, suppression du mécanisme de la décote et réduction du taux du crédit d'impôt de 20% à 15%. Relèvement du plafond annuel du crédit d'impôt par entreprise de 0,8 M€ à 1,1 M€. Modification de l'article 220 octies du code général des impôts. Dispositions applicables aux dépenses engagées à compter du 1er janvier 2015 après autorisation du dispositif par la Commission européenne au titre des aides d'État. |  |  |  |  |  |
-| › ♦ Prorogation de trois ans jusqu'en 2017 de la provision pour investissements en faveur des entreprises de presse. Modification de l'article 39 bis A du code général des impôts. | 0 | -2 | -2 | -2 | -2 |
-| › ♦ Prorogation de trois ans jusqu'en 2017 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser. Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | 0 | -1 | -3 | -4 | -4 |
-| › ♦ Prorogation de quatre ans jusqu'en 2020 du crédit d'impôt pour investissement en Corse et suppression de la réduction de moitié du taux prévue à compter des exercices ouverts à partir du 1er janvier 2015. Modification du premier alinéa de l'article 244 quater E du code général des impôts, abrogation du 2° du II et suppression de la dernière phrase du III de l'article 39 de la loi n°2011-1978. | 0 | -18 | -18 | -36 | -36 |
-| › ♦ Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. | -348 | -436 | -475 | -489 | -489 |
+| › Prorogation de trois ans jusqu'en 2017 de la provision pour investissements en faveur des entreprises de presse. Modification de l'article 39 bis A du code général des impôts. | 0 | -2 | -2 | -2 | -2 |
+| › Prorogation de trois ans jusqu'en 2017 de l'exonération des bénéfices des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser. Modification des deux premières phrases du premier alinéa du I de l'article 44 duodecies du code général des impôts. | 0 | -1 | -3 | -4 | -4 |
+| › Prorogation de quatre ans jusqu'en 2020 du crédit d'impôt pour investissement en Corse et suppression de la réduction de moitié du taux prévue à compter des exercices ouverts à partir du 1er janvier 2015. Modification du premier alinéa de l'article 244 quater E du code général des impôts, abrogation du 2° du II et suppression de la dernière phrase du III de l'article 39 de la loi n°2011-1978. | 0 | -18 | -18 | -36 | -36 |
+| › Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. | -348 | -436 | -475 | -489 | -489 |
 | › Taxe nette sur la valeur ajoutée Deuxième loi de finances rectificative pour 2014 ♦ Subordonner l’application du régime de TVA sur la marge ainsi que la délivrance du certificat fiscal (quitus fiscal) exigé pour pouvoir immatriculer la voiture en France à la justification du régime de TVA appliqué par le vendeur initial étranger titulaire du certificat d’immatriculation. Création de l'article 297 G du code général des impôts. Dispositions applicables aux livraisons de véhicules réalisées à compter du 1er juillet 2015 et aux certificats délivrés au titre des acquisitions intracommunautaires réalisées à compter de cette même date. Mesures de la loi de finances initiale pour 2014 ♦ Entrée en vigueur progresive du relèvement à 20% du taux de TVA applicable aux activités des centres équestres. | 50 21 | 100 23 | 100 23 | 100 23 | 100 23 |
 | › Autres impôts directs et taxes assimilées Décret du 22 décembre 2014 pris pour l'application de l'article 1717 du code général des impôts relatif au paiement fractionné ou différé des droits d'enregistrement ou de la taxe de publicité foncière. ♦ Réforme du régime des paiements fractionnés et différés Deuxième loi de finances rectificative pour 2014 ♦ Application d'une exonération de 50% de taxe d'aviation civile sur les passagers en correspondance à compter du 1er avril 2015 et exonération à compter de 2016. Modification de l'article 302 bis K du code général des impôts. ♦ Taux réduit de 1,27 €/Twh pour les installations intensives en énergie non soumises aux quotas | 509 -24 -94 | 860 -53 -212 | 1 211 -53 -212 | 1 232 -53 -212 | 1 232 -53 -212 |
 | › Contribution sociale nette sur les bénéfices des sociétés Deuxième loi de finances rectificative pour 2014 ♦ Non déductibilité du résultat fiscal de la taxe sur les locaux à usage commercial ou de bureaux d’Ile-de-France. Ajout d'un IX à l'article 231 ter du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. ♦ Non déductibilité du résultat fiscal de la taxe sur les excédents de provisions des entreprises d’assurances de dommages. Ajout d'un alinéa à l'article 235 ter X du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. ♦ Non déductibilité du résultat fiscal de la taxe de risque systémique. Ajout d'un 3 au V de l'article 235 ter ZE du code général des impôts. Modification du 4° du 1 de l'article 39 du même code. ♦ Non déductibilité du résultat fiscal des contributions versées par les établissements bancaires au fonds de garantie des dépôts et de résolution (FGDR) en 2015 et au fonds de résolution unique à compter de 2016. Ajout d'un X à l'article 209 du code général des impôts. | 3 1 9 10 | 9 1 12 14 | 6 1 11 16 | 6 1 11 16 | 6 1 11 16 |
-| › ♦ Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. Impact CSB | -10 | -14 | -15 | -15 | -15 |
+| › Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. Impact CSB | -10 | -14 | -15 | -15 | -15 |
 <!-- /tableau -->
 
 <!-- p. 183 -->

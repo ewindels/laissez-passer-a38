@@ -1640,11 +1640,11 @@ Le programme 105 a bénéficié d’ouverture de crédits au titre des fonds de 
 <!-- tableau id=p044-t720 pages=44 -->
 |  |
 | --- |
-| • 1-1-00637 Participation de la Commission européenne aux dépenses relatives l’action de la France en Europe et dans le monde : 268 811,89 € ; |
-| • 1-2-00286 Participation du FIPHFP à l’insertion des personnes en situation de handicap : 248 520,95 € ; |
-| • 1-2-00289 Participation de tiers métropolitains aux dépenses de coopération militaire et de sécurité exposées par la France : 30 250,00 € ; |
-| • 1-2-00641 Participations diverses aux dépenses du centre de crise et de soutien : 198 662,59 € ; |
-| • 1-3-00240 Contributions au financement des dépenses de représentation des postes l’étranger : 7 774 974,56 € ; |
+| 1-1-00637 Participation de la Commission européenne aux dépenses relatives l’action de la France en Europe et dans le monde : 268 811,89 € ; |
+| 1-2-00286 Participation du FIPHFP à l’insertion des personnes en situation de handicap : 248 520,95 € ; |
+| 1-2-00289 Participation de tiers métropolitains aux dépenses de coopération militaire et de sécurité exposées par la France : 30 250,00 € ; |
+| 1-2-00641 Participations diverses aux dépenses du centre de crise et de soutien : 198 662,59 € ; |
+| 1-3-00240 Contributions au financement des dépenses de représentation des postes l’étranger : 7 774 974,56 € ; |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -2059,11 +2059,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 34 679 235 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5008,11 +5004,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7143,11 +7135,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 193 570 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

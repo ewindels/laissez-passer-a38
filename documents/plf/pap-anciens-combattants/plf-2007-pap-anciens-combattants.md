@@ -2892,9 +2892,7 @@ La subvention attribuée à l’Office national des anciens combattants et victi
 
 - aux dépenses d’animation dans les établissements de l’ONAC ;
 
-- aux subventions attribuées aux Offices en outre-mer (Polynésie Française, Nouvelle Calédonie) et à l'étranger
-
-(Pondichéry) ;
+- aux subventions attribuées aux Offices en outre-mer (Polynésie Française, Nouvelle Calédonie) et à l'étranger (Pondichéry) ;
 
 - aux dépenses sociales diverses, consacrées aux pensionnaires des établissements (rentes accident du travail servies à certains stagiaires des Ecoles de réinsertion professionnelle (ERP), frais de vaccination des résidents des maisons de retraite) ;
 

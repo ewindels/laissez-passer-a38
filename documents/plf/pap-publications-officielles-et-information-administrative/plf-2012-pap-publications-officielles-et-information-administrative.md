@@ -1127,13 +1127,7 @@ ACTION n° 01 : Diffusion légale
 
 Ce poste de dépenses regroupe les crédits demandés pour les activités centrées sur la transparence économique et financière et de l’accès au droit pour 28 884 126 € d’autorisation d’engagement et 29 062 547 € de crédits de paiement. Ces crédits se répartissent sur les principaux postes suivants (en AE et en CP) :
 
-- les salaires et charges des personnels mutualisés et non mutualisés de la SACI-JO affectés dans les deux départements qui relèvent de cette action pour 19 778 000 €, - la rémunération des concentrateurs d’annonces (6 550 000 €) et des greffes des tribunaux de commerce
-
-(2 200 000 €) pour la collecte des annonces, - les honoraires d’avocats, de frais d’actes et de contentieux pour 200 000 €, - la rémunération de l’office spécial de publicité (OSP) pour la gestion des annonces publiées au BODACC
-
-(100 000 €), - la documentation (10 000 €), les frais de colloques et de séminaires (10 000 €), les cotisations d’adhésion auprès
-
-d’organismes interprofessionnels (5 376 €) et les frais de déplacement (3 500 €). En outre, il est prévu 27 000 € d’AE et 205 421 € de CP pour le financement de conventions de recherche avec l’Ecole des mines, déjà en cours en 2011 ou entrant en vigueur en 2012, dans le cadre de différents projets comme des développements de plate forme technique de production d’ouvrages, « Légimobile » ou bien encore la confection d’outils statistiques. ACTION n° 02 : Edition et information administratives
+- les salaires et charges des personnels mutualisés et non mutualisés de la SACI-JO affectés dans les deux départements qui relèvent de cette action pour 19 778 000 €, - la rémunération des concentrateurs d’annonces (6 550 000 €) et des greffes des tribunaux de commerce (2 200 000 €) pour la collecte des annonces, - les honoraires d’avocats, de frais d’actes et de contentieux pour 200 000 €, - la rémunération de l’office spécial de publicité (OSP) pour la gestion des annonces publiées au BODACC (100 000 €), - la documentation (10 000 €), les frais de colloques et de séminaires (10 000 €), les cotisations d’adhésion auprès d’organismes interprofessionnels (5 376 €) et les frais de déplacement (3 500 €). En outre, il est prévu 27 000 € d’AE et 205 421 € de CP pour le financement de conventions de recherche avec l’Ecole des mines, déjà en cours en 2011 ou entrant en vigueur en 2012, dans le cadre de différents projets comme des développements de plate forme technique de production d’ouvrages, « Légimobile » ou bien encore la confection d’outils statistiques. ACTION n° 02 : Edition et information administratives
 
 <!-- tableau id=p042-t635 pages=42 -->
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
@@ -1187,9 +1181,7 @@ CP ;
 
 - la sous-traitance d’impression pour 1 367 000 € en AE et en CP ;
 
-- la location d’une nouvelle presse numérique, de bâtiments modulaires, de surfaces de stockage de matériels
-
-(1 000 000 € en AE et 282 500 € en CP), de lecteurs-reproducteurs de microfiches et du logiciel de gestion de bibliothèque (21 169 € en AE et en CP) et le loyer payé à la Direction du Matériel de l’Armée de Terre pour l’occupation de ses locaux par le Centre d’Appel Interministériel à Metz (97 405 € en AE et en CP) et des locations diverses (20 000 € en AE et en CP) ;
+- la location d’une nouvelle presse numérique, de bâtiments modulaires, de surfaces de stockage de matériels (1 000 000 € en AE et 282 500 € en CP), de lecteurs-reproducteurs de microfiches et du logiciel de gestion de bibliothèque (21 169 € en AE et en CP) et le loyer payé à la Direction du Matériel de l’Armée de Terre pour l’occupation de ses locaux par le Centre d’Appel Interministériel à Metz (97 405 € en AE et en CP) et des locations diverses (20 000 € en AE et en CP) ;
 
 - l’acquisition de documentation et d’ouvrages pour les centres documentaires et le Centre d’Appel Interministériel de
 

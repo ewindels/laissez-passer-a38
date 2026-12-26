@@ -133,24 +133,28 @@ La mission « Gestion des finances publiques et des ressources humaines » regro
 
 La mission regroupe ainsi deux grandes catégories de programmes : 1) les programmes opérationnels de politique fiscale, comptable et douanière, pilotés par les deux grandes directions à réseaux du ministère des finances et des comptes publics (87 % des crédits de paiements de l’ensemble de la mission) :
 
-– le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » retrace les moyens consacrés aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales ainsi qu’au paiement des dépenses publiques et à la tenue des comptes publics. Il est intégralement mis en œuvre par les services de la direction générale des finances publiques (DGFiP) ;
+- le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » retrace les moyens consacrés aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales ainsi qu’au paiement des dépenses publiques et à la tenue des comptes publics. Il est intégralement mis en œuvre par les services de la direction générale des finances publiques (DGFiP) ;
 
 - le programme 302 « Facilitation et sécurisation des échanges » regroupe l’ensemble des crédits de la direction générale des douanes et droits indirects (DGDDI). Cette direction mène une double mission de lutte contre la fraude et de sécurisation des échanges internationaux. Elle assure également une mission fiscale et de régulation à travers le recouvrement des droits et taxes dans les domaines du dédouanement, de l'énergie, de l'environnement, des transports ou des tabacs et alcools.
 
 2) les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien (13 % des crédits de l’ensemble de la mission) :
 
-– le programme 148 « Fonction publique » regroupe les crédits consacrés à la formation interministérielle des fonctionnaires de l’État et à l’action sociale interministérielle ;
+- le programme 148 « Fonction publique » regroupe les crédits consacrés à la formation interministérielle des fonctionnaires de l’État et à l’action sociale interministérielle ;
 
-– le programme 218 « Conduite et pilotage des politiques économiques et financières » accueille les effectifs et les crédits du secrétariat général des ministères économiques et financiers (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets des ministres, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (centre interministériel de services informatiques relatifs aux ressources humaines, TRACFIN, service des achats de l’État, agence du patrimoine immatériel de l'État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation).
+- le programme 218 « Conduite et pilotage des politiques économiques et financières » accueille les effectifs et les crédits du secrétariat général des ministères économiques et financiers (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets des ministres, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (centre interministériel de services informatiques relatifs aux ressources humaines, TRACFIN, service des achats de l’État, agence du patrimoine immatériel de l'État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation).
 
-– le programme 309 « Entretien des bâtiments de l’État » retrace les crédits d’entretien lourd des bâtiments appartenant à l’État et occupés par ses services, avec une priorité d’action sur ceux constitués majoritairement de bureaux. Ce programme à vocation interministérielle s’inscrit dans le cadre de la politique immobilière de l’État, qui vise à le doter d’un parc immobilier plus économe des deniers publics, mieux adapté à ses missions et de meilleure qualité pour offrir de meilleures conditions de travail aux agents publics.
+- le programme 309 « Entretien des bâtiments de l’État » retrace les crédits d’entretien lourd des bâtiments appartenant à l’État et occupés par ses services, avec une priorité d’action sur ceux constitués majoritairement de bureaux. Ce programme à vocation interministérielle s’inscrit dans le cadre de la politique immobilière de l’État, qui vise à le doter d’un parc immobilier plus économe des deniers publics, mieux adapté à ses missions et de meilleure qualité pour offrir de meilleures conditions de travail aux agents publics.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion des finances publiques et des ressources humaines Mission 9 -->
 
 L’objectif de la mission est d’offrir à ses usagers un meilleur service au moindre coût, tout en rénovant la fonction publique. Dans ce cadre, les principaux enjeux de la mission « Gestion des finances publiques et des ressources humaines » sont les suivants :
 
-– optimiser la gestion fiscale et financière de l’État et du secteur public local au profit des usagers et des collectivités locales ; – garantir la sécurité et l’égalité de traitement des citoyens en assurant la lutte contre la fraude (fiscale, douanière et sociale) et la sécurisation des échanges de marchandises ; – renforcer la démarche de la gestion par la performance, lors de la préparation et de la mise en œuvre du budget ; – améliorer les moyens de gestion publique par le développement d’outils et de pratiques de mutualisation et de standardisation permettant de dégager des économies d’échelles, notamment dans les domaines de la gestion budgétaire et comptable, des achats et des prestations d’action sociale organisées au profit des fonctionnaires (chèques vacances, chèques emploi service universel pour la garde d’enfants etc.) ; – moderniser la gestion des ressources humaines dans la fonction publique et développer le dialogue social et l’action sociale.
+- optimiser la gestion fiscale et financière de l’État et du secteur public local au profit des usagers et des collectivités locales ;
+- garantir la sécurité et l’égalité de traitement des citoyens en assurant la lutte contre la fraude (fiscale, douanière et sociale) et la sécurisation des échanges de marchandises ;
+- renforcer la démarche de la gestion par la performance, lors de la préparation et de la mise en œuvre du budget ;
+- améliorer les moyens de gestion publique par le développement d’outils et de pratiques de mutualisation et de standardisation permettant de dégager des économies d’échelles, notamment dans les domaines de la gestion budgétaire et comptable, des achats et des prestations d’action sociale organisées au profit des fonctionnaires (chèques vacances, chèques emploi service universel pour la garde d’enfants etc.) ;
+- moderniser la gestion des ressources humaines dans la fonction publique et développer le dialogue social et l’action sociale.
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -1536,9 +1540,7 @@ Périmètre retenu pour les effectifs gérés : Le périmètre retenu intègre :
 
 - les agents en position d'activité et imputés sur le plafond d'emplois (dont agents en réorientation professionnelle) - les contractuels (dont ceux relevant de la jurisprudence dite "Berkani" de droit privé et de droit public) - les agents des ministères financiers faisant l'objet d'une gestion partagée, et imputés sur le PAE des ministères :
 
-→ agents MAD sortants, → agents détachés entrants, → agents en position normale d'activité "PNA" entrants, → militaires, → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de
-
-gestion).
+- agents MAD sortants, → agents détachés entrants, → agents en position normale d'activité "PNA" entrants, → militaires, → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
 
 En revanche ne sont pas comptabilisés :
 
@@ -6146,7 +6148,7 @@ Le SNDFR s’inscrit dans un processus de rationalisation de la filière fiscale
 
 La création de ce service permet d’assurer une cohérence dans la gestion commune de deux procédures fiscales qui concernent quasiment les mêmes opérateurs et donnent lieu à la production des mêmes pièces justificatives (en lien avec le programme de modernisation de l’action publique visant à supprimer la redondance dans la production de pièces justificatives par les redevables) :
 
-### – la perception de la taxe spéciale sur certains véhicules routiers (TSVR) ;
+- la perception de la taxe spéciale sur certains véhicules routiers (TSVR) ;
 
 - le traitement des demandes de remboursement partiel de la taxe intérieure de consommation sur les produits énergétiques (TICPE) déposées par les transporteurs routiers nationaux.
 

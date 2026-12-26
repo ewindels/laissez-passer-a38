@@ -2083,29 +2083,17 @@ Achat : un cadre de confiance pour tous les acteurs de la chaîne achat ».
 <!-- p. 59 -->
 <!-- entete-page: PLF Recours aux conseils extérieurs 57 -->
 
-- Évaluation et capitalisation : o La mise en place d’un dispositif d’évaluation des prestations et de capitalisation des livrables réalisés par
+- Évaluation et capitalisation : o La mise en place d’un dispositif d’évaluation des prestations et de capitalisation des livrables réalisés par les cabinets externes, afin de partager les travaux réalisés et de favoriser la montée en compétence des acteurs internes.
 
-les cabinets externes, afin de partager les travaux réalisés et de favoriser la montée en compétence des acteurs internes.
-
-- Procédures renforcées pour les marchés stratégiques : o Un examen obligatoire des marchés excédant certains seuils par le groupe de travail achat (GTA), garan-
-
-tissant la performance économique et la prise en compte des objectifs de responsabilité sociale et envi-ronnementale (RSE) ; o Un avis conforme du Responsable ministériel des achats (RMA) pour tous les marchés de prestations intel-
-
-lectuelles dépassant les seuils réglementaires.
+- Procédures renforcées pour les marchés stratégiques : o Un examen obligatoire des marchés excédant certains seuils par le groupe de travail achat (GTA), garan- tissant la performance économique et la prise en compte des objectifs de responsabilité sociale et envi-ronnementale (RSE) ; o Un avis conforme du Responsable ministériel des achats (RMA) pour tous les marchés de prestations intel- lectuelles dépassant les seuils réglementaires.
 
 ### 2.4.2) Mesures de contrôle interne déployées par le ministère
 
 Le dispositif présenté ci-dessus se traduit concrètement par un contrôle interne structuré, a priori et a posteriori, sur l’ensemble des prestations intellectuelles.
 
-- Contrôle a priori : o Une programmation annuelle des engagements ; o Une procédure de validation préalable des projets d’achat relevant du périmètre de l’instruction ministé-
+- Contrôle a priori : o Une programmation annuelle des engagements ; o Une procédure de validation préalable des projets d’achat relevant du périmètre de l’instruction ministé- rielle précitée, mise en œuvre au niveau ministériel (validation CME) ou au niveau directionnel. Le contrôle est ministériel pour les besoins dont le montant estimé est supérieur à 300 000 € TTC, ou pour les besoins en stratégie et politiques publiques quel que soit le montant.
 
-rielle précitée, mise en œuvre au niveau ministériel (validation CME) ou au niveau directionnel. Le contrôle est ministériel pour les besoins dont le montant estimé est supérieur à 300 000 € TTC, ou pour les besoins en stratégie et politiques publiques quel que soit le montant.
-
-- Contrôle a posteriori : o Un suivi technique et financier des prestations à périodicité semestrielle, visant à vérifier le respect des
-
-procédures et à analyser les éventuels écarts ; o Des contrôles bimestriels désormais opérationnels, fondés sur la note tripartite de la direction du budget, de la direction interministérielle de la transformation publique et de la direction des achats de l’État 6 mars 2024, encadrant le recours aux prestations intellectuelles, notamment via l’Union des groupements d’achats publics (UGAP) afin de veiller à l’alignement des directions et services des MEF sur la stratégie ministérielle d’achat ; o Chaque campagne donne lieu à un bilan circonstancié par direction, consolidé en une synthèse annuelle
-
-présentée au CME, garantissant transparence, cohérence et amélioration continue du dispositif.
+- Contrôle a posteriori : o Un suivi technique et financier des prestations à périodicité semestrielle, visant à vérifier le respect des procédures et à analyser les éventuels écarts ; o Des contrôles bimestriels désormais opérationnels, fondés sur la note tripartite de la direction du budget, de la direction interministérielle de la transformation publique et de la direction des achats de l’État 6 mars 2024, encadrant le recours aux prestations intellectuelles, notamment via l’Union des groupements d’achats publics (UGAP) afin de veiller à l’alignement des directions et services des MEF sur la stratégie ministérielle d’achat ; o Chaque campagne donne lieu à un bilan circonstancié par direction, consolidé en une synthèse annuelle présentée au CME, garantissant transparence, cohérence et amélioration continue du dispositif.
 
 ### 2.4.3) Développement et valorisation des compétences de conseil en interne
 

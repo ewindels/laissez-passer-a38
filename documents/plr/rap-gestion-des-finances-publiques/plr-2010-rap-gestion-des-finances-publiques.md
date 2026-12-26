@@ -1937,7 +1937,7 @@ Unités de mesures : Les unités de gestionnaires sont exprimées en ETP : l'éq
 
 - les agents en position d'activité et imputés sur le plafond d'emplois (dont agents en réorientation professionnelle) - les contractuels (dont les "Berkani" de droit privé et de droit public) - les agents des ministères financiers faisant l'objet d'une gestion partagée, et imputés sur le PAE des ministères :
 
-→ agents MAD sortants, → agents détachés entrants, → agents en position normale d'activité "PNA" entrants, → militaires, → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion). En revanche ne sont pas comptabilisés :
+- agents MAD sortants, → agents détachés entrants, → agents en position normale d'activité "PNA" entrants, → militaires, → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion). En revanche ne sont pas comptabilisés :
 
 - les personnels de statut d'administration centrale, - les mises à dispositions "entrantes" gratuites, - les mises à dispositions "sortantes" dont la rémunération est imputée sur un autre programme, - les détachés sortants, - les agents en position normale d’activité “PNA” sortants, - les disponibilités, - les positions hors cadre,
 
@@ -2129,9 +2129,7 @@ Le ratio moyen d’efficience bureautique pour la DGFiP rapporte la somme des d�
 
 - le temps partiel, qui conduit à décompter plus d’effectifs physiques, et donc plus de postes informatiques, que d’ETPT ;
 
-- les salles de formation des écoles et des services déconcentrés, équipées en permanence de micro-ordinateurs
-
-fixes. La quasi stabilité du nombre de postes, conjuguée à une baisse des dépenses entraîne une baisse du ratio d’efficience bureautique. En revanche, le ratio postes/agents reste stable à 1,29 comme en 2009.
+- les salles de formation des écoles et des services déconcentrés, équipées en permanence de micro-ordinateurs fixes. La quasi stabilité du nombre de postes, conjuguée à une baisse des dépenses entraîne une baisse du ratio d’efficience bureautique. En revanche, le ratio postes/agents reste stable à 1,29 comme en 2009.
 
 <!-- p. 69 -->
 <!-- entete-page: PLR 2010 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
@@ -3154,9 +3152,7 @@ Les crédits de fonctionnement ont concerné les postes de dépenses suivants (e
 
 - les loyers et charges connexes (0,90 M€) ;
 
-- le reste des dépenses est constitué d’achats de matériels ou de services, de frais d’entretien et d’autres dépenses
-
-spécifiques (1,1 M€). La supériorité de l’exécution sur la prévision traduit en partie le décalage dans le temps de certains chantiers, et a été couverte par une partie des reports de crédits disponibles, notamment en AE.
+- le reste des dépenses est constitué d’achats de matériels ou de services, de frais d’entretien et d’autres dépenses spécifiques (1,1 M€). La supériorité de l’exécution sur la prévision traduit en partie le décalage dans le temps de certains chantiers, et a été couverte par une partie des reports de crédits disponibles, notamment en AE.
 
 Par ailleurs, un redéploiement de crédits initialement budgétés en investissement a été opéré au profit des crédits de fonctionnement, afin de s’adapter aux nécessités de financement du programme, et notamment à l’importance du recours à la sous-traitance.
 
@@ -3638,9 +3634,7 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 
 - au numérateur : les coûts complets de gestion de la DGFiP, c’est à dire les charges de l’exercice se rapportant aux missions fiscales (programmes 156 et 311), complétées du déversement des programmes 309 « entretien des bâtiments de l’État » et 218 « conduite et pilotage des politiques économique et financière » ;
 
-- au dénominateur : le produit des impôts gérés par la DGFiP. Depuis le PAP 2011, cet indicateur est fondé sur des
-
-recettes brutes (restitutions d’impôts non déduites), conformément à la méthode préconisée par l’Inspection Générale des Finances pour la DGDDI. Cette méthode permet également de mieux retracer la charge de travail liée à la gestion des impôts, en mettant en phase les recettes avec les coûts : coûts liés à la collecte et coûts liés aux restitutions d’impôts. Les données 2009 ont été mises à jour et sont définitives. Le résultat 2010 est provisoire.
+- au dénominateur : le produit des impôts gérés par la DGFiP. Depuis le PAP 2011, cet indicateur est fondé sur des recettes brutes (restitutions d’impôts non déduites), conformément à la méthode préconisée par l’Inspection Générale des Finances pour la DGDDI. Cette méthode permet également de mieux retracer la charge de travail liée à la gestion des impôts, en mettant en phase les recettes avec les coûts : coûts liés à la collecte et coûts liés aux restitutions d’impôts. Les données 2009 ont été mises à jour et sont définitives. Le résultat 2010 est provisoire.
 
 <!-- tableau id=p102-t661 pages=102 -->
 Coût complet de gestion des impôts rapporté aux recettes fiscales
@@ -5405,9 +5399,7 @@ Maintenance » et des marchés associés ainsi que des prestations similaires da
 
 - le renouvellement de la maintenance et du support du PGI SAP à partir de 2010 ;
 
-- le fonctionnement permanent du nouveau système d’information financière de l’État avec les premiers coûts
-
-récurrents. L’activité de l’année 2010 a porté plus particulièrement sur :
+- le fonctionnement permanent du nouveau système d’information financière de l’État avec les premiers coûts récurrents. L’activité de l’année 2010 a porté plus particulièrement sur :
 
 - l’achèvement des travaux de construction et d’intégration du SI Chorus sur la base d’un périmètre fonctionnel élargi (trajectoire comptable, raccordement des applications ministérielles métier, développements de l’architecture technique, dépenses à l’étranger) ;
 
@@ -7758,9 +7750,7 @@ Il convient tout d’abord de préciser que les montants indiqués ci-dessus doi
 
 - une correction de la consommation d’AE de -3,65 M€ est nécessaire en raison du passage de l’application NDL (dépenses déconcentrées) à Chorus en 2011. Ce passage a nécessité, en fin d’année 2010, au titre de la préparation des opérations de reprise, de rattacher techniquement des AE à l’exercice 2010, ce qui conduit à une consommation en AE dans les systèmes d’information (SI) supérieure à la réalité de 3,8 M€, s’agissant du fonctionnement courant de l’action n°1.
 
-- la procédure de fiabilisation des engagements juridiques antérieurs à 2010 a entrainé une consommation négative
-
-dans les SI à hauteur des retraits d’engagement opérés soit 5,38 M€. Par ailleurs des dépenses d’action sociale relevant de l’action n°1 ont été imputées sur l’action n°5 :
+- la procédure de fiabilisation des engagements juridiques antérieurs à 2010 a entrainé une consommation négative dans les SI à hauteur des retraits d’engagement opérés soit 5,38 M€. Par ailleurs des dépenses d’action sociale relevant de l’action n°1 ont été imputées sur l’action n°5 :
 
 - dépenses en titres-restaurant de 2,90 M€ en AE/CP. Enfin, des dépenses diverses, autres que les dépenses relatives à la politique ministérielle d’action sociale ont été exécutées sur l’action n°1 et auraient dû être imputées sur l’action n°5 (cf. JPE action n°5). Elles concernent :
 
@@ -7924,11 +7914,7 @@ Le Sircom a poursuivi en 2010 son action de promotion de la communication gouver
 
 - campagne sur l’alternance avec des mesures en faveur de l’apprentissage : 0,38 M€ ;
 
-- autres dépenses en matière d'emploi pour des brochures, des dépliants, des évènements du type salon de la
-
-formation continue, séminaire GPEC, colloque assises de la relation client, rencontre sur la formation et l’insertion par l’activité économique… : 0,47 M€ en AE et 0,39 M€ en CP. 2 - Les campagnes de publicité (1,87 M€ en AE et 1,76 M€ en CP) - poursuite de diverses  actions d’accompagnement des principales mesures de la Loi de Modernisation de
-
-l’Economie et du statut de l’auto-entrepreneur (0,73 M€ en AE et 0,64 M€ en CP) ;
+- autres dépenses en matière d'emploi pour des brochures, des dépliants, des évènements du type salon de la formation continue, séminaire GPEC, colloque assises de la relation client, rencontre sur la formation et l’insertion par l’activité économique… : 0,47 M€ en AE et 0,39 M€ en CP. 2 - Les campagnes de publicité (1,87 M€ en AE et 1,76 M€ en CP) - poursuite de diverses actions d’accompagnement des principales mesures de la Loi de Modernisation de l’Economie et du statut de l’auto-entrepreneur (0,73 M€ en AE et 0,64 M€ en CP) ;
 
 - campagne sur la suppression de la taxe professionnelle (0,7 M€) ;
 
@@ -8518,15 +8504,11 @@ et des dépenses indirectes (personnel et fonctionnement) calculées au prorata 
 
 - la fonction « logistique » est établie à partir de dépenses directes (dotation globale de fonctionnement, dépenses du parc automobile et dépenses spécifiques) et de dépenses indirectes (personnel et fonctionnement) calculées au prorata du nombre moyen d’agents en fonction dans les services centraux ;
 
-- la fonction « gestion du parc immobilier de l’administration centrale » regroupe l’ensemble des dépenses immobilières mutualisées réparties au
-
-prorata de la surface utilisée. La surface utilisée correspond à la surface de bureaux pondérée des surfaces communes réparties entre les directions et services au prorata de leur surface de bureaux. 2 - Les fonctions d’appui ministériel :
+- la fonction « gestion du parc immobilier de l’administration centrale » regroupe l’ensemble des dépenses immobilières mutualisées réparties au prorata de la surface utilisée. La surface utilisée correspond à la surface de bureaux pondérée des surfaces communes réparties entre les directions et services au prorata de leur surface de bureaux. 2 - Les fonctions d’appui ministériel :
 
 - la fonction d’appui dans le domaine immobilier « assistance immobilière » est répartie au prorata du poids des prestations d’assistance constatées exprimé en pourcentage du temps de travail consacré ;
 
-- la fonction « formation » comprend les dépenses de fonctionnement et de personnel réparties sur la base des résultats constatés (journées
-
-stagiaires). Outre les déversements internes relatifs aux fonctions de support et d’appui ministériel, la ventilation interne du programme tient compte des ré-imputations entre actions rendues nécessaires suite aux erreurs d’imputations de certaines dépenses. ANALYSE DES RÉSULTATS
+- la fonction « formation » comprend les dépenses de fonctionnement et de personnel réparties sur la base des résultats constatés (journées stagiaires). Outre les déversements internes relatifs aux fonctions de support et d’appui ministériel, la ventilation interne du programme tient compte des ré-imputations entre actions rendues nécessaires suite aux erreurs d’imputations de certaines dépenses. ANALYSE DES RÉSULTATS
 
 L’écart global entre exécution et prévision 2010 après ventilation interne représente +10,70 M€ soit +1,32 % de la dépense globale ; cet écart étant réduit à +0,93 % avec +7,55 M€ entre exécution 2010 et exécution 2009 retraitée. Plusieurs facteurs sont à l’origine des écarts constatés dont notamment :
 
@@ -9668,9 +9650,7 @@ Les charges comptabilisées en coûts complets sont issues des restitutions de l
 
 - à hauteur de -0,9 M€ par la variation nette négative des charges à payer entre 2009 et 2010, incluant les charges à payer ressortant en 2009 du programme 218 pour les ordonnateurs des services déconcentrés ;
 
-- à hauteur de 0,3 M€ par le flux net positif de provisions pour risques et charges, au titre de la valorisation des jours
-
-déposés sur les comptes - épargne temps par les personnels du Service commun des laboratoires. Comme pour les dépenses complètes, l’intégralité des coûts complets du programme est déversée en externe.
+- à hauteur de 0,3 M€ par le flux net positif de provisions pour risques et charges, au titre de la valorisation des jours déposés sur les comptes - épargne temps par les personnels du Service commun des laboratoires. Comme pour les dépenses complètes, l’intégralité des coûts complets du programme est déversée en externe.
 
 <!-- p. 266 -->
 
@@ -11305,9 +11285,7 @@ Ces crédits d’investissement ont visé principalement : 1) à hauteur de 2,68
 
 - de simplifier la législation et les procédures douanières communautaires ;
 
-- de moderniser ces dernières en ayant recours aux technologies de l’information et de la communication tout en
-
-garantissant la protection de l’espace communautaire. La déclinaison nationale du programme communautaire de douane électronique « e-Customs » comporte plusieurs impacts majeurs sur les télé-procédures de dédouanement DELT@, à commencer par la prise en compte de l'amendement sûreté (à l'exportation ECS [« Export Control System »], à l'importation ICS [« Import Control System »]), dans le Nouveau Système de Transit Informatisé (NSTI), avant l’intégration à venir de ce dernier dans DELT@. A l'échéance du programme en 2013, la DGDDI devra également décliner dans les télé-procédures DELT@ l'intégration de la chaîne de dédouanement à l'import (AIS, « Automated Import System ») et à l'export (AES, « Automated Export System »), permettant aux opérateurs de dédouaner, en conformité avec le nouveau code des douanes communautaires, à partir d'un pays de l'Union, une marchandise entrant (ou sortant) et destinée à être utilisée dans un quelconque pays de l’Union européenne. Enfin, parallèlement à ces évolutions, la douane doit mener à bien, avec les départements ministériels concernés et en lien avec des plateformes de confiance tierces, l'objectif du guichet unique (« National single window ») contenu dans l'ambition communautaire « e-Customs ».
+- de moderniser ces dernières en ayant recours aux technologies de l’information et de la communication tout en garantissant la protection de l’espace communautaire. La déclinaison nationale du programme communautaire de douane électronique « e-Customs » comporte plusieurs impacts majeurs sur les télé-procédures de dédouanement DELT@, à commencer par la prise en compte de l'amendement sûreté (à l'exportation ECS [« Export Control System »], à l'importation ICS [« Import Control System »]), dans le Nouveau Système de Transit Informatisé (NSTI), avant l’intégration à venir de ce dernier dans DELT@. A l'échéance du programme en 2013, la DGDDI devra également décliner dans les télé-procédures DELT@ l'intégration de la chaîne de dédouanement à l'import (AIS, « Automated Import System ») et à l'export (AES, « Automated Export System »), permettant aux opérateurs de dédouaner, en conformité avec le nouveau code des douanes communautaires, à partir d'un pays de l'Union, une marchandise entrant (ou sortant) et destinée à être utilisée dans un quelconque pays de l’Union européenne. Enfin, parallèlement à ces évolutions, la douane doit mener à bien, avec les départements ministériels concernés et en lien avec des plateformes de confiance tierces, l'objectif du guichet unique (« National single window ») contenu dans l'ambition communautaire « e-Customs ».
 
 <!-- p. 310 -->
 <!-- entete-page: 310 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
@@ -11585,9 +11563,7 @@ LARI-DCI) pour un montant de 0,44 M€ (AE=CP). Le système d'information de la 
 
 - piloter les performances et la surveillance des systèmes et réseaux, donnant une visibilité en « temps réel » de leur fonctionnement ;
 
-- faciliter les opérations de reprise lors des situations de défaillance ou de crise et standardiser les opérations de
-
-maintenance. Pour sa part, le programme DCI (Disponibilité et Continuité Informatique) part du constat que les télé-procédures peuvent subir des interruptions non planifiées, liées à des risques majeurs (par exemple incendie ou destruction du site d'exploitation) à probabilité faible mais ne permettant pas de garantir une bonne continuité de service. Les télé-procédures douanières sont hébergées et exploitées au CID (centre informatique douanier). Dans un premier temps de la mise en œuvre de ce programme DCI, le 2ème centre d'exploitation de la douane, la DNSCE (direction nationale des statistiques du commerce extérieur), doit constituer le futur site de secours, en cas de problème affectant durablement les télé-procédures sensibles exploitées au CID.
+- faciliter les opérations de reprise lors des situations de défaillance ou de crise et standardiser les opérations de maintenance. Pour sa part, le programme DCI (Disponibilité et Continuité Informatique) part du constat que les télé-procédures peuvent subir des interruptions non planifiées, liées à des risques majeurs (par exemple incendie ou destruction du site d'exploitation) à probabilité faible mais ne permettant pas de garantir une bonne continuité de service. Les télé-procédures douanières sont hébergées et exploitées au CID (centre informatique douanier). Dans un premier temps de la mise en œuvre de ce programme DCI, le 2ème centre d'exploitation de la douane, la DNSCE (direction nationale des statistiques du commerce extérieur), doit constituer le futur site de secours, en cas de problème affectant durablement les télé-procédures sensibles exploitées au CID.
 
 - informatique décisionnelle pour un montant de 0,11 M€. Les sommes consacrées à ce projet sont nettement inférieures aux montants prévus en prévision, en raison des retards dans la mise en œuvre du projet (1,05 M€ d’euros prévu - AE=CP). Le système d'information de la douane est globalement urbanisé au plan métier et technique avec des référentiels métiers partagés. Il y est accédé au travers de portails métier au moyen d'une authentification forte et sécurisée. Le développement envisagé vise à mettre en place un système d’aide à la décision et au pilotage à partir des données enregistrées dans le système d’information.
 
@@ -11934,9 +11910,7 @@ L’accomplissement des missions de la DGAFP se traduit par la production de nor
 
 - la poursuite de nombreux chantiers à fort enjeux : révision générale du contenu des concours ; rénovation des grilles et poursuite des fusions de corps ; mise en œuvre des accords du 20 novembre 2009 sur la sécurité et la santé au travail dans la fonction publique avec notamment l’inscription au niveau législatif de l’existence des comités d’hygiène, de sécurité et des conditions de travail (CHSCT) ; mise en œuvre de la loi du 3 août 2009 relative à la mobilité et aux parcours professionnels ;
 
-- le lancement de nouveaux travaux : loi du 5 juillet 2010 relative à la rénovation du dialogue social - qui a permis en
-
-outre de lancer le vaste chantier de codification à droit constant du droit de la fonction publique - ; loi du 9 novembre 2010 portant réforme des retraites ; lancement de la négociation sur la sécurisation des parcours professionnels et l’amélioration des conditions de travail des agents contractuels de la fonction publique ; lancement dans le cadre de la mission confiée par le Président de la République à Mme GUEGOT des travaux relatifs à l’égalité professionnelle entre les hommes et les femmes et plus particulièrement à l’amélioration de la place des femmes au sein de l’encadrement supérieur. Dans le contexte de la mise en œuvre de la RGPP, le développement des dispositifs et instruments au service de la modernisation de la gestion des ressources humaines et plus largement du pilotage de la politique d’ensemble de la fonction publique s’est poursuivi. Il s’est accentué autour d’une prise en compte renforcée des compétences des métiers et de la performance. Il s’est parallèlement orienté vers une gestion plus personnalisée et professionnalisée permettant le développement de parcours diversifiés. C’est dans ce cadre que peuvent être notamment relevées en 2010 :
+- le lancement de nouveaux travaux : loi du 5 juillet 2010 relative à la rénovation du dialogue social - qui a permis en outre de lancer le vaste chantier de codification à droit constant du droit de la fonction publique - ; loi du 9 novembre 2010 portant réforme des retraites ; lancement de la négociation sur la sécurisation des parcours professionnels et l’amélioration des conditions de travail des agents contractuels de la fonction publique ; lancement dans le cadre de la mission confiée par le Président de la République à Mme GUEGOT des travaux relatifs à l’égalité professionnelle entre les hommes et les femmes et plus particulièrement à l’amélioration de la place des femmes au sein de l’encadrement supérieur. Dans le contexte de la mise en œuvre de la RGPP, le développement des dispositifs et instruments au service de la modernisation de la gestion des ressources humaines et plus largement du pilotage de la politique d’ensemble de la fonction publique s’est poursuivi. Il s’est accentué autour d’une prise en compte renforcée des compétences des métiers et de la performance. Il s’est parallèlement orienté vers une gestion plus personnalisée et professionnalisée permettant le développement de parcours diversifiés. C’est dans ce cadre que peuvent être notamment relevées en 2010 :
 
 - la consolidation dans le contexte de l’accompagnement de la réorganisation territoriale de l’état, du réseau des plates-formes régionales d’appui interministériel à la GRH ainsi que la réédition actualisée du répertoire interministériel des métiers de l’état (RIME) et la rénovation des cycles de conférences annuelles de GPRH permettant d’accroitre leur dimension stratégique ;
 
@@ -11947,9 +11921,7 @@ outre de lancer le vaste chantier de codification à droit constant du droit de 
 <!-- p. 329 -->
 <!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 148 Fonction publique 329 -->
 
-- l’inscription dans les mandats de réforme de l’acte 2 de la révision générale des politiques publiques suite aux
-
-décision du CMPP du 30 juin des chantiers portant sur le renforcement à l’échelon interministériel du pilotage stratégique et de la coordination des concours ainsi que de la mutualisation de leur organisation matérielle, la mutualisation et le renforcement de la coordination de la formation continue à l’échelon interministériel, le rapprochement des écoles assurant la formation initiale des fonctionnaires de l’État. Dans le cadre de ce projet, piloté par la DGAFP avec l’appui de la direction générale de la modernisation de l’État (DGME), une 1ère étape a consisté en deux expérimentations pilotes menées de septembre à décembre 2010 en Haute Normandie et en Île-de-France. Elles ont eu pour objectif d’étendre l’offre de formation en interministériel, de formaliser des bonnes pratiques et d’accompagner les plates-formes interministérielles d’appui à la gestion des ressources humaines (PFRH) dans l’élaboration du plan annuel de formation présenté en comité des affaires régionales (CAR). Deux guides ont ainsi été élaborés. L’ensemble de ces instruments constitue les leviers d’un accompagnement réussi de la réforme et de la modernisation de la gestion des ressources humaines. Leur appropriation par les ministères s’est accentuée comme en témoignent l’atteinte ou le dépassement des cibles des indicateurs concernés. Enfin, conformément à l’objectif d’amélioration des politiques sociales prévues par les différents accords salariaux, la mise en œuvre des nouvelles priorités en matière d’investissement pour l’action sociale s’est poursuivi dans le domaine de la réservation de logements sociaux et la réservation de berceaux dans les crèches ainsi qu’en matière de rénovation des restaurants inter-administratifs, le tout dans un souci d’adéquation avec les besoins des agents, et d’optimisation des coûts de gestion de ces prestations. Les résultats obtenus en la matière confortent la stratégie de performance mise en place, dans un contexte où l’action sociale apparaît comme une composante à part entière du pouvoir d’achat des fonctionnaires et de la politique salariale de l’État. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- l’inscription dans les mandats de réforme de l’acte 2 de la révision générale des politiques publiques suite aux décision du CMPP du 30 juin des chantiers portant sur le renforcement à l’échelon interministériel du pilotage stratégique et de la coordination des concours ainsi que de la mutualisation de leur organisation matérielle, la mutualisation et le renforcement de la coordination de la formation continue à l’échelon interministériel, le rapprochement des écoles assurant la formation initiale des fonctionnaires de l’État. Dans le cadre de ce projet, piloté par la DGAFP avec l’appui de la direction générale de la modernisation de l’État (DGME), une 1ère étape a consisté en deux expérimentations pilotes menées de septembre à décembre 2010 en Haute Normandie et en Île-de-France. Elles ont eu pour objectif d’étendre l’offre de formation en interministériel, de formaliser des bonnes pratiques et d’accompagner les plates-formes interministérielles d’appui à la gestion des ressources humaines (PFRH) dans l’élaboration du plan annuel de formation présenté en comité des affaires régionales (CAR). Deux guides ont ainsi été élaborés. L’ensemble de ces instruments constitue les leviers d’un accompagnement réussi de la réforme et de la modernisation de la gestion des ressources humaines. Leur appropriation par les ministères s’est accentuée comme en témoignent l’atteinte ou le dépassement des cibles des indicateurs concernés. Enfin, conformément à l’objectif d’amélioration des politiques sociales prévues par les différents accords salariaux, la mise en œuvre des nouvelles priorités en matière d’investissement pour l’action sociale s’est poursuivi dans le domaine de la réservation de logements sociaux et la réservation de berceaux dans les crèches ainsi qu’en matière de rénovation des restaurants inter-administratifs, le tout dans un souci d’adéquation avec les besoins des agents, et d’optimisation des coûts de gestion de ces prestations. Les résultats obtenus en la matière confortent la stratégie de performance mise en place, dans un contexte où l’action sociale apparaît comme une composante à part entière du pouvoir d’achat des fonctionnaires et de la politique salariale de l’État. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- tableau id=p329-t526 pages=329 -->
 |  |  |
@@ -12946,9 +12918,7 @@ Les emplois La réalisation 2010 (539 ETP) présente un écart de -40 ETP par ra
 
 - élèves : le réalisé est de 179 ETP (pour une prévision de 181) ;
 
-- stagiaires des cycles préparatoires : le réalisé est de 151 ETP (pour une prévision PAP 2010 de 178, et une
-
-prévision lors du budget primitif 2010 de 160). S’agissant des élèves, l’écart de deux unités trouve son origine dans un report de scolarité et dans une démission. En ce qui concerne le nombre de stagiaires, lors du vote du budget initial pour 2010, il avait été tenu compte de l’écart important entre le nombre des stagiaires admis dans les cycles préparatoires aux concours d’entrée à l’École nationale d’administration et le nombre réel de stagiaires pendant toute la durée des cycles, ce qui avait conduit à actualiser la prévision. Ce phénomène d’érosion a connu en 2010 une ampleur légèrement inférieure à celle de l’année 2009 (écart de 37 en 2009). Il s’explique par des départs en cours de cycle notamment en raison de réussites à concours. Le nombre de personnels permanents est inférieur de -11 ETP par rapport aux prévisions. Cet écart s’explique d’une part par des départs importants de l’école et d’autre part, par des difficultés rencontrées pour recruter sur certains métiers propres à l’école ou à forte technicité. Par ailleurs, au regard de la trajectoire du plafond d’emplois 2011 -2013, 3 emplois ont été supprimés dès 2010 en anticipation de la réduction d’emplois prévue en 2011. Les charges de personnel représentent une part importante des dépenses totales (hors investissements) de l’école (74%). Elles concernent les élèves en formation, les stagiaires des cycles préparatoires et les personnels en fonction au sein de l’ENA. Les crédits Par rapport au budget initial qui prévoyait un déficit du compte de résultat de 0,65 M€, un excédent de 1 M€ a été constaté. Si les recettes sont inférieures de 1,23 M€ par rapport au budget initial 2010 notamment en matière d’activités de formation et de coopération internationale, les dépenses ont été inférieures de 2,88 M€ par rapport à la prévision compte tenu de la diminution des frais de fonctionnement (0,93 M€) due à l’impact de la diminution des activités de formation et de coopération internationale et des efforts de rationalisation en matière de fonctionnement courant (entretien, frais de mission, frais de réception) d’une part et à des économies conjoncturelles importantes au niveau des charges de personnels (1,96 M€) d’autre part. Bilan de la mise en œuvre de la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs de l’État. Conformément aux objectifs assignés par la circulaire, la DGAFP a renforcé le pilotage stratégique de l’École nationale d’administration (ENA) :
+- stagiaires des cycles préparatoires : le réalisé est de 151 ETP (pour une prévision PAP 2010 de 178, et une prévision lors du budget primitif 2010 de 160). S’agissant des élèves, l’écart de deux unités trouve son origine dans un report de scolarité et dans une démission. En ce qui concerne le nombre de stagiaires, lors du vote du budget initial pour 2010, il avait été tenu compte de l’écart important entre le nombre des stagiaires admis dans les cycles préparatoires aux concours d’entrée à l’École nationale d’administration et le nombre réel de stagiaires pendant toute la durée des cycles, ce qui avait conduit à actualiser la prévision. Ce phénomène d’érosion a connu en 2010 une ampleur légèrement inférieure à celle de l’année 2009 (écart de 37 en 2009). Il s’explique par des départs en cours de cycle notamment en raison de réussites à concours. Le nombre de personnels permanents est inférieur de -11 ETP par rapport aux prévisions. Cet écart s’explique d’une part par des départs importants de l’école et d’autre part, par des difficultés rencontrées pour recruter sur certains métiers propres à l’école ou à forte technicité. Par ailleurs, au regard de la trajectoire du plafond d’emplois 2011 -2013, 3 emplois ont été supprimés dès 2010 en anticipation de la réduction d’emplois prévue en 2011. Les charges de personnel représentent une part importante des dépenses totales (hors investissements) de l’école (74%). Elles concernent les élèves en formation, les stagiaires des cycles préparatoires et les personnels en fonction au sein de l’ENA. Les crédits Par rapport au budget initial qui prévoyait un déficit du compte de résultat de 0,65 M€, un excédent de 1 M€ a été constaté. Si les recettes sont inférieures de 1,23 M€ par rapport au budget initial 2010 notamment en matière d’activités de formation et de coopération internationale, les dépenses ont été inférieures de 2,88 M€ par rapport à la prévision compte tenu de la diminution des frais de fonctionnement (0,93 M€) due à l’impact de la diminution des activités de formation et de coopération internationale et des efforts de rationalisation en matière de fonctionnement courant (entretien, frais de mission, frais de réception) d’une part et à des économies conjoncturelles importantes au niveau des charges de personnels (1,96 M€) d’autre part. Bilan de la mise en œuvre de la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs de l’État. Conformément aux objectifs assignés par la circulaire, la DGAFP a renforcé le pilotage stratégique de l’École nationale d’administration (ENA) :
 
 - Signature d’un contrat d’objectifs et de performance (COP) assorti d’indicateurs de suivi sur la période 2009-2011 ;
 
@@ -13235,9 +13205,7 @@ Les charges comptabilisées en coûts complets, issues des restitutions de la Fo
 
 - en coûts directement rattachés : l’ensemble des charges décaissées relatives aux achats, aux prestations et aux transferts, ainsi que les charges non décaissées en fin d’exercice (charges à payer et dotations aux provisions) ;
 
-- en coûts complets : le coût des fonctions soutien déversées sur le programme selon les modalités précisées dans
-
-la présentation de l’analyse des coûts des programmes « Conduite et pilotage des politiques économique et financière », « Stratégie des finances publiques et modernisation de l’État » et « Entretien des bâtiments de l’État ». L’écart entre la consommation budgétaire et les coûts directement rattachés, s’explique essentiellement :
+- en coûts complets : le coût des fonctions soutien déversées sur le programme selon les modalités précisées dans la présentation de l’analyse des coûts des programmes « Conduite et pilotage des politiques économique et financière », « Stratégie des finances publiques et modernisation de l’État » et « Entretien des bâtiments de l’État ». L’écart entre la consommation budgétaire et les coûts directement rattachés, s’explique essentiellement :
 
 - à hauteur de 1,3 M€ par le flux net positif de provisions pour risques et charges,
 
@@ -15550,9 +15518,7 @@ Annoncé par le Président de la République lors du discours prononcé à la gr
 
 Au plan des fonctions supports, la gendarmerie a intégré les structures du ministère :
 
-- en matière immobilière, la direction de l’évaluation de la performance et des affaires financières et immobilières
-
-(DEPAFI) et les secrétariats généraux pour l'administration de la police (SGAP) ont repris dès 2010 au profit de la gendarmerie les prestations assurées auparavant par la direction des affaires financières (DAF) et le service d'infrastructure de la défense (SID) du ministère de la défense. ;
+- en matière immobilière, la direction de l’évaluation de la performance et des affaires financières et immobilières (DEPAFI) et les secrétariats généraux pour l'administration de la police (SGAP) ont repris dès 2010 au profit de la gendarmerie les prestations assurées auparavant par la direction des affaires financières (DAF) et le service d'infrastructure de la défense (SID) du ministère de la défense. ;
 
 - en matière de ressources humaines, la gestion des personnels civils de la gendarmerie a été mutualisée. Elle est désormais assurée par la direction des ressources humaines du ministère, tandis qu’une passerelle a été instaurée début 2011 entre les gardiens de la paix et les gendarmes afin d'améliorer la mobilité géographique des deux populations ;
 
@@ -15693,9 +15659,7 @@ Conformément au calendrier initial, la mesure est déclarée finie en mars 2011
 
 Au 30 mai 2010, soit un an après la mise en place de cette mesure, 106 091 VLS-TS étaient délivrés. 60% environ des VLS-TS délivrés sur cette période concernaient les étudiants. A la fin du mois de novembre 2010, 183 173 visas long séjour valant titre de séjour avaient été délivrés. Parvenir à la mise en œuvre de cette mesure a nécessité de conduire deux types de travaux majeurs :
 
-- Les systèmes d’information des consulats, des préfectures et de l’office français de l’immigration et de l’intégration
-
-(OFII) ont dû être restructurés (printemps 2009 : raccordement des consulats à l’application AGDREF, raccordement des préfectures à Réseau mondial visas RMV ; septembre 2009 : intégration des données de l’OFII (IMMI2) dans AGDREF).
+- Les systèmes d’information des consulats, des préfectures et de l’office français de l’immigration et de l’intégration (OFII) ont dû être restructurés (printemps 2009 : raccordement des consulats à l’application AGDREF, raccordement des préfectures à Réseau mondial visas RMV ; septembre 2009 : intégration des données de l’OFII (IMMI2) dans AGDREF).
 
 <!-- p. 433 -->
 <!-- entete-page: PLR 2010 Mise en œuvre des décisions de la révision générale des politiques publiques BILAN DE LA MISE EN ŒUVRE DES MESURES RGPP FINIES 433 -->

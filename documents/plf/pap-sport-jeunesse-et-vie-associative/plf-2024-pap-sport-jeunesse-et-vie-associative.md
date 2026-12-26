@@ -4471,8 +4471,6 @@ A la fin de l’année 2023, près de 40 % des ouvrages olympiques auront été
 
 - mai 2024 : réception des travaux au Stade de France.
 
-•
-
 En outre, après la fin des Jeux Paralympiques en septembre 2024, la SOLIDEO assurera la maîtrise d’ouvrage ou la supervision d’un certain nombre de chantiers tels que :
 
 <!-- p. 136 -->

@@ -443,9 +443,7 @@ Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) ;
 
 - Monsieur Jean Debeaupuis, directeur général de l’organisation des soins (DGOS) ;
 
-- Monsieur Benoît Vallet, directeur général de la santé
-
-(DGS) ;
+- Monsieur Benoît Vallet, directeur général de la santé (DGS) ;
 
 - Monsieur Thomas Fatome, directeur de la Sécurité sociale (DSS) ;
 

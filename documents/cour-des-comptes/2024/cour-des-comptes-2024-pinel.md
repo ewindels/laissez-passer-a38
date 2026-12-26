@@ -27,8 +27,6 @@ errata: []
 
 ##### Septembre 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -91,8 +89,6 @@ errata: []
 - Annexes — p. 101
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -117,8 +113,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 La collégialité intervient pour conclure les principales étapes des
 
 procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le présent rapport public thématique est consacré à une évaluation de politique publique.
 
@@ -164,8 +158,6 @@ L’enquête de terrain a été complétée par un parangonnage sur les politiqu
 Le projet de rapport a été préparé puis délibéré le 29 mars 2024 par la cinquième chambre de la Cour, présidée par Mme Démier, présidente de chambre, et composée de MM. Pierre, Colin et Gourdin, conseillers maîtres, de Mme Mazoyer, conseillère maître, ainsi que, en tant que rapporteurs, M. Brottes, conseiller maître en service extraordinaire, M. Oger, conseiller référendaire, Mme Venera, conseillère référendaire, Mme Fulcher, vérificatrice, M. Clair, Mme Sahuc et M. Lecomte, experts en sciences des données, et en tant que contre-rapporteur, M. Cabourdin, conseiller maître, président de section.
 
 Il a été examiné le 7 mai 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, M. Charpy, Mmes Camby, Démier et Hamayon, MM. Bertucci et Meddah, présidentes et présidents de chambre, M. Strassel, M. Serre, Mmes Daussin-Charpantier, Renet et Bonnafoux, présidentes et présidents de chambres régionales et territoriales, et M. Gautier, Procureur général, entendu en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr
 
@@ -673,8 +665,6 @@ L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉ
 Créés il y a une quarantaine d’années, les dispositifs d’aide à l’investissement privé des ménages dans le secteur locatif ont eu comme objectif le développement de la production de logements via l’orientation de l’épargne des particuliers.
 
 Le dispositif Pinel s’est inscrit dans cet objectif de promotion de l’investissement locatif intermédiaire. La plupart de ses critères d'éligibilité ont été modifiés au cours de ses dix années de fonctionnement dans le but de mieux cibler les investissements éligibles. Cette volonté de resserrer à bon escient les critères a suscité un manque de visibilité parmi les particuliers et les professionnels du secteur, confrontés à des fluctuations constantes du dispositif.
-
-⁂
 
 En outre, les modalités de déclaration fiscale de ces investissements se révèlent complexes et manquent de standardisation, entraînant des erreurs fréquentes de saisie, voire l'omission de certaines informations. Enfin, il existe peu de contrôles a posteriori concernant l'éligibilité effective au dispositif, alors même que de nombreuses erreurs ou omissions ont été relevées par la Cour à la seule lecture des bases disponibles de la DGFiP.
 

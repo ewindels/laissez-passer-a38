@@ -199,13 +199,13 @@ La crise sanitaire a eu des répercussions importantes, tant dans le monde du sp
 <!-- p. 9 -->
 <!-- entete-page: PLR 2020 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sport jeunesse et vie associative Mission 9 -->
 
-### • JEUNESSE ET VIE ASSOCIATIVE
+### JEUNESSE ET VIE ASSOCIATIVE
 
 Les politiques publiques de la jeunesse et de la vie associative sont, par nature, partagées entre de multiples intervenants et font l’objet d’une mobilisation interministérielle importante dont il est rendu compte sur le plan budgétaire dans deux documents annexés au projet de loi de finances : le document de politique transversale (DPT) « Politiques en faveur de la jeunesse » et le « jaune budgétaire » intitulé « Effort financier de l’État en faveur des associations ». Ces politiques revêtent également une dimension partenariale : elles sont construites en lien avec l’ensemble des échelons des collectivités territoriales mais aussi en étroite collaboration avec les acteurs associatifs.
 
 Dans ce contexte, le programme « Jeunesse et vie associative » permet à l’État de jouer un rôle essentiel d’impulsion et d’innovation, de coordination interministérielle, d’expertise et de régulation. Le programme intervient, de ce fait, sur :
 
-### • La jeunesse
+### La jeunesse
 
 Comme les enquêtes sur les valeurs des jeunes le montrent régulièrement, ceux-ci désirent accéder aux formes d’autonomies de leurs aînés : autonomie économique (accéder à un emploi stable), autonomie résidentielle (accéder à un logement indépendant) et autonomie familiale.
 
@@ -217,26 +217,26 @@ Dans ce cadre, le ministère a entrepris de développer et de déployer un outil
 
 En 2020, la crise sanitaire a eu un impact sans précédent pour la mobilité internationale des jeunes. Néanmoins, les Offices (OFQJ et OFAJ) se sont mobilisés afin de venir en aide aux partenaires durement touchés, particulièrement les structures associatives, qui portent les échanges (selon le principe de subsidiarité) et ont mis l’accent sur les développements numériques.
 
-### • Le service civique
+### Le service civique
 
 Vecteur d’engagement et d’intégration, le service civique suscite toujours un véritable engouement chez les jeunes.
 
 La crise sanitaire a montré la forte mobilisation des volontaires en faveur de l’intérêt général. Ainsi, le maintien, conformément aux directives gouvernementales, des indemnités perçues par la totalité des jeunes volontaires du Service Civique pendant la période de confinement a, grâce à la sécurité financière apportée, permis à ceux-ci, au-delà de l’adaptation de leur mission proprement dite, de massivement s’inscrire à la Réserve Civique ainsi qu’à d’autres dispositifs publics et associatifs mis en place afin de répondre aux besoins nés de la situation sanitaire.
 
-### • Le service national universel
+### Le service national universel
 
 Ce projet de société a pour finalité d’affirmer les valeurs de la République pour renforcer la cohésion sociale et nationale, susciter une culture de l’engagement et permettre à une génération de prendre conscience des grands enjeux sociaux et sociétaux de notre pays. Si la crise sanitaire n’a pas permis d’organiser le séjour de cohésion prévu pour 25.000 jeunes en juin 2020 (à l’exception de celui organisé en Nouvelle-Calédonie), le service national universel n’en constitue pas moins une priorité pour les années à venir.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Sport jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2020 -->
 
-### • L’éducation populaire
+### L’éducation populaire
 
 Elle vise à assurer à chacun une formation tout au long de la vie, en dehors des institutions de formation initiale ou continue, en complément de l’enseignement formel. Elle vise l’accès à l’autonomie, développe la citoyenneté et repose sur un enseignement par les pairs.
 
 Les subventions publiques participent à la sécurisation économique des associations JEP. En 2020, outre les aides apportées en réponse à la crise sanitaire, le ministère a apporté un appui financier spécifique aux associations, têtes de réseaux et aux coordinations nationales.
 
-### • SPORT ET JEUX OLYMPIQUES ET PARALYMPIQUES
+### SPORT ET JEUX OLYMPIQUES ET PARALYMPIQUES
 
 La politique sportive développée au sein du programme « Sport » s’est organisée, en 2020, dans le contexte exceptionnel et mobilisateur de l’organisation par la France des jeux Olympiques et Paralympiques à Paris en 2024. Elle se décline en six orientations principales qui sont déclinées ci-après :
 
@@ -256,7 +256,7 @@ Le sport vient ainsi au renfort d’autres politiques publiques, notamment en ma
 
 ### BILAN DES RÉFORMES
 
-### • JEUNESSE ET VIE ASSOCIATIVE
+### JEUNESSE ET VIE ASSOCIATIVE
 
 - Poursuivre le déploiement du service national universel
 
@@ -310,7 +310,7 @@ En 2020, Le Gouvernement a porté, avec les collectivités et les associations, 
 
 En outre, dans le contexte de crise sanitaire un Fonds d’aide d’urgence aux associations organisatrices et gestionnaires de centres de classes de découverte et/ou de colonies de vacances a été doté de 15  M€. Ce fonds d’aide exceptionnel a pour objet d’éviter des cessations de paiement des associations de ce secteur et plus spécifiquement d’aider au maintien des emplois.
 
-### • SPORT ET JEUX OLYMPIQUES
+### SPORT ET JEUX OLYMPIQUES
 
 L’année 2020 a été caractérisée, pour ce qui concerne le programme 350 «  Jeux Olympiques et Paralympiques 2024 », par l’augmentation des moyens financiers et humains ainsi que la poursuite des travaux de la SOLIDEO et du COJO, au rythme prévu tout au long de l’année en dépit de la crise sanitaire, par l’adoption de leur nouvelle maquette financière pluriannuelle en bonne articulation réciproque et reposant désormais sur des hypothèses robustes. 2020 a également été l’année du véritable début des chantiers de travaux concernant les futurs ouvrages.
 
@@ -2196,11 +2196,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 44 572 834 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4418,11 +4414,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 21 872 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5531,11 +5523,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | -234 090 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

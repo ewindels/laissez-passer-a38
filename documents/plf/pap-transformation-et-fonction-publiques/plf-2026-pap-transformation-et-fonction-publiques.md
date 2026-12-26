@@ -1399,7 +1399,8 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes : · la formation des fonctionnaires et notamment les crédits versés aux 5 instituts régionaux d’administration au titre de la formation des attachés. Ces opérateurs feront en 2026 l’objet d’une importante réforme visant notamment à créer un établissement public unique ;
 
-· l’action sociale interministérielle ; · l’appui aux politiques de ressources humaines.
+- l’action sociale interministérielle ;
+- l’appui aux politiques de ressources humaines.
 
 ##### Résumé
 

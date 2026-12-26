@@ -664,11 +664,11 @@ Mode de calcul :
 
 Le nombre de retours aidés exécutés comptabilise :
 
-· les retours aidés qui concernent les ressortissants de pays tiers à l’encontre desquels une mesure d’éloignement a été prononcée, et qui bénéficient d’aides au retour (financements, dispositif d’aide à la réinsertion, etc.) ;
+- les retours aidés qui concernent les ressortissants de pays tiers à l’encontre desquels une mesure d’éloignement a été prononcée, et qui bénéficient d’aides au retour (financements, dispositif d’aide à la réinsertion, etc.) ;
 
-· les renvois aidés qui concernent les ressortissants de l’UE ayant bénéficié d’une aide au retour ;
+- les renvois aidés qui concernent les ressortissants de l’UE ayant bénéficié d’une aide au retour ;
 
-· les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
+- les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
 
 ##### ANALYSE DES RESULTATS
 
@@ -1149,11 +1149,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 226 529 140 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2831,11 +2827,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 379 166 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

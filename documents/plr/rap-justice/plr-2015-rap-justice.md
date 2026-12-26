@@ -2300,7 +2300,7 @@ ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 | Participation aux dépenses des ribunaux de commerce | FDC | 3 | Subventions accordées aux tribunaux de commerce par les chambres de commerce et d’industrie ou par d’autres organismes publics ou parapublics au titre des « participations diverses aux dépenses de réception, de formation et de fonctionnement courant des tribunaux de commerce » | 273 847 |
 | Opérations d’investissement des ervices judiciaires | FDC | 5 | Participations de tiers au financement d’opérations d’investissement judiciaires reversées soit directement à la juridiction bénéficiaire de l’opération soit, et ce dans la grande majorité des cas, au BOP immobilier du programme | 1 898 062 |
 | Participation à des projets initiés par es services judiciaires (Eurojust) | FDC | 3 | Participation de la Commission européenne au financement de projets initiés par les services judiciaires aux fins de remboursement par Eurojust, agence européenne chargée de renforcer la coopération judiciaire entre les États membres et d'apporter son soutien aux opérations effectuées dans le cadre d’équipes communes d’enquêtes. La recette est entièrement reversée au BOP dans lequel est localisé la juridiction d’instruction régionale spécialisée ayant piloté cette équipe. | 9 639 |
-| Opérations de lutte contre la élinquance et la criminalité | FDC | 5 | Participation de l’Agence pour la gestion et le recouvrement des avoirs saisis et confisqués au financement d’opérations de lutte contre la délinquance et la criminalité Les recettes encaissées en 2015 ont pour objet le financement des projets suivants : • acquisition d’un serveur télécopie pour le tribunal de grande instance de Bobigny ; • renouvellement des véhicules de la permanence parque du tribunal de grande instance de Paris ; • acquisition de matériel informatique ; • participation des magistrats aux colloques internationaux. | 2 400 000 |
+| Opérations de lutte contre la élinquance et la criminalité | FDC | 5 | Participation de l’Agence pour la gestion et le recouvrement des avoirs saisis et confisqués au financement d’opérations de lutte contre la délinquance et la criminalité Les recettes encaissées en 2015 ont pour objet le financement des projets suivants :<br>- acquisition d’un serveur télécopie pour le tribunal de grande instance de Bobigny ;<br>- renouvellement des véhicules de la permanence parque du tribunal de grande instance de Paris ;<br>- acquisition de matériel informatique ;<br>- participation des magistrats aux colloques internationaux. | 2 400 000 |
 | Financement du fonctionnement de la uridiction unifiée des brevets | ADP | 3 | Redevances perçues lors de la mise à disposition de locaux ou de la réalisation de prestations des services judiciaires, consistant en une valorisation du patrimoine immatériel de l’État. Les recettes proviennent d’un versement de l’Institut national de la propriété industrielle (INPI). | 0 |
 | Valorisation du patrimoine immatériel e l'État | ADP | 3 | Redevances perçues lors de la mise à disposition de locaux ou de la réalisation de prestations des services judiciaires, consistant en une valorisation du patrimoine immatériel de l’État | 2 001 235 |
 | Cession de biens mobiliers | ADP | 3 | Produits de cessions de biens mobiliers bénéficiant aux services judiciaires | 181 360 |
@@ -8019,11 +8019,11 @@ Source des données :
 
 - Pour les dépenses recouvrables de l’année n – 1 :
 
-○ en matières civile et administrative : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / état statistique consolidé des dépenses ;
+- en matières civile et administrative : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / état statistique consolidé des dépenses ;
 
-○ en matière d’assistance de partie civile : UNCA / Aide à l’intervention de l’avocat  / Descriptif synthétique des données ;
+- en matière d’assistance de partie civile : UNCA / Aide à l’intervention de l’avocat / Descriptif synthétique des données ;
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution « INF-BUD-05 : comparaison détaillée programmation / exécution en dépense en AE/CP » de l'application CHORUS.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution « INF-BUD-05 : comparaison détaillée programmation / exécution en dépense en AE/CP » de l'application CHORUS.
 
 Mode de calcul :  Rapport du montant des titres validés dans CHORUS pour transmission aux DDFIP ou DRFIP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
 
@@ -9627,13 +9627,13 @@ Entre le PLF et la LFI, les ressources du programme 310 ont diminué de 3 333 79
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
-### • DECRETS DE TRANSFERT :
+- DECRETS DE TRANSFERT :
 
 - le décret de transfert n° 2015-1559 du 30 novembre 2015 a minoré les crédits hors titre 2 pour un montant de 63 016 € au titre du transfert en base des abonnements de l’État au service de l’Agence France Presse, regroupés depuis 2015 sur le programme 180 « Presse » ;
 
 - le décret de transfert n° 2015-1513 du 20 novembre 2015 a majoré les crédits hors titre 2 pour un montant de 26 236 € correspondant au remboursement par le fonds de concours de l'Union européenne des frais de déplacement des experts nationaux.
 
-### • DECRETS D'AVANCE :
+- DECRETS D'AVANCE :
 
 - le décret d'avance n° 2015-402 du 9 avril 2015 a majoré les crédits de titre 2 du programme de 0,65 M€ et les crédits hors titre 2 de 16 M€ en AE et CP en crédits pour réaliser les investissements informatiques nécessaires à la bonne mise en œuvre du plan de lutte contre le terrorisme : développement de la plateforme nationale d'interception judiciaire et de différents systèmes d'information du ministère, création d'un fichier centralisé des personnes condamnées ou mises en cause pour des faits de terrorisme ; l'ouverture en hors titre 2 est un solde entre les crédits du plan de lutte de 16,25 M€ et la contribution du programme au financement de ce dernier pour -0,25M€ ;
 
@@ -9644,11 +9644,11 @@ Entre le PLF et la LFI, les ressources du programme 310 ont diminué de 3 333 79
 
 - le décret d’avance n° 2015-1545 en date du 27 novembre 2015 a annulé des crédits hors titre 2 pour un montant de 25,32 M€ en AE (crédits devenus sans emploi correspondant aux autorisations d'engagement surnuméraires suite à la signature du crédit-bail pour le regroupement des services de l'administration centrale sur un site unique) et 7,34 M€ en CP (en raison principalement d'une révision des besoins pour 2015 liée à l'aménagement du nouveau site de l'administration centrale) et a majoré des crédits de paiement de titre 2 pour un montant de 0,96 M€ en AE et en CP au titre de la mise en œuvre du schéma de fin de gestion.
 
-### • DECRET D'ANNULATION :
+- DECRET D'ANNULATION :
 
 Le décret n° 2015-639 du 9 juin 2015 destiné à mettre en œuvre la part concernant l’État prévue par le plan d’économies de 4,0 Md€ sur l’ensemble des administrations publiques pour l’année 2015, présenté dans le programme de stabilité d’avril 2015  a annulé un montant de 5,15 M€ de crédits hors  titre 2  en AE et en CP grâce à une prévision plus favorable qu'en loi de finances initiale des besoins au titre de l'investissement informatique et à une priorisation des projets en cours.
 
-### • ARRETES DE REPORT
+### ARRETES DE REPORT
 
 Les arrêtés du 27 mars 2015 ont reporté les crédits du programme pour un montant total de 80,72 M€ en AE et 14,42 M€ en CP dont 0,33 M€ en AE et 0,49 M€ en CP au titre du fond de concours FIPHFP.
 

@@ -894,7 +894,7 @@ La prévision des REIS a été sensiblement revue à la hausse dans le cadre du 
 
 Les principales révisions se décomposent de la manière suivante :
 
-·          Révision au titre du CICE
+- Révision au titre du CICE
 
 Les prévisions relatives aux créances et dépenses de CICE résultent d'un modèle conçu à l'été 2014. Ce modèle a servi à estimer, à l'automne 2014, les créances 2013 et 2014, ainsi que les dépenses fiscales 2014 et 2015.
 
@@ -905,19 +905,19 @@ Les données ainsi mobilisées ont permis de connaître les premiers taux de rec
 <!-- p. 34 -->
 <!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-·          Révision au titre des remboursements de créances relatives à des reports en arrière de déficits (RAD)
+- Révision au titre des remboursements de créances relatives à des reports en arrière de déficits (RAD)
 
 L’article 94 de la loi de finances rectificative pour 2008 a autorisé les entreprises à demander au cours de l’année 2009 le remboursement anticipé des créances nées du report en arrière de leurs déficits entre le 1er janvier 2009 et le 31 décembre 2009.
 
 Si la quasi-totalité des créances de RAD antérieures à 2008 a été consommée au moment du plan de relance, des créances de RAD 2009 encore disponibles ont été restituées en 2015, ce qui explique la révision sensible de l’estimation de la dépense.
 
-·          Révision au titre des remboursements de trop versés de contribution exceptionnelle
+- Révision au titre des remboursements de trop versés de contribution exceptionnelle
 
 Fin 2014, des entreprises ont versé des acomptes de contribution exceptionnelle trop élevés, ce qui explique les importants remboursements d’excédents opérés en 2015.
 
 Cette information n’était pas connue au moment de la rédaction du PAP 2015.
 
-·          Révision de la mesure nouvelle relative à l’aménagement de la déductibilité des charges financières pour les sociétés soumises à l’IS
+- Révision de la mesure nouvelle relative à l’aménagement de la déductibilité des charges financières pour les sociétés soumises à l’IS
 
 L’impact de la recette supplémentaire consécutive à l’abaissement du taux de 85 à 75 % pour les exercices ouverts à compter du 1er janvier 2014 a été revu à la baisse entre le PAP 2015 et le PAP 2016, ce qui a contribué à une augmentation tendancielle des REIS.
 

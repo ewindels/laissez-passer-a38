@@ -3109,11 +3109,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 1 976 261 063 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5847,11 +5843,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 6 191 060 485 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8377,11 +8369,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 90 810 746 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8460,7 +8448,7 @@ Les dépenses imputées sur cette action concernent la mise en œuvre des mesure
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (67,9 M€ EN AE ET 59,6 M€ EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 28,9 EN AE ET 28,1 M€ EN CP
+##### SECTEUR PUBLIC HORS IMMOBILIER : 28,9 EN AE ET 28,1 M€ EN CP
 
 Ces dépenses correspondent aux coûts directement imputables à la prise en charge des jeunes, notamment ceux placés en hébergement (alimentation, vêture, formation, loisirs, etc.) et aux coûts induits par les structures de prise en charge (frais liés aux déplacement du personnel, frais de télécommunication et d’informatique, etc…). Elles comprennent également les dépenses liées aux actions de formation autres que celles organisées par l’École nationale de protection judiciaire de la jeunesse (ENPJJ). En revanche, sont exclues de ces dépenses les charges de masse salariale et les frais de gestion des directions interrégionales et territoriales ainsi que ceux de l’administration centrale.
 
@@ -8494,7 +8482,7 @@ L’exécution des dépenses de fonctionnement (T3) sur le secteur public hors i
 <!-- p. 212 -->
 <!-- entete-page: 212 Protection judiciaire de la jeunesse Programme n° 182 Justification au premier euro PLR 2022 -->
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 35 M€ EN AE ET 28,3 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 35 M€ EN AE ET 28,3 M€ EN CP
 
 Ces dépenses sont liées aux locaux des établissements et services prenant en charge les mineurs confiés par décision judiciaire. Il s’agit de biens spécifiques au regard de la politique immobilière de l’État, hormis les unités éducatives de milieu ouvert (UEMO), considérées comme des immeubles de bureaux avec des particularités liées à l’accueil des mineurs sous main de justice et de leurs familles et reconnues comme des biens «  particuliers ». Cette brique de budgétisation intègre les loyers privés, les charges et impôts, les dépenses relatives aux travaux d’entretien courant et de maintenance (TEC), les énergies et les fluides, le nettoyage et le gardiennage.
 
@@ -8547,7 +8535,7 @@ Cette exécution dynamique en AE s’explique par un choix de rehaussement pére
 
 S’agissant des CP, le léger fléchissement s’explique par le délaissement progressif des prestations liées au COVID au 2e semestre.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 4 M€ EN AE ET 3,2 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 4 M€ EN AE ET 3,2 M€ EN CP
 
 Ces dépenses correspondent aux études, diagnostics préalables et frais annexes aux opérations d’investissement conduites par les départements immobiliers des directions interrégionales du secrétariat général à destination des structures d’accueil et de placement de leur ressort ; mais également à des interventions de dépollution, désamiantage, déplombage ou de traitement antiparasitaire nécessaires dans le cadre de certaines de ces opérations.
 
@@ -8559,7 +8547,7 @@ Autrement, il s’agit pour l’essentiel d’erreurs d’imputation sur le titr
 
 ##### TITRE 4 : CHARGES DE LA DETTE DE L’ÉTAT : (-0,0004 M€ EN AE/CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : -0,0004 M€ EN AE/ CP
+##### SECTEUR PUBLIC HORS IMMOBILIER : -0,0004 M€ EN AE/ CP
 
 Cette dépense imputée initialement par erreur sur ce titre, a été corrigée.
 
@@ -8568,7 +8556,7 @@ Cette dépense imputée initialement par erreur sur ce titre, a été corrigée.
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT : (32 M€ EN AE ET 19,5 EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 3,5 M€ EN AE ET 2,4 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 3,5 M€ EN AE ET 2,4 M€ EN CP
 
 Les dépenses sur cette brique budgétaire concernent l’acquisition de véhicules de la fonction éducative. Le parc cible de la DPJJ est actuellement de 2 188 véhicules dont 1 939 sont dédiés à la fonction éducative et répartis comme suit : 1 144 pour le milieu ouvert, 482 pour le placement et 314 pour l’insertion. En 2022 sur l’ensemble du parc, 86 véhicules ont pu être renouvelés et 24 sont en encore en cours de livraison par l’UGAP compte tenu des difficultés d’approvisionnement rencontrées.
 
@@ -8576,7 +8564,7 @@ Par rapport au PLF, il est noté une sous-exécution des crédits alloués pour 
 
 Le parc automobile de la PJJ représente près de la moitié du parc automobile du ministère de la justice. Cela s’explique par la nature des missions confiées à la PJJ qui nécessitent des déplacements fréquents (visites à domicile, transport de jeunes, audiences...) mais également par la dispersion des services implantés sur l’ensemble du territoire national. Les véhicules représentent pour l’essentiel des outils « cœur de métier » nécessaires au transport des jeunes.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 27,3 M€ EN AE ET 16,6 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 27,3 M€ EN AE ET 16,6 M€ EN CP
 
 Ces crédits financent les opérations immobilières des bâtiments éducatifs afin de garantir les conditions d’accueil des mineurs, les conditions de travail des professionnels ainsi que le respect des normes, tant techniques qu’éducatives.
 
@@ -8591,13 +8579,13 @@ A noter également que parallèlement à ce projet de réouverture, la DPJJ est 
 <!-- p. 215 -->
 <!-- entete-page: PLR 2022 Justification au premier euro Protection judiciaire de la jeunesse Programme n° 182 215 -->
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 1,2 M€ EN AE ET 0,5 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 1,2 M€ EN AE ET 0,5 M€ EN CP
 
 Ces dépenses sur le titre 5 correspondent à des erreurs d’imputation remarquables (≥ 500 000 €). Elles concernent des travaux d’entretien courant relevant de la brique de l’occupant-Titre 3. Il s’agit majoritairement de l’achat de bornes pour véhicules électriques pour lesquels certains DAEBC ont demandé une immobilisation. (cf : supra)
 
 ##### TITRE 6 : DÉPENSES D’INTERVENTION : (271,7 M€ EN AE ET 262,4 M€ EN CP)
 
-##### • SECTEUR ASSOCIATIF HABILITÉ : 257,1 M€ EN AE ET 248,1 M€ EN CP
+- SECTEUR ASSOCIATIF HABILITÉ : 257,1 M€ EN AE ET 248,1 M€ EN CP
 
 L’exécution des dépenses du SAH s’élève, en 2022, à 257,1 M€ en AE et 248,1 M€ en CP. Ces dépenses correspondent aux prestations réalisées par les établissements et services du secteur habilité justice à la demande des juges des enfants, des juges d’instruction et des magistrats du parquet. Les établissements et services sont financés par les produits de la tarification, qui couvrent toutes les dépenses correspondant aux mesures mises en place : personnel, fonctionnement, frais de siège, investissement, provisions et charges financières.
 
@@ -8719,7 +8707,7 @@ En conclusion, l’année 2022 a permis le retour à une activité normalisée, 
 
 Cette hausse, soutenue par la création de services dans les territoires qui en étaient dépourvus (SRP et SIE notamment), ainsi que par le développement de dispositifs dédiés à des publics aux besoins spécifiques (mineurs non accompagnés, adolescents nécessitant un suivi socio-éducatif médicalisé, jeunes victimes de traite des êtres humains) est cependant nuancée par la diminution conjoncturelle d’activité de certaines prises en charge. Les moyens dégagés par cette diminution permettront de soutenir le développement des autres dispositifs, ainsi que l’effort de diversification des types de prise en charge à destination du public de la PJJ.
 
-##### • SECTEUR PUBLIC - INTERVENTION T6 : 14,6 M€ EN AE ET 14,3 M€ EN CP
+- SECTEUR PUBLIC - INTERVENTION T6 : 14,6 M€ EN AE ET 14,3 M€ EN CP
 
 Les dépenses d’intervention du programme comprennent :
 
@@ -8776,7 +8764,7 @@ Les dépenses imputées sur l’action 3 - Soutien concernent la fonction suppor
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT (31,2 M€ EN AE ET 29,4 M€ EN AE)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 21,7 M€ EN AE ET 20,1 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 21,7 M€ EN AE ET 20,1 M€ EN CP
 
 Les charges imputées sur le titre 3 secteur public hors immobilier sont relatives aux dépenses de fonctionnement des directions interrégionales, des directions territoriales et de l’administration centrale. Les principales dépenses de fonctionnement du secteur public hors immobilier sur cette action couvrent :
 
@@ -8792,7 +8780,7 @@ Les charges imputées sur le titre 3 secteur public hors immobilier sont relativ
 
 - les frais liés à l’entretien du parc automobile des fonctions soutien : 3,2 M€ en AE et 2,9 M€ en CP. La présentation de cette exécution prend en compte certaines dépenses imputables à l’action 1
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 9,1 M€ EN AE ET 8,9 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 9,1 M€ EN AE ET 8,9 M€ EN CP
 
 Ces dépenses sont liées aux locaux des directions interrégionales (DIR) et des directions territoriales (DT). Elles comprennent les loyers, mais aussi les dépenses de travaux d’entretien courant (TEC), les fluides, le nettoyage et le gardiennage. Elles intègrent également certaines dépenses mutualisées en soutien et qui relèvent de marchés régionaux comme, par exemple, des contrôles techniques obligatoires pour l’ensemble des établissements et services du ressort d’une direction interrégionale.
 
@@ -8829,23 +8817,23 @@ La consommation atteint 87 % en AE (-0,1 M€) et 82 % en CP (-0,4 M€) la 
 
 La consommation atteint 75 % en AE (-0,5 M€) et est conforme en CP à la prévision. La sous-exécution en AE s’explique par la non-reconduction des prestations complémentaires liées au COVID au cours du 2 e semestre 2022.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,4 M€ EN AE ET 0,4 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,4 M€ EN AE ET 0,4 M€ EN CP
 
 Elles correspondent à des dépenses d’assistance à maîtrise d’ouvrage et sur les BOP des DIR PJJ, à des opérations d’entretien lourd imputées par erreur sur le titre 3.
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT (0,7 M€ EN AE ET 2,2 EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 1,4 M€ EN AE ET 1,3 M€ EN CP
+- SECTEUR PUBLIC HORS IMMOBILIER : 1,4 M€ EN AE ET 1,3 M€ EN CP
 
 Les dépenses sur cette brique budgétaire concernent l’acquisition de véhicules des fonctions supports des 9 directions interrégionales et 55 directions territoriales.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : -1 M€ EN AE ET 0,8 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : -1 M€ EN AE ET 0,8 M€ EN CP
 
 Ces montants intègrent principalement l’extension et le réaménagement de la DIRPJJ Sud de Toulouse-Labège et le relogement temporaire de la DIRPJJ de Paris.
 
 La consommation en AE de 1,6 M€ sur l’action 3 est obérée artificiellement en 2022 par un retrait de -2,6 M€ afin de corriger l’imputation d’un engagement relatif à l’opération de l’UEMO-UEHD de saint-Laurent du Maroni de l’action 3 vers l’action 1.
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,3 M€ € EN AE ET 0,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT : 0,3 M€ € EN AE ET 0,1 M€ EN CP
 
 Comme pour l’action 1, des dépenses mineures en TEC de 0,3 M€ en AE et de 0,1 M€ en CP sont le fait d’erreurs d’imputation sur le titre 5 de travaux d’entretien courant relevant de la brique de l’occupant titre 3. Elles correspondent à l’achat de bornes pour des véhicules électriques pour lesquelles certains DAEBC ont demandé une immobilisation.
 
@@ -8893,7 +8881,7 @@ Cette action regroupe les dépenses liées à la formation assurée par l’Éco
 
 ##### TITRE 3 : DÉPENSES DE FONCTIONNEMENT : (11,7 M€ EN AE ET 11,9 M€ EN AE)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 9 M€ EN AE ET 8,7 M€ EN CP
+##### SECTEUR PUBLIC HORS IMMOBILIER : 9 M€ EN AE ET 8,7 M€ EN CP
 
 La présentation de l’exécution sur cette brique connaît une légère hausse par rapport au PLF. Cette dépense concerne le financement des dépenses relatives à la formation initiale et continue. Il s’agit principalement des dépenses :
 
@@ -8906,7 +8894,7 @@ La présentation de l’exécution sur cette brique connaît une légère hausse
 
 - Il convient d’ajouter à ces dépenses 0,1 M€ pour la réalisation des bilans individuels de compétences et la participation des professionnels de la PJJ au diplôme universitaire « adolescents difficiles ».
 
-##### • IMMOBILIER - DÉPENSES DE L’OCCUPANT :2,7 M€ EN AE ET 3,1 M€ EN CP
+- IMMOBILIER - DÉPENSES DE L’OCCUPANT :2,7 M€ EN AE ET 3,1 M€ EN CP
 
 La consommation de cette brique de budgétisation dépasse de 29 % en AE (+0,6 M€) la prévision du PAP 2022 et est conforme en CP.
 
@@ -8914,17 +8902,17 @@ Ces dépenses sont liées aux locaux de l’École nationale de la protection ju
 
 Elles comprennent les loyers, les charges et impôts (300 k€ en AE et 1,1 M€ en CP) , mais aussi les dépenses relatives aux travaux d’entretien courant, TEC (0,4 M€ en AE et CP), au nettoyage et gardiennage (1,5 M€ en AE et 1,1 M€ en CP). Enfin, la consommation sur les énergies et les fluides (0,6 M€ en AE et 0,3 en CP) sur-exécute en AE en raison de réengagements de marchés d’électricité et de chauffage à hauteur de 0,5 M€ qui ont été conclus par l’ENPJJ.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,04 M€ EN AE ET 0, 05 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,04 M€ EN AE ET 0, 05 M€ EN CP
 
 Ces dépenses correspondent à des erreurs d’imputation sur le titre 3 pour des travaux d’aménagement et de maintenance de l’ENPJJ et des PTF relevant de la brique du propriétaire-Titre 5.
 
 ##### TITRE 5 : DÉPENSES D’INVESTISSEMENT : (0,2 M€ EN AE ET 0,3 EN CP)
 
-##### • SECTEUR PUBLIC HORS IMMOBILIER : 0,1 M€ EN AE ET EN CP
+##### SECTEUR PUBLIC HORS IMMOBILIER : 0,1 M€ EN AE ET EN CP
 
 Cette exécution concerne les dépenses d’achat de véhicules automobiles à destination de l’ENPJJ et PTF.
 
-##### • IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,1 M€ EN AE ET 0,2 M€ EN CP
+- IMMOBILIER - DÉPENSES DU PROPRIÉTAIRE : 0,1 M€ EN AE ET 0,2 M€ EN CP
 
 S’agissant des AE et des CP, ces dépenses concernent des travaux d’entretien et de maintenance du site de l’ENPJJ ainsi que des travaux d’aménagement du pôle territorial de formation (PTF) de Toulouse
 
@@ -9774,11 +9762,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9853,13 +9837,13 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 
 1 – les avocats qui ont été rétribués, via les caisses des règlements pécuniaires des avocats (CARPA), pour leurs interventions :
 
-● au titre de l’aide juridictionnelle au sens strict,
+- au titre de l’aide juridictionnelle au sens strict,
 
-● au cours de gardes à vue, de retenues et d’auditions libres,
+- au cours de gardes à vue, de retenues et d’auditions libres,
 
-● en matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
+- en matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
 
-● en matière d’assistance aux détenus ;
+- en matière d’assistance aux détenus ;
 
 2 – les autres auxiliaires de justice rétribués pour leurs interventions au titre de l’aide juridictionnelle au sens strict ;
 
@@ -10301,15 +10285,15 @@ Sur les 33 521 970 € d’AE et de CP ouverts en loi de finances initiale po
 
 - 31 034 970 € pour financer le réseau des associations locales d’aide aux victimes selon la décomposition suivante :
 
-● 5 600 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d’appel ou lors de procès d’assises ;
+- 5 600 000 € pour soutenir les associations qui tiennent des permanences dans les bureaux d’aide aux victimes (BAV) au sein des tribunaux judiciaires, des tribunaux de première instance ou qui suivent les victimes en cause d’appel ou lors de procès d’assises ;
 
-● 25 434 970 € pour :
+- 25 434 970 € pour :
 
-○ pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
+- pérenniser les actions généralistes menées par les associations, accroître le nombre d’entretiens et de suivis, achever la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein des commissariats, des brigades de gendarmerie et des hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat ;
 
-○ suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d’actes  en consolidant le réseau national de référents départementaux « victimes d’acte de terrorisme », en développant dans chaque cour d’appel un dispositif pluridisciplinaire d’aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d’expériences, développement de nouveaux partenariats, etc.) ;
+- suivre spécifiquement les victimes d’actes de terrorisme, en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d’actes en consolidant le réseau national de référents départementaux « victimes d’acte de terrorisme », en développant dans chaque cour d’appel un dispositif pluridisciplinaire d’aide en urgence et en étendant le champ de compétences de ce réseau (par mise en commun de pratiques, échanges d’expériences, développement de nouveaux partenariats, etc.) ;
 
-○ continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l’accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), les mesures de « justice restaurative » ou encore l’équipement des unités d’accueil pédiatriques enfance en danger ;
+- continuer à développer, des dispositifs particuliers comme l’évaluation des besoins particuliers de protection des victimes (EVVI), l’accompagnement des victimes bénéficiant du dispositif de téléprotection des personnes en grave danger (TGD), les mesures de « justice restaurative » ou encore l’équipement des unités d’accueil pédiatriques enfance en danger ;
 
 - 2 487 000 € pour financer les fédérations et associations intervenant au niveau national et pour des actions de niveau national.
 
@@ -10436,15 +10420,15 @@ Sur les 12 289 181 € en AE et en CP ouverts par la LFI pour 2022, étaient 
 
 - 12 153 181 € en AE et CP pour financer le réseau d’associations locales couvrant le territoire national :
 
-● 5 353 181 € pour les structures locales de médiation familiale subventionnées par les comités locaux des financeurs, afin de couvrir :
+- 5 353 181 € pour les structures locales de médiation familiale subventionnées par les comités locaux des financeurs, afin de couvrir :
 
-○ la hausse de la dépense induite par la croissance régulière du nombre de médiations familiales ordonnées par le juge ;
+- la hausse de la dépense induite par la croissance régulière du nombre de médiations familiales ordonnées par le juge ;
 
-○ l’augmentation du nombre de médiations familiales induit par l’article 3 de la loi de programmation et de réforme pour la justice, qui ouvre au juge statuant sur l’autorité parentale la possibilité de proposer une mesure de médiation ou d’enjoindre les parties de rencontrer un médiateur, y compris dans la décision statuant définitivement sur les modalités d’exercice de l’autorité parentale ;
+- l’augmentation du nombre de médiations familiales induit par l’article 3 de la loi de programmation et de réforme pour la justice, qui ouvre au juge statuant sur l’autorité parentale la possibilité de proposer une mesure de médiation ou d’enjoindre les parties de rencontrer un médiateur, y compris dans la décision statuant définitivement sur les modalités d’exercice de l’autorité parentale ;
 
-○ l’expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, menée dans un nombre croissant de tribunaux judiciaires, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale.
+- l’expérimentation de tentative de médiation familiale préalable obligatoire (TMFPO). Cette expérimentation, menée dans un nombre croissant de tribunaux judiciaires, consiste à ce qu’un grand nombre de saisines en modification du juge aux affaires familiales au sujet de l’exercice de l’autorité parentale ou de la contribution à l’entretien et à l’éducation de l’enfant, ou encore des stipulations contenues dans une convention homologuée, soient obligatoirement précédées d’une tentative de médiation familiale.
 
-● 6 800 000 € pour les structures locales d’espaces de rencontre. Les crédits alloués traduisent la volonté gouvernementale de faire face, aux côtés des caisses d’allocations familiales, à la complexité croissante des prises en charge par les espaces de rencontre et à l’allongement progressif des délais d’attente qu’entraîne la saturation de ces structures.
+- 6 800 000 € pour les structures locales d’espaces de rencontre. Les crédits alloués traduisent la volonté gouvernementale de faire face, aux côtés des caisses d’allocations familiales, à la complexité croissante des prises en charge par les espaces de rencontre et à l’allongement progressif des délais d’attente qu’entraîne la saturation de ces structures.
 
 - 136 000 € en AE et CP pour le partenariat avec les fédérations et les associations nationales de médiation familiale ou d’espaces de rencontre.
 
@@ -10944,14 +10928,14 @@ La démarche évolue en 2022 en définissant pour chaque grand projet informatiq
 |  | Périmètre retenu | Date de début | Date de fin prévisionnelle |
 | --- | --- | --- | --- |
 | Astrea | Travaux relatifs au casier judiciaire des personnes physiques | Janvier 2012 | Décembre 2025 |
-| › ATIGIP360 | TIG360 : jusqu’à fin des travaux suivants : • Réalisation du module de gestion opérationnelle des TIG/TNR et son déploiement à l’ensemble des utilisateurs concernés SPIP | Février 2019 | Fin 2022 |
+| › ATIGIP360 | TIG360 : jusqu’à fin des travaux suivants :<br>- Réalisation du module de gestion opérationnelle des TIG/TNR et son déploiement à l’ensemble des utilisateurs concernés SPIP | Février 2019 | Fin 2022 |
 <!-- /tableau -->
 
 <!-- p. 275 -->
 <!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage de la politique de la justice Programme n° 310 275 -->
 
 <!-- tableau id=p275-t114 pages=275 -->
-|  | • Lancement du développement de la plateforme de gestion du placement à l’extérieur (PE360) – prise en compte du travail non rémunéré (TNR) dans TIG360 IPRO 360 : jusqu’à fin des travaux suivants : • Ouverture de la plateforme aux partenaires du ministère de la Justice et aux personnes placées sous main de justice • Interconnexion avec Pôle Emploi • Développement et déploiement du dossier professionnel de la personne sous main de justice et de l’outil d’orientation et d’accompagnement vers l’emploi | Mars 2021 | Décembre 2023 |
+|  | - Lancement du développement de la plateforme de gestion du placement à l’extérieur (PE360) – prise en compte du travail non rémunéré (TNR) dans TIG360 IPRO 360 : jusqu’à fin des travaux suivants :<br>- Ouverture de la plateforme aux partenaires du ministère de la Justice et aux personnes placées sous main de justice<br>- Interconnexion avec Pôle Emploi<br>- Développement et déploiement du dossier professionnel de la personne sous main de justice et de l’outil d’orientation et d’accompagnement vers l’emploi | Mars 2021 | Décembre 2023 |
 | --- | --- | --- | --- |
 | Cassiopée V2 | Jusqu’à la fin du déploiement de la seconde version (V2) de l’application à l’ensemble des Cours d’appel du territoire. | 2014 | Juin 2022 |
 | NED | Jusqu’à la fin du développement des portails détenu et agent et de leur expérimentation dans 4 sites pilotes. | Janvier 2015 | Décembre 2022 |
@@ -12601,11 +12585,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 245 794 277 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -12964,7 +12944,7 @@ Les dépenses de fonctionnement portent sur le maintien en condition opérationn
 
 ##### 1/ LES SERVICES BUREAUTIQUES
 
-##### • POSTES DE TRAVAIL
+##### POSTES DE TRAVAIL
 
 L’activité « postes de travail » est dédiée d’une part, aux achats de matériels (postes de travail (PC), ultra- portables (UP), écrans et accessoires) destinés à l’administration centrale, les délégations interrégionales du secrétariat général (DIR-SG) et le casier judiciaire mais aussi à l’acquisition de logiciels bureautiques destinés à l’ensemble du ministère  ; et d’autre part, aux dépenses de prestations liées à ces acquisitions ainsi qu’au soutien des directions métiers en local (expertise, déploiement, exploitation, support, etc.).
 
@@ -12972,11 +12952,11 @@ La migration Windows 10 a débuté en 2021, elle se poursuit en 2022 grâce à l
 
 En 2022, plus de 14 000 postes ont été déployés dans le cadre du renouvellement quinquennal.
 
-##### • SOLUTIONS D’IMPRESSION
+##### SOLUTIONS D’IMPRESSION
 
 L’administration centrale a opté pour la location annuelle d’imprimantes collectives pour ses sites et services. Soucieux de l’enjeu d’écoresponsabilité, la consommation globale est baissée par rapport aux années précédentes, du fait aussi du télétravail des agents favorisant la dématérialisation des documents.
 
-##### • TÉLÉCOMMUNICATIONS INDIVIDUELLES
+##### TÉLÉCOMMUNICATIONS INDIVIDUELLES
 
 Le poste « télécommunication individuelles » concerne les dépenses d’acquisition et de prestations d’infogérance (exploitation, administration et supervision) rattachées aux communications audio et vidéo individuelles  : matériel téléphonique (fixes et portables) et matériel de visioconférence.
 
@@ -12993,7 +12973,7 @@ Les nouveaux usages de la visioconférence, par exemple comme alternative aux ex
 
 ##### 2/ LES SERVICES D’INFRASTRUCTURES
 
-##### • HÉBERGEMENT APPLICATIF
+##### HÉBERGEMENT APPLICATIF
 
 Cette activité regroupe l’intégralité des prestations d’exploitation, d’administration et de supervision pour les applications hébergées en data centers, pour la plupart infogérées, ainsi que l’achat et la maintenance des matériels et logiciels des plates-formes informatiques du ministère. Cela concerne en particulier les data centers de Nantes et d’Osny pour les applications métiers telles que GENESIS, CASSIOPEE, Casier Judiciaire, HARMONIE, PORTALIS ainsi que les services à l’agent (messagerie, stockage de documents, etc...).
 
@@ -13011,7 +12991,7 @@ Sur le deuxième semestre 2022, le service du numérique a pu amorcer sa transfo
 
 La transformation initiée met systématiquement la sécurité au cœur des démarches et développe la collaboration avec les métiers de la justice, pour la construction de la production numérique.
 
-##### • TRANSPORT DE DONNÉES
+##### TRANSPORT DE DONNÉES
 
 Le programme finance la desserte intranet de tous les services du ministère de la justice  : près de 1 450 sites principaux sont ainsi raccordés au réseau interministériel de l’état (RIE) qui sert de support aux communications informatiques. Le RIE est interconnecté avec le réseau TESTA (Union européenne) et permet un accès sécurisé à Internet. Il possède également des liens directs avec certains réseaux des professions judiciaires (avocats, huissiers) ou avec les autres ministères.
 
@@ -13022,7 +13002,7 @@ En 2022, la totalité des sites est raccordée au RIE (1581). Des sondes permett
 <!-- p. 323 -->
 <!-- entete-page: PLR 2022 Conduite et pilotage de la politique de la justice Justification au premier euro Programme n° 310 323 -->
 
-##### • SÉCURITÉ
+##### SÉCURITÉ
 
 Les objectifs stratégiques posés en matière de sécurité des systèmes d’information et fixés pour 2024 ont amené en 2022 :
 
@@ -13048,7 +13028,7 @@ Ces travaux sont réalisés en partenariat avec la cellule du fonctionnaire de s
 
 ##### 3/ LES SERVICES MUTUALISÉS
 
-##### • MAINTENANCE APPLICATIVE
+##### MAINTENANCE APPLICATIVE
 
 La maintenance applicative est liée à l’activité des projets métiers. L’activité prend en compte :
 
@@ -13062,7 +13042,7 @@ La maintenance applicative est liée à l’activité des projets métiers. L’
 
 L’année 2022 s’est concentrée sur l’adaptation des pratiques de gestion des maintenances sur les plans budgétaire et opérationnel avec un objectif de maîtrise des coûts avec la mise en place d’une programmation dédiée au maintien en condition opérationnelle du parc applicatif.
 
-##### • MAINTENANCE MATÉRIELLE
+##### MAINTENANCE MATÉRIELLE
 
 Un ensemble de matériel est utilisé par les systèmes informatiques en centre de données du ministère. Ce matériel doit être performant et nécessite d’être vigilant sur la couverture de la garantie et la fin de support éditeurs ou constructeurs.
 
@@ -13075,7 +13055,7 @@ En 2022, les travaux se sont concentrés sur :
 
 - les premiers travaux du programme ALPHA visant à construire une offre d’hébergement Cloud sécurisée pour le ministère, généraliser la virtualisation des environnements et réduire à terme l’empreinte matérielle.
 
-##### • FORMATIONS INFORMATIQUES
+##### FORMATIONS INFORMATIQUES
 
 Dans un contexte de modernisation importante du ministère de la Justice, le plan de développement des compétences numériques doit permettre d’accompagner les nouvelles modalités de travail émergentes, tout en favorisant la réussite de nombreux projets numériques dans le cadre de la transformation des politiques publiques.
 
@@ -13168,7 +13148,7 @@ Les dépenses d’investissement concernent principalement les dépenses pour im
 
 En complément des investissements sur les grands projets informatiques, des travaux sont prévus dans chaque domaine applicatif :
 
-##### • DOMAINE DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE (PPSMJ)
+##### DOMAINE DES PERSONNES PLACÉES SOUS MAIN DE JUSTICE (PPSMJ)
 
 (APPI, Genesis, Romeo, TIG 360°, IPRO360°, DOT, CAR, PRINCE, Maintenance applicative métier, NED)
 
@@ -13182,13 +13162,13 @@ La start-up d’État Mon Suivi Justice a été déployée dans 10 tribunaux jud
 
 Concernant la protection judiciaire de la jeunesse, l’applicatif métier (PARCOURS) a évolué pour intégrer la gestion des mineurs non accompagnés et une mise en conformité au Design System de l’État.
 
-##### • DOMAINE DE LA JUSTICE CIVILE
+##### DOMAINE DE LA JUSTICE CIVILE
 
 (Portalis, Maintenance applicative métier)
 
 En plus de l’investissement dans le projet PORTALIS, des évolutions ont été réalisées sur l’application traitant de la gestion des carrières des Officiers Publics ou Ministériels avec la création des commissaires de justice. Le service d’injonction de paiement (IP Web) s’est vu enrichi d’une fonctionnalité permettant la possibilité d’apposition de la formule exécutoire et du Certificat de Non-Opposition.
 
-##### • DOMAINE DE LA JUSTICE PÉNALE
+##### DOMAINE DE LA JUSTICE PÉNALE
 
 (Cassiopée, PPN, Maintenance applicative métier)
 
@@ -13205,13 +13185,13 @@ Par ailleurs, une première expérimentation a été conduite avec le ministère
 
 Enfin, le projet européen ECRIS-TCN vise à améliorer les échanges d’informations entre les États membres sur les condamnations et à lutter contre la récidive en identifiant par empreintes digitales les ressortissants de pays tiers à l’UE condamnés sur son sol à l’aide d’un index central européen. En 2022, une première version a été réalisée devant permettre l’alimentation et l’interrogation de l’index central européen avec les empreintes digitales des ressortissants de pays tiers à l’UE, pour une mise en service en fin d’année 2023. L’intégration d’un système de gestion des empreintes digitales est reportée en 2023 en lien avec lala notification du marché interministériel FAED v3 commun avec le ministère de l’Intérieur.
 
-##### • DOMAINE DES RESSOURCES HUMAINES
+##### DOMAINE DES RESSOURCES HUMAINES
 
 (Harmonie, Maintenance applicative RH, Origine, Maintenance applicative métier)
 
 Le SIRH du ministère de la Justice, HARMONIE, a porté de nombreuses évolutions en 2022 dont la dématérialisation du processus de télétravail et la gestion de revue des cadres. Les développements ont également abouti sur l’application e-Vote qui a permis la gestion des élections professionnelles de décembre 2022.
 
-##### • DOMAINE TRANSVERSE
+##### DOMAINE TRANSVERSE
 
 (SIAJ, SIVAC, Maintenance applicative référentiels, SID, Domaine applicatif SG, Maintenance applicative pilotage)
 
@@ -13221,7 +13201,7 @@ Le système d’aide juridictionnelle s’est également déployé massivement s
 
 ##### 2/ LES SERVICES MUTUALISÉS
 
-##### • INVESTISSEMENTS POUR LE SOCLE TECHNIQUE
+##### INVESTISSEMENTS POUR LE SOCLE TECHNIQUE
 
 (Qualité de service, Maintenance applicative métier)
 
@@ -13244,7 +13224,7 @@ Ce programme vise également à̀ accélérer la dématérialisation et le dépl
 
 3/ La transformation de la chaîne de soutien avec le concours des directions métiers des services judiciaires, de l’administration pénitentiaire et de la protection judiciaire de la jeunesse incluant le déploiement de nouveaux outils.
 
-##### • PILOTAGE DU SI (ASSISTANCE À MAÎTRISE D’OUVRAGE, ASSISTANCE À MAÎTRISE D’ŒUVRE)
+- PILOTAGE DU SI (ASSISTANCE À MAÎTRISE D’OUVRAGE, ASSISTANCE À MAÎTRISE D’ŒUVRE)
 
 Les comités du numérique mis en place en 2021 se sont poursuivis en 2022 qui a vu la mise en place d’un portfolio au niveau de l’organisation ainsi que la formalisation du processus de la gestion de la demande, complétée par le développement d’une solution de maîtrise des commandes.
 
@@ -14737,11 +14717,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 7 192 873 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

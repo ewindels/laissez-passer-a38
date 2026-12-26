@@ -191,8 +191,6 @@ errata: []
 - Liste des abréviations — p. 377
 <!-- /sommaire -->
 
-•
-
 <!-- p. 9 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2026 – mai 2026 -->
 
@@ -221,8 +219,6 @@ La contradiction implique que toutes les constatations et appréciations faites 
 Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte, que la Cour se propose de publier, aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Dans le rapport publié, leurs réponses sont présentées en annexe du texte de la Cour.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la Sixième chambre de la Cour des comptes, présidée par M. Lejeune, président de chambre, et composée de M. Bessette, Mme Caroli, MM. Chailland, Chastenet de Géry, Descrozailles, Mme Duchêne, MM. Fourrier, Fulachier, Guégano, Guérin, Lassus, Machard, Moguérou, Mosimann, Mmes Régis, Soussia, MM. Stussi, Thomas, Urgin et Vallet, conseillers maîtres.
 
@@ -266,8 +262,6 @@ Cour des comptes composé de Mme Camby, doyenne des présidents de chambre, M. H
 - le 12 mai 2026 par le comité du rapport public et des programmes de la
 
 Cour des comptes, composé de Mme Carine Camby, doyenne des présidents de chambre, M. Hayez, rapporteur général, Mme M. Meddah, Mme Mercereau, M. Lejeune, Mme Thibault, M. Cazé et M. Glimet, présidentes et présidents de chambre de la Cour, M. Albertini, M. Vught, M. Roux, Mme Daussin-Charpantier et Mme Renet, présidentes et présidents de chambre régionale des comptes, et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -1117,8 +1111,6 @@ UNE SITUATION FINANCIÈRE DÉGRADÉE, DES MARGES DE MANŒUVRE À RECONSTITUER
 
 comprise entre 12 et 24 mois d’ici la fin 2026. Cette faculté réduit le risque de financement mais elle ne constitue pas une solution durable à la gestion de la dette sociale.
 
-⁂
-
 Le redressement des comptes de la LFSS pour 2026 est fragile. Il est d’ores et déjà affecté d’un risque d’exécution de plus d’1 Md€. Par ailleurs, les comptes sociaux présentent une forte vulnérabilité aux chocs macro-économiques, dans un contexte de forte incertitude géopolitique, et la question du financement de la sécurité sociale à moyen terme reste posée.
 
 ### C - L’impératif de retrouver des marges de manœuvre face aux incertitudes économiques
@@ -1413,9 +1405,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 
 - d’une certification par la Cour (régime général de sécurité sociale, régime des pensions civiles et militaires de l’État, régimes de retraite de l’Assemblée nationale et du Sénat) ;
 
-- d’une certification par un ou plusieurs commissaires aux comptes
-
-(15 régimes et le FSV) ;
+- d’une certification par un ou plusieurs commissaires aux comptes (15 régimes et le FSV) ;
 
 - d’un audit « contractuel » - non conforme aux dispositions applicables qui prévoient un audit « légal » - effectué par les commissaires aux comptes de l’organisme auquel la gestion de ces régimes a été déléguée52.
 
@@ -1607,13 +1597,9 @@ En deuxième lieu, le report à nouveau s’est amélioré de 1,9 Md€ (- 140,8
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre passif58 et actif financiers59, a atteint 124,5 Md€ au 31 décembre 2025. Il enregistre à nouveau une augmentation (+ 3,5 Md€), après celle de 2024 (+ 7,5 Md€). L’augmentation constatée en 2025 recouvre notamment :
 
-- une diminution de l’endettement financier net de la CADES
+- une diminution de l’endettement financier net de la CADES (- 21,6 Md€), qui s’établit à 121,7 Md€ au 31 décembre 2025, ses passifs financiers ayant diminué de 20,0 Md€ dans le contexte d’amélioration de sa situation nette60, tandis que ses actifs financiers ont augmenté de 1,5 Md€61 ;
 
-(- 21,6 Md€), qui s’établit à 121,7 Md€ au 31 décembre 2025, ses passifs financiers ayant diminué de 20,0 Md€ dans le contexte d’amélioration de sa situation nette60, tandis que ses actifs financiers ont augmenté de 1,5 Md€61 ;
-
-- une augmentation de l’endettement financier net du régime général
-
-(+ 32,7 Md€), qui s’établit à 45,1 Md€ au 31 décembre 2025, dont 38,6 Md€ portés par l’ACOSS. Cette évolution reflète la nette augmentation des dettes financières de l’ACOSS (57,5 Md€ fin 2025 contre 39,5 Md€ fin 2024, dépôts compris), en lien avec la dégradation du solde des branches du régime général et de la CNRACL. Ces
+- une augmentation de l’endettement financier net du régime général (+ 32,7 Md€), qui s’établit à 45,1 Md€ au 31 décembre 2025, dont 38,6 Md€ portés par l’ACOSS. Cette évolution reflète la nette augmentation des dettes financières de l’ACOSS (57,5 Md€ fin 2025 contre 39,5 Md€ fin 2024, dépôts compris), en lien avec la dégradation du solde des branches du régime général et de la CNRACL. Ces
 
 [^58]: 58 Pour l’essentiel, l’endettement social est porté par la CADES et par l’ACOSS. 59 Les actifs financiers sont principalement détenus par le FRR (20,7 Md€), la CADES (7,9 Md€), le régime de retraites de la Banque de France (11,9 Md€), non doté de la personnalité morale, l’ACOSS (18,9 Md€) et la MSA (3,5 Md€). 60 Du fait notamment de l’absence de reprises de dettes en 2025. 61 Sous l’effet de la baisse des disponibilités (- 0,7 Md€) tandis que les dépôts de garantie ont augmenté (+ 2,3 Md€).
 

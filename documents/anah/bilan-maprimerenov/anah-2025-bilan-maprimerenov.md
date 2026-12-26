@@ -56,17 +56,9 @@ Les ménages qui souhaitent réaliser des travaux de rénovation les plus perfor
 
 La dynamique en faveur de la rénovation d’ampleur continue d’être très soutenue : 59 997 dossiers supplémentaires ont été déposés au 4e trimestre, essentiellement en copropriété, portant le total de rénovation d’ampleur à 174 749 dossiers déposés depuis le début de l’année, 120 306 aides ont été accordées depuis le début de l’année, dont 42 656 lors du 4e trimestre.
 
-•
-
-•
-
 Le nombre total de dépôts sur l’année 2025 reste ainsi supérieur à 2024 (+24 %), et le nombre d’aides accordées au titre de la rénovation d’ampleur augmente pour sa part de 32 % par rapport à 2024, pour atteindre un niveau inédit.
 
 Les projets financés permettent des rénovations de qualité, prioritairement au bénéfice de ménages touchés par la précarité énergétique : 93 % des dossiers concernent des logements avec une étiquette énergétique E, F ou G, l’aide moyenne d’un projet de travaux en logement individuel est de 40 429 €.
-
-•
-
-•
 
 <!-- p. 5 -->
 <!-- pied-page: Agence nationale de l’habitat -->
@@ -75,11 +67,7 @@ Les projets financés permettent des rénovations de qualité, prioritairement a
 
 Avec MaPrimeRénov’, les ménages ont également la possibilité d’effectuer une rénovation par geste, c’est-à-dire la réalisation d’un geste unique de travaux, pour changer leur système de chauffage ou réaliser une isolation. Ils bénéficient dans ce cas d’une aide forfaitaire.
 
-•
-
 221 621 dossiers ont été déposés depuis le début de l’année, soit + 78 928 dossiers au 4e trimestre,
-
-•
 
 187 425 aides ont été accordées depuis le début de l’année, soit + 38 974 aides accordées au 4e trimestre.
 
@@ -92,10 +80,6 @@ MaPrimeRénov’ a permis d’aider la rénovation de près de 2,8 millions de l
 ##### Niveau de satisfaction des usagers :
 
 Selon la dernière enquête de satisfaction (juin 2025) 89% des bénéficiaires de MaPrimeRénov’ se déclarent satisfaits du dispositif 94 % le recommanderaient à leurs proches.
-
-•
-
-•
 
 Enquête semestrielle réalisée par l’institut Via Voice, en juin 2025, auprès d’un échantillon représentatif de 6 400 ménages.
 
@@ -278,10 +262,6 @@ PROPRIÉTAIRES BAILLEURS
 
 Pour les rénovations d’ampleur : le 4ème trimestre est marqué par le nombre important de dépôts de dossiers MPR Copropriété en décembre (représentant plus de 40 000 logements) Pour les rénovations par geste, une dynamique stable, à un niveau similaire par rapport à 2024 sur les 3ème et 4ème trimestres, avec tout de même une dynamique importante en décembre
 
-•
-
-•
-
 RÉNOVATIONS PAR GESTES
 
 RÉNOVATIONS D’AMPLEUR
@@ -345,21 +325,11 @@ RÉPARTITION EN NOMBRE DE TRAVAUX*
 
 DE CHAUFFAGE
 
-•
-
 pompe à chaleur air/eau : 26% poêles à granulés : 19% poêle à bûches : 9% chauffe-eau thermodynamique : 9% chauffage solaire combiné : 4%
-
-•
 
 POMPE A CHALEUR AIR/EAU
 
-•
-
-•
-
 Plus de 58 000
-
-•
 
 ###### 0,7% D’AUTRES
 

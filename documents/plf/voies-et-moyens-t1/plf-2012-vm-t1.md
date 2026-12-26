@@ -296,31 +296,31 @@ Enfin, les mesures de périmètre et de transfert relatives aux prélèvements s
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 211 617 | -9 893 |  |  | 201 724 |
 | Taxe intérieure sur les produits pétroliers | -13 549 | -9 893 |  |  | -23 442 |
-| › ♦ Contrecoup en 2012 du transfert de TIPP aux régions effectué en 2011 au titre du montant minimum garanti aux régions en 2010 dans le cadre du transfert des compétences. |  | 125 000 |  |  | 125 000 |
-| › ♦ Transfert aux départements au titre de la correction de leur droit à compensation RSA. |  | -44 005 |  |  | -44 005 |
-| › ♦ Transfert aux départements afin de procéder à des ajustements non pérennes des compensations RSA au titre des années 2009, 2010 et 2011. |  | -91 867 |  |  | -91 867 |
-| › ♦ Transfert à Mayotte au titre de la compensation RSA. | -11 587 |  |  |  | -11 587 |
-| › ♦ Transfert aux départements au titre de l’acte II de la décentralisation hors RSA. | -1 962 |  |  |  | -1 962 |
-| › ♦ Transferts aux régions au titre de l’acte II de la décentralisation hors RSA. |  | 979 |  |  | 979 |
+| › Contrecoup en 2012 du transfert de TIPP aux régions effectué en 2011 au titre du montant minimum garanti aux régions en 2010 dans le cadre du transfert des compétences. |  | 125 000 |  |  | 125 000 |
+| › Transfert aux départements au titre de la correction de leur droit à compensation RSA. |  | -44 005 |  |  | -44 005 |
+| › Transfert aux départements afin de procéder à des ajustements non pérennes des compensations RSA au titre des années 2009, 2010 et 2011. |  | -91 867 |  |  | -91 867 |
+| › Transfert à Mayotte au titre de la compensation RSA. | -11 587 |  |  |  | -11 587 |
+| › Transfert aux départements au titre de l’acte II de la décentralisation hors RSA. | -1 962 |  |  |  | -1 962 |
+| › Transferts aux régions au titre de l’acte II de la décentralisation hors RSA. |  | 979 |  |  | 979 |
 | Taxe sur la valeur ajoutée | 227 520 |  |  |  | 227 520 |
-| › ♦ Compensation de TVA au titre de l’externalisation des activités de maintien en conditions opérationnelles (MCO) du ministère de la défense | 670 |  |  |  | 670 |
-| › ♦ Révision du régime de TVA de Réseau Ferré de France | 74 480 |  |  |  | 74 480 |
-| › ♦ Prise en compte de la TVA pour le déménagement et les loyers de l’administration centrale du ministère de l’intérieur | 2 700 |  |  |  | 2 700 |
-| › ♦ Transfert d’une part de la TVA affectée à la CNAMTS en compensation de la dépense effectuée par le budget général au titre du financement de l’AFSSAPS, du CENGEPS et des CPP. | 148 410 |  |  |  | 148 410 |
-| › ♦ Assujettissement à la TVA des loyers du Conseil d’État | 1 260 |  |  |  | 1 260 |
+| › Compensation de TVA au titre de l’externalisation des activités de maintien en conditions opérationnelles (MCO) du ministère de la défense | 670 |  |  |  | 670 |
+| › Révision du régime de TVA de Réseau Ferré de France | 74 480 |  |  |  | 74 480 |
+| › Prise en compte de la TVA pour le déménagement et les loyers de l’administration centrale du ministère de l’intérieur | 2 700 |  |  |  | 2 700 |
+| › Transfert d’une part de la TVA affectée à la CNAMTS en compensation de la dépense effectuée par le budget général au titre du financement de l’AFSSAPS, du CENGEPS et des CPP. | 148 410 |  |  |  | 148 410 |
+| › Assujettissement à la TVA des loyers du Conseil d’État | 1 260 |  |  |  | 1 260 |
 | Taxe de l’aviation civile | -2 354 |  |  |  | -2 354 |
-| ♦ Augmentation de la quotité de taxe de l’aviation civile affectée au budget annexe "Contrôle et exploitation aériens" dans le cadre de la constitution du SNIA | -2 354 |  |  |  | -2 354 |
+| Augmentation de la quotité de taxe de l’aviation civile affectée au budget annexe "Contrôle et exploitation aériens" dans le cadre de la constitution du SNIA | -2 354 |  |  |  | -2 354 |
 | Recettes non fiscales | -6 000 |  |  |  | -6 000 |
 | Paiement par les administrations de leurs loyers budgétaires | -6 000 |  |  |  | -6 000 |
-| ♦ Loyers budgétaires des tribunaux administratifs d’Orléans et de Rouen | 1 000 |  |  |  | 1 000 |
-| ♦ Débasage de l’assiette des loyers budgétaires de la DGFIP | -7 000 |  |  |  | -7 000 |
+| Loyers budgétaires des tribunaux administratifs d’Orléans et de Rouen | 1 000 |  |  |  | 1 000 |
+| Débasage de l’assiette des loyers budgétaires de la DGFIP | -7 000 |  |  |  | -7 000 |
 | Prélèvements sur les recettes de l’État | 54 715 | 37 895 |  |  | 92 610 |
 | Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement |  | -2 105 |  |  | -2 105 |
-| › ♦ Recentralisation sanitaire |  | -2 105 |  |  | -2 105 |
+| › Recentralisation sanitaire |  | -2 105 |  |  | -2 105 |
 | Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale | 54 715 |  |  |  | 54 715 |
-| › ♦ Conséquence de la réforme de la fiscalité directe locale | 54 715 |  |  |  | 54 715 |
+| › Conséquence de la réforme de la fiscalité directe locale | 54 715 |  |  |  | 54 715 |
 | Dotation de compensation des produits syndicaux fiscalisés |  | 40 000 |  |  | 40 000 |
-| › ♦ Mise en place de la dotation de compensation des produits syndicaux fiscalisés. |  | 40 000 |  |  | 40 000 |
+| › Mise en place de la dotation de compensation des produits syndicaux fiscalisés. |  | 40 000 |  |  | 40 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -333,11 +333,11 @@ Enfin, les mesures de périmètre et de transfert relatives aux prélèvements s
 | --- | --- | --- |
 |  | Recettes fiscales | 523 000 |
 | 1101 | Impôt sur le revenu | 200 000 |
-| › | ♦ Taxation des hauts revenus- Contribution exceptionnelle de 3% sur le revenu fiscal de référence. | 200 000 |
+| › | Taxation des hauts revenus- Contribution exceptionnelle de 3% sur le revenu fiscal de référence. | 200 000 |
 | 1301 | Impôt sur les sociétés | 100 000 |
-| › | ♦ Suppression du dispositif d’abattement d’un tiers sur le résultat des exploitations situées dans les départements d’outre-mer | 100 000 |
+| › | Suppression du dispositif d’abattement d’un tiers sur le résultat des exploitations situées dans les départements d’outre-mer | 100 000 |
 | 1799 | Autres taxes | 223 000 |
-| › | ♦ Dispositif de substitution à l’article 64 de la loi de finances initiale pour 2011. | 223 000 |
+| › | Dispositif de substitution à l’article 64 de la loi de finances initiale pour 2011. | 223 000 |
 <!-- /tableau -->
 
 ##### Remboursements et dégrèvements
@@ -526,7 +526,7 @@ Le présent projet de loi de finances prévoit par ailleurs la mise en place d�
 |  | Mesures de la loi de finances initiale pour 2011 |  |
 <!-- /tableau -->
 
-♦ Diminution de moitié (25% au lieu de 50%) du taux du crédit d’impôt sur le revenu pour dépenses 189 000
+- Diminution de moitié (25% au lieu de 50%) du taux du crédit d’impôt sur le revenu pour dépenses 189 000
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2012 -->
@@ -818,9 +818,7 @@ L’impôt sur les sociétés a été de nouveau révisé à la baisse, au vue d
 
 - le contrecoup des mesures du plan de relance 2009 à hauteur de 0,2 Md€ (-0,1 Md€ pour le remboursement anticipé des créances de CIR et +0,3 Md€ pour le remboursement anticipé des créances de RAD) ;
 
-- le contrecoup de la prorogation en 2010 de la mesure du plan de relance de remboursement anticipé du CIR
-
-(+3,4 Md€) ;
+- le contrecoup de la prorogation en 2010 de la mesure du plan de relance de remboursement anticipé du CIR (+3,4 Md€) ;
 
 - l’impact positif des autres mesures (+0,2 Md€).
 
@@ -846,9 +844,7 @@ DOM (+0,1 Md€),
 
 - Le contrecoup positif de la prorogation en 2010 de cette dernière mesure (+0,1 Md€).
 
-- incidence, en matière d’impôt sur les sociétés, de l’annualisation des allègements généraux de cotisations sociales
-
-(-0,4 Md€) ;
+- incidence, en matière d’impôt sur les sociétés, de l’annualisation des allègements généraux de cotisations sociales (-0,4 Md€) ;
 
 - incidence en matière d’impôt sur les sociétés, de la prime à 1200€ mise en place par la loi de finances rectificative pour 2011 de la sécurité sociale (-0,4 Md€) ;
 
@@ -1154,17 +1150,17 @@ Cette prévision repose sur les hypothèses suivantes :
 | --- | --- |
 | Effet de l'évolution spontanée de la TVA brute | 7 582 970 |
 | Mesures nouvelles, de périmètre ou de transfert | 227 520 |
-| › ♦ Compensation de TVA au titre de l’externalisation des activités de maintien en conditions opérationnelles (MCO) du ministère de la défense. | 670 |
-| › ♦ Révision du régime de TVA de Réseau Ferré de France. | 74 480 |
-| › ♦ Prise en compte de la TVA pour le déménagement et les loyers de l’administration centrale du ministère de l’intérieur. | 2 700 |
-| › ♦ Transfert d’une part de la TVA affectée à la CNAMTS en compensation de la dépense effectuée par le budget général au titre du financement de l’AFSSAPS, du CENGEPS et des CPP.. | 148 410 |
-| › ♦ Assujettissement à la TVA des loyers du Conseil d’État. | 1 260 |
+| › Compensation de TVA au titre de l’externalisation des activités de maintien en conditions opérationnelles (MCO) du ministère de la défense. | 670 |
+| › Révision du régime de TVA de Réseau Ferré de France. | 74 480 |
+| › Prise en compte de la TVA pour le déménagement et les loyers de l’administration centrale du ministère de l’intérieur. | 2 700 |
+| › Transfert d’une part de la TVA affectée à la CNAMTS en compensation de la dépense effectuée par le budget général au titre du financement de l’AFSSAPS, du CENGEPS et des CPP.. | 148 410 |
+| › Assujettissement à la TVA des loyers du Conseil d’État. | 1 260 |
 | Mesures antérieures au présent PLF | -254 000 |
 | › Mesures de la loi de finances initiale pour 2011 |  |
-| ›› ♦ Application du taux réduit de TVA (5,5 %) aux livres sur tout type de support physique; y compris ceux fournis par téléchargement. Disposition applicable aux opérations dont le fait générateur intervient à compter du 1er janvier 2012. Modification du 6° de l’article 278 bis du CGI | -4 000 |
-| ›› ♦ Contrecoup d’une mesure de transfert: Pour 2011, limitation à 1.100 M€ du montant de la TVA brute collectée par plusieurs secteurs d’activité (fabricants de lunettes, activités des médecins généralistes, établissements et services hospitaliers, sociétés d’ambulance, etc.) à la CNAMTSdu régime général. Décomposition: transfert de 135 M€ au titre de la réforme des retraites et diminution de la TVA transférée de 365 M€ en raison du transfert des droits sur le tabac. Modification du code de la sécurité sociale | -230 000 |
+| ›› Application du taux réduit de TVA (5,5 %) aux livres sur tout type de support physique; y compris ceux fournis par téléchargement. Disposition applicable aux opérations dont le fait générateur intervient à compter du 1er janvier 2012. Modification du 6° de l’article 278 bis du CGI | -4 000 |
+| ›› Contrecoup d’une mesure de transfert: Pour 2011, limitation à 1.100 M€ du montant de la TVA brute collectée par plusieurs secteurs d’activité (fabricants de lunettes, activités des médecins généralistes, établissements et services hospitaliers, sociétés d’ambulance, etc.) à la CNAMTSdu régime général. Décomposition: transfert de 135 M€ au titre de la réforme des retraites et diminution de la TVA transférée de 365 M€ en raison du transfert des droits sur le tabac. Modification du code de la sécurité sociale | -230 000 |
 | › Mesures de la loi de modernisation de l’économie |  |
-| ›› ♦ Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI. | -20 000 |
+| ›› Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI. | -20 000 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -3584,9 +3580,7 @@ Les dotations concernées par cet ajustement représentent 393,039 M€ en PLF 2
 
 (iii) Cotisation foncière des entreprises (CFE) :
 
-- abattement de 50 % de réduction pour création d’établissement
-
-(iv) Contribution économique territoriale (CFE et CVAE) :
+- abattement de 50 % de réduction pour création d’établissement (iv) Contribution économique territoriale (CFE et CVAE) :
 
 - exonération dans les zones franches urbaines ;
 
@@ -3837,7 +3831,7 @@ En milliers d'euros
 
 Mesures nouvelles, de périmètre ou de transfert 40 000
 
-♦ Mise en place de la dotation de compensation des produits syndicaux fiscalisés. 40 000
+- Mise en place de la dotation de compensation des produits syndicaux fiscalisés. 40 000
 
 <!-- p. 121 -->
 <!-- entete-page: PLF2011 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE Voies et Moyens I Prélèvements sur les recettes de l'État 121 -->
@@ -4263,10 +4257,10 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | Contribution tarifaire d’acheminement (CTA) Organismes bénéficiaires : ♦ Caisse nationale de retraite des industries électriques et gazières (CNIEG) Textes législatifs : ♦ Art. 18 de la loi n°2004-803 du 9 août 2004 relative au service public de l’électricité et du gaz et aux entreprises électriques et gazières | 1 093 | 1 141 | 1 182 |
 | Prélèvements sur les jeux d’argent inscrits aux art. L 137-19 à L 137-22 du Code de la sécurité sociale | 94 | 221 | 227 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ INPES - Institut national de prévention et d’éducation pour la santé, opérateur du programme P204 Prévention, sécurité sanitaire et offre de soins, mission Santé | 5 | 5 | 5 |
-| › ♦ Régimes obligatoires d’assurance maladie [pour le restant des prélèvements] | 89 | 216 | 222 |
+| › INPES - Institut national de prévention et d’éducation pour la santé, opérateur du programme P204 Prévention, sécurité sanitaire et offre de soins, mission Santé | 5 | 5 | 5 |
+| › Régimes obligatoires d’assurance maladie [pour le restant des prélèvements] | 89 | 216 | 222 |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. L 137-24 du Code de la sécurité sociale |  |  |  |
+| › Art. L 137-24 du Code de la sécurité sociale |  |  |  |
 | › Contribution additionnelle aux prélèvements sociaux mentionnés aux articles L. 245-14 et L.245-15 du Code de la sécurité sociale Organismes bénéficiaires : ♦ Fonds national des solidarités actives (FNSA), géré par la Caisse des dépôts et consignations Textes législatifs : ♦ Art. L262-24 du Code de l’action sociale et des familles, art.3 de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d’insertion | 1 205 | 1 193 | 1 242 |
 | › Prélèvement sur les appels téléphoniques surtaxés pour les jeux télévisés et radiodiffusés Organismes bénéficiaires : ♦ CNAMTS Textes législatifs : ♦ Art. L 137-19 du Code de la sécurité sociale | 1 | 1 | 2 |
 | Total Secteur social | 141 528 | 151 677 | 157 470 |
@@ -4357,43 +4351,43 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | Équipement | 1 184 | 1 099 | 1 455 |
 | Taxes spéciales d’équipement | 312 | 413 | 348 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public foncier de Lorraine | 11 | 23 | 23 |
-| › ♦ Etablissement public foncier de Normandie | 10 | 10 | 10 |
-| › ♦ Etablissement public d’aménagement en Guyane | 2 | 2 | 2 |
-| › ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe | 2 | 2 | 2 |
-| › ♦ Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier de l’Ouest Rhône-Alpes | 18 | 18 | 18 |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côte d’Azur | 34 | 50 | 50 |
-| › ♦ Etablissement public foncier-SMAF, département du Puy-de-Dôme | 3 | 3 | 3 |
-| › ♦ Etablissement public foncier local de la région grenobloise |  |  |  |
-| › ♦ Etablissement public foncier de la Réunion | 7 | 7 | 7 |
-| › ♦ Etablissement public foncier local du département de la Haute-Savoie | 12 | 12 | 12 |
-| › ♦ Etablissement public foncier local des collectivités de Côte-d’Or | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier de la région Ile-de-France | 3 | 3 | 3 |
-| › ♦ Etablissement public foncier des Hauts-de-Seine | 73 | 72 | 7 |
-| › ♦ Etablissement public foncier des Yvelines | 16 | 16 | 16 |
-| › ♦ Etablissement public foncier Nord-Pas-de-Calais | 21 | 21 | 21 |
-| › ♦ Etablissement public foncier local du Pays basque | 32 | 64 | 64 |
-| › ♦ Etablissement public foncier de l’Ain | 2 | 3 | 3 |
-| › ♦ Etablissement public foncier local de la Savoie | 3 | 3 | 3 |
-| › ♦ Etablissement public foncier local du Doubs | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier du Val d’Oise | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local des Landes | 11 | 12 | 12 |
-| › ♦ Etablissement public foncier local de Perpignan-Méditerranée | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier local du Grand Toulouse | 4 | 5 | 5 |
-| › ♦ Etablissement public foncier local du département de l’Oise | 0 | 14 | 14 |
-| › ♦ Etablissement public foncier de Poitou Charentes | 5 | 6 | 6 |
-| › ♦ Etablissement public foncier de Languedoc Roussillon | 14 | 14 | 14 |
-| › ♦ Etablissement public foncier de Bretagne | 15 | 16 | 16 |
-| › ♦ Etablissement public foncier de Vendée |  | 19 | 19 |
-| › ♦ Etablissement public foncier local du Bas Rhin |  | 4 | 4 |
-| › ♦ Etablissement public foncier local de Montauban | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local du Loiret |  |  |  |
-| › ♦ Etablissement public foncier local Béarn - Pyrénées | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local de Castre Mazamet |  |  |  |
-| › ♦ Etablissement public foncier local d’Agen |  | 0 | 0 |
+| › Etablissement public foncier de Lorraine | 11 | 23 | 23 |
+| › Etablissement public foncier de Normandie | 10 | 10 | 10 |
+| › Etablissement public d’aménagement en Guyane | 2 | 2 | 2 |
+| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Guadeloupe | 2 | 2 | 2 |
+| › Agence pour la mise en valeur des espaces urbains de la zone dite des <<50 pas géométriques >> en Martinique | 2 | 2 | 2 |
+| › Etablissement public foncier de l’Ouest Rhône-Alpes | 18 | 18 | 18 |
+| › Etablissement public foncier de Provence-Alpes-Côte d’Azur | 34 | 50 | 50 |
+| › Etablissement public foncier-SMAF, département du Puy-de-Dôme | 3 | 3 | 3 |
+| › Etablissement public foncier local de la région grenobloise |  |  |  |
+| › Etablissement public foncier de la Réunion | 7 | 7 | 7 |
+| › Etablissement public foncier local du département de la Haute-Savoie | 12 | 12 | 12 |
+| › Etablissement public foncier local des collectivités de Côte-d’Or | 4 | 4 | 4 |
+| › Etablissement public foncier de la région Ile-de-France | 3 | 3 | 3 |
+| › Etablissement public foncier des Hauts-de-Seine | 73 | 72 | 7 |
+| › Etablissement public foncier des Yvelines | 16 | 16 | 16 |
+| › Etablissement public foncier Nord-Pas-de-Calais | 21 | 21 | 21 |
+| › Etablissement public foncier local du Pays basque | 32 | 64 | 64 |
+| › Etablissement public foncier de l’Ain | 2 | 3 | 3 |
+| › Etablissement public foncier local de la Savoie | 3 | 3 | 3 |
+| › Etablissement public foncier local du Doubs | 2 | 2 | 2 |
+| › Etablissement public foncier du Val d’Oise | 4 | 4 | 4 |
+| › Etablissement public foncier local des Landes | 11 | 12 | 12 |
+| › Etablissement public foncier local de Perpignan-Méditerranée | 0 | 0 | 0 |
+| › Etablissement public foncier local du Grand Toulouse | 4 | 5 | 5 |
+| › Etablissement public foncier local du département de l’Oise | 0 | 14 | 14 |
+| › Etablissement public foncier de Poitou Charentes | 5 | 6 | 6 |
+| › Etablissement public foncier de Languedoc Roussillon | 14 | 14 | 14 |
+| › Etablissement public foncier de Bretagne | 15 | 16 | 16 |
+| › Etablissement public foncier de Vendée |  | 19 | 19 |
+| › Etablissement public foncier local du Bas Rhin |  | 4 | 4 |
+| › Etablissement public foncier local de Montauban | 1 | 1 | 1 |
+| › Etablissement public foncier local du Loiret |  |  |  |
+| › Etablissement public foncier local Béarn - Pyrénées | 1 | 1 | 1 |
+| › Etablissement public foncier local de Castre Mazamet |  |  |  |
+| › Etablissement public foncier local d’Agen |  | 0 | 0 |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du Code général des impôts; art. L321-1 et L324-1 du Code de l’urbanisme |  |  |  |
+| › Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du Code général des impôts; art. L321-1 et L324-1 du Code de l’urbanisme |  |  |  |
 | › Taxe spéciale d’équipement routier de la Savoie (supprimée à c/mars 2012, substituée par la taxe d’aménagement) Organismes bénéficiaires : ♦ Département de la Savoie (jusqu’à mars 2012) | 3 | 3 | 1 |
 | › Textes législatifs : ♦ Art. 1599-0 B du Code général des impôts |  |  |  |
 | › Taxe spéciale d’équipement pour la région Ile-de-France Organismes bénéficiaires : ♦ Région Ile-de-France Textes législatifs : ♦ Art. 1599 quinquies du Code général des impôts (abrogée à/c du 1er janvier 2011) | 229 |  |  |
@@ -4412,9 +4406,9 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | › Droits de consommation sur les tabacs Organismes bénéficiaires : ♦ Fonds national d’aide au logement (FNAL) Textes législatifs : ♦ Art. 54-1 de la Loi N°2007-1822 du 24/12/2007 portant loi de finances pour 2008 (dispositions applicables à compter de 2010) | 153 | 162 | 169 |
 | › Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France | 301 | 566 | 586 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Union d’économie sociale du logement (UESL) | 133 | 133 | 133 |
-| › ♦ Région Ile de France | 168 | 183 | 183 |
-| › ♦ SGP - Société du Grand Paris, opérateur du programme P147 Politique de la ville et Grand Paris, mission Ville et logement ♦ ANRU - Agence nationale pour la rénovation urbaine, opérateur du programme P147 Politique de la ville et Grand Paris, mission Ville et logement Textes législatifs : ♦ Art. 231 ter du Code général des impôts. Affectation partielle votée en LFI 2006 (Art.57-II-1) ♦ Art. 231 ter du Code général des impôts (Affectation partielle Art. L4414-7 du Code général des collectivités locales) ♦ Art. 31 de LOI n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 ♦ Art. 31 de LOI n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, art. 210 alinéa VII de la LFI pour 2011 |  | 155 95 | 175 95 |
+| › Union d’économie sociale du logement (UESL) | 133 | 133 | 133 |
+| › Région Ile de France | 168 | 183 | 183 |
+| › SGP - Société du Grand Paris, opérateur du programme P147 Politique de la ville et Grand Paris, mission Ville et logement ♦ ANRU - Agence nationale pour la rénovation urbaine, opérateur du programme P147 Politique de la ville et Grand Paris, mission Ville et logement Textes législatifs : ♦ Art. 231 ter du Code général des impôts. Affectation partielle votée en LFI 2006 (Art.57-II-1) ♦ Art. 231 ter du Code général des impôts (Affectation partielle Art. L4414-7 du Code général des collectivités locales) ♦ Art. 31 de LOI n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 ♦ Art. 31 de LOI n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010, art. 210 alinéa VII de la LFI pour 2011 |  | 155 95 | 175 95 |
 | › Prélèvement sur le potentiel financier des organismes HLM et SEM Organismes bénéficiaires : ♦ CGLLS - Caisse de garantie du logement locatif social, opérateur du programme P135 Développement et amélioration de l’offre de logement, mission Ville et logement Textes législatifs : ♦ Art. L423-14 du Code de la construction et de l’habitation (modifié par l’article 210 de la loi de n° 2010-1657 du 29 décembre 2010 de finances pour 2011 - dispositif supprimé) | 10 |  |  |
 | › Transports | 7 752 | 8 066 | 8 446 |
 | › Versement transport dû par les entreprises de plus de 9 salariés implantées en Ile de France Organismes bénéficiaires : ♦ Syndicat des transports d’Ile de France (STIF) Textes législatifs : ♦ Art. L2531-2 du Code général des collectivités territoriales | 3 025 | 3 095 | 3 264 |
@@ -4429,8 +4423,8 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | › Droit dû par les entreprises ferroviaires pour l’autorité de régulation des activités ferroviaires Organismes bénéficiaires : ♦ Autorité de régulation des activités ferroviaires (ARAF) Textes législatifs : ♦ Art. 21 (§ II) de la loi n°2009-1503 du 8 décembre 2009 relative à l’organisation et à la régulation des transports ferroviaires | 10 | 11 | 11 |
 | › Imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP | 60 | 60 | 60 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ SGP - Société du Grand Paris, opérateur du programme P147 Politique de la ville et Grand Paris, mission Ville et logement | 60 | 60 | 60 |
-| › ♦ AFITF - Agence de financement des infrastructures de transport de France, opérateur du programme P203 Infrastructures et services de transports, mission Écologie, développement et aménagement durables | 0 | 0 | 0 |
+| › SGP - Société du Grand Paris, opérateur du programme P147 Politique de la ville et Grand Paris, mission Ville et logement | 60 | 60 | 60 |
+| › AFITF - Agence de financement des infrastructures de transport de France, opérateur du programme P203 Infrastructures et services de transports, mission Écologie, développement et aménagement durables | 0 | 0 | 0 |
 | ›› Textes législatifs : ♦ Article 1599 quater A bis du Code général des impôts |  |  |  |
 | Taxe forfaitaire sur le produit de la valorisation des terrains nus et immeubles bâtis résultant de la réalisation d’infrastructures de transport collectif en site propre ou d’infrastructures ferroviaires hors Ile-de-France Organismes bénéficiaires : ♦ AFITF - Agence de financement des infrastructures de transport de France, opérateur du programme P203 Infrastructures et services de transports, mission Écologie, développement et aménagement durables ♦ Autorités organisatrices des transports urbains ♦ Régions Textes législatifs : ♦ Art. 1531 du Code général des impôts [Loi «Grenelle 2»] | 0 0 0 | 0 0 0 | 20 20 0 |
 | › Urbanismes et divers | 475 | 544 | 523 |
@@ -4467,10 +4461,10 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | › Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d’assurance Organismes bénéficiaires : ♦ France Agri Mer, opérateur du programme P154 Économie et développement durable de l’agriculture, de la pêche et des territoires, mission Agriculture, pêche, alimentation, forêt et affaires rurales Textes législatifs : ♦ Art. 1635 bis A et 1635 bis AA du Code général des impôts; Art. L361-5 et L362-1 du Code rural et de la pêche maritime | 100 | 100 | 100 |
 | › Taxes de protection des obtentions végétales | 0 | 0 | 0 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ INRA - Institut national de la recherche agronomique, opérateur du programme P187 Recherche dans le domaine de la gestion des milieux et des ressources, mission Recherche et enseignement supérieur | 0 | 0 | 0 |
-| › ♦ Comité de la protection des obtentions végétales (CPOV) | 0 | 0 | 0 |
+| › INRA - Institut national de la recherche agronomique, opérateur du programme P187 Recherche dans le domaine de la gestion des milieux et des ressources, mission Recherche et enseignement supérieur | 0 | 0 | 0 |
+| › Comité de la protection des obtentions végétales (CPOV) | 0 | 0 | 0 |
 | Textes législatifs : |  |  |  |
-| › ♦ Dispositions de la Loi 1992-952, remplaçant celles de la Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986), intégrées à l’art. L623-16 du Code de la propriété intellectuelle |  |  |  |
+| › Dispositions de la Loi 1992-952, remplaçant celles de la Loi 70-489 du 11/06/70 (arrêté du 19 décembre 1986), intégrées à l’art. L623-16 du Code de la propriété intellectuelle |  |  |  |
 | › Taxe affectée au Centre technique interprofessionnel des fruits et légumes Organismes bénéficiaires : ♦ Centre technique interprofessionnel des fruits et légumes (CTIFL) Textes législatifs : ♦ Art. 73 de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003 | 17 | 17 | 17 |
 | › Taxe perçue lors de la mise sur le marché de médicaments vétérinaires, ainsi qu’une taxe annuelle pour certaines autorisations ou enregistrements Organismes bénéficiaires : ♦ ANSéS - Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail, opérateur du programme P206 Sécurité et qualité sanitaires de l’alimentation, mission Agriculture, pêche, alimentation, forêt et affaires rurales Textes législatifs : ♦ Art. L5141-8 (I.& II.) du Code de la santé publique | 5 | 6 | 6 |
 | › Taxe pour l’évaluation et le contrôle de la mise sur le marché des produits phytopharmaceutiques et leurs adjuvants mentionnés à l’art. L 253-1 du Code RPM et aux matières fertilisantes et supports de culture mentionnés à l’art. L 255-1 du même code Organismes bénéficiaires : ♦ ANSéS - Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail, opérateur du programme P206 Sécurité et qualité sanitaires de l’alimentation, mission Agriculture, pêche, alimentation, forêt et affaires rurales Textes législatifs : ♦ Art. 130 de la loi n° 2006-1666 du 21 décembre 2006 de finances pour 2007 | 8 | 9 | 9 |
@@ -4601,10 +4595,10 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | › Taxe due par les entreprises de transport public aérien et maritime sur les passagers embarqués Organismes bénéficiaires : ♦ Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion Textes législatifs : ♦ Art. 285 ter du Code des douanes | 8 | 8 | 8 |
 | › Taxe due par les concessionnaires de mines d’or, les amodiataires des concessions de mines d’or et les titulaires de permis et d’autorisations d’exploitation de mines d’or exploitées en Guyane (taxe additionnelle aurifère) | 0 | 0 | 0 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Organisme chargé de l’inventaire, de la valorisation et de la conservation de la biodiversité en Guyane (Conservatoire de la biodiversité en Guyane) | 0 | 0 | 0 |
-| › ♦ Région de GUYANE | 0 | 0 | 0 |
+| › Organisme chargé de l’inventaire, de la valorisation et de la conservation de la biodiversité en Guyane (Conservatoire de la biodiversité en Guyane) | 0 | 0 | 0 |
+| › Région de GUYANE | 0 | 0 | 0 |
 | Textes législatifs : |  |  |  |
-| › ♦ Art. 1599 Quinquies B du Code général général des impôts |  |  |  |
+| › Art. 1599 Quinquies B du Code général général des impôts |  |  |  |
 | › Taxe additionnelle sur les certificats d’immatriculation perçue au profit des communes de Saint-Martin et Saint-Barthélémy Organismes bénéficiaires : ♦ Communes de Saint-Martin et de Saint Barthélémy Textes législatifs : ♦ Art. 1585 I du Code général des impôts | 0 | 0 | 0 |
 | › Droits assimilés au droit d’octroi de mer sur les rhums et spiritueux à base d’alcool de cru Organismes bénéficiaires : ♦ Régions de la Guadeloupe, de la Martinique, de la Guyane et de la Réunion Textes législatifs : ♦ Art. L 4434-1 du Code général des collectivités territoriales; Lois n° 63-778 du 31/07/63 et n° 72-1147 du 23/12/72 | 2 | 2 | 2 |
 | › Droits de consommation sur les tabacs (DOM) Organismes bénéficiaires : ♦ Départements d’Outre-mer Textes législatifs : ♦ Art. 268 du Code des douanes | 225 | 234 | 236 |
@@ -4631,9 +4625,9 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 | Taxe sur les appareils de reproduction ou d’impression Organismes bénéficiaires : ♦ CNL - Centre national du livre, opérateur du programme P334 Livre et industries culturelles, mission Médias, livre et industries culturelles Textes législatifs : ♦ Art. 1609 undecies à quindecies du Code général des impôts | 28 | 30 | 30 |
 | Redevance d’archéologie préventive | 71 | 78 | 78 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ INRAP - Institut national de recherches archéologiques préventives, opérateur du programme P175 Patrimoines, mission Culture | 44 | 49 | 49 |
-| › ♦ Autres opérateurs agréés | 5 | 5 | 5 |
-| › ♦ Fonds national pour l’archéologie préventive (FNAP) | 22 | 24 | 24 |
+| › INRAP - Institut national de recherches archéologiques préventives, opérateur du programme P175 Patrimoines, mission Culture | 44 | 49 | 49 |
+| › Autres opérateurs agréés | 5 | 5 | 5 |
+| › Fonds national pour l’archéologie préventive (FNAP) | 22 | 24 | 24 |
 | › Textes législatifs : ♦ Art. L524-1 et suiv. du Code du patrimoine |  |  |  |
 | › Taxe sur le prix des entrées aux séances organisées par les exploitants d’établissements de spectacles cinématographiques (TSA) Organismes bénéficiaires : ♦ CNC - Centre national du cinéma et de l’image animée, opérateur du programme P224 Transmission des savoirs et démocratisation de la culture, mission Culture Textes législatifs : ♦ Art. L115-1 à L115-5 du Code du cinéma et de l’image animée | 146 | 128 | 130 |
 | › Taxe sur les éditeurs et distributeurs de services de télévision (TST) Organismes bénéficiaires : ♦ CNC - Centre national du cinéma et de l’image animée, opérateur du programme P224 Transmission des savoirs et démocratisation de la culture, mission Culture Textes législatifs : ♦ Art. L115-6 à L115-13 du Code du cinéma et de l’image animée | 575 | 583 | 558 |
@@ -4757,56 +4751,56 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | État |  |  |  |  |  |
 | Impôt net sur le revenu |  |  |  |  |  |
 | Mesures de la loi de finances rectificative pour 2011 (II) |  |  |  |  |  |
-| ♦ Modification du régime d’imposition des plus-values immobilières réalisées sur la cession des résidences secondaires, des logements vacants, de biens locatifs ou de terrains à bâtir. | 0 | 1 030 | 1 076 | 1 001 | 1 001 |
+| Modification du régime d’imposition des plus-values immobilières réalisées sur la cession des résidences secondaires, des logements vacants, de biens locatifs ou de terrains à bâtir. | 0 | 1 030 | 1 076 | 1 001 | 1 001 |
 | Mesures de la loi de financement rectificative de la sécurité sociale pour 2011 |  |  |  |  |  |
-| ♦ Prime aux salariés dite de "partage des profits" en 2011 - impact IR | 0 | 225 | 225 | 225 | 225 |
+| Prime aux salariés dite de "partage des profits" en 2011 - impact IR | 0 | 225 | 225 | 225 | 225 |
 | Mesures de la loi de finances rectificative pour 2011 (I) |  |  |  |  |  |
-| ♦ Revalorisation de 4,6% des barèmes kilométriques applicables, au titre de l’année 2010, aux salariés et à certains titulaires de bénéfices industriels et commerciaux et de bénéfices non commerciaux | -29 | 0 | 0 | 0 | 0 |
-| ♦ Imposition des plus-values latentes lors du transfert à compter du 3 mars 2011 par les contribuables de leur domicile fiscal hors de France (exit tax). | 0 | 53 | 115 | 115 | 115 |
-| ♦ Revalorisation de 4,6% des barèmes kilométriques applicables, au titre de l’année 2010, aux salariés et à certains titulaires de bénéfices industriels et commerciaux et de bénéfices non commerciaux | -86 | 0 | 0 | 0 | 0 |
-| ♦ Lutte contre la fraude. Accords internationaux | 0 | 64 | 30 | 0 | 0 |
-| ♦ Exonération de la réduction d’impôt pour investissement dans le logement social outre-mer des effets du rabot du plafonnement des avantages fiscaux au titre des investissements outre-mer. | 0 | -6 | -6 | -6 | -6 |
-| ♦ Recettes exceptionnelles liées à l’offre de régularisation fiscale. Contrecoup IR | 56 | 0 | 0 | 0 | 0 |
+| Revalorisation de 4,6% des barèmes kilométriques applicables, au titre de l’année 2010, aux salariés et à certains titulaires de bénéfices industriels et commerciaux et de bénéfices non commerciaux | -29 | 0 | 0 | 0 | 0 |
+| Imposition des plus-values latentes lors du transfert à compter du 3 mars 2011 par les contribuables de leur domicile fiscal hors de France (exit tax). | 0 | 53 | 115 | 115 | 115 |
+| Revalorisation de 4,6% des barèmes kilométriques applicables, au titre de l’année 2010, aux salariés et à certains titulaires de bénéfices industriels et commerciaux et de bénéfices non commerciaux | -86 | 0 | 0 | 0 | 0 |
+| Lutte contre la fraude. Accords internationaux | 0 | 64 | 30 | 0 | 0 |
+| Exonération de la réduction d’impôt pour investissement dans le logement social outre-mer des effets du rabot du plafonnement des avantages fiscaux au titre des investissements outre-mer. | 0 | -6 | -6 | -6 | -6 |
+| Recettes exceptionnelles liées à l’offre de régularisation fiscale. Contrecoup IR | 56 | 0 | 0 | 0 | 0 |
 | › Impôt net sur les sociétés |  |  |  |  |  |
 | › Mesures de la loi de finances rectificative pour 2011 (II) |  |  |  |  |  |
-| ♦ Limitation de la possibilité pour les entreprises bénéficiaires de reporter leurs déficits, dans le cadre de la convergence franco-allemande | 500 | 1 500 | 1 000 | 500 | 0 |
-| ♦ Hausse dès 2011 de 5% à 10% de la quote-part pour frais et charges appliquée aux plus-values de long terme sur les titres de participation | 170 | 250 | 250 | 250 | 250 |
-| ♦ Suppression du BMC- impact sur l’IS brut en 2011 | 150 | 200 | 200 | 200 | 200 |
+| Limitation de la possibilité pour les entreprises bénéficiaires de reporter leurs déficits, dans le cadre de la convergence franco-allemande | 500 | 1 500 | 1 000 | 500 | 0 |
+| Hausse dès 2011 de 5% à 10% de la quote-part pour frais et charges appliquée aux plus-values de long terme sur les titres de participation | 170 | 250 | 250 | 250 | 250 |
+| Suppression du BMC- impact sur l’IS brut en 2011 | 150 | 200 | 200 | 200 | 200 |
 | Mesures de la loi de financement rectificative de la sécurité sociale pour 2011 |  |  |  |  |  |
-| ♦ Prime aux salariés dite de "partage des profits" en 2011 - impact IS | -395 | -785 | -785 | -785 | -785 |
+| Prime aux salariés dite de "partage des profits" en 2011 - impact IS | -395 | -785 | -785 | -785 | -785 |
 | Mesures de la loi de finances rectificative pour 2011 (I) |  |  |  |  |  |
-| ♦ Création d’une contribution exceptionnelle de 15% sur la provision pour hausse des prix mise à la charge des entreprises du secteur pétrolier au titre du 1er exercice clos à compter du 31/12/2010. Impact en IS. | 0 | -5 | 0 | 0 | 0 |
+| Création d’une contribution exceptionnelle de 15% sur la provision pour hausse des prix mise à la charge des entreprises du secteur pétrolier au titre du 1er exercice clos à compter du 31/12/2010. Impact en IS. | 0 | -5 | 0 | 0 | 0 |
 | › Autres recettes fiscales nettes |  |  |  |  |  |
 | › Mesures de la loi de finances rectificative pour 2011 (II) |  |  |  |  |  |
-| ♦ Création d’une taxe sur les hôtels de luxe | 8 | 96 | 96 | 96 | 96 |
-| ♦ Modification du régime d’imposition des plus-values immobilières réalisées sur la cession des résidences secondaires, des logements vacants, des biens locatifs ou des terrains à bâtir. | 0 | 182 | 190 | 177 | 177 |
+| Création d’une taxe sur les hôtels de luxe | 8 | 96 | 96 | 96 | 96 |
+| Modification du régime d’imposition des plus-values immobilières réalisées sur la cession des résidences secondaires, des logements vacants, des biens locatifs ou des terrains à bâtir. | 0 | 182 | 190 | 177 | 177 |
 | Mesures de la loi de finances rectificative pour 2011 (I) |  |  |  |  |  |
-| ♦ Anticiper dès 2011 l’auto-liquidation obligatoire sur l’ISF du « bouclier fiscal » pour les redevables de l’ISF qui n’ont pas exercé leur droit à restitution en 2011 selon la procédure contentieuse avant le 30 septembre 2011 (càd par une demande de restitution adressée à l’administration). La créance non imputée est imputable sur l’ISF dû au titre des années suivantes. | -186 | 186 | 0 | 0 | 0 |
-| ♦ Autoliquidation obligatoire en 2012 du droit à restitution acquis au 1er janvier sur l’ISF 2012 pour les redevables de cet impôt. | 0 | -420 | -300 | 0 | 0 |
-| ♦ Abrogation du droit à restitution des impositions directes à compter des impôts directs payés en 2011 et 2012 au titre des revenus réalisés en 2011. | 0 | 720 | 720 | 720 | 720 |
-| ♦ Plafonnement de la taxe foncière afférente à l’habitation principale en fonction du revenu à compter des impositions établis au titre de 2012. | 0 | -7 | -7 | -7 | -7 |
-| ♦ Réforme du barème de l’ISF. A compter de 2012, taxation au 1er euro du patrimoine taxable supérieur à 1,3 Md€ selon un barème à deux tranches taxées à 0,25% et 0,5%. Suppression du plafonnement de l’ISF. Les redevables dont le patrimoine taxable est compris entre 0,8 Md€ et 1,3 Md€ sont hors champ de l’ISF dès 2011. | -400 | -1 857 | -1 857 | -1 857 | -1 857 |
-| ♦ Création d’une règle de taxation sui generis du constituant et des bénéficiaires sur l’ensemble des biens, droits ou produits capitalisés composant un trust. Un prélèvement de 0,5% est dû par les bénéficiaires du trust et le constituant. Il est acquitté par le trustee. | 0 | 20 | 20 | 20 | 20 |
-| ♦ Non prise en compte des créances détenues par des personnes non résidentes à l’égard des sociétés à prépondérance immobilière dans la valorisation à l’ISF des parts qu’elles détiennent dans ces sociétés. | 0 | 20 | 20 | 20 | 20 |
-| ♦ Lutte contre la fraude. Accords internationaux | 0 | 190 | 90 | 0 | 0 |
-| ♦ Doublement du montant de la réduction d’impôt ISF pour personne à charge à compter de l’ISF2012 (300 € par personne). | 0 | -20 | -20 | -20 | -20 |
-| ♦ Recettes exceptionnelles liées à l’offre de régularisation fiscale. Contrecoup ISF | 168 | 0 | 0 | 0 | 0 |
-| ♦ Création d’une contribution exceptionnelle de 15% sur la provision pour hausse des prix mise à la charge des entreprises du secteur pétrolier au titre du 1er exercice clos à compter du 31/12/2010. | 120 | 0 | 0 | 0 | 0 |
-| ♦ Suppression de la taxe sur l’achat de services de publicité en ligne qui devait entrer en vigueur le 1er juillet 2011. | 0 | -10 | -20 | -20 | -20 |
-| ♦ Contrecoup d’une mesure de transfert: prélèvement exceptionnel de 25 M€ sur le produit non utilisé par le fonds national des solidarités actives. | 25 | 0 | 0 | 0 | 0 |
-| ♦ Augmentation de cinq points des taux des deux dernières tranches du barème d’imposition des droits de donation (35% et 40%) relevés respectivement à 40% et 45% à compter des donations consenties à compter de l’entrée en vigueur de la loi. | 23 | 51 | 51 | 51 | 51 |
-| ♦ Augmentation de six à dix ans du délai de rappel des donations aux successions. Impact sur les donations. | 18 | 40 | 40 | 40 | 40 |
-| ♦ Suppression des réductions de droits de donation liées à l’âge du donateur. | 130 | 290 | 290 | 290 | 290 |
-| ♦ Maintien de la réduction de droits de donation de 50% en cas de donation en pleine propriété de titres d’entreprises soumis à l’engagement collectif de conservation, lorsque le donateur a moins de 70 ans. | -26 | -56 | -56 | -56 | -56 |
-| ♦ Augmentation de cinq points des taux des deux dernières tranches du barème d’imposition des droits de succession (35% et 40%) relevés respectivement à 40% et 45% | 0 | 134 | 134 | 134 | 134 |
-| ♦ Augmentation de six à dix ans du délai de rappel des donations aux successions. | 0 | 410 | 410 | 410 | 410 |
-| ♦ Création d’une règle de taxation des biens et droits composant un trust aux droits de mutation par décès. | 0 | 10 | 10 | 10 | 10 |
-| ♦ Lutte contre la fraude. Accords internationaux | 0 | 86 | 40 | 0 | 0 |
-| ♦ Application d’un abattement partiel supplémentaire pour les donations passées dans les dix années précédant l’entrée en vigueur de la loi | 0 | -100 | -100 | -100 | -100 |
-| ♦ Modification de la taxation de l’assurance-vie au moment du décès. Relèvement du taux à 25% du prélèvement sur l’assurance-vie en cas de décès prévu à l’article 990 I du CGI pour la fraction de la part taxable de chaque bénéficiaire dépassant 902838 € après abattement. | 0 | 5 | 5 | 5 | 5 |
-| ♦ Recettes exceptionnelles liées à l’offre de régularisation fiscale. Contrecoup sur les droits de succession | 76 | 0 | 0 | 0 | 0 |
-| ♦ Augmentation du taux des droits de partage et de licitation à 2,5 % à compter de 2012. | 0 | 148 | 148 | 148 | 148 |
-| ♦ Augmentation du taux des droits de partage et de licitation à 2,5 % à compter de 2012. | 0 | 174 | 174 | 174 | 174 |
+| Anticiper dès 2011 l’auto-liquidation obligatoire sur l’ISF du « bouclier fiscal » pour les redevables de l’ISF qui n’ont pas exercé leur droit à restitution en 2011 selon la procédure contentieuse avant le 30 septembre 2011 (càd par une demande de restitution adressée à l’administration). La créance non imputée est imputable sur l’ISF dû au titre des années suivantes. | -186 | 186 | 0 | 0 | 0 |
+| Autoliquidation obligatoire en 2012 du droit à restitution acquis au 1er janvier sur l’ISF 2012 pour les redevables de cet impôt. | 0 | -420 | -300 | 0 | 0 |
+| Abrogation du droit à restitution des impositions directes à compter des impôts directs payés en 2011 et 2012 au titre des revenus réalisés en 2011. | 0 | 720 | 720 | 720 | 720 |
+| Plafonnement de la taxe foncière afférente à l’habitation principale en fonction du revenu à compter des impositions établis au titre de 2012. | 0 | -7 | -7 | -7 | -7 |
+| Réforme du barème de l’ISF. A compter de 2012, taxation au 1er euro du patrimoine taxable supérieur à 1,3 Md€ selon un barème à deux tranches taxées à 0,25% et 0,5%. Suppression du plafonnement de l’ISF. Les redevables dont le patrimoine taxable est compris entre 0,8 Md€ et 1,3 Md€ sont hors champ de l’ISF dès 2011. | -400 | -1 857 | -1 857 | -1 857 | -1 857 |
+| Création d’une règle de taxation sui generis du constituant et des bénéficiaires sur l’ensemble des biens, droits ou produits capitalisés composant un trust. Un prélèvement de 0,5% est dû par les bénéficiaires du trust et le constituant. Il est acquitté par le trustee. | 0 | 20 | 20 | 20 | 20 |
+| Non prise en compte des créances détenues par des personnes non résidentes à l’égard des sociétés à prépondérance immobilière dans la valorisation à l’ISF des parts qu’elles détiennent dans ces sociétés. | 0 | 20 | 20 | 20 | 20 |
+| Lutte contre la fraude. Accords internationaux | 0 | 190 | 90 | 0 | 0 |
+| Doublement du montant de la réduction d’impôt ISF pour personne à charge à compter de l’ISF2012 (300 € par personne). | 0 | -20 | -20 | -20 | -20 |
+| Recettes exceptionnelles liées à l’offre de régularisation fiscale. Contrecoup ISF | 168 | 0 | 0 | 0 | 0 |
+| Création d’une contribution exceptionnelle de 15% sur la provision pour hausse des prix mise à la charge des entreprises du secteur pétrolier au titre du 1er exercice clos à compter du 31/12/2010. | 120 | 0 | 0 | 0 | 0 |
+| Suppression de la taxe sur l’achat de services de publicité en ligne qui devait entrer en vigueur le 1er juillet 2011. | 0 | -10 | -20 | -20 | -20 |
+| Contrecoup d’une mesure de transfert: prélèvement exceptionnel de 25 M€ sur le produit non utilisé par le fonds national des solidarités actives. | 25 | 0 | 0 | 0 | 0 |
+| Augmentation de cinq points des taux des deux dernières tranches du barème d’imposition des droits de donation (35% et 40%) relevés respectivement à 40% et 45% à compter des donations consenties à compter de l’entrée en vigueur de la loi. | 23 | 51 | 51 | 51 | 51 |
+| Augmentation de six à dix ans du délai de rappel des donations aux successions. Impact sur les donations. | 18 | 40 | 40 | 40 | 40 |
+| Suppression des réductions de droits de donation liées à l’âge du donateur. | 130 | 290 | 290 | 290 | 290 |
+| Maintien de la réduction de droits de donation de 50% en cas de donation en pleine propriété de titres d’entreprises soumis à l’engagement collectif de conservation, lorsque le donateur a moins de 70 ans. | -26 | -56 | -56 | -56 | -56 |
+| Augmentation de cinq points des taux des deux dernières tranches du barème d’imposition des droits de succession (35% et 40%) relevés respectivement à 40% et 45% | 0 | 134 | 134 | 134 | 134 |
+| Augmentation de six à dix ans du délai de rappel des donations aux successions. | 0 | 410 | 410 | 410 | 410 |
+| Création d’une règle de taxation des biens et droits composant un trust aux droits de mutation par décès. | 0 | 10 | 10 | 10 | 10 |
+| Lutte contre la fraude. Accords internationaux | 0 | 86 | 40 | 0 | 0 |
+| Application d’un abattement partiel supplémentaire pour les donations passées dans les dix années précédant l’entrée en vigueur de la loi | 0 | -100 | -100 | -100 | -100 |
+| Modification de la taxation de l’assurance-vie au moment du décès. Relèvement du taux à 25% du prélèvement sur l’assurance-vie en cas de décès prévu à l’article 990 I du CGI pour la fraction de la part taxable de chaque bénéficiaire dépassant 902838 € après abattement. | 0 | 5 | 5 | 5 | 5 |
+| Recettes exceptionnelles liées à l’offre de régularisation fiscale. Contrecoup sur les droits de succession | 76 | 0 | 0 | 0 | 0 |
+| Augmentation du taux des droits de partage et de licitation à 2,5 % à compter de 2012. | 0 | 148 | 148 | 148 | 148 |
+| Augmentation du taux des droits de partage et de licitation à 2,5 % à compter de 2012. | 0 | 174 | 174 | 174 | 174 |
 <!-- /tableau -->
 
 <!-- p. 182 -->
@@ -4818,7 +4812,7 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 <!-- tableau id=p183-t113 pages=183 -->
 |  | Mesure | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
-| ♦ Suppression de la contribution pour une pêche durable à compter du 1er janvier 2012. |  | 0 | -72 | -80 | -80 | -80 |
+| Suppression de la contribution pour une pêche durable à compter du 1er janvier 2012. |  | 0 | -72 | -80 | -80 | -80 |
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -4844,15 +4838,15 @@ L'article 66 de la loi de finances pour 1976 prévoit que les résultats du cont
 
 Comme les années précédentes, le bilan de l'action menée par les services en 2009 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement :
 
-♦ des résultats des opérations de contrôle ;
+- des résultats des opérations de contrôle ;
 
-♦ du recouvrement des impositions émises ;
+- du recouvrement des impositions émises ;
 
-♦ des poursuites pénales ;
+- des poursuites pénales ;
 
-♦ des plaintes pour escroquerie fiscale ;
+- des plaintes pour escroquerie fiscale ;
 
-♦ des procédures d’opposition à fonction.
+- des procédures d’opposition à fonction.
 
 <!-- p. 188 -->
 <!-- entete-page: 188 Les résultats du contrôle fiscal Voies et Moyens I PLF 2012 -->
@@ -4863,9 +4857,9 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 
 Il est précisé que :
 
-♦ les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
+- les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
 
-♦ les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
+- les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
 ##### 1. RÉSULTATS DU CONTRÔLE FISCAL EN DROITS NETS
 
@@ -4943,19 +4937,19 @@ Les résultats de 2010 montrent que l’administration fiscale, tout en maintena
 
 ##### 2. LE CONTRÔLE EXTERNE
 
-♦ Une présence sur place stable sur l’ensemble du tissu fiscal
+- Une présence sur place stable sur l’ensemble du tissu fiscal
 
 Les directions de contrôle s'engagent sur un nombre d'opérations sur place (vérifications de comptabilité, examens de situation fiscale personnelle) à réaliser. Les objectifs ont été remplis en 2010 à hauteur de 99,7 % après un taux de réalisation de 99,6 % atteint en 2009.
 
 La présence en contrôle externe est donc stable, avec seulement une très légère baisse du volume global : 51 572 opérations de contrôle externe réalisées en 2010 contre 51 615 l’année précédente, dans un contexte où la durée des procédures est allongée par le recours croissant des contribuables à la faculté de prorogation du délai de réponse, ouverte depuis le 1er janvier 2008.
 
-♦ La poursuite de la lutte prioritaire contre les fraudes les plus graves
+- La poursuite de la lutte prioritaire contre les fraudes les plus graves
 
 Cette priorité se concrétise au travers d’une part d’un taux d’opérations répressives, portant sur des fraudes significatives, qui atteint 19,7 % en 2010 pour un objectif fixé à 18,5 %. En particulier, la proportion de ces affaires dans le total des propositions de contrôle établies par les services de recherche, conformément à leur vocation, atteint 46,2 % contre 45,6 % fin 2009).
 
 Cette progression continue montre que l’organisation et les méthodes de travail de la mission de contrôle fiscal se traduisent par une efficacité accrue dans la détection et le traitement des circuits frauduleux et confirme la consolidation du positionnement des services de recherche sur ces affaires.
 
-♦ Une orientation vers les enjeux budgétaires les plus importants
+- Une orientation vers les enjeux budgétaires les plus importants
 
 Les droits nets rappelés ont progressé passant de 7,61 milliards d’euros (auxquels s’ajoutent 2,33 milliards de pénalités) en 2009 à 7,95 milliards d’euros (auxquels s’ajoutent 2,45 milliards de pénalités) en 2010.
 
@@ -5011,7 +5005,7 @@ Le tableau suivant présente la répartition des rectifications en fonction de l
 | Total | 33 529 | 1 816 899 | 15 836 | 2 120 073 | 2 207 | 4 017 410 | 51 572 | 7 954 382 |
 <!-- /tableau -->
 
-♦ Un contrôle mieux accepté
+- Un contrôle mieux accepté
 
 Parallèlement à la lutte contre les comportements les plus frauduleux, l’amélioration des relations avec le contribuable vérifié est l’un des axes stratégiques de la mission.
 
@@ -5038,7 +5032,7 @@ A l’instar du contrôle fiscal externe, le contrôle sur pièces (CSP) évolue
 
 En cours de mise en place progressive depuis le second semestre 2009, l’application ALPAGE CSP doit permettre le suivi de toute l’activité de CSP des professionnels et en partie des particuliers (activité des services de fiscalité immobilière et contrôle des dossiers à forts enjeux). Elle constitue un outil pour mieux piloter l’activité des services et valoriser leur action au-delà de la simple restitution chiffrée des droits rectifiés.
 
-♦ CSP des professionnels
+- CSP des professionnels
 
 Pour les impôts professionnels, l’objectif est de combiner l’amélioration de l’assiette de l’impôt avant contrôle, la couverture du tissu fiscal et le recentrage sur les enjeux importants.
 
@@ -5050,7 +5044,7 @@ En matière de taxes sur le chiffre d’affaires, le nombre de dossiers redress�
 
 Cette année encore, les diminutions constatées peuvent trouver en partie une explication par le surcroît de charge résultant au sein des services de la mise en œuvre des mesures en faveur des entreprises dans le cadre du plan de relance de l’économie et notamment l’augmentation des demandes de remboursements de crédits de TVA ainsi que d’autres dispositifs (crédit d’impôt en faveur de la recherche et carry back).
 
-♦ CSP des particuliers
+- CSP des particuliers
 
 En impôt sur le revenu, les résultats de l’année 2010 se caractérisent par une relative stabilité des droits rappelés (-2,2 %). Le montant des pénalités augmente de 4,3 % par rapport à 2009. En revanche, on observe une diminution du nombre de dossiers.
 
@@ -5191,12 +5185,12 @@ Impôt sur le revenu * Autres impôts d’État ** Total
 | 2. Majorations et frais de poursuites | 291 | 291 | 8 | 8 | 299 | 299 |
 | Total A | 3 923 | 3 923 | 316 | 316 | 4 239 | 4 239 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| ♦ en % | 24,91 | 21,75 | 5,34 | 3,16 | 23,45 | 20,37 |
-| ♦ en montant (en millions €) | 977 | 853 | 24 | 10 | 1001 | 863 |
+| en % | 24,91 | 21,75 | 5,34 | 3,16 | 23,45 | 20,37 |
+| en montant (en millions €) | 977 | 853 | 24 | 10 | 1001 | 863 |
 | Total B | 977 | 853 | 24 | 10 | 1001 | 863 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| ♦ Paiements effectifs | 1 042 | 1 120 | 257 | 258 | 1 299 | 1 378 |
-| ♦ Dégrèvements et admissions en non-valeur | 1 324 | 1 493 | 33 | 40 | 1 357 | 1 533 |
+| Paiements effectifs | 1 042 | 1 120 | 257 | 258 | 1 299 | 1 378 |
+| Dégrèvements et admissions en non-valeur | 1 324 | 1 493 | 33 | 40 | 1 357 | 1 533 |
 | Total C | 2 366 | 2 613 | 290 | 298 | 2 656 | 2 911 |
 | D. Restes à recouvrer (en millions €) | 1 556 | 1 309 | 26 | 18 | 1 582 | 1 327 |
 | E. Taux de recouvrement brut (C/A) [%]... | 60,33 | 66,62 | 91,80 | 94,28 | 62,67 | 68,69 |
@@ -5207,20 +5201,20 @@ Impôt sur le revenu * Autres impôts d’État ** Total
 
 Au cours de l'année 2010, le taux de recouvrement brut sur les émissions des années antérieures (2006 à 2008) a augmenté par rapport à l'année 2009 :
 
-♦ de 6,29 points pour l'impôt sur le revenu (66,62 % contre 60,33 %) ,
+- de 6,29 points pour l'impôt sur le revenu (66,62 % contre 60,33 %) ,
 
-♦ de 2,48 points pour les autres impôts d’État (94,28 % contre 91,80 %) ,
+- de 2,48 points pour les autres impôts d’État (94,28 % contre 91,80 %) ,
 
-♦ de 6,02 points globalement (68,69 % contre 62,67 %)
+- de 6,02 points globalement (68,69 % contre 62,67 %)
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Les résultats du contrôle fiscal Voies et Moyens I PLF 2012 -->
 
 Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à l’année 2009 :
 
-♦ de 4,81 points pour l’impôt sur le revenu (85,15 % contre 80,34 %),
+- de 4,81 points pour l’impôt sur le revenu (85,15 % contre 80,34 %),
 
-♦ de 4,21 points globalement (86,25 % contre 82,05 %)
+- de 4,21 points globalement (86,25 % contre 82,05 %)
 
 Pour les autres impôts d’État, le taux de recouvrement net des suspensions légales de poursuite a diminué par rapport à 2009 : - 1,95 point (97,35 % contre 99,30 %)
 
@@ -5246,21 +5240,21 @@ Impôt sur le revenu * Autres impôts d’État ** Total
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 81,44 | 66,62 | 96,83 | 94,28 | 82,10 | 68,69 |
 | C. Cotes restant à solder | 18,56 | 33,38 | 3,17 | 5,72 | 17,90 | 31,31 |
-| ♦ Réclamations suspensives | 43,36 | 58,88 | 44,07 | 38,64 | 43,36 | 58,60 |
-| ♦ Productions aux redressements et liquidations judiciaires | 7,92 | 6,30 | 33,05 | 16,55 | 8,11 | 6,44 |
-| ♦ Admissions en non-valeur | 1,89 | 1,67 | 0,42 | 0,07 | 1,88 | 1,64 |
-| ♦ Dégrèvements en instance | 0,79 | 0,19 | 0,85 | 0,30 | 0,79 | 0,19 |
-| ♦ Moratoires imposés | 2,04 | 0,83 | 3,39 | 3,64 | 2,05 | 0,87 |
-| ♦ Poursuites et délais en cours | 44,01 | 32,14 | 18,22 | 40,80 | 43,82 | 32,25 |
+| Réclamations suspensives | 43,36 | 58,88 | 44,07 | 38,64 | 43,36 | 58,60 |
+| Productions aux redressements et liquidations judiciaires | 7,92 | 6,30 | 33,05 | 16,55 | 8,11 | 6,44 |
+| Admissions en non-valeur | 1,89 | 1,67 | 0,42 | 0,07 | 1,88 | 1,64 |
+| Dégrèvements en instance | 0,79 | 0,19 | 0,85 | 0,30 | 0,79 | 0,19 |
+| Moratoires imposés | 2,04 | 0,83 | 3,39 | 3,64 | 2,05 | 0,87 |
+| Poursuites et délais en cours | 44,01 | 32,14 | 18,22 | 40,80 | 43,82 | 32,25 |
 <!-- /tableau -->
 
 * y compris les contributions sociales ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
 
 Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre :
 
-♦ pour l'impôt sur le revenu un peu plus de 33 % des cotes, en montant, restent à recouvrer, ce qui représente près de 19 % du nombre des émissions ;
+- pour l'impôt sur le revenu un peu plus de 33 % des cotes, en montant, restent à recouvrer, ce qui représente près de 19 % du nombre des émissions ;
 
-♦ pour les autres impôts d’État près de 6 % des cotes, en montant, restent à recouvrer, ce qui représente un peu plus de 3 % du nombre des émissions.
+- pour les autres impôts d’État près de 6 % des cotes, en montant, restent à recouvrer, ce qui représente un peu plus de 3 % du nombre des émissions.
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2012 Les résultats du contrôle fiscal Voies et Moyens I 197 -->
@@ -5273,16 +5267,16 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 |  | Situation au 31/12/09 | Situation au 31/12/10 | Situation au 31/12/09 | Situation au 31/12/10 | Situation au 31/12/09 | Situation au 31/12/10 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › ♦ Émissions | 1 032 | 1 032 | 14 | 14 | 1 046 | 1 046 |
-| › ♦ Majorations et frais de poursuites | 54 | 81 | 1 | 1 | 55 | 82 |
+| › Émissions | 1 032 | 1 032 | 14 | 14 | 1 046 | 1 046 |
+| › Majorations et frais de poursuites | 54 | 81 | 1 | 1 | 55 | 82 |
 | Total A | 1 086 | 1 113 | 15 | 15 | 1 101 | 1 128 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › ♦ en % | 17,30 | 27,14 | 1,13 | 2,63 | 17,08 | 26,81 |
-| › ♦ en montant (en millions €) | 188 | 302 | 0 | 0 | 188 | 302 |
+| › en % | 17,30 | 27,14 | 1,13 | 2,63 | 17,08 | 26,81 |
+| › en montant (en millions €) | 188 | 302 | 0 | 0 | 188 | 302 |
 | Total B | 188 | 302 | 0 | 0 | 188 | 302 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 195 | 301 | 6 | 9 | 200 | 310 |
-| › ♦ Dégrèvements et admissions en non-valeur | 36 | 220 | 4 | 6 | 41 | 226 |
+| › Paiements effectifs (C1) | 195 | 301 | 6 | 9 | 200 | 310 |
+| › Dégrèvements et admissions en non-valeur | 36 | 220 | 4 | 6 | 41 | 226 |
 | › dont dégrèvements (C2) | 25 | 86 | 4 | 5 | 29 | 91 |
 | Total C | 231 | 521 | 10 | 14 | 241 | 535 |
 | D. Taux de recouvrement brut (C/A) [%]... | 21,29 | 46,80 | 64,55 | 95,45 | 21,87 | 47,45 |
@@ -5309,16 +5303,16 @@ La proportion du montant des suspensions légales de poursuites représente 26,8
 |  | Impôt sur le revenu * | Autres impôts d'État ** | Montant | En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › ♦ Émissions | 1 330 | 7 | 1 337 |  |
-| › ♦ Majorations et frais de poursuites | 54 | 0 | 55 |  |
+| › Émissions | 1 330 | 7 | 1 337 |  |
+| › Majorations et frais de poursuites | 54 | 0 | 55 |  |
 | Total A | 1 384 | 7 | 1 391 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › ♦ en % | 12,12 | 4,95 |  | 12,09 |
-| › ♦ en montant (en millions €) | 168 | 0 | 168 |  |
+| › en % | 12,12 | 4,95 |  | 12,09 |
+| › en montant (en millions €) | 168 | 0 | 168 |  |
 | Total B | 168 | 0 | 168 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 331 | 2 | 334 | 89,22 |
-| › ♦ Dégrèvements et admissions en non-valeur | 40 | 0 | 40 | 10,78 |
+| › Paiements effectifs (C1) | 331 | 2 | 334 | 89,22 |
+| › Dégrèvements et admissions en non-valeur | 40 | 0 | 40 | 10,78 |
 | › dont dégrèvements (C2) | 28 | 0 | 28 |  |
 | Total C | 372 | 2 | 374 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%]... | 26,84 | 33,58 |  | 26,87 |
@@ -5511,11 +5505,11 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Condamnations prononcées | 1 125 | 1 172 | 1 230 | 1 271 | 1 252 | 1 333 | 1 355 | 1 267 | 1 207 |
 | dont condamnations définitives | 596 | 514 | 617 | 650 | 697 | 667 | 716 | 629 | 606 |
 | Peines de prison : |  |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 519 | 456 | 544 | 544 | 615 | 588 | 594 | 513 | 496 |
-| › ♦ sans sursis | 33 | 31 | 41 | 71 | 73 | 65 | 59 | 66 | 68 |
+| › avec sursis | 519 | 456 | 544 | 544 | 615 | 588 | 594 | 513 | 496 |
+| › sans sursis | 33 | 31 | 41 | 71 | 73 | 65 | 59 | 66 | 68 |
 | Peines d'amendes : |  |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 15 | 8 | 16 | 20 | 7 | 23 | 9 | 18 | 10 |
-| › ♦ sans sursis | 292 | 214 | 246 | 267 | 243 | 246 | 268 | 208 | 201 |
+| › avec sursis | 15 | 8 | 16 | 20 | 7 | 23 | 9 | 18 | 10 |
+| › sans sursis | 292 | 214 | 246 | 267 | 243 | 246 | 268 | 208 | 201 |
 | › Interdiction d'exercer une profession commerciale ou libérale (1) | 46 | 59 | 41 | 33 | 44 | 38 | 55 | 49 | 57 |
 <!-- /tableau -->
 
@@ -5548,12 +5542,12 @@ La répartition des décisions de justice (y compris pour les affaires d’escro
 | Nature des décisions | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Condamnations prononcées | 51 | 73 | 44 | 46 | 90 | 150 |
-| ♦ dont condamnations définitives | 21 | 15 | 17 | 30 | 56 | 66 |
+| dont condamnations définitives | 21 | 15 | 17 | 30 | 56 | 66 |
 | Sanctions définitivement appliquées |  |  |  |  |  |  |
 | Peine d'emprisonnement sans amende | 9 | 8 | 20 | 14 | 24 | 42 |
-| ♦ dont ferme | 3 | 5 | 6 | 4 | 9 | 15 |
+| dont ferme | 3 | 5 | 6 | 4 | 9 | 15 |
 | Peine d’emprisonnement avec amende | 8 | 7 | 7 | 12 | 29 | 16 |
-| ♦ dont ferme | 4 | 6 | 7 | 1 | 7 | 4 |
+| dont ferme | 4 | 6 | 7 | 1 | 7 | 4 |
 | Amende seule | 1 | 0 | 0 | 2 | 3 | 6 |
 <!-- /tableau -->
 

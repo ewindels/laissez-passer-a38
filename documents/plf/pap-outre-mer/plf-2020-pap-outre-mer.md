@@ -1480,7 +1480,7 @@ Pour l’exercice budgétaire 2020, 23,90 M€ en AE et 24,62 M€ en CP sont pr
 
 Des programmes d’insertion professionnelle ont été mis en place pour répondre aux besoins en formation et en emploi dans les collectivités du Pacifique. Ces mesures d’accompagnement se traduisent par des contrats spécifiques:
 
-### – les chantiers de développement local (CDL) visent :
+- les chantiers de développement local (CDL) visent :
 
 - à favoriser l’insertion professionnelle des populations les plus démunies de Nouvelle-Calédonie, de Polynésie française et des îles Wallis et Futuna ;
 

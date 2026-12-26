@@ -44,7 +44,7 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d'affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
 - les crédits annuels (autorisations d'engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
@@ -440,7 +440,7 @@ Au 31 Août 2021, 8,7 Md€ ont été décaissés depuis le CAS PFE sur cette en
 
 - 3,59 Mds€ pour Air France-KLM, sous forme à la fois d’une souscription par l’État à une augmentation de capital à hauteur de 593 M€ et d’un prêt d’actionnaire de l’État d’un montant de 3 Mds€ convertis peu après en fonds propres ;
 
-### • 1,03 Md€ d’obligations vertes d’EDF auxquelles a souscrit l’État.
+- 1,03 Md€ d’obligations vertes d’EDF auxquelles a souscrit l’État.
 
 L’État est par ailleurs intervenu par le biais du CAS PFE, dans le financement de certains fonds sectoriels. Cette intervention, à la date de rédaction du Projet Annuel de Performance pour 2022, s’élève à :
 

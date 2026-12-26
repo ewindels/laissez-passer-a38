@@ -264,12 +264,12 @@ Le DPT Égalité est structuré en sept axes stratégiques : le premier est déd
 
 - Axe 2 : Combattre les violences faites aux femmes, protéger les victimes et prévenir la récidive ;
 
-#### • Axe 3 : Améliorer la santé des femmes ;
+- Axe 3 : Améliorer la santé des femmes ;
 
 <!-- p. 13 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
-#### • Axe 4 : Promouvoir l’égalité professionnelle et l’autonomisation économique des femmes ;
+- Axe 4 : Promouvoir l’égalité professionnelle et l’autonomisation économique des femmes ;
 
 - Axe 5 : Construire la culture de l’égalité des sexes dès le plus jeune âge ;
 
@@ -314,7 +314,7 @@ Au total, 69 programmes (contre 64 en 2026) participent à l’élaboration du D
 
 - P142 – Enseignement supérieur et recherche agricoles : 0,16 M€ ;
 
-#### • P156 - Gestion fiscale et financière de l’État et du secteur public local : 1,15 M€. Enfin, les 13 programmes qui participent au DPT Égalité sans valorisation budgétaire sont :
+- P156 - Gestion fiscale et financière de l’État et du secteur public local : 1,15 M€. Enfin, les 13 programmes qui participent au DPT Égalité sans valorisation budgétaire sont :
 
 - P134 – Développement des entreprises et régulations
 

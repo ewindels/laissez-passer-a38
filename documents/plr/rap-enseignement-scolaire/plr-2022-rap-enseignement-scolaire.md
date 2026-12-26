@@ -2110,11 +2110,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4328,11 +4324,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6330,11 +6322,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 30 665 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6922,8 +6910,6 @@ Cet accompagnement financier se traduit par deux niveaux d’aides :
 - une aide forfaitaire de 50 euros par élève, versée à l’ensemble des communes, EPCI et écoles privées sous contrat éligibles aux aides du fonds ;
 
 - une majoration forfaitaire de 40 euros par élève, accordée aux communes des départements d’outre-mer ou qui sont éligibles à la dotation de solidarité urbaine et de cohésion sociale « cible » ou à la dotation de solidarité rurale « cible ».
-
-•
 
 Depuis l’année scolaire 2015-2016, cet accompagnement financier est subordonné, d’une part, à l’organisation, au profit des élèves scolarisés sur le territoire, d’activités périscolaires dans le cadre d’un projet  éducatif territorial prévu à l’article L. 551-1 du code de l’éducation, conclu avec les différents partenaires locaux impliqués et, d’autre part, à une organisation du temps scolaire sur 9 demi-journées ou 8 demi-journées comprenant 5 matinées.
 
@@ -8499,11 +8485,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8739,9 +8721,9 @@ La dépense au titre des bourses s’est élevée à 77 771 127 € en AE et 
 
 La dépense se répartit comme suit sur l’année civile :
 
-##### – Dispositif bourses de collèges : 17 784 269 € en CP ;
+- Dispositif bourses de collèges : 17 784 269 € en CP ;
 
-##### – Dispositif bourses de lycées : 43 921 671 € en CP ;
+- Dispositif bourses de lycées : 43 921 671 € en CP ;
 
 - Aides complémentaires : 16 101 258 € en CP, dont :
 
@@ -9068,13 +9050,13 @@ Une somme de 978 996 € a été versée à l’Association pour la prévoyanc
 
 La dépense pour les frais de déplacement se décompose de la manière suivante :
 
-##### – frais de changement de résidence : 470 620 € en AE et en CP ;
+- frais de changement de résidence : 470 620 € en AE et en CP ;
 
-##### – frais de déplacement des enseignants : 199 675 € en AE et en CP ;
+- frais de déplacement des enseignants : 199 675 € en AE et en CP ;
 
 - congés bonifiés : 125 128 € en AE et en CP ;
 
-##### – frais de déplacement des stagiaires : 29 778 € en AE et 30 004 € en CP.
+- frais de déplacement des stagiaires : 29 778 € en AE et 30 004 € en CP.
 
 L’année 2022 a été marquée par la revalorisation de l’indemnité kilométrique de 10 %.
 
@@ -11104,11 +11086,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 468 118 593 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -15691,11 +15669,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -203,13 +203,13 @@ Le programme 155 « Soutien des ministères sociaux » regroupe les moyens néce
 
 ##### PRINCIPALES REFORMES
 
-##### • Le programme 102 « Accès et retour à l’emploi » poursuivra son action en faveur de l’accompagnement des personnes les plus éloignées de l’emploi.
+- Le programme 102 « Accès et retour à l’emploi » poursuivra son action en faveur de l’accompagnement des personnes les plus éloignées de l’emploi.
 
 Au 2e trimestre 2026, le taux de chômage en France (hors Mayotte) s’établit à 8,3 % de la population active, supérieur de 0,2 point à son niveau du premier trimestre 2026. Si le taux d’emploi des 15-64 ans progresse et s’établit à 69,3 % en 2025 (contre 68,9 en 2024), de nombreuses personnes restent durablement éloignées du marché du travail. La mise en œuvre de la réforme introduite par la loi pour le plein emploi du 18 décembre 2023 se poursuivra en 2027, dans un objectif d’accompagnement rénové des demandeurs d’emploi pour un retour plus rapide vers l’emploi. Cet accompagnement est opéré par le service public de l’emploi, profondément transformé par la loi de 2023 avec la création du réseau pour l’emploi comprenant les principaux acteurs du champ de l’emploi et de l’insertion. L’exercice 2027 permettra la poursuite des travaux entamés en 2026 dans le secteur de l’insertion par l’activité économique (IAE) ainsi que des entreprises adaptées (EA) autour de l’amélioration de la qualité de l’accompagnement socio-professionnel, de l’accès au marché du travail et du renforcement du lien avec les entreprises classiques. Conformément aux engagements pris dans le cadre de la Conférence nationale du handicap (CNH), le nombre de personnes bénéficiant du dispositif d’emploi accompagné sera augmenté.
 
 En 2027, l’objectif d’augmentation du taux d’emploi des 16-25 ans sera poursuivi dans le cadre du plan « Emploi futur », qui vise notamment à renforcer l’accompagnement vers l’emploi et à lutter contre le décrochage scolaire. Ce plan s’appuiera sur le contrat d’engagement jeune (CEJ) et le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) qui constituent l’une des modalités du contrat d’engagement prévu par la réforme de l’opérateur France Travail. L’amélioration de la qualité du parcours en CEJ et notamment la systématisation des expériences en entreprise dans les premiers mois seront les priorités stratégiques de l’année 2027. Les missions locales poursuivront également la mise en œuvre du PACEA, en veillant à renforcer la qualité de l’accompagnement et la mise en situation des jeunes en entreprise. L’accompagnement des jeunes les plus éloignés de l’emploi sera par ailleurs renforcé à travers la poursuite du développement de l’EPIDE, notamment en direction des jeunes issus des quartiers prioritaires et des jeunes femmes, ainsi que des Écoles de la 2e chance (E2C), qui proposent des parcours personnalisés aux jeunes sans qualification ou rencontrant des difficultés d’insertion.
 
-##### • Le programme 103 apportera un appui majeur à l’action du Gouvernement pour accompagner les transformations de l’économie française et édifier une société de compétences.
+- Le programme 103 apportera un appui majeur à l’action du Gouvernement pour accompagner les transformations de l’économie française et édifier une société de compétences.
 
 Le programme 103 contribue à l’accompagnement des territoires particulièrement affectés par des mutations économiques ou des restructurations d’entreprises. Il s’agit notamment de participer à des actions de diagnostic territorial ou d’employabilité des salariés dont l’emploi est menacé, afin d’anticiper les actions d’accompagnement ou de formation qui pourraient être mises en place et de favoriser, le cas échéant, leur mobilité professionnelle.
 
@@ -228,7 +228,7 @@ En 2027, l’État réaffirme son soutien à l’apprentissage en maintenant les
 
 Enfin, sur le volet des exonérations de cotisations sociales, de nouvelles compensations ont intégré le programme 103 en 2026. Par exemple, la réduction des cotisations salariales sur les rémunérations dues au titre des heure supplémentaires et complémentaires est désormais compensée aux organismes de Sécurité sociale par le programme 103. Par ailleurs, le champ de certaines exonérations a été étendu. Par exemple, le bénéfice de la déduction patronale sur les heures supplémentaires a été étendue aux entreprises de plus de 250 salariés.
 
-##### • Le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » continuera de porter les réformes en matière de modernisation du dialogue social.
+- Le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » continuera de porter les réformes en matière de modernisation du dialogue social.
 
 En 2027, l’action en matière de santé et de sécurité au travail demeurera une priorité. Elle reposera notamment sur la poursuite de la mise en œuvre de la réforme issue de la loi du 2 août 2021. La modernisation des services de prévention et de santé au travail se poursuivra, notamment à travers l’interopérabilité des données de santé au travail. La mise en œuvre du plan Santé au travail 2026-2030 constituera également un axe majeur. Celui-ci donnera la priorité à la prévention des accidents graves et mortels, à la santé des femmes au travail et aux conséquences du changement climatique. La réduction de l’absentéisme et la promotion de la santé mentale feront également partie des priorités.
 
@@ -243,7 +243,7 @@ En matière de démocratie sociale, 2027 constituera la troisième année du cyc
 
 Enfin, l’inspection du travail poursuivra la mise en œuvre de la politique du travail dans les territoires. Le plan national d’action 2026-2029 structurera son activité en 2027, avec une attention particulière portée à la protection des droits fondamentaux, à la prévention des accidents du travail et des maladies professionnelles et à la lutte contre les fraudes. Des campagnes nationales et européennes de contrôle ainsi que des actions territoriales seront déployées dans ce cadre.
 
-##### • Le programme 155 « Soutien des ministères sociaux » continue d’accroître l’efficience de la gestion des moyens et d’améliorer la qualité du service rendu.
+- Le programme 155 « Soutien des ministères sociaux » continue d’accroître l’efficience de la gestion des moyens et d’améliorer la qualité du service rendu.
 
 Pour mémoire, les programmes 124 et 155 ont fusionné dans un programme unique, piloté par la Direction des finances, des achats et des services (DFAS), placée sous l’autorité de la secrétaire générale des ministères sociaux. Au titre des dépenses immobilières, le programme poursuit le financement des travaux de construction d’un nouveau site à Malakoff, le bâtiment Simone Veil. La réception du bâtiment et l’installation des services dans ces locaux qui portent des ambitions environnementales fortes constituera, en 2027, un élément essentiel pour le programme.
 
@@ -1689,7 +1689,7 @@ Elles s’élèvent pour 2027 à 2 043,19 M€ en autorisations d’engagement e
 
 - Ces montants sont établis par France travail et intègrent une revalorisation de l’allocation → Le taux journalier moyen (2) est fourni par France Travail.
 
-→ Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés. ● Allocation de solidarité spécifique (ASS) et allocation de solidarité spécifique formation (ASS-F)
+- Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés. ● Allocation de solidarité spécifique (ASS) et allocation de solidarité spécifique formation (ASS-F)
 
 L’ASS est versée aux allocataires de l’allocation d’aide au retour à l’emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d’activité salariée, ressources, etc.).
 
@@ -1699,26 +1699,26 @@ L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
 
 - Aux bénéficiaires de l’allocation d’aide au retour à l’emploi formation (AREF) qui se voient refuser ou ont épuisé leurs droits à la rémunération de fin de formation et qui remplissent les conditions d’attribution de l’ASS. Pour 2027, il est prévu au titre de ces deux allocations un montant de dépenses de 2 000,40 M€ en autorisations d’engagement et en crédits de paiement, correspondant à un effectif de 304 208 allocataires en moyenne annuelle sur l’exercice. Ce montant intègre également une réforme visant à une meilleure prise en compte des ressources de leurs bénéficiaires.
 
-##### ● Allocation équivalent retraite (AER)
+##### Allocation équivalent retraite (AER)
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
 
 Le PLF 2027 prévoit une dépense à hauteur de 0,01 M€ en autorisations d’engagement et en crédits de paiement afin d’engager les dernières dépenses sur ce dispositif, qui ne fera plus l’objet de nouvelles prévisions à compter de mai 2027.
 
-● Allocation spécifique de solidarité (ASS) : L’aide au chômeur créant ou reprenant une entreprise (ACCRE) L’ASS-ACCRE permet aux bénéficiaires de l’ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de douze mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
+- Allocation spécifique de solidarité (ASS) : L’aide au chômeur créant ou reprenant une entreprise (ACCRE) L’ASS-ACCRE permet aux bénéficiaires de l’ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de douze mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
 <!-- p. 55 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 Le PLF 2027 prévoit une dépense à 41,57 M€ en autorisations d’engagement et en crédits de paiement sur ce dispositif.
 
-##### ● Allocation fonds intermittents
+##### Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle ne comprend plus en 2027 le versement de l’allocation de professionnalisation et de solidarité (APS) mais comprend le versement de l’allocation de fin de droits (AFD). Depuis le 1er janvier 2009, l’AFD est versée depuis pour une durée de 2, 3 ou 6 mois et représente un montant journalier de 30 € par jour.
 
 Le PLF 2027 prévoit une dépense à 0.41 M€ en autorisations d’engagement et en crédits de paiement sur cette allocation.
 
-● Prime forfaitaire La prime forfaitaire, qui n’est plus attribuée depuis septembre 2017, était destinée aux demandeurs d’emploi bénéficiaires de l’allocation de solidarité spécifique (ASS) et en reprise d’activité professionnelle, éligibles.
+- Prime forfaitaire La prime forfaitaire, qui n’est plus attribuée depuis septembre 2017, était destinée aux demandeurs d’emploi bénéficiaires de l’allocation de solidarité spécifique (ASS) et en reprise d’activité professionnelle, éligibles.
 
 Le PLF 2027 prévoit une dépense de 0,18 M€ en autorisations d’engagement et en crédits de paiement au titre du financement de cette prime.
 
@@ -2112,7 +2112,7 @@ Les crédits budgétaires inscrits en PLF 2027 s’élèvent donc à 437,32 M€
 
 - mise en œuvre des mesures issues de la conférence nationale du handicap 2026 : pour un montant de 1,30 M€ en AE et 0,65 M€ CP.
 
-##### ● L’aide au poste dans les entreprises adaptées (EA)
+##### L’aide au poste dans les entreprises adaptées (EA)
 
 Le montant des crédits budgétaires inscrits en projet de loi de finances pour financer les aides au poste des entreprises adaptées s’élève à 432 M€ en AE et en CP. Il est prévu que ce montant soit complété par une contribution de l’Agefiph à hauteur de 50 M€ en autorisations d’engagement et en crédits de paiement, dont les modalités sont définies par une convention signée entre l’État, l’Agefiph et l’Agence de services et de paiement (ASP) le 12 septembre 2025. Au total, les EA bénéficieront d’un financement à hauteur de 482 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2170,7 +2170,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- p. 70 -->
 <!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
-##### ● Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
+- Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
 
 Cette ligne budgétaire est consacrée, dans chaque région, au financement du programme pour l’insertion professionnelle des personnes en situation handicap couvrant des actions, déterminées dans le cadre de ces plans, spécifiques sur les champs de l’accès à l’emploi, l’accès à la formation, l’engagement des employeurs ainsi que le maintien dans l’emploi et la prévention de la désinsertion,
 
@@ -3841,8 +3841,6 @@ Le programme est financé à parité par les deux Gouvernements :
 - en Allemagne, par le ministère fédéral de l’Éducation, de la Famille, des Personnes âgées, des Femmes et de la Jeunesse (BMBFSFJ), il a compétence pour la formation par apprentissage ;
 
 - en France, par le ministère chargé de l’éducation nationale (échanges organisés pour des élèves sous statut scolaire) et par le ministère chargé de l’emploi (échanges organisés pour des apprentis).
-
-•
 
 Chaque projet doit répondre aux objectifs principaux que le programme souhaite privilégier :
 

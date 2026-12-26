@@ -1481,7 +1481,7 @@ Il existe environ 60 000 débits de boissons sur le territoire national. Dans sa
 
 Estimant que la restriction départementale à la mobilité des licences était susceptible de favoriser la constitution de rentes de situation notamment dans des départements touristiques sous-dotés, dans lesquels ne pourraient pas venir travailler des cafetiers des départements voisins, le rapporteur de la commission des affaires économiques de l’Assemblée nationale lui a proposé de faire sauter cette limite départementale. La nouvelle possibilité de transfert est toutefois assortie de deux garde-fous :
 
-## – tout d’abord, ce transfert restera soumis à l’autorisation du préfet ;
+- tout d’abord, ce transfert restera soumis à l’autorisation du préfet ;
 
 - ensuite, ce transfert ne pourra se faire qu’au profit d’établissements, notamment touristiques, répondant à des critères fixés par décret.
 
@@ -2251,47 +2251,47 @@ A la fin du texte proposé pour l’article L. 121-64, rétablir une section add
 
 Association des propriétaires adhérents francophones de vacances en temps partagé (APAF-VTP)
 
-## – Mme Lise Nicolle, directrice
+## Mme Lise Nicolle, directrice
 
 - M. François Brizi, membre du conseil d’administration
 
 Fédération nationale des artisans du taxi (FNAT)
 
-## – M. Jean-Claude Richard, président
+## M. Jean-Claude Richard, président
 
-## – M. Bertrand Casagrande, vice-président
+## M. Bertrand Casagrande, vice-président
 
-## – M. Michel Gougeon, vice-président
+## M. Michel Gougeon, vice-président
 
-## – Mme Maryline Jouaillec, secrétaire générale
+## Mme Maryline Jouaillec, secrétaire générale
 
 Fédération nationale de l’hôtellerie de plein air (FNHPA)
 
-## – M. Guylhem Féraud, président
+## M. Guylhem Féraud, président
 
 - M. Nicolas Bouvier, consultant au cabinet d’affaires publiques Edelman
 
 Syndicat national des agences de voyages (SNAV)
 
-## – M. Georges Colson, président
+## M. Georges Colson, président
 
 - Mme Valérie Boned, directeur juridique
 
 Syndicat national des résidences de tourisme (SNRT)
 
-## – M. Jean Gaillard, président
+## M. Jean Gaillard, président
 
 - Mme Pascale Jallet, déléguée générale
 
 Union des métiers et des industries de l’hôtellerie (UMIH)
 
-## – Mme Christine Pujol, présidente
+## Mme Christine Pujol, présidente
 
 Weekendtour.fr
 
 - M. Alexis Vervelle, président directeur général
 
-## – Mme Marylène Mourlevat, attachée de presse
+## Mme Marylène Mourlevat, attachée de presse
 
 <!-- p. 99 -->
 <!-- entete-page: — 99 — -->

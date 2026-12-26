@@ -3646,7 +3646,10 @@ DÉPENSES DE FONCTIONNEMENT
 
 #### DÉPENSES DE FONCTIONNEMENT COURANT
 
-0,07 M€ en AE et CP ont été payés dont : • 0,03 M€ par le bureau des longitudes au titre des dépenses liées à sa mission de diffusion de l’information scientifique ; • 0,04 M€ par les rectorats au titre des crédits de fonctionnement (action sociale, FIPH…).
+0,07 M€ en AE et CP ont été payés dont :
+
+- 0,03 M€ par le bureau des longitudes au titre des dépenses liées à sa mission de diffusion de l’information scientifique ;
+- 0,04 M€ par les rectorats au titre des crédits de fonctionnement (action sociale, FIPH…).
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3947,9 +3950,7 @@ Les 416,23 M€ versés en subventions pour charges de services publics se déco
 
 - 8,26 M€ pour les écoles normales supérieures ;
 
-- 6,87 M€, au titre des établissements à vocation d’enseignement supérieur et de recherche dont CNAM
-
-(3,65 M€), UT Dauphine (1,37 M€), EHESS (1,09 M€), EPHE (0,19 M€), INALCO (0,24 M€) et autres établissements (0,33 M€) ;
+- 6,87 M€, au titre des établissements à vocation d’enseignement supérieur et de recherche dont CNAM (3,65 M€), UT Dauphine (1,37 M€), EHESS (1,09 M€), EPHE (0,19 M€), INALCO (0,24 M€) et autres établissements (0,33 M€) ;
 
 - 9,04 M€ pour les établissements à vocation principale de recherche comme le Muséum national d’histoire naturelle (5,28 M€), l’Institut de Physique du Globe de Paris (0,4 M€), la Maison des Sciences de l’Homme – MSH Paris (0,66 M€) et les observatoires de Paris et Côte-d’Azur (2,7 M€) ;
 
@@ -3968,9 +3969,7 @@ Toulouse (0,66 M€) et l’académie des sciences de l’outre-mer (0,12 M€) 
 
 BNU de Strasbourg (0,15 M€) et le CUFR de Mayotte (0,2 M€);
 
-- 1,33 M€ pour des établissements assimilés à des formations d’ingénieurs comme IOTA (0,57 M€) et Supelec
-
-(0,76 M€).
+- 1,33 M€ pour des établissements assimilés à des formations d’ingénieurs comme IOTA (0,57 M€) et Supelec (0,76 M€).
 
 - actions spécifiques en matière de maintenance et logistique : 16,89 M€ en AE et CP ont été mis en place pour les dépenses suivantes :
 
@@ -4001,7 +4000,9 @@ DÉVOLUTION DU PATRIMOINE : 21,94 M€ en AE et en CP
 
 Trois universités (Clermont 1, Poitiers et Toulouse 1) ont signé au cours de l’année 2011 une convention de dévolution avec l’État leur transférant la propriété du patrimoine immobilier. Elles ont chacune bénéficié à ce titre d’une contribution récurrente pour 2013 versées en subventions pour charges de service public :
 
-• 6,14 M€ pour Clermont 1, • 10,8 M€ pour Poitiers, • 5 M€ pour Toulouse 1. CPER 2000-2006 ET CONTRATS DE PROJETS 2007-2013 : 221,27 M€ en AE et 225,94 M€ en CP
+- 6,14 M€ pour Clermont 1,
+- 10,8 M€ pour Poitiers,
+- 5 M€ pour Toulouse 1. CPER 2000-2006 ET CONTRATS DE PROJETS 2007-2013 : 221,27 M€ en AE et 225,94 M€ en CP
 
 L’exécution des contrats État-région est détaillée dans la partie consacrée aux éléments transversaux - « grands projets transversaux et crédits contractualisés ».
 
@@ -4141,9 +4142,7 @@ GIP RENATER (6,2 M€), le fonctionnement et l’équipement du Centre informati
 
 Cette action finance également le renforcement des capacités de gestion des établissements pour 27,3 M€ :
 
-- 13,1 M€ pour soutenir des actions présentées par certains établissements lors de leur négociation contractuelle
-
-(7,5 M€) ainsi que diverses actions ponctuelles nécessaires à la mise en œuvre de grandes opérations (fusion des universités bordelaises, de l’ENIVL et de l’ENSI de Bourges, déménagement de l’École nationale des Chartes) ou d’actions de soutien financier conditionnelles et/ou remboursables selon les préconisations formulées par l'inspection générale ou le contrôle budgétaire (Le Havre, Nantes, Versailles Saint Quentin). Ce montant comprend également 1 M€ de provision versé à l’université de Caen dans le cadre du contentieux qui l’oppose au CHU de Caen.
+- 13,1 M€ pour soutenir des actions présentées par certains établissements lors de leur négociation contractuelle (7,5 M€) ainsi que diverses actions ponctuelles nécessaires à la mise en œuvre de grandes opérations (fusion des universités bordelaises, de l’ENIVL et de l’ENSI de Bourges, déménagement de l’École nationale des Chartes) ou d’actions de soutien financier conditionnelles et/ou remboursables selon les préconisations formulées par l'inspection générale ou le contrôle budgétaire (Le Havre, Nantes, Versailles Saint Quentin). Ce montant comprend également 1 M€ de provision versé à l’université de Caen dans le cadre du contentieux qui l’oppose au CHU de Caen.
 
 - 5,3 M€ pour l’organisation du Conseil National des Universités ;
 
@@ -4182,14 +4181,12 @@ DÉPENSES D’INVESTISSEMENT
 
 #### Les crédits d’un montant de 0,06 M€ en AE et 0,01 M€ en CP ont été consacrés :
 
-• à des produits de sécurité informatique pour le compte du SIEC : 0,03 M€ en AE ;
+- à des produits de sécurité informatique pour le compte du SIEC : 0,03 M€ en AE ;
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-• aux travaux pour le quatrième étage de l’académie nationale de médecine : 0,03 M€ en AE prévus sur tranche
-
-fonctionnelle et 0,01 M€ en CP.
+- aux travaux pour le quatrième étage de l’académie nationale de médecine : 0,03 M€ en AE prévus sur tranche fonctionnelle et 0,01 M€ en CP.
 
 #### DÉPENSES POUR IMMOBILISATION INCORPORELLES DE L’ÉTAT
 
@@ -9732,9 +9729,7 @@ Pour l’année universitaire 2013-2014, les mises en paiement pour le dernier q
 
 Pour ce quadrimestre, les taux annuels des différentes bourses et aides ont été revalorisés de 0,8 %, hors nouveaux échelons « 0 bis » et « 7 » :
 
-- échelon 0 (*) …………………………… 0 € - échelon 0 bis……………………………. 1 000 € - échelon 1 ………………………………. 1 653 € - échelon 2……………………………….. 2 490 € - échelon 3……………………………….. 3 190 € - échelon 4……………………………….. 3 889 € - échelon 5……………………………….. 4 465 € - échelon 6……………………………….. 4 735 € - échelon 7 ………………………………. 5 500 €
-
-(*) Exonération des droits d’inscription et de sécurité sociale
+- échelon 0 (*) …………………………… 0 € - échelon 0 bis……………………………. 1 000 € - échelon 1 ………………………………. 1 653 € - échelon 2……………………………….. 2 490 € - échelon 3……………………………….. 3 190 € - échelon 4……………………………….. 3 889 € - échelon 5……………………………….. 4 465 € - échelon 6……………………………….. 4 735 € - échelon 7 ………………………………. 5 500 € (*) Exonération des droits d’inscription et de sécurité sociale
 
 96,15 % des dossiers validés au 31 décembre ont donné lieu à au moins un premier versement.
 
@@ -10157,11 +10152,13 @@ Le montant total des recettes budgétaires 2013 du réseau des œuvres universit
 <!-- p. 224 -->
 <!-- entete-page: 224 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2013 -->
 
-⬥ FNAU (+0,3 M€) ; ⬥ autres subventions (-0,6 M€).
+- FNAU (+0,3 M€) ;
+- autres subventions (-0,6 M€).
 
-- le ministère de l’éducation nationale (+20,7 M€) : ⬥ frais de gestion des aides au concours enseignant et de la dotation complémentaire 2013 principalement
-
-(+19,9 M€) ; ⬥ frais de gestion des bourses de service public (+0,06 M€) ; ⬥ actions spécifiques (+0,09 M€) ; ⬥ programme des doctorants de l’Institut universitaire européen de Florence (+0,7 M€).
+- le ministère de l’éducation nationale (+20,7 M€) : ⬥ frais de gestion des aides au concours enseignant et de la dotation complémentaire 2013 principalement (+19,9 M€) ;
+- frais de gestion des bourses de service public (+0,06 M€) ;
+- actions spécifiques (+0,09 M€) ;
+- programme des doctorants de l’Institut universitaire européen de Florence (+0,7 M€).
 
 - le ministère de la culture et de la communication (+2,1 M€) ;
 
@@ -11541,9 +11538,7 @@ L’Institut des hautes études scientifiques (IHES) L’IHES, fondation reconnu
 
 - l’Association Bernard Gregory : 0,405 M€ ;
 
-- les programmes internationaux, notamment sur les changements globaux et Human Frontier Science Program
-
-(HSFPO) : 2,855 M€ ;
+- les programmes internationaux, notamment sur les changements globaux et Human Frontier Science Program (HSFPO) : 2,855 M€ ;
 
 - la Cité nationale de l’histoire de l'immigration (dont la globalité du financement est depuis le PLF 2013 regroupée sur cette ligne) : 0,846 M€ ;
 
@@ -14853,7 +14848,12 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 282,051 M€ en AE et CP :
 
-• INRA           : 132,206 M€ • IRD             :   57,412 M€ • IRSTEA       :   21,002 M€ • CIRAD         :   26,887 M€ • IFREMER    :   34,744 M€ • BRGM         :     9,800 M€ L’exécution a été conforme à la LFI. ACTION n° 02 : Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés
+- INRA : 132,206 M€
+- IRD : 57,412 M€
+- IRSTEA : 21,002 M€
+- CIRAD : 26,887 M€
+- IFREMER : 34,744 M€
+- BRGM : 9,800 M€ L’exécution a été conforme à la LFI. ACTION n° 02 : Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés
 
 <!-- tableau id=p354-t639 pages=354 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -14879,7 +14879,12 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 282,472 M€ en AE et CP :
 
-• INRA           : 189,834 M€ • IRD             :   18,447 M€ • IRSTEA       :   10,058 M€ • CIRAD         :   40,265 M€ • IFREMER    :   16,321 M€ • BRGM         :     7,547 M€ L’exécution a été conforme à la LFI. ACTION n° 03 : Recherches scientifiques et technologiques sur les systèmes socio-économiques associés
+- INRA : 189,834 M€
+- IRD : 18,447 M€
+- IRSTEA : 10,058 M€
+- CIRAD : 40,265 M€
+- IFREMER : 16,321 M€
+- BRGM : 7,547 M€ L’exécution a été conforme à la LFI. ACTION n° 03 : Recherches scientifiques et technologiques sur les systèmes socio-économiques associés
 
 <!-- tableau id=p355-t446 pages=355 -->
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -14902,7 +14907,11 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 89,828 M€ en AE et CP :
 
-• INRA           :   33,221 M€ • IRD             :   18,447 M€ • IRSTEA       :    9,466 M€ • CIRAD         :    8,656 M€ • IFREMER    :   20,038 M€ L’exécution a été conforme à la LFI.
+- INRA : 33,221 M€
+- IRD : 18,447 M€
+- IRSTEA : 9,466 M€
+- CIRAD : 8,656 M€
+- IFREMER : 20,038 M€ L’exécution a été conforme à la LFI.
 
 <!-- p. 356 -->
 <!-- entete-page: 356 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
@@ -14932,7 +14941,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 73,877 M€ en AE et CP :
 
-##### • INRA : 62,374 M€ • IRD : 3,109 M€ • CIRAD : 8,394 M€
+##### INRA : 62,374 M€ • IRD : 3,109 M€ • CIRAD : 8,394 M€
 
 <!-- tableau id=p356-t531 pages=356 -->
 L’exécution a été conforme à la LFI. ACTION n° 05 : Recherches scientifiques et technologiques pour la sécurité alimentaire, sanitaire, environnementale et sur les risques naturels
@@ -14960,7 +14969,12 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 175,149 M€ en AE et CP :
 
-• INRA           : 105,765 M€ • IRD             :   30,053 M€ • IRSTEA       :     8,933 M€ • CIRAD         :   17,182 M€ • IFREMER    :     2,909 M€ • BRGM         :    10,307 M€ L’exécution a été conforme à la LFI. ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
+- INRA : 105,765 M€
+- IRD : 30,053 M€
+- IRSTEA : 8,933 M€
+- CIRAD : 17,182 M€
+- IFREMER : 2,909 M€
+- BRGM : 10,307 M€ L’exécution a été conforme à la LFI. ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
 
 <!-- tableau id=p357-t303 pages=357 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
@@ -14983,7 +14997,12 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 75,410 M€ en AE et CP :
 
-• INRA           :   14,915 M€ • IRD             :   30,468 M€ • IRSTEA       :     0,651 M€ • CIRAD         :     5,509 M€ • IFREMER    :     6,464 M€ • BRGM         :    17,404 M€ L’exécution a été conforme à la LFI. ACTION n° 07 : Grandes infrastructures de recherche
+- INRA : 14,915 M€
+- IRD : 30,468 M€
+- IRSTEA : 0,651 M€
+- CIRAD : 5,509 M€
+- IFREMER : 6,464 M€
+- BRGM : 17,404 M€ L’exécution a été conforme à la LFI. ACTION n° 07 : Grandes infrastructures de recherche
 
 <!-- tableau id=p357-t702 pages=357 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
@@ -15009,7 +15028,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 47,651 M€ en AE et CP :
 
-• IRD             :     4,000 M€ • IFREMER    :   43,651 M€
+- IRD : 4,000 M€
+- IFREMER : 43,651 M€
 
 <!-- tableau id=p358-t349 pages=358 -->
 L’exécution a été conforme à la LFI. Le détail des dépenses exécutées par opérateur et opération est le suivant (montants à l’euro) :
@@ -15056,9 +15076,19 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le montant des crédits votés en LFI 2013, à destination des opérateurs principaux était de 255,334 M€ en AE et CP :
 
-• INRA           : 138,848 M€ • IRD             :   44,703 M€ • IRSTEA       :     8,981 M€ • CIRAD         :   24,264 M€ • IFREMER    :   27,273 M€ • BRGM         :   11,265 M€ En exécution, le montant des crédits effectivement versés au bénéfice de ces opérateurs s’est finalement élevé à 246,990 M€ :
+- INRA : 138,848 M€
+- IRD : 44,703 M€
+- IRSTEA : 8,981 M€
+- CIRAD : 24,264 M€
+- IFREMER : 27,273 M€
+- BRGM : 11,265 M€ En exécution, le montant des crédits effectivement versés au bénéfice de ces opérateurs s’est finalement élevé à 246,990 M€ :
 
-• INRA           : 134,724 M€ • IRD             :   43,117 M€ • IRSTEA       :     8,767 M€ • CIRAD         :   22,716 M€ • IFREMER    :   27,273 M€ • BRGM         :   10,393 M€ L’écart (-8,344 M€) correspond à l’annulation de crédits correspondant à la réserve de précaution positionnée sur la subvention pour charges de service public de cinq opérateurs (INRA, IRD, IRSTEA, CIRAD, BRGM) sur les six du programme, décidée par la loi n°2013-1279 de finances rectificative pour 2013 du 29 décembre 2013.
+- INRA : 134,724 M€
+- IRD : 43,117 M€
+- IRSTEA : 8,767 M€
+- CIRAD : 22,716 M€
+- IFREMER : 27,273 M€
+- BRGM : 10,393 M€ L’écart (-8,344 M€) correspond à l’annulation de crédits correspondant à la réserve de précaution positionnée sur la subvention pour charges de service public de cinq opérateurs (INRA, IRD, IRSTEA, CIRAD, BRGM) sur les six du programme, décidée par la loi n°2013-1279 de finances rectificative pour 2013 du 29 décembre 2013.
 
 <!-- p. 360 -->
 <!-- entete-page: 360 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLR 2013 -->
@@ -15812,9 +15842,7 @@ L’année 2013 constitue une avancée significative sur des champs stratégique
 
 L’exécution du budget de l’IRD s’élève à 235,564 M€ en dépenses (- 0,937 M€ par rapport à 2012, résultant de la hausse de la consommation des crédits ouverts pour les actions communes-agrégat 2), pour un montant de recettes nettes de 239,583 M€ (+ 12,446 M€ par rapport à 2012) Le solde d’exécution budgétaire est, ainsi, positif : + 4,017 M€ (rappel : - 9,365 M€ en 2012). Le montant des recettes inscrites au budget était fixé à 237,487 M€, la plus-value globale de l’exercice (+ 2,095 M€) s’explique par la plus-value sur contrats de recherche, consultances (+ 2,1 M€) et autres produits (+ 1M€) participant à la valorisation du patrimoine immobilier ainsi que par la moins-value constatée sur les produits valorisés des activités de recherche (- 1 M€). La subvention pour charges de service public (SCSP), ajoutée à la subvention «post-doctorants ministériels», s’établit à 205,157 M€ et connaît une augmentation de + 4,3 M€ (soit + 2,14 % par rapport à 2012) au titre des pensions civiles (+ 3,2 M€) et de la mesure de transfert ANR (+1,1 M€). Les recettes sur conventions de recherche & dons titrées pour 27,856 M€ (+ 23,9 % par rapport à 2012 du fait de l’augmentation des engagements reçus sur contrats, de la régularisation des recettes à classer et de la généralisation de la méthode de comptabilisation à l’avancement). Les autres recettes s’élèvent quant à elles à 6,569 M€ contre 3,788 M€ en 2012 (+ 73,43 %, la baisse des produits valorisés et des prestations de service - 19,35 % étant contrebalancée par la hausse significative de + 240,70 % des autres subventions et produits, en particulier dû à l’effort entrepris pour comptabiliser les recettes d’hébergement). Le taux d’exécution des dépenses est de 97,94 %, contre 97,06 % en 2012. La moindre consommation relevée en conventions de recherche (- 15,96 %) a été compensée par un niveau d’exécution plus élevé en opérations d’investissement programmé (+ 42,76 %), dépenses limitatives de personnel (+ 1,88 %) et dépenses sur crédits d’intervention de l’Agence (+ 78,52 %). L’appréciation du taux d’exécution sur ces postes est à mettre en regard de la contrainte qui s’exerce sur la SCSP au titre de l’effort de redressement des finances publiques auquel participent les opérateurs. Par nature, les dépenses de l’IRD se répartissent comme suit :
 
-- masse salariale limitative : 164,620 M€ (+ 3,04 M€ et + 1,88 % par rapport à 2012) pour 1.904,6 ETP
-
-(- 26,0 ETP), soit 69,88 % de la dépense totale. L’effectif sous plafond se décompose en 1.419,8 ETP fonctionnaires titulaires (- 23,6 ETP) et 484,8 ETP non titulaires (- 2,4 ETP) ;
+- masse salariale limitative : 164,620 M€ (+ 3,04 M€ et + 1,88 % par rapport à 2012) pour 1.904,6 ETP (- 26,0 ETP), soit 69,88 % de la dépense totale. L’effectif sous plafond se décompose en 1.419,8 ETP fonctionnaires titulaires (- 23,6 ETP) et 484,8 ETP non titulaires (- 2,4 ETP) ;
 
 - masse salariale indicative (notamment financée sur contrats de recherche) : 7,142 M€ (- 0,65 M€ et - 0,9 %) pour 185,6 ETP (-1,1 ETP), soit 3,03 % de la dépense totale ;
 
@@ -25294,9 +25322,9 @@ Pour 2013, l’impact de la revalorisation du taux de contribution aux charges d
 
 Ces crédits contribuent au financement des « missions complémentaires » confiées par le ministère à l'Institut dans les 3 domaines suivants :
 
-– données relatives aux semences destinées à être inscrites au catalogue des variétés végétales ;
+- données relatives aux semences destinées à être inscrites au catalogue des variétés végétales ;
 
-– système d’information support des schémas de sélection animale ;
+- système d’information support des schémas de sélection animale ;
 
 -inventaire et cartographie des sols.
 
@@ -25311,9 +25339,9 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du rap
 
 Dans la partie « opérateurs » du présent programme, sont rappelés pour mémoire :
 
-– les subventions allouées au titre des charges de service public ;
+- les subventions allouées au titre des charges de service public ;
 
-– le tableau des emplois figurant dans le programme 187.
+- le tableau des emplois figurant dans le programme 187.
 
 #### Formation par la recherche : 3 451 220 € en AE=CP
 

@@ -995,8 +995,6 @@ La commission a autorisé la publication de l’enquête de la Cour des comptes 
 
 ###### Mars 2025
 
-•
-
 <!-- p. 67 -->
 
 ### Sommaire
@@ -1054,8 +1052,6 @@ La commission a autorisé la publication de l’enquête de la Cour des comptes 
   - ANNEXES — p. 83
 <!-- /sommaire -->
 
-•
-
 <!-- p. 69 -->
 
 ### Procédures et méthodes
@@ -1069,8 +1065,6 @@ L’indépendance institutionnelle des juridictions financières et l’indépen
 La contradiction implique que toutes les constatations et appréciations faites lors d’un contrôle ou d’une enquête, de même que toutes les observations et recommandations formulées ensuite, sont systématiquement soumises aux responsables des administrations ou organismes concernés ; elles ne peuvent être rendues définitives qu’après prise en compte des réponses reçues et, s’il y a lieu, après audition des responsables concernés.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur le fondement du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -1107,13 +1101,9 @@ Concernant le ministère de l’éducation nationale, ont été utilisés :
 
 - les données SYSCA, de climat scolaire et de performance à l’évaluation en classe de sixième des élèves ayant bénéficié du dédoublement de cours préparatoire (CP). Une note méthodologique séparée détaille certaines analyses.
 
-⁂
-
 Le projet de communication a été préparé, puis délibéré le 11 février 2025, par la troisième chambre, présidée par M.  Meddah, président de chambre, et composée de M. Rousselot, président de section, Mme Oltra-Oro, M. Feltesse, Malcor,  Montarnal, Potton, conseillers maitres, en tant que contre-rapporteur, M. Frédéric Advielle, conseiller-maitre, et en tant que rapporteurs, Mmes Descargues et Fierville et M. Roudaut, conseillers référendaires en service extraordinaire et,.
 
 Il a été examiné le 4 mars 2025 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. M. Moscovici, Premier président, M. Rolland, rapporteur général, M. Charpy, Mme Camby, M. Bertucci, M. Meddah, Mme Mercereau, M. Lejeune et Mme Thibault, présidentes et présidents de chambre de la Cour, M. Albertini, M. Strassel, M. Roux, Mme Daussin-Charpantier, Mme Mouysset, Mme Daam, présidentes et présidents de chambre régionale des comptes,  et Mme Hamayon, Procureure générale, entendue en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

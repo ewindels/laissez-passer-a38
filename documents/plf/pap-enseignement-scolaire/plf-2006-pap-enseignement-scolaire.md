@@ -453,7 +453,7 @@ Action n°07 (1,06%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 L’école primaire apporte aux élèves les instruments (maîtrise de la langue française, de la numération et du calcul) et les éléments fondamentaux du savoir. Elle permet à chacun d’étendre sa conscience du temps et de l’espace, sa connaissance des milieux vivants et des objets du monde moderne, de l’histoire et de la géographie de la France et de l’Europe, des œuvres majeures du patrimoine accessibles à l’enfance ; elle propose l'apprentissage d’une première langue vivante étrangère.
 
@@ -479,7 +479,7 @@ L’objectif central est ici de renforcer la prévention des difficultés et, à
 
 Des moyens importants sont mis en œuvre : tous les personnels bénéficient de mesures spécifiques ; les classes y comptent en moyenne deux élèves de moins que les autres ; l’engagement financier du ministère y est de 10 à 15 % plus élevé qu’ailleurs.
 
-###### • Action législative et réglementaire
+###### Action législative et réglementaire
 
 - Loi n°2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école (intégrée dans le Code de l’Education),
 
@@ -487,7 +487,7 @@ Des moyens importants sont mis en œuvre : tous les personnels bénéficient de 
 
 - Arrêtés du 25 janvier 2002 relatifs aux horaires et aux programmes de l’enseignement primaire.
 
-###### • Éléments de contexte
+###### Éléments de contexte
 
 ###### L’école primaire en 2004-2005 (Public, FM+DOM)
 
@@ -520,7 +520,7 @@ Les conseils généraux, responsables des transports scolaires sont partenaires 
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
 <!-- pied-page: 17 -->
 
-###### • Acteurs et pilotage du programme
+###### Acteurs et pilotage du programme
 
 La mise en œuvre de ce programme, placé sous la responsabilité du directeur de l’enseignement scolaire est fortement déconcentrée : sous l’autorité des recteurs d’académie, l’enseignement primaire est piloté au niveau départemental par les inspecteurs d’académie-DSDEN.
 
@@ -528,7 +528,7 @@ Cette déconcentration conduit à la fixation d’objectifs académiques.
 
 La répartition des moyens entre les académies est critérisée et s’accompagne de la définition d’un BOP par académie constitué d’unités opérationnelles au niveau académique ou départemental.
 
-###### • Présentation de la structuration en actions
+###### Présentation de la structuration en actions
 
 - Action 1 : Enseignement préélémentaire ;
 
@@ -548,7 +548,7 @@ La répartition des moyens entre les académies est critérisée et s’accompag
 
 ##### Action n° 01 : Enseignement pré-élémentaire
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 La scolarisation pré-élémentaire concerne les enfants de deux ans à six ans. L’école a l’obligation d’accueillir tous les enfants de 3 ans dont les parents en font la demande. Les enfants qui ont atteint l’âge de deux ans au jour de la rentrée scolaire peuvent être admis dans les écoles et les classes maternelles dans la limite des places disponibles. L’accueil des enfants de moins de trois ans est assuré en priorité dans les écoles et classes maternelles situées dans un environnement social défavorisé.
 
@@ -601,7 +601,7 @@ Source : MEN-DEP
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
 <!-- pied-page: 18 -->
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’école élémentaire correspond aux cinq premières années de la scolarisation obligatoire. Ses élèves ont en règle générale entre 6 et 11 ans. Ils ont quasiment tous eu antérieurement un long cursus à l’école maternelle et des acquis sur lesquels elle doit s’appuyer.
 
@@ -624,7 +624,7 @@ L’école élémentaire prend en compte les difficultés et les rythmes d’app
 
 ##### Action n° 03 : Besoins éducatifs particuliers
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Pour atteindre l’objectif principal de ce programme, le système éducatif se doit, à la fois, d’assurer la scolarisation de tous les enfants en âge d’aller à l’école en proposant des aménagements adaptés aux besoins particuliers de certains d’entre eux (enfants du voyage, enfants non francophones, enfants malades ou handicapés) et de favoriser la réussite scolaire de chacun en développant des aides spécifiques, différentes selon la nature des besoins.
 
@@ -683,11 +683,7 @@ Dans chaque cas, les modalités de scolarisation :
 
 - soit intégration individuelle dans une classe ordinaire, si besoin avec un AVS : environ 30.000 élèves en 2002-2003,
 
-- soit affectation dans une classe d’intégration scolaire
-
-(CLIS) : classe à petit effectif réunissant, pour certaines séquences d’apprentissage, des élèves ayant des besoins relativement proche (37.000 élèves en 2002-2003),
-
-sont précisées dans le cadre d’un projet individualisé élaboré en association étroite avec les parents de l’enfant et avec d’autres intervenants, soignants ou rééducateurs.
+- soit affectation dans une classe d’intégration scolaire (CLIS) : classe à petit effectif réunissant, pour certaines séquences d’apprentissage, des élèves ayant des besoins relativement proche (37.000 élèves en 2002-2003), sont précisées dans le cadre d’un projet individualisé élaboré en association étroite avec les parents de l’enfant et avec d’autres intervenants, soignants ou rééducateurs.
 
 En 2004-2005, 3.872 postes spécialisés ont été affectés à ces CLIS. Les enseignants qui y sont affectés doivent être titulaires du CAPA-SH (ex CAPSAIS) dans l’option correspondant aux besoins des élèves.
 
@@ -709,7 +705,7 @@ La loi pour l’égalité des droits et des chances, sur la participation et la 
 
 ##### Action n° 04 : Formation des personnels enseignants
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 La formation des enseignants est pour l’institution scolaire l’un des principaux leviers d’action : il s’agit donc par la formation initiale (dont la responsabilité est partagée entre plusieurs missions et programmes) et par la formation continue, (qui relève entièrement du présent programme) de faire en sorte que la formation «académique» et «professionnelle» des enseignants du premier degré permette à l’école de disposer d’un potentiel de personnels qualitativement adapté.
 
@@ -739,7 +735,7 @@ Ces moyens sont également utilisés pour la spécialisation de certains enseign
 
 ##### Action n° 05 : Remplacement
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Les absences des enseignants sont liées à diverses raisons :
 
@@ -759,17 +755,17 @@ Les personnels affectés au remplacement sont tous des enseignants titulaires.
 
 et de l’intégration scolaires (personnel spécialisé du 1er degré (CAPA-SH), directeurs de SEGPA et d’établissements spécialisés (DDEAS), psychologues scolaires (DEPS) ainsi que pour la formation « initiale » des directeurs d’école à leur nouvelles fonctions.
 
-###### • Partenaires
+###### Partenaires
 
 - Universités.
 
 - Autres départements ministériels.
 
-###### • Acteurs
+###### Acteurs
 
 - IUFM, inspecteurs, conseillers pédagogiques, associations.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Décret 85-607 du 14 juin 1985 relatif à la formation professionnelle des fonctionnaires d’Etat.
 
@@ -801,7 +797,7 @@ Sources : MEN-DEP/DESCO
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
 <!-- pied-page: 21 -->
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Circulaire 76-182 bis du 13 mai 1976 : emplois des instituteurs chargés du remplacement des maîtres indisponibles (RLR 725-0).
 
@@ -809,7 +805,7 @@ Sources : MEN-DEP/DESCO
 
 ##### Action n° 06 : Pilotage et encadrement pédagogique
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 La nécessité d’une action de qualité dans tous les points de mise en œuvre de la politique éducative et l’importance du nombre des écoles justifient la mise en place d’un pilotage et d’un encadrement pédagogiques garantissant le bon fonctionnement de chacune de ces écoles, l’égalité de tous les élèves à l’égard du service qui leur est dû.
 
@@ -879,7 +875,7 @@ Inspecteurs de l’éducation nationale
 
 ##### Action n° 07 : Personnels en situations diverses
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Cette action concerne les personnels enseignants titulaires du 1er degré, qui, pour divers motifs d’ordre individuel ou fonctionnels, quittent leurs fonctions premières pour exercer temporairement ou définitivement de nouvelles activités au sein du système scolaire ou parallèlement.
 
@@ -916,7 +912,7 @@ Effectifs concernés 2004-2005
 
 Source : MEN-DESCO
 
-###### • Références réglementaires
+###### Références réglementaires
 
 - Décret n° 86-185 du 4 février 1986 : affectations de personnels relevant du ministère de l’éducation nationale dans des emplois de réadaptation.
 
@@ -1656,9 +1652,9 @@ Effectifs et activité des services
 
 A titre indicatif, la décomposition des crédits de rémunération en 2006 devrait s’établir de la façon suivante :
 
-● Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 9 360 M€
+- Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 9 360 M€
 
-● Indemnités : 320 M€
+- Indemnités : 320 M€
 
 Les principales sont les suivantes (les montants indiqués correspondent à la prévision 2005) :
 
@@ -1674,13 +1670,13 @@ Les principales sont les suivantes (les montants indiqués correspondent à la p
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
 <!-- pied-page: 36 -->
 
-● Heures supplémentaires d’enseignement : 16 M€
+- Heures supplémentaires d’enseignement : 16 M€
 
-● Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 66 M€
+- Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 66 M€
 
 Depuis le 1er juillet 2005, le service des prestations familiales aux agents affectés en métropole a été transféré aux caisses d’allocations familiales. Les DOM et les TOM ne sont pas concernés par cette réforme.
 
-● Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites : 5 928 M€.
+- Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites : 5 928 M€.
 
 ##### Coûts synthétiques transversaux
 
@@ -2074,7 +2070,7 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 ##### LES FONCTIONS DE SOUTIEN
 
-###### ● Présentation des fonctions de soutien du programme
+###### Présentation des fonctions de soutien du programme
 
 Action « Remplacement ». Cette action rassemble les moyens en personnel destinés à pallier les absences des enseignants du premier degré. Ces absences sont liées à diverses raisons : formation continue, stages longs de préparation AIS ou congés de maladie et de maternité. Par cette action l’Etat tente de concilier deux impératifs : que les absences pénalisent le moins possible les élèves et que le calibrage et l’organisation des moyens affectés permettent leur utilisation maximale.
 
@@ -2082,7 +2078,7 @@ Action « Pilotage et encadrement pédagogique ». Cette action comprend les moy
 
 Action « Personnels en situations diverses » . Cette action concerne les personnels enseignants titulaires du 1er degré, qui, pour divers motifs d’ordre individuel ou fonctionnels, quittent leurs fonctions premières pour exercer temporairement ou définitivement de nouvelles activités au sein du système scolaire ou parallèlement. Ces personnels peuvent se trouver dans plusieurs situations : affectation sur un emploi de réadaptation, partenariats divers auprès d’organismes en relation avec l’enseignement ou décharges d’activité et autorisations spéciales d’absence  permettant l’exercice d’un mandat syndical.
 
-###### ● Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
+- Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 
 - Ventilation des crédits de l’action « Remplacement » : les moyens de remplacement ont vocation à être utilisés à tous les niveaux d’enseignement du premier degré. Aussi, les crédits de cette action sont ventilés sur les actions « Enseignement pré-élémentaire », « Enseignement élémentaire » et « Besoins éducatifs particuliers » en fonction des effectifs d’ETPT inscrits sur ces actions.
 
@@ -2365,7 +2361,7 @@ Action n°14 (0,50%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 L’enseignement secondaire est structuré en deux cycles complémentaires dispensés dans des établissements publics locaux d’enseignement (EPLE) distincts : le premier cycle relève du collège, collège « unique » depuis la loi Haby (1975) ; le second cycle relève du lycée qui offre des voies de formation diversifiées : la voie générale et la voie technologique dans les lycées d’enseignement général et technologique (LEGT) et la voie professionnelle en lycée professionnel (LP) ; chacune a sa spécificité et mène à un type de baccalauréat, mais des passerelles existent pour permettre d’éventuelles réorientations.
 
@@ -2401,7 +2397,7 @@ Y est également liée la profonde réforme du lycée mise en place au cours de 
 
 Au-delà de son action en direction des élèves - qui se diversifie lorsqu’elle vise des élèves ayant des besoins éducatifs particuliers, des jeunes en rupture scolaire ou en voie de décrochage -, l’enseignement secondaire est aussi le lieu d’organisation et de mise en œuvre de formations diverses : c’est notamment le cas, d’une part, pour des formations post-baccalauréat et, d’autre part, pour la formation continue des adultes.
 
-###### • Action législative et réglementaire
+###### Action législative et réglementaire
 
 Code de l’éducation modifié par la loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école.
 
@@ -2411,7 +2407,7 @@ Code de l’éducation modifié par la loi n° 2005-380 du 23 avril 2005 d’ori
 
 - Collectivités territoriales : la construction, l’équipement et le fonctionnement des établissements relèvent des départements (pour les collèges) et des régions (pour les lycées). Les départements sont également chargés des transports scolaires.
 
-###### • Acteurs et pilotage du programme
+###### Acteurs et pilotage du programme
 
 Ce programme est placé sous la responsabilité du directeur de l’enseignement scolaire. Sa mise en œuvre est fortement déconcentrée et conduite au niveau académique sous l’autorité des recteurs qui peuvent en confier certains segments aux inspecteurs d’académie-DSDEN.
 
@@ -2443,7 +2439,7 @@ Source : MEN-DEP.
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
 <!-- pied-page: 56 -->
 
-###### • Éléments de contexte
+###### Éléments de contexte
 
 La baisse des effectifs d’élèves du second degré public constatée depuis 1994 s’est ralentie au début des années 2000, mais s’accentue à nouveau à la rentrée 2003 et 2004 ; elle devrait se poursuivre en 2005 et 2006.
 
@@ -2553,7 +2549,7 @@ Les cinq autres actions concernent le fonctionnement de l’appareil scolaire :
 
 ##### Action n° 01 : Enseignement en collège
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’enseignement au collège s’adresse à tous les enfants sortant de l’école primaire ; il vise à faire acquérir aux élèves un socle commun de connaissances et de compétences et à assurer la nécessaire diversité des parcours pour y parvenir. Il repose sur un équilibre des disciplines intellectuelles, artistiques, manuelles, physiques et sportives, permet de révéler les aptitudes et les goûts des élèves et prépare leur orientation.
 
@@ -2581,11 +2577,11 @@ Ces dispositifs offrent une solution pédagogique vis-à-vis d’élèves ayant 
 
 Dans le cycle d’orientation, la classe de 3ème repose sur un tronc commun unique de disciplines obligatoires et  d’options facultatives permettant de mieux répondre à la diversité des élèves et de leurs attentes. Elle favorise l’approche du monde du travail par l’introduction de découverte professionnelle.
 
-###### • Les acteurs
+###### Les acteurs
 
 EPLE : collèges.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Décret n° 96-465 du 29 mai 1996 relatif à l’organisation de la formation au collège ;
 
@@ -2634,7 +2630,7 @@ Source : MEN-DEP.
 
 ##### Action n° 02 : Enseignement général et technologique en lycée
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’enseignement général et technologique en lycées est sanctionné par le diplôme du baccalauréat (général ou technologique). Ces deux voies de formation ont pour mission principale de préparer les lycéens à une poursuite d’études dans l’enseignement supérieur. L’enseignement est organisé en deux cycles, la classe de seconde générale et technologique commune aux deux voies de formation et le cycle terminal de deux ans, diversifié en trois séries pour la voie générale et six séries pour la voie technologique.
 
@@ -2664,11 +2660,11 @@ En 2001, de nouvelles pratiques pédagogiques fondées sur des approches interdi
 
 Dans la voie technologique, des dispositifs d’adaptation accueillent des titulaires d’un BEP ou d’un CAP souhaitant poursuivre leur formation dans l’enseignement supérieur en préparant un baccalauréat technologique.
 
-###### • Acteurs
+###### Acteurs
 
 - EPLE : LEGT
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Arrêtés du 18 mars 1999 modifiés, relatifs à l’organisation et horaires :
 
@@ -2719,7 +2715,7 @@ Source : MEN-DEP.
 
 ##### Action n° 03 : Enseignement professionnel sous statut scolaire
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’enseignement professionnel vise à faire acquérir à des jeunes lycéens un premier niveau de qualification professionnelle reconnu par l’obtention d’un diplôme de niveau V (CAP, BEP, mentions complémentaires) ou de niveau IV (baccalauréat professionnel, brevet des métiers d’art, mentions complémentaires).
 
@@ -2745,15 +2741,15 @@ En 2004, 139.872 élèves préparent le baccalauréat professionnel en lycée pr
 
 Des mentions complémentaires attestent d’une spécialisation obtenue après un premier diplôme. Elles peuvent être soit de niveau V soit de niveau IV selon le diplôme auquel elles font suite. D’une durée d’un an, les formations qui y conduisent accueillent 4.984 élèves en 2004, dans environ 49 spécialités.
 
-###### • Partenaires
+###### Partenaires
 
 Les entreprises versent aux établissements une partie de leur taxe d’apprentissage.
 
-###### • Acteurs
+###### Acteurs
 
 EPLE : LP et LEGT ayant des sections d’enseignement professionnel.
 
-###### • Politique législative et réglementaire
+###### Politique législative et réglementaire
 
 - Loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales.
 
@@ -2783,7 +2779,7 @@ EPLE : LP et LEGT ayant des sections d’enseignement professionnel.
 
 ##### Action n° 04 : Apprentissage
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’apprentissage vise à faire acquérir à des jeunes de 16 à 25 ans une qualification professionnelle initiale par une formation se déroulant sous contrat de travail, pour partie dans une entreprise et pour partie dans un établissement de formation.
 
@@ -2840,7 +2836,7 @@ L’Etat assure aux EPLE gestionnaires des centres une aide financière à leur 
 
 Source : MEN-DEP.
 
-###### • Partenaires
+###### Partenaires
 
 - Les régions sont les principaux financeurs de l’apprentissage.
 
@@ -2848,11 +2844,11 @@ Source : MEN-DEP.
 
 Le financement de l’apprentissage fait l’objet d’une réforme dont le but est d’assurer une meilleure répartition de la taxe d’apprentissage.
 
-###### • Acteurs
+###### Acteurs
 
 EPLE : LP et LEGT.
 
-###### • Politique législative et réglementaire
+###### Politique législative et réglementaire
 
 - Code du travail, Articles :
 
@@ -2866,7 +2862,7 @@ L115-1 à L115-3 ; L116-1 à L116-8 ; L117-1 à L117-2 ; L117-3 à L117-11-1 ; L
 
 ##### Action n° 05 : Enseignement post-baccalauréat en lycée
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Les enseignements post-baccalauréat assurés dans les lycées sont organisés dans les sections de techniciens supérieurs et dans les classes préparatoires aux grandes écoles. L’accès à ces filières est de nature sélective et l’admission se fait sur dossier.
 
@@ -2903,11 +2899,11 @@ Les éléments caractéristiques des activités consistent en l’application d�
 
 Aux activités traditionnelles d’enseignement s’ajoutent, dans la filière scientifique, les travaux d’initiative personnelle encadrée, dont l’objectif est de permettre à l’étudiant de développer des qualités et capacités d’ouverture d’esprit, d’initiative personnelle, d’esprit critique, d’aptitude à l’imagination expérimentale et à la collecte d’information pour l’analyser et la communiquer.
 
-###### • Acteurs
+###### Acteurs
 
 - EPLE : lycées
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 ###### STS :
 
@@ -2929,13 +2925,13 @@ Par ailleurs, chaque filière est régie par des arrêtés propres :
 
 ##### Action n° 06 : Besoins éducatifs particuliers
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Pour atteindre l’objectif stratégique principal du programme 2nd degré, le système éducatif se doit de scolariser tous les jeunes qui sont d’âge scolaire -voire au-delà pour ceux d’entre eux qui, à l’issue de la scolarité obligatoire, n’ont pas obtenu un niveau de qualification reconnu- et de favoriser leur réussite scolaire. A cet effet, il est nécessaire d’adapter les démarches aux besoins particuliers de certains élèves (non francophones, malades ou handicapés) et d’apporter des aides spécifiques différentes selon la nature des besoins.
 
 Des partenariats peuvent être organisés (par voie conventionnelle) avec des établissements ou services sanitaires ou médico-éducatifs ou avec des personnels para-médicaux exerçant en libéral pour assurer les soins et ou rééducations nécessaires aux élèves.
 
-###### • Acteurs
+###### Acteurs
 
 - Établissements (certains chefs d’établissements -en EREA-ou adjoint -en SEGPA- étant titulaires du diplôme de directeur d’établissement d’éducation adaptée ou spécialisée –DDEEAS-),
 
@@ -2943,7 +2939,7 @@ Des partenariats peuvent être organisés (par voie conventionnelle) avec des é
 
 A partir de la rentrée 2004, une formation spécialisée est ouverte aux enseignants du 2nd degré, les préparant au certificat complémentaire pour les enseignements adaptés et la scolarisation des élèves en situation de handicap (2CA-SH), afin de favoriser la scolarité secondaire de ces élèves.
 
-###### • Politique législative et réglementaire
+###### Politique législative et réglementaire
 
 - Scolarisation des élèves malades ou handicapés et enseignement à l’extérieur de l’EPLE :
 
@@ -3029,7 +3025,7 @@ Pour assurer, dans ou hors l’école, les soins et/ou rééducations nécessair
 
 ##### Action n° 07 : Aide à l’insertion professionnelle
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’enseignement secondaire public a l’obligation d’offrir à tous les jeunes, avant leur sortie du système éducatif, l’accès à une qualification destinée à faciliter leur insertion professionnelle. Pour les jeunes de plus de 16 ans les plus éloignés d’une première qualification et qui sont en situation ou en voie de rupture de scolarité, les établissements mettent en place des actions relevant de la « mission générale d’insertion » (MGI) de l’éducation nationale.
 
@@ -3037,7 +3033,7 @@ La MGI propose trois catégories d’actions : des actions de remobilisation, qu
 
 ##### Action n° 08 : Information et orientation
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’orientation regroupe un ensemble d’activités dont l’objectif essentiel vise à aider les jeunes à construire des projets scolaires et professionnels en cohérence avec les intérêts de
 
@@ -3045,7 +3041,7 @@ La rémunération des personnels de la MGI et le fonctionnement des actions sont
 
 L’organisation de la MGI est territorialisée : au niveau du bassin, les établissements scolaires et les CIO analysent la situation locale avec les partenaires économiques et proposent des actions ; au niveau académique, le recteur choisit l’implantation des actions et coordonne leur mise en œuvre ; au niveau national, la direction de l’enseignement scolaire anime et suit la mise en œuvre du dispositif.
 
-###### • Partenaires
+###### Partenaires
 
 Le Fonds social européen (FSE) apporte une contribution d’un montant potentiel de 11.433.676 € par année.
 
@@ -3067,7 +3063,7 @@ Dans les établissements scolaires, les enseignants participent aux activités d
 
 Les tâches d’accueil, de gestion, de secrétariat et de maintenance du fonds documentaire sont assurées par un personnel administratif en poste au CIO.
 
-###### • Partenaires
+###### Partenaires
 
 - L’Onisep (services centraux et délégations régionales) pour la collecte, la mise en forme et la diffusion de l’information sur les parcours de formation et les métiers.
 
@@ -3079,7 +3075,7 @@ Les tâches d’accueil, de gestion, de secrétariat et de maintenance du fonds 
 
 - région pour le financement d’actions spécifiques auxquelles concourent les services d’information et d’orientation.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Décret n°71-841 du 7 juillet 1971 : Organisation des services chargés de l’information et de l’orientation.
 
@@ -3093,7 +3089,7 @@ Les tâches d’accueil, de gestion, de secrétariat et de maintenance du fonds 
 
 ##### Action n° 09 : Formation continue des adultes et validation des acquis de l’expérience
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Les activités du ministère de l’éducation nationale en direction des publics adultes, salariés et demandeurs d’emploi s’inscrivent dans la logique de l’éducation et de la formation tout au long de la vie telle que définie au niveau européen.
 
@@ -3115,11 +3111,11 @@ Le dispositif de VAE connaît depuis sa mise en œuvre en 2002 une croissance im
 
 Le dispositif de VAE de l’éducation nationale repose sur l’existence dans chaque académie d’un dispositif académique de validation des acquis (DAVA) qui associe plusieurs services et structures académiques (GIP FCIP, DEC, Greta…) afin d’accueillir, de conseiller et d’accompagner les candidats dans le processus de validation.
 
-###### • Acteurs
+###### Acteurs
 
 EPLE : collèges, LEGT et LP.
 
-###### • Opérateurs
+###### Opérateurs
 
 GIP (Groupement d’intérêt public) « FCIP » : formation continue des adultes et insertion professionnelle : 28 académies sur 30 se sont d’ores et déjà dotées d’un GIP.
 
@@ -3139,7 +3135,7 @@ GIP (Groupement d’intérêt public) « FCIP » : formation continue des adulte
 
 ##### Action n° 10 : Formation des personnels enseignants et d’orientation
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 La formation des enseignants est pour l’institution scolaire l’un des principaux leviers d’action : il s’agit par la formation initiale (dont la responsabilité est partagée entre plusieurs missions et programmes) et par la formation continue (qui relève entièrement du présent programme) de faire en sorte que la formation « académique » et « professionnelle » des personnels d’enseignement et d’orientation permette aux établissements de disposer d’un potentiel de personnels qualitativement adapté.
 
@@ -3161,17 +3157,17 @@ Elle revêt plusieurs modalités : stages ou journées disciplinaires ou thémat
 
 Elle touche chaque année plus de 50 % des personnels concernés.
 
-###### • Partenaires
+###### Partenaires
 
 - Universités.
 
 - Autres départements ministériels.
 
-###### • Acteurs
+###### Acteurs
 
 - IUFM, inspecteurs, enseignants, associations.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Décret n° 85-607 du 14 juin 1985 relatif à la formation professionnelle des fonctionnaires d’Etat.
 
@@ -3187,7 +3183,7 @@ Elle touche chaque année plus de 50 % des personnels concernés.
 
 ##### Action n° 11 : Remplacement
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 L’enjeu étant la continuité du service dû aux élèves, il s’agit ici de satisfaire, dans 8.000 EPLE répartis sur l’ensemble du territoire, les besoins de remplacement à l’année (ou en cours d’année) correspondant à des postes d’enseignement non pourvus ainsi que les besoins de suppléance des professeurs temporairement absents (pour des durées courtes ou moyennes).
 
@@ -3211,15 +3207,15 @@ Les moyens correspondants sont inclus dans les dotations académiques.
 
 Une indemnité de sujétion spéciale de remplacement (ISSR) est attribuée aux personnels titulaires affectés à ces fonctions.
 
-###### • Acteurs : EPLE
+###### Acteurs : EPLE
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 Décret n° 99-823 du 17 septembre 1999 et note de service n° 99-152 du 7 octobre 1999 : Exercice des fonctions de remplacement dans les établissements d’enseignements du second degré.
 
 ##### Action n° 12 : Pilotage, administration et encadrement pédagogique
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Il s’agit, dans les établissements public locaux d’enseignement, d’assurer l’ensemble des fonctions d’encadrement relatives tant à l’organisation et au pilotage de l’action pédagogique qu’à la gestion matérielle et financière.
 
@@ -3296,7 +3292,7 @@ Perspectives d’évolution
 
 ##### Action n° 13 : Personnels en situations diverses
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés -
+- Finalités, organisation, activités caractéristiques et moyens mobilisés -
 
 Cette action concerne les personnels titulaires du second degré, qui, pour divers motifs d’ordre individuel ou fonctionnels, quittent leurs fonctions premières pour exercer temporairement ou définitivement de nouvelles activités au sein du système scolaire ou parallèlement.
 
@@ -3333,7 +3329,7 @@ Le réemploi concerne les enseignants inaptes définitivement à l’enseignemen
 
 Source : MEN-DEP
 
-###### • Références réglementaires :
+- Références réglementaires :
 
 - Décret n° 86-185 du 4 février 1986 : affectations de personnels relevant du ministère de l’éducation nationale dans des emplois de réadaptation.
 
@@ -3365,7 +3361,7 @@ Y sont consacrés environ 925 ETPT.
 
 ##### Action n° 14 : Subventions globalisées aux EPLE
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés :
+- Finalités, organisation, activités caractéristiques et moyens mobilisés :
 
 Cette action regroupe les crédits de fonctionnement pédagogique donnant lieu à l’attribution d’une ou plusieurs subventions globalisées aux EPLE pour couvrir les dépenses pédagogiques à la charge de l’Etat, des dispositifs d’aide à l’insertion professionnelle, de formation continue des adultes.
 
@@ -4743,9 +4739,9 @@ Effectifs et activité des services
 
 A titre indicatif, la décomposition des crédits de rémunération en 2006 devrait s’établir de la façon suivante :
 
-● Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 15 150 M€
+- Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 15 150 M€
 
-● Indemnités : 1 275 M€
+- Indemnités : 1 275 M€
 
 Les principales sont les suivantes (les montants indiqués correspondent à la prévision 2005) :
 
@@ -4757,21 +4753,21 @@ Les principales sont les suivantes (les montants indiqués correspondent à la p
 
 - indemnités aux chefs d’établissement : 55,7 M€
 
-● Heures supplémentaires d’enseignement : 925 M€
+- Heures supplémentaires d’enseignement : 925 M€
 
-● Vacations et suppléances de personnels non enseignants : 25 M€
+- Vacations et suppléances de personnels non enseignants : 25 M€
 
-● Indemnisation du chômage des personnels non titulaires non réemployés et indemnités de licenciement : 125 M€
+- Indemnisation du chômage des personnels non titulaires non réemployés et indemnités de licenciement : 125 M€
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
 <!-- pied-page: 94 -->
 
-● Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 222 M€
+- Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 222 M€
 
 Depuis le 1er juillet 2005, le service des prestations familiales aux agents affectés en métropole ont été transférés aux caisses d’allocations familiales. Les DOM et les TOM ne sont pas concernés par cette réforme.
 
-● Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites  : 9 859 M€.
+- Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites : 9 859 M€.
 
 ##### Coûts synthétiques transversaux
 
@@ -5508,7 +5504,7 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 ##### LES FONCTIONS DE SOUTIEN
 
-###### ● Présentation des fonctions de soutien du programme
+###### Présentation des fonctions de soutien du programme
 
 Action « Post-baccalauréat en lycée ». Cette action regroupe les crédits consacrés aux enseignements post-baccalauréat assurés dans les lycées. Ces enseignements sont organisés dans les sections de techniciens supérieurs et dans les classes préparatoires aux grandes écoles.
 
@@ -5546,7 +5542,7 @@ Action « Subvention globale de fonctionnement pédagogique aux Etablissements p
 
 Cette action regroupe les crédits de fonctionnement pédagogique donnant lieu à l’attribution d’une ou plusieurs subventions globalisées aux EPLE pour couvrir les dépenses pédagogiques à la charge de l’Etat, des dispositifs d’aide à l’insertion professionnelle, de formation continue des adultes.
 
-###### ● Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
+- Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 
 - Ventilation des crédits de l’action « Post-baccalauréat en lycée » : L’intégralité des crédits inscrits ou reventilés sur cette action sont in fine reventilés sur le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur ».
 
@@ -5759,7 +5755,7 @@ Action n°05 (47,27%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Le rôle de l’Ecole ne saurait être limité aux actions mises en œuvre au titre des enseignements. Tout en s’appuyant sur ces derniers, la mission de l’Ecole s’élargit à l’éducation aux comportements et aux savoir être.
 
@@ -5769,7 +5765,7 @@ Ces deux dimensions sont les fondements principaux de ce programme qui implique 
 
 Le programme et les objectifs qui y sont associés s’attachent ainsi à décrire, d’une part, l’ensemble des actions et moyens consacrés aux élèves lorsqu’ils ne sont pas devant un enseignant, et d’autre part, les dispositifs mis en œuvre pour assurer aux élèves, et notamment à ceux qui rencontrent des difficultés spécifiques, des conditions d’insertion scolaire les plus satisfaisantes possibles.
 
-###### • Action législative et réglementaire
+###### Action législative et réglementaire
 
 Code de l’Education (livre V principalement).
 
@@ -5789,7 +5785,7 @@ Code de l’Education (livre V principalement).
 
 - Collectivités territoriales.
 
-###### • Acteurs et pilotage du programme
+###### Acteurs et pilotage du programme
 
 Ce programme est placé sous la responsabilité du directeur de l’enseignement scolaire. Sa mise en œuvre est fortement déconcentrée : au niveau académique sous l’autorité des recteurs qui peuvent en confier certains segments aux Inspecteurs d’académie - DSDEN.
 
@@ -5797,11 +5793,11 @@ Cette déconcentration conduit à la fixation d’objectifs académiques.
 
 Critérisée, la répartition des moyens entre les académies s’accompagne de la définition d’un BOP par académie constitué d’unités opérationnelles au niveau académique ou départemental.
 
-###### • Acteurs
+###### Acteurs
 
 EPLE.
 
-###### • Présentation de la structuration en actions
+###### Présentation de la structuration en actions
 
 Pour répondre à la double préoccupation de développement de la dimension éducative et de contribution à l’égalité des chances, cinq actions composent ce programme :
 
@@ -5819,7 +5815,7 @@ Pour répondre à la double préoccupation de développement de la dimension éd
 
 ##### Action n° 01 : Vie scolaire et éducation à la responsabilité
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Prolongeant l’acte pédagogique assuré par l’enseignement mais contribuant aussi à sa qualité, la dimension éducative au sein de l’établissement du second degré est prise en charge notamment par des personnels aux missions clairement définies : conseillers principaux d’éducation, assistants d’éducation qui remplacent progressivement les maîtres d’internat-surveillants d’externats et aides-éducateurs. Leur rôle dans l’écoute et le conseil, la prévention de l’absentéisme et de la violence en milieu scolaire est déterminant, participant ainsi à l’éducation à la responsabilité. Ils animent ou collaborent à des instances où les élèves peuvent prendre une part active à la vie de l’établissement et à l’enrichissement de leur formation (assemblée générale des délégués élèves, conseil de vie lycéenne, foyer socio-éducatif, maison des lycéens, etc.).
 
@@ -5879,11 +5875,11 @@ Le fonds de vie lycéenne créé par le plan d’urgence pour les lycées de 199
 
 - Fonds d’action et de soutien pour l’intégration et la lutte contre les discriminations : 0,37 M€.
 
-###### • Acteurs
+###### Acteurs
 
 - EPLE et fédérations sportives.
 
-###### • Politique législative et réglementaire
+###### Politique législative et réglementaire
 
 - École ouverte :
 
@@ -5909,7 +5905,7 @@ charte et circulaire n° 2003-008 du 23-1-2003.
 
 ##### Action n° 02 : Santé scolaire
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 La loi a confié à l’éducation nationale une mission de suivi de la santé des élèves.
 
@@ -5952,7 +5948,7 @@ Dans chacun de ces domaines très sensibles, des repères sont indispensables au
 
 - guide relatif à la prévention des conduites addictives (diffusion à la rentrée 2005# , après une phase d’expérimentation dans cinq académies volontaires).
 
-###### • Partenaires
+###### Partenaires
 
 - Direction générale de la santé (contrat cadre du 17 juillet 2003).
 
@@ -5960,11 +5956,11 @@ Dans chacun de ces domaines très sensibles, des repères sont indispensables au
 
 - Mission interministérielle de lutte contre la drogue et la toxicomanie.
 
-###### • Acteurs
+###### Acteurs
 
 - EPLE et écoles.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Code de l’éducation - article L. 541-1.
 
@@ -5976,9 +5972,7 @@ Dans chacun de ces domaines très sensibles, des repères sont indispensables au
 
 - Circulaires n° 2001-012, n° 2001-013, et n° 2001-014 du 12 janvier 2001.
 
-- Circulaire n° 2003-210 du 1er
-
-décembre 2003.
+- Circulaire n° 2003-210 du 1er décembre 2003.
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
@@ -5986,7 +5980,7 @@ décembre 2003.
 
 ##### Action n° 03 : Accompagnement des élèves handicapés
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Il s’agit d’apporter aux élèves handicapés l’aide humaine dont ils ont besoin en milieu scolaire pour compenser de fortes restrictions d’autonomie. Désormais, sont chargés de cet accompagnement des assistants d’éducation dénommés « auxiliaires de vie scolaire ».
 
@@ -6008,7 +6002,7 @@ Les AVS-I sont recrutés par l’inspecteur d’académie, directeur des service
 
 ##### Action n° 04 : Action sociale
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Assurer l’égalité des chances de réussite scolaire passe par un accompagnement spécifique des élèves qui rencontrent des difficultés notamment d’ordre social.
 
@@ -6020,15 +6014,15 @@ L’attribution d’un AVS-I auprès d’un élève peut être envisagée - quel
 
 Au 1er mars 2005, on dénombrait 13.167 élèves accompagnés à titre individuel par un AVS-I, soit une augmentation de 33% par rapport à l’année précédente. 14,6 d’entre eux étaient des élèves  du 2nd degré ; 85,4 % étaient des élèves du premier degré dont près de 58 % en maternelle. En moyenne, 63,8% des élèves sont accompagnés à temps partiel ; c’est le cas de 91 % des élèves de maternelle et de 70 % des élèves de lycée.
 
-###### • Partenaires
+###### Partenaires
 
 Services centraux et déconcentrés des affaires sanitaires et sociales.
 
-###### • Acteurs
+###### Acteurs
 
 -EPLE
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Articles L. 916-1 et L. 351-3 du code de l’éducation.
 
@@ -6078,7 +6072,7 @@ Depuis la rentrée 2000, des bourses au mérite peuvent venir compléter l’att
 
 ##### Action n° 05 : Accueil et service aux élèves
 
-###### • Finalités, organisation, activités caractéristiques et moyens mobilisés
+- Finalités, organisation, activités caractéristiques et moyens mobilisés
 
 Les conditions matérielles d’accueil et de vie à l’école, au collège ou au lycée sont des éléments déterminants de la qualité de vie des élèves : elles concourent à la qualité des spécifiquement l’élève méritant dans son parcours scolaire en lui offrant les moyens d’une ouverture culturelle, sociale et professionnelle (un tiers au moins des 30 000 bourses au mérite au plan national est attribué aux élèves issus des établissements situés en zone ou en réseau d’éducation prioritaire).
 
@@ -6088,17 +6082,17 @@ La loi n° 2085 du 23 avril 2005 d’orientation et de programme pour l’avenir
 
 Les fonds sociaux attribués aux collèges et lycées sont destinés à faire face à des situations difficiles que peuvent connaître certains élèves ou leur famille pour assurer les dépenses de scolarité ou de vie scolaire. Il s’agit d’aides exceptionnelles financières ou en nature (par exemple, aide à l’acquisition de certains matériels professionnels, aides aux sorties scolaires). Un fonds social pour les cantines a été mis en place pour faciliter l’accès à la restauration scolaire de collégiens ou de lycéens afin d’aider les familles à régler les frais de restauration de leurs enfants.
 
-###### • Partenaires
+###### Partenaires
 
 - Collectivités territoriales.
 
 - Caisse d’allocations familiales (CAF).
 
-###### • Acteurs.
+- Acteurs.
 
 - EPLE.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Code de l’éducation - article L. 913-1.
 
@@ -6124,15 +6118,15 @@ Diverses mesures ont été mises en œuvre dans le but de favoriser ce mode de p
 
 - création dans chaque académie d’une cellule chargée de la scolarité en internat composée d’un coordonnateur académique et de correspondants départementaux, - création de l’annuaire électronique de l’internat, consultable sur le site Internet du ministère, - instauration en 2001, pour tous les élèves boursiers internes, d’une prime à l’internat d’un montant forfaitaire annuel de 231 €. En 2004/2005, 57 774 primes à l’internat ont été versées.
 
-###### • Partenaires
+###### Partenaires
 
 - Collectivités locales.
 
-###### • Acteurs
+###### Acteurs
 
 - EPLE.
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 - Loi n°83-663 du 22 juillet 1983 (décentralisation).
 
@@ -6706,9 +6700,9 @@ A titre indicatif, la décomposition des crédits de rémunération en 2006 devr
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
 <!-- pied-page: 135 -->
 
-● Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) 2 513 M€
+- Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) 2 513 M€
 
-● Indemnités : 153 M€
+- Indemnités : 153 M€
 
 Les principales sont les suivantes:
 
@@ -6718,15 +6712,15 @@ Les principales sont les suivantes:
 
 - indemnité pour travaux dangereux, insalubres, incommodes ou salissants
 
-● Vacations et suppléances : 17 M€
+- Vacations et suppléances : 17 M€
 
-● Indemnisation du chômage estimée pour 2006 à 95 M€.
+- Indemnisation du chômage estimée pour 2006 à 95 M€.
 
-● Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 36 M€
+- Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 36 M€
 
 Depuis le 1er juillet 2005, le service des prestations familiales aux agents affectés en métropole a été transféré aux caisses d’allocations familiales. Les DOM et les TOM ne sont pas concernés par cette réforme.
 
-● Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites : 1 417 M€
+- Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites : 1 417 M€
 
 Les crédits de rémunérations du programme intègrent :
 
@@ -8940,13 +8934,18 @@ A titre indicatif, la décomposition des crédits de rémunération en 2006 devr
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
 <!-- pied-page: 179 -->
 
-● Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 3 860 M€ ● Indemnités dont les principales sont identiques à celles perçues par les personnels enseignants des 1er et 2nd degrés de l’enseignement public : 220 M€ ● Heures supplémentaires d’enseignement : 150 M€ ● Indemnisation du chômage des personnels non titulaires non réemployés et indemnités de licenciement : 28 M€ ● Prestations sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 50 M€ ● Cotisations sociales (part employeur) : 1 500 M€
+- Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 3 860 M€
+- Indemnités dont les principales sont identiques à celles perçues par les personnels enseignants des 1er et 2nd degrés de l’enseignement public : 220 M€
+- Heures supplémentaires d’enseignement : 150 M€
+- Indemnisation du chômage des personnels non titulaires non réemployés et indemnités de licenciement : 28 M€
+- Prestations sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 50 M€
+- Cotisations sociales (part employeur) : 1 500 M€
 
 Depuis le 1er septembre 2005, les maîtres et documentalistes contractuels et agréés, à titre définitif ou provisoires, sont affiliés au régime spécial de sécurité sociale des fonctionnaires. Les suppléants et les maîtres délégués demeurent soumis aux règles antérieures. Ceci se traduit par une économie, en année pleine, de 140 M€.
 
 Depuis le 1er septembre également, les mêmes maîtres et documentalistes bénéficient d’un régime additionnel de retraite dont les cotisations (0,75%) sont assises sur la totalité de la rémunération. L’ouverture des droits est subordonnée à la condition de justifier de quinze années d’activité comme enseignant, d’avoir atteint soixante ans et d’avoir été admis à la retraite. Le coût pour l’Etat de cette cotisation supplémentaire ressort à 28 M€ en année pleine.
 
-● RETREP (régime temporaire de retraite pour les enseignants du privé) : 266,5 M€ dont 25 M€ supplémentaires au titre de 2006.
+- RETREP (régime temporaire de retraite pour les enseignants du privé) : 266,5 M€ dont 25 M€ supplémentaires au titre de 2006.
 
 ### Justification par action
 
@@ -9379,7 +9378,7 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 ##### LES FONCTIONS DE SOUTIEN
 
-###### ● Présentation des fonctions de soutien du programme
+###### Présentation des fonctions de soutien du programme
 
 Action «  Fonctionnement des établissements ». Cette action regroupe les crédits destinés :
 
@@ -9395,7 +9394,7 @@ Action « Remplacement » Cette action rassemble les moyens en personnel destin�
 
 Action « Soutien ». Cette action comprend les crédits destinés aux prestations diverses versées à des enseignants en situation particulière (Retrep, chômage, CFA, frais de déplacement).
 
-###### ● Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
+- Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 
 <!-- p. 188 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
@@ -9981,7 +9980,7 @@ Postes enseignants du premier degré Durée moyenne de vacance de poste premier 
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPE.
+- Sources des données : DPE.
 
 - Le nombre de postes non pourvus est fourni début septembre pour le premier degré et au 1er octobre pour le second degré.
 
@@ -10008,7 +10007,7 @@ Epreuves du baccalauréat Effectifs de candidats concernés au baccalauréat Epr
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DESCO/DPE/DPMA.
+- Sources des données : DESCO/DPE/DPMA.
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
@@ -10039,7 +10038,7 @@ Brevet des collèges CAP/BEP BAC BTS Concours des professeurs des écoles Concou
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DESCO/DPMA.
+- Sources des données : DESCO/DPMA.
 
 - Les dépenses constitutives du coût des concours comprennent l’indemnisation des frais de déplacement, la rémunération des membres de jury et les frais d’organisation. Données de l’enquête SICEC (système d’information relatif aux coûts des examens et concours) pour les examens des élèves et les concours des personnels enseignants. Pour les enseignants du second degré, l’indicateur mesure le coût, rapporté au nombre de candidats présents des concours des personnels enseignants, d’éducation et d’orientation, public et privé. La valeur cible tient compte des résultats de la gestion 2003 des examens et concours.
 
@@ -10059,7 +10058,7 @@ Ecart positif de l’académie la mieux dotée Ecart négatif de l’académie l
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPMA.
+- Sources des données : DPMA.
 
 - La répartition des emplois administratifs des services académiques et des EPLE s’appuie sur un outil national de classement qui permet de comparer les dotations dont disposent les académies au regard de leurs charges. Cet outil, rénové en 2000 à la demande des académies pour répondre aux évolutions de leurs besoins, prend en compte d’une part, la situation des services académiques et, d’autre part, un ensemble de critères qualitatifs liés notamment :
 
@@ -10104,7 +10103,7 @@ Concours externes du premier degré public Concours externes du second degré pu
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPE/DAF.
+- Sources des données : DPE/DAF.
 
 - Le taux de sélectivité mesure le nombre de candidats recrutés par rapport aux candidats présents. Pour le premier degré public, le taux correspond aux recrutements sur listes principale et complémentaire.
 
@@ -10130,7 +10129,7 @@ Enseignants Non enseignants Tous personnels
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPE/DPMA.
+- Sources des données : DPE/DPMA.
 
 - L’indicateur est en cours de construction (livraison prévue fin 2005). Les données actuellement disponibles portent sur un flux entrant par les voies du recrutement et du reclassement professionnel de 488 agents en 2004.
 
@@ -10146,7 +10145,7 @@ Indicateur n° 3 : Stabilité des enseignants en établissement difficile
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPE.
+- Sources des données : DPE.
 
 - Le pourcentage de stabilité des enseignants en établissement difficile est le rapport entre le nombre d’enseignants qui obtiennent une mutation après être restés moins de cinq ans en établissement difficile et le nombre total d’enseignants affectés depuis moins de cinq ans dans ces mêmes établissements.
 
@@ -10167,7 +10166,7 @@ Moyenne nationale Moyenne académique minimale Moyenne académique maximale Ecar
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPMA.
+- Sources des données : DPMA.
 
 - Les données sont issues d’une enquête nationale (SERACA) effectuée tous les deux ans. Les données pour 2005 seront disponibles en juillet/août 2005.
 
@@ -10193,7 +10192,7 @@ Enseignants du premier degré : Public Enseignants du premier degré : Privé so
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DAF.
+- Sources des données : DAF.
 
 - L’indicateur est construit par enquêtes annuelles faites auprès des services « payes » des rectorats. Il mesure le délai de prise en charge complète des personnels titulaires et stagiaires nouvellement nommés (mutés, réintégrés et nouveaux recrutés) à la rentrée scolaire. La date d’observation est le 31 octobre de chaque année.
 
@@ -10272,7 +10271,7 @@ Total
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPE.
+- Sources des données : DPE.
 
 <!-- p. 205 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
@@ -10292,7 +10291,7 @@ Indicateur n° 7 : Mobilisation des surnombres disciplinaires
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPE.
+- Sources des données : DPE.
 
 - L’indicateur sur la mobilisation mesure le pourcentage de surnombres qui sont mobilisés :
 
@@ -10328,7 +10327,7 @@ Administration centrale Services déconcentrés Ecart-type à la moyenne
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPMA.
+- Sources des données : DPMA.
 
 - Cet indicateur se compose :
 
@@ -10360,7 +10359,7 @@ Application AGORA Application EPP Application KHEOPS Application OCEAN Messageri
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPMA.
+- Sources des données : DPMA.
 
 - L’indicateur retrace le taux annuel de disponibilité en heures d’un panel d’applications des services académiques et de l’administration centrale (hors applications interministérielles).
 
@@ -10385,7 +10384,7 @@ Indicateur n° 3 : Economies réalisées sur les achats
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DPMA.
+- Sources des données : DPMA.
 
 - L’indicateur est en cours de construction et sera disponible en 2006. Il concerne tous les achats sur crédits du MENESR, destinés aux programmes de la mission « enseignement scolaire ». Il consiste à mesurer la variation en pourcentage, à périmètre d’achat constant, du montant total des achats annuels effectués par l’administration centrale et les services déconcentrés.
 
@@ -10451,7 +10450,7 @@ Indicateur n° 3 : Délai moyen de réponse de la direction des affaires juridiq
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : DAJ.
+- Sources des données : DAJ.
 
 - L’indicateur relève d’un objectif général de réduction des délais d’élaboration des textes en mesurant le temps de réponse, en jours, de la direction des affaires juridiques aux consultations des directions opérationnelles de l’administration centrale sur les projets de textes. Il est en cours de construction, l’action venant de débuter en 2005, avec une période expérimentale sur un semestre. Il sera renseigné en 2006.
 
@@ -10622,9 +10621,9 @@ Effectifs et activité des services
 
 A titre indicatif, la décomposition des crédits de rémunération en 2006 devrait s’établir de la façon suivante :
 
-● Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 650 M€
+- Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 650 M€
 
-● Indemnités : 112 M€
+- Indemnités : 112 M€
 
 Les principales sont les suivantes :
 
@@ -10636,15 +10635,15 @@ Les principales sont les suivantes :
 
 - indemnités pour charges administratives
 
-● Vacations et suppléances : 29 M€
+- Vacations et suppléances : 29 M€
 
-● Indemnisation du chômage des personnels non titulaires non réemployés et indemnités de licenciement : 3 M€
+- Indemnisation du chômage des personnels non titulaires non réemployés et indemnités de licenciement : 3 M€
 
-● Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 9 M€
+- Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 9 M€
 
 Depuis le 1er juillet 2005, le service des prestations familiales aux agents affectés en métropole a été transféré aux caisses d’allocations familiales. Les DOM et les TOM ne sont pas concernés par cette réforme.
 
-● Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites :
+- Cotisations sociales (part employeur) y compris les nouvelles cotisations au titre des allocations familiales et des retraites :
 
 358 M€.
 
@@ -12099,7 +12098,7 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 ##### Observations
 
-● Présentation des fonctions de soutien du programme :
+- Présentation des fonctions de soutien du programme :
 
 Les moyens de ce programme sont regroupés au sein de quatre pôles :
 
@@ -12118,7 +12117,7 @@ un pôle contrôle et évaluation qui comprend l’ action : « Evaluation et co
 
 Ce programme retrace des crédits de rémunération de personnels non enseignants, de fonctionnement courant, de formation, d’action sociale, d’investissement, de communication, de maintenance, de conception et de développement des systèmes d’information
 
-###### ● Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
+- Modalités de rapprochement et de ventilation des dépenses de fonction de soutien dans les actions.
 
 Dans un premier temps, une distinction est effectuée au sein des crédits du programme « Soutien de la politique de l’éducation nationale » afin d’isoler les crédits qui sont ventilés sur la mission « Recherche et enseignement supérieur ». Ainsi sont isolés :
 
@@ -12362,7 +12361,7 @@ Ces moyens se répartissent en :
 
 - Moyens d’ajustement entre les besoins résultant des référentiels de formation, des structures de classe et des effectifs et les moyens permanents effectivement disponibles et retracés ci-dessus ; ces moyens d’ajustement regroupent les agents contractuels d’enseignement régionaux, les heures supplémentaires, les vacations, les indemnités liées à des fonctions particulières et les remplacements.
 
-###### • Moyens nécessaires au recrutement et à la formation continue des personnels des lycées agricoles.
+- Moyens nécessaires au recrutement et à la formation continue des personnels des lycées agricoles.
 
 - Moyens d’appui et de modernisation du système d’enseignement public (financement des établissements publics nationaux, subventions aux établissements publics locaux d’enseignement et de formation professionnelle agricole en matière d’appui pédagogique …) :
 
@@ -12376,7 +12375,7 @@ Ces moyens se répartissent en :
 
 Sont également concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer qui sont totalement à la charge de l’État.
 
-###### • Réparation des accidents du travail des élèves et étudiants.
+- Réparation des accidents du travail des élèves et étudiants.
 
 ##### Action n° 02 : Mise en oeuvre des enseignements dans les établissements privés
 
@@ -12390,13 +12389,13 @@ Cette action regroupe :
 
 Ces moyens se répartissent en :
 
-###### • Enseignement agricole privé à temps plein :
+- Enseignement agricole privé à temps plein :
 
 Le code rural (art. L.813-8 et R.813-38) dispose que l'État verse une subvention de fonctionnement aux établissements privés d'enseignement. Cette subvention est déterminée en fonction des conditions de scolarisation (élèves externes, demi-pensionnaires et internes), du coût moyen des charges de personnels non-enseignants, des dépenses de fonctionnement en matériel et des dépenses pédagogiques, supportées par l'État et les régions, avec pour base de calcul le niveau moyen par élève des dépenses correspondantes dans les établissements d'enseignement technique agricole publics.
 
 Le ministère assure la rémunération des enseignants liés à l’État par un contrat de droit public ainsi que celle des documentalistes, intégrés à l’équipe pédagogique.
 
-###### • Enseignement agricole privé à rythme approprié :
+- Enseignement agricole privé à rythme approprié :
 
 On distingue deux types d'enseignement par rythme approprié, le rythme alternant (maisons familiales) et le rythme dit « autre » (établissements rattachés à l’UNREP, à dominante médico-sociale). Ce dernier est plus tourné vers le monde professionnel et bénéficie de taux d'encadrement différents et sensiblement plus élevés pour prendre en compte la spécificité des publics accueillis (divers handicaps).
 
@@ -12468,13 +12467,13 @@ Cette action regroupe les moyens humains et financiers affectés à la création
 
 Ces moyens se répartissent en :
 
-###### • Création, rénovation et délivrance des diplômes et titres
+###### Création, rénovation et délivrance des diplômes et titres
 
 Les moyens de fonctionnement des centres d’examen et les indemnités des membres des jurys.
 
 Les crédits affectés à la création et à la rénovation des référentiels des diplômes et titres.
 
-###### • Inspection de l’enseignement agricole
+###### Inspection de l’enseignement agricole
 
 Les missions de l’inspection de l’enseignement agricole fixées par l’arrêté interministériel du 2 septembre 2002 sont au nombre de quatre :
 
@@ -12486,7 +12485,7 @@ Les missions de l’inspection de l’enseignement agricole fixées par l’arr�
 
 - Missions de participation à la formation initiale et continue des personnels du système d’enseignement et de formation professionnelle agricoles.
 
-###### • Observatoire national de l’enseignement agricole (ONEA) et enquêtes d’insertion
+- Observatoire national de l’enseignement agricole (ONEA) et enquêtes d’insertion
 
 L’ONEA, placé auprès du ministre chargé de l’Agriculture, a pour mission, selon les termes de son arrêté constitutif « d’analyser, de synthétiser et de diffuser les données sur la connaissance, le suivi et l’insertion professionnelle des élèves, des étudiants, des apprentis et des stagiaires de l’enseignement agricole tant public que privé […]. Il formule des propositions et des recommandations sur ses domaines de compétences. »
 
@@ -13714,11 +13713,11 @@ Enfin, les rémunérations et charges de pension des inspecteurs de l’enseigne
 
 ###### Présentation des fonctions de soutien :
 
-###### • du programme “gestion durable de l’agriculture, de la pêche et développement rural”
+- du programme “gestion durable de l’agriculture, de la pêche et développement rural”
 
 Le programme bénéficie de crédits en provenance de l’action “mise en œuvre des politiques de l’agriculture et du développement rural” qui regroupe l’ensemble des moyens de personnels et de fonctionnement des directions départementales de l’agriculture et de la forêt (DDAF). Ces moyens sont utilisés, pour l’essentiel, à l’organisation et la gestion des examens. Le programme bénéficie aussi du concours du CNASEA, pour le versement des subventions aux centres de formation. A cet égard, 6% de la subvention de fonctionnement versé à cet organisme a été affecté au programme, à l’action “évolution des compétences et dynamique territoriale”.
 
-###### • du programme spécifique de conduite et pilotage
+- du programme spécifique de conduite et pilotage
 
 Le programme bénéficie aussi des crédits en provenance des actions du programme “Conduite et pilotage des politiques de l’agriculture” : Moyens de l’administration centrale, moyens des directions régionales de l’agriculture et de la forêt, moyens communs.
 

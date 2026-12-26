@@ -1678,7 +1678,7 @@ Réunie à nouveau le jeudi 21 novembre 2024, sous la présidence de M. Claude R
 
 *  *
 
-## – Contribution écrite –
+## Contribution écrite –
 
 ## Observatoire départemental des violences envers les femmes de la Seine-Saint-Denis
 

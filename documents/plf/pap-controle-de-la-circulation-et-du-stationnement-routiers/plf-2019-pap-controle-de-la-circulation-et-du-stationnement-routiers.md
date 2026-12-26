@@ -44,17 +44,17 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d’affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
 - objectifs et indicateurs de performances du programme ;
 
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -1506,9 +1506,9 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 
 Ce programme est financé par deux voies :
 
-– la première est constituée du produit des amendes forfaitaires de police relevées par la voie de radars automatiques, pour un montant de 75 M€1. Elle est attribuée à hauteur de 11 M€, aux communes et EPCI et, à hauteur de 64 M€, aux départements, à la collectivité de Corse, à la métropole de Lyon, aux régions d’outre-mer et, depuis 2017, aux métropoles ;
+- la première est constituée du produit des amendes forfaitaires de police relevées par la voie de radars automatiques, pour un montant de 75 M€1. Elle est attribuée à hauteur de 11 M€, aux communes et EPCI et, à hauteur de 64 M€, aux départements, à la collectivité de Corse, à la métropole de Lyon, aux régions d’outre-mer et, depuis 2017, aux métropoles ;
 
-– la seconde, correspond à 53 % du produit des autres amendes forfaitaires et des amendes forfaitaires majorées de la police de la circulation, après minorations pour financer les dépenses de déploiement du procès verbal électronique supportées par le programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » et du montant de 45 M€ affecté au budget de l’État.
+- la seconde, correspond à 53 % du produit des autres amendes forfaitaires et des amendes forfaitaires majorées de la police de la circulation, après minorations pour financer les dépenses de déploiement du procès verbal électronique supportées par le programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » et du montant de 45 M€ affecté au budget de l’État.
 
 Ce programme permet de prendre en compte le surplus de recettes engendrées par la généralisation du procès verbal électronique qui a débuté en 2011. Les ressources supplémentaires induites par le déploiement de ce mode de verbalisation viennent consolider les moyens dont disposent les collectivités locales pour lutter contre la violence routière et améliorer les conditions de circulation.
 

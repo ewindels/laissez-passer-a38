@@ -789,7 +789,7 @@ c) Connaissance de l’accidentalité :
 
 - Anticiper les scénarios d’accident des véhicules autonomes avec les usagers vulnérables avec le projet SURCA ;
 
-- • Contribution au bilan annuel de la sécurité routière, analyse de la base annuelle des accidents (BAAC).
+- Contribution au bilan annuel de la sécurité routière, analyse de la base annuelle des accidents (BAAC).
 
 d) Appui et développement de méthodologie pour les collectivités locales :
 

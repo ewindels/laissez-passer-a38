@@ -1768,8 +1768,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été m
 
 - pour le financement d'une recette perçue du plan de vidéoprotection de la ville de Paris (PVPP) arrivée indûment sur le P176 pour 274 792 € en AE et en CP ;
 
-•
-
 - le décret n° 2020-1449 du 24 novembre 2020 portant virement de crédit :
 
 - à destination du programme 152 « Gendarmerie nationale » au titre du financement de la mutualisation du service central des réseaux et technologies avancées (SCRTA) pour 600 000 € en AE et en CP;
@@ -2276,7 +2274,7 @@ ACTION SOCIALE - HORS TITRE 2
 
 Les moyens consacrés à l’action sociale se sont répartis comme suit :
 
-### – Dépenses au titre de la politique ministérielle en faveur du logement
+- Dépenses au titre de la politique ministérielle en faveur du logement
 
 La politique ministérielle en faveur du logement s’inscrit dans une démarche d’actions concrètes constituées par :
 
@@ -2293,7 +2291,7 @@ En 2020, les dépenses exécutées en matière de logement s’élèvent à 17,9
 <!-- p. 61 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
-### – Dépenses au titre de la politique ministérielle en faveur de l’enfance
+- Dépenses au titre de la politique ministérielle en faveur de l’enfance
 
 La politique ministérielle en faveur de l’enfance, au bénéfice de l’ensemble des agents du ministère, vise à maintenir le nombre de places de crèche, à participer au dispositif d’aides préfinancées pour la garde d’enfants (CESU) et à financer la prestation de l’arbre de Noël des enfants des policiers.
 
@@ -2311,7 +2309,7 @@ Les dépenses se répartissent ainsi :
 
 Le montant du budget consacré à l’enfance en 2020 s’élève au total à 5,89 M€ en AE et 8,54 M€ en CP.
 
-### – Autres dépenses d’action sociale
+### Autres dépenses d’action sociale
 
 L’aide à l’insertion des personnes handicapées, au titre de laquelle 116 actions ont été financées en 2020 contre 132 en 2019 pour un montant de 0,16 M€ en AE et 0,15 M€ en CP.
 
@@ -2621,11 +2619,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 495 095 367 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3265,9 +3259,7 @@ Par ailleurs, 30,86 M€ en AE et 30,95 M€ de CP de dépenses relatives aux 
 
 De plus, un montant de 3,08 M€ en AE et 5,88 M€ en CP a été exécuté pour les parties financement et fonctionnement des contrats d’autorisation d’occupation temporaire/location avec option d’achat (AOT/LOA).
 
-- DÉPENSES D’ACTION SOCIALE : 24,08 M€ en AE et 24,19 M€ en CP
-
-(cf ci-dessus)
+- DÉPENSES D’ACTION SOCIALE : 24,08 M€ en AE et 24,19 M€ en CP (cf ci-dessus)
 
 - SUBVENTIONS AUX ASSOCIATIONS : 0,48 M€ en AE et 0,49 M€ en CP
 
@@ -6304,11 +6296,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 564 495 730 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6977,7 +6965,7 @@ Les données fournies pour 2020 sont des estimations, considérées comme des r�
 
 Pour mémoire, les résultats définitifs seront connus en mai 2021 à l’issue de la phase de consolidation de la base de données de l’ONISR.
 
-### • sous-indicateur « Nombre annuel des tués en France métropolitaine »
+- sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2020 établis par l’ONISR font état de 2 550 personnes décédées sur les routes de France métropolitaine en 2020, soit 694 personnes de moins qu’en 2019. La mortalité routière serait ainsi en baisse par rapport à l’année 2019, avec une variation de -  21,4 %, et atteindrait le niveau le plus bas depuis 1924. Cette évolution s’explique en grande partie par les effets de l’épidémie mondiale de la Covid-19. Par rapport à 2010, la mortalité routière est inférieure de - 36,1 %, soit 1 442 vies épargnées en 2020 par rapport à 2010.
 
@@ -7004,7 +6992,7 @@ L’indicateur de mortalité rapportée à la population s’était établi en 2
 
 - 54 tués par million pour les 25-34 ans.
 
-### • sous-indicateur « Nombre annuel des tués dans les départements d'outre-mer »
+- sous-indicateur « Nombre annuel des tués dans les départements d'outre-mer »
 
 160 personnes seraient décédées sur les routes des départements d’outre-mer, un résultat estimé stable par rapport à 2019. En effet les mesures liées à la crise sanitaire ont été variables selon les départements, et globalement sur l’année, appliquées sur des périodes moins longues qu’en métropole.
 
@@ -7444,11 +7432,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 535 609 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7873,7 +7857,7 @@ Après corrections et hors AENE, le montant des dépenses de fonctionnement rele
 
 ### 1. Examen du permis de conduire : 10 794 497 € en AE et 10 296 097 € en CP
 
-### – Organisation des examens du permis de conduire : 9 425 666 € en AE et 9 009 437 € en CP
+- Organisation des examens du permis de conduire : 9 425 666 € en AE et 9 009 437 € en CP
 
 Ces dépenses couvrent :
 
@@ -7898,17 +7882,17 @@ Ces différents coûts liés à la crise sanitaire s'élèvent à 0,6 M€.
 <!-- p. 192 -->
 <!-- entete-page: 192 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### – Organisation des examens professionnels : 13 252 € en AE et 12 915 € en CP
+- Organisation des examens professionnels : 13 252 € en AE et 12 915 € en CP
 
 Ces dépenses couvrent les frais d'organisation des épreuves d'admission et d'admissibilité du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER), le principal poste étant les frais de déplacement des examinateurs. Les dernières épreuves des mentions du BEPECASER se sont déroulées en fin d’année 2020.
 
-### – Organisation des commissions médicales : 126 375 € en AE et 114 633 € en CP
+- Organisation des commissions médicales : 126 375 € en AE et 114 633 € en CP
 
 Ces crédits permettent de financer les coûts de fonctionnement liés à l’organisation des visites médicales d’aptitude à la conduite des personnes handicapées dans le cadre des commissions médicales situées dans les préfectures.
 
 Depuis septembre 2012, sont également pris en charge, sur ce poste, les honoraires des médecins de ville agréés pour contrôler l’aptitude à la conduite des personnes handicapées hors commission médicale.
 
-### – Création et rénovation de centres d'examen du permis de conduire : 1 229 204 € en AE et 1 159 112 € en CP
+- Création et rénovation de centres d'examen du permis de conduire : 1 229 204 € en AE et 1 159 112 € en CP
 
 Lors de l'élaboration du PAP, l'ensemble des crédits destinés à ces opérations sont budgétisés en titre 5 et aucun crédit en titre 3.
 
@@ -7920,7 +7904,7 @@ Par ailleurs, le programme 207 a participé au financement d’un site de l’ad
 
 ### 2. Formations : 3 219 605 € en AE et 2 927 961 € en CP
 
-### – Formation initiale des DPCSR et IPCSR : 2 332 475 € en AE et 2 051 475 € en CP
+- Formation initiale des DPCSR et IPCSR : 2 332 475 € en AE et 2 051 475 € en CP
 
 Il s’agit des dépenses relatives à la formation initiale post-concours des DPCSR et des IPCSR assurée dans le cadre de conventions signées avec l’institut national de sécurité routière et de recherches (INSERR).
 
@@ -7928,7 +7912,7 @@ En 2020, 6 DPCSR et 45 IPCSR ont suivi cette formation initiale. Le coût plus i
 
 Le coût moyen de la formation initiale pour un DPCSR est de 35 081 € et pour un IPCSR de 32 505 €. Ces coûts n’intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés ci-dessus dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation.
 
-### – Formation continue des personnels des services déconcentrés : 887 130 € en AE et 879 486 € en CP
+- Formation continue des personnels des services déconcentrés : 887 130 € en AE et 879 486 € en CP
 
 À la demande de la DSR, l’INSERR a organisé des formations destinées aux DPCSR et IPCSR déjà en poste.
 
@@ -7979,7 +7963,7 @@ Après corrections et hors AENE, le montant des dépenses d’investissement con
 
 Lors de l'élaboration du PAP, l'ensemble des crédits destinés aux opérations de fonctionnement sont budgétisés en titre 3. Néanmoins, certains de ces crédits ont servi notamment à l’achat de véhicules, ce qui relève du titre 5.
 
-### – Construction et rénovation des centres d’examen du permis de conduire : 3 893 245 € en AE et 2 439 529 € en CP
+- Construction et rénovation des centres d’examen du permis de conduire : 3 893 245 € en AE et 2 439 529 € en CP
 
 Est ici prise en compte l’intégralité des AE utilisables, à savoir les AE engagées (1 572 418 €) mais aussi les AE ayant fait l’objet d’une affectation à une tranche fonctionnelle sans être engagées (2 320 827 €).
 
@@ -7988,7 +7972,7 @@ L’exécution des crédits est conforme à la prévision en ce qui concerne les
 <!-- p. 194 -->
 <!-- entete-page: 194 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### – Animation et fonctionnement du réseau éducation routière : 110 899 € en CP
+- Animation et fonctionnement du réseau éducation routière : 110 899 € en CP
 
 Comme indiqué précédemment, les crédits destinés à maintenir et développer les applications informatiques de la délégation à la sécurité routière ont été transférés à la direction du numérique dans le cadre de la loi de finances pour 2020.
 
@@ -9403,11 +9387,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 169 167 795 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

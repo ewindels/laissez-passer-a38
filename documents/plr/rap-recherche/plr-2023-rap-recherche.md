@@ -3535,11 +3535,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 684 725 213 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8118,11 +8114,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 22 501 601 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10230,11 +10222,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 23 095 755 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -10720,9 +10708,12 @@ Les subventions versées aux opérateurs en 2023 en titre 3 pour le financement 
 
 Le détail par opérateur est le suivant :
 
-– CNRS : 101,52 M€ ; – CEA : 60,28 M€ ;
+- CNRS : 101,52 M€ ;
+- CEA : 60,28 M€ ;
 
-– IFREMER : 68,38 M€ ; – IPEV : 5,44 M€ ; – GIP RENATER : 9,90 M€.
+- IFREMER : 68,38 M€ ;
+- IPEV : 5,44 M€ ;
+- GIP RENATER : 9,90 M€.
 
 <!-- p. 274 -->
 <!-- entete-page: 274 PLR – RAP – Budget général / Budget annexe -->
@@ -10758,9 +10749,11 @@ Ces subventions (pour un total de 97 M€) ont été attribuées en 2022 et ont 
 
 En 2023, les versements réalisés sont de 38,40 M€ (et ont donc donné lieu à une consommation de CP seulement en titre 7 catégorie 72 pour 19,39 M€ et catégorie 73 pour 19,01 M€) :
 
-– CNRS-HUMA-NUM : 0,48 M€ en CP ;
+- CNRS-HUMA-NUM : 0,48 M€ en CP ;
 
-– IFREMER-FOF : 13,73 M€ en CP ; – IPEV-Dumont d’Urville : 4,80 M€ en CP ; – GENCI-Exascale : 19,39 M€ en CP.
+- IFREMER-FOF : 13,73 M€ en CP ;
+- IPEV-Dumont d’Urville : 4,80 M€ en CP ;
+- GENCI-Exascale : 19,39 M€ en CP.
 
 <!-- p. 276 -->
 <!-- entete-page: 276 PLR – RAP – Budget général / Budget annexe -->
@@ -10889,9 +10882,11 @@ L’exécution est conforme à la LFI après prise en compte de :
 
 Les subventions versées aux opérateurs en 2023 au titre des dépenses de fonctionnement s’élèvent à 1 202,36 M€ en AE et en CP :
 
-– CEA : 109,79 M€ ; – CNRS : 570,02 M€ ;
+- CEA : 109,79 M€ ;
+- CNRS : 570,02 M€ ;
 
-– GENOPOLE : 2,89 M€ ; – INSERM : 519,67 M€.
+- GENOPOLE : 2,89 M€ ;
+- INSERM : 519,67 M€.
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -10899,15 +10894,19 @@ Les subventions et contributions versées aux fondations et organisations intern
 
 Fondations :
 
-– CEPH : 1,85 M€ ; – Institut Curie : 9,13 M€ ;
+- CEPH : 1,85 M€ ;
+- Institut Curie : 9,13 M€ ;
 
-– Institut Pasteur de Paris et réseau international des instituts Pasteur : 63,34 M€ ; – Institut Pasteur de Lille : 6,01 M€.
+- Institut Pasteur de Paris et réseau international des instituts Pasteur : 63,34 M€ ;
+- Institut Pasteur de Lille : 6,01 M€.
 
 Organisations internationales et assimilées :
 
-– CEBM-OEBM : 3,91 M€ ;
+- CEBM-OEBM : 3,91 M€ ;
 
-– LEBM : 19,38 M€ ; – CIRC : 1,17 M€ ; – HFSPO : 2,04 M€.
+- LEBM : 19,38 M€ ;
+- CIRC : 1,17 M€ ;
+- HFSPO : 2,04 M€.
 
 #### ACTION 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information
 
@@ -11184,9 +11183,13 @@ L’exécution est conforme à la LFI après prise en compte de :
 
 Les subventions versées aux opérateurs en 2023 au titre des dépenses de fonctionnement s’élèvent à 436,91 M€ en AE et en CP :
 
-– CIRAD : 9,40 M€ ; – CNRS : 342,01 M€ ; – IFREMER : 5,55 M€ ;
+- CIRAD : 9,40 M€ ;
+- CNRS : 342,01 M€ ;
+- IFREMER : 5,55 M€ ;
 
-– INRAE : 50,54 M€ ; – IRD : 19,81 M€ ; – INED : 9,60 M€.
+- INRAE : 50,54 M€ ;
+- IRD : 19,81 M€ ;
+- INED : 9,60 M€.
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -15897,11 +15900,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -17628,11 +17627,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 141 689 162 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -19744,11 +19739,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 107 863 191 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -21107,11 +21098,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -22237,11 +22224,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

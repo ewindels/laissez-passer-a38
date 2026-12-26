@@ -1415,9 +1415,7 @@ L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint
 
 5 maisons en 2011, contre 45 en 2010. Les opérateurs de l'État ont quant à eux acquis 26 biens, d’une valeur totale de 55,2 millions d’euros et contracté 10 baux privés, pour un montant annuel global de loyers de 10,73 millions d’euros. Le recensement des acquisitions et des prises à bail s’inscrit dans la stratégie de l'État pour améliorer la connaissance et la gestion de son patrimoine immobilier. L'État a engagé une action de professionnalisation de la gestion de ses baux privés articulée autour de trois axes :
 
-- le premier axe consiste, dans le cadre de la mise en œuvre des schémas pluriannuels de stratégie immobilière
-
-(SPSI) à abandonner prioritairement les sites pris en location. Ainsi sur la région Île-de-France, sur la période 2009-2011, les abandons de baux d’un montant supérieur à 500 000 € annuels HT HC ou réductions de surfaces ont permis une économie annuelle de 42 M€ ;
+- le premier axe consiste, dans le cadre de la mise en œuvre des schémas pluriannuels de stratégie immobilière (SPSI) à abandonner prioritairement les sites pris en location. Ainsi sur la région Île-de-France, sur la période 2009-2011, les abandons de baux d’un montant supérieur à 500 000 € annuels HT HC ou réductions de surfaces ont permis une économie annuelle de 42 M€ ;
 
 - le deuxième axe a consisté en une opération de renégociation de ses baux privés conclus par l'État en Île-de-
 

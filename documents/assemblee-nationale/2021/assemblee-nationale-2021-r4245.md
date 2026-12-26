@@ -37,8 +37,6 @@ PAR MMES AURORE BERGÉ ET SOPHIE METTE,
 
 Députées.
 
-——
-
 TOME I AVANT-PROPOS, SYNTHÈSE, COMMENTAIRES D’ARTICLES ET ANNEXES
 
 Voir les numéros : Sénat : 523, 557, 558 rect. et T.A. 111 (2020-2021). Assemblée nationale :  4187.
@@ -165,7 +163,7 @@ Voir les numéros : Sénat : 523, 557, 558 rect. et T.A. 111 (2020-2021). Assemb
 
 <!-- p. 9 -->
 
-—  9  —
+- 9 —
 
 # AVANT-PROPOS
 
@@ -183,9 +181,9 @@ Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 201
 
 <!-- p. 10 -->
 
-—  10  —
+- 10 —
 
-● Mieux protéger la création contre les nouvelles formes de piratage, telle est la première ambition de ce projet de loi. Un temps hégémonique, le téléchargement en pair-à-pair a en effet été complété par de nouveaux outils, notamment le streaming illégal et le téléchargement direct.
+- Mieux protéger la création contre les nouvelles formes de piratage, telle est la première ambition de ce projet de loi. Un temps hégémonique, le téléchargement en pair-à-pair a en effet été complété par de nouveaux outils, notamment le streaming illégal et le téléchargement direct.
 
 Peu détectable, la consommation de streaming illégal est difficile si ce n’est impossible à réprimer ; long à mettre en œuvre et d’effet éphémère du fait du contournement des décisions, le blocage des sites concernés ne suffit pas à endiguer le problème. En 2020, la Hadopi dénombrait douze millions d’internautes piratant chaque mois, pour un manque à gagner évalué à plus d’un milliard d’euros (1).
 
@@ -195,7 +193,7 @@ La nouvelle Autorité est également dotée d’un nouveau pouvoir de recensemen
 
 Fort de ces nouveaux dispositifs, le présent projet de loi donne ainsi à l’autorité judiciaire et à l’ARCOM tous les outils pour protéger efficacement les droits de propriété intellectuelle sur internet.
 
-● Mieux protéger la création, c’est aussi doter la France d’un régulateur plus puissant à même de la défendre. En effet, la Hadopi a très vite été contrainte, peu après sa création, d’abandonner ses ambitions initiales pour se limiter à la mise en œuvre de la procédure de réponse graduée qui, si elle est relativement efficace à l’encontre de ceux qui en sont l’objet, ne concerne que l’une des facettes du piratage.
+- Mieux protéger la création, c’est aussi doter la France d’un régulateur plus puissant à même de la défendre. En effet, la Hadopi a très vite été contrainte, peu après sa création, d’abandonner ses ambitions initiales pour se limiter à la mise en œuvre de la procédure de réponse graduée qui, si elle est relativement efficace à l’encontre de ceux qui en sont l’objet, ne concerne que l’une des facettes du piratage.
 
 Les minces pouvoirs qui ont été confiés par les gouvernements précédents à cette autorité ne lui ont pas permis d’acquérir une crédibilité suffisante pour dissuader de façon pérenne les nombreux contrevenants à la loi. Aussi la fusion avec le Conseil supérieur de l’audiovisuel apparaît-elle aujourd’hui indispensable pour donner un nouveau souffle à la lutte contre le piratage. Cette évolution est d’ailleurs issue des travaux de la mission d’information de la rapporteure sur une nouvelle
 
@@ -203,9 +201,7 @@ Les minces pouvoirs qui ont été confiés par les gouvernements précédents à
 
 <!-- p. 11 -->
 
-—  11  —
-
-régulation de la communication audiovisuelle à l’ère numérique présidée par notre collègue Pierre-Yves Bournazel (1).
+- 11 — régulation de la communication audiovisuelle à l’ère numérique présidée par notre collègue Pierre-Yves Bournazel (1).
 
 # La nouvelle autorité de régulation, chargée de mettre en œuvre une liberté publique de première importance, voit sa composition adaptée à l’adjonction de nouvelles missions.
 
@@ -225,7 +221,7 @@ Une coopération plus efficace doit également s’instaurer entre le nouveau r�
 
 <!-- p. 12 -->
 
-—  12  —
+- 12 —
 
 Le présent projet de loi tire également les conséquences de l’accroissement récent des pouvoirs du CSA, notamment à l’égard des opérateurs de plateforme en ligne. En effet, ce dernier se voit confier, depuis plusieurs années, des compétences nouvelles dans le domaine numérique.
 
@@ -243,15 +239,13 @@ Parlement européen et du Conseil du 14 novembre 2018 modifiant la directive 201
 
 <!-- p. 13 -->
 
-—  13  —
+- 13 — sur les services numériques (1) de la Commission européenne devrait également conduire à accroître, dans un futur proche, les compétences du régulateur dans ce domaine.
 
-sur les services numériques (1) de la Commission européenne devrait également conduire à accroître, dans un futur proche, les compétences du régulateur dans ce domaine.
-
-● Il appartiendra au législateur de tirer toutes les conséquences, au plan budgétaire, de la fusion des deux autorités comme de l’accroissement récent et à venir des missions du régulateur audiovisuel et numérique lors de l’examen du prochain projet de loi de finances. En effet, le budget du CSA n’a pas augmenté au cours des dernières années, alors même que ses missions ont crû dans des proportions importantes sur la même période. Pire, alors que le conseil était doté de 39,2 millions d’euros en 2010, sa dotation n’était plus que de 37,5 millions d’euros en 2020.
+- Il appartiendra au législateur de tirer toutes les conséquences, au plan budgétaire, de la fusion des deux autorités comme de l’accroissement récent et à venir des missions du régulateur audiovisuel et numérique lors de l’examen du prochain projet de loi de finances. En effet, le budget du CSA n’a pas augmenté au cours des dernières années, alors même que ses missions ont crû dans des proportions importantes sur la même période. Pire, alors que le conseil était doté de 39,2 millions d’euros en 2010, sa dotation n’était plus que de 37,5 millions d’euros en 2020.
 
 Si, jusqu’à présent, l’accroissement de ses missions a pu être absorbé, au plan financier, par des économies réalisées sur ses charges de gestion, les nouvelles missions qui lui sont confiées par le présent projet de loi dans le domaine du piratage comme celles qui lui seront attribuées dans un futur proche ne semblent pas pouvoir l’être. Aussi les rapporteures estiment-elles indispensable, dans le cadre du prochain projet de loi de finances, de doter l’ARCOM de façon cohérente avec ces différentes évolutions législatives.
 
-● Protéger les œuvres signifie enfin, pour les œuvres immatérielles que sont les films et les séries, de permettre au public d’y accéder. Or cet accès peut être compromis par les acquisitions et transferts de propriété à l’étranger, dont les catalogues audiovisuels et les sociétés de production font de plus en plus l’objet à mesure que s’intensifie le mouvement de concentration des acteurs à l’échelle mondiale. La récente acquisition de Metro Goldwyn Mayer par Amazon, et le passage dans son escarcelle d’un catalogue de 4 000 films et 17 000 épisodes de séries, en est une nouvelle illustration.
+- Protéger les œuvres signifie enfin, pour les œuvres immatérielles que sont les films et les séries, de permettre au public d’y accéder. Or cet accès peut être compromis par les acquisitions et transferts de propriété à l’étranger, dont les catalogues audiovisuels et les sociétés de production font de plus en plus l’objet à mesure que s’intensifie le mouvement de concentration des acteurs à l’échelle mondiale. La récente acquisition de Metro Goldwyn Mayer par Amazon, et le passage dans son escarcelle d’un catalogue de 4 000 films et 17 000 épisodes de séries, en est une nouvelle illustration.
 
 Il appartient dès lors au législateur de préserver les œuvres audiovisuelles et cinématographiques qui font partie du patrimoine culturel français, et ce d’autant plus que l’immense majorité d’entre elles a été financée par des dotations publiques.
 
@@ -263,7 +257,7 @@ Le projet initialement conçu par le Gouvernement prévoyait une procédure d’
 
 <!-- p. 14 -->
 
-—  14  —
+- 14 —
 
 Tout en prenant acte des difficultés d’ordre juridique que présentait le premier projet, les rapporteures espèrent que la reconnaissance récente par le Conseil de l’Union européenne de la « nécessité de protéger nos actifs culturels stratégiques » ouvrira la voie à de nouvelles réflexions sur la réglementation européenne en la matière, à même de garantir l’accès du public européen à la richesse de son patrimoine audiovisuel (1).
 
@@ -277,7 +271,7 @@ Répartition des articles du projet de loi :
 
 <!-- p. 15 -->
 
-—  15  —
+- 15 —
 
 # SYNTHÈSE
 
@@ -303,7 +297,7 @@ L’article 9 lui confie des pouvoirs d’enquête plus étendus, notamment dans
 
 <!-- p. 16 -->
 
-—  16  —
+- 16 —
 
 Les articles 12 à 16 du présent projet de loi renforcent les pouvoirs de sanction du nouveau régulateur.
 
@@ -329,7 +323,7 @@ L’article 17 crée un nouveau mécanisme de protection des catalogues cinémat
 
 <!-- p. 17 -->
 
-—  17  —
+- 17 —
 
 II.  PRINCIPAUX APPORTS DU SÉNAT
 
@@ -351,7 +345,7 @@ Faisant suite au contentieux opposant Google et les entreprises de presse au suj
 
 <!-- p. 18 -->
 
-—  18  —
+- 18 —
 
 \3.  Préserver le pouvoir de nomination des membres de l’ARCOM par le Parlement (article 5)
 
@@ -377,7 +371,7 @@ Le Sénat a également introduit plusieurs articles additionnels permettant la m
 
 <!-- p. 19 -->
 
-—  19  —
+- 19 —
 
 \5.  Assouplir le régime d’autorisation des chaînes hertziennes (articles 10 ter, 13 bis, 13 ter)
 
@@ -403,7 +397,7 @@ Le Sénat a également adopté un article 17 quater qui donne la possibilité au
 
 <!-- p. 20 -->
 
-—  20  —
+- 20 —
 
 \8.  Conférer plus de droits aux éditeurs dans leurs rapports avec les distributeurs et les producteurs (article 8 bis, 17 ter)
 
@@ -431,7 +425,7 @@ Enfin, l’article 7 bis vise à donner le statut de service référent en mati�
 
 <!-- p. 21 -->
 
-—  21  —
+- 21 —
 
 III.  PRINCIPAUX APPORTS DE LA COMMISSION
 
@@ -459,7 +453,7 @@ La dimension ultramarine de ses missions est également clarifiée sur deux poin
 
 <!-- p. 22 -->
 
-—  22  —
+- 22 —
 
 \5.  Modifier le champ de la modernisation de la TNT (articles 9 quater, 10 bis A et 10 sexies A)
 
@@ -483,7 +477,7 @@ Dans le même objectif, elle a supprimé les articles 7 bis et 9 bis dont la mis
 
 <!-- p. 23 -->
 
-—  23  —
+- 23 —
 
 \7.  Supprimer les dispositions introduites par le Sénat relatives aux autorisations (articles 10 ter et 13 ter)
 
@@ -509,7 +503,7 @@ La commission a supprimé l’article 18 bis relatif à la mention des auteurs a
 
 <!-- p. 24 -->
 
-—  24  —
+- 24 —
 
 \12.  Simplifier les conditions d’entrée en vigueur de la loi (articles 19, 19 bis, et 20)
 
@@ -577,9 +571,7 @@ Il y a pourtant des évolutions récentes notables. En premier lieu, le nombre a
 
 - un report sur les plateformes de SVOD (services de vidéo à la demande) : l’accès rapide, sûr et économique à des contenus culturels équivalents à ceux qui sont recherchés par les pirates a eu un effet comparable à celui du développement de l’offre légale encouragée par l’ARCOM. Les plateformes de streaming musical ont ainsi bénéficié d’un fort effet de report des internautes vers l’offre légale ;
 
-- une plus grande prise de conscience des risques : ainsi que l’association de lutte contre la piraterie audiovisuelle (ALPA) l’a souligné lors de son audition, la chute de la consommation de produits illicites en ligne tient à la fermeture des sites les plus facilement accessibles, grâce à une action juridique résolue. Ainsi, 83 % des consommateurs de contenus illicites ont changé leurs pratiques en raison
-
-(1) CNC, « Les principaux chiffres du cinéma en 2018 », 6 mai 2019.
+- une plus grande prise de conscience des risques : ainsi que l’association de lutte contre la piraterie audiovisuelle (ALPA) l’a souligné lors de son audition, la chute de la consommation de produits illicites en ligne tient à la fermeture des sites les plus facilement accessibles, grâce à une action juridique résolue. Ainsi, 83 % des consommateurs de contenus illicites ont changé leurs pratiques en raison (1) CNC, « Les principaux chiffres du cinéma en 2018 », 6 mai 2019.
 
 <!-- p. 27 -->
 <!-- entete-page: — 27 — -->
@@ -1090,7 +1082,7 @@ Le présent article vise à garantir que les contenus des entreprises de communi
 
 I.  LE DROIT EXISTANT
 
-● Reconnaissant un droit voisin du droit d’auteur aux entreprises de communication audiovisuelle, l’article L. 216-1 du code de la propriété intellectuelle soumet la reprise de leurs programmes à leur autorisation expresse pour chacun des usages suivants :
+- Reconnaissant un droit voisin du droit d’auteur aux entreprises de communication audiovisuelle, l’article L. 216-1 du code de la propriété intellectuelle soumet la reprise de leurs programmes à leur autorisation expresse pour chacun des usages suivants :
 
 - reproduction ;
 
@@ -1102,7 +1094,7 @@ I.  LE DROIT EXISTANT
 
 Le champ de ce droit d’exclusivité a été interprété de façon extensive par le juge judiciaire pour les programmes télédiffusés. Dans une affaire de 2016, la Cour d’appel de Paris a ainsi jugé que la reprise par la plateforme Playmédia des programmes de France Télévisions sans son accord par l’intermédiaire de liens profonds redirigeant sur son site Pluzz, portaient atteinte au droit voisin reconnu à l’article L. 216-1, quand bien même il n’y avait pas captation et retransmission du signal hertzien (1).
 
-● Une faille demeure néanmoins s’agissant de la radiodiffusion, qui n’est pas visée par l’article L. 216-1 dans sa version actuelle. Il apparaît pourtant que certaines plateformes rediffusent en ligne et monétisent via la publicité des contenus radiophoniques sans avoir préalablement recueilli l’accord de leurs éditeurs.
+- Une faille demeure néanmoins s’agissant de la radiodiffusion, qui n’est pas visée par l’article L. 216-1 dans sa version actuelle. Il apparaît pourtant que certaines plateformes rediffusent en ligne et monétisent via la publicité des contenus radiophoniques sans avoir préalablement recueilli l’accord de leurs éditeurs.
 
 Ce phénomène est d’autant plus préoccupant que l’écoute des podcasts connaît un succès croissant, amené à s’amplifier lors des prochaines décennies. Selon une étude de Médiamétrie de mai 2019, 22,8 % des internautes consomment un podcast au moins une fois par mois, dont 72 % sont âgés de moins de 34 ans.
 
@@ -1111,7 +1103,7 @@ Ce phénomène est d’autant plus préoccupant que l’écoute des podcasts con
 <!-- p. 50 -->
 <!-- entete-page: — 50 — -->
 
-● De plus, la rédaction actuelle de l’article L. 216-1 ne protège pas explicitement les entreprises audiovisuelles contre la mise en ligne de leurs contenus par des plateformes gratuites tirant leurs ressources de la publicité, comme en témoigne le long contentieux susmentionné entre les sociétés France Télévisions et Playmédia. L’article ne prévoit en effet d’autorisation expresse qu’en cas de « vente, louage ou échange » ou de communication en échange du paiement d’un droit d’entrée, ce que ne recouvre pas nécessairement la mise à disposition des programmes au public sur internet.
+- De plus, la rédaction actuelle de l’article L. 216-1 ne protège pas explicitement les entreprises audiovisuelles contre la mise en ligne de leurs contenus par des plateformes gratuites tirant leurs ressources de la publicité, comme en témoigne le long contentieux susmentionné entre les sociétés France Télévisions et Playmédia. L’article ne prévoit en effet d’autorisation expresse qu’en cas de « vente, louage ou échange » ou de communication en échange du paiement d’un droit d’entrée, ce que ne recouvre pas nécessairement la mise à disposition des programmes au public sur internet.
 
 II.  LES DISPOSITIONS DU PROJET DE LOI
 
@@ -1183,7 +1175,7 @@ Le Gouvernement a déposé un amendement de suppression de cet article en séanc
 
 - une possible atteinte à la liberté contractuelle du fait de l’obligation pour les plateformes concernées de conclure un accord ;
 
-# – un risque d’entrave à la procédure en cours devant l’Autorité de la concurrence.
+- un risque d’entrave à la procédure en cours devant l’Autorité de la concurrence.
 
 (1) https://www.lesechos.fr/tech-medias/medias/droits-voisins-lalliance-de-la-presse-trouve-un-accord-avec- google-1283193 (2) Rapport de M. Patrick Mignola, rapporteur au nom de la commission des affaires culturelles et de l’éducation de l’Assemblée nationale – https://www.assemblee-nationale.fr/dyn/15/rapports/cion-cedu/l15b1912_rapport-fond;Rapport de M. David Assouline, rapporteur au nom de la commission de la culture, de l’éducation et de la communication du Sénat – http://www.senat.fr/rap/l18-243/l18-243.html
 
@@ -1290,7 +1282,7 @@ Le présent article reprend en grande partie les dispositions de l’article 23 
 
 Il crée une nouvelle section 3 intégrée au chapitre III du titre III du livre III du code du sport, intitulée : « Lutte contre la retransmission illicite des manifestations et compétitions sportives » et comprenant deux articles.
 
-● Le nouvel article L. 333-10 du code du sport prévoit, dans son I, les modalités de saisine du président du tribunal judiciaire à raison de la diffusion illicite de contenus sportifs protégés.
+- Le nouvel article L. 333-10 du code du sport prévoit, dans son I, les modalités de saisine du président du tribunal judiciaire à raison de la diffusion illicite de contenus sportifs protégés.
 
 La caractérisation de l’infraction (alinéa 4) est issue du constat d’atteintes graves et répétées, par un service de communication au public en ligne au :
 
@@ -1349,7 +1341,7 @@ L’action répressive instaurée par le présent article est complétée par de
 
 - estimer la répartition du coût des mesures en question.
 
-● L’article L. 333-11 du code du sport associe l’ARCOM à la lutte contre les atteintes aux droits de diffusion, en lui permettant d’enquêter puis de transmettre les informations utiles aux titulaires de droits.
+- L’article L. 333-11 du code du sport associe l’ARCOM à la lutte contre les atteintes aux droits de diffusion, en lui permettant d’enquêter puis de transmettre les informations utiles aux titulaires de droits.
 
 Il dote les agents habilités et assermentés de l’ARCOM du pouvoir de constater les faits susceptibles de constituer des atteintes aux droits de diffusion (alinéa 14). Dans ce cadre, et sous réserve de ne pas inciter à la commission d’infractions, les agents concernés sont exonérés de responsabilité pénale pour les actes suivants (alinéas 16 à 20) :
 
@@ -1562,11 +1554,11 @@ Le projet de loi complète l’article 18 de la loi du 30 septembre 1986 précit
 <!-- p. 69 -->
 <!-- entete-page: — 69 — -->
 
-● Une mission d’encouragement au développement de l’offre légale et d’observation de l’utilisation licite et illicite des œuvres culturelles sur internet, ainsi que, nouveauté du projet de loi, des manifestations sportives faisant l’objet d’une diffusion audiovisuelle ;
+- Une mission d’encouragement au développement de l’offre légale et d’observation de l’utilisation licite et illicite des œuvres culturelles sur internet, ainsi que, nouveauté du projet de loi, des manifestations sportives faisant l’objet d’une diffusion audiovisuelle ;
 
-● Une mission de protection de ces œuvres et objets à l’égard des atteintes à ces droits commises sur les réseaux de communications électroniques utilisés pour la fourniture de services de communication au public en ligne ;
+- Une mission de protection de ces œuvres et objets à l’égard des atteintes à ces droits commises sur les réseaux de communications électroniques utilisés pour la fourniture de services de communication au public en ligne ;
 
-● Une mission de régulation et de veille dans le domaine des mesures techniques de protection et d’identification des œuvres et des objets protégés par un droit d’auteur ou par un droit voisin.
+- Une mission de régulation et de veille dans le domaine des mesures techniques de protection et d’identification des œuvres et des objets protégés par un droit d’auteur ou par un droit voisin.
 
 - Un compte rendu du développement de l’offre légale sur les réseaux de communication électronique, tel que mentionné à l’article L. 331-17 du même code (alinéa 3), article dont le contenu actuel sera remplacé par celui de l’actuel article L. 331-23 du même code, tel que modifié par les alinéas 36 à 40 de l’article 1er du projet de loi ;
 
@@ -1703,7 +1695,7 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 
 \1.  L’extension du pouvoir d’information de l’ARCOM
 
-● L’article 19 de la loi du 30 septembre 1986 précitée permet aujourd’hui au CSA de demander des informations :
+- L’article 19 de la loi du 30 septembre 1986 précitée permet aujourd’hui au CSA de demander des informations :
 
 - à d’autres autorités administratives, pour l’élaboration de ses avis et décisions ;
 
@@ -1713,7 +1705,7 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 
 - auprès de toute personne détenant une part égale ou supérieure à 10 % du capital ou des droits de vote en assemblée générale d’un éditeur ou distributeur de chaîne de télévision ou de radio diffusant des programmes d’information politique et générale, uniquement en ce qui concerne les marchés publics et délégations de service public pour l’attribution desquels cette personne ou une société qu’elle contrôle ont récemment présenté une offre.
 
-● Le 1° du présent article étend le pouvoir d’information de l’ARCOM auprès des autorités administratives aux informations nécessaires à la réalisation de ses études (alinéa 2).
+- Le 1° du présent article étend le pouvoir d’information de l’ARCOM auprès des autorités administratives aux informations nécessaires à la réalisation de ses études (alinéa 2).
 
 <!-- p. 75 -->
 <!-- entete-page: — 75 — -->
@@ -1948,9 +1940,7 @@ La rapporteure ne peut qu’être favorable à cette mesure qui favorise la tran
 
 Tirant les conséquences d’une recommandation formulée par le CSA dans son avis sur le projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique, la rapporteure propose, comme l’avait souhaité notre commission lors de l’examen dudit projet de loi sur la réforme de l’audiovisuel en 2020, de permettre à la future ARCOM d’autoriser les éditeurs à diffuser alternativement en HD et en ultra-HD, compte-tenu du fait que les programmes en ultra-HD sont encore rares.
 
-- Afin de favoriser l’amélioration technique des contenus actuellement diffusés et de soutenir la modernisation progressive de la TNT, le 2° du présent article insère un article 30-1-1 à la loi du 30 septembre 1986 précitée qui tend à
-
-(1) Disposition, introduite par la loi n° 2007-309 du 5 mars 2007 relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur puis modifiée par la loi n° 2013-1028 du 15 novembre 2013 relative à l’indépendance de l’audiovisuel public.
+- Afin de favoriser l’amélioration technique des contenus actuellement diffusés et de soutenir la modernisation progressive de la TNT, le 2° du présent article insère un article 30-1-1 à la loi du 30 septembre 1986 précitée qui tend à (1) Disposition, introduite par la loi n° 2007-309 du 5 mars 2007 relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur puis modifiée par la loi n° 2013-1028 du 15 novembre 2013 relative à l’indépendance de l’audiovisuel public.
 
 <!-- p. 84 -->
 <!-- entete-page: — 84 — -->
@@ -2643,9 +2633,9 @@ I.  LES DISPOSITIONS DU PROJET DE LOI
 
 Le présent article modifie l’article 42-7 de la loi du 30 septembre 1986 précitée qui fixe les conditions dans lesquelles le CSA peut prononcer des sanctions. Afin de respecter la jurisprudence constitutionnelle relative à la séparation des fonctions de poursuite et de jugement lors du prononcé de sanctions administratives, l’engagement des poursuites et l’instruction préalable sont aujourd’hui confiés à un rapporteur indépendant nommé par le vice-président du Conseil d’État parmi les magistrats administratifs, pour une durée de quatre ans.
 
-● Le 1° du présent article permet au rapporteur du Conseil d’État d’être assisté d’un ou plusieurs adjoints nommés dans les mêmes conditions (alinéa 2), évolution indispensable pour répondre à l’accroissement des compétences du régulateur et réduire les délais d’instruction.
+- Le 1° du présent article permet au rapporteur du Conseil d’État d’être assisté d’un ou plusieurs adjoints nommés dans les mêmes conditions (alinéa 2), évolution indispensable pour répondre à l’accroissement des compétences du régulateur et réduire les délais d’instruction.
 
-● Le 2° du présent article pose le principe d’une caducité des mises en demeure prononcées par l’ARCOM (alinéa 3).
+- Le 2° du présent article pose le principe d’une caducité des mises en demeure prononcées par l’ARCOM (alinéa 3).
 
 En effet, en l’état actuel, les mises en demeure, préalables nécessaires à toute sanction – à l’exception du retrait d’autorisation prévu à l’article 42-3 –, ne connaissent pas de limite temporelle et peuvent dès lors servir de fondement à une sanction – voire plusieurs – des années après leur prononcé, sous réserve qu’il s’agisse d’un manquement identique.
 
@@ -2656,11 +2646,11 @@ En conséquence, dès l’entrée en vigueur de la loi, toutes les mises en deme
 <!-- p. 113 -->
 <!-- entete-page: — 113 — -->
 
-● Les 3° à 7° du présent article assurent une coordination nécessaire avec l’article 12 du présent projet de loi, en tirant les conséquences, tout au long de la procédure, de l’existence de la formation restreinte de quatre membres du collège de l’ARCOM prévue pour le prononcé d’une sanction à l’encontre d’un éditeur qui n’aurait pas respecté son obligation de contribution au développement de la production (cf. supra).
+- Les 3° à 7° du présent article assurent une coordination nécessaire avec l’article 12 du présent projet de loi, en tirant les conséquences, tout au long de la procédure, de l’existence de la formation restreinte de quatre membres du collège de l’ARCOM prévue pour le prononcé d’une sanction à l’encontre d’un éditeur qui n’aurait pas respecté son obligation de contribution au développement de la production (cf. supra).
 
 Ainsi, dans ce cas particulier, c’est à cette formation restreinte que le rapporteur communiquera son rapport (alinéa 4), exposera son opinion sur les faits dont il a connaissance (alinéa 5) et proposera le cas échéant la sanction à adopter (alinéa 6). C’est aussi par cette formation que la personne mise en cause sera entendue avant le prononcé de la sanction (alinéa 7), qu’il appartiendra à cette même formation de motiver et de notifier à l’intéressé (alinéa 8).
 
-● Le 8° du présent article assure la coordination rendue nécessaire par le deuxième alinéa de l’article 12 du présent projet de loi relatif à la publication des sanctions (cf. supra), ces dispositions étant déplacées à l’article 42-1 de la loi du 30 septembre 1986 précitée.
+- Le 8° du présent article assure la coordination rendue nécessaire par le deuxième alinéa de l’article 12 du présent projet de loi relatif à la publication des sanctions (cf. supra), ces dispositions étant déplacées à l’article 42-1 de la loi du 30 septembre 1986 précitée.
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -2778,7 +2768,7 @@ Ce recueil n’ayant jamais vu le jour, la loi du 7 juillet 2016 relative à la 
 
 - la conservation des éléments ayant servi à la réalisation du film ;
 
-# – la recherche d’une exploitation pour chaque œuvre ;
+- la recherche d’une exploitation pour chaque œuvre ;
 
 - l’information régulière de l’auteur ou de ses ayants droits au sujet des recettes de chaque mode d’exploitation et, sur demande de l’auteur, sur les efforts engagés pour assurer l’exploitation de ses œuvres.
 
@@ -3305,38 +3295,32 @@ La rapporteure est favorable à l’adoption du présent article.
 
 (par ordre chronologique)
 
-# ➢ Hadopi – Mme Monique Zerbib, présidente par intérim, Mme Pauline Blassel,
+- Hadopi – Mme Monique Zerbib, présidente par intérim, Mme Pauline Blassel, secrétaire générale, et M. Nicolas Faucouit, responsable des relations institutionnelles
 
-secrétaire générale, et M. Nicolas Faucouit, responsable des relations institutionnelles
+- Conseil supérieur de l’audiovisuel (CSA) – M. Roch-Olivier Maistre, président, M. Guillaume Blanchot, directeur général, et M. Yannick Faure, directeur de cabinet
 
-# ➢ Conseil supérieur de l’audiovisuel (CSA) – M. Roch-Olivier Maistre,
-
-président, M. Guillaume Blanchot, directeur général, et M. Yannick Faure, directeur de cabinet
-
-➢ Audition commune :
+- Audition commune :
 
 - Fédération nationale des cinémas français (FNCF) (*) – M. Marc-Olivier Sebbag, délégué général, et M. Erwan Escoubet, directeur des affaires réglementaires et institutionnelles
 
 - Association française des cinémas d’art et d’essai (AFCAE) – M. Renaud Laville, délégué général
 
-# ➢ Syndicat des catalogues de films de patrimoine (SCFP) – Mme Sabrina
+- Syndicat des catalogues de films de patrimoine (SCFP) – Mme Sabrina
 
 Joutard, présidente, et M. Jérôme Soulet, vice-président
 
-# ➢ Centre national du cinéma et de l’image animée (CNC) – M. Olivier Henrard,
+- Centre national du cinéma et de l’image animée (CNC) – M. Olivier Henrard, directeur général délégué
 
-directeur général délégué
+- Société des auteurs et compositeurs dramatiques (SACD) – M. Pascal Rogard, directeur général, et M. Guillaume Prieur, directeur des affaires institutionnelles et européennes
 
-➢ Société des auteurs et compositeurs dramatiques (SACD) – M. Pascal Rogard, directeur général, et M. Guillaume Prieur, directeur des affaires institutionnelles et européennes
-
-➢ Canal+ (*) – M. Maxime Saada, président du directoire, M. Christophe
+- Canal+ (*) – M. Maxime Saada, président du directoire, M. Christophe
 
 Witchitz, directeur des affaires publiques du groupe, M. Bruno Rodrigues, directeur de cabinet du président du directoire, et Mme Amélie Meynard, responsable des affaires publiques
 
 <!-- p. 140 -->
 <!-- entete-page: — 140 — -->
 
-➢ Audition commune :
+- Audition commune :
 
 - Netflix (*) – Mme Marie-Laure Daridan, directrice des relations institutionnelles
 
@@ -3344,66 +3328,56 @@ Witchitz, directeur des affaires publiques du groupe, M. Bruno Rodrigues, direct
 
 - Disney (*) – M. Thomas Limouzin-Lamothe, juriste-expert en charge des questions de contrefaçon
 
-# ➢ Association « Les locales TV » – M. Dominique Renauld, coprésident, et Mme Mylène Ramm, permanente
+- Association « Les locales TV » – M. Dominique Renauld, coprésident, et Mme Mylène Ramm, permanente
 
-➢ Table ronde :
+- Table ronde :
 
 - Bureau de la radio (*) – M. Régis Ravanas, président du Bureau de la Radio et président des radios du groupe M6, Mme Maryam Salehi, membre du Bureau de la Radio et directrice déléguée à la direction générale du groupe NRJ, et Mme Anne Fauconnier, déléguée générale du Bureau de la Radio
 
 - Syndicat des radios indépendantes (SIRTI) (*) – M. Alain Liberty, président, M. Kevin Moignoux, secrétaire général, et Mme Léa Boccara, responsable des affaires juridiques et des relations institutionnelles
 
-# ➢ Autorité de régulation des communications électroniques, des postes et de la
+- Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) – Mme Cécile Dubarry, directrice générale, et M. Loïc Duflot, directeur Internet et utilisateurs
 
-distribution de la presse (ARCEP) – Mme Cécile Dubarry, directrice générale, et M. Loïc Duflot, directeur Internet et utilisateurs
-
-➢ Audition commune :
+- Audition commune :
 
 - Fédération française des télécoms (*) – M. Olivier Riffard, directeur des affaires publiques de la FFT, Mme Alexandra Laffitte, responsable des contenus et usages de la FFT, Mme Anne Derouin, responsable juridique chez Orange, M. Thibaut Chaix, chargé d’affaires publiques chez Bouygues Telecom, et M. Frédéric Dejonkheere, responsable des affaires réglementaires chez Altice SFR
 
 - Groupe Iliad (*) – Mme Ombeline Bartin, directrice des affaires publiques
 
-# ➢ Société civile des auteurs multimédias (SCAM) (*) – M. Hervé Rony, directeur
+- Société civile des auteurs multimédias (SCAM) (*) – M. Hervé Rony, directeur général, et M. Vianney Baudeu, chargé des affaires institutionnelles et européennes
 
-général, et M. Vianney Baudeu, chargé des affaires institutionnelles et européennes
-
-➢ Altice (*) – M. Alain Weill, président, et M. Arthur Dreyfuss, directeur général
-
-d’Altice Médias France et secrétaire général d’Altice France, et Mme Joanna Chansel, directrice conseil chez Affaires Publiques Consultants
+- Altice (*) – M. Alain Weill, président, et M. Arthur Dreyfuss, directeur général d’Altice Médias France et secrétaire général d’Altice France, et Mme Joanna Chansel, directrice conseil chez Affaires Publiques Consultants
 
 <!-- p. 141 -->
 <!-- entete-page: — 141 — -->
 
-➢ Groupe M6 – M. Nicolas de Tavernost, président du directoire, Mme Karine
+- Groupe M6 – M. Nicolas de Tavernost, président du directoire, Mme Karine
 
 Blouët, secrétaire générale, Mme Marie Grau-Chevallereau, directrice des études réglementaires, Mme Cécile Durand Girard, directrice des relations institutionnelles et affaires réglementaires, et Mme Julie B’Tit, chargée de mission au secrétariat général
 
-➢ TF1 – M. Gilles Pélisson, président-directeur général, et M. Didier Casas,
+- TF1 – M. Gilles Pélisson, président-directeur général, et M. Didier Casas, secrétaire général du groupe TF1
 
-secrétaire général du groupe TF1
+- Google (*) – M. Thibault Guiroy et Mme Floriane Fay, responsables des relations institutionnelles
 
-➢ Google (*) – M. Thibault Guiroy et Mme Floriane Fay, responsables des
-
-relations institutionnelles
-
-➢ Table ronde « presse » :
+- Table ronde « presse » :
 
 - Association de la presse d’information politique et générale (AIPG) – M. Pierre Louette, président et M. Pierre Petillault, directeur général
 
 - Syndicat des éditeurs de la presse magazine (SEPM) (*) – M. Alain Augé, président, et Mme Julie Lorimy, directrice générale
 
-# – Fédération nationale de la presse d’information spécialisée (FNPS) (*) – M. Laurent Bérard-Quelin, président, M. Boris Bizic, directeur juridique, et Mme Catherine Chagniot, directrice générale
+- Fédération nationale de la presse d’information spécialisée (FNPS) (*) – M. Laurent Bérard-Quelin, président, M. Boris Bizic, directeur juridique, et Mme Catherine Chagniot, directrice générale
 
-# – Groupe Sud-Ouest – M. Patrick Venries, directeur général
+# Groupe Sud-Ouest – M. Patrick Venries, directeur général
 
-# – Fédération française des agences de presse (*) – M. Christian Gerin, président, et Mme Florence Braka, déléguée générale
+- Fédération française des agences de presse (*) – M. Christian Gerin, président, et Mme Florence Braka, déléguée générale
 
-➢ Facebook (*) – M. Anton Maria Battesti, responsable des affaires publiques,
+- Facebook (*) – M. Anton Maria Battesti, responsable des affaires publiques,
 
 M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch, responsable des partenariats avec les médias d’actualités
 
-➢ Table ronde « piratage » :
+- Table ronde « piratage » :
 
-# – Association de lutte contre la piraterie audiovisuelle (ALPA) (*) – M. Nicolas Seydoux, président, et M. Frédéric Delacroix, délégué général
+- Association de lutte contre la piraterie audiovisuelle (ALPA) (*) – M. Nicolas Seydoux, président, et M. Frédéric Delacroix, délégué général
 
 - Association pour la protection des programmes sportifs (APPS) (*) – M. Mathieu Ficot, président, directeur général adjoint de la Ligue de football professionnel, Mme Caroline Guenneteau, deputy general counsel, beIN Media Group, M. Julien Taïeb, directeur juridique et des affaires publiques de la Ligue de football professionnel, Mme Lorraine Choquart, Senior legal counsel, beIN Sports France, et M. Arnaud Decker, secrétariat
 
@@ -3412,33 +3386,33 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- p. 142 -->
 <!-- entete-page: — 142 — -->
 
-➢ Table ronde « cinéma » :
+- Table ronde « cinéma » :
 
 - Union des producteurs de cinéma (UPC) (*) – Mme Valérie Lepine-Karnik, déléguée générale et Mme Mina Corler, déléguée aux affaires juridiques et institutionnelles
 
-# – Société civile des auteurs, réalisateurs et producteurs (ARP) (*) – M. Pierre Jolivet, président, M. Mathieu Debusschère, délégué général
+- Société civile des auteurs, réalisateurs et producteurs (ARP) (*) – M. Pierre Jolivet, président, M. Mathieu Debusschère, délégué général
 
 - Syndicat des producteurs indépendants (SPI) (*) – M. Gilles Sacuto, président, M. Edouard Mauriat, vice-président Long métrage, M. Olivier Zegna Rata, délégué général, et Mme Marion Gollety, déléguée Cinéma
 
 - Association des producteurs indépendants (API) (*) – Mme Hortense de Labriffe, déléguée générale
 
-➢ Association des chaînes conventionnées éditrices de services : ACCeS – M. Richard Maroko, président, et M. Éric Brion, délégué général
+- Association des chaînes conventionnées éditrices de services : ACCeS – M. Richard Maroko, président, et M. Éric Brion, délégué général
 
-➢ Audition commune « distributeurs » :
+- Audition commune « distributeurs » :
 
-# – Distributeurs indépendants réunis européens (DIRE) – M. Éric Lagesse, coprésident, et M. Hugues Quattrone, délégué général
+- Distributeurs indépendants réunis européens (DIRE) – M. Éric Lagesse, coprésident, et M. Hugues Quattrone, délégué général
 
 - Syndicat des entreprises de distribution de programmes audiovisuels (SEDPA) (*) – Mme Emmanuelle Bouilhaguet, présidente, et M. Félix Souris, délégué général
 
-# – Fédération nationale des éditeurs de films (FNEF) (*) – M. Victor Hadida, président, et Mme Hélène Herschel, déléguée générale
+- Fédération nationale des éditeurs de films (FNEF) (*) – M. Victor Hadida, président, et Mme Hélène Herschel, déléguée générale
 
-# – Syndicat de l’édition vidéo numérique – M. Yves Elalouf, président
+- Syndicat de l’édition vidéo numérique – M. Yves Elalouf, président
 
 # - SECIMAVI – M. Jean-Marie Le Guen, secrétaire général
 
 - Alliance française des industries du numérique (AFNUM) (*) – M. Noël Vittori, président de la commission audio/vidéo, Mme Stella Morabito, déléguée générale, et M. Philippe de Cuetos, directeur des affaires techniques et règlementaires
 
-➢ Table ronde « producteurs audiovisuels » :
+- Table ronde « producteurs audiovisuels » :
 
 - Syndicat des producteurs et créateurs d’émissions de programmes audiovisuels (SPECT) (*) – M. Jérôme Caza, président, et M. Vincent Gisbert, délégué général
 
@@ -3449,35 +3423,25 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 
 - Union syndicale de la production audiovisuelle (USPA) – M. Thomas Anargyros, président
 
-# – AnimFrance – Syndicat des producteurs de films d’animation (*) – M. Philippe Alessandri, président, et M. Stéphane Le Bars, délégué général
+- AnimFrance – Syndicat des producteurs de films d’animation (*) – M. Philippe Alessandri, président, et M. Stéphane Le Bars, délégué général
 
-# – Syndicat des agences de presse audiovisuelles (SATEV) (*) – M. Christian Gerin, président, et Mme Florence Braka, déléguée générale
+- Syndicat des agences de presse audiovisuelles (SATEV) (*) – M. Christian Gerin, président, et Mme Florence Braka, déléguée générale
 
-➢ OCS/Orange – Mme Claire Chalvidant, directrice des relations institutionnelles, M. Guillaume Lacroix, directeur des divertissements, M. François David, responsable de la réglementation audiovisuelle, et M. Bernard Tani, directeur des relations institutionnelles d’Orange Content
+- OCS/Orange – Mme Claire Chalvidant, directrice des relations institutionnelles, M. Guillaume Lacroix, directeur des divertissements, M. François David, responsable de la réglementation audiovisuelle, et M. Bernard Tani, directeur des relations institutionnelles d’Orange Content
 
-➢ TDF - M. Arnaud Lucaussy, secrétaire général, M. Franck Langrand, directeur
+- TDF - M. Arnaud Lucaussy, secrétaire général, M. Franck Langrand, directeur de la division audiovisuelle, M. Mathieu Denoix, directeur de la réglementation, et M. Jean-Luc Archambault, président du cabinet Lysios
 
-de la division audiovisuelle, M. Mathieu Denoix, directeur de la réglementation, et M. Jean-Luc Archambault, président du cabinet Lysios
+- Direction générale des Médias et des Industries culturelles (DGMIC) – ministère de la Culture – M. Jean-Baptiste Gourdin, directeur général, Mme Julie Ghibellini, sous-directrice de l’audiovisuel, M. Matthieu Couranjou, chef du bureau de la diffusion et des réseaux audiovisuels, M. Sébastien Croix, chef du bureau du régime juridique de l’audiovisuel, et M. Guillaume Meunier
 
-# ➢ Direction générale des Médias et des Industries culturelles (DGMIC) –
+- M. Alban de Nervaux, chef de service des affaires juridiques et internationales du ministère de la Culture
 
-ministère de la Culture – M. Jean-Baptiste Gourdin, directeur général, Mme Julie Ghibellini, sous-directrice de l’audiovisuel, M. Matthieu Couranjou, chef du bureau de la diffusion et des réseaux audiovisuels, M. Sébastien Croix, chef du bureau du régime juridique de l’audiovisuel, et M. Guillaume Meunier
+- France Télévisions (*) – Mme Delphine Ernotte Cunci, présidente directrice générale, M. Christophe Tardieu, secrétaire général, M. Florian Humez, directeur des relations avec les pouvoirs publics, et M. Bruno Loutrel, directeur de cabinet
 
-➢ M. Alban de Nervaux, chef de service des affaires juridiques et internationales du
-
-ministère de la Culture
-
-# ➢ France Télévisions (*) – Mme Delphine Ernotte Cunci, présidente directrice
-
-générale, M. Christophe Tardieu, secrétaire général, M. Florian Humez, directeur des relations avec les pouvoirs publics, et M. Bruno Loutrel, directeur de cabinet
-
-➢ Audition commune :
+- Audition commune :
 
 - Société des auteurs des arts visuels et de l’image fixe (SAIF) – M. Olivier Brillanceau, directeur général, et Mme Agnès Defaux, directrice juridique
 
-- Société des auteurs dans les arts graphiques et plastiques (ADAGP) (*) – Mme Marie-Anne Ferry-Fall, directrice générale, et M. Thierry Maillard, directeur juridique
-
-(*) Ce représentant d’intérêts a procédé à son inscription sur le répertoire de la Haute Autorité de transparence pour la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale
+- Société des auteurs dans les arts graphiques et plastiques (ADAGP) (*) – Mme Marie-Anne Ferry-Fall, directrice générale, et M. Thierry Maillard, directeur juridique (*) Ce représentant d’intérêts a procédé à son inscription sur le répertoire de la Haute Autorité de transparence pour la vie publique s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale
 
 <!-- p. 145 -->
 <!-- entete-page: — 145 — -->

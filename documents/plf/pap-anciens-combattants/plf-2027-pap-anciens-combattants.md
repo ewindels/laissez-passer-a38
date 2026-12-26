@@ -124,8 +124,6 @@ Elle s’articule autour de deux programmes complémentaires :
 
 - le programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation », relevant du ministère des armées, qui s’adresse au monde combattant, à la jeunesse et à l’ensemble de la société française, offrant ainsi une vision globale des politiques concourant aux liens entre les armées et la Nation.
 
-##### 
-
 - le programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale », relevant du Premier ministre, qui rassemble trois dispositifs d’indemnisation en faveur de victimes de la Seconde Guerre mondiale ou de leurs ayants-cause.
 
 ##### PRINCIPALES RÉFORMES
@@ -142,7 +140,7 @@ En 2027, le programme 169 bénéficie de 1 528,5 M€ en AE et en CP. Outre la m
 
 Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 M€ en AE et en CP et financeront les dispositifs d’indemnisation en faveur des :
 
--  victimes de spoliation intervenues du fait des législations antisémites ;
+- victimes de spoliation intervenues du fait des législations antisémites ;
 
 - orphelins dont les parents ont été victimes de persécutions antisémites ;
 

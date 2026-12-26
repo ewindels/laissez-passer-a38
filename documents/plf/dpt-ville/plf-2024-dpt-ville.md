@@ -161,7 +161,7 @@ Elle fait partie des priorités de l’action de l’État et du Gouvernement, D
 
 La politique de la ville intervient de manière territorialisée et mobilise autour d’elle de nombreux acteurs publics et privés ainsi que la société civile. La loi n° 2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine prévoit diverses dispositions permettant d’outiller ce cadre d’intervention :
 
-##### • Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires.
+- Une géographie prioritaire qui définit les périmètres d’intervention (1 514 quartiers prioritaires de la politique de la ville - QPV) basés sur un quadrillage fin des territoires.
 
 - Une contractualisation : 435 contrats de ville, pour la plupart intercommunaux, signés en 2015 et prorogés jusqu’en 2023 par la loi de finances pour 2022. Bâti sur trois piliers (cohésion sociale ; cadre de vie et renouvellement urbain ; développement économique et emploi), le contrat de ville constitue le cadre unique de l’intervention des pouvoirs publics dans les QPV. Conclus entre l’État et ses établissements publics, l’intercommunalité, les communes, le département et la région, ainsi que les autres acteurs institutionnels (organismes de protection sociale, acteurs du logement, acteurs économiques...), ils formalisent l’ensemble des engagements des signataires au bénéfice des habitants des quartiers. A noter que le PLF 2024 prévoit de prolonger les contrats de ville jusqu’en 2024 dans l’attente de leur renouvellement.
 
@@ -184,11 +184,11 @@ En sus du droit commun, la politique de la ville mobilise des crédits d’inter
 
 ##### Au-delà de la mobilisation du droit commun de l’État au bénéfice des habitants des QPV, plusieurs dispositifs fiscaux sont tournés vers ces quartiers :
 
-##### • 100 zones franches urbaines en « territoires entrepreneurs » (ZFU-TE) soutiennent l’activité économique et les créations d’entreprises dans les territoires les plus fragiles. Les entreprises se créant ou s’implantant dans une ZFU-TE entre le 1er janvier 2015 et le 31 décembre 2023 peuvent bénéficier pendant une période de 8 ans d’une exonération d’impôts sur les bénéfices sous certaines conditions ;
+- 100 zones franches urbaines en « territoires entrepreneurs » (ZFU-TE) soutiennent l’activité économique et les créations d’entreprises dans les territoires les plus fragiles. Les entreprises se créant ou s’implantant dans une ZFU-TE entre le 1er janvier 2015 et le 31 décembre 2023 peuvent bénéficier pendant une période de 8 ans d’une exonération d’impôts sur les bénéfices sous certaines conditions ;
 
 - des exonérations en faveur des commerces de proximité ont été mises en place depuis le 1er janvier 2015, et sur l’ensemble des 1 514 QPV, les très petites entreprises exerçant une activité commerciale dans un QPV peuvent bénéficier d’exonérations temporaires de cotisation foncière des entreprises (CFE), de cotisation sur la valeur ajoutée des entreprises (CVAE) et de taxe foncière sur les propriétés bâties (TFPB). Cette exonération de fiscalité locale a été étendue par l’article 50 de loi de finances rectificative pour 2016 n° 2016-1918 du 29 décembre 2016 aux petites entreprises au sens communautaire (moins de 50 salariés et un chiffre d’affaires annuel ou total de bilan n’excédant pas dix millions d’euros) ;
 
-##### • Il est proposé de prolonger d’un an par la loi de finances pour 2024 afin de mener, en 2024, une réforme de la fiscalité adossée à la géographie prioritaire de la politique de la ville :
+- Il est proposé de prolonger d’un an par la loi de finances pour 2024 afin de mener, en 2024, une réforme de la fiscalité adossée à la géographie prioritaire de la politique de la ville :
 
 - l’abattement de 30 % sur la taxe foncière des propriétés bâties accordé aux bailleurs sociaux pour permettre le renforcement de la gestion urbaine de proximité est conditionné depuis la loi de finances rectificatives (LFR) pour 2016 à la signature d’une convention d’utilisation de l’abattement ; ce dispositif sera également prolongé d’un an pour que les bénéficiaires de 2023 gardent leur droit à l’abattement en 2024.
 
@@ -5133,9 +5133,7 @@ La LFI 2019 a supprimé le plafond de 180 communes éligibles à la DPV : sont 
 
 - avoir été éligible à la dotation de solidarité urbaine et de cohésion sociale (DSU) au moins une fois au cours des trois derniers exercices et, pour les communes de plus de 10 000 habitants, faire partie des 250 premières communes éligibles de cette strate démographique au moins une fois au cours des trois derniers exercices. Depuis 2018, la condition de classement des communes de 5 000 à 9 999 habitants n’existe plus : le fait d’avoir été éligible à la DSU au moins une fois au cours des trois derniers exercices suffit à remplir cette première condition ;
 
-- présenter une proportion de population située en quartiers prioritaires de la politique de la ville
-
-(QPV) égale ou supérieure à 19 % de la population INSEE de la commune au 1er janvier 2016 ;
+- présenter une proportion de population située en quartiers prioritaires de la politique de la ville (QPV) égale ou supérieure à 19 % de la population INSEE de la commune au 1er janvier 2016 ;
 
 - faire partie du périmètre d’intervention de la politique de la ville : les communes concernées sont celles sur le territoire desquelles, il existe au moins une convention pluriannuelle conclue avec l’agence nationale pour la rénovation urbaine au 1er janvier de l’année précédant la répartition ou celles qui sont citées dans les annexes soit de l’arrêté du 29 avril 2015 comme faisant partie des « quartiers prioritaires de la politique de la ville présentant les dysfonctionnements urbains les plus importants et visés en priorité par le nouveau programme de renouvellement urbain », soit de l’arrêté du 20 novembre 2018 relatif à la liste des quartiers prioritaires de la politique de la ville présentant les dysfonctionnements urbains les plus importants et visés à titre complémentaire par le nouveau programme national de renouvellement urbain (quartiers d’intérêt régional).
 
@@ -5288,11 +5286,11 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 |  |  |
 | --- | --- |
 | Exonération de CFE et de CVAE article 1466 A I sexies du CGI article 1586 nonies III et V du CGI | Bénéficiaires, avantages, obligations |
-| › | • sont concernées les entreprises employant au plus 50 salariés au 1er janvier 2006 (ZFU-TE 1re, 2e et 3e générations) ou à la date de leur création ou de leur implantation si elle est postérieure (art. 1466 A I sexies du CGI) ; • sont concernés les établissements créés ou étendus avant le 1er janvier 2015 ; • dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 80 375 € pour 2022 et 82 626 € pour 2023 ; • dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 396 703 € pour 2021 et 420 505 € pour 2022. |
+| › | - sont concernées les entreprises employant au plus 50 salariés au 1er janvier 2006 (ZFU-TE 1re, 2e et 3e générations) ou à la date de leur création ou de leur implantation si elle est postérieure (art. 1466 A I sexies du CGI) ;<br>- sont concernés les établissements créés ou étendus avant le 1er janvier 2015 ;<br>- dans la limite, pour la CFE, d’un plafond annuel de base nette exonérée de 80 375 € pour 2022 et 82 626 € pour 2023 ;<br>- dans la limite, pour la CVAE, d’un plafond de valeur ajoutée de 396 703 € pour 2021 et 420 505 € pour 2022. |
 | › | Coût estimé pour l’État |
-| ›› | CVAE : • ZFU-TE 2006 : 1 M€ en 2021 et 2022, 7 M€ en 2023. CFE : • ZFU-TE 97 : ε en 2021, sans incidence à compter de 2022. • ZFU-TE 2004 : ε en 2021 et 2022, sans incidence à compter de 2023. • ZFU-TE 2006 : ε en 2021, 2022 et 2023. |
+| ›› | CVAE :<br>- ZFU-TE 2006 : 1 M€ en 2021 et 2022, 7 M€ en 2023. CFE :<br>- ZFU-TE 97 : ε en 2021, sans incidence à compter de 2022.<br>- ZFU-TE 2004 : ε en 2021 et 2022, sans incidence à compter de 2023.<br>- ZFU-TE 2006 : ε en 2021, 2022 et 2023. |
 | › Exonération d’impôt sur les bénéfices (impôt sur les sociétés et impôt sur le revenu) article 44 octies A du CGI | Bénéficiaires, avantages, obligations |
-| ›› | • sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ; • dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu’au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
+| ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu’au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
 | › | 139 M€ en 2021, 132 M€ en 2022 et 2023. |
 <!-- /tableau -->
@@ -5700,8 +5698,6 @@ Mis en œuvre à travers des investissements territoriaux intégrés urbains, I
 - 70 % de l’enveloppe total FEDER-FSE consacré au développement urbain intégré est mis en œuvre à travers les 16 régions mobilisant des ITI urbains.
 
 - 30 % de l’enveloppe total FEDER-FSE consacré au développement urbain intégré est mis en œuvre à travers les 11 régions ayant fait le choix des axes urbains intégrés.
-
-•
 
 Ces fonds viennent soutenir plus de 200 agglomérations et métropoles. Au global plus de 217 conventions sont signées entre les autorités de gestion régionales et les agglomérations et métropoles concernées au titre de l’article 7 FEDER pour sélectionner les opérations des stratégies urbaines intégrées.
 

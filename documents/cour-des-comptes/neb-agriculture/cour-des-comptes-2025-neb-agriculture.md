@@ -88,8 +88,6 @@ errata: []
   - ANNEXES — p. 59
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 
 ## Synthèse
@@ -274,8 +272,6 @@ PGM 149 PGM 206 PGM 215 PGM 381 Total
 AE CP
 
 Source : Cour des comptes
-
-•
 
 [^3]: 3 801
 
@@ -1288,8 +1284,6 @@ Alors que les aides dites « de crise » constituent depuis plusieurs années un
 La Cour formule la recommandation suivante :
 
 \6. Recommandation réitérée : Réintroduire un indicateur mesurant la performance de la gestion des aides agricoles inscrites au programme 149 (MAASA, MCP, 2026).
-
-•
 
 <!-- p. 49 -->
 

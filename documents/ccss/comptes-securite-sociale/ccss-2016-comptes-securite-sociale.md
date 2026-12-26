@@ -559,7 +559,7 @@ Les recettes du régime général et du FSV devraient s’élever à 366,3 Md€
 <!-- pied-page: 16 • Les Comptes de la Sécurité Sociale - septembre 2016 -->
 
 <!-- tableau id=p016-t054 pages=16 -->
-| Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) |
+| Tableau 7 ● Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) | - Tableau 7<br>- Composition des recettes du régime général et du FSV (2013-2017) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En milliards d'euros |  |  |  |  |  |  |  |  |  |  |
 |  | 2013 | 2014 % |  | 2015 % |  | 2015 pro forma | 2016 (p) % |  | 2017 (t) % |  |
@@ -1563,13 +1563,13 @@ En 2015, les allégements généraux sur les bas salaires se sont élevés à 20
 
 Les exonérations compensées, par dotation budgétaire ou par affectation d’une fraction de TVA nette, ont baissé de 1,6% en 2015, principalement en raison de la contraction des allégements en faveur de zones géographiques. En 2016, elles croîtraient de 11% du fait, notamment, de la hausse des allégements en faveur de l’emploi à domicile, dont la dépense passerait de 200 M€ en 2015 à 373 M€ en 2016.
 
-● 45% des exonérations compensées totales portent sur la branche maladie. Après une augmentation de 1,8% en 2015, elles baisseraient en 2016, hors prise en compte de la compensation de la baisse du taux de cotisation des exploitants agricoles pour 470 M€. La hausse observée en 2015 s’explique par la hausse des allégements en faveur de certaines catégories de salariés et des exonérations au titre des heures supplémentaires. Elle est néanmoins atténuée par la baisse des allégements en faveur de certaines zones géographiques.
+- 45% des exonérations compensées totales portent sur la branche maladie. Après une augmentation de 1,8% en 2015, elles baisseraient en 2016, hors prise en compte de la compensation de la baisse du taux de cotisation des exploitants agricoles pour 470 M€. La hausse observée en 2015 s’explique par la hausse des allégements en faveur de certaines catégories de salariés et des exonérations au titre des heures supplémentaires. Elle est néanmoins atténuée par la baisse des allégements en faveur de certaines zones géographiques.
 
-● Les exonérations compensées sur la branche vieillesse, qui représentent 40% des exonérations totales, ont stagné en 2015. Cette stabilité globale masque des évolutions de sens contraire selon les catégories d’allégements : à l’instar de la branche maladie, les exonérations dites « TEPA » et celles en faveur de certaines catégories de salariés sont en hausse alors que les allégements en faveur de zones géographiques sont en baisse.
+- Les exonérations compensées sur la branche vieillesse, qui représentent 40% des exonérations totales, ont stagné en 2015. Cette stabilité globale masque des évolutions de sens contraire selon les catégories d’allégements : à l’instar de la branche maladie, les exonérations dites « TEPA » et celles en faveur de certaines catégories de salariés sont en hausse alors que les allégements en faveur de zones géographiques sont en baisse.
 
-● Les cotisations prises en charge par l’Etat pour la branche famille (13% des exonérations compensées) ont fortement diminué en 2015 et s’établissent à 476 M€. Ce repli résulte de la baisse du taux de cotisation famille. L’extension de la baisse de taux en 2016 pour les salaires inférieurs à 3,5 SMIC explique la poursuite de cette baisse (-4,5%).
+- Les cotisations prises en charge par l’Etat pour la branche famille (13% des exonérations compensées) ont fortement diminué en 2015 et s’établissent à 476 M€. Ce repli résulte de la baisse du taux de cotisation famille. L’extension de la baisse de taux en 2016 pour les salaires inférieurs à 3,5 SMIC explique la poursuite de cette baisse (-4,5%).
 
-● Mise à part l’exonération de cotisations au titre des heures supplémentaires, la branche accidents du travail est très peu concernée par les exonérations prises en charge par l’Etat. Le montant des exonérations au titre des heures supplémentaires s’est élevé pour la branche à 105 M€, en hausse de 31,6% par rapport à l’année précédente. Néanmoins, cet allégement devrait diminuer en 2016 en raison de la baisse du taux AT-MP.
+- Mise à part l’exonération de cotisations au titre des heures supplémentaires, la branche accidents du travail est très peu concernée par les exonérations prises en charge par l’Etat. Le montant des exonérations au titre des heures supplémentaires s’est élevé pour la branche à 105 M€, en hausse de 31,6% par rapport à l’année précédente. Néanmoins, cet allégement devrait diminuer en 2016 en raison de la baisse du taux AT-MP.
 
 D’autres dispositifs ne font l’objet d’aucune compensation. Ils constituent 14% de l’ensemble des exonérations en 2015, en forte hausse en raison notamment de la montée en charge des emplois d’avenir. Ils ont constitué en 2015 une perte nette de recettes de 3,7 Md€ et devraient atteindre 3,8 Md€ en 2016 (cf. fiche 1.3). Ces dispositifs devraient diminuer en 2017 en raison de la fin de la montée du dispositif des contrats aidés (-20,1% sur le régime général).
 
@@ -4323,40 +4323,28 @@ Après avoir atteint 10,03 Md€ en 2015, en léger recul par rapport à 2014, l
 
 L’évolution des dépenses de gestion au cours des exercices 2015 et 2016 reflète la mise en œuvre des orientations de gestion prévues par les COG, en particulier :
 
-• un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le
+- un encadrement des rémunérations qui a permis de fixer, compte tenu de la faible inflation, le taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, et à 1,7% en moyenne sur 2015 et 2016 ;
 
-taux d’évolution des rémunérations des personnels en place (RMPP) à 1,95% en moyenne sur les exercices 2014 et 2015, et à 1,7% en moyenne sur 2015 et 2016 ;
+- la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
-• la réduction progressive des effectifs, à un rythme modulé en fonction de la situation de chaque
-
-branche ;
-
-###### • l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15%
-
-sur la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
+- l’encadrement des autres dépenses de fonctionnement courant, qui doivent diminuer de 15% sur la période conventionnelle (à l’exception de celles concourant à la réalisation des projets informatiques).
 
 Pour faire face à ces contraintes, le maintien d’un haut niveau de qualité de service (voir tableau n°3) et la réponse aux besoins des assurés et des cotisants nécessitent de renforcer l’efficience des organismes. Les conventions négociées entre l’Etat et les caisses nationales mobilisent à cet égard des leviers variés :
 
-###### • le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier
-
-(gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) au niveau local ou national voire en interbranches. La branche maladie a quant à elle retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou les capitaux décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
+- le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF) au niveau local ou national voire en interbranches. La branche maladie a quant à elle retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou les capitaux décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues avec l’article 91 de la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
 ##### 2.8 • La gestion administrative
 
-• le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national
+- le développement des outils de régulation de la charge et d’entraide (ex : le SNAP, service national d’appui à la production, à la CNAF) ;
 
-d’appui à la production, à la CNAF) ;
-
-• la rénovation du maillage territorial, dans un contexte de fort développement des échanges
-
-dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
+- la rénovation du maillage territorial, dans un contexte de fort développement des échanges dématérialisés, en mobilisant les partenariats pour assurer l’accessibilité de tous aux services ;
 
 <!-- p. 99 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2016 • 99 -->
 
 <!-- tableau id=p099-t054 pages=99 -->
-| Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2014 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2015 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2016 (p) | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › évol. 15-16 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2014 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2015 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2016 (p) | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › évol. 15-16 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2014 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2015 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2016 (p) | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › évol. 15-16 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2014 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2015 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2016 (p) | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › évol. 15-16 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2014 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2015 | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2016 (p) | Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › évol. 15-16 |
+| Tableau 1 ● Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAMTS › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAF › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › CNAVTS › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › ACOSS › évol. 15-16 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2014 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2015 | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › 2016 (p) | - Tableau 1<br>- Evolution 2015-2016 des dépenses de gestion du régime général (hors investissement) en millions d'euros › REGIME GENERAL › évol. 15-16 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | dépenses de personnel | 4170 | 4107 | 4108 | 0,0% | 1465 | 1489 | 1515 | 1,8% | 792 | 791 | 790 | -0,1% | 921 | 909 | 909 | 0,0% | 7349 | 7297 | 7323 | 0,4% |
 | autres dépenses de fonctionnement | 1042 | 1011 | 1009 | -0,3% | 314 | 335 | 335 | -0,2% | 169 | 180 | 198 | 10,3% | 249 | 231 | 244 | 5,6% | 1773 | 1757 | 1785 | 1,6% |
@@ -4411,17 +4399,13 @@ Source : DSS/caisses
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 100 • Les Comptes de la Sécurité Sociale - septembre 2016 -->
 
-###### • la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier
+- la capitalisation des gains apportés par le resserrement des réseaux de caisses, en particulier dans les URSSAF ;
 
-dans les URSSAF ;
-
-###### • l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
+- l’optimisation des coûts des gestions déléguées, avec l’adossement en 2015 des activités de la
 
 LMDE à la CNAM ;
 
-###### • la modernisation de la relation avec les usagers et des processus de production, reposant sur
-
-la dématérialisation et l’acquisition à la source des informations. Il faut encore noter que l’éditique et l’affranchissement continuent de représenter l’un des premiers postes de dépense des ADF. La rationalisation des achats constitue également un vecteur d’économie de gestion.
+- la modernisation de la relation avec les usagers et des processus de production, reposant sur la dématérialisation et l’acquisition à la source des informations. Il faut encore noter que l’éditique et l’affranchissement continuent de représenter l’un des premiers postes de dépense des ADF. La rationalisation des achats constitue également un vecteur d’économie de gestion.
 
 ###### Une maîtrise des dépenses de personnel
 
@@ -6339,7 +6323,7 @@ Plafond autorisé pour le minimum contributif
 
 ←Montant majoré
 
-→ Part de la majoration
+- Part de la majoration
 
 Source : CNAV
 
@@ -6894,7 +6878,7 @@ Les produits assis sur les revenus du capital diminueraient légèrement en rais
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2016 • 141 -->
 
 <!-- tableau id=p141-t054 pages=141 -->
-| Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) | Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) | Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) |  | Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) | Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) | Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) |
+| Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) |  | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) | - Tableau 1<br>- Principaux agrégats consolidés du régime général et du FSV (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2014 % | 2015 % |  | 2015 proforma | 2016(p) % | 2017(p) % |
 | CHARGES NETTES | 345 802 2,3 | 349 228 | 1,0 | 371 801 | 373 478 0,5 383 661 2,7 |  |
@@ -6907,7 +6891,7 @@ Source : DSS/SDEPF/6A.
 <!-- /tableau -->
 
 <!-- tableau id=p141-t280 pages=141 -->
-| Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | Tableau 2 ● Charges consolidées du régime général et du FSV (M€) |
+| Tableau 2 ● Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) | - Tableau 2<br>- Charges consolidées du régime général et du FSV (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2014 % | 2015 % | 2015 pro forma* | 2016 (p) % | 2017 (p) % |  |
 | CHARGES NETTES | 345 802 2,3 | 349 228 1,0 | 371 801 | 373 478 0,5 | 383 661 2,7 |  |
@@ -6977,7 +6961,7 @@ Les transferts reçus par le régime général et le FSV seraient stables. La ba
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2016 • 143 -->
 
 <!-- tableau id=p143-t054 pages=143 -->
-| Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | Tableau 3 ● Produits consolidés du régime général et du FSV (M€) |
+| Tableau 3 ● Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) | - Tableau 3<br>- Produits consolidés du régime général et du FSV (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2014 % | 2015 % | 2015 pro forma* | 2016 (p) % | 2017 (p) % |  |
 | PRODUITS NETS | 332 652 3,1 | 338 474 1,8 | 360 989 | 366 349 1,5 | 373 402 1,9 |  |
@@ -7116,7 +7100,7 @@ en millions d’euros
 | › TRANSFERTS NETS | 3 409 0,2 | 3 704 8,6 | 2 887 | 2 868 -0,7 | 2 729 -4,9 | n |
 | › Compensations bilatérales et transferts d'équilibrage Autres transferts des régimes de base Prise en charge nette des cotisations maladie des PAM Transfert AT pour sous-déclaration des accidents du travail Contribution des régimes aux fonds ONDAM (FAC, FICQS, FIR) Autres transferts (congé paternité, régime étudiants…) Autres transferts Contribution nette de la CNSA Autres transferts Excédent de la CMU-C | 329 ++ 1 824 0,6 233 3,5 790 0,0 474 0,7 327 0,0 1 257 -9,2 903 6,8 199 -1,8 155 -- | 259 -21,3 2 062 13,1 262 12,5 1 000 26,6 476 0,5 324 -0,9 1 383 10,0 1 124 24,4 194 -2,5 65 -- | 0 1 265 3 1 000 18 244 1 622 1 363 194 65 | 0 1 259 -0,5 0 --1 000 0,0 18 1,3 241 -1,3 1 609 -0,8 1 343 -1,4 188 -3,2 78 19,5 | 0 1 261 0,2 0 1 000 0,0 20 9,8 241 0,1 1 468 -8,8 1 241 -7,6 185 -1,5 41 -47,0 | tesdelabra |
 | › AUTRES PRODUITS NETS | 3 116 34,4 | 3 211 3,0 | 3 473 | 3 700 6,5 | 3 611 -2,4 |  |
-| › Recours contre tiers net Remboursements nets des soins des étrangers par le CLEISS Remise conventionnelle sur médicaments et DM Prestations indues à récupérer Autres produits techniques nets Produits financiers Produits de gestion courante Produits exceptionnels | 565 -16,6 756 -3,8 1 051 ++ 155 ++ 71 ++ 7 33,9 260 -3,0 252 ++ | 671 18,8 910 20,4 1 050 -0,1 193 24,7 22 --19 ++ 258 -0,8 88 -- | 778 910 1 050 206 28 24 378 100 | 933 19,9 841 -7,5 1 221 16,3 196 -4,5 40 46,2 0 --370 -2,3 98 -1,1 | 944 1,2 872 3,6 1 096 -10,2 196 0,0 38 -4,9 0 368 -0,5 98 -0,8 | • Lescom |
+| › Recours contre tiers net Remboursements nets des soins des étrangers par le CLEISS Remise conventionnelle sur médicaments et DM Prestations indues à récupérer Autres produits techniques nets Produits financiers Produits de gestion courante Produits exceptionnels | 565 -16,6 756 -3,8 1 051 ++ 155 ++ 71 ++ 7 33,9 260 -3,0 252 ++ | 671 18,8 910 20,4 1 050 -0,1 193 24,7 22 --19 ++ 258 -0,8 88 -- | 778 910 1 050 206 28 24 378 100 | 933 19,9 841 -7,5 1 221 16,3 196 -4,5 40 46,2 0 --370 -2,3 98 -1,1 | 944 1,2 872 3,6 1 096 -10,2 196 0,0 38 -4,9 0 368 -0,5 98 -0,8 | Lescom |
 | RESULTAT NET rce:DSS/SDEPF/6A | -6 521 | -5 756 | -5 813 | -4 063 | -8 321 | 2 |
 <!-- /tableau -->
 
@@ -7910,7 +7894,7 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2015
 | › Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |  |
 | › Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |  |
 | › Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |  |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |  |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |  |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● | égimes de base |
 | Banque de France | Personnel titulaire de la Banque de France |  | ● | ● |  |
 | Fonds commun des accidents du travail (FCAT) | Salariés des professions non agricoles |  | ● |  |  |
@@ -7929,8 +7913,8 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2015
 | Préfecture du haut-Rhin |  |  |  | ● |  |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |  |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |  |
-| Sous total autres régimes spéciaux | 18 régimes | 2 | 3 ● / 4 ○ | 11 | r |
-| Total autres régimes de base** d * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluent dans | 34 régimes | 11 ● / 4 ○ | 10 ● / 5 ○ | 26 | es |
+| Sous total autres régimes spéciaux | 18 régimes | 2 | - 3<br>- / 4 ○ | 11 | r |
+| Total autres régimes de base** d * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluent dans | 34 régimes | - 11<br>- / 4 ○ | - 10<br>- / 5 ○ | 26 | es |
 <!-- /tableau -->
 
 ##### 5.1 • Vue d’ensemble des régimes de base
@@ -11370,7 +11354,7 @@ en millions d'euros
 | › Résultat net avant subvention et transfert d'équilibrage | -1 159 | -1 174 | -1 170 | -1 167 | is |
 |  |  |  |  |  | l |
 | › Subventions et transferts d'équilibrage | 1 117 | 1 167 | 1 157 | 1 169 | b |
-| › Branche maladie Branche AT-MP Branche vieillesse | 230 67 820 | 249 65 853 | 269 63 825 | 278 63 828 | • Eta |
+| › Branche maladie Branche AT-MP Branche vieillesse | 230 67 820 | 249 65 853 | 269 63 825 | 278 63 828 | Eta |
 | › Résultat net après subventions et transferts d'équilibrage | -42 | -7 | -13 | 2 | 2 |
 | .1 Source:DSS/SDEPF/6A–ENIM |  |  |  |  |  |
 <!-- /tableau -->
@@ -11857,7 +11841,11 @@ En points
 
 Source : DSS/SDEPF/6A
 
-Encadré 2 ● Impacts des mesures affectant la CNAVPL Une série de mesures ont été prises entre 2012 et 2015 dans le but de rééquilibrer le régime. Elles consistent en plusieurs hausses de taux et élargissements d’assiette des cotisations. ● Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PSS), le taux de cotisation est passé de 8,63% à 9,75% en 2013, puis à 10,10% en 2014. ● Sur la tranche des revenus supérieurs au seuil de 85% du PSS, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014. ● A compter de 2015, le plafond de la première tranche est relevé à 100% du PSS et le plancher de la seconde abaissé à 0% du PSS. En 2016, le calendrier d’appel est modifié, les cotisations étant désormais appelées sur la base du revenu N-1 et non plus N-2. Cela conduit à comptabiliser une régularisation au titre de l’appel des cotisations N-2 et une autre au titre de l’appel des cotisations N-1. En 2017 ne demeurera plus qu’une seule régularisation, au titre de l’appel des cotisations N-1.
+Encadré 2 ● Impacts des mesures affectant la CNAVPL Une série de mesures ont été prises entre 2012 et 2015 dans le but de rééquilibrer le régime. Elles consistent en plusieurs hausses de taux et élargissements d’assiette des cotisations.
+
+- Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PSS), le taux de cotisation est passé de 8,63% à 9,75% en 2013, puis à 10,10% en 2014.
+- Sur la tranche des revenus supérieurs au seuil de 85% du PSS, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014.
+- A compter de 2015, le plafond de la première tranche est relevé à 100% du PSS et le plancher de la seconde abaissé à 0% du PSS. En 2016, le calendrier d’appel est modifié, les cotisations étant désormais appelées sur la base du revenu N-1 et non plus N-2. Cela conduit à comptabiliser une régularisation au titre de l’appel des cotisations N-2 et une autre au titre de l’appel des cotisations N-1. En 2017 ne demeurera plus qu’une seule régularisation, au titre de l’appel des cotisations N-1.
 
 ##### 6.14 • Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -12367,7 +12355,7 @@ Encadré 1 ● Les instruments de financement de l’ACOSS Avec un besoin moyen 
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2016 • 269 -->
 
 <!-- tableau id=p269-t054 pages=269 -->
-| Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros | Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 | Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros › 2014 | Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros › 2015 | Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 › 2016 (p) |
+| Tableau 4 ● Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros › 2014 | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 › en millions d'euros › 2015 | - Tableau 4<br>- Résultats nets financiers 2015 et prévisions 2016 › 2016 (p) |
 | --- | --- | --- | --- | --- |
 |  | CHARGES FINANCIERES | 112,0 | 15,3 | 10,1 |
 |  | Caisse des dépôts et consignations | 21,9 | 13,6 | 10,1 |
@@ -12750,7 +12738,7 @@ Tableau 3 ● Passif  (en M€)
 | FSV | 34,1 | 265,2 | -231,1 |  |
 | CADES | 113,1 | 43,1 | 70,0 |  |
 | PASSIF FINANCIER | 181 569,4 | 179 895,3 | 1 674,1 |  |
-| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 165 217,8 27 372,3 26 729,5 111 116,0 10 619,8 4 000,0 4 553,2 1 063,1 1 003,5 1 136,6 1 136,6 10,0 10,0 4 585,2 5,6 23,2 4 556,4 | 162 463,9 24 220,7 27 465,5 110 777,7 12 360,0 6 000,0 4 565,0 792,0 1 003,4 1 918,6 1 918,6 169,3 169,3 2 983,5 -0,2 78,6 2 905,1 | 2 753,8 3 151,5 -736,0 338,3 -1 740,2 -2 000,0 -11,8 271,1 0,1 -782,0 -782,0 -159,3 -159,3 1 601,7 5,8 -55,4 1 651,3 | 7.3 • La situation patrimoniale des organismes de sécurité sociale |
+| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Dettes nettes au titre des instruments financiers ACOSS Autres Régime général Autres régimes CADES | 165 217,8 27 372,3 26 729,5 111 116,0 10 619,8 4 000,0 4 553,2 1 063,1 1 003,5 1 136,6 1 136,6 10,0 10,0 4 585,2 5,6 23,2 4 556,4 | 162 463,9 24 220,7 27 465,5 110 777,7 12 360,0 6 000,0 4 565,0 792,0 1 003,4 1 918,6 1 918,6 169,3 169,3 2 983,5 -0,2 78,6 2 905,1 | 2 753,8 3 151,5 -736,0 338,3 -1 740,2 -2 000,0 -11,8 271,1 0,1 -782,0 -782,0 -159,3 -159,3 1 601,7 5,8 -55,4 1 651,3 | - 7.3<br>- La situation patrimoniale des organismes de sécurité sociale |
 | › PASSIF CIRCULANT | 54 745,8 | 51 025,7 | 3 720,1 |  |
 | › Dettes à l'égard des bénéficiaires de prestations (yc CAP) | 27 429,3 | 27 135,1 | 294,2 |  |
 | › Dettes à l'égard des cotisants (yc CAP) | 2 559,5 | 1 216,3 | 1 343,2 |  |
@@ -13132,7 +13120,11 @@ en milliards d’euros
 
 Source : DSS
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’accompagne également d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a modifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant la part de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 16,4 Md€ pour l’année 2015, devraient atteindre 16,9 Md€ en 2016.
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011, s’accompagne également d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a modifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant la part de CSG affectée à la caisse de 0,48 à 0,60 point. Au total, les ressources de la caisse, qui se sont élevées à 16,4 Md€ pour l’année 2015, devraient atteindre 16,9 Md€ en 2016.
 
 ###### Ressources de la CADES en 2015
 
@@ -13568,7 +13560,7 @@ en points
 | Produits techniques nets | 1,9% | 2,8% | 3,1% | 2,8% |  |
 | › Cotisations nettes | 1,3 | 2,0 | 2,2 | 2,1 |  |
 | ›› Cotisations sociales salariés | 1,7 | 1,9 | 2,0 | 2,1 |  |
-| ›› Charges liées au recouvrement | -0,5 | 0,0 | 0,2 | 0,0 | 8.2 • ARRCO |
+| ›› Charges liées au recouvrement | -0,5 | 0,0 | 0,2 | 0,0 | - 8.2<br>- ARRCO |
 | › Prises en charge de cotisations au titre du chômage | 0,2 | 0,2 | 0,0 | 0,0 |  |
 | › Transferts reçus de l'AGFF | 0,5 | 0,8 | 1,0 | 0,7 |  |
 | ›› Prise en charge de l'ASF | -1,5 | -0,7 | -1,0 | 0,3 |  |
@@ -14388,7 +14380,11 @@ Source : DSS/SDEPF/6A
 
 #### 8.6 Caisse CNAVPL complémentaire vieillesse et invalidité - décès
 
-Présentation générale Trois types de régimes viennent compléter la pension de retraite de base servie par les sections professionnelles de la CNAVPL : ● Des régimes d'assurance vieillesse complémentaire obligatoire dans toutes les sections ; ● Des régimes d'assurance invalidité-décès pour toutes les sections à l’exception de la section des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins ; ● Des régimes supplémentaires obligatoires, dits PCV (prestations complémentaires der vieillesse) pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
+Présentation générale Trois types de régimes viennent compléter la pension de retraite de base servie par les sections professionnelles de la CNAVPL :
+
+- Des régimes d'assurance vieillesse complémentaire obligatoire dans toutes les sections ;
+- Des régimes d'assurance invalidité-décès pour toutes les sections à l’exception de la section des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins ;
+- Des régimes supplémentaires obligatoires, dits PCV (prestations complémentaires der vieillesse) pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sages-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
 
 ###### Données générales ● CNAVPL ● Régimes d’assurance vieillesse complémentaire obligatoire
 

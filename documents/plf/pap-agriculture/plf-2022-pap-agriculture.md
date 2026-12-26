@@ -6913,23 +6913,23 @@ MAA d’une part de répondre à ses engagements conventionnels vis-à-vis de la
 
 La répartition budgétaire s'effectue selon les 9 axes principaux suivants :
 
-·  axe 1 : Plans locaux de formation d’administration centrale : 2 % ;
+- axe 1 : Plans locaux de formation d’administration centrale : 2 % ;
 
-·  axe 2 : Programme de formation continue AC : 7 % ;
+- axe 2 : Programme de formation continue AC : 7 % ;
 
-·  axe 3 : Programme national de formation : 20 % ;
+- axe 3 : Programme national de formation : 20 % ;
 
-·  axe 4 : Actions de formation de l’enseignement agricole : 48 % ;
+- axe 4 : Actions de formation de l’enseignement agricole : 48 % ;
 
-·  axe 5 : Accompagnement des réformes : 7 % ;
+- axe 5 : Accompagnement des réformes : 7 % ;
 
-·  axe 6 : Formations management : 5 % ;
+- axe 6 : Formations management : 5 % ;
 
-·  axe 7 : Fonctionnement du réseau FORMCO : 3 % ;
+- axe 7 : Fonctionnement du réseau FORMCO : 3 % ;
 
-·  axe 8 : Professionnalisation des jurys de concours : 2 % ;
+- axe 8 : Professionnalisation des jurys de concours : 2 % ;
 
-·  axe 9 : Préparation aux examens et concours : 6 %.
+- axe 9 : Préparation aux examens et concours : 6 %.
 
 Gestion Immobilière  AE = 12 771 536 €  CP = 7 348 798 €
 

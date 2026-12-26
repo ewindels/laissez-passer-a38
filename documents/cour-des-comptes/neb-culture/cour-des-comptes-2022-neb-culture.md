@@ -537,9 +537,7 @@ Des marges de manœuvre en fin de gestion ont par ailleurs permis le financement
 
 - le réaménagement de l’Institut du Monde Arabe (2 M€), les études relatives au Musée mémorial du terrorisme (0,1 M€), les études relatives au Musée national de la voiture (0,75 M€) (P175) ;
 
-- une partie du schéma directeur de l’établissement public du château de Fontainebleau
-
-(4,2 M€ en AE/CP sur le P175).
+- une partie du schéma directeur de l’établissement public du château de Fontainebleau (4,2 M€ en AE/CP sur le P175).
 
 Concernant le T2, l’ensemble des dépassements, liés essentiellement à la revalorisation du point d’indice, ont été couverts d’une part, par dégel de la réserve de précaution, et complétés d’autre part par la dotation ouverte à cet effet en LFR1 sur les crédits non répartis dédiés aux dépenses de personnel.
 
@@ -1869,9 +1867,7 @@ Les crédits initialement labellisés « Quatrième Programme d’investissement
 
 La mise en œuvre de cet objectif se décline selon trois volets :
 
-- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives
-
-(ICC) ;
+- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives (ICC) ;
 
 - la Grande Fabrique de l’image, dédié aux studios de production et aux formations dans les domaines de l’image et du son ;
 

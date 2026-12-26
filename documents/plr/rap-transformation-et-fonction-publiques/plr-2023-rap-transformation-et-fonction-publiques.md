@@ -831,11 +831,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 36 183 626 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1758,11 +1754,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 30 908 693 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2880,11 +2872,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | -57 804 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3783,11 +3771,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 36 873 468 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5319,9 +5303,9 @@ L’exécution des crédits de titre 2 hors CAS Pensions du programme 368 s’es
 
 - une exécution des mesures générales supérieure à la prévision (+0,24 M€), incluant :
 
-· l’indemnité dite de « garantie individuelle du pouvoir d’achat » (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, qui a été versée à 59 agents pour un coût de 62 402 € (43 agents de catégorie A, 13 agents de catégorie B et 3 agents de catégorie C), en hausse par rapport à la prévision (+0,05 M€) ;
+- l’indemnité dite de « garantie individuelle du pouvoir d’achat » (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, qui a été versée à 59 agents pour un coût de 62 402 € (43 agents de catégorie A, 13 agents de catégorie B et 3 agents de catégorie C), en hausse par rapport à la prévision (+0,05 M€) ;
 
-· la prise en compte de l’effet de la variation du point de la fonction publique (+1,5 % au 1er juillet 2023, mesure non prévue en LFI) ainsi que de l’impact en 2023 de l’augmentation du point de la fonction publique (+3,5 % à compter du 1er juillet 2022) soit un écart de +0,18 M€ ;
+- la prise en compte de l’effet de la variation du point de la fonction publique (+1,5 % au 1er juillet 2023, mesure non prévue en LFI) ainsi que de l’impact en 2023 de l’augmentation du point de la fonction publique (+3,5 % à compter du 1er juillet 2022) soit un écart de +0,18 M€ ;
 
 - un GVT solde s’établissant à +0,07 M€, soit 0,2 % de la masse salariale, à comparer aux 0,06 M€ prévus en LFI. Le GVT positif (effet de carrière) s’établit à 0,58 M€ correspondant à 1,6 % de la masse salariale ; le GVT négatif (effet de noria), correspondant à l’écart entre la rémunération des agents sortants et celle des agents entrants sur le programme, est de -0,51 M€, soit -1,4 % de la masse salariale ;
 
@@ -5329,12 +5313,12 @@ L’exécution des crédits de titre 2 hors CAS Pensions du programme 368 s’es
 
 - une variation à la hausse des « autres variations des dépenses de personnel » de +0,04 M€ par rapport à la LFI, incluant :
 
-· des dépenses de prestations sociales en hausse de 0,09 M€ par rapport à la prévision, dont principalement +0,06 M€ sur les dépenses d’allocations pour retour à l’emploi, +0,01 M€ liés au financement de la protection sociale complémentaire (PSC), +0,02 M€ du fait du versement de la prime pouvoir d’achat non prévue en LFI et +0,05 M€ du fait de la hausse de la part employeur en matière de remboursement domicile/travail ;
+- des dépenses de prestations sociales en hausse de 0,09 M€ par rapport à la prévision, dont principalement +0,06 M€ sur les dépenses d’allocations pour retour à l’emploi, +0,01 M€ liés au financement de la protection sociale complémentaire (PSC), +0,02 M€ du fait du versement de la prime pouvoir d’achat non prévue en LFI et +0,05 M€ du fait de la hausse de la part employeur en matière de remboursement domicile/travail ;
 
 <!-- p. 153 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
-· le poste « Autres » des « autres variations des dépenses de personnel » en baisse de -0,05 M€ au regard de la LFI, qui comprend principalement l’impact du schéma d’emplois sur la catégorie 23 (-0,01 M€) et la variation des rétablissements de crédits (-0,02 M€).
+- le poste « Autres » des « autres variations des dépenses de personnel » en baisse de -0,05 M€ au regard de la LFI, qui comprend principalement l’impact du schéma d’emplois sur la catégorie 23 (-0,01 M€) et la variation des rétablissements de crédits (-0,02 M€).
 
 ##### COÛTS ENTRÉE-SORTIE
 
@@ -5434,11 +5418,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

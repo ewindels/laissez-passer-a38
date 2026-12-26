@@ -1257,11 +1257,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 4 867 295 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3043,11 +3039,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 606 008 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4039,11 +4031,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 239 639 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5842,11 +5830,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 39 412 053 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6503,11 +6487,11 @@ Une dépense d’investissement de 24 000 € en AE et en CP a été effectué
 
 En 2019, les dépenses d’intervention en administration centrale s’élèvent à 1,2 M€ en AE et 1,1 M€ en CP, dont :
 
-### • 0,9 M€ en AE en CP dans le domaine de la santé
+### 0,9 M€ en AE en CP dans le domaine de la santé
 
 Les dépenses d’intervention dans ce domaine sont consacrées pour l’essentiel au financement de partenariats, dont la convention pluriannuelle d’objectifs avec l’Institut de recherche et de documentation en économie de la santé (IRDES), représentant 0,6 M€ pour 2019 en AE et CP. Ces dépenses ont permis également de financer la dernière phase de l’exploitation du 4ème panel d’observations des pratiques et des conditions d’exercice des médecins généralistes à l’échelle nationale, dans le cadre du partenariat avec l’Observatoire régional de santé de la région PACA.
 
-### • 0,3 M€ en AE et 0,2 M€ en CP dans le domaine de la solidarité
+- 0,3 M€ en AE et 0,2 M€ en CP dans le domaine de la solidarité
 
 Les dépenses d’intervention dans ce domaine ont permis en 2019 de contribuer au financement de trois conventions d’études. L’une consistant à mobiliser et exploiter différentes sources portant sur le sujet de l’hébergement et des personnes sans domicile et les deux autres afin d’établir, d’une part, un diagnostic sur les limites de la méthode envisagée pour mesurer le non-recours aux prestations sociales, et d’autre part, à améliorer cette méthode, voire à explorer d’autres méthodes, dans la mesure des données mobilisables, en vue d’aboutir à la production d’indicateurs jugés suffisamment fiables pour être diffusés. Comme vu précédemment, le transfert de fonds de la DGCS ont permis de participer en partie à ces opérations.
 

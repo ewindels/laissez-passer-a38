@@ -1450,9 +1450,7 @@ Il est prévu une subvention pour charges de service public à l’Institut nati
 
 - 1M€ en AE = CP correspondant aux dépenses de fonctionnement de l’établissement ;
 
-- 1,6 M€ d’AE et de CP destinés à soutenir la mise en œuvre en 2011 du plan pluriannuel d’investissement mobilier
-
-(2010-2013) décidé par l’établissement ;
+- 1,6 M€ d’AE et de CP destinés à soutenir la mise en œuvre en 2011 du plan pluriannuel d’investissement mobilier (2010-2013) décidé par l’établissement ;
 
 - 0,69 M€ d’AE et 0,789 M€ de CP destinés à couvrir le coût de location de la piscine provisoire (en remplacement du centre nautique sinistré en 2008) ;
 
@@ -2112,9 +2110,7 @@ Lorient et un grand équipement à proximité de Rennes) et la Bourgogne (2 M€
 
 La création d’un institut de formation et d’accès au sport de haut niveau est prévue en Guyane (4 M€), de même que celle d’un institut du sport à la Martinique (4 M€). 3) Équipements de sports de nature :
 
-- un effort en faveur des équipements sportifs pour le développement des sports de nature est prévu en Limousin
-
-(1,75 M€) et dans le bassin de la Loire (0,5 M€) ;
+- un effort en faveur des équipements sportifs pour le développement des sports de nature est prévu en Limousin (1,75 M€) et dans le bassin de la Loire (0,5 M€) ;
 
 - dans le massif alpin, l’effort de modernisation des refuges de montagne sera accompagné. Par ailleurs, s’agissant du financement des équipements sportifs outre-mer par le CNDS, il fait l’objet de contrats pluriannuels de développement ou de contrats de projet à hauteur de 16,41 M€ se répartissant entre la Nouvelle Calédonie (contrat 2006-2010 à hauteur de 12 M€), Wallis et Futuna (contrat 2007-2011 de 1,91 M€), Mayotte (contrat 2008-2014 de 4 M€) et Saint Pierre et Miquelon (contrat 2007-2013 de 0,58 M€). Ces financements accompagnent la préparation d’évènements sportifs appelés à se dérouler outre-mer tels que les 14èmes jeux du Pacifique en Nouvelle Calédonie en 2011. Enfin, il est prévu 14,9 M€ au titre du PEI Corse 2007-2013.
 

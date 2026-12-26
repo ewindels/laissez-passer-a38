@@ -1041,7 +1041,7 @@ En complément de ces instruments traditionnels, un nouveau dispositif a été c
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION (57,70 M€)
 
-### • Sous-action n° 1-1 : Aide au portage de la presse (36,00 M€)
+### Sous-action n° 1-1 : Aide au portage de la presse (36,00 M€)
 
 L’aide au portage est destinée à soutenir le développement de ce mode de distribution des journaux qui présente, en particulier pour la presse quotidienne, un intérêt évident, mais auquel sont liées des contraintes logistiques lourdes, qu’impose une distribution régulière et très matinale.
 
@@ -1059,7 +1059,7 @@ L’aide est versée sous enveloppe.
 
 Le nombre de titres bénéficiaires est passé de 126 en 2009 à 146 en 2011, 133 en 2012 et 140 en 2013. Il s’est établi à 133 en 2014. En outre, pour la première fois, 14 réseaux de portage rattachés à un groupe de presse (12) ou indépendants (2) ont bénéficié d’une aide en 2014. Ces nombres devraient demeurer stables en 2015.
 
-### • Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (21,7 M€)
+- Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (21,7 M€)
 
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs- colporteurs (VCP) et porteurs de presse. La mesure conduit à mettre en place une exonération de charges patronales les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail au noir » et d’accompagner la montée en charge du portage. L’État compense le coût de cette exonération à la Sécurité sociale.
 
@@ -1084,7 +1084,7 @@ L’exonération de cotisations patronales, qui représente pour 2016 un taux de
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME (15,48 M€)
 
-### • Sous-action n° 2-1 : Aide aux publications nationales de presse d’information politique et générale à faibles ressources publicitaires (12,66 M€)
+- Sous-action n° 2-1 : Aide aux publications nationales de presse d’information politique et générale à faibles ressources publicitaires (12,66 M€)
 
 L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires a été étendue en 2015 aux titres nationaux d’information politique et générale de toutes périodicités, conformément à l’annonce du Président de la République. Son intitulé devient en conséquence « aide aux publications nationales de presse d’information politique et générale à faibles ressources publicitaires ».
 
@@ -1120,7 +1120,7 @@ Pour permettre l’extension de l’aide à toutes les périodicités, la dotati
 | TOTAL | 80 | 12 655 000 € | 158 187 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces (QFRPA) a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux QFRPA sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. L’aide est attribuée sous enveloppe. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles. En 2010, le décret n° 2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, Polynésie française et dans les îles Wallis-et-Futuna a admis au bénéfice du fonds les journaux édités dans les collectivités d’outre-mer.
 
@@ -1139,7 +1139,7 @@ Le nombre de bénéficiaires devrait rester stable en 2016 par rapport à 2015, 
 | TOTAL | 16 | 1 400 000 € | 87 500 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale (1,42 M€)
+- Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale (1,42 M€)
 
 L’aide à la presse hebdomadaire régionale (PHR) est destinée à conforter les titres de la presse hebdomadaire d’information politique et générale dont le maintien est utile au pluralisme d’expression et à la cohésion du tissu économique et social.
 
@@ -1155,7 +1155,7 @@ Les règles régissant le fonds d’aide à la PHR sont fixées par le décret n
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION (55,58 M€)
 
-### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (3,4 M€)
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (3,4 M€)
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004, a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé dans les imprimeries de la presse quotidienne nationale, régionale et départementale. Il est destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles.
 
@@ -1174,7 +1174,7 @@ Depuis 2006, 434 salariés de la presse quotidienne nationale (PQN) ont adhéré
 
 Le nombre d’allocataires prévus en 2016 s’élève à 55 pour la PQN et à 93 pour la PQR/PQD, après prise en compte de l’impact de la réforme des retraites sur les effectifs.
 
-### • Sous-action n° 3-2 : Aide à de la distribution de la presse (18,85 M€)
+- Sous-action n° 3-2 : Aide à de la distribution de la presse (18,85 M€)
 
 L'aide à la distribution de la presse a été réformée et divisée en deux sections par le décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1186,7 +1186,7 @@ La 2nde  section de l’aide à la distribution de la presse, qui sera dotée de
 
 Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (en 2015, Afrique sub-saharienne, Europe hors UE et Maghreb). Depuis 2008, les crédits destinés à cet objectif sont ciblés sur la seule presse d’information politique et générale.
 
-### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (3,68 M€)
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (3,68 M€)
 
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser ou moderniser le mobilier de leur point de vente. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro.
 
@@ -1195,7 +1195,7 @@ Instituée par l’article 134 de la loi de finances rectificative pour 2004, l�
 
 L’aide à la modernisation des diffuseurs a bénéficié, à la suite des États généraux de la presse écrite, d’un effort financier exceptionnel de la part de l’État, qui a relevé le montant de la dotation budgétaire accordée au dispositif. Cet effort était consenti pour trois années, de 2009 à 2011 inclus. Depuis 2012, ce relèvement exceptionnel prend donc progressivement fin, avec une dotation initiale de 6 M€ en 2012 et de 4 M€ en 2013 et en 2014. En 2015, le niveau de financement a subi une très légère baisse à 3,8 M€ (frais de gestion inclus). En 2016 la dotation budgétaire s’établit à 3,68 M€. Ainsi, avec une aide moyenne par projet évaluée en 2015 à 2 781 €, 1 604 subventions ont été attribuées, pour un montant de 4,46 M€ hors frais de gestion (commission de 6,45 % des crédits versés au titre de la rémunération de l’organisme gestionnaire de l’aide, conformément à la convention de délégation de service public du 27 mai 2010). Il est normal que les crédits attribués soient supérieurs à la dotation budgétaire, en raison du taux de réfaction lié à l’abandon de certaines procédures de demande d’aide en cours de réalisation. Les crédits effectivement versés pour couvrir ces attributions seront donc légèrement inférieurs au budget de l’aide. En moyenne en 2015, les projets mobiliers représentent un quart du nombre de subventions attribuées et les projets informatiques les trois quarts. En outre, une aide plus importante est consentie depuis 2014 pour l’informatisation des kiosques.
 
-### • Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (29,65 M€)
+- Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (29,65 M€)
 
 La création du fonds stratégique pour le développement de la presse (FSDP) par le décret n° 2012-484 du 13 avril 2012 résulte des travaux de l’instance de concertation sur la réforme des aides à la presse, réunie à l’initiative du ministre de la culture et de la communication à l’issue de la remise du rapport Cardoso en 2010. Ce fonds stratégique a été constitué par la fusion de plusieurs aides antérieures : le fonds de modernisation de la presse (FDM), le fonds d’aide au développement des services de presse en ligne (SPEL) ainsi que la 2ème section du fonds d’aide à la distribution et à la promotion de la presse française à l'étranger, qui ont été abrogés.
 

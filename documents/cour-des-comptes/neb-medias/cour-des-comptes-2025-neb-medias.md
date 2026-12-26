@@ -1816,9 +1816,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES MÉDIAS, DU LIVRE ET DES IND
 
 La réalisation de cette ambition se décline selon trois volets :
 
-- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives
-
-(ICC) ;
+- une stratégie d’accélération pour l’innovation dans les industries culturelles et créatives (ICC) ;
 
 - la Grande Fabrique de l’image, dédié aux studios de production et aux formations dans les domaines de l’image et du son ;
 

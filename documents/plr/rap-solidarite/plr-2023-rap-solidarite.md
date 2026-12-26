@@ -1427,11 +1427,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 34 035 715 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3018,11 +3014,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 712 675 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3978,11 +3970,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5185,7 +5173,7 @@ Le plafond actualisé en 2023 s’élève à 5 090,35 ETPT, tenant compte des tr
 
 - +16 ETPT au titre des délégués du préfet,
 
-- – 1 ETPT au titre de la Délégation interministérielle à l’accueil et à l’intégration des réfugiés,
+- 1 ETPT au titre de la Délégation interministérielle à l’accueil et à l’intégration des réfugiés,
 
 - +1,35 ETPT au titre de la Commission Indépendante sur l’Inceste et les Violences Sexuelles faites aux Enfants (CIIVISE).
 
@@ -5503,11 +5491,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 259 855 307 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6359,9 +6343,11 @@ ACTION 23 – Politique des ressources humaines
 
 Cette action regroupe l’ensemble des dépenses de personnel, hors masse salariale, suivantes :
 
-– les dépenses de formation et d’action sociale de l’ensemble des personnels d’administration centrale rémunérés par le programme ; – les dépenses d’accompagnement du management et des organisations ; – les frais liés à la médecine de prévention et les actions liées aux conditions de travail ;
+- les dépenses de formation et d’action sociale de l’ensemble des personnels d’administration centrale rémunérés par le programme ;
+- les dépenses d’accompagnement du management et des organisations ;
+- les frais liés à la médecine de prévention et les actions liées aux conditions de travail ;
 
-– les dépenses de remboursement des personnels mis à disposition et de gratification des stagiaires.
+- les dépenses de remboursement des personnels mis à disposition et de gratification des stagiaires.
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

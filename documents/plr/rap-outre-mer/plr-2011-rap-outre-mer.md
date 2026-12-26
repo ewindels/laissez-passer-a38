@@ -2622,37 +2622,21 @@ Action n°09 (4,25 %)
 
 La finalité de ce programme est d’améliorer les conditions de vie des populations outre-mer en facilitant l'accès au logement, en participant à l’aménagement des territoires et en concrétisant le principe de continuité territoriale. L’amélioration des conditions de vie se traduit aussi par la construction d’infrastructures sanitaires et sociales adaptées et d’équipements culturels modernisés. Ce programme s’inscrit dans la réalité géographique et économique des collectivités territoriales d’outre-mer, différente de celle des régions métropolitaines en raison notamment de leur insularité (hors Guyane), de leur éloignement et de leur dimension réduite. Ces particularités territoriales, associées à une croissance démographique forte, génèrent un certain nombre de déséquilibres qu’il convient de réduire. Ainsi, par exemple, l’offre de logements décents et de logements sociaux demeure insuffisante au regard des besoins. De même, l’éloignement représente un handicap structurel, qui peut restreindre l’accès à l’enseignement supérieur et de manière générale, aux échanges éducatifs, sportifs et culturels. Les mesures en faveur de la continuité territoriale répondent dans ce contexte à une attente forte des populations. Enfin, au titre de la solidarité nationale, l’Etat appuie les collectivités territoriales dans l’exercice de leurs missions en raison des contraintes spécifiques auxquelles elles sont soumises. Ce programme, dont le responsable est le délégué général à l’outre-mer, est géré au travers de 11 budgets opérationnels de programme (BOP) dont 1 BOP central et 10 BOP territoriaux. Le présent programme se décline en huit actions :
 
-- Action n°01 : « Logement ». Cette action vise à accroître qualitativement et quantitativement l’offre de logements
+- Action n°01 : « Logement ». Cette action vise à accroître qualitativement et quantitativement l’offre de logements sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique.
 
-sociaux, à accompagner les politiques d’aménagement et de rénovation urbains, à résorber l’habitat insalubre et à améliorer la sécurité du parc social antillais à l’égard du risque sismique.
+- Action n°02 : « Aménagement du territoire ». Elle inclut les mesures relatives à l’animation et au suivi des contrats de projet et conventions de développement, ainsi que la participation à l’ensemble des financements des acteurs publics en matière d’infrastructures et d’aménagement.
 
-- Action n°02 : « Aménagement du territoire ». Elle inclut les mesures relatives à l’animation et au suivi des contrats
+- Action n°03 : « Continuité territoriale ». Elle regroupe des mesures relatives au désenclavement avec la métropole, aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité.
 
-de projet et conventions de développement, ainsi que la participation à l’ensemble des financements des acteurs publics en matière d’infrastructures et d’aménagement.
+- Action n°04 : « Sanitaire, social, culture, jeunesse et sports ». Elle met en œuvre des dispositifs de prévention et d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport.
 
-- Action n°03 : « Continuité territoriale ». Elle regroupe des mesures relatives au désenclavement avec la métropole,
+- Action n°06 : « Collectivités territoriales ». Elle comporte diverses mesures d'accompagnement financier et de dotations au profit des collectivités territoriales d'outre-mer. Elle finance également des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles.
 
-aux liaisons entre les collectivités d’une même zone géographique et aux dessertes internes à une même collectivité.
+- Action n°07 : « Insertion économique et coopération régionales ». Elle permet la mise en place de contreparties de l'État au financement des actions de coopération territoriale, dans le cadre de l'objectif « coopération territoriale européenne » des fonds structurels, encourage les dispositions permettant aux régions et collectivités d'outre-mer de mieux s'insérer, au plan économique, dans leur espace régional, par des actions conjointes avec les pays de leur zone géographique, et alimente les fonds de coopération régionale.
 
-- Action n°04 : « Sanitaire, social, culture, jeunesse et sports ». Elle met en œuvre des dispositifs de prévention et
+- Action n°08 : « Fonds exceptionnel d’investissement ». Créé par la loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009, ce fonds vise à permettre la réalisation d’équipements structurants non prévus dans le cadre des contrats de projets et de développement, en vue de favoriser le développement des outre-mer, dans le cadre d’un partenariat financier avec les collectivités territoriales.
 
-d’éducation en matière sanitaire et sociale, ainsi que d’aides aux personnes âgées et aux associations intervenant dans ces domaines. Le financement des services de santé dans les collectivités d’outre-mer concerne principalement l’agence de santé des îles Wallis-et-Futuna. En matière de protection sociale, l’action vise notamment à assurer un dispositif d’accès aux soins pour les plus démunis à Mayotte. Elle regroupe également les interventions en faveur de la jeunesse, de l’éducation, de la culture et du sport.
-
-- Action n°06 : « Collectivités territoriales ». Elle comporte diverses mesures d'accompagnement financier et de
-
-dotations au profit des collectivités territoriales d'outre-mer. Elle finance également des mesures de secours et d'indemnisation au profit des populations, des entreprises et des infrastructures victimes de catastrophes naturelles.
-
-- Action n°07 : « Insertion économique et coopération régionales ». Elle permet la mise en place de contreparties de
-
-l'État au financement des actions de coopération territoriale, dans le cadre de l'objectif « coopération territoriale européenne » des fonds structurels, encourage les dispositions permettant aux régions et collectivités d'outre-mer de mieux s'insérer, au plan économique, dans leur espace régional, par des actions conjointes avec les pays de leur zone géographique, et alimente les fonds de coopération régionale.
-
-- Action n°08 : « Fonds exceptionnel d’investissement ». Créé par la loi pour le développement économique des
-
-outre-mer (LODEOM) du 27 mai 2009, ce fonds vise à permettre la réalisation d’équipements structurants non prévus dans le cadre des contrats de projets et de développement, en vue de favoriser le développement des outre-mer, dans le cadre d’un partenariat financier avec les collectivités territoriales.
-
-- Action n°09 : « Appui à l’accès aux financements bancaires ». Cette action vise à faciliter la mise en œuvre de
-
-politiques publiques par l’intermédiaire d’une intervention financière ou technique de l’Agence française de développement au profit des collectivités territoriales.
+- Action n°09 : « Appui à l’accès aux financements bancaires ». Cette action vise à faciliter la mise en œuvre de politiques publiques par l’intermédiaire d’une intervention financière ou technique de l’Agence française de développement au profit des collectivités territoriales.
 
 <!-- p. 83 -->
 <!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 83 -->
@@ -3867,9 +3851,7 @@ Toutefois, des marges dégagées en fin de gestion 2010 ayant permis de verser p
 
 - 0,25 M€ en AE et CP ont été consommés à Saint-Pierre-et-Miquelon ;
 
-- 5,52 M€ en AE et 7,82 M€ en CP ont permis de solder les conventions signées avant 2011 avec le CNOUS
-
-(2,33 M€ en AE et  3,18 M€ en CP) et avec LADOM (3,19 M€ en AE et  4,64 M€ en CP) pour la gestion de l’ancien dispositif du passeport-mobilité étudiants. Ces crédits ont permis de faciliter les déplacements de 93 170 ressortissants d’outre-mer (contre 77 609 bénéficiaires des anciens dispositifs en 2010), répartis comme suit :
+- 5,52 M€ en AE et 7,82 M€ en CP ont permis de solder les conventions signées avant 2011 avec le CNOUS (2,33 M€ en AE et 3,18 M€ en CP) et avec LADOM (3,19 M€ en AE et 4,64 M€ en CP) pour la gestion de l’ancien dispositif du passeport-mobilité étudiants. Ces crédits ont permis de faciliter les déplacements de 93 170 ressortissants d’outre-mer (contre 77 609 bénéficiaires des anciens dispositifs en 2010), répartis comme suit :
 
 <!-- tableau id=p113-t527 pages=113 -->
 Nombre de bénéficiaires du FCT en 2011
@@ -4104,9 +4086,7 @@ Elle s’élevait à 0,9 M€ en 2011 et concernait diverses actions, notamment 
 
 - le festival international du cinéma de Guadeloupe (20 000 €) ;
 
-- la 3ème campagne de recherches de l'Oiseau blanc et du Ravenel au large de Saint-Pierre-et-Miquelon
-
-(30 000 €) ;
+- la 3ème campagne de recherches de l'Oiseau blanc et du Ravenel au large de Saint-Pierre-et-Miquelon (30 000 €) ;
 
 - les trophées Mix Art de la diversité culturelle en Guyane (40 000 €). Avec pour objectif la valorisation de l’outre-mer, les services centraux du ministère financent depuis 1980 un programme de soutien à la production audiovisuelle en versant des subventions au centre national de la cinématographie. Le choix des œuvres ainsi que les montants attribués restent du ressort du ministère.
 
@@ -4412,9 +4392,7 @@ En 2011, la consommation de La Réunion au titre du Fonds de coopération régio
 
 Dans le cadre des trois plus importantes thématiques, peuvent être cités les projets suivants :
 
-- santé : analyse des risques toxiques du développement des cyanobactéries et microalgues benthiques marines
-
-(42 756 €), porté par l’ARVAM et concernant Madagascar ; missions médicales et formation des professionnels de santé (Seychelles, pour 10 950 €) ; l'exposition prénatale à l'alcool, un risque sous-estimé (Madagascar pour 16 500 €), l'exposition prénatale à l'alcool, vers une prise de conscience (Maurice et Rodrigues, pour 15 000 €) ;
+- santé : analyse des risques toxiques du développement des cyanobactéries et microalgues benthiques marines (42 756 €), porté par l’ARVAM et concernant Madagascar ; missions médicales et formation des professionnels de santé (Seychelles, pour 10 950 €) ; l'exposition prénatale à l'alcool, un risque sous-estimé (Madagascar pour 16 500 €), l'exposition prénatale à l'alcool, vers une prise de conscience (Maurice et Rodrigues, pour 15 000 €) ;
 
 - éducation : formation des spécialistes en télédétection appliquée à la gestion des risques naturels, porté par l’Université de la Réunion (36 400 €), et concernant Madagascar ; l’appui au renforcement des capacités techniques et commerciales des artisans malgaches et comoriens, porté par le CIEP (31 400 €) ;
 
@@ -4884,9 +4862,7 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 
 - des crédits de personnel relatifs à la gestion des ressources humaines ;
 
-- des crédits immobiliers et de fonctionnement de la direction de l’évaluation de la performance, et des affaires financières et immobilières
-
-(DEPAFI) ;
+- des crédits immobiliers et de fonctionnement de la direction de l’évaluation de la performance, et des affaires financières et immobilières (DEPAFI) ;
 
 - et des crédits de contentieux. Le programme « Conditions de vie outre-mer» bénéficie par ailleurs de l’affectation directe des crédits de personnel de la DEGEOM, inscrits à l’action 4 « Pilotage des ressources humaines » du programme « Conduite et pilotage des politiques de l’Intérieur ». Le programme « Conditions de vie outre-mer» n’est à l’origine d’aucun déversement de crédit vers d’autres programmes. ANALYSE DES RÉSULTATS
 

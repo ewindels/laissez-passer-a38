@@ -730,11 +730,17 @@ Commentaires techniques
 
 Source des données : Audit externe, Agence France Trésor Mode de calcul : Nombre d’incidents ou infractions au cahier interne de procédures Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information.
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information.
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
@@ -1063,7 +1069,9 @@ Conformément à l’article 28 de la loi organique n°2001-692 relative aux loi
 
 En ce qui concerne la charge de la dette, ces deux comptabilités aboutissent généralement à des résultats différents. Les écarts entre les deux approches tiennent :
 
-– au traitement différent des intérêts : alors que la comptabilité budgétaire repose sur des enregistrements ponctuels (versement des intérêts à chaque date anniversaire, par exemple), la comptabilité générale enregistre les charges en continu et étale les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru) ; – au retraitement des primes et décotes à l’émission : ignorées dans le calcul de la charge budgétaire (ces primes et décotes sont considérées, conformément à l’article 25 de la loi organique n°2001-692 relative aux lois de finances, comme des ressources et charges de trésorerie), ces primes et décotes font l’objet en comptabilité générale d’un étalement sur la durée de vie des titres venant, selon le cas, alléger ou alourdir les charges faciales (pour un titre portant 3 % d’intérêt facial et émis au taux actuariel de 1 %, la charge budgétaire annuelle sera de 3 % alors que la charge en droits constatés sera in fine de 1 %, soit 3 % de charge faciale moins 2 % d’allègement lié à la prime d’émission) ; – à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, sont retenues les références d’inflation aux dates anniversaire, soit essentiellement le 25 juillet. En comptabilité générale, sont retenues les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux glissements annuels des indices de prix de mai et d’octobre).
+- au traitement différent des intérêts : alors que la comptabilité budgétaire repose sur des enregistrements ponctuels (versement des intérêts à chaque date anniversaire, par exemple), la comptabilité générale enregistre les charges en continu et étale les versements ponctuels d’intérêt sur toute la période pendant laquelle ils ont couru) ;
+- au retraitement des primes et décotes à l’émission : ignorées dans le calcul de la charge budgétaire (ces primes et décotes sont considérées, conformément à l’article 25 de la loi organique n°2001-692 relative aux lois de finances, comme des ressources et charges de trésorerie), ces primes et décotes font l’objet en comptabilité générale d’un étalement sur la durée de vie des titres venant, selon le cas, alléger ou alourdir les charges faciales (pour un titre portant 3 % d’intérêt facial et émis au taux actuariel de 1 %, la charge budgétaire annuelle sera de 3 % alors que la charge en droits constatés sera in fine de 1 %, soit 3 % de charge faciale moins 2 % d’allègement lié à la prime d’émission) ;
+- à des références différentes pour le calcul des provisions pour charge d’indexation du capital des titres indexés : en comptabilité budgétaire, sont retenues les références d’inflation aux dates anniversaire, soit essentiellement le 25 juillet. En comptabilité générale, sont retenues les références d’inflation en fin d’exercice, soit le 31 décembre (les références au 25 juillet et au 31 décembre correspondent, à peu de choses près, aux glissements annuels des indices de prix de mai et d’octobre).
 
 Le calcul des déficits publics en comptabilité nationale retient pour la charge de la dette (charge maastrichtienne) le chiffrage établi conformément à la comptabilité générale.
 
@@ -1119,7 +1127,8 @@ Les crédits, évaluatifs, alloués au programme 117 « Charge de la dette et tr
 
 Les révisions ont porté essentiellement sur la dette négociable, pour tenir compte :
 
-– d’une inflation plus faible qu’anticipé : en LFI, l’estimation de charge d’indexation du capital des titres indexés reposait sur un rythme d’augmentation des prix de 0,9 % en France et de 1,1 % en zone euro ; les relevés en date anniversaire des titres le 25 juillet ont finalement donné lieu à un allègement de 1,4 Md€ ; – du maintien à très bas niveau des taux d’intérêt à court terme : en LFI, l’estimation de charge pour les BTF reposait sur un scénario de retour progressif du taux à 3 mois vers le taux de refinancement de la BCE
+- d’une inflation plus faible qu’anticipé : en LFI, l’estimation de charge d’indexation du capital des titres indexés reposait sur un rythme d’augmentation des prix de 0,9 % en France et de 1,1 % en zone euro ; les relevés en date anniversaire des titres le 25 juillet ont finalement donné lieu à un allègement de 1,4 Md€ ;
+- du maintien à très bas niveau des taux d’intérêt à court terme : en LFI, l’estimation de charge pour les BTF reposait sur un scénario de retour progressif du taux à 3 mois vers le taux de refinancement de la BCE
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
@@ -1215,7 +1224,9 @@ BTF. La charge budgétaire est devenue négative sur une année entière (en 201
 
 Au total, la charge de la dette négociable au sens strict (OAT, BTAN et BTF) a diminué de 1,1 Md€ entre 2014 et 2015, cette évolution globale se décomposant comme suit :
 
-– un effet volume défavorable (impact de +1,3 Md€ sur la charge), lié à l’augmentation de la dette à moyen et long terme ; – un effet taux et un effet inflation favorables (impacts respectifs de -1,8 Md€ et de -0,5 Md€ sur la charge) ; – un effet calendaire favorable (impact de -0,1 Md€).
+- un effet volume défavorable (impact de +1,3 Md€ sur la charge), lié à l’augmentation de la dette à moyen et long terme ;
+- un effet taux et un effet inflation favorables (impacts respectifs de -1,8 Md€ et de -0,5 Md€ sur la charge) ;
+- un effet calendaire favorable (impact de -0,1 Md€).
 
 <!-- p. 39 -->
 <!-- entete-page: PLR 2015 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 39 -->
@@ -2787,9 +2798,7 @@ Le montant des annulations/ouvertures de crédits s’est élevé à -202,6 M€
 
 - le décret n°2015-1545 du 27 novembre 2015 pour un montant de -193,06 M€ en AE et -163,73 M€ en CP sur des crédits devenus sans emploi compte tenu de la sous-exécution observée sur les primes d'épargne-logement en 2015 ;
 
-- la loi de finances rectificative du 17 décembre 2015 pour un montant de -10 M€ en AE et -39,3 M€ en CP
-
-et ii) un report de crédits de +50,46 M€ en AE=CP (arrêté du 26 mars 2015).
+- la loi de finances rectificative du 17 décembre 2015 pour un montant de -10 M€ en AE et -39,3 M€ en CP et ii) un report de crédits de +50,46 M€ en AE=CP (arrêté du 26 mars 2015).
 
 <!-- p. 87 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 87 -->

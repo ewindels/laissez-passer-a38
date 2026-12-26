@@ -2147,9 +2147,7 @@ A la fin de l’année 2006, l’État a mis en place avec les partenaires socia
 
 ### OBJECTIF 2 : Favoriser l’insertion par le logement des personnes en grande difficulté
 
-- INDICATEUR 2.1 : Pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion - INDICATEUR 2.2 : Pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale
-
-(CHRS) ayant accédé à un logement social
+- INDICATEUR 2.1 : Pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion - INDICATEUR 2.2 : Pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
 
 ### OBJECTIF 3 : Veiller à une bonne information du public dans le domaine du logement
 
@@ -2360,9 +2358,7 @@ L’aide personnalisée au logement (APL), créée par la loi du 3 janvier 1977,
 
 - PAP - ou prêts conventionnés/prêts à l’accession sociale - PC/PAS) ;
 
-- en secteur locatif : les logements ou les logements-foyers conventionnés, financés avec des prêts locatifs aidés
-
-(PLA) auxquels ont succédé les prêts locatifs à usage social (PLUS), des prêts locatifs sociaux (PLS) ou des prêts PAP ou PC locatifs, les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale – PALULOS – ou Agence nationale de l’habitat – ANAH –), ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
+- en secteur locatif : les logements ou les logements-foyers conventionnés, financés avec des prêts locatifs aidés (PLA) auxquels ont succédé les prêts locatifs à usage social (PLUS), des prêts locatifs sociaux (PLS) ou des prêts PAP ou PC locatifs, les logements conventionnés à l’occasion de l’attribution de subventions à l’amélioration (prime à l’amélioration des logements à usage locatif et à occupation sociale – PALULOS – ou Agence nationale de l’habitat – ANAH –), ainsi que les logements existants, conventionnés sans travaux, appartenant à des organismes d’habitation à loyer modéré ou des sociétés d’économie mixte ou appartenant à d’autres bailleurs lorsque les logements ont bénéficié avant 1977 des anciennes aides de l’État.
 
 Son financement est assuré par des contributions du fonds national des prestations familiales (FNPF), du fonds de financement des prestations sociales agricoles (FFIPSA) ainsi que par une contribution de l’État inscrite au présent programme et des cotisations versées par les employeurs.
 
@@ -2921,9 +2917,7 @@ Il convient enfin de préciser que même si aucun indicateur ne figure au titre 
 
 ### OBJECTIF 1 : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-- INDICATEUR 1.1 : Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue - INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue - INDICATEUR 1.3 : Pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat
-
-(ANAH) par zones (en zone tendue, moyennement tendue et détendue) - INDICATEUR 1.4 : Pourcentage de logements conventionnés sans travaux par zone
+- INDICATEUR 1.1 : Pourcentage des demandeurs de logement social pour lesquels l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue - INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue - INDICATEUR 1.3 : Pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale de l’habitat (ANAH) par zones (en zone tendue, moyennement tendue et détendue) - INDICATEUR 1.4 : Pourcentage de logements conventionnés sans travaux par zone
 
 ### OBJECTIF 2 : Mieux répartir les logements sociaux au sein des agglomérations
 

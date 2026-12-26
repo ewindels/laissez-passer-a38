@@ -2390,11 +2390,11 @@ La liaison L2 est une voie rapide urbaine reliant les autoroutes A7 au Nord et A
 
 La rocade L2 répond aux besoins suivants :
 
-· reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
+- reconquérir les voiries du centre-ville en les allégeant du trafic automobile et de la pollution. La L2 participera également au soulagement du trafic sur les sections terminales des autoroutes A7 et A50, en limitant leur fonction à l’accès au centre-ville ;
 
-· améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
+- améliorer la qualité de vie des habitants des quartiers traversés notamment en supprimant l’effet de coupure de l’avenue Allende existante, en atténuant les nuisances (bruit, pollution) et en développant des modes doux de circulation ;
 
-· permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
+- permettre le développement de modes de transports collectifs dans les secteurs traversés et, éventuellement à terme, sur le tracé même de la L2 en préservant la possibilité d’affecter une voie réservée aux bus.
 
 ##### Périmètre du projet et son état d’avancement
 
@@ -2423,11 +2423,11 @@ c) Les coûts de fonctionnement, financés par l’État seul : ces coûts sont
 
 Outre le programme fonctionnel, les objectifs principaux de performance assignés au titulaire sont les suivants :
 
-· entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
+- entretenir, maintenir et renouveler les ouvrages et les équipements de l’autoroute L2 afin d’assurer la disponibilité, la sécurité et la pérennité de l’infrastructure ;
 
-· respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
+- respecter les engagements pris par l’État dans le cadre des procédures de déclaration d’utilité publique, notamment sur les enjeux de développement durable ;
 
-· faciliter l’exercice des missions de service public par l’exploitant.
+- faciliter l’exercice des missions de service public par l’exploitant.
 
 <!-- tableau id=p069-t454 pages=69 unite="(en millions d’euros)" lignes=AE|CP -->
 |  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
@@ -2989,7 +2989,15 @@ Les fonds de concours de l’AFITF pourront notamment être utilisés pour finan
 <!-- p. 82 -->
 <!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
-Dans le cadre du programme de régénération des ouvrages d’art via les crédits du plan de Relance, les opérations suivantes pourront consommer quelques CP en 2024 : • Réparation du viaduc du Riou Bourdon RN94 – région Provence-Alpes-Côte d’Azur (travaux qui se poursuivent au-delà de 2023) • Réparation du viaduc d’Autreville Phase 1 (A31) – région Grand Est • Réparation de l’OA111 sur le tronc commun A86-A3 – région Île-de-France • Réparation des murs en terre armée sur A126 – région Île-de-France • Réparation du pont Puig – région Occitanie • Réparation du viaduc de la Somme A28 – région Normandie • Réparation du pont de Kourou – RN1 – région Guyane
+Dans le cadre du programme de régénération des ouvrages d’art via les crédits du plan de Relance, les opérations suivantes pourront consommer quelques CP en 2024 :
+
+- Réparation du viaduc du Riou Bourdon RN94 – région Provence-Alpes-Côte d’Azur (travaux qui se poursuivent au-delà de 2023)
+- Réparation du viaduc d’Autreville Phase 1 (A31) – région Grand Est
+- Réparation de l’OA111 sur le tronc commun A86-A3 – région Île-de-France
+- Réparation des murs en terre armée sur A126 – région Île-de-France
+- Réparation du pont Puig – région Occitanie
+- Réparation du viaduc de la Somme A28 – région Normandie
+- Réparation du pont de Kourou – RN1 – région Guyane
 
 ###### Aménagements de sécurité et démarche « Sécurité des usagers sur le réseau existant » (SURE) :
 
@@ -14008,9 +14016,7 @@ Cette action regroupe depuis 2021 :
 
 - le financement des études relatives au domaine de l’énergie et plus particulièrement les études financières, juridiques, environnementales et techniques liées aux projets éoliens en mer ainsi que les dépenses liées à l’organisation des débats publics et les dépenses relatives aux barrages hydroélectriques ;
 
-- le financement des frais de gestion liés aux contentieux fiscaux liés à la contribution au service public de l’énergie
-
-(CSPE) antérieure à la réforme intervenue au 1er janvier 2016.
+- le financement des frais de gestion liés aux contentieux fiscaux liés à la contribution au service public de l’énergie (CSPE) antérieure à la réforme intervenue au 1er janvier 2016.
 
 Les moyens de la politique de l’énergie s’appuient sur la DGEC ainsi que sur le réseau des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), dont les crédits de fonctionnement figurent au programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables ».
 
@@ -18042,9 +18048,7 @@ Les perspectives 2024 de l’ENPC, telles qu’inscrites au contrat d’objectif
 
 - maintien des liens privilégiés avec plusieurs autres acteurs majeurs de l’enseignement supérieur (PSL, ENS, etc.) conformément aux recommandations du Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur ;
 
-- maintien du classement dans le Top 5 des écoles françaises d’ingénieur (L’Étudiant) et dans le Top 250 international
-
-(QS University Rankings ; Times Higher Éducation) ;
+- maintien du classement dans le Top 5 des écoles françaises d’ingénieur (L’Étudiant) et dans le Top 250 international (QS University Rankings ; Times Higher Éducation) ;
 
 - obtention du label « Développement durable et responsabilité sociétale » ;
 
@@ -18135,9 +18139,7 @@ Conseil d’administration (35 membres) :
 
 TPE, personnalités représentant l’enseignement supérieur et la recherche, personnalités issues des associations, des organisations syndicales et à titre personnel) ;
 
-- 14 membres élus (enseignants dont l’école n’est pas l’employeur principal, chercheurs et enseignants internes, personnels administratif et technique, doctorants, étudiants de 3e année, masters, certificat d’études supérieures
-
-(CES), étudiants de 2e année, étudiants de 1re année).
+- 14 membres élus (enseignants dont l’école n’est pas l’employeur principal, chercheurs et enseignants internes, personnels administratif et technique, doctorants, étudiants de 3e année, masters, certificat d’études supérieures (CES), étudiants de 2e année, étudiants de 1re année).
 
 Contrôleur budgétaire : CBCM au MTECT (contrôle budgétaire a posteriori)
 

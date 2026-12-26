@@ -262,9 +262,9 @@ Le gouvernement a engagé dès 2018 une concertation nationale visant à étudie
 
 En effet, une approche renouvelée des politiques de prévention et de lutte contre la pauvreté ne saurait être seulement fondée sur le soutien aux ressources des ménages mais doit mobiliser de nouveaux leviers, par exemple la réduction des coûts de biens et services les plus essentiels, et en particulier l’alimentation. L’accès à la cantine et aux petits déjeuners restent encore entravé par des obstacles économiques. Il s’agira donc, dans le cadre de la stratégie de lutte contre la pauvreté, de :
 
-### • Proposer une tarification sociale pour l'accès à la cantine ; via la création d’un fonds d’aide aux communes.
+- Proposer une tarification sociale pour l'accès à la cantine ; via la création d’un fonds d’aide aux communes.
 
-### • Proposer des petits-déjeuners pour tous, via une aide aux communes de moins de 10 000 habitants, avec pour visée de réduire fortement les inégalités alimentaires pour le premier repas de la journée,
+- Proposer des petits-déjeuners pour tous, via une aide aux communes de moins de 10 000 habitants, avec pour visée de réduire fortement les inégalités alimentaires pour le premier repas de la journée,
 
 En outre, le programme 304 porte l’aide alimentaire, politique qui concourt à la lutte contre la pauvreté et permet d’initier des démarches d’inclusion. Le Fonds européen d’aide aux plus démunis (FEAD) contribue à la mise en œuvre de cette politique. Pour la programmation 2014-2020 du FEAD la France bénéficie d’une enveloppe financière d’un montant total de 587,4 M€ (après l’Italie (788,9 M€) et l’Espagne (662,8 M€).
 
@@ -745,9 +745,10 @@ L‘indicateur ci-dessus permet non seulement de refléter les effets des actual
 
 Le taux d’effort net de l’ensemble des ménages allocataires est ainsi proche de la stabilité entre 2016 et 2017. La prévision pour 2018 est actualisée pour prendre en compte la situation fin 2017, qui n’était pas connue lors de l’élaboration du PAP 2018, ainsi que l’impact détaillé des mesures adoptées en d loi de finances pour 2018. Les prévisions pour 2019 et 2020 intègrent notamment :
 
-·         les revalorisations forfaitaire des barèmes de 0.3% prévus sur ces deux années ;
+- les revalorisations forfaitaire des barèmes de 0.3% prévus sur ces deux années ;
 
-·         la revalorisation des loyers des parcs privé et social dans la limite des plafonds en vigueur ; ·         la réforme de « contemporanéisation » des ressources utilisées pour le calcul des APL, qui sera mise en place au premier semestre 2019.
+- la revalorisation des loyers des parcs privé et social dans la limite des plafonds en vigueur ;
+- la réforme de « contemporanéisation » des ressources utilisées pour le calcul des APL, qui sera mise en place au premier semestre 2019.
 
 La réforme de « contemporanéisation » des ressources présente un fort impact technique sur l’indicateur car la réforme change la période de référence des ressources prise en compte pour le calcul des aides versées et du taux d’effort. A ce stade, à titre conservatoire et dans l’attente de la finalisation de travaux de simulation en cours, les prévisions de l’indicateur pour 2018 sont maintenues en 2019 et 2020. Ces prévisions seront fiabilisées et ajustées à l’occasion du prochain projet annuel de performance.
 
@@ -5020,9 +5021,9 @@ Depuis le 1er janvier 2016, à la suite du transfert des crédits des organismes
 
 Des travaux sont en cours avec les Fédérations représentatives du secteur pour poursuivre le travail de simplification du dispositif de financement, notamment en ce qui concerne l’assiette des ressources, les indicateurs et le barème de participation. Dans cette perspective, une étude sera lancée au second semestre 2018 portant sur les coûts des mesures de protection juridique. Deux volets seront plus particulièrement étudiés :
 
-·         la détermination du coût horaire des mesures de protection à partir de la charge de travail liée aux missions de MPJM et ce, quel que soit le MJPM qui exerce les mesures ;
+- la détermination du coût horaire des mesures de protection à partir de la charge de travail liée aux missions de MPJM et ce, quel que soit le MJPM qui exerce les mesures ;
 
-·         la détermination du coût des mesures de protection à partir des charges MJPM. Le rapport final de l’étude est attendu pour le second semestre 2019.
+- la détermination du coût des mesures de protection à partir des charges MJPM. Le rapport final de l’étude est attendu pour le second semestre 2019.
 
 Afin d’ajuster la couverture financière entre fonds publics et privés tout en garantissant aux bénéficiaires les plus fragiles une exonération de leur participation, une réforme du barème de participation des personnes protégées a été conduite en 2018.
 
@@ -5115,13 +5116,13 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 
 L’appui au dispositif d’accueil et d’orientation des mineurs non accompagnés (MNA) ;
 
-·       Le développement des démarches d’adoption internationale par le biais notamment de l’agence française de l’adoption (AFA) ;
+- Le développement des démarches d’adoption internationale par le biais notamment de l’agence française de l’adoption (AFA) ;
 
-·       Le groupement d’intérêt public pour l’enfance en danger (GIPED), composé du service national d’accueil téléphonique pour l’enfance en danger (SNATED) et de l’observatoire national pour la protection de l’enfance (ONPE) ;
+- Le groupement d’intérêt public pour l’enfance en danger (GIPED), composé du service national d’accueil téléphonique pour l’enfance en danger (SNATED) et de l’observatoire national pour la protection de l’enfance (ONPE) ;
 
-·       Le soutien à des têtes de réseaux associatifs partenaires dans le domaine de la protection et de l’accompagnement de l’enfance, de l’adolescence et des familles vulnérables ;
+- Le soutien à des têtes de réseaux associatifs partenaires dans le domaine de la protection et de l’accompagnement de l’enfance, de l’adolescence et des familles vulnérables ;
 
-·       Le soutien aux dispositifs en faveur des jeunes constitués principalement par les points d’accueil et d’écoute jeunes (PAEJ).
+- Le soutien aux dispositifs en faveur des jeunes constitués principalement par les points d’accueil et d’écoute jeunes (PAEJ).
 
 Le montant total des crédits s’élève à 156,1 M€ en AE et en CP contre 143 M€ en LFI 2018. Cette hausse des crédits de l’action 17 résulte comme l’année précédente de l’augmentation du nombre de mineurs non accompagnés bénéficiant du dispositif d’accueil et d’orientation ainsi que l’augmentation des moyens alloués aux Points accueil écoute jeunes (PAEJ) dans le cadre de la stratégie de lutte contre la pauvreté.
 
@@ -5204,12 +5205,13 @@ De même, l’institution de la carte mobilité inclusion (CMI) représente une 
 
 Au final, ces réformes permettent :
 
-➢ l’amélioration du service rendu à l’usager, par la simplification de ses démarches et le raccourcissement des délais de délivrance de la carte ;
+- l’amélioration du service rendu à l’usager, par la simplification de ses démarches et le raccourcissement des délais de délivrance de la carte ;
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Inclusion sociale 139 DPT -->
 
-➢ l’amélioration de la lutte contre la fraude par la sécurisation, la simplification et la modernisation des processus de production des cartes et des titres eux-mêmes ; ➢ l’allègement du travail des MDPH leur permettant de se recentrer sur des tâches à plus forte valeur ajoutée pour les usagers. Déchargées de tâches chronophages qui ne sont pas leur cœur de métier, les MDPH bénéficieront ainsi à terme de gains de productivité et d’économies de gestion réels, leur permettant de mobiliser leurs moyens sur le traitement des situations les plus complexes.
+- l’amélioration de la lutte contre la fraude par la sécurisation, la simplification et la modernisation des processus de production des cartes et des titres eux-mêmes ;
+- l’allègement du travail des MDPH leur permettant de se recentrer sur des tâches à plus forte valeur ajoutée pour les usagers. Déchargées de tâches chronophages qui ne sont pas leur cœur de métier, les MDPH bénéficieront ainsi à terme de gains de productivité et d’économies de gestion réels, leur permettant de mobiliser leurs moyens sur le traitement des situations les plus complexes.
 
 Ces dernières années, plusieurs autres mesures de simplification ont été mises en œuvre telles que :
 
@@ -5401,11 +5403,11 @@ Le programme « Aide à l’accès au logement » finance les aides accordées d
 
 Ce programme de solidarité concourt au financement :
 
-– des aides personnelles au logement qui ont pour finalité, dans le secteur locatif privé ou social comme dans le secteur de l’accession, de réduire les dépenses de logement (loyers ou mensualités d’emprunt et charges) des ménages aux ressources modestes afin de les rendre supportables ;
+- des aides personnelles au logement qui ont pour finalité, dans le secteur locatif privé ou social comme dans le secteur de l’accession, de réduire les dépenses de logement (loyers ou mensualités d’emprunt et charges) des ménages aux ressources modestes afin de les rendre supportables ;
 
-– de la garantie des risques locatifs (GRL) pour les locataires qui sont à la charge de l’État dans ce dispositif ;
+- de la garantie des risques locatifs (GRL) pour les locataires qui sont à la charge de l’État dans ce dispositif ;
 
-– des aides accordées à des associations qui jouent un rôle important dans la mise en œuvre du droit au logement, en facilitant l’accès des ménages à l’information, au droit et à la gouvernance dans le domaine du logement.
+- des aides accordées à des associations qui jouent un rôle important dans la mise en œuvre du droit au logement, en facilitant l’accès des ménages à l’information, au droit et à la gouvernance dans le domaine du logement.
 
 En aidant les ménages aux ressources modestes à faire face à leurs dépenses, et en les accompagnant dans leurs démarches pour l’accès au logement, ce programme participe à la mise en œuvre du droit au logement opposable (DALO) instauré par la loi n° 2007-290 du 5 mars 2007.
 
@@ -5572,21 +5574,21 @@ En 2019, 85 M€ permettront de mettre en œuvre des mesures financées par le p
 
 Ces mesures de la feuille de route adoptée en Conseil des ministres le 18 juillet 2018 sont les suivantes :
 
-·   Programme de réussite éducative renforcé dans le cadre de « cités éducatives » ;
+- Programme de réussite éducative renforcé dans le cadre de « cités éducatives » ;
 
-·   Deux adultes par classe de maternelle ;
+- Deux adultes par classe de maternelle ;
 
-·   Créer 1000 postes supplémentaires d’adultes-relais à partir de 2019 ;
+- Créer 1000 postes supplémentaires d’adultes-relais à partir de 2019 ;
 
-·   Doubler le nombre de coordonnateurs associatifs (FONJEP) dès 2019 ;
+- Doubler le nombre de coordonnateurs associatifs (FONJEP) dès 2019 ;
 
-·   Attribuer 15 M€ supplémentaires aux associations nationales les plus structurantes ;
+- Attribuer 15 M€ supplémentaires aux associations nationales les plus structurantes ;
 
-·   Lancer une opération de testing sur les embauches dans les grandes entreprises ;
+- Lancer une opération de testing sur les embauches dans les grandes entreprises ;
 
-·   Porter à  100 000 le nombre de jeunes des quartiers accompagnés dans leur insertion professionnelle, en mobilisant les Cordées de la réussite, le parrainage et le tutorat dès 2018 ;
+- Porter à 100 000 le nombre de jeunes des quartiers accompagnés dans leur insertion professionnelle, en mobilisant les Cordées de la réussite, le parrainage et le tutorat dès 2018 ;
 
-·   Proposer 30 000 stages de qualité aux élèves de 3e des quartiers.
+- Proposer 30 000 stages de qualité aux élèves de 3e des quartiers.
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Inclusion sociale DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
@@ -6063,7 +6065,14 @@ L’expérimentation des emplois francs a été lancée le 1er avril 2018 dans 2
 
 France compétences reprendra à compter du 1er janvier 2019 l’essentiel des missions jusqu’alors exercées par le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), le Comité paritaire national pour l’emploi et la formation (COPANEF), le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et la Commission nationale de la certification professionnelle (CNCP). Outre une compétence générale relative à « toutes autres actions en matière de formation professionnelle continue et d’apprentissage », France Compétences assurera plusieurs missions de financement, de régulation et de recommandation :
 
-·         verser aux opérateurs de compétences les fonds pour le financement complémentaire des contrats d’apprentissage et de professionnalisation, au titre de la péréquation interbranche ; ·         verser aux régions les fonds pour le financement des centres de formation des apprentis (CFA) au titre de la péréquation territoriale ; ·         assurer la répartition et le versement des fonds issus de la contribution unique ; ·         organiser et financer le conseil en évolution professionnelle à destination des actifs occupés ; ·         assurer la veille, l’observation et la transparence des coûts et des règles de prise en charge de la formation lorsque les prestataires perçoivent un financement public ; ·         contribuer au suivi et à l’évaluation de la qualité des actions de formation ; ·         établir le répertoire national des certifications professionnelles ; ·         émettre des recommandations relatives notamment au financement de l’alternance et à la qualité des formations.
+- verser aux opérateurs de compétences les fonds pour le financement complémentaire des contrats d’apprentissage et de professionnalisation, au titre de la péréquation interbranche ;
+- verser aux régions les fonds pour le financement des centres de formation des apprentis (CFA) au titre de la péréquation territoriale ;
+- assurer la répartition et le versement des fonds issus de la contribution unique ;
+- organiser et financer le conseil en évolution professionnelle à destination des actifs occupés ;
+- assurer la veille, l’observation et la transparence des coûts et des règles de prise en charge de la formation lorsque les prestataires perçoivent un financement public ;
+- contribuer au suivi et à l’évaluation de la qualité des actions de formation ;
+- établir le répertoire national des certifications professionnelles ;
+- émettre des recommandations relatives notamment au financement de l’alternance et à la qualité des formations.
 
 Pour sa part, la stratégie de l’Agence pour la Formation Professionnelle des Adultes (AFPA) sera clarifiée, afin notamment de pérenniserses missions de certification et de formation des personnes les moins qualifiées en France. L’Agence sera mobilisée dans la mise en œuvre du PIC, tant pour proposer une offre de formations pertinente pour les publics les plus éloignés de l’emploi que pour contribuer à l’insertion des plus vulnérables.
 
@@ -7994,8 +8003,6 @@ En 2019, à la suite des Assises des outre-mer organisées entre octobre 2017 et
 - extension du champ des partenariats au-delà du niveau régional, en incluant le niveau départemental et surtout les établissements publics de coopération intercommunale(EPCI) ;
 
 - prise en compte de façon transversale des 17 objectifs de développement durable, et plus particulièrement des besoins spécifiques des personnes en situation de handicap et l’approche intégrée de l’égalité femmes-hommes.
-
-•
 
 ### Action n°03 « Continuité territoriale » :
 

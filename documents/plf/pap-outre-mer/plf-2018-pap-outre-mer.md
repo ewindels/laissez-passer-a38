@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -189,13 +192,13 @@ Programmation des crédits et taxes de 2018 à 2020 (en AE hors CAS)
 
 Ainsi au sein du programme 123 Conditions de vie Outre-mer, les évolutions 2018 portent sur :
 
-·         la rétrocession au programme 214 « Soutien de la politique de l’Éducation nationale» à hauteur de 2,5 M€ en AE/CP positionnés en PLF 2017 sur l’action n°06 « Collectivités territoriales ». Il s’agit d’une dotation en faveur des établissements scolaires du second degré en Polynésie française ;
+- la rétrocession au programme 214 « Soutien de la politique de l’Éducation nationale» à hauteur de 2,5 M€ en AE/CP positionnés en PLF 2017 sur l’action n°06 « Collectivités territoriales ». Il s’agit d’une dotation en faveur des établissements scolaires du second degré en Polynésie française ;
 
-·         la rétrocession au programme 141 «Enseignement public du second degré » à hauteur de 5,54 M€ en AE/CP positionnés en PLF 2017 sur l’action n° 06 du programme 123. Il s’agit de subventions pédagogiques dédiées à la Polynésie française ;
+- la rétrocession au programme 141 «Enseignement public du second degré » à hauteur de 5,54 M€ en AE/CP positionnés en PLF 2017 sur l’action n° 06 du programme 123. Il s’agit de subventions pédagogiques dédiées à la Polynésie française ;
 
-·         la rétrocession au programme 214 « Soutien de la politique de l’Éducation nationale» à hauteur de 78,9 M€ en AE et 50 M€ en CP positionnés en PLF 2017 sur l’action n°06 du programme 123. Il s’agit d’une dotation en faveur des établissements scolaires du second degré à Mayotte ;
+- la rétrocession au programme 214 « Soutien de la politique de l’Éducation nationale» à hauteur de 78,9 M€ en AE et 50 M€ en CP positionnés en PLF 2017 sur l’action n°06 du programme 123. Il s’agit d’une dotation en faveur des établissements scolaires du second degré à Mayotte ;
 
-·         la rétrocession au programme 214 « Soutien de la politique de l’Éducation nationale» à hauteur de 6,7 M€ en AE et 26,9 M€ en CP positionnés en PLF 2017 sur l’action n°06 du programme 123. Il s’agit d’une dotation en faveur des opérations de construction des lycées de Nouvelle-Calédonie établie par la loi organique du 3 août 2009.
+- la rétrocession au programme 214 « Soutien de la politique de l’Éducation nationale» à hauteur de 6,7 M€ en AE et 26,9 M€ en CP positionnés en PLF 2017 sur l’action n°06 du programme 123. Il s’agit d’une dotation en faveur des opérations de construction des lycées de Nouvelle-Calédonie établie par la loi organique du 3 août 2009.
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -1876,7 +1879,7 @@ L’une des principales priorités du ministère des outre-mer se traduit au sei
 
 La résorption des retards constatés outre-mer en matière d’équipements publics et d’infrastructures constitue également l’un des axes d’action majeurs de ce programme. À ce titre, il convient de relever :
 
-· l’effort consenti (86,9 M€ d'autorisations d'engagement) pour améliorer les infrastructures scolaires des collectivités d'outre mer ; c'est le cas notamment pour la Guyane, qui bénéficie d'une augmentation de 50 % de la dotation spéciale d’équipement scolaire, portée à 15 M€, et de l’inscription en mesure nouvelle d’une dotation de 50 M€ pour les collèges et lycées ;
+- l’effort consenti (86,9 M€ d'autorisations d'engagement) pour améliorer les infrastructures scolaires des collectivités d'outre mer ; c'est le cas notamment pour la Guyane, qui bénéficie d'une augmentation de 50 % de la dotation spéciale d’équipement scolaire, portée à 15 M€, et de l’inscription en mesure nouvelle d’une dotation de 50 M€ pour les collèges et lycées ;
 
 ·que la mise en œuvre des contrats de plan et de développement, qui visent à améliorer les conditions de vie des populations outre-mer à travers divers échanges et partenariats, se poursuivra  en 2018 et sera confortée par celle des plans de convergence créés par la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique  ;
 
@@ -1884,7 +1887,7 @@ La résorption des retards constatés outre-mer en matière d’équipements pub
 
 ·que le programme d’investissements publics financé par le fonds exceptionnel d’investissement (FEI), dotéd'un montant de 40 M€ d'AE en PLF 2018, sera poursuivi afin de rattraper le retard en équipements structurants ;
 
-### · que la dotation de 25 M€ en AE dédiée à la bonification des prêts accordés par l’Agence française de développement a vocation à renforcer l’appui au secteur public en favorisant le financement de projets structurants pour le développement économique des territoires ultramarins,
+- que la dotation de 25 M€ en AE dédiée à la bonification des prêts accordés par l’Agence française de développement a vocation à renforcer l’appui au secteur public en favorisant le financement de projets structurants pour le développement économique des territoires ultramarins,
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Conditions de vie outre-mer Programme n° 123 61 -->
@@ -2661,11 +2664,11 @@ Cette rubrique comprend les interventions du programme au profit des collectivit
 
 Par ailleurs, 1,2 M€ en AE et CP sont mobilisés au profit de collectivités territoriales outre-mer selon la répartition indicative ci-après :
 
-### – Fonds intercommunal de péréquation (FIP) Équipement en Nouvelle-Calédonie en AE/CP : 700 000 €.
+- Fonds intercommunal de péréquation (FIP) Équipement en Nouvelle-Calédonie en AE/CP : 700 000 €.
 
 Institué par l’article 9-2 de la loi du 3 janvier 1969, ce fonds est piloté par un comité de gestion qui définit les modalités de répartition des ressources du fonds, arrête la liste des opérations d’équipement éligibles et décide du taux de participation du fonds au financement de chaque opération.
 
-### – Contrats de village aux îles Wallis et Futuna : 500 000 € en AE/CP, soit un niveau identique à celui de 2017.
+- Contrats de village aux îles Wallis et Futuna : 500 000 € en AE/CP, soit un niveau identique à celui de 2017.
 
 ### CATÉGORIE 64 – TRANSFERTS AUX AUTRES COLLECTIVITÉS
 

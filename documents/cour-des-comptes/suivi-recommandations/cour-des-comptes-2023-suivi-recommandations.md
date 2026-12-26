@@ -492,7 +492,7 @@ Source : Cour des comptes
 
 ###### Conseiller référendaire à la 1ère chambre
 
-###### →Quel diagnostic faites‑vous du dispositif actuel de formu­lation des recommandations de la Cour et quels leviers identifiez-vous pour l’améliorer ?
+###### Quel diagnostic faites‑vous du dispositif actuel de formu­lation des recommandations de la Cour et quels leviers identifiez-vous pour l’améliorer ?
 
 Les recommandations constituent une des pierres angulaires des travaux des juridictions financières. Reflets de la diversité de nos instructions, elles sont de forme et de complexité multiples. Elles tirent leur valeur de la clarté et de la pertinence des solutions qu’elles proposent. Tout en restant libre, leur formulation doit faire l’objet d’une démarche intellectuelle solide.
 
@@ -504,7 +504,7 @@ Les recommandations constituent une des pierres angulaires des travaux des jurid
 
 ###### Conseiller référendaire en service extraordinaire et correspondant recommandations de la 1ère chambre de la Cour
 
-###### →La finalisation des recommandations fait-elle l’objet d’un dialogue avec les administrations contrôlées ?
+###### La finalisation des recommandations fait-elle l’objet d’un dialogue avec les administrations contrôlées ?
 
 L’élaboration des recommandations fait l’objet d’une attention particulière et de nombreux échanges avec les administrations contrôlées, car il s’agit d’une spécificité des juridictions financières et d’un levier important pour la mise en œuvre de nos conclusions. À l’issue de l’instruction, durant laquelle les rapporteurs se forgent une opinion et élaborent des projets de recommandations sur la base de leurs entretiens, déplacements et contrôles, les principales conclusions sont évoquées durant un entretien de fin de contrôle avec les administrations concernées, qui est l’occasion de présenter chacune des recommandations envisagées pour s’assurer de leur pertinence et de leur bonne compréhension. Une fois les observations provisoires adoptées par un délibéré collégial, les projets de recommandations sont adressés aux administrations contrôlées, qui ont un mois pour faire leurs remarques et peuvent être auditionnées à leur demande ou à celle de la Cour. Toutes les réponses sont analysées et examinées lors d’un second délibéré collégial, qui peut décider d’ajouter, de retirer ou de modifier des recommandations sur la base des éléments qui ont été apportés. Cette procédure garantit que les recommandations correspondent précisément à l’objectif défini par la Cour et qu’elles sont à la fois réalistes et bien comprises par ceux qui vont les mettre en œuvre.
 
@@ -523,7 +523,7 @@ La Cour des comptes assure le suivi des recommandations formulées dans son rapp
 
 ###### Président de section à la 3ème chambre de la Cour
 
-###### →Le suivi des recommandations permet-il de nourrir un dialogue utile avec le ministère de l’enseignement supérieur et de la recherche (MESR) ?
+###### Le suivi des recommandations permet-il de nourrir un dialogue utile avec le ministère de l’enseignement supérieur et de la recherche (MESR) ?
 
 Le suivi des recommandations est impératif au regard des normes internationales applicables aux institutions supérieures de contrôle. Au-delà de cette nécessité pleine de bon sens, il se révèle particulièrement utile pour les équipes de la Cour en charge d’un secteur de l’action publique qui peuvent, avec un recul de trois ans, entamer avec les entités contrôlées un dialogue approfondi sur le sens même des recommandations. Il est moins question de savoir si elles ont été ou non mises en œuvre (ce point est assez facile à établir) que de comprendre si elles ont, comme le veut leur vocation, ouvert la voie à une amélioration de la gestion ou de la performance. Le rôle et la portée des recommandations n’apparaissent qu’à l’occasion d’un dialogue constructif, témoin du travail accompli ou des faits nouveaux qui se sont produits depuis leur publication initiale. Les opérateurs et l’administration centrale du MESR, au-delà des réponses techniques, sont moins invités à se justifier qu’à analyser. Ils offrent aussi aux rapporteurs de la Cour un retour sur la qualité de leurs propositions, leur degré d’acceptation et de réalisme, leur pertinence et leur utilité.
 
@@ -586,7 +586,7 @@ Source : Cour des comptes
 
 ###### Établissements publics de santé Chambres de commerce et d’industrie et chambres des métiers et de l’artisanat Établissements publics fonciers de l’État
 
-###### • Norme professionnelle III-75 : « La contradiction porte à la fois sur les observations et sur les recommandations qui en sont tirées. »
+- Norme professionnelle III-75 : « La contradiction porte à la fois sur les observations et sur les recommandations qui en sont tirées. »
 
 - Norme professionnelle III-83 : « À l’issue de la procédure contradictoire, les observations et les recommandations sont rédigées de manière claire et concise par le rapporteur sur la base des décisions prises par la formation délibérante. »
 
@@ -642,7 +642,7 @@ Pour la Cour comme pour les CRTC, un mécanisme de cotation rend compte des suit
 
 ###### NON MISE EN ŒUVRE
 
-→ Le travail de mise en œuvre est en cours : les objectifs ne sont pas encore atteints, mais l’organisme se trouve sur une trajectoire orientée vers une mise en œuvre complète, notamment lorsque les mesures à prendre s’étalent sur plusieurs années. → La mise en œuvre est incomplète : les objectifs ne sont que partielle-ment atteints, sans qu’il soit certain que l’organisme ait l’intention de les remplir totalement.
+- Le travail de mise en œuvre est en cours : les objectifs ne sont pas encore atteints, mais l’organisme se trouve sur une trajectoire orientée vers une mise en œuvre complète, notamment lorsque les mesures à prendre s’étalent sur plusieurs années. → La mise en œuvre est incomplète : les objectifs ne sont que partielle-ment atteints, sans qu’il soit certain que l’organisme ait l’intention de les remplir totalement.
 
 Source : Cour des comptes
 
@@ -650,7 +650,7 @@ Un certain nombre de recommandations peuvent également être considérées comm
 
 Le taux global de mise en œuvre des recommandations par les organismes contrôlés (Cour et CRTC) est resté stable depuis 2018, avec près de 80 % de recommandations complètement ou partiellement mises en œuvre.
 
-→ L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires mais affirme avoir la volonté de le faire ; pour autant, aucun commencement d’exécution n’est mis en avant, ni étayé. → La mise en œuvre est très insuffisante. →L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires et ne précise pas avoir le souhait de le faire à l’avenir. →Il refuse expressément la recom-mandation.
+- L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires mais affirme avoir la volonté de le faire ; pour autant, aucun commencement d’exécution n’est mis en avant, ni étayé. → La mise en œuvre est très insuffisante. →L’organisme contrôlé indique ne pas avoir pris les dispositions nécessaires et ne précise pas avoir le souhait de le faire à l’avenir. →Il refuse expressément la recom-mandation.
 
 La baisse de la proportion de « recommandations complètement suivies d’effet  » et la hausse symétrique de celle des recommandations dont la mise en œuvre est partielle est l’illustration d’une temporalité de mise en œuvre assez différente selon la nature de la recommandation.
 
@@ -687,7 +687,7 @@ Source : Cour des comptes Note de lecture : le taux est constitué par le rapp
 
 ###### Conseillères référendaires en service extraordinaire et correspondantes recommandations de la 5ème chambre
 
-###### →Comment le suivi des recommandations est-il utile pour la programmation des travaux de votre chambre ?
+###### Comment le suivi des recommandations est-il utile pour la programmation des travaux de votre chambre ?
 
 ###### Le suivi des recommandations permet de mesurer concrètement l’impact et la performance au sens de la LOLF des travaux de la 5ème chambre sur les politiques publiques relevant de son périmètre.
 
@@ -1117,7 +1117,7 @@ Plusieurs chambres ont relevé en 2022 une amélioration du taux de suivi de leu
 
 De même, pour la CRC Grand Est, les recomman­ dations en matière de gouvernance interne et de pilotage sont celles qui présentent le meilleur taux de mise en œuvre totale (24  %). Il s’agit principalement de mesures destinées à améliorer la qualité de l’information des élus et des citoyens : amélioration du contenu des rapports d’orientations budgétaires, pour la communauté de communes des Portes de Romilly-sur-Seine (mise en œuvre complète), présentation des rapports annuels des délégataires des réseaux de chauffage urbain au conseil communautaire suivant leur réception et réalisation d’un schéma directeur des réseaux de chaleur pour la communauté d’agglomération Troyes Champagne Métropole (mise en œuvre complète).
 
-###### →L’examen réalisé par les CRTC permet d’attirer l’attention des collectivités sur leurs potentiels gains d’efficience.
+###### L’examen réalisé par les CRTC permet d’attirer l’attention des collectivités sur leurs potentiels gains d’efficience.
 
 Le suivi des CRTC contribue à un meilleur pilotage des ressources humaines ou des finances, domaines transversaux qui peuvent parfois passer à l’arrière-plan au profit de la gestion quotidienne.
 
@@ -1132,7 +1132,7 @@ La CRC Île-de-France relève des démarches intéressantes dans les choix faits
 
 La CRC Normandie relève, à cet égard, l’existence d’une réelle plus-value du suivi pour les organismes de petite taille. L’intervention de la chambre joue en effet un rôle clé pour des collectivités qui n’ont pas les moyens de réaliser des audits ou de se faire accompagner pour des transformations structurantes. Ainsi, en réponse à une recommandation de la chambre relative à la maîtrise de ses charges de gestion, la commune d’Argentan (Orne) a engagé une démarche de mutualisation de ses services avec la communauté de communes, qui devrait permettre à terme des économies de personnel. De même, invitée à suivre plus précisément ses opérations d’investissement, la commune touristique d’Agon-Coutainville (Manche) a mis en place un tableau de bord retraçant l’état d’avancement de ses principaux programmes d’investissement.
 
-###### →Des effets d’inertie ou des mesures de compensation peuvent conduire à limiter en partie les économies effectivement réalisées.
+###### Des effets d’inertie ou des mesures de compensation peuvent conduire à limiter en partie les économies effectivement réalisées.
 
 Des phénomènes de compensation et des effets de rebond peuvent être observés dans certaines hypothèses. Ceux-ci ont pour effet de neutraliser les économies éventuellement escomptées, voire d’entraîner une augmentation des dépenses. Certains organismes font ainsi appel à des ressources externes ou de nouvelles ressources humaines pour mettre en œuvre les recommandations de la chambre et renforcer leur capacité d’expertise.
 
@@ -1151,7 +1151,7 @@ Les juridictions financières demeurent vigilantes sur ces effets de rebond et s
 
 ###### Président des CRC de La Réunion et de Mayotte Conseiller référendaire à la Cour des comptes
 
-###### →Pourquoi la formulation de rappels au droit par les CRTC reste-t-elle d’actualité ?
+###### Pourquoi la formulation de rappels au droit par les CRTC reste-t-elle d’actualité ?
 
 Les juridictions financières peuvent constater, à l’occasion d’un contrôle des comptes et de la gestion, des faits contraires ou éloignés des exigences fixées par l’ordre public. De plus, alors que le nouveau régime de responsabilité financière des gestionnaires publics se met en place, il est utile de pouvoir appeler leur attention sur des situations qui ne justifieraient pas de mettre en cause leur responsabilité devant le juge financier. C’est aussi l’occasion d’informer d’autres acteurs de certains enjeux de sécurisation juridique (par exemple, l’autorité préfectorale au titre du contrôle de la légalité, l’ARS de certains manquements au sein des organismes dont elle a la charge, etc.).
 
@@ -1208,7 +1208,7 @@ La CRC Occitanie a formulé une recommandation appelant la commune de Lavaur à 
 <!-- p. 37 -->
 <!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 39 -->
 
-###### →Les recommandations formulées dans le cadre d’enquête régionales sont aussi un vecteur d’amélioration de la qualité des services publics.
+###### Les recommandations formulées dans le cadre d’enquête régionales sont aussi un vecteur d’amélioration de la qualité des services publics.
 
 Grâce à une approche comparative, elles font émerger les besoins structurants à l’échelle d’un territoire donné et mettent en lumière des solutions communes.
 
@@ -1422,20 +1422,20 @@ Source : Cour des comptes à partir des données Eurostat
 
 →favoriser la mise en place de la tarification incitative en allégeant son coût pour l’intercom­ munalité grâce à un financement complémentaire porté à 80 % des coûts correspondants sur les premiers exercices ;
 
-###### →autoriser les collectivités territoriales volontaires à confier aux éco-organismes chargés des emballages la vente des produits issus du tri.
+###### autoriser les collectivités territoriales volontaires à confier aux éco-organismes chargés des emballages la vente des produits issus du tri.
 
 <!-- p. 40 -->
 <!-- pied-page: 42 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Chaque rapport adressé aux organismes locaux contrôlés déclinait ces différentes recommandations en fonction de leurs circonstances particulières et de leurs choix de gestion propres. Un an après la réalisation de l’enquête, les chambres régionales des comptes ont réalisé le suivi des 110 recommandations adressées aux collectivités concernées. Ces recommandations peuvent être regroupées en quatre catégories :
 
-###### →celles qui concourent à améliorer la programmation des investissements et des actions de prévention ainsi que la coordination entre gestionnaires, pour un tiers du total ;
+###### celles qui concourent à améliorer la programmation des investissements et des actions de prévention ainsi que la coordination entre gestionnaires, pour un tiers du total ;
 
-###### →celles participant à la transformation des cycles de collecte et de traitement (10 %) ;
+###### celles participant à la transformation des cycles de collecte et de traitement (10 %) ;
 
-###### →celles relatives aux états financiers et au suivi des ressources du service de gestion des déchets ménagers (35 %) ;
+###### celles relatives aux états financiers et au suivi des ressources du service de gestion des déchets ménagers (35 %) ;
 
-###### →et celles visant à améliorer la gestion des moyens du service, ses achats et ses ressources humaines (23 %).
+###### et celles visant à améliorer la gestion des moyens du service, ses achats et ses ressources humaines (23 %).
 
 ###### Répartition des recommandations formulées en 2021 dans le cadre de l’enquête sur la prévention, la collecte et le traitement des déchets ménagers
 
@@ -1515,7 +1515,7 @@ Il s’ensuit une fragmentation croissante de la compétence routière et des ac
 
 →les outils de pilotage et de programmation sont insuffisants. L’entretien et l’exploitation du réseau routier départemental constitue souvent une variable d’ajustement tributaire de la situation financière du gestionnaire ou de ses autres priorités d’investissement. La programmation, dans les collectivités locales, demeure le plus souvent empirique, sans règle claire entre les dégradations constatées et les crédits affectés ;
 
-###### →enfin l’efficience et la qualité du service ne sont pas suivies dans le cadre de contrats d’objectifs et de moyens.
+###### enfin l’efficience et la qualité du service ne sont pas suivies dans le cadre de contrats d’objectifs et de moyens.
 
 Le rapport public thématique préconise trois orientations : se donner les moyens d’une politique routière nationale, notamment en organisant au niveau national une remontée obligatoire des données relatives à l’ensemble des réseaux et les intégrer dans un système d’information partagé, renforcer les outils de pilotage et améliorer l’efficience en garantissant un service adapté.
 
@@ -1537,11 +1537,11 @@ Source : Cour des comptes
 
 Les actions dont la mise en œuvre est en cours portent le plus souvent sur l’élaboration des diagnostics et d’outils de gestion. Le département de la Savoie indique avoir entrepris les actions suivantes :
 
-###### →il a lancé des diagnostics sur les évolutions du patrimoine routier ;
+###### il a lancé des diagnostics sur les évolutions du patrimoine routier ;
 
 →il a effectué des tests à partir d’un nouveau logiciel de gestion, afin d’assurer le suivi de l’activité des agents d’exploitation, avec comme objectif de généraliser son utilisation à l’été 2023 ;
 
-###### →et il a développé un outil logiciel de gestion par la donnée, afin de disposer de tableaux de bord d’aide à la décision.
+###### et il a développé un outil logiciel de gestion par la donnée, afin de disposer de tableaux de bord d’aide à la décision.
 
 De même le département d’Indre-et-Loire a entamé le bilan des campagnes d’entretien des chaussées que la CRC Centre-Val de Loire lui a recommandé de réaliser annuellement.
 
@@ -1554,7 +1554,7 @@ Tel est le cas pour la métropole de Lyon. Dans le rapport de suivi communiqué 
 
 ###### Selon la métropole, une telle modulation tarifaire se heurterait à de sérieux obstacles :
 
-###### →d’ordre juridique, en contrevenant au principe d’égalité du service public ;
+###### d’ordre juridique, en contrevenant au principe d’égalité du service public ;
 
 →d’ordre technique, dans la mesure où la mise en place d’une tarification écologique, ajoutée à l’incitation au co-voiturage, exigerait la réalisation d’investissements dispendieux ;
 
@@ -1656,25 +1656,23 @@ Au terme d’une troisième vague, au 1er janvier 2023, le nombre de centres en 
 <!-- p. 50 -->
 <!-- pied-page: 52 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
-###### →Nantes, avec un site à Châteaubriand actif depuis 2022 ;
+###### Nantes, avec un site à Châteaubriand actif depuis 2022 ;
 
-###### →Limoges ;
+###### Limoges ;
 
-###### →Tours, avec un site à Loches qui a commencé son activité en 2023 ;
+###### Tours, avec un site à Loches qui a commencé son activité en 2023 ;
 
-###### →Rennes, avec un site à Fougères qui a commencé son activité en 2023 ;
+###### Rennes, avec un site à Fougères qui a commencé son activité en 2023 ;
 
-###### →le centre service retraite de Laval ;
+###### le centre service retraite de Laval ;
 
-###### →la direction spécialisée des finances publiques pour l’étranger (DSFiPE), qui est restée en dehors des périmètres de regroupement.
+###### la direction spécialisée des finances publiques pour l’étranger (DSFiPE), qui est restée en dehors des périmètres de regroupement.
 
 Le dimensionnement de ces six centres, à la fois en effectifs et en portefeuilles de pensionnés, a été réalisé afin d’homogénéiser leurs moyens en regard de leur activité. Alors que la situation présentait auparavant une forte hétérogénéité, chaque centre traitera à l’avenir environ 14 400 pensions par ETP, à l’exception de la DSFiPE. Cette homogénéisation est supposée correspondre à une convergence par le haut de la productivité des centres : alors que la productivité moyenne était de 11 930 pensions par ETP fin 2021 (hors DSFiPE), à l’issue du regroupement opéré au 1er janvier 2023, elle devrait passer à 14 379 pensions par ETP, soit une progression de 21 %.
 
 Ce passage à six centres constitue la dernière étape des reconfigurations envisagées par la DGFiP. Celle‑ci ne souhaite en effet pas constituer un centre de paiement unique, comme la CNRACL l’a fait avec son pôle de paiement implanté à Bordeaux. Le regroupement dans un service unique des près de 250 agents des CGR irait d’après elle à l’encontre de la politique qu’elle a initié depuis 2019 visant au contraire à relocaliser des services dans des villes de taille moyenne ou petite. Le maintien voire la création de plusieurs centres au nom de l’équilibre territorial de l’emploi public ne doit cependant pas conduire à renoncer à l’objectif de réduction du coût de gestion des pensions de retraite.
 
 Le réseau des CGR est complété depuis 2018 par des centres service retraite (CSR), auparavant situés à Bordeaux et Rennes et désormais regroupés à Laval sur un seul centre. Ce CSR a vocation à centraliser les contacts avec l’ensemble des pensionnés et à leur apporter une réponse de premier niveau. S’il n’est pas en mesure d’apporter une réponse ou si le niveau d’expertise requis l’exige, les sollicitations sont ensuite dirigées vers le SRE ou vers les CGR.
-
-###### ⁂
 
 Les recommandations formulées en 2015 par la Cour ont globalement été suivies. Quatre d’entre elles ont ainsi été mises en œuvre, au moins partiellement, contribuant à achever au plan technique et organisationnel la réforme engagée en 2007-2009 et à améliorer la performance du SRE. Pour autant, des redéploiements d’effectifs restent à opérer parmi les principaux employeurs de l’État. En revanche, la connaissance et la transparence des coûts de gestion du régime n’ont que marginalement progressé et restent des enjeux à traiter
 
@@ -1775,8 +1773,6 @@ La seconde recommandation adressée au secrétariat général pour la modernisat
 La numérisation croissante des services publics rend sans doute moins pertinent le recensement des impressions de documents administratifs sur papier. En revanche, le développement par l’Agence nationale des titres sécurisés d’une plateforme de gestion des cartes agents illustre la possibilité de coordonner les demandes des administrations pour répondre à leurs besoins dans de meilleures conditions économiques et de sécurité. Conformément à la recommandation de la Cour, l’État devrait donc travailler à une meilleure coordination entre les administrations (y compris territoriales) pour la réalisation de prestations qui peuvent être confiées à IN Groupe dans le cadre du monopole ou faire l’objet d’une mise en concurrence.
 
 Enfin, en réponse à la troisième recommandation de la Cour visant à réduire les prix pratiqués dans le cadre du monopole, des efforts ont été entrepris par IN Groupe, notamment la restructuration profonde de son site industriel dans le cadre du plan Douai 2.0. Il reste cependant des progrès à faire dans la mise en œuvre de cette recommandation, en particulier en améliorant la lisibilité des modalités d’allocation des charges entre activités pour mieux étayer la politique tarifaire pratiquée par le groupe et d’éventuelles économies possibles. Le secrétariat général du ministère de l’intérieur défend pour cela la réalisation périodique d’un audit externe permettant de justifier les coûts de production associés aux prestations réalisées.
-
-###### ⁂
 
 Les neuf recommandations formulées par la Cour en 2015 ont été largement suivies d’effet. Sept ont été totalement ou partiellement mises en œuvre, parfois en adaptant les moyens pour répondre au mieux aux objectifs définis par la Cour. Leur mise en œuvre a accompagné le développement et les transformations de l’Imprimerie nationale.
 
@@ -1928,7 +1924,7 @@ Note : les flux indiqués correspondent aux flux de l’année 2017. Les flèch
 
 →ensuite, l’agence nationale pour la gestion des déchets radioactifs (Andra), qui assure plus spécifiquement la gestion à long terme des déchets radioactifs produits en France ;
 
-###### →le ministère de la transition énergétique (MTE), qui définit et met en œuvre la politique de gestion des déchets et des matières radioactifs ;
+###### le ministère de la transition énergétique (MTE), qui définit et met en œuvre la politique de gestion des déchets et des matières radioactifs ;
 
 →enfin, l’Autorité de sûreté nucléaire (ASN), qui est étroitement associée à l’élaboration de cette politique ; elle est chargée, dans sa mise en œuvre, du contrôle de la sûreté nucléaire et de la radioprotection.
 
@@ -2270,7 +2266,7 @@ Depuis 2019, le paysage universitaire et administratif a profondément évolué.
 
 ###### Alliance A2 U (convention de coordination territoriale - 2021)
 
-###### →Université d’Artois →Université de Picardie Jules Verne →Université Littoral Côte d’Opale
+###### Université d’Artois →Université de Picardie Jules Verne →Université Littoral Côte d’Opale
 
 ###### Consortium I-SITE ULNE
 
@@ -2288,7 +2284,7 @@ Depuis 2019, le paysage universitaire et administratif a profondément évolué.
 
 ###### (décret 1er mars 2022 - convention d’association)
 
-###### →Fédération universitaire et Polytechnique de Lille (« Université catholique de Lille »)
+###### Fédération universitaire et Polytechnique de Lille (« Université catholique de Lille »)
 
 ###### EDHEC
 
@@ -2306,7 +2302,7 @@ Depuis 2019, le paysage universitaire et administratif a profondément évolué.
 
 ###### Centrale Lille
 
-###### →École centrale →École nationale supérieure de chimie de Lille
+###### École centrale →École nationale supérieure de chimie de Lille
 
 Source : Cour des comptes - L’université de technologie de Compiègne ne participe pas aux regroupements universitaires des Hauts‑de‑France mais est membre de l’Alliance Sorbonne Université.
 
@@ -2569,8 +2565,6 @@ Dans ce nouveau cadre, le CNAPS ne jouera qu’un rôle très second en apportan
 
 Cet ensemble de constatations a conduit la Cour à réitérer quatre des recommandations qu’elle avait formulées en 2018 et qui n’ont pas depuis lors été mises en œuvre.
 
-###### ⁂
-
 ###### Recommandations de 2018 reconduites
 
 1.  Concevoir en fonction des textes et de la jurisprudence une doctrine de l’emploi des agents privés de sécurité dans le cadre de dispositifs de sécurité publique, applicable notamment à l’organisation d’événements sportifs, culturels ou récréatifs (ministère de l’intérieur).
@@ -2684,8 +2678,6 @@ Au terme du contrôle du suivi de ces recommandations, il apparaît que le bouqu
 Aussi, les pistes de développement entrouvertes par Ladom pour trouver de nouvelles sources d’activité ne doivent pas être dilatoires et requièrent que l’agence démontre sans délai la viabilité de celles-ci et sa capacité à les mettre en œuvre. À défaut, cette période de transition se caractérisera pour elle par une inadéquation grandissante entre ses ressources humaines et financières et la réalité des services rendus à ses usagers ultramarins.
 
 Cette situation conduit l’agence à accélérer sa réflexion sur l’ajustement, non seulement de son offre de services mais aussi de son organisation et de ses moyens, notamment financiers. Ladom reconnaît que « le contrôle de la Cour (…) reflète très bien la période de métamorphose qui s’est ouverte pour Ladom [qui est] pleinement consciente de l’évolution du champ de la continuité territoriale [et] a initié un processus de consultation visant à réinterroger ses missions au regard de l’évolution des modes de travail, des interactions sociales, de la technologie, de la mobilité sociale, de la situation climatique et bien sûr de la situation économique et sociales des territoires ». Cette réflexion devrait être en principe formalisée dans le projet stratégique « Ladom 2024 ». L’urgence en est soulignée par les tutelles ministérielles, tandis que la délégation générale à l’emploi et la formation professionnelle insiste sur la nécessité de procéder rapidement à un bilan collectif de la mise en œuvre de l’accord-cadre avec Pôle emploi et d’en tirer toutes les conclusions.
-
-###### ⁂
 
 62  La Foad est « une « formation ouverte et/ou à distance » correspondant à un dispositif souple de formation organisé en fonction de besoins individuels ou collectifs (individus, entreprises, territoires). Elle comporte des apprentissages individualisés et l’accès à des ressources et compétences locales ou à distance. » (cf. circulaire DGEFP n° 2001-22 du 20 juillet 2001). 63  De 35 870 à 53 540 formations réalisées (source : Pôle emploi-25 octobre 2022). 64  Institut de formation aux carrières administratives, sanitaires et sociales, établissement public situé à Dieppe, également placé sous la tutelle du ministère des outre-mer. 65  Centre de formation du Service militaire adapté de Périgueux (116 actions de formation prévues en 2022) et Institut de formation aux carrières administratives sanitaires et sociales (256 actions en 2022).
 
@@ -2950,13 +2942,13 @@ Source : Cour des comptes
 
 ###### Auparavant, des comptes insincères et partiels. → Aujourd’hui, une activité enfin décrite comptablement.
 
-###### ●Produits d’exploitation : 89 919 616 €*
+###### Produits d’exploitation : 89 919 616 €*
 
 0 10 20 30 40 50
 
-###### ●Charges d’exploitation : 88 726 010 €*
+###### Charges d’exploitation : 88 726 010 €*
 
-###### ●Résultat net : 2 199 304 €*
+###### Résultat net : 2 199 304 €*
 
 1 2 3
 
@@ -3310,29 +3302,29 @@ Schéma simplifié de l’organisation juridictionnelle
 
 ###### 1. Les infractions budgétaires et comptables
 
-###### – Non-respect des règles en matière de contrôle budgétaire (art L. 131-13-2°).
+- Non-respect des règles en matière de contrôle budgétaire (art L. 131-13-2°).
 
-###### – Engagement de dépenses sans en avoir le pouvoir (art L. 131-13-3).
+- Engagement de dépenses sans en avoir le pouvoir (art L. 131-13-3).
 
-###### – Défaut de production des comptes (art L. 131-13-1).
+- Défaut de production des comptes (art L. 131-13-1).
 
-###### – Gestion de fait (art. L. 131-15).
+- Gestion de fait (art. L. 131-15).
 
 ###### 2. L’octroi d’un avantage injustifié par intérêt personnel ou direct (art L. 131-12).
 
 ###### 3. Les fautes graves entrainant un préjudice financier significatif pour l’organisme
 
-###### – Violation de règles en matière de recettes, de dépenses et de gestion des biens entraînant, via la commission d’une faute grave, un préjudice financier significatif (art L.131-9).
+- Violation de règles en matière de recettes, de dépenses et de gestion des biens entraînant, via la commission d’une faute grave, un préjudice financier significatif (art L.131-9).
 
-###### – Faute grave de gestion dans une entreprise publique ou dans un organisme du secteur public entraînant un préjudice financier significatif (art L. 131-10).
+- Faute grave de gestion dans une entreprise publique ou dans un organisme du secteur public entraînant un préjudice financier significatif (art L. 131-10).
 
 ###### 4. La protection de l’exécution des décisions de justice et du mandatement d’office
 
-###### – Condamnation d’une personne publique sous astreinte financière (art L. 131-14-1°).
+- Condamnation d’une personne publique sous astreinte financière (art L. 131-14-1°).
 
-###### – Inexécution d’une condamnation à payer une somme d’argent (art L. 131-14-2°).
+- Inexécution d’une condamnation à payer une somme d’argent (art L. 131-14-2°).
 
-###### – Agissements ayant pour effet de faire échec à une procédure de mandatement d'office (art L. 131-11).
+- Agissements ayant pour effet de faire échec à une procédure de mandatement d'office (art L. 131-11).
 
 La responsabilité des dirigeants et agents des organismes contrôlés par la Cour des comptes et les CRTC devant la Cour de discipline budgétaire et financière (CDBF), qui pouvait sanctionner par des amendes les infractions financières spécifiques prévues par le code des juridictions financières (CJF).
 
@@ -3359,7 +3351,7 @@ Pour éviter toute rupture dans le traitement des affaires, l’ordonnance du 23
 
 →les affaires ayant fait l’objet d’un premier acte de mise en jeu de la responsabilité d’un comptable public devant les CRC au 1er janvier 2023 étaient transmises à la Cour des comptes. Cette activité est résiduelle dans la mesure où les CRC se sont attachées à apurer les procédures en cours avant fin 2022. Elle concerne à titre principal des appels qui restent à juger, ainsi que quelques affaires en cassation ;
 
-###### →les affaires ayant fait l’objet d’un réquisitoire introductif devant la CDBF avant le 1er janvier 2023 sont transmises à la Cour des comptes.
+###### les affaires ayant fait l’objet d’un réquisitoire introductif devant la CDBF avant le 1er janvier 2023 sont transmises à la Cour des comptes.
 
 →à ce titre, le ministère public a pris, en début d’année 2023, 15 réquisitoires supplétifs pour des affaires qui avaient été portées devant la CDBF et qui sont reprises par la chambre du contentieux : soit des affaires en cours d’instruction, soit des affaires pour lesquelles l’instruction n’avait pas débuté. Les réquisitoires supplétifs étaient nécessaires pour, au regard des réquisitoires pris initialement pour saisir la CDBF, replacer les affaires dans le cadre du nouveau régime. Ces 15 réquisitoires supplétifs concernent au total 14 affaires qui seront donc instruites et jugées par la chambre du contentieux.
 
@@ -3896,26 +3888,26 @@ Les constats de la Cour sur la baisse structurelle des prescriptions en passepor
 
 Néanmoins, les constats émis par la Cour doivent être nuancés sur l'ampleur de cette baisse. En 2022, le nombre de PMFP comptabilisé par LADOM sur les territoires relevant de son périmètre d'intervention (2 370 mesures) s'est avéré nettement supérieur à celui mentionné dans le rapport de la Cour (500 mesures). Cet écart s'explique par le fait que les prescriptions réalisées via Pôle Emploi ne correspondent pas à la totalité des formations mobilisables par LADOM. Il convient d'y ajouter également .
 
-###### →le positionnement des stagiaires ultramarins sur les offres de formation mises à disposition par les régions de l'Hexagone ,
+###### le positionnement des stagiaires ultramarins sur les offres de formation mises à disposition par les régions de l'Hexagone ,
 
 →les dispositions additionnelles intégrées au PMFP, telles que les mesures dites d'insertion dans l'emploi ou la prise en charge des déplacements liés aux oraux de concours de la fonction publique.
 
 ###### Dans le détail, ont été comptabilisées en 2022 :
 
-###### →1 695 PMFP, soit une augmentation de l'activité de 7 % par rapport à l'exercice 2021 ;
+###### 1 695 PMFP, soit une augmentation de l'activité de 7 % par rapport à l'exercice 2021 ;
 
-###### →675 PMFP sur les mesures additionnelles, soit une augmentation de 4 % sur un an.
+###### 675 PMFP sur les mesures additionnelles, soit une augmentation de 4 % sur un an.
 
 <!-- p. 134 -->
 <!-- pied-page: 136 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Par ailleurs, les résultats suivants, constatés par LADOM en 2022, permettent de nuancer les appréciations portées sur le déclin de l'activité globale de l'opérateur :
 
-###### →48 035 bons relatifs à l'aide à la continuité territoriale (ACT) ont été émis par LADOM, soit une progression de 136 % de l'activité par rapport à 2019 ;
+###### 48 035 bons relatifs à l'aide à la continuité territoriale (ACT) ont été émis par LADOM, soit une progression de 136 % de l'activité par rapport à 2019 ;
 
 →16 191 billets d'avion ont été remis en 2022 dans le cadre du Passeport pour la mobilité des études (PME). Le nombre de bénéficiaires augmente ainsi de 7 % sur un an ;
 
-###### →392 Passeports pour la mobilité en stage professionnel (PMSP) ont été délivrés, soit + 142 % par rapport à 2021.
+###### 392 Passeports pour la mobilité en stage professionnel (PMSP) ont été délivrés, soit + 142 % par rapport à 2021.
 
 ###### III - L'offre de service de LADOM est évolutive et en cours de refondation
 
@@ -3931,11 +3923,11 @@ L'évolution de l'offre de LADOM se poursuit, Ainsi, LADOM mettra prochainement 
 
 ###### Ce programme :
 
-###### →sera déployé dans le cadre d'une expérimentation d'une durée de cinq ans ;
+###### sera déployé dans le cadre d'une expérimentation d'une durée de cinq ans ;
 
-###### →fera l'objet d'une nouvelle extension en Martinique à compter de septembre 2024 ;
+###### fera l'objet d'une nouvelle extension en Martinique à compter de septembre 2024 ;
 
-###### →sera encadré par un décret et un arrêté devant être publiés à l’été 2023.
+###### sera encadré par un décret et un arrêté devant être publiés à l’été 2023.
 
 Comme rappelé par la Cour, l'Agence a mené une consultation en 2022 auprès des collectivités et élus ultramarins. dite « LADOM 2024 » afin de recenser les besoins des territoires sur le champ de la mobilité, Les propositions issues de cette concertation donnent actuellement lieu à un examen approfondi en vue de la préparation du Comité interministériel des outre-mer (CIOM) qui se  déroulera le 12 juin 2023. Les mesures en cours d'expertise visent à réinterroger le périmètre du PMFP afin de couvrir au mieux les besoins recensés localement en matière de formation professionnelle, et plus largement de continuité territoriale,
 
@@ -4297,58 +4289,58 @@ Troisièmement, la Cour mentionne que les groupements de risques qui « rassemb
 
 ### Le suivi de la mise en œuvre des recommandations de la Cour des comptes
 
-###### →Les trains Intercités : sortir de l’indécision, Rapport public annuel, février 2015
+###### Les trains Intercités : sortir de l’indécision, Rapport public annuel, février 2015
 
-###### →Les trains Intercités : une réforme à achever, Rapport public annuel, février 2019
+###### Les trains Intercités : une réforme à achever, Rapport public annuel, février 2019
 
-###### →La lutte contre la fraude au travail détaché : un cadre juridique renforcé, des lacunes dans les sanctions, Rapport public annuel, février 2019
+###### La lutte contre la fraude au travail détaché : un cadre juridique renforcé, des lacunes dans les sanctions, Rapport public annuel, février 2019
 
-###### →La filière du sang en France : un modèle économique fragilisé, une exigence de transformation, Rapport public annuel, février 2019
+###### La filière du sang en France : un modèle économique fragilisé, une exigence de transformation, Rapport public annuel, février 2019
 
 ### Le suivi de la mise en œuvre des recommandations des chambres régionales et territoriales des comptes
 
-###### →La protection de l’enfance, Rapport public thématique, novembre 2020
+###### La protection de l’enfance, Rapport public thématique, novembre 2020
 
-###### →La nécessaire optimisation de la gestion des éclairages publics : l’exemple de communes d’Auvergne-Rhône-Alpes, Chapitre au rapport public annuel, mars 2021
+###### La nécessaire optimisation de la gestion des éclairages publics : l’exemple de communes d’Auvergne-Rhône-Alpes, Chapitre au rapport public annuel, mars 2021
 
-###### →L’entretien des routes nationales et départementales, Rapport public thématique, mars 2022
+###### L’entretien des routes nationales et départementales, Rapport public thématique, mars 2022
 
-###### →La propreté urbaine, Chapitre au rapport d'activité, mars 2022
+###### La propreté urbaine, Chapitre au rapport d'activité, mars 2022
 
-###### →La prévention, la collecte et le traitement des déchets ménagers, Rapport public thématique, septembre 2022
+###### La prévention, la collecte et le traitement des déchets ménagers, Rapport public thématique, septembre 2022
 
 <!-- p. 154 -->
 <!-- pied-page: 156 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## Rapports cités dans la 2ème partie : chapitres de suivi
 
-###### →La gestion du service des retraites de l’État (SRE), Observations définitives, novembre 2015 (non publiées)
+###### La gestion du service des retraites de l’État (SRE), Observations définitives, novembre 2015 (non publiées)
 
-###### →Les comptes et la gestion de l’imprime nationale, Rapport particulier, juillet 2015
+###### Les comptes et la gestion de l’imprime nationale, Rapport particulier, juillet 2015
 
-###### →Les activités privées de sécurité : une contribution croissante la sécurité publique, une régulation insuffisante, Rapport public annuel, février 2018
+###### Les activités privées de sécurité : une contribution croissante la sécurité publique, une régulation insuffisante, Rapport public annuel, février 2018
 
-###### →Sécurité sociale 2018, Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2018
+###### Sécurité sociale 2018, Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2018
 
-###### →La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir Rapport public annuel, février 2019
+###### La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir Rapport public annuel, février 2019
 
-###### →Le Mobilier national et les Manufactures nationales des Gobelins, de Beauvais et de la Savonnerie : une institution à bout de souffle, Rapport public annuel, février 2019
+###### Le Mobilier national et les Manufactures nationales des Gobelins, de Beauvais et de la Savonnerie : une institution à bout de souffle, Rapport public annuel, février 2019
 
-###### →La politique des lanceurs spatiaux, d’importants défis à relever, Rapport public annuel, février 2019
+###### La politique des lanceurs spatiaux, d’importants défis à relever, Rapport public annuel, février 2019
 
-###### →La situation et les perspectives de l'Agence de l'outre-mer pour la mobilité (Ladom), Référé, mars 2019
+###### La situation et les perspectives de l'Agence de l'outre-mer pour la mobilité (Ladom), Référé, mars 2019
 
-###### →L’aval du cycle du combustible nucléaire, Rapport public thématique, juillet 2019
+###### L’aval du cycle du combustible nucléaire, Rapport public thématique, juillet 2019
 
-###### →L’allocation aux adultes handicapés (AAH), Rapport public thématique, novembre 2019
+###### L’allocation aux adultes handicapés (AAH), Rapport public thématique, novembre 2019
 
-###### →L’ordre des médecins, Rapport public thématique, décembre 2019
+###### L’ordre des médecins, Rapport public thématique, décembre 2019
 
-###### →IN Groupe, les transformations de l’imprime nationale, Référé, septembre 2022
+###### IN Groupe, les transformations de l’imprime nationale, Référé, septembre 2022
 
-###### →Le Centre national d’études spatiales (CNES), Référé et observations définitives, mai 2023
+###### Le Centre national d’études spatiales (CNES), Référé et observations définitives, mai 2023
 
-###### →Le conseil national des activités privées de sécurité, Observations définitives, juin 2023
+###### Le conseil national des activités privées de sécurité, Observations définitives, juin 2023
 
 ###### Les publications de la Cour des comptes sont consultables sur le site Internet :
 

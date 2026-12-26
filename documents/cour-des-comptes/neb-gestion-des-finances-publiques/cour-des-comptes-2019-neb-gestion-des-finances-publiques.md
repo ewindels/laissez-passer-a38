@@ -185,9 +185,11 @@ La mission Gestion des finances publiques et des ressources humaines (GFPRH), do
 
 Elle se compose de quatre programmes qui peuvent être regroupés comme suit :
 
-● les programmes opérationnels de politique fiscale, comptable et douanière, pilotés par les deux grandes directions à réseaux des MEF, qui regroupent l’essentiel des CP de la mission (89,3 %) :
+- les programmes opérationnels de politique fiscale, comptable et douanière, pilotés par les deux grandes directions à réseaux des MEF, qui regroupent l’essentiel des CP de la mission (89,3 %) :
 
--le programme 156 Gestion fiscale et financière de l’État et du secteur public local dont le responsable est le DGFiP ; - le programme 302 Facilitation et sécurisation des échanges dont le responsable est la DGDDI ; ● les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (10,7 % des CP de la mission) :
+-le programme 156 Gestion fiscale et financière de l’État et du secteur public local dont le responsable est le DGFiP ; - le programme 302 Facilitation et sécurisation des échanges dont le responsable est la DGDDI ;
+
+- les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (10,7 % des CP de la mission) :
 
 [^3]: 3 Hors transferts d’ETPT en gestion et mouvement d’ETPT en loi de finances rectificative.
 

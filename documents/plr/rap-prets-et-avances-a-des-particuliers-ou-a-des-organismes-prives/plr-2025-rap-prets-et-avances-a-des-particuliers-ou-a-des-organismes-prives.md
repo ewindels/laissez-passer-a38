@@ -142,7 +142,7 @@ Ce compte est composé de quatre sections :
 
 - Section n° 1 : « Prêts et avances pour le logement des agents de l’État » Cette première section comporte les « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (action n° 04 du programme 861).
 
-##### • Section n° 2 : « Prêts pour le développement économique et social »
+- Section n° 2 : « Prêts pour le développement économique et social »
 
 La deuxième section correspond :
 
@@ -522,11 +522,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -874,11 +870,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 2 000 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1142,7 +1134,9 @@ Le présent programme a pour objet de porter le financement en prêt du plan Nan
 
 En effet, le financement du plan Nano 2022 par le PIA 3 s’élève à 368 M€ en subvention et 200 M€ en prêt. Il est encadré par la convention du 31 décembre 2019 (portant avenant n° 2) à la Convention du 29 décembre 2017 entre l’État et la Caisse des dépôts et consignations relative au programme d’investissements d’avenir (action « Accélération du développement des écosystèmes d’innovation performants » - volet « Technologies numériques »).
 
-Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie sur un financement combiné de l’Europe, de l’État, des collectivités territoriales et des partenaires du programme d’un montant total supérieur à 1 Md€, et génèrera un volume de travaux et d’investissements de 5 Md€ au total. Il s’agit d’un programme de travaux et d’investissements de R&D et de pré-industrialisation visant à maîtriser la production de nouvelles générations de composants électroniques répondant aux besoins des secteurs de l’automobile, des communications 5G, de l’Intelligence Artificielle embarquée, des objets connectés, de l’aérospatial et de la sécurité. Il s’inscrit dans une démarche structurante portée au niveau européen à travers la mise en œuvre d’un projet important d’intérêt européen commun - PIIEC ou IPCEI en anglais - dans le domaine industriel. Le soutien public à ce plan entraînera de nombreux effets positifs pour les écosystèmes français et européens. En France, les retombées attendues incluent : • des dépenses de travaux et d’investissements réalisés par les partenaires, à hauteur de 5 Md€ ;
+Plus largement, le plan Nano 2022, qui couvre la période 2018-2022, s’appuie sur un financement combiné de l’Europe, de l’État, des collectivités territoriales et des partenaires du programme d’un montant total supérieur à 1 Md€, et génèrera un volume de travaux et d’investissements de 5 Md€ au total. Il s’agit d’un programme de travaux et d’investissements de R&D et de pré-industrialisation visant à maîtriser la production de nouvelles générations de composants électroniques répondant aux besoins des secteurs de l’automobile, des communications 5G, de l’Intelligence Artificielle embarquée, des objets connectés, de l’aérospatial et de la sécurité. Il s’inscrit dans une démarche structurante portée au niveau européen à travers la mise en œuvre d’un projet important d’intérêt européen commun - PIIEC ou IPCEI en anglais - dans le domaine industriel. Le soutien public à ce plan entraînera de nombreux effets positifs pour les écosystèmes français et européens. En France, les retombées attendues incluent :
+
+- des dépenses de travaux et d’investissements réalisés par les partenaires, à hauteur de 5 Md€ ;
 
 - 4 000 emplois directs créés ou maintenus ainsi que 8 000 emplois indirects et induits potentiels ;
 
@@ -1510,11 +1504,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 121 785 310 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1834,11 +1824,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

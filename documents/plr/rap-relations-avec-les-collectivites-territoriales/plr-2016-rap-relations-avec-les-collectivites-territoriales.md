@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -749,7 +755,11 @@ Dans cette minoration globale de 1,7 M€ pour le programme, la dotation globale
 
 Comme chaque année, les montants inscrits au PLF au titre de la dotation générale de décentralisation (DGD) ont été ajustés par voie d’amendement, afin de prendre en compte des éléments nouveaux dont le Gouvernement ne disposait pas au moment du dépôt du projet de loi de finances. Ces ajustements au niveau des montants de DGD se traduisent par une majoration de 1,8 M€ des AE et des CP du programme 119 dans l'amendement pré-cité. Ils se déclinent comme suit :
 
-– -164 328 € en AE et en CP au titre de l'ajustement de la compensation des charges de plusieurs départements (action n° 4) pour la gestion des services transférés du ministère de l'environnement, de l'énergie et de la mer dans le cadre de la mise en œuvre de la première loi de décentralisation du 11 octobre 1985 ; – 929 090 € en AE et en CP au titre de la compensation des charges décentralisées pour les régions d’outre-mer (action n° 5) ; – 229 310 € en AE et en CP au titre de la compensation des charges décentralisées pour la collectivité territoriale de Corse (action n° 5) ; – 315 889 € en AE et en CP au titre du transfert des services du ministère de l’environnement, de l'énergie et de la mer, chargés de la gestion des ports départementaux et des ports d’intérêt national. Il s’agit de la compensation de postes d’ouvriers des parcs et ateliers, et des dépenses d’action sociale qui y sont rattachées (action n° 6) ; – 490 068 € en AE et en CP au titre du transfert des services du ministère de l’environnement, de l'énergie et de la mer, chargés de la gestion, d’une part du domaine public fluvial de la Sèvre niortaise, du Mignon et des Autizes (action n° 6).
+- -164 328 € en AE et en CP au titre de l'ajustement de la compensation des charges de plusieurs départements (action n° 4) pour la gestion des services transférés du ministère de l'environnement, de l'énergie et de la mer dans le cadre de la mise en œuvre de la première loi de décentralisation du 11 octobre 1985 ;
+- 929 090 € en AE et en CP au titre de la compensation des charges décentralisées pour les régions d’outre-mer (action n° 5) ;
+- 229 310 € en AE et en CP au titre de la compensation des charges décentralisées pour la collectivité territoriale de Corse (action n° 5) ;
+- 315 889 € en AE et en CP au titre du transfert des services du ministère de l’environnement, de l'énergie et de la mer, chargés de la gestion des ports départementaux et des ports d’intérêt national. Il s’agit de la compensation de postes d’ouvriers des parcs et ateliers, et des dépenses d’action sociale qui y sont rattachées (action n° 6) ;
+- 490 068 € en AE et en CP au titre du transfert des services du ministère de l’environnement, de l'énergie et de la mer, chargés de la gestion, d’une part du domaine public fluvial de la Sèvre niortaise, du Mignon et des Autizes (action n° 6).
 
 La majoration de 1,8 M€ des AE et des CP du programme par amendement de la LFI 2016 a été entièrement imputée, par erreur, sur l'action n° 1 (sur les lignes « Prévision LFI »). Il s'agit bien des crédits de DGD dont la ventilation est celle indiquée ci-dessus.
 
@@ -1157,11 +1167,13 @@ DÉPENSES D’INTERVENTION
 
 Le montant total des crédits inscrits en loi de finances 2016 s’élève à 265,2 M€ en AE et en CP. Ces crédits ont été majorés en cours de gestion à hauteur de :
 
-– 0,5 M€ en AE et CP au titre de crédits ouverts tardivement en 2015 en LFR de fin d’année et reportés sur 2016 ; – 0,1 M€ en AE et en CP ouverts en LFR du 29 décembre 2016.
+- 0,5 M€ en AE et CP au titre de crédits ouverts tardivement en 2015 en LFR de fin d’année et reportés sur 2016 ;
+- 0,1 M€ en AE et en CP ouverts en LFR du 29 décembre 2016.
 
 Au total, 265,9 M€ en AE et CP ont ainsi été ouverts en 2016. Ces crédits ont été répartis entre les lignes de cette action de la façon suivante :
 
-– 264,3 M€ en AE et en CP ont été ouverts au titre de la DGD des départements ; – 1,5 M€ en AE et en CP ont été ouverts au titre de la DGD fluviale de la Guyane.
+- 264,3 M€ en AE et en CP ont été ouverts au titre de la DGD des départements ;
+- 1,5 M€ en AE et en CP ont été ouverts au titre de la DGD fluviale de la Guyane.
 
 Il convient de relever qu’en raison d’erreurs d’imputation commises au niveau local, le montant de consommation fourni par l’outil Chorus doit être minoré de 0,6 M€ en AE et en CP qui auraient du être enregistrés sur l'action n° 2 (DGD du bloc communal).
 
@@ -1208,7 +1220,9 @@ DÉPENSES D’INTERVENTION
 
 Au total, 992,5 M€ en AE et CP ont été inscrits en loi de finances pour 2016. Ils ont été abondés par des crédits ouverts en loi de finances rectificative de fin d’année en 2015 et reportés en 2016, à hauteur de 1,1 M€ en AE et en CP. Après la fin de gestion 2016, 13,4 M€ d'AE et de CP ont été ouverts par le décret n° 2016-1784 du 19 décembre 2016 et 0,02 M€ d’AE et de CP ont été ouverts en loi de finances rectificative pour 2016 sur cette action. Les crédits ouverts ont ainsi été portés à 1 007 M€ en AE et en CP, dont la répartition entre les trois sous-actions est la suivante :
 
-– 602 M€ en AE et en CP au titre de la DGD des régions de droit commun ; – 277 M€ en AE et en CP au titre de la DGD de la collectivité territoriale de Corse ; – 128 M€ en AE et en CP au titre de la DGD STIF.
+- 602 M€ en AE et en CP au titre de la DGD des régions de droit commun ;
+- 277 M€ en AE et en CP au titre de la DGD de la collectivité territoriale de Corse ;
+- 128 M€ en AE et en CP au titre de la DGD STIF.
 
 Il convient de relever qu’en raison d’erreurs d’imputation commises au niveau local, le montant de consommation fourni par l’outil Chorus dans le cadre du RAP doit être minoré de 0,1 M€ en AE et en CP qui auraient du être enregistrés sur l'action n° 6 (concours particuliers de DGD). La consommation 2016 s’est donc élevée à 994,7 M€ en AE et CP, soit la quasi-totalité des crédits disponibles hors crédits ouverts après la fin de gestion.
 
@@ -1219,11 +1233,11 @@ DGD DE DROIT COMMMUN DES REGIONS
 
 Le montant des crédits inscrits au titre de la DGD des régions en loi de finances initiale pour 2016 s’est élevé à 588,4 M€ en AE et en CP. Ce montant a été abondé en cours de gestion par les mouvements suivants :
 
-– 1,05 M€ en AE et CP ouverts tardivement en loi de finances rectificative du 29 décembre 2015 et reportés sur 2016, afin de procéder à des ajustements de compensations financières allouées aux régions au titre de compétences transférées et qui ne sont pas financées par l’affectation d’une fraction de taxe intérieure de consommation sur les produits énergétiques ;
+- 1,05 M€ en AE et CP ouverts tardivement en loi de finances rectificative du 29 décembre 2015 et reportés sur 2016, afin de procéder à des ajustements de compensations financières allouées aux régions au titre de compétences transférées et qui ne sont pas financées par l’affectation d’une fraction de taxe intérieure de consommation sur les produits énergétiques ;
 
-– 13,4 M€ en AE et CP transférés par le décret n° 2016-1784 du 19 décembre 2016 à partir du programme 203 « Infrastructures et services de transports » du ministère de l’environnement, de l’énergie et de la mer. Ce transfert a été réalisé au titre de l’ajustement de la compensation due aux régions pour la redevance de quai des années 2014, 2015 et 2016 ;
+- 13,4 M€ en AE et CP transférés par le décret n° 2016-1784 du 19 décembre 2016 à partir du programme 203 « Infrastructures et services de transports » du ministère de l’environnement, de l’énergie et de la mer. Ce transfert a été réalisé au titre de l’ajustement de la compensation due aux régions pour la redevance de quai des années 2014, 2015 et 2016 ;
 
-– 21 854 € en AE et en CP ouverts par la loi de finances rectificative du 22 décembre 2016 pour la DGD de droit commun des régions, correspondant à l’ajustement des compensations allouées aux régions d’outre-mer au titre du transfert des services des parcs de l’équipement et au titre de la réforme de la formation des masseurs-kinésithérapeutes introduite par un arrêté du 2 septembre 2015.
+- 21 854 € en AE et en CP ouverts par la loi de finances rectificative du 22 décembre 2016 pour la DGD de droit commun des régions, correspondant à l’ajustement des compensations allouées aux régions d’outre-mer au titre du transfert des services des parcs de l’équipement et au titre de la réforme de la formation des masseurs-kinésithérapeutes introduite par un arrêté du 2 septembre 2015.
 
 Au total, le montant des crédits ouverts en 2016 s’est élevé à 602,9 M€ en AE et en CP. Au 31 décembre 2016, la quasi-totalité des crédits disponibles (c'est-à-dire hors crédits ouverts après la fin de gestion par le décret du 19 décembre 2016 et la LFR de 2016) ont été consommés, soit 589,5 M€. Les crédits ouverts après la fin de gestion ont été reportés sur 2017.
 
@@ -2155,9 +2169,7 @@ Précisions méthodologiques
 
 Source des données : Cet indicateur est renseigné annuellement par la DGCL. Mode de calcul :
 
-- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation
-
-(DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
+- pour le sous-indicateur relatif à la péréquation verticale communale, sont comptabilisés, au numérateur, le montant des dotations de péréquation (DNP, DSU, DSR, dotation d’intercommunalité) et au dénominateur le montant total de la DGF notifiée ;
 
 - pour le sous-indicateur relatif à la péréquation verticale départementale, sont comptabilisées, au numérateur, les dotations de péréquation (dotation de péréquation urbaine et dotation de fonctionnement minimale) et au dénominateur le montant total de la DGF notifiée aux départements ;
 

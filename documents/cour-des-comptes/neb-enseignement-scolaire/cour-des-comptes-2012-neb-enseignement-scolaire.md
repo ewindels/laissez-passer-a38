@@ -730,18 +730,18 @@ Le rapport de présentation du PLFR prévoit également que les créations de po
 
 D’après l’avis présenté au nom de la commission des affaires culturelles et de l’éducation de l’Assemblée nationale14, les 1 000 postes créés dans le primaire ont été pourvus grâce au vivier constitué par la liste complémentaire au concours de professeur des écoles, leur répartition académique ayant été faite sur la base des critères du niveau d’encadrement de chaque académie, de la variation attendue des effectifs d’élèves, de la difficulté scolaire et sociale et enfin de la ruralité. Ils ont été utilisés par les académies pour :
 
-– ouvrir des classes (ou éviter les fermetures de classe initialement prévues). 669,5 emplois ont été ainsi consacrés à améliorer l’accueil des élèves, dont 271,5 dans les zones rurales et 165,5 dans les écoles en éducation prioritaire ;
+- ouvrir des classes (ou éviter les fermetures de classe initialement prévues). 669,5 emplois ont été ainsi consacrés à améliorer l’accueil des élèves, dont 271,5 dans les zones rurales et 165,5 dans les écoles en éducation prioritaire ;
 
-– améliorer le remplacement (181,5 emplois) ;
+- améliorer le remplacement (181,5 emplois) ;
 
-– renforcer les dispositifs à destination des élèves en difficulté (124,5 emplois dont 97 au titre des RASED) ;
+- renforcer les dispositifs à destination des élèves en difficulté (124,5 emplois dont 97 au titre des RASED) ;
 
 [^14]: 14 Avis n°78 présenté par Mme Martine Faure au nom de la commission des affaires culturelles et de l’éducation, enregistré au bureau de l’Assemblée nationale le 11 juillet 2012.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-– couvrir des actions diverses (24,5 emplois).
+- couvrir des actions diverses (24,5 emplois).
 
 ##### Tableau n°10 : schéma d’emplois révisé pour la MIES, LFI 2012
 
@@ -776,9 +776,9 @@ Pour les postes de professeurs des écoles, les dispositions relatives au recrut
 
 S’agissant de la mise en œuvre de ces mesures, le ministère précise néanmoins que :
 
-– si les 1500 auxiliaires de vie scolaire individuels (AVS-i) supplémentaires ont bien été recrutés, ils l’ont été de manière échelonnée entre septembre et décembre (ce qui a eu des conséquences en termes de consommation des crédits, cf. infra) ;
+- si les 1500 auxiliaires de vie scolaire individuels (AVS-i) supplémentaires ont bien été recrutés, ils l’ont été de manière échelonnée entre septembre et décembre (ce qui a eu des conséquences en termes de consommation des crédits, cf. infra) ;
 
-– parmi les recrutements de contractuels envisagés pour les programmes 139 et 141 pour assurer le remplacement des lauréats aux concours, il est difficile de cibler ceux qui l’ont été au titre des mesures prévues par la LFR. Le ministère indique néanmoins que ces dispositions ont permis aux académies de ne pas diminuer le nombre d’ETP de postes contractuels à la rentrée 2012, comme elles auraient dû le faire normalement du fait de la mise en œuvre du schéma d’emplois programmé par la LFI.
+- parmi les recrutements de contractuels envisagés pour les programmes 139 et 141 pour assurer le remplacement des lauréats aux concours, il est difficile de cibler ceux qui l’ont été au titre des mesures prévues par la LFR. Le ministère indique néanmoins que ces dispositions ont permis aux académies de ne pas diminuer le nombre d’ETP de postes contractuels à la rentrée 2012, comme elles auraient dû le faire normalement du fait de la mise en œuvre du schéma d’emplois programmé par la LFI.
 
 b) Le nouveau paradigme de pilotage pluriannuel du schéma d’emplois au ministère de l’éducation nationale
 
@@ -1162,9 +1162,9 @@ Les subventions versées aux établissements pour la rémunération des personne
 
 La NEB 2011 avait analysé de manière détaillée la question de la nécessité de placer sous plafond d’emplois les personnels rémunérés sur les crédits du titre 6. Sans qu’il soit nécessaire de rappeler ici le détail de la démonstration, et dans la mesure où le ministère n’a pas répondu à la demande de la Cour sur ce point, il est nécessaire de rappeler dans la NEB 2012 que rien ne justifie que des personnels concourant au service public de l’éducation, mais rémunérés sur des crédits d’intervention et employés dans des établissements publics qui ne relèvent pas de la catégorie des opérateurs de l’Etat, ne soient pas placés sous plafond d’emplois. Les deux solutions proposées par la Cour en 2012 pour résoudre les difficultés techniques et juridiques de mise en œuvre de cette recommandation restent d’actualité en 2013 :
 
-– la rémunération des emplois considérés directement par l’Etat sur titre 2, sur les BOP académiques ;
+- la rémunération des emplois considérés directement par l’Etat sur titre 2, sur les BOP académiques ;
 
-– la mise sous plafond spécifique par création d’un troisième plafond qui s’ajouterait aux deux premiers (le plafond Etat et le plafond opérateurs) pour couvrir les emplois pris en charge par des entités ne relevant pas de la catégorie des opérateurs de l’Etat.
+- la mise sous plafond spécifique par création d’un troisième plafond qui s’ajouterait aux deux premiers (le plafond Etat et le plafond opérateurs) pour couvrir les emplois pris en charge par des entités ne relevant pas de la catégorie des opérateurs de l’Etat.
 
 La recommandation formulée en 2012 est donc renouvelée, en privilégiant la mise en œuvre d’un plafond spécifique pour ne pas faire basculer les crédits considérés sur le titre 2.
 

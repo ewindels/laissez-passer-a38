@@ -1865,13 +1865,13 @@ La ligne « Autres » de la catégorie de dépenses « Autres variations de dép
 
 La ligne « Prestations sociales et allocations diverses - catégorie 23 » de la catégorie de dépenses « Autres variations de dépenses de personnel » comprend les dépenses au titre des prestations sociales complémentaires pour un montant de 26,7 M€.
 
-### • GIPA - Mesures bas salaires
+### GIPA - Mesures bas salaires
 
 Il est prévu de verser au titre de l'indemnité de garantie individuelle de pouvoir d'achat (décret du 6 juin 2008) un montant de 0,6 M€ au bénéfice de 1 200 agents.
 
 Le montant prévisionnel des mesures bas salaires s'élève à 7,2 M€ au bénéfice de 18 200 agents.
 
-### • Glissement Vieillesse Technicité (GVT)
+### Glissement Vieillesse Technicité (GVT)
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l'évolution de la valeur du point d'indice et aux mesures catégorielles. Il est estimé à 1,21  % de la masse salariale hors CAS Pensions en 2022, ce qui représente une progression de la masse salariale, hors CAS Pensions de 84,3 M€ (pour un taux GVT indiciaire de 1,60 %).
 
@@ -2004,11 +2004,11 @@ Les moyens consacrés à l’action sociale comprennent :
 
 La politique en faveur du logement des agents du ministère de l’intérieur est exercée par la sous-direction de la prévention, de l’accompagnement et du soutien de la direction des ressources et des compétences de la police nationale, financée sur le programme et comporte trois volets :
 
-● la réservation de logements locatifs à tarif social ou intermédiaire, en particulier en région parisienne, au bénéfice de l’ensemble des personnels du ministère : cette prestation vise à proposer une offre de logements sociaux spécifiquement réservés aux agents du ministère pour leur permettre de mieux concilier leur vie familiale et leur vie professionnelle. Le besoin exprimé en matière de logement est régulièrement en hausse ces dernières années, en partie lié à l’augmentation des recrutements au sein du périmètre police nationale ;
+- la réservation de logements locatifs à tarif social ou intermédiaire, en particulier en région parisienne, au bénéfice de l’ensemble des personnels du ministère : cette prestation vise à proposer une offre de logements sociaux spécifiquement réservés aux agents du ministère pour leur permettre de mieux concilier leur vie familiale et leur vie professionnelle. Le besoin exprimé en matière de logement est régulièrement en hausse ces dernières années, en partie lié à l’augmentation des recrutements au sein du périmètre police nationale ;
 
-● la mise en œuvre des prêts bonifiés, à taux zéro %, en faveur de l’accession à la propriété des personnels affectés soit en région parisienne soit dans l’un des sept départements de province suivants : Alpes-Maritimes, Bouches-du-Rhône, Gironde, Nord, Bas-Rhin, Rhône et Var. Cette prestation permet de répondre à la demande d’achat des agents qui sont affectés dans les zones immobilières tendues.
+- la mise en œuvre des prêts bonifiés, à taux zéro %, en faveur de l’accession à la propriété des personnels affectés soit en région parisienne soit dans l’un des sept départements de province suivants : Alpes-Maritimes, Bouches-du-Rhône, Gironde, Nord, Bas-Rhin, Rhône et Var. Cette prestation permet de répondre à la demande d’achat des agents qui sont affectés dans les zones immobilières tendues.
 
-● le paiement de dépenses diverses liées au logement notamment le fonds de garantie pour le cautionnement du prêt au logement locatif (PALL), la taxe foncière de l’immeuble du Kremlin-Bicêtre.
+- le paiement de dépenses diverses liées au logement notamment le fonds de garantie pour le cautionnement du prêt au logement locatif (PALL), la taxe foncière de l’immeuble du Kremlin-Bicêtre.
 
 Ces trois volets d’une politique active du logement contribuent à une fidélisation des personnels du ministère en Île-de-France et dans les grands bassins d’emploi en région.
 
@@ -3080,7 +3080,7 @@ Construire une offre de protection efficace se traduit également par la prise e
 
 L’action en faveur de l’amélioration de la sécurité du quotidien se concrétise aussi par l’émergence d’une offre de protection sur mesure à destination des citoyens, en particulier des plus vulnérables. Dans le cadre de la gestion de la crise sanitaire, la gendarmerie s’est engagée dans la protection du milieu médical à travers le programme HY-GIE (assurant la prévention, la sécurité des mobilités, la dissuasion, l’investigation et la protection des victimes de 3 863 établissements de santé depuis mars 2020). Face à l’augmentation des violences sexuelles, sexistes et intrafamiliales, elle a conçu de nouveaux dispositifs d’accompagnement des victimes à l’instar des Maisons de protection des familles (guichet unique avec du personnel habilité à la prise en charge de ce type de violences), des réformes dans les formations initiale et continue des cadres ou la mise en œuvre d’un indicateur de performance relatif au nombre de femmes victimes de violences.
 
-### • Sécurité des mobilités : densifier l’offre et les partenariats de la gendarmerie pour améliorer l’offre de protection des flux et des transports en commun.
+- Sécurité des mobilités : densifier l’offre et les partenariats de la gendarmerie pour améliorer l’offre de protection des flux et des transports en commun.
 
 Pour répondre à la permanence d’une menace terroriste élevée, à l’accroissement des flux et l’insécurité routière induite ou la criminalité associée, la gendarmerie fait de la sécurité des mobilités une priorité stratégique depuis 2018. Elle s’est concrétisée par la création du Centre National de Sécurité des Mobilités (CNSM), assurant le suivi quotidien d’une quinzaine de convois et plus de 400 missions par mois.
 
@@ -3088,7 +3088,7 @@ Son action est complétée par le travail de structures zonales du CNSM assurant
 
 Cette offre globale se décline enfin au plus près des populations pour assurer la sécurité des voyageurs dans les transports publics en luttant notamment contre les harcèlements du quotidien en partenariat avec les acteurs locaux.
 
-### • Gestion de crise : disposer d’une organisation résiliente apte à apporter une réponse opérationnelle adaptée à chaque type de crise.
+- Gestion de crise : disposer d’une organisation résiliente apte à apporter une réponse opérationnelle adaptée à chaque type de crise.
 
 L’anticipation, la montée en puissance et l’interopérabilité, caractéristiques du statut de force armée de la gendarmerie, sont les conditions de la garantie d’une offre de sécurité intérieure continue sur l’ensemble du territoire national.
 
@@ -3107,7 +3107,7 @@ L’amélioration du dispositif de gestion de crise passe enfin par la montée e
 
 La situation sécuritaire tendue en outre-mer, avec des territoires essentiellement en zone gendarmerie, en particulier à Mayotte, en Guyane (expansion de la criminalité, croissance démographique) et en Nouvelle-Calédonie (dans le contexte du nouveau référendum sur l’indépendance du territoire), souligne la nécessaire transformation de la gendarmerie et le renforcement de ses capacités.
 
-### • Nouvelles frontières de la délinquance : adapter le dispositif opérationnel en anticipant les préoccupations et les évolutions de la société.
+- Nouvelles frontières de la délinquance : adapter le dispositif opérationnel en anticipant les préoccupations et les évolutions de la société.
 
 L’espace cyber constitue un nouvel enjeu stratégique pour la sécurité intérieure. La menace terroriste islamiste reste à un niveau élevé et le cyber djihad est une des armes principales des organisations terroristes internationales pour diffuser leur propagande et effectuer des recrutements. Les actions terroristes inspirent directement des faits de provocation et d’apologie du terrorisme sur internet et les réseaux sociaux. Par ailleurs, la criminalité organisée s’y développe conjointement à une délinquance protéiforme et foisonnante. Pour lutter contre la cybercriminalité, la gendarmerie s’engage tout d’abord dans la sensibilisation des usagers aux dangers d’internet. Elle a déjà lancé le « permis internet » (une campagne de prévention dispensée à plus de 190 000 élèves en 2019 et qui se poursuivra en 2022). D’autre part, le dispositif de lutte contre la cybercriminalité se densifie et monte en puissance. Le programme Cybergend regroupe ainsi 5400 enquêteurs ayant pour objectif de garantir une réponse rapide et adaptée des signalements ou plaintes liées à des faits de cyber menaces, afin d’assurer la pleine appréhension de ces faits et une réponse adaptée. Animée au niveau national par les experts du centre de lutte contre les criminalités numériques (C3N) et du département informatique et électronique de l’IRCGN, cette organisation a aussi été renforcée par la création dans chaque groupement de sections opérationnelles de lutte contre les cybermenaces (SOLC). Monté en puissance à hauteur de 7 000 cyber-gendarmes en 2022, ce réseau s’est structuré dès 2021 autour d’un commandement nommé COMCYBERGEND. D’autre part, la formation cyber des gendarmes a été renforcée (module cyber dans la formation initiale des élèves gendarmes et e-learning accessible à tous les enquêteurs sur l’intranet de la gendarmerie nationale).
 
@@ -6254,7 +6254,7 @@ La réforme vise également à moderniser l’accès au permis de conduire, nota
 
 - la mise en place d’une plateforme de réservation en ligne des places d’examen pratique du permis de conduire : cette mesure a été expérimentée en 2020 dans la région Occitanie ;
 
-### • l’adaptation des questions du code de la route aux enjeux de sécurité routière.
+- l’adaptation des questions du code de la route aux enjeux de sécurité routière.
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
@@ -6431,7 +6431,7 @@ Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécuri
 
 - Le déploiement et le raccordement des derniers services d’incendie et de secours au réseau Antarès notamment dans les départements non encore dotés, avec la livraison des études sur la couverture de la Guyane ;
 
-### • Le projet de convergence et de gestion des obsolescences des réseaux radio, destiné à augmenter la durée de vie du réseau au bénéfice des utilisateurs et contributeurs que sont les SDIS, la brigade de sapeurs-
+- Le projet de convergence et de gestion des obsolescences des réseaux radio, destiné à augmenter la durée de vie du réseau au bénéfice des utilisateurs et contributeurs que sont les SDIS, la brigade de sapeurs-
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Sécurité civile Programme n° 161 PRÉSENTATION STRATÉGIQUE PLF 2022 -->

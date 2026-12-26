@@ -3638,13 +3638,9 @@ S'agissant des prescriptions de médicaments et autres prestations :
 
 - dans un milliard de cas par an, le médecin télétransmet la feuille de soins, tout en l'accompagnant plus d'une fois sur deux d'une prescription pharmaceutique qui est, elle, imprimée ou rédigée à la main alors même que, de plus en plus fréquemment, cette prescription a d’abord été saisie dans son ordinateur ;
 
-- au lieu d’une transmission électronique de cette dernière, l’assuré ou son
+- au lieu d’une transmission électronique de cette dernière, l’assuré ou son mandataire apporte le papier dans une pharmacie, qui en saisit, comme l’avait fait le médecin dans plus d’un cas sur deux, informatiquement les données, émet une facture électronique mais expédie un double de la feuille de prescription à la caisse primaire concernée, via un vaste dispositif ramassant chaque année un demi-milliard de feuilles dans 22 000 officines135 ;
 
-mandataire apporte le papier dans une pharmacie, qui en saisit, comme l’avait fait le médecin dans plus d’un cas sur deux, informatiquement les données, émet une facture électronique mais expédie un double de la feuille de prescription à la caisse primaire concernée, via un vaste dispositif ramassant chaque année un demi-milliard de feuilles dans 22 000 officines135 ;
-
-- les contrôles par les caisses primaires sont ensuite limités à des sondages
-
-visuels au sein du demi-milliard de factures dématérialisées accompagnant des ordonnances sur papier, au lieu de rapprochements automatisés même si une application conçue par une CPAM et labellisée par la DDSI le facilite. La CNAMTS indique que les Pays-Bas, entre autres, ont opté pour une prescription électronique de bout en bout. Mais elle n'a elle-même esquissé ce chantier d’envergure qu'en 2009, seize ans après le lancement de SESAM Vitale ; son inscription au SDSI est annoncée, sans encore de date de mise en œuvre.
+- les contrôles par les caisses primaires sont ensuite limités à des sondages visuels au sein du demi-milliard de factures dématérialisées accompagnant des ordonnances sur papier, au lieu de rapprochements automatisés même si une application conçue par une CPAM et labellisée par la DDSI le facilite. La CNAMTS indique que les Pays-Bas, entre autres, ont opté pour une prescription électronique de bout en bout. Mais elle n'a elle-même esquissé ce chantier d’envergure qu'en 2009, seize ans après le lancement de SESAM Vitale ; son inscription au SDSI est annoncée, sans encore de date de mise en œuvre.
 
 La gestion des affections de longue durée (ALD) illustre également la communication trop partielle de données disponibles. La maîtrise d’ouvrage SESAM Vitale, exercée par la DDSI, a choisi un dispositif informant le professionnel de santé de l’existence d’une ALD, mais pas de sa nature, alors que cette dernière donnée limiterait les risques d'erreurs ou de fraude de ce chef. L’existence d’un médecin traitant est mentionnée, mais pas son identité, soumettant ainsi à la seule décision de l’assuré toute coordination du parcours de soins à la charge financière de la branche.
 

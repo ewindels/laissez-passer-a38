@@ -123,8 +123,6 @@ Député
 
 é
 
-——
-
 # A
 
 # NNEXE N
@@ -248,9 +246,7 @@ Source : Commission des finances, d’après le rapport annuel de performances 2
 
 <!-- p. 6 -->
 
-—
-
-—  6  —
+- 6 —
 
 COMPARA
 
@@ -607,9 +603,7 @@ Le programme 157 Handicap et dépendance vise à permettre aux personnes handica
 
 <!-- p. 13 -->
 
-—
-
-—  13  —
+- 13 —
 
 Compte ces pour 2
 

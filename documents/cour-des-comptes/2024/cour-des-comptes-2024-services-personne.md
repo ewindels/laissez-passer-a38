@@ -29,8 +29,6 @@ errata: []
 
 ##### Mars 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -121,8 +119,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 <!-- entete-page: 6 COUR DES COMPTES -->
 <!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-⁂
-
 Le présent rapport est issu d’une enquête conduite par la cinquième chambre de la Cour des comptes sur le fondement de l’article L.143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
 Les contrôles ont principalement porté sur la direction générale des entreprises, la délégation générale à l’emploi et à la formation professionnelle, la direction générale des finances publiques et l’Urssaf caisse nationale. De nombreuses autres administrations ont été rencontrées notamment la direction du budget, la direction générale du Trésor, la direction de la législation fiscale, la direction de l'animation de la recherche, des études et des statistiques, la direction de la sécurité sociale, la direction générale de la cohésion sociale ainsi que la direction générale du travail, la direction générale de la concurrence, de la consommation et de la répression des fraudes, Pôle emploi, les opérateurs de compétences Entreprises de proximité et Uniformation, et l’association paritaire nationale d’information et d’innovation.
@@ -147,8 +143,6 @@ PROCÉDURES ET MÉTHODES
 Le comité du rapport public et des programmes de la Cour des
 
 comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, M. Charpy, Mmes Camby et Démier, M. Bertucci, Mme Hamayon M. Meddah et Mme Mercereau, présidentes et présidents de chambre, M. Lejeune, Mme Daussin-Charpantier, présidentes et présidents de chambre régionale des comptes et M. Gautier, Procureur général, a été consulté sur le rapport le 2 février 2024. Le Premier président en a approuvé la publication le 25 mars 2024.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

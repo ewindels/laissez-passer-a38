@@ -272,7 +272,7 @@ La réserve de précaution a servi de provisionnement pour des dépenses que la 
 
 En 2018, les principales sous-budgétisations ont concerné le contentieux SARA/EDF, enfin soldé, et le respect des engagements issus de la convention signée entre l’État et la collectivité territoriale de Guyane (CTG) le 24 octobre 2017 relatifs à la compensation du « trop versé » par la CTG au titre du RSA en contrepartie d’une démarche de redressement de ses comptes.
 
-• Le contentieux SARA/EDF
+- Le contentieux SARA/EDF
 
 Le 15 mai 2015, le tribunal administratif de Fort-de-France a condamné l’État à verser à EDF une indemnité de 55 716 912 € en réparation du préjudice subi par la société nationale suite à des réquisitions préfectorales effectuées en septembre 2009 et décembre 2013 la contraignant à s’approvisionner en fuel lourd auprès de la société anonyme de raffinerie des Antilles (SARA) à un prix supérieur à celui du marché.
 
@@ -300,7 +300,7 @@ L’arbitrage ultime a conduit la mission à demander dégel et ouverture de cr�
 <!-- p. 19 -->
 <!-- entete-page: MISSION OUTRE-MER 19 -->
 
-• La compensation du « trop versé » par la collectivité territoriale de Guyane (CTG) au titre du RSA
+- La compensation du « trop versé » par la collectivité territoriale de Guyane (CTG) au titre du RSA
 
 La convention signée entre l’État et la collectivité territoriale de Guyane le 24 octobre 2017 prévoyait la compensation par l’État du « trop versé » par la CTG au titre du RSA, en contrepartie d’une démarche de redressement de ses comptes.
 
@@ -1737,21 +1737,15 @@ Source des deux tableaux : Cour des comptes à partir du PAP et du Tome II Voies
 
 #### Annexe n° 3 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
-##### • Le service militaire adapté, de bons résultats d’insertion, des coûts à
+- Le service militaire adapté, de bons résultats d’insertion, des coûts à maîtriser, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/02-service-militaire-adapte-SMA-Tome-2.pdf
 
-maîtriser, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/02-service-militaire-adapte-SMA-Tome-2.pdf
-
-##### • La gestion des fonds européens structurels et d’investissement (FESI)
+- La gestion des fonds européens structurels et d’investissement (FESI)
 
 en Outre-mer : des résultats inégaux, une démarche de performance à consolider, rapport public annuel, février 2019, https://www.ccomptes.fr/system/files/2019-02/09-gestion-fonds-europeens-structurels-investissement-FESI-outre-mer-Tome-1.pdf
 
-##### • La situation et les perspectives de l’agence de l’outre-mer pour la
+- La situation et les perspectives de l’agence de l’outre-mer pour la mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
 
-mobilité – la nécessité d’un rapprochement avec Pôle emploi, référé du 9 janvier 2019, https://www.ccomptes.fr/system/files/2019-03/20190328-refere-Ladom.pdf
-
-##### • L’établissement, le contrôle, le recouvrement de l’impôt outre-mer,
-
-référé du 6 mars 2018, https://www.ccomptes.fr/sites/default/files/2018-06/20180625-refere-S2018-0132-impot-outre-mer.pdf
+- L’établissement, le contrôle, le recouvrement de l’impôt outre-mer, référé du 6 mars 2018, https://www.ccomptes.fr/sites/default/files/2018-06/20180625-refere-S2018-0132-impot-outre-mer.pdf
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->

@@ -613,42 +613,26 @@ Le tableau ci-dessous retrace le montant estimé des dépenses fiscales qui conc
 
 ###### Les évolutions prévues par la loi de finances pour 2018
 
-•     La loi de finances pour 2018 prévoit de prolonger l’effort de l’État en 2016 et 2017 en faveur de la formation des
+- La loi de finances pour 2018 prévoit de prolonger l’effort de l’État en 2016 et 2017 en faveur de la formation des demandeurs d’emplois dans le cadre d’un plan pluriannuel d’investissement dans les compétences. Ce plan, intégré au Grand plan d’investissement de 57 Mds€ annoncé par le Premier ministre le 25 septembre 2017, doit permettre de former et d’accompagner vers l’emploi d’ici 2022 un million de demandeurs d’emploi faiblement qualifiés, ainsi qu’un million de jeunes décrocheurs. L'exercice 2018 constitue la première année de montée en charge du plan, avec une enveloppe dédiée de 1 002 M€ en AE et de 653 M€ en CP (comprenant les soldes du plan 2017).
 
-demandeurs d’emplois dans le cadre d’un plan pluriannuel d’investissement dans les compétences. Ce plan, intégré au Grand plan d’investissement de 57 Mds€ annoncé par le Premier ministre le 25 septembre 2017, doit permettre de former et d’accompagner vers l’emploi d’ici 2022 un million de demandeurs d’emploi faiblement qualifiés, ainsi qu’un million de jeunes décrocheurs. L'exercice  2018 constitue la première année de montée en charge du plan, avec une enveloppe dédiée de 1 002 M€ en AE et de 653 M€ en CP (comprenant les soldes du plan 2017).
-
-•     L’année 2018 permet de conforter, pour les SI CPA et CPF, la constitution d’une brique unique de services à
-
-destination des usagers, ainsi que l’élargissement de ces services, dans un contexte où l’investissement massif prévu dans les compétences rend encore plus nécessaire le développement d’un véritable système d’information de la formation professionnelle qui permette d’interconnecter les systèmes d’information des différents acteurs, de dématérialiser les procédures et d’offrir aux demandeurs d’emploi une interface et des services numériques qui répondent au mieux à leurs besoins. Le PLF pour 2018 prévoit donc la poursuite du financement des projets CPA et CPF, avec une enveloppe de 8 M€.
+- L’année 2018 permet de conforter, pour les SI CPA et CPF, la constitution d’une brique unique de services à destination des usagers, ainsi que l’élargissement de ces services, dans un contexte où l’investissement massif prévu dans les compétences rend encore plus nécessaire le développement d’un véritable système d’information de la formation professionnelle qui permette d’interconnecter les systèmes d’information des différents acteurs, de dématérialiser les procédures et d’offrir aux demandeurs d’emploi une interface et des services numériques qui répondent au mieux à leurs besoins. Le PLF pour 2018 prévoit donc la poursuite du financement des projets CPA et CPF, avec une enveloppe de 8 M€.
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2019 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 21 -->
 
-•     L’entrée en vigueur du code du Travail à Mayotte au 1er janvier 2018 implique la décentralisation à cette date des
+- L’entrée en vigueur du code du Travail à Mayotte au 1er janvier 2018 implique la décentralisation à cette date des compétences transférées par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, en particulier les programmes « Compétences-clés » et « Actions adaptées aux besoins des personnes illettrées et des personnes sous main de justice ». Ce transfert de compétences est compensé au département de Mayotte sous forme d’une majoration de la fraction du produit de la TICPE définie à l’article 40 de la loi du 30 décembre 2005 de finances pour 2006.
 
-compétences transférées par la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, en particulier les programmes « Compétences-clés » et « Actions adaptées aux besoins des personnes illettrées et des personnes sous main de justice ». Ce transfert de compétences est compensé au département de Mayotte sous forme d’une majoration de la fraction du produit de la TICPE définie à l’article 40 de la loi du 30 décembre 2005 de finances pour 2006.
-
-•     La loi de finances pour 2018 porte enfin un effort de rationalisation des d’accompagnement des entreprises aux
-
-mutations économiques et aux restructurations. Plusieurs dispositifs qui bénéficient auparavant chacun d’une enveloppe budgétaire spécifique sont désormais regroupés au sein d’une dotation globalisée, ceci afin de permettre aux services déconcentrés du ministère de renforcer l’approche intégrée de leur offre de service RH à destination des TPE et des PME.
+- La loi de finances pour 2018 porte enfin un effort de rationalisation des d’accompagnement des entreprises aux mutations économiques et aux restructurations. Plusieurs dispositifs qui bénéficient auparavant chacun d’une enveloppe budgétaire spécifique sont désormais regroupés au sein d’une dotation globalisée, ceci afin de permettre aux services déconcentrés du ministère de renforcer l’approche intégrée de leur offre de service RH à destination des TPE et des PME.
 
 ###### Les évolutions prévues par le projet de loi de finances pour 2019
 
-•    L’année 2019 constituera la deuxième année de mise en œuvre du plan d’investissement dans les compétences et
+- L’année 2019 constituera la deuxième année de mise en œuvre du plan d’investissement dans les compétences et la première où le cadre pluriannuel de conventionnement avec les Régions sera mis en place : les Pactes régionaux d’investissement dans les compétences devront, sur la base de diagnostics territoriaux des besoins, permettre le financement de formations plus qualitatives, c’est-à-dire plus longues et plus souvent certifiantes, ainsi que des actions d’accompagnement pour les bénéficiaires de ces formations.
 
-la première où le cadre pluriannuel de conventionnement avec les Régions sera mis en place : les Pactes régionaux d’investissement dans les compétences devront, sur la base de diagnostics territoriaux des besoins, permettre le financement de formations plus qualitatives, c’est-à-dire plus longues et plus souvent certifiantes, ainsi que des actions d’accompagnement pour les bénéficiaires de ces formations.
+- Le projet de loi de finances pour 2019 tire la conséquence de la réforme des aides à l’apprentissage portée par la loi pour la liberté de choisir son avenir professionnel, qui prévoit la suppression de quatre dispositifs d’aide aux employeurs d’apprentis (crédit d’impôt apprentissage, prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire, aide TPE-Jeunes apprentis) au profit d’une aide unique à l’apprentissage. Cette nouvelle aide est ciblée sur les entreprises de moins de 250 salariés et sur les apprentis préparant un diplôme ou un titre à finalité professionnelle équivalent au plus au baccalauréat (niveau IV ou V). Des crédits sont donc prévus au titre de sa première année de montée en charge, mais également pour l’extinction de l’aide TPE-JA.
 
-•    Le projet de loi de finances pour 2019 tire la conséquence de la réforme des aides à l’apprentissage portée par la
+- Le projet de loi de finances pour 2019 prend également en compte les conséquences de l’élargissement des allègements généraux sur les dispositifs d’exonérations ciblés sur les contrats d’apprentissage et les contrats de professionnalisation.
 
-loi pour la liberté de choisir son avenir professionnel, qui prévoit la suppression de quatre dispositifs d’aide aux employeurs d’apprentis (crédit d’impôt apprentissage, prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire, aide TPE-Jeunes apprentis) au profit d’une aide unique à l’apprentissage. Cette nouvelle aide est ciblée sur les entreprises de moins de 250 salariés et sur les apprentis préparant un diplôme ou un titre à finalité professionnelle équivalent au plus au baccalauréat (niveau IV ou V). Des crédits sont donc prévus au titre de sa première année de montée en charge, mais également pour l’extinction de l’aide TPE-JA.
-
-•     Le projet de loi de finances pour 2019 prend également en compte les conséquences de l’élargissement des
-
-allègements généraux sur les dispositifs d’exonérations ciblés sur les contrats d’apprentissage et les contrats de professionnalisation.
-
-•     Enfin, le programme 103 continuera à financer en 2019, notamment via le plan d’investissement dans les
-
-compétences, le système d’information du compte personnel de formation, et notamment les évolutions qui devront y être intégrés pour prendre en compte la réforme de ce dispositif de formation à compter de 2019.
+- Enfin, le programme 103 continuera à financer en 2019, notamment via le plan d’investissement dans les compétences, le système d’information du compte personnel de formation, et notamment les évolutions qui devront y être intégrés pour prendre en compte la réforme de ce dispositif de formation à compter de 2019.
 
 ###### Le financement par l’État de l’apprentissage : synthèse
 
@@ -673,13 +657,9 @@ La ressource régionale pour l’apprentissage et l’ensemble de ces aides repr
 
 La réforme de l’apprentissage et de la formation professionnelle portée par cette loi aura principalement deux conséquences sur les crédits budgétaires de la mission Travail et Emploi :
 
-•      La loi prévoit le transfert de la compétence « apprentissage » des Régions aux branches
+- La loi prévoit le transfert de la compétence « apprentissage » des Régions aux branches professionnelles : ainsi, les Régions ne financeront plus les centres de formation d’apprentis (CFA) et le canal de financement passant par le CAS FNDMA n’a plus lieu d’être. L’ensemble de la taxe d’apprentissage sera désormais affecté à France Compétences et aux opérateurs de compétences, qui financeront les CFA sur la base d’un financement « au contrat ». Ce nouveau système doit entrer en vigueur en 2020, la ressource régionale pour l’apprentissage et le CAS FNDMA sont donc maintenu en 2019.
 
-professionnelles : ainsi, les Régions ne financeront plus les centres de formation d’apprentis (CFA) et le canal de financement passant par le CAS FNDMA n’a plus lieu d’être. L’ensemble de la taxe d’apprentissage sera désormais affecté à France Compétences et aux opérateurs de compétences, qui financeront les CFA sur la base d’un financement « au contrat ». Ce nouveau système doit entrer en vigueur en 2020, la ressource régionale pour l’apprentissage et le CAS FNDMA sont donc maintenu en 2019.
-
-•      La loi prévoit la suppression de quatre dispositifs d’aide aux employeurs d’apprentis (crédit d’impôt
-
-apprentissage, prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire, aide TPE-Jeunes apprentis) au profit d’une aide unique à l’apprentissage, financé directement par l’État. Des crédits sont donc prévus au titre de la première année de montée en charge de cette nouvelle aide, mais également pour l’extinction de l’aide TPE-JA.
+- La loi prévoit la suppression de quatre dispositifs d’aide aux employeurs d’apprentis (crédit d’impôt apprentissage, prime à l’apprentissage, aide au recrutement d’un apprenti supplémentaire, aide TPE-Jeunes apprentis) au profit d’une aide unique à l’apprentissage, financé directement par l’État. Des crédits sont donc prévus au titre de la première année de montée en charge de cette nouvelle aide, mais également pour l’extinction de l’aide TPE-JA.
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2019 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 23 -->
@@ -1231,9 +1211,7 @@ Parallèlement à l’État, et afin d’accompagner le Plan 500 000, les parten
 
 - Les données Pôle emploi pour les dispositifs des plans de relance financés par l’État et gérés par Pôle emploi.
 
-- Le rapport sur la formation des agents de l’État de la direction générale de l’Administration et de la fonction publique
-
-(DGAFP) pour la formation des agents civils de l’État.
+- Le rapport sur la formation des agents de l’État de la direction générale de l’Administration et de la fonction publique (DGAFP) pour la formation des agents civils de l’État.
 
 - Les comptes des écoles sous tutelle du ministère de la Défense pour la formation des militaires.
 
@@ -2540,7 +2518,7 @@ En 2017, 504 100 contrats en alternance ont été signés. 294 800 nouveaux cont
 
 A la fin 2017, l’effectif d’apprentis en France entière était de près de 419 800, après 412 200 en 2016 (+1,8 %). A cette date, l’effectif des titulaires d’un contrat de professionnalisation est estimé à 241 400 en France entière contre 227 200 en 2016 (+6,3 %).
 
-###### •a. L’apprentissage
+###### a. L’apprentissage
 
 Les employeurs d’apprentis, y compris ceux du secteur public non industriel et commercial, bénéficient d’exonérations des cotisations sociales auxquelles s’ajoutent les aides financières spécifiques des conseils régionaux et de l’Etat.
 
@@ -3111,11 +3089,11 @@ Dans le cadre du Comité interministériel à l’égalité et à la citoyennet�
 
 « Déclic pour l’action » se compose de deux services (hébergement et restauration) et de quatre ateliers. Outre l’atelier phare « Découvrir et essayer son métier de demain en grandeur nature », l’AFPA propose trois autres ateliers de réflexion et de prise de recul intitulés « Construire son projet professionnel à partir de ses atouts et des opportunités d’emploi de son territoire », « Mieux mobiliser ses capacités et gagner en confiance» et «Booster son insertion professionnelle avec ses savoirs de base ».
 
-###### • Bilan 2017
+###### Bilan 2017
 
 En 2017, 14 699 jeunes ont été inscrits par l’ensemble des prescripteurs (missions locales, E2C et centres EPIDE) au programme Déclic pour l’action. 12 687 jeunes ont participé aux ateliers, soit une progression de 63 % comparé à l’année 2016. Les jeunes résidant en QPV représentaient 14 % des jeunes accueillis, et les femmes 44 %. Un effort particulier des prescripteurs a été fait afin de mieux sensibiliser les jeunes femmes au programme, ce qui a permis de relever le pourcentage de participation de ces dernières de 6 % en 2017.
 
-###### • Développement et évaluation de l’offre de services en 2018 et 2019
+- Développement et évaluation de l’offre de services en 2018 et 2019
 
 Les 90 centres AFPA où se déroulent les ateliers, ainsi que les structures comme les missions locales qui peuvent organiser les ateliers dans leurs locaux, auront la possibilité d’accueillir 15 850 jeunes durant l’année 2018. Au 31 mai 2018, 7 533 jeunes ont été accueillis au sein des ateliers du programme. A noter que le taux de présence des jeunes par rapport aux prescriptions est de 87 %, soit une progression de 3 points par rapport à la même période en 2017. Les missions locales restent les principales prescriptrices de l’offre avec 90 % des jeunes accueillis. Des actions spécifiques sont également menées en direction des jeunes sous-main de justice en milieu fermé, à Marseille et à Rochefort (en lien avec les objectifs de l’accord-cadre national de partenariat conclu le 7 mars 2017 pour l’insertion sociale et professionnelle des jeunes sous-main de justice) et des jeunes réfugiés sous protection internationale et bénéficiaires de la Garantie jeunes à Mérignac, à Nantes et dans le département de la Moselle.
 
@@ -3128,7 +3106,7 @@ En 2019, le programme « Déclic pour l’action » devrait s’inscrire dans la
 
 ###### 1.2.1 Le plan de formation
 
-###### • L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
+- L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
 
 <!-- tableau id=p098-t183 pages=98 -->
 • L’accès des salariés à la formation dans les entreprises de 10 salariés et plus
@@ -3192,7 +3170,7 @@ Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de
 
 Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq.
 
-• L’intervention des Opca sur le plan de formation des entreprises
+- L’intervention des Opca sur le plan de formation des entreprises
 
 Comme rappelé supra  suite à l’entrée en vigueur de la loi du 5 mars 2014  relative à la formation professionnelle, à l'emploi et à la démocratie sociale, l’activité des OPCA a été modifiée durant l’année 2015. En effet, avec la réforme de la collecte (instauration de la collecte unique, fin de l’obligation du plan de financement pour les grandes entreprises) et la mise en œuvre du compte personnel de formation (CPF), les montants financiers disponibles et les modalités de financement au titre des différents dispositifs ont été profondément impactés. Ainsi, alors que les collectes conventionnelles et volontaires étaient auparavant intégrées dans les sections financières relatives au plan de formation et à la professionnalisation, celles-ci font depuis le 1er janvier 2015 l’objet de deux sections comptables distinctes.
 
@@ -3273,7 +3251,7 @@ Le compte personnel de formation (CPF) a été instauré par la loi du 5 mars 20
 
 ###### 1.2.4. Le congé individuel de formation (CIF)
 
-• Le CIF-CDI
+- Le CIF-CDI
 
 Avec 33 371 demandes de financement acceptées en 2017 (contre 31 667 en 2016), le nombre de prises en charge de congé individuel de formation CDI connaît une augmentation de 5,4 %.
 
@@ -3326,7 +3304,7 @@ Données provisoires 2017 - Source ESF – exploitation DGEFP
 
 Les salariés bénéficiaires d'un congé de bilan de compétences sont principalement des employés (à 55,8 %) et sont âgés de 35 à 44 ans à 42,5 %. Ce sont des femmes dans 68,2 % des cas. Plus de 71 % des congés de bilan de compétences sont réalisés en dehors du temps de travail. Quant aux salariés bénéficiaires d'un congé de validation des acquis de l'expérience, ce sont des employés (à 61,3 %), âgés de 35 à 44 ans (à 39,8 %). Ce congé bénéficie majoritairement aux femmes (68,5 %). La qualification visée dans le cadre de ce congé conduit, dans la plupart des cas, à un diplôme enregistré au 1 er registre du Répertoire national des certifications professionnelles (94,7 %).
 
-• Le CIF-CDD
+- Le CIF-CDD
 
 Les différents dispositifs financés au profit d'anciens titulaires de CDD sont en baisse par rapport à 2016 pour deux dispositifs : -10 % pour le CIF, -11 % pour la validation des acquis de l’expérience. En revanche, ils sont en hausse pour deux autres dispositifs : +8 % pour le bilan de compétences, +7 % pour la formation hors temps de travail. CIF-CDD : nombre de demandes par dispositif en 2017
 
@@ -4074,7 +4052,7 @@ Sources : Afpa, ASP, Pôle emploi, régions Auvergne, Bretagne, Guadeloupe, Guya
 
 ###### 1.5.2. Les actions de formation
 
-• Les actions des Conseils régionaux
+- Les actions des Conseils régionaux
 
 En 2017, 365 732 stagiaires ont bénéficié d’une formation commandée par les Conseils régionaux. Parmi eux, 222 921 ont également été rémunérés (ou pris en charge pour la protection sociale) par les Conseils régionaux. Plus précisément, 84,7% de ces formations proviennent de la rémunération publique de stage (RPS) versée par les Régions (rémunération Livre III) et 15,3 % sont pris en charge dans le cadre de la protection sociale.
 
@@ -4115,7 +4093,7 @@ Sources : Afpa, ASP, Pôle emploi, régions Auvergne, Bretagne, Guadeloupe, Guya
 <!-- p. 125 -->
 <!-- entete-page: PLF 2019 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 125 -->
 
-• Les actions de Pôle emploi 1) Eléments principaux de contexte : loi du 5 mars 2014, convention tripartite État-Unédic-Pôle emploi pour la période 2015-2018, plans gouvernementaux successifs en 2016 et 2017 (Plans 500 000 et 200 000). 2) Chiffres clés : 704 072 entrées en formation de demandeurs d’emploi en 2017, dont 366 298 financées par Pôle emploi, soit une baisse de 30 % par rapport à 2016. 3) Evolution notable : mise en place du CEP et du CPF, publication du décret sur la qualité des actions de formation professionnelle
+- Les actions de Pôle emploi 1) Eléments principaux de contexte : loi du 5 mars 2014, convention tripartite État-Unédic-Pôle emploi pour la période 2015-2018, plans gouvernementaux successifs en 2016 et 2017 (Plans 500 000 et 200 000). 2) Chiffres clés : 704 072 entrées en formation de demandeurs d’emploi en 2017, dont 366 298 financées par Pôle emploi, soit une baisse de 30 % par rapport à 2016. 3) Evolution notable : mise en place du CEP et du CPF, publication du décret sur la qualité des actions de formation professionnelle
 
 Les modalités d’intervention de Pôle emploi en matière de formation professionnelle ont évolué pour tenir compte d’une part, de celles du Fonds paritaire de sécurisation des parcours professionnel (FPSPP) dans le cadre de la réforme de la formation professionnelle de novembre 2009, d’autre part du renforcement du rôle des Régions et des apports de la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale. La convention tripartite Etat – Unédic – Pôle emploi 2015-2018 donne notamment pour mission à Pôle emploi d’améliorer l’accès à la formation des demandeurs d’emploi. A ce titre, il mobilise l’ensemble des dispositifs de formation disponibles, quel qu’en soit le financeur, et prend en charge, en complémentarité, des aides individuelles à la formation ou des actions de formation collectives. Cette complémentarité s’est particulièrement illustrée en 2016 dans le cadre du plan « 500 000 formations supplémentaires », qui a conduit les Conseils régionaux à déléguer à Pôle emploi 63% des places de formation pour lesquelles ils bénéficiaient d’un financement de l’Etat. Pour accompagner les transitions professionnelles, le conseil en évolution professionnelle (CEP) est mis en œuvre par Pôle emploi. Tout demandeur qui souhaite bénéficier d’un CEP y a accès, tout au long de son parcours. Pôle emploi a également mis en place, depuis le 1er janvier 2015 au bénéfice des demandeurs d’emploi, le compte personnel de formation (CPF). Il permet à son titulaire de connaître le nombre d’heures dont il bénéficie, les formations éligibles, et de gérer ses droits inscrits par la Caisse des dépôts et consignations. Depuis sa création, le CPF s’est élargi à de nouvelles typologies de formation, comme le bilan de compétences ou le permis de conduire. Par ailleurs, depuis le 1er janvier 2017, le CPF fait partie intégrante du Compte personnel d’activité (CPA). L’accès à l’offre généraliste de Pôle emploi s’organise en trois services basés sur le diagnostic des besoins de la personne, son orientation et le cas échéant le financement de sa formation :
 
@@ -4263,7 +4241,7 @@ Source : Pôle emploi
 
 ###### 1.5.3. La rémunération pendant la formation
 
-###### • La rémunération des demandeurs d’emploi indemnisés L'aide au retour à l'emploi-formation (AREF)
+- La rémunération des demandeurs d’emploi indemnisés L'aide au retour à l'emploi-formation (AREF)
 
 Depuis la convention d’assurance chômage de 2001, les demandeurs d’emploi indemnisés qui entreprennent une action de formation validée par l’ANPE, aujourd’hui par Pôle emploi, bénéficient du maintien de leur allocation du rant cette formation. Ce principe a été reconduit dans les conventions d’assurance chômage successives. Ainsi, en application de l’article 4 du règlement général annexé à la convention d’assurance chômage du 14 mai 2014, les demandeurs d’emploi qui accomplissent une action de formation dans le cadre de leur projet personnalisé d’accès à l’emploi (PPAE) continuent à percevoir leur allocation d’assurance chômage. Cette allocation est alors dénommée « aide au retour à l’emploi-formation » (AREF). L’AREF est versée dans la limite de la durée des droits ouverts au titre de l’ARE. Au 31 décembre 2017, le nombre de bénéficiaires de l’AREF était de 86 100 soit 2,8 % des demandeurs d’emploi indemnisés. Le montant des prestations versées s’élève à 1,377 milliard d’euros. L'allocation de solidarité spécifique-formation (ASS-F) et la rémunération de fin de formation (R2F)
 
@@ -4304,7 +4282,7 @@ Pour l’année 2018, il a été acté une baisse de la contribution des partena
 
 Pour 2019, l’État prendra en charge l’intégralité de la dépense.
 
-###### • La rémunération des demandeurs d’emploi non indemnisés
+###### La rémunération des demandeurs d’emploi non indemnisés
 
 Les données relatives à la rémunération des demandeurs d’emploi non indemnisés n’ont pu être réactualisées. Les informations ci-dessous renseignées sont issues de l’annexe formation professionnelle au projet de loi de finances pour 2018.
 
@@ -4533,14 +4511,14 @@ Ces certifications s’inscrivent en complémentarité des certifications de bra
 
 Instituée par la loi de modernisation sociale du 17 janvier 2002, la validation des acquis de l’expérience (VAE) constitue, à côté de la formation initiale et de la formation continue, une troisième voie d’accès à la certification professionnelle. Depuis cette date, toute personne peut obtenir la totalité d’une certification grâce à la reconnaissance de son expérience, que cette dernière ait été acquise à travers des activités salariées, non salariées ou bénévoles. La procédure compte deux grandes étapes : la recevabilité et le passage devant un jury de validation. Toutes les certifications inscrites au répertoire national des certifications professionnelles (RNCP) peuvent être obtenues par la voie de la VAE (diplômes, titres, CQP, CQPI). Dans les résultats présentés par la suite, seuls sont considérés les diplômes ou titres à finalité professionnelle délivrés par l’État ou au nom de l’État, inscrits de droit au RNCP.
 
-• Evolution d’ensemble
+- Evolution d’ensemble
 
 En 2017, près de 40 500 candidats se sont présentés devant un jury en vue d’obtenir par la validation des acquis de l’expérience (VAE) un diplôme ou un titre délivré par l’Etat (hors ministères de la Culture et ministère de l’Agriculture, pour lesquels les données sont provisoires), soit une hausse de 5 % par rapport à 2016. Parmi eux, un peu plus de 24 000 ont obtenu la certification visée (validation complète), un chiffre en hausse pour la première fois depuis 2011 (+6 % de 2017 à 2016, contre en moyenne -5 % par an de 2011 à 2016). Cette inversion de tendance provient principalement d’une forte hausse de l’accès aux titres du ministère chargé de l’Emploi.
 
 <!-- p. 142 -->
 <!-- entete-page: 142 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2019 -->
 
-• Les données par ministère certificateur
+- Les données par ministère certificateur
 
 En 2017, l’Éducation nationale reste le principal certificateur. Avec environ 12 700 certifications, un chiffre en légère baisse depuis 2016 (-1 % entre 2016 et 2017), il concentre plus de la moitié des certifications délivrées par VAE en 2017. Le ministère en charge de l’emploi se place en deuxième position avec près de 4 500 certifications obtenues, soit un doublement par rapport à 2016. Cette augmentation fait suite à la mise en œuvre de l’expérimentation intitulée « Démarche intégrée pour 10 000 VAE pour la qualification et l’emploi », une expérimentation de VAE collective à destination des demandeurs d’emploi initiée en 2016 dans le cadre du plan « 500 000 formations supplémentaires pour les personnes en recherche d’emploi ». Piloté au niveau national par la DGEFP, l’Afpa et Pôle Emploi, l’expérimentation avait pour particularité de proposer des parcours accélérés (6 mois maximum) de VAE collective qui ouvrent la possibilité de suivre une formation complémentaire avant le passage en jury. Le taux de réussite totale ministère en charge de l’emploi est en revanche moins élevé en 2017 (60 %) qu’en 2016 (73 %).
 
@@ -4713,7 +4691,7 @@ Le nouveau cadre institutionnel a permis plusieurs avancées significatives :
 
 De manière générale, en 2017, les entrées stagiaires ont baissé de -10,1 % par rapport à 2016 et les heures de formation ont baissé de -3% durant la même période.
 
-• Entrées en formation et heures de formation dispensées (cf. tableaux 1 et 2) 143 047 actifs sont entrés en formation en 2017 (-10,1 % par rapport à 2016), dont 85 221 demandeurs d’emploi (soit une hausse de 10,6 % par rapport à 2015 mais une baisse de -15,3 % par rapport à 2016), et 57 826 salariés (soit une baisse de -1,1 % par rapport à 2016). Ainsi, les demandeurs d’emploi restent majoritaires : ils ont représenté 59,5 % des stagiaires entrés en formation à l’AFPA en 2017.
+- Entrées en formation et heures de formation dispensées (cf. tableaux 1 et 2) 143 047 actifs sont entrés en formation en 2017 (-10,1 % par rapport à 2016), dont 85 221 demandeurs d’emploi (soit une hausse de 10,6 % par rapport à 2015 mais une baisse de -15,3 % par rapport à 2016), et 57 826 salariés (soit une baisse de -1,1 % par rapport à 2016). Ainsi, les demandeurs d’emploi restent majoritaires : ils ont représenté 59,5 % des stagiaires entrés en formation à l’AFPA en 2017.
 
 Cette tendance se confirme en 2018 : les demandeurs d’emploi représentant 58,6 % des stagiaires entrés en formation au 1er semestre 2018. 54 533 760 heures de formation ont été dispensées (hors enseignement à distance) en 2017 (soit une baisse de 3 % par rapport à 2016) et 24 064 859 heures sur le 1er semestre 2018 (soit une baisse de 23,2 % par rapport au 1er semestre 2017).
 
@@ -4786,7 +4764,7 @@ Tableau 2 : Nombre de stagiaires entrés en formation et nombre d’heures de fo
 <!-- p. 150 -->
 <!-- entete-page: 150 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2019 -->
 
-###### • Durée moyenne des formations (cf. Tableau3)
+###### Durée moyenne des formations (cf. Tableau3)
 
 La durée moyenne de l’ensemble des formations a augmenté de 2,2 % alors qu’elle était en baisse de -6,3 % en 2016 et de -3,3 % en 2015. Au premier semestre 2018, elle baisse de nouveau de -1,7 %. En 2017, la durée moyenne des formations des demandeurs d’emploi est de 532 heures et de 171 heures pour les salariés. La durée moyenne des formations dans le cadre d’un congé individuel de formation atteint 952 heures.
 
@@ -4843,7 +4821,7 @@ Tableau 3 : Durée moyenne des formations dispensées en 2016, 2017 et au 1er se
 <!-- p. 151 -->
 <!-- entete-page: PLF 2019 LES ORGANISMES DE FORMATION Formation professionnelle 151 -->
 
-###### • Coût de revient de l’heure de formation
+###### Coût de revient de l’heure de formation
 
 Les principes de la comptabilité analytique de l’Afpa ayant évolué en 2017, il n’est plus pertinent de comparer les données de 2016 et de 2017. L’application de ces nouveaux principes donne un coût complet de production au niveau de l’EPIC hors coûts relevant du périmètre transféré aux filiales (notamment les coûts de commercialisation) de 11,50 € par HTS pour 2017. Pour mémoire, le coût de revient [1] moyen d’une heure de formation (hors formation à distance) était de 11 € en 2016 et de 11,48 € en 2015.
 
@@ -5015,15 +4993,15 @@ Les contrôles s’exercent dans le cadre d’une procédure contradictoire pré
 
 Trois programmes ont été menés en 2017: 1) Le programme annuel sur l’ensemble des acteurs s’articulaient autour des axes suivants :
 
-• Le contrôle des actions financées par les OPCA, les OPACIF et les FAF de non-salariés
+- Le contrôle des actions financées par les OPCA, les OPACIF et les FAF de non-salariés
 
 Dans ce cadre, les services devaient vérifier la bonne exécution des formations conduites par les employeurs ou par les organismes de formation lorsqu’ils bénéficient de fonds mutualisés, notamment au titre de la professionnalisation (contrats et périodes de professionnalisation, POE, formations réalisées en externe ou en interne, formations peu ou pas qualifiantes).
 
-• Le contrôle de la participation des employeurs au développement de la formation professionnelle
+- Le contrôle de la participation des employeurs au développement de la formation professionnelle
 
 Il s’agissait de s’assurer du respect par les employeurs des versements obligatoires au titre de la professionnalisation et du droit individuel à la formation (DIF), du fonds paritaire de sécurisation des parcours professionnels (FPSPP) et du congé individuel de formation (CIF) pour les contributions antérieures à 2015 et à partir de 2016, du respect de l’obligation de versement de la contribution unique de 1 % de la masse salariale (ou de 0,8 % en cas de gestion interne du compte personnel de formation).
 
-• Le contrôle des bénéficiaires des fonds de l’apprentissage
+- Le contrôle des bénéficiaires des fonds de l’apprentissage
 
 Ces contrôles ciblaient les organismes qui bénéficient des ressources issues de l’apprentissage (organismes gestionnaires de CFA ou d’organismes bénéficiant des fonds de la taxe d’apprentissage au titre du solde mentionné au III de l’article L. 6241-2).
 
@@ -5376,7 +5354,7 @@ Il est créé une commission paritaire interprofessionnelle régionale par régi
 
 Cette annexe présente successivement les sources statistiques concernant les principaux programmes publics de formation professionnelle, la méthodologie de l’estimation de la dépense globale de la formation professionnelle, les fiches de synthèse d'exploitation des principales sources d'information traitées et la définition des indicateurs utilisés.
 
-• Principales sources Actions relevant des Régions L’enquête Dares auprès des Conseils régionaux sur la formation professionnelle et l’apprentissage a été mise en place en 1994 (arrêté du 27 décembre 1994 en application du décret du 11 juillet 1994 relatif aux remontées de statistiques en matière de formation professionnelle par les régions). La Dares collecte annuellement, auprès des Conseils régionaux, des données financières (recettes et dépenses) et physiques (actions et bénéficiaires) sur la formation professionnelle. Les dépenses couvrent les domaines de la formation professionnelle, des formations sanitaires, sociales et artistiques, de l’apprentissage, de l’accueil, l’information et l’orientation ainsi que des études et de l’évaluation. Les résultats de cette enquête ont en particulier vocation à alimenter chaque année l’annexe budgétaire au projet de loi de finances et la publication de la Dares sur la dépense pour la formation professionnelle continue et l’apprentissage.
+- Principales sources Actions relevant des Régions L’enquête Dares auprès des Conseils régionaux sur la formation professionnelle et l’apprentissage a été mise en place en 1994 (arrêté du 27 décembre 1994 en application du décret du 11 juillet 1994 relatif aux remontées de statistiques en matière de formation professionnelle par les régions). La Dares collecte annuellement, auprès des Conseils régionaux, des données financières (recettes et dépenses) et physiques (actions et bénéficiaires) sur la formation professionnelle. Les dépenses couvrent les domaines de la formation professionnelle, des formations sanitaires, sociales et artistiques, de l’apprentissage, de l’accueil, l’information et l’orientation ainsi que des études et de l’évaluation. Les résultats de cette enquête ont en particulier vocation à alimenter chaque année l’annexe budgétaire au projet de loi de finances et la publication de la Dares sur la dépense pour la formation professionnelle continue et l’apprentissage.
 
 ###### Le dispositif général d'accompagnement en faveur des jeunes
 
@@ -5411,7 +5389,7 @@ Les informations provenaient des déclarations fiscales n°2483 pour les dépens
 
 La rémunération Les informations sont établies par la Mission du financement, du budget et du dialogue de gestion (DGEFP) à partir de l'exploitation conjointe des données de l’ASP et de l'Unédic. Les exonérations de cotisations sociales La principale source est constituée du rapport annuel de l'Agence centrale des organismes de sécurité sociale (ACOSS).
 
-• Le bilan économique de la formation professionnelle
+- Le bilan économique de la formation professionnelle
 
 ###### Les sources du bilan économique :
 
@@ -5474,7 +5452,7 @@ auprès des organismes de formation.
 
 Les dépenses pour les politiques du marché du travail Élaborées annuellement par la Dares, elles recensent les dépenses ciblées en faveur du marché du travail ; son champ, défini par Eurostat, couvre « les interventions publiques sur le marché du travail visant à permettre un fonctionnement efficace de celui-ci et à corriger des déséquilibres, et qui peuvent être distinguées d’autres interventions plus générales de la politique de l’emploi dans la mesure où elles agissent de façon sélective en favorisant des groupes particuliers sur le marché du travail ». Une partie des dépenses de formation professionnelle constitue une composante de la politique active de l'emploi, principalement les actions en faveur des demandeurs d'emploi et des jeunes en première insertion. Les exonérations de cotisations sociales associées aux contrats de travail en alternance ne sont incluses qu’à hauteur des trois quarts environ (les aides à l’embauche d’apprentis ne sont prises en compte que pour les jeunes des plus bas niveaux de qualification). Le Compte de l'éducation Élaboré par la Direction des Études, de la Prospective et de la Performance (DEPP) du ministère de l'Éducation nationale, ce compte mesure l'effort consenti par la collectivité nationale pour le fonctionnement et le développement du système éducatif en France métropolitaine (y compris l'apprentissage). Il ne retient pas les exonérations de charges sociales ni la rémunération perçue par les stagiaires durant leur formation.
 
-• Principaux traitements ou fichiers concernant la formation professionnelle L'observation des organismes de formation : la déclaration d’activité et le bilan pédagogique et financier
+- Principaux traitements ou fichiers concernant la formation professionnelle L'observation des organismes de formation : la déclaration d’activité et le bilan pédagogique et financier
 
 Aucune condition juridique particulière n’est imposée pour exercer une activité de formation professionnelle continue. Néanmoins, outre le respect d’une comptabilité et d’une réglementation spécifiques, les organismes de formation sont soumis à certaines obligations administratives dont la déclaration d’activité et le bilan pédagogique et financier (articles L.6351-1 et L.6352-11 du nouveau code du travail). Depuis 2003, chaque organisme réalisant effectivement des actions de formation professionnelle, de bilan de compétences, de validation des acquis de l’expérience visées à l’article L.6313-1 du code du travail doit souscrire une déclaration d’activité. Il effectue cette déclaration dès la conclusion de la première convention ou du premier contrat de formation professionnelle avec des tiers. La déclaration devient caduque si aucune activité de formation n’a été déclarée. S’il souhaite de nouveau réaliser des actions de formation, il doit procéder à une nouvelle déclaration d’activité et apparaître en tant que nouvel organisme de formation. La déclaration d’activité remplace la déclaration d’existence. Qu’il exerce son activité de formation continue à titre principal, à titre accessoire ou en situation de sous-traitance, tout prestataire doit établir chaque année un bilan pédagogique et financier. Les bilans pédagogiques et financiers comportent trois parties. La première sert à identifier l’organisme. La deuxième aborde son activité annuelle sous l’aspect financier. Elle renseigne d’une part sur les ressources qui résultent de conventions de formation avec des commanditaires privés ou publics ou de contrats avec des particuliers ; elle renseigne d’autre part sur les charges de l’organisme. La troisième partie concerne les stagiaires accueillis et les heures de formation.
 
@@ -5510,7 +5488,7 @@ Le portail disponible sur mesdemarches.emploi.gouv.fr, qui remplace PACTOLE depu
 
 Chaque organisme télécharge via le portail les formulaires à renseigner concernant son activité, et retourne ensuite ces formulaires complétés grâce à cette application à fins de contrôle et d’exploitation par les services de l’État.
 
-• Définition des indicateurs utilisés Rappel des définitions
+- Définition des indicateurs utilisés Rappel des définitions
 
 Une action de formation (en centre de formation ou en entreprise) se définit comme étant une action satisfaisant simultanément aux deux critères suivants :
 
@@ -5525,11 +5503,11 @@ Flux d’entrée Nombre d’individus entrés en formation au cours des douze mo
 
 ### 5. Glossaire des principaux sigles
 
-• A AAH : Allocation aux adultes handicapés Accre : Aide aux chômeurs créateurs ou repreneurs d’entreprise ACI : Atelier et chantier d’insertion Acsé : Agence nationale pour la cohésion sociale et l’égalité des chances Adec : Action de développement de l’emploi et des compétences ADFEF : Allocation en faveur des demandeurs d’emploi en formation AER Allocation équivalent retraite AES : Attestation d’entrée en stage AFA : Action de formation alternée Afaf : Aide aux frais associés à la formation AFC : Action de formation conventionnée Afpa : Association nationale pour la formation professionnelle des adultes AFPR : Action de formation préalable au recrutement Agecif : Association pour la gestion des congés individuels de formation Agefiph : Association pour la gestion du fonds pour l’insertion des personnes handicapées AI : Allocation d’insertion AI : Association intermédiaire AIS : Attestation d’inscription en stage Anact : Agence nationale pour l’amélioration des conditions de travail ANFH : Association nationale pour la formation hospitalière ANI : Accord national interprofessionnel ANLCI : Agence nationale de lutte contre l’illettrisme Apec : Association pour l’emploi des cadres APT : Autorisation provisoire de travail Aract : Agence régionale pour l’amélioration des conditions de travail ARE : Allocation d’aide au retour à l’emploi Aref : ARE-Formation ARF : Association des Régions de France ASP : Agence de services et de paiement ASR : Allocation spécifique de reclassement ASS : Allocation de solidarité spécifique ATA : Allocation temporaire d’attente
+- A AAH : Allocation aux adultes handicapés Accre : Aide aux chômeurs créateurs ou repreneurs d’entreprise ACI : Atelier et chantier d’insertion Acsé : Agence nationale pour la cohésion sociale et l’égalité des chances Adec : Action de développement de l’emploi et des compétences ADFEF : Allocation en faveur des demandeurs d’emploi en formation AER Allocation équivalent retraite AES : Attestation d’entrée en stage AFA : Action de formation alternée Afaf : Aide aux frais associés à la formation AFC : Action de formation conventionnée Afpa : Association nationale pour la formation professionnelle des adultes AFPR : Action de formation préalable au recrutement Agecif : Association pour la gestion des congés individuels de formation Agefiph : Association pour la gestion du fonds pour l’insertion des personnes handicapées AI : Allocation d’insertion AI : Association intermédiaire AIS : Attestation d’inscription en stage Anact : Agence nationale pour l’amélioration des conditions de travail ANFH : Association nationale pour la formation hospitalière ANI : Accord national interprofessionnel ANLCI : Agence nationale de lutte contre l’illettrisme Apec : Association pour l’emploi des cadres APT : Autorisation provisoire de travail Aract : Agence régionale pour l’amélioration des conditions de travail ARE : Allocation d’aide au retour à l’emploi Aref : ARE-Formation ARF : Association des Régions de France ASP : Agence de services et de paiement ASR : Allocation spécifique de reclassement ASS : Allocation de solidarité spécifique ATA : Allocation temporaire d’attente
 
-• B BCA : Bilan de compétences approfondi Biaf : Bordereau individuel d’accès à la formation BPEL : Bilan de prescription et d’évaluation linguistique
+- B BCA : Bilan de compétences approfondi Biaf : Bordereau individuel d’accès à la formation BPEL : Bilan de prescription et d’évaluation linguistique
 
-• C Caces : Certificat d’aptitude à la conduite en sécurité CAE : Contrat d’accompagnement dans l’emploi CAE-DOM : Contrat d’accès à l’emploi-DOM CAF : Contrat accompagnement formation CAI : Contrat d’accueil et d’intégration Carif : Centre d’animation, de recherche et d’information sur la formation CBC : Congé de bilan de compétences CCREFP : Comité de coordination régionale de l’emploi et de la formation professionnelle CDAPH : Commission des droits et de l’autonomie des personnes handicapées CDEI : Commission départementale de l’emploi et de l’insertion CDIAE : Conseil départemental de l’insertion par l’activité économique CDPI : Contrat de développement professionnel intérimaire
+- C Caces : Certificat d’aptitude à la conduite en sécurité CAE : Contrat d’accompagnement dans l’emploi CAE-DOM : Contrat d’accès à l’emploi-DOM CAF : Contrat accompagnement formation CAI : Contrat d’accueil et d’intégration Carif : Centre d’animation, de recherche et d’information sur la formation CBC : Congé de bilan de compétences CCREFP : Comité de coordination régionale de l’emploi et de la formation professionnelle CDAPH : Commission des droits et de l’autonomie des personnes handicapées CDEI : Commission départementale de l’emploi et de l’insertion CDIAE : Conseil départemental de l’insertion par l’activité économique CDPI : Contrat de développement professionnel intérimaire
 
 <!-- p. 188 -->
 <!-- entete-page: 188 Formation professionnelle ANNEXES PLF 2019 -->
@@ -5539,40 +5517,40 @@ CDTD : Centre de distribution de travail à domicile CDVA : Conseil du développ
 <!-- p. 189 -->
 <!-- entete-page: PLF 2019 Formation professionnelle ANNEXES 189 -->
 
-• D Dares : Direction de l'animation de la recherche, des études et des statistiques DE : Demandeur d’emploi DGAFP : Direction générale de l’administration et de la fonction publique DGEFP : Délégation générale à l’emploi et à la formation professionnelle DIF : Droit individuel à la formation DIF-CDD : Droit individuel à la formation des contrats à durée déterminée DIO : Délégué à l’orientation et à l’information Direccte : Direction régionale des Entreprises, de la concurrence, de la consommation, du travail et de l’emploi DOETH : Déclaration obligatoire d’embauche de travailleur handicapé DPM : Direction des populations et des migrations DSM : Déclaration de situation mensuelle Dude : Dossier unique du demandeur d’emploi
+- D Dares : Direction de l'animation de la recherche, des études et des statistiques DE : Demandeur d’emploi DGAFP : Direction générale de l’administration et de la fonction publique DGEFP : Délégation générale à l’emploi et à la formation professionnelle DIF : Droit individuel à la formation DIF-CDD : Droit individuel à la formation des contrats à durée déterminée DIO : Délégué à l’orientation et à l’information Direccte : Direction régionale des Entreprises, de la concurrence, de la consommation, du travail et de l’emploi DOETH : Déclaration obligatoire d’embauche de travailleur handicapé DPM : Direction des populations et des migrations DSM : Déclaration de situation mensuelle Dude : Dossier unique du demandeur d’emploi
 
-• E EA : Entreprise adaptée EAO : Enseignement assisté par ordinateur ECTS : Système européen de transfert des unités de cours capitalisables Edec : Engagement de développement de l’emploi et des compétences E2C : Ecole de la deuxième chance EI : Entreprise d’insertion EMT : Évaluation en milieu du travail EOD : Enseignement ouvert et à distance Eref : Espace rural pour la formation et l’emploi Esat : Établissement ou service d’aide par le travail Etti : Entreprise de travail temporaire d’insertion
+- E EA : Entreprise adaptée EAO : Enseignement assisté par ordinateur ECTS : Système européen de transfert des unités de cours capitalisables Edec : Engagement de développement de l’emploi et des compétences E2C : Ecole de la deuxième chance EI : Entreprise d’insertion EMT : Évaluation en milieu du travail EOD : Enseignement ouvert et à distance Eref : Espace rural pour la formation et l’emploi Esat : Établissement ou service d’aide par le travail Etti : Entreprise de travail temporaire d’insertion
 
-• F FAF : Fonds d’assurance formation FCIL : Formation complémentaire d’initiative locale FCOS : Formation continue obligatoire de sécurité FDI : Fonds départemental pour l’insertion Feader : Fonds européen agricole pour le développement rural Feder : Fonds européen de développement régional FEF : Fondation européenne pour la formation FEM : Fonds européen d’ajustement à la mondialisation FEP : Fonds européen pour la pêche FER : Fonds européen des réfugiés FESS : Formation économique, sociale et syndicale FFP : Fédération de la formation professionnelle FGIE : Fonds de garantie pour les structures d’insertion par l’économique FI : Formation intégrée FIPHFP : Fonds pour l’insertion des personnes handicapées dans la fonction publique FNAL : Fonds national d’aide au logement FNDMA : Fonds national de développement et de modernisation de l’apprentissage FNE : Fonds national de l’emploi FOAD : Formation ouverte et/ou à distance Fongecif : Fonds pour la gestion du congé individuel de formation Fongefor : Association de gestion du fonds national de gestion paritaire de la formation professionnelle continue Fore : Formations ouvertes et ressources éducatives FPC : Formation professionnelle continue FPSPP : Fonds paritaire de sécurisation des parcours professionnels FPTLV : Formation professionnelle tout au long de la vie FRAFP : Fonds régional de l’apprentissage et de la formation professionnelle
+- F FAF : Fonds d’assurance formation FCIL : Formation complémentaire d’initiative locale FCOS : Formation continue obligatoire de sécurité FDI : Fonds départemental pour l’insertion Feader : Fonds européen agricole pour le développement rural Feder : Fonds européen de développement régional FEF : Fondation européenne pour la formation FEM : Fonds européen d’ajustement à la mondialisation FEP : Fonds européen pour la pêche FER : Fonds européen des réfugiés FESS : Formation économique, sociale et syndicale FFP : Fédération de la formation professionnelle FGIE : Fonds de garantie pour les structures d’insertion par l’économique FI : Formation intégrée FIPHFP : Fonds pour l’insertion des personnes handicapées dans la fonction publique FNAL : Fonds national d’aide au logement FNDMA : Fonds national de développement et de modernisation de l’apprentissage FNE : Fonds national de l’emploi FOAD : Formation ouverte et/ou à distance Fongecif : Fonds pour la gestion du congé individuel de formation Fongefor : Association de gestion du fonds national de gestion paritaire de la formation professionnelle continue Fore : Formations ouvertes et ressources éducatives FPC : Formation professionnelle continue FPSPP : Fonds paritaire de sécurisation des parcours professionnels FPTLV : Formation professionnelle tout au long de la vie FRAFP : Fonds régional de l’apprentissage et de la formation professionnelle
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Formation professionnelle ANNEXES PLF 2019 -->
 
 FSE : Fonds social européen
 
-• G Geiq : Groupement d’employeurs pour l’insertion et la qualification GPNS : Groupe paritaire national de suivi GRTH : Garantie de ressources des travailleurs handicapés GIP : Groupement d’intérêt public GPEC : Gestion prévisionnelle des emplois et des compétences
+- G Geiq : Groupement d’employeurs pour l’insertion et la qualification GPNS : Groupe paritaire national de suivi GRTH : Garantie de ressources des travailleurs handicapés GIP : Groupement d’intérêt public GPEC : Gestion prévisionnelle des emplois et des compétences
 
-• I IAE : Insertion par l’activité économique IDE : Inscription comme demandeur d’emploi Ifop : Instrument financier d’orientation de la pêche
+- I IAE : Insertion par l’activité économique IDE : Inscription comme demandeur d’emploi Ifop : Instrument financier d’orientation de la pêche
 
-• L LADOM : L’agence de l’outre-mer pour la mobilité
+- L LADOM : L’agence de l’outre-mer pour la mobilité
 
-• M MDPH : Maison départementale des personnes handicapées MGI : Mission générale d’insertion de l’Éducation nationale Modal : Module d’accueil en lycée Morea : Module de re-préparation à l’examen par alternance
+- M MDPH : Maison départementale des personnes handicapées MGI : Mission générale d’insertion de l’Éducation nationale Modal : Module d’accueil en lycée Morea : Module de re-préparation à l’examen par alternance
 
-• N Naric : Réseau des centres nationaux de reconnaissance académique des diplômes Nacre : Nouvel accompagnement à la création et reprise d’entreprise
+- N Naric : Réseau des centres nationaux de reconnaissance académique des diplômes Nacre : Nouvel accompagnement à la création et reprise d’entreprise
 
-• O Octa : Organisme collecteur de la taxe d’apprentissage Ofii : Office français de l’immigration et de l’intégration Ofpra : Office français de protection des réfugiés et apatrides OMA : Organisme mutualisateur agréé Opacif : Organisme paritaire de gestion du congé individuel de formation Opca : Organisme paritaire collecteur agréé Oref : Observatoire régional de l’emploi et de la formation
+- O Octa : Organisme collecteur de la taxe d’apprentissage Ofii : Office français de l’immigration et de l’intégration Ofpra : Office français de protection des réfugiés et apatrides OMA : Organisme mutualisateur agréé Opacif : Organisme paritaire de gestion du congé individuel de formation Opca : Organisme paritaire collecteur agréé Oref : Observatoire régional de l’emploi et de la formation
 
-• P Pacte : Parcours d’accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière, et de la fonction publique de l’État PAIO : Permanence d’accueil, d’information et d’orientation PDPIE : Plan départemental pluriannuel pour l’insertion et l’emploi PIJ : Projet initiative jeune Plie : Plan local pour l’insertion et l’emploi PO : Programme opérationnel POE : Préparation opérationnelle à l’emploi PPAE : Projet personnalisé d’accès à l’emploi PRAFP : Programme régional d’apprentissage et de formation professionnelle PRDFP : Plan régional de développement des formations professionnelles PRC : Point relais conseil
+- P Pacte : Parcours d’accès aux carrières de la fonction publique territoriale, de la fonction publique hospitalière, et de la fonction publique de l’État PAIO : Permanence d’accueil, d’information et d’orientation PDPIE : Plan départemental pluriannuel pour l’insertion et l’emploi PIJ : Projet initiative jeune Plie : Plan local pour l’insertion et l’emploi PO : Programme opérationnel POE : Préparation opérationnelle à l’emploi PPAE : Projet personnalisé d’accès à l’emploi PRAFP : Programme régional d’apprentissage et de formation professionnelle PRDFP : Plan régional de développement des formations professionnelles PRC : Point relais conseil
 
-• • R RAC : Régime d’assurance chômage RAEP : Reconnaissance des acquis de l’expérience professionnelle RGPP : Révision générale des politiques publiques RFPE : Rémunération formation de Pôle emploi RLH : Reconnaissance de la lourdeur du handicap RMA : Revenu minimum d’activité RMI : Revenu minimum d’insertion RNCP : Répertoire national des certifications professionnelles
+- • R RAC : Régime d’assurance chômage RAEP : Reconnaissance des acquis de l’expérience professionnelle RGPP : Révision générale des politiques publiques RFPE : Rémunération formation de Pôle emploi RLH : Reconnaissance de la lourdeur du handicap RMA : Revenu minimum d’activité RMI : Revenu minimum d’insertion RNCP : Répertoire national des certifications professionnelles
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2019 Formation professionnelle ANNEXES 191 -->
 
 RQTH : Reconnaissance de la qualité de travailleur handicapé RSA : Revenu de solidarité active RSP : Régime public de rémunération des stagiaires (ou Rémunération des stagiaires du régime public)
 
-• S SCV : Service civil volontaire SEE : Stratégie européenne pour l’emploi Sgar : Service général des affaires régionales SIO : Session d’information et d’orientation SJR : Salaire journalier de référence SPE : Service public de l’emploi SRC : Service régional du contrôle de la formation continue
+- S SCV : Service civil volontaire SEE : Stratégie européenne pour l’emploi Sgar : Service général des affaires régionales SIO : Session d’information et d’orientation SJR : Salaire journalier de référence SPE : Service public de l’emploi SRC : Service régional du contrôle de la formation continue
 
-• U UTDIRECCTE : Unité territoriale de la Direccte (ex-DDTEFP)
+- U UTDIRECCTE : Unité territoriale de la Direccte (ex-DDTEFP)
 
-• V VAE : Validation des acquis de l’expérience VAP : Validation des acquis professionnels VES : Validation des études supérieures
+- V VAE : Validation des acquis de l’expérience VAP : Validation des acquis professionnels VES : Validation des études supérieures

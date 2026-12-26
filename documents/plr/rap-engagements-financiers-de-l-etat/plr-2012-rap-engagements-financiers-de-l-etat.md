@@ -586,9 +586,9 @@ Ainsi, à J-1 entre 15h et 18h, les comptables sont tenus d’envoyer à la Banq
 
 Les taux d’annonces sont calculés par l’AFT grâce à une méthode combinant une double approche :
 
-– la première se fonde sur les opérations annoncées pour une journée : elle reflète la qualité des annonces de façon agrégée sur une journée pour un département donné. Elle permet de faire ressortir les défauts d’annonce et les erreurs de montant d’annonce d’une journée sur l’autre mais ne permet de rendre compte de leurs impacts sur la gestion de trésorerie de l’AFT que de façon très partielle ;
+- la première se fonde sur les opérations annoncées pour une journée : elle reflète la qualité des annonces de façon agrégée sur une journée pour un département donné. Elle permet de faire ressortir les défauts d’annonce et les erreurs de montant d’annonce d’une journée sur l’autre mais ne permet de rendre compte de leurs impacts sur la gestion de trésorerie de l’AFT que de façon très partielle ;
 
-– la deuxième approche se fonde sur le montant des opérations : elle reflète l’impact en trésorerie sur le compte unique du Trésor d’un défaut d’annonce ou de l’annonce d’un montant erroné très éloigné du montant réalisé.
+- la deuxième approche se fonde sur le montant des opérations : elle reflète l’impact en trésorerie sur le compte unique du Trésor d’un défaut d’annonce ou de l’annonce d’un montant erroné très éloigné du montant réalisé.
 
 Ainsi, un taux est calculé par moyenne simple pour chaque département (première approche), puis celui-ci est pondéré pour la restitution du taux national, figurant ici, afin de mieux rendre compte de la perturbation réelle subie par la trésorerie de l’État (deuxième approche).
 
@@ -647,11 +647,11 @@ Nombre d’incidents ou infractions au cahier interne de procédures
 
 Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ;
+- non-respect des règles d’habilitation et de délégation ;
 
-– dépassement des limites de risques ;
+- dépassement des limites de risques ;
 
-– non-respect des modalités de réalisation des opérations.
+- non-respect des modalités de réalisation des opérations.
 
 Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
@@ -659,15 +659,15 @@ Notation externe du contrôle interne
 
 Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ;
+- système de contrôle des opérations et des procédures internes ;
 
-– organisation comptable et traitement de l’information ;
+- organisation comptable et traitement de l’information ;
 
-– système de mesure des risques et des résultats ;
+- système de mesure des risques et des résultats ;
 
-– système de surveillance et de maîtrise des risques ;
+- système de surveillance et de maîtrise des risques ;
 
-– système de documentation et d’information ;
+- système de documentation et d’information ;
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 :
 
@@ -3244,9 +3244,7 @@ Foncier ;
 
 - le versement des frais de gestion supportés par le Crédit Foncier de France (CFF) à l’occasion du versement de primes concourant à l’amélioration de l’habitat rural ;
 
-- le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété
-
-(SGFGAS) pour la gestion et le contrôle des prêts conventionnés.
+- le versement de frais de gestion à la Société de gestion du fonds de garantie à l’accession sociale à la propriété (SGFGAS) pour la gestion et le contrôle des prêts conventionnés.
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2012 -->

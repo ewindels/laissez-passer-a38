@@ -8647,13 +8647,13 @@ L’ASP est chargée d’assurer les versements aux communes pour le compte de l
 
 ### Subventions aux associations assurant la mise en œuvre de politiques éducatives : 61 333 015 €
 
-### – Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
+- Les conventions pluriannuelles d’objectifs (CPO) : 54 588 000 €
 
 Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certaines associations menant des actions en complémentarité de l’enseignement public. Ces actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère et portent principalement sur les domaines suivants : apprentissage de la citoyenneté, accompagnement éducatif, actions en faveur de publics à besoin éducatif particulier, actions de formation notamment en faveur des enseignants. Ces associations sont des partenaires directs de diverses priorités ministérielles dont la scolarisation des élèves handicapés, la lutte contre le décrochage et la réforme des rythmes scolaires.
 
 En 2020, les conventions pluriannuelles d’objectifs, arrivées à échéance en 2019, ont fait l’objet d’un renouvellement. Il s’agit de : les FRANCAS, les Centres d’Entraînement aux Méthodes d’Éducation Active (CEMEA), les Éclaireuses Éclaireurs de France (EEDF), la Fédération Générale des Pupilles de l’Enseignement public (FGADPEP), la Fédération des œuvres éducatives et de Vacances de l’éducation nationale (AROEVEN-FOEVEN), Jeunesse au Plein Air (JPA), la Ligue de l’enseignement, l’Office Central de Coopération à l’Ecole (OCCE), l’association de la Fondation Étudiante pour la Ville (AFEV), la Fédération LEO LAGRANGE et l’Institut de formation, d’animation et de conseil (IFAC). Le renouvellement de la CPO de la fédération des conseils de parents d’élèves (FCPE) est en cours.
 
-### – Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
+- Les autres associations, les groupements d’intérêt public et établissements publics : 6 745 015 €
 
 Cette dotation permet, entre autres, d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère.
 
@@ -15696,17 +15696,17 @@ Ces moyens se répartissent en :
 
 - Rémunération des personnels de surveillance et CAS pension des CFA-CFPPA (35 152 954 € en hors titre 2) : Les assistants d’éducation assurent la surveillance des élèves pendant le temps périscolaire et dans les internats. Le compte d’affectation spéciale (CAS) « Pensions » des centres de formation d’apprentis et des centres de formation professionnelle pour adultes (CFA-CFPPA) permet d'aider à financer les charges de pensions des établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA) qui emploient un grand nombre d'agents titulaires des corps de l'État affectés en position normale d'activité.
 
-### • Moyens d’appui et de modernisation du système d’enseignement public (13 595 000 € en hors titre 2):
+- Moyens d’appui et de modernisation du système d’enseignement public (13 595 000 € en hors titre 2):
 
 Sont concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État. Le financement de l’établissement public national de Rambouillet, les moyens attribués aux établissements nationaux pour l’appui aux EPLEFPA et la modernisation du système d’information de l’enseignement agricole, sont également comptabilisés dans cette rubrique.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2)
+- Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2)
 
-### • Visite médicale des élèves en stage (1 257 350 € en AE=CP en hors titre 2)
+- Visite médicale des élèves en stage (1 257 350 € en AE=CP en hors titre 2)
 
 Cette enveloppe finance les visites médicales obligatoires des élèves mineurs de 15 ans devant effectuer des travaux dangereux pendant leur stage.
 
-### • Frais de déplacement des personnels enseignants (250 000 € en AE=CP en hors titre 2)
+- Frais de déplacement des personnels enseignants (250 000 € en AE=CP en hors titre 2)
 
 Il s'agit du financement des déplacements d'enseignants travaillant sur deux sites.
 
@@ -15877,15 +15877,15 @@ Cette action regroupe :
 
 Ces moyens se répartissent principalement en :
 
-### • Enseignement agricole privé à temps plein (235 989 967 € en titre 2 et 131 750 001 € en hors titre 2)
+- Enseignement agricole privé à temps plein (235 989 967 € en titre 2 et 131 750 001 € en hors titre 2)
 
 Le code rural et de la pêche maritime (articles L. 813-8 et R. 813-38) dispose que l’État verse une subvention de fonctionnement aux établissements d’enseignement agricole privés. Le ministère assure par ailleurs la rémunération des enseignants et documentalistes liés à l’État par un contrat de droit public.
 
-### • Enseignement agricole privé du rythme approprié (218 850 000 € en hors titre 2)
+- Enseignement agricole privé du rythme approprié (218 850 000 € en hors titre 2)
 
 Le code rural et de la pêche maritime (articles L. 813-9 et R. 813-46) dispose que l’État verse une aide financière aux établissements d’enseignement agricole privés du rythme approprié. Il faut distinguer dans ce cadre deux types d’enseignement, le rythme alternant sous statut scolaire (maisons familiales rurales, MFR) et le rythme dit « autre » (établissements rattachés à l’Union nationale rurale d’éducation et de promotion, UNREP, à dominante médico-sociale). Ce dernier bénéficie de taux d’encadrement différents, sensiblement plus élevés, pour prendre en compte la spécificité des publics accueillis, présentant parfois des difficultés particulières (médicales, sociales ou familiales).
 
-### •Subventions aux fédérations et aux organismes de formation (3 800 000 € en hors titre 2)
+### Subventions aux fédérations et aux organismes de formation (3 800 000 € en hors titre 2)
 
 Il s'agit des subventions de fonctionnement des fédérations des établissements privés et du financement de la formation des enseignants, formateurs, et des chefs d'établissements.
 
@@ -16205,11 +16205,11 @@ Ces crédits financent :
 
 Cette action regroupe les moyens affectés à la délivrance des diplômes et des titres, et à l’inspection de l’enseignement agricole :
 
-### • Délivrance des diplômes et titres
+### Délivrance des diplômes et titres
 
 - les moyens de fonctionnement des centres d’examen et les indemnités des membres de jurys.
 
-### • Inspection de l’enseignement agricole
+### Inspection de l’enseignement agricole
 
 Les missions de l’inspection de l’enseignement agricole, fixées par l’arrêté interministériel du 2 septembre 2002, sont au nombre de quatre :
 

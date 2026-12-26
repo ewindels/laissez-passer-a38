@@ -2467,11 +2467,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 344 066 168 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3801,7 +3797,7 @@ Le secrétariat général a développé et organisé le recours au télétravail
 
 Au-delà de ces chantiers transversaux, menés dans le contexte particulier de la crise sanitaire, les structures du programme 218 ont poursuivi trois objectifs :
 
-### • Améliorer l'information du Parlement et la qualité des services rendus aux administrations
+- Améliorer l'information du Parlement et la qualité des services rendus aux administrations
 
 Pour atteindre cet objectif, en 2020, la DB a porté une attention particulière aux mesures de modernisation de la gestion budgétaire et comptable, en menant des expérimentations sur l’allègement et le repositionnement des contrôles sur des mécanismes d’analyse a posteriori. Dans ce cadre, une concertation entre la DB et les ministères s’est conclue sur la pérennisation d’allègements temporaires de contrôles a priori ainsi que sur des nouveaux allègements et deux nouvelles expérimentations (ministère des outre-mer, juridictions financières). En parallèle, la simplification de la chaîne de la dépense demeure un objectif prégnant, avec la mise en œuvre en 2020 de la procédure de service fait présumé.
 
@@ -3814,7 +3810,7 @@ En 2020 a également été présenté pour la première fois un « budget vert �
 
 Enfin, conformément à la circulaire du Premier ministre du 25 février 2020 relative aux engagements pour des services publics écoresponsables, le ministère de l’économie, des finances et de la relance a adopté une démarche «  Bercy vert » pilotée par le Secrétariat général, qui traduit ses engagements en matière de transition énergétique, afin de réduire l’impact environnemental de son activité. Les actions portent notamment sur les mobilités durables, le tri des déchets, les économies d’énergie dans les bâtiments et les achats responsables.
 
-### • Améliorer les conditions d'emploi des personnels
+### Améliorer les conditions d'emploi des personnels
 
 La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique pose les fondements d’une rénovation en profondeur du cadre de gestion des ressources humaines dans la sphère publique. Le rôle de la DGAFP, en qualité de direction des ressources humaines de l'État, ainsi que sa capacité à piloter des politiques de ressources humaines plus lisibles et plus réactives, favorisant l'égalité professionnelle et la qualité de la vie au travail, ont été renforcés. La mise en œuvre de cette loi s’est poursuivi en 2020, autour des axes de réforme suivants :
 
@@ -3844,7 +3840,7 @@ La professionnalisation de la fonction ressources humaines au sein du ministère
 
 Enfin, la réflexion engagée en 2019 concernant l’évolution des prestations et la réorganisation de la gouvernance des opérateurs de l’action sociale, s’est poursuivie en 2020. Elle a débouché sur un plan d’actions, dont la déclinaison, à ce jour en phase de discussion avec les instances de dialogue social, entrera dans sa phase opérationnelle en 2021.
 
-### • Améliorer l'efficacité des fonctions support
+### Améliorer l'efficacité des fonctions support
 
 Le ministère de l’économie, des finances et de la relance s'inscrit dans la dynamique interministérielle de réforme de la politique des achats. La DAE, en lien avec la direction du budget, la DITP et la DAJ, a engagé un plan triennal de réduction du coût des achats interministériels, ministériels et des opérateurs de l’État visant à générer une réduction d’ici fin 2023 des dépenses budgétaires liées aux achats. Ces économies sont indissociables d’une transformation de la fonction achat, en termes de stratégie, de performance et de processus. Le plan achat de l’État s’inscrit ainsi dans la continuité des actions de mutualisation, de transformation des organisations et de professionnalisation conduits jusqu’à présent par les ministères économiques et financiers dans ce domaine. Le dernier trimestre de l’année 2020 a été consacré à une première phase de diagnostic de la fonction achat au sein de l’État et de ses opérateurs, préalable à l’établissement d’un plan d’actions en 2021.
 
@@ -5253,11 +5249,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 126 673 218 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7505,11 +7497,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 140 026 228 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8055,15 +8043,15 @@ L’action 3 du programme regroupe les crédits alloués au développement de Pl
 
 Au-delà des crédits alloués au programme 148, les actions prioritaires de la DGAFP pour 2020 s’inscrivent dans la loi « transformation de la fonction publique », qui constitue une étape majeure de la réforme de l’État et de la modernisation du statut des fonctionnaires et permet aux agents et aux administrations d’exercer pleinement leurs missions et dont les 5 axes majeurs sont les suivants :
 
-### • Axe 1 - Promouvoir un dialogue social plus stratégique dans le respect des garanties des agents publics ;
+- Axe 1 - Promouvoir un dialogue social plus stratégique dans le respect des garanties des agents publics ;
 
-### • Axe 2 - Développer les leviers managériaux pour une action publique plus réactive et plus efficace ;
+- Axe 2 - Développer les leviers managériaux pour une action publique plus réactive et plus efficace ;
 
-### • Axe 3 - Simplifier et garantir la transparence et l’équité du cadre de gestion des agents publics ;
+- Axe 3 - Simplifier et garantir la transparence et l’équité du cadre de gestion des agents publics ;
 
-### • Axe 4 - Favoriser la mobilité et accompagner les transitions professionnelles des agents publics dans la fonction publique et le secteur privé ;
+- Axe 4 - Favoriser la mobilité et accompagner les transitions professionnelles des agents publics dans la fonction publique et le secteur privé ;
 
-### • Axe 5 - Renforcer l’égalité professionnelle dans la fonction publique
+- Axe 5 - Renforcer l’égalité professionnelle dans la fonction publique
 
 <!-- p. 194 -->
 <!-- entete-page: 194 Fonction publique Programme n° 148 BILAN STRATÉGIQUE PLR 2020 -->
@@ -8635,11 +8623,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 15 937 975 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

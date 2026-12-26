@@ -3933,9 +3933,7 @@ La finalité de l’action est la planification des moyens concourant à l’emp
 
 - participation à la capacité de réaction rapide « Nato Response Force » (NRF) de l’OTAN, ce qui nécessite l'entretien des certifications obtenues par les états-majors français de niveau tactique (terre, mer, air et forces spéciales) ;
 
-- participation à la capacité de réaction rapide de l’Union européenne et son dispositif de groupement tactique 1500
-
-(Battle Group 1500).
+- participation à la capacité de réaction rapide de l’Union européenne et son dispositif de groupement tactique 1500 (Battle Group 1500).
 
 ### Présentation des sous-actions
 
@@ -3995,9 +3993,7 @@ La fonction « Logistique » est déclinée en quatre sous-actions :
 
 - le dispositif de forces de présence et de souveraineté ainsi que les camps et les centres d’entraînement ;
 
-- enfin, la sixième sous-action regroupe les états-majors de force et l'état-major du corps de réaction rapide France
-
-(CRR-FR). ACTION n° 03 Préparation des forces navales
+- enfin, la sixième sous-action regroupe les états-majors de force et l'état-major du corps de réaction rapide France (CRR-FR). ACTION n° 03 Préparation des forces navales
 
 19,8 %
 
@@ -4896,9 +4892,7 @@ Le plafond des emplois autorisés du programme 178 en 2012 s’élève à 257 69
 
 - des transferts à destination ou en provenance des programmes de la mission « Défense » et de la mission « Anciens combattants, mémoire et lien avec la Nation » pour un solde de – 255 ETPT (+ 310 entrées et – 565 sorties). A ce titre, les principaux transferts concernent :
 
-- le complément du transfert effectué au PLF 2011 au profit des groupements de soutien des bases de défense
-
-(+ 180 ETPT) ;
+- le complément du transfert effectué au PLF 2011 au profit des groupements de soutien des bases de défense (+ 180 ETPT) ;
 
 - la création d'un centre d'expertise des ressources humaines civiles (- 150 ETPT vers le programme 212) ;
 
@@ -5733,9 +5727,7 @@ Les principales mesures de transfert au titre du PLF 2012 sont les suivantes :
 
 - l’intégration du centre des sports équestres militaires (CSEM) au sein du CNSD (+ 1,68 M€ transférés depuis l’action 2 « Préparation des forces terrestres ») ;
 
-- le financement du séminaire interarmées des grandes écoles (SIGEM) jusque-là supporté par l’armée de terre
-
-(+ 0,19 M€ transférés depuis l’action 2 « Préparation des forces terrestres ») ;
+- le financement du séminaire interarmées des grandes écoles (SIGEM) jusque-là supporté par l’armée de terre (+ 0,19 M€ transférés depuis l’action 2 « Préparation des forces terrestres ») ;
 
 - la création de l’EMIA des forces françaises aux Emirats arabes unis, à partir de l’état-major ALINDIEN (+ 0,07 M€ transférés depuis l’action 3 « Préparation des forces navales ») ;
 
@@ -5914,9 +5906,7 @@ Commentaires - Activités et entraînement des forces : Ces crédits sont destin
 
 - Déplacements et transports : Ce poste regroupe principalement les dépenses liées aux frais de missions vers l’étranger (plus de 60 % de la dotation) et vers la métropole. Il finance également le transport des matériels spécifiques de la DRM à destination des détachements hors métropole (Polynésie française, Nouvelle-Calédonie, Antilles, Afrique).
 
-- Soutien des ressources humaines : Cette opération budgétaire regroupe les activités afférentes à la formation et à l’instruction, toutes les formations propres au renseignement militaire, telles que les formations aux outils de théâtre, les formations sur les télécommunications, les formations acoustiques et les formations sur les transmissions. SOUS-ACTION n°14 : Systèmes d’information et de communication
-
-a. Besoins opérationnels
+- Soutien des ressources humaines : Cette opération budgétaire regroupe les activités afférentes à la formation et à l’instruction, toutes les formations propres au renseignement militaire, telles que les formations aux outils de théâtre, les formations sur les télécommunications, les formations acoustiques et les formations sur les transmissions. SOUS-ACTION n°14 : Systèmes d’information et de communication a. Besoins opérationnels
 
 Cette sous-action comprend les crédits de fonctionnement (hors fonctionnement assuré par les bases de défense) et d'investissement de la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la Défense (DIRISI) en métropole, outre-mer et à l’étranger, ainsi que des organismes qui lui sont rattachés organiquement.
 
@@ -5938,9 +5928,7 @@ La DIRISI représentera en 2012 un effectif organique de 8 668 agents dont 2 840
 
 - un échelon intermédiaire, composé des DIRISI locales en métropole (sept), outre-mer (cinq) et à l’étranger (trois) ;
 
-- un échelon de proximité, constitué de centres interarmées des réseaux d'infrastructure et des systèmes d'information
-
-(CIRISI), d’antennes SIC et de détachements SIC. Pour mémoire, la DIRISI Soutien Bicêtre a été dissoute le 1er juillet 2011 et remplacée par une antenne de la base de défense de Vincennes, stationnée sur le fort de Bicêtre.
+- un échelon de proximité, constitué de centres interarmées des réseaux d'infrastructure et des systèmes d'information (CIRISI), d’antennes SIC et de détachements SIC. Pour mémoire, la DIRISI Soutien Bicêtre a été dissoute le 1er juillet 2011 et remplacée par une antenne de la base de défense de Vincennes, stationnée sur le fort de Bicêtre.
 
 c. Activités principales prévues en 2012
 
@@ -7191,9 +7179,7 @@ Les activités prévues en 2012 sont les suivantes :
 
 Dauphin Pedro (35F) ;
 
-- les avions de soutien maritime : trois Cap 10 (50S), cinq Rallye (50S et CEPA), six Falcon 10 (57S) et quatre Xingu
-
-(28F) ;
+- les avions de soutien maritime : trois Cap 10 (50S), cinq Rallye (50S et CEPA), six Falcon 10 (57S) et quatre Xingu (28F) ;
 
 - les hélicoptères : 17 Alouette III (22S et 35F) ;
 
@@ -7661,9 +7647,7 @@ Nationales : formation du personnel [officiers personnel navigant (PN) et non na
 
 - la formation à la langue anglaise, dont l’importance s’est accrue avec la participation pleine et entière de la France dans la structure militaire de l’OTAN et la participation continue aux opérations interalliées nécessitant de la part des personnels un niveau de langue adapté. Dans cet esprit, l’armée de l’air a mis en place au profit de ses personnels des dispositifs d’évaluation, d’apprentissage et de suivi de la compétence en langue anglaise qu’elle souhaite pérenniser sur le long terme ;
 
-- le maintien des compétences du personnel navigant et la mise en œuvre de nouveaux équipements aériens
-
-(Falcon 2000LX : marché de formation estimé à 0,9 M€) constituent un facteur de dépenses important. Corollaire de la modernisation des cycles d’enseignement professionnel, l’homologation des formations constitue un objectif particulier. Pour le personnel, c’est un axe de valorisation important des qualifications déjà détenues. Deux parcours professionnels sont concernés en 2012 pour un montant estimé à 1 M€ :
+- le maintien des compétences du personnel navigant et la mise en œuvre de nouveaux équipements aériens (Falcon 2000LX : marché de formation estimé à 0,9 M€) constituent un facteur de dépenses important. Corollaire de la modernisation des cycles d’enseignement professionnel, l’homologation des formations constitue un objectif particulier. Pour le personnel, c’est un axe de valorisation important des qualifications déjà détenues. Deux parcours professionnels sont concernés en 2012 pour un montant estimé à 1 M€ :
 
 - l’intégration dans le cursus des contrôleurs aériens des modules APP/APS (qualification aux contrôles d’approche et aux procédures et de surveillance), qui est une phase obligatoire pour l’obtention de la licence communautaire de contrôleur de circulation aérienne (0,9 M€) ;
 
@@ -7885,9 +7869,7 @@ Cette sous-action comprend le commandement des forces aériennes (CFA) et ses un
 
 - la brigade aérienne des forces de sécurité et d’intervention : 28 escadrons de protection (23 en métropole et cinq outre-mer), cinq sections sécurité nucléaire (SSN), trois commandos parachutistes d'intervention (CPA 10, 20 et 30), un centre air de saut en vol (CASV), 30 escadrons de sécurité, incendie et sauvetage (ESIS) et quatre unités de formation spécialisées. Les équipements majeurs de ces unités sont composés de 540 véhicules tout terrain dont 34 VIB, 378 véhicules de sécurité incendie (dont 79 véhicules de sécurité des installations) ;
 
-- la brigade aérienne du contrôle de l’espace et ses unités : 19 escadrons des services de la circulation aérienne
-
-(ESCA), trois centres militaires de contrôle (CMC), cinq escadrons de défense sol-air (EDSA), cinq centres de détection et de contrôle (CDC), trois centres militaires de coordination et de contrôle (CMCC), un centre de contrôle militaire (CCM de Kourou), deux détachements militaires de coordination (DMC), le centre de détection et contrôle mobile (CDCM), l'escadron de détection et de contrôle aéroporté (36ème EDCA), le centre militaire d'observation par satellite (CMOS), le centre météorologique des opérations aériennes (CMOA), le centre d'instruction du contrôle et de la défense aérienne (CICDA), le centre de formation de la défense sol-air (CFDSA), les équipes techniques (ET), les ensembles d'équipes techniques et instruction spécialisée (EETIS), les équipes d'instruction et d'utilisation opérationnelle (EIUOT). Les équipements majeurs de ces unités sont constitués de radars fixes ou mobiles (dont quatre avions E3F) ainsi que de systèmes de défense sol-air moyenne portée (SAMP/T « Mamba ») et courte portée (Crotale Nouvelle Génération).
+- la brigade aérienne du contrôle de l’espace et ses unités : 19 escadrons des services de la circulation aérienne (ESCA), trois centres militaires de contrôle (CMC), cinq escadrons de défense sol-air (EDSA), cinq centres de détection et de contrôle (CDC), trois centres militaires de coordination et de contrôle (CMCC), un centre de contrôle militaire (CCM de Kourou), deux détachements militaires de coordination (DMC), le centre de détection et contrôle mobile (CDCM), l'escadron de détection et de contrôle aéroporté (36ème EDCA), le centre militaire d'observation par satellite (CMOS), le centre météorologique des opérations aériennes (CMOA), le centre d'instruction du contrôle et de la défense aérienne (CICDA), le centre de formation de la défense sol-air (CFDSA), les équipes techniques (ET), les ensembles d'équipes techniques et instruction spécialisée (EETIS), les équipes d'instruction et d'utilisation opérationnelle (EIUOT). Les équipements majeurs de ces unités sont constitués de radars fixes ou mobiles (dont quatre avions E3F) ainsi que de systèmes de défense sol-air moyenne portée (SAMP/T « Mamba ») et courte portée (Crotale Nouvelle Génération).
 
 Les effectifs prévus pour l'année 2012 sont de 14 607 personnes dont 161 civils.
 
@@ -8909,9 +8891,7 @@ Les dépenses des établissements et des organismes administratifs du SCA doiven
 
 Fonctionnement courant Cette OB recouvre les activités suivantes :
 
-- activité approvisionnement et maintien en condition des matériels télématiques, informatiques et bureautiques SIC
-
-(1,2 M€) : les ressources de cette activité ont pour but de financer l’entretien des matériels spécifiques de reprographie de l’établissement de diffusion, d’impression et d’archivage du commissariat des armées ainsi que les logiciels spécifiques nécessaires aux missions des organismes du SCA (licence en régie, logiciel et matériels informatiques pour le centre de conditionnement des rations de combat, logiciels d’analyses pour le laboratoire des Ponts de Cé).
+- activité approvisionnement et maintien en condition des matériels télématiques, informatiques et bureautiques SIC (1,2 M€) : les ressources de cette activité ont pour but de financer l’entretien des matériels spécifiques de reprographie de l’établissement de diffusion, d’impression et d’archivage du commissariat des armées ainsi que les logiciels spécifiques nécessaires aux missions des organismes du SCA (licence en régie, logiciel et matériels informatiques pour le centre de conditionnement des rations de combat, logiciels d’analyses pour le laboratoire des Ponts de Cé).
 
 - activité approvisionnement et maintien en condition des matériels de bureau (2,7 M€) : les crédits budgétaires de cette activité sont destinés à la dotation initiale en matériel de bureau de toutes les unités des armées.
 
@@ -9750,9 +9730,7 @@ Cette action est structurée en deux sous-actions : La première sous-action, d�
 
 - un dialogue de gestion permettant de rendre des arbitrages concertés en cours de gestion ;
 
-- un système d'ordonnancement déconcentré assuré par les services locaux du service d'infrastructure de la défense
-
-(SID). La cohérence de ce dispositif devrait être renforcée par la mise en place des bases de défense :
+- un système d'ordonnancement déconcentré assuré par les services locaux du service d'infrastructure de la défense (SID). La cohérence de ce dispositif devrait être renforcée par la mise en place des bases de défense :
 
 - les unités de soutien des infrastructures de la défense seront les correspondants privilégiés des commandants de bases de défense et seront géographiquement implantées au plus près ;
 
@@ -10729,9 +10707,7 @@ Paris ;
 
 - une première parcelle (5 ha), sur lesquels seront construits des immeubles neufs du ministère dont les plus sensibles en terme de sécurité ;
 
-- en extrémité occidentale du site (ou « corne Ouest ») près de l’emprise de la société SAFRAN, une seconde parcelle
-
-(3 ha) pour une valorisation sous forme d’immeubles locatifs de bureaux. Pour mener à bien ce projet, le choix d’un contrat de partenariat public-privé (PPP) a été retenu. Ce PPP intègre : la conception architecturale et technique ; la construction ou la rénovation de bâtiments, hors rénovation des tours « F » et « A » (anciennement « tour de la DGA »), déjà engagée sous maîtrise d’ouvrage publique, et qui sera achevée en 2012 (en revanche, le PPP intègre celle du bâtiment Perret, situé parcelle Ouest) ; l’entretien et la maintenance ; les services (restauration, nettoyage, gardiennage extérieur, gestion de l’hébergement des militaires sur le site, assistance bureautique, etc.) ; la réalisation et la maintenance des réseaux informatiques et téléphoniques, y compris la fourniture et l'entretien des postes informatiques pendant une durée de 5 ans. En revanche, il n’intègre pas les démolitions de l’ensemble des bâtiments de la parcelle Ouest (hors bâtiment Perret, qui sera rénové), réalisées préalablement par l’Etat (engagées en février 2009, elles se sont achevées en décembre 2010). Pour conclure ce PPP, le ministère a organisé, en novembre 2009, une « compétition architecturale » pour la construction de son nouveau siège sur le site de Balard, destiné à regrouper autour du ministre et de son cabinet, les états-majors des trois armées et les services centraux du ministère, soit environ 9 300 personnes. Au cours de celle-ci, chacun des candidats (Bouygues Construction, Eiffage et Vinci) a présenté trois cabinets d’architectes et trois pré-esquisses. En décembre 2009, après avis d'une commission architecturale associant deux représentants de la ville de Paris et trois architectes indépendants désignés par le ministère de la culture et de la communication, une pré-esquisse a été choisie pour chacun des trois candidats. Le dialogue compétitif s'est ensuite déroulé en deux tours entre le 1er février 2010, date de la remise de l'offre initiale, et le 11 janvier 2011, date de remise des offres finales.
+- en extrémité occidentale du site (ou « corne Ouest ») près de l’emprise de la société SAFRAN, une seconde parcelle (3 ha) pour une valorisation sous forme d’immeubles locatifs de bureaux. Pour mener à bien ce projet, le choix d’un contrat de partenariat public-privé (PPP) a été retenu. Ce PPP intègre : la conception architecturale et technique ; la construction ou la rénovation de bâtiments, hors rénovation des tours « F » et « A » (anciennement « tour de la DGA »), déjà engagée sous maîtrise d’ouvrage publique, et qui sera achevée en 2012 (en revanche, le PPP intègre celle du bâtiment Perret, situé parcelle Ouest) ; l’entretien et la maintenance ; les services (restauration, nettoyage, gardiennage extérieur, gestion de l’hébergement des militaires sur le site, assistance bureautique, etc.) ; la réalisation et la maintenance des réseaux informatiques et téléphoniques, y compris la fourniture et l'entretien des postes informatiques pendant une durée de 5 ans. En revanche, il n’intègre pas les démolitions de l’ensemble des bâtiments de la parcelle Ouest (hors bâtiment Perret, qui sera rénové), réalisées préalablement par l’Etat (engagées en février 2009, elles se sont achevées en décembre 2010). Pour conclure ce PPP, le ministère a organisé, en novembre 2009, une « compétition architecturale » pour la construction de son nouveau siège sur le site de Balard, destiné à regrouper autour du ministre et de son cabinet, les états-majors des trois armées et les services centraux du ministère, soit environ 9 300 personnes. Au cours de celle-ci, chacun des candidats (Bouygues Construction, Eiffage et Vinci) a présenté trois cabinets d’architectes et trois pré-esquisses. En décembre 2009, après avis d'une commission architecturale associant deux représentants de la ville de Paris et trois architectes indépendants désignés par le ministère de la culture et de la communication, une pré-esquisse a été choisie pour chacun des trois candidats. Le dialogue compétitif s'est ensuite déroulé en deux tours entre le 1er février 2010, date de la remise de l'offre initiale, et le 11 janvier 2011, date de remise des offres finales.
 
 <!-- p. 295 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 295 -->
@@ -10746,9 +10722,7 @@ La durée de ce PPP est fixée à 30 ans incluant la période de conception/cons
 
 Montant : Son montant total du contrat, c'est-à-dire le cumul des redevances sur vingt sept années d'exploitation, de 2014 à 2041, est évalué à 3 500 M€ constants hors taxe (valeur décembre 2010). La redevance annuelle moyenne que devra payer le ministère de 2014 à 2041 s'élèvera à 130 M€ HT, conformément à l’évaluation préalable réalisée en 2009. La redevance moyenne annuelle hors taxes se décompose ainsi (euros constants 2010) :
 
-- une redevance immobilière de 45 M€ HT par an, incluant les frais financiers, versée pendant toute la durée d'exploitation
-
-(2014 à 2041) ;
+- une redevance immobilière de 45 M€ HT par an, incluant les frais financiers, versée pendant toute la durée d'exploitation (2014 à 2041) ;
 
 - une redevance SIC (systèmes d'information et de communication) de 36 M€ HT par an couvrant l'ensemble des besoins (investissement, financement, exploitation et renouvellement) pour une durée de cinq ans, période qui comprend l'exploitation de la bureautique, puis 25 M€ HT au-delà jusqu'au terme du contrat ;
 
@@ -12671,9 +12645,7 @@ En revanche, le périmètre n’englobe pas les opérations de réhabilitation d
 
 Les objectifs poursuivis sont les suivants :
 
-- accompagnement de la délégation pour le regroupement des états-majors et services centraux de la défense
-
-(DRESD) ayant permis de notifier le PPP dans les délais demandés ;
+- accompagnement de la délégation pour le regroupement des états-majors et services centraux de la défense (DRESD) ayant permis de notifier le PPP dans les délais demandés ;
 
 - relogement des entités déménagées sur les sites d'Arcueil, Balard (parcelle Est), Villacoublay et Vanves, tout en respectant le calendrier imposé.
 
@@ -12696,9 +12668,7 @@ Les performances attendues permettront l'accueil échelonné du personnel démé
 
 - Vanves : réhabilitation de locaux. 3.2 - Aspects industriels et commerciaux
 
-- Maître de l'ouvrage : délégation pour le regroupement des états-majors et services centraux de la Défense
-
-(DRESD) ;
+- Maître de l'ouvrage : délégation pour le regroupement des états-majors et services centraux de la Défense (DRESD) ;
 
 - Ordonnateur secondaire : direction centrale du service d'infrastructure de la Défense (DCSID), établissement du service d'infrastructure de la Défense d'Ile-de-France (ESID), service parisien de soutien de l'administration centrale (SPAC) ;
 
@@ -13037,9 +13007,7 @@ dont l'objectif est de faire converger l'ensemble des SIRH civils et militaires 
 
 - la création progressive du système de carte d'identité multiservices du ministère (CIMS) offrant un accès simplifié à un bouquet de services (accès aux applications informatiques, aux sites de la défense, carte unique pour la restauration…), au travers d'un badge sécurisé (4,82 M€ en AE) ;
 
-- la construction du nouveau système d'information pour la gestion et l'administration des licences d'exportation
-
-(SIGALE) devant remplacer à l'horizon 2013 le système d'information du contrôle des exportations (SIEX V2), soit 3,90 M€ en AE.
+- la construction du nouveau système d'information pour la gestion et l'administration des licences d'exportation (SIGALE) devant remplacer à l'horizon 2013 le système d'information du contrôle des exportations (SIEX V2), soit 3,90 M€ en AE.
 
 ### OPERATION STRATEGIQUE : EAC (EQUIPEMENTS D'ACCOMPAGNEMENT)
 
@@ -14136,9 +14104,7 @@ Etat-major des armées (55 M€) : En 2012, les opérations de restructurations 
 
 - la construction de locaux techniques pour la DIRISI à Rennes, Orléans, Villacoublay et Arue (11 M€) ;
 
-- la création de zones de stockage dans le cadre de l'implantation du 519è Groupe de Transit Maritime à Toulon
-
-(8M€) ;
+- la création de zones de stockage dans le cadre de l'implantation du 519è Groupe de Transit Maritime à Toulon (8M€) ;
 
 - la réalisation d'un hangar pour l'accueil des moyens aéronautiques à Cayenne (8 M€) ;
 
@@ -14167,9 +14133,7 @@ Grenoble) ;
 
 - de construction de l’institut de recherche biomédicale des armées (41 M€) sur le site de l’ancien institut de médecine aérospatiale de Brétigny-sur-Orge. Cet établissement regroupera à terme le centre de recherches du SSA de La Tronche, l’institut de médecine navale de Toulon et l’institut de médecine tropicale de Marseille ;
 
-- de création d’une plateforme logistique à Orléans dans le cadre de la réorganisation du ravitaillement sanitaire
-
-(26 M€) ;
+- de création d’une plateforme logistique à Orléans dans le cadre de la réorganisation du ravitaillement sanitaire (26 M€) ;
 
 - de la relocalisation de la direction régionale du service de santé des armées de Lyon (1,4 M€) et des services vétérinaires de Lyon et de Rennes (1,6 M€) ;
 
@@ -14179,9 +14143,7 @@ Grenoble) ;
 
 Toulon (0,5 M€). Services des essences des armées (3,60 M€) : En 2012, les opérations de restructuration concernant le service des essences des armées (SEA) sont relatives à la mise en sécurité et au démantèlement d'installations pétrolières. Il s’agit des dépôts d’essences de Cambrai, Reims, Nîmes, Augny et Mailly. Direction générale de l'armement (9,2 M€) : Le montant global des restructurations de la DGA en 2012 est de 9,2 M€. Les principales opérations qui bénéficieront de ce financement sont :
 
-- le resserrement de l'antenne existante et la densification du site de l'établissement technique d'Angers - ETAS
-
-(4 M€) ;
+- le resserrement de l'antenne existante et la densification du site de l'établissement technique d'Angers - ETAS (4 M€) ;
 
 - le transfert des moyens lourds du laboratoire de recherche balistiques et aérodynamiques (LRBA) de Vernon vers
 
@@ -14229,9 +14191,7 @@ Le dispositif d’accompagnement territorial se traduit par deux dispositifs pri
 
 - des plans locaux de redynamisation (PLR), pour les communes touchées par un nombre significatif de départs (enveloppe de 75 M€ en métropole) ; A ce stade, 12 CRSD et 8 PLR ont été signés à savoir :
 
-- les CRSD de : Givet (Ardennes), Arras (Nord-Pas-de-Calais), Barcelonnette (Alpes-de-Haute-Provence), Sourdun
-
-(Seine et Marne), Briançon (Hautes-Alpes) en 2009 ; Langres (Haute-Marne), Chateauroux-Déols (Indre), Metz (Moselle) en 2010 ; Cambrai (Nord), Joigny (Yonne), Limoges (Haute-Vienne) et Commercy (Meuse) ;
+- les CRSD de : Givet (Ardennes), Arras (Nord-Pas-de-Calais), Barcelonnette (Alpes-de-Haute-Provence), Sourdun (Seine et Marne), Briançon (Hautes-Alpes) en 2009 ; Langres (Haute-Marne), Chateauroux-Déols (Indre), Metz (Moselle) en 2010 ; Cambrai (Nord), Joigny (Yonne), Limoges (Haute-Vienne) et Commercy (Meuse) ;
 
 - les PLR de : la Nièvre (Château-Chinon), l’Oise (Compiègne), en 2010 ; la Creuse (La Courtine), les Landes (Dax), la Moselle (Bitche), le Gard (Nîmes-Garons), la Manche (Cherbourg), du Nord (Valenciennes). En 2011, la quasi-totalité des CRSD et des PLR prévus par la circulaire du Premier ministre du 25 juillet 2008 devraient être signées.
 
@@ -19647,9 +19607,7 @@ CASA 235 et DIRCM ;
 
 - assurer les évolutions des avions de transport de la gamme civile dont les appareils gouvernementaux notamment chargés du transport des plus hautes autorités de l’Etat ;
 
-- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant
-
-(EPC). Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au, soutien logistique et au renforcement des forces pré positionnées, des forces de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance immédiate aux opérations humanitaires et le transport médicalisé. 1.2 - Cible
+- permettre de mener le combat avec les unités parachutistes à l’aide de l’ensemble de parachutage du combattant (EPC). Quatre missions lui sont associées : la participation à la projection des forces par voie aérienne, la participation au, soutien logistique et au renforcement des forces pré positionnées, des forces de souveraineté et de maintien de l'ordre outre-mer, la participation à l'assistance immédiate aux opérations humanitaires et le transport médicalisé. 1.2 - Cible
 
 <!-- tableau id=p515-t252 pages=515 -->
 | Matériels | Initiale | Actuelle | Raison de la modification |
@@ -22421,9 +22379,7 @@ La cible de l’opération M2000D Rénovation à mi-vie sera précisée lors du 
 
 MIDE : Le MIDE est un missile air-air doté d'un autodirecteur électromagnétique actif et d'une propulsion à statoréacteur. Il est développé en vue de son intégration sur Rafale. Mirage 2000D Rénovation à mi-vie : cette opération vise à moderniser les Mirage 2000D pour leur permettre de contribuer à la tenue des contrats opérationnels au-delà de 2020 (traitement d’obsolescences, améliorations fonctionnelles…). Opérations d’évolutions des Mirage 2000-5F ou 2000D en service, avec notamment l’intégration de la liaison 16 et de moyens de communication radio protégés, l’intégration de la capacité de tir du missile SCALP EG et de la munition de précision tout temps Enhanced Paveway. AVSIMAR : l’opération comprend plusieurs phases :
 
-- phase 1 : la transformation en cours de réalisation de 4 « Falcon 50 » en avions de surveillance maritime
-
-(SURMAR) ;
+- phase 1 : la transformation en cours de réalisation de 4 « Falcon 50 » en avions de surveillance maritime (SURMAR) ;
 
 - phases ultérieures : acquisition d’une capacité de surveillance et d’intervention maritime en cohérence avec le besoin de l’action de l’Etat en mer à l’horizon 2015.
 
@@ -23244,11 +23200,7 @@ Les crédits de paiements sont supérieurs aux autorisations d’engagement en r
 
 - Fonctionnement courant : Cette dotation couvre les activités suivantes :
 
-- les déplacements de personnel réalisés dans le cadre de leur activité au profit des programmes d’armement
-
-(15,1 M€), - les dépenses de produits pétroliers non opérationnels (carburant pour les essais essentiellement, énergie : 3,5 M€), - les locations de véhicules (0,9 M€), - le transport de matériels (essentiellement pour les essais : 0,4 M€), - la compensatrice SNCF (1,2 M€), - les autres dépenses de fonctionnement courant dont la participation de la DGA aux frais de fonctionnement de
-
-l’OCCAr (2,3 M€).
+- les déplacements de personnel réalisés dans le cadre de leur activité au profit des programmes d’armement (15,1 M€), - les dépenses de produits pétroliers non opérationnels (carburant pour les essais essentiellement, énergie : 3,5 M€), - les locations de véhicules (0,9 M€), - le transport de matériels (essentiellement pour les essais : 0,4 M€), - la compensatrice SNCF (1,2 M€), - les autres dépenses de fonctionnement courant dont la participation de la DGA aux frais de fonctionnement de l’OCCAr (2,3 M€).
 
 - Formation et instruction : Cette opération budgétaire est axée sur les formations essentiellement techniques, destinées à maintenir le niveau de qualification nécessaire des personnels de la DGA. Elle n’inclut pas les dépenses de formation liées aux restructurations et aux reconversions (imputées sur le programme 212).
 
@@ -23815,9 +23767,7 @@ Chacune des six sous actions qui la compose s’analyse comme suit :
 
 - des dépenses de fonctionnement et d'investissement propres de la DGA, hors investissements techniques et essais (cf. sous action suivante), ventilées sur toutes les actions utilisant des moyens de la DGA, qu'elles relèvent du programme 146 « Équipement des forces » ou du programme 144 « Environnement et prospective de la politique de défense », au prorata du montant de leurs crédits respectifs ;
 
-- du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l’État
-
-(FSPOEIE), montant réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers ;
+- du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l’État (FSPOEIE), montant réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers ;
 
 <!-- p. 608 -->
 <!-- entete-page: 608 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLF 2012 -->

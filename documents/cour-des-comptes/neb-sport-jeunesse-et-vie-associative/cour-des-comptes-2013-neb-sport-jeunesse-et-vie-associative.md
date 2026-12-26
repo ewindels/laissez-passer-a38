@@ -177,9 +177,8 @@ Le montant des crédits consommés s’élève à 499,18 M€ en crédits de pai
 
 En effet, si la LFI 2013 a respecté précisément le plafond de la LPFP avec un montant de 469,81 M€ en CP, elle a cependant été amendée par plusieurs mouvements budgétaires en cours d’exercice pour + 35,3 M€ en AE et + 34,9 M€ en CP, dont :
 
-➢ 22,4 M€ en AE et 16,9 M€ en CP au titre des reports de crédits, constitués principalement de 15 M€ en AE=CP reportés sur le programme 163 au titre du service civique et de 7,3 M€ de reports d’autorisations d'engagement affectées non engagées (AENE) sur le programme 219 ; ➢ 22,6 M€ en AE et 20,35 M€ en CP au titres des mouvements
-
-externes, constitués principalement par le fonds de concours de
+- 22,4 M€ en AE et 16,9 M€ en CP au titre des reports de crédits, constitués principalement de 15 M€ en AE=CP reportés sur le programme 163 au titre du service civique et de 7,3 M€ de reports d’autorisations d'engagement affectées non engagées (AENE) sur le programme 219 ;
+- 22,6 M€ en AE et 20,35 M€ en CP au titres des mouvements externes, constitués principalement par le fonds de concours de
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->

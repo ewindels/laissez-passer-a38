@@ -2035,10 +2035,10 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 | › |  |  |  | La DGGN précise que, si les dépenses restaient en 2023 « non côtés » pour les forces de sécurité intérieure, les travaux de cotations menés conjointement par la Direction du |  |  |  |  |
 | › |  |  |  | Budget et par le groupe de travail interministériel du budget vert se sont poursuivis avec une méthodologie affinée pour le PLF 2024. Ainsi, dès le |  |  |  |  |
 | › |  |  |  | PLF 2024, la direction du budget met en œuvre la méthodologie suivante : |  |  |  |  |
-| › |  |  |  | • les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |  |
+| › |  |  |  | les dépenses du propriétaire sont cotées à 20% défavorablement |  |  |  |  |
 | › |  |  |  | (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |  |  |
-| › |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |  |
-| › |  |  |  | • les dépenses liées au carburant sont cotées défavorablement |  |  |  |  |
+| › |  |  |  | les dépenses liées au numérique sont actuellement non cotées ; |  |  |  |  |
+| › |  |  |  | les dépenses liées au carburant sont cotées défavorablement |  |  |  |  |
 | › |  |  |  | (part carburant/total titre 3 de la brique fonctionnement moyens mobiles) |  |  |  |  |
 | › |  |  |  | En réponse aux questionnements posés par le P 152 à la direction du budget, la gendarmerie est dans l’attente de la méthodologie pour la prise en compte des dépenses favorables relevant de l’immobilier (travaux de rénovation énergétique, isolation) mais aussi celles relevant du verdissement du parc automobile. |  |  |  |  |
 | 3 |  | (FIPHFP, DGPN, DB) : Modifier |  | Le responsable du programme est | Le compte rendu de gestion n°1, datant de mai 2023, signale la prise |  |  | Même si la police |

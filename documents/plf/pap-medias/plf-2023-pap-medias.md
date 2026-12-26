@@ -387,7 +387,7 @@ Un protocole d’accord entre l’État, la presse, La Poste et l’Autorité de
 
 - la régulation, en lien avec l’Arcep, de l’activité de portage de presse qui passera, dans un premier temps, par la signature d’un protocole avec les réseaux de portage et un conventionnement qui conditionnera les aides reçues ;
 
-##### • la création d’un Observatoire de la qualité de la distribution de la presse abonnée, couvrant à la fois le postage et le portage, réunissant les représentants de la presse et de La Poste.
+- la création d’un Observatoire de la qualité de la distribution de la presse abonnée, couvrant à la fois le postage et le portage, réunissant les représentants de la presse et de La Poste.
 
 Cette réforme majeure du transport de la presse, qui couvre la période 2022-2026, dont l’entrée en vigueur était initialement prévue au 1er janvier 2022, doit être mise en œuvre à la fin de l’année 2022, sous réserve de l’accord de la Commission européenne à qui elle a été notifiée.
 
@@ -1045,7 +1045,7 @@ Les « aides à la modernisation » regroupent les dispositifs destinés à fa
 
 ##### *SOUS-ACTION 01 : AIDES À LA DIFFUSION (119 M€)
 
-##### • Sous-action n° 1-1 : Aide à la distribution de la presse (35,1 M€ + 72,2 M€)
+- Sous-action n° 1-1 : Aide à la distribution de la presse (35,1 M€ + 72,2 M€)
 
 Saisi d’une mission sur la réforme du transport postal de la presse, Emmanuel Giannesini, conseiller maître à la Cour des comptes, a proposé dans ses conclusions, remises au Gouvernement en avril 2020, une réforme globale du transport de la presse visant à la réduction des volumes de presse postés en J+1 au profit du portage, à la stabilisation des tarifs, ainsi qu’à la création d’une nouvelle aide à l’exemplaire à double barème. Un protocole d’accord entre l’État, la presse, la Poste et l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) a été signé le 14 février 2022. En attente de l’accord des autorités européennes, cette réforme devrait entrer en vigueur fin 2022 – début 2023.
 
@@ -1095,7 +1095,7 @@ Le coût de l’aide en 2023 est estimé à 35,1 M€ au titre des exemplaires 
 
 S’agissant des réseaux de portage, l’aide actuelle est remplacée, sous réserve de l’accord de la Commission européenne, par une aide temporaire dont l’assiette est identique à celle de l’aide à l’exemplaire porté à laquelle est appliqué un barème spécifique pour les réseaux de portage ayant conclu une convention avec la direction générale des médias et des industries culturelles. Cette aide vise à permettre aux réseaux d’investir afin de pouvoir s’ouvrir aux titres tiers. En 2023, le montant de l’aide (liquidée sur la base des données de portage 2022) est estimé à 2,4 M€.
 
-##### • Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (11,7 M€)
+- Sous-action n° 1-2 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (11,7 M€)
 
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs-colporteurs (VCP) et porteurs de presse. La mesure conduit à compenser à la Sécurité sociale l’exonération de charges patronales sur les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail dissimulé » et d’accompagner l’aide au portage.
 
@@ -1118,7 +1118,7 @@ L’exonération de cotisations patronales représente pour 2023 un taux de 20,9
 
 ##### SOUS-ACTION 02 : AIDES AU PLURALISME (23,2 M€)
 
-##### • Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (14,36 M€)
+- Sous-action n° 2-1 : Aide aux publications nationales d’information politique et générale à faibles ressources publicitaires (14,36 M€)
 
 L’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires vise à soutenir, d’une part, les titres qui bénéficient structurellement de recettes publicitaires faibles compte tenu de leur positionnement éditorial et, d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières.
 
@@ -1178,7 +1178,7 @@ Le montant de crédits alloués en totalité en 2023 aux deux sections relatif a
 | TOTAL | 52 | 4 000 000 € | 76 923,00 € |
 <!-- /tableau -->
 
-##### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,40 M€)
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces (QFRPA) a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés.
 
@@ -1205,7 +1205,7 @@ Le nombre de titres bénéficiaires s’est établi à 12 en 2021. Le montant mo
 | TOTAL | 12 | 1 400 000 € | 116 667,00 € |
 <!-- /tableau -->
 
-##### • Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
+- Sous-action n° 2-3 : Aide au pluralisme de la presse périodique régionale et locale (1,47 M€)
 
 L’aide au pluralisme de la presse périodique régionale et locale (PPR) est destinée à conforter les titres de la presse d’information politique et générale (IPG) dont le maintien est utile au pluralisme d’expression et à la cohésion du tissu économique et social.
 
@@ -1237,7 +1237,7 @@ Pour les deux premières sections, le nombre de bénéficiaires a augmenté et p
 <!-- p. 44 -->
 <!-- entete-page: 44 Presse et médias Programme n° 180 Justification au premier euro PLF 2023 -->
 
-##### • Sous-action n° 2-4 : Aide au pluralisme des titres ultramarins (2 M€)
+- Sous-action n° 2-4 : Aide au pluralisme des titres ultramarins (2 M€)
 
 L’aide au pluralisme des titres ultramarins est un nouveau dispositif créé en LFI  2021 et régi par le décret 2021-1067 du 10 août 2021. Elle est reconduite pour 2023, avec une dotation annuelle de 2 M€. Elle permet de répondre à la situation particulière de la presse ultramarine et concerne les entreprises de presse écrite imprimée ou bi-médias des collectivités visées par l’article 73 de la Constitution, de Saint-Martin, de Nouvelle-Calédonie et de la Polynésie française. Elle vise exclusivement les publications papier et bi-médias payantes d’information politique et générale (IPG) de toute périodicité.
 
@@ -1261,7 +1261,7 @@ Les montants attribués sont encadrés par un double plafonnement : d’une par
 *Suite à la liquidation judiciaire de la Société d’information et de communication (S.I.C), société éditrice de La Dépêche de Tahiti, la subvention prévue pour cette publication (113 954 €) n’a pas été versée.
 <!-- /tableau -->
 
-##### • Sous-action n° 2-5 : Aide aux services de presse en ligne (4 M€)
+- Sous-action n° 2-5 : Aide aux services de presse en ligne (4 M€)
 
 L’aide aux services de presse en ligne est un dispositif créé en LFI 2021 et régit par décret n° 2021-1666 du 15 décembre 2021. Elle a été notifiée à la Commission européenne qui l’a autorisé par sa décision du 19 mai 2022. Elle est reconduite en 2023, avec une dotation annuelle de 4 M€.
 
@@ -1276,11 +1276,11 @@ L’autorisation tardive de la Commission européenne n’a pas permis de verser
 
 ##### SOUS-ACTION 03 : AIDES À LA MODERNISATION (55,32 M€ AE – 54,28 M€ CP)
 
-##### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, prévue par l’article 135 de la loi de finances rectificative pour 2004, n’est plus dotée de crédits en 2023 du fait de l’extinction du dispositif. L’aide était dotée de 0,15 M€ en 2022.
 
-##### • Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (27,85 M€)
+- Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse (27,85 M€)
 
 L’aide à la distribution de la presse a été réformée et divisée en deux sections par le décret n°  2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1292,7 +1292,7 @@ Dans le cadre du protocole de conciliation homologué par le Tribunal de commerc
 
 La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,85 M€ en 2023 comme en 2022, correspond à l’aide à la distribution de la presse française à l’étranger. Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (Afrique sub-saharienne, Europe hors UE et Maghreb) et ne concerne désormais que la seule presse d’information politique et générale.
 
-##### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
 
 Instituée par l’article 134 de la loi de finances rectificative pour 2004, l’aide à la modernisation des diffuseurs de presse est une subvention directe, accordée sous certaines conditions aux diffuseurs qui souhaitent informatiser ou moderniser le mobilier de leur point de vente. Ce dispositif a pour objet d’accompagner le réseau des diffuseurs de presse, dont la situation reste préoccupante, dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Les conditions d’accès à l’aide ont été assouplies en 2015. La dotation prévue pour ce dispositif inscrite au PLF 2023 s’élève à 6 M€, en reconduction par rapport à l’année précédente (environ 1 800 subventions sont accordées avec une aide moyenne de 2 700 € par projet).
 
@@ -1301,7 +1301,7 @@ Instituée par l’article 134 de la loi de finances rectificative pour 2004, l�
 
 Le doublement de l’aide aux diffuseurs prévu dans le cadre du plan de relance (avec 6 M€ inscrits au programme 363 « Compétitivité » en complément des 6 M€ inscrits au programme 180) a permis de rehausser en 2021 et 2022 les taux et plafonds de l’aide à la modernisation. En outre, les dépenses éligibles à l’aide ont été élargies afin d’accroître les efforts de modernisation engagés par le réseau de marchands de presse.
 
-##### • Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (16,5 M€ en AE et 15,4 M€ en CP)
+- Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (16,5 M€ en AE et 15,4 M€ en CP)
 
 Créé par le décret n° 2012-484 du 13 avril 2012, le fonds stratégique pour le développement de la presse (FSDP) a notamment été modernisé par le décret n° 2020-1552 du 9 décembre 2020.
 
@@ -1315,7 +1315,7 @@ L’ensemble des dossiers d’aide antérieurs issus soit de l’ancien fonds d�
 
 Il est à noter que, pour la première fois, les montants prévus pour le FSDP sont présentés en AE différents de CP. En effet, a été réalisé un important travail de prévision d’échelonnement des paiements sur les engagements réalisés et à venir, permettant la construction d’une trajectoire des crédits de paiements plus fidèle aux projections de décaissement. Le montant prévu en autorisations d’engagements est reconduit par rapport aux années précédentes.
 
-##### • Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€)
+- Sous-action n° 3-5 : Fonds de soutien à l’émergence et à l’innovation dans la presse (5 M€)
 
 Le décret n° 2012-484 du 13 avril 2012 a été modifié par le décret n° 2016-1161 du 26 août 2016 qui crée un fonds de soutien à l’émergence et à l’innovation dans la presse, doté d’une enveloppe de 5 M€ en AE et en CP en 2023 comme les années précédentes.
 

@@ -1095,19 +1095,19 @@ Cette action a pour finalité, à travers diverses formes d’interventions en f
 
 Sont regroupées ici les interventions visant à :
 
-· favoriser tant au niveau national qu'international la promotion et la valorisation des productions ;
+- favoriser tant au niveau national qu'international la promotion et la valorisation des productions ;
 
-· développer une politique de qualité, notamment par diverses garanties officielles (labels, appellations d’origine contrôlée, agriculture biologique, indications géographiques protégées,…etc.) et par le maintien du troupeau de vaches allaitantes.
+- développer une politique de qualité, notamment par diverses garanties officielles (labels, appellations d’origine contrôlée, agriculture biologique, indications géographiques protégées,…etc.) et par le maintien du troupeau de vaches allaitantes.
 
 #### 2. L’organisation et la modernisation des filières
 
 Sont regroupées ici les interventions visant à :
 
-· améliorer la connaissance des marchés (études sectorielles, panels, évaluation des mesures) ;
+- améliorer la connaissance des marchés (études sectorielles, panels, évaluation des mesures) ;
 
-· favoriser l’organisation économique des producteurs et des filières (soutiens spécifiques aux investissements et à la structure financière des producteurs, appui technique aux organisations de producteurs, soutien aux organisations professionnelles), parfois en complément du programme communautaire POSEI (programme d’options spécifiques à l’éloignement et à l’insularité) ;
+- favoriser l’organisation économique des producteurs et des filières (soutiens spécifiques aux investissements et à la structure financière des producteurs, appui technique aux organisations de producteurs, soutien aux organisations professionnelles), parfois en complément du programme communautaire POSEI (programme d’options spécifiques à l’éloignement et à l’insularité) ;
 
-· renforcer l’expérimentation et la recherche-développement, afin notamment d’améliorer l’adéquation des produits à la demande et de réduire les coûts de production, tout en développant les pratiques respectueuses de l’environnement. Ces interventions sont principalement mises en œuvre par l’Agence de services et de paiement (ASP), par l’établissement national des produits de l’agriculture et de la mer (FranceAgriMer) ou, dans les départements d’outre-mer, par l’Office de développement économique agricole des départements d’outre-mer (ODEADOM).
+- renforcer l’expérimentation et la recherche-développement, afin notamment d’améliorer l’adéquation des produits à la demande et de réduire les coûts de production, tout en développant les pratiques respectueuses de l’environnement. Ces interventions sont principalement mises en œuvre par l’Agence de services et de paiement (ASP), par l’établissement national des produits de l’agriculture et de la mer (FranceAgriMer) ou, dans les départements d’outre-mer, par l’Office de développement économique agricole des départements d’outre-mer (ODEADOM).
 
 #### 3. L’aide aux entreprises de transformation et commercialisation des produits
 

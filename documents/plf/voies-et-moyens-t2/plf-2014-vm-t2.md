@@ -89,15 +89,13 @@ La partie « Chiffres-clés » de la présente annexe permet d’obtenir une vis
 
 - le montant total des dépenses fiscales, qui détaille l’objectif de dépenses fiscales, également présenté en exposé des motifs de l’article 1er du projet de loi de finances. A titre informatif, une répartition du coût et du nombre de dépenses fiscales par mission et par impôt est aussi présentée ;
 
-#### – le bilan des nouvelles mesures législatives depuis le précédent projet de loi de finances (PLF) ou
-
-proposées dans le présent PLF impactant le coût des dépenses fiscales ;
+- le bilan des nouvelles mesures législatives depuis le précédent projet de loi de finances (PLF) ou proposées dans le présent PLF impactant le coût des dépenses fiscales ;
 
 - les dépenses fiscales les plus coûteuses pour les finances publiques, qui représentent à elles seules plus de la moitié du coût total des dépenses fiscales.
 
 La partie « Évolution depuis le précédent PLF » permet de détailler :
 
-#### – les créations/suppressions de dépenses fiscales ;
+- les créations/suppressions de dépenses fiscales ;
 
 - les classements/déclassements de dépenses fiscales : les comparaisons du coût ou du nombre total de dépenses fiscales portant sur plusieurs années doivent en effet prendre en compte ces « variations de périmètre ». Dans cette optique, l’annexe de ce document détaille et estime le coût de l’ensemble des dépenses fiscales déclassées.
 

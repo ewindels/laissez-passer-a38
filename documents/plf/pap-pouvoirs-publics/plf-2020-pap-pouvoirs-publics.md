@@ -960,7 +960,7 @@ Tableau n°9 : dépenses liées au mandat parlementaire
 | Total | 138,9 | 152,3 | 154,7 |
 <!-- /tableau -->
 
-● Les indemnités des sénateurs
+- Les indemnités des sénateurs
 
 Ce poste des indemnités demeure parfaitement stable dans ses composantes principales du fait de la stabilité du point d’indice. Il augmente de 0,16 % en raison de la prévision relative aux allocations de retour à l’emploi au profit de sénateurs non réélus en 2020. La dépense afférente à cette indemnité dégressive atteint cycliquement son point le plus haut l’année pleine suivant le renouvellement : pour l’exercice 2020, impactée au dernier trimestre, elle est fixée à 235 K€ contre 179 K€ en 2019.
 
@@ -974,11 +974,11 @@ L’ordonnance portant loi organique n° 58-1210 du 13 décembre 1958 relative 
 
 - l’indemnité de fonction, égale à 25 % des deux précédentes.
 
-● Les charges de sécurité sociale, de prévoyance, de pensions et les accessoires de pensions pour les Sénateurs
+- Les charges de sécurité sociale, de prévoyance, de pensions et les accessoires de pensions pour les Sénateurs
 
 Ce poste progresse de 0,70 %, dans un contexte de stabilité de l’indemnité parlementaire, l’évolution de la dépense étant liée aux charges relatives aux mouvements affectant le nombre d’anciens sénateurs pensionnés.
 
-● Les aides à l’exercice du mandat parlementaire
+- Les aides à l’exercice du mandat parlementaire
 
 Ce poste est en hausse de 2,08 % par rapport au budget réparti 2019. Les principales dépenses sont la dotation versée à l’association de gestion des assistants de sénateurs (AGAS), les avances pour frais de mandat (AFM) des sénateurs qui couvrent les frais en relation directe avec l’exercice du mandat et la subvention aux groupes politiques, qui représentent respectivement 62 % , 23 % et 9,6 % de l’ensemble.
 
@@ -1001,17 +1001,17 @@ La subvention aux groupes politiques du Sénat est stable, dans l’impossibilit
 
 ### DÉPENSES DE PERSONNEL
 
-● Rémunérations
+- Rémunérations
 
 Les effectifs de personnels rémunérés par le Sénat  s’établiront à 1.088 fin 2020 dont 990 emplois budgétaires et 98 contractuels (64 CDI et 34 CDD), contre 1.090 prévus à fin 2019.
 
 Le total des dépenses de rémunération atteint 99,45 M€ contre 99,1 M€ dans le budget réparti 2019 (+ 0,32 %). Elles se répartissent entre 91 617 600 € (- 0,11 %) pour les fonctionnaires titulaires et stagiaires et 7 829 800 € (+ 3,63 %) pour les contractuels. L’effet du renouvellement des effectifs de fonctionnaires prolonge la tendance à la baisse globale de la masse indiciaire10. Cependant, sa diminution est limitée à  - 0,16 % dans le budget 2020 (-1,99 % en 2019). La construction du budget à l’horizon 2020 n’intègre aucune évolution de la valeur du point d’indice de la fonction publique.
 
-● Charges de sécurité sociale et de prévoyance
+- Charges de sécurité sociale et de prévoyance
 
 L’évolution des charges sociales des fonctionnaires est corrélée à l’évolution des traitements et du nombre de pensionnés (+ 0,91 %). Les charges sociales concernant les contractuels sont en hausse de 2,64 %.
 
-● Les autres charges de fonctionnement
+- Les autres charges de fonctionnement
 
 Elles sont groupées pour leur plus grande partie sous deux rubriques « travaux et services extérieurs » (compte 61) et « autres travaux et services extérieurs » (compte 62), qui regroupent des dépenses hétérogènes. Ainsi, le compte 61 comprend d’une part les dépenses principalement consacrées à l’immobilier (locations, services, charges locatives et de copropriété) et, d’autre part, des dépenses de « sous-traitance générale » utilisées notamment pour les prestations de services audiovisuels de captation et de retransmission des travaux parlementaires.
 
@@ -1023,7 +1023,7 @@ Cette évolution résulte de diverses tendances des deux postes suivants :
 
 - Le compte 625 (déplacements, missions et réceptions, 28,4 % du total), qui regroupe à la fois les frais de transport des sénateurs entre Paris et leur circonscription, les déplacements, l’accueil de délégations étrangères, le remboursement de frais des personnes auditionnées et certains frais de transport des personnels, est arrêté à 9 202 564 €, en progression de 1,23 % par rapport au budget réparti pour 2019. Une forte augmentation avait été budgétée en 2019 par rapport à l’exécution 2018.
 
-● Les achats
+- Les achats
 
 Le budget des achats pour 2020 (compte 60) est en faible hausse de 0,48 % à 4,72 M€. Ces variations sont imputables principalement au coût des fluides, des fournitures, des carburants, de l’entretien des véhicules et des dépenses d’impression liées à la séance.
 
@@ -1401,11 +1401,11 @@ Le contrat de bail prévoit la possibilité de dénoncer la location à tout mom
 
 Ce délai de six mois permettra, le cas échéant, de procéder à toutes les formalités d’ordre technique afférentes à cette suppression :
 
-● Transfert des dossiers à la juridiction créée.
+- Transfert des dossiers à la juridiction créée.
 
-● Remise du mobilier hors propriété de la Cour au Mobilier National et au Fond National d’Art Contemporain.
+- Remise du mobilier hors propriété de la Cour au Mobilier National et au Fond National d’Art Contemporain.
 
-● Résiliation des contrats :
+- Résiliation des contrats :
 
 - Contrats de maintenance technique et informatique.
 
@@ -1417,6 +1417,6 @@ Ce délai de six mois permettra, le cas échéant, de procéder à toutes les fo
 
 - Abonnements à la documentation – La Cour dispose d’un important fond documentaire
 
-● Remise aux services des domaines du mobilier, propriété de la Cour de justice de la République
+- Remise aux services des domaines du mobilier, propriété de la Cour de justice de la République
 
-● Remise aux services des domaines des véhicules propriété de la Cour de justice de la République.
+- Remise aux services des domaines des véhicules propriété de la Cour de justice de la République.

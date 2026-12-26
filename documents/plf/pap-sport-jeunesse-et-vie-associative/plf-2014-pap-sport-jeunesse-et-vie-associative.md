@@ -1040,9 +1040,9 @@ En 2012, le volume d’activité correspondant aux secteurs prioritaires est com
 
 - Les formations relatives à des secteurs en tension :
 
-• soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ;
+- soit parce qu’il n’existe pas, au niveau national, d’offre alternative suffisante portée par d’autres opérateurs de formation que les établissements du ministère pour des raisons réglementaires, techniques et économiques. Le critère d’appréciation retenu est que le nombre de stagiaires inscrits chaque année dans les établissements du ministère dépasse significativement le nombre de diplômes délivrés par an ;
 
-• soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
+- soit parce que le secteur correspond à une niche économiquement peu intéressante. Le critère retenu est que le nombre de stagiaires par an est inférieur à 20 et/ou que le nombre de diplômés par an est inférieur à 20.
 
 - Les autres activités prioritaires : nouveaux diplômes de niveau III et II (DE/DES JEPS) ; formations biqualifiantes, formations préparatoires à des diplômes délivrés par d’autres ministères ayant trait aux activités physiques et sportives (permis mer, secourisme, BNSSA…) ; formations préparatoires à la délivrance des diplômes fédéraux, formations non diplômantes telles que la préparations aux sélections et aux examens du champ jeunesse et sport et le recyclages ; préparations aux concours de la fonction publique ; stages inscrits aux plans national et régionaux de formation des personnels (PNF/PRF) ainsi que ceux à destination des cadres techniques ; formation initiale statutaire ; journées d'accueil et les regroupements des dirigeants, des cadres de direction, des cadres sportifs ou animateurs ainsi que l’accompagnement des candidats à la validation des acquis de l’expérience.
 
@@ -1311,9 +1311,7 @@ Le montant contractuel initial de 2,8 M€ pour les CPER 2007-2013 concerne deux
 
 Saumur. Cette subvention a été intégralement versée à l’établissement avant 2012 ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). Les opérations de restructuration du CREPS ont été longtemps retardées dans l’attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue finalement le 21 février 2013 et le fonds de concours a pu être rattaché au programme 219 pour un montant de 2,75 M€ (en AE).
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS ont été longtemps retardées dans l’attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue finalement le 21 février 2013 et le fonds de concours a pu être rattaché au programme 219 pour un montant de 2,75 M€ (en AE).
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 43 -->
@@ -1384,9 +1382,7 @@ Le solde des engagements non couverts par des paiements au 31/12/2013 provient p
 
 - le contrat de partenariat public-privé conclu en 2006 pour une période de 30 ans pour la rénovation de la partie nord de l’INSEP, pour lequel il reste à payer 50 M€ de loyer d’investissement ;
 
-- les opérations d’investissements sportifs pour la modernisation et la rénovation de la zone sud de l’INSEP
-
-(12,6 M€) ;
+- les opérations d’investissements sportifs pour la modernisation et la rénovation de la zone sud de l’INSEP (12,6 M€) ;
 
 - les opérations de modernisation des CREPS et des Écoles nationales (14,5 M€). Un certain nombre d’opérations ont démarré en 2013, d’où un accroissement sensible du solde des engagements non couverts par des paiements à fin 2013. Les gros programmes concernés sont : la rénovation et l’extension du gymnase du CREPS de Châtenay-Malabry, la rénovation des écuries de l’Institut français du cheval et de l’équitation (IFCE), l’isolation thermique de l’École nationale des sports de montagne (ENSM) à Chamonix (total engagé de 3,8 M€ sur la période 2010-2013/14), la rénovation intérieure de la tour d’hébergement, de la piscine et de la patinoire du site de Font-Romeu du CREPS de Languedoc-Roussillon (8,8 M€ sur 2011-2013), l’important chantier de rénovation du CREPS de Pointe-à-Pitre (hébergement, restauration, salle d’escrime, salle de formation, soit 8,8 M€ sur la période 2011-2013/14).
 

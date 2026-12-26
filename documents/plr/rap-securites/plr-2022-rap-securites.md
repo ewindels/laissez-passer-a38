@@ -2518,7 +2518,7 @@ ACTION SOCIALE - HORS TITRE 2
 
 Les moyens consacrés à l’action sociale sont répartis comme suit :
 
-##### – Dépenses au titre de la politique ministérielle en faveur du logement
+- Dépenses au titre de la politique ministérielle en faveur du logement
 
 En matière de politique du logement, les résultats obtenus reflètent des réalisations dynamiques des dispositifs : +15,64 % par rapport à 2021 pour les crédits dédiés aux réservations de logements et une stabilité des dépenses pour le prêt à taux zéro du ministère de l’intérieur.
 
@@ -2537,7 +2537,7 @@ En 2022, les dépenses exécutées en matière de logement s’élèvent à 28,5
 <!-- p. 66 -->
 <!-- entete-page: 66 Police nationale Programme n° 176 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
-##### – Dépenses au titre de la politique ministérielle en faveur de l’enfance
+- Dépenses au titre de la politique ministérielle en faveur de l’enfance
 
 La politique ministérielle en faveur de l’enfance, au bénéfice de l’ensemble des agents du ministère, vise à développer le nombre de places de crèche et des solutions de garde adaptées aux horaires atypiques (dispositif MAMHIQUE), dont le surcoût horaire est pris en charge par le ministère, au travers d’un réseau d’assistantes maternelles géré par le prestataire Mutualité Bretagne santé services, à contribuer sous forme d’aides préfinancées (CESU) à la garde des enfants et à financer la prestation de l’arbre de Noël des enfants des policiers.
 
@@ -2559,17 +2559,17 @@ Un montant de 464 213,20 € en AE et 396 958,50 € en CP correspondant aux
 
 Le montant du budget consacré à l’enfance en 2022 s’élève au total à 8,95 M€ en AE et 8,71 M€ en CP.
 
-##### – Autres dépenses d’action sociale
+##### Autres dépenses d’action sociale
 
 En 2022, 93 actions ont été dédiées à l’aide à l’insertion des personnes handicapées (AIPH) pour un montant de 128 023 € en AE et 127 980 € en CP. Ces actions ont concerné 83 agents.
 
 En 2022, le programme a procédé aux versements de sa contribution au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) à hauteur de 61,9 M€ en AE et en CP, dont 29,3 M€ au titre de 2021 dus en 2022 et 32,6 M€ de régularisation au titre de l’année 2019.
 
-##### – Subventions aux associations
+##### Subventions aux associations
 
 Par ailleurs, des subventions ont été allouées aux opérateurs sociaux (associations et fondation), œuvrant pour le compte du ministère, à hauteur de 2,53 M€. Les associations de la police nationale bénéficiaires sont FLAG ! et la fédération sportive de la police nationale, dans le cadre de conventions d’objectifs et de moyens signées avec le ministère de l’intérieur. Une subvention est également allouée à la fondation Jean Moulin pour l’emploi d’un moniteur de sport.
 
-##### – Programme de mobilisation contre le suicide (PMS)
+##### Programme de mobilisation contre le suicide (PMS)
 
 Sur le volet accompagnement des personnels de police, les dépenses du programme de mobilisation contre le suicide (PMS) de 1,47 M€ (+107 % par rapport à 2021) ont permis le financement d’actions de prévention, de formation et d’amélioration des conditions de travail, qui sont autant de ressources dans la lutte contre le suicide. Au titre du PMS, deux associations sont subventionnées dans le cadre de protocoles signés en 2021 avec Policiers Entraide Prévention Suicide PEPS/ SOS policiers en détresse et Alerte Police en Souffrance (APS) (20 000 € pour PEPS et 15 000 € pour APS).
 
@@ -2785,11 +2785,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 1 021 488 403 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6246,11 +6242,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 2 242 705 737 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6984,7 +6976,7 @@ Les données fournies pour 2022 sont des estimations, considérées comme des r�
 
 Pour mémoire, les résultats définitifs seront connus en mai 2023 à l’issue de la phase de consolidation de la base de données de l’ONISR.
 
-##### • sous-indicateur « Nombre annuel des tués en France métropolitaine »
+- sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2022 établis par l’ONISR font état de 3 260 personnes décédées sur les routes de France métropolitaine en 2022, soit 16 personnes de plus qu’en 2019 (année de référence avant pandémie). La mortalité routière est légèrement supérieure à celle de l’année 2019, avec une variation de 0,5 %. Par rapport à 2010, la mortalité routière est inférieure de -18,3 %, soit 732 vies épargnées en 2022 par rapport à 2010.
 
@@ -7006,7 +6998,7 @@ L’indicateur de mortalité rapportée à la population s’était établi en 2
 
 Les classes d’âges connaissant les plus fortes hausses sont les 35-44 ans, avec 39 personnes tuées de plus qu’en 2019, et les 65-74 ans avec 66 tués de plus. A l’inverse, les 25-34 ans connaissent un recul de la mortalité routière (56 tués de moins qu’en 2019) ainsi que les 75 ans et plus (40 tués de moins).
 
-##### • sous-indicateur « Nombre annuel des tués dans les départements d’outre-mer »
+- sous-indicateur « Nombre annuel des tués dans les départements d’outre-mer »
 
 D’après les résultats provisoires, 170 personnes sont décédées sur les routes des départements d’outre-mer, soit 8 de plus qu’en 2019 (+4,9 %). Les évolutions varient selon les classes d’âge, avec une légère baisse de la mortalité chez les moins de 14 ans et les 45-64 ans, compensée par une hausse chez les catégories actives de 25-44 ans, les adolescents de 14-17 ans et les seniors.
 
@@ -7439,11 +7431,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 11 101 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7596,15 +7584,15 @@ Ce programme intègre par ailleurs les travaux récurrents conduits annuellement
 
 Plusieurs études menées dans le cadre de l’appel à projets de 2022 ont également fait l’objet de subventions, imputées sur le programme 207 :
 
-· Le projet PRÉVAC visant visant à explorer, sur le territoire d’Auvergne-Rhône-Alpes, les usages en matière d’évaluation pluriprofessionnelle pour la reprise de la conduite après une lésion cérébrale acquise non évolutive : 89 278 € en AE et 66 959 € en CP ;
+- Le projet PRÉVAC visant visant à explorer, sur le territoire d’Auvergne-Rhône-Alpes, les usages en matière d’évaluation pluriprofessionnelle pour la reprise de la conduite après une lésion cérébrale acquise non évolutive : 89 278 € en AE et 66 959 € en CP ;
 
-· La convention TrottCare s’intéressant aux lésions induites par un accident de trottinette électrique selon l’infrastructure et à l’apport des casques de protection : 206 400 € en AE et 123 840 € en CP ;
+- La convention TrottCare s’intéressant aux lésions induites par un accident de trottinette électrique selon l’infrastructure et à l’apport des casques de protection : 206 400 € en AE et 123 840 € en CP ;
 
-· Le projet ESPOIR pour offrir une meilleure connaissance des interventions des services de sapeurs-pompiers  en cas d’accident routier : 216 315 € en AE et 129 789 € en CP ;
+- Le projet ESPOIR pour offrir une meilleure connaissance des interventions des services de sapeurs-pompiers en cas d’accident routier : 216 315 € en AE et 129 789 € en CP ;
 
-· Le projet EPICO complétant l’évaluation médicale de l’aptitude à la conduite pour les patients souffrant d’épilepsie par une évaluation objective sur simulateur de conduite : 181 046 € en AE et 108 628 € en CP ;
+- Le projet EPICO complétant l’évaluation médicale de l’aptitude à la conduite pour les patients souffrant d’épilepsie par une évaluation objective sur simulateur de conduite : 181 046 € en AE et 108 628 € en CP ;
 
-· Le projet DIALOGUE s’intéressant au rapport aux règles de circulation selon les groupes d’usagers auxquels un individu s’identifie : 187 974 € en AE et 131 582 € en CP.
+- Le projet DIALOGUE s’intéressant au rapport aux règles de circulation selon les groupes d’usagers auxquels un individu s’identifie : 187 974 € en AE et 131 582 € en CP.
 
 ##### 3. Études de recherche du réseau scientifique et technique : 275 000 € en AE et 360 000 € en CP
 
@@ -7873,7 +7861,7 @@ Après corrections et hors AENE, le montant des dépenses de fonctionnement rele
 
 ##### 1. Examen du permis de conduire : 10 972 233 € en AE et 11 139 794 € en CP
 
-##### – Organisation des examens du permis de conduire : 10 870 537 € en AE et 11 049 867 € en CP
+- Organisation des examens du permis de conduire : 10 870 537 € en AE et 11 049 867 € en CP
 
 Ces dépenses couvrent :
 
@@ -7892,15 +7880,15 @@ Ces dépenses couvrent :
 
 - l’acquisition d’équipements de protection individuelle (EPI) destinés aux délégués et inspecteurs au permis de conduire et à la sécurité routière (DPCSR et IPCSR) et le financement des frais de nettoyage afin de respecter le protocole sanitaire.
 
-##### – Organisation des examens professionnels : 16 426 € en AE et 7 649 € en CP
+- Organisation des examens professionnels : 16 426 € en AE et 7 649 € en CP
 
 Ces dépenses liées aux dernières épreuves des mentions du BEPECASER se sont déroulées fin 2020 . Ils couvrent les frais d’organisation des épreuves d’admission et d’admissibilité du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER), le principal poste étant les frais de déplacement des examinateurs. Les dépenses effectuées sur 2022 sont les restes à payer.
 
-##### – Organisation des commissions médicales : 85 270 € en AE et 82 278 € en CP
+- Organisation des commissions médicales : 85 270 € en AE et 82 278 € en CP
 
 Ces crédits permettent de financer les coûts de fonctionnement liés à l’organisation des visites médicales d’aptitude à la conduite des personnes handicapées dans le cadre des commissions médicales situées dans les préfectures  , ainsi que les honoraires des médecins de ville agréés pour contrôler l’aptitude à la conduite des personnes handicapées hors commission médicale.
 
-##### – Création et rénovation de centres d’examen du permis de conduire :280 614 € en AE et 242 919 € en CP
+- Création et rénovation de centres d’examen du permis de conduire :280 614 € en AE et 242 919 € en CP
 
 Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opérations sont budgétisés en titre  5 et aucun crédit en titre 3.
 
@@ -7910,7 +7898,7 @@ Les dépenses liées à la construction et à la rénovation de centres d’exam
 
 ##### 2. Formations 4 542 883 € en AE et 3 798 814 € en CP
 
-##### – Formation initiale des DPCSR et IPCSR : 2 327 420 € en AE et 1 982 610 € en CP
+- Formation initiale des DPCSR et IPCSR : 2 327 420 € en AE et 1 982 610 € en CP
 
 Il s’agit des dépenses relatives à la formation initiale post-concours des DPCSR et des IPCSR et à la formation initiale des examinateurs B assurées dans le cadre de conventions signées avec l’institut national de sécurité routière et de recherches (INSERR).
 
@@ -7918,7 +7906,7 @@ Le coût moyen de la formation initiale pour un DPCSR est de 35 081 € et pou
 
 Le coût moyen de la formation initiale pour un examinateur B est de 15 179 €.
 
-##### – Formation continue des personnels des services déconcentrés : 660 795 € en AE et 718 334 € en CP
+- Formation continue des personnels des services déconcentrés : 660 795 € en AE et 718 334 € en CP
 
 Sous maîtrise d’ouvrage de la DSR, l’INSERR a organisé des formations destinées aux DPCSR et IPCSR déjà en poste.
 
@@ -7951,7 +7939,7 @@ Après corrections et hors AENE, le montant des dépenses d’investissement con
 
 Lors de l’élaboration du PAP, l’ensemble des crédits destinés aux opérations de fonctionnement sont budgétisés en titre 3. Néanmoins, certains de ces crédits ont servi notamment à l’achat de véhicules, ce qui relève du titre 5.
 
-##### – Construction et rénovation des centres d’examen du permis de conduire : 2 586 391 € en AE et 743 290 € en CP
+- Construction et rénovation des centres d’examen du permis de conduire : 2 586 391 € en AE et 743 290 € en CP
 
 Est ici prise en compte l’intégralité des AE utilisables, à savoir les AE engagées (518 594 €) mais aussi les AE ayant fait l’objet d’une affectation à une tranche fonctionnelle sans être engagées (2 067 797 €).
 
@@ -8153,7 +8141,7 @@ Il convient notamment de signaler la réalisation de 15 opérations majeures né
 
 Toutefois, la problématique de l’insuffisante disponibilité des terrains de destruction reste une contrainte pour les destructions des munitions. Parallèlement à son activité opérationnelle, le groupement d’intervention du déminage a, au titre de l’année 2022, contribué à 5 missions de coopération internationale sous la forme d’actions de formation dispensées par 16 démineurs de la sécurité civile, réalisé une mission de coopération avec l’Ukraine et mené 2 236 heures de formation dédiées à la validation des niveaux de qualification de déminage des démineurs de la sécurité civile et au maintien des compétences.
 
-##### • Concernant les formations militaires de la sécurité civile (FORMISC), une activité opérationnelle intense a été relevée en 2022 dont notamment :
+- Concernant les formations militaires de la sécurité civile (FORMISC), une activité opérationnelle intense a été relevée en 2022 dont notamment :
 
 - une mobilisation totale des effectifs et des moyens opérationnels dans le cadre de la campagne des feux de forêts 2022 ;
 
@@ -9437,11 +9425,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 192 866 796 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -1156,7 +1156,7 @@ Au global, la DIE pilote :
 
 - le pôle de gestion domaniale de Corse et les services de mission domaniale implantés dans les départements d’Île-de-France et les régions d’outre-mer en charge des acquisitions de biens immobiliers, prises à bail, signature des avenants aux contrats de bail, renégociations et résiliations des baux, cessions des immeubles inutiles ou inadaptés aux besoins de l’État, et du contentieux domanial ;
 
-#### • les pôles d’évaluation domaniale (PED), implantés dans 59 DR/DDFiP, dont 28 à compétence pluri-départementale, qui assurent l’ensemble de la mission d’évaluation domaniale. Structures de gouvernance
+- les pôles d’évaluation domaniale (PED), implantés dans 59 DR/DDFiP, dont 28 à compétence pluri-départementale, qui assurent l’ensemble de la mission d’évaluation domaniale. Structures de gouvernance
 
 <!-- tableau id=p039-t414 pages=39 -->
 Le tableau ci-après récapitule la gouvernance au niveau central :
@@ -1511,7 +1511,7 @@ Afin d’évaluer l’état d’accessibilité général d’un bâtiment aux pe
 
 - l’existence de services spécifiques,
 
-#### • la présence de sanitaires adaptés. Pour les bâtiments recevant du public, l’état d’accessibilité est en amélioration continue :
+- la présence de sanitaires adaptés. Pour les bâtiments recevant du public, l’état d’accessibilité est en amélioration continue :
 
 - réglementaire et fonctionnel pour 6 337 bâtiments, soit 52 % (5 800 bâtiments et 51 % en 2023) ;
 
@@ -2699,7 +2699,7 @@ Ainsi, à travers son conseil d’administration de l’immobilier, le ministèr
 
 - la transition vers l’économie circulaire, gestion des déchets, prévention des risques technologiques ;
 
-#### • la préservation de la biodiversité, protection des espaces naturels, agricoles et sylvicoles. 2. Principaux projets immobiliers
+- la préservation de la biodiversité, protection des espaces naturels, agricoles et sylvicoles. 2. Principaux projets immobiliers
 
 #### Projets immobiliers d’administration centrale (programme 216)
 

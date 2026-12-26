@@ -239,7 +239,7 @@ La budgétisation des dépenses de la mission Médias, livre et industries cultu
 
 ###### En LFI 2020, 280,4 M€ (AE=CP) ont été ouverts sur le programme 180 – Presse et médias. Il s’agit de dépenses de fonctionnement et de dépenses d’intervention.
 
-###### • Les dépenses budgétaires du programme sont majoritairement prédéterminées par contrat ou par enveloppe limitative
+- Les dépenses budgétaires du programme sont majoritairement prédéterminées par contrat ou par enveloppe limitative
 
 ###### Les aides à la presse représentaient 110,09 M€ en LFI 2020.
 
@@ -254,7 +254,7 @@ Pour les dispositifs d’aide à l’investissement et/ou aux projets (le fonds 
 
 Les dépenses du fonds de soutien à l’expression radiophonique locale (FSER) sont des subventions versées automatiquement2. La tendance haussière est contenue par une enveloppe fermée. La subvention sélective sert de variable d’ajustement afin de respecter le montant des crédits votés en LFI. 32 M€ étaient inscrit en LFI 2020.
 
-• Les évolutions prévues dans le cadre de la LFI 2020 s’inscrivaient dans la continuité de programmes de soutien engagés au cours des exercices précédents.
+- Les évolutions prévues dans le cadre de la LFI 2020 s’inscrivaient dans la continuité de programmes de soutien engagés au cours des exercices précédents.
 
 Les « relations financières avec l’Agence France-Presse » représentent près de la moitié des crédits du programme 180 – Presse et médias. Elles sont encadrées de façon pluriannuelle par la convention d’abonnements de l’État au fil de l’Agence signée en 2015 (21,7 M€ reconduits tacitement jusqu’en 2023), ainsi que par la trajectoire de la dotation en compensation des missions d’intérêt général (MIG) fixée par le contrat d’objectifs et de moyens (2019-2023). Ce COM 2019-2023 tient compte du plan de transformation de l’Agence, auquel l’État a apporté un soutien exceptionnel en 2019 (11 M€) et 2020 (6 M€). La dotation de l’État a ainsi augmenté en 2019 (115,8 M€, soit +4,1 M€ par rapport à l’exécution 2018), et en 2020 (119,3 M€). Pour les dernières années du COM, il est prévu une stabilisation de la dotation au niveau 2021 (113,3 M€).
 

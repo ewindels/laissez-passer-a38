@@ -1928,20 +1928,20 @@ La promotion du multilatéralisme présente les autres contributions versées, n
 | PNUE | Programme des Nations unies pour l’environnement | 9 173 354 |
 | UNESCO | Organisation des Nations unies pour l’éducation, la science et la culture | 6 367 020 |
 | Autres contributions |  | 4 871 175 |
-| • Contributions en dollars aux organisations des Nations unies, en équivalent euros |  | 159 216 606 |
+| Contributions en dollars aux organisations des Nations unies, en équivalent euros |  | 159 216 606 |
 | OIT | Bureau international du travail | 15 711 230 |
 | OMS | Organisation mondiale de la santé | 12 904 095 |
 | OMC | Organisation mondiale du commerce | 8 238 429 |
 | Autres contributions |  | 9 997 430 |
-| • Contributions en autres devises aux organisations des Nations unies, en équivalent euros |  | 46 851 184 |
+| Contributions en autres devises aux organisations des Nations unies, en équivalent euros |  | 46 851 184 |
 | OCDE | Organisation de coopération et de développement économiques | 23 902 892 |
 | IMA | Institut du monde arabe | 12 354 000 |
 | CICR | Comité international de la Croix rouge | 7 500 000 |
 | CPS | Communauté du Pacifique | 2 400 000 |
 | Autres contributions, (B) Contributions en euros aux organisations hors Nations unies |  | 2 189 673 |
 | + |  | 48 346 565 |
-| • Contributions en dollars aux organisations hors Nations unies, en équivalent euros |  | 162 767 |
-| • Contributions en autres devises aux organisations hors Nations unies, en équivalent euros |  | 1 137 700 |
+| Contributions en dollars aux organisations hors Nations unies, en équivalent euros |  | 162 767 |
+| Contributions en autres devises aux organisations hors Nations unies, en équivalent euros |  | 1 137 700 |
 | Total contributions internationales pour la promotion du multilatéralisme |  | 292 205 623 |
 <!-- /tableau -->
 
@@ -4855,11 +4855,11 @@ Les crédits inscrits au PLF 2026 s’établissent à 44,58 M€ en CP. La hauss
 
 ##### Pôle Assemblée des Français de l’étranger (AFE) - Indemnités des conseillers et fonctionnement : 2 642 990 € (+98 k€)
 
-##### • Remboursement des frais de séjour et de déplacement des conseillers AFE : 408 k€ (+112 k€)
+- Remboursement des frais de séjour et de déplacement des conseillers AFE : 408 k€ (+112 k€)
 
 Les conseillers à l’AFE perçoivent un remboursement de leurs frais de séjour et déplacements lors de leur venue aux deux sessions annuelles de l’AFE. Ce remboursement est fixé par le décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Afin de prendre en compte la revalorisation du système indemnitaire des élus intervenue en 2024 et dans la perspective du renouvellement de l’Assemblée des Français de l’étranger, les crédits du PLF 2026 sont en augmentation de 112 k€.
 
-##### • Fonctionnement : 181 k€ (-50 k€)
+##### Fonctionnement : 181 k€ (-50 k€)
 
 Comme en 2025, le budget de fonctionnement de l’AFE intègre l’organisation de deux sessions annuelles à Paris pour les 90 conseillers à l’AFE (élus parmi les 442 conseillers des Français de l’étranger). Il couvre aussi l’hébergement du site internet de l’AFE et ses actualisations, ainsi que l’organisation des évènements ponctuels relatifs à la représentation politique des Français de l’étranger. Le budget de fonctionnement de l’AFE pour 2026 est réduit de 50 000 euros par rapport à 2025 en raison de la fin du financement exceptionnel accordé pour l’organisation des Assises de la protection sociale des Français de l’étranger (tenues de mars à octobre 2025). Hormis cette réduction, le budget de fonctionnement demeure stable par rapport à 2025.
 
@@ -4874,7 +4874,7 @@ Compte tenu de la revalorisation des taux des indemnités de mission et dans la 
 
 - Fonctionnement courant de la DFAE : 329 k€ k€ (+20 k€) Cette rubrique regroupe les frais de représentation et de mission dans le réseau des agents de la direction des Français à l’étranger et de l’administration consulaire (DFAE), tous services confondus, ainsi que les gratifications versées aux stagiaires accueillis dans les services de cette direction. Les crédits demandés sont en légère augmentation afin de compenser les hausses des titres de transport aérien. Les missions dans les postes sont essentielles à l’animation du réseau consulaire.
 
-##### • Achats de documents consulaires et acheminement des titres sécurisés : 849 k€ (+50 k€)
+- Achats de documents consulaires et acheminement des titres sécurisés : 849 k€ (+50 k€)
 
 ##### Achat de documents sécurisés : 610 k€ (+40 k€)
 
@@ -4893,13 +4893,13 @@ Conséquence de la croissance de la communauté française à l’étranger et d
 <!-- p. 139 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
-##### • Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 29 k€ (+9 k€)
+- Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 29 k€ (+9 k€)
 
 La lutte contre la fraude, qui touche l’ensemble des secteurs de l’activité consulaire, demeure l’une des priorités de la DFAE.
 
 Le ministère de l’Europe et des affaires étrangères a acquis dans ce domaine une expertise reconnue au niveau interministériel et les services consulaires français font preuve d’une vigilance constante dans la lutte contre ce phénomène. Afin de permettre aux postes diplomatiques et consulaires de poursuivre leur action, notamment grâce à la création de nouvelles cellules transversales de lutte contre la fraude (fraude à l’identité, perception indue de prestations sociales), les crédits sont renforcés à hauteur de 29 k€. Les crédits alloués seront utilisés pour l’achat ou le renouvellement des équipements de détection de la fraude documentaire, la vérification d’actes d’état civil étrangers, la rédaction d’études juridiques par les avocats conseils des postes et l’abonnement à des plateformes de vérification (comptes bancaires, registre des sociétés).
 
-##### • Adoption internationale (fonctionnement) : 53 k€ (=)
+##### Adoption internationale (fonctionnement) : 53 k€ (=)
 
 La Mission de l’Adoption internationale (MAI) est, depuis 1998, l’Autorité centrale française pour la mise en œuvre de la convention de La Haye du 29 mai 1993 sur la protection des enfants et la coopération en matière d’adoption internationale (CLH93).
 
@@ -4930,7 +4930,7 @@ En Algérie, au moins 523 cimetières ont été recensés, dont 209 regroupés d
 
 ##### Pôle Modernisation de l’administration consulaire : 16,2 M€ (+2,9 M€)
 
-##### • : Modernisation, développement et maintenance des outils de l’administration : 4,2 M€ (+1,3 M€)
+- : Modernisation, développement et maintenance des outils de l’administration : 4,2 M€ (+1,3 M€)
 
 Poursuivant les efforts de simplification et de dématérialisation des services publics pour les Français de l’étranger, le budget de 2026 sera essentiellement consacré aux projets à fort impact sur des activités critiques pour le ministère :
 
@@ -4980,7 +4980,7 @@ Les dernières élections législatives de 2024 ont confirmé le succès du vote
 
 - Autres projets informatiques : 9 k€ (-1 k€) Cette dotation permettra de financer diverses licences informatiques.
 
-##### • Service France consulaire (centre de contacts) : 5 M€ (-0,9 M€)
+- Service France consulaire (centre de contacts) : 5 M€ (-0,9 M€)
 
 Le centre d’appels Service France Consulaire (SFC) est l’un des quatre projets majeurs du chantier prioritaire « Améliorer la qualité du service rendu aux Français de l’étranger » dont la DFAE a la charge dans le cadre des Politiques prioritaires du Gouvernement. Ce centre décharge les services consulaires en offrant, sans délai, une réponse de 1er niveau en français aux questions générales des usagers, permettant aux consulats de se concentrer sur le traitement local des dossiers individuels, les urgences et la protection consulaire. Le succès du dispositif auprès des usagers (taux de satisfaction supérieur à 89 %) et des postes du réseau consulaire (moins de 5 % des demandes leur sont renvoyés pour traitement local) confirme l’intérêt de ce modèle de réponse centralisée, déjà mis en œuvre par plusieurs partenaires étrangers (Royaume-Uni, Pays-Bas, Hongrie, Suisse, République tchèque, Roumanie…). Le service est accessible aux personnes sourdes et malentendantes grâce à un abonnement au service de l’entreprise ACCEO. Après les déploiements intervenus au premier semestre 2025, le Service France Consulaire couvre désormais l’Europe entière, l’Afrique, le Maghreb, le Moyen-Orient et l’Asie, soit 146 pays au 31 août 2025.
 
@@ -5018,7 +5018,7 @@ DÉPENSES D’INTERVENTION
 | Total |  | 20 080 000 € |
 <!-- /tableau -->
 
-##### • Adoption internationale - subventions : 250 k€ (-58 k€)
+##### Adoption internationale - subventions : 250 k€ (-58 k€)
 
 Ces crédits ont vocation à soutenir les projets d’associations de personnes adoptées qui interviennent dans le domaine de la recherche des origines. En particulier, le projet Racine mis en œuvre par la branche française du Service social international (SSI-France) visant à accompagner les personnes adoptées dans la quête de leurs origines dans dix pays aux conditions réputées difficiles (Brésil, Bulgarie, Colombie, Haïti, Madagascar, Roumanie, Sri Lanka, Côte d’Ivoire, Guatemala, Pérou) a vocation à être maintenu et développé. Les crédits de subvention ont également pour objectif de soutenir et de professionnaliser les organismes autorisés pour l’adoption (OAA) dont la MAI assure la tutelle et le pilotage, ainsi que la Fédération française des OAA (FFOAA) et l’association Enfance et Famille d’adoption (EFA), qui effectuent des activités de formation au bénéfice des candidats à l’adoption et des personnels des OAA.
 
@@ -5045,7 +5045,7 @@ Ces crédits sont destinés à octroyer des aides sociales à nos compatriotes �
 
 Le niveau de ces aides est ajusté en fonction des évolutions du coût de la vie locale et du taux de change (les montants des allocations étant fixés en euros). Afin de continuer à protéger nos compatriotes en difficulté dans un contexte économique d’inflation persistante, l’enveloppe des aides sociales pour 2026 sera stabilisée au même niveau que la LFI 2025, soit à hauteur de 15,2 M€. Cela permettra de maintenir autant que possible le meilleur niveau d’accompagnement social des Français de l’étranger tout en contribuant à l’effort de réduction du déficit public.
 
-##### • Organismes locaux d’entraide et de solidarité (OLES) : 1,4 M€ (+200 k€)
+- Organismes locaux d’entraide et de solidarité (OLES) : 1,4 M€ (+200 k€)
 
 Les OLES, associations locales œuvrant au soutien des Français installés à l’étranger, sont des relais et partenaires essentiels de l’action de l’État en faveur de nos compatriotes les plus démunis à l’étranger. Le plus souvent dirigés par des bénévoles, les OLES jouent un rôle complémentaire par rapport à l’action de nos consulats en répondant à des situations qui, par leur urgence ou leur nature, ne peuvent trouver de solution dans le cadre des aides sociales directes.
 
@@ -5080,7 +5080,7 @@ Le rétro-transfert de la prise en charge des hospitalisations en Nouvelle-Calé
 
 Les CMS, au nombre de 10 en 2025 dont 7 soutenus financièrement par le programme 151 en 2025 seront dotés de 210 k€ en 2026. Cette dotation permettra le versement de subventions aux centres médico-sociaux situés à Pékin, en Afrique et dans l’océan Indien, dans des pays défavorisés sur le plan des structures sanitaires. La vocation de ces centres est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins de la vie quotidienne et/ou la préparation d’évacuations sanitaires dans des conditions satisfaisantes.
 
-##### • Soutien au tissu associatif des Français de l’étranger (STAFE) : 1,6 M€ (=)
+- Soutien au tissu associatif des Français de l’étranger (STAFE) : 1,6 M€ (=)
 
 <!-- p. 146 -->
 <!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
@@ -5109,7 +5109,7 @@ L’action 2 « Accès des élèves français au réseau de l’AEFE et à la la
 
 La baisse du nombre d’élèves boursiers, observée depuis 2022, s’est poursuivie, passant de 22 132 en 2023/2024 à 19 836 en 2024/2025, soit une diminution de 10 %. Dans ce contexte, les crédits alloués aux bourses scolaires en 2026 s’élèveront à 104,5 M€.
 
-##### • Aide à la scolarisation des élèves en situation de handicap : 2,5 M€ (+0,5 M€)
+- Aide à la scolarisation des élèves en situation de handicap : 2,5 M€ (+0,5 M€)
 
 L’enveloppe allouée aux élèves à besoins éducatifs particuliers permet de venir en aide aux élèves français inscrits dans un établissement de l’AEFE qui, du fait de leur handicap, ont besoin d’un ASESH (accompagnant à la scolarité d’un élève en situation de handicap) pour suivre leur scolarité dans de bonnes conditions. Lors de sa création en 2018, ce dispositif ne concernait que les élèves boursiers. Dans un souci de promotion de l’éducation inclusive, le dispositif a été étendu depuis le 1er septembre 2021 à tous les élèves scolarisés dans un établissement de l’AEFE, qu’ils soient boursiers ou non. Afin de répondre aux besoins croissants (notamment au regard de l’exécution des crédits dédiés à l’AESH en 2024), le montant de l’enveloppe est porté à 2,5 M€ en 2026.
 
@@ -5133,11 +5133,11 @@ L’enveloppe allouée aux élèves à besoins éducatifs particuliers permet de
 
 L’action 3 « Instruction des demandes de visas » porte les crédits de titre 2 destinés à la sous-direction de la politique des visas (SDPV) et aux agents chargés de l’instruction des demandes de visas dans le réseau consulaire. Depuis 2022, elle comprend aussi la gestion des « Frais de justice de contentieux pour refus de visa ».
 
-##### • Fonds de concours :
+- Fonds de concours :
 
 Il s’agit de la réception des subventions du fonds « Instrument de gestion frontières et visas » (IGFV) de l’Union européenne, sous forme de remboursements rétroactifs partiels des dépenses engagées sur le fonds de concours dans le cadre de la mise en œuvre de projets conventionnés. La fin de l’année 2025 marque l’achèvement des 3 projets (2022-2025) ayant fait au printemps 2023 l’objet d’une décision attributive de subvention par la direction générale des étrangers en France (DGEF) du ministère de l’Intérieur, autorité de gestion nationale des fonds européens. A la suite d’un nouvel appel à projets de la DGEF, le fonds IGFV interviendra ainsi en 2026 en co-financement (à 75 %, hors titre 2) dans le cadre d’actions de la lutte contre la fraude, de missions d’audit dans les services des visas et les centres externalisés de collecte des demandes ainsi que d’actions de formation d’agents employés dans les services des visas. Le montant total des dépenses hors titre 2 prévues dans ce cadre s’élève à 222 k€ dont 102 k€ pour les activités de la cellule fraude et 120 k€ pour le fonctionnement des services (audits et formation).
 
-##### • Frais de contentieux de refus de visa : 2,2 M€ (-1,6 M€)
+##### Frais de contentieux de refus de visa : 2,2 M€ (-1,6 M€)
 
 Depuis 2022, le programme 151 est chargé de la gestion des frais de justice induits par les contentieux suite à refus de visas. Il s’agit principalement des frais irrépétibles auxquels peut être condamné l’État en application de l’article L.761-1 du code de justice administrative. Il peut également s’agir de condamnations pour préjudices subis.
 

@@ -983,9 +983,7 @@ Pour 2021, afin de tenir compte de la création des SGC, il a été retenu la so
 
 - nombre d’ETPT annuels compris dans le plafond d’emplois (programme 354) du périmètre des réseaux de préfectures et sous-préfectures, hors emplois DATE, membres du corps préfectoral et chargés de mission SGAR qui sont gérés par l’administration centrale à ce jour. Sont pris en compte la métropole, les DROM et les COM.
 
-- nombre d'ETPT annuels de niveau départemental en DDI relevant du soutien d'un SGC-D en métropole et nombre d'ETPT annuels de niveau régional en DR relevant du soutien d'un SGC dans les DROM ou des services de l'État en Guyane
-
-b) - Les effectifs gérants (soutenants) :
+- nombre d'ETPT annuels de niveau départemental en DDI relevant du soutien d'un SGC-D en métropole et nombre d'ETPT annuels de niveau régional en DR relevant du soutien d'un SGC dans les DROM ou des services de l'État en Guyane b) - Les effectifs gérants (soutenants) :
 
 Pour 2019, sont retenus le nombre d’ETPT annuels réalisés des fonctions supports RH (gestion administrative, action sociale et formation) relevant du périmètre des réseaux de préfectures et sous-préfectures du programme 307. Pour 2021, sont retenus le nombre d’ETPT annuels positionnés sur des fonctions support de gestion des RH, d'action sociale et de formation (effectifs portés par le programme 354 à travers les SGC-D).
 
@@ -2306,11 +2304,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 410 789 033 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3143,7 +3137,7 @@ Conformément à la circulaire du Premier ministre du 23 juin 2015 relative au p
 
 - du rapport annuel d’activité : le rapport 2021 sera présenté au conseil d’administration de l’été.
 
-##### • de la lettre d’objectifs de la directrice.
+- de la lettre d’objectifs de la directrice.
 
 - du comité stratégique : le comité stratégique annuel fixe les priorités d’action de l’agence pour l’année.
 
@@ -3999,11 +3993,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 10 558 129 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6207,11 +6197,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 738 874 137 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

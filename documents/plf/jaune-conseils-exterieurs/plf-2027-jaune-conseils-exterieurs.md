@@ -1443,9 +1443,7 @@ Le ministère de la Culture s’est doté le 10 janvier 2023 d’une instruction
 
 L’instruction ministérielle précitée du 10 janvier 2023 organise, outre la définition du périmètre du dispositif d’encadrement du recours aux prestations intellectuelles par des consultants extérieurs :
 
-- Le contrôle amont du recours aux prestations intellectuelles mis en place
-
-o au niveau des directions et services, o au niveau ministériel via la réunion d’un Comité ministériel d’engagement (CME), o et au regard du cas particulier des besoins relevant du groupe de marchandises « Conseil en stratégie et organisation » et/ou des accords-cadres interministériels relevant de la DITP.
+- Le contrôle amont du recours aux prestations intellectuelles mis en place o au niveau des directions et services, o au niveau ministériel via la réunion d’un Comité ministériel d’engagement (CME), o et au regard du cas particulier des besoins relevant du groupe de marchandises « Conseil en stratégie et organisation » et/ou des accords-cadres interministériels relevant de la DITP.
 
 - Le contrôle aval des réceptions et des livrables, ainsi que l’évaluation par les bénéficiaires et les prestataires des prestations intellectuelles réalisées.
 

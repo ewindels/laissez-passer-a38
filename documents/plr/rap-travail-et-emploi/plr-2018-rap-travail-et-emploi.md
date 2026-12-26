@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1375,7 +1381,7 @@ DÉPENSES D’INTERVENTION
 
 Les crédits inscrits en LFI 2018 étaient de 2 607,02 M€ en autorisations d’engagement et en crédits de paiement. L’exécution s’établit à 2 467,05 M€ en autorisations d’engagement et 2 468,56 M€ en crédits de paiement. Ces crédits couvrent la participation de l’État :
 
-● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2 458,22 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2 458,22 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 2 358,34 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ;
 
@@ -1389,7 +1395,7 @@ Les crédits inscrits en LFI 2018 étaient de 2 607,02 M€ en autorisations d�
 
 - à l’indemnisation du différé d’indemnisation pour les intermittents du spectacle : si aucune dépense n’a été réalisée par l’État à ce titre en 2018, celui-ci a récupéré un trop-perçu pour un montant de -5 M€ en autorisations d’engagement et en crédits de paiement ;
 
-● au niveau de la sous-action 2 « coordination du service public de l’emploi »
+- au niveau de la sous-action 2 « coordination du service public de l’emploi »
 
 - au financement des maisons de l’emploi pour un montant de 8,82 M€ en autorisations d’engagement et de 10,34 M€ en crédits de paiement.
 
@@ -1584,7 +1590,8 @@ Les crédits inscrits en LFI pour 2018 s’élevaient à 105,81 M€ en autorisa
 
 Ces dépenses exécutées regroupent notamment :
 
-· les frais de gestion payés à l’Agence de services et de paiement (ASP) au titre de la gestion des mesures qui lui sont confiées, soit un montant de 54,14 M€ en autorisations d’engagement et en crédits de paiement ; · la subvention pour charges de service public versée à l’établissement public d’insertion de la Défense (EPIDe), pour un montant de 51,81 M€ en autorisations d’engagement et en crédits de paiement ;
+- les frais de gestion payés à l’Agence de services et de paiement (ASP) au titre de la gestion des mesures qui lui sont confiées, soit un montant de 54,14 M€ en autorisations d’engagement et en crédits de paiement ;
+- la subvention pour charges de service public versée à l’établissement public d’insertion de la Défense (EPIDe), pour un montant de 51,81 M€ en autorisations d’engagement et en crédits de paiement ;
 
 - des dépenses de fonctionnement liés à d’autres dispositifs du programme 102 (Missions locales/Animation du réseau des missions locales, Programmes régionaux d’insertion des travailleurs handicapés) pour 1,31 M€ en autorisations d’engagement et 1,65 M€ en crédits de paiement.
 
@@ -1603,7 +1610,8 @@ La LFI ne prévoyait pas de crédits en 2018 au titre de ces dépenses. La conso
 
 La LFI pour 2018 a prévu une subvention pour charges de service public (SCSP) à l’ASP d’un montant de 50,95 M€ en autorisations d’engagement et en crédits de paiement qui visait à couvrir le coût pour l’établissement, en personnel et en fonctionnement, attaché aux missions de gestion qui lui sont attribuées au titre de certains dispositifs de la politique de l’emploi et de la formation professionnelle (contrats aidés, insertion par l’activité économique, entreprises adaptées, aide TPE jeune apprenti notamment). La subvention versée sur l’exercice 2018 s’établit en exécution à 54,14 M€ en autorisations d’engagement et en crédits de paiement. Cette subvention se décompose de la manière suivante :
 
-·         le montant de la SCSP au titre de l’année 2018, soit 50,95 M€; ·         une enveloppe complémentaire contractualisée à hauteur de 3,19 M€ au titre des travaux nécessaires à la mise en œuvre au 1er janvier 2019 de la réforme des entreprises adaptées et de l’aide unique aux employeurs d’apprentis. Ces abondements ont permis de couvrir les premières dépenses de personnel, les coûts informatiques, ainsi que les frais de fonctionnement et d’assistance liés à la mise en œuvre de ces dispositifs et aux traitements des dossiers associés.
+- le montant de la SCSP au titre de l’année 2018, soit 50,95 M€;
+- une enveloppe complémentaire contractualisée à hauteur de 3,19 M€ au titre des travaux nécessaires à la mise en œuvre au 1er janvier 2019 de la réforme des entreprises adaptées et de l’aide unique aux employeurs d’apprentis. Ces abondements ont permis de couvrir les premières dépenses de personnel, les coûts informatiques, ainsi que les frais de fonctionnement et d’assistance liés à la mise en œuvre de ces dispositifs et aux traitements des dossiers associés.
 
 Cette subvention a ainsi permis d’assurer la gestion de dispositifs représentant un montant de crédits d'intervention de 3,84 Md€ en crédits de paiement en 2018.
 
@@ -1654,7 +1662,7 @@ Une fois pris en compte l’ensemble de ces effets, l’écart à la loi de fina
 
 Les crédits consommés couvrent la participation de l’État :
 
-● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de – 1 404,09 M€ en autorisation d’engagement et de 1 192,15 M€ en crédits de paiement - hors REJB, le montant total des autorisations d’engagement est de 632,51 M€ (soit 2 036,60 M€ de retraits d’engagements d’années antérieures)- dont :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de – 1 404,09 M€ en autorisation d’engagement et de 1 192,15 M€ en crédits de paiement - hors REJB, le montant total des autorisations d’engagement est de 632,51 M€ (soit 2 036,60 M€ de retraits d’engagements d’années antérieures)- dont :
 
 - les Parcours emploi-compétences (auparavant CUI-CAE) pour un montant de 615,28 M€ en autorisations d’engagement et de 727,09 M€ en crédits de paiement ;
 
@@ -1673,7 +1681,7 @@ Les crédits consommés couvrent la participation de l’État :
 
 - les emplois d’avenir pour un montant de 1 032,01 M€.
 
-● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » pour un montant de 1 789,95 M€ en autorisations d’engagement (1 790,21 M€ hors REJB soit 0,26 M€ de retraits d’engagement ) et de 1 782,28 M€ en crédits de paiement dont :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » pour un montant de 1 789,95 M€ en autorisations d’engagement (1 790,21 M€ hors REJB soit 0,26 M€ de retraits d’engagement ) et de 1 782,28 M€ en crédits de paiement dont :
 
 - les mesures en faveur de l’insertion par l’activité économique (IAE) pour un montant de 1 113,48 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1994,11 +2002,11 @@ La dotation en LFI 2018 était de 245,13 M€ en autorisations d’engagement et
 
 La justification de l’emploi des crédits se décline comme suit :
 
-### ● Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
+- Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
 
 Le réseau des missions locales (440 structures) et permanences d’accueil, d’information et d’orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du nouveau parcours contractualisé vers l’autonomie et l’emploi. La dotation prévue en LFI 2018 s’élevait à 206,13 M€ en autorisations d’engagement et crédits de paiement pour les crédits de fonctionnement des missions locales. Cette dotation comprenait les dépenses liées aux financements des associations régionales des missions locales (ARML). L’exécution 2018 a été de 203,73 M€ en autorisations d’engagement et 204,64, M€ en crédits de paiement. Cette consommation se répartit en 199,06 M€ en autorisations d’engagement et 199,37 M€ en crédits de paiement pour le fonctionnement, et 4,67 M€ en autorisations d’engagement et 5,27 M€ en crédits de paiement pour le réseau des ARML. Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA)
+- Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA)
 
 Le parcours d’accompagnement contractualisé vers l’autonomie et l’emploi a été créé par la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (modifications des articles L. 5131.3 à L.5131-8 du code du travail). Ce parcours constitue le cadre contractuel de l’accompagnement des jeunes par les missions locales. Il répond à l’enjeu de décloisonnement des dispositifs d’accompagnement des jeunes en proposant un socle unique et adaptable de l’action du service public de l’emploi vis-à-vis des jeunes. La Garantie jeunes constitue une modalité spécifique, la plus intensive, du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie.
 
@@ -2010,7 +2018,7 @@ Cette dépense comprend le coût :
 
 - de restes à payer au titre de parcours CIVIS, pour 0,01 M€ en autorisations d’engagement et crédits de paiement.
 
-### ● Actions de parrainage
+### Actions de parrainage
 
 Le parrainage vise à faciliter l’accès ou le maintien dans l'emploi de demandeurs d’emploi rencontrant des difficultés d’insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
@@ -2021,11 +2029,11 @@ La dépense s’élève à 4,63 M€ en autorisations d’engagement et 4,66 M�
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Fonds d’insertion professionnelle des jeunes
+### Fonds d’insertion professionnelle des jeunes
 
 Le fonds d’insertion était destiné à financer des actions complémentaires à l’accompagnement personnalisé et renforcé des jeunes confrontés à des obstacles multiples. En LFI 2018, il a été décidé, comme pour la LFI 2017, de ne plus financer ce dispositif. Il subsiste toutefois des restes à payer sur cette ligne. L’exécution des dépenses s’établit à 0,34 M€ en autorisations d’engagement et 0,39 M€ en crédits de paiement. Les aides directes constituent des transferts aux ménages, les aides indirectes des transferts aux autres collectivités.
 
-### ● Les écoles de la deuxième chance
+### Les écoles de la deuxième chance
 
 Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôme ni qualification du système scolaire, l’État a contribué, depuis 2009, au déploiement des E2C sur le territoire. Cette participation financière intervient dans le cadre d’un cofinancement avec les collectivités territoriales, en particulier les conseils régionaux, mais aussi avec le Fonds social européen (FSE), selon la nature du projet, et le Commissariat Général à l’égalité des territoires. Elle peut également être complémentaire de l’affectation partielle du produit de la taxe d’apprentissage. La participation de l’État imputée sur le programme 102 est au maximum d’un tiers du coût de fonctionnement de l’école, hors investissement et rémunération des élèves qui ont le statut de stagiaires de la formation professionnelle. La dotation inscrite en LFI pour 2018 était de 24 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses s’élèvent à 20,48 M€ en autorisations d’engagement et en crédits de paiement. Plus de 15 000 jeunes ont été accueillis dans l’un des 130 sites des Écoles de la 2 e chance en 2018 (6 écoles ouvertes en 2018), un effectif en légère augmentation (+ 2.4 %) par rapport à 2017 Par ailleurs, le plan d’investissement par les compétences (PIC) a financé via le programme 103 la modernisation des E2C pour un montant de 0,2 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits ont pour objectif la mise en place d’un nouveau système d’information et le développement d’une pédagogie innovante : l’approche par les compétences qui s’appuie sur l’apprentissage par l’activité, la mise en évidence des acquis développés tout au long du parcours, la valorisation des réalisations et des compétences démontrées.
 
@@ -2085,7 +2093,7 @@ DÉPENSES D’INTERVENTION
 <!-- p. 69 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
-### – La Garantie jeunes
+### La Garantie jeunes
 
 Le plan d‘investissement dans les compétences (PIC) vise notamment à permettre d’accompagner et de former 1 million de jeunes supplémentaires en cinq ans. Parmi les dispositifs financés se trouve la Garantie jeunes, qui a pour objet d’amener à l’autonomie les jeunes de 18 à 25 ans révolus en situation de grande précarité et qui ne sont ni étudiants, ni en emploi, ni en formation.
 
@@ -2779,12 +2787,14 @@ Dénominateur du nouveau sous indicateur :Nombre d’organismes dont le chiffre 
 
 Les priorités pour 2018 et 2019 ont été fixées par une instruction du 31 janvier 2018 de la DGEFP en matière de contrôle. Elles portent sur :
 
-·         la réalisation du plan de contrôle des opérations cofinancées par les fonds européens notamment le Fonds social européen et l’initiative européenne pour la jeunesse ; ·         le contrôle de la réalisation des actions de formation financées par les organismes paritaires collecteurs et ou gestionnaires de fonds de la formation (OPCA, OPACIF et FAF de non-salariés) en portant une attention particulière aux signalements des organismes paritaires et à l’emploi des fonds versés pour la formation des demandeurs d’emploi ; ·         le contrôle de la contribution supplémentaire à l’apprentissage. En 2017, la réforme du système de financement de la formation professionnelle introduite par la loi n° 2014-288 relative à la formation professionnelle, à l’emploi et à la démocratie sociale du 5 mars 2014 a conduit à modifier le dénominateur de l’indicateur. En effet, depuis le 1er janvier 2015, le système de financement de la participation des employeurs est modifié et les contributions des employeurs au développement de la formation professionnelle sont simplifiées. La suppression des contrôles des déclarations des employeurs a été progressive, puis est devenue totale au 1er janvier 2018. Cette situation nouvelle a donc imposé une redéfinition du dénominateur de l’indicateur. L’année 2018 est la première année prenant en compte le recentrage des activités de contrôle sur les dispensateurs de formation puisque les résultats des années antérieures reposaient pour moitié sur des contrôles sur pièces de la participation des employeurs. En pratique, les contrôles des dispensateurs de formation sont plus longs et plus complexes que les contrôles de participation des employeurs, le nombre total de contrôles visé avait donc été revu en fonction de ces paramètres. La prévision pour 2017 avait été ajustée, à 1,85 %, en fonction des modalités de mise en œuvre des contrôles sur le terrain. En effet, ces contrôles sur place mobilisent d’importants moyens humains compte tenu des procédures qui impliquent :
+- la réalisation du plan de contrôle des opérations cofinancées par les fonds européens notamment le Fonds social européen et l’initiative européenne pour la jeunesse ;
+- le contrôle de la réalisation des actions de formation financées par les organismes paritaires collecteurs et ou gestionnaires de fonds de la formation (OPCA, OPACIF et FAF de non-salariés) en portant une attention particulière aux signalements des organismes paritaires et à l’emploi des fonds versés pour la formation des demandeurs d’emploi ;
+- le contrôle de la contribution supplémentaire à l’apprentissage. En 2017, la réforme du système de financement de la formation professionnelle introduite par la loi n° 2014-288 relative à la formation professionnelle, à l’emploi et à la démocratie sociale du 5 mars 2014 a conduit à modifier le dénominateur de l’indicateur. En effet, depuis le 1er janvier 2015, le système de financement de la participation des employeurs est modifié et les contributions des employeurs au développement de la formation professionnelle sont simplifiées. La suppression des contrôles des déclarations des employeurs a été progressive, puis est devenue totale au 1er janvier 2018. Cette situation nouvelle a donc imposé une redéfinition du dénominateur de l’indicateur. L’année 2018 est la première année prenant en compte le recentrage des activités de contrôle sur les dispensateurs de formation puisque les résultats des années antérieures reposaient pour moitié sur des contrôles sur pièces de la participation des employeurs. En pratique, les contrôles des dispensateurs de formation sont plus longs et plus complexes que les contrôles de participation des employeurs, le nombre total de contrôles visé avait donc été revu en fonction de ces paramètres. La prévision pour 2017 avait été ajustée, à 1,85 %, en fonction des modalités de mise en œuvre des contrôles sur le terrain. En effet, ces contrôles sur place mobilisent d’importants moyens humains compte tenu des procédures qui impliquent :
 
 <!-- p. 91 -->
 <!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
-· des vérifications sur place, · un rapport de contrôle suite aux investigations, · une instruction des réponses, · une décision préfectorale, · une instruction des réclamations, · une décision sur recours et le cas échéant, contentieux. De plus, il convient de noter que les contrôles engagés à la suite de signalements ou plaintes demandent un important travail de reconstitution des moyens pédagogiques et techniques mis en œuvre pour la réalisation des actions de formation (croisement des données entre présence des stagiaires, présence des formateurs et disponibilité des locaux). Lorsqu’il est constaté que les actions n’ont pas été totalement réalisées, les sanctions prises génèrent des contentieux et la production des mémoires diminue d’autant la capacité des services à engager de nouveaux contrôles. Les résultats de cette année sont inférieurs à la prévision fixée : la valeur affichée de 1,65 % correspond à 1 111 contrôles soit une réalisation à 90 % de l’objectif. Le recentrage des activités de contrôle sur les dispensateurs de formation a été effectué. Toutefois, la prévision n’est pas atteinte car, malgré l’anticipation de la complexité de ces contrôles, les services ont été confrontés à une forte rotation des moyens humains notamment due à la transformation des emplois de contrôleurs en emplois d’inspecteurs. Enfin il convient de noter que l’activité contentieuse est de plus en plus importante car les contrôles sur signalement conduisent à des sanctions contestées par les organismes. L’objectif cible pour 2020 est cependant maintenu car cet objectif semble à ce stade atteignable.
+- des vérifications sur place, · un rapport de contrôle suite aux investigations, · une instruction des réponses, · une décision préfectorale, · une instruction des réclamations, · une décision sur recours et le cas échéant, contentieux. De plus, il convient de noter que les contrôles engagés à la suite de signalements ou plaintes demandent un important travail de reconstitution des moyens pédagogiques et techniques mis en œuvre pour la réalisation des actions de formation (croisement des données entre présence des stagiaires, présence des formateurs et disponibilité des locaux). Lorsqu’il est constaté que les actions n’ont pas été totalement réalisées, les sanctions prises génèrent des contentieux et la production des mémoires diminue d’autant la capacité des services à engager de nouveaux contrôles. Les résultats de cette année sont inférieurs à la prévision fixée : la valeur affichée de 1,65 % correspond à 1 111 contrôles soit une réalisation à 90 % de l’objectif. Le recentrage des activités de contrôle sur les dispensateurs de formation a été effectué. Toutefois, la prévision n’est pas atteinte car, malgré l’anticipation de la complexité de ces contrôles, les services ont été confrontés à une forte rotation des moyens humains notamment due à la transformation des emplois de contrôleurs en emplois d’inspecteurs. Enfin il convient de noter que l’activité contentieuse est de plus en plus importante car les contrôles sur signalement conduisent à des sanctions contestées par les organismes. L’objectif cible pour 2020 est cependant maintenu car cet objectif semble à ce stade atteignable.
 
 ### OBJECTIF N° 2
 
@@ -2850,7 +2860,11 @@ Indicateur 2.1 : T aux de satisfaction des entreprises bénéficiaires d’actio
 
 En 2018, l’indicateur n’a pu être renseigné car l’enquête dont il était issu n’a pas pu être menée. Cependant, les engagements et accords de développement de l’emploi et des compétences (EDEC/ADEC) ont été renforcés par la mise en œuvre du Plan d’investissement dans les compétences, et ces démarches concernent par exemple actuellement la majorité des filières industrielles.Ces accords conclus entre le ministère du travail et une ou plusieurs branches professionnelles portent sur les grands domaines suivants :
 
-·         Le développement de la fonction RH au sein des TPE/PME ; ·         La sécurisation des parcours professionnels des salariés potentiellement fragilisés dans leur emploi ; ·         L’impact en matière d’emplois et de compétences des mutations économiques, en particulier celles liées à la transition numérique et à la transition écologique ; ·         L’innovation en matière de pratiques de recrutement pour les métiers en tension ; ·         L’évaluation de la démarche.
+- Le développement de la fonction RH au sein des TPE/PME ;
+- La sécurisation des parcours professionnels des salariés potentiellement fragilisés dans leur emploi ;
+- L’impact en matière d’emplois et de compétences des mutations économiques, en particulier celles liées à la transition numérique et à la transition écologique ;
+- L’innovation en matière de pratiques de recrutement pour les métiers en tension ;
+- L’évaluation de la démarche.
 
 <!-- p. 93 -->
 <!-- entete-page: PLR 2018 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
@@ -3432,7 +3446,8 @@ PASSAGE DU PLF À LA LFI
 
 Le passage du PLF à la LFI s’explique par plusieurs amendements :
 
-·        Avancement au 1er avril 2018 de l’expérimentation sur les emplois francs pour +181,1 M€ en AE et +11,7 M€ en CP ; ·        Une mesure de solidarité interministérielle pour -4 M€ en AE et en CP ; Le gage d’un amendement visant à rehausser les crédits alloués aux maisons de l’emploi sur le programme 102 pour -1,5 M€ en AE et en CP.
+- Avancement au 1er avril 2018 de l’expérimentation sur les emplois francs pour +181,1 M€ en AE et +11,7 M€ en CP ;
+- Une mesure de solidarité interministérielle pour -4 M€ en AE et en CP ; Le gage d’un amendement visant à rehausser les crédits alloués aux maisons de l’emploi sur le programme 102 pour -1,5 M€ en AE et en CP.
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -4295,7 +4310,7 @@ a)       Microcrédit professionnel
 
 Le volet crédit professionnel solidaire du FCS facilite l’accès au prêt :
 
-·         Des populations exclues du crédit bancaire désirant financer leur projet de création d’entreprise. ·         des entreprises ou associations contribuant à l’embauche de personnes en difficulté.
+- Des populations exclues du crédit bancaire désirant financer leur projet de création d’entreprise. · des entreprises ou associations contribuant à l’embauche de personnes en difficulté.
 
 Les données d’activité ci-après sont en cours de consolidation ; les données dont nous disposons indiquent :
 
@@ -7569,7 +7584,7 @@ ACTION N° 09 Systèmes d'information
 
 L’action n°9 recouvre les dépenses relatives aux systèmes d’information, effectuées :
 
-·         en administration centrale, par la direction des systèmes d’information (DSI) et la direction de l’animation de la recherche, des études et des statistiques (DARES) ·         en services déconcentrés, par les DIECCTE d’Outre-mer (hors Martinique)
+- en administration centrale, par la direction des systèmes d’information (DSI) et la direction de l’animation de la recherche, des études et des statistiques (DARES) · en services déconcentrés, par les DIECCTE d’Outre-mer (hors Martinique)
 
 L’écart entre les crédits ouverts en LFI et les crédits consommés (+1, 6 M€ en CP) s’explique principalement par le fait que des crédits ont été ré-alloués au sein du programme en fin de gestion vers la DSI (0,9 M € en CP) pour lui permettre de réduire ses charges à payer.
 

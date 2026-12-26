@@ -681,9 +681,7 @@ En sens inverse, les économies réalisées en exécution s’élèvent à 598 M
 <!-- p. 33 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
-- l’aide TPE-Jeune apprenti (- 56 M€), - les conventions de sécurisation professionnelles (- 45 M€), - le contrat de génération (- 37 M€), - les dépenses au titre de l’activité partielle (- 35 M€), compte tenu du versement à l’ASP, fin 2015, d’une avance de 40 M€ pour 2016, - la déduction forfaitaire imputable sur les cotisations sociales dues par les particuliers employeurs (- 34 M€), - la compensation des exonérations de charges sociales applicables aux contrats d’apprentissage (- 31 M€), - diverses dépenses à la main des DIRECCTE (- 22 M€), notamment au titre de la gestion prévisionnelle des emplois et des compétences ou de l’anticipation des mutations économiques sur les territoires, - la rémunération de certains demandeurs d’emploi stagiaires de la formation professionnelle (- 20 M€), - la compensation de diverses exonérations de cotisations sociales
-
-(- 14 M€) (au titre notamment des heures supplémentaires, ainsi que de divers dispositifs territoriaux ou sectoriels) ;
+- l’aide TPE-Jeune apprenti (- 56 M€), - les conventions de sécurisation professionnelles (- 45 M€), - le contrat de génération (- 37 M€), - les dépenses au titre de l’activité partielle (- 35 M€), compte tenu du versement à l’ASP, fin 2015, d’une avance de 40 M€ pour 2016, - la déduction forfaitaire imputable sur les cotisations sociales dues par les particuliers employeurs (- 34 M€), - la compensation des exonérations de charges sociales applicables aux contrats d’apprentissage (- 31 M€), - diverses dépenses à la main des DIRECCTE (- 22 M€), notamment au titre de la gestion prévisionnelle des emplois et des compétences ou de l’anticipation des mutations économiques sur les territoires, - la rémunération de certains demandeurs d’emploi stagiaires de la formation professionnelle (- 20 M€), - la compensation de diverses exonérations de cotisations sociales (- 14 M€) (au titre notamment des heures supplémentaires, ainsi que de divers dispositifs territoriaux ou sectoriels) ;
 
 - Sur le programme 102 (- 265 M€), - la subvention d’équilibre au Fonds de solidarité (- 128 M€), en lien avec un prélèvement de 115 M€ sur la trésorerie de l’opérateur dans le cadre du schéma de fin de gestion, - le soutien à l’insertion par l’activité économique (- 50 M€), - la subvention à Pôle emploi (- 29 M€12), - la garantie jeunes (- 23 M€), - la prime transitoire de solidarité (PTS) (- 16 M€).
 
@@ -1303,9 +1301,7 @@ Les dossiers constitués auprès de l’ASP correspondent à un taux de recours 
 
 - 330 000 formations supplémentaires financées par l’État pour un montant unitaire maximum de 3 000 € ont ainsi été contractualisées avec les conseils régionaux, pour un coût prévisionnel de 991 M€ en AE et 450 M€ en CP sur 2016. La consommation réelle s’établit à 987 M€ en AE et 399 M€ en CP. L’écart est dû aux modalités de versements prévues dans les conventions (voir encadré). S’y ajoutent :
 
-- la valorisation d’un effort au titre des contrats de professionnalisation
-
-(50 000), de la VAE (10 000) et des aides à la création d’entreprises (70 000) ;
+- la valorisation d’un effort au titre des contrats de professionnalisation (50 000), de la VAE (10 000) et des aides à la création d’entreprises (70 000) ;
 
 - un marché national pour de la formation à distance et les formations aux métiers rares et émergents (40 000 formations initialement prévues, ramenées à 25 000). Une disposition législative permettant à l’État de lancer un tel marché a été introduite dans la loi n°2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique. Le calendrier n’a toutefois pas permis de lancer ce marché en 2016 et ce projet est aujourd’hui abandonné.
 
@@ -1313,22 +1309,22 @@ Les dossiers constitués auprès de l’ASP correspondent à un taux de recours 
 
 S’agissant des 330 000 formations régionales, trois modalités de mise en œuvre ont été retenues :
 
-● contractualisation d’une partie seulement de l’enveloppe régionale avec le conseil régional, le solde étant confié pour son compte à Pôle emploi ;
+- contractualisation d’une partie seulement de l’enveloppe régionale avec le conseil régional, le solde étant confié pour son compte à Pôle emploi ;
 
-● contractualisation de la totalité de l’enveloppe régionale avec le conseil régional, qui reste libre de subdéléguer à Pôle emploi ;
+- contractualisation de la totalité de l’enveloppe régionale avec le conseil régional, qui reste libre de subdéléguer à Pôle emploi ;
 
-● à défaut de contractualisation avec le conseil régional, la totalité de l’enveloppe régionale est directement confiée à Pôle emploi dans une région (Auvergne-Rhône-Alpes).
+- à défaut de contractualisation avec le conseil régional, la totalité de l’enveloppe régionale est directement confiée à Pôle emploi dans une région (Auvergne-Rhône-Alpes).
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
 La convention-type avec les conseils régionaux prévoit trois versements du financement de l’État :
 
-● une avance de 30 % avant le 31 juillet 2016 sur la base du nombre de formations supplémentaires conventionnées multiplié par le coût moyen retenu par l’État (3 000 €) ;
+- une avance de 30 % avant le 31 juillet 2016 sur la base du nombre de formations supplémentaires conventionnées multiplié par le coût moyen retenu par l’État (3 000 €) ;
 
-● un second versement avant le 15 novembre 2016, correspondant au nombre d’entrées supplémentaires en formation par rapport à 2015, arrêté au 30 septembre 2016 et plafonné à 30 % du montant conventionné ;
+- un second versement avant le 15 novembre 2016, correspondant au nombre d’entrées supplémentaires en formation par rapport à 2015, arrêté au 30 septembre 2016 et plafonné à 30 % du montant conventionné ;
 
-● un solde à verser avant le 30 avril 2017, sur la base des entrées en formation supplémentaires par rapport à 2015, arrêté au 31 décembre 2016, et tenant compte des dépenses supplémentaires de formation effectivement engagées par les régions. En cas de trop perçu par les régions, l’État pourra émettre des titres de recettes.
+- un solde à verser avant le 30 avril 2017, sur la base des entrées en formation supplémentaires par rapport à 2015, arrêté au 31 décembre 2016, et tenant compte des dépenses supplémentaires de formation effectivement engagées par les régions. En cas de trop perçu par les régions, l’État pourra émettre des titres de recettes.
 
 Compte tenu des délais de signature des conventions, la mise en œuvre du plan a été très différente d’une région à l’autre. Seules sept régions ont reçu le deuxième versement prévu par la convention avant la fin 2016. Pour les autres, ce second versement reste à dénouer début 2017.
 

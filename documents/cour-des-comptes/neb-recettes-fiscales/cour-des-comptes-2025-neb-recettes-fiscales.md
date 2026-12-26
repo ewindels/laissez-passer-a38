@@ -54,8 +54,6 @@ errata: []
   - ANNEXES — p. 45
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 
 ## Synthèse

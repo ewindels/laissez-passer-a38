@@ -307,11 +307,7 @@ Les axes stratégiques du programme sont en cohérence à la fois avec les objec
 
 #### OBJECTIF 8 : Accroître l’insertion des personnes les plus défavorisées relevant d’un dispositif d’accompagnement social adapté : insertion sociale, insertion professionnelle, sortie vers le logement
 
-- INDICATEUR 8.1 : Part de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé
-
-(Accompagnement social individualisé (ASI) et accompagnement social dans les structures d’insertion par l’activité économique (SIAE)) accédant à une insertion professionnelle ou sociale - INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou
-
-d’emploi
+- INDICATEUR 8.1 : Part de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (Accompagnement social individualisé (ASI) et accompagnement social dans les structures d’insertion par l’activité économique (SIAE)) accédant à une insertion professionnelle ou sociale - INDICATEUR 8.2 : Part des personnes sortant de CHRS bénéficiant d’une insertion en matière de logement ou d’emploi
 
 #### OBJECTIF 9 : Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables
 
@@ -4538,7 +4534,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Ecart de renoncement aux soins au cours des 12 derniers mois entre les bénéficiaires de la CMUc et les bénéficiaires d’une couverture privée | Point |  |  |  |  | 5 | 3 |
 <!-- /tableau -->
 
-Précisions méthodologiques : enquête de satisfaction des bénéficiaires de la CMUc. En brut, les données sont exprimées par une note sur 10 pour le premier sous-indicateur, et en points d’écart pour le second sous-indicateur. ● Sources des données : Fonds CMU ● Explication sur la construction de l’indicateur : Le premier sous-indicateur est renseigné à partir des données annuelles de l’indice de satisfaction administrative de la CNAMTS. Pour 2005, l’enquête de la CNAMTS ne fournit que les données relatives aux bénéficiaires du RMI, ce qui constitue une première approche de l’indicateur recherché, les bénéficiaires du RMI représentant environ la moitié des effectifs de la CMUc. À partir de 2006, l’enquête a évolué pour identifier spécifiquement les bénéficiaires de la CMUc. Le second sous-indicateur est extrait de l’enquête santé protection sociale (ESPS) réalisée tous les deux ans par l’Institut de Recherche en économie de la santé (IRDES), qui concerne le taux de renoncement aux soins des bénéficiaires de la CMUc et des assurés sociaux. Jusqu’en 2007, était présenté le taux de non renoncement au cours des 12 derniers mois, exprimé par une note sur 10. Le dernier résultat connu, issu de l’enquête 2004, est une note de 8 sur 10. À partir de 2008, le second sous-indicateur évolue vers la mesure de l’écart de renoncement aux soins entre les bénéficiaires de la CMUc et les bénéficiaires d’une couverture privée. Les prochains résultats seront issus de l’enquête 2006 (sous réserve de disponibilité). Le chiffre correspond à la différence entre le taux de renoncement aux soins des bénéficiaires de la CMUc et le taux de renoncement aux soins des bénéficiaires d’une couverture privée.
+Précisions méthodologiques : enquête de satisfaction des bénéficiaires de la CMUc. En brut, les données sont exprimées par une note sur 10 pour le premier sous-indicateur, et en points d’écart pour le second sous-indicateur.
+
+- Sources des données : Fonds CMU
+- Explication sur la construction de l’indicateur : Le premier sous-indicateur est renseigné à partir des données annuelles de l’indice de satisfaction administrative de la CNAMTS. Pour 2005, l’enquête de la CNAMTS ne fournit que les données relatives aux bénéficiaires du RMI, ce qui constitue une première approche de l’indicateur recherché, les bénéficiaires du RMI représentant environ la moitié des effectifs de la CMUc. À partir de 2006, l’enquête a évolué pour identifier spécifiquement les bénéficiaires de la CMUc. Le second sous-indicateur est extrait de l’enquête santé protection sociale (ESPS) réalisée tous les deux ans par l’Institut de Recherche en économie de la santé (IRDES), qui concerne le taux de renoncement aux soins des bénéficiaires de la CMUc et des assurés sociaux. Jusqu’en 2007, était présenté le taux de non renoncement au cours des 12 derniers mois, exprimé par une note sur 10. Le dernier résultat connu, issu de l’enquête 2004, est une note de 8 sur 10. À partir de 2008, le second sous-indicateur évolue vers la mesure de l’écart de renoncement aux soins entre les bénéficiaires de la CMUc et les bénéficiaires d’une couverture privée. Les prochains résultats seront issus de l’enquête 2006 (sous réserve de disponibilité). Le chiffre correspond à la différence entre le taux de renoncement aux soins des bénéficiaires de la CMUc et le taux de renoncement aux soins des bénéficiaires d’une couverture privée.
 
 #### INDICATEUR 1.2 : Pourcentage d’organismes complémentaires participant au dispositif CMUc
 
@@ -4570,7 +4569,10 @@ L’évolution des dépenses moyennes par bénéficiaire de la CMUc doit être c
 | Contrôle du bon usage de la carte Vitale par les seuls bénéficiaires de la CMUc : nombre de bénéficiaires à consommation atypique / total des bénéficiaires de la CMUc contrôlés | % |  |  | 60 | 20 | 25 | 25 |
 <!-- /tableau -->
 
-Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers. Indicateur en cours de construction. ● Sources des données : CNAMTS. ● Explication sur la construction de l’indicateur : L’indicateur sera renseigné à partir des données fournies par la CNAMTS sur le nombre de dossiers contrôlés, notamment dans le cadre des échanges systématiques d’informations avec la DGI. Par ailleurs, il convient de préciser qu’en ce qui concerne les fichiers des CAF, la consultation est possible si la caisse a connaissance du numéro d'allocataire. Le NIR n'étant pas véhiculé, cela limite d'autant le contrôle. En ce qui concerne les échanges de fichiers avec la DGI, ceux-ci ne permettent pas de procéder à un contrôle exhaustif en ce sens que si un bénéficiaire de la CMUc vit maritalement avec quelqu'un qui ne dépend pas du régime général mais qui, de surcroît, a des revenus tirés d'une activité professionnelle, le rapprochement entre les fichiers CPAM/DGI ne permet pas de déceler ce cas. Cet indicateur mesure en 2007 le taux de dossiers contrôlés (la prévision initiale était fondée sur un taux de contrôle global alors que la prévision actualisée dissocie contrôle des ressources et contrôle de la carte VITALE). À partir de 2008, pour le contrôle des ressources, l’indicateur mentionne le rapport entre les divergences décelées par rapport aux ressources déclarées et le total des dossiers des bénéficiaires de la CMUc contrôlés ; pour le contrôle du bon usage de la carte VITALE, l’indicateur mentionne le rapport entre le nombre de bénéficiaires dont la consommation de soins atteint 3 fois le montant moyen de dépense d’un bénéficiaire du régime général et le total des bénéficiaires de la CMUc contrôlés.
+Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers. Indicateur en cours de construction.
+
+- Sources des données : CNAMTS.
+- Explication sur la construction de l’indicateur : L’indicateur sera renseigné à partir des données fournies par la CNAMTS sur le nombre de dossiers contrôlés, notamment dans le cadre des échanges systématiques d’informations avec la DGI. Par ailleurs, il convient de préciser qu’en ce qui concerne les fichiers des CAF, la consultation est possible si la caisse a connaissance du numéro d'allocataire. Le NIR n'étant pas véhiculé, cela limite d'autant le contrôle. En ce qui concerne les échanges de fichiers avec la DGI, ceux-ci ne permettent pas de procéder à un contrôle exhaustif en ce sens que si un bénéficiaire de la CMUc vit maritalement avec quelqu'un qui ne dépend pas du régime général mais qui, de surcroît, a des revenus tirés d'une activité professionnelle, le rapprochement entre les fichiers CPAM/DGI ne permet pas de déceler ce cas. Cet indicateur mesure en 2007 le taux de dossiers contrôlés (la prévision initiale était fondée sur un taux de contrôle global alors que la prévision actualisée dissocie contrôle des ressources et contrôle de la carte VITALE). À partir de 2008, pour le contrôle des ressources, l’indicateur mentionne le rapport entre les divergences décelées par rapport aux ressources déclarées et le total des dossiers des bénéficiaires de la CMUc contrôlés ; pour le contrôle du bon usage de la carte VITALE, l’indicateur mentionne le rapport entre le nombre de bénéficiaires dont la consommation de soins atteint 3 fois le montant moyen de dépense d’un bénéficiaire du régime général et le total des bénéficiaires de la CMUc contrôlés.
 
 #### INDICATEUR 2.2 : Dépense totale et complémentaire moyenne comparée entre un bénéficiaire du régime général et un bénéficiaire de la CMUc à âge et sexe équivalents
 
@@ -4584,7 +4586,9 @@ Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers
 | Evolution de la part complémentaire moyenne de la dépense d’un bénéficiaire de la CMUc | % | 4,12 | 5,14 |  | 5 | 5 | 5 |
 <!-- /tableau -->
 
-Précisions méthodologiques ● Sources des données : CNAMTS. ● Explication sur la construction de l’indicateur : L’indicateur est modifié et affiné (d’où des modifications sensibles de chiffres) :
+Précisions méthodologiques ● Sources des données : CNAMTS.
+
+- Explication sur la construction de l’indicateur : L’indicateur est modifié et affiné (d’où des modifications sensibles de chiffres) :
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 183 Protection maladie 181 -->
@@ -4605,7 +4609,10 @@ Une politique de contrôle adaptée doit contribuer à garantir que les droits �
 | Délai moyen d’instruction des dossiers | jours | 8,9 | 8,4 (provisoire 1er trim. 2006) | 30 | 8 | 8 |  |
 <!-- /tableau -->
 
-Précisions méthodologiques : en construction. Cet indicateur, relevant de la CNAMTS, figure dans la convention d’objectifs et de gestion (COG) conclue en août 2006 entre l’État et la CNAMTS. ● Sources des données : CNAMTS. ● Explication sur la construction de l’indicateur : Ce suivi est pour l’instant réalisé par sondages. La CNAMTS a procédé à mi-2006 à une enquête préliminaire auprès des organismes de sécurité sociale sur les délais de traitement des dossiers de demande, observés en 2005 et au 1er semestre 2006. Elle devra développer un système d’information.
+Précisions méthodologiques : en construction. Cet indicateur, relevant de la CNAMTS, figure dans la convention d’objectifs et de gestion (COG) conclue en août 2006 entre l’État et la CNAMTS.
+
+- Sources des données : CNAMTS.
+- Explication sur la construction de l’indicateur : Ce suivi est pour l’instant réalisé par sondages. La CNAMTS a procédé à mi-2006 à une enquête préliminaire auprès des organismes de sécurité sociale sur les délais de traitement des dossiers de demande, observés en 2005 et au 1er semestre 2006. Elle devra développer un système d’information.
 
 #### INDICATEUR 3.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 

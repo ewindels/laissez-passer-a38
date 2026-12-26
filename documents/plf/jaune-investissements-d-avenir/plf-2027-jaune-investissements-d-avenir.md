@@ -2046,9 +2046,7 @@ France 2030 a contribué, à travers sa stratégie dédiée à la filière forê
 
 - L’AAP Renouvellement forestier (50M€ sur France 2030) a permis d’accompagner la replantation d’arbres à travers la France. Ceci comprenait la reconstitution des peuplements sinistrés, et une attention et un accompagnement à l’adaptation au changement climatique à travers le choix des essences et une incitation à leur diversification.
 
-- Le PEPR FORESTT est un programme de recherche coordonné par INRAe, avec 10 partenaires scientifiques
-
-(2024-2030) (40M€). Au sein de ce programme, on peut citer à titre d’exemple plusieurs projets :
+- Le PEPR FORESTT est un programme de recherche coordonné par INRAe, avec 10 partenaires scientifiques (2024-2030) (40M€). Au sein de ce programme, on peut citer à titre d’exemple plusieurs projets :
 
 -5M€ ont été dédié à un projet (REGE-ADAPT) visant à trouver des nouvelles manières de gérer le renouvellement pour l’adaptation des systèmes forestiers au changement climatiques
 
@@ -2095,9 +2093,7 @@ Ainsi, le plan permet la mise en œuvre d’actions d’envergure visant à sout
 
 - Dispositifs médicaux innovants (plan DM)
 
-- Prévention
-
-b. Particularités de la verticale santé
+- Prévention b. Particularités de la verticale santé
 
 Fait notable, c’est l’Agence de l’innovation en santé, qui, au sein du Secrétariat général pour l’investissement, a pour missions de faciliter et coordonner la politique d’innovation en santé et de faciliter l’accès des patients aux innovations. En lien avec les ministères et opérateurs concernés, elle pilote la verticale santé de France 2030 et met en œuvre les actions d’ordre extra-financier en soutien à l’innovation : prospective en santé pour caractériser les besoins à venir du système de santé, anticipation de l’impact des innovations sur le système de santé (incluant prévention et soin), simplification des processus existants pour les accélérer en identifiant les cas d’usages prioritaires avec l’écosystème, et accompagnement de projets portés par des innovateurs. A titre d’exemple, elle coordonne des actions transverses telles que l’achat public de solutions innovantes ou encore la digitalisation de la recherche clinique.
 
@@ -2598,9 +2594,7 @@ Principaux objectifs et impacts chiffrés :
 
 - Formations professionnelles et techniques : 240 apprenants formés aux modules éoliens/offshore dans les lycées pro, CFA et Greta (métallurgie, génie civil, énergie, logistique) d'ici 2030.
 
-- Certifications et compétences transverses : 400 professionnels certifiés aux standards maritimes
-
-(GWO, STCW) et 180 apprenants formés en anglais immersif accéléré.
+- Certifications et compétences transverses : 400 professionnels certifiés aux standards maritimes (GWO, STCW) et 180 apprenants formés en anglais immersif accéléré.
 
 - Accompagnateurs et sensibilisation : près de 200 enseignants, formateurs et prescripteurs formés, ainsi que des dizaines de milliers de personnes sensibilisées aux métiers de la mer. L’appel à projet « Profan transfert » doté de 10 M€, l’expérimentation pro-Fan (réalisée en lycées professionnels), visait à promouvoir et qualifier, par la nature de leurs effets, de nouveaux contextes d’apprentissage et d’enseignement élaborés pour favoriser l’acquisition de compétences nouvelles pour répondre aux exigences des emplois du futur. L’objectif ultime de l’expérimentation était de saisir ce qui permettait de doter les élèves de compétences nouvelles pour répondre aux exigences des emplois du futur dans un univers professionnel de plus en plus digital. Cette expérimentation scientifique de grande ampleur pilotée par la mission Monteil avec sept laboratoires (5 français et 2 suisses) s’est déroulée sur 3 ans. Elle était réalisée sur 2 cohortes d’élèves de baccalauréat professionnel, dans les spécialités de chacun des secteurs clés : industrie, services à la personne, commerce. Elle a concerné 10 académies, plus de 10 000 élèves et de 1 000 professeurs. Le compte rendu de l’ensemble de ces travaux a fait l’objet en avril 2022 d’un rapport remis au ministre de l’éducation nationale, de la jeunesse et des sports et à la ministre de l’enseignement supérieur et de la recherche et diffusé à tous les acteurs concernés. Les résultats de ces travaux ont conduit à engager, dans le cadre de France 2030, un transfert pour la formation de formateurs en direction des enseignants et enseignantes de l’enseignement professionnel. Cette opération de transfert implique aujourd’hui 650 formateurs et 30 académies. Le déploiement en cours en direction de tous les enseignants de l’enseignement professionnel en concerne à ce jour 3 000 dans une première phase avec 13 académies, l’année 2025-2026 verra les 17 autres engager le déploiement. Le suivi de l’opération est continu par la mission Monteil. Au 30 juin 2026, le levier 3 a engagé 1,69 Md€.
 

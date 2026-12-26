@@ -825,13 +825,11 @@ P(T min ≥k) ≤P(T ≥k) ≤P(T max ≥k), pour tout k (2)
 
 o`u :
 
-— T min « s’apparente » `a la somme de S variables al´eatoires ind´ependantes qui prend
-
-les valeurs (Rs1 −Rs2) avec la probabilit´e 1 (1+Γ), et −(Rs1 −Rs2) avec la probabilit´e
+- T min « s’apparente » `a la somme de S variables al´eatoires ind´ependantes qui prend les valeurs (Rs1 −Rs2) avec la probabilit´e 1 (1+Γ), et −(Rs1 −Rs2) avec la probabilit´e
 
 Γ (1+Γ) si Rs1̸ = Rs2,
 
-— T max est d´efinie en invertissant les rˆoles jou´es par 1 (1+Γ) et Γ (1+Γ).
+- T max est d´efinie en invertissant les rˆoles jou´es par 1 (1+Γ) et Γ (1+Γ).
 
 Il est donc possible d’encadrer la P-value du test en pr´esence d’h´et´erog´en´eit´e inobserv´ee par celles de deux autres statistiques dont les distributions sont connues alors mˆeme que l’on suppose l’existence d’une caract´eristique inobserv´ee corr´el´ee au traitement. L’intervalle des valeurs possible de la P-value refl`ete l’incertitude li´ee au biais d’h´et´erog´en´eit´e inobserv´ee et permet de rejeter ou non l’hypoth`ese test´ee.
 
@@ -1923,11 +1921,12 @@ More Likely to Facilitate Interfirm Knowledge Transfer ? Management science, 49 
 
 Sont ´eligibles au CIR les activit´es de recherche et de d´eveloppement telles que les activit´es de recherche fondamentale (contribution th´eorique ou exp´erimentale `a la r´esolution de probl`emes techniques) ou appliqu´ee (applications possibles des r´esultats d’une recherche fondamentale ou `a trouver des solutions nouvelles) et les activit´es de d´eveloppement exp´erimental (prototypes ou installations pilotes), quel qu’en soit le domaine. Sont ´eligibles les d´epenses suivantes :
 
-— dotations aux amortissements des biens et bˆatiments affect´ees `a la recherche ; — d´epenses de personnel concernant les chercheurs et techniciens de recherche (le salaire des jeunes docteurs est pris en compte pour le double de son montant pendant 2ans apr`es leur embauche en CDI) ; — r´emun´erations suppl´ementaires des salari´es auteurs d’une invention ; — d´epenses de fonctionnement, fix´ees forfaitairement `a 75 % des dotations aux amor- tissements et 50 % des d´epenses de personnel (200 % pour les d´epenses concernant les jeunes docteurs) ; — d´epenses de recherche externalis´ees, confi´ees `a tout organisme public, universit´e, fondation reconnue d’utilit´e publique, association de la loi de 1901 ayant pour fondateur et membre un organisme de recherche ou une universit´e, d´epenses retenues pour le double de leur montant (`a condition qu’il n’existe pas de lien de d´ependance entre l’organisme et l’entreprise) ; — d´epenses de recherche confi´ees `a des organismes agr´e´es par le minist`ere de la recherche
-
-(limit´ees `a 3 fois le montant total des autres d´epenses de recherche ouvrant droit au
-
-cr´edit d’impˆot) ; — frais de brevets ; — d´epenses de normalisation des produits de l’entreprise (pour 50 % du montant) ; — d´epenses de veille technologique (60 000 e par an maximum) ; — d´epenses de nouvelles collections dans le secteur textile-habillement-cuir.
+- dotations aux amortissements des biens et bˆatiments affect´ees `a la recherche ;
+- d´epenses de personnel concernant les chercheurs et techniciens de recherche (le salaire des jeunes docteurs est pris en compte pour le double de son montant pendant 2ans apr`es leur embauche en CDI) ;
+- r´emun´erations suppl´ementaires des salari´es auteurs d’une invention ;
+- d´epenses de fonctionnement, fix´ees forfaitairement `a 75 % des dotations aux amor- tissements et 50 % des d´epenses de personnel (200 % pour les d´epenses concernant les jeunes docteurs) ;
+- d´epenses de recherche externalis´ees, confi´ees `a tout organisme public, universit´e, fondation reconnue d’utilit´e publique, association de la loi de 1901 ayant pour fondateur et membre un organisme de recherche ou une universit´e, d´epenses retenues pour le double de leur montant (`a condition qu’il n’existe pas de lien de d´ependance entre l’organisme et l’entreprise) ;
+- d´epenses de recherche confi´ees `a des organismes agr´e´es par le minist`ere de la recherche (limit´ees `a 3 fois le montant total des autres d´epenses de recherche ouvrant droit au cr´edit d’impˆot) ; — frais de brevets ; — d´epenses de normalisation des produits de l’entreprise (pour 50 % du montant) ; — d´epenses de veille technologique (60 000 e par an maximum) ; — d´epenses de nouvelles collections dans le secteur textile-habillement-cuir.
 
 <!-- p. 60 -->
 <!-- pied-page: 60 -->
@@ -1956,15 +1955,13 @@ Source : IPP, Bozio et al. (2014)
 
 Le dispositif a connu une r´eforme en 2011, qui a diminu´e les exon´erations sociales dont b´en´eficient les JEI via l’introduction
 
-— de la d´egressivit´e de l’all`egement des cotisations sociales patronales de S´ecurit´e
+- de la d´egressivit´e de l’all`egement des cotisations sociales patronales de S´ecurit´e
 
 Sociale. Les exon´erations portent sur 100 % des charges patronales les quatre premi`eres ann´ees d’existence de l’entreprise, 75 % la cinqui`eme, 50 % la sixi`eme, 30 % la septi`eme et 10 % la huiti`eme. — d’un plafonnement par ´etablissement des exon´erations d’une JEI qui vaut trois fois
 
 le plafond de la s´ecurit´e sociale (106 056e). — d’un plafonnement par salari´e fix´e `a 4,5 fois le SMIC. La r´eforme de 2011 a ´et´e modifi´ee d`es 2012 afin d’en limiter sa port´ee.
 
-— Le plafonnement par ´etablissement des exon´erations a ´et´e relev´e de 3 `a 5 fois le plafond annuel de la s´ecurit´e sociale. — Les all`egements de cotisations sociales pour les JEI de plus de quatre ont ´et´e augment´es, le taux d’exon´eration est pass´e `a 80 % l’ann´ee 5, 70% l’ann´ee 6, 60 % l’ann´ee 7 et 50 % l’ann´ee 8. — une rectification du r´egime d’exon´erations fiscales dont b´en´eficient les JEI, les
-
-ramenant d’une dur´ee de cinq ans `a une dur´ee de deux ans. Au 1er janvier 2014, les dispositions relatives aux taux d´egressifs ont ´et´e supprim´ees, et l’exon´eration des cotisations sociales patronales s’applique depuis lors `a taux plein tant que la JEI `a moins de 8 ans `a la clˆoture de l’exercice consid´er´e.
+- Le plafonnement par ´etablissement des exon´erations a ´et´e relev´e de 3 `a 5 fois le plafond annuel de la s´ecurit´e sociale. — Les all`egements de cotisations sociales pour les JEI de plus de quatre ont ´et´e augment´es, le taux d’exon´eration est pass´e `a 80 % l’ann´ee 5, 70% l’ann´ee 6, 60 % l’ann´ee 7 et 50 % l’ann´ee 8. — une rectification du r´egime d’exon´erations fiscales dont b´en´eficient les JEI, les ramenant d’une dur´ee de cinq ans `a une dur´ee de deux ans. Au 1er janvier 2014, les dispositions relatives aux taux d´egressifs ont ´et´e supprim´ees, et l’exon´eration des cotisations sociales patronales s’applique depuis lors `a taux plein tant que la JEI `a moins de 8 ans `a la clˆoture de l’exercice consid´er´e.
 
 <!-- p. 62 -->
 <!-- pied-page: 62 -->

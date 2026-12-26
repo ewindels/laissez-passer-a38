@@ -133,13 +133,13 @@ L’année 2021 est marquée par la poursuite de la crise sanitaire. Malgré un 
 
 Par ailleurs, la crise n’a pas altéré le tissu d’entreprises exportatrices, puisque leur nombre reste orienté à la hausse à près de 132 000 exportateurs au 1er trimestre 2021 (données Douanes), après 125 000 en 2018 et 128 000 en 2019 et 2020. La Team France Export a ainsi témoigné de son utilité et efficacité pour accompagner les entreprises vers la sortie de crise, en lien également avec l’ensemble de l’écosystème export réuni à plusieurs occasions au sein du Conseil stratégique de l’export et des comités stratégiques de filières.
 
-## • La mobilisation de l’ensemble des acteurs publics et privés de l’export pour proposer des outils adaptés aux besoins des exportateurs dans le cadre du plan France relance :
+- La mobilisation de l’ensemble des acteurs publics et privés de l’export pour proposer des outils adaptés aux besoins des exportateurs dans le cadre du plan France relance :
 
 Le Gouvernement, les régions, les administrations et l’ensemble des opérateurs et partenaires publics et privés de l’export sont mobilisés afin que les entreprises se saisissent des outils d’accompagnement et de financement mis en place notamment à travers le volet export du plan France Relance (Assurance Prospection Accompagnement - APA, chèque relance export, chèque VIE). Une évaluation continue des dispositifs permet leur adaptation pour une meilleure appropriation par les exportateurs et les outils digitaux ont été fortement développés (veille marchés en ligne  ; e-vitrines de produits français ; placement de PME-ETI françaises sur des plateformes B2B ; prospection virtuelle et outil de rendez-vous d’affaires en visioconférence …). Les réunions régulières du Conseil stratégique de l’export, instance de pilotage de notre dispositif export, ont contribué au dialogue régulier de l’ensemble des acteurs concernés. Un important travail d’information des PME-ETI ciblées par les nouveaux dispositifs a été mené par la Team France Export à partir d’octobre 2020 à travers les « Relance Export Tours »  régionaux et sectoriels auxquels les Ministres compétents ont participé.
 
 Au-delà des dispositifs prévus par France Relance, depuis plusieurs années, un nouveau type d’évènement de grande ampleur (« Ambition Africa », « Ambition India », « Ambition Amérique Latine ») est mis en œuvre par Business France, sous l’égide du MEAE et du MEFR. Expérimenté en 2018 avec un évènement dédié à l’Afrique, la réussite de ce format, qui offre aux entreprises françaises la possibilité d’engager des relations commerciales avec des partenaires à l’échelle d’un continent, et dont les tables-rondes accueillent des intervenants de haut niveau, a conduit à le développer sur d’autres géographies. Le déploiement d’autres « Ambitions » est envisagé tout comme l’expérimentation de format hybrides (présentiel et distanciel), pour répondre aux aléas de la situation sanitaire. Le sommet sur le financement des économies africaines qui s’est tenu en mai 2021 a également permis de lancer des initiatives spécifiques, telle que l’Alliance pour l’Entreprenariat en Afrique, pour soutenir le développement du secteur privé sur le continent africain, à travers notamment des investissements et de l’assistance technique. Il est complété par la tenue du Nouveau Sommet Afrique France de Montpellier en octobre 2021, qui comprend un volet important dédié au secteur privé.
 
-## • Volet export de France Relance : adaptation du dispositif de soutien financier public à l’export pour accompagner les entreprises françaises pour faire face à la crise sanitaire et économique
+- Volet export de France Relance : adaptation du dispositif de soutien financier public à l’export pour accompagner les entreprises françaises pour faire face à la crise sanitaire et économique
 
 L’adaptation des instruments publics de soutien financier à l’export a été particulièrement importante en 2020. La mise en œuvre des plans d’urgence du 31 mars 2020 et de soutien aux entreprises exportatrices du 3  septembre 2020 ont permis de renforcer de nombreux dispositifs d’assurance export et d’en créer de nouveaux dans une logique contra cyclique face à la crise.
 
@@ -171,7 +171,7 @@ Les mesures introduites en mars et en juillet 2020 ont quant à elles été pé
 
 En complément du renforcement des outils assuranciels, le volet export du Plan de relance a permis d’augmenter substantiellement les enveloppes allouées aux prêts du Trésor et au FASEP (fonds d’étude et d’aide au secteur privé). Ainsi l’enveloppe FASEP a été doublée pour atteindre les 50 M€, tandis que l’enveloppe de prêts du Trésor est d’1 Md€ pour l’année 2021.
 
-## • Le soutien et la promotion du dispositif du volontariat international en entreprises (VIE) renforcés dans le cadre du volet export de France Relance:
+- Le soutien et la promotion du dispositif du volontariat international en entreprises (VIE) renforcés dans le cadre du volet export de France Relance:
 
 Le Volontariat International en Entreprise (V.I.E.), créé par la loi n°2000-242 du 14 mars 2000, est un dispositif ouvert aux jeunes ressortissants français et ressortissants de l’Espace Économique Européen qui ont entre 18 et 28 ans. Dispositif bien connu des entreprises françaises, le VIE est une forme de service civique effectué pour partie en France et à l’étranger au sein d’une structure en lien avec une entreprise française (filiale d’un groupe français ou partenaire) implantée dans un pays tiers et/ou désireuse de s’y implanter. La gestion des VIE est déléguée à Business France. Le dispositif a célébré ses 20 ans en novembre 2020 : plus de 85 000 jeunes ont profité de ce statut depuis sa création et sont partis en mission dans plus de 7 800 entreprises. Ce dispositif permet d’offrir une expérience formatrice d’excellence à des jeunes tout en contribuant au développement des investissements français.
 
@@ -188,7 +188,7 @@ L’ensemble des services mobilisés en France et à l’international poursuive
 <!-- p. 13 -->
 <!-- entete-page: PLF 2022 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 13 -->
 
-## • Des postes diplomatiques fortement mobilisés pour faire valoir nos intérêts économiques dans le contexte de crise
+- Des postes diplomatiques fortement mobilisés pour faire valoir nos intérêts économiques dans le contexte de crise
 
 En 2020[1], les indicateurs témoignent de l’impact fort de la crise sanitaire sur l’activité des ambassades mais également de leur mobilisation en matière de diplomatie économique. Leur rôle a été clé dans le soutien aux entreprises françaises faisant face à des difficultés liées à la crise sanitaire (déplacements, autorisations diverses, etc.) et nombre de rencontres et d’actions ont eu lieu à cette fin.
 
@@ -213,7 +213,7 @@ Pour tenir compte du nouvel environnement mondial post COVID-19 et du plan de re
 
 L’objectif était, dans le contexte de reprise de l’économie mondiale, de faire le point sur les mesures sectorielles du plan de relance déployé par le Gouvernement, d’échanger avec les filières sur les projets internationaux et d’identifier les opportunités offertes à nos entreprises dans le cadre des plans de relance et de la politique industrielle européenne. Les échanges ont particulièrement été nourris entre les ministres et les filières, notamment sur les enjeux liés aux transitions écologique et numérique, les liens entre innovation, export et souveraineté économique européenne. .
 
-## • L’appui aux écosystèmes entrepreneuriaux français de la Tech à l’étranger
+- L’appui aux écosystèmes entrepreneuriaux français de la Tech à l’étranger
 
 L’initiative French Tech a été mise en place par l’État en 2013 pour renforcer la dynamique et la structuration de l’écosystème startup français, intensifier son rayonnement international et attirer davantage de talents, entrepreneurs et investisseurs étrangers. Le MEAE, à travers la direction de la diplomatie économique, est partenaire fondateur de l’initiative dans son volet international et travaille de manière étroite avec le MEFR, notamment à travers la direction générale du Trésor et la Mission French Tech de la direction générale des Entreprises.
 
@@ -265,7 +265,7 @@ L’année 2021 est marquée par une mobilisation renforcée du MEAE et du MEFR,
 
 - une simplification des procédures pour l’obtention des Passeports Talents et French Tech Visas, et la création d’un réseau de correspondants French Tech dans l’ensemble des préfectures,
 
-## • la création de la French Tech International Community, regroupant à Station F les étrangers venus travailler dans une entreprise Tech en France.
+- la création de la French Tech International Community, regroupant à Station F les étrangers venus travailler dans une entreprise Tech en France.
 
 Le MEAE est engagé, au côté des administrations concernées, pour la mise en œuvre de cette stratégie  : l’ensemble des acteurs des réseaux de l’État français à l’étranger, services économiques, Business France, Bpifrance, ainsi que les Communautés French Tech, sont mobilisés pour promouvoir l’écosystème French Tech, identifier des talents tech pertinents et les accompagner dans les procédures administratives pour se rendre en France.
 
@@ -1027,8 +1027,6 @@ Ces dispositifs permettent aux entreprises de mieux faire face aux risques liés
 - les procédures prévues aux articles L. 4321 à L. 432-5 du code des assurances (assurance-crédit, garantie des projets stratégiques et assurance investissement, assurance prospection, garantie de change, garantie du risque économique, garantie du risque exportateur) ; elles sont gérées par Bpifrance Assurance Export, filiale du groupe Bpifrance SA, qui intervient au nom, pour le compte et sous le contrôle de l’État ;
 
 - la procédure de stabilisation de taux d’intérêt de crédits à l’exportation, prévue à l’article 41 de la loi n° 971239 du 29 décembre 1997 de finances rectificative pour 1997. Natixis gère cette procédure, avec la garantie de l’État.
-
-•
 
 ## PRÉSENTATION DES CRÉDITS CONCOURANT A LA POLITIQUE TRANSVERSALE
 

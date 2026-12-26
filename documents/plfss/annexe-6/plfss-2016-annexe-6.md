@@ -782,7 +782,7 @@ A ce titre, deux mécanismes permettent d’assurer la neutralité de ces flux f
 
 ### 2.3.1. Une situation initiale dégradée
 
-• Les réformes de 2006 et 2007 et l’apurement de la dette entre l’Etat et la sécurité sociale
+- Les réformes de 2006 et 2007 et l’apurement de la dette entre l’Etat et la sécurité sociale
 
 En 2007, la Caisse de la dette publique (CDP), qui détenait 5,1 Md€ de titres émis par l'ACOSS, a abandonné cette créance, en contrepartie de l'abandon de créances du même montant détenues par le régime général de sécurité sociale sur l'État au titre de retards accumulés dans la prise en charge de certains dispositifs (compensation d'exonérations de cotisations sociales, aide médicale d'État, allocation de parent isolé, etc.). Cette opération avait commencé en 2006 : la CDP avait alors reçu une dotation de l'État de 5 Md€ pour acheter des titres émis par l'ACOSS. Pour les administrations publiques dans leur ensemble, comme pour les seules administrations de sécurité sociale, les deux abandons de créance de 2007 se neutralisaient mais contribuaient à un renforcement de la neutralité des flux entre l’Etat et les organismes de sécurité sociale.
 

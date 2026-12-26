@@ -2030,11 +2030,11 @@ Dans le cadre de la loi de financement de la sécurité sociale pour 2019, compt
 
 Toutefois, le dispositif transitoire mis en place temporairement pour les années 2019-2020, puis prolongé jusqu’à fin 2022, a procédé à l’alignement du champ des cotisations exonérées sur celui des allègements généraux et la modification du plateau d’exonération dans les conditions suivantes :
 
-· exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019),
+- exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019),
 
-· puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019),
+- puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019),
 
-· et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
+- et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2024 Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt Justification au premier euro Programme n° 149 65 -->
@@ -4616,7 +4616,9 @@ Sur le plan de la surveillance et de la notification des maladies, la LSA impliq
 
 ###### Contrôles d’établissements (centres de volailles) : 0,3 M€
 
-La réglementation européenne via la directive 2009/158 relative aux conditions de police sanitaire régissant les échanges intra-communautaires et les importations en provenance des pays tiers de volailles et œufs à couver et la LSA prévoient que : • Les établissements de volailles réalisant des échanges intra UE d’œufs à couver, de poussins d’un jour (couvoirs), de volailles de reproduction et de rente soient agréés. Les œufs à couver doivent également, pour être soumis aux échanges, provenir d’exploitations de volailles reproductrices également agréées
+La réglementation européenne via la directive 2009/158 relative aux conditions de police sanitaire régissant les échanges intra-communautaires et les importations en provenance des pays tiers de volailles et œufs à couver et la LSA prévoient que :
+
+- Les établissements de volailles réalisant des échanges intra UE d’œufs à couver, de poussins d’un jour (couvoirs), de volailles de reproduction et de rente soient agréés. Les œufs à couver doivent également, pour être soumis aux échanges, provenir d’exploitations de volailles reproductrices également agréées
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 Justification au premier euro PLF 2024 -->
@@ -4931,7 +4933,9 @@ Ainsi, le ministère de l’Agriculture et de la Souveraineté alimentaire (MASA
 
 La mise en œuvre de cette réforme de la gouvernance sanitaire des aliments s’effectue en plusieurs étapes jusqu’au 1er janvier 2024. Aussi, le transfert du pilotage en administration centrale est déjà effectif depuis le 1er janvier 2023. Dans les services départementaux (DD(ETS)PP et DDPP), les agents de la consommation, de la concurrence et de la répression des fraudes (CCRF) se retireront progressivement des contrôles de sécurité alimentaire. Les contrôles de sécurité alimentaire seront ainsi assurés au fur et à mesure par les seuls agents du
 
-MASA suivant le calendrier ci-après : • au 1er septembre 2023, les agents du ministère de l’agriculture et de la souveraineté alimentaire en services déconcentrés (DRAAF, DAAF et DD(ETS)PP) reprennent les missions de contrôle des établissements de transformation; les contrôles des établissements de remise directe (commerces de bouche, restaurants commerciaux, GMS,…) resteront conjointement réalisés avec les agents de la DGCCRF tout au long de l’année 2023 ;
+MASA suivant le calendrier ci-après :
+
+- au 1er septembre 2023, les agents du ministère de l’agriculture et de la souveraineté alimentaire en services déconcentrés (DRAAF, DAAF et DD(ETS)PP) reprennent les missions de contrôle des établissements de transformation; les contrôles des établissements de remise directe (commerces de bouche, restaurants commerciaux, GMS,…) resteront conjointement réalisés avec les agents de la DGCCRF tout au long de l’année 2023 ;
 
 - au 1er janvier 2024, la police unique de sécurité sanitaire en matière d’alimentation humaine et animale et pour l’ensemble des enjeux sanitaires et des établissements concernés sera pleinement assurée par la DGAL et ses services déconcentrés.
 
@@ -7585,11 +7589,11 @@ Dans le cadre de la loi de financement de la sécurité sociale pour 2019, compt
 
 Toutefois, le dispositif transitoire mis en place temporairement pour les années 2019-2020, puis prolongé jusqu’à fin 2022, a procédé à l’alignement du champ des cotisations exonérées sur celui des allègements généraux et la modification du plateau d’exonération dans les conditions suivantes :
 
-· exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019),
+- exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019),
 
-· puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019),
+- puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019),
 
-· et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
+- et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
 
 Le coût de la mesure est compensé intégralement, à la MSA et à l’UNEDIC au poids des cotisations, par le MASA à hauteur de 578 M€ pour 2024, dont 423 M€ sur ce programme.
 

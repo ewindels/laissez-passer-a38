@@ -163,23 +163,23 @@ Conformément à la priorité donnée à la Justice par le Président de la Rép
 
 Les crédits programmés permettront de financer les réformes et les priorités du Gouvernement :
 
-– contribuer activement à la lutte contre le terrorisme (renforcement des capacités d’enquête, sécurisation des sites, prévention de la radicalisation, renseignement pénitentiaire) ;
+- contribuer activement à la lutte contre le terrorisme (renforcement des capacités d’enquête, sécurisation des sites, prévention de la radicalisation, renseignement pénitentiaire) ;
 
-– poursuivre la mise en œuvre de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, avec la création de 27 emplois de magistrat et 200 emplois dans les services pénitentiaires d’insertion et de probation, faisant suite aux recrutements de 400 agents en 2014 et de 300 agents en 2015 dans ces services  ;
+- poursuivre la mise en œuvre de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, avec la création de 27 emplois de magistrat et 200 emplois dans les services pénitentiaires d’insertion et de probation, faisant suite aux recrutements de 400 agents en 2014 et de 300 agents en 2015 dans ces services ;
 
-– transformer l’institution judiciaire par la mise en œuvre des quinze actions pour la « Justice du 21ème siècle », dont le projet de loi sera discuté au Parlement à l’automne 2015 et qui bénéficie d’ores et déjà de 93 créations d’emplois en 2016 ;
+- transformer l’institution judiciaire par la mise en œuvre des quinze actions pour la « Justice du 21ème siècle », dont le projet de loi sera discuté au Parlement à l’automne 2015 et qui bénéficie d’ores et déjà de 93 créations d’emplois en 2016 ;
 
-– conduire une réforme profonde et ambitieuse de l’aide juridique, qui bénéficiera de 25 M€ de ressources extrabudgétaires supplémentaires ;
+- conduire une réforme profonde et ambitieuse de l’aide juridique, qui bénéficiera de 25 M€ de ressources extrabudgétaires supplémentaires ;
 
-– poursuivre le renforcement de la politique d’aide aux victimes, avec un budget augmentant cette année encore de 18 % ;
+- poursuivre le renforcement de la politique d’aide aux victimes, avec un budget augmentant cette année encore de 18 % ;
 
-– réaffirmer l’ambition éducative de la justice des mineurs, avec le projet de réforme en profondeur de l’ordonnance du 2 février 45 et la création de 60 emplois supplémentaires ;
+- réaffirmer l’ambition éducative de la justice des mineurs, avec le projet de réforme en profondeur de l’ordonnance du 2 février 45 et la création de 60 emplois supplémentaires ;
 
-– maintenir un programme immobilier ambitieux de construction et de réhabilitation, tant dans le champ pénitentiaire que judiciaire, avec notamment l’ouverture de 431 M€ d’autorisations d’engagement pour le lancement de nouvelles opérations pénitentiaires importantes et de 50 M€ pour démarrer le projet de rénovation du palais de justice historique de l’Île de la Cité ;
+- maintenir un programme immobilier ambitieux de construction et de réhabilitation, tant dans le champ pénitentiaire que judiciaire, avec notamment l’ouverture de 431 M€ d’autorisations d’engagement pour le lancement de nouvelles opérations pénitentiaires importantes et de 50 M€ pour démarrer le projet de rénovation du palais de justice historique de l’Île de la Cité ;
 
-– poursuivre la modernisation informatique du ministère afin de renforcer l’efficacité des enquêtes (plate-forme nationale des interceptions judiciaires), des procédures (PORTALIS en matière civile et CASSIOPEE en matière pénale) et de la gestion (HARMONIE) grâce à des transmissions et des traitements dématérialisés permettant par ailleurs des gains d’efficience et de qualité ;
+- poursuivre la modernisation informatique du ministère afin de renforcer l’efficacité des enquêtes (plate-forme nationale des interceptions judiciaires), des procédures (PORTALIS en matière civile et CASSIOPEE en matière pénale) et de la gestion (HARMONIE) grâce à des transmissions et des traitements dématérialisés permettant par ailleurs des gains d’efficience et de qualité ;
 
-– rénover les statuts des personnels, avec une enveloppe catégorielle de 10,3 M€ permettant de mettre en œuvre la réforme du statut des greffiers et greffiers en chef et d’engager celle des éducateurs, des chefs de service éducatif, des directeurs des services pénitentiaires et de la filière technique de la direction de l'administration pénitentiaire (DAP).
+- rénover les statuts des personnels, avec une enveloppe catégorielle de 10,3 M€ permettant de mettre en œuvre la réforme du statut des greffiers et greffiers en chef et d’engager celle des éducateurs, des chefs de service éducatif, des directeurs des services pénitentiaires et de la filière technique de la direction de l'administration pénitentiaire (DAP).
 
 Le ministère de la Justice s’investit cependant pleinement dans l’effort collectif de redressement des finances publiques. Ainsi :
 
@@ -467,9 +467,9 @@ Pour les programmes 166, 107 et 310, les crédits des actions supports sont dév
 
 -programme 166 :
 
-● les crédits de titre 2, de titre 6 et une partie des crédits de titre 3 de l’action 6 « soutien », hors déversement au profit du programme 101, sont répartis sur les actions 1 « traitement et jugement des contentieux civils », 2 « conduite de la politique pénale et jugement des affaires pénales », 3 « cassation », 5 « enregistrement des décisions judiciaires » et 7 « formation » ;
+- les crédits de titre 2, de titre 6 et une partie des crédits de titre 3 de l’action 6 « soutien », hors déversement au profit du programme 101, sont répartis sur les actions 1 « traitement et jugement des contentieux civils », 2 « conduite de la politique pénale et jugement des affaires pénales », 3 « cassation », 5 « enregistrement des décisions judiciaires » et 7 « formation » ;
 
-● l’ensemble des crédits de l’action 7 « formation », hors déversement au profit du programme 101, sont répartis sur les actions 1, 2, 3 et 5  ;
+- l’ensemble des crédits de l’action 7 « formation », hors déversement au profit du programme 101, sont répartis sur les actions 1, 2, 3 et 5 ;
 
 -l’action 4 « soutien et formation » du programme 107 se déverse sur les actions 1 « garde et contrôle des personnes placées sous main de justice » et 2 « accueil et accompagnement des personnes placées sous main de justice » ;
 
@@ -776,17 +776,11 @@ Enfin, s’agissant de l’âge moyen du stock, on constate une baisse pour atte
 
 Des leviers d’action continuent d’être utilisés tels que :
 
-– le recours aux services de la cellule VIA Justice pour rationaliser l’organisation des services, éviter les
+- le recours aux services de la cellule VIA Justice pour rationaliser l’organisation des services, éviter les doublons, favoriser les mutualisations d’effectifs, développer la spécialisation des tâches, diffuser les bonnes pratiques, etc. ;
 
-doublons, favoriser les mutualisations d’effectifs, développer la spécialisation des tâches, diffuser les bonnes pratiques, etc. ;
+- le recours aux nouvelles technologies : généralisation de la mise en état électronique et de la communication électronique avec les barreaux, numérisation des dossiers volumineux, etc.
 
-– le recours aux nouvelles technologies : généralisation de la mise en état électronique et de la communication
-
-électronique avec les barreaux, numérisation des dossiers volumineux, etc.
-
-– l’expérimentation des SAUJ (services d’accueil unique des justiciables), dans 6 TGI, 17 TI et 10 CPH doit
-
-permettre de traiter plus efficacement les procédures : en effet,la centralisation de toutes les demandes des justiciables en un point bien identifié, avec des greffiers qui renseigneront les justiciables et qui pourront d’ores et déjà accomplir un certain nombre de formalités outre qu’elle facilitera l’accès à la justice sera source de gain d’emplois et permettra le redéploiement des effectifs dans les services.
+- l’expérimentation des SAUJ (services d’accueil unique des justiciables), dans 6 TGI, 17 TI et 10 CPH doit permettre de traiter plus efficacement les procédures : en effet,la centralisation de toutes les demandes des justiciables en un point bien identifié, avec des greffiers qui renseigneront les justiciables et qui pourront d’ores et déjà accomplir un certain nombre de formalités outre qu’elle facilitera l’accès à la justice sera source de gain d’emplois et permettra le redéploiement des effectifs dans les services.
 
 La prévision pour 2016 est fixée à 10,5 mois.
 
@@ -4433,9 +4427,7 @@ La DAP évalue le montant prévisionnel des AE qui restent à couvrir par des CP
 
 La prévision du solde des engagements non couverts par des CP au 31 décembre 2015 intègre :
 
-- les crédits destinés à l'ensemble des marchés de gestion déléguée jusqu'à épuisement des AE positionnées
-
-dans CHORUS sur les engagements juridiques pour 2772,7 M€ ;
+- les crédits destinés à l'ensemble des marchés de gestion déléguée jusqu'à épuisement des AE positionnées dans CHORUS sur les engagements juridiques pour 2772,7 M€ ;
 
 - les loyers du titre 5 dus au titre des contrats de partenariat (lot 1 à 3 et lots A et B du NPI) pour 1 664,3 M€ ;
 
@@ -6331,11 +6323,11 @@ Pour aller plus loin, la garde des sceaux a engagé le 16 décembre 2014 une lar
 
 L’économie générale de la réforme est la suivante :
 
-– refonte du dispositif pour le rendre plus juste, plus simple et mieux adapté aux situations locales : l’unité de valeur sera généralisée à toute l’aide juridique et revalorisée à 24,20 € HT (soit +8% par rapport au montant actuel), la modulation géographique actuelle de l’unité de valeur sera remplacée par une contractualisation entre les juridictions et les barreaux permettant une rétribution complémentaire des avocats, selon des principes déterminés dans un décret en Conseil d’État ;
+- refonte du dispositif pour le rendre plus juste, plus simple et mieux adapté aux situations locales : l’unité de valeur sera généralisée à toute l’aide juridique et revalorisée à 24,20 € HT (soit +8% par rapport au montant actuel), la modulation géographique actuelle de l’unité de valeur sera remplacée par une contractualisation entre les juridictions et les barreaux permettant une rétribution complémentaire des avocats, selon des principes déterminés dans un décret en Conseil d’État ;
 
-– relèvement du plafond de ressources d’accès à l’aide juridictionnelle totale pour le porter à 1 000 € et relèvement, à due proportion, du plafond de l'aide juridictionnelle partielle ; près de 100.000 nouveaux justiciables seront ainsi éligibles à ce dispositif ;
+- relèvement du plafond de ressources d’accès à l’aide juridictionnelle totale pour le porter à 1 000 € et relèvement, à due proportion, du plafond de l'aide juridictionnelle partielle ; près de 100.000 nouveaux justiciables seront ainsi éligibles à ce dispositif ;
 
-– développement du recours aux modes de règlements alternatifs des litiges.
+- développement du recours aux modes de règlements alternatifs des litiges.
 
 Cette réforme ambitieuse, d’un coût de 25 M€ en 2016 et 50 M€ en année pleine, sera financée par l’augmentation des ressources affectées au Conseil national des barreaux et par une contribution de la profession d’avocat.
 
@@ -6435,9 +6427,9 @@ La prévision pour 2016 ainsi que la cible pour 2017 sont justifiées par la dif
 
 Deux indicateurs ont été retenus afin d’améliorer l’allocation des ressources, budgétaires et humaines, consacrées à l’aide juridictionnelle. Le premier indicateur concerne le coût de traitement d’un dossier d’aide juridictionnelle par les BAJ, depuis le dépôt de la demande jusqu’à la décision, quelle que soit sa nature (admission, rejet, caducité, retrait). Le second indicateur porte sur le recouvrement des sommes avancées par l’État au titre de l’aide juridictionnelle. Il répond au souci d’une bonne gestion des deniers de l’État. Il répond également à un souci de traitement équitable des justiciables. Cet indicateur mesure le taux des dépenses mises en recouvrement contre la partie condamnée aux dépens ou qui perd son procès dès lors que celle-ci n’est pas bénéficiaire de l’aide juridictionnelle, ou contre le bénéficiaire de l’aide juridictionnelle lorsque cette aide lui a été retirée par décision du BAJ ou de la juridiction saisie. Les dépenses d’aide juridictionnelle recouvrables contre la partie condamnée aux dépens correspondent à la rétribution des auxiliaires de justice prêtant leur concours au titre de l’aide juridictionnelle ou aux frais de procédure avancés par l’État en matières civile et administrative et d’assistance de parties civiles. Ne sont pas recouvrables :
 
-– les frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique,
+- les frais de justice criminelle, correctionnelle ou de police, selon les dispositions de l’article 43 de la loi n° 91-647 du 10 juillet 1991 relative à l’aide juridique,
 
-– la rétribution des auxiliaires de justice prêtant leur concours au bénéficiaire de l’aide juridictionnelle témoin assisté, mis en examen, prévenu, accusé, condamné ou lorsqu’il fait l’objet de la procédure de comparution sur reconnaissance préalable de culpabilité, selon les dispositions de l’article 47 de la loi précitée.
+- la rétribution des auxiliaires de justice prêtant leur concours au bénéficiaire de l’aide juridictionnelle témoin assisté, mis en examen, prévenu, accusé, condamné ou lorsqu’il fait l’objet de la procédure de comparution sur reconnaissance préalable de culpabilité, selon les dispositions de l’article 47 de la loi précitée.
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès au droit et à la justice Programme n° 101 173 -->
@@ -6484,9 +6476,9 @@ Source des données :
 
 - Pour les dépenses recouvrables de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / statistique chiffres-clés
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFiP ou DRFiP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6767,9 +6759,9 @@ Les crédits prévus pour 2016 permettent de mettre en œuvre une réforme en pr
 
 - l’instauration d’un nouveau barème :
 
-○ unifiant le socle des différentes aides juridiques (rétributions des avocats pour leurs interventions lors d’instances juridictionnelles (aide juridictionnelle « stricto sensu ») et lors de procédures non juridictionnelles ainsi que les rétributions des autres auxiliaires de justice, à l’exception des experts), en les définissant comme le produit d’une unité de valeur et d’un nombre d’unités de valeur ;
+- unifiant le socle des différentes aides juridiques (rétributions des avocats pour leurs interventions lors d’instances juridictionnelles (aide juridictionnelle « stricto sensu ») et lors de procédures non juridictionnelles ainsi que les rétributions des autres auxiliaires de justice, à l’exception des experts), en les définissant comme le produit d’une unité de valeur et d’un nombre d’unités de valeur ;
 
-○ qui sera rendu plus complet, cohérent et équitable en révisant le nombre d’UV associé à chaque procédure ;
+- qui sera rendu plus complet, cohérent et équitable en révisant le nombre d’UV associé à chaque procédure ;
 
 - la revalorisation de l’unité de valeur de référence dont le montant passe de 22,50 € HT à 24,20 € HT ;
 
@@ -6777,11 +6769,11 @@ Les crédits prévus pour 2016 permettent de mettre en œuvre une réforme en pr
 
 - la mise en place d’une contractualisation unique entre les juridictions et les barreaux. Au niveau de chaque barreau, il sera possible :
 
-○ de mettre en œuvre des actions organisationnelles ou de formation afin de renforcer la qualité des interventions effectuées par les avocats du barreau ;
+- de mettre en œuvre des actions organisationnelles ou de formation afin de renforcer la qualité des interventions effectuées par les avocats du barreau ;
 
-○ de prendre en compte les contraintes locales sur la réalisation des missions, l'engagement particulier de barreaux d'avocats en faveur des plus démunis, la technicité de certains contentieux, la volonté de mettre l'accent sur tel ou tel type de contentieux, etc.
+- de prendre en compte les contraintes locales sur la réalisation des missions, l'engagement particulier de barreaux d'avocats en faveur des plus démunis, la technicité de certains contentieux, la volonté de mettre l'accent sur tel ou tel type de contentieux, etc.
 
-○ de compléter la rétribution versée à l’avocat en application du barème, selon des critères définis en considération des spécificités locales (forfaitisation ou ajustement du nombre d’unité de valeur) ;
+- de compléter la rétribution versée à l’avocat en application du barème, selon des critères définis en considération des spécificités locales (forfaitisation ou ajustement du nombre d’unité de valeur) ;
 
 - le relèvement du plafond d’admission à l’aide juridictionnelle (actuellement 941 € pour une personne seule) à 1 000 € afin d’améliorer significativement l’accès à la justice et l’indexation de ce plafond sur l’inflation pour garantir son adéquation de manière pérenne ;
 
@@ -7095,7 +7087,7 @@ Une dotation de 1,25 M€ servira :
 
 - à renouveler, pour un an, les conventions d’objectifs conclues par le ministère de la justice avec les fédérations et les associations nationales
 
-○ qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou à des groupes de travail chargés de faire des propositions d’amélioration de la situation des victimes, ○ ou qui animent des réseaux locaux d’associations, ○ ou qui participent à des travaux de réflexion sur le droit pénal et sur les victimes, ○ ou qui interviennent dans des domaines spécifiques (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.) ;
+- qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou à des groupes de travail chargés de faire des propositions d’amélioration de la situation des victimes, ○ ou qui animent des réseaux locaux d’associations, ○ ou qui participent à des travaux de réflexion sur le droit pénal et sur les victimes, ○ ou qui interviennent dans des domaines spécifiques (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.) ;
 
 - à mener des actions de modernisation de la politique d’aide aux victimes, y compris dans le domaine de la communication (communication sur les dispositifs existants, sur la justice restaurative, etc.).
 

@@ -2514,11 +2514,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 2 150 269 727 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5228,11 +5224,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 7 387 576 156 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6429,7 +6421,7 @@ Si le secteur public garde le monopole de missions régaliennes (évaluation des
 
 Le nouveau cadre posé par le CJPM permet de mener une réflexion sur l’offre et sur l’efficience des dispositifs de prise en charge de la PJJ vis-à-vis des besoins des mineurs. En 2024, la DPJJ a poursuivi la mise en œuvre de trois plans d’action structurants initiés en 2023 :
 
-##### • Sur le milieu ouvert Le milieu ouvert garantit la cohérence du suivi du mineur par la désignation d’un éducateur référent.
+- Sur le milieu ouvert Le milieu ouvert garantit la cohérence du suivi du mineur par la désignation d’un éducateur référent.
 
 Présents dans les juridictions, dans l’environnement familial du mineur, dans les structures d’hébergement et en détention, les professionnels du milieu ouvert sont en première ligne dans la mise en œuvre du CJPM. En 2023, un contrôle thématique national a mesuré l’impact de la réforme du CJPM sur le fonctionnement des services de milieu ouvert. A l’issue, la DPJJ a initié une réflexion collective pour « Repenser le Milieu Ouvert (RMO) à l’aune du CJPM ». Initiée en 2024, cette démarche a pour objectifs de :
 
@@ -6439,7 +6431,7 @@ Présents dans les juridictions, dans l’environnement familial du mineur, dans
 
 - Mesurer la charge réelle des éducateurs pour alimenter la réflexion sur les critères d’allocation d’emploi.
 
-##### • Sur le placement
+##### Sur le placement
 
 La DPJJ a conclu en 2022 ses États généraux du placement, dont l’objectif était d’améliorer l’offre de placement au pénal, et garantir un cadre sécurisé pour les mineurs placés et les professionnels. Le plan d’action placement 2023-2027 vise une meilleure préparation des orientations de placement et un assouplissement du fonctionnement des structures d’hébergement. Deux actions issues de ce plan ont débuté en 2024 :
 
@@ -7037,7 +7029,7 @@ En 2024, la DPJJ dispose de 18 CEF relevant du secteur public. Pour chacun d’e
 
 ##### Exécution 2024 / CEF
 
-##### • CENTRES ÉDUCATIFS RENFORCÉS (CER)
+##### CENTRES ÉDUCATIFS RENFORCÉS (CER)
 
 En 2024, la DPJJ dispose de 4 CER relevant du secteur public. 11 ETP, dont 1 responsable d’unité éducative, 1 adjoint administratif, et 9 éducateurs sont affectés à chacun des 4 CER. En 2024, les dépenses sur le titre 2 s’élèvent à 3,4 M€ soit 90 % du coût budgétaire total. Les dépenses hors titre 2 s’élèvent à 0,4 M€.
 
@@ -7644,11 +7636,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 85 666 893 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8907,11 +8895,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8995,9 +8979,11 @@ Les crédits consommés pour l’aide juridictionnelle se décomposent de la man
 
 Les dépenses de l’action « aide juridictionnelle » concernent : 1 – les avocats qui ont été rétribués, via les caisses des règlements pécuniaires des avocats (CARPA), pour leurs interventions :
 
-● A l’occasion d’un contentieux porté devant une juridiction, d’une médiation ou d’un divorce par consentement mutuel sous seing privé, ● Au cours de gardes à vue, de retenues et d’auditions libres, ● En matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
+- A l’occasion d’un contentieux porté devant une juridiction, d’une médiation ou d’un divorce par consentement mutuel sous seing privé,
+- Au cours de gardes à vue, de retenues et d’auditions libres,
+- En matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
 
-● En matière d’assistance aux détenus ; 2 – les autres auxiliaires de justice rétribués pour leurs interventions à l’occasion d’un contentieux porté devant une juridiction ; 3 – des barreaux pour la mise en œuvre d’une convention locale relative à l’aide juridique ;
+- En matière d’assistance aux détenus ; 2 – les autres auxiliaires de justice rétribués pour leurs interventions à l’occasion d’un contentieux porté devant une juridiction ; 3 – des barreaux pour la mise en œuvre d’une convention locale relative à l’aide juridique ;
 
 4 – l’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats. La décomposition des crédits d’intervention consommés en 2024 par types de bénéficiaires est la suivante :
 
@@ -11734,11 +11720,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 247 236 719 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13879,11 +13861,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 5 360 229 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

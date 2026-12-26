@@ -670,11 +670,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 4 324 569 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1228,11 +1224,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 41 333 545 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1423,7 +1415,7 @@ L'instruction du solde d'un projet a conduit le bénéficiaire d'une subvention 
 
 Il a pour objectif la production de connaissances et de solutions finalisées pour lever les situations d’impasse où aucune alternative appropriée à l’usage d’herbicides à base de glyphosate n’est encore actuellement disponible. Il s’agit ainsi de développer des solutions de substitution, ne faisant pas appel à des produits chimiques de synthèse, et/ou de reconception des systèmes de culture permettant l’abandon de glyphosate, tout en prenant en compte la performance socioéconomique des exploitations, les enjeux du changement climatique, la protection des cultures, la qualité sanitaire des productions au niveau de la récolte et de la première transformation et intégrant les questions d’organisation du travail, de sécurité et de santé sur l’exploitation. Cinq projets lauréats ont été subventionnés.
 
-##### • « L'enseignement agricole au service des transitions agro-écologiques » 250 000 € en AE et 4 000 € en CP :
+- « L'enseignement agricole au service des transitions agro-écologiques » 250 000 € en AE et 4 000 € en CP :
 
 Pour répondre à une des priorités du Plan Enseigner à produire autrement (EPA2), et accompagner la sortie du glyphosate des exploitations de l’enseignement agricole, un appel à projets interne à l’enseignement agricole "Accompagnement des établissements d’enseignement agricole vers la sortie du glyphosate" a été initié en 2021 avec pour objectif la mise en œuvre de solutions scientifiquement éprouvées pour arrêter définitivement l’usage d’herbicides à base de glyphosate dans les exploitations des établissements d’enseignement agricole toutes filières confondues. L’institut Agro est porteur du projet Glycos’EPA pour un montant de 250 000 €.
 

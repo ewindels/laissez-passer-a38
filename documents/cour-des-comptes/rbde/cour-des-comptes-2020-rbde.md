@@ -150,8 +150,6 @@ Si l’on excepte les rapports demandés par le Parlement ou par le Premier mini
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme leurs projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles. Il en va de même pour les projets de rapports publics.
 
-⁂
-
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, et composée de MM. Barbé, Guibert, Viola, Laboureix, Mme Périn, M. Rolland, Mme Fontaine, M. Chailland, Mme Soussia, M. Giannesini, Mme de Mazières, conseillers maîtres, et M. Guéné, conseiller maître en service extraordinaire. M. Ferriol, avocat général, représentait la procureure générale.
 
 <!-- p. 9 -->
@@ -168,8 +166,6 @@ extraordinaire, assisté de M. Vazeille, conseiller référendaire, M. Canivenc,
 Le contre-rapporteur était M. Laboureix, conseiller maître.
 
 Le projet de rapport a été examiné et approuvé, le 30 mars 2021, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Pierre Moscovici, Premier président, Mme Camby, rapporteure générale, MM. Morin, Andréani, Terrien, Mme Podeur, MM. Charpy et Gautier, présidents de chambre, Mme Hirsch de Kersauson, procureure générale, entendue en ses avis.
-
-⁂
 
 Le présent rapport repose notamment sur 60 notes d’exécution budgétaire (NEB) qui constituent des analyses par mission et par programme de l’exécution des crédits, trois analyses de l’exécution des recettes fiscales, des recettes non fiscales et des dépenses fiscales, et deux analyses de l’exécution des prélèvements sur recettes au profit des collectivités territoriales et de l’Union européenne.
 
@@ -551,8 +547,6 @@ Au total, les ouvertures de crédits sur le budget général s’élevaient à 1
 
 Dans ce projet de quatrième loi de finances rectificative, la prévision d’évolution du PIB en 2020 était de ‑ 11 %, comme dans la troisième loi de finances rectificative19. La prévision de recettes a été toutefois nettement réévaluée, à hauteur de 23,2 Md€, dont 22,0 Md€ pour les recettes fiscales20. Cette amélioration faisait plus que compenser les ouvertures de crédits (18,7 Md€) et la nouvelle dégradation du solde des comptes spéciaux21 (‑2,7 Md€). Le déficit du budget de l’État était ainsi légèrement revu à la baisse, de 1,8 Md€.
 
-⁂
-
 Les quatre lois de finances rectificatives ont ainsi apporté de très importantes modifications à la programmation de la loi de finances initiale :
 
 - les mesures de soutien aux ménages et aux entreprises ont vu leur poids augmenter au cours de l’année : les crédits ouverts sur le budget général ont ainsi été augmentés de 75,7 Md€ entre la loi de finances initiale et la quatrième loi de finances rectificative, dont 69,6 Md€ sur la mission Plan d’urgence face à la crise sanitaire ;
@@ -890,13 +884,9 @@ LES RÉSULTATS DE L’ANNÉE
 
 En ce qui concerne les comptes de concours financiers, deux comptes expliquent l’écart à la prévision initiale (‑ 4,2 Md€) :
 
-• le solde du compte Avances à divers services de l'État ou
+- le solde du compte Avances à divers services de l'État ou organismes gérant des services publics a été dégradé de 2,5 Md€ en cours d’année, car il a été sollicité pour apporter d’importantes avances à des opérateurs en difficulté : 1,2 Md€ au budget annexe Contrôle et exploitation aériens, 0,3 Md€ aux exploitants d’aérodromes et 1,2 Md€ à Île-de-France Mobilités ;
 
-organismes gérant des services publics a été dégradé de 2,5 Md€ en cours d’année, car il a été sollicité pour apporter d’importantes avances à des opérateurs en difficulté : 1,2 Md€ au budget annexe Contrôle et exploitation aériens, 0,3 Md€ aux exploitants d’aérodromes et 1,2 Md€ à Île-de-France Mobilités ;
-
-• le solde du compte Avances aux collectivités territoriales, en
-
-principe équilibré, a finalement été déficitaire de 2,7 Md€, en raison de moindres recouvrements de recettes.
+- le solde du compte Avances aux collectivités territoriales, en principe équilibré, a finalement été déficitaire de 2,7 Md€, en raison de moindres recouvrements de recettes.
 
 En sens inverse, le compte Prêts et avances à des particuliers ou à des organismes privés a bénéficié de deux recettes non prévues en loi de finances initiale, pour un montant total de 0,7 Md€.
 
@@ -1639,8 +1629,6 @@ Les remboursements à des contribuables de sommes indues à la suite de décisio
 
 En 2020, des décaissements massifs, plus élevés qu’en 2019 et que ce qui était attendu en LFI pour 2020, ont réduit les recettes fiscales nettes. Les principaux contentieux (et notamment les contentieux de série concernant les OPCVM et le précompte) ont ainsi minoré les recettes d’environ 6 Md€, soit près de 5,5 Md€ de plus qu’en 2019 et 4,7 Md€ de plus qu’attendu en LFI. Ces sommes incluent la restitution des droits indus et le versement d’intérêt moratoires qui, en raison de l’ancienneté des affaires, ont été particulièrement élevés (1,6 Md€).
 
-⁂
-
 S’il n’a pas été aussi massif qu’en 2009, l’effet de la crise sur les recettes fiscales de l’État est élevé. Ces dernières sont, en effet, inférieures de 37 Md€ à la prévision de la LFI. Après prise en compte des remboursements liés aux contentieux fiscaux (4,7 Md€), qui ont pesé sur l’exécution budgétaire, l’impact de la crise sanitaire sur les recettes fiscales peut être estimé à 32,3 Md€.
 
 ## II - Des recettes non fiscales globalement stables
@@ -1690,9 +1678,7 @@ Ainsi la crise sanitaire a eu pour conséquences, notamment :
 
 - l’absence de versement de dividendes par plus de la moitié des entreprises non financières qui en avaient distribué en 2019 (- 1,2 Md€) et la diminution de la contribution représentative de l’impôt sur les sociétés versée par la Caisse des dépôts et consignations (- 0,4 Md€) ;
 
-- un produit plus faible qu’attendu des amendes forfaitaires de circulation
-
-(- 0,2 Md€), compte tenu des restrictions mises en place en 2020, et des procédures de soutien au commerce extérieur (- 0,1 Md€) ;
+- un produit plus faible qu’attendu des amendes forfaitaires de circulation (- 0,2 Md€), compte tenu des restrictions mises en place en 2020, et des procédures de soutien au commerce extérieur (- 0,1 Md€) ;
 
 - l’absence de recettes au titre des prélèvements sur le fonds d’épargne de la Caisse des dépôts et consignations (- 0,4 Md€) ;
 
@@ -1776,9 +1762,7 @@ Source : Cour des comptes, à partir de Chorus
 
 Il est attendu de la mise en œuvre des programmes d’investissements d’avenir (PIA) des retours financiers pour l’État qui, pour certains, entrent dans le champ de ses recettes non fiscales. Tel est le cas pour :
 
-- le remboursement du financement80 apporté par l’État sous la forme
-
-de prêts81, d’avances et d’autres créances immobilisées ;
+- le remboursement du financement80 apporté par l’État sous la forme de prêts81, d’avances et d’autres créances immobilisées ;
 
 - le produit de certains actifs : dividendes des participations, intérêts des prêts et avances ;
 
@@ -2376,8 +2360,6 @@ LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 Au cours des années 2018 à 2020, la cible de dépenses pilotables a ainsi été légèrement sous-exécutée en première année (- 0,5 %), dépassée en deuxième année (+ 1,2 %) et fortement dépassée en dernière année (+ 5,7 %). Entre 2018 et 2020, la croissance des dépenses pilotables, qui devait être contenue à 1 %, s’est finalement établie à 11,4 %. Les mesures d’urgence (sur d’autres missions que la mission Plan d’urgence face à la crise sanitaire exclue des dépenses pilotables) n’expliquent qu’une part limitée de cet écart significatif à la trajectoire prévue.
 
 À cet égard, la Cour a préconisé, dans son rapport sur la gouvernance des finances publiques104, de dresser un bilan de l’exécution des trois années passées sous la forme d’une « exécution triennale » dans les lois de règlement. Ce dispositif permettrait d’évaluer tout à la fois l’exécution conforme des crédits et l’atteinte effective des objectifs de performance associés.
-
-⁂
 
 Au total, l’exécution 2020 est marquée par une hausse inédite des dépenses que n’explique pas uniquement la crise sanitaire. La poursuite de l’augmentation des dépenses non directement liées à la crise y contribue notablement. Ainsi, en dépit d’économies de constatation provoquées par le contexte sanitaire et une charge de la dette qui régresse, les dépenses du budget général de l’État ont augmenté de 15,5 % en 2020.
 
@@ -4012,15 +3994,15 @@ ANNEXES
 
 En 2020, plus de 130 impositions de toutes natures sont affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, pour un montant total de 40,3 Md€199 réparti comme suit (les règles d’arrondis sont susceptibles de faire apparaître des écarts) :
 
-• 18,1 Md€ aux organismes divers d’administrations centrale (ODAC) ;
+- 18,1 Md€ aux organismes divers d’administrations centrale (ODAC) ;
 
-• 1,5 Md€ au secteur local, dont :
+- 1,5 Md€ au secteur local, dont :
 
 - 1,4 Md€ aux organismes consulaires ;
 
 - 0,2 Md€ à des établissements publics locaux : centres de gestion de la fonction publique territoriale ;
 
-• 20,7 Md€ à diverses personnes morales, dont :
+- 20,7 Md€ à diverses personnes morales, dont :
 
 - 16,5 Md€ à des associations de divers secteurs et notamment de l’emploi et de la formation professionnelle (principalement les organismes paritaires collecteurs agréés) ;
 

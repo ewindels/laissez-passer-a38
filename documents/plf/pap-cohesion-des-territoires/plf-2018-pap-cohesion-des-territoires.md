@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1129,13 +1132,13 @@ Les allocations et aides sociales relevant de cette sous-action sont destinées 
 
 En 2018, les crédits destinés à cette dépense sont budgétés à hauteur de 32,9 M€ pour tenir compte de la réalité des dépenses constatées, qui se caractérisent par la baisse tendancielle du nombre de bénéficiaires toutes prestations confondues (à l’exception des bénéficiaires de l’allocation simple qui progressent).
 
-### · Les allocations et aides sociales versées aux personnes âgées sont constituées :
+- Les allocations et aides sociales versées aux personnes âgées sont constituées :
 
 - principalement de la prise en charge des frais de séjour en établissement d’hébergement pour personnes âgées sans domicile fixe ainsi que des prestations d’aide-ménagère, de frais de repas et d’allocation personnalisée d’autonomie (APA). Selon les données de l’enquête annuelle conduite par la DGCS auprès des services déconcentrés, le nombre de bénéficiaires dont les frais d’hébergement étaient pris en charge par l’État s’élevait à 1 392 fin 2016 (en baisse par rapport à l’année précédente), auxquels s’ajoutaient 433 bénéficiaires de prestations d’aide sociale.
 
 - d’une allocation simple d’aide à domicile pour les personnes âgées dont le montant est égal, à taux plein, au montant de l’allocation de solidarité aux personnes âgées (ASPA) versée à des personnes sans droit à une pension ou à un avantage de retraite. Le nombre de bénéficiaires était de 346 fin 2016 (contre 349 fin 2015). Le montant mensuel de l’aide a été revalorisé au 1er avril 2017. Le montant de l’allocation est fixé à 803 € mensuels pour une personne seule et à 1 247 € mensuels pour un couple.
 
-### · Les allocations et aides sociales versées aux personnes handicapées sont constituées :
+- Les allocations et aides sociales versées aux personnes handicapées sont constituées :
 
 - principalement de la prise en charge de frais de séjour en établissement d’hébergement pour personnes handicapées sans domicile fixe ainsi qu’éventuellement d’allocation compensatrice pour tierce personne et de frais de repas. Le nombre de bénéficiaires s’élevait fin 2016 à 568, dont 410 bénéficiaires au titre de la prise en charge des frais d’hébergement.
 
@@ -1257,7 +1260,7 @@ Cette enveloppe permet de financer également la démarche de consolidation des 
 
 Le dispositif d’hébergement d’urgence et les CHRS feront l’objet en 2018 d’une profonde évolution dans leur pilotage en vue de parvenir à une meilleure adaptation aux besoins des bénéficiaires et de favoriser un accès plus direct au logement.
 
-### · L’hébergement d’urgence : 826,6 M€
+### L’hébergement d’urgence : 826,6 M€
 
 Les crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres, etc.).
 
@@ -1282,7 +1285,7 @@ Pour tenir compte de ces tensions, les crédits consacrés aux dispositifs d’h
 
 De plus, le passage progressif de l’ensemble des dispositifs de l’hébergement, hors nuitées hôtelières, sous le régime de l’autorisation et de la tarification permettra d’engager une profonde restructuration du secteur de l’hébergement avec pour objectif d’améliorer les conditions d’accueil et d’accompagnement, ainsi que d’offrir une plus grande visibilité aux opérateurs.
 
-### · Les centres d’hébergement et de réinsertion sociale (CHRS) : 627,2 M€
+- Les centres d’hébergement et de réinsertion sociale (CHRS) : 627,2 M€
 
 Les CHRS constituent des établissements sociaux autorisés au sens de l’article L. 312-1 du code de l’action sociale et des familles. Ils accueillent, hébergent et accompagnent la réinsertion sociale de personnes en grande difficulté. Ils assurent plusieurs missions, même si tous n’assurent pas nécessairement l’ensemble de celles-ci :
 
@@ -1344,7 +1347,7 @@ En 2018, le montant prévu pour l’AGLS est stable par rapport à la LFI 2017. 
 
 Au niveau national, au 31 décembre 2016, il existe 1 012 résidences sociales qui offrent plus de 97 213 places, auxquelles s’ajoutent 87 472 places en foyers (foyers de travailleurs migrants et foyers de jeunes travailleurs) qui ont vocation à moyen terme à être transformés en résidences sociales.
 
-### · L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT1) : 71,5 M€
+- L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT1) : 71,5 M€
 
 Ces crédits recouvrent l’allocation versée aux organismes logeant à titre temporaire des personnes défavorisées qui ne peuvent être hébergées en CHRS. Elle est destinée à couvrir, au moins partiellement, le loyer et les charges. Elle est forfaitaire, selon un barème variant en fonction de la taille du logement et de son implantation (3 zones).
 
@@ -1352,7 +1355,7 @@ La réforme budgétaire du dispositif ALT 1 a été introduite par l’article 4
 
 L’unification de la dépense au sein d’un support budgétaire unique permet d’apporter un meilleur suivi et une simplification dans la gestion des crédits du dispositif tout en assurant un pilotage resserré au niveau régional coordonné avec les autres dispositifs relevant du secteur Accueil, Hébergement et Logement.
 
-### · Autres actions : 14,3 M€
+### Autres actions : 14,3 M€
 
 Cette enveloppe de crédits est dédié au financement d’actions spécifiques d’accompagnement et d’aide à l’installation en faveur de certains publics réfugiés. Cette dotation assure notamment le financement de l’aide versée aux organismes accompagnateurs, d’un montant maximal de 1 830 € par réfugié.
 
@@ -2568,9 +2571,7 @@ Sous-indicateur 6-2-2  « Création de logements au sein de ces pôles »
 
 Source des données : Ministère de la transition écologique et solidaire / CGDD, base de données SITADEL (autorisations d’urbanisme délivrées) et INSEE (population municipale) Mode de calcul : le sous-indicateur vise à chiffrer le nombre de logements créés pour 1 000 habitants dans les territoires de développement d’intérêt national. Il est établi de la manière suivante :
 
-- Numérateur : nombre de logements autorisés (issus des permis de construire délivrés) pour l’année n, sur le territoire des communes couvertes en
-
-tout ou partie par  le territoire de compétence d’un établissement public d’aménagement  (EPA) ;
+- Numérateur : nombre de logements autorisés (issus des permis de construire délivrés) pour l’année n, sur le territoire des communes couvertes en tout ou partie par le territoire de compétence d’un établissement public d’aménagement (EPA) ;
 
 - Dénominateur : population INSEE pour l’année n-2 (soit l’année la plus récemment connue), sur le même périmètre divisé par 1000. Le périmètre concerné porte sur les communes relevant en tout ou partie des 11 pôles existant actuellement. Depuis 2017, leur nombre de communes est passé de 200 à 177 suite à la fusion de l’EPA Plaine de France et de Grand Paris Aménagement (retrait de 40 communes) et l’extension du périmètre d’intervention de l’EPA Marne (ajout de 17 communes). En s’étalonnant à 1 000 habitants, ce sous-indicateur permet de comparer le résultat des communes dotées d’un EPA à celui constaté ou visé sur la France entière (soit 500 000 logements rapportés à la population, correspondant à 7,7 logements pour 1000 habitants). Pour les EPA franciliens, il est également possible de prendre en compte le résultat moyen en Île-de-France (soit, pour les 70 000 logements 5,9 logements pour 1000 habitants).
 

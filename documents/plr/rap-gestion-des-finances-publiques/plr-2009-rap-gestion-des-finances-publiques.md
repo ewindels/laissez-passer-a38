@@ -1887,7 +1887,7 @@ Commentaires techniques Unités de mesure : Les effectifs de gestionnaires sont 
 
 - les agents en position d’activité et imputés sur le plafond d’emploi - les contractuels (dont les « Berkani » de droit privé et public) - les agents des ministères financiers faisant l'objet d'une gestion partagée et imputés sur le PAE des ministères :
 
-→ agents mis à disposition « sortants » dont la rémunération est imputée sur le programme → agents détachés entrants → militaires → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion). En revanche ne sont pas comptabilisés :
+- agents mis à disposition « sortants » dont la rémunération est imputée sur le programme → agents détachés entrants → militaires → agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion). En revanche ne sont pas comptabilisés :
 
 - les personnels de statut d’administration centrale, - les mises à disposition « entrantes » gratuites, - les mises à disposition « sortantes » dont la rémunération est imputée sur un autre programme, - les détachés sortants, - les disponibilités, - les positions hors cadre, - les agents en congé longue durée ou grave maladie, en congé parental, congé formation (non fractionné), en position d’appel de préparation à la défense et de réserve. La diminution du ratio de 2008 à 2009 s’explique en priorité par une diminution proportionnellement plus forte des effectifs gérants que des effectifs gérés. L’administration s’est assurée que les suppressions d’emplois impactent à la fois les effectifs gérants et les effectifs gérés.
 
@@ -3037,9 +3037,7 @@ Le poids des dépenses « Informatique » (51 %) sur ce bloc de dépenses est la
 
 Le fléchissement du poste « affranchissement » s’explique notamment par le déplacement des dépenses d’affranchissement informatique, initialement budgétées sur cette action mais qui ont pu faire l’objet d’une imputation directe sur l’action 03 ;
 
-- diverses autres dépenses (22 % soit 97 M€) : travaux d’impression (33,1 M€), frais d’huissier et de justice
-
-(31,3 M€), frais bancaires (12 M€), honoraires (7,8 M€) et diverses autres charges externes (13,4 M€). c) moyens de fonctionnement (96,4 M€) :
+- diverses autres dépenses (22 % soit 97 M€) : travaux d’impression (33,1 M€), frais d’huissier et de justice (31,3 M€), frais bancaires (12 M€), honoraires (7,8 M€) et diverses autres charges externes (13,4 M€). c) moyens de fonctionnement (96,4 M€) :
 
 - frais de déplacement et frais de changement de résidence des agents (69 % soit 66,6 M€), - fournitures administratives (16 % soit 15,2 M€) - divers autres achats (15 % soit 14,6 M€) fournitures consommables, abonnements, documentations… Globalement, l’écart constaté entre la prévision (93,1 M€) et l’exécution (96,4 M€) n’est pas significatif. d) divers (35,4 M€) : Cette rubrique comprend notamment :
 
@@ -9917,9 +9915,7 @@ L’exécution retraitée des dépenses d’investissement de l’action n° 05 
 
 Les crédits de titre 5 consacrés à l’action n° 05 ont permis :
 
-- la poursuite du projet GAMMA-EMCS pour un montant de 1,04 M€ (CP). Le programme informatique GAMMA
-
-(Gestion de l’Accompagnement des Mouvements de Marchandises soumises à Accises) est la déclinaison nationale du projet européen de suivi informatisé des marchandises (alcools et boissons alcoolisées, tabacs et produits énergétiques) soumises à accises (Excise Movement Control System). Le déploiement de l’application GAMMA a débuté au printemps 2009 et s’est poursuivi tout au long de l’année. Le déploiement a été accompagné de multiples présentations locales des fonctionnalités de l’application aux professionnels du secteur concerné ;
+- la poursuite du projet GAMMA-EMCS pour un montant de 1,04 M€ (CP). Le programme informatique GAMMA (Gestion de l’Accompagnement des Mouvements de Marchandises soumises à Accises) est la déclinaison nationale du projet européen de suivi informatisé des marchandises (alcools et boissons alcoolisées, tabacs et produits énergétiques) soumises à accises (Excise Movement Control System). Le déploiement de l’application GAMMA a débuté au printemps 2009 et s’est poursuivi tout au long de l’année. Le déploiement a été accompagné de multiples présentations locales des fonctionnalités de l’application aux professionnels du secteur concerné ;
 
 - l’achèvement, pour un montant de 0,22 M€ en CP et 0,12 M€ en AE, du déploiement de l’application PABLO. Le projet PABLO a pour objectif la dématérialisation du visa de détaxe. L'expérimentation du système PABLO a eu lieu à partir de novembre 2007 à Roissy et le déploiement est ensuite intervenu sur l'ensemble des sites concernés.
 

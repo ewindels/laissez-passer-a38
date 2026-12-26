@@ -6973,9 +6973,7 @@ Précisions méthodologiques : Les recettes prises en compte ici sont celles des
 
 La recherche est un élément clé de l’amélioration de la qualité des prévisions météorologiques en raison de la complexité des phénomènes entrant en jeu dans l’évolution de l’atmosphère et du temps. Au-delà du thème de la modélisation opérationnelle du temps, le changement climatique et ses conséquences sont devenus une préoccupation centrale de la société et un thème essentiel de recherche. Météo-France a toujours maintenu une priorité importante aux actions de recherche et développement, y consacrant environ 10% de ses ressources et attachant une attention particulière à la coopération avec les institutions scientifiques du domaine :
 
-- avec les autres établissements de recherche nationaux : le CNRS et son Institut national des sciences de l’univers
-
-(INSU), l’Institut Pierre-Simon Laplace (IPSL) avec lequel Météo-France a présenté lors de la Conférence de Montréal de l’ONU sur le climat, les simulations climatiques qui seront réalisées par la France pour le rapport que produira le Groupe intergouvernemental d’experts sur l’évolution du climat (GIEC) en 2007 ;
+- avec les autres établissements de recherche nationaux : le CNRS et son Institut national des sciences de l’univers (INSU), l’Institut Pierre-Simon Laplace (IPSL) avec lequel Météo-France a présenté lors de la Conférence de Montréal de l’ONU sur le climat, les simulations climatiques qui seront réalisées par la France pour le rapport que produira le Groupe intergouvernemental d’experts sur l’évolution du climat (GIEC) en 2007 ;
 
 - avec nos partenaires européens dans différents projets soutenus par l’Union européenne, et dans le cadre du consortium international ALADIN pour le développement des futurs modèles de prévision numérique. La qualité des travaux conduits au sein du Centre de recherche de Météo-France se traduit d’abord directement sur la fiabilité de la prévision météorologique évaluée dans le cadre du premier indicateur de l’objectif n° 1 du programme et tout particulièrement le premier qui concerne de façon spécifique la prévision numérique opérationnelle. Par ailleurs, le Centre national de recherche météorologique fait l’objet de façon régulière d’une évaluation scientifique rigoureuse par le Comité scientifique consultatif de l’établissement présidé par une haute personnalité externe à Météo-France et dans le cadre de l’évaluation par le CNRS des équipes communes à Météo-France et à cet organisme. Sans naturellement pouvoir donner un éclairage complet sur le niveau des travaux de recherche conduits au sein de Météo-France, les deux indicateurs retenus permettent d’illustrer deux aspects de ces travaux, la production scientifique au travers des publications dans des revues de niveau international et la place de Météo-France dans la communauté scientifique nationale et internationale en indiquant le nombre de contrats. L’objectif en terme de nombre de publication par chercheur est maintenu à 1,25, le nombre de chercheurs étant lui-même susceptible de fluctuer. La cible correspond à la dernière année du contrat d’objectifs en cours. De nouvelles cibles seront fixées dans le cadre d’un nouveau contrat d’objectifs.
 
@@ -12271,11 +12269,7 @@ A la maîtrise de l’énergie et la sécurité d’approvisionnement, pierres a
 
 ### OBJECTIF 1 : Maîtriser l’énergie en réduisant la consommation et en développant l’usage des énergies renouvelables
 
-- INDICATEUR 1.1 : Effet des certificats d’économies d’énergie - INDICATEUR 1.2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie
-
-(ADEME) en matière d’utilisation rationnelle de l’énergie - INDICATEUR 1.3 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides
-
-de l’ADEME et du crédit d’impôt pour les particuliers
+- INDICATEUR 1.1 : Effet des certificats d’économies d’énergie - INDICATEUR 1.2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) en matière d’utilisation rationnelle de l’énergie - INDICATEUR 1.3 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
 <!-- p. 406 -->
 <!-- entete-page: 406 Énergie et matières premières Programme n° 174 PROJET ANNUEL DE PERFORMANCES PLF 2008 -->

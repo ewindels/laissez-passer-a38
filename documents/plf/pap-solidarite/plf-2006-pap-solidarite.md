@@ -916,7 +916,7 @@ Lors de leur arrivée en métropole, les rapatriés exerçant outre-mer une acti
 
 - Principaux moyens d’intervention : Depuis 2002, la CNAIR a pu accélérer le traitement des dossiers pour ce qui concerne l’instruction de leur éligibilité au dispositif (1ère phase). Des améliorations doivent être apportées pour ce qui est de l’élaboration des plans d’apurement des dettes (2ème phase) ; cela suppose notamment la mise en œuvre d’une coordination renforcée des échelons locaux. Une circulaire du Premier Ministre en date du 19 novembre 2004 a été adressée aux préfets et aux trésoriers payeurs généraux à cet effet.
 
-###### • Public bénéficiaire :
+- Public bénéficiaire :
 
 Les rapatriés réinstallés, leurs héritiers ou les enfants repreneurs des exploitations. Cette procédure doit permettre de résoudre les situations les plus difficiles d’environ 700 rapatriés réinstallés qui n’ont pas bénéficié pleinement des dispositifs antérieurs.
 
@@ -1638,9 +1638,7 @@ Le programme comprend trois actions relevant du responsable de programme :
 
 - Prise en charge sociale des demandeurs d’asile,
 
-- Intégration,
-
-et une action concernant une nouvelle autorité administrative indépendante : la Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE).
+- Intégration, et une action concernant une nouvelle autorité administrative indépendante : la Haute autorité de lutte contre les discriminations et pour l’égalité (HALDE).
 
 ### Présentation des actions
 
@@ -5300,9 +5298,7 @@ Cette action couvre 2 types de financements :
 
 - Les subventions nationales à des associations têtes de réseau intervenant en faveur des personnes handicapées. Il est demandé la reconduction des crédits 2005 d'un montant de 2,9 M€. En 2004, 2,7 M€ ont permis d'allouer des subventions à 45 associations pour un montant moyen de 60 450 €. Le montant minimum est de 3 000 € et celui le plus élevé concerne le Centre Technique National d’Études et de Recherches sur les Handicaps et les Inadaptations pour un montant de 1.771.265€. Hors cette dernière, le montant moyen est de 21 108 €.
 
-- Les financements alloués aux Centres Régionaux d’aide à l’Enfance et à l’Adolescence Inadaptée d’un montant de 2,25 M€
-
-(CREAI) et aux Centres d’Information pour la Surdité (CIS) pour un montant de 0,4 M€.
+- Les financements alloués aux Centres Régionaux d’aide à l’Enfance et à l’Adolescence Inadaptée d’un montant de 2,25 M€ (CREAI) et aux Centres d’Information pour la Surdité (CIS) pour un montant de 0,4 M€.
 
 - Les CREAI ont été créés en 1964 par arrêté ministériel. Au nombre de 20, ces structures sont reconnues dans leur rôle régional d'observation sociale, d'évaluation et d'étude car ils possèdent une technicité (méthodologie d'enquête) et une bonne connaissance du secteur social et médico-social. Les CREAI sont sollicités fréquemment par l'ensemble des acteurs (services de l'État, associations et institutions).
 
@@ -5637,9 +5633,7 @@ Le fonds d’indemnisation des victimes de l’amiante intervient, pour sa part,
 
 Ce programme de protection maladie se structure en trois actions :
 
-- la couverture maladie universelle complémentaire
-
-(CMUc) qui permet à des personnes ayant de faibles ressources d’être couvertes pour la partie de leurs dépenses de santé non prise en charge par les régimes obligatoires, dans des conditions définies par voie législative et réglementaire ;
+- la couverture maladie universelle complémentaire (CMUc) qui permet à des personnes ayant de faibles ressources d’être couvertes pour la partie de leurs dépenses de santé non prise en charge par les régimes obligatoires, dans des conditions définies par voie législative et réglementaire ;
 
 - l’aide médicale d’État (AME) permet aux personnes étrangères en situation irrégulière de recevoir les soins que nécessite leur état de santé dans un souci humanitaire ;
 
@@ -5718,9 +5712,9 @@ Indicateur n° 1 : Indice de satisfaction des bénéficiaires de la CMUc
 
 ###### Précisions méthodologiques : enquête de satisfaction des bénéficiaires de la CMUc
 
-###### ● Sources des données : Fonds CMU
+###### Sources des données : Fonds CMU
 
-###### ● Explication sur la construction de l’indicateur :
+- Explication sur la construction de l’indicateur :
 
 ###### Synthèse d’une enquête bi-annuelle menée par le fonds CMU visant à appréhender le degré de satisfaction des bénéficiaires de la CMUc et concernant différents items (éléments déclinés dans la convention passée avec cet opérateur)
 
@@ -5738,9 +5732,9 @@ Indicateur n° 2 : Pourcentage d’organismes complémentaires participant au di
 
 ###### Précisions méthodologiques : nombre d’organismes acceptant la gestion de la CMUc
 
-###### ● Sources des données : Fonds CMU
+###### Sources des données : Fonds CMU
 
-###### ● Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 Il s’agit de rapporter le nombre d’organismes complémentaires gérant les bénéficiaires de la CMUc au nombre total d’organismes complémentaires.
 
@@ -5761,7 +5755,7 @@ Indicateur n° 1 : Part des contrôles des bénéficiaires de la CMUc par la Cai
 
 Contrôle des ressources des bénéficiaires de la CMUc Contrôle du bon usage de la carte vitale par le(s) seul(s) bénéficiaires(s) de la CMUc Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers
 
-###### ● Sources des données : CNAMTS.
+- Sources des données : CNAMTS.
 
 ###### Indicateur n° 2 : Dépense totale et complémentaire moyenne comparée entre un bénéficiaire du régime général et un bénéficiaire de la CMUc à âge et sexe équivalents
 
@@ -5783,7 +5777,7 @@ Dépense totale - Ecart Dépense complémentaire - Ecart
 
 ###### Précisions méthodologiques : comparaison entre l’évolution des deux niveaux et mesure de l’écart
 
-● Sources des données : CNAMTS et fonds CMU.
+- Sources des données : CNAMTS et fonds CMU.
 
 ##### Action n° 02 : Aide médicale de l’Etat
 
@@ -5862,7 +5856,7 @@ Indicateur n° 1 : Délai moyen d’instruction des dossiers
 
 Ces données ne sont actuellement pas disponibles ; relevant de la CNAMTS, elles devront être prévues dans un acte réglementaire ou contractuel.
 
-###### • Sources des données : CNAMTS.
+- Sources des données : CNAMTS.
 
 ###### Objectif n° 4 (du point de vue du citoyen) : Renforcer le contrôle du dispositif de l’aide médicale de l’Etat.
 
@@ -5883,7 +5877,7 @@ Indicateur n° 1 : Taux de contrôle des dossiers des bénéficiaires de l’aid
 
 Ces données ne sont actuellement pas disponibles ; relevant de la CNAMTS, elles devront être prévues dans un acte réglementaire ou contractuel.
 
-###### • Sources des données : CNAMTS.
+- Sources des données : CNAMTS.
 
 ##### Action n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
@@ -5959,7 +5953,7 @@ Indicateur n° 1 : Pourcentage des offres présentées dans un délai maximum de
 
 Précisions méthodologiques : suivi mensuel de l’évolution des délais moyens des offres d’indemnisation en mois.
 
-###### • Sources des données : FIVA.
+- Sources des données : FIVA.
 
 ###### Indicateur n° 2 : Pourcentage des offres payées dans un délai inférieur à 1 mois
 
@@ -5973,7 +5967,7 @@ Indicateur n° 2 : Pourcentage des offres payées dans un délai inférieur à 1
 
 Précisions méthodologiques : suivi mensuel de l'évolution des délais de paiement en mois pour les maladies les plus graves.
 
-###### • Sources des données : FIVA.
+- Sources des données : FIVA.
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
@@ -6964,7 +6958,7 @@ Indicateur n° 1 : Ecart entre la proportion de filles parmi les inscrits en ter
 
 - Champ : Élèves en classes de terminale dans les séries S et STI des lycées d’enseignement général et technique
 
-###### • Mode de calcul :
+- Mode de calcul :
 
 ###### 1. Proportion de filles parmi les inscrits en terminale des filières scientifiques et techniques dans les séries S et STI dans les lycées où il y a eu des lauréates du PVST deux ans auparavant
 
@@ -7040,7 +7034,7 @@ FNSF (Fédération nationale solidarité femmes) CFCV (Collectif féministe cont
 
 - Source des données : Ministère du travail, de la cohésion sociale et du logement /Associations
 
-###### • Définitions et cible :
+- Définitions et cible :
 
 ###### Pour l’instant, le taux qui apparaît le plus significatif est le taux d’appels traités : appels traités/ appels entrants
 
@@ -7090,7 +7084,7 @@ coût inférieur coût supérieur
 
 ###### Précisions méthodologiques :
 
-###### • Source des données : CNIDFF / CIDF
+###### Source des données : CNIDFF / CIDF
 
 - Indicateur à construire : Un groupe de travail spécifique composé des représentants du centre national d’information des droits des femmes et des familles (CNIDFF), tête de réseau des centres d’informations des droits des femmes (CIDF) et de ceux du SDFE a été constitué pour définir les données à fournir par les CIDF. L’indicateur est actuellement en phase d’expérimentation avec un échantillon de CIDF. Le travail actuel porte sur la définition de « la personne accueillie » et sur les financements qui entreront en compte dans le calcul de l’indicateur. La méthode retenue sera testée à l’automne 2005, sur les données 2004. Les premières données seront disponibles dans le PAP joint au PLF 2007.
 
@@ -7669,9 +7663,7 @@ Le programme “conduite et soutien des politiques sanitaires et sociales” reg
 
 - celui qui les gère ;
 
-- celui qui soutient les deux fonctions précédentes,
-
-et qu’il s’agisse des services centraux ou des services déconcentrés.
+- celui qui soutient les deux fonctions précédentes, et qu’il s’agisse des services centraux ou des services déconcentrés.
 
 Le choix fondamental d’inscrire sur un seul programme l’ensemble des dépenses de personnel et de fonctionnement concourant à la mise en œuvre de 3 missions et de 10 programmes et non d’inscrire ces dépenses programme par programme renvoie aux raisons suivantes :
 
@@ -8648,7 +8640,7 @@ Ces crédits sont maintenus en valeur de 2005 à 2006.
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-###### ● Éditions, routage, PAO
+###### Éditions, routage, PAO
 
 Ces crédits correspondent à 2.110.000 €.
 
@@ -8658,7 +8650,7 @@ Cette rubrique inclut également pour 50 000 € la réalisation de reportages p
 
 Un certain nombre de conférences de presse nécessitent des prestations techniques audiovisuelles, dépense qui entre également dans cette rubrique pour 50 000 €. Le déterminant de la dépense est le nombre de manifestations ayant nécessité une prestation technique.
 
-###### ● Actions de communication interne
+###### Actions de communication interne
 
 Ces crédits correspondent à 1.375.000 €.
 
@@ -8670,7 +8662,7 @@ Il est envisagé de publier 10 numéros d’Acteurs magazine en 2006. Le coût p
 
 Les délégations de crédits aux services déconcentrés vont s’élever à 629.000 € en 2005, ce montant sera sensiblement le même en 2006.
 
-###### ● Actions de communication externe
+###### Actions de communication externe
 
 Ces crédits correspondent à 6.010.000 € et se décomposent ainsi :
 
@@ -8688,7 +8680,7 @@ Le déterminant de cette dépense est le nombre d’appels traités. Le nombre d
 
 On ne peut pas facilement identifier un déterminant a priori pour les campagnes, fonction de l’agenda ministériel et de l’actualité des politiques publiques.
 
-###### ● Actions multimédia (sites internet et intranet)
+###### Actions multimédia (sites internet et intranet)
 
 Ces crédits correspondent à 500.000 €.
 
@@ -8698,7 +8690,7 @@ Le déterminant de la dépense est le nombre de visites significatives de ces si
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
 <!-- pied-page: 210 -->
 
-###### ● Presse
+###### Presse
 
 Ces crédits correspondent à 455 000 €.
 
@@ -8836,7 +8828,7 @@ Ces dépenses concernent les crédits d’études et de statistiques. Les prévi
 
 Ce programme comprend :
 
-● une quinzaine d’opérations statistiques qui peuvent être réparties en trois grandes catégories :
+- une quinzaine d’opérations statistiques qui peuvent être réparties en trois grandes catégories :
 
 -des enquêtes de base, annuelles ou pluriannuelles (Statistique annuelle des établissements SAE, enquête barométrique sur l’opinion des français en matière de politiques sanitaires, sociales, de protection sociale, enquête auprès des établissements pour personnes handicapées) ;
 
@@ -8852,7 +8844,7 @@ Deux évolutions significatives sont à souligner dans une perspective pluriannu
 
 Or, le coût moyen d’une enquête auprès de structures ou d’établissements est d’environ 150 000 €, tandis que le coût prévisionnel moyen d’une enquête auprès des usagers devrait être en 2006, d’environ 600 000 €, des écarts pouvant bien sûr exister en la matière selon la nature de l’opération, l’échantillon envisagé et les modalités prévues pour l’enquête.
 
-● une vingtaine d’études qui  peuvent, là encore, être réparties en trois grandes catégories :
+- une vingtaine d’études qui peuvent, là encore, être réparties en trois grandes catégories :
 
 -des études complémentaires à l’exploitation de grandes enquêtes (sur les liens entre phénomènes de violence et santé, les nouveaux migrants, les congés autour de la naissance) ;
 
@@ -9097,9 +9089,9 @@ a)  les mouvements des services ont été programmés sur la durée autour des o
 
 -la recherche d’une meilleure fonctionnalité des services et notamment de leur regroupement :
 
-● entre directions d’administration centrale, par une patiente politique immobilière qui aboutit aujourd’hui à 2 implantations principales : Ségur-Fontenoy et Montparnasse ;
+- entre directions d’administration centrale, par une patiente politique immobilière qui aboutit aujourd’hui à 2 implantations principales : Ségur-Fontenoy et Montparnasse ;
 
-● entre direction régionale et direction départementale  du chef lieu de région pour bénéficier ensuite de la mutualisation d’un certain nombre de fonctions ; ce programme a été réalisé pour 9 régions.
+- entre direction régionale et direction départementale du chef lieu de région pour bénéficier ensuite de la mutualisation d’un certain nombre de fonctions ; ce programme a été réalisé pour 9 régions.
 
 -la mise à niveau en terme de sécurité, d’accessibilité, de standards de fonctionnement moderne ;
 
@@ -9205,9 +9197,9 @@ Il reste que le problème réside dans le renouvellement accéléré des matéri
 
 Cette demande est particulièrement forte dans l’administration sanitaire et sociale compte tenu :
 
-● de la croissance des missions ;
+- de la croissance des missions ;
 
-● du fort intérêt du développement des systèmes d’information en terme de qualité et de productivité des services, mais surtout en terme de pilotage de politiques sanitaires et sociales extrêmement importantes financièrement parlant et extrêmement complexes et mouvantes ou de pilotage de leurs opérateurs.
+- du fort intérêt du développement des systèmes d’information en terme de qualité et de productivité des services, mais surtout en terme de pilotage de politiques sanitaires et sociales extrêmement importantes financièrement parlant et extrêmement complexes et mouvantes ou de pilotage de leurs opérateurs.
 
 - des exigences croissantes dans divers domaines : disponibilité 24h sur 24, 7 jours sur 7, de certains systèmes (messagerie, web notamment, avec la nécessité pour le ministère de pouvoir faire face à une alerte sanitaire à n’importe quel moment) ; possibilité de se connecter à distance aux systèmes d’information (astreintes, interventions sur le terrain…) ; besoins de communication accrus (Web notamment).
 

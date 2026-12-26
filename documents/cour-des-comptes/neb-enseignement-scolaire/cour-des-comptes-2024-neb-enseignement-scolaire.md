@@ -113,9 +113,7 @@ En 2024, la mission interministérielle Enseignement scolaire, premier budget ac
 
 - l’exercice 2024 a été marqué par un effort d’économie important, suite à l’annulation de 691,6 M€ (soit 0,8 % des crédits ouverts, dont 478,6 M€ de masse salariale), et ce malgré un besoin de financement de 314 M€, identifié dès la programmation, résultant notamment de mesures générales non financées ;
 
-- malgré cet effort d’économie, l’augmentation de la dépense est particulièrement importante en 2024
-
-(+ 4,4 Md€ contre + 3,5 Md€ en 2023), conséquence notamment de l’extension en année pleine des différentes revalorisations intervenues en 2023 ;
+- malgré cet effort d’économie, l’augmentation de la dépense est particulièrement importante en 2024 (+ 4,4 Md€ contre + 3,5 Md€ en 2023), conséquence notamment de l’extension en année pleine des différentes revalorisations intervenues en 2023 ;
 
 - l’année 2024 a vu le basculement intégral sous plafond d’emplois des personnels accompagnants les élèves en situation de handicap (AESH), suivant ainsi la recommandation récurrente de la Cour et allant dans le sens d’une meilleure lisibilité de l’évolution et de la gestion de ces effectifs ;
 
@@ -173,15 +171,11 @@ soulèvent toutefois des questions de pilotage ministériel. L’exercice 2024 a
 
 Pour la première fois, une partie des dépenses de la mission est considérée comme ayant un impact environnemental favorable. Ces crédits ne représentent toutefois que 0,1 % de la mission, et les dépenses ayant le plus fort impact environnemental (dont le transport scolaire, la construction et la rénovation du bâti scolaire) sont du ressort des collectivités territoriales et non de l’État. Il n’en demeure pas moins un impératif de pilotage interministériel et de concertation à l’échelle locale, afin d’assurer une meilleure efficience de ces dépenses.
 
-⁂
-
 Depuis le projet de loi de finances 2010, le dispositif de performance de la mission s’est amélioré, mais de nombreux indicateurs relèvent toujours d’une logique de moyens et non de résultats. À rebours de l’esprit de la LOLF, ce dispositif de performance n’est que faiblement mobilisé pour le pilotage de la mission.
 
 En 2024, l’enquête Timss a de nouveau montré que le niveau des élèves français est sous la moyenne européenne. Pour faire face à cet enjeu, les actions engagées par le MEN ont connu plusieurs évolutions en 2024, notamment l’accueil de 8h à 18h des élèves au sein des quartiers prioritaires de la politique de la ville, la prise en charge de l’accompagnement humain des élèves en situation de handicap durant le temps de pause méridienne et une montée en charge de l’innovation pédagogique. En parallèle, la crise durable d’attractivité du métier d’enseignant se matérialise par des difficultés de recrutement aux concours.
 
 Une revue de dépenses a été engagée par le Gouvernement en LFI 2023. La Cour a ainsi publié une note1 préconisant de renforcer l’association des collectivités territoriales au service public d’éducation, d’augmenter l’autonomie des recteurs, en particulier sur les compétences de recrutement, et de tenir compte systématiquement du niveau des élèves et des contraintes socio-économiques locales dans l’allocation des moyens aux établissements. Un rapport des inspections générales des finances et de l’éducation2 propose trois pistes pour rationaliser la répartition des moyens : fermeture de classes à effectifs trop réduits, relèvement des seuils de dédoublement de classe en éducation prioritaire et réduction du nombre d’établissements. Si le projet de loi de finances pour 2025 prévoyait la suppression de 4 000 postes d’enseignants, le ministère estime que les pistes d’économies envisagées par ce rapport auraient un impact social trop significatif pour être mises en œuvre sans arbitrage politique.
-
-⁂
 
 Pour apprécier la dépense totale consacrée à l’enseignement scolaire, il convient également d’analyser l’impact et la gouvernance des crédits extrabudgétaires (dépenses fiscales, fonds de concours et fonds sans personnalité juridique) et de l’action des opérateurs du ministère dont les moyens sont en baisse, suite aux mesures d’économie.
 

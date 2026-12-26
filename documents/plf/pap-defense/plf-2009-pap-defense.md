@@ -6625,9 +6625,7 @@ b. Activités principales des forces prévues en 2009 - Remontée en puissance d
 
 - Participation à la majorité des missions de la force d'action navale (FAN) par détachements d'hélicoptères embarqués ;
 
-- Entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. Sous-action 44 - activités de la force des fusiliers marins et commandos
-
-a. Unités et effectifs concernés 6 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major. Effectifs réalisés prévisionnels : 1 331.
+- Entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la LPM. Sous-action 44 - activités de la force des fusiliers marins et commandos a. Unités et effectifs concernés 6 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major. Effectifs réalisés prévisionnels : 1 331.
 
 b. Activités principales des forces incluses dans la sous-action prévues en 2009 - Opérations spéciales sur les théâtres actifs (Afghanistan, Côte d'Ivoire) ;
 
@@ -14664,9 +14662,7 @@ Le schéma d'emplois, négatif de 506 ETPT, se décompose en : a) économies de 
 
 - 350 ETPT dans le cadre de l'effet report des suppressions de 2008 en lien principalement avec le non remplacement d’un départ à la retraite sur deux ;
 
-- 323 ETPT dans le cadre de l’application des décisions prises au titre de la révision générale des politiques publiques
-
-(RGPP). b) un solde positif de transferts de 167 ETPT composé du :
+- 323 ETPT dans le cadre de l’application des décisions prises au titre de la révision générale des politiques publiques (RGPP). b) un solde positif de transferts de 167 ETPT composé du :
 
 - transfert de 122 ETPT, à destination notamment du programme 178 ;
 
@@ -22696,9 +22692,7 @@ Le programme « Équipement des forces » comprend cinq actions de politique pub
 
 - des dépenses de fonctionnement et d'investissement propres de la DGA, hors investissements techniques et essais (cf. sous action suivante) ; les dépenses sont ventilées sur toutes les actions utilisant des moyens de la DGA, qu'elles relèvent du programme « Équipement des forces » ou du programme « Environnement et prospective de la politique de défense », au prorata du montant de leurs crédits respectifs ;
 
-- du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l'Etat
-
-(FSPOEIE). Ce montant est réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers.
+- du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l'Etat (FSPOEIE). Ce montant est réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers.
 
 <!-- p. 569 -->
 <!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 569 -->

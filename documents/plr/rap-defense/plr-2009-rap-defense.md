@@ -187,9 +187,7 @@ L’ambition de la réforme du ministère est de rationaliser et de mutualiser l
 
 - optimisation des soutiens communs avec la création des 11 premières bases de défense, de deux échelons intermédiaires expérimentaux, d’un centre de pilotage et de commandement du soutien rattaché à l’état-major des armées, du service du commissariat des armées (SCA) créé à partir des trois commissariats d’armées ;
 
-- réforme de l’administration comportant la création du service parisien de soutien de l’administration centrale
-
-(SPAC), de l’agence Défense mobilité et des centres ministériels de gestion des ressources humaines des personnels civils au 1er janvier 2010, la mise en place d’une mission achats, la préparation du déploiement du système d’information financier interministériel Chorus au 1er janvier 2010, la refonte de l’organisation de la chaîne « action sociale », la nouvelle organisation du service d’infrastructure de la défense (SID) ;
+- réforme de l’administration comportant la création du service parisien de soutien de l’administration centrale (SPAC), de l’agence Défense mobilité et des centres ministériels de gestion des ressources humaines des personnels civils au 1er janvier 2010, la mise en place d’une mission achats, la préparation du déploiement du système d’information financier interministériel Chorus au 1er janvier 2010, la refonte de l’organisation de la chaîne « action sociale », la nouvelle organisation du service d’infrastructure de la défense (SID) ;
 
 - poursuite de la réorientation en cohérence avec le Livre blanc par le repositionnement sur l’arc stratégique océan
 
@@ -7872,9 +7870,7 @@ Carburéacteurs et autres carburants opérationnels : Il s’agit du poste le pl
 | › - hélicoptères | : | 70,98 M€ |
 <!-- /tableau -->
 
-- le MCO des avions Mirage 2000 (185,59 M€), le MCO des avions Mirage F1 (35,72 M€), le MCO des avions Rafale
-
-(143,06 M€), le MCO des avions Alphajet (27,09 M€) ;
+- le MCO des avions Mirage 2000 (185,59 M€), le MCO des avions Mirage F1 (35,72 M€), le MCO des avions Rafale (143,06 M€), le MCO des avions Alphajet (27,09 M€) ;
 
 - le MCO des avions ravitailleurs K/C135 (54,08 M€), le MCO du système de détection et de commandement aéroporté (37,12 M€), le MCO des avions A310 (13,11 M€) ;
 
@@ -13927,9 +13923,7 @@ Les consommations de crédits liés à la structure sont dans l’ensemble confo
 
 - d’une part, à un report d’opérations sur 2010 pour compenser l’augmentation des coûts énergétiques (report de certaines dépenses d’entretien de l’immobilier sur 2010 pour limiter l’augmentation du budget global ; il s’agit notamment de la réfection de bandes de roulement et du désamiantage, puis de la pose d’un revêtement au sol de deux bâtiments du centre des archives de l’armement et du personnel de Châtellerault) ;
 
-- d’autre part, à l’impossibilité de certifier les factures du prestataire de service multi-techniques multi-services
-
-(Facility Management) du site de Châtellerault (prestations incomplètes, soit 0,06 M€ de factures reportées en 2010).
+- d’autre part, à l’impossibilité de certifier les factures du prestataire de service multi-techniques multi-services (Facility Management) du site de Châtellerault (prestations incomplètes, soit 0,06 M€ de factures reportées en 2010).
 
 <!-- p. 337 -->
 <!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 337 -->

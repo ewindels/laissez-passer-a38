@@ -2653,9 +2653,7 @@ Palaiseau en 2012 ;
 
 L'école nationale supérieure des ingénieurs des études et techniques d'armement (ENSIETA) est un établissement public national à caractère administratif placé sous la tutelle du ministre de la défense. L'école dispense à ses élèves un enseignement supérieur ayant pour objet la formation d'ingénieurs des études et techniques d'armement et d'ingénieurs civils français et étrangers, dans les domaines naval, mécanique, chimique et électronique et les domaines connexes. Elle dispense également à des personnes titulaires de certains diplômes des enseignements de spécialisation ainsi que des enseignements de perfectionnement et de mise à jour des connaissances. L'école conduit des travaux de recherche scientifique et technique dans des installations et laboratoires qui lui sont propres ou qui sont mis à sa disposition ou qui relèvent d'organismes avec lesquels elle a conclu des accords de coopération. Elle concourt, par l'ensemble de ses activités, organisées en collaboration avec les milieux scientifiques et professionnels nationaux, étrangers ou internationaux, à l'effort national de formation, de recherche et de développement technologique dans le cadre d'une politique d'information scientifique et technique. Elle peut passer, à cet effet, des contrats ou conventions avec tout organisme public ou privé, français, étranger ou international. En tant qu’opérateur, l’ENSIETA est rattachée à l’action 4 « Maîtrise des capacités technologiques et industrielles » du programme 144 « Environnement et prospective de la politique de défense ». Les principaux objectifs et indicateurs de l’opérateur ENSIETA sont définis par le contrat pluriannuel 2007-2011 :
 
-- former des ingénieurs immédiatement opérationnels pour les besoins de la direction générale de l’armement
-
-(DGA) et de l’industrie ;
+- former des ingénieurs immédiatement opérationnels pour les besoins de la direction générale de l’armement (DGA) et de l’industrie ;
 
 - préparer les étudiants aux exigences du contexte international ;
 
@@ -2846,9 +2844,7 @@ L’institut supérieur de l’aéronautique et de l’espace (ISAE), établisse
 
 - placer les entreprises au cœur de la politique de développement (financement et conventions industrielles) ;
 
-- adapter le fonctionnement aux exigences d’un grand établissement d’enseignement supérieur et de recherche
-
-(ISO 9001, gestion prévisionnelle des personnels, ressources propres).
+- adapter le fonctionnement aux exigences d’un grand établissement d’enseignement supérieur et de recherche (ISO 9001, gestion prévisionnelle des personnels, ressources propres).
 
 ###### FINANCEMENT DE L’ÉTAT
 
@@ -3893,9 +3889,7 @@ La finalité de l’action est la planification des moyens concourant à l’emp
 
 - participation à la capacité de réaction rapide « Nato Response Force » (NRF) de l’OTAN, ce qui nécessite l'entretien des certifications obtenues par les états-majors français de niveau tactique (terre, mer, air et forces spéciales) ;
 
-- participation à la capacité de réaction rapide de l’Union européenne et son dispositif de groupement tactique 1500
-
-(Battle Group 1500).
+- participation à la capacité de réaction rapide de l’Union européenne et son dispositif de groupement tactique 1500 (Battle Group 1500).
 
 ###### Présentation des sous-actions
 
@@ -4688,9 +4682,7 @@ Le plafond des emplois autorisés du programme 178 en 2011 s’élève à 265 23
 
 « Anciens combattants, mémoire et lien avec la Nation » pour un solde de - 537 ETPT (+ 470 entrées et – 1 007 sorties). A ce titre, les principaux transferts traduisent la mise en œuvre des réformes du ministère de la défense avec :
 
-- la constitution des groupements de soutien des bases de défense (+ 180 ETPT en provenance de l’ensemble des programmes de la mission « Défense » et de la mission « Anciens combattants, mémoire et lien avec la Nation »), - la création de l’escadron de soutien technique de Mont-de-Marsan et le transfert dans ce cadre des effectifs du centre des expériences aériennes militaires de la direction générale de l’armement vers le commandement du soutien des forces aériennes (+ 155 ETPT en provenance du programme 146 « Equipement des forces »), - le transfert à la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense
-
-(DIRISI) d’effectifs dans le cadre de la signature d'un contrat de prestation de services au profit du programme 167 « Liens entre la nation et son armée » (+ 24 ETPT) et au profit du programme 212 « Soutien de la politique de la défense » (+ 65 ETPT), - le rattachement du champ de tir de Gavres au commandement de la force maritime des fusiliers marins et des commandos (+ 16 ETPT en provenance du programme 146), - la reprise par les bureaux locaux du contentieux (BLC) des effectifs de la direction des statuts, des pensions et de la réinsertion sociale chargés des fonctions de commissaires du gouvernement près les juridictions de pensions (+ 8 ETPT en provenance du programme 169 « Reconnaissance et réparation en faveur du monde combattant »), - le transfert du centre de formation professionnelle de Fontenay-le-Comte à l’agence de reconversion de la défense (- 128 ETPT au profit du programme 212), - la création des centres ministériels de gestion  (- 540 ETPT au profit du programme 212), - le transfert de personnels de l'armée de l'air vers le service d’infrastructure de la défense suite au regroupement des unités infrastructures sur les bases aériennes (- 225 ETPT au profit du programme 212), - le regroupement des personnels des bureaux régionaux interarmées du logement à la direction de la mémoire, du patrimoine et des archives (- 61 ETPT au profit du programme 212), - le transfert du soutien de l'Hôtel de la Marine au service parisien du soutien de l’administration centrale       (-
+- la constitution des groupements de soutien des bases de défense (+ 180 ETPT en provenance de l’ensemble des programmes de la mission « Défense » et de la mission « Anciens combattants, mémoire et lien avec la Nation »), - la création de l’escadron de soutien technique de Mont-de-Marsan et le transfert dans ce cadre des effectifs du centre des expériences aériennes militaires de la direction générale de l’armement vers le commandement du soutien des forces aériennes (+ 155 ETPT en provenance du programme 146 « Equipement des forces »), - le transfert à la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense (DIRISI) d’effectifs dans le cadre de la signature d'un contrat de prestation de services au profit du programme 167 « Liens entre la nation et son armée » (+ 24 ETPT) et au profit du programme 212 « Soutien de la politique de la défense » (+ 65 ETPT), - le rattachement du champ de tir de Gavres au commandement de la force maritime des fusiliers marins et des commandos (+ 16 ETPT en provenance du programme 146), - la reprise par les bureaux locaux du contentieux (BLC) des effectifs de la direction des statuts, des pensions et de la réinsertion sociale chargés des fonctions de commissaires du gouvernement près les juridictions de pensions (+ 8 ETPT en provenance du programme 169 « Reconnaissance et réparation en faveur du monde combattant »), - le transfert du centre de formation professionnelle de Fontenay-le-Comte à l’agence de reconversion de la défense (- 128 ETPT au profit du programme 212), - la création des centres ministériels de gestion (- 540 ETPT au profit du programme 212), - le transfert de personnels de l'armée de l'air vers le service d’infrastructure de la défense suite au regroupement des unités infrastructures sur les bases aériennes (- 225 ETPT au profit du programme 212), - le regroupement des personnels des bureaux régionaux interarmées du logement à la direction de la mémoire, du patrimoine et des archives (- 61 ETPT au profit du programme 212), - le transfert du soutien de l'Hôtel de la Marine au service parisien du soutien de l’administration centrale (-
 
 40 ETPT au profit du programme 212).
 
@@ -5696,9 +5688,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 
 - Formation et instruction : Cette opération budgétaire regroupe toutes les formations propres au renseignement militaire, telles que les formations aux outils de théâtre, formations sur les télécommunications, formations acoustiques et formations sur les transmissions.
 
-- Équipement du personnel et matériels soutien de l'homme : Ce poste concerne essentiellement l’achat d’équipement de protection pour les personnels devant assurer la sécurité sur différents sites de travail. SOUS-ACTION n°14 : Systèmes d’information et de communication
-
-a- Besoins opérationnels Cette sous-action comprend les ressources de fonctionnement (hors crédits transférés aux bases de défense) et d'investissement de la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense (DIRISI) en métropole, outre-mer et à l’étranger, ainsi que des organismes qui lui sont rattachés organiquement, provenant des trois armées, des services communs et du secrétariat général pour l’administration (SGA). Ces organismes ont pour mission de gérer et de maintenir en condition des matériels de télécommunication, de communication et d’information, au profit des armées et services du ministère de la défense.
+- Équipement du personnel et matériels soutien de l'homme : Ce poste concerne essentiellement l’achat d’équipement de protection pour les personnels devant assurer la sécurité sur différents sites de travail. SOUS-ACTION n°14 : Systèmes d’information et de communication a- Besoins opérationnels Cette sous-action comprend les ressources de fonctionnement (hors crédits transférés aux bases de défense) et d'investissement de la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense (DIRISI) en métropole, outre-mer et à l’étranger, ainsi que des organismes qui lui sont rattachés organiquement, provenant des trois armées, des services communs et du secrétariat général pour l’administration (SGA). Ces organismes ont pour mission de gérer et de maintenir en condition des matériels de télécommunication, de communication et d’information, au profit des armées et services du ministère de la défense.
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 165 -->
@@ -6692,9 +6682,7 @@ La base des fusiliers marins et commandos, implantée à Lorient, ainsi que tout
 
 c. Activités principales prévues en 2011 - fonctionnement permanent de la base des fusiliers-marins et des commandos ;
 
-- satisfaction des besoins dans le domaine des « armes et munitions » de la force des fusiliers marins et des commandos, et également des divers besoins en matériels d’infanterie des autres forces de la marine : il s'agit notamment de l’entretien des stocks de munitions d’infanterie, d’artifices de sécurité ou d’exercice, d’obus de moyens calibres pour les navires et d’explosifs ; du renouvellement d’armes d’infanterie et de matériels optroniques ; de la fourniture de missiles portables destinés aux commandos. Sous-action 54 - Soutiens transverses des forces navales
-
-a. Besoins opérationnels
+- satisfaction des besoins dans le domaine des « armes et munitions » de la force des fusiliers marins et des commandos, et également des divers besoins en matériels d’infanterie des autres forces de la marine : il s'agit notamment de l’entretien des stocks de munitions d’infanterie, d’artifices de sécurité ou d’exercice, d’obus de moyens calibres pour les navires et d’explosifs ; du renouvellement d’armes d’infanterie et de matériels optroniques ; de la fourniture de missiles portables destinés aux commandos. Sous-action 54 - Soutiens transverses des forces navales a. Besoins opérationnels
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
@@ -6807,9 +6795,7 @@ b. Activités principales des forces prévues en 2011 Elles se répartissent de 
 
 - participation aux opérations de lutte contre le narcotrafic ;
 
-- entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la loi de programmation militaire. Sous-action 44 - Activités de la force des fusiliers marins et commandos
-
-a. Unités et effectifs concernés 6 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major. Les effectifs de cette sous-action sont de 2 094 personnes (dont 129 civils).
+- entraînement des pilotes et équipages conformément à la norme d'entraînement requise par la loi de programmation militaire. Sous-action 44 - Activités de la force des fusiliers marins et commandos a. Unités et effectifs concernés 6 commandos marine, 2 groupements de fusiliers marins, 7 compagnies de fusiliers marins et l'état-major. Les effectifs de cette sous-action sont de 2 094 personnes (dont 129 civils).
 
 b. Activités principales des forces incluses dans la sous-action prévues en 2011 :
 
@@ -7379,9 +7365,7 @@ Cette sous-action comprend le commandement des forces aériennes (CFA) et ses un
 
 - la brigade aérienne des forces de sécurité et d’intervention : 31 escadrons de protection (28 EP + 3 EPS), 5 sections sécurité nucléaire (SSN), 3 commandos parachutistes d'intervention, 1 centre air de saut en vols (CASV), 30 escadrons de sécurité, incendie et sauvetage (ESIS) et 4 unités de formation spécialisées. Les équipements majeurs de ces unités sont composés de 540 véhicules tout terrain dont 34 VIB, 378 véhicules de sécurité incendie (dont 79 véhicules de sécurité des installations) ;
 
-- la brigade aérienne du contrôle de l’espace et ses unités : 19 escadrons des services de la circulation aérienne
-
-(ESCA), 3 centres militaires de contrôle (CMC), 6 escadrons de défense sol-air (EDSA), 5 centres de détection et de contrôle (CDC), 3 centres militaires de coordination et de contrôle (CMCC), 1 centre de contrôle militaire (CCM de Kourou), 2 détachements militaires de coordination (DMC), le centre de détection et contrôle mobile (CDCM), l'escadron de détection et de contrôle aéroporté (36ème EDCA), le centre militaire d'observation par satellite (CMOS), le centre d'instruction du contrôle et de la défense aérienne (CICDA), les équipes techniques (ET), les ensembles d'équipes techniques et instruction spécialisée (EETIS), les équipes d'instruction et d'utilisation opérationnelle (EIUOT). Les équipements majeurs de ces unités sont constitués de radars fixes ou mobiles (dont 4 avions E 3 F). Les effectifs sont de 14 789 militaires et 151 civils.
+- la brigade aérienne du contrôle de l’espace et ses unités : 19 escadrons des services de la circulation aérienne (ESCA), 3 centres militaires de contrôle (CMC), 6 escadrons de défense sol-air (EDSA), 5 centres de détection et de contrôle (CDC), 3 centres militaires de coordination et de contrôle (CMCC), 1 centre de contrôle militaire (CCM de Kourou), 2 détachements militaires de coordination (DMC), le centre de détection et contrôle mobile (CDCM), l'escadron de détection et de contrôle aéroporté (36ème EDCA), le centre militaire d'observation par satellite (CMOS), le centre d'instruction du contrôle et de la défense aérienne (CICDA), les équipes techniques (ET), les ensembles d'équipes techniques et instruction spécialisée (EETIS), les équipes d'instruction et d'utilisation opérationnelle (EIUOT). Les équipements majeurs de ces unités sont constitués de radars fixes ou mobiles (dont 4 avions E 3 F). Les effectifs sont de 14 789 militaires et 151 civils.
 
 c. Activités principales des forces prévues en 2011 - Pour l'aviation de chasse : Internationales : 28 activités programmées (exercices, échanges), dont 14 activités majeures. Nationales : fournir les moyens nécessaires à la PPS ; honorer les contrats capacitaires liés aux opérations nationales, sous mandat de l’ONU, de l’Union européenne ou de l’OTAN ; instruire et entraîner les personnels. Soit une participation à 22 activités de type exercice, dont 3 à connotation interarmées, 5 campagnes de tir air-air, et 2 campagnes de tir air-sol.
 
@@ -9822,11 +9806,7 @@ SCHÉMA D’EMPLOIS
 
 ministère avec :
 
-- la création des centres ministériels de gestion (+ 694 ETPT en provenance de l’ensemble des programmes de la mission Défense et de la mission Anciens combattants), - le regroupement des unités infrastructures sur les bases aériennes (transfert de + 225 ETPT, personnels de l'armée de l'air vers le service d’infrastructure de la défense en provenance du programme 178 « Préparation et emploi des forces »), - le regroupement des personnels des bureaux régionaux interarmées du logement à la direction de la mémoire, du patrimoine et des archives (+ 61 ETPT en provenance du programme 178), - la reprise par la direction des ressources humaines du ministère de la défense d’une partie des effectifs et des missions de la direction des statuts, des pensions et de la réinsertion sociale (instruction, contentieux des pensions militaires d’invalidité), (+ 70 ETPT en provenance du programme 169 « Reconnaissance et réparation en faveur du monde combattant »), - le transfert du soutien de l'Hôtel de la Marine au service parisien du soutien de l’administration centrale
-
-(+ 40 ETPT en provenance du programme 178), - le transfert du centre de formation professionnelle de Fontenay-le-Comte à l’agence de reconversion de la défense (+ 128 ETPT en provenance du programme 178), - la constitution des groupements de soutien des bases de défense (- 119 ETPT au profit du programme 178), - le transfert à la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense
-
-(DIRISI) d’effectifs dans le cadre de la signature d'un contrat de prestation de services au profit du Secrétariat général pour l’administration (- 65 ETPT au profit du programme 178).
+- la création des centres ministériels de gestion (+ 694 ETPT en provenance de l’ensemble des programmes de la mission Défense et de la mission Anciens combattants), - le regroupement des unités infrastructures sur les bases aériennes (transfert de + 225 ETPT, personnels de l'armée de l'air vers le service d’infrastructure de la défense en provenance du programme 178 « Préparation et emploi des forces »), - le regroupement des personnels des bureaux régionaux interarmées du logement à la direction de la mémoire, du patrimoine et des archives (+ 61 ETPT en provenance du programme 178), - la reprise par la direction des ressources humaines du ministère de la défense d’une partie des effectifs et des missions de la direction des statuts, des pensions et de la réinsertion sociale (instruction, contentieux des pensions militaires d’invalidité), (+ 70 ETPT en provenance du programme 169 « Reconnaissance et réparation en faveur du monde combattant »), - le transfert du soutien de l'Hôtel de la Marine au service parisien du soutien de l’administration centrale (+ 40 ETPT en provenance du programme 178), - le transfert du centre de formation professionnelle de Fontenay-le-Comte à l’agence de reconversion de la défense (+ 128 ETPT en provenance du programme 178), - la constitution des groupements de soutien des bases de défense (- 119 ETPT au profit du programme 178), - le transfert à la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense (DIRISI) d’effectifs dans le cadre de la signature d'un contrat de prestation de services au profit du Secrétariat général pour l’administration (- 65 ETPT au profit du programme 178).
 
 - des transferts réalisés au profit ou en provenance d’autres programmes n’appartenant pas au ministère de la défense à hauteur de + 77 ETPT (+ 155 entrées et – 78 sorties) dont :
 
@@ -15206,9 +15186,7 @@ Commentaires sur le schéma d’emplois 2011 : Le plafond des emplois autorisés
 
 256 ETPT (+ 54 entrées et - 310 sorties) ; à ce titre, les principaux transferts concernent :
 
-- le renforcement des synergies dans les métiers du soutien de la direction générale de l’armement
-
-(+ 50 ETPT en provenance du programme 144 « Environnement et prospective de la politique de défense »), - la constitution des groupements de soutien des bases de défense (- 10 ETPT au profit du programme 178
+- le renforcement des synergies dans les métiers du soutien de la direction générale de l’armement (+ 50 ETPT en provenance du programme 144 « Environnement et prospective de la politique de défense »), - la constitution des groupements de soutien des bases de défense (- 10 ETPT au profit du programme 178
 
 « Préparation et emploi des forces »), - la création de l’escadron de soutien technique de Mont-de-Marsan et le transfert dans ce cadre des effectifs du centre des expériences aériennes militaires de la direction générale de l’armement vers le commandement du soutien des forces aériennes (- 155 ETPT transférés au profit du programme 178), - la création des centres ministériels de gestion (- 129 ETPT au profit du programme 212 « Soutien de la politique de la défense »), - le rattachement du champ de tir de Gavres au commandement de la force maritime des fusiliers marins et
 
@@ -22501,9 +22479,7 @@ Le programme «équipement des forces » comprend cinq actions de politique publ
 
 - Des dépenses de fonctionnement et d'investissement propres de la DGA, hors investissements techniques et essais (cf. sous action suivante). La sous action est ventilée sur toutes les actions utilisant des moyens de la DGA, qu'elles relèvent du programme « équipement des forces » ou du programme « environnement et prospective de la politique de défense », au prorata du montant de leurs crédits respectifs.
 
-- Du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l’Etat
-
-(FSPOEIE). Ce montant est réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers.
+- Du montant des crédits du fonds spécial de pensions des ouvriers des établissements industriels de l’Etat (FSPOEIE). Ce montant est réparti sur les autres programmes selon une clé établie au prorata des effectifs des personnels ouvriers.
 
 <!-- p. 598 -->
 <!-- entete-page: 598 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLF 2011 -->

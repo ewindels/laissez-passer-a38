@@ -131,7 +131,9 @@ dépenses fiscales :
 
 ###### Principaux opérateurs :
 
-• Institut national des hautes études de la sécurité et de la justice (INHES-J) • Grande chancellerie de la légion d’honneur • Institut des hautes études de défense nationale (IHEDN)
+- Institut national des hautes études de la sécurité et de la justice (INHES-J)
+- Grande chancellerie de la légion d’honneur
+- Institut des hautes études de défense nationale (IHEDN)
 
 Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 

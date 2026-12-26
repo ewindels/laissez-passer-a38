@@ -765,9 +765,7 @@ L’action de l’État consiste à soutenir les professionnels du secteur dans 
 
 Le programme « Infrastructures et services de transport » est mis en œuvre par des agents du ministère répartis entre l’administration centrale, le réseau scientifique et technique du ministère et les services déconcentrés. Les effectifs concernés par son nouveau périmètre sont de 22 857 ETP à la fin de 2009, en réduction régulière par rapport aux effectifs passés sous le double effet d'une part, des transferts liés à la décentralisation des routes nationales et des ports d'intérêt national, d'autre part, de l'évolution générale des effectifs du ministère dans le cadre de la révision générale des politiques publiques. Ces ETP et la masse salariale correspondante sont inscrits dans une « action miroir » du programme support n°217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Une grande partie de ces effectifs est consacrée à la gestion des réseaux routiers et fluviaux : 8 227 agents exercent en directions interrégionales des routes et 4 346 agents sont mis à disposition de Voies Navigables de France dans les services de navigation. Hormis ces deux secteurs, une grande partie du programme est mise en œuvre par des opérateurs et délégataires sur lesquels l'État exerce son contrôle :
 
-- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France
-
-(RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR) ; ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance et de l’entretien des réseaux et ouvrages existants et, à ce titre, responsables de la performance de leurs réseaux ; une contractualisation des objectifs et de leur performance se développe, avec les contrats passés avec RFF et VNF et les projets stratégiques validés des grands ports maritimes, qui seront complétés par le contrat pluriannuel passé entre l’État et chaque grand port maritime ;
+- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France (RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR) ; ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance et de l’entretien des réseaux et ouvrages existants et, à ce titre, responsables de la performance de leurs réseaux ; une contractualisation des objectifs et de leur performance se développe, avec les contrats passés avec RFF et VNF et les projets stratégiques validés des grands ports maritimes, qui seront complétés par le contrat pluriannuel passé entre l’État et chaque grand port maritime ;
 
 - les organismes délégataires de prérogatives régaliennes : l'Établissement public de sécurité ferroviaire (EPSF) et la future autorité de régulation des activités ferroviaires ;
 
@@ -1729,9 +1727,7 @@ Depuis leur restructuration en 2004 et jusqu'en 2008, les subventions budgétair
 <!-- p. 70 -->
 <!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-- 1 489,3 M€ pour le financement de l'utilisation du réseau ferré national par les trains régionaux de voyageurs
-
-(« TER ») ; ce montant correspond au montant de la redevance d'accès instituée dans le cadre de la réforme de la tarification qui, selon le décret n°97-446 du 5 mai 1997 modifié relatif aux redevances d'utilisation du réseau ferré national, est facturé par RFF à l'État, sauf en Île-de-France (en effet, la tarification de l'infrastructure avait été établie dès l'origine au coût complet pour les services « Transiliens ») ;
+- 1 489,3 M€ pour le financement de l'utilisation du réseau ferré national par les trains régionaux de voyageurs (« TER ») ; ce montant correspond au montant de la redevance d'accès instituée dans le cadre de la réforme de la tarification qui, selon le décret n°97-446 du 5 mai 1997 modifié relatif aux redevances d'utilisation du réseau ferré national, est facturé par RFF à l'État, sauf en Île-de-France (en effet, la tarification de l'infrastructure avait été établie dès l'origine au coût complet pour les services « Transiliens ») ;
 
 - 301,6 M€ pour les concours relatifs à l'utilisation du réseau ferré national par les trains nationaux classiques de voyageurs (« Corail ») ;
 
@@ -2787,11 +2783,11 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ###### PRÉSENTATION DES FONCTIONS DE SOUTIEN
 
-###### • du programme « Infrastructures et services de transports »
+- du programme « Infrastructures et services de transports »
 
 L’action « stratégie et soutien » du programme « Infrastructures et services de transports » comprend les crédits de fonctionnement et d’études du programme (y compris ceux des services techniques centraux et des autres organismes rattachés au programme). Les fonctions de soutien sont assurées par les équipes affectées au Service de l’administration générale et de la stratégie de la Direction générale des infrastructures, des transports et de la mer (budget, comptabilité, ressources humaines, formation, achat, études…).
 
-###### • du programme ministériel de soutien « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer »
+- du programme ministériel de soutien « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer »
 
 Ce programme regroupe la masse salariale et les crédits des fonctions soutien transversales de la mission « Écologie, développement et aménagement durables ».
 
@@ -2802,7 +2798,7 @@ Il mène des actions mutualisées pour le compte des programmes de la mission. I
 
 ###### MODALITÉS DE VENTILATION DES CRÉDITS DE SOUTIEN
 
-###### • ventilation interne des crédits du présent programme
+- ventilation interne des crédits du présent programme
 
 Les crédits de fonctionnement de l’action « Stratégie et soutien » associés à l'activité des personnels de la direction générale sont ventilés sur les différentes actions du programme au prorata des ETPT par action.
 
@@ -2810,7 +2806,7 @@ Cette action intègre également les dotations de fonctionnement de services à 
 
 De même les crédits d’étude et de prospective sont ventilés entre les actions en fonction les thèmes retenus dans le programme des études.
 
-###### • ventilation externe des crédits d’autres programmes
+- ventilation externe des crédits d’autres programmes
 
 Le montant des actions du programme est complété par les déversements en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer »
 
@@ -5130,7 +5126,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 170 -->
 <!-- entete-page: 170 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-###### • Dispositif de contrôle et de surveillance
+###### Dispositif de contrôle et de surveillance
 
 Afin de poursuivre les efforts d’amélioration du dispositif de contrôle et de surveillance 3,01 M€ en AE et CP sont mobilisés pour des investissements et se décomposent comme suit :
 
@@ -5151,7 +5147,7 @@ Afin de poursuivre les efforts d’amélioration du dispositif de contrôle et d
 | Total | 3,010 | 3,010 |
 <!-- /tableau -->
 
-###### • Polmar-Terre
+###### Polmar-Terre
 
 <!-- tableau id=p170-t365 pages=170 -->
 • Polmar-Terre
@@ -5375,7 +5371,7 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ###### MODALITÉS DE VENTILATION DES CRÉDITS
 
-###### • Ventilation interne
+###### Ventilation interne
 
 La répartition des crédits inscrits sur l’action « Soutien au programme » s’effectue en majorité au prorata des ETPT du programme, incluant les personnels des services déconcentrés des affaires maritimes travaillant pour le compte de l’opérateur Établissement national des invalides de la marine – ENIM – du programme « Régimes de retraite et de sécurité sociale des marins ». D’autres clés de ventilation sont utilisées pour certaines dépenses spécifiques, à savoir :
 
@@ -5386,7 +5382,7 @@ La répartition des crédits inscrits sur l’action « Soutien au programme » 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 175 -->
 
-###### • Ventilation externe
+###### Ventilation externe
 
 ###### Ventilation des crédits en provenance du programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer »
 
@@ -7429,7 +7425,7 @@ S’agissant de la lutte contre la pollution, la mise en œuvre du « plan PCB �
 
 ## Plan d’échantillonnage 2009 Sites de prélèvements
 
-##### • 2009 • 2008
+##### 2009 • 2008
 
 Par ailleurs, 1,5 M€ (en AE=CP) sont prévus, toujours en application des mêmes articles de la loi du 3 août 2009, pour réduire les rejets des substances les plus préoccupantes dans l'environnement. En application du second Plan National Santé Environnement (PNSE) 2009-2013, qui reprend les préconisations du Grenelle, un programme sur les résidus médicamenteux dans les cours d’eau va déterminer les conditions du stockage dans le milieu de ces substances, le rôle des stations d’épuration et les conséquences sur les organismes vivants dans le milieu aquatique. La contribution du MEEDDM s’élève à 0,5 M€ par an en AE=CP à partir de 2010 (cofinancement MAAP, MSS et ONEMA). Une mesure concernant l’indemnisation des pêcheurs, cofinancée avec le MAAP, est également prévue. Son coût total est de 24.000 € par pêcheur, soit 2,4 M€ en AE=CP, dont 1 M€ à la charge du MEEDDM. Enfin, la base de données ERU, qui regroupe l’ensemble des données relatives aux stations d’épuration et permet le suivi de leur mise aux normes à la directive européenne, va faire l’objet d’une évolution intégrant notamment un accès par Internet (0,06 M€ en AE=CP).
 
@@ -7444,9 +7440,7 @@ Ces dépenses sont destinées à la mise en place d’outils d’aide et de cons
 
 Pour les services déconcentrés (DREAL, DDT, SN..) : 6,99 M€ en AE et 6,6 M€ en CP. Ces dépenses portent sur :
 
-- les analyses chimiques des rejets, en particulier aux sorties des stations d’épuration, et le suivi des pollutions
-
-(3,18 M€ en AE et 3 M€ en CP) ;
+- les analyses chimiques des rejets, en particulier aux sorties des stations d’épuration, et le suivi des pollutions (3,18 M€ en AE et 3 M€ en CP) ;
 
 - les études sur la vulnérabilité des aires d'alimentation de captages, les volumes prélevables dans les aires à ressources en eau en déficit et les évaluations environnementales des programmes nitrates (3,21 M€ et 3 M€);
 
@@ -7557,11 +7551,7 @@ Grenelle.
 
 (3) convention avec l’État pour certaines obligations régaliennes, l’assistance aux conventions internationales et l’expertise relative à la DCE
 
-- programme d’inventaires des ressources marines biologiques des eaux de l’outre-mer : grands fonds (article 56) - mise en œuvre de la DCE et de la directive stratégie marine européenne : évaluation de l’état initial des milieux littoraux
-
-(4) article 23 du Grenelle : acquisition, d’ici 2015, de 20 000 ha de zones humides contre l’artificialisation
-
-(5) Dépenses de fonctionnement et de personnel pour la mise en œuvre des missions dans les différents domaines d’activité
+- programme d’inventaires des ressources marines biologiques des eaux de l’outre-mer : grands fonds (article 56) - mise en œuvre de la DCE et de la directive stratégie marine européenne : évaluation de l’état initial des milieux littoraux (4) article 23 du Grenelle : acquisition, d’ici 2015, de 20 000 ha de zones humides contre l’artificialisation (5) Dépenses de fonctionnement et de personnel pour la mise en œuvre des missions dans les différents domaines d’activité
 
 - dépenses d’investissement : acquisitions, aménagements, mises aux normes de sécurité, créations d’infrastructures d’accueil (maisons de parc)
 
@@ -7569,19 +7559,9 @@ et de logements d’agents - missions de création de 3 parcs nationaux (PN méd
 
 (6) Contribution du MEEDDM aux missions d’intérêt patrimonial
 
-- Hausse du budget dans les domaines des plans de restauration et de la police de la nature outre-mer (engagements n°74 et 177 du Grenelle) - Compensation augmentation taux CAS
+- Hausse du budget dans les domaines des plans de restauration et de la police de la nature outre-mer (engagements n°74 et 177 du Grenelle) - Compensation augmentation taux CAS (7) Moyens de fonctionnement pour l’expertise, la connaissance, la recherche et la conservation (8) Renforcement de la contribution du MEEDDM au fonctionnement du GIP : adhésion de nouveaux EP, de collectivités locales et de partenaires associatifs et élargissement du champ d’action à de nouvelles thématiques (paysages, aménagement du territoire, outre-mer, milieu marin) - Appui au réseau TeMeUM (Terre et mers ultra-marines), qui vise à renforcer les capacités des gestionnaires d’espaces naturels d’outre-mer en terme d’outils, de moyens et de compétences (9) Extension du réseau de réserves biologiques intégrales
 
-(7) Moyens de fonctionnement pour l’expertise, la connaissance, la recherche et la conservation
-
-(8) Renforcement de la contribution du MEEDDM au fonctionnement du GIP : adhésion de nouveaux EP, de collectivités locales et de partenaires associatifs et élargissement du champ d’action à de nouvelles thématiques (paysages, aménagement du territoire, outre-mer, milieu marin) - Appui au réseau TeMeUM (Terre et mers ultra-marines), qui vise à renforcer les capacités des gestionnaires d’espaces naturels d’outre-mer en terme d’outils, de moyens et de compétences
-
-(9) Extension du réseau de réserves biologiques intégrales
-
-- définition d’un réseau d’habitats remarquables dans les DOM - gestion des domaines présidentiels de Marly et Rambouillet - gestion des dépendances naturelles des cinquante pas géométriques affectées ou remises en gestion au Conservatoire du littoral outre-mer
-
-(10) Gestion du domaine présidentiel
-
-(11) Subvention dans le cadre de la convention pluriannuelle d’objectifs 2010-2012 Des éléments de justification complémentaires, relatifs aux opérateurs principaux, figurent dans la partie « Opérateurs » du projet annuel de performance.
+- définition d’un réseau d’habitats remarquables dans les DOM - gestion des domaines présidentiels de Marly et Rambouillet - gestion des dépendances naturelles des cinquante pas géométriques affectées ou remises en gestion au Conservatoire du littoral outre-mer (10) Gestion du domaine présidentiel (11) Subvention dans le cadre de la convention pluriannuelle d’objectifs 2010-2012 Des éléments de justification complémentaires, relatifs aux opérateurs principaux, figurent dans la partie « Opérateurs » du projet annuel de performance.
 
 <!-- p. 259 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 113 Urbanisme, paysages, eau et biodiversité 259 -->
@@ -15353,11 +15333,7 @@ Pour le ration SUB/ SHON : Les données proviennent de la base de données "SPSI
 
 Pour le ration SUN/ Poste de travail : Les données proviennent de la base de données "SPSI" gérée par France Domaine. Le périmètre pris en compte s'établit sur la base d'un échantillon de 30 biens recensés sur 8 départements et sur des biens dont les données ont été correctement renseignées. Les crédits de fonctionnement courant et les dépenses immobilières des services déconcentrés du MEEDDM sont imputés sur l'action 3 du programme 217 et alimentent :
 
-- 26 BOP régionaux, constitués par les directions régionales de l'environnement, de l'aménagement et du logement
-
-(DREAL) et les directions régionales de l'équipement (DRE), - 1 BOP central sur lequel sont positionnées les unités opérationnelles (UO) des directions régionales de
-
-l'environnement (DIREN) et des directions régionales de l'industrie, de la recherche et de l'environnement (DRIRE) n'ayant pas encore fait l'objet d'une fusion au titre des DREAL.
+- 26 BOP régionaux, constitués par les directions régionales de l'environnement, de l'aménagement et du logement (DREAL) et les directions régionales de l'équipement (DRE), - 1 BOP central sur lequel sont positionnées les unités opérationnelles (UO) des directions régionales de l'environnement (DIREN) et des directions régionales de l'industrie, de la recherche et de l'environnement (DRIRE) n'ayant pas encore fait l'objet d'une fusion au titre des DREAL.
 
 ###### 1. Dépenses de fonctionnement courant des services déconcentrés : 118 128 925 € en AE et 118 056 501 € en CP
 
@@ -15627,9 +15603,7 @@ L’IFORE est un service à compétence nationale créé en 2001 qui a pour miss
 
 - la consolidation du pôle développement durable face aux enjeux de déclinaison opérationnelle des engagements du Grenelle de l’environnement (415 000 € en AE et en CP) :
 
-- financement de plusieurs cycles de conférences : sur la biodiversité avec le Muséum d'histoire naturelle
-
-(MNHM), sur le « Défi-climat » avec l’Institut de gestion publique et de développement économique, sur les valeurs partagées du développement durable ;
+- financement de plusieurs cycles de conférences : sur la biodiversité avec le Muséum d'histoire naturelle (MNHM), sur le « Défi-climat » avec l’Institut de gestion publique et de développement économique, sur les valeurs partagées du développement durable ;
 
 - mise en place de nouveaux modules de formation de formateurs dans le domaine de l’éco- responsabilité afin d’accompagner la mise en œuvre du plan d’action éco-responsable ;
 
@@ -15821,9 +15795,7 @@ Les effectifs des services déconcentrés regroupent principalement les agents d
 
 - les agents mis à disposition d’administrations, organismes ou associations extérieures au ministère, ou d'organisations internationales. Les effectifs des autres services regroupent principalement les personnels suivants :
 
-- les effectifs soutien du Centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques
-
-(CERTU) ;
+- les effectifs soutien du Centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques (CERTU) ;
 
 - les élèves des écoles de formation du MEEDDM ;
 
@@ -16090,9 +16062,7 @@ Pour 2010, les effectifs de l’action 14 « Personnels œuvrant dans le domaine
 
 L’action 15 « Personnels œuvrant pour les politiques développement et amélioration de l’offre de logement" » du programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » est une action « en miroir » qui regroupe les personnels affectés en administration centrale (direction générale de l’aménagement du logement et de la nature (DGALN), mission interministérielle d’inspection du logement social (MIILOS), délégation interministérielle au développement de l’offre de logement (DIDOL), délégation générale à la coordination de l’hébergement et de l’accès au logement des personnes sans abri ou mal logées) et en services déconcentrés (directions régionales de l’environnement, de l’aménagement et du logement (DREAL ), directions départementales interministérielles (DDI) , directions départementales de l’équipement , …) agissant dans le domaine du logement. Le logement constituant désormais une attribution du ministre de l’écologie, de l’énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat, les moyens en personnel sont inscrits en loi de finances initiale sur le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Ils étaient auparavant inscrits sur le programme 135 « Développement et amélioration de l’offre de logement » de la mission « Ville et logement » et faisaient l’objet d’un transfert en cours d’exécution budgétaire vers le programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » afin de permettre la gestion de ces personnels par le responsable du programme 217. Cette présentation offre une meilleure lisibilité dans la mesure où les documents budgétaires de prévision et d’exécution seront désormais parallèles, les dépenses de personnel œuvrant en faveur du logement ressortant dans les deux cas au programme 217. Ces effectifs contribuent à la réalisation des activités des programmes « Développement et amélioration de l’offre de logement » et « Aide à l’accès au logement » de la mission « Ville et logement » qui recouvrent :
 
-- le pilotage général, l’animation et l’évaluation des politiques du logement et de la construction tant au plan central
-
-(DGALN) qu’au plan local (DREAL, DDI,  DDE) ;
+- le pilotage général, l’animation et l’évaluation des politiques du logement et de la construction tant au plan central (DGALN) qu’au plan local (DREAL, DDI, DDE) ;
 
 <!-- p. 512 -->
 <!-- entete-page: 512 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
@@ -16980,33 +16950,19 @@ L’analyse des coûts s’appuie sur l’identification des ETP des programmes 
 
 Les sept premières actions sont entièrement déversées. Elles sont structurées de manière thématique et correspondent aux fonctions de soutien suivantes :
 
-- l’action 1 « Stratégie, expertise et études en matière de développement durable » regroupe les crédits relatifs à la
+- l’action 1 « Stratégie, expertise et études en matière de développement durable » regroupe les crédits relatifs à la définition stratégique des politiques du ministère, aux actions de modernisation, au pilotage du réseau scientifique et technique, à l’inspection des services et à l’ensemble du commissariat général du développement durable ;
 
-définition stratégique des politiques du ministère, aux actions de modernisation, au pilotage du réseau scientifique et technique, à l’inspection des services et à l’ensemble du commissariat général du développement durable ;
+- l’action 2 « Fonction juridique » correspond aux crédits relatifs au pilotage juridique du ministère, hors crédits de contentieux thématiques, inscrits sur les programmes de politiques ;
 
-- l’action 2 « Fonction juridique » correspond aux crédits relatifs au pilotage juridique du ministère, hors crédits de
+- l’action 3 « Politique et programmation de l’immobilier et des moyens de fonctionnement » mutualise les crédits de fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, tous les crédits de soutien liés à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs…), à l’exception de ceux de la direction générale de l’aviation civile, du réseau des services déconcentrés des affaires maritimes et des services de navigation. Elle comprend également les crédits relatifs au pilotage de la politique immobilière et patrimoniale du ministère ;
 
-contentieux thématiques, inscrits sur les programmes de politiques ;
+- l’action 4 « Politique et gestion des systèmes d'information et des réseaux informatiques » regroupe les crédits concernant l’informatique transverse (systèmes d’information des ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par chaque programme sectoriel ;
 
-- l’action 3 « Politique et programmation de l’immobilier et des moyens de fonctionnement » mutualise les crédits de
+- l’action 5 « Politique des ressources humaines et formation » correspond aux crédits portant sur la gestion des agents à tous niveaux (gestion des corps et des statuts, évolution de carrière, formation continue, gestion prévisionnelle des effectifs et des carrières, …) et aux crédits relatifs à la formation initiale diplomante et professionnelle du ministère ;
 
-fonctionnement courant pour tout le ministère (administration centrale et services déconcentrés) et, notamment, tous les crédits de soutien liés à la gestion mobilière et immobilière (loyers, fluides, maintenance des locaux communs…), à l’exception de ceux de la direction générale de l’aviation civile, du réseau des services déconcentrés des affaires maritimes et des services de navigation. Elle comprend également les crédits relatifs au pilotage de la politique immobilière et patrimoniale du ministère ;
+- l’action 6 « Action européenne et internationale » concentre les crédits liés au développement de l’influence et de la présence du ministère dans les relations communautaires, tant en ce qui concerne le prolongement de l’action du ministère que le soutien à l’action extérieure de l’État.
 
-- l’action 4 « Politique et gestion des systèmes d'information et des réseaux informatiques » regroupe les crédits
-
-concernant l’informatique transverse (systèmes d’information des ressources humaines, maintenance et maîtrise d’ouvrage informatiques, etc.), l’informatique de type métier étant prise en charge par chaque programme sectoriel ;
-
-- l’action 5 « Politique des ressources humaines et formation » correspond aux crédits portant sur la gestion des
-
-agents à tous niveaux (gestion des corps et des statuts, évolution de carrière, formation continue, gestion prévisionnelle des effectifs et des carrières, …) et aux crédits relatifs à la formation initiale diplomante et professionnelle du ministère ;
-
-- l’action 6 « Action européenne et internationale » concentre les crédits liés au développement de l’influence et de la
-
-présence du ministère dans les relations communautaires, tant en ce qui concerne le prolongement de l’action du ministère que le soutien à l’action extérieure de l’État.
-
-- l’action 7 « Personnels œuvrant pour les politiques du programme Conduite et pilotage des politiques de l’écologie,
-
-de l’énergie, du développement durable et de la mer » regroupe les rémunérations des personnels assurant les fonctions énoncées ci-dessus, quel que soit leur lieu de réalisation :
+- l’action 7 « Personnels œuvrant pour les politiques du programme Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » regroupe les rémunérations des personnels assurant les fonctions énoncées ci-dessus, quel que soit leur lieu de réalisation :
 
 - en administration centrale : il s’agit des personnels du secrétariat général, - en services déconcentrés : il s’agit des fonctions de soutien comme les secrétariats généraux des services déconcentrés et les centres interrégionaux de formation professionnelle (CIFP).
 

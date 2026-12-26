@@ -58,7 +58,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -487,9 +490,9 @@ La structuration du secteur de l’hébergement se poursuivra, via l’approfond
 
 D’autres chantiers permettant de renforcer la connaissance du parc d’hébergement, des publics et de leurs parcours et de faire évoluer le dispositif pour apporter des réponses toujours plus adaptées, seront par ailleurs poursuivis. Il s’agit :
 
-·         Des services intégrés d’accueil et d’orientation (SIAO), outils fondamentaux d’orientation, de coordination et d’observation sur les territoires dont l’existence juridique a été consacrée dans le cadre de la loi ALUR. La mise en place d’un SIAO unique départemental se concrétisera en 2019. Une possibilité sera ouverte pour permettre  une organisation mutualisée des SIAO à un niveau interdépartemental. Par ailleurs, l’année 2019 sera consacrée au déploiement global du système d’informations national unique (« SI-SIAO », fourni gratuitement par l’Etat aux gestionnaires des SIAO, aux prescripteurs et aux structures d’hébergement et de logements adaptés), permettant la gestion des demandes et des orientations vers les places d’urgence (via le numéro d’appel 115) et des places d’insertion (via les prescriptions des services et travailleurs sociaux). La mise à disposition de l’ensemble des fonctionnalités de gestion pour le 115 est achevée et le SI-SIAO pourra ainsi être déployé avant la fin de l’année 2018 sur l’ensemble du territoire. Cet objectif revêt désormais un caractère impératif compte tenu de la nécessité de disposer d’une observation sociale nationale et territoriale transparente, permettant le suivi des objectifs et de l’impact de la stratégie Logement d’abord. Un plan de formation préalable de l’ensemble des opérateurs est d’ores et déjà déployé sur les territoires.
+- Des services intégrés d’accueil et d’orientation (SIAO), outils fondamentaux d’orientation, de coordination et d’observation sur les territoires dont l’existence juridique a été consacrée dans le cadre de la loi ALUR. La mise en place d’un SIAO unique départemental se concrétisera en 2019. Une possibilité sera ouverte pour permettre une organisation mutualisée des SIAO à un niveau interdépartemental. Par ailleurs, l’année 2019 sera consacrée au déploiement global du système d’informations national unique (« SI-SIAO », fourni gratuitement par l’Etat aux gestionnaires des SIAO, aux prescripteurs et aux structures d’hébergement et de logements adaptés), permettant la gestion des demandes et des orientations vers les places d’urgence (via le numéro d’appel 115) et des places d’insertion (via les prescriptions des services et travailleurs sociaux). La mise à disposition de l’ensemble des fonctionnalités de gestion pour le 115 est achevée et le SI-SIAO pourra ainsi être déployé avant la fin de l’année 2018 sur l’ensemble du territoire. Cet objectif revêt désormais un caractère impératif compte tenu de la nécessité de disposer d’une observation sociale nationale et territoriale transparente, permettant le suivi des objectifs et de l’impact de la stratégie Logement d’abord. Un plan de formation préalable de l’ensemble des opérateurs est d’ores et déjà déployé sur les territoires.
 
-·         Du système d’informations « ENC-AHI » (l’enquête nationale des coûts du secteur accueil, hébergement et insertion) permettant de réaliser une campagne d’étude des coûts annuelle auprès des établissements du secteur hébergement. Ce système d’informations permet d’apporter des données fiabilisées et des éléments d’appréciation précieux aux dialogues de gestion entre l’État et les opérateurs de l’hébergement, dans une logique de responsabilisation et de contractualisation pluriannuelle : le renseignement par les opérateurs a été rendu obligatoire à compter de l’année 2018.
+- Du système d’informations « ENC-AHI » (l’enquête nationale des coûts du secteur accueil, hébergement et insertion) permettant de réaliser une campagne d’étude des coûts annuelle auprès des établissements du secteur hébergement. Ce système d’informations permet d’apporter des données fiabilisées et des éléments d’appréciation précieux aux dialogues de gestion entre l’État et les opérateurs de l’hébergement, dans une logique de responsabilisation et de contractualisation pluriannuelle : le renseignement par les opérateurs a été rendu obligatoire à compter de l’année 2018.
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
@@ -934,13 +937,13 @@ Les dispositifs financés par cette action se décomposent comme suit :
 
 Les allocations et aides sociales relevant de cette sous-action sont destinées à la prise en charge financière de prestations d’aide sociale pour personnes âgées et personnes handicapées relevant des critères spécifiques précités.
 
-### · Les allocations et aides sociales versées aux personnes âgées sont constituées :
+- Les allocations et aides sociales versées aux personnes âgées sont constituées :
 
 - principalement de la prise en charge des frais de séjour en établissement d’hébergement pour personnes âgées sans domicile fixe ainsi que des prestations d’aide-ménagère, de frais de repas et d’allocation personnalisée d’autonomie (APA). Selon les données de l’enquête annuelle conduite par la DGCS auprès des services déconcentrés, le nombre de bénéficiaires dont les frais d’hébergement étaient pris en charge par l’État s’élevait à 1 340 fin 2017 (en baisse par rapport à l’année précédente), auxquels s’ajoutaient 439 bénéficiaires de prestations d’aide sociale.
 
 - d’une allocation simple d’aide à domicile pour les personnes âgées dont le montant est égal, à taux plein, au montant de l’allocation de solidarité aux personnes âgées (ASPA) versée à des personnes sans droit à une pension ou à un avantage de retraite. Le nombre de bénéficiaires était de 334 fin 2017 (contre 346 fin 2016). Le montant mensuel de l’aide a bénéficié d’une revalorisation exceptionnelle au 1er avril 2018. Le montant de l’allocation est désormais fixé à 833,20 € mensuels pour une personne seule (contre 803€ avant cette date) et à 1 293,5 € mensuels pour un couple (contre 1 247€ avant cette date)
 
-### · Les allocations et aides sociales versées aux personnes handicapées sont constituées :
+- Les allocations et aides sociales versées aux personnes handicapées sont constituées :
 
 - principalement de la prise en charge de frais de séjour en établissement d’hébergement pour personnes handicapées sans domicile fixe ainsi qu’éventuellement d’allocation compensatrice pour tierce personne et de frais de repas. Le nombre de bénéficiaires s’élevait fin 2017 à 554, dont 409 bénéficiaires au titre de la prise en charge des frais d’hébergement.
 
@@ -1058,7 +1061,7 @@ Cette enveloppe permet enfin de financer également la démarche de consolidatio
 
 ### L’hébergement d’urgence et les CHRS :
 
-### · L’hébergement d’urgence : 846,7 M€ AE et 864,8M€ CP
+### L’hébergement d’urgence : 846,7 M€ AE et 864,8M€ CP
 
 Les crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres, etc.).
 
@@ -1131,7 +1134,7 @@ Pour répondre à la diversité des besoins, les mesures de développement des s
 
 Ainsi les crédits dédiés à ces différentes formes de logement sont ainsi en hausse de 3,7 % par rapport à la LFI 2018 (soit +11,5 M€).
 
-### · Les maisons-relais et pensions de famille : 113,3 M€
+### Les maisons-relais et pensions de famille : 113,3 M€
 
 Structures de taille réduite comportant une vingtaine de logements, combinant logements privatifs et espaces collectifs, les maisons relais et pensions de famille sont destinées à l’accueil sans limitation de durée de personnes en forte exclusion sociale. Forme de logement autonome, les maisons-relais et les pensions de famille offrent un cadre de vie convivial et chaleureux, grâce à la présence quotidienne d’un hôte. Elles permettent une réadaptation à la vie sociale et visent à faire retrouver durablement tous les aspects de la citoyenneté à des personnes en situation de grande exclusion. Les crédits contribuent à financer le fonctionnement de ces maisons et rémunèrent l’hôte (ou le couple d’hôtes) à hauteur de 16 € par jour et par place (montant plafond correspondant à un coût annuel par place de 5 840 €).
 
@@ -1142,7 +1145,7 @@ Les crédits 2019 sont en hausse de près de 4,4 % par rapport à ceux prévus e
 <!-- p. 42 -->
 <!-- entete-page: 42 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### · L’intermédiation locative : 97,2 M€
+### L’intermédiation locative : 97,2 M€
 
 Ce dispositif permet d’aider des associations ou des organismes de logement social à prendre à bail des logements du parc privé et à les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés en capacité d’occuper un logement. La dépense couvre le différentiel entre un loyer social et le prix du marché (en sous-location), ainsi que les charges de fonctionnement des opérateurs (prospection, prise à bail, gestion sociale, équipement des logements) et l’accompagnement social des ménages bénéficiaires, ceux-ci ayant vocation à court terme à occuper un logement autonome.
 
@@ -1150,7 +1153,7 @@ Dans le cadre de la stratégie du logement d’abord, la montée en charge de l�
 
 A fin 2017, 34 358 places sont ainsi financées, soit 5 748 places supplémentaires par rapport à fin 2016
 
-### · Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 26 M€
+- Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 26 M€
 
 L’aide à la gestion locative sociale est une aide de l’État aux gestionnaires de résidences sociales, nouvelles ou issues de la transformation des foyers de jeunes travailleurs (FJT) ou des foyers de travailleurs migrants (FTM), pour prendre en compte les dépenses adaptées aux besoins des personnes accueillies (accueil, médiation…). Cette aide est conditionnée à la mise en place d’un projet social par la structure apportant des réponses adaptées (retour à l’autonomie, accompagnement dans le parcours résidentiel ou aide à l’accès au logement de droit commun) aux besoins des résidents, lesquels peuvent être très divers (personnes isolées, jeunes en insertion professionnelle, travailleurs migrants…). Les montants d’aide versés sont calculés en fonction d’un barème prenant en compte le nombre de logements de la résidence sociale (12 200 € pour moins de 50 logements, 20 400 € entre 50 et 100 logements et 25 000 € pour plus de 100 logements). Toutes les résidences sociales ne sont cependant pas bénéficiaires de cette aide : l’attribution est fonction des publics accueillis et des actions effectivement mises en œuvre.
 
@@ -1158,20 +1161,20 @@ En 2019, le montant prévu pour l’AGLS est stable par rapport à la LFI 2018. 
 
 Au niveau national, au 31 décembre 2017, il existe 1 403 résidences sociales qui offrent plus de 123 993 places, auxquelles s’ajoutent 56 520 places en foyers (foyers de travailleurs migrants et foyers de jeunes travailleurs) qui ont vocation à moyen terme à être transformés en résidences sociales.
 
-### · L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT1) : 73,5M€
+- L’aide aux organismes qui logent temporairement des personnes défavorisées (ALT1) : 73,5M€
 
 Ces crédits recouvrent l’allocation versée aux organismes logeant à titre temporaire des personnes défavorisées qui ne peuvent être hébergées en CHRS. Elle est destinée à couvrir, au moins partiellement, le loyer et les charges. Elle est forfaitaire, selon un barème variant en fonction de la taille du logement et de son implantation (3 zones).
 
 Dans le cadre de la stratégie du logement d’abord, les financements 2019 sont en augmentation de 2,8 % par rapport à la LFI 2018.
 
-### · Autres actions : 4 M€
+### Autres actions : 4 M€
 
 Cette action porte le dispositif des appels à manifestation d’intérêt « AMI » pour un montant de 4 M€, dispositif piloté par la DIHAL et visant à accélérer le plan logement d’abord sur 24 territoires sélectionnés dans le cadre d’un appel à projet national.
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 Hébergement, parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
-### · Accompagnement des réfugiés : 11,3 M€
+### Accompagnement des réfugiés : 11,3 M€
 
 Cette enveloppe de crédits est dédiée au financement d’actions spécifiques d’accompagnement et d’aide à l’installation en faveur de certains publics réfugiés. Le montant de cette enveloppe est stable par rapport à l’année 2018 et s’élève à 11M€ pour 2019.
 
@@ -1221,7 +1224,7 @@ Enfin, le secteur associatif est un acteur essentiel des politiques de lutte con
 
 Un montant de 0,3 M€ est inscrit, en dépense de fonctionnement, au titre, notamment, d’une dotation « contentieux » pour le paiement de frais de justice ou de condamnation en lien avec les actions du programme. Les dépenses d’intervention se décomposent quant à elle de la façon suivante :
 
-### · Le pilotage et l’animation du secteur AHI (accueil, hébergement et insertion) : 9,1 M€ (AE=CP)
+- Le pilotage et l’animation du secteur AHI (accueil, hébergement et insertion) : 9,1 M€ (AE=CP)
 
 Les crédits d’intervention pour le financement de la conduite et l’animation des politiques de l’hébergement et de l’inclusion sociale sont stables par rapport à la LFI 2018. Ces crédits contribuent aux actions de pilotage et d’animation, qui représentent un levier indispensable permettant d’accompagner le changement et la modernisation du secteur.
 
@@ -1239,7 +1242,7 @@ Un montant de 5,5 M€ permettra en outre d’apporter un soutien financier aux 
 
 Le montant inscrit en 2019 est stable par rapport à la LFI 2018 conformément aux orientations nationales de réduction globale des dépenses discrétionnaires.
 
-### · Le soutien financier aux fédérations locales des centres sociaux : 0,4 M€ (AE=CP)
+- Le soutien financier aux fédérations locales des centres sociaux : 0,4 M€ (AE=CP)
 
 Les crédits permettent d’accompagner la démarche, coordonnée par la Fédération nationale des centres sociaux, de développement des centres et d’amélioration de la qualité de leur projet social : aide à la définition du projet social, appui au diagnostic, aide méthodologique, développement de l’ingénierie de formation des acteurs bénévoles et professionnels responsables des centres sociaux, maillage territorial, mobilisation des habitants.
 
@@ -1368,7 +1371,9 @@ L‘indicateur ci-dessus permet non seulement de refléter les effets des actual
 
 Le taux d’effort net de l’ensemble des ménages allocataires est ainsi proche de la stabilité entre 2016 et 2017. La prévision pour 2018 est actualisée pour prendre en compte la situation fin 2017, qui n’était pas connue lors de l’élaboration du PAP 2018, ainsi que l’impact détaillé des mesures adoptées en d loi de finances pour 2018. Les prévisions pour 2019 et 2020 intègrent notamment :
 
-·         les revalorisations forfaitaire des barèmes de 0.3% prévus sur ces deux années ; ·         la revalorisation des loyers des parcs privé et social dans la limite des plafonds en vigueur ; ·         la réforme de « contemporanéisation » des ressources utilisées pour le calcul des APL, qui sera mise en place au premier semestre 2019.
+- les revalorisations forfaitaire des barèmes de 0.3% prévus sur ces deux années ;
+- la revalorisation des loyers des parcs privé et social dans la limite des plafonds en vigueur ;
+- la réforme de « contemporanéisation » des ressources utilisées pour le calcul des APL, qui sera mise en place au premier semestre 2019.
 
 La réforme de « contemporanéisation » des ressources présente un fort impact technique sur l’indicateur car la réforme change la période de référence des ressources prise en compte pour le calcul des aides versées et du taux d’effort. A ce stade, à titre conservatoire et dans l’attente de la finalisation de travaux de simulation en cours, les prévisions de l’indicateur pour 2018 sont maintenues en 2019 et 2020. Ces prévisions seront fiabilisées et ajustées à l’occasion du prochain projet annuel de performance.
 
@@ -2384,9 +2389,7 @@ Sous-indicateur 6-2-2  « Création de logements au sein de ces pôles »
 
 Source des données : Ministère de la transition écologique et solidaire / CGDD, base de données SITADEL (autorisations d’urbanisme délivrées) et INSEE (population municipale) Mode de calcul : le sous-indicateur vise à chiffrer le nombre de logements créés pour 1 000 habitants dans les territoires de développement d’intérêt national. Il est établi de la manière suivante :
 
-- Numérateur : nombre de logements autorisés (issus des permis de construire délivrés) pour l’année n, sur le territoire des communes couvertes en
-
-tout ou partie par le territoire de compétence d’un établissement public d’aménagement (EPA) ;
+- Numérateur : nombre de logements autorisés (issus des permis de construire délivrés) pour l’année n, sur le territoire des communes couvertes en tout ou partie par le territoire de compétence d’un établissement public d’aménagement (EPA) ;
 
 - Dénominateur : population INSEE pour l’année n-2 (soit l’année la plus récemment connue), sur le même périmètre divisé par 1000. Le périmètre concerné porte sur les communes relevant en tout ou partie des 11 pôles existant actuellement. Depuis 2017, leur nombre de communes est passé de 200 à 177 suite à la fusion de l’EPA Plaine de France avec Grand Paris Aménagement (retrait de 40 communes) et à l’extension du périmètre d’intervention de l’EPA Marne (ajout de 17 communes). En s’étalonnant à 1 000 habitants, ce sous-indicateur permet de comparer le résultat des communes dotées d’un EPA à celui constaté ou visé sur la France entière (soit 500 000 logements rapportés à la population, correspondant à 7,7 logements pour 1000 habitants). Pour les EPA franciliens, il est également possible de prendre en compte le résultat moyen en Île-de-France (soit, pour les 70 000 logements 5,9 logements pour 1000 habitants).
 

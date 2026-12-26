@@ -2287,9 +2287,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 En 2013, 2,2 M€ de CP viendront couvrir des AE engagées sur les exercices précédents dans le cadre :
 
-- du paiement du loyer annuel de la Commission nationale des comptes de campagne et des financements politiques
-
-(CNCCFP) pour 1,2 M€. A l’occasion de son déménagement en 2011, celle-ci a en effet dû engager la tranche ferme de son nouveau bail, pour un montant total de 6 951 311 € en AE. Ces AE 2011 seront couvertes par les paiements successifs des loyers de la CNCCFP (1,2 M€ de CP par an pendant 6 ans) ;
+- du paiement du loyer annuel de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) pour 1,2 M€. A l’occasion de son déménagement en 2011, celle-ci a en effet dû engager la tranche ferme de son nouveau bail, pour un montant total de 6 951 311 € en AE. Ces AE 2011 seront couvertes par les paiements successifs des loyers de la CNCCFP (1,2 M€ de CP par an pendant 6 ans) ;
 
 - du paiement des commandes de matériel électoral effectuées en fin d’année 2012, pour un montant de 0,3 M€ ;
 

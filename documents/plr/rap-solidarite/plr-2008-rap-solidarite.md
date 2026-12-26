@@ -3654,9 +3654,7 @@ Cette action est exclusivement constituée du financement de l'allocation de par
 
 - un effet prix de 1% (12 M€) ;
 
-- une estimation volontariste du rendement en 2008 des économies liées à la politique de subsidiarité de l’API
-
-(142,5 M€) et de renforcement des contrôles (20 M€). Or, différents éléments ont altéré cette prévision :
+- une estimation volontariste du rendement en 2008 des économies liées à la politique de subsidiarité de l’API (142,5 M€) et de renforcement des contrôles (20 M€). Or, différents éléments ont altéré cette prévision :
 
 - la dépense 2007 (hors économie de subsidiarité) s’est finalement élevée à 1 154,3 M€ ;
 

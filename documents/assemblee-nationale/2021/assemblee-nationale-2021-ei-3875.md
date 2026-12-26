@@ -7087,9 +7087,13 @@ Le transport aérien est un outil de mobilité pour les populations et de dével
 
 − Reprise du trafic : le trafic aérien a été durement touché par la crise sanitaire et une grande incertitude pèse sur la dynamique de la reprise. Le trafic passager pourrait retrouver son niveau de 2019 entre 2024 et 2027, voire plus tard si les vaccins annoncés ne démontraient pas l’efficacité attendue75. Dans ces circonstances, l’évaluation du coût du dispositif proposé a été réalisée sur la base des émissions de CO2 de 2019 afin de proposer une base robuste de calcul. − Hypothèses sur le prix des crédits carbone : l’impact de la mesure dépendra du coût des
 
-crédits carbone admissibles. Deux hypothèses sont proposées, pour tenir compte des différences sensibles de prix existant entre crédits selon la qualité des projets autorisés. • Hypothèse de valorisation A : prix moyen de la compensation de 5€ par tonne de CO2.
+crédits carbone admissibles. Deux hypothèses sont proposées, pour tenir compte des différences sensibles de prix existant entre crédits selon la qualité des projets autorisés.
 
-Cette hypothèse est basée sur le niveau actuel du prix la tonne de CO2 dans les programmes de compensation et correspond à l’estimation du prix des crédits CORSIA à son entrée en vigueur, en 2021. • Hypothèse de valorisation B : prix moyen de la compensation de 30€ par tonne de
+- Hypothèse de valorisation A : prix moyen de la compensation de 5€ par tonne de CO2.
+
+Cette hypothèse est basée sur le niveau actuel du prix la tonne de CO2 dans les programmes de compensation et correspond à l’estimation du prix des crédits CORSIA à son entrée en vigueur, en 2021.
+
+- Hypothèse de valorisation B : prix moyen de la compensation de 30€ par tonne de
 
 CO2. Cette hypothèse, basée sur le prix atteint par la tonne de CO2 avant la crise dans le cadre de l’EU ETS, est plus représentative des perspectives de coût du quota EU-ETS à court-terme76 ainsi que de celui des crédits plus qualitatifs, comme ceux qui bénéficient du label bas carbone (> 30€/tCO2).
 
@@ -10988,9 +10992,8 @@ L’objectif de cette mesure est de fournir aux maîtres d’ouvrage un outil d�
 
 L’objectif se décline à la fois pour les bâtiments neufs et existants :
 
-• D’une part, la mesure permet d’imposer une étude du potentiel de réversibilité et d’évolution des bâtiments existants avant toute opération de démolition ou de réhabilitation significative en vue d’éviter dans la mesure du possible certains travaux de démolition et de faciliter le réemploi des matériaux, des éléments de structure… ; • Ensuite, la mesure permet d’imposer une étude du potentiel de réversibilité et
-
-d’évolution lors de la construction de certaines catégories de bâtiments neufs afin d’identifier les solutions de changements d’usage possibles, de modification des volumes, et ce sur la base des techniques constructives choisies.
+- D’une part, la mesure permet d’imposer une étude du potentiel de réversibilité et d’évolution des bâtiments existants avant toute opération de démolition ou de réhabilitation significative en vue d’éviter dans la mesure du possible certains travaux de démolition et de faciliter le réemploi des matériaux, des éléments de structure… ;
+- Ensuite, la mesure permet d’imposer une étude du potentiel de réversibilité et d’évolution lors de la construction de certaines catégories de bâtiments neufs afin d’identifier les solutions de changements d’usage possibles, de modification des volumes, et ce sur la base des techniques constructives choisies.
 
 Ces mesures contribueront à la transition d’une économie linéaire vers une économie circulaire dans le domaine de la construction permettant ainsi la limitation de la consommation des ressources ainsi que de l’émission de gaz à effet de serre.
 

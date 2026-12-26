@@ -147,9 +147,7 @@ La mission Solidarité, insertion et égalité des chances (désignée dans la s
 
 La mission Solidarité comprend cinq programmes, gérés par trois responsables distincts :
 
-- trois d’entre eux sont gérés par la direction générale de la cohésion sociale
-
-(DGCS) : le programme 157 Handicap et dépendance, le programme 304 Inclusion sociale et protection des personnes, et le programme 137 Égalité entre les femmes et les hommes ;
+- trois d’entre eux sont gérés par la direction générale de la cohésion sociale (DGCS) : le programme 157 Handicap et dépendance, le programme 304 Inclusion sociale et protection des personnes, et le programme 137 Égalité entre les femmes et les hommes ;
 
 - le programme 124 Conduite et soutien des politiques sanitaires et sociales1 relève de la direction des finances, des achats et des services (DFAS) du secrétariat général des ministères chargés des affaires sociales. Il constitue le programme support de la mission Solidarité, mais également de la mission Santé ;
 
@@ -858,9 +856,7 @@ Cet écart découle essentiellement de la prime dite « Ségur III » pour les d
 
 L’évolution annuelle des dépenses (+ 36 M€ par rapport à l’exécution 2021) s’explique par la conjonction de plusieurs facteurs :
 
-- l’effet du tendanciel annuel lié à la prise en compte des évolutions salariales
-
-(GVT), à la revalorisation des dotations allouées aux services tutélaires, et au nombre plus important de mesures confiées aux mandataires individuels21 ;
+- l’effet du tendanciel annuel lié à la prise en compte des évolutions salariales (GVT), à la revalorisation des dotations allouées aux services tutélaires, et au nombre plus important de mesures confiées aux mandataires individuels21 ;
 
 - l’intégration de la prime Ségur depuis le 1er avril 2022, qui a bénéficié à près de 8 000 professionnels du secteur (mandataires et cadres socio-éducatifs) pour une dépense supplémentaire de 31,4 M€ en 2022, estimée à 41,9 M€ en 2023 ;
 
@@ -1510,13 +1506,9 @@ Les différentes directions soulignent enfin qu’aucune commande politique ne l
 
 Dix-neuf opérateurs sont rattachés à la mission Solidarité, insertion et égalité des chances :
 
-- dix-huit agences régionales de santé (ARS), dont les ressources proviennent de
+- dix-huit agences régionales de santé (ARS), dont les ressources proviennent de la subvention pour charges de service public (inscrite au programme 124), de l’assurance-maladie et de la Caisse nationale de solidarité pour l’autonomie (CNSA)81 ;
 
-la subvention pour charges de service public (inscrite au programme 124), de l’assurance-maladie et de la Caisse nationale de solidarité pour l’autonomie (CNSA)81 ;
-
-- et l’agence française de l’adoption (AFA), dont la subvention est inscrite sur le
-
-programme 304.
+- et l’agence française de l’adoption (AFA), dont la subvention est inscrite sur le programme 304.
 
 Aucune taxe n’est affectée au financement de ces opérateurs.
 

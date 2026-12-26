@@ -37,8 +37,6 @@ PAR M. GABRIEL ATTAL,
 
 Député.
 
-——
-
 Voir les numéros :
 
 Assemblée nationale :  391 et 436.
@@ -2712,19 +2710,19 @@ GROUPE DE TRAVAIL
 
 (par ordre chronologique)
 
-#  Médiateur de l’Éducation nationale – M. Jean-François Texier, adjoint à
+# Médiateur de l’Éducation nationale – M. Jean-François Texier, adjoint à
 
 la médiatrice de l’Éducation nationale et de l’Enseignement supérieur, et Mme Danielle Rabaté-Moncond’huy, chargée de mission auprès du médiateur de l’Éducation nationale et de l’Enseignement supérieur
 
-#  Office national d’information sur les enseignements et les formations
+# Office national d’information sur les enseignements et les formations
 
 (ONISEP) – M. Michel Quéré, directeur, Mme Marie-Claude Gusto, directrice adjointe, et Mme Corinne Goncet, secrétaire générale
 
-#  Association des proviseurs de lycées à classes préparatoires aux grandes
+# Association des proviseurs de lycées à classes préparatoires aux grandes
 
 écoles (APLCPGE) – M. Jean Bastianelli, président, Mme Corinne Raguideau, secrétaire générale adjointe, M. Patrick Fournié, membre associé
 
-#  Alliance des Universités de Recherche et de Formation (AUREF) –
+# Alliance des Universités de Recherche et de Formation (AUREF) –
 
 Mme Christine Gangloff-Ziegler, présidente, et présidente de l’Université de Haute-Alsace (UHA), M. Denis Varaschin, Président de l’université de Savoie Mont-Blanc, M. Mohamed Amara, Président de l’université de Pau et pays de l’Adour
 
@@ -2732,48 +2730,48 @@ Mme Christine Gangloff-Ziegler, présidente, et présidente de l’Université d
 
 général issu de la consultation sur la réforme du premier cycle de l’enseignement supérieur
 
-#  Conférence des présidents d’université (CPU) – M. Gilles Roussel,
+# Conférence des présidents d’université (CPU) – M. Gilles Roussel,
 
 président, Mme Fabienne Blaise, vice-présidente, M. Khaled Bouabdallah, vice-président, M. Bernard Saint-Girons, délégué général par intérim, M. Kévin Neuville, chargé de mission, et M. Karl Stoeckel, conseiller parlementaire
 
-#  Assemblée des directeurs d’IUT – M. Rodolphe Dalle, président, et M. Éric de Saint-Léger
+# Assemblée des directeurs d’IUT – M. Rodolphe Dalle, président, et M. Éric de Saint-Léger
 
-#  Mission Étalab – Mme Laure Lucchesi, directrice, et M. Simon Chignard,
+# Mission Étalab – Mme Laure Lucchesi, directrice, et M. Simon Chignard,
 
 conseiller en stratégie pour la mission Étalab
 
 <!-- p. 136 -->
 <!-- entete-page: — 136 — -->
 
-#  Fédération des associations générales étudiantes (FAGE) – M. Jimmy
+# Fédération des associations générales étudiantes (FAGE) – M. Jimmy
 
 Losfeld, président, et Mme Orlane François, vice-présidente en charge des affaires académiques
 
-#  Fédération des parents d’élèves de l’enseignement public (PEEP) –
+# Fédération des parents d’élèves de l’enseignement public (PEEP) –
 
 Mme Véronique Herviou, vice-présidente, et M. Samuel Cywie, administrateur
 
-#  Ministère des affaires sociales et de la santé – Direction de la sécurité
+# Ministère des affaires sociales et de la santé – Direction de la sécurité
 
 sociale (DSS) – Mme Mathilde Lignot-Leloup, directrice de la sécurité sociale, Mme Élodie Lematte, sous-directrice de la sous-direction du pilotage du service public de la sécurité sociale, et M. Maurice Allard, rédacteur à la sous-direction du pilotage du service public de la sécurité Sociale
 
-#  Conférence des recteurs – M. Gilles Pécout, recteur de l’académie de Paris,
+# Conférence des recteurs – M. Gilles Pécout, recteur de l’académie de Paris,
 
 et M. Gaspard Azéma, directeur de cabinet
 
-#  Ministère de l’Enseignement supérieur, de la Recherche et de
+# Ministère de l’Enseignement supérieur, de la Recherche et de
 
 l’Innovation – Direction générale de l’enseignement supérieur et de l’insertion professionnelle (DEGESIP) – Mme Brigitte Plateau, directrice générale de l’enseignement supérieur et de l’insertion professionnelle, M. Stéphane Calviac, sous-directeur du financement de l’enseignement supérieur, Mme Rachel-Marie Pradeilles-Duval, cheffe de service de la stratégie des formations et de la vie étudiante, et M. Jérôme Teillard, inspecteur général de l’administration de l’éducation nationale et de la recherche
 
-#  Cour des Comptes – Mme Sophie Moati, présidente de la 3ème chambre,
+# Cour des Comptes – Mme Sophie Moati, présidente de la 3ème chambre,
 
 M. Michel Clément, conseiller maître, président de section, Mme Laure Fau, conseillère référendaire, et Mme Claude Revel, conseillère maître
 
-#  Conférence Universitaire en Réseau des Responsables de l’Orientation et
+# Conférence Universitaire en Réseau des Responsables de l’Orientation et
 
 de l’Insertion professionnelle des Étudiants (COURROIE) – Mme Cécile Lecomte, directrice du service orientation insertion entreprise et vice-présidente en charge de l’orientation et de l’insertion professionnelle à l’université de Rennes 1, Mme Carole Vouille, vice-présidente et enseignant chercheur à l’université de Paris Sud et, Mme Sabine Lepez, vice-présidente, directrice de la direction de l’orientation et de l’insertion professionnelle et vice-présidente Orientation Insertion professionnelle à l’université de Cergy Pontoise
 
-#  Union Nationale des Étudiants de France (UNEF) – Mme Lilâ Le Bas, présidente, et Mme Abdoulaye Diarra, vice-présidente
+# Union Nationale des Étudiants de France (UNEF) – Mme Lilâ Le Bas, présidente, et Mme Abdoulaye Diarra, vice-présidente
 
 <!-- p. 137 -->
 <!-- entete-page: — 137 — -->
@@ -2790,7 +2788,7 @@ de l’Insertion professionnelle des Étudiants (COURROIE) – Mme Cécile Lecom
 
 - SUD Éducation (éducation nationale, enseignement sup et recherche) – M. Denis Orcel, mandaté pour animer la commission Enseignement supérieur et Recherche
 
-# – Syndicat national de l’enseignement supérieur – Fédération syndicale unitaire (SNESUP FSU) – M. Hervé Christofol, secrétaire général
+- Syndicat national de l’enseignement supérieur – Fédération syndicale unitaire (SNESUP FSU) – M. Hervé Christofol, secrétaire général
 
 - Fédération nationale de l’enseignement, de la culture et de la formation professionnelle (FNEC-FP-Force Ouvrière) – M. Dewan Sohier, secrétaire national du Syndicat national des personnels de la recherche et des établissements d’enseignement supérieur (SNPREES–FO), Mme Cécile Kohler, secrétaire nationale du Syndicat national Force ouvrière des lycées et collèges (snFOlc), M. Olivier Babeau, secrétaire national de la Fédération Nationale des Syndicats Autonomes de l’Enseignement Supérieur et de la Recherche (SUP Autonome–FO)
 
@@ -2800,7 +2798,7 @@ de l’Insertion professionnelle des Étudiants (COURROIE) – Mme Cécile Lecom
 
 - La mutuelle des étudiants (LMDE) – M. Romain Boix, président – Mme Lisa Ribeaud, vice-présidente et M. Benoît Soulier, chargé de missions
 
-# – Société mutualiste des étudiants de la région parisienne (SMEREP) – M. Adrien Le Roux, président, M. Arthur Gachet, consultant
+- Société mutualiste des étudiants de la région parisienne (SMEREP) – M. Adrien Le Roux, président, M. Arthur Gachet, consultant
 
  Table ronde :
 
@@ -2819,42 +2817,42 @@ de l’Insertion professionnelle des Étudiants (COURROIE) – Mme Cécile Lecom
 
 - Fédération Indépendante et Démocratique Lycéenne (FIDL) – M. Hervé Bernard Rigaux, délégué aux questions de l’orientation et de l’enseignement supérieur et M. Valentin Heitzler, Président de la FIDL
 
-# – Union nationale lycéenne (UNL) (confirmé) – Clara Jaboulay, présidente
+- Union nationale lycéenne (UNL) (confirmé) – Clara Jaboulay, présidente
 
-#  Centre national des œuvres universitaires et scolaires (CNOUS) –
+# Centre national des œuvres universitaires et scolaires (CNOUS) –
 
 M. Emmanuel Giannesini, président, Mme Marie Message, directrice déléguée, et M. Olivier Bardon, sous-directeur vie étudiante
 
  Audition conjointe :
 
-# – Syndicat des enseignants-chercheurs, enseignants et chercheurs de l’enseignement supérieur et de la recherche (SUP Recherche UNSA) – M. Stéphane Leymarie, secrétaire général
+- Syndicat des enseignants-chercheurs, enseignants et chercheurs de l’enseignement supérieur et de la recherche (SUP Recherche UNSA) – M. Stéphane Leymarie, secrétaire général
 
 - Syndicat général de l’éducation nationale – Confédération française démocratique du travail (SGEN CFDT) – Mme Catherine Nave-Bekhti, secrétaire générale, M. Franck Loureiro, secrétaire général adjoint, et M. Alexis Torchet, secrétaire national
 
-#  Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS)
+# Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS)
 
 - M. Nicolas Revel, directeur général, Mme Aurélie Combas-Richard, directrice de mission et Mme Véronika Levendof, responsable du département juridique
 
-#  Commission nationale de l’informatique et des libertés (CNIL) –M. Paul
+# Commission nationale de l’informatique et des libertés (CNIL) –M. Paul
 
 Hébert, directeur-adjoint à la direction de la conformité, et M. Mathias Moulin, directeur adjoint à la direction de la protection des droits et des sanctions
 
-#  Secrétariat général de l’enseignement catholique (SGEC) – M. Pierre
+# Secrétariat général de l’enseignement catholique (SGEC) – M. Pierre
 
 Marsollier, délégué général aux relations politiques, M. Jean-Marc Petit, délégué général de RenaSup, et Mme Cécile Christensen, conseillère aux affaires politiques et institutionnelles
 
-#  Syndicat national des personnels de direction de l’éducation nationale
+# Syndicat national des personnels de direction de l’éducation nationale
 
 (SNPDEN) – M. Philippe Tournier, secrétaire général, et Mme Christel Boury, secrétaire nationale
 
 <!-- p. 139 -->
 <!-- entete-page: — 139 — -->
 
-#  Fédération des conseils de parents d’élèves des écoles publique (FCPE) –
+# Fédération des conseils de parents d’élèves des écoles publique (FCPE) –
 
 Mme Françoise Briand, administratrice nationale, Mme Elise Roinel, chargée de mission
 
-#  Ministère de l’Éducation nationale – Direction Générale de l’Enseignement
+# Ministère de l’Éducation nationale – Direction Générale de l’Enseignement
 
 Scolaire (DGESCO) – M. Jean-Marc Huart, directeur général
 

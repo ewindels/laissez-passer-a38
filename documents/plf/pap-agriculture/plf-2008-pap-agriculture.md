@@ -642,8 +642,8 @@ Elle regroupe en outre les dispositifs mis en œuvre afin de soutenir le dévelo
 | Actions structurelles de la pêche (suivi et contrôle) | 2,4 | 1,2 | 13,1 | 3,1 | 3,6 | 3,4 |
 | Autres | 0,2 | 0,2 | 0,6 | 1,5 | 1,7 | 1,7 |
 | Total | 33,2 | 56,0 | 65,50 | 47,7 | 55,6 | 63,0 |
-| • dont FEOGA - G | 7,6 | 9,6 | 13,4 | 11,6 | 13,5 | 12,9 |
-| • dont IFOP | 25,6 | 46,4 | 52,1 | 36,0 | 42,0 | 40,0 |
+| dont FEOGA - G | 7,6 | 9,6 | 13,4 | 11,6 | 13,5 | 12,9 |
+| dont IFOP | 25,6 | 46,4 | 52,1 | 36,0 | 42,0 | 40,0 |
 <!-- /tableau -->
 
 Unité : millions d’euros Les chiffres indiqués pour 2007 et  2008 sont les montants prévisionnels transmis à la Commission européenne Source : MAP – DAFL - Les concours publics aux pêches maritimes et aux cultures marines. (*) Mareyage, IAA et développement de la consommation des produits de la mer ACTION n° 07 Mise en oeuvre des politiques de l’agriculture et du développement rural, de valorisation des produits et orientation des marchés et de la forêt
@@ -2037,11 +2037,7 @@ notamment dans le domaine qualitatif ;
 
 ## OBJECTIF 1 : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée
-
-(S.A.U) - INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une indication géographique protégée (IGP),
-
-par type de production
+- INDICATEUR 1.1 : Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U) - INDICATEUR 1.2 : Part des volumes commercialisés bénéficiant d’une indication géographique protégée (IGP), par type de production
 
 ## OBJECTIF 2 : Renforcer l’organisation économique et la compétitivité des acteurs des filières agricoles et agroalimentaires
 

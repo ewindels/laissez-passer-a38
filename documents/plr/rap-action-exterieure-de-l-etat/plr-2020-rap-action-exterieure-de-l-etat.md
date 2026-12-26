@@ -170,9 +170,9 @@ Dans un contexte international que le déclenchement au début de l’année 202
 
 - promouvoir une nouvelle dynamique européenne, qui réponde à notre objectif de construire une Europe qui protège, qui renforce les politiques d’intégration des États membres et qui défende notre vision d’une citoyenneté européenne ;
 
-### • défendre la démocratie, les droits de l’Homme et l’État de droit, de plus en plus souvent remis en cause dans le monde ;
+- défendre la démocratie, les droits de l’Homme et l’État de droit, de plus en plus souvent remis en cause dans le monde ;
 
-### • œuvrer à une régulation économique et commerciale efficiente, face à de grands acteurs tentés par le repli protectionniste ou le refus de règles de réciprocité.
+- œuvrer à une régulation économique et commerciale efficiente, face à de grands acteurs tentés par le repli protectionniste ou le refus de règles de réciprocité.
 
 L’action du ministère de l’Europe et des affaires étrangères (MEAE) s’est, au service de cette ambition, plus précisément déclinée autour des axes suivants :
 
@@ -2086,11 +2086,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 93 659 022 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4612,9 +4608,9 @@ A ces crédits s’ajoutent :
 
 ·1 300 000 € dans le cadre du programme de bourses Élysée à destination des réfugiés syriens.
 
-· 3,5 M€ de cofinancements de bourses mises en œuvre directement par nos ambassades à l’étranger, parmi lesquels peuvent être cités :
+- 3,5 M€ de cofinancements de bourses mises en œuvre directement par nos ambassades à l’étranger, parmi lesquels peuvent être cités :
 
-· le programme Chateaubriand aux États-Unis (372 K€) ;
+- le programme Chateaubriand aux États-Unis (372 K€) ;
 
 ·le programme de bourses Raman-Charpak en Inde (140 K€) : cofinancé avec le Department of Science and Technology du gouvernement Indien, ce programme permet aux doctorants indiens d’exercer leurs travaux de recherche en France, et réciproquement ;
 
@@ -4627,9 +4623,9 @@ A ces crédits s’ajoutent :
 <!-- p. 125 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 125 -->
 
-· 20 K€ en subvention à des bourses au Collège d’Europe ;
+- 20 K€ en subvention à des bourses au Collège d’Europe ;
 
-· 15 K€ sur le programme « formation patrimoine ».
+- 15 K€ sur le programme « formation patrimoine ».
 
 En 2020, les 10 245 bourses du gouvernement français se répartissent comme suit :
 
@@ -5053,11 +5049,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8021,11 +8013,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 115 159 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -44,11 +44,11 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d’affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
@@ -224,9 +224,7 @@ Dans le contexte de mise en œuvre du règlement européen n°1370/2007 du 23 oc
 
 - la part de la compensation nécessaire pour couvrir le bénéfice raisonnable alloué à l’exploitant par l’autorité organisatrice afin de rémunérer le risque pris par l’exploitant ;
 
-- les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions
-
-de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs. Ce programme permet donc de contribuer au financement de l’exploitation des trains d’équilibre du territoire, en assurant la transparence nécessaire à la maîtrise des coûts d’exploitation de ces trains par l’exploitant et en garantissant le respect par l’exploitant des obligations de service public qui lui sont assignées.
+- les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs. Ce programme permet donc de contribuer au financement de l’exploitation des trains d’équilibre du territoire, en assurant la transparence nécessaire à la maîtrise des coûts d’exploitation de ces trains par l’exploitant et en garantissant le respect par l’exploitant des obligations de service public qui lui sont assignées.
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2014 Exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
@@ -610,9 +608,7 @@ Dans le contexte de mise en œuvre du règlement européen n°1370/2007 du 23 oc
 
 - les dotations pour amortissements et frais financiers des investissements qui ont été réalisés avant l’entrée en vigueur de la convention mais qui n’ont pas encore été amortis ;
 
-- les dépenses relatives aux frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services
-
-nationaux de transport conventionnés directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice. Ce programme permet donc de contribuer au financement du matériel roulant en assurant la transparence nécessaire à la maîtrise des coûts relatifs à la maintenance de régénération du matériel roulant existant affecté à l’exploitation des trains d’équilibre du territoire.
+- les dépenses relatives aux frais d’enquêtes, d’études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice. Ce programme permet donc de contribuer au financement du matériel roulant en assurant la transparence nécessaire à la maîtrise des coûts relatifs à la maintenance de régénération du matériel roulant existant affecté à l’exploitation des trains d’équilibre du territoire.
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2014 Matériel roulant des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 786 29 -->

@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -485,7 +489,10 @@ Le programme 309 « Entretien des bâtiments de l’État » , qui regroupait de
 
 Les crédits de soutien de l’action 05 « Pilotage et soutien » du programme 220 sont ventilés sur les cinq actions métier du programme au prorata des ETPT par action :
 
-·  37 % pour l’action 01 « Infrastructure statistique » ; ·  18,4 % pour l’action 02 « Information sur les entreprises et synthèses économiques » ; ·  22,8 % pour l’action 03 « Information démographique et sociale » ; ·  20,1% pour l’action 06 « Action régionale ». ·  1,7% pour l’action 07 « Formation initiale » : cette nouvelle action est créée au PLF 2017
+- 37 % pour l’action 01 « Infrastructure statistique » ;
+- 18,4 % pour l’action 02 « Information sur les entreprises et synthèses économiques » ;
+- 22,8 % pour l’action 03 « Information démographique et sociale » ;
+- 20,1% pour l’action 06 « Action régionale ». · 1,7% pour l’action 07 « Formation initiale » : cette nouvelle action est créée au PLF 2017
 
 Modalités de ventilation interne au programme 134 « Développement des entreprises et du tourisme » pour les actions de politiques publiques de la Direction générale des entreprises et vers le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la Mission « Recherche et enseignement supérieur »
 

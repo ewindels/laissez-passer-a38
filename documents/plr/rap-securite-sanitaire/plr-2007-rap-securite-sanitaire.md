@@ -1909,9 +1909,7 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 
 #### OBJECTIF 5 : S’assurer de la fiabilité des systèmes d’inspection dans le cadre d’une organisation efficiente
 
-- INDICATEUR 5.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable
-
-(EN17020)
+- INDICATEUR 5.1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2007 -->

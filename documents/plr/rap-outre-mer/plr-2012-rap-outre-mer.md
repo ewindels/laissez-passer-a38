@@ -881,23 +881,15 @@ Les fonds de concours et attributions de produits bénéficiant au programme 138
 
 En 2012, leur montant prévisionnel avait été évalué à 12,8 M€ en AE et CP. En cours de gestion, compte tenu de la renégociation du montant de certaines subventions européennes (liée à l’augmentation du nombre des bénéficiaires au titre du SMA 6 000), de l’obtention de subventions régionales et du fait de rattachements de fonds de concours tardifs attendus en 2013, les rattachements se sont élevés à 22,31 M€ (AE = CP) décomposés comme suit :
 
-### – Concours du FSE au profit du service militaire adapté dans les départements d'Outre-mer : le SMA a été
+- Concours du FSE au profit du service militaire adapté dans les départements d'Outre-mer : le SMA a été crédité de 14,44 M€ en 2012 dont 3,42 M€ d’acomptes attendus pour la gestion 2013. En 2012, la suspension des délais de paiement par la Commission européenne au 1er semestre et le manque de trésorerie de l’Union européenne au 2nd semestre ont rendu le pilotage des rattachements particulièrement difficile. Il faut noter que, compte tenu de la montée en puissance du SMA, certaines unités ont pu négocier une revalorisation de leurs subventions ;
 
-crédité de 14,44 M€ en 2012 dont 3,42 M€ d’acomptes attendus pour la gestion 2013. En 2012, la suspension des délais de paiement par la Commission européenne au 1er semestre et le manque de trésorerie de l’Union européenne au 2nd semestre ont rendu le pilotage des rattachements particulièrement difficile. Il faut noter que, compte tenu de la montée en puissance du SMA, certaines unités ont pu négocier une revalorisation de leurs subventions ;
+- Concours du FEDER à des dépenses d’investissement du service militaire adapté dans les départements d'Outre-mer : en 2012, au titre de ce fonds de concours, le régiment du SMA de Guadeloupe a obtenu 1,75 M€ ;
 
-### – Concours du FEDER à des dépenses d’investissement du service militaire adapté dans les départements
+- Participation des départements, collectivités d'outre-mer et de la Nouvelle-Calédonie à diverses opérations : au cours de la gestion 2012, le SMA a été crédité de 5,41 M€ dont 2,01 M€ attendus pour la gestion 2013. Cette somme correspond essentiellement à des subventions régionales obtenues en cours de gestion compte tenu de la montée en puissance du SMA ;
 
-d'Outre-mer : en 2012, au titre de ce fonds de concours, le régiment du SMA de Guadeloupe a obtenu 1,75 M€ ;
+- Recettes provenant de prestations diverses effectuées par le Service militaire adapté (SMA) dans le cadre de sa mission outre-mer : au titre de cette attribution de produit, le SMA a perçu 0,59 M€ ;
 
-### – Participation des départements, collectivités d'outre-mer et de la Nouvelle-Calédonie à diverses
-
-opérations : au cours de la gestion 2012, le SMA a été crédité de 5,41 M€ dont 2,01 M€ attendus pour la gestion 2013. Cette somme correspond essentiellement à des subventions régionales obtenues en cours de gestion compte tenu de la montée en puissance du SMA ;
-
-### – Recettes provenant de prestations diverses effectuées par le Service militaire adapté (SMA) dans le cadre
-
-de sa mission outre-mer : au titre de cette attribution de produit, le SMA a perçu 0,59 M€ ;
-
-### – Produits des cessions de biens mobiliers réformés du Service militaire adapté : l’abondement du SMA en
+- Produits des cessions de biens mobiliers réformés du Service militaire adapté : l’abondement du SMA en
 
 2012 s’est élevé à 0,10 M€.
 
@@ -2859,7 +2851,7 @@ Les amendements ayant impacté le PLF sont les suivants :
 
 - transfert à la collectivité de Saint-Martin, pour un montant de 1 451 113 €, des compétences dans les domaines du logement social et de l'habitat insalubre prévues par l'article LO 6314-3 du code général des collectivités territoriales. Ce texte dispose en effet que, à compter de sa première réunion suivant son renouvellement postérieurement au 1er janvier 2012, la collectivité de Saint-Martin fixe les règles applicables dans ces domaines. Compte tenu d'un renouvellement de cette collectivité en mars 2012, le transfert devait être prévu pour cette date. Afin de compenser ce transfert, la mission « Relations avec les collectivités territoriales » a été majorée à due concurrence par amendement distinct.
 
-– 3 000 000 € en AE et 11 000 000 € en CP au titre du plan d’économies supplémentaires d’un milliard d’euro annoncé par le Premier Ministre le 24 août 2011.
+- 3 000 000 € en AE et 11 000 000 € en CP au titre du plan d’économies supplémentaires d’un milliard d’euro annoncé par le Premier Ministre le 24 août 2011.
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -3512,9 +3504,7 @@ Compte tenu du retard pris dans la signature des contrats, l’exécution des co
 
 - Contrat communes VKP : AEP Koné (1,1 M€) ;
 
-- Contrat d’agglomération : construction d'un groupe scolaire Païta Sud (1,4 M€), prévention de la délinquance
-
-(1,3 M€) ;
+- Contrat d’agglomération : construction d'un groupe scolaire Païta Sud (1,4 M€), prévention de la délinquance (1,3 M€) ;
 
 - Province du Sud : Habitat social (3,8 M€) ;
 
@@ -4180,9 +4170,7 @@ En 2012, la consommation de la Réunion au titre du Fonds de coopération régio
 
 Dans le cadre des trois principales thématiques, peuvent être cités les projets suivants :
 
-- santé : analyse des risques toxiques du développement des cyanobactéries et micro-algues benthiques marines
-
-(42 756 €), porté par l’ARVAM et concernant Madagascar ; missions médicales et formation des professionnels de santé (Seychelles, pour 10 950 € ; l’exposition prénatale à l’alcool (Madagascar pour 16 500 €, Maurice et Rodrigues pour 15 000 €) ;
+- santé : analyse des risques toxiques du développement des cyanobactéries et micro-algues benthiques marines (42 756 €), porté par l’ARVAM et concernant Madagascar ; missions médicales et formation des professionnels de santé (Seychelles, pour 10 950 € ; l’exposition prénatale à l’alcool (Madagascar pour 16 500 €, Maurice et Rodrigues pour 15 000 €) ;
 
 - éducation : formation des spécialistes en télédétection appliquée à la gestion des risques naturels portée par l’Université de La Réunion (36 400 €) et concernant Madagascar ; appui au renforcement des capacités techniques et commerciales des artisans malgaches et comoriens, porté par le CIEP (31 400 €) ;
 
@@ -4553,9 +4541,7 @@ Le programme « Conditions de vie outre-mer» bénéficie de six déversements e
 
 - des crédits de personnel relatifs à la gestion des ressources humaines ;
 
-- des crédits immobiliers et de fonctionnement de la direction de l’évaluation de la performance, et des affaires financières et immobilières
-
-(DEPAFI) ;
+- des crédits immobiliers et de fonctionnement de la direction de l’évaluation de la performance, et des affaires financières et immobilières (DEPAFI) ;
 
 - et des crédits de contentieux. Le programme « Conditions de vie outre-mer» bénéficie par ailleurs de l’affectation directe des crédits de personnel de la DEGEOM, inscrits à l’action 4 « Pilotage des ressources humaines » du programme « Conduite et pilotage des politiques de l’Intérieur ». Le programme « Conditions de vie outre-mer» est à l’origine d’un déversement de crédits vers le programme « Equipement des forces », au titre des hélicoptères stationnés en Polynésie française. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 

@@ -1868,9 +1868,7 @@ Saint-Jean dans  le cadre de l’opération du Musée des civilisations de l'Eur
 
 Pompidou ;
 
-- aux différents chantiers en cours dans les musées nationaux tels que l’Orangerie (6,3 M€), le musée de Port-Royal
-
-(0,42 M€) et le musée de Cluny (0,25 M€). Les restes à payer sur les crédits gérés en DRAC concernent à 87 % la politique d’investissement du patrimoine monumental et archéologique, dont, par exemple, les opérations de restauration des Halles du Boulingrin à Reims (3,9 M€), des abords du cloître et des toitures de la cathédrale de Beauvais (2,9 M€) et du clocher de la cathédrale Saint-Cyr à Nevers (2,9 M€). Le passage à l’application comptable Chorus et plus particulièrement le vaste chantier de clôture des opérations inactives engagé dans les services déconcentrés a permis une réduction significative du montant global des restes à payer. Fin 2009, les restes à payer s’élevaient à 439,5 M€ sur les crédits gérés en DRAC, soit une diminution de 17,2 % en 2010.
+- aux différents chantiers en cours dans les musées nationaux tels que l’Orangerie (6,3 M€), le musée de Port-Royal (0,42 M€) et le musée de Cluny (0,25 M€). Les restes à payer sur les crédits gérés en DRAC concernent à 87 % la politique d’investissement du patrimoine monumental et archéologique, dont, par exemple, les opérations de restauration des Halles du Boulingrin à Reims (3,9 M€), des abords du cloître et des toitures de la cathédrale de Beauvais (2,9 M€) et du clocher de la cathédrale Saint-Cyr à Nevers (2,9 M€). Le passage à l’application comptable Chorus et plus particulièrement le vaste chantier de clôture des opérations inactives engagé dans les services déconcentrés a permis une réduction significative du montant global des restes à payer. Fin 2009, les restes à payer s’élevaient à 439,5 M€ sur les crédits gérés en DRAC, soit une diminution de 17,2 % en 2010.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
@@ -5221,9 +5219,7 @@ Théâtre national de la Colline. Le solde de CP (0,7 M€) prévu en 2011 perme
 
 - les travaux d’aménagement des 3ème et 4ème étages du Centre national de la danse ;
 
-- l'achèvement des travaux de reconstruction des ateliers de décors, à Illkirch, du Théâtre national de Strasbourg
-
-(1,19 M€ de CP) et la commande informatique des cintres de la salle Koltès (0,47 M€ de CP). 2/ Une partie des crédits qui devaient être consommés en dépenses d’investissement l’a été en catégorie 32-i, expliquant en partie la sous-exécution des dépenses d’investissement :
+- l'achèvement des travaux de reconstruction des ateliers de décors, à Illkirch, du Théâtre national de Strasbourg (1,19 M€ de CP) et la commande informatique des cintres de la salle Koltès (0,47 M€ de CP). 2/ Une partie des crédits qui devaient être consommés en dépenses d’investissement l’a été en catégorie 32-i, expliquant en partie la sous-exécution des dépenses d’investissement :
 
 - Transfert au Théâtre national de Chaillot : 0,27 M€ ont été délégués au théâtre dont 0,15 M€ pour le financement de l’étude de préprogrammation des travaux de restructuration du théâtre et 0,12 M€ pour les travaux de mise en conformité du système de sécurité incendie ;
 
@@ -5355,9 +5351,7 @@ Les crédits d'aide à la valorisation du patrimoine et des centres de ressource
 
 - dans le domaine du théâtre : la Maison Jean Vilar (0,22 M€), la Maison Antoine Vitez (0,21 M€), l'association nationale d'aide aux écritures théâtrales (ANETH, 0,25 M€), la Société d'histoire du théâtre (0,09 M€), le Centre national du théâtre (2 M€) ;
 
-- le Centre international de recherche, de création et d’animation (CIRCA) de la Chartreuse de Villeneuve-lèz-Avignon
-
-(1,70 M€) ;
+- le Centre international de recherche, de création et d’animation (CIRCA) de la Chartreuse de Villeneuve-lèz-Avignon (1,70 M€) ;
 
 - le Centre de musique baroque de Versailles (2,40 M€) qui assure une mission de recherche, de préservation et de recréation du patrimoine musical ;
 
@@ -7926,9 +7920,7 @@ Par ailleurs de nombreux engagements pris depuis 2006 en matière logistique (2,
 
 - 6,28 M€ pour l’extension et la restructuration de l’école nationale supérieure d’architecture (ENSA) de Strasbourg ;
 
-- 0,56 M€ pour les travaux de réhabilitation et de restructuration de l’école nationale supérieure des arts décoratifs
-
-(ENSAD) ;
+- 0,56 M€ pour les travaux de réhabilitation et de restructuration de l’école nationale supérieure des arts décoratifs (ENSAD) ;
 
 - 0,58 M€ pour la réfection de plusieurs façades de l’école nationale supérieure de la création industrielle (ENSCI) ;
 
@@ -8476,11 +8468,7 @@ Il s’agit d’un axe prioritaire d’action pour le ministère. Une partie des
 
 Les crédits destinés à l’encadrement et au développement des pratiques amateurs se sont élevés à 5,34 M€ en AE et 5,26 M€ en CP, dont 1,25 M€ en AE=CP en administration centrale et 4,09 M€ en AE et 4,01 M€ en CP en services déconcentrés. Ces crédits ont contribué à soutenir des structures telles que :
 
-- les fédérations d’éducation populaire telles que la fédération française des maisons des jeunes et de la culture
-
-(0,1 M€ en AE=CP), - les fédérations d’associations de développement culturel territorial comme la fédération nationale des foyers ruraux
-
-(0,12 M€ en AE=CP) ou la ligue de l’enseignement (0,15 M€ en AE=CP), - les fédérations nationales de praticiens amateurs, telles que la confédération musicale de France (0,14 M€ en
+- les fédérations d’éducation populaire telles que la fédération française des maisons des jeunes et de la culture (0,1 M€ en AE=CP), - les fédérations d’associations de développement culturel territorial comme la fédération nationale des foyers ruraux (0,12 M€ en AE=CP) ou la ligue de l’enseignement (0,15 M€ en AE=CP), - les fédérations nationales de praticiens amateurs, telles que la confédération musicale de France (0,14 M€ en
 
 AE=CP) ou la fédération des associations de musiques et de danses traditionnelles (0,24 M€ en AE=CP). En outre, 0,09 M€ en AE=CP ont été versés à la plateforme interrégionale de coopération culturelle qui coordonne les associations et agences régionales de développement du spectacle vivant. Dans les services déconcentrés, les crédits relatifs aux pratiques amateurs (4 M€ environ en AE et CP) ont été principalement versés aux centres de ressources que sont les associations départementales et régionales de la musique et de la danse (ARDM et ADDM).
 

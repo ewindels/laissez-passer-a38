@@ -3915,7 +3915,7 @@ En 2025, les orientations stratégiques de l’État en faveur de la création a
 
 - la poursuite des grands projets d’investissement
 
-##### • Le déploiement du plan en faveur de la ruralité
+##### Le déploiement du plan en faveur de la ruralité
 
 Une vaste concertation nationale intitulée « Printemps de la ruralité » a été lancée en janvier 2024 par le ministère de la Culture, portant sur la vie culturelle en milieu rural et visant à réfléchir collectivement à l’évolution de la politique culturelle en ruralité et à ses modalités de mise en œuvre. A l’issue de cette concertation nationale, un « Plan culture et ruralité » a été défini et présenté le 11 juillet 2024, afin de renforcer la place de la culture au cœur des territoires ruraux. Lancées fin 2024, trois mesures de ce plan concernent plus particulièrement le secteur de la création artistique et seront pleinement déployées en 2025, avec pour objectifs :
 
@@ -3932,21 +3932,21 @@ Une vaste concertation nationale intitulée « Printemps de la ruralité » a é
 
 Dans la continuité de la démarche entamée en 2024, où le ministère de la Culture n’a soutenu que des structures pour lesquelles un effort financier supplémentaire des collectivités locales était produit, il s’agira , par le biais des directions régionales des affaires culturelles, de renforcer encore le dialogue avec les collectivités locales afin de définir des priorités et une cohérence d’action en matière de soutien à la création. Dans ce but, des contractualisations pourront être menées avec les collectivités les plus mobilisées sur ces sujets.
 
-##### • La poursuite de la mise en œuvre de la stratégie nationale en faveur des métiers d’art
+- La poursuite de la mise en œuvre de la stratégie nationale en faveur des métiers d’art
 
 Présenté en mai 2023, le plan de soutien aux métiers d’art vise à dynamiser et à structurer la filière des métiers d’art autour de cinq grands axes : jeunesse, formation, territoires, innovation et international. Comme en 2024, ce plan bénéficiera d’un soutien financier de 3 M€ en 2025. Afin de promouvoir les savoir-faire d’excellence français et les arts décoratifs, l’établissement sera présent sur les principaux rendez-vous internationaux du design et des métiers d’art. Autre acteur de la stratégie, l’Institut des savoir-faire français (IS2F) vient de recruter en 2024 des délégués au service des artisans d’art dans les territoires, et fera évoluer en 2025 le dispositif de transmission « Maître d’art-Élève » et la valorisation des lauréats du Prix Avenir Métiers d’art. Mise en place en 2024, la nouvelle aide à l’installation et à la modernisation d’ateliers d’art sera également reconduite en 2025 afin de soutenir les artisans d’art parmi les plus fragiles du secteur. La création à horizon 2025 d’un nouvel établissement public réunissant les services du Mobilier National et de la Cité de la Céramique Sèvres-Limoges concrétisera le rôle central des manufactures dans la mise en œuvre de la stratégie, en complémentarité avec l’IS2F.
 
-##### • Le soutien à l’emploi artistique et aux artistes-auteurs
+##### Le soutien à l’emploi artistique et aux artistes-auteurs
 
 Avec plus de 71 M€ de crédits, le ministère de la Culture poursuivra en 2025 son soutien à l’emploi artistique et aux artistes-auteurs. Prolongé jusqu’à fin 2025, le Fonds national pour l’emploi pérenne dans le spectacle (FONPEPS) sera ainsi financé pour favoriser les embauches à durée indéterminée et l’allongement des contrats des artistes et techniciens du spectacle vivant et enregistré. Le ministère de la Culture assurera également le financement des dispositifs gérés par le GIP Cafés-cultures, et notamment son second fonds nouvellement créé et destiné au secteur de l’emploi artistique occasionnel, qui représente plus de la moitié des employeurs d’intermittents.
 
 Outre la poursuite du plan artistes-auteurs, le ministère maintient son soutien dans la durée au pouvoir d’achat des créateurs, grâce au financement de la prise en charge d’une fraction des cotisations sociales des artistes-auteurs venant en compensation de l’augmentation de la contribution sociale généralisée (CSG), ainsi que par la prise en charge d’une fraction de la contribution diffuseur.
 
-##### • Le soutien des opérateurs nationaux et établissements assimilés
+- Le soutien des opérateurs nationaux et établissements assimilés
 
 Les moyens des opérateurs nationaux de la création seront également confortés en 2025, notamment pour assurer la préservation des marges artistiques des établissements publics nationaux les plus fragilisés par la hausse de leurs coûts de fonctionnement liée à l’inflation, ou pour tenir compte des engagements pris vis-à-vis de l’Opéra de Paris dans le cadre de son contrat d’objectifs et de moyens. L’année 2025 sera par ailleurs marquée par la création d’un nouvel établissement public administratif, né de la réunion du Mobilier national et de la Cité de la céramique Sèvres-Limoges. Ce nouvel établissement unifié vise à renforcer les missions des deux entités tout en valorisant les savoir-faire et les métiers d’art français. Ce projet s’inscrit dans une logique de continuité et de préservation des identités historiques des deux institutions, tout en favorisant une meilleure synergie entre les équipes.
 
-##### • La poursuite des grands projets d’investissements destinés à l’entretien et la mise en œuvre des outils pour la création
+- La poursuite des grands projets d’investissements destinés à l’entretien et la mise en œuvre des outils pour la création
 
 <!-- p. 116 -->
 <!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
@@ -9509,9 +9509,11 @@ MESURES CATEGORIELLES
 
 Le financement des mesures catégorielles en faveur des agents du ministère de la Culture s’élève pour 2025 à 15 000 000 €. Ces mesures nouvelles correspondent à :
 
-· la mise en œuvre de la revalorisation de la rémunération des agents contractuels dans le cadre du chantier de refonte des cadres de gestion ; · la poursuite de la revalorisation de la prime liée au grade des enseignants-chercheurs des écoles nationales supérieures d’architecture (ENSA), avec un alignement progressif sur le régime indemnitaire des enseignants-chercheurs relevant du ministère de l’Enseignement supérieur et de la Recherche ; · la poursuite du plan de rattrapage indemnitaire en faveur des attachés d’administration, avec une remontée des socles indemnitaires ;
+- la mise en œuvre de la revalorisation de la rémunération des agents contractuels dans le cadre du chantier de refonte des cadres de gestion ;
+- la poursuite de la revalorisation de la prime liée au grade des enseignants-chercheurs des écoles nationales supérieures d’architecture (ENSA), avec un alignement progressif sur le régime indemnitaire des enseignants-chercheurs relevant du ministère de l’Enseignement supérieur et de la Recherche ;
+- la poursuite du plan de rattrapage indemnitaire en faveur des attachés d’administration, avec une remontée des socles indemnitaires ;
 
-· l’accompagnement de la transformation de l’emploi en administration centrale et dans les services déconcentrés, liée à la restructuration des emplois.
+- l’accompagnement de la transformation de l’emploi en administration centrale et dans les services déconcentrés, liée à la restructuration des emplois.
 
 ##### ACTION SOCIALE - HORS TITRE 2
 

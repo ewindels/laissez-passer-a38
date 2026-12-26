@@ -173,11 +173,7 @@ La présente étude explore l'impact du relèvement à 90 km/h dans certains dé
 
 ### A retenir :
 
-### ➢ Sur les trois années 2020-2022, 45 départements ont pris la décision de relever
-
-la VMA à 90 km/h sur tout ou partie de leur réseau. 51 810 km de routes départementales ont été relevées à 90 km/h, ce qui représente 26 % du linéaire de routes départementales (RD) des 45 départements, et 14 % des routes départementales de France métropolitaine. Ces 45 départements gèrent environ la moitié du réseau départemental de France métropolitaine. ➢ L’étude de la répartition des accidents en 2019 et 2022 selon le gestionnaire de
-
-réseau (État, Conseils départementaux, grandes métropoles urbaines) met en évidence des transferts de réseaux routiers. On ne peut donc restreindre l’étude aux seules routes départementales, le périmètre ayant évolué. Dans la suite des précédentes études publiées, l’évaluation de l’impact du relèvement sera réalisée sur les routes hors agglomérations hors autoroutes, quel que soit le gestionnaire, en comparant les départements n’ayant pris aucune décision de relèvement (Groupe 80) et les autres (Groupe 90), en répartissant les nouveaux départements ayant pris une décision en 2022 entre les deux groupes selon les mois de l’année sans décision (Groupe 80) et avec décision de relèvement (Groupe 90).
+- Sur les trois années 2020-2022, 45 départements ont pris la décision de relever la VMA à 90 km/h sur tout ou partie de leur réseau. 51 810 km de routes départementales ont été relevées à 90 km/h, ce qui représente 26 % du linéaire de routes départementales (RD) des 45 départements, et 14 % des routes départementales de France métropolitaine. Ces 45 départements gèrent environ la moitié du réseau départemental de France métropolitaine. ➢ L’étude de la répartition des accidents en 2019 et 2022 selon le gestionnaire de réseau (État, Conseils départementaux, grandes métropoles urbaines) met en évidence des transferts de réseaux routiers. On ne peut donc restreindre l’étude aux seules routes départementales, le périmètre ayant évolué. Dans la suite des précédentes études publiées, l’évaluation de l’impact du relèvement sera réalisée sur les routes hors agglomérations hors autoroutes, quel que soit le gestionnaire, en comparant les départements n’ayant pris aucune décision de relèvement (Groupe 80) et les autres (Groupe 90), en répartissant les nouveaux départements ayant pris une décision en 2022 entre les deux groupes selon les mois de l’année sans décision (Groupe 80) et avec décision de relèvement (Groupe 90).
 
 ## I.1 Les départements selon la décision de relèvement
 
@@ -333,9 +329,7 @@ La méthode retenue pour comparer l’accidentalité entre 2019 et 2022 entre d�
 
 ### A retenir :
 
-➢ Les routes départementales à 80 km/h et 90 km/h enregistrent l’essentiel de la mortalité routière des routes hors agglomération hors autoroutes. La mortalité sur le groupe 80 a diminué fortement entre 2019 et 2022 sur les routes à 80 km/h alors qu’elle est restée stable sur les routes à 80 ou 90 km/h du groupe 90. ➢ Les variations statistiques d’une année sur l’autre de la mortalité routière au niveau
-
-départemental ne permettent pas d’identifier des tendances au niveau local et impose d’analyser en regroupant les départements (chapitre III).
+- Les routes départementales à 80 km/h et 90 km/h enregistrent l’essentiel de la mortalité routière des routes hors agglomération hors autoroutes. La mortalité sur le groupe 80 a diminué fortement entre 2019 et 2022 sur les routes à 80 km/h alors qu’elle est restée stable sur les routes à 80 ou 90 km/h du groupe 90. ➢ Les variations statistiques d’une année sur l’autre de la mortalité routière au niveau départemental ne permettent pas d’identifier des tendances au niveau local et impose d’analyser en regroupant les départements (chapitre III).
 
 ## II.1 Les décès enregistrés dans le fichier BAAC selon les gestionnaires de voirie et la VMA en 2019 et 2022
 
@@ -389,7 +383,8 @@ NB : Les départements ayant un nombre de tués nul en 2019 sur la période cons
 
 ### A retenir :
 
-➢ En 2022, 1 934 décès ont été enregistrés sur les routes hors agglomération hors autoroute : 1 160 décès sur le Groupe 80 (-1,8 % par rapport à 2019) et 774 sur le Groupe 90 (+1,4 % par rapport à 2019) ; ➢ Entre 2019 et 2022, globalement la mortalité en VT a baissé alors qu’elle a augmenté pour tous les autres modes de déplacement. Mais les évolutions sont différentes selon les groupes de départements. ➢ Le nombre de décès en VT a baissé de -14 % sur le Groupe 80 et -6 % sur le
+- En 2022, 1 934 décès ont été enregistrés sur les routes hors agglomération hors autoroute : 1 160 décès sur le Groupe 80 (-1,8 % par rapport à 2019) et 774 sur le Groupe 90 (+1,4 % par rapport à 2019) ;
+- Entre 2019 et 2022, globalement la mortalité en VT a baissé alors qu’elle a augmenté pour tous les autres modes de déplacement. Mais les évolutions sont différentes selon les groupes de départements. ➢ Le nombre de décès en VT a baissé de -14 % sur le Groupe 80 et -6 % sur le
 
 Groupe 90. La tendance des départements du Groupe 80 appliqués aux départements de même nature du Groupe 90 conduit à estimer une surmortalité de 71 occupants de voiture sur le Groupe 90 en 2022. ➢ Le nombre de décès en modes doux a plus augmenté sur le Groupe 90 (+45 %)
 

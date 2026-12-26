@@ -2225,9 +2225,7 @@ Le présent projet de loi prévoit une habilitation au titre de l’article 38 d
 
 Toutefois, sa mise en oeuvre n’est pas exclusive du dispositif de droit commun du nouvel article 74-1 de la Constitution, lequel continuera à s’appliquer après l’expiration de l’habilitation prévue par le présent article puisque le présent projet de loi ne l’exclut pas expressément.
 
-- Les conditions à respecter par l’habilitation proposée au présent article
-
-a) Le champ de l’habilitation
+- Les conditions à respecter par l’habilitation proposée au présent article a) Le champ de l’habilitation
 
 Comme l’a relevé le Conseil constitutionnel dans sa décision n° 77-72 DC du 12 janvier 1977, le Gouvernement doit indiquer avec précision la formalité des mesures qu’il entend prendre sur le fondement de l’habilitation. Aux termes du I de cet article, le champ d’application de l’habilitation limité à l’application de la présente loi et de celle relative à la conduite sous l’influence de stupéfiants avec, le cas échéant, les adaptations nécessaires paraît répondre à cette exigence.
 
@@ -4442,9 +4440,7 @@ III. — L’article L. 225-5 du même code est complété par un 8° ainsi réd
 
 - des différentes catégories d’usagers ;
 
-- de l’État,
-
-et de personnalités désignées en raison de leur compétence.
+- de l’État, et de personnalités désignées en raison de leur compétence.
 
 Les comités régionaux et départementaux sont composés de représentants des entreprises qui participent aux opérations de transport, de leurs salariés et des différentes catégories d’usagers ainsi que des représentants de l’État et des personnalités désignées en raison de leur compétence. En outre, la région, les départements et les autorités compétentes pour l’organisation des transports urbains sont associés aux travaux du comité régional, dès lors qu’ils en font la demande ; le département et les autorités compétentes pour l’organisation des transports urbains sont associés dans les mêmes conditions aux travaux du comité départemental. Dans ces deux cas, ils peuvent saisir le comité auquel ils participent de questions relevant de leur comp étence propre.
 

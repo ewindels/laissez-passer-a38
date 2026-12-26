@@ -185,9 +185,7 @@ Les prévisions révisées de recettes non fiscales pour 2016 s’élèvent à 1
 
 - une révision à la hausse des redevances d’usage des fréquences radioélectriques (+ 0,7 Md€) du fait des deux versements prévus en 2016 suite au processus de vente aux enchères aux opérateurs de télécommunication de la bande de fréquences 694-790 MHz dite « bande 700 MHz » ;
 
-- une révision à la hausse du produit prévu pour les amendes prononcées par les autorités de la concurrence
-
-(+ 0,6 Md€), cohérente avec les encaissements constatés.
+- une révision à la hausse du produit prévu pour les amendes prononcées par les autorités de la concurrence (+ 0,6 Md€), cohérente avec les encaissements constatés.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2017 PRÉVISION DES RECETTES FISCALES ET NON FISCALES Évaluation des recettes du budget général Voies et Moyens I 9 -->
@@ -278,9 +276,7 @@ La troisième loi de finances rectificative pour 2012 devrait minorer les recett
 
 Les autres mesures antérieures qui contribuent à l’évolution des recettes fiscales ont un im pact global de - 0,9 Md€ sur les recettes de l’État en 2017. Il s’agit notamment :
 
-- des baisses de cotisations patronales et de la réduction de la contribution sociale de solidarité des sociétés
-
-(C3S), décidées dans le cadre du Pacte de responsabilité et de solidarité (+ 0,4 Md€ d’impact en IS) ;
+- des baisses de cotisations patronales et de la réduction de la contribution sociale de solidarité des sociétés (C3S), décidées dans le cadre du Pacte de responsabilité et de solidarité (+ 0,4 Md€ d’impact en IS) ;
 
 - de la suppression de la contribution additionnelle à l’impôt sur les sociétés (- 0,3 Md€) ;
 
@@ -300,9 +296,7 @@ Le projet de loi de finances pour 2017 intègre plusieurs mesures fiscales qui c
 
 - la baisse du taux de l’impôt sur les sociétés pour les PME à 28 % (-0,33 Md€). Le présent PLF prévoit par ailleurs une trajectoire de réduction progressive du taux de l’IS à 28 % pour l’ensemble des entreprises d’ici à 2020 ;
 
-- une modification du régime des acomptes d’impôt sur les sociétés applicable aux grandes entreprises
-
-(+ 0,5 Md€) ;
+- une modification du régime des acomptes d’impôt sur les sociétés applicable aux grandes entreprises (+ 0,5 Md€) ;
 
 [^1]: 1 Ce total de mesures nouvelles au sens du Voies et moyens diffère de celui présenté plus haut et qui permet d’évaluer l’évolution spontanée des recettes fiscales. Les retraitements ainsi effectués entre les deux périmètres sont exposés p. 16-17 à la suite du tableau « Évolution des recettes du budget général ».
 
@@ -315,9 +309,7 @@ Le projet de loi de finances pour 2017 intègre plusieurs mesures fiscales qui c
 
 - la création d’un acompte de taxe sur les surfaces commerciales (+ 0,1 Md€) ;
 
-- la mise en place de dispositifs anti-abus en matière de plafonnement de l’impôt de solidarité sur la fortune
-
-(+ 0,05 Md€) ;
+- la mise en place de dispositifs anti-abus en matière de plafonnement de l’impôt de solidarité sur la fortune (+ 0,05 Md€) ;
 
 - d’autres mesures présentant un impact inférieur à 0,05 Md€ en valeur absolue.
 
@@ -372,27 +364,27 @@ Aucune modification des traitements comptables n’est envisagée pour 2017.
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 543 522 | -22 000 | 12 800 | -1 931 924 | -1 397 602 |
 | 1101 Impôt sur le revenu | 2 390 |  |  |  | 2 390 |
-| › ♦ Compensation des effets du traité avec Djibouti entraînant une imposition des personnels stationnés dans le pays à l’impôt sur le revenu français, à la place de l’imposition locale | 2 390 |  |  |  | 2 390 |
+| › Compensation des effets du traité avec Djibouti entraînant une imposition des personnels stationnés dans le pays à l’impôt sur le revenu français, à la place de l’imposition locale | 2 390 |  |  |  | 2 390 |
 | 1407 Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage |  |  |  | -33 000 | -33 000 |
-| › ♦ Affectation de la part résiduelle revenant à l'État de la taxe annuelle sur les locaux à usage de bureaux au profit du Fonds national pour l'aide au logement et de la Société du Grand Paris |  |  |  | -33 000 | -33 000 |
+| › Affectation de la part résiduelle revenant à l'État de la taxe annuelle sur les locaux à usage de bureaux au profit du Fonds national pour l'aide au logement et de la Société du Grand Paris |  |  |  | -33 000 | -33 000 |
 | 1499 Recettes diverses |  |  |  | -304 624 | -304 624 |
-| › ♦ Contrecoup de divers prélèvements et écrêtements de taxes affectées effectués en 2016 |  |  |  | -304 624 | -304 624 |
+| › Contrecoup de divers prélèvements et écrêtements de taxes affectées effectués en 2016 |  |  |  | -304 624 | -304 624 |
 | 1501 Taxe intérieure de consommation sur les produits énergétiques |  | -22 000 |  | -1 377 200 | -1 399 200 |
-| › ♦ Plafonnement du transfert de TICPE au profit de l'AFITF en 2017 |  |  |  | -20 000 | -20 000 |
-| › ♦ Compensation des transferts de compétences aux régions et aux départements par attribution d'une part du produit de la TICPE |  |  |  |  |  |
-| › ♦ Affectation du rendement de la composante carbone en TICPE au financement du compte d'affectation spéciale "Transition énergétique" |  |  |  | -1 357 200 | -1 357 200 |
-| › ♦ Affectation de TICPE pour compensation de la décentralisation de la compétence "NACRE" aux régions |  | -22 000 |  |  | -22 000 |
+| › Plafonnement du transfert de TICPE au profit de l'AFITF en 2017 |  |  |  | -20 000 | -20 000 |
+| › Compensation des transferts de compétences aux régions et aux départements par attribution d'une part du produit de la TICPE |  |  |  |  |  |
+| › Affectation du rendement de la composante carbone en TICPE au financement du compte d'affectation spéciale "Transition énergétique" |  |  |  | -1 357 200 | -1 357 200 |
+| › Affectation de TICPE pour compensation de la décentralisation de la compétence "NACRE" aux régions |  | -22 000 |  |  | -22 000 |
 | 1601 Taxe sur la valeur ajoutée ♦ Ajustement du transfert de TVA au profit des organismes de Sécurité sociale ♦ Rebudgétisation de la mise à disposition d’agents contractuels de la Direction générale de l’organisation des soins (DGOS) ♦ Compensation de la taxe sur la valeur ajoutée (TVA) acquittée par le ministère de la défense au titre d’externalisations sur le nouveau site de Balard pour la mission « Défense » ♦ Contrecoup de la majoration de 28,8 M€ du montant de TVA affecté à la CNAMTS en 2016 | 4 132 1 312 2 820 |  | 162 800 134 000 28 800 |  | 166 932 134 000 1 312 2 820 28 800 |
 | 1785 Produits des jeux exploités par la Française des jeux (hors paris sportifs) |  |  |  | 6 550 | 6 550 |
-| › ♦ Plafonnement du prélèvement sur les jeux exploités par la FdJ hors paris sportifs, affecté au CNDS |  |  |  | 4 450 | 4 450 |
-| › ♦ Prélèvement complémentaire temporaire "UEFA Euro 2016" sur les jeux exploités par la Française des Jeux hors paris sportifs - affectation au Centre national pour le développement du sport |  |  |  | 2 100 | 2 100 |
+| › Plafonnement du prélèvement sur les jeux exploités par la FdJ hors paris sportifs, affecté au CNDS |  |  |  | 4 450 | 4 450 |
+| › Prélèvement complémentaire temporaire "UEFA Euro 2016" sur les jeux exploités par la Française des Jeux hors paris sportifs - affectation au Centre national pour le développement du sport |  |  |  | 2 100 | 2 100 |
 | 1721 Timbre unique |  |  |  | 115 000 | 115 000 |
-| › ♦ Rebudgétisation de taxes affectées à l'OFII |  |  |  | 115 000 | 115 000 |
+| › Rebudgétisation de taxes affectées à l'OFII |  |  |  | 115 000 | 115 000 |
 | 1722 Taxe sur les véhicules de société |  |  | -150 000 |  | -150 000 |
-| › ♦ Affectation à la Sécurité Sociale de la fraction de taxe sur les véhicules de société revenant à l'État |  |  | -150 000 |  | -150 000 |
+| › Affectation à la Sécurité Sociale de la fraction de taxe sur les véhicules de société revenant à l'État |  |  | -150 000 |  | -150 000 |
 | 1799 Autres taxes | 10 000 |  |  | 43 350 | 53 350 |
-| ♦ Réforme de l'aide juridique - réaffectation au budget général de l'Etat de la taxe forfaitaire sur les actes des huissiers de justice | 10 000 |  |  |  | 10 000 |
-| ♦ Rebudgétisation de taxes affectées à l'Office français de l'immigration et de l'intégration |  |  |  | 23 000 | 23 000 |
+| Réforme de l'aide juridique - réaffectation au budget général de l'Etat de la taxe forfaitaire sur les actes des huissiers de justice | 10 000 |  |  |  | 10 000 |
+| Rebudgétisation de taxes affectées à l'Office français de l'immigration et de l'intégration |  |  |  | 23 000 | 23 000 |
 | ♦ |  |  |  |  |  |
 | › Fixation des plafonds 2017 des taxes affectées aux opérateurs et à |  |  |  |  |  |
 | › divers organismes de service public |  |  |  | 17 500 | 17 500 |
@@ -400,24 +392,24 @@ Aucune modification des traitements comptables n’est envisagée pour 2017.
 | › Plafonnement 2017 des contributions pour frais de contrôle affectées à |  |  |  |  |  |
 | › l'Autorité de contrôle prudentiel et de régulation |  |  |  | 2 850 | 2 850 |
 | › 1753 Autres taxes intérieures | 527 000 |  |  | -357 000 | 170 000 |
-| ›› ♦ Affectation du rendement de la hausse de la composante carbone en TICGN et TICC au financement du compte d'affectation spéciale "transition énergétique" |  |  |  | -357 000 | -357 000 |
-| ›› ♦ Réforme de la contribution au service public de l'électricité. Effet en année pleine de l'affectation d'une part de taxe intérieure sur la consommation finale d'électricité (TICFE) au budget général et du reversement d'une composante supplémentaire de la taxe intérieure sur la consommation de gaz naturel (TICGN) au budget général | 527 000 |  |  |  | 527 000 |
+| ›› Affectation du rendement de la hausse de la composante carbone en TICGN et TICC au financement du compte d'affectation spéciale "transition énergétique" |  |  |  | -357 000 | -357 000 |
+| ›› Réforme de la contribution au service public de l'électricité. Effet en année pleine de l'affectation d'une part de taxe intérieure sur la consommation finale d'électricité (TICFE) au budget général et du reversement d'une composante supplémentaire de la taxe intérieure sur la consommation de gaz naturel (TICGN) au budget général | 527 000 |  |  |  | 527 000 |
 | › 1769 Autres droits et recettes à différents titres |  |  |  | -23 000 | -23 000 |
-| ›› ♦ Affectation de la part revenant jusqu'alors à l'État de la taxe sur les concessionnaires d'autoroute au financement du compte d'affectation spéciale "trains d'équilibre du territoire" |  |  |  | -23 000 | -23 000 |
+| ›› Affectation de la part revenant jusqu'alors à l'État de la taxe sur les concessionnaires d'autoroute au financement du compte d'affectation spéciale "trains d'équilibre du territoire" |  |  |  | -23 000 | -23 000 |
 | › 1788 Prélèvement sur les paris sportifs |  |  |  | -2 000 | -2 000 |
-| › ♦ Plafonnement du prélèvement sur les paris sportifs en ligne de la FdJ et des nouveaux opérateurs agréés affecté au CNDS |  |  |  | -2 000 | -2 000 |
+| › Plafonnement du prélèvement sur les paris sportifs en ligne de la FdJ et des nouveaux opérateurs agréés affecté au CNDS |  |  |  | -2 000 | -2 000 |
 | › Recettes non fiscales |  |  |  | -83 000 | -83 000 |
 | › 2201 Revenus du domaine public non militaire |  |  |  | -30 000 | -30 000 |
-| ›› ♦ Les recettes issues des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé des finances dans les départements sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017 |  |  |  | -30 000 | -30 000 |
+| ›› Les recettes issues des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé des finances dans les départements sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017 |  |  |  | -30 000 | -30 000 |
 | › 2202 Autres revenus du domaine public |  |  |  | -5 000 | -5 000 |
-| ›› ♦ Les recettes issues des redevances sur concessions de logements dont l'Etat est propriétaire ou locataire sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017 |  |  |  | -5 000 | -5 000 |
+| ›› Les recettes issues des redevances sur concessions de logements dont l'Etat est propriétaire ou locataire sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017 |  |  |  | -5 000 | -5 000 |
 | › 2203 Revenus du domaine privé |  |  |  | -50 000 | -50 000 |
-| ›› ♦ Les recettes issues des loyers ou indemnités d'occupation des biens immobiliers du domaine privé sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017 |  |  |  | -50 000 | -50 000 |
+| ›› Les recettes issues des loyers ou indemnités d'occupation des biens immobiliers du domaine privé sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017 |  |  |  | -50 000 | -50 000 |
 | › 2505 Produit des autres amendes et condamnations pécuniaires |  |  |  | 2 000 | 2 000 |
-| ›› ♦ Rebudgétisation de la contribution spéciale versée par les employeurs des étrangers sans autorisation de travail et de la contribution forfaitaire représentative des frais de réacheminement, anciennement affectées à l'Office français de l'immigration et de l'intégration (OFII) |  |  |  | 2 000 | 2 000 |
+| ›› Rebudgétisation de la contribution spéciale versée par les employeurs des étrangers sans autorisation de travail et de la contribution forfaitaire représentative des frais de réacheminement, anciennement affectées à l'Office français de l'immigration et de l'intégration (OFII) |  |  |  | 2 000 | 2 000 |
 | ›› Prélèvements sur les recettes de l'État | -1 732 |  |  |  | -1 732 |
 | ›› 3101 Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement | -1 732 |  |  |  | -1 732 |
-| ›› ♦ Recentralisation des compétences en matière de lutte contre la tuberculose et/ou de vaccination de six départements (Eure-et-Loir, Alpes-Maritimes, Indre-et-Loire, Lot, Orne et Pyrénées-Atlantiques). | -1 732 |  |  |  | -1 732 |
+| ›› Recentralisation des compétences en matière de lutte contre la tuberculose et/ou de vaccination de six départements (Eure-et-Loir, Alpes-Maritimes, Indre-et-Loire, Lot, Orne et Pyrénées-Atlantiques). | -1 732 |  |  |  | -1 732 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -433,35 +425,35 @@ Aucune modification des traitements comptables n’est envisagée pour 2017.
 | --- | --- | --- |
 |  | Recettes fiscales | -376 000 |
 | 1101 | Impôt sur le revenu | -904 000 |
-| › | ♦ Réduction d'impôt sur le revenu de 20 % en faveur des classes moyennes et indexation du barème | -1 149 000 |
-| › | ♦ Extension du champ d'application de l'acompte de prélèvement forfaitaire sur les revenus de capitaux mobiliers | 245 000 |
+| › | Réduction d'impôt sur le revenu de 20 % en faveur des classes moyennes et indexation du barème | -1 149 000 |
+| › | Extension du champ d'application de l'acompte de prélèvement forfaitaire sur les revenus de capitaux mobiliers | 245 000 |
 | 1301 | Impôt sur les sociétés | 261 000 |
-| › | ♦ Suppression de l'amortissement exceptionnel des logiciels acquis par les entreprises | 72 000 |
-| › | ♦ Diminution du taux normal de l'impôt sur les sociétés | -330 000 |
-| › | ♦ Modification du régime des acomptes d'impôt sur les sociétés applicable aux grandes entreprises | 520 000 |
-| › | ♦ Prorogation du CITE jusqu'au 31 décembre 2017 et ouverture de la possibilité de le cumuler avec l'éco-PTZ, sans condition de ressources | -1 000 |
+| › | Suppression de l'amortissement exceptionnel des logiciels acquis par les entreprises | 72 000 |
+| › | Diminution du taux normal de l'impôt sur les sociétés | -330 000 |
+| › | Modification du régime des acomptes d'impôt sur les sociétés applicable aux grandes entreprises | 520 000 |
+| › | Prorogation du CITE jusqu'au 31 décembre 2017 et ouverture de la possibilité de le cumuler avec l'éco-PTZ, sans condition de ressources | -1 000 |
 | 1402 | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 105 000 |
-| › | ♦ Extension du champ d'application de l'acompte de prélèvement forfaitaire sur les plans d'épargne logement aux revenus de capitaux mobiliers | 135 000 |
-| › | ♦ Aménagement du régime d'imposition des indemnités de fonction perçues par les élus locaux | -30 000 |
+| › | Extension du champ d'application de l'acompte de prélèvement forfaitaire sur les plans d'épargne logement aux revenus de capitaux mobiliers | 135 000 |
+| › | Aménagement du régime d'imposition des indemnités de fonction perçues par les élus locaux | -30 000 |
 | 1406 | Impôt de solidarité sur la fortune | 50 000 |
-| › | ♦ Clause anti-abus en matière de plafonnement de l'impôt de solidarité sur la fortune | 50 000 |
+| › | Clause anti-abus en matière de plafonnement de l'impôt de solidarité sur la fortune | 50 000 |
 | 1416 | Taxe sur les surfaces commerciales | 100 000 |
-| › | ♦ Institution d'un acompte pour le paiement de la majoration de TASCOM au profit de l'État | 100 000 |
+| › | Institution d'un acompte pour le paiement de la majoration de TASCOM au profit de l'État | 100 000 |
 | 1601 | Taxe sur la valeur ajoutée |  |
-| › | ♦ Régime des ventes à distance : abaissement du seuil de 100 000 euros à 35 000 euros |  |
+| › | Régime des ventes à distance : abaissement du seuil de 100 000 euros à 35 000 euros |  |
 | › 1706 | Mutations à titre gratuit par décès | 12 000 |
-| › | ♦ Suppression de la réduction de droits en raison du nombre d'enfants du donataire ou de l'héritier | 12 000 |
+| › | Suppression de la réduction de droits en raison du nombre d'enfants du donataire ou de l'héritier | 12 000 |
 | › | Remboursements et dégrèvements | 5 000 |
 | › 201-01-01 | Autres dégrèvements | 5 000 |
-| › | ♦ Prolongation du régime dit "ZFA" | 5 000 |
+| › | Prolongation du régime dit "ZFA" | 5 000 |
 | › | Recettes non fiscales | 95 000 |
 | › 2211 | Produit de la cession d'éléments du patrimoine immobilier de l'État | -80 000 |
-| › | ♦ Suppression de la contribution au désendettement du compte d'affectation spéciale "Gestion du patrimoine immobilier de l'Etat" | -80 000 |
+| › | Suppression de la contribution au désendettement du compte d'affectation spéciale "Gestion du patrimoine immobilier de l'Etat" | -80 000 |
 | › 2698 | Produits divers | 175 000 |
-| › | ♦ Prélèvement en 2017 sur le Fonds de prévention des risques naturels majeurs au titre de la participation au redressement des finances publiques | 70 000 |
-| › | ♦ Prélèvement en 2017 sur la Caisse de garantie du logement locatif social au titre de la participation au redressement des finances publiques | 50 000 |
-| › | ♦ Prélèvement en 2017 sur le Centre nation du cinéma et de l'image animée au titre de la participation au redressement des finances publiques | 30 000 |
-| › | ♦ Prélèvement en 2017 sur l'Etablissement public de sécurité ferroviaire au titre de la participation au redressement des finances publiques | 25 000 |
+| › | Prélèvement en 2017 sur le Fonds de prévention des risques naturels majeurs au titre de la participation au redressement des finances publiques | 70 000 |
+| › | Prélèvement en 2017 sur la Caisse de garantie du logement locatif social au titre de la participation au redressement des finances publiques | 50 000 |
+| › | Prélèvement en 2017 sur le Centre nation du cinéma et de l'image animée au titre de la participation au redressement des finances publiques | 30 000 |
+| › | Prélèvement en 2017 sur l'Etablissement public de sécurité ferroviaire au titre de la participation au redressement des finances publiques | 25 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1114,31 +1106,31 @@ Mesures de la loi de finances initiale pour 2011
 |  | Mesures de la loi de finances initiale pour 2010 |
 <!-- /tableau -->
 
-♦ Prorogation pour trois ans du crédit d'impôt dit prêt à taux zéro. Partie imputée en matière d'impôt sur les sociétés. Modification du I de l'article 244 quater J du CGI.
+- Prorogation pour trois ans du crédit d'impôt dit prêt à taux zéro. Partie imputée en matière d'impôt sur les sociétés. Modification du I de l'article 244 quater J du CGI.
 
 50 000
 
-♦ Doublement du plafond du montant du crédit d'impôt dit prêt à taux zéro jusqu'au 30 juin 2010 puis augmentation de 50% du plafond jusqu'au 31 décembre 2010. Partie imputée en matière d'impôt sur les sociétés. 20 000
+- Doublement du plafond du montant du crédit d'impôt dit prêt à taux zéro jusqu'au 30 juin 2010 puis augmentation de 50% du plafond jusqu'au 31 décembre 2010. Partie imputée en matière d'impôt sur les sociétés. 20 000
 
 Mesures de la loi pour le développement économique de l'Outre-mer (2009)
 
-♦ Dispositif dit "ZFGA": Création d'un abattement au taux de 50% sur les bénéfices des entreprises BA/BIC/BNC/IS provenant d'exploitations situées dans les DOM. Les entreprises doivent soit être soumises à un régime réel d'imposition, soit être au micro BIC, soit être au déclaratif spécial BNC. Elles doivent également employer moins de 250 salariés, réaliser un CA annuel < 50 M€, et avoir une activité principale relevant de l'un des secteurs d'activité éligibles à la RI prévue à l'article 199 undecies B du CGI ou de la liste suivante : comptabilité, conseil aux entreprises, ingénierie ou études techniques à destination des entreprises. L'abattement, limité à 150 000 € s'applique au titre des exercices ouverts entre le 1er janvier 2008 et le 31 décembre 2014, et clos à compter du 31 décembre 2008. Il est ensuite dégressif sur les 3 exercices suivants (40% en 2015, 35% en 2016 et 30% en 2017). Il cesse de s'appliquer aux exercices ouverts à compter du 1er janvier 2018. La limite est portée à 300 000 €.
+- Dispositif dit "ZFGA": Création d'un abattement au taux de 50% sur les bénéfices des entreprises BA/BIC/BNC/IS provenant d'exploitations situées dans les DOM. Les entreprises doivent soit être soumises à un régime réel d'imposition, soit être au micro BIC, soit être au déclaratif spécial BNC. Elles doivent également employer moins de 250 salariés, réaliser un CA annuel < 50 M€, et avoir une activité principale relevant de l'un des secteurs d'activité éligibles à la RI prévue à l'article 199 undecies B du CGI ou de la liste suivante : comptabilité, conseil aux entreprises, ingénierie ou études techniques à destination des entreprises. L'abattement, limité à 150 000 € s'applique au titre des exercices ouverts entre le 1er janvier 2008 et le 31 décembre 2014, et clos à compter du 31 décembre 2008. Il est ensuite dégressif sur les 3 exercices suivants (40% en 2015, 35% en 2016 et 30% en 2017). Il cesse de s'appliquer aux exercices ouverts à compter du 1er janvier 2018. La limite est portée à 300 000 €.
 
 6 000
 
 Mesures de la loi de finances rectificative pour 2008
 
-♦ Majoration d'un demi-point des coefficients de l'amortissement dégressif pour les biens acquis ou fabriqués entre le 4 décembre 2008 et le 31 décembre 2009 (le coefficient de 1,25 est remplacé par 1,75 ; 1,75 est remplacé par 2,25 ; 2,25 est remplacé par 2,75). Partie imputée sur l'impôt sur les sociétés. Modification du 1 de l'article 39 A du CGI.
+- Majoration d'un demi-point des coefficients de l'amortissement dégressif pour les biens acquis ou fabriqués entre le 4 décembre 2008 et le 31 décembre 2009 (le coefficient de 1,25 est remplacé par 1,75 ; 1,75 est remplacé par 2,25 ; 2,25 est remplacé par 2,75). Partie imputée sur l'impôt sur les sociétés. Modification du 1 de l'article 39 A du CGI.
 
 -288 000
 
-♦ Possibilité donnée aux entreprises d'obtenir le remboursement dès 2009 des créances de carry-back non utilisées au 1er janvier 2009 (créances nées d'une option déjà exercée au titre du report en arrière des déficits des exercices clos en 2004, 2005, 2006 et 2007) ainsi que des créances nées d'une option exercée au titre d'un exercice clos au plus tard le 30 septembre 2009 (déficit de l'exercice 2008 que les déficits antérieurs pour lesquels aucune option pour le report en arrière n'a encore été exercée). Si le montant de la créance remboursée résultant de l'option provisoire excède de plus de 20 % le montant de la créance réelle, l'intérêt de retard et la majoration de 5 % prévue à l'article 1731 du même code seront dus sur l'excédent indûment remboursé. Partie imputée sur l'impôt sur les sociétés.
+- Possibilité donnée aux entreprises d'obtenir le remboursement dès 2009 des créances de carry-back non utilisées au 1er janvier 2009 (créances nées d'une option déjà exercée au titre du report en arrière des déficits des exercices clos en 2004, 2005, 2006 et 2007) ainsi que des créances nées d'une option exercée au titre d'un exercice clos au plus tard le 30 septembre 2009 (déficit de l'exercice 2008 que les déficits antérieurs pour lesquels aucune option pour le report en arrière n'a encore été exercée). Si le montant de la créance remboursée résultant de l'option provisoire excède de plus de 20 % le montant de la créance réelle, l'intérêt de retard et la majoration de 5 % prévue à l'article 1731 du même code seront dus sur l'excédent indûment remboursé. Partie imputée sur l'impôt sur les sociétés.
 
 -90 000
 
 Mesures de la loi de finances initiale pour 2009
 
-♦ Instauration d'un éco-prêt à taux zéro destiné au financement de travaux de rénovation afin d'améliorer la performance énergétique des logements anciens et utilisés ou destinés à être utilisés en tant que résidence principale ("éco-PTZ"). Le montant du crédit d’impôt est égal à la somme actualisée des écarts entre les mensualités dues au titre de l’avance remboursable sans intérêt et les mensualités d’un prêt consenti sur une durée maximale de dix ans à des conditions normales de taux. Le montant de l'avance remboursable ne peut excéder 30 000 euros par logement. Le crédit constitue un produit imposable rattaché à hauteur d’un cinquième au titre de l’exercice au cours duquel l’établissement de crédit a versé des avances remboursables sans intérêt et par fractions égales sur les quatre exercices suivants. L'éco-prêt à taux zéro est ouvert à l'ensemble des ménages (sans condition de ressources) avec une durée unique maximale d'application de 10 ans.
+- Instauration d'un éco-prêt à taux zéro destiné au financement de travaux de rénovation afin d'améliorer la performance énergétique des logements anciens et utilisés ou destinés à être utilisés en tant que résidence principale ("éco-PTZ"). Le montant du crédit d’impôt est égal à la somme actualisée des écarts entre les mensualités dues au titre de l’avance remboursable sans intérêt et les mensualités d’un prêt consenti sur une durée maximale de dix ans à des conditions normales de taux. Le montant de l'avance remboursable ne peut excéder 30 000 euros par logement. Le crédit constitue un produit imposable rattaché à hauteur d’un cinquième au titre de l’exercice au cours duquel l’établissement de crédit a versé des avances remboursables sans intérêt et par fractions égales sur les quatre exercices suivants. L'éco-prêt à taux zéro est ouvert à l'ensemble des ménages (sans condition de ressources) avec une durée unique maximale d'application de 10 ans.
 
 [^24]: 24 000
 
@@ -1238,7 +1230,7 @@ La prévision de CSB nette pour 2017 s’établit à 1,0 Md€ (dont 1,16 Md€ 
 <!-- p. 42 -->
 <!-- entete-page: 42 Recettes fiscales nettes Voies et Moyens I CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS PLF 2017 -->
 
-♦ Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. Impact CSB
+- Impact de l'instauration des contributions nouvelles versées par les établissements bancaires en 2015 au fonds de garantie des dépôts et de résolution (FGDR) au titre du mécanisme de la résolution et en 2016 au fonds de résolution unique en vertu des articles 69, 70 et 71 du règlement UE n°806/2014 du Parlement européen et du Conseil du 15 juillet 2014. Impact CSB
 
 1 000
 
@@ -1480,9 +1472,7 @@ Cette augmentation par rapport à 2014 s’explique par les facteurs suivants :
 
 TVA budgétaire des changements de taux au 1er janvier 2014 (du fait du décalage d’un mois entre la date de la transaction imposée et la date de perception budgétaire des recettes), le taux intermédiaire passant à 10 % et le taux normal à 20 % (+ 0,5 Md€), le changement de territorialité des prestations de services électroniques (PSE) au 1er janvier 2015 (+ 0,2 Md€), et le contrecoup du maintien transitoire du taux à 7 % pour les travaux de rénovation des logements, autres que de rénovation énergétique (+ 0,2 Md€), auxquelles s’ajoutent les recettes issues de la lutte contre la fraude (+ 0,1 Md€) ;
 
-- une diminution de la TVA transférée aux organismes de sécurité sociale par rapport à 2014
-
-(+ 1,0 Md€).Celle-ci résultait notamment du transfert du prélèvement de solidarité à la Sécurité sociale (qui a conduit en contrepartie à minorer de 2,5 Md€ la TVA transférée), partiellement compensé par le transfert à la Sécurité sociale du produit de la fiscalisation des majorations de pensions (- 1,2 Md€). Ce montant incluait également un transfert de 0,6 Md€ voté en LFR 2015 et destiné à rembourser les dettes de l’État aux organismes de Sécurité sociale.
+- une diminution de la TVA transférée aux organismes de sécurité sociale par rapport à 2014 (+ 1,0 Md€).Celle-ci résultait notamment du transfert du prélèvement de solidarité à la Sécurité sociale (qui a conduit en contrepartie à minorer de 2,5 Md€ la TVA transférée), partiellement compensé par le transfert à la Sécurité sociale du produit de la fiscalisation des majorations de pensions (- 1,2 Md€). Ce montant incluait également un transfert de 0,6 Md€ voté en LFR 2015 et destiné à rembourser les dettes de l’État aux organismes de Sécurité sociale.
 
 ##### RÉVISION DE LA LOI DE FINANCES INITIALE POUR 2016
 
@@ -1532,11 +1522,11 @@ Cette prévision repose sur les hypothèses suivantes :
 
 Mesures de la loi de finances initiale pour 2014
 
-♦ Abaissement à 5,5% du taux de TVA applicable à la construction et à la rénovation de logements sociaux. Suppression du taux réduit de TVA sur la construction de logements sociaux situés entre 300 mètres et 500 mètres d'une zone ANRU pour les opérations pour lesquelles aucun permis de construire n'a été déposé avant le 31 décembre 2013 ou qui ne sont pas réalisées en application d'une convention d'aménagement. Dispositions applicables aux opérations dont le fait générateur intervient à compter du 1er janvier 2014. Modification de l'article 278 sexies du code général des impôts
+- Abaissement à 5,5% du taux de TVA applicable à la construction et à la rénovation de logements sociaux. Suppression du taux réduit de TVA sur la construction de logements sociaux situés entre 300 mètres et 500 mètres d'une zone ANRU pour les opérations pour lesquelles aucun permis de construire n'a été déposé avant le 31 décembre 2013 ou qui ne sont pas réalisées en application d'une convention d'aménagement. Dispositions applicables aux opérations dont le fait générateur intervient à compter du 1er janvier 2014. Modification de l'article 278 sexies du code général des impôts
 
 -14 000
 
-♦ Aménagement des taxes intérieures de consommation sur les produits énergétiques. Impact en TVA. 14 000
+- Aménagement des taxes intérieures de consommation sur les produits énergétiques. Impact en TVA. 14 000
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
@@ -1720,7 +1710,7 @@ En 2017, l’impôt de solidarité sur la fortune s’établirait à 5,4 Md€. 
 | --- | --- |
 | Effet de l'évolution spontanée | 123 760 |
 | Mesures nouvelles, de périmètre ou de transfert | 50 000 |
-| ♦ Clause anti-abus en matière de plafonnement de l'impôt de solidarité sur la fortune | 50 000 |
+| Clause anti-abus en matière de plafonnement de l'impôt de solidarité sur la fortune | 50 000 |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1827,7 +1817,7 @@ En 2016, le produit de cette taxe est estimé à 300 M€. Cette prévision pren
 | --- | --- |
 | Effet de l'évolution spontanée | 4 680 |
 | Mesures nouvelles, de périmètre ou de transfert | 100 000 |
-| ♦ Institution d'un acompte pour le paiement de la majoration de TASCOM au profit de l'État | 100 000 |
+| Institution d'un acompte pour le paiement de la majoration de TASCOM au profit de l'État | 100 000 |
 <!-- /tableau -->
 
 ### Cotisation nationale de péréquation de taxe professionnelle (ligne 1421)
@@ -2038,7 +2028,7 @@ La prévision pour 2017 intègre par ailleurs des recettes issues du STDR stable
 | --- | --- |
 | Effet de l'évolution spontanée | 462 955 |
 | Mesures nouvelles, de périmètre ou de transfert | 12 000 |
-| ♦ Suppression de la réduction de droits en raison du nombre d'enfants du donataire ou de l'héritier | 12 000 |
+| Suppression de la réduction de droits en raison du nombre d'enfants du donataire ou de l'héritier | 12 000 |
 <!-- /tableau -->
 
 ### Contribution de sécurité immobilière (ligne 1707)
@@ -2125,7 +2115,7 @@ En 2017, le niveau des recettes devrait s’élever à 358 M€. L’évolution 
 | --- | --- |
 | Effet de l'évolution spontanée | 5 688 |
 | Mesures nouvelles, de périmètre ou de transfert | 115 000 |
-| ♦ Rebudgétisation de taxes affectées à l'OFII | 115 000 |
+| Rebudgétisation de taxes affectées à l'OFII | 115 000 |
 <!-- /tableau -->
 
 ### Taxe sur les véhicules de société (ligne 1722)
@@ -2738,13 +2728,13 @@ Mesures antérieures au présent PLF -30 000
 
 Mesures de loi de finances rectificative pour 2012 (III)
 
-♦ Création d'un crédit d'impôt en faveur de la compétitivité et de l'emploi assis sur la masse salariale brute supportée pour les rémunérations inférieures ou égales à 2,5 SMIC. Sont éligibles les entreprises imposées selon leur bénéfice réel ou exonérées en application des articles 44 sexies, 44 sexies A, 44 septies, 44 octies, 44 octies A, 44 decies et 44 quindecies du code général des impôts. L'assiette est égale aux montants des rémunérations n'excédant pas 2,5 SMIC versées au cours de l'année civile. Le taux est fixé à 4% au titre de l'année civile 2013, puis à 6%. La créance est utilisée pour le paiement de l'impôt dû au titre des trois années suivant celle au titre de laquelle elle est constatée. La fraction non utilisée est remboursée à l'expiration de cette période. La créance est immédiatement remboursée aux PME et aux entreprises nouvelles. Création des articles 244 quater C, 220 C et 199 ter C du CGI.Dispositions applicables aux rémunérations versées à compter du 1er janvier 2013.
+- Création d'un crédit d'impôt en faveur de la compétitivité et de l'emploi assis sur la masse salariale brute supportée pour les rémunérations inférieures ou égales à 2,5 SMIC. Sont éligibles les entreprises imposées selon leur bénéfice réel ou exonérées en application des articles 44 sexies, 44 sexies A, 44 septies, 44 octies, 44 octies A, 44 decies et 44 quindecies du code général des impôts. L'assiette est égale aux montants des rémunérations n'excédant pas 2,5 SMIC versées au cours de l'année civile. Le taux est fixé à 4% au titre de l'année civile 2013, puis à 6%. La créance est utilisée pour le paiement de l'impôt dû au titre des trois années suivant celle au titre de laquelle elle est constatée. La fraction non utilisée est remboursée à l'expiration de cette période. La créance est immédiatement remboursée aux PME et aux entreprises nouvelles. Création des articles 244 quater C, 220 C et 199 ter C du CGI.Dispositions applicables aux rémunérations versées à compter du 1er janvier 2013.
 
 270 000
 
 Mesures de la loi de finances rectificative pour 2008
 
-♦ Possibilité donnée aux entreprises d'obtenir le remboursement dès 2009 des créances de carry-back non utilisées au 1er janvier 2009 (créances nées d'une option déjà exercée au titre du report en arrière des déficits des exercices clos en 2004, 2005, 2006 et 2007) ainsi que des créances nées d'une option exercée au titre d'un exercice clos au plus tard le 30 septembre 2009 (déficit de l'exercice 2008 que les déficits antérieurs pour lesquels aucune option pour le report en arrière n'a encore été exercée). Si le montant de la créance remboursée résultant de l'option provisoire excède de plus de 20 % le montant de la créance réelle, l'intérêt de retard et la majoration de 5 % prévue à l'article 1731 du même code seront dus sur l'excédent indûment remboursé. Partie restituée en matière d'impôt sur les sociétés.
+- Possibilité donnée aux entreprises d'obtenir le remboursement dès 2009 des créances de carry-back non utilisées au 1er janvier 2009 (créances nées d'une option déjà exercée au titre du report en arrière des déficits des exercices clos en 2004, 2005, 2006 et 2007) ainsi que des créances nées d'une option exercée au titre d'un exercice clos au plus tard le 30 septembre 2009 (déficit de l'exercice 2008 que les déficits antérieurs pour lesquels aucune option pour le report en arrière n'a encore été exercée). Si le montant de la créance remboursée résultant de l'option provisoire excède de plus de 20 % le montant de la créance réelle, l'intérêt de retard et la majoration de 5 % prévue à l'article 1731 du même code seront dus sur l'excédent indûment remboursé. Partie restituée en matière d'impôt sur les sociétés.
 
 -300 000
 
@@ -3238,7 +3228,7 @@ Effet de l'évolution spontanée -9 036
 
 Mesures nouvelles, de périmètre ou de transfert -50 000
 
-♦ Les recettes issues des loyers ou indemnités d'occupation des biens immobiliers du domaine privé sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017
+- Les recettes issues des loyers ou indemnités d'occupation des biens immobiliers du domaine privé sont affectées au compte d'affectation spécial "Gestion du patrimoine immobilier de l'Etat" à partir de 2017
 
 -50 000
 
@@ -5370,44 +5360,44 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 | SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L'URBANISME | 3 267 | 3 367 | 3 482 |
 | Taxes spéciales d'équipement | 554 | 568 | 601 |
 | Organismes bénéficiaires : |  |  |  |
-| › ♦ Etablissement public foncier de Lorraine | 25 | 25 | 25 |
-| › ♦ Etablissement public foncier de Normandie | 14 | 14 | 18 |
-| › ♦ Etablissement public d'aménagement en Guyane | 2 | 2 | 3 |
-| › ♦ Etablissement public foncier de l'Ouest Rhône-Alpes | 31 | 31 | 31 |
-| › ♦ Etablissement public foncier de Provence-Alpes-Côte d'Azur | 55 | 55 | 84 |
-| › ♦ Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 5 | 5 |
-| › ♦ Etablissement public foncier local du Dauphiné | 13 | 13 | 13 |
-| › ♦ Etablissement public foncier local de la Réunion | 14 | 14 | 14 |
-| › ♦ Etablissement public foncier local du département de la Haute-Savoie | 9 | 6 | 6 |
-| › ♦ Etablissement public foncier local des collectivités de Côte-d'Or | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier de la région Ile-de-France | 119 | 193 | 193 |
-| › ♦ Etablissement public foncier des Hauts-de-Seine | 18 |  |  |
-| › ♦ Etablissement public foncier des Yvelines | 23 |  |  |
-| › ♦ Etablissement public foncier Nord-Pas-de-Calais | 80 | 79 | 75 |
-| › ♦ Etablissement public foncier local du Pays basque | 7 | 7 | 7 |
-| › ♦ Etablissement public foncier local de l'Ain | 6 | 5 | 5 |
-| › ♦ Etablissement public foncier local de la Savoie | 5 | 4 | 4 |
-| › ♦ Etablissement public foncier local du Doubs | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier du Val d'Oise | 13 |  |  |
-| › ♦ Etablissement public foncier local des Landes | 2 | nd | nd |
-| › ♦ Etablissement public foncier local de Perpignan-Méditerranée | 6 | 6 | 6 |
-| › ♦ Etablissement public foncier local du Grand Toulouse | 16 | 19 | 19 |
-| › ♦ Etablissement public foncier local du département de l'Oise | 7 | 7 | 7 |
-| › ♦ Etablissement public foncier de Poitou Charentes | 10 | 10 | 10 |
-| › ♦ Etablissement public foncier de Languedoc Roussillon | 17 | 18 | 19 |
-| › ♦ Etablissement public foncier de Bretagne | 22 | 22 | 22 |
-| › ♦ Etablissement public foncier de Vendée | 8 | 8 | 10 |
-| › ♦ Etablissement public foncier local du Bas Rhin | 3 | nd | nd |
-| › ♦ Etablissement public foncier local de Montauban | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local du Loiret | 2 | 2 | 2 |
-| › ♦ Etablissement public foncier local Béarn - Pyrénées | 3 | 3 | 3 |
-| › ♦ Etablissement public foncier local de Castre Mazamet | 1 | 1 | 1 |
-| › ♦ Etablissement public foncier local d'Agen | 0 | 0 | 0 |
-| › ♦ Etablissement public foncier local de Martinique | 4 | 4 | 4 |
-| › ♦ Etablissement public foncier local de Loire Atlantique | nd | nd | nd |
-| › ♦ Etablissement public foncier local de Guadeloupe | 6 | 6 | 6 |
-| › ♦ Etablissement public foncier local de Mayenne | nd | nd | nd |
-| › ♦ Etablissement public foncier de Mayotte |  |  | 0 |
+| › Etablissement public foncier de Lorraine | 25 | 25 | 25 |
+| › Etablissement public foncier de Normandie | 14 | 14 | 18 |
+| › Etablissement public d'aménagement en Guyane | 2 | 2 | 3 |
+| › Etablissement public foncier de l'Ouest Rhône-Alpes | 31 | 31 | 31 |
+| › Etablissement public foncier de Provence-Alpes-Côte d'Azur | 55 | 55 | 84 |
+| › Etablissement public foncier local -SMAF, département du Puy-de-Dôme | 4 | 5 | 5 |
+| › Etablissement public foncier local du Dauphiné | 13 | 13 | 13 |
+| › Etablissement public foncier local de la Réunion | 14 | 14 | 14 |
+| › Etablissement public foncier local du département de la Haute-Savoie | 9 | 6 | 6 |
+| › Etablissement public foncier local des collectivités de Côte-d'Or | 4 | 4 | 4 |
+| › Etablissement public foncier de la région Ile-de-France | 119 | 193 | 193 |
+| › Etablissement public foncier des Hauts-de-Seine | 18 |  |  |
+| › Etablissement public foncier des Yvelines | 23 |  |  |
+| › Etablissement public foncier Nord-Pas-de-Calais | 80 | 79 | 75 |
+| › Etablissement public foncier local du Pays basque | 7 | 7 | 7 |
+| › Etablissement public foncier local de l'Ain | 6 | 5 | 5 |
+| › Etablissement public foncier local de la Savoie | 5 | 4 | 4 |
+| › Etablissement public foncier local du Doubs | 4 | 4 | 4 |
+| › Etablissement public foncier du Val d'Oise | 13 |  |  |
+| › Etablissement public foncier local des Landes | 2 | nd | nd |
+| › Etablissement public foncier local de Perpignan-Méditerranée | 6 | 6 | 6 |
+| › Etablissement public foncier local du Grand Toulouse | 16 | 19 | 19 |
+| › Etablissement public foncier local du département de l'Oise | 7 | 7 | 7 |
+| › Etablissement public foncier de Poitou Charentes | 10 | 10 | 10 |
+| › Etablissement public foncier de Languedoc Roussillon | 17 | 18 | 19 |
+| › Etablissement public foncier de Bretagne | 22 | 22 | 22 |
+| › Etablissement public foncier de Vendée | 8 | 8 | 10 |
+| › Etablissement public foncier local du Bas Rhin | 3 | nd | nd |
+| › Etablissement public foncier local de Montauban | 1 | 1 | 1 |
+| › Etablissement public foncier local du Loiret | 2 | 2 | 2 |
+| › Etablissement public foncier local Béarn - Pyrénées | 3 | 3 | 3 |
+| › Etablissement public foncier local de Castre Mazamet | 1 | 1 | 1 |
+| › Etablissement public foncier local d'Agen | 0 | 0 | 0 |
+| › Etablissement public foncier local de Martinique | 4 | 4 | 4 |
+| › Etablissement public foncier local de Loire Atlantique | nd | nd | nd |
+| › Etablissement public foncier local de Guadeloupe | 6 | 6 | 6 |
+| › Etablissement public foncier local de Mayenne | nd | nd | nd |
+| › Etablissement public foncier de Mayotte |  |  | 0 |
 | › Textes législatifs : ♦ Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme |  |  |  |
 | › Participation des employeurs à l'effort de construction (PEEC) Organisme bénéficiaire : ♦ Organismes collecteurs divers prévus à l'article R. 313-21 et suivants du code de la construction et de l'habitation Textes législatifs : ♦ Art. L. 313-1 du Code de la construction et de l'habitation | 1 709 | 1 748 | 1 803 |
 | › Taxe d'aéroport Organisme bénéficiaire : ♦ Personnes publiques ou privées exploitant des aérodromes dont le trafic embarqué ou débarqué s'élève au cours de la dernière année civile connue à plus de 5000 unités de trafic (UDT) Textes législatifs : ♦ Art. 1609 quatervicies du CGI | 958 | 1 004 | 1 031 |
@@ -5459,21 +5449,21 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |
 | Impôt net sur le revenu Mesures de la loi de finances rectificative pour 2015 ♦ Impact de la hausse de la composante carbone en TICPE ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2016. ♦ Imputation sur le revenu imposable de la perte en capital subie par des particuliers qui consentent des prêts à une entreprise via un intermédiaire en financement participatif ou des prêts sans intérêts Création de l'article 125-00 A du code général des impôts. Dispositions applcables aux prêts consentis à compter du 1er janvier 2016. ♦ Amortissement exceptionnel des bâtiments affectés aux activités d'élevage et aux matériels et installations destinés au sockage des effluents d'élevage construits, acquis ou fabriqués à compter du 1er janvier 2016 et jusqu'au 31 décembre 2017. L'amortissement est de 40% sur les 5 premières années puis linéaire sur la durée restante d'amortissement. Création de l'article 39 quinquies FB du code général des impôts. ♦ Restauration de la réduction d'impôt accordée aux adhérents de centres de gestion ou d'associations agrés. Le montant des dépenses éligibles est réduit d'un tiers. Dispositions applicables aux revenus 2016. Modifications de l'article 199 quater B du code général des impôts. ♦ Réforme des zones de revitalisation rurale. Prorogation de l'exonération d'impôt sur les bénéfices jusqu'au 31 décembre 2020 et réforme du dispositif des ZRR en modifiant notamment les critères de classement. Modification de l'article 44 quindecies du code général des impôts. ♦ Suppression de l'exonération des plus-values réalisées à l'occasion de la cession d'un débit de boissons. Suppression des articles 39 nonies et 41 du code général des impôts. Dispositions applicables aux exercices ouverts à compter du 1er janvier 2016 ♦ Impact sur l'impôt sur le revenu de la baisse de 2€ des cotisations patronales pour l'emploi d'un salarié à domicile Mesures de la loi de finances initiale pour 2016 ♦ Proroger jusqu'en 2017 la réduction d'impôt accordée au titre des dépenses de restauration dans les quartiers anciens dégradés. Modification du 2° du I de l'article 199 tervicies du code général des impôts. Dispositions applicables à comper des revenus 2016. ♦ Prorogation d'un an des exonérations applicables en matière de plus-value immobilière des particuliers en faveur des cessions de biens immobiliers réalisées directement ou indirectement au profit d'un organisme en charge du logement social. Prorogation jusqu'en 2016. Modification des 7° et 8° du II de l'article 150 du code général des impôts. Dispsoitions applicables aux plus-values réalisées au titre des cessions intervenant à compter du 1er janvier 2016. ♦ Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE) jusqu'au 31 décembre 2016. Exclusion du champ du crédit d'impôt des équipements de production d'électricité utilisant l'énergie éolienne et des équipements «mixtes» dont une composante repose sur la production d'électricité utilisant l'énergie radiative du soleil. CITE réservé aux chaudières à haute performance énergétique. Modification de l'article 200 quater du code général des impôts. ♦ Suppression de la réduction d'impôt accordée au titre des travaux de réhabilitation de logements dans les DOM. Dispositions applicables aux travaux achevés à compter du 1er janvier 2016, à l'exception de ceux pour lesquels des acomptes au moins égaux à 50% du prix ont été versés au plus tard le 31 décembre 2015 et si les travaux sont achevés au plus tard le 31 décembre 2017. Suppression du e du 2 de l'article 199 undecies A du code général des impôts. | 0 0 0 0 0 0 0 9 0 -15 0 0 | -3 -10 -1 -4 -35 -3 -3 112 -2 0 -1 000 3 | -55 -8 -2 -10 -35 -6 -3 112 -2 0 -160 6 | -55 -8 -2 -10 -35 -6 -3 112 -2 0 -160 6 | -55 -8 -2 -10 -35 -6 -3 112 -2 0 -160 6 |
-| ♦ Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE) jusqu'au 31 décembre 2016. Exclusion du champ du crédit d'impôt des équipements de production d'électricité utilisant l'énergie éolienne et des équipements «mixtes» dont une composante repose sur la production d'électricité utilisant l'énergie radiative du soleil. CITE réservé aux chaudières à haute performance énergétique. Modification de l'article 200 quater du code général des impôts. |  | -670 | -670 | -670 | -670 |
+| Prorogation et aménagement du crédit d'impôt pour la transition énergétique (CITE) jusqu'au 31 décembre 2016. Exclusion du champ du crédit d'impôt des équipements de production d'électricité utilisant l'énergie éolienne et des équipements «mixtes» dont une composante repose sur la production d'électricité utilisant l'énergie radiative du soleil. CITE réservé aux chaudières à haute performance énergétique. Modification de l'article 200 quater du code général des impôts. |  | -670 | -670 | -670 | -670 |
 | Loi de financement de la sécurité sociale pour 2016. |  |  |  |  |  |
-| › ♦ Modification du dispositif d'exonérations de cotisations sociales patronales dans les outre-mer | 0 | 3 | 3 | 3 | 3 |
+| › Modification du dispositif d'exonérations de cotisations sociales patronales dans les outre-mer | 0 | 3 | 3 | 3 | 3 |
 | › Impôt net sur les sociétés Loi pour une république numérique ♦ Prolongation de la mesure de suramortissement des investissements Mesures de la loi de finances rectificative pour 2015 ♦ Impact de la hausse de la composante carbone en TICPE ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2016. ♦ Amortissement accéléré sur 24 mois des équipements de fabrication additive acquis ou créées entre le 1er octobre 2015 et le 31 décembre 2017. Création de l'article 39 AI du code général des impôts. ♦ Extension du suramortissement de 40% aux investissements dans les réseaux en fibre optique de communications électroniques acquis ou fabriqués à compter du 1er janvier 2016 et jusqu'au 31 décembre 2016. Ajout d'un 6° à l'article 39 decies du code général des impôts. ♦ Réforme des zones de revitalisation rurale. Prorogation de l'exonération d'impôt sur les bénéfices jusqu'au 31 décembre 2020 et réforme du dispositif des ZRR en modifiant notamment les critères de classement. Modification de l'article 44 quindecies du code général des impôts. Mesures de la loi de finances initiale pour 2016 ♦ Prorogation d'un an du dispositif d'amortissement accéléré applicable au matériel de robotique industrielle. Modification de l'article 39 AH du code général des impôts. ♦ Transfert du bénéfice de la déduction exceptionnelle de 40% sur les investissements productifs aux associés coopérateurs des CUMA. Chaque associé peut déduire une quote-part de la déduction déterminée à proportion de l'utilisation qu'il fait du bien. Dispositions applicables aux biens acquis, fabriqués ou pris en crédit bail par ces coopératives du 15 octobre 2015 au 14 avril 2016. Modification de l'article 39 decies du code général des impôts. ♦ Simplification du PTZ et élargissement de son éligibilité dans l'ancien à l’achat de logements anciens. Rehaussement des plafonds de ressources. Relèvement de la quotité de PTZ pour les opérations dans le neuf et l'ancien avec travaux à 40%. Augmentation du plafond de dépense générationnelle à 2,1 Md€. Modification des articles L. 31-10-2 et L.31-10-6 du Code de la construction et de l'habitation. ♦ Augmentation du plafond de dépense générationnelle du PTZ à 2,1 Md€. Modification des articles L. 31-10-2 et L.31-10-6 du Code de la construction et de l'habitation. ♦ Prorogation de l'éco-prêt à taux zéro (éco-PTZ) jusqu'au 31 décembre 2018. Extension de l'éco-ptz aux travaux permettant d'améliorer la performance énergétique et ayant ouvert droit à une aide de l'Agence nationale de l'habitat au titre de la lutte contre la précarité énergétique. Augmentation à trois ans du délai entre la date d'émission de l'offre de prêt et la fourniture de l'ensemble des documents justifiant la réalisation des travaux. Ajout d'un 1° bis au I de l'article 244 quater U du code général des impôts. Modification du 2 et du 5 du même I. Modification du VII de l'article 99 de la loi n°2008-1425 du 27 décembre 2008 de finances pour 2009. ♦ Possibilité de bénéficier d'une aide complémentaire puis plafond commun de 30 000 € sur les travaux complémentaires réalisés dans les trois ans de l'octroi de l'éco-ptz initial. Dispositions applicables aux offres d'avances complémentaires émises à compter du 1er juillet 2016. Ajout d'un 6 bis au I de l'article 244 quater U du code général des impôts. ♦ Extension du crédit d'impôt en faveur du logement social outre-mer aux travaux de rénovation et de réhabilitation. Insertion d'un 4 au I de l'article 244 quater X du code général des impôts. Dispositions applicables aux travaux achevés à compter du 1er janvier 2016 sous certaines conditions. ♦ Création d'un crédit d'impôt permettant de soutenir la production de spectacles vivants musicaux et de variétés. Sont éligibles les dépenses de création, d'exploitation et de numérisation d'un spectacle vivant musical ou de variétés sous certaines conditions. Le taux du crédit d'impôt est fixé à 15% et à 30% pour les micro-entreprises et les PME. Dispositif placé sous RGEC. Dispositions qui s'appliquent à compter des exercices ouverts à compter du 1er janvier 2016. Création des articles 220 quindecies et 220 S du code général des impôts. Modification du s du 1 de l'article 223 O du même code. ♦ Renforcement du crédit d'impôt cinéma. Ouverture aux oeuvres à forte dimension culturelle tournées en langue étrangère pour des raisons scénaristiques. Rehaussement du taux de 20% à 30% pour les films en langue française dont le budget est supérieur à 7 M€ et pour les oeuvres cinématographiques d'animation et les fictions dites à forts effets visuels. Hausse du plafonnement de l’ensemble des crédits d’impôt pour une même ¿?uvre cinématographique de 4M€ à 30M€. Modification de l'article 220 sexies du code général des impôts. Dispositions applicables aux exercices ouverts à compter du 1er janvier 2016. | -350 -9 -30 0 0 0 -1 0 0 0 0 0 0 0 | -500 -160 -24 -1 -4 -1 -2 -3 -3 -120 -1 -1 -5 -2 -50 | -500 -145 -24 -1 -7 -3 -1 -3 -8 -340 -15 -2 -5 -6 -50 | -500 -145 -24 -1 -7 -3 -1 -3 -8 -340 -15 -2 -5 -6 -50 | -500 -145 -24 -1 -7 -3 -1 -3 -8 -340 -15 -2 -5 -6 -50 |
 | › Taxe nette sur la valeur ajoutée Mesures de la loi de finances rectificative pour 2015 |  |  |  |  |  |
-| › ♦ Impact de la hausse de la composante carbone en TICPE | 6 | 185 | 214 | 214 | 214 |
-| › ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hL sur l'essence et hausse de 1 €/hL sur le gazole en 2016. | 16 | 18 | 18 | 18 | 18 |
+| › Impact de la hausse de la composante carbone en TICPE | 6 | 185 | 214 | 214 | 214 |
+| › Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hL sur l'essence et hausse de 1 €/hL sur le gazole en 2016. | 16 | 18 | 18 | 18 | 18 |
 | › TICPE nette |  |  |  |  |  |
 | Mesures de la loi de finances rectificative pour 2015 |  |  |  |  |  |
-| › ♦ Hausse de la composante carbone en TICPE. Poursuite de la trajectoire de la valeur de la tonne carbone à 30,5 € en 2017. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2017. Modification du tableau B du I de l'article 265 du code des douanes. | 0 | 1 393 | 1 441 | 1 441 | 1 441 |
-| › ♦ Diminuer le tarif de TICPE appliqué au GPL de 17,77 €/100 kg en 2017à 16,5 €/100 kg. | 0 | -1 | -1 | -1 | -1 |
+| › Hausse de la composante carbone en TICPE. Poursuite de la trajectoire de la valeur de la tonne carbone à 30,5 € en 2017. Impact en TICPE. Dispositions applicables à compter du 1er janvier 2017. Modification du tableau B du I de l'article 265 du code des douanes. | 0 | 1 393 | 1 441 | 1 441 | 1 441 |
+| › Diminuer le tarif de TICPE appliqué au GPL de 17,77 €/100 kg en 2017à 16,5 €/100 kg. | 0 | -1 | -1 | -1 | -1 |
 | ›› Modification des 46ème, 52ème et 60ème lignes du tableau du B de l'article 265 du code des douanes. |  |  |  |  |  |
-| › ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2016. | 301 | 622 | 622 | 622 | 622 |
-| › ♦ Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2016. | -42 | -84 | -84 | -84 | -84 |
-| › ♦ Hausse de la composante carbone en TICPE. Poursuite de la trajectoire de la valeur de la tonne carbone à 30,5 € en 2017. Dispositions applicables à compter du 1er janvier 2017. Modification du tableau B du I de l'article 265 du code des douanes. | 0 | -138 | -138 | -138 | -138 |
+| › Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2016. | 301 | 622 | 622 | 622 | 622 |
+| › Modification des tarifs de TICPE appliqués à l'essence et au gazole. Baisse de 1 €/hl sur l'essence et hausse de 1 €/hl sur le gazole en 2016. | -42 | -84 | -84 | -84 | -84 |
+| › Hausse de la composante carbone en TICPE. Poursuite de la trajectoire de la valeur de la tonne carbone à 30,5 € en 2017. Dispositions applicables à compter du 1er janvier 2017. Modification du tableau B du I de l'article 265 du code des douanes. | 0 | -138 | -138 | -138 | -138 |
 | Autres impôts directs et taxes assimilées Mesures de la loi de finances rectificative pour 2015 ♦ Mise en conformité du dispositif de réduction d'ISF au titre des souscriptions au capital des PME avec les règles européennes d'encadrement des aides d'Etat en faveur du financement des risques. Placement sous RGEC du régime de l'investissement direct et via des holdings. Notification à la commission du régime de l'investissement intermédié via des FCPI et des FIP. Restriction du champ de la réduction d'impôt au titre de l'investissement direct ou via des FIP aux entreprises de moins de sept ans. Modifications de l'article 885-0 V bis du code général des impôts. Entrée en vigueur aux souscriptions au capital initial effectuées à compter du 1er janvier 2016 et aux souscriptions aux parts de fonds dont l'agrément a été délivré à compter du 1er janvier 2016. ♦ Fiscalité des énergies. Poursuite de la trajectoire de la valeur de la tonne carbone à 30,5 € en 2017. Modifications des tarifs de la TICGN et de la TICC. Dispositions applicables à compter du 1er janvier 2016. Modification des articles 266 quinquies B et 266 quinquies du code des douanes. ♦ Mise en place d'un mécanisme général des lissage des ressauts d'impostion consécutifs à la perte du bénéfice d'exonérations de fiscalité locale dont bénéficient les personnes âgées, veuves ou en situation de handicap sous condition de ressources. L'exonération est conservée pendant deux ans en TH, TF et CAP. A l'issue de cette période, la valeur locative servant de base à la TH et à la TF est réduite de deux tiers la troisième année puis d'un tiers la quatrième année - impact CAP. Le dégrévement de TH, TF et de CAP au titre de 2015 est pris en charge par l'Etat. Adaptation pérenne des seuils de ressources en deça desquels les foyers sont exonérés de TH, de TF et de CAP: les seuils sont majorés du montant associé à une demi-part pour les foyers déclarant une part et qui ont bénéficie de l'exonération prévue à l'article 28 de la LFR 2014-891 (foyers ayant perdu le bénéfice de la demi-part "vieux parents"). Dispositions applicables dès 2015. Modification des articles 1390, 1391, 1414 et 1417 du code général des Mesures de la loi de finances initiale pour 2016 ♦ Relèvement du taux de la taxe pour le financement du fonds de soutien aux collectivités territoriales. Taux fixé à 0,0642% de 2016 à 2025 puis à 0,0505% de 2026 à 2028. Affectation de 28 M€ à la CNAMTS de 2016 à 2025 Modification de l'article 235 ter ZE bis du code général des impôts. ♦ Mise en place d'un mécanisme général des lissage des ressauts d'impostion consécutifs à la perte du bénéfice d'exonérations de fiscalité locale dont bénéficient les personnes âgées, veuves ou en situation de handicap sous condition de ressources - impact TH. L'exonération est conservée pendant deux ans en TH, TF et CAP. A l'issue de cette période, la valeur locative servant de base à la TH et à la TF est réduite de deux tiers la troisième année puis d'un tiers la quatrième année. Le dégrévement de TH, TF et de CAP au titre de 2015 est pris en charge par l'Etat. Adaptation pérenne des seuils de ressources en deça desquels les foyers sont exonérés de TH, de TF et de AP: les seuils sont majorés du montant associé à une demi-part pour les foyers déclarant une part et qui ont bénéficie de l'exonération prévue à l'article 28 de la LFR 2014-891 (foyers ayant perdu le bénéfice de la demi-part "vieux parents"). Dispositions applicables dès 2015. Modification des articles 1390, 1391, 1414 et 1417 du code général des i ♦ Mise en place d'un mécanisme général des lissage des ressauts d'impostion consécutifs à la perte du bénéfice d'exonérations de fiscalité locale dont bénéficient les personnes âgées, veuves ou en situation de handicap sous condition de ressources - impact TF. L'exonération est conservée pendant deux ans en TH, TF et CAP. A l'issue de cette période, la valeur locative servant de base à la TH et à la TF est réduite de deux tiers la troisième année puis d'un tiers la quatrième année. Le dégrévement de TH, TF et de CAP au titre de 2015 est pris en charge par l'Etat. Adaptation pérenne des seuils de ressources en deça desquels les foyers sont exonérés de TH, de TF et de CAP: les seuils sont majorés du montant associé à une demi-part pour les foyers déclarant une part et qui ont bénéficie de l'exonération prévue à l'article 28 de la LFR 2014-891 (foyers ayant perdu le bénéfice de la demi-part "vieux parents"). Dispositions applicables dès 2015. Modification des articles 1390, 1391, 1414 et 1417 du CGI | 25 83 -110 50 -44 -86 | 50 328 30 52 182 10 | 65 407 30 54 182 10 | 65 407 30 56 182 10 | 65 407 30 58 182 10 |
 <!-- /tableau -->
 
@@ -5895,12 +5885,12 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2012-2013
 | + | 222 | 222 | 1 | 1 | 223 |  |
 | Total A | 3 020 | 3 020 | 41 | 41 | 3 061 | 3 061 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 32,76 | 27,47 | 7,14 | 6,38 | 32,42 | 27,19 |
-| › • en montant (en millions €) | 989 | 830 | 3 | 3 | 932 | 833 |
+| › en % | 32,76 | 27,47 | 7,14 | 6,38 | 32,42 | 27,19 |
+| › en montant (en millions €) | 989 | 830 | 3 | 3 | 932 | 833 |
 | Total B | 989 | 830 | 3 | 3 | 932 | 833 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 894 | 964 | 21 | 22 | 915 | 986 |
-| › • Dégrèvements et admissions en non-valeur |  |  |  |  |  | 575 |
+| › Paiements effectifs | 894 | 964 | 21 | 22 | 915 | 986 |
+| › Dégrèvements et admissions en non-valeur |  |  |  |  |  | 575 |
 | + | 365 | 568 | 6 | 7 | 371 |  |
 | Total C | 1 259 | 1 532 | 27 | 29 | 1 286 | 1 561 |
 | D. Restes à recouvrer (en millions €) | 1 761 | 1 488 | 14 | 12 | 1 775 | 1 500 |
@@ -5952,12 +5942,12 @@ Situation des restes à recouvrer sur les émissions de 2012 et 2013 au 31 déce
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 69,86 | 50,72 | 86,06 | 71,45 | 69,96 | 51,00 |
 | C. Cotes restant à solder | 30,14 | 49,28 | 13,94 | 28,55 | 30,04 | 49,00 |
-| • Réclamations suspensives | 28,82 | 50,85 | 28,57 | 19,35 | 28,82 | 50,61 |
-| • Productions aux redressements et liquidations judiciaires | 7,13 | 4,89 | 4,08 | 3,01 | 7,12 | 4,87 |
-| • Admissions en non-valeur | 2,09 | 1,62 | 0,00 | 0,00 | 2,08 | 1,61 |
-| • Dégrèvements en instance | 0,52 | 0,19 | 3,06 | 0,94 | 0,53 | 0,20 |
-| • Moratoires imposés | 2,37 | 0,88 | 0,00 | 0,00 | 2,36 | 0,87 |
-| • Poursuites et délais en cours | 59,06 | 41,57 | 64,29 | 76,70 | 59,08 | 41,84 |
+| Réclamations suspensives | 28,82 | 50,85 | 28,57 | 19,35 | 28,82 | 50,61 |
+| Productions aux redressements et liquidations judiciaires | 7,13 | 4,89 | 4,08 | 3,01 | 7,12 | 4,87 |
+| Admissions en non-valeur | 2,09 | 1,62 | 0,00 | 0,00 | 2,08 | 1,61 |
+| Dégrèvements en instance | 0,52 | 0,19 | 3,06 | 0,94 | 0,53 | 0,20 |
+| Moratoires imposés | 2,37 | 0,88 | 0,00 | 0,00 | 2,36 | 0,87 |
+| Poursuites et délais en cours | 59,06 | 41,57 | 64,29 | 76,70 | 59,08 | 41,84 |
 <!-- /tableau -->
 
 Le poids des restes à recouvrer dans les émissions est plus important en montant qu'en nombre. Pour l'impôt sur le revenu et les prélèvements sociaux, 49,3 % des cotes, en montant, restent à recouvrer, ce qui représente 30,1 % du nombre des émissions. Pour les autres impôts d’État, 28,6 % des cotes, en montant, restent à recouvrer, ce qui représente 13,9 % du nombre des émissions.
@@ -5973,16 +5963,16 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2014 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2015 | Autres impôts d’État › Situation au 31/12/2014 | Autres impôts d’État › Situation au 31/12/2015 | Total › Situation au 31/12/2014 | Total › Situation au 31/12/2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 1 617 | 1 617 | 9 | 9 | 1 626 | 1 626 |
-| › • Majorations et frais de poursuites | 86 | 130 | 0 | 0 | 86 | 130 |
+| › Émissions | 1 617 | 1 617 | 9 | 9 | 1 626 | 1 626 |
+| › Majorations et frais de poursuites | 86 | 130 | 0 | 0 | 86 | 130 |
 | Total A | 1 703 | 1 747 | 9 | 9 | 1 712 | 1 756 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 24,19 | 40,00 | 0,15 | 0,26 | 24,07 | 39,79 |
-| › • en montant (en millions €) | 412 | 699 | 0 | 0 | 412 | 699 |
+| › en % | 24,19 | 40,00 | 0,15 | 0,26 | 24,07 | 39,79 |
+| › en montant (en millions €) | 412 | 699 | 0 | 0 | 412 | 699 |
 | Total B | 412 | 699 | 0 | 0 | 412 | 699 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 270 | 442 | 3 | 5 | 273 | 447 |
-| › • Dégrèvements et admissions en non-valeur | 28 | 135 | 0 | 1 | 29 | 137 |
+| › Paiements effectifs (C1) | 270 | 442 | 3 | 5 | 273 | 447 |
+| › Dégrèvements et admissions en non-valeur | 28 | 135 | 0 | 1 | 29 | 137 |
 | › dont dégrèvements (C2) | 24 | 88 | 0 | 1 | 24 | 89 |
 | Total C | 298 | 577 | 3 | 6 | 301 | 583 |
 | D. Taux de recouvrement brut (C/A) [%] | 17,51 | 33,03 | 32,40 | 69,88 | 17,59 | 33,22 |
@@ -6007,16 +5997,16 @@ Les suspensions légales de poursuites représentent 39,8 % du montant total des
 |  | Situation au 31/12/2015 › Impôt sur le revenu et prélèvements sociaux | Situation au 31/12/2015 › Autres impôts d'État | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › • Émissions | 1 348 | 102 | 1 450 |  |
-| › • Majorations et frais de poursuites | 74 | 0 | 74 |  |
+| › Émissions | 1 348 | 102 | 1 450 |  |
+| › Majorations et frais de poursuites | 74 | 0 | 74 |  |
 | Total A | 1 422 | 102 | 1 524 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 16,79 | 0,79 |  | 15,71 |
-| › • en montant (en millions €) | 239 | 1 | 240 |  |
+| › en % | 16,79 | 0,79 |  | 15,71 |
+| › en montant (en millions €) | 239 | 1 | 240 |  |
 | Total B | 239 | 1 | 240 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 263 | 7 | 270 | 69,80 |
-| › • Dégrèvements et admissions en non-valeur | 29 | 88 | 117 | 30,2 |
+| › Paiements effectifs (C1) | 263 | 7 | 270 | 69,80 |
+| › Dégrèvements et admissions en non-valeur | 29 | 88 | 117 | 30,2 |
 | › dont dégrèvements (C2) | 26 | 88 | 114 |  |
 | Total C | 292 | 95 | 387 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%] | 20,51 | 92,18 |  | 25,33 |

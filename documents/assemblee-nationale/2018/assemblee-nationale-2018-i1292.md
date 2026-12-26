@@ -45,8 +45,6 @@ PAR Mme Aurore BERGÉ,
 
 Rapporteure
 
-——
-
 <!-- p. 2 -->
 
 Composition de la mission d’information :
@@ -1227,9 +1225,7 @@ De la même façon, le groupe TF1 a conclu un accord le 24 mai 2016 permettant u
 
 Toutefois, il est apparu au cours des auditions conduites par la mission d’information que l’équilibre récemment trouvé ne correspondait plus, pour certains, aux réalités économiques du marché. Plusieurs variables apparaissent aujourd’hui contestées par les éditeurs :
 
-- le niveau financier de l’obligation, soit la part du chiffre d’affaires net de l’année précédente devant être investie dans les œuvres : certains éditeurs ont ainsi proposé de donner un caractère progressif à cette obligation, afin de ne pas pénaliser les plus petits d’entre eux ; d’autres éditeurs se sont clairement prononcés en faveur de l’abandon pur et simple du système actuel de quota, estimant qu’ils avaient rempli leur rôle en ce qui concerne le tissu de la production indépendante, relativement fort, et de diversité, mais qu’ils constituaient désormais un frein pour les chaînes engagées dans une compétition internationale, la seule solution résidant dans la constitution de groupes intégrés
-
-(1) Aussi dite « part de souplesse », elle est comptabilisée en production non indépendante. (2) 4 ans au lieu de 3 ans pour les investissements réalisés au titre de la part indépendante.
+- le niveau financier de l’obligation, soit la part du chiffre d’affaires net de l’année précédente devant être investie dans les œuvres : certains éditeurs ont ainsi proposé de donner un caractère progressif à cette obligation, afin de ne pas pénaliser les plus petits d’entre eux ; d’autres éditeurs se sont clairement prononcés en faveur de l’abandon pur et simple du système actuel de quota, estimant qu’ils avaient rempli leur rôle en ce qui concerne le tissu de la production indépendante, relativement fort, et de diversité, mais qu’ils constituaient désormais un frein pour les chaînes engagées dans une compétition internationale, la seule solution résidant dans la constitution de groupes intégrés (1) Aussi dite « part de souplesse », elle est comptabilisée en production non indépendante. (2) 4 ans au lieu de 3 ans pour les investissements réalisés au titre de la part indépendante.
 
 <!-- p. 79 -->
 <!-- entete-page: — 79 — -->
@@ -1333,9 +1329,7 @@ Ces accords peuvent être rendus obligatoires par un arrêté du ministère en c
 
 - 4 mois après la sortie de l’œuvre en salle, l’exploitation sous forme de vidéogrammes physiques et par les services de vidéos à la demande à l’acte, en vente ou en location, s’ouvre, mais seulement jusqu’à la fenêtre suivante pour les services à la demande à l’acte ;
 
-- à 10 mois, les chaînes de cinéma payantes ayant signé un accord avec les organisations du cinéma, comme Canal+, peuvent diffuser pour la première fois l’œuvre ; dans le cas contraire, elle devra attendre 12 mois pour le faire ; pour
-
-(1) L’article D. 231-2 du code du cinéma et l’image animée dispose que cette dérogation n’est possible « que si l’œuvre cinématographique a réalisé, au cours de sa quatrième semaine d’exploitation en salles de spectacles cinématographiques, un nombre d’entrées inférieur à deux cents ».
+- à 10 mois, les chaînes de cinéma payantes ayant signé un accord avec les organisations du cinéma, comme Canal+, peuvent diffuser pour la première fois l’œuvre ; dans le cas contraire, elle devra attendre 12 mois pour le faire ; pour (1) L’article D. 231-2 du code du cinéma et l’image animée dispose que cette dérogation n’est possible « que si l’œuvre cinématographique a réalisé, au cours de sa quatrième semaine d’exploitation en salles de spectacles cinématographiques, un nombre d’entrées inférieur à deux cents ».
 
 <!-- p. 85 -->
 <!-- entete-page: — 85 — -->
@@ -1961,9 +1955,9 @@ matière de parité, notamment en ce qui concerne les réalisateurs auxquels le 
 
 - Mme Joëlle Toledano, professeur des universités en économie à Centrale Supélec et directrice du master « industries de réseau et économie numérique »
 
-#  Médiatrice du cinéma – Mme Laurence Franceschini
+# Médiatrice du cinéma – Mme Laurence Franceschini
 
-#  TV5 Monde – M. Yves Bigot, directeur général, M. Thomas Derobe,
+# TV5 Monde – M. Yves Bigot, directeur général, M. Thomas Derobe,
 
 secrétaire général, et Mme Hélène Zemmour, directrice du numérique
 
@@ -1981,11 +1975,11 @@ M. Julien Rosanvallon, directeur des départements télévision et internet
 
  Institut national de l’audiovisuel (INA) – M. Laurent Vallet, président-directeur général, M. Jean-Marc Boero, secrétaire général, et Mme Agnès Chauveau, directrice déléguée à la diffusion et à l’innovation
 
-#  UniFrance – M. Serge Toubiana, président, Mme Isabelle Giordano,
+# UniFrance – M. Serge Toubiana, président, Mme Isabelle Giordano,
 
 directrice générale, et M. Frédéric Bereyziat, directeur général adjoint
 
-#  Autorité de régulation des communications électroniques et des postes
+# Autorité de régulation des communications électroniques et des postes
 
 (ARCEP) – M. Sébastien Soriano, président,
 
@@ -1994,11 +1988,11 @@ directrice générale, et M. Frédéric Bereyziat, directeur général adjoint
 
 Mme Clémentine Beaumont, directrice communication et partenariats, et M. Jean Cattan, conseiller du président
 
-#  Bureau export de la musique française – M. Romain Laleix, secrétaire
+# Bureau export de la musique française – M. Romain Laleix, secrétaire
 
 général, et M. Marc Thonon, directeur général
 
-#  Conseil supérieur de l’audiovisuel (CSA) – M. Nicolas Curien,
+# Conseil supérieur de l’audiovisuel (CSA) – M. Nicolas Curien,
 
 président-suppléant, M. Guillaume Blanchot, directeur général, Mme Anissa Zeghlache, directrice de cabinet, et Mme Virginie Sainte Rose, directrice de la communication du président
 
@@ -2008,25 +2002,25 @@ président-suppléant, M. Guillaume Blanchot, directeur général, Mme Anissa Ze
 
 - M. Marc Tessier, ancien président de France Télévisions
 
-#  Autorité de la concurrence – M. Mathias Pigeat, chef du service de la
+# Autorité de la concurrence – M. Mathias Pigeat, chef du service de la
 
 présidente, M. Étienne Chantrel, chef du service des concentrations, et Mme Juliette Thery-Schultz, rapporteur général adjoint
 
-#  Haute autorité pour la diffusion des œuvres et la protection des droits
+# Haute autorité pour la diffusion des œuvres et la protection des droits
 
 sur internet (HADOPI) – M. Denis Rapone, président, Mme Pauline Blassel, secrétaire générale déléguée, Mme Anna Butlen-Vaysse, directrice des affaires juridiques, M. Raphaël Berger, directeur des études et de l’offre légale, et M. Nicolas Faucouit, responsable des relations institutionnelles
 
  M. François Hurard, inspecteur général des affaires culturelles
 
-#  Groupe Canal+ (*) – M. Jean-Christophe Thiery, président, M. Maxime
+# Groupe Canal+ (*) – M. Jean-Christophe Thiery, président, M. Maxime
 
 Saada, directeur général, et M. Christophe Witchitz, directeur des affaires publiques
 
-#  Association des chaînes du câble et du satellite (ACCeS) – M. Richard
+# Association des chaînes du câble et du satellite (ACCeS) – M. Richard
 
 Lenormand, président, Mme Muriel Guidoni-Deregnaucourt, déléguée générale, et Mme Vicky Adalbert, directrice juridique, vice-présidente, Head of Legal d’Eurosport
 
-#  Fédération française des Télécoms (FFT) (*) – M. Michel Combot,
+# Fédération française des Télécoms (FFT) (*) – M. Michel Combot,
 
 directeur général, M. Anthony Colombani, directeur des affaires publiques, M. Pierre Petillault, direction des affaires publiques d’Orange, M. Olivier Riffard, directeur des affaires publiques de la FFT, et M. Thomas Puijalon, responsable des affaires publiques de SFR
 
@@ -2037,7 +2031,7 @@ directeur général, M. Anthony Colombani, directeur des affaires publiques, M. 
 
  TF1 (*) – M. Jean-Michel Counillon, secrétaire général, M. Ara Aprikian, directeur général adjoint contenus, M. Régis Ravanas, directeur général adjoint publicité, et Mme Nathalie Lasnon, directrice des affaires réglementaires et concurrence
 
-#  Direction générale des médias et des industries culturelles (DGMIC) du
+# Direction générale des médias et des industries culturelles (DGMIC) du
 
 Ministère de la culture – M. Martin Ajdari, directeur général des médias et des industries culturelles, et M. Jean-Baptiste Gourdin, adjoint au directeur général
 
@@ -2049,7 +2043,7 @@ Ministère de la culture – M. Martin Ajdari, directeur général des médias e
 
 - Société des auteurs de jeux (SAJE) – M. Jean-Michel Salomon, président
 
-#  ANGOA - PROCIREP – M. Alain Sussfeld, président, et M. Idzard Van
+# ANGOA - PROCIREP – M. Alain Sussfeld, président, et M. Idzard Van
 
 Der Puyl, délégué général
 
@@ -2057,11 +2051,11 @@ Der Puyl, délégué général
 
 Lucaussy, secrétaire général, et M. Franck Langrand, directeur de la division audiovisuelle
 
-#  France Médias Monde (FMM) – Mme Marie-Christine Saragosse,
+# France Médias Monde (FMM) – Mme Marie-Christine Saragosse,
 
 présidente-directrice générale, M. Victor Rocaries, directeur général chargé du pôle ressources, M. Vincent Fleury, directeur des environnements numériques, et M. Thomas Legrand-Hedel, directeur de la communication et des relations institutionnelles
 
-#  Groupe Nextradio TV – M. Alain Weill, président, M. Arthur Dreyfuss,
+# Groupe Nextradio TV – M. Alain Weill, président, M. Arthur Dreyfuss,
 
 secrétaire général de SFR, et M. Jean-Christophe Adler, conseil de SFR et de Nextradio TV
 
@@ -2069,7 +2063,7 @@ secrétaire général de SFR, et M. Jean-Christophe Adler, conseil de SFR et de 
 
 Mme Ombeline Bartin, responsable des relations institutionnelles
 
-#  Syndicat de l’édition vidéo numérique (SEVN) – M. Dominique
+# Syndicat de l’édition vidéo numérique (SEVN) – M. Dominique
 
 Masseran, président, Mme Pauline Grimaldi, vice-présidente, M. Yves Elalouf, vice-président, M. Pierre Olivier, vice-président, et M. Jérôme Soulet, trésorier
 
@@ -2080,7 +2074,7 @@ Masseran, président, Mme Pauline Grimaldi, vice-présidente, M. Yves Elalouf, v
 
 Orange, M. Pierre Petillault, directeur adjoint des affaires publiques, et M. David Kessler, directeur Orange Content et Orange Studio
 
-#  Groupe Lagardère Active – M. Denis Olivennes, président, et
+# Groupe Lagardère Active – M. Denis Olivennes, président, et
 
 M. Stéphane Berthelot, directeur de la communication
 
@@ -2092,7 +2086,7 @@ générale, et Mme Aurélie Brevan-Masset, directrice des relations institutionn
 
 Mme Maïa Wirgin, secrétaire générale, M. Oliver Zegna-Rata, directeur des affaires institutionnelles et des affaires internationales, et M. François-Stéphane Hamon, responsable des relations parlementaires et européennes
 
-#  Autorité de régulation professionnelle de la publicité (ARPP) (*) –
+# Autorité de régulation professionnelle de la publicité (ARPP) (*) –
 
 M. François d’Aubert, président, M. Stéphane Martin, directeur général, et Mme Magali Jalade, directrice des affaires publiques et institutionnelles
 
@@ -2100,15 +2094,15 @@ M. François d’Aubert, président, M. Stéphane Martin, directeur général, e
 
 Mme Karine Blouët, secrétaire générale, et Madame Marie Grau-Chevallereau, directrice des études réglementaires
 
-#  Association de l’Industrie audiovisuelle indépendante (2AI) – M. Pascal
+# Association de l’Industrie audiovisuelle indépendante (2AI) – M. Pascal
 
 Breton, président de Federation Enternaiment, M. Christophe Thoral, président de Lagardère Studios, Mme Valérie Vleeschhouwer, directrice générale d’AB International Distribution, M. Emmanuel Chain, président d’Elephant et Cie, et Mme Emmanuelle Bouilhaguet, directrice générale de Lagardère Distribution
 
-#  Syndicat des producteurs créateurs de programmes audiovisuels
+# Syndicat des producteurs créateurs de programmes audiovisuels
 
 (SPECT) (*) – M. Nicolas Coppermann, président, et M. Vincent Gisbert, délégué général
 
-#  Syndicat des radios indépendantes (SIRTI) (*) – M. Alain Liberty,
+# Syndicat des radios indépendantes (SIRTI) (*) – M. Alain Liberty,
 
 président, M. Jean-Éric Valli, président des Indés Radios, M. Kevin Moignoux, secrétaire général, et Mme Charlotte Gabarrot, responsable des affaires juridiques et des relations institutionnelles
 
@@ -2121,15 +2115,15 @@ président, M. Jean-Éric Valli, président des Indés Radios, M. Kevin Moignoux
 <!-- p. 121 -->
 <!-- entete-page: — 121 –– -->
 
-#  Syndicat national des radios libres (SNRL) – M. Emmanuel Boutterin,
+# Syndicat national des radios libres (SNRL) – M. Emmanuel Boutterin,
 
 président, et M. Pierre Boucard, délégué national aux nouvelles technologies
 
-#  Fédération des industries du cinéma, de l’audiovisuel et du multimédia
+# Fédération des industries du cinéma, de l’audiovisuel et du multimédia
 
 (FICAM) (*) – M. Didier Diaz, président, M. Didier Huck, vice-président délégué aux affaires européennes, M. Jacques Bled, vice-président animation, M. Christophe Lacroix, vice-président Stock Télévision, et M. Jean-Yves Mirski, délégué général
 
-#  Union syndicale de la production audiovisuelle (USPA) – M. Thomas
+# Union syndicale de la production audiovisuelle (USPA) – M. Thomas
 
 Anargyros, président, M. Stéphane Le Bars, délégué général, Mme Iris Bucher, vice-présidente en charge de la fiction, M. Stéphane Millière, vice-président en charge du documentaire, et M. Matthieu Viala, membre du conseil syndical
 
@@ -2139,7 +2133,7 @@ Anargyros, président, M. Stéphane Le Bars, délégué général, Mme Iris Buch
 
 - Public Sénat – M. Emmanuel Kessler, président, et Mme Muriel Signouret, secrétaire générale
 
-#  Union des producteurs phonographiques français indépendants (UPFI) – M. Jérôme Roger, directeur général
+# Union des producteurs phonographiques français indépendants (UPFI) – M. Jérôme Roger, directeur général
 
  Google (*) – M. Benoît Tabaka, directeur des politiques publiques de
 
@@ -2147,7 +2141,7 @@ Google France, et M. Thibault Guiroy, responsable des relations institutionnelle
 
  Société des auteurs, compositeurs et éditeurs de musiques (SACEM) (*) – M. David El Sayegh, secrétaire général, M. Blaise Mistler, directeur des relations institutionnelles, et Mme Juliette Poiret, chargée de mission à la direction des relations extérieures
 
-#  Société de Perception et de distribution des droits des artistes-
+# Société de Perception et de distribution des droits des artistes-
 
 interprètes (Spedidam) (*) – M. François Nowak, président, M. Xavier Blanc, directeur des affaires juridiques et internationales
 
@@ -2160,15 +2154,15 @@ interprètes (Spedidam) (*) – M. François Nowak, président, M. Xavier Blanc,
 <!-- p. 122 -->
 <!-- entete-page: — 122 –– -->
 
-#  Syndicat des producteurs de films d’Animation (SPFA) – M. Marc
+# Syndicat des producteurs de films d’Animation (SPFA) – M. Marc
 
 du Pontavice et M. Philippe Alessandri, coprésidents, M. Stéphane Le Bars, délégué général, Mme Corinne Kouper, membre du conseil d’administration, et M. Samuel Kaminka, président du collège TV et supports digitaux
 
  Syndicat des producteurs indépendants (SPI) – Mme Marie Masmonteil, vice-présidente Cinéma, et M. Cyril Smet, délégué Cinéma
 
-#  Association des producteurs indépendants (API) (*) – M. Marc Lacan, trésorier, et Mme Hortense de Labriffe, déléguée générale
+# Association des producteurs indépendants (API) (*) – M. Marc Lacan, trésorier, et Mme Hortense de Labriffe, déléguée générale
 
-#  Société civile des auteurs, réalisateurs et producteurs (ARP) – M. Radu
+# Société civile des auteurs, réalisateurs et producteurs (ARP) – M. Radu
 
 Mihaileanu, président, M. Mathieu Debusschère, délégué général, et Mme Lucie Girre, déléguée générale adjointe
 
@@ -2176,11 +2170,11 @@ Mihaileanu, président, M. Mathieu Debusschère, délégué général, et Mme Lu
 
 (Union européenne), Mme Janneke Sloetjes, directrice des affaires politiques (Europe), et M. Damien Couvreur, manager, International Originals
 
-#  Ligue de football professionnel (*) – M. Julien Taieb, responsable des
+# Ligue de football professionnel (*) – M. Julien Taieb, responsable des
 
 affaires publiques et juridiques
 
-#  Fédération nationale des distributeurs de films (FNDF) (*) – M. Victor
+# Fédération nationale des distributeurs de films (FNDF) (*) – M. Victor
 
 Hadida, président, M. Olivier Snanoudj, président adjoint, Mme Julie Lorimy, déléguée générale, et M. Jérôme Hillal, administrateur
 
@@ -2190,22 +2184,22 @@ Hadida, président, M. Olivier Snanoudj, président adjoint, Mme Julie Lorimy, d
 
 - Syndicat national des auteurs et compositeurs (SNAC) – M. Pierre-André Athané, président, et M. Emmanuel de Rengervé, délégué général
 
-#  Union des producteurs de cinéma (UPC) (*) – M. Frédéric Brillion,
+# Union des producteurs de cinéma (UPC) (*) – M. Frédéric Brillion,
 
 président, Mme Isabelle Madelaine, vice-présidente, M. Frédéric Goldsmith, délégué général, et Mmes Laetitia Galitzine et Mme Valérie Schermann, membres du conseil de direction
 
-#  Union des télévisions locales de service public (TLSP) – M. Dominique
+# Union des télévisions locales de service public (TLSP) – M. Dominique
 
 Renauld, président, M. Fabrice Schlosser, président du syndicat des télévisions locales de France et directeur de Canal 32, et Mme Caroline Richard, cabinet Domaines Publics
 
 <!-- p. 123 -->
 <!-- entete-page: — 123 –– -->
 
-#  Administration des droits des artistes et musiciens interprète (Adami) –
+# Administration des droits des artistes et musiciens interprète (Adami) –
 
 M. Bruno Boutleux, directeur général-gérant, et M. Benjamin Sauzay, directeur de la stratégie et des relations extérieures
 
-#  Syndicat des réalisateurs de films (SRF) – Mme Julie Lethiphu,
+# Syndicat des réalisateurs de films (SRF) – Mme Julie Lethiphu,
 
 déléguée générale, Mme Céline Sciamma, Mme Catherine Corsini, et M. Bertrand Bonello, cinéastes membres du conseil d’administration
 
@@ -2213,7 +2207,7 @@ déléguée générale, Mme Céline Sciamma, Mme Catherine Corsini, et M. Bertra
 
 # M. Édouard Braud
 
-#  Syndicat des cinémas d’art, de répertoire et d’essai (SCARE) –
+# Syndicat des cinémas d’art, de répertoire et d’essai (SCARE) –
 
 M. Sylvain Clochard, vice-président du Scare et gérant du Concorde de Nantes, et Mme Béatrice Boursier, déléguée générale
 
@@ -2231,17 +2225,17 @@ publiques
 
 - Udecam – Mme Magali Florens, vice-présidente et présidente de Mindshare, et Mme Françoise Chambre, déléguée générale
 
-#  Dailymotion (*) – M. Maxime Saada, président, et Mme Laetitia Menase,
+# Dailymotion (*) – M. Maxime Saada, président, et Mme Laetitia Menase,
 
 secrétaire générale
 
-#  Association de lutte contre la piraterie audiovisuelle (ALPA) – M. Nicolas Seydoux, président, et M. Frédéric Delacroix, délégué général
+# Association de lutte contre la piraterie audiovisuelle (ALPA) – M. Nicolas Seydoux, président, et M. Frédéric Delacroix, délégué général
 
-#  Centre national du cinéma et de l’image animée (CNC) –
+# Centre national du cinéma et de l’image animée (CNC) –
 
 Mme Frédérique Bredin, présidente, M. Christophe Tardieu, directeur général délégué, M. Vincent Leclercq, directeur de l’audiovisuel et de la création numérique, M. Benoît Danard, directeur des études, des statistiques et de la prospective, M. Maxime Boutron, direction financière et juridique, et M. Xavier Lardoux, directeur cinéma
 
-#  Association pour la protection des programmes sportifs (APPS) –
+# Association pour la protection des programmes sportifs (APPS) –
 
 Mme Caroline Guenneteau, directrice juridique de beIN Sports,
 
@@ -2250,19 +2244,19 @@ Mme Caroline Guenneteau, directrice juridique de beIN Sports,
 
 Mme Muriel Guidoni-Deregnaucourt, déléguée générale de l’Association des chaînes conventionnées éditrices de services (ACCeS), M. François Lhospitalier, directeur juridique & conformité de la Fédération Française de Tennis (FFT), et M. Didier Quillot, directeur général exécutif de la Ligue de Football Professionnel (LFP)
 
-#  Union nationale des syndicats autonomes (UNSA) Spectacle et
+# Union nationale des syndicats autonomes (UNSA) Spectacle et
 
 communication et Syndicat indépendant des artistes-interprètes (SIA-UNSA) – M. Philippe Ballet, délégué syndical central à Radio France et secrétaire général, M. Alain Clair, secrétaire général, M. Jean-Pierre Lannaud, responsable de la planification à la Fabrication de France Télévision Outre-Mer et M. Freddy Bertin
 
-#  Confédération générale du travail (CGT) Spectacle – M. Christophe
+# Confédération générale du travail (CGT) Spectacle – M. Christophe
 
 Porro, secrétaire général adjoint SNRT Audiovisuel, M. Jimmy Shuman, délégué SFA-CGT, M. William Maunier, secrétaire général SNRT Audiovisuel, et M. Laurent Blois, délégué général SPIAC-CGT
 
-#  Alliance française des industries du numérique (AFNUM) (*) –
+# Alliance française des industries du numérique (AFNUM) (*) –
 
 Mme Maxence Demerlé, déléguée générale, M. Pascal Chevalier, directeur technique, et M. Denis Bajas, responsable marketing de Sony
 
-#  Syndicat national des journalistes de France Télévisions – Mme Muriel
+# Syndicat national des journalistes de France Télévisions – Mme Muriel
 
 Demguilhem et M. Didier Givodan, délégués syndicaux centraux
 
@@ -2285,7 +2279,7 @@ Demguilhem et M. Didier Givodan, délégués syndicaux centraux
 <!-- p. 125 -->
 <!-- entete-page: — 125 –– -->
 
-#  Syndicat national des artistes et des professionnels de l’animation, du sport et de la culture (SNAPAC-CFDT) – M. Jean Garcia, secrétaire général, et M. Alain Bergé, négociateur
+# Syndicat national des artistes et des professionnels de l’animation, du sport et de la culture (SNAPAC-CFDT) – M. Jean Garcia, secrétaire général, et M. Alain Bergé, négociateur
 
  Table ronde réunissant :
 

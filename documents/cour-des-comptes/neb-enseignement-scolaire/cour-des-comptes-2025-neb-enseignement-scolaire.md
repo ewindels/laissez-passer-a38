@@ -113,14 +113,10 @@ Les 1 094 858 ETPT de la mission inscrits en loi de finance initiale (LFI) repr�
 
 La maquette budgétaire de la mission a connu une nette amélioration en 2025 : suivant la recommandation réitérée de la Cour, l’inscription budgétaire des crédits consacrés à la formation des enseignants a été ajustée. Cet effort louable doit être poursuivi, notamment en direction du programme 141, dont la budgétisation par action n’est pas cohérente avec la réalité de la dépense. L’architecture budgétaire de la mission reste encore perfectible : les psychologues de l’éducation nationale devraient relever de la médecine scolaire et non des programmes d’enseignement ; un effort de clarification est nécessaire quant à la présentation du programme Soutien de la politique de l’éducation nationale, qui assume des crédits et emplois concourant à d’autres politiques publiques que celle de l’enseignement scolaire (d’enseignement supérieur, de recherche, des sports ou de la jeunesse et vie associative) ; il conviendrait de mettre fin au mouvement de fongibilité asymétrique réalisé par le MAASA, récurrent et prévisible, d’une vingtaine de millions d’euros chaque année.
 
-⁂
-
 L’exercice 2025 a été marqué par la mise en place d’un régime de services votés, suite à l’absence d’une loi de finances initiale au 1er janvier 2025. La courte durée de cette période, conjuguée à la rigidité des dépenses de la mission, a conduit à des aménagements et des reports de certaines dépenses plus qu’à des économies structurelles. Néanmoins, ce régime a occasionné une surcharge administrative certaine.
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-
-⁂
 
 La dépense constatée en 2025 s’élève à 87,69 Md€ en AE et 87,75 Md€ en CP, soit une hausse de 1,35 Md€ en CP par rapport à 2024. Pour la première fois en dix ans, cette augmentation est essentiellement portée par le CAS Pensions (+ 1,39 Md€). L’accroissement marginal de la masse salariale « active » (+ 226 M€, à périmètre constant, soit 0,3 %) signe la fin des mesures de revalorisation des enseignants qui ont marqué ces derniers exercices. L’année 2025 a vu un effort d’économies en gestion, portant notamment sur des éléments salariaux (Pacte enseignant, heures supplémentaires, etc.). Cet effort a aussi porté sur divers éléments non salariaux, les dépenses hors titre 2 affichant une baisse de 271 M€ (- 4,6 %) à périmètre constant.
 
@@ -146,13 +142,9 @@ en charge pour 55 M€ de la reconstruction des établissements mahorais du seco
 
 Faute d’une méthodologie adaptée aux dépenses de masse salariale, l’impact environnemental de la mission est présenté comme neutre (seuls 0,1 % des crédits sont considérés comme ayant un impact favorable). Si les dépenses ayant le plus fort impact environnemental (transport scolaire, construction et rénovation du bâti) sont du ressort des collectivités territoriales, il n’en demeure pas moins un impératif de pilotage interministériel et de concertation à l’échelle locale, afin d’assurer une meilleure efficience de ces dépenses.
 
-⁂
-
 Le dispositif de performance de la mission s’est amélioré en 2025 : comme recommandé par la Cour, la maîtrise du socle commun par les élèves est enfin mesurée par les résultats des évaluations nationales exhaustives, et non plus des enquêtes triennales sur échantillon. Néanmoins, et à rebours de l’esprit de la LOLF, de nombreux indicateurs relèvent toujours d’une logique de moyens et non de résultats, et ce dispositif de performance n’est que faiblement mobilisé pour le pilotage de la mission.
 
 Le ministère consacre des efforts importants, par différents dispositifs déployés en 2025, à la réussite de tous les élèves. À cet égard, et si le niveau des élèves français reste largement sous la moyenne européenne, il augmente très légèrement cette année. En parallèle, cet exercice a été marqué par deux évènements importants : la mise en place d’un plan d’action pour réagir aux révélations d’abus et de violence au sein d’établissements privés sous contrat et l’adoption d’une loi d’orientation portant des ambitions fortes pour l’enseignement technique agricole.
-
-⁂
 
 Pour apprécier la dépense totale consacrée à la politique publique d’enseignement scolaire, il convient enfin d’analyser l’impact et la gouvernance des crédits extrabudgétaires (dépenses fiscales, fonds de concours et fonds sans personnalité juridique), et de l’action des opérateurs du ministère, dont les moyens accusent une baisse importante.
 
@@ -203,13 +195,9 @@ Source : Chorus
 
 La mission interministérielle Enseignement scolaire (MIES) est composée de six programmes, dont cinq relèvent du ministère de l’éducation nationale (MEN) et un du ministère de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire (MAASA). Ils peuvent être regroupés de la manière suivante.
 
-- Quatre programmes d’enseignement qui, avec 77,6 Md€ de crédits (CP) en loi de finances
+- Quatre programmes d’enseignement qui, avec 77,6 Md€ de crédits (CP) en loi de finances initiale (LFI), mobilisent 87,5 % des moyens alloués à la mission. Le programme 140 – Enseignement scolaire public du premier degré et le programme 141 – Enseignement scolaire public du second degré sont consacrés à l’enseignement public. Le programme 139 regroupe les crédits de l’enseignement privé du premier et du second degrés. Le programme 143 est consacré à l’enseignement technique agricole, public et privé.
 
-initiale (LFI), mobilisent 87,5 % des moyens alloués à la mission. Le programme 140 – Enseignement scolaire public du premier degré et le programme 141 – Enseignement scolaire public du second degré sont consacrés à l’enseignement public. Le programme 139 regroupe les crédits de l’enseignement privé du premier et du second degrés. Le programme 143 est consacré à l’enseignement technique agricole, public et privé.
-
-- Deux programmes à vocation transverse sont dotés de 11,1 Md€ de crédits (CP) : le
-
-programme 230 – Vie de l’élève qui vise à améliorer les conditions de scolarité des élèves et le programme 214 – Soutien de la politique de l’éducation nationale qui regroupe les fonctions support et l’appui métier.
+- Deux programmes à vocation transverse sont dotés de 11,1 Md€ de crédits (CP) : le programme 230 – Vie de l’élève qui vise à améliorer les conditions de scolarité des élèves et le programme 214 – Soutien de la politique de l’éducation nationale qui regroupe les fonctions support et l’appui métier.
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
@@ -333,13 +321,9 @@ Le détail de la LFI figure en Annexe n° 3 : Source : loi de finances initiale
 
 Lors de la construction du projet de loi de finances 2025, les principales hypothèses d’évolution de la dépense prises en compte pour le titre 2 sont les suivantes :
 
-- l’extension en année pleine du schéma d’emplois de la rentrée scolaire 2024 et l’impact du
+- l’extension en année pleine du schéma d’emplois de la rentrée scolaire 2024 et l’impact du schéma d’emplois au titre de la rentrée scolaire 2025 dont la création de 2 000 ETP d’AESH ;
 
-schéma d’emplois au titre de la rentrée scolaire 2025 dont la création de 2 000 ETP d’AESH ;
-
-- l’extension en année pleine des mesures adoptées en LFI 2024 : montée en charge du Pacte
-
-enseignant initialement prévue pour un total de + 65,6 M€ hors CAS Pensions, mesures de revalorisation de la carrière des enseignants (hausse du taux de promotion à la hors classe et à la classe exceptionnelle) ;
+- l’extension en année pleine des mesures adoptées en LFI 2024 : montée en charge du Pacte enseignant initialement prévue pour un total de + 65,6 M€ hors CAS Pensions, mesures de revalorisation de la carrière des enseignants (hausse du taux de promotion à la hors classe et à la classe exceptionnelle) ;
 
 - les mesures en faveur des autres personnels du ministère (repyramidage de la grille indiciaire des personnels infirmiers et des personnels de direction ; mesures catégorielles au profit des personnels de la filière administrative, des médecins scolaires et des inspecteurs de l’éducation nationale) ;
 
@@ -1367,19 +1351,13 @@ Parmi les deux programmes portant les crédits du PIA 4 au sein de la mission In
 
 Les dispositifs concernés par des appels à projets du PIA 4 auxquels les services déconcentrés du MEN participent sont :
 
-- l’appel à manifestation d’intérêt relatif à l’« innovation dans la forme scolaire », géré par
-
-la Caisse des dépôts et consignations et doté d’une enveloppe de 250 M€ sur 5 ans, dont 150 M€ ont été transférés en 2022 aux programmes 139, 140 et 141 pour la création d’un fonds d’innovation pédagogique ;
+- l’appel à manifestation d’intérêt relatif à l’« innovation dans la forme scolaire », géré par la Caisse des dépôts et consignations et doté d’une enveloppe de 250 M€ sur 5 ans, dont 150 M€ ont été transférés en 2022 aux programmes 139, 140 et 141 pour la création d’un fonds d’innovation pédagogique ;
 
 - l’appel à manifestation d’intérêt « compétences et métiers d’avenir » ;
 
-- le programme et équipement prioritaire de recherche « Enseignement et numérique », doté
+- le programme et équipement prioritaire de recherche « Enseignement et numérique », doté de 77 M€ sur 10 ans pour constituer un entrepôt de données (Education Data Hub) ;
 
-de 77 M€ sur 10 ans pour constituer un entrepôt de données (Education Data Hub) ;
-
-- les « Territoires numériques éducatifs » (TNE), dotés de 172 M€ au titre du PIA 4 en
-
-complément des crédits issus du PIA 3 (27,3 M€). L’ambition des TNE consiste à actionner l’ensemble des leviers de l’éducation au et par le numérique, avec la mise à disposition d’équipements, d’un accompagnement, de formations adaptées et de ressources pédagogiques. Ce sont les académies, les collectivités territoriales et les opérateurs (Réseau Canopé, GIP la Trousse à projets, GIP PIX) qui bénéficient des crédits octroyés par la Banque des Territoires.
+- les « Territoires numériques éducatifs » (TNE), dotés de 172 M€ au titre du PIA 4 en complément des crédits issus du PIA 3 (27,3 M€). L’ambition des TNE consiste à actionner l’ensemble des leviers de l’éducation au et par le numérique, avec la mise à disposition d’équipements, d’un accompagnement, de formations adaptées et de ressources pédagogiques. Ce sont les académies, les collectivités territoriales et les opérateurs (Réseau Canopé, GIP la Trousse à projets, GIP PIX) qui bénéficient des crédits octroyés par la Banque des Territoires.
 
 Deux fonds de concours, pour les dépenses de personnels et les dépenses hors titre 2, ont été créés en 2022 au titre du PIA 4 sur chacun des programmes ministériels sur le périmètre enseignement scolaire (cf. Chapitre III III -). Le recours à des fonds de concours permet de couvrir l’ensemble des participations à venir quel que soit l’action ou le dispositif, garantit le caractère direct et fléché des contributions financières et évite la création d’un fonds par action.
 
@@ -1473,17 +1451,11 @@ Dans le cadre de la politique nationale de planification écologique et du plan 
 
 La feuille de route du ministère est organisée autour de trois axes prioritaires :
 
-- une gouvernance et des modalités de suivi adaptées pour une impulsion managériale au
+- une gouvernance et des modalités de suivi adaptées pour une impulsion managériale au plus haut niveau, afin de mobiliser l’ensemble des agents ;
 
-plus haut niveau, afin de mobiliser l’ensemble des agents ;
+- une trajectoire de fiabilisation des données de connaissance du parc et de ses consommations en s’assurant notamment de la complétude des données sur les outils interministériels ;
 
-- une trajectoire de fiabilisation des données de connaissance du parc et de ses
-
-consommations en s’assurant notamment de la complétude des données sur les outils interministériels ;
-
-- la planification d’actions sur le bâti, sur la gestion technique des bâtiments, sur les
-
-comportements, sur l’organisation du travail.
+- la planification d’actions sur le bâti, sur la gestion technique des bâtiments, sur les comportements, sur l’organisation du travail.
 
 La cotation environnementale devra donc, à moyen terme, prendre en compte les efforts de rationalisation et de performance immobilière et énergétique du ministère, notamment à travers des projets importants tels que l’aménagement du site de Gentilly visant le regroupement des divers sites des ministères de l’Éducation nationale. Néanmoins cette démarche demeure inaboutie sur l’ensemble de la politique publique et se heurte à des difficultés de passage à l’échelle.
 
@@ -1949,13 +1921,9 @@ Les principales opérations financées par fonds de concours concernent :
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-- les volets équipement, ressources, parentalité et inclusion dans le cadre du dispositif des
+- les volets équipement, ressources, parentalité et inclusion dans le cadre du dispositif des territoires numériques éducatifs (TNE) pour un montant de 23,6 M€ en AE et 25,1 M€ en CP en hors titre 2101 ;
 
-territoires numériques éducatifs (TNE) pour un montant de 23,6 M€ en AE et 25,1 M€ en CP en hors titre 2101 ;
-
-- l’achat de ressources numériques, pédagogiques et culturelles innovantes et de qualité dans
-
-le cadre des appels à projets (2,6 M€ en AE et 3,9 M€ en CP sur le programme 214) ;
+- l’achat de ressources numériques, pédagogiques et culturelles innovantes et de qualité dans le cadre des appels à projets (2,6 M€ en AE et 3,9 M€ en CP sur le programme 214) ;
 
 - l’aménagement de postes de travail pour les personnels en situation de handicap (5 M€ en
 
@@ -1963,9 +1931,7 @@ AE et 4,5 M€ en CP sur le programme 214) ;
 
 - la participation au financement du programme européen Erasmus+ (3,2 M€ en AE et CP sur le programme 214) ;
 
-- le financement des actions de formation des volontaires en service civique auprès du MEN
-
-pour un montant de 1,8 M€ en AE et CP sur le programme 230.
+- le financement des actions de formation des volontaires en service civique auprès du MEN pour un montant de 1,8 M€ en AE et CP sur le programme 230.
 
 ### IV - La persistance des fonds sans personnalité juridique
 
@@ -1999,15 +1965,11 @@ Source : Cour des comptes
 
 Un ensemble de crédits doit être ajouté à la dépense budgétaire de 87 690,2 M€ en AE et 87 745,9 M€ en CP. Il s’agit :
 
-- des dépenses sur différents fonds de concours rattachés en 2025 et des attributions de
-
-produits pour un montant total de 41,3 M€ d’AE et 41,1 M€ de CP ;
+- des dépenses sur différents fonds de concours rattachés en 2025 et des attributions de produits pour un montant total de 41,3 M€ d’AE et 41,1 M€ de CP ;
 
 - des dépenses fiscales, pour un montant de 229 M€ à titre principal et 1 021 M€ à titre subsidiaire (données provisoires) ;
 
-- des fonds sans personnalité juridique : le ministère a versé à l’ASP, pour le fonds de soutien
-
-au développement des activités périscolaires, la somme de 33,6 M€ ;
+- des fonds sans personnalité juridique : le ministère a versé à l’ASP, pour le fonds de soutien au développement des activités périscolaires, la somme de 33,6 M€ ;
 
 - des fonds du plan de relance, dont certaines actions complètent des actions issues des PIA pour 2025, pour 14,4 M€.
 
@@ -2801,9 +2763,7 @@ Sur cette enveloppe, 15,7 M€ ont concerné l’extension en année pleine de m
 
 - 0,8 M€ dans le cadre de l’adaptation du régime indemnitaire des fonctionnaires assurant des fonctions de personnel de direction sans appartenir à ce corps ;
 
-- 0,4 M€ de hausse des taux de promotion à la hors classe des personnels de direction et
-
-l’évolution des taux de promotion à la classe exceptionnelle des enseignants ;
+- 0,4 M€ de hausse des taux de promotion à la hors classe des personnels de direction et l’évolution des taux de promotion à la classe exceptionnelle des enseignants ;
 
 - 0,2 M€ de reports au titre de la mesure de la création des emplois fonctionnels des services déconcentrés de l'éducation nationale.
 
@@ -2815,9 +2775,7 @@ Les mesures nouvelles ont donc représenté 13,4 M€ :
 
 - 2,3 M€ au titre de la marche 2025 du plan de requalification pluriannuel des agents de la filière administrative du ministère ;
 
-- 1,5 M€ au titre de la troisième marche de revalorisation des personnels techniques et
-
-pédagogiques de Jeunesse et Sport (la mesure ayant été mise en œuvre tardivement, le report de la mesure sur 2026 est estimé à 0,5 M€) ;
+- 1,5 M€ au titre de la troisième marche de revalorisation des personnels techniques et pédagogiques de Jeunesse et Sport (la mesure ayant été mise en œuvre tardivement, le report de la mesure sur 2026 est estimé à 0,5 M€) ;
 
 - 1,5 M€ au titre de la revoyure biennale du RIFSEEP des emplois d’encadrement supérieur ;
 
@@ -2825,9 +2783,7 @@ pédagogiques de Jeunesse et Sport (la mesure ayant été mise en œuvre tardive
 
 - 0,6 M€ au titre de l’intégration des maîtres de Wallis dans le corps des professeurs des écoles ;
 
-- 0,5 M€ au titre de la revalorisation du RIFSEEP des médecins de l’éducation nationale et
-
-médecins conseillers techniques (la mesure ayant été mise en œuvre tardivement, le report de la mesure sur 2026 est estimé à 0,2 M€) ;
+- 0,5 M€ au titre de la revalorisation du RIFSEEP des médecins de l’éducation nationale et médecins conseillers techniques (la mesure ayant été mise en œuvre tardivement, le report de la mesure sur 2026 est estimé à 0,2 M€) ;
 
 <!-- p. 109 -->
 

@@ -416,9 +416,7 @@ Il prévoit :
 
 - l’intégration dans la budgétisation initiale d’une estimation de l’effet prix sur les IRE diminuée de l’inflation en France, ainsi que l’estimation de l’effet prix sur la masse salariale des ADL, issue des prévisions d’inflation du FMI.
 
-- une expérimentation visant à faire couvrir le risque de change sur les IRE et les agents de droit local
-
-(ADL) par la mobilisation de la réserve de précaution, à la baisse comme à la hausse.
+- une expérimentation visant à faire couvrir le risque de change sur les IRE et les agents de droit local (ADL) par la mobilisation de la réserve de précaution, à la baisse comme à la hausse.
 
 - l’intégration dans la budgétisation initiale de l’impact du différentiel d’inflation entre la France et le reste du monde sur les dépenses des postes diplomatiques et consulaires, sans dépasser le plafond.
 
@@ -852,9 +850,7 @@ D’autres impasses budgétaires ont pu être internalisées en cours d’année
 
 - le surcoût de la contribution 2022 à la COFREX dans le cadre de l’Exposition universelle d’Osaka-Kansai 2025 (+243 K€) ;
 
-- le financement de la contribution 2022 pour le Forum du gaz en Méditerranée orientale
-
-(EMGF) à hauteur de 0,13 M€.
+- le financement de la contribution 2022 pour le Forum du gaz en Méditerranée orientale (EMGF) à hauteur de 0,13 M€.
 
 Ces redéploiements ont été rendus possibles principalement à partir de dispositifs ayant été sous-consommés. Par exemple, la crise sanitaire a eu pour effet de ralentir fortement les formations de courte durée en particulier, et surtout les échanges d’expertise (missions et invitations). Les sous-consommations constatées ont notamment été redéployées en priorité pour pouvoir répondre aux impasses (cf. supra).
 
@@ -1480,9 +1476,7 @@ D’autres impasses budgétaires ont pu être internalisées en cours d’année
 
 - le surcoût de la contribution 2022 à la COFREX dans le cadre de l’Exposition universelle d’Osaka-Kansai 2025 (+243 000€) ;
 
-- le financement de la contribution 2022 pour le Forum du gaz en Méditerranée orientale
-
-(EMGF) à hauteur de 0,13 M€.
+- le financement de la contribution 2022 pour le Forum du gaz en Méditerranée orientale (EMGF) à hauteur de 0,13 M€.
 
 Ces redéploiements ont été rendus possibles principalement à partir de dispositifs ayant été sous-consommés. Par exemple, la crise sanitaire a eu pour effet de ralentir fortement les formations de courte durée en particulier, et surtout les échanges d’expertise (missions et invitations).
 
@@ -2025,9 +2019,7 @@ Le rattachement de crédits de fonds de concours et attributions de produits sur
 
 - la participation de la commission européenne aux dépenses de coopération militaire et de sécurité exposées par la France (4,53 M€) ;
 
-- les contributions au financement des dépenses de représentation des postes à l’étranger
-
-(3,34 M€) ;
+- les contributions au financement des dépenses de représentation des postes à l’étranger (3,34 M€) ;
 
 - le produit des recettes perçues au titre de la location d’immeubles diplomatiques et consulaires situés à l’étranger (2,32 M€) ;
 
@@ -2064,9 +2056,7 @@ M€) ;
 
 - la participation du FIPHFP à l’insertion des personnes en situation de handicap (0,08 M€) ;
 
-- la valorisation du patrimoine immatériel du ministère des affaires étrangères en métropole
-
-(0,08 M€).
+- la valorisation du patrimoine immatériel du ministère des affaires étrangères en métropole (0,08 M€).
 
 - le produit des cessions de biens mobiliers reçus de tiers situés en métropole (0,05 M€) ;
 

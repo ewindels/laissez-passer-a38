@@ -1965,9 +1965,9 @@ Le ministère de la justice suit également le déploiement d’autres dispositi
 
 En 2017, il y a eu 71 734 infractions pour usage de stupéfiant inscrites au casier judiciaire national dont 41  240 condamnations pour usage de stupéfiants à titre principal. Ces décisions se déclinent comme suit :
 
-· 7 677 compositions pénales (CP) soit 18,6% de l’ensemble ;
+- 7 677 compositions pénales (CP) soit 18,6% de l’ensemble ;
 
-· 3 346 comparutions sur reconnaissance préalable de culpabilité (CRPC) soit 8,1% de l’ensemble ;
+- 3 346 comparutions sur reconnaissance préalable de culpabilité (CRPC) soit 8,1% de l’ensemble ;
 
 <!-- tableau id=p063-t709 pages=63-64 -->
 · 22 292 ordonnances pénales (OP) soit 54,1% de l’ensemble.
@@ -2018,9 +2018,9 @@ Les 24 et 25 octobre 2017, était organisé par la DACG un séminaire de coopér
 
 Concernant le volet patrimonial de l’action contre les trafics de stupéfiants, il s’appuie notamment sur la loi du 9 juillet 2010 qui a :
 
-· étendu à l’infraction de trafic de stupéfiants (222-37 du code pénal) la peine complémentaire de confiscation générale de tout ou partie du patrimoine, définie à l’article 131-21 alinéa 6 du code pénal ;
+- étendu à l’infraction de trafic de stupéfiants (222-37 du code pénal) la peine complémentaire de confiscation générale de tout ou partie du patrimoine, définie à l’article 131-21 alinéa 6 du code pénal ;
 
-· créé l’Agence de Gestion et de Recouvrement des Avoirs Saisis et Confisqués (AGRASC) dont les missions sont de faciliter la gestion et la valorisation des biens saisis, de fournir une assistance juridique et technique aux juridictions, et de veiller à l’abondement de plusieurs fonds de concours, dont le fonds MILDECA avec les recettes provenant de la confiscation des biens des personnes reconnues coupables d’infractions à la législation sur les stupéfiants.
+- créé l’Agence de Gestion et de Recouvrement des Avoirs Saisis et Confisqués (AGRASC) dont les missions sont de faciliter la gestion et la valorisation des biens saisis, de fournir une assistance juridique et technique aux juridictions, et de veiller à l’abondement de plusieurs fonds de concours, dont le fonds MILDECA avec les recettes provenant de la confiscation des biens des personnes reconnues coupables d’infractions à la législation sur les stupéfiants.
 
 Il ressort du rapport d’activité de l’AGRASC pour l’année 2016 que, s’agissant des versements effectués à la suite de confiscations définitives, 12,9 M€ ont été versés à la MILDECA, contre 11,5 M€ au titre de l’année 2015.Cette évolution confirmée est le résultat de l’effort particulier porté par l’Agence sur l’exploitation des jugements ordonnant une confiscation et sur la régularité des versements : 14 versements ont été effectués à la MILDECA et au budget général de l’Etat en 2016. Pour l’année 2017, ces versements enregistrent une légère baisse et s’élèvent à 9,9 M€.
 

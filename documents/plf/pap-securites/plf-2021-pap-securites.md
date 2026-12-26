@@ -5284,8 +5284,6 @@ D’un montant de 2,8 M€ en AE et en CP, la dotation dédiée au carburéacte
 
 Le montant en CP sera complété dans le plan de relance.
 
-———
-
 ### DÉPENSES D'INVESTISSEMENT (198 M€ en AE et 201,6 M€ en CP)
 
 ### MOYENS MOBILES (97,8 M€ en AE et 101,6 M€ en CP)

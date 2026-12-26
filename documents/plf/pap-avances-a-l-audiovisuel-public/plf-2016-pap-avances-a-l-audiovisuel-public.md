@@ -44,17 +44,17 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
 - objectifs et indicateurs de performances du programme ;
 
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -2809,7 +2809,7 @@ Dans le PAP 2016, les indicateurs « Part des charges de personnel dans les char
 
 Le présent objectif, dont l’intitulé reprend précisément celui de la mission que l’INA s’est vu confier par la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, comporte deux indicateurs de performance :
 
-### – Part des fonds menacés de dégradation, sauvegardés en numérique :
+- Part des fonds menacés de dégradation, sauvegardés en numérique :
 
 Fin 2002, une cartographie des fonds en danger avait été élaborée par le cabinet Veritas, qui a servi de base à l’élaboration des COM 1 et 2 tout en fixant la fin du plan de sauvegarde et de numérisation (PSN) à l’horizon 2015. Le « périmètre initial » de ce plan de sauvegarde couvrait les fonds télévisuels des archives sur pellicule film, sur supports vidéo 2 pouces, 1 pouce et Umatic (¾ de pouce), ainsi que les fonds radiophoniques sur bandes 6,25 mm, DAT et disques 78 tours.
 
@@ -2819,7 +2819,7 @@ Par ailleurs, au cours de la réalisation du plan de sauvegarde numérique, l’
 
 Au regard de ces besoins complémentaires, l’INA a défini un nouveau périmètre de fonds à numériser, qui est présenté dans le tableau ci-dessous.
 
-### – Nombre d’heures accessibles en ligne pour le grand public :
+- Nombre d’heures accessibles en ligne pour le grand public :
 
 L’un des objectifs du COM 2010-2014 était de restituer au public, dans le respect des ayants droit, les images et les sons qui constituent la mémoire collective de ces soixante dernières années. Cet objectif sera poursuivi en 2015 et 2016. L’offre, accessible sur le réseau Internet, doit comporter un volume significatif d’images et de sons d’archives, de genres et de contenus diversifiés, à des conditions économiques compatibles avec celles en vigueur sur le marché.
 
@@ -2922,7 +2922,7 @@ Malgré le contexte économique et l’allongement de la durée d’étude, l’
 
 L’objectif est double : maîtriser l’évolution des charges et maintenir l’équilibre entre ressources propres et ressources publiques. Deux indicateurs de performance permettent de mesurer ces éléments :
 
-### – Maîtrise des charges et des effectifs : cet indicateur se compose de deux volets :
+- Maîtrise des charges et des effectifs : cet indicateur se compose de deux volets :
 
 - Part des charges de personnels dans les charges d’exploitation L’INA s’est engagé à poursuivre l’effort de maîtrise salariale réalisé lors des trois premiers COM. Ces frais constituent en effet le poste principal parmi les charges. L’objectif est de limiter le poids des charges salariales dans la structure des dépenses, sans que cette évolution soit obtenue au détriment de la maîtrise des autres charges d’exploitation ou du développement des activités et ressources propres de l’Institut. Ce volet est complété par le suivi des effectifs permanents et non-permanents exprimés en équivalents temps plein (ETP) (indicateur de suivi 3-1-1).
 

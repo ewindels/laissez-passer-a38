@@ -44,17 +44,17 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
-— présentation stratégique du PAP du programme ;
+- présentation stratégique du PAP du programme ;
 
-— objectifs et indicateurs de performances du programme ;
+- objectifs et indicateurs de performances du programme ;
 
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -121,7 +121,7 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et I
 
 Ce compte de concours financiers est composé de quatre sections :
 
-— Section n° 1 : « Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure » ;
+- Section n° 1 : « Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure » ;
 
 - Section n° 2 : « Prêts du Trésor à des États étrangers pour la consolidation de dettes envers la France » ;
 

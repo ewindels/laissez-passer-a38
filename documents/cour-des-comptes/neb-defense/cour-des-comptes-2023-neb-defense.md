@@ -920,8 +920,6 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Notes : données provisoires fournies par le ministère des armées au cours de l’instruction. Pour le programme 178, les AEANE sont destinées à des opérations d’infrastructure (par exemple la rénovation des réseaux électriques des bases navales de Brest et Toulon) et, dans une moindre mesure, au maintien en condition opérationnelle du matériel aéronautique. Source : ministère des armées
 
-⁂
-
 Les trois indicateurs budgétaires que sont les reports de charge, restes à payer, autorisations d’engagement affectées se dégradent donc tous, sur l’ensemble de la période 2019-2025 et plus particulièrement en 2023. Cette évolution pèse de manière croissante sur les capacités de la mission Défense à absorber de nouveaux chocs sans renoncement majeur dans ses dépenses. Pourtant, le ministère des armées ne communique plus ces indicateurs, en particulier au Parlement, alors qu’il s’était engagé sur leur trajectoire au titre de la précédente LPM.
 
 Il convient donc, à tout le moins, de rétablir cette publication afin de permettre au Parlement de contrôler plus efficacement la santé financière de la mission.
@@ -1528,9 +1526,7 @@ Note : CAS Pensions inclus Source : Cour des comptes
 
 Si le schéma d’emplois a été revu à la baisse dès le début de gestion, le ministère des armées a conservé pour l’exercice 2023 le niveau de masse salariale correspondant à un schéma d’emplois complet76. Les principales évolutions en gestion sont les suivantes :
 
-- des marges budgétaires ont été dégagées par la non-saturation du schéma d’emplois
-
-(-164 M€), un moindre besoin pour le surcoût des OPEX (-79 M€), la revalorisation du point d’indice réalisée en 202277 (-31,5 M€) et le surcoût occasionné par la NPRM (-14,4 M€) ;
+- des marges budgétaires ont été dégagées par la non-saturation du schéma d’emplois (-164 M€), un moindre besoin pour le surcoût des OPEX (-79 M€), la revalorisation du point d’indice réalisée en 202277 (-31,5 M€) et le surcoût occasionné par la NPRM (-14,4 M€) ;
 
 - le contexte inflationniste a entraîné des revalorisations du SMIC (+7,4 M€ au premier janvier et +39,4 M€ au premier mai) et une hausse de l’indemnité de garantie individuelle de pouvoir d’achat (GIPA – +20,3 M€) ;
 
@@ -1563,8 +1559,6 @@ Cette réforme engendre en outre une modification de périmètre au profit du ti
 
 Le surcoût global de la NPRM est estimé par le ministère à 484 M€ en année pleine, dont 41 M€ au titre de la première marche, 92 M€ au titre de la deuxième et de l’ordre de 351 M€ au titre de la troisième82.
 
-⁂
-
 Le ministère des armées est donc confronté à une double dynamique contradictoire. D’une part, le financement de mesures catégorielles sous enveloppe de crédits, grâce à la sous-exécution du schéma d’emplois en 2023, faculté désormais pérennisée par les dispositions normatives de la LPM 2024-203083, tend à grever la capacité future du ministère à rattraper la trajectoire d’effectifs ambitieuse que lui fixe la LPM. D’autre part, le respect de cette trajectoire conditionne la réalisation de l’ambition portée par la LPM pour les armées aux horizons 2030 et 2035 : il est indispensable pour que les armées soient en mesure de répondre pleinement, à terme, aux contrats opérationnels qui leur sont fixés.
 
 [^78]: 78 Dont 30 % d’officiers, 43 % de sous-officiers, 27 % de militaires du rang – le ministère des armées a indiqué avoir accéléré la mise en paiement des jours de réserve, au cours de l’année 2023, afin de fidéliser les réservistes. 79 Sur un total de huit primes réparties sur trois volets selon la sujétion, l’engagement ou la capacité qu’elles rétribuent. 80 Le ministère explique cet écart par la réalisation d’un schéma d’emplois négatif. 81 Dans le PAP 2023, le surcroît des recettes fiscales pour l’État est estimé à 37 M€, et la baisse de prestations sociales à 10,5 M€. 82 À partir d’octobre 2023, les rémunérations des militaires sont revalorisées de près de 30 M€ par mois, soit 351 M€ par an. 83 Dernier alinéa de l’article 7 : « En fonction de la réalité du marché du travail, le ministère de la défense peut employer les crédits rendus disponibles par une sous-réalisation de ses cibles d'effectifs pour renforcer son attractivité et la fidélisation de ses agents. »
@@ -1582,9 +1576,7 @@ Hors titre 2, les dépenses du programme 212 couvrent :
 
 - les dépenses d’infrastructure relatives à la politique du logement familial, à l’hébergement en enceinte militaire, aux locaux de travail (dont Balard) et aux réseaux d’intérêt général (OS Infrastructures de défense) ;
 
-- les crédits dédiés aux systèmes d’information d’administration et de gestion du ministère
-
-(OS Équipement d’accompagnement) ;
+- les crédits dédiés aux systèmes d’information d’administration et de gestion du ministère (OS Équipement d’accompagnement) ;
 
 - plus modestement, aux études de l’institut de radioprotection et de sûreté nucléaire (IRSN)
 
@@ -1690,9 +1682,7 @@ La « régénération » du potentiel opérationnel des armées était un axe fo
 
 - 1,76 Md€ pour l’action Préparation des forces navales, y compris l’aéronautique navale, contre 1,47 Md€ en 2019 (+19,7 %) ;
 
-- 1,93 Md€ pour l’action Préparation des forces aériennes92, contre 1,62 Md€ en 2019
-
-(+19,1 %).
+- 1,93 Md€ pour l’action Préparation des forces aériennes92, contre 1,62 Md€ en 2019 (+19,1 %).
 
 [^90]: 90 Cour des comptes, La loi de programmation militaire (LPM) 2019-2025 et les capacités des armées, rapport public thématique, mai 2022. 91 Une division (dont deux brigades simulées, 2 300 véhicules et 40 hélicoptères de combat), 30 bâtiments de la marine nationale dont le porte-avions Charles de Gaulle et deux porte-hélicoptères amphibie, 130 aéronefs de l’armée de l’air et de l’espace et de l’aéronautique navale, ainsi que les soutiens interarmées associés. 92 Hors activité liée à la dissuasion, dont l’entretien programmé du matériel représente 0,14 Md€ supplémentaires.
 

@@ -468,7 +468,7 @@ En conséquence, et dans l’attente des conclusions de la négociation avec la 
 
 Les dépenses d’intervention représentent 72 % des crédits de la mission Médias, livre et industries culturelles (854,9 M€ en AE et 858 M€ en CP) : en 2013, elles ont diminué de 5,5 % en AE (- 50 M€) et de 7,9 % en CP (- 73,7 M€) par rapport à 2012.
 
-– Le programme 180 - Presse
+- Le programme 180 - Presse
 
 Le volume des crédits d’intervention du programme 180 a été multiplié par deux entre 2008 et 2010 à la suite des états généraux de la presse et des mesures annoncées par le Président de la République le 23 janvier 2009 (200 M€ d’aides pendant trois ans). La baisse, amorcée en 2011, se poursuit en 2012 et en 2013 (à périmètre constant, hors crédits dédiés au transport postal de la presse précédemment inscrits au programme 134 de la mission Économie). Toutefois, les crédits consommés en 2013 restent très supérieurs aux crédits consommés en
 
@@ -494,14 +494,14 @@ L’exercice 2013 constitue la deuxième année de la mise en œuvre des réform
 
 La réforme devrait également conduire à renforcer l’évaluation de l’efficacité de la politique publique de soutien à la presse, à introduire plus de transparence et à faciliter le pilotage stratégique des mécanismes d'aide, comme la Cour l’a demandé.
 
-– Le programme 334 - Livre et industries culturelles
+- Le programme 334 - Livre et industries culturelles
 
 Les crédits d'intervention du programme 334 sont, pour une large part, mobilisés pour des opérations inscrites dans la durée, qu'il s'agisse de subventions liées à des obligations législatives ou réglementaires (droit de prêt, Centrale de l'édition, HADOPI) ou du soutien à des projets portés par des associations. En 2013, les dépenses d’intervention du programme se sont élevées à 39,8 M€ et ont baissé de plus de 11 % en crédits de paiement par rapport à 2012 (-5 M€ dont 1 M€ pour HADOPI).
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
 
-– Programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique
+- Programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique
 
 Le programme 313 ne comprend que des dépenses d’intervention, à l’exception de 5 649 € de crédits de fonctionnement pour le Fonds de soutien à l’expression radiophonique.
 
@@ -536,11 +536,11 @@ La chronique des autorisations d'engagement (AE) et des crédits de paiement (CP
 
 Le coût estimé du chantier, dont la livraison est prévue pour 2019, s’élève à 218,315 M€. Alors que l’évolution observée entre 2011 et 2012 (177,6 M€ à 211 M€) correspond au regroupement des trois volets de l’opération (aménagement, clos et couvert – 26,7 M€ et façade – 6,7 M€) en une convention unique, la DGMIC explique les augmentations ultérieures par :
 
-– l’évolution de l’indice BT015 ;
+- l’évolution de l’indice BT015 ;
 
-– des études et travaux complémentaires pour 2,3 M€ (1,8 M€ + 0,530 M€ signé en janvier);
+- des études et travaux complémentaires pour 2,3 M€ (1,8 M€ + 0,530 M€ signé en janvier);
 
-– un surcoût de 4,6 M€ (qui explique l’accroissement du coût du chantier entre 2013 et 2014) lié aux travaux de désamiantage et de déplombage du site nécessaires avant la poursuite des travaux.
+- un surcoût de 4,6 M€ (qui explique l’accroissement du coût du chantier entre 2013 et 2014) lié aux travaux de désamiantage et de déplombage du site nécessaires avant la poursuite des travaux.
 
 S’agissant du seul programme 334 (action 01-02 Quadrilatère Richelieu), les crédits engagés jusqu’en 2013 (y compris le fonds de concours de la BnF) s’élèvent à 72,6 M€ (65,3 M€ en CP). Compte tenu du coût estimé du chantier, l’échéancier prévoit des engagements à venir pour un montant de 68,9 M€ et des crédits de paiement pour un montant de près de 76,2 M€.
 

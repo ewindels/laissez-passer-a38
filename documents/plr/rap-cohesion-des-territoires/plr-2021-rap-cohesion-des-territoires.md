@@ -1362,11 +1362,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2179,11 +2175,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 371 782 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3550,11 +3542,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 2 079 829 962 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4835,8 +4823,6 @@ Sur 2021 la progression de l’activité s’explique par :
 - le FNAVDL : la CGLLS gère un fonds sans personnalité morale, le fonds national d’accompagnement vers et dans le logement (FNAVDL) créé par l’article 60 de la loi de finances rectificative pour 2011 du 29 juillet 2011. En 2021, 822 conventions étaient en cours d’exécution contre 822 en 2020.
 
 - la cotisation ANCOLS : depuis 2015, la CGLLS recouvre la cotisation destinée au financement de l’Agence nationale de contrôle des organismes de logement social (ANCOLS). L’assiette de cette cotisation étant la même que celle de la cotisation perçue par la CGLLS, la Caisse a été chargée d’effectuer, via sa plate-forme de télédéclaration, le recouvrement de la cotisation ANCOLS. Le produit ainsi collecté est versé à l’ANCOLS dans la limite d’un plafond fixé en loi de finances, la somme excédant ce plafond étant versée au budget général de l’État. Cette « cotisation ANCOLS », dont le montant s’est élevé à 11,484 M€, est comptabilisée en compte de tiers par la CGLLS puisqu’elle n’impacte pas le budget de l’établissement qui n’agit que comme prestataire de service à titre gratuit.
-
-•
 
 ##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
@@ -6153,11 +6139,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 228 166 772 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8003,11 +7985,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9273,11 +9251,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 168 227 342 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9578,7 +9552,7 @@ Les dépenses de l’action 08, avant déduction des retraits d'engagements juri
 | Titre 3 : Dépenses de fonctionnement | 956 250 | 2 017 681 | 856 110 | 1 437 219 |
 | Dépenses de fonctionnement autres que celles de personnel | 956 250 | 986 484 | 856 110 | 711 108 |
 | Subventions pour charges de service public |  | 1 031 197 |  | 726 111 |
-| Titre 5 : Dépenses d’investissement | 112 500 | • 9416 | 112 500 | 78 534 |
+| Titre 5 : Dépenses d’investissement | 112 500 | 9416 | 112 500 | 78 534 |
 | Dépenses pour immobilisations corporelles de l’État | 112 500 | -9 416 | 112 500 | 78 534 |
 | Titre 6 : Dépenses d’intervention | 1 917 358 | 3 046 997 | 2 017 343 | 2 248 980 |
 | Transferts aux entreprises | 750 000 | 1 100 000 | 846 500 | 932 502 |

@@ -199,22 +199,20 @@ Le ministère de la cohésion des territoires et des relations avec les collecti
 
 En 2020, la mission Cohésion des territoires regroupe six programmes, contrôlés par quatre CBCM différents et gérés par quatre responsables de programme :
 
-• La DHUP pour :
+- La DHUP pour :
 
 o le programme 109 – Aide à l’accès au logement, qui contribue au financement des aides au logement à travers la dotation d’équilibre au fonds national d’aide au logement (FNAL) ;
 
 o le programme 135 – Urbanisme, territoires et amélioration de l’habitat, qui porte notamment les aides à la pierre ;
 
-• la DIHAL pour le programme 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables, qui porte en particulier les dépenses d’hébergement d’urgence et de veille sociale.
+- la DIHAL pour le programme 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables, qui porte en particulier les dépenses d’hébergement d’urgence et de veille sociale.
 
-• La DGCL pour
-
-o le programme 147 – Politique de la ville, qui porte notamment la contribution financière de l’État aux actions de l’Anru (PNRU et NPNRU), o le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire au travers notamment du financement des contrats de plan État-région au titre du fonds national d’aménagement et de développements du territoire ;
+- La DGCL pour o le programme 147 – Politique de la ville, qui porte notamment la contribution financière de l’État aux actions de l’Anru (PNRU et NPNRU), o le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire au travers notamment du financement des contrats de plan État-région au titre du fonds national d’aménagement et de développements du territoire ;
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-• la DMAT pour le programme 162 – Interventions territoriales de l’État qui soutient des plans gouvernementaux sur des territoires spécifiques
+- la DMAT pour le programme 162 – Interventions territoriales de l’État qui soutient des plans gouvernementaux sur des territoires spécifiques
 
 Sixième mission1 en termes de crédits de paiement dans la loi de finances pour 2020, la mission est également censée être l’une des plus importantes contributrices aux économies structurelles budgétaires pour 2018-2022, permises par la réforme de l’accès au logement.
 
@@ -817,11 +815,7 @@ Au total, les dépenses de titre 2 du programme 147 ont été exécutées à hau
 
 Au titre des dépenses de fonctionnement, la mission Cohésion des territoires porte tout ou partie des subventions pour charges de service public destinées :
 
-- à l’ANCT : la SCSP s’élevait en LFI à 51,7 M€ mais l’agence a bénéficié d’un montant total de crédits du programme 112 de 70,9 M€ d’AE et CP, - à Business France, pour un montant de 4,7 M€, en diminution par rapport à 2019
-
-(5,2 M€ en AE et CP) du fait du niveau de trésorerie de l’opérateur et du soutien apporté à titre principal par le ministère de l’économie et des finances, - à l’EPIDE, au titre du programme 147. La subvention pour charges de service public
-
-versée en 2020 s’élève à 27,4 M€, contre 26,2 M€ en 2019, soit une augmentation de 4 %. Dans le but de développer l’accueil de jeunes originaires des quartiers prioritaires de la politique de la ville, dont le nombre était notoirement inférieur aux objectifs, la DGCL indique que les centres de l’EPIDE travaillent désormais avec les préfets délégués à l’Egalité des Chances et sous-préfets Ville de leur territoire. Ils participent également aux réunions du service public de l’emploi local.
+- à l’ANCT : la SCSP s’élevait en LFI à 51,7 M€ mais l’agence a bénéficié d’un montant total de crédits du programme 112 de 70,9 M€ d’AE et CP, - à Business France, pour un montant de 4,7 M€, en diminution par rapport à 2019 (5,2 M€ en AE et CP) du fait du niveau de trésorerie de l’opérateur et du soutien apporté à titre principal par le ministère de l’économie et des finances, - à l’EPIDE, au titre du programme 147. La subvention pour charges de service public versée en 2020 s’élève à 27,4 M€, contre 26,2 M€ en 2019, soit une augmentation de 4 %. Dans le but de développer l’accueil de jeunes originaires des quartiers prioritaires de la politique de la ville, dont le nombre était notoirement inférieur aux objectifs, la DGCL indique que les centres de l’EPIDE travaillent désormais avec les préfets délégués à l’Egalité des Chances et sous-préfets Ville de leur territoire. Ils participent également aux réunions du service public de l’emploi local.
 
 #### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -1208,9 +1202,7 @@ Dans l’attente, le dispositif de performance du programme, qui ne fait d’ail
 
 Le programme 135, qui dispose en 2020 de 757,64 M€ de crédits en AE (806,53 M€ en 2019 ; -6 %) et 963,53 M€ en CP (900,07 M€ en 2019 ; +7 %), se caractérise en 2020 par :
 
-- Des crédits ouverts en LFI dans un volume relativement faible : 344,87 M€ en AE
-
-(291,17 M€ en 2019) et 346,47 M€ en CP (281,17 M€ en 2019) ;
+- Des crédits ouverts en LFI dans un volume relativement faible : 344,87 M€ en AE (291,17 M€ en 2019) et 346,47 M€ en CP (281,17 M€ en 2019) ;
 
 - Des reports importants, notamment en CP (250,83 M€), auxquels s’ajoutent quatre fonds de concours qui pèsent au total pour 64 % des crédits disponibles en AE et 51 % en CP (492,50 M€ en AE et 493,13 M€ en CP).
 

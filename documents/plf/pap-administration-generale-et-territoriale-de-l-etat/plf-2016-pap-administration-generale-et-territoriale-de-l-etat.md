@@ -727,7 +727,12 @@ Depuis le 1er juillet 2013, l’ensemble des préfectures de métropole et des h
 
 L’engagement des préfectures dans les démarches qualité produit des résultats mesurables. Le baromètre public de la qualité de l’accueil dans les services de l’État enregistre depuis son lancement les résultats en progression constante et significative du ministère de l'intérieur :
 
-· 2010 : 5,6 sur 10 ; · 2011 : 6,1 sur 10 ; · 2012 : 6,8 sur 10 ; · 2013 : 7 sur 10 ; · 2014 : 7,6 sur 10 ; · 2015 : 7,8 sur 10.
+- 2010 : 5,6 sur 10 ;
+- 2011 : 6,1 sur 10 ;
+- 2012 : 6,8 sur 10 ;
+- 2013 : 7 sur 10 ;
+- 2014 : 7,6 sur 10 ;
+- 2015 : 7,8 sur 10.
 
 Le référentiel Qualipref 2.0, entré en vigueur en janvier 2015, constitue une étape supplémentaire dans la poursuite de la dynamique de la démarche qualité. Il élargit de manière très conséquente le périmètre de la démarche en passant de la notion d'accueil du public à celle de relation générale à l'usager. Ce référentiel impose aux préfectures de proposer un ensemble de services dématérialisés aux usagers, en complément de l’offre traditionnelle. Ainsi il prévoit la mise en place de sites internet normés, contenant des informations uniformisées, accessibles à tous et régulièrement actualisées, la possibilité de prendre des rendez-vous en ligne, l’envoi de convocations par SMS, la possibilité de compléter un dossier par envoi dématérialisé et une présence systématisée des préfectures sur les réseaux sociaux. Ces engagements de service, fondés sur la réactivité de la réponse administrative et la traçabilité des échanges dématérialisés ont permis d’anticiper et désormais d’accompagner les exigences liées à la mise en œuvre du droit de saisine des usagers par voie électronique et du principe « silence vaut acceptation ». Les huit modules métiers (délivrance de titres, délivrance de titres destinés aux usagers étrangers, relations avec les collectivités territoriales, polices administratives, pilotage interministériel, communication d'urgence en cas d'événement majeur, polices exercées par la préfecture de police) ont été maintenus et également enrichis de ces nouvelles exigences numériques.
 
@@ -1581,7 +1586,8 @@ Le budget prévisionnel de l’établissement pour 2015 prévoit 56,8 M€ pour 
 
 Pour accompagner la mise en œuvre du SIV, l’ANTS a créé un service de gestion à Charleville-Mézières. Ses missions sont principalement :
 
-– d’assister les utilisateurs (particuliers, préfectures, professionnels de l’automobile) via un centre d’appels téléphoniques ouvert de 7h45 à 20h00, du lundi au vendredi et le samedi de 8h00 à 17h00 ; – d’assurer l’administration générale de l’application SIV (rectification des erreurs de saisie, traitement des courriers adressés ou retournés au service de gestion, gestion de l’accès sécurisé des professionnels à l’application).
+- d’assister les utilisateurs (particuliers, préfectures, professionnels de l’automobile) via un centre d’appels téléphoniques ouvert de 7h45 à 20h00, du lundi au vendredi et le samedi de 8h00 à 17h00 ;
+- d’assurer l’administration générale de l’application SIV (rectification des erreurs de saisie, traitement des courriers adressés ou retournés au service de gestion, gestion de l’accès sécurisé des professionnels à l’application).
 
 Depuis juin 2012, le centre d’appel assure également le support pour les passeports biométriques et depuis septembre 2013 celui pour le permis de conduire. La tendance moyenne est de 4 500 contacts par jour (4 000 appels et 500 courriels), 1 146 000 appels et 137 956 courriels ont été traités en 2014, avec un taux global d’efficacité de 76% tous titres confondus et 93 % pour le SIV et 92 % pour TES (application pour les passeports et les titres de séjour pour étrangers).
 

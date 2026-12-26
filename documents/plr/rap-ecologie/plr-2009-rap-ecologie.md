@@ -1896,9 +1896,7 @@ Au titre des opérateurs, un montant total de 805 M€, issus du programme 315, 
 
 - 100 M€ versés à VNF pour des actions d’entretien et de reconstruction de barrages. La mise en place de ces ressources a fait l’objet du dispositif de contractualisation suivant :
 
-- une convention entre les ministères chargés du plan de relance, de l’Écologie et Voies navigables de France
-
-(VNF) pour les crédits relatifs à l’entretien du réseau fluvial et à la reconstruction de barrages (100 M€ d’autorisations d’engagement et 50 M€ de crédits de paiement) ;
+- une convention entre les ministères chargés du plan de relance, de l’Écologie et Voies navigables de France (VNF) pour les crédits relatifs à l’entretien du réseau fluvial et à la reconstruction de barrages (100 M€ d’autorisations d’engagement et 50 M€ de crédits de paiement) ;
 
 - une convention entre les ministères chargé du plan de relance, de l’Écologie et l’Agence de financement des infrastructures de transport de France (AFITF) pour l’ensemble des autres crédits, soit 705 M€ en autorisations d’engagement et 374 M€ en crédits de paiement. Le CIACT du 2 février 2009 a précisé la liste des opérations individualisées retenues, pour les différents modes de transport, dans le cadre du plan de relance. Conformément à l’objectif de celui-ci, l’état d’avancement de ces opérations devait permettre l’engagement des commandes et marchés aux entreprises en 2009, les crédits de paiement s’étalant sur 2009 et 2010 respectivement pour des montants totaux de 424 M€ et 381 M€. Dans l’hypothèse où des opérations retenues au CIACT se heurtaient à des difficultés empêchant leur engagement en 2009, les ressources afférentes ont été redéployées vers d’autres opérations du plan de relance ou de nouvelles opérations, en privilégiant autant que possible un redéploiement au sein de la même région afin de ne pas modifier l’équilibre fixé au CIACT. Ces redéploiements, actés dans le cadre du comité de pilotage du plan de relance, se sont avérés très limités et ont respectés la répartition régionale. Les tableaux suivants précisent au titre du développement du réseau routier national, du volet ferroviaire, des aménagements fluviaux, la liste des opérations individualisées financées en 2009 au titre du plan de relance, compte tenu des redéploiements intervenus ainsi que l’exécution comptable finale en termes d’autorisations d’engagement affectées, engagées et de crédits de paiement mandatés. Il convient de noter que compte tenu du critère même de choix des opérations, qui devaient être prêtes afin de permettre l’engagement des marchés en 2009, l’effet du plan de relance est très largement une anticipation et une accélération de réalisation et marginalement un lancement d’opérations nouvelles qui ne l’auraient pas été dans le cadre des ressources normales.
 
@@ -5994,9 +5992,7 @@ Le montant des transferts aux collectivités territoriales (0,58 M€ en CP) cor
 
 Les transferts aux autres collectivités, 2,84 M€ en AE et 2,94 M€ en CP, sont dédiés :
 
-- au versement d’une subvention de fonctionnement et d’investissement à la société nationale de sauvetage en mer
-
-(SNCM) pour 2,5 M€, abondée de1500€ de réserve parlementaire ;
+- au versement d’une subvention de fonctionnement et d’investissement à la société nationale de sauvetage en mer (SNCM) pour 2,5 M€, abondée de1500€ de réserve parlementaire ;
 
 - à des dépenses liées au fonctionnement de la station LORAN C des Iles Féroé versées au Danemark (0,34 M€ en
 
@@ -11039,9 +11035,7 @@ Concernant l’exécution budgétaire de l’IGN, l’exercice 2009 s’est dér
 
 - contenir les charges de personnel. Malgré la baisse des effectifs, celles-ci ont néanmoins augmenté de 4,17 M€ par rapport à 2008 (dont 3,01 M€ au titre des cotisations retraites ; 0,53 M€ résultant de l’impact du GVT et de l’augmentation des points d’indice ; 0,61 M€ au titre de la taxe sur les salaires ; et 0,02 M€ au titre des œuvres sociales) ;
 
-- réduire les charges de fonctionnement décaissables, lesquelles ont diminué de 5,28 M€ par rapport à 2008
-
-(15,4 %) et de 1,88 M€ par rapport au budget prévisionnel. La décroissance par rapport à l’exercice précédent a résulté notamment de mesures d’économie (moins 0,58 M€ sur la communication, moins 0,79 M€ de matières premières, moins 0,44 M€ de frais de transport et mission, moins 0,30 M€ sur les prestations diverses), de la réduction de l’activité commerciale (moins 0,35 M€ d’achat de marchandises, moins 2,49 M€ de sous-traitance, moins 0,54 M€ de redevances) et de la baisse des charges locatives de l’ENSG qui avaient fait l’objet en 2008 d’un rappel de 1,87 M€ au titre des années antérieures ;
+- réduire les charges de fonctionnement décaissables, lesquelles ont diminué de 5,28 M€ par rapport à 2008 (15,4 %) et de 1,88 M€ par rapport au budget prévisionnel. La décroissance par rapport à l’exercice précédent a résulté notamment de mesures d’économie (moins 0,58 M€ sur la communication, moins 0,79 M€ de matières premières, moins 0,44 M€ de frais de transport et mission, moins 0,30 M€ sur les prestations diverses), de la réduction de l’activité commerciale (moins 0,35 M€ d’achat de marchandises, moins 2,49 M€ de sous-traitance, moins 0,54 M€ de redevances) et de la baisse des charges locatives de l’ENSG qui avaient fait l’objet en 2008 d’un rappel de 1,87 M€ au titre des années antérieures ;
 
 <!-- p. 316 -->
 <!-- entete-page: 316 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLR 2009 -->
@@ -18230,9 +18224,7 @@ Dans le domaine des relations multilatérales, les crédits de l'action 6 serven
 
 - les relations avec les acteurs extérieurs à l’administration et la société civile dans le prolongement du Grenelle de l'environnement ;
 
-- l'organisation, sous Présidence française, de la Xème Conférence ministérielle alpine qui s'est réunie à Évian
-
-(Haute-Savoie)  le 12 mars 2009.
+- l'organisation, sous Présidence française, de la Xème Conférence ministérielle alpine qui s'est réunie à Évian (Haute-Savoie) le 12 mars 2009.
 
 Dans le domaine communautaire, il s'agit de financer :
 

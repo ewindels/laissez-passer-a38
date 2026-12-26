@@ -1142,7 +1142,7 @@ Annexe 3 : Mosaïque des régimes
 | Régime spécial des agents de la RATP | Agents de la RATP | ● | ● | ● |
 | Etablissement national des invalides de la marine (ENIM) | Marins professionnels du commerce, de la pêche maritime et de la plaisance | ● | ● | ● |
 | Caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN) | Clercs et employés de notaires | ● |  | ● |
-| Sous total régimes spéciaux et assimilés | 11 régimes | 6 ● / 4 ○ | 6 ● / 1 ○ | 9 |
+| Sous total régimes spéciaux et assimilés | 11 régimes | - 6<br>- / 4 ○ | - 6<br>- / 1 ○ | 9 |
 | Caisse d'assurance vieillesse, invalidité et maladie des cultes (CAVIMAC) | Ministres des cultes et membres des congrégations et collectivités religieuses | ● |  | ● |
 | Assemblée Nationale | Députés et personnel de l'Aseemblée Nationale | ● |  | ● |
 | Sénat | Sénateurs et personnel du Sénat | ● |  | ● |
@@ -1159,8 +1159,8 @@ Annexe 3 : Mosaïque des régimes
 | Préfecture du haut-Rhin |  |  |  | ● |
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |
-| Sous total autres régimes spéciaux * | 16 régimes | 3 | 1 ● / 4 ○ | 12 |
-| Total régimes de base | 32 régimes | 12 ● / 4 ○ | 10 ● / 5 ○ | 26 |
+| Sous total autres régimes spéciaux * | 16 régimes | 3 | - 1<br>- / 4 ○ | 12 |
+| Total régimes de base | 32 régimes | - 12<br>- / 4 ○ | - 10<br>- / 5 ○ | 26 |
 <!-- /tableau -->
 
 ### Synthèse
@@ -1404,7 +1404,7 @@ Source : DSS/SDEPF/6A
 <!-- tableau id=p034-t654 pages=34 -->
 Tableau 4 ● Principales mesures en 2025 (en Md€)
 
-|  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | FSV | Autres ROBSS | Total ROBSS+FSV | • Vue d’ ensemb |
+|  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | FSV | Autres ROBSS | Total ROBSS+FSV | Vue d’ ensemb |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total toutes mesures en recettes | 0,8 | -0,01 | 0,1 | 5,5 | 0,0 | 0,0 | -5,6 | 0,9 |  |
 | Mesures antérieures ayant un impact en 2025 | 0,8 | -0,01 | 0,1 | 5,5 | 0,0 | 0,0 | -5,6 | 0,9 |  |
@@ -3568,7 +3568,7 @@ Note de lecture : la contribution des droits propres à l’évolution des prest
 | Régime général |  |  |  |  | et |
 | › Nombre de bénéficiaires d’une RACL en moyenne annuelle Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP de la CNAV | 203 841 -6,1 2 807 -2,2 -0,1 | 206 794 1,4 2 879 2,5 0,0 | 223 988 8,3 3 228 12,1 0,1 | 217 731 -2,8 3 137 -2,8 -0,1 | s de r |
 | › Ensemble des régimes de base |  |  |  |  | on |
-| › Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP | 4 834 -4,2 -0,1 | 4 821 -0,3 -0,1 | 5 230 8,5 0,1 | 5 164 -1,3 -0,1 | 2.5 • Les prestations de retraite |
+| › Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP | 4 834 -4,2 -0,1 | 4 821 -0,3 -0,1 | 5 230 8,5 0,1 | 5 164 -1,3 -0,1 | - 2.5<br>- Les prestations de retraite |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A - régimes de retraite
@@ -11520,7 +11520,11 @@ Source : DSS/SDEPF/6A
 
 ## 6.5 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 ● Présentation générale Trois types de régimes complètent la protection sociale des professions libérales assurée par les régimes de base (cf. tableau 8 pour une description par régime). Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent : ● la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire (RCO) ; ● la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sage-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie. ● un régime d'assurance invalidité-décès qui est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
+Encadré 1 ● Présentation générale Trois types de régimes complètent la protection sociale des professions libérales assurée par les régimes de base (cf. tableau 8 pour une description par régime). Ainsi, à la pension de retraite de base servie par les sections professionnelles de la CNAVPL s’ajoutent :
+
+- la pension complémentaire servie par ces mêmes sections. Le suivi comptable de ces pensions et de leur financement est regroupé au sein du régime d'assurance vieillesse complémentaire obligatoire (RCO) ;
+- la pension supplémentaire, dite PCV (prestations complémentaires de vieillesse), pour les professionnels de santé conventionnés, à savoir les médecins, les chirurgiens-dentistes, les sage-femmes, les auxiliaires médicaux et les directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
+- un régime d'assurance invalidité-décès qui est assuré dans toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires servent des avantages en faveur des malades, des invalides, des veuves et des orphelins.
 
 ##### Tableau 1 ● Données générales – Régimes d’assurance vieillesse complémentaire obligatoire (RCO)
 

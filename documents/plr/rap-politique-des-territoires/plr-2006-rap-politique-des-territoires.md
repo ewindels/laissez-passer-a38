@@ -315,9 +315,7 @@ Cependant, le ministère a fait le choix de regrouper en 2007 les moyens d’int
 
 ### OBJECTIF 1 : Accroître les suites données aux rapports ou expertises d’inspection
 
-- INDICATEUR 1.1 : % des recommandations des inspections ou du Conseil général des ponts et chaussées
-
-(CGPC) ayant donné lieu à des suites dans un délai de 24 mois
+- INDICATEUR 1.1 : % des recommandations des inspections ou du Conseil général des ponts et chaussées (CGPC) ayant donné lieu à des suites dans un délai de 24 mois
 
 ### OBJECTIF 2 : Améliorer la diffusion des éléments stratégiques, prospectifs et statistiques au public, aux pouvoirs publics et aux acteurs des politiques du ministère et du débat public
 

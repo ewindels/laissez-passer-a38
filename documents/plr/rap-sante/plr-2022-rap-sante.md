@@ -1260,11 +1260,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 47 281 616 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1713,7 +1709,7 @@ Environnement et santé (5,81 M€ en AE et 5,95 M€ en CP, dont 1,53 M€ e
 
 Ces crédits ont permis de financer les actions suivantes :
 
-##### ► De différents plans et stratégies de santé publique dans le domaine de la santé-environnement :
+- De différents plans et stratégies de santé publique dans le domaine de la santé-environnement :
 
 - le plan national santé environnement (PNSE 4) « Un environnement, une santé » (2021-2025) publié le 7 mai 2021. Il s’agit notamment, en lien étroit avec les ARS et la déclinaison locale des PRSE, de mieux connaître les impacts de l’environnement sur la santé, de mieux former et informer les professionnels et le public, de communiquer auprès des citoyens pour permettre à chacun d’évoluer dans un environnement favorable à sa santé et enfin de faire connaître et de valoriser les bonnes pratiques dans les territoires (0,9 M€);
 
@@ -1733,7 +1729,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - la participation française aux travaux de l’OMS sur santé environnement et au processus OMS-ONU santé environnement transport (processus « European Environment and Health Task Force : EHTF et Transport, Health and Environment Pan-European Programme : THE PEP).
 
-##### ► De prévention des risques à destination de publics particuliers :
+- De prévention des risques à destination de publics particuliers :
 
 - liés au bruit notamment pour les jeunes ;
 
@@ -1743,7 +1739,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - liés aux accidents de la vie courante, et notamment aux noyades.
 
-##### ► Sur les expositions environnementales :
+- Sur les expositions environnementales :
 
 - le renforcement du système d’information actuel de la toxicovigilance (système d’information des centres antipoison - SICAP) (0,47 M€) ;
 
@@ -1770,7 +1766,7 @@ Ces crédits ont permis de financer les actions suivantes :
 
 - De travaux de développement de normes et référentiels qui permettent des contrôles, notamment pour les risques amiante, radon et bruit ainsi que pour les déchets d’activité de soins et les pratiques funéraires.
 
-##### ► Des actions dans le cadre de la gestion de crise sanitaire liée à la Covid
+- Des actions dans le cadre de la gestion de crise sanitaire liée à la Covid
 
 - la prolongation du soutien exceptionnel à l’éco-organisme DASTRI jusqu’au 31 août 2022 pour la prise en charge des Déchets d’Activités de Soins à Risques Infectieux (DASRI) issus des tests de dépistage et des vaccins de la Covid-19 afin d’accompagner le réseau pharmaceutique mobilisé dans la lutte contre la crise sanitaire ;
 
@@ -2979,11 +2975,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 59 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3399,11 +3391,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3790,11 +3778,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2022 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

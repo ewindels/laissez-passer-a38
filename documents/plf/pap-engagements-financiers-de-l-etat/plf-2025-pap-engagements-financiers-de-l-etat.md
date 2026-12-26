@@ -1086,7 +1086,7 @@ Lorsqu’elle ne prend pas la forme d’une garantie de dette, la garantie de l�
 
 - et ceux créés par l’État antérieurement à la crise de la Covid-19, dans le cadre des politiques publiques en faveur des entreprises et de la croissance, de l’aide économique et financière au développement, des transports, du logement, de l’agriculture, etc. Les besoins de financement de ces diverses garanties de l’État pour 2025 prennent ainsi en compte, notamment pour le soutien à l’export, les incidences économiques de la crise Covid-19. A ce titre sont principalement concernés en 2025 :
 
-##### • les garanties liées au développement international de l’économie française
+- les garanties liées au développement international de l’économie française
 
 L’objectif principal de ces garanties publiques est d’apporter un appui financier aux entreprises françaises exportatrices. L’intervention de l’État au moyen de garanties dans la structuration financière des contrats à l’étranger et dans les démarches de prospection des entreprises se révèle souvent nécessaire en raison de la durée de ces contrats, de leur montant et du risque de contrepartie, que le marché privé ne peut ou ne veut pas prendre en charge seul. Ces garanties sont retracées sur le compte de commerce 915 « Soutien financier au commerce extérieur », créé par la loi de finances pour 2017 et qui reproduit la présentation de l’action 04 du programme 114. Des abondements depuis le programme 114 viennent compenser les sections déficitaires sur l’année précédente du compte de commerce, en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres.
 
@@ -1095,7 +1095,7 @@ L’objectif principal de ces garanties publiques est d’apporter un appui fina
 
 Par ailleurs, les missions de Bpifrance Assurance Export incluent depuis 2023 deux procédures supplémentaires de garantie : i) procédure de stabilisation de taux d’intérêt ; ii) garanties pour la construction navale. Ces deux dispositifs, que l’on retrouve également sur le compte de commerce 915, devront donc être financés à partir du programme 114 en cas de déficit. La rémunération de Bpifrance Assurance Export au titre de sa mission est quant à elle portée par l’action 07 du programme 134 « Développement des entreprises et régulations » de la mission « Économie ».
 
-##### • les garanties liées au soutien au domaine social et au logement
+- les garanties liées au soutien au domaine social et au logement
 
 Le programme 114 met en œuvre la garantie de l’accession sociale à la propriété. En effet, dans le cadre de son action en faveur du logement, l’État encourage l’accession à la propriété ou la rénovation du logement en accordant notamment, et sous certaines conditions, sa garantie aux dispositifs suivants :
 

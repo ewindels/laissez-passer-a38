@@ -1156,7 +1156,7 @@ Au global, la DIE pilote :
 
 - le pôle de gestion domaniale de Corse et les services de mission domaniale implantés dans les départements d’Île-de-France et les régions d’outre-mer chargés des acquisitions de biens immobiliers, prises à bail, signature des avenants aux contrats de bail, renégociations et résiliations des baux, cessions des immeubles inutiles ou inadaptés aux besoins de l’État, et du contentieux domanial ;
 
-#### • les pôles d’évaluation domaniale (PED), implantés dans 59 DR/DDFiP, dont 28 à compétence pluri-départementale, qui assurent l’ensemble de la mission d’évaluation domaniale. Structures de gouvernance
+- les pôles d’évaluation domaniale (PED), implantés dans 59 DR/DDFiP, dont 28 à compétence pluri-départementale, qui assurent l’ensemble de la mission d’évaluation domaniale. Structures de gouvernance
 
 <!-- tableau id=p036-t426 pages=36 -->
 Le tableau ci-après récapitule la gouvernance au niveau central :
@@ -1558,7 +1558,7 @@ Avec 16 TWh consommés par an, les 96 millions de m² de surface utile brute du 
 
 - actions de densification grâce à plusieurs leviers : circulaire de la Première ministre du 8 février 2023 en matière d’occupation et d’optimisation du parc immobilier de l’État et contribuant ainsi à l’objectif de réduction de 25 % des surfaces de bureaux d’ici 2033, élaboration des schémas stratégiques immobiliers permettant l’identification d’espaces sous-densifiés, conditionnalité dans les financements interministériels.
 
-#### • travaux engagés dans le cadre du programme 348, dont la mesure « transition environnementale », lancée en octobre 2023, qui impliquent des progrès dans la performance énergétique des bâtiments concernés ;
+- travaux engagés dans le cadre du programme 348, dont la mesure « transition environnementale », lancée en octobre 2023, qui impliquent des progrès dans la performance énergétique des bâtiments concernés ;
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->

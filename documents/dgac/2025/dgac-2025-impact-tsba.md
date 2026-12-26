@@ -176,7 +176,7 @@ Cout de touchée - €/pax – A320 transporteur à bas coûts (TBC) – Années
 
 Source : RDC ; Traitement des données : DGAC/DTA/SDE3
 
-## • Les évolutions des coûts de touchée par pays, entre 2023 et 2025 diffèrent grandement, la France connais­ sant une croissance parmi les plus importantes d’Europe
+- Les évolutions des coûts de touchée par pays, entre 2023 et 2025 diffèrent grandement, la France connais­ sant une croissance parmi les plus importantes d’Europe
 
 Trois pays (Danemark, Pays-Bas et France) affichent des coûts de touchée en très forte progression (supérieure à la moyenne européenne entre 2023 et 2025 qui s’établit à + 11 %).  La hausse de la fiscalité concerne ces 3 pays dont, pour la France, la révision des tarifs de solidarité (TSBA) en France à compter du 1er mars 2025. La hausse des redevances aéroportuaires touche particulièrement les Pays-Bas ;
 

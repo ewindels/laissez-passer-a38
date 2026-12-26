@@ -1984,19 +1984,19 @@ Le dispositif, notifié et validé par la Commission européenne est régi par l
 
 ### DEPENSES FISCALES
 
-### • Taux de TVA de 10 % applicable à la restauration
+### Taux de TVA de 10 % applicable à la restauration
 
 La TVA est perçue depuis le 1er janvier 2014 au taux réduit de 10 % sur les ventes à consommer sur place, à l’exception des ventes de boissons alcoolisées. Ce taux réduit de TVA a pour objectif de favoriser la consommation et l’emploi dans le secteur de la restauration. Le coût de cette mesure est évalué à 3,062 Mds€ en 2020 (dépense fiscale 730221). En 2019, cette mesure continue de faire partie des 10 dépenses fiscales les plus importantes
 
-### • Taux de TVA de 10 % applicable à la fourniture de logements dans les hôtels
+- Taux de TVA de 10 % applicable à la fourniture de logements dans les hôtels
 
 Conformément à l’article 279 du code général des impôts (CGI), la TVA est perçue au taux réduit de 10 % depuis le 1er janvier 2014 sur les fournitures de logements et aux trois quarts du prix de pension ou de demi-pension dans les établissements d’hébergement. Ce taux s’applique aux locations meublées dans les mêmes conditions que pour les établissements d’hébergement. La comparaison des taux de TVA dans l’Union européenne montre que l’hôtellerie y bénéfice dans plusieurs États-membres d’un taux réduit. La mesure a bénéficié à 35 000 entreprises en 2018 et son coût est évalué à 780 M€ en 2020 (dépense fiscale 730205).
 
-### • Taux de TVA de 10 % applicable à la fourniture de logements dans les terrains de camping classés
+- Taux de TVA de 10 % applicable à la fourniture de logements dans les terrains de camping classés
 
 Conformément à l’article 279 du CGI, la TVA est perçue au taux réduit de 10 % depuis le 1er janvier 2014 sur les fournitures de logements dans les terrains de camping classés. La mesure a bénéficié à 8 000 entreprises au total en 2018 et son coût est évalué à 219 M€ en 2020 (dépense fiscale 730206).
 
-### • Exonération de la contribution patronale et de la participation financière du comité d’entreprise et des organismes à caractère social au financement des chèques vacances
+- Exonération de la contribution patronale et de la participation financière du comité d’entreprise et des organismes à caractère social au financement des chèques vacances
 
 Le montant de la contribution employeur est régi par les articles L411-11 et D411-6-1 du code du tourisme. Il est modulé en fonction des revenus et de la situation familiale du salarié. Le 19° bis de l’article 81 du CGI exonère d’impôt sur le revenu l’avantage résultant pour le bénéficiaire de la contribution de l’employeur ou du comité d’entreprise à l’acquisition de chèques-vacances. L’aide publique aux vacances vise deux objectifs :
 
@@ -3678,8 +3678,6 @@ Les dépenses liées aux déménagements de différents établissements de l’I
 - 0,5 M€ en CP pour le déménagement et l’ameublement du fond documentaire de la direction générale à Montrouge et pour le déménagement des publications du CNGP (centre national de gestion des publications) depuis Amiens vers le Centre Technique du Livre de l'enseignement supérieur (CTLes) situé à Bussy-Saint-Georges et vers l’établissement de Montrouge ;
 
 - 0,5 M€ en AE pour le déménagement des établissements situés à Metz et leur regroupement dans un seul bâtiment ;
-
-•
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2020 -->

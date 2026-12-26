@@ -1017,13 +1017,13 @@ Les forfaits préventions notifiés aux prestataires mais non encore payés dans
 
 Pour les OSCAR 2 ans, à la clôture des comptes de l’année N, sont inscrits en engagement hors bilan, l’intégralité du montant concernant la deuxième année + le prorata N+1 de la première année
 
-✓ Le forfait prévention versé aux bénéficiaires : Pour les OSCAR 1 an, les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes pour leur montant exact. Les dettes sont constituées des forfaits attribués n’ayant pas encore fait l’objet d’un paiement à l’assuré. Un retraitement en charges constatées d’avance doit être réalisé pour la fraction courant sur N+1. Le fait générateur des charges constatées d’avances est la date d’effet de la prestation, elles sont calculées et proratisées selon la durée du plan d’aide. Pour les OSCAR 2 ans, versés en une seule fois, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Pour les OSCAR 2 ans, versés en deux fois : pour le premier versement, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Le second versement est constaté en engagement hors bilan.
+- Le forfait prévention versé aux bénéficiaires : Pour les OSCAR 1 an, les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes pour leur montant exact. Les dettes sont constituées des forfaits attribués n’ayant pas encore fait l’objet d’un paiement à l’assuré. Un retraitement en charges constatées d’avance doit être réalisé pour la fraction courant sur N+1. Le fait générateur des charges constatées d’avances est la date d’effet de la prestation, elles sont calculées et proratisées selon la durée du plan d’aide. Pour les OSCAR 2 ans, versés en une seule fois, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Pour les OSCAR 2 ans, versés en deux fois : pour le premier versement, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Le second versement est constaté en engagement hors bilan.
 
-###### ✓ Heures d’accompagnement et de prévention à domicile
+###### Heures d’accompagnement et de prévention à domicile
 
 Les provisions correspondent aux heures effectuées durant l’exercice pour lesquelles la facture n’a pas été transmise. Le montant des provisions correspond aux engagements des heures des mois partiellement payés auxquels est appliqué un taux de réalisation. Il convient de soustraire à ce montant la partie des engagements déjà payée par les organismes. Le taux de réalisation utilisé pour le calcul des provisions doit porter sur une période considérée comme intégralement payée. Il est donc préférable dans le cas des OSCAR, de s’appuyer sur les taux de réalisation des PAP. [(Total des engagements des heures d’accompagnement des mois partiellement payés) x (Taux de réalisation des heures d’accompagnement de l’exercice N-1)] - [Total des dépenses d’heures d’accompagnement des mois partiellement payés] Pour les OSCAR (1 an ou 2 ans) accordés en fin d’exercice, les heures d’accompagnement qui se déroulent année N+1 voire N+2 sont à constater en Engagements hors bilan (EHB).
 
-###### ✓ Forfait coordination
+###### Forfait coordination
 
 Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits : En provisions :
 
@@ -2329,7 +2329,7 @@ Les diverses charges techniques s’élèvent à 2 852,3 M€ et comprennent :
 
 Le poste « Diverses charges de gestion technique » connaît une hausse de 1 820,9 M€, principalement liée à l’augmentation des charges relatives aux cotisations. Les principaux éléments explicatifs sont les suivants :
 
-###### ✓ Admissions en non-valeur (ANV)
+###### Admissions en non-valeur (ANV)
 
 Les ANV de cotisations atteignent 2 550,8 M€ en 2025, contre 751 M€ en 2024, soit une augmentation de + 1 799,7 M€. Cette progression s’explique par :
 
@@ -2339,11 +2339,11 @@ o 1 085,6 M€ pour le champ des cotisations Urssaf ; o 547,2 M€ pour le champ
 
 - des travaux menés par le réseau des Urssaf, ayant permis d’accélérer le passage en admissions en non-valeur de créances liées à des usagers en liquidation judiciaire, grâce à des opérations massives de récupération de documents attestant de la clôture des liquidations.
 
-###### ✓ Remises sur créances
+###### Remises sur créances
 
 Les remises sur créances progressent de 134,7 M€ en 2024 à 146,2 M€ en 2025, soit une augmentation de + 11,5 M€.
 
-###### ✓ Annulations de créances
+###### Annulations de créances
 
 Les annulations de créances passent de 75,2 M€ en 2024 à 81,3 M€ en 2025, soit une hausse de + 6 M€.
 
@@ -2490,9 +2490,9 @@ Les impôts et taxes affectés augmentent de 1 967,8 M€ en 2025, sous l’effe
 
 - La hausse des autres impôts et taxes de 427,5 M€ incluant :
 
-✓ l’accroissement modéré du niveau de la contribution sur les indemnités versées en cas de mise à la retraite d’un salarié (+ 42 M€), ✓ la contribution sociale de solidarité des sociétés (C3S) (+ 109 M€), en raison de leur base d’imposition correspondant au chiffre d’affaires de l’année 2024, dans un contexte économique comparable à 2023. A noter que depuis 2020, la totalité des recettes C3S est affectée à la CNAV.
+- l’accroissement modéré du niveau de la contribution sur les indemnités versées en cas de mise à la retraite d’un salarié (+ 42 M€), ✓ la contribution sociale de solidarité des sociétés (C3S) (+ 109 M€), en raison de leur base d’imposition correspondant au chiffre d’affaires de l’année 2024, dans un contexte économique comparable à 2023. A noter que depuis 2020, la totalité des recettes C3S est affectée à la CNAV.
 
-✓ l’augmentation du forfait social de + 250,9 M€ et des contributions sur les avantages de retraite et de préretraite (+ 25,5 M€), dans un contexte de croissance de l’activité sensiblement constant.
+- l’augmentation du forfait social de + 250,9 M€ et des contributions sur les avantages de retraite et de préretraite (+ 25,5 M€), dans un contexte de croissance de l’activité sensiblement constant.
 
 Les autres cotisations et contributions affectées s’élèvent à 667,1 M€ en 2025 (contre 514,4 M€ en 2024) et sont principalement composées :
 
@@ -2505,7 +2505,7 @@ Les autres cotisations et contributions affectées s’élèvent à 667,1 M€ e
 <!-- p. 116 -->
 <!-- pied-page: 116 États financiers combinés de la branche retraite et des comptes annuels de la Caisse nationale -->
 
-###### ❖ Assurance Vieillesse des Parents au Foyer et Assurance Vieillesse des Aidants (CNAF)
+- Assurance Vieillesse des Parents au Foyer et Assurance Vieillesse des Aidants (CNAF)
 
 Les produits de l’exercice correspondent aux cotisations relatives à l’année de validité 2025 et à des régularisations relatives à des années de validité antérieures (2022 à 2024). Les produits AVPF-AVA s’élèvent à 5 559,5 M€ en 2025 contre 5 533,9 M€ en 2024 soit une hausse de 0,5 % (25,6 M€).
 
@@ -2541,7 +2541,7 @@ total de 119,4 M€. Le tableau ci-après décompose, par nature et année de va
 
 Les créances sur la CNAF sont retracées dans la note 12.5.3 et la dette dans la note 19.9.3.
 
-###### ❖ Prise en charge de cotisations par le FSV
+###### Prise en charge de cotisations par le FSV
 
 En application de l’article L. 135-2 du code de la sécurité sociale, le FSV compense financièrement l’absence de cotisations au titre de périodes non travaillées mais assimilées à des périodes de cotisations à hauteur de 15 690,8 M€ en 2025 contre 15 063,8 M€ en 2024.
 
@@ -2563,9 +2563,7 @@ L’évolution de la prise en charge des cotisations par le FSV est de + 627 M�
 
 Le FSV prend en charge plusieurs prestations non contributives du régime général pour un montant de 4 193,5 M€ en 2025 contre 3 914,5 M€ en 2024, soit une augmentation de 279 M€ (+7,1 %) qui s’explique pour l’essentiel par :
 
-✓ L’augmentation de l’ASPA de 334,4 M€ compensée par la diminution des autres anciennes allocations
-
-servies en 2025 pour un montant total de 55,4 M€. En effet, les anciennes allocations ne sont plus attribuées depuis le 1er janvier 2006 en raison de la réforme du minimum vieillesse et de la mise en place de l’ASPA et de l’ASI. Ainsi, le nombre de retraités en étant bénéficiaires diminue chaque année.
+- L’augmentation de l’ASPA de 334,4 M€ compensée par la diminution des autres anciennes allocations servies en 2025 pour un montant total de 55,4 M€. En effet, les anciennes allocations ne sont plus attribuées depuis le 1er janvier 2006 en raison de la réforme du minimum vieillesse et de la mise en place de l’ASPA et de l’ASI. Ainsi, le nombre de retraités en étant bénéficiaires diminue chaque année.
 
 <!-- tableau id=p118-t313 pages=118 unite="(en millions d'euros)" -->
 | PRISE EN CHARGE DE PRESTATIONS DU REGIME GENERAL - au titre du minimum vieillesse Allocation supplémentaire article L.815-2 ancien Majoration de pension article L.814-2 ancien Allocation mère de famille Allocation aux vieux travailleurs salariés / allocation viagère aux rapatriés Allocation de solidarité aux personnes âgées (Art L 815-1 et suivants) | 2025 › 4 193,5 381,8 168,6 0,7 1,2 3 641,2 | 2024 › 3 914,5 416,3 189,1 0,8 1,5 3 306,8 | Evolution en % › 7,1 - 8 ,3 - 10,8 - 12,5 - 20,0 10,1 |
@@ -2625,7 +2623,7 @@ Ce produit de 139 M€ correspond à la contribution de l’AGIRC-ARRCO aux frai
 
 Ces produits correspondent aux rétablissements dans les droits au régime général à la charge des régimes civils. Ils sont recouvrés par les URSSAF et notifiés par l’ACOSS. Ces transferts s’élèvent à 40,4 M€ en 2025 contre 41 M€ en 2024.
 
-❖ Au titre des transferts de droit à pension (militaire) et autre :
+- Au titre des transferts de droit à pension (militaire) et autre :
 
 Le poste « Contributions publiques » s’élève à 47,2 M€ en 2025 contre 69,8 M€ en 2024 et correspond essentiellement :
 
@@ -2633,7 +2631,7 @@ Le poste « Contributions publiques » s’élève à 47,2 M€ en 2025 contre 6
 
 -au dispositif d’ouverture de droit à la retraite pour les sportifs de haut niveau amateurs (Cf. note 6),  1 M€ en 2025 contre 2 M€ en 2024.
 
-❖ Au titre de l’équilibre des régimes spéciaux fermés : Le poste s’élève à 4 991,3 M€ en 2025 et correspond à la compensation financière de l’Etat au titre des dotations d’équilibre des régimes spéciaux fermés.
+- Au titre de l’équilibre des régimes spéciaux fermés : Le poste s’élève à 4 991,3 M€ en 2025 et correspond à la compensation financière de l’Etat au titre des dotations d’équilibre des régimes spéciaux fermés.
 
 <!-- p. 121 -->
 <!-- pied-page: États financiers combinés de la branche retraite et des comptes annuels de la Caisse nationale 121 -->
@@ -3349,17 +3347,11 @@ COMPTE DE RESULTAT ANNUEL DE LA CNAV - ETABLISSEMENT PUBLIC 2025
 
 La Caisse nationale d’assurance vieillesse (CNAV) gère, au niveau national, la branche vieillesse et veuvage, dénommée ci-après « branche retraite » du régime général de la sécurité sociale. La CNAV, établissement public à caractère administratif, remplit une triple fonction :
 
-- En tant que caisse nationale, elle définit, pour la branche retraite, les orientations de la gestion de
+- En tant que caisse nationale, elle définit, pour la branche retraite, les orientations de la gestion de l’assurance vieillesse ainsi que la politique d’action sociale, et veille à leur mise en œuvre par les organismes du réseau ; elle remplit également des fonctions d’expertise juridique, financière et métier portant notamment sur l’évaluation des systèmes de retraite, les perspectives financières et les conséquences des évolutions démographiques, elle définit et met en œuvre les dispositifs de contrôle interne conformément aux dispositions du décret n° 2022-1283 du 30 septembre 2022.
 
-l’assurance vieillesse ainsi que la politique d’action sociale, et veille à leur mise en œuvre par les organismes du réseau ; elle remplit également des fonctions d’expertise juridique, financière et métier portant notamment sur l’évaluation des systèmes de retraite, les perspectives financières et les conséquences des évolutions démographiques, elle définit et met en œuvre les dispositifs de contrôle interne conformément aux dispositions du décret n° 2022-1283 du 30 septembre 2022.
+- En Ile-de-France, elle gère directement la retraite du régime général, en assurant le calcul et le paiement des retraites des assurés sociaux d’Ile-de-France, des assurés de l’étranger ainsi que d’assurés résidant en France mais en dehors de la région Ile-de-France et dont la pension de retraite a été attribuée pour la première fois par la CNAV Ile-de-France. Elle assure la tenue des comptes des cotisants et des prestations d’action sociale. Depuis le 1er janvier 2020, la CNAV Ile de France gère la liquidation et le paiement des retraites de base des travailleurs indépendants. En outre, la CNAV assure le service des prestations légales et extra légales du régime complémentaire des indépendants (RCI) et le recouvrement des cotisations antérieures à 2008 (y compris pour le régime invalidité), pour le compte du Conseil de la Protection Sociale des Indépendants. Ces opérations relèvent d’une gestion comptable spécifique et sont hors périmètre des comptes annuels de la CNAV.
 
-- En Ile-de-France, elle gère directement la retraite du régime général, en assurant le calcul et le paiement
-
-des retraites des assurés sociaux d’Ile-de-France, des assurés de l’étranger ainsi que d’assurés résidant en France mais en dehors de la région Ile-de-France et dont la pension de retraite a été attribuée pour la première fois par la CNAV Ile-de-France. Elle assure la tenue des comptes des cotisants et des prestations d’action sociale. Depuis le 1er janvier 2020, la CNAV Ile de France gère la liquidation et le paiement des retraites de base des travailleurs indépendants. En outre, la CNAV assure le service des prestations légales et extra légales du régime complémentaire des indépendants (RCI) et le recouvrement des cotisations antérieures à 2008 (y compris pour le régime invalidité), pour le compte du Conseil de la Protection Sociale des Indépendants. Ces opérations relèvent d’une gestion comptable spécifique et sont hors périmètre des comptes annuels de la CNAV.
-
-- En outre, conformément à l’article L. 215-1 du code de la sécurité sociale, la CNAV exerce les autres
-
-missions suivantes : l’enregistrement et le contrôle des données nécessaires à la détermination des droits à retraite des assurés du régime général, ainsi que l’information et le conseil aux assurés et aux employeurs sur la législation vieillesse. Dans le cadre de l’action sociale, elle accompagne les assurés fragilisés par un problème de santé ou de perte d’autonomie. La branche retraite est composée de vingt organismes : la caisse nationale d’assurance vieillesse (CNAV), qui pilote quinze caisses d’assurance retraite et de la santé au travail (CARSAT) et quatre caisses générales de sécurité sociale (CGSS) compétentes en matière d’assurance vieillesse pour les départements d’outre-mer. Les CARSAT et CGSS sont des organismes de droit privé chargés d'une mission de service public, qui ont pour principales missions de préparer et payer les retraites, d’accompagner les assurés fragilisés par un problème de santé ou de perte d’autonomie (action sociale) et, par ailleurs, au titre de la branche des accidents du travail et maladies professionnelles, de prévenir les risques professionnels et d’assurer la santé et la sécurité au travail. Les comptes de la CNAV retracent les avances et dotations des fonds nationaux d’assurance vieillesse, d’action sociale et de gestion administrative, qui couvrent les dépenses des organismes ayant le même objet. Les comptes incluent également les dépenses de la CNAV en tant qu’organisme régional et les opérations financières entre la branche et l’État, les autres régimes, les branches, les caisses nationales et les fonds de financement du risque vieillesse.
+- En outre, conformément à l’article L. 215-1 du code de la sécurité sociale, la CNAV exerce les autres missions suivantes : l’enregistrement et le contrôle des données nécessaires à la détermination des droits à retraite des assurés du régime général, ainsi que l’information et le conseil aux assurés et aux employeurs sur la législation vieillesse. Dans le cadre de l’action sociale, elle accompagne les assurés fragilisés par un problème de santé ou de perte d’autonomie. La branche retraite est composée de vingt organismes : la caisse nationale d’assurance vieillesse (CNAV), qui pilote quinze caisses d’assurance retraite et de la santé au travail (CARSAT) et quatre caisses générales de sécurité sociale (CGSS) compétentes en matière d’assurance vieillesse pour les départements d’outre-mer. Les CARSAT et CGSS sont des organismes de droit privé chargés d'une mission de service public, qui ont pour principales missions de préparer et payer les retraites, d’accompagner les assurés fragilisés par un problème de santé ou de perte d’autonomie (action sociale) et, par ailleurs, au titre de la branche des accidents du travail et maladies professionnelles, de prévenir les risques professionnels et d’assurer la santé et la sécurité au travail. Les comptes de la CNAV retracent les avances et dotations des fonds nationaux d’assurance vieillesse, d’action sociale et de gestion administrative, qui couvrent les dépenses des organismes ayant le même objet. Les comptes incluent également les dépenses de la CNAV en tant qu’organisme régional et les opérations financières entre la branche et l’État, les autres régimes, les branches, les caisses nationales et les fonds de financement du risque vieillesse.
 
 <!-- p. 150 -->
 <!-- entete-page: LES COMPTES ANNUELS DE LA CNAV - ETABLISSEMENT PUBLIC -->
@@ -3774,9 +3766,9 @@ o Le kit prévention Le kit prévention consiste à verser un forfait au retrait
 
 -Un forfait prévention, composé de plusieurs types de prestations, pris en charge à 100% par l’Assurance retraite dans la limite d’un plafond maximum de 500 € par an et par bénéficiaire, - Des heures d’accompagnement et de prévention à domicile, - Un forfait coordination, le cas échéant, pris en charge à 100% par l’Assurance retraite d’un montant de 200 € par an et par bénéficiaire en phase de lancement puis de 150 € par an et par bénéficiaire.
 
-✓ Le forfait prévention versé aux prestataires : Les forfaits préventions notifiés aux prestataires mais non encore payés dans leur intégralité sont à inscrire en provisions pour l’année N. Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits en provision le montant total des forfaits prévention avec date d’effet en année N x taux de réalisation du forfait prévention – montant total des forfaits prévention déjà payés en année N. Par ailleurs, sont inscrits en engagement hors bilan le prorata N+1 de la première année. Le taux de réalisation est le rapport entre les dépenses réalisées et les engagements prévisionnels. Pour les OSCAR 2 ans, à la clôture des comptes de l’année N, sont inscrits en engagement hors bilan, l’intégralité du montant concernant la deuxième année + le prorata N+1 de la première année.
+- Le forfait prévention versé aux prestataires : Les forfaits préventions notifiés aux prestataires mais non encore payés dans leur intégralité sont à inscrire en provisions pour l’année N. Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits en provision le montant total des forfaits prévention avec date d’effet en année N x taux de réalisation du forfait prévention – montant total des forfaits prévention déjà payés en année N. Par ailleurs, sont inscrits en engagement hors bilan le prorata N+1 de la première année. Le taux de réalisation est le rapport entre les dépenses réalisées et les engagements prévisionnels. Pour les OSCAR 2 ans, à la clôture des comptes de l’année N, sont inscrits en engagement hors bilan, l’intégralité du montant concernant la deuxième année + le prorata N+1 de la première année.
 
-✓ Le forfait prévention versé aux bénéficiaires : Pour les OSCAR 1 an, les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes pour leur montant exact. Les dettes sont constituées des forfaits attribués n’ayant pas encore fait l’objet d’un paiement à l’assuré. Un retraitement en charges constatées d’avance doit être réalisé pour la fraction courant sur N+1. Le fait générateur des charges constatées d’avances est la date d’effet de la prestation, elles sont calculées et proratisées selon la durée du plan d’aide. Pour les OSCAR 2 ans, versés en une seule fois, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Pour les OSCAR 2 ans, versés en deux fois : pour le premier versement, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Le second versement est constaté en engagement hors bilan.
+- Le forfait prévention versé aux bénéficiaires : Pour les OSCAR 1 an, les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes pour leur montant exact. Les dettes sont constituées des forfaits attribués n’ayant pas encore fait l’objet d’un paiement à l’assuré. Un retraitement en charges constatées d’avance doit être réalisé pour la fraction courant sur N+1. Le fait générateur des charges constatées d’avances est la date d’effet de la prestation, elles sont calculées et proratisées selon la durée du plan d’aide. Pour les OSCAR 2 ans, versés en une seule fois, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Pour les OSCAR 2 ans, versés en deux fois : pour le premier versement, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Le second versement est constaté en engagement hors bilan.
 
 <!-- p. 172 -->
 <!-- entete-page: ✓ Heures d’accompagnement et de prévention à domicile : -->
@@ -3784,7 +3776,7 @@ o Le kit prévention Le kit prévention consiste à verser un forfait au retrait
 
 Les provisions correspondent aux heures effectuées durant l’exercice pour lesquelles la facture n’a pas été transmise. Le montant des provisions correspond aux engagements des heures des mois partiellement payés auxquels est appliqué un taux de réalisation. Il convient de soustraire à ce montant la partie des engagements déjà payée par les organismes. Le taux de réalisation utilisé pour le calcul des provisions doit porter sur une période considérée comme intégralement payée. Il est donc préférable dans le cas des OSCAR, de s’appuyer sur les taux de réalisation des PAP. [(Total des engagements des heures d’accompagnement des mois partiellement payés) x (Taux de réalisation des heures d’accompagnement de l’exercice N-1)] - [Total des dépenses d’heures d’accompagnement des mois partiellement payés] Pour les OSCAR (1 an ou 2 ans) accordés en fin d’exercice, les heures d’accompagnement qui se déroulent année N+1 voire N+2 sont à constater en Engagements hors bilan (EHB).
 
-✓ Le forfait coordination : Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits : En provisions :
+- Le forfait coordination : Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits : En provisions :
 
 -Montant total des forfaits coordination avec date d’effet en N x taux de réalisation du forfait coordination – montant total des forfaits coordination déjà versés en N = montant total des forfaits coordination non encore payés en N. Pour les OSCAR 2 ans, à la clôture des comptes de l’année N, sont inscrits :
 
@@ -5199,9 +5191,9 @@ Les impôts et taxes affectés augmentent de 1 967,8 M€ en 2025, sous l’effe
 
 - La hausse des autres impôts et taxes de 427,5 M€ incluant :
 
-✓ l’accroissement modéré du niveau de la contribution sur les indemnités versées en cas de mise à la retraite d’un salarié (+ 42 M€), ✓ la contribution sociale de solidarité des sociétés (C3S) (+ 109 M€), en raison de leur base d’imposition correspondant au chiffre d’affaires de l’année 2024, dans un contexte économique comparable à 2023. A noter que depuis 2020, la totalité des recettes C3S est affectée à la CNAV.
+- l’accroissement modéré du niveau de la contribution sur les indemnités versées en cas de mise à la retraite d’un salarié (+ 42 M€), ✓ la contribution sociale de solidarité des sociétés (C3S) (+ 109 M€), en raison de leur base d’imposition correspondant au chiffre d’affaires de l’année 2024, dans un contexte économique comparable à 2023. A noter que depuis 2020, la totalité des recettes C3S est affectée à la CNAV.
 
-✓ l’augmentation du forfait social de + 250,9 M€ et des contributions sur les avantages de retraite et de préretraite (+ 25,5 M€), dans un contexte de croissance de l’activité sensiblement constant.
+- l’augmentation du forfait social de + 250,9 M€ et des contributions sur les avantages de retraite et de préretraite (+ 25,5 M€), dans un contexte de croissance de l’activité sensiblement constant.
 
 Les autres cotisations et contributions affectées s’élèvent à 667,1 M€ en 2025 (contre 514,4 M€ en 2024) et sont composées :
 
@@ -5214,7 +5206,7 @@ Les autres cotisations et contributions affectées s’élèvent à 667,1 M€ e
 <!-- p. 238 -->
 <!-- pied-page: 238 États financiers combinés de la branche retraite et des comptes annuels de la Caisse nationale -->
 
-###### ❖ Assurance Vieillesse des Parents au Foyer et Assurance Vieillesse des Aidants (CNAF)
+- Assurance Vieillesse des Parents au Foyer et Assurance Vieillesse des Aidants (CNAF)
 
 Les produits de l’exercice correspondent aux cotisations relatives à l’année de validité 2025 et à des régularisations relatives à des années de validité antérieures (2022 à 2024). Les produits AVPF-AVA s’élèvent à 5 559,5 M€ en 2025 contre 5 533,9 M€ en 2024 soit une hausse de 0,5 % (25,6 M€).
 
@@ -5252,7 +5244,7 @@ comptabilisés en 2025 :
 
 Les créances sur la CNAF sont retracées dans la note 12.5.3 et la dette dans la note 19.9.4
 
-###### ❖ Prise en charge de cotisations par le FSV
+###### Prise en charge de cotisations par le FSV
 
 En application de l’article L. 135-2 du code de la sécurité sociale, le FSV compense financièrement l’absence de cotisations au titre de périodes non travaillées mais assimilées à des périodes de cotisations à hauteur de 15 690,8 M€ en 2025 contre 15 063,8 M€ en 2024.
 
@@ -5274,9 +5266,7 @@ L’évolution de la prise en charge des cotisations par le FSV est de + 627 M�
 
 Le FSV prend en charge plusieurs prestations non contributives du régime général pour un montant de 4 193,5 M€ en 2025 contre 3 914,5 M€ en 2024, soit une augmentation de 279 M€ (+7,1 %) qui s’explique pour l’essentiel par :
 
-✓ L’augmentation de l’ASPA de 334,4 M€ compensée par la diminution des autres anciennes allocations
-
-servies en 2025 pour un montant total de 55,4 M€. En effet, les anciennes allocations ne sont plus attribuées depuis le 1er janvier 2006 en raison de la réforme du minimum vieillesse et de la mise en place de l’ASPA et de l’ASI. Ainsi, le nombre de retraités en étant bénéficiaires diminue chaque année.
+- L’augmentation de l’ASPA de 334,4 M€ compensée par la diminution des autres anciennes allocations servies en 2025 pour un montant total de 55,4 M€. En effet, les anciennes allocations ne sont plus attribuées depuis le 1er janvier 2006 en raison de la réforme du minimum vieillesse et de la mise en place de l’ASPA et de l’ASI. Ainsi, le nombre de retraités en étant bénéficiaires diminue chaque année.
 
 <!-- tableau id=p240-t279 pages=240 unite="(en millions d'euros)" -->
 | PRISE EN CHARGE DE PRESTATIONS DU REGIME GENERAL - au titre du minimum vieillesse Allocation supplémentaire article L.815-2 ancien Majoration de pension article L.814-2 ancien Allocation mère de famille Allocation aux vieux travailleurs salariés / allocation viagère aux rapatriés Allocation de solidarité aux personnes âgées (Art L 815-1 et suivants) | 2025 › 4 193,5 381,8 168,6 0,7 1,2 3 641,2 | 2024 › 3 914,5 416,3 189,1 0,8 1,5 3 306,8 | Evolution en % › 7,1 - 8 ,3 - 10,8 - 12,5 - 20,0 10,1 |
@@ -5343,7 +5333,7 @@ Ce produit de 139 M€ correspond à la contribution de l’AGIRC-ARRCO en lien 
 
 Ces produits correspondent aux rétablissements dans les droits au régime général à la charge des régimes civils. Ils sont recouvrés par les URSSAF et notifiés par l’ACOSS. Ces transferts s’élèvent à 40,4 M€ en 2025 contre 41 M€ en 2024.
 
-❖ Au titre des transferts de droit à pension (militaire) et autre :
+- Au titre des transferts de droit à pension (militaire) et autre :
 
 Le poste « Contributions publiques » s’élève à 47,2 M€ en 2025 contre 69,8 M€ en 2024 et correspond essentiellement :
 
@@ -5351,7 +5341,7 @@ Le poste « Contributions publiques » s’élève à 47,2 M€ en 2025 contre 6
 
 -au dispositif d’ouverture de droit à la retraite pour les sportifs de haut niveau amateurs (Cf. note 6),  1 M€ en 2025 contre 2 M€ en 2024.
 
-❖ Au titre de l’équilibre des régimes spéciaux fermés : Le poste s’élève à 4 991,3 M€ en 2025 et correspond à la compensation financière de l’Etat au titre des dotations d’équilibre des régimes spéciaux fermés.
+- Au titre de l’équilibre des régimes spéciaux fermés : Le poste s’élève à 4 991,3 M€ en 2025 et correspond à la compensation financière de l’Etat au titre des dotations d’équilibre des régimes spéciaux fermés.
 
 <!-- tableau id=p242-t581 pages=242 unite="(en millions d'euros)" -->
 Le tableau ci-dessous retrace l’évolution et la composition des divers produits techniques :

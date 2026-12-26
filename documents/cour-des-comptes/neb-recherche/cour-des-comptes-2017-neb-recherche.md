@@ -2321,15 +2321,11 @@ I) La répartition des dotations en 2017
 
 L’allocation des moyens aux établissements de l’enseignement supérieur s’est inscrite dans un paysage qui a évolué avec :
 
-- l’accession aux responsabilités et compétences élargies (RCE) au 1er janvier 2017 de
-
-la ComUE de Lyon et de la ComUE de Lille, - la fusion de l’ENSCI Limoges et l’université de Limoges, - la fusion des universités de Clermont-Ferrand I et II, - la répartition des 100 millions d’euros au titre de la démographie étudiante.
+- l’accession aux responsabilités et compétences élargies (RCE) au 1er janvier 2017 de la ComUE de Lyon et de la ComUE de Lille, - la fusion de l’ENSCI Limoges et l’université de Limoges, - la fusion des universités de Clermont-Ferrand I et II, - la répartition des 100 millions d’euros au titre de la démographie étudiante.
 
 Une dotation de 100 millions d’euros a été votée en LFI 2017 pour accompagner les établissements face à l’augmentation du nombre d’étudiants. Cette dotation de 100 M€ a fait l’objet d’une répartition par catégories d’établissements et selon des critères différenciés :
 
-- 75 M€ pour les universités et assimilés 80 : une dotation minimale a été arrêtée à
-
-hauteur de 200 K€ par établissement. Le solde a fait l’objet d’une répartition à partir de l’évolution constatée des effectifs étudiants entre les années universitaires 2013-2014 (année de référence) et 2015-2016 81 ;
+- 75 M€ pour les universités et assimilés 80 : une dotation minimale a été arrêtée à hauteur de 200 K€ par établissement. Le solde a fait l’objet d’une répartition à partir de l’évolution constatée des effectifs étudiants entre les années universitaires 2013-2014 (année de référence) et 2015-2016 81 ;
 
 - 5 M€ pour les écoles d’ingénieurs : une dotation minimale a été arrêté à hauteur de
 
@@ -2342,13 +2338,9 @@ de 50 K€ par établissement. Le solde a fait l’objet d’une répartition se
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
 
-- 5 M€ pour la politique de site : sur la base de la dotation cible, chaque regroupement
+- 5 M€ pour la politique de site : sur la base de la dotation cible, chaque regroupement s’est vu allouer une enveloppe de 200 K€ ;
 
-s’est vu allouer une enveloppe de 200 K€ ;
-
-- le solde a été attribué dans le cadre de divers programmes spécifiques (notamment le
-
-dispositif d’accueil des chercheurs en danger) ainsi que d’appels à manifestations d’intérêt.
+- le solde a été attribué dans le cadre de divers programmes spécifiques (notamment le dispositif d’accueil des chercheurs en danger) ainsi que d’appels à manifestations d’intérêt.
 
 La répartition des 1 000 dernières créations d’emplois sur le quinquennat 2013-2017
 
@@ -2384,19 +2376,13 @@ MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
 - la création de la Comue Centre Val de Loire ;
 
-- le passage aux responsabilités et compétences élargies de la Comue Université Côte
-
-d’Azur.
+- le passage aux responsabilités et compétences élargies de la Comue Université Côte d’Azur.
 
 En 2018, des dotations complémentaires aux opérateurs seront allouées en compensation de diverses décisions nationales impactant leurs charges.
 
 Les modalités de compensation aux opérateurs restent inchangées pour :
 
-- la poursuite du plan de résorption de l’emploi précaire : le financement des
-
-titularisations  Sauvadet, - la poursuite du financement de la hausse du point d’indice, - le protocole sur les parcours, carrières et rémunérations (PPCR) : le financement des
-
-extensions en année pleine des mesures intervenues en septembre 2017.
+- la poursuite du plan de résorption de l’emploi précaire : le financement des titularisations Sauvadet, - la poursuite du financement de la hausse du point d’indice, - le protocole sur les parcours, carrières et rémunérations (PPCR) : le financement des extensions en année pleine des mesures intervenues en septembre 2017.
 
 Le financement du glissement vieillissement technicité (GVT)
 

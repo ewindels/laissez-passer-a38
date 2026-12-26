@@ -1926,11 +1926,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 17 901 422 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5280,11 +5276,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | -688 100 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7328,7 +7320,7 @@ En 2024, le périmètre du programme 151 n’a pas évolué. Les crédits ouvert
 
 En prenant en compte l’intégralité des mouvements de crédits intervenus durant l’exercice de 2024 (reports, transferts, annulations, dégel, détaillés dans la justification au premier euro), les crédits disponibles s’établissaient à 162,25 M€ en AE et 162,84 M€ en CP. 95 % des crédits en AE et 93,9 % des crédits en CP (154,16 M€ en AE et 152,84 M€ en CP) ont été consommés au cours d’un exercice budgétaire marqué par les éléments suivants :
 
-##### • Aide à la scolarité et accès à la langue française
+##### Aide à la scolarité et accès à la langue française
 
 En LFI 2024, dans un contexte de fortes pressions à la hausse sur les bourses, la dotation pour les bourses scolaires a été portée à 118 M€ afin d’assurer le meilleur niveau d’accompagnement des familles. Toutefois, l’année 2024 a été marquée par une sous-exécution importante avec un versement à l’Agence pour l’enseignement français à l’étranger (AEFE) ramené à 105,2 M€ en raison notamment du sur-calibrage de la dotation et de la baisse du nombre d’élèves boursiers. Par ailleurs, les crédits disponibles (après application de la réserve) pour l’aide aux élèves en situation de handicap (AESH) se sont avérés insuffisants pour répondre au nombre plus élevé de demandes d’accompagnement : la dotation pour l’AESH a été portée à 2,41 M€ grâce au redéploiement de 0,99 M€ depuis l’enveloppe des bourses scolaires. Ce dispositif a bénéficié à 474 élèves en 2024.
 
@@ -7347,7 +7339,7 @@ En outre, le dispositif expérimental « Pass enfance langue française » a ét
 
 - Élections En LFI 2024, un budget de 5,9 M€ Hors Titre 2 (dont 4,4 M€ de transfert en base du MI) était prévu pour l’organisation des élections européennes. Les dépenses pour ces élections se sont élevées à 6,5 M€ Hors Titre 2 et conformément à la clé de répartition des coûts, le MI a procédé à un transfert complémentaire en gestion de 1,1 M€ afin de rembourser au MEAE la part lui incombant. Le coût de l’organisation des élections législatives anticipées, non budgété en LFI 2024, s’est élevé à 5,4 M€ Hors Titre 2 dont 1,17 M€ à la charge du MEAE et 4,23 M€ relevant de la quote-part du MI. Le MI n’ayant finalement pas été en capacité de procéder au remboursement des dépenses lui incombant, le dégel partiel de la réserve de précaution a été effectué (4,23 M€).
 
-##### • Frais de justice liés au contentieux visas
+##### Frais de justice liés au contentieux visas
 
 En 2024, afin de poursuivre la résorption du stock de dossiers et de traiter le flux annuel de nouveaux dossiers, les crédits ont été portés à hauteur de 2,58 M€ en LFI, complétés par un remboursement de 1,69 M€ du ministère de l’Intérieur en atténuation de dépenses, ce qui a permis de réduire de façon significative le nombre de dossiers en stock. Dans le cadre de la démarche de performance, le programme 151 s’est vu attribuer deux objectifs dont les accomplissements sont évalués à la fois en administration centrale et à l’étranger :
 
@@ -8254,11 +8246,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 60 703 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

@@ -366,9 +366,7 @@ Sur le programme 102, les reports sont en baisse, concernant les CP : 75,29 M€
 
 - la dernière facture relative au volet « allocation » de l’accompagnement intensif des jeunes (AIJ) versée par Pôle Emploi pour 7 M€ en AE et en CP ;
 
-- les projets immobiliers de l’Etablissement pour l’insertion dans l’emploi
-
-(Epide) financés dans le cadre du plan d’investissement dans les compétences pour 10,7 M€ de CP ;
+- les projets immobiliers de l’Etablissement pour l’insertion dans l’emploi (Epide) financés dans le cadre du plan d’investissement dans les compétences pour 10,7 M€ de CP ;
 
 - l’insertion par le travail indépendant : 3,7 M€ en CP uniquement afin de payer le solde de la convention passée avec BPI France sur le volet « accompagnement des porteurs de projets ».
 
@@ -1129,9 +1127,7 @@ Les dépenses de fonctionnement exécutées en 2023 sur le programme 111 s’ét
 
 - des subventions pour charges de service public des opérateurs : 9,8 M€ pour l’Agence nationale pour l’amélioration des conditions de travail (Anact) et 8,2 M€ pour l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses)en AE et en CP, chiffres stables par rapport à 2022, et une ligne supplémentaire de 8,23 M€ pour le regroupement avec les agences régionales pour l’amélioration des conditions de travail ;
 
-- des crédits d’intervention alloués au fonds pour l’amélioration des conditions de travail
-
-(Fact) (3,8 M€ en AE et en CP, dont le montant a été doublé à la suite de la réforme santé au travail de 2021) et aux institut du travail (1,25 M€ en CP, déclinant les 4,2 M€ engagés en 2021) ;
+- des crédits d’intervention alloués au fonds pour l’amélioration des conditions de travail (Fact) (3,8 M€ en AE et en CP, dont le montant a été doublé à la suite de la réforme santé au travail de 2021) et aux institut du travail (1,25 M€ en CP, déclinant les 4,2 M€ engagés en 2021) ;
 
 - des dépenses relatives au développement et à la maintenance des systèmes d’information des élections syndicales et patronales (1,5 M€ en CP) et au soutien aux acteurs du dialogue social (1,8 M€ en AE ; 2,2 M€ en CP).
 
@@ -1914,9 +1910,7 @@ Enfin, deux opérateurs sont rattachés à titre subsidiaire à la mission Trava
 
 - le Centre d’études et de recherches sur les qualifications (Céreq) rattaché à titre principal au programme 214 - Soutien de la politique de l’Éducation nationale de la mission Éducation nationale. Il bénéficie au titre du programme 155 d’une SCSP à hauteur de 0,9 M€ en 2023, stable depuis huit ans ;
 
-- l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail
-
-(Anses, rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales) ; elle bénéficie au titre du programme 111 d’une SCSP de 8,2 M€ en 2023, stable par rapport aux années précédentes.
+- l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (Anses, rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales) ; elle bénéficie au titre du programme 111 d’une SCSP de 8,2 M€ en 2023, stable par rapport aux années précédentes.
 
 <!-- p. 77 -->
 
@@ -2425,9 +2419,7 @@ La majorité des dépenses de formation professionnelle est prise en charge par 
 
 - une aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation (sur le modèle de l’aide exceptionnelle aux employeurs d’apprentis) ;
 
-- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi
-
-(FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
+- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi (FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
 
 - les subventions pour charges de service public (SCSP) versées à l’agence nationale pour la formation professionnelle des adultes (Afpa) et à Centre Inffo ;
 

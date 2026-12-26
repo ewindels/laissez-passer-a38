@@ -936,9 +936,9 @@ Recommandation  n° 8 : Faire évoluer le portage national du dossier�
 
 #### Centrer l’action du pilotage national sur :
 
-#### – la mutualisation des pratiques d’accompagnement efficaces, en s’appuyant sur les actions départementales et de circonscription ayant permis de faire évoluer significativement les résultats aux évaluations nationales en éducation prioritaire ;
+- la mutualisation des pratiques d’accompagnement efficaces, en s’appuyant sur les actions départementales et de circonscription ayant permis de faire évoluer significativement les résultats aux évaluations nationales en éducation prioritaire ;
 
-#### – l’accompagnement renforcé des académies et des départements pour lesquels la mesure ne se traduit pas par les évolutions de résultats escomptées.
+- l’accompagnement renforcé des académies et des départements pour lesquels la mesure ne se traduit pas par les évolutions de résultats escomptées.
 
 ## 2.3. Les recrutements d’enseignants sur postes spécifiques n’ont pas convaincu la mission, mais les directeurs, eux, doivent être recrutés sur des postes spécifiques
 
@@ -992,13 +992,13 @@ Enfin, de nombreux enseignants de classes dédoublées de CP ayant sig
 
 #### Recommandation n° 14 : Renforcer la formation des enseignants, en privilégiant plusieurs types de formations :
 
-#### – les formations départementales sur temps scolaire ou dans le cadre des animations pédagogiques pour les enseignants prenant en charge pour la première fois une classe dédoublée ;
+- les formations départementales sur temps scolaire ou dans le cadre des animations pédagogiques pour les enseignants prenant en charge pour la première fois une classe dédoublée ;
 
-#### – les formations départementales sur temps scolaire pour tous les enseignants de classes dédoublées d’un niveau donné ;
+- les formations départementales sur temps scolaire pour tous les enseignants de classes dédoublées d’un niveau donné ;
 
-#### – les formations départementales sur temps scolaire pour un public désigné ou les animations pédagogiques mises en place spécifiquement pour certaines écoles en s’appuyant sur les résultats aux évaluations nationales des années précédentes ;
+- les formations départementales sur temps scolaire pour un public désigné ou les animations pédagogiques mises en place spécifiquement pour certaines écoles en s’appuyant sur les résultats aux évaluations nationales des années précédentes ;
 
-#### – les animations pédagogiques destinées à un niveau unique permettant de s’y consacrer pleinement (par exemple, « l’écrit en grande section », « l’introduction du système de numération décimale au CP », etc.).
+- les animations pédagogiques destinées à un niveau unique permettant de s’y consacrer pleinement (par exemple, « l’écrit en grande section », « l’introduction du système de numération décimale au CP », etc.).
 
 Afin de permettre aux IEN de cibler de façon pertinente les écoles ayant des besoins d’accompagnement particuliers,  la  mission  ne  peut  que  renouveler  les  recommandations  de  rapports  d’inspection  générale précédents  invitant  à  mettre  à  disposition  des  IEN  des  outils  d’exploitation  des  évaluations  nationales pertinents permettant notamment une prise de recul sur les résultats de chaque école en prenant en compte son indice de position sociale (IPS) et les résultats de plusieurs années consécutives, tout en s’appuyant sur les résultats au niveau national (REP+, REP, HEP).
 
@@ -1017,17 +1017,17 @@ La revalorisation des CPC des circonscriptions ayant des écoles en é
 
 #### Recommandation n° 15 : Repositionner les accompagnements des classes dédoublées comme une priorité des équipes des circonscriptions ayant des écoles en éducation prioritaire. Veiller à ce que ces accompagnements comprennent les gages d’efficacité suivants :
 
-#### – l’engagement personnel de l’IEN dans ces accompagnements pour montrer l’importance accordée à ces temps d’échanges ;
+- l’engagement personnel de l’IEN dans ces accompagnements pour montrer l’importance accordée à ces temps d’échanges ;
 
-#### – une organisation collective de l’accompagnement, sans entretien individuel mais avec échange collectif permettant de renforcer les actions d’équipes au sein de l’école ;
+- une organisation collective de l’accompagnement, sans entretien individuel mais avec échange collectif permettant de renforcer les actions d’équipes au sein de l’école ;
 
-#### – des observations structurées à partir de protocoles construits au niveau départemental ou académique, adaptés au niveau de classe visité et à la période de l’année durant laquelle l’accompagnement est mis en place ;
+- des observations structurées à partir de protocoles construits au niveau départemental ou académique, adaptés au niveau de classe visité et à la période de l’année durant laquelle l’accompagnement est mis en place ;
 
-#### – la réalisation et la diffusion d’un compte rendu écrit des échanges, systématiquement rédigé à l’issue de chaque accompagnement d’équipe ;
+- la réalisation et la diffusion d’un compte rendu écrit des échanges, systématiquement rédigé à l’issue de chaque accompagnement d’équipe ;
 
-#### – la mise en place de plusieurs observations tout au long de l’année afin de pouvoir suivre les évolutions du travail mené dans les classes ;
+- la mise en place de plusieurs observations tout au long de l’année afin de pouvoir suivre les évolutions du travail mené dans les classes ;
 
-#### – le ciblage d’écoles et de thématiques d’observations, en s’appuyant sur les résultats des élèves aux évaluations nationales des trois ou quatre dernières années.
+- le ciblage d’écoles et de thématiques d’observations, en s’appuyant sur les résultats des élèves aux évaluations nationales des trois ou quatre dernières années.
 
 ## 2.7. Les équipes d’écoles en éducation prioritaire ayant des projets de structures ou d’organisations innovantes intéressantes doivent être accompagnées pour mener des expérimentations
 

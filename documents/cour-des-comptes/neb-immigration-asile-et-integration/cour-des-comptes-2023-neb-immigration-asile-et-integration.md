@@ -292,9 +292,7 @@ En 2021 et 2022, le plan de relance a affecté les crédits de la mission, pour 
 
 AE et 18,1 M€ en CP en 2021, puis 18,1 M€ en CP en 2022 ;
 
-- par une imputation directe du programme 363 aux programmes 104 et 303 en 2022
-
-(« relance 2022 »), à hauteur de 19,9 M€ en AE et 16 M€ en CP.
+- par une imputation directe du programme 363 aux programmes 104 et 303 en 2022 (« relance 2022 »), à hauteur de 19,9 M€ en AE et 16 M€ en CP.
 
 Au moment de la programmation 2023, les mesures financées en 2022 via les crédits « relance » ont été soclées, et donc pérennisées au sein de la mission.
 
@@ -464,9 +462,7 @@ Ces crédits disponibles ont été constitués par :
 
 - des crédits disponibles de l’ADA des demandeurs d’asile libres d’emplois (17,2 M€ en AE et 41,8 M€ en CP) ;
 
-- le dégel des mises en réserves de l’ADA (18,2 M€ en AE et 18,1 M€ en CP), de l’Ofpra
-
-(4,6 M€ en CP), de l’Huda (7,2 M€ en CP) et des CAES (5 M€ en CP) ;
+- le dégel des mises en réserves de l’ADA (18,2 M€ en AE et 18,1 M€ en CP), de l’Ofpra (4,6 M€ en CP), de l’Huda (7,2 M€ en CP) et des CAES (5 M€ en CP) ;
 
 - le dégel des mises en réserves des autres actions, 01, 03 et 04 du programme 303 (14 M€ en AE et 11,8 M€ en CP) ;
 

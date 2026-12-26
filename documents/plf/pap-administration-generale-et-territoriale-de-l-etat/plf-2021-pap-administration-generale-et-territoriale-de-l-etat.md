@@ -5213,8 +5213,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2020 est
 
 - 10 M€ au titre des marchés pluriannuels de fluides dont l’engagement est intervenu en 2019.
 
-•
-
 <!-- p. 132 -->
 <!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 

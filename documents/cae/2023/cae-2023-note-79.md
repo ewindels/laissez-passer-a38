@@ -457,9 +457,7 @@ différence de valeur ajoutée en %
 
 -1
 
-- 5 - 4 - 3 - 2 - 1 0 1 2 3 5 4
-
-année
+- 5 - 4 - 3 - 2 - 1 0 1 2 3 5 4 année
 
 ##### Panel B : différence de rémunération moyenne (en %) entre
 
@@ -486,9 +484,7 @@ différence de rémunération moyenne en %
 
 -1
 
-- 5 - 4 - 3 - 2 - 1 0 1 2 3 5 4
-
-é
+- 5 - 4 - 3 - 2 - 1 0 1 2 3 5 4 é
 
 Sources : calculs auteurs.
 

@@ -1253,7 +1253,10 @@ Le FIPJ a permis de financer en 2011 : - des actions (prévention ou accompagnem
 <!-- p. 43 -->
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 102 Accès et retour à l’emploi 43 -->
 
-Mise en œuvre des dispositifs de « deuxième chance » ● L’établissement public d’insertion de la défense (EPIDe) Au 31 décembre 2011, l’EPIDe compte 20 centres et a accueilli en moyenne annuelle 2 047 jeunes (3 269 entrées et 3 195 sorties), ce qui correspond à l’objectif fixé par le Contrat d’objectif et de moyens (COM) signé le 2 février 2009 entre l’établissement et ses ministères de tutelle. Le taux de sorties positives (CDD de moins de 6 mois, intérim, formation) de ce dispositif est de 44 %, soit 4 points de plus que l’objectif prévisionnel et 5 points de plus qu’en 2010, sur un total des jeunes sortis au 31 décembre 2011 de 3 200 (contre 3 019 en 2010). Cette performance est le résultat de la professionnalisation de l’EPIDe (individualisation de l’accompagnement des jeunes, accent mis sur l’accompagnement vers l’emploi et la formation, reconnaissance de l’EPIDE par les entreprises et les partenaires du SPE) et d’un pilotage rapproché de la part de ses tutelles. Cette performance ne se retrouve cependant pas dans les sorties pour emploi durable (CDD de plus de 6 mois, CDI) qui plafonnent à 22 %, ce score restant identique à celui observé en 2010 et de 8 inférieur à l’objectif consigné dans le PAP. Ce résultat est à contextualiser au regard de la situation économique qui n’a pas évolué favorablement, contrairement à ce que pouvait laisser entendre les signes de reprise perçus au premier semestre 2010 et qui favorise plutôt l’accès à des contrats d’intérim ou de courte durée que les contrats plus longs. Les publics les plus éloignés de l’emploi, cibles privilégiées de l’EPIDe (90 % des jeunes sont d’un niveau de qualification inférieur au CAP/BEP et 20 % sont illettrés), ont été particulièrement touchés dans ce contexte. ● Le contrat d’autonomie La politique menée depuis 2008 ayant pour objectif de réduire l’écart d'accès à l'emploi des jeunes issus des quartiers prioritaires de la politique de la ville avec les autres territoires urbains a été saluée lors du comité interministériel des villes réuni le 18 février 2011 sous la présidence du Premier ministre. Au regard des résultats favorables constatés, il a été décidé de prolonger le contrat d'autonomie pour un nouvel objectif de 15 000 entrées sur 12 territoires et pour une période de 36 mois. Les objectifs d’entrées pour l’année 2011 ont été atteints. En effet, 43 962 contrats ont été signés depuis le début du dispositif dont 7 760 en 2011. Les sorties positives représentent quant à elles 49 % du total des sorties et les sorties en emploi durable atteignent 26 %. Les objectifs d’entrées des publics de niveau infra V ont été atteints puisqu’ils représentent 49 %, le cœur de cible est donc conforme aux attentes du marché de la première génération. L’objectif de 50 % est d’ailleurs maintenu dans le second. Les modalités novatrices d’accompagnement mises en œuvre par des organismes privés de placement, et pilotées au plus près du territoire au sein du SPE et des comités de pilotage dédiés, ont permis d’atteindre les objectifs. En 2011, les actions de prospection notamment menées par ces opérateurs auront permis de toucher 73% de publics non connus du SPE. ● Écoles de la deuxième chance Afin de soutenir les programmes de formation pour les jeunes sortis sans qualification du système scolaire, l’État a souhaité contribuer financièrement, à compter de 2009, au déploiement des E2C sur le territoire. Dans le cadre d’un partenariat renforcé avec les conseils régionaux, acteurs pivots de la formation professionnelle, et avec l’ensemble des partenaires locaux, l’objectif cible est d’atteindre une capacité d’accueil de 12 000 places et de tendre vers un maillage territorial complet et équilibré, dans une logique de cohérence et de complémentarité de l’action publique en faveur des jeunes en difficulté d’insertion professionnelle et sociale. Depuis 2009, le réseau des E2C s’est développé de façon soutenue.
+Mise en œuvre des dispositifs de « deuxième chance » ● L’établissement public d’insertion de la défense (EPIDe) Au 31 décembre 2011, l’EPIDe compte 20 centres et a accueilli en moyenne annuelle 2 047 jeunes (3 269 entrées et 3 195 sorties), ce qui correspond à l’objectif fixé par le Contrat d’objectif et de moyens (COM) signé le 2 février 2009 entre l’établissement et ses ministères de tutelle. Le taux de sorties positives (CDD de moins de 6 mois, intérim, formation) de ce dispositif est de 44 %, soit 4 points de plus que l’objectif prévisionnel et 5 points de plus qu’en 2010, sur un total des jeunes sortis au 31 décembre 2011 de 3 200 (contre 3 019 en 2010). Cette performance est le résultat de la professionnalisation de l’EPIDe (individualisation de l’accompagnement des jeunes, accent mis sur l’accompagnement vers l’emploi et la formation, reconnaissance de l’EPIDE par les entreprises et les partenaires du SPE) et d’un pilotage rapproché de la part de ses tutelles. Cette performance ne se retrouve cependant pas dans les sorties pour emploi durable (CDD de plus de 6 mois, CDI) qui plafonnent à 22 %, ce score restant identique à celui observé en 2010 et de 8 inférieur à l’objectif consigné dans le PAP. Ce résultat est à contextualiser au regard de la situation économique qui n’a pas évolué favorablement, contrairement à ce que pouvait laisser entendre les signes de reprise perçus au premier semestre 2010 et qui favorise plutôt l’accès à des contrats d’intérim ou de courte durée que les contrats plus longs. Les publics les plus éloignés de l’emploi, cibles privilégiées de l’EPIDe (90 % des jeunes sont d’un niveau de qualification inférieur au CAP/BEP et 20 % sont illettrés), ont été particulièrement touchés dans ce contexte.
+
+- Le contrat d’autonomie La politique menée depuis 2008 ayant pour objectif de réduire l’écart d'accès à l'emploi des jeunes issus des quartiers prioritaires de la politique de la ville avec les autres territoires urbains a été saluée lors du comité interministériel des villes réuni le 18 février 2011 sous la présidence du Premier ministre. Au regard des résultats favorables constatés, il a été décidé de prolonger le contrat d'autonomie pour un nouvel objectif de 15 000 entrées sur 12 territoires et pour une période de 36 mois. Les objectifs d’entrées pour l’année 2011 ont été atteints. En effet, 43 962 contrats ont été signés depuis le début du dispositif dont 7 760 en 2011. Les sorties positives représentent quant à elles 49 % du total des sorties et les sorties en emploi durable atteignent 26 %. Les objectifs d’entrées des publics de niveau infra V ont été atteints puisqu’ils représentent 49 %, le cœur de cible est donc conforme aux attentes du marché de la première génération. L’objectif de 50 % est d’ailleurs maintenu dans le second. Les modalités novatrices d’accompagnement mises en œuvre par des organismes privés de placement, et pilotées au plus près du territoire au sein du SPE et des comités de pilotage dédiés, ont permis d’atteindre les objectifs. En 2011, les actions de prospection notamment menées par ces opérateurs auront permis de toucher 73% de publics non connus du SPE.
+- Écoles de la deuxième chance Afin de soutenir les programmes de formation pour les jeunes sortis sans qualification du système scolaire, l’État a souhaité contribuer financièrement, à compter de 2009, au déploiement des E2C sur le territoire. Dans le cadre d’un partenariat renforcé avec les conseils régionaux, acteurs pivots de la formation professionnelle, et avec l’ensemble des partenaires locaux, l’objectif cible est d’atteindre une capacité d’accueil de 12 000 places et de tendre vers un maillage territorial complet et équilibré, dans une logique de cohérence et de complémentarité de l’action publique en faveur des jeunes en difficulté d’insertion professionnelle et sociale. Depuis 2009, le réseau des E2C s’est développé de façon soutenue.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Accès et retour à l’emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
@@ -1530,7 +1533,9 @@ Les crédits inscrits en LFI 2011 étaient de 1 761,62 M€ en autorisations d�
 
 Cependant, dans le cadre du passage à l’application Chorus, des retraits d’engagement sur années antérieures ont été réalisés à hauteur de 66,46 M€. Une fois neutralisés les effets de ces opérations, la dépense en autorisation d’engagement au titre de l’action 1 pour 2011 est de 1 813,61 M€.
 
-Ces crédits couvrent la participation de l’État : ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1569,01 M€ en autorisations d’engagement et en crédits de paiement au financement :
+Ces crédits couvrent la participation de l’État :
+
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant de 1569,01 M€ en autorisations d’engagement et en crédits de paiement au financement :
 
 -du régime de solidarité d'indemnisation du chômage pour un montant de 1 159,34 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ; - des allocations en faveur des demandeurs d’emploi en formation (AFDEF) et de la rémunération de fin de formation (R2F) pour un montant de 121,92 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations équivalent retraite (AER) et allocations transitoires de solidarité (ATS) pour un montant de 228,94 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations temporaires de crise pour un montant de 14,07 M€ en autorisations d’engagement et en crédits de paiement ; - des allocations temporaires d’attente pour un montant de 38,19 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1539,7 +1544,7 @@ Ces crédits couvrent la participation de l’État : ● au niveau de la sous-a
 
 -des allocations complémentaires pour un montant de 1,53 M€ en autorisations d’engagement et en crédits de paiement ; - du fonds intermittents provisoires pour un montant de 5,02 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● au niveau de la sous-action 2 « coordination du service public de l’emploi » pour un montant de 244,6 M€ en autorisations d’engagement et de 229,49 M€ en crédits de paiement au financement :
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » pour un montant de 244,6 M€ en autorisations d’engagement et de 229,49 M€ en crédits de paiement au financement :
 
 -de l’accompagnement formation des demandeurs d’emploi pour un montant de 110 M€ en autorisations d’engagement et en crédits de paiement ; - de la subvention à l’association nationale pour la formation professionnelle des adultes (AFPA) pour un montant de 58,15 M€ en autorisations d’engagement et 57,91 M€ en crédits de paiement ; - des maisons de l'emploi pour un montant de 76,45 M€ en autorisations d’engagement et de 61,58 M€ en crédits de paiement. SOUS ACTION 1 : INDEMNISATION DES DEMANDEURS D’EMPLOI
 
@@ -1557,7 +1562,9 @@ Le Fonds de solidarité rassemble les moyens de financement des allocations de s
 | ››› B3 | Subvention État (1) + (2) – (3) – (4) | 1 146,25 M€ | 1 159,34 M€ |
 <!-- /tableau -->
 
-Ce solde positif correspond à la couverture des frais de fonctionnement, de personnel et d’investissement pour un résultat définitif d’apport au fonds de roulement de 254,55 M€ (cf. volet opérateurs). Les crédits inscrits en LFI 2011 s’élevaient à 1 146,26 M€ en autorisations d’engagement et en crédits de paiement. Les crédits versés en 2011 au Fonds de solidarité s’établissent au total à 1 159,34 M€. Les éléments de justification, par dispositif, de la participation de l'État au financement du régime de solidarité d'indemnisation du chômage sont détaillés ci-après. ● (A) L’allocation de solidarité spécifique (ASS)
+Ce solde positif correspond à la couverture des frais de fonctionnement, de personnel et d’investissement pour un résultat définitif d’apport au fonds de roulement de 254,55 M€ (cf. volet opérateurs). Les crédits inscrits en LFI 2011 s’élevaient à 1 146,26 M€ en autorisations d’engagement et en crédits de paiement. Les crédits versés en 2011 au Fonds de solidarité s’établissent au total à 1 159,34 M€. Les éléments de justification, par dispositif, de la participation de l'État au financement du régime de solidarité d'indemnisation du chômage sont détaillés ci-après.
+
+- (A) L’allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p050-t634 pages=50 -->
 | Allocation de solidarité spécifique (ASS) | LFI 2011 | Réalisé 2011 |
@@ -1572,7 +1579,7 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 <!-- p. 51 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 51 -->
 
-### ● (B) L’allocation équivalent retraite (AER)
+### (B) L’allocation équivalent retraite (AER)
 
 <!-- tableau id=p051-t142 pages=51 -->
 ● (B) L’allocation équivalent retraite (AER)
@@ -1584,7 +1591,9 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 | Montants des allocations (3) = (1) × (2) × 365 jours | 297,45 M€ | 280,67 M€ |
 <!-- /tableau -->
 
-(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’AER n’enregistre plus d’entrées depuis le 1er janvier 2009. Le nombre de sorties du dispositif a été sous-évalué, entraînant une sous-consommation de 17 M€ par rapport aux crédits prévus en loi de finances initiale. ● (C) L’allocation de fin de formation (AFF)
+(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’AER n’enregistre plus d’entrées depuis le 1er janvier 2009. Le nombre de sorties du dispositif a été sous-évalué, entraînant une sous-consommation de 17 M€ par rapport aux crédits prévus en loi de finances initiale.
+
+- (C) L’allocation de fin de formation (AFF)
 
 <!-- tableau id=p051-t289 pages=51 -->
 | AFF (Stock uniquement) | LFI 2011 | Réalisé 2011 |
@@ -1594,7 +1603,9 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 | Coût total AFF (3) = (1) x (2) x 273,75 jours | 45,47 M€ | 63,88 M€ |
 <!-- /tableau -->
 
-(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’écart à la prévision initiale sur ce dispositif s’explique par une diminution plus lente que prévue du stock de bénéficiaires de l’AFF. En effet, il peut exister un délai important entre le fait générateur d’ouverture des droits (l’engagement ferme à suivre une formation) et l’entrée effective en AFF, qui n’a lieu qu’après extinction des droits à l’assurance chômage. Ce délai moyen, estimé à 9 mois, explique le niveau relativement important du stock de bénéficiaires un an après la suppression de la mesure. ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’écart à la prévision initiale sur ce dispositif s’explique par une diminution plus lente que prévue du stock de bénéficiaires de l’AFF. En effet, il peut exister un délai important entre le fait générateur d’ouverture des droits (l’engagement ferme à suivre une formation) et l’entrée effective en AFF, qui n’a lieu qu’après extinction des droits à l’assurance chômage. Ce délai moyen, estimé à 9 mois, explique le niveau relativement important du stock de bénéficiaires un an après la suppression de la mesure.
+
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p051-t489 pages=51 -->
 | ASS – ACCRE | LFI 2011 | Réalisé 2011 |
@@ -1604,7 +1615,9 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 | Montant des allocations (3) = (1) x (2) x 365 | 31,15 M€ | 39,31 M€ |
 <!-- /tableau -->
 
-(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’écart à la prévision initiale sur ce dispositif s’explique par une sous-estimation du nombre de bénéficiaires de ASS-ACCRE, dont la croissance constatée depuis la fin 2009 s’est poursuivie durant l’année 2011. ● (E) Intéressement ASS
+(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’écart à la prévision initiale sur ce dispositif s’explique par une sous-estimation du nombre de bénéficiaires de ASS-ACCRE, dont la croissance constatée depuis la fin 2009 s’est poursuivie durant l’année 2011.
+
+- (E) Intéressement ASS
 
 <!-- tableau id=p051-t633 pages=51 -->
 | Intéressement (prime mensuelle forfaitaire) | LFI 2011 | Réalisé 2011 |
@@ -1619,7 +1632,7 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 <!-- p. 52 -->
 <!-- entete-page: 52 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-### ● (F) L’allocation fonds intermittents
+### (F) L’allocation fonds intermittents
 
 <!-- tableau id=p052-t139 pages=52 -->
 ● (F) L’allocation fonds intermittents
@@ -1638,13 +1651,17 @@ Ce solde positif correspond à la couverture des frais de fonctionnement, de per
 | Coût total (F) | 14,14 M€ | 7,35 M€ |
 <!-- /tableau -->
 
-(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’allocation de professionnalisation et de solidarité (APS), mise en œuvre en 2009, connaît une montée en charge progressive et plus lente que prévue. La baisse des bénéficiaires de l’allocation transitoire (AT) entamée depuis 2009 se poursuit. La sous-consommation des crédits concernant l’allocation de fin de droit (AFD) trouve son origine dans la surévaluation du nombre de bénéficiaires de l’allocation. ● (G) La prime de retour à l’emploi
+(1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). L’allocation de professionnalisation et de solidarité (APS), mise en œuvre en 2009, connaît une montée en charge progressive et plus lente que prévue. La baisse des bénéficiaires de l’allocation transitoire (AT) entamée depuis 2009 se poursuit. La sous-consommation des crédits concernant l’allocation de fin de droit (AFD) trouve son origine dans la surévaluation du nombre de bénéficiaires de l’allocation.
+
+- (G) La prime de retour à l’emploi
 
 La dépense s’est élevée à 3,57 M€ en 2011. En raison des résultats insuffisants en termes de reprise d’activité et par cohérence avec la réforme des autres dispositifs de minima sociaux et en particulier du RSA, la prime de retour à l’emploi (de 1000 €) a été supprimée en 2011, permettant ainsi de réaliser une économie d’environ 50 M€ par an.
 
 A ces allocations s’ajoutent enfin les dépenses liées au versement de la prime de Noël, à hauteur de 64,86 M€ en 2011.
 
-L’ensemble de ces allocations constituent un transfert aux ménages. ● (H) Autres allocations couvertes par le Fonds de solidarité
+L’ensemble de ces allocations constituent un transfert aux ménages.
+
+- (H) Autres allocations couvertes par le Fonds de solidarité
 
 Elles relèvent de flux financiers avec l’Agence de services et de paiement (ASP) et portent sur un montant de 6,19 M€ en 2011 au titre, principalement, d’anciens contrats aidés du plan de cohésion sociale. 2. ALLOCATION EN FAVEUR DES DEMANDEURS D’EMPLOI EN FORMATION (AFDEF) ET RÉMUNÉRATION DE FIN DE FORMATION (R2F) ● L’allocation en faveur des demandeurs d’emploi en formation (AFDEF)
 
@@ -1685,7 +1702,9 @@ Par ailleurs, il est à noter que 0,14 M€ ont été versés à Pôle emploi au
 
 (1) Estimation, fournie par Pôle emploi Pôle emploi (nombre d’allocataires mandatés). La relative sous-exécution de ces dépenses par rapport aux crédits votés s’explique par une décroissance du stock plus rapide que ne l’anticipaient les prévisions ayant présidé à l’élaboration de la loi de finances initiale.
 
-Cette dépense constitue un transfert aux ménages. ● La rémunération de fin de formation (R2F)
+Cette dépense constitue un transfert aux ménages.
+
+- La rémunération de fin de formation (R2F)
 
 Le dispositif  AFDEF a été supprimé à compter du 31 décembre 2010. L’incitation des demandeurs d’emplois à entrer en formation a pris la forme, à compter du 1er janvier 2011 et pour la seule année 2011, d’une rémunération de fin de formation (R2F).
 
@@ -1733,7 +1752,9 @@ Pôle emploi a versé aux bénéficiaires 91,3 M€ pour l’AER 2009 et 117,6 M
 
 La relative sous-exécution de ces dépenses par rapport aux crédits votés s’explique par une décroissance du nombre de bénéficiaires plus rapide que ne l’anticipaient les prévisions ayant présidé à l’élaboration de la loi de finances initiale, notamment pour la cohorte 2010.
 
-Cette dépense constitue un transfert aux ménages. ● L’allocation transitoire de solidarité (ATS)
+Cette dépense constitue un transfert aux ménages.
+
+- L’allocation transitoire de solidarité (ATS)
 
 Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er  janvier 2011. Toutefois, la loi du 9 novembre 2010 portant réforme des retraites (article 106) prévoit que les demandeurs d’emploi qui bénéficient au 31 décembre 2010 de l’AER continuent d’en bénéficier jusqu’au nouvel âge de la retraite. A ce titre, l’allocation transitoire de solidarité (ATS) a été mise en place, à titre dérogatoire et ciblé.
 
@@ -2060,7 +2081,7 @@ DÉPENSES D’INTERVENTION
 
 La dotation inscrite en LFI pour 2011 s’établissait à 3 563,33 M€ en autorisations d’engagement et à 2 876,20 M€ en crédits de paiement au titre des crédits d’intervention de cette action du programme 102. La consommation finale au titre des dépenses d’intervention de cette action s’établit à 3 355,78 M€ en autorisations d’engagement et 2 898,05 M€ en crédits de paiement. Ces crédits couvrent la participation de l’État :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés »
 
 - aux contrats aidés en extinction ;
 
@@ -2070,7 +2091,7 @@ La dotation inscrite en LFI pour 2011 s’établissait à 3 563,33 M€ en autor
 
 - aux contrats aidés en faveur des départements d’outre-mer ;
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »
 
 - de l’accompagnement renforcé des jeunes vers l’emploi ;
 
@@ -2097,7 +2118,9 @@ Une dotation de 18,49 M€ en autorisations d’engagement et en crédits de pai
 
 Les dépenses d’intervention constatées au titre de ces mesures s’élèvent en 2011 à 13,1 M€ en autorisations d’engagement et en crédits de paiement ; ces dernières se rattachent plus précisément aux dispositifs suivants :
 
--primes des contrats initiative emploi (CIE) pour un montant de 0,29 M€ en autorisations d’engagement et en crédits de paiement ; - soutien à l’emploi des jeunes en entreprise (SEJE) pour un montant de 1,83 M€ en autorisations d’engagement et en crédits de paiement ; - régime spécifique d’exonérations CIE pour un montant de 2,72 M€ en autorisations d’engagement et en crédits de paiement ; - contrats initiative emploi pour les jeunes dans les secteurs prioritaires pour un montant de 8,29 M€ en autorisations d’engagement et en crédits de paiement. Les dotations prévues en LFI pour 2011 correspondaient exclusivement à la couverture des coûts de contrats aidés signés avant 2010. ● Primes des contrats initiative emploi (CIE)
+-primes des contrats initiative emploi (CIE) pour un montant de 0,29 M€ en autorisations d’engagement et en crédits de paiement ; - soutien à l’emploi des jeunes en entreprise (SEJE) pour un montant de 1,83 M€ en autorisations d’engagement et en crédits de paiement ; - régime spécifique d’exonérations CIE pour un montant de 2,72 M€ en autorisations d’engagement et en crédits de paiement ; - contrats initiative emploi pour les jeunes dans les secteurs prioritaires pour un montant de 8,29 M€ en autorisations d’engagement et en crédits de paiement. Les dotations prévues en LFI pour 2011 correspondaient exclusivement à la couverture des coûts de contrats aidés signés avant 2010.
+
+- Primes des contrats initiative emploi (CIE)
 
 La durée de l’aide de l’État aux employeurs de CIE était, jusqu’à l’entrée en vigueur de la loi de programmation pour la cohésion sociale, fixée à 36 ou 60 mois en fonction des caractéristiques des publics embauchés.
 
@@ -2108,19 +2131,23 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- p. 65 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 65 -->
 
-### ● Soutien à l’emploi des jeunes en entreprises (SEJE)
+### Soutien à l’emploi des jeunes en entreprises (SEJE)
 
 Le SEJE a été supprimé pour les nouvelles entrées à compter du 1er janvier 2008. Les crédits consommés sur la période correspondent par conséquent à la couverture des engagements antérieurs à cette date.
 
 Aucun crédit n’étaient prévus au titre de ce dispositif en LFI pour 2011. La dépense s’établit à 1,80 M€ en autorisations d’engagement et en crédits de paiement. Par ailleurs, 0,03 M€ ont été imputés en dépenses de fonctionnement afin de financer les frais de gestion de ce dispositif.
 
-En nomenclature, cette dépense constitue un transfert aux ménages. ● Régime spécifique d'exonérations de cotisations patronales de sécurité sociale associé aux CIE
+En nomenclature, cette dépense constitue un transfert aux ménages.
+
+- Régime spécifique d'exonérations de cotisations patronales de sécurité sociale associé aux CIE
 
 Un crédit de 2,88 M€ en autorisations d’engagement et en crédits de paiement était prévu en LFI au titre du régime d’exonérations de cotisations patronales de sécurité sociale associé aux CIE pour les derniers droits constatés sur ce dispositif par la loi de finances pour 2011.
 
 La consommation finale des crédits en 2011 s’est élevée à 2,72 M€ en autorisations d’engagement et en crédits de paiement soit la dotation LFI après mise en réserve, correspondant aux versements prévus dans les conventions signées entre l’État et les différents organismes de sécurité sociale concernés.
 
-En nomenclature, cette dépense constitue un transfert aux entreprises. ● Contrats initiative emploi pour les jeunes dans les secteurs prioritaires
+En nomenclature, cette dépense constitue un transfert aux entreprises.
+
+- Contrats initiative emploi pour les jeunes dans les secteurs prioritaires
 
 Cette mesure créée dans le cadre du « Plan d’urgence pour l’emploi des jeunes » était inscrite en 2009 et 2010 sur le budget du programme 316 de la Mission Plan de relance de l’économie. Les entrées dans le dispositif ne sont plus possibles depuis la fin du plan de relance, et les restes à payer subsistant sur ce dispositif ont été pris en charge à compter du 1er janvier 2011 par le programme 102.
 
@@ -2373,7 +2400,9 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 
 ### 4 - LES CONTRATS AIDÉS D’OUTRE-MER
 
-La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1er janvier 2008. Les crédits prévus en LFI 2011 au titre de ces dispositifs s’établissaient à 49,84 M€ en autorisations d’engagement et 59,79 M€ en crédits de paiement. La dépense s’est élevée à 36,82 M€ en autorisations d’engagement et à 38,05 M€ en crédits de paiement. ● Le contrat d’accès à l’emploi (CAE DOM)
+La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1er janvier 2008. Les crédits prévus en LFI 2011 au titre de ces dispositifs s’établissaient à 49,84 M€ en autorisations d’engagement et 59,79 M€ en crédits de paiement. La dépense s’est élevée à 36,82 M€ en autorisations d’engagement et à 38,05 M€ en crédits de paiement.
+
+- Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-mer de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat.
 
@@ -2383,13 +2412,17 @@ La consommation des crédits en 2011 s’élève à 8,71 M€ en autorisations d
 
 La dépense réelle de l’agence de service et de paiement (ASP), organisme gestionnaire du dispositif, à l’exception des St Pierre et Miquelon, s’établit à 9,70 M€ en 2011. Cet écart sera couvert par le système des versements mensuels qui régularisent l’état définitif des mois précédents.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-solidarité (CES)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-solidarité (CES)
 
 Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Ce dispositif est remplacé en 2012 par le CAE de droit commun.
 
 La dépense s’élève en 2011 à 8,91 M€ en autorisations d’engagement et 9,58 M€ en crédits de paiement, pour une budgétisation initiale de 10,28 M€ en autorisations d’engagement et 13,82 M€ en crédits de paiement. La dépense de l’Agence de service et de paiement (ASP), organisme gestionnaire du dispositif, s’établit à 10,43 M€ en 2011.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat emploi-consolidé (CEC)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat emploi-consolidé (CEC)
 
 Le CEC est maintenu applicable, d’une part, dans les DOM et Saint-Pierre-et-Miquelon par l'art 47-III de la loi du 18 janvier 2005, jusqu’au 31 décembre 2005, et, d’autre part, à Mayotte en vertu de l’article L.322-7 du code du travail applicable à cette collectivité. Ce contrat a également été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand), sauf à Mayotte, où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Ce dispositif est remplacé en 2012 par le CAE de droit commun.
 
@@ -2398,25 +2431,33 @@ Le CEC est maintenu applicable, d’une part, dans les DOM et Saint-Pierre-et-Mi
 
 La dépense s’élève à 2,92 M€ en autorisations d’engagement et en crédits de paiement, soit un dépassement de l’enveloppe initiale, prévue en LFI pour 2011 à hauteur de 0,98 M€ en autorisations d’engagement et en crédits de paiement.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le contrat d’insertion par l’activité (CIA)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le contrat d’insertion par l’activité (CIA)
 
 Le CIA est décrit à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux allocataires du RSA et géré par l’agence départementale d’insertion (ADI).
 
 La consommation s’établit en 2011 à 2,61 M€ en autorisations d’engagement et en crédits de paiement, pour une budgétisation initiale de 6,34 M€ en autorisations d’engagement et 11,98 M€ en crédits de paiement.
 
-Il faut par ailleurs souligner que 1,05 M€ en autorisations d’engagement et 0,03 M€ en crédits de paiement ont été imputés à tort sur ce dispositif en dépenses de fonctionnement. L’écart restant s’explique par une baisse des contrats signés. Ces crédits sont gérés au niveau déconcentré. En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le congé de solidarité
+Il faut par ailleurs souligner que 1,05 M€ en autorisations d’engagement et 0,03 M€ en crédits de paiement ont été imputés à tort sur ce dispositif en dépenses de fonctionnement. L’écart restant s’explique par une baisse des contrats signés. Ces crédits sont gérés au niveau déconcentré. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le congé de solidarité
 
 Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer modifié par la loi n°2003-660 du 21 juillet 2003 de programme pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008.
 
 La dépense, qui relève d’une gestion déconcentrée, s’établit à 11,61 M€ en autorisations d’engagement et 11,99 M€ en crédits de paiement, pour une budgétisation initiale 2011 de 12,74 M€ en autorisations d’engagement et de 13,51 M€ en crédits de paiement. Elle concerne trois départements d’outre-mer : la Martinique, la Guadeloupe et La Réunion.
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le stage de formation et d’insertion professionnelle (SFIP)
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP remplace, uniquement à Mayotte et à Saint-Pierre-et-Miquelon, le stage d’insertion et de formation à l’emploi (SIFE entrée individuelle ou collective), dispositif de formation pour les publics éloignés de l’emploi, supprimé par l’article 43 de la loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale. Le transfert de la compétence de la formation professionnelle à la collectivité locale a été réalisé en 2009. Le maintien d’un dispositif de formation pris en charge par l’État à St-Pierre-et-Miquelon découle de l’absence de compétence dévolue en matière de formation professionnelle à la collectivité territoriale.
 
 La consommation des crédits s’élève à 0,13 M€ en autorisations d’engagement et 0,15 M€ en crédits de paiement, soit un niveau proche de l’enveloppe prévue en LFI 2011 qui était de 0,16 M€ en autorisations d’engagement et en crédits de paiement.
 
-En nomenclature ces dépenses constituent un transfert aux ménages et aux collectivités. ● Les chantiers de développement local (CDL)
+En nomenclature ces dépenses constituent un transfert aux ménages et aux collectivités.
+
+- Les chantiers de développement local (CDL)
 
 Les CDL ont été créés par une circulaire du ministère du travail en date du 15 juillet 1991 et ne concernent en 2011 que le territoire de Mayotte.
 
@@ -4411,7 +4452,9 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 24 430 000 |  | 24 430 000 |  |
 <!-- /tableau -->
 
-Les crédits d’intervention prévus en LFI pour 2011 pour cette action s’élevaient à 473,41 M€ en autorisations d’engagement et en crédits de paiement, crédits auxquels sont venus s’ajouter 57 M€ en autorisations d’engagement et en crédits de paiement en loi de finances rectificative 2011 au titre des contrats de professionnalisation ouverts aux demandeurs d’emploi de plus de 45 ans et du contrat de sécurisation professionnelle (CSP). Les dépenses d’intervention 2011 au titre de cette action se sont élevées à 515.48 M€ en autorisations d’engagement et 494,43 M€ en crédits de paiement. Cependant, dans le cadre du démarrage de la gestion des opérations budgétaires dans Chorus, des retraits d’engagement sur années antérieures ont été réalisés à hauteur de 54,66 M€. De plus, 1,05 M€ en autorisations d’engagement et 11,22 M€ en crédits de paiement ont été imputés à tort en action 1. Une fois neutralisés les effets de ces opérations, la dépense constatée au titre de l’action 1 pour 2011 est de 459,77 M€ en autorisations d’engagement et de 483,21 M€ en crédits de paiement. Elle couvre la participation de l’État aux dispositifs suivants: ● au niveau de la sous action 1 : « : anticipation des mutations et gestion active des ressources humaines» :
+Les crédits d’intervention prévus en LFI pour 2011 pour cette action s’élevaient à 473,41 M€ en autorisations d’engagement et en crédits de paiement, crédits auxquels sont venus s’ajouter 57 M€ en autorisations d’engagement et en crédits de paiement en loi de finances rectificative 2011 au titre des contrats de professionnalisation ouverts aux demandeurs d’emploi de plus de 45 ans et du contrat de sécurisation professionnelle (CSP). Les dépenses d’intervention 2011 au titre de cette action se sont élevées à 515.48 M€ en autorisations d’engagement et 494,43 M€ en crédits de paiement. Cependant, dans le cadre du démarrage de la gestion des opérations budgétaires dans Chorus, des retraits d’engagement sur années antérieures ont été réalisés à hauteur de 54,66 M€. De plus, 1,05 M€ en autorisations d’engagement et 11,22 M€ en crédits de paiement ont été imputés à tort en action 1. Une fois neutralisés les effets de ces opérations, la dépense constatée au titre de l’action 1 pour 2011 est de 459,77 M€ en autorisations d’engagement et de 483,21 M€ en crédits de paiement. Elle couvre la participation de l’État aux dispositifs suivants:
+
+- au niveau de la sous action 1 : « : anticipation des mutations et gestion active des ressources humaines» :
 
 - développement de l’emploi et des ressources humaines à hauteur de 91,44 M€ en autorisations d’engagement et 84,37 M€ en crédits de paiement. ● au niveau de la sous action 2 : « implication des branches et des entreprises dans la prevention du licenciement et le reclassement des salariés » :
 
@@ -4899,7 +4942,9 @@ La consommation de crédits s’est élevée en 2011 à 32,56 M€ en autorisati
 | 36 012 | 904 € | 32,56 M€ |
 <!-- /tableau -->
 
-Il a été versé 0,33 M€ en AE et CP à l’opérateur au titre du fonctionnement du dispositif. Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Dispositif « zéro charge » pour le recrutement d’un apprenti dans les entreprises de plus de dix salariés 1 - La mesure a été créée par le décret n°2009-695 du 15 juin 2009 instituant une aide à l’embauche d’apprentis pour les employeurs de 11 salariés et plus. Elle correspond au solde des paiements du plan de relance lié à des entrées dans le dispositif jusqu’en décembre 2010. L’aide est gérée par Pôle emploi, avec lequel l’État a conclu une convention. La LFI 2011 était de 41,10 M€ en autorisations d’engagement et en crédits de paiement. 2 – Le plan pour l’emploi de mars 2011 annoncé par le Président de la République à Bobigny a réactivé cette mesure. Il s’agit d’une exonération de charge pour le recrutement en 2011 d’un alternant dans les entreprises de plus de dix salariés. Elle bénéficie aussi bien aux contrats d’apprentissage que de professionnalisation. La mesure est valable jusqu’au 31 décembre 2011. La loi de finances rectificative de juillet 2011 a ouvert au titre de ce dispositif des crédits supplémentaires pour un montant de 40,00 M€. La prime mensuelle est calculée sur la base de 14 % de l’assiette forfaitaire moyenne de cotisations. L’assiette moyenne est évaluée à 32 % du SMIC brut sur 151,67 heures mensuelles. Le coût moyen mensuel de l’aide est estimé à 66,80 €. La dépense réalisée par Pôle Emploi est de 11,96 M€.
+Il a été versé 0,33 M€ en AE et CP à l’opérateur au titre du fonctionnement du dispositif. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
+
+- Dispositif « zéro charge » pour le recrutement d’un apprenti dans les entreprises de plus de dix salariés 1 - La mesure a été créée par le décret n°2009-695 du 15 juin 2009 instituant une aide à l’embauche d’apprentis pour les employeurs de 11 salariés et plus. Elle correspond au solde des paiements du plan de relance lié à des entrées dans le dispositif jusqu’en décembre 2010. L’aide est gérée par Pôle emploi, avec lequel l’État a conclu une convention. La LFI 2011 était de 41,10 M€ en autorisations d’engagement et en crédits de paiement. 2 – Le plan pour l’emploi de mars 2011 annoncé par le Président de la République à Bobigny a réactivé cette mesure. Il s’agit d’une exonération de charge pour le recrutement en 2011 d’un alternant dans les entreprises de plus de dix salariés. Elle bénéficie aussi bien aux contrats d’apprentissage que de professionnalisation. La mesure est valable jusqu’au 31 décembre 2011. La loi de finances rectificative de juillet 2011 a ouvert au titre de ce dispositif des crédits supplémentaires pour un montant de 40,00 M€. La prime mensuelle est calculée sur la base de 14 % de l’assiette forfaitaire moyenne de cotisations. L’assiette moyenne est évaluée à 32 % du SMIC brut sur 151,67 heures mensuelles. Le coût moyen mensuel de l’aide est estimé à 66,80 €. La dépense réalisée par Pôle Emploi est de 11,96 M€.
 
 <!-- tableau id=p150-t523 pages=150 -->
 | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Coût à mi – année 2011 (3) = (1) x (2) x 6 | Frais de fonctionnement de l’opérateur |
@@ -4907,7 +4952,9 @@ Il a été versé 0,33 M€ en AE et CP à l’opérateur au titre du fonctionne
 | 27 887 | 66,8 | 11,18 | 0,78 |
 <!-- /tableau -->
 
-Le versement de l’État à Pôle Emploi a été de 51,58 M€ en autorisations d’engagement et en crédits de paiement. 0,58 M€ en AE et CP ont été versés à l’opérateur au titre du fonctionnement du dispositif. Cette dépense constitue, en nomenclature, un transfert aux entreprises. ● Prime pour l’embauche d’un jeune en contrat de professionnalisation Créée par le décret  n° 2009-694 du 15 juin 2009, cette aide est gérée par Pôle Emploi avec lequel l’État a conclu une convention. Elle correspond donc au solde de paiements du plan de relance. Cette aide est versée à tout employeur qui embauche un jeune de moins de 26 ans en contrat de professionnalisation sous certaines conditions. Cette aide d’un montant de 1 000 €, peut être portée à 2 000 € pour les embauches des jeunes ayant un niveau d’études inférieur au baccalauréat. La moitié de l'aide est accordée à l'issue du deuxième mois d'exécution du contrat de professionnalisation. Le solde de l'aide est versé à l'issue du sixième mois d'exécution du contrat.
+Le versement de l’État à Pôle Emploi a été de 51,58 M€ en autorisations d’engagement et en crédits de paiement. 0,58 M€ en AE et CP ont été versés à l’opérateur au titre du fonctionnement du dispositif. Cette dépense constitue, en nomenclature, un transfert aux entreprises.
+
+- Prime pour l’embauche d’un jeune en contrat de professionnalisation Créée par le décret n° 2009-694 du 15 juin 2009, cette aide est gérée par Pôle Emploi avec lequel l’État a conclu une convention. Elle correspond donc au solde de paiements du plan de relance. Cette aide est versée à tout employeur qui embauche un jeune de moins de 26 ans en contrat de professionnalisation sous certaines conditions. Cette aide d’un montant de 1 000 €, peut être portée à 2 000 € pour les embauches des jeunes ayant un niveau d’études inférieur au baccalauréat. La moitié de l'aide est accordée à l'issue du deuxième mois d'exécution du contrat de professionnalisation. Le solde de l'aide est versé à l'issue du sixième mois d'exécution du contrat.
 
 <!-- p. 151 -->
 <!-- entete-page: PLR 2011 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 151 -->
@@ -4962,14 +5009,14 @@ le titre 3 : 2,39 M€ en autorisations d’engagement et 2,41 M€ en crédits 
 
 - des actions ciblées à destination des détenus et des personnes sous main de justice.
 
-### ● L’accès aux compétences clés
+### L’accès aux compétences clés
 
 L’achat de formations, réalisé en subventions à l’origine, puis sous forme de marchés publics à compter de 2010 n’a pas encore été traduit de manière homogène en termes d’imputation comptable. Il a été ainsi constaté que dans certaines régions, des marchés ont été imputés en dépenses d’intervention, au même titre que les conventionnements anciens, qui désormais sont très résiduels. Les crédits prévus au titre de ce dispositif en LFI 2011 étaient de 54,34 M€ en autorisations d’engagement et en crédits de paiement. La dépense d’intervention s’est élevée à 14,25 M€ en autorisations d’engagement et 13,20 M€ en crédits de paiement. La dépense totale est de 51,85 M€ en autorisations d’engagement et 39,42 M€ en crédits de paiement (titres 3 et 6 confondus), elle a permis de couvrir  50 127 entrées dans le dispositif. Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
 <!-- p. 153 -->
 <!-- entete-page: PLR 2011 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 153 -->
 
-### ● Les actions ciblées à destination des détenus et des personnes sous main de justice
+- Les actions ciblées à destination des détenus et des personnes sous main de justice
 
 Ces actions ont pour objectif la qualification des détenus en vue de favoriser leur réinsertion. Les crédits prévus au titre de ce dispositif en LFI pour 2011 étaient de 7,00 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’est établie à 7,72 M€ en autorisations d’engagement et à 6,40 M€ en crédits de paiement. Par ailleurs, 0,01 M€ en crédits de paiement ont été imputés par erreur en action 1. La dépense totale sur le dispositif est de 7,72 M€ en autorisations d’engagement et 6,41 M€ en crédits de paiement. Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
@@ -5096,7 +5143,9 @@ DÉPENSES D’INTERVENTION
 | FDC et ADP prévus | 15 300 000 |  | 15 300 000 |  |
 <!-- /tableau -->
 
-Les crédits d’intervention prévus en LFI pour 2011 pour cette action s’élevaient à 764,43 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses d’intervention 2011 au titre de cette action se sont élevées à 701,95 M€ en autorisations d’engagement et 700,59 M€ en crédits de paiement. Cependant, suite au déploiement de l’application Chorus, des reprises d’engagement sur années antérieures ont été réalisés à hauteur de 5,29 M€. A noter que 0,45 M€ en crédits de paiement ont été imputés à tort en action 3. Une fois neutralisés les effets de ces opérations, la dépense au titre de l’action 1 pour 2011 est de 696,66 M€ en autorisations d’engagement et de 701,04 M€. Ces crédits couvrent la participation de l’État aux dispositifs suivants : ● au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» :
+Les crédits d’intervention prévus en LFI pour 2011 pour cette action s’élevaient à 764,43 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses d’intervention 2011 au titre de cette action se sont élevées à 701,95 M€ en autorisations d’engagement et 700,59 M€ en crédits de paiement. Cependant, suite au déploiement de l’application Chorus, des reprises d’engagement sur années antérieures ont été réalisés à hauteur de 5,29 M€. A noter que 0,45 M€ en crédits de paiement ont été imputés à tort en action 3. Une fois neutralisés les effets de ces opérations, la dépense au titre de l’action 1 pour 2011 est de 696,66 M€ en autorisations d’engagement et de 701,04 M€. Ces crédits couvrent la participation de l’État aux dispositifs suivants :
+
+- au niveau de la sous action 1 : « baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emplois» :
 
 - les exonérations spécifiques en fonction des territoires ou des secteurs d’activité, à hauteur de 368,17 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -5300,7 +5349,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 <!-- p. 164 -->
 <!-- entete-page: 164 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-● Les primes à la création d’emploi (PCE)
+- Les primes à la création d’emploi (PCE)
 
 Ces primes sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre et Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans. La dépense s’établit à 0,63 M€ en autorisations d’engagement et 0,93 M€ en crédits de paiement pour une budgétisation initiale de 0,82 M€ en autorisations d’engagement et crédits de paiement.
 
@@ -8112,9 +8161,7 @@ La consommation des emplois en 2011 et leur rattachement aux actions miroirs des
 
 En 2011, le plafond d’emplois autorisé de la mission « Travail et emploi » s’élevait à 10 068 ETPT, correspondant à la moyenne annuelle de prise en charge des agents titulaires, des agents contractuels et des agents contractuels occasionnels et saisonniers de l’administration centrale, des cabinets ministériels et des services déconcentrés qui intègrent depuis 2009 les agents des corps de l’inspection du travail relevant auparavant des ministères chargés de l’agriculture et des transports. Ces agents contribuent à la conception et à la mise en œuvre des politiques du travail, de l’emploi et de la formation professionnelle qui visent à :
 
-- soutenir structurellement la création de l’emploi, - lutter contre le chômage et l’exclusion durable du marché du travail, - prévoir et prévenir l’impact des restructurations et permettre aux personnes, aux entreprises et aux territoires
-
-de gérer au mieux leur nécessaire reconversion, - améliorer les conditions de l’emploi et du travail des salariés. Ils exercent ces missions soit en travaillant directement pour les programmes de politiques publiques de la mission, soit en occupant des fonctions qui relèvent des activités mutualisées d’encadrement, de mise en œuvre et de soutien à ces mêmes programmes. Ils exercent également des activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, de conduite et de diffusion de travaux d’évaluation des politiques publiques de la mission et de développement de travaux de recherche et d’études. Les agents de l’inspection du travail sont répartis en sections d’inspection. Ils contrôlent la bonne application des dispositions applicables en matière de conditions d’emploi et de travail dans les entreprises et auprès des salariés. Depuis 2009, suite à la fusion des services d’inspection du travail, leur champ d’intervention couvre également les entreprises et les salariés du secteur agricole et du secteur des transports.
+- soutenir structurellement la création de l’emploi, - lutter contre le chômage et l’exclusion durable du marché du travail, - prévoir et prévenir l’impact des restructurations et permettre aux personnes, aux entreprises et aux territoires de gérer au mieux leur nécessaire reconversion, - améliorer les conditions de l’emploi et du travail des salariés. Ils exercent ces missions soit en travaillant directement pour les programmes de politiques publiques de la mission, soit en occupant des fonctions qui relèvent des activités mutualisées d’encadrement, de mise en œuvre et de soutien à ces mêmes programmes. Ils exercent également des activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, de conduite et de diffusion de travaux d’évaluation des politiques publiques de la mission et de développement de travaux de recherche et d’études. Les agents de l’inspection du travail sont répartis en sections d’inspection. Ils contrôlent la bonne application des dispositions applicables en matière de conditions d’emploi et de travail dans les entreprises et auprès des salariés. Depuis 2009, suite à la fusion des services d’inspection du travail, leur champ d’intervention couvre également les entreprises et les salariés du secteur agricole et du secteur des transports.
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -8646,7 +8693,7 @@ La consommation d’AE restituée dans le RAP est minorée par les opérations e
 
 Déduction faite de cette consommation d’AE de reprise et après retraitement des écarts entre INDIA et CHORUS, les dépenses d’investissement s’élèvent à 9 759 146 € en AE et 7 848 506 € en CP, dont :
 
-### – 3 999 470 € en AE et 2 860 929 € en CP de dépenses pour immobilisations corporelles de l’État ; – 5 759 677 € en AE et 4 987 577 € en CP de dépenses pour immobilisations incorporelles de l’État.
+- 3 999 470 € en AE et 2 860 929 € en CP de dépenses pour immobilisations corporelles de l’État ; – 5 759 677 € en AE et 4 987 577 € en CP de dépenses pour immobilisations incorporelles de l’État.
 
 ### DÉPENSES D’IMMOBILIER
 

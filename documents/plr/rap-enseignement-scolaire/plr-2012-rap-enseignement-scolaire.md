@@ -1414,9 +1414,7 @@ Plusieurs mouvements de fongibilité asymétrique pour un montant total 6 749 03
 
 - le droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire (6 694 037 €) en application de l’article 9 de la loi n° 2008-790 du 20 août 2008. La dépense afférente s’est élevée à 5 352 402 € ;
 
-- la prise en charge d’un enseignant du premier degré détaché auprès de la Fondation pour l’éducation à la science
-
-(55 000 €) en application de la convention conclue le 19 février 2009 entre l’Académie des sciences, le ministère de l’éducation nationale et le ministère de l’enseignement supérieur et de la recherche. DÉPENSES DE PERSONNEL
+- la prise en charge d’un enseignant du premier degré détaché auprès de la Fondation pour l’éducation à la science (55 000 €) en application de la convention conclue le 19 février 2009 entre l’Académie des sciences, le ministère de l’éducation nationale et le ministère de l’enseignement supérieur et de la recherche. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p049-t261 pages=49 -->
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
@@ -8613,9 +8611,7 @@ L’écart constaté de 3 M€ entre le montant inscrit en LFI (639,92 M€) et 
 
 3,9 M€ ;
 
-- deux dépenses non inscrites en LFI : l’une, au titre du plan de développement des usages du numérique à l’école
-
-(DUNE), de 2,1 M€ et l’autre, au titre de la contribution de l’État au Fonds interministériel de prévention de la délinquance (FIPD), de 0,5 M€ ;
+- deux dépenses non inscrites en LFI : l’une, au titre du plan de développement des usages du numérique à l’école (DUNE), de 2,1 M€ et l’autre, au titre de la contribution de l’État au Fonds interministériel de prévention de la délinquance (FIPD), de 0,5 M€ ;
 
 <!-- p. 240 -->
 <!-- entete-page: 240 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -10744,9 +10740,7 @@ DÉPENSES D’INTERVENTION
 
 Cette action recouvre les subventions allouées à des associations et autres organismes pour des projets éducatifs à dimension européenne et internationale. En 2012, la DREIC a recouru à 25 opérateurs différents, dont 14 associations, pour 42 projets subventionnés qui se déclinent autour des trois axes suivants : 1) Soutien à des programmes de grande envergure (0,71 M€) :
 
-- défense de la langue française au travers de contributions à l’association internationale des maires francophones
-
-(AIMF) et à la conférence des ministres de l’éducation des Etats et gouvernements de la francophonie (CONFEMEN) ;
+- défense de la langue française au travers de contributions à l’association internationale des maires francophones (AIMF) et à la conférence des ministres de l’éducation des Etats et gouvernements de la francophonie (CONFEMEN) ;
 
 - contributions aux activités des instances européennes et internationales : l’OCDE, dans le cadre des programmes
 

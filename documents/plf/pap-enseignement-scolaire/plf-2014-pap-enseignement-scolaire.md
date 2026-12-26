@@ -1329,15 +1329,18 @@ Conformément à la loi d’orientation et de programmation pour la refondation 
 
 Transferts entre programmes : -162 emplois (-162 ETPT) • les 159 emplois de personnels administratifs, techniques et de service mentionnés dans la colonne « transferts »
 
-correspondent à des transferts vers le programme 230 « Vie de l’élève », visant à permettre la création, sur ce programme, d’emplois de personnels d’accompagnement des élèves. Cette mesure répond aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH) ; • 3 emplois (-3 ETPT) d’enseignants du premier degré sont transférés vers le programme 139 « Enseignement privé du premier et du second degrés » au titre du remplacement, par des maîtres agréés de l’enseignement privé, d’enseignants de l’enseignement public exerçant dans des établissements privés d’enseignement spécialisé (instituts médico-éducatifs) ; • 1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme 214 « Soutien de la politique de l’éducation nationale » ; • -1 emploi (+1 ETPT) de personnel d’encadrement est transféré en provenance du programme 141 « Enseignement
+correspondent à des transferts vers le programme 230 « Vie de l’élève », visant à permettre la création, sur ce programme, d’emplois de personnels d’accompagnement des élèves. Cette mesure répond aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH) ;
 
-scolaire public du 2nd degré ».
+- 3 emplois (-3 ETPT) d’enseignants du premier degré sont transférés vers le programme 139 « Enseignement privé du premier et du second degrés » au titre du remplacement, par des maîtres agréés de l’enseignement privé, d’enseignants de l’enseignement public exerçant dans des établissements privés d’enseignement spécialisé (instituts médico-éducatifs) ;
+- 1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme 214 « Soutien de la politique de l’éducation nationale » ;
+- -1 emploi (+1 ETPT) de personnel d’encadrement est transféré en provenance du programme 141 « Enseignement scolaire public du 2nd degré ».
 
 ### EXTENSION EN ANNÉE PLEINE DES MESURES 2013
 
-Le nombre des ETPT résultant de l’extension en année pleine sur 2014 des mesures 2013 s’élève à 2 426 ETPT : •  +197 ETPT de personnels enseignants du premier degré, résultant d’un solde positif de flux d’entrées et de sorties de 295 ETP en 2013, • +2 229 ETPT de personnels enseignants stagiaires du premier degré (soit -817 ETPT du fait de la suppression du
+Le nombre des ETPT résultant de l’extension en année pleine sur 2014 des mesures 2013 s’élève à 2 426 ETPT :
 
-dispositif « stagiaires Master 2 » et +3 046 ETPT au titre du recrutement des « admissibles contractuels »).
+- +197 ETPT de personnels enseignants du premier degré, résultant d’un solde positif de flux d’entrées et de sorties de 295 ETP en 2013,
+- +2 229 ETPT de personnels enseignants stagiaires du premier degré (soit -817 ETPT du fait de la suppression du dispositif « stagiaires Master 2 » et +3 046 ETPT au titre du recrutement des « admissibles contractuels »).
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
@@ -3640,11 +3643,17 @@ Compte tenu des décharges accordées aux enseignants stagiaires qui partageront
 
 Transferts entre programmes : -28 emplois (-28 ETPT) • 27 emplois (-27 ETPT) de personnels administratifs techniques et de service sont transférés vers le programme
 
-« Soutien de la politique de l’éducation nationale » et seront principalement consacrés à la fonction support « gestion des ressources humaines ». ; • 1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme « Enseignement scolaire public du premier degré ». Ces mesures répondent aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
+« Soutien de la politique de l’éducation nationale » et seront principalement consacrés à la fonction support « gestion des ressources humaines ». ;
+
+- 1 emploi (-1 ETPT) de personnel d’encadrement est transféré vers le programme « Enseignement scolaire public du premier degré ». Ces mesures répondent aux besoins exprimés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH).
 
 ### EXTENSION EN ANNEE PLEINE DES MESURES 2013
 
-Le nombre des ETPT résultant des extensions en année pleine sur 2014 des mesures 2013 s’élève à 2 742 ETPT : • +2 453 ETPT de personnels enseignants stagiaires du second degré (soit -1 311 ETPT au titre de la suppression du dispositif « stagiaires Master 2 » et +3 764 ETPT au titre du recrutement des « admissibles contractuels ») ; • +222 ETPT de personnels enseignants du second degré ; • +67 ETPT de personnels administratifs, techniques et de service.
+Le nombre des ETPT résultant des extensions en année pleine sur 2014 des mesures 2013 s’élève à 2 742 ETPT :
+
+- +2 453 ETPT de personnels enseignants stagiaires du second degré (soit -1 311 ETPT au titre de la suppression du dispositif « stagiaires Master 2 » et +3 764 ETPT au titre du recrutement des « admissibles contractuels ») ;
+- +222 ETPT de personnels enseignants du second degré ;
+- +67 ETPT de personnels administratifs, techniques et de service.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3773,9 +3782,7 @@ La décomposition des crédits de rémunération en 2014 s’établit de la faç
 
 - traitements indiciaires (titulaires, non-titulaires et stagiaires) : 14 265,6 M€, - majorations de traitement pour les personnels affectés outre mer : 411,5 M€, - supplément familial de traitement : 192,5 M€, - indemnité de résidence : 128,4 M€, - bonification indiciaire et nouvelle bonification indiciaire : 49 M€. Indemnités : 1 329,9 M€ (hors cotisations employeurs) se répartissant principalement ainsi :
 
-- indemnité de suivi et d’orientation des élèves : 647,8 M€, - prime de fonctions et de résultats, Indemnité d’administration et de technicité, indemnité forfaitaire pour travaux
-
-supplémentaires : 138,4 M€, - indemnité d’éloignement COM : 88,1 M€, - indemnités allouées aux chefs d’établissement : 70,9 M€, - indemnité de garantie individuelle du pouvoir d’achat : 54,1 M€, - indemnité de sujétions spéciales « zone d’éducation prioritaire » : 33,4 M€, - indemnité de congé formation : 31 M€, - indemnités de tutorat : 28 M€, - indemnité attribuée dans les collèges et lycées relevant du dispositif ECLAIR : 26,8 M€, - prime spéciale pour les enseignants assurant au moins trois HSA : 25,5 M€, - indemnités allouées aux professeurs des écoles affectés dans le second degré : 21,3 M€, - indemnité de charges administratives aux vice-recteurs et aux personnels d'inspection : 16,9 M€, - indemnité de sujétions spéciales de remplacement : 16,2 M€, - indemnisation du contrôle en cours de formation pour le baccalauréat professionnel : 14,1 M€, - prime d’entrée dans le métier : 11,4 M€, - indemnité de caisse et de responsabilité allouées aux comptables d’EPLE : 10,6 M€, - indemnités des conseillers en formation : 9,6 M€, - indemnité de sujétions particulières des personnels d’orientation ou fonctions de documentation : 7,7 M€, - indemnité pour fonctions d’intérêt collectif : 6,8 M€, - indemnités allouées aux enseignants des CPGE : 6,7 M€. Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 992,2 M€, non chargés des cotisations employeurs.
+- indemnité de suivi et d’orientation des élèves : 647,8 M€, - prime de fonctions et de résultats, Indemnité d’administration et de technicité, indemnité forfaitaire pour travaux supplémentaires : 138,4 M€, - indemnité d’éloignement COM : 88,1 M€, - indemnités allouées aux chefs d’établissement : 70,9 M€, - indemnité de garantie individuelle du pouvoir d’achat : 54,1 M€, - indemnité de sujétions spéciales « zone d’éducation prioritaire » : 33,4 M€, - indemnité de congé formation : 31 M€, - indemnités de tutorat : 28 M€, - indemnité attribuée dans les collèges et lycées relevant du dispositif ECLAIR : 26,8 M€, - prime spéciale pour les enseignants assurant au moins trois HSA : 25,5 M€, - indemnités allouées aux professeurs des écoles affectés dans le second degré : 21,3 M€, - indemnité de charges administratives aux vice-recteurs et aux personnels d'inspection : 16,9 M€, - indemnité de sujétions spéciales de remplacement : 16,2 M€, - indemnisation du contrôle en cours de formation pour le baccalauréat professionnel : 14,1 M€, - prime d’entrée dans le métier : 11,4 M€, - indemnité de caisse et de responsabilité allouées aux comptables d’EPLE : 10,6 M€, - indemnités des conseillers en formation : 9,6 M€, - indemnité de sujétions particulières des personnels d’orientation ou fonctions de documentation : 7,7 M€, - indemnité pour fonctions d’intérêt collectif : 6,8 M€, - indemnités allouées aux enseignants des CPGE : 6,7 M€. Heures supplémentaires d’enseignement et crédits de vacations et de suppléances : 992,2 M€, non chargés des cotisations employeurs.
 
 ### MESURES CATÉGORIELLES
 
@@ -5661,7 +5668,11 @@ Transfert entre programmes : +159 emplois (+159 ETPT). Les +159 emplois de perso
 
 ### EXTENSION EN ANNEE PLEINE DES MESURES 2013
 
-Le nombre des ETPT résultant d’extensions en année pleine sur 2014 des mesures 2013 s’élève à 299 ETPT, se répartissant entre les catégories d’emplois suivantes : • +233 ETPT d’AVS-i ; • +33 ETPT de médico-sociaux ; • +33 ETPT de contractuels admissibles CPE (soit –55 ETPT au titre de la disparition du dispositif « stagiaires
+Le nombre des ETPT résultant d’extensions en année pleine sur 2014 des mesures 2013 s’élève à 299 ETPT, se répartissant entre les catégories d’emplois suivantes :
+
+- +233 ETPT d’AVS-i ;
+- +33 ETPT de médico-sociaux ;
+- +33 ETPT de contractuels admissibles CPE (soit –55 ETPT au titre de la disparition du dispositif « stagiaires
 
 Master 2 » et +88 ETPT au titre du recrutement des « admissibles contractuels »).
 
@@ -6281,7 +6292,9 @@ Les crédits de bourses par dispositif se répartissent comme suit :
 
 - aides complémentaires : 198,4 M€, dont :
 
-➢ primes liées à la formation professionnelle (prime de qualification et prime d’équipement) : 52,9 M€ ; ➢ compléments de bourses liés aux conditions de scolarité (prime d’internat, exonération de frais de pension, bourses d’enseignement d’adaptation) : 14,9 M€ ; ➢ autres dispositifs d’aide à l’entrée au lycée (prime d’entrée en 2nde, 1ère et terminale, bourses au mérite) :
+- primes liées à la formation professionnelle (prime de qualification et prime d’équipement) : 52,9 M€ ;
+- compléments de bourses liés aux conditions de scolarité (prime d’internat, exonération de frais de pension, bourses d’enseignement d’adaptation) : 14,9 M€ ;
+- autres dispositifs d’aide à l’entrée au lycée (prime d’entrée en 2nde, 1ère et terminale, bourses au mérite) :
 
 127,7 M€ ; ➢ compléments de bourses : 2,9 M€.
 
@@ -10330,11 +10343,7 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 € en
 
 Cette action regroupe :
 
-- les crédits de rémunération des personnels en charge de cette activité, - des crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…), - les crédits de fonctionnement de la direction des relations européennes et internationales et de la coopération
-
-(DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers, - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs », - les subventions octroyées par le ministère à des associations, institutions internationales ou opérateurs au titre de la
-
-réalisation de projets éducatifs à dimension internationale. Ces actions de coopération relèvent, pour l’essentiel, de la mise en œuvre d’accords intergouvernementaux bilatéraux ou multilatéraux.
+- les crédits de rémunération des personnels en charge de cette activité, - des crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…), - les crédits de fonctionnement de la direction des relations européennes et internationales et de la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers, - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs », - les subventions octroyées par le ministère à des associations, institutions internationales ou opérateurs au titre de la réalisation de projets éducatifs à dimension internationale. Ces actions de coopération relèvent, pour l’essentiel, de la mise en œuvre d’accords intergouvernementaux bilatéraux ou multilatéraux.
 
 <!-- p. 290 -->
 <!-- entete-page: 290 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2014 -->

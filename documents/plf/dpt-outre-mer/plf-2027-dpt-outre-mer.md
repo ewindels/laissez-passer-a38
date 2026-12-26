@@ -241,7 +241,7 @@ Le DPT outre-mer doit prendre en compte deux objectifs ambitieux : présenter de
 
 - Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ;
 
-#### • Axe 5 : accompagner les collectivités territoriales.
+- Axe 5 : accompagner les collectivités territoriales.
 
 Afin de faciliter la saisie et réduire les risques d’erreurs, chaque programme budgétaire contribuant à la politique transversale est rattaché à un axe stratégique unique, à la seule exception des programmes 123 et 138, dont les dispositifs, variés, sont répartis sur les axes concernés. Les tableaux de répartition des crédits entre territoires, présentés en annexe du document, comprennent l’effort budgétaire de l’ensemble des programmes contributeurs (104 programmes) et non les seuls programmes dont les interventions sont présentées dans la partie rédactionnelle. Le maintien de cette annexe au document vise à asseoir la possibilité de constituer des séries longues.
 
@@ -257,7 +257,7 @@ Dès réception, ces contributions font l’objet de contrôles de cohérence :
 
 - comparaison de la répartition des données chiffrées par territoires avec les données produites les années antérieures ;
 
-#### • comparaison des textes produits avec ceux des années antérieures. Ces contrôles permettent de déceler des erreurs matérielles manifestes qui sont rectifiées par des échanges techniques entre services. Les chiffres produits par les différents responsables de programme le sont sous leur responsabilité, le ministère des outre-mer, chef de file pour l’élaboration du DPT, ne disposant pas d’un accès direct aux données budgétaires des programmes contributeurs.
+- comparaison des textes produits avec ceux des années antérieures. Ces contrôles permettent de déceler des erreurs matérielles manifestes qui sont rectifiées par des échanges techniques entre services. Les chiffres produits par les différents responsables de programme le sont sous leur responsabilité, le ministère des outre-mer, chef de file pour l’élaboration du DPT, ne disposant pas d’un accès direct aux données budgétaires des programmes contributeurs.
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
@@ -272,7 +272,7 @@ Le document fait également l’objet d’une relecture par la direction du budg
 
 #### 3- Points d’attention Le DPT présente les crédits sur trois exercices successifs :
 
-#### • pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ; • pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ; • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
+- pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ; • pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ; • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
 
 Les comparaisons interannuelles doivent donc être réalisées en prenant en compte les différences entre les trois exercices et le fait que certaines dépenses ne peuvent, par nature, faire l’objet d’une répartition territoriale dans le cadre du projet de loi de finances. Dans le corps du document, les données budgétaires présentées dans les tableaux introductifs des programmes sont exprimées en euros et tous titres confondus.
 
@@ -5296,8 +5296,6 @@ Les modifications apportées par rapport au dispositif précédent (introduit pa
 | avec un point de sortie fixé à 2,2 SMIC pour toutes les entreprises de moins de 11 salariés et pour les employeurs de plus de onze salariés et relevant des secteurs du bâtiment et des travaux publics, du transport aérien, maritime et fluvial (pour les personnels assurant la desserte des départements d’outre-mer, de Saint-Martin et Saint-Barthélemy) et pour les employeurs des secteurs éligibles aux régimes de compétitivité renforcée ou d’innovation et de croissance, qui ne respectent pas les conditions d’effectifs (moins de 250 salariés) ou de chiffres d’affaires annuel (moins de 50 M€) ; Régime de compétitivité renforcée : exonération totale jusqu’à 2 SMIC suivie d’une dégressivité avec un |
 | point de sortie fixé à 2,7 SMIC pour les employeurs occupant moins de 250 salariés, ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€ et qui : soit relèvent des secteurs de l’environnement, de l’industrie, de l’agroalimentaire, des énergies • renouvelables, des nouvelles technologies de l’information et de la communication, des centres d’appel, de la pêche et des cultures marines, de l’aquaculture, de l’agriculture, du tourisme (y compris les activités de loisirs s’y rapportant, du nautisme, de l’hôtellerie, de la recherche et du développement), de la presse (depuis le 1er janvier 2020) et de la production audiovisuelle (depuis le 1er janvier 2021) ; soit, sont situés en Guyane et exercent une activité principale relevant de l’un des secteurs • d’activité éligibles à la réduction d’impôt prévue à l’article 199 undecies B du code général des impôts, ou correspondant à l’une des activités suivantes : comptabilité, conseil aux entreprises, ingénierie ou études techniques ; |
 <!-- /tableau -->
-
-•
 
 - Régime « innovation croissance » : exonération totale jusqu’à 1,7 SMIC, puis maintien de l’exonération calculée pour un salaire de 1,7 SMIC jusqu’au seuil de 2,5 SMIC, seuil à partir duquel une dégressivité est appliquée avec un point de sortie fixé à 3,5 SMIC. Sont éligibles à ce régime les employeurs de moins de 250 salariés et ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€, au titre de la rémunération des salariés concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication.
 

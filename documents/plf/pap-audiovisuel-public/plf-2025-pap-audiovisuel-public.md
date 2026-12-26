@@ -180,7 +180,7 @@ Elle comprend également des crédits au titre du programme de transformation cr
 
 Cette solution ne préempte pas d’éventuelles modifications du cadre organique visant à définir un mode de financement alternatif pour le secteur qui serait décidé par le Parlement.
 
-##### • Des moyens stables pour l’audiovisuel public au service de priorités réaffirmées
+- Des moyens stables pour l’audiovisuel public au service de priorités réaffirmées
 
 Les crédits en faveur des organismes de l’audiovisuel public sont stabilisés en 2025 à 4 029 M€, correspondant à une croissance de 1 % de la dotation allouée aux organismes de l’audiovisuel public, à laquelle s’ajoute la compensation des effets fiscaux résultant de la suppression de la contribution à l’audiovisuel public (à hauteur de +3 M€ par rapport à la LFI pour 2024).
 
@@ -190,7 +190,7 @@ Leur stabilité par rapport à la LFI 2024 doit cependant permettre aux organism
 
 L’objectif est de renforcer la valeur ajoutée des contenus et l’utilité sociale du secteur tout en s’adaptant à la révolution numérique pour s’adresser à tous les publics.
 
-##### • Une dynamique de transformation à poursuivre dans le cadre du renouvellement des COM
+- Une dynamique de transformation à poursuivre dans le cadre du renouvellement des COM
 
 Après avis du Parlement, les nouveaux contrats d’objectifs et de moyens (COM) devraient préciser et décliner les ambitions propres à chaque organisme pour les années à venir. En complément, et afin d’accompagner la dynamique de transformation du secteur, une enveloppe de 30 M€ de crédits sera dédiée à la mise en œuvre des projets de transformation prioritaires.
 
@@ -1946,11 +1946,11 @@ France 24
 
 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus).
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
-→ Maghreboscope
+- Maghreboscope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord  » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24.
 
@@ -1958,7 +1958,7 @@ RFI
 
 Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio.
 
-→ Africascope
+- Africascope
 
 L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord  ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI.
 
@@ -2046,8 +2046,6 @@ Sources des données :
 - pour l’Europe IPSOS -– Affluent – Base : 20 % des foyers les plus riches ;
 
 - pour le Maghreb Kantar – Africacsope Maghreb– Bases : Population 15 ans et plus / Cadres et dirigeants.
-
-•
 
 Le périmètre retravaillé (hors Mali) fait apparaître pour 2021 (indicateur notoriété totale – leaders d’opinion) :
 

@@ -25,8 +25,6 @@ errata: []
 
 ##### Juillet 2015
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -104,8 +102,6 @@ errata: []
   - GLOSSAIRE — p. 101
   - ANNEXES — p. 103
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 <!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
@@ -1321,9 +1317,7 @@ UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACIT
 
 59
 
-- le montant des ressources totales perçues à partir de juillet 2015 est inférieur de 65 € à celui
-
-de septembre et décembre 2014, mois pendant lesquels le salaire était deux fois plus faible (550 €).
+- le montant des ressources totales perçues à partir de juillet 2015 est inférieur de 65 € à celui de septembre et décembre 2014, mois pendant lesquels le salaire était deux fois plus faible (550 €).
 
 La CAF de Paris a simulé, à la demande de la Cour, le cas d’un allocataire isolé, sans activité, bénéficiaire d’une aide au logement et du RSA « socle » avec des ressources nulles, soit 448,18 €. Cet allocataire reprend un emploi en CDD du 15 septembre au 15 décembre 2014, puis devient chômeur non indemnisé. Il reprend une activité du 5 au 25 janvier 2015, puis du 5 mars au 24 mai, avant de retrouver un CDI le 1er juin.
 
@@ -2349,9 +2343,7 @@ Cette politique de déconnexion du lien direct entre montant pratiqué au niveau
 
 ANNEXE 107
 
-- une plus grande responsabilité personnelle des allocataires, la décision étant prise de verser
-
-la prestation directement aux ménages au détriment du versement en tiers-payant qui était antérieurement largement répandu.
+- une plus grande responsabilité personnelle des allocataires, la décision étant prise de verser la prestation directement aux ménages au détriment du versement en tiers-payant qui était antérieurement largement répandu.
 
 Des retombées en termes d’économies budgétaires étaient également attendues.
 

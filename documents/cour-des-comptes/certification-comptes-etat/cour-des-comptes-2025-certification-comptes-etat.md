@@ -55,8 +55,6 @@ errata: []
 - Annexes — p. 41
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 
 # Procédures et méthodes
@@ -76,8 +74,6 @@ Le projet de rapport soumis à la chambre du conseil a été préparé par la fo
 Le projet de rapport a été examiné et approuvé, le 31 mars 2026, par le comité du rapport public et des programmes de la Cour des comptes.
 
 Le rapport de certification a ensuite été délibéré par la chambre du conseil le 7 avril 2026.
-
-⁂
 
 L’acte de certification des comptes de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : https://www.ccomptes.fr.
 
@@ -132,9 +128,7 @@ Au regard de la nature et de la portée des anomalies et insuffisances d’élé
 
 - les charges de transfert aux ménages ;
 
-- les produits fiscaux nets, à l’exception de la taxe sur la valeur ajoutée
-
-(TVA) ;
+- les produits fiscaux nets, à l’exception de la taxe sur la valeur ajoutée (TVA) ;
 
 - les engagements hors bilan donnés par l’État dans le cadre d’accords bien définis et au titre de sa mission de régulateur économique et social.
 

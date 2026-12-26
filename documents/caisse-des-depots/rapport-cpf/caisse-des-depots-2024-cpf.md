@@ -960,21 +960,13 @@ Compte Formation.
 
 L’organisme ne répond pas, ne satisfait
 
-- Une procédure contradictoire est
-
-pas aux conditions de référencement,
-
-ouverte par la Caisse des Dépôts.
+- Une procédure contradictoire est pas aux conditions de référencement, ouverte par la Caisse des Dépôts.
 
 répond de manière non satisfaisante
 
 aux demandes de pièces complémentaires, ou effectue de
 
-- Un rappel à l’ordre est adressé à
-
-fausses déclarations…
-
-l’organisme.
+- Un rappel à l’ordre est adressé à fausses déclarations… l’organisme.
 
 Depuis le 1er septembre 2024, la Caisse des Dépôts a simplifié la procédure de changement de SIRET pour les organismes déjà référencés
 

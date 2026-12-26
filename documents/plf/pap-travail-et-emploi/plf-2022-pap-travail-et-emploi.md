@@ -1464,19 +1464,19 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 <!-- p. 43 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
-### ● (A) Allocation de solidarité spécifique (ASS)
+### (A) Allocation de solidarité spécifique (ASS)
 
 L’ASS est versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée, ressources, etc.).
 
 Il est prévu un montant de dépenses pour 2022 de 2 182,9 M€ en autorisations d’engagement et en crédits de paiement, correspondant à un effectif de 364 670 allocataires en moyenne annuelle sur l’exercice, pour un coût unitaire journalier moyen de 16,40 €.
 
-### ● (B) Allocation équivalent retraite (AER)
+### (B) Allocation équivalent retraite (AER)
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l'allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d'emploi qui ne peuvent percevoir leur pension de retraite, faute d'avoir 60 ans, alors qu'ils ont validé 160 trimestres au titre de l'assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
 
 Il est prévu un montant de dépenses pour 2022 de 0,2 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● (C) Allocation de solidarité spécifique formation (ASS-F)
+### (C) Allocation de solidarité spécifique formation (ASS-F)
 
 L’Allocation de solidarité spécifique-formation (ASS-F) est versée au bénéficiaire de :
 
@@ -1486,13 +1486,13 @@ L’Allocation de solidarité spécifique-formation (ASS-F) est versée au bén�
 
 Il est prévu un montant de dépenses pour 2022 de 21,6 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-F en 2021 passeront 317 jours en moyenne dans le dispositif (4 203 allocataires effectivement mandatés).
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 L’ASS-ACCRE permet aux bénéficiaires de l'ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de douze mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
 Il est prévu un montant de dépenses pour 2022 de 39,2 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-ACCRE en 2022 passeront 339 jours en moyenne dans le dispositif (6 844 allocataires effectivement mandatés).
 
-### ● (E) Allocation fonds intermittents
+### (E) Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle comprend en 2022 :
 
@@ -1727,15 +1727,13 @@ Une dotation d’investissement de 14 M€ en autorisations d'engagement et en 
 
 - d’engager une refonte du process aides à l’emploi (logiciels transversaux utilisés pour la plupart des aides à l’emploi (aides à l’apprentissage, PACEA) ; de poursuivre la mise en place des procédures permettant de recevoir et de stocker les données DSN nécessaires à la substitution des déclarations employeurs pour les aides à l’emploi.
 
-•
-
 DÉPENSES D'INTERVENTION
 
 Un montant de 3 460,88 M€ en autorisations d’engagement et de 3 058,94 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État au titre des dispositifs suivants :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 758,99 M€ en autorisations d’engagement et 504,34 M€ en crédits de paiement ;
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 758,99 M€ en autorisations d’engagement et 504,34 M€ en crédits de paiement ;
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 2 701,88 M€ en autorisations d’engagement et 2 554,59 en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 2 701,88 M€ en autorisations d’engagement et 2 554,59 en crédits de paiement :
 
 - mesures en faveur de l’insertion par l’activité économique (1 274,59 M€ en autorisations d’engagement et 1 299,78 M€ en crédits de paiement) ;
 
@@ -2018,7 +2016,7 @@ EITI
 
 Le Pacte d’ambition pour l’IAE prévoit également des innovations permettant un élargissement de la palette des solutions proposées dans un parcours d’insertion ouvrant des alternatives à l’offre existante plus adaptées à certains publics. Ces nouveaux outils (contrat de professionnalisation, contrats-passerelles, CDI inclusion) pourront être mobilisées par des personnes qui sans cette possibilité auraient bénéficié des contrats habituels et/ou seraient restées plus longtemps en SIAE :
 
-● Les contrats de professionnalisation inclusion
+- Les contrats de professionnalisation inclusion
 
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d'une aide État/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
@@ -2028,7 +2026,7 @@ Les contrats de professionnalisation inclusion sont des dispositifs expérimenta
 | 1 000 | 4 000 € | 0% | 4,00 M€ |
 <!-- /tableau -->
 
-● Les « CDI inclusion pour les publics seniors »
+- Les « CDI inclusion pour les publics seniors »
 
 Les personnes de plus de 57 ans en parcours en ACI et en EI bénéficient avec ce contrat d’une dérogation à la limitation de durée de l’agrément IAE à 24 mois, afin de leur proposer une activité professionnelle jusqu’à leur départ en retraite. Ce « CDI inclusion pour les publics seniors », fait l’objet d’une aide au poste équivalent à 70% de l’aide au poste classique, ce qui aboutit à un effet prix de 30%. Cette mesure aura également pour effet de garantir que les postes d’insertion financés à 100% soient intégralement utilisés pour un effet « tremplin vers l’emploi ».
 
@@ -2041,7 +2039,7 @@ Les personnes de plus de 57 ans en parcours en ACI et en EI bénéficient avec c
 <!-- p. 58 -->
 <!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-● Les « contrats-passerelles »
+- Les « contrats-passerelles »
 
 Ces contrats reposent sur la mise à disposition, par un ACI ou une EI, de salariés en insertion en fin de parcours au sein d’entreprises de droit commun et pour six mois maximum. Le maintien d’un accompagnement par la SIAE tout au long de la mise à disposition en entreprise sera un élément sécurisant pour les recruteurs et pour le salarié en fin de parcours. Les personnes restant actuellement en moyenne onze mois en SIAE pourraient non seulement sortir plus tôt, grâce à cette sécurité supplémentaire pour l’employeur, mais également sortir définitivement d’un dispositif d’insertion, grâce à l’accompagnement dans l’emploi réalisé par la SIAE. Cette personne sera donc toujours accompagnée mais à un coût adapté, plus faible que le montant de l’aide au poste socle.
 
@@ -2116,7 +2114,7 @@ Le financement par l’État des mesures en faveur de l’emploi des personnes h
 
 - les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des travailleurs handicapés et aides individuelles) pour un montant de 4,6 M€ en autorisations d’engagement et en crédits de paiement.
 
-● L’aide au poste dans les entreprises adaptées (EA)
+- L’aide au poste dans les entreprises adaptées (EA)
 
 Les crédits finançant l’aide au poste s’élèvent dans le PLF 2022 à 425 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits seront complétés par une contribution de l’Association de gestion du fonds pour l'insertion des personnes handicapées (Agefiph) à hauteur de 50 M€ en autorisations d’engagement et en crédits de paiement afin d’apporter le financement nécessaire pour la réalisation des aides aux entreprises adaptées conformément à la convention signée entre l’État, l’Agefiph et l’Agence de services et de paiement (ASP) en décembre 2019.
 
@@ -2200,7 +2198,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- p. 61 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
-● Les mesures en faveur des personnes handicapées : programmes régionaux pour l’insertion des travailleurs handicapés (PRITH) et aides individuelles.
+- Les mesures en faveur des personnes handicapées : programmes régionaux pour l’insertion des travailleurs handicapés (PRITH) et aides individuelles.
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2214,7 +2212,7 @@ En nomenclature, cette dépense constitue un transfert aux ménages et un transf
 
 ### 3 – Accompagnement renforcé des jeunes vers l’emploi
 
-### ● Actions de parrainage
+### Actions de parrainage
 
 Le parrainage vise à faciliter l'accès ou le maintien dans l'emploi de demandeurs d'emploi rencontrant des difficultés d'insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
@@ -2726,15 +2724,15 @@ Dans le cadre de la sortie de crise progressive anticipée en 2022, la priorité
 
 ### Soutenir les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence
 
-### • Prévenir les licenciements et maintenir les compétences
+### Prévenir les licenciements et maintenir les compétences
 
 Dans la gestion de sortie de la crise sanitaire, l’activité partielle de longue durée demeure fortement mobilisée pour les entreprises qui continuent à subir des difficultés économiques afin de leur permettre de maintenir les emplois et les compétences.
 
-### • Accompagner les territoires impactés par des mutations économiques
+- Accompagner les territoires impactés par des mutations économiques
 
 En articulation avec les instruments de maintien en emploi, l’obligation de revitalisation des territoires permet, le cas échéant, d’accompagner les restructurations d’entreprises, de renforcer le reclassement les salariés et de recréer de l’emploi localement. Le ministère du Travail, de l’Emploi et de l’Insertion a rappelé que l’obligation législative de revitalisation des territoires restait applicable y compris dans le contexte de sortie de crise sanitaire, hors situations exceptionnelles appréciées au cas par cas. Le cadre juridique de la revitalisation est en effet suffisamment souple pour pouvoir s’adapter à la situation des entreprises les plus touchées par l’évolution de l’activité. Il permet en outre de financer un large éventail d’actions, notamment par anticipation, dans un objectif non seulement de recréation mais aussi de maintien des emplois. Les fortes attentes sur ce dispositif justifient un pilotage renforcé aux niveaux local et national, permettant un meilleur suivi à la fois quantitatif (nombre de conventions en cours, montants engagés, nombre d’emplois recréés, …) et qualitatif (typologie des actions financées).
 
-### • Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
+- Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
 Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique. Dans le cadre du Plan d’investissement dans les compétences (PIC), les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés depuis 2018.
 
@@ -2761,7 +2759,7 @@ Les objectifs pour 2022 sont en cours de finalisation avec l’ensemble des Rég
 
 ### Stimuler l’emploi et la productivité
 
-### • Abaisser le coût du travail
+### Abaisser le coût du travail
 
 Les exonérations de cotisations sociales visent à réduire le niveau des prélèvements sociaux pour favoriser la baisse du coût du travail en faveur de l’emploi. Ces dispositifs font l’objet d’une compensation par l’État, notamment sur le programme 103. Les principaux dispositifs portés par ce programme sont liés à l’apprentissage, les aides à la création et à la reprise d’entreprises et les services à la personne.
 
@@ -4729,9 +4727,7 @@ Conformément aux articles L. 5315-1 et L. 5315-2 (1° au a du 4°) du code du t
 
 Dans le respect des compétences des régions chargées du service public régional de la formation professionnelle, l’AFPA a également pour mission de :
 
-- contribuer à l’émergence et à l’organisation de nouveaux métiers et de nouvelles compétences, notamment
-
-par le développement d’une ingénierie de formation adaptée aux besoins ;
+- contribuer à l’émergence et à l’organisation de nouveaux métiers et de nouvelles compétences, notamment par le développement d’une ingénierie de formation adaptée aux besoins ;
 
 - développer une expertise prospective de l’évolution des compétences adaptées au marché local de l’emploi ;
 

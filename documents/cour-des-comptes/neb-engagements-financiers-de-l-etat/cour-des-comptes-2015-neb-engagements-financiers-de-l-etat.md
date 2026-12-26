@@ -509,9 +509,7 @@ b) Évolution des autres garanties
 
 Les informations transmises par ailleurs par la Direction générale du Trésor sur les autres principaux encours de garanties, figurant en Annexe n° 2 :4, font apparaître les principales évolutions suivantes :
 
-- l’encours des garanties liées au soutien du secteur bancaire
-
-(Dexia, CIF et Banque PSA finance) décroît de plus de 8 Md€ entre 2014 et 2015 et s’établit à un montant global de 40,6 Md€.
+- l’encours des garanties liées au soutien du secteur bancaire (Dexia, CIF et Banque PSA finance) décroît de plus de 8 Md€ entre 2014 et 2015 et s’établit à un montant global de 40,6 Md€.
 
 - l’encours des garanties des emprunts de l’Unédic poursuit sa progression notable ces dernières années. Cette évolution (+ 22 Mds€ depuis fin 2011) reflète la dégradation rapide de la situation financière du régime d’assurance-chômage, en lien avec l’augmentation du chômage depuis 2008.
 

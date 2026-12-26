@@ -603,11 +603,11 @@ Enfin, pour permettre la bonne organisation des Jeux Olympiques et Paralympiques
 
 ##### 2. Poursuivre les efforts de modernisation des services L’année 2024 est la deuxième année de déclinaison des trois objectifs fixés dans la programmation 2023 - 2027 :
 
-##### • Garantir la pérennité du patrimoine immobilier dans des conditions respectueuses de l’environnement et poursuivre la rationalisation des implantations immobilières de l’ATE :
+- Garantir la pérennité du patrimoine immobilier dans des conditions respectueuses de l’environnement et poursuivre la rationalisation des implantations immobilières de l’ATE :
 
 Près de 47 M€ ont ainsi été consacrés aux dépenses du propriétaire de l’administration territoriale de l’État, permettant de mieux valoriser le parc immobilier du ministère de l’intérieur et de le mettre en conformité avec les règles de performance énergétique. Par ailleurs, le plan de rénovation et de modernisation des centres opérationnels départementaux (COD) s’est poursuivi avec près de 4 M€ CP qui y ont été consacrés au cours de l’année écoulée, avec une attention particulière pour les COD des 14 départements concernés par l’organisation d’épreuves olympiques. Ainsi, quatre structures ont fait l’objet de travaux lourds dans cette perspective, les dix autres étant opérationnelles.
 
-##### • Étendre le réseau des sous-préfectures et développer France Services en leur sein, pour une administration territoriale au plus près des Français :
+- Étendre le réseau des sous-préfectures et développer France Services en leur sein, pour une administration territoriale au plus près des Français :
 
 Outre la consolidation de la mise en fonctionnement depuis 2023 de six nouvelles sous- préfectures (Saint-Georges, Nantua, Rochechouart, Clamecy, Montdidier et Château-Gontier), le ministère de l’intérieur a continué d’augmenter sa contribution au réseau France Services en 2024, en ouvrant 6 nouveaux espaces dans son réseau et en consacrant ainsi près de 7,5 M€ aux espaces Frances services et à l’amélioration des conditions d’accueils en préfecture et sous-préfectures. Le réseau préfectoral opère désormais 46 espaces France Services dont 41 en sous-préfectures.
 
@@ -2578,11 +2578,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 223 953 373 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4424,11 +4420,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 14 061 455 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6398,11 +6390,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 1 003 669 580 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

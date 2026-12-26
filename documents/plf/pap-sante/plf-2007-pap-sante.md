@@ -441,9 +441,7 @@ ACTION n° 04 : Qualité de la vie et handicaps
 
 - la programmation en santé, le suivi des programmes et l’évaluation des politiques de santé ;
 
-- au niveau régional, il s’agit en particulier de mettre en place et de suivre les plans régionaux de santé publique
-
-(PRSP) et les groupements régionaux de santé publique (GRSP) ;
+- au niveau régional, il s’agit en particulier de mettre en place et de suivre les plans régionaux de santé publique (PRSP) et les groupements régionaux de santé publique (GRSP) ;
 
 - la concertation sanitaire : mise en place et suivi de la conférence nationale de santé (CNS), des conférences régionales de santé (CRS), relations avec les associations de malades et d’usagers du système de santé et développement de leur rôle ;
 

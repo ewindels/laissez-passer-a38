@@ -1461,23 +1461,23 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 | Allocations de solidarité = (A)+(B)+(C)+(D)+(E) | 2 301,2 M€ |
 <!-- /tableau -->
 
-→ Le taux journalier moyen (2) est fourni par Pôle emploi.
+- Le taux journalier moyen (2) est fourni par Pôle emploi.
 
-→ Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs.
+- Les effectifs (nombre d’allocataires mandatés) (1) ont été recalculés sur l’ensemble de l’année à partir des estimations de Pôle emploi afin d’assurer une cohérence de lecture entre dispositifs.
 
-### ● (A) Allocation de solidarité spécifique (ASS)
+### (A) Allocation de solidarité spécifique (ASS)
 
 L’ASS est versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée, ressources, etc.).
 
 Il est prévu un montant de dépenses pour 2020 de 2 235,2 M€ en autorisations d’engagement et en crédits de paiement. Ainsi, il est prévu un effectif de 386 600 allocataires effectivement mandatés sur l’exercice, pour une durée moyenne de 365 jours.
 
-### ● (B) Allocation équivalent retraite (AER)
+### (B) Allocation équivalent retraite (AER)
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l'allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d'emploi qui ne peuvent percevoir leur pension de retraite, faute d'avoir 60 ans, alors qu'ils ont validé 160 trimestres au titre de l'assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
 
 Il est prévu un montant de dépenses pour 2020 de 1,3 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’AER en 2020 passeront 105 jours en moyenne dans le dispositif (350 allocataires effectivement mandatés).
 
-### ● (C) Allocation de solidarité spécifique formation (ASS-F)
+### (C) Allocation de solidarité spécifique formation (ASS-F)
 
 L’Allocation de Solidarité Spécifique-Formation (ASS-F) est versée au bénéficiaire de :
 
@@ -1487,7 +1487,7 @@ L’Allocation de Solidarité Spécifique-Formation (ASS-F) est versée au bén�
 
 Il est prévu un montant de dépenses pour 2020 de 21,6 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-F en 2020 passeront 323 jours en moyenne dans le dispositif (4 073 allocataires effectivement mandatés).
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 L’ASS-ACCRE permet aux bénéficiaires de l'ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de 12 mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
@@ -1496,7 +1496,7 @@ L’ASS-ACCRE permet aux bénéficiaires de l'ASS, par ailleurs créateurs ou re
 
 Il est prévu un montant de dépenses pour 2020 de 40,5 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-ACCRE en 2020 passeront 345 jours en moyenne dans le dispositif (6 941 allocataires effectivement mandatés).
 
-### ● (E) Allocation fonds intermittents
+### (E) Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle comprend en 2020:
 
@@ -1726,9 +1726,9 @@ DÉPENSES D'INTERVENTION
 
 Un montant de 2 135,74 M€ en autorisations d’engagement et de 2 103,47 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État au titre des dispositifs suivants :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 427,33 M€ en autorisations d’engagement et 395,06 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 427,33 M€ en autorisations d’engagement et 395,06 M€ en crédits de paiement :
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 1 708,41 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 1 708,41 M€ en autorisations d’engagement et en crédits de paiement :
 
 - mesures en faveur de l’insertion par l’activité économique (1 021,06 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -1969,7 +1969,7 @@ AI
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ► Les ateliers et chantiers d’insertion (ACI)
+### Les ateliers et chantiers d’insertion (ACI)
 
 Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide est attribuée aux structures conventionnées porteuses d’ACI, pour renforcer la qualité des actions d’accompagnement réalisées pour les salariés en insertion.
 
@@ -1987,7 +1987,7 @@ ACI
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-### ► Les entreprises d’insertion (EI)
+### Les entreprises d’insertion (EI)
 
 Les entreprises d’insertion bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail)
 
@@ -2001,7 +2001,7 @@ EI
 
 179,73 M€ sont prévus en autorisations d’engagement et en crédits de paiement sont prévus pour les EI
 
-### ► Les entreprises de travail temporaire d’insertion (ETTI)
+### Les entreprises de travail temporaire d’insertion (ETTI)
 
 Les entreprises de travail temporaire d’insertion bénéficient d’une aide au poste d’accompagnement.
 
@@ -2017,7 +2017,7 @@ ETTI
 
 Cette dépense constitue un transfert aux entreprises.
 
-### ► Les entreprises d’insertion par le travail indépendant (EITI)
+- Les entreprises d’insertion par le travail indépendant (EITI)
 
 La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a donné à l’Etat à titre expérimental la capacité de conclure des conventions avec une nouvelle structure de l’insertion par l’activité économique  : l’entreprise d’insertion par le travail indépendant (EITI). Le financement de ces conventions sera réalisé sur l’enveloppe du Programme 102 consacrée à l’IAE.
 
@@ -2032,11 +2032,11 @@ ETTI
 | 500 | 5 373 € | 5% | 2,82 M€ |
 <!-- /tableau -->
 
-### ► Déploiement des modèles innovants
+### Déploiement des modèles innovants
 
 Le Pacte d’ambition prévoit également des innovations permettant un élargissement de la palette des solutions proposées dans un parcours d’insertion ouvrant des alternatives à l’offre existante plus adaptées pour certains publics. Ces nouveaux outils (contrat de professionnalisation, contrat-passerelle, CDI Sénior) dont le coût budgétaire est plus faible que le coût moyen, pourront être mobilisées par des personnes qui sans cette possibilité auraient bénéficié des contrats habituels et/ou seraient restées plus longtemps en SIAE :
 
-### ● Les contrats de professionnalisation inclusion
+### Les contrats de professionnalisation inclusion
 
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d'une aide Etat/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
@@ -2046,7 +2046,7 @@ Les contrats de professionnalisation inclusion sont des dispositifs expérimenta
 | 1 500 | 4 000 € | 0,00 % | 6,00 M€ |
 <!-- /tableau -->
 
-### ● Les « contrats-passerelles »
+### Les « contrats-passerelles »
 
 Ils reposent sur la mise à disposition, par la SIAE, de salariés en insertion en fin de parcours au sein d’entreprises de droit commun. Le maintien d’un accompagnement de la personne pendant 6 mois maximum une fois celle-ci recrutée en entreprise sera un élément de réassurance pour les recruteurs. Les personnes restant actuellement en moyenne onze mois en SIAE pourront potentiellement sortir plus tôt, grâce à cette sécurité supplémentaire. Cette personne sera donc toujours accompagnée mais à un coût adapté, plus faible (coût budgétaire de 2 000€ par ETP de 6 mois).
 
@@ -2056,7 +2056,7 @@ Ils reposent sur la mise à disposition, par la SIAE, de salariés en insertion 
 | 1 800 | 4 100 € | 0,00 % | 7,38 M€ |
 <!-- /tableau -->
 
-### ● Les « CDI inclusion pour les publics seniors »
+### Les « CDI inclusion pour les publics seniors »
 
 Avec une aide au poste réduite en remplacement du dispositif actuel de renouvellement de CDDI avec une aide à taux plein, les personnes de plus de 55 ans en parcours en ACI et en EI bénéficient avec ce contrat d’une dérogation à la limitation de durée de l’agrément de 24 mois, afin de les amener jusqu’à leur départ en retraite. Plutôt que d’y parvenir par une succession de CDDI, il est proposé de supprimer cette dérogation et de la remplacer par un «  CDI inclusion pour les publics seniors », dont l’aide au poste serait équivalent à 70% de l’aide actuelle, ce qui aboutit à un effet prix de 30%. Cette mesure aura également pour effet de garantir que les postes d’insertion financés à 100% soient intégralement utilisés à un effet « tremplin » ;
 
@@ -2069,7 +2069,7 @@ Avec une aide au poste réduite en remplacement du dispositif actuel de renouvel
 | 700 | 12 764 € | 0,00 % | 8,93 M€ |
 <!-- /tableau -->
 
-### ► Le fonds départemental de l’insertion par l’activité économique (FDI)
+- Le fonds départemental de l’insertion par l’activité économique (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, EITI, AI et ACI).
 
@@ -2103,7 +2103,7 @@ PLF 2020 - montant des aides au poste « innovation »
 | › CDI Senior | 12 764,00 € |
 <!-- /tableau -->
 
-### ► L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI)
+- L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI)
 
 L’entrée en vigueur, en 2019, de la bascule du crédit d'impôt compétitivité emploi (CICE) en allègements généraux de cotisations sociales a conduit à une revue générale de l’ensemble des dispositifs d’exonérations spécifiques, dont ceux qui bénéficiaient auparavant aux associations intermédiaires (AI) et aux ateliers et chantiers d’insertion (ACI).
 
@@ -2130,7 +2130,7 @@ Le financement par l’État des mesures en faveur de l’emploi des personnes h
 
 - les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des travailleurs handicapés et aides individuelles) pour un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● L’aide au poste dans les entreprises adaptées (EA)
+### L’aide au poste dans les entreprises adaptées (EA)
 
 Dans une logique de simplification, l’aide au poste dans les EA devient désormais l’unique ligne de financement des entreprises adaptées sur le Programme 102.
 
@@ -2161,7 +2161,7 @@ Les montants d’aide au poste déterminés pour l’année 2020 sont les suivan
 
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -2177,7 +2177,7 @@ Un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiem
 
 L’accompagnement renforcé des jeunes vers l’emploi est favorisé à la fois par les crédits présentés dans ce paragraphe et ceux finançant les actions du Parcours contractualisé vers l’emploi et l’autonomie (PACEA) intégrés au Plan d’investissement dans les compétences (PIC) et présentés ci-après.
 
-### ●Actions de parrainage
+### Actions de parrainage
 
 Le parrainage vise à faciliter l'accès ou le maintien dans l'emploi de demandeurs d'emploi rencontrant des difficultés d'insertion professionnelle, notamment les jeunes, en organisant leur accompagnement par des personnes bénévoles formées à cet effet.
 
@@ -2185,7 +2185,7 @@ La dépense en PLF 2020 s'élève à 5 M€ en autorisations d'engagement et en 
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ●Missions locales
+### Missions locales
 
 Les missions locales sont chargées de l’accompagnement des jeunes les plus éloignés du marché du travail. Elles mettent en œuvre un accompagnement global des jeunes accueillis, en prenant en compte les freins professionnels et les freins « périphériques » à l’emploi (liés au logement, à la mobilité à la santé etc.). Les missions locales sont notamment chargées de mettre en œuvre le PACEA.
 
@@ -2208,7 +2208,7 @@ Ce montant intègre un financement dédié à la mise en œuvre de l’obligatio
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les écoles de la deuxième chance
+### Les écoles de la deuxième chance
 
 Afin de soutenir l’insertion sociale professionnelle des jeunes sortis sans diplôme ni qualification du système scolaire, l’État contribue, depuis 2009, au financement des écoles de la deuxième chance (E2C).
 
@@ -3130,17 +3130,17 @@ La formation initiale ou continue est le meilleur atout pour lutter contre le ch
 
 L’ambition du Plan d’investissement dans les compétences se traduit par deux défis majeurs :
 
-·         Former un million de jeunes peu qualifiés et un million de demandeurs d’emplois faiblement qualifiés ;
+- Former un million de jeunes peu qualifiés et un million de demandeurs d’emplois faiblement qualifiés ;
 
-·         Accélérer la transformation du système de formation professionnelle, depuis l’analyse du besoin de compétence à la ré-ingénierie pédagogique, en passant par l’expression de la commande de formation.
+- Accélérer la transformation du système de formation professionnelle, depuis l’analyse du besoin de compétence à la ré-ingénierie pédagogique, en passant par l’expression de la commande de formation.
 
 Pour atteindre ces objectifs, trois leviers d’action sont mis en œuvre :
 
-·         La déclinaison principale du Plan repose sur l’échelon régional. Une contractualisation pluriannuelle 2019-2022 aboutira à la signature de Pactes régionaux d’investissement dans les compétences ;
+- La déclinaison principale du Plan repose sur l’échelon régional. Une contractualisation pluriannuelle 2019-2022 aboutira à la signature de Pactes régionaux d’investissement dans les compétences ;
 
-·         En complément, des programmes nationaux permettront de : disposer d’outils communs à l’ensemble des acteurs pour mutualiser les approches, faciliter les échanges de données, accélérer la diffusion, renforcer les dispositifs d’accompagnement vers l’emploi, soutenir de façon additionnelle les transitions numériques et écologiques, outiller les branches professionnelles pour répondre aux métiers en tension ;
+- En complément, des programmes nationaux permettront de : disposer d’outils communs à l’ensemble des acteurs pour mutualiser les approches, faciliter les échanges de données, accélérer la diffusion, renforcer les dispositifs d’accompagnement vers l’emploi, soutenir de façon additionnelle les transitions numériques et écologiques, outiller les branches professionnelles pour répondre aux métiers en tension ;
 
-·         Des appels à projets d’innovations seront lancés à échéances régulières pour faire prospérer des initiatives publiques et privées, qui ont vocation à essaimer.
+- Des appels à projets d’innovations seront lancés à échéances régulières pour faire prospérer des initiatives publiques et privées, qui ont vocation à essaimer.
 
 ### INDICATEUR
 
@@ -4217,9 +4217,7 @@ En outre, en 2016, une partie des crédits relatifs aux publics qui restent de l
 <!-- p. 122 -->
 <!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-- des crédits relatifs aux publics suivis par l’administration pénitentiaire dans les établissements à gestion
-
-déléguée.
+- des crédits relatifs aux publics suivis par l’administration pénitentiaire dans les établissements à gestion déléguée.
 
 Depuis 2016, le ministère du travail ne conserve donc plus que les crédits relatifs aux travailleurs handicapés non suivis dans un centre de rééducation professionnelle.
 
@@ -4425,7 +4423,7 @@ Les crédits d'intervention destinés à cette sous-action permettent le finance
 
 ### 1 – aides à la création et à la reprise d’entreprises
 
-### ● Le fonds de cohésion sociale
+### Le fonds de cohésion sociale
 
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de «garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion des crédits affectés au FCS est confiée par mandat à la Caisse des Dépôts et Consignations (CDC).
 
@@ -4437,7 +4435,7 @@ Les crédits prévus en PLF 2020 s’élèvent à 18 M€ en autorisations d’
 
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
-### ● L’aide aux créateurs ou repreneurs d’entreprise
+### L’aide aux créateurs ou repreneurs d’entreprise
 
 L’aide aux créateurs ou repreneurs d’entreprise (ACRE) consiste en une exonération de cotisations sociales visant à soutenir la création ou la reprise d’entreprise.
 
@@ -4460,7 +4458,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 9 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● Les conventions pour la promotion de l’emploi (CPE-GEIQ)
+### Les conventions pour la promotion de l’emploi (CPE-GEIQ)
 
 Elles visent à soutenir la création d’un environnement favorable au développement :
 
@@ -4486,7 +4484,7 @@ En outre, des crédits issus du Plan d’investissement dans les compétences pe
 
 Pour toutes ces raisons, les taux de sorties vers l’emploi sont à un niveau élevé : 63 % dont 47 % en contrats de plus de 6 mois en 2015.
 
-### ● Les crédits d’ingénierie et de conseil en promotion de l’emploi
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi
 
 Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études ou de conseils réalisées pour la délégation générale à l’emploi et à la formation professionnelle.
 
@@ -4497,7 +4495,7 @@ Ces dépenses constituent un transfert aux entreprises.
 <!-- p. 129 -->
 <!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
-### ● Les subventions de promotion de l’emploi
+### Les subventions de promotion de l’emploi
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi.
 
@@ -4515,7 +4513,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 
 Les crédits prévus au titre de ces dispositifs s’élèvent à 18,10 M€ en autorisations d’engagement et 14,38 M€ en crédits de paiement.
 
-### ● Le projet initiative jeune (PIJ création)
+### Le projet initiative jeune (PIJ création)
 
 Le dispositif du PIJ-création bénéficie aux jeunes âgés de dix-huit à trente ans qui créent ou reprennent une entreprise dont le siège ou l’établissement principal se trouve dans un département d’outre-mer, à Saint-Barthélemy, à Saint Martin, Saint Pierre-et-Miquelon ou Mayotte et dont ils assurent la direction effective. Il consiste en une aide financière en capital, exonérée de charges sociales ou fiscales. Le montant maximum de l’aide est de 7  317 €. Ce montant est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide).
 
@@ -4523,7 +4521,7 @@ Une dotation de 0,5 M€ en autorisations d’engagement et en crédits de paiem
 
 Ces dépenses constituent un transfert aux autres collectivités
 
-### ● Les primes à la création d’emploi
+### Les primes à la création d’emploi
 
 Les primes à la création d'emploi sont versées aux employeurs dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon et à Mayotte, après agrément préfectoral, pour chaque emploi créé par les entreprises remplissant les conditions d’entrée dans le dispositif. Le montant total de l’aide est de 34 650 € avec des versements dégressifs sur dix ans.
 
@@ -4531,7 +4529,7 @@ Une dotation de 0,5 M€ en autorisations d’engagement et en crédits de paiem
 
 Ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
-### ● L’aide à la réduction du temps de travail à Mayotte
+### L’aide à la réduction du temps de travail à Mayotte
 
 Dans le cadre de sa départementalisation, l’île de Mayotte se voit progressivement appliquer, depuis le 1er janvier 2018, le code du travail. En particulier, les entreprises doivent mettre en œuvre un temps de travail hebdomadaire de 35 heures et bénéficient, en contrepartie du maintien des salaires, d’une aide financière de l’État, définie par l’article 35 de l’ordonnance n°2017-1491 du 25 octobre 2017.
 

@@ -1060,9 +1060,7 @@ Au 31 décembre 2025, le « plan 15 000 », qui devait initialement s’achever 
 
 - 25 établissements livrés, représentant 7 504 places brutes (5 531 places nettes), dont trois l’ont été en 2025 : l’agrandissement du centre pénitentiaire de Nîmes (150 places nettes), le centre pénitentiaire de Baumettes 3 (740 places nettes) et la structure d’accompagnement à la sortie de Ducos (120 places nettes) ;22 - sept établissements encore en travaux, représentant 2 882 places brutes (2 402 places nettes), pour une livraison de 1 182 d’entre elles dès 2026 (830 places nettes) 23 ;
 
-- trois établissements sont en études de conception, représentant 2 065 places brutes
-
-(2010 places nettes) : Perpignan-Rivesaltes (en étude depuis 2023), et Vannes et Crisenoy qui étaient déjà en étude en 2024.
+- trois établissements sont en études de conception, représentant 2 065 places brutes (2010 places nettes) : Perpignan-Rivesaltes (en étude depuis 2023), et Vannes et Crisenoy qui étaient déjà en étude en 2024.
 
 L’aggravation de la surpopulation carcérale a conduit le garde de sceaux à lancer un plan d’urgence en janvier 2025. Évalué à 300 M€, il doit permettre de créer 1 500 places en quartiers de semi-liberté (QSL) d’ici la fin 2027, sous la forme de modules préfabriqués implantés dans des enceintes pénitentiaires existantes. Pour permettre sa mise en œuvre, le responsable de programme a demandé en fin de gestion le dégel de 300 M€ de crédits en AE, qui n’a pas été obtenu. Ces crédits devraient vraisemblablement être demandés en report en 2026.
 

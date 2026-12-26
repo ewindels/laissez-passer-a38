@@ -1506,7 +1506,7 @@ PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 Les dépenses de l’ENIM sont en 2013 de 1 665,33 M€ en augmentation sensible au regard de celles de l’exercice 2012 (1 611,19 M€).
 
-### – Les dépenses d’intervention
+### Les dépenses d’intervention
 
 Concernant la branche vieillesse, les dépenses relatives aux pensions se sont avérées inférieures à la prévision notamment du fait d’un taux de revalorisation au 1er avril 2013 revu à la baisse. En effet, il n’a été que de 1,3 % (dont 0,1 % de rattrapage au titre de l’exercice 2012) alors que le taux retenu en prévision était de 1,75 %. De surcroît, le nombre de pensionnés s’est avéré légèrement moins important qu’anticipé (115 991 contre 116 761). Le montant des prestations légales « vieillesse » versées se monte à 1 093,59 M€ et les autres charges techniques de la branche (hors dépenses d’action sanitaire et sociale) s’élèvent à 11,55 M€. Les dépenses d’intervention de la branche vieillesse, hors action sanitaire et sociale, s’établissent donc pour l’année 2013 à 1 105,14 M€ (contre 1 108,24 M€ en 2012).
 
@@ -1514,7 +1514,7 @@ Concernant la branche maladie, les dépenses d’intervention de la branche, hor
 
 Les charges d’action sanitaire et sociale s’élèvent à 6,75 M€ dont 4,27 M€ pour la branche vieillesse et 2,48 M€ pour la branche maladie. Ces dépenses, comprenant entre autres des prestations individuelles et collectives (notamment des aides et secours, ainsi que des actions de prévention), sont inférieures à celles de l’exercice précédent du fait de la prise en charge dans les dépenses techniques maladie de prestations antérieurement versées sur crédits d’action sanitaire et sociale. Ces nouvelles dispositions sont entrées en vigueur fin 2012 conformément à la demande de la Caisse nationale de l'assurance maladie des travailleurs salariés (CNAMTS). Par conséquent, le budget dédié à l’action sanitaire et sociale a été réduit de 1 M€. Par ailleurs, les dépenses concernant les établissements d'hébergement pour personnes âgées dépendantes sont différées à 2014.
 
-### – Les dépenses de fonctionnement
+### Les dépenses de fonctionnement
 
 Les charges de fonctionnement courant se s’élèvent à 35,09 M€. Elles sont en légère diminution au regard de celles de l’année précédente (36,21 M€, soit une baisse de 3,03 %). Hors charges calculées 2013 (majorées par une provision de 1,8 M€), les dépenses de fonctionnement s’élèvent à 29,86 M€ alors qu’elles étaient égales à 32,91 M€ en 2012, ce qui conduit à une baisse de 9,25 % entre les deux exercices. Il est cependant nécessaire de rappeler que 1 M€ de dépenses réalisées en 2012 relevaient des frais de délocalisation du siège de l’ENIM. En neutralisant cet effet en 2012, la diminution corrigée des dépenses est néanmoins de 6,40 % alors même que l’établissement s’acquitte dorénavant en année pleine d’un loyer pour son siège.
 

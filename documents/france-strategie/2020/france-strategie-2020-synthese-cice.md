@@ -227,7 +227,7 @@ Encadré 1 – Mesures de l’emploi dans le rapport TEPP
 
 Afin de mesurer les effectifs moyens, deux sources de données sont mobilisées : les bordereaux récapitulatifs des cotisations (BRC) de l’Acoss et les fichiers DADS produits par l’Insee. Ces sources reposent sur deux mesures différentes de l’emploi moyen :
 
-– les effectifs moyens BRC correspondent aux moyennes des effectifs de fin de trimestres reportés par les entreprises dans les déclarations trimestrielles auprès de l’Urssaf. L’effectif moyen de l’année N correspond à la moyenne des effectifs du quatrième trimestre de l’année N-1 et ceux des quatre trimestres de l’année N ;
+- les effectifs moyens BRC correspondent aux moyennes des effectifs de fin de trimestres reportés par les entreprises dans les déclarations trimestrielles auprès de l’Urssaf. L’effectif moyen de l’année N correspond à la moyenne des effectifs du quatrième trimestre de l’année N-1 et ceux des quatre trimestres de l’année N ;
 
 [^1]: 1 Les sources de données sont détaillées dans l’annexe 3 du Rapport CICE 2016.
 
@@ -235,13 +235,13 @@ Afin de mesurer les effectifs moyens, deux sources de données sont mobilisées 
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 <!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 16 SEPTEMBRE 2020 -->
 
-– les effectifs moyens DADS sont calculés en tenant compte de la durée de chaque poste. Si par exemple un poste non annexe est occupé durant six mois, l’effectif moyen est de 0,5.
+- les effectifs moyens DADS sont calculés en tenant compte de la durée de chaque poste. Si par exemple un poste non annexe est occupé durant six mois, l’effectif moyen est de 0,5.
 
 Par ailleurs, les effectifs en équivalent temps plein (ETP) sont calculés à partir des données DADS, en tenant compte des spécificités quant à la définition d’un équivalent temps plein selon le secteur d’activité de l’entreprise considérée et selon sa taille. Les effectifs ETP correspondent alors au nombre d’équivalents temps plein dans l’entreprise considérée. En outre, deux définitions de l’évolution des effectifs ETP sont considérées :
 
-– en retenant les effectifs ETP de l’année N issus des fichiers DADS de l’année N et ceux de l’année N-1 provenant des fichiers DADS de l’année N-1 pour une entreprise ;
+- en retenant les effectifs ETP de l’année N issus des fichiers DADS de l’année N et ceux de l’année N-1 provenant des fichiers DADS de l’année N-1 pour une entreprise ;
 
-– en retenant les effectifs ETP renseignés dans les fichiers DADS de l’année N pour l’année N et N-1.
+- en retenant les effectifs ETP renseignés dans les fichiers DADS de l’année N pour l’année N et N-1.
 
 L’équipe TEPP effectue donc désormais des estimations sur trois périmètres différents : les groupes fiscaux et les entreprises indépendantes ; les groupes fiscaux seuls ; et enfin les entreprises n’appartenant pas à un groupe fiscal uniquement.
 
@@ -273,9 +273,9 @@ La méthode retenue est une stratégie d’identification en doubles différence
 
 La stratégie d’identification en doubles différences est valable sous deux conditions :
 
-– l’hypothèse de tendance commune, qui suppose que, conditionnellement aux variables de contrôle1 , les variables d’intérêt auraient évolué de la même façon en l’absence de CICE. Des tests de falsification, ou tests placebo, permettent de valider cette hypothèse en simulant l’effet du CICE avant sa mise en œuvre effective (en 2011 ou 2012) et en vérifiant que les coefficients des trois quartiles de traitement inclus dans la régression ne soient pas significativement différents de zéro ;
+- l’hypothèse de tendance commune, qui suppose que, conditionnellement aux variables de contrôle1 , les variables d’intérêt auraient évolué de la même façon en l’absence de CICE. Des tests de falsification, ou tests placebo, permettent de valider cette hypothèse en simulant l’effet du CICE avant sa mise en œuvre effective (en 2011 ou 2012) et en vérifiant que les coefficients des trois quartiles de traitement inclus dans la régression ne soient pas significativement différents de zéro ;
 
-– l’exogénéité du traitement par rapport à la variable d’intérêt. Cette condition n’est a priori pas vérifiée. Par exemple, un accroissement de la masse salariale pour des raisons indépendantes du CICE peut conduire à une augmentation de l’intensité du traitement s’il implique une déformation de la distribution des salaires autour de 2,5 Smic. Il est donc nécessaire d’utiliser une variable instrumentale pour identifier de façon unique la causalité de traitement vers la variable d’intérêt et se prémunir d’une potentielle causalité inverse. L’instrument utilisé ici est le traitement théorique (montant de CICE divisé par la masse salariale) avant l’instauration du dispositif. La stabilité dans le temps des structures productives des entreprises assure que l’instrument est bien corrélé avec le traitement.
+- l’exogénéité du traitement par rapport à la variable d’intérêt. Cette condition n’est a priori pas vérifiée. Par exemple, un accroissement de la masse salariale pour des raisons indépendantes du CICE peut conduire à une augmentation de l’intensité du traitement s’il implique une déformation de la distribution des salaires autour de 2,5 Smic. Il est donc nécessaire d’utiliser une variable instrumentale pour identifier de façon unique la causalité de traitement vers la variable d’intérêt et se prémunir d’une potentielle causalité inverse. L’instrument utilisé ici est le traitement théorique (montant de CICE divisé par la masse salariale) avant l’instauration du dispositif. La stabilité dans le temps des structures productives des entreprises assure que l’instrument est bien corrélé avec le traitement.
 
 L’équipe TEPP privilégie désormais systématiquement une estimation en panel. Cette approche permet d’estimer dans un cadre commun les effets du CICE en 2013 et 2016, tout en autorisant certains paramètres à varier dans la dimension temporelle.
 

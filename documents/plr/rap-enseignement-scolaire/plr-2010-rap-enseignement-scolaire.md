@@ -9917,9 +9917,7 @@ Le projet de loi de finances pour 2010 prévoyait des crédits à hauteur de 821
 
 - l’amendement n° II-17 du Gouvernement au titre d’une taxation transversale décidée lors de la seconde délibération de l’Assemblée nationale : - 5 941 125 € en AE et - 4 426 811 € en CP, - la réserve parlementaire votée par l’Assemblée nationale : 731 100 €. La réserve de précaution constituée en début de gestion sur la base d’un taux de 5 %, soit un montant brut de 40 791 111 € en AE et 38 910 519 € en CP, a été minorée pour tenir compte de l’amendement n° II-17 (-5 941 125 € en AE et -4 426 811 € en CP) et de la part consacrée aux dépenses de personnels dans le budget des opérateurs à laquelle est appliqué un taux de mise en réserve de 0,5 % (-7 499 765 €). Le montant mis en réserve a été limité de ce fait à 27 350 221 € en AE et 26 983 943 € en CP. Divers mouvements de crédits intervenus en cours de gestion ont modifié le montant des crédits disponibles hors titre 2 :
 
-- report de crédits : 88 870 792 € en AE (dont 84 689 172 € d’AE affectées non engagées) et 4 065 710 € en CP (arrêté du 31 mars 2010), - fonds de concours : 3 524 972 € en AE=CP, - fongibilité asymétrique : ces opérations ont concerné l’académie de Rennes (150 000 €) et d’Aix-Marseille
-
-(200 000€) ainsi que la couverture du prêt à taux zéro (5 029 945 €) en AE=CP, - virement de crédits : 1 500 000 € en CP (décret n° 2010-1514 du 8 décembre 2010), - transferts de crédits : 3 269 604 € en AE et 20 269 604 € en CP (dont 17 M€ en CP au titre des écoles numériques rurales), Des  annulations en AE et en CP sont venues réduire les crédits disponibles :
+- report de crédits : 88 870 792 € en AE (dont 84 689 172 € d’AE affectées non engagées) et 4 065 710 € en CP (arrêté du 31 mars 2010), - fonds de concours : 3 524 972 € en AE=CP, - fongibilité asymétrique : ces opérations ont concerné l’académie de Rennes (150 000 €) et d’Aix-Marseille (200 000€) ainsi que la couverture du prêt à taux zéro (5 029 945 €) en AE=CP, - virement de crédits : 1 500 000 € en CP (décret n° 2010-1514 du 8 décembre 2010), - transferts de crédits : 3 269 604 € en AE et 20 269 604 € en CP (dont 17 M€ en CP au titre des écoles numériques rurales), Des annulations en AE et en CP sont venues réduire les crédits disponibles :
 
 - loi n° 2010-237 du 9 mars 2010 de finances rectificatives pour 2010 (-1 000 000 € en AE et en CP) ;
 
@@ -13246,9 +13244,7 @@ Les crédits 2010 ont assuré le financement des actions nationales et régional
 
 - l'appui au développement de l’apprentissage, de la pédagogie de l’alternance, des formations d’apprentis juniors ;
 
-- l'individualisation des parcours de formation et le développement de la validation des acquis de l’expérience
-
-(VAE) ;
+- l'individualisation des parcours de formation et le développement de la validation des acquis de l’expérience (VAE) ;
 
 - la modernisation, l'appui à la démarche qualité, l'ingénierie, la mise en place d’études, l'enseignement à distance et les centres de ressources ;
 

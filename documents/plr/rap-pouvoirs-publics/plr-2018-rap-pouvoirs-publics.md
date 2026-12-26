@@ -440,7 +440,7 @@ PRÉSENTATION COMPTABLE
 | L’augmentation des charges de fonctionnement par rapport à 2017 provient principalement de la hausse des charges de personnel pour 2,85 M€ et des autres services extérieurs pour 2,14 M€ (correspondant aux dépenses ETEC). |
 | PRODUITS |
 | Les produits augmentent de 2,9 % en 2018 et se décomposent en deux catégories : |
-| › • les produits de fonctionnement ; • les produits financiers. |
+| › les produits de fonctionnement ; • les produits financiers. |
 | La dotation annuelle s’établissait à 103 M€ en loi de finances 2018 contre 100 M€ pour l’exercice précédent. |
 <!-- /tableau -->
 
@@ -504,7 +504,7 @@ PRÉSENTATION COMPTABLE
 | › Les produits de cession d’éléments d’actifs (17 k€) correspondent aux ventes de véhicules via la direction nationale d’interventions domaniales. |
 | › Les autres produits de fonctionnement correspondent aux charges calculées, c’est-à-dire aux reprises sur amortissements et provisions. |
 | Les reprises sur provisions sont moins importantes en 2018 (0,79 M€) qu’en 2017 (1,64 M€). Elles concernent : |
-| • les reprises de provisions sur charges de personnel correspondant aux reprises sur provisions ARE pour 665 k€ et les reprises sur provisions de CET pour 96 k€ ; • les reprises de provisions pour travaux pour 26 k€. |
+| les reprises de provisions sur charges de personnel correspondant aux reprises sur provisions ARE pour 665 k€ et les reprises sur provisions de CET pour 96 k€ ; • les reprises de provisions pour travaux pour 26 k€. |
 | ***** |
 <!-- /tableau -->
 

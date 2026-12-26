@@ -58,7 +58,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -132,28 +136,27 @@ La mission regroupe ainsi deux grandes catégories de programmes :
 
 1) les programmes opérationnels de politique fiscale, comptable et douanière, pilotés par les deux grandes directions à réseaux du ministère (88,5 % des crédits de paiements de l’ensemble de la mission) :
 
-– le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » retrace les moyens consacrés aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales, au paiement des dépenses publiques et à la tenue des comptes publics. Il est intégralement mis en œuvre par les services de la direction générale des finances publiques (DGFiP) ;
+- le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » retrace les moyens consacrés aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales, au paiement des dépenses publiques et à la tenue des comptes publics. Il est intégralement mis en œuvre par les services de la direction générale des finances publiques (DGFiP) ;
 
-### — le programme 302 « Facilitation et sécurisation des échanges » regroupe l’ensemble des crédits de la direction
-
-générale de douanes et droits indirects (DGDDI). Cette direction mène une double mission de lutte contre la fraude et de sécurisation des échanges internationaux. Elle assure également une mission fiscale et de régulation à travers le recouvrement des droits et taxes dans les domaines du dédouanement, de l’énergie, de l’environnement, des transports ou des tabacs et alcools.
+- le programme 302 « Facilitation et sécurisation des échanges » regroupe l’ensemble des crédits de la direction générale de douanes et droits indirects (DGDDI). Cette direction mène une double mission de lutte contre la fraude et de sécurisation des échanges internationaux. Elle assure également une mission fiscale et de régulation à travers le recouvrement des droits et taxes dans les domaines du dédouanement, de l’énergie, de l’environnement, des transports ou des tabacs et alcools.
 
 2) les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle, ou à des fonctions de soutien (11,5 % des crédits de l’ensemble de la mission) :
 
-– le programme 148 « Fonction publique » regroupe les crédits consacrés à la formation interministérielle des fonctionnaires de l’État, à l’action sociale interministérielle et à l’apprentissage ;
+- le programme 148 « Fonction publique » regroupe les crédits consacrés à la formation interministérielle des fonctionnaires de l’État, à l’action sociale interministérielle et à l’apprentissage ;
 
-– le programme 218 « Conduite et pilotage des politiques économiques et financières » accueille les effectifs et les crédits du secrétariat général du MEF (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets du ministre et des secrétaires d’État, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (TRACFIN, direction des achats de l’État, centre interministériel de services informatiques relatifs aux ressources humaines – CISIRH, agence du patrimoine immatériel de l’État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation). Par ailleurs, il accueillera en 2017 les effectifs et les crédits de la nouvelle agence de prévention de la corruption prévue à l’article 1 du projet de loi relatif à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique.
+- le programme 218 « Conduite et pilotage des politiques économiques et financières » accueille les effectifs et les crédits du secrétariat général du MEF (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets du ministre et des secrétaires d’État, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (TRACFIN, direction des achats de l’État, centre interministériel de services informatiques relatifs aux ressources humaines – CISIRH, agence du patrimoine immatériel de l’État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation). Par ailleurs, il accueillera en 2017 les effectifs et les crédits de la nouvelle agence de prévention de la corruption prévue à l’article 1 du projet de loi relatif à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique.
 
 L’objectif de la mission est d’offrir à ses usagers un meilleur service au moindre coût, tout en rénovant la fonction publique. Elle contribue également, dans plusieurs de ses actions, à la lutte contre le terrorisme et la criminalité. Dans ce cadre, les principaux enjeux de la mission « Gestion des finances publiques et des ressources humaines » sont les suivants :
 
-– optimiser la gestion fiscale et financière de l’État et du secteur public local au profit des usagers et des collectivités locales ; – garantir la sécurité et l’égalité de traitement des citoyens en assurant, d’une part, la lutte contre la fraude (fiscale, douanière et sociale) et le terrorisme et, d’autre part, la sécurisation des échanges de marchandises ; – renforcer la démarche de la gestion par la performance, lors de la préparation et de la mise en œuvre du budget ; – moderniser la gestion des ressources humaines dans la fonction publique et développer le dialogue social et l’action sociale ;
+- optimiser la gestion fiscale et financière de l’État et du secteur public local au profit des usagers et des collectivités locales ;
+- garantir la sécurité et l’égalité de traitement des citoyens en assurant, d’une part, la lutte contre la fraude (fiscale, douanière et sociale) et le terrorisme et, d’autre part, la sécurisation des échanges de marchandises ;
+- renforcer la démarche de la gestion par la performance, lors de la préparation et de la mise en œuvre du budget ;
+- moderniser la gestion des ressources humaines dans la fonction publique et développer le dialogue social et l’action sociale ;
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion des finances publiques et des ressources humaines Mission 9 -->
 
-### — améliorer les moyens de gestion publique par le développement d’outils et de pratiques de mutualisation et de
-
-standardisation permettant de dégager des économies d’échelles, notamment dans les domaines de la gestion budgétaire et comptable, des achats et des prestations d’action sociale organisées au profit des fonctionnaires (chèques vacances, chèques emploi service universel pour la garde d’enfants…).
+- améliorer les moyens de gestion publique par le développement d’outils et de pratiques de mutualisation et de standardisation permettant de dégager des économies d’échelles, notamment dans les domaines de la gestion budgétaire et comptable, des achats et des prestations d’action sociale organisées au profit des fonctionnaires (chèques vacances, chèques emploi service universel pour la garde d’enfants…).
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -388,14 +391,12 @@ Cette différence tient au fait que la Mission « Gestion des finances publiques
 
 Les déversements du programme 218 « Conduite et pilotage des politiques économiques et financière » pour un montant total de 410,6 M€ se répartissent de la façon suivante :
 
-— 131,9M€ (32,1 %) sont déversés vers des programmes extérieurs à la mission : 98 % de ce montant se répartit
-
-entre deux missions dont 124,4 M€ sur la mission « Économie » et 4,8 M€ sur la mission « Recherche et enseignement supérieur ».
+- 131,9M€ (32,1 %) sont déversés vers des programmes extérieurs à la mission : 98 % de ce montant se répartit entre deux missions dont 124,4 M€ sur la mission « Économie » et 4,8 M€ sur la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLF 2017 -->
 
-— 278,7 M€ (67,9 %) sont déversés sur trois programmes de politiques publiques de la mission : le programme
+- 278,7 M€ (67,9 %) sont déversés sur trois programmes de politiques publiques de la mission : le programme
 
 156 « Gestion fiscale et financière de l’État et du secteur public local » pour 222,8 M€, le programme 302 « Facilitation et sécurisation des échanges » pour 49,9 M€, ainsi que le programme 148 « Fonction publique » pour 6 M€.
 
@@ -461,9 +462,10 @@ Le programme 218 assure les fonctions d’appui et de soutien mutualisées au pr
 
 Trois actions sur les quatre que compte le programme 218 font l’objet d’un déversement total ou partiel : l’action n° 01 « état-major et politiques transversales », l’action n° 05 « prestations d’appui et de support » et l’action n° 07 « pilotage des finances publiques et projets interministériels ». Les actions n° 01 et n° 05 se déversent en interne vers les actions n° 02 « expertise, audit, évaluation et contrôle » et n° 07 « pilotage des finances publiques et projets interministériels » du programme. Les actions n° 01, n° 05 et n° 07 se déversent en externe vers les programmes de politique publique du ministère de l’économie et des finances, du ministère de l’enseignement supérieur et de la recherche, et du ministère de la fonction publique. Les crédits des actions n° 01, n° 05 et n° 07 sont ventilés à l’aide de clés de répartition définies selon la nature de la fonction d’appui ou de soutien déversée :
 
-— les crédits de l’action n° 01 consacrés à la communication sont répartis au prorata des ETPT des directions et services bénéficiaires des prestations de communication, après affectation directe (majoritairement) des crédits pouvant être imputés directement ; — les crédits de l’action n° 01 consacrés à la politique d’action sociale, de santé, de sécurité au travail et de prévention médicale, sont répartis au prorata des ETPT ; — les crédits de l’action n° 05 sont répartis, par blocs, selon des clés variant en fonction de la nature des prestations (m² de bureaux, % de temps de travail, ETPT), après affectation directe des crédits pouvant être imputés directement ; — les crédits de l’action n° 07 sont ventilés sur les actions n° 01, n° 02 et n° 03 du programme 148 « Fonction
-
-publique » au prorata des ETPT. Ils correspondent aux crédits de rémunération des agents de la direction générale de l’administration et de la fonction publique (DGAFP) contribuant à la politique publique de formation des fonctionnaires, d’action sociale interministérielle et d’apprentissage.
+- les crédits de l’action n° 01 consacrés à la communication sont répartis au prorata des ETPT des directions et services bénéficiaires des prestations de communication, après affectation directe (majoritairement) des crédits pouvant être imputés directement ;
+- les crédits de l’action n° 01 consacrés à la politique d’action sociale, de santé, de sécurité au travail et de prévention médicale, sont répartis au prorata des ETPT ;
+- les crédits de l’action n° 05 sont répartis, par blocs, selon des clés variant en fonction de la nature des prestations (m² de bureaux, % de temps de travail, ETPT), après affectation directe des crédits pouvant être imputés directement ;
+- les crédits de l’action n° 07 sont ventilés sur les actions n° 01, n° 02 et n° 03 du programme 148 « Fonction publique » au prorata des ETPT. Ils correspondent aux crédits de rémunération des agents de la direction générale de l’administration et de la fonction publique (DGAFP) contribuant à la politique publique de formation des fonctionnaires, d’action sociale interministérielle et d’apprentissage.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLF 2017 -->
@@ -515,24 +517,24 @@ Le programme “Gestion fiscale et financière de l’État et du secteur public
 
 Les missions de la DGFiP poursuivent quatre objectifs :
 
-— garantir le recouvrement des recettes publiques et lutter contre la fraude. Déclarer ses revenus puis s’acquitter de la contribution aux charges publiques est l’expression concrète du consentement à l’impôt qui fonde le pacte républicain. La DGFiP s’attache à promouvoir le civisme fiscal, c’est-à-dire l’accomplissement volontaire de leurs obligations par les contribuables, en proposant aux usagers une offre de service de qualité. L’administration est rendue plus accessible grâce à la mise en œuvre de démarches simplifiées et la diversification des canaux d’accueil (ouverture prochaine du nouveau portail impots. gouv. fr, développement des relations à distance par l’extension des centres de contact, déploiement progressif de l’accueil personnalisé sur rendez-vous…) et évoluant régulièrement pour suivre les nouveaux usages des citoyens (internet, mobile, réseaux sociaux…). La promotion du civisme fiscal s’exerce également à travers la mission de contrôle et de lutte contre la fraude fiscale. Le contrôle fiscal bénéficie de moyens juridiques solides pour agir. À cet égard, en jugeant dans sa décision du 24 juin 2016 le cumul des sanctions fiscales (majorations pour manquements délibérés, pour manœuvre frauduleuse, pour abus de droit, etc.) et pénales (amendes, peine d’emprisonnement, etc.) conforme à la Constitution, le Conseil constitutionnel vient conforter l’action de la DGFiP en matière de lutte contre la fraude fiscale. Par ailleurs, afin de renforcer le Service de Traitement des Déclarations Rectificatives (STDR) de la DGFiP en charge du traitement des dossiers de régularisation des comptes à l’étranger, trois nouveaux pôles de régularisation déconcentrés ont été implantés dans les directions régionale et départementales des finances publiques (DR/DDFiP) de Loire-Atlantique, du Nord et du Val d’Oise. S’ajoutant aux sept pôles interrégionaux installés à la mi-2015, ils vont permettre à la DGFiP de disposer de moyens renforcés (50 postes complémentaires) pour assurer le traitement des dossiers à enjeux. En 2017, la DGFiP poursuivra également l’adaptation de son organisation (mise en place de pôles de programmation ainsi que de pôles pénaux interrégionaux) et de ses outils et méthodes de programmation du contrôle fiscal, et notamment le « data mining ». Enfin, la DGFiP poursuivra son action contre la fraude à la TVA par une coordination renforcée en France et à l’international.
+- garantir le recouvrement des recettes publiques et lutter contre la fraude. Déclarer ses revenus puis s’acquitter de la contribution aux charges publiques est l’expression concrète du consentement à l’impôt qui fonde le pacte républicain. La DGFiP s’attache à promouvoir le civisme fiscal, c’est-à-dire l’accomplissement volontaire de leurs obligations par les contribuables, en proposant aux usagers une offre de service de qualité. L’administration est rendue plus accessible grâce à la mise en œuvre de démarches simplifiées et la diversification des canaux d’accueil (ouverture prochaine du nouveau portail impots. gouv. fr, développement des relations à distance par l’extension des centres de contact, déploiement progressif de l’accueil personnalisé sur rendez-vous…) et évoluant régulièrement pour suivre les nouveaux usages des citoyens (internet, mobile, réseaux sociaux…). La promotion du civisme fiscal s’exerce également à travers la mission de contrôle et de lutte contre la fraude fiscale. Le contrôle fiscal bénéficie de moyens juridiques solides pour agir. À cet égard, en jugeant dans sa décision du 24 juin 2016 le cumul des sanctions fiscales (majorations pour manquements délibérés, pour manœuvre frauduleuse, pour abus de droit, etc.) et pénales (amendes, peine d’emprisonnement, etc.) conforme à la Constitution, le Conseil constitutionnel vient conforter l’action de la DGFiP en matière de lutte contre la fraude fiscale. Par ailleurs, afin de renforcer le Service de Traitement des Déclarations Rectificatives (STDR) de la DGFiP en charge du traitement des dossiers de régularisation des comptes à l’étranger, trois nouveaux pôles de régularisation déconcentrés ont été implantés dans les directions régionale et départementales des finances publiques (DR/DDFiP) de Loire-Atlantique, du Nord et du Val d’Oise. S’ajoutant aux sept pôles interrégionaux installés à la mi-2015, ils vont permettre à la DGFiP de disposer de moyens renforcés (50 postes complémentaires) pour assurer le traitement des dossiers à enjeux. En 2017, la DGFiP poursuivra également l’adaptation de son organisation (mise en place de pôles de programmation ainsi que de pôles pénaux interrégionaux) et de ses outils et méthodes de programmation du contrôle fiscal, et notamment le « data mining ». Enfin, la DGFiP poursuivra son action contre la fraude à la TVA par une coordination renforcée en France et à l’international.
 
-— payer rapidement et contrôler efficacement les dépenses publiques, dans un environnement économique où la régularité de la dépense publique et la maîtrise des délais de paiement demeurent centraux tant pour l’État, ses établissements publics et les collectivités territoriales que pour leurs fournisseurs, notamment les petites et moyennes entreprises. Le traitement de la dépense publique en mode facturier est étendu progressivement à l’ensemble des ministères, au niveau central et déconcentré, ainsi qu’aux établissements publics. Parallèlement, l’expérimentation d’un tel mode de traitement de la dépense dans la sphère publique locale sera poursuivie. Elle permet aujourd’hui à l’Assistance publique – Hôpitaux de Paris (AP-HP), premier centre hospitalier universitaire d’Europe, d’être également le premier organisme de sa catégorie à disposer d’un service facturier. Il en ira de même demain pour la Ville de Paris. En 2017, la DGFiP accompagnera aussi ses différents partenaires dans le déploiement de la facturation électronique, qui prendra effet à partir du 1er janvier 2017 pour l’ensemble des entités publiques en vertu de l’ordonnance n° 2014-697 du 26 juin 2014. Le règlement des fournisseurs de l’administration par les comptables publics s’en trouvera accéléré. Ces évolutions devraient permettre de maintenir globalement les délais de paiement des factures à des niveaux sensiblement inférieurs aux seuils réglementaires.
+- payer rapidement et contrôler efficacement les dépenses publiques, dans un environnement économique où la régularité de la dépense publique et la maîtrise des délais de paiement demeurent centraux tant pour l’État, ses établissements publics et les collectivités territoriales que pour leurs fournisseurs, notamment les petites et moyennes entreprises. Le traitement de la dépense publique en mode facturier est étendu progressivement à l’ensemble des ministères, au niveau central et déconcentré, ainsi qu’aux établissements publics. Parallèlement, l’expérimentation d’un tel mode de traitement de la dépense dans la sphère publique locale sera poursuivie. Elle permet aujourd’hui à l’Assistance publique – Hôpitaux de Paris (AP-HP), premier centre hospitalier universitaire d’Europe, d’être également le premier organisme de sa catégorie à disposer d’un service facturier. Il en ira de même demain pour la Ville de Paris. En 2017, la DGFiP accompagnera aussi ses différents partenaires dans le déploiement de la facturation électronique, qui prendra effet à partir du 1er janvier 2017 pour l’ensemble des entités publiques en vertu de l’ordonnance n° 2014-697 du 26 juin 2014. Le règlement des fournisseurs de l’administration par les comptables publics s’en trouvera accéléré. Ces évolutions devraient permettre de maintenir globalement les délais de paiement des factures à des niveaux sensiblement inférieurs aux seuils réglementaires.
 
-— développer la qualité de service. Il s’agit d’assurer la qualité des comptes publics, de déployer une offre numérique complète, accessible et décloisonnée au bénéfice de tous les publics, mais aussi de fournir rapidement des informations de qualité aux usagers. La Cour des comptes vient de certifier les comptes de l’État pour 2015. La levée par la Cour de 43 parties de réserves au sein des cinq réserves qui avaient été formulées sur les comptes de 2014 témoigne de l’amélioration de la qualité et de la transparence des comptes de l’État. Ce résultat conforte la place de la France dans la liste des quelques pays au monde dont les comptes sont certifiés et met en relief le caractère stratégique de cette mission pour la DGFiP. Il traduit aussi les enjeux attachés à la tenue de l’inventaire physique et comptable du patrimoine de l’État, confiée au service France Domaine de la DGFiP. En 2017, la DGFiP assistera les collectivités locales souhaitant s’engager dans une démarche expérimentale de certification des comptes, à la fois en capitalisant sur les travaux menés dans le cadre du comité national de fiabilité des comptes et dans le cadre de l’offre de service aux établissements publics de santé (EPS). Dans le domaine de la dématérialisation, la généralisation de la version 2 du Protocole d’Echanges Standard de l’application de gestion comptable et financière des collectivités Hélios (PESv2) pour la transmission des pièces justificatives (facture, délibération, état de paye) conduit l’ensemble des acteurs à désormais progresser dans le déploiement de la dématérialisation totale, tout en harmonisant les pratiques dans le secteur public local et de santé. La DGFiP y contribue en accompagnant les évolutions juridiques et techniques, telle la signature électronique, qui permet désormais de signer plusieurs flux comptables « PESv2 » en une seule étape. La qualité des informations communiquées, mais aussi la célérité avec laquelle celles-ci sont transmises aux usagers, s’inscrit naturellement au cœur de la démarche de qualité de service mise en œuvre par la DGFiP. Celle-ci concourt, en particulier, à réunir les conditions optimales à l’élaboration des budgets des collectivités locales ainsi qu’à la liquidation des pensions des agents de l’État. Elle s’illustre également à travers l’ouverture en juin 2016 d’un nouveau portail internet des retraites de l’État (retraitesdeletat. gouv. fr).
+- développer la qualité de service. Il s’agit d’assurer la qualité des comptes publics, de déployer une offre numérique complète, accessible et décloisonnée au bénéfice de tous les publics, mais aussi de fournir rapidement des informations de qualité aux usagers. La Cour des comptes vient de certifier les comptes de l’État pour 2015. La levée par la Cour de 43 parties de réserves au sein des cinq réserves qui avaient été formulées sur les comptes de 2014 témoigne de l’amélioration de la qualité et de la transparence des comptes de l’État. Ce résultat conforte la place de la France dans la liste des quelques pays au monde dont les comptes sont certifiés et met en relief le caractère stratégique de cette mission pour la DGFiP. Il traduit aussi les enjeux attachés à la tenue de l’inventaire physique et comptable du patrimoine de l’État, confiée au service France Domaine de la DGFiP. En 2017, la DGFiP assistera les collectivités locales souhaitant s’engager dans une démarche expérimentale de certification des comptes, à la fois en capitalisant sur les travaux menés dans le cadre du comité national de fiabilité des comptes et dans le cadre de l’offre de service aux établissements publics de santé (EPS). Dans le domaine de la dématérialisation, la généralisation de la version 2 du Protocole d’Echanges Standard de l’application de gestion comptable et financière des collectivités Hélios (PESv2) pour la transmission des pièces justificatives (facture, délibération, état de paye) conduit l’ensemble des acteurs à désormais progresser dans le déploiement de la dématérialisation totale, tout en harmonisant les pratiques dans le secteur public local et de santé. La DGFiP y contribue en accompagnant les évolutions juridiques et techniques, telle la signature électronique, qui permet désormais de signer plusieurs flux comptables « PESv2 » en une seule étape. La qualité des informations communiquées, mais aussi la célérité avec laquelle celles-ci sont transmises aux usagers, s’inscrit naturellement au cœur de la démarche de qualité de service mise en œuvre par la DGFiP. Celle-ci concourt, en particulier, à réunir les conditions optimales à l’élaboration des budgets des collectivités locales ainsi qu’à la liquidation des pensions des agents de l’État. Elle s’illustre également à travers l’ouverture en juin 2016 d’un nouveau portail internet des retraites de l’État (retraitesdeletat. gouv. fr).
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local PROJET ANNUEL DE PERFORMANCES Programme n° 156 23 -->
 
-— améliorer l’efficience. La DGFiP contribue fortement, par les efforts humains et budgétaires qui lui sont demandés, au rétablissement des finances publiques. Elle répond à l’exigence d’efficience en réduisant ses taux et ses coûts d’intervention, par la rationalisation de son organisation et de ses structures, par les bénéfices tirés de la dématérialisation et des mesures de simplification, par la maîtrise de ses processus et de son organisation budgétaire. Elle poursuit le non remplacement d’une partie des départs en retraite en s’attachant à ce que cela n’affecte pas ses résultats.
+- améliorer l’efficience. La DGFiP contribue fortement, par les efforts humains et budgétaires qui lui sont demandés, au rétablissement des finances publiques. Elle répond à l’exigence d’efficience en réduisant ses taux et ses coûts d’intervention, par la rationalisation de son organisation et de ses structures, par les bénéfices tirés de la dématérialisation et des mesures de simplification, par la maîtrise de ses processus et de son organisation budgétaire. Elle poursuit le non remplacement d’une partie des départs en retraite en s’attachant à ce que cela n’affecte pas ses résultats.
 
 En outre, la DGFiP participe à la modernisation de l’action publique au travers des démarches suivantes :
 
-— la préparation de la mise en œuvre du prélèvement à la source de l’impôt sur le revenu. Dès le 1er janvier 2018, cette réforme majeure sera opérationnelle. Attendue par une majorité des contribuables, elle modernise le paiement de l’impôt qui sera mieux adapté à la vie de chacun. Dans une société où la linéarité des parcours personnels comme professionnels n’est plus la norme, faire coïncider autant que possible le moment où l’on perçoit son revenu et celui où l’on acquitte l’impôt correspondant sera un réel progrès. Cette réforme protège également les Français qui doivent faire face aux aléas de la vie : elle évitera aux contribuables qui subissent d’importants changements, parfois imprévisibles, des difficultés de trésorerie. Le projet de loi de finances pour 2017 organise les modalités de sa mise en œuvre.
+- la préparation de la mise en œuvre du prélèvement à la source de l’impôt sur le revenu. Dès le 1er janvier 2018, cette réforme majeure sera opérationnelle. Attendue par une majorité des contribuables, elle modernise le paiement de l’impôt qui sera mieux adapté à la vie de chacun. Dans une société où la linéarité des parcours personnels comme professionnels n’est plus la norme, faire coïncider autant que possible le moment où l’on perçoit son revenu et celui où l’on acquitte l’impôt correspondant sera un réel progrès. Cette réforme protège également les Français qui doivent faire face aux aléas de la vie : elle évitera aux contribuables qui subissent d’importants changements, parfois imprévisibles, des difficultés de trésorerie. Le projet de loi de finances pour 2017 organise les modalités de sa mise en œuvre.
 
-— la mise en œuvre de la politique immobilière de l’État. La dynamisation et la rationalisation de la politique immobilière de l’État se poursuivent par la mutualisation des moyens et des ressources, par la professionnalisation de l’action de l’État propriétaire et l’extension de son périmètre. Outre qu’elle répond naturellement à l’objectif de doter l’État d’un parc immobilier plus économe des deniers publics, mieux adapté aux missions de l’État, à ses agents et à ses divers publics, la politique immobilière vise aussi à mieux prendre en compte la performance énergétique des bâtiments, et à contribuer à la mobilisation en faveur de la construction de logements. La transformation du service France Domaine en une direction immobilière de l’État (DIE) relevant de la DGFiP a été annoncée lors du Conseil des ministres du 20 janvier 2016 par le Premier ministre. Le 6 juin dernier, le secrétaire d’État chargé du Budget a présidé la réunion d’installation de la Conférence nationale de l’immobilier public (CNIP), instituée par la circulaire du Premier ministre du 27 avril 2016. La CNIP est désormais l’instance de pilotage unique de la politique immobilière de l’État. Son objectif principal est d’offrir aux ministères un lieu de concertation, de professionnalisation et d’accélération de la décision. La DIE assure le pilotage de cette instance, ce qui favorise la cohérence de l’ensemble des travaux et contribue à l’amélioration de l’efficacité de la politique immobilière de l’État. La DIE s’appuiera sur un réseau de chefs de service régionaux disposant d’équipes renforcées et sur les préfets de région, qui représentent l’État propriétaire au niveau déconcentré. Les schémas directeurs immobiliers régionaux (SDIR) seront généralisés.
+- la mise en œuvre de la politique immobilière de l’État. La dynamisation et la rationalisation de la politique immobilière de l’État se poursuivent par la mutualisation des moyens et des ressources, par la professionnalisation de l’action de l’État propriétaire et l’extension de son périmètre. Outre qu’elle répond naturellement à l’objectif de doter l’État d’un parc immobilier plus économe des deniers publics, mieux adapté aux missions de l’État, à ses agents et à ses divers publics, la politique immobilière vise aussi à mieux prendre en compte la performance énergétique des bâtiments, et à contribuer à la mobilisation en faveur de la construction de logements. La transformation du service France Domaine en une direction immobilière de l’État (DIE) relevant de la DGFiP a été annoncée lors du Conseil des ministres du 20 janvier 2016 par le Premier ministre. Le 6 juin dernier, le secrétaire d’État chargé du Budget a présidé la réunion d’installation de la Conférence nationale de l’immobilier public (CNIP), instituée par la circulaire du Premier ministre du 27 avril 2016. La CNIP est désormais l’instance de pilotage unique de la politique immobilière de l’État. Son objectif principal est d’offrir aux ministères un lieu de concertation, de professionnalisation et d’accélération de la décision. La DIE assure le pilotage de cette instance, ce qui favorise la cohérence de l’ensemble des travaux et contribue à l’amélioration de l’efficacité de la politique immobilière de l’État. La DIE s’appuiera sur un réseau de chefs de service régionaux disposant d’équipes renforcées et sur les préfets de région, qui représentent l’État propriétaire au niveau déconcentré. Les schémas directeurs immobiliers régionaux (SDIR) seront généralisés.
 
-— la simplification des démarches administratives au bénéfice des particuliers et des entreprises. La phase de généralisation de la déclaration en ligne et du paiement dématérialisé est enclenchée. En 2017, le montant du revenu fiscal de référence à partir duquel la déclaration en ligne est obligatoire sera abaissé de 40 000 à 28 000 €. Le nombre de télédéclarants à l’impôt sur le revenu devrait donc continuer de croître et atteindre les 23 millions en 2017. Parallèlement, pour l’ensemble des impôts directs des particuliers, le seuil au-delà duquel le paiement dématérialisé (paiement en ligne ou prélèvement mensuel ou à l’échéance) est obligatoire sera abaissé en 2017 à 2000 € contre 10 000 € en 2016. Enfin, pour ce qui concerne la nouvelle offre de paiement en ligne globale et universelle constituée du paiement par carte bancaire et par prélèvement (PayFiP) mise à disposition des collectivités locales et des établissements publics, les premiers paiements devraient intervenir courant 2017 avec des collectivités pilotes de la région lyonnaise.
+- la simplification des démarches administratives au bénéfice des particuliers et des entreprises. La phase de généralisation de la déclaration en ligne et du paiement dématérialisé est enclenchée. En 2017, le montant du revenu fiscal de référence à partir duquel la déclaration en ligne est obligatoire sera abaissé de 40 000 à 28 000 €. Le nombre de télédéclarants à l’impôt sur le revenu devrait donc continuer de croître et atteindre les 23 millions en 2017. Parallèlement, pour l’ensemble des impôts directs des particuliers, le seuil au-delà duquel le paiement dématérialisé (paiement en ligne ou prélèvement mensuel ou à l’échéance) est obligatoire sera abaissé en 2017 à 2000 € contre 10 000 € en 2016. Enfin, pour ce qui concerne la nouvelle offre de paiement en ligne globale et universelle constituée du paiement par carte bancaire et par prélèvement (PayFiP) mise à disposition des collectivités locales et des établissements publics, les premiers paiements devraient intervenir courant 2017 avec des collectivités pilotes de la région lyonnaise.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
@@ -572,9 +574,9 @@ En outre, la DGFiP participe à la modernisation de l’action publique au trave
 
 Les quatre grands objectifs du programme, développés dans la présentation stratégique, demeurent déclinés au travers des huit principaux indicateurs des PAP du triennal 2015-2017. Les sous-indicateurs retenus sont stables par rapport au PAP 2016, sous réserve des évolutions marginales suivantes :
 
-— une précision apportée au libellé du sous-indicateur « Taux de retraites pouvant être calculées à partir des comptes individuels retraite » (3.3.3) qui n’emporte toutefois pas de changement au niveau de son périmètre et de ses modalités de calcul ;
+- une précision apportée au libellé du sous-indicateur « Taux de retraites pouvant être calculées à partir des comptes individuels retraite » (3.3.3) qui n’emporte toutefois pas de changement au niveau de son périmètre et de ses modalités de calcul ;
 
-— une adaptation des modalités de calcul du « Taux annuel d’évolution de la productivité globale » (4.1.4) (comparativement au PAP 2016 mais mise en œuvre dès le RAP 2015 du programme).
+- une adaptation des modalités de calcul du « Taux annuel d’évolution de la productivité globale » (4.1.4) (comparativement au PAP 2016 mais mise en œuvre dès le RAP 2015 du programme).
 
 ### OBJECTIF N° 1
 
@@ -582,9 +584,9 @@ Les quatre grands objectifs du programme, développés dans la présentation str
 
 Le recouvrement des recettes publiques s’appuie sur :
 
-— le développement du civisme fiscal, lequel s’exprime par l’accomplissement volontaire par les contribuables de leurs démarches et obligations fiscales. Il constitue un enjeu stratégique pour la DGFiP. Il concerne en premier lieu le civisme déclaratif, mais aussi le civisme de paiement, garant du niveau et de la régularité des rentrées fiscales. L’indicateur « Taux de déclaration et de recouvrement spontanés (civisme) » (1.1) traduit la mise en œuvre de cet objectif ;
+- le développement du civisme fiscal, lequel s’exprime par l’accomplissement volontaire par les contribuables de leurs démarches et obligations fiscales. Il constitue un enjeu stratégique pour la DGFiP. Il concerne en premier lieu le civisme déclaratif, mais aussi le civisme de paiement, garant du niveau et de la régularité des rentrées fiscales. L’indicateur « Taux de déclaration et de recouvrement spontanés (civisme) » (1.1) traduit la mise en œuvre de cet objectif ;
 
-— la lutte contre la fraude fiscale. Appréhender l’ensemble des manquements à la loi fiscale permet de consolider le civisme des contribuables face à des pratiques qui fragilisent le pacte social et portent atteinte tant à la concurrence entre les acteurs économiques qu’aux recettes publiques. L’action de la DGFiP recouvre la détection et la sanction des comportements révélant une attitude de fraude caractérisée de la part de contribuables qui s’affranchissent délibérément du respect de leurs obligations en la matière. À cet égard, dans le contexte de l’internationalisation et de la dématérialisation de l’économie, le contrôle des opérations internationales est un axe essentiel du contrôle fiscal. La lutte contre la fraude passe également par des actions visant à renforcer la qualité et la professionnalisation de la chaîne du contrôle fiscal. Elle vise aussi à dynamiser, par l’amplification des synergies entre tous les acteurs, le recouvrement offensif des créances qui constitue une finalité essentielle des procédures de contrôle fiscal. La traduction financière effective des rappels d’impôt mis à la charge des contribuables est en effet une des clés permettant de donner à l’action de l’administration une dimension réellement dissuasive. À cet égard, quatre directions spécialisées de contrôle fiscal (DIRCOFI) expérimentent depuis le 1er septembre 2015 la mise en place d’un Pôle de Recouvrement Spécialisés (PRS) afin de garantir le bon niveau de réactivité dans la réalisation des travaux de mise en recouvrement des créances. L’indicateur “Efficacité de la lutte contre la fraude fiscale” (1.2) traduit la mise en œuvre de cet objectif sous ces différents angles.
+- la lutte contre la fraude fiscale. Appréhender l’ensemble des manquements à la loi fiscale permet de consolider le civisme des contribuables face à des pratiques qui fragilisent le pacte social et portent atteinte tant à la concurrence entre les acteurs économiques qu’aux recettes publiques. L’action de la DGFiP recouvre la détection et la sanction des comportements révélant une attitude de fraude caractérisée de la part de contribuables qui s’affranchissent délibérément du respect de leurs obligations en la matière. À cet égard, dans le contexte de l’internationalisation et de la dématérialisation de l’économie, le contrôle des opérations internationales est un axe essentiel du contrôle fiscal. La lutte contre la fraude passe également par des actions visant à renforcer la qualité et la professionnalisation de la chaîne du contrôle fiscal. Elle vise aussi à dynamiser, par l’amplification des synergies entre tous les acteurs, le recouvrement offensif des créances qui constitue une finalité essentielle des procédures de contrôle fiscal. La traduction financière effective des rappels d’impôt mis à la charge des contribuables est en effet une des clés permettant de donner à l’action de l’administration une dimension réellement dissuasive. À cet égard, quatre directions spécialisées de contrôle fiscal (DIRCOFI) expérimentent depuis le 1er septembre 2015 la mise en place d’un Pôle de Recouvrement Spécialisés (PRS) afin de garantir le bon niveau de réactivité dans la réalisation des travaux de mise en recouvrement des créances. L’indicateur “Efficacité de la lutte contre la fraude fiscale” (1.2) traduit la mise en œuvre de cet objectif sous ces différents angles.
 
 ### INDICATEUR 1.1 mission Taux de déclaration et de recouvrement spontanés (civisme)
 
@@ -606,13 +608,13 @@ Le recouvrement des recettes publiques s’appuie sur :
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Taux d’usagers particuliers respectant leurs obligations déclaratives“
+- Sous-indicateur : “Taux d’usagers particuliers respectant leurs obligations déclaratives“
 
 Ce taux mesure la part d’usagers particuliers qui respectent leurs obligations déclaratives en matière d’impôt sur le revenu. Il traduit donc leur propension à faire preuve de civisme fiscal. Il rapporte pour ce faire la population des usagers particuliers ayant déposé leur déclaration d’impôt sur le revenu et qui ont été taxés sans pénalisation à l’ensemble de la population connue de la DGFiP et considérée comme devant déposer une déclaration.
 
 Il s’agit d’un indicateur d’efficacité socio-économique qui est aussi, sur la longue durée, le reflet de la qualité des travaux menés par les secteurs d’assiette des services des impôts des particuliers (SIP) de la DGFiP pour relancer la population « défaillante » (que l’absence de déclaration soit volontaire ou non).
 
-— Sous-indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives”
+- Sous-indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives”
 
 Exprimé en taux, il mesure le civisme déclaratif en matière de TVA et de déclarations de résultats des professionnels.
 
@@ -620,25 +622,25 @@ Il se calcule selon la formule suivante :
 
 [(Part d’usagers professionnels s’acquittant dans le délai légal de leurs obligations déclaratives en matière de TVA) + (Taux de non-retardataires des déclarations de résultat annuel des entreprises)] /2.
 
-— Sous-indicateur : “Taux de paiement des impôts des particuliers”
+- Sous-indicateur : “Taux de paiement des impôts des particuliers”
 
 Ce sous-indicateur exprime le pourcentage de recettes totales recouvrées en année N-1 et N sur les prises en charge brutes en principal effectuées en année N-1 des impôts sur rôle des particuliers (impôt sur le revenu, prélèvements sociaux, taxe d’habitation – contribution à l’audiovisuel public, taxes foncières et impôt de solidarité sur la fortune sur rôle). Il prend en compte les impositions initiales, supplémentaires et les impositions suite à contrôle fiscal.
 
 Les créances relatives à « l’exit tax » (article 167 bis du CGI) sont exclues du périmètre de calcul de l’indicateur (environ 98 % de ces créances sont en sursis de paiement).
 
-— Sous-indicateur “Taux de recouvrement spontané des impôts des professionnels”
+- Sous-indicateur “Taux de recouvrement spontané des impôts des professionnels”
 
 Exprimé en taux, il comprend :
 
-— au numérateur, le montant des paiements acquittés dans les délais ;
+- au numérateur, le montant des paiements acquittés dans les délais ;
 
-— au dénominateur, le total des charges brutes hors contrôle fiscal, c’est-à-dire le montant des paiements intervenus dans les délais auquel s’ajoute celui des créances prises en charge correspondant aux déclarations non accompagnées du paiement, total ou partiel, de l’impôt déclaré comme dû par l’usager.
+- au dénominateur, le total des charges brutes hors contrôle fiscal, c’est-à-dire le montant des paiements intervenus dans les délais auquel s’ajoute celui des créances prises en charge correspondant aux déclarations non accompagnées du paiement, total ou partiel, de l’impôt déclaré comme dû par l’usager.
 
-— Sous-indicateur “Taux de paiement des amendes”
+- Sous-indicateur “Taux de paiement des amendes”
 
 Au numérateur figurent les encaissements réalisés au titre des amendes forfaitaires, des amendes forfaitaires majorées et des condamnations pécuniaires. Le dénominateur représente l’ensemble des amendes forfaitaires émises par les services verbalisateurs à payer et les condamnations pécuniaires prononcées par les juridictions.
 
-— Sous-indicateur “Taux brut de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N (hors OPH)”
+- Sous-indicateur “Taux brut de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N (hors OPH)”
 
 Il rapporte le montant des recettes effectivement recouvrées (encaissements) au 31/12/N au montant des produits pris en charge au cours de l’année N-1 (titres émis et droits constatés).
 
@@ -648,14 +650,14 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Taux d’usagers particuliers respectant leurs obligations déclaratives”
+- Sous-indicateur : “Taux d’usagers particuliers respectant leurs obligations déclaratives”
 
 La part de civisme supplémentaire que traduirait une nouvelle progression de cet indicateur ne peut être, toutes choses égales par ailleurs, que marginale au vu du niveau très élevé déjà atteint. Le niveau de cible fixé à horizon de 2017 traduit donc cette stabilité.
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 27 -->
 
-— Sous-indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives”
+- Sous-indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives”
 
 Malgré un tassement de l’indicateur entre 2014 et 2015 (94,77 %, contre 95,57 %), le taux de civisme déclaratif des professionnels se maintient au-dessus de la cible fixée pour 2017 (94,50 %). La composante de l’indicateur relative aux déclarations de résultats connaît une légère baisse, pour s’établir à 99,12 % (contre 99,21 % en 2014) et la composante relative à la TVA se dégrade légèrement, pour atteindre 90,42 % (contre 91,93 % en 2014).
 
@@ -663,7 +665,7 @@ Ce retrait s’explique par la généralisation en 2015 du recours obligatoire a
 
 Dans ce contexte, la prévision 2017 est maintenue à 94,5 %.
 
-— Sous-indicateur : “Taux de paiement des impôts des particuliers”
+- Sous-indicateur : “Taux de paiement des impôts des particuliers”
 
 La prévision 2016 est actualisée, passant de 98,3 % à 98,2 %.
 
@@ -671,13 +673,13 @@ En 2016, l’engagement des poursuites pour le recouvrement des impôts locaux a
 
 Pour 2017, l’objectif est stabilisé par rapport à la prévision initiale 2016 (≥ 98,3 %), à un niveau supérieur à celui atteint en moyenne sur les années 2014 et 2015 (98,23 %).
 
-#### — Sous-indicateur “Taux de recouvrement spontané des impôts des professionnels”
+- Sous-indicateur “Taux de recouvrement spontané des impôts des professionnels”
 
 Malgré le contexte économique, le résultat 2015 du taux de recouvrement spontané des impôts des professionnels est satisfaisant (98,26 %) et en légère progression par rapport à 2014 (98,17 %).
 
 Dans ces conditions, la cible 2017 est maintenue à un niveau supérieur ou égal à 98 %.
 
-#### — Sous-indicateur “Taux de paiement des amendes”
+#### Sous-indicateur “Taux de paiement des amendes”
 
 La prévision initiale (78 %) est ramenée à 75 % eu égard aux difficultés économiques persistantes et à la présence en 2015 de plusieurs décisions de justice de montants très élevés dont les perspectives de recouvrement s’avèrent faibles.
 
@@ -685,7 +687,7 @@ En effet, si le taux de paiement des amendes enregistré à fin 2015 était de 7
 
 Pour 2017, la cible est néanmoins maintenue à un niveau volontariste (78 %).
 
-#### — Sous-indicateur “Taux brut de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N (hors Offices Publics de l’Habitat – OPH)”
+- Sous-indicateur “Taux brut de recouvrement des produits locaux (hors fiscalité et dotations) de l’exercice N-1 au 31 décembre N (hors Offices Publics de l’Habitat – OPH)”
 
 Le résultat obtenu en 2015 en matière de recouvrement des recettes des collectivités locales (97,98 %) se maintient à un niveau élevé et dépasse significativement la prévision fixée pour cette même année (96 %) grâce à un ensemble de mesures renforçant l’efficacité des processus tant au niveau du comptable qu’au niveau de l’ordonnateur.
 
@@ -717,21 +719,21 @@ La dynamique globale engagée pour renforcer l’efficacité du recouvrement per
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2”
+- Sous-indicateur : “Taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2”
 
 Il comprend, au dénominateur, le montant des créances nettes issues du contrôle fiscal externe (CFE) au titre d’une année et, au numérateur, le total des droits et des pénalités encaissées sur ces créances, total arrêté au 31 décembre de la deuxième année suivant celle de la prise en charge. Il exclut les créances de CFE sur lesquelles les comptables ne peuvent pas agir (créances en procédures collectives et contestées avec sursis de paiement) et les créances relatives aux impôts locaux sur rôle.
 
-— Sous-indicateur : “Pourcentage des contrôles réprimant les fraudes les plus caractérisées”
+- Sous-indicateur : “Pourcentage des contrôles réprimant les fraudes les plus caractérisées”
 
 Il comprend, au dénominateur, le nombre total des opérations de contrôle fiscal externe au titre d’une année. Au numérateur, seules sont retenues dans le périmètre les opérations de contrôle fiscal externe ayant détecté des cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou appliquées en cas de défaillance après mise en demeure) et leur niveau (il est nécessaire qu’elles dépassent soit un montant de 7 500 euros et 30 % des droits éludés, soit 50 % du total des pénalités appliquées, intérêts de retard compris).
 
-— Sous-indicateur : “Part des opérations en fiscalité internationale”
+- Sous-indicateur : “Part des opérations en fiscalité internationale”
 
 Ce sous-indicateur, exprimé en pourcentage comprend, au dénominateur, le nombre total des opérations de CFE et, au numérateur, le nombre d’opérations réalisées en CFE ayant au moins un rappel en fiscalité internationale.
 
 Sa fixation participe pleinement à l’action du gouvernement en matière de lutte contre la fraude fiscale internationale.
 
-— Sous-indicateur : “Taux d’abandon contentieux des rappels suite à contrôle fiscal externe”
+- Sous-indicateur : “Taux d’abandon contentieux des rappels suite à contrôle fiscal externe”
 
 Ce sous-indicateur comprend, au dénominateur, le montant des droits nets rappelés en N et N-1. Au numérateur, est retenu le montant des dégrèvements des droits simples prononcés en N et N-1, hors dégrèvement d’office d’origine CFE, et déduction faite du total des abandons en N et N-1 suite à avis de la commission des impôts directs et des taxes sur le chiffre d’affaires.
 
@@ -740,13 +742,15 @@ Ce sous-indicateur comprend, au dénominateur, le montant des droits nets rappel
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2” Compte tenu de la persistance d’un contexte économique difficile ayant fortement pesé sur les résultats en 2014 et 2015, la prévision 2017 est fixée à 60 %.
+- Sous-indicateur : “Taux net de recouvrement DGFiP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2” Compte tenu de la persistance d’un contexte économique difficile ayant fortement pesé sur les résultats en 2014 et 2015, la prévision 2017 est fixée à 60 %.
 
-— Sous-indicateur : “Pourcentage des contrôles réprimant les fraudes les plus caractérisées” Cet indicateur traduit la volonté des pouvoirs publics de lutter contre toutes les fraudes. En 2015, son niveau de réalisation (30,96 %) se situe au-dessus de la cible fixée (29,5 %). La reconduction de ce niveau de cible pour 2017 vise à maintenir un équilibre entre les trois objectifs du contrôle fiscal (dissuasif, budgétaire et répressif).
+- Sous-indicateur : “Pourcentage des contrôles réprimant les fraudes les plus caractérisées” Cet indicateur traduit la volonté des pouvoirs publics de lutter contre toutes les fraudes. En 2015, son niveau de réalisation (30,96 %) se situe au-dessus de la cible fixée (29,5 %). La reconduction de ce niveau de cible pour 2017 vise à maintenir un équilibre entre les trois objectifs du contrôle fiscal (dissuasif, budgétaire et répressif).
 
-— Sous-indicateur : “Part des opérations en fiscalité internationale” La progression de la cible de cet indicateur pour 2017 traduit l’engagement de l’ensemble des services de contrôle de la DGFiP dans la lutte contre l’évasion et la fraude fiscales internationales. De nouveaux dispositifs permettent, en effet, de mieux contrôler les opérations économiques impliquant des opérateurs résidant hors de France : — la mise en œuvre du droit de communication non nominatif prévu par l’article 21 de la loi n° 2014-1655 de finances rectificatives pour 2014 permet d’obtenir des informations précises sur les opérateurs qui réalisent des opérations par l’intermédiaire de ces plates-formes et de s’assurer que ces opérateurs respectent leurs obligations fiscales ; — le dépôt par voie dématérialisée de la déclaration des prix de transfert est rendu obligatoire depuis le 30 avril 2016. Cette modalité déclarative doit permettre une exploitation rapide des informations par l’administration afin d’atteindre l’objectif poursuivi par le législateur d’un meilleur contrôle des politiques de prix de transfert.
+- Sous-indicateur : “Part des opérations en fiscalité internationale” La progression de la cible de cet indicateur pour 2017 traduit l’engagement de l’ensemble des services de contrôle de la DGFiP dans la lutte contre l’évasion et la fraude fiscales internationales. De nouveaux dispositifs permettent, en effet, de mieux contrôler les opérations économiques impliquant des opérateurs résidant hors de France :
+- la mise en œuvre du droit de communication non nominatif prévu par l’article 21 de la loi n° 2014-1655 de finances rectificatives pour 2014 permet d’obtenir des informations précises sur les opérateurs qui réalisent des opérations par l’intermédiaire de ces plates-formes et de s’assurer que ces opérateurs respectent leurs obligations fiscales ;
+- le dépôt par voie dématérialisée de la déclaration des prix de transfert est rendu obligatoire depuis le 30 avril 2016. Cette modalité déclarative doit permettre une exploitation rapide des informations par l’administration afin d’atteindre l’objectif poursuivi par le législateur d’un meilleur contrôle des politiques de prix de transfert.
 
-— Sous-indicateur : “Taux d’abandon contentieux des rappels suite à contrôle fiscal externe” Calculé sur une période bisannuelle, cet indicateur s’inscrit dans la chaîne de qualité du contrôle fiscal. Sa variation constitue un signal d’alerte et une analyse fine de ses données composantes est essentielle dans une logique qualitative du contrôle fiscal. Il peut être impacté par une rectification ou un dégrèvement exceptionnel. S’agissant de son niveau de cible, le cap initial plus ambitieux envisagé à l’horizon de 2017 est maintenu (13,5 %).
+- Sous-indicateur : “Taux d’abandon contentieux des rappels suite à contrôle fiscal externe” Calculé sur une période bisannuelle, cet indicateur s’inscrit dans la chaîne de qualité du contrôle fiscal. Sa variation constitue un signal d’alerte et une analyse fine de ses données composantes est essentielle dans une logique qualitative du contrôle fiscal. Il peut être impacté par une rectification ou un dégrèvement exceptionnel. S’agissant de son niveau de cible, le cap initial plus ambitieux envisagé à l’horizon de 2017 est maintenu (13,5 %).
 
 ### OBJECTIF N° 2
 
@@ -776,11 +780,11 @@ Pour la sphère locale, la DGFiP intervient des deux côtés de la chaîne de la
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Délai global de paiement des dépenses de l’État”
+- Sous-indicateur : “Délai global de paiement des dépenses de l’État”
 
 Exprimé en jours, ce sous-indicateur mesure le temps écoulé entre la date de réception de la facture et son paiement. Il comprend, au numérateur, le nombre cumulé de jours de traitement de chacune des demandes de paiement, de la réception de la facture ou de la création de la demande de paiement jusqu’à son règlement par le comptable (date de mise en paiement dans Chorus plus un jour de délai bancaire, moins les éventuels jours de suspension du gestionnaire et/ou du comptable) et, au dénominateur, le nombre total de demandes de paiement après ordonnancement payées au cours de l’année. Les données sont issues du système d’information financière et comptable de l’État.
 
-— Sous-indicateur : “Délai de paiement par les comptables des dépenses du secteur local”
+- Sous-indicateur : “Délai de paiement par les comptables des dépenses du secteur local”
 
 Exprimé en jours, ce sous-indicateur mesure le temps utilisé par le comptable public pour traiter les différentes phases de la dépense lui incombant entre la réception du dossier en provenance de l’ordonnateur et le paiement.
 
@@ -790,13 +794,13 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Délai global de paiement des dépenses de l’État”
+- Sous-indicateur : “Délai global de paiement des dépenses de l’État”
 
 Le niveau de cible fixé pour 2017 (20 jours) s’appuie sur les résultats constatés au 31 décembre 2015 (18,96 jours) et les perspectives de déploiement des organisations et circuits favorisant la fluidification des dépenses. Ce niveau de cible répond également à l’objectif fixé par le Comité Interministériel pour la Modernisation de l’Action Publique (CIMAP) le 18 décembre 2013 de réduction des délais de paiement à 20 jours en 2017.
 
 La mise en place d’actions concrètes, telles que le contrôle hiérarchisé de la dépense, les paiements à juste date fixée d’un accord commun entre le comptable et les services ordonnateurs, ou le déploiement du mode de gestion des factures par des services spécialisés dits services facturiers, points uniques de traitement des factures d’un ou plusieurs ordonnateurs tant au niveau central que déconcentré, sont des leviers efficaces pour améliorer les délais propres au comptable, mais aussi aider l’ordonnateur à réduire les siens, tout en garantissant la sécurité juridique des paiements.
 
-— Sous-indicateur : “Délai de paiement par les comptables des dépenses du secteur local”
+- Sous-indicateur : “Délai de paiement par les comptables des dépenses du secteur local”
 
 Pour 2017, le niveau de cible est stabilisé à 7 jours afin de tenir compte des charges qui pèsent sur les services. Ce niveau demeure toutefois significativement inférieur au plafond établi par les textes réglementaires, à savoir 10 jours pour les collectivités territoriales et 15 jours pour les établissements publics de santé.
 
@@ -821,7 +825,7 @@ Enfin, l’expérimentation de services facturiers locaux et la mise en œuvre a
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Part des dépenses de commande publique de l’État traitée par les services facturiers”
+- Sous-indicateur : “Part des dépenses de commande publique de l’État traitée par les services facturiers”
 
 Exprimé en taux, ce sous-indicateur comprend, au numérateur, le nombre total de demandes de paiement “commande publique” traitées en mode facturier et, au dénominateur, le nombre total de factures “commande publique” payées au cours de l’année, hors dépenses déconcentrées à l’étranger et hors dépenses dans les DOM-COM.
 
@@ -831,7 +835,7 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Part des dépenses de commande publique de l’État traitée par les services facturiers” La prévision pour l’année 2017 se fonde sur les résultats obtenus au 31 décembre 2015 (22,95 %) et tient compte du déploiement progressif en mode facturier du traitement des dépenses de commande publique relevant des services centraux et déconcentrés des ministères de l’Éducation nationale, de l’Intérieur, de la Justice, de l’Écologie et de l’Agriculture. Les conditions dans lesquelles les ministères organisent le déploiement des services facturiers sur le périmètre cible de la commande publique, en particulier le calendrier de ce déploiement, conditionnent l’atteinte de la cible de cet indicateur. La réorganisation des services déconcentrés due à la mise en place de la réforme territoriale a ralenti le déploiement en mode facturier, induisant un glissement de calendrier estimé entre 12 et 18 mois, ce qui ne permettra pas d’atteindre la cible initialement fixée pour 2017. Le rythme de réorganisation des circuits de la dépense devrait s’intensifier dès 2018.
+- Sous-indicateur : “Part des dépenses de commande publique de l’État traitée par les services facturiers” La prévision pour l’année 2017 se fonde sur les résultats obtenus au 31 décembre 2015 (22,95 %) et tient compte du déploiement progressif en mode facturier du traitement des dépenses de commande publique relevant des services centraux et déconcentrés des ministères de l’Éducation nationale, de l’Intérieur, de la Justice, de l’Écologie et de l’Agriculture. Les conditions dans lesquelles les ministères organisent le déploiement des services facturiers sur le périmètre cible de la commande publique, en particulier le calendrier de ce déploiement, conditionnent l’atteinte de la cible de cet indicateur. La réorganisation des services déconcentrés due à la mise en place de la réforme territoriale a ralenti le déploiement en mode facturier, induisant un glissement de calendrier estimé entre 12 et 18 mois, ce qui ne permettra pas d’atteindre la cible initialement fixée pour 2017. Le rythme de réorganisation des circuits de la dépense devrait s’intensifier dès 2018.
 
 ### OBJECTIF N° 3
 
@@ -862,7 +866,7 @@ Souhaitant fournir des informations rapides et un service de qualité à chacun 
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Indice de qualité des comptes de l’État”
+- Sous-indicateur : “Indice de qualité des comptes de l’État”
 
 Ce sous-indicateur évalue la qualité du dispositif de contrôle interne par la mesure du taux de conformité des opérations comptables contrôlées, au regard des critères de qualité comptable définis par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
@@ -873,7 +877,7 @@ Les résultats de ces contrôles, réalisés par l’encadrement des services de
 <!-- p. 33 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 33 -->
 
-— Sous-indicateur : “Indice de Performance comptable”
+- Sous-indicateur : “Indice de Performance comptable”
 
 Indice composite, il se définit comme la moyenne pondérée des deux indicateurs suivants :
 
@@ -889,7 +893,7 @@ Ce taux rapporte le nombre de comptes de gestion de l’année N-1, visés à la
 
 Les données permettant le calcul de l’indice de performance comptable sont issues de l’application Hélios et de l’infocentre du secteur public local de la DGFiP.
 
-— Sous-indicateur : “Part du parc immobilier contrôlé par l’État évaluée sur place (à partir de 2013 et dans le cadre de l’établissement du bilan de l’État)”
+- Sous-indicateur : “Part du parc immobilier contrôlé par l’État évaluée sur place (à partir de 2013 et dans le cadre de l’établissement du bilan de l’État)”
 
 Il comprend, pour les biens contrôlés en France, au numérateur, la valeur au 31/12/N (en euros) des biens contrôlés et évalués sur place en valeur de marché depuis le 1er janvier 2013 et, au dénominateur, la valeur au 31/12/N (en euros) des biens évaluables en valeur de marché (biens comptabilisés dans Chorus hors les établissements pénitentiaires, les travaux sur biens spécifiques, les biens historiques et culturels, spécifiques, sui generis et forfaitaires), contrôlés par l’État et inscrits à son bilan au 31/12/N.
 
@@ -897,11 +901,11 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Indice de qualité des comptes de l’État” Le périmètre des contrôles permettant de calculer cet indice est redéfini chaque année en fonction des zones de risques relevées par la DGFiP, au vu en particulier des rapports d’audit interne et des constats de la Cour des comptes. L’objectif stabilisé à 97 % pour 2017 demeure ainsi prudent. Les leviers permettant son atteinte reposent sur l’organisation qualitative des procédures (ré-ingénierie, points de contrôle, etc.), la documentation précise des modes opératoires et la formation des acteurs.
+- Sous-indicateur : “Indice de qualité des comptes de l’État” Le périmètre des contrôles permettant de calculer cet indice est redéfini chaque année en fonction des zones de risques relevées par la DGFiP, au vu en particulier des rapports d’audit interne et des constats de la Cour des comptes. L’objectif stabilisé à 97 % pour 2017 demeure ainsi prudent. Les leviers permettant son atteinte reposent sur l’organisation qualitative des procédures (ré-ingénierie, points de contrôle, etc.), la documentation précise des modes opératoires et la formation des acteurs.
 
-— Sous-indicateur : “Indice de Performance comptable” La cible 2017 est maintenue à 84,6 % en privilégiant la part qualitative de l’indicateur. Par rapport à la cible 2016, la cible quantitative relative au taux de visa des comptes de gestion au 15 mars est réduite de 90,5 % à 88,3 %. À l’inverse, la cible qualitative relative à l’indice de qualité des comptes locaux (IQCL) est légèrement augmentée dans le prolongement des efforts d’amélioration de la qualité comptable (en particulier, la certification des comptes des EPS, les travaux du Comité de fiabilité des comptes publics locaux, la préparation de l’expérimentation de la certification des comptes des collectivités locales).
+- Sous-indicateur : “Indice de Performance comptable” La cible 2017 est maintenue à 84,6 % en privilégiant la part qualitative de l’indicateur. Par rapport à la cible 2016, la cible quantitative relative au taux de visa des comptes de gestion au 15 mars est réduite de 90,5 % à 88,3 %. À l’inverse, la cible qualitative relative à l’indice de qualité des comptes locaux (IQCL) est légèrement augmentée dans le prolongement des efforts d’amélioration de la qualité comptable (en particulier, la certification des comptes des EPS, les travaux du Comité de fiabilité des comptes publics locaux, la préparation de l’expérimentation de la certification des comptes des collectivités locales).
 
-— Sous-indicateur : « Part du parc immobilier contrôlé par l’État évaluée sur place (à partir de 2013 et dans le cadre de l’établissement du bilan de l’État)» Les évaluateurs des services locaux du Domaine sont chargés chaque année d’évaluer sur place une partie du parc immobilier de l’État – en application des normes comptables, ne sont pas concernés les établissements pénitentiaires (évalués au coût de remplacement déprécié), les biens évalués de manière spécifique ou de manière forfaitaire (biens de faible surface par exemple), les biens historiques et culturels, et les biens sui generis de la Défense.
+- Sous-indicateur : « Part du parc immobilier contrôlé par l’État évaluée sur place (à partir de 2013 et dans le cadre de l’établissement du bilan de l’État)» Les évaluateurs des services locaux du Domaine sont chargés chaque année d’évaluer sur place une partie du parc immobilier de l’État – en application des normes comptables, ne sont pas concernés les établissements pénitentiaires (évalués au coût de remplacement déprécié), les biens évalués de manière spécifique ou de manière forfaitaire (biens de faible surface par exemple), les biens historiques et culturels, et les biens sui generis de la Défense.
 
 Compte tenu de l’ampleur du parc immobilier contrôlé par l’État (environ 48.000 bâtiments ou terrains, valorisés à 61 milliards d’euros – dont 51 milliards d’euros en valeur de marché), chaque année seule une partie à valoriser en valeur de marché est évaluée sur place, l’autre faisant l’objet d’un processus d’actualisation par application de coefficients d’actualisation départementaux ou d’une évaluation sur pièces.
 
@@ -924,11 +928,11 @@ Ainsi, au titre de la qualité des comptes de l’État, le service France Domai
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Nombre de déclarations en ligne Télé IR”
+- Sous-indicateur : “Nombre de déclarations en ligne Télé IR”
 
 Ce sous-indicateur comptabilise le nombre de déclarations de revenus déposées en ligne.
 
-— Sous-indicateur : “Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF)”
+- Sous-indicateur : “Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF)”
 
 Exprimé en taux, ce sous-indicateur rapporte, pour les impôts des particuliers (IR, TH, TF), le nombre de contrats de prélèvement (mensuel ou à l’échéance) et de paiements en ligne (hors acomptes provisionnels d’IR), permettant de solder une imposition, au nombre de contribuables imposés sur l’année N.
 
@@ -936,7 +940,7 @@ Ce taux ne prend en compte que les contrats de prélèvement mensuel permettant 
 
 A compter de 2015, les usagers exclus du prélèvement mensuel ne sont plus prélevés à l’échéance, en raison du traitement complexe auquel donnent lieu les éventuels rejets de prélèvements. La réalisation 2014 a été recalculée sur la base de ces nouvelles modalités de calcul.
 
-— Sous-indicateur : “Taux de dématérialisation des pièces comptables et des pièces justificatives”
+- Sous-indicateur : “Taux de dématérialisation des pièces comptables et des pièces justificatives”
 
 Ce sous-indicateur rapporte le nombre de feuilles A4 supprimées par le passage à la dématérialisation au potentiel total de feuilles de papier produit par les organismes publics locaux. Ce volume de feuilles A4 se répartit entre les pièces comptables et les pièces justificatives dématérialisées selon les solutions de la convention cadre nationale. Son périmètre englobe toutes les collectivités locales et leurs établissements, les établissements publics de santé et les offices de l’habitat.
 
@@ -944,13 +948,13 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Nombre de déclarations en ligne Télé IR” La prévision 2016 est actualisée, passant de 17,4 millions à 21 millions de déclarations en ligne.
+- Sous-indicateur : “Nombre de déclarations en ligne Télé IR” La prévision 2016 est actualisée, passant de 17,4 millions à 21 millions de déclarations en ligne.
 
 Le service de déclaration en ligne a enregistré une forte progression en raison de l’instauration d’une obligation progressive de déclarer en ligne. En 2016, cette obligation concernait les usagers dont le revenu fiscal de référence est supérieur à 40 000 € et dont la résidence principale est équipée d’un accès à l’internet. Elle s’est traduite par une hausse significative du nombre de déclaration en ligne, soit plus de 4,8 millions de déclarations supplémentaires.
 
 La cible 2017 est portée à 23 millions sur la base du nombre de contribuables supplémentaires (contre une cible initiale de 18,3 millions) concernés par l’obligation de déclarer en ligne, le seuil du revenu fiscal de référence étant abaissé à 28 000 € en 2017.
 
-— Sous-indicateur : “Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF)” La prévision 2016 est actualisée, passant de 54,5 % à 58 %.
+- Sous-indicateur : “Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF)” La prévision 2016 est actualisée, passant de 54,5 % à 58 %.
 
 Elle tient compte de l’impact des mesures gouvernementales en faveur des ménages les plus modestes ainsi que de l’évolution du nombre de contrats de prélèvement mensuel actifs au cours de l’année. Parallèlement à la diminution sensible du nombre de contribuables imposés en 2016, il est attendu une augmentation du nombre de paiements dématérialisés, portée par le paiement direct en ligne, toujours dynamique, et par l’abaissement progressif du seuil de paiement dématérialisé obligatoire (10 000 € en 2016).
 
@@ -959,7 +963,7 @@ Elle tient compte de l’impact des mesures gouvernementales en faveur des ména
 
 La cible 2017 doit aussi être actualisée au vu d’une stabilisation du nombre de contribuables imposés et d’une progression du nombre de paiements dématérialisés (application des progressions moyennes), toujours soutenue par les paiements en ligne et par l’abaissement du seuil de paiement dématérialisé obligatoire (2 000 € en 2017).
 
-— Sous-indicateur : “Taux de dématérialisation des pièces comptables et des pièces justificatives” La prévision 2016 est actualisée, passant de 50 % à 60 %. Elle tient compte notamment des derniers résultats enregistrés (58,03 % au 31 décembre 2015).
+- Sous-indicateur : “Taux de dématérialisation des pièces comptables et des pièces justificatives” La prévision 2016 est actualisée, passant de 50 % à 60 %. Elle tient compte notamment des derniers résultats enregistrés (58,03 % au 31 décembre 2015).
 
 La prévision 2017 (65 %) repose notamment sur deux évolutions réglementaires : l’obligation de dématérialisation prévue par la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM), et la mise en œuvre de la facturation électronique prévue par l’ordonnance n° 2014-697 du 26 juin 2014 qui impacte toutes les entités publiques à partir du 1er janvier 2017.
 
@@ -977,7 +981,7 @@ La prévision 2017 (65 %) repose notamment sur deux évolutions réglementaires 
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Qualité de service Marianne”
+- Sous-indicateur : “Qualité de service Marianne”
 
 Le périmètre de ce sous-indicateur englobe :
 
@@ -995,7 +999,7 @@ Ce sous-indicateur correspond à la moyenne arithmétique des trois taux suivant
 
 - le taux de décroché des appels téléphoniques en moins de 5 sonneries (cible 2017 de 60 %).
 
-— Sous-indicateur : “Taux de transmission des informations fiscales aux collectivités territoriales dans les délais”
+- Sous-indicateur : “Taux de transmission des informations fiscales aux collectivités territoriales dans les délais”
 
 L’indicateur représente la moyenne arithmétique des deux taux suivants :
 
@@ -1003,7 +1007,7 @@ L’indicateur représente la moyenne arithmétique des deux taux suivants :
 
 - la part des communes, départements, régions, EPCI ayant bénéficié de la communication, avant le 9 novembre de l’année N, de simulations de cotisation sur la valeur ajoutée des entreprises (CVAE) au titre de l’année N+1.
 
-— Sous-indicateur : “Taux de retraites pouvant être calculées à partir des comptes individuels retraite”
+- Sous-indicateur : “Taux de retraites pouvant être calculées à partir des comptes individuels retraite”
 
 La précision apportée au libellé de ce sous-indicateur n’emporte pas de changements au niveau de son périmètre et de ses modalités de calcul.
 
@@ -1018,19 +1022,19 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Qualité de service Marianne”
+- Sous-indicateur : “Qualité de service Marianne”
 
 La cible de 75 % est maintenue pour 2017 compte tenu de l’extension encore récente du périmètre d’application du référentiel et de la refonte en cours de ce même référentiel Marianne qui nécessitera une phase d’appropriation.
 
-— Sous-indicateur : “Taux de transmission des informations fiscales aux collectivités territoriales dans les délais”
+- Sous-indicateur : “Taux de transmission des informations fiscales aux collectivités territoriales dans les délais”
 
 L’objectif est de répondre au mieux aux besoins d’information sur les bases de fiscalité directe locale. L’offre de service de la DGFiP, en amélioration continue, permet à celle-ci de s’engager à réaliser :
 
-— la transmission de 96 % des bases prévisionnelles des impôts directs locaux et allocations compensatrices un mois avant la date limite de vote des taux fixée au 15 avril ;
+- la transmission de 96 % des bases prévisionnelles des impôts directs locaux et allocations compensatrices un mois avant la date limite de vote des taux fixée au 15 avril ;
 
-— la communication à 96 % des plus grandes collectivités des simulations de Cotisation sur la Valeur Ajoutée des Entreprises (CVAE), dès le mois de novembre de l’année précédant la date limite de vote du budget.
+- la communication à 96 % des plus grandes collectivités des simulations de Cotisation sur la Valeur Ajoutée des Entreprises (CVAE), dès le mois de novembre de l’année précédant la date limite de vote du budget.
 
-— Sous-indicateur : “Taux de retraites pouvant être calculées à partir des comptes individuels retraite”
+- Sous-indicateur : “Taux de retraites pouvant être calculées à partir des comptes individuels retraite”
 
 La bonne conduite des opérations de raccordement dès fin 2015 du ministère de la Défense, et le passage dynamique du ministère de l’Intérieur en septembre 2015 dans le nouveau processus de calcul des pensions à partir des données du compte individuel viennent amplifier la trajectoire et permettent sa ré-évaluation à la hausse, tant sur 2016, avec une phase de consolidation à 85 %, que pour 2017 avec une couverture quasi-totale (95 %) des départs en retraite par le nouveau processus.
 
@@ -1062,13 +1066,13 @@ Une politique ambitieuse de recherche de gains d’efficacité est conduite par 
 
 Précisions méthodologiques
 
-— Sous-indicateur : “Taux d’intervention sur l’impôt”
+- Sous-indicateur : “Taux d’intervention sur l’impôt”
 
 II correspond au rapport entre les coûts de gestion des impôts, en dépenses complètes, et le montant des recettes fiscales brutes collectées par la DGFiP.
 
 Les coûts sont calculés selon une méthode constante, c’est-à-dire avec un taux de contribution au CAS pensions stabilisé afin de mesurer les évolutions de coûts imputables à la DGFiP.
 
-— Sous-indicateur : “Taux d’intervention sur les dépenses de l’État”
+- Sous-indicateur : “Taux d’intervention sur les dépenses de l’État”
 
 Le taux rapporte les coûts de gestion, en dépenses complètes, de la fonction de contrôle et de paiement des dépenses de l’État, au total des flux de dépenses payées par le réseau de la DGFiP au cours de l’année.
 
@@ -1076,7 +1080,7 @@ Les coûts sont calculés selon une méthode constante, c’est-à-dire avec un 
 
 Pour mémoire, le dénominateur comprend les dépenses payées après ordonnancement, les opérations de paye et les dépenses de pensions des fonctionnaires. Sont en revanche exclues du périmètre, en raison de leur particularisme, les dépenses des comptes spéciaux du Trésor, les dépenses de dette publique et les dépenses en atténuation de recettes, dont l’inclusion dénaturerait la signification du taux.
 
-— Sous-indicateur : “Taux d’intervention sur les dépenses du secteur public local”
+- Sous-indicateur : “Taux d’intervention sur les dépenses du secteur public local”
 
 Le taux rapporte les coûts, en dépenses complètes, de la fonction de contrôle et de paiement des dépenses du secteur public local par les services déconcentrés de la DGFiP aux dépenses payées pour le compte de l’ensemble des organismes concernés (collectivités territoriales et leurs établissements publics, établissements publics de coopération intercommunale, offices d’HLM, établissements de santé et établissements médico-sociaux).
 
@@ -1086,7 +1090,7 @@ Remarque : Le résultat au titre de l’année 2015 est provisoire. Le résultat
 
 Point d’attention : la prévision initiale de 2016 et la cible 2017 affichées, suite à une erreur matérielle, à 0,09 % dans le PAP 2016 auraient dû avoir une valeur de 0,11 %.
 
-— Sous-indicateur : “Taux annuel d’évolution de la productivité globale”
+- Sous-indicateur : “Taux annuel d’évolution de la productivité globale”
 
 L’indicateur traduit l’évolution annuelle de la productivité de la DGFiP. Il rapporte les éléments de charge des services de la DGFiP (nombre de demandes de paiement traitées, nombre de bulletins de paye émis, ou nombre de foyers fiscaux par exemple) aux effectifs mobilisés sur ces métiers en intégrant la quote-part des personnels affectés aux fonctions de soutien. La productivité est, depuis le RAP 2015, mesurée à partir de onze ratios élémentaires (auparavant douze) correspondant aux missions de la DGFiP, le ratio de productivité du recouvrement des taxes d’aménagement ayant été rattaché à celui du recouvrement des produits divers.
 
@@ -1098,22 +1102,22 @@ Source des données : DGFiP
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-— Sous-indicateur : “Taux d’intervention sur l’impôt” Le taux d’intervention sur l’impôt est fondé sur des recettes brutes (restitutions d’impôts non déduites). Les prévisions de recettes brutes retenues pour la cible 2017, réalisées à partir de celles exécutées sur 2015, reposent sur une hypothèse d’élasticité unitaire de leur croissance par rapport à celle du PIB (1 % de croissance du PIB génère 1 % de croissance des recettes fiscales) et sur une prévision de croissance annuelle du PIB de 1,5 % pour 2016 et 2017, conformément au scénario du Programme de stabilité d’avril 2015, repris dans le rapport préparatoire au débat d’orientation des finances publiques paru en juin 2015.
+- Sous-indicateur : “Taux d’intervention sur l’impôt” Le taux d’intervention sur l’impôt est fondé sur des recettes brutes (restitutions d’impôts non déduites). Les prévisions de recettes brutes retenues pour la cible 2017, réalisées à partir de celles exécutées sur 2015, reposent sur une hypothèse d’élasticité unitaire de leur croissance par rapport à celle du PIB (1 % de croissance du PIB génère 1 % de croissance des recettes fiscales) et sur une prévision de croissance annuelle du PIB de 1,5 % pour 2016 et 2017, conformément au scénario du Programme de stabilité d’avril 2015, repris dans le rapport préparatoire au débat d’orientation des finances publiques paru en juin 2015.
 
 En tenant compte de l’évolution prévisionnelle des coûts de gestion de la DGFiP sur les missions fiscales, le taux d’intervention sur l’impôt devrait diminuer pour atteindre la prévision de 0,77 % en 2017.
 
-— Sous-indicateur : “Taux d’intervention sur les dépenses de l’État” Les prévisions de dépenses de l’État pour 2017 sont fondées sur la moyenne des évolutions des trois dernières exécutions. S’agissant du numérateur (coûts, en dépenses complètes, de la fonction de contrôle et de paiement des dépenses de l’État), la prévision repose sur l’évolution constatée sur les dernières données d’exécution.
+- Sous-indicateur : “Taux d’intervention sur les dépenses de l’État” Les prévisions de dépenses de l’État pour 2017 sont fondées sur la moyenne des évolutions des trois dernières exécutions. S’agissant du numérateur (coûts, en dépenses complètes, de la fonction de contrôle et de paiement des dépenses de l’État), la prévision repose sur l’évolution constatée sur les dernières données d’exécution.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 La diminution des dépenses complètes de la DGFiP, et l’augmentation des dépenses payées par son réseau, permettent d’afficher une prévision en amélioration par rapport à celle publiée dans le PAP 2016 avec un taux d’intervention de 0,07 % pour 2016 et 2017.
 
-— Sous-indicateur : “Taux d’intervention sur les dépenses du secteur public local” Les prévisions de dépenses du secteur public local pour 2017 sont réalisées à partir de l’évolution constatée sur les dernières données d’exécution. Ainsi, les dépenses du secteur public local (SPL) augmentent alors que les coûts de gestion prévisionnels de la fonction de contrôle et de paiement des dépenses du SPL par les services déconcentrés de la DGFiP sont en baisse.
+- Sous-indicateur : “Taux d’intervention sur les dépenses du secteur public local” Les prévisions de dépenses du secteur public local pour 2017 sont réalisées à partir de l’évolution constatée sur les dernières données d’exécution. Ainsi, les dépenses du secteur public local (SPL) augmentent alors que les coûts de gestion prévisionnels de la fonction de contrôle et de paiement des dépenses du SPL par les services déconcentrés de la DGFiP sont en baisse.
 
 La baisse modérée des coûts de gestion de la mission corrélée à une légère hausse des dépenses payées par le réseau de la DGFiP conduisent à fixer la prévision 2017 à 0,10 %.
 
-— Sous-indicateur : “Taux annuel d’évolution de la productivité globale” Eu égard aux évolutions présentées dans les précisions méthodologiques, il n’est pas comparable aux prévisions réalisées en PAP 2016.
+- Sous-indicateur : “Taux annuel d’évolution de la productivité globale” Eu égard aux évolutions présentées dans les précisions méthodologiques, il n’est pas comparable aux prévisions réalisées en PAP 2016.
 
 L’estimation d’évolution du taux de productivité est fondée sur la hausse observée de la charge de travail globale sur les trois dernières données d’exécution, soit 0,84 % entre 2013 et 2015, et sur un taux d’effort de l’ordre de 2 % par an sur les effectifs.
 
@@ -1908,11 +1912,11 @@ La prévision 2016 présentée en PAP 2016 (REB évalué à l’été 2015 à 63
 
 Le ratio postes/agents s’élève à 1,27. Cette situation s’explique principalement par les raisons suivantes :
 
-— le temps partiel, qui conduit à décompter plus d’effectifs physiques et donc plus de postes informatiques, que d’ETPT ;
+- le temps partiel, qui conduit à décompter plus d’effectifs physiques et donc plus de postes informatiques, que d’ETPT ;
 
-— les salles de formation des écoles et des services déconcentrés, équipées en permanence de micro-ordinateurs fixes, y compris pour délivrer la e-formation ;
+- les salles de formation des écoles et des services déconcentrés, équipées en permanence de micro-ordinateurs fixes, y compris pour délivrer la e-formation ;
 
-— le stock résiduel de micro-ordinateurs acquis et non encore déployés qui conduit à décompter des postes non utilisés.
+- le stock résiduel de micro-ordinateurs acquis et non encore déployés qui conduit à décompter des postes non utilisés.
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
@@ -1965,7 +1969,7 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2016 con
 <!-- p. 58 -->
 <!-- entete-page: 58 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— des opérations immobilières (231,1 M€) : les engagements non couverts par des paiements au 31 décembre 2016 correspondent pour l’essentiel à des baux nouveaux résiliables ou à durée ferme et à des renouvellements de baux pluriannuels. En effet, pour les loyers privés, le montant tient compte de l’évolution prévisionnelle des baux résiliables dans un contexte de rationalisation des surfaces, ainsi que du stock actuel de baux à durée ferme en cours d’exécution qui donneront lieu à consommation de CP sur les deux années à venir.
+- des opérations immobilières (231,1 M€) : les engagements non couverts par des paiements au 31 décembre 2016 correspondent pour l’essentiel à des baux nouveaux résiliables ou à durée ferme et à des renouvellements de baux pluriannuels. En effet, pour les loyers privés, le montant tient compte de l’évolution prévisionnelle des baux résiliables dans un contexte de rationalisation des surfaces, ainsi que du stock actuel de baux à durée ferme en cours d’exécution qui donneront lieu à consommation de CP sur les deux années à venir.
 
 En matière immobilière, il peut s’agir également d’engagements liés à des opérations :
 
@@ -1975,9 +1979,9 @@ En matière immobilière, il peut s’agir également d’engagements liés à d
 
 - de sécurisation renforcée des bâtiments, notamment pour les postes les plus sensibles.
 
-— des opérations informatiques (90,7 M€) : les engagements non couverts par des paiements en matière informatique se composent dans leur grande majorité de frais de maintenance de logiciels et de matériels, d’achats immobilisés et de prestations informatiques. Les opérations les plus importantes (supérieures à 2 M€) sont regroupées sur les marchés concernant les projets SIRHIUS, Paysage et Mistr@L ;
+- des opérations informatiques (90,7 M€) : les engagements non couverts par des paiements en matière informatique se composent dans leur grande majorité de frais de maintenance de logiciels et de matériels, d’achats immobilisés et de prestations informatiques. Les opérations les plus importantes (supérieures à 2 M€) sont regroupées sur les marchés concernant les projets SIRHIUS, Paysage et Mistr@L ;
 
-— des dépenses dites « métiers » et de fonctionnement courant (33 M€) : sont concernées les dépenses nécessitant des engagements pluriannuels tels que les marchés à prix forfaitaire à tranches fermes et des factures reçues après la date de clôture des transmissions des dossiers au service facturier ou comptable ayant fait l’objet d’un engagement juridique. Ce solde devrait être intégralement apuré en gestion 2017.
+- des dépenses dites « métiers » et de fonctionnement courant (33 M€) : sont concernées les dépenses nécessitant des engagements pluriannuels tels que les marchés à prix forfaitaire à tranches fermes et des factures reçues après la date de clôture des transmissions des dossiers au service facturier ou comptable ayant fait l’objet d’un engagement juridique. Ce solde devrait être intégralement apuré en gestion 2017.
 
 Compte tenu du rythme d’apurement et du montant des crédits de paiement alloués en 2017, 76 % de ces crédits serviront à couvrir des autorisations d’engagement nouvelles (928,5 M€).
 
@@ -2009,11 +2013,11 @@ Si l’action de contrôle fiscal externe des grandes entreprises est réalisée
 
 L’activité de contrôle stricto sensu, s’inscrit dans une stratégie nationale qui :
 
-— traduit la priorité donnée par les pouvoirs publics à la lutte contre la fraude. La DGFiP a substantiellement renforcé les outils de lutte contre la fraude nationale et internationale. Elle a notamment poursuivi son action à l’encontre des paradis fiscaux en mettant en œuvre de façon volontariste l’assistance administrative avec les pays ayant récemment conclu des accords d’échange de renseignements et en obtenant un renforcement des sanctions et des mesures dissuasives relatives à la fraude via les États et territoires non coopératifs (ETNC) ;
+- traduit la priorité donnée par les pouvoirs publics à la lutte contre la fraude. La DGFiP a substantiellement renforcé les outils de lutte contre la fraude nationale et internationale. Elle a notamment poursuivi son action à l’encontre des paradis fiscaux en mettant en œuvre de façon volontariste l’assistance administrative avec les pays ayant récemment conclu des accords d’échange de renseignements et en obtenant un renforcement des sanctions et des mesures dissuasives relatives à la fraude via les États et territoires non coopératifs (ETNC) ;
 
-— s’appuie sur une évolution de la programmation des contrôles. La qualité du contrôle fiscal et notamment son ciblage sur les dossiers les plus frauduleux ou présentant des enjeux budgétaires doit s’appuyer sur une programmation efficace alimentant quantitativement et qualitativement les services de contrôle. L’ expérimentation des pôles de programmation inter-régionaux dans les inter-régions Nord et Sud Pyrénées a vocation à concentrer des savoir-faire en matière d’analyse fiscale et d’analyse de risque au sein d’une même structure pour permettre, à terme, un meilleur traitement des informations disponibles et une meilleure détection des dossiers « à risque » ;
+- s’appuie sur une évolution de la programmation des contrôles. La qualité du contrôle fiscal et notamment son ciblage sur les dossiers les plus frauduleux ou présentant des enjeux budgétaires doit s’appuyer sur une programmation efficace alimentant quantitativement et qualitativement les services de contrôle. L’ expérimentation des pôles de programmation inter-régionaux dans les inter-régions Nord et Sud Pyrénées a vocation à concentrer des savoir-faire en matière d’analyse fiscale et d’analyse de risque au sein d’une même structure pour permettre, à terme, un meilleur traitement des informations disponibles et une meilleure détection des dossiers « à risque » ;
 
-— vise à accroître le niveau de recouvrement des montants redressés. Le recouvrement des droits issus du contrôle fiscal constitue un enjeu majeur pour la DGFiP. Afin d’améliorer la réactivité et l’anticipation dans les travaux de mise en recouvrement des créances ayant pour origine un contrôle fiscal, quatre directions spécialisées de contrôle fiscal (DIRCOFI) ont, à titre expérimental, un interlocuteur unique pour le recouvrement de certaines leurs créances : le Pôle de Recouvrement Spécialisé (PRS).
+- vise à accroître le niveau de recouvrement des montants redressés. Le recouvrement des droits issus du contrôle fiscal constitue un enjeu majeur pour la DGFiP. Afin d’améliorer la réactivité et l’anticipation dans les travaux de mise en recouvrement des créances ayant pour origine un contrôle fiscal, quatre directions spécialisées de contrôle fiscal (DIRCOFI) ont, à titre expérimental, un interlocuteur unique pour le recouvrement de certaines leurs créances : le Pôle de Recouvrement Spécialisé (PRS).
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -2034,7 +2038,8 @@ EFFECTIFS
 
 Les emplois affectés à la “Fiscalité des grandes entreprises” correspondent :
 
-— à l’essentiel des effectifs de la direction des grandes entreprises (DGE) et de la direction des vérifications nationales et internationales (DVNI) ; — aux personnels concourant à la réalisation des missions de cette action au sein des établissements de services informatiques (ESI), des directions spécialisées du contrôle fiscal (DSCF) et de la direction nationale des enquêtes fiscales (DNEF).
+- à l’essentiel des effectifs de la direction des grandes entreprises (DGE) et de la direction des vérifications nationales et internationales (DVNI) ;
+- aux personnels concourant à la réalisation des missions de cette action au sein des établissements de services informatiques (ESI), des directions spécialisées du contrôle fiscal (DSCF) et de la direction nationale des enquêtes fiscales (DNEF).
 
 Avec 1 312 ETPT et compte tenu de leur structure par catégorie, l’action n° 01 mobilise 1,24 % du total des crédits de titre 2 du programme.
 
@@ -2062,13 +2067,13 @@ Les crédits directement affectés à l’action n° 01 « Fiscalité des grande
 
 Ils sont consacrés :
 
-— principalement aux dépenses immobilières des deux services pour 2 M€ en AE et 5,6 M€ en CP. Ceci inclut les loyers (1,54 M€ en AE et 5,14 M€ en CP) ainsi que les dépenses d’entretien (0,46 M€ en AE et en CP) ;
+- principalement aux dépenses immobilières des deux services pour 2 M€ en AE et 5,6 M€ en CP. Ceci inclut les loyers (1,54 M€ en AE et 5,14 M€ en CP) ainsi que les dépenses d’entretien (0,46 M€ en AE et en CP) ;
 
-— aux dépenses « métiers » qui s’élèvent à 1,86 M€ en AE et en CP et concernent essentiellement les frais de déplacement (1,5 M€), les frais de justice (0,2 M€) et les dépenses d’affranchissement (0,16 M€) ;
+- aux dépenses « métiers » qui s’élèvent à 1,86 M€ en AE et en CP et concernent essentiellement les frais de déplacement (1,5 M€), les frais de justice (0,2 M€) et les dépenses d’affranchissement (0,16 M€) ;
 
-— aux dépenses informatiques et de télécommunication des deux directions qui représentent 0,34 M€ en AE et en CP ;
+- aux dépenses informatiques et de télécommunication des deux directions qui représentent 0,34 M€ en AE et en CP ;
 
-— enfin, pour le solde d’un montant de 1,4 M€ en AE et en CP, au fonctionnement des directions et notamment aux charges courantes telles que les frais de transport (0,25 M€ en AE et en CP), les dépenses de sécurité ou encore de formation.
+- enfin, pour le solde d’un montant de 1,4 M€ en AE et en CP, au fonctionnement des directions et notamment aux charges courantes telles que les frais de transport (0,25 M€ en AE et en CP), les dépenses de sécurité ou encore de formation.
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
@@ -2119,7 +2124,8 @@ EFFECTIFS
 
 Les emplois affectés à l’action n° 02 “Fiscalité des PME” correspondent :
 
-— à une part significative des effectifs des services des impôts des entreprises (SIE), des pôles de contrôle et d’expertise (PCE), des pôles de recouvrement spécialisé (PRS), des DSCF, de la DNEF, de la direction des résidents à l’étranger et des services généraux (DRESG), des brigades de contrôle et de recherche (BCR) et des brigades départementales de vérification (BDV) ; — aux personnels contribuant à la mise en œuvre de cette action au sein des services centraux, des ESI, des centres des impôts fonciers (CDIF), des centres impôts service (CIS) et des directions régionales et départementales des finances publiques (DR/DFiP).
+- à une part significative des effectifs des services des impôts des entreprises (SIE), des pôles de contrôle et d’expertise (PCE), des pôles de recouvrement spécialisé (PRS), des DSCF, de la DNEF, de la direction des résidents à l’étranger et des services généraux (DRESG), des brigades de contrôle et de recherche (BCR) et des brigades départementales de vérification (BDV) ;
+- aux personnels contribuant à la mise en œuvre de cette action au sein des services centraux, des ESI, des centres des impôts fonciers (CDIF), des centres impôts service (CIS) et des directions régionales et départementales des finances publiques (DR/DFiP).
 
 L’action n° 02 mobilise 22 724 ETPT qui correspondent à 21,5 % du total des crédits de titre 2 du programme.
 
@@ -2155,13 +2161,13 @@ Les dépenses de fonctionnement (hors dépenses indivises inscrites au sein de l
 
 ### 1- les dépenses de fonctionnement de l’ensemble des DSCF et de la DNEF, s’élèvent à 13,75 M€ en AE et 19,55 M€ en CP et concernent notamment :
 
-— les dépenses immobilières des services pour 3,47 M€ en AE et 9,27 M€ en CP dont principalement les loyers (2,37 M€ en AE et 8,17 M€ en CP), les dépenses d’entretien (0,73 M€ en AE et en CP) ou encore les dépenses de fluides (0,37 M€ en AE et en CP) ;
+- les dépenses immobilières des services pour 3,47 M€ en AE et 9,27 M€ en CP dont principalement les loyers (2,37 M€ en AE et 8,17 M€ en CP), les dépenses d’entretien (0,73 M€ en AE et en CP) ou encore les dépenses de fluides (0,37 M€ en AE et en CP) ;
 
-— les dépenses « métiers » qui s’élèvent à 5,64 M€ en AE et en CP. Il s’agit surtout des frais de déplacements (3,5 M€), des frais de justice (1,5 M€) et des dépenses d’affranchissement (estimées à 0,64 M€) ;
+- les dépenses « métiers » qui s’élèvent à 5,64 M€ en AE et en CP. Il s’agit surtout des frais de déplacements (3,5 M€), des frais de justice (1,5 M€) et des dépenses d’affranchissement (estimées à 0,64 M€) ;
 
-— les dépenses informatiques à hauteur de 1,36 M€ en AE et en CP dont 1,1 M€ de dépenses informatiques des services et 0,26 M€ de frais de télécommunications ;
+- les dépenses informatiques à hauteur de 1,36 M€ en AE et en CP dont 1,1 M€ de dépenses informatiques des services et 0,26 M€ de frais de télécommunications ;
 
-— les dépenses de fonctionnement (les charges courantes telles que les achats de matériels et de services, la formation ou les frais de transport) pour un total de 3,28 M€ en AE et en CP.
+- les dépenses de fonctionnement (les charges courantes telles que les achats de matériels et de services, la formation ou les frais de transport) pour un total de 3,28 M€ en AE et en CP.
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
@@ -2200,12 +2206,12 @@ Ces crédits financent les applications du contrôle fiscal ALPAGE (aide à la p
 
 Les crédits susceptibles d’être rattachés à cette action par voie d’attributions de produits ou de fonds de concours sont évalués à 1,78 M€. Ils proviennent :
 
-— des recettes résultant de la rémunération pour services rendus au titre de certaines prestations fournies par la DGFiP, attribution de produits n° 07-2-2-277, pour un montant estimé de 1,68 M€ (prestations énumérées par le décret n° 2000-817 du 28 août 2000 tels que la vente de publications et documents, la mise à la disposition d’informations statistiques et l’usage d’un service télématique) ;
+- des recettes résultant de la rémunération pour services rendus au titre de certaines prestations fournies par la DGFiP, attribution de produits n° 07-2-2-277, pour un montant estimé de 1,68 M€ (prestations énumérées par le décret n° 2000-817 du 28 août 2000 tels que la vente de publications et documents, la mise à la disposition d’informations statistiques et l’usage d’un service télématique) ;
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— de la participation de la Commission européenne aux frais de fonctionnement liés au programme Fiscalis (programme communautaire pour améliorer le fonctionnement des systèmes fiscaux dans le marché intérieur) pour un montant estimé à 0,1 M€ (fonds de concours n° 07-1-1-951).
+- de la participation de la Commission européenne aux frais de fonctionnement liés au programme Fiscalis (programme communautaire pour améliorer le fonctionnement des systèmes fiscaux dans le marché intérieur) pour un montant estimé à 0,1 M€ (fonds de concours n° 07-1-1-951).
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -2213,11 +2219,11 @@ Les crédits d’investissement affectés à cette action, soit 10,2 M€ en AE 
 
 Ils concernent :
 
-— l’activité « service applicatif fiscalité : recouvrement particuliers, professionnels et produits divers » pour 6,72 M€ en AE et 5,43 M€ en CP ;
+- l’activité « service applicatif fiscalité : recouvrement particuliers, professionnels et produits divers » pour 6,72 M€ en AE et 5,43 M€ en CP ;
 
-— l’activité « service applicatif fiscalité : assiette et taxation des professionnels » pour 2,36 M€ en AE et 1,61 M€ en CP ;
+- l’activité « service applicatif fiscalité : assiette et taxation des professionnels » pour 2,36 M€ en AE et 1,61 M€ en CP ;
 
-— l’activité « service applicatif fiscalité : contrôle fiscal et contentieux » pour 1,12 M€ en AE et 0,19 M€ en CP.
+- l’activité « service applicatif fiscalité : contrôle fiscal et contentieux » pour 1,12 M€ en AE et 0,19 M€ en CP.
 
 ACTION N° 03 26,8 %
 
@@ -2251,11 +2257,11 @@ Par ailleurs, en matière de fiscalité directe locale, la DGFiP a expérimenté
 
 Enfin, l’activité de contrôle stricto sensu s’inscrit dans une stratégie nationale qui :
 
-— traduit la priorité donnée par les pouvoirs publics à la lutte contre la fraude, condition de l’égalité devant l’impôt et du civisme fiscal, dans une période de crise économique où la préservation de la cohésion sociale constitue un enjeu majeur ;
+- traduit la priorité donnée par les pouvoirs publics à la lutte contre la fraude, condition de l’égalité devant l’impôt et du civisme fiscal, dans une période de crise économique où la préservation de la cohésion sociale constitue un enjeu majeur ;
 
-— en interne à la DGFiP, requiert une sélectivité accrue de la programmation des contrôles afin d’améliorer leur ciblage et de détecter plus rapidement les fraudes. À cet égard, la mise en place des pôles de contrôle revenus / patrimoine à compter de septembre 2015, doit permettre de gagner en efficacité et en cohérence dans le contrôle des particuliers. Elle suppose également un accroissement du niveau de recouvrement des montants redressés ;
+- en interne à la DGFiP, requiert une sélectivité accrue de la programmation des contrôles afin d’améliorer leur ciblage et de détecter plus rapidement les fraudes. À cet égard, la mise en place des pôles de contrôle revenus / patrimoine à compter de septembre 2015, doit permettre de gagner en efficacité et en cohérence dans le contrôle des particuliers. Elle suppose également un accroissement du niveau de recouvrement des montants redressés ;
 
-— vis-à-vis de l’usager, engage la DGFiP à progresser dans la qualité des procédures, afin notamment de traiter plus rapidement les litiges, et à rechercher une meilleure acceptation des contrôles en offrant une plus grande sécurité juridique. Par ailleurs, afin de favoriser la régularisation de situations pour la plupart héritées du passé, le service de traitement des déclarations rectificatives (STDR) et les nouvelles antennes régionales créées depuis mi-2015 offrent aux contribuables détenant des avoirs non déclarés à l’étranger la possibilité de se mettre en conformité avec la loi fiscale.
+- vis-à-vis de l’usager, engage la DGFiP à progresser dans la qualité des procédures, afin notamment de traiter plus rapidement les litiges, et à rechercher une meilleure acceptation des contrôles en offrant une plus grande sécurité juridique. Par ailleurs, afin de favoriser la régularisation de situations pour la plupart héritées du passé, le service de traitement des déclarations rectificatives (STDR) et les nouvelles antennes régionales créées depuis mi-2015 offrent aux contribuables détenant des avoirs non déclarés à l’étranger la possibilité de se mettre en conformité avec la loi fiscale.
 
 ### EFFECTIFS
 
@@ -2273,17 +2279,17 @@ EFFECTIFS
 
 Les emplois affectés à la “Fiscalité des particuliers et fiscalité directe locale” correspondent :
 
-— aux effectifs des services des impôts des particuliers (SIP), services de la publicité foncière (SPF) et des brigades de contrôle de la fiscalité immobilière (BCFI) ;
+- aux effectifs des services des impôts des particuliers (SIP), services de la publicité foncière (SPF) et des brigades de contrôle de la fiscalité immobilière (BCFI) ;
 
-— aux personnels exerçant des activités d’accueil fiscal et/ou de recouvrement de l’impôt des particuliers dans les trésoreries de proximité, dans les PRS, dans les équipes départementales de renfort et dans les DR/DFiP ;
+- aux personnels exerçant des activités d’accueil fiscal et/ou de recouvrement de l’impôt des particuliers dans les trésoreries de proximité, dans les PRS, dans les équipes départementales de renfort et dans les DR/DFiP ;
 
-— aux équipes spécialisées du contrôle de la redevance de l’audiovisuel, affectées au sein des directions déconcentrées ;
+- aux équipes spécialisées du contrôle de la redevance de l’audiovisuel, affectées au sein des directions déconcentrées ;
 
-— aux personnels chargés du contrôle de la fiscalité des particuliers dans les BCR, dans les BDV, à la DNEF et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
+- aux personnels chargés du contrôle de la fiscalité des particuliers dans les BCR, dans les BDV, à la DNEF et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
 
-— aux personnels chargés des missions cadastrales des particuliers dans les CDIF, les brigades régionales foncières (BRF) et au service de la documentation nationale du cadastre (SDNC) ;
+- aux personnels chargés des missions cadastrales des particuliers dans les CDIF, les brigades régionales foncières (BRF) et au service de la documentation nationale du cadastre (SDNC) ;
 
-— aux personnels des centres d’encaissement, des centres prélèvement service, des CIS, des ESI, de la direction des créances spéciales du Trésor (DCST), de la DRESG, des DSCF et des services centraux contribuant à la mise en œuvre de cette action.
+- aux personnels des centres d’encaissement, des centres prélèvement service, des CIS, des ESI, de la direction des créances spéciales du Trésor (DCST), de la DRESG, des DSCF et des services centraux contribuant à la mise en œuvre de cette action.
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -2325,23 +2331,23 @@ Les crédits de titre 3 affectés à l’action n° 03 (hors dépenses indivises
 
 Ces crédits participent :
 
-— aux dépenses immobilières des deux services pour 0,37 M€ en AE et 1,23 M€ en CP dont les loyers (0,02 M€ en AE et 0,88 M€ en CP) et les dépenses d’entretien (0,35 M€ en AE et en CP) ;
+- aux dépenses immobilières des deux services pour 0,37 M€ en AE et 1,23 M€ en CP dont les loyers (0,02 M€ en AE et 0,88 M€ en CP) et les dépenses d’entretien (0,35 M€ en AE et en CP) ;
 
-— aux dépenses « métiers » qui s’élèvent à 1,34 M€ en AE et en CP et concernent essentiellement les frais d’impression et de reprographie (0,64 M€), les frais de déplacement et les frais d’affranchissement (0,35 M€ chacun) ;
+- aux dépenses « métiers » qui s’élèvent à 1,34 M€ en AE et en CP et concernent essentiellement les frais d’impression et de reprographie (0,64 M€), les frais de déplacement et les frais d’affranchissement (0,35 M€ chacun) ;
 
-— aux dépenses informatiques et de télécommunication des deux directions qui représentent 0,58 M€ en AE et en CP ;
+- aux dépenses informatiques et de télécommunication des deux directions qui représentent 0,58 M€ en AE et en CP ;
 
-— enfin, pour le solde d’un montant de 1,03 M€ en AE et en CP, au fonctionnement des deux directions et notamment aux charges courantes telles que les achats et locations de matériel (0,29 M€), de fournitures et moyens généraux (0,15 M€ chacun), ou encore les dépenses de sécurité (0,11 M€).
+- enfin, pour le solde d’un montant de 1,03 M€ en AE et en CP, au fonctionnement des deux directions et notamment aux charges courantes telles que les achats et locations de matériel (0,29 M€), de fournitures et moyens généraux (0,15 M€ chacun), ou encore les dépenses de sécurité (0,11 M€).
 
 ### 2- le fonctionnement de la DIS, soit 0,5 M€ en AE et en CP. Elles correspondent précisément :
 
-— à ses dépenses immobilières pour 0,16 M€ dont principalement le loyer (0,09 M€) ;
+- à ses dépenses immobilières pour 0,16 M€ dont principalement le loyer (0,09 M€) ;
 
-— à ses dépenses informatiques et de télécommunication à hauteur de 0,11 M€ ;
+- à ses dépenses informatiques et de télécommunication à hauteur de 0,11 M€ ;
 
-— à ses dépenses dites « métiers » pour 0,03 M€, essentiellement les frais de déplacement ;
+- à ses dépenses dites « métiers » pour 0,03 M€, essentiellement les frais de déplacement ;
 
-— à diverses autres dépenses de fonctionnement pour un montant de 0,2 M€ tels que les frais liés à la formation, les achats, locations et entretiens de matériels ou les prestations de services.
+- à diverses autres dépenses de fonctionnement pour un montant de 0,2 M€ tels que les frais liés à la formation, les achats, locations et entretiens de matériels ou les prestations de services.
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
@@ -2404,9 +2410,9 @@ L’action n° 05 « Gestion financière de l’État hors fiscalité » retrace
 
 ### La DGFiP assure le recouvrement de recettes non fiscales émises par les services de l’État :
 
-— d’une part, elle assure le recouvrement forcé des amendes et des condamnations pécuniaires. Cette fonction poursuit sa modernisation au travers notamment des travaux de conception d’une nouvelle application de gestion du recouvrement ;
+- d’une part, elle assure le recouvrement forcé des amendes et des condamnations pécuniaires. Cette fonction poursuit sa modernisation au travers notamment des travaux de conception d’une nouvelle application de gestion du recouvrement ;
 
-— d’autre part, elle assure, pour le compte des ministères, le recouvrement des produits divers du budget de l’État (retenues et cotisations sociales au profit de l’État, prélèvements sur le produit des jeux, fonds de concours, récupération d’indus sur rémunérations et pensions, etc.).
+- d’autre part, elle assure, pour le compte des ministères, le recouvrement des produits divers du budget de l’État (retenues et cotisations sociales au profit de l’État, prélèvements sur le produit des jeux, fonds de concours, récupération d’indus sur rémunérations et pensions, etc.).
 
 Garante de la régularité des dépenses de l’État, la DGFiP contribue au pilotage de la dépense publique et à la sécurité juridique de la chaîne des procédures de dépense, à travers ses missions de contrôle budgétaire des dépenses déconcentrées, de paiement des dépenses centrales et déconcentrées, de contrôle externe de l’utilisation de fonds publics.
 
@@ -2423,11 +2429,11 @@ Dans ce cadre, la DGFiP a pour mission de s’assurer, en application de la Cons
 
 Les principaux axes d’amélioration mis en œuvre par la DGFiP sont :
 
-— la poursuite de l’évolution des normes comptables, dans le souci d’améliorer la lisibilité des opérations et des états financiers et de faciliter la communication financière ;
+- la poursuite de l’évolution des normes comptables, dans le souci d’améliorer la lisibilité des opérations et des états financiers et de faciliter la communication financière ;
 
-— le renforcement du contrôle interne pour fiabiliser les comptes ;
+- le renforcement du contrôle interne pour fiabiliser les comptes ;
 
-— la poursuite du développement du partenariat comptable avec les ministères.
+- la poursuite du développement du partenariat comptable avec les ministères.
 
 La DGFiP offre également une gamme diversifiée de prestations d’expertise pour les décideurs publics, encadrées par des engagements de service, dont notamment les missions de Conseil aux Décideurs Publics, les missions d’expertise économique et financière des projets d’investissements publics (MEEF), le conseil aux préfets dans le cadre des politiques publiques et de la sécurité économique, la délivrance d’avis économiques et financiers sur les dispositifs d’aides publiques, l’appui à la tutelle administrative et financière des réseaux consulaires, la coordination des actions fiscales et financières en faveur des entreprises en difficulté par l’intermédiaire des Commissions des chefs de services financiers (CCSF) et des Comités départementaux d’examen des problèmes de financement des entreprises (CODEFI), la participation au traitement du surendettement des particuliers, etc.
 
@@ -2451,7 +2457,10 @@ EFFECTIFS
 
 L’action consacrée à la “Gestion financière de l’État hors fiscalité” comprend une pluralité de missions :
 
-— le recouvrement des recettes non fiscales de l’État, effectué dans les DR/DFiP, dans les trésoreries, dans les centres d’encaissement et à la DCST ; — la gestion du Domaine de l’État par les services des DR/DFiP ainsi que par la direction nationale d’interventions domaniales (DNID) ; — la tenue des comptes de l’État, réalisée dans les DR/DFiP ; — les prestations d’expertise et de conseil auprès des préfets et des entreprises, mises en œuvre dans les DR/DFiP. S’y ajoutent également les personnels des ESI et des services centraux contribuant à la mise en œuvre de ces missions.
+- le recouvrement des recettes non fiscales de l’État, effectué dans les DR/DFiP, dans les trésoreries, dans les centres d’encaissement et à la DCST ;
+- la gestion du Domaine de l’État par les services des DR/DFiP ainsi que par la direction nationale d’interventions domaniales (DNID) ;
+- la tenue des comptes de l’État, réalisée dans les DR/DFiP ;
+- les prestations d’expertise et de conseil auprès des préfets et des entreprises, mises en œuvre dans les DR/DFiP. S’y ajoutent également les personnels des ESI et des services centraux contribuant à la mise en œuvre de ces missions.
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -2491,13 +2500,13 @@ Les dépenses de fonctionnement (hors dépenses indivises inscrites au sein de l
 
 Elles se déclinent comme suit :
 
-— les dépenses immobilières pour 0,46 M€ en AE et 0,85 en CP dont principalement le loyer et les charges de la DNID (0,19 M€ en AE et 0,58 M€ en CP) ainsi que ses dépenses d’entretien courant (0,24 M€ en AE et en CP) ;
+- les dépenses immobilières pour 0,46 M€ en AE et 0,85 en CP dont principalement le loyer et les charges de la DNID (0,19 M€ en AE et 0,58 M€ en CP) ainsi que ses dépenses d’entretien courant (0,24 M€ en AE et en CP) ;
 
-— les dépenses dites « métiers » d’un montant de 0,6 M€ en AE et en CP. Il s’agit des frais bancaires (0,38 M€), de déplacement et d’affranchissement (pour respectivement 0,12 M€ et 0,10 M€) ;
+- les dépenses dites « métiers » d’un montant de 0,6 M€ en AE et en CP. Il s’agit des frais bancaires (0,38 M€), de déplacement et d’affranchissement (pour respectivement 0,12 M€ et 0,10 M€) ;
 
-— les dépenses informatiques et de télécommunication pour 0,03 M€ en AE et en CP ;
+- les dépenses informatiques et de télécommunication pour 0,03 M€ en AE et en CP ;
 
-— diverses autres dépenses de fonctionnement à hauteur de 0,17 M€, notamment de prestations de services, de formation et transport.
+- diverses autres dépenses de fonctionnement à hauteur de 0,17 M€, notamment de prestations de services, de formation et transport.
 
 2- l’affranchissement industrialisé et égrené imputable directement à cette action, soit 8 M€ en AE et en CP.
 
@@ -2539,11 +2548,11 @@ L’action n° 06 « Gestion des pensions » est intégralement mise en œuvre p
 
 La gestion des pensions doit concilier trois finalités :
 
-— préserver les deniers publics, par une application rigoureuse et équitable de la législation, a fortiori s’agissant de décisions qui engagent l’État à long terme ;
+- préserver les deniers publics, par une application rigoureuse et équitable de la législation, a fortiori s’agissant de décisions qui engagent l’État à long terme ;
 
-— améliorer la qualité du service rendu par une offre de services tout au long de la carrière, une gestion des comptes individuels de retraite fluide, par un traitement rapide des admissions à la retraite, afin d’éviter aux agents publics toute rupture de paiement entre l’activité et la retraite. Il s’agit aussi d’améliorer la qualité du service rendu aux pensionnés, par la mise en place d’une relation avec l’usager et une gestion adaptée des événements ultérieurs affectant les dossiers de pensions ;
+- améliorer la qualité du service rendu par une offre de services tout au long de la carrière, une gestion des comptes individuels de retraite fluide, par un traitement rapide des admissions à la retraite, afin d’éviter aux agents publics toute rupture de paiement entre l’activité et la retraite. Il s’agit aussi d’améliorer la qualité du service rendu aux pensionnés, par la mise en place d’une relation avec l’usager et une gestion adaptée des événements ultérieurs affectant les dossiers de pensions ;
 
-— aider chacun à optimiser ses droits à la retraite et à définir les choix de carrière qui peuvent en découler.
+- aider chacun à optimiser ses droits à la retraite et à définir les choix de carrière qui peuvent en découler.
 
 La première étape de la réforme de la gestion des retraites de l’État a été la création et l’organisation, par les décrets du 26 août 2009, du service des retraites de l’État (SRE), intégré à la DGFiP. Le SRE met en œuvre le projet de modernisation de la gestion des pensions. Il anime les centres de gestion des retraites (CGR), qui relèvent des directions régionales des finances publiques de la DGFiP et dont le nombre a été resserré. Les pensionnés bénéficient d’un accueil multicanal, avec des interlocuteurs uniques, mis en place en 2011.
 
@@ -2576,7 +2585,9 @@ EFFECTIFS
 
 Les 918 ETPT de l’action n° 06 “Gestion des pensions” ont pour missions principales :
 
-— l’enregistrement des droits et l’information des pensionnés ; — le contrôle et la liquidation des droits à pensions de retraite et d’invalidité ; — le paiement des droits à pensions.
+- l’enregistrement des droits et l’information des pensionnés ;
+- le contrôle et la liquidation des droits à pensions de retraite et d’invalidité ;
+- le paiement des droits à pensions.
 
 Ils correspondent aux effectifs du service des retraites de l’État (SRE), à ceux de diverses structures du réseau (centres de gestion des retraites, trésorerie générale pour l’étranger et trésorerie à l’étranger) et une part des services informatiques centraux et déconcentrés contribuant à la mise en œuvre de ces missions.
 
@@ -2617,30 +2628,30 @@ Les dépenses de fonctionnement (hors dépenses indivises inscrites au sein de l
 
 La DGFiP, et plus spécifiquement le SRE pour sa mise en œuvre, pilote et anime la réforme de la gestion des retraites qui englobe les mesures suivantes :
 
-— la constitution du compte individuel retraite de chaque fonctionnaire permettant une connaissance de ses droits à retraite au fur et à mesure de sa carrière ;
+- la constitution du compte individuel retraite de chaque fonctionnaire permettant une connaissance de ses droits à retraite au fur et à mesure de sa carrière ;
 
-— la mise en place de centres d’appel téléphoniques et Internet par lesquels les fonctionnaires retraités et actifs pourront obtenir des renseignements à caractère général ou sur leur dossier personnel de pensions ;
+- la mise en place de centres d’appel téléphoniques et Internet par lesquels les fonctionnaires retraités et actifs pourront obtenir des renseignements à caractère général ou sur leur dossier personnel de pensions ;
 
-— à terme, la mise en place d’un processus unique et industrialisé de la liquidation des pensions ;
+- à terme, la mise en place d’un processus unique et industrialisé de la liquidation des pensions ;
 
-— la rationalisation du réseau de paiement des pensions.
+- la rationalisation du réseau de paiement des pensions.
 
 En 2016, le budget de fonctionnement du SRE permettra de financer les dépenses de modernisation et la maintenance informatique pour 2,1 M€ en AE et 1,97 M€ en CP.
 
 Outre l’acquisition et la maintenance des matériels et logiciels utilisés ou exploités au SRE (0,3 M€ en AE et en CP), les crédits alloués à l’assistance à maîtrise d’œuvre et l’assistance à maîtrise d’ouvrage (1,8 M€ en AE et 1,67 M€ en CP) seront consacrés au financement des opérations suivantes :
 
-— le « compte individuel retraite » (CIR) qui est constitué par la collecte des informations de carrière depuis les SIRH des Employeurs de l’État, et sur lequel s’appuient les processus de liquidation des retraites de l’État et les processus du droit à l’information retraite dans le cadre de l’inter-régime retraite. Les enjeux pour 2017 consistent à poursuivre l’optimisation de la qualité des comptes dans le cadre des bascules des employeurs dans les nouveaux processus « pension » et d’accompagner ces employeurs dans leur plan d’action (suivi d’indicateurs) :
+- le « compte individuel retraite » (CIR) qui est constitué par la collecte des informations de carrière depuis les SIRH des Employeurs de l’État, et sur lequel s’appuient les processus de liquidation des retraites de l’État et les processus du droit à l’information retraite dans le cadre de l’inter-régime retraite. Les enjeux pour 2017 consistent à poursuivre l’optimisation de la qualité des comptes dans le cadre des bascules des employeurs dans les nouveaux processus « pension » et d’accompagner ces employeurs dans leur plan d’action (suivi d’indicateurs) :
 
-— assurer l’adaptation des interfaces entre le SI Pension du SRE et les SIRH des employeurs de l’État pour passer à des flux mensuels. Ces travaux permettront de répondre aux exigences de la DSN Publique qui sera composée de données issues du SI Paie et du SI Pension de la DGFiP. Ces données alimenteront à terme le Répertoire de gestion des carrières unique (RGCU), référentiel inter-régime et devront avoir la qualité nécessaire aux liquidations de pension (contrôles implémentés dans le SI Pension) ;
+- assurer l’adaptation des interfaces entre le SI Pension du SRE et les SIRH des employeurs de l’État pour passer à des flux mensuels. Ces travaux permettront de répondre aux exigences de la DSN Publique qui sera composée de données issues du SI Paie et du SI Pension de la DGFiP. Ces données alimenteront à terme le Répertoire de gestion des carrières unique (RGCU), référentiel inter-régime et devront avoir la qualité nécessaire aux liquidations de pension (contrôles implémentés dans le SI Pension) ;
 
-— engager comme l’ensemble des régimes de retraite les travaux sur la constitution du RGCU, projet piloté par la Direction de la sécurité sociale, et adapter le SI du SRE à ce futur référentiel des carrières. Ces travaux qui ont déjà commencé au niveau de la conception générale se poursuivront sur les prochaines années. Les premiers jalons sont planifiés en 2018 lors du remplacement du SNGC par le RGCU, puis en 2021 lorsque le SI Pension devra être interfacé avec les nouvelles fonctionnalités du RGCU ;
+- engager comme l’ensemble des régimes de retraite les travaux sur la constitution du RGCU, projet piloté par la Direction de la sécurité sociale, et adapter le SI du SRE à ce futur référentiel des carrières. Ces travaux qui ont déjà commencé au niveau de la conception générale se poursuivront sur les prochaines années. Les premiers jalons sont planifiés en 2018 lors du remplacement du SNGC par le RGCU, puis en 2021 lorsque le SI Pension devra être interfacé avec les nouvelles fonctionnalités du RGCU ;
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— adapter le SI du SRE pour l’interfacer avec le compte personnel retraite et le portail commun inter-régime, au fur et à mesure de la mise en place de services aux usagers actifs et retraités, en particulier pour les poly-pensionnés ;
+- adapter le SI du SRE pour l’interfacer avec le compte personnel retraite et le portail commun inter-régime, au fur et à mesure de la mise en place de services aux usagers actifs et retraités, en particulier pour les poly-pensionnés ;
 
-— assurer l’évolution des applications dans le secteur des pensions militaires d’invalidité et des allocations temporaires d’invalidité en les modernisant et en les adaptant aux technologies nouvelles. Dans celui des applications de liquidation, il s’agira de poursuivre la migration, tout en s’appuyant sur l’urbanisation du SI et la réutilisation ou l’adaptation de modules communs.
+- assurer l’évolution des applications dans le secteur des pensions militaires d’invalidité et des allocations temporaires d’invalidité en les modernisant et en les adaptant aux technologies nouvelles. Dans celui des applications de liquidation, il s’agira de poursuivre la migration, tout en s’appuyant sur l’urbanisation du SI et la réutilisation ou l’adaptation de modules communs.
 
 Les autres dépenses de fonctionnement du SRE, d’un montant de 0,85 M€ en AE et 0,98 M€ en CP, constituent les charges liées à son activité au service de l’usager (affranchissement : envois des titres de pensions et envois des campagnes du droit information retraite : 0,25 M€), ainsi que les charges de fonctionnement courant (loyers, frais de déplacements, travaux d’impression, fluides, fournitures…).
 
@@ -2676,15 +2687,15 @@ La dématérialisation dans le secteur public local est une priorité de la DGFi
 
 Cinq principaux axes de progrès sont poursuivis en matière de recouvrement des recettes :
 
-— la modernisation des processus d’encaissement, en favorisant le développement, en liaison avec les collectivités, des moyens modernes de règlement adaptés à la nature des créances. Cette modernisation se traduit notamment par le déploiement du dispositif de paiement en ligne TIPI auprès des établissements publics locaux d’enseignement et par la mise en place progressive de Payfip courant 2017 (paiement sans frais de factures du secteur public local par prélèvements) ;
+- la modernisation des processus d’encaissement, en favorisant le développement, en liaison avec les collectivités, des moyens modernes de règlement adaptés à la nature des créances. Cette modernisation se traduit notamment par le déploiement du dispositif de paiement en ligne TIPI auprès des établissements publics locaux d’enseignement et par la mise en place progressive de Payfip courant 2017 (paiement sans frais de factures du secteur public local par prélèvements) ;
 
-— l’intensification des mesures d’optimisation de la procédure de recouvrement des produits locaux avec la systématisation de l’utilisation de la phase comminatoire amiable par un huissier de justice en lieu et place de la lettre de relance en cas d’absence d’autorisation de poursuites de l’ordonnateur, et, par conséquent, la sensibilisation des ordonnateurs sur l’intérêt d’octroyer une autorisation générale et permanente de poursuites. En outre, le renforcement du pilotage de l’activité des huissiers des finances publiques et de justice devra contribuer à améliorer l’efficacité des mesures de recouvrement. A cet égard, la DGFiP promeut les échanges dématérialisés entre les comptables publics locaux et les huissiers des finances publics. Dans cette perspective, la mise en production de l’interface entre HELIOS et l’application THEMIS en 2017 est de nature à fluidifier la transmission et le traitement des demandes de saisies effectuées par les comptables publics de la DGFiP ;
+- l’intensification des mesures d’optimisation de la procédure de recouvrement des produits locaux avec la systématisation de l’utilisation de la phase comminatoire amiable par un huissier de justice en lieu et place de la lettre de relance en cas d’absence d’autorisation de poursuites de l’ordonnateur, et, par conséquent, la sensibilisation des ordonnateurs sur l’intérêt d’octroyer une autorisation générale et permanente de poursuites. En outre, le renforcement du pilotage de l’activité des huissiers des finances publiques et de justice devra contribuer à améliorer l’efficacité des mesures de recouvrement. A cet égard, la DGFiP promeut les échanges dématérialisés entre les comptables publics locaux et les huissiers des finances publics. Dans cette perspective, la mise en production de l’interface entre HELIOS et l’application THEMIS en 2017 est de nature à fluidifier la transmission et le traitement des demandes de saisies effectuées par les comptables publics de la DGFiP ;
 
-— la sélectivité des poursuites en lien avec la Cour des Comptes, avec notamment pour consigne d’enrichir les engagements partenariaux conclus entre les ordonnateurs et les comptables de mesures spécifiques à la définition d’une politique de sélectivité des poursuites en matière de recouvrement des produits locaux ;
+- la sélectivité des poursuites en lien avec la Cour des Comptes, avec notamment pour consigne d’enrichir les engagements partenariaux conclus entre les ordonnateurs et les comptables de mesures spécifiques à la définition d’une politique de sélectivité des poursuites en matière de recouvrement des produits locaux ;
 
-— la dématérialisation de l’envoi des avis des sommes à payer (ASAP), des actes de relance et de poursuites avec notamment la participation aux travaux menés conjointement avec la profession bancaire en vue de la dématérialisation de l’envoi des oppositions à tiers détenteur (OTD) auprès des banques. À terme, le déploiement de l’avis des sommes à payer dématérialisé permettra l’inclusion des produits locaux dans l’espace numérique sécurisé unifié (ENSU). Le redevable pourra ainsi les payer en ligne grâce aux moyens modernes de paiement ;
+- la dématérialisation de l’envoi des avis des sommes à payer (ASAP), des actes de relance et de poursuites avec notamment la participation aux travaux menés conjointement avec la profession bancaire en vue de la dématérialisation de l’envoi des oppositions à tiers détenteur (OTD) auprès des banques. À terme, le déploiement de l’avis des sommes à payer dématérialisé permettra l’inclusion des produits locaux dans l’espace numérique sécurisé unifié (ENSU). Le redevable pourra ainsi les payer en ligne grâce aux moyens modernes de paiement ;
 
-— l’optimisation des renseignements mis à disposition du comptable. L’achèvement du déploiement du PESv2 et le projet ENSU permettent d’envisager à court terme des perspectives de fiabilisation automatique de la base tiers d’HELIOS, indispensable à l’amélioration du taux de recouvrement. Dans la continuité, la mise en place avec l’accord de la CNIL d’une liaison HELIOS/FICOBA/ADONIS pourvoit à l’objectif d’une plus grande automatisation, tant de la fiabilisation que de l’enrichissement des données de la base tiers.
+- l’optimisation des renseignements mis à disposition du comptable. L’achèvement du déploiement du PESv2 et le projet ENSU permettent d’envisager à court terme des perspectives de fiabilisation automatique de la base tiers d’HELIOS, indispensable à l’amélioration du taux de recouvrement. Dans la continuité, la mise en place avec l’accord de la CNIL d’une liaison HELIOS/FICOBA/ADONIS pourvoit à l’objectif d’une plus grande automatisation, tant de la fiabilisation que de l’enrichissement des données de la base tiers.
 
 Comme pour les dépenses de l’État, les fonctions de paiement des dépenses s’exercent selon des méthodes de contrôle rénovées en profondeur, fondées sur une approche par les enjeux et par les risques. La rapidité du paiement des dépenses constitue également un axe fort de mobilisation du réseau de la DGFiP. Parallèlement, des simplifications touchant les procédures de règlement des dépenses sont développées.
 
@@ -2717,7 +2728,8 @@ EFFECTIFS
 
 L’action relative à la “Gestion financière du secteur public local hors fiscalité” s’appuie, pour la réalisation de ses missions, sur les moyens suivants :
 
-— l’ensemble des effectifs de la direction spécialisée des finances publiques pour l’Assistance Publique-Hôpitaux de Paris (DSFP AP-HP) ; — les personnels des trésoreries (trésoreries secteur public local, trésoreries mixtes, paieries départementales,…), des DR/DFiP, des ESI et des services centraux contribuant à la mise en œuvre de cette action.
+- l’ensemble des effectifs de la direction spécialisée des finances publiques pour l’Assistance Publique-Hôpitaux de Paris (DSFP AP-HP) ;
+- les personnels des trésoreries (trésoreries secteur public local, trésoreries mixtes, paieries départementales,…), des DR/DFiP, des ESI et des services centraux contribuant à la mise en œuvre de cette action.
 
 L’action n 07 mobilise 19,52 % du total des crédits de titre 2 du programme.
 
@@ -2758,13 +2770,13 @@ Les crédits de fonctionnement (hors dépenses indivises, inscrites au sein de l
 
 Elles concernent principalement :
 
-— les dépenses immobilières pour un montant de 1,41 M€ dont principalement le loyer de la DSFP AP-HP (0,98 M€) ainsi que les frais liés à l’entretien de ses locaux (0,13 M€ au total). Il s’agit également des dépenses de loyer du PIAA de Toulouse (0,29 M€) et des dépenses de fluides des structures (0,01 M€) ;
+- les dépenses immobilières pour un montant de 1,41 M€ dont principalement le loyer de la DSFP AP-HP (0,98 M€) ainsi que les frais liés à l’entretien de ses locaux (0,13 M€ au total). Il s’agit également des dépenses de loyer du PIAA de Toulouse (0,29 M€) et des dépenses de fluides des structures (0,01 M€) ;
 
-— les dépenses dites « métiers » pour 0,32 M€. Il s’agit principalement des frais d’affranchissement (0,3 M€) et des frais liés à l’impression et à la reprographie ;
+- les dépenses dites « métiers » pour 0,32 M€. Il s’agit principalement des frais d’affranchissement (0,3 M€) et des frais liés à l’impression et à la reprographie ;
 
-— les dépenses informatiques et de télécommunication à hauteur de 0,22 M€ ;
+- les dépenses informatiques et de télécommunication à hauteur de 0,22 M€ ;
 
-— diverses autres dépenses de fonctionnement pour 0,95 M€, notamment d’achats de matériels et de frais de transport (en ce qui concerne les PIAA ces frais sont liés à l’acheminement, l’archivage et la destruction des comptes de gestion et des comptes financiers des établissements publics locaux d’enseignement soumis à l’apurement administratif dont l’estimation est portée à 0,28 M€).
+- diverses autres dépenses de fonctionnement pour 0,95 M€, notamment d’achats de matériels et de frais de transport (en ce qui concerne les PIAA ces frais sont liés à l’acheminement, l’archivage et la destruction des comptes de gestion et des comptes financiers des établissements publics locaux d’enseignement soumis à l’apurement administratif dont l’estimation est portée à 0,28 M€).
 
 2- l’affranchissement des établissements de services informatiques pour le compte des collectivités locales et celui des directions locales pour 16 M€ en AE et en CP.
 
@@ -2776,11 +2788,11 @@ Les dépenses informatiques affectées à cette activité sont estimées à 6,81
 
 Il s’agit :
 
-— de la poursuite de l’industrialisation de la dématérialisation ;
+- de la poursuite de l’industrialisation de la dématérialisation ;
 
-— du développement de restitutions plus performantes et répondant mieux aux attentes des utilisateurs ;
+- du développement de restitutions plus performantes et répondant mieux aux attentes des utilisateurs ;
 
-— de frais de maintenance c’est-à-dire de dépenses d’exploitation des sites de production, de tierce maintenance applicative et de mise à niveau des matériels et logiciels.
+- de frais de maintenance c’est-à-dire de dépenses d’exploitation des sites de production, de tierce maintenance applicative et de mise à niveau des matériels et logiciels.
 
 La dématérialisation des pièces comptables des collectivités locales au travers de PESV2 (protocole d’échange standard) est financée sur ces crédits. La dématérialisation de la chaîne comptable et financière du secteur public local constitue un enjeu majeur pour la DGFiP. Le potentiel total de la dématérialisation des pièces comptables et justificatives est évalué à 627 millions de feuilles pour 76 518 organismes publics locaux représentant 170 000 budgets.
 
@@ -2803,9 +2815,9 @@ L’application FIDELIO offre, quant à elle, aux collectivités locales des out
 
 Les crédits susceptibles d’être rattachés à cette action par voie d’attributions de produits sont évalués à 3,4 M€. Ils proviennent :
 
-— pour un montant estimé de 2,7 M€ des recettes de la rémunération pour services rendus au titre de la gestion comptable des offices publics de l’habitat (OPH) et des offices publics de l’habitat d’aménagement et de construction (OPAC) par un comptable direct de la DGFiP (attribution de produits n° 07-2-2-382) ;
+- pour un montant estimé de 2,7 M€ des recettes de la rémunération pour services rendus au titre de la gestion comptable des offices publics de l’habitat (OPH) et des offices publics de l’habitat d’aménagement et de construction (OPAC) par un comptable direct de la DGFiP (attribution de produits n° 07-2-2-382) ;
 
-— pour un montant estimé de 0,7 M€ des produits de la rémunération pour services rendus au titre de la mise en place d’une procédure spécifique de débit d’office pour le recouvrement des prêts accordés aux collectivités et établissements publics locaux par des organismes bancaires, d’une part, et de la diffusion d’informations par voie télématique et serveur vocal auprès d’usagers extérieurs à l’administration, d’autre part (attribution de produits n° 07-2-2-383).
+- pour un montant estimé de 0,7 M€ des produits de la rémunération pour services rendus au titre de la mise en place d’une procédure spécifique de débit d’office pour le recouvrement des prêts accordés aux collectivités et établissements publics locaux par des organismes bancaires, d’une part, et de la diffusion d’informations par voie télématique et serveur vocal auprès d’usagers extérieurs à l’administration, d’autre part (attribution de produits n° 07-2-2-383).
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -2853,7 +2865,7 @@ EFFECTIFS
 
 L’action n° 08 “Gestion des fonds déposés” est articulée autour de deux missions :
 
-— préposé de la Caisse des dépôts et consignations, — gestionnaire des comptes de dépôt de fonds au Trésor (collectivités locales, établissements publics nationaux et locaux, régisseurs d’État ou du secteur local). Ces missions sont principalement exercées dans les directions régionales et départementales des finances publiques ainsi que dans les trésoreries (trésoreries secteur public local, trésoreries mixtes, paieries départementales,…).
+- préposé de la Caisse des dépôts et consignations, — gestionnaire des comptes de dépôt de fonds au Trésor (collectivités locales, établissements publics nationaux et locaux, régisseurs d’État ou du secteur local). Ces missions sont principalement exercées dans les directions régionales et départementales des finances publiques ainsi que dans les trésoreries (trésoreries secteur public local, trésoreries mixtes, paieries départementales,…).
 
 L’action n°08 mobilise 0,84 % du total des crédits de titre 2 du programme compte tenu du volume global des ETPT y étant rattachés et de leur structure par catégorie.
 
@@ -2900,9 +2912,9 @@ Soutien
 
 L’action n° 09 « Soutien » regroupe les crédits des fonctions transversales et des dépenses indivises. Elle a pour vocation d’intervenir en support des autres actions “métier” du programme et regroupe :
 
-— les effectifs de la DGFiP qui exercent des missions transversales permettant aux autres acteurs du programme de réaliser leurs tâches (exemples de l’audit et du contrôle interne, de la gestion des ressources humaines et des moyens ou de l’informatique) ;
+- les effectifs de la DGFiP qui exercent des missions transversales permettant aux autres acteurs du programme de réaliser leurs tâches (exemples de l’audit et du contrôle interne, de la gestion des ressources humaines et des moyens ou de l’informatique) ;
 
-— l’ensemble des dépenses indivises mises en œuvre dans le réseau de la DGFiP sur les titres 3 (dépenses de fonctionnement) et 5 (dépenses d’investissement), qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe des dépenses en cause sur une seule action de politique étant, par construction, limitées dans un tel réseau, les dépenses indivises représentent de ce fait une part importante des moyens des titres 3 et 5 du programme. Afin d’assurer toute la lisibilité et transparence requises, la ventilation de ces dépenses indivises est assurée dans le cadre de l’analyse des coûts des actions.
+- l’ensemble des dépenses indivises mises en œuvre dans le réseau de la DGFiP sur les titres 3 (dépenses de fonctionnement) et 5 (dépenses d’investissement), qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe des dépenses en cause sur une seule action de politique étant, par construction, limitées dans un tel réseau, les dépenses indivises représentent de ce fait une part importante des moyens des titres 3 et 5 du programme. Afin d’assurer toute la lisibilité et transparence requises, la ventilation de ces dépenses indivises est assurée dans le cadre de l’analyse des coûts des actions.
 
 Répondant à l’exigence d’efficience, la poursuite de l’adaptation des structures du réseau de la DGFiP permet, tout en rationalisant l’organisation des missions, d’offrir une qualité de service renforcée.
 
@@ -2960,30 +2972,30 @@ Les dépenses de l’action n° 09 sont ventilées comme suit pour l’année 20
 
 a – dépenses de l’occupant pour 604,57 M€ en AE et 464,82 M€ en CP qui regroupent les loyers (budgétaires et non budgétaires), les dépenses d’entretien courant, les fluides, les services et les autres dépenses :
 
-— les loyers budgétaires (242,3 M€ en AE=CP) représentent 49 % des dépenses immobilières en CP de l’action et subissent une revalorisation « mécanique » estimée pour 2017 à 0,59 %sur la base de l’indice des loyers des activités tertiaires (ILAT).
+- les loyers budgétaires (242,3 M€ en AE=CP) représentent 49 % des dépenses immobilières en CP de l’action et subissent une revalorisation « mécanique » estimée pour 2017 à 0,59 %sur la base de l’indice des loyers des activités tertiaires (ILAT).
 
 Les actions de rationalisation du parc immobilier domanial, le pilotage resserré de ce poste de dépenses pour arrêter de payer les loyers dès le premier trimestre qui suit la libération des locaux et la révision de quelques loyers qui ne sont plus en rapport avec le marché locatif local permettent d’envisager des économies permettant de compenser la révision annuelle des loyers au 1er janvier ;
 
-— les loyers non budgétaires hors charges locatives et hors dépenses consacrées à la location de salles pour les formations et concours relevant de l’activité formation (253,65 M€ en AE et 100,65 M€ en CP).
+- les loyers non budgétaires hors charges locatives et hors dépenses consacrées à la location de salles pour les formations et concours relevant de l’activité formation (253,65 M€ en AE et 100,65 M€ en CP).
 
 Le montant en AE tient compte de l’estimation de besoins supplémentaires nécessaires pour des projets de baux à construction (engagement pour une durée ferme) non réalisés en 2016 et reportés pour 2017, notamment à Bobigny (65 M€) et à Vannes (16 M€).
 
 En parallèle, la DGFiP poursuit ses efforts pour renégocier des baux à la baisse et l ibérer des emprises locatives afin de réaliser des économies. Par ses actions, une économie nette de 3,3 M€ est ainsi prévue en 2017 par rapport au dernier exercice réalisé (2015) ;
 
-— énergie, fluides et taxes associées (36,59 M€ en AE et 46,09 M€ en CP).
+- énergie, fluides et taxes associées (36,59 M€ en AE et 46,09 M€ en CP).
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 La mise en place de marchés mutualisés de la Direction des Achats de l’État (DAE) nécessite désormais de mobiliser dès leur commencement les AE nécessaires pour couvrir leur durée totale. Un besoin prévisionnel d’AE supplémentaires pour 2017 est présenté (+15M€) afin d’engager la DGFiP dans un marché mutualisé d’électricité pour les petits contrats. Celui-ci pourrait prendre effet dès le début d’année pour une période de 3 ans ;
 
-— les services tels que les frais de gardiennage, nettoyage et de collecte des déchets (32 M€ en AE et 36 M€ en CP) ;
+- les services tels que les frais de gardiennage, nettoyage et de collecte des déchets (32 M€ en AE et 36 M€ en CP) ;
 
-— l’entretien courant immobilier dont les charges locatives (27,78 M€ en AE et 27,28 M€ en CP) ;
+- l’entretien courant immobilier dont les charges locatives (27,78 M€ en AE et 27,28 M€ en CP) ;
 
-— les autres dépenses qui comprennent les impôts liés à l’immobilier (12 M€ en AE et 12,2 M€ en CP) ;
+- les autres dépenses qui comprennent les impôts liés à l’immobilier (12 M€ en AE et 12,2 M€ en CP) ;
 
-— les dépenses de prestations intellectuelles pour un montant de 0,25 M€ en AE et 0,3 M€ en CP ;
+- les dépenses de prestations intellectuelles pour un montant de 0,25 M€ en AE et 0,3 M€ en CP ;
 
 b – dépenses du propriétaire pour 23,54 M€ en AE et 23,04 M€ en CP : Il s’agit pour le titre 3, de l’ensemble des dépenses d’entretien dit « lourd » de la direction tel que l’entretien des bâtiments domaniaux, l’entretien des ascenseurs mais également les charges de copropriété.
 
@@ -2991,7 +3003,7 @@ b – dépenses du propriétaire pour 23,54 M€ en AE et 23,04 M€ en CP : Il 
 
 Ce poste correspond à 18,8 % en AE et 21,9 % en CP des dépenses indivises de fonctionnement de la DGFiP et regroupe les dépenses sous-jacentes à l’exercice des missions, hors les dépenses affectées directement sur les actions concernées. Elles concernent :
 
-— les frais liés à l’affranchissement (82,65 M€ en AE et 79,65 € en CP). Ils couvrent les dépenses de tarification postale (principalement d’affranchissement du courrier égrené) et d’achats et d’entretien des matériels de courrier des directions locales, non ventilables sur les actions ad hoc.
+- les frais liés à l’affranchissement (82,65 M€ en AE et 79,65 € en CP). Ils couvrent les dépenses de tarification postale (principalement d’affranchissement du courrier égrené) et d’achats et d’entretien des matériels de courrier des directions locales, non ventilables sur les actions ad hoc.
 
 La DGFiP poursuit ses efforts en matière de rationalisation des dépenses d’affranchissement afin de permettre non seulement de contenir la hausse annuelle tarifaire mais également de faire baisser ce poste de dépenses.
 
@@ -3001,13 +3013,13 @@ Si la rationalisation de la gestion du courrier par la DGFiP est susceptible de 
 
 Ainsi, dans le projet de loi de finances pour 2017, la trajectoire de crédits de la DGFiP repose notamment sur la poursuite de la dématérialisation des procédures ;
 
-— les travaux d’impressions y compris les frais de maintenance, imprimés et brochures tels que les imprimés des campagnes fiscales, des brochures d’impôts directs locaux et d’impôt sur les revenus (32,31 M€ en AE et 33,26 M€ en CP) ;
+- les travaux d’impressions y compris les frais de maintenance, imprimés et brochures tels que les imprimés des campagnes fiscales, des brochures d’impôts directs locaux et d’impôt sur les revenus (32,31 M€ en AE et 33,26 M€ en CP) ;
 
-— les frais de déplacement nécessaires aux missions (hors formation) comme ceux des agents chargés du contrôle dans les directions locales (41,51 M€ en AE et 41,41 M€ en CP). La DGFiP poursuit ses actions d’optimisation des frais de déplacement notamment par le recours aux abonnements SNCF, l’anticipation des achats de billets pour éviter les tarifs les plus chers, la révision de la cartographie des zones d’interventions des équipiers de renfort ;
+- les frais de déplacement nécessaires aux missions (hors formation) comme ceux des agents chargés du contrôle dans les directions locales (41,51 M€ en AE et 41,41 M€ en CP). La DGFiP poursuit ses actions d’optimisation des frais de déplacement notamment par le recours aux abonnements SNCF, l’anticipation des achats de billets pour éviter les tarifs les plus chers, la révision de la cartographie des zones d’interventions des équipiers de renfort ;
 
-— les frais de justice tels que les honoraires d’avocats et d’huissiers, les frais de saisie, les actes et procédures, ou liés aux décisions juridictionnelles comme les indemnités, les pénalités, les dommages et intérêts (16,8 M€ en AE et en CP). Une majorité de ces frais est liée au calendrier de rendu des décisions juridictionnelles, ce qui leur confère un caractère très irrégulier et difficilement prévisible ;
+- les frais de justice tels que les honoraires d’avocats et d’huissiers, les frais de saisie, les actes et procédures, ou liés aux décisions juridictionnelles comme les indemnités, les pénalités, les dommages et intérêts (16,8 M€ en AE et en CP). Une majorité de ces frais est liée au calendrier de rendu des décisions juridictionnelles, ce qui leur confère un caractère très irrégulier et difficilement prévisible ;
 
-— les frais bancaires, principalement les frais de commissions bancaires (15,92 M€ en AE et 15,97 M€ en CP) en hausse par rapport au PLF précédent compte tenu des orientations en matière de monétique qui visent au déploiement massif des terminaux de paiement (TPE) et génèrent une augmentation du coût en commissionnement de cartes bancaires.
+- les frais bancaires, principalement les frais de commissions bancaires (15,92 M€ en AE et 15,97 M€ en CP) en hausse par rapport au PLF précédent compte tenu des orientations en matière de monétique qui visent au déploiement massif des terminaux de paiement (TPE) et génèrent une augmentation du coût en commissionnement de cartes bancaires.
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2017 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
@@ -3018,25 +3030,25 @@ Ce poste est décliné en briques « informatique des services centraux » desti
 
 a – les crédits budgétés sur cette action pour l’informatique des services centraux s’élèvent à 82,68 M€ en AE et 72,94 M€ en CP. Ils serviront à couvrir les dépenses :
 
-— d’infrastructure pour 70,98 M€ en AE et 61,65 M€ en CP qui concernent les activités :
+- d’infrastructure pour 70,98 M€ en AE et 61,65 M€ en CP qui concernent les activités :
 
 - des services d’hébergement applicatifs (8,7 M€ en AE et 6,08 M€ en CP) ;
 
-— des services transport de données (3,98 M€ en AE et 4,11 M€ en CP) ;
+- des services transport de données (3,98 M€ en AE et 4,11 M€ en CP) ;
 
-— des services de sécurité informatique (1,84 M€ en AE et 1,27 M€ en CP) ;
+- des services de sécurité informatique (1,84 M€ en AE et 1,27 M€ en CP) ;
 
-— de maintenance du matériel (8,21 M€ en AE et 8,55 M€ en CP) ;
+- de maintenance du matériel (8,21 M€ en AE et 8,55 M€ en CP) ;
 
-— de suivi logiciel (31,06 M€ en AE et 29,53 M€ en CP) malgré le recours intensif à des logiciels libres ;
+- de suivi logiciel (31,06 M€ en AE et 29,53 M€ en CP) malgré le recours intensif à des logiciels libres ;
 
-— des autres services infrastructures et notamment les achats de matériels (17,19 M€ en AE et 12,11 M€ en CP).
+- des autres services infrastructures et notamment les achats de matériels (17,19 M€ en AE et 12,11 M€ en CP).
 
-— des applications supports et transverses hors ressources humaines (6,93 M€ en AE et 7,26 M€ en CP) notamment les référentiels métiers et les portails DGFiP tels que l’espace numérique sécurisé et unifié (ENSU), le portail usagers, AGIR et ARIS couvrant le contrôle interne et la maîtrise des risques, OPERA CDG pour le contrôle de gestion ;
+- des applications supports et transverses hors ressources humaines (6,93 M€ en AE et 7,26 M€ en CP) notamment les référentiels métiers et les portails DGFiP tels que l’espace numérique sécurisé et unifié (ENSU), le portail usagers, AGIR et ARIS couvrant le contrôle interne et la maîtrise des risques, OPERA CDG pour le contrôle de gestion ;
 
-— des applications de ressources humaines (3,34 M€ en AE et 2,89 M€ en CP) qui concernent en quasi-totalité le projet SIRHIUS (cf. grands projets) ;
+- des applications de ressources humaines (3,34 M€ en AE et 2,89 M€ en CP) qui concernent en quasi-totalité le projet SIRHIUS (cf. grands projets) ;
 
-— de bureautique de l’administration centrale (1,43 M€ en AE et 1,14 M€ en CP) ;
+- de bureautique de l’administration centrale (1,43 M€ en AE et 1,14 M€ en CP) ;
 
 b – les crédits prévus pour l’informatique des services déconcentrés (17,04 M€ en AE et 17,09 M€ en CP) comprennent les achats de services informatiques et de logiciels pour 3,03 M€ en AE et 3,08 M€ en CP et le renouvellement des matériels et consommables micro-informatiques à hauteur de 14,01 M€ en AE et en CP ;
 
@@ -3048,30 +3060,30 @@ d – les télécommunications qui couvrent les dépenses de téléphonie (fixe,
 
 Les crédits affectés à ce poste comprennent les frais de formation, divers achats, locations et entretien de matériels, la sécurité de fonctionnement, l’action sociale, les prestations de service, les frais de transports, les fournitures et les moyens généraux et se décomposent comme suit :
 
-— la formation dont les locations de salle et indemnités de stage pour 21,01 M€ en AE et 20,81 M€ en CP. La mise en place du PAS et la généralisation de la télédéclaration nécessitent en 2017 un dispositif de formation spécifique des personnels ;
+- la formation dont les locations de salle et indemnités de stage pour 21,01 M€ en AE et 20,81 M€ en CP. La mise en place du PAS et la généralisation de la télédéclaration nécessitent en 2017 un dispositif de formation spécifique des personnels ;
 
-— la sécurité de fonctionnement, principalement les dépenses liées aux transports de fonds, à hauteur de 14,09 M€ en AE et 14,49 M€ en CP. Une augmentation de ces dépenses est attendue en 2017 en raison du recrutement de vigiles, notamment lors des périodes de campagne. Par ailleurs, les évolutions des relations avec la Banque de France (réduction des caisses avec fiduciaire) et avec la Banque Postale (réduction du nombre de points de dégagement) ainsi que la hausse des tarifs favorisent une élévation des dépenses de transports de fonds ;
+- la sécurité de fonctionnement, principalement les dépenses liées aux transports de fonds, à hauteur de 14,09 M€ en AE et 14,49 M€ en CP. Une augmentation de ces dépenses est attendue en 2017 en raison du recrutement de vigiles, notamment lors des périodes de campagne. Par ailleurs, les évolutions des relations avec la Banque de France (réduction des caisses avec fiduciaire) et avec la Banque Postale (réduction du nombre de points de dégagement) ainsi que la hausse des tarifs favorisent une élévation des dépenses de transports de fonds ;
 
-— les achats, locations et entretien de matériels qui concernent notamment le mobilier pour 5,41 M€ en AE et 5,21 M€ en CP ;
+- les achats, locations et entretien de matériels qui concernent notamment le mobilier pour 5,41 M€ en AE et 5,21 M€ en CP ;
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— les dépenses de fonctionnement à hauteur de 9,3 M€ en AE et en CP, réalisées dans le cadre des conditions de vie au travail, de l’action sociale et de la santé et de la sécurité au travail. Il s’agit essentiellement :
+- les dépenses de fonctionnement à hauteur de 9,3 M€ en AE et en CP, réalisées dans le cadre des conditions de vie au travail, de l’action sociale et de la santé et de la sécurité au travail. Il s’agit essentiellement :
 
-— des participations financières de fonctionnement (5,8 M€) destinées aux associations gérant les 234 restaurants administratifs auxquels les agents de la DGFiP ont accès ainsi que des participations financières de fonctionnement pour l’association de la résidence de l’école nationale des finances publiques (ARENFiP), pour l’association pour le logement de stagiaires (ALS) de l’école nationale des finances publiques (ENFiP) des établissements de Lyon et Noisiel, pour l’association de gestion du restaurant (AGR) de l’ENFiP de l’établissement de Noisiel ;
+- des participations financières de fonctionnement (5,8 M€) destinées aux associations gérant les 234 restaurants administratifs auxquels les agents de la DGFiP ont accès ainsi que des participations financières de fonctionnement pour l’association de la résidence de l’école nationale des finances publiques (ARENFiP), pour l’association pour le logement de stagiaires (ALS) de l’école nationale des finances publiques (ENFiP) des établissements de Lyon et Noisiel, pour l’association de gestion du restaurant (AGR) de l’ENFiP de l’établissement de Noisiel ;
 
-— du financement des aménagements de postes pour favoriser l’insertion des personnes handicapées ;
+- du financement des aménagements de postes pour favoriser l’insertion des personnes handicapées ;
 
-— du financement de l’exécution du programme annuel de prévention mis en œuvre dans le cadre du document unique d’évaluation et de recensement des risques professionnels (DUERP) ;
+- du financement de l’exécution du programme annuel de prévention mis en œuvre dans le cadre du document unique d’évaluation et de recensement des risques professionnels (DUERP) ;
 
-— les dépenses de fournitures de bureaux pour 5,55 M€ en AE et en CP ;
+- les dépenses de fournitures de bureaux pour 5,55 M€ en AE et en CP ;
 
-— les frais de transports, notamment de biens, à savoir le coût des déménagements mobiliers, à hauteur de 4,6 M€ en AE et 4,8 M€ en CP ;
+- les frais de transports, notamment de biens, à savoir le coût des déménagements mobiliers, à hauteur de 4,6 M€ en AE et 4,8 M€ en CP ;
 
-— les dépenses de services extérieurs comme les frais d’étude, d’enquête et de conseil, les autres rémunérations d’intermédiaires et honoraires, principalement les honoraires de médecin pour 2,4 M€ en AE et 2,5 M€ en CP ;
+- les dépenses de services extérieurs comme les frais d’étude, d’enquête et de conseil, les autres rémunérations d’intermédiaires et honoraires, principalement les honoraires de médecin pour 2,4 M€ en AE et 2,5 M€ en CP ;
 
-— les moyens généraux regroupant divers frais tels que les dépenses de documentation et d’actions de communication pour 4,30 M€ en AE et 5,2 M€ en CP.
+- les moyens généraux regroupant divers frais tels que les dépenses de documentation et d’actions de communication pour 4,30 M€ en AE et 5,2 M€ en CP.
 
 ### Les attributions de produits et fonds de concours
 
@@ -3189,18 +3201,18 @@ Il porte à ce titre une grande partie des effectifs et des crédits corresponda
 
 Dans l’exercice de leurs missions, les structures du programme 218 poursuivent trois objectifs :
 
-### • Améliorer l’information du Parlement et la qualité des services rendus aux administrations.
+- Améliorer l’information du Parlement et la qualité des services rendus aux administrations.
 
 En 2017, la priorité sera donnée à la modernisation de la gestion des factures de l’ensemble de la sphère publique déployée par l’AIFE. Outre les avantages qu’apporteront aux fournisseurs les nouvelles fonctionnalités du portail Chorus Factures (réduction des délais de paiement, suivi en temps réel du traitement des factures…), la dématérialisation des factures apportera aux administrations une qualité de prestations améliorée dans de nombreux domaines en réduisant le temps de traitement des factures, en fluidifiant les relations entre les services de l’État et leurs fournisseurs, en sécurisant les procédures, mais aussi en diminuant l’empreinte carbone. Les gains financiers associés à la réduction des coûts d’impression et des espaces d’archivage contribueront par ailleurs à l’objectif de maîtrise des coûts.
 
-### • Améliorer les conditions d’emploi des personnels.
+- Améliorer les conditions d’emploi des personnels.
 
 L’évolution du rôle de la DGAFP contribue à la réalisation de cet objectif. Elle anime en effet la gestion des ressources humaines pour les trois fonctions publiques à travers ses missions d’expertise juridique, de concertation dans le cadre du dialogue social et de pilotage de la politique des ressources humaines. Plusieurs chantiers structurants sont déclinés pour professionnaliser et moderniser, de façon cohérente, la fonction ressources humaines au sein du ministère de l’économie et des finances : le déploiement du nouveau système d’information de gestion des ressources humaines (SIRH) ministériel SIRHIUS, la mise en place progressive des centres de service RH, la valorisation des compétences et des parcours professionnels des agents, la gestion prévisionnelle des emplois, des effectifs et des compétences (GPEEC) et le renforcement des dispositifs d’accompagnement de la mobilité interne et externe.
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques économiques et financières PROJET ANNUEL DE PERFORMANCES Programme n° 218 89 -->
 
-### • Améliorer l’efficacité des fonctions support.
+- Améliorer l’efficacité des fonctions support.
 
 Dans le cadre de la rationalisation des fonctions support, la priorité sera donnée à la réforme de la politique des achats résultant du décret du 3 mars 2016. Les objectifs poursuivis par cette réforme, confiée à la direction des achats de l’État (DAE) placée auprès du ministre de l’économie et des finances, seront d’amplifier les économies sur les achats réalisés chaque année par l’État et ses opérateurs, d’améliorer la politique d’achat et d’intégrer les objectifs d’intérêt général tels que la protection de l’environnement ou l’insertion des personnes éloignées de l’emploi ou en situation de handicap. La réalisation de ces objectifs repose notamment sur une gouvernance renforcée dans la décision et la mise en œuvre de la politique des achats de l’État, la rationalisation des organisations achat dans les ministères, le développement de la professionnalisation des acteurs de la fonction achat grâce à une offre de formation adaptée et à l’animation d’un réseau social professionnel, la création d’une filière achat commune aux ministères et aux établissements publics et le développement du système d’information des achats.
 
@@ -3307,7 +3319,7 @@ Mode de calcul : l’indicateur de performance de l’AIFE est élaboré à part
 
 Modalités d’élaboration de l’indicateur : Afin de garantir l’objectivité des résultats, le calcul de l’indicateur et la réalisation des enquêtes ont été confiés à un institut de sondage indépendant. La méthode retenue évalue quatre dimensions : — la satisfaction par rapport aux prestations de l’AIFE, — la performance de l’AIFE, — la nécessité des prestations de l’AIFE pour les personnes interrogées,
 
-— l’utilité des prestations de l’AIFE pour les personnes interrogées.
+- l’utilité des prestations de l’AIFE pour les personnes interrogées.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3444,9 +3456,9 @@ Source des données : secrétariat général
 
 Mode de calcul de l’indicateur : le ratio d’efficience de la gestion des ressources humaines, indicateur interministériel de gestion des ressources humaines, comprend :
 
-— au numérateur : le nombre de « gérants » consacrant la majeure partie de leur temps de travail à la gestion du personnel (unité de compte : ETP) dans les domaines suivants : gestion administrative, formation, suivi des conditions de travail et pilotage des ressources humaines. Sont exclus les effectifs en charge de la liquidation de la paye et des pensions (fonctions assurées pour le compte de l’ensemble des administrations) et les effectifs gérant les ayants droit des agents ;
+- au numérateur : le nombre de « gérants » consacrant la majeure partie de leur temps de travail à la gestion du personnel (unité de compte : ETP) dans les domaines suivants : gestion administrative, formation, suivi des conditions de travail et pilotage des ressources humaines. Sont exclus les effectifs en charge de la liquidation de la paye et des pensions (fonctions assurées pour le compte de l’ensemble des administrations) et les effectifs gérant les ayants droit des agents ;
 
-— au dénominateur : le nombre d’agents gérés (unité de compte : effectifs physiques), c’est-à-dire les effectifs compris dans le plafond d’autorisation d’emplois du ministère de l’économie et des finances et du ministère de la décentralisation et de la fonction publique.
+- au dénominateur : le nombre d’agents gérés (unité de compte : effectifs physiques), c’est-à-dire les effectifs compris dans le plafond d’autorisation d’emplois du ministère de l’économie et des finances et du ministère de la décentralisation et de la fonction publique.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3474,9 +3486,9 @@ Source des données : Secrétariat Général.
 
 Cet indicateur est composé de deux sous-indicateurs :
 
-— le ratio d’efficience bureautique (REB), mesurant le coût direct annuel moyen du poste de travail bureautique,
+- le ratio d’efficience bureautique (REB), mesurant le coût direct annuel moyen du poste de travail bureautique,
 
-— le nombre de postes bureautiques (sous-indicateur de contexte).
+- le nombre de postes bureautiques (sous-indicateur de contexte).
 
 Périmètre : ensemble des directions et services (centraux et déconcentrés) du ministère de l’économie et des finances et du ministère de la décentralisation et de la fonction publique.
 
@@ -3831,7 +3843,10 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le programme comprend 5 574 ETPT :
 
-— les effectifs de l’action n° 01 correspondent à 36 % de l’ensemble des ETPT du programme ; — les effectifs de l’action n° 02 correspondent à 10 % de l’ensemble des ETPT du programme ; — les effectifs de l’action n° 05 correspondent à 39 % de l’ensemble des ETPT du programme ; — les effectifs de l’action n° 07 correspondent à 15 % de l’ensemble des ETPT du programme.
+- les effectifs de l’action n° 01 correspondent à 36 % de l’ensemble des ETPT du programme ;
+- les effectifs de l’action n° 02 correspondent à 10 % de l’ensemble des ETPT du programme ;
+- les effectifs de l’action n° 05 correspondent à 39 % de l’ensemble des ETPT du programme ;
+- les effectifs de l’action n° 07 correspondent à 15 % de l’ensemble des ETPT du programme.
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 105 -->
@@ -4340,39 +4355,29 @@ Etat-major et politiques transversales
 
 Cette action vise à développer l’unité et la coordination entre les programmes et les directions de ministère de l’économie et des finances et du ministère chargé de la fonction publique, à travers l’élaboration et la mise en œuvre de politiques transversales :
 
-— la modernisation du ministère pour améliorer la qualité du service rendu aux usagers et accroître l’efficience des
+- la modernisation du ministère pour améliorer la qualité du service rendu aux usagers et accroître l’efficience des services ;
 
-services ;
+- la gouvernance des systèmes d’information ;
 
-— la gouvernance des systèmes d’information ;
+- la gestion des ressources humaines dans sa dimension ministérielle ;
 
-— la gestion des ressources humaines dans sa dimension ministérielle ;
+- la politique d’action sociale, de santé et de sécurité au travail ;
 
-— la politique d’action sociale, de santé et de sécurité au travail ;
+- la coordination financière, et notamment l’exercice de la responsabilité de la fonction financière ministérielle définie à l’article 69 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique ;
 
-— la coordination financière, et notamment l’exercice de la responsabilité de la fonction financière ministérielle définie
+- les orientations stratégiques de la politique immobilière ministérielle ;
 
-à l’article 69 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique ;
+- les questions relatives à la défense et aux situations d’urgence par le service du haut fonctionnaire de défense et de sécurité(1) ;
 
-— les orientations stratégiques de la politique immobilière ministérielle ;
+- la lutte contre le blanchiment de l’argent (TRACFIN)(1) ;
 
-— les questions relatives à la défense et aux situations d’urgence par le service du haut fonctionnaire de défense et de
+- la communication, mise en œuvre par le service de la communication (SIRCOM) du secrétariat général ;
 
-sécurité(1) ;
+- la coordination juridique, mise en œuvre par la direction des affaires juridiques (DAJ), qui intervient au profit des directions et services du ministère et, le cas échéant, des autres administrations de l’État et de leurs établissements publics ;
 
-— la lutte contre le blanchiment de l’argent (TRACFIN)(1) ;
+- la gestion du patrimoine immatériel de l’État, mise en œuvre par l’agence du patrimoine immatériel de l’État (APIE) ;
 
-— la communication, mise en œuvre par le service de la communication (SIRCOM) du secrétariat général ;
-
-— la coordination juridique, mise en œuvre par la direction des affaires juridiques (DAJ), qui intervient au profit des
-
-directions et services du ministère et, le cas échéant, des autres administrations de l’État et de leurs établissements publics ;
-
-— la gestion du patrimoine immatériel de l’État, mise en œuvre par l’agence du patrimoine immatériel de l’État (APIE) ;
-
-— le règlement des litiges en matière d’impôts et de réclamations douanières et financières, par l’action du médiateur
-
-du ministère de l’économie et des finances ;
+- le règlement des litiges en matière d’impôts et de réclamations douanières et financières, par l’action du médiateur du ministère de l’économie et des finances ;
 
 Cette action vise par ailleurs à fournir aux agents et aux services des prestations adaptées facilitant la bonne exécution des missions du ministère. La mise en œuvre de cette action incombe pour une part essentielle aux structures d’état-major.
 
@@ -4417,24 +4422,24 @@ Les politiques d’action sociale s’adressent aux personnels en activité, à 
 
 Leur mise en œuvre s’appuie principalement sur le réseau des délégations départementales de l’action sociale et sur trois associations : AGRAF (association pour la gestion des restaurants des administrations financières) en charge de l’exploitation des restaurants d’Île-de-France, ALPAF (association pour le logement des personnels des administrations financières) en charge des prestations en matière de logement et EPAF (éducation plein air finances) en charge du tourisme social. Les moyens accordés en 2017 à l’action sociale sont répartis de la façon suivante :
 
-— 64 M€ consacrés à la restauration (subventions aux associations de restauration, subventions interministérielles repas, titres restaurant, dépenses d’équipement). Ces crédits constituent le premier poste de dépenses en matière d’action sociale. Ils permettront de servir les 8,5 millions de repas et de délivrer 5,5 millions de titres restaurant. Aujourd’hui, 77,58 % des agents du MEF ont accès à une solution de restauration collective. Par ailleurs, un dispositif de subventionnement des prestations repas est financé sur les crédits ministériels d’action sociale. Cette aide s’applique aux tarifs payés par les agents dont l’indice est inférieur ou égal à 466. Le taux applicable est fixé conjointement par la DGAFP et la direction du Budget ;
+- 64 M€ consacrés à la restauration (subventions aux associations de restauration, subventions interministérielles repas, titres restaurant, dépenses d’équipement). Ces crédits constituent le premier poste de dépenses en matière d’action sociale. Ils permettront de servir les 8,5 millions de repas et de délivrer 5,5 millions de titres restaurant. Aujourd’hui, 77,58 % des agents du MEF ont accès à une solution de restauration collective. Par ailleurs, un dispositif de subventionnement des prestations repas est financé sur les crédits ministériels d’action sociale. Cette aide s’applique aux tarifs payés par les agents dont l’indice est inférieur ou égal à 466. Le taux applicable est fixé conjointement par la DGAFP et la direction du Budget ;
 
-— 24,20 M€ consacrés au tourisme social afin de maintenir l’offre à destination des enfants et des familles. La subvention à l’association EPAF (Éducation Plein Air Finances) tient compte des économies de gestion déjà initiées par l’association ;
+- 24,20 M€ consacrés au tourisme social afin de maintenir l’offre à destination des enfants et des familles. La subvention à l’association EPAF (Éducation Plein Air Finances) tient compte des économies de gestion déjà initiées par l’association ;
 
-— 14,30 M€ consacrés à l’aide au logement. La politique menée en matière d’aide au logement vise à faciliter l’installation des agents, notamment ceux nouvellement recrutés, par l’attribution de logements ou de places en foyers, ou par l’octroi d’aides et de prêts à l’installation. Comme en 2016, le financement des prestations sera assuré en partie par la trésorerie encore disponible de l’ALPAF. Au total, le montant consacré aux prestations s’élèvera à 19 M€ (subvention 2017, et mobilisation de réserves de trésorerie) incluant un niveau de réservations de logements calé sur la demande observée ;
+- 14,30 M€ consacrés à l’aide au logement. La politique menée en matière d’aide au logement vise à faciliter l’installation des agents, notamment ceux nouvellement recrutés, par l’attribution de logements ou de places en foyers, ou par l’octroi d’aides et de prêts à l’installation. Comme en 2016, le financement des prestations sera assuré en partie par la trésorerie encore disponible de l’ALPAF. Au total, le montant consacré aux prestations s’élèvera à 19 M€ (subvention 2017, et mobilisation de réserves de trésorerie) incluant un niveau de réservations de logements calé sur la demande observée ;
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 117 -->
 
-— 6,67 M€ alloués aux associations socioculturelles du ministère de l’économie et des finances au titre de leur fonctionnement. Cette dotation intègre le versement de la rémunération des personnels détachés au sein de ces associations ;
+- 6,67 M€ alloués aux associations socioculturelles du ministère de l’économie et des finances au titre de leur fonctionnement. Cette dotation intègre le versement de la rémunération des personnels détachés au sein de ces associations ;
 
-— 4,91 M€ seront alloués aux conseils départementaux de l’action sociale (CDAS), instances locales de dialogue social, pour mener des actions ayant pour objectif de renforcer les liens entre les agents. Ces crédits intègrent également les budgets alloués aux équipements des coins repas ;
+- 4,91 M€ seront alloués aux conseils départementaux de l’action sociale (CDAS), instances locales de dialogue social, pour mener des actions ayant pour objectif de renforcer les liens entre les agents. Ces crédits intègrent également les budgets alloués aux équipements des coins repas ;
 
-— 4,54 M€ consacrés à l’aide à la parentalité, contribuant notamment à soutenir les politiques de promotion de l’égalité professionnelle au sein du ministère de l’économie et des finances ;
+- 4,54 M€ consacrés à l’aide à la parentalité, contribuant notamment à soutenir les politiques de promotion de l’égalité professionnelle au sein du ministère de l’économie et des finances ;
 
-— 4 M€ en AE et en CP sont consacrés à la participation de l’État employeur en matière de protection sociale complémentaire ;
+- 4 M€ en AE et en CP sont consacrés à la participation de l’État employeur en matière de protection sociale complémentaire ;
 
-— enfin, 1,5 M€ consacrés à l’administration générale et au fonctionnement du réseau (locaux et fournitures des 101 délégations départementales, frais de missions, etc.).
+- enfin, 1,5 M€ consacrés à l’administration générale et au fonctionnement du réseau (locaux et fournitures des 101 délégations départementales, frais de missions, etc.).
 
 #### Crédits relatifs à la politique en faveur de la santé et la sécurité au travail (16,90 M€ en AE et en CP)
 
@@ -4499,7 +4504,14 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’essentiel du budget de communication permet de répondre aux demandes dans les domaines suivants : — campagnes de communication publicitaires en radio, presse ou sur internet à la demande du ministre, comme cela a été le cas pour la campagne de télédéclaration des revenus. Des partenariats sont recherchés avec des acteurs extérieurs (SIG, autres ministères, établissements ou organismes publics) pour disposer des moyens nécessaires à la conduite d’actions significatives comme, par exemple, la campagne pour l’emploi et les mesures d’embauche dans les PME ;
 
-— actions de communication spécifiques : l’initiative French Tech renforce la lisibilité et la cohérence des actions publiques en faveur des start-ups ; — études et sondages : observatoire interne, baromètre externe, baromètre entreprises, questions d’actualité, études sur des politiques publiques, etc ; — services de presse : veille audiovisuelle et panorama de presse électronique destinés principalement au ministre et aux secrétaires d’État ainsi qu’à leur cabinet, droits de copie associés, etc ; — actions éditoriales : nouvelle plate-forme d’information en ligne l’Essentiel, journal vidéographique Point zoom, lettres électroniques pour le ministre ; — sites internet : conception et gestion des sites et portails Internet gérés par le SIRCOM, dépenses de développement et de maintenance du site des prix des carburants ; — actions événementielles : participation à trois salons (entrepreneurs, emploi public, micro-entreprises) et organisation d’événements et colloques que les ministères initient ou auxquels ils sont associés ; — production de supports de communication : dossiers de presse, documents d’information, plaquettes, dépliants, rapports et création graphique ; — actions transversales : formations spécialisées aux métiers de la communication, dépôt de marques, présence du ministère sur les réseaux sociaux, dépenses de communication du ministre et des secrétaires d’État, etc.
+- actions de communication spécifiques : l’initiative French Tech renforce la lisibilité et la cohérence des actions publiques en faveur des start-ups ;
+- études et sondages : observatoire interne, baromètre externe, baromètre entreprises, questions d’actualité, études sur des politiques publiques, etc ;
+- services de presse : veille audiovisuelle et panorama de presse électronique destinés principalement au ministre et aux secrétaires d’État ainsi qu’à leur cabinet, droits de copie associés, etc ;
+- actions éditoriales : nouvelle plate-forme d’information en ligne l’Essentiel, journal vidéographique Point zoom, lettres électroniques pour le ministre ;
+- sites internet : conception et gestion des sites et portails Internet gérés par le SIRCOM, dépenses de développement et de maintenance du site des prix des carburants ;
+- actions événementielles : participation à trois salons (entrepreneurs, emploi public, micro-entreprises) et organisation d’événements et colloques que les ministères initient ou auxquels ils sont associés ;
+- production de supports de communication : dossiers de presse, documents d’information, plaquettes, dépliants, rapports et création graphique ;
+- actions transversales : formations spécialisées aux métiers de la communication, dépôt de marques, présence du ministère sur les réseaux sociaux, dépenses de communication du ministre et des secrétaires d’État, etc.
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 119 -->
@@ -5149,9 +5161,9 @@ En matière de lutte contre le terrorisme, les services douaniers opérationnels
 
 La DGDDI s’illustre également par un travail de fond, à partir du recueil et de l’analyse du renseignement collecté dans le cadre de sa mission stratégique de surveillance des flux de marchandises et de voyageurs. Elle s’appuie pour cela sur des moyens techniques innovants :
 
-— en matière de contrôle des marchandises, par la mise en œuvre du programme européen « Import Control System » (ICS), qui impose aux transporteurs de déposer en ligne, auprès de la douane, une déclaration sommaire avant l’arrivée des marchandises en provenance d’un pays tiers à l’Union européenne ;
+- en matière de contrôle des marchandises, par la mise en œuvre du programme européen « Import Control System » (ICS), qui impose aux transporteurs de déposer en ligne, auprès de la douane, une déclaration sommaire avant l’arrivée des marchandises en provenance d’un pays tiers à l’Union européenne ;
 
-— dans le domaine du contrôle des flux de personnes, par la mise en œuvre du système Passenger Name Record (PNR), projet interministériel qui organise l’accès des services habilités aux données de réservation et d’enregistrement des passagers aériens et offre un outil de lutte contre le terrorisme de premier ordre.
+- dans le domaine du contrôle des flux de personnes, par la mise en œuvre du système Passenger Name Record (PNR), projet interministériel qui organise l’accès des services habilités aux données de réservation et d’enregistrement des passagers aériens et offre un outil de lutte contre le terrorisme de premier ordre.
 
 La lutte contre le blanchiment de capitaux est une priorité d’action pour les services de la DGDDI. La douane a choisi d’intensifier son action contre ce phénomène, quatrième pilier de lutte contre la fraude, et régulièrement lié au terrorisme, à la grande criminalité ou bien encore à l’évasion fiscale, en exploitant de façon plus systématique les renseignements qu’elle tire de son activité de contrôle de l’obligation déclarative de capitaux.
 
@@ -5185,11 +5197,11 @@ Par ailleurs, le service grands comptes (SGC) est installé et deviendra progres
 
 L’année 2017 sera également consacrée à la consolidation du processus de mise en œuvre du nouveau code des douanes de l’Union (CDU) entré en vigueur le 1er mai 2016. Dans ce cadre, il s’agira :
 
-— d’accompagner les opérateurs vers le dédouanement centralisé qui leur permet de centraliser le dépôt de leurs déclarations en douane auprès d’un seul bureau de douane ;
+- d’accompagner les opérateurs vers le dédouanement centralisé qui leur permet de centraliser le dépôt de leurs déclarations en douane auprès d’un seul bureau de douane ;
 
-— d’engager la phase de réexamen des autorisations accordées aux opérateurs afin de sécuriser et optimiser leurs procédures douanières ;
+- d’engager la phase de réexamen des autorisations accordées aux opérateurs afin de sécuriser et optimiser leurs procédures douanières ;
 
-— de poursuivre la promotion et le développement du statut d’opérateur économique agréé (OEA) qui couvre d’ores et déjà 72 % des opérations de commerce extérieur en valeur et assure aux opérateurs labellisés un surcroît de compétitivité à l’international.
+- de poursuivre la promotion et le développement du statut d’opérateur économique agréé (OEA) qui couvre d’ores et déjà 72 % des opérations de commerce extérieur en valeur et assure aux opérateurs labellisés un surcroît de compétitivité à l’international.
 
 L’ensemble de ces mesures, ainsi que l’extension du dispositif d’auto-liquidation de la TVA à l’importation à de nouveaux opérateurs, permettront à la France d’améliorer son positionnement en matière de commerce international (la France occupe la première place du classement « Doing Business 2016 » dans la catégorie commerce frontalier) et de maintenir un haut niveau de qualité de service auprès des opérateurs (le taux global de satisfaction des usagers de la DGDDI en 2015 s’élève à 90 %).
 
@@ -5294,7 +5306,7 @@ La DGDDI continue de mobiliser ses moyens pour sécuriser le dispositif d’appr
 
 ### Protection des entreprises et des consommateurs européens
 
-— La contrefaçon constitue une pratique anticoncurrentielle réalisée en violation du droit de la propriété intellectuelle. Il s’agit d’un phénomène en progression constante qui profite pleinement des effets de la mondialisation des échanges. Les liens entre la criminalité organisée transnationale et les circuits de production et d’écoulement de produits de contrefaçon sont désormais bien établis. Dans un rapport publié en avril 2016, intitulé « Le commerce de produits contrefaisants et piratés : analyse de l’impact économique », l’Office de l’Union européenne pour la propriété intellectuelle (EUIPO) et l’Organisation de coopération et de développement économiques (OCDE), estiment que le commerce international de produits contrefaisants représentait en 2013 jusqu’à 2,5 % du commerce mondial ou l’équivalent de 461 milliards de dollars américains (USD). La contrefaçon se place ainsi au second rang des activités criminelles les plus rémunératrices, juste après le trafic de drogue. La gamme des produits contrefaits ne cesse de se diversifier puisque des secteurs aussi variés que les denrées alimentaires, les jouets, les cosmétiques, les pièces détachées de véhicules automobiles et même les médicaments ou le matériel médical sont touchés. Au-delà de la tromperie qu’elle représente pour les consommateurs et de ses effets désastreux sur le plan économique et social, la contrefaçon menace directement la sécurité et la santé des citoyens français et européens. Il faut enfin souligner que si l’essentiel des flux de contrefaçon provient toujours d’Asie du Sud-Est et en particulier de Chine, il existe également une production européenne portant sur des biens de consommation courante. — La protection du consommateur mobilise les services douaniers qui collaborent avec d’autres services de l’État pour empêcher l’entrée sur le territoire national de produits ne respectant pas les normes sanitaires, phytosanitaires ou techniques. À cet égard, il convient de souligner que la multiplication des échanges en provenance de pays qui n’appliquent pas les mêmes normes de qualité, augmente les risques d’importation de produits dangereux.
+- La contrefaçon constitue une pratique anticoncurrentielle réalisée en violation du droit de la propriété intellectuelle. Il s’agit d’un phénomène en progression constante qui profite pleinement des effets de la mondialisation des échanges. Les liens entre la criminalité organisée transnationale et les circuits de production et d’écoulement de produits de contrefaçon sont désormais bien établis. Dans un rapport publié en avril 2016, intitulé « Le commerce de produits contrefaisants et piratés : analyse de l’impact économique », l’Office de l’Union européenne pour la propriété intellectuelle (EUIPO) et l’Organisation de coopération et de développement économiques (OCDE), estiment que le commerce international de produits contrefaisants représentait en 2013 jusqu’à 2,5 % du commerce mondial ou l’équivalent de 461 milliards de dollars américains (USD). La contrefaçon se place ainsi au second rang des activités criminelles les plus rémunératrices, juste après le trafic de drogue. La gamme des produits contrefaits ne cesse de se diversifier puisque des secteurs aussi variés que les denrées alimentaires, les jouets, les cosmétiques, les pièces détachées de véhicules automobiles et même les médicaments ou le matériel médical sont touchés. Au-delà de la tromperie qu’elle représente pour les consommateurs et de ses effets désastreux sur le plan économique et social, la contrefaçon menace directement la sécurité et la santé des citoyens français et européens. Il faut enfin souligner que si l’essentiel des flux de contrefaçon provient toujours d’Asie du Sud-Est et en particulier de Chine, il existe également une production européenne portant sur des biens de consommation courante. — La protection du consommateur mobilise les services douaniers qui collaborent avec d’autres services de l’État pour empêcher l’entrée sur le territoire national de produits ne respectant pas les normes sanitaires, phytosanitaires ou techniques. À cet égard, il convient de souligner que la multiplication des échanges en provenance de pays qui n’appliquent pas les mêmes normes de qualité, augmente les risques d’importation de produits dangereux.
 
 <!-- p. 140 -->
 <!-- entete-page: 140 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
@@ -5317,13 +5329,13 @@ Source des données : système d’information de la DGDDI
 
 Mode de calcul :
 
-— Le premier indicateur « Nombre total de contentieux à enjeu de lutte contre la fraude » totalise le nombre de dossiers contentieux significatifs réalisés dans les secteurs des stupéfiants (saisies de plus de 1 000 €), des tabacs (saisies de plus de 2 800 €), des contrefaçons (saisies de plus de 150 articles), des manquements à l’obligation déclarative de sommes, titres ou valeurs lors du franchissement de frontières intra ou extracommunautaires (montant des sommes en jeu supérieur à 50 000 € et/ou blanchiment [art. 415 du code des douanes]), des armes de guerre ou de défense (saisies de plus de deux armes) et des articles saisis dans le cadre de la Convention de Washington sur le commerce international des espèces de faune et de flore sauvage menacées d’extinction (saisies de plus de 20 articles ou 10 kg).
+- Le premier indicateur « Nombre total de contentieux à enjeu de lutte contre la fraude » totalise le nombre de dossiers contentieux significatifs réalisés dans les secteurs des stupéfiants (saisies de plus de 1 000 €), des tabacs (saisies de plus de 2 800 €), des contrefaçons (saisies de plus de 150 articles), des manquements à l’obligation déclarative de sommes, titres ou valeurs lors du franchissement de frontières intra ou extracommunautaires (montant des sommes en jeu supérieur à 50 000 € et/ou blanchiment [art. 415 du code des douanes]), des armes de guerre ou de défense (saisies de plus de deux armes) et des articles saisis dans le cadre de la Convention de Washington sur le commerce international des espèces de faune et de flore sauvage menacées d’extinction (saisies de plus de 20 articles ou 10 kg).
 
 Remarque : les seuils de déclenchement de cet indicateur ont été réévalués (à la hausse) en 2016 ce qui explique le recalage à la baisse des cibles 2016 et 2017. Les résultats 2014 et 2015 recalculés selon le même périmètre auraient été respectivement de 7 928 et 8 810.
 
-— l’indicateur « Montant des saisies de stupéfiants » est calculé en multipliant les quantités saisies réelles effectives par la valeur du produit en fonction de sa catégorie (cocaïne, héroïne, cannabis, etc.). La valorisation des produits stupéfiants est effectuée automatiquement dans le système d’information de la DGDDI selon un barème défini pour les stupéfiants les plus fréquents.
+- l’indicateur « Montant des saisies de stupéfiants » est calculé en multipliant les quantités saisies réelles effectives par la valeur du produit en fonction de sa catégorie (cocaïne, héroïne, cannabis, etc.). La valorisation des produits stupéfiants est effectuée automatiquement dans le système d’information de la DGDDI selon un barème défini pour les stupéfiants les plus fréquents.
 
-— l’indicateur « Quantités de tabacs et cigarettes de contrebande saisies » est calculé en additionnant les quantités saisies de cigarettes, de cigares et de tabacs sous toutes ses formes (à rouler, à narguilé…).
+- l’indicateur « Quantités de tabacs et cigarettes de contrebande saisies » est calculé en additionnant les quantités saisies de cigarettes, de cigares et de tabacs sous toutes ses formes (à rouler, à narguilé…).
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5590,9 +5602,11 @@ Source des données : système d’information de la DGDDI
 
 Mode de calcul : Le numérateur reprend :
 
-— pour les moyens maritimes, le nombre d’heures de disponibilité opérationnelle du moyen, celle-ci étant définie comme la période au cours de laquelle le moyen est disponible pour l’exercice de ses missions avec un équipage à bord, qu’il soit en mer ou non ; — pour les moyens aériens, le nombre d’heures de vol consacrées à des activités opérationnelles. Le dénominateur reprend le nombre d’heures théoriques allouées à des activités opérationnelles, soit :
+- pour les moyens maritimes, le nombre d’heures de disponibilité opérationnelle du moyen, celle-ci étant définie comme la période au cours de laquelle le moyen est disponible pour l’exercice de ses missions avec un équipage à bord, qu’il soit en mer ou non ;
+- pour les moyens aériens, le nombre d’heures de vol consacrées à des activités opérationnelles. Le dénominateur reprend le nombre d’heures théoriques allouées à des activités opérationnelles, soit :
 
-— pour les moyens maritimes, le potentiel est calculé par moyen en prenant en compte les heures de rotation des équipages à bord, les opérations de maintenance programmées sur l’année, ainsi qu’un coefficient de réduction de disponibilité pour avarie estimé en fonction de l’âge du moyen (5 % pour les moyens de moins de 20 ans, 15 % pour les moyens entre 20 et 25 ans, puis 2 % supplémentaires par année au-delà de 25 ans) et de son affectation (majoration de 10 % pour les moyens affectés outre-mer en raison de leur vieillissement prématuré et des difficultés de maintenance spécifiques). Les moyens en cours de rodage (première année d’utilisation) sont exclus de l’indicateur ; — pour les moyens aériens, le potentiel est calculé par moyen aérien en tenant compte du potentiel d’heures de vol par équipage, des opérations de maintenance programmées sur l’année et des moyens budgétaires. Les moyens en cours de rodage (première année d’utilisation) sont exclus de l’indicateur.
+- pour les moyens maritimes, le potentiel est calculé par moyen en prenant en compte les heures de rotation des équipages à bord, les opérations de maintenance programmées sur l’année, ainsi qu’un coefficient de réduction de disponibilité pour avarie estimé en fonction de l’âge du moyen (5 % pour les moyens de moins de 20 ans, 15 % pour les moyens entre 20 et 25 ans, puis 2 % supplémentaires par année au-delà de 25 ans) et de son affectation (majoration de 10 % pour les moyens affectés outre-mer en raison de leur vieillissement prématuré et des difficultés de maintenance spécifiques). Les moyens en cours de rodage (première année d’utilisation) sont exclus de l’indicateur ;
+- pour les moyens aériens, le potentiel est calculé par moyen aérien en tenant compte du potentiel d’heures de vol par équipage, des opérations de maintenance programmées sur l’année et des moyens budgétaires. Les moyens en cours de rodage (première année d’utilisation) sont exclus de l’indicateur.
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 149 -->
@@ -6154,7 +6168,8 @@ Une enveloppe de 8,8 M€ a été prévue pour le programme au titre des mesures
 <!-- p. 163 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
-— la mise en œuvre de l’accord parcours professionnels, carrières et rémunérations et à l’avenir de la fonction publique (protocole PPCR), au profit de l’ensemble des agents pour un montant de 5,85 M€ (soit 2,16 M€ pour les agents de la catégorie A, 1,87 M€ pour les agents de la catégorie B et 1,81 M€ pour les agents de la catégorie C) ; — des mesures indemnitaires à hauteur de 1,67 M€, dont 1,29 M€ utilisé pour financer la dernière revalorisation de l’indemnité mensuelle de technicité (IMT) applicable à compter du 1 er janvier 2017, comme prévu par l’accord majoritaire d’accompagnement social et financier du 2 mars 2015 et l’arrêté du 27 mai 2015.
+- la mise en œuvre de l’accord parcours professionnels, carrières et rémunérations et à l’avenir de la fonction publique (protocole PPCR), au profit de l’ensemble des agents pour un montant de 5,85 M€ (soit 2,16 M€ pour les agents de la catégorie A, 1,87 M€ pour les agents de la catégorie B et 1,81 M€ pour les agents de la catégorie C) ;
+- des mesures indemnitaires à hauteur de 1,67 M€, dont 1,29 M€ utilisé pour financer la dernière revalorisation de l’indemnité mensuelle de technicité (IMT) applicable à compter du 1 er janvier 2017, comme prévu par l’accord majoritaire d’accompagnement social et financier du 2 mars 2015 et l’arrêté du 27 mai 2015.
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -6302,7 +6317,7 @@ Ces projets s’inscrivent dans le cadre des engagements communautaires de sécu
 
 ### 2) La lutte contre la fraude
 
-### — Le service d’analyse de risque et de ciblage (SARC)
+### Le service d’analyse de risque et de ciblage (SARC)
 
 Dans le cadre de son projet stratégique Douane 2018, la direction générale des douanes et droits indirects a décidé de se doter d’une chaîne intégrée des contrôles à la lumière des nouveaux défis de sûreté, de sécurité et de lutte contre la fraude, dans un contexte de dématérialisation croissante des flux déclaratifs et de mise en œuvre du nouveau code des douanes de l’Union européenne.
 
@@ -6314,7 +6329,7 @@ Le choix de centraliser les analyses de risque au sein d’un seul service perme
 
 Avec un effectif-cible de quarante-cinq agents, l’ouverture administrative du SARC est effective depuis le 1 erjuin 2016. Sa montée en compétence sera progressive : le groupe « avant-dédouanement » est opérationnel depuis le 1er juin 2016, l’équipe « protection du consommateur et de l’environnement » depuis le 11 juillet 2016, et les autres missions (protection des intérêts financiers, fiscalité et data mining) sont assurées par le SARC depuis le 1er septembre 2016.
 
-### — L’exploration des données (data mining)
+### L’exploration des données (data mining)
 
 Le SARC s’appuiera sur de nouveaux outils informatiques performants. Ainsi, la création d’un traitement dénommé « valorisation de la donnée » et fondé sur le data mining permettra une fouille approfondie des données récoltées par la DGDDI. S’appuyant sur des méthodes exploratoires fondées sur des algorithmes, notamment statistiques, le data mining permettra ainsi la modélisation des comportements frauduleux et mettra en évidence des incohérences ou des défaillances déclaratives, perfectionnant ainsi le ciblage des contrôles à la suite de requêtes appropriées.
 
@@ -6324,7 +6339,7 @@ La DGDDI a décidé de procéder à une expérimentation pour une durée de six 
 
 #### 3.1) Les dispositifs de facilitation des échanges
 
-### — la mise en œuvre du nouveau code des douanes de l’Union européenne
+- la mise en œuvre du nouveau code des douanes de l’Union européenne
 
 Le code des douanes de l’Union (CDU) et ses dispositions d’application, les actes délégués et actes d’exécution, sont entrés en vigueur le 1ermai 2016. Il remplace le code des douanes communautaire (CDC) qui était applicable depuis 1994. Le CDU définit des règles communes aux vingt-huit États-membres de l’Union européenne (UE) applicables aux procédures douanières. Il a été rédigé afin de moderniser et simplifier les procédures douanières au sein de l’UE, en prenant en compte, notamment, le recours accru aux systèmes informatiques pour réguler les échanges de marchandises.
 
@@ -6333,11 +6348,11 @@ En 2016, la DGDDI s’est fortement mobilisée afin de se préparer à l’entr�
 <!-- p. 168 -->
 <!-- entete-page: 168 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— formation des agents des douanes et information des opérateurs.
+- formation des agents des douanes et information des opérateurs.
 
 En 2017, cette mobilisation va continuer avec : — la poursuite de la réévaluation des anciennes autorisations douanières, selon un calendrier prédéfini au sein de chaque direction régionale ; — le déploiement des nouvelles simplifications offertes par le CDU, déjà entamé en 2016 avec, notamment, la mise en œuvre du dédouanement centralisé national qui permet à un opérateur de centraliser le dépôt de l’ensemble de ses déclarations auprès d’un seul bureau de douane en France ; — les travaux informatiques visant à faire évoluer, d’ici au 31 décembre 2020, dix-sept systèmes informatiques qui permettront une pleine application du CDU et de ses simplifications.
 
-### — le dédouanement centralisé national
+- le dédouanement centralisé national
 
 Le dédouanement centralisé (DC) est une simplification majeure prévue par le CDU. Il pose le principe de la dissociation des flux physiques et des flux documentaires de marchandises en permettant à une personne de déposer auprès d’un bureau de douane une déclaration en douane concernant des marchandises présentées à un ou plusieurs autres bureaux. Cette facilité peut être octroyée pour des bureaux situés dans le ressort d’un seul État-membre (dédouanement centralisé national – DCN) ou pour des bureaux situés dans le ressort de plusieurs États-membres (dédouanement centralisé communautaire).
 
@@ -6364,9 +6379,9 @@ Ce nouveau dispositif s’appuie sur un portefeuille représentatif des secteurs
 
 Le portefeuille comprend 67 groupes, soit 288 sociétés différentes et le dispositif s’appuie sur deux types de structures dont la montée en charge se fera par vagues successives.
 
-— Le Service Grands Comptes (SGC) Créé par arrêté du 4 mars 2016 publié au JORF du 10 mars 2016, le SGC a pris en charge la gestion des opérateurs de la première vague – soit 11 groupes / 40 sociétés différentes – le 2 mai 2016. La montée en charge de cette partie du dispositif sera terminée fin 2016.
+- Le Service Grands Comptes (SGC) Créé par arrêté du 4 mars 2016 publié au JORF du 10 mars 2016, le SGC a pris en charge la gestion des opérateurs de la première vague – soit 11 groupes / 40 sociétés différentes – le 2 mai 2016. La montée en charge de cette partie du dispositif sera terminée fin 2016.
 
-— Les centres d’expertise (CE) Leur activité débutera officiellement le 2 janvier 2017 par une période de tests de six mois, avec le transfert des flux déclaratifs de 15 groupes (soit 71 sociétés) volontaires, répartis sur les quatre bureaux impliqués dans le dispositif : Toulouse Blagnac (aéronautique et défense), Rouen (automobile et véhicules industriels), L’Isle-d’Abeau (chimie, pharmacie, énergie, électronique) et Nantes Atlantique (luxe, grande distribution, industrie agro-alimentaire). La montée en charge des centres d’expertise se poursuivra jusqu’à mi-2019.
+- Les centres d’expertise (CE) Leur activité débutera officiellement le 2 janvier 2017 par une période de tests de six mois, avec le transfert des flux déclaratifs de 15 groupes (soit 71 sociétés) volontaires, répartis sur les quatre bureaux impliqués dans le dispositif : Toulouse Blagnac (aéronautique et défense), Rouen (automobile et véhicules industriels), L’Isle-d’Abeau (chimie, pharmacie, énergie, électronique) et Nantes Atlantique (luxe, grande distribution, industrie agro-alimentaire). La montée en charge des centres d’expertise se poursuivra jusqu’à mi-2019.
 
 #### 3.3) La refonte du système de transit informatisé (DELT@-T)
 
@@ -6386,7 +6401,7 @@ La création du SNDFR s’inscrit dans un processus de rationalisation de la fil
 
 La création de ce service permet d’assurer une cohérence dans la gestion commune de deux procédures fiscales qui concernent quasiment les mêmes opérateurs et donnent lieu à la production des mêmes pièces justificatives (en lien avec le programme de modernisation de l’action publique visant à supprimer la redondance dans la production de pièces justificatives par les redevables) : — la perception de la taxe spéciale sur certains véhicules routiers (TSVR),
 
-— le traitement des demandes de remboursement partiel de la taxe intérieure de consommation sur les produits énergétiques (TICPE) déposées par les transporteurs routiers nationaux.
+- le traitement des demandes de remboursement partiel de la taxe intérieure de consommation sur les produits énergétiques (TICPE) déposées par les transporteurs routiers nationaux.
 
 Elle met à la disposition des opérateurs un interlocuteur douanier unique spécialisé, gage d’une meilleure qualité de service aux usagers et d’une professionnalisation accrue.
 
@@ -6411,7 +6426,7 @@ Cette fiscalité, dont l’enjeu a été encore accru par la réforme de la cont
 
 #### 4.4) Projets informatiques en matière de fiscalité indirecte
 
-### — Le casier viticole informatisé
+### Le casier viticole informatisé
 
 Le casier viticole informatisé est l’outil de gestion et de suivi de la filière viticole française. Il est alimenté par les déclarations qui incombent aux opérateurs de la filière, conformément à la réglementation communautaire. Avec la mise en production du téléservice nCVI Foncier en janvier 2016, ce sont 12 téléservices constitutifs du CVI qui sont disponibles sur l’intranet de la douane.
 
@@ -6419,7 +6434,7 @@ Plusieurs téléprocédures sont proposées en complément aux opérateurs sur l
 
 La modernisation du nCVI se poursuivra en 2017 afin, d’une part, de développer des fonctionnalités et modules permettant notamment de traiter les plantations exemptées d’autorisations de plantation et les arrachages compensateurs, de compléter l’interfaçage du nCVI avec l’outil Vitiplantation de FranceAgriMer et, d’autre part, de tenir compte de l’obligation pour les opérateurs, à compter du 1er janvier 2017, de recourir aux téléprocédures en matière de production (déclarations de stock, récolte et production).
 
-### — La dématérialisation des demandes de remboursement de taxe intérieure de consommation sur les produits énergétiques (TICPE) déposées par les transporteurs routiers de marchandises et de voyageurs : déploiement de la téléprocédure SIDECAR-WEB.
+- La dématérialisation des demandes de remboursement de taxe intérieure de consommation sur les produits énergétiques (TICPE) déposées par les transporteurs routiers de marchandises et de voyageurs : déploiement de la téléprocédure SIDECAR-WEB.
 
 Dans le cadre de la création du Service National Douanier de la Fiscalité Routière, le déploiement de la télé-procédure SIDECAR-web en 2016 (pour les demandes de remboursement déposées par les transporteurs routiers de marchandises et de voyageurs dont le siège social est situé en France), accompagné de la dématérialisation des pièces justificatives, a permis d’alléger la charge de gestion des services et de faciliter les modalités déclaratives pour les opérateurs.
 
@@ -6484,9 +6499,10 @@ Ainsi : — les surfaces de locaux occupées par la DGDDI (surfaces SUB) connais
 
 Ces indicateurs appellent les commentaires suivants :
 
-— le nombre d’implantations douanières est en baisse de 7 % entre 2015 (903) et 2016 (841) (-18 % entre 2011 et 2016). Cette poursuite de la diminution du nombre de sites traduit l’accompagnement au plan immobilier des opérations de restructuration de services ainsi que l’engagement du programme pour rationaliser ses implantations immobilières et se conformer ainsi à la politique immobilière de l’État ; — les surfaces SUN occupées par les services sont en baisse de 1,23 % entre juillet 2015 et août 2016 ;
+- le nombre d’implantations douanières est en baisse de 7 % entre 2015 (903) et 2016 (841) (-18 % entre 2011 et 2016). Cette poursuite de la diminution du nombre de sites traduit l’accompagnement au plan immobilier des opérations de restructuration de services ainsi que l’engagement du programme pour rationaliser ses implantations immobilières et se conformer ainsi à la politique immobilière de l’État ;
+- les surfaces SUN occupées par les services sont en baisse de 1,23 % entre juillet 2015 et août 2016 ;
 
-— le présent tableau des indicateurs prend en compte la définition donnée par France Domaine des différentes natures de dépenses (entretien lourd et entretien courant) dans le cadre de l’établissement du document de politique transversale (DPT) sur la politique immobilière de l’État.
+- le présent tableau des indicateurs prend en compte la définition donnée par France Domaine des différentes natures de dépenses (entretien lourd et entretien courant) dans le cadre de l’établissement du document de politique transversale (DPT) sur la politique immobilière de l’État.
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 173 -->
@@ -6695,7 +6711,9 @@ Les crédits consacrés à l’immobilier au titre de l’action n°01 s’élè
 
 Ils permettront :
 
-— la poursuite des efforts entrepris pour la mise aux normes des cellules de retenue douanière et des locaux destinés à accueillir les avocats et les médecins (0,5 M€ en AE et CP) ; — l’engagement d’une opération immobilière visant au relogement de la brigade de surveillance de Menton (1,05 M€ en AE et 0,5 M€ en CP) ; — la constitution d’un pôle opérationnel à Marseille qui regroupera plusieurs services de la surveillance avec une mutualisation des équipements spécifiques, notamment des locaux destinés à la retenue douanière (1,2 M€ en AE et 0,6 M€ en CP).
+- la poursuite des efforts entrepris pour la mise aux normes des cellules de retenue douanière et des locaux destinés à accueillir les avocats et les médecins (0,5 M€ en AE et CP) ;
+- l’engagement d’une opération immobilière visant au relogement de la brigade de surveillance de Menton (1,05 M€ en AE et 0,5 M€ en CP) ;
+- la constitution d’un pôle opérationnel à Marseille qui regroupera plusieurs services de la surveillance avec une mutualisation des équipements spécifiques, notamment des locaux destinés à la retenue douanière (1,2 M€ en AE et 0,6 M€ en CP).
 
 ### C) Les investissements informatiques
 
@@ -6813,7 +6831,8 @@ Les crédits consacrés à l’immobilier au titre de l’action n° 03 s’él�
 
 Ils permettront :
 
-— la poursuite de l’opération visant à agrandir les locaux de la brigade centrale de maintenance aéronautique de Mérignac (0,6 M€ en CP) ; — la mise en œuvre de travaux immobiliers sur certains postes frontières (0,5 M€ en AE et 0,3 M€ en CP). Ces travaux accompagnent au plan immobilier la participation de la douane au dispositif de renforcement des mesures de sécurité aux frontières.
+- la poursuite de l’opération visant à agrandir les locaux de la brigade centrale de maintenance aéronautique de Mérignac (0,6 M€ en CP) ;
+- la mise en œuvre de travaux immobiliers sur certains postes frontières (0,5 M€ en AE et 0,3 M€ en CP). Ces travaux accompagnent au plan immobilier la participation de la douane au dispositif de renforcement des mesures de sécurité aux frontières.
 
 ACTION N° 04 16,9 %
 
@@ -7153,21 +7172,15 @@ Parallèlement à sa mission de garante de la cohérence statutaire et des polit
 
 Pour assurer l’ensemble de ses missions à l’égard des agents publics, l’activité de la DGAFP dans son rôle d’animation et de pilotage s’articule autour de 3 missions principales :
 
-### — Un rôle d’animation du dialogue social pour les trois versants de la fonction publique : la DGAFP
+- Un rôle d’animation du dialogue social pour les trois versants de la fonction publique : la DGAFP contribue à définir l’agenda social avec les organisations syndicales représentatives de 5 millions d’agents publics. A ce titre, la mise en œuvre du protocole sur les parcours professionnels, carrières et rémunérations (PPCR) a pris une large part de l’activité 2015/2016 et se prolongera encore en 2017. D’autres concertations, déjà entamées, vont se poursuivre en 2017, comme la concertation en matière de santé et sécurité au travail, ou la rénovation des leviers de formation pour accompagner les mobilités fonctionnelles et les reconversions.
 
-contribue à définir l’agenda social avec les organisations syndicales représentatives de 5 millions d’agents publics. A ce titre, la mise en œuvre du protocole sur les parcours professionnels, carrières et rémunérations (PPCR) a pris une large part de l’activité 2015/2016 et se prolongera encore en 2017. D’autres concertations, déjà entamées, vont se poursuivre en 2017, comme la concertation en matière de santé et sécurité au travail, ou la rénovation des leviers de formation pour accompagner les mobilités fonctionnelles et les reconversions.
+- Une coordination interministérielle des politiques de RH : la DGAFP anime le réseau des directeurs de ressources humaines des ministères afin d’organiser l’échange d’expériences et d’informations pour une meilleure mutualisation des innovations et des bonnes pratiques (COPIL des DRH, Conférence de modernisation RH, Comité des DRH publics-privés, etc.). Elle pilote et coordonne les actions des plates-formes régionales d’appui interministériel à la gestion des ressources humaines (PFRH) pour prolonger son action interministérielle au niveau régional. Elle favorise le développement des mobilités notamment par la Bourse Interministérielle de l’Emploi Public (BIEP), qui met en relation les offres et demandes d’emplois dans la sphère de la fonction publique. Elle diffuse également ses outils aux autres fonctions publiques. À titre d’exemples, un portail internet est dédié à la fonction publique www. fonction-publique. gouv. fr (9 millions de visites/an), un panel de publications illustre les travaux de la DGAFP en matière d’outils de GRH, d’études sur la fonction publique (six collections, dont le Rapport annuel sur l’état de la fonction publique).
 
-### — Une coordination interministérielle des politiques de RH : la DGAFP anime le réseau des directeurs de
-
-ressources humaines des ministères afin d’organiser l’échange d’expériences et d’informations pour une meilleure mutualisation des innovations et des bonnes pratiques (COPIL des DRH, Conférence de modernisation RH, Comité des DRH publics-privés, etc.). Elle pilote et coordonne les actions des plates-formes régionales d’appui interministériel à la gestion des ressources humaines (PFRH) pour prolonger son action interministérielle au niveau régional. Elle favorise le développement des mobilités notamment par la Bourse Interministérielle de l’Emploi Public (BIEP), qui met en relation les offres et demandes d’emplois dans la sphère de la fonction publique. Elle diffuse également ses outils aux autres fonctions publiques. À titre d’exemples, un portail internet est dédié à la fonction publique www. fonction-publique. gouv. fr (9 millions de visites/an), un panel de publications illustre les travaux de la DGAFP en matière d’outils de GRH, d’études sur la fonction publique (six collections, dont le Rapport annuel sur l’état de la fonction publique).
-
-### — Une expertise pour toute la fonction publique : la DGAFP fournit une expertise en matière statutaire et
-
-indemnitaire. Elle assure l’évolution du statut des fonctionnaires et en garantit l’équité et la cohérence à l’échelle interministérielle. Elle pilote également l’action sociale interministérielle.
+- Une expertise pour toute la fonction publique : la DGAFP fournit une expertise en matière statutaire et indemnitaire. Elle assure l’évolution du statut des fonctionnaires et en garantit l’équité et la cohérence à l’échelle interministérielle. Elle pilote également l’action sociale interministérielle.
 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière de fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission. Les moyens financiers alloués portent en effet uniquement, dans leur dimension interministérielle, sur les trois actions suivantes :
 
-### — formation des fonctionnaires — action sociale — apprentissage
+- formation des fonctionnaires — action sociale — apprentissage
 
 S’agissant de la formation des fonctionnaires, les crédits portés par le programme correspondent essentiellement aux subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État – l’École nationale d’administration (ENA) ainsi que celle des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment par l’échelon interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ».
 
@@ -7176,15 +7189,9 @@ S’agissant de la formation des fonctionnaires, les crédits portés par le pro
 
 S’agissant des crédits couvrant les dépenses de l’action sociale interministérielle, ils représentent une part importante des dépenses portées par le programme et s’articulent autour de dispositifs permettant de financer :
 
-### — des prestations individuelles, issues en partie des négociations salariales avec les organisations syndicales
+- des prestations individuelles, issues en partie des négociations salariales avec les organisations syndicales représentatives de la fonction publique à l’échelon national (chèques vacances, chèque emploi service universel – CESU garde d’enfants). Elles visent une conciliation facilitée entre la vie professionnelle et la vie personnelle ou un soutien financier à la mobilité via l’aide à l’installation des personnels de l’État (AIP) ; — des prestations collectives (réservation de places en crèches, réservation de logement, opérations d’investissement destinées à la mise aux normes des restaurants interministériels administratifs). En effet, l’amélioration des politiques sociales et des conditions de travail demeure un objectif majeur du ministère chargé de la fonction publique. Ces politiques sont axées en priorité sur les préoccupations principales des agents et portent sur le logement, la famille et la restauration. Ces crédits d’intervention répondent ainsi à une triple finalité :
 
-représentatives de la fonction publique à l’échelon national (chèques vacances, chèque emploi service universel – CESU garde d’enfants). Elles visent une conciliation facilitée entre la vie professionnelle et la vie personnelle ou un soutien financier à la mobilité via l’aide à l’installation des personnels de l’État (AIP) ; — des prestations collectives (réservation de places en crèches, réservation de logement, opérations
-
-d’investissement destinées à la mise aux normes des restaurants interministériels administratifs). En effet, l’amélioration des politiques sociales et des conditions de travail demeure un objectif majeur du ministère chargé de la fonction publique. Ces politiques sont axées en priorité sur les préoccupations principales des agents et portent sur le logement, la famille et la restauration. Ces crédits d’intervention répondent ainsi à une triple finalité :
-
-### — garantir à tous les agents de l’État un socle minimal de prestations, quelle que soit la politique menée, par ailleurs, par le ministère dont ils relèvent ; — permettre des économies d’échelle dans la gestion des prestations (chèques-vacances, CESU…) désormais déléguée à des opérateurs retenus dans le cadre d’appels d’offre au niveau national ; — traduire concrètement au niveau interministériel le principe de participation des fonctionnaires à la définition et à
-
-la gestion de l’action sociale dont ils bénéficient, via le comité interministériel d’action sociale (CIAS) et les sections régionales interministérielles d’action sociale (SRIAS).
+- garantir à tous les agents de l’État un socle minimal de prestations, quelle que soit la politique menée, par ailleurs, par le ministère dont ils relèvent ; — permettre des économies d’échelle dans la gestion des prestations (chèques-vacances, CESU…) désormais déléguée à des opérateurs retenus dans le cadre d’appels d’offre au niveau national ; — traduire concrètement au niveau interministériel le principe de participation des fonctionnaires à la définition et à la gestion de l’action sociale dont ils bénéficient, via le comité interministériel d’action sociale (CIAS) et les sections régionales interministérielles d’action sociale (SRIAS).
 
 La DGAFP porte également les crédits dédiés à l’apprentissage dans le cadre d’une action créée en 2016 au sein du programme. Cette dotation interministérielle a vocation à aider les ministères et leurs établissements à recruter des apprentis pour atteindre l’objectif ambitieux, fixé par le Président de la République, de 10 000 apprentis au sein de la fonction publique d’État sur deux ans (4 420 à la rentrée 2015 puis 5 580 en 2016). Ce soutien financier couvre 50 % des coûts de rémunération et de formation des apprentis recrutés à la rentrée 2015 et à la rentrée 2016. Les apprentis, de tous niveaux et dans de nombreuses filières professionnelles, pourront ainsi suivre une formation reconnue par un diplôme et acquérir des compétences professionnelles dans les métiers de la fonction publique. Afin d’atteindre cet objectif, la BIEP a été rénovée pour accroître la transparence des offres d’apprentissage. Par ailleurs, le partenariat entre préfets de région, recteurs et présidents de régions a été mobilisé. Enfin, l’accès des apprentis à la fonction publique sera facilité par des mesures sur les 3e concours et le recours au CDI pour ceux disposant de compétences rares ne correspondant pas aux missions des corps de fonctionnaires.
 
@@ -7209,30 +7216,26 @@ Dans son discours du 2 novembre 2015, le Premier Ministre a annoncé la mise en 
 
 ### 3) La simplification de l’architecture statutaire et du paysage indemnitaire
 
-— Le RIFSEEP, nouveau régime indemnitaire tient compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel des agents. Dans un souci de simplification du paysage indemnitaire, le RIFSEEP va devenir, d’ici fin 2016, le nouvel outil indemnitaire de référence en remplaçant la plupart des trop nombreuses primes et indemnités existantes dans la fonction publique de l’État (1 850). Au 1er juillet 2016, près de 200 000 agents relevant de plus de 90 corps et emplois, bénéficient du RIFSEEP. Pour plus de 180 corps et emplois, l’adhésion au 1er janvier 2017 est déjà actée.
+- Le RIFSEEP, nouveau régime indemnitaire tient compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel des agents. Dans un souci de simplification du paysage indemnitaire, le RIFSEEP va devenir, d’ici fin 2016, le nouvel outil indemnitaire de référence en remplaçant la plupart des trop nombreuses primes et indemnités existantes dans la fonction publique de l’État (1 850). Au 1er juillet 2016, près de 200 000 agents relevant de plus de 90 corps et emplois, bénéficient du RIFSEEP. Pour plus de 180 corps et emplois, l’adhésion au 1er janvier 2017 est déjà actée.
 
-— Afin de garantir une meilleure adéquation entre les besoins des services et les compétences des agents et favoriser la mobilité au sein des différentes filières métiers, le déploiement des CIGEM sur la filière administrative ainsi qu’un nouveau programme de fusions de corps respectant les identités métiers seront définis en concertation avec les organisations syndicales conformément aux dispositions prévues dans le protocole PPCR.
+- Afin de garantir une meilleure adéquation entre les besoins des services et les compétences des agents et favoriser la mobilité au sein des différentes filières métiers, le déploiement des CIGEM sur la filière administrative ainsi qu’un nouveau programme de fusions de corps respectant les identités métiers seront définis en concertation avec les organisations syndicales conformément aux dispositions prévues dans le protocole PPCR.
 
 ### 4) La promotion d’une fonction publique exemplaire
 
-### — La loi relative à la déontologie et aux droits et obligations des fonctionnaires publiée le 20 avril 2016 a
+- La loi relative à la déontologie et aux droits et obligations des fonctionnaires publiée le 20 avril 2016 a pour objet de renforcer l’exemplarité de la fonction publique en formalisant les règles déontologiques applicables aux 5 millions d’agents publics. Elle consacre pleinement le respect de la laïcité, renouvelle la culture déontologique dans la fonction publique et parachève le dispositif de prévention des conflits d’intérêts. Les décrets d’application seront publiés fin 2016 et début 2017. La commission de déontologie sera le pivot de la diffusion de la culture déontologique dans la fonction publique et la laïcité sera renforcée notamment grâce au réseau des référents-déontologues sur la base des réflexions conduites au sein de la commission placée auprès de la ministre de la fonction publique.
 
-pour objet de renforcer l’exemplarité de la fonction publique en formalisant les règles déontologiques applicables aux 5 millions d’agents publics. Elle consacre pleinement le respect de la laïcité, renouvelle la culture déontologique dans la fonction publique et parachève le dispositif de prévention des conflits d’intérêts. Les décrets d’application seront publiés fin 2016 et début 2017. La commission de déontologie sera le pivot de la diffusion de la culture déontologique dans la fonction publique et la laïcité sera renforcée notamment grâce au réseau des référents-déontologues sur la base des réflexions conduites au sein de la commission placée auprès de la ministre de la fonction publique.
-
-### — La lutte contre les discriminations et la promotion de l’égalité et de la diversité sont au cœur des valeurs
-
-républicaines et des missions de la fonction publique comme l’a rappelé le comité interministériel à l’égalité et à la citoyenneté du 6 mars 2015 présidé par le Premier ministre. Parmi les actions en matière de lutte contre les discriminations dans la fonction publique, figure l’évaluation par les ministères de leurs procédures en matière de gestion RH, afin de rechercher l’obtention du label diversité. La DGAFP appuie les ministères pour candidater au label diversité en mettant à leur disposition un outil d’auto diagnostic de la conformité de leurs pratiques de gestion. Enfin, afin de promouvoir l’égalité professionnelle réelle entre les femmes et les hommes, le calendrier d’application de la cible de 40 % de femmes dans les nominations dans les emplois de cadres dirigeants et de cadres supérieurs a été avancé.
+- La lutte contre les discriminations et la promotion de l’égalité et de la diversité sont au cœur des valeurs républicaines et des missions de la fonction publique comme l’a rappelé le comité interministériel à l’égalité et à la citoyenneté du 6 mars 2015 présidé par le Premier ministre. Parmi les actions en matière de lutte contre les discriminations dans la fonction publique, figure l’évaluation par les ministères de leurs procédures en matière de gestion RH, afin de rechercher l’obtention du label diversité. La DGAFP appuie les ministères pour candidater au label diversité en mettant à leur disposition un outil d’auto diagnostic de la conformité de leurs pratiques de gestion. Enfin, afin de promouvoir l’égalité professionnelle réelle entre les femmes et les hommes, le calendrier d’application de la cible de 40 % de femmes dans les nominations dans les emplois de cadres dirigeants et de cadres supérieurs a été avancé.
 
 ### 5) Le développement de la culture et la rénovation des leviers managériaux, dont les perspectives sont les suivantes :
 
-— Conforter le déploiement des plans managériaux dans les ministères afin de professionnaliser certaines pratiques managériales, en encourageant par exemple la pratique des évaluations à 180° ou 360° comme levier de développement personnel. — Détecter les talents, décloisonner les viviers et professionnaliser les nominations par la généralisation des revues de cadres et des comités d’audition notamment grâce à un nouveau système d’information interministériel qui sera mis en œuvre progressivement pour la gestion des emplois fonctionnels d’encadrement supérieur en commençant par les chefs de service. — Renforcer la formation des cadres de l’État. Ainsi pour conforter leur rôle interministériel, 110 places supplémentaires au concours des IRA seront offertes dès la rentrée 2017. Par ailleurs, des formations à la conduite du dialogue social seront proposées aux chefs de service déconcentrés dans l’année suivant leur prise de poste. En outre, toute personne nommée pour la première fois à un emploi de chef de service ou de sous-directeur devra effectuer une formation obligatoire au management.
+- Conforter le déploiement des plans managériaux dans les ministères afin de professionnaliser certaines pratiques managériales, en encourageant par exemple la pratique des évaluations à 180° ou 360° comme levier de développement personnel. — Détecter les talents, décloisonner les viviers et professionnaliser les nominations par la généralisation des revues de cadres et des comités d’audition notamment grâce à un nouveau système d’information interministériel qui sera mis en œuvre progressivement pour la gestion des emplois fonctionnels d’encadrement supérieur en commençant par les chefs de service. — Renforcer la formation des cadres de l’État. Ainsi pour conforter leur rôle interministériel, 110 places supplémentaires au concours des IRA seront offertes dès la rentrée 2017. Par ailleurs, des formations à la conduite du dialogue social seront proposées aux chefs de service déconcentrés dans l’année suivant leur prise de poste. En outre, toute personne nommée pour la première fois à un emploi de chef de service ou de sous-directeur devra effectuer une formation obligatoire au management.
 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Fonction publique Programme n° 148 193 -->
 
 ### 6) Attirer les talents à l’image de la société française
 
-— Outre le développement de l’apprentissage dans la fonction publique, le nombre de places dans les classes préparatoires intégrées (CPI) augmentera progressivement afin de favoriser l’accès des étudiants d’origine modeste et des demandeurs d’emplois aux corps et cadres d’emploi de la fonction publique. — Par ailleurs, la rénovation des voies d’accès à la fonction publique doit donner un nouvel élan à la professionnalisation des modes de sélection par la poursuite de la rénovation des types d’épreuves pour viser les aptitudes professionnelles plutôt que les savoirs théoriques, en favorisant l’accès des docteurs et en imposant des formations obligatoires pour les membres de jurys.
+- Outre le développement de l’apprentissage dans la fonction publique, le nombre de places dans les classes préparatoires intégrées (CPI) augmentera progressivement afin de favoriser l’accès des étudiants d’origine modeste et des demandeurs d’emplois aux corps et cadres d’emploi de la fonction publique. — Par ailleurs, la rénovation des voies d’accès à la fonction publique doit donner un nouvel élan à la professionnalisation des modes de sélection par la poursuite de la rénovation des types d’épreuves pour viser les aptitudes professionnelles plutôt que les savoirs théoriques, en favorisant l’accès des docteurs et en imposant des formations obligatoires pour les membres de jurys.
 
 ### 7) Accompagner le développement des nouvelles organisations du travail
 
@@ -7265,11 +7268,11 @@ Outre l’accompagnement des ministères dans la mise en œuvre du télétravail
 
 Les évolutions de la maquette portent sur les indicateurs :
 
-— les sous-indicateurs de l’indicateur 1.1 détaillant la part des agents pour chaque filière (administrative, sociale et technique) s’inscrivant dans un dispositif de simplification indemnitaire ont été supprimés pour ne laisser qu’un indicateur global.
+- les sous-indicateurs de l’indicateur 1.1 détaillant la part des agents pour chaque filière (administrative, sociale et technique) s’inscrivant dans un dispositif de simplification indemnitaire ont été supprimés pour ne laisser qu’un indicateur global.
 
-— le titre de l’indicateur 1.2 relatif à la fusion des corps a été modifié en supprimant la mention « ou par un alignement sur des dispositions statutaires communes ». En effet, le nombre de corps concernés n’est pas mesuré par l’indicateur.
+- le titre de l’indicateur 1.2 relatif à la fusion des corps a été modifié en supprimant la mention « ou par un alignement sur des dispositions statutaires communes ». En effet, le nombre de corps concernés n’est pas mesuré par l’indicateur.
 
-— l’indicateur 3.2 relatif au taux de pénétration des prestations du CESU garde d’enfants a été supprimé compte tenu d’une cible atteinte. Un nouvel indicateur a été créé afin de mesurer le coût moyen annuel de réservation d’un berceau en crèche.
+- l’indicateur 3.2 relatif au taux de pénétration des prestations du CESU garde d’enfants a été supprimé compte tenu d’une cible atteinte. Un nouvel indicateur a été créé afin de mesurer le coût moyen annuel de réservation d’un berceau en crèche.
 
 ### OBJECTIF N° 1
 
@@ -7315,9 +7318,9 @@ A ainsi été élaboré un régime indemnitaire tenant compte des fonctions, des
 
 Par ailleurs, l’article 7 du décret du 20 mai 2014 prévoit deux échéances d’adhésion :
 
-— la première au 1er janvier 2016 : sont ici concernés les corps interministériels des attachés d’administration, des assistants et conseillers de service social ainsi que les corps à statut commun des secrétaires administratifs et des adjoints administratifs. Bénéficieront également du nouveau dispositif les corps qui se voyaient verser la prime de fonctions et de résultats (PFR) régie par le décret n° 2008-1533 du 22 décembre 2008 ;
+- la première au 1er janvier 2016 : sont ici concernés les corps interministériels des attachés d’administration, des assistants et conseillers de service social ainsi que les corps à statut commun des secrétaires administratifs et des adjoints administratifs. Bénéficieront également du nouveau dispositif les corps qui se voyaient verser la prime de fonctions et de résultats (PFR) régie par le décret n° 2008-1533 du 22 décembre 2008 ;
 
-— la seconde au 1er janvier 2017 : est ici concerné l’ensemble des corps et emplois relevant de la fonction publique de l’État à l’exception de ceux mentionnés dans un arrêté interministériel.
+- la seconde au 1er janvier 2017 : est ici concerné l’ensemble des corps et emplois relevant de la fonction publique de l’État à l’exception de ceux mentionnés dans un arrêté interministériel.
 
 Au 1er juillet 2016, près de 200 000 agents relevant de plus de 90 corps et emplois bénéficient du RIFSEEP. Le périmètre et le mécanisme d’adhésion des corps n’ayant pas encore basculé sont en cours de stabilisation : pour plus de 180 corps et emplois, l’adhésion au 1er janvier 2017 est déjà actée. Le calendrier des adhésions ultérieures est en cours de stabilisation.
 
@@ -7714,7 +7717,7 @@ CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 Les engagements non couverts par des paiements au 31 décembre 2016 sont évalués à 53,9 M€ et correspondent pour :
 
-— 27 M€ à un marché de prestations sociales à bons de commande (CESU garde d’enfants), — 4,9 M€ à des engagements pluriannuels pour la rénovation des restaurants inter-administratif, — 13,5 M€ à la réservation des berceaux en crèches, — 5,2 M€ à un marché de chèques-vacances, — 0,02 M€ pour des opérations d’aide à l’installation des personnels de l’état, — 2,9 M€ à la réservation des logements, — 0,4 M€ concernant des opérations des sections régionales interministérielles d’action sociale (SRIAS)
+- 27 M€ à un marché de prestations sociales à bons de commande (CESU garde d’enfants), — 4,9 M€ à des engagements pluriannuels pour la rénovation des restaurants inter-administratif, — 13,5 M€ à la réservation des berceaux en crèches, — 5,2 M€ à un marché de chèques-vacances, — 0,02 M€ pour des opérations d’aide à l’installation des personnels de l’état, — 2,9 M€ à la réservation des logements, — 0,4 M€ concernant des opérations des sections régionales interministérielles d’action sociale (SRIAS)
 
 <!-- p. 207 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 207 -->
@@ -7736,24 +7739,16 @@ Formation des fonctionnaires
 
 La DGAFP définit les orientations de la formation des fonctionnaires de l’État et assure la coordination des différentes structures. Pour cela :
 
-— la ministre chargée de la fonction publique assure la tutelle administrative, juridique et financière des écoles
+- la ministre chargée de la fonction publique assure la tutelle administrative, juridique et financière des écoles interministérielles de formation : l’École nationale d’administration (ENA) et les cinq Instituts régionaux d’administration (IRA). Depuis 2009, dans le prolongement des expérimentations conduites antérieurement dans les écoles du ministère de la justice et du ministère de l’intérieur (pour la police nationale), des classes préparatoires intégrées (CPI) ont été mises en place dans un grand nombre d’écoles de service public (dont l’ENA et les IRA) ; ces classes sont aujourd’hui au nombre de 24 et représentent plus de 500 élèves. Elles ont pour objet d’aider des candidats issus de milieux défavorisés à préparer les concours externes de la fonction publique en leur apportant un soutien pédagogique renforcé, un appui financier et la compétence d’un tuteur. La feuille de route « égalité et citoyenneté » présentée par le Premier Ministre, lors du comité interministériel du 6 mars 2015, a défini une nouvelle dynamique pour ces écoles en prévoyant de porter à 1000 le nombre de candidats devant être accueillis dans les CPI à la rentrée 2016. Par ailleurs, le financement des allocations diversité gérées par les préfectures contribue à une plus grande diversité des profils. Elles constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique en apportant une aide aux étudiants et aux demandeurs d’emploi, sous condition de ressources, pour la préparation aux concours de catégorie A ou B. Leur versement est également conditionné à des critères d’assiduité des candidats dans leur préparation aux concours ;
 
-interministérielles de formation : l’École nationale d’administration (ENA) et les cinq Instituts régionaux d’administration (IRA). Depuis 2009, dans le prolongement des expérimentations conduites antérieurement dans les écoles du ministère de la justice et du ministère de l’intérieur (pour la police nationale), des classes préparatoires intégrées (CPI) ont été mises en place dans un grand nombre d’écoles de service public (dont l’ENA et les IRA) ; ces classes sont aujourd’hui au nombre de 24 et représentent plus de 500 élèves. Elles ont pour objet d’aider des candidats issus de milieux défavorisés à préparer les concours externes de la fonction publique en leur apportant un soutien pédagogique renforcé, un appui financier et la compétence d’un tuteur. La feuille de route « égalité et citoyenneté » présentée par le Premier Ministre, lors du comité interministériel du 6 mars 2015, a défini une nouvelle dynamique pour ces écoles en prévoyant de porter à 1000 le nombre de candidats devant être accueillis dans les CPI à la rentrée 2016. Par ailleurs, le financement des allocations diversité gérées par les préfectures contribue à une plus grande diversité des profils. Elles constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique en apportant une aide aux étudiants et aux demandeurs d’emploi, sous condition de ressources, pour la préparation aux concours de catégorie A ou B. Leur versement est également conditionné à des critères d’assiduité des candidats dans leur préparation aux concours ;
+- la DGAFP est tête de réseau des plates-formes régionales de gestion des ressources humaines (PFRH) mises en place en 2009. A ce titre, elle co-anime le réseau des conseillers à la formation interministérielle ; ceux-ci mettent en place au niveau déconcentré un programme annuel de formation continue interministérielle, sur la base des orientations et des priorités interministérielles de formation fixées par la circulaire annuelle de la DGAFP, et dans le cadre d’une politique globale visant à mutualiser les actions de formation de caractère transversal ;
 
-— la DGAFP est tête de réseau des plates-formes régionales de gestion des ressources humaines (PFRH) mises en
-
-place en 2009. A ce titre, elle co-anime le réseau des conseillers à la formation interministérielle ; ceux-ci mettent en place au niveau déconcentré un programme annuel de formation continue interministérielle, sur la base des orientations et des priorités interministérielles de formation fixées par la circulaire annuelle de la DGAFP, et dans le cadre d’une politique globale visant à mutualiser les actions de formation de caractère transversal ;
-
-— au niveau central, la DGAFP assure le suivi et la coordination des actions de formation continue mises en place par
-
-les ministères, qui s’appuient eux-mêmes sur des structures (écoles et instituts dotés ou non de la personnalité juridique, centres et services de formation) largement diversifiées. Ainsi, la formation interministérielle au niveau central s’appuie pour l’essentiel sur les actions menées par l’« École du management et des ressources humaines » (EMRH, anciennement école de la GHR) qui, au-delà de son changement d’appellation en 2015, entend donner une nouvelle ambition à son action interministérielle. Chaque année, un cycle de rencontres professionnelles est systématiquement consacré à un thème relatif à la gestion des RH ou au management. Ce cycle de rencontres professionnelles sera progressivement étendu à d’autres thématiques 2017. En tant que dispositif de mise en réseau des connaissances destiné à améliorer la formation dans le domaine de la GRH, l’EMRH est un outil important de la coordination interministérielle en matière de politique de ressources humaines, selon une logique d’identification des thèmes prioritaires, de labellisation et de mutualisation des actions de formation. La formation interministérielle au niveau central s’appuie également sur le réseau des écoles de service public (RESP) qui développe un certain nombre d’actions de formation sur des sujets transversaux plus particulièrement à destination des cadres issus de ces écoles ;
+- au niveau central, la DGAFP assure le suivi et la coordination des actions de formation continue mises en place par les ministères, qui s’appuient eux-mêmes sur des structures (écoles et instituts dotés ou non de la personnalité juridique, centres et services de formation) largement diversifiées. Ainsi, la formation interministérielle au niveau central s’appuie pour l’essentiel sur les actions menées par l’« École du management et des ressources humaines » (EMRH, anciennement école de la GHR) qui, au-delà de son changement d’appellation en 2015, entend donner une nouvelle ambition à son action interministérielle. Chaque année, un cycle de rencontres professionnelles est systématiquement consacré à un thème relatif à la gestion des RH ou au management. Ce cycle de rencontres professionnelles sera progressivement étendu à d’autres thématiques 2017. En tant que dispositif de mise en réseau des connaissances destiné à améliorer la formation dans le domaine de la GRH, l’EMRH est un outil important de la coordination interministérielle en matière de politique de ressources humaines, selon une logique d’identification des thèmes prioritaires, de labellisation et de mutualisation des actions de formation. La formation interministérielle au niveau central s’appuie également sur le réseau des écoles de service public (RESP) qui développe un certain nombre d’actions de formation sur des sujets transversaux plus particulièrement à destination des cadres issus de ces écoles ;
 
 <!-- p. 208 -->
 <!-- entete-page: 208 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— enfin, la DGAFP contribue au financement des actions de préparation aux concours mises en place à l’intention des
-
-agents de l’État par le réseau universitaire des IPAG-CPAG (instituts et centres de préparation à l’administration générale). Une part de la subvention qui leur est versée assure également depuis 2009 le financement des classes préparatoires intégrées aux IRA (CPI), mises en œuvre avec l’appui des IPAG/CPAG au moyen de conventions.
+- enfin, la DGAFP contribue au financement des actions de préparation aux concours mises en place à l’intention des agents de l’État par le réseau universitaire des IPAG-CPAG (instituts et centres de préparation à l’administration générale). Une part de la subvention qui leur est versée assure également depuis 2009 le financement des classes préparatoires intégrées aux IRA (CPI), mises en œuvre avec l’appui des IPAG/CPAG au moyen de conventions.
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7777,11 +7772,9 @@ agents de l’État par le réseau universitaire des IPAG-CPAG (instituts et cen
 
 La dotation consacrée à la formation interministérielle des fonctionnaires doit permettre de financer :
 
-—  l’organisation des concours d’accès aux cinq IRA (locations de salles, impression des copies, sujets et autres
+- l’organisation des concours d’accès aux cinq IRA (locations de salles, impression des copies, sujets et autres documents, formation des jurys…) : 145 000 € ;
 
-documents, formation des jurys…) : 145 000 € ;
-
-—  les actions de formation interministérielle : · Au niveau central, elles sont pour l’essentiel menées par l’« École du management et des ressources humaines », dispositif organisé autour de grands chantiers ou événements : construction de référentiels de formation, mutualisation des ressources, labellisation des formations, rencontres professionnelles. Les crédits correspondants s’élèvent à 100 000 € ; · A l’échelon déconcentré, elles sont mises en œuvre (avec en particulier l’appui des IRA) dans le cadre du réseau constitué des conseillers à la formation des plateformes régionales d’appui interministériel à la GRH, élément important de la réforme de l’administration territoriale de l’État. Les besoins de crédits en la matière sont fixés à 1 453 136 € en 2017 afin de renforcer les actions liées aux opérations de formation des agents en reconversion fonctionnelle ou géographique, subie ou choisie. En particulier, l’accompagnement des cadres dirigeants, supérieurs et encadrants de tout niveau dans le contexte de réforme s’avère nécessaire. · Le financement d’un soutien matériel et pédagogique lié à la création des places dans les classes préparatoires intégrées (CPI) aux écoles de service public relevant du programme 148 (ENA et IRA) : 100 000 €.
+- les actions de formation interministérielle : · Au niveau central, elles sont pour l’essentiel menées par l’« École du management et des ressources humaines », dispositif organisé autour de grands chantiers ou événements : construction de référentiels de formation, mutualisation des ressources, labellisation des formations, rencontres professionnelles. Les crédits correspondants s’élèvent à 100 000 € ; · A l’échelon déconcentré, elles sont mises en œuvre (avec en particulier l’appui des IRA) dans le cadre du réseau constitué des conseillers à la formation des plateformes régionales d’appui interministériel à la GRH, élément important de la réforme de l’administration territoriale de l’État. Les besoins de crédits en la matière sont fixés à 1 453 136 € en 2017 afin de renforcer les actions liées aux opérations de formation des agents en reconversion fonctionnelle ou géographique, subie ou choisie. En particulier, l’accompagnement des cadres dirigeants, supérieurs et encadrants de tout niveau dans le contexte de réforme s’avère nécessaire. · Le financement d’un soutien matériel et pédagogique lié à la création des places dans les classes préparatoires intégrées (CPI) aux écoles de service public relevant du programme 148 (ENA et IRA) : 100 000 €.
 
 ### Fonds d’innovation RH. Dotation 2017 : 1 000 000 € en AE et en CP
 
@@ -7794,7 +7787,7 @@ La création de ce fonds vise à financer des expérimentations en matière RH s
 
 Ces crédits permettront de financer : — un programme d’études et de recherche combinant approches quantitative et qualitative et d’enquêtes aussi bien auprès des agents que des employeurs conduites par la DGAFP en matière de gestion des ressources humaines (exemple : enquête génération sur les sorties du système scolaire et enquête surveillance médicale des expositions aux risques professionnels (SUMER) à hauteur de 270 000 € ; — des actions de communication, parmi lesquelles :
 
-· La conception, l’impression et la diffusion des rapports et guides méthodologiques élaborés par la DGAFP et entrant dans son offre éditoriale composée de sept collections (dont les deux volumes constitutifs du rapport annuel sur l’état de la fonction publique) et diverses dépenses telles que le fonctionnement du site institutionnel « fonction-publique.gouv.fr », la gestion et la diffusion de la lettre électronique « Trajectoires » ou le panorama de presse électronique à hauteur de 500 000 € ; Un plan d’envergure a notamment été construit en 2016 et se concrétisera pour partie en 2017 avec des actions de communication notamment sur l’apprentissage, les CPI ou la déontologie. · L’organisation de journées d’études et de séminaires dans le domaine de la gestion des ressources humaines et la participation à des colloques et salons : 150 000 €. — des dépenses informatiques (conception, hébergement, maintenance), dans le cadre des marchés SAFIRE (Système d’information pour l’animation et la formation interministérielle régionale), BIEP (Bourse interministérielle de l’emploi public) et de l’outil de veille juridique VIGIE, de la rénovation du répertoire interministériel des métiers de l’État (RIME), et de modules de sensibilisation sur différent thèmes (déontologie, laïcité…) : 150 000 €.
+- La conception, l’impression et la diffusion des rapports et guides méthodologiques élaborés par la DGAFP et entrant dans son offre éditoriale composée de sept collections (dont les deux volumes constitutifs du rapport annuel sur l’état de la fonction publique) et diverses dépenses telles que le fonctionnement du site institutionnel « fonction-publique.gouv.fr », la gestion et la diffusion de la lettre électronique « Trajectoires » ou le panorama de presse électronique à hauteur de 500 000 € ; Un plan d’envergure a notamment été construit en 2016 et se concrétisera pour partie en 2017 avec des actions de communication notamment sur l’apprentissage, les CPI ou la déontologie. · L’organisation de journées d’études et de séminaires dans le domaine de la gestion des ressources humaines et la participation à des colloques et salons : 150 000 €. — des dépenses informatiques (conception, hébergement, maintenance), dans le cadre des marchés SAFIRE (Système d’information pour l’animation et la formation interministérielle régionale), BIEP (Bourse interministérielle de l’emploi public) et de l’outil de veille juridique VIGIE, de la rénovation du répertoire interministériel des métiers de l’État (RIME), et de modules de sensibilisation sur différent thèmes (déontologie, laïcité…) : 150 000 €.
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -7859,7 +7852,7 @@ Depuis une modification intervenue en 2012, le décret n°2006-21 du 6 janvier 2
 
 ### DÉPENSES DE FONCTIONNEMENT
 
-### — Prestations d’action sociale individuelles. Dotation 2017 : 90 601 960 € en AE et en CP
+- Prestations d’action sociale individuelles. Dotation 2017 : 90 601 960 € en AE et en CP
 
 ### Les aides aux familles
 
@@ -7894,7 +7887,7 @@ En 2013, le gouvernement a fait le choix de diversifier les dispositifs intermin
 
 Les sections régionales interministérielles d’action sociale proposent, dans le respect des orientations arrêtées par le comité interministériel d’action sociale et dans la limite des crédits délégués au niveau régional, les actions à entreprendre. Elles sont fondées, à cet égard, à proposer des actions innovantes ou à mener des expérimentations. La réalisation de ces projets constitue une part importante de la dynamique de mise en œuvre de l’action sociale au niveau déconcentré. La fusion de certaines SRIAS en 2017, dans le cadre de la reforme territoriale, justifie une augmentation des crédits alloués, afin de permettre l’harmonisation des actions locales menées dans le périmètre régional élargi. Une dotation de 4 069 438 € en AE et en CP est prévue au titre de 2017
 
-### — Prestations d’action sociale collectives. Dotation 2017 : 25 430 000 € en AE et 26 158 449 € en CP
+- Prestations d’action sociale collectives. Dotation 2017 : 25 430 000 € en AE et 26 158 449 € en CP
 
 ### Les aides aux familles
 
@@ -7913,7 +7906,7 @@ Les réservations interministérielles de logements sociaux ont vocation à rép
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### — Prestations d’action sociale collectives. Dotation 2017 : 8 194 498 € en AE et 7 466 049 € en CP
+- Prestations d’action sociale collectives. Dotation 2017 : 8 194 498 € en AE et 7 466 049 € en CP
 
 ### Restauration
 
@@ -8187,13 +8180,13 @@ Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et N
 
 Le réseau des instituts régionaux d’administration (IRA) constitue le dispositif interministériel et mutualisé de recrutement et de formation initiale de l’encadrement intermédiaire de la filière administrative de l’État :
 
-— il assure sous le pilotage de la DGAFP, une large part de l’organisation et de la gestion des concours de recrutement des attachés d’administration de l’État et autres corps assimilés et leur formation initiale ;
+- il assure sous le pilotage de la DGAFP, une large part de l’organisation et de la gestion des concours de recrutement des attachés d’administration de l’État et autres corps assimilés et leur formation initiale ;
 
-— il participe à la promotion de l’égalité des chances et à la diversité des recrutements par la mise en place, en lien avec certains instituts et centres de préparation à l’administration générale (IPAG-CPAG), de classes préparatoires intégrées (CPI) permettant à des jeunes de condition modeste ou à des demandeurs d’emplois de préparer les concours d’accès aux IRA ;
+- il participe à la promotion de l’égalité des chances et à la diversité des recrutements par la mise en place, en lien avec certains instituts et centres de préparation à l’administration générale (IPAG-CPAG), de classes préparatoires intégrées (CPI) permettant à des jeunes de condition modeste ou à des demandeurs d’emplois de préparer les concours d’accès aux IRA ;
 
-— il contribue à la formation professionnelle tout au long de la vie et au perfectionnement des fonctionnaires sur la base des priorités définies par la DGAFP et en lien avec les plates-formes d’appui interministériel à la GRH (PFRH). Dans le cadre d’un partenariat reposant sur la complémentarité et le positionnement interministériel des acteurs dont le financement émane de la DGAFP, les PFRH ont, sous l’autorité du préfet de région, la responsabilité de la définition et de la mise en œuvre du plan régional de formation interministérielle (PRIF), dont les IRA, établissements publics placés sous la tutelle du Premier ministre. Dans ce cadre, les instituts participent également de manière active au fonctionnement et au développement de l’École du management et des ressources humaines à travers l’organisation des rencontres professionnelles en région ;
+- il contribue à la formation professionnelle tout au long de la vie et au perfectionnement des fonctionnaires sur la base des priorités définies par la DGAFP et en lien avec les plates-formes d’appui interministériel à la GRH (PFRH). Dans le cadre d’un partenariat reposant sur la complémentarité et le positionnement interministériel des acteurs dont le financement émane de la DGAFP, les PFRH ont, sous l’autorité du préfet de région, la responsabilité de la définition et de la mise en œuvre du plan régional de formation interministérielle (PRIF), dont les IRA, établissements publics placés sous la tutelle du Premier ministre. Dans ce cadre, les instituts participent également de manière active au fonctionnement et au développement de l’École du management et des ressources humaines à travers l’organisation des rencontres professionnelles en région ;
 
-— ils participent, en dernier lieu, sur les thématiques du recrutement et de la formation de l’encadrement intermédiaire à des actions de partenariat et de coopération européenne et internationale dans le domaine de l’administration publique, inscrites prioritairement dans le cadre des accords portés par le ministère en charge de la fonction publique et le ministère des affaires étrangères. Un cycle international structuré, permettant à des auditeurs étrangers ayant la qualité d’agent public de découvrir le système administratif et la culture du service public français, est organisé depuis la rentrée 2012.
+- ils participent, en dernier lieu, sur les thématiques du recrutement et de la formation de l’encadrement intermédiaire à des actions de partenariat et de coopération européenne et internationale dans le domaine de l’administration publique, inscrites prioritairement dans le cadre des accords portés par le ministère en charge de la fonction publique et le ministère des affaires étrangères. Un cycle international structuré, permettant à des auditeurs étrangers ayant la qualité d’agent public de découvrir le système administratif et la culture du service public français, est organisé depuis la rentrée 2012.
 
 <!-- p. 221 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Fonction publique Programme n° 148 221 -->

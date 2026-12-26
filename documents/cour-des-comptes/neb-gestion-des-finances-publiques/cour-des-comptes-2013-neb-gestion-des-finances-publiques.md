@@ -197,32 +197,22 @@ Elle se compose de six programmes qui peuvent être classés en deux grandes cat
 
 -les programmes opérationnels de politique fiscale, comptable et douanière, pilotés par les deux grandes directions à réseaux du ministère et qui portent l’essentiel des crédits de la mission (87 % des CP) :
 
-→ le programme 156 - Gestion fiscale et financière de l’Etat et du
+- le programme 156 - Gestion fiscale et financière de l’Etat et du secteur public local (DGFIP) ;
 
-secteur public local  (DGFIP) ;
-
-→ le programme 302 - Facilitation et sécurisation des
-
-échanges (DGDDI) ;
+- le programme 302 - Facilitation et sécurisation des échanges (DGDDI) ;
 
 -les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (13 % des crédits de l’ensemble de la mission) :
 
-→ le programme 218 - Conduite et pilotage des politiques
-
-économique et financière 4 et le programme 221 - Stratégie des finances publiques et modernisation de l’Etat 5, dont le responsable est le secrétaire général, supportent les crédits de plusieurs directions et services des ministères économiques et financiers, dont certains pilotent des chantiers interministériels (Chorus pour l’AIFE, SI-Paye pour l’ONP) ;
+- le programme 218 - Conduite et pilotage des politiques économique et financière 4 et le programme 221 - Stratégie des finances publiques et modernisation de l’Etat 5, dont le responsable est le secrétaire général, supportent les crédits de plusieurs directions et services des ministères économiques et financiers, dont certains pilotent des chantiers interministériels (Chorus pour l’AIFE, SI-Paye pour l’ONP) ;
 
 [^4]: 4 Le programme 218 supporte les crédits des directions et services suivants : cabinets ministériels, bureau des cabinets, secrétariat général, médiateur des ministères économiques et financiers, haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’Etat (APIE), TRACFIN, service des achats de l’Etat (SAE), inspection générale des finances (IGF), contrôle général économique et financier (CGEFI), direction des affaires juridiques (DAJ), service commun des laboratoires (SCL).
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-→ le programme 309 - Entretien des bâtiments de l’Etat  retrace,
+- le programme 309 - Entretien des bâtiments de l’Etat retrace, sous la responsabilité du service France Domaine de la DGFIP, les crédits d’entretien lourd des bâtiments appartenant à l’Etat et occupés par des services de l’Etat ;
 
-sous la responsabilité du service France Domaine de la DGFIP, les crédits d’entretien lourd des bâtiments appartenant à l’Etat et occupés par des services de l’Etat ;
-
-→ le programme 148 - Fonction publique , placé sous la
-
-responsabilité de la DGAFP, porte les crédits dédiés à la formation interministérielle des fonctionnaires de l’Etat et à l’action sociale interministérielle.
+- le programme 148 - Fonction publique , placé sous la responsabilité de la DGAFP, porte les crédits dédiés à la formation interministérielle des fonctionnaires de l’Etat et à l’action sociale interministérielle.
 
 La principale modification ayant affecté le périmètre de la mission en 2013 est le changement de rattachement de la direction générale de la modernisation de l’Etat (DGME). Rattachée au programme 221 jusqu’au 31 décembre 2012, cette direction6, devenue depuis direction interministérielle pour la modernisation de l’action publique (DIMAP), a été rattachée au programme 129 - Coordination du travail gouvernemental, au sein de la mission Direction de l’action du gouvernement.
 

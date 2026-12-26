@@ -760,9 +760,7 @@ La mise en place, sur l’ensemble du territoire, du guichet fiscal unifié (mes
 
 La volonté de la DGFiP d’offrir à ses partenaires des services plus rapides et de meilleure qualité grâce aux synergies nées de la fusion en matière de fiscalité directe locale s'illustre, depuis le début de la fusion, au travers de l'indicateur « Amélioration des services rendus aux collectivités territoriales » (indicateur 1.2), qui correspond à la moyenne de deux taux :
 
-- le premier renvoie à la production et à la communication des bases simulées de cotisation foncière des entreprises
-
-(CFE) des établissements dominants : l’objectif de transmission au 10 septembre de ces bases aux grandes collectivités s'est encore amélioré en 2012 avec un taux de communication de 99,9 % (contre 99,1 % en 2011 et 97,6 % en 2010) ;
+- le premier renvoie à la production et à la communication des bases simulées de cotisation foncière des entreprises (CFE) des établissements dominants : l’objectif de transmission au 10 septembre de ces bases aux grandes collectivités s'est encore amélioré en 2012 avec un taux de communication de 99,9 % (contre 99,1 % en 2011 et 97,6 % en 2010) ;
 
 - le second renvoie à la communication des bases prévisionnelles et des allocations compensatrices en matière d'impôts directs locaux (états 1259/1253) suffisamment en amont de la date limite de vote des budgets (en 2012, l’objectif de communication a été fixé au 15 mars au lieu du 20 février en raison du report de la date limite de vote des taux d’imposition au 15 avril au lieu du 31 mars). Au titre de l’année 2012, le taux de communication à bonne date s'élève à 99,0 % (contre 92,9 % en 2011 et 85,7 % en 2010). Ces très bons résultats permettent d’afficher pour l’indicateur 1.2 un taux moyen de 99,45 % en 2012 (contre 96 % en 2011), au-delà de l'objectif fixé (90 %), dans un contexte marqué par la consolidation des nouvelles impositions professionnelles issues de la loi supprimant la taxe professionnelle, qui aura nécessité une adaptation conséquente des systèmes d’information de la DGFiP. OBJECTIF n° 2 : Favoriser l’accomplissement volontaire des obligations fiscales (civisme fiscal)
 
@@ -2461,23 +2459,17 @@ EFFECTIFS
 
 Les emplois affectés à l’action n°03 “ Fiscalité des particuliers et fiscalité directe locale ” correspondent :
 
-- à l’ensemble des effectifs des services des impôts des particuliers (SIP) et des services de fiscalité immobilière
-
-(FI) ;
+- à l’ensemble des effectifs des services des impôts des particuliers (SIP) et des services de fiscalité immobilière (FI) ;
 
 - aux personnels exerçant des activités d’accueil fiscal et/ou de recouvrement de l’impôt des particuliers dans les trésoreries de proximité, dans les recettes des finances (RF), dans les pôles de recouvrement spécialisé (PRS) et dans les directions régionales et départementales des finances publiques ;
 
 - aux équipes spécialisées du contrôle de la redevance de l’audiovisuel, affectées au sein des directions déconcentrées ;
 
-- aux personnels chargés du contrôle de la fiscalité des particuliers dans les brigades de contrôle et de recherche
-
-(BCR), dans les brigades départementales de vérification (BDV), de la direction des vérifications nationales et internationales (DVNI), de la direction nationale d’enquêtes fiscales (DNEF) et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
+- aux personnels chargés du contrôle de la fiscalité des particuliers dans les brigades de contrôle et de recherche (BCR), dans les brigades départementales de vérification (BDV), de la direction des vérifications nationales et internationales (DVNI), de la direction nationale d’enquêtes fiscales (DNEF) et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
 
 - aux personnels chargés des missions cadastrales des particuliers dans les Centres des impôts fonciers, les brigades régionales foncières et au service de la documentation nationale du cadastre ;
 
-- aux personnels des centres d’encaissement, des centres prélèvement service, de la direction impôts service
-
-(DIS) des directions des services informatiques (DISI), de la direction des créances spéciales du Trésor (DCST), de la direction des résidents à l’étranger et des services généraux (DRESG), des directions interrégionales de contrôle fiscal (DIRCOFI) et des services centraux contribuant à la mise en œuvre de cette action. Cette action enregistre une augmentation apparente par rapport au PAP 2012. Les données relatives aux effectifs sont en effet issues de l’enquête mentionnée à l’action n° 01. Dans ce cadre, les effectifs des conservations des hypothèques, intégralement comptabilisés jusqu’au PAP 2012 sur l’action n° 02 « fiscalité des PME », ont été redéployés sur l’action n° 03. Il en est de même pour une partie des effectifs des DIRCOFI et de la DNEF exerçant des missions de contrôle des particuliers. A périmètre constant, les effectifs de l’action n°03 en RAP 2011 s’élèvent à 37 615 ETPT, soit une baisse en 2012 d’environ 884 ETPT. Les ETPT de l’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » se décomposent comme suit :
+- aux personnels des centres d’encaissement, des centres prélèvement service, de la direction impôts service (DIS) des directions des services informatiques (DISI), de la direction des créances spéciales du Trésor (DCST), de la direction des résidents à l’étranger et des services généraux (DRESG), des directions interrégionales de contrôle fiscal (DIRCOFI) et des services centraux contribuant à la mise en œuvre de cette action. Cette action enregistre une augmentation apparente par rapport au PAP 2012. Les données relatives aux effectifs sont en effet issues de l’enquête mentionnée à l’action n° 01. Dans ce cadre, les effectifs des conservations des hypothèques, intégralement comptabilisés jusqu’au PAP 2012 sur l’action n° 02 « fiscalité des PME », ont été redéployés sur l’action n° 03. Il en est de même pour une partie des effectifs des DIRCOFI et de la DNEF exerçant des missions de contrôle des particuliers. A périmètre constant, les effectifs de l’action n°03 en RAP 2011 s’élèvent à 37 615 ETPT, soit une baisse en 2012 d’environ 884 ETPT. Les ETPT de l’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » se décomposent comme suit :
 
 <!-- tableau id=p072-t626 pages=72 -->
 |  |  |
@@ -3214,9 +3206,7 @@ d) la catégorie “ divers ” (31,02 M€) : Cette rubrique comprend notamment
 
 - des dépenses relatives au document unique d’évaluation des risques professionnels (DUERP) de centrale (0,09 M€) ;
 
-- de la participation financière allouée à l’association pour l’aide au handicap au sein du ministère des finances
-
-(APAHF) afin d'être en conformité avec les dispositions de la loi de modernisation de la fonction publique du 2 février 2007 (remboursement des moyens en personnel, mobilier et immobilier mis à disposition des associations) (0,09 M€).
+- de la participation financière allouée à l’association pour l’aide au handicap au sein du ministère des finances (APAHF) afin d'être en conformité avec les dispositions de la loi de modernisation de la fonction publique du 2 février 2007 (remboursement des moyens en personnel, mobilier et immobilier mis à disposition des associations) (0,09 M€).
 
 Ce poste comprend également les autres charges externes (10,38 M€) dont principalement les transports de fonds pour 10,19 M€, des frais de représentation et de communication (4,28 M€), les autres rémunérations d’intermédiaires et d’honoraires (2,72 M€), des dépenses de services extérieurs telles que de la sous-traitance et des enquêtes (0,87 M€) et un solde de dépenses diverses (0,8 M€).
 
@@ -7318,9 +7308,7 @@ Ces dépenses recouvrent :
 
 - 0,24 M€ en AE et 0,12 M€ CP pour le fonctionnement du groupement d’intérêt public (GIP) que constitue le centre d’accueil de la presse étrangère (CAPE) ;
 
-- 0,014 M€ en AE et CP pour le fonctionnement du Conseil supérieur de la formation et de la recherche stratégique
-
-(CSFRS) ;
+- 0,014 M€ en AE et CP pour le fonctionnement du Conseil supérieur de la formation et de la recherche stratégique (CSFRS) ;
 
 - 0,046 M€ en AE et CP pour l’Institut de radioprotection et sureté nucléaire.
 
@@ -9365,9 +9353,7 @@ L’exécution retraitée des dépenses d’intervention de l’action n°05 est
 
 La réduction des versements est due aux modifications des règles de calcul intervenues à compter du 1er janvier 2012. La prime forfaitaire de service public, auparavant partie intégrante de la RA, a été supprimée, les taux et le plafond de versement ayant été également revus à la baisse (baisse du taux de 2 à 1,6 % entre 2011 et 2012, abaissement du plafond de chiffre d'affaires tabac de 152 500€ à 130 000€ sur la même période).
 
-- la « remise compensatoire » (décret n° 2011-2080 du 30 décembre 2011), pour un montant de 27,2 M€ en 2012
-
-(30,09 M€ en 2011). Cette remise est versée à tous les débitants dont le chiffre d'affaires tabac baisse d'au moins 10 % par rapport à 2002. Elle est destinée à compenser la perte de « remise nette » liée à la baisse de chiffre d'affaires dans les proportions ci-dessous pour l'année 2012 :
+- la « remise compensatoire » (décret n° 2011-2080 du 30 décembre 2011), pour un montant de 27,2 M€ en 2012 (30,09 M€ en 2011). Cette remise est versée à tous les débitants dont le chiffre d'affaires tabac baisse d'au moins 10 % par rapport à 2002. Elle est destinée à compenser la perte de « remise nette » liée à la baisse de chiffre d'affaires dans les proportions ci-dessous pour l'année 2012 :
 
 1) Pour les départements frontaliers et ceux dont le chiffre d'affaires a diminué d'au moins 5 % par rapport à 2002 - baisse de 10 % à 25 % : la remise compensatoire est égale à 70 % de la remise nette perdue ;
 
@@ -9503,9 +9489,7 @@ L’exécution retraitée des dépenses d’investissement de l’action n°06 e
 
 Les dépenses d’investissement 2011 de l’action n°06 sont les suivantes : 1) Poursuite ou lancement d’opérations immobilières liées à l’amélioration et à la conservation du patrimoine domanial pour un montant de 1,51 M€ en AE et 2,71 M€ en CP. Les principales opérations concernées par ces dépenses sont les suivantes :
 
-- remise à niveaux des réseaux électriques du centre informatique douanier (CID) pour un montant de 0,12 M€
-
-(AE=CP) (0,46 M€ en CP prévus dans le PAP 2012) ;
+- remise à niveaux des réseaux électriques du centre informatique douanier (CID) pour un montant de 0,12 M€ (AE=CP) (0,46 M€ en CP prévus dans le PAP 2012) ;
 
 - réfection du réseau électrique de la direction nationale de la statistique et du commerce extérieur (DNSCE) à
 
@@ -12772,9 +12756,7 @@ L’accomplissement des missions de la direction générale de l’administratio
 
 - l’entrée en vigueur des dispositions issues du protocole d’accord signé avec les organisations syndicales sur l’accès à l’emploi titulaire et à l’amélioration des conditions d’emplois des agents contractuels de la fonction publique ;
 
-- la mise en œuvre de l’axe 2 des accords sur la sécurité et la santé au travail dans la fonction publique
-
-(20 novembre 2009) qui porte sur les actions à mener en matière d’évaluation et de prévention des problèmes de santé ;
+- la mise en œuvre de l’axe 2 des accords sur la sécurité et la santé au travail dans la fonction publique (20 novembre 2009) qui porte sur les actions à mener en matière d’évaluation et de prévention des problèmes de santé ;
 
 - la continuation des travaux de codification de la partie législative du code général de la fonction publique ;
 

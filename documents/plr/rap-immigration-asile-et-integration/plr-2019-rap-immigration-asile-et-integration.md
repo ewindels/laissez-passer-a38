@@ -640,11 +640,11 @@ Cet indicateur comptabilise les retours aidés et les départs volontaires aidé
 
 Le nombre de retours aidés exécutés comptabilise :
 
-· les retours aidés qui concernent les ressortissants de pays tiers à l’encontre desquels une mesure d’éloignement a été prononcée, et qui bénéficient d’aides au retour (financements, dispositif d’aide à la réinsertion…),
+- les retours aidés qui concernent les ressortissants de pays tiers à l’encontre desquels une mesure d’éloignement a été prononcée, et qui bénéficient d’aides au retour (financements, dispositif d’aide à la réinsertion…),
 
-· les renvois aidés qui concernent les ressortissants de l’UE ayant bénéficié d’une aide au retour.
+- les renvois aidés qui concernent les ressortissants de l’UE ayant bénéficié d’une aide au retour.
 
-· les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
+- les départs volontaires aidés qui concernent les ressortissants étrangers n’ayant pas fait l’objet d’une mesure d’éloignement, et qui décident de quitter le territoire national en bénéficiant d’aides au retour.
 
 <!-- p. 25 -->
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Immigration et asile Programme n° 303 25 -->
@@ -1239,11 +1239,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 106 607 523 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1441,7 +1437,7 @@ La LFI a été complétée par un fonds de concours de 9,6 M€. Les crédits d
 
 ### 3.2 – Hébergement des demandeurs d’asile :
 
-### – Centres d’accueil et d’évaluation des situations (CAES) :
+- Centres d’accueil et d’évaluation des situations (CAES) :
 
 ### LFI 2019 : 27,5 M€ en AE et en CP
 
@@ -1451,7 +1447,7 @@ Les CAES permettent de procéder sans délai à une mise à l’abri, à l’ana
 
 L’exécution 2019 s’élève à 30,96 M€ et correspond au financement de 2 986 places à un coût journalier moyen (hors Île-de-France) de 25 € par place (32 € en Île-de-France). Fin 2019, 150 places supplémentaires ont été ouvertes en Île-de-France à Paris, portant la capacité nationale à 3 136 places. Ce centre a été financé grâce à un redéploiement de crédits des ex-CHUM.
 
-### – Centres d’accueil pour demandeurs d’asile (CADA) :
+- Centres d’accueil pour demandeurs d’asile (CADA) :
 
 ### LFI 2019 : 309,16 M€ en AE et en CP
 
@@ -1464,7 +1460,7 @@ Les CADA ont été financés à un coût journalier moyen de 19,5 € par place
 <!-- p. 45 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Immigration et asile Programme n° 303 45 -->
 
-### – Hébergement d’urgence des demandeurs d’asile (HUDA) :
+- Hébergement d’urgence des demandeurs d’asile (HUDA) :
 
 ### LFI 2019 : 514,92 M€ en AE et 369,47 M€ en CP
 
@@ -2764,11 +2760,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 614 674 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

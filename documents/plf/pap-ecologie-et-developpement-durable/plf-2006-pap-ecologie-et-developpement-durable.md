@@ -537,7 +537,7 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 
 -les actions de communication pour la diffusion de bonnes pratiques ou l’information des entreprises et des populations.
 
-###### •Le choix des indicateurs :
+###### Le choix des indicateurs :
 
 La plupart des actions de l’inspection donnent lieu, à un moment ou à un autre, à une action de contrôle.
 
@@ -5757,7 +5757,7 @@ Nombre d’équivalents-études produits par le MEDD en matière d’évaluation
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données : collecte interne D4E.
+- Sources des données : collecte interne D4E.
 
 - Mise en place de critères de qualité validés par un comité de lecture externe, établissement d’un barème permettant de définir des « équivalents-études » en fonction de l’importance des productions (ce barème comprend une part de production intellectuelle et de rédaction, une part de synthèse et une part d’activité éditoriale) puis établissement d’une somme pondérée.
 

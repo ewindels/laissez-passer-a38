@@ -27,8 +27,6 @@ errata: []
 
 ##### Juin 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
@@ -84,8 +82,6 @@ errata: []
   - ANNEXES — p. 83
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
@@ -100,8 +96,6 @@ L’indépendance institutionnelle des juridictions financières et l’indépen
 La contradiction implique que toutes les constatations et appréciations faites lors d’un contrôle ou d’une enquête, de même que toutes les observations et recommandations formulées ensuite, sont systématiquement soumises aux responsables des administrations ou organismes concernés ; elles ne peuvent être rendues définitives qu’après prise en compte des réponses reçues et, s’il y a lieu, après audition des responsables concernés.
 
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
-
-⁂
 
 Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes, sur la base du 2° de l’article 58 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (commissions des finances), de l’article LO 132-3-1 du code des juridictions financières (commissions des affaires sociales) ou de l’article L. 132-6 du code des juridictions financières (présidents des assemblées).
 
@@ -123,13 +117,9 @@ Enfin, les rapporteurs ont conduit des entretiens avec plusieurs acteurs du syst
 
 Le centre d’appui métier de la Cour des comptes a apporté son appui à l’analyse statistique des données.
 
-⁂
-
 Le projet de rapport a été délibéré, le 23 mai 2024 par la première chambre présidée par Mme Camby, et composée de MM. Barbé, Boudy, Giannesini, Mme Lignot-Leloup, et MM. Pelé, Turenne et Huart, conseillers maîtres, ainsi que, en tant que rapporteurs, MM. Aggiouri et Simula, et en tant que contre-rapporteur M. Blondy, conseiller maître.
 
 Il a ensuite été examiné et approuvé le 28 mai 2024 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général du comité, M. Charpy, Mme Camby, Mme Démier, M. Bertucci, Mme Hamayon, M. Meddah, Mme Inès Claire-Mercereau, présidentes et présidents de chambre de la Cour, MM. Michaut, Lejeune et Advielle, Mme Daussin-Charpantier, Mme Gervais et Mme Renet, présidentes et présidents de chambre régionale des comptes ainsi que M. Gautier, procureur général, entendu en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -319,8 +309,6 @@ Aux interrogations persistantes sur l’équité de cet impôt vient s’ajouter
 Dans un premier temps, l’enquête conduite par la Cour analyse les règles applicables aux droits de succession, dont l’assiette est diminuée par de nombreux dispositifs (chapitre I). Elle analyse ensuite la gestion et le contrôle des déclarations de succession (chapitre II).
 
 Enfin, le rapport présente les justifications économiques des droits de succession et examine la substance des propositions de réformes évoquées dans le débat public (chapitre III).
-
-•
 
 [^4]: 4 OCDE, op. cit., 2021. 5 Selon l’expression utilisée par le CAE dans son étude Repenser l’héritage, Les notes du conseil d’analyse économique, n° 69, 2021. 6 Pauline Grégoire-Marchand, La fiscalité des héritages : connaissances et opinions des Français, Document de travail, France Stratégie, n° 2018-02.
 

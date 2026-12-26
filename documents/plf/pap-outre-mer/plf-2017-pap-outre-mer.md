@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -120,21 +124,21 @@ La politique de l’État dans les outre-mer vise à réduire les écarts de niv
 
 Les moyens mobilisés par la mission « Outre-mer » visent à relever les enjeux de développement économique et de création d’emplois dans les territoires ultramarins, notamment par :
 
-– une politique de réduction du coût du travail destinée à améliorer la compétitivité des entreprises ultramarines ; cette politique repose largement sur des exonérations de cotisations patronales de sécurité sociale, qui ont été progressivement concentrées sur les salaires pour lesquels l’impact du dispositif est le plus fort et sur les entreprises intervenant dans des secteurs et / ou des zones géographiques stratégiques pour le développement des outre-mer ;
+- une politique de réduction du coût du travail destinée à améliorer la compétitivité des entreprises ultramarines ; cette politique repose largement sur des exonérations de cotisations patronales de sécurité sociale, qui ont été progressivement concentrées sur les salaires pour lesquels l’impact du dispositif est le plus fort et sur les entreprises intervenant dans des secteurs et / ou des zones géographiques stratégiques pour le développement des outre-mer ;
 
-– le développement de la formation en mobilité par le biais de l’Agence de l’outre-mer pour la mobilité (LADOM) notamment, afin de renforcer la capacité des ultramarins, et des jeunes en particulier, à s’insérer dans la vie professionnelle ; ce renforcement sera porté dans le cadre du projet de loi relatif à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique. L'année 2017 marquera également l'atteinte de l'objectif du plan « SMA 6 000 », le Service militaire adapté (SMA) prévoyant la formation de 6 000 volontaires stagiaires ;
+- le développement de la formation en mobilité par le biais de l’Agence de l’outre-mer pour la mobilité (LADOM) notamment, afin de renforcer la capacité des ultramarins, et des jeunes en particulier, à s’insérer dans la vie professionnelle ; ce renforcement sera porté dans le cadre du projet de loi relatif à l’égalité réelle outre-mer et portant autres dispositions en matière sociale et économique. L'année 2017 marquera également l'atteinte de l'objectif du plan « SMA 6 000 », le Service militaire adapté (SMA) prévoyant la formation de 6 000 volontaires stagiaires ;
 
-– l’amélioration du fonctionnement des marchés locaux par une plus grande concurrence et transparence en termes de prix, principes qui ont été également étendus à Saint-Martin et Saint-Barthélemy.
+- l’amélioration du fonctionnement des marchés locaux par une plus grande concurrence et transparence en termes de prix, principes qui ont été également étendus à Saint-Martin et Saint-Barthélemy.
 
 ### En matière d’amélioration des conditions de vie des habitants et de cohésion sociale des territoires ultramarins, la
 
 mission « Outre-mer » vise à :
 
-– améliorer les conditions de logement par le développement du logement social, notamment neuf, grâce à un allègement des procédures administratives et fiscales ;
+- améliorer les conditions de logement par le développement du logement social, notamment neuf, grâce à un allègement des procédures administratives et fiscales ;
 
-– accompagner les collectivités territoriales dans l’aménagement et le développement de leur territoire en tenant compte de leurs spécificités et de leurs atouts, notamment en matière d’énergies renouvelables, par le biais d’un renforcement des crédits de la mission dévolus aux prêts bonifiés de l’Agence française de développement ;
+- accompagner les collectivités territoriales dans l’aménagement et le développement de leur territoire en tenant compte de leurs spécificités et de leurs atouts, notamment en matière d’énergies renouvelables, par le biais d’un renforcement des crédits de la mission dévolus aux prêts bonifiés de l’Agence française de développement ;
 
-– contribuer à combler le retard des outre-mer en matière d’équipements structurants par la poursuite d’un programme spécifique d’investissements publics.
+- contribuer à combler le retard des outre-mer en matière d’équipements structurants par la poursuite d’un programme spécifique d’investissements publics.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Outre-mer Mission 9 -->
@@ -154,15 +158,15 @@ Plafonds de la mission (en millions d’euros)
 
 En 2017, la politique en faveur de la compétitivité, de la croissance durable et de l’emploi en outre-mer se traduira par la mise en œuvre des réformes suivantes :
 
-– l’intégration, dans les crédits alloués au financement des exonérations de cotisations sociales outre-mer, du régime d’exonération lié à l’emploi de personnels de maison outre-mer. Par ailleurs, dans un souci d’efficience et en cohérence avec les réformes engagées en 2014 et 2016, le dispositif d’exonérations de cotisations propre aux travailleurs indépendants fera également l’objet d’un ajustement  ;
+- l’intégration, dans les crédits alloués au financement des exonérations de cotisations sociales outre-mer, du régime d’exonération lié à l’emploi de personnels de maison outre-mer. Par ailleurs, dans un souci d’efficience et en cohérence avec les réformes engagées en 2014 et 2016, le dispositif d’exonérations de cotisations propre aux travailleurs indépendants fera également l’objet d’un ajustement ;
 
-– le renforcement des dispositifs de formation professionnelle et de continuité territoriale gérés par l'Agence de l'outre-mer pour la mobilité (LADOM). Le projet de loi de programmation relatif à l’égalité réelle outre-mer prévoit, à cet égard, la création d’un passeport pour la mobilité des stages professionne ls (PMSP) et la mise en œuvre, d’un programme spécifique « Cadres Avenir » à Mayotte, inspiré de celui existant en Nouvelle-Calédonie et destiné à favoriser l’accès des mahorais à des formations puis, sur leur territoire d’origine, à des emplois de haut niveau dans l’administration publique et dans le secteur privé ;
+- le renforcement des dispositifs de formation professionnelle et de continuité territoriale gérés par l'Agence de l'outre-mer pour la mobilité (LADOM). Le projet de loi de programmation relatif à l’égalité réelle outre-mer prévoit, à cet égard, la création d’un passeport pour la mobilité des stages professionne ls (PMSP) et la mise en œuvre, d’un programme spécifique « Cadres Avenir » à Mayotte, inspiré de celui existant en Nouvelle-Calédonie et destiné à favoriser l’accès des mahorais à des formations puis, sur leur territoire d’origine, à des emplois de haut niveau dans l’administration publique et dans le secteur privé ;
 
-– la création d’un Établissement Public Foncier et d’Aménagement (EPFA) à Mayotte, opérationnel en 2017, et la mise en œuvre d’une Opération d’Intérêt National (OIN) en Guyane. Ces dispositifs ont pour objectif, notamment, de faciliter l’accès des organismes de logements sociaux au foncier, afin de soutenir la production de logements dans ces territoires à fort développement démographique. La production de logements sociaux neufs sera, par ailleurs, facilitée par la suppression de la procédure d’agrément fiscal préalable, effective depuis mi-2016 ;
+- la création d’un Établissement Public Foncier et d’Aménagement (EPFA) à Mayotte, opérationnel en 2017, et la mise en œuvre d’une Opération d’Intérêt National (OIN) en Guyane. Ces dispositifs ont pour objectif, notamment, de faciliter l’accès des organismes de logements sociaux au foncier, afin de soutenir la production de logements dans ces territoires à fort développement démographique. La production de logements sociaux neufs sera, par ailleurs, facilitée par la suppression de la procédure d’agrément fiscal préalable, effective depuis mi-2016 ;
 
-– la mise en place, par le biais de l’Agence française de développement et dans le cadre de la feuille de route gouvernementale pour la transition écologique, d’un prêt à taux zéro au profit de projets favorisant la production et l’usage des énergies renouvelables dans les collectivités d’outre-mer ;
+- la mise en place, par le biais de l’Agence française de développement et dans le cadre de la feuille de route gouvernementale pour la transition écologique, d’un prêt à taux zéro au profit de projets favorisant la production et l’usage des énergies renouvelables dans les collectivités d’outre-mer ;
 
-– le lancement des travaux de la Cité des outre-mer, qui constituera un outil au service du rayonnement des territoires ultramarins et mettra en valeur la diversité des cultures et des populations des outre-mer.
+- le lancement des travaux de la Cité des outre-mer, qui constituera un outil au service du rayonnement des territoires ultramarins et mettra en valeur la diversité des cultures et des populations des outre-mer.
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -2473,7 +2477,7 @@ Aménagement du territoire
 
 Cette action vise à contribuer au développement économique et social des territoires ultramarins en cofinançant les projets d’investissements structurants portés par les collectivités territoriales d’outre-mer, au moyen, principalement, des contrats de projets et des contrats de développement. Cette intervention se concrétise par :
 
-– la politique contractuelle État-collectivités qui concerne :
+- la politique contractuelle État-collectivités qui concerne :
 
 * d’une part, s’agissant des trois départements d’outre-mer (Guadeloupe, La Réunion et Mayotte) et des deux collectivités uniques de Martinique et de Guyane, la nouvelle génération de contrats de plan État-régions pour la période 2015-2020, à l’élaboration desquels le ministère des outre-mer participe en partenariat avec les autres départements ministériels engagés dans la contractualisation ;
 
@@ -2484,9 +2488,9 @@ Cette action vise à contribuer au développement économique et social des terr
 
 Une nouvelle génération de contrats de développement pour la période 2017-2021 est en cours de négociation entre l’État et la Nouvelle-Calédonie, les provinces et les communes ;
 
-– le financement d’actions, hors politique contractuelle, répondant à des problématiques spécifiques des territoires ultramarins (prévention des risques naturels, équipements communaux, contrats de village aux îles Wallis et Futuna..) ;
+- le financement d’actions, hors politique contractuelle, répondant à des problématiques spécifiques des territoires ultramarins (prévention des risques naturels, équipements communaux, contrats de village aux îles Wallis et Futuna..) ;
 
-– le financement d’actions dans le domaine de la protection de l’environnement et de préservation de la biodiversité, du développement économique et touristique.
+- le financement d’actions dans le domaine de la protection de l’environnement et de préservation de la biodiversité, du développement économique et touristique.
 
 À cette action sont également rattachés les crédits relatifs aux travaux d’études et d’évaluation des politiques publiques.
 
@@ -2568,9 +2572,7 @@ Le ministère des outre-mer maintient un effort de programmation important dans 
 
 Ces thématiques sont :
 
-- les infrastructures et services collectifs de base, la lutte contre la vulnérabilité des territoires et des
-
-populations ;
+- les infrastructures et services collectifs de base, la lutte contre la vulnérabilité des territoires et des populations ;
 
 - l’aménagement urbain durable ;
 
@@ -2586,17 +2588,11 @@ L’emploi est une priorité transversale aux six thématiques.
 
 Pour les outre-mer, ces six thématiques prioritaires sont déclinées à travers trois objectifs stratégiques :
 
-- améliorer les conditions de vie des habitants : aménagement urbain, cohésion sociale, infrastructures
+- améliorer les conditions de vie des habitants : aménagement urbain, cohésion sociale, infrastructures et services collectifs de base, préventions des risques ;
 
-et services collectifs de base, préventions des risques ;
+- renforcer la compétitivité des économies ultramarines : cohésion sociale et employabilité, développement économique durable ;
 
-- renforcer la compétitivité des économies ultramarines : cohésion sociale et employabilité,
-
-développement économique durable ;
-
-- aider les territoires à préparer l’avenir : gestion des ressources énergétiques et environnementales
-
-(transitions énergétiques et écologiques), développement de la recherche et de l’innovation, filières d’excellence.
+- aider les territoires à préparer l’avenir : gestion des ressources énergétiques et environnementales (transitions énergétiques et écologiques), développement de la recherche et de l’innovation, filières d’excellence.
 
 43,3 M€ en AE sont prévus au PLF 2017 pour la nouvelle génération des contrats de plan État-Régions, et 54 M€ en CP destinés principalement à assurer le financement des opérations engagées au titre de la génération précédente des CPER.
 
@@ -2623,17 +2619,13 @@ Ce contrat conforte les priorités en matière de développement économique et 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 85 -->
 
-- le contrat de projets de Polynésie française a été signé le 9 mars 2015. Cette nouvelle génération
-
-contractuelle 2015-2020 se compose de deux contrats : 1) l'un relatif au financement des projets relevant des compétences de la Polynésie française, pour un montant de 280,1 M€ financé à parité État/Pays ;
+- le contrat de projets de Polynésie française a été signé le 9 mars 2015. Cette nouvelle génération contractuelle 2015-2020 se compose de deux contrats : 1) l'un relatif au financement des projets relevant des compétences de la Polynésie française, pour un montant de 280,1 M€ financé à parité État/Pays ;
 
 2) l'autre relatif au financement des projets d’investissement communaux (eau potable, déchets, eaux usées), pour un montant de 100 M€ financé à parité État /Pays et par les communes pour une part comprise entre 5 %et 10 % du montant des opérations.
 
 En 2017, sont prévus :22,2 M€ en AE en faveur d’opérations définies dans le contrat de projets 2015-2020 dont les priorités viennent conforter la politique de développement économique du territoire et 21,9 M€ en CP pour assurer en priorité le financement des opérations engagées au titre de l’ancien contrat ;
 
-- une nouvelle génération de contrats de développement est prévue pour la période 2017-2021 entre
-
-l’État et la Nouvelle-Calédonie, les provinces et les communes. Le ministère des outre-mer est le contributeur principal de cette sixième génération de contrats de développement avec une participation de 376,7 M€ dont 372,5 M€ au titre du programme 123 et 4,2 M€ au titre du programme 138 «  Emploi outre-mer ».
+- une nouvelle génération de contrats de développement est prévue pour la période 2017-2021 entre l’État et la Nouvelle-Calédonie, les provinces et les communes. Le ministère des outre-mer est le contributeur principal de cette sixième génération de contrats de développement avec une participation de 376,7 M€ dont 372,5 M€ au titre du programme 123 et 4,2 M€ au titre du programme 138 « Emploi outre-mer ».
 
 Cette nouvelle contractualisation a vocation à :
 

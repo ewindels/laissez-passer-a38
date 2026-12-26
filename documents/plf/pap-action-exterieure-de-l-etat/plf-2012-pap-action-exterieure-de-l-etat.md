@@ -2390,9 +2390,7 @@ Les fonds de concours attendus en 2012 par la DCSD s’élèvent à 400 000 €,
 
 - 200 000 € pour des versements effectués par les gouvernements étrangers à titre de participation aux dépenses d’assistance technique militaire exposées par la France ;
 
-- 200 000 € pour des remboursements effectués par divers organismes à titre de participation aux dépenses
-
-d’assistance technique militaire exposées par la France. La diminution prévue des contributions extérieures de certains donateurs et les difficultés de reversement des redevances logement dues par les coopérants militaires techniques expliquent la baisse des prévisions. ACTION n° 06 : Soutien
+- 200 000 € pour des remboursements effectués par divers organismes à titre de participation aux dépenses d’assistance technique militaire exposées par la France. La diminution prévue des contributions extérieures de certains donateurs et les difficultés de reversement des redevances logement dues par les coopérants militaires techniques expliquent la baisse des prévisions. ACTION n° 06 : Soutien
 
 <!-- tableau id=p073-t432 pages=73 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -3345,9 +3343,7 @@ Ce programme se compose de 5 actions, mises en œuvre par les services et direct
 
 - Action 1 - Animation du réseau : Service des programmes et du réseau (DGM/SPR) et les services de coopération et d’action culturelle des ambassades (SCAC) ;
 
-- Action 2 - Coopération culturelle et promotion du français : Direction de la politique culturelle et du Français
-
-(DGM/CFR) ;
+- Action 2 - Coopération culturelle et promotion du français : Direction de la politique culturelle et du Français (DGM/CFR) ;
 
 - Action 3 - Enjeux globaux : Direction des biens publics mondiaux (DGM/BPM) ;
 
@@ -3491,9 +3487,7 @@ Cette action se concrétise par :
 
 - des actions de veille et de valorisation de la science française, confiées aux services scientifiques des ambassades et aux centres de recherche en sciences humaines et sociales ;
 
-- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales
-
-(Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.).
+- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales (Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.).
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 185 Diplomatie culturelle et d’influence 105 -->
@@ -3510,9 +3504,7 @@ Entièrement consacrée au service public d’enseignement français à l’étr
 
 - La deuxième mission est de tenir un rôle essentiel d’outil de stratégie d’influence en matière culturelle, économique et politique, notamment par l’accueil d’élèves étrangers. Elle contribue ainsi au rayonnement de la langue et de la culture française et à l’attractivité de la France ;
 
-- La troisième mission concerne le renforcement des relations de coopération entre les systèmes éducatifs français
-
-et étrangers, par la promotion et la consolidation du projet pédagogique et éducatif français à l’étranger et une ouverture à la culture du pays d’accueil. L’année 2012 sera pour l'AEFE une année charnière dans la mise en place de son nouveau Plan d'orientation stratégique (2011-2013) et de son premier contrat d'objectifs. Suite à un audit de la RGPP qui a confirmé sa mission et ses moyens, l'Agence mettra en œuvre les grands chantiers qui lui sont assignés par sa tutelle : développer un enseignement d'excellence qui réponde aux attentes des élèves français et étrangers, accélérer la modernisation du réseau, améliorer son pilotage et trouver l'équilibre financier nécessaire à son bon fonctionnement. Ces chantiers entrent dans le cadre établi par le Plan de développement de l’enseignement français à l’étranger présenté lors du conseil des ministres du 15 juin 2011 définissant trois grands objectifs : la confirmation des missions et les moyens du réseau scolaire homologué, l’amélioration du pilotage de la politique scolaire à l’étranger à travers une « cartographie de l’enseignement français à l’étranger » et la création d’un nouveau label « Franc Éducation » afin de développer la présence éducative de la France dans le monde. ACTION n° 06 Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence"
+- La troisième mission concerne le renforcement des relations de coopération entre les systèmes éducatifs français et étrangers, par la promotion et la consolidation du projet pédagogique et éducatif français à l’étranger et une ouverture à la culture du pays d’accueil. L’année 2012 sera pour l'AEFE une année charnière dans la mise en place de son nouveau Plan d'orientation stratégique (2011-2013) et de son premier contrat d'objectifs. Suite à un audit de la RGPP qui a confirmé sa mission et ses moyens, l'Agence mettra en œuvre les grands chantiers qui lui sont assignés par sa tutelle : développer un enseignement d'excellence qui réponde aux attentes des élèves français et étrangers, accélérer la modernisation du réseau, améliorer son pilotage et trouver l'équilibre financier nécessaire à son bon fonctionnement. Ces chantiers entrent dans le cadre établi par le Plan de développement de l’enseignement français à l’étranger présenté lors du conseil des ministres du 15 juin 2011 définissant trois grands objectifs : la confirmation des missions et les moyens du réseau scolaire homologué, l’amélioration du pilotage de la politique scolaire à l’étranger à travers une « cartographie de l’enseignement français à l’étranger » et la création d’un nouveau label « Franc Éducation » afin de développer la présence éducative de la France dans le monde. ACTION n° 06 Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence"
 
 11,1 %
 

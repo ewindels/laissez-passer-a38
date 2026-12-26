@@ -894,15 +894,11 @@ CP consommés en 2022
 
 sur engagements antérieurs à 2022
 
-–
-
 0 =
 
 (P3 = P2 – P4)
 
 CP consommés en 2022 sur engagements 2022
-
-–
 
 (P4)
 
@@ -1491,13 +1487,9 @@ CP consommés en 2022
 
 sur engagements antérieurs à 2022
 
-–
-
 (P3 = P2 – P4)
 
 CP consommés en 2022 sur engagements 2022
-
-–
 
 0 =
 
@@ -2280,13 +2272,9 @@ CP consommés en 2022
 
 sur engagements antérieurs à 2022
 
-–
-
 (P3 = P2 – P4)
 
 CP consommés en 2022 sur engagements 2022
-
-–
 
 0 =
 

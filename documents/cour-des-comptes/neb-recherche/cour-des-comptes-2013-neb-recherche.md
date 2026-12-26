@@ -1210,11 +1210,11 @@ Son article 3 précise des critères restrictifs d‘utilisation des rétablisse
 
 L’article 8 en précise les délais : « Sauf dérogation du ministre chargé du budget, les délais pendant lesquels les services peuvent bénéficier des rétablissements de crédits sont les suivants :
 
-– pour les dépenses de personnel, l’année d’encaissement des fonds et les années suivantes, quelle que soit l’année d’origine des paies remboursées ou des trop-perçus constatés ;
+- pour les dépenses de personnel, l’année d’encaissement des fonds et les années suivantes, quelle que soit l’année d’origine des paies remboursées ou des trop-perçus constatés ;
 
-– pour les dépenses d’investissement, jusqu’à la fin de la gestion suivant celle au cours de laquelle a été constatée la dépense initiale ainsi que, passé ce délai, l’année d’encaissement des fonds, dans la mesure où l’opération d’investissement définie à l’article 8 de la loi organique du 1er août 2001 susvisée n’a pas été clôturée ;
+- pour les dépenses d’investissement, jusqu’à la fin de la gestion suivant celle au cours de laquelle a été constatée la dépense initiale ainsi que, passé ce délai, l’année d’encaissement des fonds, dans la mesure où l’opération d’investissement définie à l’article 8 de la loi organique du 1er août 2001 susvisée n’a pas été clôturée ;
 
-– pour les autres dépenses, jusqu’à la fin de la gestion suivant celle au cours de laquelle a été constatée la dépense initiale. »
+- pour les autres dépenses, jusqu’à la fin de la gestion suivant celle au cours de laquelle a été constatée la dépense initiale. »
 
 Rappels sur les redéploiements de crédits des PIA 3 -
 
@@ -1942,9 +1942,9 @@ Concernant l’action IDEX, action particulièrement structurante, qui bénéfic
 
 Sans attendre les résultats de cette évaluation, le PLF 2014 prévoit, dans le programme 409, une nouvelle enveloppe de 3,1 Md€ pour de nouveaux Idex, sous deux formes :
 
-• des campus à très fort potentiel de recherche dans tous les champs disciplinaires (comme dans le cadre du premier PIA) ;
+- des campus à très fort potentiel de recherche dans tous les champs disciplinaires (comme dans le cadre du premier PIA) ;
 
-• des « campus à spectre disciplinaire plus restreint mais présentant de fortes identités thématiques et qui ont noué avec le monde économique des relations partenariales et coopératives intenses, leur permettant un rayonnement particulier dans le contexte universitaire international. »
+- des « campus à spectre disciplinaire plus restreint mais présentant de fortes identités thématiques et qui ont noué avec le monde économique des relations partenariales et coopératives intenses, leur permettant un rayonnement particulier dans le contexte universitaire international. »
 
 Le calendrier affiché est celui d’un dépôt des dossiers en fin d’année civile 2014 et d’une sélection des projets à l’été 2015, suivie éventuellement d’une deuxième vague. Seule cette seconde vague, lancée à l’automne 2016, serait compatible avec le calendrier d’évaluation des Idex du premier PIA.
 

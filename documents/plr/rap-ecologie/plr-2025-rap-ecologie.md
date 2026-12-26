@@ -2388,11 +2388,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 4 391 342 045 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5665,11 +5661,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 50 725 612 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7544,11 +7536,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 73 886 649 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7995,9 +7983,7 @@ Les dépenses en matière de protection des milieux humides s’inscrivent dans 
 
 - Des conventions avec des organismes publics ou privés (MNHN-Patrinat, Université Rennes 2, Éditions Législatives, Forum des Marais atlantiques, Chambres d’Agriculture France, SCOPELA, etc.) pour doter l’État, les services déconcentrés et les acteurs concernés, d’outils permettant d’améliorer la connaissance des milieux humides, l’application de la réglementation et de soutenir les bonnes pratiques (cartographie, développement de l’outil de suivi de l’état des milieux humides ; guide juridique, extension aux DROM de l’arrêté police de l’eau ; financements de plusieurs actions pour soutenir l’élevage en milieu humide, etc.).
 
-- Le paiement des contributions internationales dont la France est redevable : au titre de la Convention de Ramsar sur les zones humides et de l’Initiative régionale de la Convention de Ramsar pour la Méditerranée MedWet
-
-e. Schémas de carrière, études sur les ressources minérales non énergétiques : 3,84 M€ en AE et 4,10 M€ en CP La gestion des ressources minérales est au croisement des enjeux de compétitivité, d’emploi et de protection de l’environnement. Cette action nécessite un rattrapage substantiel des connaissances sur les flux de matières premières indispensables à l’industrie française y compris une réévaluation des potentialités nationales de productions de matières premières primaires et secondaires. Cette compétence passera à la direction générale de l’énergie et du climat en 2026.
+- Le paiement des contributions internationales dont la France est redevable : au titre de la Convention de Ramsar sur les zones humides et de l’Initiative régionale de la Convention de Ramsar pour la Méditerranée MedWet e. Schémas de carrière, études sur les ressources minérales non énergétiques : 3,84 M€ en AE et 4,10 M€ en CP La gestion des ressources minérales est au croisement des enjeux de compétitivité, d’emploi et de protection de l’environnement. Cette action nécessite un rattrapage substantiel des connaissances sur les flux de matières premières indispensables à l’industrie française y compris une réévaluation des potentialités nationales de productions de matières premières primaires et secondaires. Cette compétence passera à la direction générale de l’énergie et du climat en 2026.
 
 <!-- tableau id=p203-t531 pages=203-204 -->
 \3. Écosystèmes terrestres : 186,10 M€ en AE et 169,47 M€ en CP La répartition des consommations (en M€) est la suivante :
@@ -10947,11 +10933,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 4 079 724 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -11455,15 +11437,15 @@ Cinq axes prioritaires ont été identifiés dans ce nouveau COP :
 
 - Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux.
 
-##### ► Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
+- Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
 
-##### ► Innover et anticiper les nouveaux besoins de services. ► Stimuler la réactivité et l’innovation.
+- Innover et anticiper les nouveaux besoins de services. ► Stimuler la réactivité et l’innovation.
 
-##### ► Affirmer la responsabilité sociétale de l’établissement.
+- Affirmer la responsabilité sociétale de l’établissement.
 
 En 2025, les principales réalisations de l’établissement ont été les suivantes :
 
-##### ► Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux.
+- Contribuer de manière déterminante à la sécurité des personnes et des biens, en particulier en progressant dans l’anticipation des phénomènes météorologiques dangereux.
 
 - En ce qui concerne l’amélioration des capacités de prévision des phénomènes dangereux, le bilan des situations de Vigilance sur 2025 fait apparaître des indicateurs qui respectent tous leur cible : avec un taux de non-détection de 0,7 %, un taux de fausse alarme de 15,8 % et un taux d’anticipation à plus de 6 heures de 70 %. Par ailleurs, le travail de définition de la méthodologie pour définir le zonage infra-départemental de la Vigilance mené sur l’année 2025 devrait se concrétiser courant 2026 avec son déploiement opérationnel chaque fois que cela sera pertinent pour les phénomènes vent, neige-verglas, pluie-inondation. Enfin, une nouvelle convention signée entre Météo-France et la Direction générale de la sécurité civile et de la gestion des crises (DGSCGC) pour une durée de 6 ans permet de définir concrètement les modalités d’appui opérationnel de Météo-France à la mission de service public de protection des personnes et des biens que l’établissement assure pour le compte de l’État et en particulier des services de la Sécurité civile.
 
@@ -11474,11 +11456,11 @@ En 2025, les principales réalisations de l’établissement ont été les suiva
 
 - En 2025, le service d’avertissement des pluies intenses à l’échelle des communes (APIC) a été enrichi d’une prévision de précipitations à 3 heures. Des actions de communication menées en particulier par la ministre chargée de la transition écologique ont accompagné cette amélioration du service, avec pour résultat l’abonnement de 1000 communes supplémentaires en 2025.
 
-##### ► Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
+- Accompagner les partenaires et clients de Météo-France dans leurs démarches d’adaptation au changement climatique.
 
 - En matière de services climatiques, des projections climatiques à fine échelle, équivalentes à celles qui existent dans l’Hexagone ont été réalisées et mises à disposition pour tous les principaux territoires ultramarins qui permettront à tous les décideurs de comprendre, anticiper et agir pour s’adapter aux impacts du changement climatique. Dans l’Hexagone, le service climatique « Climadiag agriculture » a été enrichi d’un volet sur le secteur de la forêt.
 
-##### ► Innover et anticiper les nouveaux besoins de services.
+- Innover et anticiper les nouveaux besoins de services.
 
 - L’établissement poursuit sa politique de données publiques au service de la croissance et de l’innovation. Le portail « meteo.data.gouv.fr » d’accès aux données publiques de l’établissement, ouvert fin 2023 issu de la collaboration avec la direction interministérielle du numérique (DINUM), s’est enrichi progressivement au cours de l’année 2025 avec près de 7 To de données mises en ligne données publiques libres d’accès et gratuitement réutilisables.
 
@@ -11486,7 +11468,7 @@ En 2025, les principales réalisations de l’établissement ont été les suiva
 
 - En matière de moyens d’observation, l’établissement a achevé cette année le déploiement des bouées en Méditerranée avec une sixième bouée ancrée installée au large d’Hyères financée par la région Sud-Provence-Alpes Côte d’Azur.
 
-##### ► Stimuler la réactivité et l’innovation.
+- Stimuler la réactivité et l’innovation.
 
 - L’année 2025 a été marquée par la poursuite d’une activité très intense dans le domaine de l’usage de l’intelligence artificielle concernant l’ensemble des activités de recherche et de services opérationnels dans les domaines de la météorologie et du climat. Météo-France a ainsi développé en 2025 un nouvel outil de prévision immédiate de lame d’eau basée sur l’IA. Par ailleurs, dans le cadre du Sommet mondial pour l’Action sur l’IA, qui s’est tenu les 10 et 11 février à l’initiative du Président de la République, Météo-France a adhéré à la Coalition pour une Intelligence Artificielle (IA) écologiquement durable lancée à cette occasion. Son objectif consiste à accélérer la dynamique mondiale visant à placer l’IA sur une voie plus durable d’un point de vue écologique.
 
@@ -13226,11 +13208,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 736 184 337 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -15774,11 +15752,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 742 066 431 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18020,11 +17994,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 6 993 643 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20080,11 +20050,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 369 626 445 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -21892,7 +21858,10 @@ Méthodologie : L’indicateur traduit la surface en hectares concernée par des
 
 Pour 2025, la cible fixée de 600 hectares a été adaptée par rapport à celle retenue au titre des politiques prioritaires du Gouvernement pour tenir compte du montant des crédits qu’il était possible de consacrer au financement de cette mesure cette année. Au regard des dossiers acceptés déclarés dans Démarche numérique, cet objectif est atteint.
 
-Cet objectif représente : • 0,8 % des friches identifiées (selon le recensement du CEREMA) ; • 10 % minimum de la trajectoire nationale de la réduction de la consommation annuelle d’espace naturels, agricoles et forestiers (ENAF) conformément aux objectifs de réduction de consommation des espaces naturels, agricoles et forestiers fixés dans la loi dite « climat et résilience » du 22 août 2021.
+Cet objectif représente :
+
+- 0,8 % des friches identifiées (selon le recensement du CEREMA) ;
+- 10 % minimum de la trajectoire nationale de la réduction de la consommation annuelle d’espace naturels, agricoles et forestiers (ENAF) conformément aux objectifs de réduction de consommation des espaces naturels, agricoles et forestiers fixés dans la loi dite « climat et résilience » du 22 août 2021.
 
 La diminution de l’enveloppe budgétaire affectée à la mesure (-42 % par rapport à l’année 2024) se traduit par une baisse à due proportion du nombre d’hectare de friches recyclées entre 2024 et 2025. Le nombre de dossiers déposés sur Démarche numérique démontre que le Fonds vert, par la mesure « recyclage foncier », participe à l’accompagnement de projets s’inscrivant dans une trajectoire de réduction de consommation des espaces naturels, agricoles et forestiers. Il démontre aussi que tout le potentiel de friches est loin d’être complètement exploité pour répondre aux enjeux de sobriété foncière, d’amélioration du cadre de vie et de plus grande résilience des territoires face au changement climatique.
 
@@ -22168,11 +22137,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 1 866 443 080 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -23281,11 +23246,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 79 084 119 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

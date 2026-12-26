@@ -1369,9 +1369,9 @@ Cela s’explique par une optimisation du processus d’orientation par l’OFII
 
 Depuis janvier 2025, la définition de l’indicateur de présence indue a évolué et comprend deux taux calculés par l'OFII dans l’objectif de se rapprocher des réalités opérationnelles des centres d’hébergement :
 
-· le taux de présence indue, qui traduit la part des résidents ayant fait l’objet d’une décision de sortie de l’OFII, est de 9,5 % à fin novembre (-3,3 points depuis janvier) dont 6,4 % pour les BPI et 3,1 % pour les déboutés. Ce taux ne comprend pas les personnes ayant dépassé le délai réglementaire mais appartenant à une unité familiale dont au moins un membre est autorisé à demeurer dans l'hébergement.
+- le taux de présence indue, qui traduit la part des résidents ayant fait l’objet d’une décision de sortie de l’OFII, est de 9,5 % à fin novembre (-3,3 points depuis janvier) dont 6,4 % pour les BPI et 3,1 % pour les déboutés. Ce taux ne comprend pas les personnes ayant dépassé le délai réglementaire mais appartenant à une unité familiale dont au moins un membre est autorisé à demeurer dans l'hébergement.
 
-· Le taux de dépassement de la période maximale autorisée par le CESEDA inclut des personnes qui ne peuvent faire l’objet d’une procédure de sortie. Il est de 15,7 % à fin novembre, dont 8,8 % pour les BPI et 6,9 % pour les déboutés (- 3,7 points depuis janvier).
+- Le taux de dépassement de la période maximale autorisée par le CESEDA inclut des personnes qui ne peuvent faire l’objet d’une procédure de sortie. Il est de 15,7 % à fin novembre, dont 8,8 % pour les BPI et 6,9 % pour les déboutés (- 3,7 points depuis janvier).
 
 De nombreux efforts ont été déployés pour réduire la présence indue des déboutés et des bénéficiaires d’une protection internationale, qu’il s’agisse d’un pilotage resserré de chacune des structures, en lien avec l’OFII, de la hausse du taux d’exécution des référés mesures utiles (RMU) et de l’intensification de l’activité du pôle protection de l’OFPRA qui a permis d’accélérer la délivrance des documents d’état civil, facilitant ainsi l’accès des réfugiés au logement, notamment dans le cadre des dispositifs d’intermédiation locative.
 

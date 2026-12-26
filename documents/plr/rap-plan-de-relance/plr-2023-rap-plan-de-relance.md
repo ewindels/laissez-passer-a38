@@ -943,11 +943,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 3 026 260 183 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1724,9 +1720,10 @@ La gestion de ce dispositif est confiée à la Direction générale des entrepri
 
 En 2021, 11,7 M€ en CP ont été consommés, 12,3 M€ en CP en 2022 et 1,48 M€ en CP en 2023. Le rythme de décaissement prévisionnel jusqu’en 2026 est le suivant :
 
-– 2024 : 10 M€ ;
+- 2024 : 10 M€ ;
 
-– 2025 : 10,9 M€ ; – 2026 : 8,6 M€.
+- 2025 : 10,9 M€ ;
+- 2026 : 8,6 M€.
 
 ##### Stratégie hydrogène - projets européens (162,77 M€ en CP)
 
@@ -2550,11 +2547,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 585 802 264 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3643,11 +3636,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 972 743 901 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

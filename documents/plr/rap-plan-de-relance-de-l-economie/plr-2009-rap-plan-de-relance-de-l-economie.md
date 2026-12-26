@@ -2039,9 +2039,7 @@ Les actions financées sur le programme 231 par ces crédits ont pour objet :
 
 - d’accélérer la réalisation des contrats de projets Etat-régions 2007-2013 en ce qui concerne leur volet logement étudiant (17,02 M€ en AE et 11,45 M€ en CP) ;
 
-- et d’accélérer la réalisation de constructions ou réhabilitations de logements étudiants non prévus dans les CPER
-
-(3,07 M€ en AE).
+- et d’accélérer la réalisation de constructions ou réhabilitations de logements étudiants non prévus dans les CPER (3,07 M€ en AE).
 
 La priorité gouvernementale en faveur du parc social public à destination des étudiants dont la gestion est majoritairement assurée par les CROUS est ainsi confortée dans le cadre de la mise en œuvre du plan de relance. En effet, en intégrant les crédits versés directement à l’opérateur CNOUS, c’est une enveloppe globale supplémentaire de 47,02 M€ en AE et 21,71 M€ en CP qui est ainsi dédiée au logement étudiant par le plan de relance.
 
@@ -2802,9 +2800,7 @@ Le plan de relance a permis de financer 250 opérations sur le programme Patrimo
 
 - la restauration des portails saint Romain et saint Jean de la façade occidentale de la cathédrale de Rouen en région Haute-Normandie (2 M€ en AE et 0,5M€ en CP) : restauration du décor historié des portails occidentaux de la cathédrale, qui compte parmi les plus riches et les plus précieux du pays ;
 
-- la restauration du chapitre et de la façade sud du transept sud de la cathédrale de Beauvais en région Picardie
-
-(1 M€ en AE et 0,8M€ en CP) ;
+- la restauration du chapitre et de la façade sud du transept sud de la cathédrale de Beauvais en région Picardie (1 M€ en AE et 0,8M€ en CP) ;
 
 <!-- p. 77 -->
 <!-- entete-page: PLR 2009 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 77 -->
@@ -5085,9 +5081,7 @@ Afin de soutenir la demande dans le secteur des services à la personne, une aid
 
 - des bénéficiaires au 1er mars 2009 de l’allocation personnalisée d’autonomie (APA) ;
 
-- des bénéficiaires au titre des mois de janvier février ou mars 2009 de l’allocation d’éducation de l’enfant handicapé
-
-(AEEH) ;
+- des bénéficiaires au titre des mois de janvier février ou mars 2009 de l’allocation d’éducation de l’enfant handicapé (AEEH) ;
 
 - des bénéficiaires au titre des mois de janvier février ou mars 2009 du complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant mentionné au 4e de l’article L. 531-1 du code de la sécurité sociale (CMG) sous certaines conditions de ressources.
 

@@ -1178,9 +1178,7 @@ Les dotations aux pouvoirs publics (titre 1) ont bénéficié de 1 milliard € 
 
 Les dépenses de personnel (titre 2) sont maîtrisées. Leur part dans le budget général hors remboursements et dégrèvements passe de 43,8 % en 2007 à 43 % en 2008, cette diminution en pourcentage étant toutefois en partie à mettre au compte de l’impact de la décentralisation. Elles s’élèvent à 119,6 milliards € au lieu de 118,4  milliards € en 2007 (+ 1 % à périmètre courant) et se répartissent en :
 
-- rémunérations d’activité : 73,1 milliards € dont 41,3 milliards € au titre des rémunérations principales des
-
-personnels titulaires civils et  7,3 milliards € au titre des militaires ;
+- rémunérations d’activité : 73,1 milliards € dont 41,3 milliards € au titre des rémunérations principales des personnels titulaires civils et 7,3 milliards € au titre des militaires ;
 
 - cotisations et contributions sociales : 45,2 milliards € ;
 
@@ -1322,11 +1320,11 @@ Cette diminution supplémentaire des effectifs est principalement due à l’ant
 
 L’écart entre la consommation des emplois et le plafond autorisé par le Parlement pour 2008 (- 21 861 ETPT) résulte de trois facteurs :
 
-· une surévaluation initiale des plafonds d’emplois : l’année 2007 s’est en effet achevée avec un écart de 25 757 ETPT entre les effectifs réels et les plafonds d’emplois de la LFI 2007, lié en particulier aux conditions d’élaboration des plafonds au moment du passage à la LOLF ; cette surestimation avait fait l’objet en LFI 2008 d’une première correction technique à hauteur de - 10 440 ETPT ;
+- une surévaluation initiale des plafonds d’emplois : l’année 2007 s’est en effet achevée avec un écart de 25 757 ETPT entre les effectifs réels et les plafonds d’emplois de la LFI 2007, lié en particulier aux conditions d’élaboration des plafonds au moment du passage à la LOLF ; cette surestimation avait fait l’objet en LFI 2008 d’une première correction technique à hauteur de - 10 440 ETPT ;
 
-· des mouvements de décentralisation de personnel supérieurs d’environ 1 000 ETPT à ceux prévus en loi de finances initiale ;
+- des mouvements de décentralisation de personnel supérieurs d’environ 1 000 ETPT à ceux prévus en loi de finances initiale ;
 
-· la diminution des effectifs réels des ministères supérieure d’environ 5 300 ETPT à celle prévue en loi de finances.
+- la diminution des effectifs réels des ministères supérieure d’environ 5 300 ETPT à celle prévue en loi de finances.
 
 L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 

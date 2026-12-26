@@ -1567,32 +1567,20 @@ Le montant des crédits exécutés en 2017 est décrit ci-dessous : S’agissant
 
 - FM 34 relative aux travaux de micro zoning : 5.545.540 € ;
 
-- FM 39 relative à la modification du cloisonnement et de
+- FM 39 relative à la modification du cloisonnement et de l’aménagement des locaux : 1.399.224 € ;
 
-l’aménagement des locaux : 1.399.224 € ;
+- FM 21bis relative à l’aménagement des locaux du commandement de sureté et du commandement du dépôt de police : 3.520.423 € - FM 41 relative au gardiennage et la sécurité incendie durant les travaux modificatifs, un marché a été passé avec ARELIA nécessitant l’engagement supplémentaire de 956.791 € ;
 
-- FM 21bis relative à l’aménagement des locaux du
+- FM 38 bis relative aux modifications programmatiques des locaux toques vestiaires: 865 662 € ;
 
-commandement de sureté et du commandement du dépôt de police : 3.520.423 € - FM 41 relative au gardiennage et la sécurité incendie durant
-
-les travaux modificatifs, un marché a été passé avec ARELIA nécessitant l’engagement supplémentaire de 956.791 € ;
-
-- FM 38 bis relative aux modifications programmatiques des
-
-locaux toques vestiaires: 865 662 € ;
-
-- FM 42 relative à la création d’un système d’enregistrement
-
-de badges tiers : 268 007 € ;
+- FM 42 relative à la création d’un système d’enregistrement de badges tiers : 268 007 € ;
 
 [^40]: 40 Pour mémoire, les AE relatives à la part « investissement » ont été engagées en 2012, pour un montant de 889.498.644 €
 
 <!-- p. 67 -->
 <!-- entete-page: MISSION JUSTICE 67 -->
 
-- FM 46 relative à l’installation de connecteurs pour le
-
-passage en fibre optique du tribunal : 12 613 €.
+- FM 46 relative à l’installation de connecteurs pour le passage en fibre optique du tribunal : 12 613 €.
 
 - Enfin 313.603,82 € ont également été engagés pour les dépenses annexes au contrat de partenariat (publication de marchés : 1 896 € ; marchés subséquents des centres d’appel et des serveurs fax : 271.496,30 € ; marché d’installation du réseau téléphonique : 12.731,52 € ; marché relative à la mission de responsable unique de sécurité (RUS) du site 41 : 27.540 €).
 

@@ -2735,9 +2735,7 @@ Casablanca (le plus actif avec 1 137 600 heures de cours et près de 24 000 étu
 
 - le Centre international d’études pédagogiques (CIEP), qui délivre le diplôme d’études en langue française (DELF), le diplôme approfondi de langue française (DALF) et le test de connaissance du français (TCF), y compris pour la demande d’admission préalable (TCF-DAP), le test « relations internationales » (TCF-RI) et le test pour l’immigration au Québec (TCF Québec) ;
 
-- la Chambre de commerce et d’industrie de Paris (CCIP), qui propose le diplôme de français professionnel et le test d’évaluation de français
-
-(TEF). Le nombre des inscrits aux diplômes et tests de français en 2009 progresse de 25 % par rapport à 2008, en augmentation sensible par rapport aux prévisions 2009. Le Mexique, l’Inde, la Colombie, l’Argentine et le Vietnam représentent un tiers de ce total aux examens du DELF et du DALF. Le DELF scolaire, examen qui est intégré aux cursus scolaires locaux, enregistre plus de 1000 candidats par an en Malaisie, en Jordanie et aux Seychelles. Avec 45 148 candidats en 2009, l’Algérie, la Chine et le Maroc enregistrent le plus grand nombre d’inscrits, soit près de 80 % du total.
+- la Chambre de commerce et d’industrie de Paris (CCIP), qui propose le diplôme de français professionnel et le test d’évaluation de français (TEF). Le nombre des inscrits aux diplômes et tests de français en 2009 progresse de 25 % par rapport à 2008, en augmentation sensible par rapport aux prévisions 2009. Le Mexique, l’Inde, la Colombie, l’Argentine et le Vietnam représentent un tiers de ce total aux examens du DELF et du DALF. Le DELF scolaire, examen qui est intégré aux cursus scolaires locaux, enregistre plus de 1000 candidats par an en Malaisie, en Jordanie et aux Seychelles. Avec 45 148 candidats en 2009, l’Algérie, la Chine et le Maroc enregistrent le plus grand nombre d’inscrits, soit près de 80 % du total.
 
 #### INDICATEUR 2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
 
@@ -4446,9 +4444,7 @@ En 2009, dans le cadre de l’appel à projet annuel, 170 dossiers ont été dé
 
 Dans le cadre de l’appel à contrats triennal 2007-2009, 69 dossiers ont été cofinancés en 2009 (après validation du compte rendu technique et financier), et parmi eux :
 
-- la mise en place d’un schéma du tourisme durable entre la Région Auvergne et une Région de Madagascar
-
-(350 000 € de subvention sur la période 2007-2009, dont 120 000 € en 2009) ;
+- la mise en place d’un schéma du tourisme durable entre la Région Auvergne et une Région de Madagascar (350 000 € de subvention sur la période 2007-2009, dont 120 000 € en 2009) ;
 
 - la contribution à un développement urbain maîtrisé – Phnom Penh objectifs 2020 entre la ville de Paris et Phnom
 

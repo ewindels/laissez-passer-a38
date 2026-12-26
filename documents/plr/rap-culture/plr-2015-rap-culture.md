@@ -2073,7 +2073,7 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations corporelles de l’État |  | 462 090 |  | 735 537 |
 <!-- /tableau -->
 
-### • Crédits déconcentrés : 0,46 M€ en AE et 0,74 M€ en CP
+### Crédits déconcentrés : 0,46 M€ en AE et 0,74 M€ en CP
 
 Initialement prévus en fonctionnement, ces crédits ont essentiellement contribué au paiement de marchés dédiés aux secteurs sauvegardés en région Lorraine telle que la révision du secteur sauvegardé de Metz.
 
@@ -2326,7 +2326,7 @@ Transfert aux entreprises : 0,10 M€ en AE=CP
 <!-- p. 70 -->
 <!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### • Crédits déconcentrés : 0,07 M€ en AE=CP
+### Crédits déconcentrés : 0,07 M€ en AE=CP
 
 Transfert aux collectivités territoriales : 13,60 M€ en AE et 16,64 M€ en CP
 
@@ -9146,7 +9146,7 @@ Les crédits prévus sur le programme « Transmission des savoirs et démocratis
 
 En titre2, les crédits s’élevaient à 662 092 498 € en AE=CP dont :
 
-·         462 354 181 € en AE=CP hors contributions du ministère au compte d’affectation spéciale « pensions » ·         199 738 317 € en AE=CP au titre des contributions du ministère au compte d’affectation spéciale « pensions »
+- 462 354 181 € en AE=CP hors contributions du ministère au compte d’affectation spéciale « pensions » · 199 738 317 € en AE=CP au titre des contributions du ministère au compte d’affectation spéciale « pensions »
 
 Hors titre 2, les crédits s’élevaient à 428 810 313 € en AE et 437 856 628 € en CP.
 
@@ -9155,11 +9155,11 @@ Hors titre 2, les crédits s’élevaient à 428 810 313 € en AE et 437 856 62
 
 L’amendement n°2438 adopté par l’Assemblée nationale le 12 décembre 2014 a procédé par ailleurs aux modifications de crédits suivantes :
 
-### · Une majoration de crédits HT2 en AE=CP destinée, à titre non reconductible et conformément aux souhaits exprimés par la commission des finances de l’Assemblée nationale (réserve parlementaire AN) pour :
+- Une majoration de crédits HT2 en AE=CP destinée, à titre non reconductible et conformément aux souhaits exprimés par la commission des finances de l’Assemblée nationale (réserve parlementaire AN) pour :
 
 o   15 000 € sur l’action 01 « Soutien aux établissements d’enseignement supérieur et insertion professionnelle », titre 6, catégorie 64 ; o   6 747 048 € sur l’action 02 « Soutien à la démocratisation et à l’éducation artistique et culturelle », titre 6, catégorie 64 ; o   56 000 € sur l’action 06 « Action culturelle internationale », titre 6, catégorie 64.
 
-### · Une majoration de crédits HT2 en AE=CP destinée, à titre non reconductible et conformément au souhait exprimé par la commission des finances du Sénat (réserve parlementaire Sénat) pour :
+- Une majoration de crédits HT2 en AE=CP destinée, à titre non reconductible et conformément au souhait exprimé par la commission des finances du Sénat (réserve parlementaire Sénat) pour :
 
 o   10 000 € sur l’action 01 « Soutien aux établissements d’enseignement supérieur et insertion professionnelle », titre 6, catégorie 64 ; o   994 500 € sur l’action 02 « Soutien à la démocratisation et à l’éducation artistique et culturelle », titre 6, catégorie 64 ; o   34 300 € sur l’action 06 « Action culturelle internationale », titre 6, catégorie 64 ; o   6 500 € sur l’action 07 « Fonctions de soutien du ministère », titre 6, catégorie 64.
 
@@ -9802,9 +9802,13 @@ Les CP consommés en 2015 sur des engagements antérieurs à 2015 s’élèvent 
 
 Au total, les CP consommés en 2015 sur des engagements antérieurs à 2015 se décomposent comme suit :
 
-·         Concernant les crédits centraux (53,06 M€ soit 84,6 % des crédits totaux), ils auront porté majoritairement sur l’action 7 à hauteur 57,8 % et sur l’action 1 à hauteur de 36,6 %. Sur l’action 7, ces crédits auront permis de solder les loyers budgétaires (notamment l’immeuble des Bons-Enfants pour 12 M€ et Valois pour 4,1 M€) et les charges locatives du site d’administration centrale de la rue Beaubourg (2,2 M€). Sur l’action 1, les CP auront permis de solder ou de diminuer des engagements pris antérieurement au titre de travaux des écoles nationales supérieures d’architecture (ENSA) de Clermont-Ferrand (5,7 M€) et de Strasbourg (0,7 M€), ainsi que de travaux de mise en accessibilité des écoles (1,3 M€) et sur le centre national des arts du cirque (CNAC à hauteur de 1 M€) ;
+- Concernant les crédits centraux (53,06 M€ soit 84,6 % des crédits totaux), ils auront porté majoritairement sur l’action 7 à hauteur 57,8 % et sur l’action 1 à hauteur de 36,6 %. Sur l’action 7, ces crédits auront permis de solder les loyers budgétaires (notamment l’immeuble des Bons-Enfants pour 12 M€ et Valois pour 4,1 M€) et les charges locatives du site d’administration centrale de la rue Beaubourg (2,2 M€). Sur l’action 1, les CP auront permis de solder ou de diminuer des engagements pris antérieurement au titre de travaux des écoles nationales supérieures d’architecture (ENSA) de Clermont-Ferrand (5,7 M€) et de Strasbourg (0,7 M€), ainsi que de travaux de mise en accessibilité des écoles (1,3 M€) et sur le centre national des arts du cirque (CNAC à hauteur de 1 M€) ;
 
-·         Concernant les crédits déconcentrés (9,70 M€ soit 15,4%), les CP consommés en 2015 auront contribué à solder des engagements pris antérieurement au titre du projet ARTEM (2,1 M€), pour les travaux sur le pôle d’enseignement supérieur du spectacle vivant Bretagne/Pays-de-la-Loire (1,1 M€) et sur le Centre de formation professionnelle aux techniques du spectacle à Bagnolet (1 M€). Les restes à payer fin 2015 sur le programme 224 « Transmission des savoirs et démocratisation de la culture » s’élèvent à 73,08 M€ (R6) et se décomposent de la manière suivante : ·         53,4 M€ soit 73,1 % sur les crédits centraux ; ·         19,6 M€ soit 26,9% sur les crédits déconcentrés. Les restes à payer sur les crédits centraux, correspondent principalement : ·         Pour l’action 1 : aux travaux sur l’école de la photographie d’Arles (16,8 M€), sur le CNAC (3,13 M€ correspondant à la participation des collectivités territoriales) et aux travaux liés à la mise en accessibilité des écoles sur la convention cadre de l’OPPIC (2,16 M€). ·         Pour l’action 7 : au loyer privé de l’immeuble de la rue Beaubourg et aux charges locatives correspondantes (2,8 M€) Les restes à payer sur les crédits gérés en DRAC concernent : ·         Sur l’action 7, il s’agit principalement de factures de dépenses immobilières, de logistique et d’informatique (entretien courant, bureautique, de reprographie, etc.). ·         Sur l’action 1, la construction de l’ENSBA Nantes-Métropole (3,5 M€), les travaux sur l’Institut International de la Marionnette (3 M€), les travaux sur le Centre de formation professionnelle aux techniques du spectacle (2,9 M€) ou le projet ARTEM (2,9 M€).
+- Concernant les crédits déconcentrés (9,70 M€ soit 15,4%), les CP consommés en 2015 auront contribué à solder des engagements pris antérieurement au titre du projet ARTEM (2,1 M€), pour les travaux sur le pôle d’enseignement supérieur du spectacle vivant Bretagne/Pays-de-la-Loire (1,1 M€) et sur le Centre de formation professionnelle aux techniques du spectacle à Bagnolet (1 M€). Les restes à payer fin 2015 sur le programme 224 « Transmission des savoirs et démocratisation de la culture » s’élèvent à 73,08 M€ (R6) et se décomposent de la manière suivante :
+- 53,4 M€ soit 73,1 % sur les crédits centraux ;
+- 19,6 M€ soit 26,9% sur les crédits déconcentrés. Les restes à payer sur les crédits centraux, correspondent principalement :
+- Pour l’action 1 : aux travaux sur l’école de la photographie d’Arles (16,8 M€), sur le CNAC (3,13 M€ correspondant à la participation des collectivités territoriales) et aux travaux liés à la mise en accessibilité des écoles sur la convention cadre de l’OPPIC (2,16 M€). · Pour l’action 7 : au loyer privé de l’immeuble de la rue Beaubourg et aux charges locatives correspondantes (2,8 M€) Les restes à payer sur les crédits gérés en DRAC concernent :
+- Sur l’action 7, il s’agit principalement de factures de dépenses immobilières, de logistique et d’informatique (entretien courant, bureautique, de reprographie, etc.). · Sur l’action 1, la construction de l’ENSBA Nantes-Métropole (3,5 M€), les travaux sur l’Institut International de la Marionnette (3 M€), les travaux sur le Centre de formation professionnelle aux techniques du spectacle (2,9 M€) ou le projet ARTEM (2,9 M€).
 
 <!-- p. 250 -->
 <!-- entete-page: 250 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2015 -->

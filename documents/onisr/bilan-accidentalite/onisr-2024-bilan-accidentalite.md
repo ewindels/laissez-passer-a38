@@ -73,7 +73,7 @@ Parmi les victimes, on distingue :
 
 - les personnes tuées : personnes qui décèdent du fait de l’accident, sur le coup ou dans les trente jours qui suivent l’accident ;
 
-###### • les personnes blessées : victimes non tuées.
+- les personnes blessées : victimes non tuées.
 
 A partir des personnes blessées recensées dans les BAAC, l’ONISR et l’Université Gustave Eiffel produisent une estimation du nombre de blessés. Elle vise à compenser le sous-enregistrement des accidents par les forces de l’ordre du fait de la non signalisation systématique des accidents de la route à ces derniers et à décliner la gravité des blessures selon une échelle utilisée internationalement (échelle AIS, cf. page 180). Sont alors distingués :
 
@@ -17005,7 +17005,12 @@ Enfin, les malaises touchent fortement les popula-tions les plus âgées. Prése
 
 ###### Les axes prioritaires de recherche 2023 – 2027 sont :
 
-• Les facteurs d'accidents • Les usagers de la route (les personnes en sur-risque d'être victimes ou d'être responsables d'accidents de la route ; la santé des conducteurs et des autres usagers de la route) • Les victimes (les blessés graves, les usagers vulnérables, l’onde de choc) • L'éducation et la formation tout au long de la vie • Les évolutions du véhicule (le véhicule à délégation de conduite partielle ou totale, les dis-positifs d'aide à la conduite, mobilité douce et véhicules innovants, les 2-3-4 roues motorisés) • Les spécificités territoriales https://www.onisr.securite-routiere.gouv.fr/politique-de-securite-routiere/historique-des-projets-retenus
+- Les facteurs d'accidents
+- Les usagers de la route (les personnes en sur-risque d'être victimes ou d'être responsables d'accidents de la route ; la santé des conducteurs et des autres usagers de la route)
+- Les victimes (les blessés graves, les usagers vulnérables, l’onde de choc)
+- L'éducation et la formation tout au long de la vie
+- Les évolutions du véhicule (le véhicule à délégation de conduite partielle ou totale, les dis-positifs d'aide à la conduite, mobilité douce et véhicules innovants, les 2-3-4 roues motorisés)
+- Les spécificités territoriales https://www.onisr.securite-routiere.gouv.fr/politique-de-securite-routiere/historique-des-projets-retenus
 
 <!-- p. 165 -->
 

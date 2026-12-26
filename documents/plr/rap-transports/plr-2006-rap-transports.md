@@ -3431,7 +3431,7 @@ Les résultats sont relativement fins, l’agent pouvant se répartir sur plusie
 <!-- p. 114 -->
 <!-- entete-page: 114 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-· 11 postes de contrôleurs des transports terrestres · 14 postes pour l’inspection du travail des transports dont 4 postes de directeurs régionaux, 3 postes d’inspecteurs et 7 de contrôleurs du travail · 10 postes d’officiers de ports dont 7 officiers de ports adjoints et 3 d’officier de port. Enfin, la ventilation des effectifs des services déconcentrés opérée au travers de l’application SAM est la suivante :
+- 11 postes de contrôleurs des transports terrestres · 14 postes pour l’inspection du travail des transports dont 4 postes de directeurs régionaux, 3 postes d’inspecteurs et 7 de contrôleurs du travail · 10 postes d’officiers de ports dont 7 officiers de ports adjoints et 3 d’officier de port. Enfin, la ventilation des effectifs des services déconcentrés opérée au travers de l’application SAM est la suivante :
 
 <!-- tableau id=p114-t335 pages=114 -->
 Action ETPT recensés

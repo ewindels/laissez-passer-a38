@@ -494,9 +494,10 @@ La présence d’un greffe performant est donc indispensable, mais sa situation 
 
 Cette situation se cumule avec d’autres difficultés rencontrées par le conseil :
 
-➢ l’absence régulière de certains conseillers prud’hommes aux audiences, notamment pour les sections « agriculture » et « activités diverses », qui nécessite des remplacements au pied levé et met à mal le jugement par les pairs ; ➢ une forte concentration de l’activité sur quelques conseillers, notamment pour la rédaction des jugements. Ainsi, trois conseillers du collège employeur participent à quasiment toutes les décisions et leurs vacations représentent près des deux tiers des vacations du collège employeur. Cette situation s’est traduite notamment par le fait que l’indemnisation du président du CPH d’Avranches faisait partie, en 2021, des dix indemnisations les plus élevées en France et ceci malgré la petite taille du CPH ; ➢ l’absence du juge départiteur pendant plusieurs mois en 2020 ; ➢ des problèmes de discipline avec une affaire de violation du secret d’un délibéré qui a
-
-donné lieu à la transmission de l’affaire à la commission nationale des conseils de discipline. Cette commission a constaté, par décision du 5 juillet 2022, la faute disciplinaire du conseiller prud’homme sans prononcer de sanction disciplinaire du fait de sa démission ; ➢ un équipement en matière informatique insuffisant : le CPH n’est pas doté
+- l’absence régulière de certains conseillers prud’hommes aux audiences, notamment pour les sections « agriculture » et « activités diverses », qui nécessite des remplacements au pied levé et met à mal le jugement par les pairs ;
+- une forte concentration de l’activité sur quelques conseillers, notamment pour la rédaction des jugements. Ainsi, trois conseillers du collège employeur participent à quasiment toutes les décisions et leurs vacations représentent près des deux tiers des vacations du collège employeur. Cette situation s’est traduite notamment par le fait que l’indemnisation du président du CPH d’Avranches faisait partie, en 2021, des dix indemnisations les plus élevées en France et ceci malgré la petite taille du CPH ;
+- l’absence du juge départiteur pendant plusieurs mois en 2020 ;
+- des problèmes de discipline avec une affaire de violation du secret d’un délibéré qui a donné lieu à la transmission de l’affaire à la commission nationale des conseils de discipline. Cette commission a constaté, par décision du 5 juillet 2022, la faute disciplinaire du conseiller prud’homme sans prononcer de sanction disciplinaire du fait de sa démission ; ➢ un équipement en matière informatique insuffisant : le CPH n’est pas doté
 
 <!-- p. 22 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->

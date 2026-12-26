@@ -1158,7 +1158,7 @@ Le dispositif d’hébergement d’urgence et les CHRS font l’objet d’une pr
 <!-- p. 42 -->
 <!-- entete-page: 42 Hébergement, parcours vers le logement et insertion des personnes vulnérables Programme n° 177 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### • L’hébergement d’urgence : 440 M€
+### L’hébergement d’urgence : 440 M€
 
 Ces crédits financent le fonctionnement du parc d’hébergement pour les personnes sans domicile, dans le respect des principes d’inconditionnalité de l’accueil et de continuité de la prise en charge (article L. 345-2-2 du code de l’action sociale et des familles). Ces places accueillent tous les publics sans condition autre que le fait d’être dans une situation de détresse médicale, psychologique ou sociale (publics en situation de rupture récente, grands exclus, travailleurs pauvres…). Les crédits sont répartis entre le financement :
 
@@ -1184,7 +1184,7 @@ Malgré l’effort financier réalisé et la hausse substantielle des capacités
 
 Pour tenir compte de ces tensions, les crédits consacrés aux dispositifs d’hébergement d’urgence s’élèvent à 440 M€ en 2016, soit une hausse de 15 % par rapport à la LFI 2015 (+ 56,7 M€). Ces moyens tiennent compte de la pérennisation des 2 000 places d’hébergement d’urgence ouvertes à l’hiver 2014-2015 et des effets du plan de résorption des nuitées hôtelières avec notamment l’ouverture prévue d’ici fin 2016 de près de 1 700 places supplémentaires en CHU pour des familles.
 
-### • Les centres d’hébergement et de réinsertion sociale (CHRS) : 636 M€
+- Les centres d’hébergement et de réinsertion sociale (CHRS) : 636 M€
 
 Les CHRS constituent des établissements sociaux autorisés au sens de l’article L. 312-1 du code de l’action sociale et des familles. Ils accueillent, hébergent et accompagnent la réinsertion sociale de personnes en grande difficulté. Ils assurent plusieurs missions, même si tous n’assurent pas nécessairement l’ensemble de celles-ci :
 
@@ -1228,19 +1228,19 @@ Les crédits financent le fonctionnement de différentes formes de logement adap
 
 Les crédits dédiés à ces différentes formes de logement sont en hausse sensible de 4 % par rapport à la LFI 2015 (soit +8 M€) et permettront d’assurer le financement des 7 000 places prévues par le plan de résorption des nuitées hôtelières.
 
-### • Les maisons-relais et pensions de famille : 86 M€
+### Les maisons-relais et pensions de famille : 86 M€
 
 Structures de taille réduite comportant une vingtaine de logements, combinant logements privatifs et espaces collectifs, les maisons relais et pensions de famille sont destinées à l’accueil sans limitation de durée de personnes en forte exclusion sociale. Forme de logement autonome, les maisons-relais et les pensions de famille offrent un cadre de vie convivial et chaleureux, grâce à la présence quotidienne d’un hôte. Elles permettent une réadaptation à la vie sociale et visent à faire retrouver durablement tous les aspects de la citoyenneté à des personnes en situation de grande exclusion. Les crédits contribuent à financer le fonctionnement de ces maisons et rémunèrent l’hôte (ou le couple d’hôtes) à hauteur de 16 € par jour et par place (montant plafond correspondant à un coût annuel par place de 5 496 €).
 
 On comptait au 31 décembre 2014 14 038 places contre 12 702 places fin 2013, soit une hausse de 11 % par rapport aux capacités ouvertes en 2013 et de 37 % par rapport à 2011. L’enveloppe 2016 est encore en forte hausse par rapport à la LFI 2015, soit plus de 8 % de crédits supplémentaires (+ 6,8 M€). Cette augmentation prend en compte le plan de résorption des nuitées hôtelières qui prévoit la création de 1 000 places supplémentaires d’ici fin 2016.
 
-### • L’intermédiation locative : 65 M€
+### L’intermédiation locative : 65 M€
 
 Ce dispositif permet d’aider des associations ou des organismes de logement social à prendre à bail des logements du parc privé et à les sous-louer à un tarif social à des ménages défavorisés, notamment des ménages hébergés en capacité d’occuper un logement. La dépense couvre le différentiel entre un loyer social et le prix du marché (en sous-location), ainsi que les charges de fonctionnement des opérateurs (prospection, prise à bail, gestion sociale, équipement des logements) et l’accompagnement social des ménages bénéficiaires, ceux-ci ayant vocation à court terme à occuper un logement autonome.
 
 L’enveloppe 2016 est en hausse de près de 2 % par rapport à la LFI 2015 (+ 1,2 M€) pour tenir compte à la fois de la montée en charge du dispositif et de l’impact du plan de résorption des nuitées hôtelières (6 000 places supplémentaires sont ainsi prévues à fin 2016 dont une part importante en région Île-de-France via le dispositif Solibail).
 
-### • Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 15 M€
+- Les résidences sociales et l’aide à la gestion locative sociale (AGLS) : 15 M€
 
 L’aide à la gestion locative sociale est une aide de l’État aux gestionnaires de résidences sociales, nouvelles ou issues de la transformation des foyers de jeunes travailleurs (FJT) ou des foyers de travailleurs migrants (FTM), pour mettre en place les dépenses adaptées aux besoins des personnes accueillies (accueil, médiation…). Cette aide est conditionnée à la mise en place d’un projet social par la structure apportant des réponses adaptées (retour à l’autonomie, accompagnement dans le parcours résidentiel ou aide à l’accès au logement de droit commun) aux besoins des résidents, lesquels peuvent être très divers (personnes isolées, jeunes en insertion professionnelle, travailleurs migrants…). Les montants d’aide versés sont calculés en fonction d’un barème prenant en compte le nombre de logements de la résidence sociale (12 200 € pour moins de 50 logements, 20 400 € entre 50 et 100 logements et 25 000 € pour plus de 100 logements). Toutes les résidences sociales ne sont cependant pas bénéficiaires de cette aide : l’attribution est fonction des publics accueillis et des actions effectivement mises en œuvre.
 

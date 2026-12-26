@@ -202,7 +202,7 @@ L’innovation est un axe majeur des politiques publiques d’investissement. Po
 
 - Prendre tout notre part à la nouvelle aventure spatiale ;
 
-##### • Investir le champ des fonds marins. Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
+- Investir le champ des fonds marins. Ces dix objectifs s’accompagnent de conditions indispensables à leur réalisation :
 
 <!-- p. 9 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->

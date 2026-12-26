@@ -126,21 +126,22 @@ Le fonds d’intervention régional (FIR) a été créé le 1er mars 2012, en ap
 
 Le législateur a souhaité, au travers de la création du FIR, doter les ARS d’un outil financier moderne afin de contribuer à répondre à trois principaux enjeux. Le premier vise à renforcer la capacité d’intervention et la responsabilisation des ARS. Le deuxième enjeu consiste à appuyer leurs capacités à décloisonner les politiques publiques de santé dans un objectif de parcours et de prise en charge globale. Enfin, le troisième enjeu correspond à la capacité de recréer des marges d’action régionales. Le FIR, ou plutôt, chacun des budgets FIR pilotés au sein de chaque région, permet aujourd’hui aux ARS de :
 
-— Bénéficier d’une plus grande souplesse de gestion par rapport aux outils financiers antérieurs ; — Leur offrir de nouvelles marges de manœuvre dans l’allocation des crédits en faveur d’une stratégie régionale de santé transversale ; — Mener à bien des opérations de transformation du
+- Bénéficier d’une plus grande souplesse de gestion par rapport aux outils financiers antérieurs ;
+- Leur offrir de nouvelles marges de manœuvre dans l’allocation des crédits en faveur d’une stratégie régionale de santé transversale ;
+- Mener à bien des opérations de transformation du système de santé tout en maximisant l’efficience en matière d’allocation des ressources ;
 
-système de santé tout en maximisant l’efficience en matière d’allocation des ressources ;
-
-— Contribuer à passer d’une logique de moyens et de financements fléchés à une logique d’objectifs et de résultats – notamment en renforçant les démarches d’évaluation des dispositifs financés ; — Concilier la mise en œuvre des priorités
-
-nationales avec une capacité d’adaptation en fonction des contextes territoriaux, et la capacité à accompagner financièrement des initiatives et innovations régionales.
+- Contribuer à passer d’une logique de moyens et de financements fléchés à une logique d’objectifs et de résultats – notamment en renforçant les démarches d’évaluation des dispositifs financés ;
+- Concilier la mise en œuvre des priorités nationales avec une capacité d’adaptation en fonction des contextes territoriaux, et la capacité à accompagner financièrement des initiatives et innovations régionales.
 
 #### Les missions du FIR
 
 Depuis 2015 et l’article 56 de la LFSS, les missions du FIR sont articulées autour de cinq axes stratégiques :
 
-— La promotion de la santé et la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie (mission n°1) ; — L’organisation et la promotion de parcours de santé coordonnés ainsi que la qualité et la sécurité de l’offre sanitaire (mission n°2) ; — La permanence des soins et la répartition des professionnels de santé et des structures de santé sur le territoire (mission n°3) ; — L’efficience des structures sanitaires et médico- sociales et l’amélioration des conditions de travail de leurs personnels (mission n°4) ; — Le développement de la démocratie
-
-sanitaire (mission n°5).
+- La promotion de la santé et la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie (mission n°1) ;
+- L’organisation et la promotion de parcours de santé coordonnés ainsi que la qualité et la sécurité de l’offre sanitaire (mission n°2) ;
+- La permanence des soins et la répartition des professionnels de santé et des structures de santé sur le territoire (mission n°3) ;
+- L’efficience des structures sanitaires et médico- sociales et l’amélioration des conditions de travail de leurs personnels (mission n°4) ;
+- Le développement de la démocratie sanitaire (mission n°5).
 
 <!-- p. 9 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
@@ -154,11 +155,12 @@ Le Conseil national de pilotage (CNP) des ARS, instance de pilotage des ARS au n
 
 Les ARS se sont engagées dans une démarche de formalisation de leurs stratégies régionales d’évaluation des dépenses du FIR, qui passent notamment par :
 
-— Des plans annuels de contrôle et d’évaluation menés dans le cadre de la maîtrise des risques financiers, avec une définition préalable d’indicateurs de moyens et de résultats conventionnés avec les porteurs de projets ; — Un contrôle régulier des comptes annuels de structures bénéficiaires des crédits du FIR, avec une attention portée aux plans prévisionnels de trésorerie, permettant le recours à l’émission de titres de recette pour récupérer les trop-perçus en cas de surcompensation ; — Des analyses de projets ciblés au vu de leur volume
+- Des plans annuels de contrôle et d’évaluation menés dans le cadre de la maîtrise des risques financiers, avec une définition préalable d’indicateurs de moyens et de résultats conventionnés avec les porteurs de projets ;
+- Un contrôle régulier des comptes annuels de structures bénéficiaires des crédits du FIR, avec une attention portée aux plans prévisionnels de trésorerie, permettant le recours à l’émission de titres de recette pour récupérer les trop-perçus en cas de surcompensation ;
+- Des analyses de projets ciblés au vu de leur volume financier ou de leur importance stratégique dans le cadre des projets régionaux de santé (PRS), parfois réalisées par un prestataire externe ;
 
-financier ou de leur importance stratégique dans le cadre des projets régionaux de santé (PRS), parfois réalisées par un prestataire externe ;
-
-— La mise en place de comités d’évaluation internes qui étudient, sur la base des rapports intermédiaires ou finaux remis par les porteurs de projets ou le cas échéant par des contrôles sur pièces et sur place, la mise en œuvre des actions conventionnées ainsi que leur efficacité au regard du besoin des populations concernées, en particulier pour les expérimentations ; — La mise en place de comités de programmation collégiaux, qui se fondent sur les travaux de contrôle et d’évaluation précités pour éclairer les arbitrages budgétaires de l’agence, permettant de réajuster au besoin les actions et les moyens, par une reconduction, une reconfiguration ou un abandon du soutien financier des actions analysées. Ces démarches régionales s’appuient par ailleurs sur un ambitieux programme de transformation numérique, porté de manière mutualisée par l’ensemble des ARS et se traduisant par le développement et le déploiement progressif d’un nouvel outil générique, le système de traitement de l’allocation des ressources en santé (STARS), qui permet de sécuriser et d’optimiser le processus d’allocation, de suivi et d’évaluation des dépenses de crédits FIR.
+- La mise en place de comités d’évaluation internes qui étudient, sur la base des rapports intermédiaires ou finaux remis par les porteurs de projets ou le cas échéant par des contrôles sur pièces et sur place, la mise en œuvre des actions conventionnées ainsi que leur efficacité au regard du besoin des populations concernées, en particulier pour les expérimentations ;
+- La mise en place de comités de programmation collégiaux, qui se fondent sur les travaux de contrôle et d’évaluation précités pour éclairer les arbitrages budgétaires de l’agence, permettant de réajuster au besoin les actions et les moyens, par une reconduction, une reconfiguration ou un abandon du soutien financier des actions analysées. Ces démarches régionales s’appuient par ailleurs sur un ambitieux programme de transformation numérique, porté de manière mutualisée par l’ensemble des ARS et se traduisant par le développement et le déploiement progressif d’un nouvel outil générique, le système de traitement de l’allocation des ressources en santé (STARS), qui permet de sécuriser et d’optimiser le processus d’allocation, de suivi et d’évaluation des dépenses de crédits FIR.
 
 #### Le principe de fongibilité, ou « libre répartition des crédits »
 
@@ -174,31 +176,29 @@ Des exceptions aux principes de fongibilité existent, notamment en ce qui conce
 
 En vertu de l’article L. 1435-9 du CSP, les ressources du fonds sont constituées par :
 
-— Une dotation des régimes obligatoires de base d’assurance maladie dont le montant est fixé chaque année par arrêté du ministre chargé de la sécurité sociale ; — Le cas échéant, une dotation de la Caisse nationale de solidarité pour l’autonomie ; — Le cas échéant, toute autre dotation ou
-
-subvention prévue par des dispositions législatives ou réglementaires.
+- Une dotation des régimes obligatoires de base d’assurance maladie dont le montant est fixé chaque année par arrêté du ministre chargé de la sécurité sociale ;
+- Le cas échéant, une dotation de la Caisse nationale de solidarité pour l’autonomie ;
+- Le cas échéant, toute autre dotation ou subvention prévue par des dispositions législatives ou réglementaires.
 
 #### La répartition des ressources FIR entre régions dans le cadre des arrêtés interministériels
 
 LA RÉPARTITION DES RESSOURCES FIR La répartition des ressources FIR dans le cadre des arrêtés interministériels découle principalement :
 
-— Des estimations des besoins de financement des ARS pour la mise en œuvre des missions du FIR et des priorités nationales ; — Pour les ARS concernées, de l’impact du
-
-mécanisme de péréquation inter-ARS.
+- Des estimations des besoins de financement des ARS pour la mise en œuvre des missions du FIR et des priorités nationales ;
+- Pour les ARS concernées, de l’impact du mécanisme de péréquation inter-ARS.
 
 LA PÉRÉQUATION Dès la création du FIR en 2012, les crédits relatifs à la prévention inscrits dans les budgets des ARS faisaient l’objet d’une péréquation entre régions reposant :
 
-— D’une part sur un indice populationnel pondéré par des facteurs de précarité et de mortalité prématurée évitable ; — D’autre part sur un indice qui tenait compte
-
-du poids des dépenses structurelles de prévention pour chaque ARS.
+- D’une part sur un indice populationnel pondéré par des facteurs de précarité et de mortalité prématurée évitable ;
+- D’autre part sur un indice qui tenait compte du poids des dépenses structurelles de prévention pour chaque ARS.
 
 En 2014, des recommandations de l’Inspection générale des affaires sociales (IGAS) ont proposé un élargissement du champ d’application du principe de la péréquation au-delà des budgets prévention dans l’objectif de réduire les inégalités de financement entre région. L’enjeu résidait ainsi dans la capacité à rééquilibrer l’impact des modèles de financement reproduits d’une année à l’autre par une meilleure prise en compte de critères populationnels et de santé publique.
 
 Ainsi, si les crédits « prévention » sont restés dans le champ de l’ancienne péréquation de 2012, une nouvelle péréquation a été définie en 2015 sur un certain périmètre du FIR prévoyant la prise en compte de trois critères :
 
-— La mortalité brute, qui tient compte de la mortalité et de la structure d’âge ; — L’indice synthétique de précarité, qui intègre la somme des bénéficiaires de minima sociaux, des chômeurs indemnisés et des chômeurs de moins de 25 ans ; — Le taux d’affection longue durée (ALD), qui apporte
-
-des éléments sur le poids des maladies chroniques.
+- La mortalité brute, qui tient compte de la mortalité et de la structure d’âge ;
+- L’indice synthétique de précarité, qui intègre la somme des bénéficiaires de minima sociaux, des chômeurs indemnisés et des chômeurs de moins de 25 ans ;
+- Le taux d’affection longue durée (ALD), qui apporte des éléments sur le poids des maladies chroniques.
 
 Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la péréquation, cette part du FIR a été réduite à 60 %. Ont ainsi été exclus du périmètre de la péréquation : les crédits « prévention » sur lesquels la péréquation appliquée en 2012 continue d’être mise en œuvre ainsi qu’un certain nombre d’autres crédits rattachés à des dispositifs devant prendre en compte d’autres impératifs, notamment la répartition territoriale de l’offre de soins (dispositifs relatifs à la permanence des soins et les mesures relatives au pacte territoire santé notamment). Ce mécanisme de péréquation s’est appliqué dès l’année 2015 en anticipant la carte territoriale des régions de 2016. Il a été mis en œuvre de manière progressive en encadrant l’évolution des dotations de chaque région de sorte que l’évolution annuelle de la dotation d’une région au titre de la péréquation ne puisse conduire une baisse supérieure à 1 % au titre de la péréquation. Ainsi, la péréquation génère une cible de réduction des dotations FIR de six ARS au profit de l’augmentation du FIR de six autres ARS, qui sera atteinte en 2025. Les DOM (ARS La Réunion, Mayotte, Guadeloupe, Guyane et Martinique) sont exclus du champ d’application de la péréquation, les trois critères retenus amenant à des perspectives d’évolution à la baisse trop significatives pour ces territoires. La Corse a été retirée du dispositif de péréquation en 2017 pour la même raison.
 
@@ -703,7 +703,9 @@ médicales de garde
 
 La PDSES se définit comme l’accueil et la prise en charge de nouveaux patients dans une structure de soins d’un établissement de santé en aval et/ou dans le cadre des réseaux de médecine d’urgence, la nuit (à partir de la fin de journée – le plus souvent 20 h –, et jusqu’à 8 h du matin), le week-end (sauf le samedi matin), et les jours fériés. Elle concerne le seul champ médecine chirurgie obstétrique (MCO). L’organisation de la PDSES fait partie intégrante du schéma régional de santé (SRS) et constitue une annexe du contrat pluriannuel d’objectifs et de moyens (CPOM). Sur la base d’un diagnostic identifiant les besoins de santé de la population, le SRS fixe l’organisation de la PDSES via :
 
-— la détermination du nombre d’implantations par activité et par spécialité (celles relatives à la PDSES et autres spécialités médicales et chirurgicales) et par modalité d’organisation (lignes de garde, d’astreinte, de demi-garde, de demi-astreinte) ; — leurs déclinaisons selon le ou les différents zonages du SRS donnant lieu à la répartition des activités de soins ; — l’intervention de l’ensemble des établissements de santé ou tout autre détenteur d’activités de soins MCO, qu’ils soient publics ou privés. L’accroissement de la dépense FIR en 2024 a notamment permis de financer la revalorisation de 50% des indemnités de garde des personnels médicaux annoncées à la fin de l’été 2023.
+- la détermination du nombre d’implantations par activité et par spécialité (celles relatives à la PDSES et autres spécialités médicales et chirurgicales) et par modalité d’organisation (lignes de garde, d’astreinte, de demi-garde, de demi-astreinte) ;
+- leurs déclinaisons selon le ou les différents zonages du SRS donnant lieu à la répartition des activités de soins ;
+- l’intervention de l’ensemble des établissements de santé ou tout autre détenteur d’activités de soins MCO, qu’ils soient publics ou privés. L’accroissement de la dépense FIR en 2024 a notamment permis de financer la revalorisation de 50% des indemnités de garde des personnels médicaux annoncées à la fin de l’été 2023.
 
 Montants 2024 (en CP) : 943,4 M€ contre 736 M€ en 2023 (imputation 3.3).
 
@@ -895,27 +897,23 @@ Répartition des dépenses au sein de la mission 5
 
 Cette mission correspond aux actions visant à renforcer l’exercice de la démocratie sanitaire dans le cadre notamment des thématiques suivantes :
 
-— La formation des représentants des usagers ;
+- La formation des représentants des usagers ;
 
-— Le processus de recueil de l’expression des attentes et besoins de tous les acteurs de santé, et en particulier des usagers et des citoyens ; — Les actions spécifiques de partenariat avec
-
-certaines unions régionales des associations agréées d’usagers du système de santé (Uraass), comme le permet l’article R. 1114-38 du code de la santé publique.
+- Le processus de recueil de l’expression des attentes et besoins de tous les acteurs de santé, et en particulier des usagers et des citoyens ;
+- Les actions spécifiques de partenariat avec certaines unions régionales des associations agréées d’usagers du système de santé (Uraass), comme le permet l’article R. 1114-38 du code de la santé publique.
 
 Les actions de démocratie sanitaire menées en région complètent les actions et dispositifs financés par le fonds national pour la démocratie sanitaire (FNDS) qui finance notamment :
 
-— Le fonctionnement et les activités de
+- Le fonctionnement et les activités de
 
 France Asso Santé (Unaass) ;
 
-— La formation de base dispensée aux représentants
-
-d’usagers par les associations d’usagers du système de santé agréées au niveau national et habilitées par le ministre de la Santé à délivrer la formation de base en application du II de l’article L. 1114-1 du code de la santé publique, ainsi que les indemnités de formation des représentants d’usagers.
+- La formation de base dispensée aux représentants d’usagers par les associations d’usagers du système de santé agréées au niveau national et habilitées par le ministre de la Santé à délivrer la formation de base en application du II de l’article L. 1114-1 du code de la santé publique, ainsi que les indemnités de formation des représentants d’usagers.
 
 En revanche, la mission 5 ne finance pas :
 
-— Les actions de formation de base menées directement par les Uraass. En effet, une subvention nationale du FNDS est versée directement à France Asso Santé pour financer toutes les actions de formations de base qu’elle organise (y compris à travers ses délégations régionales) ; — Le fonctionnement et les activités
-
-des Uraass (qui relèvent désormais de l’enveloppe financière allouée directement à France Asso Santé par le FNDS).
+- Les actions de formation de base menées directement par les Uraass. En effet, une subvention nationale du FNDS est versée directement à France Asso Santé pour financer toutes les actions de formations de base qu’elle organise (y compris à travers ses délégations régionales) ;
+- Le fonctionnement et les activités des Uraass (qui relèvent désormais de l’enveloppe financière allouée directement à France Asso Santé par le FNDS).
 
 <!-- p. 49 -->
 
@@ -1007,7 +1005,7 @@ LE CADRE DE GOUVERNANCE ET DE PILOTAGE DU FIR
 
 AU NIVEAU NATIONAL Le Conseil national de pilotage (CNP) des ARS, instance de pilotage des ARS au niveau national :
 
-— Définit les orientations données aux
+- Définit les orientations données aux
 
 ARS pour l’utilisation du fonds ; — Émet un avis sur la répartition des crédits entre régions définie par arrêté interministériel ; — Est chargé du contrôle et du suivi de la gestion du fonds ; — Arrête le bilan annuel du FIR.
 
@@ -1019,9 +1017,8 @@ Le secrétariat général des ministères chargés des affaires sociales (SGMCAS
 
 AU NIVEAU RÉGIONAL Depuis le 1er janvier 2016, les ARS assurent la gestion budgétaire et comptable du FIR au travers d’un budget annexe qui permet de gérer les crédits de façon pluriannuelle pour plus de cohérence, d’efficience et de lisibilité. Dans ce cadre, elles assurent l’intégralité du circuit des dépenses au titre du FIR, à l’exception de dépenses que les caisses primaires d’assurance maladie (CPAM) payent directement auprès des professionnels de santé libéraux, et qui leur sont ensuite remboursées par le FIR. La gestion du FIR s’inscrit dans le cadre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (dit « décret GBCP »). Par ailleurs, le budget annexe FIR ainsi que le compte financier de chaque ARS sont soumis à l’approbation de leur conseil de surveillance respectif. Celui-ci est composé de 25 personnes ayant voix délibérative : 5 représentants de l’État, 9 représentants des partenaires sociaux de l’Assurance Maladie, 4 représentants des collectivités territoriales, 3 représentants des usagers, 4 personnalités qualifiées. Les ARS pilotent l’utilisation du FIR en application des orientations nationales adaptées en fonction des spécificités territoriales et en cohérence avec les projets régionaux de santé (PRS). Les modalités de pilotage du fonds d’intervention régional diffèrent selon les ARS, particulièrement en matière d’organisation interne. À titre d’illustration, les référents FIR des ARS, interlocuteurs du secrétariat général dans le cadre du pilotage national du FIR, peuvent occuper leurs fonctions au sein de direction des financements, de direction de la stratégie, des directions des affaires financières/agences comptables… Parmi les activités de pilotage du FIR régional peuvent être notamment mis en exergue :
 
-— La définition des grandes orientations du FIR régional, en lien avec les projets régionaux de santé ; — La préparation des budgets principaux
-
-et rectificatifs du FIR, et notamment le travail de recensement, chiffrage, priorisation et programmation :
+- La définition des grandes orientations du FIR régional, en lien avec les projets régionaux de santé ;
+- La préparation des budgets principaux et rectificatifs du FIR, et notamment le travail de recensement, chiffrage, priorisation et programmation :
 
 - des dépenses incompressibles relevant par exemple d’engagements pluriannuels, de dépenses obligatoires, ou de dépenses non obligatoires mais récurrentes,
 
@@ -1033,9 +1030,8 @@ et rectificatifs du FIR, et notamment le travail de recensement, chiffrage, prio
 
 LES AMÉNAGEMENTS JURIDIQUES AU PRINCIPE DE FONGIBILITÉ Les enveloppes protégées « prévention » et « médico-social » L’article L. 1435-9 du CSP prévoit deux exceptions au libre redéploiement des crédits FIR par les ARS en différenciant au sein de ses ressources deux enveloppes dites protégées :
 
-— L’enveloppe protégée « prévention » : au sein des crédits délégués, est identifiée une fraction de crédits destinés au financement des actions tendant à la promotion de la santé, à l’éducation à la santé, à la prévention des maladies, des traumatismes et à la sécurité sanitaire. Ces crédits ne peuvent être affectés à d’autres usages ; — L’enveloppe protégée « médico-social » : au sein
-
-des crédits délégués, est identifiée une fraction de crédits destinés au financement de la prévention des handicaps et de la perte d’autonomie ainsi qu’au financement des prises en charge et accompagnements des personnes handicapées ou âgées dépendantes. Ces crédits ne peuvent être affectés au financement d’activités de soins.
+- L’enveloppe protégée « prévention » : au sein des crédits délégués, est identifiée une fraction de crédits destinés au financement des actions tendant à la promotion de la santé, à l’éducation à la santé, à la prévention des maladies, des traumatismes et à la sécurité sanitaire. Ces crédits ne peuvent être affectés à d’autres usages ;
+- L’enveloppe protégée « médico-social » : au sein des crédits délégués, est identifiée une fraction de crédits destinés au financement de la prévention des handicaps et de la perte d’autonomie ainsi qu’au financement des prises en charge et accompagnements des personnes handicapées ou âgées dépendantes. Ces crédits ne peuvent être affectés au financement d’activités de soins.
 
 En revanche, les ARS peuvent s’écarter du montant délégué au titre de ces enveloppes afin de mobiliser des crédits supplémentaires pour financer des actions dans ces deux domaines, le but étant ainsi de favoriser les actions de prévention, de promotion de la santé et relevant du champ médico-social.
 
@@ -1051,7 +1047,9 @@ Les crédits « sanctuarisés » L’article 36 de la LFSS 2014 concernant le 
 
 Cette annexe référence le cadre législatif et réglementaire du FIR. Elle rappelle :
 
-— La création du FIR à l’article 65 de la LFSS pour 2012 ; — Les missions financées par le FIR aux articles L. 1435-8 et R. 1435-16 du CSP ; — Les dotations du FIR aux articles
+- La création du FIR à l’article 65 de la LFSS pour 2012 ;
+- Les missions financées par le FIR aux articles L. 1435-8 et R. 1435-16 du CSP ;
+- Les dotations du FIR aux articles
 
 L. 1435-9, R. 1435-24 du CSP ; — Les modalités de gestion, de mise en œuvre, de versement et de suivi du FIR aux articles L. 1435-9-1, L. 1435-10 et R. 1435-25, R. 1435-27 du CSP ; — Les règles d’élaboration de budget, de gestion comptable et financière, d’évaluation et les modalités de versement aux bénéficiaires par les ARS aux articles R. 1435-26, R. 1435-28, R. 1435-29, R. 1435-30, R. 1435-31, R. 1435-33, R. 1435-34 du CSP ; — Les règles de versement par les organismes d’assurance maladie à l’article R. 1435-32 ; — Les bénéficiaires du FIR aux articles R. 1435-17 du CSP ; — Le rôle et les compétences du Conseil national
 
@@ -1059,9 +1057,7 @@ de pilotage des ARS à l’article R. 1435-35 du CSP.
 
 #### Cadre législatif : article 65 de la LFSS pour 2012, articles L. 1435-8 à L. 1435-11 du CSP
 
-— Article 65 de la loi de financement de
-
-la sécurité sociale (PLFSS) 2012 portant création d’un fonds d’intervention régional (FIR) codifié à l’article L. 1435-8 du CSP
+- Article 65 de la loi de financement de la sécurité sociale (PLFSS) 2012 portant création d’un fonds d’intervention régional (FIR) codifié à l’article L. 1435-8 du CSP
 
 La loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012 prévoit dans son article 65, la création d’un fonds d’intervention régional (FIR) à compter du 1er mars 2012. Ce fonds finance, sur décision des agences régionales de santé (ARS), des actions, des expérimentations et, le cas échéant, des structures concourant à :
 
@@ -1073,9 +1069,7 @@ La loi n° 2011-1906 du 21 décembre 2011 de financement de la sécurité social
 
 Le décret n°2012-271 du 27 février 2012 relatif au fonds d’intervention régional des agences régionales de santé vient préciser la liste des actions, structures et expérimentations pouvant être financées par le FIR dans le domaine de la continuité, de la performance et de la qualité des soins ainsi que dans le domaine de la prévention. L’arrêté du 27 février 2012 fixant la nature des charges relatives à la permanence des soins en établissement de santé financées par le fonds d’intervention régional en application de l’article R. 6112-28 du code de la santé publique et l’arrêté du 27 février 2012 fixant la liste et les conditions de versement des aides individuelles, des prestations et des compléments de rémunération financés par le fonds d’intervention régional fixent la liste et les conditions de versement des aides individuelles, des prestations et des compléments de rémunération et la nature des charges relatives à la permanence des soins en établissement de santé financées par le fonds d’intervention régional.
 
-— Article L. 1435-8 du CSP : définition des
-
-cinq axes stratégiques du FIR et obligation d’évaluation des dispositifs financés par le FIR
+- Article L. 1435-8 du CSP : définition des cinq axes stratégiques du FIR et obligation d’évaluation des dispositifs financés par le FIR
 
 Modifié par ordonnance n°2018-20 du 17 janvier 2018 – art. 10 Un fonds d’intervention régional finance, sur décision des agences régionales de santé, des actions, des expérimentations et, le cas échéant, des structures concourant :
 
@@ -1087,9 +1081,7 @@ Modifié par ordonnance n°2018-20 du 17 janvier 2018 – art. 10 Un fonds d’
 
 Les financements alloués aux établissements de santé et aux établissements médico-sociaux au titre du fonds d’intervention régional ainsi que les engagements pris en contrepartie sont inscrits et font l’objet d’une évaluation dans le cadre des contrats pluriannuels d’objectifs et de moyens mentionnés, respectivement, à l’article L. 6114-2 du présent code et à l’article L. 313-11 du code de l’action sociale et des familles. Les financements alloués au service de santé des armées au titre du fonds d’intervention régional ainsi que les engagements régionaux pris en contrepartie sont inscrits et font l’objet d’une évaluation dans le cadre du contrat spécifique prévu à l’article L. 6147-12.
 
-— Article L1435-9 du CSP relatif aux trois catégories
-
-de financements (dotations versées par les régimes obligatoires de base de l’assurance maladie, la Caisse nationale de solidarité et de l’autonomie (CNSA) et celles prévues par des dispositions législatives ou réglementaires) et identification des fonds concernés par le principe de fongibilité asymétrique des crédits
+- Article L1435-9 du CSP relatif aux trois catégories de financements (dotations versées par les régimes obligatoires de base de l’assurance maladie, la Caisse nationale de solidarité et de l’autonomie (CNSA) et celles prévues par des dispositions législatives ou réglementaires) et identification des fonds concernés par le principe de fongibilité asymétrique des crédits
 
 Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les ressources du fonds sont constituées par : 1° Une dotation des régimes obligatoires de base d’assurance maladie dont le montant est fixé chaque année par arrêté du ministre chargé de la sécurité sociale, en fonction de l’objectif national de dépenses d’assurance maladie. Le montant de cette dotation prend en compte les évolutions de toute nature à la suite desquelles des établissements, des services ou des activités sanitaires ou médico-sociaux se trouvent placés pour tout ou partie sous un régime juridique ou de financement différent de celui sous lequel ils étaient placés auparavant, notamment les évolutions relatives aux conversions d’activité. Il peut être révisé en fin d’année pour prendre en compte les évolutions réalisées en cours d’année ainsi que les transferts décidés en application de l’article L. 174-1-2 du code de la sécurité sociale ;
 
@@ -1097,15 +1089,11 @@ Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les ressources 
 
 Au sein des ressources du fonds, sont identifiés : a) Les crédits destinés au financement des actions tendant à la promotion de la santé, à l’éducation à la santé, à la prévention des maladies, des traumatismes et à la sécurité sanitaire, qui ne peuvent être affectés au financement d’activités de soins ou de prises en charge et d’accompagnements médico-sociaux ; b) Les crédits destinés au financement de la prévention des handicaps et de la perte d’autonomie ainsi qu’au financement des prises en charge et accompagnements des personnes handicapées ou âgées dépendantes, qui ne peuvent être affectés au financement d’activités de soins.
 
-— Article L. 1435-9-1 du CSP relatif à un aménagement
-
-de la fongibilité asymétrique des crédits pour les fonds affectés à tout dispositif d’appui à la coordination des parcours de santé complexes
+- Article L. 1435-9-1 du CSP relatif à un aménagement de la fongibilité asymétrique des crédits pour les fonds affectés à tout dispositif d’appui à la coordination des parcours de santé complexes
 
 Créé par loi n°2017-1836 du 30 décembre 2017 – art. 69 Par dérogation au b de l’article L. 1435-9 et à l’article 48 de la loi n° 2012-1404 du 17 décembre 2012 de financement de la sécurité sociale pour 2013, les crédits relevant du fonds d’intervention régional destinés au financement des dispositifs prévus au même article 48 et à l’article L. 113-3 du code de l’action sociale et des familles peuvent être affectés par l’agence régionale de santé à tout autre dispositif d’appui à la coordination des parcours de santé complexes intéressant en tout ou partie les personnes âgées et handicapées.
 
-— Article L. 1435-10 du CSP sur le rôle du Conseil
-
-national de pilotage des agences régionales de santé (CNP), les modalités de mise en œuvre (budget annexe, arrêté interministériel, conditions de report des crédits non consommés) et le suivi de l’utilisation du FIR
+- Article L. 1435-10 du CSP sur le rôle du Conseil national de pilotage des agences régionales de santé (CNP), les modalités de mise en œuvre (budget annexe, arrêté interministériel, conditions de report des crédits non consommés) et le suivi de l’utilisation du FIR
 
 Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les orientations nationales du fonds sont déterminées par le Conseil national de pilotage des agences régionales de santé.
 
@@ -1115,9 +1103,7 @@ Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les orientation
 
 La répartition régionale des crédits est fixée chaque année par arrêté des ministres chargés de la santé, du budget, de la sécurité sociale, des personnes âgées et des personnes handicapées, après avis du conseil national de pilotage des agences régionales de santé. Les crédits du fonds, délégués aux agences régionales de santé, sont gérés dans le cadre du budget annexe mentionné à l’article L. 1432-5. Le paiement des dépenses des budgets annexes des agences régionales de santé peut être confié, par arrêté des ministres chargés de la santé, du budget et de la sécurité sociale, à un organisme chargé de la gestion d’un régime obligatoire de l’assurance maladie lorsque les sommes sont directement versées aux professionnels de santé. Les crédits des budgets annexes non consommés en fin d’exercice peuvent être reportés sur l’exercice suivant, dans la limite d’un plafond fixé par arrêté des ministres chargés de la sécurité sociale et de la santé. Les sommes notifiées par les agences régionales de santé au titre d’un exercice pour des actions, expérimentations et structures financées par les crédits du fonds sont prescrites au 31 décembre du troisième exercice suivant celui de leur notification. Les crédits non consommés qui ne sont pas reportés sur l’exercice suivant et les crédits correspondant aux sommes notifiées prescrites sont pris en compte pour le calcul du montant des crédits attribués l’année suivante au titre du fonds d’intervention régional fixé par l’arrêté mentionné au deuxième alinéa du présent article. En vue d’assurer un suivi de l’utilisation des dotations affectées au fonds d’intervention régional, le ministre chargé de la santé est informé de l’exécution des budgets annexes, dans des conditions fixées par décret. Un bilan de l’exécution des budgets et des comptes de l’année précédente, élaboré sur la base des données transmises par chaque agence régionale de santé, est adressé au Parlement avant le 15 octobre de chaque année. Ce bilan contient notamment une analyse du bien-fondé du périmètre des actions mentionnées à l’article L. 1435-8, de l’évolution du montant des dotations régionales annuelles affectées au fonds ainsi qu’une explicitation des critères de répartition régionale.
 
-— Article L. 1435-11 du CSP précisant que
-
-les modalités d’application des mesures prévues aux articles L. 1435-8 à L. 1435-11 sont fixées par décret en Conseil d’État
+- Article L. 1435-11 du CSP précisant que les modalités d’application des mesures prévues aux articles L. 1435-8 à L. 1435-11 sont fixées par décret en Conseil d’État
 
 Créé par loi n°2011-1906 du 21 décembre 2011 – art. 65 Les modalités d’application de la présente section sont fixées par décret en Conseil d’État.
 
@@ -1125,9 +1111,7 @@ Créé par loi n°2011-1906 du 21 décembre 2011 – art. 65 Les modalités d�
 
 Sous-section 1 : missions
 
-— Article R. 1435-16 du CSP précisant le
-
-contenu des cinq missions du FIR
+- Article R. 1435-16 du CSP précisant le contenu des cinq missions du FIR
 
 Modifié par décret n°2016-1645 du 1er décembre 2016 – art. 3
 
@@ -1147,7 +1131,7 @@ Le IV précise les principaux dispositifs et actions relevant de la mission 4 d
 
 Le V précise que la mission 5 du FIR : développement de la démocratie sanitaire finance des actions répondant aux besoins des usagers et des formations effectuées par leurs représentants. V.-Au titre des missions mentionnées au 5° de l’article L. 1435-8, le fonds participe notamment au financement d’une part de toute action visant à améliorer la prise en compte des attentes et des besoins des usagers du système de santé et d’autre part des formations des représentants de ces derniers.
 
-— Article R. 1435-17 relatif aux bénéficiaires du FIR : professionnels, collectivités publiques, organismes quel que soit leur statut et prestataires extérieurs dans le respect des contrats passés selon les règles de la commande publique Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 1 Les sommes engagées par les agences régionales de santé au titre des missions mentionnées à l’article R. 1435-16 sont versées aux professionnels, aux collectivités publiques ou aux organismes, quel que soit leur statut, chargés de leur mise en œuvre. Les rémunérations forfaitaires engagées au titre du 1° du III de l’article
+- Article R. 1435-17 relatif aux bénéficiaires du FIR : professionnels, collectivités publiques, organismes quel que soit leur statut et prestataires extérieurs dans le respect des contrats passés selon les règles de la commande publique Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 1 Les sommes engagées par les agences régionales de santé au titre des missions mentionnées à l’article R. 1435-16 sont versées aux professionnels, aux collectivités publiques ou aux organismes, quel que soit leur statut, chargés de leur mise en œuvre. Les rémunérations forfaitaires engagées au titre du 1° du III de l’article
 
 <!-- p. 58 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
@@ -1157,33 +1141,23 @@ R. 1435-16 peuvent être attribuées au centre de santé employant un médecin 
 
 Sous-section 2 : Organisation et fonctionnement
 
-— Article R. 1435-24 du CSP relatif aux modalités
-
-de calcul de la dotation versée par les régimes obligatoires de base de l’assurance maladie
+- Article R. 1435-24 du CSP relatif aux modalités de calcul de la dotation versée par les régimes obligatoires de base de l’assurance maladie
 
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Le montant de la charge de la dotation fixé chaque année par l’arrêté mentionné au 1° de l’article L. 1435-9 est réparti entre les régimes obligatoires de base d’assurance maladie au prorata du montant des prestations en nature de l’assurance maladie et maternité du dernier exercice connu servies par chacun des régimes. Un arrêté conjoint des ministres chargés de la sécurité sociale et du budget détermine les conditions de versement de ces montants à la Caisse nationale de l’assurance maladie des travailleurs salariés par les autres régimes.
 
-— Article R. 1435-25 du CSP relatif à l’adoption
-
-de l’arrêté interministériel fixant le montant attribué à chaque ARS et aux règles d’engagement, de liquidation et de paiement des crédits en l’absence de budget annexe
+- Article R. 1435-25 du CSP relatif à l’adoption de l’arrêté interministériel fixant le montant attribué à chaque ARS et aux règles d’engagement, de liquidation et de paiement des crédits en l’absence de budget annexe
 
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Chaque année, avant le 1er mars, l’arrêté interministériel mentionné au deuxième alinéa de l’article L. 1435-10 fixe, après avis du Conseil national de pilotage des agences régionales de santé, le montant des crédits attribués à chaque agence régionale de santé. Il précise pour chaque région le montant des crédits mentionnés aux a et b de l’article L. 1435-9. Des dotations complémentaires peuvent être attribuées en cours d’année, dans les mêmes conditions que celles prévues à l’alinéa précédent. En l’absence de budget annexe adopté dans les conditions fixées par l’article R. 1432-56, les agences régionales de santé peuvent engager, liquider et mettre au paiement des crédits dans la limite mensuelle du douzième du montant attribué l’année précédente au titre du premier alinéa.
 
-— Article R. 1435-26 du CSP relatif aux règles de
-
-gestion financière et comptable du FIR et à la mise en place d’un budget annexe pour les ARS
+- Article R. 1435-26 du CSP relatif aux règles de gestion financière et comptable du FIR et à la mise en place d’un budget annexe pour les ARS
 
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Chaque agence régionale de santé, dans le cadre de son budget annexe, assure la gestion financière et comptable des crédits attribués au titre du fonds d’intervention régional, conformément aux règles fixées par les articles R. 1432-54 à R. 1432-66. L’agent comptable de l’agence régionale de santé établit le compte financier du budget annexe. Le directeur général de l’agence arrête le compte financier, le soumet au conseil de surveillance pour approbation et le transmet aux ministres chargés de la santé et de la sécurité sociale. Le compte financier du budget annexe relatif au fonds d’intervention régional est constitué d’un compte de résultat, d’un bilan et d’une annexe qui retracent l’ensemble de l’activité du fonds.
 
-— Article R. 1435-27 du CSP relatif à l’élaboration
-
-des comptes du FIR par les ministres concernés qui se fondent sur les comptes financiers des budgets annexes établis par les ARS et à l’obligation de leurs transmissions au CNP et aux DGARS avant le 30 avril N+1
+- Article R. 1435-27 du CSP relatif à l’élaboration des comptes du FIR par les ministres concernés qui se fondent sur les comptes financiers des budgets annexes établis par les ARS et à l’obligation de leurs transmissions au CNP et aux DGARS avant le 30 avril N+1
 
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les ministres en charge de la santé et de la sécurité sociale, les agences régionales de santé et les organismes chargés de la gestion d’un régime obligatoire de l’assurance maladie chargés du paiement de certaines dépenses relevant des missions du fonds d’intervention régional pour le compte des agences régionales de santé en application de l’article L. 1435-10 échangent les informations comptables et financières nécessaires au suivi national et régional du fonds. Les ministres chargés de la santé et de la sécurité sociale élaborent les comptes du fonds d’intervention régional, qui se fondent sur une consolidation des comptes financiers des budgets annexes établis par les agences régionales de santé, et les transmettent au Conseil national de pilotage et aux directeurs généraux des agences régionales de santé avant le 30 avril de l’exercice suivant. Un arrêté des ministres chargés de la santé et de la sécurité sociale précise les modalités techniques d’application du présent article.
 
-— Article R. 1435-28 du CSP relatif à l’élaboration
-
-annuelle du budget du FIR par chaque DGARS et à sa transmission pour information au CNP
+- Article R. 1435-28 du CSP relatif à l’élaboration annuelle du budget du FIR par chaque DGARS et à sa transmission pour information au CNP
 
 <!-- p. 59 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
@@ -1191,15 +1165,11 @@ annuelle du budget du FIR par chaque DGARS et à sa transmission pour informatio
 
 Modifié par décret n°2012-1247 du 7 novembre 2012 – art. 2 (V) Dans le cadre des orientations définies par le Conseil national de pilotage des agences régionales de santé et de celles résultant du projet régional de santé, le directeur général de l’agence régionale de santé établit chaque année un budget du fonds dans la région, qu’il transmet pour information au Conseil national de pilotage.
 
-— Article R. 1435-29 du CSP relatif aux modalités de
-
-versement du FIR aux bénéficiaires par les ARS
+- Article R. 1435-29 du CSP relatif aux modalités de versement du FIR aux bénéficiaires par les ARS
 
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Les décisions de financement mentionnées à l’article L. 1435-8 déterminent chaque année le montant des sommes à verser au bénéficiaire, y compris lorsque le financement est prévu sur une base pluriannuelle dont la durée maximale ne peut excéder cinq ans. Pour la mission mentionnée au 1° de l’article R. 1435-16, le cahier des charges mentionné à l’article R. 6315-6 vaut décision de financement. Lorsque l’opération à financer concerne plusieurs régions, les directeurs généraux des agences régionales de santé compétentes prennent une décision commune d’attribution de financement.
 
-— Article R. 1435-30 du CSP relatif à l’obligation de
-
-contractualisation entre l’ARS et le bénéficiaire sauf en cas de rémunération des médecins dans le cadre de la permanence des soins et sous réserve du dépassement d’un seuil de financement
+- Article R. 1435-30 du CSP relatif à l’obligation de contractualisation entre l’ARS et le bénéficiaire sauf en cas de rémunération des médecins dans le cadre de la permanence des soins et sous réserve du dépassement d’un seuil de financement
 
 Modifié par décret n°2019-406 du 2 mai 2019 – art. 2 I.-L’octroi des financements est, sous réserve des dispositions du II, subordonné à la conclusion entre l’agence régionale de santé et l’organisme ou le bénéficiaire concerné : 1° Soit de l’un des contrats prévus aux articles L. 1435-3, L. 1435-4 et L. 6147-12 ; 2° Soit d’un contrat spécifique. Ce contrat mentionne l’objet des actions, des expérimentations ou des structures financées, les conditions de leur prise en charge financière et de leur évaluation ainsi que les engagements pris par le bénéficiaire. Il comporte les autres mentions prévues à l’article 10 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations.
 
@@ -1207,21 +1177,15 @@ II.-Les dispositions du I ne sont pas applicables : 1° Au financement des actio
 
 2° Aux financements qui ne dépassent pas le seuil mentionné au quatrième alinéa de l’article 10 de la loi n° 2000-321 précitée.
 
-— Article R. 1435-31 du CSP relatif aux spécificités de
-
-la décision de financement lorsque le bénéficiaire du financement est un réseau de santé
+- Article R. 1435-31 du CSP relatif aux spécificités de la décision de financement lorsque le bénéficiaire du financement est un réseau de santé
 
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Lorsque le bénéficiaire du financement est un réseau de santé, la décision de financement est prise en application des dispositions de l’article L. 162-45 du code de la sécurité sociale. Les conditions de prise en charge financière des prestations et l’application des dérogations prévues à cet article sont annexées au contrat mentionné à l’article précédent.
 
-— Article R. 1435-32 du CSP précisant
-
-que les organismes d’assurance maladie règlent directement aux professionnels de santé certaines dépenses du FIR
+- Article R. 1435-32 du CSP précisant que les organismes d’assurance maladie règlent directement aux professionnels de santé certaines dépenses du FIR
 
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les organismes d’assurance maladie chargés par l’arrêté mentionné au troisième alinéa de l’article L. 1435-10 du paiement de certaines dépenses relevant des missions du fonds d’intervention régional versées directement aux professionnels de santé effectuent le paiement des sommes pour le compte des agences régionales de santé, qui en assurent l’ordonnancement, dans les conditions fixées par l’article 40 de la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises.
 
-— Article R. 1435-33 du CSP relatif aux mesures
-
-pouvant être adoptées par les DGARS en cas d’inexécution des engagements pris par l’organisme bénéficiaire
+- Article R. 1435-33 du CSP relatif aux mesures pouvant être adoptées par les DGARS en cas d’inexécution des engagements pris par l’organisme bénéficiaire
 
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 En cas d’inexécution partielle ou totale des engagements prévus au contrat mentionné à l’article R. 1435-30, le directeur général de l’agence régionale de santé adresse au titulaire du contrat une mise en demeure motivée de prendre, dans un délai d’un mois, les mesures nécessaires au respect de ses engagements. Le titulaire du contrat peut présenter des observations écrites ou orales dans ce délai. Compte tenu de ces éléments de réponse, ce délai peut être renouvelé une fois pour la même durée. Si, au terme du délai accordé par l’agence régionale de santé, les mesures nécessaires au respect des engagements n’ont pas été prises sans justification valable, le directeur général de l’agence régionale de santé peut modifier ou résilier le contrat. Il peut décider le reversement de tout ou partie des financements déjà versés au titre des engagements non mis en œuvre.
 
@@ -1229,21 +1193,15 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 En cas d’inexéc
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
 <!-- pied-page: 58 -->
 
-— Article R. 1435-34 du CSP relatif à l’évaluation
-
-des actions financées par le FIR et au rapport annuel sur le FIR élaboré par les ARS
+- Article R. 1435-34 du CSP relatif à l’évaluation des actions financées par le FIR et au rapport annuel sur le FIR élaboré par les ARS
 
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 L’agence régionale de santé procède à une évaluation des résultats de chaque action financée et la prend en compte pour le renouvellement éventuel du financement de l’action. Le directeur général de l’agence régionale de santé établit chaque année un rapport relatif aux actions financées par le fonds dans la région.
 
-— Article R. 1435-35 du CSP relatif aux compétences
-
-du CNP qui est chargé du contrôle et du suivi de la gestion du FIR, d’arrêter le bilan de l’exécution des budgets et des comptes N-1 avant le 15 octobre N et d’élaborer les instructions budgétaires et comptables
+- Article R. 1435-35 du CSP relatif aux compétences du CNP qui est chargé du contrôle et du suivi de la gestion du FIR, d’arrêter le bilan de l’exécution des budgets et des comptes N-1 avant le 15 octobre N et d’élaborer les instructions budgétaires et comptables
 
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le Conseil national de pilotage des agences régionales de santé est chargé du contrôle et du suivi de la gestion du fonds. À ce titre, il est rendu destinataire, chaque année avant le 31 mai, des rapports mentionnés à l’article R. 1435-34 et d’un rapport financier relatif à l’exercice antérieur présenté par la Caisse nationale de l’assurance maladie des travailleurs salariés. Il arrête le bilan mentionné à l’article L. 1435-10. Il élabore les instructions budgétaires et comptables nécessaires à l’application de la présente section.
 
-— Article R. 1435-36 du CSP précisant
-
-que le FIR est soumis au contrôle économique et financier de l’État
+- Article R. 1435-36 du CSP précisant que le FIR est soumis au contrôle économique et financier de l’État
 
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’intervention régional est soumis au contrôle économique et financier de l’État dans les conditions fixées par le décret n° 55-733 du 26 mai 1955.
 

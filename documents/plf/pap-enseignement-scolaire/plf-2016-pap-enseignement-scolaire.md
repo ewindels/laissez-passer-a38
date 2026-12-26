@@ -655,18 +655,18 @@ Le modèle de déversement du PLF 2016 n’a pas été modifié par rapport à 2
 
 - L’action 6 « pilotage et encadrement pédagogique » du programme 140 « Enseignement scolaire public du premier degré » comprend les moyens en personnel titulaire qui permettent d’assurer un pilotage et un encadrement pédagogique garantissant le bon fonctionnement des écoles. Cette action est reventilée en totalité de la manière suivante :
 
-·     Une première distinction est opérée entre les crédits consacrés aux fonctions d’inspection et aux fonctions de direction au prorata des ETPT. Au sein des crédits consacrés aux fonctions des inspecteurs, une distinction est opérée entre les missions d’inspection, qui représentent environ 25% de leur activité, et les autres missions. En effet, seules les missions d’inspection sont exercées à la fois dans l’enseignement public et dans l’enseignement privé. Les crédits évalués pour les missions d’inspection sont ventilés au prorata des ETPT d’enseignants sur les actions d’enseignement scolaire du premier degré des programmes « Enseignement scolaire public du premier degré » et « Enseignement privé du premier et du second degrés ».
+- Une première distinction est opérée entre les crédits consacrés aux fonctions d’inspection et aux fonctions de direction au prorata des ETPT. Au sein des crédits consacrés aux fonctions des inspecteurs, une distinction est opérée entre les missions d’inspection, qui représentent environ 25% de leur activité, et les autres missions. En effet, seules les missions d’inspection sont exercées à la fois dans l’enseignement public et dans l’enseignement privé. Les crédits évalués pour les missions d’inspection sont ventilés au prorata des ETPT d’enseignants sur les actions d’enseignement scolaire du premier degré des programmes « Enseignement scolaire public du premier degré » et « Enseignement privé du premier et du second degrés ».
 
-·    Les crédits restants sont ventilés au prorata des ETPT d’enseignants sur les trois actions d’enseignement du programme « Enseignement scolaire public du premier degré ».
+- Les crédits restants sont ventilés au prorata des ETPT d’enseignants sur les trois actions d’enseignement du programme « Enseignement scolaire public du premier degré ».
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Enseignement scolaire Mission ANALYSE DES COÛTS PLF 2016 -->
 
 - L’action 12 « pilotage, administration et encadrement pédagogique » du programme 141, principale contributrice des déversements de ce programme (près de 11% des crédits complets), comprend les crédits permettant d’assurer l’ensemble des fonctions d’encadrement relatives tant à l’organisation et au pilotage de l’action pédagogique qu’à la gestion matérielle et financière. Cette action est reventilée en totalité de la manière suivante :
 
-·     Une première distinction est opérée entre les crédits consacrés aux fonctions d’inspection, aux fonctions de direction et aux fonctions administratives, au prorata des ETPT des catégories de personnel concernées. Comme pour le premier degré, les missions d’inspection sont isolées (cf. supra). Les crédits évalués pour les missions d’inspection sont ventilés au prorata des ETPT d’enseignants sur les actions d’enseignement scolaire du second degré et d’apprentissage des programmes « Enseignement scolaire public du second degré » et « Enseignement privé du premier et du second degrés ».
+- Une première distinction est opérée entre les crédits consacrés aux fonctions d’inspection, aux fonctions de direction et aux fonctions administratives, au prorata des ETPT des catégories de personnel concernées. Comme pour le premier degré, les missions d’inspection sont isolées (cf. supra). Les crédits évalués pour les missions d’inspection sont ventilés au prorata des ETPT d’enseignants sur les actions d’enseignement scolaire du second degré et d’apprentissage des programmes « Enseignement scolaire public du second degré » et « Enseignement privé du premier et du second degrés ».
 
-·     Les autres crédits sont ventilés sur les actions d’enseignement et d’apprentissage du programme « Enseignement scolaire public du second degré » :
+- Les autres crédits sont ventilés sur les actions d’enseignement et d’apprentissage du programme « Enseignement scolaire public du second degré » :
 
 - au prorata des ETPT d’enseignants pour les autres missions des personnels d’inspection,
 
@@ -676,7 +676,7 @@ Le modèle de déversement du PLF 2016 n’a pas été modifié par rapport à 2
 
 - Le programme 214 « Soutien de la politique de l’éducation nationale » est le programme support de la mission. Il regroupe les moyens transversaux qu’il n’est pas possible de ventiler au sein des programmes opérationnels.
 
-·    Dans un premier temps, sont isolés les crédits qui concourent à la mission « Recherche et enseignement supérieur » (moins de 3% du programme) :
+- Dans un premier temps, sont isolés les crédits qui concourent à la mission « Recherche et enseignement supérieur » (moins de 3% du programme) :
 
 - les crédits de rémunération des personnels de l’administration centrale affectés dans les directions ou structures du ministère de l’Éducation nationale en charge du pilotage et de la mise en œuvre de la mission « Recherche et enseignement supérieur »,
 
@@ -686,9 +686,9 @@ Le modèle de déversement du PLF 2016 n’a pas été modifié par rapport à 2
 
 L’évaluation de ces crédits s’appuie d’une part sur une analyse fonctionnelle de la masse salariale de l’administration centrale, d’autre part, sur une enquête nationale relative à la répartition des fonctions dans les services académiques (SERACA).
 
-·    La majeure partie des moyens du programme (soit environ 95% des crédits) est répartie entre les actions de politique publique des quatre programmes de la mission « Enseignement scolaire » au prorata du poids des crédits inscrits sur ces actions.
+- La majeure partie des moyens du programme (soit environ 95% des crédits) est répartie entre les actions de politique publique des quatre programmes de la mission « Enseignement scolaire » au prorata du poids des crédits inscrits sur ces actions.
 
-·    Les crédits relatifs aux fonctions d’état-major (cabinet du ministre, bureau du cabinet du ministre, fonctions d’inspection, de contrôle ou d’audit) ne sont pas déversés et demeurent sur l’action 1 du programme 214.
+- Les crédits relatifs aux fonctions d’état-major (cabinet du ministre, bureau du cabinet du ministre, fonctions d’inspection, de contrôle ou d’audit) ne sont pas déversés et demeurent sur l’action 1 du programme 214.
 
 <!-- p. 29 -->
 <!-- entete-page: PROGRAMME 140 -->
@@ -9439,9 +9439,7 @@ Source des données : MENESR- SG-SAAM Champ : France métropolitaine + DOM + COM
 
 - pour l’administration centrale tous les bâtiments (y compris les sites de DESCARTES, BESLON et de l’ESENESR) ;
 
-- pour les services déconcentrés les rectorats, les vice-rectorats, les directions des services départementaux de l’éducation nationale
-
-(DSDEN), les circonscriptions d’inspection de l’éducation nationale (IEN), le service interacadémique des examens et des concours (SIEC) et les centres d’information et d’orientation (CIO) d’État. Sont hors champs les logements, les parkings, les sites DRONISEP et CANOPE, les cités administratives (ces dernières relevant du programme 333 « Moyens mutualisés des administrations déconcentrées »). Les surfaces : SUN (surfaces utiles nettes) et SUB (surfaces utiles brutes) sont extraites de l’application Filoweb (base de données immobilières) pour les services déconcentrés et du SPSI de l’administration centrale. Les locaux d’archives sont comptabilisés en SUB et en SUN. Les salles de formation sont comptabilisées en SUB mais ne sont pas prises en compte dans les SUN. Ratio SUN / Poste de travail Compte tenu des limites présentées par la notion d’ETPT pour apprécier le taux d’occupation d’un bâtiment, le MENESR retient la notion de résidents (personnes physiques) comme base de calcul du ratio d'occupation pour l'indicateur dans l’attente de l’évolution de ses outils. Le recensement de ces effectifs résulte d’enquêtes déclaratives, via Filoweb. Le nombre de postes de travail correspond aux résidents administratifs des locaux retenus pour les calculs de surfaces ci-dessus exerçant une activité régulière, à temps complet ou partiel. Il s’agit des agents, des consultants, des personnels externes, des intérimaires, des stagiaires exclusion faite des agents techniques des services généraux (agents techniques de maintenance et d’exploitation, agents d’entretien, personnel de restauration, agents de sécurité, hôtesse d’accueil et d’orientation, agents courrier, jardiniers, reprographes, chauffeurs). Ratio entretien courant / SUB Dépenses (en CP) d’entretien courant des services déconcentrés et de l’administration centrale sur le programme 214 auquel s’ajoutent, pour l’administration centrale, le programme 309 « Entretien des bâtiments de l’État » et, marginalement, le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ». Ratio Entretien lourd / SUB (uniquement immobilier de bureaux en domanial) Dépenses (en CP) d’entretien lourd des services déconcentrés et de l’administration centrale sur le programme 214 auquel s’ajoutent le programme 723 « Contributions aux dépenses immobilières » et, pour l’administration centrale, le programme 309.
+- pour les services déconcentrés les rectorats, les vice-rectorats, les directions des services départementaux de l’éducation nationale (DSDEN), les circonscriptions d’inspection de l’éducation nationale (IEN), le service interacadémique des examens et des concours (SIEC) et les centres d’information et d’orientation (CIO) d’État. Sont hors champs les logements, les parkings, les sites DRONISEP et CANOPE, les cités administratives (ces dernières relevant du programme 333 « Moyens mutualisés des administrations déconcentrées »). Les surfaces : SUN (surfaces utiles nettes) et SUB (surfaces utiles brutes) sont extraites de l’application Filoweb (base de données immobilières) pour les services déconcentrés et du SPSI de l’administration centrale. Les locaux d’archives sont comptabilisés en SUB et en SUN. Les salles de formation sont comptabilisées en SUB mais ne sont pas prises en compte dans les SUN. Ratio SUN / Poste de travail Compte tenu des limites présentées par la notion d’ETPT pour apprécier le taux d’occupation d’un bâtiment, le MENESR retient la notion de résidents (personnes physiques) comme base de calcul du ratio d'occupation pour l'indicateur dans l’attente de l’évolution de ses outils. Le recensement de ces effectifs résulte d’enquêtes déclaratives, via Filoweb. Le nombre de postes de travail correspond aux résidents administratifs des locaux retenus pour les calculs de surfaces ci-dessus exerçant une activité régulière, à temps complet ou partiel. Il s’agit des agents, des consultants, des personnels externes, des intérimaires, des stagiaires exclusion faite des agents techniques des services généraux (agents techniques de maintenance et d’exploitation, agents d’entretien, personnel de restauration, agents de sécurité, hôtesse d’accueil et d’orientation, agents courrier, jardiniers, reprographes, chauffeurs). Ratio entretien courant / SUB Dépenses (en CP) d’entretien courant des services déconcentrés et de l’administration centrale sur le programme 214 auquel s’ajoutent, pour l’administration centrale, le programme 309 « Entretien des bâtiments de l’État » et, marginalement, le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ». Ratio Entretien lourd / SUB (uniquement immobilier de bureaux en domanial) Dépenses (en CP) d’entretien lourd des services déconcentrés et de l’administration centrale sur le programme 214 auquel s’ajoutent le programme 723 « Contributions aux dépenses immobilières » et, pour l’administration centrale, le programme 309.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -10471,9 +10469,7 @@ Cette action regroupe :
 
 - les crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…) ;
 
-- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération
-
-(DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers ;
+- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers ;
 
 - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en matière d’éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs » du présent programme ;
 
@@ -12805,7 +12801,7 @@ Ces moyens se répartissent en :
 
 - Moyens d’appui et de modernisation du système d’enseignement public (4 622 452 € en hors titre 2) : financement de l’établissement public national de Rambouillet, moyens attribués aux établissements nationaux pour l’appui aux EPLEFPA et la modernisation du système d’information de l’enseignement agricole. Sont également financés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 496 109 € en hors titre 2).
+- Réparation des accidents du travail des élèves et des étudiants (2 496 109 € en hors titre 2).
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -12928,7 +12924,7 @@ Ces moyens se répartissent principalement en :
 
 - Enseignement agricole privé à temps plein (227 917 193 € en titre 2 et 126 811 905 € en hors titre 2) Le code rural et de la pêche maritime (articles L. 813-8 et R. 813-38) dispose que l’État verse une subvention de fonctionnement aux établissements privés d’enseignement. Le ministère assure par ailleurs la rémunération des enseignants liés à l’État par un contrat de droit public ainsi que celle des documentalistes intégrés à l’équipe pédagogique.
 
-### • Enseignement agricole privé du rythme approprié (215 642 500 € en hors titre 2)
+- Enseignement agricole privé du rythme approprié (215 642 500 € en hors titre 2)
 
 <!-- p. 349 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 349 -->

@@ -143,9 +143,7 @@ Le groupe France Télévisions, dans un contexte économique particulièrement d
 
 - les crédits du programme 180 « Presse » s'élèvent à 516,1 M€ en CP. La principale évolution est liée à un changement de périmètre du programme 180, avec le transfert des crédits dédiés au transport postal de la presse précédemment inscrits au programme 134 de la mission « Économie » vers le programme 180 « Presse ». Le montant des crédits transférés s'élève ainsi à 143 M€ au PLF 2013 ;
 
-- les crédits du programme 334 inscrits au projet de loi de finances pour 2013 sont quasiment stables en AE
-
-(+0,49 %) et connaissent une légère décrue en CP (-2,53 %) par rapport à la loi de finances initiale pour 2012. Certaines dotations ont été ajustées afin de concilier l'impératif de maîtrise des dépenses publiques, le financement des priorités du ministère et le respect des engagements de l’État ;
+- les crédits du programme 334 inscrits au projet de loi de finances pour 2013 sont quasiment stables en AE (+0,49 %) et connaissent une légère décrue en CP (-2,53 %) par rapport à la loi de finances initiale pour 2012. Certaines dotations ont été ajustées afin de concilier l'impératif de maîtrise des dépenses publiques, le financement des priorités du ministère et le respect des engagements de l’État ;
 
 ### - les crédits alloués au programme 313 « Contribution à l’audiovisuel et à la diversité radiophonique »,
 
@@ -875,7 +873,7 @@ DÉPENSES D’INTERVENTION
 
 ### SOUS-ACTION 01 : AIDES À LA DIFFUSION (308,4 M€)
 
-### • Sous-action n° 1-1 : Aide au transport postal de la presse (249,4 M€)
+- Sous-action n° 1-1 : Aide au transport postal de la presse (249,4 M€)
 
 Le protocole d’accord signé le 23 juillet 2008 entre l’État, la presse et La Poste définit le cadre des relations entre la presse et La Poste pour le transport et la distribution de la presse jusqu’en 2015. L’État y confirme la mission de service public de transport postal de la presse confiée à La Poste et pérennise son engagement financier pour une durée, historiquement longue, de sept ans. L’État souhaite ainsi continuer à garantir le pluralisme de la presse et sa diffusion postale sur l’ensemble du territoire, à des tarifs compatibles avec les équilibres économiques des acteurs. Dans le cadre du nouveau protocole d’accord, des efforts sont demandés à la presse en termes d’augmentation tarifaire et à La Poste en termes de gain de productivité. Tout en proposant la création d’un tarif de service universel pour les éditeurs qui le souhaitent, le nouvel accord prévoit des tarifs différenciés pour la presse d’information politique et générale, qui contribue à la vitalité du débat démocratique dans notre pays. Afin de compenser les surcoûts de la mission de service public de transport postal de la presse, l’État s’engage à apporter à La Poste une contribution annuelle de 242 M€ de 2009 à 2011, puis de 232 M€ en 2012, 217 M€ en 2013, 200 M€ en 2014, 180 M€ en 2015. A partir de 2013, afin d'améliorer la lisibilité budgétaire, cette contribution, précédemment répartie entre le programme 180 « Presse »  de la mission « Médias, livre et industries culturelles » et le programme 134  « Développement des entreprises et de l’emploi » de la mission « Économie », est inscrite en totalité sur le programme 180 « Presse ». En 2013, 217,4 M€ sont ainsi financés sur le programme  « Presse ».
 
@@ -886,7 +884,7 @@ Par ailleurs, en raison du changement radical du contexte économique depuis la 
 
 Cette disposition exceptionnelle en réponse à la situation d’urgence de la presse écrite, n’a pas remis en cause l’accord signé le 23 juillet 2008 entre l’État, les éditeurs et La Poste. En conséquence, à l’instar de ce qui a été réalisé les années précédentes, les tarifs 2013 prévus par l’accord seront appliqués, mais les effets des hausses tarifaires (revalorisation et inflation) qui en résultent seront neutralisés pour tous les éditeurs sur la facture, via l’application d’une remise. En 2013, le manque à gagner pour la Poste est estimé à 32 M€. Ces crédits sont intégralement inscrits sur le programme « Presse ».
 
-### • Sous-action n° 1-2 : Réduction du tarif SNCF pour le transport de presse (4,5 M€)
+- Sous-action n° 1-2 : Réduction du tarif SNCF pour le transport de presse (4,5 M€)
 
 En application de l’article 41 du cahier des charges de la SNCF, approuvé par le décret n° 83-817 du 13 septembre 1983, l’État peut demander à la SNCF la fourniture de prestations de transport spécifiques, prévues par des conventions. Une convention déterminant les conditions de prise en charge par l’État d’une partie du coût du transport de la presse par la SNCF lie, chaque année, l’État à la SNCF. Le soutien de l’État est, depuis 2005, concentré sur l’acheminement des quotidiens d’information politique et générale dans le cadre d’un plan de transport annuel. Le système de tarification est construit sur les espaces mis à disposition pour le transport de la presse et réservés sur une base annuelle. Le coût annuel du transport des quotidiens pour 2013 est calculé avec l’hypothèse d’une réduction du nombre d’espaces dédiés au transport de presse mis à disposition par la SNCF et d'une stabilité du nombre de bénéficiaires. Plus d’une trentaine de quotidiens bénéficient des remises tarifaires accordées par la SNCF. En 2013, la participation de l’État au financement du plan de transport des quotidiens d’information politique et générale s’élèvera à 4,5 M€ (TTC) en raison de la décroissance prévisible du nombre d'exemplaires acheminés par train.
 
@@ -897,7 +895,7 @@ L’aide au portage fait partie des dispositifs d’aides fortement renforcés �
 <!-- p. 36 -->
 <!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### • Sous-action n° 1-4 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (16,9 M€)
+- Sous-action n° 1-4 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse (16,9 M€)
 
 En complément de l’aide au portage, le soutien massif au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif relatif à l’activité des vendeurs-colporteurs et porteurs de presse. Cette mesure conduit à exonérer de charges patronales les rémunérations des vendeurs-colporteurs et porteurs de presse afin de développer un réseau structuré de portage. Les bénéficiaires sont les vendeurs-colporteurs de presse et les porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées au sens de l'article 39 bis du code général des impôts et qui répondent aux conditions de l'article 72 de son annexe III. Cette exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l'activité de portage de presse. Le montant de la compensation à la sécurité sociale par le budget général est estimé pour 2013 à 16,9 M€. Ce montant s'appuie sur un nombre de porteurs de presse estimé à 15 610 pour la presse payante et 17 210 pour la presse gratuite, et sur un nombre moyen d'exemplaires portés mensuellement par porteur de 4 550 (3 440 pour la presse payante et 1 110 pour la presse gratuite). L'exonération de cotisations patronales, qui représente 28,1 % de l'assiette de cotisations, est estimée pour ce niveau moyen d'exemplaires portés à 55 € en moyenne par mois pour l'employeur s'agissant du portage de la presse payante, et à 32 € pour la presse gratuite.
 
@@ -911,7 +909,7 @@ En complément de l’aide au portage, le soutien massif au développement de ce
 
 ### SOUS-ACTION 02 : AIDES AU PLURALISME (12,0 M€)
 
-### • Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (9,2 M€)
+- Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (9,2 M€)
 
 L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires vise principalement à soutenir, d’une part, les titres qui, du fait de leur positionnement éditorial, bénéficient structurellement de recettes publicitaires faibles, et d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières.
 
@@ -933,7 +931,7 @@ Le montant total de crédits nécessaires pour financer, en 2013, les trois sect
 | TOTAL | 7 | 9 155 000 € | 1 307 857 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,4 M€)
+- Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces (1,4 M€)
 
 L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles. En 2010, le décret n° 2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, Polynésie française et dans les îles Wallis-et-Futuna a admis au bénéfice du fonds les journaux édités dans les collectivités d'outre-mer.
 
@@ -949,7 +947,7 @@ Si le nombre de bénéficiaires devait rester stable en 2013 par rapport à 2011
 | TOTAL | 16 | 1 400 000 € | 87 500 € |
 <!-- /tableau -->
 
-### • Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale (1,4 M€)
+- Sous-action n° 2-3 : Aide à la presse hebdomadaire régionale (1,4 M€)
 
 L’aide à la presse hebdomadaire régionale est destinée à conforter les titres de la presse hebdomadaire d'information politique et générale dont le maintien est indispensable au pluralisme d'expression et à la cohésion du tissu économique et social.
 
@@ -972,7 +970,7 @@ e section peuvent se cumuler avec les aides versées au titre de la 1ère . Le n
 
 ### SOUS-ACTION 03 : AIDES À LA MODERNISATION (76,1 M€)
 
-### • Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (19,7 M€)
+- Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale (19,7 M€)
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004 a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. S’agissant de la presse quotidienne nationale, le décret n° 2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse parisienne. La convention cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et la branche a été signée le 30 septembre 2005.
 
@@ -985,7 +983,7 @@ Le nombre d'allocataires prévus en 2013 s'élève à 238 pour la presse quotidi
 <!-- p. 39 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
-### • Sous-action n° 3-2 : Aide à de la distribution de la presse (18,9 M€)
+- Sous-action n° 3-2 : Aide à de la distribution de la presse (18,9 M€)
 
 L'aide à la modernisation de la distribution de la presse a été divisée en deux sections par le décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse.
 
@@ -1004,7 +1002,7 @@ Depuis 2008, les crédits destinés à cet objectif (d'un montant de 0,85 M€ e
 <!-- p. 40 -->
 <!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### • Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (4,0 M€)
+- Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (4,0 M€)
 
 L’aide à la modernisation des diffuseurs de presse a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro. Initialement centré sur les projets de rénovation de l’espace de vente (mobilier et équipements directement liés à la présentation de la presse), le dispositif a été élargi en décembre 2005 afin de soutenir également les projets de modernisation informatique, à travers l’installation ou la mise à jour de matériels (caisse enregistreuse, ordinateur, imprimante) et de logiciels permettant d’optimiser la gestion des produits de presse. Après les États généraux de la presse écrite, le dispositif a été réformé pour rendre l'aide plus incitative. Depuis 2009, le taux de la subvention représente ainsi 40 % du montant total hors taxe des dépenses prises en compte contre 30 % en 2008, avec un plafond fixé respectivement à 5 600 € pour les projets de modernisation de l’espace de vente et à 4 500 € pour les projets de modernisation informatique, contre 3 500 € en 2008. De même, un diffuseur de presse ayant déjà bénéficié d’une subvention pour un projet de modernisation informatique peut bénéficier, pour le même motif, d’une nouvelle aide quatre ans après la première attribution. L'aide à la modernisation des diffuseurs a pu bénéficier à la suite des États généraux de la presse écrite d'un effort financier exceptionnel de la part de l’État, qui a relevé le montant de la dotation budgétaire accordée au dispositif. Cet effort était consenti pour trois années, de 2009 à 2011 inclus. Depuis 2012, ce relèvement exceptionnel prend donc progressivement fin. Pour l'année 2013, le niveau de financement est ainsi ramené à 4 M€, frais de gestion inclus, après une dotation initiale de 6 M€ en 2012. Ainsi, avec une aide moyenne par projet évaluée en 2012 à 2 747 € (3 999 € pour les projets informatiques et 2 550 € pour les projets mobiliers), 1 362 subventions devraient être attribuées en 2013, pour un montant de 3,7 M€ hors frais de gestion.
 
@@ -1018,7 +1016,7 @@ L’aide à la modernisation des diffuseurs de presse a pour objet d’accompagn
 | TOTAL (frais de gestion inclus) | 1 362 | 4 000 000 € |  |
 <!-- /tableau -->
 
-### • Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (33,5 M€)
+- Sous-action n° 3-4 : Fonds stratégique pour le développement de la presse (33,5 M€)
 
 La création du fonds stratégique pour le développement de la presse par le décret n° 2012-484 du 13 avril 2012 résulte des travaux de l'instance de concertation sur la réforme des aides à la presse, réunie à l'initiative du ministre de la culture et de la communication à l'issue de la remise du rapport Cardoso en 2010. Ce fonds stratégique a été constitué par la fusion de plusieurs aides antérieures : le fonds de modernisation de la presse quotidienne et assimilée d’information politique et générale, le fonds d’aide au développement des services de presse en ligne ainsi que la 2
 

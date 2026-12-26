@@ -94,31 +94,21 @@ Ce rapport analyse les grandes tendances de la consommation d’espaces, ainsi q
 
 Le rapport met en évidence les points-clés suivants :
 
-▸ Après une diminution importante sur la période 2009-2015, puis une augmentation entre 2015
+- Après une diminution importante sur la période 2009-2015, puis une augmentation entre 2015 et 2016, la consommation d’espaces annuelle stagne entre 20 000 ha/an et 21 000 ha/an depuis 2019.
 
-et 2016, la consommation d’espaces annuelle stagne entre 20 000 ha/an et 21 000 ha/an depuis 2019.
+- La consommation d’espaces est majoritairement destinée à l’habitat (66 %).
 
-▸ La consommation d’espaces est majoritairement destinée à l’habitat (66 %).
+- La consommation d’espaces se localise principalement en bordure des aires urbaines et sur le littoral.
 
-▸ La consommation d’espaces se localise principalement en bordure des aires urbaines et sur le
+- Le phénomène est très concentré : 5 % des communes sont concernées par 37 % de la consommation d’espaces
 
-littoral.
+- Une partie de la consommation d’espaces est située dans des zones avec une dynamique démographique faible : 7 820 communes perdent des ménages tout en consommant de l’espace.
 
-▸ Le phénomène est très concentré : 5 % des communes sont concernées par 37 % de la
-
-consommation d’espaces
-
-▸ Une partie de la consommation d’espaces est située dans des zones avec une dynamique
-
-démographique faible : 7 820 communes perdent des ménages tout en consommant de l’espace.
-
-▸ 61,3 % de la consommation d’espaces est localisée dans des communes détendues (zonage
+- 61,3 % de la consommation d’espaces est localisée dans des communes détendues (zonage
 
 « C »).
 
-▸ Les communes rurales au sens de l’INSEE représentent 65,5 % de la consommation d’espaces
-
-entre 2014 et 2020, pour 20,8 % des nouveaux habitants et 28,8 % des nouveaux ménages.
+- Les communes rurales au sens de l’INSEE représentent 65,5 % de la consommation d’espaces entre 2014 et 2020, pour 20,8 % des nouveaux habitants et 28,8 % des nouveaux ménages.
 
 ###### 5 à 10 mots clés à retenir de l’étude
 
@@ -163,13 +153,9 @@ A partir de 2031, on raisonne en artificialisation nette. L'artificialisation ne
 
 L’objectif de ce rapport est à la fois :
 
-▸ D’analyser les grandes tendances de la consommation d’espaces, ainsi que les éléments de
+- D’analyser les grandes tendances de la consommation d’espaces, ainsi que les éléments de contexte permettant de mieux comprendre le phénomène pour mieux le limiter. Ces éléments sont réunis dans la synthèse de ce présent rapport, ainsi que dans des fiches synthétiques mises en accès sur le portail national de l’artificialisation.
 
-contexte permettant de mieux comprendre le phénomène pour mieux le limiter. Ces éléments sont réunis dans la synthèse de ce présent rapport, ainsi que dans des fiches synthétiques mises en accès sur le portail national de l’artificialisation.
-
-▸ De présenter des méthodes et indicateurs permettant aux acteurs d’analyser leur territoire à une
-
-maille locale. Ces indicateurs sont présentés dans le rapport détaillé.
+- De présenter des méthodes et indicateurs permettant aux acteurs d’analyser leur territoire à une maille locale. Ces indicateurs sont présentés dans le rapport détaillé.
 
 Le rapport est constitué de parties plus descriptives (parties 2, 4, 5 et 6), mais aussi de parties plus analytiques (parties 3,7 et 8).
 
@@ -196,13 +182,9 @@ La France s’est donc fixée, dans le cadre de la loi « Climat et résilience 
 
 L’objectif de ce rapport est à la fois :
 
-▸ D’analyser les grandes tendances de la consommation d’espaces, ainsi que les éléments de
+- D’analyser les grandes tendances de la consommation d’espaces, ainsi que les éléments de contexte permettant de mieux comprendre le phénomène pour mieux le limiter.
 
-contexte permettant de mieux comprendre le phénomène pour mieux le limiter.
-
-▸ De présenter des méthodes et indicateurs permettant aux acteurs d’analyser leur territoire à une
-
-maille locale tout en le resituant dans le cadre national.
+- De présenter des méthodes et indicateurs permettant aux acteurs d’analyser leur territoire à une maille locale tout en le resituant dans le cadre national.
 
 L’analyse couvre la période 2009-2023, c’est-à-dire plus précisément celle comprise entre le 1er janvier 2009 et le 1er janvier 2023.
 
@@ -212,40 +194,28 @@ Ce rapport sera complété par plusieurs fiches synthétiques, qui rappelleront 
 
 Le rapport met en évidence les points-clés suivants :
 
-▸ Après une diminution importante sur la période 2009-2015, puis une augmentation entre 2015
+- Après une diminution importante sur la période 2009-2015, puis une augmentation entre 2015 et 2016, la consommation d’espaces annuelle stagne entre 20 000 ha/an et 21 000 ha/an depuis 2019.
 
-et 2016, la consommation d’espaces annuelle stagne entre 20 000 ha/an et 21 000 ha/an depuis 2019.
+- Il est important d’analyser l’efficacité de la consommation d’espaces, à savoir le nombre de nouveaux ménages, habitants et emplois accueillis pour 1 hectare d’ENAF consommé. Cette efficacité augmente de manière modérée à l’échelle nationale, mais son évolution est très variable selon les territoires.
 
-▸ Il est important d’analyser l’efficacité de la consommation d’espaces, à savoir le nombre de
+- La consommation d’espaces est majoritairement destinée à l’habitat (66 %).
 
-nouveaux ménages, habitants et emplois accueillis pour 1 hectare d’ENAF consommé. Cette efficacité augmente de manière modérée à l’échelle nationale, mais son évolution est très variable selon les territoires.
+- La consommation d’espaces se localise principalement en bordure des aires urbaines et sur le littoral.
 
-▸ La consommation d’espaces est majoritairement destinée à l’habitat (66 %).
+- Le phénomène est très concentré : 5 % des communes sont concernées par 37 % de la consommation d’espaces. Il faut toutefois rappeler que quasiment toutes les communes consomment des espaces NAF : tous les territoires sont donc concernés par la problématique.
 
-▸ La consommation d’espaces se localise principalement en bordure des aires urbaines et sur le
-
-littoral.
-
-▸ Le phénomène est très concentré : 5 % des communes sont concernées par 37 % de la
-
-consommation d’espaces. Il faut toutefois rappeler que quasiment toutes les communes consomment des espaces NAF : tous les territoires sont donc concernés par la problématique.
-
-▸ Une partie de la consommation d’espaces est située dans des zones avec une dynamique
-
-démographique faible : 7 820 communes perdent des ménages tout en consommant de l’espace.
+- Une partie de la consommation d’espaces est située dans des zones avec une dynamique démographique faible : 7 820 communes perdent des ménages tout en consommant de l’espace.
 
 [^1]: 1 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets
 
 <!-- p. 7 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 7/73 -->
 
-▸ 61,3 % de la consommation d’espaces est localisée dans des communes détendues (zonage
+- 61,3 % de la consommation d’espaces est localisée dans des communes détendues (zonage
 
 « C »). Les communes rurales au sens de l’INSEE représentent 65,5 % de la consommation d’espaces entre 2014 et 2020, pour 20,8 % des nouveaux habitants et 28,8 % des nouveaux ménages.
 
-▸ Les principaux leviers pour limiter la consommation d’espaces sont l’augmentation du taux de
-
-renouvellement urbain et l’augmentation de la densité. Le potentiel de réduction de la consommation d’espaces doit être analysé territoire par territoire. En particulier, l’augmentation de la densité doit être accompagnée, notamment pour préserver et améliorer la qualité de vie locale.
+- Les principaux leviers pour limiter la consommation d’espaces sont l’augmentation du taux de renouvellement urbain et l’augmentation de la densité. Le potentiel de réduction de la consommation d’espaces doit être analysé territoire par territoire. En particulier, l’augmentation de la densité doit être accompagnée, notamment pour préserver et améliorer la qualité de vie locale.
 
 <!-- p. 8 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 8/73 -->
@@ -376,21 +346,15 @@ Dans le cadre du plan national biodiversité, le Cerema a produit en juillet 201
 
 Ces travaux sont accompagnés :
 
-▸ d’une définition de la consommation d'espaces telle que calculée à partir des Fichiers fonciers,
+- d’une définition de la consommation d'espaces telle que calculée à partir des Fichiers fonciers, ainsi que de quelques éléments sur les limites de cette source et sa comparaison avec d’autres sources de données,
 
-ainsi que de quelques éléments sur les limites de cette source et sa comparaison avec d’autres sources de données,
+- d’une méthodologie expliquant de manière détaillée comment est calculée la consommation d'espaces à partir des Fichiers fonciers3,
 
-▸ d’une méthodologie expliquant de manière détaillée comment est calculée la consommation
+- d’un visualiseur cartographique de la donnée et d’indicateurs communaux,
 
-d'espaces à partir des Fichiers fonciers3,
+- d’un tableau de bord dynamique en ligne reprenant les principaux indicateurs d’analyse à la maille souhaitée (commune, EPCI, département, région),
 
-▸ d’un visualiseur cartographique de la donnée et d’indicateurs communaux,
-
-▸ d’un tableau de bord dynamique en ligne reprenant les principaux indicateurs d’analyse à la
-
-maille souhaitée (commune, EPCI, département, région),
-
-▸ des données à la maille communale, librement téléchargeables.
+- des données à la maille communale, librement téléchargeables.
 
 Tous ces éléments, ainsi que d’autres (comparaison entre les bases de données, bibliographie, présentation du plan national biodiversité…) ont été centralisés sur le site https://artificialisation.developpement-durable.gouv.fr/
 
@@ -406,18 +370,14 @@ Le présent rapport traite principalement des données en flux, c’est-à-dire 
 
 Ce rapport est divisé en deux parties :
 
-▸ la synthèse reprend les principales conclusions du rapport, ainsi que les éléments de réflexion
-
-à destination des acteurs de l’aménagement du territoire ;
+- la synthèse reprend les principales conclusions du rapport, ainsi que les éléments de réflexion à destination des acteurs de l’aménagement du territoire ;
 
 2 Soient le Ministère de la transition écologique et solidaire, le Ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales et le Ministère de l’Agriculture et de l’Alimentation. 3 Bocquet M, Méthodologie de mesure de l’artificialisation à l’aide des Fichiers fonciers, août 2023. [en ligne] https://artificialisation.developpement-durable.gouv.fr/mesurer-la-consommation-despaces/methodologie-production-des-donnees
 
 <!-- p. 11 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 11/73 -->
 
-▸ le rapport détaillé présente les données dans un format plus brut, en détaillant plutôt les éléments
-
-de méthodologie permettant de créer les indicateurs.
+- le rapport détaillé présente les données dans un format plus brut, en détaillant plutôt les éléments de méthodologie permettant de créer les indicateurs.
 
 ##### 1.2.1 Les définitions utilisées dans le rapport
 
@@ -443,11 +403,11 @@ Ces effets sont différenciés selon le type d’aménagement et leur localisati
 
 Ce rapport analyse la consommation d’espaces à diverses échelles, allant de la plus large (le national) à la plus fine (communale), en passant par les mailles de la région, de l’EPCI et du SCOT. Pour chaque niveau seront présentés les éléments suivants :
 
-▸ nombre d’hectares consommés par entité pour la période 2009-2023,
+- nombre d’hectares consommés par entité pour la période 2009-2023,
 
-▸ répartition de cette consommation d’espaces entre habitat, activité et infrastructures,
+- répartition de cette consommation d’espaces entre habitat, activité et infrastructures,
 
-▸ analyse de l’évolution de la consommation d’espaces entre début et fin de période.
+- analyse de l’évolution de la consommation d’espaces entre début et fin de période.
 
 Selon les territoires, d’autres types d’analyses peuvent être développées.
 
@@ -464,13 +424,13 @@ Le rapport est constitué de parties descriptives (2, 4, 5 et 6) et analytiques 
 
 En 2023, sur le territoire hors DROM :
 
-▸ 3,97 % de la surface est non cadastrée,
+- 3,97 % de la surface est non cadastrée,
 
-▸ 96,03 % de la surface est cadastrée, et divisée ainsi :
+- 96,03 % de la surface est cadastrée, et divisée ainsi :
 
-▸ 93,03 % de la surface cadastrée est naturelle, agricole ou forestière,
+- 93,03 % de la surface cadastrée est naturelle, agricole ou forestière,
 
-▸ 6,97 % de la surface cadastrée est urbanisée.
+- 6,97 % de la surface cadastrée est urbanisée.
 
 Il faut cependant noter qu’une majeure partie du « non cadastré » est constituée de territoires urbanisés. En intégrant cette donnée, à un niveau national, le taux global d’urbanisation tel que calculé à partir des Fichiers fonciers est de 9,58 % (données 2014, France hors DROM)4.
 
@@ -580,15 +540,11 @@ Avec :
 
 Nous mettons ainsi en évidence 3 leviers pour limiter la consommation d’espaces en extension urbaine :
 
-▸ Diminuer la construction. La diminution de la construction ne semble cependant pas en accord
+- Diminuer la construction. La diminution de la construction ne semble cependant pas en accord avec d’autres politiques publiques. En particulier, les besoins en logement nécessaires pour répondre aux besoins de la population nécessitent a minima un maintien global de la construction. Il faut cependant garder en tête l’influence haussière de cet indicateur sur la consommation d’espaces.
 
-avec d’autres politiques publiques. En particulier, les besoins en logement nécessaires pour répondre aux besoins de la population nécessitent a minima un maintien global de la construction. Il faut cependant garder en tête l’influence haussière de cet indicateur sur la consommation d’espaces.
+- Augmenter le taux de renouvellement urbain9. A dire d’expert, ce taux semble actuellement être en augmentation. Cependant, à ce stade, nous n’avons pas de méthode fiable pour le mesurer. L’OCS GE, qui sera produite sur tout le territoire national d’ici à 2025, permettra de mieux répondre à cette question.
 
-▸ Augmenter le taux de renouvellement urbain9. A dire d’expert, ce taux semble actuellement
-
-être en augmentation. Cependant, à ce stade, nous n’avons pas de méthode fiable pour le mesurer. L’OCS GE, qui sera produite sur tout le territoire national d’ici à 2025, permettra de mieux répondre à cette question.
-
-###### ▸ Augmenter la densité des opérations.
+- Augmenter la densité des opérations.
 
 Ces leviers, et les possibilités pour atteindre le « zéro artificialisation nette », sont étudiées dans un rapport de France stratégie10.
 
@@ -620,11 +576,9 @@ Source : Sit@del locaux commencés, Fichiers fonciers 2009-2023
 
 Il est possible d’évaluer la trajectoire de la consommation d'espaces à travers l’évaluation de ces trois indicateurs (construction, renouvellement urbain, densité). En particulier, on peut dire que la consommation d'espaces est le fruit de deux forces contraires :
 
-▸ La construction, qui a tendance à pousser à la hausse la consommation,
+- La construction, qui a tendance à pousser à la hausse la consommation,
 
-▸ L’efficacité (densité et renouvellement urbain), qui a tendance à pousser à la baisse la
-
-consommation.
+- L’efficacité (densité et renouvellement urbain), qui a tendance à pousser à la baisse la consommation.
 
 On observe une tendance de fond à l’amélioration de l’efficacité de la construction : la France consomme de moins en moins d’espaces par rapport au volume de constructions, ce qui reflète les efforts croissants de recyclage et de densification urbaine. L’année 2023 vient confirmer cette tendance :  2537 m² de logements et de locaux d’activité ont été construits par hectare d’ENAF consommé, contre 1809 m² par hectare d’ENAF consommé en 2009.
 
@@ -652,13 +606,11 @@ Sources : Sit@del locaux commencés, Fichiers fonciers
 <!-- p. 22 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 22/73 -->
 
-▸ La première, au niveau national, montre notamment que 51 % de la consommation d’espaces
+- La première, au niveau national, montre notamment que 51 % de la consommation d’espaces
 
 ###### liée à l’habitat est portée par des opérations de moins de 8 logements par hectare12.
 
-▸ La deuxième, réalisée sur la région Hauts-de-France, mesure la contribution du logement social
-
-à la consommation d’espaces. Au cours de cette étude, il est observé que 33,6% des constructions sont réalisées en auto-promotion (opération d’un unique logement), avec des densités souvent inférieures aux opérations de 2 logements ou plus13.
+- La deuxième, réalisée sur la région Hauts-de-France, mesure la contribution du logement social à la consommation d’espaces. Au cours de cette étude, il est observé que 33,6% des constructions sont réalisées en auto-promotion (opération d’un unique logement), avec des densités souvent inférieures aux opérations de 2 logements ou plus13.
 
 En parallèle, au regard du poids prépondérant de l’habitat dans la consommation d'espaces, on constate que c’est surtout l’efficacité de l’habitat qui détermine la consommation d'espaces globale.
 
@@ -740,11 +692,11 @@ Les départements étant de taille comparable, les approches en % ou en nombre d
 
 De manière générale, la consommation d’espaces est située en grande partie autour des grandes agglomérations et des espaces littoraux. À l’inverse, les départements plus ruraux, ou avec une dynamique moins importante, consomment moins d’espaces. Parmi ceux-ci, on peut citer :
 
-▸ l’Est du pays, avec des territoires allant de l’Aisne au Jura ;
+- l’Est du pays, avec des territoires allant de l’Aisne au Jura ;
 
-▸ le massif central ;
+- le massif central ;
 
-▸ les Alpes, à l’exception de la Haute-Savoie.
+- les Alpes, à l’exception de la Haute-Savoie.
 
 Ces premiers éléments font apparaître une coupure géographique Est-ouest, et Nord-Sud : les territoires littoraux de l’Ouest et de la côte d’Azur montrent une forte consommation d’espaces. Il faut ajouter à cela les territoires avec une forte métropolisation (Rhône, Nord, Île-de-France).
 
@@ -764,11 +716,11 @@ Ces spécificités pourraient s’expliquer par divers éléments :
 <!-- p. 28 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 28/73 -->
 
-▸ l’habitat, sur ces territoires, est particulièrement dense.
+- l’habitat, sur ces territoires, est particulièrement dense.
 
-▸ La consommation d'espaces à usage d’activité est plus importante que d’autres territoires.
+- La consommation d'espaces à usage d’activité est plus importante que d’autres territoires.
 
-▸ La dynamique en termes d’habitat est plus faible que sur d’autres territoires.
+- La dynamique en termes d’habitat est plus faible que sur d’autres territoires.
 
 Ainsi, il serait nécessaire d’observer, territoire par territoire, quelles explications sont les plus probables.
 
@@ -785,13 +737,9 @@ période 2009-2023
 
 Les deux périmètres, SCOT et EPCI, ont ici leur pertinence :
 
-▸ les territoires de SCOT sont l’échelon de décision stratégique, qui permet de décider les enjeux
+- les territoires de SCOT sont l’échelon de décision stratégique, qui permet de décider les enjeux globaux de répartition de la consommation d’espaces ;
 
-globaux de répartition de la consommation d’espaces ;
-
-▸ les EPCI sont un des échelons de décision des PLUi, permettant de déterminer le zonage, et
-
-donc les terrains ouverts à l’urbanisation. En outre, ils peuvent disposer de l’instruction des autorisations d’urbanisme. En d’autres termes, ils disposent de tous les leviers permettant d’autoriser ou non la consommation d'espaces.
+- les EPCI sont un des échelons de décision des PLUi, permettant de déterminer le zonage, et donc les terrains ouverts à l’urbanisation. En outre, ils peuvent disposer de l’instruction des autorisations d’urbanisme. En d’autres termes, ils disposent de tous les leviers permettant d’autoriser ou non la consommation d'espaces.
 
 Ces deux échelons sont donc complémentaires.
 
@@ -819,37 +767,23 @@ La consommation d’espaces peut être ensuite reliée aux dynamiques du territo
 
 Ainsi, il est possible de classer les territoires selon 5 catégories :
 
-▸ les territoires « moyens », dont la dynamique et la consommation d’espaces sont proches de la
+- les territoires « moyens », dont la dynamique et la consommation d’espaces sont proches de la moyenne nationale (250 EPCI / 90 SCOT) ;
 
-moyenne nationale (250 EPCI / 90 SCOT) ;
+- territoire « dyna + / conso + » : les territoires avec une dynamique supérieure à la moyenne et une consommation d’espaces supérieure à la moyenne (275 EPCI / 97 SCOT) ;
 
-▸ territoire « dyna + / conso + » : les territoires avec une dynamique supérieure à la moyenne et
+- territoire « dyna - / conso - » : les territoires avec une dynamique inférieure à la moyenne et une consommation d’espaces inférieure à la moyenne (452 EPCI / 165 SCOT) ;
 
-une consommation d’espaces supérieure à la moyenne (275 EPCI / 97 SCOT) ;
+- territoire « dyna + / conso - » : les territoires avec une dynamique supérieure à la moyenne et une consommation d’espaces inférieure à la moyenne (183 EPCI / 61 SCOT) ;
 
-▸ territoire « dyna - / conso - » : les territoires avec une dynamique inférieure à la moyenne et une
-
-consommation d’espaces inférieure à la moyenne (452 EPCI / 165 SCOT) ;
-
-▸ territoire « dyna + / conso - » : les territoires avec une dynamique supérieure à la moyenne et
-
-une consommation d’espaces inférieure à la moyenne (183 EPCI / 61 SCOT) ;
-
-▸ territoire « dyna - / conso + » : les territoires avec une dynamique inférieure à la moyenne et une
-
-consommation d’espaces supérieure à la moyenne (90 EPCI / 37 SCOT).
+- territoire « dyna - / conso + » : les territoires avec une dynamique inférieure à la moyenne et une consommation d’espaces supérieure à la moyenne (90 EPCI / 37 SCOT).
 
 La méthode permettant d’évaluer cette dynamique, ainsi que les modalités de calcul des territoires « moyens », sont présentés en annexe 1. Ces indicateurs sont calculés à partir des données INSEE sur la période 2014-2020 (derniers chiffres disponibles). Nous comparerons donc la consommation d'espaces 2014 – 2020 aux données INSEE 2014 – 2020.
 
 Comme précisé précédemment, la consommation d'espaces est la résultante de deux facteurs, à savoir :
 
-▸ La pression exercée sur le territoire, qui peut aujourd’hui être approchée par des indicateurs de
+- La pression exercée sur le territoire, qui peut aujourd’hui être approchée par des indicateurs de dynamique (essentiellement via l’évolution du nombre de ménages et d’emplois). Par exemple, un nouveau ménage accueilli par un territoire nécessite une habitation : il s’agit d’une pression.
 
-dynamique (essentiellement via l’évolution du nombre de ménages et d’emplois). Par exemple, un nouveau ménage accueilli par un territoire nécessite une habitation : il s’agit d’une pression.
-
-▸ L’efficacité de l’urbanisation, c’est-à-dire la manière de répondre à cette pression. En suivant
-
-l’exemple précédent, une habitation peut se construire en extension ou en renouvellement urbain. De même, elle peut se construire sur un terrain de 200 m² ou de 1000 m². Selon les cas, la maison construite pourra donc produire 0 m², 200 m² ou 1000 m² de consommation d’espaces.
+- L’efficacité de l’urbanisation, c’est-à-dire la manière de répondre à cette pression. En suivant l’exemple précédent, une habitation peut se construire en extension ou en renouvellement urbain. De même, elle peut se construire sur un terrain de 200 m² ou de 1000 m². Selon les cas, la maison construite pourra donc produire 0 m², 200 m² ou 1000 m² de consommation d’espaces.
 
 Ainsi, les territoires à faible consommation et forte dynamique sont en pratique ceux ayant globalement une efficacité plus importante que la moyenne.
 
@@ -1048,13 +982,11 @@ INSEE)
 
 Il est donc possible de réaliser plusieurs comparaisons entre :
 
-▸ la consommation d'espaces et l’évolution de la population ;
+- la consommation d'espaces et l’évolution de la population ;
 
-▸ la consommation d'espaces due à l’habitat et l’évolution du nombre de ménages ;
+- la consommation d'espaces due à l’habitat et l’évolution du nombre de ménages ;
 
-▸ la consommation d'espaces totale et l’évolution des ménages + emplois. Dans ce cadre, on
-
-additionne l’évolution du nombre de ménages et celle de l’évolution du nombre d’emplois sous un nouvel indicateur, nommé M+E.
+- la consommation d'espaces totale et l’évolution des ménages + emplois. Dans ce cadre, on additionne l’évolution du nombre de ménages et celle de l’évolution du nombre d’emplois sous un nouvel indicateur, nommé M+E.
 
 Illustration 30 : Evolution des ménages + emplois au lieu de travail à une maille communale entre 2014 et 2020 (source :
 
@@ -1069,13 +1001,11 @@ INSEE)
 
 Cet indicateur se décline en 3 catégories :
 
-▸ Nombre de m² d’ENAF consommés pour un habitant supplémentaire. Une commune qui avait
+- Nombre de m² d’ENAF consommés pour un habitant supplémentaire. Une commune qui avait
 
 1000 habitants en 2012, 1200 habitants en 2017 et a consommé 2 ha sur la période aura donc consommé 100 m² d’espaces par habitant supplémentaire. Au niveau national, chaque nouvel habitant consomme 1041 m² d’espaces naturels, agricoles ou forestiers.
 
-▸ Nombre de m² d’ENAF dédiés à l’habitat par ménage supplémentaire : on ne considère ici que
-
-la consommation d'espaces à usage d’habitat. Au niveau national, 563 m² d’espaces naturels, agricoles ou forestiers à destination de l’habitat ont été consommé par nouveau ménage.M² d’ENAF consommés par ménage + emploi supplémentaire. Au niveau national, 603 m² a été consommé par nouvel emploi ou nouveau ménage
+- Nombre de m² d’ENAF dédiés à l’habitat par ménage supplémentaire : on ne considère ici que la consommation d'espaces à usage d’habitat. Au niveau national, 563 m² d’espaces naturels, agricoles ou forestiers à destination de l’habitat ont été consommé par nouveau ménage.M² d’ENAF consommés par ménage + emploi supplémentaire. Au niveau national, 603 m² a été consommé par nouvel emploi ou nouveau ménage
 
 Pour tous ces indicateurs, il peut y avoir des résultats négatifs : si un territoire consomme de l’espace tout en perdant des habitants, le résultat sera négatif. Dans toutes les cartes, les résultats négatifs (perte de ménages / population / ménages + emplois) ou nuls (pas de consommation d’espaces sur la commune) sont présentés dans des catégories à part.
 
@@ -1131,21 +1061,15 @@ Selon la définition de l’agence européenne de l’environnement, un territoi
 
 Cet indicateur a toutefois des limites, pour les raisons suivantes :
 
-▸ Comme précisé précédemment, la population n’est pas un indicateur pertinent de pression sur
+- Comme précisé précédemment, la population n’est pas un indicateur pertinent de pression sur un territoire.
 
-un territoire.
+- Les variations sont exprimées en pourcentage d’augmentation. Cependant, à un niveau communal, les variations de population peuvent être très importantes, notamment pour les petites communes.
 
-▸ Les variations sont exprimées en pourcentage d’augmentation. Cependant, à un niveau
-
-communal, les variations de population peuvent être très importantes, notamment pour les petites communes.
-
-▸ La consommation d’espaces est exprimée en % d’augmentation de la tache urbaine existante.
+- La consommation d’espaces est exprimée en % d’augmentation de la tache urbaine existante.
 
 En pratique, cela signifie qu’une commune déjà très urbanisée qui consomme ses derniers hectares d’espaces naturels aura un pourcentage d’étalement urbain très faible. En pratique, on pourrait au contraire considérer qu'il y a un enjeu à préserver les espaces non urbanisés lorsqu'ils sont peu nombreux.
 
-▸ Enfin, cet indicateur fixe une limite, en considérant qu’une augmentation de l’espace urbanisé
-
-égale ou inférieure à celle de la population serait vertueux.
+- Enfin, cet indicateur fixe une limite, en considérant qu’une augmentation de l’espace urbanisé égale ou inférieure à celle de la population serait vertueux.
 
 L'indicateur d'étalement urbain n'est donc pas celui que nous privilégions pour apprécier les dynamiques et les caractéristiques de la consommation d'espaces.
 
@@ -1174,11 +1098,11 @@ Il s’agira ici, pour chaque catégorie, de classer chaque commune selon une ty
 
 Au niveau national, au 1er janvier 2024, 73,8% des communes (soient 25 791) sont couvertes par un document d’urbanisme. Celles-ci se répartissent entre :
 
-▸ Cartes communales (5 094 communes, 14,6 % du total)
+- Cartes communales (5 094 communes, 14,6 % du total)
 
-▸ PLU communaux (12 229 communes, 35,0 % du total)
+- PLU communaux (12 229 communes, 35,0 % du total)
 
-▸ PLU intercommunaux (5 731 communes 16,4 % du total)
+- PLU intercommunaux (5 731 communes 16,4 % du total)
 
 A ces catégories s’ajoutent des PLUi sectoriels (2 731 communes, 7,8 % du total), et 6 POS28. Ces PLUi sectoriels sont des PLUi couvrant seulement une partie de l’intercommunalité. Il s’agit principalement de procédures réalisées dans un EPCI ayant fusionné par la suite. Ainsi, seules les communes de l’EPCI initial sont couvertes. Dans la suite de notre analyse, nous avons classé ces cas à part.
 
@@ -1220,19 +1144,19 @@ Le caractère rural ou urbain d’une commune s’évalue à l’aide de la gril
 
 Pour adapter le cadre européen au territoire français, l’INSEE a retravaillé la méthode pour subdiviser la densité intermédiaire en 3 niveaux, et les densités faibles en 3 niveaux et aboutir à une typologie en 7 niveaux de densité :
 
-▸ Grands centres urbains (densité forte) ;
+- Grands centres urbains (densité forte) ;
 
-▸ Centres urbains intermédiaires (densité intermédiaire) ;
+- Centres urbains intermédiaires (densité intermédiaire) ;
 
-▸ Petites villes (densité intermédiaire) ;
+- Petites villes (densité intermédiaire) ;
 
-▸ Ceintures urbaines (densité intermédiaire) ;
+- Ceintures urbaines (densité intermédiaire) ;
 
-▸ Bourgs ruraux (densité faible) ;
+- Bourgs ruraux (densité faible) ;
 
-▸ Rural à habitat dispersé (densité faible) ;
+- Rural à habitat dispersé (densité faible) ;
 
-▸ Rural à habitat très dispersé (densité faible) ;
+- Rural à habitat très dispersé (densité faible) ;
 
 Les communes classées dans les 3 derniers niveaux constituent la définition officielle du rural, qui regroupe :
 
@@ -1266,23 +1190,17 @@ Remarque : les communes rurales à habitat très dispersé perdent de la populat
 
 Le zonage « ABC » lié au logement donne une lecture de la consommation d’espaces basée sur la tension sur le marché du logement. Ce zonage développé par le Ministère en charge du Logement31 classe chaque commune selon la typologie suivante :
 
-▸ Zone A : agglomération de Paris (dont la zone Abis), la Côte d’Azur, la partie française de
+- Zone A : agglomération de Paris (dont la zone Abis), la Côte d’Azur, la partie française de l’agglomération genevoise, certaines agglomérations ou communes où les loyers et les prix des logements sont très élevés ;
 
-l’agglomération genevoise, certaines agglomérations ou communes où les loyers et les prix des logements sont très élevés ;
-
-▸ Zone A bis : comprend Paris et 75 communes des Yvelines, des Hauts de-Seine, de Seine-
+- Zone A bis : comprend Paris et 75 communes des Yvelines, des Hauts de-Seine, de Seine-
 
 Saint-Denis, du Val-de-Marne et du Val-d’Oise ;
 
-▸ Zone B1 : comprend certaines grandes agglomérations et certaines communes où les loyers et
+- Zone B1 : comprend certaines grandes agglomérations et certaines communes où les loyers et le prix des logements sont élevés, une partie de la grande couronne parisienne non située en zone Abis ou A, quelques villes chères, les départements d’Outre-Mer ;
 
-le prix des logements sont élevés, une partie de la grande couronne parisienne non située en zone Abis ou A, quelques villes chères, les départements d’Outre-Mer ;
+- Zone B2 : villes-centre de certaines grandes agglomérations, grande couronne autour de Paris non située en zones Abis, A et B1, certaines communes où les loyers et les prix des logements sont assez élevés, communes de Corse non situées en zones A ou B1 ;
 
-▸ Zone B2 : villes-centre de certaines grandes agglomérations, grande couronne autour de Paris
-
-non située en zones Abis, A et B1, certaines communes où les loyers et les prix des logements sont assez élevés, communes de Corse non situées en zones A ou B1 ;
-
-▸ Zone C : reste du territoire.
+- Zone C : reste du territoire.
 
 On considère que les zones A et B sont considérées comme "tendues" du point de vue de l'offre de logements, tandis que la zone C est considérée comme "détendue". Aujourd’hui, 61,4 % de la consommation d’espaces totale est localisée dans des communes considérées comme détendues du point de vue du logement. Cela monte à 65,7% si l’on ne s’intéresse qu’à la consommation d’espaces à usage d’habitat.
 
@@ -1354,13 +1272,13 @@ Une autre analyse possible est de classer la commune selon son éloignement au c
 
 On classe ainsi chaque commune selon la typologie suivante :
 
-▸ commune centre (commune la plus peuplée),
+- commune centre (commune la plus peuplée),
 
-▸ communes à moins de 7,5 km de la commune centre ,
+- communes à moins de 7,5 km de la commune centre ,
 
-▸ communes à moins de 15 km de la commune centre,
+- communes à moins de 15 km de la commune centre,
 
-▸ autres communes.
+- autres communes.
 
 ##### 7.5.1 Plus la commune s’éloigne du centre, plus la consommation d’espaces est à destination de l’habitat
 
@@ -1372,18 +1290,14 @@ Cet état de fait est valable quelle que soit la taille de l’AAV, et quelle qu
 
 Cependant, il faut noter plusieurs éléments :
 
-▸ les communes-centres répondent à leurs besoins, mais aussi à ceux des communes aux
-
-alentours.
+- les communes-centres répondent à leurs besoins, mais aussi à ceux des communes aux alentours.
 
 [^34]: 34 Par abus de langage, nous appelons ici « métropoles » les AAV de plus de 200 000 habitants.
 
 <!-- p. 64 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 64/73 -->
 
-▸ Le nombre de communes périurbaines est plus important, ce qui revient in fine à un impact
-
-global plus important. En d’autres termes, la commune centrale consommera 10 ha, mais les 10 communes aux alentours consommeront chacune 5 hectares : la consommation d'espaces par commune sera plus faible, mais le total plus élevé.
+- Le nombre de communes périurbaines est plus important, ce qui revient in fine à un impact global plus important. En d’autres termes, la commune centrale consommera 10 ha, mais les 10 communes aux alentours consommeront chacune 5 hectares : la consommation d'espaces par commune sera plus faible, mais le total plus élevé.
 
 Illustration 38 : Consommation d’espaces par rapport à l’éloignement par rapport au centre de l’AAV (France hors DOM)
 
@@ -1399,32 +1313,28 @@ Les indicateurs d’efficacité de l’urbanisation montrent en outre clairement
 
 De manière triviale, on peut rappeler que la consommation d’espaces d’une typologie de communes est la résultante de deux forces :
 
-▸ le nombre de communes concernées,
+- le nombre de communes concernées,
 
 <!-- p. 65 -->
 <!-- pied-page: Analyse de la consommation d’espaces Période du 1er janvier 2009 au 1er janvier 2023 Mai 2024 65/73 -->
 
-▸ la consommation par commune.
+- la consommation par commune.
 
 Ainsi :
 
-▸ les communes-centres sont peu nombreuses, mais ont une consommation très importante,
+- les communes-centres sont peu nombreuses, mais ont une consommation très importante,
 
-▸ la première couronne a une consommation par commune moyenne, mais avec un grand nombre
+- la première couronne a une consommation par commune moyenne, mais avec un grand nombre de communes impliquées,
 
-de communes impliquées,
-
-▸ la deuxième couronne a une consommation variable selon la taille de l’AAV : elle reste moyenne
-
-pour les grandes aires urbaines, mais baisse rapidement pour les plus petites.
+- la deuxième couronne a une consommation variable selon la taille de l’AAV : elle reste moyenne pour les grandes aires urbaines, mais baisse rapidement pour les plus petites.
 
 La consommation d'espaces est principalement portée dans l’ordre d’importance décroissante :
 
-▸ la première couronne,
+- la première couronne,
 
-▸ par la deuxième couronne,
+- par la deuxième couronne,
 
-▸ par la ville-centre.
+- par la ville-centre.
 
 En d’autres termes, on consomme de l’espace d’abord par extension du tissu bâti, puis dans des communes périurbaines plus lointaines.
 
@@ -1463,13 +1373,9 @@ La croissance du territoire est un indicateur hybride, construit à partir de la
 
 On utilise deux indicateurs :
 
-▸ La consommation d’espaces normalisée, (nombre d’hectares consommés entre 2009 et 2023
+- La consommation d’espaces normalisée, (nombre d’hectares consommés entre 2009 et 2023 divisé par la surface du SCOT).
 
-divisé par la surface du SCOT).
-
-▸ La dynamique (ou croissance) du territoire, indicateur hybride reprenant la croissance du nombre
-
-de ménages et d’emplois, entre 2014 et 2020.
+- La dynamique (ou croissance) du territoire, indicateur hybride reprenant la croissance du nombre de ménages et d’emplois, entre 2014 et 2020.
 
 Dans tous les cas, on compare ces données à la moyenne nationale. Les SCOT et EPCI d’Île-de-France, dont la taille, la dynamique et le territoire restent très particuliers, ont été exclus de cette classification.
 
@@ -1483,9 +1389,9 @@ Les SCOT et EPCI sont structurés en 5 classes. La première classe est la class
 
 Pour chaque SCOT et EPCI, nous disposons du taux de croissance du nombre d’emplois, et du taux de croissance du nombre de ménages. Nous constituons un indicateur hybride, égal à :
 
-▸ 0,62 x croissance ménages + 0,78 x croissance emploi pour les SCOTs
+- 0,62 x croissance ménages + 0,78 x croissance emploi pour les SCOTs
 
-▸ 0,62 x croissance ménages + 0,78 x croissance emploi pour les EPCI
+- 0,62 x croissance ménages + 0,78 x croissance emploi pour les EPCI
 
 Il s’agit donc d’une somme pondérée de pourcentage de croissance.
 

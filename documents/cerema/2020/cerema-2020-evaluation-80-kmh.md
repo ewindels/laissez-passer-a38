@@ -334,9 +334,7 @@ Deux objectifs stratégiques lui étaient également assignés3 :
 
 - inciter à la réduction de la vitesse moyenne pratiquée par les conducteurs,
 
-- lutter contre la vitesse excessive,
-
-ainsi que cinq objectifs intermédiaires :
+- lutter contre la vitesse excessive, ainsi que cinq objectifs intermédiaires :
 
 - inciter les conducteurs à faire moins de dépassement,
 
@@ -3306,15 +3304,11 @@ Questions d’efficacité : dans quelle mesure l’abaissement de la VMA à 80 k
 
 - le risque lié à la vitesse est compris par les usagers des routes concernées par la mesure,
 
-- le comportement de conduite des usagers est modifié (conduite apaisée),
-
-dans quelle mesure l’abaissement de la VMA à 80 km/h sur les routes bidirectionnelles contribue-t-elle à favoriser la lutte contre les vitesses excessives ?
+- le comportement de conduite des usagers est modifié (conduite apaisée), dans quelle mesure l’abaissement de la VMA à 80 km/h sur les routes bidirectionnelles contribue-t-elle à favoriser la lutte contre les vitesses excessives ?
 
 - la nouvelle limitation de vitesse est respectée,
 
-- l’écart entre la vitesse maximale autorisée et les excès de vitesse moyens relevés est réduit,
-
-dans quelle mesure l’abaissement de la VMA à 80 km/h sur les routes bidirectionnelles contribue-t-elle à favoriser la baisse de l’accidentalité ?
+- l’écart entre la vitesse maximale autorisée et les excès de vitesse moyens relevés est réduit, dans quelle mesure l’abaissement de la VMA à 80 km/h sur les routes bidirectionnelles contribue-t-elle à favoriser la baisse de l’accidentalité ?
 
 - le nombre d’accidents corporels survenus sur les routes bidirectionnelles est réduit,
 
@@ -3345,9 +3339,7 @@ Le Cerema avait annoncé au DSR le 2 octobre 2018 qu’il ne pourrait traiter qu
 
 Un véhicule en mouvement, comme tout mobile, est décrit à un instant donné t par sa position x(t). En observant l’objet entre deux temps très voisins t et t+dt, en découlent les notions :
 
-- de vitesse V(t), correspondant à la distance parcourue pendant dt : V=dx
-
-dt (1)
+- de vitesse V(t), correspondant à la distance parcourue pendant dt : V=dx dt (1)
 
 - d’accélération γ (t) correspondant à la variation de vitesse pendant ce même temps petit dt :
 
@@ -4349,11 +4341,11 @@ Le principe de la désaisonnalisation a été introduit dans la partie 3.2.5 - D
 
 Grâce à la désaisonnalisation, il est possible :
 
-• d’analyser, de décrire et d’expliquer la chronologie des événements survenus dans le passé
+- d’analyser, de décrire et d’expliquer la chronologie des événements survenus dans le passé
 
-• de situer dans cette perspective les nouvelles données qui surviennent
+- de situer dans cette perspective les nouvelles données qui surviennent
 
-• d’en tirer des stratégies pour le futur, voire de proposer des prédictions avec leur seuil de fiabilité (estimation des erreurs de prédiction).
+- d’en tirer des stratégies pour le futur, voire de proposer des prédictions avec leur seuil de fiabilité (estimation des erreurs de prédiction).
 
 La méthode proposée, bien adaptée au cas de l’étude de valeurs mensuelles, procède en quatre étapes.
 
@@ -4676,11 +4668,9 @@ Or, les variables d’accidentalité X (« Acc, Tués, BG, BL)  étant poissonni
 
 où :
 
-• X est la moyenne mesurée,
+- X est la moyenne mesurée,
 
 2 1 α − t est la valeur de la loi de Student à n-1 degrés de liberté de loi de probabilité 1 − n T telle que
-
-•
 
 2 1 1 α α − = ≤
 
@@ -4688,9 +4678,9 @@ où :
 
 2 1 ) (
 
-• * σest la variance de la population
+- * σest la variance de la population
 
-• n est la taille de l’échantillon
+- n est la taille de l’échantillon
 
 Cette formule n’est valable que si X suit une loi normale, ou lorsque n est assez grand pour que l’on puisse faire une approximation (cas de grands nombres où le théorème central limite s’applique). Elle n’est donc pas applicable en général pour les études d’accidentologie, et tout particulièrement pour la présente évaluation, puisque l’estimation de l’espérance mathématique annuelle est faite à partir de la moyenne de cinq années de données (n=5).
 
@@ -4704,15 +4694,13 @@ On démontre que l’intervalle de confiance du paramètre λ d’une variable a
 
 où :
 
-• n désigne le nombre d’observations et S leur somme,
+- n désigne le nombre d’observations et S leur somme,
 
-• ) ( 2 2 α χS est le quantile d’ordre α de la loi du χ2 à 2S degrés de libertés, c’est à dire que
+- ) ( 2 2 α χS est le quantile d’ordre α de la loi du χ2 à 2S degrés de libertés, c’est à dire que
 
 2 / ) ( 2 2 α χ = < S X P ,
 
-• ) 1 ( 2 ) 1 ( 2 α χ − + S est le quantile d’ordre 1-α de la loi du  χ2 à 2(S+1)  degrés de libertés, c’est à dire
-
-que 2 / ) ( 2 ) 1 ( 2 α χ = > + S X P ,  X suivant une loi du χ2 à 2(S+1) degrés de libertés
+- ) 1 ( 2 ) 1 ( 2 α χ − + S est le quantile d’ordre 1-α de la loi du χ2 à 2(S+1) degrés de libertés, c’est à dire que 2 / ) ( 2 ) 1 ( 2 α χ = > + S X P , X suivant une loi du χ2 à 2(S+1) degrés de libertés
 
 <!-- p. 118 -->
 <!-- pied-page: Évaluation mesure 80 km/h – 116 – juillet 2020 -->

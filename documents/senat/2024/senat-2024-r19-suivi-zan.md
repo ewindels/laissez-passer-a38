@@ -130,11 +130,11 @@ De fait, les objectifs généraux de sobriété foncière introduits par la loi 
 
 ## 2. Des modalités de fixation des objectifs de réduction de l’artificialisation trop rigides qui échouent à prendre en compte les réalités territoriales
 
-⇨ L’article 191 de la loi Climat-résilience a fixé des objectifs très ambitieux de réduction de l’artificialisation des sols (« zéro artificialisation nette » en 2050, avec un objectif intermédiaire de réduction de moitié du rythme d’artificialisation sur la période 2021-2031 par rapport à la décennie 2011-2021). Ces objectifs, directement inspirés des propositions de la Convention citoyenne pour le climat (CCC), ont malheureusement été définis sans véritable étude d’impact.
+- L’article 191 de la loi Climat-résilience a fixé des objectifs très ambitieux de réduction de l’artificialisation des sols (« zéro artificialisation nette » en 2050, avec un objectif intermédiaire de réduction de moitié du rythme d’artificialisation sur la période 2021-2031 par rapport à la décennie 2011-2021). Ces objectifs, directement inspirés des propositions de la Convention citoyenne pour le climat (CCC), ont malheureusement été définis sans véritable étude d’impact.
 
 La France est d’ailleurs le seul pays de l’Union européenne à avoir fixé dans la loi de tels objectifs chiffrés de réduction de l’artificialisation, et ce alors même que son taux d’artificialisation est très inférieur à celui de l’Allemagne ou du Royaume-Uni, et comparable à celui de l’Italie5.
 
-⇨ Ces objectifs ont d’une part été déterminés de façon arithmétique, sans aucune prise en compte des réalités et dynamiques locales. Le raisonnement selon lequel l’artificialisation constatée pendant la décennie 2011-2021 permettrait de refléter les dynamiques à l’œuvre dans les territoires et pourrait sur ce fondement être arbitrairement réduite de moitié, est doublement fautif. Au niveau local d’abord, il ne permet pas de prendre en compte les problématiques et contraintes locales. Les spécificités des territoires ruraux, des communes littorales ou de montagne ont ainsi été ignorées, et les communes vertueuses, qui avaient déjà volontairement réduit leur consommation d’espace avant 2021, ont été lourdement pénalisées. Cette injustice doit être corrigée.
+- Ces objectifs ont d’une part été déterminés de façon arithmétique, sans aucune prise en compte des réalités et dynamiques locales. Le raisonnement selon lequel l’artificialisation constatée pendant la décennie 2011-2021 permettrait de refléter les dynamiques à l’œuvre dans les territoires et pourrait sur ce fondement être arbitrairement réduite de moitié, est doublement fautif. Au niveau local d’abord, il ne permet pas de prendre en compte les problématiques et contraintes locales. Les spécificités des territoires ruraux, des communes littorales ou de montagne ont ainsi été ignorées, et les communes vertueuses, qui avaient déjà volontairement réduit leur consommation d’espace avant 2021, ont été lourdement pénalisées. Cette injustice doit être corrigée.
 
 [^1]: 1 Étude de la Fédération nationale des SCoT (FedeScot), mars-avril 2024. 2 Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbain. 3 Loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement de l’aménagement et du numérique.
 
@@ -153,7 +153,7 @@ Cette lacune avait été identifiée dès l’origine par le Sénat, qui est par
 
 Pour le groupe de suivi, le principe même de la fixation d’un objectif à l’échelon national, décliné ensuite territorialement de manière descendante, pose une difficulté de principe.
 
-⇨ Le groupe de suivi relève une autre incohérence dommageable à l’atteinte de l’objectif de préservation de la qualité des sols, à savoir l’approche binaire et donc sans nuance retenue par la loi Climat-résilience, et à sa suite le décret « Nomenclature » du 27 novembre 2023, entre surfaces artificialisées et surfaces non artificialisées. Cette approche réductrice ne permet pas de prendre en compte la diversité des qualités et des propriétés des sols et, partant, leur capacité à rendre des services écosystémiques et leurs potentiels agronomiques.
+- Le groupe de suivi relève une autre incohérence dommageable à l’atteinte de l’objectif de préservation de la qualité des sols, à savoir l’approche binaire et donc sans nuance retenue par la loi Climat-résilience, et à sa suite le décret « Nomenclature » du 27 novembre 2023, entre surfaces artificialisées et surfaces non artificialisées. Cette approche réductrice ne permet pas de prendre en compte la diversité des qualités et des propriétés des sols et, partant, leur capacité à rendre des services écosystémiques et leurs potentiels agronomiques.
 
 [^1]: 1 Étude de la FedeScot précitée.
 
@@ -171,7 +171,7 @@ Bien que l’approche par la qualité des sols implique une appréhension comple
 <!-- p. 10 -->
 <!-- entete-page: - 10 - -->
 
-⇨ De manière plus générale, le groupe de suivi déplore que la stratégie de réduction de l’artificialisation ait été élaborée « en silo », ce qui s’illustre notamment par son insuffisante articulation avec les autres objectifs environnementaux et climatiques de la France. Si la préservation des sols permet de maintenir leur potentiel de séquestration de carbone, mais aussi de réduire substantiellement les émissions de gaz à effet de serre induites par le secteur de la construction en encourageant les requalifications de bâtiments existant, mettre en œuvre trop rigoureusement et sans discernement cette stratégie constituerait sans aucun doute un frein à la réalisation d’autres politiques publiques de décarbonation et de préservation de l’environnement, comme le déploiement d’industries « vertes », d’infrastructures de production ou de transport d’énergies renouvelables ou encore le développement de modes de transports décarbonés.
+- De manière plus générale, le groupe de suivi déplore que la stratégie de réduction de l’artificialisation ait été élaborée « en silo », ce qui s’illustre notamment par son insuffisante articulation avec les autres objectifs environnementaux et climatiques de la France. Si la préservation des sols permet de maintenir leur potentiel de séquestration de carbone, mais aussi de réduire substantiellement les émissions de gaz à effet de serre induites par le secteur de la construction en encourageant les requalifications de bâtiments existant, mettre en œuvre trop rigoureusement et sans discernement cette stratégie constituerait sans aucun doute un frein à la réalisation d’autres politiques publiques de décarbonation et de préservation de l’environnement, comme le déploiement d’industries « vertes », d’infrastructures de production ou de transport d’énergies renouvelables ou encore le développement de modes de transports décarbonés.
 
 Les souplesses et aménagements prévus dans les textes en vigueur (exemption, dans certaines configurations, pour la production d’énergie photovoltaïque, possibilité de mutualiser à l’échelle nationale les surfaces artificialisées nécessaires aux projets industriels d’intérêt majeur pour la transition écologique ou appartenant aux secteurs des technologies favorables au développement durable, etc.) sont manifestement insuffisants. Si les grands projets (gigafactories, Grand Projet ferroviaire du Sud-Ouest…) sont de manière générale assez bien identifiés, c’est plus rarement le cas des projets de moindre envergure (petites lignes de chemin de fer, postes électriques de moins de 220 kV, sous-traitants d’industries « vertes »…), pourtant essentiels tant au dynamisme des territoires qu’à l’atteinte de nos engagements nationaux en matière de transition verte.
 
@@ -190,7 +190,7 @@ B. DES DIFFICULTÉS DE MISE EN ŒUVRE PERSISTANTES
 
 ## 1. Une loi difficilement intelligible, dont les paramètres ont tardé à être explicités
 
-⇨ Le groupe de suivi n’a cessé de recueillir des témoignages des difficultés éprouvées par les élus locaux à comprendre et s’approprier les obligations nouvelles qui leur incombent en matière de réduction de l’artificialisation des sols et le rôle respectif des différentes strates de collectivités territoriales. Les nouvelles définitions et métriques introduites par la loi Climat-résilience d’août 2021 nécessitaient un accompagnement pédagogique qui a fait cruellement défaut, des explicitations et des « modes d’emploi » que l’État a tardé à mettre à leur disposition, alors même que la période de référence pour atteindre le premier objectif de réduction de moitié de l’artificialisation d’ici 2031 a débuté dès la promulgation de la loi, en août 2021.
+- Le groupe de suivi n’a cessé de recueillir des témoignages des difficultés éprouvées par les élus locaux à comprendre et s’approprier les obligations nouvelles qui leur incombent en matière de réduction de l’artificialisation des sols et le rôle respectif des différentes strates de collectivités territoriales. Les nouvelles définitions et métriques introduites par la loi Climat-résilience d’août 2021 nécessitaient un accompagnement pédagogique qui a fait cruellement défaut, des explicitations et des « modes d’emploi » que l’État a tardé à mettre à leur disposition, alors même que la période de référence pour atteindre le premier objectif de réduction de moitié de l’artificialisation d’ici 2031 a débuté dès la promulgation de la loi, en août 2021.
 
 Les retards dans la publication des décrets d’application de la loi Climat-résilience n’ont en outre pas permis aux collectivités de s’approprier leur contenu suffisamment en amont des prises de décision concernant la territorialisation des enveloppes d’artificialisation, ni de mettre en place une véritable stratégie de développement et d’aménagement du territoire tenant compte de ces nouveaux paramètres.
 
@@ -213,7 +213,7 @@ Là encore, cette complexité nourrit le sentiment d’une réforme technocratiq
 
 ## 2. Un accompagnement défaillant des collectivités par l’État
 
-⇨ Le groupe de suivi prend acte des efforts de pédagogie déployés par la direction de l’habitat, de l’urbanisme et des paysages (DHUP), et relayés par les services déconcentrés de l’État (circulaire du 31 janvier 2024, guide et fascicules explicatifs détaillés à destination des élus et des techniciens, déploiement d’une offre de formation en ligne et en présentiel, y compris à l’utilisation de l’outil OCS GE2…).
+- Le groupe de suivi prend acte des efforts de pédagogie déployés par la direction de l’habitat, de l’urbanisme et des paysages (DHUP), et relayés par les services déconcentrés de l’État (circulaire du 31 janvier 2024, guide et fascicules explicatifs détaillés à destination des élus et des techniciens, déploiement d’une offre de formation en ligne et en présentiel, y compris à l’utilisation de l’outil OCS GE2…).
 
 [^1]: 1 Contribution d’élu local aux travaux du groupe de suivi. 2 Occupation du sol à grande échelle.
 
@@ -224,13 +224,13 @@ Il constate néanmoins que l’application de la réforme et la compréhension d
 
 De même, l’accès des collectivités à leurs propres données de consommation demeure insatisfaisant, des écarts de comptabilisation très significatifs étant fréquemment observés entre les données locales, quand elles existent, et les données fournies par l’État (outils MonDiagArtif et Observatoire de l’artificialisation).
 
-⇨ De manière plus générale, de nombreux élus ont fait part aux membres du groupe de suivi de l’absence regrettable de dialogue avec les services de l’État. En dépit de la circulaire du 31 janvier 2024, plus de 80 % d’entre eux ne constatent aucune inflexion concrète sur le terrain, et plus de 90 % ne connaissent pas le référent « ZAN » nommé par l’État dans leur département1.
+- De manière plus générale, de nombreux élus ont fait part aux membres du groupe de suivi de l’absence regrettable de dialogue avec les services de l’État. En dépit de la circulaire du 31 janvier 2024, plus de 80 % d’entre eux ne constatent aucune inflexion concrète sur le terrain, et plus de 90 % ne connaissent pas le référent « ZAN » nommé par l’État dans leur département1.
 
 Le groupe de suivi déplore également les cas de zèle manifestement excessif des services de l’État qui lui ont été rapportés, dans l’évaluation du rapport de compatibilité entre les plans locaux d’urbanisme (PLU(i)) et les schémas de cohérence territoriale (SCoT), sur le fondement d’une prise en compte anticipée des objectifs « ZAN », en minorant exagérément les prévisions de croissance démographique et en déconsidérant les efforts des collectivités pour attirer activités et nouveaux habitants. Une telle attitude est extrêmement décourageante pour les élus, confrontés à des injonctions contradictoires : faire vivre leurs territoires et cesser toute artificialisation au motif de leur dynamisme insuffisant lors de la décennie passée.
 
 Un approfondissement du dialogue est absolument nécessaire pour assurer l’acceptabilité de la politique de réduction de l’artificialisation des sols, non seulement auprès des élus, mais aussi auprès du grand public : il est essentiel que les élus comme l’administration soient en mesure d’expliquer cette politique, faute de quoi le « ZAN » pourrait conduire à une crise analogue à celle des « gilets jaunes ».
 
-⇨ Le groupe de suivi appelle les pouvoirs publics à mettre fin au manque persistant d’appréhension et de compréhension par les services de l’État des réalités locales, ainsi qu’au déficit d’anticipation des besoins des territoires. Les services de l’État ne semblent raisonner que par projection des dynamiques démographiques et économiques passées, sans prendre en compte les recompositions territoriales à l’œuvre, à différentes échelles, ni anticiper les effets de politiques d’attractivité volontaristes tant au niveau national (efforts en faveur de la réindustrialisation par exemple) qu’au niveau local. Ce phénomène est aggravé par le fait que, dans plusieurs territoires, les élus interrogés ont fait état d’une « distribution »
+- Le groupe de suivi appelle les pouvoirs publics à mettre fin au manque persistant d’appréhension et de compréhension par les services de l’État des réalités locales, ainsi qu’au déficit d’anticipation des besoins des territoires. Les services de l’État ne semblent raisonner que par projection des dynamiques démographiques et économiques passées, sans prendre en compte les recompositions territoriales à l’œuvre, à différentes échelles, ni anticiper les effets de politiques d’attractivité volontaristes tant au niveau national (efforts en faveur de la réindustrialisation par exemple) qu’au niveau local. Ce phénomène est aggravé par le fait que, dans plusieurs territoires, les élus interrogés ont fait état d’une « distribution »
 
 [^1]: 1 Résultats de la consultation en ligne des élus locaux menée en mai 2024 par le groupe de suivi.
 
@@ -241,7 +241,7 @@ des enveloppes d’artificialisation aux collectivités locales par les services
 
 À l’échelle nationale également, l’État refuse de jouer son rôle d’aménageur et de stratège en participant à l’effort de rééquilibrage du territoire national, alors qu’une mise en œuvre raisonnée des objectifs de protection des sols pourrait devenir un atout pour de nombreux territoires en déprise, peu attractifs ou riches en friches.
 
-⇨ Enfin, malgré le travail d’accompagnement de qualité effectué par les différents opérateurs de l’État (Agence nationale de la cohésion des territoires (ANCT), Cerema, Banque des territoires…), le soutien en ingénierie fourni n’est pas à la hauteur des enjeux, obligeant trop souvent les collectivités à recourir à de coûteux services de conseil privés. L’ANCT, dont la vocation est précisément d’accompagner les collectivités dépourvues d’ingénierie, n’a manifestement pas les moyens humains et financiers pour se mettre au service de l’ensemble des collectivités, qui tirent pourtant les plus grands bénéfices de l’appui de ses services.
+- Enfin, malgré le travail d’accompagnement de qualité effectué par les différents opérateurs de l’État (Agence nationale de la cohésion des territoires (ANCT), Cerema, Banque des territoires…), le soutien en ingénierie fourni n’est pas à la hauteur des enjeux, obligeant trop souvent les collectivités à recourir à de coûteux services de conseil privés. L’ANCT, dont la vocation est précisément d’accompagner les collectivités dépourvues d’ingénierie, n’a manifestement pas les moyens humains et financiers pour se mettre au service de l’ensemble des collectivités, qui tirent pourtant les plus grands bénéfices de l’appui de ses services.
 
 ## II. LA FEUILLE DE ROUTE : SOUTENIR VÉRITABLEMENT LES
 
@@ -353,7 +353,7 @@ Le groupe de suivi abordera également la question du développement et du renfo
 
 ## 2. Des pistes de réforme plus structurantes à expertiser
 
-## • Le calendrier de modification des documents d’urbanisme
+## Le calendrier de modification des documents d’urbanisme
 
 La loi du 20 juillet 2023 a permis d’allonger de neuf mois le délai de modification des Sraddet, désormais fixé à novembre 2024. Ce report était indispensable pour permettre aux régions de prendre en compte les différents facteurs de territorialisation et appliquer les dégrèvements.
 
@@ -378,7 +378,7 @@ Pour éviter cet écueil, le groupe de suivi pourrait ainsi recommander de déca
 
 Des dispositions transitoires devraient le cas échéant être prévues afin d’éviter un phénomène de « ruée vers l’artificialisation », avant l’entrée en vigueur de règles plus strictes.
 
-## • Les projets d’envergure nationale ou européenne (PENE)
+## Les projets d’envergure nationale ou européenne (PENE)
 
 La première liste des PENE, publiée le 9 juin 2024, représente plus de 11 870 hectares, sur les 12 500 hectares disponibles pour le territoire national sur la période 2021-2031. Si l’ensemble de cette surface n’a pas vocation à être artificialisée dans l’année à venir, il demeure probable que ce forfait sera dépassé avant 2031.
 
@@ -389,7 +389,7 @@ Cette enveloppe non limitative apparaît donc largement une fiction. Dès lors, 
 
 En outre, le principe même du double filtre de l’éligibilité des projets par rapport à une liste fixée dans la loi, et de l’inscription de chaque projet individuellement sur un arrêté ministériel, est source de complexité, d’allongement des délais et d’insécurité juridique, pour les collectivités comme pour les porteurs de projets et rassemble tous les ingrédients d’une compétition malsaine entre les territoires quant à leur capacité à défendre leur cause auprès des administrations centrales. Une simplification de ce mécanisme doit être envisagée.
 
-## • Le « ZAN », un leurre ?
+## Le « ZAN », un leurre ?
 
 Plus fondamentalement, le groupe de suivi entend s’interroger sur les objectifs et la trajectoire pour la période postérieure à 2031. La loi Climat-résilience pose en effet un objectif extrêmement ambitieux de « zéro artificialisation nette » à l’horizon 2050, mais sans déterminer de trajectoire de réduction de l’artificialisation après 2031. En instaurant une trajectoire trentenaire mal calibrée et impossible à tenir à fiscalité constante, cette mesure défendue par la Convention citoyenne pour le climat, qui a rendu ses travaux en juin 2020 constitue en réalité un « cadeau empoisonné » pour le législateur, les élus locaux et l’ensemble des acteurs de l’urbanisme.
 
@@ -856,7 +856,7 @@ Table ronde
 
 - CDC habitat : M. Thierry LAGET, directeur général adjoint, et Mme Anne FREMONT, directrice des affaires publiques ;
 
-## • VLG conseil : M. Vincent LE GRAND, président ;
+- VLG conseil : M. Vincent LE GRAND, président ;
 
 - Société d’études d’urbanisme et d’architecture (Seura) : M. David MANGIN, architecte et urbaniste, associé co-gérant ;
 

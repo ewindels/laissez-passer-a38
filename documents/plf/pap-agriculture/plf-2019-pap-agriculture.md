@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -5593,15 +5596,15 @@ Répartition budgétaire par axes du budget géré par le bureau de la formation
 
 | Libellé axe | % |
 | --- | --- |
-| • Plans locaux de formation d’administration centrale | 2 % |
-| › • Programme de formation continue AC | 7 % |
-| › • Programme national de formation | 20 % |
-| › • Actions de formation de l’enseignement agricole | 48 % |
-| › • Accompagnement des réformes | 7 % |
-| › • Fonctionnement du réseau FORMCO | 3 % |
-| › • Formation management | 5 % |
-| › • Professionnalisation des jurys de concours | 2 % |
-| › • Préparation aux examens et concours | 6 % |
+| Plans locaux de formation d’administration centrale | 2 % |
+| › Programme de formation continue AC | 7 % |
+| › Programme national de formation | 20 % |
+| › Actions de formation de l’enseignement agricole | 48 % |
+| › Accompagnement des réformes | 7 % |
+| › Fonctionnement du réseau FORMCO | 3 % |
+| › Formation management | 5 % |
+| › Professionnalisation des jurys de concours | 2 % |
+| › Préparation aux examens et concours | 6 % |
 <!-- /tableau -->
 
 <!-- p. 156 -->

@@ -208,7 +208,11 @@ Cette extrapolation est rendue possible grâce à la bonne couverture des décla
 
 Pour en savoir plus :
 
-▪ Revenus et patrimoines des foyers les plus aisés en France ▪ Montant de dividendes record en 2024 ▪ Impôt sur le revenu : tranches et taux d'imposition 2025 ▪ Principales nouveautés IR 2024 ▪ Comment fonctionne le prélèvement forfaitaire unique (PFU)
+- Revenus et patrimoines des foyers les plus aisés en France
+- Montant de dividendes record en 2024
+- Impôt sur le revenu : tranches et taux d'imposition 2025
+- Principales nouveautés IR 2024
+- Comment fonctionne le prélèvement forfaitaire unique (PFU)
 
 Directrice de la publication : Amélie Verdier
 

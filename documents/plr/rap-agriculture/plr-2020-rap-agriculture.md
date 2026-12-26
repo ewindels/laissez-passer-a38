@@ -1582,11 +1582,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 815 720 740 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2248,11 +2244,11 @@ L'exonération est limitée à une durée maximum de 119 jours ouvrés consécut
 
 Dans le contexte lié au renforcement des allègements généraux de cotisations sur les bas salaires mis en place par la LFSS pour 2018 et in fine au réexamen des dispositifs d’exonération spécifiques dans le cadre de la LFSS pour 2019, un dispositif transitoire a été mis en place pour les années 2019-2020, consistant à aligner le champ des cotisations exonérées sur celui des allègements généraux renforcés et à modifier le plateau d'exonération dans les conditions suivantes :
 
-· exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019),
+- exonération totale pour une rémunération mensuelle inférieure ou égale à 1,2 SMIC mensuel (1,25 SMIC avant 2019),
 
-· puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019),
+- puis dégressive pour les rémunérations comprises entre 1,2 SMIC mensuel et 1,6 SMIC (1,5 SMIC avant 2019),
 
-· et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
+- et enfin, nulle pour une rémunération mensuelle égale ou supérieure à 1,6 SMIC.
 
 En 2020, la compensation au titre du dispositif TODE correspondant au surplus d’exonération lié au maintien d’un plateau d’exonération totale à 1,2 SMIC par rapport aux allègements généraux, opérée sur le programme 149 s'élève à 124 988 449 €, soit une sur-consommation en AE et CP de 8 M€ par rapport aux crédits LFI.
 
@@ -6140,11 +6136,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 27 072 972 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9165,11 +9157,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 9 768 233 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

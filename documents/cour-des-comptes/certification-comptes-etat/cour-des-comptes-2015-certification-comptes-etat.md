@@ -870,9 +870,7 @@ au 31 décembre 2015 de 2,8 Md€.
 
 \193. Le dispositif actuel de détection de pertes de valeur ne couvre que les cas exceptionnels résultant d’événements s’apparentant à la force majeure et ne peut suffire à recenser toutes celles qui sont susceptibles d’intervenir à la clôture de l’exercice. Plusieurs indices de perte de valeur, qui auraient dû conduire à un ajustement à la baisse de la valeur des biens concernés, n’ont ainsi pas été pris en compte en fin d’exercice, aboutissant, compte tenu des spécificités des biens du ministère et des enjeux correspondants, à une incertitude significative. Cela s’applique en particulier :
 
-- au dispositif d’aide aux garnisons restructurées introduit par la loi
-
-no 2008-1425 du 27 décembre 2008, qui offre la possibilité aux communes concernées par les fermetures de sites militaires d’acquérir des immeubles domaniaux au prix symbolique d’un euro ;
+- au dispositif d’aide aux garnisons restructurées introduit par la loi no 2008-1425 du 27 décembre 2008, qui offre la possibilité aux communes concernées par les fermetures de sites militaires d’acquérir des immeubles domaniaux au prix symbolique d’un euro ;
 
 - aux biens immobiliers faisant l’objet d’accords ou de contrats de cession, qui se traduisent le plus souvent par des moins-values certaines. Il s’agit en particulier des biens faisant l’objet de contrats de redynamisation de sites de défense signés les années précédentes ;
 

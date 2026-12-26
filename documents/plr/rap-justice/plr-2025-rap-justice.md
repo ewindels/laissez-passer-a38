@@ -2611,11 +2611,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 2 228 289 831 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5213,11 +5209,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 6 751 592 445 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7618,11 +7610,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 87 860 589 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8907,11 +8895,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8990,9 +8974,11 @@ Les crédits consommés pour l’aide juridictionnelle se décomposent de la man
 
 Les dépenses de l’action « aide juridictionnelle » concernent : 1 – Les avocats qui ont été rétribués, via les caisses des règlements pécuniaires des avocats (CARPA), pour leurs interventions :
 
-●À l’occasion d’un contentieux porté devant une juridiction, d’une médiation ou d’un divorce par consentement mutuel sous seing privé, ● Au cours de gardes à vue, de retenues et d’auditions libres, ●En matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
+●À l’occasion d’un contentieux porté devant une juridiction, d’une médiation ou d’un divorce par consentement mutuel sous seing privé,
 
-● En matière d’assistance aux détenus ; 2 – Les autres auxiliaires de justice rétribués pour leurs interventions à l’occasion d’un contentieux porté devant une juridiction ; 3 – Des barreaux pour la mise en œuvre d’une convention locale relative à l’aide juridique ;
+- Au cours de gardes à vue, de retenues et d’auditions libres, ●En matière de médiation et composition pénales et lors de présentations devant le procureur de la République,
+
+- En matière d’assistance aux détenus ; 2 – Les autres auxiliaires de justice rétribués pour leurs interventions à l’occasion d’un contentieux porté devant une juridiction ; 3 – Des barreaux pour la mise en œuvre d’une convention locale relative à l’aide juridique ;
 
 4 – L’UNCA (Union nationale des caisses des règlements pécuniaires des avocats – CARPA) pour sa contribution à la fourniture de données concernant la rétribution des avocats. La décomposition des crédits d’intervention consommés en 2025 par types de bénéficiaires est la suivante :
 
@@ -11758,11 +11744,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 195 111 416 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13835,11 +13817,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 4 408 896 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

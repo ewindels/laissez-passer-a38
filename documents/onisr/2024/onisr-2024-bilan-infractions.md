@@ -6152,9 +6152,7 @@ Source : ANTAI (au 11/04/2025)
 
 En 2024, 652 454 contraventions ont été relevées concernant l’usage de distracteurs en conduisant :
 
-- 590 030 pour usage d’un téléphone tenu en main
-
-(503 342 par les FO et 86 688 par les PM) ;
+- 590 030 pour usage d’un téléphone tenu en main (503 342 par les FO et 86 688 par les PM) ;
 
 - 61 762 pour conduite d’un véhicule avec port à l’oreille d’un dispositif susceptible d’émettre du son (48 833 par les FO et 17 929 par les PM) ;
 

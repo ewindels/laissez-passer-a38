@@ -121,9 +121,9 @@ MISSION
 
 ### Les deux programmes qui la composent sont les suivants :
 
-### • le programme 129 « Coordination du travail gouvernemental » ;
+- le programme 129 « Coordination du travail gouvernemental » ;
 
-### • le programme 308 « Protection des droits et libertés ».
+- le programme 308 « Protection des droits et libertés ».
 
 A compter du projet de loi de finances pour 2020, la mission « Direction de l’action du Gouvernement » connaît en effet un recentrage de son périmètre : le programme 333 « Moyens mutualisés des administrations déconcentrées », qui regroupait principalement les emplois de direction des SGAR et des directions départementales interministérielles, les crédits de fonctionnement courant des directions départementales interministérielles et des directions régionales, les crédits immobiliers de la majeure partie des services de l’Etat dans les territoires, est désormais supprimé. Ces moyens sont désormais repris au sein d’un nouveau programme 354 « Administration territoriale de l’Etat » de la mission « Administration générale et territoriale de l’Etat », au côté des crédits et des emplois du réseau des préfectures et sous-préfectures (anciennement suivis sur le programme 307 « Administration territoriale », lui aussi supprimé).
 
@@ -133,11 +133,11 @@ A compter du projet de loi de finances pour 2020, la mission « Direction de l�
 
 - sept autorités administratives indépendantes : le Défenseur des droits, la commission nationale de l’informatique et des libertés (CNIL), le contrôleur général des lieux de privation de liberté (CGLPL), la commission d’accès aux documents administratifs (CADA), la commission nationale de contrôle des techniques de renseignement (CNCTR), la commission du secret de la défense nationale (CSDN) et la haute autorité pour la transparence de la vie publique (HATVP);
 
-### • une autorité publique indépendante : le conseil supérieur de l’audiovisuel (CSA) ;
+- une autorité publique indépendante : le conseil supérieur de l’audiovisuel (CSA) ;
 
-### • le comité consultatif national d’éthique pour les sciences de la vie et de la sante (CCNE) ;
+- le comité consultatif national d’éthique pour les sciences de la vie et de la sante (CCNE) ;
 
-### • la commission nationale consultative des droits de l’homme (CNCDH).
+- la commission nationale consultative des droits de l’homme (CNCDH).
 
 ### La stratégie de la mission « Direction de l’action du Gouvernement » s'articulera en 2020 autour des priorités suivantes :
 
@@ -392,25 +392,25 @@ Sous la responsabilité du Secrétaire général du Gouvernement, le programme 1
 
 ### Les orientations principales du programme sont les suivantes :
 
-### • soutenir efficacement le Premier ministre dans l’exercice de sa fonction de direction de l’action du Gouvernement ;
+- soutenir efficacement le Premier ministre dans l’exercice de sa fonction de direction de l’action du Gouvernement ;
 
 - relever les défis de la modernisation de l’État, en intensifiant la culture de la performance dans le périmètre des services du Premier ministre et en développant les mutualisations de moyens, notamment à la suite du regroupement immobilier de quinze services ou autorités indépendantes au sein de l'immeuble Ségur-Fontenoy depuis le second semestre 2017.
 
 ### Dans cette perspective, la stratégie de performance du programme s’articule autour de sept objectifs qui traduisent la diversité du champ d’application des missions dévolues aux services du Premier ministre et les enjeux de modernisation qui les concernent :
 
-### • favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes ;
+- favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes ;
 
-### • améliorer l’information du citoyen sur les actions du Gouvernement ;
+- améliorer l’information du citoyen sur les actions du Gouvernement ;
 
-### • améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies ;
+- améliorer la coordination des actions interministérielles de lutte contre les drogues et les toxicomanies ;
 
-### • éclairer la décision politique en offrant une expertise reconnue ;
+- éclairer la décision politique en offrant une expertise reconnue ;
 
-### • améliorer la sécurité et la performance des systèmes d’information de l’État ;
+- améliorer la sécurité et la performance des systèmes d’information de l’État ;
 
-### • accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers ;
+- accompagner les administrations dans leur transformation et la simplification de leurs relations avec les usagers ;
 
-### • optimiser le coût et la gestion des fonctions support.
+- optimiser le coût et la gestion des fonctions support.
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Coordination du travail gouvernemental Programme n° 129 19 -->
@@ -1658,11 +1658,11 @@ En 2020, le programme "Coordination du travail gouvernemental" fait l'objet des 
 
 Les crédits de titre 2 font l'objet de transferts sortants à hauteur de 38 ETPT et de 3 069 644 €, se décomposant comme suit :
 
-♦ 36 ETPT et 2 929 474 € à destination du programme 216 "Conduite et pilotage des politiques de l'intérieur" au titre du transfert au ministère de l'Intérieur des agents de la sous-direction du pilotage des services déconcentrés de la direction des services administratifs et financiers des services du Premier ministre, dans la perspective de la fusion en PLF 2020 des programmes 333 "Moyens mutualisés des administrations déconcentrées" et 307 "Administration territoriale" ;
+- 36 ETPT et 2 929 474 € à destination du programme 216 "Conduite et pilotage des politiques de l'intérieur" au titre du transfert au ministère de l'Intérieur des agents de la sous-direction du pilotage des services déconcentrés de la direction des services administratifs et financiers des services du Premier ministre, dans la perspective de la fusion en PLF 2020 des programmes 333 "Moyens mutualisés des administrations déconcentrées" et 307 "Administration territoriale" ;
 
-♦ 1 ETPT et 60 170 € à destination du programme 216 "Conduite et pilotage des politiques de l'intérieur" au titre de la prise en charge du soutien et de l'assistance auprès des Directions départementales interministérielles (DDI) assurée par la direction des services administratifs et financiers des services du Premier ministre et reprise par la direction de l'évaluation de la performance et des affaires financières et immobilières du ministère de l'Intérieur dans le cadre de la fusion des programmes 333 "Moyens mutualisés des administrations déconcentrées" et 307 "Administration territoriale" ;
+- 1 ETPT et 60 170 € à destination du programme 216 "Conduite et pilotage des politiques de l'intérieur" au titre de la prise en charge du soutien et de l'assistance auprès des Directions départementales interministérielles (DDI) assurée par la direction des services administratifs et financiers des services du Premier ministre et reprise par la direction de l'évaluation de la performance et des affaires financières et immobilières du ministère de l'Intérieur dans le cadre de la fusion des programmes 333 "Moyens mutualisés des administrations déconcentrées" et 307 "Administration territoriale" ;
 
-♦ 1 ETPT et 80 000 € à destination du programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative" au titre du transfert à la direction de la jeunesse, de l'éducation populaire et de la vie associative (DJEPVA) des missions du haut-commissaire à l'engagement civique.
+- 1 ETPT et 80 000 € à destination du programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative" au titre du transfert à la direction de la jeunesse, de l'éducation populaire et de la vie associative (DJEPVA) des missions du haut-commissaire à l'engagement civique.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
@@ -1671,11 +1671,11 @@ Les crédits de titre 2 font également l'objet de transferts entrants à hauteu
 
 1 882 584 €, se décomposant comme suit :
 
-♦ 4 ETPT et 328 600 € en provenance des programmes 624 "Pilotage et ressources humaines" de la DILA et 310 "Appui à la sécurisation des projets numériques" dans le cadre du transfert de la plateforme d'échange et de confiance (PEC) à destination de la direction interministérielle du numérique et du système d'information et de communication de l'Etat (DINSIC) ;
+- 4 ETPT et 328 600 € en provenance des programmes 624 "Pilotage et ressources humaines" de la DILA et 310 "Appui à la sécurisation des projets numériques" dans le cadre du transfert de la plateforme d'échange et de confiance (PEC) à destination de la direction interministérielle du numérique et du système d'information et de communication de l'Etat (DINSIC) ;
 
-♦ 6 ETPT et 685 584 € en provenance des programmes 305 "Stratégie économique et fiscale", 217 "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables", 172 "Recherches scientifiques et technologiques pluridisciplinaires" et 150 "Formations supérieures et recherche universitaire" au titre de leur contribution à la création du Haut Conseil pour le climat ;
+- 6 ETPT et 685 584 € en provenance des programmes 305 "Stratégie économique et fiscale", 217 "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables", 172 "Recherches scientifiques et technologiques pluridisciplinaires" et 150 "Formations supérieures et recherche universitaire" au titre de leur contribution à la création du Haut Conseil pour le climat ;
 
-♦ 10 ETPT et 868 400 € en provenance du programme 152 "Gendarmerie nationale" au titre de la prise en charge des gendarmes antérieurement mis à disposition du Secrétariat général de la défense et de la sécurité nationale (SGDSN) par le ministère de l'Intérieur.
+- 10 ETPT et 868 400 € en provenance du programme 152 "Gendarmerie nationale" au titre de la prise en charge des gendarmes antérieurement mis à disposition du Secrétariat général de la défense et de la sécurité nationale (SGDSN) par le ministère de l'Intérieur.
 
 Au total, le solde des transferts entrants et sortants sur le programme 129 s'élève à - 18 ETPT et - 1 187 060 € de crédits de titre 2 dont 170 161 € de crédits hors CAS "Pensions".
 
@@ -1685,11 +1685,11 @@ Les crédits hors titre 2 font l'objet d'un transfert sortant à hauteur de 160 
 
 Les crédits hors titre 2 font l'objet de transferts entrants à hauteur de 810 000 € en AE et CP, se décomposant comme suit :
 
-♦ 540 000 € en AE et CP au titre du financement du Haut-Conseil pour le Climat, créé par le décret n° 2019-439 du 14 mai 2019, en provenance du programme 174 « Énergie, climat et après-mines » ;
+- 540 000 € en AE et CP au titre du financement du Haut-Conseil pour le Climat, créé par le décret n° 2019-439 du 14 mai 2019, en provenance du programme 174 « Énergie, climat et après-mines » ;
 
-♦ 170 000 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » au titre du transfert d’1 ETPT de l'Observatoire des jeux à l'Observatoire français des drogues et toxicomanie (OFDT) ainsi que pour la réalisation d'études ;
+- 170 000 € en AE et CP en provenance du programme 218 « Conduite et pilotage des politiques économiques et financières » au titre du transfert d’1 ETPT de l'Observatoire des jeux à l'Observatoire français des drogues et toxicomanie (OFDT) ainsi que pour la réalisation d'études ;
 
-♦ 100 000 € en AE et CP en provenance du programme 216 « Conduite et pilotage des politiques de l'intérieur » afin d'abonder la subvention accordée par la DILCRAH au Mémorial de la Shoah.
+- 100 000 € en AE et CP en provenance du programme 216 « Conduite et pilotage des politiques de l'intérieur » afin d'abonder la subvention accordée par la DILCRAH au Mémorial de la Shoah.
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1736,18 +1736,18 @@ Pour 2020, le plafond d’emplois du programme 129 s’élève à 2 964 ETPT, e
 
 Le schéma d'emplois du programme 129 s'élève à + 48 ETP pour 2020 et correspond aux éléments suivants :
 
-♦ la création de 42 ETP au titre du renforcement des moyens de l'Agence nationale de la sécurité des systèmes d'information (ANSSI) ;
+- la création de 42 ETP au titre du renforcement des moyens de l'Agence nationale de la sécurité des systèmes d'information (ANSSI) ;
 
-♦ la création de 13 ETP au titre de la poursuite du renforcement des moyens du GIC, suite à l'adoption de la loi n° 2015-912 du 24 juillet 2015 relative au renseignement  ;
+- la création de 13 ETP au titre de la poursuite du renforcement des moyens du GIC, suite à l'adoption de la loi n° 2015-912 du 24 juillet 2015 relative au renseignement ;
 
-♦ la création de 5 ETP dans le cadre de la mise en œuvre de la nouvelle stratégie nationale de communication gouvernementale du SIG ;
+- la création de 5 ETP dans le cadre de la mise en œuvre de la nouvelle stratégie nationale de communication gouvernementale du SIG ;
 
-♦ la création de 5 ETP à la DINSIC afin d’accompagner le projet de renforcement de la résilience du RIE et la mise en œuvre de son programme « tech.gouv » ;
+- la création de 5 ETP à la DINSIC afin d’accompagner le projet de renforcement de la résilience du RIE et la mise en œuvre de son programme « tech.gouv » ;
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-♦ la suppression de 17 ETP au titre de la participation à l'effort de maîtrise des dépenses publique, dont   - 2 ETP au sein des commissions rattachées aux services du Premier ministre, -9 ETP au CGSP, - 2 ETP à la MILDECA et - 4 ETP à la DSAF.
+- la suppression de 17 ETP au titre de la participation à l'effort de maîtrise des dépenses publique, dont - 2 ETP au sein des commissions rattachées aux services du Premier ministre, -9 ETP au CGSP, - 2 ETP à la MILDECA et - 4 ETP à la DSAF.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3625,11 +3625,11 @@ L'impact en 2020 du schéma d'emplois 2020, soit -3 ETP, se traduira par une dim
 
 ### L'Ordre de la Légion d'honneur est placé sous l'autorité du Grand Chancelier, nommé par le Président de la République, Grand maître de l'Ordre. Il est composé :
 
-### • de la grande chancellerie chargée de la gestion des ordres nationaux (Légion d'honneur et Ordre national du Mérite) et de la médaille militaire ;
+- de la grande chancellerie chargée de la gestion des ordres nationaux (Légion d'honneur et Ordre national du Mérite) et de la médaille militaire ;
 
-### • du musée consacré à l'histoire des ordres et des décorations,
+- du musée consacré à l'histoire des ordres et des décorations,
 
-### • des maisons d'éducation qui assurent l'éducation des filles, petites-filles et arrière-petites-filles des décorés des ordres nationaux et de la médaille militaire ainsi que des filles et petites-filles de légionnaires étrangers.
+- des maisons d'éducation qui assurent l'éducation des filles, petites-filles et arrière-petites-filles des décorés des ordres nationaux et de la médaille militaire ainsi que des filles et petites-filles de légionnaires étrangers.
 
 ### Le décret n°2016-949 du 12 juillet 2016 portant création de la médaille nationale de reconnaissance aux victimes du terrorisme a élargi les missions de la Grande chancellerie.
 
@@ -3844,11 +3844,11 @@ Compte tenu de la spécificité de ce programme, l’élaboration d’une strat�
 
 ### Pour l’année 2020, ces objectifs peuvent se décliner en ces termes :
 
-### • défendre et protéger efficacement les droits et les libertés ;
+- défendre et protéger efficacement les droits et les libertés ;
 
-### • éclairer la décision politique en offrant une expertise reconnue ;
+- éclairer la décision politique en offrant une expertise reconnue ;
 
-### • optimiser la gestion des fonctions support.
+- optimiser la gestion des fonctions support.
 
 Toutes les entités du programme disposent d’un dispositif de performance. Le libellé des objectifs, volontairement large, offre une grande transversalité au programme. Avec les objectifs « Défendre et protéger efficacement les droits et les libertés » et « Optimiser la gestion des fonctions support », la performance de la plupart des autorités administratives indépendantes est mesurée par des indicateurs transversaux.
 
@@ -5126,16 +5126,16 @@ Pour 2020, le plafond d'emplois du programme 308 "Protection des droits et liber
 
 Le schéma d’emplois pour 2020 est de + 19 ETP et correspond aux éléments suivants :
 
-♦ la création de 10 ETP afin de répondre aux nouvelles exigences européennes en matière de données personnelles et à l’accroissement des missions de la CNIL ;
+- la création de 10 ETP afin de répondre aux nouvelles exigences européennes en matière de données personnelles et à l’accroissement des missions de la CNIL ;
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 135 -->
 
-♦ la création de 5 ETP afin que la Haute autorité pour la transparence de la vie publique puisse notamment assurer de nouvelles missions de contrôle pour le répertoire des représentants d’intérêts et dans le cadre de missions nouvelles confiées à la HATVP par la loi de transformation de la fonction publique ;
+- la création de 5 ETP afin que la Haute autorité pour la transparence de la vie publique puisse notamment assurer de nouvelles missions de contrôle pour le répertoire des représentants d’intérêts et dans le cadre de missions nouvelles confiées à la HATVP par la loi de transformation de la fonction publique ;
 
-♦ la création de 3 ETP pour développer le réseau territorial du Défenseur des droits par le biais de délégués territoriaux ;
+- la création de 3 ETP pour développer le réseau territorial du Défenseur des droits par le biais de délégués territoriaux ;
 
-♦ la création d'1 ETP à la Commission d'accès aux documents administratifs dans le cadre de la poursuite de l'extension de son champ de compétences prévu par la loi pour une République numérique.
+- la création d'1 ETP à la Commission d'accès aux documents administratifs dans le cadre de la poursuite de l'extension de son champ de compétences prévu par la loi pour une République numérique.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 

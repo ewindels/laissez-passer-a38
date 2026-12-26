@@ -25,8 +25,6 @@ errata: []
 
 ##### Décembre 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
@@ -82,8 +80,6 @@ errata: []
 - Annexes — p. 93
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
@@ -110,8 +106,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 Le présent rapport est issu d’une enquête conduite sur le fondement
 
 de l’article L.143 6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
-
-⁂
 
 Un premier rapport sur la création et la mise en œuvre du pass Culture publié en 2023 a conduit la Cour à formuler une recommandation visant à « évaluer l’impact du pass Culture pour réfléchir à de potentiels ajustements du dispositif ». Cette recommandation s’adressait à la société pass Culture et au ministère de la culture et fixait 2024 comme horizon temporel pour la mettre en œuvre.
 
@@ -146,8 +140,6 @@ PROCÉDURES ET MÉTHODES
 
 Enfin, deux déplacements ont été organisés avec l’appui des directions régionales des affaires culturelles (DRAC) Bretagne et Grand Est respectivement à Rennes et à Metz, afin de rencontrer les équipes des DRAC, les équipes territoriales du pass Culture, des acteurs culturels offreurs, des jeunes bénéficiaires du dispositif, ainsi que des représentants des rectorats.
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré, le 7 octobre 2024, par la troisième chambre présidée par M. Nacer Meddah, et composée de, MM. Olivier Mousson, Jean-Christophe Potton, Mme Mireille Riou-Canals, M. Frédéric Advielle, Mme Sophie Bergogne, conseillers maîtres, M. Vincent Peillon, conseiller maître en service extraordinaire, Mme Jeanne-Marie Prost, conseillère expert, et Mme Stéphanie Oltra-Oro, conseillère maître, M. Benjamin Boscher, conseiller référendaire, M. Pierre Barry, conseiller référendaire en service extraordinaire, rapporteurs, M. Abel Aussant, doctorant et Mme Lisa Menez, data scientist, et en tant que contre-rapporteur Mme Christine de Mazières, conseillère maître, présidente de section.
 
 Il a ensuite été examiné et approuvé, le 14 octobre 2024, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Pierre Moscovici, Premier président, M. Rolland, rapporteur général du comité, M. Meddah, Mme Mercereau, M. Lejeune, présidentes et présidents de chambre de la Cour, M. Oseredczuk, doyen des présidents de section, président par intérim de la cinquième chambre, M. Tournier, président de section, représentant le président de la quatrième chambre et M. Boudy, président de section, représentant la présidente de la première chambre, M. Serre, Mme Daussin-Charpantier, Mme Renet et M. Strassel, présidentes et présidents de chambre régionale des comptes, Mme  Hamayon, Procureure générale, entendue en ses avis.
@@ -155,8 +147,6 @@ Il a ensuite été examiné et approuvé, le 14 octobre 2024, par le comité du 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
@@ -399,8 +389,6 @@ Budget d’intervention de la société pass Culture : 240,1 M€ en exécution 
 Nombre d’employés (en ETP) de la société pass Culture  : 176 (fin mai 2024)
 
 Source : Cour des comptes, d’après les données de la SAS Pass culture
-
-•
 
 <!-- p. 21 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->

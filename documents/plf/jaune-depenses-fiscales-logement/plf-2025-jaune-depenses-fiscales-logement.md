@@ -754,11 +754,7 @@ L’excédent de créance est immédiatement remboursable pour les personnes exo
 
 L’article 71 de la loi de finances pour 2024 a apporté plusieurs aménagements visant à élargir le dispositif :
 
-- Il étend le régime fiscal aux locations meublées et aux résidences-services (art. L. 631-13 du CCH). Les plafonds de la part de la quittance relative au loyer et la part de la quittance relative aux services non individualisables sont fixés par décret. Les plafonds de la part de
-
-la quittance relative au loyer sont déterminés en fonction de la localisation et du type des logements (cf. décret n° 2024-776 du 8 juillet 2024). La fixation des plafonds de la part de
-
-la quittance relative aux services non individualisables doit tenir compte de la nature de ces services (décret à paraître) ;
+- Il étend le régime fiscal aux locations meublées et aux résidences-services (art. L. 631-13 du CCH). Les plafonds de la part de la quittance relative au loyer et la part de la quittance relative aux services non individualisables sont fixés par décret. Les plafonds de la part de la quittance relative au loyer sont déterminés en fonction de la localisation et du type des logements (cf. décret n° 2024-776 du 8 juillet 2024). La fixation des plafonds de la part de la quittance relative aux services non individualisables doit tenir compte de la nature de ces services (décret à paraître) ;
 
 - Par ailleurs, pour concilier « développement de l’offre de logements » et « sobriété foncière », le régime est étendu à l’acquisition-amélioration de logements, au sens du 6° du I de l’article 278 sexies du CGI, dans des bâtiments ou des parties de bâtiment à usage résidentiel conduisant à une amélioration de la performance énergétique dont les conditions sont déterminées par arrêté à paraître ;
 

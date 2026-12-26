@@ -2108,13 +2108,9 @@ Les contributions à des organisations internationales à vocation européenne  
 
 -AFETI : a pour objet de permettre la mise à disposition d'instances ou missions européennes et d'autres organismes internationaux d'experts choisis par le ministère.
 
-- OSCE – fonds fiduciaire : le fonds fiduciaire est financé et géré par la France. Placé auprès du Secrétariat de
+- OSCE – fonds fiduciaire : le fonds fiduciaire est financé et géré par la France. Placé auprès du Secrétariat de l'OSCE, il sert à financer les compléments de salaires pour les personnels français mis à disposition des missions de terrain et des institutions de l'OSCE, ainsi que l'envoi d'observateurs électoraux français dans les missions d'observation électorale organisées par le Bureau pour les institutions démocratiques et les droits de l'homme (BIDDH) de l'OSCE. Il a pour base juridique un mémorandum d'accord de 1994 entre la France et l'OSCE.
 
-l'OSCE, il sert à financer les compléments de salaires pour les personnels français mis à disposition des missions de terrain et des institutions de l'OSCE, ainsi que l'envoi d'observateurs électoraux français dans les missions d'observation électorale organisées par le Bureau pour les institutions démocratiques et les droits de l'homme (BIDDH) de l'OSCE. Il a pour base juridique un mémorandum d'accord de 1994 entre la France et l'OSCE.
-
-- Ex-UEO : fondée par le traité de Bruxelles de 1948, modifié par le protocole du 27 octobre 1954, l’UEO a cessé
-
-d’exister. Par une déclaration du 31 mars 2010, les 10 États parties au Traité de Bruxelles modifié, ont pris collectivement la décision de mettre fin au traité et, par conséquent, de fermer l’Organisation le 30 juin 2011. Les Etats-membres doivent toutefois s’acquitter des dépenses de pensions des agents de cette organisation, d’où cette contribution.
+- Ex-UEO : fondée par le traité de Bruxelles de 1948, modifié par le protocole du 27 octobre 1954, l’UEO a cessé d’exister. Par une déclaration du 31 mars 2010, les 10 États parties au Traité de Bruxelles modifié, ont pris collectivement la décision de mettre fin au traité et, par conséquent, de fermer l’Organisation le 30 juin 2011. Les Etats-membres doivent toutefois s’acquitter des dépenses de pensions des agents de cette organisation, d’où cette contribution.
 
 ACTION N° 04 45,7 %
 
@@ -4279,9 +4275,7 @@ Plusieurs instruments permettent à la France d’être un acteur important dans
 
 - des actions de veille et de valorisation de la science et de la technologie françaises, confiées aux services scientifiques des ambassades et aux IFRE ;
 
-- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales
-
-(Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.).
+- la présence de la France dans les grandes enceintes scientifiques, dont les Conventions intergouvernementales (Institut Polaire) et les Programmes mondiaux de recherche, en particulier ceux portant sur le climat (programme géosphère-biosphère, programme international sur les dimensions humaines du changement global, etc.).
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

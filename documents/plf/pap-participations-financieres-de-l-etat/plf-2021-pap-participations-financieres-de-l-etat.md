@@ -44,7 +44,7 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d'affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
 - les crédits annuels (autorisations d'engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
@@ -1023,13 +1023,9 @@ Par ailleurs, la France a également décidé de participer :
 
 - à l’augmentation de capital de la Société interaméricaine d’investissement (SII), guichet en charge du secteur privé du groupe de la Banque interaméricaine de développement, pour un montant total de 11,4 MUSD sur la période 2016-2022. Après un premier versement à hauteur de 5,05 MUSD intervenu fin 2017 (au titre des deux premières échéances de 2016 et 2017), puis un deuxième et troisième versement à hauteur de 2,09 MUSD chacun intervenus en octobre 2018 et 2019, un quatrième versement à hauteur de 1,31 MUSD doit intervenir avant fin octobre 2020 à la date de rédaction du Projet Annuel de Performance. Un cinquième versement à hauteur de 0,43 MUSD (soit près de 0,393 M€) est prévu avant le 31 octobre 2021 ;
 
-•
-
 - à l’augmentation de capital de la Banque de développement des États de l’Afrique centrale (BDEAC) à hauteur de 3,7 M€ pour un versement en totalité en 2021, l’opération n’ayant pu être dénouée en 2020 comme annoncée lors du projet annuel de performance annexé au Projet de loi de finances pour 2020 ;
 
 - à une nouvelle augmentation de capital de la Banque africaine de développement (BAfD)à partir de 2021 à hauteur de 180,93 M DTS soit 224,9M€ sur 8 ans, soit des échéances de 28,11 M€ par an (soit la contre-valeur de 22 616 250 DTS au taux de conversion dts-euro 2020 à 1,24312.).
-
-•
 
 - à l’augmentation de capital de la Banque Internationale pour la Reconstruction et le Développement (BIRD) d’une part et de la Société Financière d’Investissement (SFI) d’autre part, pour un montant global de 545 MUSD sur cinq ans (soit de 2019 à 2023 concernant la BIRD et de 2020 à 2024 concernant la SFI), soit près de 492 M€. Il en résulte une échéance de 98,40 M€ en 2021 (soit 51,22 M€ au titre de la BIRD et 47,18 M€ au titre de la SFI).
 

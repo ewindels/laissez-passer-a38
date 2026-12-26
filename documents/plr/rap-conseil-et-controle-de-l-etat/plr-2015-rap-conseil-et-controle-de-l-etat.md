@@ -483,7 +483,12 @@ Au niveau des actions, l’évolution entre dépenses directes et dépenses comp
 
 Après ventilation des dépenses indirectes (entre programmes et actions au sein du programme pour un total de 55,2 M€)  selon la clé déterminée ci-après (cf. Analyse des écarts), le montant des dépenses complètes (210,8 M€) se répartit sur chacune des six actions de politique publique du programme 164 de la manière suivante :
 
-·         51,32 M€ pour l’action 21 ; ·         20,59 M€ pour l’action 22 ; ·         77,55 M€ pour l’action 23 ; ·         45,28 M€ pour l’action 24 ; ·         9,81 M€ pour l’action 25 ; ·         6,24 M€ pour l’action 26. Au niveau du programme, la variation entre les dépenses directes et les dépenses complètes est de + 0,3 % : elle correspond en net au déversement provenant du programme 309 « Entretien des bâtiments de l’État ». Les programmes 126 « Conseil économique, social et environnemental » et 340 « Haut Conseil des finances publiques » ne font pas l’objet de retraitements en comptabilité d’analyse des coûts.
+- 51,32 M€ pour l’action 21 ;
+- 20,59 M€ pour l’action 22 ;
+- 77,55 M€ pour l’action 23 ;
+- 45,28 M€ pour l’action 24 ;
+- 9,81 M€ pour l’action 25 ;
+- 6,24 M€ pour l’action 26. Au niveau du programme, la variation entre les dépenses directes et les dépenses complètes est de + 0,3 % : elle correspond en net au déversement provenant du programme 309 « Entretien des bâtiments de l’État ». Les programmes 126 « Conseil économique, social et environnemental » et 340 « Haut Conseil des finances publiques » ne font pas l’objet de retraitements en comptabilité d’analyse des coûts.
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 

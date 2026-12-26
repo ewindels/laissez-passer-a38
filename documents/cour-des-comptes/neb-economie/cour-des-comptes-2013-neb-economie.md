@@ -653,9 +653,9 @@ Il est regrettable qu’aucun élément de réponse n’ait été apporté par l
 
 L’examen du RAP 2013 met en évidence :
 
-• s’agissant du programme 134, un remplacement intégral des départs à la retraite par des primo-recrutements (210 entrées pour 200 sorties, essentiellement concentrées sur les catégories A+ et A) ;
+- s’agissant du programme 134, un remplacement intégral des départs à la retraite par des primo-recrutements (210 entrées pour 200 sorties, essentiellement concentrées sur les catégories A+ et A) ;
 
-• pour le programme 305, un doublement des primo-recrutements (145 entrées) alors même que le nombre de primo-recrutements prévu par la LFI (68 entrées) permettait largement d’absorber l’augmentation du nombre de départs à la retraite par rapport à la prévision (34 sorties contre 17 initialement prévues). Ces recrutements concernent l’ensemble des catégories hiérarchiques, mais prédominent dans la catégorie C : 85 primo-recrutements ont été réalisés en 2013 dans cette catégorie pour 8 départs à la retraite, soit l’équivalent de 10 recrutements pour un départ à la retraite.
+- pour le programme 305, un doublement des primo-recrutements (145 entrées) alors même que le nombre de primo-recrutements prévu par la LFI (68 entrées) permettait largement d’absorber l’augmentation du nombre de départs à la retraite par rapport à la prévision (34 sorties contre 17 initialement prévues). Ces recrutements concernent l’ensemble des catégories hiérarchiques, mais prédominent dans la catégorie C : 85 primo-recrutements ont été réalisés en 2013 dans cette catégorie pour 8 départs à la retraite, soit l’équivalent de 10 recrutements pour un départ à la retraite.
 
 Dans les deux cas, le respect du schéma d’emploi prévu par la LFI (respectivement – 40 ETP et – 29 ETP pour les programmes 134 et 305) a été obtenu par un ajustement sur les autres mouvements (mobilités entrantes ou sortantes, non renouvellement de contrat, etc.) qui ont eux aussi été plus importants que la prévision.
 

@@ -45,8 +45,6 @@ PAR MM. IDIR BOUMERTIT et MAXIME MICHELET,
 
 Députés.
 
-——
-
 <!-- p. 3 -->
 <!-- entete-page: –– 3 –– -->
 
@@ -3227,7 +3225,7 @@ De même que pour les autres colorations, l’objectif est de conduire les jeune
 
 - devenir ambassadeur et/ou appui d’un événement lié à la coloration, telle la semaine européenne du développement durable ou la journée mondiale des océans ;
 
-# – devenir promoteur des activités au contact de la nature, ou encore observateur et acteur de la biodiversité.
+- devenir promoteur des activités au contact de la nature, ou encore observateur et acteur de la biodiversité.
 
 La mise en œuvre des trois journées de la coloration est susceptible de s’appuyer sur l’un des axes suivants :
 
@@ -3254,9 +3252,7 @@ Pour mettre en œuvre ces objectifs, la séquence de trois jours peut s’appuye
 
 - s’engager pour les valeurs du sport, de l’olympisme et du paralympisme. Dans cette perspective, il s’agit d’organiser une « journée olympique » lors du séjour de cohésion, le cas échéant en partenariat avec le Comité national olympique et sportif français (CNOSF) et son réseau territorial ou le Comité paralympique et sportif français (CPSF) et ses référents territoriaux. Les jeunes volontaires se voient proposer une initiation aux sports olympiques, notamment ceux qui ont été intégrés le plus récemment ou vont l’être. La présentation des valeurs du sport – l’égalité, le travail et l’effort, le fair-play, etc. – est l’un des éléments fondamentaux de la séquence ;
 
-- s’engager pour la mixité, l’inclusion et la lutte contre les discriminations dans et à travers le sport, thématique qui vise à faire découvrir aux volontaires la manière de permettre l’accès de tous à la pratique sportive, de favoriser la place des femmes dans le sport, d’encourager l’accès aux fonctions de direction et d’encadrement des femmes et des jeunes, de combattre les violences sexistes et sexuelles, mais aussi de découvrir le parasport. L’un des enjeux est de
-
-(1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Coloration « sports et héritage des Jeux », octobre 2024.
+- s’engager pour la mixité, l’inclusion et la lutte contre les discriminations dans et à travers le sport, thématique qui vise à faire découvrir aux volontaires la manière de permettre l’accès de tous à la pratique sportive, de favoriser la place des femmes dans le sport, d’encourager l’accès aux fonctions de direction et d’encadrement des femmes et des jeunes, de combattre les violences sexistes et sexuelles, mais aussi de découvrir le parasport. L’un des enjeux est de (1) Service national universel, Les activités du séjour de cohésion. Guide des contenus. Coloration « sports et héritage des Jeux », octobre 2024.
 
 <!-- p. 176 -->
 <!-- entete-page: –– 176 –– -->
@@ -4487,7 +4483,7 @@ La DSNJ anime plusieurs dispositifs de jeunesse à travers le plan « Ambition a
 
 Dans le cadre de la politique gouvernementale en faveur de la jeunesse et de l’égalité des chances, le Paaj a pour objet de réaffirmer le lien entre les armées et la jeunesse. Le Paaj répond ainsi à plusieurs ambitions :
 
-# – réorganiser les parcours pour la jeunesse proposés par le ministère des armées en les adaptant aux phases du SNU en fonction des tranches d’âge ;
+- réorganiser les parcours pour la jeunesse proposés par le ministère des armées en les adaptant aux phases du SNU en fonction des tranches d’âge ;
 
 <!-- p. 242 -->
 <!-- entete-page: –– 242 –– -->
@@ -4844,27 +4840,27 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 (Par ordre chronologique)
 
-➢ Délégation générale au service national universel (DGSNU) – Mme Corinne Orzechowski, préfète, déléguée générale, MM. Franck Thenard-Duvivier, sous-directeur, Thierry Jourdan, adjoint au sous-directeur, Mmes Émilie Guerel, cheffe de cabinet, responsable de la cellule de suivi des séjours de cohésion, et Géraldine Blanchet, chargée de mission
+- Délégation générale au service national universel (DGSNU) – Mme Corinne Orzechowski, préfète, déléguée générale, MM. Franck Thenard-Duvivier, sous-directeur, Thierry Jourdan, adjoint au sous-directeur, Mmes Émilie Guerel, cheffe de cabinet, responsable de la cellule de suivi des séjours de cohésion, et Géraldine Blanchet, chargée de mission
 
-➢ Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche – direction générale de l’enseignement scolaire (Dgesco) – MM. Jean Hubac, adjoint à la directrice générale, chef du service de l’accompagnement des politiques éducatives, et Marc Pelletier, sous-directeur de l’action éducative
+- Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche – direction générale de l’enseignement scolaire (Dgesco) – MM. Jean Hubac, adjoint à la directrice générale, chef du service de l’accompagnement des politiques éducatives, et Marc Pelletier, sous-directeur de l’action éducative
 
-➢ Table ronde des organismes publics de jeunesse :
+- Table ronde des organismes publics de jeunesse :
 
 - Conseil d’orientation des politiques de jeunesse (COJ) – MM. Hugo Huet, président, et Pierre Montaudon, secrétaire général.
 
-# – Institut national de la jeunesse et de l’éducation populaire (Injep) – M. Augustin Vicard, directeur
+- Institut national de la jeunesse et de l’éducation populaire (Injep) – M. Augustin Vicard, directeur
 
-➢ Ministère des armées – direction du service national et de la jeunesse (DSNJ) – M. Pierre-Joseph Givre, général de corps d’armée, directeur, et Mme Alexia Paris, cheffe du bureau du service national universel
+- Ministère des armées – direction du service national et de la jeunesse (DSNJ) – M. Pierre-Joseph Givre, général de corps d’armée, directeur, et Mme Alexia Paris, cheffe du bureau du service national universel
 
-➢ Audition commune :
+- Audition commune :
 
 - Inspection générale de l’éducation, du sport et de la recherche (IGESR) – M. Patrick Lavaure, inspecteur général, responsable du collège « jeunesse, sports et vie associative », Mmes Béatrice Angrand et Catherine Baratti-Elbaz, inspectrices générales, et M. Rolland Jouve, inspecteur général
 
 - Contrôle général des armées (CGA) – Mme Myriam Achari-Baudry, contrôleur général des armées
 
-➢ Cour des comptes – Mmes Lise Fechner, conseiller référendaire à la troisième chambre, et Sandrine Della Gaspera, vérificatrice à la troisième chambre
+- Cour des comptes – Mmes Lise Fechner, conseiller référendaire à la troisième chambre, et Sandrine Della Gaspera, vérificatrice à la troisième chambre
 
-➢ Audition commune des syndicats de lycéens :
+- Audition commune des syndicats de lycéens :
 
 - Union syndicale lycéenne (USL) – M. Manès Nadel, président, et Mme Sofia Tizaoui, secrétaire générale
 
@@ -4873,7 +4869,7 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 - Mouvement national lycéen (MNL) – Mmes Sasha Passas Youssi, co-secrétaire générale, et Jeanne Halary-Fischer, secrétaire nationale, et M. Alexis Gradassi, trésorier
 
-➢ Table ronde des organisations de parents d’élèves :
+- Table ronde des organisations de parents d’élèves :
 
 - Fédération des parents d’élèves de l’enseignement public (Peep) – M. Éric Cat, président de l’association des parents d’élèves de Cherbourg-Manche
 
@@ -4881,11 +4877,11 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 - Union nationale des associations autonomes de parents d’élèves (Unaape) – MM. Patrick Salaün, président, et Jean-François Trapy, président de l’Unaape Aquitaine
 
-➢ Ministère des sports, de la jeunesse et de la vie associative – direction de la jeunesse de l’éducation populaire et de la vie associative (Djepva) – MM. Thibaut de Saint Pol, directeur, délégué interministériel à la jeunesse, et Olivier Blanchard, chef de la mission ressources humaines et finances
+- Ministère des sports, de la jeunesse et de la vie associative – direction de la jeunesse de l’éducation populaire et de la vie associative (Djepva) – MM. Thibaut de Saint Pol, directeur, délégué interministériel à la jeunesse, et Olivier Blanchard, chef de la mission ressources humaines et finances
 
-➢ Travel Planet – M. Tristan Dessain Gelinet, directeur général
+- Travel Planet – M. Tristan Dessain Gelinet, directeur général
 
-➢ Table ronde des syndicats d’enseignants du second degré :
+- Table ronde des syndicats d’enseignants du second degré :
 
 - Syndicat national des enseignements de second degré-Fédération syndicale unitaire (Snes-FSU) – Mmes Claire Guéville et Clarisse Macé, secrétaires nationales
 
@@ -4893,20 +4889,20 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 - Fédération national de l’enseignement, de la culture et de la formation professionnelle Force ouvrière (FNEC FP-FO) – M. David Gozlan, secrétaire départemental de la FNEC FP- FO 92
 
-# – Syndicat national des lycées, collèges, écoles et du supérieur (Snalc) – M. Jean-Rémi Girard, président
+- Syndicat national des lycées, collèges, écoles et du supérieur (Snalc) – M. Jean-Rémi Girard, président
 
 - Syndicat Solidaires, unitaires, démocratiques (SUD) Éducation – Mmes Nara Cladera, co-secrétaire fédérale, et Berengère Basset, mandatée par le syndicat Solidaires
 
 <!-- p. 263 -->
 <!-- entete-page: –– 263 –– -->
 
-➢ Audition commune de représentants des services déconcentrés du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche et du ministère des sports, de la jeunesse et de la vie associative :
+- Audition commune de représentants des services déconcentrés du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche et du ministère des sports, de la jeunesse et de la vie associative :
 
 - Délégations régionales académiques à la jeunesse, à l’engagement et aux sports (Drajes) – MM. Mathias Lamarque, Drajes de Nouvelle-Aquitaine, et Rodolphe Legendre, Drajes du Centre-Val-de-Loire
 
 - Conférence des inspecteurs d’académie-directeurs académiques des services de l’éducation nationale (IA-Dasen) : Mmes Anne Chiardola, IA-Daasen du Var, et Véronique Guggiari, IA- Dasen des Deux-Sèvres
 
-➢ Table ronde des syndicats de personnels jeunesse et sport :
+- Table ronde des syndicats de personnels jeunesse et sport :
 
 - Syndicat de l’encadrement de la jeunesse et des sports-Union nationale des syndicats autonomes (SEJS UNSA) – M. Jean-Philippe Chapelle, secrétaire national aux affaires professionnelles, conseiller à l’IA-Dasen et chef du service départemental à la jeunesse, à l’engagement et aux sports (SDJES) de la Manche
 
@@ -4920,7 +4916,7 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 - Syndicat national des personnels du ministère de la jeunesse et des sports-Confédération générale du travail (SNPJS-CGT) – Mme Catherine Tuchais, secrétaire générale, conseillère d’éducation populaire et de jeunesse (CEPJ) à la Drajes des Pays de la Loire, et M. Xavier Lefeuvre, membre du bureau national, CEPJ au SDJES de la Sarthe
 
-➢ Audition commune :
+- Audition commune :
 
 - Mme Bénédicte Chéron, historienne, maître de conférences à l’Institut catholique de Paris (ICP)
 
@@ -4929,7 +4925,7 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 <!-- p. 264 -->
 <!-- entete-page: –– 264 –– -->
 
-➢ Table ronde des syndicats de personnels de direction des établissements scolaires :
+- Table ronde des syndicats de personnels de direction des établissements scolaires :
 
 - CFDT Éducation formation recherche publiques – M. Laurent Kaufmann, secrétaire fédéral
 
@@ -4937,34 +4933,34 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 - Indépendance et Direction (ID-FO) – MM. Alain Mallet, secrétaire général adjoint et membre du secrétariat national, et Nicolas Carli-Basset, membre du secrétariat national
 
-➢ Table ronde des associations de collectivités territoriales :
+- Table ronde des associations de collectivités territoriales :
 
 - Départements de France – MM. Jérôme Dumont, président du conseil départemental de la Meuse, Paul-Étienne Kauffman, conseiller pour l’éducation, la jeunesse, la culture, le patrimoine, le tourisme, les sports et les Jeux olympiques Paris 2024, et Brice Lacourieux, conseiller pour les relations avec le Parlement
 
 - Association des maires de France et des présidents d’intercommunalité (AMF) – M. Alexandre Touzet, maire de Saint-Yon et vice-président de la communauté de communes Entre Juine et Renarde
 
-➢ Table ronde des associations d’éducation populaire (1/2) :
+- Table ronde des associations d’éducation populaire (1/2) :
 
 - Ligue de l’enseignement* – Mme Hélène Lacassagne, présidente, et M. Benoît Fontaine, directeur du services vacances séjours et loisirs éducatifs
 
-# – Fédération nationale Léo Lagrange – M. Vincent Séguéla, secrétaire général
+- Fédération nationale Léo Lagrange – M. Vincent Séguéla, secrétaire général
 
 - Fédération nationale des Francs camarades (Francas) – M. Fabrice Boisbouvier, délégué général adjoint
 
 - Fédération générale des pupilles de l’enseignement public (PEP)* – M. Fernand Vanobberghen, président, et Mme Agnès Bathiany, directrice générale
 
-➢ Audition commune de têtes de réseau de l’éducation populaire :
+- Audition commune de têtes de réseau de l’éducation populaire :
 
 - Comité pour les relations nationales et internationales des associations de jeunesse et d’éducation populaire (Cnajep)* – Mmes Sarah Biche, co-présidente, et Alexandra Thieyre, déléguée générale
 
-# – Réseau des Centres de recherche, d’étude et de formation à l’animation et au développement (Crefad) – Mme Stéphanie Henry, coordinatrice du Crefad Loire
+- Réseau des Centres de recherche, d’étude et de formation à l’animation et au développement (Crefad) – Mme Stéphanie Henry, coordinatrice du Crefad Loire
 
-➢ Mme Sarah El Haïry, haute-commissaire à l’enfance, ancienne secrétaire d’État auprès du ministre des armées et du ministre de l’éducation nationale et de la jeunesse, chargée de la jeunesse et du service national universel, et M. Adrien Baron, conseiller chargé des élus, des collectivités et des politiques territoriales
+- Mme Sarah El Haïry, haute-commissaire à l’enfance, ancienne secrétaire d’État auprès du ministre des armées et du ministre de l’éducation nationale et de la jeunesse, chargée de la jeunesse et du service national universel, et M. Adrien Baron, conseiller chargé des élus, des collectivités et des politiques territoriales
 
 <!-- p. 265 -->
 <!-- entete-page: –– 265 –– -->
 
-➢ Table ronde des associations d’éducation populaire (2/2) :
+- Table ronde des associations d’éducation populaire (2/2) :
 
 - Union française des centres de vacances (UFCV) – M. Erland Egiziano, directeur général
 
@@ -4974,13 +4970,13 @@ Cette réunion n’a pas fait l’objet d’un compte rendu écrit ; elle est ac
 
 - Fédération des associations régionales des œuvres éducatives et de vacances de l’éducation nationale (Aroéven) – MM. Rodrigue Carbonnel, délégué général, et Bryan Drion, directeur régional de l’Aroéven des Hauts-de-France
 
-➢ Association « Avec SNU » – Mmes Perline Gras, présidente, Sophie Blier et Catherine Vijoux, chefs de centre SNU, MM. Jean-Christophe Bourbon, Mathieu Issaly, Moulay Jamaa et Donatien Lahery, chefs de centre SNU, et Alain Delplanque, adjoint directeur de stage SNU
+- Association « Avec SNU » – Mmes Perline Gras, présidente, Sophie Blier et Catherine Vijoux, chefs de centre SNU, MM. Jean-Christophe Bourbon, Mathieu Issaly, Moulay Jamaa et Donatien Lahery, chefs de centre SNU, et Alain Delplanque, adjoint directeur de stage SNU
 
 * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire de la Haute Autorité pour la transparence de la vie publique, s’engageant ainsi dans une démarche de transparence et de respect du code de conduite établi par le Bureau de l’Assemblée nationale.
 
 CONTRIBUTION ÉCRITE
 
-➢ Mme Prisca Thevenot, députée des Hauts-de-Seine, ancienne secrétaire d’État auprès du ministre de l’éducation nationale et de la jeunesse et du ministre des armées, chargée de la jeunesse et du service national universel, ancienne ministre déléguée auprès du Premier ministre, chargée du renouveau démocratique, porte-parole du Gouvernement
+- Mme Prisca Thevenot, députée des Hauts-de-Seine, ancienne secrétaire d’État auprès du ministre de l’éducation nationale et de la jeunesse et du ministre des armées, chargée de la jeunesse et du service national universel, ancienne ministre déléguée auprès du Premier ministre, chargée du renouveau démocratique, porte-parole du Gouvernement
 
 DÉPLACEMENT DES RAPPORTEURS AU CENTRE SNU DE BOUVINES
 
@@ -4988,7 +4984,7 @@ DÉPLACEMENT DES RAPPORTEURS AU CENTRE SNU DE BOUVINES
 
 - Région académique des Hauts-de-France – MM. Olivier Cottet, IA-Dasen du Nord, Meidhi Vermeulen, Drajes des Hauts-de-France, Patrick Piret, SDJES du Nord, et Simon Tendeux, chef de projet régional SNU
 
-# – M. Philippe Guillon, maire de Bouvines
+# M. Philippe Guillon, maire de Bouvines
 
 - M. Denis Dhalluin, chef du centre SNU (1)
 

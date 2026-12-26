@@ -1312,7 +1312,7 @@ Graphique  3 ● Evolution de la répartition des recettes de CSG selon
 | Sur les revenus de remplacement | 16 141 | 16 891 4,6 | 17 245 | 2,1 | 17 949 | 4,1 |  | 2014 |  |  | 70,5 |  |  |  | 18,8 |  | 4,8 5,5 0,4 |
 | Sur majorations et pénalités | 238 | 212 -10,9 | 218 | 3,0 | 225 | 3,0 |  | 2013 |  |  | 70,2 |  |  |  | 18,6 |  | 5,2 5,7 0,4 |
 | Sur les revenus du capital Sur revenus patrimoine | 10 588 4 491 | 9 910 -6,4 4 686 4,4 | 9 478 4 395 | -4,4 -6,2 | 9 954 4 529 | 5,0 3,1 |  | 2012 |  |  | 70,0 |  |  |  | 17,9 |  | 5,0 6,7 0,4 |
-| Sur revenus placement | 6 097 | 5 224 -14,3 | 5 084 | -2,7 | 5 426 | 6,7 |  | Tableau 4 |  |  | ● Valeurs de points de la |  |  |  |  |  | CSG |
+| Sur revenus placement | 6 097 | 5 224 -14,3 | 5 084 | -2,7 | 5 426 | 6,7 |  | Tableau 4 |  |  | Valeurs de points de la |  |  |  |  |  | CSG |
 | Sur les jeux | 351 | 349 -0,4 | 347 | -0,6 | 346 | -0,3 |  |  |  |  |  |  |  |  |  |  |  |
 | Consolidation de la CSG * | -302 | -308 | -315 |  | -323 |  |  |  |  |  | 2012 | 2013 |  | 2014 (p) |  |  | 2015 (p) |
 | CSG brute Charges liées au recouvrement | 90 271 -667 | 90 868 0,7 -385 | 91 628 -445 | 0,8 | 93 807 -466 | 2,4 |  | Activité Remplacement Patrimoine |  |  | 8 570 2 450 550 | 8 630 2 560 570 | 8 750 2 620 540 |  |  | 8 890 2 720 550 |  |
@@ -1740,7 +1740,7 @@ Les exonérations accordées dans le cadre des dispositifs destinés à favorise
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2014 • 39 -->
 
 <!-- tableau id=p039-t054 pages=39 -->
-| Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 |
+| Tableau 1 ● Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 | - Tableau 1<br>- Montant des principales mesures d’exonérations entre 2012 et 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2 012 % |  | 2 013 % |  | 2014(p) % |  | 2015(p) % |  |
 | Mesures générales d'exonération allègement unique (Loi Fillon) autres | 19 937,5 3,0 19 939,0 3,0 - 1 ,5 |  | 19 522,5 -2,1 19 522,4 -2,1 0,1 -- |  | 19 780,2 1,3 19 780,2 1,3 - |  | 19 704,2 -0,4 19 704,2 -0,4 - |  |
@@ -4796,9 +4796,9 @@ En 2014, les dépenses brutes hors investissement de gestion administrative du r
 
 Cette évolution limitée des dépenses du régime général en 2014 traduit les principaux paramètres qui président aux nouvelles COG :
 
-• dans le domaine des dépenses de personnel, les COG emportent, d’une part, le plafonnement de l’évolution des rémunérations (cadrage par les pouvoirs publics de la rémunération moyenne des personnels en place, ou RMPP, fixé à 2,25% pour 2014) et, d’autre part, le non remplacement d’environ un départ à la retraite sur deux pendant la période conventionnelle. Cette contrainte se traduira par une baisse d’effectifs, d’ici à 2017, de 4 490 ETP dans la branche maladie, de 1 000 ETP dans la branche famille, de 740 ETP dans la branche recouvrement, et de 763 ETP dans la branche vieillesse (laquelle recevra également un renfort de 172 ETP d’ici à 2016 pour la gestion du compte personnel de prévention de la pénibilité).
+- dans le domaine des dépenses de personnel, les COG emportent, d’une part, le plafonnement de l’évolution des rémunérations (cadrage par les pouvoirs publics de la rémunération moyenne des personnels en place, ou RMPP, fixé à 2,25% pour 2014) et, d’autre part, le non remplacement d’environ un départ à la retraite sur deux pendant la période conventionnelle. Cette contrainte se traduira par une baisse d’effectifs, d’ici à 2017, de 4 490 ETP dans la branche maladie, de 1 000 ETP dans la branche famille, de 740 ETP dans la branche recouvrement, et de 763 ETP dans la branche vieillesse (laquelle recevra également un renfort de 172 ETP d’ici à 2016 pour la gestion du compte personnel de prévention de la pénibilité).
 
-• dans le champ des autres dépenses de fonctionnement (ADF), les conventions prévoient toutes une diminution de l’ordre de 15% sur la période conventionnelle à l’exception de la fraction des ADF qui concourt à l’investissement informatique.
+- dans le champ des autres dépenses de fonctionnement (ADF), les conventions prévoient toutes une diminution de l’ordre de 15% sur la période conventionnelle à l’exception de la fraction des ADF qui concourt à l’investissement informatique.
 
 Les conventions conclues en 2014 offrent donc un cadrage pluriannuel aux dépenses de fonctionnement des organismes du régime général. Elles concrétisent les ambitions d’économies sur ces dépenses, portées par les pouvoirs publics, avec 1,2 Md€ sur les dépenses de fonctionnement de la sphère sociale sur la période 2015-2017 (dans le cadre du plan de 50 Md€ d’économies annoncé début 2014).
 
@@ -4815,7 +4815,7 @@ Alors que les dépenses de la CNAMTS, de la CNAV et de l’ACOSS en 2014 devraie
 Le même phénomène est constaté pour les autres dépenses de fonctionnement (ADF), qui augmenteraient de 11,4% en 2014. Cette évolution fait suite à un recul de 17,9% en 2013. Tout comme les recrutements, les investissements ont été gelés dans l’attente de la signature de la COG. Or, une part significative des ADF correspond à des dépenses d’assistance technique dans le cadre des projets d’investissement informatique. Dès lors, le gel des investissements pendant 6 mois en 2013 a eu pour effet un fort ralentissement des ADF sur cet exercice, suivi d’un rattrapage au cours de l’exercice 2014.
 
 <!-- tableau id=p101-t153 pages=101 -->
-| Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › dépenses de personnel | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAMTS › 2014 (p) › 4242 -0,9% 1093 -4,5% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAMTS › évol. 2013-2014 › 4242 -0,9% 1093 -4,5% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAF › 2014 (p) › 1490 3,5% 349 11,6% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAF › évol. 2013-2014 › 1490 3,5% 349 11,6% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAVTS › 2014 (p) › 818 1,6% 185 -2,0% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAVTS › évol. 2013-2014 › 818 1,6% 185 -2,0% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › ACOSS › 2014 (p) › 955 1,3% 262 -0,1% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › ACOSS › évol. 2013-2014 › 955 1,3% 262 -0,1% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › REGIME GENERAL › 2014 (p) › 7504 0,5% 1889 -1,0% | Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › REGIME GENERAL › évol. 2013-2014 › 7504 0,5% 1889 -1,0% |
+| Tableau 1 ● Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › dépenses de personnel | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAMTS › 2014 (p) › 4242 -0,9% 1093 -4,5% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAMTS › évol. 2013-2014 › 4242 -0,9% 1093 -4,5% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAF › 2014 (p) › 1490 3,5% 349 11,6% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAF › évol. 2013-2014 › 1490 3,5% 349 11,6% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAVTS › 2014 (p) › 818 1,6% 185 -2,0% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › CNAVTS › évol. 2013-2014 › 818 1,6% 185 -2,0% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › ACOSS › 2014 (p) › 955 1,3% 262 -0,1% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › ACOSS › évol. 2013-2014 › 955 1,3% 262 -0,1% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › REGIME GENERAL › 2014 (p) › 7504 0,5% 1889 -1,0% | - Tableau 1<br>- Evolution 2013-2014 des dépenses de gestion du régime général en millions d'euros › REGIME GENERAL › évol. 2013-2014 › 7504 0,5% 1889 -1,0% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres dépenses de fonctionnement |  |  |  |  |  |  |  |  |  |  |
 | SOUS TOTAL dépenses limitatives de fonctionnement | 5334 | -1,7% | 1838 | 5,0% | 1004 | 0,9% | 1217 | 1,0% | 9393 | 0,2% |
@@ -6159,13 +6159,13 @@ Il existe depuis 1977 trois aides personnelles au logement distinctes qui ne son
 
 Chaque type d’aide au logement cible un public bénéficiaire aux caractéristiques différentes :
 
-• L’aide personnalisée au logement (APL) s’adresse aux ménages locataires résidant dans le parc social ou à ceux bénéficiant d’un prêt conventionné d’accession à la propriété et bénéficie à près de 2,7 millions de ménages en 2012.
+- L’aide personnalisée au logement (APL) s’adresse aux ménages locataires résidant dans le parc social ou à ceux bénéficiant d’un prêt conventionné d’accession à la propriété et bénéficie à près de 2,7 millions de ménages en 2012.
 
 #### 3.6 • Les bénéficiaires des aides personnelles au logement depuis 2000
 
-• L’allocation logement à caractère familial (ALF) est versée aux ménages avec des enfants à charge2 mais ne résidant pas dans un logement ouvrant droit à l’APL et bénéficie à près de 1,3 million de ménages.
+- L’allocation logement à caractère familial (ALF) est versée aux ménages avec des enfants à charge2 mais ne résidant pas dans un logement ouvrant droit à l’APL et bénéficie à près de 1,3 million de ménages.
 
-• L’allocation logement à caractère social (ALS) s’adresse aux ménages qui ne peuvent être éligibles ni à l’APL ni à l’ALF et bénéficie à près de 2,3 millions de ménages. Il s’agit en pratique de ménages sans enfants résidant dans le parc privé (jeunes et personnes âgées).
+- L’allocation logement à caractère social (ALS) s’adresse aux ménages qui ne peuvent être éligibles ni à l’APL ni à l’ALF et bénéficie à près de 2,3 millions de ménages. Il s’agit en pratique de ménages sans enfants résidant dans le parc privé (jeunes et personnes âgées).
 
 Chacune de ces aides peut être versée au titre de la location (elle prend alors en charge une part du loyer dû) ou au titre de l’acquisition d’un logement par le ménage bénéficiaire (elle prend dans ce cas en charge une part de la mensualité du prêt).
 
@@ -6505,11 +6505,11 @@ Source : données ACOSS – retraitements DSS/6C.
 
 Le rendement du forfait social a fortement progressé depuis son entrée en vigueur, passant de 0,3 Md€ en 2009 à 4,6 Md€ en 2013 (cf. tableau n°1). Cette évolution relève de plusieurs facteurs :
 
-• Les deux tiers de l’augmentation observée entre 2009 et 2013 (2,8 Md€ sur les 4,3 Md€ de hausse) s’expliquent par l’augmentation du taux : 2% en 2009, 4% en 2010, 6% en 2011, 8% au 1er semestre 2012, puis 20% depuis le 1er août 2012.
+- Les deux tiers de l’augmentation observée entre 2009 et 2013 (2,8 Md€ sur les 4,3 Md€ de hausse) s’expliquent par l’augmentation du taux : 2% en 2009, 4% en 2010, 6% en 2011, 8% au 1er semestre 2012, puis 20% depuis le 1er août 2012.
 
-• Les différentes étapes de l’élargissement de l’assiette (cf. encadré) sont à l’origine d’environ 30% de la hausse du rendement du forfait social. En 2011, la prise en charge par l'employeur de la part salariale des cotisations ou contributions destinées au financement des régimes de retraite complémentaire AGIRC et ARRCO dans certains cas particuliers1 est intégrée dans l’assiette du forfait social. En 2012, la taxe de 8% sur les contributions au titre de la prévoyance est supprimée et les contrats de prévoyance sont désormais soumis au forfait social, au taux dérogatoire de 8%. En 2013, les indemnités versées aux salariés en cas de rupture conventionnelle entrent dans l’assiette du forfait social (300 M€ de rendement supplémentaire).
+- Les différentes étapes de l’élargissement de l’assiette (cf. encadré) sont à l’origine d’environ 30% de la hausse du rendement du forfait social. En 2011, la prise en charge par l'employeur de la part salariale des cotisations ou contributions destinées au financement des régimes de retraite complémentaire AGIRC et ARRCO dans certains cas particuliers1 est intégrée dans l’assiette du forfait social. En 2012, la taxe de 8% sur les contributions au titre de la prévoyance est supprimée et les contrats de prévoyance sont désormais soumis au forfait social, au taux dérogatoire de 8%. En 2013, les indemnités versées aux salariés en cas de rupture conventionnelle entrent dans l’assiette du forfait social (300 M€ de rendement supplémentaire).
 
-• L’évolution résiduelle (autour de 5%) reflète l’évolution spontanée de l’assiette, liée à la dynamique de l’intéressement, de la participation et de l’épargne salariale, mais aussi de la prévoyance en fin de période, avec cependant des évolutions variables chaque année (cf. infra).
+- L’évolution résiduelle (autour de 5%) reflète l’évolution spontanée de l’assiette, liée à la dynamique de l’intéressement, de la participation et de l’épargne salariale, mais aussi de la prévoyance en fin de période, avec cependant des évolutions variables chaque année (cf. infra).
 
 #### Une évolution spontanée de l’assiette du forfait social globalement corrélée à la situation économique des entreprises
 
@@ -7272,17 +7272,17 @@ Source : DSS/SDEPF/6A – CNAM – CNAV – CNAF- FSV – ACOSS et CADES
 
 Encadré 1 ● Des choix méthodologiques nécessaires pour interpréter les données comptables L’observation des profils issus des données brutes retranscrites dans les balances comptables mensuelles a montré que certains choix méthodologiques étaient nécessaires pour pouvoir interpréter correctement les données comptables. Ces choix se sont traduits par l’instauration de règles visant à homogénéiser les pratiques entre organismes, à s’assurer d’une plus grande cohérence dans les dates d’enregistrement de certaines opérations d’un exercice à un autre, et à lisser certains postes qui ne faisait l’objet d’une inscription comptable qu’en décembre. En cohérence, les séries passées ont été retraitées pour disposer de profils les plus homogènes possibles sur les exercices 2012 à 2014. Pour cette publication, plusieurs sources sont donc mobilisées. Les balances comptables des organismes nationaux constituent la source unique sur les dépenses, mais certains points problématiques, liés à des « accidents » dans les remontées comptables, ont fait l’objet de corrections, en collaboration par les organismes concernés. Sur le volet des recettes, les notifications mensuelles de l’ACOSS sont utilisées, de manière à éviter que les recettes ne soient enregistrées dans les balances comptables avec un décalage d’un mois (la notification de l’ACOSS arrivant parfois trop tardivement pour être intégrée le même mois dans la balance comptable). Les produits recouvrés par la DGFiP puis transférés à l’ACOSS (l’essentiel des recettes fiscales et des prélèvements sur les revenus du capital) donnent toutefois lieu à des notifications, propres au circuit du recouvrement direct, décalées par rapport aux dates de recouvrement. Les services de Bercy d’une part, et de l’ACOSS d’autre part, ont donc transmis des données comptables plus cohérentes avec les dates de recouvrement, de manière à pouvoir retraiter les notifications mensuelles. Le traitement comptable de certains transferts a également été modifié, de manière à homogénéiser les pratiques et à répartir ces montants sur l’ensemble de l’année, plutôt que de les faire apparaitre au moment de la clôture. Ainsi, les montants annuels fixés en LFSS ou par arrêté sont enregistrés par douzième dès le mois de janvier (pour la compensation démographique, les dotations aux fonds…), le transfert au FNAL est comptabilisé chaque mois à partir des dépenses réelles mensuelles et de la clé de répartition entre Etat et CNAF, les transferts au titre de l’AVPF donnent désormais lieu à l’inscription chaque mois d’un douzième du montant constaté en N-1 et à une régularisation en fin d’exercice, etc. Enfin, des transmissions mensuelles entre organismes sont désormais mises en place de manière à inscrire mois par mois dans les comptes de l’organisme qui prend en charge une prestation, plutôt que de faire apparaitre un transfert annuel en fin d’exercice (congé paternité, minimum vieillesse, majorations pour enfants, transferts entre CNAM et CNSA au titre du médico-social…) Enfin, un traitement particulier est réservé aux écritures d’inventaire, inscrites dans les comptes de l’exercice N et connue seulement en janvier et février N+1. Ainsi, le mois de décembre présenté ici permet la réconciliation entre les données connues à fin décembre, et celles qui ont été constatées au moment de la clôture des comptes, en intégrant notamment les éléments suivants :
 
-• le passage en net sur les postes des prestations, qui ajoute au montant des prestations brutes les pertes et dotations aux provisions nettes des reprises ;
+- le passage en net sur les postes des prestations, qui ajoute au montant des prestations brutes les pertes et dotations aux provisions nettes des reprises ;
 
-• le passage en net sur les cotisations et la CSG, qui minore les produits bruts des charges liées au recouvrement (pertes sur créances et dotations aux provisions nettes des reprises) ;
+- le passage en net sur les cotisations et la CSG, qui minore les produits bruts des charges liées au recouvrement (pertes sur créances et dotations aux provisions nettes des reprises) ;
 
-• l’enregistrement des charges à payer, qui correspondent à des dépenses connues au titre de l’exercice N mais qui ne sont pas encore versées à la clôture des comptes ; ces charges à payer donnent ensuite lieu à l’inscription d’une extourne dans les comptes de début d’année. La neutralisation de ces écritures, pour les mois de janvier à novembre (en ajoutant aux prestations du mois de décembre l’écart entre les charges à payer de N et celles de N-1, de manière à limiter l’ampleur des excédents observés en janvier sur la branche maladie ainsi que l’impact des écritures d’inventaire sur le solde de décembre), n’est pas envisageable, les charges à payer n’étant pas isolées des prestations auxquelles elles se rattachent dans les balances comptables ;
+- l’enregistrement des charges à payer, qui correspondent à des dépenses connues au titre de l’exercice N mais qui ne sont pas encore versées à la clôture des comptes ; ces charges à payer donnent ensuite lieu à l’inscription d’une extourne dans les comptes de début d’année. La neutralisation de ces écritures, pour les mois de janvier à novembre (en ajoutant aux prestations du mois de décembre l’écart entre les charges à payer de N et celles de N-1, de manière à limiter l’ampleur des excédents observés en janvier sur la branche maladie ainsi que l’impact des écritures d’inventaire sur le solde de décembre), n’est pas envisageable, les charges à payer n’étant pas isolées des prestations auxquelles elles se rattachent dans les balances comptables ;
 
 #### 3.10 • Les comptes mensuels
 
-• l’enregistrement de certains transferts entre organismes qui n’ont pu faire l’objet d’une modification des pratiques comptables de manière à imputer mensuellement ou trimestriellement ces transferts.
+- l’enregistrement de certains transferts entre organismes qui n’ont pu faire l’objet d’une modification des pratiques comptables de manière à imputer mensuellement ou trimestriellement ces transferts.
 
-• le passage d’une logique d’encaissements à une logique de droits constatés sur les grands postes de recettes, avec l’intégration de l’écart entre le produit à recevoir de l’exercice N et celui de N-11 de ville, cette évolution ne retranscrit que partiellement la forte montée en charge des nouveaux traitements de l'hépatite C intervenue à la fin du premier semestre, d'où la prévision annuelle supérieure au constat établi à mi-année. Concernant les autres prestations, leur évolution reste conforme aux constats effectués les années antérieures. La quasi-stabilité des produits résulte à la fois d’une progression des cotisations légèrement plus faible que la prévision annuelle retenue, et de la régularité de l’enregistrement comptable des produits de CSG assis sur les revenus de remplacement. Au total, le solde cumulé à fin juin est de -4,8 Md€, à un niveau légèrement plus dégradé que celui observé à la même période en 2013.
+- le passage d’une logique d’encaissements à une logique de droits constatés sur les grands postes de recettes, avec l’intégration de l’écart entre le produit à recevoir de l’exercice N et celui de N-11 de ville, cette évolution ne retranscrit que partiellement la forte montée en charge des nouveaux traitements de l'hépatite C intervenue à la fin du premier semestre, d'où la prévision annuelle supérieure au constat établi à mi-année. Concernant les autres prestations, leur évolution reste conforme aux constats effectués les années antérieures. La quasi-stabilité des produits résulte à la fois d’une progression des cotisations légèrement plus faible que la prévision annuelle retenue, et de la régularité de l’enregistrement comptable des produits de CSG assis sur les revenus de remplacement. Au total, le solde cumulé à fin juin est de -4,8 Md€, à un niveau légèrement plus dégradé que celui observé à la même période en 2013.
 
 [^1]: 1 Le produit à recevoir (PAR) de l’exercice N correspond aux produits encaissés en début d’exercice N+1 mais rattachés comptablement à l’exercice N, lorsque le fait générateur, propre à chaque recette, est relatif à l’exercice N.
 
@@ -7556,7 +7556,7 @@ En millions d’euros
 | › Remise conventionnelle sur médicaments et DM | 326,4 | 19,8 | 376,5 | 15,4 | 498,0 | 32,3 | 428,0 | -14,1 | m |
 | › Excédent de la CMU-C Autres Produits financiers Produits de gestion courante Produits exceptionnels | 126,0 -2,3 107,8 -21,8 6,4 --311,6 1,4 85,7 48,2 |  | 336,5 ++ 184,1 ++ 5,0 -20,8 262,9 -15,6 76,6 -10,6 |  | 128,7 --184,1 0,0 5,0 0,0 263,5 0,2 246,6 ++ |  | 162,4 26,2 184,1 5,0 263,5 0,0 76,6 -- |  | Les co |
 | › RESULTAT NET | -5 852,3 |  | -6 786,6 |  | -7 316,6 |  | -10 472,9 |  |  |
-| • ource:DSS/SDEPF/6A |  |  |  |  |  |  |  |  |  |
+| ource:DSS/SDEPF/6A |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 154 -->
@@ -7975,7 +7975,7 @@ Tableau 2 ● Contribution des facteurs à l’évolution des charges nettes de 
 
 |  | 2012 | 2013 | 2014 (p) | 2015 (p) |  |
 | --- | --- | --- | --- | --- | --- |
-| CHARGES NETTES Prestations sociales nettes Prestations légales nettes Prestations extralégales nettes Financement du FNAL Transferts nets vers d'autres régimes de base AVPF Prises en charges de prestations Charges de gestion courante Autres charges nettes | 3,1% 2,8 1,9 0,6 0,3 0,3 0,2 0,2 0,0 0,0 | 2,8% 1,9 1,5 0,0 0,4 0,8 0,6 0,2 0,0 0,1 | 2,2% 1,7 0,7 0,8 0,2 0,0 -0,1 0,1 0,6 -0,1 | 1,9% 1,6 0,6 0,7 0,3 0,3 0,2 0,1 -0,1 0,0 | 4.4 • Les comptes de la branche famille |
+| CHARGES NETTES Prestations sociales nettes Prestations légales nettes Prestations extralégales nettes Financement du FNAL Transferts nets vers d'autres régimes de base AVPF Prises en charges de prestations Charges de gestion courante Autres charges nettes | 3,1% 2,8 1,9 0,6 0,3 0,3 0,2 0,2 0,0 0,0 | 2,8% 1,9 1,5 0,0 0,4 0,8 0,6 0,2 0,0 0,1 | 2,2% 1,7 0,7 0,8 0,2 0,0 -0,1 0,1 0,6 -0,1 | 1,9% 1,6 0,6 0,7 0,3 0,3 0,2 0,1 -0,1 0,0 | - 4.4<br>- Les comptes de la branche famille |
 <!-- /tableau -->
 
 Source: DSS/SD EPF/6A.
@@ -8591,7 +8591,7 @@ En 2012, les charges liées au recouvrement avaient fortement augmenté, conséq
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2014 • 181 -->
 
 <!-- tableau id=p181-t054 pages=181 -->
-| Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations | Tableau 1 ● Présentation détaillée des consolidations |
+| Tableau 1 ● Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations | - Tableau 1<br>- Présentation détaillée des consolidations |
 | --- | --- | --- | --- | --- | --- |
 |  |  | Position dans les comptes | Consolidation intra- inter-branche branche |  | Ligne de de la présentation économique affectée |
 | Pertes, provisions et reprises |  |  |  |  |  |
@@ -9123,7 +9123,7 @@ en millions d’euros
 | Autres régimes | 3 359 | 3 264 |  |
 | FSV | 39 | 35 |  |
 | PASSIF FINANCIER | 173 409 | 173 929 |  |
-| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Autres Régime général Autres régimes CADES | 159 776 20 502 29 842 109 432 11 243 3 000 4 603 2 637 1 003 2 188 2 188 202 6 79 117 | 162 270 16 864 32 610 112 795 7 370 0 4 044 2 320 1 006 2 214 2 214 2 075 11 97 1 966 | 5.3 • La situation patrimoniale des organismes de sécurité sociale |
+| Dettes représentées par un titre (obligations, billets de trésorerie, ECP) ACOSS (échéance < 1 an) CADES (échéance < 1 an) CADES (échéance > 1an) Dettes à l'égard d'établissements de crédit ACOSS (prêts CDC) Régime général (ordres de paiement en attente au 31/12) Autres régimes CADES Dépôts reçus ACOSS Autres Régime général Autres régimes CADES | 159 776 20 502 29 842 109 432 11 243 3 000 4 603 2 637 1 003 2 188 2 188 202 6 79 117 | 162 270 16 864 32 610 112 795 7 370 0 4 044 2 320 1 006 2 214 2 214 2 075 11 97 1 966 | - 5.3<br>- La situation patrimoniale des organismes de sécurité sociale |
 | › PASSIF CIRCULANT | 43 775 | 41 969 |  |
 | › Dettes à l'égard des bénéficiaires de prestations (yc CAP) | 19 993 | 19 776 |  |
 | › Dettes à l'égard des cotisants (yc CAP) | 1 241 | 1 263 |  |
@@ -9456,7 +9456,7 @@ Dans ces conditions, la dette totale reprise par la CADES, depuis sa création j
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2014 • 207 -->
 
 <!-- tableau id=p207-t054 pages=207 -->
-| Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine | Tableau 1 ● Reprises de dette par la CADES depuis l’origine |
+| Tableau 1 ● Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine | - Tableau 1<br>- Reprises de dette par la CADES depuis l’origine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | REGIME CHAMP EXPLOITANTS REFERENCE ETAT CANAM TOTAL GENERAL FOREC AGRICOLES |  |  |  |  |  |  |  |
 | 1996 1998 2003 2004 2005 2006 2007 2008 2009 2011 2012 2013 2014 | Ord. N°96-50 du 24 janvier 1996 Loi n° 97-1164 du 19 décembre 1997 Loi n° 2002-1467 du 20 décembre 2002 Lois n°2003-1199 du 18 décembre 2003 et 2004-810 du 13 août 2004 Loi n° 2004-810 du 13 août 2004 Loi n° 2004-810 du 13 août 2004 Loi n° 2004-810 du 13 août 2004 Loi n° 2008-1330 du 17 décembre 2008 Loi n° 2008-1330 du 17 décembre 2008 Lois n° 2010-1594 du 20 décembre 2010 et 2011-1906 du 21 décembre 2011 Loi n° 2010-1594 du 20 décembre 2010 Loi n° 2010-1594 du 20 décembre 2010 Lois n° 2010-1594 du 20 décembre 2010 et 2013-1203 du 23 décembre 2013 | 20,9 13,3 35,0 6,6 5,7 -0,1 10,0 17,0 65,3 6,6 7,7 10,0 | 23,4 | 0,5 | 1,3 1,1 | 2,5 | 44,7 13,3 1,3 36,1 6,6 5,7 -0,1 10,0 17,0 67,8 6,6 7,7 10,0 |
@@ -9465,7 +9465,11 @@ Dans ces conditions, la dette totale reprise par la CADES, depuis sa création j
 
 Source : DSS
 
-Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été, jusqu’en 2008, la ressource exclusive de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été en outre affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’accompagne également d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger au-delà de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de : ● 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. Au total, les ressources de la caisse se sont élevées à 15,8 Md€ pour l’année 2013 :
+Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été, jusqu’en 2008, la ressource exclusive de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été en outre affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’accompagne également d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger au-delà de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de :
+
+- 0,28 point de CSG supplémentaire, auparavant affecté à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- Un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. Au total, les ressources de la caisse se sont élevées à 15,8 Md€ pour l’année 2013 :
 
 Prélèvement social sur les
 
@@ -9880,7 +9884,7 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2013
 | › Banque de France | Personnel titulaire de la Banque de France |  | ● | ● |  |
 | › Fonds commun des accidents du travail (FCAT) | Salariés des professions non agricoles |  | ● |  |  |
 | › Service de l'allocation spéciale aux personnes âgées (SASPA) | Français résidents de 65 ans et plus, non affiliés à un régime de base |  |  | ● |  |
-| Sous total régimes spéciaux et assimilés | 13 régimes | 7 ● / 4 ○ | 7 ● / 1 ○ | 11 |  |
+| Sous total régimes spéciaux et assimilés | 13 régimes | - 7<br>- / 4 ○ | - 7<br>- / 1 ○ | 11 |  |
 | SEITA | Employés de l'industrie des tabacs et allumettes |  |  | ● | es régimes de base |
 | Opéra de Paris | Personnel de l'Opéra de Paris |  |  | ● |  |
 | Comédie Française | Personnel de la Comédie Française |  |  | ● |  |
@@ -9896,7 +9900,7 @@ Tableau 2 ● Population couverte par les autres régimes de base en 2013
 | CRCFE (agents des chemins de fer d'éthiopie) |  |  |  | ● |  |
 | CRRFOM (agents des chemins de fer d'outre-mer) |  |  |  | ● |  |
 | Sous total autres régimes spéciaux | 14 régimes | 1 | 4 ○ | 9 | d |
-| Total régimes de base** mb * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluent dans | 35 régimes | 11 ● / 4 ○ | 10 ● / 5 ○ | 26 | le |
+| Total régimes de base** mb * Certains régimes vieillesse servent des pensions d'invalidité ou des rentes (des pensions de réforme). Lorsque ce sont les seules prestations incluent dans | 35 régimes | - 11<br>- / 4 ○ | - 10<br>- / 5 ○ | 26 | le |
 <!-- /tableau -->
 
 les comptes de la branche, la case est notée du symbole "○". ** les régimes parlementaires (Sénat et Assemblée nationale) sont des régimes obligatoires, mais ne sont pas traités dans les rapports de la CCSS.
@@ -10032,7 +10036,7 @@ en milliards d’euros
 |  | Solde ROBSS | -0,1 | -0,6 | 0,7 | 0,3 | 0,5 |
 | › | Solde RG | -0,2 | -0,2 | 0,6 | 0,2 | 0,4 |
 | › | Solde autres ROBSS | 0,1 | -0,4 | 0,0 | 0,1 | 0,1 |
-|  | Charges nettes part du régime général | 54,9 99,3% | 56,6 99,3% | 58,2 99,4% | 59,1 100,0% | 6.1 • Vue d’ensemble des régimes de base 60,2 100,0% |
+|  | Charges nettes part du régime général | 54,9 99,3% | 56,6 99,3% | 58,2 99,4% | 59,1 100,0% | - 6.1<br>- Vue d’ensemble des régimes de base 60,2 100,0% |
 |  | Produits nets | 52,3 | 54,1 | 54,9 | 56,2 | 57,1 |
 | Famille | part du régime général | 99,3% | 99,4% | 99,4% | 100,0% | 100,0% |
 |  | Solde ROBSS | -2,6 | -2,5 | -3,3 | -2,9 | -3,2 |
@@ -10740,7 +10744,7 @@ en points
 | › Prestations légales nettes | 1,0 | 0,7 | -0,2 | -0,5 |  |
 | › Droits propres Retraite anticipée Pensions normales après 60 ans Droits dérivés Charges de gestion courante Autres charges nettes | 1,0 0,2 3,6 0,1 0,1 0,0 | 1,0 0,2 1,1 -0,1 -0,9 0,0 | 0,3 0,5 0,1 -0,3 0,0 0,0 | -0,1 0,4 -0,2 -0,4 0,0 0,0 | d |
 | Produits nets (hors transferts d'équilibrage) | 0,1 | 4,6 | 1,8 | 1,7 |  |
-| Cotisations sociales nettes Cotisations prises en charge par l'Etat Impôts et taxes Compensations Prises en charge de cotisations par le FSV Prise en charge de prestations par le FSV Autres produits nets | 1,9 -0,3 -0,6 1,7 -2,5 0,0 0,0 | 3,8 0,2 -1,5 1,2 1,1 0,0 0,0 | 1,1 -0,1 0,3 0,4 0,3 -0,1 0,0 | 0,8 0,1 0,0 1,0 -0,1 -0,1 0,0 | • Ré i |
+| Cotisations sociales nettes Cotisations prises en charge par l'Etat Impôts et taxes Compensations Prises en charge de cotisations par le FSV Prise en charge de prestations par le FSV Autres produits nets | 1,9 -0,3 -0,6 1,7 -2,5 0,0 0,0 | 3,8 0,2 -1,5 1,2 1,1 0,0 0,0 | 1,1 -0,1 0,3 0,4 0,3 -0,1 0,0 | 0,8 0,1 0,0 1,0 -0,1 -0,1 0,0 | Ré i |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A - MSA
@@ -11295,7 +11299,11 @@ Avec un écart de 5,9 point entre la dynamique des charges nettes (+6,3%) et cel
 <!-- entete-page: 7 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2014 • 253 -->
 
-Encadré 2 ● Présentation des éléments qui ont concouru à la contraction des charges liées au recouvrement en 2013 L’année 2013 est caractérisée par une forte réduction des charges nettes liées au recouvrement. Les montants des admissions en non valeur et des annulations de produits ont en effet été particulièrement élevés en 2013, de même que ceux des dotations aux provisions, mais leur hausse a été plus que compensée par la croissance des reprises sur provision pour pertes sur créances (cf. tableau 2). Ces progressions notables résultent de plusieurs effets : ● La hausse du stock d’admissions en non valeur. Jusqu’en 2013, le système d'information de l'ISU ne prévoyait pas la gestion des admissions en non valeur (ANV). Aucune ANV permettant la  comptabilisation de ces charges dans les comptes du RSI n'avait pu être réalisée entre 2008 et fin 2012. Cette situation a conduit à la constitution d'un stock important de dossiers relatifs à des créances irrécouvrables (essentiellement liés à la liquidation des entreprises concernées) portant sur tous les exercices couverts par l'ISU et antérieurs. La possibilité d’admettre des cotisations en non valeur a été ouverte dans le système d’information à la fin de l’année 2012. Si les premières opérations d’admission en non valeur ont été effectuées dès la fin 2012, le stock s’est surtout résorbé en 2013, donnant lieu à des reprises sur provisions d’un montant équivalent. ● Le plan de radiation des cotisants taxés d’office (TO) mis en place en 2013. Le code de la sécurité sociale prévoit la radiation, au 31 décembre de la dernière année de revenus connus, des cotisants taxés d’office. Les cotisants ciblés en 2013 présentaient une taxation d’office en 2011 (ou sur les années précédentes) et n’avaient pas déclaré de revenus en 2012. Pour ces cotisants, la régularisation sur les revenus 2012 a donc été calculée sur la base d’une taxation d’office. Les radiations effectuées en 2013 se sont traduite par l’annulation de près d’un milliard d’euros de créances cumulées depuis 2008 (toutes branches du RSI confondues). Ces annulations ont donné lieu à des reprises sur provisions d’un montant équivalent. ● La hausse de 2,2 points du taux de provisionnement moyen : le provisionnement est calculé par l’ACOSS à partir d’une méthode statistique d’estimation des taux de recouvrement futurs fondée sur l’analyse des taux d’encaissement et d’annulation des créances observés au cours des 5 dernières années pour chaque âge de créance. Malgré la baisse des restes à recouvrer (RAR) permise en 2013 par la résorption du stock d’ANV et l’important plan de radiation des TO, les hypothèses retenues sur le futur taux de charge sont plus pessimistes que les années précédentes et conduisent à une hausse du taux de provisionnement moyen.
+Encadré 2 ● Présentation des éléments qui ont concouru à la contraction des charges liées au recouvrement en 2013 L’année 2013 est caractérisée par une forte réduction des charges nettes liées au recouvrement. Les montants des admissions en non valeur et des annulations de produits ont en effet été particulièrement élevés en 2013, de même que ceux des dotations aux provisions, mais leur hausse a été plus que compensée par la croissance des reprises sur provision pour pertes sur créances (cf. tableau 2). Ces progressions notables résultent de plusieurs effets :
+
+- La hausse du stock d’admissions en non valeur. Jusqu’en 2013, le système d'information de l'ISU ne prévoyait pas la gestion des admissions en non valeur (ANV). Aucune ANV permettant la comptabilisation de ces charges dans les comptes du RSI n'avait pu être réalisée entre 2008 et fin 2012. Cette situation a conduit à la constitution d'un stock important de dossiers relatifs à des créances irrécouvrables (essentiellement liés à la liquidation des entreprises concernées) portant sur tous les exercices couverts par l'ISU et antérieurs. La possibilité d’admettre des cotisations en non valeur a été ouverte dans le système d’information à la fin de l’année 2012. Si les premières opérations d’admission en non valeur ont été effectuées dès la fin 2012, le stock s’est surtout résorbé en 2013, donnant lieu à des reprises sur provisions d’un montant équivalent.
+- Le plan de radiation des cotisants taxés d’office (TO) mis en place en 2013. Le code de la sécurité sociale prévoit la radiation, au 31 décembre de la dernière année de revenus connus, des cotisants taxés d’office. Les cotisants ciblés en 2013 présentaient une taxation d’office en 2011 (ou sur les années précédentes) et n’avaient pas déclaré de revenus en 2012. Pour ces cotisants, la régularisation sur les revenus 2012 a donc été calculée sur la base d’une taxation d’office. Les radiations effectuées en 2013 se sont traduite par l’annulation de près d’un milliard d’euros de créances cumulées depuis 2008 (toutes branches du RSI confondues). Ces annulations ont donné lieu à des reprises sur provisions d’un montant équivalent.
+- La hausse de 2,2 points du taux de provisionnement moyen : le provisionnement est calculé par l’ACOSS à partir d’une méthode statistique d’estimation des taux de recouvrement futurs fondée sur l’analyse des taux d’encaissement et d’annulation des créances observés au cours des 5 dernières années pour chaque âge de créance. Malgré la baisse des restes à recouvrer (RAR) permise en 2013 par la résorption du stock d’ANV et l’important plan de radiation des TO, les hypothèses retenues sur le futur taux de charge sont plus pessimistes que les années précédentes et conduisent à une hausse du taux de provisionnement moyen.
 
 Source : DSS/SDEPF/6A sur rapport de l’agent comptable du RSI sur les comptes combinés 2013
 
@@ -11484,7 +11492,10 @@ l’État
 
 2%
 
-Encadré  2 ● Les déterminants de la progression des cotisations nettes La croissance des cotisations nettes dépend, d’une part, de la progression des cotisations brutes et, d’autre part, de l’évolution des charges nettes liées au recouvrement. En 2013, ces dernières se sont fortement contractées (cf. encadré 2 de la fiche 8.3) et sont venues soutenir la hausse des cotisations nettes. La progression des cotisations brutes s’explique par des effets conjoncturels (variation de l’assiette de prélèvement, évolution des effectifs) et par des modifications réglementaires : ● Effets des lois de financement de la sécurité sociale, et notamment celle de 2013, qui a apporté plusieurs modifications à l’assiette de revenu à partir de laquelle sont déterminées les cotisations des travailleurs indépendants ; ● Effets des lois portant réforme des retraites, qui ont modifié les taux de cotisations en 2012 et 2014 ●Et, dernièrement, effets de la loi sur l’artisanat, le commerce et les TPE, qui modifie les modalités de calcul des cotisations minimales. Le tableau ci-dessous détaille les effets des modifications réglementaires introduites sur la période :
+Encadré  2 ● Les déterminants de la progression des cotisations nettes La croissance des cotisations nettes dépend, d’une part, de la progression des cotisations brutes et, d’autre part, de l’évolution des charges nettes liées au recouvrement. En 2013, ces dernières se sont fortement contractées (cf. encadré 2 de la fiche 8.3) et sont venues soutenir la hausse des cotisations nettes. La progression des cotisations brutes s’explique par des effets conjoncturels (variation de l’assiette de prélèvement, évolution des effectifs) et par des modifications réglementaires :
+
+- Effets des lois de financement de la sécurité sociale, et notamment celle de 2013, qui a apporté plusieurs modifications à l’assiette de revenu à partir de laquelle sont déterminées les cotisations des travailleurs indépendants ;
+- Effets des lois portant réforme des retraites, qui ont modifié les taux de cotisations en 2012 et 2014 ●Et, dernièrement, effets de la loi sur l’artisanat, le commerce et les TPE, qui modifie les modalités de calcul des cotisations minimales. Le tableau ci-dessous détaille les effets des modifications réglementaires introduites sur la période :
 
 <!-- tableau id=p255-t678 pages=255 -->
 Impact des mesures en M€
@@ -14630,7 +14641,10 @@ en points
 
 Source : DSS/SDEPF/6A
 
-Encadré ● Présentation et estimation des récentes mesures visant le rééquilibrage de la CNAVPL ● Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PASS), le taux de cotisation est passé de 8,60% à 9,75% en 2013, puis à 10,10% en 2014. ● A compter de 2015, le plafond de cette première tranche sera relevé à 100% du PASS. Alors que jusqu’en 2014 la cotisation maximale permettait d’acquérir 450 points, 525 points seront attribués au nouveau plafond. ● Sur la tranche des revenus supérieurs à ce seuil, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014.  La cotisation maximale sur la deuxième tranche permet d’acquérir 100 points.
+Encadré ● Présentation et estimation des récentes mesures visant le rééquilibrage de la CNAVPL ● Sur la tranche des revenus inférieurs ou égaux à 85% du plafond annuel de la sécurité sociale (PASS), le taux de cotisation est passé de 8,60% à 9,75% en 2013, puis à 10,10% en 2014.
+
+- A compter de 2015, le plafond de cette première tranche sera relevé à 100% du PASS. Alors que jusqu’en 2014 la cotisation maximale permettait d’acquérir 450 points, 525 points seront attribués au nouveau plafond.
+- Sur la tranche des revenus supérieurs à ce seuil, dans la limite de cinq fois le plafond, le taux de cotisation est passé de 1,60% à 1,81% en 2013, puis à 1,87% en 2014. La cotisation maximale sur la deuxième tranche permet d’acquérir 100 points.
 
 #### 7.17 • Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -14709,7 +14723,8 @@ Les produits techniques que sont les cotisations sociales, les droits de plaidoi
 <!-- entete-page: 7 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2014 • 323 -->
 
-• L’effet sur une année pleine de l’augmentation du droit de plaidoirie qui est passé à 13 €, au lieu de 8 € auparavant, et de la hausse de la cotisation proportionnelle qui est désormais fixée à 2,2% (2,03% jusqu’à mi 2012), Tableau 1 : ● Données générales
+- L’effet sur une année pleine de l’augmentation du droit de plaidoirie qui est passé à 13 €, au lieu de 8 € auparavant, et de la hausse de la cotisation proportionnelle qui est désormais fixée à 2,2% (2,03% jusqu’à mi 2012), Tableau 1 :
+- Données générales
 
 <!-- tableau id=p323-t120 pages=323 -->
 effectifs en moyenne annuelle et montants en millions d'euros
@@ -14759,9 +14774,9 @@ Encadré 2 ● Le cumul emploi-retraite La loi du 17 décembre 2008 de financeme
 <!-- entete-page: 7 • LES COMPTES DES REGIMES DE BASE AUTRES QUE LE REGIME GENERAL -->
 <!-- pied-page: 324 • Les Comptes de la Sécurité Sociale - septembre 2014 -->
 
-• L’augmentation du plafond des revenus pour le calcul de la cotisation proportionnelle et pour le calcul de la contribution équivalente,
+- L’augmentation du plafond des revenus pour le calcul de la cotisation proportionnelle et pour le calcul de la contribution équivalente,
 
-• La masse des revenus des avocats qui a continué de croître, reflétant la hausse des effectifs d’avocats (+3,2% de cotisants) et celle des revenus individuels.
+- La masse des revenus des avocats qui a continué de croître, reflétant la hausse des effectifs d’avocats (+3,2% de cotisants) et celle des revenus individuels.
 
 La forte diminution de l’excédent financier (+5,9 M€ contre +17,5 M€ en 2012) est liée à la nature des produits souscrits par les différents partenaires, qui évoluent de façon différenciée. A noter que la commission des placements de la CNBF a décidé en 2012 de déléguer à des sociétés extérieures la totalité de la gestion des sommes correspondantes aux réserves des régimes vieillesse de base et complémentaire ainsi que celles du régime invalidité - décès. Les transferts des valeurs ou des montants en espèces, correspondant à cette délégation, a été réalisé à partir de mars 2013.
 
@@ -15826,7 +15841,7 @@ en millions d’euros
 | Prise en charge de prestations par l'AGFF | 2 302 | -16,6 | 1 941 | -15,7 | 1 573 | -19,0 | 1 280 | -18,7 |  |
 | Excédent de l'AGFF et contributions publiques | 392 | - | 658 | - | 771 | 17,3 | 905 | 17,4 |  |
 | Solidarité AGIRC-ARRCO | 1 118 | 9,1 | 1 175 | 5,1 | 1 314 | 11,8 | 1 365 | 3,9 |  |
-| AUTRES PRODUITS | 1 006 | - | 627 | -37,7 | 499 | -20,4 | 468 | -6,1 | 8.3 • AGIRC |
+| AUTRES PRODUITS | 1 006 | - | 627 | -37,7 | 499 | -20,4 | 468 | -6,1 | - 8.3<br>- AGIRC |
 | Produits financiers | 620 | - | 278 | - | 196 | -29,6 | 168 | -14,4 |  |
 | Produits de gestion courante | 283 | 2,9 | 299 | 5,7 | 303 | 1,2 | 301 | -0,7 |  |
 | Produits exceptionnels | 103 | - | 49 | - | 0 | - | 0 | - |  |
@@ -16417,7 +16432,11 @@ Source : DSS/SDEPF/6A
 
 ### 8.7 CNAVPL complémentaire vieillesse et invalidité - décès
 
-Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la pension de retraite de base servie par les sections de la CNAVPL : ● Des régimes d'assurance invalidité-décès pour toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires comportent des avantages en faveur des malades, des invalides, des veuves et des orphelins ; ● Des régimes d'assurance vieillesse complémentaire obligatoire dans toutes les sections ; ● Des régimes supplémentaires obligatoires, dits ASV (avantages sociaux vieillesse), pour les professionnels de santé conventionnés, applicables aux médecins, chirurgiens-dentistes, sages-femmes, auxiliaires médicaux et aux directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
+Encadré 1 ● Présentation générale Trois types de régimes viennent compléter la pension de retraite de base servie par les sections de la CNAVPL :
+
+- Des régimes d'assurance invalidité-décès pour toutes les sections à l’exception de celle des notaires (CRN). Ces régimes obligatoires comportent des avantages en faveur des malades, des invalides, des veuves et des orphelins ;
+- Des régimes d'assurance vieillesse complémentaire obligatoire dans toutes les sections ;
+- Des régimes supplémentaires obligatoires, dits ASV (avantages sociaux vieillesse), pour les professionnels de santé conventionnés, applicables aux médecins, chirurgiens-dentistes, sages-femmes, auxiliaires médicaux et aux directeurs de laboratoires privés d'analyses médicales. Les prestations servies sont financées par des cotisations en partie prises en charge par les régimes d’assurance maladie.
 
 ###### Données générales ● Régimes d’assurance vieillesse complémentaire obligatoire
 
@@ -16689,7 +16708,7 @@ en millions d’euros
 | \+ dotations aux provisions pour prestations | 0,2 | -1,0 | 0,2 | -12,1 | 0,0 | -- | 0,0 | - |  |
 | - reprises sur provisions pour prestations | -0,2 | 10,7 | -0,2 | 10,4 | 0,0 | -- | 0,0 | - |  |
 | AUTRES CHARGES | 35,3 | -- | 27,3 | -22,7 | 16,1 | -40,8 | 28,2 | \++ |  |
-| › Charges techniques | 0,3 | -13,9 | 0,4 | 48,6 | 0,4 | 2,0 | 0,4 | 2,0 | 8.7 • CNAVPL complémentaire vieillesse et invalidité - décès |
+| › Charges techniques | 0,3 | -13,9 | 0,4 | 48,6 | 0,4 | 2,0 | 0,4 | 2,0 | - 8.7<br>- CNAVPL complémentaire vieillesse et invalidité - décès |
 | › Charges financières | 0,8 | -- | 0,4 | -- | 0,0 | -- | 0,0 | - |  |
 | › Dotations sur provisions | 0,2 | -- | 0,2 | 6,0 | 0,0 | -- | 0,0 | - |  |
 | › Autres charges financières | 0,6 | -- | 0,2 | -- | 0,0 | -- | 0,0 | - |  |

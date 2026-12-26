@@ -659,9 +659,7 @@ A ces opérateurs s’ajoute l’Établissement français du sang (EFS), qui n�
 
 La politique réglementaire est structurée par :
 
-- la loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé, - la loi du 6 août 2004 relative à la bioéthique, - la loi du 9 août 2004 relative à la politique de santé publique (LPSP) intégrant la définition de 100 objectifs de santé publique et 5 plans stratégiques (cancer, santé-environnement, violence, maladies rares et maladies chroniques), - la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, - la loi du 22 avril 2005 relative aux droits des malades et à la fin de vie, - la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur, - la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires
-
-(HPST), - la loi n°2011-814 du 7 juillet 2011 relative à la bioéthique, - les lois de financement de la sécurité sociale.
+- la loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé, - la loi du 6 août 2004 relative à la bioéthique, - la loi du 9 août 2004 relative à la politique de santé publique (LPSP) intégrant la définition de 100 objectifs de santé publique et 5 plans stratégiques (cancer, santé-environnement, violence, maladies rares et maladies chroniques), - la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie, - la loi du 22 avril 2005 relative aux droits des malades et à la fin de vie, - la loi n° 2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur, - la loi n°2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires (HPST), - la loi n°2011-814 du 7 juillet 2011 relative à la bioéthique, - les lois de financement de la sécurité sociale.
 
 Les lois relatives aux libertés et responsabilités locales et à l’assurance maladie, les lois de simplification administrative, les ordonnances associées ont également des répercussions sur ce programme. Enfin, l'entrée en vigueur le 15 juin 2007 du nouveau règlement sanitaire international (RSI), adopté en 2005 et qui remplace sa précédente version datant de 1969, a donné lieu à 6 dispositions législatives inscrites dans la loi HPST visant à introduire et à régir le contrôle sanitaire aux frontières.
 
@@ -935,9 +933,7 @@ l’élaboration de recommandations de bonnes pratiques pour la réalisation des
 
 - la conception des politiques relatives aux médicaments à usage humain, aux dispositifs médicaux, aux produits cosmétiques, aux matières premières à usage pharmaceutique ainsi que la définition des modalités d’un accès rapide aux produits de santé innovants ;
 
-- la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi
-
-que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits. La mise en œuvre de ces politiques qui repose sur des textes normatifs est assurée par plusieurs établissements dont deux sont opérateurs de l’État : l’Agence française de sécurité sanitaire des produits de santé (AFSSAPS) et l’Agence de la biomédecine (ABM). Produits à finalité sanitaire destinés à l’homme et produits à finalité cosmétique
+- la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits. La mise en œuvre de ces politiques qui repose sur des textes normatifs est assurée par plusieurs établissements dont deux sont opérateurs de l’État : l’Agence française de sécurité sanitaire des produits de santé (AFSSAPS) et l’Agence de la biomédecine (ABM). Produits à finalité sanitaire destinés à l’homme et produits à finalité cosmétique
 
 Cette sous-action recouvre le champ d’intervention de l’AFSSAPS. L’agence évalue les bénéfices et les risques liés à l’utilisation des produits de santé : médicaments et matières premières, dispositifs médicaux, dispositifs médicaux de diagnostic in vitro (réactifs), produits biologiques d’origine humaine (produits sanguins labiles, organes, tissus, cellules, produits de thérapie génique et de thérapie cellulaire), produits thérapeutiques annexes, produits cosmétique et produits de tatouage. Elle est, depuis juin 2008, l’autorité compétente unique pour l’autorisation des recherches biomédicales en France.
 
@@ -2231,9 +2227,7 @@ Dans le cadre de la réforme de la pharmacovigilance, le financement des Comité
 <!-- p. 77 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention, sécurité sanitaire et offre de soins 77 -->
 
-- le soutien aux travaux conduits par la société française de chirurgie plastique, reconstructrice et esthétique
-
-(SOFCPRE) pour l’évaluation de techniques d’amincissement avec des appareils à rayonnements électromagnétiques et de techniques anti-rides utilisant des fils crantés ;
+- le soutien aux travaux conduits par la société française de chirurgie plastique, reconstructrice et esthétique (SOFCPRE) pour l’évaluation de techniques d’amincissement avec des appareils à rayonnements électromagnétiques et de techniques anti-rides utilisant des fils crantés ;
 
 - le soutien à l’université de Paris V pour l’évaluation de la kinésiologie ;
 

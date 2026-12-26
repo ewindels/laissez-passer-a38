@@ -50,7 +50,9 @@ La présentation des crédits en autorisations d’engagement (AE) et en crédit
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits. Elle développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et un échéancier des crédits de paiement associés aux autorisations d’engagement.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits. Elle développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et un échéancier des crédits de paiement associés aux autorisations d’engagement.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 

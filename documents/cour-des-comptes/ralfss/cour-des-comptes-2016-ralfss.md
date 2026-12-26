@@ -1520,17 +1520,11 @@ En 2016, la majorité des mesures nouvelles en recettes comportent des baisses d
 
 L’année 2016 correspond à une nouvelle phase du Pacte de responsabilité. À ce titre, les recettes du régime général sont affectées par :
 
-- l’extension de la réduction de 1,8 point du taux de cotisations famille
+- l’extension de la réduction de 1,8 point du taux de cotisations famille pour les salaires et les revenus d’activité des travailleurs indépendants compris entre 1,6 et 3,5 SMIC ; cette mesure est entrée en vigueur au 1er avril 2016 pour un coût estimé de 2,9 Md€ cette année ;
 
-pour les salaires et les revenus d’activité des travailleurs indépendants compris entre 1,6 et 3,5 SMIC ; cette mesure est entrée en vigueur au 1er avril 2016 pour un coût estimé de 2,9 Md€ cette année ;
+- l’augmentation de l’abattement d’assiette de C3S, en vue d’une suppression progressive de cet impôt, réduisant de 1 Md€ le rendement de la CSSS en 2016, par rapport à 2015 ;
 
-- l’augmentation de l’abattement d’assiette de C3S, en vue d’une
-
-suppression progressive de cet impôt, réduisant de 1 Md€ le rendement de la CSSS en 2016, par rapport à 2015 ;
-
-- la baisse de 0,5 Md€, entre 2015 et 2016, du rendement de la mesure
-
-d’accélération du calendrier de versement des cotisations et contributions sociales versées par les caisses de congés payés.
+- la baisse de 0,5 Md€, entre 2015 et 2016, du rendement de la mesure d’accélération du calendrier de versement des cotisations et contributions sociales versées par les caisses de congés payés.
 
 Ces pertes de recettes, pour un total estimé aujourd’hui à 4,4 Md€, ainsi que celles liées aux mesures de la loi sur la croissance et l’activité (0,2 Md€), sont compensées par des transferts de dépenses vers l’État (5 Md€) et par une augmentation de la fraction de TVA affectée à la CNAMTS (+0,1 Md€). La compensation de la deuxième phase du Pacte de responsabilité dégagerait donc en 2016 un excédent en faveur de la sécurité sociale, à hauteur de 0,5 Md€. Compte tenu de l’insuffisance de compensation constatée en 2015 pour la première phase (à hauteur de 0,6 Md€), la compensation des deux premières phases serait presque complète (à 0,1 Md€ près).
 
@@ -3481,9 +3475,7 @@ Les comptes des régimes sont ensuite agrégés, puis font l’objet de retraite
 
 Pour l’expression de son avis, la Cour s’est successivement assurée :
 
-- de la conformité des TCDC validés par la direction de la sécurité
-
-sociale aux comptes de résultats des branches du régime général, des autres régimes les plus importants et du fonds de solidarité vieillesse ;
+- de la conformité des TCDC validés par la direction de la sécurité sociale aux comptes de résultats des branches du régime général, des autres régimes les plus importants et du fonds de solidarité vieillesse ;
 
 [^108]: 108 À titre principal, neutralisation de la compensation démographique généralisée entre les régimes d’assurance vieillesse, des compensations bilatérales des branches maladie et AT-MP du régime général à certains régimes, de la prise en charge des déficits des branches maladie et vieillesse de certains régimes par celles du régime général, de l’adossement au régime général du financement du régime spécial d’assurance vieillesse des industries électriques et gazières et des prises en charge de cotisations par les régimes maladie en faveur des praticiens et auxiliaires médicaux. 109 À titre principal, neutralisation des concours de la branche famille à la branche vieillesse de nature directe (cotisations d’assurance vieillesse des parents au foyer) et indirecte (compensation auprès du FSV de la prise en charge par ce dernier des majorations pour enfants en faveur des régimes d’assurance vieillesse), des prises en charge par la branche famille de cotisations et de CSG dans le cadre de la prestation d’accueil du jeune enfant et de la compensation de la branche AT-MP à la branche maladie du régime général au titre de la sous-déclaration des accidents du travail et maladies professionnelles. 110 Cette neutralisation a pour objet de faire apparaître la contribution effective de la CNSA au financement des dépenses de l’ONDAM médico-social.
 
@@ -3496,9 +3488,7 @@ LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE R
 
 - de la correcte agrégation des comptes de produits et de charges ;
 
-- de la correcte neutralisation des transferts internes aux branches,
-
-entre branches et entre régimes.
+- de la correcte neutralisation des transferts internes aux branches, entre branches et entre régimes.
 
 Pour la première fois en 2016, la direction de la sécurité sociale a formalisé un mode opératoire d’élaboration des tableaux d’équilibre permettant une meilleure traçabilité des retraitements opérés sur les comptes des organismes.
 
@@ -3719,13 +3709,9 @@ LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE R
 
 Par analogie avec la présentation des comptes de l’État, le montant présenté en capitaux propres (-109,5 Md€ au 31 décembre 2015) pourrait être assimilé à la situation nette consolidée des entités du champ des lois de financement de la sécurité sociale. En 2015, les capitaux propres se sont améliorés de 1,3 Md€ :
 
-- en 2015, le résultat net d’ensemble est positif à hauteur de 4,7 Md€,
+- en 2015, le résultat net d’ensemble est positif à hauteur de 4,7 Md€, soit une augmentation de +3,3 Md€ comparable à celle intervenue en 2014. À titre principal, cette évolution traduit la poursuite de la réduction du déficit du régime général, passé de -9,7 Md€ en 2014 à -6,8 Md€ en 2015, soit une amélioration de +2,8 Md€. Ce résultat net d’ensemble incorpore non seulement les résultats déficitaires du FSV (-3,9 Md€) et ceux, positifs, des autres régimes (0,4 Md€), mais aussi les résultats excédentaires dégagés par la CADES et par le FRR à hauteur respectivement de 13,5 Md€ et de 1,5 Md€. Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. Les résultats excédentaires de la CADES doivent contribuer à éteindre, d’ici à 2024 en l’état actuel des prévisions, la dette sociale engendrée par l’accumulation des déficits qui lui ont été transférés. Le résultat du FRR a quant à lui vocation à concourir à long terme au financement des régimes d’assurance vieillesse, après déduction des versements annuels qu’il doit effectuer jusqu’en 2024 à la CADES ;
 
-soit une augmentation de +3,3 Md€ comparable à celle intervenue en 2014. À titre principal, cette évolution traduit la poursuite de la réduction du déficit du régime général, passé de -9,7 Md€ en 2014 à -6,8 Md€ en 2015, soit une amélioration de +2,8 Md€. Ce résultat net d’ensemble incorpore non seulement les résultats déficitaires du FSV (-3,9 Md€) et ceux, positifs, des autres régimes (0,4 Md€), mais aussi les résultats excédentaires dégagés par la CADES et par le FRR à hauteur respectivement de 13,5 Md€ et de 1,5 Md€. Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. Les résultats excédentaires de la CADES doivent contribuer à éteindre, d’ici à 2024 en l’état actuel des prévisions, la dette sociale engendrée par l’accumulation des déficits qui lui ont été transférés. Le résultat du FRR a quant à lui vocation à concourir à long terme au financement des régimes d’assurance vieillesse, après déduction des versements annuels qu’il doit effectuer jusqu’en 2024 à la CADES ;
-
-- le report à nouveau, qui reflète les déficits des années passées,
-
-apporte une contribution négative à la variation des capitaux propres (à hauteur de -1,9 Md€). Le report à nouveau du régime général se dégrade de -4,2 Md€, principalement du fait de l’affectation des déficits 2014 des branches maladie (-6,5 Md€) et famille (-2,7 Md€), non compensée par les reprises de la CADES119 qui se sont élevées à 6,2 Md€ en 2015120. Le solde du report à nouveau du régime général (-14,2 Md€) comprend la majeure partie du déficit 2013 de la branche maladie (-6,5 Md€) et celui de la branche famille (-3,2 Md€) dont la reprise par la CADES est intervenue au cours de l’exercice
+- le report à nouveau, qui reflète les déficits des années passées, apporte une contribution négative à la variation des capitaux propres (à hauteur de -1,9 Md€). Le report à nouveau du régime général se dégrade de -4,2 Md€, principalement du fait de l’affectation des déficits 2014 des branches maladie (-6,5 Md€) et famille (-2,7 Md€), non compensée par les reprises de la CADES119 qui se sont élevées à 6,2 Md€ en 2015120. Le solde du report à nouveau du régime général (-14,2 Md€) comprend la majeure partie du déficit 2013 de la branche maladie (-6,5 Md€) et celui de la branche famille (-3,2 Md€) dont la reprise par la CADES est intervenue au cours de l’exercice
 
 [^119]: 119 Dans la limite du double plafond de 62 Md€ de reprises de déficits de la branche vieillesse et du FSV au titre des exercices 2011 à 2018 en cumul et de 10 Md€ de reprises par an fixé par la loi de financement de la sécurité sociale pour 2011. 120 Un décret du 13 février 2015 a principalement transféré à la CADES le déficit 2012 de la branche famille (-2,5 Md€), le reliquat du déficit 2012 de la branche maladie non déjà transféré à la CADES (-1,9 Md€), une partie de son déficit 2013 (-0,3 Md€) et le déficit prévisionnel 2014 de la branche vieillesse (-1,6 Md€).
 
@@ -3737,13 +3723,9 @@ apporte une contribution négative à la variation des capitaux propres (à haut
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif123 et l’actif financiers124, atteint 120,8 Md€ au 31 décembre 2015. Pour la première fois depuis l’instauration du tableau patrimonial en 2010, il enregistre une réduction (de 0,6 Md€) :
 
-- la croissance de l’endettement financier net du régime général s’est
+- la croissance de l’endettement financier net du régime général s’est ralentie, celui-ci augmentant de 0,9 Md€ (+2,6 %) en 2015 contre une hausse de 6,3 Md€ (+22,3 %) l’année précédente, et de 10 Md€ (+54,6 %) deux ans plus tôt. L’endettement financier net du régime général atteint ainsi 35,5 Md€ au 31 décembre 2015, dont 31,2 Md€ portés par l’ACOSS125 (30,1 Md€ à fin 2014) ;
 
-ralentie, celui-ci augmentant de 0,9 Md€ (+2,6 %) en 2015 contre une hausse de 6,3 Md€ (+22,3 %) l’année précédente, et de 10 Md€ (+54,6 %) deux ans plus tôt. L’endettement financier net du régime général atteint ainsi 35,5 Md€ au 31 décembre 2015, dont 31,2 Md€ portés par l’ACOSS125 (30,1 Md€ à fin 2014) ;
-
-- l’endettement financier net de la CADES a diminué de 1,9 Md€
-
-(-1,4 %) pour atteindre 131,4 Md€ au 31 décembre 2015. Ses ressources d’exploitation (16,3 Md€)126 lui ont permis de couvrir ses coûts bancaires (-3,1 Md€ net) et les reprises de déficits (-10 Md€), et ainsi d’augmenter ses actifs financiers (+3,1 Md€). Ses passifs financiers ont augmenté de 1,3 Md€, une hausse étant principalement observée sur le poste des dépôts de garantie reçus (+1,7 Md€)127.
+- l’endettement financier net de la CADES a diminué de 1,9 Md€ (-1,4 %) pour atteindre 131,4 Md€ au 31 décembre 2015. Ses ressources d’exploitation (16,3 Md€)126 lui ont permis de couvrir ses coûts bancaires (-3,1 Md€ net) et les reprises de déficits (-10 Md€), et ainsi d’augmenter ses actifs financiers (+3,1 Md€). Ses passifs financiers ont augmenté de 1,3 Md€, une hausse étant principalement observée sur le poste des dépôts de garantie reçus (+1,7 Md€)127.
 
 121 Selon le décret n° 2016-110 du 4 février 2016, qui prévoit également la reprise des déficits 2014 des branches maladie et famille. 122 La CADES a également repris en 2015 le reliquat du déficit 2013 et le déficit prévisionnel du FSV pour l’exercice 2014 (3,8 Md€). 123 Pour l’essentiel, il s’agit de l’endettement social porté par la CADES et par l’ACOSS. 124 Les actifs financiers sont principalement détenus par le FRR (36,4 Md€), la CADES (12 Md€, dont 9 Md€ de titres d’État), le régime de retraite de la Banque de France (4,9 Md€) et la MSA (1,5 Md€). 125 À titre principal, l’endettement financier de l’ACOSS comprend des titres émis sur les marchés financiers (27,4 Md€) et un prêt à moyen terme souscrit auprès de la Caisse des dépôts et consignations (4 Md€). 126 Principalement issues de la perception de la CRDS (6,8 Md€), de la CSG (6 Md€), de prélèvements sociaux sur les revenus du patrimoine et sur les produits de placement (1,5 Md€) et des versements du FRR (2,1 Md€). 127 Les dépôts de garantie reçus par la CADES dans le cadre des contrats de marché à terme et de pensions livrées mis en place afin de couvrir le risque de contrepartie, atteignent 4,6 Md€ à fin 2015 contre 2,9 Md€ fin 2014.
 
@@ -3778,13 +3760,9 @@ social des indépendants intégrés au tableau patrimonial demeurent imparfaitem
 
 Par ailleurs, la Cour appelle l’attention sur les éléments suivants, qui sont nécessaires à la compréhension des informations procurées par le tableau patrimonial au regard de celles portées dans les états financiers de certaines entités majeures de son périmètre :
 
-- les dettes comptabilisées par le fonds de réserve des retraites (FRR) à
+- les dettes comptabilisées par le fonds de réserve des retraites (FRR) à l’égard de la caisse d’amortissement de la dette sociale (CADES) (18,9 Md€ au 31 décembre 2015)128 ont été réintégrées à ses capitaux propres, en l’espèce les « dotations »129, compte tenu de l’absence de comptabilisation par la CADES de créances réciproques sur le FRR130. Cette remarque n’a pas d’incidence sur le montant total des capitaux propres retracé par le tableau patrimonial, mais uniquement sur leur ventilation entre la CADES et le FRR ;
 
-l’égard de la caisse d’amortissement de la dette sociale (CADES) (18,9 Md€ au 31 décembre 2015)128 ont été réintégrées à ses capitaux propres, en l’espèce les « dotations »129, compte tenu de l’absence de comptabilisation par la CADES de créances réciproques sur le FRR130. Cette remarque n’a pas d’incidence sur le montant total des capitaux propres retracé par le tableau patrimonial, mais uniquement sur leur ventilation entre la CADES et le FRR ;
-
-- en application de la réglementation comptable131, le FRR
-
-comptabilise ses actifs financiers à une valeur de marché (32,8 Md€ au 31 décembre 2015) et, au passif de son bilan, un écart positif d’estimation par rapport au coût d’acquisition des actifs en question (2,9 Md€) ;
+- en application de la réglementation comptable131, le FRR comptabilise ses actifs financiers à une valeur de marché (32,8 Md€ au 31 décembre 2015) et, au passif de son bilan, un écart positif d’estimation par rapport au coût d’acquisition des actifs en question (2,9 Md€) ;
 
 [^128]: 128 En vue de financer une partie des reprises de déficits des branches famille, maladie et vieillesse du régime général et du FSV, la LFSS 2011 a prévu le versement par le FRR à la CADES de 2,1 Md€ par an entre 2011 et 2024, soit 29,4 Md€ au total. 129 Par analogie avec le traitement comptable des versements du FRR aux régimes de retraite alors prévu à partir de 2020 (avis n° 2008-10 du conseil national de la comptabilité - CNC -), les versements du FRR à la CADES sont opérés en premier lieu sur les réserves du fonds et, quand celles-ci sont épuisées, sur ses dotations. De ce fait, dans le tableau patrimonial, le montant restant dû à la CADES a été reclassé dans le poste « dotations » du FRR. 130 Dans l’annexe à ses comptes, la CADES mentionne ces ressources en tant qu’engagements reçus du FRR. 131 Avis n° 2003-07 du conseil national de la comptabilité (CNC).
 
@@ -3795,9 +3773,7 @@ comptabilise ses actifs financiers à une valeur de marché (32,8 Md€ au 31 d�
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2015 : AVIS SUR LA COHÉRENCE
 
-- dans le cadre de l’adossement du financement du régime des
-
-industries électriques et gazières (IEG) à la branche vieillesse du régime général en 2005, les employeurs des IEG ont versé une soulte à la CNAVTS à hauteur de 3,1 Md€, qui l’a elle-même reversée au FRR, qui en assure la gestion jusqu’en 2020. Conformément à la réglementation comptable (voir supra), le FRR réévalue à chaque clôture d’exercice les actifs financiers qu’il gère pour le compte de la CNAVTS (4,6 Md€ au 31 décembre 2015), tandis que la CNAVTS comptabilise à sa valeur nominale la soulte dont la gestion financière a été confiée au FRR (soit 3,1 Md€ au 31 décembre 2015). Dans le tableau patrimonial, la différence entre les montants inscrits en comptabilité par la CNAVTS et par le FRR (soit 1,5 Md€) fait l’objet d’un reclassement en produit constaté d’avance, en conformité avec le traitement comptable de cette opération défini par le Haut conseil interministériel de la comptabilité des organismes de sécurité sociale (HCICOSS)132.
+- dans le cadre de l’adossement du financement du régime des industries électriques et gazières (IEG) à la branche vieillesse du régime général en 2005, les employeurs des IEG ont versé une soulte à la CNAVTS à hauteur de 3,1 Md€, qui l’a elle-même reversée au FRR, qui en assure la gestion jusqu’en 2020. Conformément à la réglementation comptable (voir supra), le FRR réévalue à chaque clôture d’exercice les actifs financiers qu’il gère pour le compte de la CNAVTS (4,6 Md€ au 31 décembre 2015), tandis que la CNAVTS comptabilise à sa valeur nominale la soulte dont la gestion financière a été confiée au FRR (soit 3,1 Md€ au 31 décembre 2015). Dans le tableau patrimonial, la différence entre les montants inscrits en comptabilité par la CNAVTS et par le FRR (soit 1,5 Md€) fait l’objet d’un reclassement en produit constaté d’avance, en conformité avec le traitement comptable de cette opération défini par le Haut conseil interministériel de la comptabilité des organismes de sécurité sociale (HCICOSS)132.
 
 #### C - Motivations détaillées de l’avis de la Cour
 
@@ -4497,13 +4473,9 @@ La récente modification de la définition des contrats « responsables »146 au
 
 Les contrats d’assurance maladie complémentaire bénéficient de certains avantages fiscaux et sociaux à la condition qu’ils respectent les critères des contrats « responsables » fixés par la loi ou par voie réglementaire :
 
-- exclusion de toute prise en charge des participations de 1 €, des
+- exclusion de toute prise en charge des participations de 1 €, des franchises médicales ainsi que des majorations de tickets modérateurs en cas de non-respect du parcours de soins coordonnés ;
 
-franchises médicales ainsi que des majorations de tickets modérateurs en cas de non-respect du parcours de soins coordonnés ;
-
-- prise en charge obligatoire de tous les tickets modérateurs, sauf ceux
-
-applicables aux médicaments remboursables à 15 % ou à 30 % et aux cures thermales, dont la prise en charge est facultative, et de l’intégralité des forfaits hospitaliers, sans limitation de durée ;
+- prise en charge obligatoire de tous les tickets modérateurs, sauf ceux applicables aux médicaments remboursables à 15 % ou à 30 % et aux cures thermales, dont la prise en charge est facultative, et de l’intégralité des forfaits hospitaliers, sans limitation de durée ;
 
 [^145]: 145 Rapport de la DREES sur les contrats les plus souscrits auprès des organismes complémentaires en 2010. 146 Décret du 18 novembre 2014 relatif au contenu des contrats d’assurance maladie complémentaire bénéficiant d’aides fiscales et sociales.
 
@@ -4513,23 +4485,15 @@ applicables aux médicaments remboursables à 15 % ou à 30 % et aux cures therm
 
 - niveaux minimaux de prise en charge des équipements d’optique ;
 
-- niveaux maximaux de prise en charge pour ces mêmes équipements
-
-d’optique et pour les dépassements d’honoraires des médecins n’ayant pas signé de contrat d’accès aux soins.
+- niveaux maximaux de prise en charge pour ces mêmes équipements d’optique et pour les dépassements d’honoraires des médecins n’ayant pas signé de contrat d’accès aux soins.
 
 Ils bénéficient s’ils répondent à ces conditions des avantages fiscaux et sociaux suivants :
 
-- application d’un taux de taxe de solidarité additionnelle aux cotisations
+- application d’un taux de taxe de solidarité additionnelle aux cotisations d’assurance maladie (TSA) minoré de 7 points (et même de 14 points pour les exploitants agricoles souscripteurs) par rapport aux contrats qui ne respectent pas les critères précités, à condition toutefois que les contrats « responsables » soient également « solidaires », c’est-à-dire qu’ils excluent toute sélection médicale ;
 
-d’assurance maladie (TSA) minoré de 7 points (et même de 14 points pour les exploitants agricoles souscripteurs) par rapport aux contrats qui ne respectent pas les critères précités, à condition toutefois que les contrats « responsables » soient également « solidaires », c’est-à-dire qu’ils excluent toute sélection médicale ;
+- exemption de cotisations sociales sur la part employeur des primes d’assurance, par ailleurs déductibles du bénéfice imposable, et déductibilité de la part salariale des primes de l’assiette de l’impôt sur le revenu, pour les contrats collectifs obligatoires d’entreprise ;
 
-- exemption de cotisations sociales sur la part employeur des primes
-
-d’assurance, par ailleurs déductibles du bénéfice imposable, et déductibilité de la part salariale des primes de l’assiette de l’impôt sur le revenu, pour les contrats collectifs obligatoires d’entreprise ;
-
-- déductibilité du bénéfice imposable pour les primes acquittées par les
-
-travailleurs indépendants.
+- déductibilité du bénéfice imposable pour les primes acquittées par les travailleurs indépendants.
 
 Les contrats collectifs d’entreprise doivent être des contrats « solidaires » et « responsables ». En vue de la généralisation de la complémentaire santé d’entreprise au 1er janvier 2016 ont été fixés147 des planchers de garanties soit identiques à ceux des autres contrats « responsables », soit plus élevés (prise en charge plus importante pour les corrections simples en optique, plancher de prise en charge pour les soins prothétiques dentaires et l’orthopédie dento-faciale).
 
@@ -6764,17 +6728,11 @@ La Haute Autorité de santé (HAS) est trop peu saisie par le ministère des aff
 
 Des enquêtes – anciennes - ont montré des marges de progrès en matière de qualité des soins :
 
-- - près de 40 % des chirurgiens-dentistes ne stérilisaient pas les porte-
+- - près de 40 % des chirurgiens-dentistes ne stérilisaient pas les porte- instruments rotatifs selon une enquête de 2007 de la direction générale de la santé sur les questions d’hygiène ;
 
-instruments rotatifs selon une enquête de 2007 de la direction générale de la santé sur les questions d’hygiène ;
+- - plus d’un acte de soins sur cinq devait être repris selon deux enquêtes de la CNAMTS de 2003 et 2009 ;
 
-- - plus d’un acte de soins sur cinq devait être repris selon deux enquêtes
-
-de la CNAMTS de 2003 et 2009 ;
-
-- - 10 % des couronnes (prévues pour durer 15 à 20 ans) étaient à refaire
-
-dans les cinq ans, selon une analyse menée par le RSI (juin 2010) sur plus de 10 000 couronnes.
+- - 10 % des couronnes (prévues pour durer 15 à 20 ans) étaient à refaire dans les cinq ans, selon une analyse menée par le RSI (juin 2010) sur plus de 10 000 couronnes.
 
 ###### 2 - Des devis prothétiques moins transparents qu’en 2009
 
@@ -7539,17 +7497,11 @@ En outre, la rémunération au titre d’un GHS est parfois conditionnée par un
 
 L’idée selon laquelle réaliser un grand nombre d’examens de biologie serait soit bénéfique pour le patient, soit de nature à sécuriser sa prise en charge, a été démentie à plusieurs reprises dans la littérature scientifique depuis les années 1980. La multiplication des examens de biologie, notamment aux urgences, et les prescriptions inutiles peuvent avoir des conséquences défavorables à plusieurs titres :
 
-- l’augmentation de résultats « faux positifs » : la détermination chez un
+- l’augmentation de résultats « faux positifs » : la détermination chez un sujet sain d’un paramètre biologique peut conduire à un résultat anormal (avec une probabilité pouvant aller jusqu’à 5 % de « faux positifs »). Dès lors, la détermination de paramètres plus nombreux chez ce même sujet sain conduira à une probabilité accrue de « faux positifs » induisant elle-même une investigation clinique plus poussée et de nouvelles prescriptions, alors même que le sujet n’est pas malade ;
 
-sujet sain d’un paramètre biologique peut conduire à un résultat anormal (avec une probabilité pouvant aller jusqu’à 5 % de « faux positifs »). Dès lors, la détermination de paramètres plus nombreux chez ce même sujet sain conduira à une probabilité accrue de « faux positifs » induisant elle-même une investigation clinique plus poussée et de nouvelles prescriptions, alors même que le sujet n’est pas malade ;
+- l’allongement du temps de passage aux urgences. La durée moyenne d’une consultation médicale aux urgences passe de 30 minutes à plus de 2 heures lorsqu’un acte de biologie est pratiqué314 ;
 
-- l’allongement du temps de passage aux urgences. La durée moyenne
-
-d’une consultation médicale aux urgences passe de 30 minutes à plus de 2 heures lorsqu’un acte de biologie est pratiqué314 ;
-
-- le différé de traitement des prélèvements liés à une réelle situation
-
-d’urgence au sein de laboratoires confrontés à un afflux massif d’examens inutiles ;
+- le différé de traitement des prélèvements liés à une réelle situation d’urgence au sein de laboratoires confrontés à un afflux massif d’examens inutiles ;
 
 [^313]: 313 Intervention du 29 janvier 2016 devant la commission : « Effets pervers de la T2A sur les pratiques médicales en neurologie ou comment changer le paradigme soignant », S. Crozier, D. Grabli, S. Demeret, F. Bolgert, A. Léger, C. Papeix, B. Rohaut, F. Salachas, K. Viala (neurologues au sein du groupe hospitalier Pitié-Salpêtrière, Paris). 314 Saunders CE. Time study of patient movement through the emergency department: sources of delay in relation to patient acuity. Ann Emerg Med. 1987. pp 1244-8.
 
@@ -8866,17 +8818,13 @@ LES RÉFORMES DES RETRAITES DES SALARIÉS DU SECTEUR PRIVÉ : UN REDRESSEMENT FI
 
 Dans le régime de base, les réformes se sont déployées en trois temps :
 
-- une vague inaugurale de mesures de grande ampleur portant la
-
-marque d’une réelle capacité d’anticipation. Dès avril 1991, le « Livre blanc sur les retraites » a mis en lumière les grandes difficultés financières à venir du système de retraite du fait des évolutions démographiques399 et de paramètres devenus trop généreux, les régimes construits après la guerre arrivant à maturité400. Dès lors, ont été mises en œuvre en 1993 plusieurs mesures importantes portant sur différents paramètres et concernant aussi bien les pensions déjà attribuées que les pensions futures (confirmation de l’indexation sur les prix, et non plus sur les salaires, des pensions et des salaires pris en compte pour leur calcul, salaires retenus sur la base des 25 et non plus des 10 meilleures années, allongement de la durée d’assurance pour bénéficier du taux plein) ;
+- une vague inaugurale de mesures de grande ampleur portant la marque d’une réelle capacité d’anticipation. Dès avril 1991, le « Livre blanc sur les retraites » a mis en lumière les grandes difficultés financières à venir du système de retraite du fait des évolutions démographiques399 et de paramètres devenus trop généreux, les régimes construits après la guerre arrivant à maturité400. Dès lors, ont été mises en œuvre en 1993 plusieurs mesures importantes portant sur différents paramètres et concernant aussi bien les pensions déjà attribuées que les pensions futures (confirmation de l’indexation sur les prix, et non plus sur les salaires, des pensions et des salaires pris en compte pour leur calcul, salaires retenus sur la base des 25 et non plus des 10 meilleures années, allongement de la durée d’assurance pour bénéficier du taux plein) ;
 
 - un second ajustement de dimension plus limitée, par la loi du
 
 21 août 2003, fondé principalement sur la poursuite de l’augmentation de la durée d’assurance requise pour le taux plein en fonction de l’accroissement de l’espérance de vie moyenne à 60 ans (prolongée progressivement par la loi puis par décrets jusqu’à 41,5 années pour les générations nées à partir de 1957) et sur une hausse de cotisations à compter de 2006. Cette loi innovait en termes de pilotage du régime de base. En effet, les paramètres de la réforme avaient été fixés afin de stabiliser le rapport entre la durée de la carrière et la durée de la retraite, dans la perspective d’une poursuite de l’augmentation de l’espérance de vie, en faisant évoluer la durée d’assurance requise pour le taux plein parallèlement à cette dernière ;
 
-- à ces deux premières périodes de réforme, distantes de dix années, a
-
-succédé une troisième phase (2010-2014), durant laquelle des réformes substantielles se sont enchaînées rapidement, jouant principalement sur la durée d’assurance requise (pour l’obtention du taux plein) et les bornes d’âge (pour l’ouverture des droits et l’obtention d’une pension de retraite à taux plein à défaut de satisfaire la condition de durée d’assurance). En quatre ans, ces règles ont été modifiées à trois reprises : dans un premier temps
+- à ces deux premières périodes de réforme, distantes de dix années, a succédé une troisième phase (2010-2014), durant laquelle des réformes substantielles se sont enchaînées rapidement, jouant principalement sur la durée d’assurance requise (pour l’obtention du taux plein) et les bornes d’âge (pour l’ouverture des droits et l’obtention d’une pension de retraite à taux plein à défaut de satisfaire la condition de durée d’assurance). En quatre ans, ces règles ont été modifiées à trois reprises : dans un premier temps
 
 [^399]: 399 En particulier l’allongement de l’espérance de vie et la fin du « baby-boom ». 400 Un régime par répartition arrive à maturité lorsque les générations partant à la retraite ont accumulé des droits correspondant à toute une carrière effectuée dans ce régime.
 
@@ -8911,13 +8859,9 @@ En dehors de dispositifs visant à décaler l’âge de départ en retraite, int
 
 Les ressources des régimes sont déterminées en appliquant à l’assiette constituée par les rémunérations brutes des salariés :
 
-- des taux de cotisation servant au calcul du nombre de points acquis. Ces
+- des taux de cotisation servant au calcul du nombre de points acquis. Ces taux varient selon la tranche de salaire et le secteur d’activité ;
 
-taux varient selon la tranche de salaire et le secteur d’activité ;
-
-- d’un « taux d’appel », c’est-à-dire d’un coefficient qui majore le montant
-
-de cotisations payées pour l’assuré sans pour autant lui permettre d’acquérir des points supplémentaires à prendre en compte à la liquidation de la pension. Il a été instauré afin d’accroître les recettes des régimes sans peser sur leurs charges futures403.
+- d’un « taux d’appel », c’est-à-dire d’un coefficient qui majore le montant de cotisations payées pour l’assuré sans pour autant lui permettre d’acquérir des points supplémentaires à prendre en compte à la liquidation de la pension. Il a été instauré afin d’accroître les recettes des régimes sans peser sur leurs charges futures403.
 
 Les pensions sont versées en contrepartie des points acquis à raison des cotisations ou attribués au titre de certaines périodes non travaillées. Leur montant est le résultat du produit de la valeur du point en vigueur à la date de la liquidation, soit le montant de pension auquel donne droit chaque point, et du nombre de points acquis au cours de la carrière. Pour chaque année de cette carrière, on calcule le nombre de points acquis en divisant le montant de cotisations versées par le « salaire de référence », qui correspond à la valeur d’achat du point.
 
@@ -8939,13 +8883,9 @@ Les régimes complémentaires ont davantage pu adapter leurs paramètres de mani
 
 Ainsi, une dizaine d’accords se sont succédé depuis le début des années 1990, avec pour fil directeur l’organisation d’une trajectoire de baisse des rendements, accélérée et prolongée à chaque étape jusqu’en 2011 :
 
-- dans un premier temps (1993-2001), le prix d’achat du point a été
+- dans un premier temps (1993-2001), le prix d’achat du point a été sur-indexé par rapport à l’inflation, la valeur de service du point a été gelée puis indexée à un niveau inférieur à l’inflation et le taux d’appel relevé, en provoquant ainsi une baisse de rendement des cotisations. Dans le même temps, ces dernières ont été relevées, ce qui a augmenté les recettes et permis aux assurés d’acquérir davantage de points et de maintenir le niveau de leurs pensions futures par rapport à la situation avant réforme ;
 
-sur-indexé par rapport à l’inflation, la valeur de service du point a été gelée puis indexée à un niveau inférieur à l’inflation et le taux d’appel relevé, en provoquant ainsi une baisse de rendement des cotisations. Dans le même temps, ces dernières ont été relevées, ce qui a augmenté les recettes et permis aux assurés d’acquérir davantage de points et de maintenir le niveau de leurs pensions futures par rapport à la situation avant réforme ;
-
-- dans un second temps (2003-2011), les mesures tendant à faire baisser
-
-le rendement des cotisations ont principalement reposé sur une hausse de la valeur d’achat du point (indexée sur les salaires) plus rapide que
+- dans un second temps (2003-2011), les mesures tendant à faire baisser le rendement des cotisations ont principalement reposé sur une hausse de la valeur d’achat du point (indexée sur les salaires) plus rapide que
 
 [^404]: 404 Cour des comptes, Rapport public thématique, Garantir l’avenir des retraites complémentaires des salariés (AGIRC et ARRCO), décembre 2014, La Documentation française, disponible sur www.ccomptes.fr. 405 Montant des cotisations versées pour acquérir un point de retraite.
 
@@ -8958,9 +8898,7 @@ LES RÉFORMES DES RETRAITES DES SALARIÉS DU SECTEUR PRIVÉ : UN REDRESSEMENT FI
 
 celle de sa valeur de service (indexée sur l’inflation), sans hausse sensible des cotisations.
 
-- Puis, à partir de 2011, tous les accords ont prévu une sous-indexation
-
-des pensions par rapport à l’inflation, le rendement des cotisations étant maintenu constant par l’application d’une sous-indexation analogue de la valeur d’achat du point.
+- Puis, à partir de 2011, tous les accords ont prévu une sous-indexation des pensions par rapport à l’inflation, le rendement des cotisations étant maintenu constant par l’application d’une sous-indexation analogue de la valeur d’achat du point.
 
 Dès lors, si les cotisants ont supporté une part prépondérante des ajustements, les assurés déjà à la retraite ont eux aussi été mis à contribution, davantage que dans le régime de base, d’abord dans les années 1990, puis de nouveau à partir de 2011, puisque les prestations seront indexées un point en deçà de l’inflation de 2014 à 2018406.
 
@@ -9991,13 +9929,9 @@ Il importe ainsi de promouvoir une vision globale des enjeux des retraites des s
 
 Il conviendrait au-delà, comme l’a déjà recommandé la Cour, de construire le cadre formalisé d’une instance de coordination commune. Cette instance permettrait à l’État, aux partenaires sociaux et aux gestionnaires des régimes concernés d’examiner ensemble de manière continue dans le temps les enjeux globaux des retraites des salariés du secteur privé454 au regard notamment des quatre objectifs que la loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraite a assignés aux différents régimes :
 
-- assurer aux retraités le versement de pensions en rapport avec les
+- assurer aux retraités le versement de pensions en rapport avec les revenus qu’ils ont tirés de leur activité ;
 
-revenus qu’ils ont tirés de leur activité ;
-
-- offrir aux assurés un traitement équitable au regard de la durée de la
-
-retraite comme du montant de leur pension, quels que soient leur sexe, leurs activités et parcours professionnels passés, leur espérance de vie en bonne santé, les régimes dont ils relèvent et la génération à laquelle ils appartiennent ;
+- offrir aux assurés un traitement équitable au regard de la durée de la retraite comme du montant de leur pension, quels que soient leur sexe, leurs activités et parcours professionnels passés, leur espérance de vie en bonne santé, les régimes dont ils relèvent et la génération à laquelle ils appartiennent ;
 
 [^453]: 453 À l’exception de l’accord d’octobre 2015, voir supra. 454 Le rapport public thématique précité recommandait ainsi d’« organiser une concertation systématique avec les partenaires sociaux sur l’évolution financière des régimes ».
 
@@ -10008,13 +9942,9 @@ LES RÉFORMES DES RETRAITES DES SALARIÉS DU SECTEUR PRIVÉ : UN REDRESSEMENT FI
 
 413
 
-- permettre une solidarité entre les générations et au sein de chaque
+- permettre une solidarité entre les générations et au sein de chaque génération, notamment par l’égalité entre les hommes et les femmes, par la prise en compte de périodes éventuelles de privation involontaire d’emploi, totale ou partielle et par la garantie d’un niveau de vie satisfaisant pour tous les retraités ;
 
-génération, notamment par l’égalité entre les hommes et les femmes, par la prise en compte de périodes éventuelles de privation involontaire d’emploi, totale ou partielle et par la garantie d’un niveau de vie satisfaisant pour tous les retraités ;
-
-- assurer la pérennité financière par des contributions réparties
-
-équitablement entre les générations et, au sein de chaque génération, entre les différents niveaux de revenus et entre les revenus tirés du travail et du capital.
+- assurer la pérennité financière par des contributions réparties équitablement entre les générations et, au sein de chaque génération, entre les différents niveaux de revenus et entre les revenus tirés du travail et du capital.
 
 Pour les salariés du secteur privé, ces objectifs ne sauraient être abordés régime par régime. Ils exigent nécessairement une vision transversale partagée qui fait aujourd’hui anormalement défaut.
 
@@ -13636,33 +13566,21 @@ Les recommandations expressément écartées par les pouvoirs publics sont peu n
 <!-- entete-page: 588 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2016 – septembre 2016 -->
 
-- transformer la loi de financement de la sécurité sociale en une loi de
-
-financement de la protection sociale obligatoire élargie aux régimes sociaux conventionnels (retraites complémentaires, assurance chômage) et instaurer une loi de résultat présentée selon un calendrier convergent avec celui de la loi de règlement du budget de l’État au motif que ces recommandations s’inscrivent dans une perspective de long terme d’unification des textes financiers ;
+- transformer la loi de financement de la sécurité sociale en une loi de financement de la protection sociale obligatoire élargie aux régimes sociaux conventionnels (retraites complémentaires, assurance chômage) et instaurer une loi de résultat présentée selon un calendrier convergent avec celui de la loi de règlement du budget de l’État au motif que ces recommandations s’inscrivent dans une perspective de long terme d’unification des textes financiers ;
 
 - organiser une discussion conjointe au Parlement des volets
 
 « recettes » des projets annuels de loi de finances et de loi de financement de la sécurité sociale au motif que cette orientation remettrait en cause le mode de pilotage actuel des finances sociales, pourtant perfectible ;
 
-- faire apparaître à l’attention des entreprises et de leurs salariés le
+- faire apparaître à l’attention des entreprises et de leurs salariés le niveau véritable du prélèvement social en intégrant les allègements de cotisations sociales au barème de ces dernières, au motif que cette « barémisation » soulèverait des difficultés techniques importantes, sans procurer de gain particulier ;
 
-niveau véritable du prélèvement social en intégrant les allègements de cotisations sociales au barème de ces dernières, au motif que cette « barémisation » soulèverait des difficultés techniques importantes, sans procurer de gain particulier ;
+- redéfinir la place et le périmètre de l’assurance maternité et intégrer les indemnités journalières maternité à l’ONDAM au motif que les constats de la Cour n’appelleraient pas de mesures de cette nature, sans pour autant que des mesures alternatives aient été définies ;
 
-- redéfinir la place et le périmètre de l’assurance maternité et intégrer
+- mettre en œuvre un pilotage infra-annuel de l’objectif de dépenses de la branche famille, au motif que les dépenses de cette branche sont liées à des droits objectifs définis par la loi ou les règlements et ne peuvent être pilotés en cours d'année, ce qui n’est cependant pas le cas des subventions versées à des structures dans le cadre de l’action sanitaire collective (4,6 Md€ en 2015) ;
 
-les indemnités journalières maternité à l’ONDAM au motif que les constats de la Cour n’appelleraient pas de mesures de cette nature, sans pour autant que des mesures alternatives aient été définies ;
+- piloter effectivement le régime de retraite de base des professions libérales comme un régime par points et mettre à l’étude des mécanismes de solidarité entre les régimes complémentaires propres aux dix sections professionnelles distinctes de la caisse nationale d’assurance vieillesse des professions libérales afin de surmonter les déséquilibres financiers à venir, les pouvoirs publics n’entendant pas remettre en cause leur autonomie ;
 
-- mettre en œuvre un pilotage infra-annuel de l’objectif de dépenses de
-
-la branche famille, au motif que les dépenses de cette branche sont liées à des droits objectifs définis par la loi ou les règlements et ne peuvent être pilotés en cours d'année, ce qui n’est cependant pas le cas des subventions versées à des structures dans le cadre de l’action sanitaire collective (4,6 Md€ en 2015) ;
-
-- piloter effectivement le régime de retraite de base des professions
-
-libérales comme un régime par points et mettre à l’étude des mécanismes de solidarité entre les régimes complémentaires propres aux dix sections professionnelles distinctes de la caisse nationale d’assurance vieillesse des professions libérales afin de surmonter les déséquilibres financiers à venir, les pouvoirs publics n’entendant pas remettre en cause leur autonomie ;
-
-- assurer l’effectivité des tarifs opposables aux professionnels de santé
-
-pour les titulaires de la couverture maladie universelle complémentaire (CMU-C) et de l’aide au paiement d’une assurance complémentaire santé (ACS), en prenant les textes réglementaires nécessaires à l’application des dispositions de la loi « Hôpital, patients, santé, territoires » du 21 juillet 2009 qui permettent aux directeurs des caisses d’assurance maladie de sanctionner les refus de
+- assurer l’effectivité des tarifs opposables aux professionnels de santé pour les titulaires de la couverture maladie universelle complémentaire (CMU-C) et de l’aide au paiement d’une assurance complémentaire santé (ACS), en prenant les textes réglementaires nécessaires à l’application des dispositions de la loi « Hôpital, patients, santé, territoires » du 21 juillet 2009 qui permettent aux directeurs des caisses d’assurance maladie de sanctionner les refus de
 
 <!-- p. 601 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2016 – septembre 2016 -->
@@ -14279,13 +14197,9 @@ Ainsi, l’extension de l’accès à la couverture complémentaire résulte d�
 
 Par ailleurs, afin d’améliorer la contribution des OC à la réduction du reste à charge, ces dispositifs s’inscrivent dans le cadre des contrats responsables qui permet, par l’instauration de prises en charge planchers et plafonds, de garantir un niveau minimal de prise en charge par la complémentaire santé ainsi que de réguler les dépenses de santé. Cette réforme permet de répondre à deux critiques adressées par la Cour des comptes :
 
-- le niveau de certains restes à charge : en effet, en intégrant dans le
+- le niveau de certains restes à charge : en effet, en intégrant dans le plancher de prise en charge une obligation de couverture du forfait journalier hospitalier sans limitation de durée, la réforme des contrats responsables contribue à réduire une des sources majeures de restes à charge très élevés ;
 
-plancher de prise en charge une obligation de couverture du forfait journalier hospitalier sans limitation de durée, la réforme des contrats responsables contribue à réduire une des sources majeures de restes à charge très élevés ;
-
-- l’encouragement à la progression de certains tarifs : les plafonds de
-
-prise en charge permettent de limiter la hausse des garanties souscrites et leur effet inflationniste.
+- l’encouragement à la progression de certains tarifs : les plafonds de prise en charge permettent de limiter la hausse des garanties souscrites et leur effet inflationniste.
 
 Enfin, la dernière loi de financement de la sécurité sociale a établi un label identifiant, pour les personnes d’au moins 65 ans, des contrats ayant des tarifs plafonnés pour des niveaux de garantie définis en fonction des besoins de cette population exposée à un renchérissement de
 
@@ -14621,17 +14535,11 @@ Leur remise en cause aurait des conséquences néfastes en termes de baisse des 
 
 La FFA tient à souligner que les assureurs avaient déjà mis en place, bien avant la récente réforme des contrats responsables, des mécanismes destinés à limiter les comportements d’optimisation de la part des professionnels de santé (alignement du tarif sur la garantie principalement). En attestent :
 
-- l’évolution de l’expression des garanties (différenciation des forfaits
+- l’évolution de l’expression des garanties (différenciation des forfaits selon la nature des verres en optique, selon les besoins en dentaire...) ;
 
-selon la nature des verres en optique, selon les besoins en dentaire...) ;
+- le développement des réseaux de soins (dont le contrat stipule des engagements en termes de conseil, d’information et de tarif) ;
 
-- le développement des réseaux de soins (dont le contrat stipule des
-
-engagements en termes de conseil, d’information et de tarif) ;
-
-- la multiplication des contrôles et des actions de lutte contre la
-
-fraude.
+- la multiplication des contrôles et des actions de lutte contre la fraude.
 
 Quant à l’influence des garanties complémentaires sur les dépassements d’honoraires des médecins, les études économiques montrent que les caractéristiques de l’offre de soins (densité, proportion de médecins installés en secteur 2, montant moyen des dépassements pratiqués, spécialités concernées...) sont toutes aussi déterminantes que celles relatives à la patientèle (âge, sexe, ALD, niveau de vie...). L’étude de B. Dormont et M. Péron (2015) conclut en outre que si une meilleure couverture augmente en proportion les consultations réalisées en secteur 2, elle n’a pas d’impact sur le montant du dépassement facturé par le médecin.
 
@@ -14654,17 +14562,11 @@ La FFA réitère son opposition à la remise en cause du critère d’âge dans 
 
 Elle souligne enfin, à nouveau, les limites de la comparaison avec les systèmes allemand et néerlandais en matière de péréquation des risques :
 
-- Il est fait référence, non pas à l'assurance complémentaire santé,
+- Il est fait référence, non pas à l'assurance complémentaire santé, mais au fonctionnement du régime de base (mise en concurrence des caisses d’assurance maladie en Allemagne et délégation de gestion du régime obligatoire à des opérateurs privés aux Pays-Bas). Dans ces deux pays, un étage d’assurance complète le régime obligatoire ; son fonctionnement est proche de celui de l’assurance complémentaire santé en France.
 
-mais au fonctionnement du régime de base (mise en concurrence des caisses d’assurance maladie en Allemagne et délégation de gestion du régime obligatoire à des opérateurs privés aux Pays-Bas). Dans ces deux pays, un étage d’assurance complète le régime obligatoire ; son fonctionnement est proche de celui de l’assurance complémentaire santé en France.
+- Puisqu’il s’agit du socle de base, les dispositifs mis en place reposent sur le caractère obligatoire de la souscription (à une exception près pour l’Allemagne) et un panier de soins définis par les autorités publiques. On est loin du principe du libre choix qui préside en matière d’assurance complémentaire (principe fondateur aussi des étages d’assurance complémentaire dans ces deux pays).
 
-- Puisqu’il s’agit du socle de base, les dispositifs mis en place
-
-reposent sur le caractère obligatoire de la souscription (à une exception près pour l’Allemagne) et un panier de soins définis par les autorités publiques. On est loin du principe du libre choix qui préside en matière d’assurance complémentaire (principe fondateur aussi des étages d’assurance complémentaire dans ces deux pays).
-
-- Ainsi, sauf à vouloir mettre en place un deuxième étage de sécurité
-
-sociale, sur le modèle du fonctionnement de la retraite en France, les comparaisons faites ont peu de sens. La FFA rappelle qu’elle ne partage pas cette perspective qui constitue une remise en cause complète de l’assurance complémentaire en France et emportait des risques financiers conséquents sur l’équilibre de notre système (déjà fortement déficitaire).
+- Ainsi, sauf à vouloir mettre en place un deuxième étage de sécurité sociale, sur le modèle du fonctionnement de la retraite en France, les comparaisons faites ont peu de sens. La FFA rappelle qu’elle ne partage pas cette perspective qui constitue une remise en cause complète de l’assurance complémentaire en France et emportait des risques financiers conséquents sur l’équilibre de notre système (déjà fortement déficitaire).
 
 S’agissant enfin de la couverture complémentaire santé des séniors, la FFA tient à insister sur le fait que la solidarité intergénérationnelle ne peut être abordée que par le seul prisme du coût
 
@@ -14811,13 +14713,9 @@ Le rapport ouvre plusieurs pistes de réflexion :
 
 Il nous semble que ce second scénario aurait deux inconvénients majeurs :
 
-- n’affectant pas les comptes publics, il contribuerait à masquer les
+- n’affectant pas les comptes publics, il contribuerait à masquer les problèmes de fond de notre système AMO/AMC.
 
-problèmes de fond de notre système AMO/AMC.
-
-- il engendrerait une plus grande uniformisation alors que la diversité
-
-des besoins augmente.
+- il engendrerait une plus grande uniformisation alors que la diversité des besoins augmente.
 
 3/ Un scénario de « panier AMO resserré » sur les soins essentiels (exclusion de l’optique pour les plus de 18 ans, du dentaire, des médicaments au service médical rendu faible). Les postes de soins exclus
 
@@ -14856,17 +14754,11 @@ La FFA partage l’ensemble du constat et des critiques formulées par la Cour s
 
 - définition d’un plan national bucco-dentaire et de priorités ;
 
-- promotion de la qualité et de la sécurité des soins, notamment par le
+- promotion de la qualité et de la sécurité des soins, notamment par le biais d’une plus forte mobilisation de la HAS et une évolution des modes d’exercice des chirurgiens-dentistes ;
 
-biais d’une plus forte mobilisation de la HAS et une évolution des modes d’exercice des chirurgiens-dentistes ;
+- amélioration de la transparence du secteur (par une meilleure information des patients, notamment sur le prix d’achat des prothèses, et un enrichissement des informations communiquées aux financeurs, organismes de base et complémentaire) ;
 
-- amélioration de la transparence du secteur (par une meilleure
-
-information des patients, notamment sur le prix d’achat des prothèses, et un enrichissement des informations communiquées aux financeurs, organismes de base et complémentaire) ;
-
-- amélioration de la régulation des soins prothétiques (promotion des
-
-réseaux de soins, accentuation des contrôles et lutte contre la fraude, qui nécessiterait au passage une meilleure coordination entre assurances maladie obligatoire et complémentaire) ;
+- amélioration de la régulation des soins prothétiques (promotion des réseaux de soins, accentuation des contrôles et lutte contre la fraude, qui nécessiterait au passage une meilleure coordination entre assurances maladie obligatoire et complémentaire) ;
 
 <!-- p. 667 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2016 – septembre 2016 -->
@@ -14875,9 +14767,7 @@ RÉPONSE DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 655
 
-- redéfinition des responsabilités (entre assurance maladie obligatoire
-
-et complémentaire et vis- à-vis des assurés, dans le cadre de la mise en place d’un parcours de prévention et de soins).
+- redéfinition des responsabilités (entre assurance maladie obligatoire et complémentaire et vis- à-vis des assurés, dans le cadre de la mise en place d’un parcours de prévention et de soins).
 
 La FFA diverge toutefois sur deux points :
 
@@ -15162,17 +15052,13 @@ Concernant la convergence des SI au sein des GHT, les 7 établissements sanitair
 
 Qualité…)
 
-- 2014 : déploiement du Dossier Patient Informatisé (DPI) DXCARE
-
-éditeur MEDASYS commun aux 7 établissements publics.
+- 2014 : déploiement du Dossier Patient Informatisé (DPI) DXCARE éditeur MEDASYS commun aux 7 établissements publics.
 
 Grâce au GCS-SYRSCO la convergence des SI au sein du GHT Corse du SUD était déjà réalisée avant la signature de la convention constitutive.
 
 L’objectif est de poursuivre la mutualisation des SI hospitaliers :
 
-- Généralisation aux 6 autres établissements de la GAM PASTEL en
-
-production actuellement au CHA, les blocs opératoires, plateaux d’imagerie (RIS), circuit du médicament, laboratoires, PMSI.
+- Généralisation aux 6 autres établissements de la GAM PASTEL en production actuellement au CHA, les blocs opératoires, plateaux d’imagerie (RIS), circuit du médicament, laboratoires, PMSI.
 
 2) Subordonner le soutien financier aux investissements à la réalisation de gains d’efficience est évidemment une piste à poursuivre.
 
@@ -15317,23 +15203,15 @@ RÉPONSE DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 double niveau visant à cadrer leurs travaux, objectiver leur décisions et s'astreindre à surveiller certains indicateurs :
 
-- pilotage stratégique dans le cadre d'accords de pilotage
+- pilotage stratégique dans le cadre d'accords de pilotage pluriannuels (tous les 4 ans) fixant des objectifs en termes de trajectoire d'équilibre ;
 
-pluriannuels (tous les 4 ans) fixant des objectifs en termes de trajectoire d'équilibre ;
-
-- pilotage tactique au travers des ajustements de paramètres annuels
-
-décidés en tant que de besoin par le conseil d'administration du futur régime unifié.
+- pilotage tactique au travers des ajustements de paramètres annuels décidés en tant que de besoin par le conseil d'administration du futur régime unifié.
 
 L'accord du 30 octobre 2015 a fixé des critères de soutenabilité appréciés sur une durée de quinze ans :
 
-- un niveau de réserves minimal fixé à six mois de prestations propre à
+- un niveau de réserves minimal fixé à six mois de prestations propre à amortir les aléas conjoncturels.
 
-amortir les aléas conjoncturels.
-
-- et l'examen de l'évolution du rapport de charges du futur régime
-
-unifié.
+- et l'examen de l'évolution du rapport de charges du futur régime unifié.
 
 Un mécanisme de « devoir d'alerte et de saisine d'office » prévu par l'accord pour le conseil d'administration du régime unifié, est susceptible de déclencher, en cas d'alerte ou de changement significatif de conjoncture économique, une négociation au niveau national et interprofessionnel.
 
@@ -15409,13 +15287,9 @@ La Cnav convient que la certification des comptes a renforcé les politiques de 
 
 La Cour indique également (II-A-1) que :
 
-- « pendant très longtemps, les caisses de sécurité sociale ont eu pour
+- « pendant très longtemps, les caisses de sécurité sociale ont eu pour principal enjeu la rapidité des délais de paiement des prestations ».
 
-principal enjeu la rapidité des délais de paiement des prestations ».
-
-- « au-delà de ses apports dans la sphère de l’information financière
-
-et de la qualité comptable, la certification a suscité un processus de transformation en profondeur des organisations et des modes de fonctionnement »
+- « au-delà de ses apports dans la sphère de l’information financière et de la qualité comptable, la certification a suscité un processus de transformation en profondeur des organisations et des modes de fonctionnement »
 
 La Cnav tient à souligner que sa mission de service public ne s’est jamais limitée à la seule tenue d’un délai de traitement ; la relation de service aux assurés, l’optimisation de gestion, la maîtrise des risques ont, dès les origines, fait partie de ses priorités.
 
@@ -15544,7 +15418,7 @@ La Compagnie nationale souhaite préciser que les modalités de mise en œuvre e
 
 En conséquence, même s’il convient de régulariser cette situation, elle ne comporte pas de conséquence en termes de régularité et transparence des comptes.
 
-###### • Un palier important atteint dans l’amélioration du contrôle interne (I - B - 2)
+- Un palier important atteint dans l’amélioration du contrôle interne (I - B - 2)
 
 La Cour indique que « Si des actions ont été engagées pour améliorer la fiabilité des données transmises par les assurés sociaux, les employeurs, les professionnels et établissements de santé ou les organismes de protection sociale, des risques encore significatifs affectent les comptes ».
 
@@ -15561,7 +15435,7 @@ RÉPONSE DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 685
 
-###### • La mention dans les états financiers des engagements pluriannuels relatifs aux prestations (III - A - 2).
+- La mention dans les états financiers des engagements pluriannuels relatifs aux prestations (III - A - 2).
 
 La Cour indique dans le rapport que « S'agissant de régimes de retraite par répartition et en l'absence de mécanismes d’équilibrage automatique de leurs résultats, les pensions qui ont été attribuées ou qui seront liquidées au titre des droits déjà acquis par les cotisants et dont le versement se poursuivra sur plusieurs exercices, constituent des charges futures de nature à affecter le montant ou la consistance du patrimoine de ces régimes. Au sens du plan comptable général, elles représentent des engagements hors bilan qu'il y a lieu de mentionner dans l'annexe aux comptes. »
 
@@ -15628,13 +15502,9 @@ L’Acoss souhaite faire part à la Cour de plusieurs observations.
 
 De manière générale, il lui semble tout d’abord important d’insister sur le cadre d’action dans lequel s’inscrit la politique RH de la branche Recouvrement et des autres OSS. Ces derniers gèrent leur personnel dans un cadre de droit privé et non de droit public. Cet ancrage représente une clé de lecture essentielle à la bonne compréhension du sujet :
 
-- d'une part, en tant qu’il éclaire l’organisation du Régime général en
+- d'une part, en tant qu’il éclaire l’organisation du Régime général en matière de gestion des ressources humaines et de négociation collective. Cette organisation (exercice du pouvoir d’employeur par les OSS avec structuration nationale du dialogue social, sous l’égide de l’Ucanss), n’est à cet égard pas originale ;
 
-matière de gestion des ressources humaines et de négociation collective. Cette organisation (exercice du pouvoir d’employeur par les OSS avec structuration nationale du dialogue social, sous l’égide de l’Ucanss), n’est à cet égard pas originale ;
-
-- d’autre part, parce qu’il rend délicate la comparaison entre sécurité
-
-sociale et fonction publique d’État, à laquelle s’essaie la Cour en plusieurs points du rapport. Cette comparaison est du point de vue de l’Acoss nécessairement réductrice et de nature à nuire à la compréhension de l’action des organismes de sécurité sociale, comme des enjeux spécifiques auxquels ils sont confrontés.
+- d’autre part, parce qu’il rend délicate la comparaison entre sécurité sociale et fonction publique d’État, à laquelle s’essaie la Cour en plusieurs points du rapport. Cette comparaison est du point de vue de l’Acoss nécessairement réductrice et de nature à nuire à la compréhension de l’action des organismes de sécurité sociale, comme des enjeux spécifiques auxquels ils sont confrontés.
 
 Au-delà de cette remarque générale, l’Acoss souhaite faire part à la Cour de plusieurs observations plus spécifiques.
 
@@ -15804,9 +15674,7 @@ L’Ucanss partage l’opinion de la Cour sur la nécessité de développer à b
 
 L’Ucanss appelle l’attention de la Cour sur le fait que les comparaisons des taux d’absentéisme entre le régime général et la fonction publique est statistiquement discutable pour deux raisons :
 
-- La structure des effectifs est très différente entre les deux
-
-populations : le régime général est à la fois plus âgé (42,7 % de ses salariés ont plus de 50 ans et 27 % plus de 55 ans, contre
+- La structure des effectifs est très différente entre les deux populations : le régime général est à la fois plus âgé (42,7 % de ses salariés ont plus de 50 ans et 27 % plus de 55 ans, contre
 
 <!-- p. 709 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2016 – septembre 2016 -->
@@ -15817,9 +15685,7 @@ RÉPONSE DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 respectivement 28 % et 15 % dans la fonction publique d’État – chiffres INSEE au 31.12.2011) et nettement plus féminisé (78 % de femmes dans le régime général contre 54 % dans la fonction publique d’État), ce qui induit un taux d’absence pour maladie et maternité mécaniquement supérieur. La comparaison devrait a minima corriger cet effet de structure.
 
-- Le taux retenu par la DGAFP dans le rapport 2015 sur l’état de la
-
-fonction publique correspond au pourcentage de fonctionnaires absents pour congé maladie lors de la journée du 25 mars 2010. La comparaison avec le taux annuel 2014 calculé pour le Régime général sur la base du temps d’absence effectif au cours de l’année de chacun des salariés du Régime général apparait hasardeuse, notamment du fait de la volatilité du taux calculé sur la fonction publique (4 % en 2005 contre 3,5 % en 2010) et de sa contingence à la date d’observation choisie, mais aussi de l’absence de mise à jour depuis 2010. De même le rapprochement des taux d’absentéisme retracés par l’étude DARES et évoqués par la Cour, avec ceux calculés sur le Régime général interroge. En effet, pour le calcul des taux d’absentéisme, la DARES s’est appuyée sur une enquête mesurant la proportion de salariés absents au moins un jour au cours d’une semaine type, sans prendre en compte la durée de l’absence.
+- Le taux retenu par la DGAFP dans le rapport 2015 sur l’état de la fonction publique correspond au pourcentage de fonctionnaires absents pour congé maladie lors de la journée du 25 mars 2010. La comparaison avec le taux annuel 2014 calculé pour le Régime général sur la base du temps d’absence effectif au cours de l’année de chacun des salariés du Régime général apparait hasardeuse, notamment du fait de la volatilité du taux calculé sur la fonction publique (4 % en 2005 contre 3,5 % en 2010) et de sa contingence à la date d’observation choisie, mais aussi de l’absence de mise à jour depuis 2010. De même le rapprochement des taux d’absentéisme retracés par l’étude DARES et évoqués par la Cour, avec ceux calculés sur le Régime général interroge. En effet, pour le calcul des taux d’absentéisme, la DARES s’est appuyée sur une enquête mesurant la proportion de salariés absents au moins un jour au cours d’une semaine type, sans prendre en compte la durée de l’absence.
 
 ###### 2.3 – Sur la mobilité
 
@@ -15854,13 +15720,9 @@ La Cour indique que l’Ucanss n’a pas « œuvré à une définition rigoureus
 
 L’Ucanss n’a pas été en mesure de reproduire les calculs opérés par la Cour pour déterminer le volume d’effectifs dont elle considère qu’ils pourraient être économisés, ces calculs n’étant pas explicités dans le rapport. En tout état de cause, l’Ucanss est très réservée sur la robustesse cette évaluation :
 
-- Ainsi qu’il a été précisé précédemment, les congés à base
+- Ainsi qu’il a été précisé précédemment, les congés à base uniquement conventionnelle s’élevant en effet par agent à 2,5 jours par an environ (ancienneté et récupération des samedis fériés), soit à un niveau très significativement inférieur à celui pris en compte par la Cour, le gain potentiel tiré de leur suppression serait incomparablement plus faible que ce qu’annonce le rapport. Les autres congés supplémentaires résultant de la réglementation du travail et présentant un caractère d’ordre public, l’Ucanss souhaiterait que la Cour explicite selon quelles modalités elle envisage que l’employeur Sécurité sociale puisse y déroger,
 
-uniquement conventionnelle s’élevant en effet par agent à 2,5 jours par an environ (ancienneté et récupération des samedis fériés), soit à un niveau très significativement inférieur à celui pris en compte par la Cour, le gain potentiel tiré de leur suppression serait incomparablement plus faible que ce qu’annonce le rapport. Les autres congés supplémentaires résultant de la réglementation du travail et présentant un caractère d’ordre public, l’Ucanss souhaiterait que la Cour explicite selon quelles modalités elle envisage que l’employeur Sécurité sociale puisse y déroger,
-
-- L’alignement à la baisse du taux d’absentéisme maladie ne se fera
-
-que progressivement au fur et à mesure du rééquilibrage de la pyramide des âges du régime général, et restera par ailleurs marqué par un niveau d’absentéisme maternité supérieur compte-tenu de son très important taux de féminisation (les femmes représentent plus de 80 % des effectifs de moins de 40 ans). Par ailleurs, les cartes (I-B-2-carte n° 4 et II-A-1-carte n° 5) mettent en évidence une corrélation entre le taux d’agents de plus de 57 ans et le taux d’absentéisme, donnée qui n’est cependant pas prise en considération par la Cour.
+- L’alignement à la baisse du taux d’absentéisme maladie ne se fera que progressivement au fur et à mesure du rééquilibrage de la pyramide des âges du régime général, et restera par ailleurs marqué par un niveau d’absentéisme maternité supérieur compte-tenu de son très important taux de féminisation (les femmes représentent plus de 80 % des effectifs de moins de 40 ans). Par ailleurs, les cartes (I-B-2-carte n° 4 et II-A-1-carte n° 5) mettent en évidence une corrélation entre le taux d’agents de plus de 57 ans et le taux d’absentéisme, donnée qui n’est cependant pas prise en considération par la Cour.
 
 <!-- p. 712 -->
 <!-- entete-page: 700 COUR DES COMPTES -->
@@ -15928,9 +15790,7 @@ La Cnaf a considérablement progressé dans le sens indiqué par la Cour, la tra
 
 Dijon et Nice) ;
 
-- le support informatique national rationalisé sur 3 sites (Caen, Dijon
-
-et Nice) ;
+- le support informatique national rationalisé sur 3 sites (Caen, Dijon et Nice) ;
 
 - les autres grandes directions opérationnelles (études et développement, qualification et tests) respectant également le principe des 3 / 4 sites par grande fonction.
 

@@ -459,24 +459,24 @@ En 2014, les chantiers prioritaires ont été les suivants :
 
 Au-delà de l’accessibilité physique au patrimoine qu’illustre un taux d’ouverture des salles des musées nationaux de près de 94 %, la politique d’élargissement de l’accès au patrimoine s’est traduite en 2014 par :
 
-— une fréquentation totale des institutions patrimoniales et architecturales atteignant 43,2 millions de visites, stable par rapport à 2013. Les monuments nationaux (+2,7 %) enregistrent ainsi un niveau de fréquentation supérieur aux deux dernières années et les musées (-1 %) maintiennent un niveau de fréquentation très élevé ;
+- une fréquentation totale des institutions patrimoniales et architecturales atteignant 43,2 millions de visites, stable par rapport à 2013. Les monuments nationaux (+2,7 %) enregistrent ainsi un niveau de fréquentation supérieur aux deux dernières années et les musées (-1 %) maintiennent un niveau de fréquentation très élevé ;
 
-— une fréquentation élevée de la part des publics de moins de 26 ans, qui recouvre d’une part la fréquentation des moins de 18 ans qui progresse depuis 2012 (sa proportion étant de près de 15,4 %, contre 15,14 % en 2012 et 14,20 % en 2013) et d’autre part celle des 18-25 ans, stimulée par la gratuité des collections permanentes des musées et monuments nationaux, qui continue à progresser pour représenter 11 % de la fréquentation (contre 10,7 % en 2012 et 10,9 % en 2013) ;
+- une fréquentation élevée de la part des publics de moins de 26 ans, qui recouvre d’une part la fréquentation des moins de 18 ans qui progresse depuis 2012 (sa proportion étant de près de 15,4 %, contre 15,14 % en 2012 et 14,20 % en 2013) et d’autre part celle des 18-25 ans, stimulée par la gratuité des collections permanentes des musées et monuments nationaux, qui continue à progresser pour représenter 11 % de la fréquentation (contre 10,7 % en 2012 et 10,9 % en 2013) ;
 
-#### — de nouvelles initiatives pour rapprocher les œuvres des citoyens, notamment à travers le projet l’Entreprise à l’œuvre avec des expositions réalisées à partir des collections publiques dans les locaux de cinq entreprises sur l’ensemble du territoire ;
+- de nouvelles initiatives pour rapprocher les œuvres des citoyens, notamment à travers le projet l’Entreprise à l’œuvre avec des expositions réalisées à partir des collections publiques dans les locaux de cinq entreprises sur l’ensemble du territoire ;
 
-— la poursuite de la politique de mise en accessibilité au sein des établissements relevant du programme « Patrimoines », qui s’appuie également sur des actions de sensibilisation des maîtres d’ouvrage avec, par exemple, le prix « patrimoine pour tous » qui a couronné en 2014 le château de Saint-Mesmin à Saint-André-sur-Sèvre, le musée du château de Mayenne, le muséum d’histoire naturelle de Toulouse ainsi que le musée d’histoire de Nantes, château des Ducs de Bretagne.
+- la poursuite de la politique de mise en accessibilité au sein des établissements relevant du programme « Patrimoines », qui s’appuie également sur des actions de sensibilisation des maîtres d’ouvrage avec, par exemple, le prix « patrimoine pour tous » qui a couronné en 2014 le château de Saint-Mesmin à Saint-André-sur-Sèvre, le musée du château de Mayenne, le muséum d’histoire naturelle de Toulouse ainsi que le musée d’histoire de Nantes, château des Ducs de Bretagne.
 
 #### 2) L’égalité des territoires et leur mise en valeur patrimoniale
 
 En 2014, le programme « Patrimoines » s’est attaché à financer des projets irriguant l’ensemble du territoire afin de favoriser l’accès de chacun à la culture :
 
-— dans le domaine des monuments historiques, dont le budget est délégué au niveau déconcentré pour les deux tiers, l’année 2014 a vu se poursuivre des projets d’ampleur comme la restauration des remparts Vauban de Neuf-Brisach en Alsace, les fortifications et la citadelle de Besançon en Franche-Comté, mais aussi l’abbaye de Corbigny en Bourgogne ou celle de Saint-Michel de Cuxa en Languedoc-Roussillon. L’année 2014 a été celle de l’inauguration, en septembre, de la restauration du grand orgue de la cathédrale Notre-Dame de Paris. De même, le programme « Patrimoines » s’attache à accompagner durablement les collectivités autour de leurs projets, comme la commune d’Avignon (restaurations pluriannuelles du Palais des Papes, du couvent des Carmes, des collégiales Saint-Agricol et Saint-Didier ainsi que des remparts). Il permet également de nombreuses interventions sur les objets mobiliers classés ou inscrits en particulier dans les territoires ruraux mais aussi sur le patrimoine technique (comme la péniche Catherine conçue par l’architecte Le Corbusier). Son action se porte sur l’ensemble des patrimoines de France y compris ceux relevant d’autres départements ministériels, au travers de projets spécifiques comme pour le phare de Cordouan (partenariat avec le ministère de l’écologie, du développement durable et de l’énergie) ou de partenariats pérennes (protocole Culture-Défense) ;
+- dans le domaine des monuments historiques, dont le budget est délégué au niveau déconcentré pour les deux tiers, l’année 2014 a vu se poursuivre des projets d’ampleur comme la restauration des remparts Vauban de Neuf-Brisach en Alsace, les fortifications et la citadelle de Besançon en Franche-Comté, mais aussi l’abbaye de Corbigny en Bourgogne ou celle de Saint-Michel de Cuxa en Languedoc-Roussillon. L’année 2014 a été celle de l’inauguration, en septembre, de la restauration du grand orgue de la cathédrale Notre-Dame de Paris. De même, le programme « Patrimoines » s’attache à accompagner durablement les collectivités autour de leurs projets, comme la commune d’Avignon (restaurations pluriannuelles du Palais des Papes, du couvent des Carmes, des collégiales Saint-Agricol et Saint-Didier ainsi que des remparts). Il permet également de nombreuses interventions sur les objets mobiliers classés ou inscrits en particulier dans les territoires ruraux mais aussi sur le patrimoine technique (comme la péniche Catherine conçue par l’architecte Le Corbusier). Son action se porte sur l’ensemble des patrimoines de France y compris ceux relevant d’autres départements ministériels, au travers de projets spécifiques comme pour le phare de Cordouan (partenariat avec le ministère de l’écologie, du développement durable et de l’énergie) ou de partenariats pérennes (protocole Culture-Défense) ;
 
 <!-- p. 21 -->
 <!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 175 Patrimoines 21 -->
 
-— dans le domaine des musées, la politique territoriale du ministère s’est traduite en 2014 par la poursuite du soutien à l’investissement des musées territoriaux. Outre les musées rénovés et inaugurés en 2011 puis 2013, une dizaine de projets supplémentaires environ ont trouvé leur aboutissement, soit un total cumulé d’une quarantaine de musées finalisés et inaugurés depuis 2010. Parmi ceux-ci, on peut notamment mentionner le musée Soulages de Rodez, le musée de la Guerre de 1870 et de l’Annexion de Gravelotte, le musée de la Faïence de Moustiers, la Cité de la préhistoire d’Aven d’Orgnac ou le musée-forum de l’Aurignacien d’Aurignac.
+- dans le domaine des musées, la politique territoriale du ministère s’est traduite en 2014 par la poursuite du soutien à l’investissement des musées territoriaux. Outre les musées rénovés et inaugurés en 2011 puis 2013, une dizaine de projets supplémentaires environ ont trouvé leur aboutissement, soit un total cumulé d’une quarantaine de musées finalisés et inaugurés depuis 2010. Parmi ceux-ci, on peut notamment mentionner le musée Soulages de Rodez, le musée de la Guerre de 1870 et de l’Annexion de Gravelotte, le musée de la Faïence de Moustiers, la Cité de la préhistoire d’Aven d’Orgnac ou le musée-forum de l’Aurignacien d’Aurignac.
 
 Grâce à l’engagement des directions régionales des affaires culturelles (DRAC) aux côtés des musées territoriaux, le ministère s’est également employé à soutenir la poursuite ou l’accélération de leurs travaux de récolement décennal ainsi que leurs acquisitions majeures.
 
@@ -484,19 +484,19 @@ Le musée des civilisations de l’Europe et de la Méditerranée (MuCEM), musé
 
 Enfin, l’année aura été marquée par la réouverture du musée national Picasso à Paris, le 25 octobre 2014, après cinq ans de fermeture pour des travaux de rénovation et d’agrandissement ;
 
-— en matière d’archéologie, une réflexion de fond est en cours sur le cadre général du service public de l’archéologie préventive, tant en ce qui concerne sa gouvernance que son financement ; elle trouve son prolongement dans la mission qui a été confiée début 2015 à la députée Martine Faure qui formulera des propositions d’évolution pour le secteur. L’archéologie préventive, parallèlement, a permis en 2014 deux découvertes majeures. Tout d’abord à Pont-Sainte-Maxence (Oise) une opération d’archéologie préventive a mis au jour la façade sculptée d’un temple romain effondré sur place. Plus récemment, à Lavau (Aube), a été découvert par un ensemble funéraire ayant fonctionné du 13ᵉ siècle avant JC au 3ᵉ siècle de notre ère dans lequel se trouve une riche tombe ayant révélé des mobiliers exceptionnels. L’année a enfin été marquée par l’inscription de la grotte ornée Chauvet-Pont d’Arc sur la liste des biens culturels du patrimoine mondial ;
+- en matière d’archéologie, une réflexion de fond est en cours sur le cadre général du service public de l’archéologie préventive, tant en ce qui concerne sa gouvernance que son financement ; elle trouve son prolongement dans la mission qui a été confiée début 2015 à la députée Martine Faure qui formulera des propositions d’évolution pour le secteur. L’archéologie préventive, parallèlement, a permis en 2014 deux découvertes majeures. Tout d’abord à Pont-Sainte-Maxence (Oise) une opération d’archéologie préventive a mis au jour la façade sculptée d’un temple romain effondré sur place. Plus récemment, à Lavau (Aube), a été découvert par un ensemble funéraire ayant fonctionné du 13ᵉ siècle avant JC au 3ᵉ siècle de notre ère dans lequel se trouve une riche tombe ayant révélé des mobiliers exceptionnels. L’année a enfin été marquée par l’inscription de la grotte ornée Chauvet-Pont d’Arc sur la liste des biens culturels du patrimoine mondial ;
 
-— le label « Maisons des Illustres », compte désormais 202 maisons labellisées sur l’ensemble du territoire métropolitain et ultramarin à l’issue de la campagne 2014, soit 7 nouveaux lieux.
+- le label « Maisons des Illustres », compte désormais 202 maisons labellisées sur l’ensemble du territoire métropolitain et ultramarin à l’issue de la campagne 2014, soit 7 nouveaux lieux.
 
 #### 3) Une lisibilité accrue des procédures au bénéfice d’une meilleure protection
 
 Témoignant de la modernisation du rôle de l’État, cet axe prioritaire s’est traduit par de nouvelles avancées en 2014 dans l’ensemble des domaines du programme :
 
-— d’une manière générale, la rédaction du projet de loi relatif à la liberté de création, à l’architecture et au patrimoine (LCAP) s’est poursuivie tout au long de l’année 2014 dans un contexte de concertation ouverte avec l’ensemble des parties prenantes, ce qui devrait déboucher sur son dépôt au Parlement au second semestre 2015 ;
+- d’une manière générale, la rédaction du projet de loi relatif à la liberté de création, à l’architecture et au patrimoine (LCAP) s’est poursuivie tout au long de l’année 2014 dans un contexte de concertation ouverte avec l’ensemble des parties prenantes, ce qui devrait déboucher sur son dépôt au Parlement au second semestre 2015 ;
 
-— dans le secteur des monuments historiques, les conclusions de l’observatoire de la réforme des monuments historiques et la mission d’appui de l’Inspection générale des finances et de l’Inspection générale des affaires culturelles ont permis de dégager des pistes concrètes d’amélioration, tant pour l’exercice de la maîtrise d’ouvrage (contrat de maîtrise d’œuvre, lettres types normalisées…) que pour le pilotage des crédits déconcentrés de l’État. Dans ce cadre, des groupes de travail réunissant administration centrale et services déconcentrés ont permis d’élaborer en 2014 un document stratégique d’intervention de l’État en région et un document général de présentation des objectifs de la politique monuments historiques. Le document stratégique vise à formaliser les orientations et les priorités de l’intervention de l’État en matière de monuments historiques dans chaque région en fixant des axes stratégiques de programmation. Il permet une plus grande lisibilité de cette politique vis-à-vis de tous les partenaires de l’État : collectivités mais aussi personnes privées ;
+- dans le secteur des monuments historiques, les conclusions de l’observatoire de la réforme des monuments historiques et la mission d’appui de l’Inspection générale des finances et de l’Inspection générale des affaires culturelles ont permis de dégager des pistes concrètes d’amélioration, tant pour l’exercice de la maîtrise d’ouvrage (contrat de maîtrise d’œuvre, lettres types normalisées…) que pour le pilotage des crédits déconcentrés de l’État. Dans ce cadre, des groupes de travail réunissant administration centrale et services déconcentrés ont permis d’élaborer en 2014 un document stratégique d’intervention de l’État en région et un document général de présentation des objectifs de la politique monuments historiques. Le document stratégique vise à formaliser les orientations et les priorités de l’intervention de l’État en matière de monuments historiques dans chaque région en fixant des axes stratégiques de programmation. Il permet une plus grande lisibilité de cette politique vis-à-vis de tous les partenaires de l’État : collectivités mais aussi personnes privées ;
 
-— dans le domaine du patrimoine urbain et paysager (espaces protégés), la démarche de révision des zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) en aires de mise en valeur de l’architecture et du patrimoine (AVAP) se poursuit. La fusion des ZPPAUP, des AVAP et des secteurs sauvegardés et leur transformation automatique en cités historiques, prévues dans le projet de loi relatif à la liberté de création, à l’architecture et au patrimoine (LCAP), permettront d’assurer la préservation et la mise en valeur des espaces remarquables aujourd’hui couverts par les ZPPAUP, tout en modernisant le régime des espaces protégés.
+- dans le domaine du patrimoine urbain et paysager (espaces protégés), la démarche de révision des zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) en aires de mise en valeur de l’architecture et du patrimoine (AVAP) se poursuit. La fusion des ZPPAUP, des AVAP et des secteurs sauvegardés et leur transformation automatique en cités historiques, prévues dans le projet de loi relatif à la liberté de création, à l’architecture et au patrimoine (LCAP), permettront d’assurer la préservation et la mise en valeur des espaces remarquables aujourd’hui couverts par les ZPPAUP, tout en modernisant le régime des espaces protégés.
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Patrimoines Programme n° 175 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
@@ -507,15 +507,15 @@ En matière de promotion d’une architecture de qualité, le ministère dévelo
 
 #### Le programme « Patrimoines » est porteur de collaborations fortes avec les collectivités territoriales dans un rôle de conseil et d’appui :
 
-— dans le domaine du patrimoine urbain et paysager, les DRAC accompagnent les collectivités territoriales dans la mise en œuvre de documents ou règlements d’urbanisme « patrimoniaux » (plans de sauvegarde et de mise en valeur ou aires de mise en valeur de l’architecture et du patrimoine, notamment) ;
+- dans le domaine du patrimoine urbain et paysager, les DRAC accompagnent les collectivités territoriales dans la mise en œuvre de documents ou règlements d’urbanisme « patrimoniaux » (plans de sauvegarde et de mise en valeur ou aires de mise en valeur de l’architecture et du patrimoine, notamment) ;
 
-— en matière de qualité architecturale et de démocratisation de la connaissance de l’architecture, le renforcement de la coopération des différents réseaux impliqués, préconisé par la circulaire relative à la politique culturelle de l’architecture et du cadre de vie de juillet 2013, a pris corps notamment en Aquitaine dans le conventionnement entre la DRAC et les conseils d’architecture, d’urbanisme et de l’environnement (CAUE) pour le conseil architectural aux particuliers. Une réflexion approfondie a également été engagée au niveau interministériel sur la gouvernance et le financement des CAUE. L’année 2014 a, enfin, été marquée par de nombreuses actions de promotion et de diffusion de l’architecture : organisation de la session des Albums des jeunes architectes et paysagistes (AJAP), relance du label « Patrimoine du XXᵉ siècle », actions d’étude et de valorisation de références architecturales et urbaines dans la production du XXᵉ siècle, à l’exemple de celles menées sur les grands ensembles et les lotissements ;
+- en matière de qualité architecturale et de démocratisation de la connaissance de l’architecture, le renforcement de la coopération des différents réseaux impliqués, préconisé par la circulaire relative à la politique culturelle de l’architecture et du cadre de vie de juillet 2013, a pris corps notamment en Aquitaine dans le conventionnement entre la DRAC et les conseils d’architecture, d’urbanisme et de l’environnement (CAUE) pour le conseil architectural aux particuliers. Une réflexion approfondie a également été engagée au niveau interministériel sur la gouvernance et le financement des CAUE. L’année 2014 a, enfin, été marquée par de nombreuses actions de promotion et de diffusion de l’architecture : organisation de la session des Albums des jeunes architectes et paysagistes (AJAP), relance du label « Patrimoine du XXᵉ siècle », actions d’étude et de valorisation de références architecturales et urbaines dans la production du XXᵉ siècle, à l’exemple de celles menées sur les grands ensembles et les lotissements ;
 
-— dans le domaine des musées de France, avec le récolement général des collections et la tenue de journées d’études sur ce thème, ainsi que la poursuite d’une mission de conseil et d’appui dans tous les domaines de l’activité muséale. La mobilisation du ministère en faveur de la restitution aux ayants droit des œuvres spoliées pendant la seconde guerre mondiale s’est poursuivie avec une démarche renouvelée qui s’appuie sur les conclusions du rapport du groupe de travail sur les musées nationaux récupération (MNR) mis en place en 2013 ;
+- dans le domaine des musées de France, avec le récolement général des collections et la tenue de journées d’études sur ce thème, ainsi que la poursuite d’une mission de conseil et d’appui dans tous les domaines de l’activité muséale. La mobilisation du ministère en faveur de la restitution aux ayants droit des œuvres spoliées pendant la seconde guerre mondiale s’est poursuivie avec une démarche renouvelée qui s’appuie sur les conclusions du rapport du groupe de travail sur les musées nationaux récupération (MNR) mis en place en 2013 ;
 
-— en matière de sécurité et de sûreté, 342 missions d’audit et de conseil ont été effectuées. Ce chiffre est en progression par rapport à 2013 (+47). Elles ont majoritairement porté sur des monuments et des institutions patrimoniales appartenant à des collectivités territoriales, et ont été consacrées, à plus de 75 %, à une meilleure protection des musées et du patrimoine in situ (édifices religieux, gisements archéologiques…). Ces missions ont également permis la diffusion de nouvelles préconisations en matière de sûreté et la publication en décembre 2014, dans le domaine des archives, du Guide de la sûreté des archives. Les 25 sessions de formation en sûreté (notamment prévention du pillage archéologique,sûreté des archives) et les 12 formations en sécurité incendie (en DRAC, plans de sauvegarde des biens culturels) et en secourisme ont concerné, en 2014, près d’un millier d’agents à Paris et en région ;
+- en matière de sécurité et de sûreté, 342 missions d’audit et de conseil ont été effectuées. Ce chiffre est en progression par rapport à 2013 (+47). Elles ont majoritairement porté sur des monuments et des institutions patrimoniales appartenant à des collectivités territoriales, et ont été consacrées, à plus de 75 %, à une meilleure protection des musées et du patrimoine in situ (édifices religieux, gisements archéologiques…). Ces missions ont également permis la diffusion de nouvelles préconisations en matière de sûreté et la publication en décembre 2014, dans le domaine des archives, du Guide de la sûreté des archives. Les 25 sessions de formation en sûreté (notamment prévention du pillage archéologique,sûreté des archives) et les 12 formations en sécurité incendie (en DRAC, plans de sauvegarde des biens culturels) et en secourisme ont concerné, en 2014, près d’un millier d’agents à Paris et en région ;
 
-— pour l’identification, la préservation et la mise en valeur des patrimoines ethnologique et immatériel sur l’ensemble du territoire, en partenariat avec les collectivités territoriales et les centres de recherche (universités, CNRS), avec l’organisation d’actions dédiées à leur connaissance et l’appui à la réalisation de publications dans le cadre de la mise en œuvre par la France de la convention UNESCO pour le patrimoine immatériel. L’année 2014 a été marquée par l’inscription du Gwoka (musique, chants, danses et pratique culturelle représentatifs de l’identité guadeloupéenne) sur la liste du patrimoine culturel immatériel de l’UNESCO.
+- pour l’identification, la préservation et la mise en valeur des patrimoines ethnologique et immatériel sur l’ensemble du territoire, en partenariat avec les collectivités territoriales et les centres de recherche (universités, CNRS), avec l’organisation d’actions dédiées à leur connaissance et l’appui à la réalisation de publications dans le cadre de la mise en œuvre par la France de la convention UNESCO pour le patrimoine immatériel. L’année 2014 a été marquée par l’inscription du Gwoka (musique, chants, danses et pratique culturelle représentatifs de l’identité guadeloupéenne) sur la liste du patrimoine culturel immatériel de l’UNESCO.
 
 L’action internationale et européenne du programme a été marquée en 2014 par le développement de l’assistance technique, notamment au Cambodge, en Afrique subsaharienne et à Haïti et par une action renouvelée en matière de formation des experts, des scientifiques et des professionnels des patrimoines (musées, archéologie, inventaire, monuments historiques et archives) avec un partenariat avec l’ICCROM (Centre international d’études pour la conservation et la restauration des biens culturels), la mise en œuvre de l’accord intergouvernemental entre la France et le Canada, la valorisation des sites et monuments inscrits sur la liste du patrimoine mondial.
 
@@ -1434,14 +1434,14 @@ La génération de CPER 2007-2013, initiée dans l’objectif de favoriser et d�
 
 La consommation s’élève en 2014 à 9,9 M€ en AE et 22,6 M€ en CP. Ces crédits ont permis de poursuivre les engagements pris et d’achever un certain nombre d’opérations :
 
-— sur l’action 1 « Patrimoine monumental » : le château du Haut-Koenigsbourg en Alsace (montant total = 3,2 M€), l’abbaye de la Chaise-Dieu en Auvergne (3 M€), les fortifications de Belfort (0,9 M€) et de Besançon (3,8 M€) en Franche-Comté, l’abbaye de Royaumont en région Île-de-France (1 M€), l’abbaye de Fontevraud en région Pays-de-la-Loire (6 M€) ou encore le familistère de Guise en région Picardie (3 M€) ;
+- sur l’action 1 « Patrimoine monumental » : le château du Haut-Koenigsbourg en Alsace (montant total = 3,2 M€), l’abbaye de la Chaise-Dieu en Auvergne (3 M€), les fortifications de Belfort (0,9 M€) et de Besançon (3,8 M€) en Franche-Comté, l’abbaye de Royaumont en région Île-de-France (1 M€), l’abbaye de Fontevraud en région Pays-de-la-Loire (6 M€) ou encore le familistère de Guise en région Picardie (3 M€) ;
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-— sur l’action 3 « Musées de France » : le musée Crozatier du Puy-en-Velay en région Auvergne (montant total = 3,2 M€), le musée des beaux-arts de Dijon en Bourgogne (8,7 M€), le musée d’Aubusson (cité internationale de la tapisserie et de l’art tissé) en région Limousin (1,5 M€) ou encore le musée des vallées cévenoles en Languedoc-Roussillon (1,2 M€) et le musée Soulages à Rodez en Midi-Pyrénées (3 M€).
+- sur l’action 3 « Musées de France » : le musée Crozatier du Puy-en-Velay en région Auvergne (montant total = 3,2 M€), le musée des beaux-arts de Dijon en Bourgogne (8,7 M€), le musée d’Aubusson (cité internationale de la tapisserie et de l’art tissé) en région Limousin (1,5 M€) ou encore le musée des vallées cévenoles en Languedoc-Roussillon (1,2 M€) et le musée Soulages à Rodez en Midi-Pyrénées (3 M€).
 
-— enfin, les crédits consommés sur l’action 9 « Patrimoine archéologique » ont notamment contribué au financement des grands sites et de la valorisation des résultats de recherche en Centre (1 M€) et de l’aménagement des pôles archéologiques en région Midi-Pyrénées (1,4 M€).
+- enfin, les crédits consommés sur l’action 9 « Patrimoine archéologique » ont notamment contribué au financement des grands sites et de la valorisation des résultats de recherche en Centre (1 M€) et de l’aménagement des pôles archéologiques en région Midi-Pyrénées (1,4 M€).
 
 #### SUBVENTIONS AUX OPÉRATEURS
 
@@ -1881,7 +1881,7 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 15 786 849 | 15 223 996 | 15 786 849 | 15 223 996 |
 <!-- /tableau -->
 
-#### – Dépenses de fonctionnement courant : 3,95 M€ en AE et 2,93 M€ en CP
+- Dépenses de fonctionnement courant : 3,95 M€ en AE et 2,93 M€ en CP
 
 #### Crédits centraux : 0,34 M€ en AE et 0,31 M€ en CP
 
@@ -1894,7 +1894,7 @@ Ces crédits ont permis de financer des études et des prestations de service en
 
 L’exécution présentée en DRAC correspond principalement au financement d'opérations pluriannuelles d'études de secteurs sauvegardés, par exemple à Nantes (révision), à Strasbourg (extension), ou à Metz. L’écart en AE de 1 M€ s’explique principalement par une fongibilité exercée à partir des crédits d’intervention à hauteur de 0,6 M€. Le solde a été financé par redéploiement des crédits de l’action 1.
 
-#### – Subvention pour charges de service public : 15,22 M€ en AE=CP
+- Subvention pour charges de service public : 15,22 M€ en AE=CP
 
 La subvention versée pour le fonctionnement de la Cité de l’architecture et du patrimoine (CAPA) s’est établie à 15,22 M€ en AE=CP.
 
@@ -2008,7 +2008,7 @@ Les dépenses de fonctionnement s’élèvent à 261,17 M€ en AE et 269,89 M�
 
 #### DEPENSES DE FONCTIONNEMENT COURANT : 18,43 M€ en AE et 20,65 M€ en CP
 
-#### — Crédits centraux : 18,39 M€ en AE et 20,6 M€ en CP
+#### Crédits centraux : 18,39 M€ en AE et 20,6 M€ en CP
 
 #### Dépenses de fonctionnement des services à compétence nationale (SCN) “musées” : 13,27 M€ en AE et 13,03 M€ en CP
 
@@ -2059,11 +2059,11 @@ Dépenses de fonctionnement des services à compétence nationale (SCN) autres q
 
 Enfin, 0,2 M€ en AE=CP ont été fongibilisés vers l’action 8 pour l’acquisition d’oeuvres d’art en région.
 
-#### — Crédits déconcentrés : 0,04 M€ en AE=CP
+#### Crédits déconcentrés : 0,04 M€ en AE=CP
 
 SUBVENTION POUR CHARGES DE SERVICE PUBLIC : 242,73 M€ en AE et 249,24 M€ en CP contre 258,93 M€ en AE=CP prévus en LFI
 
-#### — Opérateurs ayant une activité strictement muséale : Louvre, Branly, Orsay, Guimet, Fontainebleau, Picasso, Moreau, Rodin, Henner, MuCEM
+- Opérateurs ayant une activité strictement muséale : Louvre, Branly, Orsay, Guimet, Fontainebleau, Picasso, Moreau, Rodin, Henner, MuCEM
 
 <!-- tableau id=p064-t550 pages=64 -->
 Les crédits de fonctionnement pour charges de service public des opérateurs ayant une activité muséale s’élèvent à 148,21 M€ en AE=CP.
@@ -2087,7 +2087,7 @@ Les crédits de fonctionnement pour charges de service public des opérateurs ay
 
 Les versements effectués aux opérateurs « musées » appellent néanmoins les précisions suivantes : — les subventions pour charges de service public présentées ci-dessous participent à la mise en réserve pour aléas de gestion pour un montant 4,5 M€ en AE=CP, lesquels ont fait l’objet d’une annulation en LFR du 8 août 2014 ; — des annulations correspondant au montant de la masse salariale d’agents ayant accepté leur titularisation (au titre de la Loi Sauvadet) et qui ne sont plus à la charge de l’établissement public sont intervenues pour un montant de 0,4 M€ en AE=CP ; — un complément de 1,3 M€ en AE=CP a été versé au musée Picasso, pour couvrir les derniers besoins relatifs à sa ré-ouverture, financé par redéploiement d’AE inscrites en action 1 et de CP issus des crédits inscrits en investissement des musées de France ; — enfin, les compensations de la gratuité de l’accès aux collections permanentes pour les enseignants détenteurs du « Pass-Educ » sont venues abonder les budgets de ces opérateurs pour un montant total de 0,84 M€ en AE=CP.
 
-#### — Opérateurs ayant une activité non exclusivement muséale : Centre national d’art et de Culture - Georges Pompidou et Arts décoratifs
+- Opérateurs ayant une activité non exclusivement muséale : Centre national d’art et de Culture - Georges Pompidou et Arts décoratifs
 
 <!-- tableau id=p065-t352 pages=65 -->
 Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 73,25 M€ en AE et 79,75 M€ en CP.
@@ -2165,7 +2165,7 @@ Les dépenses d’intervention représentent : 23,37 M€ en AE et 27,98 M€ en
 
 #### Transferts aux entreprises : 0,99 M€ en AE et en CP
 
-— 0,93 M€ en AE=CP ont été versés au profit de la RMN pour le financement de l’opération « l’entreprise à l’œuvre » (0,3 M€ en AE=CP), et pour le fonctionnement du portail photographique « Arago » (0,6 M€ en AE=CP), — 0,03 M€ en AE=CP ont été versés au titre du financement des expositions d’intérêt national au profit de la société « Le voyage à Nantes » pour l’exposition « Samouraïs, 1 000 ans de l’histoire du Japon », — enfin, 0,03 M€ en AE=CP ont été mobilisés pour les actions culturelles mises en œuvre dans le cadre de l’opération des « Portes du temps ».
+- 0,93 M€ en AE=CP ont été versés au profit de la RMN pour le financement de l’opération « l’entreprise à l’œuvre » (0,3 M€ en AE=CP), et pour le fonctionnement du portail photographique « Arago » (0,6 M€ en AE=CP), — 0,03 M€ en AE=CP ont été versés au titre du financement des expositions d’intérêt national au profit de la société « Le voyage à Nantes » pour l’exposition « Samouraïs, 1 000 ans de l’histoire du Japon », — enfin, 0,03 M€ en AE=CP ont été mobilisés pour les actions culturelles mises en œuvre dans le cadre de l’opération des « Portes du temps ».
 
 #### Transferts aux collectivités territoriales : 14,52 M€ en AE et 19,41 M€ en CP
 
@@ -2249,9 +2249,9 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Sur ces opérateurs, les écarts entre la LFI et l’exécution constatée en fonctionnement s’expliquent comme suit :
 
-— les dotations en fonds propres présentées ci-dessous font l’objet d’une mise en réserve pour aléas de gestion d’un montant de 1,47 M€ en AE=CP, laquelle a fait l’objet d’une annulation ;
+- les dotations en fonds propres présentées ci-dessous font l’objet d’une mise en réserve pour aléas de gestion d’un montant de 1,47 M€ en AE=CP, laquelle a fait l’objet d’une annulation ;
 
-— par fongibilité notamment des crédits d’investissement inscrits en LFI au sein de cette action, les compléments suivants ont été versés :
+- par fongibilité notamment des crédits d’investissement inscrits en LFI au sein de cette action, les compléments suivants ont été versés :
 
 - 0,7 M€ de CP au musée Picasso pour le parachèvement du programme de rénovation et d’extension, les AE supportant cette opération ayant été inscrites en LFI sur l’action 1,
 
@@ -2401,11 +2401,11 @@ Ces crédits ont principalement permis d’aider des associations agissant en fa
 
 #### Crédits déconcentrés : 2,33 M€ en AE et 6,24 M€ en CP
 
-#### — Transferts en fonctionnement : 0,51 M€ en AE = CP
+#### Transferts en fonctionnement : 0,51 M€ en AE = CP
 
 Ces crédits ont été destinés au financement d’opérations de restauration, de conservation, de numérisation, d’encodage d’instruments de recherche et de valorisation du patrimoine archivistique en région, ainsi qu’au volet régional des commémorations et célébrations nationales. Ils participent également aux financements de projets dans le cadre de l’archivage électronique (AD ESSOR).
 
-#### — Transferts en investissement : 1,82 M€ en AE et 5,73 M€ en CP
+- Transferts en investissement : 1,82 M€ en AE et 5,73 M€ en CP
 
 Ces crédits d’investissement ont contribué principalement à aider la construction ou la rénovation de bâtiments d’archives tels que : — les archives départementales du Nord (0,8 M€ en CP) ; — les archives départementales de Meurthe et Moselle (1,16 M€ en CP) ; — les archives départementales du Gard (0,6  M€ en CP) ; — les archives municipales de Bordeaux (0,5 M€ en CP) ; — les archives départementales de la Somme (3 M€ en AE).
 
@@ -2722,13 +2722,13 @@ DÉPENSES D’INTERVENTION
 
 Les dépenses d’intervention s’élèvent à 46,47 M€ en AE et 44,96 M€ en CP.
 
-#### – Transferts aux ménages : 0,44 M€ en AE et en CP
+#### Transferts aux ménages : 0,44 M€ en AE et en CP
 
 Crédits centraux : 0,005 M€ en AE=CP Il s’agit de rétributions allouées aux particuliers pour découverte fortuite de vestiges archéologiques.
 
 Crédits déconcentrés : 0,43 M€ en AE et en CP Ces crédits déconcentrés ont contribué au financement d’opérations de prospections, de sondages et de fouilles archéologiques programmées en région.
 
-#### – Transferts aux entreprises : 2,64 M€ en AE et 2,65 M€ en CP
+#### Transferts aux entreprises : 2,64 M€ en AE et 2,65 M€ en CP
 
 Crédits centraux : 0,03 M€ en AE=CP Ces crédits ont permis d’apporter une aide financière à des organismes agissant en faveur de la conservation et de la diffusion du patrimoine archéologique au niveau national.
 
@@ -2737,7 +2737,7 @@ Crédits déconcentrés : 2,61 M€ en AE et 2,62 M€ en CP Une subvention de f
 <!-- p. 79 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 79 -->
 
-#### – Transferts aux collectivités territoriales : 5,79 M€ en AE et 5,57 M€ en CP
+- Transferts aux collectivités territoriales : 5,79 M€ en AE et 5,57 M€ en CP
 
 Ces crédits déconcentrés ont financé principalement des études et des travaux en faveur des centres de conservation et d’études (CCE) et des dépôts archéologiques, mais également des opérations de promotion et de diffusion du patrimoine archéologique telles que : — le projet « LASCAUX 4 » à Montignac (3,88 M€ en AE et 1,22 M€ en CP), — le CCE du Pas-de Calais (0,69 M€ en CP), — la restitution de la grotte Chauvet (2,07 M€ en CP), — le CCE du Vieil Evreux (0,43 M€ en AE).
 
@@ -3629,9 +3629,7 @@ FINANCEMENT DE L’ÉTAT
 
 L'écart entre les crédits votés en LFI 2014 et l'exécution 2014 sur le programme 175 « Patrimoines »s’explique par :
 
-- l’application de la mise en réserve sur les crédits de fonctionnement (-93 k€ en AE=CP) et les crédits d’investissement
-
-(-473 k€ en AE=CP) ;
+- l’application de la mise en réserve sur les crédits de fonctionnement (-93 k€ en AE=CP) et les crédits d’investissement (-473 k€ en AE=CP) ;
 
 - le versement en gestion de crédits d’investissement complémentaires dans le cadre des travaux de restauration MH sur le quartier Henri IV à hauteur de 600 k€ en CP(couverture d’AE ouvertes en 2012 et de 270 k€ en AE=CP suite à l'avis de l'inspection en cours de chantier sur la conservation des poutres des planchers);
 
@@ -11165,9 +11163,9 @@ Dans le cadre de sa stratégie immobilière, le conseil d’administration de no
 
 Sur le plan budgétaire, l’on enregistre plusieurs écarts significatifs entre le budget initial et l’exécution 2014 :
 
-– en recettes, la sous-exécution des ressources fiscales est essentiellement due à un moindre rendement de la taxe sur les services de télévision (TST), compte tenu du repli du marché publicitaire à la télévision (TST éditeurs) et du contexte de concurrence accrue sur le marché de l’internet haut débit et du mobile (TST distributeurs) ; dans une moindre mesure, elle provient de la taxe vidéo qui pâtit de l’accentuation de la dégradation du marché de la vidéo physique constatée depuis plusieurs années ;
+- en recettes, la sous-exécution des ressources fiscales est essentiellement due à un moindre rendement de la taxe sur les services de télévision (TST), compte tenu du repli du marché publicitaire à la télévision (TST éditeurs) et du contexte de concurrence accrue sur le marché de l’internet haut débit et du mobile (TST distributeurs) ; dans une moindre mesure, elle provient de la taxe vidéo qui pâtit de l’accentuation de la dégradation du marché de la vidéo physique constatée depuis plusieurs années ;
 
-– en dépenses, le mouvement le plus notable en gestion correspond à l’inscription en budget rectificatif n°1 du prélèvement exceptionnel de 90 M€ prévu à l’article 49 de la LFI 2014.
+- en dépenses, le mouvement le plus notable en gestion correspond à l’inscription en budget rectificatif n°1 du prélèvement exceptionnel de 90 M€ prévu à l’article 49 de la LFI 2014.
 
 #### FINANCEMENT DE L’ÉTAT
 

@@ -2036,13 +2036,13 @@ La ligne « Autres » de la catégorie de dépenses « Autres variations de d
 
 La ligne « Prestations sociales et allocations diverses -catégorie 23- » de la catégorie de dépenses « Autres variations de dépenses de personnel » comprend une dépense de 1,8 M€ au titre de l’extension du forfait mobilité durable.
 
-##### • GIPA - Mesures bas salaires
+##### GIPA - Mesures bas salaires
 
 Il est prévu de verser au titre de l’indemnité de garantie individuelle de pouvoir d’achat (décret du 6 juin 2008) un montant de 0,6 M€ au bénéfice de 1 200 agents.
 
 Le montant prévisionnel des mesures bas salaires s’élève à 13,19 M€ et correspond à l’effet année pleine sur 2023 des mesures bas salaires mises en œuvre en 2022.
 
-##### • Glissement Vieillesse Technicité (GVT)
+##### Glissement Vieillesse Technicité (GVT)
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles. Il est estimé à 1,20 % de la masse salariale hors CAS Pensions en 2023, ce qui représente une progression de la masse salariale, hors CAS Pensions de 88,37 M€ (pour un taux GVT indiciaire de 1,60 %).
 
@@ -2820,7 +2820,7 @@ Les crédits de fonctionnement regroupent également les dépenses liées à l�
 
 - -22,51 M€ en AE et 25,86 M€ en CP pour les applications métiers de la police et les outils de lutte contre la cybercriminalité ainsi que le maintien en conditions opérationnelles de logiciels d’analyse et d’aide à l’investigation
 
-- – 47,02 M€ en AE et 57,55 M€ dédiés aux grands projets d’équipement SIC en 2023, dont la location des terminaux NEO 2 mis en service en 2022 (92 000 unités) ou prévus en 2023 (25 000 unités supplémentaires) et la poursuite du déploiement de PC STORM, engagée en 2022, avec l’objectif d’équiper prioritairement les départements-hôtes de la coupe du monde de rugby et des JOP 2024.
+- 47,02 M€ en AE et 57,55 M€ dédiés aux grands projets d’équipement SIC en 2023, dont la location des terminaux NEO 2 mis en service en 2022 (92 000 unités) ou prévus en 2023 (25 000 unités supplémentaires) et la poursuite du déploiement de PC STORM, engagée en 2022, avec l’objectif d’équiper prioritairement les départements-hôtes de la coupe du monde de rugby et des JOP 2024.
 
 ##### Dépenses immobilières : 325,2 M€ en AE et 224,32 M€ en CP
 
@@ -3221,7 +3221,7 @@ La volonté de redevabilité se traduit également par l’association étroite 
 
 Acteur majeur de la protection du territoire national, la gendarmerie fait face à tout type de délinquance. Elle contribue directement au respect de l’ordre républicain et des intérêts nationaux sur 96 % du territoire national mais aussi de façon dynamique en assurant la sécurité des mobilités et en intervenant dans le cyberespace ou dans le cadre des contentieux spécialisés (atteinte à l’environnement, délinquance itinérante …), dépassant ainsi le concept des zones de compétence géographiques.
 
-##### • Prendre en charge la délinquance du quotidien
+##### Prendre en charge la délinquance du quotidien
 
 Générateur d’insécurité au même titre que la criminalité de haute intensité, les petite et moyenne délinquances constituent un défi majeur pour la gendarmerie qui s’attache à lutter efficacement contre les infractions affectant le quotidien de nos concitoyens, qu’il s’agisse des violences physiques, des atteintes aux biens ou du trafic de stupéfiants, en portant une attention toute particulière aux plus vulnérables, à l’image des personnes âgées, des victimes de violences intrafamiliales ou des mineurs. Face à l’état de la délinquance actuelle, la gendarmerie doit se transformer pour garantir la sécurité de chaque concitoyen.
 
@@ -3242,7 +3242,7 @@ La stratégie de lutte contre la délinquance du quotidien inclut également les
 
 Massivement engagée dans les départements et les territoires ultra-marins, la gendarmerie y mène des actions déterminantes et fait face à des problématiques spécifiques telles que l’immigration clandestine. À Mayotte, où le phénomène est particulièrement important, les moyens pour lutter contre l’immigration illégale ont été renforcés, notamment dans le cadre de l’opération « Shikandra » (19 ETP supplémentaires, quatre nouveaux intercepteurs à la brigade nautique). Les effectifs de Guyane seront également abondés par un escadron de gendarmerie mobile supplémentaire (EGM) qui permettra d’intensifier notre action contre les problématiques propres à ce territoire (lutte contre l’immigration clandestine, lutte contre l’orpaillage illégal…).
 
-##### • Durcir les capacités en matière d’intervention et de maintien de l’ordre public
+- Durcir les capacités en matière d’intervention et de maintien de l’ordre public
 
 Pour faire face à la diversification des menaces et à l’augmentation de la violence contre les dépositaires de l’ordre public (12 140 gendarmes victimes d’agressions physiques et verbales, 7 638 blessées), la gendarmerie procède au durcissement de ses capacités, qui reposent sur une complémentarité de l’ensemble de ses moyens.
 
@@ -3257,7 +3257,7 @@ Plus globalement, l’action de la gendarmerie, qui s’inscrit sur la totalité
 <!-- p. 88 -->
 <!-- entete-page: 88 Gendarmerie nationale Programme n° 152 Présentation stratégique PLF 2023 -->
 
-##### • Continuer à investir les nouvelles frontières de la délinquance
+- Continuer à investir les nouvelles frontières de la délinquance
 
 Au-delà de ces facteurs d’adversité traditionnels, les nouvelles frontières de la délinquance sont susceptibles de mettre en péril non seulement le patrimoine matériel et immatériel de l’État, mais également la sécurité et le bien-être de l’ensemble de nos concitoyens. En effet, au-delà des attaques cyber visant des institutions, les atteintes aux personnes se développent également dans ce nouvel espace (pédopornographie, cyber-harcèlement, crimes de haine). Aussi la gendarmerie adapte-t-elle son dispositif opérationnel en renforçant notamment les moyens déployés non seulement dans la lutte contre les cyber-menaces mais également dans la répression et la prévention des atteintes à l’environnement.
 
@@ -5756,8 +5756,6 @@ Cette activité permet de couvrir les marchés de MCO des moyens blindés.
 
 Cette dotation dédiée au carburéacteur demeure stable.
 
-———
-
 ##### DÉPENSES D’INVESTISSEMENT (250,9 M€ en AE et 260,7 M€ en CP)
 
 ##### MOYENS MOBILES (106 M€ en AE et 97,3 M€ en CP)
@@ -6852,13 +6850,13 @@ Ainsi, en ce qui concerne les moyens nationaux, l’année 2023 marquera le lanc
 
 Les principales actions se traduiront par :
 
-##### • Le renforcement des moyens aériens de la sécurité civile :
+- Le renforcement des moyens aériens de la sécurité civile :
 
 - l’engagement, dans le cadre de la LOPMI, d’un plan pluriannuel de renouvellement de la flotte hélicoptères dans la continuité de l’acquisition de quatre appareils de type H145 livrés en 2021 et 2022 ;
 
 - la poursuite du renforcement des flottes d’avions bombardiers d’eau avec la réception d’un 8 e DASH en juin 2023. La flotte aérienne de la sécurité civile bénéficiera également, à terme, de l’acquisition de deux avions amphibie bombardiers d’eau dans le cadre du mécanisme de protection civile de l’Union Européenne ce qui permettra d’engager par ailleurs un plan de renouvellement et de renforcement de la flotte des avions bombardiers d’eau.
 
-##### • Le développement des capacités du groupement d’intervention du déminage qui prendra une nouvelle dimension à travers trois objectifs majeurs :
+- Le développement des capacités du groupement d’intervention du déminage qui prendra une nouvelle dimension à travers trois objectifs majeurs :
 
 - la modernisation des infrastructures et des moyens dédiés à la gestion des restes d’explosifs de guerre (transport, stockage et destruction) ;
 
@@ -6947,7 +6945,7 @@ De même, en déclinaison du décret n° 2022-557 du 14 avril 2022 modifiant di
 
 En ce qui concerne l’action européenne et internationale de la France dans le domaine de la protection civile, la DGSCGC poursuivra en 2023 une action internationale très soutenue, avec une programmation initiale qui devrait atteindre plus de 500 actions qui permettront de valoriser le modèle français de sécurité civile et les entreprises de la filière. Cette valorisation est réalisée :
 
-##### • Au travers des diverses interventions de la DGSCGC :
+- Au travers des diverses interventions de la DGSCGC :
 
 - à l’étranger dans la gestion des crises multiformes pour faire face aux catastrophes de toutes natures dans un contexte de dérèglement climatique et de situations complexes ainsi qu’en participant à divers projets et exercices européens ou internationaux permettant de préparer la réponse à ces crises ;
 

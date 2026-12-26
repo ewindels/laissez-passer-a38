@@ -1288,38 +1288,26 @@ Il suit la mise en œuvre des contrats de plan régionaux de développement des 
 
 1) Le développement de l’accompagnement des actifs occupés dans leur évolution professionnelle, notamment via le CEP financé par l’établissement ;
 
-✓ Indicateurs / Jalons : 1. Progression annuelle de la mobilisation par les actifs
-
-occupés du CEP délivrés par les opérateurs sélectionnés par France compétences ; 2. Taux de satisfaction des usagers du CEP ; 3. Ediction d’ici à décembre 2020 d’une recommandation complémentaire de France compétences sur les règles, priorités et modalités de prise en charge des financements alloués au titre des PTP.
+- Indicateurs / Jalons : 1. Progression annuelle de la mobilisation par les actifs occupés du CEP délivrés par les opérateurs sélectionnés par France compétences ; 2. Taux de satisfaction des usagers du CEP ; 3. Ediction d’ici à décembre 2020 d’une recommandation complémentaire de France compétences sur les règles, priorités et modalités de prise en charge des financements alloués au titre des PTP.
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2024 Formation professionnelle 61 -->
 
 2) L’amélioration de l’identification des besoins en compétences des entreprises, notamment en animant les travaux des observatoires des branches ;
 
-✓ Indicateurs / Jalons : 4. Lancer au cours du premier semestre 2020 un événement
+- Indicateurs / Jalons : 4. Lancer au cours du premier semestre 2020 un événement avec les observatoires de branches ; 5. Réaliser une « enquête flash » auprès d’entreprises s’agissant de leurs attentes à l’égard de l’offre de services des OPCO sur 2020 et réaliser une enquête sur le niveau de satisfaction de l’offre de services des OPCO en 2021. 3) La participation à l’émergence des « bons prix » de marché, notamment par la régulation des niveaux de prise en charge ;
 
-avec les observatoires de branches ; 5. Réaliser une « enquête flash » auprès d’entreprises s’agissant de leurs attentes à l’égard de l’offre de services des OPCO sur 2020 et réaliser une enquête sur le niveau de satisfaction de l’offre de services des OPCO en 2021. 3) La participation à l’émergence des « bons prix » de marché, notamment par la régulation des niveaux de prise en charge ;
+- Indicateurs / Jalons : 6. Mise en place en 2020 du mécanisme d’observation des coûts au sein de l’établissement ; 7. Taux de réduction des écarts de prise en charge des contrats d’apprentissage par certification entre 2020 et les « concours financiers obligatoires » préalablement calculés sur 2019. 4) La contribution à l’amélioration de la qualité de l’offre de formation (certifications professionnels, qualité des actions de formation...) ;
 
-✓ Indicateurs / Jalons : 6. Mise en place en 2020 du mécanisme d’observation des
-
-coûts au sein de l’établissement ; 7. Taux de réduction des écarts de prise en charge des contrats d’apprentissage par certification entre 2020 et les « concours financiers obligatoires » préalablement calculés sur 2019. 4) La contribution à l’amélioration de la qualité de l’offre de formation (certifications professionnels, qualité des actions de formation...) ;
-
-✓ Indicateurs / Jalons : 8. Délai d’examen de la recevabilité des demandes
-
-d’enregistrement au RNCP ; 9. Délai d’instruction des demandes d’enregistrement au RNCP. 5) Assurer une veille sur la soutenabilité financière du système ; ✓ Indicateur / Jalon : 10. Réalisation d’une cartographie des risques et élaboration et mise en œuvre d’une politique de contrôle/audit interne ; 6) Garantir une allocation optimale des ressources confiées à France compétences ; ✓ Indicateur / Jalon : 11. Publication annuelle du rapport sur l’usage des fonds ;
+- Indicateurs / Jalons : 8. Délai d’examen de la recevabilité des demandes d’enregistrement au RNCP ; 9. Délai d’instruction des demandes d’enregistrement au RNCP. 5) Assurer une veille sur la soutenabilité financière du système ; ✓ Indicateur / Jalon : 10. Réalisation d’une cartographie des risques et élaboration et mise en œuvre d’une politique de contrôle/audit interne ; 6) Garantir une allocation optimale des ressources confiées à France compétences ; ✓ Indicateur / Jalon : 11. Publication annuelle du rapport sur l’usage des fonds ;
 
 7) Eclairer et orienter l’action des acteurs du système de formation professionnelle et d’apprentissage ;
 
-✓ Indicateurs / Jalons : 12. Nombre de publications et d’événements réalisés dans
-
-l’année ; 13. Nombre de visites sur le site internet de France compétences ; 8) Contribuer à l’animation et à l’outillage de certains acteurs intermédiaires ; ✓ Indicateurs / Jalons : 14. Mise en œuvre opérationnelle d’un SI commun des AT
+- Indicateurs / Jalons : 12. Nombre de publications et d’événements réalisés dans l’année ; 13. Nombre de visites sur le site internet de France compétences ; 8) Contribuer à l’animation et à l’outillage de certains acteurs intermédiaires ; ✓ Indicateurs / Jalons : 14. Mise en œuvre opérationnelle d’un SI commun des AT
 
 Pro au premier trimestre 2021 ; 15. Mise à disposition d’outils communs aux observatoires à compter de 2020 et de branches de données communes à compter de 2022 ; 9) Enfin, un objectif transversal concerne la gestion et le pilotage exemplaire de l’établissement ;
 
-✓ Indicateurs / Jalons : 16. Rendu compte annuel de l’application des règles
-
-déontologiques au sein de l’établissement ; 17. Fusionner avec Centre Inffo au 1er janvier 2022. Le 7 mars 2022, s’est tenu le comité de suivi de la COP 2020-2022 entre France compétences et les représentants de l’Etat (délégation générale à l’emploi et à la formation professionnelle, direction du budget et le contrôleur général économique et financier placé auprès de l’opérateur). Au cours de ce comité de pilotage, l’opérateur a notamment présenté le rapport annuel de mise en œuvre de la COP sur 2022, matérialisant l’atteinte de 12 indicateurs sur 16 :
+- Indicateurs / Jalons : 16. Rendu compte annuel de l’application des règles déontologiques au sein de l’établissement ; 17. Fusionner avec Centre Inffo au 1er janvier 2022. Le 7 mars 2022, s’est tenu le comité de suivi de la COP 2020-2022 entre France compétences et les représentants de l’Etat (délégation générale à l’emploi et à la formation professionnelle, direction du budget et le contrôleur général économique et financier placé auprès de l’opérateur). Au cours de ce comité de pilotage, l’opérateur a notamment présenté le rapport annuel de mise en œuvre de la COP sur 2022, matérialisant l’atteinte de 12 indicateurs sur 16 :
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2024 Formation professionnelle 62 -->

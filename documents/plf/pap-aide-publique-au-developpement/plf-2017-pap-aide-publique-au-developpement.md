@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 #### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1947,28 +1951,28 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Ces 1 794 ETPT, sont regroupés au sein de l’action 8 et correspondent au périmètre de l’ancienne maquette. Ils rassemblent les personnels relevant :
 
-— des différentes directions de la direction générale de la mondialisation, du développement et des partenariats (DGM) : Cette direction générale étant à la fois responsable du programme « Solidarité avec les pays en développement » et du programme « Diplomatie culturelle et d’influence », il est difficile d’arrêter précisément les effectifs affectés à chacun des deux programmes, les agents ne se consacrant qu’exceptionnellement à un seul d’entre eux. Il faut noter que 42 % des agents de catégorie A en administration centrale ne sont pas des agents titulaires du MAEDI (titulaires détachés d’autres administrations – agriculture, santé, éducation, finances, fonction publique territoriale… – et non titulaires), traduisant la diversité des métiers de la DGM.
+- des différentes directions de la direction générale de la mondialisation, du développement et des partenariats (DGM) : Cette direction générale étant à la fois responsable du programme « Solidarité avec les pays en développement » et du programme « Diplomatie culturelle et d’influence », il est difficile d’arrêter précisément les effectifs affectés à chacun des deux programmes, les agents ne se consacrant qu’exceptionnellement à un seul d’entre eux. Il faut noter que 42 % des agents de catégorie A en administration centrale ne sont pas des agents titulaires du MAEDI (titulaires détachés d’autres administrations – agriculture, santé, éducation, finances, fonction publique territoriale… – et non titulaires), traduisant la diversité des métiers de la DGM.
 
-— et, dans les pays non éligibles à l’aide publique au développement, au sein :
+- et, dans les pays non éligibles à l’aide publique au développement, au sein :
 
-— des services de coopération et d’action culturelle (SCAC) : Ils sont chargés de la mise en œuvre de la coopération bilatérale avec les pays et institutions partenaires. Les personnels expatriés de ces services sont très majoritairement des agents de catégorie A détachés d’autres administrations ou non titulaires dans les secteurs de l’éducation, de l’enseignement supérieur et de la recherche. Les SCAC emploient par ailleurs des agents recrutés localement, généralement affectés à des tâches administratives.
+- des services de coopération et d’action culturelle (SCAC) : Ils sont chargés de la mise en œuvre de la coopération bilatérale avec les pays et institutions partenaires. Les personnels expatriés de ces services sont très majoritairement des agents de catégorie A détachés d’autres administrations ou non titulaires dans les secteurs de l’éducation, de l’enseignement supérieur et de la recherche. Les SCAC emploient par ailleurs des agents recrutés localement, généralement affectés à des tâches administratives.
 
-— des établissements culturels pluridisciplinaires, établissements dotés de l’autonomie financière : Les établissements dotés de l’autonomie financière ne disposent pas d’une personnalité juridique distincte de celle de l’Etat. Ils sont financés pour partie par des dotations de fonctionnement et pour partie par des ressources propres (mécénat, cours de langue, etc.) que leur activité génère. Recommandée par le Conseil de modernisation des politiques publiques, la fusion des SCAC et des EAF a débuté en 2009 et s’est achevée en 2012.
+- des établissements culturels pluridisciplinaires, établissements dotés de l’autonomie financière : Les établissements dotés de l’autonomie financière ne disposent pas d’une personnalité juridique distincte de celle de l’Etat. Ils sont financés pour partie par des dotations de fonctionnement et pour partie par des ressources propres (mécénat, cours de langue, etc.) que leur activité génère. Recommandée par le Conseil de modernisation des politiques publiques, la fusion des SCAC et des EAF a débuté en 2009 et s’est achevée en 2012.
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Ces établissements disposent de deux types de personnels :
 
-— des personnels expatriés affectés dans ces établissements, majoritairement non titulaires du MAEDI, assurent les fonctions de directeur, de comptable, et participent aux activités linguistiques et culturelles de l’établissement et consomment le plafond d’emploi du ministère. — des personnels de recrutement local, pour une grande part en charge de la gestion et de la mise en œuvre des cours de langues, activité génératrice de ressources pour ces établissements. Depuis l’exercice 2010, ces personnels de droit local employés sous contrat à durée indéterminée sont intégrés dans un plafond d’emplois spécifique dont le détail figure dans la partie « coûts synthétiques et transversaux » de ce document.
+- des personnels expatriés affectés dans ces établissements, majoritairement non titulaires du MAEDI, assurent les fonctions de directeur, de comptable, et participent aux activités linguistiques et culturelles de l’établissement et consomment le plafond d’emploi du ministère. — des personnels de recrutement local, pour une grande part en charge de la gestion et de la mise en œuvre des cours de langues, activité génératrice de ressources pour ces établissements. Depuis l’exercice 2010, ces personnels de droit local employés sous contrat à durée indéterminée sont intégrés dans un plafond d’emplois spécifique dont le détail figure dans la partie « coûts synthétiques et transversaux » de ce document.
 
-— des centres de recherche, bénéficiant également de l’autonomie financière :
+- des centres de recherche, bénéficiant également de l’autonomie financière :
 
 Ces établissements se différencient des précédents par leur secteur d’intervention : la recherche en archéologie et en sciences sociales. A compter de l’exercice 2010, comme pour les EAF culturels, les personnels de droit local employés sous contrat à durée indéterminée par les EAF de recherche sont intégrés dans un plafond d’emplois spécifique dont le détail figure dans la partie « coûts synthétiques et transversaux » de ce document.
 
-— du réseau des « alliances françaises », établissements de droit local, dans lesquels le MAEDI affecte des agents expatriés ou VI : pour en assurer la direction et/ou dispenser des cours de français et encadrer des activités culturelles.
+- du réseau des « alliances françaises », établissements de droit local, dans lesquels le MAEDI affecte des agents expatriés ou VI : pour en assurer la direction et/ou dispenser des cours de français et encadrer des activités culturelles.
 
-— de l’expertise technique mise à la disposition des institutions des pays partenaires.
+- de l’expertise technique mise à la disposition des institutions des pays partenaires.
 
 #### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -2224,13 +2228,13 @@ Cette action regroupe l’ensemble de la coopération bilatérale du programme 2
 
 Dans un contexte de profond renouvellement des objectifs et des modalités d’action de la communauté internationale dans le champ du développement, le ministère a choisi de moderniser les conditions de ses interventions :
 
-— recentrage des activités de l’administration centrale sur la diplomatie du développement : définition des stratégies, négociation interministérielle et internationale, orientation et tutelle des institutions et opérateurs mettant en œuvre les moyens de l’aide française ;
+- recentrage des activités de l’administration centrale sur la diplomatie du développement : définition des stratégies, négociation interministérielle et internationale, orientation et tutelle des institutions et opérateurs mettant en œuvre les moyens de l’aide française ;
 
-— transfert de la responsabilité des projets bilatéraux dans le secteur de la gouvernance à l’AFD, en lien avec Expertise France ;
+- transfert de la responsabilité des projets bilatéraux dans le secteur de la gouvernance à l’AFD, en lien avec Expertise France ;
 
-— transfert de la gestion des experts techniques internationaux à Expertise France ;
+- transfert de la gestion des experts techniques internationaux à Expertise France ;
 
-— simplification des procédures et réforme du Fonds de solidarité prioritaire (FSP).
+- simplification des procédures et réforme du Fonds de solidarité prioritaire (FSP).
 
 Les instruments bilatéraux de réponse aux urgences humanitaires (Fonds d’urgence humanitaire et aide alimentaire), ainsi que les aides budgétaires et de sortie de crises accordées aux États fragiles, relèvent également de cette action. Les interventions peuvent être mises en œuvre par le ministère directement ou par des établissements publics (AFD, CFI et Expertise France), sous la forme de dons-projets ou d’autres instruments tels que le volontariat international ou la coopération décentralisée.
 
@@ -2319,14 +2323,14 @@ L’enveloppe 2017 dédiée au Volontariat International demeure inchangée par 
 
 En 2017, les crédits seront ainsi répartis entre :
 
-— 11,4 M€ à France Volontaires pour ses fonctions de plate-forme et d’envoi de volontaires ;
+- 11,4 M€ à France Volontaires pour ses fonctions de plate-forme et d’envoi de volontaires ;
 
-— 6,9 M€ en faveur du dispositif de volontariat de solidarité internationale (VSI). Régi par la loi n°2005-159 du 23 février 2005, le VSI est ouvert à toute personne désireuse de mettre ses compétences au service d’une association dans le cadre d’une mission d’intérêt général réalisée à l’étranger dans les domaines de la coopération au développement et de l’action humanitaire pour des durées de 1 à 2 ans. À ce jour, 29 associations françaises sont agréées pour le volontariat de solidarité internationale et bénéficient des aides prévues par la loi et ses textes d’application ;
+- 6,9 M€ en faveur du dispositif de volontariat de solidarité internationale (VSI). Régi par la loi n°2005-159 du 23 février 2005, le VSI est ouvert à toute personne désireuse de mettre ses compétences au service d’une association dans le cadre d’une mission d’intérêt général réalisée à l’étranger dans les domaines de la coopération au développement et de l’action humanitaire pour des durées de 1 à 2 ans. À ce jour, 29 associations françaises sont agréées pour le volontariat de solidarité internationale et bénéficient des aides prévues par la loi et ses textes d’application ;
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2017 Solidarité à l’égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 83 -->
 
-— 0,9 M€ en faveur des dispositifs d’appui aux autres formes d’engagement relevant du volontariat d’initiation et d’échanges (programmes « Jeunesse Solidarité Internationale » et « Ville Vie Vacances Solidarité Internationale ») et du volontariat d’échanges et de compétences (congés de solidarité et volontaires retraités).
+- 0,9 M€ en faveur des dispositifs d’appui aux autres formes d’engagement relevant du volontariat d’initiation et d’échanges (programmes « Jeunesse Solidarité Internationale » et « Ville Vie Vacances Solidarité Internationale ») et du volontariat d’échanges et de compétences (congés de solidarité et volontaires retraités).
 
 Fonds Pacifique (1 500 000 € en AE=CP)
 
@@ -2350,38 +2354,38 @@ Ces crédits soutiennent à la coopération décentralisée entre collectivités
 
 En 2016, les projets annuels et triennaux sélectionnés en 2015 et soutenus par le MAEDI, ont principalement porté sur :
 
-— l’appui institutionnel (soutien aux collectivités territoriales en matière de gouvernance locale, de renforcement des capacités de gestion et de formation des cadres et des élus, d’assistance à la maîtrise d’ouvrage locale) pour l’Afrique, la Méditerranée, l’Asie du Sud-Est et l’Amérique Latine ;
+- l’appui institutionnel (soutien aux collectivités territoriales en matière de gouvernance locale, de renforcement des capacités de gestion et de formation des cadres et des élus, d’assistance à la maîtrise d’ouvrage locale) pour l’Afrique, la Méditerranée, l’Asie du Sud-Est et l’Amérique Latine ;
 
-— le développement économique tant des pays partenaires que des territoires français ;
+- le développement économique tant des pays partenaires que des territoires français ;
 
-— la lutte contre le changement climatique (agriculture, développement urbain, eau, déchets, biodiversité…) ;
+- la lutte contre le changement climatique (agriculture, développement urbain, eau, déchets, biodiversité…) ;
 
-— la mobilité des jeunes.
+- la mobilité des jeunes.
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 D’une manière générale, les thématiques éligibles aux appels à projets annuels et triennaux sont :
 
-— développement rural, agriculture et sécurité alimentaire ;
+- développement rural, agriculture et sécurité alimentaire ;
 
-— eau et assainissement, gestion des déchets ;
+- eau et assainissement, gestion des déchets ;
 
-— tourisme, patrimoine ;
+- tourisme, patrimoine ;
 
-— coopération dans le domaine du numérique ;
+- coopération dans le domaine du numérique ;
 
-— services publics locaux ;
+- services publics locaux ;
 
-— francophonie ;
+- francophonie ;
 
-— mobilité des jeunes et formation professionnelle ;
+- mobilité des jeunes et formation professionnelle ;
 
-— égalité femmes-hommes et droits des femmes ;
+- égalité femmes-hommes et droits des femmes ;
 
-— environnement et énergies renouvelables ;
+- environnement et énergies renouvelables ;
 
-— développement économique local.
+- développement économique local.
 
 Par ailleurs, des fonds spécifiques de soutien aux coopérations décentralisées sont mis en œuvre. Il s’agit notamment du soutien aux Réseaux régionaux de coopération internationale qui agissent comme dispositifs régionaux de concertation. Le dispositif État/Pays de la Loire a pris fin à l’initiative de la région en 2016.
 
@@ -2462,15 +2466,15 @@ Dons projets (AFD, FSP et ONG) : (AE : 367 292 717 €, CP : 337 117 377 €)
 
 Les crédits dédiés aux dons-projets s’élèvent à 367 M€ en AE et 337 M€ en CP. Le financement des instruments des dons-projets est réparti comme suit :
 
-— Pour les subventions des projets de l’AFD : 246 292 717 € en AE et 226 992 477 € en CP :
+- Pour les subventions des projets de l’AFD : 246 292 717 € en AE et 226 992 477 € en CP :
 
-– dont 2 918 310 € pour la prise en charge des ETI dans le cadre du transfert de la gouvernance aux partenaires de la DGM (l’autre partie des ETI transférés aux opérateurs (Expertise France) est mentionnée plus haut) ;
+- dont 2 918 310 € pour la prise en charge des ETI dans le cadre du transfert de la gouvernance aux partenaires de la DGM (l’autre partie des ETI transférés aux opérateurs (Expertise France) est mentionnée plus haut) ;
 
-– dont 7 500 000 € fléchés sur les actions s’inscrivant dans le continuum humanitaire-stabilisation-développement dans le cadre de la stratégie d’intervention de la France dans les États fragiles.
+- dont 7 500 000 € fléchés sur les actions s’inscrivant dans le continuum humanitaire-stabilisation-développement dans le cadre de la stratégie d’intervention de la France dans les États fragiles.
 
-— Pour les subventions aux ONG gérées par l’AFD : 87 000 000 € en AE et 77 794 900 € en CP. L’année 2017 marque le doublement de ce canal d’acheminement par rapport à 2012, conformément à l’engagement du Président de la République. En effet, 45 M€ d’autorisations d’engagement étaient fléchées en 2012 pour des projets mis en œuvre par les ONG. En 2017, ce sera 90 M€ de subventions qui seront engagées, dont 3 M€ mis en œuvre par le centre de crise et de soutien (CDCS) ; ces crédits sont comptabilisés sur la dotation du FUH.
+- Pour les subventions aux ONG gérées par l’AFD : 87 000 000 € en AE et 77 794 900 € en CP. L’année 2017 marque le doublement de ce canal d’acheminement par rapport à 2012, conformément à l’engagement du Président de la République. En effet, 45 M€ d’autorisations d’engagement étaient fléchées en 2012 pour des projets mis en œuvre par les ONG. En 2017, ce sera 90 M€ de subventions qui seront engagées, dont 3 M€ mis en œuvre par le centre de crise et de soutien (CDCS) ; ces crédits sont comptabilisés sur la dotation du FUH.
 
-— Pour les projets FSP : 34 000 000 € en AE et 32 330 000 € en CP.
+- Pour les projets FSP : 34 000 000 € en AE et 32 330 000 € en CP.
 
 En raison de la phase de transition entre le FSP et le FSPI (présenté dans les éléments transversaux) permettant de préserver largement la continuité de notre action, il n’est pas possible à ce stade de présenter précisément la ventilation des crédits pour 2017. Cependant, les projets relevant du FSPI seront concentrés sur les 16 pays pauvres prioritaires9 (PPP, au moins 50 % des autorisations d’engagement), l’Afrique subsaharienne et les pays voisins de la Méditerranée (ASM).
 
@@ -2548,15 +2552,15 @@ Au sein du CDCS, la mission pour l’action humanitaire (MAH) est chargée de la
 
 Elle conduit des actions de plusieurs ordres :
 
-— interventions humanitaires d’urgence mises en œuvre par l’État ;
+- interventions humanitaires d’urgence mises en œuvre par l’État ;
 
-— expéditions de matériels humanitaires ;
+- expéditions de matériels humanitaires ;
 
-— mobilisation des moyens de l’État, et notamment : envoi de personnels de la sécurité civile et/ou du ministère de la Santé ;
+- mobilisation des moyens de l’État, et notamment : envoi de personnels de la sécurité civile et/ou du ministère de la Santé ;
 
-— délégations de crédits aux postes pour le financement d’actions humanitaires ponctuelles ;
+- délégations de crédits aux postes pour le financement d’actions humanitaires ponctuelles ;
 
-— subventions accordées à des ONG françaises et contributions fléchées aux agences onusiennes.
+- subventions accordées à des ONG françaises et contributions fléchées aux agences onusiennes.
 
 Par rapport aux moyens programmés en LFI 2016, les crédits du FUH dévolus à la MAH sont augmentés de 1 M€ afin de mettre en œuvre l’engagement du Président de la République de doubler sur la durée du quinquennat l’aide française transitant par les ONG, incluant celles qui œuvrent pour les urgences humanitaires. Cet engagement sera réalisé en 2017.
 
@@ -2569,11 +2573,11 @@ L’action de la MS est principalement concentrée sur les théâtres de crises 
 
 Cette logique d’amorçage se décline en plusieurs volets :
 
-—  la consolidation des institutions, afin de mettre les pays concernés en mesure de mener des politiques publiques répondant aux aspirations de la population et d’assurer un environnement suffisamment stable pour la mise en place de programmes de développement (gouvernance inclusive) ;
+- la consolidation des institutions, afin de mettre les pays concernés en mesure de mener des politiques publiques répondant aux aspirations de la population et d’assurer un environnement suffisamment stable pour la mise en place de programmes de développement (gouvernance inclusive) ;
 
-—  la promotion d’une réconciliation durable afin d’empêcher un retour des conflits (lutte contre l’impunité et justice transitionnelle, rôle des médias dans la prévention de l’extrémisme violent) ;
+- la promotion d’une réconciliation durable afin d’empêcher un retour des conflits (lutte contre l’impunité et justice transitionnelle, rôle des médias dans la prévention de l’extrémisme violent) ;
 
-—  la mise en place de projets à impact rapide ciblant l’accès aux services sociaux de base et la création d’activités génératrices de revenu, permettant à la population de toucher rapidement les dividendes de la paix.
+- la mise en place de projets à impact rapide ciblant l’accès aux services sociaux de base et la création d’activités génératrices de revenu, permettant à la population de toucher rapidement les dividendes de la paix.
 
 Aide alimentaire (37 122 950 € en AE=CP)
 

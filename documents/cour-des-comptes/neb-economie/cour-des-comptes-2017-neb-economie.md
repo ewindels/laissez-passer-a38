@@ -209,13 +209,9 @@ Parmi les cinq recommandations formulées par la Cour au titre de l’exécution
 
 En revanche, deux recommandations n’ont pas été mises en œuvre :
 
-- la n° 2 sur le transfert des aides à la presse du programme 134 vers
+- la n° 2 sur le transfert des aides à la presse du programme 134 vers le programme 180 du ministère de la culture ;
 
-le programme 180 du ministère de la culture ;
-
-- la n° 5 sur la clarification des responsabilités de chaque service dans
-
-le suivi de la dépense fiscale.
+- la n° 5 sur la clarification des responsabilités de chaque service dans le suivi de la dépense fiscale.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -268,9 +264,7 @@ En LFI 2017, cette mission représente 2,29 Md€ en AE et 1,88 Md€ en CP, don
 
 La mission se compose de quatre programmes budgétaires qui peuvent être classés en deux grandes catégories :
 
-- Des programmes « métiers » pérennes dans une logique
-
-directionnelle : les programmes 134, 220 et 305 ;
+- Des programmes « métiers » pérennes dans une logique directionnelle : les programmes 134, 220 et 305 ;
 
 - Un programme support dans une logique projet : le programme 343.
 
@@ -359,58 +353,38 @@ La mission Économie a connu plusieurs évolutions de périmètre en en 2017 qui
 
 Sur le programme 134, trois transferts en hors titre 2 (HT2) sont inscrits en PLF pour 2017 :
 
-- La mesure « sortante » du BOP portant les emplois et les crédits de
+- La mesure « sortante » du BOP portant les emplois et les crédits de la Commission de régulation de l’énergie (CRE) au 1er janvier 2017 vers le programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables sous la responsabilité du ministère de la transition énergétique et solidaire, pour 6,3 M€ en AE=CP ;
 
-la Commission de régulation de l’énergie (CRE) au 1er janvier 2017 vers le programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables sous la responsabilité du ministère de la transition énergétique et solidaire, pour 6,3 M€ en AE=CP ;
+- La mesure « entrante » comprenant la prise en charge de la rémunération des garanties publiques au commerce extérieur de la Coface gérées par BPIFrance Assurance Export à la place de la Coface pour 72,6 M€ en AE=CP, dépense précédemment imputée sur le compte État à la Coface;
 
-- La mesure « entrante » comprenant la prise en charge de la
-
-rémunération des garanties publiques au commerce extérieur de la Coface gérées par BPIFrance Assurance Export à la place de la Coface pour 72,6 M€ en AE=CP, dépense précédemment imputée sur le compte État à la Coface;
-
-- La mesure « entrante » en provenance du programme 345 - Service
-
-public de l'énergie, du ministère de la transition écologique et solidaire, pour la prise en charge du dispositif de compensation carbone en faveur des entreprises électro-intensives9 pour 116,7 M€ en AE=CP.
+- La mesure « entrante » en provenance du programme 345 - Service public de l'énergie, du ministère de la transition écologique et solidaire, pour la prise en charge du dispositif de compensation carbone en faveur des entreprises électro-intensives9 pour 116,7 M€ en AE=CP.
 
 Les crédits relatifs à l’économie sociale et solidaire (ESS) ont été placés sous la responsabilité du ministère de la transition écologique et solidaire courant 2017 tout en restant gérés budgétairement par les responsables des programmes 134 et 305. La majeure partie des crédits du BOP lui ont été transférés en 2018.
 
 Pour le titre 2 (T2) et les emplois (ETPT10), les transferts concernent :
 
-- La CRE au 1er janvier 2017 vers le programme 217 – Conduite et
+- La CRE au 1er janvier 2017 vers le programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables pour 12,9 M€ et 129 ETPT ;
 
-pilotage des politiques de l’écologie, du développement et de la mobilité durables pour 12,9 M€ et 129 ETPT ;
-
-- Le CGEIET en provenance du programme 218 – Conduite et
-
-pilotage des politiques économiques et financières pour 1,1 M€ et 8 ETPT ;
+- Le CGEIET en provenance du programme 218 – Conduite et pilotage des politiques économiques et financières pour 1,1 M€ et 8 ETPT ;
 
 [^9]: 9 Loi du 17 août 2015 relative à la transition énergétique pour la croissance verte 10 Equivalent temps plein travaillé (ETPT)
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-- Le renforcement du Comité économique des produits de santé vers
+- Le renforcement du Comité économique des produits de santé vers le programme 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de 0,1 M€ et 1 ETPT ;
 
-le programme 124 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative de 0,1 M€ et 1 ETPT ;
-
-- Le renfort de la dimension interministérielle des politiques en faveur
-
-du handicap vers le programme 129 - Coordination du travail gouvernemental pour 0,1 M€ et 1 ETPT.
+- Le renfort de la dimension interministérielle des politiques en faveur du handicap vers le programme 129 - Coordination du travail gouvernemental pour 0,1 M€ et 1 ETPT.
 
 Par amendement adopté en loi de finances pour 2017, une mesure de périmètre affecte le programme 134 de 0,2 M€ et 5 ETPT à la suite de la décentralisation de la gestion des fonds européens aux régions (FEDER).
 
 Sur le programme 220, trois transferts de T2 ont été réalisés en PLF pour 2017 :
 
-- La mesure « entrante » relative à la rémunération et des emplois
+- La mesure « entrante » relative à la rémunération et des emplois des élèves administrateurs et attachés statisticiens du Groupe national des écoles d’économie et statistique (GENES), en provenance du programme 192 - Recherche et enseignement supérieur en matière économique et industrielle pour 4,72 M€ et 113 ETPT (école nationale de la statistique et de l’administration économique (ENSAE) et école nationale de la statistique et de l'analyse de l'information (ENSAI)) 11 ;
 
-des élèves administrateurs et attachés statisticiens du Groupe national des écoles d’économie et statistique (GENES), en provenance du programme 192 - Recherche et enseignement supérieur en matière économique et industrielle pour 4,72 M€ et 113 ETPT (école nationale de la statistique et de l’administration économique (ENSAE) et école nationale de la statistique et de l'analyse de l'information (ENSAI)) 11 ;
+- La mesure « sortante » vers le programme 218 - Conduite et pilotages des politiques économiques et financières pour le transfert partiel d’activités financières du CPFi12-Insee vers celui du SG des MEF au 1er janvier 2017 pour 0,7 M€ et 12 ETPT ;
 
-- La mesure « sortante » vers le programme 218 - Conduite et
-
-pilotages des politiques économiques et financières pour le transfert partiel d’activités financières du CPFi12-Insee vers celui du SG des MEF au 1er janvier 2017 pour 0,7 M€ et 12 ETPT ;
-
-- La mesure « sortante » vers le programme 333 - Moyens mutualisés
-
-des administrations déconcentrées pour participer au renforcement des plates-formes régionales d’achats pour 0,1 M€ et 1 ETPT.
+- La mesure « sortante » vers le programme 333 - Moyens mutualisés des administrations déconcentrées pour participer au renforcement des plates-formes régionales d’achats pour 0,1 M€ et 1 ETPT.
 
 D’autres modifications sont intervenues pendant la gestion (cf. 1.2.2) et sont prévues au PLF pour 2018.
 
@@ -466,32 +440,22 @@ Concernant les dépenses hors titre 2, les crédits augmentent de 24,0 % en AE e
 
 Cette hausse des crédits HT2 s’explique par :
 
-- la compensation de la perte de recettes du fait de la mise en place de
-
-la gratuité des données publiques à compter du 1er janvier 2017 en application de la loi pour une République numérique du 7 octobre 2016. Pour compenser un montant de recettes estimées à 16,5 M€, la LFI 2017 prévoit des recettes résiduelles de 5,5 M€ par voie de fonds de concours et d’attribution de produits et un abondement budgétaire de 11 M€ ;
+- la compensation de la perte de recettes du fait de la mise en place de la gratuité des données publiques à compter du 1er janvier 2017 en application de la loi pour une République numérique du 7 octobre 2016. Pour compenser un montant de recettes estimées à 16,5 M€, la LFI 2017 prévoit des recettes résiduelles de 5,5 M€ par voie de fonds de concours et d’attribution de produits et un abondement budgétaire de 11 M€ ;
 
 [^16]: 16 Avec les transferts mentionnés au 1.1.1
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION ÉCONOMIE 21 -->
 
-- l’augmentation de la DFR (+ 2,9 M€) du fait de l’évolution du
+- l’augmentation de la DFR (+ 2,9 M€) du fait de l’évolution du périmètre du recensement, modifié chaque année dans les collectivités d’outre-mer qui font l’objet d’un recensement exhaustif tous les cinq ans. En 2017, la Polynésie Française et Mayotte ont été recensées (4 M€ en PLF pour 2017) ;
 
-périmètre du recensement, modifié chaque année dans les collectivités d’outre-mer qui font l’objet d’un recensement exhaustif tous les cinq ans. En 2017, la Polynésie Française et Mayotte ont été recensées (4 M€ en PLF pour 2017) ;
-
-- les dépenses engagées pour le déménagement de la direction
-
-générale de l’Insee de Malakoff à Montrouge (4,6 M€ en AE et 1,2 M€ en CP).
+- les dépenses engagées pour le déménagement de la direction générale de l’Insee de Malakoff à Montrouge (4,6 M€ en AE et 1,2 M€ en CP).
 
 Trois facteurs devaient permettre une baisse des dépenses :
 
-- l’augmentation du taux de réponse par Internet devait permettre de
+- l’augmentation du taux de réponse par Internet devait permettre de dégager une économie de 0,4 M€ en AE et 0,3 M€ en CP sur la DFR « métropole » effectivement consommée ;
 
-dégager une économie de 0,4 M€ en AE et 0,3 M€ en CP sur la DFR « métropole » effectivement consommée ;
-
-- une diminution du nombre de bulletins du recensement à saisir
-
-(- 1,6 M€) et celle des coûts de licence et de redevance par l’adoption de logiciels libres de droits (baisse de 0,7 M€ en CP).
+- une diminution du nombre de bulletins du recensement à saisir (- 1,6 M€) et celle des coûts de licence et de redevance par l’adoption de logiciels libres de droits (baisse de 0,7 M€ en CP).
 
 S’agissant des dépenses du titre 2, les hypothèses de prévision s'appuient sur un schéma d'emplois de - 97 ETP (comprenant les enquêteurs) hors transferts, soit + 13 ETPT avec le rattachement des élèves du GENES. Les crédits T2 sont en hausse de 1,5 % à périmètre courant et 0,3 % à périmètre constant.
 
@@ -501,9 +465,7 @@ Pour le programme 305, l’ensemble des crédits augmentent de 0,7 % en AE=CP. L
 
 En HT2, la légère baisse masque des évolutions contrastées selon les dispositifs :
 
-- la rémunération de la Banque de France, qui représente 90 % des
-
-crédits HT2 du programme, a été stabilisée à son niveau de 2016 en PLF 2017 (250,02 M€), toutefois l’adoption d’un amendement parlementaire en LFI pour 2017 qui a conduit à minorer ce montant à 249,16 M€ ;
+- la rémunération de la Banque de France, qui représente 90 % des crédits HT2 du programme, a été stabilisée à son niveau de 2016 en PLF 2017 (250,02 M€), toutefois l’adoption d’un amendement parlementaire en LFI pour 2017 qui a conduit à minorer ce montant à 249,16 M€ ;
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -512,9 +474,7 @@ crédits HT2 du programme, a été stabilisée à son niveau de 2016 en PLF 2017
 
 rémunération des instituts d’émission d’outre-mer (-5,5 %), subventions aux associations économiques (-7,7 %) et investissement immobilier (- 20 %) ;
 
-- 1 M€ a été ajouté au fonctionnement de l’administration centrale
-
-pour tenir compte des remboursements des mises à disposition de personnels, précédemment financés en gestion.
+- 1 M€ a été ajouté au fonctionnement de l’administration centrale pour tenir compte des remboursements des mises à disposition de personnels, précédemment financés en gestion.
 
 La budgétisation du titre 2 tient compte de l’impact du taux de change de l’euro sur les compléments de rémunérations versés aux agents du réseau international du Trésor, de l’augmentation de la valeur du point fonction publique (0,63 M€) et de l’application du PPCR (0,6 M€).
 
@@ -605,9 +565,7 @@ Sept mouvements règlementaires ont affecté les crédits votés. Trois sont à 
 
 180 - Presse et médias vers le programme 134. Il s’agit de la participation du ministère de la culture au financement de l’aide à la distribution et au transport de presse versée à la Poste24 ;
 
-- Un transfert « entrant » de 0,1 M€ en AE/CP de titre 2 et de 3 ETPT
-
-à partir du programme 147 – Politique de la ville pour assurer le remboursement par le ministère chargé de la ville des agents mis à disposition pour la mise en œuvre de la politique de la ville dans le cadre du dispositif des délégués du préfet ;
+- Un transfert « entrant » de 0,1 M€ en AE/CP de titre 2 et de 3 ETPT à partir du programme 147 – Politique de la ville pour assurer le remboursement par le ministère chargé de la ville des agents mis à disposition pour la mise en œuvre de la politique de la ville dans le cadre du dispositif des délégués du préfet ;
 
 - Un transfert « sortant » de 1 M€ en AE/CP à partir du programme
 
@@ -641,13 +599,9 @@ L’année 2017 a été marquée par le rattrapage de l’exécution de dépense
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-- 25 M€ au titre du marché de diffusion, avec Télédiffusion de France
+- 25 M€ au titre du marché de diffusion, avec Télédiffusion de France (TdF), d’un signal horaire 29pour assurer la continuité de service de ce signal au 1er janvier 2018 ;
 
-(TdF), d’un signal horaire 29pour assurer la continuité de service de ce signal au 1er janvier 2018 ;
-
-- 50 M€ au titre de l’aide aux transports apportée à la presse comme
-
-les années précédentes ;
+- 50 M€ au titre de l’aide aux transports apportée à la presse comme les années précédentes ;
 
 - 17,1 M€ au titre de l’engagement du nouveau bail de l’ARCEP.
 
@@ -935,17 +889,11 @@ Source : Cour des comptes d’après données CBCM
 
 Sur le programme 13440, le plafond d’emplois est passé de 5 214 ETPT en LFI 2016 à 5 074 ETPT en LFI 2017. Cette réduction de 140 ETPT résulte de plusieurs facteurs :
 
-- l’impact du schéma d’emplois, soit -86 ETPT dont -38 au titre de
+- l’impact du schéma d’emplois, soit -86 ETPT dont -38 au titre de l’extension en année pleine des suppressions figurant en PAP 2016 ;
 
-l’extension en année pleine des suppressions figurant en PAP 2016 ;
+- l’effet des mesures de périmètre à hauteur de +7 ETPT au titre du recrutement des apprentis en application du plan de développement de l’apprentissage dans la fonction publique de l’État ;
 
-- l’effet des mesures de périmètre à hauteur de +7 ETPT au titre du
-
-recrutement des apprentis en application du plan de développement de l’apprentissage dans la fonction publique de l’État ;
-
-- une correction technique de +67 ETPT pour tenir compte d’une
-
-erreur matérielle figurant en PAP 2016 concernant l’impact du schéma d’emplois 2016 ;
+- une correction technique de +67 ETPT pour tenir compte d’une erreur matérielle figurant en PAP 2016 concernant l’impact du schéma d’emplois 2016 ;
 
 - les transferts « sortants » de -128 ETPT à destination du programme
 
@@ -1568,13 +1516,9 @@ Hors CICE63 et hors exonérations de la TTF64, les dépenses fiscales 2017 de la
 
 La hausse de l’estimation 2017 est due au dynamisme des dépenses fiscales plus important qu’anticipé, en particulier :
 
-- les dépenses fiscales n° 820 201 et n° 820 202 relatives à
+- les dépenses fiscales n° 820 201 et n° 820 202 relatives à l’application de taux réduits de contribution au service public de l’électricité (CSPE) qui sont en hausse respectivement de 98 % et 29 %, soit un total de +172 M€. Le coût final de ces dépenses est notamment majoré par de nombreuses demandes de remboursement déposé a posteriori ;
 
-l’application de taux réduits de contribution au service public de l’électricité (CSPE) qui sont en hausse respectivement de 98 % et 29 %, soit un total de +172 M€. Le coût final de ces dépenses est notamment majoré par de nombreuses demandes de remboursement déposé a posteriori ;
-
-- la dépense fiscale n° 730 221 relative au taux de 10 % applicable
-
-aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques (+215 M€ ; hausse de 9 %) et la dépense fiscale n° 400 202 relative à la réduction d’impôt au titre des investissements au capital des PME (+105 M€, hausse de 19 %).
+- la dépense fiscale n° 730 221 relative au taux de 10 % applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques (+215 M€ ; hausse de 9 %) et la dépense fiscale n° 400 202 relative à la réduction d’impôt au titre des investissements au capital des PME (+105 M€, hausse de 19 %).
 
 Ces augmentations ne sont pas compensées par la revue à la baisse de l’estimation du coût de certaines dépenses fiscales, dont la baisse de 56 %, soit -570 M€, de l’estimation du coût de la dépense fiscale n° 210 204 relative à la déduction exceptionnelle supplémentaire du résultat imposable de 40 % du prix de revient de certaines immobilisations productives. Les entreprises peuvent amortir leurs biens d’équipement à hauteur de 140 % de leur valeur, ce qui leur procure à la fois un avantage de trésorerie et de rendement. Initialement mise en place pour un an à compter du 15 avril 2015, cette mesure a été prolongée en 2016 pour s’appliquer aux investissements commandés avant le 14 avril 2017, dans les deux cas sans réduction en contrepartie d’une autre dépense fiscale, comme le mentionne la Cour dans le rapport sur le budget de l’État en 2016. Les annonces successives et tardives de reconduite du dispositif ont pesé sur la visibilité des entreprises sur ce dispositif et limité sa portée.
 
@@ -1804,13 +1748,9 @@ Par ailleurs, lors de la création de l’Agence du numérique en 2014, il a ét
 
 Dans son rapport de l’an dernier, la Cour avait critiqué les objectifs et les indicateurs de la mission Économie, tant dans leur définition que dans leur suivi. Sans qu’il soit besoin de répéter ici intégralement ces critiques, rappelons-en les principaux constats :
 
-- les indicateurs apparaissaient trop peu représentatifs des actions
+- les indicateurs apparaissaient trop peu représentatifs des actions portées par les programmes et de la qualité des services rendus. Ils étaient souvent trop généraux dans leur définition (exemple de l’indicateur Doing Business de la Banque mondiale) ou trop partiels et ne couvrant pas complètement le champ de leurs programmes.
 
-portées par les programmes et de la qualité des services rendus. Ils étaient souvent trop généraux dans leur définition (exemple de l’indicateur Doing Business de la Banque mondiale) ou trop partiels et ne couvrant pas complètement le champ de leurs programmes.
-
-- un suivi insuffisant était également relevé : trop peu de
-
-conséquences semblaient tirées par les gestionnaires de programmes lorsque les indicateurs mesuraient une faible performance et l’allocation budgétaire sur les actions pour une année semblait peu influencée par les résultats des indicateurs des années précédentes.
+- un suivi insuffisant était également relevé : trop peu de conséquences semblaient tirées par les gestionnaires de programmes lorsque les indicateurs mesuraient une faible performance et l’allocation budgétaire sur les actions pour une année semblait peu influencée par les résultats des indicateurs des années précédentes.
 
 L’exécution 2017 n’a pas contribué à corriger ces critiques, les indicateurs étant restés identiques dans le cadre de la planification triennale. En outre, l’administration a souhaité dans certains cas justifier le manque d’adéquation entre objectifs, indicateurs et allocation budgétaire (cf. infra cas du programme 134 notamment).
 
@@ -1892,38 +1832,26 @@ Source : Minefi, Cour des Comptes
 
 Alors que ces objectifs et indicateurs suscitaient la satisfaction, l’administration annonce qu’ils sont profondément remaniés à partir de cette année et pour toute la programmation triennale 2018-2020. Le premier, portant sur les délais de diffusion des statistiques, est le seul conservé. Les trois suivants sont supprimés, pour des motifs variables :
 
-- s’agissant du pourcentage des communes respectant les délais du
+- s’agissant du pourcentage des communes respectant les délais du recensement, parce qu’il est régulièrement atteint à 100 % ;
 
-recensement, parce qu’il est régulièrement atteint à 100 % ;
+- pour le temps médian consacré par les entreprises à répondre aux enquêtes sectorielles, parce qu’il est stable sur plusieurs années. Ce motif est surprenant : est-ce à dire que les pouvoirs publics considèrent comme satisfaisant le temps médian consacré par les entreprises à répondre aux enquêtes sectorielles ? Qu’il est à un étiage impossible à réduire ? Plutôt qu’une approche aussi compliquée, il serait plus judicieux d’interroger les entreprises elles-mêmes pour savoir si elles jugent supportable le temps qu’elles y consacrent ;
 
-- pour le temps médian consacré par les entreprises à répondre aux
-
-enquêtes sectorielles, parce qu’il est stable sur plusieurs années. Ce motif est surprenant : est-ce à dire que les pouvoirs publics considèrent comme satisfaisant le temps médian consacré par les entreprises à répondre aux enquêtes sectorielles ? Qu’il est à un étiage impossible à réduire ? Plutôt qu’une approche aussi compliquée, il serait plus judicieux d’interroger les entreprises elles-mêmes pour savoir si elles jugent supportable le temps qu’elles y consacrent ;
-
-- sur l’efficience de l’enquête emploi continu, l’administration
-
-souligne que cet indicateur « a subi ces dernières années beaucoup de perturbations externes liées à des évolutions législatives (changement du statut des enquêteurs) ou des événements extérieurs (prescription complémentaire d’Eurostat) qui rendent difficile l’interprétation des résultats ».
+- sur l’efficience de l’enquête emploi continu, l’administration souligne que cet indicateur « a subi ces dernières années beaucoup de perturbations externes liées à des évolutions législatives (changement du statut des enquêteurs) ou des événements extérieurs (prescription complémentaire d’Eurostat) qui rendent difficile l’interprétation des résultats ».
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
 Deux nouveaux indicateurs sont introduits à compter de 2018 afin d’inscrire la démarche de performance de l’Insee en cohérence avec les orientations de son plan stratégique « Insee horizon 2025 » :
 
-- « Développer la dématérialisation des enquêtes dans le but
+- « Développer la dématérialisation des enquêtes dans le but d’alléger la charge de réponses des enquêtés, de gagner en qualité et de réduire les coûts »
 
-d’alléger la charge de réponses des enquêtés, de gagner en qualité et de réduire les coûts »
-
-- « Faire parler les chiffres de l’Insee et aller au-devant de tous les
-
-publics »
+- « Faire parler les chiffres de l’Insee et aller au-devant de tous les publics »
 
 Les indicateurs associés sont respectivement :
 
 - « L’utilisation par l’Insee de la collecte en ligne des enquêtes »
 
-- « L’appréciation par les utilisateurs du site insee.fr quant à la
-
-pertinence des données qui y figurent »
+- « L’appréciation par les utilisateurs du site insee.fr quant à la pertinence des données qui y figurent »
 
 La Cour formule trois observations sur cette évolution des objectifs et indicateurs du programme 220 à compter de 2018 :
 
@@ -1942,21 +1870,13 @@ Les objectifs et les indicateurs du programme 305 sont précis et documentés. I
 
 Les principales observations (cf. tableau infra) sont les suivantes :
 
-- la croissance effective en 2017 (1,9 %) a été sensiblement plus forte
+- la croissance effective en 2017 (1,9 %) a été sensiblement plus forte que prévu (1,5 %), mais la DGT fait valoir à juste titre que sa prévision initiale était déjà considérée comme optimiste par la plupart des économistes, en ce compris le Haut conseil des finances publiques ;
 
-que prévu (1,5 %), mais la DGT fait valoir à juste titre que sa prévision initiale était déjà considérée comme optimiste par la plupart des économistes, en ce compris le Haut conseil des finances publiques ;
+- la dépense fiscale s’est révélée 3,1 Md€ plus élevée que prévu (93 Md€ au lieu de 89,9 Md€ soit un écart de +3,4 %), ce qui s’expliquerait pour 1/3 par les changements de méthode et les nouvelles mesures en cours d’exercice, et pour 2/3 par un plus fort dynamisme de certains dispositifs, notamment le CICE (+0,4 Md€), les réductions d’impôt sur les brevets (+0,3 Md€), sur le mécénat (+0,3 Md€), sur les industries électro-intensives (+0,2 Md€) ou encore le crédit impôt recherche (+0,2 Md€). Mais un écart de 3,4 % sur une telle prévision, qui repose sur le comportement des agents économiques, paraît acceptable ;
 
-- la dépense fiscale s’est révélée 3,1 Md€ plus élevée que prévu
+- la production des instructions fiscales a légèrement fléchi, la proportion d’instructions respectant le délai de 6 mois à partir de l’entrée en vigueur des mesures baissant à 66,7 %, contre une cible de 70 %. Mais durant l’année 2017, la DLF a été fortement sollicitée par la mise en place du prélèvement à la source, l’évaluation des mesures proposées par les candidats à la présidentielle puis la mise en œuvre des décisions du nouveau gouvernement. En réalité, le dépassement de délai n’est que de quelques jours ou semaines. On peut donc considérer que la DLF a atteint son objectif ;
 
-(93 Md€ au lieu de 89,9 Md€ soit un écart de +3,4 %), ce qui s’expliquerait pour 1/3 par les changements de méthode et les nouvelles mesures en cours d’exercice, et pour 2/3 par un plus fort dynamisme de certains dispositifs, notamment le CICE (+0,4 Md€), les réductions d’impôt sur les brevets (+0,3 Md€), sur le mécénat (+0,3 Md€), sur les industries électro-intensives (+0,2 Md€) ou encore le crédit impôt recherche (+0,2 Md€). Mais un écart de 3,4 % sur une telle prévision, qui repose sur le comportement des agents économiques, paraît acceptable ;
-
-- la production des instructions fiscales a légèrement fléchi,
-
-la proportion d’instructions respectant le délai de 6 mois à partir de l’entrée en vigueur des mesures baissant à 66,7 %, contre une cible de 70 %. Mais durant l’année 2017, la DLF a été fortement sollicitée par la mise en place du prélèvement à la source, l’évaluation des mesures proposées par les candidats à la présidentielle puis la mise en œuvre des décisions du nouveau gouvernement. En réalité, le dépassement de délai n’est que de quelques jours ou semaines. On peut donc considérer que la DLF a atteint son objectif ;
-
-- les services économiques de la DGT ont légèrement dépassé leurs
-
-objectifs de mise à disposition d’information (92 % pour une cible à 90 %) ;
+- les services économiques de la DGT ont légèrement dépassé leurs objectifs de mise à disposition d’information (92 % pour une cible à 90 %) ;
 
 - quant au traitement des dossiers de surendettement par la Banque de
 
@@ -2102,21 +2022,13 @@ Recommandation n° 1 : formaliser, dans le cadre du prochain triennal ou quinque
 
 Mise en œuvre en cours : les responsables administratifs de la mission Économie estiment que cette recommandation a commencé à être mise en œuvre en 2017 de quatre façons :
 
-- les différentes enceintes de décision budgétaire (conférences
+- les différentes enceintes de décision budgétaire (conférences techniques, conférences de budgétisation, conférences fiscales et conférence de répartition) s’appuieraient davantage sur l’expérience des responsables de missions et de programmes ;
 
-techniques, conférences de budgétisation, conférences fiscales et conférence de répartition) s’appuieraient davantage sur l’expérience des responsables de missions et de programmes ;
+- l’élaboration des documents budgétaires (PAP et RAP) aurait permis de formaliser la réflexion globale sur les orientations stratégiques ;
 
-- l’élaboration des documents budgétaires (PAP et RAP) aurait
+- l’élaboration du budget quinquennal 2018-2022 aurait permis de procéder à une large revue des dispositifs existants ;
 
-permis de formaliser la réflexion globale sur les orientations stratégiques ;
-
-- l’élaboration du budget quinquennal 2018-2022 aurait permis de
-
-procéder à une large revue des dispositifs existants ;
-
-- le processus « Action publique 2022 » piloté par trois co-présidents
-
-rapportant directement au Premier Ministre et impliquant de nombreux rapporteurs indépendants et les services des ministères concernés, permettrait d’approfondir encore cette démarche.
+- le processus « Action publique 2022 » piloté par trois co-présidents rapportant directement au Premier Ministre et impliquant de nombreux rapporteurs indépendants et les services des ministères concernés, permettrait d’approfondir encore cette démarche.
 
 Les trois premières affirmations ne convainquent que partiellement, car elles sont en grande partie la répétition de processus existant depuis déjà plusieurs années dans le cadre de la LOLF. En revanche, la dernière concernant « Action publique 2022 » est une véritable innovation, conduite avec un souci prononcé de révision des politiques publiques et une exigence accrue de justification des programmes. La Cour peut donc considérer que cette démarche, propre au début d’un quinquennat, correspond bien à l’attente d’une révision stratégique des programmes.
 

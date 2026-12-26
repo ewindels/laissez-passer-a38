@@ -1179,9 +1179,7 @@ Ces crédits sont dédiés au fonctionnement du Haut Conseil de la santé publiq
 
 Jakob et à financer des indemnisations suite à des décisions de justice (2,8 M€ en AE et 2,78 M€ en CP) ;
 
-- de contentieux liés aux autorisations d’ouvertures de pharmacies et de laboratoires et à la sectorisation psychiatrique
-
-(2,28 M€ en AE et CP).
+- de contentieux liés aux autorisations d’ouvertures de pharmacies et de laboratoires et à la sectorisation psychiatrique (2,28 M€ en AE et CP).
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLR 2013 -->

@@ -131,8 +131,6 @@ Député
 
 é
 
-——
-
 Voir
 
 les numéros :
@@ -612,7 +610,7 @@ Article 2 Indexation du barème de l’impôt sur le revenu et des grilles de ta
 
 I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
-● Le présent article procède à l’indexation sur l’inflation du barème de l’impôt sur le revenu (IR). Les différentes limites de chacune des tranches sont ainsi revalorisées de 1,6 %, soit l’évolution prévisionnelle de l’indice des prix à la consommation hors tabac en 2018 par rapport à 2017.
+- Le présent article procède à l’indexation sur l’inflation du barème de l’impôt sur le revenu (IR). Les différentes limites de chacune des tranches sont ainsi revalorisées de 1,6 %, soit l’évolution prévisionnelle de l’indice des prix à la consommation hors tabac en 2018 par rapport à 2017.
 
 La revalorisation des tranches du barème de l’IR emporte automatiquement celle des différents montants qui sont indexés chaque année comme la limite supérieure de la première tranche du barème et qui conditionnent, selon les cas, une exonération, une minoration d’impôt ou le plafonnement d’un avantage en impôt, par exemple, le plafond de la déduction forfaitaire de 10 % au titre des frais professionnels ou le plafond de l’abattement de 10 % sur les pensions.
 
@@ -625,7 +623,7 @@ Le montant de la décote et les plafonds de l’avantage retiré de l’applicat
 
 du quotient familial par demi-part de droit commun est ainsi porté de 1 527 euros à 1 551 euros.
 
-● Le présent article procède également à des ajustements des grilles de taux qui seront appliquées, dès le 1er janvier 2019 pour la mise en œuvre du prélèvement à la source. Ces grilles dites de taux « par défaut » seront utilisées soit à la demande du contribuable, soit lorsque le débiteur ne disposera pas du taux individualisé ou que l’administration fiscale ne sera pas en mesure de transmettre au débiteur un taux suffisamment « à jour » de la situation du contribuable. Les deux grilles spécifiques, qui tiennent compte des effets de la réduction d’impôt de 30 % ou de 40 % selon les cas, applicables pour les contribuables domiciliés en Guadeloupe, à La Réunion et en Martinique, d’une part, et en Guyane et à Mayotte, d’autre part, sont également revalorisées.
+- Le présent article procède également à des ajustements des grilles de taux qui seront appliquées, dès le 1er janvier 2019 pour la mise en œuvre du prélèvement à la source. Ces grilles dites de taux « par défaut » seront utilisées soit à la demande du contribuable, soit lorsque le débiteur ne disposera pas du taux individualisé ou que l’administration fiscale ne sera pas en mesure de transmettre au débiteur un taux suffisamment « à jour » de la situation du contribuable. Les deux grilles spécifiques, qui tiennent compte des effets de la réduction d’impôt de 30 % ou de 40 % selon les cas, applicables pour les contribuables domiciliés en Guadeloupe, à La Réunion et en Martinique, d’une part, et en Guyane et à Mayotte, d’autre part, sont également revalorisées.
 
 Les montants de chacune de ces trois grilles sont augmentés, par application d’un coefficient de 1,02616. Le présent article prévoit, en outre, qu’elles seront désormais révisées chaque année dans la même proportion que la limite supérieure de la première tranche du barème de l’IR.
 
@@ -658,7 +656,7 @@ A.  ÉTAT DU DROIT
 
 Organisé autour des notions de résidence fiscale et de source du revenu, notre système fiscal est profondément marqué par le principe de territorialité. À la différence d’autres systèmes fiscaux, le principe de nationalité n’est pas pertinent pour déterminer l’assujettissement d’une personne au droit fiscal français.
 
-● Sont ainsi redevables de l’impôt les personnes qui ont leur résidence fiscale en France. Aux termes de l’article 4 B du code général des impôts (CGI), sont considérées comme ayant leur domicile fiscal en France, les personnes qui :
+- Sont ainsi redevables de l’impôt les personnes qui ont leur résidence fiscale en France. Aux termes de l’article 4 B du code général des impôts (CGI), sont considérées comme ayant leur domicile fiscal en France, les personnes qui :
 
 - ont leur foyer ou leur lieu de séjour principal en France ;
 
@@ -668,9 +666,9 @@ Organisé autour des notions de résidence fiscale et de source du revenu, notre
 
 Les agents de l’État exerçant leurs fonctions ou chargés de mission dans un pays où ils ne sont pas soumis à un impôt personnel sur l’ensemble de leurs revenus sont également considérés comme étant fiscalement domiciliés en France.
 
-● Le critère lié à la source du revenu implique que les personnes qui ne sont pas fiscalement domiciliées en France ne sont redevables de l’impôt qu’à raison de leurs seuls revenus de source française, c’est-à-dire ceux qui sont effectués ou réalisés en France.
+- Le critère lié à la source du revenu implique que les personnes qui ne sont pas fiscalement domiciliées en France ne sont redevables de l’impôt qu’à raison de leurs seuls revenus de source française, c’est-à-dire ceux qui sont effectués ou réalisés en France.
 
-● Sont également redevables de l’IR les personnes de nationalité française ou étrangère, ayant ou non leur domicile fiscal en France, qui perçoivent ou réalisent des bénéfices ou revenus dont l’imposition est attribuée à la France, en application d’une convention internationale visant à éviter les doubles impositions.
+- Sont également redevables de l’IR les personnes de nationalité française ou étrangère, ayant ou non leur domicile fiscal en France, qui perçoivent ou réalisent des bénéfices ou revenus dont l’imposition est attribuée à la France, en application d’une convention internationale visant à éviter les doubles impositions.
 
 <!-- p. 22 -->
 <!-- entete-page: — 22 — -->
@@ -708,9 +706,9 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Depuis le 1er janvier 2017, les indemnités de fonction perçues par les élus locaux mentionnées au I de l’article 80 undecies du CGI sont imposables à l’IR suivant les règles applicables aux traitements et salaires, conformément à la réforme introduite dans la loi de finances pour 2017 (1). La possibilité qui était offerte aux élus locaux, avant 2017, d’opter pour une imposition selon les règles applicables aux traitements et salaires en lieu et place de la retenue à la source spécifique prévue à l’article 204-0 bis du CGI est désormais la modalité d’imposition de droit commun.
+- Depuis le 1er janvier 2017, les indemnités de fonction perçues par les élus locaux mentionnées au I de l’article 80 undecies du CGI sont imposables à l’IR suivant les règles applicables aux traitements et salaires, conformément à la réforme introduite dans la loi de finances pour 2017 (1). La possibilité qui était offerte aux élus locaux, avant 2017, d’opter pour une imposition selon les règles applicables aux traitements et salaires en lieu et place de la retenue à la source spécifique prévue à l’article 204-0 bis du CGI est désormais la modalité d’imposition de droit commun.
 
-● En application du 1° de l’article 81 du CGI, les allocations spéciales pour frais professionnels sont exonérées d’impôt lorsqu’elles sont utilisées conformément à leur objet, c’est-à-dire lorsqu’elles couvrent des frais inhérents à la fonction ou à l’emploi. La preuve de la conformité de l’utilisation de ces allocations à leur objet doit pouvoir être apportée par le contribuable, sur demande de l’administration.
+- En application du 1° de l’article 81 du CGI, les allocations spéciales pour frais professionnels sont exonérées d’impôt lorsqu’elles sont utilisées conformément à leur objet, c’est-à-dire lorsqu’elles couvrent des frais inhérents à la fonction ou à l’emploi. La preuve de la conformité de l’utilisation de ces allocations à leur objet doit pouvoir être apportée par le contribuable, sur demande de l’administration.
 
 Par exception, certaines allocations, limitativement énumérées à l’article 81 du CGI sont réputées être utilisées conformément à leur objet. Il en est ainsi des indemnités de fonction perçues par les élus locaux en application du code général des collectivités territoriales (CGCT), à concurrence d’un montant égal à l’indemnité versée aux maires des communes de moins de 500 habitants en cas de mandat unique ou, en cas de cumul de mandats, à une fois et demie ce même montant.
 
@@ -723,13 +721,13 @@ Au 1er février 2017, le montant de l’indemnité versée aux maires des commun
 
 B.  DISPOSITIF PROPOSÉ
 
-● À l’initiative de M. Charles Guené (LR) et de plusieurs de ses collègues, le Sénat a, dans un premier temps, adopté, avec un avis favorable de la commission des finances et un avis défavorable du Gouvernement, un amendement portant le montant de l’abattement sur le revenu des élus locaux à 125 % de l’indemnité versée aux maires des communes de moins de 1 000 habitants, quel que soit le nombre de mandats locaux.
+- À l’initiative de M. Charles Guené (LR) et de plusieurs de ses collègues, le Sénat a, dans un premier temps, adopté, avec un avis favorable de la commission des finances et un avis défavorable du Gouvernement, un amendement portant le montant de l’abattement sur le revenu des élus locaux à 125 % de l’indemnité versée aux maires des communes de moins de 1 000 habitants, quel que soit le nombre de mandats locaux.
 
 Le montant de l’avantage fiscal est ainsi plus que doublé : l’indemnité versée aux maires des communes de moins de 1 000 habitants s’élevant à 1 199 euros bruts mensuels, cela porte le plafond de l’abattement à 1 498 euros (125 % de 1 199) mensuels, soit 17 985 euros annuels.
 
 Le coût associé au dispositif n’est pas indiqué.
 
-● Demandée par la commission des finances, la seconde délibération sur le présent article a conduit le Sénat à modifier, dans un second temps, le dispositif initialement adopté. Présenté par le rapporteur général au nom de la commission des finances, le nouveau dispositif prévoit :
+- Demandée par la commission des finances, la seconde délibération sur le présent article a conduit le Sénat à modifier, dans un second temps, le dispositif initialement adopté. Présenté par le rapporteur général au nom de la commission des finances, le nouveau dispositif prévoit :
 
 - de conserver, sauf dispositions contraires, le droit existant : le principe, posé au premier alinéa du 1° de l’article 81, de l’exonération d’impôt des indemnités de fonction et les plafonds actuellement en vigueur (montant de l’indemnité versée aux maires des communes de moins de 500 habitants, montant multiplié par 1,5 en cas de cumul des mandats) sont donc rétablis ;
 
@@ -911,7 +909,7 @@ A.  ÉTAT DU DROIT
 
 Si les conseillers municipaux ne bénéficient pas, par principe, d’un remboursement de leurs frais de déplacement, certains frais peuvent être pris en charge par leurs collectivités.
 
-● Sont ainsi remboursés, conformément à l’article L. 2123-18 du CGCT, les frais de transport engagés par les conseillers municipaux lorsque ceux-ci sont occasionnés par l’exécution d’un mandat spécial.
+- Sont ainsi remboursés, conformément à l’article L. 2123-18 du CGCT, les frais de transport engagés par les conseillers municipaux lorsque ceux-ci sont occasionnés par l’exécution d’un mandat spécial.
 
 Construite et précisée par la jurisprudence, la notion de mandat spécial s’applique uniquement aux missions qui sont accomplies « avec l’autorisation du conseil municipal dans l’intérêt des affaires communales, à l’exclusion seulement de celles qui incombent en vertu d’une obligation expresse » (1).
 
@@ -919,7 +917,7 @@ Le mandat spécial, qui exclut donc les activités courantes de l’élu, doit c
 
 Les frais exposés font alors l’objet d’un remboursement forfaitaire, dans la limite du montant des indemnités journalières allouées à cet effet aux fonctionnaires de l’État. Les dépenses relatives aux transports sont remboursées sur présentation d’un justificatif.
 
-● Les frais de déplacement et de séjour engagés par les conseillers municipaux pour se rendre à des réunions dans des instances ou organismes où ils représentent leur commune, lorsque celles-ci se tiennent hors de la commune font également l’objet d’un remboursement, conformément à l’article L. 2123-18-1 du CGCT.
+- Les frais de déplacement et de séjour engagés par les conseillers municipaux pour se rendre à des réunions dans des instances ou organismes où ils représentent leur commune, lorsque celles-ci se tiennent hors de la commune font également l’objet d’un remboursement, conformément à l’article L. 2123-18-1 du CGCT.
 
 (1) Conseil d’État, 24 mars 1950, Sieur Maurice.
 
@@ -957,7 +955,7 @@ A.  ÉTAT DU DROIT
 
 \1.  Deux régimes d’exonération pour encourager la location d’une partie de son habitation principale
 
-● Le I de l’article 35 bis du CGI prévoit que les personnes qui louent ou sous-louent en meublé une ou plusieurs pièces de leur habitation principale sont exonérées de l’IR pour les produits de cette location. Cette exonération, qui porte sur la totalité des produits de la location, est conditionnée au respect simultané de plusieurs critères :
+- Le I de l’article 35 bis du CGI prévoit que les personnes qui louent ou sous-louent en meublé une ou plusieurs pièces de leur habitation principale sont exonérées de l’IR pour les produits de cette location. Cette exonération, qui porte sur la totalité des produits de la location, est conditionnée au respect simultané de plusieurs critères :
 
 - les pièces mises en location doivent faire partie de la résidence principale du bailleur ; elles ne doivent donc pas être des logements indépendants de l’habitation principale ;
 
@@ -972,7 +970,7 @@ Dans les autres cas, si les loyers ne sont pas strictement encadrés, le caract�
 <!-- p. 34 -->
 <!-- entete-page: — 34 — -->
 
-● Le II de l’article 35 bis précité introduit un second régime d’exonération en faveur des personnes qui mettent de façon habituelle une ou plusieurs pièces de leur habitation principale à la disposition du public. L’avantage fiscal associé est, depuis le 1er janvier 2001, limité à 760 euros par an. Au-delà de ce plafond, les produits tirés de la location sont intégralement soumis à l’IR. Cette exonération ne peut se cumuler avec celle prévue à l’article 50-0 du CGI liée au régime des micro-entreprises.
+- Le II de l’article 35 bis précité introduit un second régime d’exonération en faveur des personnes qui mettent de façon habituelle une ou plusieurs pièces de leur habitation principale à la disposition du public. L’avantage fiscal associé est, depuis le 1er janvier 2001, limité à 760 euros par an. Au-delà de ce plafond, les produits tirés de la location sont intégralement soumis à l’IR. Cette exonération ne peut se cumuler avec celle prévue à l’article 50-0 du CGI liée au régime des micro-entreprises.
 
 Introduite pour favoriser le développement du parc de chambres d’hôtes, cette disposition s’applique à tous les particuliers qui louent ou sous-louent à titre habituel leur habitation principale, sans distinction selon la nature de la clientèle ou la durée de la location.
 
@@ -1042,7 +1040,7 @@ A.  ÉTAT DU DROIT : UN TRAITEMENT FISCAL VARIABLE DES PRIMES
 
 VERSÉES AUX MÉDAILLÉS OLYMPIQUES ET PARALYMPIQUES
 
-● Le traitement fiscal des primes versées aux athlètes ayant obtenu une médaille aux Jeux olympiques et paralympiques a souvent varié. Le principe de l’exonération d’impôt des primes versées aux médaillés, introduit en 1992, à l’occasion des jeux d’été de Barcelone et d’hiver d’Albertville, a prévalu jusqu’à ceux de Pékin en 2008.
+- Le traitement fiscal des primes versées aux athlètes ayant obtenu une médaille aux Jeux olympiques et paralympiques a souvent varié. Le principe de l’exonération d’impôt des primes versées aux médaillés, introduit en 1992, à l’occasion des jeux d’été de Barcelone et d’hiver d’Albertville, a prévalu jusqu’à ceux de Pékin en 2008.
 
 Depuis 2010, ces primes sont fiscalisées mais les sportifs concernés bénéficient, depuis la loi finances pour 2016 (1), d’un dispositif pérenne d’étalement du paiement de l’impôt sur quatre années, codifié à l’article 163-0 A ter du CGI.
 
@@ -1053,7 +1051,7 @@ La loi de finances pour 2017 (2) est revenue sur le principe de la fiscalisation
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
 
-● La question du traitement fiscal des primes versées à l’occasion des derniers Jeux olympiques d’hiver, notamment relayée par les médaillés Martin Fourcade et Marie Bochet, a trouvé un large écho.
+- La question du traitement fiscal des primes versées à l’occasion des derniers Jeux olympiques d’hiver, notamment relayée par les médaillés Martin Fourcade et Marie Bochet, a trouvé un large écho.
 
 Lors des Jeux de Pyeongchang, la France a remporté 35 médailles au total ; ce qui représente, compte tenu des disciplines disputées par équipe, un montant théorique total de 1,47 million d’euros de primes versées aux athlètes et à leurs guides. Ce montant ne prend pas en compte les éventuels abattements appliqués aux athlètes ou guides dont la résidence fiscale se situe hors de France (cf. infra).
 
@@ -1070,7 +1068,7 @@ ET PARALYMPIQUES DE PYEONGCHANG
 
 Source : commission des finances.
 
-● Aux termes de l’arrêté du 13 avril 2018 relatif au versement des primes liées aux performances réalisées par les équipes de France à l’occasion des Jeux olympiques et paralympiques d’hiver organisés en 2018 à Pyeongchang (Corée du Sud), le montant des primes versées est fixé à :
+- Aux termes de l’arrêté du 13 avril 2018 relatif au versement des primes liées aux performances réalisées par les équipes de France à l’occasion des Jeux olympiques et paralympiques d’hiver organisés en 2018 à Pyeongchang (Corée du Sud), le montant des primes versées est fixé à :
 
 - 50 000 euros pour une médaille d’or ;
 
@@ -1078,9 +1076,9 @@ Source : commission des finances.
 
 - 13 000 euros pour une médaille de bronze.
 
-● Lorsque les athlètes et/ou les guides médaillés n’ont pas leur résidence fiscale en France, les primes font l’objet d’une minoration dont le pourcentage est fixé, par l’arrêté précité, à 15 %.
+- Lorsque les athlètes et/ou les guides médaillés n’ont pas leur résidence fiscale en France, les primes font l’objet d’une minoration dont le pourcentage est fixé, par l’arrêté précité, à 15 %.
 
-● Conformément à l’article 3 du décret n° 2014-298 du 5 mars 2014 relatif à l’attribution de primes liées aux performances olympiques et paralympiques, les fédérations sportives délégataires perçoivent également une prime destinée à compenser l’encadrement de l’équipe de France olympique ou paralympique dont le montant est défini en pourcentage des primes versées par l’État pour l’ensemble des médailles obtenues dans la discipline concernée.
+- Conformément à l’article 3 du décret n° 2014-298 du 5 mars 2014 relatif à l’attribution de primes liées aux performances olympiques et paralympiques, les fédérations sportives délégataires perçoivent également une prime destinée à compenser l’encadrement de l’équipe de France olympique ou paralympique dont le montant est défini en pourcentage des primes versées par l’État pour l’ensemble des médailles obtenues dans la discipline concernée.
 
 L’arrêté relatif aux primes versées à l’occasion des Jeux de Pyeongchang fixe ce pourcentage à 50 % mais prévoit que pour les médailles obtenues dans les épreuves par équipe, il est divisé par le nombre d’athlètes et, le cas échéant, de guides récompensés.
 
@@ -1242,15 +1240,15 @@ Le dispositif prévoit que ces propriétaires peuvent déduire du montant de leu
 
 La démarche sous-tendant le présent article a été assez largement saluée en commission des finances comme en séance publique. Elle se heurte toutefois aux difficultés contenues dans le dispositif proposé.
 
-● La notion d’association d’accueil et de logement des personnes défavorisées ou de ressources modestes n’est juridiquement pas définie et mériterait d’être complétée. À titre d’illustration, le CGI fait référence, en son article 1605 ter à la notion d’« association caritative hébergeant des personnes en situation d’exclusion ».
+- La notion d’association d’accueil et de logement des personnes défavorisées ou de ressources modestes n’est juridiquement pas définie et mériterait d’être complétée. À titre d’illustration, le CGI fait référence, en son article 1605 ter à la notion d’« association caritative hébergeant des personnes en situation d’exclusion ».
 
 Comme il avait été indiqué à l’auteur de l’amendement, cette seconde notion qui semble répondre aux objectifs poursuivis, a le mérite d’être déjà utilisée dans le CGI et aurait, par conséquent, pu être préférée.
 
-● Les conditions de mise à disposition du bien immobilier ne sont précisées ni dans le dispositif, ni dans l’exposé sommaire et aucun élément de nature à encadrer l’octroi de l’avantage fiscal n’a été avancé par l’auteur de l’amendement, en dépit des invitations, notamment formulées par le Rapporteur général, à le faire.
+- Les conditions de mise à disposition du bien immobilier ne sont précisées ni dans le dispositif, ni dans l’exposé sommaire et aucun élément de nature à encadrer l’octroi de l’avantage fiscal n’a été avancé par l’auteur de l’amendement, en dépit des invitations, notamment formulées par le Rapporteur général, à le faire.
 
 Il ne semble effet pas raisonnable de ne pas encadrer le dispositif. À cet égard, il aurait été utile de préciser notamment les conditions dans lesquelles l’avantage fiscal peut être acquis, en particulier s’agissant du caractère ponctuel et/ou régulier de la mise à disposition, laquelle pourrait être associée à un engagement minimal, par exemple défini en nombre de semaines ou de mois dans l’année.
 
-● Enfin, le principe retenu pour déterminer l’avantage fiscal pose difficulté : la déduction ne s’opère pas sur le revenu du propriétaire mais sur le montant de son impôt. Compte tenu des disparités qui existent dans les montants de la taxe foncière, la déduction autorisée sera, par nature, très variable et procurera à son propriétaire un avantage croissant avec le montant de la valeur locative cadastrale, notion dont les limites sont par ailleurs fréquemment soulignées.
+- Enfin, le principe retenu pour déterminer l’avantage fiscal pose difficulté : la déduction ne s’opère pas sur le revenu du propriétaire mais sur le montant de son impôt. Compte tenu des disparités qui existent dans les montants de la taxe foncière, la déduction autorisée sera, par nature, très variable et procurera à son propriétaire un avantage croissant avec le montant de la valeur locative cadastrale, notion dont les limites sont par ailleurs fréquemment soulignées.
 
 Le dispositif ne prévoit en outre aucun plafonnement et son articulation avec les dispositifs existants n’a pas été suffisamment organisée.
 
@@ -1277,7 +1275,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● L’article L. 6314-1 du code de la santé publique (CSP) consacre la mission de service public de permanence des soins, qui permet d’assurer la continuité et l’égalité de l’accès aux soins à travers une prise en charge des demandes de soins qui n’ont pas été programmées par les médecins généralistes aux horaires de fermeture des cabinets libéraux.
+- L’article L. 6314-1 du code de la santé publique (CSP) consacre la mission de service public de permanence des soins, qui permet d’assurer la continuité et l’égalité de l’accès aux soins à travers une prise en charge des demandes de soins qui n’ont pas été programmées par les médecins généralistes aux horaires de fermeture des cabinets libéraux.
 
 Ce dispositif est organisé par les agences régionales de santé (ARS). Dans le cadre de cette permanence, le médecin d’astreinte, outre la rémunération perçue, peut majorer les actes effectués.
 
@@ -1292,7 +1290,7 @@ Par ailleurs, le directeur général de chaque ARS, après concertation avec les
 
 - les zones dans lesquelles le niveau de l’offre de soins est particulièrement élevé (2° de l’article L. 1434-4).
 
-● Les zones caractérisées par une offre de soins insuffisante ou par une difficulté dans l’accès aux soins sont déterminées conformément à l’annexe de l’arrêté du 13 novembre 2017 (1), modifié par un arrêté du 31 mai 2018 (2). Ces zones sont subdivisées en trois catégories en fonction de l’indicateur Accessibilité potentielle localisée (APL) à un médecin :
+- Les zones caractérisées par une offre de soins insuffisante ou par une difficulté dans l’accès aux soins sont déterminées conformément à l’annexe de l’arrêté du 13 novembre 2017 (1), modifié par un arrêté du 31 mai 2018 (2). Ces zones sont subdivisées en trois catégories en fonction de l’indicateur Accessibilité potentielle localisée (APL) à un médecin :
 
 - les zones d’intervention prioritaire A (ZIP-A), qui constituent une sélection nationale et dont l’indicateur APL est inférieur à 2,5 consultations par an et par habitant ;
 
@@ -1300,7 +1298,7 @@ Par ailleurs, le directeur général de chaque ARS, après concertation avec les
 
 - les zones d’actions complémentaires (ZAC), qui constituent le reste du vivier de zones sous-denses.
 
-● Une série d’avantages incitatifs fiscaux et sociaux sont applicables aux zones ZIP-A et ZIP-B, en raison de leur caractère prioritaire en matière d’offre et d’accès aux soins.
+- Une série d’avantages incitatifs fiscaux et sociaux sont applicables aux zones ZIP-A et ZIP-B, en raison de leur caractère prioritaire en matière d’offre et d’accès aux soins.
 
 Parmi ces avantages, est prévue à l’article 151 ter du CGI une exonération d’IR de la rémunération perçue par les médecins libéraux au titre de la permanence des soins, dans un plafond de soixante jours par an.
 
@@ -1327,20 +1325,20 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 L’objectif poursuivi par les auteurs de l’amendement est certes louable, mais le dispositif adopté ne semble pas opportun compte tenu de ses effets indésirables – et certainement non souhaités par les auteurs – et de son coût potentiel.
 
-● En premier lieu, l’objectif de l’exonération d’IR dans les zones sous-denses vise à renforcer l’attractivité de ces territoires et à inciter les médecins à s’y installer.
+- En premier lieu, l’objectif de l’exonération d’IR dans les zones sous-denses vise à renforcer l’attractivité de ces territoires et à inciter les médecins à s’y installer.
 
 Généraliser l’exonération à l’ensemble du territoire priverait le dispositif de tout caractère incitatif et pourrait conduire à réduire le nombre de médecins généralistes libéraux au sein des zones sous-denses, à rebours des actions entreprises par le Gouvernement pour lutter contre la désertification médicale.
 
 En poursuivant le raisonnement jusqu’à son terme, comme le relevait le rapporteur général de la commission des finances du Sénat lors des débats, l’exonération n’aurait plus aucun sens si le présent article était adopté : elle serait assimilable à un abattement général d’IR pour l’ensemble des médecins concernés par la permanence des soins, y compris ceux exerçant dans des zones médicalement sur-dotées et pour lesquelles l’avantage fiscal ne paraît pas évident.
 
-● En second lieu, le coût de la mesure pourrait être relativement conséquent eu égard au coût actuel de la dépense fiscale, qui est de 24 millions d’euros pour 7 800 contribuables concernés.
+- En second lieu, le coût de la mesure pourrait être relativement conséquent eu égard au coût actuel de la dépense fiscale, qui est de 24 millions d’euros pour 7 800 contribuables concernés.
 
 <!-- p. 47 -->
 <!-- entete-page: — 47 — -->
 
 Dans la mesure où exercent en France plus de 60 000 médecins généralistes libéraux (1), la généralisation de l’exonération à tout le territoire et donc à tous ces médecins pourrait conduire à ce que le coût de cette exonération atteigne un montant de l’ordre de 180 à 190 millions d’euros.
 
-● Pour ces raisons, le Rapporteur général propose de supprimer cet article.
+- Pour ces raisons, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -1385,7 +1383,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● La réduction d’impôt en faveur de l’investissement locatif intermédiaire, dite « Pinel » a fait l’objet d’aménagements dans la loi de finances initiale pour 2018 (1). Prorogé pour quatre années, le dispositif a également été recentré sur les zones présentant le déséquilibre le plus marqué entre l’offre et la demande de logements.
+- La réduction d’impôt en faveur de l’investissement locatif intermédiaire, dite « Pinel » a fait l’objet d’aménagements dans la loi de finances initiale pour 2018 (1). Prorogé pour quatre années, le dispositif a également été recentré sur les zones présentant le déséquilibre le plus marqué entre l’offre et la demande de logements.
 
 Ont ainsi été exclus du champ d’application de la réduction d’impôt les logements se trouvant dans les communes situées en zone B2 et C. Cette sortie du dispositif s’est toutefois faite de manière progressive, en maintenant le bénéfice de l’avantage fiscal pour les acquisitions de logements ayant fait l’objet d’un dépôt de permis de construire au plus tard le 31 décembre 2017, sous réserve que l’acquisition soit réalisée au plus tard le 31 décembre 2018.
 
@@ -1400,7 +1398,7 @@ Selon les informations transmises au Rapporteur général par la direction de l�
 
 Le coût associé peut, selon la DHUP, être considéré comme « négligeable », la population des communes B2 et C couvertes par un CRSD en 2018 étant inférieur à 300 000 habitants (1).
 
-● Les sites caractérisés par une fragilité économique et démographique, qui ont connu une perte importante d’emplois peuvent donner lieu à la conclusion d’un CRSD. Les CRSD sont conclus pour une durée de quatre ans, reconductible une fois par un avenant d’un an maximum. Durant la période couverte par le contrat, la commune bénéficie d’aides de l’État pour financer les investissements qui y sont mentionnés. Les investissements financés dans ce cadre peuvent toutefois s’étaler sur une période excédant le terme du contrat.
+- Les sites caractérisés par une fragilité économique et démographique, qui ont connu une perte importante d’emplois peuvent donner lieu à la conclusion d’un CRSD. Les CRSD sont conclus pour une durée de quatre ans, reconductible une fois par un avenant d’un an maximum. Durant la période couverte par le contrat, la commune bénéficie d’aides de l’État pour financer les investissements qui y sont mentionnés. Les investissements financés dans ce cadre peuvent toutefois s’étaler sur une période excédant le terme du contrat.
 
 Or, la lecture combinée de l’article 199 novovicies du CGI et de l’instruction publiée au Bulletin officiel des finances publiques (BOFiP) le 28 juin 2018 (2) conduit à une application plus restrictive que celle que l’auteur de l’amendement entendait porter, ce qui amoindrit substantiellement les objectifs poursuivis en matière de construction de logements neufs dans ces zones. En l’état, les investissements réalisés après le terme du CRSD ne sont ainsi plus éligibles à la réduction d’impôt « Pinel » alors même que le besoin d’investissement dans les territoires concernés y est d’autant plus nécessaire que l’État a cessé d’y intervenir.
 
@@ -1408,9 +1406,7 @@ Or, la lecture combinée de l’article 199 novovicies du CGI et de l’instruct
 
 <!-- p. 50 -->
 
-—
-
-—  50  —
+- 50 —
 
 <!-- p. 51 -->
 <!-- entete-page: — 51 — -->
@@ -1499,11 +1495,11 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Aux termes de l’article L. 711-1 du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA), « la qualité de réfugié est reconnue à toute personne persécutée en raison de son action en faveur de la liberté ».
+- Aux termes de l’article L. 711-1 du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA), « la qualité de réfugié est reconnue à toute personne persécutée en raison de son action en faveur de la liberté ».
 
 L’article L. 741-1 du même code, récemment modifié (1), précise les conditions d’enregistrement de la demande d’asile.
 
-● L’hébergement des réfugiés est principalement assuré par les centres provisoires d’hébergement qui offrent un accompagnement et une prise en charge, en particulier dans les mois suivants l’obtention par les demandeurs du statut de réfugié. L’État finance également d’autres dispositifs de logement et d’insertion des bénéficiaires d’une protection internationale, à l’image du dispositif transitoire d’hébergement des réfugiés statutaires en Île-de-France.
+- L’hébergement des réfugiés est principalement assuré par les centres provisoires d’hébergement qui offrent un accompagnement et une prise en charge, en particulier dans les mois suivants l’obtention par les demandeurs du statut de réfugié. L’État finance également d’autres dispositifs de logement et d’insertion des bénéficiaires d’une protection internationale, à l’image du dispositif transitoire d’hébergement des réfugiés statutaires en Île-de-France.
 
 Un dispositif piloté par la délégation interministérielle à l’accès à l’hébergement et au logement (DIHAL) a été mis en place dès mars 2017 pour expérimenter, pendant deux ans, l’accueil de réfugiés chez des particuliers avec un accompagnement social adapté. 12 associations participent à ce projet : elles organisent et encadrent l’accueil d’environ 1 300 réfugiés sur l’ensemble du territoire métropolitain.
 
@@ -1511,9 +1507,7 @@ Un dispositif piloté par la délégation interministérielle à l’accès à l
 
 <!-- p. 54 -->
 
-—
-
-—  54  —
+- 54 —
 
 CARTOG
 
@@ -1663,7 +1657,7 @@ Le présent article procède à trois séries d’aménagements du prélèvement
 <!-- p. 56 -->
 <!-- entete-page: — 56 — -->
 
-● La liste des revenus donnant lieu au versement d’un acompte contemporain qui peuvent bénéficier d’un report de paiement d’une échéance sur l’autre est enrichie des revenus suivants, lorsqu’ils sont imposés selon les règles prévues en matière de traitements et salaires :
+- La liste des revenus donnant lieu au versement d’un acompte contemporain qui peuvent bénéficier d’un report de paiement d’une échéance sur l’autre est enrichie des revenus suivants, lorsqu’ils sont imposés selon les règles prévues en matière de traitements et salaires :
 
 - les revenus provenant du concours scientifique apporté par les fonctionnaires à une entreprise qui assure la valorisation de leurs travaux ;
 
@@ -1671,13 +1665,13 @@ Le présent article procède à trois séries d’aménagements du prélèvement
 
 - et les droits d’auteur perçus par les auteurs des œuvres de l’esprit mentionnés à l’article L. 112-2 du code de la propriété intellectuelle, lorsqu’ils sont intégralement déclarés par les tiers.
 
-● Comme annoncé, l’acompte versé aux contribuables sur les avantages fiscaux acquis au titre de l’année N – 1 est notablement élargi et son montant doublé.
+- Comme annoncé, l’acompte versé aux contribuables sur les avantages fiscaux acquis au titre de l’année N – 1 est notablement élargi et son montant doublé.
 
 Le présent article inclut dans le champ des dispositifs fiscaux donnant lieu au versement d’un acompte, outre les crédits d’impôt relatifs à l’emploi d’un salarié à domicile et aux frais de garde des jeunes enfants, le crédit d’impôt au titre des cotisations versées aux organisations syndicales ainsi qu’aux associations nationales professionnelles de militaires, les réductions d’impôt au titre des dons faits par les particuliers, des dépenses afférentes à la dépendance ainsi que quatre dispositifs en faveur de l’investissement locatif : investissements outre-mer au titre de l’article 199 undecies A, investissements dits « Censi-Bouvard », « Scellier », « Pinel ».
 
 Le montant de l’acompte versé en début d’année est porté à 60 % au lieu de 30 % actuellement et le montant minimal à partir duquel l’acompte est versé est porté de 100 euros à 8 euros, ce qui correspond au montant minimal à compter desquels les dégrèvements ou restitutions des impositions ou créances fiscales sont effectués.
 
-● Le présent article prévoit enfin la mise en place d’un système dérogatoire et temporaire pour les particuliers employeurs et leurs salariés pour l’imposition des revenus de l’année 2019.
+- Le présent article prévoit enfin la mise en place d’un système dérogatoire et temporaire pour les particuliers employeurs et leurs salariés pour l’imposition des revenus de l’année 2019.
 
 Par dérogation, les particuliers employeurs seront ainsi dispensés d’effectuer la retenue à la source sur la rémunération qu’ils versent à leurs employés. Ces derniers s’acquitteront de l’impôt dû au titre de l’année 2019 sous la forme d’un acompte versé par quart les 15 des mois de septembre, octobre, novembre et décembre 2019. Les régularisations s’opéreront dans les conditions de droit commun, sauf dans les cas où l’acompte versé en 2019 est inférieur au montant de l’impôt dû au titre de cette même année mais supérieur à 300 euros et à la moitié de l’impôt dû. Le recouvrement s’opérera, dans pareils cas, par prélèvements mensuels d’égal montant à partir du deuxième mois qui suit la mise en recouvrement du rôle et sera exceptionnellement échelonné de septembre 2020 à 2021.
 
@@ -1686,36 +1680,36 @@ Par dérogation, les particuliers employeurs seront ainsi dispensés d’effectu
 
 B.  DISPOSITIF MODIFIÉ
 
-● À l’initiative du Rapporteur général, l’Assemblée nationale a adopté un amendement complétant le dispositif pour le mettre en cohérence avec les éléments mentionnés dans les Évaluations préalables : l’échelonnement exceptionnel du paiement de l’acompte pourra ainsi être accordé à toute personne qui en fait la demande, quel que soit le montant du solde de l’impôt dû. La décision sera prise par l’administration qui appréciera la part que représente le solde dans le montant total de l’impôt du contribuable.
+- À l’initiative du Rapporteur général, l’Assemblée nationale a adopté un amendement complétant le dispositif pour le mettre en cohérence avec les éléments mentionnés dans les Évaluations préalables : l’échelonnement exceptionnel du paiement de l’acompte pourra ainsi être accordé à toute personne qui en fait la demande, quel que soit le montant du solde de l’impôt dû. La décision sera prise par l’administration qui appréciera la part que représente le solde dans le montant total de l’impôt du contribuable.
 
 La commission des finances a également adopté plusieurs amendements visant à renforcer l’information et l’accompagnement des contribuables dans la mise en œuvre du PAS, démarche à laquelle l’ensemble de l’Assemblée nationale a été sensible.
 
-● Outre le taux synthétique que l’administration fiscale est tenue de transmettre au débiteur, en application du 4 du I de l’article 204 H du CGI, dans sa rédaction résultant de la seconde loi de finances rectificative pour 2017 (1), celle-ci devra communiquer au contribuable le taux qui lui est applicable, ainsi que les calculs ayant permis de le déterminer. Cette obligation résulte d’un amendement de Mme Véronique Louwagie (LR), adopté avec avis favorable du Gouvernement.
+- Outre le taux synthétique que l’administration fiscale est tenue de transmettre au débiteur, en application du 4 du I de l’article 204 H du CGI, dans sa rédaction résultant de la seconde loi de finances rectificative pour 2017 (1), celle-ci devra communiquer au contribuable le taux qui lui est applicable, ainsi que les calculs ayant permis de le déterminer. Cette obligation résulte d’un amendement de Mme Véronique Louwagie (LR), adopté avec avis favorable du Gouvernement.
 
-● À l’initiative de notre collègue Jean-Paul Dufrègne (Gauche démocrate et républicaine – GDR), l’Assemblée nationale a adopté, avec un avis de sagesse du Gouvernement, un amendement de la commission des finances, sous-amendé à titre personnel par le Rapporteur général, pour étendre le champ de l’expérimentation dont la mise en place était proposée à cinq départements, dont l’Allier et la Meuse. L’expérimentation a pour objet de permettre aux maisons de service public (MSAP) d’accompagner les contribuables dans la mise en place du PAS.
+- À l’initiative de notre collègue Jean-Paul Dufrègne (Gauche démocrate et républicaine – GDR), l’Assemblée nationale a adopté, avec un avis de sagesse du Gouvernement, un amendement de la commission des finances, sous-amendé à titre personnel par le Rapporteur général, pour étendre le champ de l’expérimentation dont la mise en place était proposée à cinq départements, dont l’Allier et la Meuse. L’expérimentation a pour objet de permettre aux maisons de service public (MSAP) d’accompagner les contribuables dans la mise en place du PAS.
 
 II.  LES MODIFICATIONS ADOPTÉES PAR LE SÉNAT
 
 Le Sénat a apporté au présent article trois modifications.
 
-● En premier lieu, à l’initiative de M. Daniel Gremillet (LR) et de plusieurs de ses collègues, le Sénat a adopté, avec un avis défavorable de la commission comme du Gouvernement, un amendement étendant le champ de l’acompte aux avantages acquis au titre du crédit d’impôt en faveur de l’agriculture biologique prévu à l’article 244 quater L du CGI.
+- En premier lieu, à l’initiative de M. Daniel Gremillet (LR) et de plusieurs de ses collègues, le Sénat a adopté, avec un avis défavorable de la commission comme du Gouvernement, un amendement étendant le champ de l’acompte aux avantages acquis au titre du crédit d’impôt en faveur de l’agriculture biologique prévu à l’article 244 quater L du CGI.
 
 (1) Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017.
 
 <!-- p. 58 -->
 <!-- entete-page: — 58 — -->
 
-● En deuxième lieu, le Sénat a adopté un amendement de M. Emmanuel Capus (Les Indépendants – République et Territoires), ayant recueilli un avis favorable de la commission comme du Gouvernement permettant la mise en œuvre du PAS pour les employeurs occasionnels du spectacle à compter du 1er janvier 2019.
+- En deuxième lieu, le Sénat a adopté un amendement de M. Emmanuel Capus (Les Indépendants – République et Territoires), ayant recueilli un avis favorable de la commission comme du Gouvernement permettant la mise en œuvre du PAS pour les employeurs occasionnels du spectacle à compter du 1er janvier 2019.
 
 Dispositif de simplification administrative qui s’adresse aux personnes qui recourent, de manière occasionnelle, à des artistes et/ou des techniciens sous contrat à durée déterminée qui concourent à la réalisation d’un spectacle vivant, le guichet unique du spectacle occasionnel (GUSO) permet d’effectuer en ligne l’ensemble des démarches liées à l’embauche et à l’emploi de ces salariés.
 
 À la différence de PAJEMPLOI ou du CNCESU, les employeurs dans le domaine du spectacle occasionnel qui utilisent le GUSO sont à la fois des particuliers et des entreprises. Par conséquent, selon l’auteur de l’amendement, le guichet unique étant prêt pour la mise en œuvre du PAS au 1er janvier 2019, le report n’est pas nécessaire et risquerait même d’introduire de la complexité en opérant une distinction selon la nature de l’employeur. Cette initiative a été saluée par le Gouvernement.
 
-● En dernier lieu, à l’initiative de M. Olivier Cadic (UC) et de plusieurs de ses collègues, le Sénat a adopté, avec un avis favorable de la commission des finances mais défavorable du Gouvernement, un amendement visant à dispenser des pénalités prévues à l’article 1759-0 A du CGI (1) les entreprises qui emploient moins de vingt et un salariés, en cas de manquements de bonne foi à leurs obligations. Limité aux deux premières années de la mise en œuvre du PAS, ce dispositif est présenté comme un moyen temporaire d’accompagner les petits employeurs ainsi que comme une application du droit à l’erreur.
+- En dernier lieu, à l’initiative de M. Olivier Cadic (UC) et de plusieurs de ses collègues, le Sénat a adopté, avec un avis favorable de la commission des finances mais défavorable du Gouvernement, un amendement visant à dispenser des pénalités prévues à l’article 1759-0 A du CGI (1) les entreprises qui emploient moins de vingt et un salariés, en cas de manquements de bonne foi à leurs obligations. Limité aux deux premières années de la mise en œuvre du PAS, ce dispositif est présenté comme un moyen temporaire d’accompagner les petits employeurs ainsi que comme une application du droit à l’erreur.
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● L’opportunité d’étendre le champ de l’acompte prévu à l’article 1665 bis du CGI au crédit d’impôt en faveur de l’agriculture biologique a donné lieu à des débats nourris, en commission des finances comme en séance publique. L’intégration dans le champ de l’acompte des avantages acquis au titre de l’article 244 quater L du CGI, adoptée contre l’avis du Rapporteur général en commission, n’a pas été confirmée en séance publique.
+- L’opportunité d’étendre le champ de l’acompte prévu à l’article 1665 bis du CGI au crédit d’impôt en faveur de l’agriculture biologique a donné lieu à des débats nourris, en commission des finances comme en séance publique. L’intégration dans le champ de l’acompte des avantages acquis au titre de l’article 244 quater L du CGI, adoptée contre l’avis du Rapporteur général en commission, n’a pas été confirmée en séance publique.
 
 Au-delà des aspects liés à la récurrence non avérée des avantages fiscaux acquis au titre de ce crédit d’impôt, le Rapporteur général comme le Gouvernement ont rappelé qu’à la différence des autres dispositifs inclus dans le champ de l’acompte, le crédit d’impôt en faveur de l’agriculture biologique s’adresse aux entreprises. Par conséquent, son intégration dans le champ de
 
@@ -1728,9 +1722,9 @@ l’acompte est d’autant moins pertinente et souhaitable qu’elle ne bénéfi
 
 En séance au Sénat, le ministre a d’ailleurs rappelé que cette différence de traitement était « la raison pour laquelle aucun avantage fiscal bénéficiant aux indépendants n’a[vait] été intégré dans l’assiette de l’avance » (1). Le Rapporteur général estime qu’il est souhaitable de s’en tenir, sur ce point, à la position exprimée par l’Assemblée nationale en première lecture.
 
-● Compte tenu des éléments avancés par notre collègue sénateur Emmanuel Capus, le Rapporteur général, salue à son tour, le maintien de la mise en œuvre du PAS au 1er janvier 2019 pour les salariés des employeurs occasionnels du spectacle. Les systèmes informatiques étant techniquement prêts pour effectuer les retenues à la source et le personnel étant formé, il semble opportun de ne pas différer l’entrée en vigueur du PAS pour ces salariés. Le Rapporteur général propose donc de conserver les apports du Sénat sur ce point.
+- Compte tenu des éléments avancés par notre collègue sénateur Emmanuel Capus, le Rapporteur général, salue à son tour, le maintien de la mise en œuvre du PAS au 1er janvier 2019 pour les salariés des employeurs occasionnels du spectacle. Les systèmes informatiques étant techniquement prêts pour effectuer les retenues à la source et le personnel étant formé, il semble opportun de ne pas différer l’entrée en vigueur du PAS pour ces salariés. Le Rapporteur général propose donc de conserver les apports du Sénat sur ce point.
 
-● Plusieurs fois soumise à l’examen de l’Assemblée nationale, la possibilité de dispenser, le cas échéant de manière temporaire, certains collecteurs des sanctions applicables en cas de méconnaissance de leurs obligations relatives au PAS a été systématiquement écartée.
+- Plusieurs fois soumise à l’examen de l’Assemblée nationale, la possibilité de dispenser, le cas échéant de manière temporaire, certains collecteurs des sanctions applicables en cas de méconnaissance de leurs obligations relatives au PAS a été systématiquement écartée.
 
 Plusieurs éléments conduisent le Rapporteur général à proposer la suppression de cette disposition. À son initiative, les sanctions applicables aux collecteurs ont été notablement allégées par la seconde loi de finances rectificative pour 2017 (2) : les sanctions en cas de violation du secret ou de rétention de la retenue à la source ont ainsi été ramenées aux quantum de droit commun. En outre, la bonne foi est déjà un cas de dégrèvement de majoration ou de non-prononcé de majoration ou de sanction.
 
@@ -1867,13 +1861,13 @@ Le présent article, introduit par le Gouvernement et adopté avec un avis favor
 
 Il procède à plusieurs modifications, d’inégale portée.
 
-● En premier lieu, il supprime, à compter du 1er janvier 2020, la retenue à la source spécifique, partiellement libératoire prévue à l’article 182 A du CGI concernant les salaires, pensions et rentes viagères à titre gratuit de source française. À compter du 1er janvier 2020, les revenus de source française précités des non-résidents feront l’objet d’une retenue à la source non libératoire calculée en appliquant la grille de taux dite par défaut utilisée pour le prélèvement à la source de l’IR des résidents.
+- En premier lieu, il supprime, à compter du 1er janvier 2020, la retenue à la source spécifique, partiellement libératoire prévue à l’article 182 A du CGI concernant les salaires, pensions et rentes viagères à titre gratuit de source française. À compter du 1er janvier 2020, les revenus de source française précités des non-résidents feront l’objet d’une retenue à la source non libératoire calculée en appliquant la grille de taux dite par défaut utilisée pour le prélèvement à la source de l’IR des résidents.
 
-● En deuxième lieu, il relève le taux minimum d’imposition applicable aux revenus de source française des non-résidents de 20 % à 30 % pour les revenus ayant leur source en métropole et de 14,4 % à 20 % pour les revenus ayant leur source dans les départements d’outre-mer. Ces rehaussements sont applicables à compter de l’imposition des revenus de l’année 2018.
+- En deuxième lieu, il relève le taux minimum d’imposition applicable aux revenus de source française des non-résidents de 20 % à 30 % pour les revenus ayant leur source en métropole et de 14,4 % à 20 % pour les revenus ayant leur source dans les départements d’outre-mer. Ces rehaussements sont applicables à compter de l’imposition des revenus de l’année 2018.
 
 Le présent article conserve la possibilité pour le contribuable de demander l’application à ses revenus de source française du taux moyen de l’impôt résultant de l’application du barème progressif à l’ensemble de ses revenus (de source française et étrangère), s’il est inférieur au taux minimum. Compte tenu des modifications apportées au taux minimal, cette possibilité sera « beaucoup plus fréquemment » utilisée (1).
 
-● En troisième lieu, il rend possible, à compter de l’imposition des revenus de l’année 2018, la déduction des pensions alimentaires prévues au 2° du II de l’article 156 du CGI pour le calcul du taux moyen sur l’ensemble des revenus mondiaux du contribuable. Pour être déductibles du revenu imposable, les pensions alimentaires doivent toutefois être imposables en France et ne pas avoir déjà donné lieu, pour le contribuable, à un avantage fiscal dans son État de résidence.
+- En troisième lieu, il rend possible, à compter de l’imposition des revenus de l’année 2018, la déduction des pensions alimentaires prévues au 2° du II de l’article 156 du CGI pour le calcul du taux moyen sur l’ensemble des revenus mondiaux du contribuable. Pour être déductibles du revenu imposable, les pensions alimentaires doivent toutefois être imposables en France et ne pas avoir déjà donné lieu, pour le contribuable, à un avantage fiscal dans son État de résidence.
 
 L’article procède également aux mesures de coordination rendues nécessaires par chacune de ces modifications.
 
@@ -2106,11 +2100,11 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● En application du 3 du I de l’article 197 du CGI, les contribuables dont la résidence fiscale se situe en Guadeloupe, à la Martinique et à La Réunion, d’une part, et en Guyane et à Mayotte (1), d’autre part, bénéficient d’une réduction d’IR s’élevant respectivement à 30 %, dans le premier cas et à 40 % dans le second. Ces taux, introduits dans la loi du 21 décembre 1960 (2), n’ont fait l’objet d’aucune modification depuis près de soixante ans.
+- En application du 3 du I de l’article 197 du CGI, les contribuables dont la résidence fiscale se situe en Guadeloupe, à la Martinique et à La Réunion, d’une part, et en Guyane et à Mayotte (1), d’autre part, bénéficient d’une réduction d’IR s’élevant respectivement à 30 %, dans le premier cas et à 40 % dans le second. Ces taux, introduits dans la loi du 21 décembre 1960 (2), n’ont fait l’objet d’aucune modification depuis près de soixante ans.
 
 Le montant de l’avantage fiscal est plafonné à 5 100 euros pour les contribuables domiciliés en Guadeloupe, à la Martinique et à La Réunion et à 6 700 euros pour les contribuables domiciliés en Guyane et à Mayotte.
 
-● Fixé à des niveaux relativement élevés, en particulier au regard du niveau de vie moyen dans les DOM, le dispositif bénéficie en grande majorité aux ménages dont les revenus sont les plus élevés.
+- Fixé à des niveaux relativement élevés, en particulier au regard du niveau de vie moyen dans les DOM, le dispositif bénéficie en grande majorité aux ménages dont les revenus sont les plus élevés.
 
 Selon l’inspection générale des finances (IGF) (3), 86 % de l’avantage fiscal est concentré sur les contribuables situés dans les deux derniers déciles de revenu fiscal de référence (RFR) des départements d’outre-mer.
 
@@ -2154,15 +2148,15 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● En application de l’article 83 A du CGI, les contribuables dont le domicile fiscal se situe en Polynésie française, dans les îles Wallis et Futuna, dans les Terres australes et antarctiques françaises et en Nouvelle Calédonie bénéficient d’un abattement de 40 % sur le montant brut des pensions qui leur sont versées par un débiteur établi ou domicilié en France métropolitaine.
+- En application de l’article 83 A du CGI, les contribuables dont le domicile fiscal se situe en Polynésie française, dans les îles Wallis et Futuna, dans les Terres australes et antarctiques françaises et en Nouvelle Calédonie bénéficient d’un abattement de 40 % sur le montant brut des pensions qui leur sont versées par un débiteur établi ou domicilié en France métropolitaine.
 
 Les pensions du secteur public comme du secteur privé versées à ces retraités tiennent compte du coût de la vie : les premières sont majorées et les secondes sont constituées à l’aide de cotisations calculées sur les salaires les plus élevés.
 
-● Cette réfaction de 40 %, qui a pour objet « d’effacer l’abondement accordé aux pensionnés du secteur public tout en prévoyant un avantage similaire en faveur des pensionnés du secteur privé » (1), ne s’applique que dans les collectivités listées à l’article 83 A du CGI.
+- Cette réfaction de 40 %, qui a pour objet « d’effacer l’abondement accordé aux pensionnés du secteur public tout en prévoyant un avantage similaire en faveur des pensionnés du secteur privé » (1), ne s’applique que dans les collectivités listées à l’article 83 A du CGI.
 
 Elle ne concerne que les pensions et rentes à titre gratuit et s’applique avant l’abattement de 10 % prévu au second alinéa du a du 5 de l’article 158 du CGI.
 
-● Soumis à une obligation particulière, les personnes résidant à Saint-Barthélemy doivent, pour être considérées comme résident fiscal, avoir été résident fiscal d’un département de métropole ou d’outre-mer dans les cinq ans précédant leur établissement à Saint-Martin.
+- Soumis à une obligation particulière, les personnes résidant à Saint-Barthélemy doivent, pour être considérées comme résident fiscal, avoir été résident fiscal d’un département de métropole ou d’outre-mer dans les cinq ans précédant leur établissement à Saint-Martin.
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -2260,7 +2254,7 @@ Dans les collectivités territoriales régies par l’article 73 de la Constitut
 
 \1.  Les avantages fiscaux applicables dans les ZFA-OM
 
-● Sont éligibles aux avantages prévus dans les ZFA-OM les entreprises qui s’y implantent et qui répondent aux conditions suivantes :
+- Sont éligibles aux avantages prévus dans les ZFA-OM les entreprises qui s’y implantent et qui répondent aux conditions suivantes :
 
 - elles emploient moins de 250 personnes et réalisent un chiffre d’affaires inférieur à 50 millions d’euros ;
 
@@ -2268,7 +2262,7 @@ Dans les collectivités territoriales régies par l’article 73 de la Constitut
 
 - elles ne sont pas en difficulté.
 
-● Ces entreprises peuvent prétendre aux avantages fiscaux suivants :
+- Ces entreprises peuvent prétendre aux avantages fiscaux suivants :
 
 - un abattement sur les bénéfices imposables à l’IS ou à l’IR en application de l’article 44 quaterdecies du CGI, sous réserve d’engager des dépenses de formation et de verser une contribution à un fonds d’appui aux expérimentations en faveur des jeunes ;
 
@@ -2293,7 +2287,7 @@ Le taux de ces abattements, de droit commun ou majorés, a un caractère dégres
 
 Les exploitations situées en outre-mer peuvent, si elles y sont éligibles et le souhaitent, opter non pour le régime des ZFA-OM, mais pour celui des ZRR ou des ZFU-TE, chacun de ces dispositifs étant exclusif des autres.
 
-● Dans les sept communes d’outre-mer dans lesquelles ont été créées des ZFU-TE, les entreprises employant au maximum 50 personnes et réalisant un chiffre d’affaires n’excédant pas 10 millions d’euros peuvent bénéficier :
+- Dans les sept communes d’outre-mer dans lesquelles ont été créées des ZFU-TE, les entreprises employant au maximum 50 personnes et réalisant un chiffre d’affaires n’excédant pas 10 millions d’euros peuvent bénéficier :
 
 - d’un abattement sur les bénéfices imposables, intégral les cinq premiers exercices et dégressif au titre des trois exercices suivants ;
 
@@ -2301,7 +2295,7 @@ Les exploitations situées en outre-mer peuvent, si elles y sont éligibles et l
 
 - d’exonérations de cotisations sociales patronales si elles ont été créées avant 2015.
 
-● Dans les communes d’outre-mer classées en ZRR (qui couvrent la totalité de la Guyane et les Hauts de La Réunion), les entreprises qui emploient moins de 11 salariés peuvent prétendre :
+- Dans les communes d’outre-mer classées en ZRR (qui couvrent la totalité de la Guyane et les Hauts de La Réunion), les entreprises qui emploient moins de 11 salariés peuvent prétendre :
 
 - à un abattement sur les bénéfices, intégral les cinq premiers exercices puis dégressif les trois exercices suivants ;
 
@@ -2315,7 +2309,7 @@ Le présent article met en œuvre les conclusions du Livre bleu des outre-mer r�
 
 Il transforme à compter de 2019 les ZFA-OM en zones franches d’activité nouvelle génération, les ZFANG, qui traduisent un meilleur soutien fiscal aux entreprises.
 
-● En premier lieu, les conditions d’éligibilité aux avantages fiscaux sont assouplies à travers la suppression :
+- En premier lieu, les conditions d’éligibilité aux avantages fiscaux sont assouplies à travers la suppression :
 
 - de l’exigence de dépenses de formation et de versement à un fonds ;
 
@@ -2326,31 +2320,29 @@ Il transforme à compter de 2019 les ZFA-OM en zones franches d’activité nouv
 <!-- p. 80 -->
 <!-- entete-page: — 80 — -->
 
-● En deuxième lieu, les abattements sont très substantiellement renforcés :
+- En deuxième lieu, les abattements sont très substantiellement renforcés :
 
 - ils sont pérennisés, bénéficiant ainsi aux entreprises tout au long de la vie de ces dernières ;
 
 - leurs taux sont rehaussés, qu’il s’agisse des abattements de droit commun ou des abattements majorés, et la dégressivité actuelle est supprimée.
 
-● Parallèlement à ce renforcement, l’article prévoit un recentrage du dispositif en excluant certaines zones ou activités des taux majorés et en supprimant l’éligibilité aux avantages fiscaux des activités de comptabilité et de conseil aux entreprises.
+- Parallèlement à ce renforcement, l’article prévoit un recentrage du dispositif en excluant certaines zones ou activités des taux majorés et en supprimant l’éligibilité aux avantages fiscaux des activités de comptabilité et de conseil aux entreprises.
 
-● Compte tenu de l’économie générale des ZFANG et du soutien accru aux entreprises ultra-marines qu’elles permettront, est également prévue l’extinction des ZFU-TE et des ZRR existantes en outre-mer.
+- Compte tenu de l’économie générale des ZFANG et du soutien accru aux entreprises ultra-marines qu’elles permettront, est également prévue l’extinction des ZFU-TE et des ZRR existantes en outre-mer.
 
 Les entreprises qui bénéficient des dispositifs actuels n’en seront néanmoins pas privées, les avantages en cours étant maintenus jusqu’à leur terme.
 
-● Le coût pérenne pour l’État est estimé à 124 millions d’euros par an en rythme de croisière, cette estimation ne tenant toutefois pas compte de toutes les modifications apportées et de l’extinction des ZRR et des ZFU-TE.
+- Le coût pérenne pour l’État est estimé à 124 millions d’euros par an en rythme de croisière, cette estimation ne tenant toutefois pas compte de toutes les modifications apportées et de l’extinction des ZRR et des ZFU-TE.
 
 C.  DISPOSITIF MODIFIÉ
 
 L’Assemblée nationale, tout en approuvant la transformation des dispositifs d’exonérations zonées en outre-mer en ZFANG, a utilement enrichi le dispositif sur trois points.
 
-● En premier lieu, suivant les avis favorables de la commission et du Gouvernement, elle a expressément ajouté le nautisme aux activités relevant du tourisme et ouvrant droit aux abattements majorés.
+- En premier lieu, suivant les avis favorables de la commission et du Gouvernement, elle a expressément ajouté le nautisme aux activités relevant du tourisme et ouvrant droit aux abattements majorés.
 
 Cette extension opportune, eu égard à la place du nautisme dans l’économie ultra-marine et aux perspectives importantes de développement qu’offrent les outre-mer dans ce domaine, résulte de l’adoption de quatre amendements identiques déposés par nos collègues Max Mathiasin (Modem), Olivier Serva (LaREM), Serge Letchimy (groupe Socialiste et apparentés) et David Lorion (LR), qui ont fait l’objet d’un sous-amendement du Gouvernement (1).
 
-● En deuxième lieu, là aussi à l’initiative de nos collègues Mathiasin, Serva et Letchimy, l’Assemblée a adopté trois amendements identiques sous-
-
-(1) Amendement I-1312 de M. Mathiasin, amendement I-1529 de M. Serva, amendement I-1556 de
+- En deuxième lieu, là aussi à l’initiative de nos collègues Mathiasin, Serva et Letchimy, l’Assemblée a adopté trois amendements identiques sous- (1) Amendement I-1312 de M. Mathiasin, amendement I-1529 de M. Serva, amendement I-1556 de
 
 M. Letchimy, amendement I-2352 de M. Lorion et sous-amendement I-2570 du Gouvernement.
 
@@ -2365,7 +2357,7 @@ amendés par le Gouvernement (1), ce dernier et la commission ayant émis des av
 
 Il s’agit là encore de tirer parti de la richesse et du potentiel qu’offrent les outre-mer dans ces secteurs, qui sont au demeurant fortement exposés à la concurrence internationale.
 
-● Enfin, il a été jugé nécessaire d’évaluer les nouvelles ZFANG dans les deux ans suivant leur création, afin d’apprécier pleinement l’efficacité du dispositif et d’apporter, le cas échéant, des corrections.
+- Enfin, il a été jugé nécessaire d’évaluer les nouvelles ZFANG dans les deux ans suivant leur création, afin d’apprécier pleinement l’efficacité du dispositif et d’apporter, le cas échéant, des corrections.
 
 L’Assemblée a ainsi adopté un amendement de la commission des finances résultant d’une initiative du Rapporteur général et qui a recueilli un avis favorable du Gouvernement (2), prévoyant la réalisation d’une telle évaluation en vue de la production d’un rapport au Parlement avant le 1er octobre 2020. Ce calendrier permettra de tirer les conséquences de cette évaluation dès le projet de loi de finances pour 2021.
 
@@ -2458,9 +2450,7 @@ Corrélativement, il met à la charge des collectivités territoriales les dégr
 
 Il favorise aussi l’institution par les collectivités territoriales de la part incitative de la TEOM en mettant en œuvre les mesures de la feuille de route pour une économie circulaire (FREC) du ministère de la transition écologique et solidaire, présentée le 23 avril 2018. Dans ce cadre, le présent article :
 
-- autorise, la première année de l’institution de la part incitative, que le produit total de la TEOM puisse excéder, dans une limite de 10 %, le produit de la
-
-(1) Conseil d’État, 19 mars 2018, SAS Cora, n° 402946 (lien). (2) Agence de l’environnement et de la maîtrise de l’énergie, CITEXIA, Bilan des collectivités en tarification incitative au 1er janvier 2016, janvier 2018 (lien).
+- autorise, la première année de l’institution de la part incitative, que le produit total de la TEOM puisse excéder, dans une limite de 10 %, le produit de la (1) Conseil d’État, 19 mars 2018, SAS Cora, n° 402946 (lien). (2) Agence de l’environnement et de la maîtrise de l’énergie, CITEXIA, Bilan des collectivités en tarification incitative au 1er janvier 2016, janvier 2018 (lien).
 
 <!-- p. 85 -->
 <!-- entete-page: — 85 — -->
@@ -2481,9 +2471,7 @@ II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
 Le Sénat a adopté six amendements, avec un avis défavorable du Gouvernement :
 
-- un amendement de la commission des finances précisant que les dépenses réelles de fonctionnement indirectement liées au service de collecte et de traitement des déchets ménagers et assimilés, par exemple la mobilisation
-
-(1) Amendements I-2227 de la commission des finances, I-2016 de MM. Cazeneuve et Jerretie et I-2094 de
+- un amendement de la commission des finances précisant que les dépenses réelles de fonctionnement indirectement liées au service de collecte et de traitement des déchets ménagers et assimilés, par exemple la mobilisation (1) Amendements I-2227 de la commission des finances, I-2016 de MM. Cazeneuve et Jerretie et I-2094 de
 
 Mme Pires Beaune. (2) Amendement I-2615 du Gouvernement. (3) Amendement I-1951 de M. Giraud.
 
@@ -2561,7 +2549,7 @@ L’Assemblée nationale a procédé à deux modifications :
 
 - un second amendement prévoyant un tarif réduit de TGAP-d applicable aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique, présenté également à l’initiative du Gouvernement.
 
-● Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée
+- Exonération des réceptions de déchets en provenance d’une installation de stockage qui n’est plus exploitée
 
 Cette exemption concernera les réceptions de déchets en provenance d’une installation de stockage où ces déchets ont été préalablement réceptionnés et qui :
 
@@ -2571,7 +2559,7 @@ Cette exemption concernera les réceptions de déchets en provenance d’une ins
 
 Elle vise à résoudre le problème posé par les anciennes décharges, fermées depuis plusieurs années, lorsque les déchets qu’elles renferment doivent être déplacés vers une autre installation de stockage. Dans cette configuration c’est à la collectivité de supporter le paiement de la TGAP-d, l’exploitant n’ayant plus d’existence juridique. En outre, lorsque ces déchets ont déjà été taxés dans la première installation, ce transfert génère une double-imposition qui n’est pas justifiée.
 
-● Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique
+- Tarif réduit appliqué aux résidus de tri issus de centres de tri performants réceptionnés dans des installations d’incinération présentant un haut rendement énergétique
 
 Les centres de tri séparent les déchets non valorisables – les résidus – de ceux qui peuvent être utilisés dans le cadre du recyclage. Ces centres supportent donc la TGAP lorsqu’ils apportent ces résidus dans les centres de stockage ou d’incinération. La hausse de la TGAP prévue par le présent article affecte donc de tels centres, alors même qu’ils participent à l’objectif d’accroissement du recyclage au détriment du stockage et de l’incinération.
 
@@ -2596,7 +2584,7 @@ Le Sénat a adopté trois modifications :
 
 - trois amendements identiques présentés par MM. Jean-François Longeot (UC) au nom de la commission de l’aménagement du territoire et du développement durable, Didier Mandelli (LR) et Joël Bigot (SR), adoptés avec un avis de sagesse de la commission et contre l’avis du Gouvernement, instaurent un abattement de 50 % de TGAP sur les résidus de déchets non valorisables issus d’installations de tri, de recyclage et de valorisation performantes.
 
-● Harmonisation de la terminologie concernant l’exonération des résidus d’amiante
+- Harmonisation de la terminologie concernant l’exonération des résidus d’amiante
 
 L’article 8, dans sa rédaction initiale, désigne « les matériaux d’isolation ou de construction contenant de l’amiante ». À l’initiative d’Olivier Cadic (UC), cette proposition reprend la terminologie de l’arrêté du 15 février 2016 relatif aux installations de stockage de déchets non dangereux, de « déchets de matériaux de construction contenant de l’amiante », afin d’assurer une interprétation harmonisée du champ de dérogation de la TGAP.
 
@@ -2607,7 +2595,7 @@ Enfin, cette disposition étend cette exemption de TGAP aux déchets d’équipe
 <!-- p. 91 -->
 <!-- entete-page: — 91 — -->
 
-● Création d’une exemption de TGAP pour les déchets ménagers et assimilés collectés au titre du service public des déchets
+- Création d’une exemption de TGAP pour les déchets ménagers et assimilés collectés au titre du service public des déchets
 
 Cette disposition instaure, à compter du 1er janvier 2021, une exemption de TGAP pour les déchets ménagers et assimilés collectés au titre du service public des déchets, dans une limite fixée par décret en fonction de la part de déchets collectés non valorisables.
 
@@ -2615,7 +2603,7 @@ Cette franchise de TGAP sera calculée en kilogrammes de déchets collectés par
 
 Une telle disposition aboutit à exonérer, selon les dispositions mêmes de son exposé sommaire, environ 1/3 des déchets collectés au titre du service public de gestion des déchets.
 
-● Instauration d’un abattement de 50 % sur la TGAP due au titre des résidus de déchets non valorisables issus d’installations de tri, de recyclage et de valorisation performantes
+- Instauration d’un abattement de 50 % sur la TGAP due au titre des résidus de déchets non valorisables issus d’installations de tri, de recyclage et de valorisation performantes
 
 Cette disposition est issue des trois amendements identiques susvisés.
 
@@ -2882,7 +2870,7 @@ Le Sénat a adopté onze modifications :
 
 - l’ajustement de la suppression de la taxe hydraulique, également à l’initiative de la commission des finances.
 
-● Report de l’entrée en vigueur de la taxe sur la vente de logements HLM
+- Report de l’entrée en vigueur de la taxe sur la vente de logements HLM
 
 Cet amendement, voté à l’initiative de Mme Dominique Estrosi Sassone (LR) et M. Julien Bargeton (LaREM), avec avis favorable de la commission et du Gouvernement, vise à modifier l’entrée en vigueur de la taxe sur les ventes de logement HLM.
 
@@ -2892,13 +2880,13 @@ Cet article souhaite modifier directement l’entrée en vigueur de cette dispos
 
 Le résultat n’est pas neutre, puisque la présente modification, en modifiant directement le dispositif de la loi de finances pour 2018, a pour effet que la taxe sur la vente de logements HLM ne s’appliquera qu’aux plus-values constatées au cours des exercices clos à compter du 31 décembre 2019, c’est-à-dire 2020.
 
-● Suppression de la taxe spéciale sur certains véhicules routiers
+- Suppression de la taxe spéciale sur certains véhicules routiers
 
 Cette modification, adoptée à l’initiative de Vincent Éblé, vise à exonérer de taxe spéciale sur certains véhicules routiers (TVSR) les véhicules porteurs de deux essieux ou d’un poids total autorisé à charge égal ou supérieur à 12 tonnes, mis en circulations sur la voie publique par les particuliers pour leur usage personnel, lorsqu’ils ne circulent pas plus de vingt-cinq jours par semestre.
 
 Cet amendement a reçu un avis de sagesse de la commission et défavorable du Gouvernement.
 
-● Abrogation de la taxe sur les ordres annulés dans le cadre d’opérations à haute fréquence
+- Abrogation de la taxe sur les ordres annulés dans le cadre d’opérations à haute fréquence
 
 Adopté à l’initiative de la commission des finances, avec un avis défavorable du Gouvernement, cet amendement vise à supprimer la taxe de
 
@@ -2909,7 +2897,7 @@ Adopté à l’initiative de la commission des finances, avec un avis défavorab
 
 l’article 235 ter ZD bis du CGI, qui frappe les ordres annulés dans le cadre d’opérations à haute fréquence.
 
-● Suppression des taxes sur les messages publicitaires
+- Suppression des taxes sur les messages publicitaires
 
 Issu d’une initiative gouvernementale ayant reçu un avis favorable de la commission, cet amendement supprime, à compter du 1er janvier 2020, les articles 302 bis KA, 302 bis KD et 302 bis KG du CGI.
 
@@ -2917,11 +2905,11 @@ Ces dispositions, qui taxent les messages publicitaires diffusés à la radio et
 
 Cette suppression au bénéfice des éditeurs et régies de messages publicitaires entraîne une perte de recettes d’environ 50 millions d’euros pour le budget général de l’État.
 
-● Coordination avec la suppression de certains droits fixes d’enregistrement dus par les sociétés
+- Coordination avec la suppression de certains droits fixes d’enregistrement dus par les sociétés
 
 Adopté à l’initiative de la commission des finances, avec une demande de retrait de la part du Gouvernement, cet amendement propose d’assurer une coordination en nettoyant le CGI de renvois privés d’effectivité du fait de la suppression de certains droits fixes dus au cours de la vie des sociétés.
 
-● Simplification en matière de droits fixes d’enregistrement dus par les sociétés
+- Simplification en matière de droits fixes d’enregistrement dus par les sociétés
 
 Adoptée à l’initiative du Gouvernement, avec un avis de sagesse de la commission, cette disposition exonère de droits d’enregistrement les apports, les actes de prorogation ou de dissolution des sociétés, l’augmentation ou la réduction de capital, les opérations de fusion, scission et apport partiel d’actif.
 
@@ -2929,30 +2917,30 @@ L’Assemblée nationale avait retenu, en la matière et en première lecture, l
 
 Cette disposition contient également des mesures à des fins de coordination et d’articulation.
 
-● Approfondissement des conséquences de la suppression de la Chambre nationale de la batellerie artisanale
+- Approfondissement des conséquences de la suppression de la Chambre nationale de la batellerie artisanale
 
 Adoptée à l’initiative du Gouvernement, avec un avis favorable de la commission, cette disposition permet d’aligner le statut des artisans bateliers sur le régime artisanal de droit commun en renvoyant dispositions législatives régissant l’immatriculation au répertoire des métiers.
 
 <!-- p. 102 -->
 <!-- entete-page: — 102 — -->
 
-● Maintien de la taxe sur la recherche d’hydrocarbures
+- Maintien de la taxe sur la recherche d’hydrocarbures
 
 Cette disposition, adoptée à l’initiative du groupe SR, maintient la taxe sur la recherche d’hydrocarbures de l’article 1590 du CGI, qui avait été supprimée par l’Assemblée nationale en première lecture.
 
 Le Gouvernement s’en est remis à la sagesse du Sénat.
 
-● Maintien de la taxe sur les friches commerciales
+- Maintien de la taxe sur les friches commerciales
 
 Le Sénat, par six amendements identiques représentant un large spectre de ses sensibilités, a souhaité rétablir la taxe sur les friches commerciales, dont la suppression avait été adoptée par l’Assemblée nationale en première lecture.
 
 Cette proposition a reçu un avis de sagesse du Gouvernement.
 
-● Suppression de la taxe sur les radioamateurs
+- Suppression de la taxe sur les radioamateurs
 
 Cette disposition, adoptée à l’initiative de la commission des finances avec avis favorable du Gouvernement, vise à supprimer la taxe sur les radioamateurs. Comme il l’a été souligné dans le récent rapport du Conseil des prélèvements obligatoires sur les taxes affectées (1), cette taxe possède un rendement de 600 000 euros et un coût de collecte de 409,6 % des montants collectés.
 
-● Ajustement de la suppression de la taxe hydraulique
+- Ajustement de la suppression de la taxe hydraulique
 
 Adopté à l’initiative de la commission des finances, cet amendement vise à décaler la date de suppression de la taxe hydraulique au 31 décembre 2019, en lieu et place du 1er décembre initialement prévu. Cet ajustement est destiné à éviter tout risque de confusion dans l’esprit des assujettis, qui pourraient ne se croire redevables que des onze douzièmes du montant de l’impôt pour l’année 2019.
 
@@ -3045,7 +3033,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● La loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie (1) a créé, au sein du CESEDA de nouveaux titres de séjour au bénéfice des jeunes au pair, des étudiants relevant d’un programme de mobilité et de certains étudiants ayant obtenu un diplôme au moins équivalent au grade de master.
+- La loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie (1) a créé, au sein du CESEDA de nouveaux titres de séjour au bénéfice des jeunes au pair, des étudiants relevant d’un programme de mobilité et de certains étudiants ayant obtenu un diplôme au moins équivalent au grade de master.
 
 S’ajoutant à la carte de séjour temporaire portant la mention « étudiant – programme de mobilité », délivrée pour une période inférieure ou égale à un an et renouvelable une fois, aux étudiants relevant d’un programme multilatéral comportant des mesures de mobilité dans un ou plusieurs États membres de l’Union européenne ou d’une convention entre au moins deux établissements d’enseignement supérieur situés dans au moins deux États
 
@@ -3062,7 +3050,7 @@ membres de l’Union européenne (article L. 313-7 du CESEDA), trois titres de s
 
 - la carte de séjour temporaire portant la mention « jeune au pair », délivrée pour une durée d’un an, renouvelable une fois, aux personnes âgées de dix-huit à trente ans, temporairement accueillies dans une famille d’une nationalité différente de la leur et avec laquelle elles ne possèdent aucun lien de parenté, dans le but d’améliorer leurs compétences linguistiques et leur connaissance de la France et ayant démontré qu’elles disposent d’une connaissance de base de la langue française, d’un niveau d’instruction secondaire ou de qualifications professionnelles (article L. 313-9 du CESEDA).
 
-● La délivrance de ces titres de séjour donne lieu à une tarification, dans les conditions prévues à l’article L. 311-13 du CESEDA.
+- La délivrance de ces titres de séjour donne lieu à une tarification, dans les conditions prévues à l’article L. 311-13 du CESEDA.
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -3193,17 +3181,17 @@ Les dispositifs dont il est proposé la suppression ou la modification dans le p
 
 \1.  L’exonération du revenu imposable des matériels informatiques remis gratuitement par l’employeur à ses salariés
 
-● Aux termes du 31° bis de l’article 81 du CGI, « l’avantage résultant pour le salarié de la remise gratuite par son employeur de matériels informatiques et de logiciels nécessaires à leur utilisation entièrement amortis et pouvant permettre l’accès à des services de communications électroniques et de communication au public en ligne » est « affranchi » de l’IR.
+- Aux termes du 31° bis de l’article 81 du CGI, « l’avantage résultant pour le salarié de la remise gratuite par son employeur de matériels informatiques et de logiciels nécessaires à leur utilisation entièrement amortis et pouvant permettre l’accès à des services de communications électroniques et de communication au public en ligne » est « affranchi » de l’IR.
 
 Les dons ainsi réalisés sont exonérés d’IR et exclus de l’assiette des cotisations de la sécurité sociale (1) ainsi que de celle des taxes et participations assises sur les salaires pour lesquelles la base est identique à celles des cotisations sociales (2). L’avantage consenti est limité à 2 000 euros par salarié par an.
 
-● Mal évalué et peu utilisé, le dispositif représente une dépense fiscale de 3 millions d’euros entre 2009 et 2011 (3) et de 5 millions d’euros entre 2012 et 2016. Le nombre de bénéficiaires n’a, pour sa part, jamais été identifié.
+- Mal évalué et peu utilisé, le dispositif représente une dépense fiscale de 3 millions d’euros entre 2009 et 2011 (3) et de 5 millions d’euros entre 2012 et 2016. Le nombre de bénéficiaires n’a, pour sa part, jamais été identifié.
 
 \2.  La provision spécifique pour aides à l’installation consenties par les entreprises à leurs salariés
 
-● Dispositif visant à inciter les employeurs à aider leurs salariés et favoriser ainsi la création d’entreprises, l’article 39 quinquies H du CGI permet aux entreprises de constituer des provisions spécifiques en franchise d’impôt, lorsqu’elles consentent à leurs salariés des aides à l’installation. Ces aides peuvent prendre la forme de prêts à taux privilégié ou d’investissements dans le capital des entreprises créées par leurs employés ou dans celui des sociétés liées.
+- Dispositif visant à inciter les employeurs à aider leurs salariés et favoriser ainsi la création d’entreprises, l’article 39 quinquies H du CGI permet aux entreprises de constituer des provisions spécifiques en franchise d’impôt, lorsqu’elles consentent à leurs salariés des aides à l’installation. Ces aides peuvent prendre la forme de prêts à taux privilégié ou d’investissements dans le capital des entreprises créées par leurs employés ou dans celui des sociétés liées.
 
-● Dispositif probablement méconnu et très largement sous-utilisé, il représente une dépense inférieure à 500 000 euros, sans qu’il soit possible d’affiner l’ordre de grandeur.
+- Dispositif probablement méconnu et très largement sous-utilisé, il représente une dépense inférieure à 500 000 euros, sans qu’il soit possible d’affiner l’ordre de grandeur.
 
 Le nombre de bénéficiaires, variable au cours des dernières années, est très limité : entre 2010 et 2016, seules 22 entreprises au total ont bénéficié du dispositif. Il ne peut, par conséquent, pas « être considéré comme atteignant son objectif incitatif » (4).
 
@@ -3214,7 +3202,7 @@ Le nombre de bénéficiaires, variable au cours des dernières années, est trè
 
 \3.  Les avantages fiscaux en faveur des sociétés financières d’innovation (SFI) et des sociétés de recherche agréées
 
-● Aux termes des articles 40 sexies et 39 quinquies A du CGI, peuvent donner lieu, en franchise d’IR ou sur l’IS, à la constitution d’un amortissement exceptionnel de 50 % :
+- Aux termes des articles 40 sexies et 39 quinquies A du CGI, peuvent donner lieu, en franchise d’IR ou sur l’IS, à la constitution d’un amortissement exceptionnel de 50 % :
 
 - les souscriptions d’actions auprès des sociétés ou organismes de recherche agréés par le ministre de l’économie et des finances ;
 
@@ -3222,15 +3210,15 @@ Le nombre de bénéficiaires, variable au cours des dernières années, est trè
 
 Par ailleurs, lorsque ces titres sont cédés après l’expiration d’un délai de trois ans, les plus-values éventuellement réalisées ne sont comprises dans les bénéfices imposables que pour la fraction de leur montant qui excède celui de l’amortissement exceptionnel (article 40 sexies du CGI).
 
-● Ces dispositifs ont évolué au cours du temps, pour tenir compte des modifications apportées au statut des sociétés concernées mais sont aujourd’hui éteints en pratique.
+- Ces dispositifs ont évolué au cours du temps, pour tenir compte des modifications apportées au statut des sociétés concernées mais sont aujourd’hui éteints en pratique.
 
 \4.  La déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d’intérêt collectif (SCIC)
 
-● Le dispositif permettant aux sociétés coopératives d’intérêt collectif (SCIC) de déduire de leur IS l’ensemble des excédents mis en réserves impartageables, résulte de l’article 50 de la loi de finances rectificative pour 2007 (1). Il est codifié au VIII de l’article 209 du CGI.
+- Le dispositif permettant aux sociétés coopératives d’intérêt collectif (SCIC) de déduire de leur IS l’ensemble des excédents mis en réserves impartageables, résulte de l’article 50 de la loi de finances rectificative pour 2007 (1). Il est codifié au VIII de l’article 209 du CGI.
 
 Sociétés coopératives particulières, les SCIC sont assujetties à l’obligation faite aux sociétés coopératives d’affecter au minimum 15 % de leurs résultats à une réserve légale (2) ainsi qu’à l’obligation spécifique de verser au minimum 50 % du solde (soit 42,5 %) à une réserve statutaire (3). L’ensemble des bénéfices affectés aux réserves impartageables est déductible du résultat imposable des SCIC, sans limitation aucune.
 
-● Pour la période 2010-2016, le nombre de bénéficiaires (entreprises) n’est jamais précisé. La dépense fiscale oscille, pour sa part, entre 2 et 3 millions d’euros selon les années.
+- Pour la période 2010-2016, le nombre de bénéficiaires (entreprises) n’est jamais précisé. La dépense fiscale oscille, pour sa part, entre 2 et 3 millions d’euros selon les années.
 
 (1) Loi n° 2007-1824 du 25 décembre 2007 de finances rectificative pour 2007. (2) Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération, article 16 alinéa 2. (3) Loi n° 47-1775 précitée, article 19 nonies.
 
@@ -3239,11 +3227,11 @@ Sociétés coopératives particulières, les SCIC sont assujetties à l’obliga
 
 \5.  Les dispositifs d’aide fiscale à l’investissement en faveur du logement social outre-mer
 
-● Créée pour encourager les investissements dans le secteur locatif social outre-mer, la réduction d’impôt prévue à l’article 199 undecies C du CGI est destinée aux personnes physiques domiciliées en France, c’est-à-dire en métropole ou dans les territoires ultra-marins, ainsi qu’aux entreprises soumises à l’IR. Elle s’applique pour les acquisitions et constructions de logements réalisés entre le 27 mai 2009 (1) et le 31 décembre 2017 dans les départements d’outre-mer et jusqu’au 31 décembre 2025 dans les collectivités d’outre-mer.
+- Créée pour encourager les investissements dans le secteur locatif social outre-mer, la réduction d’impôt prévue à l’article 199 undecies C du CGI est destinée aux personnes physiques domiciliées en France, c’est-à-dire en métropole ou dans les territoires ultra-marins, ainsi qu’aux entreprises soumises à l’IR. Elle s’applique pour les acquisitions et constructions de logements réalisés entre le 27 mai 2009 (1) et le 31 décembre 2017 dans les départements d’outre-mer et jusqu’au 31 décembre 2025 dans les collectivités d’outre-mer.
 
-● Dispositif « miroir », la déduction de l’assiette de l’IS, prévue à l’article 217 undecies du CGI est, pour la partie qui s’applique aux investissements en faveur du logement social, très proche de celle prévue à l’article 199 undecies C du CGI.
+- Dispositif « miroir », la déduction de l’assiette de l’IS, prévue à l’article 217 undecies du CGI est, pour la partie qui s’applique aux investissements en faveur du logement social, très proche de celle prévue à l’article 199 undecies C du CGI.
 
-● En application de l’article 244 quater X du CGI, certains organismes de logement social peuvent bénéficier, sur option, d’un crédit d’impôt au titre de l’acquisition, de la construction ou de la prise en crédit-bail, jusqu’au 31 décembre 2020, des logements neufs dans les départements d’outre-mer.
+- En application de l’article 244 quater X du CGI, certains organismes de logement social peuvent bénéficier, sur option, d’un crédit d’impôt au titre de l’acquisition, de la construction ou de la prise en crédit-bail, jusqu’au 31 décembre 2020, des logements neufs dans les départements d’outre-mer.
 
 Les modifications qui sont proposées par le présent article concernant l’aide fiscale à l’investissement en faveur du logement social outre-mer participent d’une volonté de recentrer ces dispositifs sur les objectifs et les bénéficiaires initiaux. Elles s’inscrivent également dans le prolongement du mouvement, engagé avec la création du crédit d’impôt de l’article 244 quater X du CGI, de substitution progressive des crédits d’impôts aux réductions d’impôt, substitution considérée comme plus efficace.
 
@@ -3272,7 +3260,7 @@ C.  DISPOSITIF MODIFIÉ
 
 Le présent article a fait l’objet de deux modifications principales, l’une rédactionnelle et l’autre complétant la liste des dépenses fiscales supprimées.
 
-● Souhaitant s’associer à la démarche du Gouvernement, le Rapporteur général a proposé la suppression d’une dépense fiscale dont la dénomination paraît favorable aux demandeurs d’emploi mais qui est en réalité, un dispositif peu efficace, mal ciblé et inéquitable.
+- Souhaitant s’associer à la démarche du Gouvernement, le Rapporteur général a proposé la suppression d’une dépense fiscale dont la dénomination paraît favorable aux demandeurs d’emploi mais qui est en réalité, un dispositif peu efficace, mal ciblé et inéquitable.
 
 Aux termes de l’article 83 du CGI, les demandeurs d’emploi depuis plus d’un an bénéficient, lorsqu’ils ne sont pas aux frais réels, de dispositions spécifiques au titre de la déduction forfaitaire pour frais professionnels : le plafond de droit commun, fixé à 430 euros, est porté, pour les personnes répondant à ces conditions, à 947 euros.
 
@@ -3287,9 +3275,9 @@ Reprenant à son compte la conclusion du comité d’évaluation des dépenses f
 
 Sensible à l’ensemble de ces arguments, l’Assemblée nationale a adopté, avec un avis favorable du Gouvernement, un amendement supprimant les dispositions spécifiques dont bénéficient, au titre de la déduction des frais professionnels, les demandeurs d’emploi de longue durée.
 
-● Le Gouvernement a souhaité procéder à une correction d’ordre rédactionnelle dans les dispositions relatives au taux réduit de TVA prévu à l’article 296 ter du CGI. L’amendement confirmant que les opérations d’investissement en faveur du logement social outre-mer financées via des prêts locatifs sociaux (PLS) continueront d’être éligibles au taux réduit de TVA a été adopté par l’Assemblée nationale avec un avis favorable, à titre personnel, du Rapporteur général.
+- Le Gouvernement a souhaité procéder à une correction d’ordre rédactionnelle dans les dispositions relatives au taux réduit de TVA prévu à l’article 296 ter du CGI. L’amendement confirmant que les opérations d’investissement en faveur du logement social outre-mer financées via des prêts locatifs sociaux (PLS) continueront d’être éligibles au taux réduit de TVA a été adopté par l’Assemblée nationale avec un avis favorable, à titre personnel, du Rapporteur général.
 
-● Lors de l’examen du présent article en commission des finances, un très large consensus s’est fait sur la nécessité de ne pas modifier le régime fiscal applicable aux SCIC. La commission a ainsi adopté, avec un avis de sagesse du Rapporteur général, un amendement maintenant la possibilité pour les SCIC de déduire de leur résultat l’ensemble des sommes mises en réserves impartageables.
+- Lors de l’examen du présent article en commission des finances, un très large consensus s’est fait sur la nécessité de ne pas modifier le régime fiscal applicable aux SCIC. La commission a ainsi adopté, avec un avis de sagesse du Rapporteur général, un amendement maintenant la possibilité pour les SCIC de déduire de leur résultat l’ensemble des sommes mises en réserves impartageables.
 
 À la faveur d’un amendement de notre collègue Serge Letchimy (Socialistes et apparentés) procédant à une réécriture de plusieurs alinéas du présent article, adopté contre l’avis du Rapporteur général comme du Gouvernement, l’Assemblée nationale a, dans un premier temps, supprimé l’ensemble des mesures relatives aux dispositifs en faveur de l’investissement social outre-mer ainsi que les dispositions relatives au régime fiscal des SCIC.
 
@@ -3306,13 +3294,13 @@ Le Rapporteur général souligne qu’à l’instar de l’Assemblée nationale,
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● Les modifications proposées s’agissant des dispositifs fiscaux d’aide à l’investissement en faveur du logement social outre-mer ont fait l’objet de débats nourris, lors de l’examen de la première comme de la seconde partie du présent projet de loi de finances, au cours de laquelle des aménagements, unanimement salués, ont d’ailleurs été apportés à ces dispositifs.
+- Les modifications proposées s’agissant des dispositifs fiscaux d’aide à l’investissement en faveur du logement social outre-mer ont fait l’objet de débats nourris, lors de l’examen de la première comme de la seconde partie du présent projet de loi de finances, au cours de laquelle des aménagements, unanimement salués, ont d’ailleurs été apportés à ces dispositifs.
 
 Le champ de la réduction d’impôt de l’article 199 undecies C a été étendu aux travaux de rénovation ou de réhabilitation engagés pour des logements de plus de vingt ans (1) ; le bénéfice du crédit d’impôt de l’article 244 quater X du CGI a été ouvert, sous conditions, à certains acteurs privés et les quotas de logements financés par des PLS augmentés (2) ; le fait générateur de l’avantage fiscal dans le cadre de ce même crédit d’impôt a, enfin, été modifié pour permettre un versement plus rapide (3).
 
 Par conséquent, le Rapporteur général, qui considère que l’extinction des dispositifs de défiscalisation participe d’un recentrage de l’avantage fiscal sur les bénéficiaires locaux ainsi que de la prolongation de la démarche vertueuse engagée pour substituer progressivement des crédits d’impôt à des dispositifs de réduction d’impôt estime qu’il faut s’en tenir, sur ce point, au texte adopté par l’Assemblée nationale.
 
-● Compte tenu de la position exprimée de manière transpartisane, à l’Assemblée nationale comme au Sénat, le Rapporteur général propose de supprimer les dispositions relatives aux SCIC.
+- Compte tenu de la position exprimée de manière transpartisane, à l’Assemblée nationale comme au Sénat, le Rapporteur général propose de supprimer les dispositions relatives aux SCIC.
 
 Il est ainsi proposé de rétablir le texte adopté par l’Assemblée nationale, en prenant le soin d’exclure les dispositions modifiant le régime applicable aux résultats des SCIC mis en réserves impartageables.
 
@@ -3335,7 +3323,7 @@ A.  ÉTAT DU DROIT
 
 Parmi les dispositifs fiscaux d’aide à l’investissement outre-mer, seule la réduction d’impôt prévue à l’article 199 undecies A du CGI n’a pas fait l’objet de commentaires dans le cadre de l’examen du présent projet de loi de finances.
 
-● Créé par la loi de finances pour 2001 (1) et substantiellement modifiée par la loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009, le dispositif vise « à réorienter l’effort de production vers les logements sociaux en rendant la défiscalisation de certains investissements plus attractive, sans toutefois pénaliser la production de logement intermédiaire, dont les plafonds de loyers seront revus à la baisse » (2).
+- Créé par la loi de finances pour 2001 (1) et substantiellement modifiée par la loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009, le dispositif vise « à réorienter l’effort de production vers les logements sociaux en rendant la défiscalisation de certains investissements plus attractive, sans toutefois pénaliser la production de logement intermédiaire, dont les plafonds de loyers seront revus à la baisse » (2).
 
 Souvent présenté comme un dispositif en faveur des propriétaires occupants, l’article 199 undecies A du CGI offre une réduction d’impôt au titre des sommes investies par les particuliers pour l’acquisition ou la construction de logements neufs outre-mer destinés à leur habitation principale, la réalisation de certains travaux immobiliers et pour la souscription de certains titres de sociétés.
 
@@ -3356,7 +3344,7 @@ Trois types d’opérations peuvent ainsi donner lieu au bénéfice de la réduc
 
 Le bénéfice de la réduction d’impôt est également ouvert au titre des travaux de réhabilitation ou de confortation contre le risque sismique effectués dans des logements achevés depuis plus de vingt ans, à condition que le propriétaire s’engage à affecter le logement à sa résidence principale, pour une durée au moins égale à cinq ans ou à le donner en location nue à usage d’habitation principale, dans les six mois suivant l’achèvement des travaux à des personnes qui ne sont pas son conjoint ni un membre de son foyer fiscal (e du 2 du même article).
 
-● La loi de finances pour 2018 (1) a étendu le champ d’application de la réduction d’impôt aux dépenses engagées au titre des travaux de confortation contre le risque cyclonique, effectués dans les mêmes conditions que celle rappelées ci-dessus. Elle a également prorogé d’une durée de trois ans, soit jusqu’au 31 décembre 2020, l’éligibilité des travaux de réhabilitation et de rénovation précisés au e du 2 de l’article 199 undecies A du CGI.
+- La loi de finances pour 2018 (1) a étendu le champ d’application de la réduction d’impôt aux dépenses engagées au titre des travaux de confortation contre le risque cyclonique, effectués dans les mêmes conditions que celle rappelées ci-dessus. Elle a également prorogé d’une durée de trois ans, soit jusqu’au 31 décembre 2020, l’éligibilité des travaux de réhabilitation et de rénovation précisés au e du 2 de l’article 199 undecies A du CGI.
 
 Le tableau ci-dessous rappelle, de manière schématique, les différents investissements éligibles à la réduction d’impôt.
 
@@ -3384,9 +3372,9 @@ Source : commission des finances.
 
 \2.  Exclusion de l’assiette de la réduction d’impôt des travaux de réhabilitation qui constituent des charges déductibles des revenus fonciers.
 
-● L’article 31 du CGI énumère les charges de propriété qui sont déductibles du revenu imposable du propriétaire. Sont notamment visées les dépenses de réparation et d’entretien effectivement supportées par le propriétaire, les dépenses d’amélioration afférentes aux locaux d’habitation, à l’exclusion des frais correspondant à des travaux de construction, de reconstruction ou d’agrandissement ainsi que des dépenses au titre desquelles le propriétaire bénéficie du crédit d’IR prévu à l’article 200 quater ou de celui prévu à l’article 200 quater A du CGI.
+- L’article 31 du CGI énumère les charges de propriété qui sont déductibles du revenu imposable du propriétaire. Sont notamment visées les dépenses de réparation et d’entretien effectivement supportées par le propriétaire, les dépenses d’amélioration afférentes aux locaux d’habitation, à l’exclusion des frais correspondant à des travaux de construction, de reconstruction ou d’agrandissement ainsi que des dépenses au titre desquelles le propriétaire bénéficie du crédit d’IR prévu à l’article 200 quater ou de celui prévu à l’article 200 quater A du CGI.
 
-● Les dispositions relatives aux travaux de réhabilitation et de rénovation des logements achevés depuis plus de vingt ans situés outre-mer qui ouvrent droit au bénéfice de la réduction d’impôt prévue à l’article 199 undecies A du CGI prévoient que les travaux « qui constituent des charges déductibles des revenus fonciers en application de l’article 31 » sont explicitement exclus du champ de la réduction d’impôt.
+- Les dispositions relatives aux travaux de réhabilitation et de rénovation des logements achevés depuis plus de vingt ans situés outre-mer qui ouvrent droit au bénéfice de la réduction d’impôt prévue à l’article 199 undecies A du CGI prévoient que les travaux « qui constituent des charges déductibles des revenus fonciers en application de l’article 31 » sont explicitement exclus du champ de la réduction d’impôt.
 
 La loi de finances pour 2018 a, par ailleurs, complété l’article 199 undecies A du CGI d’un 9, qui dispose que « pour une même dépense, les dispositions du e du 2 sont exclusives d’une déduction de charge pour la détermination des revenus catégoriels ». L’objectif est clair : il s’agit d’éviter tout cumul d’avantages fiscaux au titre d’une seule et même opération.
 
@@ -3419,11 +3407,11 @@ A.  ÉTAT DU DROIT
 
 L’état du droit a été rappelé dans le commentaire de l’article 55, rédigé dans le cadre de l’examen en première lecture de la seconde partie du présent projet de loi de finances (1).
 
-● Dispositif de référence pour la défiscalisation en faveur de l’investissement outre-mer, la réduction d’IR régie par l’article 199 undecies B du CGI représente 65 % de la dépense fiscale totale et concentre 88 % des bénéficiaires des dispositifs fiscaux (2).
+- Dispositif de référence pour la défiscalisation en faveur de l’investissement outre-mer, la réduction d’IR régie par l’article 199 undecies B du CGI représente 65 % de la dépense fiscale totale et concentre 88 % des bénéficiaires des dispositifs fiscaux (2).
 
 Héritier de dispositifs mis en place à la suite de la départementalisation des territoires d’outre-mer en 1946, l’article 199 undecies B du CGI dans sa rédaction actuelle est le fruit de plusieurs évolutions, apportées principalement (mais non exclusivement) par les lois successives relatives à l’outre-mer. Les principales évolutions sont rappelées dans le commentaire de l’article 55 précité.
 
-● Aux termes de l’article 199 undecies B du CGI, les contribuables domiciliés en France au sens de l’article 4 B du CGI peuvent bénéficier d’une réduction d’impôt lorsqu’ils réalisent directement outre-mer certains investissements productifs neufs, dans le cadre d’une entreprise exerçant une activité agricole, industrielle, commerciale ou artisanale.
+- Aux termes de l’article 199 undecies B du CGI, les contribuables domiciliés en France au sens de l’article 4 B du CGI peuvent bénéficier d’une réduction d’impôt lorsqu’ils réalisent directement outre-mer certains investissements productifs neufs, dans le cadre d’une entreprise exerçant une activité agricole, industrielle, commerciale ou artisanale.
 
 (1) Joël Giraud, Rapport sur le projet de loi de finances pour 2019, tome III, Assemblée nationale,
 
@@ -3436,7 +3424,7 @@ La réduction d’impôt bénéficie également aux associés ou membres personn
 
 Les sociétés soumises de plein droit à l’IS peuvent également, lorsque leurs actions sont intégralement et directement détenues par des personnes physiques domiciliées en France, et lorsqu’elles ont pour « objectif exclusif l’acquisition d’investissements productifs en vue de la location au profit d’une entreprise située dans les départements ou collectivités d’outre-mer » (2) ; bénéficier de la réduction d’impôt.
 
-● Précisé à l’article 199 undecies B du CGI, le champ des investissements éligibles est large et le taux de la réduction d’impôt varie en fonction du secteur et du territoire dans lequel ils sont réalisés. Les taux diffèrent également selon que l’investissement est réalisé directement par le contribuable ou dans le cadre d’un schéma locatif.
+- Précisé à l’article 199 undecies B du CGI, le champ des investissements éligibles est large et le taux de la réduction d’impôt varie en fonction du secteur et du territoire dans lequel ils sont réalisés. Les taux diffèrent également selon que l’investissement est réalisé directement par le contribuable ou dans le cadre d’un schéma locatif.
 
 Le tableau ci-dessous indique le taux de la réduction d’impôt applicable selon les situations.
 
@@ -3486,7 +3474,7 @@ A.  ÉTAT DU DROIT
 
 L’état du droit a été rappelé dans le commentaire de l’article 11 bis A.
 
-● La réduction d’impôt prévue à l’article 199 undecies B du CGI s’applique notamment aux travaux de rénovation et de réhabilitation d’hôtels ou de résidence de tourisme et de village de vacances classés, conformément au quatorzième alinéa de l’article précité.
+- La réduction d’impôt prévue à l’article 199 undecies B du CGI s’applique notamment aux travaux de rénovation et de réhabilitation d’hôtels ou de résidence de tourisme et de village de vacances classés, conformément au quatorzième alinéa de l’article précité.
 
 (1) M. Olivier Dussopt, secrétaire d’État auprès du ministre de l’action et des comptes publics, séance du
 
@@ -3495,7 +3483,7 @@ L’état du droit a été rappelé dans le commentaire de l’article 11 bis A.
 <!-- p. 124 -->
 <!-- entete-page: — 124 — -->
 
-● L’avantage fiscal associé est calculé sur la base du taux de la réduction d’impôt, lequel varie selon les territoires dans lesquels les investissements sont réalisés. Ainsi, lorsqu’ils sont effectués à Saint-Martin, en Polynésie française, dans les îles Wallis et Futuna, dans les Terres australes et antarctiques françaises, à Saint-Pierre-et-Miquelon et en Nouvelle-Calédonie, les travaux de rénovation et de réhabilitation d’hôtels ouvrent droit à une réduction d’impôt au taux de 45,9 %. Dans les autres cas (c’est-à-dire lorsque les travaux sont effectués dans les départements et régions d’outre-mer), ce taux est porté à 53,55 %.
+- L’avantage fiscal associé est calculé sur la base du taux de la réduction d’impôt, lequel varie selon les territoires dans lesquels les investissements sont réalisés. Ainsi, lorsqu’ils sont effectués à Saint-Martin, en Polynésie française, dans les îles Wallis et Futuna, dans les Terres australes et antarctiques françaises, à Saint-Pierre-et-Miquelon et en Nouvelle-Calédonie, les travaux de rénovation et de réhabilitation d’hôtels ouvrent droit à une réduction d’impôt au taux de 45,9 %. Dans les autres cas (c’est-à-dire lorsque les travaux sont effectués dans les départements et régions d’outre-mer), ce taux est porté à 53,55 %.
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -3538,9 +3526,7 @@ Parmi ces rectifications, peuvent être mentionnées :
 
 - l’exonération totale des produits de participations intragroupes inéligibles au régime mère-fille en application du deuxième alinéa de l’article 223 B ;
 
-- la neutralisation des abandons de créance et des subventions intragroupes en application du cinquième alinéa du même article 223 B, conduisant à minorer le résultat d’ensemble de la somme comprise dans le résultat
-
-(1) Le présent article ne modifie pas le périmètre de l’intégration fiscale. Il est renvoyé au commentaire de première lecture pour une analyse approfondie des différentes formes que peuvent revêtir les groupes fiscalement intégrés (Joël Giraud, rapport précité, pages 340-347). (2) Les modalités de détermination du résultat du groupe intégré et les différentes rectifications sont étudiées en détail dans le commentaire de première lecture (Joël Giraud, rapport précité, pages 347-365).
+- la neutralisation des abandons de créance et des subventions intragroupes en application du cinquième alinéa du même article 223 B, conduisant à minorer le résultat d’ensemble de la somme comprise dans le résultat (1) Le présent article ne modifie pas le périmètre de l’intégration fiscale. Il est renvoyé au commentaire de première lecture pour une analyse approfondie des différentes formes que peuvent revêtir les groupes fiscalement intégrés (Joël Giraud, rapport précité, pages 340-347). (2) Les modalités de détermination du résultat du groupe intégré et les différentes rectifications sont étudiées en détail dans le commentaire de première lecture (Joël Giraud, rapport précité, pages 347-365).
 
 <!-- p. 126 -->
 <!-- entete-page: — 126 — -->
@@ -3570,7 +3556,7 @@ B.  DISPOSITIF PROPOSÉ
 
 Tirant les conséquences de la jurisprudence européenne, le présent article vise à assurer au régime français de l’intégration fiscale une robustesse juridique maximale, tout en maintenant son attractivité.
 
-● Cet article modifie les dispositions applicables à quatre opérations :
+- Cet article modifie les dispositions applicables à quatre opérations :
 
 - le champ de la QPFC de 1 % applicable aux dividendes relevant du régime mère-fille est étendu aux participations d’une société française non membre du groupe dans une société européenne, sous réserve que ces deux sociétés remplissent les conditions pour faire partie du groupe – hors assujettissement à l’IS pour la société européenne – et que la société française n’ait pas refusé d’appartenir au groupe ;
 
@@ -3580,7 +3566,7 @@ Tirant les conséquences de la jurisprudence européenne, le présent article vi
 
 - la neutralisation de la QPFC imposable dans le cadre de la « niche Copé » est supprimée et le taux de cette quote-part est ramené de 12 % à 5 % pour la totalité des entreprises, qu’elles appartiennent à un groupe fiscalement intégré ou non.
 
-● L’identité de traitement des situations associant, d’une part, des sociétés membres du groupe intégré, d’autre part, une société membre et une société européenne remplissant les conditions d’appartenance au groupe en dehors de l’assujettissement à l’IS et, enfin, une société française non membre et une société européenne qui remplissent les conditions, vise à garantir une compatibilité totale du régime français au droit européen. Tel est l’objectif du nouveau dispositif de QPFC de 1 % applicable aux dividendes.
+- L’identité de traitement des situations associant, d’une part, des sociétés membres du groupe intégré, d’autre part, une société membre et une société européenne remplissant les conditions d’appartenance au groupe en dehors de l’assujettissement à l’IS et, enfin, une société française non membre et une société européenne qui remplissent les conditions, vise à garantir une compatibilité totale du régime français au droit européen. Tel est l’objectif du nouveau dispositif de QPFC de 1 % applicable aux dividendes.
 
 En effet, au regard du droit européen, la situation d’une société étrangère établie dans un État membre par rapport à une société française est identique, que cette société française soit ou non membre d’un groupe fiscalement intégré, dans la mesure où la société étrangère n’a aucune prise en la matière. Dès lors, réserver certains avantages aux seules opérations associant la société étrangère et une société française nécessairement membre d’un groupe intégré risque sérieusement de conduire, sous l’angle européen, à une différence de traitement injustifiée susceptible de constituer une discrimination contraire aux libertés d’établissement et de circulation des capitaux garanties par les traités.
 
@@ -3595,7 +3581,7 @@ En tout état de cause, il existe une différence de situation objective entre, 
 
 Le périmètre retenu par le Gouvernement pour l’application des règles d’intégration fiscale est donc non seulement pertinent, mais juridiquement justifié et solide.
 
-● L’impact budgétaire de la réforme des règles applicables à l’intégration fiscale fait l’objet d’un chiffrage relativement lacunaire, estimé à un coût pérenne annuel de 110 millions d’euros. Cet impact négatif est dû aux modifications touchant la QPFC imposable dans le cadre de la « niche Copé », la diminution du taux de 12 % à 5 % concernant toutes les entreprises, y compris celles n’appartenant pas à un groupe intégré et donc déjà pleinement assujetties à cette QPFC.
+- L’impact budgétaire de la réforme des règles applicables à l’intégration fiscale fait l’objet d’un chiffrage relativement lacunaire, estimé à un coût pérenne annuel de 110 millions d’euros. Cet impact négatif est dû aux modifications touchant la QPFC imposable dans le cadre de la « niche Copé », la diminution du taux de 12 % à 5 % concernant toutes les entreprises, y compris celles n’appartenant pas à un groupe intégré et donc déjà pleinement assujetties à cette QPFC.
 
 C.  DISPOSITIF MODIFIÉ
 
@@ -3633,7 +3619,7 @@ En dehors de ces trois hypothèses, le taux de la QPFC imposable reste de 12 % :
 
 Contrairement à ce qui a pu être craint lors des débats parlementaires, ce dispositif n’introduit pas, à l’égard des cessions de titres ou des participations concernant des sociétés françaises qui ne sont pas membres d’un groupe intégré mais qui pourraient l’être, de différence de traitement susceptible de constituer une rupture d’égalité injustifiée.
 
-● En effet, si la cession des titres est faite entre deux sociétés françaises ou si les dividendes résultent de la participation de l’une dans l’autre, la situation est la suivante :
+- En effet, si la cession des titres est faite entre deux sociétés françaises ou si les dividendes résultent de la participation de l’une dans l’autre, la situation est la suivante :
 
 - soit les sociétés sont membres du même groupe intégré, et alors le droit de l’intégration fiscale s’applique ;
 
@@ -3645,20 +3631,20 @@ La troisième hypothèse prévue dans le cadre de la baisse du taux de la QPFC, 
 
 Ainsi qu’il a été vu lors de la présentation du dispositif relatif aux dividendes, il n’y aurait guère de sens à appliquer les règles de l’intégration fiscale dans une telle situation, sauf à vider de sens ce régime et à supprimer son caractère optionnel. Au demeurant, si les règles de l’intégration devaient être appliquées, pourquoi se limiter au taux réduit de QPFC et ne pas étendre l’ensemble des dispositifs propres à l’intégration ? Un tel raisonnement par l’absurde démontre la différence objective de situation entre la troisième hypothèse et les relations qu’entretiendraient deux sociétés françaises.
 
-● La configuration du dispositif ne saurait non plus être rapprochée de celle ayant récemment conduit le Conseil constitutionnel à censurer pour rupture d’égalité des dispositions s’appliquant uniquement aux groupes intégrés et non aux sociétés françaises qui, sans appartenir à un tel groupe, remplissent les conditions prévues.
+- La configuration du dispositif ne saurait non plus être rapprochée de celle ayant récemment conduit le Conseil constitutionnel à censurer pour rupture d’égalité des dispositions s’appliquant uniquement aux groupes intégrés et non aux sociétés françaises qui, sans appartenir à un tel groupe, remplissent les conditions prévues.
 
 <!-- p. 131 -->
 <!-- entete-page: — 131 — -->
 
 Ces dispositions étaient en effet relatives à la contribution de 3 % sur les dividendes (1) et à la cotisation sur la valeur ajoutée des entreprises (CVAE) (2), qui sont des impôts distincts de l’IS. Le Conseil constitutionnel a logiquement jugé qu’il n’était pas possible d’asseoir une différence de traitement sur des règles propres à l’IS à propos d’impositions distinctes de ce dernier.
 
-● En outre, il y a lieu de rappeler que le Conseil constitutionnel admet les différences de traitement :
+- En outre, il y a lieu de rappeler que le Conseil constitutionnel admet les différences de traitement :
 
 - entre les sociétés membres d’un groupe intégré et les autres sociétés, notamment celles relevant du régime mère-fille ;
 
 - entre les groupes ayant des filiales établies dans un autre État membre de l’Union européenne et ceux dont les filiales sont établies dans des pays tiers (3).
 
-● Enfin, l’existence de deux taux de QPFC, selon que l’opération associe ou non un groupe fiscalement intégré ou des situations assimilées, n’est pas inédite et existe déjà dans le droit en vigueur.
+- Enfin, l’existence de deux taux de QPFC, selon que l’opération associe ou non un groupe fiscalement intégré ou des situations assimilées, n’est pas inédite et existe déjà dans le droit en vigueur.
 
 En effet, dans le cadre du régime mère-fille, la QPFC imposable est de :
 
@@ -3699,7 +3685,7 @@ A.  LES ASSOUPLISSEMENTS APPORTÉS EN MATIÈRE DE CESSATION
 
 OU DE SORTIE DU GROUPE
 
-● Le premier amendement du Gouvernement adopté par le Sénat sur le présent article (1) apporte une précision opportune aux articles 223 R et 223 S du CGI dans l’hypothèse d’une fusion relevant du régime spécial et dans le cadre de laquelle la société mère d’un groupe est absorbée par une autre société membre du groupe qui exerce l’une des options pour s’ériger tête de groupe.
+- Le premier amendement du Gouvernement adopté par le Sénat sur le présent article (1) apporte une précision opportune aux articles 223 R et 223 S du CGI dans l’hypothèse d’une fusion relevant du régime spécial et dans le cadre de laquelle la société mère d’un groupe est absorbée par une autre société membre du groupe qui exerce l’une des options pour s’ériger tête de groupe.
 
 En vertu de cet amendement, une telle fusion ne sera pas assimilée à une cessation du groupe, permettant le maintien de la dispense de réintégration de la QPFC et des abandons de créance et subventions. Plus généralement, l’ensemble des dispositions prévues par le CGI au titre de la cessation de groupe ne seront pas
 
@@ -3710,7 +3696,7 @@ En vertu de cet amendement, une telle fusion ne sera pas assimilée à une cessa
 
 applicables tant que la société absorbante n’aura pas cessé le groupe ou, si elle est ultérieurement absorbée, tant que la nouvelle société absorbante ne l’aura pas fait.
 
-● Le même amendement contient une autre avancée sensible assouplissant le cadre juridique des sorties et cessations de groupe – qui ont d’importantes conséquences fiscales, ainsi qu’il a été vu.
+- Le même amendement contient une autre avancée sensible assouplissant le cadre juridique des sorties et cessations de groupe – qui ont d’importantes conséquences fiscales, ainsi qu’il a été vu.
 
 Cet amendement réécrit le deuxième alinéa de l’article 223 S du CGI, afin d’exclure l’application des dispositions prévues dans de telles hypothèses si, alors que la société mère dénonce l’option qui l’a conduit à s’ériger en société tête de groupe, elle formule une autre option permettant une telle érection. Cela vise par exemple la dénonciation d’une option pour être à la tête d’un groupe horizontal afin de formuler l’option pour être à la tête d’un groupe vertical, ou inversement.
 
@@ -3737,11 +3723,11 @@ d’une société étrangère établie au Royaume-Uni, cesseraient d’exister o
 
 Afin d’éviter une telle situation, dont l’impact fiscal serait particulièrement lourd, l’amendement du Gouvernement introduit au 6 de l’article 223 L du CGI un nouveau k qui prévoit deux mesures.
 
-● En premier lieu, la société britannique est réputée remplir les conditions prévues dans le cadre de l’intégration fiscale jusqu’à la clôture de l’exercice au cours duquel le retrait de l’Union intervient soit, pour un exercice coïncidant avec l’année civile, jusqu’au 31 décembre 2019.
+- En premier lieu, la société britannique est réputée remplir les conditions prévues dans le cadre de l’intégration fiscale jusqu’à la clôture de l’exercice au cours duquel le retrait de l’Union intervient soit, pour un exercice coïncidant avec l’année civile, jusqu’au 31 décembre 2019.
 
 Cela offre au groupe un délai lui permettant de se préparer, pour réorganiser ses participations ou pour prendre les mesures requises afin de faire face à la réintégration des sommes devant être rapportées au résultat d’ensemble en application des articles 223 F et 223 R du CGI.
 
-● En second lieu, et surtout, ce nouveau k permet à une société étrangère établie dans l’Union ou dans l’EEE et détenue par l’ancienne entité mère non-résidente désormais hors de ces espaces, de se substituer à celle-ci, cette substitution ne constituant pas une cessation du groupe et n’imposant aucun renouvellement des options et accords prévus.
+- En second lieu, et surtout, ce nouveau k permet à une société étrangère établie dans l’Union ou dans l’EEE et détenue par l’ancienne entité mère non-résidente désormais hors de ces espaces, de se substituer à celle-ci, cette substitution ne constituant pas une cessation du groupe et n’imposant aucun renouvellement des options et accords prévus.
 
 Dans cette hypothèse, le groupe continue.
 
@@ -3772,11 +3758,11 @@ Le dispositif de l’amendement I-809 est pourtant bienvenu, et doit être inté
 
 En effet, ce dispositif prévoit deux aménagements importants.
 
-● En premier lieu, en réécrivant la première phrase de l’alinéa 30, il précise à l’article 223 F du CGI les modalités de « déneutralisation » de la QPFC imposable dans le cadre de la « niche Copé » au titre de plus-values de cessions intervenues avant 2019.
+- En premier lieu, en réécrivant la première phrase de l’alinéa 30, il précise à l’article 223 F du CGI les modalités de « déneutralisation » de la QPFC imposable dans le cadre de la « niche Copé » au titre de plus-values de cessions intervenues avant 2019.
 
 En l’état de sa rédaction, l’article 12 ne prévoit la réintégration de la QPFC que lors de la première cession des titres réalisée à compter de 2019 ou en cas de sortie du groupe de la société propriétaire des titres également à compter de 2019. Ces hypothèses ne sont pas exhaustives, aussi convient-il d’ajouter les cas dans lesquels cette société propriétaire perd la qualité de société intermédiaire, de société étrangère ou d’entité mère non-résidente, qui sont des catégories de sociétés qui, sans faire partie du groupe, s’inscrivent dans la chaîne de participation et permettent des détentions indirectes de sociétés membres.
 
-● En second lieu, ce dispositif permet d’apporter une précision sur certaines rectifications dans le cadre de fusions relevant du régime spécial prévu à l’article 210 A du CGI (2).
+- En second lieu, ce dispositif permet d’apporter une précision sur certaines rectifications dans le cadre de fusions relevant du régime spécial prévu à l’article 210 A du CGI (2).
 
 (1) Amendement I-809 du Gouvernement. (2) Pour une présentation détaillée de ce régime, il est renvoyé au commentaire de l’article 14 du second projet de loi de finances rectificative pour 2017 (Joël Giraud, Rapport sur le projet de loi de finances rectificative pour 2017, Assemblée nationale, XVe législature, n° 432, 29 novembre 2017, pages 321-343).
 
@@ -3787,7 +3773,7 @@ Actuellement, en application du deuxième alinéa de l’article 223 R du CGI, e
 
 Il convient de maintenir cette dispense d’imposition de la QPFC de la « niche Copé » et des abandons de créance et subventions dans l’hypothèse de fusions placées sous le régime spécial, dès lors que la sortie du groupe ou la perte d’une qualité propre au régime de l’intégration fiscale résulte d’une telle fusion.
 
-● En conséquence, le Rapporteur général propose de compléter le présent article par ces deux précisions relatives aux hypothèses de « déneutralisation » de la QPFC de la « niche Copé » et aux conséquences des fusions sur l’imposition de certaines opérations.
+- En conséquence, le Rapporteur général propose de compléter le présent article par ces deux précisions relatives aux hypothèses de « déneutralisation » de la QPFC de la « niche Copé » et aux conséquences des fusions sur l’imposition de certaines opérations.
 
 Il propose également de préciser les modalités d’entrée en vigueur des modifications apportées au régime de l’intégration fiscale pour que les mesures relatives au « Brexit » puissent bénéficier à tous les groupes concernés.
 
@@ -3818,13 +3804,13 @@ A.  ÉTAT DU DROIT
 
 Le droit français contient une demi-douzaine de dispositifs d’encadrement de la déductibilité des charges financières, ces dernières pouvant constituer un vecteur privilégié d’évasion fiscale.
 
-● Parmi ces outils, le I de l’article 212 du CGI encadre la déductibilité des intérêts versés par une entreprise à des entreprises qui lui sont liées (relation mère-fille ou relation de sociétés sœurs). Cet encadrement est double :
+- Parmi ces outils, le I de l’article 212 du CGI encadre la déductibilité des intérêts versés par une entreprise à des entreprises qui lui sont liées (relation mère-fille ou relation de sociétés sœurs). Cet encadrement est double :
 
 - le montant des intérêts admis en déduction est plafonné par application du taux moyen pratiqué par les établissements de crédit (a du I) ;
 
 - la déduction n’est admise que si l’entreprise à qui les intérêts sont servis est assujettie, à raison de ces intérêts, à un impôt sur les bénéfices au moins égal au quart de l’impôt français (b du même I).
 
-● Les II et III du même article 212 consacrent un outil particulier dédié à la lutte contre la sous-capitalisation des entreprises, qui limite le montant d’intérêts déductibles en cas de dépassement simultané de trois ratios :
+- Les II et III du même article 212 consacrent un outil particulier dédié à la lutte contre la sous-capitalisation des entreprises, qui limite le montant d’intérêts déductibles en cas de dépassement simultané de trois ratios :
 
 - ratio d’endettement, reposant sur le rapport entre le montant des sommes laissées ou mises à disposition de l’entreprise par des entreprises liées et une fois et demie les capitaux propres de l’entreprise ;
 
@@ -3841,11 +3827,11 @@ Le III de cet article 212 prévoit une clause de sauvegarde permettant d’exclu
 
 L’article 223 B du CGI adapte l’outil de lutte contre la sous-capitalisation aux sociétés appartenant à un groupe fiscalement intégré au sens des articles 223 A et 223 A bis du CGI.
 
-● Existe également un mécanisme de plafonnement général de la déductibilité des charges financières nettes en application des articles 212 bis et 223 B bis du CGI, le second ayant trait à l’intégration fiscale. Les charges financières nettes correspondent à la différence positive entre les charges financières et les produits financiers soit, de façon simplifiée, à la différence entre les intérêts versés et ceux perçus.
+- Existe également un mécanisme de plafonnement général de la déductibilité des charges financières nettes en application des articles 212 bis et 223 B bis du CGI, le second ayant trait à l’intégration fiscale. Les charges financières nettes correspondent à la différence positive entre les charges financières et les produits financiers soit, de façon simplifiée, à la différence entre les intérêts versés et ceux perçus.
 
 En vertu de ce mécanisme, communément appelé « rabot », les charges financières nettes sont réintégrées au résultat à hauteur de 25 % de leur montant, sauf si ce dernier est inférieur à 3 millions d’euros.
 
-● Enfin, l’un des autres dispositifs d’encadrement est prévu au IX de l’article 209 du CGI et porte spécifiquement sur la déductibilité des charges financières afférentes à l’acquisition de titres de participation (1).
+- Enfin, l’un des autres dispositifs d’encadrement est prévu au IX de l’article 209 du CGI et porte spécifiquement sur la déductibilité des charges financières afférentes à l’acquisition de titres de participation (1).
 
 \2.  Le mécanisme de plafonnement prévu par la directive « ATAD »
 
@@ -3874,7 +3860,7 @@ L’article 4 prévoit différentes possibilités d’assouplissement du mécani
 
 B.  DISPOSITIF PROPOSÉ
 
-● Le présent article 13 transpose l’article 4 de la directive « ATAD » sans laxisme ni rigueur excessive et pour une application aux exercices ouverts à compter du 1er janvier 2019. Il procède à cet effet à la réécriture intégrale des articles 212 bis et 223 B bis du CGI et abroge ainsi le mécanisme actuel du « rabot ».
+- Le présent article 13 transpose l’article 4 de la directive « ATAD » sans laxisme ni rigueur excessive et pour une application aux exercices ouverts à compter du 1er janvier 2019. Il procède à cet effet à la réécriture intégrale des articles 212 bis et 223 B bis du CGI et abroge ainsi le mécanisme actuel du « rabot ».
 
 La notion de charges financières nettes retenue correspond à la définition donnée par la directive ; elle est plus large que celle actuellement prévue dans le cadre du « rabot ».
 
@@ -3887,25 +3873,23 @@ Inversement, en cas de sous-capitalisation, un durcissement de l’encadrement e
 <!-- p. 140 -->
 <!-- entete-page: — 140 — -->
 
-● Compte tenu de la mise en place d’un nouveau dispositif contre la sous-capitalisation, les règles actuellement en vigueur, prévues aux II et III de l’article 212, sont abrogées.
+- Compte tenu de la mise en place d’un nouveau dispositif contre la sous-capitalisation, les règles actuellement en vigueur, prévues aux II et III de l’article 212, sont abrogées.
 
 D’autres outils, redondants avec le nouveau mécanisme ou jugés peu efficaces au regard des objectifs poursuivis, sont également abrogés.
 
-● Enfin, la transposition est assortie d’un dispositif de report afin d’assurer au nouveau mécanisme une certaine souplesse :
+- Enfin, la transposition est assortie d’un dispositif de report afin d’assurer au nouveau mécanisme une certaine souplesse :
 
 - les charges financières nettes non admises en déduction peuvent être reportées en avant, sans limitation temporelle ;
 
 - la capacité de déduction inemployée peut être reportée en avant sur cinq exercices.
 
-● La réforme de l’encadrement de la déductibilité des charges financières réalisée par le présent article ne fait l’objet que d’un chiffrage partiel limité aux exercices ouverts en 2019. Sur cette base, le nouveau dispositif devrait entraîner une perte de recettes d’IS à hauteur de 200 millions d’euros, dont environ 120 millions d’euros supportés au titre de l’exercice budgétaire 2019.
+- La réforme de l’encadrement de la déductibilité des charges financières réalisée par le présent article ne fait l’objet que d’un chiffrage partiel limité aux exercices ouverts en 2019. Sur cette base, le nouveau dispositif devrait entraîner une perte de recettes d’IS à hauteur de 200 millions d’euros, dont environ 120 millions d’euros supportés au titre de l’exercice budgétaire 2019.
 
 C.  DISPOSITIF MODIFIÉ
 
 En plus de cinq amendements rédactionnels ou de précision du Rapporteur général ou de la commission des finances – et trouvant leur origine dans des initiatives du Rapporteur général –, adoptés avec l’avis favorable du Gouvernement (1), l’Assemblée nationale a assoupli le dispositif proposé sur deux aspects principaux.
 
-● D’une part, elle a adopté un amendement de la commission des finances portant sur le champ d’application du nouveau mécanisme, initialement déposé par le Rapporteur général et auquel s’étaient ralliés en commission les auteurs d’amendements concurrents membres des groupes LR et UDI, Agir et Indépendants, et pour lequel le Gouvernement s’en est remis à la sagesse de l’Assemblée (2). Cet amendement exclut des charges financières retenues pour l’application du nouveau plafonnement celles supportées par le cocontractant de l’administration au titre d’opérations réalisées dans le cadre de contrats de commande publique relatifs à des projets d’infrastructures de long terme (1) Amendements I-1843 et I-1844 du Rapporteur général, amendement I-2348 de la commission des finances et amendement I-1845 et I-1846 du Rapporteur général. (2) Amendement I-2357 de la commission des finances. Certains auteurs d’un amendement concurrent déposé
-
-en commission et qui s’étaient ralliés à l’amendement du Rapporteur général, ayant par la suite rejoint le groupe « Libertés et Territoires » créé le 17 octobre 2018, ne faisaient plus partie du groupe UDI, Agir et Indépendants lors de la discussion de l’amendement en séance.
+- D’une part, elle a adopté un amendement de la commission des finances portant sur le champ d’application du nouveau mécanisme, initialement déposé par le Rapporteur général et auquel s’étaient ralliés en commission les auteurs d’amendements concurrents membres des groupes LR et UDI, Agir et Indépendants, et pour lequel le Gouvernement s’en est remis à la sagesse de l’Assemblée (2). Cet amendement exclut des charges financières retenues pour l’application du nouveau plafonnement celles supportées par le cocontractant de l’administration au titre d’opérations réalisées dans le cadre de contrats de commande publique relatifs à des projets d’infrastructures de long terme (1) Amendements I-1843 et I-1844 du Rapporteur général, amendement I-2348 de la commission des finances et amendement I-1845 et I-1846 du Rapporteur général. (2) Amendement I-2357 de la commission des finances. Certains auteurs d’un amendement concurrent déposé en commission et qui s’étaient ralliés à l’amendement du Rapporteur général, ayant par la suite rejoint le groupe « Libertés et Territoires » créé le 17 octobre 2018, ne faisaient plus partie du groupe UDI, Agir et Indépendants lors de la discussion de l’amendement en séance.
 
 <!-- p. 141 -->
 <!-- entete-page: — 141 — -->
@@ -3920,7 +3904,7 @@ Il s’agit également d’un dispositif qui existe actuellement dans le cadre d
 
 - ne se limite pas aux contrats conclus avant l’entrée en vigueur du mécanisme d’encadrement, mais concerne également les contrats futurs.
 
-● D’autre part, toujours à l’initiative de sa commission des finances résultant d’un amendement initialement déposé par le Rapporteur général auquel s’étaient ralliés en commission des députés membres du groupe UDI, Agir et Indépendants auteurs d’un amendement allant dans le même sens, et suivant l’avis favorable du Gouvernement en séance, l’Assemblée nationale a introduit une clause de sauvegarde dans le dispositif propre à la lutte contre la sous-capitalisation (1).
+- D’autre part, toujours à l’initiative de sa commission des finances résultant d’un amendement initialement déposé par le Rapporteur général auquel s’étaient ralliés en commission des députés membres du groupe UDI, Agir et Indépendants auteurs d’un amendement allant dans le même sens, et suivant l’avis favorable du Gouvernement en séance, l’Assemblée nationale a introduit une clause de sauvegarde dans le dispositif propre à la lutte contre la sous-capitalisation (1).
 
 Cette clause, qui exclut l’application des plafonds réduits de déductibilité, joue si le ratio d’endettement de l’entreprise est inférieur ou égal au ratio d’endettement du groupe auquel elle appartient. Ce ratio correspond ici au rapport entre le montant des dettes et celui des fonds propres. Il s’agit d’un mécanisme voisin de la clause de sauvegarde prévue au III de l’article 212 du CGI, dans sa rédaction actuelle.
 
@@ -3947,7 +3931,7 @@ Deux modifications ont été apportées aux dispositions relatives aux projets d
 
 En premier lieu, le Sénat a adopté un amendement du Gouvernement assorti d’un avis de sagesse de la commission, complété par l’adoption d’un sous-amendement déposé par M. Daniel Gremillet (LR) malgré les deux avis défavorables de la commission et du Gouvernement (2).
 
-● L’amendement du Gouvernement vise à encadrer l’exclusion du champ du plafonnement des charges financières afférentes à certains projets d’infrastructures d’intérêt public.
+- L’amendement du Gouvernement vise à encadrer l’exclusion du champ du plafonnement des charges financières afférentes à certains projets d’infrastructures d’intérêt public.
 
 D’une part, il prévoit le maintien de l’exclusion actuellement en vigueur dans le cadre du « rabot », applicable aux délégations de service public, aux contrats de concession de travaux publics, aux contrats de concession et aux contrats de partenariat conclus sous l’empire des dispositions applicables avant le 29 décembre 2012. Cela revient à conserver la « clause de grand-père » qui existe aujourd’hui.
 
@@ -3970,7 +3954,7 @@ En vertu d’un nouveau III ter complétant lui aussi les articles 212 bis et 22
 
 Enfin, l’amendement du Gouvernement exclut tout traitement particulier pour les contrats dont la procédure d’attribution n’a pas été lancée avant l’entrée en vigueur de la loi résultant de l’adoption du présent texte.
 
-● Le sous-amendement de M. Gremillet vise à compléter le second volet de l’amendement du Gouvernement sur les contrats inclus dans la période intermédiaire, afin d’y intégrer les concessions d’utilisation du domaine public maritime destinées à accueillir des éoliennes en mer.
+- Le sous-amendement de M. Gremillet vise à compléter le second volet de l’amendement du Gouvernement sur les contrats inclus dans la période intermédiaire, afin d’y intégrer les concessions d’utilisation du domaine public maritime destinées à accueillir des éoliennes en mer.
 
 D’après l’exposé sommaire du sous-amendement, six projets ont déjà été attribués mais le contrat d’achat d’électricité afférent n’a pas été signé.
 
@@ -4030,13 +4014,13 @@ B.  LES DIFFICULTÉS DES EXTENSIONS RELATIVES AUX PROJETS
 
 En revanche, l’extension du plafonnement assoupli aux conventions d’occupation domaniale dans le cadre de la construction de parcs éoliens marins résultant de l’adoption du sous-amendement de M. Gremillet, et l’exclusion de la prise en compte des charges afférentes aux projets d’infrastructures ferroviaires, introduite à l’initiative de la commission, n’apparaissent pas souhaitables.
 
-● D’une part, l’extension aux éoliennes, si elle peut paraître séduisante, pose plusieurs difficultés :
+- D’une part, l’extension aux éoliennes, si elle peut paraître séduisante, pose plusieurs difficultés :
 
 - les exceptions et aménagements prévus par la directive concernent les infrastructures publiques, là où le dispositif résultant du sous-amendement pourra bénéficier à des équipements privés, en contradiction avec le texte européen – point d’ailleurs expressément souligné au Sénat par le Gouvernement et la commission ;
 
 - au-delà de cet obstacle juridique dirimant, réserver un traitement différent à l’éolien marin par rapport à l’éolien terrestre ou, s’agissant d’autres modes de production d’énergies renouvelables, aux installations photovoltaïques, ne va pas de soi et risque d’entraîner une rupture d’égalité.
 
-● D’autre part, l’exclusion concernant les infrastructures ferroviaires ne semble pas totalement justifiée ou, en tout état de cause, potentiellement prématurée :
+- D’autre part, l’exclusion concernant les infrastructures ferroviaires ne semble pas totalement justifiée ou, en tout état de cause, potentiellement prématurée :
 
 - son impact, notamment budgétaire, n’est pas quantifié ;
 
@@ -4097,11 +4081,11 @@ B.  DISPOSITIF PROPOSÉ
 
 Le présent article, qui résulte de l’adoption par le Sénat d’un amendement du Gouvernement faisant l’objet d’un avis favorable de la commission (1), apporte une réponse aux difficultés précédemment évoquées.
 
-● Il introduit à l’article 210 B du CGI un nouveau 1 bis portant spécifiquement sur les apports partiels d’actif d’éléments assimilés. Dans cette situation, en cas d’échange de titres dans le cadre d’un tel apport, la société apporteuse pourra prendre en compte l’ancienneté des titres apportés pour le calcul de la durée de détention des titres remis en contrepartie de l’apport.
+- Il introduit à l’article 210 B du CGI un nouveau 1 bis portant spécifiquement sur les apports partiels d’actif d’éléments assimilés. Dans cette situation, en cas d’échange de titres dans le cadre d’un tel apport, la société apporteuse pourra prendre en compte l’ancienneté des titres apportés pour le calcul de la durée de détention des titres remis en contrepartie de l’apport.
 
 À titre d’exemple, une société apporte des titres qu’elle détenait depuis dix-huit mois. Des titres lui sont remis en contrepartie, titres qu’elle cède au bout d’un an. En vertu du nouveau dispositif, la durée de détention des titres ainsi cédés sera de deux ans et demi, et non d’un an. La cession pourra donc être éligible au régime des plus-values à long terme.
 
-● Le présent article procède également à des coordinations liées à la suppression de la condition de détention des nouveaux titres :
+- Le présent article procède également à des coordinations liées à la suppression de la condition de détention des nouveaux titres :
 
 - il abroge le III de l’article 54 septies du CGI, relatif à la tenue d’un état permettant de vérifier la satisfaction de cette condition ;
 
@@ -4149,7 +4133,7 @@ Ce régime conduit donc à une quasi-exonération d’IS des produits de partici
 
 \3.  La retenue à la source applicable aux distributions de certains revenus hors de France et l’exonération au titre du régime mère-fille
 
-● La distribution de dividendes et, plus généralement, de revenus distribués mentionnés aux articles 108 à 117 bis du CGI par une personne établie en France à une personne qui n’a pas son domicile fiscal ou son siège en France est passible d’une retenue à la source en application de l’article 119 bis du CGI.
+- La distribution de dividendes et, plus généralement, de revenus distribués mentionnés aux articles 108 à 117 bis du CGI par une personne établie en France à une personne qui n’a pas son domicile fiscal ou son siège en France est passible d’une retenue à la source en application de l’article 119 bis du CGI.
 
 Le taux de cette retenue à la source est fixé par renvoi aux 1° et 2° du 1 de l’article 187 du CGI, qui fixe le taux de la retenue à la source sur les distributions de produits d’actions et parts sociales et revenus assimilés, soit :
 
@@ -4174,7 +4158,7 @@ bénéficiaires des revenus distribués certains éléments, notamment le justif
 
 En application de l’article 78 de cette annexe II, lorsque les revenus sont distribués à une personne domiciliée hors de France, l’établissement payeur prélève la retenue à la source et délivre au bénéficiaire des revenus un certificat mentionnant le crédit d’impôt auquel le bénéficiaire peut prétendre. Cette modalité d’imposition correspond à la procédure dite « normale ».
 
-● L’article 119 ter du CGI prévoit une exonération de la retenue à la source dans le cadre du régime mère-fille européen : il transpose la directive du 30 novembre 2011 concernant ce régime (1).
+- L’article 119 ter du CGI prévoit une exonération de la retenue à la source dans le cadre du régime mère-fille européen : il transpose la directive du 30 novembre 2011 concernant ce régime (1).
 
 L’application de cette exonération suppose la réunion des conditions suivantes :
 
@@ -4182,15 +4166,11 @@ L’application de cette exonération suppose la réunion des conditions suivant
 
 - la société mère bénéficiaire doit :
 
-• être assujettie à un impôt équivalent à l’IS ;
+- être assujettie à un impôt équivalent à l’IS ;
 
-• avoir son siège dans un État membre de l’Union européenne ou dans
+- avoir son siège dans un État membre de l’Union européenne ou dans un État partie à l’accord sur l’EEE ayant conclu avec la France une convention d’assistance administrative contre la fraude et l’évasion fiscales ;
 
-un État partie à l’accord sur l’EEE ayant conclu avec la France une convention d’assistance administrative contre la fraude et l’évasion fiscales ;
-
-• détenir au moins 10 % du capital de la société distributrice depuis au
-
-moins deux ans, taux ramené à 5 % si la société mère est dans l’impossibilité d’imputer la retenue à la source, notamment du fait d’une exonération dans son État.
+- détenir au moins 10 % du capital de la société distributrice depuis au moins deux ans, taux ramené à 5 % si la société mère est dans l’impossibilité d’imputer la retenue à la source, notamment du fait d’une exonération dans son État.
 
 L’exonération s’applique également aux dividendes distribués à l’établissement stable d’une société mère européenne, s’il est situé en France ou dans un État membre de l’Union européenne ou partie à l’accord sur l’EEE.
 
@@ -4219,7 +4199,7 @@ Si le droit de l’Union européenne admet des différences de traitement et des
 
 À cet égard, la CJUE censure les dispositifs mettant en place une présomption générale de fraude et d’évasion fiscales, comme en témoignent notamment deux décisions récentes concernant la France.
 
-● Dans une décision Euro Park Service du 8 mars 2017, la Cour a rappelé que les États membres ne peuvent, sauf à méconnaître les libertés de circulation consacrées par les traités et les règles de droit dérivé applicables, recourir à une présomption générale de fraude et d’évasion fiscales (était en cause l’agrément préalable obligatoire subordonnant le bénéfice du régime spécial des fusions pour les opérations transfrontières) (2).
+- Dans une décision Euro Park Service du 8 mars 2017, la Cour a rappelé que les États membres ne peuvent, sauf à méconnaître les libertés de circulation consacrées par les traités et les règles de droit dérivé applicables, recourir à une présomption générale de fraude et d’évasion fiscales (était en cause l’agrément préalable obligatoire subordonnant le bénéfice du régime spécial des fusions pour les opérations transfrontières) (2).
 
 (1) CJUE, 22 novembre 2018, Sofina SA, Rebelco SA, Sidro SA c. Ministre de l’action et des comptes publics,
 
@@ -4240,9 +4220,7 @@ Ces considérations valent également à l’égard des libertés garanties par 
 
 La décision Euro Park Service n’est pas un arrêt obscur et inconnu mais est, au contraire, familière au Parlement : c’est en effet elle qui a conduit à réformer le régime spécial des fusions dans le cadre de la seconde loi de finances rectificative pour 2017 en supprimant l’agrément préalable applicable jusque-là et censuré par la Cour (4).
 
-● La disproportion de telles présomptions a été réitérée par la Cour en septembre 2017, dans une décision Eqiom concernant la clause anti-abus du régime mère-fille prévue à l’article 119 ter du CGI dans sa rédaction antérieure à 2016. Cette ancienne version de la clause anti-abus reposait sur une logique inverse des dispositions actuelles : elle prévoyait l’exclusion du bénéfice de l’exonération de retenue à la source s’agissant des dividendes versés à une entreprise contrôlée par une personne morale établie dans un pays tiers à l’Union
-
-(1) Id., § 55 (nous soulignons). (2) Id., § 56, (nous soulignons). (3) Id., § 69 (nous soulignons). (4) Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017. La réforme du régime spécial des fusions faisait l’objet de l’article 14 du projet de loi, devenu article 23 de la loi promulguée.
+- La disproportion de telles présomptions a été réitérée par la Cour en septembre 2017, dans une décision Eqiom concernant la clause anti-abus du régime mère-fille prévue à l’article 119 ter du CGI dans sa rédaction antérieure à 2016. Cette ancienne version de la clause anti-abus reposait sur une logique inverse des dispositions actuelles : elle prévoyait l’exclusion du bénéfice de l’exonération de retenue à la source s’agissant des dividendes versés à une entreprise contrôlée par une personne morale établie dans un pays tiers à l’Union (1) Id., § 55 (nous soulignons). (2) Id., § 56, (nous soulignons). (3) Id., § 69 (nous soulignons). (4) Loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017. La réforme du régime spécial des fusions faisait l’objet de l’article 14 du projet de loi, devenu article 23 de la loi promulguée.
 
 <!-- p. 154 -->
 <!-- entete-page: — 154 — -->
@@ -4274,7 +4252,7 @@ L’ARBITRAGE DE DIVIDENDES
 
 Les révélations de fraude et d’évasion fiscales des « CumEx Files » reposent sur des montages relatifs aux dividendes et sur la notion cardinale d’« arbitrage de dividendes », qui consiste à transférer de façon artificielle la propriété d’actions, de droits ou de titres ouvrant droit à des dividendes, lors du versement de ces derniers, pour échapper aux retenues à la source applicables.
 
-● Les montages dits « internes » consistent, pour un détenteur d’actions, droits ou parts ouvrant droit au versement de dividendes non-résident du pays où le dividende est distribué, à transférer de façon temporaire ses actions ou parts à un résident du pays, qui est généralement un établissement financier. Aucune retenue à la source n’est applicable lors de la distribution du dividende, celle-ci étant réalisée au profit d’un résident.
+- Les montages dits « internes » consistent, pour un détenteur d’actions, droits ou parts ouvrant droit au versement de dividendes non-résident du pays où le dividende est distribué, à transférer de façon temporaire ses actions ou parts à un résident du pays, qui est généralement un établissement financier. Aucune retenue à la source n’est applicable lors de la distribution du dividende, celle-ci étant réalisée au profit d’un résident.
 
 Dans un second temps, ce résident, en contrepartie d’une commission, va rétrocéder le dividende au détenteur non-résident d’origine (et réel) sous la forme d’un flux financier indirect qui peut prendre plusieurs formes :
 
@@ -4288,7 +4266,7 @@ Cette présentation est simplifiée, et le montage peut naturellement s’enrich
 
 Au-delà de l’évitement de la retenue à la source, certains montages révélés par les « CumEx Files » conduisent à des remboursements d’impôts non payés à travers des demandes de crédits d’impôt. Là encore, la rapidité de l’arbitrage de dividendes et la multiplicité des acteurs accentuent la difficulté pour l’administration d’identifier le propriétaire réel des actions, expliquant les remboursements indus. Ces pratiques relèvent de la fraude.
 
-● Les montages dits « externes », quant à eux, reposent sur l’utilisation des conventions fiscales, en l’occurrence celles exonérant de retenue à la source les dividendes versés aux résidents des juridictions fiscales liées. Pour la France, sont ainsi concernées les conventions conclues avec l’Arabie Saoudite, le Bahreïn, l’Égypte, les Émirats Arabes Unis, la Finlande, le Koweït, le Liban, Oman et le Qatar – ce dernier pays occupant une place privilégiée dans les révélations faites par Le Monde.
+- Les montages dits « externes », quant à eux, reposent sur l’utilisation des conventions fiscales, en l’occurrence celles exonérant de retenue à la source les dividendes versés aux résidents des juridictions fiscales liées. Pour la France, sont ainsi concernées les conventions conclues avec l’Arabie Saoudite, le Bahreïn, l’Égypte, les Émirats Arabes Unis, la Finlande, le Koweït, le Liban, Oman et le Qatar – ce dernier pays occupant une place privilégiée dans les révélations faites par Le Monde.
 
 <!-- p. 156 -->
 <!-- entete-page: — 156 — -->
@@ -4297,7 +4275,7 @@ Ici aussi, le montage consiste à transférer artificiellement, autour du versem
 
 Les dividendes étant formellement distribués au résident de la juridiction liée par la convention, ils ne font l’objet d’aucune retenue à la source. Dans un second temps, ils sont restitués, directement ou indirectement, au titulaire d’origine des actions, droits ou parts, qui bénéficient ainsi de façon indue des stipulations avantageuses de la convention fiscale.
 
-● Plusieurs dizaines de milliards d’euros d’impôts auraient ainsi été éludés au détriment de nombreux États européens, notamment la France et l’Allemagne, et au préjudice évident de leurs populations.
+- Plusieurs dizaines de milliards d’euros d’impôts auraient ainsi été éludés au détriment de nombreux États européens, notamment la France et l’Allemagne, et au préjudice évident de leurs populations.
 
 Pour la France seule, d’après les chiffres fournis par le Sénat sur la base des données de l’Autorité des marchés financiers (AMF), le manque à gagner pour le budget de l’État serait compris entre un et 3 milliards d’euros par an.
 
@@ -4309,9 +4287,9 @@ Les montages abusifs qui reposent sur l’arbitrage de dividendes peuvent releve
 
 \1.  La possibilité de sanctionner les montages frauduleux ou constitutifs d’un abus de droit
 
-● Si le montage est frauduleux, il peut déjà être sanctionné et conduire à l’application de pénalités fiscales lourdes, voire à des sanctions pénales pouvant aller jusqu’à une peine de cinq ans d’emprisonnement pour les cas les plus graves. Ces sanctions, prévues à l’article 1741 du CGI, sont applicables non seulement aux auteurs de la fraude, mais également aux complices en vertu de l’article 1742 du même code.
+- Si le montage est frauduleux, il peut déjà être sanctionné et conduire à l’application de pénalités fiscales lourdes, voire à des sanctions pénales pouvant aller jusqu’à une peine de cinq ans d’emprisonnement pour les cas les plus graves. Ces sanctions, prévues à l’article 1741 du CGI, sont applicables non seulement aux auteurs de la fraude, mais également aux complices en vertu de l’article 1742 du même code.
 
-● Par ailleurs, les montages dont l’objectif est fiscal peuvent eux aussi être tenus en échec par le droit en vigueur, à travers plusieurs outils complémentaires.
+- Par ailleurs, les montages dont l’objectif est fiscal peuvent eux aussi être tenus en échec par le droit en vigueur, à travers plusieurs outils complémentaires.
 
 Si ces montages sont constitutifs d’un abus de droit au sens de l’article L. 64 du livre des procédures fiscales (LPF), soit qu’ils reposent sur une fictivité, soit qu’ils ont une motivation exclusivement fiscale et détournent l’esprit des normes, ils pourront faire l’objet d’une requalification intégrale assortie d’une majoration de 80 %.
 
@@ -4326,11 +4304,11 @@ Rappelons en outre que l’abus de droit, loin de se cantonner aux normes intern
 
 Si les montages ont une motivation principalement fiscale, d’autres dispositifs permettent leur appréhension.
 
-● En premier lieu, la clause anti-abus générale en matière d’impôt sur les sociétés (IS) que consacre l’article 48 du présent projet de loi de finances rendra possible la requalification d’opérations jugées non authentiques, poursuivant un objectif principalement fiscal (2).
+- En premier lieu, la clause anti-abus générale en matière d’impôt sur les sociétés (IS) que consacre l’article 48 du présent projet de loi de finances rendra possible la requalification d’opérations jugées non authentiques, poursuivant un objectif principalement fiscal (2).
 
 Par ailleurs, le nouvel article L. 64 A du LPF, introduit par l’article 48 bis du présent projet de loi de finances à l’initiative de notre collègue Bénédicte Peyrol, dont l’opportunité a été soulignée par la commission des finances du Sénat (3) et qui a été adopté de manière conforme par ce dernier, étend la sanction des opérations à motivation fiscale principale à tous les autres impôts : il complète ainsi la clause anti-abus de l’article 48.
 
-● En second lieu, et comme le rappellent d’ailleurs fort justement dans leurs exposés sommaires les auteurs des amendements identiques dont l’adoption par le Sénat a conduit à l’introduction du présent article, le droit international n’est pas en reste et permet déjà de sanctionner les montages dont la motivation principale est l’obtention d’un avantage fiscal.
+- En second lieu, et comme le rappellent d’ailleurs fort justement dans leurs exposés sommaires les auteurs des amendements identiques dont l’adoption par le Sénat a conduit à l’introduction du présent article, le droit international n’est pas en reste et permet déjà de sanctionner les montages dont la motivation principale est l’obtention d’un avantage fiscal.
 
 D’une part, la nouvelle convention multilatérale (4) conclue sous l’égide de l’OCDE dans le cadre du projet « BEPS » (5), et qui met en œuvre la quinzième et dernière action de ce dernier, enrichit de manière obligatoire les conventions bilatérales qu’elle couvre d’une clause anti-abus générale. Cette clause permet de refuser le bénéfice d’un avantage conventionnel lorsque la motivation d’une opération est principalement fiscale (6). (1) Conseil d’État, 25 octobre 2017, Consorts Verdannet, n° 396954, au Recueil. (2) Pour une présentation détaillée de cette clause, il est renvoyé au commentaire de l’article 48 du présent projet de loi (Joël Giraud, Rapport sur le projet de loi de finances pour 2019, tome III : Examen de la seconde partie du projet de loi de finances, Assemblée nationale, XVe législature, n° 1302, 11 octobre 2018, pages 37-58. (3) M. Albéric de Montgolfier, Rapport sur le projet de loi de finances, adopté par l’Assemblée nationale, pour
 
@@ -4364,11 +4342,11 @@ Il s’agit d’un dispositif créant de nouvelles retenues à la source et comp
 
 A.  LA RETENUE À LA SOURCE APPLICABLE AUX MONTAGES INTERNES
 
-● Le I du nouvel article 119 ter A met en place une retenue à la source appliquée par l’établissement payeur établi en France qui effectue certains versements au profit d’une personne n’étant pas résidente fiscale française.
+- Le I du nouvel article 119 ter A met en place une retenue à la source appliquée par l’établissement payeur établi en France qui effectue certains versements au profit d’une personne n’étant pas résidente fiscale française.
 
 Le taux de cette retenue à la source est fixé par renvoi aux 1° et 2° du 1 de l’article 187 du CGI : ce taux, ainsi qu’il a été vu, est de 12,8 %, 15 % ou 30 % en fonction de la nature du bénéficiaire.
 
-● Cette retenue à la source s’appliquerait si deux conditions cumulatives étaient réunies, la seconde distinguant trois configurations.
+- Cette retenue à la source s’appliquerait si deux conditions cumulatives étaient réunies, la seconde distinguant trois configurations.
 
 En premier lieu, le versement fait au profit du non-résident est conditionné à la distribution de produits d’actions, droits ou parts ou de revenus assimilés à ces derniers au sens du CGI. Est également prévue l’hypothèse dans laquelle le versement porte sur un montant établi en fonction de cette distribution.
 
@@ -4389,7 +4367,7 @@ I-875 de M. Bocquet et I-1001 de M. Collin.
 <!-- p. 160 -->
 <!-- entete-page: — 160 — -->
 
-● Est prévue la possibilité, pour le bénéficiaire des versements, d’obtenir le remboursement de la retenue à la source qui grève les montants qu’il perçoit, s’il parvient à démontrer :
+- Est prévue la possibilité, pour le bénéficiaire des versements, d’obtenir le remboursement de la retenue à la source qui grève les montants qu’il perçoit, s’il parvient à démontrer :
 
 - qu’il est le bénéficiaire effectif des versements ;
 
@@ -4397,7 +4375,7 @@ I-875 de M. Bocquet et I-1001 de M. Collin.
 
 Lorsque sont en cause des versements constituant de manière indirecte des produits de participation ou des produits assimilés, les mêmes dispositions relatives au remboursement sont prévues, sous réserve de l’imputation sur le montant à rembourser de la retenue à la source applicable en vertu de l’article 119 bis du CGI ou de la convention fiscale pertinente.
 
-● Enfin, le I soumet l’établissement réalisant les versements à une obligation d’information annuelle de l’administration fiscale.
+- Enfin, le I soumet l’établissement réalisant les versements à une obligation d’information annuelle de l’administration fiscale.
 
 B.  LA RETENUE À LA SOURCE APPLICABLE AUX MONTAGES EXTERNES
 
@@ -4424,7 +4402,7 @@ L’enjeu essentiel semble donc plutôt résider dans une meilleure information 
 
 L’AMF, dans le cadre de ses pouvoirs de contrôle et de régulation, peut avoir plus facilement que l’administration fiscale connaissance de montages abusifs reposant sur l’arbitrage de dividendes. Il faudrait donc, lorsqu’elle constate de telles pratiques, que l’AMF en informe immédiatement les services fiscaux, afin que ceux-ci puissent étudier les dossiers et voir s’il y a matière à rectification, cette dernière étant déjà dotée d’un fondement juridique, ainsi qu’il vient d’être vu.
 
-● Par ailleurs, une autre voie pour lutter contre les montages reposant sur l’arbitrage de dividendes réside dans l’encadrement du droit des participations, à l’image de la proposition de réforme allemande consistant à exiger que la personne qui reçoit le dividende doit être actionnaire pendant au moins quarante-cinq jours au cours des trois mois précédents.
+- Par ailleurs, une autre voie pour lutter contre les montages reposant sur l’arbitrage de dividendes réside dans l’encadrement du droit des participations, à l’image de la proposition de réforme allemande consistant à exiger que la personne qui reçoit le dividende doit être actionnaire pendant au moins quarante-cinq jours au cours des trois mois précédents.
 
 Un tel encadrement permet d’éviter les transferts artificiels de titres motivés par des fins fiscales.
 
@@ -4436,7 +4414,7 @@ Le dispositif adopté par le Sénat soulève plusieurs questions juridiques. Le 
 
 ## a. Les risques de contrariété avec la directive mère-fille en fonction de la qualification des versements visés par le dispositif
 
-● En premier lieu, si le volet dédié aux montages externes (II du nouvel article 119 ter A) prend la précaution d’exclure l’application de la retenue à la source qu’il prévoit dans l’hypothèse où l’exonération prévue à l’article 119 ter au titre du régime mère-fille s’applique, le volet dédié aux montages internes (I du nouvel article), lui, ne prévoit aucune exclusion de ce type.
+- En premier lieu, si le volet dédié aux montages externes (II du nouvel article 119 ter A) prend la précaution d’exclure l’application de la retenue à la source qu’il prévoit dans l’hypothèse où l’exonération prévue à l’article 119 ter au titre du régime mère-fille s’applique, le volet dédié aux montages internes (I du nouvel article), lui, ne prévoit aucune exclusion de ce type.
 
 <!-- p. 162 -->
 <!-- entete-page: — 162 — -->
@@ -4449,7 +4427,7 @@ Dans ce contexte, il n’est pas exclu que les « versements équivalent à des 
 
 En effet, ces versements sont la contrepartie d’une participation dans le capital social d’une société établie en France ou sont, à tout le moins, liés à une telle participation et sont la conséquence de celle-ci. Dès lors, la compatibilité du I avec la directive sur le régime mère-fille n’est pas assurée, en tant que ce I pourrait entraîner une imposition irrégulière de certains versements.
 
-● Par ailleurs, si ces versements étaient qualifiés, pour l’application des règles fiscales, de dividendes, le dispositif sénatorial entraînerait une contradiction de normes :
+- Par ailleurs, si ces versements étaient qualifiés, pour l’application des règles fiscales, de dividendes, le dispositif sénatorial entraînerait une contradiction de normes :
 
 - son application conduirait à imposer un flux, sauf preuve de la régularité de ce dernier incombant aux personnes concernées ;
 
@@ -4459,7 +4437,7 @@ En effet, ces versements sont la contrepartie d’une participation dans le capi
 
 En second lieu, la possible incompatibilité avec le droit européen concerne aussi, au-delà du seul régime mère-fille, la liberté d’établissement et la libre circulation des capitaux.
 
-● Le dispositif peut en effet être vu comme conduisant à traiter différemment les flux en fonction de la résidence fiscale de leurs bénéficiaires.
+- Le dispositif peut en effet être vu comme conduisant à traiter différemment les flux en fonction de la résidence fiscale de leurs bénéficiaires.
 
 Il est en effet rappelé que les dividendes versés à l’établissement stable français d’une société européenne par une société assujettie à l’IS sont exonérés de retenue à la source, en application du 2 bis de l’article 119 ter. Il peut donc y avoir une différence de traitement, selon que le versement trouvant sa source dans une participation au sein d’une société française est réalisé au profit d’un établissement stable français d’une société européenne – pas de retenue à la source –, ou directement au profit de cette société européenne – application de la retenue à la source.
 
@@ -4470,7 +4448,7 @@ Plus généralement, il applique une retenue à la source forfaitaire dont le re
 
 Par ailleurs, à supposer qu’un parallèle puisse être fait avec le régime mère-fille français prévu aux articles 145 et 216 du CGI, les produits de participation éligibles à ce régime resteraient exonérés – sous réserve de l’imposition d’une quote-part – alors que ceux entrant dans le champ du dispositif sénatorial se trouveraient imposés.
 
-● Le dispositif, dans chacun de ses deux volets, peut être résumé comme mettant en place une présomption de comportement abusif et répréhensible, sauf preuve contraire des personnes concernées :
+- Le dispositif, dans chacun de ses deux volets, peut être résumé comme mettant en place une présomption de comportement abusif et répréhensible, sauf preuve contraire des personnes concernées :
 
 - dans un premier temps, la retenue à la source est appliquée ;
 
@@ -4489,7 +4467,7 @@ S’agissant du second volet (II du nouvel article 119 ter A), le risque existe 
 
 Or, comme les auteurs des amendements adoptés par le Sénat l’indiquent dans leurs exposés sommaires, le II pourrait s’appliquer à l’égard de la Finlande, État membre de l’Union européenne.
 
-● Plus généralement, une éventuelle méconnaissance de la libre circulation des capitaux affecterait l’ensemble du dispositif, y compris les situations ne concernant que les pays tiers à l’Union européenne.
+- Plus généralement, une éventuelle méconnaissance de la libre circulation des capitaux affecterait l’ensemble du dispositif, y compris les situations ne concernant que les pays tiers à l’Union européenne.
 
 Cette liberté s’applique en effet non seulement aux opérations internes à l’Union, mais aussi vis-à-vis des États tiers, ainsi qu’il ressort de l’article 63 du TFUE.
 
@@ -4499,7 +4477,7 @@ C.  LE RISQUE DE NEUTRALISATION DU DISPOSITIF PAR LES CONVENTIONS FISCALES
 
 Au-delà des considérations liées au droit de l’Union européenne, le dispositif proposé par le Sénat paraît s’exposer à un risque de neutralisation par les conventions fiscales en vigueur.
 
-● Certes, le principe de subsidiarité des conventions fiscales implique que, saisi d’un litige, le juge se penche d’abord sur le droit interne et ne porte l’analyse sur le terrain de la convention fiscale que dans un second temps, ainsi qu’il ressort notamment de la décision Schneider Electric rendue par le Conseil d’État en 2002 (2).
+- Certes, le principe de subsidiarité des conventions fiscales implique que, saisi d’un litige, le juge se penche d’abord sur le droit interne et ne porte l’analyse sur le terrain de la convention fiscale que dans un second temps, ainsi qu’il ressort notamment de la décision Schneider Electric rendue par le Conseil d’État en 2002 (2).
 
 Néanmoins, ce principe, rappelé dans l’exposé sommaire de certains amendements adoptés par le Sénat, porte sur les modalités de contrôle par le juge de l’impôt, non sur la hiérarchie des normes. Il ne peut donc avoir pour effet de faire obstacle à l’application des stipulations d’une convention et de faire prévaloir des normes nationales qui méconnaîtraient celles-ci, sauf à priver de toute portée la primauté des traités sur les lois consacrée par l’article 55 de la Constitution.
 
@@ -4516,9 +4494,9 @@ Schneider Electric, n° 232276, au Recueil.
 
 - dans le cadre du II de ce nouvel article, à prévoir une retenue à la source en totale contradiction avec les stipulations excluant un tel mécanisme d’imposition.
 
-● Pour le I, la neutralisation suppose que les versements soient vus comme entrant dans le champ des stipulations conventionnelles et donc qu’ils soient requalifiés en dividendes.
+- Pour le I, la neutralisation suppose que les versements soient vus comme entrant dans le champ des stipulations conventionnelles et donc qu’ils soient requalifiés en dividendes.
 
-● Pour le II, en revanche, ce sont bien les produits concernés par de telles stipulations qui sont visés.
+- Pour le II, en revanche, ce sont bien les produits concernés par de telles stipulations qui sont visés.
 
 Le parallèle fait dans l’exposé sommaire de certains amendements sénatoriaux avec les procédures de recouvrement de l’impôt (procédures normale et simplifiée appliquées par les établissements payeurs) ne paraît pas pouvoir servir de fondement pour échapper à l’application des conventions.
 
@@ -4537,7 +4515,7 @@ D.  LES ÉVOLUTIONS PROPOSÉES PAR LE RAPPORTEUR GÉNÉRAL
 <!-- p. 166 -->
 <!-- entete-page: — 166 — -->
 
-● Sont ainsi proposés :
+- Sont ainsi proposés :
 
 - l’extension du champ d’application de la retenue à la source, qui concernerait désormais les versements de source française à des bénéficiaires français ou étrangers. Cela permettrait d’éviter toute différence de traitement reposant sur la résidence fiscale et prémunirait le dispositif de toute difficulté éventuelle au regard des exigences du droit européen, notamment s’agissant des présomptions générales de fraude et d’évasion fiscales ;
 
@@ -4553,7 +4531,7 @@ D.  LES ÉVOLUTIONS PROPOSÉES PAR LE RAPPORTEUR GÉNÉRAL
 
 - des aménagements rédactionnels et légistiques, dont un changement de numérotation du nouvel article du CGI introduit par le présent article, qui deviendrait l’article 119 bis A.
 
-● Le Rapporteur propose d’adopter cet article ainsi modifié, tout en se réservant la possibilité de soutenir l’adoption en séance d’un éventuel amendement allant dans le même sens que les évolutions ici proposées, si cet amendement permet d’apporter une réponse encore plus efficace aux montages reposant sur les arbitrages de dividendes, inacceptables et devant être combattus avec fermeté.
+- Le Rapporteur propose d’adopter cet article ainsi modifié, tout en se réservant la possibilité de soutenir l’adoption en séance d’un éventuel amendement allant dans le même sens que les évolutions ici proposées, si cet amendement permet d’apporter une réponse encore plus efficace aux montages reposant sur les arbitrages de dividendes, inacceptables et devant être combattus avec fermeté.
 
 * *     *
 
@@ -4593,7 +4571,7 @@ Les dépenses de recherche et développement (R&D) ne viennent pas en déduction
 
 \2.  L’approche « nexus » de l’OCDE et son non-respect par le régime français
 
-● L’OCDE, dans le cadre du projet « BEPS » (1), a entrepris d’identifier les régimes fiscaux dommageables afin de les faire évoluer. En matière d’imposition préférentielle des revenus tirés d’actifs incorporels, elle recommande le respect de l’approche dite « nexus » (le « lien »), en application de laquelle le bénéfice, par une entreprise, d’un régime préférentiel au titre des revenus tirés d’actifs incorporels, doit être lié aux dépenses de développement des actifs concernés qu’a engagées l’entreprise.
+- L’OCDE, dans le cadre du projet « BEPS » (1), a entrepris d’identifier les régimes fiscaux dommageables afin de les faire évoluer. En matière d’imposition préférentielle des revenus tirés d’actifs incorporels, elle recommande le respect de l’approche dite « nexus » (le « lien »), en application de laquelle le bénéfice, par une entreprise, d’un régime préférentiel au titre des revenus tirés d’actifs incorporels, doit être lié aux dépenses de développement des actifs concernés qu’a engagées l’entreprise.
 
 Le résultat imposable dans le cadre de l’approche « nexus » consiste à appliquer au résultat net, qui correspond aux revenus tirés de l’actif au cours d’un exercice minorés des dépenses de R&D engagées sur la même période, le « ratio nexus », égal au rapport entre les dépenses éligibles et les dépenses totales :
 
@@ -4601,7 +4579,7 @@ Le résultat imposable dans le cadre de l’approche « nexus » consiste à app
 
 - les dépenses totales correspondent à la somme des dépenses éligibles, des dépenses externalisées auprès d’entreprises liées et des coûts d’acquisition.
 
-● Le régime préférentiel français a été jugé dommageable par l’OCDE et par l’Union européenne, qui a fait sienne l’approche « nexus », au motif qu’il ne respecte pas cette dernière et peut conduire à ce qu’une entreprise bénéficie d’un avantage fiscal au titre d’un actif sans avoir participé au développement de ce dernier.
+- Le régime préférentiel français a été jugé dommageable par l’OCDE et par l’Union européenne, qui a fait sienne l’approche « nexus », au motif qu’il ne respecte pas cette dernière et peut conduire à ce qu’une entreprise bénéficie d’un avantage fiscal au titre d’un actif sans avoir participé au développement de ce dernier.
 
 Les autres pays, notamment les États membres de l’Union européenne, ont fait évoluer ces dernières années leur régime fiscal respectif applicable aux actifs incorporels afin de respecter l’approche « nexus ».
 
@@ -4614,11 +4592,11 @@ Le présent article réforme en profondeur le régime d’imposition des revenus
 <!-- p. 169 -->
 <!-- entete-page: — 169 — -->
 
-● Codifié aux articles 238 (régime général) et 223 H (intégration fiscale) du CGI, que rétablit le présent article 14, le nouveau régime revêt un caractère optionnel et concerne les brevets, les procédés de fabrication industriels qui en sont l’accessoire indispensable et les certificats d’obtention végétale, déjà couverts par le régime actuel, ainsi que les logiciels originaux qui n’ont pas généré de revenus avant 2019.
+- Codifié aux articles 238 (régime général) et 223 H (intégration fiscale) du CGI, que rétablit le présent article 14, le nouveau régime revêt un caractère optionnel et concerne les brevets, les procédés de fabrication industriels qui en sont l’accessoire indispensable et les certificats d’obtention végétale, déjà couverts par le régime actuel, ainsi que les logiciels originaux qui n’ont pas généré de revenus avant 2019.
 
 L’inclusion des logiciels est, pour les entreprises, une extension du champ d’application du régime. Parallèlement, sont exclues de ce dernier les inventions brevetables non brevetées.
 
-● La détermination de l’assiette imposable au taux réduit obéit à une approche en deux temps. L’entreprise est censée faire un suivi actif par actif des revenus perçus et des dépenses engagées, mais peut également, si cela est justifié, faire masse de plusieurs actifs et assurer un suivi par famille d’actifs.
+- La détermination de l’assiette imposable au taux réduit obéit à une approche en deux temps. L’entreprise est censée faire un suivi actif par actif des revenus perçus et des dépenses engagées, mais peut également, si cela est justifié, faire masse de plusieurs actifs et assurer un suivi par famille d’actifs.
 
 Dans un premier temps, le résultat net de l’opération est déterminé en minorant les revenus perçus au titre d’un exercice des dépenses de R&D engagées, directement ou non, sur la même période.
 
@@ -4628,16 +4606,16 @@ Dans un second temps, le « ratio nexus » est appliqué à ce résultat net. Ce
 
 Le « ratio nexus » étant susceptible de conduire à une réduction de l’assiette imposable au taux réduit, le nouveau dispositif prévoit, comme le permet l’OCDE, une majoration de 30 % du numérateur du ratio (sans que ce dernier ne puisse excéder 100 %).
 
-● Le taux d’imposition initialement prévu était fixé à 15 %, que l’entreprise soit assujettie à l’IS ou à l’IR.
+- Le taux d’imposition initialement prévu était fixé à 15 %, que l’entreprise soit assujettie à l’IS ou à l’IR.
 
-● La mise en œuvre du nouveau régime est assortie d’une obligation documentaire inédite, prévue à l’article L. 13 BA du LPF et destinée à fournir à l’administration toutes les informations utiles sur les revenus tirés des actifs relevant du régime préférentiel et les dépenses de R&D engagées pour leur développement.
+- La mise en œuvre du nouveau régime est assortie d’une obligation documentaire inédite, prévue à l’article L. 13 BA du LPF et destinée à fournir à l’administration toutes les informations utiles sur les revenus tirés des actifs relevant du régime préférentiel et les dépenses de R&D engagées pour leur développement.
 
 <!-- p. 170 -->
 <!-- entete-page: — 170 — -->
 
 Pour garantir l’effectivité de cette obligation, le dispositif introduit dans le CGI un nouvel article 1740-0 C qui sanctionne tout manquement d’une amende égale à 5 % des revenus imposés au taux réduit.
 
-● L’impact budgétaire du dispositif n’est pas chiffré, l’ampleur des conséquences de la modification apportées au régime préférentiel étant très variable d’une entreprise à l’autre. Pour mémoire, le coût du dispositif actuel était de 663 millions d’euros en 2017 et de 356 millions d’euros en 2018.
+- L’impact budgétaire du dispositif n’est pas chiffré, l’ampleur des conséquences de la modification apportées au régime préférentiel étant très variable d’une entreprise à l’autre. Pour mémoire, le coût du dispositif actuel était de 663 millions d’euros en 2017 et de 356 millions d’euros en 2018.
 
 C.  DISPOSITIF MODIFIÉ
 
@@ -4662,7 +4640,7 @@ Il s’agit d’une précaution opportune, dont le principe est prévu par l’O
 
 \3.  L’extension du champ d’application du nouveau régime aux inventions brevetables et à tous les logiciels originaux
 
-● À la suite de l’adoption d’un amendement du Gouvernement faisant l’objet d’un avis favorable de la commission, l’Assemblée nationale a enrichi les actifs éligibles au régime préférentiel des inventions dont la brevetabilité a été certifiée par l’Institut national de la propriété industrielle (INPI) (1).
+- À la suite de l’adoption d’un amendement du Gouvernement faisant l’objet d’un avis favorable de la commission, l’Assemblée nationale a enrichi les actifs éligibles au régime préférentiel des inventions dont la brevetabilité a été certifiée par l’Institut national de la propriété industrielle (INPI) (1).
 
 Il s’agit d’un sujet capital, comme en témoignent non seulement les débats tenus sur ce point en commission et en séance, mais aussi l’amendement qu’avait adopté la commission des finances à l’initiative du Rapporteur général, tendant à inclure dans le champ du régime les inventions brevetables non brevetées. Le fait de ne pas breveter un actif peut en effet s’inscrire dans la stratégie commerciale des entreprises, tout particulièrement des multinationales exposées à une forte concurrence d’entités étrangères et qui souhaiteraient conserver le secret de leurs inventions.
 
@@ -4670,7 +4648,7 @@ L’OCDE n’admet de telles inventions dans le champ des régimes préférentie
 
 L’amendement du Gouvernement, au bénéfice duquel celui de la commission précédemment mentionné a été retiré, prévoit, pour satisfaire les exigences de l’OCDE, la certification de la brevetabilité des inventions par l’INPI. À l’issue de cette procédure, l’entreprise requérante peut retirer sa demande pour éviter toute publication et s’assurer ainsi de la préservation du secret vis-à-vis de ses concurrents.
 
-● L’Assemblée nationale a également étendu l’application du nouveau régime préférentiel à l’ensemble des logiciels protégés par le droit d’auteur, là où le dispositif initial ne visait que ceux n’ayant pas généré de revenus avant 2019.
+- L’Assemblée nationale a également étendu l’application du nouveau régime préférentiel à l’ensemble des logiciels protégés par le droit d’auteur, là où le dispositif initial ne visait que ceux n’ayant pas généré de revenus avant 2019.
 
 Cette restriction, justifiée par la lutte contre les effets d’aubaine, a néanmoins été vue comme susceptible de pénaliser de nombreuses entreprises. Elle a donc été levée, avec l’assentiment du Gouvernement, à la suite de l’adoption de quatre amendements identiques de la commission des finances, des groupes LaREM et Modem et de députés membres du groupe LR (2).
 
@@ -4726,7 +4704,7 @@ En second lieu, à l’initiative de M. Vincent Delahaye (UC) et en suivant les 
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● La diminution à 7 % du taux réduit d’imposition du régime préférentiel applicable aux revenus tirés de certains actifs incorporels est présentée comme une nécessité dans le cadre de la concurrence fiscale internationale, certains États membres de l’Union européenne affichant des taux réduits inférieurs à 7 % et des taux normaux inférieurs ou avoisinants le taux de 10 % adopté par l’Assemblée nationale.
+- La diminution à 7 % du taux réduit d’imposition du régime préférentiel applicable aux revenus tirés de certains actifs incorporels est présentée comme une nécessité dans le cadre de la concurrence fiscale internationale, certains États membres de l’Union européenne affichant des taux réduits inférieurs à 7 % et des taux normaux inférieurs ou avoisinants le taux de 10 % adopté par l’Assemblée nationale.
 
 S’il est vrai que la transposition dans les différents États de l’Union européenne de l’approche « nexus » de l’OCDE conduit à une harmonisation
 
@@ -4753,7 +4731,7 @@ En cinquième et dernier lieu, en poussant le raisonnement du Sénat jusqu’à 
 
 Une telle approche n’est pourtant pas souhaitable, la concurrence fiscale ne pouvant conduire un pays comme la France, disposant de très nombreux atouts, à s’engager sur une pente délétère. Il ne semble ainsi pas opportun de céder aux sirènes du dumping fiscal.
 
-● Les autres modifications apportées par le Sénat, en revanche, sont opportunes et pertinentes :
+- Les autres modifications apportées par le Sénat, en revanche, sont opportunes et pertinentes :
 
 - les précisions apportées à la clause de sauvegarde assurent à cette dernière une compatibilité avec les règles de l’OCDE, une sécurité juridique au contribuable et la possibilité d’un contrôle par l’administration ;
 
@@ -4762,7 +4740,7 @@ Une telle approche n’est pourtant pas souhaitable, la concurrence fiscale ne p
 <!-- p. 175 -->
 <!-- entete-page: — 175 — -->
 
-● En conséquence, le Rapporteur général propose d’adopter le présent article dans sa rédaction résultant du Sénat, sous réserve du rétablissement du taux de 10 % adopté par l’Assemblée nationale et d’un aménagement rédactionnel.
+- En conséquence, le Rapporteur général propose d’adopter le présent article dans sa rédaction résultant du Sénat, sous réserve du rétablissement du taux de 10 % adopté par l’Assemblée nationale et d’un aménagement rédactionnel.
 
 * *     *
 
@@ -5445,7 +5423,7 @@ Dès lors, les revenus de « carried interest » imposables dans la catégorie d
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
-● Le Sénat a adopté un amendement de sa commission des finances, ayant reçu un avis de sagesse du Gouvernement, visant à assouplir la condition selon laquelle les parts du fonds attribuées sous forme de « carried interest » doivent atteindre 1 % du montant total du fonds.
+- Le Sénat a adopté un amendement de sa commission des finances, ayant reçu un avis de sagesse du Gouvernement, visant à assouplir la condition selon laquelle les parts du fonds attribuées sous forme de « carried interest » doivent atteindre 1 % du montant total du fonds.
 
 Actuellement, le CGI prévoit que ce montant peut être fixé, à titre dérogatoire et par décret, à 0,25 % pour les structures dont l’objet principal est d’investir dans des sociétés innovantes ou des petites et moyennes entreprises.
 
@@ -5453,9 +5431,9 @@ Cet amendement prévoit que le décret pourra également fixer un montant minimu
 
 Ce dispositif dépasse la question de l’attractivité de la place de Paris, puisqu’il s’appliquerait à l’ensemble des gestionnaires de fonds déjà installés en France.
 
-● Le Sénat a, par ailleurs, adopté un amendement de sa commission des finances, ayant reçu un avis défavorable du Gouvernement, prévoyant que le régime transitoire prévu par le présent article serait applicable jusqu’à la fin de l’année 2024.
+- Le Sénat a, par ailleurs, adopté un amendement de sa commission des finances, ayant reçu un avis défavorable du Gouvernement, prévoyant que le régime transitoire prévu par le présent article serait applicable jusqu’à la fin de l’année 2024.
 
-● Il a, enfin, adopté un amendement de cette même commission, ayant reçu un avis favorable du Gouvernement, visant à préciser que ces parts n’ont pas été « intégralement » obtenues à titre gratuit pour bénéficier du régime favorable prévu par le présent article 16 bis, alors que le dispositif adopté par l’Assemblée nationale mentionnait qu’elles ne devaient pas avoir été obtenues ainsi « dans leur ensemble ».
+- Il a, enfin, adopté un amendement de cette même commission, ayant reçu un avis favorable du Gouvernement, visant à préciser que ces parts n’ont pas été « intégralement » obtenues à titre gratuit pour bénéficier du régime favorable prévu par le présent article 16 bis, alors que le dispositif adopté par l’Assemblée nationale mentionnait qu’elles ne devaient pas avoir été obtenues ainsi « dans leur ensemble ».
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -5523,7 +5501,7 @@ B.  DISPOSITIF PROPOSÉ
 
 Le présent article prévoit deux mesures complémentaires l’une de l’autre.
 
-● Il prévoit en premier lieu un régime nouveau d’exonération complète de la résidence principale des expatriés.
+- Il prévoit en premier lieu un régime nouveau d’exonération complète de la résidence principale des expatriés.
 
 Une exonération totale s’appliquera à la cession de l’immeuble qui constituait la résidence principale en France du cédant à la date du transfert de son domicile fiscal dans un État de l’Union européenne ou dans un État ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales ainsi qu’une convention d’assistance au recouvrement.
 
@@ -5538,7 +5516,7 @@ Cette exonération complète s’appliquera sous deux conditions :
 
 Cette exonération complète ne peut pas se cumuler avec l’exonération partielle de 150 000 euros mentionnée ci-dessus.
 
-● S’agissant de cette seconde exonération de 150 000 euros, le présent article porte de cinq à dix ans le délai dans lequel le cédant pourra en bénéficier.
+- S’agissant de cette seconde exonération de 150 000 euros, le présent article porte de cinq à dix ans le délai dans lequel le cédant pourra en bénéficier.
 
 Le présent dispositif ne supprime donc pas, comme le préconise notre collègue Anne Genetet, l’exonération plafonnée sans limitation de durée applicable à un logement dont le redevable à la libre disposition depuis le 1er janvier de l’année précédant celle de la cession.
 
@@ -5721,7 +5699,7 @@ Il vise à apporter plusieurs corrections techniques à la réforme de l’IFI a
 
 I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
-● Le présent article vise, en premier lieu, à clarifier les règles de déductibilité des dettes. Le dispositif adopté l’année dernière comportait en effet des règles anti-abus destinées à éviter que certains prêts consentis fictivement par des proches ou à la société détentrice des biens ne permettent de réduire artificiellement le montant de l’IFI exigible.
+- Le présent article vise, en premier lieu, à clarifier les règles de déductibilité des dettes. Le dispositif adopté l’année dernière comportait en effet des règles anti-abus destinées à éviter que certains prêts consentis fictivement par des proches ou à la société détentrice des biens ne permettent de réduire artificiellement le montant de l’IFI exigible.
 
 Le présent article prévoit que ces règles anti-abus s’appliquent non seulement aux « actifs » immobiliers, mais aussi aux « biens ou droits immobiliers », afin de viser l’ensemble des modes de détention.
 
@@ -5734,13 +5712,13 @@ Le présent article prévoit que ces règles anti-abus s’appliquent non seulem
 
 Il prévoit, par ailleurs, que les dettes « contractées directement ou indirectement par une société ou un organisme pour l’achat d’un actif imposable » dans le cadre des prêts in fine sont prises en compte chaque année selon les mêmes règles que pour les personnes physiques.
 
-● Le présent article, en outre, met à jour la liste des organismes pouvant bénéficier du dispositif de l’IFI-dons, afin de prendre en compte les nouvelles modalités de reconnaissance des groupements d’employeurs pour l’insertion et la qualification.
+- Le présent article, en outre, met à jour la liste des organismes pouvant bénéficier du dispositif de l’IFI-dons, afin de prendre en compte les nouvelles modalités de reconnaissance des groupements d’employeurs pour l’insertion et la qualification.
 
 Il prévoit également la possibilité pour l’administration fiscale de s’assurer de la régularité des reçus ou attestations délivrés par les organismes sans but lucratif.
 
-● Le présent article clarifie les règles contentieuses applicables à l’IFI, en prévoyant expressément que l’IFI sera soumis au régime contentieux des droits d’enregistrement.
+- Le présent article clarifie les règles contentieuses applicables à l’IFI, en prévoyant expressément que l’IFI sera soumis au régime contentieux des droits d’enregistrement.
 
-● Le présent article vise enfin à étendre le champ de l’obligation déclarative des trusts ; alors que, dans le cadre de la réforme de l’IFI, cette obligation avait été restreinte aux seuls actifs imposables au titre de l’IFI, le présent article rétablit le champ déclaratif initial, à savoir la valeur totale des biens et droits situés en France ou hors de France et des produits capitalisés dans le trust (pour les personnes qui ont en France leur domicile fiscal) et pour les autres personnes, la valeur des seuls biens et droits situés en France et des produits capitalisés dans le trust.
+- Le présent article vise enfin à étendre le champ de l’obligation déclarative des trusts ; alors que, dans le cadre de la réforme de l’IFI, cette obligation avait été restreinte aux seuls actifs imposables au titre de l’IFI, le présent article rétablit le champ déclaratif initial, à savoir la valeur totale des biens et droits situés en France ou hors de France et des produits capitalisés dans le trust (pour les personnes qui ont en France leur domicile fiscal) et pour les autres personnes, la valeur des seuls biens et droits situés en France et des produits capitalisés dans le trust.
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -6088,11 +6066,11 @@ C.  DISPOSITIF MODIFIÉ
 
 En plus de l’adoption de deux amendements de précision du Rapporteur général ayant chacun recueilli un avis favorable du Gouvernement (1), l’Assemblée nationale a fait évoluer la nouvelle DEP sur trois points principaux, toujours dans le souci d’améliorer le dispositif et d’assurer l’adéquation de ce dernier avec les besoins des exploitants.
 
-● En premier lieu, l’équivalence entre épargne monétaire et épargne constituée sous forme de stocks, initialement limitée à 50 % de l’épargne totale, a été déplafonnée à la suite de l’adoption de deux amendements identiques ayant fait l’objet d’un avis favorable de la part du Gouvernement, le premier de la commission des finances et à l’origine duquel était notre collègue Marie-Christine Verdier-Jouclas (LaREM), le second présenté par le groupe LaREM (2).
+- En premier lieu, l’équivalence entre épargne monétaire et épargne constituée sous forme de stocks, initialement limitée à 50 % de l’épargne totale, a été déplafonnée à la suite de l’adoption de deux amendements identiques ayant fait l’objet d’un avis favorable de la part du Gouvernement, le premier de la commission des finances et à l’origine duquel était notre collègue Marie-Christine Verdier-Jouclas (LaREM), le second présenté par le groupe LaREM (2).
 
-● En deuxième lieu, là encore en suivant les avis favorables de la commission et du Gouvernement, l’Assemblée nationale a élargi la nouvelle DEP aux organisations de producteurs auxquelles les exploitants vendent leur production et aux associations d’organisations de producteurs, en adoptant à cet effet un amendement de notre collègue Hervé Pellois (LaREM) sous-amendé par le Rapporteur général (3).
+- En deuxième lieu, là encore en suivant les avis favorables de la commission et du Gouvernement, l’Assemblée nationale a élargi la nouvelle DEP aux organisations de producteurs auxquelles les exploitants vendent leur production et aux associations d’organisations de producteurs, en adoptant à cet effet un amendement de notre collègue Hervé Pellois (LaREM) sous-amendé par le Rapporteur général (3).
 
-● Enfin, en troisième et dernier lieu, par l’adoption de deux amendements identiques de notre collègue Hervé Pellois et du Rapporteur général ayant recueilli (1) Amendements I-1851 et I-1852 du Rapporteur général. (2) Amendements I-2503 de la commission des finances et I-2191 du groupe LaREM. (3) Amendement I-2044 de M. Pellois et sous-amendement I-2595 du Rapporteur général.
+- Enfin, en troisième et dernier lieu, par l’adoption de deux amendements identiques de notre collègue Hervé Pellois et du Rapporteur général ayant recueilli (1) Amendements I-1851 et I-1852 du Rapporteur général. (2) Amendements I-2503 de la commission des finances et I-2191 du groupe LaREM. (3) Amendement I-2044 de M. Pellois et sous-amendement I-2595 du Rapporteur général.
 
 <!-- p. 222 -->
 <!-- entete-page: — 222 — -->
@@ -6107,11 +6085,11 @@ II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
 Tout en conservant l’économie générale de la nouvelle DEP, le Sénat a apporté au dispositif un certain nombre de modifications.
 
-● En premier lieu, en adoptant trois amendements identiques déposés par M. Daniel Laurent (LR), M. Claude Kern (UC) et M. Roland Courteau (SR), malgré les demandes de retrait émanant de la commission et du Gouvernement (2), le Sénat a modifié le barème des sommes déductibles au titre de la DEP en substituant à l’assiette actuelle du bénéfice imposable un indicateur comptable, le résultat d’exploitation.
+- En premier lieu, en adoptant trois amendements identiques déposés par M. Daniel Laurent (LR), M. Claude Kern (UC) et M. Roland Courteau (SR), malgré les demandes de retrait émanant de la commission et du Gouvernement (2), le Sénat a modifié le barème des sommes déductibles au titre de la DEP en substituant à l’assiette actuelle du bénéfice imposable un indicateur comptable, le résultat d’exploitation.
 
-● En deuxième lieu, le Sénat a supprimé la limite de quatre exploitants retenus pour l’appréciation des plafonds de déduction applicables aux GAEC en adoptant, malgré les avis défavorables de la commission et du Gouvernement, trois amendements identiques déposés par M. Daniel Gremillet (LR), M. Laurent Duplomb (LR) et par M. Franck Menonville (RDSE) (3).
+- En deuxième lieu, le Sénat a supprimé la limite de quatre exploitants retenus pour l’appréciation des plafonds de déduction applicables aux GAEC en adoptant, malgré les avis défavorables de la commission et du Gouvernement, trois amendements identiques déposés par M. Daniel Gremillet (LR), M. Laurent Duplomb (LR) et par M. Franck Menonville (RDSE) (3).
 
-● En troisième lieu, à l’initiative du Gouvernement et en faisant preuve de la sagesse à laquelle l’a invité la commission (4), le Sénat a levé toute ambiguïté sur les plafonds de déduction applicables aux EARL, afin de limiter expressément les déductions susceptibles d’être réalisées au bénéfice imposable de la structure.
+- En troisième lieu, à l’initiative du Gouvernement et en faisant preuve de la sagesse à laquelle l’a invité la commission (4), le Sénat a levé toute ambiguïté sur les plafonds de déduction applicables aux EARL, afin de limiter expressément les déductions susceptibles d’être réalisées au bénéfice imposable de la structure.
 
 Ce dispositif devait également s’appliquer aux GAEC, mais l’adoption des amendements précédemment évoqués a cantonné le champ de la mesure aux seules EARL.
 
@@ -6120,19 +6098,19 @@ Ce dispositif devait également s’appliquer aux GAEC, mais l’adoption des am
 <!-- p. 223 -->
 <!-- entete-page: — 223 — -->
 
-● En quatrième lieu, le Sénat a adopté un amendement de M. Gremillet (LR) faisant l’objet d’un avis de sagesse de la commission et d’un avis favorable du Gouvernement (1), précisant que la date de dépôt de la déclaration des résultats de l’exercice au titre duquel la DEP est pratiquée, jusqu’à laquelle l’épargne professionnelle doit être inscrite sur un compte dédié, est la date limite de ce dépôt.
+- En quatrième lieu, le Sénat a adopté un amendement de M. Gremillet (LR) faisant l’objet d’un avis de sagesse de la commission et d’un avis favorable du Gouvernement (1), précisant que la date de dépôt de la déclaration des résultats de l’exercice au titre duquel la DEP est pratiquée, jusqu’à laquelle l’épargne professionnelle doit être inscrite sur un compte dédié, est la date limite de ce dépôt.
 
-● En cinquième lieu, toujours à l’initiative de M. Gremillet, a été adopté un amendement faisant l’objet d’un avis de sagesse de la commission et d’un avis défavorable du Gouvernement (2), consistant à remplacer, pour la qualification du compte sur lequel l’épargne professionnelle est inscrite, la mention de compte courant par celle de compte d’affectation.
+- En cinquième lieu, toujours à l’initiative de M. Gremillet, a été adopté un amendement faisant l’objet d’un avis de sagesse de la commission et d’un avis défavorable du Gouvernement (2), consistant à remplacer, pour la qualification du compte sur lequel l’épargne professionnelle est inscrite, la mention de compte courant par celle de compte d’affectation.
 
-● En sixième lieu, l’adoption d’un amendement de M. Laurent (LR), malgré une demande de retrait de la commission et un avis défavorable du Gouvernement (3), a substantiellement modifié l’équivalence entre épargne sous forme de stocks et épargne monétaire prévue par le dispositif initial et étendue à l’Assemblée nationale.
+- En sixième lieu, l’adoption d’un amendement de M. Laurent (LR), malgré une demande de retrait de la commission et un avis défavorable du Gouvernement (3), a substantiellement modifié l’équivalence entre épargne sous forme de stocks et épargne monétaire prévue par le dispositif initial et étendue à l’Assemblée nationale.
 
 La modification apportée par le Sénat remet en cause cette équivalence étendue.
 
-● En septième lieu, à l’initiative de sa commission des finances et contre l’avis défavorable du Gouvernement (4), le Sénat a supprimé la clause anti-abus touchant certaines plus-values de cession de matériels roulant.
+- En septième lieu, à l’initiative de sa commission des finances et contre l’avis défavorable du Gouvernement (4), le Sénat a supprimé la clause anti-abus touchant certaines plus-values de cession de matériels roulant.
 
-● En huitième lieu, le Sénat a adopté un amendement de M. Philippe Adnot (Non inscrit), ayant recueilli un avis de sagesse de la commission et un avis défavorable du Gouvernement (5), visant à élargir à toutes les sociétés, et non plus aux seules sociétés agricoles, le bénéfice de l’apport fait par un exploitant individuel qui n’est pas qualifié de cessation d’activité si la société bénéficiaire de cet apport s’engage à utiliser la DEP antérieurement pratiquée par l’exploitant apporteur.
+- En huitième lieu, le Sénat a adopté un amendement de M. Philippe Adnot (Non inscrit), ayant recueilli un avis de sagesse de la commission et un avis défavorable du Gouvernement (5), visant à élargir à toutes les sociétés, et non plus aux seules sociétés agricoles, le bénéfice de l’apport fait par un exploitant individuel qui n’est pas qualifié de cessation d’activité si la société bénéficiaire de cet apport s’engage à utiliser la DEP antérieurement pratiquée par l’exploitant apporteur.
 
-● Enfin, en dernier lieu, à travers l’adoption de quatre amendements identiques ayant fait l’objet d’un avis de sagesse de la commission et d’un avis défavorable du Gouvernement, le Sénat a étendu le bénéfice de la DEP aux sociétés assujetties à l’IS.
+- Enfin, en dernier lieu, à travers l’adoption de quatre amendements identiques ayant fait l’objet d’un avis de sagesse de la commission et d’un avis défavorable du Gouvernement, le Sénat a étendu le bénéfice de la DEP aux sociétés assujetties à l’IS.
 
 (1) Amendement I-573 rect. de M. Gremillet. Le cartouche des avis fait état d’un avis défavorable du
 
@@ -6147,19 +6125,19 @@ III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 La plupart des modifications apportées au présent article par le Sénat ne paraissent pas opportunes, certaines se révélant néanmoins bienvenues.
 
-● La substitution du résultat d’exploitation au bénéfice imposable ne paraît pas souhaitable :
+- La substitution du résultat d’exploitation au bénéfice imposable ne paraît pas souhaitable :
 
 - le barème initialement prévu, assis sur le bénéfice, est cohérent et déjà généreux, surtout au regard du plafonnement actuellement en vigueur ;
 
 - si le résultat d’exploitation est une réalité comptable, son absence de définition fiscale précise pourrait présenter des difficultés. Une seule mention de cette notion est faite dans le CGI, à l’article 1586 sexies s’agissant de la définition de la valeur ajoutée retenue pour l’application de la cotisation sur la valeur ajoutée des entreprises (CVAE), et concerne les rentrées sur créances amorties lorsqu’elles se rapportent au résultat d’exploitation. L’absence de définition de ce dernier n’est pas problématique dans le cadre de la CVAE, mais pose problème si ce résultat sert d’assiette à un dispositif fiscal.
 
-● La suppression de la limite de quatre exploitants pour l’appréciation du plafond de déduction applicable aux GAEC n’est pas non plus opportune. Des amendements visant un objectif similaire ont été rejetés à l’Assemblée nationale en première lecture, un risque au regard du droit européen ayant d’ailleurs été souligné lors des débats en séance publique.
+- La suppression de la limite de quatre exploitants pour l’appréciation du plafond de déduction applicable aux GAEC n’est pas non plus opportune. Des amendements visant un objectif similaire ont été rejetés à l’Assemblée nationale en première lecture, un risque au regard du droit européen ayant d’ailleurs été souligné lors des débats en séance publique.
 
-● En revanche, la modification initiée par le Gouvernement prévoyant expressément que la multiplication des plafonds de déduction pour les EARL ne peut excéder le bénéfice imposable est tout à fait opportune. Il y a lieu de l’étendre également aux GAEC.
+- En revanche, la modification initiée par le Gouvernement prévoyant expressément que la multiplication des plafonds de déduction pour les EARL ne peut excéder le bénéfice imposable est tout à fait opportune. Il y a lieu de l’étendre également aux GAEC.
 
-● De la même manière, la précision apportée s’agissant de la date limite de dépôt de la déclaration de résultat ne paraît pas inutile.
+- De la même manière, la précision apportée s’agissant de la date limite de dépôt de la déclaration de résultat ne paraît pas inutile.
 
-● Il en va autrement de la substitution au compte courant d’un compte d’affectation. Une tentative similaire avait été faite à l’Assemblée nationale mais n’avait pas prospéré, la commission comme le Gouvernement n’y étant pas favorables.
+- Il en va autrement de la substitution au compte courant d’un compte d’affectation. Une tentative similaire avait été faite à l’Assemblée nationale mais n’avait pas prospéré, la commission comme le Gouvernement n’y étant pas favorables.
 
 En effet, si en apparence la modification sénatoriale paraît plus précise, les termes de compte d’affectation étant ceux retenus dans l’actuelle DPA, elle présente des problèmes pratiques réels : les comptes d’affectation peuvent être des
 
@@ -6172,17 +6150,17 @@ M Bérit-Débat.
 
 comptes d’épargne bloqués, empêchant les exploitants d’utiliser les sommes inscrites. De telles difficultés se sont apparemment déjà produites, expliquant le choix du Gouvernement de retenir la terminologie de compte courant, afin d’éviter tout blocage de l’épargne, qui serait contraire à la finalité de la DEP et pourrait priver d’effet cette dernière.
 
-● La modification apportée à l’équivalence entre l’épargne sous forme de stocks et l’épargne monétaire risque, sans doute à rebours de l’intention des sénateurs auteurs de l’amendement, de pénaliser certains exploitants.
+- La modification apportée à l’équivalence entre l’épargne sous forme de stocks et l’épargne monétaire risque, sans doute à rebours de l’intention des sénateurs auteurs de l’amendement, de pénaliser certains exploitants.
 
 Elle exclut des stocks retenus pour cette épargne les produits et animaux à cycle de rotation lente, ne retenant que les fourrages.
 
-● La suppression de la clause anti-abus n’apparaît pas non plus souhaitable, aussi convient-il de la rétablir.
+- La suppression de la clause anti-abus n’apparaît pas non plus souhaitable, aussi convient-il de la rétablir.
 
 Ce rétablissement fournit l’occasion d’introduire un tempérament qu’avait prévu le Gouvernement et tendant à exclure l’application de la clause aux plus-values réalisées à l’occasion de certaines hypothèses de cessation d’entreprise. Ce tempérament, dont l’opportunité a d’ailleurs été soulignée par la commission au Sénat, n’a pu être adopté en raison de la suppression de la clause.
 
-● La modification apportée aux hypothèses d’apport d’exploitation individuelle, elle non plus, ne paraît pas opportune. Le cantonnement aux sociétés civiles agricoles prévu par le dispositif initial est parfaitement justifié – il est d’ailleurs prévu à l’heure actuelle au titre des DPI et DPA – et l’extension aux sociétés commerciales serait privée de portée.
+- La modification apportée aux hypothèses d’apport d’exploitation individuelle, elle non plus, ne paraît pas opportune. Le cantonnement aux sociétés civiles agricoles prévu par le dispositif initial est parfaitement justifié – il est d’ailleurs prévu à l’heure actuelle au titre des DPI et DPA – et l’extension aux sociétés commerciales serait privée de portée.
 
-● Enfin, l’extension de la DEP aux sociétés soumises à l’IS n’est pas opportune.
+- Enfin, l’extension de la DEP aux sociétés soumises à l’IS n’est pas opportune.
 
 Elle remet en cause l’unicité de l’IS et risque de conduire à un IS différencié selon les activités, au détriment de la cohérence d’ensemble de cet impôt et de la lisibilité du droit.
 
@@ -6193,7 +6171,7 @@ Au demeurant, il n’est pas inutile de rappeler que l’article 17 du présent 
 <!-- p. 226 -->
 <!-- entete-page: — 226 — -->
 
-● Compte tenu de l’ensemble de ces observations, le Rapporteur général propose de rétablir le présent article dans sa rédaction issue de l’Assemblée nationale, à trois exceptions près :
+- Compte tenu de l’ensemble de ces observations, le Rapporteur général propose de rétablir le présent article dans sa rédaction issue de l’Assemblée nationale, à trois exceptions près :
 
 - la précision introduite au Sénat à l’initiative du Gouvernement sur l’encadrement du plafond applicable aux EARL est pertinente et doit être étendue aux GAEC ;
 
@@ -6215,7 +6193,7 @@ A.  ÉTAT DU DROIT
 
 L’article 151 octies du CGI prévoit un régime particulier d’imposition des plus-values d’apport que réalise une personne physique qui apporte une entreprise individuelle ou une branche complète d’activité à une société soumise à un régime réel d’imposition, en distinguant selon que la plus-value est afférente à des immobilisations amortissables ou non amortissables.
 
-● Si la plus-value est afférente à des immobilisations non amortissables, est prévu en application du a du I de cet article un report d’imposition, qui prend fin lors de la cession des titres remis en contrepartie de l’apport ou, si elle est antérieure, de la cession des immobilisations par la société bénéficiaire de l’apport.
+- Si la plus-value est afférente à des immobilisations non amortissables, est prévu en application du a du I de cet article un report d’imposition, qui prend fin lors de la cession des titres remis en contrepartie de l’apport ou, si elle est antérieure, de la cession des immobilisations par la société bénéficiaire de l’apport.
 
 Si l’apport est fait à une société relevant de l’IR, la plus-value d’apport en report et devenant imposable lors de la cession des titres peut être compensée avec l’éventuelle moins-value réalisée lors de cette cession. Les deux opérations relèvent en effet du régime des plus-values professionnelles.
 
@@ -6224,15 +6202,15 @@ Si l’apport est fait à une société relevant de l’IR, la plus-value d’ap
 
 En revanche, si la société bénéficiaire de l’apport est soumise à l’IS, la compensation n’est pas permise dans la mesure où la moins-value éventuelle réalisée lors de la cession des titres relève du régime des plus-values des particuliers.
 
-● Si la plus-value est afférente à des immobilisations amortissables, le b du même I prévoit une imposition immédiate de la plus-value au nom de la société bénéficiant de l’apport. Cette dernière doit réintégrer les plus-values dans le résultat imposable au taux normal de l’IS si elle est soumise à ce dernier ou, dans le cas contraire, dans les résultats sociaux, qui seront imposés au barème progressif de l’IR ou au taux normal de l’IS en fonction de la qualité des associés.
+- Si la plus-value est afférente à des immobilisations amortissables, le b du même I prévoit une imposition immédiate de la plus-value au nom de la société bénéficiant de l’apport. Cette dernière doit réintégrer les plus-values dans le résultat imposable au taux normal de l’IS si elle est soumise à ce dernier ou, dans le cas contraire, dans les résultats sociaux, qui seront imposés au barème progressif de l’IR ou au taux normal de l’IS en fonction de la qualité des associés.
 
 Le point de départ de la durée de détention des biens concernés n’est pas la date de l’apport mais celle de l’entrée du bien dans le patrimoine de la société absorbée. Ainsi, une cession des biens apportés intervenue moins de deux ans après l’apport peut ouvrir droit au régime des plus-values à long terme si la prise en compte de la durée de détention par la société absorbée aboutit à dépasser deux années.
 
 Par dérogation à ces dispositions, l’apporteur peut opter pour l’imposition immédiate de ses immobilisations amortissables au taux de 12,8 %.
 
-● L’apport d’une exploitation agricole individuelle répondant aux conditions prévues au I de l’article 151 octies ne constitue pas une cession ou une cessation d’activité pour l’application du dispositif d’étalement des revenus exceptionnels prévu à l’article 75-0 A du CGI ou pour celle de l’option pour la moyenne triennale prévue à l’article 75-0 B du même code.
+- L’apport d’une exploitation agricole individuelle répondant aux conditions prévues au I de l’article 151 octies ne constitue pas une cession ou une cessation d’activité pour l’application du dispositif d’étalement des revenus exceptionnels prévu à l’article 75-0 A du CGI ou pour celle de l’option pour la moyenne triennale prévue à l’article 75-0 B du même code.
 
-● Des règles particulières sont prévues pour les sociétés civiles professionnelles (SCP) au deuxième alinéa du a du I de l’article 151 octies et à l’article 151 octies A du CGI. Pour mémoire, les SCP permettent l’exercice en commun d’une profession libérale par des personnes physiques.
+- Des règles particulières sont prévues pour les sociétés civiles professionnelles (SCP) au deuxième alinéa du a du I de l’article 151 octies et à l’article 151 octies A du CGI. Pour mémoire, les SCP permettent l’exercice en commun d’une profession libérale par des personnes physiques.
 
 Le premier alinéa du I de l’article 151 octies A rend éligibles au régime particulier prévu à l’article 151 octies les personnes physiques associées d’une SCP pour les plus-values d’apport que réalise la SCP lors d’une fusion ou d’une opération assimilée.
 
@@ -6278,11 +6256,11 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Aux termes de l’article 63 du CGI, sont considérés comme des bénéfices agricoles au sens fiscal les revenus que l’exploitation de biens ruraux procure aux fermiers, aux métayers ou aux propriétaires exploitants, incluant également les revenus tirés de la production forestière, ceux d’exploitations de champignonnières en galeries souterraines ou encore ceux d’exploitations apicoles, avicoles, piscicoles, ostréicoles et mytilicoles.
+- Aux termes de l’article 63 du CGI, sont considérés comme des bénéfices agricoles au sens fiscal les revenus que l’exploitation de biens ruraux procure aux fermiers, aux métayers ou aux propriétaires exploitants, incluant également les revenus tirés de la production forestière, ceux d’exploitations de champignonnières en galeries souterraines ou encore ceux d’exploitations apicoles, avicoles, piscicoles, ostréicoles et mytilicoles.
 
 Sont en outre compris dans les bénéfices agricoles les revenus résultant d’activités de préparation et d’entraînement d’équidés, sauf s’ils sont exploités pour des spectacles, les revenus tirés de la vente de biomasse ou de la production d’énergie réalisées à partir de produits de l’exploitation.
 
-● L’article 75 du CGI prévoit un dispositif d’encouragement à la pluriactivité des exploitations agricoles, en permettant la prise en compte par un exploitant dans la détermination de son bénéfice agricole des revenus tirés d’activités accessoires de l’exploitation relevant des catégories des bénéfices industriels et commerciaux (BIC) et des bénéfices non commerciaux (BNC).
+- L’article 75 du CGI prévoit un dispositif d’encouragement à la pluriactivité des exploitations agricoles, en permettant la prise en compte par un exploitant dans la détermination de son bénéfice agricole des revenus tirés d’activités accessoires de l’exploitation relevant des catégories des bénéfices industriels et commerciaux (BIC) et des bénéfices non commerciaux (BNC).
 
 Ce dispositif s’applique si les recettes accessoires relevant des BIC ou des BNC n’excèdent pas les deux plafonds suivants :
 
@@ -6299,7 +6277,7 @@ Ces plafonds ont été rehaussés par la loi de finances pour 2017 (1) ; ils ét
 
 Cela permet à un exploitant de prendre en compte dans son bénéfice agricole des revenus tirés d’activités commerciales ou non commerciales si les recettes afférentes à celles-ci ne représentent pas plus d’un tiers des recettes totales de l’exploitation (sous réserve du plafond fixe de 100 000 euros).
 
-● Enfin, l’article L. 311-1 du code rural et de la pêche maritime (CRPM) définit les activités agricoles comme celles :
+- Enfin, l’article L. 311-1 du code rural et de la pêche maritime (CRPM) définit les activités agricoles comme celles :
 
 - correspondant à la maîtrise de l’exploitation d’un cycle biologique végétal ou animal ;
 
@@ -6321,7 +6299,7 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Des amendements identiques à ceux adoptés par le Sénat ont été rejetés à l’Assemblée nationale, en commission comme en séance publique, lors de l’examen en première lecture du présent projet de loi de finances.
 
-● Le dispositif destiné à soutenir la pluriactivité prévu à l’article 75 du CGI, substantiellement renforcé l’an dernier, semble suffisant en ce qu’il permet de qualifier de bénéfices agricoles des recettes accessoires relevant par nature des BIC ou des BNC, si elles n’excèdent pas certains plafonds – et donc qu’elles restent accessoires.
+- Le dispositif destiné à soutenir la pluriactivité prévu à l’article 75 du CGI, substantiellement renforcé l’an dernier, semble suffisant en ce qu’il permet de qualifier de bénéfices agricoles des recettes accessoires relevant par nature des BIC ou des BNC, si elles n’excèdent pas certains plafonds – et donc qu’elles restent accessoires.
 
 (1) Amendements I-627 rect. de M. Segouin et I-855 de M. Bérit-Débat.
 
@@ -6332,11 +6310,11 @@ Dès lors, pour reprendre les exemples fournis par les auteurs des deux amendeme
 
 En revanche, qualifier automatiquement de bénéfices agricoles les revenus de toute activité ayant pour support l’exploitation paraît excessif et risque de poser de sérieux problèmes de concurrence à l’égard des personnes qui exercent les activités commerciales et non commerciales en question à titre principal, et qui ne bénéficient dès lors pas des règles fiscales propres aux bénéfices agricoles.
 
-● Par ailleurs, cet article pourrait entraîner une incompatibilité entre la nouvelle rédaction de l’article 63 qu’il prévoit et le dispositif prévu à l’article 75, sauf à considérer que ce dernier continue à s’appliquer. Dans une telle hypothèse, néanmoins, l’effet de la modification résultant du présent article serait neutralisé.
+- Par ailleurs, cet article pourrait entraîner une incompatibilité entre la nouvelle rédaction de l’article 63 qu’il prévoit et le dispositif prévu à l’article 75, sauf à considérer que ce dernier continue à s’appliquer. Dans une telle hypothèse, néanmoins, l’effet de la modification résultant du présent article serait neutralisé.
 
 En tout état de cause, il n’est pas inutile de rappeler que l’article 63 du CGI porte sur une définition fiscale d’un bénéfice, là où l’article L. 311-1 du CRPM définit des activités : les deux aspects ne se confondent pas.
 
-● Enfin, le fait de renvoyer à la notion d’activité agricole telle que définie à l’article L. 311-1 du CRPM, dont le dernier alinéa considère comme agricoles les activités mentionnées notamment à l’article L. 722-20 du même code, pourrait conduire à devoir imposer dans la catégorie des bénéfices agricoles des revenus qui n’en relèvent manifestement pas, tels que :
+- Enfin, le fait de renvoyer à la notion d’activité agricole telle que définie à l’article L. 311-1 du CRPM, dont le dernier alinéa considère comme agricoles les activités mentionnées notamment à l’article L. 722-20 du même code, pourrait conduire à devoir imposer dans la catégorie des bénéfices agricoles des revenus qui n’en relèvent manifestement pas, tels que :
 
 - les salaires versés dans les exploitations agricoles ;
 
@@ -6348,7 +6326,7 @@ En tout état de cause, il n’est pas inutile de rappeler que l’article 63 du
 
 - ou encore les rémunérations des enseignants au sein d’établissements d’enseignement et de formation professionnelle agricoles.
 
-● En conséquence, le Rapporteur général propose de supprimer cet article.
+- En conséquence, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -6392,17 +6370,17 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Un amendement identique à celui adopté par le Sénat avait été rejeté par l’Assemblée nationale lors de l’examen en première lecture du présent projet de loi de finances.
 
-● Le dispositif actuellement prévu à l’article 75 du CGI paraît suffisant pour encourager efficacement la pluriactivité tout en étant relativement simple d’utilisation.
+- Le dispositif actuellement prévu à l’article 75 du CGI paraît suffisant pour encourager efficacement la pluriactivité tout en étant relativement simple d’utilisation.
 
 Le modifier, seulement une année après une modification d’ampleur, n’est au demeurant pas nécessairement opportun.
 
-● En outre, le rapport reposant sur les seuls produits a pour effet d’exclure la prise en compte des charges pour apprécier les revenus tirés des activités accessoires.
+- En outre, le rapport reposant sur les seuls produits a pour effet d’exclure la prise en compte des charges pour apprécier les revenus tirés des activités accessoires.
 
 Or, il est rappelé que les exclusions de certains mécanismes supposent de la part de l’exploitant la capacité de justifier du montant du bénéfice tiré des activités accessoires, qui ne peut être valablement déterminé qu’en tenant compte des charges directement rattachables à l’activité concernée.
 
 La tenue d’une comptabilité propre apparaît ainsi nécessaire en ce qu’elle garantit un bon suivi de ces activités et évite tout risque ou abus.
 
-● Le Rapporteur général propose donc de supprimer cet article.
+- Le Rapporteur général propose donc de supprimer cet article.
 
 * *     *
 
@@ -6496,7 +6474,7 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Si l’objectif poursuivi par cet article est naturellement partagé par tous, les modalités proposées pour l’atteindre sont plus discutables.
 
-● En premier lieu, le dispositif sera inopérant en tant qu’il fera l’objet d’une neutralisation par les conventions fiscales conclues par la France – il en existe plus de 120.
+- En premier lieu, le dispositif sera inopérant en tant qu’il fera l’objet d’une neutralisation par les conventions fiscales conclues par la France – il en existe plus de 120.
 
 En effet, les nouvelles règles d’attribution du droit d’imposer prévues par l’article 209 C introduit par le présent article méconnaissent celles figurant dans ces conventions et ne pourront, dès lors, trouver application.
 
@@ -6506,7 +6484,7 @@ Cet obstacle a été rappelé au Sénat par la commission et le Gouvernement, sa
 
 Par ailleurs, si certains États ont déjà introduit dans leur droit national la notion d’ESV ou certains de ses éléments, comme l’Inde, Israël ou la Slovaquie, ces dispositifs ne s’appliquent qu’en dehors des conventions fiscales : ils ne peuvent conduire à outrepasser celles-ci.
 
-● En deuxième lieu, la transposition d’une directive ne saurait être littérale : il s’agit d’une norme cadre, que chaque État membre adapte en fonction de ses spécificités. La transposition de l’article 4 de la directive « ATAD » du 12 juillet 2016 par l’article 13 du présent projet de loi de finances l’illustre bien : le texte proposé est substantiellement différent de celui de la directive sur la forme, et prévoit des volets renforcés non expressément prévus dans l’article de la directive mais rendus possibles par son exposé des motifs.
+- En deuxième lieu, la transposition d’une directive ne saurait être littérale : il s’agit d’une norme cadre, que chaque État membre adapte en fonction de ses spécificités. La transposition de l’article 4 de la directive « ATAD » du 12 juillet 2016 par l’article 13 du présent projet de loi de finances l’illustre bien : le texte proposé est substantiellement différent de celui de la directive sur la forme, et prévoit des volets renforcés non expressément prévus dans l’article de la directive mais rendus possibles par son exposé des motifs.
 
 Le fait d’avoir repris quasiment mot pour mot les articles 4, 5 et 8 de la proposition de directive conduit donc à un dispositif qui n’est pas forcément
 
@@ -6523,7 +6501,7 @@ De la même manière, la reprise textuelle des passages sur l’analyse fonction
 
 En outre, si le dispositif proposé par la Commission était appelé à évoluer, le présent article deviendrait caduc.
 
-● Enfin, si le principe d’une consécration en droit national d’un ESV est séduisant, celle proposée, au-delà des obstacles et difficultés présentés auxquels elle s’expose, semble prématurée.
+- Enfin, si le principe d’une consécration en droit national d’un ESV est séduisant, celle proposée, au-delà des obstacles et difficultés présentés auxquels elle s’expose, semble prématurée.
 
 Les conclusions de la récente mission d’information de la commission des finances de l’Assemblée nationale sur l’évasion fiscale des entreprises, dont le rapport contient un volet complet sur les questions liées à la numérisation de l’économie et les réponses susceptibles d’être apportées, recommandent en la matière une approche échelonnée (2) :
 
@@ -6544,7 +6522,7 @@ réelle d’une adoption de la TSN au niveau européen d’ici au mois de mars 2
 
 Sur ce dernier point, le ministre de l’économie et des finances a d’ailleurs annoncé, le 6 décembre 2018, que la France se doterait au niveau national d’une taxe sur les revenus tirés de services numériques si la proposition de directive n’était pas adoptée en mars 2019. Le ministre a réitéré cet engagement lors de la séance de questions au Gouvernement à l’Assemblée nationale le 12 décembre suivant, rappelant la détermination de la France à ce que les géants du numérique paient leur juste part d’impôt en France et confirmant la mise en place par la France d’une telle taxe si elle ne se fait pas au niveau européen (2).
 
-● Compte tenu de l’ensemble des éléments qui précèdent, et tout en partageant la finalité et la philosophie du dispositif, le Rapporteur général propose de supprimer cet article.
+- Compte tenu de l’ensemble des éléments qui précèdent, et tout en partageant la finalité et la philosophie du dispositif, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -6558,9 +6536,7 @@ A.  ÉTAT DU DROIT
 
 \1.  Le crédit d’impôt pour dépenses de prospection commerciales
 
-● Créé par l’article 23 de la loi de finances pour 2005 (3), le CIDPC, prévu à l’article 244 quater H du CGI, était une dépense fiscale à destination des petites et moyennes entreprises (PME) imposées d’après leur bénéfice réel ou exonérées
-
-(1) .Conseil de l’Union européenne ECOFIN, Franco-German joint declaration on the taxation of digital companies and minimum taxation, 4 décembre 2018 (lien). (2) Assemblée nationale, XVe législature, session ordinaire de 2018-2019, compte rendu intégral, première séance du mercredi 12 décembre 2018. (3) Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005.
+- Créé par l’article 23 de la loi de finances pour 2005 (3), le CIDPC, prévu à l’article 244 quater H du CGI, était une dépense fiscale à destination des petites et moyennes entreprises (PME) imposées d’après leur bénéfice réel ou exonérées (1) .Conseil de l’Union européenne ECOFIN, Franco-German joint declaration on the taxation of digital companies and minimum taxation, 4 décembre 2018 (lien). (2) Assemblée nationale, XVe législature, session ordinaire de 2018-2019, compte rendu intégral, première séance du mercredi 12 décembre 2018. (3) Loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005.
 
 <!-- p. 240 -->
 <!-- entete-page: — 240 — -->
@@ -6573,7 +6549,7 @@ Parmi les dépenses éligibles figuraient notamment les frais de déplacement, l
 
 Le montant de l’avantage était plafonné à hauteur de 40 000 euros (80 000 euros pour les associations et les groupements d’intérêt économique). Le crédit d’impôt ne pouvait être obtenu qu’une seule fois.
 
-● L’article 244 quater H a été abrogé par l’article 94 de la loi de finances pour 2018 (1), mettant fin au CIDPC à partir des exercices ouverts à compter du 1er janvier 2018.
+- L’article 244 quater H a été abrogé par l’article 94 de la loi de finances pour 2018 (1), mettant fin au CIDPC à partir des exercices ouverts à compter du 1er janvier 2018.
 
 En 2017, le dispositif avait bénéficié à 1 738 entreprises pour un montant de 23 millions d’euros, identique au coût du dispositif estimé pour l’exercice budgétaire 2018 (2).
 
@@ -6688,13 +6664,13 @@ La position de la commission semblait donc favorable au dispositif introduit par
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● Si l’opposition du Gouvernement au présent article peut s’entendre, sans pour autant être nécessairement partagée, certains arguments soulevés en séance publique à l’appui de l’amendement de suppression peuvent surprendre.
+- Si l’opposition du Gouvernement au présent article peut s’entendre, sans pour autant être nécessairement partagée, certains arguments soulevés en séance publique à l’appui de l’amendement de suppression peuvent surprendre.
 
 D’une part, le Gouvernement a relevé que le dispositif « ne fonctionne pas », sans plus de précisions. Or, la modification introduite par le présent article est opérationnelle, puisqu’elle ne fait qu’étendre à de nouvelles hypothèses une dispense déjà existante ciblant les zones de montagne.
 
 D’autre part, il a été dit que l’exposé sommaire de l’amendement adopté par l’Assemblée nationale n’était « pas recevable » au motif qu’il s’appuierait sur une taxe désormais disparue. Pourtant, cet exposé sommaire ne fait nullement mention d’une quelconque taxe : seules sont mentionnées l’obligation de boisement et l’indemnité compensatoire.
 
-● S’agissant des arguments de fond portant sur la préservation du patrimoine forestier, auquel le Rapporteur général est très attaché, le dispositif proposé n’oppose pas agriculture et forêt.
+- S’agissant des arguments de fond portant sur la préservation du patrimoine forestier, auquel le Rapporteur général est très attaché, le dispositif proposé n’oppose pas agriculture et forêt.
 
 Il tend en effet simplement à faciliter l’installation ou le développement d’exploitations dont la création ou la pérennité est parfois compromise par le montant de l’indemnité compensatoire due, qui peut s’élever selon les territoires à une somme comprise entre 3 000 et 5 000 euros par hectare, ainsi que le rappelait notre collègue Marie-Christine Verdier-Jouclas à l’Assemblée nationale (1).
 
@@ -6705,7 +6681,7 @@ Comme le relevait notre collègue Amélie de Montchalin lors de la discussion à
 <!-- p. 246 -->
 <!-- entete-page: — 246 — -->
 
-● Par ailleurs, il ne paraît pas inutile de rappeler que le dispositif n’aura pas pour effet de généraliser les défrichements sauvages dans la mesure où il est encadré et ciblé.
+- Par ailleurs, il ne paraît pas inutile de rappeler que le dispositif n’aura pas pour effet de généraliser les défrichements sauvages dans la mesure où il est encadré et ciblé.
 
 D’une part, seules les exploitations agricoles sont concernées, dans l’hypothèse d’une création, extension ou reprise.
 
@@ -6719,7 +6695,7 @@ Enfin, l’obligation de boisement ou reboisement ne constitue que l’une des c
 
 L’administration pourra donc subordonner la délivrance de l’autorisation à d’autres conditions, telles que la réalisation de travaux contre les risques naturels ou la conservation de réserves boisées, éléments prévus à l’article L. 341-6 du code forestier.
 
-● En conséquence, le Rapporteur général propose de rétablir cet article dans sa rédaction issue de l’Assemblée nationale.
+- En conséquence, le Rapporteur général propose de rétablir cet article dans sa rédaction issue de l’Assemblée nationale.
 
 * *     *
 
@@ -6761,13 +6737,13 @@ Ce dispositif coûterait d’après ses auteurs entre 150 000 et 300 000 euros p
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● Des amendements ayant la même finalité ont été rejetés par l’Assemblée nationale lors de la première lecture de la seconde partie du présent texte, mais ils revêtaient un caractère rétroactif qui avait notamment motivé la demande de retrait alors formulée par le Rapporteur général.
+- Des amendements ayant la même finalité ont été rejetés par l’Assemblée nationale lors de la première lecture de la seconde partie du présent texte, mais ils revêtaient un caractère rétroactif qui avait notamment motivé la demande de retrait alors formulée par le Rapporteur général.
 
 Par ailleurs, l’article 18 ter, qui prévoit de dispenser certaines créations, extensions ou reprises d’exploitations agricoles de l’obligation de boisement et de l’indemnité compensatoire et dont le Rapporteur général propose le rétablissement, semble satisfaire au moins en partie le dispositif introduit par le Sénat.
 
 En outre, comme le relevait le ministre de l’économie et des finances devant l’Assemblée, la plantation d’arbres truffiers à la place d’autres arbres fait passer la parcelle d’une logique forestière à une logique agricole (2).
 
-● Cependant, l’intérêt du dispositif pour la filière de la trufficulture française semble manifeste, de même que les difficultés auxquelles les trufficulteurs français font face.
+- Cependant, l’intérêt du dispositif pour la filière de la trufficulture française semble manifeste, de même que les difficultés auxquelles les trufficulteurs français font face.
 
 Ce point a été souligné lors des débats au Sénat, mais aussi à l’Assemblée nationale lors de l’examen de la seconde partie du présent texte, notamment par nos collègues Olivier Damaisin (LaREM) et Jean-Pierre Cubertafon (Modem), auteur d’un amendement poursuivant le même objectif que le présent article (3).
 
@@ -6782,7 +6758,7 @@ Enfin, si la parcelle défrichée et replantée n’est plus forestière mais ag
 <!-- p. 249 -->
 <!-- entete-page: — 249 — -->
 
-● À l’aune de l’ensemble de ces éléments, le Rapporteur général ne propose pas de supprimer le présent article.
+- À l’aune de l’ensemble de ces éléments, le Rapporteur général ne propose pas de supprimer le présent article.
 
 * *     *
 
@@ -6796,7 +6772,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Pour encourager certains investissements, le droit fiscal prévoit l’application à certaines hypothèses d’un amortissement non linéaire, c’est-à-dire qui ne repose pas sur des annuités égales réparties sur la durée d’utilisation des biens concernés. Il s’agit du mécanisme d’amortissement dégressif, prévu à l’article 39 A du CGI, qui consiste à concentrer le montant de l’amortissement sur les premières années d’utilisation des biens. L’entreprise bénéficie ainsi d’un avantage de trésorerie au titre de ces années.
+- Pour encourager certains investissements, le droit fiscal prévoit l’application à certaines hypothèses d’un amortissement non linéaire, c’est-à-dire qui ne repose pas sur des annuités égales réparties sur la durée d’utilisation des biens concernés. Il s’agit du mécanisme d’amortissement dégressif, prévu à l’article 39 A du CGI, qui consiste à concentrer le montant de l’amortissement sur les premières années d’utilisation des biens. L’entreprise bénéficie ainsi d’un avantage de trésorerie au titre de ces années.
 
 Parallèlement à l’amortissement dégressif, le législateur a mis en place plusieurs dispositifs incitatifs :
 
@@ -6804,7 +6780,7 @@ Parallèlement à l’amortissement dégressif, le législateur a mis en place p
 
 - des mécanismes de suramortissement, consistant à permettre de déduire du résultat, en plus de l’annuité d’amortissement classique, une fraction supplémentaire du prix du bien. Cette fraction est répartie linéairement par part égale sur la durée d’utilisation du bien.
 
-● Le suramortissement introduit à l’article 39 decies du CGI par l’article 142 de la loi pour la croissance, l’activité et l’égalité des chances économiques (1), a ainsi permis la déduction d’une somme égale à 40 % du prix des investissements concernés par le dispositif acquis entre le 15 avril 2015 et le 14 avril 2017. (1) Loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques.
+- Le suramortissement introduit à l’article 39 decies du CGI par l’article 142 de la loi pour la croissance, l’activité et l’égalité des chances économiques (1), a ainsi permis la déduction d’une somme égale à 40 % du prix des investissements concernés par le dispositif acquis entre le 15 avril 2015 et le 14 avril 2017. (1) Loi n° 2015-990 du 6 août 2015 pour la croissance, l’activité et l’égalité des chances économiques.
 
 <!-- p. 250 -->
 <!-- entete-page: — 250 — -->
@@ -6827,7 +6803,7 @@ Parallèlement à l’amortissement dégressif, le législateur a mis en place p
 
 Initialement prévu pour une année, le coût de ce dispositif était évalué lors de sa mise en place à 2,5 milliards d’euros sur cinq ans, soit 500 millions par an. Les dernières données font état d’un coût s’élevant à 460 millions d’euros en 2047, 700 millions en 2018 et 670 millions en 2019 (1).
 
-● Un autre suramortissement est prévu à l’article 39 decies A du CGI et porte sur les véhicules dont le poids total autorisé en charge (PTAC) est d’au moins 3,5 tonnes et qui utilisent certains types de carburants. Ce dispositif est prorogé et étendu par l’article 19 quater du présent projet de loi de finances.
+- Un autre suramortissement est prévu à l’article 39 decies A du CGI et porte sur les véhicules dont le poids total autorisé en charge (PTAC) est d’au moins 3,5 tonnes et qui utilisent certains types de carburants. Ce dispositif est prorogé et étendu par l’article 19 quater du présent projet de loi de finances.
 
 Enfin, l’article 18 quinquies du même projet de loi de finances introduit dans un nouvel article 39 decies C du CGI un suramortissement au bénéfice des investissements s’inscrivant dans la transition énergétique des navires.
 
@@ -6898,7 +6874,7 @@ En second lieu, à l’initiative de Mme Élisabeth Lamure (LR) et plusieurs de 
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● L’extension aux agroéquipements correspond à des amendements rejetés par l’Assemblée nationale lors de l’examen en première lecture de la seconde partie du présent projet de loi de finances.
+- L’extension aux agroéquipements correspond à des amendements rejetés par l’Assemblée nationale lors de l’examen en première lecture de la seconde partie du présent projet de loi de finances.
 
 Le renvoi à un décret de la définition des caractéristiques écologiques et techniques auxquelles doivent répondre les agroéquipements, sans indication supplémentaire sur la nature, même générale, de ces caractéristiques, pourrait être vu, en raison d’une trop grande imprécision de la loi, comme faisant courir un risque d’incompétence négative du législateur.
 
@@ -6906,9 +6882,9 @@ En outre, cette extension rompt la cohérence d’ensemble du suramortissement, 
 
 Enfin, les activités agricoles vont bénéficier de la nouvelle DEP introduite à l’article 18 du présent projet de loi de finances, qui offrira aux exploitants un outil de soutien efficace à tous les investissements nécessités par l’activité professionnelle. Le cumul de la DEP avec le suramortissement prévu au présent article risque au demeurant de conduire à des abus et d’encourager le surinvestissement.
 
-● S’agissant de la nouvelle déduction portant sur les frais de formation, il est rappelé que les dépenses engagées par l’entreprise au titre des formations réalisées par ses salariés dans son intérêt sont des charges déductibles du résultat fiscal. Ajouter une déduction supplémentaire de 40 % de ces frais n’apparaît pas nécessaire.
+- S’agissant de la nouvelle déduction portant sur les frais de formation, il est rappelé que les dépenses engagées par l’entreprise au titre des formations réalisées par ses salariés dans son intérêt sont des charges déductibles du résultat fiscal. Ajouter une déduction supplémentaire de 40 % de ces frais n’apparaît pas nécessaire.
 
-● En conséquence, le Rapporteur général propose d’adopter cet article dans sa rédaction issue de l’Assemblée nationale.
+- En conséquence, le Rapporteur général propose d’adopter cet article dans sa rédaction issue de l’Assemblée nationale.
 
 * *     *
 
@@ -6981,13 +6957,11 @@ Le suramortissement est réservé aux navires armés au commerce qui remplissent
 
 - avoir une présence minimale dans les eaux françaises :
 
-• les escales faites dans les ports français correspondent à plus de
+- les escales faites dans les ports français correspondent à plus de
 
 30 % du nombre d’escales ;
 
-• ou la durée de navigation dans la zone économique exclusive
-
-française correspond à plus de 30 % du temps de navigation.
+- ou la durée de navigation dans la zone économique exclusive française correspond à plus de 30 % du temps de navigation.
 
 \3.  Une mesure qui traduit les engagements du Gouvernement dans le cadre du Comité interministériel de la mer
 
@@ -7012,7 +6986,7 @@ Cette extension se justifie, selon le Sénat, par la nécessité de soutenir le 
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● Ainsi que le rapporteur général de la commission des finances du Sénat l’indiquait lors des débats, il y a une différence entre les navires et les bateaux, les premiers désignant les bâtiments naviguant sur les mers, les seconds ceux naviguant sur l’eau douce.
+- Ainsi que le rapporteur général de la commission des finances du Sénat l’indiquait lors des débats, il y a une différence entre les navires et les bateaux, les premiers désignant les bâtiments naviguant sur les mers, les seconds ceux naviguant sur l’eau douce.
 
 En effet, en application des dispositions combinées des articles L. 5000-1 et L. 5000-2 du code des transports, la dénomination de navire s’applique aux engins flottants construits et équipés pour la navigation maritime, entendue comme la navigation de surface ou sous-marine pratiquée en mer et dans les estuaires et cours d’eau en aval du premier obstacle à la navigation des navires.
 
@@ -7023,7 +6997,7 @@ Les bateaux, quant à eux, désignent les constructions flottantes destinées pr
 <!-- p. 258 -->
 <!-- entete-page: — 258 — -->
 
-● L’extension introduite au Sénat ne paraît pas illégitime :
+- L’extension introduite au Sénat ne paraît pas illégitime :
 
 - le transport fluvial est un enjeu économique et environnemental important, et le renouvellement des flottes vers une meilleure prise en compte de la transition énergétique doit bénéficier d’un soutien de la part des pouvoirs publics ;
 
@@ -7039,7 +7013,7 @@ Néanmoins, cette extension paraît, en l’état, excessive :
 
 En conséquence, tout en reconnaissant l’opportunité des modifications apportées au Sénat, le Rapporteur général propose de les encadrer, afin d’aligner strictement le régime applicable aux bateaux sur celui prévu pour les navires.
 
-● Le coût d’une telle extension maîtrisée devrait rester raisonnable, celui du dispositif initial s’élevant à 3 millions d’euros.
+- Le coût d’une telle extension maîtrisée devrait rester raisonnable, celui du dispositif initial s’élevant à 3 millions d’euros.
 
 * *     *
 
@@ -7064,13 +7038,9 @@ Ce suramortissement, qui permet de déduire du résultat une fraction du prix de
 
 - de nouveaux véhicules deviennent éligibles ou bénéficient d’un dispositif majoré :
 
-• le taux du suramortissement pour les véhicules dont le PTAC est d’au
+- le taux du suramortissement pour les véhicules dont le PTAC est d’au moins 16 tonnes passe de 40 % à 60 % ;
 
-moins 16 tonnes passe de 40 % à 60 % ;
-
-• un suramortissement de 20 % est introduit au bénéfice des véhicules
-
-dont le PTAC est égal ou supérieur à 2,6 tonnes et inférieur à 3,5 tonnes, catégorie visant les véhicules utilitaires légers ;
+- un suramortissement de 20 % est introduit au bénéfice des véhicules dont le PTAC est égal ou supérieur à 2,6 tonnes et inférieur à 3,5 tonnes, catégorie visant les véhicules utilitaires légers ;
 
 - de nouvelles énergies ouvrent droit au bénéfice du suramortissement : alors que le dispositif actuellement en vigueur ne vise que le gaz naturel et le biométhane carburant ainsi que le carburant ED 95 composé d’un minimum de 90,0 % d’alcool éthylique d’origine agricole, l’article 19 quater y ajoute l’énergie électrique et l’hydrogène.
 
@@ -7097,7 +7067,7 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 La finalité du dispositif introduit par le Sénat et l’ambition qu’il recèle, à savoir la réduction de la pollution atmosphérique résultant des activités aéroportuaires, est non seulement louable, mais aussi nécessaire et partagée par le Rapporteur général. Pour autant, le mécanisme de suramortissement prévu par ce nouvel article 18 sexies A n’apparaît pas constituer la meilleure solution, son champ semblant au demeurant au moins partiellement couvert par le mécanisme prévu à l’article 19 quater du présent projet de loi de finances.
 
-● En premier lieu, ainsi qu’il a été vu, les véhicules dont le PTAC est d’au moins 2,6 tonnes donneront aux entreprises qui les exploitent droit à un suramortissement de 20 %, porté à 40 % à partir de 3,5 tonnes, en application de l’article 19 quater, qui vise les mêmes énergies que celles mentionnées par le présent article.
+- En premier lieu, ainsi qu’il a été vu, les véhicules dont le PTAC est d’au moins 2,6 tonnes donneront aux entreprises qui les exploitent droit à un suramortissement de 20 %, porté à 40 % à partir de 3,5 tonnes, en application de l’article 19 quater, qui vise les mêmes énergies que celles mentionnées par le présent article.
 
 Tous les engins de piste immatriculés satisfaisant à la condition de PTAC visés par le présent article seront donc éligibles au mécanisme prévu à l’article 19 quater.
 
@@ -7106,17 +7076,17 @@ Il ne paraît en outre pas impossible de considérer que les véhicules non imma
 <!-- p. 261 -->
 <!-- entete-page: — 261 — -->
 
-● En deuxième lieu, le suramortissement proposé par le présent article concerne les acquisitions réalisées entre le 1er janvier 2019 et 31 décembre 2023. Cette durée quinquennale pose deux difficultés :
+- En deuxième lieu, le suramortissement proposé par le présent article concerne les acquisitions réalisées entre le 1er janvier 2019 et 31 décembre 2023. Cette durée quinquennale pose deux difficultés :
 
 - d’une part, les dispositifs de suramortissement ne fonctionnent réellement que s’ils sont ponctuels, afin de revêtir le plus possible un caractère incitatif : une durée trop longue réduirait la portée de l’outil tout en favorisant des effets d’aubaine ;
 
 - d’autre part, aux termes du II de l’article 20 de la loi de programmation des finances publiques 2018-2022 (1), toute création ou extension d’une dépense fiscale ne peut porter sur une durée supérieure à quatre ans.
 
-● Enfin, comme le relevait le rapporteur général de la commission des finances du Sénat en séance publique, le sujet de la pollution aéroportuaire est inclus dans le champ des Assises nationales du transport aérien, qui se sont tenues de mars à septembre 2018 et devraient déboucher sur des pistes et propositions opérationnelles.
+- Enfin, comme le relevait le rapporteur général de la commission des finances du Sénat en séance publique, le sujet de la pollution aéroportuaire est inclus dans le champ des Assises nationales du transport aérien, qui se sont tenues de mars à septembre 2018 et devraient déboucher sur des pistes et propositions opérationnelles.
 
 L’un des cinq thèmes de ces Assises était en effet la performance environnementale, dont l’un des enjeux portait sur « les mesures permettant de limiter l’impact de l’aviation civile sur le changement climatique, la question du bruit mais aussi de la qualité de l’air et de la performance environnementale des aéroports » (2).
 
-● Pour l’ensemble de ces raisons, et tout en restant attentif au respect de l’engagement du Gouvernement sur le dispositif annoncé, le Rapporteur général propose de supprimer cet article.
+- Pour l’ensemble de ces raisons, et tout en restant attentif au respect de l’engagement du Gouvernement sur le dispositif annoncé, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -7170,9 +7140,9 @@ Le Sénat a souligné la pertinence du rétablissement du système de blocage de
 
 .
 
-● Il a complété le dispositif introduit à l’Assemblée en adoptant un amendement de sa commission des finances contre l’avis défavorable du Gouvernement (3), qui permet la poursuite du dispositif de blocage de la valeur des stocks en cas d’apport ou de transmission à titre gratuit d’une exploitation, si le bénéficiaire de l’apport ou de la transmission en décide ainsi.
+- Il a complété le dispositif introduit à l’Assemblée en adoptant un amendement de sa commission des finances contre l’avis défavorable du Gouvernement (3), qui permet la poursuite du dispositif de blocage de la valeur des stocks en cas d’apport ou de transmission à titre gratuit d’une exploitation, si le bénéficiaire de l’apport ou de la transmission en décide ainsi.
 
-● Par ailleurs, en adoptant un amendement de M. Vincent Delahaye (UC) qui a fait l’objet d’un avis favorable de la commission mais d’un avis défavorable du Gouvernement (4), le Sénat a étendu le bénéfice du nouveau dispositif de blocage à l’ensemble des exploitants soumis à un régime réel d’imposition, sans le cantonner aux seuls exploitants relevant du régime réel normal.
+- Par ailleurs, en adoptant un amendement de M. Vincent Delahaye (UC) qui a fait l’objet d’un avis favorable de la commission mais d’un avis défavorable du Gouvernement (4), le Sénat a étendu le bénéfice du nouveau dispositif de blocage à l’ensemble des exploitants soumis à un régime réel d’imposition, sans le cantonner aux seuls exploitants relevant du régime réel normal.
 
 (1) Règlement (UE) n° 1408/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis dans le secteur de l’agriculture. (2) M. Albéric de Montgolfier, Rapport sur le projet de loi de finances, adopté par l’Assemblée nationale, pour
 
@@ -7185,15 +7155,15 @@ III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Malgré les avis défavorables donnés par le Gouvernement en séance – dont la motivation ne transparaît pas des débats –, les deux modifications apportées par le Sénat ne semblent pas illégitimes.
 
-● L’aménagement concernant les apports et transmissions paraît opportun : il aligne le nouvel outil de blocage sur les autres mécanismes optionnels dans le domaine de la fiscalité agricole s’agissant des apports ou des transmissions à titre gratuit d’exploitation.
+- L’aménagement concernant les apports et transmissions paraît opportun : il aligne le nouvel outil de blocage sur les autres mécanismes optionnels dans le domaine de la fiscalité agricole s’agissant des apports ou des transmissions à titre gratuit d’exploitation.
 
 Rappelons, en effet, que, dans le cadre des déductions pour aléas et pour investissement, ces opérations ne sont pas assimilées à une cessation d’activité, évitant toute imposition immédiate des sommes déduites et permettant au bénéficiaire de l’apport ou de la transmission de reprendre l’option en cours. Il en va de même s’agissant de la nouvelle DEP, qui remplacera ces déductions à partir des exercices clos à compter du 31 décembre 2019. Un mécanisme similaire est prévu pour la moyenne triennale.
 
-● L’extension aux exploitants relevant du régime réel simplifié semble elle aussi bienvenue.
+- L’extension aux exploitants relevant du régime réel simplifié semble elle aussi bienvenue.
 
 Ce régime, en vertu du II de l’article 69 du CGI, s’applique aux exploitants dont la moyenne des recettes sur trois années consécutives n’excède pas 352 000 euros et à ceux qui, tout en étant éligibles au régime micro-fiscal agricole, ont opté pour l’assujettissement au réel : il concerne donc les exploitants dont les recettes sont plus faibles.
 
-● En conséquence, le Rapporteur général propose d’adopter cet article sans modification, sous réserve que les ajouts faits au Sénat ne soient pas susceptibles d’être neutralisés par d’autres dispositifs ou de concurrencer indument ces derniers.
+- En conséquence, le Rapporteur général propose d’adopter cet article sans modification, sous réserve que les ajouts faits au Sénat ne soient pas susceptibles d’être neutralisés par d’autres dispositifs ou de concurrencer indument ces derniers.
 
 * *     *
 
@@ -7210,7 +7180,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● L’article 209 du CGI prévoit, aux deux derniers alinéas de son I, la possibilité pour les entreprises assujetties à l’IS de reporter sur les résultats d’exercices futurs les déficits subis au titre d’exercices antérieurs.
+- L’article 209 du CGI prévoit, aux deux derniers alinéas de son I, la possibilité pour les entreprises assujetties à l’IS de reporter sur les résultats d’exercices futurs les déficits subis au titre d’exercices antérieurs.
 
 Ce report en avant, ou « carry forward », est illimité dans le temps mais fait l’objet d’un plafonnement en valeur : le déficit antérieur imputable sur un exercice bénéficiaire est limité à une somme d’un million d’euros, majorée de 50 % de la fraction du bénéfice d’imputation excédant cette somme. Le dernier alinéa du I de l’article 209 prévoit un assouplissement au profit des entreprises en difficulté à qui des abandons de créance ont été consentis : dans une telle hypothèse, la somme d’un million d’euros est majorée du montant des abandons consentis.
 
@@ -7218,7 +7188,7 @@ Est également possible un report en arrière du déficit, ou « carry back », 
 
 Enfin, en application du II de l’article 212 du CGI, qui encadre la déductibilité des intérêts d’emprunts servis à des entreprises liées en cas de sous-capitalisation, la fraction des intérêts non admise en déduction peut être reportée en avant, sous certaines conditions.
 
-● Des règles particulières sont par ailleurs prévues au II de l’article 209 en cas de fusions ou opérations assimilées placées sous le régime spécial des fusions consacré à l’article 210 A du CGI (1).
+- Des règles particulières sont par ailleurs prévues au II de l’article 209 en cas de fusions ou opérations assimilées placées sous le régime spécial des fusions consacré à l’article 210 A du CGI (1).
 
 En vertu de ces dispositions, les déficits et les intérêts d’emprunt dus à des entreprises liées et qui sont en report, c’est-à-dire nés d’exercices antérieurs et non encore déduits par la société absorbée ou apporteuse, peuvent être transférés à la société absorbante ou bénéficiaire de l’apport, sous réserve que ce transfert fasse l’objet d’un agrément délivré par le ministre chargé du budget dans les conditions prévues à l’article 1649 nonies du CGI. Cet agrément est délivré si l’opération est justifiée économiquement et ne repose pas sur des considérations principalement fiscales, si l’activité à l’origine des déficits ou des intérêts en report n’a pas significativement changé et a été poursuivie par l’entreprise absorbante ou bénéficiaire de l’apport.
 
@@ -7227,17 +7197,17 @@ En vertu de ces dispositions, les déficits et les intérêts d’emprunt dus à
 <!-- p. 266 -->
 <!-- entete-page: — 266 — -->
 
-● Le d du II de l’article 209 exclut cependant de ce dispositif les déficits et intérêts en report qui proviennent de la gestion d’un patrimoine immobilier.
+- Le d du II de l’article 209 exclut cependant de ce dispositif les déficits et intérêts en report qui proviennent de la gestion d’un patrimoine immobilier.
 
 Cette exclusion, introduite par l’article 15 de la deuxième loi de finances rectificative pour 2012 (1), visait à tenir en échec les montages fiscaux abusifs reposant sur l’acquisition de sociétés déficitaires afin de diminuer l’assiette imposable à travers l’imputation des déficits transférés.
 
 Ce dispositif anti-abus est applicable aussi bien aux sociétés gérant des patrimoines immobiliers et dont l’actif est essentiellement constitué de participations dans d’autres sociétés, c’est-à-dire les holdings immobilières, qu’aux OHLM.
 
-● Pour mémoire, certains OHLM sont exonérés d’IS en application du 4° du 1 de l’article 207 du CGI pour les opérations réalisées au titre du service d’intérêt général qu’ils assurent, pour les produits tirés de la cession de certificats d’économie d’énergie et ceux engendrés par les locaux annexes et accessoires des HLM, et enfin pour les produits résultant du placement de leur trésorerie.
+- Pour mémoire, certains OHLM sont exonérés d’IS en application du 4° du 1 de l’article 207 du CGI pour les opérations réalisées au titre du service d’intérêt général qu’ils assurent, pour les produits tirés de la cession de certificats d’économie d’énergie et ceux engendrés par les locaux annexes et accessoires des HLM, et enfin pour les produits résultant du placement de leur trésorerie.
 
 Les OHLM concernés par cette exonération sont les offices publics de l’habitat, les sociétés anonymes d’HLM, les sociétés anonymes coopératives de production et les sociétés anonymes coopératives d’intérêt collectif d’HLM ainsi que les fondations d’HLM, ces organismes étant mentionnés à l’article L. 411-2 du code de la construction et de l’habitation (CCH). Sont également éligibles à l’exonération les sociétés d’économie mixte de construction et de gestion de logements sociaux mentionnées à l’article L. 481-1 du CCH et les sociétés anonymes de coordination entre les OHLM mentionnées à l’article L. 423-1-1 du même code.
 
-● Enfin, la loi du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique (ELAN) (2) prévoit l’incitation aux regroupements d’OHLM, voire leur fusion obligatoire lorsqu’ils gèrent chacun moins de 12 000 logements sociaux (3).
+- Enfin, la loi du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique (ELAN) (2) prévoit l’incitation aux regroupements d’OHLM, voire leur fusion obligatoire lorsqu’ils gèrent chacun moins de 12 000 logements sociaux (3).
 
 B.  DISPOSITIF PROPOSÉ : L’OUVERTURE AUX BAILLEURS SOCIAUX DU
 
@@ -8617,9 +8587,7 @@ Le I de cet article institue un PSR au profit des collectivités territoriales, 
 
 Le présent article concerne, d’une part, des exonérations de taxe foncière sur les propriétés bâties (TFPB) en faveur du logement social et, d’autre part, des exonérations de TFPB et de TH pour certaines personnes à revenus modestes. Sont visés :
 
-- les allongements de quinze à vingt-cinq ans des exonérations de TFPB pour les constructions neuves ou les acquisitions de logements sociaux prévus par les articles 1384 A, 1384 C et 1384 D du CGI (alinéas 4 à 8) : constructions neuves affectées à l’habitation principale et financées à concurrence de plus de 50 % au moyen des prêts aidés par l’État ; logements acquis en vue de leur location, avec le concours financier de l’État ou avec une subvention de l’Agence nationale pour la rénovation urbaine (ANRU), locaux acquis, aménagés ou
-
-(1) Amendement I-567 du M. Dallier.
+- les allongements de quinze à vingt-cinq ans des exonérations de TFPB pour les constructions neuves ou les acquisitions de logements sociaux prévus par les articles 1384 A, 1384 C et 1384 D du CGI (alinéas 4 à 8) : constructions neuves affectées à l’habitation principale et financées à concurrence de plus de 50 % au moyen des prêts aidés par l’État ; logements acquis en vue de leur location, avec le concours financier de l’État ou avec une subvention de l’Agence nationale pour la rénovation urbaine (ANRU), locaux acquis, aménagés ou (1) Amendement I-567 du M. Dallier.
 
 <!-- p. 313 -->
 <!-- entete-page: — 313 — -->
@@ -8720,9 +8688,7 @@ II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
 Le Sénat a adopté un amendement du Gouvernement (3), avec un avis favorable de la commission des finances, ayant pour objet d’actualiser au titre de 2019 les montants de compensations versées sous forme de fractions du produit de TICPE aux régions au titre :
 
-- du transfert de la gestion des centres de ressources, de performances et d’expertises sportives (CREPS) par la loi portant nouvelle organisation territoriale de la République (NOTRe) (4). L’article 133 de la loi NOTRe prévoit, en effet, que « les transferts de compétences à titre définitif inscrits dans la présente loi et
-
-(1) Arrêté du 2 septembre 2015 relatif au diplôme d’État de masseur-kinésithérapeute (lien). (2) Loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. (3) Amendement I-842 du Gouvernement. (4) Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République, article 28.
+- du transfert de la gestion des centres de ressources, de performances et d’expertises sportives (CREPS) par la loi portant nouvelle organisation territoriale de la République (NOTRe) (4). L’article 133 de la loi NOTRe prévoit, en effet, que « les transferts de compétences à titre définitif inscrits dans la présente loi et (1) Arrêté du 2 septembre 2015 relatif au diplôme d’État de masseur-kinésithérapeute (lien). (2) Loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. (3) Amendement I-842 du Gouvernement. (4) Loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République, article 28.
 
 <!-- p. 317 -->
 <!-- entete-page: — 317 — -->
@@ -9077,9 +9043,7 @@ Pour 2019, les PSR sont évalués à 40,47 milliards d’euros, soit une légèr
 
 - une stabilité de la DGF des départements et du bloc communal, hors des effets de périmètre ;
 
-- une augmentation de 121 millions d’euros des compensations d’exonération de fiscalité locale. Cette augmentation résulte pour 100 millions d’euros de la compensation des pertes de recettes liées à l’exonération de CFE, adoptée en loi de finances pour 2018, pour les entreprises réalisant un chiffre d’affaires inférieur à 5 000 euros, et pour 17 millions d’euros de l’abattement
-
-(1) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). (2) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, article 6.
+- une augmentation de 121 millions d’euros des compensations d’exonération de fiscalité locale. Cette augmentation résulte pour 100 millions d’euros de la compensation des pertes de recettes liées à l’exonération de CFE, adoptée en loi de finances pour 2018, pour les entreprises réalisant un chiffre d’affaires inférieur à 5 000 euros, et pour 17 millions d’euros de l’abattement (1) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF). (2) Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, article 6.
 
 <!-- p. 332 -->
 <!-- entete-page: — 332 — -->
@@ -11096,7 +11060,7 @@ III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Si le Rapporteur général se réjouit du soutien apporté par le Sénat au principe de l’assouplissement du crédit d’impôt, les modifications apportées par l’autre assemblée paraissent aller trop loin.
 
-● La réduction de dix-huit à douze mois de l’ancienneté minimale semble excessive. Des amendements identiques avaient d’ailleurs été rejetés en première lecture à l’Assemblée nationale pour ce motif, une durée d’un an pouvant se révéler insuffisante, non seulement pour lutter contre les contrats de complaisance, mais aussi pour garantir au salarié concerné une bonne connaissance de l’entreprise qu’il entend racheter.
+- La réduction de dix-huit à douze mois de l’ancienneté minimale semble excessive. Des amendements identiques avaient d’ailleurs été rejetés en première lecture à l’Assemblée nationale pour ce motif, une durée d’un an pouvant se révéler insuffisante, non seulement pour lutter contre les contrats de complaisance, mais aussi pour garantir au salarié concerné une bonne connaissance de l’entreprise qu’il entend racheter.
 
 Par ailleurs, cette durée de douze mois pourrait exposer le dispositif à un risque européen.
 
@@ -11107,13 +11071,13 @@ Par ailleurs, cette durée de douze mois pourrait exposer le dispositif à un ri
 
 Une durée de dix-huit mois constitue un compromis équilibré entre la durée initialement proposée par le Gouvernement et celle adoptée par le Sénat.
 
-● La suppression de la condition relative à l’accord d’entreprise, elle non plus, ne semble pas opportune.
+- La suppression de la condition relative à l’accord d’entreprise, elle non plus, ne semble pas opportune.
 
 D’une part, les éléments figurant dans l’accord d’entreprise sont utiles : identité des salariés impliqués dans le rachat, terme de ce dernier, précisions sur les modalités de contrôle final de l’entreprise.
 
 D’autre part, il apparaît préférable, avant d’introduire de nouveaux éléments de souplesse dans un dispositif déjà substantiellement élargi, de l’évaluer pour, le cas échéant, en tirer ultérieurement toutes les conséquences.
 
-● Dans ces conditions, le Rapporteur général propose d’adopter cet article dans sa rédaction adoptée par l’Assemblée nationale en première lecture.
+- Dans ces conditions, le Rapporteur général propose d’adopter cet article dans sa rédaction adoptée par l’Assemblée nationale en première lecture.
 
 * *     *
 
@@ -11380,7 +11344,7 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Si la définition de l’établissement stable dans les conventions fiscales est un sujet essentiel, la proposition du Sénat ne paraît pas constituer une réponse opportune, indépendamment du fait – pour le moins surprenant – que le rapport demandé ne soit destiné qu’au Sénat et non à chacune des deux assemblées composant le Parlement de la République.
 
-● En premier lieu, et comme le Gouvernement a eu l’occasion de le rappeler en séance au Sénat, introduire dans la loi de finances une demande de rapport à la Cour des comptes ne semble pas utile. En effet, l’article 58 de la LOLF (2) prévoit déjà que, dans le cadre de sa mission d’assistance du Parlement, la Cour est tenue :
+- En premier lieu, et comme le Gouvernement a eu l’occasion de le rappeler en séance au Sénat, introduire dans la loi de finances une demande de rapport à la Cour des comptes ne semble pas utile. En effet, l’article 58 de la LOLF (2) prévoit déjà que, dans le cadre de sa mission d’assistance du Parlement, la Cour est tenue :
 
 - de répondre aux demandes d’assistance formulées par le président et le rapporteur général des commissions des finances sur des sujets de contrôle et d’évaluation portant notamment sur toute question relative aux finances publiques ;
 
@@ -11391,7 +11355,7 @@ Si la définition de l’établissement stable dans les conventions fiscales est
 
 - de réaliser toute enquête demandée par les commissions des finances.
 
-● En deuxième lieu, au-delà de la satisfaction par l’article 58 de la LOLF du présent article, ce dernier paraît présenter une importante difficulté juridique.
+- En deuxième lieu, au-delà de la satisfaction par l’article 58 de la LOLF du présent article, ce dernier paraît présenter une importante difficulté juridique.
 
 Les relations entre la Cour et le Parlement, et les travaux que la première peut faire pour le second, relèvent du niveau organique, comme en témoigne le fait que les réponses de la Cour aux demandes des assemblées figurent dans la LOLF.
 
@@ -11399,11 +11363,11 @@ Ce point a d’ailleurs déjà été rappelé par le Gouvernement lors de préc�
 
 Dès lors, inscrire dans une loi ordinaire, même de finances, une telle disposition relevant du champ des lois organiques expose l’article à une censure de la part du Conseil constitutionnel.
 
-● En troisième lieu, et sur le fond, l’objet de l’analyse que devrait réaliser la Cour des comptes paraît lacunaire et susceptible de conduire à des résultats faussés. En effet, une convention bilatérale étant, par nature, réciproque, la définition de l’établissement stable qu’elle contient s’applique aux deux parties.
+- En troisième lieu, et sur le fond, l’objet de l’analyse que devrait réaliser la Cour des comptes paraît lacunaire et susceptible de conduire à des résultats faussés. En effet, une convention bilatérale étant, par nature, réciproque, la définition de l’établissement stable qu’elle contient s’applique aux deux parties.
 
 Dès lors, si cette définition peut conduire à priver la France du droit d’imposer certains bénéfices, faute de la reconnaissance dans notre pays d’un établissement stable d’une société établie dans l’autre État partie, l’inverse est également vrai pour ce dernier : cette même définition peut avoir pour conséquence l’imposition en France de bénéfices qui, avec une définition différente, auraient été imposés à l’étranger.
 
-● Enfin, et comme cela a été rappelé dans le cadre du commentaire de l’article 18 bis D du présent texte, les initiatives internationales pour renforcer la justice fiscale, singulièrement s’agissant d’une modernisation de la définition de l’établissement stables, sont nombreuses.
+- Enfin, et comme cela a été rappelé dans le cadre du commentaire de l’article 18 bis D du présent texte, les initiatives internationales pour renforcer la justice fiscale, singulièrement s’agissant d’une modernisation de la définition de l’établissement stables, sont nombreuses.
 
 Parmi celles-ci, peut être mentionnée la Convention multilatérale pour la mise en œuvre des mesures relatives aux conventions fiscales pour prévenir l’érosion de la base d’imposition et le transfert de bénéfices, conclue sous l’égide de l’OCDE et qui va permettre d’actualiser cette définition dans de nombreuses conventions.
 
@@ -11416,11 +11380,11 @@ La France, pour celles des conventions qui ne seraient pas couvertes par cet ins
 
 Parlement, est à cet égard éloquent dans la mesure où, alors que le Luxembourg n’a pas souhaité retenir la nouvelle définition dans le cadre de la Convention multilatérale, il a accepté que la convention le liant à la France intègre cette définition.
 
-● Pour le reste, le Rapporteur général s’associe à la philosophie générale du présent article en tant qu’il vise à renforcer l’implication du Parlement dans la diplomatie fiscale.
+- Pour le reste, le Rapporteur général s’associe à la philosophie générale du présent article en tant qu’il vise à renforcer l’implication du Parlement dans la diplomatie fiscale.
 
 Un tel renforcement était d’ailleurs appelé de ses vœux par la récente mission d’information de la commission des finances de l’Assemblée sur l’évasion fiscale internationale des entreprises, qui préconisait notamment une amélioration de l’information des deux assemblées tout au long des négociations des conventions, et non seulement lors du dépôt des projets de loi autorisant leur ratification (1).
 
-● Compte tenu de l’ensemble des éléments précédemment exposés, le Rapporteur général propose de supprimer cet article.
+- Compte tenu de l’ensemble des éléments précédemment exposés, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -11992,9 +11956,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Les exploitants agricoles dont 40 % des recettes sont issues d’activités agricoles relevant du mode de production biologique peuvent, en application de
-
-(1) Amendements II-958 du Gouvernement et II-746 rect. ter de M. Dubois.
+- Les exploitants agricoles dont 40 % des recettes sont issues d’activités agricoles relevant du mode de production biologique peuvent, en application de (1) Amendements II-958 du Gouvernement et II-746 rect. ter de M. Dubois.
 
 <!-- p. 429 -->
 <!-- entete-page: — 429 — -->
@@ -12005,7 +11967,7 @@ Ce crédit d’impôt en faveur de l’agriculture biologique a été prorogé j
 
 Le bénéfice du crédit d’impôt est subordonné au respect de deux règlements européens relatifs aux aides de minimis dans le secteur de l’agriculture et dans ceux de la pêche et de l’aquaculture (2).
 
-● Le CRPM prévoit, à son article L. 611-6, la possibilité pour les exploitations agricoles qui utilisent des modes de production particulièrement respectueux de l’environnement d’obtenir une certification environnementale. Il existe trois niveaux de certification :
+- Le CRPM prévoit, à son article L. 611-6, la possibilité pour les exploitations agricoles qui utilisent des modes de production particulièrement respectueux de l’environnement d’obtenir une certification environnementale. Il existe trois niveaux de certification :
 
 - le niveau 1, conditionné au respect par l’exploitant de certaines exigences environnementales et à la réalisation d’une évaluation de l’exploitation ;
 
@@ -12036,11 +11998,11 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Si le soutien aux exploitations et l’incitation à obtenir une certification environnementale sont des préoccupations partagées, le présent article n’apparaît pas pour autant opportun.
 
-● En premier lieu, la certification environnementale des exploitations a pour objectif de valoriser leurs produits et de faire connaître l’engagement par les exploitants de démarches respectueuses de l’environnement. Le crédit d’impôt en faveur de l’agriculture biologique, quant à lui, vise à soutenir financièrement le mode de production biologique.
+- En premier lieu, la certification environnementale des exploitations a pour objectif de valoriser leurs produits et de faire connaître l’engagement par les exploitants de démarches respectueuses de l’environnement. Le crédit d’impôt en faveur de l’agriculture biologique, quant à lui, vise à soutenir financièrement le mode de production biologique.
 
 Il s’agit donc de deux dispositifs aux finalités bien distinctes, que le nouveau crédit d’impôt mêle au risque de créer une certaine confusion.
 
-● En deuxième lieu, des amendements similaires, souvent beaucoup plus ciblés que cet article, ont été rejetés par l’Assemblée nationale lors de l’examen en première lecture de chacune des deux parties du présent projet de loi. Par cohérence, le même sort devrait attendre cet article, au champ d’application très large.
+- En deuxième lieu, des amendements similaires, souvent beaucoup plus ciblés que cet article, ont été rejetés par l’Assemblée nationale lors de l’examen en première lecture de chacune des deux parties du présent projet de loi. Par cohérence, le même sort devrait attendre cet article, au champ d’application très large.
 
 D’une part, il cible l’ensemble des certifications environnementales – bien que ne mentionnant par la suite que celles de niveau 2 et 3, ce qui peut traduire soit l’intention d’exclure la certification de niveau 1, soit une contrariété interne au dispositif.
 
@@ -12055,11 +12017,11 @@ D’autre part, le crédit d’impôt est, s’agissant de la certification HVE,
 
 Enfin, le dispositif n’est pas chiffré mais, eu égard à son large champ d’application, il pourrait représenter un coût relativement conséquent.
 
-● En troisième et dernier lieu, le dispositif ne précise pas quelles seraient les modalités d’imputation du nouveau crédit d’impôt, faute de modifier en conséquence les articles 199 ter K et 220 M du CGI.
+- En troisième et dernier lieu, le dispositif ne précise pas quelles seraient les modalités d’imputation du nouveau crédit d’impôt, faute de modifier en conséquence les articles 199 ter K et 220 M du CGI.
 
 Ces articles ne mentionnent en effet que « le crédit d’impôt défini à l’article 244 quater L », alors que ce dernier, du fait de sa nouvelle rédaction résultant du présent article, en contient désormais deux distincts.
 
-● Pour l’ensemble de ces raisons, le Rapporteur général propose de supprimer cet article.
+- Pour l’ensemble de ces raisons, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -12119,13 +12081,13 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Visant à assurer la prise en compte de la composition du foyer fiscal dans le calcul de l’impôt dû et à apprécier de façon équitable ses capacités contributives, le quotient familial est déterminé en prenant en compte des éléments relatifs à la situation de famille du contribuable et le nombre des personnes à sa charge, conformément à l’article 194 du CGI.
+- Visant à assurer la prise en compte de la composition du foyer fiscal dans le calcul de l’impôt dû et à apprécier de façon équitable ses capacités contributives, le quotient familial est déterminé en prenant en compte des éléments relatifs à la situation de famille du contribuable et le nombre des personnes à sa charge, conformément à l’article 194 du CGI.
 
 Par dérogation à ces principes, la prise en compte de certaines situations, énoncées de manière limitative dans la loi, ouvre droit à des avantages fiscaux similaires. Une majoration du nombre de parts de quotient familial est ainsi octroyée, sous conditions, au titre du statut d’ancien combattant, dans les conditions précisées au f du 1 de l’article 195 du CGI.
 
 Les personnes âgées de soixante-quatorze ans et titulaires de la carte du combattant ou d’une pension servie en vertu des dispositions du code des pensions militaires d’invalidité et des victimes de guerre et leurs veuves, dès lors qu’elles sont âgées de plus de soixante-quatorze ans bénéficient ainsi d’une demi-part supplémentaire de quotient familial.
 
-● L’âge ouvrant droit à la demi-part supplémentaire a été diminué d’une année dans la loi de finances pour 2016 (1), passant de soixante-quinze à soixante-quatorze ans. Cette modification du dispositif, introduite par voie d’amendement, n’a fait l’objet d’aucun chiffrage, les débats parlementaires n’évoquant, sans certitude, que des estimations de l’ordre « d’une dizaine de millions d’euros ».
+- L’âge ouvrant droit à la demi-part supplémentaire a été diminué d’une année dans la loi de finances pour 2016 (1), passant de soixante-quinze à soixante-quatorze ans. Cette modification du dispositif, introduite par voie d’amendement, n’a fait l’objet d’aucun chiffrage, les débats parlementaires n’évoquant, sans certitude, que des estimations de l’ordre « d’une dizaine de millions d’euros ».
 
 L’évolution de la dépense fiscale est dynamique, notamment en raison d’un nombre de bénéficiaires croissant. Pour mémoire, on comptait, en 2014, 742 000 bénéficiaires, 908 000 en 2016 et 911 400 en 2017, pour un coût de 530 millions d’euros en 2017.
 
@@ -12136,9 +12098,9 @@ L’évolution de la dépense fiscale est dynamique, notamment en raison d’un 
 
 B.  DISPOSITIF PROPOSÉ
 
-● À l’initiative de Mme Corinne Féret (SR) et de plusieurs de ses collègues, de Mme Cécile Cukierman (CRCE) et de plusieurs de ses collègues ainsi que de M. Joël Guerriau (Les Indépendants – République et territoires) et de plusieurs de ses collègues, le Sénat a adopté, avec un avis défavorable de la commission des finances comme du Gouvernement, trois amendements identiques portant l’âge conditionnant le bénéfice de la demi-part dite « ancien combattant » de soixante-quatorze à soixante-dix ans.
+- À l’initiative de Mme Corinne Féret (SR) et de plusieurs de ses collègues, de Mme Cécile Cukierman (CRCE) et de plusieurs de ses collègues ainsi que de M. Joël Guerriau (Les Indépendants – République et territoires) et de plusieurs de ses collègues, le Sénat a adopté, avec un avis défavorable de la commission des finances comme du Gouvernement, trois amendements identiques portant l’âge conditionnant le bénéfice de la demi-part dite « ancien combattant » de soixante-quatorze à soixante-dix ans.
 
-● Aucun élément de nature à préciser l’impact budgétaire d’une telle modification n’a été avancé par les auteurs des amendements. Le rapporteur général de la commission des finances du Sénat a souligné que celui-ci était d’autant plus important que le champ des amendements était large et allait sans doute « au-delà des intentions des auteurs » (1).
+- Aucun élément de nature à préciser l’impact budgétaire d’une telle modification n’a été avancé par les auteurs des amendements. Le rapporteur général de la commission des finances du Sénat a souligné que celui-ci était d’autant plus important que le champ des amendements était large et allait sans doute « au-delà des intentions des auteurs » (1).
 
 Présenté comme une mesure en faveur des veuves des anciens combattants, l’abaissement de l’âge ouvrant droit à la demi-part fiscale supplémentaire bénéficiera également à l’ensemble des titulaires de la carte du combattant ou d’une pension militaire.
 
@@ -12241,7 +12203,7 @@ A.  ÉTAT DU DROIT : PLUSIEURS DISPOSITIFS FISCAUX DE SOUTIEN À
 
 L’INVESTISSEMENT PRODUCTIF POUR FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE DES OUTRE-MER
 
-● Référence pour la défiscalisation en faveur des investissements outre-mer, la réduction d’IR régie par l’article 199 undecies B du CGI et son dispositif « miroir » pour les sociétés soumises à l’IS, codifié à l’article 217 undecies du CGI, coexistent, depuis 2014 (1), avec un crédit d’impôt en faveur des investissements productifs neufs réalisés dans les départements d’outre-mer (article 244 quater W du CGI).
+- Référence pour la défiscalisation en faveur des investissements outre-mer, la réduction d’IR régie par l’article 199 undecies B du CGI et son dispositif « miroir » pour les sociétés soumises à l’IS, codifié à l’article 217 undecies du CGI, coexistent, depuis 2014 (1), avec un crédit d’impôt en faveur des investissements productifs neufs réalisés dans les départements d’outre-mer (article 244 quater W du CGI).
 
 Ces trois dispositifs, dont l’historique, le fonctionnement et le coût ont notamment été rappelés dans le rapport sur le présent projet de loi de finances
 
@@ -12256,26 +12218,26 @@ Les mécanismes de soutien à l’investissement outre-mer, dits « de défiscal
 
 En accompagnant plus de 4 milliards d’euros d’investissement entre 2011 et 2014, ils ont permis de renforcer le développement économique et social des territoires ultra-marins (5).
 
-● Non pérennes, ces dispositifs fiscaux ont vocation à s’éteindre le 31 décembre 2020 pour les investissements réalisés en Guadeloupe, Guyane, à la Martinique, à Mayotte et à La Réunion (ci-après désignés, par commodité, par l’expression « départements et régions d’outre-mer » – DROM) et le 31 décembre 2025 pour les investissements réalisés à Saint-Martin, Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, Polynésie française, à Saint-Barthélemy et dans les îles Wallis et Futuna (ci-après désignés, par commodité, par l’expression « collectivités d’outre-mer » – COM).
+- Non pérennes, ces dispositifs fiscaux ont vocation à s’éteindre le 31 décembre 2020 pour les investissements réalisés en Guadeloupe, Guyane, à la Martinique, à Mayotte et à La Réunion (ci-après désignés, par commodité, par l’expression « départements et régions d’outre-mer » – DROM) et le 31 décembre 2025 pour les investissements réalisés à Saint-Martin, Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, Polynésie française, à Saint-Barthélemy et dans les îles Wallis et Futuna (ci-après désignés, par commodité, par l’expression « collectivités d’outre-mer » – COM).
 
 B.  DISPOSITIF PROPOSÉ
 
 Le présent article procède à plusieurs aménagements, d’inégale portée, qui s’analysent comme un recentrage des dispositifs d’aide fiscale à l’investissement sur les territoires ultra-marins et les besoins des exploitants locaux.
 
-● En premier lieu, le présent article proroge, conformément aux conclusions du Livre bleu des outre-mer (6), l’ensemble des dispositifs en faveur de l’investissement outre-mer (7) jusqu’au 31 décembre 2025. Il supprime également les dispositions introduites par la loi de finances pour 2016 (8), qui conditionnent l’extinction des dispositifs de défiscalisation à la mise en place de mécanismes pérennes de préfinancement des investissements et donnent, in fine, à ces dispositifs transitoires un caractère pérenne. (1) Joël Giraud, Rapport sur le projet de loi de finances pour 2019, tome III, Assemblée nationale,
+- En premier lieu, le présent article proroge, conformément aux conclusions du Livre bleu des outre-mer (6), l’ensemble des dispositifs en faveur de l’investissement outre-mer (7) jusqu’au 31 décembre 2025. Il supprime également les dispositions introduites par la loi de finances pour 2016 (8), qui conditionnent l’extinction des dispositifs de défiscalisation à la mise en place de mécanismes pérennes de préfinancement des investissements et donnent, in fine, à ces dispositifs transitoires un caractère pérenne. (1) Joël Giraud, Rapport sur le projet de loi de finances pour 2019, tome III, Assemblée nationale,
 
 XVe législature, n° 1302, 11 octobre 2018. (2) Terminologie figurant dans les Évaluations des voies et moyens. (3) Loi n° 2003-660 du 21 juillet 2003 de programme pour l’outre-mer, exposé des motifs. (4) Évaluations préalables annexées au présent projet de loi de finances, page 368. (5) Évaluations préalables annexées au présent projet de loi de finances, page 369. (6) Livre bleu des outre-mer publié en juin 2018. (7) Dispositifs des articles 199 undecies B, 217 undecies et 244 quater W du CGI. (8) Loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016, article 110.
 
 <!-- p. 439 -->
 <!-- entete-page: — 439 — -->
 
-● En deuxième lieu, le présent article renforce les obligations relatives à l’exploitation minimale des investissements, dont la méconnaissance peut entraîner la reprise de l’avantage fiscal. L’obligation d’exploitation minimale des investissements consistant « en la construction, la rénovation ou la réhabilitation d’hôtels, de résidences de tourisme ou de villages de vacances » est ainsi portée de cinq à quinze ans, quel que soit le dispositif fiscal utilisé.
+- En deuxième lieu, le présent article renforce les obligations relatives à l’exploitation minimale des investissements, dont la méconnaissance peut entraîner la reprise de l’avantage fiscal. L’obligation d’exploitation minimale des investissements consistant « en la construction, la rénovation ou la réhabilitation d’hôtels, de résidences de tourisme ou de villages de vacances » est ainsi portée de cinq à quinze ans, quel que soit le dispositif fiscal utilisé.
 
-● En troisième lieu, il encadre davantage les conditions de mise en location des investissements en précisant que, dans le cadre de schémas locatifs, les investissements ouvrant droit au bénéfice du crédit d’impôt prévu par l’article 244 quater W du CGI sont donnés en location par des établissements de crédit ou des sociétés de financement mentionnés à l’article L. 511-1 du CMF, c’est-à-dire des acteurs soumis à de nombreuses obligations professionnelles et contrôlés par l’Autorité de contrôle prudentiel et de résolution.
+- En troisième lieu, il encadre davantage les conditions de mise en location des investissements en précisant que, dans le cadre de schémas locatifs, les investissements ouvrant droit au bénéfice du crédit d’impôt prévu par l’article 244 quater W du CGI sont donnés en location par des établissements de crédit ou des sociétés de financement mentionnés à l’article L. 511-1 du CMF, c’est-à-dire des acteurs soumis à de nombreuses obligations professionnelles et contrôlés par l’Autorité de contrôle prudentiel et de résolution.
 
-● En quatrième lieu, il limite le bénéfice de l’avantage fiscal résultant du crédit d’impôt de l’article 244 quater W du CGI aux seuls associés exerçant leur activité dans le département dans lequel l’investissement a été réalisé, lorsque celui-ci est réalisé par une entreprise soumise à l’IS. Assurant la cohérence avec les obligations pesant sur les associés d’une société relevant de l’IR, cet aménagement participe d’un recentrage de l’avantage fiscal sur les exploitants locaux.
+- En quatrième lieu, il limite le bénéfice de l’avantage fiscal résultant du crédit d’impôt de l’article 244 quater W du CGI aux seuls associés exerçant leur activité dans le département dans lequel l’investissement a été réalisé, lorsque celui-ci est réalisé par une entreprise soumise à l’IS. Assurant la cohérence avec les obligations pesant sur les associés d’une société relevant de l’IR, cet aménagement participe d’un recentrage de l’avantage fiscal sur les exploitants locaux.
 
-● En cinquième et dernier lieu, le présent article modifie les obligations et le régime des sanctions applicables aux monteurs en défiscalisation, afin de le rendre plus opérationnel. Le registre sur lequel ceux-ci sont tenus de s’inscrire est rendu public et l’inscription, valable pour une durée de trois ans, doit être régulièrement renouvelée. L’obligation d’assurance qui pèse sur les monteurs en défiscalisation est également étendue aux risques afférents au montage des opérations réalisées pour bénéficier des avantages des dispositifs de soutien à l’investissement outre-mer (1).
+- En cinquième et dernier lieu, le présent article modifie les obligations et le régime des sanctions applicables aux monteurs en défiscalisation, afin de le rendre plus opérationnel. Le registre sur lequel ceux-ci sont tenus de s’inscrire est rendu public et l’inscription, valable pour une durée de trois ans, doit être régulièrement renouvelée. L’obligation d’assurance qui pèse sur les monteurs en défiscalisation est également étendue aux risques afférents au montage des opérations réalisées pour bénéficier des avantages des dispositifs de soutien à l’investissement outre-mer (1).
 
 S’agissant des sanctions, le présent article introduit un montant maximal de 50 000 euros pour l’amende prévue à l’article 1740-00 du CGI et prévoit une tolérance en cas de première infraction commise mais réparée. L’amende ne sera ainsi pas applicable en cas de première infraction commise au cours de l’année civile en cours ou des trois années précédentes dès lors que l’omission a été réparée, spontanément ou dans un délai de trente jours suivant la demande de l’administration.
 
@@ -12290,13 +12252,13 @@ C.  DISPOSITIF MODIFIÉ
 
 Outre quatre amendements de nature rédactionnelle, proposés par le Rapporteur général, l’Assemblée nationale a adopté deux amendements modifiant les dispositions initiales du présent article.
 
-● À l’initiative de notre collègue Lénaïck Adam (LaREM), l’Assemblée nationale a adopté, avec un avis favorable de la commission des finances comme du Gouvernement, un amendement modifiant les obligations relatives à la durée minimale d’exploitation des investissements dans le cas de construction, de rénovation ou de réhabilitation d’hôtels ou de résidences de tourisme, tenant notamment compte des débats tenus en commission des finances et témoignant de la volonté de trouver un équilibre satisfaisant entre les obligations pesant sur les investisseurs, d’une part, et celles incombant aux exploitants locaux, d’autre part (1).
+- À l’initiative de notre collègue Lénaïck Adam (LaREM), l’Assemblée nationale a adopté, avec un avis favorable de la commission des finances comme du Gouvernement, un amendement modifiant les obligations relatives à la durée minimale d’exploitation des investissements dans le cas de construction, de rénovation ou de réhabilitation d’hôtels ou de résidences de tourisme, tenant notamment compte des débats tenus en commission des finances et témoignant de la volonté de trouver un équilibre satisfaisant entre les obligations pesant sur les investisseurs, d’une part, et celles incombant aux exploitants locaux, d’autre part (1).
 
 Le Rapporteur général a ainsi retiré l’amendement de la commission des finances qui portait le délai minimal d’exploitation dans pareils cas à dix ans, au lieu de quinze, et invité les auteurs d’amendements concurrents à celui de Lénaïck Adam à faire de même.
 
 L’Assemblée nationale n’a ainsi conservé le délai d’exploitation minimale de quinze ans que pour les seuls exploitants et modifié, par voie de conséquence, l’article 1740-00 A du CGI s’agissant de l’amende en cas de méconnaissance de cette obligation. Son montant est porté à 60 % de celui de la rétrocession et peut être diminué « d’un abattement égal au produit de ce montant par le rapport entre le nombre d’années échues d’exploitation du bien au-delà de cinq ans et la durée d’engagement d’utilisation de ce bien excédant cinq ans ».
 
-● À l’initiative de notre collègue David Lorion (LR), l’Assemblée nationale a adopté, avec un avis favorable de la commission des finances, un amendement, sous-amendé par le Gouvernement, visant à permettre à la Caisse des dépôts et consignations ainsi qu’à ses filiales de participer au financement des investissements éligibles au crédit d’impôt prévu par l’article 244 quater W du CGI, lorsque ceux-ci sont réalisés dans le cadre de schémas locatifs.
+- À l’initiative de notre collègue David Lorion (LR), l’Assemblée nationale a adopté, avec un avis favorable de la commission des finances, un amendement, sous-amendé par le Gouvernement, visant à permettre à la Caisse des dépôts et consignations ainsi qu’à ses filiales de participer au financement des investissements éligibles au crédit d’impôt prévu par l’article 244 quater W du CGI, lorsque ceux-ci sont réalisés dans le cadre de schémas locatifs.
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
@@ -12388,7 +12350,7 @@ En application du 4° du 1 de l’article 207 du CGI, les OHLM sont exonérés d
 
 \2.  L’imposition à taux réduit de certaines cessions ne relevant pas du service d’intérêt général des OHLM
 
-● Le IV de l’article 210 E du CGI prévoit l’imposition à l’IS au taux réduit de 19 % des plus-values immobilières que réalisent les OHLM, sous réserve de satisfaire les conditions suivantes :
+- Le IV de l’article 210 E du CGI prévoit l’imposition à l’IS au taux réduit de 19 % des plus-values immobilières que réalisent les OHLM, sous réserve de satisfaire les conditions suivantes :
 
 - la cession porte sur des immeubles bâtis ;
 
@@ -12398,7 +12360,7 @@ En application du 4° du 1 de l’article 207 du CGI, les OHLM sont exonérés d
 
 Introduit par l’article 50 de la loi du 13 juillet 2006 portant engagement national pour le logement (ENL) (1), ce dispositif, dès l’origine, ne concernait que les cessions réalisées jusqu’au 31 décembre 2010. Il est donc désormais éteint.
 
-● Un autre dispositif d’imposition à taux réduit des plus-values de cession d’immeubles en faveur du logement social est consacré à l’article 210 F du CGI, introduit par l’article 42 de la quatrième loi de finances rectificative pour 2011 (2).
+- Un autre dispositif d’imposition à taux réduit des plus-values de cession d’immeubles en faveur du logement social est consacré à l’article 210 F du CGI, introduit par l’article 42 de la quatrième loi de finances rectificative pour 2011 (2).
 
 Ce dernier prévoit l’imposition à l’IS au taux de 19 % des plus-values dégagées de la cession de locaux à usage de bureau, commercial ou industriel ou d’un terrain à bâtir, lorsque la cession :
 
@@ -12427,13 +12389,13 @@ Par ailleurs, le dispositif précise que, dans l’hypothèse d’une fusion, l�
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● À titre liminaire, le Rapporteur général s’interroge sur la recevabilité en seconde partie d’un article qui prévoit l’application d’un taux réduit d’imposition à des cessions réalisées dès le 1er janvier 2019. *
+- À titre liminaire, le Rapporteur général s’interroge sur la recevabilité en seconde partie d’un article qui prévoit l’application d’un taux réduit d’imposition à des cessions réalisées dès le 1er janvier 2019. *
 
 Un tel dispositif aura en effet un impact sur les recettes d’IS en 2019, commandant dès lors son placement en première partie (3).
 
 Sur le fond, il est rappelé que des amendements poursuivant le même objectif ont été débattus à l’Assemblée nationale sans être finalement adoptés – ils ont été rejetés ou retirés.
 
-● D’une part, il ne paraît pas inutile de préciser à nouveau que les OHLM bénéficient d’un régime fiscal relativement favorable compte tenu de l’exonération d’IS qui est prévue, non seulement au titre de leur service d’intérêt général, mais aussi pour d’autres activités.
+- D’une part, il ne paraît pas inutile de préciser à nouveau que les OHLM bénéficient d’un régime fiscal relativement favorable compte tenu de l’exonération d’IS qui est prévue, non seulement au titre de leur service d’intérêt général, mais aussi pour d’autres activités.
 
 L’article 18 undecies du présent projet de loi de finances, introduit à l’Assemblée nationale, modifié par le Sénat pour des considérations rédactionnelles et dont l’adoption conforme est proposée, a d’ailleurs amélioré la situation fiscale
 
@@ -12444,11 +12406,11 @@ L’article 18 undecies du présent projet de loi de finances, introduit à l’
 
 des OHLM au titre de leurs activités non exonérées, en leur ouvrant la possibilité, en cas de fusion, de transférer leurs déficits et intérêts en report d’imputation.
 
-● D’autre part, ainsi qu’il a été vu, l’extinction du dispositif prévu au IV de l’article 210 E du CGI s’est accompagnée de la création d’un nouveau dispositif à l’article 210 F poursuivant la même finalité : favoriser la construction ou la mise à disposition de logements.
+- D’autre part, ainsi qu’il a été vu, l’extinction du dispositif prévu au IV de l’article 210 E du CGI s’est accompagnée de la création d’un nouveau dispositif à l’article 210 F poursuivant la même finalité : favoriser la construction ou la mise à disposition de logements.
 
 L’imposition au taux réduit de 19 % prévu à l’article 210 F peut naturellement bénéficier aux OHLM dès lors que la cession porte sur un immeuble ne relevant pas d’une activité exonérée d’IS.
 
-● Dans ces conditions, et en cohérence avec la position de l’Assemblée en première lecture, le Rapporteur général propose de supprimer cet article.
+- Dans ces conditions, et en cohérence avec la position de l’Assemblée en première lecture, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -12499,14 +12461,14 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Aux termes de l’article 156 du CGI, les déficits constatés au titre d’activités dont les revenus relèvent des catégories des BIC, des BNC, des bénéfices agricoles (BA) et des revenus fonciers sont déductibles du revenu global du foyer fiscal. Si ce revenu global n’est pas suffisant pour que la totalité du déficit catégoriel s’y impute, un mécanisme de report en avant de la fraction de déficit non déduite est prévu jusqu’à la sixième année suivant celle au titre de laquelle le déficit a été constaté.
+- Aux termes de l’article 156 du CGI, les déficits constatés au titre d’activités dont les revenus relèvent des catégories des BIC, des BNC, des bénéfices agricoles (BA) et des revenus fonciers sont déductibles du revenu global du foyer fiscal. Si ce revenu global n’est pas suffisant pour que la totalité du déficit catégoriel s’y impute, un mécanisme de report en avant de la fraction de déficit non déduite est prévu jusqu’à la sixième année suivant celle au titre de laquelle le déficit a été constaté.
 
 <!-- p. 448 -->
 <!-- entete-page: — 448 — -->
 
 Des encadrements ou exceptions à ce principe sont prévus, notamment lorsque les activités ne sont pas exercées à titre professionnel. Dans une telle situation, le déficit ne peut s’imputer que sur les bénéfices provenant d’activités de même nature et exercées dans les mêmes conditions, réalisés l’année en cause ou au cours des six années suivantes. Cette « tunnellisation » des déficits est ainsi prévue aux 1° bis (pour les BIC) et 2° (pour les BNC) du I de l’article 156.
 
-● Une exception est prévue au I bis de cet article 156 s’agissant des inventeurs personnes physiques. Elle permet l’imputation sur le revenu global du déficit enregistré lorsque les frais de prise ou de maintenance de brevets sont supérieurs aux produits tirés de ces brevets, soit que ces produits sont insuffisants, soit qu’ils n’existent pas, et ce que l’activité soit exercée à titre professionnel ou non.
+- Une exception est prévue au I bis de cet article 156 s’agissant des inventeurs personnes physiques. Elle permet l’imputation sur le revenu global du déficit enregistré lorsque les frais de prise ou de maintenance de brevets sont supérieurs aux produits tirés de ces brevets, soit que ces produits sont insuffisants, soit qu’ils n’existent pas, et ce que l’activité soit exercée à titre professionnel ou non.
 
 Cette imputation est ouverte au titre de l’année de prise du brevet et des neuf années suivantes.
 
@@ -12541,7 +12503,7 @@ III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Le Rapporteur général partage naturellement le souci manifesté par le Sénat de soutenir les inventeurs personnes physiques et d’encourager les dépôts de brevets, comme en atteste d’ailleurs l’extension, à son initiative, à ces inventeurs de la baisse du taux réduit d’imposition des revenus tirés d’actifs incorporels, extension réalisée à l’article 14 du présent texte.
 
-● Le fait que la dépense fiscale ait obtenu, en 2011, la note maximale de 3 ne paraît pas constituer en lui-même un argument suffisant pour justifier son maintien et donc supprimer le présent article.
+- Le fait que la dépense fiscale ait obtenu, en 2011, la note maximale de 3 ne paraît pas constituer en lui-même un argument suffisant pour justifier son maintien et donc supprimer le présent article.
 
 En effet, la même note maximale avait été attribuée à l’amortissement exceptionnel des sommes versées au titre de la souscription au capital de sociétés d’épargne forestière (dépense fiscale n° 310204) (3), dont la suppression est proposée par l’article 55 undecies du présent projet de loi de finances, qui résulte de l’adoption par l’Assemblée nationale d’un amendement de notre collègue Amélie de Montchalin et du Rapporteur général ayant fait l’objet d’un avis de
 
@@ -12554,13 +12516,13 @@ sagesse du Gouvernement (1). Or, le Sénat a adopté cet article 55 undecies san
 
 Cet exemple montre que l’obtention par une dépense fiscale de la note maximale en 2011 ne fait pas obstacle à ce que la dépense ne se justifie plus, notamment en raison d’une évolution de la législation depuis cette date.
 
-● Sur le fond, ainsi qu’il a été vu, l’imposition des gains que les inventeurs tireront de leurs brevets sera substantiellement allégée dès 2019.
+- Sur le fond, ainsi qu’il a été vu, l’imposition des gains que les inventeurs tireront de leurs brevets sera substantiellement allégée dès 2019.
 
 Par ailleurs, les charges exposées au titre des frais de maintenance et de prise de brevets sont des charges déductibles des BNC.
 
 Enfin, les inventeurs professionnels bénéficient des règles d’imputation de droit commun, qui permettent l’imputation des déficits sur leur revenu global.
 
-● Au demeurant, et comme cela avait été rappelé lors de la discussion à l’Assemblée nationale de l’amendement dont l’adoption a conduit au présent article, l’entrée en vigueur de la suppression de la dépense fiscale ne se fera pas avant 2020. Ce délai, ainsi qu’il a été vu, permettra de revenir sur cette suppression avant la prise d’effet de cette dernière, s’il s’avère qu’elle gêne trop les personnes concernées.
+- Au demeurant, et comme cela avait été rappelé lors de la discussion à l’Assemblée nationale de l’amendement dont l’adoption a conduit au présent article, l’entrée en vigueur de la suppression de la dépense fiscale ne se fera pas avant 2020. Ce délai, ainsi qu’il a été vu, permettra de revenir sur cette suppression avant la prise d’effet de cette dernière, s’il s’avère qu’elle gêne trop les personnes concernées.
 
 Adopter le présent article n’emportera donc pas de conséquences immédiates et offre la possibilité d’une révision si les circonstances le justifient.
 
@@ -12585,7 +12547,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Instituée par la loi d’orientation pour l’aménagement et le développement du territoire (1) dans un contexte marqué par les restructurations de services, l’exonération d’impôt sur le revenu des primes ou indemnités attribuées par l’État aux agents publics et aux salariés dans le cadre de la délocalisation, en dehors de la région Île-de-France, de l’établissement ou l’entreprise où ils exercent leur activité est prévue par le 24° de l’article 81 du CGI.
+- Instituée par la loi d’orientation pour l’aménagement et le développement du territoire (1) dans un contexte marqué par les restructurations de services, l’exonération d’impôt sur le revenu des primes ou indemnités attribuées par l’État aux agents publics et aux salariés dans le cadre de la délocalisation, en dehors de la région Île-de-France, de l’établissement ou l’entreprise où ils exercent leur activité est prévue par le 24° de l’article 81 du CGI.
 
 Cette exonération dérogatoire (2), qui vise à « favoriser la localisation en province de certains secteurs publics et entreprises privées » (3), s’applique sans conditions particulières.
 
@@ -12606,7 +12568,7 @@ Il concerne aujourd’hui les primes attribuées par l’État en application de
 
 - décret n° 2008-369 du 17 avril 2008 portant création d’une indemnité temporaire de mobilité.
 
-● Le coût et le nombre de bénéficiaires de ces dispositions sont mal identifiés, les tomes II des Évaluations des voies et moyens n’indiquant qu’un ordre de grandeur de moins de 500 000 euros pour la dépense fiscale.
+- Le coût et le nombre de bénéficiaires de ces dispositions sont mal identifiés, les tomes II des Évaluations des voies et moyens n’indiquant qu’un ordre de grandeur de moins de 500 000 euros pour la dépense fiscale.
 
 Selon la direction de la législation fiscale, le coût du dispositif s’élevait à 120 000 euros en 2003 et à 130 000 euros en 2004 ; en 2003, 268 personnes, dont 70 agents publics, en auraient bénéficié.
 
@@ -12627,7 +12589,7 @@ Soulignant que le dispositif ne concerne plus que les agents publics, le comité
 
 B.  DISPOSITIF PROPOSÉ
 
-● Le présent article s’inscrit dans le cadre d’un travail global sur les dépenses fiscales inefficientes ou non évaluées qu’ont souhaité effectuer le Rapporteur général et notre collègue Amélie de Montchalin (LaREM).
+- Le présent article s’inscrit dans le cadre d’un travail global sur les dépenses fiscales inefficientes ou non évaluées qu’ont souhaité effectuer le Rapporteur général et notre collègue Amélie de Montchalin (LaREM).
 
 Ainsi, à leur initiative, l’Assemblée nationale a adopté, avec un avis de sagesse du Gouvernement, un amendement abrogeant, à compter du 1er janvier 2020, l’exonération prévue au 24° de l’article 81 du CGI.
 
@@ -12701,7 +12663,7 @@ Principe général d’éligibilité des activités agricoles, commerciales, ind
 
 Source : commission des finances.
 
-● En application des articles 199 undecies B et 95 P du CGI, les investissements productifs réalisés dans le secteur de la navigation de croisière sont, par principe, exclus du bénéfice de la réduction d’impôt, sauf lorsque les investissements concernent des activités organisées sur des navires dont la capacité est inférieure à 50 passagers.
+- En application des articles 199 undecies B et 95 P du CGI, les investissements productifs réalisés dans le secteur de la navigation de croisière sont, par principe, exclus du bénéfice de la réduction d’impôt, sauf lorsque les investissements concernent des activités organisées sur des navires dont la capacité est inférieure à 50 passagers.
 
 (1) Loi n° 2003-660 du 21 juillet 2003 de programme pour l’outre-mer, dite loi « Girardin ».
 
@@ -12710,11 +12672,11 @@ Source : commission des finances.
 
 B.  DISPOSITIF PROPOSÉ
 
-● L’opportunité d’étendre le champ de la réduction d’impôt prévue à l’article 199 undecies B du CGI à la navigation de croisière de plus grande ampleur a été débattue en première lecture à l’Assemblée nationale, à l’initiative de notre collègue Maïna Sage (UDI, Agir et Indépendants), en première comme en seconde partie du présent projet de loi de finances.
+- L’opportunité d’étendre le champ de la réduction d’impôt prévue à l’article 199 undecies B du CGI à la navigation de croisière de plus grande ampleur a été débattue en première lecture à l’Assemblée nationale, à l’initiative de notre collègue Maïna Sage (UDI, Agir et Indépendants), en première comme en seconde partie du présent projet de loi de finances.
 
 Sensible aux arguments avancés par le Rapporteur général comme par le Gouvernement, cette dernière a retiré, en première partie, un amendement prévoyant l’extension du champ de la réduction d’impôt aux navires de croisière pouvant accueillir jusqu’à 600 passagers. Afin d’éviter d’éventuels effets d’aubaine et dérives, le placement en seconde partie et un encadrement du dispositif ont opportunément été préférés.
 
-● L’Assemblée nationale a ainsi adopté, avec un avis favorable du Rapporteur général à titre personnel, un amendement, présenté par le Gouvernement et résultant des échanges et de la concertation menés avec notre collègue Maïna Sage, procédant à une extension encadrée de la réduction d’impôt au titre des investissements productifs outre-mer à la navigation de croisière.
+- L’Assemblée nationale a ainsi adopté, avec un avis favorable du Rapporteur général à titre personnel, un amendement, présenté par le Gouvernement et résultant des échanges et de la concertation menés avec notre collègue Maïna Sage, procédant à une extension encadrée de la réduction d’impôt au titre des investissements productifs outre-mer à la navigation de croisière.
 
 Le dispositif adopté prévoit que les investissements portant sur les navires de croisière neufs d’une capacité maximale de 400 passagers ouvrent droit au bénéfice de l’avantage fiscal prévu par l’article 199 undecies B du CGI, sous réserve des précisions et conditions suivantes :
 
@@ -12735,7 +12697,7 @@ La base de la réduction d’impôt est « égale à 20 % du coût de revient, h
 
 Le présent article inclut également les investissements portant sur la navigation de croisière à la déduction de l’IS ainsi qu’au crédit d’impôt en faveur des investissements outre-mer, respectivement prévus aux articles 217 undecies, 217 duodecies et 244 quater W du CGI.
 
-● S’agissant de l’entrée en vigueur du dispositif ainsi créé, il convient de distinguer, en fonction de la collectivité dans laquelle les investissements sont mis en service :
+- S’agissant de l’entrée en vigueur du dispositif ainsi créé, il convient de distinguer, en fonction de la collectivité dans laquelle les investissements sont mis en service :
 
 - sont ainsi éligibles les investissements mis en service en Polynésie française, à Saint-Barthélemy, à Saint-Pierre-et-Miquelon, dans les îles Wallis et Futuna ou en Nouvelle-Calédonie au titre des exercices ouverts à compter du 1er janvier 2020 et pour l’agrément desquels une demande a été déposée à compter du 1er janvier 2019 ;
 
@@ -12770,9 +12732,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Notamment présentée dans le commentaire de l’article 11 du présent projet de loi de finances (2), la réduction d’impôt en faveur de l’investissement social
-
-(1) Exposé sommaire de l’amendement I-916 rect. adopté par le Sénat. (2) Joël Giraud, Rapport sur le projet de loi de finances pour 2019, tome II, Assemblée nationale,
+- Notamment présentée dans le commentaire de l’article 11 du présent projet de loi de finances (2), la réduction d’impôt en faveur de l’investissement social (1) Exposé sommaire de l’amendement I-916 rect. adopté par le Sénat. (2) Joël Giraud, Rapport sur le projet de loi de finances pour 2019, tome II, Assemblée nationale,
 
 XVe législature, n° 1302, 11 octobre 2018.
 
@@ -12783,7 +12743,7 @@ outre-mer prévue par l’article 199 undecies C du CGI permet aux contribuables
 
 Ouvrent ainsi droit à la réduction d’impôt les acquisitions de logements sociaux ainsi que les acquisitions, en vue de leur rénovation, des logements achevés depuis plus de vingt ans. Dans le second cas, les travaux de réhabilitation doivent répondre aux critères définis par décret permettant aux logements d’acquérir des performances techniques voisines de celles des logements neufs ou permettant leur confortation contre le risque sismique ou cyclonique.
 
-● Le bénéfice de l’avantage fiscal est soumis au respect de plusieurs conditions cumulatives, dont les principales sont rappelées ci-dessous :
+- Le bénéfice de l’avantage fiscal est soumis au respect de plusieurs conditions cumulatives, dont les principales sont rappelées ci-dessous :
 
 - les logements doivent être donnés en location nue dans les six mois suivant leur achèvement ou leur acquisition à un organisme social pendant au moins cinq ans ;
 
@@ -12795,7 +12755,7 @@ Ouvrent ainsi droit à la réduction d’impôt les acquisitions de logements so
 
 Le taux de la réduction d’impôt s’élève à 50 % et s’applique au prix de revient des immeubles, minoré de certains frais ou subventions.
 
-● Depuis 2014 (1), les investissements en faveur du logement social outre-mer peuvent également ouvrir droit au bénéfice du crédit d’impôt prévu par l’article 244 quater X du CGI. Dispositif bénéficiant directement aux organismes de logement social, ce crédit d’impôt est accordé au titre de l’acquisition ou la construction de logements neufs dans les départements d’outre-mer, sous réserve du respect de conditions, listées à l’article précité, similaires à celles qui conditionnent le bénéfice de la réduction d’impôt de l’article 199 undecies C.
+- Depuis 2014 (1), les investissements en faveur du logement social outre-mer peuvent également ouvrir droit au bénéfice du crédit d’impôt prévu par l’article 244 quater X du CGI. Dispositif bénéficiant directement aux organismes de logement social, ce crédit d’impôt est accordé au titre de l’acquisition ou la construction de logements neufs dans les départements d’outre-mer, sous réserve du respect de conditions, listées à l’article précité, similaires à celles qui conditionnent le bénéfice de la réduction d’impôt de l’article 199 undecies C.
 
 Concourant à la réalisation des mêmes objectifs, ces deux dispositifs n’ont toutefois pas le même champ d’application. Au-delà des différences géographiques – le crédit d’impôt n’étant pas accordé au titre des investissements effectués dans les collectivités d’outre-mer –, il n’y a pas de stricte
 
@@ -12818,14 +12778,14 @@ Le présent article résulte d’un amendement de la commission des finances, ad
 
 En étendant le champ des investissements éligibles à la réduction d’impôt prévue par l’article 199 undecies C du CGI, il met fin à l’asymétrie rappelée ci-dessus.
 
-● Le bénéfice de la réduction d’impôt de l’article 199 undecies C du CGI est ainsi ouvert aux travaux de rénovation de logements achevés depuis plus de vingt ans et situés dans certaines communes, limitativement énumérées, des collectivités d’outre-mer et de Nouvelle-Calédonie. Sont ainsi concernées l’île de Tahiti, Saint-Martin et les communes de Nouméa, Dumbéa, Païta, Le Mont-Dore, Voh, Koné et Pouembout situées en Nouvelle-Calédonie ; ce qui assure un certain parallélisme avec les quartiers NPRU situés dans les DROM.
+- Le bénéfice de la réduction d’impôt de l’article 199 undecies C du CGI est ainsi ouvert aux travaux de rénovation de logements achevés depuis plus de vingt ans et situés dans certaines communes, limitativement énumérées, des collectivités d’outre-mer et de Nouvelle-Calédonie. Sont ainsi concernées l’île de Tahiti, Saint-Martin et les communes de Nouméa, Dumbéa, Païta, Le Mont-Dore, Voh, Koné et Pouembout situées en Nouvelle-Calédonie ; ce qui assure un certain parallélisme avec les quartiers NPRU situés dans les DROM.
 
 Le dispositif retenu se concentre ainsi sur les zones prioritaires dans lesquelles les besoins en renouvellement du parc de logement social ancien sont les plus importants. C’est la raison pour laquelle certaines collectivités d’outre-mer, comme Saint-Pierre-et-Miquelon ou Wallis-et-Futuna, qui ne disposent « ni d’un parc de logement social étoffé, ni d’opérateur de logement social » (1), ne sont pas incluses dans le champ du présent article.
 
 <!-- p. 460 -->
 <!-- entete-page: — 460 — -->
 
-● Les conditions relatives à la nature des travaux s’appliquent également à ces nouveaux investissements : ils doivent donc permettre aux logements d’acquérir des performances techniques voisines de celles des logements neufs ou leur confortation contre le risque sismique ou cyclonique.
+- Les conditions relatives à la nature des travaux s’appliquent également à ces nouveaux investissements : ils doivent donc permettre aux logements d’acquérir des performances techniques voisines de celles des logements neufs ou leur confortation contre le risque sismique ou cyclonique.
 
 Pour ces investissements, la réduction d’impôt est assise sur le prix de revient des travaux minoré, d’une part, des taxes versées et, d’autre part, des subventions publiques reçues. Le montant n’est retenu que dans la limite d’un plafond de 50 000 euros par logement.
 
@@ -12916,9 +12876,9 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● L’article 39 du CGI prévoit la déduction de l’assiette imposable à l’IR ou à l’IS des charges exposées dans l’intérêt de l’entreprise. Ces charges incluent notamment les dépenses de formation des dirigeants et des salariés.
+- L’article 39 du CGI prévoit la déduction de l’assiette imposable à l’IR ou à l’IS des charges exposées dans l’intérêt de l’entreprise. Ces charges incluent notamment les dépenses de formation des dirigeants et des salariés.
 
-● Par ailleurs, l’article 244 quater M du CGI permet aux entreprises imposées selon un régime réel de bénéficier d’un crédit d’impôt pour la formation du chef d’entreprise (incluant les exploitants individuels), le montant de l’avantage fiscal correspondant au produit entre le nombre d’heures de formation, dans la limite de quarante heures par an, et le taux horaire du SMIC.
+- Par ailleurs, l’article 244 quater M du CGI permet aux entreprises imposées selon un régime réel de bénéficier d’un crédit d’impôt pour la formation du chef d’entreprise (incluant les exploitants individuels), le montant de l’avantage fiscal correspondant au produit entre le nombre d’heures de formation, dans la limite de quarante heures par an, et le taux horaire du SMIC.
 
 Ce crédit d’impôt porte sur les dépenses entrant dans le champ des dispositions relatives à la formation professionnelle continue, ainsi que le prévoit l’article 49 septies ZD de l’annexe III du CGI. Peuvent notamment être mentionnées les actions d’adaptation et de développement des compétences destinées à favoriser l’adaptation aux postes de travail et aux évolutions des emplois, les actions permettant l’acquisition de qualifications plus élevées ou encore celles dont l’objectif est de prévenir tout risque d’inadaptation de qualification à l’évolution des techniques et des structures des entreprises.
 
@@ -12929,7 +12889,7 @@ En 2017, l’outil a bénéficié à 208 123 entreprises pour un coût de 50 mil
 <!-- p. 464 -->
 <!-- entete-page: — 464 — -->
 
-● Enfin, a été lancée le 15 octobre 2018 l’initiative « France Num », destinée à l’accompagnement à la transformation numérique des très petites entreprises (TPE) et des PME.
+- Enfin, a été lancée le 15 octobre 2018 l’initiative « France Num », destinée à l’accompagnement à la transformation numérique des très petites entreprises (TPE) et des PME.
 
 Dans le cadre de cette initiative, une nouvelle offre de prêts est ouverte au profit des TPE et PME à travers une garantie permise par la mobilisation de l’État, de Bpifrance et de la Banque européenne d’investissement. Cette offre permettra aux banques d’octroyer près d’un milliard d’euros de prêts aux entreprises qui le souhaiteront, à des conditions très avantageuses et dont le remboursement sera étalé sur des périodes longues.
 
@@ -12941,7 +12901,7 @@ B.  DISPOSITIF PROPOSÉ
 
 Le présent article a été introduit par le Sénat à la suite de l’adoption d’un amendement de M. Rémy Pointereau (LR) et plusieurs de ses collègues issus de différents groupes, malgré l’avis « réservé » de la commission et l’avis défavorable du Gouvernement (1). Il s’agit de la reprise du II de l’article 9 de la proposition de loi portant Pacte national pour la revitalisation des centres-villes et centres-bourgs, déposée par M. Pointereau et plusieurs de ses collègues et adoptée par le Sénat le 14 juin 2018 (2).
 
-● L’article prévoit la création, dans un nouvel article 244 quater Y du CGI, d’un crédit d’impôt pour la modernisation du commerce de détail et la formation au numérique des commerçants et artisans, bénéficiant à ceux-ci sous réserve qu’ils soient imposés d’après leur bénéfice réel ou exonérés en application de certains dispositifs particuliers, notamment zonés.
+- L’article prévoit la création, dans un nouvel article 244 quater Y du CGI, d’un crédit d’impôt pour la modernisation du commerce de détail et la formation au numérique des commerçants et artisans, bénéficiant à ceux-ci sous réserve qu’ils soient imposés d’après leur bénéfice réel ou exonérés en application de certains dispositifs particuliers, notamment zonés.
 
 Pour certaines entreprises, notamment les sociétés de personnes, le crédit d’impôt est réparti entre les associés proportionnellement à leurs droits sociaux, sous réserve que ces associés soient assujettis à l’IS ou qu’ils participent à l’exploitation de l’entreprise, conformément au III du nouvel article 244 quater Y.
 
@@ -12950,7 +12910,7 @@ Pour certaines entreprises, notamment les sociétés de personnes, le crédit d�
 <!-- p. 465 -->
 <!-- entete-page: — 465 — -->
 
-● En application du I de ce nouvel article, le crédit d’impôt, qui s’appliquera aux exercices ouverts à compter du 1er janvier 2019, est égal au produit entre le nombre d’heures de certaines formations suivies par les dirigeants et les salariés, dans la limite de quarante heures par an de formation au numérique, et le taux horaire du SMIC. Les formations visées ont celles :
+- En application du I de ce nouvel article, le crédit d’impôt, qui s’appliquera aux exercices ouverts à compter du 1er janvier 2019, est égal au produit entre le nombre d’heures de certaines formations suivies par les dirigeants et les salariés, dans la limite de quarante heures par an de formation au numérique, et le taux horaire du SMIC. Les formations visées ont celles :
 
 - au commerce numérique ;
 
@@ -12962,7 +12922,7 @@ Les I et II du même article prévoit que les dépenses engagées au titre de l�
 
 Le même II précise que ce nouveau mécanisme est cumulable avec le crédit d’impôt pour la formation des dirigeants prévu à l’article 244 quater M précédemment présenté.
 
-● Enfin, le IV du nouvel article 244 quater Y subordonne le bénéfice du crédit d’impôt au respect du règlement européen du 18 décembre 2013 relatif aux aides de minimis (1).
+- Enfin, le IV du nouvel article 244 quater Y subordonne le bénéfice du crédit d’impôt au respect du règlement européen du 18 décembre 2013 relatif aux aides de minimis (1).
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -12970,7 +12930,7 @@ L’ambition des auteurs de l’amendement dont l’adoption a conduit au prése
 
 Néanmoins, les modalités prévues par le présent article pour atteindre cet objectif n’apparaissent pas opportunes.
 
-● En premier lieu, et comme cela a été souligné au Sénat par la commission et le Gouvernement, le dispositif proposé ne fait l’objet d’aucun chiffrage (2).
+- En premier lieu, et comme cela a été souligné au Sénat par la commission et le Gouvernement, le dispositif proposé ne fait l’objet d’aucun chiffrage (2).
 
 (1) Règlement (UE) n° 1407/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et
 
@@ -12985,7 +12945,7 @@ La possibilité de cumuler cet outil avec le nouveau crédit d’impôt paraît 
 
 Par ailleurs, l’ajout des dépenses d’équipement numérique, même plafonnées à 10 000 euros – puisque l’avantage supplémentaire correspond à 50 % de ces dépenses – est un élément de nature à substantiellement renchérir le coût du nouveau crédit d’impôt.
 
-● En deuxième lieu, le dispositif souffre de nombreuses imprécisions qui risquent de le rendre difficilement opérationnel, voire inopérant.
+- En deuxième lieu, le dispositif souffre de nombreuses imprécisions qui risquent de le rendre difficilement opérationnel, voire inopérant.
 
 D’une part, et bien qu’il s’agisse d’une notion familière, l’artisan bénéficiaire du crédit d’impôt n’est pas défini, alors qu’existe une définition légale de l’artisanat, prévue à l’article 19 de la loi du 5 juillet 1996 relative au développement et à la promotion du commerce et de l’artisanat, l’article 21 de cette même loi précisant ce qu’il faut entendre par la qualité d’artisan (1). À titre de comparaison, l’article 1465 A du CGI relatif aux zones de revitalisation rurale, en visant les artisans, les définit par rapport à la nature de leur activité et en reprenant les termes de la loi du 5 juillet 1996 précitée.
 
@@ -13010,11 +12970,11 @@ Enfin, les modalités d’imputation du nouveau crédit d’impôt et celles rel
 
 Ces différentes lacunes empêchent de savoir comment l’outil sera concrètement utilisé par les entreprises et risquent de le rendre inapplicable.
 
-● En troisième lieu, aucun bornage temporel n’est prévu, en contradiction avec la limitation à quatre ans des créations et extensions de dépenses fiscales prévue par le II de l’article 20 de la loi de programmation des finances publiques pour les années 2018 à 2022 (1).
+- En troisième lieu, aucun bornage temporel n’est prévu, en contradiction avec la limitation à quatre ans des créations et extensions de dépenses fiscales prévue par le II de l’article 20 de la loi de programmation des finances publiques pour les années 2018 à 2022 (1).
 
-● Enfin, il paraît préférable d’évaluer les dispositifs qui existent, notamment la récente et ambitieuse initiative « France Num », avant d’introduire un nouvel outil dont le coût et la portée ne font l’objet d’aucune simulation.
+- Enfin, il paraît préférable d’évaluer les dispositifs qui existent, notamment la récente et ambitieuse initiative « France Num », avant d’introduire un nouvel outil dont le coût et la portée ne font l’objet d’aucune simulation.
 
-● Pour l’ensemble de ces raisons, et tout en reconnaissant l’engagement du Sénat sur ces questions, le Rapporteur général propose de supprimer cet article.
+- Pour l’ensemble de ces raisons, et tout en reconnaissant l’engagement du Sénat sur ces questions, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -13055,9 +13015,7 @@ Le présent article apporte à ce crédit d’impôt plusieurs modifications imp
 
 - il prévoit la suppression de la condition selon laquelle les spectacles bénéficiant du crédit d’impôt doivent obligatoirement porter sur des artistes dont aucun spectacle n’a comptabilisé plus de 12 000 entrées payantes pendant les trois années précédant la demande d’agrément. Ce seuil est en effet, en pratique, relativement complexe à calculer mais aussi à contrôler pour l’administration fiscale ;
 
-- cette condition est donc supprimée au profit de critères plus simples, à savoir que les spectacles doivent comprendre au minimum quatre représentations
-
-(1) Lien. (2) Décret n° 2016-1209 du 7 septembre 2016 relatif au crédit d’impôt au titre des dépenses de création, d’exploitation et de numérisation d’un spectacle vivant musical ou de variétés prévu à l’article 220 quindecies du CGI.
+- cette condition est donc supprimée au profit de critères plus simples, à savoir que les spectacles doivent comprendre au minimum quatre représentations (1) Lien. (2) Décret n° 2016-1209 du 7 septembre 2016 relatif au crédit d’impôt au titre des dépenses de création, d’exploitation et de numérisation d’un spectacle vivant musical ou de variétés prévu à l’article 220 quindecies du CGI.
 
 <!-- p. 469 -->
 <!-- entete-page: — 469 — -->
@@ -13105,7 +13063,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● La participation des salariés aux résultats de leur entreprise concourt, aux termes de l’article L. 3322-1 du code du travail, à la mise en œuvre de la gestion participative dans l’entreprise. La mise en place d’un accord de participation est obligatoire pour les entreprises dont l’effectif excède cinquante salariés. Cette participation permet de redistribuer une partie des bénéfices sociaux à partir d’une réserve spéciale de participation.
+- La participation des salariés aux résultats de leur entreprise concourt, aux termes de l’article L. 3322-1 du code du travail, à la mise en œuvre de la gestion participative dans l’entreprise. La mise en place d’un accord de participation est obligatoire pour les entreprises dont l’effectif excède cinquante salariés. Cette participation permet de redistribuer une partie des bénéfices sociaux à partir d’une réserve spéciale de participation.
 
 <!-- p. 471 -->
 <!-- entete-page: — 471 — -->
@@ -13120,7 +13078,7 @@ Cette provision, égale à une fraction des sommes portées à la réserve en pl
 
 Ouverte à l’origine à l’ensemble des entreprises, cette provision a été cantonnée aux seules Scop par l’article 13 de la deuxième loi de finances rectificative pour 2012 (2), qui a mis un terme à sa déductibilité pour les exercices clos par les autres entreprises à compter du 17 août 2012.
 
-● Le projet de loi PACTE prévoit, à son article 57, une ouverture et un assouplissement de la participation, notamment par un allégement ou une exonération du forfait social, contribution assise sur les sommes et abondements aux dispositifs d’épargne salariale, d’intéressement et de participation.
+- Le projet de loi PACTE prévoit, à son article 57, une ouverture et un assouplissement de la participation, notamment par un allégement ou une exonération du forfait social, contribution assise sur les sommes et abondements aux dispositifs d’épargne salariale, d’intéressement et de participation.
 
 Parmi les nombreuses modifications apportées au texte initial par l’Assemblée nationale, l’une a consisté à exonérer de façon expresse du forfait social les Scop.
 
@@ -13253,11 +13211,11 @@ Article 55 vicies A (nouveau) Demande de rapport sur la fraude documentaire en m
 
 I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
-● À l’initiative de Mme Nathalie Goulet (UC), le Sénat a adopté, avec un avis de sagesse de la commission des finances, mais un avis défavorable du Gouvernement, un amendement prévoyant la remise d’un rapport au Parlement, dans un délai de six mois à compter de la promulgation de la présente loi de finances, sur l’étendue de la fraude documentaire sociale.
+- À l’initiative de Mme Nathalie Goulet (UC), le Sénat a adopté, avec un avis de sagesse de la commission des finances, mais un avis défavorable du Gouvernement, un amendement prévoyant la remise d’un rapport au Parlement, dans un délai de six mois à compter de la promulgation de la présente loi de finances, sur l’étendue de la fraude documentaire sociale.
 
 Consciente que le présent projet de loi de finances n’était pas « le bon texte » (1) pour aborder cette problématique, notre collègue sénatrice a souhaité de nouveau interpeller le Gouvernement sur l’ampleur de la fraude constituée par l’obtention de faux numéros de sécurité sociale. Selon elle, on dénombre près de 1,8 million d’inscriptions frauduleuses auprès de la sécurité sociale.
 
-● Notamment abordée dans le cadre de la loi de lutte relative à la lutte contre la fraude (2), la problématique de la fraude documentaire fait l’objet d’un recensement et d’un suivi réguliers, dans le cadre des bilans annuels transmis par l’ensemble des organismes sociaux, en application de l’article L. 114-9 du CSS.
+- Notamment abordée dans le cadre de la loi de lutte relative à la lutte contre la fraude (2), la problématique de la fraude documentaire fait l’objet d’un recensement et d’un suivi réguliers, dans le cadre des bilans annuels transmis par l’ensemble des organismes sociaux, en application de l’article L. 114-9 du CSS.
 
 Le Gouvernement a également rappelé qu’en pratique, le constat d’une fraude documentaire, par un organisme délivrant des prestations sociales entraînait leur suspension.
 
@@ -13278,11 +13236,11 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Prévu à l’article 244 quater B du CGI, le CIR est un crédit d’impôt dont le taux est fixé à 30 % pour les dépenses de recherche éligibles engagées par les entreprises si ces dépenses n’excèdent pas 100 millions d’euros, et à 5 % pour la fraction de dépenses qui excède ce montant. Pour les exploitations situées dans un département d’outre-mer, le taux de 30 % est majoré à 50 %.
+- Prévu à l’article 244 quater B du CGI, le CIR est un crédit d’impôt dont le taux est fixé à 30 % pour les dépenses de recherche éligibles engagées par les entreprises si ces dépenses n’excèdent pas 100 millions d’euros, et à 5 % pour la fraction de dépenses qui excède ce montant. Pour les exploitations situées dans un département d’outre-mer, le taux de 30 % est majoré à 50 %.
 
 La liste des dépenses éligibles est fixée au II de cet article. Le k du même II vise les dépenses d’innovation engagées par les petites et moyennes entreprises. Ces dépenses, en vertu du I de l’article 244 quater B, ouvrent droit, dans la limite de 400 000 euros par an, à un crédit d’impôt (le « crédit d’impôt innovation » – CII) dont le taux est de 20 %, majoré à 40 % en outre-mer.
 
-● L’article L. 253-6 du CRPM prévoit la création d’un plan d’action national destiné à réduire les risques et les effets sur la santé humaine et l’environnement résultant de l’utilisation des produits phytopharmaceutiques et tendant au développement de solutions alternatives à une telle utilisation, pour réduire la dépendance à l’égard de ces produits.
+- L’article L. 253-6 du CRPM prévoit la création d’un plan d’action national destiné à réduire les risques et les effets sur la santé humaine et l’environnement résultant de l’utilisation des produits phytopharmaceutiques et tendant au développement de solutions alternatives à une telle utilisation, pour réduire la dépendance à l’égard de ces produits.
 
 L’un des axes de ce plan réside dans la mise en place d’une stratégie nationale de déploiement du biocontrôle, qui vise les agents et produits utilisant des mécanismes naturels dans le cadre de la lutte intégrée contre les ennemis des cultures. Ces agents et produits comprennent notamment les macro-organismes et les produits phytopharmaceutiques comprenant des macro-organismes, des médiateurs chimiques tels que les phéromones et des substances naturelles.
 
@@ -13303,7 +13261,7 @@ Le soutien au développement des produits de biocontrôle est un objectif partag
 
 Il est rappelé que des amendements similaires ont été rejetés ou retirés à l’Assemblée nationale lors de l’examen en première lecture de chacune des deux parties du présent projet de loi de finances. Les raisons qui avaient alors justifié les positions défavorables de la commission des finances de l’Assemblée et du Gouvernement se retrouvent ici.
 
-● En premier lieu, le dispositif introduit une différence d’intensité du CIR en fonction de l’objet des dépenses de recherche, là où, dans le cadre de ce crédit d’impôt, les taux majorés dépendent de la localisation des exploitations.
+- En premier lieu, le dispositif introduit une différence d’intensité du CIR en fonction de l’objet des dépenses de recherche, là où, dans le cadre de ce crédit d’impôt, les taux majorés dépendent de la localisation des exploitations.
 
 Une telle distorsion ne semble pas opportune. Elle expose en outre le CIR à un risque juridique au regard du droit européen en matière d’aides d’État, compte tenu de l’intensité élevée de l’avantage et de sa sélectivité.
 
@@ -13311,7 +13269,7 @@ La majoration proposée pourrait également entraîner d’importants effets d�
 
 Par ailleurs, le taux actuel de 30 %, ou 50 % si l’exploitation est située en outre-mer, est généreux et constitue une incitation suffisamment forte pour engager des dépenses de développement de produits de biocontrôle.
 
-● En deuxième lieu, le plafond de dépenses fixé à 50 millions d’euros est très élevé – à titre de comparaison, celui du CII est de 400 000 euros.
+- En deuxième lieu, le plafond de dépenses fixé à 50 millions d’euros est très élevé – à titre de comparaison, celui du CII est de 400 000 euros.
 
 En outre, il n’est pas indiqué si ce plafond est apprécié annuellement, comme c’est le cas dans le cadre du CII, ou s’il est global et pluriannuel,
 
@@ -13324,9 +13282,9 @@ concernant tous les exercices que l’entreprise bénéficiaire aura ouverts ent
 
 Cette imprécision pourrait rendre délicate l’application effective du taux majoré.
 
-● En troisième lieu, en prévoyant l’application du taux majoré pendant six ans, le dispositif méconnaît le II de l’article 20 de la loi de programmation des finances publiques pour les années 2018 à 2022, qui limite à quatre ans les créations et extensions de dépenses fiscales 2022 (1).
+- En troisième lieu, en prévoyant l’application du taux majoré pendant six ans, le dispositif méconnaît le II de l’article 20 de la loi de programmation des finances publiques pour les années 2018 à 2022, qui limite à quatre ans les créations et extensions de dépenses fiscales 2022 (1).
 
-● Enfin, des actions ambitieuses sont conduites pour favoriser des modes de production et des outils et techniques qui préservent l’environnement.
+- Enfin, des actions ambitieuses sont conduites pour favoriser des modes de production et des outils et techniques qui préservent l’environnement.
 
 Le renforcement du crédit d’impôt en faveur de l’agriculture biologique prévu à l’article 244 quater L du CGI résultant de l’article 96 de la loi de finances pour 2018 (2) s’inscrit dans cette volonté.
 
@@ -13336,7 +13294,7 @@ Cette nouvelle impulsion, traduite à travers un plan Écophyto II+, prévoit no
 
 Sous l’angle financier, est prévue l’ouverture de 71 millions d’euros par an pour les actions de recherche et le déploiement de collectifs d’agriculteurs. Le Grand plan d’investissement devrait en outre être mobilisé pour accompagner les priorités identifiées dans le cadre du plan Écophyto II+, tandis que 30 millions d’euros devraient être consacrés à un programme de recherche.
 
-● Compte tenu de tous ces éléments, le Rapporteur général propose de supprimer le présent article.
+- Compte tenu de tous ces éléments, le Rapporteur général propose de supprimer le présent article.
 
 * *     *
 
@@ -13357,13 +13315,13 @@ A.  ÉTAT DU DROIT
 
 Le CIR, prévu à l’article 244 quater B du CGI, a été présenté dans les commentaires des articles précédents, auxquels il est renvoyé. Ne seront ici évoqués que les éléments relatifs au dispositif prévu par le présent article.
 
-● En application du dernier alinéa du II de l’article 244 quater B, les dépenses ouvrant droit au CIR doivent correspondre à des opérations de recherche localisées en France ou dans un autre État membre de l’Union européenne ou d’un État partie à l’accord sur l’EEE lié à la France par une convention en vue de lutter contre la fraude et l’évasion fiscales.
+- En application du dernier alinéa du II de l’article 244 quater B, les dépenses ouvrant droit au CIR doivent correspondre à des opérations de recherche localisées en France ou dans un autre État membre de l’Union européenne ou d’un État partie à l’accord sur l’EEE lié à la France par une convention en vue de lutter contre la fraude et l’évasion fiscales.
 
 Échappent à cette condition de territorialité les dépenses de veille technologique ainsi que les frais de dépense, de prise et de maintenance de brevets et de certificats d’obtention végétale.
 
 Les dépenses ainsi réalisées à l’étranger ne doivent cependant pas être rattachées à un établissement stable, puisqu’elles doivent, pour être prises en compte dans l’assiette du CIR, être retenues dans la détermination du résultat imposable de l’entreprise.
 
-● L’éligibilité au CIR des dépenses réalisées à l’étranger résulte de l’article 45 de la seconde loi de finances rectificative pour 2004 (1). Jusque-là, les dépenses éligibles étaient celles réalisées en France.
+- L’éligibilité au CIR des dépenses réalisées à l’étranger résulte de l’article 45 de la seconde loi de finances rectificative pour 2004 (1). Jusque-là, les dépenses éligibles étaient celles réalisées en France.
 
 L’extension faite par la loi de finances rectificative pour 2004 s’est révélée d’autant plus opportune que la Cour de justice des Communautés européennes (CJCE), dans une décision Laboratoires Fournier rendue le 10 mars 2005, a déclaré contraires au droit européen, en l’occurrence à la libre prestation de services, les dispositions antérieures régissant le CIR qui réservaient le bénéfice de l’avantage aux seules opérations de recherche réalisées en France (2).
 
@@ -13388,7 +13346,7 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Le souci d’éviter des pratiques fiscales contestables auxquelles certaines entreprises peuvent se livrer est unanimement partagé. Toutefois, le dispositif proposé par le Sénat présente d’importants risques juridiques, n’apparaît pas opportun dans son économie générale et semble contenir des imprécisions dommageables.
 
-● En premier lieu, ainsi qu’il a été vu, le droit européen fait obstacle à des dispositifs nationaux réservant le bénéfice d’un avantage fiscal aux seules dépenses réalisées dans le pays concerné, la solution dégagée par la Cour de justice dans la décision Laboratoires Fournier concernant très précisément le CIR français.
+- En premier lieu, ainsi qu’il a été vu, le droit européen fait obstacle à des dispositifs nationaux réservant le bénéfice d’un avantage fiscal aux seules dépenses réalisées dans le pays concerné, la solution dégagée par la Cour de justice dans la décision Laboratoires Fournier concernant très précisément le CIR français.
 
 Eu égard aux exigences liées à la libre prestation de service et à la liberté d’établissement, le fait d’exclure le bénéfice du CIR de façon rétroactive à des entreprises qui quitteraient le territoire français pour s’installer ailleurs semble difficilement compatible avec le traité sur le fonctionnement de l’Union européenne : l’article introduit une entrave à ces libertés, dont la philosophie peut s’entendre dans l’absolu mais qui paraît difficilement justifiable juridiquement.
 
@@ -13401,15 +13359,15 @@ Compte tenu de la rédaction relativement imprécise du dispositif, ce dernier p
 
 établie en France les dépenses qu’elle engage ultérieurement dans l’Union européenne, si des activités de recherche y étaient conduites sans constituer pour autant un établissement stable, solution qui serait manifestement contraire à celle posée par la Cour en 2005.
 
-● En deuxième lieu, du fait de sa rédaction et de son économie générale, le présent article pourrait conduire à la situation paradoxale de priver une entreprise du CIR obtenu au titre de dépenses engagées en France, si elle ne maintient pas ses activités dans le délai imparti, tout en permettant l’octroi du CIR aux entreprises sous-traitant des dépenses de recherche à l’étranger. Cela paraît pourtant à rebours de l’objectif des auteurs de l’amendement dont l’adoption a conduit au présent article, qui est d’exiger une présence suffisante en France pour justifier l’obtention de l’avantage fiscal.
+- En deuxième lieu, du fait de sa rédaction et de son économie générale, le présent article pourrait conduire à la situation paradoxale de priver une entreprise du CIR obtenu au titre de dépenses engagées en France, si elle ne maintient pas ses activités dans le délai imparti, tout en permettant l’octroi du CIR aux entreprises sous-traitant des dépenses de recherche à l’étranger. Cela paraît pourtant à rebours de l’objectif des auteurs de l’amendement dont l’adoption a conduit au présent article, qui est d’exiger une présence suffisante en France pour justifier l’obtention de l’avantage fiscal.
 
 Plus généralement, le fait que l’entreprise ne maintienne pas ses activités en France dans un délai pouvant aller jusqu’à près de quatre ans après l’engagement des dépenses de recherche et développement ne paraît pas forcément justifier la reprise du CIR. Une telle entreprise, en effet, a très bien pu obtenir son CIR au titre d’un exercice donné grâce à des dépenses exclusivement engagées sur le territoire français, témoignant d’une présence suffisante et d’un lien indéniable avec le pays. Son départ ultérieur ne peut remettre en cause cela, ni les effets positifs que ses dépenses auront eus sur l’emploi et l’activité en France.
 
-● En troisième lieu, il est rappelé que les créances de CIR sont couvertes par le droit de propriété, constitutionnellement garanti. Y porter atteinte présente un risque de censure de la part du Conseil constitutionnel.
+- En troisième lieu, il est rappelé que les créances de CIR sont couvertes par le droit de propriété, constitutionnellement garanti. Y porter atteinte présente un risque de censure de la part du Conseil constitutionnel.
 
 Or, eu égard aux conditions de reprise rétroactive de ces créances que prévoit le présent article, ce dernier s’expose à un tel risque. En effet, la reprise n’apparaît pas proportionnée à la finalité du CIR ni à l’objectif de lutte contre la fraude et l’évasion fiscales, dans la mesure où elle pourrait concerner des entreprises qui ont effectivement engagé des dépenses de recherche en France.
 
-● En quatrième lieu, le dispositif adopté par le Sénat ne paraît pas suffisamment précis.
+- En quatrième lieu, le dispositif adopté par le Sénat ne paraît pas suffisamment précis.
 
 D’une part, que faut-il entendre par le maintien en France de l’activité de l’entreprise ? Cela porte-il sur les seules activités de recherche susceptibles d’ouvrir droit au CIR ou, au contraire, est-ce l’ensemble de l’activité économique de l’entreprise qui est visé ? Dans l’hypothèse d’une délocalisation ou d’une cessation d’activité partielle, doit-on considérer que l’engagement pris est méconnu ?
 
@@ -13426,11 +13384,11 @@ Enfin, l’emploi des termes de « réduction d’impôt » dans la partie du di
 
 Certes, il est possible de comprendre qu’est visée la reprise du montant d’impôt économisé grâce au CIR, mais ce dernier, comme son appellation l’indique, est un crédit d’impôt, non une réduction d’impôt, et peut donc conduire, s’il excède le montant d’impôt dû, à ce que l’entreprise perçoive une somme en plus de l’effacement de son impôt.
 
-● En cinquième et dernier lieu, mettre en place un tel dispositif général pour contrer des comportements de certaines entreprises peut être vu comme démesuré.
+- En cinquième et dernier lieu, mettre en place un tel dispositif général pour contrer des comportements de certaines entreprises peut être vu comme démesuré.
 
 Comme l’indiquait le Gouvernement en séance au Sénat, la très grande majorité des bénéficiaires du CIR sont des PME, non des groupes multinationaux (1). Le risque est donc grand de pénaliser surtout ces PME.
 
-● En conséquence, à l’aune de tous ces éléments, le Rapporteur général propose de supprimer cet article.
+- En conséquence, à l’aune de tous ces éléments, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -13447,11 +13405,11 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Le CIR, consacré à l’article 244 quater B du CGI, consiste en un crédit d’impôt dont le taux est fixé à 30 % pour les dépenses de recherche éligibles engagées par les entreprises si ces dépenses n’excèdent pas 100 millions d’euros, et à 5 % pour la fraction de dépenses qui excède ce montant. Pour les exploitations situées dans un département d’outre-mer, le taux de 30 % est majoré à 50 %.
+- Le CIR, consacré à l’article 244 quater B du CGI, consiste en un crédit d’impôt dont le taux est fixé à 30 % pour les dépenses de recherche éligibles engagées par les entreprises si ces dépenses n’excèdent pas 100 millions d’euros, et à 5 % pour la fraction de dépenses qui excède ce montant. Pour les exploitations situées dans un département d’outre-mer, le taux de 30 % est majoré à 50 %.
 
 La liste des dépenses éligibles est fixée au II de cet article. Certaines dépenses, telles que les rémunérations des jeunes docteurs ou les dépenses de sous-traitance de travaux de recherche auprès d’organismes publics, font l’objet d’une prise en compte à hauteur de 200 % de leur montant, dans un but incitatif.
 
-● Le g du même II rend éligible au CIR les dépenses de normalisation afférentes aux produits de l’entreprise.
+- Le g du même II rend éligible au CIR les dépenses de normalisation afférentes aux produits de l’entreprise.
 
 La normalisation, ainsi que la définit l’article premier du décret du 16 juin 2009, consiste à « fournir des documents de référence élaborés de manière consensuelle par toutes les parties intéressées, portant sur des règles, des caractéristiques, des recommandations ou des exemples de bonnes pratiques, relatives à des produits, à des services, à des méthodes, à des processus ou à des organisations » et vise à « encourager le développement économique et l’innovation tout en prenant en compte des objectifs de développement durable » (1).
 
@@ -13480,19 +13438,19 @@ II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 La participation des entreprises aux travaux des instances de normalisation est un enjeu important, mais le doublement du volume de dépenses de normalisation retenues dans l’assiette du CIR ne paraît pas la meilleure réponse à apporter.
 
-● En premier lieu, comme toutes les dépenses exposées dans l’intérêt de l’entreprise, les frais afférents à la participation aux réunions des organes de normalisation sont déductibles de l’assiette fiscale.
+- En premier lieu, comme toutes les dépenses exposées dans l’intérêt de l’entreprise, les frais afférents à la participation aux réunions des organes de normalisation sont déductibles de l’assiette fiscale.
 
 Le fait que ces dépenses, même pour la moitié de leur montant, permettent en supplément de bénéficier du CIR, témoigne de la volonté des pouvoirs publics de soutenir une culture de la normalisation auprès des entreprises françaises, notamment des PME.
 
 Plus généralement, l’outil fiscal n’est pas nécessairement le bon moyen de valoriser cette culture de la normalisation. Doubler le montant des dépenses de normalisation retenues dans le CIR, conduisant à augmenter le coût dans une ampleur non chiffrée de cette dépense fiscale qui dépasse déjà 6 milliards d’euros, n’apparaît donc pas forcément opportun pour atteindre cet objectif.
 
-● En second lieu, il existe plusieurs dispositifs d’aides non fiscales à la normalisation, tout particulièrement pour les PME.
+- En second lieu, il existe plusieurs dispositifs d’aides non fiscales à la normalisation, tout particulièrement pour les PME.
 
 Ainsi, la direction générale des entreprises peut prendre à sa charge la moitié des dépenses engagées par des PME qui se sont regroupées pour participer aux travaux d’instances européennes et internationales de normalisation.
 
 Bpifrance peut également offrir aux PME un soutien financier concernant les démarches de normalisation qu’elles entreprennent, lorsque ces démarches sont liées à un projet d’innovation. Ces aides prennent la forme d’avances récupérables ou de prêts (prêt innovation de Bpifrance).
 
-● Dans ces conditions, le Rapporteur général propose de supprimer le présent article.
+- Dans ces conditions, le Rapporteur général propose de supprimer le présent article.
 
 (1) Amendement II-775 rect. de Mme Lamure.
 
@@ -13513,11 +13471,11 @@ A.  ÉTAT DU DROIT
 
 Première dépense fiscale à destination des entreprises après le crédit d’impôt pour la compétitivité et l’emploi (CICE) (1), le CIR, consacré à l’article 244 quater B du CGI, permet aux entreprises soumises à l’IS ou imposées d’après un régime réel d’obtenir un avantage fiscal au titre des dépenses de recherche qu’elles engagent.
 
-● Ce crédit d’impôt est égal à 30 % des dépenses éligibles jusqu’à un plafond de 100 millions d’euros de dépenses, le taux étant ramené à 5 % au-delà. Le taux de droit commun de 30 % est majoré à 50 % pour les exploitations situées dans des départements d’outre-mer, l’article 55 vicies du présent projet de loi de finances proposant l’extension de ce taux majoré à la Corse.
+- Ce crédit d’impôt est égal à 30 % des dépenses éligibles jusqu’à un plafond de 100 millions d’euros de dépenses, le taux étant ramené à 5 % au-delà. Le taux de droit commun de 30 % est majoré à 50 % pour les exploitations situées dans des départements d’outre-mer, l’article 55 vicies du présent projet de loi de finances proposant l’extension de ce taux majoré à la Corse.
 
 Les dépenses éligibles sont mentionnées au II de l’article 244 quater B, qui précise également leurs modalités de prise en compte. Certaines de ces dépenses, telles que les rémunérations versées à des titulaires de doctorat pendant les vingt-quatre premiers mois suivant leur recrutement en contrat à durée indéterminée, sont retenues dans l’assiette du CIR pour le double de leur montant réel en application du 3° du c du II de l’article 244 quater B. L’objectif de cette majoration est d’inciter les entreprises à recruter de jeunes docteurs.
 
-● Le III bis de cet article impose aux entreprises qui engagent plus de 100 millions d’euros de dépenses éligibles au CIR de joindre à leur déclaration tendant au bénéfice du crédit d’impôt une documentation décrivant les travaux en cours, leur état d’avancement, les moyens employés et leur localisation.
+- Le III bis de cet article impose aux entreprises qui engagent plus de 100 millions d’euros de dépenses éligibles au CIR de joindre à leur déclaration tendant au bénéfice du crédit d’impôt une documentation décrivant les travaux en cours, leur état d’avancement, les moyens employés et leur localisation.
 
 (1) Son coût est évalué à 6,2 milliards d’euros pour 2019 (Évaluations des voies et moyens du présent projet de loi de finances, tome II : Dépenses fiscales).
 
@@ -13557,7 +13515,7 @@ III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
 Le fait que le Sénat supprime l’article est cohérent avec sa position lors de l’examen du projet de loi de finances pour 2018, dans la mesure où, déjà à l’invitation de sa commission des finances, il avait supprimé l’article 44 sexies de ce texte qui introduisait le complément documentaire qu’élargit le présent article et qui allait devenir l’article 95 de la loi de finances pour 2018.
 
-● Ainsi que le Rapporteur général avait pu l’indiquer dans le rapport fait au titre de l’examen en nouvelle lecture du projet de loi de finances pour 2018, la finalité de l’obligation documentaire et du rapport annuel est d’améliorer l’information, non seulement du Parlement, mais aussi de l’administration fiscale et de celle en charge de la recherche (2).
+- Ainsi que le Rapporteur général avait pu l’indiquer dans le rapport fait au titre de l’examen en nouvelle lecture du projet de loi de finances pour 2018, la finalité de l’obligation documentaire et du rapport annuel est d’améliorer l’information, non seulement du Parlement, mais aussi de l’administration fiscale et de celle en charge de la recherche (2).
 
 Le sujet particulier des jeunes docteurs est sensible à double titre :
 
@@ -13565,9 +13523,7 @@ Le sujet particulier des jeunes docteurs est sensible à double titre :
 
 - d’autre part, les considérations budgétaires militent pour une information exhaustive sur des dépenses prises en compte à hauteur de 200 % dans le calcul du CIR.
 
-● D’une manière générale, disposer de la meilleure information possible sur l’utilisation que font les entreprises d’une dépense fiscale dont le coût annuel
-
-(1) M. Albéric de Montgolfier, Rapport sur le projet de loi de finances, adopté par l’Assemblée nationale, pour
+- D’une manière générale, disposer de la meilleure information possible sur l’utilisation que font les entreprises d’une dépense fiscale dont le coût annuel (1) M. Albéric de Montgolfier, Rapport sur le projet de loi de finances, adopté par l’Assemblée nationale, pour
 
 2019, tome III, volume 1 : Examen des articles, Sénat, session ordinaire de 2018-2019, n° 147, 22 novembre 2018, pages 263-265. (2) Joël Giraud, Rapport, en nouvelle lecture, sur le projet de loi de finances pour 2018 modifié par le Sénat,
 
@@ -13580,7 +13536,7 @@ est supérieur à 6 milliards d’euros ne paraît pas aberrant, point de vue d�
 
 L’élargissement du périmètre des entreprises concernées par la documentation prévue au III bis de l’article 244 quater B du CGI est, au demeurant, de nature à renforcer la pertinence des données sur la base desquelles le Gouvernement établit le rapport annuel.
 
-● Enfin, si l’abaissement du seuil est important, le nouveau périmètre de l’obligation documentaire ne concernera en réalité pas un nombre excessif d’entreprises, ainsi qu’il a été vu : environ 1 000, à comparer aux 22 993 bénéficiaires du CIR en 2017 et aux 3,4 millions d’entreprises en France. Il s’agit au demeurant d’entreprises qui peuvent, sans difficulté, faire face à cette nouvelle documentation.
+- Enfin, si l’abaissement du seuil est important, le nouveau périmètre de l’obligation documentaire ne concernera en réalité pas un nombre excessif d’entreprises, ainsi qu’il a été vu : environ 1 000, à comparer aux 22 993 bénéficiaires du CIR en 2017 et aux 3,4 millions d’entreprises en France. Il s’agit au demeurant d’entreprises qui peuvent, sans difficulté, faire face à cette nouvelle documentation.
 
 Le Gouvernement, qui avait jugé à l’Assemblée trop ample l’abaissement de 100 millions à un million d’euros, avait d’ailleurs qualifié le relèvement à 2 millions d’euros de « modification très opportune », conduisant à son avis favorable (2).
 
@@ -13596,9 +13552,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Créé par la dernière loi de finances rectificative pour 2012 (3) et consacré à l’article 244 quater C du CGI, le CICE est assis sur les rémunérations brutes qui
-
-(1) Albéric de Montgolfier, rapport précité, page 264. (2) Assemblée nationale, XVe législature, session ordinaire de 2018-2019, compte rendu intégral, troisième séance du jeudi 15 novembre 2018. (3) Loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, article 66.
+- Créé par la dernière loi de finances rectificative pour 2012 (3) et consacré à l’article 244 quater C du CGI, le CICE est assis sur les rémunérations brutes qui (1) Albéric de Montgolfier, rapport précité, page 264. (2) Assemblée nationale, XVe législature, session ordinaire de 2018-2019, compte rendu intégral, troisième séance du jeudi 15 novembre 2018. (3) Loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, article 66.
 
 <!-- p. 490 -->
 <!-- entete-page: — 490 — -->
@@ -13613,7 +13567,7 @@ Depuis 2015, le taux du CICE fait l’objet d’une majoration au titre des rém
 
 - il est fixé à 9 % pour les rémunérations versées à compter de 2016.
 
-● L’article 86 de la loi de finances pour 2018 précitée supprime le CICE pour les rémunérations versées à compter du 1er janvier 2019, l’outil étant remplacé par des allégements pérennes de cotisations sociales patronales prévus par l’article 9 de la loi de financement de la sécurité sociale pour 2018 (2) :
+- L’article 86 de la loi de finances pour 2018 précitée supprime le CICE pour les rémunérations versées à compter du 1er janvier 2019, l’outil étant remplacé par des allégements pérennes de cotisations sociales patronales prévus par l’article 9 de la loi de financement de la sécurité sociale pour 2018 (2) :
 
 - une diminution de 6 points des cotisations d’assurance maladie dues par les employeurs au titre des rémunérations qui n’excèdent pas 2,5 SMIC, constituant un « équivalent CICE » ;
 
@@ -13621,9 +13575,7 @@ Depuis 2015, le taux du CICE fait l’objet d’une majoration au titre des rém
 
 La transformation du CICE en allégements de charges sociales tend à renforcer le soutien public aux entreprises en remplaçant un crédit d’impôt, dont les modalités d’imputation conduisaient à un décalage temporel entre le versement des rémunérations et la perception de l’avantage fiscal pouvant aller jusqu’à cinq ans, par des avantages sociaux contemporains au versement des rémunérations sur lesquelles ils sont assis. Il est renvoyé au commentaire de l’article 42 du projet de loi de finances pour 2018 pour une présentation complète du CICE et de sa transformation en allégements de charges sociales (3).
 
-● Dans le Département de Mayotte, le taux des cotisations d’assurance maladie est de 3 % jusqu’en 2022 (il augmentera progressivement à compter de 2023) et celui des cotisations d’assurance chômage est de 2,8 %. Par ailleurs, les employeurs de cette collectivité ne versent pas de cotisations au titre du régime de retraite complémentaire. (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, article 86. (2) Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018. (3) Joël Giraud, Rapport sur le projet de loi de finances pour 2018, tome III : Examen de la seconde partie du
-
-projet de loi de finances, Assemblée nationale, XVe législature, n° 273, 11 octobre 2017, pages 180-215.
+- Dans le Département de Mayotte, le taux des cotisations d’assurance maladie est de 3 % jusqu’en 2022 (il augmentera progressivement à compter de 2023) et celui des cotisations d’assurance chômage est de 2,8 %. Par ailleurs, les employeurs de cette collectivité ne versent pas de cotisations au titre du régime de retraite complémentaire. (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, article 86. (2) Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018. (3) Joël Giraud, Rapport sur le projet de loi de finances pour 2018, tome III : Examen de la seconde partie du projet de loi de finances, Assemblée nationale, XVe législature, n° 273, 11 octobre 2017, pages 180-215.
 
 <!-- p. 491 -->
 <!-- entete-page: — 491 — -->
@@ -13711,9 +13663,7 @@ L’Assemblée nationale a adopté, avec l’avis favorable du Gouvernement, plu
 
 - un amendement de la commission des finances et un amendement identique de notre collègue Daniel Labaronne (3) (LaREM) repoussant d’un mois les délais laissés aux artisans pour informer leur propriétaire et les délais laissés aux propriétaires pour informer l’administration fiscale sur le fait que leur local n’est plus considéré comme industriel et que la méthode de calcul de la valeur locative sera la méthode tarifaire applicable aux locaux professionnels ;
 
-- un amendement du Rapporteur général et un amendement de notre collègue Daniel Labaronne (LaREM) (4) visant à inscrire un dispositif limité de
-
-(1) Amendements II-1978 de la commission des finances, II-1741 de M. de Courson, II-2325 de Mme Pires
+- un amendement du Rapporteur général et un amendement de notre collègue Daniel Labaronne (LaREM) (4) visant à inscrire un dispositif limité de (1) Amendements II-1978 de la commission des finances, II-1741 de M. de Courson, II-2325 de Mme Pires
 
 Beaune et II-2480 de M. Labaronne. (2) Amendement II-1983 de la commission des finances. (3) Amendements II-1986 de la commission des finances et II-2479 de M. Labaronne. (4) Amendements II-2271 de M. Giraud et II-2477 de M. Labaronne.
 
@@ -13848,9 +13798,9 @@ B.  DISPOSITIF PROPOSÉ
 
 Le présent article a été introduit par le Sénat à la suite de l’adoption d’un amendement du Gouvernement ayant recueilli un avis de sagesse de la commission des finances motivé par l’absence de temps pour examiner le dispositif proposé (3). Il a trois objets.
 
-● D’une part, il proroge pour trois ans la réduction d’impôt, qui pourra bénéficier aux personnes effectuant au capital des entreprises de presse des souscriptions jusqu’au 31 décembre 2021.
+- D’une part, il proroge pour trois ans la réduction d’impôt, qui pourra bénéficier aux personnes effectuant au capital des entreprises de presse des souscriptions jusqu’au 31 décembre 2021.
 
-● D’autre part, il apporte des précisions tendant à encadrer le dispositif s’agissant des versements faits au profit des sociétés d’« amis » ou de « lecteurs » à compter du 1er janvier 2019, afin que ces versements bénéficient de manière effective aux entreprises de presse.
+- D’autre part, il apporte des précisions tendant à encadrer le dispositif s’agissant des versements faits au profit des sociétés d’« amis » ou de « lecteurs » à compter du 1er janvier 2019, afin que ces versements bénéficient de manière effective aux entreprises de presse.
 
 En effet, en l’état de sa rédaction, l’article 199 terdecies-0 C du CGI n’exige pas que les versements que les contribuables font à de telles sociétés bénéficient in fine aux entreprises de presse, qui sont pourtant l’objet de la dépense fiscale.
 
@@ -13869,7 +13819,7 @@ Le contribuable personne physique percevra la réduction d’impôt au titre de 
 
 Le présent article prévoit également d’étendre l’exigence de conservation des titres de l’entreprise de presse pendant cinq ans, qui pèse actuellement sur le contribuable personne physique, à la société d’« amis » ou de « lecteurs » en modifiant le 3 de l’article 199 terdecies-0 C.
 
-● Enfin, le présent article subordonne le bénéfice de la réduction d’impôt au respect du règlement européen du 18 décembre 2013 relatif aux aides de minimis (1).
+- Enfin, le présent article subordonne le bénéfice de la réduction d’impôt au respect du règlement européen du 18 décembre 2013 relatif aux aides de minimis (1).
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -14391,9 +14341,7 @@ L’article procède à plusieurs aménagements de la taxe de séjour, afin nota
 
 - un renforcement des sanctions en cas d’absence de déclaration, d’absence de collecte ou encore d’absence de reversement de la taxe de séjour dans les délais impartis : il est désormais prévu de permettre une gradation pour que la sanction puisse aller jusqu’à 12 500 euros. Il reviendra à la commune de saisir le juge d’instance, qui tranchera en fonction de la gravité des faits et du type de structure concerné ;
 
-- une sécurisation des procédures de contrôle applicables aux plateformes en ligne : les communes pourront désormais mettre en demeure les plateformes du
-
-(1) Amendement II-1995 de la commission des finances. (2) Joël Giraud et Cendra Motin, Rapport d’information sur l’application des mesures fiscales, Assemblée nationale, XVe législature, n° 1172, 18 juillet 2018 (lien).
+- une sécurisation des procédures de contrôle applicables aux plateformes en ligne : les communes pourront désormais mettre en demeure les plateformes du (1) Amendement II-1995 de la commission des finances. (2) Joël Giraud et Cendra Motin, Rapport d’information sur l’application des mesures fiscales, Assemblée nationale, XVe législature, n° 1172, 18 juillet 2018 (lien).
 
 <!-- p. 525 -->
 <!-- entete-page: — 525 — -->
@@ -14902,7 +14850,7 @@ Destinés à soutenir et valoriser le travail des librairies indépendantes dans
 
 Ces labels sont consacrés aux articles 1er (label LIR) et 2 (label LR) du décret du 23 août 2011 relatif au label de librairie de référence et au label de librairie indépendante de référence (1).
 
-● L’attribution du label LIR est ouverte aux établissements relevant d’une PME dont au moins la moitié du capital est détenue, de façon directe ou indirecte, par des personnes physiques et qui n’est pas liée à une autre entreprise par un contrat de franchise.
+- L’attribution du label LIR est ouverte aux établissements relevant d’une PME dont au moins la moitié du capital est détenue, de façon directe ou indirecte, par des personnes physiques et qui n’est pas liée à une autre entreprise par un contrat de franchise.
 
 Cette attribution suppose la satisfaction par l’établissement des conditions suivantes :
 
@@ -14916,7 +14864,7 @@ Cette attribution suppose la satisfaction par l’établissement des conditions 
 
 - proposer toute l’année une animation culturelle régulière et de qualité.
 
-● Le label LR, quant à lui, est attribué aux établissements qui remplissent les conditions prévues pour le label LIR relatives à la libre accessibilité des locaux, à la diversité de l’offre de titres et à l’animation culturelle, et qui :
+- Le label LR, quant à lui, est attribué aux établissements qui remplissent les conditions prévues pour le label LIR relatives à la libre accessibilité des locaux, à la diversité de l’offre de titres et à l’animation culturelle, et qui :
 
 - réalisent avec la vente de livres neufs au détail une certaine fraction de leur chiffre d’affaires, variable selon la nature de l’activité ;
 
@@ -14941,7 +14889,7 @@ B.  DISPOSITIF PROPOSÉ
 
 Le présent article résulte de l’adoption par l’Assemblée nationale d’un amendement de nos collègues du groupe Modem, dont la première signataire était notre collègue Sarah El Haïry et qui a fait l’objet d’avis favorables de la commission et du Gouvernement (2).
 
-● Il introduit dans le CGI, après l’article 1464 I, un nouvel article 1464 I bis prévoyant une exonération facultative de CFE, sur délibération des organes compétents des communes et des EPCI à fiscalité propre, en faveur de certaines librairies qui ne disposent pas du label LIR.
+- Il introduit dans le CGI, après l’article 1464 I, un nouvel article 1464 I bis prévoyant une exonération facultative de CFE, sur délibération des organes compétents des communes et des EPCI à fiscalité propre, en faveur de certaines librairies qui ne disposent pas du label LIR.
 
 Sont concernés par ce dispositif :
 
@@ -14962,7 +14910,7 @@ Le présent article subordonne la nouvelle exonération mise en place au respect
 
 Il étend également cette exigence de respecter le RGEC à l’exonération en faveur des librairies disposant du label LIR prévue à l’article 1464 I du CGI, jusque-là subordonnée au respect du règlement du 18 décembre 2013 relatif aux aides de minimis (3).
 
-● La nouvelle exonération s’appliquera à compter des impositions établies au titre de 2019, en application du II du présent article.
+- La nouvelle exonération s’appliquera à compter des impositions établies au titre de 2019, en application du II du présent article.
 
 Pour permettre son effectivité dès 2019, le III de l’article prévoit que les organes délibérants compétents ont jusqu’au 21 janvier 2019 pour délibérer, là où en principe ce type de délibérations doit être pris avant le 1er octobre d’une année N pour s’appliquer en N + 1, ainsi qu’en dispose le I de l’article 1639 A bis du CGI.
 
@@ -15195,9 +15143,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR L’ASSEMBLÉE NATIONALE
 
 A.  ÉTAT DU DROIT
 
-● Offrant aux contribuables résidant en France au sens de l’article 4 B du CGI un crédit d’impôt sur le revenu au titre des dépenses effectivement supportées pour l’amélioration de la qualité environnementale et pour la rénovation énergétique de leur logement, que ceux-ci soient propriétaires, locataires ou occupants à titre gratuit de leur habitation principale, le CITE, dont les évolutions et principales caractéristiques ont fait l’objet de plusieurs développements récents,
-
-(1) Arrêté du 23 mars 2017 fixant la liste des aérodromes et groupements d’aérodromes et le tarif de la taxe d’aéroport applicable sur chacun d’entre eux ainsi que le tarif de la majoration de la taxe d’aéroport (lien).
+- Offrant aux contribuables résidant en France au sens de l’article 4 B du CGI un crédit d’impôt sur le revenu au titre des dépenses effectivement supportées pour l’amélioration de la qualité environnementale et pour la rénovation énergétique de leur logement, que ceux-ci soient propriétaires, locataires ou occupants à titre gratuit de leur habitation principale, le CITE, dont les évolutions et principales caractéristiques ont fait l’objet de plusieurs développements récents, (1) Arrêté du 23 mars 2017 fixant la liste des aérodromes et groupements d’aérodromes et le tarif de la taxe d’aéroport applicable sur chacun d’entre eux ainsi que le tarif de la majoration de la taxe d’aéroport (lien).
 
 <!-- p. 555 -->
 <!-- entete-page: — 555 — -->
@@ -15210,7 +15156,7 @@ Le montant de l’avantage fiscal est soumis à un plafond pluriannuel s’élev
 
 Le CITE compte pour la détermination du plafond global des avantages fiscaux prévu à l’article 200-0 A du CGI.
 
-● Initialement bordée au 31 décembre 2015, la période d’application du CITE a été prorogée à plusieurs reprises depuis 2015 et, récemment, par la loi de finances pour 2018 (4). À cette occasion, la liste des équipements éligibles et les conditions associées à l’avantage fiscal ont également été modifiées, témoignant de la volonté de recentrer le dispositif sur les matériaux et équipements présentant « le meilleur rapport coût-bénéfice environnemental » (5).
+- Initialement bordée au 31 décembre 2015, la période d’application du CITE a été prorogée à plusieurs reprises depuis 2015 et, récemment, par la loi de finances pour 2018 (4). À cette occasion, la liste des équipements éligibles et les conditions associées à l’avantage fiscal ont également été modifiées, témoignant de la volonté de recentrer le dispositif sur les matériaux et équipements présentant « le meilleur rapport coût-bénéfice environnemental » (5).
 
 Ont ainsi été exclus du bénéfice du CITE les chaudières à fioul à très haute performance ainsi que des fenêtres, volets isolants et portes. L’exclusion des premières, qui représentent 10 % des chaudières actuellement éligibles, s’inscrit dans le prolongement du Plan climat présenté par le ministre d’État de la transition écologique et solidaire, qui vise notamment à mettre fin à l’utilisation des énergies fossiles. Les considérations qui président à l’exclusion du champ des dépenses éligibles des matériaux isolants ont trait à l’efficience de la dépense fiscale afférente, les différentes évaluations indiquant que leur efficacité du point de vue des économies d’énergie n’est pas probante (6).
 
@@ -15263,7 +15209,7 @@ Par conséquent, le présent article prévoit de proroger d’un an supplémenta
 
 C.  DISPOSITIF MODIFIÉ
 
-● À l’initiative du Gouvernement, l’Assemblée nationale a adopté, avec un avis favorable à titre personnel du Rapporteur général, un amendement étendant le champ du CITE aux dépenses engagées entre le 1er janvier 2019 et le 31 décembre 2019 au titre des coûts de main-d’œuvre associés à l’installation d’équipements de chauffage utilisant des énergies renouvelables ainsi qu’au titre de la dépose d’une cuve à fioul.
+- À l’initiative du Gouvernement, l’Assemblée nationale a adopté, avec un avis favorable à titre personnel du Rapporteur général, un amendement étendant le champ du CITE aux dépenses engagées entre le 1er janvier 2019 et le 31 décembre 2019 au titre des coûts de main-d’œuvre associés à l’installation d’équipements de chauffage utilisant des énergies renouvelables ainsi qu’au titre de la dépose d’une cuve à fioul.
 
 L’avantage fiscal sera, dans le premier cas, calculé à partir du taux « normal » de 30 % et à partir d’un taux majoré de 50 % dans le second.
 
@@ -15271,13 +15217,13 @@ Visant à « inciter les ménages [aux revenus] modestes à se chauffer par le b
 
 Ce principe est toutefois tempéré par l’exception introduite s’agissant de la pose de l’échangeur de chaleur souterrain des pompes à chaleur géothermiques dont le coût ne sera pas pris en compte pour l’application du plafond précité.
 
-● Confirmant la position de la commission des finances, l’Assemblée nationale a adopté, avec un avis favorable du Gouvernement, un amendement de la commission adopté à l’initiative de M. Anthony Cellier (LaREM) et de plusieurs de ses collègues ainsi qu’un amendement identique de Mme Christine Pirès-Beaune et des membres du groupe socialiste et apparentés prévoyant la remise par le Gouvernement au Parlement, avant le 1er septembre 2019, d’un rapport sur la transformation du CITE en prime forfaitaire par type d’équipement ou de prestation.
+- Confirmant la position de la commission des finances, l’Assemblée nationale a adopté, avec un avis favorable du Gouvernement, un amendement de la commission adopté à l’initiative de M. Anthony Cellier (LaREM) et de plusieurs de ses collègues ainsi qu’un amendement identique de Mme Christine Pirès-Beaune et des membres du groupe socialiste et apparentés prévoyant la remise par le Gouvernement au Parlement, avant le 1er septembre 2019, d’un rapport sur la transformation du CITE en prime forfaitaire par type d’équipement ou de prestation.
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
 Le Sénat a adopté trois amendements, dont deux identiques, modifiant, en en étendant le champ d’application, le présent article.
 
-● À l’initiative de M. Daniel Gremillet (LR) et de plusieurs de ses collègues ainsi que de M. Yvon Collin (RDSE) et de plusieurs de ses collègues, le Sénat a adopté, contre l’avis du Gouvernement, deux amendements identiques ayant fait l’objet d’un sous-amendement de la commission des finances, visant à réintroduire dans le champ du CITE les dépenses engagées au titre de l’acquisition de matériaux d’isolation thermique de parois vitrées.
+- À l’initiative de M. Daniel Gremillet (LR) et de plusieurs de ses collègues ainsi que de M. Yvon Collin (RDSE) et de plusieurs de ses collègues, le Sénat a adopté, contre l’avis du Gouvernement, deux amendements identiques ayant fait l’objet d’un sous-amendement de la commission des finances, visant à réintroduire dans le champ du CITE les dépenses engagées au titre de l’acquisition de matériaux d’isolation thermique de parois vitrées.
 
 (1) Exposé sommaire de l’amendement II-2493. (2) Exposé sommaire de l’amendement II-2493.
 
@@ -15288,7 +15234,7 @@ Considérant que l’exclusion des fenêtres du champ du CITE, adoptée dans la 
 
 Le Sénat a donc réintroduit l’éligibilité au dispositif des fenêtres, à la condition que celles-ci viennent en remplacement de parois en simple vitrage, en conservant le taux de 15 % résultant des modifications apportées en loi de finances pour 2018 pour ces équipements et en prévoyant des plafonds de dépenses par paroi vitrée. Conscient que la détermination de tels plafonds relève du pouvoir réglementaire, le Rapporteur général a indiqué que ceux-ci pourraient, par exemple, être déterminés en fonction de la surface en mètre carré des parois vitrées.
 
-● Le Sénat a également adopté, à l’initiative de M. Daniel Gremillet (LR) et de plusieurs de ses collègues, avec un avis de sagesse de la commission des finances mais un avis défavorable du Gouvernement, un amendement supprimant les conditions de ressources dont le respect est requis pour bénéficier du CITE au titre de la dépose d’une cave à fioul et des coûts de main-d’œuvre pour l’installation d’équipements de chauffage utilisant des énergies renouvelables. Le Gouvernement a fait valoir, à l’appui de son avis défavorable, des considérations d’ordre budgétaire.
+- Le Sénat a également adopté, à l’initiative de M. Daniel Gremillet (LR) et de plusieurs de ses collègues, avec un avis de sagesse de la commission des finances mais un avis défavorable du Gouvernement, un amendement supprimant les conditions de ressources dont le respect est requis pour bénéficier du CITE au titre de la dépose d’une cave à fioul et des coûts de main-d’œuvre pour l’installation d’équipements de chauffage utilisant des énergies renouvelables. Le Gouvernement a fait valoir, à l’appui de son avis défavorable, des considérations d’ordre budgétaire.
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -15509,13 +15455,13 @@ Le Plan étudiant, présenté le 30 octobre 2017 par le Premier ministre, la min
 
 \1.  Les aides financières aux étudiants
 
-● En premier lieu, sont ouvertes des bourses sur critères sociaux (BSC) administrées par les centres régionaux des œuvres universitaires et scolaires (CROUS). Les BSC sont délivrées en fonction des revenus des parents, du nombre d’enfants et de l’éloignement du lieu d’étude par rapport au domicile familial.
+- En premier lieu, sont ouvertes des bourses sur critères sociaux (BSC) administrées par les centres régionaux des œuvres universitaires et scolaires (CROUS). Les BSC sont délivrées en fonction des revenus des parents, du nombre d’enfants et de l’éloignement du lieu d’étude par rapport au domicile familial.
 
 Pour l’année universitaire 2018-2019, le taux annuel sur dix mois des BSC varie entre 1 009 euros pour une bourse d’échelon 0 bis et 5 551 euros pour une bourse d’échelon 7 (1). Ces taux sont majorés pour les étudiants qui bénéficient du maintien de la bourse pendant les grandes vacances.
 
 Les étudiants boursiers sur critères sociaux bénéficient également d’une exonération des droits d’inscription et de la contribution vie étudiante et de campus, et sont prioritaires pour obtenir de la part du CROUS un logement.
 
-● En second lieu, les personnes répondant aux conditions d’éligibilité aux BSC peuvent bénéficier d’une aide spécifique annuelle dont le montant correspond à celui d’une BSC – avec laquelle l’aide n’est pas cumulable.
+- En second lieu, les personnes répondant aux conditions d’éligibilité aux BSC peuvent bénéficier d’une aide spécifique annuelle dont le montant correspond à celui d’une BSC – avec laquelle l’aide n’est pas cumulable.
 
 Sont également prévues des aides spécifiques ponctuelles en cas de situation grave survenant au cours de l’année universitaire, des aides au mérite et des soutiens à la mobilité internationale, tels que la bourse Erasmus + ou l’aide à la mobilité internationale d’un montant mensuel de 400 euros.
 
@@ -15556,7 +15502,7 @@ Le présent article a été introduit par le Sénat à la suite de l’adoption 
 
 Ce dernier consiste à créer, à travers un nouvel article 244 quater Z du CGI, un nouveau crédit d’impôt inspiré des crédits d’impôt « prêts à taux zéro » (PTZ) consacrés à l’article 244 quater U pour le financement de travaux d’amélioration de la performance énergétique des logements anciens (« Éco-PTZ »), et à l’article 244 quater V pour la première accession à la propriété (« PTZ+ »).
 
-● Le nouveau crédit d’impôt, au terme du I de l’article 244 quater Z, bénéficie aux établissements de crédit et sociétés de financement assujettis à l’IS ou l’IR ou à un impôt équivalent, et qui ont leur siège dans un État membre de l’Union européenne ou dans un État partie à l’accord sur l’EEE lié à la France par une convention permettant la lutte contre la fraude et l’évasion fiscales.
+- Le nouveau crédit d’impôt, au terme du I de l’article 244 quater Z, bénéficie aux établissements de crédit et sociétés de financement assujettis à l’IS ou l’IR ou à un impôt équivalent, et qui ont leur siège dans un État membre de l’Union européenne ou dans un État partie à l’accord sur l’EEE lié à la France par une convention permettant la lutte contre la fraude et l’évasion fiscales.
 
 Il est ouvert au titre des prêts ne portant pas intérêts, c’est-à-dire des PTZ, octroyés à un étudiant majeur ou à ses tuteurs, lorsqu’ils sont contractés « pour l’accès ou la poursuite pérenne » des études de l’étudiant.
 
@@ -15567,13 +15513,13 @@ enseignement supérieur et vie étudiante, Assemblée nationale, XVe législatur
 <!-- p. 568 -->
 <!-- entete-page: — 568 — -->
 
-● Le II de l’article 244 quater Z introduit par le présent article précise le montant du crédit d’impôt, qui est égal à l’écart entre les mensualités dues par l’étudiant et les montants perçus par l’établissement de crédit au titre d’un prêt similaire consenti à des conditions normales de taux. Le crédit d’impôt correspond donc aux intérêts théoriques auxquels l’établissement renonce.
+- Le II de l’article 244 quater Z introduit par le présent article précise le montant du crédit d’impôt, qui est égal à l’écart entre les mensualités dues par l’étudiant et les montants perçus par l’établissement de crédit au titre d’un prêt similaire consenti à des conditions normales de taux. Le crédit d’impôt correspond donc aux intérêts théoriques auxquels l’établissement renonce.
 
 Le dernier alinéa du même II prévoit que le crédit d’impôt fait naître au profit de son bénéficiaire une créance égale à son montant, qui est incessible et inaliénable. En conséquence, une éventuelle cession du contrat de prêt ne s’accompagnerait pas du transfert du crédit d’impôt au profit du cessionnaire. Par ailleurs, la créance ne peut être donnée en garantie.
 
 Cette créance est imposable au titre de l’exercice d’octroi du PTZ et des quatre exercices suivants : l’établissement de crédit doit réintégrer extra-comptablement de ses résultats un cinquième du montant de la créance au titre de chacun de ces cinq exercices.
 
-● En application du II du présent article, le nouveau crédit d’impôt s’appliquera à compter du 1er janvier 2020 pour une durée de trois ans – ce bornage temporel ayant été ajouté en séance pour éviter de méconnaître la loi de programmation des finances publiques pour les années 2018 à 2022 (1).
+- En application du II du présent article, le nouveau crédit d’impôt s’appliquera à compter du 1er janvier 2020 pour une durée de trois ans – ce bornage temporel ayant été ajouté en séance pour éviter de méconnaître la loi de programmation des finances publiques pour les années 2018 à 2022 (1).
 
 II.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
@@ -15581,7 +15527,7 @@ Le dispositif prévu au présent article vise à soutenir les étudiants en all�
 
 Il s’agit d’un objectif tout à fait louable et d’ailleurs partagé par le Gouvernement, ainsi qu’en témoignent le Plan étudiant présenté en octobre 2017 ou encore la loi du 8 mars 2018 relative à l’orientation et à la réussite des étudiants (ORE) (2). Cependant, plusieurs séries de raisons militent pour ne pas adopter ce dispositif.
 
-● En premier lieu, il n’est pas nécessairement opportun, pour soutenir les étudiants, de créer un avantage fiscal au bénéfice des établissements bancaires.
+- En premier lieu, il n’est pas nécessairement opportun, pour soutenir les étudiants, de créer un avantage fiscal au bénéfice des établissements bancaires.
 
 Par ailleurs, octroyer aux banques un avantage au titre des prêts octroyés aux étudiants risque de conduire à un effet d’aubaine considérable pour ces établissements, pour qui la clientèle estudiantine revêt un caractère stratégique dans la mesure où les prêts octroyés permettent de fidéliser les étudiants.
 
@@ -15594,7 +15540,7 @@ En outre, et comme il a été vu, il existe de très nombreux outils de soutien 
 
 étudiants devait être entreprise, il serait plus pertinent qu’elle prenne la forme d’un renforcement et d’un développement des outils existants, plutôt que de passer par un crédit d’impôt au profit des banques.
 
-● En deuxième lieu, le coût du dispositif constitue un obstacle non négligeable. Cette question a été débattue au Sénat, aucun chiffrage n’ayant pu être fourni. Toutefois, le Gouvernement, en séance, soulignait que la mesure coûterait « très cher » (1).
+- En deuxième lieu, le coût du dispositif constitue un obstacle non négligeable. Cette question a été débattue au Sénat, aucun chiffrage n’ayant pu être fourni. Toutefois, le Gouvernement, en séance, soulignait que la mesure coûterait « très cher » (1).
 
 Ce coût pourrait être d’autant plus élevé que le dispositif est très large, visant les prêts contractés pour accéder aux études ou poursuivre celles-ci. Il n’y a d’ailleurs aucune condition de ressources, circonstance de nature à entraîner, là aussi, un important effet d’aubaine.
 
@@ -15602,7 +15548,7 @@ Pour mémoire, les crédits d’impôts « Éco-PTZ » et « PTZ+ » représente
 
 Il n’est au demeurant pas assuré que la notion d’accès ou de poursuite pérenne des études soit suffisamment précise pour un dispositif fiscal. À titre de comparaison, le dispositif prévu à l’article 244 quater U établit une liste exhaustive des travaux couverts par le dispositif, tandis que le crédit d’impôt prévu à l’article 244 quater V renvoie au CCH, dont l’article L. 31-10-2 précise les conditions d’octroi.
 
-● En troisième lieu, et dans la continuité de ce qui vient d’être dit, le dispositif est trop lacunaire sur de nombreux aspects, dont les modalités d’utilisation et d’imputation du nouveau crédit d’impôt. Un tel manque risque de priver ce dernier d’effet.
+- En troisième lieu, et dans la continuité de ce qui vient d’être dit, le dispositif est trop lacunaire sur de nombreux aspects, dont les modalités d’utilisation et d’imputation du nouveau crédit d’impôt. Un tel manque risque de priver ce dernier d’effet.
 
 Pour mémoire, et en comparant là aussi avec les crédits d’impôts « Éco-PTZ » et « PTZ+ », l’imputation de ces outils fait l’objet d’articles dédiés dans le CGI :
 
@@ -15619,7 +15565,7 @@ En application de ces articles, ces crédits d’impôts sont imputés à hauteu
 
 Des précisions en matière d’intégration fiscale sont par ailleurs prévues aux y et z bis du 1 de l’article 223 O du CGI.
 
-● Pour l’ensemble de ces raisons, et tout en souscrivant à l’objectif final de la mesure, le Rapporteur général propose de supprimer cet article.
+- Pour l’ensemble de ces raisons, et tout en souscrivant à l’objectif final de la mesure, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -15674,9 +15620,7 @@ A.  ÉTAT DU DROIT
 
 Le 19° ter de l’article 81 du CGI exonère d’IR les avantages suivants :
 
-- l’avantage résultant de la prise en charge obligatoire par l’employeur du prix des titres d’abonnement souscrits par les salariés pour les déplacements
-
-(1) Loi n° 2017-1837 du 30 décembre 2017de finances pour 2018.
+- l’avantage résultant de la prise en charge obligatoire par l’employeur du prix des titres d’abonnement souscrits par les salariés pour les déplacements (1) Loi n° 2017-1837 du 30 décembre 2017de finances pour 2018.
 
 <!-- p. 572 -->
 <!-- entete-page: — 572 — -->
@@ -15718,9 +15662,9 @@ A.  ÉTAT DU DROIT
 
 L’état du droit est notamment rappelé dans le commentaire de l’article 2 nonies du présent rapport.
 
-● La réduction d’impôt en faveur de l’investissement locatif intermédiaire, dite « Pinel » a fait l’objet d’aménagements dans la loi de finances initiale pour 2018 (1). Prorogé pour quatre années, le dispositif a également été recentré sur les zones présentant le déséquilibre le plus marqué entre l’offre et la demande de logements.
+- La réduction d’impôt en faveur de l’investissement locatif intermédiaire, dite « Pinel » a fait l’objet d’aménagements dans la loi de finances initiale pour 2018 (1). Prorogé pour quatre années, le dispositif a également été recentré sur les zones présentant le déséquilibre le plus marqué entre l’offre et la demande de logements.
 
-● Afin de ménager une sortie progressive du dispositif, le bénéfice de la réduction d’impôt pour les investissements concernant des logements situés dans les zones B2 et C répondant aux caractéristiques prévues à l’article 199 novovicies du CGI a été maintenu, à titre transitoire, aux acquisitions réalisées jusqu’au 31 décembre 2018, à la condition qu’une demande de permis de construire ait été déposée au plus tard le 31 décembre 2017.
+- Afin de ménager une sortie progressive du dispositif, le bénéfice de la réduction d’impôt pour les investissements concernant des logements situés dans les zones B2 et C répondant aux caractéristiques prévues à l’article 199 novovicies du CGI a été maintenu, à titre transitoire, aux acquisitions réalisées jusqu’au 31 décembre 2018, à la condition qu’une demande de permis de construire ait été déposée au plus tard le 31 décembre 2017.
 
 B.  DISPOSITIF PROPOSÉ
 
@@ -15793,9 +15737,9 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Aux termes du X bis de l’article 199 novovicies du CGI, « le montant des frais et commissions directs et indirects imputés au titre d’une même acquisition de logement ouvrant droit à la réduction d’impôt prévue à l’article précité (…) ne peut excéder un plafond exprimé en pourcentage du prix de revient et fixé par décret ».
+- Aux termes du X bis de l’article 199 novovicies du CGI, « le montant des frais et commissions directs et indirects imputés au titre d’une même acquisition de logement ouvrant droit à la réduction d’impôt prévue à l’article précité (…) ne peut excéder un plafond exprimé en pourcentage du prix de revient et fixé par décret ».
 
-● Cette disposition, introduite à l’initiative de la commission des finances du Sénat, dans la loi de finances pour 2018 (1) demeure, à ce jour, inappliquée, faute de publication du décret devant en préciser les conditions d’application.
+- Cette disposition, introduite à l’initiative de la commission des finances du Sénat, dans la loi de finances pour 2018 (1) demeure, à ce jour, inappliquée, faute de publication du décret devant en préciser les conditions d’application.
 
 Ce constat, notamment dressé par le Rapporteur général dans le rapport sur l’application des mesures fiscales (2) semblait notamment s’expliquer par « le caractère technique des dispositions à préciser et la sensibilité du sujet pour les professionnels concernés ». En juillet dernier, il lui avait été indiqué que le texte « était en cours de rédaction par les services de la direction de l’habitat, de l’urbanisme et des paysages (DHUP) et de la direction générale du Trésor sans qu’il soit toutefois possible d’en préciser le calendrier de publication » (3).
 
@@ -16294,7 +16238,7 @@ A.  ÉTAT DU DROIT
 
 Compte tenu de la place croissante occupée dans l’économie par les plateformes en ligne, de l’importance en volume et en valeur des transactions qui sont réalisées par leur intermédiaire et des possibilités d’évitement de l’impôt qui peuvent exister à travers une dissimulation des revenus, le législateur a récemment mis en place un dispositif opérationnel de transmission d’informations par les opérateurs de ces plateformes à travers l’article 10 de la loi du 23 octobre 2018 relative à la lutte contre la fraude (1). Il est renvoyé au commentaire de l’article 4 du projet de loi relatif à la fraude pour une présentation complète du dispositif et du contexte économique et juridique dans lequel son introduction est intervenue (2).
 
-● L’article 10 de la loi relative à la lutte contre la fraude précitée a procédé à la réécriture complète de l’article 242 bis du CGI, dédié jusque-là à l’information des utilisateurs, en assujettissant les opérateurs de plateformes à trois obligations déclaratives :
+- L’article 10 de la loi relative à la lutte contre la fraude précitée a procédé à la réécriture complète de l’article 242 bis du CGI, dédié jusque-là à l’information des utilisateurs, en assujettissant les opérateurs de plateformes à trois obligations déclaratives :
 
 - assurer l’information des utilisateurs de leurs obligations fiscales et sociales (1° de l’article 242 bis) ;
 
@@ -16327,7 +16271,7 @@ Une dispense de transmission à l’administration fiscale est prévue pour les 
 
 Les obligations d’information incombent à tous les opérateurs de plateformes, qu’ils soient établis en France ou à l’étranger. Des sanctions sont prévues en cas de manquement : une amende forfaitaire en cas de défaut d’information de l’utilisateur sur ses obligations fiscales et sociales et, en cas de défaut de déclaration à l’utilisateur et à l’administration des sommes perçues, une amende correspondant à 5 % des sommes non déclarées.
 
-● L’ensemble de ce dispositif a été soumis à la Commission européenne en vertu de la directive du 9 septembre 2015 dite « société de l’information » (1), qui prévoit ensuite une consultation publique pendant trois mois durant lesquels le dispositif n’est pas opposable aux tiers.
+- L’ensemble de ce dispositif a été soumis à la Commission européenne en vertu de la directive du 9 septembre 2015 dite « société de l’information » (1), qui prévoit ensuite une consultation publique pendant trois mois durant lesquels le dispositif n’est pas opposable aux tiers.
 
 Il s’appliquera aux revenus perçus par les utilisateurs à compter de la date d’entrée en vigueur de l’arrêté précédemment mentionné, et au plus tard au 1er juillet 2019. En fonction du calendrier de la notification à la Commission et de la suite de la procédure européenne, une application dès le 1er janvier 2019 est envisageable.
 
@@ -16369,7 +16313,7 @@ L’objectif du dispositif introduit par le Sénat est d’inclure dans les obli
 
 Il s’agit d’un dessein louable et partagé, mais le dispositif n’apparaît pas nécessaire pour l’atteindre et présente une opportunité qui, au surplus, n’est pas évidente.
 
-● En premier lieu, et comme le Gouvernement a d’ailleurs eu l’occasion de le souligner en séance au Sénat (1), l’article 242 bis dans sa rédaction résultant de la loi relative à la lutte contre la fraude satisfait cet objectif.
+- En premier lieu, et comme le Gouvernement a d’ailleurs eu l’occasion de le souligner en séance au Sénat (1), l’article 242 bis dans sa rédaction résultant de la loi relative à la lutte contre la fraude satisfait cet objectif.
 
 En effet, le d du 2° de cet article 242 bis prévoit que sont transmis à l’administration tous les éléments sur les transactions réalisées par l’intermédiaire de la plateforme, incluant notamment les revenus perçus par l’utilisateur, sans distinguer en fonction des modalités de transfert ou de virement de ces revenus.
 
@@ -16377,7 +16321,7 @@ Ainsi, que les sommes perçues par l’utilisateur au titre d’une transaction 
 
 La modification proposée par le Sénat, qui ne porte que sur les coordonnées des cartes prépayées – et si l’opérateur en a connaissance –, n’apporte donc aucun élément supplémentaire quant à l’information de l’administration sur les revenus perçus par les utilisateurs.
 
-● En second lieu, les obligations prévues par la nouvelle rédaction de l’article 242 bis résultant de la loi relative à la lutte contre la fraude ont fait l’objet d’importantes concertations avec les acteurs concernés, les opérateurs de plateformes.
+- En second lieu, les obligations prévues par la nouvelle rédaction de l’article 242 bis résultant de la loi relative à la lutte contre la fraude ont fait l’objet d’importantes concertations avec les acteurs concernés, les opérateurs de plateformes.
 
 Si ces derniers ont manifesté leur volonté d’accompagner l’administration dans la lutte contre la fraude et l’évasion fiscales, la mise en œuvre du nouveau dispositif supposera des évolutions techniques et informatiques auxquelles les opérateurs se sont préparés et pourront faire face.
 
@@ -16388,7 +16332,7 @@ Modifier le contenu des nouvelles obligations d’information quelques jours seu
 <!-- p. 599 -->
 <!-- entete-page: — 599 — -->
 
-● En conséquence, le Rapporteur général propose de supprimer cet article.
+- En conséquence, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -16514,7 +16458,7 @@ Les nouvelles obligations déclaratives et les dispositions sanctionnant d’év
 
 \3.  La responsabilité solidaire du paiement de certaines sanctions fiscales
 
-● Le V de l’article 1754 du CGI prévoit le paiement solidaire de certaines sanctions fiscales dans huit hypothèses limitativement énumérées :
+- Le V de l’article 1754 du CGI prévoit le paiement solidaire de certaines sanctions fiscales dans huit hypothèses limitativement énumérées :
 
 - en cas d’abus de droit ou de dissimulation d’une partie du prix d’un contrat, la solidarité s’appliquant aux parties à l’acte concerné et portant sur l’intérêt de retard et la majoration prévue à l’article 1729 du CGI (1 du V) ;
 
@@ -16524,9 +16468,7 @@ Les nouvelles obligations déclaratives et les dispositions sanctionnant d’év
 
 - en cas de déduction d’une fausse dette pour la perception des droits de mutation par décès, la solidarité visant le déclarant et le prétendu créancier ayant faussement attesté l’existence de la dette et portant sur le paiement de l’intérêt de retard et la majoration prévue à l’article 1729 (4 du V) ;
 
-- en cas de dissimulation d’une partie du prix dans un contrat destinée à éluder le paiement des droits d’enregistrements ou de la taxe sur la publicité foncière, la solidarité visant les cocontractants et la personne complice des
-
-(1) Cette amende est modifiée par l’article 63 ter du présent projet de loi de finances, afin de tirer les conséquences de sa censure par le Conseil constitutionnel dans une décision rendue le 12 octobre 2018 (Conseil constitutionnel, décision n° 2018-739 QPC du 12 octobre 2018, Société Dom Com Invest [Sanction de la délivrance irrégulière de documents permettant à un tiers d’obtenir un avantage fiscal]. L’article 63 ter a été adopté conforme par le Sénat.
+- en cas de dissimulation d’une partie du prix dans un contrat destinée à éluder le paiement des droits d’enregistrements ou de la taxe sur la publicité foncière, la solidarité visant les cocontractants et la personne complice des (1) Cette amende est modifiée par l’article 63 ter du présent projet de loi de finances, afin de tirer les conséquences de sa censure par le Conseil constitutionnel dans une décision rendue le 12 octobre 2018 (Conseil constitutionnel, décision n° 2018-739 QPC du 12 octobre 2018, Société Dom Com Invest [Sanction de la délivrance irrégulière de documents permettant à un tiers d’obtenir un avantage fiscal]. L’article 63 ter a été adopté conforme par le Sénat.
 
 <!-- p. 604 -->
 <!-- entete-page: — 604 — -->
@@ -16539,7 +16481,7 @@ manœuvres et portant sur le paiement de l’intérêt de retard et la majoratio
 
 - enfin, en cas de manquement déclaratif au titre du registre des trusts, la solidarité visant le constituant, les bénéficiaires et l’administrateur du trust et portant sur le paiement de l’amende de 20 000 euros prévue au IV bis de l’article 1736 (8 du V).
 
-● Des dispositifs de responsabilité solidaire sont également prévus pour le paiement des sanctions fiscales en matière de logiciels de caisse dits « permissifs », c’est-à-dire ceux qui permettent de modifier, supprimer ou altérer un enregistrement sans préserver les données originales.
+- Des dispositifs de responsabilité solidaire sont également prévus pour le paiement des sanctions fiscales en matière de logiciels de caisse dits « permissifs », c’est-à-dire ceux qui permettent de modifier, supprimer ou altérer un enregistrement sans préserver les données originales.
 
 En vertu de l’article 1770 undecies du CGI, lorsque ces logiciels sont utilisés pour faire passer de fausses écritures comptables, est encourue une amende de 15 % du chiffre d’affaires tirés de la commercialisation des logiciels.
 
@@ -16585,7 +16527,7 @@ Ces deux modifications avaient été supprimées par la commission des finances 
 
 Malgré le légitime souci qui a animé le Sénat en introduisant ces mécanismes de responsabilité solidaire, les raisons qui avaient conduit à leur suppression dans le projet de loi fraude sont toujours valables à l’égard du présent article.
 
-● En premier lieu, les deux nouvelles hypothèses de responsabilité solidaire présentent d’importants risques juridiques au regard du principe constitutionnel de personnalité des peines.
+- En premier lieu, les deux nouvelles hypothèses de responsabilité solidaire présentent d’importants risques juridiques au regard du principe constitutionnel de personnalité des peines.
 
 Si, comme l’exposé sommaire de l’amendement l’indique et comme l’a rappelé le rapporteur général de la commission des finances du Sénat en séance, il existe déjà des mécanismes de responsabilité solidaire dans le paiement d’amendes fiscales, ces mécanismes, ainsi qu’il a été vu, ne concernent nullement les manquements à des obligations déclaratives et ne s’appliquent pas à des personnes étrangères aux manœuvres sanctionnées.
 
@@ -16599,7 +16541,7 @@ Il suffit d’ailleurs de se reporter à la liste des hypothèses de responsabil
 
 Dans ces conditions, ce dispositif paraît méconnaître le caractère personnel de la sanction, s’exposant ainsi à un risque élevé de censure par le Conseil constitutionnel.
 
-● En second lieu, la rédaction sénatoriale est trop large et englobe des situations qui vont bien au-delà des hypothèses d’extraterritorialité avancées à l’appui du dispositif proposé. (1) Émilie Cariou, Rapport sur le projet de loi relatif à la lutte contre la fraude, Assemblée nationale,
+- En second lieu, la rédaction sénatoriale est trop large et englobe des situations qui vont bien au-delà des hypothèses d’extraterritorialité avancées à l’appui du dispositif proposé. (1) Émilie Cariou, Rapport sur le projet de loi relatif à la lutte contre la fraude, Assemblée nationale,
 
 XVe législature, n° 1212, 25 juillet 2018, pages 111-142 et pages 162-166.
 
@@ -16608,7 +16550,7 @@ XVe législature, n° 1212, 25 juillet 2018, pages 111-142 et pages 162-166.
 
 En effet, le paiement solidaire pourra certes concerner la filiale française d’une société étrangère auteure du manquement, mais aussi les filiales, sœurs et sociétés mères françaises d’une société elle aussi française auteure du manquement, hypothèses dans lesquelles la solidarité de paiement n’apparaît guère justifiée, les amendes pouvant être appliquées et recouvrées sans difficulté.
 
-● Pour l’ensemble de ces raisons, et par cohérence avec la position de l’Assemblée nationale sur le projet de loi relative à la lutte contre la fraude, le Rapporteur général propose de supprimer cet article.
+- Pour l’ensemble de ces raisons, et par cohérence avec la position de l’Assemblée nationale sur le projet de loi relative à la lutte contre la fraude, le Rapporteur général propose de supprimer cet article.
 
 * *     *
 
@@ -16971,7 +16913,7 @@ I.  LES DISPOSITIONS ADOPTÉES PAR LE SÉNAT
 
 A.  ÉTAT DU DROIT
 
-● Les commissaires aux comptes (CAC) ont pour mission la certification des comptes des entreprises, dans le cadre de laquelle ils anticipent et mesurent les risques auxquels les entreprises peuvent faire face pour formuler des recommandations. Lorsqu’ils constatent des faits de nature à compromettre l’activité d’une entreprise, ils alertent ses instances dirigeantes, et s’ils ont connaissance d’une infraction, ils sont tenus d’en informer le parquet.
+- Les commissaires aux comptes (CAC) ont pour mission la certification des comptes des entreprises, dans le cadre de laquelle ils anticipent et mesurent les risques auxquels les entreprises peuvent faire face pour formuler des recommandations. Lorsqu’ils constatent des faits de nature à compromettre l’activité d’une entreprise, ils alertent ses instances dirigeantes, et s’ils ont connaissance d’une infraction, ils sont tenus d’en informer le parquet.
 
 La certification est obligatoire pour certaines entreprises, en fonction de leur catégorie juridique et en application de seuils portant sur le chiffre d’affaires, le total de bilan et les effectifs. Ces seuils sont indiqués dans le tableau suivant.
 
@@ -17002,7 +16944,7 @@ Une directive du 26 juin 2013 (1) prévoit des seuils de certification obligatoi
 
 L’article 9 du projet de loi PACTE prévoit de relever aux niveaux des seuils européens les seuils de certification obligatoire, permettant une harmonisation des seuils pour l’ensemble des entreprises indépendamment de leur forme juridique et, pour les entreprises situées entre les seuils actuels et les seuils européens, un allégement de la charge que représente cette certification. Un rapport de l’IGF publié le 27 mars 2018 (1) montre en effet que le coût de la certification est beaucoup plus élevé pour les entreprises situées sous les seuils européens que pour celles situées au-dessus (0,17 % du chiffre d’affaires des premières contre 0,02 % de celui des secondes).
 
-● La profession des CAC est organisée en 33 compagnies régionales, structures dotées de la personnalité morale.
+- La profession des CAC est organisée en 33 compagnies régionales, structures dotées de la personnalité morale.
 
 En application du troisième alinéa de l’article L. 821-6 du code de commerce, il est institué une CRCC par ressort de cour d’appel, des regroupements pouvant être décidés par le garde des Sceaux, ministre de la justice.
 
@@ -17016,9 +16958,7 @@ L’organisation territoriale des CRCC est présentée dans la carte ci-après.
 
 <!-- p. 621 -->
 
-—
-
-—  621  —
+- 621 —
 
 LES 33 C
 
@@ -17054,21 +16994,7 @@ ITIF PROP
 
 POSÉ
 
-● Résul ernement e prévoit l
-
-ltant de
-
-l’adopti ueilli un a té fiscale d
-
-on par avis de sa des regrou
-
-le Séna agesse de upements d
-
-at d’un
-
-amendem ission (1), l
-
-ment du
+- Résul ernement e prévoit l ltant de l’adopti ueilli un a té fiscale d on par avis de sa des regrou le Séna agesse de upements d at d’un amendem ission (1), l ment du
 
 Gouve article
 
@@ -17167,7 +17093,7 @@ rnement.
 <!-- p. 622 -->
 <!-- entete-page: — 622 — -->
 
-● La neutralité fiscale des regroupements de CRCC sera assurée en exonérant de tout impôt, taxe, droit et de la contribution de sécurité immobilière les transferts résultant de la dissolution d’une compagnie et faits au profit d’une autre compagnie, sous réserve que ces transferts s’inscrivent dans le cadre d’une opération de regroupement prévue à cet article L. 821-6 et intervenant en 2020.
+- La neutralité fiscale des regroupements de CRCC sera assurée en exonérant de tout impôt, taxe, droit et de la contribution de sécurité immobilière les transferts résultant de la dissolution d’une compagnie et faits au profit d’une autre compagnie, sous réserve que ces transferts s’inscrivent dans le cadre d’une opération de regroupement prévue à cet article L. 821-6 et intervenant en 2020.
 
 Le bénéfice du régime spécial des fusions, qui prévoit un sursis d’imposition des plus-values dégagées sur les éléments d’actifs apportés et qui est consacré à l’article 210 A du CGI, sera également applicable – la compagnie dissoute étant assimilée à la société absorbée, la compagnie au profit de laquelle les transferts sont faits étant assimilée à la société absorbante. Pour que l’opération puisse prétendre au bénéfice de ce régime spécial, la compagnie absorbante devra respecter les conditions prévues au 3 de l’article 210 A du CGI, c’est-à-dire s’engager dans l’acte de fusion :
 
@@ -17370,9 +17296,7 @@ Elle s’applique également dans les quatre cas suivants :
 
 - lorsque le contribuable acquiert, entre le 1er janvier 2013 et le 31 décembre 2021, un logement ayant fait l’objet de travaux concourant à la production ou à la livraison d’un immeuble neuf (2° du même B) ;
 
-- lorsque le contribuable acquiert, entre le 1er janvier 2013 et le 31 décembre 2021, un logement qui ne satisfait pas aux conditions de décence et lorsqu’il
-
-(1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 5. (2) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, article 68.
+- lorsque le contribuable acquiert, entre le 1er janvier 2013 et le 31 décembre 2021, un logement qui ne satisfait pas aux conditions de décence et lorsqu’il (1) Loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015, article 5. (2) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, article 68.
 
 <!-- p. 630 -->
 <!-- entete-page: — 630 — -->
@@ -17868,9 +17792,7 @@ c. Des mesures prévues par l’article 136 de la loi de finances pour 2006 (2) 
 
 - élaboration et mise à jour des cartes des surfaces inondables et des cartes des risques d’inondation prévues dans le cadre de la directive inondation, dans la limite de 6 millions d’euros par an et jusqu’au 31 décembre 2019 ;
 
-- contribution au financement des engagements juridiques du programme 181 Prévention des risques antérieurs au 1er janvier 2014, pour les
-
-(1) Loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004. (2) Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
+- contribution au financement des engagements juridiques du programme 181 Prévention des risques antérieurs au 1er janvier 2014, pour les (1) Loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004. (2) Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 648 -->
 <!-- entete-page: — 648 — -->
@@ -18150,9 +18072,7 @@ En application du 1° du I de l’article L. 621-5-3 du CMF, une contribution es
 
 Aux alinéas 4 à 7, sont explicités les trois types de déclarations concernées : déclaration de franchissement de seuil, déclaration d’intention, déclaration de clause d’une convention d’actionnaires (également dite « pacte d’actionnaires »). Ce droit ne serait plus exigible le jour « du dépôt du document » mais le jour « de la publication de la déclaration » de l’AMF.
 
-• La suppression du droit lié à l’introduction en bourse s’accompagne
-
-d’une révision des droits sur certains produits financiers
+- La suppression du droit lié à l’introduction en bourse s’accompagne d’une révision des droits sur certains produits financiers
 
 Les alinéas 8 et 9 prévoient la suppression de la contribution due au titre du contrôle du document de base relatif à l’admission d’une société aux négociations sur un marché réglementé. Ces dispositions entraînent la disparition du droit versé à l’AMF au titre de l’introduction d’une société en bourse.
 
@@ -18169,9 +18089,7 @@ de 150 euros par tranche, entrent désormais dans les opérations redevables du 
 
 Les alinéas 14 et 15 prévoient des ajustements rédactionnels tirant la conséquence du remplacement de la procédure de garantie de cours par celle de l’offre publique simplifiée.
 
-• Les contributions dues au titre des opérations de capital sont
-
-recentrées sur les plus gros émetteurs
+- Les contributions dues au titre des opérations de capital sont recentrées sur les plus gros émetteurs
 
 Le présent article procède à une refonte des contributions dues sur les opérations portant sur des titres de capital, afin de les recentrer sur les gros émetteurs faisant l’objet d’une capitalisation boursière.
 
@@ -18183,9 +18101,7 @@ Les évolutions décrites ci-dessus devraient rendre l’accès aux marchés des
 
 ## b. La réforme des droits et contributions dues par les acteurs financiers
 
-• L’augmentation du plafond des droits dus par les intermédiaires
-
-en biens divers
+- L’augmentation du plafond des droits dus par les intermédiaires en biens divers
 
 Les alinéas 11 et 12 réforment les contributions dues par les intermédiaires en biens divers, en augmentant significativement la fourchette de la contribution à laquelle ils peuvent être soumis. Le droit dû, fixé par décret, qui doit actuellement être supérieur à 6 000 euros et inférieur ou égal à 8 000 euros, pourra être porté à un montant inférieur ou égal à 15 000 euros.
 
@@ -18194,9 +18110,7 @@ Les alinéas 11 et 12 réforment les contributions dues par les intermédiaires 
 <!-- p. 659 -->
 <!-- entete-page: — 659 — -->
 
-• La contribution des prestataires de services d’investissements ne
-
-dépendra plus de leur niveau d’activité…
+- La contribution des prestataires de services d’investissements ne dépendra plus de leur niveau d’activité…
 
 Les PSI sont actuellement soumis à une contribution dépendant du niveau de fonds propres du prestataire et du nombre de services qu’il est autorisé à exercer.
 
@@ -18208,9 +18122,7 @@ Pour les sociétés européennes habilitées à fournir en libre établissement 
 
 Les trois alinéas permettent également de préciser que la contribution n’est pas due pour les sociétés proposant des services connexes autres que la tenue de compte-conservation d’instruments financiers.
 
-• … une exception étant maintenue pour la gestion d’actifs pour le
-
-compte de tiers
+- … une exception étant maintenue pour la gestion d’actifs pour le compte de tiers
 
 Les PSI habilités à rendre un service de gestion pour le compte de tiers sont soumis à une contribution déclarative distincte de celle applicable aux prestataires proposant d’autres services d’investissement.
 
@@ -18218,9 +18130,7 @@ La rédaction issue de l’alinéa 26 permet de restreindre cette contribution a
 
 Cette contribution demandée aux seules sociétés françaises habilitées à la gestion de portefeuille pour le compte de tiers dépend de l’encours des actifs gérés, multiplié par un taux fixé par décret qui ne peut excéder 0,015 pour mille. La contribution ne peut être inférieure à 1 500 euros.
 
-• Les contributions des sociétés de gestion sont précisées et
-
-étendues
+- Les contributions des sociétés de gestion sont précisées et étendues
 
 Les alinéas 27 à 30 réforment les contributions dues par les sociétés de gestion françaises et européennes.
 
@@ -18237,7 +18147,7 @@ Par ailleurs, si ces sociétés de gestion sont habilitées à fournir, en Franc
 
 La réforme des contributions dues par les acteurs financiers permet ainsi d’aligner en partie les contributions dues par les sociétés françaises et les succursales françaises des sociétés européennes au titre du financement du régulateur financier.
 
-• Les contributions des autres acteurs sont adaptées
+- Les contributions des autres acteurs sont adaptées
 
 Les alinéas 31 à 35 proposent quant à eux une réforme des contributions pesant sur différents acteurs financiers.
 
@@ -18524,11 +18434,11 @@ A.  ÉTAT DU DROIT
 
 La DGF finance les communes, les départements et les intercommunalités.
 
-● La DGF des départements est composée de la dotation forfaitaire des départements, de la dotation de péréquation urbaine (DPU) et de la dotation de fonctionnement minimale (DFM).
+- La DGF des départements est composée de la dotation forfaitaire des départements, de la dotation de péréquation urbaine (DPU) et de la dotation de fonctionnement minimale (DFM).
 
 Comme pour toute la DGF, la hausse de certaines composantes est financée en interne. Ainsi, en l’état du droit, les majorations spontanées de dotation forfaitaire des départements dont la population augmente, et les hausses de la DPU et de la DFM, sont financées par écrêtement de la dotation forfaitaire des départements, sous un plafond fixé à 5 % du montant perçu l’année précédente. Avec la contraction de la dotation forfaitaire du fait des écrêtements successifs et de l’application de la contribution au redressement des finances publiques (CRFP), l’assiette de l’écrêtement devient trop restreinte pour être durablement soutenable.
 
-● La DGF des EPCI est composée de la dotation de compensation des EPCI et de la dotation d’intercommunalité (DI). Celle-ci est fragmentée en quatre enveloppes, en fonction de la catégorie juridique des EPCI bénéficiaires. Les attributions individuelles (AI) sont calculées en fonction de la population d’un EPCI, de son potentiel fiscal et de son coefficient d’intégration fiscale (CIF). L’application de ces critères, ainsi que le jeu des différentes garanties dont peuvent bénéficier les EPCI en application de la loi, conduisent :
+- La DGF des EPCI est composée de la dotation de compensation des EPCI et de la dotation d’intercommunalité (DI). Celle-ci est fragmentée en quatre enveloppes, en fonction de la catégorie juridique des EPCI bénéficiaires. Les attributions individuelles (AI) sont calculées en fonction de la population d’un EPCI, de son potentiel fiscal et de son coefficient d’intégration fiscale (CIF). L’application de ces critères, ainsi que le jeu des différentes garanties dont peuvent bénéficier les EPCI en application de la loi, conduisent :
 
 <!-- p. 672 -->
 <!-- entete-page: — 672 — -->
@@ -18551,11 +18461,11 @@ Dans le présent article, il est proposé :
 
 - des ajustements sur d’autres composantes de la DGF et sur les modalités de notification d’autres dotations.
 
-● S’agissant de l’écrêtement de la DGF des départements : il est proposé de supprimer le plafonnement actuel à 5 % du montant de l’année précédente et de prévoir, pour un département, que l’écrêtement devra être inférieur ou égal à 1 % des recettes réelles de fonctionnement de son budget principal, constatées dans le compte de gestion afférent au pénultième exercice.
+- S’agissant de l’écrêtement de la DGF des départements : il est proposé de supprimer le plafonnement actuel à 5 % du montant de l’année précédente et de prévoir, pour un département, que l’écrêtement devra être inférieur ou égal à 1 % des recettes réelles de fonctionnement de son budget principal, constatées dans le compte de gestion afférent au pénultième exercice.
 
 L’assiette de l’écrêtement passerait ainsi de 124 millions en 2019, en application du régime existant, à 412 millions d’euros, en application des règles proposées. Elle financerait de manière plus soutenable la dynamique interne de la DGF des départements.
 
-● S’agissant de la dotation d’intercommunalité, il est proposé par le Gouvernement :
+- S’agissant de la dotation d’intercommunalité, il est proposé par le Gouvernement :
 
 - de fondre les quatre enveloppes en une seule ;
 
@@ -18582,7 +18492,7 @@ Les garanties et mécanismes d’encadrement de la dotation prévus sont en effe
 
 - une pondération positive de 1,2 % du CIF des métropoles.
 
-● Enfin, il est proposé également :
+- Enfin, il est proposé également :
 
 - d’augmenter la DSU et la DSR de 90 millions d’euros chacune en 2019 ;
 
@@ -18596,16 +18506,14 @@ C.  DISPOSITIF MODIFIÉ
 
 L’Assemblée nationale a amendé de façon substantielle la réforme de la DI proposée par le Gouvernement dans le présent projet de loi de finances.
 
-● En premier lieu, après avis favorable du Gouvernement, les rapporteurs spéciaux s’en étant remis à l’avis du Gouvernement, l’Assemblée nationale a adopté trois amendements identiques, respectivement de nos collègues Véronique Louwagie (LR), Sébastien Jumel (GDR) et Raphaël Schellenberger (LR), qui
-
-(1) On se reportera au commentaire de l’article 79 bis pour une présentation de ces modalités allégées de notification de la DGF.
+- En premier lieu, après avis favorable du Gouvernement, les rapporteurs spéciaux s’en étant remis à l’avis du Gouvernement, l’Assemblée nationale a adopté trois amendements identiques, respectivement de nos collègues Véronique Louwagie (LR), Sébastien Jumel (GDR) et Raphaël Schellenberger (LR), qui (1) On se reportera au commentaire de l’article 79 bis pour une présentation de ces modalités allégées de notification de la DGF.
 
 <!-- p. 674 -->
 <!-- entete-page: — 674 — -->
 
 précisent que l’augmentation de 30 millions d’euros de la DI sera prévue chaque année à compter de 2019.
 
-● Elle a aussi adopté un amendement de notre collègue Sophie Baudouin-Hubière (LaREM) présenté au nom de la commission des finances, avec l’avis favorable du Gouvernement, visant à exonérer de limite maximale la hausse de la DI des EPCI qui ont changé de catégorie au 1er janvier 2019. Cet amendement a été sous-amendé à l’initiative du Gouvernement, afin de le combiner avec la hausse annuelle de 30 millions d’euros évoquée supra. Il est ainsi prévu, pour financer la mesure, une majoration supplémentaire de 7 millions d’euros de la DI pour la seule année 2019, elle-même financée de manière classique par écrêtement de la dotation forfaitaire des communes et, le cas échéant, de la dotation de compensation des EPCI.
+- Elle a aussi adopté un amendement de notre collègue Sophie Baudouin-Hubière (LaREM) présenté au nom de la commission des finances, avec l’avis favorable du Gouvernement, visant à exonérer de limite maximale la hausse de la DI des EPCI qui ont changé de catégorie au 1er janvier 2019. Cet amendement a été sous-amendé à l’initiative du Gouvernement, afin de le combiner avec la hausse annuelle de 30 millions d’euros évoquée supra. Il est ainsi prévu, pour financer la mesure, une majoration supplémentaire de 7 millions d’euros de la DI pour la seule année 2019, elle-même financée de manière classique par écrêtement de la dotation forfaitaire des communes et, le cas échéant, de la dotation de compensation des EPCI.
 
 Cet amendement modifie en outre les modalités de calcul des attributions de DI des EPCI de Polynésie française :
 
@@ -18613,18 +18521,18 @@ Cet amendement modifie en outre les modalités de calcul des attributions de DI 
 
 - s’agissant spécialement des communautés de communes dont les communes membres sont dispersées sur plusieurs îles et dont la population devient inférieure à 35 000 habitants, la DI sera calculée en multipliant la dotation par habitant perçue l’année précédente par le double de sa population.
 
-● L’Assemblée nationale a adopté un amendement du Gouvernement, avec avis favorable des rapporteurs spéciaux, pour :
+- L’Assemblée nationale a adopté un amendement du Gouvernement, avec avis favorable des rapporteurs spéciaux, pour :
 
 - abaisser de 0,40 à 0,35 le seuil minimal de CIF à partir duquel une communauté d’agglomération, une communauté de communes ou une métropole peut bénéficier d’une garantie à 100 % de sa DI, ce qui permet d’inclure 64 communautés d’agglomération supplémentaires dans cette garantie ;
 
 - abaisser de 1,2 à 1,1 le coefficient de pondération du CIF des métropoles.
 
-● L’Assemblée nationale a adopté un amendement de notre collègue Marie Guévenoux (LaREM), avec l’avis défavorable des rapporteurs spéciaux et favorable du Gouvernement, tendant à étendre la garantie à 100 % dont bénéficient les EPCI dont le potentiel fiscal par habitant est inférieur à 50 % du potentiel fiscal moyen de leur catégorie juridique à ceux dont le potentiel fiscal est inférieur à 60 % de ce même potentiel fiscal moyen. Toutefois, l’amendement étant affecté d’une malfaçon rédactionnelle, il a pour effet de restreindre le champ de la garantie en n’y incluant que les EPCI dont le potentiel fiscal est inférieur à 40 % du potentiel fiscal moyen de la catégorie.
+- L’Assemblée nationale a adopté un amendement de notre collègue Marie Guévenoux (LaREM), avec l’avis défavorable des rapporteurs spéciaux et favorable du Gouvernement, tendant à étendre la garantie à 100 % dont bénéficient les EPCI dont le potentiel fiscal par habitant est inférieur à 50 % du potentiel fiscal moyen de leur catégorie juridique à ceux dont le potentiel fiscal est inférieur à 60 % de ce même potentiel fiscal moyen. Toutefois, l’amendement étant affecté d’une malfaçon rédactionnelle, il a pour effet de restreindre le champ de la garantie en n’y incluant que les EPCI dont le potentiel fiscal est inférieur à 40 % du potentiel fiscal moyen de la catégorie.
 
 <!-- p. 675 -->
 <!-- entete-page: — 675 — -->
 
-● Enfin, l’Assemblée nationale a adopté en première lecture un amendement de notre collègue Christine Pires Beaune (Socialistes et apparentés) qui inclut dans le calcul du CIF des communautés de communes les redevances d’eau potable et d’assainissement, ainsi qu’un sous-amendement présenté par le Gouvernement pour prévoir une entrée en vigueur différée au 1er janvier 2020, des difficultés techniques de mise en œuvre dès 2019 ayant été invoquées en séance publique par le ministre chargé des collectivités territoriales, M. Sébastien Lecornu.
+- Enfin, l’Assemblée nationale a adopté en première lecture un amendement de notre collègue Christine Pires Beaune (Socialistes et apparentés) qui inclut dans le calcul du CIF des communautés de communes les redevances d’eau potable et d’assainissement, ainsi qu’un sous-amendement présenté par le Gouvernement pour prévoir une entrée en vigueur différée au 1er janvier 2020, des difficultés techniques de mise en œuvre dès 2019 ayant été invoquées en séance publique par le ministre chargé des collectivités territoriales, M. Sébastien Lecornu.
 
 \2.  La majoration de la dotation forfaitaire des communes touristiques
 
@@ -18640,31 +18548,31 @@ Il résulte du dispositif ainsi adopté que les communes éligibles sont celles 
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
-● Le Sénat a adopté, avec avis de sagesse du Gouvernement, un amendement des rapporteurs spéciaux MM. Charles Guené (LR) et Claude Raynal (SR) présenté au nom de la commission des finances, tendant à prévoir la désignation, pour chaque membre titulaire ou suppléant du comité des finances locales (CFL), hors représentants de l’État et membres du Parlement, d’un remplaçant destiné à siéger en cas d’empêchement. Ces remplaçants seront désignés par l’organe délibérant de la collectivité ou de l’EPCI présidé par le membre concerné, le remplaçant d’un membre titulaire ne pouvant voter que si le membre suppléant n’est pas présent. L’amendement précise aussi qu’en cas de « vacance définitive d’un siège appartenant à un membre élu du comité, l’association nationale d’élus locaux représentative du collège concerné désigne un nouveau membre ».
+- Le Sénat a adopté, avec avis de sagesse du Gouvernement, un amendement des rapporteurs spéciaux MM. Charles Guené (LR) et Claude Raynal (SR) présenté au nom de la commission des finances, tendant à prévoir la désignation, pour chaque membre titulaire ou suppléant du comité des finances locales (CFL), hors représentants de l’État et membres du Parlement, d’un remplaçant destiné à siéger en cas d’empêchement. Ces remplaçants seront désignés par l’organe délibérant de la collectivité ou de l’EPCI présidé par le membre concerné, le remplaçant d’un membre titulaire ne pouvant voter que si le membre suppléant n’est pas présent. L’amendement précise aussi qu’en cas de « vacance définitive d’un siège appartenant à un membre élu du comité, l’association nationale d’élus locaux représentative du collège concerné désigne un nouveau membre ».
 
-● Le Sénat a adopté un amendement des rapporteurs spéciaux, avec avis favorable du Gouvernement, pour préciser que le potentiel fiscal pris en compte pour déterminer l’éligibilité de certaines petites communes touristiques à la majoration supplémentaire de leur population est celui connu au 1er janvier de l’année précédant la répartition.
+- Le Sénat a adopté un amendement des rapporteurs spéciaux, avec avis favorable du Gouvernement, pour préciser que le potentiel fiscal pris en compte pour déterminer l’éligibilité de certaines petites communes touristiques à la majoration supplémentaire de leur population est celui connu au 1er janvier de l’année précédant la répartition.
 
 <!-- p. 676 -->
 <!-- entete-page: — 676 — -->
 
-● Le Sénat a aussi adopté, avec avis favorable du Gouvernement, un amendement des rapporteurs spéciaux présenté au nom de la commission des finances et un amendement identique de M. Loïc Hervé (UC) présenté au nom de la commission des lois, visant à reporter de 2020 à 2026 la date d’intégration des redevances d’eau et d’assainissement dans le calcul du CIF des communautés de communes concernées. L’exposé sommaire rappelle que la loi relative à la mise en œuvre du transfert des compétences « eau » et « assainissement » laisse aux communautés de communes jusqu’à 2026 pour transférer ces compétences à l’EPCI dont elles sont membres.
+- Le Sénat a aussi adopté, avec avis favorable du Gouvernement, un amendement des rapporteurs spéciaux présenté au nom de la commission des finances et un amendement identique de M. Loïc Hervé (UC) présenté au nom de la commission des lois, visant à reporter de 2020 à 2026 la date d’intégration des redevances d’eau et d’assainissement dans le calcul du CIF des communautés de communes concernées. L’exposé sommaire rappelle que la loi relative à la mise en œuvre du transfert des compétences « eau » et « assainissement » laisse aux communautés de communes jusqu’à 2026 pour transférer ces compétences à l’EPCI dont elles sont membres.
 
-● Le Sénat a adopté un amendement des membres du groupe Socialiste et républicain, avec un avis de sagesse de la commission et défavorable du Gouvernement, tendant à prévoir que l’écrêtement de la dotation forfaitaire qui finance la progression des dotations de péréquation du bloc communal pèse aussi sur les communes dont la dotation forfaitaire est nulle, par des prélèvements sur les douzièmes de fiscalité locale, à l’image du dispositif toujours mis en œuvre pour la CRFP.
+- Le Sénat a adopté un amendement des membres du groupe Socialiste et républicain, avec un avis de sagesse de la commission et défavorable du Gouvernement, tendant à prévoir que l’écrêtement de la dotation forfaitaire qui finance la progression des dotations de péréquation du bloc communal pèse aussi sur les communes dont la dotation forfaitaire est nulle, par des prélèvements sur les douzièmes de fiscalité locale, à l’image du dispositif toujours mis en œuvre pour la CRFP.
 
-● Contre l’avis défavorable de la commission des finances et du Gouvernement, le Sénat a ensuite adopté un amendement de Mme Christine Lavarde (LR) et plusieurs de ses collègues, tendant à minorer les recettes réelles de fonctionnement prises en compte pour l’écrêtement de la dotation forfaitaire des communes membres de la MGP du montant des versements au fonds de compensation des charges territoriales. Ces versements correspondent aux recettes fiscales locales perçues par ces communes pour le compte des EPT auxquels elles appartiennent et destinées à ces derniers.
+- Contre l’avis défavorable de la commission des finances et du Gouvernement, le Sénat a ensuite adopté un amendement de Mme Christine Lavarde (LR) et plusieurs de ses collègues, tendant à minorer les recettes réelles de fonctionnement prises en compte pour l’écrêtement de la dotation forfaitaire des communes membres de la MGP du montant des versements au fonds de compensation des charges territoriales. Ces versements correspondent aux recettes fiscales locales perçues par ces communes pour le compte des EPT auxquels elles appartiennent et destinées à ces derniers.
 
-● Le Sénat, par l’adoption d’un amendement de M. Daniel Chasseing (Les Indépendants – République et Territoires) et plusieurs de ses collègues après avis favorable de la commission et du Gouvernement, a étendu aux communautés de communes « créées ex nihilo au 1er janvier 2017 » l’exonération du plafond de la DI fixé à 110 % de l’attribution perçue l’année précédente, introduite par l’Assemblée nationale au bénéfice des EPCI ayant changé de catégorie au 1er janvier 2019.
+- Le Sénat, par l’adoption d’un amendement de M. Daniel Chasseing (Les Indépendants – République et Territoires) et plusieurs de ses collègues après avis favorable de la commission et du Gouvernement, a étendu aux communautés de communes « créées ex nihilo au 1er janvier 2017 » l’exonération du plafond de la DI fixé à 110 % de l’attribution perçue l’année précédente, introduite par l’Assemblée nationale au bénéfice des EPCI ayant changé de catégorie au 1er janvier 2019.
 
 Il ressort de l’exposé sommaire que cet amendement doit bénéficier à deux communautés de communes à FPU qui, ayant rassemblé des communes appartenant à plusieurs EPCI sans succéder à l’un de ceux-ci et n’ayant ainsi bénéficié d’aucun mécanisme de garantie, ont perdu en 2018 « 70 % et 100 % de leur dotation » du fait de la contraction des enveloppes. Il est précisé que « le coût de la mesure serait d’environ 400 000 euros, financés au sein de l’enveloppe ».
 
-● Le Sénat a également adopté un amendement de M. Hugues Saury (LR) et plusieurs de ses collègues, avec avis défavorable de la commission des finances et du Gouvernement, qui prévoit que, « lorsque des communes intègrent un nouveau groupement de communes à la suite d’une dissolution ou par fusion d’établissements publics de coopération intercommunale, elles ne peuvent être pénalisées sur leur dotation globale de fonctionnement communale par le seul fait d’intégrer une intercommunalité plus favorisée ». Cet amendement semble donc avoir pour objet de créer une nouvelle garantie des composantes de, selon les termes de l’amendement, la « DGF communale ».
+- Le Sénat a également adopté un amendement de M. Hugues Saury (LR) et plusieurs de ses collègues, avec avis défavorable de la commission des finances et du Gouvernement, qui prévoit que, « lorsque des communes intègrent un nouveau groupement de communes à la suite d’une dissolution ou par fusion d’établissements publics de coopération intercommunale, elles ne peuvent être pénalisées sur leur dotation globale de fonctionnement communale par le seul fait d’intégrer une intercommunalité plus favorisée ». Cet amendement semble donc avoir pour objet de créer une nouvelle garantie des composantes de, selon les termes de l’amendement, la « DGF communale ».
 
 <!-- p. 677 -->
 <!-- entete-page: — 677 — -->
 
 Cet amendement ne précise cependant pas si ce sont les composantes de la DGF versées aux communes qui sont ainsi visées (DSU, DSR, DNP et dotation forfaitaire ; si c’est le cas, il n’y a pourtant pas de lien automatique avec la DI) ou si le champ d’application inclut la DGF des EPCI (DI et dotation de compensation ; si c’est le cas, c’est cependant l’EPCI et non la commune qui les perçoit).
 
-● Avec l’avis favorable de la commission et du Gouvernement, le Sénat a par ailleurs adopté un amendement de M. Julien Bargeton (LaREM) prévoyant que, pour le calcul du CIF, les attributions de compensation versées par les EPCI à leurs communes membres sont minorées des montants reversés par ces dernières en cas d’attribution « négative ».
+- Avec l’avis favorable de la commission et du Gouvernement, le Sénat a par ailleurs adopté un amendement de M. Julien Bargeton (LaREM) prévoyant que, pour le calcul du CIF, les attributions de compensation versées par les EPCI à leurs communes membres sont minorées des montants reversés par ces dernières en cas d’attribution « négative ».
 
 Pour mémoire, le CIF correspond au rapport entre recettes fiscales levées par un EPCI et celles levées sur son territoire. Il mesure ainsi son intégration fiscale, elle-même censée refléter l’intégration intercommunale des compétences. Toutefois, dans certains cas, l’EPCI reverse des recettes fiscales à ses communes membres, notamment par le biais de l’attribution de compensation (AC), qui assure la neutralité budgétaire du choix de la FPU et des transferts de charges opérés entre l’EPCI et les communes. Les AC sont minorées à chaque transfert de compétence des communes aux EPCI et, aux termes du deuxième alinéa du V de l’article 1609 nonies du CGI, « lorsque l’attribution de compensation est négative, l’EPCI peut demander à la commune d’effectuer, à due concurrence, un versement à son profit ». Dès lors, comme le souligne l’exposé sommaire de l’amendement, « in fine, un groupement peut recevoir (et non plus reverser aux communes) des attributions de compensation ». C’est une AC « négative ».
 
@@ -18672,7 +18580,7 @@ En intégrant ces cas d’AC négative dans le calcul du CIF, l’amendement ado
 
 Puis, le Sénat a adopté une série d’amendements ayant pour objet de prolonger « pacte de stabilité financière » des communes nouvelles.
 
-● Avec l’avis défavorable de la commission et favorable du Gouvernement, le Sénat a adopté un amendement de Mme Françoise Gatel (UC) et plusieurs de ses collègues emportant de nombreuses modifications du régime des communes nouvelles. Elles correspondent à une extension temporelle du « pacte de stabilité financière ».
+- Avec l’avis défavorable de la commission et favorable du Gouvernement, le Sénat a adopté un amendement de Mme Françoise Gatel (UC) et plusieurs de ses collègues emportant de nombreuses modifications du régime des communes nouvelles. Elles correspondent à une extension temporelle du « pacte de stabilité financière ».
 
 <!-- p. 678 -->
 <!-- entete-page: — 678 — -->
@@ -18685,26 +18593,26 @@ En troisième lieu, il prolonge pour les mêmes dates, et également pour les tr
 
 Enfin, il prolonge, selon les mêmes modalités de dates et de durée, en ce qui concerne les deux parts de la DNP, la DSU et les trois parts de la DSR, une garantie de perception de montants au moins égaux à ceux perçus par les communes précédant la création de la commune nouvelle.
 
-● Toujours s’agissant des communes nouvelles, le Sénat a adopté, avec avis de sagesse de la commission et défavorable du Gouvernement, deux amendements identiques de Mme Françoise Gatel (UC), de M. Olivier Jacquin (SR) et de plusieurs de leurs collègues introduisant une garantie de « sortie en sifflet » de la DSR sur trois ans pour les communes nouvelles qui ne sont plus éligibles ou ne bénéficient plus d’une garantie prévue par le droit existant (c’est-à-dire les communes nouvelles dont l’arrêté de création a été pris après le 1er janvier 2019). L’attribution serait alors, sans limitation de durée, égale, la première année, à 90 % des montants perçus l’année précédente, à 75 % la deuxième année et à 50 % la troisième année.
+- Toujours s’agissant des communes nouvelles, le Sénat a adopté, avec avis de sagesse de la commission et défavorable du Gouvernement, deux amendements identiques de Mme Françoise Gatel (UC), de M. Olivier Jacquin (SR) et de plusieurs de leurs collègues introduisant une garantie de « sortie en sifflet » de la DSR sur trois ans pour les communes nouvelles qui ne sont plus éligibles ou ne bénéficient plus d’une garantie prévue par le droit existant (c’est-à-dire les communes nouvelles dont l’arrêté de création a été pris après le 1er janvier 2019). L’attribution serait alors, sans limitation de durée, égale, la première année, à 90 % des montants perçus l’année précédente, à 75 % la deuxième année et à 50 % la troisième année.
 
-● Par ailleurs, le Sénat a adopté plusieurs amendements rédactionnels. Il a notamment adopté deux amendements des rapporteurs spéciaux visant à corriger deux erreurs : l’un pour s’assurer que les dépenses de transfert soient bien prises en compte dans le CIF des communautés de communes dès 2019 et l’autre pour préciser que la garantie de 100 % de DI s’appliquera aux EPCI dont le potentiel fiscal moyen est inférieur à 60 % du potentiel fiscal moyen de leur catégorie juridique, ce qui étendra bien le champ d’application de la disposition initiale prévue dans le projet de loi qui proposait un seuil de 50 %, conformément à l’intention des auteurs de l’amendement adopté en première lecture à l’Assemblée nationale.
+- Par ailleurs, le Sénat a adopté plusieurs amendements rédactionnels. Il a notamment adopté deux amendements des rapporteurs spéciaux visant à corriger deux erreurs : l’un pour s’assurer que les dépenses de transfert soient bien prises en compte dans le CIF des communautés de communes dès 2019 et l’autre pour préciser que la garantie de 100 % de DI s’appliquera aux EPCI dont le potentiel fiscal moyen est inférieur à 60 % du potentiel fiscal moyen de leur catégorie juridique, ce qui étendra bien le champ d’application de la disposition initiale prévue dans le projet de loi qui proposait un seuil de 50 %, conformément à l’intention des auteurs de l’amendement adopté en première lecture à l’Assemblée nationale.
 
 <!-- p. 679 -->
 <!-- entete-page: — 679 — -->
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● En ce qui concerne la modification de la composition du CFL, il convient de signaler que, si l’exposé sommaire de l’amendement rappelle que le CFL s’est vu conférer par la loi certaines prérogatives dans la fixation du montant ou la répartition de plusieurs dotations, que ses missions ont été modifiées en loi de finances et que les auteurs de l’amendement considèrent ainsi qu’il « se rattache aux modalités de répartition des concours de l’État aux collectivités territoriales au sens de l’article 34 de la LOLF », un tel amendement a été jugé irrecevable, en tant que cavalier budgétaire, par le président de la commission des finances de l’Assemblée nationale en première lecture. L’article L. 1211-2 du CGCT, relatif à la composition du CFL, a d’ailleurs été modifié à de nombreuses reprises, mais jamais en loi de finances.
+- En ce qui concerne la modification de la composition du CFL, il convient de signaler que, si l’exposé sommaire de l’amendement rappelle que le CFL s’est vu conférer par la loi certaines prérogatives dans la fixation du montant ou la répartition de plusieurs dotations, que ses missions ont été modifiées en loi de finances et que les auteurs de l’amendement considèrent ainsi qu’il « se rattache aux modalités de répartition des concours de l’État aux collectivités territoriales au sens de l’article 34 de la LOLF », un tel amendement a été jugé irrecevable, en tant que cavalier budgétaire, par le président de la commission des finances de l’Assemblée nationale en première lecture. L’article L. 1211-2 du CGCT, relatif à la composition du CFL, a d’ailleurs été modifié à de nombreuses reprises, mais jamais en loi de finances.
 
 Pour autant, cet amendement répond à la légitime préoccupation d’éviter les problèmes de quorum qui peuvent survenir dans les délibérations du CFL. Pour cette raison, le Rapporteur général propose de ne pas modifier ces dispositions.
 
-● La précision apportée par le Sénat sur le mode de calcul du potentiel fiscal des communes touristiques recueille également son assentiment.
+- La précision apportée par le Sénat sur le mode de calcul du potentiel fiscal des communes touristiques recueille également son assentiment.
 
-● S’agissant du report de 2020 à 2026 de la date d’intégration des redevances d’eau et d’assainissement dans le calcul du CIF des communautés de communes, le Rapporteur général relève que cette incitation financière ne constitue pas une obligation. Elle ne fait que récompenser l’intégration intercommunale, ce qui est l’objet même de la DI.
+- S’agissant du report de 2020 à 2026 de la date d’intégration des redevances d’eau et d’assainissement dans le calcul du CIF des communautés de communes, le Rapporteur général relève que cette incitation financière ne constitue pas une obligation. Elle ne fait que récompenser l’intégration intercommunale, ce qui est l’objet même de la DI.
 
 Toutefois, il est proposé une position de compromis. Le Rapporteur général propose d’intégrer dans le CIF des communautés de communes la redevance d’assainissement dès 2020, tandis que la prise en compte de la redevance d’eau demeurerait reportée en 2026. En effet, cette seconde compétence est moins spontanément transférée au niveau intercommunal que la compétence d’assainissement.
 
-● En ce qui concerne l’élargissement de l’écrêtement de la dotation forfaitaire aux communes qui ont une dotation forfaitaire nulle via des prélèvements sur les douzièmes de fiscalité locale, le Rapporteur général est sensible au souci de justice qui sous-tend cet amendement.
+- En ce qui concerne l’élargissement de l’écrêtement de la dotation forfaitaire aux communes qui ont une dotation forfaitaire nulle via des prélèvements sur les douzièmes de fiscalité locale, le Rapporteur général est sensible au souci de justice qui sous-tend cet amendement.
 
 <!-- p. 680 -->
 <!-- entete-page: — 680 — -->
@@ -18713,7 +18621,7 @@ Toutefois, sur le plan théorique, il convient de distinguer la logique de finan
 
 En conséquence, le Rapporteur général propose de supprimer ces dispositions.
 
-● Le Sénat a opéré un prolongement des garanties afférentes aux dotations de péréquation et de la dotation forfaitaire des communes nouvelles.
+- Le Sénat a opéré un prolongement des garanties afférentes aux dotations de péréquation et de la dotation forfaitaire des communes nouvelles.
 
 En premier lieu, sur le prolongement de la garantie de dotation forfaitaire des anciennes communes, de la majoration de 5 % de la dotation forfaitaire, de la garantie de perception de montants égaux aux dotations de compensations et d’intercommunalité perçus par les EPCI préexistants et de la DNP, de la DSU et de la DSR, le Rapporteur général relève qu’il résulte des débats tenus en séance publique que le coût du dispositif devrait être faible en 2019. En conséquence, le Rapporteur général propose de maintenir la rédaction adoptée au Sénat sur ce point.
 
@@ -18721,20 +18629,20 @@ En tout état de cause, le Rapporteur général considère qu’il est légitime
 
 En second lieu, sur la sortie « en sifflet » de la DSR sur trois ans pour les communes nouvelles qui deviennent inéligibles à cette dotation, le Rapporteur général relève que le mécanisme prévu par le Sénat n’est pas assorti d’une limitation de durée et pourrait être redondant ou contradictoire avec les autres garanties applicables. Il propose donc de le supprimer.
 
-● En ce qui concerne la minoration des recettes réelles de fonctionnement pour l’écrêtement de la dotation forfaitaire des communes membres de la MGP, il n’apparaît pas souhaitable au Rapporteur général de modifier les règles applicables aux flux financiers qui transitent au sein de la MGP au-delà de ce qui a été voté par l’Assemblée nationale aux articles 79 quinquies et 79 sexies. En conséquence, il propose de supprimer ces dispositions.
+- En ce qui concerne la minoration des recettes réelles de fonctionnement pour l’écrêtement de la dotation forfaitaire des communes membres de la MGP, il n’apparaît pas souhaitable au Rapporteur général de modifier les règles applicables aux flux financiers qui transitent au sein de la MGP au-delà de ce qui a été voté par l’Assemblée nationale aux articles 79 quinquies et 79 sexies. En conséquence, il propose de supprimer ces dispositions.
 
-● L’extension de l’exonération du plafond de la DI aux communautés de communes créées ex nihilo au 1er janvier 2017 permet en revanche de prendre en compte une situation particulière, où l’application des règles de droit commun aurait conduit à la perception d’une DI d’un montant extrêmement faible et non représentatif de l’intégration intercommunale réelle des EPCI concernés. Le
+- L’extension de l’exonération du plafond de la DI aux communautés de communes créées ex nihilo au 1er janvier 2017 permet en revanche de prendre en compte une situation particulière, où l’application des règles de droit commun aurait conduit à la perception d’une DI d’un montant extrêmement faible et non représentatif de l’intégration intercommunale réelle des EPCI concernés. Le
 
 <!-- p. 681 -->
 <!-- entete-page: — 681 — -->
 
 Rapporteur général propose donc d’adopter ces dispositions dans la rédaction proposée par le Sénat.
 
-● En revanche, les dispositions introduites au Sénat pour prévoir que des communes qui intègrent un EPCI ne peuvent être « pénalisées sur leur DGF communale » paraissent recouvrir un champ d’application incertain. Pour des motifs de sécurité juridique, le Rapporteur général propose donc de ne pas les maintenir dans le texte soumis à l’Assemblée nationale.
+- En revanche, les dispositions introduites au Sénat pour prévoir que des communes qui intègrent un EPCI ne peuvent être « pénalisées sur leur DGF communale » paraissent recouvrir un champ d’application incertain. Pour des motifs de sécurité juridique, le Rapporteur général propose donc de ne pas les maintenir dans le texte soumis à l’Assemblée nationale.
 
 Il rappelle, en outre, que des modalités accrues d’information des élus locaux ont été prévues à l’article 79 bis, de nature à faciliter l’acceptabilité des fluctuations de DGF.
 
-● L’amendement adopté au Sénat visant à prendre en compte les cas d’attributions de compensation « négatives » dans le calcul du CIF permettra quant à lui de mieux ajuster le CIF à la réalité de l’intégration intercommunale, ce qui est cohérent avec l’objectif de la réforme de la DI. Le Rapporteur général propose de maintenir inchangé cet ajout au texte.
+- L’amendement adopté au Sénat visant à prendre en compte les cas d’attributions de compensation « négatives » dans le calcul du CIF permettra quant à lui de mieux ajuster le CIF à la réalité de l’intégration intercommunale, ce qui est cohérent avec l’objectif de la réforme de la DI. Le Rapporteur général propose de maintenir inchangé cet ajout au texte.
 
 * *     *
 
@@ -18914,7 +18822,7 @@ Il est prévu, par analogie avec les dispositions relatives à la DSU, que cette
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
-● En premier lieu, le Sénat, en adoptant contre l’avis du Gouvernement mais avec l’avis favorable de la commission, un amendement de M. Stéphane Piednoir (LR) et de plusieurs de ses collègues, a remplacé la garantie prévue par l’Assemblée par une garantie plus graduelle, répartie sur trois ans :
+- En premier lieu, le Sénat, en adoptant contre l’avis du Gouvernement mais avec l’avis favorable de la commission, un amendement de M. Stéphane Piednoir (LR) et de plusieurs de ses collègues, a remplacé la garantie prévue par l’Assemblée par une garantie plus graduelle, répartie sur trois ans :
 
 - la première année de perte d’inéligibilité de la DSR « cible », elle serait égale 75 % du montant perçu l’année précédente ;
 
@@ -18929,17 +18837,17 @@ II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
 Selon les données communiquées par la DGCL aux rapporteurs spéciaux du Sénat, le mécanisme adopté par l’Assemblée coûterait entre 6 et 7 millions d’euros, 700 à 800 communes étant concernées. Le lissage adopté par le Sénat étant plus favorable aux communes bénéficiaires, il sera aussi plus coûteux.
 
-● En deuxième lieu, par l’adoption d’un amendement des rapporteurs spéciaux avec avis favorable du Gouvernement, le Sénat a souhaité que cette garantie ne soit pas financée sur les sommes affectées de manière globale à la DSR mais, s’inspirant des dispositions applicables à la garantie au titre de la DSR « bourg centre », sur la seule enveloppe de la fraction « cible ».
+- En deuxième lieu, par l’adoption d’un amendement des rapporteurs spéciaux avec avis favorable du Gouvernement, le Sénat a souhaité que cette garantie ne soit pas financée sur les sommes affectées de manière globale à la DSR mais, s’inspirant des dispositions applicables à la garantie au titre de la DSR « bourg centre », sur la seule enveloppe de la fraction « cible ».
 
-● Enfin, avec avis défavorable de la commission et de sagesse du Gouvernement, le Sénat a adopté un amendement de M. Didier Rambaud (LaREM) pour octroyer, en 2019, aux communes devenues inéligibles à la DSR « cible » en 2018, qui n’avaient ainsi pas perçu de DSR cible cette même année, et qui seront toujours inéligibles en 2019, une DSR de 50 % du montant perçu en 2017.
+- Enfin, avec avis défavorable de la commission et de sagesse du Gouvernement, le Sénat a adopté un amendement de M. Didier Rambaud (LaREM) pour octroyer, en 2019, aux communes devenues inéligibles à la DSR « cible » en 2018, qui n’avaient ainsi pas perçu de DSR cible cette même année, et qui seront toujours inéligibles en 2019, une DSR de 50 % du montant perçu en 2017.
 
 III.  LA POSITION DU RAPPORTEUR GÉNÉRAL
 
-● En ce qui concerne l’instauration d’une garantie sur trois ans en cas de perte d’éligibilité à la DSR « cible », le Rapporteur général considère que l’initiative adoptée par l’Assemblée nationale était suffisante pour amortir la perte de cette fraction de la DSR. L’idée était d’ailleurs de calquer cette garantie sur celle existant pour la fraction « bourg-centre ». En outre, dès lors que le Sénat a choisi de financer la garantie sur la seule DSR « cible » (voir infra), il convient d’en limiter le coût. Le Rapporteur général propose donc sur ce point de revenir à la rédaction adoptée par l’Assemblée nationale.
+- En ce qui concerne l’instauration d’une garantie sur trois ans en cas de perte d’éligibilité à la DSR « cible », le Rapporteur général considère que l’initiative adoptée par l’Assemblée nationale était suffisante pour amortir la perte de cette fraction de la DSR. L’idée était d’ailleurs de calquer cette garantie sur celle existant pour la fraction « bourg-centre ». En outre, dès lors que le Sénat a choisi de financer la garantie sur la seule DSR « cible » (voir infra), il convient d’en limiter le coût. Le Rapporteur général propose donc sur ce point de revenir à la rédaction adoptée par l’Assemblée nationale.
 
-● S’agissant de l’assiette du financement de cette garantie, il apparaît en effet cohérent au Rapporteur général de la circonscrire à la DSR « cible » plutôt qu’à l’ensemble de la DSR. Cette initiative rapproche en outre en la matière le régime de la DSR « cible » et de la DSR « bourg centre ». Le Rapporteur général propose donc de maintenir sur ce point la rédaction votée par le Sénat.
+- S’agissant de l’assiette du financement de cette garantie, il apparaît en effet cohérent au Rapporteur général de la circonscrire à la DSR « cible » plutôt qu’à l’ensemble de la DSR. Cette initiative rapproche en outre en la matière le régime de la DSR « cible » et de la DSR « bourg centre ». Le Rapporteur général propose donc de maintenir sur ce point la rédaction votée par le Sénat.
 
-● Enfin, la « récupération », non renouvelable, des communes devenues inéligibles à la DSR « cible » en 2018, pour la seule année 2019, peut se justifier dans une optique d’équité. Le Rapporteur général propose donc de la maintenir.
+- Enfin, la « récupération », non renouvelable, des communes devenues inéligibles à la DSR « cible » en 2018, pour la seule année 2019, peut se justifier dans une optique d’équité. Le Rapporteur général propose donc de la maintenir.
 
 Il est bien précisé dans le dispositif que le montant perçu sera de 50 % de la DSR cible perçue en 2017 ; M. Charles Guené, rapporteur spécial de la commission des finances du Sénat, a précisé en séance publique que le coût pour les autres communes s’élèverait cependant à 14 millions d’euros.
 
@@ -18947,9 +18855,7 @@ Il est bien précisé dans le dispositif que le montant perçu sera de 50 % de l
 
 <!-- p. 689 -->
 
-—
-
-—  689  —
+- 689 —
 
 Article 79 de la dota ée par la m
 
@@ -19111,17 +19017,7 @@ pole du Grand
 
 d Paris.
 
-● Une tition des
-
-dotation d ressources
-
-d’équilibr s qui corr
-
-re vise à responde, p
-
-garantir à pour les E
-
-à la MGP EPT, à cel
+- Une tition des dotation d ressources d’équilibr s qui corr re vise à responde, p garantir à pour les E à la MGP EPT, à cel
 
 P et aux
 
@@ -19136,7 +19032,7 @@ lles perçue anciens EPCI en 2015. L’éventuel excédent est versé par les EP
 
 En 2017, les EPT ont perçu davantage que les anciens EPCI correspondants en 2015. Ainsi, ils ont versé à la MGP 928 millions d’euros de dotations d’équilibres. Il convient de préciser que l’article 79 sexies, adopté dans une rédaction conforme par le Sénat, a maintenu, pour l’année 2019, la DI des ressources prises en compte pour le calcul de la dotation d’équilibre, afin de garantir l’équilibre financier des EPT.
 
-● En outre, une dotation de soutien à l’investissement territorial (DSIT) a été instituée au profit des EPT. Elle leur est versée par la MGP. Elle est prélevée sur la CVAE et la CFE et elle est calculée en fonction du dynamisme de ces impositions d’une année sur l’autre. En revanche, entre 2016 et 2020, à titre dérogatoire, seule la dynamique de la CVAE est prise en compte pour le calcul de la DSIT.
+- En outre, une dotation de soutien à l’investissement territorial (DSIT) a été instituée au profit des EPT. Elle leur est versée par la MGP. Elle est prélevée sur la CVAE et la CFE et elle est calculée en fonction du dynamisme de ces impositions d’une année sur l’autre. En revanche, entre 2016 et 2020, à titre dérogatoire, seule la dynamique de la CVAE est prise en compte pour le calcul de la DSIT.
 
 En 2017, en application de ces dispositions, la MGP a versé 13,9 millions d’euros de DSIT aux EPT. En revanche, en 2018, la CVAE perçue par la MGP a baissé ; cette dynamique négative a conduit à un montant nul de DSIT pour cette année.
 
@@ -19202,16 +19098,14 @@ Le classement des zones « Natura 2000 » s’impose aux communes concernées et
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
-● En premier lieu, le Sénat a adopté un amendement du Gouvernement, avec avis favorable de la commission, à l’article 39, pour modifier les crédits détaillés à l’état B annexé au projet de loi de finances. Il a ainsi majoré de 5 518 772 euros en AE et en CP le programme 119 Concours financiers aux collectivités territoriales et à leurs groupements de la mission Relations avec les collectivités territoriales. Ces crédits constitueront le support budgétaire de la nouvelle dotation Natura 2000 créée à l’article 79 septies. Afin de maintenir
-
-(1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
+- En premier lieu, le Sénat a adopté un amendement du Gouvernement, avec avis favorable de la commission, à l’article 39, pour modifier les crédits détaillés à l’état B annexé au projet de loi de finances. Il a ainsi majoré de 5 518 772 euros en AE et en CP le programme 119 Concours financiers aux collectivités territoriales et à leurs groupements de la mission Relations avec les collectivités territoriales. Ces crédits constitueront le support budgétaire de la nouvelle dotation Natura 2000 créée à l’article 79 septies. Afin de maintenir (1) Loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 693 -->
 <!-- entete-page: — 693 — -->
 
 constante l’enveloppe globale des concours financiers de l’État aux collectivités, le Sénat a parallèlement adopté deux amendements de coordination aux articles 23 et 28, qui minorent de 5 millions d’euros le prélèvement sur recettes au titre de la DGF.
 
-● En ce qui concerne précisément l’article 79 septies, le Sénat a adopté, contre l’avis défavorable de la commission et du Gouvernement, deux amendements identiques de Mme Évelyne Perrot (UC) et plusieurs de ses collègues, d’une part, et de MM. Pascal Savoldelli et Éric Bocquet (CRCE), d’autre part.
+- En ce qui concerne précisément l’article 79 septies, le Sénat a adopté, contre l’avis défavorable de la commission et du Gouvernement, deux amendements identiques de Mme Évelyne Perrot (UC) et plusieurs de ses collègues, d’une part, et de MM. Pascal Savoldelli et Éric Bocquet (CRCE), d’autre part.
 
 Ces amendements suppriment la condition, prévue dans le dispositif adopté à l’Assemblée nationale, qui réservait la dotation aux communes dont le territoire terrestre est couvert à plus de 75 % par un site « Natura 2000 ».
 
@@ -19319,7 +19213,7 @@ A.  ÉTAT DU DROIT
 
 Le présent article propose un léger élargissement de la dotation politique de la ville (DPV) et une transformation de la dotation globale d’équipement des départements (DGE) en dotation de soutien à l’investissement des départements (DSID).
 
-● La DPV est répartie en enveloppes départementales, en deux parts :
+- La DPV est répartie en enveloppes départementales, en deux parts :
 
 - la première (75 % des crédits) est répartie entre les communes en fonction d’un indice synthétique de ressources et de charges et est plafonnée à 180 communes ;
 
@@ -19330,7 +19224,7 @@ Le présent article propose un léger élargissement de la dotation politique de
 
 Pour y être éligible, une commune doit avoir été éligible à la DSU l’année précédente, 19 % de sa population « DGF », au moins, doit être située en quartiers prioritaires de la ville (QPV) et doit faire l’objet d’une convention avec l’Agence nationale pour la rénovation urbaine (ANRU) ou être citée dans la liste, arrêtée en 2015, des quartiers prioritaires qui présentent les dysfonctionnements les plus importants.
 
-● La DGE est également composée de deux parts :
+- La DGE est également composée de deux parts :
 
 - l’une destinée à financer à hauteur d’un taux de concours les dépenses des départements dans les domaines de l’aménagement foncier et de l’équipement rural (76 % des crédits) ;
 
@@ -19338,7 +19232,7 @@ Pour y être éligible, une commune doit avoir été éligible à la DSU l’ann
 
 B.  DISPOSITIF PROPOSÉ
 
-● L’article 81 propose d’assouplir les conditions de la DPV :
+- L’article 81 propose d’assouplir les conditions de la DPV :
 
 - il suffira d’avoir été éligible à la DSU dans les trois années précédentes ;
 
@@ -19350,7 +19244,7 @@ B.  DISPOSITIF PROPOSÉ
 
 Selon le Gouvernement, en cas d’adoption de ce dispositif, 199 communes seront éligibles, dont 17 outre-mer en 2019.
 
-● Cet article opère une transformation de la DGE en DSID.
+- Cet article opère une transformation de la DGE en DSID.
 
 La première part permettra de financer les projets d’investissement des collectivités éligibles (77 % des crédits). Des enveloppes régionales comprises entre 1 500 000 euros et 18 millions d’euros, calculées en fonction de la population régionale et de la population des communes rurales, permettront au préfet de région d’octroyer des subventions.
 
@@ -19369,7 +19263,7 @@ II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
 Le Sénat a amendé substantiellement l’article 81 dans sa version adoptée par l’Assemblée nationale.
 
-● En premier lieu, il propose de profondément modifier le régime de dotation de soutien à l’investissement local (DSIL). Il a ainsi adopté, contre l’avis défavorable de la commission des finances et du Gouvernement, un amendement de M. Loïc Hervé (UC) présenté au nom de la commission des lois et quatre sous-amendements de M. Hervé Maurey (UC) et de plusieurs de ses collègues.
+- En premier lieu, il propose de profondément modifier le régime de dotation de soutien à l’investissement local (DSIL). Il a ainsi adopté, contre l’avis défavorable de la commission des finances et du Gouvernement, un amendement de M. Loïc Hervé (UC) présenté au nom de la commission des lois et quatre sous-amendements de M. Hervé Maurey (UC) et de plusieurs de ses collègues.
 
 Ainsi, le dispositif adopté par le Sénat divise la DSIL en deux parts, l’une de 20 % des crédits au niveau du préfet de région, l’autre de 80 % relevant du préfet de département, les enveloppes départementales étant définies en fonction de la population.
 
@@ -19394,9 +19288,9 @@ Toutefois, les compétences de cette commission des investissements locaux serai
 
 Enfin, s’inspirant des dispositions applicables à la DSIL, l’amendement rend obligatoire la publication des subventions attribuées au titre de la DETR, avant le 30 septembre de l’exercice en cours, sur le site internet officiel de l’État dans le département.
 
-● S’agissant de la DETR, le Sénat a par ailleurs adopté, avec avis de sagesse de la commission et défavorable du Gouvernement, un amendement de M. Loïc Hervé (UC), présenté au nom de la commission des lois, sous-amendé à l’initiative de M. Didier Marie (SR) et plusieurs de ses collègues, qui prévoit qu’une fraction de 15 % de chaque enveloppe départementale est réservée au financement d’opérations des communes de moins de 2 000 habitants dont le montant n’excède pas 50 000 euros.
+- S’agissant de la DETR, le Sénat a par ailleurs adopté, avec avis de sagesse de la commission et défavorable du Gouvernement, un amendement de M. Loïc Hervé (UC), présenté au nom de la commission des lois, sous-amendé à l’initiative de M. Didier Marie (SR) et plusieurs de ses collègues, qui prévoit qu’une fraction de 15 % de chaque enveloppe départementale est réservée au financement d’opérations des communes de moins de 2 000 habitants dont le montant n’excède pas 50 000 euros.
 
-● Enfin, après un avis de sagesse de la commission et défavorable du Gouvernement, le Sénat a adopté deux amendements identiques de M. Daniel Laurent (LR) et plusieurs de ses collègues, d’une part, et de M. Loïc Hervé (UC) et plusieurs de ses collègues, d’autre part.
+- Enfin, après un avis de sagesse de la commission et défavorable du Gouvernement, le Sénat a adopté deux amendements identiques de M. Daniel Laurent (LR) et plusieurs de ses collègues, d’une part, et de M. Loïc Hervé (UC) et plusieurs de ses collègues, d’autre part.
 
 <!-- p. 701 -->
 <!-- entete-page: — 701 — -->
@@ -19447,15 +19341,15 @@ Elle peut être « verticale », impulsée par l’État (notamment via la DGF) 
 
 Deux mécanismes de péréquation horizontale importants existent au niveau des départements.
 
-● Le fonds national de péréquation des droits de mutation à titre onéreux (DMTO) perçus par les départements, pour 625 millions d’euros, est alimenté par deux prélèvements : l’un « sur stock », en fonction du niveau des DMTO du département, l’autre « sur flux », fondé sur le dynamise des recettes de DMTO d’un département. Les deux prélèvements sont plafonnés à 5 % des DMTO perçus l’année précédente chacun.
+- Le fonds national de péréquation des droits de mutation à titre onéreux (DMTO) perçus par les départements, pour 625 millions d’euros, est alimenté par deux prélèvements : l’un « sur stock », en fonction du niveau des DMTO du département, l’autre « sur flux », fondé sur le dynamise des recettes de DMTO d’un département. Les deux prélèvements sont plafonnés à 5 % des DMTO perçus l’année précédente chacun.
 
 Les départements éligibles sont ceux dont le potentiel financier ou le revenu par habitant sont inférieurs à la moyenne nationale. Le niveau de péréquation dépend des DMTO perçus : 11,48 milliards d’euros en 2017, ce qui a porté les ressources du fonds à 632 millions d’euros cette même année.
 
 En 2018, on dénombre 29 départements contributeurs nets et 71 bénéficiaires nets. Le taux de reversement global au profit des départements bénéficiaires nets est ressorti à 11,5 %, ce qui démontre l’efficacité péréquatrice du fonds. Le CFL peut lisser les recettes de DMTO, très volatiles d’une année sur l’autre. Il a exercé cette faculté en 2018 en décidant la mise en réserve de 120 millions sur les 772,3 prélevés.
 
-● Le fonds de solidarité en faveur des départements (485 millions d’euros) met également en œuvre une péréquation des DMTO et est alimenté par un prélèvement forfaitaire de 0,35 % sur ceux-ci. Il a pour objet de réduire les inégalités relatives aux restes à charges en matière d’AIS (1).
+- Le fonds de solidarité en faveur des départements (485 millions d’euros) met également en œuvre une péréquation des DMTO et est alimenté par un prélèvement forfaitaire de 0,35 % sur ceux-ci. Il a pour objet de réduire les inégalités relatives aux restes à charges en matière d’AIS (1).
 
-● La somme des prélèvements au titre de ces deux fonds est soumise à un plafond commun fixé à 12 % du produit des DMTO perçus par le département l’année précédant celle de la répartition (2).
+- La somme des prélèvements au titre de ces deux fonds est soumise à un plafond commun fixé à 12 % du produit des DMTO perçus par le département l’année précédant celle de la répartition (2).
 
 La péréquation ne permet malheureusement pas de garantir de manière durable l’équilibre financier des départements, du fait notamment du poids croissant du financement des AIS. Comme le notent les rapporteurs spéciaux de la commission des finances du Sénat, « la dynamique des ressources n’a pas suivi la dynamique des dépenses, ce qui laisse aux départements un reste à charge considérable, qui s’élève à 9 milliards d’euros en 2017 ».
 
@@ -19488,7 +19382,7 @@ Selon l’exposé sommaire de l’amendement, en ce qui concerne ce nouveau fond
 
 II.  LES MODIFICATIONS APPORTÉES PAR LE SÉNAT
 
-● Le Sénat a adopté, avec avis favorable de la commission des finances, un amendement du Gouvernement qui tire les conséquences de la concertation mise en œuvre avec l’ADF. Il substitue au relèvement du plafond cumulé des contributions aux deux fonds de péréquation des DMTO un nouveau fonds de soutien interdépartemental à destination des départements.
+- Le Sénat a adopté, avec avis favorable de la commission des finances, un amendement du Gouvernement qui tire les conséquences de la concertation mise en œuvre avec l’ADF. Il substitue au relèvement du plafond cumulé des contributions aux deux fonds de péréquation des DMTO un nouveau fonds de soutien interdépartemental à destination des départements.
 
 <!-- p. 705 -->
 <!-- entete-page: — 705 — -->
@@ -19513,7 +19407,7 @@ La répartition entre les départements éligibles à la seconde part sera opér
 
 Il est précisé dans l’exposé sommaire de l’amendement que le montant et les règles de répartition prévues pour ce nouveau fonds de péréquation interdépartemental sont « conformes à la proposition de l’ADF » et visent à soutenir les « départements très ruraux », ce qui renvoie à la première part, et ceux « caractérisés par une situation sociale dégradée », ce qui renvoie à la seconde fraction. Un département peut être éligible à une seule part, aux deux parts, ou à aucune.
 
-● Le Sénat a adopté, avec avis de sagesse de la commission, un second amendement du Gouvernement pour :
+- Le Sénat a adopté, avec avis de sagesse de la commission, un second amendement du Gouvernement pour :
 
 - préciser que le fonds de stabilisation concerne aussi la métropole de Lyon, la métropole de Lyon, la collectivité de Corse, les collectivités territoriales de Guyane et de Martinique, et le Département de Mayotte ;
 

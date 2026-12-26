@@ -4451,13 +4451,13 @@ Ces crédits sont destinés à financer les opérations suivantes :
 
 Deux opérations sont menées simultanément :
 
-### • Projet Cité du théâtre
+### Projet Cité du théâtre
 
 Le rapprochement au sein de la Cité du théâtre de la Comédie-Française, de l’Odéon – Théâtre de l’Europe et du Conservatoire national supérieur d’art dramatique va permettre, au-delà de la réponse désormais urgente à des besoins identifiés de longue date, de tisser des liens nationaux et internationaux sur des propositions théâtrales renouvelées tout en misant sur les synergies et la création d’outils partagés pour les opérateurs. Exemplaire sur le volet environnemental, ce nouvel outil permettra l’élargissement des publics mais aussi la formation des acteurs et des metteurs en scène de demain. Il favorisera le développement local, notamment par l’éducation artistique et culturelle.
 
 Les études de maîtrise d’œuvre de ce projet se poursuivront en 2021, année durant laquelle sera déposé le permis de construire.
 
-### • Projet Bastille
+### Projet Bastille
 
 La Cité du théâtre est subordonnée à la relocalisation sur le site de Bastille des fonctions de l’Opéra national de Paris actuellement hébergées aux ateliers Berthier. Le projet Bastille comprend l’aménagement de la salle modulable de l’Opéra Bastille et la construction d’un bâtiment dédié aux fonctions logistiques sur le terrain des délaissés. L’exploitation de la salle dite « modulable » et des nouveaux espaces de Bastille permettra d’ouvrir de nouvelles perspectives artistiques et économiques à l’Opéra.
 

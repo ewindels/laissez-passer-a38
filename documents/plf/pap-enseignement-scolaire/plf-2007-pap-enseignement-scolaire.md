@@ -4710,9 +4710,7 @@ Il appartient à chaque responsable opérationnel -académique, départemental o
 
 ### OBJECTIF 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective
 
-- INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours
-
-(AFPS).
+- INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
 
 - INDICATEUR 3.2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
 
@@ -5050,9 +5048,7 @@ L’action relative à la santé scolaire porte particulièrement sur les points
 
 - Circulaires n° 2001-012, n° 2001-013, et n° 2001-014 du 12 janvier 2001.
 
-- Circulaire n° 2003-210 du 1er
-
-décembre 2003. ACTION n° 03 Accompagnement des élèves handicapés
+- Circulaire n° 2003-210 du 1er décembre 2003. ACTION n° 03 Accompagnement des élèves handicapés
 
 3,4 %
 

@@ -264,7 +264,7 @@ toutes natures et de cotisations sociales
 
 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
-### • Par le renforcement des procédés d’appréhension de la fraude
+### Par le renforcement des procédés d’appréhension de la fraude
 
 Pour renforcer le contrôle, la procédure de flagrance fiscale a été étendue (article 12 de la loi du 23 octobre 2018 relative à la lutte contre la fraude). Les faits constitutifs de flagrance fiscale ont été élargis aux cas de défaillance déclarative des principaux impôts et taxes généralement dus ou collectés par un contribuable exerçant une activité professionnelle et la mise œuvre de cette procédure a été simplifiée.
 
@@ -274,7 +274,7 @@ Dans le cadre de la lutte contre la fraude fiscale internationale : les moyens 
 
 Enfin, le dispositif d’indemnisation des aviseurs fiscaux a été renforcé par la loi de finances pour 2020 (article 175) en étendant son champs d’application jusqu’alors centré sur la lutte contre la fraude fiscale internationale à la lutte contre la fraude à la TVA. En outre, la loi autorise l’expérimentation d’un nouveau périmètre correspondant à des manquements graves lorsqu’ils présentent un enjeu fiscal supérieur à 100 000 €.
 
-### • Par une meilleure pénalisation de la fraude et une meilleure sanction
+- Par une meilleure pénalisation de la fraude et une meilleure sanction
 
 La loi relative à la lutte contre la fraude adoptée le 23 octobre 2018 a mis à la disposition de la puissance publique de nouveaux outils pour lutter efficacement contre la fraude fiscale, en renforçant les moyens judiciaires mis en œuvre pour détecter et traiter les fraudes les plus graves.
 
@@ -889,11 +889,11 @@ Les moyens et objectifs du programme permettent ainsi à la mission de contrôle
 
 En 2022, l’action de la DGDDI sera articulée autour de 3 objectifs qui structurent son projet de performance :
 
-### – amplifier la lutte contre les trafics et la criminalité organisée et garantir la conformité des marchandises sur l’ensemble de la chaîne logistique ;
+- amplifier la lutte contre les trafics et la criminalité organisée et garantir la conformité des marchandises sur l’ensemble de la chaîne logistique ;
 
-### – optimiser et moderniser le traitement des flux de marchandises en frontière et consolider l’accompagnement des entreprises ;
+- optimiser et moderniser le traitement des flux de marchandises en frontière et consolider l’accompagnement des entreprises ;
 
-### – faire de la douane une administration moderne et innovante.
+- faire de la douane une administration moderne et innovante.
 
 ### 1 – Amplifier la lutte contre les trafics et la criminalité organisée et garantir la conformité des marchandises sur l’ensemble de la chaîne logistique
 
@@ -2607,16 +2607,16 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2016-2017
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2019 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2020 | Autres impôts › Situation au 31/12/2019 | Autres impôts › Situation au 31/12/2020 | Total › Situation au 31/12/2019 | Total › Situation au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| • Émissions | 3 038 | 3 038 | 41 | 41 | 3 079 | 3 079 |
-| • Majorations et frais de poursuites | 249 | 249 | 1 | 1 | 250 | 250 |
+| Émissions | 3 038 | 3 038 | 41 | 41 | 3 079 | 3 079 |
+| Majorations et frais de poursuites | 249 | 249 | 1 | 1 | 250 | 250 |
 | Total A | 3 287 | 3 287 | 42 | 42 | 3 329 | 3 329 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| • en % | 28,67 | 26,56 | 2,20 | 1,17 | 28,34 | 26,24 |
-| • en montant (en millions €) | 942 | 873 | 1 | 1 | 943 | 874 |
+| en % | 28,67 | 26,56 | 2,20 | 1,17 | 28,34 | 26,24 |
+| en montant (en millions €) | 942 | 873 | 1 | 1 | 943 | 874 |
 | Total B | 942 | 873 | 1 | 1 | 943 | 874 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| • Paiements effectifs | 870 | 950 | 36 | 37 | 906 | 987 |
-| • Dégrèvements et admissions en non-valeur | 394 | 555 | 2 | 2 | 396 | 557 |
+| Paiements effectifs | 870 | 950 | 36 | 37 | 906 | 987 |
+| Dégrèvements et admissions en non-valeur | 394 | 555 | 2 | 2 | 396 | 557 |
 | Total C | 1 264 | 1 505 | 38 | 39 | 1 302 | 1 544 |
 | D. Restes à recouvrer (en millions €) | 2 023 | 1 782 | 4 | 3 | 2 027 | 1 785 |
 | E. Taux de recouvrement brut C/A (%) | 38,47 | 45,77 | 92,77 | 94,55 | 39,15 | 46,38 |
@@ -2664,12 +2664,12 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 64,22 | 45,77 | 90,51 | 94,55 | 64,86 | 46,38 |
 | C. Cotes restant à solder | 35,78 | 54,23 | 9,49 | 5,45 | 35,14 | 53,62 |
-| • Réclamations suspensives | 28,65 | 44,36 | 31,89 | 19,80 | 28,67 | 44,33 |
-| • Productions aux redressements et liquidations judiciaires | 6,07 | 4,62 | 3,24 | 1,67 | 6,05 | 4,61 |
-| • Admissions en non-valeur | 1,89 | 1,50 | 1,08 | 0,18 | 1,88 | 1,50 |
-| • Dégrèvements en instance | 0,21 | 0,10 | 0,54 | 0,08 | 0,21 | 0,10 |
-| • Moratoires imposés | 2,37 | 1,15 | 2,16 | 10,83 | 2,37 | 1,16 |
-| • Poursuites et délais en cours | 60,82 | 48,27 | 61,08 | 67,43 | 60,82 | 48,29 |
+| Réclamations suspensives | 28,65 | 44,36 | 31,89 | 19,80 | 28,67 | 44,33 |
+| Productions aux redressements et liquidations judiciaires | 6,07 | 4,62 | 3,24 | 1,67 | 6,05 | 4,61 |
+| Admissions en non-valeur | 1,89 | 1,50 | 1,08 | 0,18 | 1,88 | 1,50 |
+| Dégrèvements en instance | 0,21 | 0,10 | 0,54 | 0,08 | 0,21 | 0,10 |
+| Moratoires imposés | 2,37 | 1,15 | 2,16 | 10,83 | 2,37 | 1,16 |
+| Poursuites et délais en cours | 60,82 | 48,27 | 61,08 | 67,43 | 60,82 | 48,29 |
 <!-- /tableau -->
 
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu'en nombre, avec 53,6 % du montant des cotes restant à recouvrer, représentant 35,1 % du nombre des émissions. Pour l'impôt sur le revenu et les prélèvements sociaux, 54,2 % du montant des cotes restent à recouvrer, ce qui représente 35,8 % du nombre des émissions. Pour les autres impôts, 5,5 % du montant des cotes restent à recouvrer, ce qui représente 9,5 % du nombre des émissions.
@@ -2682,16 +2682,16 @@ Globalement, le poids des restes à recouvrer dans les émissions est plus impor
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2019 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2020 | Autres impôts › Situation au 31/12/2019 | Autres impôts › Situation au 31/12/2020 | Total › Situation au 31/12/2019 | Total › Situation au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| • Émissions | 1 296 | 1 296 | 10 | 10 | 1 306 | 1 306 |
-| • Majorations et frais de poursuites | 76 | 102 | 0 | 1 | 76 | 103 |
+| Émissions | 1 296 | 1 296 | 10 | 10 | 1 306 | 1 306 |
+| Majorations et frais de poursuites | 76 | 102 | 0 | 1 | 76 | 103 |
 | Total A | 1 372 | 1 398 | 10 | 11 | 1 382 | 1 409 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| • en % | 16,43 | 23,62 | 10,15 | 7,53 | 16,38 | 23,49 |
-| • en montant (en millions €) | 225 | 330 | 1 | 1 | 226 | 331 |
+| en % | 16,43 | 23,62 | 10,15 | 7,53 | 16,38 | 23,49 |
+| en montant (en millions €) | 225 | 330 | 1 | 1 | 226 | 331 |
 | Total B | 225 | 330 | 1 | 1 | 226 | 331 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| • Paiements effectifs (C1) | 288 | 413 | 7 | 8 | 295 | 421 |
-| • Dégrèvements et admissions en non-valeur | 31 | 105 | 0 | 1 | 31 | 106 |
+| Paiements effectifs (C1) | 288 | 413 | 7 | 8 | 295 | 421 |
+| Dégrèvements et admissions en non-valeur | 31 | 105 | 0 | 1 | 31 | 106 |
 | dont dégrèvements (C2) | 29 | 75 | 0 | 1 | 29 | 76 |
 | Total C | 319 | 518 | 7 | 9 | 326 | 527 |
 | D. Taux de recouvrement brut C/A (%) | 23,28 | 37,08 | 67,03 | 84,55 | 23,63 | 37,45 |
@@ -2718,16 +2718,16 @@ En écartant les suspensions légales de paiements des émissions 2019, sur lesq
 |  | Situation au 31/12/2020 › Impôt sur le revenu et prélèvements sociaux | Situation au 31/12/2020 › Autres impôts | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| • Émissions | 754 | 4 | 758 |  |
-| • Majorations et frais de poursuites | 40 | 0 | 40 |  |
+| Émissions | 754 | 4 | 758 |  |
+| Majorations et frais de poursuites | 40 | 0 | 40 |  |
 | Total A | 794 | 4 | 798 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| • en % | 15,78 | 4,84 |  | 15,72 |
-| • en montant (en millions €) | 125 | 0 | 125 |  |
+| en % | 15,78 | 4,84 |  | 15,72 |
+| en montant (en millions €) | 125 | 0 | 125 |  |
 | Total B | 125 | 0 | 125 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| • Paiements effectifs (C1) | 138 | 2 | 140 | 88,46 |
-| • Dégrèvements et admissions en non-valeur | 18 | 0 | 18 | 11,54 |
+| Paiements effectifs (C1) | 138 | 2 | 140 | 88,46 |
+| Dégrèvements et admissions en non-valeur | 18 | 0 | 18 | 11,54 |
 | dont dégrèvements (C2) | 18 | 0 | 18 |  |
 | Total C | 156 | 2 | 158 | 100,00 |
 | D. Taux de recouvrement brut C/A (%) | 19,71 | 57,64 |  | 19,92 |
@@ -3758,9 +3758,9 @@ Le 1er juillet 2019, le service national de douane judiciaire (SNDJ) s’est tra
 
 La compétence légale d’attribution des ODJ et des OFJ n’a pas été modifiée par la création du SEJF. Pour autant, le regroupement au sein d’un même service de ces deux catégories d’agent permet des synergies dans l’exercice de leurs missions de police judiciaire :
 
-— par la mise en commun de moyens matériels spécifiques d’enquête et d’analyse criminelle, de la formation dispensée pour obtenir la qualification d’ODJ/OFJ ;
+- par la mise en commun de moyens matériels spécifiques d’enquête et d’analyse criminelle, de la formation dispensée pour obtenir la qualification d’ODJ/OFJ ;
 
-— par le partage du savoir-faire reconnu des ODJ en matière de démantèlement d’organisations structurées et de blanchiment de fraudes financières complexes (escroqueries à la TVA, fraude aux accises, blanchiment de fraude fiscale).
+- par le partage du savoir-faire reconnu des ODJ en matière de démantèlement d’organisations structurées et de blanchiment de fraudes financières complexes (escroqueries à la TVA, fraude aux accises, blanchiment de fraude fiscale).
 
 Au 30 décembre 2020, le SEJF s’est déjà vu confier 75 affaires relevant de sa branche fiscale (art. 28-2 CPP), dont plus de 20 % d’entre elles ont fait l’objet d’une co-désignation entre des OFJ et des ODJ. Sur les six premiers mois de 2021, 26 nouvelles enquêtes ont été confiées aux OFJ, confirmant ainsi la volonté des magistrats de saisir le SEJF sur les affaires de présomption de fraudes fiscales complexes et le blanchiment de ces fraudes.
 
@@ -5261,7 +5261,7 @@ La section J2 bénéficie en outre du soutien d’un JA, affecté à 50% à la s
 
 #### Nanterre :
 
-### · Au parquet :
+- Au parquet :
 
 - 7 magistrats (1 PRA, 1 1er VPR, 1 VPR, 4 S)
 
@@ -5269,23 +5269,23 @@ La section J2 bénéficie en outre du soutien d’un JA, affecté à 50% à la s
 
 - 1 juriste assistant
 
-### · A l’instruction :
+- A l’instruction :
 
 - 4 magistrats (1 1er VPI et 3 VPI)
 
-### · Au siège correctionnel :
+- Au siège correctionnel :
 
 - 2 VP exerçant à temps plein au sein de la 15e chambre outre 10 assesseurs (MTT et magistrats des autres pôles) se relayant pour compléter la formation.
 
 #### Bastia :
 
-### · Au parquet :
+- Au parquet :
 
 - 2 magistrats (1 PRA et 1 VPR)
 
-·  A l’instruction : 1 VPI (en charge à 90%)
+- A l’instruction : 1 VPI (en charge à 90%)
 
-·  Au siège correctionnel : la 1ère VP (50% ETPT sur les dossiers économiques et financiers)
+- Au siège correctionnel : la 1ère VP (50% ETPT sur les dossiers économiques et financiers)
 
 En outre,  le PEF Bastia bénéficie du soutien de 2 AS.
 

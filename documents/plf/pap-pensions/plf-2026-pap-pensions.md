@@ -155,7 +155,7 @@ La section n° 1 retrace principalement :
 
 - les versements réalisés par les agents au titre des validations de services, de la prise en compte des périodes d’études, et les récupérations des indus sur pensions.
 
-##### • en dépenses :
+- en dépenses :
 
 - les pensions versées au titre du code des pensions civiles et militaires de retraite (PCMR) ainsi que les majorations de ces pensions ;
 

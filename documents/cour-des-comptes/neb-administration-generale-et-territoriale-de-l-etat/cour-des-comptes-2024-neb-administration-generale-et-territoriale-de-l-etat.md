@@ -1092,9 +1092,7 @@ L’écart entre les prévisions d’exécution et l’exécution 2024 des créd
 
 M€) et plus précisément le report d’une partie des remboursements sur 2025, à hauteur de 18,89 M€ et la durée très réduite de la campagne électorale qui s’est traduite par une diminution des remboursements de l’ordre de 45% et conduit à une prévision ajustée à hauteur de 22,7 M€ (-18,16 M€)29 ;
 
-- des dépenses en retrait sur les autres postes de dépenses des élections législatives
-
-(- 15,8 M€), notamment les remboursements de propagande (-3,30 M€), les opérations de mise sous pli ( 3,50 M€) ainsi que le report du paiement de la campagne audiovisuelle (-1,06 M€) ; une partie de ces dépenses fait l’objet d’une demande de report ;
+- des dépenses en retrait sur les autres postes de dépenses des élections législatives (- 15,8 M€), notamment les remboursements de propagande (-3,30 M€), les opérations de mise sous pli ( 3,50 M€) ainsi que le report du paiement de la campagne audiovisuelle (-1,06 M€) ; une partie de ces dépenses fait l’objet d’une demande de report ;
 
 - des retards dans l’instruction des surcoûts réclamés par La Poste dans le cadre de l’acheminement des plis de propagande des élections législatives anticipées, initialement prévus à hauteur de 6,8 M€ ;
 
@@ -1954,9 +1952,7 @@ Les programmes 216 et 354 ne sont pas concernés par des dépenses fiscales.
 
 - L’agence nationale des titres sécurisés, exercices 2018 – 2022 ; avril 2024
 
-- Le secrétariat général du comité interministériel de prévention de la délinquance
-
-(SGCIPDR), observations définitives et référé, mars 2024 ;
+- Le secrétariat général du comité interministériel de prévention de la délinquance (SGCIPDR), observations définitives et référé, mars 2024 ;
 
 - L’Institut des hautes études du ministère de l’intérieur, septembre 2024 ;
 

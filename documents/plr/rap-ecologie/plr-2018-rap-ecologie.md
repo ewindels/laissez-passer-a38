@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -15627,17 +15633,17 @@ Conformément aux articles L. 221-3 et R. 221-9 à R. 221-14 du code de l’envi
 
 Les missions confiées par l’État aux AASQA sont fixées par l’arrêté du 19 avril 2017 relatif au dispositif national de surveillance de la qualité de l’air ambiant. Ces missions consistent notamment à :
 
-·         surveiller et évaluer la qualité de l’air ambiant pour les polluants réglementés ;
+- surveiller et évaluer la qualité de l’air ambiant pour les polluants réglementés ;
 
-·         prévoir la qualité de l’air pour certains polluants ;
+- prévoir la qualité de l’air pour certains polluants ;
 
-·         informer quotidiennement les préfets sur la qualité de l’air observée et prévisible, en cas d’épisode de pollution atmosphérique ;
+- informer quotidiennement les préfets sur la qualité de l’air observée et prévisible, en cas d’épisode de pollution atmosphérique ;
 
-·         informer quotidiennement le public sur la qualité de l’air observée et prévisible, relayer, le cas échéant sur délégation du préfet, les informations et recommandations préfectorales relatives aux épisodes de pollution ;
+- informer quotidiennement le public sur la qualité de l’air observée et prévisible, relayer, le cas échéant sur délégation du préfet, les informations et recommandations préfectorales relatives aux épisodes de pollution ;
 
-·         réaliser un inventaire régional spatialisé des émissions primaires des polluants atmosphériques ;
+- réaliser un inventaire régional spatialisé des émissions primaires des polluants atmosphériques ;
 
-·         pour les régions concernées, évaluer l’impact sur la qualité de l’air ambiant des réductions d’émissions de polluants atmosphériques générées par les plans de protection de l’atmosphère lors de leur élaboration, évaluation ou révision.
+- pour les régions concernées, évaluer l’impact sur la qualité de l’air ambiant des réductions d’émissions de polluants atmosphériques générées par les plans de protection de l’atmosphère lors de leur élaboration, évaluation ou révision.
 
 - Laboratoire central de surveillance de la qualité de l’air (LCSQA) (AE = CP = 402 785 €)
 
@@ -15861,11 +15867,16 @@ L’année 2018 a été marquée par un certain nombre d’événements importan
 
 - exploitation des centres industriels de l’Andra dans l’Aube :
 
-·         aucun incident ou événement significatif en matière de sûreté n’a été observé en 2018 ; ·         l’instruction du dossier de réexamen de sûreté du Centre de stockage de l’Aube (CSA) est terminée et l’avis de l’ASN est actuellement en attente ; ·         l’ASN a autorisé la mise en service de l'installation « contrôle colis » au mois de mars 2018. Cette installation est montée en puissance de manière progressive sur le second semestre de l’année, avec la mise en exploitation de 2 procédés sur les 4 inclus dans le projet ; ·         la montée en puissance de l’installation de tri/traitement des déchets des petits producteurs sur le Centre industriel de regroupement, d'entreposage et de stockage (Cires) se poursuit avec 32 tonnes de déchets traitées.
+- aucun incident ou événement significatif en matière de sûreté n’a été observé en 2018 ;
+- l’instruction du dossier de réexamen de sûreté du Centre de stockage de l’Aube (CSA) est terminée et l’avis de l’ASN est actuellement en attente ;
+- l’ASN a autorisé la mise en service de l'installation « contrôle colis » au mois de mars 2018. Cette installation est montée en puissance de manière progressive sur le second semestre de l’année, avec la mise en exploitation de 2 procédés sur les 4 inclus dans le projet ;
+- la montée en puissance de l’installation de tri/traitement des déchets des petits producteurs sur le Centre industriel de regroupement, d'entreposage et de stockage (Cires) se poursuit avec 32 tonnes de déchets traitées.
 
 - autres activités de l’Agence :
 
-·         l’édition 2018 de l’inventaire national des matières et déchets radioactifs a été publiée en juillet ; ·         en matière de R&D, plusieurs accords de partenariat ont été signés notamment avec le BRGM, l’IFPEN, l’INERIS et RTE ; ·         l’évolution du système de management intégré se poursuit pour en faire un véritable outil de pilotage au service des priorités stratégiques de l’Agence. Un audit a été réalisé en septembre, il a conduit au renouvellement de la triple certification ISO de l’Andra.
+- l’édition 2018 de l’inventaire national des matières et déchets radioactifs a été publiée en juillet ;
+- en matière de R&D, plusieurs accords de partenariat ont été signés notamment avec le BRGM, l’IFPEN, l’INERIS et RTE ;
+- l’évolution du système de management intégré se poursuit pour en faire un véritable outil de pilotage au service des priorités stratégiques de l’Agence. Un audit a été réalisé en septembre, il a conduit au renouvellement de la triple certification ISO de l’Andra.
 
 <!-- p. 406 -->
 <!-- entete-page: 406 Énergie, climat et après-mines Programme n° 174 OPÉRATEURS PLR 2018 -->
@@ -17042,7 +17053,9 @@ Commentaires techniques
 
 Source des données : Numérateur : dépenses constatées (CP) dans l’outil CHORUS exécutées sur une liste de comptes PCE dont le détail est donné dans le guide de la performance du programme, puis retraitement éventuel des erreurs d’interprétation comptables par croisement des données recensées dans les outils de suivi de gestion interne. Dénominateur : informations issues de la gestion RH, croisées avec des données d’annuaire et des outils de suivi de la sous-direction. Nota : du fait de la mutualisation des crédits de fonctionnement courant sur le programme 333 depuis le 1 er janvier 2017, les dépenses effectuées par les directions régionales des MTES et MCTRCT et par la DEAL Martinique sur le programme 217 ne sont plus prises en compte dans les résultats et prévisions postérieurs à 2016. N’est également plus prise en compte la quote-part des dépenses transverses (messagerie notamment) financées par le programme 217 mais bénéficiant à ces services.
 
-Mode de calcul : Le ratio d'efficience bureautique est calculé par tous les ministères de la même manière : ● Au numérateur : la somme des dépenses bureautiques du ministère pour le périmètre concerné (AC +SD ultramarins hors Martinique +services déconcentrés ou centraux des programmes 203 et 205), intégrant :
+Mode de calcul : Le ratio d'efficience bureautique est calculé par tous les ministères de la même manière :
+
+- Au numérateur : la somme des dépenses bureautiques du ministère pour le périmètre concerné (AC +SD ultramarins hors Martinique +services déconcentrés ou centraux des programmes 203 et 205), intégrant :
 
 - les achats de PC fixes ou portables, écrans, PDA, photocopieurs, imprimantes et consommables ;
 
@@ -17066,7 +17079,7 @@ Mode de calcul : Le ratio d'efficience bureautique est calculé par tous les min
 
 - les dépenses de télécommunications individuelles (téléphonie) ne sont prises en compte qu’à compter des prévisions et résultats valorisés pour le PAP 2019.
 
-● Au dénominateur: valeur minimale entre le nombre d’effectifs physiques comptabilisés (EPC) et le nombre de postes de travail pour le périmètre concerné (AC, SD ultramarins hors Martinique, services déconcentrés ou centraux des programmes 203 et 205). Nombre d’agents : il s’agit de l’effectif physique comptabilisé au 31 décembre de l’année considérée. Nombre de postes de travail : les structures recensent en fin d’année le nombre de PC fixes et portables en service, qui constitue par convention le nombre de poste de travail (physiques). Pour tenir compte des éventuelles évolutions entre deux années, le nombre de postes bureautiques est la moyenne des nombres de postes bureautiques au 31/12/N-1 et au 31/12/N. Par convention, un poste physique partiellement affecté à autre chose que de la bureautique est pris en compte. Les postes physiques en location et ceux affectés à des vacataires sont inclus. Enfin, les postes qui ne sont pas affectés à un usage individuel (équipement des salles de formation, des prestataires ou autres intervenants extérieurs, ou bien encore pour des positions d’accueil ou des positions techniques de supervision et de contrôle) sont également pris en compte.
+- Au dénominateur: valeur minimale entre le nombre d’effectifs physiques comptabilisés (EPC) et le nombre de postes de travail pour le périmètre concerné (AC, SD ultramarins hors Martinique, services déconcentrés ou centraux des programmes 203 et 205). Nombre d’agents : il s’agit de l’effectif physique comptabilisé au 31 décembre de l’année considérée. Nombre de postes de travail : les structures recensent en fin d’année le nombre de PC fixes et portables en service, qui constitue par convention le nombre de poste de travail (physiques). Pour tenir compte des éventuelles évolutions entre deux années, le nombre de postes bureautiques est la moyenne des nombres de postes bureautiques au 31/12/N-1 et au 31/12/N. Par convention, un poste physique partiellement affecté à autre chose que de la bureautique est pris en compte. Les postes physiques en location et ceux affectés à des vacataires sont inclus. Enfin, les postes qui ne sont pas affectés à un usage individuel (équipement des salles de formation, des prestataires ou autres intervenants extérieurs, ou bien encore pour des positions d’accueil ou des positions techniques de supervision et de contrôle) sont également pris en compte.
 
 <!-- p. 439 -->
 <!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 439 -->
@@ -17161,7 +17174,10 @@ Commentaires techniques
 
 Source des données : Pour la partie sur les « effectifs gérants », les données sont issues de l’application ministérielle SALSA (Système d’agrégation en ligne du suivi d’activité). Les effectifs gérés sont issus d’ODE (Observatoire des rémunérations) pour le décompte des emplois réalisés au périmètre ministériel de gestion (en ETPT), et enrichis à partir de SALSA pour divers sous-ensembles.
 
-Mode de calcul : ● Les effectifs gérants (en ETPT) : Une part importante de l’activité des gestionnaires de ressources humaines des ministères MTES et MCTRCT étant consacrée à des tâches de gestion effectuées pour le compte d’autres ministères et d’établissements publics, un coefficient correcteur, correspondant aux seuls effectifs gérés inclus dans le plafond d’emplois, est appliqué aux effectifs gérants afin de tenir compte de cette situation. La notion d’effectifs gérants recouvre les agents consacrant la majeure partie de leur temps de travail à la gestion des personnels qu’ils n’encadrent pas directement, ainsi que les agents affectés à des fonctions support dans les services de gestion du personnel. La mesure est assurée en ETPT des effectifs gérants sur les quatre activités visées par la circulaire du 16 juillet 2008 (la gestion administrative, la formation, les conditions de travail, le pilotage de la politique de gestion des ressources humaines et des compétences) en fonction au 31 décembre de l’année considérée. ● Les effectifs gérés (en nombre d’agents) : Cette notion recouvre la globalité des effectifs gérés, totalement ou partiellement, consommant le plafond d’autorisations d’emplois (PAE). Les effectifs gérés sont exprimés en agents physiques et non en ETP (une quotité de travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires) ; la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des conseils départementaux), soit partiellement (en position de détachement sans limitation de durée) par les MTES et MCTRCT, est intégrée à l’assiette des effectifs gérés.
+Mode de calcul :
+
+- Les effectifs gérants (en ETPT) : Une part importante de l’activité des gestionnaires de ressources humaines des ministères MTES et MCTRCT étant consacrée à des tâches de gestion effectuées pour le compte d’autres ministères et d’établissements publics, un coefficient correcteur, correspondant aux seuls effectifs gérés inclus dans le plafond d’emplois, est appliqué aux effectifs gérants afin de tenir compte de cette situation. La notion d’effectifs gérants recouvre les agents consacrant la majeure partie de leur temps de travail à la gestion des personnels qu’ils n’encadrent pas directement, ainsi que les agents affectés à des fonctions support dans les services de gestion du personnel. La mesure est assurée en ETPT des effectifs gérants sur les quatre activités visées par la circulaire du 16 juillet 2008 (la gestion administrative, la formation, les conditions de travail, le pilotage de la politique de gestion des ressources humaines et des compétences) en fonction au 31 décembre de l’année considérée.
+- Les effectifs gérés (en nombre d’agents) : Cette notion recouvre la globalité des effectifs gérés, totalement ou partiellement, consommant le plafond d’autorisations d’emplois (PAE). Les effectifs gérés sont exprimés en agents physiques et non en ETP (une quotité de travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires) ; la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des conseils départementaux), soit partiellement (en position de détachement sans limitation de durée) par les MTES et MCTRCT, est intégrée à l’assiette des effectifs gérés.
 
 <!-- p. 441 -->
 <!-- entete-page: PLR 2018 Conduite et pilotage des politiques de l'écologie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 217 441 -->

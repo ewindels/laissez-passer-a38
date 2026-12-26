@@ -1070,9 +1070,7 @@ PLAFOND 2007 en ETPT du BOP soutien :
 
 - La catégorie C représente 43 % des effectifs : les tâches de cette catégorie d’emploi sont principalement dédiées aux fonctions de soutien de l’ensemble des services et des cabinets ministériels (secrétariats et intendance).
 
-- Environ un quart des agents sont des non titulaires. Ils exercent leurs fonctions dans des métiers pour lesquels il n’existe pas de filière organisée dans la fonction publique (notamment, dans les métiers de la communication), ou du fait de la rareté des fonctionnaires formés à ces métiers (informaticiens notamment). Sorties réalisées en 2007
-
-(Attention, les chiffres ci-dessous sont exprimés en effectifs physiques)
+- Environ un quart des agents sont des non titulaires. Ils exercent leurs fonctions dans des métiers pour lesquels il n’existe pas de filière organisée dans la fonction publique (notamment, dans les métiers de la communication), ou du fait de la rareté des fonctionnaires formés à ces métiers (informaticiens notamment). Sorties réalisées en 2007 (Attention, les chiffres ci-dessous sont exprimés en effectifs physiques)
 
 442 départs sont intervenus en 2007, dont 17 départs à la retraite. Ces départs ont eu lieu à la date moyenne du 20/07/2007. Entrées réalisées en 2007
 
@@ -2179,9 +2177,7 @@ L’exercice 2007 laisse apparaître une sous-consommation de l’ordre de 30 M�
 
 - S’agissant de l’action 04 « coordination sectorielle », l’écart à la prévision est exclusivement lié au déversement supplémentaire de l’action 10 à hauteur de + 7 M€.
 
-- S’agissant de l’action 10 « soutien », l’écart est imputable, d’une part, à une surestimation des recrutements en LFI
-
-(70 emplois inscrits en LFI n’ont pas fait l’objet de recrutement) pour un montant estimé à - 3,5 M€, et d’autre part, à la redéfinition en cours d’année des priorités inscrites initialement au schéma directeur immobilier, estimées à -
+- S’agissant de l’action 10 « soutien », l’écart est imputable, d’une part, à une surestimation des recrutements en LFI (70 emplois inscrits en LFI n’ont pas fait l’objet de recrutement) pour un montant estimé à - 3,5 M€, et d’autre part, à la redéfinition en cours d’année des priorités inscrites initialement au schéma directeur immobilier, estimées à -
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2007 -->

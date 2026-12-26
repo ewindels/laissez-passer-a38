@@ -451,8 +451,6 @@ La fongibilité infra annuelle entre fonds de concours et crédits budgétaires 
 <!-- p. 23 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 23 -->
 
-⁂
-
 En conclusion, si le bilan de la gestion infra-annuelle des crédits de la mission apparaît plutôt positif en 2018, quelques améliorations pourraient encore être apportées.
 
 Les programmes de la mission ont globalement fait bon usage de l’auto-assurance. Cette notion même est à évaluer non seulement au regard du taux de consommation global par programme mais surtout en fonction des volumes financiers sur lesquels le responsable de programme a une maîtrise réelle : les dépenses contraintes ou la part des subventions pour charges de service public en lien direct avec la masse salariale sont difficilement pilotables dans le cadre de l’exercice annuel.
@@ -1512,9 +1510,7 @@ Or quatre nouvelles dépenses fiscales relatives à cet impôt ont été créée
 
 - L’exonération destinée aux moteurs d’avions et de navires utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l'entretien des aéronefs et navires et de leurs moteurs ;
 
-- Le tarif réduit sur le gaz naturel utilisé dans les véhicules routiers
-
-(GNV) ;
+- Le tarif réduit sur le gaz naturel utilisé dans les véhicules routiers (GNV) ;
 
 - Le tarif réduit pour le B100, carburant diesel synthétisé à partir d'acides gras ;
 
@@ -2073,7 +2069,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 108 COUR DES COMPTES
 
 <!-- tableau id=p108-t189 pages=108 -->
-|  |  | Il est enfin à signaler que la DGITM ne peut se contenter de Chorus pour suivre les opérations cofinancées d’investissement routier. Un dispositif spécifique a été réalisé dans ce domaine. En effet, et comme cela a été signalé lors des NEB précédentes, Chorus ne permet pas actuellement de mettre en œuvre pleinement les dispositions sur le suivi des FDC issus de la LOLF ou du décret n° 2007-44 : • l’outil n’a pas repris l’historique des opérations d’investissement : les dépenses de ces opérations commencent en 2011 avec le passage à chorus ; elles sont donc incomplètes car les opérations d’investissement routier peuvent s’étendre sur une dizaine d’années (études, maîtrise foncière et travaux) ; • il n’a pas non plus repris l’historique des versements des tiers (FDC des collectivités) pour les opérations ; • il ne fait pas de lien entre les dépenses et les conventions de financement signées par les tiers d’une part et entre les versements des tiers et les conventions qu’ils ont signées d’autre part. |  |
+|  |  | Il est enfin à signaler que la DGITM ne peut se contenter de Chorus pour suivre les opérations cofinancées d’investissement routier. Un dispositif spécifique a été réalisé dans ce domaine. En effet, et comme cela a été signalé lors des NEB précédentes, Chorus ne permet pas actuellement de mettre en œuvre pleinement les dispositions sur le suivi des FDC issus de la LOLF ou du décret n° 2007-44 :<br>- l’outil n’a pas repris l’historique des opérations d’investissement : les dépenses de ces opérations commencent en 2011 avec le passage à chorus ; elles sont donc incomplètes car les opérations d’investissement routier peuvent s’étendre sur une dizaine d’années (études, maîtrise foncière et travaux) ;<br>- il n’a pas non plus repris l’historique des versements des tiers (FDC des collectivités) pour les opérations ;<br>- il ne fait pas de lien entre les dépenses et les conventions de financement signées par les tiers d’une part et entre les versements des tiers et les conventions qu’ils ont signées d’autre part. |  |
 | --- | --- | --- | --- |
 | 2 | Renforcer la contribution des opérateurs de la mission à la maîtrise de la dépense publique et en assurer un meilleur suivi. | Les opérateurs de la mission EDMD sont appelés à participer de manière importante à l'effort de réduction des dépenses publiques: entre 2018 et 2022, il est prévu que les effectifs des opérateurs relevant de la mission EDMD diminuent de -1 532 ETPT passant à 18 270 ETPT en 2022, (soit une diminution moyenne -7,7 %). Quant aux crédits de SCSP, leur montant doit diminuer significativement au cours de la même période, entre autres de: -36,2 M€ pour | Mise en œuvre en cours. |
 <!-- /tableau -->

@@ -10687,9 +10687,7 @@ La France fait partie des pays qui ont renforcé leur dispositif d’incitation 
 
 ##### OBJECTIF 7 : Accroître l’effort de R&D des entreprises
 
-- INDICATEUR 7.1 : Dépense totale de R&D des entreprises (DIRDE) sur coût total du crédit d’impôt- recherche
-
-(CIR)
+- INDICATEUR 7.1 : Dépense totale de R&D des entreprises (DIRDE) sur coût total du crédit d’impôt- recherche (CIR)
 
 <!-- p. 335 -->
 <!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 172 Orientation et pilotage de la recherche 335 -->

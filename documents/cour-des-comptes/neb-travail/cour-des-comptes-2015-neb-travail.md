@@ -107,7 +107,7 @@ dépenses d’investissement dépenses de fonctionnement dépenses de personnel
 
 ###### Principaux opérateurs :
 
-###### • Pôle emploi • Fonds de solidarité • Agence de services et de paiement
+- Pôle emploi • Fonds de solidarité • Agence de services et de paiement
 
 ###### Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -267,26 +267,20 @@ La Cour formule les recommandations suivantes au titre de la gestion 2015 :
 
 La mission Travail et emploi comprend quatre programmes, pour un total de crédits ouverts en loi de finances initiale (LFI) pour 2015 de 11,95 Md€ en autorisations d’engagements (AE) et 11,37 Md€ en crédits de paiement (CP) :
 
-• le programme 102 "Accès et retour à l'emploi" (7 940,76 M€ en AE et
+- le programme 102 "Accès et retour à l'emploi" (7 940,76 M€ en AE et
 
 7 639,85 M€ en CP en LFI pour 2015) regroupe surtout le financement des contrats aidés et emplois d’avenir, la subvention de fonctionnement versée à Pôle emploi et la subvention d’équilibre au Fonds de solidarité - qui finance notamment l’allocation de solidarité spécifique (ASS) versée aux demandeurs d’emploi. Enfin, une dépense fiscale de 2,1 Md€ relative à la prime pour l’emploi est rattachée à ce programme.
 
-• le programme 103 "Accompagnement des mutations économiques et
-
-développement de l'emploi" (3 111,11 M€ en AE et 2 875,91 M€ en CP) finance à titre principal la compensation aux organismes sociaux des exonérations de cotisations sociales, notamment sur les contrats d’apprentissage, et les aides aux employeurs versées dans le cadre des contrats de génération. Il comprend également des actions en faveur de la formation et du reclassement des salariés  - comme le contrat de sécurisation professionnelle - et des subventions à l’Association pour la formation professionnelle des adultes (AFPA). Des dépenses fiscales à hauteur de 5,3 Md€ - sont rattachées à ce programme ; elles concernent principalement l’emploi à domicile, l’apprentissage et les indemnités perçues par les salariés en cas de rupture conventionnelle. En 2015, il n’existe plus de dotation générale de décentralisation au titre de la formation professionnelle et de l’apprentissage1. La Déléguée générale à l’emploi et à la formation professionnelle est la responsable des programmes 102 et 103.
+- le programme 103 "Accompagnement des mutations économiques et développement de l'emploi" (3 111,11 M€ en AE et 2 875,91 M€ en CP) finance à titre principal la compensation aux organismes sociaux des exonérations de cotisations sociales, notamment sur les contrats d’apprentissage, et les aides aux employeurs versées dans le cadre des contrats de génération. Il comprend également des actions en faveur de la formation et du reclassement des salariés - comme le contrat de sécurisation professionnelle - et des subventions à l’Association pour la formation professionnelle des adultes (AFPA). Des dépenses fiscales à hauteur de 5,3 Md€ - sont rattachées à ce programme ; elles concernent principalement l’emploi à domicile, l’apprentissage et les indemnités perçues par les salariés en cas de rupture conventionnelle. En 2015, il n’existe plus de dotation générale de décentralisation au titre de la formation professionnelle et de l’apprentissage1. La Déléguée générale à l’emploi et à la formation professionnelle est la responsable des programmes 102 et 103.
 
 [^1]: 1 Le financement de l’apprentissage est présenté dans son ensemble dans la note d’analyse de l’exécution budgétaire du compte d’affectation spéciale « Financement national du développement et de la modernisation de l’apprentissage » (CAS FNDMA) pour l’exercice 2015.
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
 
-• le programme 111 "Amélioration de la qualité de l'emploi et des
+- le programme 111 "Amélioration de la qualité de l'emploi et des relations du travail" (133,56 M€ en AE et 81,64 M€ en CP) vise à améliorer la qualité des conditions d’emploi et de travail des salariés, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit, notamment à travers l’action d’information et de contrôle de l’inspection du travail, et le renforcement du dialogue social et de la démocratie sociale. Le responsable du programme est le Directeur général du travail.
 
-relations du travail" (133,56 M€ en AE et 81,64 M€ en CP) vise à améliorer la qualité des conditions d’emploi et de travail des salariés, à travers plusieurs champs : la santé et la prévention des risques professionnels, la qualité et l’effectivité du droit, notamment à travers l’action d’information et de contrôle de l’inspection du travail, et le renforcement du dialogue social et de la démocratie sociale. Le responsable du programme est le Directeur général du travail.
-
-• le programme 155 "Conception, gestion et évaluation des politiques de
-
-l'emploi et du travail" (764,22 M€ en AE et 770,17 M€ en CP) est le programme-support de la mission. La responsable du programme est la Directrice des finances, des achats et des services au sein du secrétariat général des ministères chargés des affaires sociales.
+- le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" (764,22 M€ en AE et 770,17 M€ en CP) est le programme-support de la mission. La responsable du programme est la Directrice des finances, des achats et des services au sein du secrétariat général des ministères chargés des affaires sociales.
 
 Le programme 102 porte 70 % des crédits de la mission, loin devant le programme 103 (23 %), le programme 111 (1 %) et le programme-support 155 (7 %).
 
@@ -389,13 +383,9 @@ En 2015, la mission Travail et emploi a été affectée par de nombreuses mesure
 
 Deux mesures de budgétisation du financement de dispositifs existants ont fortement affecté le périmètre de la mission :
 
-• la compensation de la déduction forfaitaire de cotisations sociales
+- la compensation de la déduction forfaitaire de cotisations sociales patronales en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA)3 pour les entreprises de moins de 20 salariés, jusqu’alors effectuée par affectation directe de recettes fiscales à la Sécurité sociale (0,34 % de TVA pour 2014). Cette budgétisation a été prise en compte en LFI à hauteur de 515,6 M€ sur le programme 103 ; les crédits consommés se sont élevés à 490,4 M€4.
 
-patronales en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA)3 pour les entreprises de moins de 20 salariés, jusqu’alors effectuée par affectation directe de recettes fiscales à la Sécurité sociale (0,34 % de TVA pour 2014). Cette budgétisation a été prise en compte en LFI à hauteur de 515,6 M€ sur le programme 103 ; les crédits consommés se sont élevés à 490,4 M€4.
-
-• le transfert sur la subvention d’équilibre versée au Fonds de solidarité
-
-de financements précédemment assurés par des prélèvements fiscaux :
+- le transfert sur la subvention d’équilibre versée au Fonds de solidarité de financements précédemment assurés par des prélèvements fiscaux :
 
 [^2]: 2 Le caractère obligatoire des dépenses financées par la sous-action « conseil du salarié » conduit dans la pratique à ne permettre les mouvements de fongibilité à partir de cette sous-action qu’en fin d’année. 3 La budgétisation de la compensation de l’exonération TEPA s’inscrit dans le cadre de la mise en œuvre du Pacte de responsabilité et de solidarité. 4 Le coût du financement des exonérations a diminué depuis 2013 selon les estimations de l’ACOSS et de la CCMSA : 554 M€ en 2013, 494 M€ en 2014, 490 M€ en 2015.
 
@@ -406,11 +396,9 @@ le produit du prélèvement de solidarité sur les revenus du patrimoine et les 
 
 ###### 1.2.1.1 Les transferts de TICPE
 
-• en matière d’apprentissage :
+- en matière d’apprentissage :
 
-- le coût des primes d’apprentissage attachées aux contrats signés
-
-avant le 1er janvier 2014 n’est plus compensé aux régions par le biais de crédits budgétaires, mais par un transfert de TICPE. Ce mouvement avait été engagé en 2014 : ces primes (en extinction à la suite de la réforme entrée en vigueur au 1er janvier 2014) étaient alors financées par la dotation générale de décentralisation (263,5 M€), le CAS FNDMA5 (50 M€) et un premier transfert de TICPE à hauteur de 149 M€. En 2015, il était prévu en LFI de conserver un financement par la DGD à hauteur de 23,5 M€, mais la LFR de décembre 2015 a réunifié le financement des primes résiduelles dans un seul flux de TICPE. Il s’agit à la fois d’une débudgétisation et d’un moyen de contourner la norme de dépenses, dans la mesure où la diminution des charges et des produits pour l’Etat n’a pas été prise en compte dans la cible de dépenses. Le coût des primes attachées aux contrats signés à compter du 1er  janvier 2014 est lui aussi compensé aux régions par un transfert de TICPE. Cette perte de recettes a été partiellement compensée à l’Etat par le gain issu de la réforme du crédit d’impôt en faveur de l’apprentissage, dont le montant prévisionnel semble cependant avoir été surestimé (120 M€ pour 2014, puis 80 M€ supplémentaires pour 2015). Le financement de l’ensemble des primes à l’apprentissage s’est donc fait en 2015 par le biais d’un transfert de TICPE à hauteur de 280 M€ (dont 149 M€ dès 2014). Ce montant est ajusté chaque année en fonction des effectifs d’apprentis à la fin de la dernière année connue.
+- le coût des primes d’apprentissage attachées aux contrats signés avant le 1er janvier 2014 n’est plus compensé aux régions par le biais de crédits budgétaires, mais par un transfert de TICPE. Ce mouvement avait été engagé en 2014 : ces primes (en extinction à la suite de la réforme entrée en vigueur au 1er janvier 2014) étaient alors financées par la dotation générale de décentralisation (263,5 M€), le CAS FNDMA5 (50 M€) et un premier transfert de TICPE à hauteur de 149 M€. En 2015, il était prévu en LFI de conserver un financement par la DGD à hauteur de 23,5 M€, mais la LFR de décembre 2015 a réunifié le financement des primes résiduelles dans un seul flux de TICPE. Il s’agit à la fois d’une débudgétisation et d’un moyen de contourner la norme de dépenses, dans la mesure où la diminution des charges et des produits pour l’Etat n’a pas été prise en compte dans la cible de dépenses. Le coût des primes attachées aux contrats signés à compter du 1er janvier 2014 est lui aussi compensé aux régions par un transfert de TICPE. Cette perte de recettes a été partiellement compensée à l’Etat par le gain issu de la réforme du crédit d’impôt en faveur de l’apprentissage, dont le montant prévisionnel semble cependant avoir été surestimé (120 M€ pour 2014, puis 80 M€ supplémentaires pour 2015). Le financement de l’ensemble des primes à l’apprentissage s’est donc fait en 2015 par le biais d’un transfert de TICPE à hauteur de 280 M€ (dont 149 M€ dès 2014). Ce montant est ajusté chaque année en fonction des effectifs d’apprentis à la fin de la dernière année connue.
 
 [^5]: 5 Cf. note d’analyse de l’exécution budgétaire des crédits du compte d’affectation spéciale « Financement national du développement et de la modernisation de l’apprentissage » pour l’exercice 2014.
 
@@ -419,7 +407,7 @@ avant le 1er janvier 2014 n’est plus compensé aux régions par le biais de cr
 
 - La LFR d’août 2014 a fixé la répartition du produit de la taxe d’apprentissage entre les régions (51 %), les centres de formation d’apprentis (26 %) et les autres établissements d’enseignement professionnel et technologique (23 %). Le PLFR prévoyait initialement une répartition différente : 56 % pour les régions et 21 % pour les CFA. La volonté de renforcer les moyens dont disposent les CFA sans réduire les ressources régionales a conduit à imaginer un transfert de TICPE équivalant à 5 points de taxe d’apprentissage (montant fixé à 146 M€) et indexé, comme cette dernière sur l’évolution de la masse salariale. Le procédé a donc consisté à faire évoluer un prélèvement sur le produit de la TICPE comme s’il s’agissait d’une augmentation de la taxe d’apprentissage, sans que celle-ci pèse sur les entreprises, ou comme s’il s’agissait de faire évoluer une dotation budgétaire et non de transférer la fraction du produit d’une taxe. Ce transfert de TICPE n’a pas davantage été pris en compte pour l’appréciation du respect de la norme globale de dépenses par l’Etat.
 
-• en matière de formation professionnelle :
+- en matière de formation professionnelle :
 
 - La LFR de décembre 2015 a fixé à 212,03 M€ l’actualisation du transfert de TICPE aux régions prévu en LFI 2015 (206,85 M€) et destiné à prendre en compte les transferts de compétences en matière de formation professionnelle résultant de la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. Le calcul du montant de TICPE a été fait sur la base de la moyenne des dépenses effectives de l’Etat durant la période 2012-2014, actualisée en tenant compte de l’évolution des prix (hors tabac). Les dispositifs concernés sont les marchés relatifs au développement des compétences clés (48 M€) et à la lutte contre l’illettrisme, la validation des acquis de l’expérience (4 M€), les actions en faveur de la formation professionnelle des personnes sous main de justice (12 M€), ainsi que l’essentiel de la rémunération des stagiaires de la formation professionnelle pour des publics spécifiques (132 M€).
 
@@ -430,11 +418,9 @@ Cette débudgétisation n’a pas été prise en compte pour l’appréciation d
 
 Cela avait d’ailleurs déjà été le cas en 2014 lors de la substitution de 900 M€ de fiscalité transférée à la part de la DGD non consacrée au financement des primes d’apprentissage. Les régions avaient alors reçu en transfert :
 
-• 600 M€ provenant de l’affectation du produit des frais de gestion
+- 600 M€ provenant de l’affectation du produit des frais de gestion perçus par l’Etat pour le recouvrement de diverses taxes locales,
 
-perçus par l’Etat pour le recouvrement de diverses taxes locales,
-
-• 300 M€ de TICPE.
+- 300 M€ de TICPE.
 
 La mise en œuvre du Pacte de confiance et de responsabilité du 26 juillet 2013 entre l’Etat et les collectivités locales dans le champ de la formation professionnelle et de l’apprentissage, combinée à la réforme du financement de l’apprentissage, a donc eu pour effet plusieurs effets de périmètre non pris en compte pour l’appréciation du respect de la norme globale de dépenses.
 
@@ -489,13 +475,9 @@ Pour l’avenir, l’ajustement des dépenses d’intervention à la baisse tend
 
 Plusieurs mesures décidées en 2014 n’ont fait l’objet d’aucune ouverture de crédits en LFI et expliquent une partie des écarts constatés en exécution :
 
-• Mise en œuvre depuis le 1er juillet 2014, la réforme du financement des ateliers
+- Mise en œuvre depuis le 1er juillet 2014, la réforme du financement des ateliers et chantiers d’insertion (ACI) par attribution d’aides au poste en lieu et place de CAE à prise en charge majorée8 ne s’est pas traduite dans la LFI. Elle a conduit, en exécution, à un écart aux dépenses initialement prévues de 534 M€ en AE et en CP9.
 
-et chantiers d’insertion (ACI) par attribution d’aides au poste en lieu et place de CAE à prise en charge majorée8 ne s’est pas traduite dans la LFI. Elle a conduit, en exécution, à un écart aux dépenses initialement prévues de 534 M€ en AE et en CP9.
-
-• Bien qu’elle ait été annoncée en juin 2014, la prise en charge par l’Etat de la
-
-non-application de la réforme du différé d’indemnisation chômage pour les intermittents du spectacle n’a pas été prévue en LFI, la détermination du montant à financer (117 M€ de mi-2014 à fin 2015) ayant été fixée postérieurement à l’élaboration du PLF. La convention entre l’Etat, Pôle emploi et l’Unédic fixant les modalités de calcul de la contribution financière de l’Etat n’a été signée que le 23 avril 2015, alors que le décret prévoyant la prise en charge du dispositif par l’Etat a été signé le 13 octobre 2014.
+- Bien qu’elle ait été annoncée en juin 2014, la prise en charge par l’Etat de la non-application de la réforme du différé d’indemnisation chômage pour les intermittents du spectacle n’a pas été prévue en LFI, la détermination du montant à financer (117 M€ de mi-2014 à fin 2015) ayant été fixée postérieurement à l’élaboration du PLF. La convention entre l’Etat, Pôle emploi et l’Unédic fixant les modalités de calcul de la contribution financière de l’Etat n’a été signée que le 23 avril 2015, alors que le décret prévoyant la prise en charge du dispositif par l’Etat a été signé le 13 octobre 2014.
 
 L’annonce fin 2014 de la création d’une nouvelle allocation en faveur des demandeurs d’emploi âgés totalisant le nombre de trimestres nécessaires pour une liquider une pension de retraite à taux plein mais n’ayant pas atteint l’âge minimum de départ n’a pas été budgétée en LFI. Créée par décret à effet du 1er juillet 2015, cette prime transitoire de solidarité n’a cependant pas accru les charges pesant sur le programme 102 en 2015, dans la mesure où le règlement de la dépense avancée par Pôle emploi (6 M€) a été reporté sur 2016, la convention de gestion ayant été signée tardivement.
 
@@ -508,7 +490,7 @@ L’annonce fin 2014 de la création d’une nouvelle allocation en faveur des d
 
 Par ailleurs, plusieurs mesures décidées en cours d’année ont un impact très variable. Le premier semestre 2015 a ainsi donné lieu à l’annonce de multiples mesures nouvelles :
 
-• dans le cadre du comité interministériel pour l’égalité et la citoyenneté tenu le
+- dans le cadre du comité interministériel pour l’égalité et la citoyenneté tenu le
 
 6 mars 2015 :
 
@@ -518,15 +500,13 @@ AE et en CP en année pleine), - la création du dispositif « réussite apprent
 
 année pleine).
 
-• dans le cadre du plan en faveur des TPE annoncées en juin 2015 :
+- dans le cadre du plan en faveur des TPE annoncées en juin 2015 :
 
 - la création de l’aide TPE-Jeune apprenti pour favoriser l’embauche d’apprentis mineurs (+ 263 M€ en année pleine, mais seulement 1,8 M€ en AE comme en CP en 2015) - l’aide TPE-1ère embauche (+ 0,4 M€ en AE comme en CP en 2015).
 
 Les délais de montée en puissance de ces dispositifs, ainsi que les modalités de versement de l’aide conduisent à prendre en compte sur 2016 l’essentiel des CP liés aux embauches intervenues à compter de mi-2015. Une gestion en AE comme en CP a également permis de limiter fortement les impacts en AE en 2015.
 
-• l’annonce, le 1er juin 2015, d’une enveloppe complémentaire de 100 000
-
-contrats aidés supplémentaires (70 000 CAE et 30 000 emplois d’avenir) venant compenser le débasage des 100 000 CAE nécessaire au financement des ateliers et chantiers d’insertion11. La non-prise en compte en LFI des effets de la réforme du financement des structures d’insertion par l’activité économique a eu pour effet de rendre peu intelligible l’exécution budgétaire de la ligne consacrée au financement des contrats aidés (CAE). En effet, celle-ci a été affectée indistinctement en cours d’année par le transfert de crédits12 vers le financement des SIAE, par l’écart entre les paramètres de la programmation initiale et les paramètres réels et par la programmation d’une enveloppe supplémentaire de 100 000 contrats aidés.
+- l’annonce, le 1er juin 2015, d’une enveloppe complémentaire de 100 000 contrats aidés supplémentaires (70 000 CAE et 30 000 emplois d’avenir) venant compenser le débasage des 100 000 CAE nécessaire au financement des ateliers et chantiers d’insertion11. La non-prise en compte en LFI des effets de la réforme du financement des structures d’insertion par l’activité économique a eu pour effet de rendre peu intelligible l’exécution budgétaire de la ligne consacrée au financement des contrats aidés (CAE). En effet, celle-ci a été affectée indistinctement en cours d’année par le transfert de crédits12 vers le financement des SIAE, par l’écart entre les paramètres de la programmation initiale et les paramètres réels et par la programmation d’une enveloppe supplémentaire de 100 000 contrats aidés.
 
 [^10]: 10 Il s’agit d’un contrat unique d’insertion à destination du secteur marchand (CIE) dont l’aide versée à l’employeur est majorée : 45 % du SMIC au lieu de 30,7 %. 11 Mise en œuvre à compter du 1er juillet 2014, la réforme du financement des ateliers et chantiers d’insertion n’a pas été prise en compte dans le PLF pour 2015. Celui-ci prévoyait la programmation de 445 000 contrats aidés (de tous types). La transformation de 100 000 contrats aidés en aides au poste ne permettait plus de maintenir le niveau de la demande d’emploi en fin de mois (DEFM) à son niveau antérieur et a motivé la programmation d’une enveloppe complémentaire.
 
@@ -537,13 +517,11 @@ contrats aidés supplémentaires (70 000 CAE et 30 000 emplois d’avenir) venan
 
 Plusieurs transferts en base, de faible montant, ont été opérés en cours de gestion au bénéfice d’autres programmes :
 
-• Le lot « outre-mer » du marché AFPA sur les publics spécifiques (programme
+- Le lot « outre-mer » du marché AFPA sur les publics spécifiques (programme
 
 102) a été transféré au ministère chargé de l’outre-mer (15 M€ en AE et 4 M€ en CP sur le programme 138) ; 3,6 M€ en CP ont également été transférés au ministère de la défense (programme 212) en complément du transfert en base en 2014 du lot « défense ».
 
-• Sur le programme 103, deux transferts en base ont eu lieu au profit des
-
-ministères chargés de l’outre-mer (2 M€) et de la justice (2,2 M€) pour la prise en charge de la rémunération, en tant que stagiaires de la formation professionnelle, des publics relevant de leurs champs de compétences respectifs
+- Sur le programme 103, deux transferts en base ont eu lieu au profit des ministères chargés de l’outre-mer (2 M€) et de la justice (2,2 M€) pour la prise en charge de la rémunération, en tant que stagiaires de la formation professionnelle, des publics relevant de leurs champs de compétences respectifs
 
 #### 1.4 Une programmation budgétaire fondée sur une vision optimiste de l’évolution de la conjoncture
 
@@ -651,13 +629,9 @@ La plupart des lignes budgétaires ont fait l’objet d’une mise en réserve �
 
 La modulation des taux appliqués a cependant permis de conserver des moyens plus importants pour certains opérateurs :
 
-• Une réserve de précaution de 12 M€ (0,8 %) a été constituée sur la contribution
+- Une réserve de précaution de 12 M€ (0,8 %) a été constituée sur la contribution aux charges de service public versée à Pôle emploi (au lieu des 45 M€ qui auraient résulté de l’application de la règle précitée). Pour compenser partiellement, plusieurs dispositifs ont vu augmenter la part de leurs crédits mis en réserve (maisons de l’emploi à hauteur de 10 % et surtout écoles de la deuxième chance à hauteur de 22,4 %).
 
-aux charges de service public versée à Pôle emploi (au lieu des 45 M€ qui auraient résulté de l’application de la règle précitée). Pour compenser partiellement, plusieurs dispositifs ont vu augmenter la part de leurs crédits mis en réserve (maisons de l’emploi à hauteur de 10 % et surtout écoles de la deuxième chance à hauteur de 22,4 %).
-
-• Sur le programme 111, la mise en réserve à hauteur de 25 % des crédits
-
-consacrés au renouvellement des conseillers prud’homaux et à hauteur de 17 % pour la formation des conseillers prud’homaux a permis de n’appliquer aucune mise en réserve à la contribution pour charges de service public versée à l’ANACT dans le cadre de la mise en œuvre du nouveau plan sur la santé au travail..
+- Sur le programme 111, la mise en réserve à hauteur de 25 % des crédits consacrés au renouvellement des conseillers prud’homaux et à hauteur de 17 % pour la formation des conseillers prud’homaux a permis de n’appliquer aucune mise en réserve à la contribution pour charges de service public versée à l’ANACT dans le cadre de la mise en œuvre du nouveau plan sur la santé au travail..
 
 Au regard des mesures nouvelles décidées en cours d’année, la réserve de précaution a dû être totalement levée sur le programme 102 dès le mois d’octobre. Ce n’est pas le cas sur les autres programmes, la réserve de précaution ayant permis d’annuler des crédits en fin d’année pour limiter la surconsommation.
 
@@ -909,9 +883,7 @@ Outre les mesures décidées en cours d’année ou non prévues en LFI (cf. inf
 
 Or en  2015, le programme 103 ne dégage plus de marges de manœuvre aussi importantes qu’en 2013 et 2014 : les effets du recalcul de la compensation des exonérations de cotisations sociales sur les contrats d’apprentissage sont éteints et la marge est plus faible sur les contrats de génération (210 M€ en AE et 45 M€ en CP), la LFI pour 2015 ayant revu les ambitions à la baisse. Quelques autres sous-exécutions notables peuvent être relevées, mais elles sont peu nombreuses :
 
-- 26 M€ sur la compensation des exonérations TEPA, la dépense s’effectuant selon les échéanciers présentés par l’ACOSS et la CCMSA, - 23,5 M€ au titre du financement des anciennes indemnités compensatrices forfaitaires, initialement budgété sur le programme 103 et finalement compensé aux régions dans le cadre d’un transfert de TICPE, - 24 M€ sur la nouvelle aide au recrutement des apprentis mise en œuvre entre
-
-le 1er juin 2014 et le 30 juin 2015 : le démarrage, plus lent que prévu, a conduit à une consommation de 36 M€ au lieu des 60 M€ prévus en LFI,
+- 26 M€ sur la compensation des exonérations TEPA, la dépense s’effectuant selon les échéanciers présentés par l’ACOSS et la CCMSA, - 23,5 M€ au titre du financement des anciennes indemnités compensatrices forfaitaires, initialement budgété sur le programme 103 et finalement compensé aux régions dans le cadre d’un transfert de TICPE, - 24 M€ sur la nouvelle aide au recrutement des apprentis mise en œuvre entre le 1er juin 2014 et le 30 juin 2015 : le démarrage, plus lent que prévu, a conduit à une consommation de 36 M€ au lieu des 60 M€ prévus en LFI,
 
 Plusieurs lignes budgétaires sont même en dépassement sensible par rapport à la LFI (comme l’activité partielle  - + 77 M€ - ou la rémunération de fin de formation - + 17 M€-). En outre, le programme 103 a fait l’objet d’annulations en cours d’année : les crédits ouverts ont diminué (en net) de 32,9 M€ en CP.
 
@@ -1074,15 +1046,13 @@ Sur ces trois années, les gains en effectifs ont résulté :
 
 - en services déconcentrés :
 
-• du projet « pour un ministère fort » lancé en septembre 2012, qui comporte
+- du projet « pour un ministère fort » lancé en septembre 2012, qui comporte une réorganisation de l’inspection du travail et la rénovation de la conduite des politiques publiques dans le champ de l’emploi,
 
-une réorganisation de l’inspection du travail et la rénovation de la conduite des politiques publiques dans le champ de l’emploi,
-
-• de la décentralisation de certaines compétences aux régions (gestion du
+- de la décentralisation de certaines compétences aux régions (gestion du
 
 FSE, formation professionnelle),
 
-• de la réforme de l’administration territoriale induite par le passage de 22 à
+- de la réforme de l’administration territoriale induite par le passage de 22 à
 
 13 régions en métropole.
 
@@ -1119,17 +1089,11 @@ Les mesures catégorielles ont représenté 1,79 M€ (hors CAS Pensions). Elles
 
 - 0,46 M€ au titre de la deuxième vague du plan de requalification des contrôleurs du travail dans le corps des inspecteurs du travail ;
 
-- 0,87 M€ au titre de la revalorisation de la rémunération des agents de
+- 0,87 M€ au titre de la revalorisation de la rémunération des agents de catégorie C au 1er janvier 2015 ;
 
-catégorie C au 1er janvier 2015 ;
+- 0,22 M€ au titre de la revalorisation de la rémunération des ingénieurs de prévention au 1er août 2014 ;
 
-- 0,22 M€ au titre de la revalorisation de la rémunération des ingénieurs de
-
-prévention au 1er août 2014 ;
-
-- 0,24 M€ au titre de la revalorisation de la rémunération des médecins
-
-inspecteurs régionaux du travail et de la main d’œuvre au 1er juillet 2014.
+- 0,24 M€ au titre de la revalorisation de la rémunération des médecins inspecteurs régionaux du travail et de la main d’œuvre au 1er juillet 2014.
 
 Compte tenu des fortes contraintes budgétaires pesant sur les crédits du titre 2 en 2015, aucune mesure de fongibilité asymétrique n’a été mise en œuvre.
 
@@ -1261,11 +1225,11 @@ Tableau n° 19 :  Dépenses dédiées à l’évaluation des dispositifs mis en 
 
 L’évaluation emprunte principalement deux directions dans le champ de l’emploi :
 
-• Les commandes adressées à la DARES et au CEREQ.
+- Les commandes adressées à la DARES et au CEREQ.
 
 Ces commandes peuvent porter sur des dispositifs spécifiques avec un financement dédié inscrit au budget, comme c’est le cas pour la garantie jeunes : 1 M€ est prévu sur le budget du programme 102 en vue de l’évaluation du dispositif par la DARES).
 
-• Les enquêtes réalisées par les organismes gestionnaires :
+- Les enquêtes réalisées par les organismes gestionnaires :
 
 L’ASP réalise pour le compte du ministère chargé de l’emploi des enquêtes régulières sur les sortants de contrats aidés en interrogeant les bénéficiaires de ces dispositifs. L’enquête à venir sur les sortants d’empois d’avenir, qui sera dématérialisée, sera de même financée par la contribution pour charges de service public par la DGEFP, sans augmentation de celle-ci grâce à une diminution du panel interrogé sur les sorties de CAE et de CIE21. De son côté, Pôle emploi, fait réaliser des évaluations sur les dispositifs qu’il met en œuvre et dont le financement est pour partie assuré par la contribution pour charge de service public versée par la DGEFP.
 
@@ -1384,13 +1348,11 @@ Les dépenses d’allocations sont en augmentation, principalement en raison de 
 
 Les contrats et emplois aidés expliquent une part importante des dépassements constatés, en raison de l’enveloppe complémentaire annoncée le 1er juin 2015 (+ 70 000 CAE et + 30 000 emplois d’avenir après le « débasage » de 100 000 CAE pour financer les aides aux postes versées aux ateliers et chantiers d’insertion) :
 
-• En 2015, 289 659 CAE ont été prescrits pour un flux prévisionnel initial de
+- En 2015, 289 659 CAE ont été prescrits pour un flux prévisionnel initial de
 
 270 000, soit un coût supplémentaire de 340 M€ en AE et 137 M€ en CP par rapport à la LFI (dont 16,6 M€ au titre de l’apurement croisé des dettes avec l’Unédic)
 
-• 87 489 emplois d’avenir  nouveaux ont été prescrits (dont 4 438 emplois
-
-d’avenir professeurs) pour une programmation initiale arrêtée à 65 000 contrats. L’impossibilité à atteindre l’objectif fixé pour les emplois d’avenir professeur (10 000) explique l’écart à la programmation finale (95 000).
+- 87 489 emplois d’avenir nouveaux ont été prescrits (dont 4 438 emplois d’avenir professeurs) pour une programmation initiale arrêtée à 65 000 contrats. L’impossibilité à atteindre l’objectif fixé pour les emplois d’avenir professeur (10 000) explique l’écart à la programmation finale (95 000).
 
 La création des CIE « starter » au printemps 2015 a également renchéri le coût des CIE, à programmation inchangée.
 
@@ -1614,13 +1576,9 @@ Les conseils régionaux sont associés en amont pour partager avec l’Etat le d
 
 Le déploiement de la garantie jeunes32 a donné lieu à des innovations en matière d’allocation des moyens :
 
-• Les dépenses d’allocation comme d’accompagnement des jeunes sont
+- Les dépenses d’allocation comme d’accompagnement des jeunes sont cofinancées par les crédits européens (IEJ et FSE). Toutefois, contrairement au fonctionnement habituel, ce n’est pas l’organisme bénéficiaire final qui supporte le risque financier, mais l’Etat : le programme 102 fait l’avance aux missions locales des crédits qui feront ensuite l’objet d’un appel de fonds auprès de la Commission européenne. Une première avance sur l’IEJ a été rattachée par voie de fonds de concours sur le programme 102 au second semestre 2015.
 
-cofinancées par les crédits européens (IEJ et FSE). Toutefois, contrairement au fonctionnement habituel, ce n’est pas l’organisme bénéficiaire final qui supporte le risque financier, mais l’Etat : le programme 102 fait l’avance aux missions locales des crédits qui feront ensuite l’objet d’un appel de fonds auprès de la Commission européenne. Une première avance sur l’IEJ a été rattachée par voie de fonds de concours sur le programme 102 au second semestre 2015.
-
-• Pour limiter le risque de non-remboursement, la DGEFP a prévu une allocation
-
-des crédits d’accompagnement aux missions locales en deux temps :
+- Pour limiter le risque de non-remboursement, la DGEFP a prévu une allocation des crédits d’accompagnement aux missions locales en deux temps :
 
 - un acompte de 70 % du montant de 1 600 € par jeune demeuré dans le dispositif pendant au moins un mois est versé la première année d’entrée dans l’expérimentation ; l’acompte est versé à hauteur de 50 % les années suivantes ;
 
@@ -1879,13 +1837,11 @@ Au regard du schéma de financement en vigueur en 2013, la compensation aux rég
 
 A la suite du constat d’une baisse importante des entrées en apprentissage à la rentrée scolaire 2013 (baisse poursuivie à la rentrée 2014) et après la réforme des indemnités compensatrices forfaitaires (ICF), des mesures supplémentaires de soutien à l’apprentissage ont été prises par l’Etat en 2014 et 2015 et financées par les crédits du programme 10345 :
 
-• l’aide au recrutement d’un apprenti supplémentaire, mise en œuvre depuis le
+- l’aide au recrutement d’un apprenti supplémentaire, mise en œuvre depuis le
 
 1er juillet 2014 dans le cadre du plan de relance de l’apprentissage au bénéfice des entreprises de moins de 250 salariés, a concerné en 2015 36 342 apprentis et bénéficié à 30 618 entreprises ; son coût s’est élevé à 36,35 M€ (contre 60 M€ prévus en LFI) ; Versée aux employeurs par les régions, cette aide fait l’objet d’une compensation sur les crédits budgétaires du programme 103 en 2015. Toutefois, à compter de 2016, la compensation est assurée par une fraction supplémentaire de TICPE affectée aux régions.
 
-• l’aide « TPE - jeunes apprentis », créée par décret du 29 juin 2015, est versée
-
-aux employeurs par l’ASP. Il s’agit d’une aide forfaitaire trimestrielle de 1 100 € versée pour l’emploi d’apprentis mineurs dans le cadre de la première année d’apprentissage. Elle a concerné 21 750 apprentis en 2015, dont 8 212 entrées dans le dispositif en décembre 2015, pour un coût de 2 M€ en CP. L’entrée dans le dispositif moins rapide que prévu a dégagé des marges de manœuvre (187,9 M€ en AE et 29,3 M€ en CP). Le rythme des entrées enregistré début 2016 serait cependant proche des prévisions. Les entrées dans le dispositif ayant été moins nombreuses que prévu en 2015, le coût pour 2016 devrait cependant être inférieur à la prévision initiale de 263 M€ en année pleine. Un montant de 221,84 M€ en CP a été voté en LFI pour 2016 pour financer la mesure sur les crédits du programme 103.
+- l’aide « TPE - jeunes apprentis », créée par décret du 29 juin 2015, est versée aux employeurs par l’ASP. Il s’agit d’une aide forfaitaire trimestrielle de 1 100 € versée pour l’emploi d’apprentis mineurs dans le cadre de la première année d’apprentissage. Elle a concerné 21 750 apprentis en 2015, dont 8 212 entrées dans le dispositif en décembre 2015, pour un coût de 2 M€ en CP. L’entrée dans le dispositif moins rapide que prévu a dégagé des marges de manœuvre (187,9 M€ en AE et 29,3 M€ en CP). Le rythme des entrées enregistré début 2016 serait cependant proche des prévisions. Les entrées dans le dispositif ayant été moins nombreuses que prévu en 2015, le coût pour 2016 devrait cependant être inférieur à la prévision initiale de 263 M€ en année pleine. Un montant de 221,84 M€ en CP a été voté en LFI pour 2016 pour financer la mesure sur les crédits du programme 103.
 
 Le coût prévisionnel initial de ces deux mesures (de l’ordre de 320 M€) est du même ordre de grandeur que l’économie attendue de la réforme du financement des ICF.
 
@@ -1900,13 +1856,9 @@ Ces mesures se conjuguent avec d’autres décidées antérieurement dans le cad
 
 Deux dépenses fiscales en faveur de l’apprentissage sont également rattachées au programme 103 :
 
-• le crédit d’impôt sur les sociétés, en faveur des entreprises employant des
+- le crédit d’impôt sur les sociétés, en faveur des entreprises employant des apprentis (montant estimé pour 2015 à 400 M€ dans le PLF pour 2016) ;
 
-apprentis (montant estimé pour 2015 à 400 M€ dans le PLF pour 2016) ;
-
-• l’exonération du salaire des apprentis pour le calcul de l’impôt sur le revenu
-
-(montant estimé pour 2015 à 355 M€).
+- l’exonération du salaire des apprentis pour le calcul de l’impôt sur le revenu (montant estimé pour 2015 à 355 M€).
 
 Au total, le coût pour l’Etat de la politique de soutien au développement de l’apprentissage peut être estimé de la manière suivante :
 
@@ -2051,17 +2003,11 @@ Le programme de services d’activités de service public compense notamment les
 
 L’AFPA bénéficie également chaque année d’autres financements de la part de l’Etat :
 
-• Les crédits du programme 103 abondent aussi les subventions d’investissement
+- Les crédits du programme 103 abondent aussi les subventions d’investissement versées à l’association dans le cadre des contrats de plan Etat-région (19,54 M€ en CP en 2015, soit presque deux fois plus que les tranches annuelles des années précédentes), Ces crédits concernent le soutien au parc mobilier et immobilier de l’AFPA. Le financement de l’immobilier de l’AFPA n’a pas été inclus dans les contrats de plan Etat-régions 2015-2020.
 
-versées à l’association dans le cadre des contrats de plan Etat-région (19,54 M€ en CP en 2015, soit presque deux fois plus que les tranches annuelles des années précédentes), Ces crédits concernent le soutien au parc mobilier et immobilier de l’AFPA. Le financement de l’immobilier de l’AFPA n’a pas été inclus dans les contrats de plan Etat-régions 2015-2020.
+- Les crédits du programme 102 financent, jusqu’aux transferts de compétences, les dépenses imputables au marché relatif à la mise en situation d’emploi des publics fragiles ou spécifiques (restes à payer depuis le 1er janvier 2015) et les crédits du programme 103 les restes à payer sur des marchés transférés aux régions (compétences clés par exemple). Depuis 2015, des crédits des ministères chargés de l’emploi (programme 102), de la défense et de l’outre-mer notamment financent, pour les publics qui les concernent, des prestations de formation ou de mise en emploi dans le cadre des marchés non transférés aux régions.
 
-• Les crédits du programme 102 financent, jusqu’aux transferts de compétences,
-
-les dépenses imputables au marché relatif à la mise en situation d’emploi des publics fragiles ou spécifiques (restes à payer depuis le 1er janvier 2015) et les crédits du programme 103 les restes à payer sur des marchés transférés aux régions (compétences clés par exemple). Depuis 2015, des crédits des ministères chargés de l’emploi (programme 102), de la défense et de l’outre-mer notamment financent, pour les publics qui les concernent, des prestations de formation ou de mise en emploi dans le cadre des marchés non transférés aux régions.
-
-• Depuis 2013, l’AFPA bénéficie également de financements au titre des marchés
-
-passés par les DIRECCTE pour l’appui aux mutations économiques.
+- Depuis 2013, l’AFPA bénéficie également de financements au titre des marchés passés par les DIRECCTE pour l’appui aux mutations économiques.
 
 Au titre de la mission Travail et emploi, l’AFPA a reçu les fonds suivants depuis 2010 :
 
@@ -2132,9 +2078,7 @@ Envisagée comme une mesure alternative au licenciement, l’activité partielle
 
 - Le volume d’heures autorisées à être chômées a augmenté en 2015 (+ 17,8 % par rapport à 2014), de même que le nombre d’autorisations (+ 11,8 %). Une demande sur deux est accompagnée d’engagements de la part de l’entreprise, notamment en matière de maintien dans l’emploi et de formation des salariés.
 
-- Le nombre d’établissements bénéficiaires est lui aussi en progression
-
-(+ 10,7 %).
+- Le nombre d’établissements bénéficiaires est lui aussi en progression (+ 10,7 %).
 
 [^49]: 49 Cf. loi du 14 juin 2013 relative à la sécurisation de l’emploi.
 
@@ -2204,13 +2148,9 @@ Source : DFAS
 
 Ces dépenses sont portées par les programmes 111 et 155 :
 
-• Sur le programme 111, il s’agit du projet de mesure de la représentativité des
+- Sur le programme 111, il s’agit du projet de mesure de la représentativité des organisations syndicales et patronales.
 
-organisations syndicales et patronales.
-
-• Sur le programme 155, les investissements concernent les systèmes
-
-d’information en administration centrale, principalement au titre d’applicatifs rattachés aux politiques de l’emploi et du travail (1 M€ en CP), ainsi que l’achat de véhicules pour l’ensemble des services (2,1 M€ en CP).
+- Sur le programme 155, les investissements concernent les systèmes d’information en administration centrale, principalement au titre d’applicatifs rattachés aux politiques de l’emploi et du travail (1 M€ en CP), ainsi que l’achat de véhicules pour l’ensemble des services (2,1 M€ en CP).
 
 #### 2.5 Le financement des opérateurs
 
@@ -2598,13 +2538,9 @@ Les conférences fiscales réunissent au printemps la DLF / DGFiP, le responsabl
 
 Au printemps 2015 :
 
-• La DGT a fait savoir qu’elle ne considérait pas opportun de proposer une
+- La DGT a fait savoir qu’elle ne considérait pas opportun de proposer une réduction ou une suppression des sept dépenses fiscales rattachées au programme 111 Amélioration de la qualité de l’emploi et des relations de travail et qui représentent un montant de 1,4 Md€53.
 
-réduction ou une suppression des sept dépenses fiscales rattachées au programme 111 Amélioration de la qualité de l’emploi et des relations de travail et qui représentent un montant de 1,4 Md€53.
-
-• La DGEFP a effectué une revue de l’ensemble des dépenses fiscales attachées
-
-aux programmes 102 et 103. Elle a signalé à la DLF qu’elle ne partageait pas l’appréciation portée en 2011 par le comité d’évaluation des dépenses fiscales et des niches sociales sur l’exonération du salaire des apprentis, estimant que celle-ci devait être préservée, alors que le comité avait jugé cette dépense inefficiente. De manière générale, la DGEFP estime délicat de supprimer des dépenses fiscales dont la disparition pourrait accroître le travail illégal ou fragiliser le marché du travail. Le ministère a proposé la suppression de trois dépenses fiscales, mais ces propositions n’ont pas été mises en œuvre :
+- La DGEFP a effectué une revue de l’ensemble des dépenses fiscales attachées aux programmes 102 et 103. Elle a signalé à la DLF qu’elle ne partageait pas l’appréciation portée en 2011 par le comité d’évaluation des dépenses fiscales et des niches sociales sur l’exonération du salaire des apprentis, estimant que celle-ci devait être préservée, alors que le comité avait jugé cette dépense inefficiente. De manière générale, la DGEFP estime délicat de supprimer des dépenses fiscales dont la disparition pourrait accroître le travail illégal ou fragiliser le marché du travail. Le ministère a proposé la suppression de trois dépenses fiscales, mais ces propositions n’ont pas été mises en œuvre :
 
 - l’exonération de la prime forfaitaire pour reprise d’activité (1 M€), dont le score attribué par le comité d’évaluation était égal à 1,
 

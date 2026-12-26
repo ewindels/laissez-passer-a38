@@ -642,7 +642,9 @@ Or, l’État, Paris 2024, les collectivités et la Famille Olympique et Paralym
 
 Dans ce contexte, un travail approfondi d’optimisation du concept Olympique et paralympique a été conduit jusqu’à ce jour par la SOLIDEO et Paris 2024, en lien étroit avec l’État, les collectivités territoriales les différents maîtres d’ouvrage et la Famille Olympique et Paralympique. Trois objectifs ont été assignés à ce travail :
 
-• Le maintien strict, hors inflation, des enveloppes financières publiques décidées en phase de candidature pour les jeux Olympiques et Paralympiques. • Le maintien de l’essentiel des engagements pris au titre de l’héritage. • Le respect impératif des délais de livraison des ouvrages Olympiques et Paralympiques et la qualité des infrastructures pour accueillir les compétitions.
+- Le maintien strict, hors inflation, des enveloppes financières publiques décidées en phase de candidature pour les jeux Olympiques et Paralympiques.
+- Le maintien de l’essentiel des engagements pris au titre de l’héritage.
+- Le respect impératif des délais de livraison des ouvrages Olympiques et Paralympiques et la qualité des infrastructures pour accueillir les compétitions.
 
 À l’issue de ce travail, un programme optimisé de constructions pérennes pour les Jeux Olympiques et Paralympiques a été élaboré et est agréé par l’ensemble des signataires du présent protocole.
 

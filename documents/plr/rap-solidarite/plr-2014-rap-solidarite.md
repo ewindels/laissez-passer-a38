@@ -1656,7 +1656,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Le schéma de déversement du programme 304 « Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales » est identique à celui du PLF et de la LFI 2014. Les dépenses indirectes déversées sur le programme 304 pour reconstituer sa dépense complète proviennent des trois programmes contributeurs suivants :
 
-— le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses  :
+- le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
 
 - de fonctionnement courant des services de l’administration sanitaire et sociale (action 10) ;
 
@@ -1678,9 +1678,9 @@ Le schéma de déversement du programme 304 « Lutte contre la pauvreté : reven
 
 Remarque : Une partie des agents de la direction de la sécurité sociale (DSS), de la direction générale de l’offre de soins (DGOS) et de la direction générale de la cohésion sociale (DGCS), rémunérés sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances », travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale. Les rémunérations et coûts de fonctionnement liés à ces agents ne peuvent donc être reversés sur aucun programme du budget général, le suivi de la sécurité sociale ne relevant pas du champ de l’état. Il en va de même des agents rémunérés par les Agences régionales de santé. Les crédits inscrits à l’action 17 « Financement des agences régionales de santé » du programme 124 ne font donc pas l’objet d’un déversement.
 
-— le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
+- le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
 
-— le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
+- le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 ANALYSE DES COÛTS PLR 2014 -->
@@ -2855,7 +2855,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Le schéma de déversement du programme 106 « Actions en faveur des familles vulnérables » est identique à celui du PLF et de la LFI 2014. Les dépenses indirectes déversées sur le programme 106 pour reconstituer sa dépense complète proviennent des trois programmes suivants :
 
-— le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
+- le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
 
 - de fonctionnement courant des services de l’administration sanitaire et sociale (action 10) ;
 
@@ -2877,9 +2877,9 @@ Le schéma de déversement du programme 106 « Actions en faveur des familles vu
 
 Remarque : Une partie des agents de la direction de la sécurité sociale (DSS), de la direction générale de l’offre de soins (DGOS) et de la direction générale de la cohésion sociale (DGCS), rémunérés sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances », travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale. Les rémunérations et coûts de fonctionnement liés à ces agents ne peuvent donc être reversés sur aucun programme du budget général, le suivi de la sécurité sociale ne relevant pas du champ de l’état. Il en va de même des agents rémunérés par les Agences régionales de santé. Les crédits inscrits à l’action 17 « Financement des agences régionales de santé » du programme 124 ne font donc pas l’objet d’un déversement.
 
-— le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
+- le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
 
-— le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
+- le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
 
 <!-- p. 89 -->
 <!-- entete-page: PLR 2014 Actions en faveur des familles vulnérables ANALYSE DES COÛTS Programme n° 106 89 -->
@@ -3935,15 +3935,11 @@ Ce projet, lancé fin 2010, s’est terminé en 2012 avec la phase de déploieme
 
 L’allocation supplémentaire d’invalidité vise à compléter les ressources des bénéficiaires d’une pension d’invalidité ou d’un avantage vieillesse s’ils sont atteints d’une invalidité générale réduisant leur capacité de travail ou de gain des deux tiers. Cette prestation ne bénéficie qu’aux personnes n’ayant pas atteint l’âge légal de départ à la retraite. Elles bénéficient ensuite de l'allocation de solidarité aux personnes âgées (ASPA). Son montant dépend des ressources et de la situation familiale du demandeur, il peut atteindre 4 845  € par an pour une personne seule et 7 995  € par an pour un couple de deux bénéficiaires de l’ASI (données au 1er avril 2014, date de la revalorisation annuelle des montants). Les plafonds de ressources en-deçà desquels la prestation est servie sont respectivement de 8 424 € et 14 755 €. En 2014, 247 500 000  €en AE = CP ont été consommés, soit la totalité des crédits ouverts en LFI. 98 % des crédits ont été affectés au versement des prestations, soit 244,5  M€. Les crédits restant concernent les frais de gestion des organismes gestionnaires (3,7  M€), les pertes sur créances d’indus (0,3  M€). La dette de l’État sur ce dispositif de 2,7  M€ au 31 décembre 2013 est portée à 5  M€ au 31 décembre 2014. Le nombre moyen de bénéficiaires a baissé de près de 2 % entre 2013 et 2014. Il faut cependant noter que l’évolution diffère selon les régimes. En effet :
 
-- 83 % des allocataires dépendent de la Caisse nationale de l'assurance maladie des travailleurs salariés
-
-(CNAMTS), soit près de 60 500 bénéficiaires en moyenne chaque mois, contre 61 613 en 2013. Les effectifs sont ainsi en baisse de 1,9 %. Comme en 2013, cette diminution du nombre d’allocataires est moins marquée qu’au cours des années précédentes (de - 3 % à - 5 % par an entre 2009 et 2012) ;
+- 83 % des allocataires dépendent de la Caisse nationale de l'assurance maladie des travailleurs salariés (CNAMTS), soit près de 60 500 bénéficiaires en moyenne chaque mois, contre 61 613 en 2013. Les effectifs sont ainsi en baisse de 1,9 %. Comme en 2013, cette diminution du nombre d’allocataires est moins marquée qu’au cours des années précédentes (de - 3 % à - 5 % par an entre 2009 et 2012) ;
 
 - 4 % dépendent de la Caisse nationale de l'assurance vieillesse des travailleurs salariés (CNAVTS), soit près de 3 000 bénéficiaires en moyenne, contre 3 069 en 2013 (- 4,8 %). La hausse observée en 2013 et qui inversait la tendance à la baisse constatée au cours des précédents exercices, apparaît donc isolée. En raison de la faible part de bénéficiaires relevant de la CNAVTS, l’impact sur la dépense globale est cependant limitée ;
 
-- 13 % dépendent des autres régimes, soit près de 9 800 bénéficiaires en moyenne, contre 9 798 en 2013
-
-(+ 0,5 %). Les dépenses des régimes autres que le régime général sont à la charge du Fonds spécial d'invalidité (FSI), dont la gestion financière est assurée par la Caisse des dépôts et consignations. La diversité des régimes concernés (régime social des indépendants - RSI, CCMSA, Établissement national des invalides de la marine - ENIM, Opéra de Paris, etc.) rend difficile toute analyse fine de l’évolution des effectifs. On constate cependant une relative stabilité du nombre de bénéficiaires sur les derniers exercices.
+- 13 % dépendent des autres régimes, soit près de 9 800 bénéficiaires en moyenne, contre 9 798 en 2013 (+ 0,5 %). Les dépenses des régimes autres que le régime général sont à la charge du Fonds spécial d'invalidité (FSI), dont la gestion financière est assurée par la Caisse des dépôts et consignations. La diversité des régimes concernés (régime social des indépendants - RSI, CCMSA, Établissement national des invalides de la marine - ENIM, Opéra de Paris, etc.) rend difficile toute analyse fine de l’évolution des effectifs. On constate cependant une relative stabilité du nombre de bénéficiaires sur les derniers exercices.
 
 <!-- p. 125 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 125 -->
@@ -4325,7 +4321,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Le schéma de déversement du programme 157 « Handicap et dépendance » est identique à celui du PLF et de la LFI 2014. Les dépenses indirectes déversées sur le programme 157 pour reconstituer sa dépense complète proviennent des trois programmes contributeurs suivants :
 
-— le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
+- le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
 
 - de fonctionnement courant des services de l’administration sanitaire et sociale (action 10) ;
 
@@ -4347,12 +4343,12 @@ Le schéma de déversement du programme 157 « Handicap et dépendance » est id
 
 Remarque : Une partie des agents de la direction de la sécurité sociale (DSS), de la direction générale de l’offre de soins (DGOS) et de la direction générale de la cohésion sociale (DGCS), rémunérés sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances », travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale. Les rémunérations et coûts de fonctionnement liés à ces agents ne peuvent donc être reversés sur aucun programme du budget général, le suivi de la sécurité sociale ne relevant pas du champ de l’état. Il en va de même des agents rémunérés par les Agences régionales de santé. Les crédits inscrits à l’action 17 « Financement des agences régionales de santé » du programme 124 ne font donc pas l’objet d’un déversement.
 
-— le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
+- le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
 
 <!-- p. 137 -->
 <!-- entete-page: PLR 2014 ANALYSE DES COÛTS Handicap et dépendance Programme n° 157 137 -->
 
-— le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
+- le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
 
 Comme pour le PLF 2014 et la LFI 2014, les dépenses de fonctionnement et de personnels ont été réparties au prorata des ETPT du plafond d’emplois ministériel mobilisés par le programme 157 (cf. « Répartition du plafond d’emplois par actions », dans la partie JPE du RAP du programme 124). La quotité consacrée par les services au programme 157 est déterminée, en particulier, grâce à une enquête activités réalisée chaque année dans les services territoriaux.
 
@@ -5621,7 +5617,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Le schéma de déversement du programme 137 « Égalité entre les femmes et les hommes » est identique à celui du PLF et de la LFI 2014. Les dépenses indirectes déversées sur le programme 137 pour reconstituer sa dépense complète proviennent des trois programmes contributeurs suivants :
 
-— le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
+- le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » qui déverse des dépenses :
 
 - de fonctionnement courant des services de l’administration sanitaire et sociale (action 10) ;
 
@@ -5646,9 +5642,9 @@ Le schéma de déversement du programme 137 « Égalité entre les femmes et les
 
 Remarque : Une partie des agents de la direction de la sécurité sociale (DSS), de la direction générale de l’offre de soins (DGOS) et de la direction générale de la cohésion sociale (DGCS), rémunérés sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances », travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale. Les rémunérations et coûts de fonctionnement liés à ces agents ne peuvent donc être reversés sur aucun programme du budget général, le suivi de la sécurité sociale ne relevant pas du champ de l’état. Il en va de même des agents rémunérés par les Agences régionales de santé. Les crédits inscrits à l’action 17 « Financement des agences régionales de santé » du programme 124 ne font donc pas l’objet d’un déversement.
 
-— le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
+- le programme 309 « Entretien des bâtiments de l’État » qui déverse des dépenses de fonctionnement et d’investissement relatifs à l’entretien des bâtiments dont l’État est le propriétaire.
 
-— le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
+- le programme 333 « Moyens mutualisés des administrations déconcentrées » qui déverse des dépenses de fonctionnement des directions départementales de la cohésion sociale (DDCS/DDCSPP), des dépenses immobilières des directions départementales de la cohésion sociale (DDCS/DDCSPP) et des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) ainsi que les rémunérations des directeurs des directions départementales de la cohésion sociale (DDCS/DDCSPP) et de leurs adjoints.
 
 Comme pour le PLF 2014 et la LFI 2014, les dépenses de fonctionnement et de personnel ont été réparties au prorata des ETPT du plafond d’emplois ministériel mobilisés par le programme 137 (cf. « Répartition du plafond d’emplois par actions », dans la partie JPE du RAP du programme 124). La quotité consacrée par les services au programme 137 est déterminée, en particulier, grâce à une enquête activités réalisée chaque année dans les services territoriaux.
 
@@ -7863,9 +7859,7 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Le résultat positif de 21,195 M€ est principalement lié aux politiques d’intervention menées par les ARS. Par ailleurs, l’augmentation des dépenses de fonctionnement entre le budget initial 2014 et le compte financier 2014 est liée à plusieurs facteurs :
 
-- Augmentation des dépenses de fonctionnement liées à la mise en œuvre des politiques de santé publique
-
-(9,95 M€ inscrit en budget initial contre 11,74 M€ en exécution) ;
+- Augmentation des dépenses de fonctionnement liées à la mise en œuvre des politiques de santé publique (9,95 M€ inscrit en budget initial contre 11,74 M€ en exécution) ;
 
 - Augmentation de la dotation aux provisions du fait notamment de la comptabilisation des passifs sociaux ;
 

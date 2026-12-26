@@ -3394,9 +3394,7 @@ L’enveloppe que l’État a consacrée au volet « enseignement supérieur » 
 
 Le renforcement de l’effort en faveur des structures de recherche et structures d’enseignement supérieur constitue une thématique prioritaire de l’axe « compétitivité et attractivité des territoires » dans les contrats de projets État-Régions 2007-2013. L’enveloppe concernant l’enseignement supérieur a été ajustée à l’occasion des révisions à mi-parcours à un montant de 2 260,42 M€ dont :
 
-- immobilier universitaire : 2 121,52 M€ répartis entre 1 936,1 M€ sur le programme 150, 16,7 M€ sur le P723
-
-(CAS Immobilier) et 168,7 M€ sur le programme 231, - équipements scientifiques pour la recherche universitaire : 138,9 M€ sur le programme 150.
+- immobilier universitaire : 2 121,52 M€ répartis entre 1 936,1 M€ sur le programme 150, 16,7 M€ sur le P723 (CAS Immobilier) et 168,7 M€ sur le programme 231, - équipements scientifiques pour la recherche universitaire : 138,9 M€ sur le programme 150.
 
 <!-- p. 83 -->
 <!-- entete-page: PLR 2012 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
@@ -3781,9 +3779,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 0,07 M€ en AE et 0,1 M€ en CP :
 
-- 0,02 M€ en AE et 0,07 M€ en CP au titre d’une étude du Centre d'études et de recherches sur les qualifications
-
-(CEREQ) ;
+- 0,02 M€ en AE et 0,07 M€ en CP au titre d’une étude du Centre d'études et de recherches sur les qualifications (CEREQ) ;
 
 - 0,05 M€ en AE et CP au titre de crédits alloués au Centre national des œuvres universitaires et scolaires (CNOUS).
 
@@ -4671,9 +4667,7 @@ Les 416,47 M€ versés en subventions pour charges de services publics se déco
 
 - 8,26 M€ pour les écoles normales supérieures ;
 
-- 6,85 M€, au titre des établissements à vocation d’enseignement supérieur et de recherche dont CNAM
-
-(3,66 M€), UT Dauphine (1,37 M€), EHESS (1,09 M€), EPHE (0,19 M€), INALCO (0,24 M€) et autres établissements (0,3 M€) ;
+- 6,85 M€, au titre des établissements à vocation d’enseignement supérieur et de recherche dont CNAM (3,66 M€), UT Dauphine (1,37 M€), EHESS (1,09 M€), EPHE (0,19 M€), INALCO (0,24 M€) et autres établissements (0,3 M€) ;
 
 - 7,92 M€ pour les établissements à vocation principale de recherche comme le Muséum nationale d’histoire naturelle (4,15 M€), l’Institut de Physique du Globe de Paris (0,4 M€), la Maison des Sciences de l’Homme – MSH Paris (0,66 M€) et les observatoires de Paris et Côte-d’Azur (2,71 M€) ;
 
@@ -4689,9 +4683,7 @@ Toulouse (0,7 M€) et l’académie des sciences de l’outre-mer (0,12 M€) ;
 
 BNU de Strasbourg (0,15 M€) ;
 
-- 1,33 M€ pour des établissements assimilés à des formations d’ingénieurs comme IOTA (0,57 M€) et Supelec
-
-(0,76 M€).
+- 1,33 M€ pour des établissements assimilés à des formations d’ingénieurs comme IOTA (0,57 M€) et Supelec (0,76 M€).
 
 <!-- p. 114 -->
 <!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
@@ -11708,9 +11700,9 @@ Le montant total des recettes 2012 du réseau des œuvres universitaires et scol
 
 Les « subventions de l’État » avec un montant de 495,8 M€ sont supérieures de 15,8 M€ à la prévision. Cet écart s’explique principalement par une hausse des subventions de fonctionnement par rapport aux prévisions (+14,1 M€) ainsi que par une augmentation des subventions d’investissement (+1,7 M€). * En fonctionnement, l’écart est de +14,1 M€. Il résulte notamment des principaux écarts suivants :
 
-- le ministère de l’enseignement supérieur et de la recherche : ⬥ remboursement de l’avance de trésorerie effectuée par le réseau des œuvres au titre du 10e mois de bourse
-
-(+18 M€), ⬥ titres de recettes émis par le réseau concernant le remboursement de l’avance de trésorerie faite par le Cnous pour financer le dixième mois de bourse (+10 M€), ⬥ FNAU (-5,8 M€) ;
+- le ministère de l’enseignement supérieur et de la recherche : ⬥ remboursement de l’avance de trésorerie effectuée par le réseau des œuvres au titre du 10e mois de bourse (+18 M€),
+- titres de recettes émis par le réseau concernant le remboursement de l’avance de trésorerie faite par le Cnous pour financer le dixième mois de bourse (+10 M€),
+- FNAU (-5,8 M€) ;
 
 - les aides au concours enseignant (ACE) du ministère de l’éducation nationale (-4,4 M€) ; le montant exécuté est de
 
@@ -15979,9 +15971,7 @@ Action « Pilotage et animation » Les crédits d’études et de prospective, d
 
 - moyens en personnel, inscrits au programme « Formations supérieures et recherche universitaire », des structures de l’administration centrale dédiées à la recherche qui sont placées sous l’autorité de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : direction générale de la recherche et de l’innovation, délégation aux usages de l’internet, bureau du cabinet ;
 
-- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur
-
-(AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
+- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur (AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
 
 - moyens en personnel, inscrits au programme « Soutien de la politique de l’éducation nationale » (mission « Enseignement scolaire »), des structures de l'administration centrale exerçant des fonctions transversales qui sont placées sous l'autorité conjointe des ministres de l'éducation nationale (décret d'attributions du 25 mai 2007) et de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : directions d’appui regroupées au sein du secrétariat général, inspection générale de l'administration de l'éducation nationale et de la recherche, médiateur de l’éducation nationale, haut fonctionnaire de défense et de sécurité. De manière à construire la dépense complète prévisible du programme « Recherches scientifiques et technologiques pluridisciplinaires », les crédits de ces fonctions de soutien font l’objet de déversements vers les actions de politique publique du programme (actions 5 à 12) selon des modalités qui sont détaillées dans la présentation de l’analyse des coûts des programmes d’origine.
 
@@ -18395,9 +18385,7 @@ Le programme bénéficie de fonctions de soutien rattachées à d’autres progr
 
 - Les crédits de financement de l’ANR pour lesquels des opérateurs bénéficient de financements apportés par l’ANR (méthode préconisée par le CIAP depuis la date d'inscription des crédits d’intervention de l’ANR au budget de l’État) - moyens en personnel, inscrits au programme « Formations supérieures et recherche universitaire », des structures de l’administration centrale dédiées à la recherche qui sont placées sous l’autorité de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : direction générale de la recherche et de l’innovation, délégation aux usages de l’internet, bureau du cabinet ;
 
-- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur
-
-(AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
+- moyens en personnel et de fonctionnement, inscrits au même programme, de l'Agence d'évaluation de la recherche et de l'enseignement supérieur (AERES), autorité administrative indépendante chargée d'évaluer les activités de recherche et d'enseignement des organismes de recherche et des établissements d'enseignement supérieur ;
 
 - moyens en personnel, inscrits au programme « Soutien de la politique de l’éducation nationale » (mission « Enseignement scolaire »), des structures de l'administration centrale exerçant des fonctions transversales qui sont placées sous l'autorité conjointe des ministres de l'éducation nationale (décret d'attributions du 25 mai 2007) et de la ministre de l'enseignement supérieur et de la recherche (décret d'attributions du 31 mai 2007) : directions d’appui regroupées au sein du secrétariat général, inspection générale de l'administration de l'éducation nationale et de la recherche, médiateur de l’éducation nationale, haut fonctionnaire de défense et de sécurité. De manière à construire la dépense complète prévisible du programme « Recherche dans le domaine de la gestion des milieux et des ressources», les crédits de ces fonctions de soutien font l’objet de déversements vers les actions de politique publique du programme (actions 01 à 06) selon des modalités qui sont détaillées dans la présentation de l’analyse des coûts des programmes d’origine.
 
@@ -21418,9 +21406,7 @@ Pour les installations en construction :
 
 - le dossier de demande d’autorisation du futur entreposage de déchets tritiés du centre CEA/DAM de Valduc et du futur magasin d’entreposage de matières nucléaires de l’installation de fabrication des combustibles pour la propulsion nucléaire, installée sur le centre CEA de Cadarache ;
 
-- la poursuite de l’instruction technique du dossier de demande d’autorisation provisoire d’exploiter le réacteur d’essai
-
-(RES) ;
+- la poursuite de l’instruction technique du dossier de demande d’autorisation provisoire d’exploiter le réacteur d’essai (RES) ;
 
 Pour les installations en exploitation :
 

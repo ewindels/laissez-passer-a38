@@ -3796,9 +3796,7 @@ La mobilité comprend des moyens mobiles divers (véhicules lourds, moyens nauti
 
 Les crédits d’investissement consacrés aux dépenses immobilières de la gendarmerie couvrent :
 
-- la construction d’ensembles immobiliers neufs réalisées soit sous procédure de financement innovant AOT
-
-(Autorisation d’Occupation Temporaire), soit selon le mode classique de construction domaniale incombant au service d’infrastructure du ministère de la défense ;
+- la construction d’ensembles immobiliers neufs réalisées soit sous procédure de financement innovant AOT (Autorisation d’Occupation Temporaire), soit selon le mode classique de construction domaniale incombant au service d’infrastructure du ministère de la défense ;
 
 - les travaux d’entretien des casernes domaniales existantes, revêtant la forme d’opérations lourdes de réhabilitation ou d’opérations de maintenance. Ces crédits correspondent à 192,70 M€ AE et 70,17 M€ CP en 2010. Toutes les opérations nouvelles de constructions domaniales lancées depuis 2009 sont réalisées au titre de la LOPPSI 2. Constructions nouvelles En 2010, il est prévu 142,7 M€ AE en dépenses de constructions immobilières de titre 5, dont 140 M€ AE inscrites au titre de la LOPPSI 2, qui sont réparties entre :
 

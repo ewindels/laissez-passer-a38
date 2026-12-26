@@ -223,12 +223,16 @@ En outre, la donnée de Chorus sur les AE engagées en cours d’année est dimi
 
 Dans son avis rendu le 12 février 2020, le contrôleur budgétaire et comptable ministériel (CBCM) identifie plusieurs risques dans la programmation des crédits de la mission Travail et emploi, portant principalement sur le programme 103 :
 
-• les enveloppes finançant la compensation d’exonérations de cotisations sociales, avec une forte probabilité de dépassement des montants ouverts en LFI faute de capacités d’expertise suffisantes pour réduire ces incertitudes récurrentes ; • l'Afpa, pour laquelle les prévisions de dépenses sont dès le début de l’exercice de 310 M€ alors que les montants pris en compte dans la programmation initiale (crédits LFI minorés de la réserve de 1,5 M€) sont très inférieurs (108 M€). Ce ressaut de 202 M€ s'explique pour moitié par la mise en œuvre à compter de mars
+- les enveloppes finançant la compensation d’exonérations de cotisations sociales, avec une forte probabilité de dépassement des montants ouverts en LFI faute de capacités d’expertise suffisantes pour réduire ces incertitudes récurrentes ;
+- l'Afpa, pour laquelle les prévisions de dépenses sont dès le début de l’exercice de 310 M€ alors que les montants pris en compte dans la programmation initiale (crédits LFI minorés de la réserve de 1,5 M€) sont très inférieurs (108 M€). Ce ressaut de 202 M€ s'explique pour moitié par la mise en œuvre à compter de mars
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-2020 du plan de sauvegarde de l'emploi (PSE) et pour le solde par les besoins de trésorerie persistants de l'établissement public ; • l'aide unique aux apprentis qui, au regard des fortes entrées en apprentissage constatées en 2019, pourrait excéder l'enveloppe prévue ; • les emplois francs, un dispositif longtemps atone qui connait depuis novembre 2019 une forte accélération. Cette tendance, couplée avec l'extension du périmètre géographique, pourrait déboucher sur un dépassement de l'enveloppe ouverte en LFI.
+2020 du plan de sauvegarde de l'emploi (PSE) et pour le solde par les besoins de trésorerie persistants de l'établissement public ;
+
+- l'aide unique aux apprentis qui, au regard des fortes entrées en apprentissage constatées en 2019, pourrait excéder l'enveloppe prévue ;
+- les emplois francs, un dispositif longtemps atone qui connait depuis novembre 2019 une forte accélération. Cette tendance, couplée avec l'extension du périmètre géographique, pourrait déboucher sur un dépassement de l'enveloppe ouverte en LFI.
 
 Le CBCM a souligné auprès de la Cour les difficultés de modélisation et de prévision des dépenses de guichet, difficultés amplifiées par l’intermédiation de nombreux acteurs (Agence de services et de paiement, direction de la sécurité sociale et Agence centrale des organismes de sécurité sociale, etc.).
 
@@ -1680,7 +1684,8 @@ L’opérateur répartit le produit de la contribution en diverses fractions sur
 
 Le nombre de dépenses fiscales rattachées à la mission Travail et emploi est passé de 20 à 19 à la suite de l’extinction du crédit d’impôt en faveur de l’apprentissage. Les dépenses fiscales représentent un coût estimé à 9 741 M€, soit l’équivalent des deux tiers des dépenses budgétaires (cf. annexe n° 7). Le coût estimé a augmenté de 7,6 % par rapport à 2019 (+ 692 M€), porté par la hausse importante de certaines dépenses fiscales :
 
-• + 847 M€ pour l’exonération de l’impôt sur le revenu (dans une limite annuelle égale à 5 000 € des rémunérations versées) à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 ; • + 200 M€ pour le crédit d'impôt au titre de l'emploi d'un salarié à domicile.
+- + 847 M€ pour l’exonération de l’impôt sur le revenu (dans une limite annuelle égale à 5 000 € des rémunérations versées) à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 ;
+- + 200 M€ pour le crédit d'impôt au titre de l'emploi d'un salarié à domicile.
 
 Dans la note d’exécution budgétaire pour 2019, la Cour avait déjà recommandé de clarifier les objectifs poursuivis par les dépenses fiscales rattachées à la mission, de les assortir d’indicateurs de performance et d’évaluer l’efficacité des dépenses fiscales en faveur des services à la personne. Alors que le coût des dépenses fiscales augmente de façon continue depuis 2016 (+ 2,6 Md€, soit + 37 % depuis 2016), ces travaux n’ont pas été mis en œuvre en 2020.
 
@@ -1712,9 +1717,7 @@ Les dépenses fiscales concernent majoritairement le secteur des services à la 
 
 - l’exonération de TVA pour les services rendus aux personnes physiques par les associations agréées en application de l’article L.7232-1 du code du travail (530 M€) ;
 
-- le taux réduit de TVA pour certains services d’aide à la personne
-
-(114 M€).
+- le taux réduit de TVA pour certains services d’aide à la personne (114 M€).
 
 Jusqu’en 2017, l’objectif indiqué pour ces différents dispositifs était de « développer les emplois de service à la personne ». Toutefois, les documents budgétaires ne fournissent aucune indication quant au nombre d’emplois concernés, ni a fortiori quant à la performance du dispositif en termes de sauvegarde ou de création d’emplois. Les autres objectifs éventuellement poursuivis par le dispositif (faciliter la garde des jeunes enfants, répondre aux besoins des personnes vulnérables, etc.) – et qui pourraient justifier un rattachement au moins subsidiaire à d’autres programmes – ne sont pas davantage évalués.
 
@@ -1878,7 +1881,11 @@ Le contrat d’objectifs et de performances (COP) de l’Afpa devrait être sign
 
 Le projet de COP 2020-2023 reprend les cinq orientations stratégiques de l’opérateur :
 
-• adapter l’outil de production aux besoins de compétences du présent et de demain au service des politiques publiques et des branches professionnelles ; • passer de l’offre catalogue à la solution personnalisée ; • faire des centres Afpa une plateforme d'inclusion sociale au service de l'insertion professionnelle dans l'emploi ; • renouveler le contrat social pour redonner un sens individuel et collectif aux missions ; • viser la performance organisationnelle et rationaliser les coûts et optimiser les fonctions supports du siège et des régions.
+- adapter l’outil de production aux besoins de compétences du présent et de demain au service des politiques publiques et des branches professionnelles ;
+- passer de l’offre catalogue à la solution personnalisée ;
+- faire des centres Afpa une plateforme d'inclusion sociale au service de l'insertion professionnelle dans l'emploi ;
+- renouveler le contrat social pour redonner un sens individuel et collectif aux missions ;
+- viser la performance organisationnelle et rationaliser les coûts et optimiser les fonctions supports du siège et des régions.
 
 L’Afpa est un acteur impliqué dans la mise en œuvre du PIC au niveau national, notamment à travers les dispositifs suivants :
 
@@ -1968,7 +1975,11 @@ Le Gouvernement a lancé en septembre 2017 un Grand plan d’investissement de 5
 
 La gestion budgétaire des crédits du PIC soulève plusieurs difficultés :
 
-• en termes de suivi des engagements pris par le ministère du travail, compte tenu de l’ampleur financière du PIC et de la diversité des dispositifs financés, tant dans leur objet qu’au regard de leurs modalités de gestion (conventions, allocations, appels à projets, etc.) ; • le caractère irrégulier (ce que conteste la direction du budget) du fonds de concours par lequel sont rattachés au budget de la mission les crédits versés par France compétences pour la formation des demandeurs d’emploi, dans la mesure où ceux-ci proviennent directement de la répartition d’une contribution obligatoire versée par les entreprises en vertu du code du travail et où son principe est prévu par le code du travail et son montant arrêté par un décret en Conseil d’État ; • l’absence de budgétisation initiale des crédits rattachés par la voie de ce fonds de concours malgré le caractère certain de ce rattachement, ainsi que de leur montant annuel d’ici 202220 ; • la complexité de gestion induite par le rattachement des crédits du fonds de concours, même si les tensions de trésorerie constatées en 2019 avec un seul versement en octobre ont été résolus en 2020 avec deux rattachements en mai (843 M€) et en octobre (737 M€) ; • le volume important et en augmentation de reports de crédits sortants en fin de gestion ;
+- en termes de suivi des engagements pris par le ministère du travail, compte tenu de l’ampleur financière du PIC et de la diversité des dispositifs financés, tant dans leur objet qu’au regard de leurs modalités de gestion (conventions, allocations, appels à projets, etc.) ;
+- le caractère irrégulier (ce que conteste la direction du budget) du fonds de concours par lequel sont rattachés au budget de la mission les crédits versés par France compétences pour la formation des demandeurs d’emploi, dans la mesure où ceux-ci proviennent directement de la répartition d’une contribution obligatoire versée par les entreprises en vertu du code du travail et où son principe est prévu par le code du travail et son montant arrêté par un décret en Conseil d’État ;
+- l’absence de budgétisation initiale des crédits rattachés par la voie de ce fonds de concours malgré le caractère certain de ce rattachement, ainsi que de leur montant annuel d’ici 202220 ;
+- la complexité de gestion induite par le rattachement des crédits du fonds de concours, même si les tensions de trésorerie constatées en 2019 avec un seul versement en octobre ont été résolus en 2020 avec deux rattachements en mai (843 M€) et en octobre (737 M€) ;
+- le volume important et en augmentation de reports de crédits sortants en fin de gestion ;
 
 De plus, si le niveau d’information relatif à l’exécution du PIC a été enrichi dans le programme annuel de performance 2020 de la mission Travail et emploi, à travers notamment une présentation consolidée des dépenses imputées sur les trois programmes porteurs de crédits budgétaires (102, 103 et 155), les données communiquées ne permettent toujours pas de connaître avec précision l’état d’avancement du Plan depuis son lancement en 2018, ni ses modalités de financement. Le jaune budgétaire consacré au Grand plan d’investissement n‘apporte pas plus de précision, d’autant qu’il n’a pas été publié dans le cadre du PLF 2021.
 
@@ -1987,18 +1998,20 @@ Les crédits mobilisés sur le programme 102 sont principalement concentrés sur
 
 Les crédits budgétaires du PIC exécutés en 2020 sur le programme 102 s’établissent à 631 M€ en AE et 635 M€ en CP :
 
-• 556 M€ en AE et 555 M€ en CP au titre de la Garantie jeunes (92 128 jeunes entrés dans le dispositif en 2020, contre 97 838 en 2019) ; • 67 M€ en AE et en CP au titre de l’allocation PACEA (349 886 jeunes entrés dans le dispositif en 2020 contre 337 587 en 2019, 179 668 demandes d’allocation effectuées en 2020 contre 148 585 en 2019) ; • 8 M€ en AE et 13 M€ en CP au titre des programmes nationaux : ces crédits couvrent l’appel à projets « Repérage des invisibles », le financement du réseau des écoles de la deuxième chance destiné au développement de ces écoles ainsi que l’ouverture de nouveaux centres Épide.
+- 556 M€ en AE et 555 M€ en CP au titre de la Garantie jeunes (92 128 jeunes entrés dans le dispositif en 2020, contre 97 838 en 2019) ;
+- 67 M€ en AE et en CP au titre de l’allocation PACEA (349 886 jeunes entrés dans le dispositif en 2020 contre 337 587 en 2019, 179 668 demandes d’allocation effectuées en 2020 contre 148 585 en 2019) ;
+- 8 M€ en AE et 13 M€ en CP au titre des programmes nationaux : ces crédits couvrent l’appel à projets « Repérage des invisibles », le financement du réseau des écoles de la deuxième chance destiné au développement de ces écoles ainsi que l’ouverture de nouveaux centres Épide.
 
 ###### 3.4.3.3 Programme 103
 
 Le programme 103 est mobilisé à travers le financement :
 
-• d’un million d’actions de formations en direction des demandeurs d’emploi faiblement qualifiés, auxquelles s’ajoutent 250 000 actions de formation ouvertes à distance (FOAD) ;
+- d’un million d’actions de formations en direction des demandeurs d’emploi faiblement qualifiés, auxquelles s’ajoutent 250 000 actions de formation ouvertes à distance (FOAD) ;
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
 
-• de 470 000 actions de formation en direction des jeunes décrocheurs, auxquelles s’ajoutent 330 000 actions de préparation aux dispositifs d’alternance.
+- de 470 000 actions de formation en direction des jeunes décrocheurs, auxquelles s’ajoutent 330 000 actions de préparation aux dispositifs d’alternance.
 
 Par comparaison avec les précédents plans exceptionnels en faveur de la formation professionnelle21, le PIC met l’accent sur les formations longues et qualifiantes ainsi que sur l’accompagnement des bénéficiaires avant, pendant et après l’action de formation. Il se déploie à travers plusieurs dispositifs.
 

@@ -1502,11 +1502,11 @@ Le rapport d’expertise collective coordonné par l’Institut national de la s
 
 L’Assurance Maladie retient notamment que :
 
-• La consommation régulière d’aliments biologiques est associée à un risque réduit d’obésité, de diabète de type 2, de cancer du sein postménopause et de lymphome non hodgkinien. Des réductions de probabilité de surpoids et d’obésité d’environ 40 % et 50 % respectivement ont été observées pour les hommes et femmes (cohorte NutriNet-Santé) ayant la plus forte consommation d’aliments bio, après prise en compte des facteurs de confusion (Kesse-Guyot et al., 2017).
+- La consommation régulière d’aliments biologiques est associée à un risque réduit d’obésité, de diabète de type 2, de cancer du sein postménopause et de lymphome non hodgkinien. Des réductions de probabilité de surpoids et d’obésité d’environ 40 % et 50 % respectivement ont été observées pour les hommes et femmes (cohorte NutriNet-Santé) ayant la plus forte consommation d’aliments bio, après prise en compte des facteurs de confusion (Kesse-Guyot et al., 2017).
 
-• Par son moindre usage d’antibiotiques, l’agriculture biologique contribue moins au phénomène d’antibiorésistance, qui est un enjeu de santé publique croissant.
+- Par son moindre usage d’antibiotiques, l’agriculture biologique contribue moins au phénomène d’antibiorésistance, qui est un enjeu de santé publique croissant.
 
-• Les aliments végétaux biologiques (légumes, légumineuses et fruits) présentent une teneur en vitamines, en minéraux (fer, magnésium, phosphore et zinc) et en antioxydants supérieure à celle de leurs équivalents cultivés de manière conventionnelle.
+- Les aliments végétaux biologiques (légumes, légumineuses et fruits) présentent une teneur en vitamines, en minéraux (fer, magnésium, phosphore et zinc) et en antioxydants supérieure à celle de leurs équivalents cultivés de manière conventionnelle.
 
 Dans la suite de ces études, des expérimentations mises en œuvre et soutenant une consommation de produits issus d’une agriculture durable, telles que les projets « Passerelle » et « Vital’im » portés par Action contre la Faim, pourront être étudiées. De même, un intérêt pourra être porté à l’évaluation, via l’étude ECAIL de l’Inserm, du dispositif porté par le « Programme Malin » dédié à l’accessibilité alimentaire pour la cible des enfants de 6 à 24 mois.
 
@@ -2517,8 +2517,8 @@ Encadré 8 : Éléments clés de la méthode, dernières évolutions de la carto
 | La totalité de ces dépenses est répartie entre les pathologies, traitements chroniques et épisodes de soins définis, sans double compte. |
 | Chaque poste de dépenses est réparti entre ces pathologies, soit directement pour chaque individu si un diagnostic est renseigné pour ce poste (séjours hospitaliers, indemnités journalières pour maternité), soit par pondération entre les pathologies de chaque combinaison de pathologies possible dans le cas contraire (soins de ville notamment). |
 | La méthodologie de la cartographie évolue constamment. Les principales évolutions de cette version sont : |
-| › • Ajout des actes CCAM (classification commune des actes médicaux) aux algorithmes repérant la maladie coronaire chronique, les séquelles d’accident vasculaire cérébral, les artériopathies périphériques, les troubles du rythme ou de la conduction cardiaque, les maladies valvulaires, l’embolie pulmonaire. Nous remercions l’équipe statistique de la caisse centrale de la mutualité sociale agricole (CCMSA) pour les analyses exploratoires effectuées. |
-| • Modifications sur les algorithmes des cancers : |
+| › Ajout des actes CCAM (classification commune des actes médicaux) aux algorithmes repérant la maladie coronaire chronique, les séquelles d’accident vasculaire cérébral, les artériopathies périphériques, les troubles du rythme ou de la conduction cardiaque, les maladies valvulaires, l’embolie pulmonaire. Nous remercions l’équipe statistique de la caisse centrale de la mutualité sociale agricole (CCMSA) pour les analyses exploratoires effectuées. |
+| Modifications sur les algorithmes des cancers : |
 | o Ajout des conditions sur le sexe pour les cancers suivants : col de l’utérus, corps de l’utérus, ovaires, organes génitaux féminins sans précision, organes génitaux masculins sans précision. Dans le détail des « autres cancers », les éventuels cas de cancers d’organes féminins chez des hommes ou l’inverse sont classés parmi les cancers « non classés ailleurs ». |
 | o Ajout à l’algorithme « autres cancers » des codes en B21 (Immunodéficience humaine virale (VIH), à l’origine de tumeurs malignes), D48.30 (Tératome sacro-coccygien – dysembryome), D45 (Polyglobulie essentielle), D46 |
 | (Syndromes myélodysplasiques), D47.1 (Maladie myéloproliférative – chronique), D47.2 (Gammapathie monoclonale de signification indéterminée – GMSI), D47.3 (Thrombocytémie essentielle – hémorragique), D47.4 |
@@ -2535,9 +2535,9 @@ Encadré 8 : Éléments clés de la méthode, dernières évolutions de la carto
 
 o Les cancers « sans précision » sont désormais reclassés dans les localisations précisées lorsqu’un cancer de localisation précisée est repéré par ailleurs. Si ce cancer était en surveillance et que le cancer sans précision était actif, le cancer est considéré comme actif. Nous remercions l’Institut national du cancer (INCa) d’avoir partagé leurs règles de gestion que nous avons adaptées pour considérer les cinq ans de recul de requêtes de la cartographie.
 
-• Ajout du ténofovir seul aux traitements spécifiques de l’hépatite B (maladies du foie) en s’assurant qu’il n’y a pas de traitement spécifique du VIH par ailleurs. Nous remercions Santé publique France pour cette suggestion.
+- Ajout du ténofovir seul aux traitements spécifiques de l’hépatite B (maladies du foie) en s’assurant qu’il n’y a pas de traitement spécifique du VIH par ailleurs. Nous remercions Santé publique France pour cette suggestion.
 
-• Ajout de la rente d’incapacité permanente aux prestations en espèces.
+- Ajout de la rente d’incapacité permanente aux prestations en espèces.
 
 Précautions dans l’interprétation des résultats
 
@@ -2767,17 +2767,17 @@ o traitement médicamenteux et/ou appareillage régulier ;
 
 o deux critères obligatoires parmi les quatre suivants :
 
-▪ une hospitalisation,
+- une hospitalisation,
 
-▪ des actes techniques médicaux répétés,
+- des actes techniques médicaux répétés,
 
-▪ des actes biologiques répétés,
+- des actes biologiques répétés,
 
-▪ des soins paramédicaux fréquents et réguliers.
+- des soins paramédicaux fréquents et réguliers.
 
 La déclaration d’une ALD hors liste doit être argumentée, et fait intervenir l’avis du médecin-conseil du service médical de l’Assurance Maladie.
 
-• Les ALD 32 lorsque le bénéficiaire est atteint de plusieurs affections entraînant un état pathologique invalidant et nécessitant des soins prolongés et coûteux.
+- Les ALD 32 lorsque le bénéficiaire est atteint de plusieurs affections entraînant un état pathologique invalidant et nécessitant des soins prolongés et coûteux.
 
 \100. Décret no 2011-77 du 19 janvier 2011.
 
@@ -2943,12 +2943,12 @@ Encadré 10 : Définition des restes à charge (RAC) et des copaiements pour les
 | L’Organisation de coopération et de développement économiques (OCDE) définit les paiements directs ou restes à charge (RAC) |
 | --- |
 | comme les dépenses que le patient doit payer lui-même lorsque ni l’assurance maladie obligatoire (AMO) ni l’assurance maladie privée ne couvrent entièrement le coût d’un soin ou d’un bien de santé. Il existe deux sortes de RAC : |
-| › • les RAC liés à la liberté tarifaire, par exemple, à la consultation de spécialistes pratiquant des dépassements d’honoraires ; |
-| › • les RAC dits opposables, car il s’agit de copaiements inclus dans le périmètre opposable des AMO. |
+| › les RAC liés à la liberté tarifaire, par exemple, à la consultation de spécialistes pratiquant des dépassements d’honoraires ; |
+| › les RAC dits opposables, car il s’agit de copaiements inclus dans le périmètre opposable des AMO. |
 | Un copaiement ou RAC opposable est la somme laissée à la charge du patient après remboursement de l’AMO. Il peut s’appliquer à tous les types de soins de santé, y compris les frais d’hébergement dans les hôpitaux. Il se présente principalement sous les trois formes suivantes : |
-| › • ticket modérateur (percentage copayment) : part des dépenses laissée à la charge de l’assuré après remboursement de l’assurance maladie obligatoire ; |
-| › • franchise médicale (fixed copayment) : montant fixé par l’assurance maladie obligatoire qui s’applique aux médicaments, aux actes paramédicaux et aux transports sanitaires ; |
-| › • forfait hospitalier (fixed copayment) : participation forfaitaire fixe aux frais d’hébergement et d’entretien due par les patients pour chaque journée d’hospitalisation. |
+| › ticket modérateur (percentage copayment) : part des dépenses laissée à la charge de l’assuré après remboursement de l’assurance maladie obligatoire ; |
+| › franchise médicale (fixed copayment) : montant fixé par l’assurance maladie obligatoire qui s’applique aux médicaments, aux actes paramédicaux et aux transports sanitaires ; |
+| › forfait hospitalier (fixed copayment) : participation forfaitaire fixe aux frais d’hébergement et d’entretien due par les patients pour chaque journée d’hospitalisation. |
 | › Source : rapports de l’Organisation de coopération et de développement économiques (OCDE) et de l’Organisation mondiale de la santé (OMS), |
 | 2023. |
 <!-- /tableau -->
@@ -3537,13 +3537,13 @@ Depuis 2010, l’Assurance Maladie met à disposition des fiches repères pour f
 
 Ces référentiels restent néanmoins non contraignants ; ils représentent la durée selon laquelle la majorité des patients a la capacité de retourner au travail en dehors de complications particulières et sont fondés sur une approche populationnelle et non individuelle, chaque patient restant un cas singulier complexe à évaluer dans sa globalité. L’analyse des quatre principaux motifs d’arrêt maladie prescrits en 2023 montre que la majorité des arrêts dépassent les durées recommandées avec des écarts entre les patients et les prescripteurs très importants.
 
-• Pour les troubles anxio-dépressifs mineurs (TADM) : une large part d’arrêts dépasse la durée recommandée de quatorze jours. Parmi les professionnels de santé prescripteurs dépassant la durée recommandée (14 jours), 10 % (3 015) ont prescrit des arrêts pour TADM de plus de 47,5 jours, soit des durées incompatibles avec les recommandations de réévaluation précoce.
+- Pour les troubles anxio-dépressifs mineurs (TADM) : une large part d’arrêts dépasse la durée recommandée de quatorze jours. Parmi les professionnels de santé prescripteurs dépassant la durée recommandée (14 jours), 10 % (3 015) ont prescrit des arrêts pour TADM de plus de 47,5 jours, soit des durées incompatibles avec les recommandations de réévaluation précoce.
 
-• Pour la lombalgie commune : parmi les professionnels de santé prescripteurs dépassant la durée recommandée, 10 % (4 106) ont prescrit des arrêts pour lombalgie commune de plus de 26,3 jours contre 5 jours recommandés.
+- Pour la lombalgie commune : parmi les professionnels de santé prescripteurs dépassant la durée recommandée, 10 % (4 106) ont prescrit des arrêts pour lombalgie commune de plus de 26,3 jours contre 5 jours recommandés.
 
-• Pour la sciatique : 13 % des arrêts dépassent la durée recommandée de 35 jours. Parmi les professionnels de santé prescripteurs dépassant la durée recommandée, 50 % (2 984) ont prescrit des arrêts pour sciatique de plus de 59 jours et 10 % (597) ont prescrit des arrêts pour sciatique de plus de 124 jours.
+- Pour la sciatique : 13 % des arrêts dépassent la durée recommandée de 35 jours. Parmi les professionnels de santé prescripteurs dépassant la durée recommandée, 50 % (2 984) ont prescrit des arrêts pour sciatique de plus de 59 jours et 10 % (597) ont prescrit des arrêts pour sciatique de plus de 124 jours.
 
-• Pour la tendinopathie de la coiffe des rotateurs : parmi les professionnels de santé prescripteurs dépassant la durée recommandée, 10 % (1 395) ont prescrit des arrêts pour tendinopathie de la coiffe des rotateurs de plus de 130 jours alors que la durée la plus haute recommandée est de 21 jours sans chirurgie et de 90 jours s’il y a eu chirurgie.
+- Pour la tendinopathie de la coiffe des rotateurs : parmi les professionnels de santé prescripteurs dépassant la durée recommandée, 10 % (1 395) ont prescrit des arrêts pour tendinopathie de la coiffe des rotateurs de plus de 130 jours alors que la durée la plus haute recommandée est de 21 jours sans chirurgie et de 90 jours s’il y a eu chirurgie.
 
 Figure 45 : Durée moyenne d’arrêt de travail par décile – Troubles anxio-dépressifs mineurs (TADM)
 
@@ -3800,31 +3800,31 @@ Encadré 12 : Sources et champs des données analysées dans le chapitre sur les
 
 À l’exception des données relatives aux remises accordées par produit, toutes les données de 2017 à 2024 sont publiques :
 
-• Medic’AM pour les produits délivrés en officine ;
+- Medic’AM pour les produits délivrés en officine ;
 
-• Retroced’AM pour la rétrocession ;
+- Retroced’AM pour la rétrocession ;
 
-• ScanSanté pour les données relatives à la liste en sus, aux produits en autorisation temporaire d’utilisation (ATU), post-ATU, autorisation d’accès précoce (AAP) (hors rétrocession) ;
+- ScanSanté pour les données relatives à la liste en sus, aux produits en autorisation temporaire d’utilisation (ATU), post-ATU, autorisation d’accès précoce (AAP) (hors rétrocession) ;
 
-• base de données publique du médicament pour connaître l’amélioration du service médical rendu du produit ;
+- base de données publique du médicament pour connaître l’amélioration du service médical rendu du produit ;
 
-• rapports d’activité du Comité économique des produits de santé (CEPS) concernant les remises et le montant de la clause de sauvegarde ;
+- rapports d’activité du Comité économique des produits de santé (CEPS) concernant les remises et le montant de la clause de sauvegarde ;
 
-• une extraction supplémentaire sur le système national des données de santé (SNDS) a été réalisée pour déterminer le nombre de patients.
+- une extraction supplémentaire sur le système national des données de santé (SNDS) a été réalisée pour déterminer le nombre de patients.
 
 Certains éléments ne sont pas pris en compte, comme les médicaments pris en charge par l’Assurance Maladie dans le cadre des tarifs des séjours (groupe homogène de séjours – GHS), l’Écart Médicament Indemnisable, l’Écart Rétrocession, les remises produits ATU, post-ATU, AAP ou bien encore la rémunération des pharmaciens par les honoraires de dispensation et d’ordonnance pour les données présentées selon le niveau d’ASMR.
 
 Ces exclusions ont pour objectif de se focaliser sur la part de la dépense qui revient aux industriels. La Haute Autorité de santé (HAS) définit l’amélioration du service médical rendu (ASMR) comme le progrès thérapeutique apporté par un médicament. En fonction de l’appréciation, plusieurs niveaux d’ASMR ont été définis :
 
-• ASMR I, majeure ;
+- ASMR I, majeure ;
 
-• ASMR II, importante ;
+- ASMR II, importante ;
 
-• ASMR III, modérée ;
+- ASMR III, modérée ;
 
-• ASMR IV, mineure ;
+- ASMR IV, mineure ;
 
-• ASMR V, inexistante, signifiant « absence de progrès thérapeutique ».
+- ASMR V, inexistante, signifiant « absence de progrès thérapeutique ».
 
 Le niveau d’ASMR intervient dans la fixation du prix d’un médicament remboursable. Concernant les dépenses ventilées par ASMR, pour les produits ayant plusieurs niveaux d’ASMR en fonction des indications thérapeutiques, seul le meilleur niveau d’ASMR a été retenu, sans s’intéresser à la date d’obtention de ce dernier. La commission de la transparence, dès 2000, a intégré l’ASMR dans ses avis.
 
@@ -4283,13 +4283,13 @@ Malgré l’efficacité prouvée des biosimilaires – les biosimilaires (Ranivi
 
 Par ailleurs, on observe des stratégies de la part des laboratoires pharmaceutiques visant à limiter l’impact de l’arrivée d’un biosimilaire en introduisant de nouvelles molécules ou formulations juste avant ou au moment de l’expiration des brevets des médicaments établis et de l’arrivée de leurs biosimilaires. Cette approche permet aux entreprises pharmaceutiques de préserver leur positionnement sur le marché face à l’arrivée de médicaments biosimilaires proposés à des coûts plus compétitifs. Ainsi, l’introduction en 2023 du brolucizumab (Beovu®) par Novartis et du faricimab (Vabysmo®) par Roche illustre cette tendance dans le domaine des anti-VEGF ophtalmiques avec :
 
-• une temporalité notable : leur commercialisation coïncide avec la disponibilité des biosimilaires du ranibizumab (Lucentis®) et précède l’arrivée imminente de ceux de l’aflibercept (Eylea®) ;
+- une temporalité notable : leur commercialisation coïncide avec la disponibilité des biosimilaires du ranibizumab (Lucentis®) et précède l’arrivée imminente de ceux de l’aflibercept (Eylea®) ;
 
-• une évaluation par les autorités sanitaires qui démontre l’absence d’amélioration du service médical rendu (ASMR) : la commission de la transparence de la Haute Autorité de santé (HAS) a attribué une ASMR V à ces produits par rapport à Eylea® dans leurs indications principales, indiquant que ces nouvelles options thérapeutiques n’ont pas démontré d’amélioration significative selon les critères d’évaluation actuels ;
+- une évaluation par les autorités sanitaires qui démontre l’absence d’amélioration du service médical rendu (ASMR) : la commission de la transparence de la Haute Autorité de santé (HAS) a attribué une ASMR V à ces produits par rapport à Eylea® dans leurs indications principales, indiquant que ces nouvelles options thérapeutiques n’ont pas démontré d’amélioration significative selon les critères d’évaluation actuels ;
 
-• des conditions d’utilisation comparables, voire défavorables, pour un des biomédicaments de contournement (Figure 64) ;
+- des conditions d’utilisation comparables, voire défavorables, pour un des biomédicaments de contournement (Figure 64) ;
 
-• un positionnement économique qui place ces produits au même niveau tarifaire que les produits princeps.
+- un positionnement économique qui place ces produits au même niveau tarifaire que les produits princeps.
 
 <!-- p. 141 -->
 <!-- pied-page: 140 -->
@@ -5000,9 +5000,9 @@ Figure 74 : Comparaison du nombre de patients pris en charge et de la dépense m
 
 Note de lecture :
 
-• les séances sont comptabilisées telles que : une séance en ophtalmo, en orthoptie, en ophtalmo + orthoptie = un patient un jour donné vu par un ophtalmo, par un orthoptiste, par un ophtalmo ET/OU un orthoptiste ;
+- les séances sont comptabilisées telles que : une séance en ophtalmo, en orthoptie, en ophtalmo + orthoptie = un patient un jour donné vu par un ophtalmo, par un orthoptiste, par un ophtalmo ET/OU un orthoptiste ;
 
-• les patients sont comptabilisés tels que : un patient en ophtalmo, en orthoptie, en ophtalmo + orthoptie = un patient une année donnée vu par un ophtalmo, par un orthoptiste, par un ophtalmo ET/OU un orthoptiste.
+- les patients sont comptabilisés tels que : un patient en ophtalmo, en orthoptie, en ophtalmo + orthoptie = un patient une année donnée vu par un ophtalmo, par un orthoptiste, par un ophtalmo ET/OU un orthoptiste.
 
 Source : Cnam
 
@@ -5042,11 +5042,11 @@ Ces premières statistiques descriptives ne capturent cependant pas les effets c
 
 Le système d’information en cours de construction à la Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) aurait vocation à prolonger ces premières analyses dans plusieurs directions, par exemple :
 
-• En termes d’impact sur l’offre globale de soins : les entités adossées aux groupes sont susceptibles de gagner des parts de marché au détriment des autres. Si l’offre de ces dernières se contracte, alors l’impact des groupes sur l’offre globale de soins est ambigu, et même susceptible d’être négatif. De même, le pouvoir de marché potentiellement induit par la concentration de l’activité au sein des groupes est susceptible d’avoir un effet adverse sur l’offre globale de soins.
+- En termes d’impact sur l’offre globale de soins : les entités adossées aux groupes sont susceptibles de gagner des parts de marché au détriment des autres. Si l’offre de ces dernières se contracte, alors l’impact des groupes sur l’offre globale de soins est ambigu, et même susceptible d’être négatif. De même, le pouvoir de marché potentiellement induit par la concentration de l’activité au sein des groupes est susceptible d’avoir un effet adverse sur l’offre globale de soins.
 
-• En termes de répartition territoriale de l’offre de soins : la concentration des activités au sein des groupes est susceptible de renchérir le coût relatif à « servir » les zones éloignées, ou certaines populations de patients, et donc de dégrader l’offre « locale » de soins à laquelle elles ont accès.
+- En termes de répartition territoriale de l’offre de soins : la concentration des activités au sein des groupes est susceptible de renchérir le coût relatif à « servir » les zones éloignées, ou certaines populations de patients, et donc de dégrader l’offre « locale » de soins à laquelle elles ont accès.
 
-• En termes d’impact sur la composition de l’offre de soins : il serait nécessaire d’analyser de façon plus détaillée si tous les actes médicaux de radiologie bénéficient de façon homogène des économies d’échelle permises par les structures de groupes, ou si certains voient leur coût relatif augmenter et devenir moins attractifs pour les professionnels de santé, en détériorant in fine l’offre de soins correspondante et le traitement de certaines pathologies.
+- En termes d’impact sur la composition de l’offre de soins : il serait nécessaire d’analyser de façon plus détaillée si tous les actes médicaux de radiologie bénéficient de façon homogène des économies d’échelle permises par les structures de groupes, ou si certains voient leur coût relatif augmenter et devenir moins attractifs pour les professionnels de santé, en détériorant in fine l’offre de soins correspondante et le traitement de certaines pathologies.
 
 Il est donc nécessaire de prolonger les premières analyses qui peuvent être faites du lien entre présence d’acteurs financiers et évolution de la qualité, de la pertinence et de l’accès aux soins, pour analyser de manière objective s’il existe un lien entre financiarisation et propension à l’optimisation financière, dans un sens ou dans un autre, et le cas échéant dans quels secteurs et pour quels acteurs.
 
@@ -5605,9 +5605,9 @@ Encadré 21 : Rôle de la HAS dans l’établissement du cadre réglementaire de
 
 La Haute Autorité de santé (HAS) a une double mission dans l’établissement du cadre réglementaire des logiciels d’aide à la prescription (LAP) :
 
-• D’une part, elle a pour rôle d’agréer les bases de données sur les médicaments (BdM) qui alimentent les LAP intégrés aux logiciels de gestion de cabinet (LGC). Les BdM s’appuient sur les résumés d’autorisations de mise sur le marché (AMM) fournis par l’Agence nationale de sécurité du médicament et des produits de santé (ANSM) et l’EMA (European Medicines Agency, Agence européenne du médicament), en plus des recommandations éditées par les différentes institutions (ANSM, HAS, INCa – Institut national du cancer) et sociétés savantes, mais aussi des données économiques et administratives issues des publications du Journal officiel.
+- D’une part, elle a pour rôle d’agréer les bases de données sur les médicaments (BdM) qui alimentent les LAP intégrés aux logiciels de gestion de cabinet (LGC). Les BdM s’appuient sur les résumés d’autorisations de mise sur le marché (AMM) fournis par l’Agence nationale de sécurité du médicament et des produits de santé (ANSM) et l’EMA (European Medicines Agency, Agence européenne du médicament), en plus des recommandations éditées par les différentes institutions (ANSM, HAS, INCa – Institut national du cancer) et sociétés savantes, mais aussi des données économiques et administratives issues des publications du Journal officiel.
 
-• D’autre part, elle établit les procédures de certification des LAP en élaborant notamment des référentiels reprenant l’ensemble des exigences à respecter pour être certifié.
+- D’autre part, elle établit les procédures de certification des LAP en élaborant notamment des référentiels reprenant l’ensemble des exigences à respecter pour être certifié.
 
 Les systèmes d’aide à la décision médicale (SADM) sont quant à eux des solutions indépendantes des LAP et des LGC, majoritairement disponibles gratuitement en ligne. Des LAP commencent toutefois à intégrer certains SADM dans leurs arbres décisionnels en plus des exigences demandées par la HAS.
 
@@ -5635,19 +5635,19 @@ L’analyse détaillée de chacun des postes de dépenses met en lumière de vé
 
 En lien avec de nombreux acteurs du système de santé, l’Assurance Maladie conduit une action volontariste en matière de maîtrise médicalisée et d’accompagnement des assurés et professionnels qui se matérialise dans :
 
-• Des campagnes régulières d’information et d’accompagnement, en particulier auprès des professionnels de santé, sur des thématiques de bon usage du système de santé et d’amélioration des pratiques de prescription. Ainsi, chaque année, ce sont plus de 250 000 entretiens réalisés partout sur le territoire par les équipes de l’Assurance Maladie (délégués de l’Assurance Maladie, délégués au numérique en santé, référents organisation coordonnée, praticiens-conseils…). En parallèle, l’Assurance Maladie a déployé ces deux dernières années d’importantes campagnes d’information et de sensibilisation à destination des assurés portant sur des thématiques de prévention (campagne insuffisance cardiaque, campagne Mon soutien psy, campagne Mon bilan prévention…) ou de bon usage (campagne transports partagés, campagne sobriété médicamenteuse, bonreflexes.ameli.fr…).
+- Des campagnes régulières d’information et d’accompagnement, en particulier auprès des professionnels de santé, sur des thématiques de bon usage du système de santé et d’amélioration des pratiques de prescription. Ainsi, chaque année, ce sont plus de 250 000 entretiens réalisés partout sur le territoire par les équipes de l’Assurance Maladie (délégués de l’Assurance Maladie, délégués au numérique en santé, référents organisation coordonnée, praticiens-conseils…). En parallèle, l’Assurance Maladie a déployé ces deux dernières années d’importantes campagnes d’information et de sensibilisation à destination des assurés portant sur des thématiques de prévention (campagne insuffisance cardiaque, campagne Mon soutien psy, campagne Mon bilan prévention…) ou de bon usage (campagne transports partagés, campagne sobriété médicamenteuse, bonreflexes.ameli.fr…).
 
-• Des nouveaux outils de sécurisation de la prescription, de régulation et d’incitation financière afin de simplifier les pratiques, d’améliorer la pertinence et l’efficience du système de santé (ordonnance numérique, carte Vitale dématérialisée, dispositifs de sécurisation des arrêts de travail, mécanismes de tiers payant contre carte Vitale, accompagnement à la prescription des antidiabétiques analogues du GLP-1, limitation de la primodélivrance des pansements postchirurgicaux, intéressements IPP, etc.).
+- Des nouveaux outils de sécurisation de la prescription, de régulation et d’incitation financière afin de simplifier les pratiques, d’améliorer la pertinence et l’efficience du système de santé (ordonnance numérique, carte Vitale dématérialisée, dispositifs de sécurisation des arrêts de travail, mécanismes de tiers payant contre carte Vitale, accompagnement à la prescription des antidiabétiques analogues du GLP-1, limitation de la primodélivrance des pansements postchirurgicaux, intéressements IPP, etc.).
 
-• Des nouveaux outils et dispositifs d’accompagnement spécifiques pour garantir la juste facturation par les professionnels de santé, notamment à travers le déploiement de la Mission nationale d’installation et de pratiques des professionnels de santé (MIPPS).
+- Des nouveaux outils et dispositifs d’accompagnement spécifiques pour garantir la juste facturation par les professionnels de santé, notamment à travers le déploiement de la Mission nationale d’installation et de pratiques des professionnels de santé (MIPPS).
 
 Face aux enjeux inédits de soutenabilité qui se posent à l’ensemble des acteurs de santé, les années à venir seront nécessairement marquées par un renforcement massif de cette politique de lutte contre le mésusage, en faveur de plus de pertinence et d’une juste sollicitation du système de santé. Si de nombreux outils sont d’ores et déjà disponibles, le changement d’échelle de cette politique passera par trois axes transversaux :
 
-• Axe 1 : Mieux informer, former et accompagner les assurés et les acteurs du système de santé aux enjeux de soutenabilité du système de santé.
+- Axe 1 : Mieux informer, former et accompagner les assurés et les acteurs du système de santé aux enjeux de soutenabilité du système de santé.
 
-• Axe 2 : Déployer à large échelle une politique d’adaptation et de sécurisation de la prescription pour limiter les phénomènes de mésusage.
+- Axe 2 : Déployer à large échelle une politique d’adaptation et de sécurisation de la prescription pour limiter les phénomènes de mésusage.
 
-• Axe 3 : Refondre certains dispositifs de financement et de régulation en faveur d’une meilleure pertinence et garantir une juste sollicitation du système de santé.
+- Axe 3 : Refondre certains dispositifs de financement et de régulation en faveur d’une meilleure pertinence et garantir une juste sollicitation du système de santé.
 
 ###### Mieux informer, former et accompagner les assurés et les acteurs du système de santé aux enjeux de soutenabilité du système de santé
 
@@ -5657,9 +5657,9 @@ Face aux enjeux inédits de soutenabilité qui se posent à l’ensemble des act
 
 Afin d’améliorer la transparence sur les coûts pris en charge par le système de sécurité sociale et la connaissance du système de santé par les assurés, l’Assurance Maladie souhaite déployer dans les prochains mois une campagne de communication de grande ampleur détaillant :
 
-• la répartition de 1 000 euros de dépenses de l’Assurance Maladie par grands postes ;
+- la répartition de 1 000 euros de dépenses de l’Assurance Maladie par grands postes ;
 
-• le coût lié à la prise en charge par l’Assurance Maladie de certains actes ou épisodes de soins (par exemple, un accouchement, une nuit à l’hôpital…).
+- le coût lié à la prise en charge par l’Assurance Maladie de certains actes ou épisodes de soins (par exemple, un accouchement, une nuit à l’hôpital…).
 
 -Restituer à chaque assuré, y compris en format « push », sa consommation annuelle de soins prise en charge par l’Assurance Maladie
 
@@ -5707,15 +5707,15 @@ Parallèlement, depuis fin 2024, les médecins généralistes peuvent consulter 
 
 L’enjeu, de façon progressive d’ici 2027, est de permettre aux professionnels médicaux d’avoir une vision complète de leur pratique pouvant être mise en regard de celle de leurs pairs et des recommandations de bonne pratique. L’actuel relevé individuel d’activité et de prescriptions (RIAP), peu ergonomique et peu consulté, sera remplacé par une version digitalisée, plus régulièrement actualisée et en datavisualisation. Il intègrera des données de suivi des indicateurs de pertinence de la prescription de chaque médecin :
 
-• les indicateurs liés aux quinze programmes d’actions conventionnels sur le champ de la pertinence ;
+- les indicateurs liés aux quinze programmes d’actions conventionnels sur le champ de la pertinence ;
 
-• le nouvel indicateur sobriété introduit à l’occasion de la convention médicale ;
+- le nouvel indicateur sobriété introduit à l’occasion de la convention médicale ;
 
-• les données sur l’impact carbone des prescriptions ;
+- les données sur l’impact carbone des prescriptions ;
 
-• l’ensemble des données aujourd’hui contenues dans le RIAP (prescription moyenne par poste, taux de rejet des factures, etc.) ;
+- l’ensemble des données aujourd’hui contenues dans le RIAP (prescription moyenne par poste, taux de rejet des factures, etc.) ;
 
-• à terme, des tableaux de bord plus précis, notamment sur les arrêts de travail et les produits de santé.
+- à terme, des tableaux de bord plus précis, notamment sur les arrêts de travail et les produits de santé.
 
 La mise à disposition de ce service sur amelipro pour tous les professionnels de santé devrait in fine permettre à chacun de mieux piloter sa pratique.
 
@@ -5746,27 +5746,27 @@ L’état de l’art évoluant continuellement en matière de qualité et de per
 
 À cet égard, l’installation constitue un moment clé de la carrière à l’occasion duquel un accompagnement spécifique doit être assuré pour garantir une installation sereine du professionnel de santé et répondre à l’ensemble des questions qui peuvent se poser. C’est pourquoi l’Assurance Maladie a créé en 2021 la Mission nationale d’installation et de pratiques des professionnels de santé (MIPPS) qui vise à :
 
-• optimiser l’accompagnement initial des professionnels de santé libéraux via des parcours de formation et des programmes d’accompagnement adaptés à chaque profession ;
+- optimiser l’accompagnement initial des professionnels de santé libéraux via des parcours de formation et des programmes d’accompagnement adaptés à chaque profession ;
 
-• renforcer les contrôles a priori de la facturation en début d’installation des professionnels de santé afin d’identifier au plus tôt les difficultés rencontrées par les nouveaux installés en matière de facturation ou les comportements atypiques et mettre en place un plan d’action gradué vis-à-vis de ces professionnels (accompagnement, récupération d’indus, sanctions) ;
+- renforcer les contrôles a priori de la facturation en début d’installation des professionnels de santé afin d’identifier au plus tôt les difficultés rencontrées par les nouveaux installés en matière de facturation ou les comportements atypiques et mettre en place un plan d’action gradué vis-à-vis de ces professionnels (accompagnement, récupération d’indus, sanctions) ;
 
-• formuler des propositions pour, par exemple, clarifier les nomenclatures, intégrer des outils d’aide à la décision ou faire évoluer les règles de facturation.
+- formuler des propositions pour, par exemple, clarifier les nomenclatures, intégrer des outils d’aide à la décision ou faire évoluer les règles de facturation.
 
 À la suite des premiers retours d’expérience, il est proposé d’étendre le champ de cette mission selon trois axes :
 
-• Extension du champ de formation et d’accompagnement (qualité et pertinence) : d’ici 2027, l’objectif sera de couvrir à la fois des problématiques de facturation, mais aussi un vaste panel de thématiques relatives à la qualité et à la pertinence des pratiques et des prescriptions.
+- Extension du champ de formation et d’accompagnement (qualité et pertinence) : d’ici 2027, l’objectif sera de couvrir à la fois des problématiques de facturation, mais aussi un vaste panel de thématiques relatives à la qualité et à la pertinence des pratiques et des prescriptions.
 
-• Extension du dispositif tout au long de la carrière : afin d’accroître l’impact et la qualité de l’accompagnement proposé par l’Assurance Maladie, l’objectif sera d’ici 2030 d’aller au-delà de la seule installation et de proposer des modules de formation et d’accompagnement à intervalle régulier, tout au long de la carrière du professionnel de santé.
+- Extension du dispositif tout au long de la carrière : afin d’accroître l’impact et la qualité de l’accompagnement proposé par l’Assurance Maladie, l’objectif sera d’ici 2030 d’aller au-delà de la seule installation et de proposer des modules de formation et d’accompagnement à intervalle régulier, tout au long de la carrière du professionnel de santé.
 
-• Extension du périmètre des professionnels concernés : aujourd’hui déployée auprès des infirmiers libéraux, l’objectif sera d’ici 2027 d’étendre la MIPPS aux masseurs-kinésithérapeutes, médecins généralistes, pharmaciens, sages-femmes, transporteurs sanitaires, etc.
+- Extension du périmètre des professionnels concernés : aujourd’hui déployée auprès des infirmiers libéraux, l’objectif sera d’ici 2027 d’étendre la MIPPS aux masseurs-kinésithérapeutes, médecins généralistes, pharmaciens, sages-femmes, transporteurs sanitaires, etc.
 
 Ce nouveau dispositif conventionnel de formation et d’accompagnement, obligatoire dans le cadre du conventionnement, pourrait prendre la forme suivante :
 
-• une formation inaugurale rallongée à l’occasion de l’installation pour s’étendre sur trois jours et couvrir à la fois les sujets de facturation et de qualité/pertinence ;
+- une formation inaugurale rallongée à l’occasion de l’installation pour s’étendre sur trois jours et couvrir à la fois les sujets de facturation et de qualité/pertinence ;
 
-• des modules de formation en ligne à réaliser régulièrement (par exemple tous les trois ans) et donnant lieu à un questionnaire de validation à l’issue de la formation ;
+- des modules de formation en ligne à réaliser régulièrement (par exemple tous les trois ans) et donnant lieu à un questionnaire de validation à l’issue de la formation ;
 
-• un accompagnement individuel et/ou collectif déployé pour les professionnels ayant éprouvé des difficultés à valider ces formations.
+- un accompagnement individuel et/ou collectif déployé pour les professionnels ayant éprouvé des difficultés à valider ces formations.
 
 Ce dispositif innovant, qui ne se substituerait pas au développement professionnel continu (DPC), constituerait une évolution majeure en matière d’offre de service de l’Assurance Maladie vis-à-vis des professionnels de santé conventionnés et un engagement réciproque accru en matière d’amélioration de la pertinence des pratiques et de la juste facturation.
 
@@ -5781,11 +5781,11 @@ Malgré ce volume conséquent de visites, la fréquence de contact entre un prof
 
 Afin d’accroître la portée de ces actions d’accompagnement, il est proposé d’instaurer une visite annuelle pour chaque médecin généraliste conventionné exerçant en ville qui permettra de :
 
-• informer le professionnel de santé des actualités conventionnelles et/ou des nouveaux outils ou services mis à disposition par l’Assurance Maladie ;
+- informer le professionnel de santé des actualités conventionnelles et/ou des nouveaux outils ou services mis à disposition par l’Assurance Maladie ;
 
-• établir un programme annuel personnalisé en matière de pertinence s’appuyant en priorité sur les quinze programmes d’actions de pertinence conventionnels, sur le profil de prescription du médecin et de ses caractéristiques propres d’exercice (indemnités journalières, médicaments, dispositifs médicaux, polymédication, transports sanitaires, etc.) ;
+- établir un programme annuel personnalisé en matière de pertinence s’appuyant en priorité sur les quinze programmes d’actions de pertinence conventionnels, sur le profil de prescription du médecin et de ses caractéristiques propres d’exercice (indemnités journalières, médicaments, dispositifs médicaux, polymédication, transports sanitaires, etc.) ;
 
-• identifier des besoins de visites thématiques complémentaires durant l’année par un délégué de l’Assurance Maladie et/ou un praticien-conseil.
+- identifier des besoins de visites thématiques complémentaires durant l’année par un délégué de l’Assurance Maladie et/ou un praticien-conseil.
 
 Cet entretien annuel obligatoire dans le cadre de l’exercice conventionnel pourrait être réalisé par les praticiens-conseils et les délégués de l’Assurance Maladie, avec une planification très anticipée pour ne pas perturber l’exercice du professionnel.
 
@@ -5795,19 +5795,19 @@ Cet entretien annuel obligatoire dans le cadre de l’exercice conventionnel pou
 
 Le sujet de la déprescription constitue un enjeu majeur pour améliorer la prise en charge des patients polymédiqués, réduire le gaspillage de produits de santé et réduire les risques de iatrogénie médicamenteuse. De nombreux travaux ont été engagés ces dernières années comme :
 
-• la création d’une consultation de déprescription dans le cadre de la convention médicale signée en 2024 ;
+- la création d’une consultation de déprescription dans le cadre de la convention médicale signée en 2024 ;
 
-• la mise à disposition sur le site ameli.fr d’outils validés par la HAS ;
+- la mise à disposition sur le site ameli.fr d’outils validés par la HAS ;
 
-• des initiatives locales de promotion de la déprescription (en lien avec les observatoires du médicament, des dispositifs médicaux et de l’innovation thérapeutique (OMéDIT), les universités, etc.).
+- des initiatives locales de promotion de la déprescription (en lien avec les observatoires du médicament, des dispositifs médicaux et de l’innovation thérapeutique (OMéDIT), les universités, etc.).
 
 Afin de poursuivre et d’accélérer le développement de la déprescription, l’Assurance Maladie souhaite engager trois actions :
 
-• en s’appuyant sur les travaux engagés, partager une feuille de route pluriannuelle en matière de déprescription et renforcer l’animation d’un large écosystème (professionnels de santé, patients, universitaires, acteurs industriels, etc.) sur cette thématique ;
+- en s’appuyant sur les travaux engagés, partager une feuille de route pluriannuelle en matière de déprescription et renforcer l’animation d’un large écosystème (professionnels de santé, patients, universitaires, acteurs industriels, etc.) sur cette thématique ;
 
-• autour de cette thématique parfois mal appréhendée, renforcer les actions d’accompagnement des professionnels et de promotion de la déprescription en ville comme à l’hôpital et doubler ces actions de campagnes de promotion et de pédagogie auprès des patients (les exemples étrangers ayant démontré de réels résultats en la matière) ;
+- autour de cette thématique parfois mal appréhendée, renforcer les actions d’accompagnement des professionnels et de promotion de la déprescription en ville comme à l’hôpital et doubler ces actions de campagnes de promotion et de pédagogie auprès des patients (les exemples étrangers ayant démontré de réels résultats en la matière) ;
 
-• en fonction des premiers résultats observés dans le cadre de l’entrée en vigueur de la nouvelle convention médicale, étudier l’opportunité d’étendre le champ des consultations longues de déprescription en ville et en Ehpad et de revoir les mécanismes conventionnels associés (révision des seuils conventionnels, mécanismes d’incitation / sanction conventionnelle…).
+- en fonction des premiers résultats observés dans le cadre de l’entrée en vigueur de la nouvelle convention médicale, étudier l’opportunité d’étendre le champ des consultations longues de déprescription en ville et en Ehpad et de revoir les mécanismes conventionnels associés (révision des seuils conventionnels, mécanismes d’incitation / sanction conventionnelle…).
 
 <!-- p. 193 -->
 <!-- pied-page: 192 -->
@@ -5824,9 +5824,9 @@ Souhaitant accompagner le développement des solutions gratuites et non lucrativ
 
 Afin d’accélérer fortement le développement de telles solutions, l’Assurance Maladie propose de :
 
-• financer des SADM non lucratifs particulièrement performants ;
+- financer des SADM non lucratifs particulièrement performants ;
 
-• créer dans amelipro un catalogue de SADM labellisés contribuant à l’atteinte des objectifs fixés au sein des quinze programmes d’actions partagés en matière de pertinence dans le cadre de la convention médicale.
+- créer dans amelipro un catalogue de SADM labellisés contribuant à l’atteinte des objectifs fixés au sein des quinze programmes d’actions partagés en matière de pertinence dans le cadre de la convention médicale.
 
 -Étendre le champ couvert par les LAP/LAD au-delà du médicament en créant des bases de données structurées puis des référentiels pour chaque champ de prescription (actes de biologie, imagerie, soins paramédicaux, dispositifs médicaux, etc.)
 
@@ -5842,9 +5842,9 @@ S’il est essentiel de certifier que chaque LAP/LAD s’appuie sur des BdM agr�
 
 Aussi, il est proposé à moyen terme de construire un cahier des charges des obligations relatives au fonctionnement du LAP/LAD et à la pertinence des conseils générés. Ce cahier des charges, produit par l’Assurance Maladie et ses partenaires, serait opposable aux éditeurs et n’entrerait pas dans le processus de certification de la HAS. Il pourrait notamment intégrer :
 
-• des algorithmes portant sur une partie des quinze programmes d’actions de pertinence partagés dans le cadre de la convention médicale ;
+- des algorithmes portant sur une partie des quinze programmes d’actions de pertinence partagés dans le cadre de la convention médicale ;
 
-• des exigences relatives aux outils d’intelligence artificielle utilisés pour générer les recommandations.
+- des exigences relatives aux outils d’intelligence artificielle utilisés pour générer les recommandations.
 
 <!-- p. 194 -->
 <!-- pied-page: 193 -->
@@ -5886,11 +5886,11 @@ La primodélivrance de produits de santé constitue un moment clé dans le cadre
 
 Les signalements remontés à l’Assurance Maladie font apparaître de nombreuses prescriptions initiales partiellement inadaptées qui entraînent :
 
-• un volume trop important de produits de santé délivrés par rapport à la durée du traitement ;
+- un volume trop important de produits de santé délivrés par rapport à la durée du traitement ;
 
-• du gaspillage de produits de santé du fait d’une inadéquation entre le produit prescrit et les caractéristiques du patient (allergies, incapacité à utiliser un dispositif médical…) ;
+- du gaspillage de produits de santé du fait d’une inadéquation entre le produit prescrit et les caractéristiques du patient (allergies, incapacité à utiliser un dispositif médical…) ;
 
-• de nouvelles prescriptions par d’autres professionnels de santé.
+- de nouvelles prescriptions par d’autres professionnels de santé.
 
 Au regard de ce constat, il a été mis en place depuis le 1er avril 2025 une mesure de limitation à sept jours de la primodélivrance de pansements en officine. Au-delà des sept jours, « à la demande expresse du patient, cette délivrance peut ensuite être renouvelée à l’issue de la période de traitement couverte par le premier conditionnement, en fonction des besoins du patient, et dans la limite de la durée de traitement mentionnée sur l’ordonnance204. »
 
@@ -5902,17 +5902,19 @@ Les demandes d’accord préalable (DAP) sont des dispositifs de contrôle prév
 
 Ces dernières années, l’Assurance Maladie a engagé des travaux pour :
 
-• harmoniser la gestion des DAP à travers le territoire par le service médical de l’Assurance Maladie ; • étendre le périmètre des prestations couvert par des DAP ; • dématérialiser certaines DAP pour améliorer et sécuriser le processus à l’image de la DAP PPC-OAM (pression continue positive-orthèse d’avancée mandibulaire) ou de la DAP chirurgie de l’obésité.
+- harmoniser la gestion des DAP à travers le territoire par le service médical de l’Assurance Maladie ;
+- étendre le périmètre des prestations couvert par des DAP ;
+- dématérialiser certaines DAP pour améliorer et sécuriser le processus à l’image de la DAP PPC-OAM (pression continue positive-orthèse d’avancée mandibulaire) ou de la DAP chirurgie de l’obésité.
 
 Ainsi, d’ici 2030, l’objectif est de poursuivre cette dynamique via :
 
-• la création de nouvelles DAP ;
+- la création de nouvelles DAP ;
 
-• la dématérialisation des DAP (par exemple, véhicules pour personne en situation de handicap) ;
+- la dématérialisation des DAP (par exemple, véhicules pour personne en situation de handicap) ;
 
-• l’intégration de l’ordonnance numérique dans le processus de demande et de traitement des DAP ;
+- l’intégration de l’ordonnance numérique dans le processus de demande et de traitement des DAP ;
 
-• l’amélioration de la qualité et de l’efficacité du traitement des DAP via l’intégration de nouveaux outils d’aide à l’analyse s’appuyant notamment sur l’intelligence artificielle (analyse d’examens d’imagerie via des solutions d’intelligence artificielle par exemple…).
+- l’amélioration de la qualité et de l’efficacité du traitement des DAP via l’intégration de nouveaux outils d’aide à l’analyse s’appuyant notamment sur l’intelligence artificielle (analyse d’examens d’imagerie via des solutions d’intelligence artificielle par exemple…).
 
 -Étendre le champ des prestations soumises à MSO-MSAP en ville et à l’hôpital, toujours dans une logique ciblée
 
@@ -5931,9 +5933,9 @@ En 2024, 1 000 médecins présentant des caractéristiques de prescriptions at
 
 Afin d’accroître la portée de cet outil, il est proposé de :
 
-• rendre le dispositif de mise sous objectif obligatoire dès 2026 pour les professionnels de santé ciblés ;
+- rendre le dispositif de mise sous objectif obligatoire dès 2026 pour les professionnels de santé ciblés ;
 
-• étendre progressivement le champ d’action à la fois en termes de prestations (transports sanitaires, actes dentaires, actes chirurgicaux…) et de typologie de prescripteurs (établissements de santé, centres de santé…).
+- étendre progressivement le champ d’action à la fois en termes de prestations (transports sanitaires, actes dentaires, actes chirurgicaux…) et de typologie de prescripteurs (établissements de santé, centres de santé…).
 
 -Mettre en place dans les logiciels métier (ville et hôpital) ainsi que dans les processus de facturation de l’Assurance Maladie des blocages a priori en fonction de règles de prise en charge
 
@@ -5941,9 +5943,9 @@ Afin de sécuriser au maximum la qualité et la pertinence de la prescription et
 
 Ainsi, l’Assurance Maladie portera une politique volontariste de développement des contrôles a priori dans les systèmes d’information autour de deux priorités :
 
-• Dès la prescription, en travaillant avec les éditeurs de logiciels d’aide à la prescription à l’intégration de blocages dans ces logiciels. Le cas échéant, cela pourra passer en partie par le cahier des charges proposé supra.
+- Dès la prescription, en travaillant avec les éditeurs de logiciels d’aide à la prescription à l’intégration de blocages dans ces logiciels. Le cas échéant, cela pourra passer en partie par le cahier des charges proposé supra.
 
-• Lors de la facturation, pour aller plus loin que les dispositifs actuellement en place, en « rejetant » a priori un volume plus conséquent de paiements du fait d’anomalies de codage ou de suspicion de mésusage massif / fraude via la finalisation du déploiement du programme METEORe (moteur évolutif de traitement et organisation de l’Assurance Maladie).
+- Lors de la facturation, pour aller plus loin que les dispositifs actuellement en place, en « rejetant » a priori un volume plus conséquent de paiements du fait d’anomalies de codage ou de suspicion de mésusage massif / fraude via la finalisation du déploiement du programme METEORe (moteur évolutif de traitement et organisation de l’Assurance Maladie).
 
 Figure 84 : Synthèse des principaux outils de sécurisation de la prescription et de leur potentiel estimé d’extension
 
@@ -5968,21 +5970,21 @@ L’ensemble des actions décrites ci-dessus visant à une juste sollicitation d
 
 -Informer les professionnels de santé de l’impact environnemental de leur activité et de leurs soins par l’intégration de ces données dans les profils de restitution d’activité mis à leur disposition, notamment via datavisualisation
 
-• Poursuivre les travaux engagés avec Bercy sur l’évaluation carbone des médicaments, et poursuivre les travaux engagés avec le Shift Project pour évaluer de manière macro l’impact carbone des soins, par catégorie.
+- Poursuivre les travaux engagés avec Bercy sur l’évaluation carbone des médicaments, et poursuivre les travaux engagés avec le Shift Project pour évaluer de manière macro l’impact carbone des soins, par catégorie.
 
-• Permettre à chaque médecin, dans un premier temps, d’avoir accès à l’impact carbone de ses prescriptions (en priorisant transports et produits de santé).
+- Permettre à chaque médecin, dans un premier temps, d’avoir accès à l’impact carbone de ses prescriptions (en priorisant transports et produits de santé).
 
-• Intégrer dans les LAP les scores carbone des produits et intégrer des recommandations permettant de réduire l’impact de certaines prescriptions.
+- Intégrer dans les LAP les scores carbone des produits et intégrer des recommandations permettant de réduire l’impact de certaines prescriptions.
 
-• Mettre en place des actions d’accompagnement permettant d’informer les prescripteurs sur l’impact environnemental de certains produits de santé.
+- Mettre en place des actions d’accompagnement permettant d’informer les prescripteurs sur l’impact environnemental de certains produits de santé.
 
 -Contribuer à la qualification et quantification du gaspillage des produits de santé, et identifier les leviers pertinents pour lutter contre ce gaspillage
 
 En 2025, l’Assurance Maladie participe à deux études visant à mieux connaître l’ampleur du gaspillage des médicaments pour identifier des leviers d’action pertinents.
 
-• « Médicaments à l’hôpital : pourquoi et combien on jette » (RésOMéDIT, Comité pour le développement durable en santé (C2DS) et Assurance Maladie) : menée au sein de 212 établissements volontaires, cette étude a permis de quantifier les déchets issus des médicaments (DIMED) éliminés, d’identifier les motifs d’élimination de ces DIMED, d’en estimer l’impact économique et l’impact carbone et de dégager des propositions d’amélioration des pratiques. Les résultats de cette étude seront connus en septembre 2025.
+- « Médicaments à l’hôpital : pourquoi et combien on jette » (RésOMéDIT, Comité pour le développement durable en santé (C2DS) et Assurance Maladie) : menée au sein de 212 établissements volontaires, cette étude a permis de quantifier les déchets issus des médicaments (DIMED) éliminés, d’identifier les motifs d’élimination de ces DIMED, d’en estimer l’impact économique et l’impact carbone et de dégager des propositions d’amélioration des pratiques. Les résultats de cette étude seront connus en septembre 2025.
 
-• PERIMED (Agence nationale de sécurité du médicament et des produits de santé (ANSM), Cyclamed et Assurance Maladie) : cette étude relative aux médicaments PERimés et aux gaspillages MEDicamenteux concerne les médicaments ramenés à l’officine et présents dans les boîtes Cyclamed. Les résultats seront connus en fin d’année 2025 et devraient permettre de dégager des priorités d’action pouvant porter sur les durées de conservation, la prescription, le conditionnement ou encore l’éducation des patients.
+- PERIMED (Agence nationale de sécurité du médicament et des produits de santé (ANSM), Cyclamed et Assurance Maladie) : cette étude relative aux médicaments PERimés et aux gaspillages MEDicamenteux concerne les médicaments ramenés à l’officine et présents dans les boîtes Cyclamed. Les résultats seront connus en fin d’année 2025 et devraient permettre de dégager des priorités d’action pouvant porter sur les durées de conservation, la prescription, le conditionnement ou encore l’éducation des patients.
 
 -À moyen terme, développer à large échelle la réutilisation des dispositifs médicaux ainsi que des médicaments non ouverts et non périmés
 
@@ -5997,13 +5999,13 @@ L’Assurance Maladie souhaite promouvoir et soutenir la croissance de cette fil
 
 Pour cela, il est proposé de :
 
-• élargir progressivement la liste des dispositifs remis en bon état d’usage éligibles au remboursement afin de couvrir un large champ de prises en charge ;
+- élargir progressivement la liste des dispositifs remis en bon état d’usage éligibles au remboursement afin de couvrir un large champ de prises en charge ;
 
-• définir avec les parties prenantes les conditions de distribution de dispositifs médicaux reconditionnés pour les professionnels et les patients ;
+- définir avec les parties prenantes les conditions de distribution de dispositifs médicaux reconditionnés pour les professionnels et les patients ;
 
-• établir une tarification des dispositifs médicaux remis en bon état d’usage permettant de garantir l’équilibre économique de la filière tout en sécurisant l’engagement de l’Assurance Maladie dans la prise en charge de droit commun ;
+- établir une tarification des dispositifs médicaux remis en bon état d’usage permettant de garantir l’équilibre économique de la filière tout en sécurisant l’engagement de l’Assurance Maladie dans la prise en charge de droit commun ;
 
-• en cas d’utilisation temporaire d’un dispositif médical (hors location), rendre sa restitution par le patient obligatoire afin de permettre sa remise en bon état d’usage et son usage par un nouveau patient.
+- en cas d’utilisation temporaire d’un dispositif médical (hors location), rendre sa restitution par le patient obligatoire afin de permettre sa remise en bon état d’usage et son usage par un nouveau patient.
 
 De même, dans le champ des médicaments, de nombreuses boîtes demeurent inutilisées ou sont jetées sans même avoir été ouvertes. En garantissant le respect des normes de sécurité pour les assurés, et au regard des résultats attendus des études de quantification et caractérisation mentionnées ci-dessus, l’Assurance Maladie travaille avec l’ANSM à la possibilité de remettre dans le circuit certaines boîtes de médicaments non ouvertes et non périmées. Des travaux plus opérationnels seront à conduire avec les pharmaciens, les industriels, les pharmacies à usage intérieur (PUI) et les grossistes-répartiteurs pour que la réutilisation des médicaments non utilisés – lorsqu’elle est possible – devienne la norme.
 
@@ -7182,7 +7184,9 @@ Figure 92 : Affectation de la fiscalité comportementale, en millions d’euros,
 
 L’Assurance Maladie a proposé d’étudier la possibilité de rendre obligatoire la vaccination contre la grippe à l’entrée des résidents en établissement d’hébergement pour personnes âgées dépendantes (Ehpad), et à l’ensemble des professionnels de santé travaillant en Ehpad, en établissement de santé et médicosocial ou étant en contact avec des patients (y compris en ville).
 
-L’Assurance Maladie a proposé également de saisir la Haute Autorité de santé (HAS) sur l’opportunité de débuter la vaccination contre les papillomavirus (HPV) dès 9 ans. Options discutées • Instauration d’une obligation de vaccination contre la grippe en Ehpad pour les résidents. • Instauration d’une obligation de vaccination contre la grippe pour les professionnels de santé
+L’Assurance Maladie a proposé également de saisir la Haute Autorité de santé (HAS) sur l’opportunité de débuter la vaccination contre les papillomavirus (HPV) dès 9 ans. Options discutées • Instauration d’une obligation de vaccination contre la grippe en Ehpad pour les résidents.
+
+- Instauration d’une obligation de vaccination contre la grippe pour les professionnels de santé
 
 ###### travaillant en Ehpad / en établissement de santé et médicosocial / en contact avec tout patient (incluant la ville). • Solliciter l’avis de la HAS pour abaisser la vaccination HPV à 9 ans.
 
@@ -7394,7 +7398,9 @@ Dans les faits, les arrêts courts sont généralement couverts par les entrepri
 
 ###### - Transférer le financement des sept premiers jours d’arrêt de travail à l’employeur avec un
 
-maintien du niveau de couverture actuel pour le salarié (période sur laquelle il a des leviers de prévention) et instaurer en contrepartie une journée de carence d’ordre public pour dissuader les arrêts sans lien avec la maladie. • Mieux protéger les personnes en arrêt long et éviter leur désinsertion professionnelle :
+maintien du niveau de couverture actuel pour le salarié (période sur laquelle il a des leviers de prévention) et instaurer en contrepartie une journée de carence d’ordre public pour dissuader les arrêts sans lien avec la maladie.
+
+- Mieux protéger les personnes en arrêt long et éviter leur désinsertion professionnelle :
 
 ###### - Supprimer le régime dit d’« ALD non exonérante » au profit des deux régimes de droit commun
 
@@ -7421,9 +7427,9 @@ Parallèlement, de manière complémentaire aux baisses de tarifs, il pourrait �
 
 Afin d’assurer un accès à une assurance complémentaire santé de qualité pour tous, il semble nécessaire d’ajuster et de compléter le dispositif des contrats responsables. Les contrats dits « responsables » doivent couvrir l’intégralité de la participation de l’assuré sur les tarifs de prise en charge par l’assurance maladie obligatoire pour l’ensemble des dépenses de santé, sauf pour les frais de cure thermale et les médicaments dont le service médical rendu a été classé faible ou modéré. Ils doivent également couvrir l’intégralité du forfait journalier hospitalier. Ce dispositif fixe également des plafonds de prise en charge pour certaines dépenses de soins afin de limiter la solvabilisation par les organismes complémentaires des pratiques tarifaires excessives de certains professionnels. Les contrats responsables représentent aujourd’hui 96,4 %223 du marché. Pour autant, très peu de contrats ne semblent « que » responsables. Dans l’enquête224 sur les contrats les plus souscrits auprès d’une couverture complémentaire santé qui analyse les dix contrats les plus souscrits au sein de chaque organisme complémentaire, seuls 10 % des contrats ne prennent pas en charge les médicaments à service médical rendu faible remboursés à 15 % et seuls sept contrats dans l’ensemble de l’échantillon étudié semblent correspondre au panier minimal requis (pas de prise en charge des dépassements d’honoraires, pas de prise en charge des chambres particulières, absence de prise en charge du ticket modérateur des médicaments à 15 %, etc.). En effet, la concurrence entre organismes complémentaires a pu mener à une augmentation des garanties offertes dans un objectif notamment de distinctions des contrats. C’est ce qu’a pointé le rapport du Sénat225 qui montre le dynamisme de la couverture de prestations non réalisées par des professionnels de santé. En conséquence, le marché ne propose pratiquement plus de contrats socles strictement responsables et garantissant une couverture des soins satisfaisante, à un niveau de prime modéré. Ainsi, pour assurer un accès à une assurance complémentaire à tous, il pourrait être instauré un contrat socle complémentaire proposé par l’ensemble des organismes complémentaires. Les garanties composant ce contrat seraient définies par l’ensemble des parties prenantes et s’inspireraient largement des garanties minimales définies dans les contrats responsables. Options discutées pour assurer un accès à une couverture complémentaire santé pour tous
 
-###### • Revoir le périmètre des contrats responsables, notamment en allongeant la fréquence de renouvellement des lunettes à niveau de correction inchangé. Interdire la publicité pour les lunettes de vue et les audioprothèses.
+- Revoir le périmètre des contrats responsables, notamment en allongeant la fréquence de renouvellement des lunettes à niveau de correction inchangé. Interdire la publicité pour les lunettes de vue et les audioprothèses.
 
-###### • Définir un contrat socle devant être proposé par l’ensemble des organismes complémentaires couvrant strictement (ni plus ni moins) les garanties du contrat responsable, afin que chaque assuré puisse avoir le choix d’un contrat « bon marché ».
+- Définir un contrat socle devant être proposé par l’ensemble des organismes complémentaires couvrant strictement (ni plus ni moins) les garanties du contrat responsable, afin que chaque assuré puisse avoir le choix d’un contrat « bon marché ».
 
 \223. Drees, Rapport 2024, Sur la situation financière des organismes complémentaires assurant une couverture santé.
 
@@ -7582,9 +7588,9 @@ S’agissant des déterminants non liés à la démographie ou à des facteurs �
 
 ###### L’organisation des soins doit s’appuyer sur la mise en place effective de parcours de soins structurés. Pour y parvenir, il est nécessaire de :
 
-###### • rendre obligatoire l’alimentation du Dossier Médical Partagé (DMP) par l’ensemble des professionnels de santé.
+- rendre obligatoire l’alimentation du Dossier Médical Partagé (DMP) par l’ensemble des professionnels de santé.
 
-###### • déployer une messagerie sécurisée entre les intervenants du parcours, choisis par le patient.
+- déployer une messagerie sécurisée entre les intervenants du parcours, choisis par le patient.
 
 Il est essentiel de développer des parcours adaptés, notamment pour les patients chroniques stabilisés, permettant à l’infirmier ou au pharmacien d’assurer le suivi, en fonction des pathologies. Cela suppose également une évolution de la rémunération du médecin traitant, intégrant une part de capitation par patient.
 
@@ -7610,13 +7616,13 @@ Il est essentiel de développer des parcours adaptés, notamment pour les patien
 
 ###### Concernant les arrêts de courte durée, il est nécessaire de:
 
-###### • Renforcer les contrôles sur les plateformes de téléconsultation et les comportements nomades visant à obtenir des arrêts répétés.
+- Renforcer les contrôles sur les plateformes de téléconsultation et les comportements nomades visant à obtenir des arrêts répétés.
 
-###### • S’opposer fermement à l’auto-prescription, qui encouragerait les dérives.
+- S’opposer fermement à l’auto-prescription, qui encouragerait les dérives.
 
-###### • Rappeler que chaque arrêt génère une charge administrative (Assurance Maladie, employeurs) et une désorganisation dans les TPE/PME.
+- Rappeler que chaque arrêt génère une charge administrative (Assurance Maladie, employeurs) et une désorganisation dans les TPE/PME.
 
-###### • Introduire trois jours de carence à caractère obligatoire.
+- Introduire trois jours de carence à caractère obligatoire.
 
 ###### En matière de lutte contre la fraude, les efforts doivent se concentrer sur les profils atypiques : prescripteurs, plateformes, patients, entreprises.
 
@@ -7652,11 +7658,11 @@ Le système actuel de remises des laboratoires engendre un écart opaque entre l
 
 ###### Concernant les dépassements :
 
-###### • Il devient urgent de réviser le dispositif OPTAM/OPTAM-CO, trop complexe et peu efficace pour endiguer les dépassements.
+- Il devient urgent de réviser le dispositif OPTAM/OPTAM-CO, trop complexe et peu efficace pour endiguer les dépassements.
 
-###### • Ce système favorise l’installation des jeunes spécialistes en secteur 2, creusant l’écart avec les généralistes et nuisant à l’attractivité de la médecine générale.
+- Ce système favorise l’installation des jeunes spécialistes en secteur 2, creusant l’écart avec les généralistes et nuisant à l’attractivité de la médecine générale.
 
-###### • Il est nécessaire d’interdire le remboursement des actes prescrits par des médecins non conventionnés (secteur 3).
+- Il est nécessaire d’interdire le remboursement des actes prescrits par des médecins non conventionnés (secteur 3).
 
 ###### Il faut contrôler plus strictement l’activité non conventionnée, notamment dans les domaines de la médecine esthétique, pour garantir une bonne régulation territoriale.
 
@@ -7664,15 +7670,15 @@ Le système actuel de remises des laboratoires engendre un écart opaque entre l
 
 ###### Les actions de prévention doivent être intensifiées par :
 
-###### • Un dépistage précoce du diabète et des risques cardiovasculaires, mobilisant l’ensemble des professionnels de santé.
+- Un dépistage précoce du diabète et des risques cardiovasculaires, mobilisant l’ensemble des professionnels de santé.
 
-###### • Une actualisation des taxes comportementales : alcool, tabac, publicité sur les paris sportifs, etc.
+- Une actualisation des taxes comportementales : alcool, tabac, publicité sur les paris sportifs, etc.
 
 ###### Les patients en Affection Longue Durée (ALD) représentent un enjeu majeur :
 
-###### • 20% des patients en ALD concentrent 60% des dépenses de l’Assurance Maladie.
+- 20% des patients en ALD concentrent 60% des dépenses de l’Assurance Maladie.
 
-###### • Parmi eux, 60% sont retraités, dont 11% sans complémentaire santé.
+- Parmi eux, 60% sont retraités, dont 11% sans complémentaire santé.
 
 ###### Cette situation menace l’équilibre du modèle AMO/AMC et l’accessibilité aux soins. Il est inacceptable de compenser ce déséquilibre par l’augmentation des tickets modérateurs accentuant le déséquilibre entre les soins courants et les traitements en ALD.
 
@@ -7696,7 +7702,7 @@ Notre système est construit sur 2 piliers que sont la Sécurité sociale et les
 
 ###### Considérant que la protection sociale est indissociable de la citoyenneté sociale, la Mutualité Française est attentive à toute proposition qui vise à restaurer la confiance, à réduire les inégalités d’accès aux droits et à responsabiliser les professionnels de santé comme les assurés sociaux.
 
-###### ➔ Dans un système socialisé et mutualisé, tout doit être mis en œuvre pour favoriser l’information des assurés sociaux sur le coût des soins, sensibiliser et former les professionnels de santé sur les pratiques pour renforcer la pertinence, éviter les erreurs ainsi que pour prévenir et lutter contre toutes les fraudes.
+- Dans un système socialisé et mutualisé, tout doit être mis en œuvre pour favoriser l’information des assurés sociaux sur le coût des soins, sensibiliser et former les professionnels de santé sur les pratiques pour renforcer la pertinence, éviter les erreurs ainsi que pour prévenir et lutter contre toutes les fraudes.
 
 - En ce sens, la Mutualité Française soutient les propositions qui remplissent ces objectifs. Elle appelle toutefois à la vigilance quant aux propositions relatives aux obligations directes incombant aux assurés sociaux. La responsabilisation implique que chaque acteur du système, dont l’Assurance maladie, s’implique à son échelle et fasse œuvre de pédagogie dans une logique d’information et d’accompagnement.
 
@@ -7706,13 +7712,13 @@ Notre système est construit sur 2 piliers que sont la Sécurité sociale et les
 
 <!-- p. 258 -->
 
-###### • Les mesures liées à la pertinence doivent pleinement intégrer les recommandations de la HAS.
+- Les mesures liées à la pertinence doivent pleinement intégrer les recommandations de la HAS.
 
-###### • Enfin, la Mutualité Française plaide pour l’interdiction du tiers payant pour les professionnels fraudeurs.
+- Enfin, la Mutualité Française plaide pour l’interdiction du tiers payant pour les professionnels fraudeurs.
 
 #### LA DURABILITE PAR L’EFFICIENCE : FACILITER L’ACCES AUX SOINS
 
-###### ➔ Offre de soins et d’accompagnement
+###### Offre de soins et d’accompagnement
 
 La Mutualité Française partage la nécessité de renforcer, faciliter les parcours (propositions 11 à 13). Elle plaide, au-delà des parcours de soins et de l’articulation ville / hôpital, pour le développement de véritables parcours de santé intégrant l’ensemble des acteurs de la prévention, du soin, de l’accompagnement social et médico-social. Afin de limiter les hospitalisations évitables, de réussir la 2ème vague de la chirurgie ambulatoire, optimiser les sorties d’hospitalisations, le secteur du domicile (HAD, services à domicile…) est un maillon essentiel. La Mutualité Ffrançaise soutient la proposition 13 visant à favoriser autant que possible le domicile et les structures intermédiaires (habitats inclusifs) en s’appuyant sur les différents acteurs du domicile (IDEL, SSIAD, SAAD, HAD) et à médicaliser les EHPAD pour éviter les allers-retours hôpital-EHPAD. En effet, la Mutualité Ffrançaise soutient les EHPAD comme des acteurs de la très grande dépendance, les rapprochant des USLD actuels sans qu’ils en aient les mêmes moyens. De plus, les nouveaux métiers de coordination des parcours, le renforcement des coopérations afin, entre autres, de développer le « aller vers », nécessiteront des accompagnements tarifaires et / ou conventionnels. Par ailleurs, la Mutualité Française rappelle ses deux propositions structurantes relatives au renforcement de l’exercice pluri-professionnel :
 
@@ -7720,11 +7726,9 @@ La Mutualité Française partage la nécessité de renforcer, faciliter les parc
 
 - L’évolution du modèle conventionnel donnant la primauté aux négociations pluriprofessionnelles sur les négociations monoprofessionnelles, ces dernières venant en déclinaison des premières.
 
-###### ➔ S’agissant des mesures de régulation, la Mutualité Française soutient particulièrement la proposition 10 visant à mieux identifier la part des activités non conventionnées dans l’activité des médecins. Cette mesure pourrait être étendue à d’autres professionnels (ex. la part d’ostéopathie dans l’activité des masseurs-kinésithérapeutes).
+- S’agissant des mesures de régulation, la Mutualité Française soutient particulièrement la proposition 10 visant à mieux identifier la part des activités non conventionnées dans l’activité des médecins. Cette mesure pourrait être étendue à d’autres professionnels (ex. la part d’ostéopathie dans l’activité des masseurs-kinésithérapeutes).
 
-###### ➔ En outre, le rapport formule plusieurs propositions relatives aux prises en charge des patients en
-
-situation d’ALD ou de maladie chronique. D’une manière générale, la Mutualité Française salue la volonté de rechercher des mesures fondées sur des critères médicaux, intégrant des thérapies non médicamenteuses. Dans ces conditions, et pour éviter la tentation à l’avenir de la logique comptable, ces propositions supposent : le respect par les professionnels de santé des critères médicaux, en particulier des recommandations de la HAS ; la sensibilisation et le suivi efficaces des assurés sociaux, notamment en prévention et éducation thérapeutique. Ces propositions sont indissociables de la nécessaire révolution de la prévention.
+- En outre, le rapport formule plusieurs propositions relatives aux prises en charge des patients en situation d’ALD ou de maladie chronique. D’une manière générale, la Mutualité Française salue la volonté de rechercher des mesures fondées sur des critères médicaux, intégrant des thérapies non médicamenteuses. Dans ces conditions, et pour éviter la tentation à l’avenir de la logique comptable, ces propositions supposent : le respect par les professionnels de santé des critères médicaux, en particulier des recommandations de la HAS ; la sensibilisation et le suivi efficaces des assurés sociaux, notamment en prévention et éducation thérapeutique. Ces propositions sont indissociables de la nécessaire révolution de la prévention.
 
 ###### Charges et produits 2026 – Contribution Mutualité Française │ 2
 
@@ -7732,13 +7736,13 @@ situation d’ALD ou de maladie chronique. D’une manière générale, la Mutua
 
 ###### Ces mesures, en particulier les paramètres des entrées / sorties ALD, ne doivent pas être guidées par une seule logique financière.
 
-###### ➔ Soutenabilité du système de protection sociale • La lutte contre la financiarisation pour assurer la durabilité du système de protection sociale (propositions 30 et suivantes).
+- Soutenabilité du système de protection sociale • La lutte contre la financiarisation pour assurer la durabilité du système de protection sociale (propositions 30 et suivantes).
 
 ###### o Le débat public est encore polarisé entre le « tout Etat » et la libéralisation du système de santé. La Mutualité Française plaide pour que soit reconnue, promue, consolidée, une 3ème voie, celle du secteur non-marchand qui s’attache à appliquer des critères de qualité, d’accompagnement, de proximité. o Plus spécifiquement, le rôle des centres de santé pluriprofessionnels1 devra être valorisé financièrement par la négociation conventionnelle en cours mais aussi via des crédits pérennes, indépendamment des paiements à l’acte ou des forfaits, reconnaissant leur mission d’intérêt général. o En outre, la Mutualité Française aurait souhaité voir reprises les pistes de réflexion
 
 évoquées dans le cadre de la préparation de « charges et produits » : l’imposition aux acteurs de santé d’un « engagement minimum d’accès aux soins », le renforcement des coopérations territoriales (ARS, assurance maladie, collectivités territoriales), la mise en place de cellules d’appui régionales afin d’accompagner les acteurs dans leur recherche d’investisseurs, la sécurisation de l’assurance maladie afin que, en cas de procédure collective, les fonds puissent être restitués.
 
-###### • Sur la trajectoire de soutenabilité financière :
+- Sur la trajectoire de soutenabilité financière :
 
 ###### o La Mutualité Française rejette l’explication qui est faite par la CNAM de l’évolution des parts respectives de l’AMO et des AMC : en effet, la chronicisation des pathologies emporte une augmentation des dépenses également pour les AMC ce que confirme le rapport charges et produits2. o Par ailleurs, le financement réel par l’AMO, après retraitement de la fiscalité acquittée3
 
@@ -7746,7 +7750,7 @@ par les AMC et des dépenses hors CSBM4, n’est pas de 79,9% en 2023 mais de 76
 
 ###### 80%/20%) qui n’est qu’un outil comptable de pilotage de la dépense et en aucun cas un outil de gestion du risque et de préservation de la soutenabilité de la dépense globale.
 
-###### • S’agissant des options sur l’évolution des contrats de complémentaire santé :
+- S’agissant des options sur l’évolution des contrats de complémentaire santé :
 
 ###### o La Mutualité Française soutient le principe d’un allègement des obligations minimales
 
@@ -7764,21 +7768,21 @@ du contrat solidaire et responsable et la révision de règles qui renchérissen
 
 La Mutualité Française salue l’appel à la « mobilisation massive en faveur de la prévention qui doit être la grande cause de la décennie », seul levier pour casser la courbe des maladies chroniques. Elle déploiera, aux côtés de l’assurance maladie et de tous les financeurs et effecteurs, toute mesure pour s’y associer, notamment pour favoriser l’adhésion des assurés sociaux (mesures 1 et suivantes). Elle pointe cependant quelques pré-requis et quelques écueils à éviter afin notamment d’amplifier les actions conjointes AMO-AMC :
 
-###### ➔ Publier sans délai de la stratégie nationale de santé 2023-2033.
+- Publier sans délai de la stratégie nationale de santé 2023-2033.
 
-###### ➔ Renforcer et sécuriser l’accès et la valorisation des données de santé :
+- Renforcer et sécuriser l’accès et la valorisation des données de santé :
 
 - En effet, les freins à l’accès aux données de santé par les organismes complémentaires d’assurance maladie nuisent à la construction et au déploiement d’actions ciblées et personnalisées. Un cadre d’action concerté et des périmètres partagés entre l’Etat, l’Assurance maladie obligatoire et les mutuelles
 
-###### ➔ Reconnaître la prévention comme une prestation à part entière • Ce faisant, la prévention serait un élément d’exécution du contrat de complémentaire santé, amplifiant ainsi la capacité des mutuelles à valoriser les données.
+- Reconnaître la prévention comme une prestation à part entière • Ce faisant, la prévention serait un élément d’exécution du contrat de complémentaire santé, amplifiant ainsi la capacité des mutuelles à valoriser les données.
 
-###### ➔ La Mutualité Française questionne la proposition présentée en option visant à remettre aux assurés sociaux à jour de leurs actes de prévention un bon de réduction de leurs cotisations de complémentaire santé.
+- La Mutualité Française questionne la proposition présentée en option visant à remettre aux assurés sociaux à jour de leurs actes de prévention un bon de réduction de leurs cotisations de complémentaire santé.
 
 - D’une part, il conviendrait de bien mesurer le risque de la monétisation de l’observance en prévention qui pourrait alimenter une vision consumériste des soins et renforcer la perte de sens individuel et collectif de l’adhésion aux démarches de prévention.
 
 - D’autre part, elle pourrait être de nature à creuser les inégalités de santé, notamment chez les assurés sociaux cumulant inégalités sociales et territoriales, voire à créer une aubaine pour les assurés sociaux déjà les plus observants.
 
-###### • Enfin, une proposition de ce type relève de la relation contractuelle entre l’organisme complémentaire et son adhérent.
+- Enfin, une proposition de ce type relève de la relation contractuelle entre l’organisme complémentaire et son adhérent.
 
 #### LA REVOLUTION INTERGENERATIONNELLE
 
@@ -8048,11 +8052,11 @@ La FNATH plaide, depuis des années, pour un dispositif socle et solidaire qui p
 
 - Un accroissement des coûts en inadéquation avec la production de richesse du pays, le rendant insoutenable : 16Mds€ de déficit en 2025 et une dérive tendancielle de 4 à 5 Mds€ de déficit complémentaire par an. La situation hospitalière est tout aussi préoccupante avec un déficit autour de à 3,5 milliards d’euros en 2024, soit près de trois fois plus qu’en 2022 (non comptabilisé dans la branche maladie).
 
-###### • Des facteurs objectifs contribuant à sa dégradation tendancielle : vieillissement de la population avec le développement concomitant des affections de longues durées.
+- Des facteurs objectifs contribuant à sa dégradation tendancielle : vieillissement de la population avec le développement concomitant des affections de longues durées.
 
-###### • Le manque de culture de la qualité et de la performance génère des actes redondants ou peu pertinents, représentant jusqu’à 30 % des dépenses.
+- Le manque de culture de la qualité et de la performance génère des actes redondants ou peu pertinents, représentant jusqu’à 30 % des dépenses.
 
-###### • Plus largement, l’absence de politique de prévention structurée et le déficit de coordination entre les différents acteurs.
+- Plus largement, l’absence de politique de prévention structurée et le déficit de coordination entre les différents acteurs.
 
 Au sein de ces grands équilibres, le MEDEF rappelle que le secteur privé joue un rôle essentiel, en répondant pleinement aux objectifs de politique publique, notamment par son rôle de complémentaire santé, facilitateur de l’accès aux soins, sa présence dans les territoires et au plus près des Français, sa capacité à couvrir les besoins de proximité. Il contribue au développement de solutions innovantes, à la modernisation de l’appareil de santé et à la transition vers une médecine plus préventive et davantage soucieuse des enjeux d’efficience et de pertinence des soins. En particulier, les entreprises de santé sont un levier de souveraineté, d’attractivité économique, d’efficience et de création d’emplois qualifiés sur tout le territoire.
 
@@ -8352,7 +8356,7 @@ Rapport Charges et Produits 2026 ___________________________________________
 
 CeƩe contribuƟon, qui permet aux interlocuteurs d’exposer leur point de vue sur les proposiƟons émises dans le rapport, est une première. Notre organisaƟon se réjouit d’y prendre part. Afin de respecter un format synthéƟque, notre propos se concentrera sur les proposiƟons du rapport qui n’ont pas fait l’objet d’un consensus.
 
-###### ▪ Sur le financement de la Branche maladie
+###### Sur le financement de la Branche maladie
 
 ###### Même si ce point n’est pas évoqué, FO Ɵent à rappeler que toutes les proposiƟons, objet du rapport ont pour finalité de trouver des moyens d’équilibre de la branche.
 
@@ -8368,7 +8372,7 @@ En effet, FO partage le constat d’un déficit persistant de la bran
 
 ###### Le contexte actuel exige donc de trouver des leviers, et FO propose :
 
-###### ✔ Mettre un terme aux politiques successives en matière d’exonération de cotisations et pour certaines en les conditionnant. Les différents rapports émis depuis deux ans ont montré l’inefficacité des allègements généraux pour créer de l’emploi,
+- Mettre un terme aux politiques successives en matière d’exonération de cotisations et pour certaines en les conditionnant. Les différents rapports émis depuis deux ans ont montré l’inefficacité des allègements généraux pour créer de l’emploi,
 
 ###### Confédération Générale du Travail Force Ouvrière 141 avenue du Maine ‐ 75680 Paris Cedex 14 www.force‐ouvriere.fr SIRET : 784 578 247 00040‐ Code APE 9420 Z
 
@@ -8376,11 +8380,11 @@ En effet, FO partage le constat d’un déficit persistant de la bran
 
 ###### ///////// /////////////// Contribution Force Ouvrière /////////
 
-###### ✔ Réduire et conditionner les exonérations de cotisations sociales, le rapport des économistes Bozio et Wassmer a conclu en l’absence d’effets sur l’emploi et la compéƟƟvité des exonéraƟons de coƟsaƟons familiales sur les salaires se situant entre 2,5 et 3,5 SMIC, ✔ Un retour à un financement basé sur les coƟsaƟons salariales et patronales, qui garanƟssent un droit contribuƟf et solidaire aux prestaƟons sociales ( exemple du régime Alsace‐Moselle),
+- Réduire et conditionner les exonérations de cotisations sociales, le rapport des économistes Bozio et Wassmer a conclu en l’absence d’effets sur l’emploi et la compéƟƟvité des exonéraƟons de coƟsaƟons familiales sur les salaires se situant entre 2,5 et 3,5 SMIC, ✔ Un retour à un financement basé sur les coƟsaƟons salariales et patronales, qui garanƟssent un droit contribuƟf et solidaire aux prestaƟons sociales ( exemple du régime Alsace‐Moselle),
 
-###### ✔ Une évaluaƟon stricte de l’efficacité de ces exonéraƟons et la fin des allègements sans compensaƟon intégrale par l’État, ✔ Un cadre strict et rigoureux en matière de fraude, notamment à l’égard des professionnels de santé, centres de santé et centres audioprothésistes.
+- Une évaluaƟon stricte de l’efficacité de ces exonéraƟons et la fin des allègements sans compensaƟon intégrale par l’État, ✔ Un cadre strict et rigoureux en matière de fraude, notamment à l’égard des professionnels de santé, centres de santé et centres audioprothésistes.
 
-###### ▪ Sur la prévenƟon : proposiƟon n°8
+###### Sur la prévenƟon : proposiƟon n°8
 
 Si FO salue les proposiƟons qui consƟtuent enfin une grande avancée de notre système de santé vers  plus  de  prévenƟon,  elle  ne  partage  cependant  pas  l’idée  d’une  vaccinaƟon  obligatoire  « notamment la grippe à l’entrée des résidents en EHPAD », tant pour les résidents que pour les professionnels de santé qui y travaillent.
 
@@ -8396,13 +8400,13 @@ Si FO salue les proposiƟons qui consƟtuent enfin une grande avancée
 
 ###### ///////// /////////////// Contribution Force Ouvrière /////////
 
-###### ▪ Sur les parcours de soins et la qualité de la prise en charge : proposiƟon 22
+- Sur les parcours de soins et la qualité de la prise en charge : proposiƟon 22
 
 ###### S’agissant de la créaƟon d’un nouveau statut de « risque chronique » en amont de l’ALD :
 
 ###### La mise en place de ce nouveau statut s’inscrit dans une logique de prévenƟon, et partant, vise à permeƩre une prise en charge en amont de la pathologie et, par conséquent, éviter de lourdes dépenses par la suite.
 
-###### ▪ Sur les Indemnités journalières : proposiƟons 23 et 24
+###### Sur les Indemnités journalières : proposiƟons 23 et 24
 
 ###### LuƩer contre l’absentéisme de courte durée en incitant les employeurs via un système de bonus-malus :
 
@@ -8428,7 +8432,7 @@ Sur le principe, FO est favorable à la négociaƟon d’un ANI prév
 
 ###### le cas, cela consƟtuerait un recul notoire pour les salariés, préjudiciable à leur pouvoir d’achat et laisserait entendre que ces arrêts courts sont « moins légiƟmes ».
 
-###### ▪ Sur la trajectoire pour garanƟr la pérennité de notre système (proposiƟon 59).
+- Sur la trajectoire pour garanƟr la pérennité de notre système (proposiƟon 59).
 
 Le rapport préconise de réunir les parƟes prenantes pour déterminer les modalités de parƟcipaƟon financière des paƟents et de l’AMC, afin de limiter à 80 % la part prise en charge par l’AMO. FO, qui est très aƩachée à l’arƟculaƟon AMO/AMC issues des textes fondateurs, appelle à la vigilance, d’une part, concernant une éventuelle hausse du reste à charge des paƟents, lequel pourrait augmenter le  renoncement  aux  soins  des  personnes  ayant  des  revenus  modestes,  mais  trop  élevés  pour bénéficier de la C2S.
 

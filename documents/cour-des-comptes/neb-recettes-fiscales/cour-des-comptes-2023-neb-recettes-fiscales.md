@@ -31,8 +31,6 @@ errata: []
 
 ##### Avril 2024
 
-•
-
 <!-- p. 3 -->
 
 ## Sommaire
@@ -63,8 +61,6 @@ errata: []
   - CONCLUSION GÉNÉRALE — p. 39
   - ANNEXES — p. 41
 <!-- /sommaire -->
-
-•
 
 <!-- p. 5 -->
 
@@ -199,8 +195,6 @@ INTRODUCTION
 ###### Graphique n° 1 : ventilation des recettes fiscales nettes en 2023 (pourcentage)
 
 Source : direction du budget
-
-•
 
 <!-- p. 15 -->
 
@@ -705,8 +699,6 @@ Des ajustements ont aussi été apportés durant les débats parlementaires aux 
 
 Le coût de la contemporanéisation du crédit d’impôt services à la personne a été révisé en nette baisse : alors que le PLF prévoyait des remboursements et dégrèvements d’IR supplémentaires de 1,7 Md€, le surcoût in fine constaté n’est que de 0,4 Md€, engendrant un surcroît d’IR net de +1,3 Md€. A contrario, le coût du bouclier tarifaire est finalement plus important que prévu, de -1,9 Md€.
 
-•
-
 <!-- p. 35 -->
 
 # Chapitre III
@@ -801,8 +793,6 @@ Tableau n° 9 :  produit des principales autres recettes fiscales nettes
 <!-- /tableau -->
 
 Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
-
-•
 
 <!-- p. 39 -->
 
@@ -1367,9 +1357,7 @@ ANNEXES
 
 LFI 2023) ;
 
-- d’une révision en hausse de la CVAE affectée à l’État dans le cadre de sa suppression
-
-(+5,7 Md€ contre +5,4 Md€ en LFI 2023) ;
+- d’une révision en hausse de la CVAE affectée à l’État dans le cadre de sa suppression (+5,7 Md€ contre +5,4 Md€ en LFI 2023) ;
 
 - d’une révision en baisse du rendement du dispositif de plafonnement des revenus infra- marginaux des producteurs d’électricité (+0,6 Md€ contre une prévision LFI de +12,3 Md€).
 

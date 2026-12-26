@@ -230,7 +230,7 @@ S’agissant spécifiquement des revenus d’activité, les différentes règles
 Pour le régime général, les taux de cotisations et contributions applicables au 1er octobre 2026 pour les salariés et assimilés sont présentés dans le tableau suivant (les taux en couleur bleue sont ceux qui ont évolué en 2026).
 
 <!-- tableau id=p013-t676 pages=13-14 -->
-| Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé | Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé | Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé | Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé |
+| Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé | - Tableau 2<br>- Taux de cotisations applicables aux salariés du secteur privé | - Tableau 2<br>- Taux de cotisations applicables aux salariés du secteur privé | - Tableau 2<br>- Taux de cotisations applicables aux salariés du secteur privé |
 | --- | --- | --- | --- |
 | Cotisations et contributions | Taux (en %) |  |  |
 | › | Salarié | Employeur | Total |
@@ -1478,7 +1478,7 @@ Source : Commission des comptes de la sécurité sociale (CCSS) de juin 2026et d
 <!-- tableau id=p051-t116 pages=51 -->
 \2. Évolution spontanée pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
 
-| Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › Dispositifs En M€, en droits constatés | Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › 2025 | et des 2026 (P) | 2027 (P) |
+| Tableau 21 ● Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › Dispositifs En M€, en droits constatés | - Tableau 21<br>- Évolution spontanée 2025-2027 du coût des allègements généraux exonérations ciblées compensées et non- compensées – champs hors-ROBSS* › 2025 | et des 2026 (P) | 2027 (P) |
 | --- | --- | --- | --- |
 | ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX | 12587 | 18413 | 18140 |
 | Réduction générale des cotisations patronales de sécurité sociale / AG | 12587 | 18413 | 18140 |

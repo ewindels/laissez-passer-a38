@@ -126,29 +126,29 @@ Le Programme d’investissements d’avenir (PIA) a été engagé par la loi de 
 
 Conformément à l’article 8 modifié de la LFR du 9 mars 20101, le présent rapport vise à présenter :
 
-• les investissements prévus et en cours de réalisation, en justifiant le choix des projets et en présentant l’état d’avancement des investissements ;
+- les investissements prévus et en cours de réalisation, en justifiant le choix des projets et en présentant l’état d’avancement des investissements ;
 
-• les montants engagés et les montants décaissés pour les années échues, les prévisions d'engagement et de décaissement pour l'année en cours et l'année à venir, les modalités de financement mises en œuvre et, le cas échéant, les modifications apportées à la répartition initiale des fonds ;
+- les montants engagés et les montants décaissés pour les années échues, les prévisions d'engagement et de décaissement pour l'année en cours et l'année à venir, les modalités de financement mises en œuvre et, le cas échéant, les modifications apportées à la répartition initiale des fonds ;
 
-• les cofinancements publics et privés attendus et obtenus ;
+- les cofinancements publics et privés attendus et obtenus ;
 
-• les objectifs poursuivis et les résultats attendus et obtenus mesurés au moyen d'indicateurs précis dont le choix est justifié ;
+- les objectifs poursuivis et les résultats attendus et obtenus mesurés au moyen d'indicateurs précis dont le choix est justifié ;
 
-• les retours sur investissements attendus et obtenus ainsi que les méthodes d'évaluation utilisées ;
+- les retours sur investissements attendus et obtenus ainsi que les méthodes d'évaluation utilisées ;
 
-• le rôle des opérateurs, le contenu et la mise en œuvre des conventions prévues, ainsi que les résultats du contrôle par l’État de la qualité de la gestion de ces opérateurs ;
+- le rôle des opérateurs, le contenu et la mise en œuvre des conventions prévues, ainsi que les résultats du contrôle par l’État de la qualité de la gestion de ces opérateurs ;
 
-• le financement effectif de la contribution au développement durable.
+- le financement effectif de la contribution au développement durable.
 
 À l’origine, 35 Md€ ont été déployés à partir de 2010 dans le cadre du PIA 1, 12 Md€ ont renforcé cette dynamique à partir de 2014 dans le cadre du PIA 2, et 10 Md€ sont programmés depuis 2017 pour la mise en œuvre du PIA 3, afin de poursuivre et amplifier l’ambition initiale. Sur la période 2021-2025, ce sont 20 Md€ supplémentaires qui seront déployés dans le cadre du PIA 4, construit à partir des enseignements et des succès des précédents PIA mais aussi des nouveaux enjeux de résilience de nos modèles économiques, éducatifs ou de santé révélés par la crise sanitaire. S’agissant de sa première année de mise en œuvre, le PIA 4 ne fera pas l’objet d’une présentation détaillée par action dans le cadre de cette annexe, disponible par ailleurs dans le projet annuel de performance (PAP). Les premiers états d’avancement seront intégrés dès le PLF 2023.
 
 La doctrine d’investissement du PIA et la démarche originale qui en découle autour de l’excellence, l’innovation et la coopération sont toujours d’actualité 10 ans après sa création. Sa structuration et son ampleur ont toutefois sensiblement évolué si bien qu’une présentation budgétaire par mission, programme et action correspondant à la nomenclature budgétaire d’origine rendrait le bilan de sa mise en œuvre difficilement compréhensible. Le PIA est en effet mis en œuvre au niveau de ses actions par le Secrétariat général pour l’investissement (SGPI) et les opérateurs et s’appuie sur des comités de pilotage réunissant les administrations compétentes et des personnalités qualifiées. Afin de rendre plus lisible son déploiement au fil des trois programmes successifs et prochainement du quatrième, le présent document est organisé autour des objectifs et des défis visés par le PIA, tout en fournissant les renvois nécessaires permettant de retracer l’origine budgétaire initiale des crédits. Il est ainsi structuré en trois parties :
 
-• la première partie revient sur le fonctionnement général du PIA en lien avec les faits marquants, notamment le bilan du PIA en réponse à la crise sanitaire et le lancement du PIA 4 ;
+- la première partie revient sur le fonctionnement général du PIA en lien avec les faits marquants, notamment le bilan du PIA en réponse à la crise sanitaire et le lancement du PIA 4 ;
 
-• la deuxième partie présente l’état de mise en œuvre des trois PIA au niveau global, tant sous l’angle budgétaire qu’opérationnel ;
+- la deuxième partie présente l’état de mise en œuvre des trois PIA au niveau global, tant sous l’angle budgétaire qu’opérationnel ;
 
-• la troisième partie est consacrée à la présentation détaillée par action.
+- la troisième partie est consacrée à la présentation détaillée par action.
 
 Des encadrés dédiés à des points spécifiques viennent illustrer ou approfondir la lecture. Des annexes permettent de compléter les données financières de manière exhaustive. Un glossaire explicite les sigles utilisés.
 
@@ -222,19 +222,19 @@ Il convient de distinguer deux étapes dans la mise en œuvre budgétaire et fin
 
 ### 1. Les dépenses de l’État vers les opérateurs sont suivies dans le cadre de la procédure budgétaire annuelle :
 
-• Pour les PIA 1 à 3, la consommation des AE est liée à la publication des conventions au Journal officiel de la République française (JORF). En effet, chaque action fait l’objet d’une convention qui lie l’État et l’un des opérateurs retenu pour conduire la mise en œuvre opérationnelle du PIA. Pour le PIA 4, le fait générant la consommation d’AE est la publication de la décision ad hoc du Premier ministre.
+- Pour les PIA 1 à 3, la consommation des AE est liée à la publication des conventions au Journal officiel de la République française (JORF). En effet, chaque action fait l’objet d’une convention qui lie l’État et l’un des opérateurs retenu pour conduire la mise en œuvre opérationnelle du PIA. Pour le PIA 4, le fait générant la consommation d’AE est la publication de la décision ad hoc du Premier ministre.
 
-• La consommation des CP correspond à la mise à disposition des crédits correspondants aux opérateurs sur un compte à leur nom détenu au Trésor, sans impact sur le déficit public au sens de Maastricht.
+- La consommation des CP correspond à la mise à disposition des crédits correspondants aux opérateurs sur un compte à leur nom détenu au Trésor, sans impact sur le déficit public au sens de Maastricht.
 
 Ce premier flux correspond à l’engagement ferme de l’État envers une action donnée. Il constitue le volet « ressources » pour l’opérateur chargé de la mise en œuvre du PIA.
 
 ### 2. Les dépenses depuis l’opérateur vers les bénéficiaires finaux sont suivies avec une comptabilité ad-hoc et font l’objet d’un reporting trimestriel à destination du Parlement présentant en cumul les agrégats financiers suivants :
 
-• L’engagement, matérialisé par la décision du Premier ministre, qui désigne une enveloppe par projet financé et qui confie à l’opérateur le soin de négocier un contrat entre l’État et le bénéficiaire ;
+- L’engagement, matérialisé par la décision du Premier ministre, qui désigne une enveloppe par projet financé et qui confie à l’opérateur le soin de négocier un contrat entre l’État et le bénéficiaire ;
 
-• La contractualisation, qui correspond à la signature d’un contrat entre l’État (représenté par l’opérateur) et chaque bénéficiaire d’un financement ;
+- La contractualisation, qui correspond à la signature d’un contrat entre l’État (représenté par l’opérateur) et chaque bénéficiaire d’un financement ;
 
-• Le décaissement, qui est le paiement effectif des sommes aux bénéficiaires, et qui s’étale sur plusieurs années (avance à notification, paiement pluriannuel, retenue sur solde) pour suivre le temps de réalisation du projet financé.
+- Le décaissement, qui est le paiement effectif des sommes aux bénéficiaires, et qui s’étale sur plusieurs années (avance à notification, paiement pluriannuel, retenue sur solde) pour suivre le temps de réalisation du projet financé.
 
 Ce deuxième flux correspond à l’engagement ferme de l’État au bénéfice d’un projet. Il constitue le volet « emploi » pour l’opérateur chargé de la mise en œuvre du PIA. Il comprend également toutes les dépenses relatives aux frais de gestion et d’évaluation mobilisés par l’opérateur dans l’exercice de ses missions. Les opérateurs organisent, comme précédemment, la gestion opérationnelle des ressources aux bornes de chaque action du PIA et transmettent au SGPI le reporting attendu.
 
@@ -250,22 +250,22 @@ Pour venir en aide aux acteurs de l’innovation française, le PIA a su faire p
 
 Cette réactivité s’est tout d’abord traduite par la mise en place de mesures d’urgence afin d’adapter les dispositifs actuels et des modalités de financement des lauréats du PIA :
 
-• Les appels à projets du Programme d’investissements d’avenir (PIA) ont été prolongés. Ce temps supplémentaire a bénéficié à l’ensemble des porteurs de projets innovants afin qu’ils puissent candidater et/ou mûrir leur candidature sur une durée plus confortable, et ainsi ne pas être privés de financements qu’ils auraient pu obtenir sur le moyen et long terme.
+- Les appels à projets du Programme d’investissements d’avenir (PIA) ont été prolongés. Ce temps supplémentaire a bénéficié à l’ensemble des porteurs de projets innovants afin qu’ils puissent candidater et/ou mûrir leur candidature sur une durée plus confortable, et ainsi ne pas être privés de financements qu’ils auraient pu obtenir sur le moyen et long terme.
 
-• Les remboursements des avances faites dans le cadre du PIA ont été reportés. Pour les entreprises bénéficiaires d’aides PIA sous forme d’avances remboursables ou assorties de redevances, les échéances de remboursement ont été reportées jusqu’à 6 mois.
+- Les remboursements des avances faites dans le cadre du PIA ont été reportés. Pour les entreprises bénéficiaires d’aides PIA sous forme d’avances remboursables ou assorties de redevances, les échéances de remboursement ont été reportées jusqu’à 6 mois.
 
-• Le versement de près de 250 M€ d’aides à l’innovation a été accéléré. Déjà attribuées dans le cadre du PIA mais pas encore perçues par leurs bénéficiaires, les aides à l’innovation du PIA, comme celles des concours d’innovation, ont vu leur versement accéléré automatiquement. Les opérateurs (Bpifrance et l’ADEME) ont pu dès lors verser par anticipation les tranches non encore distribuées pour les dossiers déjà validés, jusqu’à 80% de l’aide totale.
+- Le versement de près de 250 M€ d’aides à l’innovation a été accéléré. Déjà attribuées dans le cadre du PIA mais pas encore perçues par leurs bénéficiaires, les aides à l’innovation du PIA, comme celles des concours d’innovation, ont vu leur versement accéléré automatiquement. Les opérateurs (Bpifrance et l’ADEME) ont pu dès lors verser par anticipation les tranches non encore distribuées pour les dossiers déjà validés, jusqu’à 80% de l’aide totale.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
-• 160 M€ ont été consacrés au financement des bridges entre deux levées de fonds pour les start-ups (cf. encadré 6 – « French Tech bridge »). Ce dispositif s’est adressé aux start-ups qui étaient en cours de levée de fonds ou s’apprêtaient à en réaliser une dans les prochains mois. Du fait de la contraction du capital-risque en période de crise, elles se sont retrouvées dans l’incapacité de le faire.
+- 160 M€ ont été consacrés au financement des bridges entre deux levées de fonds pour les start-ups (cf. encadré 6 – « French Tech bridge »). Ce dispositif s’est adressé aux start-ups qui étaient en cours de levée de fonds ou s’apprêtaient à en réaliser une dans les prochains mois. Du fait de la contraction du capital-risque en période de crise, elles se sont retrouvées dans l’incapacité de le faire.
 
-• 45 M€ pour renforcer les fonds propres des entreprises impactées par la crise via le fonds dit de renforcement des PME (FRPME), aux côtés de Bpifrance. Ce fonds, ainsi doté au global de près de 100 M€ a permis d’intervenir dans des PME ou petites ETI, industrielles ou de services, qui réalisent au moins 5 M€ de chiffre d’affaires. L’objectif est de les accompagner dans leur redéploiement après qu’elles aient été confrontées à un choc brutal, comme celui provoqué par l’épidémie de Covid-19 par exemple.
+- 45 M€ pour renforcer les fonds propres des entreprises impactées par la crise via le fonds dit de renforcement des PME (FRPME), aux côtés de Bpifrance. Ce fonds, ainsi doté au global de près de 100 M€ a permis d’intervenir dans des PME ou petites ETI, industrielles ou de services, qui réalisent au moins 5 M€ de chiffre d’affaires. L’objectif est de les accompagner dans leur redéploiement après qu’elles aient été confrontées à un choc brutal, comme celui provoqué par l’épidémie de Covid-19 par exemple.
 
 Par la suite, le PIA s’est mobilisé avec des dispositifs spécifiques pour les entreprises en difficulté et celles prêtes à développer des solutions innovantes face à la crise, en particulier dans le domaine de la santé.
 
-• Développer des solutions innovantes face à la crise sanitaire et ses conséquences
+- Développer des solutions innovantes face à la crise sanitaire et ses conséquences
 
 Au total, près de 300 M€ pour la recherche et la production de traitements contre le coronavirus ont été mobilisés via :
 
@@ -277,7 +277,7 @@ Au total, près de 300 M€ pour la recherche et la production de traitements co
 
 En outre, un AAP intitulé « Hybridation des formations de l’enseignement supérieur » a permis de répondre aux conséquences de la crise. Il s'est inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. La rapidité d’exécution de cet AAP a été essentielle pour déployer les premiers projets dès la rentrée universitaire 2020. 15 lauréats ont bénéficié d’une aide de 21,7 M€.
 
-• Accompagner les acteurs de l’innovation pour la reprise Un montant de 550 M€ a été débloqué pour accompagner la transformation de l'appareil productif et développer de nouvelles solutions pour l'industrie et la transition écologique :
+- Accompagner les acteurs de l’innovation pour la reprise Un montant de 550 M€ a été débloqué pour accompagner la transformation de l'appareil productif et développer de nouvelles solutions pour l'industrie et la transition écologique :
 
 -450 M€ ont permis de prolonger les financements des Instituts de recherche technologique (IRT) et des Instituts pour la transition énergétique (ITE). Ces organismes partenariaux réunissant industriels et acteurs de la recherche publique autour de projets communs de R&D sont des acteurs incontournables du monde de la recherche et continueront de participer, grâce à ces financements publics, à des projets indispensables pour la compétitivité de long terme des secteurs stratégiques pour notre économie.
 
@@ -288,19 +288,19 @@ En outre, un AAP intitulé « Hybridation des formations de l’enseignement sup
 
 Enfin, le PIA a également contribué aux plans de relance sectoriels menés. Un effort massif de relance des filières stratégiques a été entrepris alors que l’industrie française connaissait un coup d’arrêt sans précédent :
 
-• Plan automobile : 150 M€ du PIA ont permis de soutenir en urgence l’activité R&D des industriels de l’automobile permettant d’accompagner des projets innovants de développement et d'industrialisation, ambitieux dans leur démarche environnementale (véhicule électrique en particulier), et s'inscrivant pleinement dans la stratégie du "made in France".
+- Plan automobile : 150 M€ du PIA ont permis de soutenir en urgence l’activité R&D des industriels de l’automobile permettant d’accompagner des projets innovants de développement et d'industrialisation, ambitieux dans leur démarche environnementale (véhicule électrique en particulier), et s'inscrivant pleinement dans la stratégie du "made in France".
 
-• Plan aéronautique : près de 135 M€ issus des investissements d'avenir ont été mobilisés et notamment 70 M€ destinés à soutenir les premiers travaux visant le lancement d'une nouvelle gamme d'avion commerciaux à propulsion hydrogène d’ici 2035.
+- Plan aéronautique : près de 135 M€ issus des investissements d'avenir ont été mobilisés et notamment 70 M€ destinés à soutenir les premiers travaux visant le lancement d'une nouvelle gamme d'avion commerciaux à propulsion hydrogène d’ici 2035.
 
-• Plan Tech : création d’une enveloppe « French Tech Souveraineté » de 150 M€ pour soutenir les entreprises développant des technologies d’avenir à caractère souverain Ce nouveau volet de l’action « Grands défis » a été introduit par avenant à la convention du 26 décembre 2019.
+- Plan Tech : création d’une enveloppe « French Tech Souveraineté » de 150 M€ pour soutenir les entreprises développant des technologies d’avenir à caractère souverain Ce nouveau volet de l’action « Grands défis » a été introduit par avenant à la convention du 26 décembre 2019.
 
 Au global, ce sont environ 1,5 Md€ mobilisés spécifiquement dans le cadre des mesures prises en réponse à la crise sanitaire. Au regard du fonctionnement budgétaire spécifique du PIA, il convient de préciser qu’il n’y a pas eu d’ouvertures supplémentaires de crédits et que l’ensemble des mesures prises a un effet budgétairement neutre. Elles ont été financées à travers plusieurs mécanismes :
 
-• au sein de l’enveloppe existante, par le lancement de nouveaux dispositifs et la réorientation de la programmation des appels à projets initialement prévus ;
+- au sein de l’enveloppe existante, par le lancement de nouveaux dispositifs et la réorientation de la programmation des appels à projets initialement prévus ;
 
-• dans le cadre des AAP ouverts, par la sélection de projets contribuant au soutien des filières stratégiques, par exemple dans le domaine de l’automobile ;
+- dans le cadre des AAP ouverts, par la sélection de projets contribuant au soutien des filières stratégiques, par exemple dans le domaine de l’automobile ;
 
-• en lois de finances rectificatives pour 2020, par redéploiements entre actions du PIA.
+- en lois de finances rectificatives pour 2020, par redéploiements entre actions du PIA.
 
 En revanche, elles ont un impact au niveau opérationnel (flux de l’opérateur vers le bénéficiaire) avec l’accélération des décaissements et le report des remboursements d’avances d’une part mais un léger ralentissement des engagements en raison d’une phase de sélection de nouveaux projets repoussée au printemps 2020 d’autre part.
 
@@ -320,14 +320,16 @@ Cette quatrième génération d’investissements d’avenir a vocation à rendr
 
 #### 3.2.1. Une double logique d’intervention
 
-Doté de 20 Md€ au total, il est composé de deux volets : • Un premier volet, dit « dirigé » pour un montant total de 12,5 Md€ sur cinq ans, dont 2,5 Md€ de fonds propres. Son objectif est de cibler quelques secteurs, marchés ou technologies prioritaires pour la résilience et la souveraineté de notre économie d'une part et pour la transition écologique et énergétique d'autre part, dans le cadre de stratégies cohérentes mobilisant tous les leviers adaptés (normes juridiques, financements, fiscalité, recherche, formation, etc.) pour soutenir les innovations selon leur maturité, depuis leur conception, en passant par la démonstration de leur efficacité en situation réelle, jusqu’aux conditions de leur déploiement en lien avec les territoires, favorisant ainsi une meilleure articulation entre amont et aval des politiques d’aide à l’innovation
+Doté de 20 Md€ au total, il est composé de deux volets :
+
+- Un premier volet, dit « dirigé » pour un montant total de 12,5 Md€ sur cinq ans, dont 2,5 Md€ de fonds propres. Son objectif est de cibler quelques secteurs, marchés ou technologies prioritaires pour la résilience et la souveraineté de notre économie d'une part et pour la transition écologique et énergétique d'autre part, dans le cadre de stratégies cohérentes mobilisant tous les leviers adaptés (normes juridiques, financements, fiscalité, recherche, formation, etc.) pour soutenir les innovations selon leur maturité, depuis leur conception, en passant par la démonstration de leur efficacité en situation réelle, jusqu’aux conditions de leur déploiement en lien avec les territoires, favorisant ainsi une meilleure articulation entre amont et aval des politiques d’aide à l’innovation
 
 [^5]: 5 Recommandation du comité de surveillance
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA PLF 2022 -->
 
-• Un second volet, dit « structurel », a pour objectif de garantir un financement pérenne et prévisible aux écosystèmes d’enseignement supérieur, de recherche et d’innovation mis en place par les précédents PIA, pour faire de la France le terreau le plus fertile en Europe pour les chercheurs et les entrepreneurs. Ce volet est doté de 7,5 Md€ sur cinq ans.
+- Un second volet, dit « structurel », a pour objectif de garantir un financement pérenne et prévisible aux écosystèmes d’enseignement supérieur, de recherche et d’innovation mis en place par les précédents PIA, pour faire de la France le terreau le plus fertile en Europe pour les chercheurs et les entrepreneurs. Ce volet est doté de 7,5 Md€ sur cinq ans.
 
 Ces 20 Md€ sont financés à partir de 3 sources de financement : 16,6 Md€ sont prévus au titre de la mission « Investissements d’avenir » et 3,4 Md€ issus des intérêts générés par les dotations non consommables (DNC) ouvertes dans le cadre des PIA 1&2 et des revenus annuels certains générés par le fonds pour l’innovation et l’industrie (FII).
 
@@ -335,11 +337,11 @@ Ces 20 Md€ sont financés à partir de 3 sources de financement : 16,6 Md€ s
 
 Chaque volet dispose de sa gouvernance propre, de haut niveau, garantissant l’alignement stratégique et la cohérence des investissements, sous l’autorité d’une nouvelle instance interministérielle à mettre en place, présidé par le Premier ministre, qui décide des orientations et des priorités de la politique de l’innovation. Pour le volet « dirigé », les grandes caractéristiques de cette nouvelle gouvernance sont les suivantes :
 
-• La mise en place d’un Conseil interministériel de l’innovation (C2i), qui réunit les ministres compétents autour du Premier ministre. Il décide des orientations et priorités de la politique de l’innovation. Afin de mieux distinguer les fonctions de décision, de conseil et d’exécution, ce conseil ne comprend pas de personnalités qualifiées.
+- La mise en place d’un Conseil interministériel de l’innovation (C2i), qui réunit les ministres compétents autour du Premier ministre. Il décide des orientations et priorités de la politique de l’innovation. Afin de mieux distinguer les fonctions de décision, de conseil et d’exécution, ce conseil ne comprend pas de personnalités qualifiées.
 
-• L’élargissement des missions du Comité de surveillance des investissements d’avenir qui désormais conseille le C2i dans l’élaboration des politiques d’innovation et donne un avis consultatif sur l’identification de nouvelles priorités d’investissement (la présidente du comité participera pour ce faire aux réunions du C2i). Il conserve par ailleurs sa mission d’évaluation de l’exécution des programmes des investissements d’avenir, reçue de la loi.
+- L’élargissement des missions du Comité de surveillance des investissements d’avenir qui désormais conseille le C2i dans l’élaboration des politiques d’innovation et donne un avis consultatif sur l’identification de nouvelles priorités d’investissement (la présidente du comité participera pour ce faire aux réunions du C2i). Il conserve par ailleurs sa mission d’évaluation de l’exécution des programmes des investissements d’avenir, reçue de la loi.
 
-• Le C2i s’appuiera sur un comité exécutif (COMEX) (présidé par le SGPI et vice‐présidé par le Directeur général des entreprises (DGE), le Directeur général de la recherche et de l’innovation (DGRI) et le Commissaire général au développement durable (CGDD)) chargé de :
+- Le C2i s’appuiera sur un comité exécutif (COMEX) (présidé par le SGPI et vice‐présidé par le Directeur général des entreprises (DGE), le Directeur général de la recherche et de l’innovation (DGRI) et le Commissaire général au développement durable (CGDD)) chargé de :
 
 -recueillir les idées et propositions de priorités d’investissement, formaliser des analyses étayées, (benchmark, études, missions parlementaires, etc.), documentant l’opportunité de l’intervention publique au regard de l’environnement international et de l’écosystème national ;
 
@@ -349,7 +351,7 @@ Chaque volet dispose de sa gouvernance propre, de haut niveau, garantissant l’
 
 -suivre la mise en œuvre des stratégies d’investissement, valider les dispositifs de mobilisation des instruments du PIA, en veillant à garantir une exécution rapide du programme, évaluer leurs résultats, proposer d’actualiser ou réorienter les financements si nécessaire.
 
-• Chaque stratégie d’accélération est élaborée par une équipe projet (« task force ») une fois validée en opportunité par le Conseil interministériel de l’innovation. Cette task force est composée de membres de l’administration et de personnalités qualifiées ayant une expertise sur le sujet étudié, et coordonnée par le SGPI. Elle dispose en général de 4 à 6 mois pour remettre son travail.
+- Chaque stratégie d’accélération est élaborée par une équipe projet (« task force ») une fois validée en opportunité par le Conseil interministériel de l’innovation. Cette task force est composée de membres de l’administration et de personnalités qualifiées ayant une expertise sur le sujet étudié, et coordonnée par le SGPI. Elle dispose en général de 4 à 6 mois pour remettre son travail.
 
 La méthode d'élaboration de ces stratégies d'accélération repose sur les principes suivants :
 
@@ -362,7 +364,7 @@ La méthode d'élaboration de ces stratégies d'accélération repose sur les pr
 <!-- p. 15 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE DU PIA 15 -->
 
-• Après la validation de chaque stratégie d’accélération, un coordinateur dédié est nommé afin d’assurer le déploiement de la stratégie d’accélération. Ce dernier supervisera l’ensemble des actions, outils et instruments financiers constituant la stratégie d’accélération. Le coordinateur veille à la mise en œuvre de la stratégie par l’ensemble des ministères concernés et exerce un suivi de l’ensemble des actions. Il reporte au comité exécutif du Conseil interministériel de l’innovation. Il supervise la stratégie en lien étroit avec les ministères compétents, réunis au sein de la task-force qui l’accompagne dans sa tâche.
+- Après la validation de chaque stratégie d’accélération, un coordinateur dédié est nommé afin d’assurer le déploiement de la stratégie d’accélération. Ce dernier supervisera l’ensemble des actions, outils et instruments financiers constituant la stratégie d’accélération. Le coordinateur veille à la mise en œuvre de la stratégie par l’ensemble des ministères concernés et exerce un suivi de l’ensemble des actions. Il reporte au comité exécutif du Conseil interministériel de l’innovation. Il supervise la stratégie en lien étroit avec les ministères compétents, réunis au sein de la task-force qui l’accompagne dans sa tâche.
 
 Pour le volet « structurel », la gouvernance est réduite à un comité de pilotage interministériel unique par composante, soit un comité qui encadre de façon intégrée l’ensemble des aides aux entreprises innovantes, dites « bottom up » et un comité unique pour le suivi des structures et des actions financées par le PIA relevant de la politique de recherche et d’enseignement supérieur ainsi que celles dédiées à la valorisation de la recherche.
 
@@ -374,17 +376,11 @@ L’architecture juridique repose dorénavant sur un nombre restreint de convent
 
 Cette architecture se décline comme suit :
 
-### • Une convention encadrant les dispositions communes relatives à la mise en œuvre du PIA 4. Elle
+- Une convention encadrant les dispositions communes relatives à la mise en œuvre du PIA 4. Elle s’applique à l’ensemble des outils du PIA 4 et définit les modalités de gouvernance et d’évaluation de sa double logique d’intervention : son volet dirigé et son volet structurel ;
 
-s’applique à l’ensemble des outils du PIA 4 et définit les modalités de gouvernance et d’évaluation de sa double logique d’intervention : son volet dirigé et son volet structurel ;
+- Une convention par action budgétaire entre l’État et les opérateurs concernés. Elle fixe le cadre général d’intervention de l’action : nature de l’action, gouvernance et procédure de sélection des projets, dispositions financières et comptables, suivi.
 
-• Une convention par action budgétaire entre l’État et les opérateurs concernés. Elle fixe le cadre général
-
-d’intervention de l’action : nature de l’action, gouvernance et procédure de sélection des projets, dispositions financières et comptables, suivi.
-
-• Une convention financière par opérateur encadrant les coûts de mise en œuvre des actions, déterminés
-
-selon un référentiel refondu et forfaitaire.
+- Une convention financière par opérateur encadrant les coûts de mise en œuvre des actions, déterminés selon un référentiel refondu et forfaitaire.
 
 A cette date, la convention encadrant les dispositions communes et toutes les conventions par action budgétaire entre l'État et les opérateurs, à l'exception de celles plus spécifiques encadrant les fonds propres, ont été adoptées et publiées au Journal officiel. Les conventions financières par opérateur sont par ailleurs en cours d'élaboration. Ce montage rapide du cadre juridique a permis de valider un grand nombre de stratégies nationales, de publier les premières procédures sélectives dès le printemps 2021, et d'octroyer les premiers financements aux lauréats dès la première année de mise en œuvre de cette nouvelle génération d'investissements d'avenir (cf. projet annuel de performance 2022 pour le détail par action).
 
@@ -843,17 +839,17 @@ En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet 
 
 Dans le cadre de la loi de finances rectificative n°1 pour 2021, deux redéploiements permettront de mettre en œuvre les mesures de soutien prises par le Gouvernement en réponse à la crise sanitaire et aux difficultés économiques qu’elle a engendrées comme suit :
 
-• Un mouvement de 46 M€ de subventions en AE et CP depuis l’action « Projets industriels d’avenir (PIAVE) » du PIA 2 vers l’action « Recherche aéronautique » des PIA 1&2 pour le financement d’une plateforme de développement technologique dédiée au déploiement de l’avion à hydrogène, partie prenante de la stratégie nationale sur l’hydrogène.
+- Un mouvement de 46 M€ de subventions en AE et CP depuis l’action « Projets industriels d’avenir (PIAVE) » du PIA 2 vers l’action « Recherche aéronautique » des PIA 1&2 pour le financement d’une plateforme de développement technologique dédiée au déploiement de l’avion à hydrogène, partie prenante de la stratégie nationale sur l’hydrogène.
 
-• Un redéploiement de 50 M€ d’avances remboursables en AE et en CP depuis le volet « Démonstrateurs » de l’action « Démonstrateurs et territoires d’innovation de grande ambition » du programme 422 vers l’action « Accompagnement et transformation des filières » du programme 423.
+- Un redéploiement de 50 M€ d’avances remboursables en AE et en CP depuis le volet « Démonstrateurs » de l’action « Démonstrateurs et territoires d’innovation de grande ambition » du programme 422 vers l’action « Accompagnement et transformation des filières » du programme 423.
 
 Ce redéploiement permet de redonner une capacité d’intervention à cette action qui a été fortement mobilisée à la suite du succès de l’appel à manifestation d’intérêt (AMI) « capacity building ». Cet AMI avait pour objet de permettre le développement de nouvelles capacités de production ou l’adaptation des lignes de production existantes pour faire émerger plus rapidement des solutions utiles au traitement des patients atteints de la Covid-19. Dotée d’une enveloppe prévisionnelle de 120 M€ au sein de cette action, ce sont au total 18 projets qui ont été sélectionnés pour un montant d’aide octroyée supérieure à 165 M€ (hors frais de gestion) dans le cadre du PIA 3. Les financements complémentaires sont désormais pris en charge par les crédits du PIA 4.
 
 Deux autres redéploiements ont également été réalisés en dehors du cadre de la LFR dans la mesure où les crédits redéployés sont de même nature et ont la même finalité. :
 
-• Un redéploiement de 9 M€ en AE au sein de l’action « Concours d’innovation » du PIA 3 (programme 423), depuis le volet opéré par BPI vers le volet opéré par l’ADEME. Ce mouvement vise à couvrir les besoins de l’ADEME liés à la fin de la programmation de l’action, la procédure de sélection de la vague 7 de l’appel à projets (AAP) étant actuellement en cours. Les prochains AAP seront lancés au titre du PIA 4 et gérés par Bpifrance ;
+- Un redéploiement de 9 M€ en AE au sein de l’action « Concours d’innovation » du PIA 3 (programme 423), depuis le volet opéré par BPI vers le volet opéré par l’ADEME. Ce mouvement vise à couvrir les besoins de l’ADEME liés à la fin de la programmation de l’action, la procédure de sélection de la vague 7 de l’appel à projets (AAP) étant actuellement en cours. Les prochains AAP seront lancés au titre du PIA 4 et gérés par Bpifrance ;
 
-• Un redéploiement de 27 M€ en AE=CP (subventions) depuis l’action « Filières industrielles stratégiques » (FIS) du PIA 1 vers l’action « Accompagnement et transformation des filières » (ATF) du PIA 3 (programme 423) afin de recharger l’action du PIA 3 qui a été mobilisée par l’AMI « capacity building » comme expliqué supra mais également dans le cadre du plan de soutien à l’automobile en faveur de projets décidés fin 2020 dans le domaine des batteries (IPCEI Batteries).
+- Un redéploiement de 27 M€ en AE=CP (subventions) depuis l’action « Filières industrielles stratégiques » (FIS) du PIA 1 vers l’action « Accompagnement et transformation des filières » (ATF) du PIA 3 (programme 423) afin de recharger l’action du PIA 3 qui a été mobilisée par l’AMI « capacity building » comme expliqué supra mais également dans le cadre du plan de soutien à l’automobile en faveur de projets décidés fin 2020 dans le domaine des batteries (IPCEI Batteries).
 
 <!-- tableau id=p026-t550 pages=26 -->
 | Redéploiements 2021 › Ressource › PIA | Redéploiements 2021 › Ressource › Actions | Redéploiements 2021 › Ressource › Opérateur | Redéploiements 2021 › Ressource › Programme | Redéploiements 2021 › Destination › PIA | Redéploiements 2021 › Destination › Actions | Redéploiements 2021 › Destination › Opérateur | Redéploiements 2021 › Destination › Programme | Redéploiements 2021 › en M€ › Subventions | Redéploiements 2021 › en M€ › Avances remboursables | Redéploiements 2021 › en M€ › Fonds propres |
@@ -886,9 +882,9 @@ Les cofinancements sont enregistrés au moment de la contractualisation des proj
 
 Les sources du cofinancement se composent notamment de :
 
-• 41,2 Md€ provenant du secteur privé concernant notamment pour 20,7 Md€ les projets portés par des actions opérées par Bpifrance, pour 5,9 Md€ des projets ADEME, pour 9,7 Md€ des projets CDC dont 2 Md€ sont des prêts bancaires aux collectivités territoriales (« Ville de demain ») et enfin pour 1,4 Md€ des projets aéronautiques ;
+- 41,2 Md€ provenant du secteur privé concernant notamment pour 20,7 Md€ les projets portés par des actions opérées par Bpifrance, pour 5,9 Md€ des projets ADEME, pour 9,7 Md€ des projets CDC dont 2 Md€ sont des prêts bancaires aux collectivités territoriales (« Ville de demain ») et enfin pour 1,4 Md€ des projets aéronautiques ;
 
-• 4,4 Md€ provenant des opérateurs du PIA.
+- 4,4 Md€ provenant des opérateurs du PIA.
 
 La répartition exhaustive par action et par catégorie figure dans le tableau ci-dessous.
 
@@ -990,13 +986,13 @@ La répartition exhaustive par action et par catégorie figure dans le tableau c
 
 Les fonds du PIA sont investis en prenant en considération le principe d’un retour sur investissement, financier ou non financier. Ces retours sont définis à la sélection des projets selon leur finalité et leur nature de financement. Ils peuvent être de plusieurs ordres :
 
-• les retours des actions relatives à l’enseignement supérieur et à la recherche, opérées par l’ANR, sont d’ordre socio-économique, notamment sur des travaux de recherche mais correspondent également à des retours en termes de valorisation de la propriété intellectuelle et de meilleure visibilité internationale ;
+- les retours des actions relatives à l’enseignement supérieur et à la recherche, opérées par l’ANR, sont d’ordre socio-économique, notamment sur des travaux de recherche mais correspondent également à des retours en termes de valorisation de la propriété intellectuelle et de meilleure visibilité internationale ;
 
-• les projets industriels ont des conditions de retours en cas de succès du projet se traduisant par le remboursement des avances avec intérêts, de redevances sur chiffres d’affaires ou de montant forfaitaire par unité d’œuvre produite ou vendue ;
+- les projets industriels ont des conditions de retours en cas de succès du projet se traduisant par le remboursement des avances avec intérêts, de redevances sur chiffres d’affaires ou de montant forfaitaire par unité d’œuvre produite ou vendue ;
 
-• les investissements en fonds propres participent directement à la constitution d’actifs de l’État, les retours prenant principalement la forme de dividendes ou de prix de cession ;
+- les investissements en fonds propres participent directement à la constitution d’actifs de l’État, les retours prenant principalement la forme de dividendes ou de prix de cession ;
 
-• enfin, certaines actions sont financées sous forme de prêts, principalement via Bpifrance.
+- enfin, certaines actions sont financées sous forme de prêts, principalement via Bpifrance.
 
 Le montant total cumulé sur la période 2011-2020 pour l’ensemble des retours s’élève à 1,8 Md€. Le montant prévisionnel de retours s’élèverait à environ 865 M€ pour la seule année 2021 lié d’une part à l’accélération du cycle de retours en raison de la maturité des projets du PIA engagé depuis plus de 10 ans et d’autre part à une montée en puissance des remboursements de prêts et de dividendes constatés cette année (en particulier pour les actions du fonds national d’amorçage et multicap croissance (CRCD)).
 
@@ -1004,9 +1000,9 @@ De manière générale, les retours financiers continueront à s’intensifier c
 
 Dans une logique d’amélioration continue de la traçabilité de l’information et du suivi des retours financiers, une nouvelle convention de présentation est ici proposée :
 
-• pour la partie réalisée déclarée par opérateurs : les montants sont exprimés en données cumulées pour chacune des catégories décrites infra depuis le lancement du PIA jusqu’à la fin de l’exercice 2020 inclus ;
+- pour la partie réalisée déclarée par opérateurs : les montants sont exprimés en données cumulées pour chacune des catégories décrites infra depuis le lancement du PIA jusqu’à la fin de l’exercice 2020 inclus ;
 
-• pour la partie prévisionnelle : le montant est exprimé selon une approche différenciée en fonction du niveau de certitude de ces retours, assortie de la description de la méthodologie associée.
+- pour la partie prévisionnelle : le montant est exprimé selon une approche différenciée en fonction du niveau de certitude de ces retours, assortie de la description de la méthodologie associée.
 
 En effet, les niveaux de risques associés aux prêts et aux avances remboursables sont très différents, la liquidité des premiers étant assurée pour l’État (le risque de défaut de paiement par le bénéficiaire final n’est couvert par le PIA que lorsqu’un fond de garantie a été mis en place) alors qu’on observe une sinistralité élevée pour les financements en avances remboursables. Les niveaux de risques finaux sont cohérents avec les finalités de ces actions : soutien aux dépenses principalement d’équipement pour les PME présentant un dossier à faible valeur de gage pour les prêts, projets collaboratifs d’innovation pour les avances remboursables.
 
@@ -1155,9 +1151,9 @@ Les taux plafonds et enveloppes des coûts de gestion peuvent être revus à la 
 
 Pour l’ADEME, l’ANR et l’ANRU, les frais de gestion sont encadrés par des conventions financières spécifiques pour toutes les actions confiées à ces opérateurs. Ces conventions financières ont été révisées pour tenir compte des nouvelles missions confiées aux opérateurs dans le cadre de la mise en œuvre du PIA 3 :
 
-• Convention financière du 13 décembre 2018 modifiée entre l’État et l’ADEME (portant avenant à la convention financière du 28 février 2017) ;
+- Convention financière du 13 décembre 2018 modifiée entre l’État et l’ADEME (portant avenant à la convention financière du 28 février 2017) ;
 
-• Convention financière du 21 décembre 2018 entre l’État et l’ANRU (portant avenant à la convention du 14 janvier 2015).
+- Convention financière du 21 décembre 2018 entre l’État et l’ANRU (portant avenant à la convention du 14 janvier 2015).
 
 La convention du 12 juillet 2016 entre l’État et l’ANR est actuellement en cours de révision.
 
@@ -1269,11 +1265,11 @@ Cette présentation renouvelée a vocation à refléter davantage les objectifs 
 
 Le périmètre de ce premier chapitre couvre une partie des actions anciennement rattachées à la mission « Recherche et enseignement supérieur » (MIRES), à la mission « Enseignement scolaire », à la mission « Sport, jeunesse et vie associative » ainsi que le programme 421 « Soutien des progrès de l’enseignement et de la recherche » de la mission « Investissements d’avenir » s’agissant du PIA 3. Trois principaux objectifs sont poursuivis par le PIA dans ces domaines :
 
-• L’innovation dans l’enseignement : depuis l’enseignement scolaire jusqu’à l’enseignement supérieur ainsi que le continuum entre ces deux champs ;
+- L’innovation dans l’enseignement : depuis l’enseignement scolaire jusqu’à l’enseignement supérieur ainsi que le continuum entre ces deux champs ;
 
-• La transformation du paysage académique fondée sur les principes de l’excellence, la coopération et l’innovation ;
+- La transformation du paysage académique fondée sur les principes de l’excellence, la coopération et l’innovation ;
 
-• Le soutien à la recherche académique.
+- Le soutien à la recherche académique.
 
 ### 1.1. Innovation dans l’enseignement
 
@@ -1311,7 +1307,7 @@ Les deux programmes sont à présent régis par une seule convention du 13 févr
 
 Les deux actions sont aujourd’hui dans une phase de déploiement.
 
-• Les internats d’excellence
+- Les internats d’excellence
 
 -91 projets ont fait l’objet d’une convention et 2 projets sont en cours de contractualisation à Mayotte.
 
@@ -1321,7 +1317,7 @@ Les deux actions sont aujourd’hui dans une phase de déploiement.
 
 -En 2020, 1 projet a été abandonné, il s’agit de l’internat de Pantin, suites à des difficultés liées à l’opération (découverte en phase d’études de matériaux polluants ; surcoûts engendrés et difficultés opérationnelles liées notamment à la maîtrise d’œuvre défaillante).
 
-• Les internats de la réussite
+- Les internats de la réussite
 
 -En termes financiers : 12,5 M€ de subventions ont été engagés sur les projets par décision Premier Ministre et 6,3 M€ ont été décaissés au 30 juin 2021 portant à plus de 50 % le taux de consommation des crédits engagés.
 
@@ -1339,11 +1335,11 @@ Une mission, lancée en juillet 202, comprend 4 objectifs pour l’évaluation d
 
 Les enjeux majeurs pour 2021 et 2022 sont les suivants :
 
-• La poursuite de la mission d’évaluation des programmes internats d’excellence et de la réussite.
+- La poursuite de la mission d’évaluation des programmes internats d’excellence et de la réussite.
 
-• L’accompagnement des maîtres d’ouvrage et des opérations toujours en cours, avec un enjeu de gestion des calendriers jusqu’à octobre 2025 (fin de la convention État-ANRU).
+- L’accompagnement des maîtres d’ouvrage et des opérations toujours en cours, avec un enjeu de gestion des calendriers jusqu’à octobre 2025 (fin de la convention État-ANRU).
 
-• La gestion des soldes de projets ;
+- La gestion des soldes de projets ;
 
 #### 1.1.1.2. Innovation numérique pour l’excellence éducative (INEE)
 
@@ -1422,15 +1418,15 @@ Dans le cadre de l’AAP E-fran, 22 projets ont été sélectionnés par un jury
 
 Les orientations de l’action INEE pour l’année 2021-2022 devraient permettre :
 
-• De déployer des solutions numériques éducatives au service de tous les usagers (professeurs, élèves, parents et acteurs des CT) avec des usages en classe, hors classe intégrant l’hybridation et entre autres des modules autonomes et un site compagnon de découverte. Ces solutions innovantes (interactivité, UX, IA) seront basées sur une plateforme unique.
+- De déployer des solutions numériques éducatives au service de tous les usagers (professeurs, élèves, parents et acteurs des CT) avec des usages en classe, hors classe intégrant l’hybridation et entre autres des modules autonomes et un site compagnon de découverte. Ces solutions innovantes (interactivité, UX, IA) seront basées sur une plateforme unique.
 
-• De maintenir le déploiement du Gestionnaire d’Accès aux Ressources (GAR) très attendu à un niveau élevé. Sur 2021-2022, le déploiement va se poursuivre avec l’ouverture aux écoles ainsi que les travaux d’étude pour prendre en compte l’ensemble des usages liés à la mobilité et aux applications mobiles, ou à des cas d’usage différents de la version socle ENT-GAR.
+- De maintenir le déploiement du Gestionnaire d’Accès aux Ressources (GAR) très attendu à un niveau élevé. Sur 2021-2022, le déploiement va se poursuivre avec l’ouverture aux écoles ainsi que les travaux d’étude pour prendre en compte l’ensemble des usages liés à la mobilité et aux applications mobiles, ou à des cas d’usage différents de la version socle ENT-GAR.
 
-• De renforcer les partenariats avec les collectivités notamment dans la mise en œuvre des appels à projets lancés en 2019 et 2020 (AAP BYOD, AAP Label écoles numérique 2020, AAP studios médias pour valoriser les éco-délégués) pour aboutir à un niveau minimal d’équipement, de connectivité et de ressources numériques permettant les usages numériques en classe, l’enseignement à distance et l’enseignement hybride.
+- De renforcer les partenariats avec les collectivités notamment dans la mise en œuvre des appels à projets lancés en 2019 et 2020 (AAP BYOD, AAP Label écoles numérique 2020, AAP studios médias pour valoriser les éco-délégués) pour aboutir à un niveau minimal d’équipement, de connectivité et de ressources numériques permettant les usages numériques en classe, l’enseignement à distance et l’enseignement hybride.
 
-• De renforcer l’inclusion des élèves empêchés avec la mise en place de robots et des dispositifs de téléprésence.
+- De renforcer l’inclusion des élèves empêchés avec la mise en place de robots et des dispositifs de téléprésence.
 
-• D’organiser l’évaluation ex-post des projets du volet e-fran courant 2022.
+- D’organiser l’évaluation ex-post des projets du volet e-fran courant 2022.
 
 #### 1.1.1.3. Culture scientifique et technique industrielle (i) Présentation générale
 
@@ -1513,7 +1509,7 @@ Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), prolongé par « Initiatives d’Excellence en Formations Innovantes Numériques » (IDEFI - N) depuis 2014, sont tous deux intégrés dans l’enveloppe consacrée aux IDEX/I-SITE :
 
-• les IDEFI visent à soutenir des initiatives ambitieuses, à la hauteur des standards internationaux, et emblématiques d’une offre d’enseignement supérieur renouvelée, ainsi qu’à promouvoir de véritables démonstrateurs qui préfigurent, à tous les niveaux de formation, les formations universitaires de demain par de nouvelles démarches de formation, de nouveaux contenus et de nouvelles méthodes ;
+- les IDEFI visent à soutenir des initiatives ambitieuses, à la hauteur des standards internationaux, et emblématiques d’une offre d’enseignement supérieur renouvelée, ainsi qu’à promouvoir de véritables démonstrateurs qui préfigurent, à tous les niveaux de formation, les formations universitaires de demain par de nouvelles démarches de formation, de nouveaux contenus et de nouvelles méthodes ;
 
 <!-- tableau id=p045-t372 pages=45 -->
 • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
@@ -1602,11 +1598,11 @@ Une première vague de sélection s’est conclue en octobre 2017 et a permis de
 
 Ce constat a guidé la mise en œuvre de l’appel à projet de la deuxième vague. Dotée de 100 M€, elle a été réservée aux établissements d’enseignement supérieur et de recherche qui n’ont pas vocation à rejoindre l’université cible d’une IdEx ou d’une ISITE. L’appel à projet a plus particulièrement mis en avant :
 
-• le besoin de différenciation et d’adaptation aux enjeux locaux, en valorisant les points forts thématiques des établissements et des sites sur l’ensemble du territoire, quelles que soient leur taille et les disciplines concernées, et en organisant les forces de recherche et de formation qui constituent la signature de ces établissements ou sites ;
+- le besoin de différenciation et d’adaptation aux enjeux locaux, en valorisant les points forts thématiques des établissements et des sites sur l’ensemble du territoire, quelles que soient leur taille et les disciplines concernées, et en organisant les forces de recherche et de formation qui constituent la signature de ces établissements ou sites ;
 
-• l’attractivité internationale, afin de faire venir en France les meilleurs étudiants internationaux ;
+- l’attractivité internationale, afin de faire venir en France les meilleurs étudiants internationaux ;
 
-• la nécessité de lier fortement, et au meilleur niveau, formation et recherche en rassemblant dans une même dynamique d’excellence universités, écoles et organismes.
+- la nécessité de lier fortement, et au meilleur niveau, formation et recherche en rassemblant dans une même dynamique d’excellence universités, écoles et organismes.
 
 La période de candidature de cet AAP a pris fin le 19 mars 2019 : 81 dossiers ont été déposés et 24 projets ont été retenus. Les projets sont en pleine phase de mise en œuvre.
 
@@ -1656,9 +1652,9 @@ Au 30 juin 2021, l’action est presque entièrement engagée (264 M€). Tous l
 
 ### 1. L’orientation des élèves vers les études supérieures qui prévoit deux dispositifs par appels à projets (AAP) :
 
-• « Dispositifs territoriaux pour l’orientation vers les études supérieures ». Il encourage la constitution sur les différents territoires d’écosystèmes de l’orientation qui fédèrent l’ensemble des acteurs de la formation, de l’emploi, de l’information et du conseil en orientation, autour d’un même objectif : mettre à la disposition des élèves et de leurs familles tous les éléments d’information nécessaires sur les formations, leurs attendus et leurs débouchés professionnels, les accompagner dans l’élaboration d’un projet de poursuite d’études et les aider ainsi à faire les meilleurs choix à l’entrée dans l’enseignement supérieur. Les 2 vagues ont permis de sélectionner 14 projets pour un montant total d'aide de 72,4 M€.
+- « Dispositifs territoriaux pour l’orientation vers les études supérieures ». Il encourage la constitution sur les différents territoires d’écosystèmes de l’orientation qui fédèrent l’ensemble des acteurs de la formation, de l’emploi, de l’information et du conseil en orientation, autour d’un même objectif : mettre à la disposition des élèves et de leurs familles tous les éléments d’information nécessaires sur les formations, leurs attendus et leurs débouchés professionnels, les accompagner dans l’élaboration d’un projet de poursuite d’études et les aider ainsi à faire les meilleurs choix à l’entrée dans l’enseignement supérieur. Les 2 vagues ont permis de sélectionner 14 projets pour un montant total d'aide de 72,4 M€.
 
-• « MOOC – solutions numériques pour l’orientation vers les études supérieures », doté de 10 M€. Il vise à développer à l’échelle nationale des outils et des ressources numériques de qualité destinés à améliorer la transition « bac-3/bac+3 », à aider les futurs étudiants à s’orienter vers les filières les plus adaptées à leur profil et à leur projet et à augmenter ainsi leurs chances de réussite dans les formations supérieures. Les 2 vagues ont permis de sélectionner 14 lauréats pour un montant total d'aide d'environ 6 M€.
+- « MOOC – solutions numériques pour l’orientation vers les études supérieures », doté de 10 M€. Il vise à développer à l’échelle nationale des outils et des ressources numériques de qualité destinés à améliorer la transition « bac-3/bac+3 », à aider les futurs étudiants à s’orienter vers les filières les plus adaptées à leur profil et à leur projet et à augmenter ainsi leurs chances de réussite dans les formations supérieures. Les 2 vagues ont permis de sélectionner 14 lauréats pour un montant total d'aide d'environ 6 M€.
 
 [^12]: 12 Les projets de rénovation du château de Villers-Cotterêts et du Grand Palais ont fait l’objet d’un transfert à hauteur de 190 M€ vers la mission « Culture » en 2020 et en 2021
 
@@ -1679,38 +1675,34 @@ L’ambition des « Territoires numériques éducatifs » (TNE) consiste à acti
 
 Au 30 juin 2021, les indicateurs de résultats de Réseau Canopé sont les suivants :
 
-• Près de 19 000 connexions sur la plateforme Canotech TNE, et +8000 visiteurs uniques.
+- Près de 19 000 connexions sur la plateforme Canotech TNE, et +8000 visiteurs uniques.
 
-• Tout le matériel a été acheté et livré. Les distributions aux bénéficiaires sont en cours de finalisation.
+- Tout le matériel a été acheté et livré. Les distributions aux bénéficiaires sont en cours de finalisation.
 
 Les résultats du GIP TAP sont les suivants :
 
-• Mise en ligne de la mallette des parents, la totalité des ressources de coéducation sont finalisées (11
+- Mise en ligne de la mallette des parents, la totalité des ressources de coéducation sont finalisées (11 infographies et un livret ressources, avec des fiches outils, 24 ressources spécifiques).
 
-infographies et un livret ressources, avec des fiches outils, 24 ressources spécifiques).
+- 16 ressources spécifiques pour les enseignants ont été mises en ligne sur eduscol et educ.gouv.fr.
 
-• 16 ressources spécifiques pour les enseignants ont été mises en ligne sur eduscol et educ.gouv.fr.
+- Plusieurs vidéos de sensibilisation ont été réalisées.
 
-• Plusieurs vidéos de sensibilisation ont été réalisées.
-
-• Tout le matériel a été acheté et livré. Les distributions aux bénéficiaires sont en cours de finalisation.
+- Tout le matériel a été acheté et livré. Les distributions aux bénéficiaires sont en cours de finalisation.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
-• Mise en place du dispositif parents-ressources avec une quinzaine de parents d’élèves accompagnée de
+- Mise en place du dispositif parents-ressources avec une quinzaine de parents d’élèves accompagnée de manière spécifique par le GIP TAP pour devenir des parents ressources qui aideront les parents en difficulté avec le numérique.
 
-manière spécifique par le GIP TAP pour devenir des parents ressources qui aideront les parents en difficulté avec le numérique.
-
-• 22 partenariats mis en place pour l’accompagnement de proximité (médiation numérique notamment).
+- 22 partenariats mis en place pour l’accompagnement de proximité (médiation numérique notamment).
 
 Dans le cadre des mesures prises en réponse à la crise sanitaire, l'action a également contribué au financement du projet Académie Numérique du CNED et au projet eINSPE (Institut national du professorat et de l’éducation numérique) confié à Réseau Canopé pour un total de 25 M€. L’Académie Numérique doit pouvoir proposer des offres d’enseignements étendues aux élèves, aux établissements, aux académies, aux territoires et aux pays francophones. Le projet eINSPE vise le développement d’une plateforme nationale pour l’accompagnement au développement professionnel des enseignants, la production et l’animation de formation, et d’activités de recherche.
 
 \6. Enfin, un appel à manifestation d'intérêt "Etablissements de service" d'une enveloppe de 6 M€ est actuellement ouvert pour développer l’action publique territoriale en matière d’éducation, de jeunesse et de formation. Ces lieux d’innovation, ouverts et co-construits avec les collectivités territoriales, seront le vecteur d’une démarche orientée « usagers » et d’une collaboration renforcée avec les acteurs du terrain. Ils s’adresseront à l’ensemble des membres de la communauté éducative : les enseignants, les élèves et leur famille, et proposeront une offre intégrée, conçue pour répondre au mieux à leurs besoins et aux enjeux locaux (gestion RH de proximité, accompagnement dans l’orientation des élèves, ou dans certaines démarches administratives par exemple). Sur les 20 dossiers déposés à cet AMI, le jury a désigné :
 
-• Un lauréat, bénéficiant d’une subvention lui permettant d’ouvrir son établissement de services dès la rentrée 2021 : l’établissement de services au lycée Condorcet à Schoeneck au sein de l'agglomération de Forbach, située dans le département de la Moselle.
+- Un lauréat, bénéficiant d’une subvention lui permettant d’ouvrir son établissement de services dès la rentrée 2021 : l’établissement de services au lycée Condorcet à Schoeneck au sein de l'agglomération de Forbach, située dans le département de la Moselle.
 
-• 15 lauréats bénéficiant d’un accompagnement et de crédits d’ingénierie pour enrichir leur dossier, dans la perspective d’une nouvelle candidature pour la deuxième phase de l’AMI, pour une ouverture des établissements de services au cours de l’année 2021-2022.
+- 15 lauréats bénéficiant d’un accompagnement et de crédits d’ingénierie pour enrichir leur dossier, dans la perspective d’une nouvelle candidature pour la deuxième phase de l’AMI, pour une ouverture des établissements de services au cours de l’année 2021-2022.
 
 ### 1.2. Transformation du paysage académique
 
@@ -1745,13 +1737,15 @@ Les actions « Initiative d’excellence » (IDEX) des PIA 1 et 2 et « Initiati
 <!-- p. 51 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 51 -->
 
-• d’une part, des IdEx qui sont des universités de recherche de rang mondial, disposant d’une puissance et d’un impact scientifique de premier plan dans de larges champs de la connaissance ;
+- d’une part, des IdEx qui sont des universités de recherche de rang mondial, disposant d’une puissance et d’un impact scientifique de premier plan dans de larges champs de la connaissance ;
 
-• d’autre part, des ISITE qui offrent un même niveau d’excellence que les IdEx, dans certaines disciplines ou secteurs.
+- d’autre part, des ISITE qui offrent un même niveau d’excellence que les IdEx, dans certaines disciplines ou secteurs.
 
 Elles visent à :
 
-• assurer le rayonnement scientifique de la France à l’étranger et attirer les meilleurs enseignants, les meilleurs chercheurs et les meilleurs étudiants ; • contribuer à l’amélioration de la compétitivité économique et la capacité d’innovation nationales, en associant plus fortement les acteurs de l’enseignement supérieur et de la recherche à leur environnement socio-économique ; • jouer un rôle moteur dans la transformation, la structuration et la modernisation du système d’enseignement supérieur et de recherche en aboutissant à la création de nouveaux établissements du meilleur niveau en recherche (universités de recherche) intégrant universités et écoles, et prenant appui sur les organismes de recherche.
+- assurer le rayonnement scientifique de la France à l’étranger et attirer les meilleurs enseignants, les meilleurs chercheurs et les meilleurs étudiants ;
+- contribuer à l’amélioration de la compétitivité économique et la capacité d’innovation nationales, en associant plus fortement les acteurs de l’enseignement supérieur et de la recherche à leur environnement socio-économique ;
+- jouer un rôle moteur dans la transformation, la structuration et la modernisation du système d’enseignement supérieur et de recherche en aboutissant à la création de nouveaux établissements du meilleur niveau en recherche (universités de recherche) intégrant universités et écoles, et prenant appui sur les organismes de recherche.
 
 Plus spécifiquement, une I-SITE doit développer, dans une palette réduite de thématiques scientifiques, des coopérations fortes et particulièrement efficaces avec le monde économique. En termes budgétaires, pour les diverses initiatives, on observe maintenant des niveaux d’engagements proches des maxima possibles et une croissance significative des niveaux de dépenses. Les deux actions IDEX et IDEX/I-SITE ont atteint leur régime de croisière.
 
@@ -1759,18 +1753,16 @@ Plus spécifiquement, une I-SITE doit développer, dans une palette réduite de 
 
 A ce jour, six Initiatives du PIA 1 ont été confirmées par le jury à l’issue d’une période probatoire, les IDEX des universités d’Aix-Marseille, Bordeaux, Strasbourg (2016), Sorbonne Université (2018), université Paris Sciences & Lettres et université Paris-Saclay (2020). Ces six Initiatives ne font plus l’objet d’un suivi par l’Agence nationale de la recherche (ANR). Du fait de la crise sanitaire, l’évaluation des deux IDEX et des deux I-SITE de la première vague du PIA2, initialement prévue à l’automne 2020, a été repoussée de sept mois et s’est achevée en juin 2021. A la suite de l’avis du jury, le comité de pilotage a proposé la confirmation des IDEX Université Grenoble-Alpes (UGA) et Université Côte d’Azur (UCAJEDI), ainsi que celle de l’I-SITE Lorraine université d’excellence (LUE). Le Comité a par contre émis un avis défavorable à la confirmation de l’I-SITE BFC porté par l’université Bourgogne Franche-Comté. L’évaluation des Initiatives de la seconde vague du PIA 2 est prévue de s’achever en janvier 2022. Il est à noter que l’IDEX université de Lyon a été arrêtée à compter du 30 octobre 2020. En revanche, un avis favorable a été émis pour la reprise du financement du projet NExT (Nantes), conditionnée au dépôt d’un plan d’action conforme à l’ambition des Initiatives d’excellence. L’université de Paris a été autorisée à déposer un nouveau projet d’IDEX en 2018, après l’arrêt du projet initial porté par la COMUE USPC dans le cadre du PIA1. Compte tenu des acquis issus du projet initial et de la rapidité avec laquelle les partenaires se sont saisis du nouveau cadre règlementaire pour créer l’université cible dès 2019, la période probatoire, à la demande du porteur du projet, a été réduite à 3 ans. L’évaluation sera ainsi synchronisée avec celle des I-SITE de la seconde vague du PIA2, prévue en janvier 2022. Cette date marquera donc la fin de la mise en œuvre de l’action IDEX/I-SITE. Dans la continuité du classement 2020, la France maintient sa position dans le classement 2021 d’ARWU (Shangaï), dont 4 universités, toutes porteuses d’une IDEX, se placent dans le top 100 mondial. Il convient également de noter que Paris-Saclay gagne une place par rapport à 2020 en se situant en 13ème position au niveau mondial et à la 3ème au niveau européen. Par ailleurs, il convient de présenter quelques valeurs mesurées au 31 décembre 2020 sur les Initiatives encore en période probatoire :
 
-• Nombre total de doctorants : 11 675
+- Nombre total de doctorants : 11 675
 
-• Nombre de thèses initiées financées par les Idex/I-SITE : 449
+- Nombre de thèses initiées financées par les Idex/I-SITE : 449
 
-• Nombre de start-ups créées dans l’année : 100
+- Nombre de start-ups créées dans l’année : 100
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
-• Nombre de Brevets déposés dans l’année : 223
-
-(iii) Perspectives
+- Nombre de Brevets déposés dans l’année : 223 (iii) Perspectives
 
 L’examen à venir par le jury international des 8 dernières Initiatives encore en période probatoire13 marquera, en 2022, l’achèvement d’un cycle de 10 ans.
 
@@ -1884,11 +1876,11 @@ Caserne Lourcine au futur usage de l'Université Paris 1 Panthéon-Sorbonne. Une
 
 Les perspectives sont celles de la poursuite et de l’intensification d’une phase opérationnelle qui concrétise le schéma global relatif au développement du plateau de Saclay dont l’essentiel des opérations est validé. La démultiplication des chantiers et les échéances d’accueil d’un nombre important d’étudiants, chercheurs, employés des structures concernées, renforcent trois enjeux :
 
-• accompagner le projet sur des thématiques transverses comme les transports ou le logement étudiant ;
+- accompagner le projet sur des thématiques transverses comme les transports ou le logement étudiant ;
 
-• s’assurer d’un pilotage efficace et coordonné entre les différentes instances (comité de pilotage Saclay, conseil d’administration de l’EPAPS avec ses commissions et comités consultatifs, préfecture notamment ;
+- s’assurer d’un pilotage efficace et coordonné entre les différentes instances (comité de pilotage Saclay, conseil d’administration de l’EPAPS avec ses commissions et comités consultatifs, préfecture notamment ;
 
-• confirmer la sécurisation des cessions réalisées pour le financement de l’opération afin de débloquer la provision pour risque de cession, et ainsi permettre le bouclage du financement de projets en cours ainsi que la programmation de nouveaux projets, qui pourra être étudiée à l’aune des calendriers opérationnels et de leur valeur ajoutée globale pour le campus.
+- confirmer la sécurisation des cessions réalisées pour le financement de l’opération afin de débloquer la provision pour risque de cession, et ainsi permettre le bouclage du financement de projets en cours ainsi que la programmation de nouveaux projets, qui pourra être étudiée à l’aune des calendriers opérationnels et de leur valeur ajoutée globale pour le campus.
 
 Une attention forte sera portée au renforcement de la cohérence des différents dispositifs en œuvre sur le plateau de Saclay (IDEX, SATT, ITE & IRT).
 
@@ -1923,9 +1915,9 @@ Dotée de 700 M€ de dotations décennales, cette action s’inscrit dans la co
 
 Cet accompagnement est mis en œuvre à travers deux appels à projets publiés à l'automne 2019, « Intégration et développement des IDEX et des ISITE » (IdEés) et « Structuration de la formation par la recherche dans les initiatives d’excellence » (SFRI). Ces appels sont destinés aux 19 universités labellisées IdEx/ISITE dans l’objectif de soutenir leur effort de transformation et d’intégration ainsi que l’impact et le rayonnement international de leur formation par la recherche. Après un processus de sélection qui s'est déroulé au premier semestre 2020, deux groupes de projets ont été identifiés :
 
-• 25 projets considérés comme pouvant être soutenus en l’état pour un montant total de 402 M€ ; leur contractualisation a été achevée en janvier 2021;
+- 25 projets considérés comme pouvant être soutenus en l’état pour un montant total de 402 M€ ; leur contractualisation a été achevée en janvier 2021;
 
-• 12 projets méritant des adaptations pour être soutenus par le PIA ont été réexaminés par le jury, respectivement en décembre 2020 et en mars 2021, et pourront bénéficier d'une aide à hauteur de 85,7 M€.
+- 12 projets méritant des adaptations pour être soutenus par le PIA ont été réexaminés par le jury, respectivement en décembre 2020 et en mars 2021, et pourront bénéficier d'une aide à hauteur de 85,7 M€.
 
 En complément, l'action a déjà porté un soutien à des projets au titre des « Nouveaux cursus à l’université » (pour 75,9 M€) et des « Écoles universitaires de recherche » (pour 16 M€) au sein des IdEx et ISITE en 2017 et 2018.
 
@@ -1961,7 +1953,7 @@ Lancée en 2010 et mise en œuvre par l’ANR, l’action EQUIPEX vise à réali
 
 (ii) État d’avancement
 
-• PIA 1&2
+- PIA 1&2
 
 L’action Equipex 2010/2011 devait se terminer le 31 décembre 2019. 38 projets se sont effectivement clôturés à cette date et 14 autres avant le 31 décembre 2020. Il reste encore 41 projets ayant demandé une prolongation : 22 jusqu’au 31 décembre 2021, 14 jusqu’au 31 décembre 2022 et enfin 5 jusqu’au 31 décembre 2024.
 
@@ -1986,9 +1978,9 @@ Enfin, les projets sélectionnés dans le cadre de l'AMI ESR/EquipEx+ seront dé
 
 La convention du 21 septembre 2017 entre l’État et l'ANR encadre la mise en œuvre de l'action « Programmes prioritaires de recherche » (PPR) dotée de 400 M€ (50 M€ de subventions et 350 M€ de dotations décennales), qui vise à construire ou à consolider des leaderships français de recherche. Les thématiques de recherche identifiées doivent concerner des programmes de grande ampleur, à vocation fortement structurante et se déployant dans la durée, qui répondent à deux conditions :
 
-• être axées sur des enjeux socio-économiques ou sociétaux majeurs ;
+- être axées sur des enjeux socio-économiques ou sociétaux majeurs ;
 
-• permettre l’émergence ou le renforcement d’un leadership français.
+- permettre l’émergence ou le renforcement d’un leadership français.
 
 (ii) État d’avancement
 
@@ -2010,50 +2002,40 @@ Deux vagues d’appels à projets ont été effectuées en 2017 et en 2018 sur l
 
 Dans le cadre du programme national pour l’intelligence artificielle (IA) annoncé par le Président de la République, l’État a décidé de soutenir dans ce domaine 4 pôles de recherche, de formation et d’innovation, labellisés Instituts interdisciplinaires d’intelligence artificielle (3IA) et autour desquels l’ensemble du potentiel français aura vocation à s’organiser:
 
-• Grenoble – « MIAI@Grenoble-Alpes » avec pour applications privilégiées la santé, l’environnement et l’énergie.
+- Grenoble – « MIAI@Grenoble-Alpes » avec pour applications privilégiées la santé, l’environnement et l’énergie.
 
-• Nice – « 3IA Côte d'Azur » avec pour applications privilégiées la santé et le développement des territoires.
+- Nice – « 3IA Côte d'Azur » avec pour applications privilégiées la santé et le développement des territoires.
 
 [^15]: 15 L’avenant n°3 à la convention Etat/ANR de l’action Equipex du 15 janvier 2018
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 59 -->
 
-• Paris – « PRAIRIE » avec pour applications privilégiées la santé, les transports et l’environnement.
+- Paris – « PRAIRIE » avec pour applications privilégiées la santé, les transports et l’environnement.
 
-• Toulouse – « ANITI » avec pour applications privilégiées le transport, l’environnement et la santé.
+- Toulouse – « ANITI » avec pour applications privilégiées le transport, l’environnement et la santé.
 
 Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, avec une contribution de 88 M€ depuis les PPR. L'objectif est de mobiliser 225 M€ en tenant compte des cofinancements des partenaires publics et privés à terme. Ils feront l’objet d’une évaluation par un jury international fin 2021.
 
 ### Autres dispositifs en cours de mise en œuvre :
 
-• un programme consacré au développement de solutions agronomiques permettant de ne pas recourir aux
+- un programme consacré au développement de solutions agronomiques permettant de ne pas recourir aux pesticides dans le cadre d'un appel à projets « Cultiver et protéger autrement » a permis de sélectionner 10 projets à hauteur de 28 M€. Ils sont en cours de contractualisation ;
 
-pesticides dans le cadre d'un appel à projets « Cultiver et protéger autrement » a permis de sélectionner 10 projets à hauteur de 28 M€. Ils sont en cours de contractualisation ;
-
-### • un programme dédié à la recherche dans le domaine du sport de très haute performance à hauteur de
+- un programme dédié à la recherche dans le domaine du sport de très haute performance à hauteur de
 
 20 M€. Les cibles de cet AAP se déclinent en 9 défis couvrant tous les champs de la performance (Équilibre de vie et Environnement de l’athlète, Prévention et traitement des facteurs de risque, Cognition et Préparation Mentale, Interactions Homme-Matériel et Optimisation du matériel, Apprentissage et Optimisation du geste sportif, Quantification des charges d’entrainement, Big Data et Intelligence artificielle au service de la performance, Performance dans son environnement et Spécificités du domaine paralympique). La vague 1 clôturée fin 2019 a permis de financer 6 dossiers à hauteur de 9,9 M€ couvrant les 9 défis visés ; la vague 2 a permis d'octroyer une aide de 8,4 M€ à 6 projets lauréats en fin d'année 2020 ;
 
-• un AAP dans le domaine de la santé (antibiorésistance) s'est clôturé en octobre 2020 : 72 dossiers ont été
+- un AAP dans le domaine de la santé (antibiorésistance) s'est clôturé en octobre 2020 : 72 dossiers ont été déposés. Après avis du jury, 11 projets ont été retenus pour un financement de 25 M€ ;
 
-déposés. Après avis du jury, 11 projets ont été retenus pour un financement de 25 M€ ;
+- un AMI « Maladies rares » fait actuellement l'objet d'une instruction. Cet appel sélectif vise à accélérer la recherche dans ce domaine en mettant en œuvre des programmes de recherche ambitieux s’appuyant sur le recueil et le partage de données sur les maladies rares ;
 
-• un AMI « Maladies rares » fait actuellement l'objet d'une instruction. Cet appel sélectif vise à accélérer la
-
-recherche dans ce domaine en mettant en œuvre des programmes de recherche ambitieux s’appuyant sur le recueil et le partage de données sur les maladies rares ;
-
-### • Dans le cadre du PPR « Océan et Climat » à hauteur de 40 M€, un AAP « Un océan de solutions », doté de
+- Dans le cadre du PPR « Océan et Climat » à hauteur de 40 M€, un AAP « Un océan de solutions », doté de
 
 28 M€, est actuellement ouvert jusqu'au mois de novembre Il s'articule autour de 7 grands défis ouverts à l'ensemble des disciplines de recherche qui s'emparent de questions scientifiques, intégrant les enjeux d'économie bleue, de géostratégie, de gestion intégrée des socio-écosystèmes, du bien-être des êtres vivants et des sociétés, d'équité sociale, d'engagement des parties prenantes et de l'ensemble de la société. Un second appel à projets sera lancé en 2023 sur des défis et enjeux prioritaires qui n'auraient pas été financés lors de ce premier appel ;
 
-### • Un PPR « Autonomie : vieillissement et situations de handicap » doté de 30 M€ se déclinera en
+- Un PPR « Autonomie : vieillissement et situations de handicap » doté de 30 M€ se déclinera en plusieurs AAP pour répondre à 4 grands défis : 1/ définition, périmètre et mesures de l’autonomie ; 2/ politiques publiques en matière d’autonomie ; 3/ situations et expériences d’autonomisation et de réduction de l’autonomie et 4/ conception, réception et usages des dispositifs et expérimentations innovants. Un premier AAP est actuellement ouvert à hauteur de 7 M€ pour couvrir les 2 premiers défis ;
 
-plusieurs AAP pour répondre à 4 grands défis : 1/ définition, périmètre et mesures de l’autonomie ; 2/ politiques publiques en matière d’autonomie ; 3/ situations et expériences d’autonomisation et de réduction de l’autonomie et 4/ conception, réception et usages des dispositifs et expérimentations innovants. Un premier AAP est actuellement ouvert à hauteur de 7 M€ pour couvrir les 2 premiers défis ;
-
-• enfin, des PPR restent à lancer en 2021, dans le cadre des stratégies nationales sur les thématiques de
-
-l'hydrogène, du quantique et de l’enseignement et numérique.
+- enfin, des PPR restent à lancer en 2021, dans le cadre des stratégies nationales sur les thématiques de l'hydrogène, du quantique et de l’enseignement et numérique.
 
 ### Encadré n°4 : Exemple de PPR
 
@@ -2070,9 +2052,9 @@ La particularité de cette partie tient au fait que de nombreuses actions initia
 
 L’objectif du PIA est d’établir des ponts entre la recherche académique, la recherche industrielle, le développement expérimental et l’industrie. Il s’agit avant tout de faciliter l’appropriation de l’innovation et de la recherche présentés en amont pour les accompagner progressivement vers le marché. Pour cela, les actions seront présentées en deux sections :
 
-• De nouvelles structures pour une coopération pérenne entre tous les acteurs de l’innovation ;
+- De nouvelles structures pour une coopération pérenne entre tous les acteurs de l’innovation ;
 
-• L’accompagnement des acteurs de l’innovation vers le marché.
+- L’accompagnement des acteurs de l’innovation vers le marché.
 
 ### 2.1. De nouvelles structures pour une coopération pérenne entre tous les acteurs de l’innovation
 
@@ -2101,7 +2083,7 @@ Ainsi, elles apportent leurs compétences et leurs moyens importants dans le pro
 
 (ii) État d'avancement
 
-#### • PIA 1
+#### PIA 1
 
 L’année 2020 a été caractérisée par les faits marquants suivants :
 
@@ -2136,7 +2118,7 @@ En 2020, les SATT ont continué d’avoir un impact significatif :
 
 Dans le cadre du PIOM, un AMI a été lancé au printemps 2020 et clôturé en décembre 2020 en raison de la crise sanitaire. Il a abouti à la sélection de 13 projets à hauteur de 1,2 M€. L’ouverture de l’AAP correspondant est prévu en janvier 2022.
 
-• PIA 3
+- PIA 3
 
 ### Dans le cadre du PIA 3, les « expérimentations complémentaires » concernent les projets suivants :
 
@@ -2184,7 +2166,8 @@ Les indicateurs de réalisation suivants mesurent le flux de l’année 2020 par
 
 Les grandes étapes de l’action à venir sont :
 
-• L’évaluation des 6 expérimentations complémentaires des SATT et les décisions relatives à la poursuite ou non des 4 projets créés suite à l’extinction de la SATT Grand Centre ; • La mise en œuvre des projets sélectionnés d’ici fin 2020 du volet accélération de l’action.
+- L’évaluation des 6 expérimentations complémentaires des SATT et les décisions relatives à la poursuite ou non des 4 projets créés suite à l’extinction de la SATT Grand Centre ;
+- La mise en œuvre des projets sélectionnés d’ici fin 2020 du volet accélération de l’action.
 
 ### 2. Consortium de Valorisation Thématique (CVT)
 
@@ -2229,11 +2212,11 @@ L’action à destination des TPE, PME et ETI doit permettre à ces structures n
 
 L’action est décomposée en trois actions spécifiques :
 
-• PME et internationale
+- PME et internationale
 
-• Structuration de l’offre en réponse aux besoins des filières économiques
+- Structuration de l’offre en réponse aux besoins des filières économiques
 
-• Tremplin Carnot
+- Tremplin Carnot
 
 ### Aspects financiers au 30 juin 2021 (hors frais de gestion)*
 
@@ -2311,15 +2294,15 @@ Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 Plusieurs programmes de « licencing » sont constitués, en cours de renforcement ou de réalisation :
 
-• le programme Near field communication (NFC) dans le domaine de la communication sans fil à faible distance, utilisée notamment pour les paiements : à l’été 2021, ce programme a permis de générer 75 M€ de revenus bruts ;
+- le programme Near field communication (NFC) dans le domaine de la communication sans fil à faible distance, utilisée notamment pour les paiements : à l’été 2021, ce programme a permis de générer 75 M€ de revenus bruts ;
 
-• le programme Automotive en discussion avec des partenaires industriels pouvant apporter des nouvelles technologies au service de la mobilité routière ;
+- le programme Automotive en discussion avec des partenaires industriels pouvant apporter des nouvelles technologies au service de la mobilité routière ;
 
-• le programme Microprocessor portant sur certaines fonctionnalités présentes dans les smartphones: Application processor, Radio Frequency et Power Management IC ;
+- le programme Microprocessor portant sur certaines fonctionnalités présentes dans les smartphones: Application processor, Radio Frequency et Power Management IC ;
 
-• les programmes pouvant émerger des discussions engagées avec certaines entreprises françaises et des groupes internationaux dans le domaine du Smart Home.
+- les programmes pouvant émerger des discussions engagées avec certaines entreprises françaises et des groupes internationaux dans le domaine du Smart Home.
 
-• Fabrique à brevets 2.0 : ce programme déploie des solutions pour les TPE et les PME pour leur permettre de s’équiper d’actifs immatériels de grande qualité, pour que ces actifs soient efficaces, puissants, et pertinents. Aujourd’hui, France Brevets travaille avec des start-ups de premier plan (OVH, Netatmo, Secure-IC, Supersonic Imagine, Bioserinity) et a déployé son programme de Fabrique à Brevets (FAB) avec plus de 20 start-ups. Elle souhaite étendre ce programme plus largement. France Brevets assiste également des ETI (Amadeus, Fives, Michelin) et des grands groupes (Orange, STMicroelectronics, PSA, Valeo) pour lesquels France Brevets fournit des services en matière de stratégie, de valorisation, d’aide à la résolution amiable de situations précontentieuses et développe des solutions défensives et contre-offensives pour aider ces entreprises à faire face au défi du numérique et les aider à transformer ce défi en opportunités, en valeurs et en emplois.
+- Fabrique à brevets 2.0 : ce programme déploie des solutions pour les TPE et les PME pour leur permettre de s’équiper d’actifs immatériels de grande qualité, pour que ces actifs soient efficaces, puissants, et pertinents. Aujourd’hui, France Brevets travaille avec des start-ups de premier plan (OVH, Netatmo, Secure-IC, Supersonic Imagine, Bioserinity) et a déployé son programme de Fabrique à Brevets (FAB) avec plus de 20 start-ups. Elle souhaite étendre ce programme plus largement. France Brevets assiste également des ETI (Amadeus, Fives, Michelin) et des grands groupes (Orange, STMicroelectronics, PSA, Valeo) pour lesquels France Brevets fournit des services en matière de stratégie, de valorisation, d’aide à la résolution amiable de situations précontentieuses et développe des solutions défensives et contre-offensives pour aider ces entreprises à faire face au défi du numérique et les aider à transformer ce défi en opportunités, en valeurs et en emplois.
 
 La CDC détient 50% de la société pour son propre compte et 50% pour le compte de l’État. Les apports en capital sont réalisés à parité. La dernière augmentation de capital (part de l’État 0,5M€) a été financée sur l’enveloppe de 100 M€ du FSPI (fonds souverain de la propriété intellectuelle).
 
@@ -2350,9 +2333,9 @@ Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 Outre ce complément de financement, ces avenants instaurent les nouvelles règles de financement pour la période 2020-2025 selon une architecture contractuelle qui distingue mieux qu'auparavant les aspects réglementaires des aspects contractuels :
 
-• les principes de financement par projet et de versement, qui sont déterminés par la réglementation, sont dorénavant définis dans un nouveau règlement financier commun aux IRT et ITE qui est entré en vigueur le 1er janvier 2021 ;
+- les principes de financement par projet et de versement, qui sont déterminés par la réglementation, sont dorénavant définis dans un nouveau règlement financier commun aux IRT et ITE qui est entré en vigueur le 1er janvier 2021 ;
 
-• les engagements de chaque IRT pour faire évoluer son équilibre de financement dans l'objectif d'atteindre un équilibre à trois tiers en 2025 sont définis dans l'annexe financière à chaque convention et sont traités comme des engagements contractuels.
+- les engagements de chaque IRT pour faire évoluer son équilibre de financement dans l'objectif d'atteindre un équilibre à trois tiers en 2025 sont définis dans l'annexe financière à chaque convention et sont traités comme des engagements contractuels.
 
 Quant aux indicateurs d’impact, on observe une légère augmentation du nombre de partenaires privés (539 à fin 2019 contre 473 à fin 2018). Les différentes mesures de réalisation montrent une nette progression depuis 2018, que ce soit les publications (1988 cumulés fin 2020 contre 1822 fin 2019), les dépôts de brevets (441 cumulés fin 2020 contre 368 fin 2019) et les dépôts de logiciels (225 cumulés fin 2020 contre 200 cumulés fin 2019). On constate depuis 2019 une forte accélération des brevets acceptés (186 fin 2020 contre 144 fin 2019) et des licences sur les brevets (41 fin 2020 contre 32 fin 2019) ainsi que sur les logiciels (547 fin 2020 contre 391 fin 2019).
 
@@ -2377,14 +2360,14 @@ Ils figurent dans le tableau infra.
 
 L'année 2021 débute la nouvelle période contractuelle et la transition vers l'équilibre de financement à trois tiers. Par ailleurs, deux programmes techniques font l'objet de mesures spécifiques dans le cadre contractuel des IRT :
 
-• Le programme "Confiance AI" porté par l'IRT SystemX, verra ses projets cofinancés par l'ANR et la BPI, opérateurs qui se sont rapprochés dès fin 2020 pour coordonner leur suivi.
+- Le programme "Confiance AI" porté par l'IRT SystemX, verra ses projets cofinancés par l'ANR et la BPI, opérateurs qui se sont rapprochés dès fin 2020 pour coordonner leur suivi.
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
-• Le programme "XG Souveraine" présenté par l'IRT B-com, qui a fait l'objet d'une décision de complément de financement sous forme de PIA, pour un premier montant de 5 M€ qui sera apporté en fonds propres et qui devra être contractualisé en 2021.
+- Le programme "XG Souveraine" présenté par l'IRT B-com, qui a fait l'objet d'une décision de complément de financement sous forme de PIA, pour un premier montant de 5 M€ qui sera apporté en fonds propres et qui devra être contractualisé en 2021.
 
-• Le suivi annuel des IRT applique dorénavant les nouveaux principes formalisés dans les avenants de 2020, avec une réunion plénière dite "conférence budgétaire" en début d'année et une réunion de bilan contractuel en fin d'année, après exploitation des livrables par l'ANR.
+- Le suivi annuel des IRT applique dorénavant les nouveaux principes formalisés dans les avenants de 2020, avec une réunion plénière dite "conférence budgétaire" en début d'année et une réunion de bilan contractuel en fin d'année, après exploitation des livrables par l'ANR.
 
 ### Encadré n°5: IRT BioAster – Projet COVID-AURA-Translate
 
@@ -2442,11 +2425,11 @@ Le rapprochement entre les IRT et les ITE s’est poursuivi et a été marqué e
 
 En comparant les ratios 2020/2019 des indicateurs collectés aux ratios 2019/2018, l’analyse est la suivante :
 
-• L’activité de recherche a été relativement peu impactée par la crise. En effet, le nombre de projets de recherche scientifique (par opposition aux projets de recherche technologique) est en hausse, ainsi que le recrutement de chercheurs, ingénieurs, doctorants ainsi que l’accueil des étudiants y compris étrangers.
+- L’activité de recherche a été relativement peu impactée par la crise. En effet, le nombre de projets de recherche scientifique (par opposition aux projets de recherche technologique) est en hausse, ainsi que le recrutement de chercheurs, ingénieurs, doctorants ainsi que l’accueil des étudiants y compris étrangers.
 
-• Le bilan sur le versant aval donc en collaborations avec les entreprises est moins positif, le nombre de projets technologiques est en baisse ainsi que le nombre de créations de start-ups et les recettes liées aux prestations de recherche.
+- Le bilan sur le versant aval donc en collaborations avec les entreprises est moins positif, le nombre de projets technologiques est en baisse ainsi que le nombre de créations de start-ups et les recettes liées aux prestations de recherche.
 
-• Le volet international est aussi impacté par la crise, moins de chercheurs internationaux accueillis, de collaborations transfrontalières et de projets européens.
+- Le volet international est aussi impacté par la crise, moins de chercheurs internationaux accueillis, de collaborations transfrontalières et de projets européens.
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
@@ -2505,7 +2488,9 @@ Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 Depuis 2012, l’ensemble des fonds dédiés à l’action IHU dans le cadre du PIA 1 ont été engagés pour financer 14 projets, répartis en 3 groupes :
 
-• Six projets d’IHU classés A (IHUA) couvrant les domaines des neurosciences, des maladies génétiques, des maladies du cardio-métabolisme, des maladies infectieuses, des maladies du rythme cardiaque et de la chirurgie mini-invasive. Ils sont financés à hauteur de 349 M€ au total jusqu’au 31/12/2019 et prolongés jusqu’au 31/12/2024 à l’issue d’une évaluation menée en 2019 par un jury international, avec attribution d’un financement complémentaire (74 M€ au total) à cinq d’entre eux. L’année 2020 a été consacrée en grande partie à la préparation et validation des éléments nécessaires à la signature des avenants aux conventions attributives d’aide conformément aux décisions du Premier ministre. • Six « chaires d’excellence » (IHUB) financées à hauteur de 35 M€ au total pour une durée de 5 ans chacun. Des prolongations de 6 à 36 mois ont été sollicitées et accordées aux six projets. L’année 2019 a été marquée par la clôture du dernier projet. • Deux projets PHUC (spécialisés en cancérologie) financés à hauteur de 10 M€ chacun pour une durée de cinq ans. L’un s’est finalisé au 31/12/17, l’autre a demandé et obtenu une prolongation jusqu’au 30/06/2019. Il est à présent clôturé.
+- Six projets d’IHU classés A (IHUA) couvrant les domaines des neurosciences, des maladies génétiques, des maladies du cardio-métabolisme, des maladies infectieuses, des maladies du rythme cardiaque et de la chirurgie mini-invasive. Ils sont financés à hauteur de 349 M€ au total jusqu’au 31/12/2019 et prolongés jusqu’au 31/12/2024 à l’issue d’une évaluation menée en 2019 par un jury international, avec attribution d’un financement complémentaire (74 M€ au total) à cinq d’entre eux. L’année 2020 a été consacrée en grande partie à la préparation et validation des éléments nécessaires à la signature des avenants aux conventions attributives d’aide conformément aux décisions du Premier ministre.
+- Six « chaires d’excellence » (IHUB) financées à hauteur de 35 M€ au total pour une durée de 5 ans chacun. Des prolongations de 6 à 36 mois ont été sollicitées et accordées aux six projets. L’année 2019 a été marquée par la clôture du dernier projet.
+- Deux projets PHUC (spécialisés en cancérologie) financés à hauteur de 10 M€ chacun pour une durée de cinq ans. L’un s’est finalisé au 31/12/17, l’autre a demandé et obtenu une prolongation jusqu’au 30/06/2019. Il est à présent clôturé.
 
 Dans le cadre du PIA 3, à l’issue du processus de sélection en 2018, seul le projet FOReSIGHT (cf. encadré dédié) a été retenu comme lauréat au label d’IHU et à un financement de 50 M€ sur 10 ans. Trois projets additionnels ont été distingués par le jury : PreciDIAB, PRISM et THEMA. Ces projets, qui ne peuvent bénéficier du label IHU, se répartissent un financement de 15 M€ maximum. Les projets retenus ont tous été contractualisés à ce jour et sont en cours de décaissement. Une procédure d’évaluation des projets devrait être prochainement proposée (première évaluation triennale de l’IHU et évaluation mi-parcours des projets additionnels) pour une mise en œuvre mi-2022. A ce jour, 7 brevets ont été déposés et 113 projets translationnels ou multidisciplinaires étaient en cours. Les 30 M€ restants contribueront au financement de la création d'un Collecteur Analyseur de Données (CAD) dans le cadre du Plan France Médecine Génomique.
 
@@ -2540,17 +2525,17 @@ L’action « French Tech » (initialement « quartiers numériques ») vise à 
 
 Dans le PIA 2, elle s’articule autour de deux axes :
 
-• Axe « attractivité » : afin d’assurer la visibilité internationale et l’attractivité des « Quartiers numériques » et de leurs écosystèmes, une enveloppe de subventions (19 M€ après redéploiements) soutient des initiatives visant à valoriser la French Tech, afin d’attirer les talents, entrepreneurs et investisseurs étrangers. Cette action permet notamment de soutenir une plate-forme d’attractivité opérée par Business France. Elle a également contribué à renforcer la visibilité de la French Tech dans le cadre d’évènements internationaux de premier plan. En 2016-2017, elle a financé le French tech Ticket, qui vise à inciter les entrepreneurs étrangers à venir créer leurs start-ups en France.
+- Axe « attractivité » : afin d’assurer la visibilité internationale et l’attractivité des « Quartiers numériques » et de leurs écosystèmes, une enveloppe de subventions (19 M€ après redéploiements) soutient des initiatives visant à valoriser la French Tech, afin d’attirer les talents, entrepreneurs et investisseurs étrangers. Cette action permet notamment de soutenir une plate-forme d’attractivité opérée par Business France. Elle a également contribué à renforcer la visibilité de la French Tech dans le cadre d’évènements internationaux de premier plan. En 2016-2017, elle a financé le French tech Ticket, qui vise à inciter les entrepreneurs étrangers à venir créer leurs start-ups en France.
 
-• Axe « accélération » : l’action, dotée de 200 M€ en fonds propres, vise à investir dans des « accélérateurs » de start-ups ou des fonds associés. Ces programmes offrent des services à haute valeur ajoutée aux start-ups, leur apportant des moyens « industriels » et parfois financiers pour leur permettre de croître plus vite et de réaliser leur ambition de devenir des champions mondiaux. Cette action est mise en œuvre via le fonds d’investissement « French tech Accélération » (FTA) géré par Bpifrance Investissement. En 2020, le fonds French Tech Accélération a terminé sa période d’investissement. 24 investissements ont ainsi été réalisés par le fonds pour un montant total de 97 M€. En prenant en compte les engagements contractuels de 67 M€, il est désormais engagé à hauteur de 164 M€. Les nouvelles opérations en cours de structuration sont désormais fléchées vers le fonds French Tech Accélération 2 lancé au premier semestre 2021 (cf. infra).
+- Axe « accélération » : l’action, dotée de 200 M€ en fonds propres, vise à investir dans des « accélérateurs » de start-ups ou des fonds associés. Ces programmes offrent des services à haute valeur ajoutée aux start-ups, leur apportant des moyens « industriels » et parfois financiers pour leur permettre de croître plus vite et de réaliser leur ambition de devenir des champions mondiaux. Cette action est mise en œuvre via le fonds d’investissement « French tech Accélération » (FTA) géré par Bpifrance Investissement. En 2020, le fonds French Tech Accélération a terminé sa période d’investissement. 24 investissements ont ainsi été réalisés par le fonds pour un montant total de 97 M€. En prenant en compte les engagements contractuels de 67 M€, il est désormais engagé à hauteur de 164 M€. Les nouvelles opérations en cours de structuration sont désormais fléchées vers le fonds French Tech Accélération 2 lancé au premier semestre 2021 (cf. infra).
 
 Dans le PIA 3, L'action « Intégration des SATT, incubateurs et accélérateurs », encadrée par la convention du 20 décembre 2018 entre l’État et Bpifrance, est dotée de 150 M€. Cette action comporte deux volets :
 
-• 50 M€ de subventions pour financer des initiatives destinées à promouvoir et à accompagner la création de start-ups à forte intensité technologique (deep tech). Il s’agit notamment de programmes d’accompagnement et d’accélération pour ces start-up deep tech dans un temps relativement court, de l’ordre de 6 à 24 mois, coordonnés sur un périmètre territorial défini, par une ou plusieurs structures de l’écosystème (par exemple incubateurs, SATT, structures de valorisation, accélérateurs, start-ups studios), et d’initiatives visant à développer l’attractivité de l’entrepreneuriat pour les chercheurs et les doctorants. Elles pourront notamment permettre de former des talents à l’entrepreneuriat et encourager la création des start-ups issues de la recherche. Elles pourront aussi contribuer à favoriser l’installation de start-ups deep tech internationales en France.
+- 50 M€ de subventions pour financer des initiatives destinées à promouvoir et à accompagner la création de start-ups à forte intensité technologique (deep tech). Il s’agit notamment de programmes d’accompagnement et d’accélération pour ces start-up deep tech dans un temps relativement court, de l’ordre de 6 à 24 mois, coordonnés sur un périmètre territorial défini, par une ou plusieurs structures de l’écosystème (par exemple incubateurs, SATT, structures de valorisation, accélérateurs, start-ups studios), et d’initiatives visant à développer l’attractivité de l’entrepreneuriat pour les chercheurs et les doctorants. Elles pourront notamment permettre de former des talents à l’entrepreneuriat et encourager la création des start-ups issues de la recherche. Elles pourront aussi contribuer à favoriser l’installation de start-ups deep tech internationales en France.
 
 Lors de la première vague, sur 41 dossiers déposés, 9 lauréats ont été sélectionnés en décembre 2019 pour un montant de 8 M€. S'agissant de la 2ème vague pour l'année 2020, 37 dossiers ont été déposés et 10 lauréats in fine sélectionnés.
 
-• 100 M€ de fonds propres dans le prolongement de l’action « French tech Accélération » du PIA 2, pour permettre d’une part de poursuivre l’action engagée dans le PIA 2 pour le financement d’accélérateurs de startups et de fonds associés, et d’autre part d’approfondir de nouveaux modèles. Une première souscription dans le fonds à hauteur de 50 M€ est prévue en 2021.
+- 100 M€ de fonds propres dans le prolongement de l’action « French tech Accélération » du PIA 2, pour permettre d’une part de poursuivre l’action engagée dans le PIA 2 pour le financement d’accélérateurs de startups et de fonds associés, et d’autre part d’approfondir de nouveaux modèles. Une première souscription dans le fonds à hauteur de 50 M€ est prévue en 2021.
 
 Une thématique « diversité », rebaptisée « tremplin » est également introduite dans le PIA 3. L'objectif de ce dispositif est de favoriser une plus grande diversité sociale dans l’écosystème de la French Tech. L'appel à projets intitulé « French Tech tremplin », lancé en 2019, s'est déroulé en deux temps pour aider les porteurs de projets à démarrer leur entreprise ou à l'accélérer. Une première édition (2019-2020) du concours a permis de mobiliser, dans 18 capitales et communautés French Tech, 400 candidats en phase « prépa » et 800 en phase « incubation », principalement issus de quartiers dits « politique de la ville », moins diplômés en moyenne. Parmi les projets, certains ont rencontré un certain succès (par exemple 2 projets classé parmi les « 100 start-up où investir en 2021 » du magazine Challenges. Au total, ce sont 331 entrepreneurs financés pour un montant de 10,5 M€.
 
@@ -2615,23 +2600,23 @@ Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 Depuis le deuxième semestre 2019, le dispositif existant, composé de 8 appels à projets thématiques, a été refondé autour :
 
-• de trois AAP dits « génériques » actualisés chaque année, assurant une bonne couverture des thématiques de la transition écologique et énergétique : « économie circulaire – éco efficience dans l'industrie, l'agriculture et l'eau », « systèmes énergétiques - territoire et villes durables », « Bio économie et Protection de l'environnement ». Au titre de la vague 2020 (clôturée au printemps 2021), 51 projets ont été déposés, 18 projets ont été sélectionnés pour un montant d'aide d'environ 38,5 M€ ;
+- de trois AAP dits « génériques » actualisés chaque année, assurant une bonne couverture des thématiques de la transition écologique et énergétique : « économie circulaire – éco efficience dans l'industrie, l'agriculture et l'eau », « systèmes énergétiques - territoire et villes durables », « Bio économie et Protection de l'environnement ». Au titre de la vague 2020 (clôturée au printemps 2021), 51 projets ont été déposés, 18 projets ont été sélectionnés pour un montant d'aide d'environ 38,5 M€ ;
 
-• complété d’AAP plus ciblés, dits AAP « flash », répondant sur une période plus courte à des enjeux particuliers avec des modalités de mise en œuvre adaptées à la thématique traitée.
+- complété d’AAP plus ciblés, dits AAP « flash », répondant sur une période plus courte à des enjeux particuliers avec des modalités de mise en œuvre adaptées à la thématique traitée.
 
 Deux AAP « flash » ont été menés en 2019 sur :
 
-• la « production et fourniture d’hydrogène décarboné pour des consommateurs industriels » en référence aux enjeux de décarbonations et de réduction des coûts de cette filière : 5 dossiers ont été sélectionnés pour 11,5 M€ ;
+- la « production et fourniture d’hydrogène décarboné pour des consommateurs industriels » en référence aux enjeux de décarbonations et de réduction des coûts de cette filière : 5 dossiers ont été sélectionnés pour 11,5 M€ ;
 
-• les « éco générateurs pour la production d’électricité hors réseau (secours et/ou zones non interconnectées) » d'une dotation de 15 M€, avec notamment une attente particulière et de possibles applications pour les Jeux Olympiques et Paralympiques de Paris 2024.
+- les « éco générateurs pour la production d’électricité hors réseau (secours et/ou zones non interconnectées) » d'une dotation de 15 M€, avec notamment une attente particulière et de possibles applications pour les Jeux Olympiques et Paralympiques de Paris 2024.
 
 Trois AAP « flash » se sont déroulés en 2020 et ont donné lieu aux résultats suivants :
 
-• « Réduction, recyclage et valorisation des déchets du Bâtiment » : 2 projets financés à hauteur de 5 M€ ;
+- « Réduction, recyclage et valorisation des déchets du Bâtiment » : 2 projets financés à hauteur de 5 M€ ;
 
-• « Démonstrateurs de solutions industrielles pour l’écoconception et le recyclage des textiles et chaussures et accessoires de mode » : 1 projet pour 1 M€
+- « Démonstrateurs de solutions industrielles pour l’écoconception et le recyclage des textiles et chaussures et accessoires de mode » : 1 projet pour 1 M€
 
-• « Démonstrateurs de solutions pour le développement de la compétitivité de la filière méthanisation » : en instruction.
+- « Démonstrateurs de solutions pour le développement de la compétitivité de la filière méthanisation » : en instruction.
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 75 -->
@@ -2642,9 +2627,7 @@ Enfin, dans le cadre de la stratégie nationale Hydrogène (H2) et à la suite d
 
 ### S’agissant du volet « fonds propres » :
 
-• le fonds Écotechnologies a été abondé par 75 M€ supplémentaires dans le cadre des redéploiements
-
-opérés en LFR 2018, portant ainsi la capacité d’investissement à 225 M€. Depuis 2012, 18 investissements ont été réalisés par l’équipe de gestion du FPCI Fonds Écotechnologies et 172 M€ ont été appelés. La période d’investissement doit prendre fin le 31/12/2021. Dès lors à compter de cette date l’activité du fonds sera tournée exclusivement vers le refinancement des participations existantes ainsi que sur la recherche de liquidité sur les participations.
+- le fonds Écotechnologies a été abondé par 75 M€ supplémentaires dans le cadre des redéploiements opérés en LFR 2018, portant ainsi la capacité d’investissement à 225 M€. Depuis 2012, 18 investissements ont été réalisés par l’équipe de gestion du FPCI Fonds Écotechnologies et 172 M€ ont été appelés. La période d’investissement doit prendre fin le 31/12/2021. Dès lors à compter de cette date l’activité du fonds sera tournée exclusivement vers le refinancement des participations existantes ainsi que sur la recherche de liquidité sur les participations.
 
 <!-- tableau id=p075-t339 pages=75 -->
 Les indicateurs figurent dans le tableau infra.
@@ -2658,7 +2641,7 @@ Les indicateurs figurent dans le tableau infra.
 | Nombre de projets reçus investis | 18 | 18 |
 <!-- /tableau -->
 
-• la filiale de l’État ADEME Investissement SAS a été constituée par décret le 9 novembre 2018 pour la mise en œuvre du fonds FOAK. La souscription initiale de l’ADEME, agissant au nom et pour le compte de l’État, au capital de la société est de 100 M€ au 30 juin 2020. Cette action sera dotée à terme de 400 M€.
+- la filiale de l’État ADEME Investissement SAS a été constituée par décret le 9 novembre 2018 pour la mise en œuvre du fonds FOAK. La souscription initiale de l’ADEME, agissant au nom et pour le compte de l’État, au capital de la société est de 100 M€ au 30 juin 2020. Cette action sera dotée à terme de 400 M€.
 
 En février 2020, le fonds « Eiffel Gaz Vert » a été lancé aux cotés de la Banque des Territoires, GRTgaz, Société Générale Assurances. Ce fonds entend participer activement au développement de la filière du gaz renouvelable en France et en Europe en finançant de 50 à 100 unités de méthanisation via des prises de participation minoritaires et d’autres apports en capital ou quasi-capital. Témoignant de l’engagement de chacun des acteurs, Eiffel Gaz Vert est, dès son lancement, doté de plus de 100 M€ d’engagements et atteindra à terme 200 M€. Un deuxième investissement dans un fonds, Eiffel Energy Transition II, a été conclu le 20 novembre 2020.
 
@@ -2701,9 +2684,9 @@ L’avenant n°1 du 27 juillet 2020 à la convention permet (i) d'élargir les p
 
 Au 30 juin 2021, 94 M€ ont été engagés sur ce volet (contre 30 M€ au T2 2020). Ils correspondent :
 
-• au financement des projets lauréats de l’AAP « Expérimentation du Véhicule routier Autonome (EVRA) », de la session 2019 de l'AAP « Transports et mobilité durable » et des premiers projets décidés dans le cadre de l'édition 2020, à présent clôturée. L'instruction est toujours en cours.
+- au financement des projets lauréats de l’AAP « Expérimentation du Véhicule routier Autonome (EVRA) », de la session 2019 de l'AAP « Transports et mobilité durable » et des premiers projets décidés dans le cadre de l'édition 2020, à présent clôturée. L'instruction est toujours en cours.
 
-• au financement de 10 projets décidés dans le cadre du plan de soutien à la filière automobile, en réponse à la crise sanitaire, pour un montant de 58 M€.
+- au financement de 10 projets décidés dans le cadre du plan de soutien à la filière automobile, en réponse à la crise sanitaire, pour un montant de 58 M€.
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 77 -->
@@ -2792,11 +2775,11 @@ Cette action, mise en œuvre par l’ANDRA à hauteur de 75 M€, a pour objecti
 
 Elle s’articule autour de trois grands axes :
 
-• Le projet PIVIC (85 M€ d’investissements de R&D sur 2011-2027, dont 37,7 M€ du PIA) associant le CEA, l’ANDRA et AREVA ;
+- Le projet PIVIC (85 M€ d’investissements de R&D sur 2011-2027, dont 37,7 M€ du PIA) associant le CEA, l’ANDRA et AREVA ;
 
-• Le projet Val’M (collaboration Orano/EdF, 2019-2023) à hauteur de 1,5 M€.
+- Le projet Val’M (collaboration Orano/EdF, 2019-2023) à hauteur de 1,5 M€.
 
-• 27 projets sélectionnés depuis 2015 dans le cadre de l’appel à projets dédié à l’action. Ainsi, 74 organismes ont été financés dont 26 PME,43 organismes de recherche, 4 grandes entreprises et une association.
+- 27 projets sélectionnés depuis 2015 dans le cadre de l’appel à projets dédié à l’action. Ainsi, 74 organismes ont été financés dont 26 PME,43 organismes de recherche, 4 grandes entreprises et une association.
 
 (ii) État d’avancement
 
@@ -2887,9 +2870,27 @@ Dans le cadre de l’AMI lancé en 2015, l’action VDS accompagne 19 quartiers 
 
 Liste des lauréats :
 
-▪ Amiens (projet abandonné) ▪ Cayenne ▪ Clichy-sous-Bois ▪ Grenoble/Echirolles ▪ Lille ▪ Mantes-la-Jolie ▪ Marseille ▪ Villiers-le-Bel ▪ Villeurbanne ▪ Vitry-le-François ▪ Vitry-sur-Seine
+- Amiens (projet abandonné)
+- Cayenne
+- Clichy-sous-Bois
+- Grenoble/Echirolles
+- Lille
+- Mantes-la-Jolie
+- Marseille
+- Villiers-le-Bel
+- Villeurbanne
+- Vitry-le-François
+- Vitry-sur-Seine
 
-▪ Nanterre ▪ Pau ▪ Perpignan ▪ Port-de-Bouc ▪ Roubaix ▪ Saint-Denis de la Réunion ▪ Saint-Etienne ▪ Saint-Pierre de la Réunion ▪ Stains
+- Nanterre
+- Pau
+- Perpignan
+- Port-de-Bouc
+- Roubaix
+- Saint-Denis de la Réunion
+- Saint-Etienne
+- Saint-Pierre de la Réunion
+- Stains
 
 54 M€ ont été engagés depuis son lancement en 2015. L’année 2020 a permis de finaliser l’instruction et la validation des plans d’actions opérationnels des 7 derniers projets soutenus au titre de l’axe 1 de l’action VDS du PIA, ainsi que des ajustements de programmes à enveloppe de subvention constante pour 2 projets déjà validés au préalable, dans le cadre de 3 réunions du comité de pilotage PIA. L’engagement opérationnel des projets, déjà initié pour certaines actions, se poursuivra en 2021, dans une temporalité souvent propre à chaque projet et liée au NPNRU, auquel les innovations s’adossent.
 
@@ -2940,12 +2941,12 @@ Pour la fréquentation des transports en commun sur le territoire, les ÉcoCité
 
 ### S’agissant de l’activité en prise de participation :
 
-• La création du Fonds « Ville de Demain », dont la gestion a été confiée à Bpifrance, est un fonds d’amorçage pour les start-ups de la ville durable, créé fin 2015 dédié au financement des PME. Doté de 50 M€, Bpifrance Investissement a reçu environ 735 projets d’investissement à ce jour. Au 30 juin 2021, 9 projets d’investissement ont été finalisés pour un montant de 26,2 M€. La période d’investissement du Fonds Ville de Demain sera clôturée le 28 octobre 2021.
+- La création du Fonds « Ville de Demain », dont la gestion a été confiée à Bpifrance, est un fonds d’amorçage pour les start-ups de la ville durable, créé fin 2015 dédié au financement des PME. Doté de 50 M€, Bpifrance Investissement a reçu environ 735 projets d’investissement à ce jour. Au 30 juin 2021, 9 projets d’investissement ont été finalisés pour un montant de 26,2 M€. La période d’investissement du Fonds Ville de Demain sera clôturée le 28 octobre 2021.
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 83 -->
 
-• le PIA « Ville de demain » a accompagné l’appel à projets « Inventons la Métropole du Grand Paris » organisé par L’État, la Métropole du Grand Paris et la Société du Grand Paris. Ainsi, 100 M€ ont été fléchés sous la forme de prises de participation dans les sociétés de projets à constituer en vue de la réalisation des projets en 2017. Parmi les 23 lauréats concernés de l’AAP VDD, les projets avancent plus lentement que prévu initialement, du fait notamment des négociations foncières à finaliser ou des mises au point programmatiques et techniques à mener. A ce jour, aucun projet n’a été engagé et certains sont d’ores et déjà abandonnés. La phase d’engagement a été prolongée jusqu’en 2023.
+- le PIA « Ville de demain » a accompagné l’appel à projets « Inventons la Métropole du Grand Paris » organisé par L’État, la Métropole du Grand Paris et la Société du Grand Paris. Ainsi, 100 M€ ont été fléchés sous la forme de prises de participation dans les sociétés de projets à constituer en vue de la réalisation des projets en 2017. Parmi les 23 lauréats concernés de l’AAP VDD, les projets avancent plus lentement que prévu initialement, du fait notamment des négociations foncières à finaliser ou des mises au point programmatiques et techniques à mener. A ce jour, aucun projet n’a été engagé et certains sont d’ores et déjà abandonnés. La phase d’engagement a été prolongée jusqu’en 2023.
 
 (iii) Perspectives
 
@@ -3127,11 +3128,11 @@ Le PIA répond à une triple nécessité : i) poursuivre l’adaptation des entr
 
 Dans le domaine de l’industrie et des services, le PIA accompagne ainsi les entreprises dans leurs réponses aux grands défis économiques auxquels elles sont confrontées : innovation, investissement, évolution des modèles d’affaires, structuration des filières, internationalisation, renforcement de la qualification des salariés. Les dispositifs mis en place y concourent via un soutien à trois niveaux :
 
-• La demande pour permettre l’intégration de nouveaux modes de production de l’entreprise ;
+- La demande pour permettre l’intégration de nouveaux modes de production de l’entreprise ;
 
-• L’offre au niveau des entreprises, qu’il prenne la forme d’un soutien direct, collaboratif ou à des secteurs clés ;
+- L’offre au niveau des entreprises, qu’il prenne la forme d’un soutien direct, collaboratif ou à des secteurs clés ;
 
-• La structuration des filières.
+- La structuration des filières.
 
 ### 3.1. Soutenir la demande
 
@@ -3219,7 +3220,8 @@ L’action est dotée d’une enveloppe globale de 71,7 M€ après redéploieme
 
 En 2020, s’agissant des deux volets de l’action
 
-• Volet national : les projets attendus font preuve d’une ambition nationale et doivent soit s’adresser directement à l’ensemble des entreprises d’une filière, soit constituer une expérimentation locale réplicable sur l’ensemble du territoire. L’assiette de dépenses éligibles des projets présentés est supérieure à 2 M€. Une enveloppe de 30 M€ est dédiée aux projets d’envergure nationale. L’AAP s’est clôturé fin 2020. A ce jour, 2 projets ont été sélectionnés pour un montant d'aide de 16 M€ ; la procédure d'instruction est toujours en cours pour les dossiers relevés à la fin de l'année 2020 ; six dossiers sont actuellement en phase finale à cette date ; • Volet régional : le PIA3 propose aux régions de définir des appels à projets régionalisés, sur un principe de codécision et de financement paritaire : à 1 € apporté par la région correspond 1 € apporté par l’État. 14 régions se sont engagées à participer à ce dispositif. L’enveloppe régionale a été revue à 41,7 M€ à la suite des redéploiements effectués en 2019 vers les concours d'innovation régionaux de Bpifrance : début 2021, 28 M€ avaient fait l'objet d'un conventionnement avec les régions, 6 appels à projets étaient ouverts ou en lancement.
+- Volet national : les projets attendus font preuve d’une ambition nationale et doivent soit s’adresser directement à l’ensemble des entreprises d’une filière, soit constituer une expérimentation locale réplicable sur l’ensemble du territoire. L’assiette de dépenses éligibles des projets présentés est supérieure à 2 M€. Une enveloppe de 30 M€ est dédiée aux projets d’envergure nationale. L’AAP s’est clôturé fin 2020. A ce jour, 2 projets ont été sélectionnés pour un montant d'aide de 16 M€ ; la procédure d'instruction est toujours en cours pour les dossiers relevés à la fin de l'année 2020 ; six dossiers sont actuellement en phase finale à cette date ;
+- Volet régional : le PIA3 propose aux régions de définir des appels à projets régionalisés, sur un principe de codécision et de financement paritaire : à 1 € apporté par la région correspond 1 € apporté par l’État. 14 régions se sont engagées à participer à ce dispositif. L’enveloppe régionale a été revue à 41,7 M€ à la suite des redéploiements effectués en 2019 vers les concours d'innovation régionaux de Bpifrance : début 2021, 28 M€ avaient fait l'objet d'un conventionnement avec les régions, 6 appels à projets étaient ouverts ou en lancement.
 
 (iii) Perspectives
 
@@ -3308,17 +3310,13 @@ Il s’articule en deux volets : l’ambition Technologies et usages du futur po
 
 La première année de vie du dispositif « Prêt French Fab » en 2017 a permis d’obtenir les premières remontées du terrain. Cela a mené sur l’année 2018 à plusieurs évolutions :
 
-• la modification du nom du prêt pour communiquer sous une seule et même « marque » dédiée à l’industrie :
+- la modification du nom du prêt pour communiquer sous une seule et même « marque » dédiée à l’industrie :
 
 French Fab, et bénéficier de la communication qui sera réalisée lors de la Tournée French Fab en 2019 ;
 
-• l’élargissement des codes NAF éligibles au volet Croissance à l’industrie au sens large pour autoriser, par
+- l’élargissement des codes NAF éligibles au volet Croissance à l’industrie au sens large pour autoriser, par exemple, les programmes menés par le secteur du recyclage ;
 
-exemple, les programmes menés par le secteur du recyclage ;
-
-• l’introduction d’une modularité de la durée, de 3 à 10 ans, avec un différé d’amortissement en capital de 2
-
-ans maximum (alors que le prêt était remboursable uniquement sur une durée fixe de 7 ans avec 2 ans de différé avant octobre 2018) pour répondre à des besoins des entreprises qui restent insuffisamment financés par les banques traditionnelles.
+- l’introduction d’une modularité de la durée, de 3 à 10 ans, avec un différé d’amortissement en capital de 2 ans maximum (alors que le prêt était remboursable uniquement sur une durée fixe de 7 ans avec 2 ans de différé avant octobre 2018) pour répondre à des besoins des entreprises qui restent insuffisamment financés par les banques traditionnelles.
 
 Par ailleurs, dans l’avenant n°3 du 15 novembre 2018 à la convention du 8 décembre 2014 entre l’État et Bpifrance relative au programme d’investissement d’avenir (action « Prêts pour l'industrialisation ») portant cette action, un volet « Garantie de place » avait été introduit à hauteur de 30 M€.
 
@@ -3378,7 +3376,10 @@ Le Fonds PSIM s'adresse aux entreprises lauréates de l’action CMI dans l’un
 
 ### a) volet national
 
-Le dimensionnement initial permettait de financer 3 vagues de concours couvrant 8 thématiques chacune (4 portées par l’ADEME et 4 portées par Bpifrance) et permettant de cofinancer des projets de recherche, développement et innovation, dont les coûts totaux se situent 600 K€ et 5 M€, sous forme de subventions et d’avances remboursables. Les redéploiements effectués en 2019 ont permis de réabonder l’action pour financer des vagues de concours supplémentaires. Au total, 6 sessions ont été organisées depuis début 2018, avec une priorisation thématique pour chaque session. Les 4 premières vagues se sont déroulées de 2018 à la fin de l’année 2019 et les projets sont actuellement en cours de mise en œuvre. En 2020, les vagues 5 et 6 ont permis de financer 131 projets (ADEME + BPI) pour un montant total de 76 M€. Une vague 7 a été lancée début 2021 sur les thématiques suivantes : • 4 thématiques opérées par l’ADEME : eau et biodiversité, enjeux de la transition énergétique et écologique dans l’industrie et l’agriculture, énergie renouvelable, stockage et système énergétique dont hydrogène, mobilité durable et intelligente ; • 4 thématiques opérées par Bpifrance : numérique – Deep Tech, transformer les industries culturelles et créatives grâce au numérique ; Santé, diagnostic, dépistage et surveillance des pathologies, Protéines et ferments du futur. Les résultats de cette vague seront connus à l'automne 2021. b) volet régional
+Le dimensionnement initial permettait de financer 3 vagues de concours couvrant 8 thématiques chacune (4 portées par l’ADEME et 4 portées par Bpifrance) et permettant de cofinancer des projets de recherche, développement et innovation, dont les coûts totaux se situent 600 K€ et 5 M€, sous forme de subventions et d’avances remboursables. Les redéploiements effectués en 2019 ont permis de réabonder l’action pour financer des vagues de concours supplémentaires. Au total, 6 sessions ont été organisées depuis début 2018, avec une priorisation thématique pour chaque session. Les 4 premières vagues se sont déroulées de 2018 à la fin de l’année 2019 et les projets sont actuellement en cours de mise en œuvre. En 2020, les vagues 5 et 6 ont permis de financer 131 projets (ADEME + BPI) pour un montant total de 76 M€. Une vague 7 a été lancée début 2021 sur les thématiques suivantes :
+
+- 4 thématiques opérées par l’ADEME : eau et biodiversité, enjeux de la transition énergétique et écologique dans l’industrie et l’agriculture, énergie renouvelable, stockage et système énergétique dont hydrogène, mobilité durable et intelligente ;
+- 4 thématiques opérées par Bpifrance : numérique – Deep Tech, transformer les industries culturelles et créatives grâce au numérique ; Santé, diagnostic, dépistage et surveillance des pathologies, Protéines et ferments du futur. Les résultats de cette vague seront connus à l'automne 2021. b) volet régional
 
 Le volet régional des « concours d’innovation » est doté d’une enveloppe de 124,8 M€ (après redéploiements) pour la création de guichets, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 500 K€ d’aide et s’inscrivant dans les priorités des SRDEII (schémas régionaux de développement économique, d’innovation et d’internationalisation). Au 30 juin 2021, 888 entreprises ont été soutenues à parité entre l’État et les Régions, pour un montant d’aide décidé (part État) de 117 M€. Par ailleurs, de nombreuses procédures (appels à projets) sont encore ouvertes au niveau des régions associées.
 
@@ -3498,9 +3499,9 @@ Elle est financée à travers les PIA 1 et 2, puis prolongée dans le cadre du P
 
 La mise en œuvre du PIA 3 se fait au travers de deux volets :
 
-• le volet « PSPC », qui vise les projets collaboratifs d'assiette supérieure à 4 M€ ;
+- le volet « PSPC », qui vise les projets collaboratifs d'assiette supérieure à 4 M€ ;
 
-• le volet « PSPC-Régions », qui vise les projets collaboratifs d'assiette inférieure à 4 M€. Les projets retenus ont vocation à être cofinancés par des collectivités territoriales.
+- le volet « PSPC-Régions », qui vise les projets collaboratifs d'assiette inférieure à 4 M€. Les projets retenus ont vocation à être cofinancés par des collectivités territoriales.
 
 (ii) État d’avancement
 
@@ -3508,11 +3509,11 @@ Au titre des premières vagues, 63 projets avaient été sélectionnés (5 ont �
 
 Le programme a été évalué en 2018 sur les AAP lancés sur la période 2011-2018. 28 projets regroupant 245 bénéficiaires ont été analysés, pour un montant total d’aide contractualisé de 297 M€ (dont 49 % de subventions). Une cartographie des bénéficiaires et des projets a été réalisée ainsi que des analyses sur la pertinence des consortia créés et les retombées économiques du programme. Dans le cadre du PIA 3, au 30 juin 2021, un total de 583 M€ était engagé depuis le lancement de l'action PIA 3 (contre 341 M€ mi-2020). En outre, il convient de signaler les dispositifs suivants lancés en 2020/2021 :
 
-• un AAP relatif à l'édition 2020 prolongé jusqu'à juin 2021 : les 14 projets sélectionnés en 2020 ont bénéficié d'une aide à hauteur de 90 M€, ils ont notamment contribué au plan de soutien automobile. Les relèves de 2021 devraient donner lieu au financement de nouveaux projets avant la transition vers le PIA 4 ;
+- un AAP relatif à l'édition 2020 prolongé jusqu'à juin 2021 : les 14 projets sélectionnés en 2020 ont bénéficié d'une aide à hauteur de 90 M€, ils ont notamment contribué au plan de soutien automobile. Les relèves de 2021 devraient donner lieu au financement de nouveaux projets avant la transition vers le PIA 4 ;
 
-• un appel à projets spécifique à la crise sanitaire a été lancé au mois de mars 2020 ouvert jusqu'à début décembre 2020 afin de soutenir les entreprises et partenaires publics qui proposent des solutions thérapeutiques contre la Covid-19, en finançant des essais cliniques sur le sol français. Ce sont 9 lauréats qui ont été sélectionnés pour un montant d'aide de 130 M€. Ils réunissent 21 partenaires (9 entreprises et 15 laboratoires /structures hospitalières). Ils sont à ce jour contractualisés et en cours de mise en œuvre.
+- un appel à projets spécifique à la crise sanitaire a été lancé au mois de mars 2020 ouvert jusqu'à début décembre 2020 afin de soutenir les entreprises et partenaires publics qui proposent des solutions thérapeutiques contre la Covid-19, en finançant des essais cliniques sur le sol français. Ce sont 9 lauréats qui ont été sélectionnés pour un montant d'aide de 130 M€. Ils réunissent 21 partenaires (9 entreprises et 15 laboratoires /structures hospitalières). Ils sont à ce jour contractualisés et en cours de mise en œuvre.
 
-• deux vagues spécifiques en collaboration avec les régions (PSPC-Régions n°2) ont été mises en œuvre. Pour mémoire, ce dispositif vise des projets collaboratifs d'assiette inférieure à 4 M€, ayant vocation à être cofinancés par des collectivités territoriales. Pour la première vague, 76 projets avaient été déposés, 35 projets ont reçu un avis favorable de cofinancement régional. Ces projets ont été décidés en février 2020, représentant 22 M€ d’aides pour le PIA. Pour la deuxième vague, 31 projets ont été sélectionnés en février 2021 parmi les 86 projets, pour un montant total d'aide au titre du PIA de 20 M€.
+- deux vagues spécifiques en collaboration avec les régions (PSPC-Régions n°2) ont été mises en œuvre. Pour mémoire, ce dispositif vise des projets collaboratifs d'assiette inférieure à 4 M€, ayant vocation à être cofinancés par des collectivités territoriales. Pour la première vague, 76 projets avaient été déposés, 35 projets ont reçu un avis favorable de cofinancement régional. Ces projets ont été décidés en février 2020, représentant 22 M€ d’aides pour le PIA. Pour la deuxième vague, 31 projets ont été sélectionnés en février 2021 parmi les 86 projets, pour un montant total d'aide au titre du PIA de 20 M€.
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 99 -->
@@ -3629,7 +3630,9 @@ Le projet EI-eCMP porté par PSA (STELLANTIS) a fait l’objet d’un financemen
 
 L’action « Espace et Satellites », opérée par le CNES, bénéficie au titre des PIA 1 et 2 d’une enveloppe à hauteur de 561,5 M€ sur 3 volets :
 
-• le développement de satellite à forts enjeux applicatifs, notamment dans le domaine environnemental et télécom ; • les satellites à propulsion électrique ; • la préparation de technologies pour Ariane 6.
+- le développement de satellite à forts enjeux applicatifs, notamment dans le domaine environnemental et télécom ;
+- les satellites à propulsion électrique ;
+- la préparation de technologies pour Ariane 6.
 
 Depuis fin 2019, l’enveloppe dédiée s’élève à présent à 609,5 M€ à la suite d’un redéploiement de 48 M€ effectué dans le cadre de la loi de finances rectificative pour 2019. Un avenant n°1 du 31 décembre 2019 à la convention du 18 juin 2014 entre l'État et le Centre national d'études spatiales (CNES) a permis d’introduire un 4ème volet relatif au développement et à la démonstration de technologies spatiales.
 
@@ -3658,9 +3661,9 @@ Les maîtres d’œuvre du projet « Myriade Évolution » ont annoncé disposer
 
 Parmi les éléments nouveaux, avec l’adoption de l’avenant n°1, la nouvelle enveloppe dédiée a permis de financer :
 
-• le développement de satellites de télécommunication flexibles à hauteur de 35 M€ (couvert par le volet « satellite à forts enjeux applicatifs » de la convention existante), cette enveloppe a été engagée en 2020 par décision du Premier ministre en faveur du projet « Space Inspire » porté par la société Thales Alenia Space.
+- le développement de satellites de télécommunication flexibles à hauteur de 35 M€ (couvert par le volet « satellite à forts enjeux applicatifs » de la convention existante), cette enveloppe a été engagée en 2020 par décision du Premier ministre en faveur du projet « Space Inspire » porté par la société Thales Alenia Space.
 
-• des preuves de concept de nouvelles technologies New Space de start-ups et PME avec essais à terre et en vol (par la création d’u nouveau volet « développement et démonstration de technologies spatiales ») pour lesquelles 10 M€ sur 7 projets ont été engagés à ce jour : le projet Cube micro camera visible et infrarouge porté par 3D Plus, le projet EOS déployeur de nano satellites porté par Mécano ID, le projet Triggy (Ecrou séparables en alliage à mémoire de forme porté par Nimesis, le projet PING plateforme Innovante Générique porté par Héméria, le projet de micro camera Auricam porté par SODERN, le projet de Plasma Jet Pack 80 W porté par COMAT et le projet de motoréducteur modulaires porté par Thales Avionics Electrical Motors).
+- des preuves de concept de nouvelles technologies New Space de start-ups et PME avec essais à terre et en vol (par la création d’u nouveau volet « développement et démonstration de technologies spatiales ») pour lesquelles 10 M€ sur 7 projets ont été engagés à ce jour : le projet Cube micro camera visible et infrarouge porté par 3D Plus, le projet EOS déployeur de nano satellites porté par Mécano ID, le projet Triggy (Ecrou séparables en alliage à mémoire de forme porté par Nimesis, le projet PING plateforme Innovante Générique porté par Héméria, le projet de micro camera Auricam porté par SODERN, le projet de Plasma Jet Pack 80 W porté par COMAT et le projet de motoréducteur modulaires porté par Thales Avionics Electrical Motors).
 
 (iii) Perspectives
 
@@ -3675,11 +3678,11 @@ Les prochaines années seront consacrées l’achèvement des projets en cours e
 
 Le « développement de l’économie numérique » poursuit notamment les trois objectifs suivants qui correspondent à trois actions distinctes:
 
-• accélérer le déploiement des réseaux à très haut débit fixe et mobile sur l’ensemble du territoire national (« action 01 ») : 100 % d’ici 2022 ;
+- accélérer le déploiement des réseaux à très haut débit fixe et mobile sur l’ensemble du territoire national (« action 01 ») : 100 % d’ici 2022 ;
 
-• accompagner le développement des nouveaux usages, services et contenus numériques innovants (« action 02 ») ;
+- accompagner le développement des nouveaux usages, services et contenus numériques innovants (« action 02 ») ;
 
-• renforcer le développement des technologies et usages du numérique (« action 03 »).
+- renforcer le développement des technologies et usages du numérique (« action 03 »).
 
 Ces trois actions sont mises en œuvre via le même véhicule financier institué en 2010 par l’État et le Fonds national pour la société numérique (FSN). Les volets confiés à Bpifrance18 (actions 2 et 3) et la CDC19 (actions 1 et 2) font l’objet de conventions séparées.
 
@@ -3704,7 +3707,7 @@ Le tableau infra permet de présenter la répartition des enveloppes relatives a
 
 (ii) État d’avancement
 
-• THD (PIA 1, CDC)
+- THD (PIA 1, CDC)
 
 Au titre du PIA, elle est aujourd’hui composée de 3 volets : un volet de subventions aux RIP (Réseaux d’initiative publique) portés par les collectivités territoriales doté de 910 M€, un volet « recherche et développement », élaboré par le Centre national d’études spatiale (CNES) doté de 70 M€ de subventions en cours de mise en œuvre, et initialement un volet fonds propres à hauteur de 100 M€ entièrement redéployé en 2019 et 2020.
 
@@ -3717,7 +3720,7 @@ S’agissant des réseaux d’initiative publiques (RIP) portés par les collect
 
 1 400 000 en 2019. A cette date, l’Arcep estimait en conséquence le taux de couverture en fibre optique des zones d’initiative publique, les moins denses et les plus rurales du pays, à 23%. A titre complémentaire à l’appui aux RIP, l’appel à projets « Cohésion numérique des territoires » (CNT) a été lancé le 12 septembre 2018 pour un montant plafond de près de 100 M€20, dans le but de permettre l’équipement en solution d’accès Internet sans fil (satellite, 4G fixe, BLR, etc.) des foyers qui pourraient ne pas bénéficier fin 2020 de bon haut débit filaire. L’appel à projets « Cohésion numérique des territoires » comptabilise 17 opérateurs labellisés qui proposent 239 offres sur tout le territoire français.
 
-• Soutien aux usages, services et contenus numériques innovants (actions 2 et 3)
+- Soutien aux usages, services et contenus numériques innovants (actions 2 et 3)
 
 L’action vise à favoriser le développement des usages, services et contenus numériques au travers des axes principaux suivants :
 
@@ -3738,7 +3741,7 @@ Un second AMI (« Culture, patrimoine et numérique »), doté d’une enveloppe
 
 (iii) Perspectives
 
-• Soutien aux usages services et contenus numériques innovants
+- Soutien aux usages services et contenus numériques innovants
 
 La dynamique autour des « challenges IA » se poursuit, puisqu’il est prévu qu’une dizaine de challenges soient sélectionnés dans chacune des 4 thématiques en 3 ans maximum.
 
@@ -3767,13 +3770,13 @@ FranceAgrimer est l’opérateur de l’action « Projets agricoles et agroalime
 <!-- p. 106 -->
 <!-- entete-page: 106 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
-• l’AAP « Reconquête de la Compétitivité des outils d’Abattage et de Découpe » (RCAD) s’adresse à des projets de grande envergure de R&D et d’investissements, pour améliorer la compétitivité, développer des innovations technologiques dans les processus de production et de nouveaux produits ;
+- l’AAP « Reconquête de la Compétitivité des outils d’Abattage et de Découpe » (RCAD) s’adresse à des projets de grande envergure de R&D et d’investissements, pour améliorer la compétitivité, développer des innovations technologiques dans les processus de production et de nouveaux produits ;
 
-• l’AAP « projets structurants des filières agricoles et agroalimentaires » (PS2A) ;
+- l’AAP « projets structurants des filières agricoles et agroalimentaires » (PS2A) ;
 
-• l’AAP « Initiatives innovantes dans l’agriculture et l’agroalimentaire » (2I2A) est un dispositif « compétitif » destiné à accompagner des projets d’innovations amont, de porteurs uniques, start-ups et PME essentiellement ;
+- l’AAP « Initiatives innovantes dans l’agriculture et l’agroalimentaire » (2I2A) est un dispositif « compétitif » destiné à accompagner des projets d’innovations amont, de porteurs uniques, start-ups et PME essentiellement ;
 
-• l’AAP « modernisation des serres et des équipements dans les secteurs maraicher et horticole », qui a pour objectif la construction de serres innovantes et/ou leur aménagement avec des équipements innovants pour réduire la consommation d’intrants.
+- l’AAP « modernisation des serres et des équipements dans les secteurs maraicher et horticole », qui a pour objectif la construction de serres innovantes et/ou leur aménagement avec des équipements innovants pour réduire la consommation d’intrants.
 
 Depuis 2018, les reliquats de gestion ont permis d’opérer une des thématiques du Concours d’Innovation (i-Nov) du PIA 3, s’appuyant sur 3 vagues « alimentation intelligente » (2018) puis « agriculture innovante » lors de la vague 3 (2019) et enfin à nouveau « alimentation intelligente » pour la vague 4 (S2 2019).
 
@@ -3811,27 +3814,27 @@ L’intervention du PIA en matière de défense se décompose en trois volets op
 
 Les trois volets de l’action ont été mis en œuvre sur l’exercice 2014-2015, selon les conditions définies dans les conventions :
 
-• du 13 janvier 2014 (complétée par les avenants du 30 juillet 2014 et du 15 décembre 2014) avec le CEA, s’agissant du volet : « Maîtrise des technologies nucléaires » ;
+- du 13 janvier 2014 (complétée par les avenants du 30 juillet 2014 et du 15 décembre 2014) avec le CEA, s’agissant du volet : « Maîtrise des technologies nucléaires » ;
 
-• du 12 mars 2014 avec le CNES s’agissant du volet : « Maîtrise des technologies spatiales » ;
+- du 12 mars 2014 avec le CNES s’agissant du volet : « Maîtrise des technologies spatiales » ;
 
-• du 6 octobre 2014 avec le CNES s’agissant du volet : « Recherche civile et militaire ».
+- du 6 octobre 2014 avec le CNES s’agissant du volet : « Recherche civile et militaire ».
 
 Les financements octroyés dans le cadre de cette action le sont intégralement sous forme de subventions. S’agissant de programmes destinés à financer, pour l’essentiel, les activités conduites en propre par le CEA et le CNES, aucun retour financier n’a été mis en place.
 
-### • Maîtrise des technologies nucléaires »
+### Maîtrise des technologies nucléaires »
 
 S’agissant du volet « Maîtrise des technologies nucléaires », doté de 1 696 M€, les dépenses ont porté sur différents projets poursuivis par la direction des applications militaires du CEA, effectués pour l’essentiel (c’est-à-dire 1 433 M€) au titre de l’année 2014 et le solde sur l’exercice 2015.
 
 Ces projets ont donné lieu à des rapports d’avancement réguliers de la part de la direction des applications militaires du CEA, qui ont été présentés et discutés dans le cadre du comité de suivi État-CEA du PIA.
 
-### • Maîtrise des technologies spatiales »
+### Maîtrise des technologies spatiales »
 
 S’agissant du volet « Maîtrise des technologies spatiale », doté de 172 M€, les dépenses ont porté sur la composante spatiale optique de la prochaine génération de satellites d’observation militaire MUSIS, dont la maîtrise d’ouvrage de la partie spatiale a été déléguée au CNES par la direction générale de l’armement.
 
 Ces travaux ont donné lieu à des rapports d’avancement réguliers de la part du CNES, présentés et discutés dans le cadre du comité de pilotage de l’action. Ces actions sont maintenant terminées.
 
-### • Recherche civile et militaire »
+### Recherche civile et militaire »
 
 S’agissant du volet « Maîtrise des technologies duales d’intérêt pour la défense », doté de 132 M€, les dépenses ont financé différents projets portés soit par le CNES, soit par le CEA.
 
@@ -3843,13 +3846,13 @@ L’action « Transition numérique de l'État et modernisation de l'action publ
 
 La gouvernance de l’action est placée sous l’autorité du SGPI. Elle s’appuie sur :
 
-• un comité de pilotage interministériel qui fixe les orientations stratégiques d’emploi des moyens financiers du fonds et soumet les décisions de financement des projets sélectionnés à l’approbation du Premier ministre.;
+- un comité de pilotage interministériel qui fixe les orientations stratégiques d’emploi des moyens financiers du fonds et soumet les décisions de financement des projets sélectionnés à l’approbation du Premier ministre.;
 
-• un comité d’experts indépendants qui examine chaque projet en fonction des critères d’éligibilité et émet un avis pour éclairer les membres du comité de pilotage ;
+- un comité d’experts indépendants qui examine chaque projet en fonction des critères d’éligibilité et émet un avis pour éclairer les membres du comité de pilotage ;
 
-• un opérateur financier et administratif du fonds, la Caisse des Dépôts et Consignations qui assure le suivi administratif et financier des ressources du fonds et effectue la publication des appels à projets ainsi que les conventionnements et paiements au bénéfice des porteurs de projets ;
+- un opérateur financier et administratif du fonds, la Caisse des Dépôts et Consignations qui assure le suivi administratif et financier des ressources du fonds et effectue la publication des appels à projets ainsi que les conventionnements et paiements au bénéfice des porteurs de projets ;
 
-• la direction interministérielle de la transformation publique (DITP) assure le secrétariat du comité de pilotage.
+- la direction interministérielle de la transformation publique (DITP) assure le secrétariat du comité de pilotage.
 
 <!-- p. 108 -->
 <!-- entete-page: 108 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
@@ -4035,15 +4038,11 @@ L’action « Fonds à l’internationalisation des PME » était dotée initial
 
 L'action « Grands défis » est à présent dotée de deux volets :
 
-• Un volet encadré par la convention du 26 décembre 2019 entre l’État et la Caisse des dépôts relative au
-
-programme d'investissements d'avenir (action « Grands défis ») et publiée au Journal officiel du 28 décembre 2019. Dans ce cadre, 500 M€ seront mobilisés afin de mettre en œuvre certaines recommandations exprimées par M. Philippe Tibi dans son rapport sur le financement des entreprises technologiques françaises. Dans la logique de ces recommandations, elle permettra principalement d'apporter des capitaux massifs, selon le principe de l'investisseur avisé, à des fonds d’investissement prenant des participations dans des sociétés technologiques cotées ou lors de leur introduction en bourse («Global Tech») afin, d’une part, de faire monter en compétences les équipes de gestion dans le secteur technologique aujourd’hui peu couvert par les gestionnaires d’actifs et, d’autre part, d’accompagner des start-up au fort potentiel de croissance dans leur développement.
+- Un volet encadré par la convention du 26 décembre 2019 entre l’État et la Caisse des dépôts relative au programme d'investissements d'avenir (action « Grands défis ») et publiée au Journal officiel du 28 décembre 2019. Dans ce cadre, 500 M€ seront mobilisés afin de mettre en œuvre certaines recommandations exprimées par M. Philippe Tibi dans son rapport sur le financement des entreprises technologiques françaises. Dans la logique de ces recommandations, elle permettra principalement d'apporter des capitaux massifs, selon le principe de l'investisseur avisé, à des fonds d’investissement prenant des participations dans des sociétés technologiques cotées ou lors de leur introduction en bourse («Global Tech») afin, d’une part, de faire monter en compétences les équipes de gestion dans le secteur technologique aujourd’hui peu couvert par les gestionnaires d’actifs et, d’autre part, d’accompagner des start-up au fort potentiel de croissance dans leur développement.
 
 D’importants travaux ont été réalisés en 2020. De nombreux fonds cotés et non cotés ont été auditionnés par le comité technique de l’initiative dont le pilotage est assuré par la DG Trésor et auquel participe le SGPI aux côtés des 20 autres investisseurs partenaires de l’initiative. Sur le segment du marché coté, objet du volet Global tech, treize fonds sont désormais labellisés par l’initiative. Chaque investisseur partenaire peut désormais procéder selon ses propres méthodes et procédures à la sélection effective des fonds labellisés. Un montant de 100 M€ est prévu pour 2022.
 
-### • Un nouveau volet dédié à la souveraineté technologique a été introduit en 2020 dans la convention à la
-
-suite du redéploiement de 150 M€ en AE autorisé dans la loi du 30 juillet 2020 de finances rectificative pour 2020 (LFR n°3). Le dispositif « French Tech souveraineté (FTS) » est encadré par la convention entre l'État et Bpifrance du 11 décembre 2020 relative au programme d'investissements d'avenir (Action : « Grands défis », volet « French Tech Souveraineté »). Il a pour objectif renforcer l’autonomie de notre pays sur des technologies d’avenir et de sécuriser le développement de futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française. A ce jour, le comité d'engagement a sélectionné 2 dossiers pour un montant total de 60 M€. Ce dernier se réunit régulièrement pour examiner l'opportunité de l'entrée en vivier des dossiers déposés. Pour rappel, ce volet constitue une préfiguration de l'ambition à développer dans le cadre du PIA 4 (action 5 du programme 424).
+- Un nouveau volet dédié à la souveraineté technologique a été introduit en 2020 dans la convention à la suite du redéploiement de 150 M€ en AE autorisé dans la loi du 30 juillet 2020 de finances rectificative pour 2020 (LFR n°3). Le dispositif « French Tech souveraineté (FTS) » est encadré par la convention entre l'État et Bpifrance du 11 décembre 2020 relative au programme d'investissements d'avenir (Action : « Grands défis », volet « French Tech Souveraineté »). Il a pour objectif renforcer l’autonomie de notre pays sur des technologies d’avenir et de sécuriser le développement de futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française. A ce jour, le comité d'engagement a sélectionné 2 dossiers pour un montant total de 60 M€. Ce dernier se réunit régulièrement pour examiner l'opportunité de l'entrée en vivier des dossiers déposés. Pour rappel, ce volet constitue une préfiguration de l'ambition à développer dans le cadre du PIA 4 (action 5 du programme 424).
 
 ### 3.3. Structurer les filières
 
@@ -4116,7 +4115,11 @@ La partie subventionnelle de l’action est dotée de 703,8 M€ (605 M€ en su
 
 (ii) État d’avancement
 
-Sa doctrine d’action comporte désormais trois volets : • « Structuration » avec un financement en subventions et avances remboursables de projets de mutualisation d’outils communs au sein d’une filière. L’objectif est de favoriser l’intégration et le travail collaboratif au sein d’une filière, en renforçant leur compétitivité et en partageant des outils matériels ou immatériels que chaque entreprise, seule, n’aurait pas les moyens d’acquérir. Ce volet est régionalisé : 81,3 M€ (enveloppe revue après redéploiements) sont dédiés à la création de fonds, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 2 M€ d’aide. Au 30 juin 2021, ce sont 75 projets portés par des entreprises, des pôles de compétitivité et des organismes de recherche qui ont été soutenus, pour un total d’aide du PIA de 33 M€. Le dispositif au niveau national a été lancé en novembre 2018 dans le cadre d'un appel à projets qui a été clôturé en janvier 2020. Cet appel à projets comporte en outre un volet destiné à soutenir la mise en place de plateformes numériques dans les filières du Conseil national de l’industrie (CNI). 7 projets sont engagés pour un montant d'aide de 24 M€. • « Modernisation » avec un financement en subventions de programmes d’accompagnement de PME et ETI. L’objectif est de faire bénéficier à 10 000 PME ou ETI industrielles d’ici 2022 d’un accompagnement par un consultant externe sur l’adoption d’une technologie « Industrie du Futur » (numérisation des procédés, impression 3D, automatisation de la production…). Le financement PIA, octroyé en partenariat avec les Conseils régionaux, permet de réduire le coût d’accès à ces accompagnements pour les entreprises avec une répartition cible des coûts entre l’entreprise (~50 %), le Conseil régional (~25 %) et l’État (~25 %). Ce second volet de la doctrine d’action a été formalisé par un l’avenant n°1 du 16 janvier 2019 à la convention du 7 avril 2017 entre l'État et Bpifrance. L’ensemble des Conseils régionaux se sont engagés dans ce partenariat, à l’exception de l’Ile de France et de la Corse. L’objectif consolidé est de déployer 7500 accompagnements sur le territoire. En raison de la crise sanitaire, la dynamique de montée en puissance du dispositif a été ralenti. 800 entreprises sont aujourd’hui engagées dans ce programme. En outre, l'appel à projets « Plateformes d’accélération vers l’industrie du futur », lancé le 14 novembre 2019 et clôturé le 11 janvier 2021, avait pour objectif le financement de plateformes physiques dédiées à l’accompagnement des PME et ETI d’un territoire donné dans l’acquisition des nouvelles technologies de l’industrie 4.0. 8 projets ont été décidés en 2021 pour un montant d'aide de 31,5 M€. Des projets sont encore en instruction approfondie. • un volet relatif au « développement de capacités industrielles de production » a été introduit par avenant n°2 du 3 août du 2020 à la convention. Ce volet permettra de financer le « Plan Batteries » ayant pour objectif de développer et industrialiser de nouvelles générations de cellules et de modules de batteries dédiées aux véhicules électriques à hauteur de 335 M€ en subventions. Il permet aussi de financer des infrastructures d’essai et de développement ou de la fabrication de produits pour faire face à la crise de la covid-19, et particulièrement la fabrication de médicaments ou de leurs principes actifs impliqués dans la prise en charge des patients covid-19. Au total sur 2020 et 2021, 17 projets ont été financés pour 165 M€ dans le cadre de cette action. Depuis février 2021, les projets sont décidés dans le cadre du volet dirigé du PIA 4 (actions 3 et 4 du programme 424).
+Sa doctrine d’action comporte désormais trois volets :
+
+- « Structuration » avec un financement en subventions et avances remboursables de projets de mutualisation d’outils communs au sein d’une filière. L’objectif est de favoriser l’intégration et le travail collaboratif au sein d’une filière, en renforçant leur compétitivité et en partageant des outils matériels ou immatériels que chaque entreprise, seule, n’aurait pas les moyens d’acquérir. Ce volet est régionalisé : 81,3 M€ (enveloppe revue après redéploiements) sont dédiés à la création de fonds, à parité avec les Conseils régionaux, pour financer les projets demandant moins de 2 M€ d’aide. Au 30 juin 2021, ce sont 75 projets portés par des entreprises, des pôles de compétitivité et des organismes de recherche qui ont été soutenus, pour un total d’aide du PIA de 33 M€. Le dispositif au niveau national a été lancé en novembre 2018 dans le cadre d'un appel à projets qui a été clôturé en janvier 2020. Cet appel à projets comporte en outre un volet destiné à soutenir la mise en place de plateformes numériques dans les filières du Conseil national de l’industrie (CNI). 7 projets sont engagés pour un montant d'aide de 24 M€.
+- « Modernisation » avec un financement en subventions de programmes d’accompagnement de PME et ETI. L’objectif est de faire bénéficier à 10 000 PME ou ETI industrielles d’ici 2022 d’un accompagnement par un consultant externe sur l’adoption d’une technologie « Industrie du Futur » (numérisation des procédés, impression 3D, automatisation de la production…). Le financement PIA, octroyé en partenariat avec les Conseils régionaux, permet de réduire le coût d’accès à ces accompagnements pour les entreprises avec une répartition cible des coûts entre l’entreprise (~50 %), le Conseil régional (~25 %) et l’État (~25 %). Ce second volet de la doctrine d’action a été formalisé par un l’avenant n°1 du 16 janvier 2019 à la convention du 7 avril 2017 entre l'État et Bpifrance. L’ensemble des Conseils régionaux se sont engagés dans ce partenariat, à l’exception de l’Ile de France et de la Corse. L’objectif consolidé est de déployer 7500 accompagnements sur le territoire. En raison de la crise sanitaire, la dynamique de montée en puissance du dispositif a été ralenti. 800 entreprises sont aujourd’hui engagées dans ce programme. En outre, l'appel à projets « Plateformes d’accélération vers l’industrie du futur », lancé le 14 novembre 2019 et clôturé le 11 janvier 2021, avait pour objectif le financement de plateformes physiques dédiées à l’accompagnement des PME et ETI d’un territoire donné dans l’acquisition des nouvelles technologies de l’industrie 4.0. 8 projets ont été décidés en 2021 pour un montant d'aide de 31,5 M€. Des projets sont encore en instruction approfondie.
+- un volet relatif au « développement de capacités industrielles de production » a été introduit par avenant n°2 du 3 août du 2020 à la convention. Ce volet permettra de financer le « Plan Batteries » ayant pour objectif de développer et industrialiser de nouvelles générations de cellules et de modules de batteries dédiées aux véhicules électriques à hauteur de 335 M€ en subventions. Il permet aussi de financer des infrastructures d’essai et de développement ou de la fabrication de produits pour faire face à la crise de la covid-19, et particulièrement la fabrication de médicaments ou de leurs principes actifs impliqués dans la prise en charge des patients covid-19. Au total sur 2020 et 2021, 17 projets ont été financés pour 165 M€ dans le cadre de cette action. Depuis février 2021, les projets sont décidés dans le cadre du volet dirigé du PIA 4 (actions 3 et 4 du programme 424).
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 115 -->
@@ -4211,70 +4214,70 @@ Cette annexe retrace les conventions entre l’État et les opérateurs relative
 
 PIA 3 • 29 décembre 2017, État/CDC, Accélération du développement des écosystèmes d'innovation performants - volet Technologies numériques ; avenant n°1 du 22 mars 2019 (Nano 2022) ; avenant n°2 du 31 décembre 2019
 
-• 29 décembre 2017, État/CDC, Territoires d’innovation pédagogique ; avenant n° 1 du 23 avril 2020
+- 29 décembre 2017, État/CDC, Territoires d’innovation pédagogique ; avenant n° 1 du 23 avril 2020
 
-• 29 décembre 2017, État/CDC, Sociétés universitaires et de recherche ; avenant n°1 du 6 mars 2019
+- 29 décembre 2017, État/CDC, Sociétés universitaires et de recherche ; avenant n°1 du 6 mars 2019
 
-• 29 décembre 2017, État/ANR, Démonstrateurs et territoires d'innovation de grande ambition - volet Nucléaire de demain
+- 29 décembre 2017, État/ANR, Démonstrateurs et territoires d'innovation de grande ambition - volet Nucléaire de demain
 
-• 29 décembre 2017, État/ADEME, Démonstrateurs et territoires d'innovation de grande ambition ; avenant n°1 du 11 juillet 2019
+- 29 décembre 2017, État/ADEME, Démonstrateurs et territoires d'innovation de grande ambition ; avenant n°1 du 11 juillet 2019
 
-• 29 décembre 2017, État/Bpifrance, Industrie du futur – volet industrie du futur développement de l’offre
+- 29 décembre 2017, État/Bpifrance, Industrie du futur – volet industrie du futur développement de l’offre
 
-• 29 décembre 2017, État/CDC, Adaptation et qualification de la main d’œuvre – volet ingénierie de formations professionnelles d’offres d’accompagnement innovante ; avenant n°1 du 22 décembre 2020
+- 29 décembre 2017, État/CDC, Adaptation et qualification de la main d’œuvre – volet ingénierie de formations professionnelles d’offres d’accompagnement innovante ; avenant n°1 du 22 décembre 2020
 
-• 28 décembre 2017, État/Bpifrance, Fonds national d'amorçage n° 2 [FNA2]
+- 28 décembre 2017, État/Bpifrance, Fonds national d'amorçage n° 2 [FNA2]
 
-• 28 décembre 2017, État/Bpifrance, Fonds national post-maturation Frontier venture, avenant n° 1 du 7 avril 2020, avenant n° 2 du 28 avril 2020, avenant n° 3 du 20 juillet 2020
+- 28 décembre 2017, État/Bpifrance, Fonds national post-maturation Frontier venture, avenant n° 1 du 7 avril 2020, avenant n° 2 du 28 avril 2020, avenant n° 3 du 20 juillet 2020
 
-• 28 décembre 2017, État/Bpifrance, Multicap croissance n°2 [MC3]
+- 28 décembre 2017, État/Bpifrance, Multicap croissance n°2 [MC3]
 
-• 22 décembre 2017, État/ANR, Grandes universités de recherche ; avenant n°1 du 4 juillet 2019
+- 22 décembre 2017, État/ANR, Grandes universités de recherche ; avenant n°1 du 4 juillet 2019
 
-• 22 décembre 2017, État/ANR, Équipements structurants pour la recherche ; avenant n°1 du 30 mars 2021
+- 22 décembre 2017, État/ANR, Équipements structurants pour la recherche ; avenant n°1 du 30 mars 2021
 
-• 15 décembre 2017, État/ADEME, Accélération du développement des écosystèmes d’innovation performants, volet transports et mobilité durable, avenant n° 1 du 27 juillet 2020
+- 15 décembre 2017, État/ADEME, Accélération du développement des écosystèmes d’innovation performants, volet transports et mobilité durable, avenant n° 1 du 27 juillet 2020
 
-• 29 novembre 2017, État/CDC, Fonds à l’internationalisation des PME ; avenant n°1 du 18 avril 2019
+- 29 novembre 2017, État/CDC, Fonds à l’internationalisation des PME ; avenant n°1 du 18 avril 2019
 
-• 21 septembre 2017, État/ANR, Programmes prioritaires de recherche
+- 21 septembre 2017, État/ANR, Programmes prioritaires de recherche
 
-• 10 mai 2017, État/CDC, Territoires d’innovation de grande ambition (TIGA), avenant n° 1 du 4 décembre 2019
+- 10 mai 2017, État/CDC, Territoires d’innovation de grande ambition (TIGA), avenant n° 1 du 4 décembre 2019
 
-• 4 mai 2017, État/ADEME, Concours d’innovation
+- 4 mai 2017, État/ADEME, Concours d’innovation
 
-• 7 avril 2017, État/Bpifrance, Accompagnement et transformation des filières ; avenant n°1 du 16 janvier 2019, avenant n° 2 du 3 août 2020
+- 7 avril 2017, État/Bpifrance, Accompagnement et transformation des filières ; avenant n°1 du 16 janvier 2019, avenant n° 2 du 3 août 2020
 
-• 7 avril 2017, État/Bpifrance, Concours d’innovation
+- 7 avril 2017, État/Bpifrance, Concours d’innovation
 
-• 21 mars 2017, État/ANR, Instituts hospitalo-universitaires 2
+- 21 mars 2017, État/ANR, Instituts hospitalo-universitaires 2
 
-• 28 février 2017, État/ADEME, convention financière ; convention portant avenant du 13 décembre 2018, avenant n°1 du 11 juillet 2019
+- 28 février 2017, État/ADEME, convention financière ; convention portant avenant du 13 décembre 2018, avenant n°1 du 11 juillet 2019
 
-• 14 février 2017, État/ANR, Nouveaux cursus à l’université ; avenant n°1 du 2 avril 2019
+- 14 février 2017, État/ANR, Nouveaux cursus à l’université ; avenant n°1 du 2 avril 2019
 
-• 14 février 2017, État/ANR, Écoles universitaires de recherche
+- 14 février 2017, État/ANR, Écoles universitaires de recherche
 
-• 2 juillet 2018, État/Bpifrance, Adaptation et qualification de la main-d'œuvre - volet French Tech ticket et diversité ; Convention du 6 septembre 2019 portant avenant n° 1
+- 2 juillet 2018, État/Bpifrance, Adaptation et qualification de la main-d'œuvre - volet French Tech ticket et diversité ; Convention du 6 septembre 2019 portant avenant n° 1
 
-• 20 décembre 2018, l'État/Bpifrance, Intégration des SATT, incubateurs et accélérateurs, avenant n° 1 du 9 décembre 2019 ; avenant n° 2 du 21 juin 2021
+- 20 décembre 2018, l'État/Bpifrance, Intégration des SATT, incubateurs et accélérateurs, avenant n° 1 du 9 décembre 2019 ; avenant n° 2 du 21 juin 2021
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 121 -->
 
-• 3 avril 2019 (convention portant avenant n°2 à la convention du 13 octobre 2010 modifiée), État/ Bpifrance, « Renforcement des pôles de compétitivité » / volet « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC)
+- 3 avril 2019 (convention portant avenant n°2 à la convention du 13 octobre 2010 modifiée), État/ Bpifrance, « Renforcement des pôles de compétitivité » / volet « Projets de recherche et développement structurants des pôles de compétitivité » (PSPC)
 
-• 26 décembre 2019 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action : « Grands défis ») ; avenant n°1 du 11 décembre 2020
+- 26 décembre 2019 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action : « Grands défis ») ; avenant n°1 du 11 décembre 2020
 
-• 7 août 2020, État / Bpifrance, action « Accompagnement et transformation des filières » - volet « Plan Batteries »)
+- 7 août 2020, État / Bpifrance, action « Accompagnement et transformation des filières » - volet « Plan Batteries »)
 
-• 11 décembre 2020, État / Bpifrance, action : « Grands défis », volet « French Tech Souveraineté »)
+- 11 décembre 2020, État / Bpifrance, action : « Grands défis », volet « French Tech Souveraineté »)
 
 ## PIA 4
 
-• Convention chapeau : Convention du 8 avril 2021 entre l'État, l'ADEME, l'Agence nationale de la recherche, la Caisse des dépôts et consignations, l'EPIC Bpifrance et la société anonyme Bpifrance encadrant les dispositions communes aux conventions relatives à la mise en œuvre du quatrième programme d'investissements d'avenir ;
+- Convention chapeau : Convention du 8 avril 2021 entre l'État, l'ADEME, l'Agence nationale de la recherche, la Caisse des dépôts et consignations, l'EPIC Bpifrance et la société anonyme Bpifrance encadrant les dispositions communes aux conventions relatives à la mise en œuvre du quatrième programme d'investissements d'avenir ;
 
-• Volet dirigé (programme 424):
+- Volet dirigé (programme 424):
 
 -Action 01 : Convention du 2 juin 2021 entre l'État et l'Agence nationale de la recherche relative au programme d'investissements d'avenir (action « Programmes et équipements prioritaires de recherche
 
@@ -4294,7 +4297,7 @@ PIA 3 • 29 décembre 2017, État/CDC, Accélération du développement des éc
 
 -Action 05 : Accélération de la croissance : conventions en cours d’élaboration.
 
-• Volet structurel (programme 425):
+- Volet structurel (programme 425):
 
 -Action 01 : convention du 2 juin 2021 entre l'État, l'Agence nationale de la recherche et la Caisse des
 

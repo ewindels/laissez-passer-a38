@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -2426,8 +2429,6 @@ Les activités suivantes sont intégrées dans le périmètre de l’entretien c
 - la poursuite de la mise en place de la Juridiction unifiée du brevet (0,50 M€) ;
 
 - le coût engendré par la hausse des effectifs (1,05 M€).
-
-•
 
 ### SUBVENTIONS AUX OPÉRATEURS
 
@@ -6587,9 +6588,9 @@ Source des données :
 
 - Pour les dépenses de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA),
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA),
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP. Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFIP ou DRFIP de l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP. Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFIP ou DRFIP de l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -7178,24 +7179,25 @@ Le financement du suivi des victimes par les associations locales se décompose 
 
 - 20,3 M€ pour :
 
-● pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, parfaire la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein de commissariats, de brigades de gendarmerie et d'hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat, s’il s’en produit ;
+- pérenniser les actions menées actuellement par les associations, accroître le nombre d’entretiens et de suivis, parfaire la couverture du territoire national (en instaurant par exemple de nouvelles permanences au sein de commissariats, de brigades de gendarmerie et d'hôpitaux) et améliorer la qualité des prises en charge par le renforcement des effectifs et le développement des compétences spécialisées, ce dont bénéficient, comme les autres victimes, les victimes d’attentat, s’il s’en produit ;
 
-● suivre spécifiquement les victimes d’acte de terrorisme : ○ en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'acte ;
+- suivre spécifiquement les victimes d’acte de terrorisme : ○ en confiant à des intervenants sociaux, à des psychologues et à des juristes le suivi, post-crise et sur le long terme, des victimes de ce type d'acte ;
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Accès au droit et à la justice Programme n° 101 195 -->
 
-○ en développant au sein de chaque cour d'appel un dispositif pluridisciplinaire d'aide aux victimes en urgence, que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de police (ce type de dépenses concerne aussi bien les victimes d'attentat que celles d'accident collectif, de violence conjugale, d'atteinte à l'intégrité physique ou d'un autre acte traumatisant) ; ○ en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant son champ de compétences (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.).
+- en développant au sein de chaque cour d'appel un dispositif pluridisciplinaire d'aide aux victimes en urgence, que ce soit sur les lieux des faits, à domicile, en hôpital ou dans les locaux de police (ce type de dépenses concerne aussi bien les victimes d'attentat que celles d'accident collectif, de violence conjugale, d'atteinte à l'intégrité physique ou d'un autre acte traumatisant) ;
+- en consolidant le réseau national de référents départementaux « actes de terrorisme » et en étendant son champ de compétences (par mise en commun de pratiques, échanges d'expériences, développement de nouveaux partenariats, etc.).
 
-● développer les dispositifs spécifiques : ○ évaluation des besoins particuliers de protection des victimes (EVVI),
+- développer les dispositifs spécifiques : ○ évaluation des besoins particuliers de protection des victimes (EVVI),
 
-○ accompagnement des victimes bénéficiant de la téléprotection des personnes en grave danger (TGD),
+- accompagnement des victimes bénéficiant de la téléprotection des personnes en grave danger (TGD),
 
-○ justice restaurative ;
+- justice restaurative ;
 
-● développer les grandes thématiques d'aide aux victimes (mineurs victimes, personnes vulnérables, victimes de violence routière, etc) ;
+- développer les grandes thématiques d'aide aux victimes (mineurs victimes, personnes vulnérables, victimes de violence routière, etc) ;
 
-● accompagner des victimes étrangères ou résidant à l'étranger pour des fais commis en France ou bien des victimes françaises pour des faits commis à l'étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’acte de terrorisme.
+- accompagner des victimes étrangères ou résidant à l'étranger pour des fais commis en France ou bien des victimes françaises pour des faits commis à l'étranger ; cet accompagnement concerne, entre autres victimes, les victimes d’acte de terrorisme.
 
 ### 2 – Interventions en faveur des associations et fédérations intervenant au niveau national – Actions de dimension nationale (1,85 M€)
 
@@ -7203,7 +7205,10 @@ Il s'agira :
 
 - de renouveler pour un an, les conventions d’objectifs conclues par le ministère de la justice avec les fédérations et les associations nationales :
 
-● qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou des comités de suivi des victimes (accidents collectifs, terrorisme), ou à des groupes de travail chargés de faire des propositions d’amélioration de l'aide aux victimes, dont l’aide aux victimes d’attentat ; ● ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’acte de terrorisme ou de celles de la radicalisation ; ● ou qui participent à des travaux de réflexion sur la prise en charge des victimes ; ● ou qui interviennent dans des domaines particuliers (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.) ;
+- qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou des comités de suivi des victimes (accidents collectifs, terrorisme), ou à des groupes de travail chargés de faire des propositions d’amélioration de l'aide aux victimes, dont l’aide aux victimes d’attentat ;
+- ou qui animent des réseaux locaux d’associations et contribuent ainsi à la diffusion des savoirs indispensables à la prise en charge des victimes d’acte de terrorisme ou de celles de la radicalisation ;
+- ou qui participent à des travaux de réflexion sur la prise en charge des victimes ;
+- ou qui interviennent dans des domaines particuliers (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.) ;
 
 - de mener des actions de modernisation de la politique d’aide aux victimes, y compris dans le domaine de la communication (communication sur les dispositifs existants, sur la justice restaurative, etc.) ;
 

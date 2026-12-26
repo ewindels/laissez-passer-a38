@@ -513,9 +513,7 @@ Le rôle du secrétariat général à la Défense nationale est orienté autour 
 
 - coordination interministérielle : il assure le secrétariat des conseils et comités de Défense et préside les instances interministérielles ;
 
-- tutelle de l’Institut des hautes études de Défense nationale
-
-(IHEDN) et coordination des enseignements de Défense ;
+- tutelle de l’Institut des hautes études de Défense nationale (IHEDN) et coordination des enseignements de Défense ;
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
@@ -2068,17 +2066,13 @@ Les dépenses de fonctionnement représentent 18 735 000 €.
 
 Ces dépenses se répartissent en 3 types de dépenses :
 
-- les prestations confiées à des prestataires extérieurs et qui concernent le traitement des réclamations des téléspectateurs
-
-(11 000 réclamations) et le contrôle du spectre, les contrôles et analyses des programmes de télévision et des radios pour un montant de 9 974 250 € soit 53% ;
+- les prestations confiées à des prestataires extérieurs et qui concernent le traitement des réclamations des téléspectateurs (11 000 réclamations) et le contrôle du spectre, les contrôles et analyses des programmes de télévision et des radios pour un montant de 9 974 250 € soit 53% ;
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 129 : Coordination du travail gouvernemental -->
 <!-- pied-page: 48 -->
 
-- les dépenses immobilières et frais liés à l’entretien des locaux pour un montant de 6 004 000 € et représentant 32% des crédits
-
-de fonctionnement. Le CSA loue 8 832 m2 de bureaux dont 1 845 m2 pour les 16 comités techniques radiophoniques et 6 987 m² situés à Paris ;
+- les dépenses immobilières et frais liés à l’entretien des locaux pour un montant de 6 004 000 € et représentant 32% des crédits de fonctionnement. Le CSA loue 8 832 m2 de bureaux dont 1 845 m2 pour les 16 comités techniques radiophoniques et 6 987 m² situés à Paris ;
 
 - les autres dépenses de fonctionnement qui couvrent les dépenses informatiques et les autres dépenses nécessaires au fonctionnement des services pour un montant de 2 756 750 € soit 15% du montant des crédits de fonctionnement.
 
@@ -3311,9 +3305,15 @@ Tableau des emplois des opérateurs – année 2004
 
 ###### 1. Les missions de l’opérateur
 
-Ses missions sont définies par le Titre Ier du décret n° 2002-49 du 10 janvier 2002 et sont plurielles : ● Le recrutement et la formation initiale des hauts fonctionnaires français constituent la mission originelle de l’ENA, qui organise elle-même les concours d’entrée à l’École, à la différence des concours d’entrée aux Instituts Régionaux d’Administration (IRA), dont la gestion est centralisée à la DGAFP. Les élèves français issus du concours suivent un cursus de 27 mois fondé sur la succession d’une année de stage de terrain, en situation professionnelle, et de quinze mois d’études à Strasbourg. ● La formation initiale couvre également le cycle international long (CIL) destiné à de jeunes fonctionnaires ou étudiants très qualifiés, totalement intégrés à une promotion de l’ENA, qui suivent la même scolarité que leurs camarades français, sur une période de 18 mois. ● Outre la formation initiale, l’ENA  offre également de nombreux  cycles de formation continue. Les cycles  de longue durée, au nombre de 3, comprennent, outre le cycle de formation de 9 mois destiné aux administrateurs civils nommés au tour extérieur (CSPF), couplé au cycle international court (CIC), ouvert à des fonctionnaires plus expérimentés, le cycle international d’administration publique (CIAP), qui s’adresse à de hauts responsables étrangers sur une période de 6 mois. Le catalogue des cycles de courte durée, comporte les modules de courte durée pour les hauts fonctionnaires français, organisés sur catalogue ou à la demande des administrations, et les cycles internationaux spécialisés d’administration publique (CISAP), sur des périodes courtes (six semaines). ● La vocation internationale est manifeste : l’école compte désormais autant d’élèves étrangers que d’élèves français dans le cadre de ses cycles de longue durée, et plus largement, chaque année, accueille plus d'un millier d'élèves et auditeurs étrangers représentant  plus d'une centaine de nationalités. Elle développe aussi une importante activité de coopération administrative internationale, plus précisément d’ingénierie administrative et de formation sur place (appels d’offres multilatéraux, en particulier). ● Elle assure une mission de recherche dans le domaine des " sciences administratives ".
+Ses missions sont définies par le Titre Ier du décret n° 2002-49 du 10 janvier 2002 et sont plurielles :
 
-● Enfin, elle  finance  les  élèves des  cycles  préparatoires aux  concours administratifs  et  soutient l’activité  de douze centres de préparation répartis sur l’ensemble du territoire. Ainsi, l’école gère près de 400 dossiers annuels de stagiaires (prise en charge administrative, rémunération, affectation dans les centres).
+- Le recrutement et la formation initiale des hauts fonctionnaires français constituent la mission originelle de l’ENA, qui organise elle-même les concours d’entrée à l’École, à la différence des concours d’entrée aux Instituts Régionaux d’Administration (IRA), dont la gestion est centralisée à la DGAFP. Les élèves français issus du concours suivent un cursus de 27 mois fondé sur la succession d’une année de stage de terrain, en situation professionnelle, et de quinze mois d’études à Strasbourg.
+- La formation initiale couvre également le cycle international long (CIL) destiné à de jeunes fonctionnaires ou étudiants très qualifiés, totalement intégrés à une promotion de l’ENA, qui suivent la même scolarité que leurs camarades français, sur une période de 18 mois.
+- Outre la formation initiale, l’ENA offre également de nombreux cycles de formation continue. Les cycles de longue durée, au nombre de 3, comprennent, outre le cycle de formation de 9 mois destiné aux administrateurs civils nommés au tour extérieur (CSPF), couplé au cycle international court (CIC), ouvert à des fonctionnaires plus expérimentés, le cycle international d’administration publique (CIAP), qui s’adresse à de hauts responsables étrangers sur une période de 6 mois. Le catalogue des cycles de courte durée, comporte les modules de courte durée pour les hauts fonctionnaires français, organisés sur catalogue ou à la demande des administrations, et les cycles internationaux spécialisés d’administration publique (CISAP), sur des périodes courtes (six semaines).
+- La vocation internationale est manifeste : l’école compte désormais autant d’élèves étrangers que d’élèves français dans le cadre de ses cycles de longue durée, et plus largement, chaque année, accueille plus d'un millier d'élèves et auditeurs étrangers représentant plus d'une centaine de nationalités. Elle développe aussi une importante activité de coopération administrative internationale, plus précisément d’ingénierie administrative et de formation sur place (appels d’offres multilatéraux, en particulier).
+- Elle assure une mission de recherche dans le domaine des " sciences administratives ".
+
+- Enfin, elle finance les élèves des cycles préparatoires aux concours administratifs et soutient l’activité de douze centres de préparation répartis sur l’ensemble du territoire. Ainsi, l’école gère près de 400 dossiers annuels de stagiaires (prise en charge administrative, rémunération, affectation dans les centres).
 
 ###### 2. L’opérateur est engagé dans une vaste réforme sur la période 2005-2006
 

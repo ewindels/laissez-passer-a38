@@ -1739,7 +1739,7 @@ Précisions : Pour l’action « aide juridictionnelle », sont comptabilisées 
 
 - contentieux des étrangers avec ou sans placement en rétention ou assignation ;
 
-- – devant la Cour nationale du droit d’asile ;
+- devant la Cour nationale du droit d’asile ;
 
 - devant la commission de séjour des étrangers ;
 

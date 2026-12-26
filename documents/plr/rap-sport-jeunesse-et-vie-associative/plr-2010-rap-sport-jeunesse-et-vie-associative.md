@@ -1129,15 +1129,11 @@ La mise en place d’une comptabilité analytique permet de renseigner depuis 20
 
 Coût moyen global des contrôles et analyses antidopage (5.2.1) : Rappel : ce n’est pas la somme pondérée des deux sous indicateurs précédents. Ce coût moyen est obtenu en prenant en compte également toutes les dépenses concernant les  activités de contrôles et d’analyses qui ne peuvent être réparties entre en et hors compétition (Exemples : les dépenses de formation des préleveurs, des personnels des départements des analyses ou des contrôles, de fonctionnement général de ces départements). Le coût moyen global obtenu pour 2010 est le suivant : 607.46 € Dont Contrôles : 144.80 €
 
-- (Coût contrôle C* Nombre de contrôles C) + (Coût contrôles HC* Nombre de contrôles HC) / Nombre total de contrôles =
-
-(137.74* 8229)+ (95.92 * 2214) / 10443 = 128.87 €.
+- (Coût contrôle C* Nombre de contrôles C) + (Coût contrôles HC* Nombre de contrôles HC) / Nombre total de contrôles = (137.74* 8229)+ (95.92 * 2214) / 10443 = 128.87 €.
 
 - Cout département des contrôles non ventilé HC ou C / Nombre total de contrôles = 166 326.64€ / 10 443 = 15.93 € Ce résultat (144.80 €) peut être obtenu également en divisant le coût total des dépenses relevant du département des contrôles (1 512 137.08M€) par le nombre de contrôles réalisés (10443). On note une très légère augmentation du coût moyen des contrôles entre 2009 et 2010, il passe de 142 € à 144 €, soit +2%. Cette hausse est très modeste au regard de l’évolution significative du nombre de contrôles hors compétition, qui passe de 1481 à 2214. L’Agence a, en effet, dans le souci de respect des capacités du laboratoire et des contraintes budgétaires, diminué le nombre de contrôles en compétition qui passe de 8646 à 8229. On notera la hausse du coût unitaire des contrôles en compétition, de 127 € à 137 € (soit, +8%) qui traduit des frais fixes importants. On remarquera la stabilité du coût unitaire des contrôles en compétition malgré la hausse du nombre de contrôles, ce qui traduit des frais variables plus élevés que pour les contrôles en compétition. Dont Analyses : 462.65 €
 
-- (Coût Analyse C * Nombre d’analyses C) + (Coût Analyse HC *Nombre d’analyses HC) / Nombre total d’analyses =
-
-(295.13* 8250)+(200.16 * 2021)/ 10 271 = 276.44 € - Coût département des analyses non ventilé HC ou C / Nombre total d’analyses = 1 912 553.44/ 10271 = 186.21 €. Ce résultat (462.65 €) peut être obtenu également en divisant le coût total des dépenses relevant du département des analyses (4.752 M€) par le nombre d’analyses réalisées (10 271). L’indicateur 5.2 ne prend pas en compte les contrôles et analyses sur les animaux. Par cohérence avec les années précédentes, le nombre d’analyses indiqué ne comprend pas les analyses spécialisées réalisées sur les mêmes échantillons que les analyses « classiques ». Pour information, cela représente : 314 analyses IRMS, 1015 EPO (urinaires et sanguins). En revanche, sont comptabilisées les analyses de profilage (145) et de recherche de l’hormone de croissance (57), et des HBOCs (26). Source des données : Agence française de lutte contre le dopage (AFLD)
+- (Coût Analyse C * Nombre d’analyses C) + (Coût Analyse HC *Nombre d’analyses HC) / Nombre total d’analyses = (295.13* 8250)+(200.16 * 2021)/ 10 271 = 276.44 € - Coût département des analyses non ventilé HC ou C / Nombre total d’analyses = 1 912 553.44/ 10271 = 186.21 €. Ce résultat (462.65 €) peut être obtenu également en divisant le coût total des dépenses relevant du département des analyses (4.752 M€) par le nombre d’analyses réalisées (10 271). L’indicateur 5.2 ne prend pas en compte les contrôles et analyses sur les animaux. Par cohérence avec les années précédentes, le nombre d’analyses indiqué ne comprend pas les analyses spécialisées réalisées sur les mêmes échantillons que les analyses « classiques ». Pour information, cela représente : 314 analyses IRMS, 1015 EPO (urinaires et sanguins). En revanche, sont comptabilisées les analyses de profilage (145) et de recherche de l’hormone de croissance (57), et des HBOCs (26). Source des données : Agence française de lutte contre le dopage (AFLD)
 
 ### INDICATEUR 5.3 : Nombre de contrôles hors compétition / nombre total de contrôles
 
@@ -1602,9 +1598,7 @@ Actions de relations internationales : AE = 0,54 M€ ; CP = 0,57 M€ Les créd
 
 - les projets relevant des programmes d’intervention annuels de la CONFEJES (0,361M€) et de la Francophonie (participation aux politiques nationales des sports, formation des cadres, développement durable) ;
 
-- la mise en œuvre d’actions de relations intergouvernementales, notamment avec le Conseil de l’Europe
-
-(0,134 M€). Participation de l’Etat au développement maîtrisé des sports de nature et au recensement des équipements sportifs (hors CPER) : AE = 0,675 M€ ; CP = 0,687 M€ Cette participation, versée par les services déconcentrés (au sein de l’enveloppe allouée dans le cadre des BOP régionaux), s’est traduite par un soutien financier :
+- la mise en œuvre d’actions de relations intergouvernementales, notamment avec le Conseil de l’Europe (0,134 M€). Participation de l’Etat au développement maîtrisé des sports de nature et au recensement des équipements sportifs (hors CPER) : AE = 0,675 M€ ; CP = 0,687 M€ Cette participation, versée par les services déconcentrés (au sein de l’enveloppe allouée dans le cadre des BOP régionaux), s’est traduite par un soutien financier :
 
 - aux acteurs (établissements publics et associations) du recensement des équipements sportifs, espaces et sites de pratiques (RES), à hauteur de 0,1 M€ ;
 
@@ -1710,9 +1704,7 @@ Ces montants ne comprennent pas le coût de la redevance à la ville de Paris.
 
 Les autres dépenses d’investissement, d’un montant de 16,557 M€ en AE et de 12,346 M€ en CP, ont porté essentiellement sur les études et travaux de rénovation et de mise en conformité des normes sanitaires et de sécurité des centres d’éducation populaire et de sport (CREPS) et des trois écoles nationales qui accueillent, notamment, des pôles des parcours d’excellence sportive. Les engagements (en AE), qui concernent en grande majorité des opérations déjà lancées lors des exercices précédents, ont visé notamment :
 
-- l’extension et le réaménagement du gymnase de Châtenay-Malabry (4 M€), - la mise en sécurité du gymnase « vert » de Strasbourg (2,06 M€), - les travaux d’isolation thermique et de rénovation électrique des logements sur le site de Chamonix de l’ENSM
-
-(1,711 M€), - la première tranche de travaux du stade des Tuffes sur le site de Prémanon de l’ENSM (1,362 M€), - les travaux du bâtiment administratif du CREPS de Pointe-à-Pitre (0,568 M€), - le traitement intérieur de l’écurie Bouchet sur le site de Saumur de l’IFCE (0,5 M€).
+- l’extension et le réaménagement du gymnase de Châtenay-Malabry (4 M€), - la mise en sécurité du gymnase « vert » de Strasbourg (2,06 M€), - les travaux d’isolation thermique et de rénovation électrique des logements sur le site de Chamonix de l’ENSM (1,711 M€), - la première tranche de travaux du stade des Tuffes sur le site de Prémanon de l’ENSM (1,362 M€), - les travaux du bâtiment administratif du CREPS de Pointe-à-Pitre (0,568 M€), - le traitement intérieur de l’écurie Bouchet sur le site de Saumur de l’IFCE (0,5 M€).
 
 Les principales dépenses (en CP) ont été effectuées au profit des CREPS de Châtenay-Malabry (4,814 M€ pour le gymnase et des travaux de sécurité), Pointe-à-Pitre (1,973 M€ pour la rénovation du bâtiment administratif prévu au CPER et le centre médico-sportif), Reims (2,039 M€ pour le complexe dojo-escrime, la réfection de chambres et la halle d’athlétisme), Vichy (1,174 M€ pour les hébergements et la mise en accessibilité) et Strasbourg (1,124 M€ pour un gymnase et divers travaux de sécurité). En outre, des subventions pour charges de service public ont été versées aux CREPS (à hauteur de 3,295 M€) pour la réalisation de divers travaux dont ils ont assuré la maîtrise d’ouvrage (cf. rubrique « dépenses de fonctionnement » de l’action 02 du présent RAP). Ce poste budgétaire a bénéficié du rattachement du fonds de concours alimenté par des collectivités locales partenaires participant aux travaux sous maîtrise d’ouvrage de l’État réalisés dans certains CREPS (2,072 M€ en CP uniquement).
 
@@ -1779,9 +1771,7 @@ Sécurité de l’usager et actions diverses : AE = 0,361 M€ ; CP = 0,304 M€
 <!-- p. 59 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
-- le financement de la réalisation d’enquêtes ; en 2010 une enquête sur l’homophobie dans le sport a ainsi été menée
-
-(0,019 M€) ;
+- le financement de la réalisation d’enquêtes ; en 2010 une enquête sur l’homophobie dans le sport a ainsi été menée (0,019 M€) ;
 
 - le financement par les services déconcentrés de prestations dans les domaines de la santé, du suivi médical des sportifs, du contrôle des conditions de pratique et d’encadrement des activités physiques et sportives ainsi que de la prévention et de la lutte contre les incivilités et la violence dans le sport (0,19 M€);
 
@@ -2444,17 +2434,13 @@ En ce qui concerne le financement octroyé par le ministère, 22,9 M€ ont ét�
 
 - des subventions supplémentaires liées aux conséquences de l’incendie de la piscine - location et frais annexes de la piscine provisoire - (+0,2M€) ;
 
-- les subventions accordées à l’établissement dans la cadre de sa nouvelle compétence en matière de recherche
-
-(+0,3 M€ financés par redéploiement de crédits imputés initialement en titre 6).
+- les subventions accordées à l’établissement dans la cadre de sa nouvelle compétence en matière de recherche (+0,3 M€ financés par redéploiement de crédits imputés initialement en titre 6).
 
 L’écart constaté entre le financement de l’État et le compte financier de l’établissement s’explique par un traitement d’une partie des subventions relatives à certaines opérations pluriannuelles (recherche, activités de l’IRMES…) en ressources affectées et donc imputées en « autres subventions » dans le compte financier de l’INSEP (0,8 M€).
 
 S’agissant du compte financier de l’établissement, le résultat est excédentaire en 2010 de 1,1 M€ (contre 0,9 M€ en 2009). Les différences entre le budget prévisionnel et le compte financier concernent essentiellement :
 
-- Une augmentation significative des ressources propres à hauteur de 1,3 M€ : inscriptions des sportifs en pôles
-
-(+0,6 M€), locations des installations et accueil de stages sportifs (+0,5 M€), centre de santé (+0,1 M€) et activité de formation (+0,1 M€) ;
+- Une augmentation significative des ressources propres à hauteur de 1,3 M€ : inscriptions des sportifs en pôles (+0,6 M€), locations des installations et accueil de stages sportifs (+0,5 M€), centre de santé (+0,1 M€) et activité de formation (+0,1 M€) ;
 
 - Une augmentation des dépenses de personnel à hauteur de 0,2 M€ qui a été cependant limitée compte tenu de la mise en place progressive, durant l’année 2010, des nouvelles missions de l’établissement ayant un impact sur le plan de recrutement de l’établissement ;
 
@@ -3489,9 +3475,7 @@ L’action 2 « Promotion des actions et expérimentations en faveur de la jeune
 
 - Sous-action « information des jeunes » : + 1,110 M€ en AE (+ 12,9%) et 1,096 M€ en CP (+ 12,8%). L’augmentation est liée, en particulier à une subvention supplémentaire exceptionnelle au CIDJ ;
 
-- Sous-action « prise d’initiative et participation des jeunes » : + 1,062 M€ en AE (+ 29,9 %) et 1,113 M€ en CP
-
-(+ 31,4%), augmentation liée à Envie d’agir au niveau local ;
+- Sous-action « prise d’initiative et participation des jeunes » : + 1,062 M€ en AE (+ 29,9 %) et 1,113 M€ en CP (+ 31,4%), augmentation liée à Envie d’agir au niveau local ;
 
 - Sous-action « accès à des loisirs de qualité » : - 1,086 M€ en AE (- 6 %) et – 0,968 M€ en CP (- 5,4%), du fait de la réserve de précaution ;
 
@@ -3521,9 +3505,7 @@ CP (+ 166,3%) - la variation est importante mais la somme faible ;
 
 AE et CP (- 13,1%) ;
 
-- Sous-action « accompagnement de l’emploi, formation et professionnalisation de l’encadrement » : - 0,378 M€ en AE
-
-(- 12,6%) et - 0,377 M€ en CP (- 12,6%) ;
+- Sous-action « accompagnement de l’emploi, formation et professionnalisation de l’encadrement » : - 0,378 M€ en AE (- 12,6%) et - 0,377 M€ en CP (- 12,6%) ;
 
 - Sous-action « certification et VAE » : - 0,293 M€ en AE (-36,6%) et 0,289 M€ en CP (- 36,1%).
 
@@ -4372,9 +4354,7 @@ Modalités de déversement
 
 En déversement externe, le programme 163 « Jeunesse et vie associative » bénéficie de la contribution des programmes suivants :
 
-- le 210 « Conduite et pilotage des politiques du sport, de la jeunesse et de la vie associative » pour un montant de 88,7 M€ en dépenses directes
-
-(90,0 M€ en coûts complet), constitué principalement par des dépenses de personnel ;
+- le 210 « Conduite et pilotage des politiques du sport, de la jeunesse et de la vie associative » pour un montant de 88,7 M€ en dépenses directes (90,0 M€ en coûts complet), constitué principalement par des dépenses de personnel ;
 
 - le 309 « Entretien des bâtiments de l’Etat » pour un montant de 0,44 M€ ;
 
@@ -5359,9 +5339,7 @@ Les mesures catégorielles 2010 ont porté exclusivement sur des mesures indemni
 
 - d'une part, le versement de primes pérennes liées à la revalorisation des textes indemnitaires relatifs aux inspecteurs de la jeunesse et des sports, aux conseillers techniques et pédagogiques supérieurs, aux professeurs de sport et aux conseillers d'éducation populaire et de jeunesse pour un montant total de 1,224 M€ et à la revalorisation de l'indemnité d'administration et de technicité (IAT) et de l'indemnité forfaitaire pour travaux supplémentaires versés aux personnels administratifs et techniques pour un montant de 1,18 M€ ;
 
-- d'autre part, le versement d'un reliquat indemnitaire exceptionnel pour les agents affectés en administration centrale
-
-(0,48 M€) et la modulation indemnitaire intervenue pour les personnels d'inspection et les personnels techniques et pédagogiques des services territoriaux (1,28 M€).
+- d'autre part, le versement d'un reliquat indemnitaire exceptionnel pour les agents affectés en administration centrale (0,48 M€) et la modulation indemnitaire intervenue pour les personnels d'inspection et les personnels techniques et pédagogiques des services territoriaux (1,28 M€).
 
 ### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 

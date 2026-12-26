@@ -3071,9 +3071,7 @@ Ce programme se singularise par le poids très important des dépenses obligatoi
 
 ## OBJECTIF 1 : Contribuer à l’éducation sexuelle et affective des enfants
 
-- INDICATEUR 1.1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse
-
-(IVG)/population des femmes de 15-17 ans.
+- INDICATEUR 1.1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse (IVG)/population des femmes de 15-17 ans.
 
 ## OBJECTIF 2 : Favoriser le maintien des relations entre enfants et parents en cas de rupture conjugale conflictuelle, en développant le recours à la médiation familiale
 
@@ -4222,9 +4220,7 @@ Le programme 157 Handicap et Dépendance recouvre le champ des actions destinée
 
 - INDICATEUR 2.2 : Proportion de personnes handicapées passant d’un Centre d’Aide par le Travail (CAT) vers le milieu ordinaire (via une mise à disposition ou directement) ou une entreprise adaptée - INDICATEUR 2.3 : Part de la rémunération directe (y compris compléments de rémunération) dans la rémunération totale des travailleurs employés en Centre d’Aide par le Travail (CAT).
 
-- INDICATEUR 2.4 : Pourcentage de conventions de mise à disposition de travailleurs de centre d’aide par le travail
-
-(CAT) vers le milieu ordinaire
+- INDICATEUR 2.4 : Pourcentage de conventions de mise à disposition de travailleurs de centre d’aide par le travail (CAT) vers le milieu ordinaire
 
 ## OBJECTIF 3 : Accompagner le retour vers l’emploi pour développer la part du revenu du travail dans les ressources des allocataires de l’allocation adultes handicapés (AAH)
 

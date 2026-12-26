@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets associés à chaque action du programme, obtenus après définition d’un modèle analytique propre à l’exercice d’analyse des coûts. L’intégration au PAP 2014 de la comptabilité d’analyse des coûts dans le système financier de l’État, CHORUS, a conduit, en outre, à revoir l’ensemble des modèles.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -498,11 +502,11 @@ Les crédits de personnels et de fonctionnement non déversés au titre des agen
 
 ### Déversements extérieurs sortants
 
-— Mission « Travail et emploi » (programmes 102, 103 et 111)
+- Mission « Travail et emploi » (programmes 102, 103 et 111)
 
 Les crédits déversés par le programme 124 vers les programmes 102, 103 et 111 correspondent à des crédits de personnels de l’inspection générale des affaires sociales, du secrétariat général, du haut fonctionnaire de défense et de sécurité et de la délégation aux affaires européennes et internationales. Le montant a été calculé à partir de la quotité de temps que ces services consacrent au secteur « travail et emploi ». Par ailleurs, le programme 124 déverse sur le programme 111 des crédits de subvention versés à l’organisation internationale du travail.
 
-— Mission « Immigration, asile et intégration » (programmes 303 et 104), mission « Politique des territoires » (programme 147) et mission « Égalité des territoires et logement » (programmes 135 et 177)
+- Mission « Immigration, asile et intégration » (programmes 303 et 104), mission « Politique des territoires » (programme 147) et mission « Égalité des territoires et logement » (programmes 135 et 177)
 
 Les crédits du programme 124 ont été déversés sur les programmes 303, 104, 147, 135 et 177 au prorata de la répartition sur ces cinq programmes des ETPT du plafond d’emplois ministériel 2017 inscrit sur le programme 124. La répartition des ETPT entre ces programmes a été effectuée à partir des résultats de l’enquête activités, précédemment citée, menée en 2015 dans les services déconcentrés.
 
@@ -1460,23 +1464,15 @@ En complément de ce nouveau dispositif d’intervention européen qui impose la
 
 Le montant consacré à l’aide alimentaire en 2017 est de 42,42 M€ (AE=CP) et se décompose de la manière suivante :
 
-—  Contribution de la France au FEAD : 12,58 M€ en complément de la contribution de l’Union européenne dont le
+- Contribution de la France au FEAD : 12,58 M€ en complément de la contribution de l’Union européenne dont le montant s’élève à 71,27 M€ en 2017 (l’UE applique chaque année un taux d’augmentation de 2 % de l’enveloppe annuelle). C’est donc un montant total de 83,85 M€ qui est consacré à l’aide alimentaire au travers du FEAD. Il s’agit ainsi de financer l’achat de denrées qui sont réalisés par FranceAgriMer, établissement public administratif, au profit des associations têtes de réseaux nationales habilitées à mettre en œuvre l’aide alimentaire et retenues pour bénéficier des denrées achetées au moyen des crédits européens. FranceAgriMer réalise à cette fin des appels d’offres.
 
-montant s’élève à 71,27 M€ en 2017 (l’UE applique chaque année un taux d’augmentation de 2 % de l’enveloppe annuelle). C’est donc un montant total de 83,85 M€ qui est consacré à l’aide alimentaire au travers du FEAD. Il s’agit ainsi de financer l’achat de denrées qui sont réalisés par FranceAgriMer, établissement public administratif, au profit des associations têtes de réseaux nationales habilitées à mettre en œuvre l’aide alimentaire et retenues pour bénéficier des denrées achetées au moyen des crédits européens. FranceAgriMer réalise à cette fin des appels d’offres.
+- Épiceries sociales : 8,23 M€. Le Gouvernement a décidé d’appliquer le même taux de progression à cette enveloppe que celui appliqué au FEAD. L’objectif est en effet d’assurer l’achat de denrées pour les épiceries sociales qui ne peuvent bénéficier du programme européen compte tenu du principe de gratuité de distribution instauré par le FEAD. Les achats de denrées sont soit réalisés par FranceAgriMer pour le compte des associations, soit directement par les associations.
 
-—  Épiceries sociales : 8,23 M€. Le Gouvernement a décidé d’appliquer le même taux de progression à cette enveloppe que celui appliqué au FEAD. L’objectif est en effet d’assurer l’achat de denrées pour les épiceries sociales qui ne peuvent bénéficier du programme européen compte tenu du principe de gratuité de distribution instauré par le FEAD. Les achats de denrées sont soit réalisés par FranceAgriMer pour le compte des associations, soit directement par les associations.
+- Aide alimentaire nationale : 4,56 M€. Cette dotation intègre les subventions aux têtes de réseau associatives nationales pour une partie de leur fonctionnement et notamment l’animation de leur réseau, la formation des salariés et des bénévoles : Secours Populaire, Croix Rouge, Restos du cœur, Réseau Cocagne…
 
-—  Aide alimentaire nationale : 4,56 M€. Cette dotation intègre les subventions aux têtes de réseau associatives
+- Aide alimentaire déconcentrée : 14,88 M€ qui vise d’une part la mise en œuvre de la distribution de l’aide alimentaire dans les conditions d’hygiène et de sécurité réglementaire et d’autre part la mise en œuvre de l’accueil des demandeurs d’asile avec le renforcement des capacités du dispositif national de l’aide alimentaire.
 
-nationales pour une partie de leur fonctionnement et notamment l’animation de leur réseau, la formation des salariés et des bénévoles : Secours Populaire, Croix Rouge, Restos du cœur, Réseau Cocagne…
-
-—  Aide alimentaire déconcentrée : 14,88 M€ qui vise d’une part la mise en œuvre de la distribution de l’aide
-
-alimentaire dans les conditions d’hygiène et de sécurité réglementaire et d’autre part la mise en œuvre de l’accueil des demandeurs d’asile avec le renforcement des capacités du dispositif national de l’aide alimentaire.
-
-—  Subvention pour charge de service public versée à FranceAgriMer : 2,17 M€ au titre de la compensation de
-
-charge de service public en tant qu’organisme intermédiaire dans le système de gestion du FEAD.
+- Subvention pour charge de service public versée à FranceAgriMer : 2,17 M€ au titre de la compensation de charge de service public en tant qu’organisme intermédiaire dans le système de gestion du FEAD.
 
 L’ensemble de ces financements contribue à assurer la mise à disposition d’une aide alimentaire à plus de quatre millions de personnes.
 
@@ -4469,9 +4465,7 @@ Cette baisse résulte de plusieurs facteurs : a) Un effort de maîtrise des effe
 
 - extension en année pleine du schéma d’emplois 2016 sur 2017 : -85 ETPT
 
-- impact du schéma d’emplois 2017 sur 2017 : -53 ETPT
-
-b) Une correction technique de +13 ETPT au titre de l’actualisation, par rapport à la LFI 2016, de l’extension en année pleine du schéma d’emplois 2016 ;
+- impact du schéma d’emplois 2017 sur 2017 : -53 ETPT b) Une correction technique de +13 ETPT au titre de l’actualisation, par rapport à la LFI 2016, de l’extension en année pleine du schéma d’emplois 2016 ;
 
 c) Le solde des transferts d’emplois sortants et entrants (+3 ETPT).
 
@@ -4610,11 +4604,11 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus |  |  |
 <!-- /tableau -->
 
-— CAS Pensions : Les taux des contributions employeurs au compte d’affectation spéciale « Pensions » pour 2017 demeurent inchangés par rapport à ceux fixés pour 2016 (74,28 % pour les pensions de retraite des personnels civils, 126,07 % pour celles des militaires et 0,32 % pour le financement des allocations temporaires d’invalidité). L’augmentation de la contribution au CAS Pensions entre 2016 et 2017 (+3,9 M€) résulte notamment de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) et de la poursuite de la mise en œuvre de la loi n°2012-347 du 12 mars 2012 relative à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique.
+- CAS Pensions : Les taux des contributions employeurs au compte d’affectation spéciale « Pensions » pour 2017 demeurent inchangés par rapport à ceux fixés pour 2016 (74,28 % pour les pensions de retraite des personnels civils, 126,07 % pour celles des militaires et 0,32 % pour le financement des allocations temporaires d’invalidité). L’augmentation de la contribution au CAS Pensions entre 2016 et 2017 (+3,9 M€) résulte notamment de la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) et de la poursuite de la mise en œuvre de la loi n°2012-347 du 12 mars 2012 relative à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique.
 
-— CNAF : Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires rémunérés par le programme est estimé à 16,7 M€ en 2017.
+- CNAF : Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires rémunérés par le programme est estimé à 16,7 M€ en 2017.
 
-— FNAL : Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est estimé à 1,7 M€ en 2017.
+- FNAL : Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est estimé à 1,7 M€ en 2017.
 
 ### ÉLÉMENTS SALARIAUX
 

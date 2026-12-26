@@ -44,15 +44,16 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d’affectation spéciale, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
-— présentation stratégique du PAP du programme ; — objectifs et indicateurs de performances du programme ;
+- présentation stratégique du PAP du programme ;
+- objectifs et indicateurs de performances du programme ;
 
-### – la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
+- la justification au premier euro (JPE) des crédits proposés pour chaque action de chacun des programmes.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -714,26 +715,26 @@ L’État peut également procéder à des opérations en capital dans deux autr
 | Total | 6 390 000 000 | 6 390 000 000 |
 <!-- /tableau -->
 
-### — Refondation de la filière nucléaire et accompagnement d’EDF dans sa stratégie de développement
+- Refondation de la filière nucléaire et accompagnement d’EDF dans sa stratégie de développement
 
 Cette action a vocation à retracer les dépenses qui seront engagées en 2017 en faveur de la refondation de la filière nucléaire, via une augmentation de capital d’AREVA, sous réserve de l’accord de la Commission européenne, ainsi que de l’accompagnement d’EDF dans sa stratégie de développement, également par le biais d’une augmentation de capital à laquelle l’État souscrira.
 
-### — Augmentation de capital du Laboratoire français du Fractionnement et de Biotechnologies (LFB)
+- Augmentation de capital du Laboratoire français du Fractionnement et de Biotechnologies (LFB)
 
 Afin de financer le développement du Laboratoire français du Fractionnement et de Biotechnologies (LFB), l’État a souscrit en octobre 2015 à une augmentation de capital de 230 M€, dont le premier versement est intervenu lors de la souscription pour un montant de 60 M€. Le reliquat sera versé progressivement de 2016 à 2018, avec un versement prévu de 90 M€ en 2017. Cette augmentation de capital concrétise le soutien de l’État à la stratégie de développement du LFB dans les médicaments plasmatiques et dans les biotechnologies.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### — Souscription au capital de la Société pour le Logement Intermédiaire (SLI)
+- Souscription au capital de la Société pour le Logement Intermédiaire (SLI)
 
 Pour atteindre l’objectif fixé par le Président de la République de construire 25 000 logements intermédiaires, l’État a créé une société à prépondérance immobilière à capital variable (SPPICAV) dénommé « Société pour le Logement Intermédiaire ». En 2015, l’État a souscrit au capital de la SLI à hauteur de 750 M€ afin de permettre la création de 13 000 logements intermédiaires au cours des 5 prochaines années. Un montant de 7,1 M€ a été versé en 2015 ainsi que 2,8 M€ en 2016 à la date d’élaboration du PAP 2017. Les prochains versements seront réalisés en fonction des besoins de la SLI.
 
-### — Opérations concernant les banques multilatérales de développement
+- Opérations concernant les banques multilatérales de développement
 
 La France a pris l’engagement en 2011 de contribuer aux recapitalisations de plusieurs banques multilatérales de développement, engagement qui porte à la fois sur le montant des actions à souscrire et sur un calendrier de versement impératif. En 2017, les versements qui doivent encore être effectués concernent la Banque africaine de développement et la Banque ouest africaine de développement à hauteur de 15 M€. Par ailleurs, la France a décidé de participer au capital de la Banque asiatique d’investissement dans les infrastructures (dénommée AIIB – Asian Infrastructure Investment Bank) à hauteur de 675,12 MUSD, versés en 5 tranches : après le versement de deux premières tranches en 2016, il est prévu de verser la troisième tranche de 135,02 MUSD en 2017. La France a également décidé de participer à l’augmentation de capital de la Société interaméricaine d’investissement (SII), guichet en charge du secteur privé du groupe de la Banque interaméricaine de développement pour un montant total de 11,4 MUSD sur la période 2017-2022. Un premier versement à hauteur de 5,05 MUSD est prévu en 2017. Enfin, il est prévu de participer à l’augmentation de capital de la Banque de développement des États de l’Afrique centrale (BDEAC) à hauteur de 3,7 M€ dont 1,233 M€ seront versés en 2017.
 
-### — Renforcement des fonds propres de l’Agence française de développement (AFD)
+- Renforcement des fonds propres de l’Agence française de développement (AFD)
 
 Le compte d’affectation spéciale « Participations financières de l’État » sera mobilisé pour contribuer au renforcement des fonds propres de l’AFD, rendu nécessaire par l’entrée en vigueur des règles de « Bâle III » transcrites en droit de l’Union européenne par la directive CRD4 et le règlement CRR du 26 juin 2013. Conformément au courrier du 28 mars 2014 adressé à l’AFD par le ministre de l’économie et des finances, dans lequel l’État s’engageait à souscrire à 840 M€ de titres de fonds propres additionnels de catégorie 1 (« Additional Tier1 ») à émettre par l’AFD en trois tranches annuelles en 2015, 2016 et 2017 ; 560 M€ de titres de dette perpétuelle ont été souscrits en 2015 et 2016. En 2017, comme pour les tranches souscrites en 2015 et 2016, les titres prendront la forme d’obligations perpétuelles rémunérées au taux de la ressource à condition spéciale du compte de concours financiers « Prêts aux États étrangers », et le montant indicatif de l’émission s’élèvera à 280 M€.
 

@@ -50,8 +50,6 @@ MME MATHILDE HIGNET ET M. BASTIEN MARCHIVE
 
 Députés.
 
-—
-
 <!-- p. 3 -->
 <!-- entete-page: — 3 — -->
 
@@ -251,7 +249,7 @@ Une circulaire relative à la mise en œuvre de la réforme vers le « zéro art
 
 - « une trajectoire de sobriété foncière progressive et territorialisée » : il est notamment précisé que les documents d’urbanisme élaborés ou modifiés avant l’entrée en vigueur des Sraddet révisés pour inclure les objectifs du ZAN mais qui sont compatibles avec ceux-ci n’ont pas à être modifiés à nouveau ;
 
-# – « faire preuve de souplesse en accompagnant les territoires dans la mise en œuvre de la réforme »
+- « faire preuve de souplesse en accompagnant les territoires dans la mise en œuvre de la réforme »
 
 - des formations sont prévues, tant pour les services de l’État que pour les collectivités. Il est aussi rappellé que tous les documents mis à disposition (guide synthétique, quatre fascicules interprétatifs) ainsi que l’existence d’un portail de l’artificialisation (3) ;
 
@@ -378,7 +376,7 @@ S’agissant des compétences de cette commission :
 
 - lorsqu’est prescrite une évolution du Sraddet, du SAR, du Sdrif ou du Padduc qui a des conséquences sur les objectifs de lutte contre l’artificialisation des sols, la conférence peut, dans un délai de 3 mois, transmettre à l’autorité compétente une proposition sur ces objectifs régionaux ;
 
-# – cette commission doit établir un bilan de la mise en œuvre des objectifs de réduction de l’artificialisation des sols ;
+- cette commission doit établir un bilan de la mise en œuvre des objectifs de réduction de l’artificialisation des sols ;
 
 - chaque conférence régionale doit remettre au Parlement, au cours du premier semestre 2027, un rapport sur le niveau de consommation foncière et sur les résultats obtenus en matière de réduction de l’artificialisation des sols, au regard des objectifs régionaux qui auront été fixés.
 
@@ -536,9 +534,7 @@ Le ministère de la transition écologique et de la cohésion des territoires on
 
 - une circulaire du 17 août 2023 a été adressée aux préfets de région afin qu’ils transmettent aux services de l’État, à l’automne 2023, leurs propositions de PENE présentant un intérêt général majeur ;
 
-- un projet d’arrêté a été transmis aux présidents de conseil régional le 21 décembre 2023 (celui ayant été diffusé par voie de presse), avec une demande de réponse sur cette liste dans un délai de deux mois, soit avant le 21 février 2024. Ce projet contient deux listes. Une première liste recense les PENE ayant un intérêt général majeur et qui emportent de manière certaine une consommation effective d’ENAF, chiffrée, sur la période 2021-2031. Le ministère précise que « les préfets et la direction de l’habitat, de l’urbanisme et des paysages (DHUP) ont pris en compte les références administratives relatives au projet (décision, autorisation, acte...) permettant d’apprécier la matérialisation du projet, son calendrier et son niveau d’avancement ». L’autre liste, établie à titre indicatif, concerne des projets dont la caractérisation de PENE ou de PENE présentant un intérêt général majeur
-
-(1) Contexte, ZAN : ce qu’il faut retenir de la liste des projets les plus artificialisants de France, 19 janvier 2024.
+- un projet d’arrêté a été transmis aux présidents de conseil régional le 21 décembre 2023 (celui ayant été diffusé par voie de presse), avec une demande de réponse sur cette liste dans un délai de deux mois, soit avant le 21 février 2024. Ce projet contient deux listes. Une première liste recense les PENE ayant un intérêt général majeur et qui emportent de manière certaine une consommation effective d’ENAF, chiffrée, sur la période 2021-2031. Le ministère précise que « les préfets et la direction de l’habitat, de l’urbanisme et des paysages (DHUP) ont pris en compte les références administratives relatives au projet (décision, autorisation, acte...) permettant d’apprécier la matérialisation du projet, son calendrier et son niveau d’avancement ». L’autre liste, établie à titre indicatif, concerne des projets dont la caractérisation de PENE ou de PENE présentant un intérêt général majeur (1) Contexte, ZAN : ce qu’il faut retenir de la liste des projets les plus artificialisants de France, 19 janvier 2024.
 
 <!-- p. 26 -->
 <!-- entete-page: — 26 — -->
@@ -710,9 +706,7 @@ Le décret n° 2023-1097 précité apporte certaines précisions sur les modalit
 
 - il est explicitement indiqué que le fascicule des règles générales du Sraddet pourra réserver une part de consommation d’espaces ou d’artificialisation des sols pour des projets d’envergure régionale (2) ;
 
-- une part d’artificialisation peut être réservée, au niveau régional, pour une liste de projets de construction ou d’extension de constructions ou installations nécessaires aux exploitations agricoles, lorsqu’ils contribuent aux objectifs et orientations prévus dans le schéma directeur régional des exploitations agricoles. Conjugué à la mention du maintien et du développement des activités agricoles au titre des enjeux à prendre en compte dans le rapport du Sraddet pour décliner les objectifs du ZAN (3), ce point permet de répondre à certaines attentes exprimées lors
-
-(1) (i) du 7° du III de l’article 194 de la loi « Climat et résilience ». (2) 3° du II de l’art. R. 4251-8-1 CGCT. (3) 6° du I de l’art. R. 4251-3 CGCT.
+- une part d’artificialisation peut être réservée, au niveau régional, pour une liste de projets de construction ou d’extension de constructions ou installations nécessaires aux exploitations agricoles, lorsqu’ils contribuent aux objectifs et orientations prévus dans le schéma directeur régional des exploitations agricoles. Conjugué à la mention du maintien et du développement des activités agricoles au titre des enjeux à prendre en compte dans le rapport du Sraddet pour décliner les objectifs du ZAN (3), ce point permet de répondre à certaines attentes exprimées lors (1) (i) du 7° du III de l’article 194 de la loi « Climat et résilience ». (2) 3° du II de l’art. R. 4251-8-1 CGCT. (3) 6° du I de l’art. R. 4251-3 CGCT.
 
 <!-- p. 32 -->
 <!-- entete-page: — 32 — -->
@@ -787,9 +781,7 @@ L’article 5 de la loi ZAN permet de prendre en compte les spécificités des c
 
 - premièrement, la fixation des objectifs chiffrés de lutte contre l’artificialisation des sols dans ces documents doit tenir compte des enjeux d’adaptation et de recomposition spatiale du territoire pour les communes concernées par le recul du trait de côte ;
 
-- deuxièmement, pour l’atteinte de ces objectifs, peuvent être considérées comme désartificialisées les surfaces artificialisées, soumises au recul du trait de côte à l’horizon de 30 ans, lorsque ces surfaces ont vocation à être renaturées dans le cadre d’un projet de recomposition spatiale du littoral. Si cette renaturation n’a
-
-(1) Article R. 4251-8-1 du CGCT et art. R. 141-6-1 du code de l’urbanisme.
+- deuxièmement, pour l’atteinte de ces objectifs, peuvent être considérées comme désartificialisées les surfaces artificialisées, soumises au recul du trait de côte à l’horizon de 30 ans, lorsque ces surfaces ont vocation à être renaturées dans le cadre d’un projet de recomposition spatiale du littoral. Si cette renaturation n’a (1) Article R. 4251-8-1 du CGCT et art. R. 141-6-1 du code de l’urbanisme.
 
 <!-- p. 35 -->
 <!-- entete-page: — 35 — -->

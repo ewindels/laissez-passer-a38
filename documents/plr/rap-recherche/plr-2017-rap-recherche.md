@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -4304,9 +4310,7 @@ Les crédits prévus sur cette action au titre des subventions pour charges de s
 
 - Renforcer les capacités de gouvernance, de pilotage et de gestion de l’activité universitaire : 7,5 M€
 
-- 5,7 M€ pour l’organisation du Conseil National des Universités, - 0,8 M€ pour la mise en place d’une enquête sur l’insertion professionnelle des diplômés de master et au titre du fonctionnement de diverses instances, - 0,6 M€ pour l’admission post-bac versés à l’INP de Toulouse, - 0,3 M€ pour le fonctionnement de la coordination de la formation continue, - 0,1 M€ pour l’atelier inter établissements de productique et pôle de ressources informatiques pour
-
-la mécanique (AIP PRIMECA) versés à l’université de technologie de Compiègne
+- 5,7 M€ pour l’organisation du Conseil National des Universités, - 0,8 M€ pour la mise en place d’une enquête sur l’insertion professionnelle des diplômés de master et au titre du fonctionnement de diverses instances, - 0,6 M€ pour l’admission post-bac versés à l’INP de Toulouse, - 0,3 M€ pour le fonctionnement de la coordination de la formation continue, - 0,1 M€ pour l’atelier inter établissements de productique et pôle de ressources informatiques pour la mécanique (AIP PRIMECA) versés à l’université de technologie de Compiègne
 
 - Accompagner les établissements dans leur autonomie et l’organisation des concours : 10,6 M€
 
@@ -9482,9 +9486,7 @@ Le montant des crédits votés en LFI 2017 à destination des opérateurs était
 
 - IRD: 43,790 M€,
 
-- IRSTEA: 9,656 M€,
-
-et 776,068 M€ en CP :
+- IRSTEA: 9,656 M€, et 776,068 M€ en CP :
 
 - BRGM : 8,629 M€,
 
@@ -9580,9 +9582,7 @@ Les crédits finalement versés aux opérateurs en 2017 au titre des dépenses d
 
 - CEA : 97,087 M€,
 
-- GENOPOLE : 2,826 M€,
-
-et 1 143,442 M€ en CP :
+- GENOPOLE : 2,826 M€, et 1 143,442 M€ en CP :
 
 - CNRS : 560,724 M€,
 
@@ -9854,9 +9854,7 @@ Le montant des crédits votés à destination des organisations internationales 
 
 - TGIR ILL : 29 392 M€.
 
-- TGIR ESS : 47,190 M€
-
-et 242,806 en CP :
+- TGIR ESS : 47,190 M€ et 242,806 en CP :
 
 - CERN : 96,324 M€,
 
@@ -9878,11 +9876,9 @@ Les crédits des TGIR ILL, ESS et ESRF ont été portés par le CNRS et le CEA s
 
 - TGIR ILL : 29,506 M€
 
-- TGIR ESS : 47,131 M€
+- TGIR ESS : 47,131 M€ et 339,424 M€ en CP :
 
-et 339,424 M€ en CP :
-
-- – CERN : 149,544 M€,
+- CERN : 149,544 M€,
 
 - ITER : 105,120 M€.
 
@@ -16415,13 +16411,13 @@ La consommation 2017 comprend un montant de 150 000 € transféré à l’I2EN 
 
 ### Nucléaire civil : Consommation 2017 = 393,1 M€
 
-### • Réacteur Jules Horowitz (RJH) (67,6 M€)
+### Réacteur Jules Horowitz (RJH) (67,6 M€)
 
 Le Réacteur Jules Horowitz (RJH), en cours de construction au centre de Cadarache, sera dédié aux études sous irradiation des combustibles et des matériaux pour différentes générations de réacteurs nucléaires. En outre, il assurera une part importante de la production européenne de radioéléments pour le secteur médical.
 
 L’année 2017 a été caractérisée par la fin du gros œuvre avec la fermeture de la toiture du bâtiment. En synchronisation avec les travaux de génie civil, les derniers composants lourds ont été descendus dans le bâtiment de la piscine et des cellules. Après l’introduction des portes blindées des cellules chaudes, les opérations de soudage des tôles du cuvelage des cellules ont été engagées, tandis que le cuvelage des piscines s’est poursuivi. Le bâtiment d’alimentation électrique de l’installation a été mis en exploitation. En usine, les opérations d’usinage sur les gros composants du bloc-pile se sont terminées. En parallèle, l’assemblage des échangeurs principaux a été finalisé et les essais finaux des pompes de refroidissement du cœur se sont poursuivis.
 
-### • Plateformes et travaux de simulation (17,9 M€)
+### Plateformes et travaux de simulation (17,9 M€)
 
 Ce segment regroupe le développement des codes de calcul multi-filières et multi-clients, qui répondent aux besoins de l’industrie nucléaire et du CEA pour la mission énergie nucléaire et pour la propulsion nucléaire. Le segment couvre aussi l’activité expérimentale conduisant à l’établissement de modèles physiques et la validation générique des outils de calcul.
 
@@ -16431,7 +16427,7 @@ En 2017, une nouvelle version du code de dynamique EUROPLEXUS a été livrée po
 
 Enfin, le développement de la version 1.0 du code PAREX+, successeur de PAREX pour la modélisation et la simulation de l’étape d’extraction liquide-liquide du procédé de recyclage, a été finalisé en 2017 avec la documentation associée. Le code a fait l’objet d’une commission de qualification approuvant son utilisation par l’usine de La Hague à partir de fin 2018, après quelques évolutions à réaliser sur son IHM.
 
-### • 4e génération (26,2 M€)
+### 4e génération (26,2 M€)
 
 Ce segment finance les recherches sur le développement des systèmes nucléaires (réacteurs, combustibles) de quatrième génération et, plus particulièrement, la R&D sur la filière de réacteurs à neutrons rapides (RNR) refroidis au sodium dans le cadre du programme ASTRID dont le financement est assuré notamment par les crédits du programme des investissements d’avenir (PIA).
 
@@ -16444,7 +16440,7 @@ Concernant la R&D sur les RNR sodium, les travaux de développement et de qualif
 
 Les efforts de R&D sur les accidents graves se focalisent en particulier sur le développement d'un nouveau code de simulation de référence en coopération avec l’Agence japonaise de l’énergie atomique (JAEA), appelé SIMMER-V, permettant l'analyse de la cinétique de dégradation du combustible et du comportement du corium vers le récupérateur, et sur l’exploitation des bases expérimentales antérieures et du programme JAEA-CEA, ainsi que sur des expérimentations sur le réacteur IGR au Kazakhstan.
 
-### • 2e et 3e génération (20,3 M€)
+### 2e et 3e génération (20,3 M€)
 
 Ce segment finance les trois types d'activités de recherche du CEA, qui sont menées pour le compte des industriels du nucléaire, à savoir : (i) le maintien de la compétitivité de l'industrie nucléaire française notamment en ce qui concerne l'amélioration des performances des réacteurs actuels (durée de vie, taux de combustion, sûreté...), (ii) l'amélioration des procédés d'extraction de l'uranium et de séparation isotopique avec notamment comme enjeux la réduction des impacts environnementaux et des coûts, (iii) l’optimisation du fonctionnement des usines de traitement / recyclage des combustibles usés et la réalisation des études sur le conditionnement des déchets (colis) pour l’aval du cycle actuel.
 
@@ -16454,7 +16450,7 @@ Concernant les études du comportement et vieillissement des matériaux, un acie
 
 Dans le domaine des études de sûreté, la parution du rapport de synthèse des essais VERDON-3 et VERDON-4 a permis de clore le programme ISTP. Une caractéristique commune à ces essais sur combustible MOX (conditions oxydantes pour VERDON-3 et réductrices pour VERDON-4) est une cinétique de relâchement significativement plus élevée que pour le combustible UO2.
 
-### • Cycle actuel et futur (23,1 M€)
+### Cycle actuel et futur (23,1 M€)
 
 La R&D de ce segment répond d’une part aux besoins des industriels (EDF, AREVA NC) et de l’ANDRA, et vise d’autre part à préparer et à développer les options de gestion des matières pour les parcs de réacteurs à neutrons rapides (RNR) futurs, dont le programme ASTRID serait la première étape.
 
@@ -16479,11 +16475,11 @@ Les études en soutien à l’ANDRA pour le projet CIGEO et le projet de stockag
 <!-- p. 406 -->
 <!-- entete-page: 406 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### • Études de scénarios (3,2 M€)
+### Études de scénarios (3,2 M€)
 
 Les études de scénarios évaluent différentes options pour le parc électrogène, à l’aune des nombreux et divers critères à considérer. L’année 2017 s’est attachée à évaluer l’ensemble des options de cycles (de cycle ouvert à cycle complètement fermé) sous l’angle de la faisabilité technique et industrielle (flux, inventaires matières/déchets, impacts stockages, réacteurs et usines du cycle). Une note décrivant l’ensemble de ces scénarios a été émise : « Conséquences de l’insertion du démonstrateur ASTRID dans le parc électronucléaire français ».
 
-### • Autres réacteurs expérimentaux (13,6 M€)
+### Autres réacteurs expérimentaux (13,6 M€)
 
 Le CEA exploite deux réacteurs de recherche : (i) ORPHEE, qui relève du segment des très grandes infrastructures de recherche (TGIR), (ii) et CABRI, exploité pour le compte de l’IRSN. Il exploite aussi les maquettes critiques (réacteurs à puissance nulle) ISIS, EOLE, MINERVE et MASURCA. Les principales réalisations 2017 sont :
 
@@ -16491,7 +16487,7 @@ Le CEA exploite deux réacteurs de recherche : (i) ORPHEE, qui relève du segmen
 
 - la réalisation des programmes expérimentaux EPILOGUE sur EOLE et PANORAMIX sur MINERVE avant l’arrêt de ces deux installations.
 
-### • Labos chauds et autres installations (50,6 M€)
+### Labos chauds et autres installations (50,6 M€)
 
 Les activités de R&D du CEA dans les domaines des réacteurs et du cycle du combustible font appel à des capacités expérimentales. Parmi ces installations, les « laboratoires chauds » (ATALANTE, LECA et STAR, LECI, LEFCA) permettent de manipuler des combustibles nucléaires et des échantillons de matériaux irradiés, principalement en vue de leur caractérisation. Les principales réalisations 2017 sont :
 
@@ -16501,7 +16497,7 @@ Les activités de R&D du CEA dans les domaines des réacteurs et du cycle du com
 
 - à la suite du réexamen de sûreté du LECI, la mise à jour du référentiel de sûreté a été réalisée et transmise à l’ASN.
 
-### • Assainissement-démantèlement (169,8 M€)
+### Assainissement-démantèlement (169,8 M€)
 
 L’assainissement démantèlement finance notamment la rénovation d'installations nucléaires de service utilisées pour l'assainissement-démantèlement des installations nucléaires du CEA ainsi que les équipements nécessaires à la gestion des effluents et des déchets liés aux activités du CEA. En 2017, les actions de rénovation ont concerné :
 
@@ -16515,14 +16511,14 @@ L’assainissement démantèlement finance notamment la rénovation d'installati
 
 Pour ISAI, cette opération doit se terminer courant 2018. Pour les autres, ces opérations se prolongeront dans les prochaines années.
 
-### • CENALT (1 M€)
+### CENALT (1 M€)
 
 Le CENALT (Centre d’alerte aux tsunamis) surveille les forts séismes et les tsunamis survenant en Méditerranée occidentale et dans l’Atlantique nord-est et alerte la sécurité civile en cas de risque de tsunami. Il est situé dans un nouveau bâtiment que le CEA a construit pour héberger le centre d’alerte.
 
 <!-- p. 407 -->
 <!-- entete-page: PLR 2017 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 407 -->
 
-### • Renforcement de la protection des installations civiles abritant des matières nucléaires
+- Renforcement de la protection des installations civiles abritant des matières nucléaires
 
 Les coûts des travaux de sécurisation des installations civiles du CEA sont répartis sur les segments de l’action 10. Les réalisations de renforcement de la sécurité PCMNIT ont concerné les quatre centres civils à hauteur de 10 M€ par installation. Les principaux renforcements, conformément à la feuille de route ont porté pour les installations générales, sur le remplacement des clôtures, la sécurisation des entrées, le renforcement en vidéosurveillance et l’acquisition de matériels de contrôle.
 

@@ -314,7 +314,7 @@ Les dépenses à fort taux de rigidité telles que les dépenses de guichet (con
 
  Des hypothèses inhérentes aux prévisions des organismes de sécurité sociale (OSS) Le mécanisme de compensation d’exonérations de cotisations sociales outre-mer représente plus de la moitié des crédits de la mission (53% en AE en LFI 2014). La prévision des dépenses correspondantes est essentiellement formulée par  les organismes de sécurité sociale (OSS) qui expriment leur besoins pour l’exercice à venir. Or ces derniers sont confrontés à la difficulté de prévoir, un an à l’avance des besoins susceptibles d’évoluer en fonction de la conjoncture économique.
 
-######  Les charges à payer des dépenses discrétionnaires
+###### Les charges à payer des dépenses discrétionnaires
 
 Il s’agit principalement, sur le programme 123, des crédits de la ligne budgétaire unique (LBU), des crédits versés dans le cadre des Contrats de projets Etat-Région/Contrats de Développement (CPER/CDD) et des dotations aux collectivités territoriales. Bien que moins rigides, ces crédits  laissent peu de marges de manœuvre au RPROG en raison des restes à payer.
 
@@ -1155,13 +1155,9 @@ Pour le programme 123, la DGOM a entrepris avec la direction du budget, une dém
 
 -aux révisions de prix pour les marchés d’infrastructure en cours ;
 
-- au déploiement du système d’information à temps réel LAGON et des
+- au déploiement du système d’information à temps réel LAGON et des équipements associés ;
 
-équipements associés ;
-
-- à la construction de bâtiments pour la formation et l’alimentation des
-
-volontaires du SMA en Martinique, en Nouvelle-Calédonie et à Mayotte ;
+- à la construction de bâtiments pour la formation et l’alimentation des volontaires du SMA en Martinique, en Nouvelle-Calédonie et à Mayotte ;
 
 - au raccordement au réseau local de traitement des eaux usées en
 

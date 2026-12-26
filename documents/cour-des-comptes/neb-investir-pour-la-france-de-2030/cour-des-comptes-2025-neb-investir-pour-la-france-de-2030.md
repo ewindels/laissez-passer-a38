@@ -1434,9 +1434,7 @@ Parallèlement à cette maquette de performance, le SGPI a en effet élaboré un
 
 - des indicateurs sectoriels évaluant les résultats du plan dans chaque filière soutenue, à l’échelle des 10 objectifs et six leviers : il s’agit d’indicateurs de suivi des politiques prioritaires du gouvernement (indicateurs PPG)14 ;
 
-- des indicateurs sectoriels définis par les comités de pilotage ministériel opérationnel
-
-(CPMO) chargés de sélectionner les projets pour chaque secteur soutenu ;
+- des indicateurs sectoriels définis par les comités de pilotage ministériel opérationnel (CPMO) chargés de sélectionner les projets pour chaque secteur soutenu ;
 
 [^13]: 13 PIA 4 inclus. 14 Produire 20 biomédicaments, deux millions de véhicules électriques et hybrides, etc.
 

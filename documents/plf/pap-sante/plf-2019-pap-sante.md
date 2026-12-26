@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -294,13 +297,13 @@ La SNS, comme les plans et programmes nationaux, donneront lieu à un suivi annu
 
 Ces priorités recouvrent largement les axes principaux du programme 204 :
 
-### • Piloter et coordonner le réseau des opérateurs pour une meilleure efficacité de la prévention et de la sécurité sanitaire
+- Piloter et coordonner le réseau des opérateurs pour une meilleure efficacité de la prévention et de la sécurité sanitaire
 
 Le pilotage stratégique des agences nationales s’exerce via une instance dédiée, désormais dotée d’une base légale, le comité d’animation du système d’agences (CASA), dans la perspective de mieux coordonner les stratégies communes de déploiement des politiques de prévention et de sécurité sanitaires en lien avec l’ensemble des acteurs concernés (ARS, assurance maladie, autres ministères, etc.) et de veiller à la cohérence des actions mises en œuvre dans ces domaines.
 
 La mutualisation des fonctions d’appui et de soutien des agences est par ailleurs encouragée et organisée à partir d’une base légale en ce qui concerne les agences placées sous la seule tutelle de la ministre chargée de la santé. La mise en place en 2016, sur la base du volontariat, d’un système d’information financier et comptable commun à l’agence nationale de santé publique (ANSP), l’agence nationale de sécurité du médicament et des produits de santé (ANSM) et l’institut national du cancer (INCa) a apporté à cet égard de précieux enseignements. Des évolutions sont prévues en 2019 dans la perspective de la dématérialisation des factures et du renforcement de la sécurité. Le pilotage et la coordination du réseau des opérateurs bénéficient, avec la loi de modernisation de notre système de santé (LMSS) et la définition des politiques interministérielles en matière de fonctions supports, d’un cadre renouvelé destiné à améliorer la réponse aux exigences en matière de prévention et de sécurité sanitaire, et l’utilisation des moyens.
 
-### • Promouvoir la recherche et mobiliser les connaissances scientifiques pour une meilleure politique de santé publique
+- Promouvoir la recherche et mobiliser les connaissances scientifiques pour une meilleure politique de santé publique
 
 La SNS souligne la nécessité de promouvoir la recherche en santé des populations dans toute sa dimension interdisciplinaire et d’accroître les contributions de la recherche pour appuyer les décisions en matière de définition et d’évaluation des politiques de santé. Le périmètre de la politique de santé, inscrit dans l’article L.1411-1 du code de la santé publique, inclut ainsi explicitement la production, l’utilisation et la diffusion des connaissances utiles à son élaboration et à sa mise en œuvre, ainsi que la promotion des activités de formation, de recherche et d’innovation dans le domaine de la santé.
 
@@ -310,14 +313,14 @@ Les efforts engagés depuis plusieurs années se poursuivront pour harmoniser, c
 
 Des efforts particuliers devront être consacrés au développement des interactions entre les responsables des politiques de santé, au niveau régional et au niveau national, et des réseaux pluridisciplinaires d’expertise et de recherche en santé publique.
 
-### • Améliorer la gestion des crises sanitaires et des situations d’urgence
+- Améliorer la gestion des crises sanitaires et des situations d’urgence
 
 Le développement de systèmes d’informations (SI) sécurisés et accessibles y compris en situation de mobilité sera poursuivi afin de renforcer l’information et la sécurité des patients. Dans un contexte de menace terroriste renforcée, le travail de définition des doctrines sanitaires de préparation et d’intervention adaptées aux différentes menaces (par arme de guerre, nucléaires, radiologiques, biologiques, chimiques (NRBC), etc.) sera poursuivi, en lien avec les travaux interministériels. Cet axe sera accompagné par la mise en place de moyens adaptés et par le renforcement du dispositif de formation à l’attention de l’ensemble des acteurs de crise sanitaire. Une attention particulière sera accordée aux mesures d’accompagnement et de suivi des victimes, autour du renforcement du réseau des cellules d’urgence médico-psychologiques et du système de gestion sanitaire des victimes d’attentats dont le déploiement sera poursuivi en lien avec celui des SAMU pour permettre une identification rapide des victimes et le suivi de leur parcours de soins. Dans le cadre de la réforme des vigilances sanitaires, le portail des signalements des événements sanitaires indésirables a été ouvert en mars 2017. Cette action de simplification et fiabilisation des déclarations sera poursuivie et amplifiée par l’interopérabilité de ce portail avec les SI des agences de sécurité sanitaires.
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
-### • Moderniser l’offre de soins
+### Moderniser l’offre de soins
 
 La LMSS a conduit à des restructurations profondes de l’offre de soins, tant dans le domaine hospitalier que dans le champ ambulatoire. Ainsi l’organisation de l’offre de soins doit se transformer à partir des besoins des patients dans une logique de développement de parcours de santé coordonnés, de renforcement de la démocratie sanitaire et d’accompagnement des ressources humaines du système de santé en veillant à garantir un égal accès aux soins dans les territoires. La mise en œuvre des groupements hospitaliers de territoire (GHT) avec l’adoption des projets médicaux partagés et la mutualisation de la fonction achats, le développement des plates-formes d’appui territoriales (PTA) qui a permis le déploiement des équipes de soins primaires et des Communautés professionnelles de santé, ainsi que la généralisation de la télémédecine et le développement des technologies numériques (programmes hôpital numérique et territoires de soins numériques) participent de ces évolutions.
 

@@ -14055,7 +14055,7 @@ Cette action est mise en œuvre par la direction générale des entreprises (DGE
 
 En 2021, les crédits du FCE financeront :
 
-### • le plan Nano 2022 pour 18 M€ en AE et 10,5 M€ en CP
+- le plan Nano 2022 pour 18 M€ en AE et 10,5 M€ en CP
 
 Lancé fin 2018, le plan Nano 2022 couvre la période 2018-2022 et vise à soutenir la recherche, le développement et la première industrialisation de nouvelles générations de semi-conducteurs; il s’inscrit dans le cadre d’un projet important d’intérêt européen commun (PIIEC). Le plan Nano 2022 constitue une action de politique industrielle majeure et structurante, visant à développer des technologies stratégiques pour la maîtrise de l’innovation dans la plupart des branches industrielles.
 
@@ -14078,7 +14078,7 @@ La dotation 2021 en AE permettra de matérialiser, via des conventions, le souti
 <!-- p. 386 -->
 <!-- entete-page: 386 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### • le plan Batteries pour 5 M€ en CP
+- le plan Batteries pour 5 M€ en CP
 
 Le plan Batteries vise à financer le projet d’entreprise franco-allemande ACC pour faire de l’Europe un leader dans la production de batteries compétitives et durables. L’aide, d’un montant total maximal de 1 283 milliards d’euros, sera apportée par les États français et allemand, ainsi que par les collectivités territoriales.
 
@@ -14086,7 +14086,7 @@ L’apport total de la France est de 846 M€ sur la période 2020 – 2022, do
 
 La contribution du programme 192 a été fixée à 15 M€ sur 3 ans. La totalité des AE ayant été ouvertes en 3e loi de finances rectificatives pour 2020 (n° 2020-935 du 30 juillet 2020), 5 M€ sont prévus en CP uniquement pour couvrir la 2ème tranche d’aide.
 
-### • le Fonds Unique Interministériel (FUI) pour 0,5 M€ en AE et 56,2 M€ en CP
+- le Fonds Unique Interministériel (FUI) pour 0,5 M€ en AE et 56,2 M€ en CP
 
 Le FUI finance des projets collaboratifs de R&D labellisés par les pôles de compétitivité.
 
@@ -14096,7 +14096,7 @@ Les CP ouverts sur le programme 192 seront consacrés à la couverture des proje
 
 La dotation en AE correspond aux frais de gestion qui seront versés à Bpi en AE=CP.
 
-### • les autres dispositifs en extinction pour 28,3 M€ en CP
+- les autres dispositifs en extinction pour 28,3 M€ en CP
 
 Ces CP seront consacrés à solder plusieurs dispositifs mis en gestion extinctive  : les projets des clusters du programme intergouvernemental européen Eurêka, les initiatives technologiques conjointes (ITC) et la R&D dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de R&D internationalement mobiles), le programme Nano 2017, les actions sectorielles ciblées de soutien à la R&D et à l'innovation.
 

@@ -1190,9 +1190,7 @@ Cependant, les sommes perçues au titre de la redevance destinée à couvrir en 
 
 - « Identité numérique », regroupant à la fois le déploiement de la CNIe et le développement de l’identité numérique régalienne (30,34 M€ en AE et CP) ;
 
-- « refonte du système d’immatriculation des véhicules », SIV
-
-(11,26 M€ en AE et CP).
+- « refonte du système d’immatriculation des véhicules », SIV (11,26 M€ en AE et CP).
 
 Il conviendra de rester vigilant sur les conséquences du report en 2022 de deux projets majeurs, l’Identité numérique régalienne et le SIV. La notification de l’accord-cadre portant sur la réalisation du service de garantie de l’identité numérique (SGIN) a été reportée au mois de mai 2021, du fait des arbitrages à rendre pour tenir compte de la complexité et de la sensibilité du projet (l’ANSSI ayant notamment fait évoluer sa doctrine), ce qui a retardé les premiers développements. La mise en place des premières solutions et applications utilisables par les usagers a été reportée à la fin du premier trimestre 2022. Le projet de refonte complète du système d’immatriculation des véhicules (SIV), compte tenu de son ampleur et de sa complexité, a, quant à lui, fait l’objet d’un avis favorable de la DINUM rendu fin septembre. Cela a repoussé la publication de l’appel d’offres (procédure avec négociation) à octobre 2021. La notification de l’accord-cadre est prévue pour l’été 2022.
 

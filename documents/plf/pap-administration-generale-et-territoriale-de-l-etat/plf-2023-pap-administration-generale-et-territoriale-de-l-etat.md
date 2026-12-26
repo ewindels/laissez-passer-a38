@@ -3679,7 +3679,7 @@ Elle s’articule autour de quatre objectifs :
 
 - Aller vers les personnes vulnérables pour mieux les protéger : la protection, le plus en amont possible, des personnes vulnérables, les personnes âgées, les personnes en situation de handicap, les femmes victimes de violences ou les mineurs. Leur accompagnement est renforcé par la poursuite du déploiement des postes d’intervenants sociaux en commissariat et en gendarmerie (ISCG).
 
-##### • La population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique.
+- La population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique.
 
 - Le territoire, vers une nouvelle gouvernance, rénovée et efficace : une gouvernance adaptée à chaque territoire et une coordination entre les différents acteurs : préfets, autorité judiciaire, maires et présidents d’intercommunalités, accompagnée d’un soutien financier, notamment pour le recrutement de coordonnateurs de CLSPD et CISPD désormais obligatoire pour les communes de plus de 15 000 habitants (loi n° 2021-646 du 25 mai 2021 pour une sécurité globale préservant les libertés).
 

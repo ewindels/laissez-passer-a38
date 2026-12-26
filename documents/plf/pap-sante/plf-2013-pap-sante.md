@@ -1107,9 +1107,7 @@ Un financement spécifique est prévu afin de présenter l'urbanisation d'un por
 
 Ces crédits mis en œuvre en administration centrale permettent de financer :
 
-- le programme de recherche en santé publique (1M€) : coordonné par l’Institut de recherche en santé publique
-
-(IReSP), il s’agit notamment d’appels à projets thématiques (le soutien au développement d’équipes émergentes, l’aide à la mise en place et à l’exploitation de grandes enquêtes et de grandes bases de données ainsi que la prospective scientifique sur des sujets émergents) ;
+- le programme de recherche en santé publique (1M€) : coordonné par l’Institut de recherche en santé publique (IReSP), il s’agit notamment d’appels à projets thématiques (le soutien au développement d’équipes émergentes, l’aide à la mise en place et à l’exploitation de grandes enquêtes et de grandes bases de données ainsi que la prospective scientifique sur des sujets émergents) ;
 
 - la poursuite du soutien à la mise en œuvre de grandes études de santé (0,74 M€); en lien avec la direction générale de la prévention des risques du ministère chargé de l’environnement, il s’agira de contribuer à la poursuite du financement de la réalisation d’une enquête en population générale s’inscrivant dans le dispositif de biosurveillance prévu par le PNSE2, mais visant aussi à estimer la prévalence de maladies chroniques et de leurs facteurs de risque (Broncho pneumopathie obstructive chronique et asthme, allergies, diabète, maladies cardiovasculaires, maladies rénales…), ainsi qu’à décrire les consommations alimentaires, l’activité physique, la sédentarité et l’état nutritionnel de la population ;
 
@@ -1555,9 +1553,7 @@ Les crédits seront consacrés aux thèmes suivants :
 
 - la poursuite du plan chlordécone 2011-2013 aux Antilles, qui vise à continuer à réduire l’exposition de la population à ce toxique et à renforcer la surveillance de ses effets sur la santé ;
 
-- l’évaluation de l’impact des pesticides sur la consommation alimentaire, avec l’étude d’alimentation totale infantile
-
-(EAT) ;
+- l’évaluation de l’impact des pesticides sur la consommation alimentaire, avec l’étude d’alimentation totale infantile (EAT) ;
 
 - le maintien et le développement des systèmes d’information en santé environnement (SISE-eaux, SISE- baignades, SIS-ERSEI, nouvelles applications SISE-établissements recevant du public, @ariane-Habitat et Appli-amiante) ;
 
@@ -2502,9 +2498,7 @@ Les orientations de travail de l’ANSES pour 2013 sont en cours d’élaboratio
 
 - la mise en place d'un comité d'experts spécialisé en santé végétale ;
 
-- la montée en puissance du réseau national de vigilance et de prévention des pathologies professionnelles
-
-(RNV3P);
+- la montée en puissance du réseau national de vigilance et de prévention des pathologies professionnelles (RNV3P);
 
 - la montée en puissance de Reach et de l'évaluation des produits biocides ;
 

@@ -8158,9 +8158,9 @@ Il vise à mesurer le nombre de contrats notifiés au titre de l’exécution de
 
 L’indicateur se décline en deux sous-indicateurs :
 
--  Le sous indicateur 1 : mesure la part des marchés notifiés (en nombre) intégrant au moins une considération environnementale au travers d’une clause et/ou d’un critère (conditions non cumulatives).
+- Le sous indicateur 1 : mesure la part des marchés notifiés (en nombre) intégrant au moins une considération environnementale au travers d’une clause et/ou d’un critère (conditions non cumulatives).
 
--  Le sous indicateur 2 : mesure la part des marchés notifiés (en nombre) intégrant au moins une considération sociale au travers d’une clause et/ou d’un critère (conditions non cumulatives).
+- Le sous indicateur 2 : mesure la part des marchés notifiés (en nombre) intégrant au moins une considération sociale au travers d’une clause et/ou d’un critère (conditions non cumulatives).
 
 Source des données :
 
@@ -16576,7 +16576,7 @@ La mise à niveau des infrastructures A400M suite à l’affermissement des avio
 <!-- tableau id=p413-t233 pages=413 -->
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
-| A400M | 50 | 41 | • La LPM 2024-2030 prévoit un parc d’au moins 35 aéronefs en 2030. • Le Global Deal A400M a monté la cible à 37 avions à livrer d’ici fin 2028 puis à au moins 41 avions à livrer d’ici 2030. • Anticipation des livraisons de 4 A400M supplémentaires en 2028 et 2029, passant la cible du programme de 37 à 41 A400M. |
+| A400M | 50 | 41 | - La LPM 2024-2030 prévoit un parc d’au moins 35 aéronefs en 2030.<br>- Le Global Deal A400M a monté la cible à 37 avions à livrer d’ici fin 2028 puis à au moins 41 avions à livrer d’ici 2030.<br>- Anticipation des livraisons de 4 A400M supplémentaires en 2028 et 2029, passant la cible du programme de 37 à 41 A400M. |
 <!-- /tableau -->
 
 ###### III - Aspects industriels et commerciaux

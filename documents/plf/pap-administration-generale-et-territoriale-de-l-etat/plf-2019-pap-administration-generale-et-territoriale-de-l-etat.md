@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires
 
@@ -1625,7 +1628,7 @@ Rappel du schéma d’emplois 2019 en ETP +8
 
 L’Agence nationale des titres sécurisés (ANTS) est un établissement public à caractère administratif créé par le décret n°2007-240 du 22 février 2007 dont l’objet est de répondre aux besoins des administrations en matière de titres sécurisés. Ce décret prévoit que la liste des titres qui relèvent de l’ANTS est fixée par décret. Il s’agit actuellement du décret n°2007-255 modifié du 27 février 2007 qui recense quatorze titres[1] dont les principaux sont la carte nationale d’identité, le passeport biométrique, le titre de séjour, le permis de conduire et le certificat d’immatriculation. L’ANTS a la responsabilité de la supervision de la chaine de production et de l’acheminement de ces titres. Elle assure la charge financière des dépenses correspondantes. Ses missions, telles que définies par le décret du 22 février 2007 précité, prévoient également que l’agence assure la maîtrise d’œuvre de la conception des applications informatiques nécessaires à la gestion de la délivrance des titres qui entrent dans son champ de compétences.
 
-### •Evolution du statut de l’agence
+### Evolution du statut de l’agence
 
 Plus de dix années après la création de l’ANTS, les avancées technologiques et la réforme des procédures de délivrance des titres sécurisés ont rendu nécessaire une actualisation des dispositions qui définissent ses missions.
 
@@ -3665,8 +3668,6 @@ Elle porte 4 869 ETPT ainsi répartis :
 - 28 sous-officiers de la gendarmerie nationale ;
 
 - 7 volontaires de la gendarmerie nationale.
-
-•
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

@@ -2247,7 +2247,7 @@ Ces crédits ont été minorés par amendement à hauteur de :
 
 - -37,61 M€ en AE et – 38,26 M€ par amendement du Gouvernement (amendement n° II-2203) ;
 
-- – 95 000 € en AE et en CP sur la dotation du Haut-Commissariat au Plan (amendement n° 2033) ;
+- 95 000 € en AE et en CP sur la dotation du Haut-Commissariat au Plan (amendement n° 2033) ;
 
 - +2 M€ en AE et en CP au profit de l’ANSSI (amendement n° 2077).
 
@@ -2714,11 +2714,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 187 111 698 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6831,11 +6827,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 10 610 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

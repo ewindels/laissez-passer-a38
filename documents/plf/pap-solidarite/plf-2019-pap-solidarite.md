@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1162,7 +1165,8 @@ Qualification en travail social
 
 Les treize diplômes du travail social sont administrés par la Direction générale de la cohésion sociale (DGCS), responsable de la qualification des professionnels du travail social qui interviennent auprès des personnes en situation de fragilité. Les évolutions des politiques sociales et les difficultés grandissantes d’inclusion sociale d’un grand nombre de personnes rendent nécessaire l’adaptation des pratiques des travailleurs sociaux. L’évolution de la qualification des travailleurs sociaux constitue un des leviers d’action important pour garantir une adéquation de leurs pratiques professionnelles aux besoins des personnes accompagnées, qu’il s’agisse des contenus et modalités de la formation diplômante, caractérisée par le recours à l’alternance intégrative, du renforcement de la qualité de l’appareil de formation ou des partenariats avec les universités pour développer la recherche. Dans cette perspective, les diplômes d’État d’assistant de service social (ASS), d’éducateur spécialisé (ES), d’éducateur technique spécialisé (ETS), d’éducateur de jeunes enfants (EJE) et de conseiller en économie sociale familiale (CESF) ont été ré-ingéniés de façon à les classer au niveau II du registre national des certifications professionnelles (RNCP) et élevés au grade de licence. Ces diplômes d’État, tels qu’issus de la rénovation des formations du travail social de niveau III conduite en 2017, verront leur première promotion entrer en formation à la rentrée 2018, en vue d’une délivrance du diplôme en 2021, à l’exception du diplôme d’État de CESF dont la formation débutera à la rentrée 2020 (formation en une année). Ils permettront aux étudiants d’être mieux préparés aux problématiques sociales actuelles et faciliteront leur poursuite d’études supérieures. Depuis 2015, l’action intègre également les dépenses liées au processus de certification professionnelle du travail social, regroupant la certification classique et la certification par validation des acquis de l’expérience (VAE). Cette enveloppe comprend :
 
-·        les dépenses relatives à la rémunération et à l’indemnisation des membres des jurys, dont le traitement administratif est externalisé depuis 2012 à l’Agence de services et de paiement (ASP) ; ·        les frais de gestion et la rémunération de l'ASP au titre des tâches administratives et logistiques liées à l’organisation des certifications professionnelles par VAE dans le champ social ainsi que des dépenses similaires de l’Ecole des hautes études en santé publique (EHESP) au titre de la VAE du diplôme d’État de certificat d’aptitude aux fonctions de directeur d’établissement ou de service d’intervention sociale dont elle assure la gestion.
+- les dépenses relatives à la rémunération et à l’indemnisation des membres des jurys, dont le traitement administratif est externalisé depuis 2012 à l’Agence de services et de paiement (ASP) ;
+- les frais de gestion et la rémunération de l'ASP au titre des tâches administratives et logistiques liées à l’organisation des certifications professionnelles par VAE dans le champ social ainsi que des dépenses similaires de l’Ecole des hautes études en santé publique (EHESP) au titre de la VAE du diplôme d’État de certificat d’aptitude aux fonctions de directeur d’établissement ou de service d’intervention sociale dont elle assure la gestion.
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2206,9 +2210,7 @@ L’action 13 finance par ailleurs le développement de la politique de bientrai
 
 - l’amélioration tant du repérage des risques de maltraitance (programme pluriannuel) que du signalement des faits de maltraitance, notamment dans le cadre du dispositif national d’écoute maltraitance personnes âgées et adultes handicapés (Fédération 3977) ;
 
-- la mobilisation des services déconcentrés (DRJSCS, DDCS/DDCSPP) et des agences régionales de santé
-
-(ARS), au sein desquels sont désignés des « correspondants bientraitance » et le développement des inspections et contrôles dans les établissements sociaux et médico-sociaux ;
+- la mobilisation des services déconcentrés (DRJSCS, DDCS/DDCSPP) et des agences régionales de santé (ARS), au sein desquels sont désignés des « correspondants bientraitance » et le développement des inspections et contrôles dans les établissements sociaux et médico-sociaux ;
 
 - la réalisation d’outils méthodologiques de gestion des risques ;
 
@@ -2393,11 +2395,11 @@ La négociation collective relative à l’égalité professionnelle et à la qu
 
 - les entreprises d’au moins 50 salariés ou dotées d’au moins un délégué syndical couvertes, ou non, par un accord de branche, doivent également négocier au niveau de chaque entreprise en matière d’égalité professionnelle. A l’issue d’une concertation avec les partenaires sociaux initiée le 7 mars 2018, Muriel Pénicaud, ministre du Travail, et Marlène Schiappa, secrétaire d’État à l’égalité entre les femmes et les hommes, ont présenté dix actions pour en finir avec les écarts de salaires injustifiés et cinq actions pour lutter contre les violences sexistes et sexuelles, en conclusion de la concertation sur l’égalité salariale.
 
-### • dix actions pour en finir avec les écarts de salaires injustifiés (9 % au niveau national) et faire progresser l’égalité professionnelle entre les femmes et les hommes
+- dix actions pour en finir avec les écarts de salaires injustifiés (9 % au niveau national) et faire progresser l’égalité professionnelle entre les femmes et les hommes
 
 Sur le fondement du principe « Appliquer enfin le principe “ à travail égal, salaire égal ” inscrit dans la loi depuis 45 ans, une méthodologie commune sera déployée dans toutes les entreprises de plus de 50 salariés : dès le 1er janvier 2019 pour les entreprises de plus de 250 salariés, et au 1er janvier 2020 pour les entreprises entre 50 et 250 salariés. En cas de non-conformité persistante en 2022, la sanction décidée par l’inspection du travail ne sera plus seulement sur l’obligation de moyens comme aujourd’hui, mais aussi sur l’obligation de résultat. Chaque branche devra rendre compte de son action en matière d’égalité professionnelle dans le cadre de son bilan annuel, notamment sur les classifications, la promotion de la mixité et les certificats de qualification professionnelle pour qu’ils soient au service des parcours professionnels des femmes. Les contrôles et interventions de l’inspection du travail, seront multipliés par 4 en passant de 1 730 à 7 000 contrôles par an sur le seul sujet de l’égalité professionnelle et salariale, qui est l’une des 4 priorités de l’inspection.
 
-### • cinq actions pour lutter contre les violences sexistes et sexuelles
+- cinq actions pour lutter contre les violences sexistes et sexuelles
 
 Il s’agira de mobiliser les acteurs du dialogue social et de former les inspecteurs du travail les professionnels de la médecine du travail,  les délégués syndicaux et les élus du personnel ainsi que les conseillers prud’homaux. L’accompagnement des victimes est prévu avec la mise en place des référents formés et identifiables pour tous les salariés. En fin les sanctions seront proportionnées aux violences, le cas échéant, par une mutation voire un licenciement, et un guide pratique sera élaboré avec les partenaires sociaux pour clarifier les sanctions adaptées à chaque situation.
 
@@ -3559,23 +3561,21 @@ a) Une contribution à l’effort de maîtrise des effectifs de l’État sur le
 
 - extension en année pleine du schéma d’emplois 2018 sur 2019 : -124 ETPT ;
 
-- impact du schéma d’emplois 2019 sur 2019 : -130 ETPT
-
-b) Le solde des transferts d’emplois entrants et sortants (-160 ETPT).
+- impact du schéma d’emplois 2019 sur 2019 : -130 ETPT b) Le solde des transferts d’emplois entrants et sortants (-160 ETPT).
 
 - Un transfert entrant (1 ETPT) en provenance du programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » suite à la suppression du délégué ministériel aux missions locales et pour le renforcement du pilotage du conseil d’orientation des politiques de jeunesse (COJ) à la direction de la jeunesse, de l’éducation populaire et de la vie associative (DJEPVA).
 
 - Des transferts sortants (-161 ETPT) :
 
-·        1 ETPT vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » au titre de la prise en charge, par le service des retraites de l’État, du traitement de l’ensemble des pensions des fonctionnaires ;
+- 1 ETPT vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » au titre de la prise en charge, par le service des retraites de l’État, du traitement de l’ensemble des pensions des fonctionnaires ;
 
-·       4 ETPT vers le programme 129 « Coordination du travail gouvernemental » pour la délégation interministérielle aux jeux olympiques et paralympiques 2024 ;
+- 4 ETPT vers le programme 129 « Coordination du travail gouvernemental » pour la délégation interministérielle aux jeux olympiques et paralympiques 2024 ;
 
-·       2 ETPT vers le programme 129 « Coordination du travail gouvernemental » au titre de la mission autisme ;
+- 2 ETPT vers le programme 129 « Coordination du travail gouvernemental » au titre de la mission autisme ;
 
-·       2 ETPT vers le programme 105 « Action de la France en Europe et dans le monde » dans le cadre du transfert des fonctions supports du réseau de l’État à l’étranger ;
+- 2 ETPT vers le programme 105 « Action de la France en Europe et dans le monde » dans le cadre du transfert des fonctions supports du réseau de l’État à l’étranger ;
 
-·     152 ETPT vers le programme 166 « Justice judiciaire » en prévision du transfert au 1er janvier 2019 des personnels administratifs des tribunaux des affaires de sécurité sociale, des tribunaux du contentieux de l’incapacité et commissions départementales d’aide sociale vers les futurs pôles sociaux des tribunaux de grande instance et des cours d’appel dans le cadre de la réforme des juridictions sociales prévue par la loi n°2016-1547 de modernisation de la justice du XXIe siècle :
+- 152 ETPT vers le programme 166 « Justice judiciaire » en prévision du transfert au 1er janvier 2019 des personnels administratifs des tribunaux des affaires de sécurité sociale, des tribunaux du contentieux de l’incapacité et commissions départementales d’aide sociale vers les futurs pôles sociaux des tribunaux de grande instance et des cours d’appel dans le cadre de la réforme des juridictions sociales prévue par la loi n°2016-1547 de modernisation de la justice du XXIe siècle :
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2019 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 123 -->

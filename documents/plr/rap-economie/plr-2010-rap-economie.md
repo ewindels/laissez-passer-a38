@@ -1411,13 +1411,9 @@ La mise en œuvre du programme associe la direction générale de la compétitiv
 
 Les principaux opérateurs du programme sont :
 
-- à titre principal : l'Agence française de normalisation (AFNOR), le Laboratoire national de métrologie et d'essais
+- à titre principal : l'Agence française de normalisation (AFNOR), le Laboratoire national de métrologie et d'essais (LNE), l’Institut national de la propriété industrielle (INPI), l’Agence nationale des fréquences (ANFR), l’Agence nationale des services à la personne, l’Agence française pour le développement international des entreprises (UBIFRANCE) ;
 
-(LNE), l’Institut national de la propriété industrielle (INPI), l’Agence nationale des fréquences (ANFR), l’Agence nationale des services à la personne, l’Agence française pour le développement international des entreprises (UBIFRANCE) ;
-
-- à titre principal partagé avec un autre programme : l’Agence française pour les investissements internationaux
-
-(AFII) ;
+- à titre principal partagé avec un autre programme : l’Agence française pour les investissements internationaux (AFII) ;
 
 - à titre secondaire : l’Agence pour la création d’entreprises (APCE), l’Établissement public national pour l’aménagement et la restructuration des espaces commerciaux et artisanaux (EPARECA), le Fonds national de promotion du commerce et de l’artisanat (FNPCA).
 
@@ -1923,9 +1919,7 @@ Les dates moyennes de sorties sont estimées au mois de juin pour les agents de 
 
 Le nombre de départs constatés en 2010, autres que les départs à la retraite, soit 405 ETP, est supérieur aux 150 ETP prévus dans le PAP 2010 et s’explique principalement par :
 
-- le départ en détachement de 61 directeurs et directeurs adjoints des directions départementales interministérielles
-
-(DDI) n’était pas connu par la DGCCRF au moment de l’élaboration du PAP ;
+- le départ en détachement de 61 directeurs et directeurs adjoints des directions départementales interministérielles (DDI) n’était pas connu par la DGCCRF au moment de l’élaboration du PAP ;
 
 - le transfert en base des agents ex-DRCA dans les Direccte s’est soldé en gestion par de nombreux retours d’agents de catégorie A au sein de la DGFIP et explique un nombre de départs définitifs supérieurs pour la DGCIS par rapport à la prévision en LFI (+118 ETP) ;
 
@@ -3629,9 +3623,7 @@ L’écart (-1 316 k€) sur les dépenses de fonctionnement vient principalemen
 
 - de la formation (-75 k€), avec une utilisation limitée des crédits DIF ;
 
-- de la requalification en dépenses d’investissement de la maintenance évolutive des applications informatiques
-
-(-463 k€).
+- de la requalification en dépenses d’investissement de la maintenance évolutive des applications informatiques (-463 k€).
 
 Concernant les investissements, l’écart (+853 k€) vient de l’acquisition, dès 2010, d’équipements du contrôle du spectre, qui avait été décalée à 2011 lors de la préparation du budget prévisionnel 2010, par le transfert de crédits de l’enveloppe de fonctionnement vers l’enveloppe d’investissement rendu possible par les économies sur la maintenance des stations du contrôle du spectre et le décalage de CLOVIS. Bilan de l’application de la circulaire Premier ministre du 26 mars 2010
 
@@ -5282,9 +5274,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 La consommation en AE pour l’action 4 est de 695,4 k€ (sans prise en compte des retraits d’engagement), la consommation en CP s’élevant à 721,5 k€. La procédure de fiabilisation des engagements demandée par le Parlement et la Cour des comptes a conduit à réaliser des retraits d’engagement à hauteur de 589,8 k€ ; ils ramènent la consommation en AE à 105,6 k€. Une analyse des crédits de paiement fait apparaître les données d’exécution suivantes :
 
-- 44 % ont été consacrés aux dépenses immobilières relatives aux loyers et occupations des services déconcentrés
-
-(318 k€) ;
+- 44 % ont été consacrés aux dépenses immobilières relatives aux loyers et occupations des services déconcentrés (318 k€) ;
 
 - 15 % ont concerné les dépenses informatiques (108 k€) ;
 
@@ -9388,9 +9378,7 @@ Le solde du programme 323, soit 3,3 Md€, se décompose comme suit :
 
 - 1,85 Md€ d’intervention en subventions ou avances remboursables du fonds national pour la société numérique (1 Md€ pour l’action 01 « Développement des réseaux à très haut débit » et 0,85 Md€ pour l’action 02 « Soutien aux usages, services et contenus numériques innovants »), qui ont fait l’objet d’un décaissement unique au bénéfice de la CDC ;
 
-- 1,2 Md€ d’intervention en fonds propres ou quasi fonds propres (action 02 « Soutien aux usages, services et contenus
-
-numériques innovants » uniquement), qui ont fait l’objet d’un transfert en gestion vers le compte d’affectation spéciale « Participation financière de l’État » (CAS PFE), suivi d’un décaissement unique au bénéfice de la CDC. L’intégralité des crédits disponibles sur le programme 323 « Développement de l’économie numérique » a donc été consommée en 2010.
+- 1,2 Md€ d’intervention en fonds propres ou quasi fonds propres (action 02 « Soutien aux usages, services et contenus numériques innovants » uniquement), qui ont fait l’objet d’un transfert en gestion vers le compte d’affectation spéciale « Participation financière de l’État » (CAS PFE), suivi d’un décaissement unique au bénéfice de la CDC. L’intégralité des crédits disponibles sur le programme 323 « Développement de l’économie numérique » a donc été consommée en 2010.
 
 <!-- p. 261 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 323 Développement de l’économie numérique 261 -->

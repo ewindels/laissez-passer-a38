@@ -33,29 +33,30 @@ Les positions sont celles des auteures et ne reflètent pas nécessairement cell
 <!-- entete-page: Motivation -->
 <!-- pied-page: 2 -->
 
-### ❑Faciliter l’accès au crédit favorise l’accession à la propriété. Mais
+### Faciliter l’accès au crédit favorise l’accession à la propriété. Mais
 
 restreindre le crédit immobilier aux ménages les plus sûrs assure la stabilité financière. ❑Importance de l’arbitrage :
 
-▪ Rôle du logement dans l’économie française (investissement comme consommation) ▪ 80% des achats immobiliers se font à crédit (Arnault et al. (2015)) ▪ Difficultés croissantes dans l’accès au marché immobilier :
+- Rôle du logement dans l’économie française (investissement comme consommation)
+- 80% des achats immobiliers se font à crédit (Arnault et al. (2015))
+- Difficultés croissantes dans l’accès au marché immobilier :
 
-▪ Rôle des aides familiales (Bonnet et al. (2016), Boussard et Arnold (2016)) ▪ Creusement de l’écart de revenu entre emprunteurs et ménage moyen ❑Quels sont les effets des conditions de crédit sur l’accession à la
-
-propriété et les prix de l’immobilier ?
+- Rôle des aides familiales (Bonnet et al. (2016), Boussard et Arnold (2016))
+- Creusement de l’écart de revenu entre emprunteurs et ménage moyen ❑Quels sont les effets des conditions de crédit sur l’accession à la propriété et les prix de l’immobilier ?
 
 <!-- p. 3 -->
 <!-- entete-page: Notre démarche -->
 <!-- pied-page: 3 -->
 
-### ❑Analyser l’effet des conditions de crédit immobilier sur l’accession à la propriété et les prix immobiliers ❑En utilisant les réformes du Prêt à Taux Zéro entre 2009 et 2011, dont l’objectif est de favoriser l’accession à la propriété en subventionnant le crédit immobilier
+### Analyser l’effet des conditions de crédit immobilier sur l’accession à la propriété et les prix immobiliers ❑En utilisant les réformes du Prêt à Taux Zéro entre 2009 et 2011, dont l’objectif est de favoriser l’accession à la propriété en subventionnant le crédit immobilier
 
-### ❑Et une base de données de prêts immobiliers renseignant la localisation du logement, au niveau du code postal ❑Nous identifions des mouvements d’offre de credit exogènes grâce aux variations de la politique du Prêt à Taux Zéro
+### Et une base de données de prêts immobiliers renseignant la localisation du logement, au niveau du code postal ❑Nous identifions des mouvements d’offre de credit exogènes grâce aux variations de la politique du Prêt à Taux Zéro
 
 <!-- p. 4 -->
 <!-- entete-page: Nos résultats -->
 <!-- pied-page: 4 -->
 
-### ❑Nous documentons une hausse importante de l’écart de revenu entre les emprunteurs immobiliers et le ménage moyen ❑Le Prêt à Taux Zéro constitue un choc positif d’offre de crédit: il augmente le volume total du crédit, la taille du crédit moyen et le nombre de prêts observés ❑Il facilite l’entrée sur le marché du crédit, au sens où il réduit la différence entre le revenu des emprunteurs et celui du ménage moyen et augmente le rapport entre taille du prêt et revenu ❑Cette subvention a des effets secondaires. A court terme, elle contribue à
+### Nous documentons une hausse importante de l’écart de revenu entre les emprunteurs immobiliers et le ménage moyen ❑Le Prêt à Taux Zéro constitue un choc positif d’offre de crédit: il augmente le volume total du crédit, la taille du crédit moyen et le nombre de prêts observés ❑Il facilite l’entrée sur le marché du crédit, au sens où il réduit la différence entre le revenu des emprunteurs et celui du ménage moyen et augmente le rapport entre taille du prêt et revenu ❑Cette subvention a des effets secondaires. A court terme, elle contribue à
 
 l’augmentation des prix immobiliers. L’élasticité des prix immobiliers au credit immobilier est particulièrement élevée en France.
 
@@ -72,7 +73,10 @@ l’augmentation des prix immobiliers. L’élasticité des prix immobiliers au 
 
 # dépendent du
 
-▪ revenu, ▪ taille du ménage, ▪ localisation selon les zones des politiques du logement, ▪ logement neuf ou ancien ❑Les prêts sont distribués par les banques qui gèrent le risque de
+- revenu,
+- taille du ménage,
+- localisation selon les zones des politiques du logement,
+- logement neuf ou ancien ❑Les prêts sont distribués par les banques qui gèrent le risque de
 
 # crédit et sont compensées de l’absence d’intérêts par des déductions fiscales.
 
@@ -131,21 +135,31 @@ Figure 1 – Montants de PTZ disponible en euros, entre 2009 et 2011, zone C
 <!-- entete-page: Données de prêts -->
 <!-- pied-page: 10 -->
 
-# ❑Collecte
+# Collecte
 
-▪ Collecte ad-hoc par le superviseur bancaire ▪ Enquête auprès d’établissements de caution et d’établissements de crédit ▪ Rassemble des crédits immobiliers des principaux acteurs français ▪ Permet la localisation du logement, au niveau du code-postal sur lequel se fonde l’identification des effets ❑Représentativité
+- Collecte ad-hoc par le superviseur bancaire
+- Enquête auprès d’établissements de caution et d’établissements de crédit
+- Rassemble des crédits immobiliers des principaux acteurs français
+- Permet la localisation du logement, au niveau du code-postal sur lequel se fonde l’identification des effets ❑Représentativité
 
-▪ Financement de résidence principale en France métropolitaine ▪ Sur la période 2009-2011 qui a connu trois contextes de PTZ différentes
+- Financement de résidence principale en France métropolitaine
+- Sur la période 2009-2011 qui a connu trois contextes de PTZ différentes
 
 <!-- p. 11 -->
 <!-- entete-page: Données -->
 <!-- pied-page: 11 -->
 
-# ❑Données de crédits
+# Données de crédits
 
-▪ Localisation du logement, au niveau du code-postal ▪ Prix du logement ▪ Caractéristiques du prêt : montant, LTV, notation ▪ Caractéristiques de l’emprunteur : âge, revenu ▪ Limite : pas de caractéristiques hédoniques ❑Autres sources de données
+- Localisation du logement, au niveau du code-postal
+- Prix du logement
+- Caractéristiques du prêt : montant, LTV, notation
+- Caractéristiques de l’emprunteur : âge, revenu
+- Limite : pas de caractéristiques hédoniques ❑Autres sources de données
 
-▪ Données DGFIP sur le revenu fiscal moyen par ménage par commune ▪ Taux d’intérêt moyen sur le credit immobilier (Banque de France) ▪ Données sur les caractéristiques des logements par commune (recensement INSEE)
+- Données DGFIP sur le revenu fiscal moyen par ménage par commune
+- Taux d’intérêt moyen sur le credit immobilier (Banque de France)
+- Données sur les caractéristiques des logements par commune (recensement INSEE)
 
 <!-- p. 12 -->
 <!-- pied-page: 12 -->
@@ -180,7 +194,7 @@ Figure 2 – Zones des politiques du logement, 2009
 <!-- entete-page: Conséquence du zonage -->
 <!-- pied-page: 15 -->
 
-## ❑Le zonage de la politique du logement crée une dépendance entre le montant de PTZ disponible et les prix immobiliers
+## Le zonage de la politique du logement crée une dépendance entre le montant de PTZ disponible et les prix immobiliers
 
 # Marché immobilier
 
@@ -188,7 +202,7 @@ Figure 2 – Zones des politiques du logement, 2009
 
 # PTZ
 
-## ❑Pour que notre instrument soit pertinent, nous échantillonnons les codes postaux pour lesquels cette dépendance est limitée
+## Pour que notre instrument soit pertinent, nous échantillonnons les codes postaux pour lesquels cette dépendance est limitée
 
 <!-- p. 16 -->
 <!-- entete-page: Sélection de l’échantillon -->
@@ -204,13 +218,15 @@ Note: Chaque hexagone représente une commune. Nous considérons deux zones ABC,
 <!-- entete-page: Sélection de l’échantillon -->
 <!-- pied-page: 17 -->
 
-## ❑Des communes comparables autour des frontières :
+## Des communes comparables autour des frontières :
 
-▪ Différence de prix autour des frontières : moins de 0,4% ▪ Prix maximum observé dans la zone la ‘moins’ chère : environ 70% des frontières ▪ Prix moyen supérieur dans la zone la ‘moins’ chère : plus de 40% des frontières ❑Après sélection des codes postaux frontaliers :
+- Différence de prix autour des frontières : moins de 0,4%
+- Prix maximum observé dans la zone la ‘moins’ chère : environ 70% des frontières
+- Prix moyen supérieur dans la zone la ‘moins’ chère : plus de 40% des frontières ❑Après sélection des codes postaux frontaliers :
 
-▪ La segmentation des prix selon les zones des politiques du logement perd de sa précision (40%) ▪ Chute importante de l’homogénéité des zones ABC (ratio de variance inter-classe sur intra-classe) – baisse de 80% ❑ Nous nous concentrons sur un sous-échantillon des villes
-
-françaises, proches des marches les plus dynamiques, dans lesquelles les biens sont plus chers et les acheteurs ont un revenu plus élevé (que la moyenne nationale)
+- La segmentation des prix selon les zones des politiques du logement perd de sa précision (40%)
+- Chute importante de l’homogénéité des zones ABC (ratio de variance inter-classe sur intra-classe) – baisse de 80%
+- Nous nous concentrons sur un sous-échantillon des villes françaises, proches des marches les plus dynamiques, dans lesquelles les biens sont plus chers et les acheteurs ont un revenu plus élevé (que la moyenne nationale)
 
 <!-- p. 18 -->
 <!-- pied-page: 18 -->
@@ -221,7 +237,7 @@ françaises, proches des marches les plus dynamiques, dans lesquelles les biens 
 <!-- entete-page: Mesurer la sélection sur le marché du crédit -->
 <!-- pied-page: 19 -->
 
-## ❑Nous observons les ménages sur le marché du credit ❑Nous comparons leur revenu au revenu moyen dans la population
+## Nous observons les ménages sur le marché du credit ❑Nous comparons leur revenu au revenu moyen dans la population
 
 30
 
@@ -274,9 +290,11 @@ Figure 4 – Différence entre le revenu des emprunteurs pour l’achat immobili
 | # ZIP code | 1633 | 1633 | 1633 | 1633 | 1633 |
 <!-- /tableau -->
 
-## ❑Plus de PTZ permet
+## Plus de PTZ permet
 
-▪ Une différence de revenu plus faible : 10% de PTZ en plus, réduction de l’écart de revenu de 0,3% ▪ Un ratio de LTI (loan-to-income) plus élevé ➢Politique d’octroi plus généreuse ▪ Un ratio de LTV (loan-to-value) plus élevé : 10% de PTZ en plus, hausse de la LTV de 0,1% ➢Conditions d’octroi affectées
+- Une différence de revenu plus faible : 10% de PTZ en plus, réduction de l’écart de revenu de 0,3%
+- Un ratio de LTI (loan-to-income) plus élevé ➢Politique d’octroi plus généreuse
+- Un ratio de LTV (loan-to-value) plus élevé : 10% de PTZ en plus, hausse de la LTV de 0,1% ➢Conditions d’octroi affectées
 
 21
 
@@ -367,7 +385,7 @@ Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit -
 | › # ZIP code | 1452 1452 1452 1452 |
 <!-- /tableau -->
 
-## ❑‘Spontanément’, une hausse du taux de croissance du crédit moyen de 1 point de pourcentage conduit à une hausse du taux de croissance des prix immo de 0,7 point de pourcentage. ❑Un PTZ plus généreux est associé à des prix plus élevés
+## ‘Spontanément’, une hausse du taux de croissance du crédit moyen de 1 point de pourcentage conduit à une hausse du taux de croissance des prix immo de 0,7 point de pourcentage. ❑Un PTZ plus généreux est associé à des prix plus élevés
 
 <!-- p. 27 -->
 <!-- entete-page: Crédit et prix de l’immobilier -->
@@ -387,17 +405,17 @@ Le PTZ permet un choc de crédit positif : - Augmentation du volume de crédit -
 | › # ZIP code | 1452 | 1452 | 1452 |
 <!-- /tableau -->
 
-## ❑Utilisation du PTZ comme instrument pour le crédit ❑Confirme forte relation entre crédit et prix pour volume de crédit et montant moyen du crédit ❑Élasticité des prix au montant du crédit : 0,7
+## Utilisation du PTZ comme instrument pour le crédit ❑Confirme forte relation entre crédit et prix pour volume de crédit et montant moyen du crédit ❑Élasticité des prix au montant du crédit : 0,7
 
 <!-- p. 28 -->
 <!-- entete-page: Élasticité des prix au crédit immobilier -->
 <!-- pied-page: 28 -->
 
-## ❑L’élasticité des prix de l’immobilier au crédit est élevée ❑Notamment en comparaison internationale : Favara, Imbs (2015) -
+## L’élasticité des prix de l’immobilier au crédit est élevée ❑Notamment en comparaison internationale : Favara, Imbs (2015) -
 
 ## 0,2 pour les États-Unis ❑Explications du niveau élevé :
 
-## ➢Échantillonnage des villes frontalières ➢Faible élasticité de l’offre de logement ❑Autres sources possibles de biais de l’estimateur :
+## Échantillonnage des villes frontalières ➢Faible élasticité de l’offre de logement ❑Autres sources possibles de biais de l’estimateur :
 
 Ménages éligible et non-éligibles : peu probable vues les conditions d’éligibilité en termes de revenu Choix de localisation de l’achat : résultats robustes dans un échantillon de villes frontalières ‘externes’ donc non sujettes à la hausse de la demande du fait de la relocalisation
 
@@ -412,7 +430,7 @@ Ménages éligible et non-éligibles : peu probable vues les conditions d’éli
 <!-- entete-page: Conclusion -->
 <!-- pied-page: 30 -->
 
-### ❑Nous documentons une hausse importante de l’écart de revenu entre les emprunteurs immobiliers et le ménage moyen ❑Le Prêt à Taux Zéro constitue un choc positif d’offre de crédit ❑Il permet de relâcher la contrainte de LTV (loan-to-value, 1 – le taux d’apport) ❑Cela facilite l’entrée sur le marché du crédit, au sens où cela réduit la différence entre le revenu des emprunteurs et celui du ménage moyen ❑Cette subvention a des effets secondaires. Elle contribue à l’augmentation
+### Nous documentons une hausse importante de l’écart de revenu entre les emprunteurs immobiliers et le ménage moyen ❑Le Prêt à Taux Zéro constitue un choc positif d’offre de crédit ❑Il permet de relâcher la contrainte de LTV (loan-to-value, 1 – le taux d’apport) ❑Cela facilite l’entrée sur le marché du crédit, au sens où cela réduit la différence entre le revenu des emprunteurs et celui du ménage moyen ❑Cette subvention a des effets secondaires. Elle contribue à l’augmentation
 
 des prix immobiliers à court terme. L’élasticité des prix immobiliers au credit immobilier est particulièrement élevée en France.
 
@@ -425,7 +443,7 @@ des prix immobiliers à court terme. L’élasticité des prix immobiliers au cr
 <!-- entete-page: Commentaires sur l’élasticité -->
 <!-- pied-page: 32 -->
 
-## ❑Elle est forte en comparaison internationale (0,2 aux Etats-Unis). Mais l’élasticité de l’offre de logement en France est particulièrement faible d’après les estimations de l’OCDE.
+## Elle est forte en comparaison internationale (0,2 aux Etats-Unis). Mais l’élasticité de l’offre de logement en France est particulièrement faible d’après les estimations de l’OCDE.
 
 p
 

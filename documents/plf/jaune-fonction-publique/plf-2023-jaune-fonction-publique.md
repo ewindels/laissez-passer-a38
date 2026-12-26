@@ -501,9 +501,9 @@ Dans cette étude, le temps partiel regroupe les postes à temps partiel proprem
 
 - Colin S., Pons Y. (2021), « Fonction publique de l’État : hors établissements d’enseignement et de recherche, 70 % des agents travaillent dans les services territoriaux dont 12 % au sein de l’administration territoriale de l’État et autant dans les établissements publics », Rapport annuel sur l’état de la fonction publique, édition 2021, DGAFP.
 
-###### • Donzeau N., Pons Y. (2022), « En 2020, l’emploi continue d’augmenter dans la fonction publique, notamment dans le versant hospitalier », Insee Première n° 1897, Insee, mars.
+- Donzeau N., Pons Y. (2022), « En 2020, l’emploi continue d’augmenter dans la fonction publique, notamment dans le versant hospitalier », Insee Première n° 1897, Insee, mars.
 
-###### • Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
+- Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
 
 <!-- p. 19 -->
 <!-- entete-page: Vues d’ensemble -->
@@ -814,9 +814,9 @@ Bien qu’elle n’ait pas d’existence juridique, la notion de catégorie A+ e
 
 ### Pour en savoir plus
 
-###### • Donzeau N., Pons Y. (2022), « En 2020, l’emploi continue d’augmenter dans la fonction publique, notamment dans le versant hospitalier », Insee Première n° 1897, Insee, mars.
+- Donzeau N., Pons Y. (2022), « En 2020, l’emploi continue d’augmenter dans la fonction publique, notamment dans le versant hospitalier », Insee Première n° 1897, Insee, mars.
 
-###### • Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
+- Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
 
 <!-- p. 27 -->
 <!-- entete-page: Vues d’ensemble -->
@@ -1046,9 +1046,9 @@ Bien qu’elle n’ait pas d’existence juridique, la notion de catégorie A+ e
 
 ### Pour en savoir plus
 
-###### • Donzeau N., Pons Y. (2022), « En 2020, l’emploi continue d’augmenter dans la fonction publique, notamment dans le versant hospitalier », Insee Première n° 1897, Insee, mars.
+- Donzeau N., Pons Y. (2022), « En 2020, l’emploi continue d’augmenter dans la fonction publique, notamment dans le versant hospitalier », Insee Première n° 1897, Insee, mars.
 
-###### • Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
+- Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
 
 <!-- p. 33 -->
 <!-- pied-page: Faits et chiffres • édition 2022 - 35 -->
@@ -2014,23 +2014,23 @@ Les recrutements encore non couverts par l’enquête de la DGAFP sont constitu�
 
 ### Pour en savoir plus
 
-###### • Arnoult E., Villedieu P., Prevot M. (2022), « Le concours externe des IRA : une réussite différenciée selon l’âge, le sexe, le niveau de diplôme et l’origine supposée des candidats », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2022.
+- Arnoult E., Villedieu P., Prevot M. (2022), « Le concours externe des IRA : une réussite différenciée selon l’âge, le sexe, le niveau de diplôme et l’origine supposée des candidats », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2022.
 
-###### • Challe L., L’Horty Y., Petit P. (2022), « Le “testing” montre que des discriminations persistent dans l’accès à l’entretien d’embauche, y compris dans la fonction publique », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2022.
+- Challe L., L’Horty Y., Petit P. (2022), « Le “testing” montre que des discriminations persistent dans l’accès à l’entretien d’embauche, y compris dans la fonction publique », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2022.
 
-###### • Collet M., Rioux L. (2017), « Scolarité, vie familiale, vie professionnelle, retraite : parcours et inégalités entre femmes et hommes aux différents âges de la vie », Femmes et hommes, l’égalité en question – Insee Références, édition 2017.
+- Collet M., Rioux L. (2017), « Scolarité, vie familiale, vie professionnelle, retraite : parcours et inégalités entre femmes et hommes aux différents âges de la vie », Femmes et hommes, l’égalité en question – Insee Références, édition 2017.
 
-###### • Daussin-Benichou J.-M., Idmachiche S., Leduc A., Pouliquen E. (2015), « Souhaiter entrer dans la fonction publique de l’État : quel rôle des déterminants économiques ? », France Portrait social – Insee Références, édition 2015.
+- Daussin-Benichou J.-M., Idmachiche S., Leduc A., Pouliquen E. (2015), « Souhaiter entrer dans la fonction publique de l’État : quel rôle des déterminants économiques ? », France Portrait social – Insee Références, édition 2015.
 
-###### • SDessi-DGAFP K. (2022), « 253 000 offres d’emploi ont été publiées sur le site Place de l’emploi public en 2021 », Stats Rapides n° 80, mai.
+- SDessi-DGAFP K. (2022), « 253 000 offres d’emploi ont été publiées sur le site Place de l’emploi public en 2021 », Stats Rapides n° 80, mai.
 
-###### • Flachère M., Pouliquen E. (2015), « Surqualification et sentiment de déclassement : public-privé, des profils et des opinions proches », Études, recherche et débats n° 2, DGAFP.
+- Flachère M., Pouliquen E. (2015), « Surqualification et sentiment de déclassement : public-privé, des profils et des opinions proches », Études, recherche et débats n° 2, DGAFP.
 
-###### • Peyrin A., Signoretto C. (2020), « L’insertion des jeunes dans la fonction publique de l’État entre 1991 et 2015 : constances et changements », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
+- Peyrin A., Signoretto C. (2020), « L’insertion des jeunes dans la fonction publique de l’État entre 1991 et 2015 : constances et changements », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
 
-###### • Pons Y. (2020), « Recherche des demandeurs d’emploi : la fonction publique plus attrayante en 2019 qu’en 2010 », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
+- Pons Y. (2020), « Recherche des demandeurs d’emploi : la fonction publique plus attrayante en 2019 qu’en 2010 », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
 
-###### • SDessi-DGAFP (2020), « Quel rôle des déterminants économiques sur les candidatures dans la fonction publique de l’État ? », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
+- SDessi-DGAFP (2020), « Quel rôle des déterminants économiques sur les candidatures dans la fonction publique de l’État ? », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
 
 <!-- p. 55 -->
 <!-- entete-page: Vues d’ensemble -->
@@ -3498,21 +3498,21 @@ nd : non disponible
 
 ### Pour en savoir plus
 
-###### • CNRACL (2021), « Recueil statistique de la CNRACL », édition 2021.
+- CNRACL (2021), « Recueil statistique de la CNRACL », édition 2021.
 
-###### • Comité de suivi des retraites (2021, 2022), Premier et deuxième avis annuels du Comité de suivi des retraites, juillet.
+- Comité de suivi des retraites (2021, 2022), Premier et deuxième avis annuels du Comité de suivi des retraites, juillet.
 
-###### • Conseil d’orientation des retraites (2021, 2022), « Évolutions et perspectives des retraites en France », Rapports annuels du COR, juin.
+- Conseil d’orientation des retraites (2021, 2022), « Évolutions et perspectives des retraites en France », Rapports annuels du COR, juin.
 
-###### • Direction du budget (2021), Rapport sur les pensions de retraite de la fonction publique, annexe au projet de loi de finances pour 2021.
+- Direction du budget (2021), Rapport sur les pensions de retraite de la fonction publique, annexe au projet de loi de finances pour 2021.
 
-###### • FSPOEIE (2021), « Rapport annuel FSPOEIE 2020 », 2021.
+- FSPOEIE (2021), « Rapport annuel FSPOEIE 2020 », 2021.
 
-###### • Ircantec (2021), « Rapport d’activité de l’Ircantec », édition 2021.
+- Ircantec (2021), « Rapport d’activité de l’Ircantec », édition 2021.
 
-###### • Service des retraites de l’État (2021), « Les chiffres clés des retraites de l’État », « Le recueil statistique », « L’abrégé statistique », édition 2021.
+- Service des retraites de l’État (2021), « Les chiffres clés des retraites de l’État », « Le recueil statistique », « L’abrégé statistique », édition 2021.
 
-###### • Vaslin Y. et al. (2020, 2021), « Les départs à la retraite dans la fonction publique » (fiches thématiques 5 ou données complémentaires), Rapport annuel sur l’état de la fonction publique, édition 2021 et édition 2022, DGAFP.
+- Vaslin Y. et al. (2020, 2021), « Les départs à la retraite dans la fonction publique » (fiches thématiques 5 ou données complémentaires), Rapport annuel sur l’état de la fonction publique, édition 2021 et édition 2022, DGAFP.
 
 <!-- p. 83 -->
 <!-- pied-page: Faits et chiffres • édition 2022 - 85 -->
@@ -4306,21 +4306,21 @@ Les corps sont classés en trois catégories hiérarchiques (A, B et C) selon le
 
 ### Pour en savoir plus
 
-###### • Bour R., Volat G. (2022), « Les salaires dans la fonction publique de l’État », Insee Première n° 1 914, juillet.
+- Bour R., Volat G. (2022), « Les salaires dans la fonction publique de l’État », Insee Première n° 1 914, juillet.
 
-###### • Bour R., Massis D. (2022), « Les salaires dans la fonction publique territoriale », Insee Première n° 1 915, juillet.
+- Bour R., Massis D. (2022), « Les salaires dans la fonction publique territoriale », Insee Première n° 1 915, juillet.
 
-###### • Bour R., Dixte C. (2022), « Les salaires dans la fonction publique hospitalière », Insee Première n° XXXX.
+- Bour R., Dixte C. (2022), « Les salaires dans la fonction publique hospitalière », Insee Première n° XXXX.
 
-###### • Godet F., Dixte C., Massis D. (2021), « Les rémunérations dans la fonction publique en 2019 », in Rapport annuel sur l’état de la fonction publique, édition 2021, DGAFP.
+- Godet F., Dixte C., Massis D. (2021), « Les rémunérations dans la fonction publique en 2019 », in Rapport annuel sur l’état de la fonction publique, édition 2021, DGAFP.
 
-###### • Insee (2022), « Emploi, chômage, revenus du travail », Insee Références, édition 2022.
+- Insee (2022), « Emploi, chômage, revenus du travail », Insee Références, édition 2022.
 
-###### • Lépine F.-X. (2021), « La rémunération des personnels militaires en 2020 », Écodef n° 192, septembre.
+- Lépine F.-X. (2021), « La rémunération des personnels militaires en 2020 », Écodef n° 192, septembre.
 
-###### • Peroumal C. (2021), « La rémunération des militaires de la gendarmerie en 2020 », Écodef n° 194, octobre.
+- Peroumal C. (2021), « La rémunération des militaires de la gendarmerie en 2020 », Écodef n° 194, octobre.
 
-###### • Sanchez Gonzalez J., Sueur É. (2022), « Les salaires dans le secteur privé en 2020 − Des évolutions atypiques du fait de la crise sanitaire », Insee Première n° 1 898, avril.
+- Sanchez Gonzalez J., Sueur É. (2022), « Les salaires dans le secteur privé en 2020 − Des évolutions atypiques du fait de la crise sanitaire », Insee Première n° 1 898, avril.
 
 <!-- p. 101 -->
 <!-- entete-page: Vues d’ensemble -->
@@ -5123,23 +5123,23 @@ Les corps sont classés en trois catégories hiérarchiques (A, B et C) selon le
 
 ### Pour en savoir plus
 
-###### • Bour R., Volat G. (2022), « Les salaires dans la fonction publique de l’État », Insee Première n° 1914, juillet.
+- Bour R., Volat G. (2022), « Les salaires dans la fonction publique de l’État », Insee Première n° 1914, juillet.
 
-###### • Bour R., Massis D. (2022), « Les salaires dans la fonction publique territoriale », Insee Première n° 1915, juillet.
+- Bour R., Massis D. (2022), « Les salaires dans la fonction publique territoriale », Insee Première n° 1915, juillet.
 
-###### • Bour R., Dixte C. (2022), « Les salaires dans la fonction publique hospitalière », Insee Première n°XXXX
+- Bour R., Dixte C. (2022), « Les salaires dans la fonction publique hospitalière », Insee Première n°XXXX
 
-###### • SDessi/DGAFP (2021), « Au quatrième trimestre 2020, l’indice de traitement brut – grille indiciaire est stable », Stats Rapides n° 68, mars.
+- SDessi/DGAFP (2021), « Au quatrième trimestre 2020, l’indice de traitement brut – grille indiciaire est stable », Stats Rapides n° 68, mars.
 
-###### • Godet F., Dixte C., Massis D. (2021), « Les rémunérations dans la fonction publique en 2019 », in Rapport annuel sur l’état de la fonction publique, édition 2021, DGAFP.
+- Godet F., Dixte C., Massis D. (2021), « Les rémunérations dans la fonction publique en 2019 », in Rapport annuel sur l’état de la fonction publique, édition 2021, DGAFP.
 
-###### • Insee (2022), « Emploi, chômage, revenus du travail » Insee Références, édition 2022.
+- Insee (2022), « Emploi, chômage, revenus du travail » Insee Références, édition 2022.
 
-###### • Lépine F.-X. (2021), « La rémunération des personnels militaires en 2020 », Ecodef n° 192, septembre.
+- Lépine F.-X. (2021), « La rémunération des personnels militaires en 2020 », Ecodef n° 192, septembre.
 
-###### • Peroumal C. (2021), « La rémunération des militaires de la gendarmerie en 2020 », Ecodef n° 194, octobre.
+- Peroumal C. (2021), « La rémunération des militaires de la gendarmerie en 2020 », Ecodef n° 194, octobre.
 
-###### • Sanchez Gonzalez J., Sueur É. (2022), « Les salaires dans le secteur privé en 2020 − Des évolutions atypiques du fait de la crise sanitaire », Insee Première n° 1 898.
+- Sanchez Gonzalez J., Sueur É. (2022), « Les salaires dans le secteur privé en 2020 − Des évolutions atypiques du fait de la crise sanitaire », Insee Première n° 1 898.
 
 <!-- p. 119 -->
 <!-- pied-page: Faits et chiffres • édition 2022 - 121 -->
@@ -6373,20 +6373,20 @@ Lecture : En 2021, les hommes en emploi au sens du BIT et travaillant dans la 
 
 ### Bibliographie
 
-###### • Amossé T. (2020), « La nomenclature socioprofessionnelle 2020 : continuité et innovation, pour des usages renforcés », Courrier des statistiques n° 4, Insee. https://www.insee.fr/fr/ information/4497076?sommaire=4497095
+- Amossé T. (2020), « La nomenclature socioprofessionnelle 2020 : continuité et innovation, pour des usages renforcés », Courrier des statistiques n° 4, Insee. https://www.insee.fr/fr/ information/4497076?sommaire=4497095
 
-###### • Baradji E., Davie E., Duval J. (2016), « Temps partiel subi et choisi dans la fonction publique et le secteur privé », Point Stat n° 21, DGAFP, mai. https://www.fonction-publique.gouv.fr/files/ files/statistiques/point_stat/temps-partiel-2016.pdf
+- Baradji E., Davie E., Duval J. (2016), « Temps partiel subi et choisi dans la fonction publique et le secteur privé », Point Stat n° 21, DGAFP, mai. https://www.fonction-publique.gouv.fr/files/ files/statistiques/point_stat/temps-partiel-2016.pdf
 
-###### • Baradji E., Zilloniz S. (2019), « Organisation et contraintes du temps de travail : une typologie en six catégories », Point Stat n° 29, DGAFP, février. https://www.fonction-publique.gouv.fr/ files/files/statistiques/point_stat/organisation-temps-de-travail.pdf
+- Baradji E., Zilloniz S. (2019), « Organisation et contraintes du temps de travail : une typologie en six catégories », Point Stat n° 29, DGAFP, février. https://www.fonction-publique.gouv.fr/ files/files/statistiques/point_stat/organisation-temps-de-travail.pdf
 
-###### • Beswick C., Zilloniz S. (2017), « Les congés payés et jours de RTT : quel lien avec l’organisation du travail ? », Dares Analyses n° 054, août. https://dares.travail-emploi.gouv.fr/sites/default/ files/pdf/2017-054.pdf
+- Beswick C., Zilloniz S. (2017), « Les congés payés et jours de RTT : quel lien avec l’organisation du travail ? », Dares Analyses n° 054, août. https://dares.travail-emploi.gouv.fr/sites/default/ files/pdf/2017-054.pdf
 
-###### • Département de l’emploi et des revenus d’activité (Insee) [2021], « L’enquête Emploi se rénove en 2021 : des raisons de sa refonte aux impacts sur la mesure de l’emploi et du chômage », Insee Analyses n° 65, juin. https://www.insee.fr/fr/statistiques/5402123
+- Département de l’emploi et des revenus d’activité (Insee) [2021], « L’enquête Emploi se rénove en 2021 : des raisons de sa refonte aux impacts sur la mesure de l’emploi et du chômage », Insee Analyses n° 65, juin. https://www.insee.fr/fr/statistiques/5402123
 
-###### • Hallépée S., Mauroux A. (2019), « Quels sont les salariés concernés par le télétravail ? », Dares Analyses n° 051, novembre. https://dares.travail-emploi.gouv.fr/sites/default/files/pdf/dares_ analyses_salaries_teletravail.pdf
+- Hallépée S., Mauroux A. (2019), « Quels sont les salariés concernés par le télétravail ? », Dares Analyses n° 051, novembre. https://dares.travail-emploi.gouv.fr/sites/default/files/pdf/dares_ analyses_salaries_teletravail.pdf
 
-###### • Jauneau Y. (2022), « En 2021, en moyenne chaque semaine, un salarié sur cinq a télétravaillé », Insee Focus n° 263, mars. https://www.insee.fr/fr/statistiques/6209490
+- Jauneau Y. (2022), « En 2021, en moyenne chaque semaine, un salarié sur cinq a télétravaillé », Insee Focus n° 263, mars. https://www.insee.fr/fr/statistiques/6209490
 
 - Lamy A., Zilloniz S. (2019), « Prévention des risques psychosociaux : les employeurs du public déclarent une forte exposition et une prévention active », Point Stat n° 31, DGAFP, février. https://www.fonction-publique.gouv.fr/files/files/statistiques/point_stat/prevention_ risques_psychosociaux.pdf
 
-###### • Létroublon C., Daniel C. (2018), « Le travail en horaires atypiques : quels salariés pour quelle organisation du temps de travail ? », Dares Analyses n° 030, juin. https://dares.travail-emploi. gouv.fr/sites/default/files/pdf/2018-030.pdf
+- Létroublon C., Daniel C. (2018), « Le travail en horaires atypiques : quels salariés pour quelle organisation du temps de travail ? », Dares Analyses n° 030, juin. https://dares.travail-emploi. gouv.fr/sites/default/files/pdf/2018-030.pdf

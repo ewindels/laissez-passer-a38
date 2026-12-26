@@ -918,11 +918,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 3 292 418 953 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1716,8 +1712,6 @@ Les principaux mouvements de fongibilité internes sont présentés comme suit :
 
 - 129 900 € en AE=CP sont venus alimenter le financement des aides aux communes pour la restructuration défense (FSCT) depuis la ligne fonds exceptionnel des départements (Saint-Martin), aucun crédit n’ayant été ouvert à ce titre en LFI 2020 ;
 
-•
-
 - 23 000 € en AE=CP ont été déplacés du BOP3 vers le BOP1 pour la mission opérationnelle transfrontalière (MOT).
 
 <!-- p. 52 -->
@@ -1755,11 +1749,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 99 563 876 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

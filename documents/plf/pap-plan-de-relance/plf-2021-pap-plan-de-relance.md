@@ -3119,7 +3119,7 @@ A la suite du dispositif exceptionnel d’activité partielle mobilisé dès le 
 | Total | 4 988 000 000 | 4 988 000 000 |
 <!-- /tableau -->
 
-### ● Activité partielle
+### Activité partielle
 
 L’activité partielle s’adapte à la relance pour donner une meilleure visibilité aux salariés et aux employeurs avec la création d’un dispositif double :
 
@@ -3136,7 +3136,7 @@ Ce montant permettrait le placement en activité partielle d’environ 1 000 000
 
 En nomenclature cette dépense est un transfert aux entreprises.
 
-### ● FNE-Formation
+### FNE-Formation
 
 Le FNE-Formation est un dispositif dédié à la formation des salariés, en particulier ceux placés en activité partielle ou en activité partielle de longue durée. Il consiste notamment en une prise en charge par l’État d’une partie des coûts pédagogiques du projet de formation afin de faciliter la continuité de l’activité des salariés face aux transformations liées aux mutations économiques, et de favoriser leur adaptation à de nouveaux emplois en cas de changements professionnels dus à l’évolution technique ou à la modification des conditions de production.
 

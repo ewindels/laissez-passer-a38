@@ -31,8 +31,6 @@ errata: []
 
 ###### Mai 2019
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2018 – mai 2019 -->
 
@@ -526,8 +524,6 @@ Le quatrième chapitre porte sur la démarche de performance. Malgré des adapta
 
 Ces développements conduisent à formuler au cours du rapport douze recommandations. La Cour présente également un suivi des recommandations formulées au titre des gestions 2016 et 2017, ainsi que des recommandations issues des notes d’exécution budgétaires de l’exercice 2016 mentionnées dans le référé adressé le 19 juillet 2017 par le Premier président au ministre de l’action et des comptes publics6.
 
-•
-
 [^6]: 6 Cour des comptes, Référé sur les recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances. 19 juillet 2017, 11 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 27 -->
@@ -903,9 +899,7 @@ o d’autre part sur les entreprises avec le CICE (- 3,5 Md€), la
 
 diminution du taux d’IS (- 1,2 Md€) ;
 
-- mais également des mesures de réduction d’impôt mécaniques
-
-(- 7,1 Md€), principalement celles qui traduisent les conséquences du contentieux de série21 concernant la taxe à 3 % sur les dividendes : non reconduction des contributions exceptionnelles à l’IS de 2017 (- 4,8 Md€) et suppression de la taxe à 3 % sur les dividendes, invalidée (- 1,8 Md€).
+- mais également des mesures de réduction d’impôt mécaniques (- 7,1 Md€), principalement celles qui traduisent les conséquences du contentieux de série21 concernant la taxe à 3 % sur les dividendes : non reconduction des contributions exceptionnelles à l’IS de 2017 (- 4,8 Md€) et suppression de la taxe à 3 % sur les dividendes, invalidée (- 1,8 Md€).
 
 Ces mesures de baisse des prélèvements ont été compensées par les facteurs de hausse des recettes : l’évolution spontanée dynamique (+ 4,5 %, soit 13,5 Md€ corrigé des droits de mutation), le rattachement de 1,4 Md€ de droits de mutation 2017 (qui majore les recettes de + 2,8 Md€), les mesures de hausse de la fiscalité énergétique (+ 4,1 Md€)22 et de la TVA dans certains secteurs (+ 0,9 Md€).
 
@@ -1545,9 +1539,7 @@ L’écart de 8,8 Md€ entre prévision et exécution des recettes fiscales net
 
 2017 ;
 
-- par le rattachement des droits de mutation 2017 à l’exercice 2018
-
-(+ 2,8 Md€) ;
+- par le rattachement des droits de mutation 2017 à l’exercice 2018 (+ 2,8 Md€) ;
 
 <!-- p. 71 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2018 – mai 2019 -->
@@ -1866,9 +1858,7 @@ En 2017, la Cour avait souligné le caractère volontariste de la programmation 
 
 - les dividendes et les recettes assimilées, du fait de la Caisse des dépôts et consignations (+ 0,5 Md€ par rapport à l’estimation de la LFI) et des entreprises non financières (+ 0,2 Md€), et malgré une surestimation du dividende de la Banque de France (- 0,3 Md€) ;
 
-- la vente de biens et services, notamment de quotas carbone
-
-(+ 0,3 Md€), dont le cours a plus que doublé en un an, en anticipation de la contraction de l’offre que devrait entraîner la réforme du système communautaire d’échange entrée en vigueur en 2019.
+- la vente de biens et services, notamment de quotas carbone (+ 0,3 Md€), dont le cours a plus que doublé en un an, en anticipation de la contraction de l’offre que devrait entraîner la réforme du système communautaire d’échange entrée en vigueur en 2019.
 
 Les autres recettes sont, pour l’essentiel, conformes à la prévision.
 
@@ -3813,9 +3803,7 @@ Ces dispositifs parallèles de suivi de la performance s’appuient généraleme
 
 Au-delà des tableaux de bord ministériels, de nombreux dispositifs de pilotage des administrations ont été mis en place parallèlement au dispositif de performance de la LOLF. En 2018, coexistaient ainsi :
 
-- les lettres de mission adressées par le Premier ministre aux ministres
-
-(« feuilles de route ministérielles ») ;
+- les lettres de mission adressées par le Premier ministre aux ministres (« feuilles de route ministérielles ») ;
 
 - les feuilles de route ou lettres de mission adressées par les ministres (ou le gouvernement) aux directeurs d’administration centrale et d’établissements publics ;
 
@@ -4887,7 +4875,7 @@ ANNEXES
 
 Sont présentées ci-dessous les principales conclusions d’une étude récente de l’OCDE sur les meilleures pratiques en matière de « budgétisation axée sur la performance » 187.
 
-######  La raison d’être et les objectifs de la démarche de performance doivent être clairement définis et refléter les intérêts des principales parties prenantes
+###### La raison d’être et les objectifs de la démarche de performance doivent être clairement définis et refléter les intérêts des principales parties prenantes
 
 - La raison d’être et les objectifs de la budgétisation par la performance, ainsi que la démarche retenue, doivent être détaillés dans un document de référence des finances publiques.
 
@@ -4897,7 +4885,7 @@ Sont présentées ci-dessous les principales conclusions d’une étude récente
 
 - Le principe de budgétisation par la performance doit bénéficier d’un fort portage politique et administratif.
 
-######  La budgétisation par la performance doit aligner le pilotage des dépenses et les priorités du gouvernement
+###### La budgétisation par la performance doit aligner le pilotage des dépenses et les priorités du gouvernement
 
 - Les propositions de budget doivent systématiquement être liées aux plans de développement nationaux, régionaux ou sectoriels, comme à toutes les orientations stratégiques prioritaires.
 
@@ -4911,7 +4899,7 @@ Sont présentées ci-dessous les principales conclusions d’une étude récente
 <!-- entete-page: 244 COUR DES COMPTES -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2018 – mai 2019 -->
 
-######  Le système de budgétisation par la performance doit être suffisamment flexible pour prendre en compte la diversité des programmes d’action publique et les interactions complexes entre les dépenses et les recettes.
+###### Le système de budgétisation par la performance doit être suffisamment flexible pour prendre en compte la diversité des programmes d’action publique et les interactions complexes entre les dépenses et les recettes.
 
 - Le type et le nombre des indicateurs de performance varie en fonction de la nature des programmes.
 
@@ -4921,7 +4909,7 @@ Sont présentées ci-dessous les principales conclusions d’une étude récente
 
 - La classification et les dispositifs de contrôles des dépenses doivent permettre de faciliter la gestion des programmes et le principe de reddition de comptes sur les résultats.
 
-######  La mise en œuvre de la logique de performance dans le cadre budgétaire doit être soutenue par des investissements, notamment en ressources humaines
+###### La mise en œuvre de la logique de performance dans le cadre budgétaire doit être soutenue par des investissements, notamment en ressources humaines
 
 - L’autorité budgétaire centrale doit se doter en interne des moyens nécessaires au développement de la budgétisation par la performance.
 
@@ -4929,7 +4917,7 @@ Sont présentées ci-dessous les principales conclusions d’une étude récente
 
 - L’institut national de production de statistiques, et les autres institutions fournissant des informations sur la performance des politiques publiques, doivent être dotés des moyens nécessaires à la production régulière d’information non financière fiable et de qualité.
 
-######  Elle doit faciliter la supervision systématique par le parlement et par les citoyens, dans une logique de reddition des comptes par le gouvernement sur ses résultats
+###### Elle doit faciliter la supervision systématique par le parlement et par les citoyens, dans une logique de reddition des comptes par le gouvernement sur ses résultats
 
 - Le budget annuel et les rapports de dépenses présentés au Parlement doivent contenir des informations sur les objectifs de performance et les résultats atteints.
 
@@ -4946,7 +4934,7 @@ ANNEXES
 
 - L’accès à l’information pour les citoyens, la société civile et les médias doit être facilité par la publication de l’information dans des formats accessibles (portails de performance en ligne, tableaux de bord, budgets citoyens, etc.).
 
-######  Cette démarche complète d’autres outils, également conçus pour orienter l’action publique vers une logique de performance, tels que l’évaluation des politiques publiques et les revues de dépenses.
+###### Cette démarche complète d’autres outils, également conçus pour orienter l’action publique vers une logique de performance, tels que l’évaluation des politiques publiques et les revues de dépenses.
 
 - La mise en œuvre d’études d’impact ex ante des nouvelles dépenses doit permettre une meilleure conception de ces programmes de dépense, incluant la création d’indicateurs-clés de performance, et faciliter le pilotage et l’évaluation ex post.
 
@@ -4954,7 +4942,7 @@ ANNEXES
 
 - Les examens de dépenses (spending reviews) sont utilisés conjointement avec la budgétisation axée sur les performances pour examiner la justification des dépenses et identifier les économies budgétaires pouvant être réaffectées pour soutenir les objectifs prioritaires.
 
-######  Les incitations autour du système de budgétisation axée sur la performance encouragent un comportement et un apprentissage axés sur la performance
+###### Les incitations autour du système de budgétisation axée sur la performance encouragent un comportement et un apprentissage axés sur la performance
 
 - Le centre gouvernemental promeut une culture de gestion axée sur la performance.
 

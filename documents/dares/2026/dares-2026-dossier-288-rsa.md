@@ -19,7 +19,7 @@ errata: []
 
 <!-- p. 1 -->
 
-# •D O CUMENT D’É TUDES
+# D O CUMENT D’É TUDES
 
 ##### J U I N 2 0 2 6 N ° 2 8 8
 
@@ -311,11 +311,11 @@ Tableau 1.2 : Pratiques adoptées dans l’expérimentation pour chaque dimensio
 
 |  | Avant la réforme, jusqu'à avril 2023 dans l’ensemble des territoires | 18 territoires de la 1ère vague d'expérimentation : d'avril 2023 à janvier 2025 |
 | --- | --- | --- |
-| Orientation en Parcours | • Prise en charge par le département • Entretien ou gestion algorithmique • Délai moyen entre la demande de RSA et l’orientation en parcours : 79 jours • 14 % des bRSA non orientés | • Co-diagnostic par FT et le département pour le flux (besoins sociaux et professionnels en vue du retour à l'emploi) • Entretien avec un seul type de conseiller ou gestion algorithmique pour le stock • Orientation vers 3 modalités d'accompagnement : à dominante sociale, professionnelle, ou socio-professionnelle • Critères d'orientation fondés sur l'appréciation de la situation de chaque personne au regard de l'emploi et des freins à son retour à l'emploi (santé, logement, mobilité, garde d'enfant, proche aidant) |
-| › Moyens d'accompagnement | • 41 % des bRSA inscrits à FT • 60 % des bRSA inscrits à FT sont accompagnés dans la modalité « guidé » (portefeuilles de 230 demandeurs d’emploi par conseiller en moyenne) | • Inscription systématique à FT • Désignation d'un correspondant France Travail assurant un relais à toutes les étapes du parcours • Taille de portefeuille réduite à moyens constants pour FT via une réallocation des conseillers • Moyens supplémentaires fléchés vers les départements |
-| ›› Contrat d'engagement | • 100 % des bRSA suivis par FT signent un PPAE • Délai moyen entre l’orientation et la signature d’un PPAE : 21 jours • 47 % des bRSA suivis par les départements signent un CER • Délai moyen entre l’orientation et la signature d’un CER : 41 jours | • Latitude des zones pilotes dans le choix du moment de la signature et la durée du contrat • Le contrat (PPAE pour FT, CER pour les autres organismes) aborde les objectifs de levée de freins et/ou d'accès à l'emploi ou à la formation, avec un plan d'action en lien avec la durée prévisionnelle d'accompagnement • Contenu relativement similaire d'un territoire à l'autre, malgré l'absence de format uniforme |
-| ›› Exigences de recherche d'emploi | • Faibles exigences, variables selon les départements | • Latitude des zones pilotes dans la forme et le contenu de l'accompagnement rénové • Principe de 15h d'activités mais comptabilisation et vérification non systématiques |
-| ›› Sanctions | • 1 à 2 % de bRSA sanctionnés par mois • Décision du département | • Expérimentation à droit constant • Régime de sanction inchangé mais renforcement de l'information sur les droits et devoirs • Régimes d'exemption des 15h d'activité selon l’âge et l’état de santé |
+| Orientation en Parcours | - Prise en charge par le département<br>- Entretien ou gestion algorithmique<br>- Délai moyen entre la demande de RSA et l’orientation en parcours : 79 jours<br>- 14 % des bRSA non orientés | - Co-diagnostic par FT et le département pour le flux (besoins sociaux et professionnels en vue du retour à l'emploi)<br>- Entretien avec un seul type de conseiller ou gestion algorithmique pour le stock<br>- Orientation vers 3 modalités d'accompagnement : à dominante sociale, professionnelle, ou socio-professionnelle<br>- Critères d'orientation fondés sur l'appréciation de la situation de chaque personne au regard de l'emploi et des freins à son retour à l'emploi (santé, logement, mobilité, garde d'enfant, proche aidant) |
+| › Moyens d'accompagnement | - 41 % des bRSA inscrits à FT<br>- 60 % des bRSA inscrits à FT sont accompagnés dans la modalité « guidé » (portefeuilles de 230 demandeurs d’emploi par conseiller en moyenne) | - Inscription systématique à FT<br>- Désignation d'un correspondant France Travail assurant un relais à toutes les étapes du parcours<br>- Taille de portefeuille réduite à moyens constants pour FT via une réallocation des conseillers<br>- Moyens supplémentaires fléchés vers les départements |
+| ›› Contrat d'engagement | - 100 % des bRSA suivis par FT signent un PPAE<br>- Délai moyen entre l’orientation et la signature d’un PPAE : 21 jours<br>- 47 % des bRSA suivis par les départements signent un CER<br>- Délai moyen entre l’orientation et la signature d’un CER : 41 jours | - Latitude des zones pilotes dans le choix du moment de la signature et la durée du contrat<br>- Le contrat (PPAE pour FT, CER pour les autres organismes) aborde les objectifs de levée de freins et/ou d'accès à l'emploi ou à la formation, avec un plan d'action en lien avec la durée prévisionnelle d'accompagnement<br>- Contenu relativement similaire d'un territoire à l'autre, malgré l'absence de format uniforme |
+| ›› Exigences de recherche d'emploi | Faibles exigences, variables selon les départements | - Latitude des zones pilotes dans la forme et le contenu de l'accompagnement rénové<br>- Principe de 15h d'activités mais comptabilisation et vérification non systématiques |
+| ›› Sanctions | - 1 à 2 % de bRSA sanctionnés par mois<br>- Décision du département | - Expérimentation à droit constant<br>- Régime de sanction inchangé mais renforcement de l'information sur les droits et devoirs<br>- Régimes d'exemption des 15h d'activité selon l’âge et l’état de santé |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -1002,11 +1002,11 @@ Source : MiDAS Vague 6
 <!-- p. 45 -->
 <!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 44 -->
 
-### • Proximité géographique : tous les bénéficiaires du RSA résidant dans la partie non traitée des 18 départements concernés par la première vague de l’expérimentation sont exclus du groupe de contrôle (N ≈ 512 000 bénéficiaires du RSA chaque mois).
+- Proximité géographique : tous les bénéficiaires du RSA résidant dans la partie non traitée des 18 départements concernés par la première vague de l’expérimentation sont exclus du groupe de contrôle (N ≈ 512 000 bénéficiaires du RSA chaque mois).
 
-### • Exclusion des territoires de la deuxième vague d’expérimentation : nous écartons les bénéficiaires des territoires ayant intégré l’expérimentation lors de la seconde vague (mars 2024) afin d’éviter les effets d’anticipation (N ≈ 160 000 bénéficiaires du RSA chaque mois).
+- Exclusion des territoires de la deuxième vague d’expérimentation : nous écartons les bénéficiaires des territoires ayant intégré l’expérimentation lors de la seconde vague (mars 2024) afin d’éviter les effets d’anticipation (N ≈ 160 000 bénéficiaires du RSA chaque mois).
 
-### • Exclusion des territoires TZCLD : nous retirons du panel les bénéficiaires résidant dans des zones couvertes par le programme Territoires zéro chômeur de longue durée (TZCLD), afin d’éviter toute confusion avec les effets de cette autre expérimentation, qui cible également des personnes éloignées de l’emploi (N ≈ 32 000 bénéficiaires du RSA chaque mois).
+- Exclusion des territoires TZCLD : nous retirons du panel les bénéficiaires résidant dans des zones couvertes par le programme Territoires zéro chômeur de longue durée (TZCLD), afin d’éviter toute confusion avec les effets de cette autre expérimentation, qui cible également des personnes éloignées de l’emploi (N ≈ 32 000 bénéficiaires du RSA chaque mois).
 
 ### Nous sélectionnons ensuite aléatoirement, pour chaque mois entre janvier 2022 et juin
 
@@ -1022,9 +1022,9 @@ Source : MiDAS Vague 6
 
 ### ainsi obtenue est une coupe mensuelle répétée à l’échelle départementale, ou repeated cross-section, d’individus au RSA chaque mois entre janvier 2022 et juin 2024, comprenant, pour chaque mois :
 
-### • Tous les bénéficiaires du RSA éligibles au traitement (c’est-à-dire résidant dans une zone d’expérimentation) : N = 1 249 151 (de janvier 2022 à juin 2024).
+- Tous les bénéficiaires du RSA éligibles au traitement (c’est-à-dire résidant dans une zone d’expérimentation) : N = 1 249 151 (de janvier 2022 à juin 2024).
 
-### • 20 % aléatoire des personnes identifiées comme contrôles potentiels (c’est-à-dire résidant dans un département qui n’est pas affectée par le traitement, hors zones affectées par d’autres dispositifs) et percevant le RSA au mois d’intérêt : N = 8 135 176 (de janvier 2022 à juin 2024).
+- 20 % aléatoire des personnes identifiées comme contrôles potentiels (c’est-à-dire résidant dans un département qui n’est pas affectée par le traitement, hors zones affectées par d’autres dispositifs) et percevant le RSA au mois d’intérêt : N = 8 135 176 (de janvier 2022 à juin 2024).
 
 ### L’échantillon est constitué, pour chaque mois 𝑡𝑡, de bénéficiaires du RSA percevant une
 
@@ -1174,7 +1174,7 @@ Tableau 2.1 – Procédure de matching des participants à l’expérimentation 
 
 | Caractéristiques générales | Variables incluses au niveau individuel | Variables incluses au niveau de la zone d’emploi |
 | --- | --- | --- |
-| Matching par distance de Mahalanobis au mois d’entrée dans le traitement Matching 1:1 : chaque participant à l’expérimentation est associé à un seul individu contrôle Sans remplacement dans un mois donné : au cours d’un même mois, un individu contrôle ne peut pas être associé à plusieurs participants à l’expérimentation | • Âge • Genre • Composition familiale (couple sans enfant, couple avec enfant, famille monoparentale, personne isolée) • Montants des minima sociaux (RSA, PA, AAH) perçus sur les 12 derniers mois (en euros) • Inscrit à France Travail en m-1 • Parcours d’accompagnement par France Travail en m-1 (suivi, guidé, renforcé, global, non inscrit à France Travail) | • Densité de population (hab. / km2) • Taux de chômage des 15-64 ans (%) • Part de diplômés du BAC (%) |
+| Matching par distance de Mahalanobis au mois d’entrée dans le traitement Matching 1:1 : chaque participant à l’expérimentation est associé à un seul individu contrôle Sans remplacement dans un mois donné : au cours d’un même mois, un individu contrôle ne peut pas être associé à plusieurs participants à l’expérimentation | - Âge<br>- Genre<br>- Composition familiale (couple sans enfant, couple avec enfant, famille monoparentale, personne isolée)<br>- Montants des minima sociaux (RSA, PA, AAH) perçus sur les 12 derniers mois (en euros)<br>- Inscrit à France Travail en m-1<br>- Parcours d’accompagnement par France Travail en m-1 (suivi, guidé, renforcé, global, non inscrit à France Travail) | - Densité de population (hab. / km2)<br>- Taux de chômage des 15-64 ans (%)<br>- Part de diplômés du BAC (%) |
 <!-- /tableau -->
 
 Notes : Ce tableau résume les caractéristiques et les variables incluses dans la procédure de matching mise en œuvre pour sélectionner les bénéficiaires du RSA du groupe de contrôle dans l’estimation des ATT.
@@ -1188,9 +1188,9 @@ Notes : Ce tableau résume les caractéristiques et les variables incluses dans 
 
 ### traitement se présente sous la forme d’un panel cylindré individuel avec une observation par bénéficiaire et par mois entre janvier 2022 et juin 2024, comprenant :
 
-### • Tous les bénéficiaires du RSA entrés dans l’accompagnement rénové entre mars 2023 et décembre 2023 au RSA au mois d’entrée dans l’expérimentation, associés à un contrôle potentiel : N = 466 236 (de janvier 2022 à juin 2024).
+- Tous les bénéficiaires du RSA entrés dans l’accompagnement rénové entre mars 2023 et décembre 2023 au RSA au mois d’entrée dans l’expérimentation, associés à un contrôle potentiel : N = 466 236 (de janvier 2022 à juin 2024).
 
-### • Tous les bénéficiaires du RSA du groupe de contrôle issus du matching sur la base de leurs caractéristiques au mois d’entrée en parcours : N = 466 236 (de janvier 2022 à juin 2024).
+- Tous les bénéficiaires du RSA du groupe de contrôle issus du matching sur la base de leurs caractéristiques au mois d’entrée en parcours : N = 466 236 (de janvier 2022 à juin 2024).
 
 ### L’échantillon est constitué des mêmes individus pour chaque mois 𝑡𝑡 sur la période de
 
@@ -1283,13 +1283,11 @@ d’expérimentation (22 zones)36, à l'exception de ceux localisés dans la zon
 
 ### bénéficiaires du RSA des zones d’emploi qui contiennent une zone d’expérimentation est une coupe mensuelle répétée à l’échelle des zones d’emploi, ou repeated cross- section d’individus au RSA chaque mois entre janvier 2022 et juin 2024, comprenant, pour chaque mois :
 
-### • Tous les bénéficiaires du RSA vivant dans une zone d’emploi contenant une zone
-
-d’expérimentation, à l'exception de ceux localisés dans la zone
+- Tous les bénéficiaires du RSA vivant dans une zone d’emploi contenant une zone d’expérimentation, à l'exception de ceux localisés dans la zone
 
 ### d’expérimentation : N = 6 779 070 (de janvier 2022 à juin 2024).
 
-### • 20 % aléatoire des personnes identifiées comme contrôles potentiels (c’est-à- dire résidant dans une zone d’emploi qui ne contient pas de zone d’expérimentation potentiels, hors zones affectées par d’autres dispositifs) et percevant le RSA : N = 9 589 361 (de janvier 2022 à juin 2024).
+- 20 % aléatoire des personnes identifiées comme contrôles potentiels (c’est-à- dire résidant dans une zone d’emploi qui ne contient pas de zone d’expérimentation potentiels, hors zones affectées par d’autres dispositifs) et percevant le RSA : N = 9 589 361 (de janvier 2022 à juin 2024).
 
 ### L’échantillon est constitué, pour chaque mois 𝑡𝑡, de bénéficiaires du RSA percevant une
 
@@ -2678,9 +2676,7 @@ Lecture : Douze mois après l’entrée dans l'expérimentation, la probabilité
 
 ### l’accompagnement des bénéficiaires du RSA suivis par France Travail (les données nécessaires pour mesurer cet effet pour les bénéficiaires du RSA accompagnés par les conseils départementaux ne sont pas disponibles). Parmi les bénéficiaires accompagnés par France Travail, l’effet le plus net porte sur le nombre d’entretiens avec un conseiller. Les bénéficiaires résidant dans les territoires d’expérimentation bénéficient d’environ 0,13 entretien supplémentaire par mois en moyenne sur la première année d’expérimentation. Pour les participants effectivement entrés dans le dispositif, l’effet est plus marqué : l’entrée dans l’expérimentation s’accompagne d’un entretien initial supplémentaire, puis d’une hausse durable mais plus modérée du nombre d’entretiens dans les mois suivants.
 
-### • Les autres dimensions de l’accompagnement — formations, immersions en entreprise, mises en relation avec une entreprise — progressent également pour les participants suivis par France Travail, mais restent faibles en niveau. Les effets observés sur ces trois activités d’accompagnement sont parfois importants en proportion, dans la mesure où ces actions sont peu fréquentes dans le groupe de comparaison, mais ils demeurent quantitativement limités. Par exemple, au cours des premiers mois suivant l’entrée en expérimentation, le nombre d’immersions en entreprise augmente temporairement
-
-d’environ trois immersions mensuelles pour 1000 bénéficiaires du RSA.
+- Les autres dimensions de l’accompagnement — formations, immersions en entreprise, mises en relation avec une entreprise — progressent également pour les participants suivis par France Travail, mais restent faibles en niveau. Les effets observés sur ces trois activités d’accompagnement sont parfois importants en proportion, dans la mesure où ces actions sont peu fréquentes dans le groupe de comparaison, mais ils demeurent quantitativement limités. Par exemple, au cours des premiers mois suivant l’entrée en expérimentation, le nombre d’immersions en entreprise augmente temporairement d’environ trois immersions mensuelles pour 1000 bénéficiaires du RSA.
 
 ### L’expérimentation correspond donc à un renforcement du suivi plutôt qu’à une transformation massive des parcours d’accompagnement observables dans les données de France Travail à disposition. Cette conclusion doit toutefois être interprétée avec prudence, certaines dimensions de l’accompagnement rénové n’étant pas observées dans les données mobilisées, notamment les activités réalisées hors des canaux directement mesurés, les synergies avec d’autres acteurs de l’accompagnement ou l’intensité effective des obligations d’activité.
 
@@ -2689,15 +2685,15 @@ d’environ trois immersions mensuelles pour 1000 bénéficiaires du RSA.
 <!-- p. 132 -->
 <!-- pied-page: ÉVALUATION QUANTITATIVE DE l’EXPÉRIMENTATION DE L’ACCOMPAGNEMENT RÉNOVÉ DES BÉNÉFICIAIRES DU RSA 131 -->
 
-### • Les résultats sur les trajectoires professionnelles indiquent une augmentation en moyenne sur la première année de l’expérimentation de 6 % du taux de présence en emploi salarié à horizon six mois pour les bénéficiaires du RSA des territoires d’expérimentation, par rapport aux territoires de contrôle. Cette hausse est principalement tirée par des contrats durables (CDI ou CDD de plus de six mois). Elle est portée par les bénéficiaires du RSA effectivement entrés dans le dispositif, pour lesquels la présence en emploi (durable ou non) augmente de 24 % six mois après leur entrée, et de 25 % un an après leur entrée (+3,6 points de taux d’emploi salarié), par rapport à des bénéficiaires du RSA comparables qui n’ont pas participé à l’expérimentation.
+- Les résultats sur les trajectoires professionnelles indiquent une augmentation en moyenne sur la première année de l’expérimentation de 6 % du taux de présence en emploi salarié à horizon six mois pour les bénéficiaires du RSA des territoires d’expérimentation, par rapport aux territoires de contrôle. Cette hausse est principalement tirée par des contrats durables (CDI ou CDD de plus de six mois). Elle est portée par les bénéficiaires du RSA effectivement entrés dans le dispositif, pour lesquels la présence en emploi (durable ou non) augmente de 24 % six mois après leur entrée, et de 25 % un an après leur entrée (+3,6 points de taux d’emploi salarié), par rapport à des bénéficiaires du RSA comparables qui n’ont pas participé à l’expérimentation.
 
-### • Ces effets positifs sont toutefois nettement plus marqués pour les premières cohortes entrées dans l’expérimentation. Deux mécanismes peuvent expliquer cette hétérogénéité. D’une part, les premiers entrants pourraient être plus proches du marché du travail, davantage motivés ou déjà mieux connus de France Travail que les autres bénéficiaires du RSA. D’autre part, la montée en charge du dispositif à moyens constants pour France Travail a pu réduire l’intensité effective de l’accompagnement au fil du temps, à mesure que le nombre de bénéficiaires à suivre augmentait. Dans la perspective d’une généralisation de l’accompagnement rénové réalisée à moyens constants, ces deux mécanismes invitent à interpréter avec prudence les effets positifs sur l’emploi observés parmi les participants à l’expérimentation.
+- Ces effets positifs sont toutefois nettement plus marqués pour les premières cohortes entrées dans l’expérimentation. Deux mécanismes peuvent expliquer cette hétérogénéité. D’une part, les premiers entrants pourraient être plus proches du marché du travail, davantage motivés ou déjà mieux connus de France Travail que les autres bénéficiaires du RSA. D’autre part, la montée en charge du dispositif à moyens constants pour France Travail a pu réduire l’intensité effective de l’accompagnement au fil du temps, à mesure que le nombre de bénéficiaires à suivre augmentait. Dans la perspective d’une généralisation de l’accompagnement rénové réalisée à moyens constants, ces deux mécanismes invitent à interpréter avec prudence les effets positifs sur l’emploi observés parmi les participants à l’expérimentation.
 
-### • L’analyse de la nature des emplois retrouvés montre qu’une part importante de l’effet positif sur l’emploi salarié passe par les contrats aidés. Pour les participants à l’expérimentation, près des deux tiers de l’effet positif sur l’emploi durable s’explique ainsi par l’accès à un contrat aidé. Cela suggère que l’accompagnement rénové a en partie fonctionné comme un mécanisme d’orientation efficace vers des dispositifs d’emploi subventionné à vocation d’insertion. Un effet positif sur l’emploi non aidé durable, plus faible, est tout de même visible dès les premiers mois suivant l’entrée dans l’expérimentation.
+- L’analyse de la nature des emplois retrouvés montre qu’une part importante de l’effet positif sur l’emploi salarié passe par les contrats aidés. Pour les participants à l’expérimentation, près des deux tiers de l’effet positif sur l’emploi durable s’explique ainsi par l’accès à un contrat aidé. Cela suggère que l’accompagnement rénové a en partie fonctionné comme un mécanisme d’orientation efficace vers des dispositifs d’emploi subventionné à vocation d’insertion. Un effet positif sur l’emploi non aidé durable, plus faible, est tout de même visible dès les premiers mois suivant l’entrée dans l’expérimentation.
 
 ### Troisièmement, les effets positifs observés sur les participants s’accompagnent d’effets négatifs sur d’autres bénéficiaires du RSA exposés au même marché du travail local, de sorte que l’effet net sur l’emploi n’est pas significatif.
 
-### • Les effets de bord constituent un enseignement important de l’évaluation.
+- Les effets de bord constituent un enseignement important de l’évaluation.
 
 ### L’expérimentation semble avoir légèrement réduit l’intensité de l’accompagnement d’autres publics suivis par France Travail, comme les demandeurs d’emploi indemnisables à l’assurance chômage résidant dans les zones d’expérimentation, en cohérence avec l’existence d’une concurrence sur les ressources d’accompagnement.
 

@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -644,7 +650,7 @@ Ce plan a mis en œuvre, entre autres, la revalorisation exceptionnelle du reven
 
 Les axes de la politique de lutte contre la pauvreté et de prévention du risque d’exclusion visent à :
 
-### – Un meilleur accès aux droits et à lutter contre le non-recours, via notamment la simplification des démarches d’ouverture des droits et prestations sociales
+- Un meilleur accès aux droits et à lutter contre le non-recours, via notamment la simplification des démarches d’ouverture des droits et prestations sociales
 
 Sur la base du rapport du député M. Christophe SIRUGUE, intitulé  « Repenser les minima sociaux : vers une couverture socle commune » (remis le 18 avril 2016), une première étape de réforme des minima sociaux, articulée selon quatre axes, a été mise en œuvre dès 2017 :
 
@@ -662,7 +668,7 @@ L’objectif poursuivi est une baisse significative du taux de non recours aux p
 
 La dématérialisation des droits et les échanges de flux seront poursuivis pour continuer à simplifier les démarches des allocataires, tout en maintenant l’accompagnement humain nécessaire pour les personnes les plus exclues.
 
-### – Le soutien à l’activité La prime d’activité se substitue depuis le 1er janvier 2016 au RSA activité et à la prime pour l’emploi, le premier souffrant d’un fort taux de non recours, la seconde d’un ciblage et d’une réactivité insuffisants.
+- Le soutien à l’activité La prime d’activité se substitue depuis le 1er janvier 2016 au RSA activité et à la prime pour l’emploi, le premier souffrant d’un fort taux de non recours, la seconde d’un ciblage et d’une réactivité insuffisants.
 
 La prime d’activité répond à trois objectifs :
 
@@ -679,7 +685,7 @@ En décembre 2016, la prime d’activité a été versée par les caisses d’al
 
 En application de l’engagement présidentiel, la prime d’activité sera revalorisée dès 2018, revalorisation qui sera poursuivie tout au long du quinquennat, par paliers successifs.
 
-### – La relance des politiques d’insertion sociale et professionnelle pour les personnes les plus éloignées du marché du travail 90 départements ont bénéficié du fonds d’appui aux politiques d’insertion en 2017.
+- La relance des politiques d’insertion sociale et professionnelle pour les personnes les plus éloignées du marché du travail 90 départements ont bénéficié du fonds d’appui aux politiques d’insertion en 2017.
 
 Des travaux visant à l’articulation des politiques publiques de minima sociaux, d’insertion professionnelle et d’assurance chômage sont conduits en lien avec le ministère du travail et les collectivités locales, dans l’objectif de rendre plus lisibles les dispositifs, d’améliorer leur équité et de sécuriser les parcours en vue du retour ou du maintien dans l’emploi des personnes les plus fragiles.
 

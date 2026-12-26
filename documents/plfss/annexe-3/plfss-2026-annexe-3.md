@@ -292,7 +292,7 @@ Enfin, le PLFSS comprend diverses mesures spécifiques à chacune des branches. 
 <!-- pied-page: 12 • PLFSS 2026 - Annexe 3 -->
 
 <!-- tableau id=p013-t068 pages=13 -->
-| Tableau 4 ● Tableau d’équilibre financier pour 2026 (en Md€) | Tableau 4 ● Tableau d’équilibre financier pour 2026 (en Md€) | Tableau 4 ● Tableau d’équilibre financier pour 2026 (en Md€) |
+| Tableau 4 ● Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 4<br>- Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 4<br>- Tableau d’équilibre financier pour 2026 (en Md€) |
 | --- | --- | --- |
 |  |  | Maladie AT-MP Vieillesse Famille Autonomie RB |
 |  | Solde tendanciel -22,3 -1,5 -4,6 1,4 -1,7 -28,7 |  |

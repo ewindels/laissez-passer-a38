@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1200,7 +1203,7 @@ Des éléments de justification complémentaires figurent dans la partie « opé
 
 d’intervention de cette action. Ils couvrent la participation de l'État :
 
-● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » :
 
 - au financement du régime de solidarité d'indemnisation du chômage ( 2 462,4 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -1212,7 +1215,7 @@ d’intervention de cette action. Ils couvrent la participation de l'État :
 
 - à l'indemnisation de certaines catégories de publics : allocation complémentaire (0,26 M€ en autorisations d’engagement et en crédits de paiement).
 
-● au niveau de la sous-action 2 « coordination du service public de l’emploi » :
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » :
 
 - au financement des maisons de l'emploi (10,5 M€ en autorisations d’engagement et en crédits de paiement).
 
@@ -1232,7 +1235,7 @@ En raison de la suppression de la contribution exceptionnelle de solidarité (CE
 <!-- p. 47 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
-### ● (A) Allocation de solidarité spécifique (ASS)
+### (A) Allocation de solidarité spécifique (ASS)
 
 L’ASS est versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée et ressources du foyer).
 
@@ -1242,29 +1245,29 @@ Cette règle de non-cumul ne s’applique que pour les nouveaux ayant-droits à 
 
 Il est prévu un montant de dépenses pour 2018 de 2 372 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS en 2018 passeront 352 jours en moyenne dans le dispositif (424 500 allocataires effectivement mandatés en moyenne).
 
-### ● (B) Allocation équivalent retraite (AER)
+### (B) Allocation équivalent retraite (AER)
 
 La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l'allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d'emploi qui ne peuvent percevoir leur pension de retraite, faute d'avoir 60 ans, alors qu'ils ont validé 160 trimestres au titre de l'assurance vieillesse.
 
 Il est prévu un montant de dépenses pour 2018 de 7,8 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’AER en 2018 passeront 364 jours en moyenne dans le dispositif (620 allocataires effectivement mandatés en moyenne).
 
-### ● (C) Allocation de solidarité spécifique formation (ASS-F)
+### (C) Allocation de solidarité spécifique formation (ASS-F)
 
 L’Allocation de Solidarité Spécifique-Formation (ASS-F) est versée au bénéficiaire de :
 
-·    l’ASS qui suit une formation inscrite dans son Projet Personnalisé d’Accès à l’Emploi (PPAE) et ne peut bénéficier d’aucune autre rémunération de formation.
+- l’ASS qui suit une formation inscrite dans son Projet Personnalisé d’Accès à l’Emploi (PPAE) et ne peut bénéficier d’aucune autre rémunération de formation.
 
-·    l’Allocation d’Aide au Retour à l’Emploi Formation (AREF) qui se voit refuser ou a épuisé ses droits à la rémunération de fin de formation et qui remplit les conditions d’attribution de l’ASS.
+- l’Allocation d’Aide au Retour à l’Emploi Formation (AREF) qui se voit refuser ou a épuisé ses droits à la rémunération de fin de formation et qui remplit les conditions d’attribution de l’ASS.
 
 Il est prévu un montant de dépenses pour 2018 de25,6 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-F en 2018 passeront 266 jours en moyenne dans le dispositif (5 257 allocataires effectivement mandatés en moyenne).
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 L’ASS-ACCRE permet aux bénéficiaires de l'ASS, par ailleurs créateurs ou repreneurs d'entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de 12 mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
 Il est prévu un montant de dépenses pour 2018 de 37,1 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-ACCRE en 2018 passeront 347 jours en moyenne dans le dispositif (6 500 allocataires effectivement mandatés en moyenne).
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 La prime forfaitaire mensuelle d’intéressement à la reprise d’activité, instituée par la loi n° 2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et devoirs des bénéficiaires de minima sociaux, est versée aux bénéficiaires de l’ASS reprenant sous conditions une activité professionnelle d’une durée au moins égale à 78 heures par mois. Le montant de cette prime forfaitaire s’élève à 150 €.
 
@@ -1275,7 +1278,7 @@ Aussi, et en application des préconisations du rapport de Christophe Sirugue me
 
 Il est prévu un montant de dépenses pour 2018 de 10,9 M€ en autorisations d’engagement et en crédits de paiement. Près de 9 100 personnes pourraient ainsi en bénéficier en 2018.
 
-### ● (F) Allocation fonds intermittents
+### (F) Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle comprend en 2018:
 
@@ -1285,7 +1288,7 @@ attribuée dans les mêmes conditions que l’allocation d’assurance chômage,
 
 ### - le versement de l’allocation de fin de droits (AFD) (0,1 M€). L’AFD est versée depuis le 1er janvier 2009 pour une durée de 2, 3 ou 6 mois et un montant journalier de 30 € par jour.
 
-### ● (G) Participation à l'indemnisation chômage de certaines catégories de publics – intermittents
+- (G) Participation à l'indemnisation chômage de certaines catégories de publics – intermittents
 
 Le décret n° 2016-961 du 13 juillet 2016 relatif au régime d’assurance chômage des travailleurs involontairement privés d'emploi fixe les règles d’indemnisation applicables aux professions de la production cinématographique, de l’audiovisuel ou du spectacle telles que résultant de l’accord du 28 avril 2016 relatif à l’indemnisation du chômage dans les branches du spectacle et de son avenant d’interprétation du 23 mai 2016.
 
@@ -1314,7 +1317,7 @@ Cette dépense constitue un transfert aux ménages.
 
 ### 3- Allocation équivalent retraite (AER) 2009 et 2010 - Allocation transitoire de solidarité (ATS)- Prime transitoire de solidarité (PTS)
 
-### ●L’allocation équivalent retraite (AER)
+### L’allocation équivalent retraite (AER)
 
 L’AER a été rétablie à titre exceptionnel en 2009, puis en 2010, afin de tenir compte des difficultés économiques subies par de nombreux demandeurs d’emploi ayant validé tous leurs trimestres au titre de l'assurance vieillesse mais ne pouvant percevoir leur pension de retraite, faute d'avoir 60 ans.
 
@@ -1506,9 +1509,9 @@ Cette dotation doit permettre la poursuite de l’activité des 19 centres et d�
 
 Un montant de 2 464,72 M€ en autorisations d’engagement et de 3 155,25 M€ en crédits de paiement est prévu au titre des crédits d’intervention de cette action. Ils couvrent la participation de l'État au titre des dispositifs suivants :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 765,26 M€ en autorisations d’engagement et 1 454,29 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » d’un montant de 765,26 M€ en autorisations d’engagement et 1 454,29 M€ en crédits de paiement :
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 1 699,46 M€ en autorisations d’engagement et à 1 700,96 M€ en crédits de paiement:
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté » d’un montant de 1 699,46 M€ en autorisations d’engagement et à 1 700,96 M€ en crédits de paiement:
 
 - l'accompagnement renforcé des jeunes vers l'emploi (245,13 M€ en autorisations d’engagement et
 
@@ -1630,15 +1633,13 @@ Les crédits d’intervention de cette sous-action couvrent le financement par l
 
 En plus des dispositifs précités, le programme 102 porte également les mesures suivantes en faveur des jeunes sur l’action 2 :
 
-- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense
-
-(EPIDE) à hauteur de 54,86 M€ en autorisations d’engagement et 54,86 M€ en crédits de paiement, présenté au niveau des dépenses de fonctionnement;
+- le versement de la subvention pour charges de service public en faveur de l’établissement public de la défense (EPIDE) à hauteur de 54,86 M€ en autorisations d’engagement et 54,86 M€ en crédits de paiement, présenté au niveau des dépenses de fonctionnement;
 
 - la couverture du coût des emplois d’avenir prescrits antérieurement à 2018 représentant 522,88 M€ en crédits de paiement, présentés au niveau de la sous action 1.
 
 ### 1 – Accompagnement renforcé des jeunes vers l’emploi
 
-### ● Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
+- Missions locales et permanences d'accueil, d'information et d'orientation (PAIO)
 
 Le réseau des missions locales et des permanences d'accueil, d'information et d'orientation est chargé d’informer, d’orienter et de mettre en œuvre des parcours personnalisés d’insertion au profit des jeunes confrontés à des difficultés d’ordre social ou professionnel, notamment au travers du nouveau parcours d’accompagnement contractualisé vers l’emploi et l’autonomie.
 
@@ -1647,7 +1648,7 @@ Le réseau des missions locales et des permanences d'accueil, d'information et d
 
 Les crédits prévus en PLF 2018 pour les conventions pluriannuelles d’objectifs conclues entre l’État et les missions locales s’élèvent à 206,13 M€ en autorisations d’engagement et en crédits de paiement : il s’agit d’une stabilisation par rapport à la LFI 2017 permettant de consolider la mise en œuvre du parcours d’accompagnement contractualisé vers l’emploi et l’autonomie créé en 2017. Ces crédits sont complémentaires des financements des collectivités territoriales. L’année 2018 marquera également la négociation d’une nouvelle convention pluriannuelle d’objectifs pour la période 2019-2021. Elle permettra de fixer un cadre d’action adapté pour les missions locales, articulant les objectifs importants de mobilisation de l’offre de service de ce réseau en articulation avec Pôle emploi, notamment dans le cadre du plan d’investissement dans les compétences, et les objectifs d’efficacité et d’efficience qui structurent l’action publique.
 
-### ● Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA)
+- Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA)
 
 Le parcours d’accompagnement contractualisé vers l’emploi et l’autonomie a été créé par la loi n° 2016-1088 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels (modifications des articles L. 5131.3 à L.5131-8 du code du travail).
 
@@ -1655,7 +1656,7 @@ Ce parcours constitue le nouveau cadre contractuel de l’accompagnement de jeun
 
 La Garantie jeunes est une modalité spécifique, la plus intensive, du ce parcours d’accompagnement.
 
-### – Allocation aux bénéficiaires d’un parcours contractualisé vers l’emploi et l’autonomie (Allocation PACEA)
+- Allocation aux bénéficiaires d’un parcours contractualisé vers l’emploi et l’autonomie (Allocation PACEA)
 
 Cette allocation est prévue au nouvel article L. 5131-5 du code du travail. Elle peut être versée aux jeunes s’engageant dans un parcours contractualisé d’accompagnement vers l’emploi et l’autonomie, en fonction de l’appréciation au cas par cas de leurs besoins objectifs.
 
@@ -1663,7 +1664,7 @@ Le total de crédits prévus en PLF 2018 au titre de cette allocation est de 10 
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-### ● Les écoles de la deuxième chance
+### Les écoles de la deuxième chance
 
 Afin de soutenir les programmes de formation pour les jeunes sortis sans diplôme ni qualification du système scolaire, l’État contribue, depuis 2009, au dispositif des écoles de la deuxième chance (E2C).
 
@@ -1727,7 +1728,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 <!-- p. 60 -->
 <!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ● La subvention d’accompagnement et de développement versée aux entreprises adaptées
+- La subvention d’accompagnement et de développement versée aux entreprises adaptées
 
 La subvention spécifique versée aux entreprises adaptées a été instituée par la loi n°2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle a pour vocation de compenser le surcoût lié à l’emploi très majoritaire de personnes handicapées dans les entreprises adaptées. Elle complète l’aide au poste. Au vu de la complexité de sa mise en œuvre, elle sera intégrée aux travaux mentionnés ci-dessous et relatifs aux modalités de financement des entreprises adaptées.
 
@@ -1735,7 +1736,7 @@ Un montant de 33,34 M€ en autorisations d’engagement et en crédits de paiem
 
 Cette dépense constitue un transfert aux entreprises et un transfert aux autres collectivités.
 
-### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -1777,7 +1778,7 @@ Les coûts unitaires incluent une modulation moyenne de 5 % ainsi qu'une revalor
 <!-- p. 61 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
-● Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques. Les AI bénéficient également d’une exonération de cotisations patronales d’assurances sociales et d’allocations familiales dans la limite de 750 heures par salarié et par an, sans plafond de rémunération.
+- Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques. Les AI bénéficient également d’une exonération de cotisations patronales d’assurances sociales et d’allocations familiales dans la limite de 750 heures par salarié et par an, sans plafond de rémunération.
 
 <!-- tableau id=p061-t214 pages=61 -->
 AI
@@ -1787,7 +1788,9 @@ AI
 | 20 158 | 1 350 | 5 % | 28,57 M€ |
 <!-- /tableau -->
 
-28,57 M€ sont prévus en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités. ● Les ateliers et chantiers d’insertion (ACI)
+28,57 M€ sont prévus en autorisations d’engagement et en crédits de paiement. Cette dépense constitue un transfert aux autres collectivités.
+
+- Les ateliers et chantiers d’insertion (ACI)
 
 Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide est attribuée aux structures conventionnées porteuses d’ACI, pour renforcer la qualité des actions d’accompagnement réalisées pour les salariés en insertion. La réforme du mode de financement des ateliers chantiers d'insertion (ACI) intervenue au second semestre 2014 ne permet plus de financer des CAE en ACI. Désormais, les ACI sont financées sous la forme d'aides au poste à l'instar des autres structures de l'IAE. À ce titre 612,40 M€ en autorisations d'engagement et en crédits de paiement sont prévus pour 2018 correspondant au financement de 29 254 aides au poste.
 
@@ -1801,7 +1804,7 @@ ACI
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-### ● Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
+- Les entreprises d’insertion (EI) et les entreprises de travail temporaire d’insertion (ETTI)
 
 Les entreprises d’insertion bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail) et les entreprises de travail temporaire d’insertion d’une aide au poste d’accompagnement.
 
@@ -1826,7 +1829,7 @@ Au total, 180,58 M€ en autorisations d’engagement et en crédits de paiement
 <!-- p. 62 -->
 <!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ● Le fonds départemental de l’insertion par l’activité économique (FDI)
+- Le fonds départemental de l’insertion par l’activité économique (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, AI et ACI). À ce titre, il peut être mobilisé pour différents types d’actions :
 
@@ -1842,7 +1845,7 @@ Le FDI est destiné à soutenir et à développer les structures d’insertion p
 
 - aide exceptionnelle à la consolidation financière. La dotation prévisionnelle du FDI pour 2018 est de 18,72 M€ en autorisations d’engagement et en crédits de paiement. Le FDI bénéficie d’un cofinancement du FSE. Cette dépense constitue un transfert aux entreprises.
 
-### ● L’exonération de cotisations sociales en faveur de associations intermédiaires
+- L’exonération de cotisations sociales en faveur de associations intermédiaires
 
 Ce dispositif, instauré par la loi du 27 janvier 1987, vise à favoriser l’embauche de personnes sans emploi et rencontrant des difficultés sociales et professionnelles par des associations intermédiaires.
 
@@ -1856,7 +1859,7 @@ Une dotation de 82,4 M€ en autorisations d’engagement et en crédits de paie
 
 Cette dépense constitue en nomenclature un transfert aux entreprises.
 
-### ● L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion
+- L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion
 
 Ce dispositif vise à favoriser l’embauche de personnes sans emploi et rencontrant des difficultés sociales et professionnelles, par des ateliers ou des chantiers d’insertion. En outre, son objectif est de renforcer les structures de l’insertion par l’activité économique et d’améliorer l’efficacité de leur action.
 
@@ -1917,7 +1920,7 @@ Plan d'investissement des compétences
 | Crédits de paiement |  | 503 270 298 | 503 270 298 |  |
 <!-- /tableau -->
 
-### – La Garantie jeunes
+### La Garantie jeunes
 
 Le PLF pour 2018 vise, à travers le grand plan d’investissement, l’atteinte du seuil de 100 000 bénéficiaires de la Garantie jeunes – accompagnement intensif proposé en missions locales. Il s’agit de traduire opérationnellement ce droit ouvert depuis le 1er janvier 2017 à tous les jeunes de seize à vingt-cinq ans qui vivent hors du foyer de leurs parents ou au sein de ce foyer sans recevoir de soutien financier de leur part, qui ne sont pas étudiants, ne suivent pas une formation et n’occupent pas un emploi et dont le niveau de ressources ne dépasse pas un montant fixé par décret.
 
@@ -1939,7 +1942,7 @@ Dans le cadre de l’initiative européenne pour la jeunesse (IEJ), l’objectif
 <!-- p. 65 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
-### – La Garantie jeunes
+### La Garantie jeunes
 
 Les jeunes les moins qualifiés font face aux risques les plus importants de chômage durable et d’exclusion sociale. Leur insertion professionnelle nécessite une approche qui prenne en compte non seulement leur manque de qualification, mais aussi les autres difficultés auxquelles ils peuvent être confrontés pour trouver un emploi et prendre leur autonomie : difficulté d’accès au logement, précarité financière, isolement, difficulté d’accès aux soins.
 
@@ -2222,7 +2225,13 @@ Conformément à l’article L. 5312-7 du code du travail, l’activité de Pôl
 
 - En outre, en juillet 2009, une section 5 spécifique a été créée, comme le permet la loi, pour regrouper les mesures exceptionnelles du plan de relance dont la gestion a été confiée à Pôle emploi. L’équilibre des sections 1et 2 est assuré par des transferts de fonds de l’Unedic et de l’État.. Ces sections sont gérées en comptes de tiers et n’ont pas d’impact dans le compte de résultat de Pôle emploi (sections 3 et 4), mis à part les frais de gestion comptabilisés en section 4. Le budget de fonctionnement, d’intervention et d’investissement de Pôle emploi est retracé dans les sections 3 et 4. Le financement de ces dépenses est assuré par une contribution de l’Unedic (au moins égale à 10 % des contributions chômage collectées auprès des employeurs affiliés en année N -2), une subvention de l’État, ainsi que, le cas échéant, par des subventions de collectivités territoriales ou d’autres organismes publics, des produits reçus au titre de prestations pour services rendus, et des produits financiers et exceptionnels. B. Perspectives de Pôle emploi dans le champ du SPE : La convention tripartite, signée le 18 décembre 2014, couvrant la période 2015-2018, vise à promouvoir un accompagnement plus personnalisé des demandeurs d’emploi, sur la base d’un diagnostic plus approfondi de leur situation. A ce titre, elle prévoit le redéploiement de l’équivalent de 2 000 ETP supplémentaires vers l’accompagnement des demandeurs d’emploi et une part plus importante du temps de travail des conseillers dédiée à l’accompagnement des demandeurs d’emploi. Ces changements sont permis par une rationalisation de l’organisation de l’accueil, la dématérialisation de l’inscription et de l’indemnisation des demandeurs d’emploi, et la réduction des fonctions support. Ils se traduisent notamment par :
 
-·         une demande d’inscription et d’indemnisation plus simple, plus rapide et plus fiable, réalisée en ligne avant l’entretien de diagnostic depuis mars 2016 ; ·         un démarrage plus rapide de l’accompagnement et une ambition forte sur le conseil en évolution professionnelle ; ·         un doublement du nombre de demandeurs d’emploi en « accompagnement intensif » d’ici fin 2017 ; ·         un développement rapide de l’offre de service digitale aux demandeurs d’emploi et aux entreprises, pour simplifier et accélérer la recherche d’emploi et les recrutements ; ·         un conseil expert et plus spécialisé aux employeurs pour répondre à leurs attentes et faire correspondre au mieux l’offre et la demande d’emploi ; ·         des moyens confortés au service de l’accompagnement des demandeurs d’emploi et des entreprises ; ·         une gouvernance renforcée, qui fixe le cadre de deux évaluations (à mi-parcours et en fin de convention) :
+- une demande d’inscription et d’indemnisation plus simple, plus rapide et plus fiable, réalisée en ligne avant l’entretien de diagnostic depuis mars 2016 ;
+- un démarrage plus rapide de l’accompagnement et une ambition forte sur le conseil en évolution professionnelle ;
+- un doublement du nombre de demandeurs d’emploi en « accompagnement intensif » d’ici fin 2017 ;
+- un développement rapide de l’offre de service digitale aux demandeurs d’emploi et aux entreprises, pour simplifier et accélérer la recherche d’emploi et les recrutements ;
+- un conseil expert et plus spécialisé aux employeurs pour répondre à leurs attentes et faire correspondre au mieux l’offre et la demande d’emploi ;
+- des moyens confortés au service de l’accompagnement des demandeurs d’emploi et des entreprises ;
+- une gouvernance renforcée, qui fixe le cadre de deux évaluations (à mi-parcours et en fin de convention) :
 
 - Une mission conjointe IGAS-IGF a conduit l’évaluation à mi- convention durant le 2nd semestre
 
@@ -3376,7 +3385,7 @@ Les actions de reclassement des salariés dont les crédits prévus dans le PLF 
 
 - les dispositifs d’exonérations de cotisations sociales en bassins d’emploi à redynamiser (BER) et en zones de restructuration de la Défense (ZRD), pour un montant de 18,18 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● L’activité partielle
+### L’activité partielle
 
 L’activité partielle est un dispositif qui permet aux entreprises, confrontées à une conjoncture économique difficile ou à des circonstances exceptionnelles (sinistres, intempéries, etc.) de réduire ou suspendre temporairement leur activité, et de maintenir dans l’emploi des salariés le temps de retrouver une situation plus favorable.
 
@@ -3398,7 +3407,7 @@ Cela permettra de financer environ 23 millions d’heures d’activité partiell
 
 En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux entreprises.
 
-### ● L’allocation temporaire dégressive (ATD)
+### L’allocation temporaire dégressive (ATD)
 
 L’allocation temporaire dégressive (ATD) favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au moyen d’une compensation différentielle dégressive octroyée sur deux ans et cofinancée par l’ancienne entreprise au minimum à 25 % sous forme de fonds de concours, sauf décision d’exonération dans certains cas de redressement et en cas de liquidation judiciaire.
 
@@ -3414,7 +3423,7 @@ Une dotation de 6 M€ en autorisations d’engagement et en crédits de paiemen
 <!-- p. 108 -->
 <!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ● Les cellules d’appui à la sécurisation professionnelle (CASP)
+- Les cellules d’appui à la sécurisation professionnelle (CASP)
 
 Les cellules d’appui à la sécurisation professionnelle (CASP), qui complètent l’offre de service du contrat de sécurisation professionnelle (CSP), interviennent en amont des licenciements économiques. Elles sont réservées aux entreprises de plus de 50 salariés en redressement ou en liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés dans le cadre d’un plan de sauvegarde de l'emploi (PSE). Ces salariés, dont le licenciement pour motif économique est envisagé, bénéficient le plus en amont possible d’un appui administratif et psychologique et se voient aider à initier leur projet professionnel dès l’annonce du PSE. Le dispositif est géré par Pôle Emploi, à qui l’État rembourse le montant de la rémunération forfaitaire fixée par le prestataire. Ces crédits sont gérés directement par la DGEFP. Une dotation de 1,5 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2018 pour financer ce dispositif. Cette budgétisation s’appuie sur les sous-jacents suivants :
 
@@ -3426,7 +3435,7 @@ Les cellules d’appui à la sécurisation professionnelle (CASP), qui complète
 
 Cette dépense constitue un transfert aux ménages, aux entreprises et aux autres collectivités.
 
-### ● Le contrat de sécurisation professionnelle (CSP)
+### Le contrat de sécurisation professionnelle (CSP)
 
 Le contrat de sécurisation professionnelle, qui a pris le relais de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP) depuis 2011, est un dispositif d’accompagnement visant à favoriser le reclassement professionnel des salariés des entreprises de moins de 1 000 salariés, licenciés pour motif économique.
 
@@ -3497,7 +3506,7 @@ Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 <!-- p. 110 -->
 <!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ● L’exonération de cotisations sociales en bassins d’emploi à redynamiser (BER)
+- L’exonération de cotisations sociales en bassins d’emploi à redynamiser (BER)
 
 Cette exonération, créée par l’article 130 de la loi de finances rectificative pour 2006, vise à relancer l’emploi dans les bassins à redynamiser (deux bassins d’emplois concernés, un en Grand Est et un en Occitanie), définis par des critères précis (fort taux de chômage, déperdition de population et d’emploi). Les établissements des entreprises exerçant une activité industrielle, artisanale, commerciale ou non commerciale, à l’exception des activités de crédit-bail mobilier et de location d’immeubles à usage d’habitation, qui s’implantent dans un BER entre le 1er janvier 2007 et le 31 décembre 2017 sont éligibles à l’exonération.
 
@@ -3511,7 +3520,7 @@ Des travaux seront conduits en 2018 sur les évolutions potentielles de ce dispo
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-### ● L’exonération de cotisations sociales en zone de restructuration de la défense (ZRD)
+- L’exonération de cotisations sociales en zone de restructuration de la défense (ZRD)
 
 Les zones de restructuration de la défense (ZRD) ont été instaurées afin d’accompagner les conséquences économiques de la réorganisation de la carte militaire, par le biais d’exonérations fiscales et sociales accordées aux entreprises qui s’installent et créent de l’activité dans ces zones en reconversion. Afin de tenir compte des dispositions de la loi de programmation militaire 2014-2019, la loi de finances rectificative pour 2013 a prolongé jusqu’en 2019 la possibilité de délimiter par arrêté pour chaque année les zones d’emploi et les communes concernées par les restructurations des armées à venir.
 
@@ -3611,7 +3620,7 @@ Les crédits d’intervention de l’action « Amélioration de l’insertion da
 
 Afin de réduire les inégalités dans l’accès à la formation et à la qualification, l’État finance la validation des acquis de l’expérience (VAE).
 
-### ●La validation des acquis de l’expérience (VAE)
+### La validation des acquis de l’expérience (VAE)
 
 La validation des acquis de l’expérience, instituée par la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale, permet à toute personne de faire valider les acquis de son expérience en vue de l’obtention d’un diplôme ou d’un titre professionnel.
 
@@ -3634,7 +3643,7 @@ Les crédits d’intervention relatifs au développement de l’alternance s’�
 
 - de l’aide TPE-Jeunes apprentis pour un montant de 226,78 M€ en autorisations d’engagement et de 195,06 M€ en crédits de paiement,
 
-### ● Les exonérations en faveur des contrats d’apprentissage
+### Les exonérations en faveur des contrats d’apprentissage
 
 Les contrats d’apprentissage permettent d’acquérir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle, dans les conditions prévues à l’article L335-6 du code de l’éducation et l’article L6221-1 du code du travail. Ils associent des enseignements généraux, théoriques et pratiques, dispensés dans des centres de formation d’apprentis ou grâce à des sections d’apprentissage avec l’acquisition d’une compétence professionnelle par l’exercice en entreprise d’une ou plusieurs activités professionnelles en relation directe avec les qualifications acquises par ce biais.
 
@@ -3655,7 +3664,7 @@ Une dotation de 1 275,19 M€ en autorisations d’engagement et en crédits de 
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
-### ● Les exonérations pour les contrats de professionnalisation
+### Les exonérations pour les contrats de professionnalisation
 
 Les contrats de professionnalisation, créés par la loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social, permettent à leurs bénéficiaires d’acquérir une qualification professionnelle et de favoriser leur insertion professionnelle en associant enseignements généraux, professionnels et technologiques. Les contrats de professionnalisation qui bénéficient d’exonérations spécifiques de cotisations sociales sont :
 
@@ -3664,7 +3673,7 @@ Les contrats de professionnalisation, créés par la loi n° 2004-391 du 4 mai 2
 <!-- p. 115 -->
 <!-- entete-page: PLF 2018 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
-### ● L’aide TPE – Jeunes apprentis
+### L’aide TPE – Jeunes apprentis
 
 L’aide TPE-Jeunes apprentis a été créée par le décret n° 2015-773 du 29 juin 2015portant création d'une aide en faveur des très petites entreprises embauchant des jeunes apprentis. Elle concerne l’ensemble des embauches d’apprentis mineurs effectuées par les entreprises de moins de 11 salariés depuis le 1 er juin 2015. L’aide, d’un montant maximum de 4 400 €, est versée sur un an, à raison de 1 100 € par trimestre exécuté du contrat.
 
@@ -3695,7 +3704,7 @@ Afin de réduire les inégalités dans l’accès à la formation et à la quali
 
 - les groupements d’intérêt public «Erasmus + France / Éducation Formation » et « Agence nationale de lutte contre l’illettrisme » (ANLCI), pour un montant de 0,56 M€ en autorisations d’engagement et 0,67 M€ en crédits de paiement.
 
-### ● La rémunération des stagiaires de la formation professionnelle
+- La rémunération des stagiaires de la formation professionnelle
 
 L’État assurait jusqu’en 2015 la rémunération de certains demandeurs d’emploi non indemnisés par le régime d’assurance chômage (handicapés, administration pénitentiaire, protection judiciaire de la jeunesse, programme droit des femmes ...) ainsi que la rémunération des publics dits spécifiques poursuivant une formation agréée par l’État (articles L6341-1 à L6341-8 du code du travail).
 
@@ -3716,7 +3725,7 @@ Cette dépense constitue, en nomenclature, un transfert aux ménages.
 <!-- p. 116 -->
 <!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ● Les subventions aux organismes territoriaux dans le cadre des CPER
+- Les subventions aux organismes territoriaux dans le cadre des CPER
 
 Une partie des crédits des contrats de plan État-régions (CPER) permettent de subventionner différentes associations qui interviennent dans le champ de la formation professionnelle :
 
@@ -3732,7 +3741,7 @@ Une dotation de 15,88 M€ en autorisations d’engagement et 15,55 M€ en cré
 
 Cette dépense constitue, en nomenclature, un transfert aux autres collectivités.
 
-### ● Les subventions aux opérateurs nationaux de la formation professionnelle
+- Les subventions aux opérateurs nationaux de la formation professionnelle
 
 Le ministère chargé de la formation professionnelle participe au financement de deux organismes intervenant dans le champ de la formation professionnelle :
 
@@ -3744,7 +3753,7 @@ Une dotation de 0,56 M€ en autorisations d’engagement et en crédits de paie
 
 Ces dépenses constituent, en nomenclature, un transfert aux autres collectivités.
 
-### ● L’aide à la mobilité des jeunes
+### L’aide à la mobilité des jeunes
 
 Le programme franco-allemand d’échanges de jeunes et d’adultes en formation professionnelle initiale et continue, créé par la convention intergouvernementale du 5 février 1980, a pour objectif de contribuer au développement de la mobilité entre la France et l’Allemagne en permettant à des jeunes en cours de formation et à des adultes déjà engagés dans la vie active d’effectuer une partie de leur formation dans le pays partenaire. Une dotation de 0,43 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2018 pour assurer le financement de ce dispositif. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
@@ -3939,7 +3948,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises ou aux col
 
 ### 1 – aides à la création et à la reprise d’entreprises
 
-### ● Le fonds de cohésion sociale
+### Le fonds de cohésion sociale
 
 Le fonds de cohésion sociale (FCS) a été créé par la loi de programmation pour la cohésion sociale (article 80-III) du 18 janvier 2005 dans le cadre du volet emploi du plan de cohésion sociale. Il a pour objet de « garantir à des fins sociales des prêts à des personnes physiques ou morales et des prêts à des chômeurs ou titulaires des minima sociaux créant leur entreprise » dans le but de faciliter l’accès au crédit bancaire des publics en difficulté. La gestion des crédits affectés au FCS est confiée par mandat à la Caisse des Dépôts et Consignations (CDC).
 
@@ -3960,7 +3969,7 @@ Les crédits prévus en PLF 2018 s’élèvent à 14 M€ en autorisations d’e
 
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
-### ● L’aide aux chômeurs créateurs ou repreneurs d’entreprise (ACCRE)
+- L’aide aux chômeurs créateurs ou repreneurs d’entreprise (ACCRE)
 
 Ce dispositif vise à soutenir la création ou la reprise d’entreprises par des demandeurs d’emploi. Le public visé est le suivant :
 
@@ -3990,7 +3999,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises ou aux col
 
 Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 5,7 M€ en autorisations d’engagement et 6,2 M€ en crédits de paiement.
 
-### ● Les conventions pour la promotion de l’emploi (CPE-GEIQ)
+### Les conventions pour la promotion de l’emploi (CPE-GEIQ)
 
 Elles visent à soutenir la création d’un environnement favorable au développement :
 
@@ -4007,9 +4016,11 @@ D'autres ressources publiques (DGCS, FSE, Caisse des dépôts et consignations) 
 <!-- p. 124 -->
 <!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-● Les crédits d’ingénierie et de conseil en promotion de l’emploi Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études ou de conseils réalisées pour la délégation générale à l’emploi et à la formation professionnelle.
+- Les crédits d’ingénierie et de conseil en promotion de l’emploi Ces crédits permettent le financement d’actions spécifiques auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, ainsi que le financement d’études ou de conseils réalisées pour la délégation générale à l’emploi et à la formation professionnelle.
 
-Les crédits prévus en PLF 2018 sont de 1,20 M€ en autorisations d’engagement et en crédits de paiement. Ces dépenses constituent un transfert aux entreprises. ● Les subventions de promotion de l’emploi
+Les crédits prévus en PLF 2018 sont de 1,20 M€ en autorisations d’engagement et en crédits de paiement. Ces dépenses constituent un transfert aux entreprises.
+
+- Les subventions de promotion de l’emploi
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi.
 
@@ -5271,11 +5282,11 @@ Les trois axes stratégiques retenus à ce stade sont les suivants :
 
 Axe 1 - Programmatique : L’ANACT, opérateur de l’État intervenant dans le champ de l’amélioration des conditions de travail et dans le cadre des différentes  politiques publiques qui y sont associées. Sous cet axe, la priorité pour la tutelle est de :
 
-● Prioriser l’intervention de l’ANACT dans le champ des plans nationaux portés par le ministère du Travail: le Plan santé travail 2016-2020 (PST3), la feuille de route des acteurs de la prévention des risques professionnels et le Plan interministériel en faveur de l’égalité professionnelle Hommes/Femmes(PIEP)  sur l’axe organisation et relations de travail.
+- Prioriser l’intervention de l’ANACT dans le champ des plans nationaux portés par le ministère du Travail: le Plan santé travail 2016-2020 (PST3), la feuille de route des acteurs de la prévention des risques professionnels et le Plan interministériel en faveur de l’égalité professionnelle Hommes/Femmes(PIEP) sur l’axe organisation et relations de travail.
 
-● Positionner l’agence sur les grandes transformations du travail et des systèmes productifs dans un contexte de transformation numérique et de décentralisation accrue de la négociation où l’accompagnement des acteurs du dialogue social occupe une place centrale dans le programme d’activité de l’agence.
+- Positionner l’agence sur les grandes transformations du travail et des systèmes productifs dans un contexte de transformation numérique et de décentralisation accrue de la négociation où l’accompagnement des acteurs du dialogue social occupe une place centrale dans le programme d’activité de l’agence.
 
-●   Permettre à l’agence d’agir dans l’anticipation des nouvelles problématiques et des risques émergents.
+- Permettre à l’agence d’agir dans l’anticipation des nouvelles problématiques et des risques émergents.
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 161 -->
@@ -5321,7 +5332,10 @@ Le PST 3 est structuré autour de 2 axes stratégiques principaux et d’1 axe �
 
 Initié en octobre 2016, ce plan interministériel comporte de nombreux objectifs directement en lien avec les champs d’intervention et les expertises du réseau ANACT-ARACT. Celui-ci est nommément cité pour appuyer une série d’initiatives en matière de relations de travail et d’évolution des organisations de travail dans le but de favoriser la mixité des emplois et l’égalité professionnelle :
 
-● Promouvoir les dispositions de prévention de l'usure professionnelle dans les métiers à prédominance masculine, en tant que leviers d'action pour améliorer l'attractivité de ces métiers auprès de la main-d’œuvre féminine. ●  Établir le bilan des accords en matière d'égalité professionnelle et de qualité de vie au travail pour développer des guides et formations en direction des entreprises et des partenaires sociaux. ●  Accompagner les partenaires sociaux dans leurs négociations sur l'articulation entre la vie personnelle et professionnelle. ●   Capitaliser les résultats d'expérimentations sur document unique d’évaluation des risques et genre.
+- Promouvoir les dispositions de prévention de l'usure professionnelle dans les métiers à prédominance masculine, en tant que leviers d'action pour améliorer l'attractivité de ces métiers auprès de la main-d’œuvre féminine.
+- Établir le bilan des accords en matière d'égalité professionnelle et de qualité de vie au travail pour développer des guides et formations en direction des entreprises et des partenaires sociaux.
+- Accompagner les partenaires sociaux dans leurs négociations sur l'articulation entre la vie personnelle et professionnelle.
+- Capitaliser les résultats d'expérimentations sur document unique d’évaluation des risques et genre.
 
 ### L’action du réseau ANACT-ARACT se développe aussi à l’interface des champs travail et emploi
 
@@ -5337,7 +5351,7 @@ Dans le cadre des objectifs opérationnels fixés par le nouveau COP, le réseau
 
 ●La transformation numérique : explorer les possibilités offertes en matière d’innovation sociale et organisationnelle au travail par les nouvelles technologies de l’information ; appuyer la transformation numérique des TPE/PME ; travailler à l’usage des données dans l’action publique de prévention/promotion de la santé au travail (cartographies).
 
-● Le dialogue social comme levier d’accompagnement du changement des organisations du travail: concevoir et transférer des méthodes innovantes pour améliorer le dialogue social ; expérimenter de nouvelles formes de dialogue social au service de l’amélioration des conditions de travail.
+- Le dialogue social comme levier d’accompagnement du changement des organisations du travail: concevoir et transférer des méthodes innovantes pour améliorer le dialogue social ; expérimenter de nouvelles formes de dialogue social au service de l’amélioration des conditions de travail.
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2018 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 163 -->
@@ -5975,9 +5989,9 @@ a) Un effort de maîtrise des effectifs de l’État qui se traduit par une réd
 
 - impact du schéma d’emplois 2018 sur 2018 : -138 ETPT b) Une correction technique de -88 ETPT qui se décompose comme suit :
 
-·          -30 ETPT au titre du resserrement des cabinets ministériels intervenu au printemps 2017 lors du changement de gouvernement  ;
+- -30 ETPT au titre du resserrement des cabinets ministériels intervenu au printemps 2017 lors du changement de gouvernement ;
 
-·          -58 ETPT au titre des mesures de périmètre intervenues en 2017 (-43 ETPT pour la décentralisation de la formation professionnelle prévue par la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et -15 ETPT pour celle du dispositif d’accompagnement et de conseil à la création/reprise d’entreprise (NACRE) prévue par la loi n°2015-991 du 7 août 2015 portant nouvelle organisation de la République).
+- -58 ETPT au titre des mesures de périmètre intervenues en 2017 (-43 ETPT pour la décentralisation de la formation professionnelle prévue par la loi n°2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale et -15 ETPT pour celle du dispositif d’accompagnement et de conseil à la création/reprise d’entreprise (NACRE) prévue par la loi n°2015-991 du 7 août 2015 portant nouvelle organisation de la République).
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2018 Conception, gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 183 -->
@@ -6479,13 +6493,11 @@ Cette action regroupe trois types de dépenses.
 
 elles recouvrent la production et la diffusion des supports réguliers et la gestion des vecteurs de communication transverses (sites internet et intranet, les outils de veille et abonnements à des agences de presse).
 
-### – Les dépenses se rapportant à la conception et à la réalisation de campagnes nationales d’information. En
+- Les dépenses se rapportant à la conception et à la réalisation de campagnes nationales d’information. En
 
 2018, sont prévues l’accompagnement de la mise en œuvre des ordonnances sur le renforcement du dialogue social et la digitalisation du code du travail à destination des PME.
 
-### – Les dépenses relatives à l’organisation de manifestations publiques : les principales manifestations
-
-publiques recouvrent des colloques techniques, ainsi que la participation du ministère à des salons.
+- Les dépenses relatives à l’organisation de manifestations publiques : les principales manifestations publiques recouvrent des colloques techniques, ainsi que la participation du ministère à des salons.
 
 ACTION N° 12 1,3 %
 
@@ -6522,11 +6534,11 @@ Cette action regroupe les dépenses de production de statistiques, études et re
 
 Les crédits de fonctionnement financent les travaux menés d’une part par la DARES et, d’autre part par les services chargés des études, statistiques et évaluations (SESE) des DIRECCTE. Les crédits mobilisés en administration centrale permettent de couvrir deux grands types de dépenses :
 
-·         Dépenses du socle statistique (40 %)
+- Dépenses du socle statistique (40 %)
 
 Il s’agit des coûts de production et de diffusion de données statistiques conjoncturelles, utiles aux ministères comme aux acteurs économiques et sociaux (enquêtes sur l’activité et les conditions d’emploi de la main-d’œuvre, suivi des bénéficiaires des politiques de l’emploi et de la formation professionnelle, indicateurs sur les mouvements de main d’œuvre qui se substituent aux déclarations de mouvements de main-d’œuvre, suivi de l’emploi intérimaire, enquête sur le retour à l’emploi des demandeurs d’emploi…). En 2017, la DARES a poursuivi son effort pour le déploiement de la Déclaration sociale nominative (DSN) qui vient se substituer à certaines modalités de collecte de données existantes.  En 2018, elle poursuivra cet investissement majeur par la mobilisation des crédits de paiement correspondants.
 
-·         Dépenses destinées aux études et à la recherche sur le champ des politiques publiques du travail, de l’emploi et de la formation professionnelle (60 %)
+- Dépenses destinées aux études et à la recherche sur le champ des politiques publiques du travail, de l’emploi et de la formation professionnelle (60 %)
 
 Afin d’éclairer le débat économique et social et d’apporter un appui à la conception et la mise en œuvre des politiques publiques relevant des champs de compétence du ministère, la DARES conduit ou diligente des travaux d’évaluation, d’études et de recherche, dont certains s’appuient sur des enquêtes statistiques reconnues d’intérêt général. Ces crédits correspondent à des opérations dont la réalisation est pour tout ou partie confiée à des équipes de chercheurs ou à des prestataires. En 2017, les activités d’évaluation de politiques publiques ont porté en particulier sur l’évaluation du Plan 500 000 formations, du Compte Personnel de Formation (CPF) et l’évaluation de l’expérimentation territoriale visant à résorber le chômage de longue durée, évaluations qui se poursuivront en 2018.  La DARES  a conduit la mise en œuvre du fichier TRAJAM qui vise notamment à suivre la Garantie européenne pour la Jeunesse. La DARES a poursuivi également l’évaluation en continu des dispositifs relatifs aux contrats aidés et la réalisation des enquêtes SUMER (Surveillance Médicale des Expositions des salariés aux Risques professionnels) et REPONSE (Relations Professionnelles et Négociations d’Entreprises), la réalisation de ces deux enquêtes ayant lieu suivant une périodicité d’environ 6 ans. En 2018, les activités d’évaluation programmées par la DARES porteront notamment sur la réalisation de l’enquête relative à « l’organisation et aux conditions de travail et notamment l’exposition et la prévention des risques psychosociaux »  qui mobilisera une part importante des crédits de la DARES (environ 1M €) ainsi que sur une enquête sur l’apprentissage et sur la formation professionnelle. La DARES, dans le cadre de son activité d’animation de la recherche a programmé pour 2018 des appels à projet de recherche portant notamment sur « l’économie collaborative », « la politique de gestion des ressources humaines et les risques discriminatoires » et la problématique de « l’activité réduite et des contrats courts ». Subventions pour charges de service public
 

@@ -126,7 +126,7 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 
 - Promouvoir la vente en vrac en renforçant l’obligation de développement dans les grandes et moyennes surfaces et en expérimentant pour faciliter sa mise en œuvre dans les petits commerces (article 11)
 
-### • Fixer une trajectoire pluriannuelle de réemploi sur les emballages en verre (article 12)
+- Fixer une trajectoire pluriannuelle de réemploi sur les emballages en verre (article 12)
 
 <!-- p. 6 -->
 <!-- pied-page: 6 -->
@@ -155,7 +155,7 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 
 ### Sur le volet « Se loger »
 
-### • Interdire dès 2023 l’utilisation de climatiseurs sur les terrasses (article 46)
+- Interdire dès 2023 l’utilisation de climatiseurs sur les terrasses (article 46)
 
 ### Sur le volet « Se nourrir »
 
@@ -192,7 +192,7 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 
 - Élaborer un plan stratégique d’adaptation au changement climatique des territoires de montagne (article 58 ter)
 
-### • Reconnaître les stratégies locales de gestion intégrée du trait de côte (article 58 BAA)
+- Reconnaître les stratégies locales de gestion intégrée du trait de côte (article 58 BAA)
 
 ### Sur le volet « Se nourrir »
 
@@ -231,7 +231,7 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 
 - Créer une « dotation additionnelle climat » au profit des intercommunalités et des régions qui ont adopté des plans climat (PCAET) ou des schémas régionaux (SRADDET) (article 1er A)
 
-### • Permettre à un maire d’une petite commune de se dessaisir du pouvoir de police de publicité au profit du préfet (article 6)
+- Permettre à un maire d’une petite commune de se dessaisir du pouvoir de police de publicité au profit du préfet (article 6)
 
 - Donner le libre choix aux collectivités territoriales de définir elles-mêmes leur calendrier de restriction des circulations dans le cadre de zones à faibles émissions mobilité, afin d’atteindre les objectifs d’amélioration de la qualité de l’air (article 27)
 

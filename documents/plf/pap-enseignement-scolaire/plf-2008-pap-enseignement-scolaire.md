@@ -4550,9 +4550,7 @@ La qualité de la vie de l’élève est indissociable de sa réussite scolaire.
 
 ### OBJECTIF 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective
 
-- INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours
-
-(AFPS) - INDICATEUR 3.2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne" - INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement
+- INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS) - INDICATEUR 3.2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne" - INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement
 
 ### OBJECTIF 4 : Contribuer à l’amélioration de la qualité de vie des élèves à besoins éducatifs particuliers
 

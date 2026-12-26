@@ -29,8 +29,6 @@ errata: []
 
 ##### Février 2020
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants - février 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -97,8 +95,6 @@ errata: []
   - ANNEXES — p. 119
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants - février 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
@@ -115,8 +111,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Leur rapport d’instruction, comme leurs projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une chambre ou une autre formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles. Il en va de même pour les projets de rapports publics.
-
-⁂
 
 La Cour des comptes a été saisie par le président de l’Assemblée nationale, par lettre du 31 octobre 2018, en application de l’article L. 132-6 du code des juridictions financières et au titre de l’article 22 de la loi constitutionnelle n° 2008-724 du 23 juillet 2008 de modernisation des institutions de la Vème République créant l’article 47-2 de la constitution du 4 octobre 1958, d’une demande d’enquête du Comité d’évaluation et de contrôle (CEC) des politiques publiques portant sur « un premier bilan du dispositif d’accès à l’enseignement supérieur dans le cadre de la loi ORE ». Cette demande a été acceptée par le Premier président le 23 novembre 2018. Ce dernier, par une lettre datée du 24 janvier 2019, a précisé les modalités d’organisation des travaux demandés à la Cour (cf. Annexe n°1).
 
@@ -1311,9 +1305,7 @@ Enfin, un dispositif de prédiction des chances d’accès d’un candidat à un
 
 - deux formations non-sélectives de droit proposées à Paris par des universités publiques, avec un taux d’accès inférieur à 25 % ;
 
-- deux formations sélectives de type prépa « mathématiques physique sciences de l’ingénieur
-
-(MPSI) » proposées par des CPGE franciliennes, l’une publique et l’autre privée, avec un taux d’accès inférieur à 10 %176.
+- deux formations sélectives de type prépa « mathématiques physique sciences de l’ingénieur (MPSI) » proposées par des CPGE franciliennes, l’une publique et l’autre privée, avec un taux d’accès inférieur à 10 %176.
 
 [^175]: 175 Cf. Annexe n° 8 : pour de plus amples détails sur la méthode employée. 176 Les deux graphiques qui figurent en Annexe n° 6 illustrent le poids des critères probablement employés par ces quatre formations pour trier les candidats. L’information, riche et complexe, présentée dans ces graphiques est synthétisée à travers les sept grandes catégories de critères du tableau n° 4.
 
@@ -2495,9 +2487,7 @@ Après les débat au cours des années 1960 autour de la création d’une spéc
 
 exercent leurs fonctions dans les écoles maternelle et élémentaires, au sein d'un RASED ;
 
-• les psychologues de la spécialité Éducation, Développement et conseil en Orientation
-
-scolaire et professionnelle (EDO) exercent leurs fonctions dans les CIO où ils sont affectés ainsi que dans les établissements d’enseignement du second degré relevant du secteur du CIO.
+- les psychologues de la spécialité Éducation, Développement et conseil en Orientation scolaire et professionnelle (EDO) exercent leurs fonctions dans les CIO où ils sont affectés ainsi que dans les établissements d’enseignement du second degré relevant du secteur du CIO.
 
 Cette prééminence de la composante psychologique se retrouve, par ailleurs, dans le concours d’accès, assez peu exigent en matière de connaissance du marché de l’emploi.
 
@@ -2583,9 +2573,7 @@ mai 2010.
 <!-- entete-page: ANNEXES 135 -->
 <!-- pied-page: Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants - février 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-• IGEN, Analyse de l'orientation et des poursuites d'études des lycéens à partir de la
-
-procédure admission post bac, octobre 2012.
+- IGEN, Analyse de l'orientation et des poursuites d'études des lycéens à partir de la procédure admission post bac, octobre 2012.
 
 •Cour des comptes, L'orientation à la fin du collège : la diversité des destins scolaires selon
 
@@ -3055,8 +3043,6 @@ Tableau n° 18 : synthèse des risques identifiés dans le cadre de l’audit de
 <!-- /tableau -->
 
 Source : Audit CAST et Bearing Point pour la Cour des comptes. Les notes sont données sur une échelle de 1 à 4. 1 correspond à un risque maximal et 4 à un risque minimal.
-
-⁂
 
 ###### AUDIT DE LA SÉCURITÉ DU SYSTÈME D’INFORMATION PAR LA COUR
 

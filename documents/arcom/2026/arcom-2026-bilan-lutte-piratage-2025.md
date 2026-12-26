@@ -323,7 +323,7 @@ Près de 15 200 noms de domaine bloqués à la demande de l’Arcom depuis 2022
 | Total | 5 057 | 14 263 | 19 320 |
 <!-- /tableau -->
 
-###### ➔19 320 noms de domaine
+###### 19 320 noms de domaine
 
 bloqués depuis 2022 en tout (incluant la demande du tribunal judiciaire)
 

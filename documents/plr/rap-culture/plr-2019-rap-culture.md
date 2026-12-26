@@ -1575,11 +1575,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 527 918 917 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7520,11 +7516,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 95 045 510 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8034,7 +8026,7 @@ Enfin, exceptionnellement, des crédits d’acquisitions des FRAC de Caen et de 
 
 Les dépenses déconcentrées d’intervention en investissement ont été exécutées à hauteur de 3,94 M€ en AE et 5,97 M€ en CP, contre 4,92 M€ en AE et 6,47 M€ en CP prévus dans la LFI.
 
-### • Crédits consommés dans le cadre du CPER
+### Crédits consommés dans le cadre du CPER
 
 La consommation des crédits CPER s’est élevée à 0,33 M€ en AE et 1,25 M€ en CP, contre une prévision de 1,25 M€ en AE et 2,8 M€ en CP.
 
@@ -8046,7 +8038,7 @@ Dans le cadre de la précédente génération de contrats de projets État-Régi
 
 Les AE ont été engagées pour le centre régional de la photographie de Douchy-les-Mines et le FRAC de Limoges en Nouvelle-Aquitaine. Les CP ont été consommés pour régler les factures concernant le centre régional de la photographie de Douchy-les-Mines, les réserves du FRAC d’Île-de-France à Romainville, et le FRAC de Limoges.
 
-### • Crédits consommés hors CPER
+### Crédits consommés hors CPER
 
 La consommation de ces crédits s’est élevée à 3,61 M€ en AE et 4,72 M€ en CP contre une prévision en LFI de 3,67 M€ en AE = CP.
 
@@ -11827,13 +11819,13 @@ Le GVT positif s’est élevé à 8,3 M€ (soit 1,67 % de la masse salariale 
 
 Le rebasage des dépenses au profil atypique de l’année 2019 – hors GIPA – inclut :
 
-·  rachat de jours déposés sur les comptes épargne-temps (2 109 217 euros) ;
+- rachat de jours déposés sur les comptes épargne-temps (2 109 217 euros) ;
 
-·  mesures d’accompagnement des restructurations (298 751 euros) ;
+- mesures d’accompagnement des restructurations (298 751 euros) ;
 
-·  remboursements de mises à disposition sortantes et d’indus sur rémunérations (-5 560 326 euros) ;
+- remboursements de mises à disposition sortantes et d’indus sur rémunérations (-5 560 326 euros) ;
 
-·  mesure de régularisation Montreuil ayant bénéficié à 154 agents (962 320.40 euros).
+- mesure de régularisation Montreuil ayant bénéficié à 154 agents (962 320.40 euros).
 
 <!-- p. 293 -->
 <!-- entete-page: PLR 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 293 -->
@@ -12047,11 +12039,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 71 263 273 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

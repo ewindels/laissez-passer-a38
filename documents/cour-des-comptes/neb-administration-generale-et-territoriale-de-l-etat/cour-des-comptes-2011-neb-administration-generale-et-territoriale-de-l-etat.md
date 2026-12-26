@@ -147,13 +147,9 @@ En outre, pour un décret de transfert, l’emploi des crédits transférés ne 
 
 Au titre de l’exercice 2011, la Cour formule cinq principales recommandations :
 
-- Poursuivre la régularisation des emplois mis à disposition par
+- Poursuivre la régularisation des emplois mis à disposition par les programmes 307-AT et 216-CPPI.
 
-les programmes 307-AT et 216-CPPI.
-
-- Ne pas recourir aux décrets de transfert lorsque les décisions
-
-sont connues avant le vote de la LFI.
+- Ne pas recourir aux décrets de transfert lorsque les décisions sont connues avant le vote de la LFI.
 
 - Améliorer la prévision des dépenses de contentieux et le pilotage de leur gestion.
 

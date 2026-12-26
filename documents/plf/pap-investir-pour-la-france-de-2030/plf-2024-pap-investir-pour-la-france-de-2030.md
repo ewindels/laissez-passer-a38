@@ -1291,7 +1291,10 @@ Mode de calcul : nombre d’essais cliniques en cours de réalisation en année
 
 ##### JUSTIFICATION DES CIBLES
 
-S’agissant du premier indicateur, il vise à établir un lien entre la participation du PIA au financement des écosystèmes de santé tels que les IHU et RHU et le nombre d’essais cliniques réalisés par ces structures au financement en mesurant leur évolution. Le nombre d’essais cliniques est en effet représentatif des objectifs recherchés par les structures dans leur ensemble. Dans ce cadre, l’impact du financement du PIA est de deux ordres : • un effet direct pour les RHU dans la mesure où il s’agit de projets de R&D qui proposent une solution de prise en charge thérapeutique qui se traduisent obligatoirement par la réalisation d’essais cliniques. • un effet indirect pour les IHU puisque la structure a une activité plus globale en matière de soins, comprenant néanmoins la réalisation des essais cliniques. L’évolution se confirme avec les nouvelles vagues d’IHU et de RHU lancées cette année. La cible est stable pour une évolution de 3 % par an.
+S’agissant du premier indicateur, il vise à établir un lien entre la participation du PIA au financement des écosystèmes de santé tels que les IHU et RHU et le nombre d’essais cliniques réalisés par ces structures au financement en mesurant leur évolution. Le nombre d’essais cliniques est en effet représentatif des objectifs recherchés par les structures dans leur ensemble. Dans ce cadre, l’impact du financement du PIA est de deux ordres :
+
+- un effet direct pour les RHU dans la mesure où il s’agit de projets de R&D qui proposent une solution de prise en charge thérapeutique qui se traduisent obligatoirement par la réalisation d’essais cliniques.
+- un effet indirect pour les IHU puisque la structure a une activité plus globale en matière de soins, comprenant néanmoins la réalisation des essais cliniques. L’évolution se confirme avec les nouvelles vagues d’IHU et de RHU lancées cette année. La cible est stable pour une évolution de 3 % par an.
 
 #### INDICATEUR
 

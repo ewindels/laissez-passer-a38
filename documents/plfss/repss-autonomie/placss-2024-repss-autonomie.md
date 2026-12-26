@@ -342,7 +342,7 @@ Tableau 1 ● Règles d’attribution des différentes aides
 | Source : DSS |
 <!-- /tableau -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Sources des données : La description des aides présentées dans cet indicateur et détaillées dans le tableau ci-dessus correspond au cas général et ne couvre pas l’ensemble des conditions d’accès aux prestations. Les données relatives à l’ACTP, la PCH et l’APA sont issues des résultats de l’enquête Aide sociale de la Drees auprès des conseils départementaux. Les effectifs de bénéficiaires de la PCH et de l’ACTP correspondent aux personnes ayant des droits ouverts au titre de la PCH et de l’ACTP et diffèrent du nombre de personnes qui bénéficient effectivement de cette prestation (cf. précisions méthodologiques de l’indicateur 1-4). À l’inverse, pour l’APA, l’effectif correspond aux personnes qui ont perçu de l’APA au mois de décembre. Les données relatives aux bénéficiaires de l’AAH et de l’AEEH tous régimes ont été fournies par la Caisse nationale des allocations familiales (Cnaf) et la Mutualité sociale agricole (MSA). Pour l’AEEH, le nombre de bénéficiaires figurant dans le graphique correspond au nombre d’enfants percevant l’allocation. Pour les effectifs de pensionnés d’invalidité, l’indicateur comptabilise hors régime général les bénéficiaires de droits propres de moins de 60 ans affichés dans les comptes des différents régimes. Les données ne comprennent ni les bénéficiaires retraités ni les bénéficiaires de pension de conjoints survivants (cf. Indicateur n°1-8). Ces données sont issues de la Commission des comptes de la sécurité sociale d’octobre2024 hormis pour celles du régime général, qui sont directement fournies par la Cnam. Les données du régime général, qui couvrent les anciens salariés du privé et anciens indépendants, s’appuient sur les séries statistiques labellisées de la Cnav. Organisme responsable de la production de l’indicateur : DSS
 
@@ -566,7 +566,7 @@ Md€2023
 
 Sources: CNSA, DGCS, DGFiP, Drees, DSS, et AGEFIPH/FIPHFP ; calculs DSS (cf. précisions méthodologiques). Hors dépenses de prévention de la fragilité des personnes âgées
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Sources des données : Les sommes allouées à la protection sociale des personnes en perte d’autonomie liée à situation de handicap et ou à l’âge qui apparaissent dans les tableaux ci-dessus sont majoritairement issues des documents comptables des organismes financeurs. - Les montants des dépenses d’APA et de PCH des départements proviennent de la CNSA et de la Direction générale des finances publiques (DGFIP) sur la base des données comptables des départements. Les montants d’aide sociale à l’hébergement et les frais de séjour en établissements et services pour personnes handicapées sont issus des données de l’enquête annuelle relative aux dépenses d’aide sociale des conseils départementaux (Drees). - Les montants des exonérations fiscales prises en charge par l’État sont issus des rapports annuels de financement annexés aux projets de loi de finance, ils couvrent les avantages fiscaux suivants : réductions d’impôt sur le revenu au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé, au titre de l’invalidité, exonérations de l’APA et de la PCH. - Les dépenses d’action sociale de la Cnam retenues ici sont les dépenses en faveur du maintien à domicile des personnes handicapées et celles permettant la création de places dans les établissements sanitaires et médico-sociaux, en structures de travail protégé (ESAT) et en faveur d’adultes lourdement handicapés (foyers d’accueil médicalisés et maisons d’accueil spécialisés). Périmètre : Le périmètre retenu concernant les financements dédiés à la prise en charge de la dépendance des personnes âgées se différencie en plusieurs points de celui retenu dans les rapports publiés dans le cadre des travaux sur la réforme de la dépendance (le compte de la dépendance, publié par la Drees, par exemple). En effet, le champ retenu se restreint aux personnes âgées dépendantes, au sens administratif, c’est-à-dire évaluées en GIR 1 à 4 sur la grille AGGIR, conduisant à diminuer d’1,6 Md€ le montant total de dépenses allouées. Les GIR sont les groupes iso-ressources, ils correspondent au niveau de perte d’autonomie d’une personne âgée. Il existe 6 GIR, le GIR 1 est le niveau de perte d’autonomie le plus fort et le GIR 6 le plus faible. Le SSIAD est le service de soins infirmiers à domicile. Ensuite, les financements consacrés aux personnes handicapées vieillissantes bénéficiant au titre de leur handicap de prestations (PCH…) ou de financements de l’Etat (demi-part invalidité…) sont inclus dans les dépenses relatives aux personnes handicapées et non dans les dépenses relatives aux personnes dépendantes. Enfin, les aides personnelles au logement (APL), à domicile et en établissement, sont exclues. Pour en savoir plus : Darcillon (2016), « Le compte de la dépendance de 2010 à 2014 », La protection sociale en France et en Europe, édition 2016, Drees. Pour une explicitation des choix méthodologiques et une présentation des évolutions historiques, cf. Rapport à la Commission des comptes de la Sécurité sociale de septembre 2019 (fiche éclairage n° 3.3 : « le financement de la perte d’autonomie»), de juin 2020 (fiche éclairage n° 3.1 : « le financement des établissements d’hébergement pour les personnes âgées dépendantes») de septembre 2020 (fiche éclairage n°3.3, : « dépenses publiques pour le handicap et l’invalidité : 51 Md€ en 2019 »), de juin 2021 (fiche éclairage n° 3.3 : « les concours de la CNSA au financement de l’APA et de la PCH »), de septembre 2021 (fiche éclairage n° 3.7 : « Coût de la prise en charge des personnes âghées selon leur degré d’autonomie et leur lieu de résidence » ) et de juillet 2022 (fiche éclairage n° 3.3 : « Les mesures nouvelles dans le champ de l’autonomie », fiche éclairage n° 3.4 : « Les revalorisations salariales des secteurs sanitaire, médicosocial et social ») Organisme responsable de la production de l’indicateur : DSS
 
@@ -615,7 +615,7 @@ Le taux de couverture a diminué de 2 points en 2014, passant à 34,2 % ; net de
 <!-- entete-page: 1 • Données de cadrage -->
 <!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 27 -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Construction de l’indicateur : L’indicateur est construit comme le rapport entre les concours au titre de l’APA et de la PCH figurant dans les tableaux emplois-ressources de la CNSA pour l’année considérée (plus les provisions et moins les reprises sur provisions éventuelles) et l’ensemble des charges relatives à ces prestations payées par les départements aux bénéficiaires (dépenses nettes). Précisions méthodologiques : Les montants des dépenses globales d’APA et de PCH des départements proviennent des données transmises par les conseils départementaux à la CNSA. La répartition des concours d’APA et de PCH entre départements est réalisée sur la base des données suivantes des départements, par ordre d’importance du critère (les pondérations apparaissent entre parenthèses) Pour l’APA 1:
 
@@ -741,7 +741,7 @@ Source CNSA – Chiffres arrondis - Chiffres définitifs.
 <!-- entete-page: 1 • Données de cadrage -->
 <!-- pied-page: 32 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Précisions sur le dispositif : Créée par la loi du 11 février 2005, et entrée en vigueur le 1er janvier 2006, la prestation de compensation (PCH) est une aide personnalisée, visant à compenser certaines dépenses liées au handicap au regard du  projet de vie de la personne handicapée. Il est possible de bénéficier de la prestation à domicile ou en établissement (réduite, pour l’aide humaine, à 10 % dans ce cas). La PCH a remplacé l’allocation compensatrice pour tierce personne (ACTP) ainsi que la partie frais professionnels de l’allocation compensatrice, créée par la loi du 30 juin 1975 et destinée aux personnes handicapées ayant besoin de l'aide d'une personne pour les actes essentiels de la vie. L’ACTP concerne les personnes âgées d’au moins 20 ans (ou d’au moins 16 ans si la personne n'est plus considérée à la charge de ses parents au sens des prestations familiales), dont le taux d’incapacité est supérieur ou égal à 80 %. Elle peut être versée à domicile et en établissement (également réduite à 10 %). Lorsqu’une personne bénéficiaire de la PCH ou de l’ACTP dépasse les 60 ans, elle peut choisir de conserver cette prestation ou de bénéficier de l’APA lors du renouvellement de ses droits. La PCH a été étendue aux enfants et adolescents handicapés de 0 à 20 ans pour tous les éléments depuis le 1er avril 2008. L’enfant doit bénéficier d’un complément de l'allocation d’éducation de l’enfant handicapé (AEEH) et répondre aux mêmes critères d’éligibilité de la PCH que les adultes1. Lorsque l’enfant est éligible à la PCH, les parents peuvent choisir, grace au droit d’option entre le complément d’AEEH et la PCH (cf. indicateur n°1-6) Précisions sur les données : Pour suivre statistiquement la montée en charge de la PCH, on peut recourir à plusieurs indicateurs :
 
@@ -821,7 +821,7 @@ Notes : La dépense moyenne par bénéficiaire des conseils départementaux corr
 <!-- entete-page: 1 • Données de cadrage -->
 <!-- pied-page: 36 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Précisions sur le dispositif : La grille AGGIR (autonomie gérontologique, groupe iso-ressources) évalue la dépendance des personnes âgées en termes de niveau de demande de soins requis (appelé groupe iso-ressources (GIR)). Elle s'appuie sur le constat d’activités de la vie quotidienne que la personne est en mesure ou non d'effectuer seule. La grille comporte 10 items ou « variables discriminantes » (la cohérence, l'orientation, la toilette, l'habillage, l'alimentation, l'élimination urinaire et fécale, les transferts, les déplacements à l'intérieur et à l'extérieur du logement et la communication à distance). Un algorithme classe, à partir des combinaisons de réponse, les personnes âgées en six niveaux de perte d'autonomie, des plus aux moins dépendants :
 
@@ -968,7 +968,7 @@ Source : données Cnaf (données juin 2023) et MSA (données décembre 2023) Cha
 <!-- entete-page: 1 • Données de cadrage -->
 <!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 39 -->
 
-● Précisions méthodologiques Sources des données : Le dénombrement des familles et enfants bénéficiaires de l’AEEH est centralisé par la Cnaf qui le restitue dans ses publications périodiques. Le nombre de familles comptabilisé est nécessairement inférieur à celui du nombre d’enfants, une famille pouvant compter plusieurs enfants handicapés. Les effectifs présentés dans cet indicateur correspondent au nombre d’enfants. Les données de bénéficiaires sont produites par la Cnaf et couvrent l’ensemble des régimes de sécurité sociale à l’exception des régimes agricoles sur le champ France entière. Les familles qui bénéficient de l’AEEH versée par la MSA sont incluses dans l’analyse à compter de 2018. Indications complémentaires sur le dispositif : Les commissions des droits et de l’autonomie des personnes en situation de handicap (CDAPH) au sein des maisons départementales des personnes handicapées (MDPH) sont en charge des décisions d’attribution de l’AEEH, de ses compléments et de la PCH. Les CAF interviennent ensuite pour le versement de l’AEEH auprès des familles. La PCH est versée par le conseil départemental. Pour en savoir plus : L’accueil du jeune enfant en 2021, données statistiques et recherches qualitatives, Rapport 2021 de l’Observation national de la petite enfance. Publications Cnaf. Dossier statistique des prestations familiales, DSS Rapport de la commission des comptes de la Sécurité sociale, septembre 2022 : « fiche 3.3 Les prestations pour les jeunes en situation de handicap. » Organismes responsables de la production de l’indicateur : CNAF - DSS
+- Précisions méthodologiques Sources des données : Le dénombrement des familles et enfants bénéficiaires de l’AEEH est centralisé par la Cnaf qui le restitue dans ses publications périodiques. Le nombre de familles comptabilisé est nécessairement inférieur à celui du nombre d’enfants, une famille pouvant compter plusieurs enfants handicapés. Les effectifs présentés dans cet indicateur correspondent au nombre d’enfants. Les données de bénéficiaires sont produites par la Cnaf et couvrent l’ensemble des régimes de sécurité sociale à l’exception des régimes agricoles sur le champ France entière. Les familles qui bénéficient de l’AEEH versée par la MSA sont incluses dans l’analyse à compter de 2018. Indications complémentaires sur le dispositif : Les commissions des droits et de l’autonomie des personnes en situation de handicap (CDAPH) au sein des maisons départementales des personnes handicapées (MDPH) sont en charge des décisions d’attribution de l’AEEH, de ses compléments et de la PCH. Les CAF interviennent ensuite pour le versement de l’AEEH auprès des familles. La PCH est versée par le conseil départemental. Pour en savoir plus : L’accueil du jeune enfant en 2021, données statistiques et recherches qualitatives, Rapport 2021 de l’Observation national de la petite enfance. Publications Cnaf. Dossier statistique des prestations familiales, DSS Rapport de la commission des comptes de la Sécurité sociale, septembre 2022 : « fiche 3.3 Les prestations pour les jeunes en situation de handicap. » Organismes responsables de la production de l’indicateur : CNAF - DSS
 
 <!-- p. 42 -->
 <!-- entete-page: 1 • Données de cadrage -->
@@ -1067,7 +1067,7 @@ La proportion de bénéficiaires de l’AAH à taux plein parmi l’ensemble des
 <!-- tableau id=p044-t324 pages=44 -->
 Source : Cnaf, MSA. ©geofla 2019
 
-| ● Précisions méthodologiques | ● Précisions méthodologiques |
+| Précisions méthodologiques | Précisions méthodologiques |
 | --- | --- |
 | Précisions sur le dispositif : |  |
 | Conditions d'attribution |  |
@@ -1274,7 +1274,7 @@ Fonctionnaires
 
 Champ : France entière Source : CCSS septembre 2024, Cnam, SSI.
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 ###### Sources des données :
 
@@ -1376,7 +1376,7 @@ délégués aux ARS sur toute la durée de la stratégie « Agir pour les aidant
 
 Environ 72 000 aidants ont bénéficié d’une action d’accompagnement en présentiel ou en distanciel sur l’ensemble de la durée de la stratégie « Agir pour les aidants » (2020-2022) grâce au soutien financier de la CNSA à des associations nationales et plus de 2000 professionnels et bénévoles – dont des pairs-aidants – ont été formés pour accompagner les aidants notamment lors des formations. Près de 13,2 M€ ont ainsi été engagés au titre du budget d’intervention sur cette période. La CNSA a également financé jusqu’en 2023 six plateformes pédagogiques de formation et de soutien à distance. Co-construites par des experts du soutien aux aidants et de la formation, ces plateformes sont soutenues grâce à un financement de 1,2 M€. Enfin, dans le cadre de l’ appel à manifestation d'intérêt (AMI) pour soutenir l'action des départements en matière d'aide à domicile, de soutien aux aidants, et d'accueil familial1, 68 départements se sont positionnés sur l’axe « soutien aux aidants de personnes en situation de handicap », représentant 9 M€ sur la période 2023 – 2026 (sur cet axe uniquement). Le soutien aux aidants s’appuie, en outre, sur des leviers complémentaires au budget d’intervention. Ainsi, la CNSA intervient via la conférence des financeurs de la prévention de la perte d'autonomie (CFPPA), le concours « autres actions de prévention » couvrant notamment le soutien aux actions d’accompagnement des proches aidants des personnes âgées en situation de perte d’autonomie. 324 413 aidants ont ainsi été soutenus, entre 2020 et 2022, grâce à la mobilisation de près de 12,9 M€ par les CFPPA sur les concours attribués par la CNSA.
 
-###### ● Précisions méthodologiques Sources des données : CNSA, DGCS, DSS Organisme responsable de la production de l’indicateur : CNSA et DSS
+- Précisions méthodologiques Sources des données : CNSA, DGCS, DSS Organisme responsable de la production de l’indicateur : CNSA et DSS
 
 1 https://www.cnsa.fr/actualites-agenda/actualites/un-ami-pour-soutenir-laction-des-departements-en-matiere-daide-a-domicile-de-soutien-aux-aidants-daccueil-familial
 
@@ -1567,7 +1567,7 @@ Champ : France métropolitaine. Source : Finess, traitements CNSA, Insee.
 
 Champ : France métropolitaine et DROM, hors Mayotte. Source : Finess, traitements CNSA, Insee. ©geofla 2020
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Indications complémentaires : Les lits ou places (hors accueil temporaire en établissement) des structures bénéficiant d’un financement total ou partiel de la branche autonomie via l’OGD sont :
 
@@ -1624,7 +1624,7 @@ Champ : France métropolitaine et DROM, hors Mayotte. Source : Cnam, traitements
 <!-- p. 61 -->
 <!-- entete-page: 1 • Données de cadrage -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Sources des données : Le taux d’occupation moyen des EHPAD repose sur les données issues de RESID-EHPAD, pour un échantillon d’environ 6 782 EHPAD – source CNAM-CNSA. On distingue parmi les structures bénéficiant d’un financement total ou partiel de la sécurité sociale celles qui relèvent :
 
@@ -1674,7 +1674,7 @@ Dans le champ des personnes âgées, selon SEPPIA, les ARS ont prévu d’instal
 
 Lecture : 15,4 % des crédits sont fléchés pour de l’accueil temporaire pour enfants sur la totalité des crédits programmés 2022- 2026 et 38,3 % des crédits ont été programmés pour de l’offre institutionnelle sur la totalité des crédits destinés au champ PA. Source : SEPPIA – Données ARS/CNSA
 
-● Précisions méthodologiques Sources des données : - Instruction du 08 juin 2021 relative aux orientations de l’exercice 2021 pour la campagne budgétaire des établissements et services médico-sociaux accueillant des personnes en situation de handicap et des personnes âgées. - Circulaire du 12 février 2021 relative aux modalités de mise en œuvre du Fonds d’intervention régional (FIR) en 2021. - Fiche « sur la mobilisation de solutions de répit dans le cadre de la propagation du virus Covid-19 » du 13 novembre 2020. - Cadre national d’orientation, Principes généraux relatifs à l’offre de répit l’accueil temporaire, mars 2021. Précisions sur le dispositif : L’accueil temporaire résulte de la loi du 2 janvier 2002 rénovant l'action sociale et médico-sociale (dernier alinéa du I de l’article L. 312-1 du CASF) qui prévoit que les ESMS peuvent assurer l'accueil « à titre permanent, temporaire ou selon un mode séquentiel » et ce, « à temps complet ou partiel, avec ou sans hébergement ». Le décret du 17 mars 2004 (modifié par décret du 26 août 2016 - art. 2) relatif à la définition et à l'organisation de l'accueil temporaire des personnes en situation de handicap et des personnes âgées (articles D. 312-8 à D. 312-10 du CASF) précise que cette offre nécessite un projet de service distinct de l’accueil permanent. Organisme responsable de la production de l’indicateur : CNSA
+- Précisions méthodologiques Sources des données : - Instruction du 08 juin 2021 relative aux orientations de l’exercice 2021 pour la campagne budgétaire des établissements et services médico-sociaux accueillant des personnes en situation de handicap et des personnes âgées. - Circulaire du 12 février 2021 relative aux modalités de mise en œuvre du Fonds d’intervention régional (FIR) en 2021. - Fiche « sur la mobilisation de solutions de répit dans le cadre de la propagation du virus Covid-19 » du 13 novembre 2020. - Cadre national d’orientation, Principes généraux relatifs à l’offre de répit l’accueil temporaire, mars 2021. Précisions sur le dispositif : L’accueil temporaire résulte de la loi du 2 janvier 2002 rénovant l'action sociale et médico-sociale (dernier alinéa du I de l’article L. 312-1 du CASF) qui prévoit que les ESMS peuvent assurer l'accueil « à titre permanent, temporaire ou selon un mode séquentiel » et ce, « à temps complet ou partiel, avec ou sans hébergement ». Le décret du 17 mars 2004 (modifié par décret du 26 août 2016 - art. 2) relatif à la définition et à l'organisation de l'accueil temporaire des personnes en situation de handicap et des personnes âgées (articles D. 312-8 à D. 312-10 du CASF) précise que cette offre nécessite un projet de service distinct de l’accueil permanent. Organisme responsable de la production de l’indicateur : CNSA
 
 Professi onnelles de l’autonomi e
 
@@ -1775,7 +1775,9 @@ Tableau 2 ● Restriction de consommation des ménages des personnes en situatio
 | › Avoir accès à internet | 6% | 1% |
 <!-- /tableau -->
 
-Lecture : En 2022, en France métropolitaine, 39 % des personnes en situation de handicap vivent dans un ménage en situation de privation matérielle et sociale. Cette part s’élève à 14 % dans l'ensemble de la population. Champ : France métropolitaine, personnes âgées entre 16 ans et 64 ans vivant dans un logement ordinaire. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie 2022 - Traitement DREES. ● Précisions méthodologiques
+Lecture : En 2022, en France métropolitaine, 39 % des personnes en situation de handicap vivent dans un ménage en situation de privation matérielle et sociale. Cette part s’élève à 14 % dans l'ensemble de la population. Champ : France métropolitaine, personnes âgées entre 16 ans et 64 ans vivant dans un logement ordinaire. Source : Insee, enquête Statistiques sur les ressources et les conditions de vie 2022 - Traitement DREES.
+
+- Précisions méthodologiques
 
 La question dite, du GALI (Global Activity Limitation Indicator ou « indicateur global de restriction d’activité »), vise à évaluer la dimension fonctionnelle de la santé, c’est-à-dire les retentissements que la mauvaise santé et les troubles fonctionnels peuvent avoir sur les restrictions des personnes dans leurs activités du quotidien. La question est formulée ainsi : Êtes-vous limité(e) depuis au moins six mois à cause d'un problème de santé, dans les activités que les gens font habituellement ? Oui, fortement limité(e) / Oui, limité(e), mais pas fortement / Non pas limité(e) du tout. Sont considérées comme étant en situation de handicap les personnes répondant « oui, fortement » à cette question (Baradji, 2021)
 
@@ -1831,7 +1833,7 @@ Résultats Le montant de l’AAH a augmenté de 25 % (en euros constants) depuis
 
 Note de lecture : En euros constants, le montant de l’AAH atteignait, en 2011, 105 % de celui constaté en 2010. Il atteignait 125 % en 2025. Champ : Montants AAH et RSA, en euros constants, base 100 en 2010. Source : Drees-DSS-INSEE
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Voir indicateur 2.1.1.
 
@@ -1946,7 +1948,7 @@ La CNAM, recense 2 400 travailleurs indépendants bénéficiaires de l’ASI en 
 
 Construction de l’indicateur Le nombre de bénéficiaires de l’allocation du FSI est présenté de manière distincte pour chaque catégorie de pension, de 2010 à 2024. Pour chacune d’entre-elles, le graphique présente le nombre de bénéficiaires de l’ASI (en moyenne annuelle), et le tableau détaille la part des bénéficiaires de l’ASI parmi l’ensemble des pensionnés d’invalidité. Attention, une revalorisation exceptionnelle de l’ASI vient à l’encontre de l’objectif de diminution de la part des bénéficiaires de l’ASI au sein des pensionnés d’invalidité alors qu’elle est favorable aux personnes invalides.
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 L’indicateur est présenté sur le champ du régime général de Sécurité sociale, en France entière. A des fins de comparabilité avec les années antérieures, les graphiques excluent les travailleurs indépendants, pour lesquels les données sont disponibles depuis 2020. Les données sont fournies par la CNAM. Sont donc exclus les bénéficiaires de l’ASI éligibles au dispositif car percevant une retraite anticipée ou de réversion et non encore éligibles à l’allocation de solidarité aux personnes âgées (ASPA).
 
@@ -2038,7 +2040,7 @@ Note : le reste à charge est défini ici comme la participation aux dépenses i
 <!-- entete-page: 2 • Objectifs / Résultats -->
 <!-- pied-page: 74 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Les résultats présentés reposent sur deux sources.
 
@@ -2122,7 +2124,7 @@ Source : Calculs DSS
 
 À l’inverse, le barème de l’APA en établissement prévoit une participation forfaitaire équivalent au tarif dépendance des GIR 5 et 6 jusqu’au seuil de revenus de 2 799,19 €/mois. Au-delà de ce seuil, le montant à charge de l’assuré dépend de son revenu. Il correspond au tarif dépendance des Gir 5 et Gir 6 de l'Éhpad, auquel est ajouté un montant qui varie entre 0% et 80% de la différence entre le tarif dépendance du GIR de l’assuré et le tarif dépendance du GIR 5-6. Cette participation concerne environ 10 % des résidents en EHPAD, mais est, dans les faits, peu appliquée par les départements.
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Cf. Sous-indicateur 2.3.1
 
@@ -2152,7 +2154,9 @@ Les financements publics qui consacrés à la prévention de la perte d’autono
 
 ###### Graphique 1 ● Répartition des dépenses en faveur de la prévention de la fragilité des personnes âgées en 2023
 
-Source : PLFSS 25 – Annexe 7 Autonomie Les caisses de retraite mettent en œuvre une politique d’action sociale visant à prévenir la perte d’autonomie, notamment via le dispositif Oscar, mais aussi via la participation de financement des aides à l’adaptation des logements. La CNAV finance principalement les dispositifs suivants : le programme OSCAR avec un budget de 210 millions d’euros, l’évaluation globale des besoins à hauteur de 35 millions d’euros, les aides d’urgence pour 6 millions d’euros, ainsi que l’aide à l’adaptation du logement pour un montant de 19 millions d’euros. ● Pour en savoir plus : Le programme ICOPE : https://www.icope-occitanie.ars.sante.fr/ Le dispositif Ma prime adapt’ : MaPrimeAdapt’ : nouvelle aide pour adapter son logement à la perte d’autonomie CNSA. (2025, mars). Rapport d'activité des conférences des financeurs de la prévention de la perte d'autonomie 2023. https://www.cnsa.fr/publications/rapport-activite-conferences-des-financeurs-prevention-perte-autonomie Organisme responsable de la production de l’indicateur : DSS
+Source : PLFSS 25 – Annexe 7 Autonomie Les caisses de retraite mettent en œuvre une politique d’action sociale visant à prévenir la perte d’autonomie, notamment via le dispositif Oscar, mais aussi via la participation de financement des aides à l’adaptation des logements. La CNAV finance principalement les dispositifs suivants : le programme OSCAR avec un budget de 210 millions d’euros, l’évaluation globale des besoins à hauteur de 35 millions d’euros, les aides d’urgence pour 6 millions d’euros, ainsi que l’aide à l’adaptation du logement pour un montant de 19 millions d’euros.
+
+- Pour en savoir plus : Le programme ICOPE : https://www.icope-occitanie.ars.sante.fr/ Le dispositif Ma prime adapt’ : MaPrimeAdapt’ : nouvelle aide pour adapter son logement à la perte d’autonomie CNSA. (2025, mars). Rapport d'activité des conférences des financeurs de la prévention de la perte d'autonomie 2023. https://www.cnsa.fr/publications/rapport-activite-conferences-des-financeurs-prevention-perte-autonomie Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 81 -->
 <!-- entete-page: Obj ectif n°2 : Répondr e au besoin d’autonomi e des personnes Objectif n°2 : Répondre au besoin d’autonomie des personnes 2 • Objectifs / Résultats -->
@@ -2200,7 +2204,7 @@ Depuis 2006, la part des d’élèves en situation de handicap scolarisés en mi
 
 Note : Total hors scolarité partagée à partir de 2008 pour éviter les doubles comptes. Ruptures de séries en 2008 et 2018. Note de lecture : En 2022, 513 000 enfants et adolescents en situation de handicap sont scolarisés, 436 000 en milieu ordinaire (222 000 en premier degré et 214 000 en second degré) et 77 000 en établissement spécialisé Champ : France entière, secteur public et privé Source : Publication annuelle de la DEPP et de la SD-SIES « Reperes-et-references-statistiques-2022 »
 
-###### ● Pour aller plus loin :
+- Pour aller plus loin :
 
 ###### Repères et références statistiques 2024 | Ministère de l'Education Nationale, de l'Enseignement supérieur et de la Recherche
 
@@ -2277,7 +2281,7 @@ Tableau 2 ● Aménagements des modalités de passation des examens et concours 
 
 3 Le codeur ou la codeuse LPC transcrit en langue parlée complétée (LPC), les messages oraux aux personnes sourdes ou malentendantes. Lecture : À la rentrée 2022, 84,1 % des étudiants handicapés bénéficiaires d’au moins un aménagement des modalités de passation des examens et concours ont bénéficié d’un temps majoré. Champ : France, étudiants inscrits dans l’enseignement supérieur. Source : MESR - Erecensement 2022-2023.
 
-###### ● Pour aller plus loin :
+- Pour aller plus loin :
 
 État de l’enseignement supérieur, de la recherche et de l’innovation, n°17, Juin 2024. Ministère de l’Enseignement supérieur et de la Recherche, fiche n°14.
 
@@ -2320,7 +2324,7 @@ Tableau 1 ● Part des travailleurs en situation de handicap dans l’effectif t
 
 L’obligation d’emploi de travailleurs handicapés (OETH) impose aux établissements publics (depuis 2006) ou privés de 20 salariés ou plus de porter la part des travailleurs handicapés au seuil de 6 % de leur effectif. Si cet objectif n’est pas atteint, l’employeur doit verser une contribution pour financer des actions en faveur de l'insertion professionnelle des personnes en situation de handicap et mises en œuvre par l’Association de gestion du fonds pour l'insertion des personnes handicapées (Agefiph). À compter de 2020, l’unité d’assujettissement devient l’entreprise et non plus l’établissement. L’OETH est intégrée à la déclaration sociale nominative (DSN) à compter du millésime 2020. Les déclarations annuelles du secteur privé sont collectées par les organismes de recouvrement de sécurité sociale (Acoss et Ccmsa). Les séries longues de la Dares portent sur le champ du secteur privé et des établissements publics à caractère industriel ou commercial (Epic). Notons que les données OETH disponibles auprès de la Dares découlent du cadre juridique applicable avant la réforme entrée en vigueur au 1er janvier 2020.
 
-###### ● Pour en savoir plus :
+- Pour en savoir plus :
 
 ###### L’obligation d’emploi des travailleurs handicapés en 2023, 13 novembre 2024, Dares Résultats n°67
 
@@ -2446,7 +2450,7 @@ Champ : France métropolitaine et DROM, hors Mayotte. Source : Drees, enquête A
 <!-- entete-page: Objectif n°2 : Répondre au besoin d’autonomie des personnes 2 • Objectifs / Résultats -->
 <!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 87 -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Le ratio est calculé en prenant au numérateur le nombre de bénéficiaires de l’APA vivant à domicile et au dénominateur le nombre total de bénéficiaires de l’APA (hors GIR 5, 6 et inconnu). Les bénéficiaires de l’APA sont ici les personnes ayant un droit ouvert à la prestation et qui ont été payées au titre du mois de décembre. Pour des précisions concernant l’allocation personnalisée d’autonomie, se reporter à l’indicateur n°1-5.
 
@@ -2474,7 +2478,7 @@ Finalité Cet indicateur vise à mesurer la diversité des accompagnements, en r
 
 Source : Finess, traitements CNSA. L’objectif de renforcement de l’offre de services inscrit dans les plans nationaux connaît une traduction réelle sur l’ensemble du territoire depuis 2006. La part des services est toujours plus élevée dans le secteur des enfants en situation de handicap, même si l’offre de services pour adultes a considérablement progressé depuis 2006. Ainsi, dans le secteur de l’enfance, 30 % des places installées concernent l’accompagnement des enfants à domicile ou en milieu scolaire (SESSAD), ce qui illustre la priorité gouvernementale de développement de la scolarisation des enfants en situation de handicap. Il convient de noter qu’il y a depuis 2017 une montée en charge progressive des dispositifs en faveur des personnes en situation de handicap mais qui ne peut être mesurée actuellement. L’intégration dans les données de l’offre en dispositifs ITEP permet de réduire significativement les disparités interdépartementales. S’agissant du secteur des adultes, la part des SAMSAH-SSIAD-SPASAD dans l’offre globale s’élève à 21,6 % en 2024. Après une période de forte montée en charge (il ne représentait que 2 % en 2006), il s’est stabilisé depuis 2010. Cette moyenne recouvre une hétérogénéité importante sur l’ensemble du territoire entre régions comme entre départements. Si les disparités tendent à se réduire, elles restent importantes. Elles s’expliquent notamment par la montée en charge relativement récente et disparate de ces solutions d’accompagnement sur le territoire. Elles s’expliquent également par la nécessité de coordonner l’action des agences régionales de santé (ARS) et des Conseils départementaux pour l’autorisation et l’installation de SAMSAH. Le plan de création de 25 000 nouvelles places de SSIAD à l’horizon 2030, doté de 400 M€ (pour les champs PA et PH), permettra de poursuivre la création de places de services assurant des soins infirmiers à domicile pour les adultes en situation de handicap, qui représentent actuellement environ 5 % de l’offre totale de SSIAD. Précisions sur le dispositif Cet indicateur vise à quantifier la diversification de l’offre de structures accueillant des personnes en situation de handicap développées au travers des programmes interdépartementaux d’accompagnement des personnes âgées et handicapées (PRIAC) depuis 2006. Construction de l’indicateur Pour les enfants en situation de handicap, la part des services est mesurée en rapportant le nombre de places de SESSAD au nombre total de lits et places en établissements médico-sociaux pour enfants financés totalement ou partiellement par l’OGD. Pour les adultes en situation de handicap, la part des services rapporte le nombre de places de SSIAD, SAMSAH et SPASAD au nombre total de lits et places en établissements médico-sociaux pour adultes. Les écarts interdépartementaux et interrégionaux sont mesurés par des coefficients de variation. Plus l’écart type relatif est élevé plus les valeurs sont dispersées autour de la moyenne - une diminution de l’écart type signifie donc une réduction des écarts territoriaux. (cf. Indicateur n°2-2 pour plus de détails).
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Les structures accueillant des enfants et adultes en situation de handicap sont les mêmes que celles définies à l’indicateur n°1-10. Les lits ou places pris en compte concernent les structures bénéficiant d’un financement total ou partiel via l’OGD :
 
@@ -2506,7 +2510,7 @@ Source : Finess 2017-2024, traitements CNSA Champ : France métropolitaine. Lect
 
 pour personnes âgées. Les écarts interdépartementaux et interrégionaux sont mesurés par des coefficients de variation (cf. indicateur n°2-5-1 pour plus de détails).
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Les structures accueillant des personnes âgées sont les mêmes que celles définies à l’indicateur n°1-7 (cf. précisions méthodologiques), à savoir les établissements et services médico-sociaux pour personnes âgées financés totalement ou partiellement par la branche autonomie via l’OGD : les établissement d’hébergement des personnes âgées dépendantes (EHPAD) et en sections de cure médicale résidences autonomie ( EHPA) avec forfait soin uniquement, établissements de soins de longue durée (ESLD), services de soins infirmiers à domicile (SSIAD), service polyvalent d'aide et de soins à domicile (SPASAD), accueil de jour et hébergement temporaire. Le champ n’intègre pas les services d’aide et d’accompagnement à domicile (SAAD) ni les résidences autonomie sans forfait soins (EHPA).
 
@@ -2615,7 +2619,7 @@ Construction de l’indicateur Depuis 2007, la CNSA adresse aux MDPH un question
 
 Le délai moyen de traitement est calculé en tenant compte du nombre de jours écoulés entre la date de recevabilité de la demande et la date de la décision relative à chacune de ces demandes pour toutes les décisions prises au cours de l’année considérée, divisé par le nombre de décisions prises au cours de l’année, divisé par 30,4375 (valeur utile pour que l’unité de compte soit le mois). Le délai moyen de traitement des demandes correspond au nombre de jours écoulés entre la date de recevabilité de la demande et la date de la décision relative à chacune de ces demandes. Pour la deuxième année consécutive, les données individuelles contenues dans l’entrepôt de données national issu des systèmes d’information harmonisés des MDPH (le « Centre de données ») ont été agrégées pour compléter les données déclarées par les MDPH. L’année 2023 observée à travers la campagne d’enquête 2024 repose sur les données déclaratives de 96 MDPH, complétées des données du SI harmonisé pour 64 MDPH. Par ailleurs, les données présentées font l’objet de redressements statistiques (qui consistent à remplacer une valeur manquante ou aberrante par une valeur statistiquement plus plausible basée sur d’autres informations disponibles) afin de fournir des résultats représentatifs pour la France entière. Elles peuvent dès lors différer de celles présentées dans des communications qui reposent sur les données déclarées, sans dimension de redressement statistique. Elles peuvent également différer des séries précédemment diffusées, et portant sur l’activité des MDPH, car les critères et méthodes d’imputation ont été retravaillées entre les exercices.
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Ces délais sont à nuancer pour plusieurs raisons :
 
@@ -2655,7 +2659,7 @@ L’analyse comparée de cet indicateur de dispersion sur le secteur de l’enfa
 
 Construction de l’indicateur Les disparités d’équipement et financières concernant les établissements et services pour personnes handicapées sont mesurées par les coefficients de variation des taux d’équipement et de la dépense en euros pour 1 000 enfants. Le coefficient de variation correspond à l’écart-type des taux d’équipement pour 1 000 enfants, mesuré alternativement entre les départements et les régions, rapporté à la moyenne globale de la France métropolitaine et exprimé en pourcentage. L'écart type est la mesure de dispersion la plus couramment utilisée en statistique pour mesurer la dispersion de valeurs autour de la moyenne. Le périmètre retenu est la France métropolitaine (i.e. hors départements et régions d’Outre-mer) car, étant donné leur spécificité, les DROM étant à la fois des régions et des départements (région avec un seul département), il n’est pas possible de calculer de variance intrarégionale. Les indicateurs portent sur le périmètre des établissements et services médico-sociaux pour enfants handicapés financés par la CNSA (identique à celui retenu dans l’indicateur n°1-9). Le taux d’équipement pour 1 000 enfants est calculé en rapportant le nombre total de places en établissements et services médico-sociaux en faveur des personnes handicapées de ces territoires (données comptables, Cnam) à la population par tranche d’âge (0-19 ans pour les enfants handicapés – source estimation Insee pour chaque année au 19 janvier 2021) multiplié par 1 000. La dépense en euros par enfant est calculée en rapportant les versements aux établissements et services médico-sociaux en faveur des personnes handicapées effectués sur ces territoires (données FINESS) à la population par tranche d’âge (0-19 ans pour les enfants handicapés – source estimation Insee pour chaque année).
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Les indicateurs de dispersion du taux d’équipement sont calculés à partir de données reflétant l’équipement réellement installé et ne tiennent pas compte des autorisations en cours.
 
@@ -2697,7 +2701,7 @@ Sources : CNSA/Cnam, dépenses de la branche autonomie concernant les ESMS pour 
 <!-- entete-page: Objectif n°3 : Garantir une offre adaptée sur tout le territoire 2 • Objectifs / Résultats -->
 <!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 101 -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Les indicateurs de dispersion du taux d’équipement sont calculés à partir de données reflétant l’équipement réellement installé et ne tiennent pas compte des autorisations en cours. L’interprétation des indicateurs peut être altérée par l’hétérogénéité des pratiques locales sur le terrain (en termes de choix de programmation, de politique de coût ou de diversification de l’offre, de choix de promoteurs et de délais de réalisation…). Par ailleurs, le recours à l’offre de service d'accompagnement à la vie sociale (SAVS) financée par les départements vient compléter l’offre d’équipement existante relative à l’accompagnement des personnes handicapées dans le secteur des adultes.
 
@@ -2737,7 +2741,7 @@ Source : CNSA/Cnam - dépenses assurance maladie en euros par personne âgée Ch
 <!-- entete-page: 2 • Objectifs / Résultats -->
 <!-- pied-page: 104 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Cf. Sous-indicateur 2.3.1
 
@@ -2835,7 +2839,7 @@ Le solde de la CNSA s’est établi à 0,2 Md€ en 2022. Les nouvelles dépense
 
 L’indicateur est fondé sur les comptes de la branche autonomie pour les exercices clos jusqu’en 2024 et sur les prévisions votées en LFSS pour 2025 pour les exercices 2024 à 2028. Il rapproche, année après année, le total des charges supportées par la branche autonomie gérée par la CNSA du total de ses produits et apprécie l’écart éventuel entre ces deux grandeurs. L’équilibre de base de la branche est apprécié à l’aide du scénario macroéconomique sous-jacent à la loi de finances de financement de la sécurité sociale pour 2025. Par construction, ce scénario inclut les mesures nouvelles.
 
-###### ● Précisions méthodologiques
+###### Précisions méthodologiques
 
 Les données utilisées pour la réalisation de cet indicateur sont issues, pour la période de 2006 à 2020, des différents comptes de résultat de la CNSA tels qu’approuvés par son Conseil. A partir de 2021, les données sont issues des comptes certifiés de la 5ème branche et, à l’horizon 2028, des prévisions financières associées à la LFSS pour 2025.
 

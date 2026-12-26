@@ -1495,9 +1495,7 @@ Cette action regroupe l’ensemble des personnels non opérationnels de la direc
 
 - la préparation et la gestion des crises : il s’agit ainsi de maîtriser les trois phases de la crise (préparation, réponse et retour d’expérience), d’analyser le risque quel que soit son origine, de planifier les secours et d’assurer la veille de sécurité civile ;
 
-- la coordination des acteurs de sécurité civile : interlocuteur privilégié des services départementaux d’incendie et de secours
-
-(SDIS) et des autres acteurs de la sécurité civile, la DGSCGC réunit et met à disposition les informations nécessaires à la gestion locale et au pilotage national de ces acteurs, définit la doctrine d’emploi des 250 000 sapeurs-pompiers civils et militaires, est responsable des textes régissant les conditions de travail, de rémunération et de protection des sapeurs-pompiers et anime la politique nationale en faveur du volontariat des soldats du feu ;
+- la coordination des acteurs de sécurité civile : interlocuteur privilégié des services départementaux d’incendie et de secours (SDIS) et des autres acteurs de la sécurité civile, la DGSCGC réunit et met à disposition les informations nécessaires à la gestion locale et au pilotage national de ces acteurs, définit la doctrine d’emploi des 250 000 sapeurs-pompiers civils et militaires, est responsable des textes régissant les conditions de travail, de rémunération et de protection des sapeurs-pompiers et anime la politique nationale en faveur du volontariat des soldats du feu ;
 
 - l’administration et la logistique de l’ensemble des services de la DGSCGC. Il s’agit de préparer et exécuter le budget de la mission « Sécurité civile », d’assurer le soutien logistique, immobilier et informatique des moyens nationaux ainsi que du centre Interministériel des crises et d’assurer le suivi des personnels affectés à la DGSCGC. Il s’agit également de l’élaboration et de la supervision des programmes de coopération bilatérale et multilatérale ainsi que des missions d’inspection des SDIS. EFFECTIFS
 

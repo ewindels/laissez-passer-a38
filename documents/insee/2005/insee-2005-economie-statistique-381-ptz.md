@@ -918,8 +918,6 @@ Les choix de modélisation ont conduit à exclure du champ de l’étude les loc
 
 \19.  Les accédants bénéficiaires du PTZ ouvrent droit (sous con-ditions de ressources) à l’allocation logement « accession », d’un montant moins intéressant que l’allocation logement ou l’aide personnalisée au logement « locative ». Ces aides toutefois préexistaient au PTZ, de telle sorte que l’on peut penser qu’elles sont implicitement prises en compte par le modèle via le choix entre location et propriété. 20.  C’est également le cas de la politique du Brutering poursui-vie aux Pays-Bas, consistant à augmenter les loyers des locatai-res HLM aisés pour les envoyer vers l’accession.
 
-■
-
 <!-- p. 26 -->
 <!-- pied-page: 88 ÉCONOMIE ET STATISTIQUE N° 381-382, 2005 -->
 

@@ -1353,11 +1353,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 452 571 904 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5998,11 +5994,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 20 662 435 351 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13254,11 +13246,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 428 196 614 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18050,11 +18038,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 39 271 422 707 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

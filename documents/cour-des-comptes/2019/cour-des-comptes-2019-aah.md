@@ -23,8 +23,6 @@ errata: []
 
 ###### Rapport public thématique
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
@@ -107,8 +105,6 @@ errata: []
 - Annexes — p. 129
 - Réponses des administrations et des organismes concernés — p. 179
 <!-- /sommaire -->
-
-•
 
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
@@ -417,8 +413,6 @@ INTRODUCTION 25
 handicapées (MDPH). L’allocation d’éducation de l’enfant handicapé (AEEH) est également exclue du champ8. Par ailleurs, il procède à une analyse du dispositif dans son ensemble et non à une étude de dossiers individuels, si bien que la question de l’attribution à bon droit, c’est-à-dire de la lutte contre la fraude à l’AAH, est abordée sous l’angle de l’analyse de risque et non à travers le recensement d’irrégularités détectées.
 
 Le rapport est organisé en cinq chapitres, qui analysent successivement : la place de l’AAH dans les minima sociaux et les dispositifs de la politique du handicap ; l’évolution de la notion de handicap, en particulier depuis la loi du 11 février 2005 et le défi que pose sa définition pour la détermination de critères d’attribution objectifs ; les ambiguïtés associées à l’objectif de parcours vers l’emploi assigné à l’AAH ; le circuit de décision d’attribution ou de renouvellement de l’AAH ; les rôles respectifs de l’État, des départements et des associations dans ce mécanisme. En conclusion sont présentées des perspectives d’évolution et de réforme, à organisation inchangée ou dans le cadre des chantiers déjà ouverts par le gouvernement.
-
-•
 
 [^8]: 8 En annexe, sont présentés des éléments qui permettent de constater un accroissement important du nombre d’allocataires de l’AEEH, et donc d’anticiper un accroissement, décalé dans le temps, du nombre d’adultes susceptibles de percevoir l’AAH.
 
@@ -2324,8 +2318,6 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 
 \9. donner la majorité des voix à l’État, en tant que financeur, en CDAPH pour les décisions relatives à l’AAH.
 
-•
-
 <!-- p. 123 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
@@ -4053,8 +4045,6 @@ L’ADF rappelle préalablement que l’AAH est une allocation entièrement fina
 Les observations de l’ADF se limiteront donc à quelques précisions apportées vis-à-vis du rôle joué par le Département dans l’accompagnement des personnes en vue de l’obtention de ce minimum de ressources.
 
 Cet avis tient compte également de la concertation récemment lancée par le gouvernement, avec la perspective d’un futur revenu universel d’activité (RUA) qui pourrait, selon les scenarii en cours d’examen, éventuellement intégrer l’AAH actuelle, tout comme le RSA – voire d’autres allocations ou prestations sociales.
-
-⁂
 
 L’ADF confirme la très grande porosité de la frontière posée entre l’AAH et le revenu de solidarité active (RSA), dans les deux sens : les Départements constatent fréquemment que des personnes en situation de handicap (quelle qu’en soit la forme) sont orientées vers le dispositif du RSA alors que leur capacité très partielle d’exercer une activité ou un travail les prédispose davantage à être soutenus par le versement d’un minimum de ressources, en l’occurrence l’AAH. L’insertion selon laquelle « les Départements (…) peuvent avoir un intérêt financier immédiat à ce que l’AAH prenne en charge leurs allocataires du RSA » doit donc être nuancée.
 

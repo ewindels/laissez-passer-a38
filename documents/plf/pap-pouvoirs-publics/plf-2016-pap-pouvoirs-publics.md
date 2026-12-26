@@ -364,15 +364,17 @@ Dans un contexte plus difficile en raison, d’une part, de l’épuisement des 
 
 Les questeurs de l’Assemblée nationale et du Sénat, réunis le 8 juillet 2015 en commission commune, sous la présidence de M. Christian Babusiaux, président de chambre honoraire à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2016, respectivement à :
 
-– 517 890 000 € pour l’Assemblée nationale et 16 641 162 € pour la société de programme « La Chaîne parlementaire - Assemblée nationale » (LCP-AN).
+- 517 890 000 € pour l’Assemblée nationale et 16 641 162 € pour la société de programme « La Chaîne parlementaire - Assemblée nationale » (LCP-AN).
 
-– 323 584 600 € pour les trois actions de la mission Sénat (Sénat, Jardin et Musée du Luxembourg) et 18 848 000 € pour la société de programme « Public Sénat ».
+- 323 584 600 € pour les trois actions de la mission Sénat (Sénat, Jardin et Musée du Luxembourg) et 18 848 000 € pour la société de programme « Public Sénat ».
 
 ### MÉTHODES BUDGÉTAIRES
 
 Les crédits des assemblées parlementaires sont répartis au sein de la mission « Pouvoirs publics » en trois dotations, au sens de l’article 7 de la loi organique du 1er août 2001 relative aux lois de finances :
 
-– dotation « Assemblée nationale » ; – dotation « Sénat » comportant elle-même trois actions (Sénat, Jardin du Luxembourg et Musée du Luxembourg) ; – dotation « La Chaîne parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat).
+- dotation « Assemblée nationale » ;
+- dotation « Sénat » comportant elle-même trois actions (Sénat, Jardin du Luxembourg et Musée du Luxembourg) ;
+- dotation « La Chaîne parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat).
 
 La Commission a disposé des comptes des deux assemblées parlementaires portant sur l’exercice 2014, qui ont fait l’objet d’un audit de la Cour des comptes en vue de leur certification, conformément à la convention signée le 23 juillet 2013 par le président du Sénat et le président de l’Assemblée nationale, d’une part, et par le Premier président de la Cour, d’autre part. Ces audits ont conduit à une certification sans réserves des comptes 2014 des deux assemblées.
 

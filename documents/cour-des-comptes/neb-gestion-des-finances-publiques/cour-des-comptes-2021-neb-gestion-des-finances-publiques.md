@@ -175,9 +175,11 @@ Le périmètre de cette mission a connu une évolution notable entre la LFI pour
 
 ###### La mission se compose désormais de trois programmes :
 
-● deux programmes opérationnels de politique fiscale, comptable et douanière, gérés par les deux grandes directions à réseau du MEFR, qui regroupent l’essentiel des crédits de paiement (CP) de la mission (90,7 %) :
+- deux programmes opérationnels de politique fiscale, comptable et douanière, gérés par les deux grandes directions à réseau du MEFR, qui regroupent l’essentiel des crédits de paiement (CP) de la mission (90,7 %) :
 
--le programme 156 Gestion fiscale et financière de l’État et du secteur public local dont le responsable est le directeur général des finances publiques ; - le programme 302 Facilitation et sécurisation des échanges dont la responsable est la directrice générale des douanes et droits indirects ; ● un programme correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (9,3 % des CP de la mission) : le programme 218 Conduite et pilotage des politiques économiques et financières8 dont la responsable est la secrétaire générale du MEFR, qui regroupe les crédits de plusieurs directions et services d’état-major du MEFR, dont certains pilotent des chantiers interministériels (Chorus et Portail Chorus Pro pour l’AIFE et le système d'information de gestion des ressources humaines RenoiRH pour le CISIRH).
+-le programme 156 Gestion fiscale et financière de l’État et du secteur public local dont le responsable est le directeur général des finances publiques ; - le programme 302 Facilitation et sécurisation des échanges dont la responsable est la directrice générale des douanes et droits indirects ;
+
+- un programme correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (9,3 % des CP de la mission) : le programme 218 Conduite et pilotage des politiques économiques et financières8 dont la responsable est la secrétaire générale du MEFR, qui regroupe les crédits de plusieurs directions et services d’état-major du MEFR, dont certains pilotent des chantiers interministériels (Chorus et Portail Chorus Pro pour l’AIFE et le système d'information de gestion des ressources humaines RenoiRH pour le CISIRH).
 
 [^6]: 6 i.e. les personnels de la DGAFP, de la direction interministérielle de la transformation publiques (DITP) et du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH). 7 Hors transferts d’ETPT en gestion et mouvement d’ETPT en loi de finances rectificative.
 

@@ -73,8 +73,6 @@ errata: []
   - ANNEXE — p. 61
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 
 ## Synthèse
@@ -238,8 +236,6 @@ INTRODUCTION
 P362 Ecologie P363 Compétitivité
 
 Source : Cour des comptes à partir de données Chorus
-
-•
 
 <!-- p. 15 -->
 
@@ -923,9 +919,7 @@ Source/note : Cour des Comptes, d’après Chorus et réponses RPROG et RBOP (CD
 
 En 2025 comme en 2024, les principaux retards structurels portent sur :
 
-- les mesures de décarbonation de l’industrie portées par la direction générale des entreprises
-
-(DGE ; BOP MEFR). Avec 42 % des crédits de l’enveloppe totale disponible exécutés, la sous-consommation se porte en 2025 à 230,1 M€, justifiée par la révision des montants d’aide sur certains projets, le retard pris par les projets voire l’abandon de plusieurs d’entre eux, désormais acté ;
+- les mesures de décarbonation de l’industrie portées par la direction générale des entreprises (DGE ; BOP MEFR). Avec 42 % des crédits de l’enveloppe totale disponible exécutés, la sous-consommation se porte en 2025 à 230,1 M€, justifiée par la révision des montants d’aide sur certains projets, le retard pris par les projets voire l’abandon de plusieurs d’entre eux, désormais acté ;
 
 - les mesures liées à l’hydrogène vert, qu’il s’agisse du projet important d’intérêt européen commun (PIIEC) porté par le BOP MEFR (sous-consommation de 194 M€ en 2025) ou les dispositifs de financement de projets dans les territoires porté par le BOP TECO du ministère de la transition écologique qui n’a consommé aucun des crédits disponibles cette année, s’expliquant par la dimension pluriannuelle des projets, dont les échéanciers de paiement s’étalent en moyenne sur cinq ans, d’après le RBOP. Les calendriers initiaux étaient en conséquence trop optimistes.
 
@@ -1203,8 +1197,6 @@ Il appartiendra à la direction du budget de veiller à ce que les restes à pay
 La Cour formule la recommandation suivante :
 
 \1. (recommandation nouvelle) Engager le travail de clôture du programme 362 – Écologie d’ici au 31 décembre 2026 en se fondant sur les méthodologies mises en œuvre pour la clôture des programmes 363 et 364 et en portant une attention particulière à la fiabilisation des restes-à-payer du programme (direction du budget)
-
-•
 
 [^96]: 96 Cf. arrêté du 10 mars 2026 portant report de crédits (NOR : CPPB2600378A).
 

@@ -4280,9 +4280,9 @@ De nouvelles actions ont pu être engagées en faveur de la mobilisation des dia
 
 Deux événements sont intervenus en gestion expliquant la consommation des crédits pour cette action :
 
-– un abondement de 1,86 M€ en AE pour soutenir la nouvelle stratégie française dans le domaine des migrations et du développement, en particulier au travers des projets bilatéraux dont la mise en œuvre est prévue jusqu’à 2017 (programme franco-comorien de co-développement, programme d’appui aux initiatives de solidarité pour le développement (PAISD) avec le Sénégal, programme franco-malien mobilité et migration pour le développement) ;
+- un abondement de 1,86 M€ en AE pour soutenir la nouvelle stratégie française dans le domaine des migrations et du développement, en particulier au travers des projets bilatéraux dont la mise en œuvre est prévue jusqu’à 2017 (programme franco-comorien de co-développement, programme d’appui aux initiatives de solidarité pour le développement (PAISD) avec le Sénégal, programme franco-malien mobilité et migration pour le développement) ;
 
-– une mise en réserve de précaution de 595 000 € et un redéploiement de 81 530 € en CP vers l’action 2 en faveur du projet FSP mobilisateur de lutte contre la corruption portant les crédits disponibles à 7 823 470 €.
+- une mise en réserve de précaution de 595 000 € et un redéploiement de 81 530 € en CP vers l’action 2 en faveur du projet FSP mobilisateur de lutte contre la corruption portant les crédits disponibles à 7 823 470 €.
 
 [^6]: 6 “Le Gouvernement relève que politique de développement et politique migratoire doivent être en cohérence. Il reconnaît le rôle des migrations pour le développement des pays partenaires. Les migrants sont des acteurs du développement. Ils y contribuent par leurs apports financiers, techniques et culturels. L’articulation entre politique migratoire et politique de développement s’inscrit dans l’approche globale des migrations adoptée par le Conseil européen en 2005 et mise en œuvre par l’Union européenne. Cette méthodologie a vocation à s’appliquer à tous les pays concernés.”
 

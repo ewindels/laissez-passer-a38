@@ -1658,9 +1658,7 @@ S’agissant des engagements 2013 pour un montant de 346,8 M€, l’estimation 
 
 - les dépenses spécifiques pilotées par le SGDSN pour un montant de 8,9 M€ à couvrir à partir de 2014 ;
 
-- des dépenses plus classiques faisant l’objet de marchés dont la durée s’échelonne sur un ou plusieurs exercices
-
-(2 M€ à couvrir à partir de 2014).
+- des dépenses plus classiques faisant l’objet de marchés dont la durée s’échelonne sur un ou plusieurs exercices (2 M€ à couvrir à partir de 2014).
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
@@ -2198,9 +2196,7 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 
 - les marchés de location de véhicules (250 000 € en AE et CP) ;
 
-- les coûts d’exploitation des véhicules (entretien, carburants, péages, vignettes) des services du Premier ministre
-
-(530 000 € en AE et CP) ;
+- les coûts d’exploitation des véhicules (entretien, carburants, péages, vignettes) des services du Premier ministre (530 000 € en AE et CP) ;
 
 - des prestations d’assurances de véhicules (30 000 € en AE et CP) ;
 
@@ -5630,9 +5626,7 @@ Il s’agit des directions régionales de l’environnement, de l’aménagement
 
 - La valeur de la surface utile nette est fournie par le service France Domaine.
 
-- Les dépenses d’entretien courant sont consolidées par la direction des services administratifs et financiers – sous-direction du pilotage des
-
-services déconcentrés à partir du progiciel Chorus. Modalités de calcul : Numérateur : dépenses d’entretien courant Dénominateur : surface utile nette (SUN) en m² des services déconcentrés de l’État dont les crédits relatifs à l’immobilier occupant sont gérés par le programme. Il s’agit des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), des directions régionales des affaires culturelles (DRAC), des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE), des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS), des directions régionales de l'alimentation, de l'agriculture et de la forêt (DRAAF), des préfectures de région, des unités territoriales des directions régionales, des rectorats lorsque ceux-ci sont hébergés dans une cité administrative, des directions départementales interministérielles (DDI), des préfectures de département et des sous préfectures. Explication des prévisions : les prévisions sont fondées sur une évolution annuelle à la baisse de 3 % de la surface utile nette et de 6 % des dépenses d’entretien courant. OBJECTIF n° 3 : Assurer la permanence des emplois de direction dans les directions départementales interministérielles et les secrétariats généraux pour les affaires régionales
+- Les dépenses d’entretien courant sont consolidées par la direction des services administratifs et financiers – sous-direction du pilotage des services déconcentrés à partir du progiciel Chorus. Modalités de calcul : Numérateur : dépenses d’entretien courant Dénominateur : surface utile nette (SUN) en m² des services déconcentrés de l’État dont les crédits relatifs à l’immobilier occupant sont gérés par le programme. Il s’agit des directions régionales de l’environnement, de l’aménagement et du logement (DREAL), des directions régionales des affaires culturelles (DRAC), des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE), des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS), des directions régionales de l'alimentation, de l'agriculture et de la forêt (DRAAF), des préfectures de région, des unités territoriales des directions régionales, des rectorats lorsque ceux-ci sont hébergés dans une cité administrative, des directions départementales interministérielles (DDI), des préfectures de département et des sous préfectures. Explication des prévisions : les prévisions sont fondées sur une évolution annuelle à la baisse de 3 % de la surface utile nette et de 6 % des dépenses d’entretien courant. OBJECTIF n° 3 : Assurer la permanence des emplois de direction dans les directions départementales interministérielles et les secrétariats généraux pour les affaires régionales
 
 Cet objectif concerne les 238 directeurs départementaux interministériels et leurs 260 adjoints ainsi que les 48 secrétaires généraux pour les affaires régionales et adjoints aux SGAR, soit une population totale de 546 emplois de direction de l’administration territoriale de l’État relevant des services du Premier ministre. Les services du Premier ministre veillent, dans le cadre de la gestion de leurs emplois déconcentrés, à assurer une période de vacance de poste la plus brève possible. En effet, si toute vacance de poste a un impact négatif sur une structure, cela est d’autant plus vrai que les postes vacants sont des postes de responsables de structure.
 
@@ -6148,9 +6142,7 @@ L’action 01 est dotée de 85,6 M€ en autorisations d’engagement (AE) et en
 <!-- p. 160 -->
 <!-- entete-page: 160 Moyens mutualisés des administrations déconcentrées Programme n° 333 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-- formation continue « transverse », - frais de changement de résidence, - études et documentation, - action sociale des directeurs et directeurs adjoints des DDI, dont les crédits sont transférés de l’action 05 du
-
-programme 129. Ne relèvent pas de l’action 01 du programme les dépenses d’action sanitaire et sociale concernant les agents en poste en DDI (à l’exception de celles des directeurs et directeurs adjoint), de formation « métiers » et les dépenses spécifiques des DDI liées à l’exercice de missions techniques. Dans le cadre des formations, seules les formations « transverses » sont imputables au programme 333. Les crédits ont fait l’objet d’une programmation par poste de dépenses sur la base de l’exécution constatée en 2011 et de la prévision d’exécution de l’année 2012 :
+- formation continue « transverse », - frais de changement de résidence, - études et documentation, - action sociale des directeurs et directeurs adjoints des DDI, dont les crédits sont transférés de l’action 05 du programme 129. Ne relèvent pas de l’action 01 du programme les dépenses d’action sanitaire et sociale concernant les agents en poste en DDI (à l’exception de celles des directeurs et directeurs adjoint), de formation « métiers » et les dépenses spécifiques des DDI liées à l’exercice de missions techniques. Dans le cadre des formations, seules les formations « transverses » sont imputables au programme 333. Les crédits ont fait l’objet d’une programmation par poste de dépenses sur la base de l’exécution constatée en 2011 et de la prévision d’exécution de l’année 2012 :
 
 - le parc automobile : 15 M€ soit 17,5 % des moyens de fonctionnement, dont 12 M€ pour les frais liés aux véhicules et 3 M€ pour l’assurance des véhicules. Le plan de rationalisation du parc automobile mis en œuvre à partir de 2010 est poursuivi : comprenant 7 242 véhicules en 2012, la cible est fixée à 6 979 véhicules en 2013. Deux marchés interministériels sont déployés, un concernant la gestion de la flotte automobile et l’autre concernant l’approvisionnement en carburant. Un marché interministériel en matière d’assurance est en cours de passation. Il permettra de généraliser l’assurance du parc automobile et d’externaliser la gestion des sinistres et contentieux. Les crédits consacrés à l’acquisition de véhicules sont repris dans la rubrique « dépenses d’investissement » (voir ci-dessous).
 
@@ -6235,9 +6227,7 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses prises en charge au titre de cette action sont relatives aux principaux domaines suivants :
 
-- les locations de bâtiments à usage administratif ou technique, - les loyers budgétaires, - les fluides et énergies, - les travaux courants du locataire (à distinguer de l’entretien lourd à la charge du propriétaire, relevant du
-
-programme 309 « Entretien des bâtiments de l’État »), - les charges immobilières, - les impôts et taxes, - la collecte et le traitement des déchets. Concernant les loyers : Les crédits s’élèvent à 303,8 M€ en AE et 243,7 M€ en CP. Les loyers représentent 68,7 % des dépenses de l’action 02 (en CP). Les crédits prévus se répartissent comme suit :
+- les locations de bâtiments à usage administratif ou technique, - les loyers budgétaires, - les fluides et énergies, - les travaux courants du locataire (à distinguer de l’entretien lourd à la charge du propriétaire, relevant du programme 309 « Entretien des bâtiments de l’État »), - les charges immobilières, - les impôts et taxes, - la collecte et le traitement des déchets. Concernant les loyers : Les crédits s’élèvent à 303,8 M€ en AE et 243,7 M€ en CP. Les loyers représentent 68,7 % des dépenses de l’action 02 (en CP). Les crédits prévus se répartissent comme suit :
 
 - Loyers externes : 155,5 M€ en AE et 95,4 M€ en CP. Les crédits de 95,4 M€ en CP sont destinés à couvrir les engagements pluriannuels pris au titre des baux au cours de 2011 et 2012 et les besoins sur 2013. Ils se décomposent de la manière suivante :
 

@@ -3441,9 +3441,7 @@ En 2010, les crédits destinés à la formation médicale des internes représen
 
 - 1 225 internes de médecine générale qui effectueront leur sixième semestre soit sous la forme d’un stage en médecine générale ambulatoire soit dans une structure médicale agréée ;
 
-- 5 300 étudiants de quatrième ou cinquième année qui seront sensibilisés à la médecine générale par le biais
-
-d’un stage chez un médecin généraliste agréé. 2 – L’année recherche
+- 5 300 étudiants de quatrième ou cinquième année qui seront sensibilisés à la médecine générale par le biais d’un stage chez un médecin généraliste agréé. 2 – L’année recherche
 
 Les crédits prévus pour l’année-recherche totalisent 6 097 562 € en AE et CP en 2010. Instituée par un arrêté du 27 septembre 1985 au profit des étudiants en médecine et en pharmacie et étendue à l’odontologie par un arrêté modifié du 22 janvier 1996, l’année-recherche est un dispositif offert aux mieux classés de l’internat leur permettant d’effectuer, durant celui-ci, une année de recherche médicale ou biomédicale financée par l’État dans le cadre d’un master de recherche. Les crédits alloués permettront de financer 180 postes au titre de l’année 2010
 
@@ -4204,7 +4202,10 @@ La loi a prévu des dispositifs pour favoriser l’accès aux soins des personne
 
 Précisions méthodologiques
 
-En brut, les données sont exprimées en points d’écart pour les deux premiers sous-indicateurs et en pourcentage pour le troisième. ● Sources des données : Fonds CMU ● Explication sur la construction de l’indicateur : Les deux premiers sous-indicateurs remplacent, à partir de 2009, le sous-indicateur précédent qui mesurait l’écart de renoncement aux soins entre bénéficiaires de la CMUc et bénéficiaires d’une couverture privée et qui était fourni à partir des données de l’Institut de recherche en économie de la santé (IRDES) ; les deux nouveaux sous-indicateurs sont issus des données annuelles collectées par le centre technique d’appui et de formation des centres d’examen de santé (CETAF) de la Caisse nationale de l’assurance maladie des travailleurs salariés –CNAMTS– ; les données du CETAF concernant une année donnée sont disponibles au dernier trimestre de l’année suivante ; en conséquence, les données fournies pour le rapport annuel de performance de l’année N concerneront l’année N – 1.
+En brut, les données sont exprimées en points d’écart pour les deux premiers sous-indicateurs et en pourcentage pour le troisième.
+
+- Sources des données : Fonds CMU
+- Explication sur la construction de l’indicateur : Les deux premiers sous-indicateurs remplacent, à partir de 2009, le sous-indicateur précédent qui mesurait l’écart de renoncement aux soins entre bénéficiaires de la CMUc et bénéficiaires d’une couverture privée et qui était fourni à partir des données de l’Institut de recherche en économie de la santé (IRDES) ; les deux nouveaux sous-indicateurs sont issus des données annuelles collectées par le centre technique d’appui et de formation des centres d’examen de santé (CETAF) de la Caisse nationale de l’assurance maladie des travailleurs salariés –CNAMTS– ; les données du CETAF concernant une année donnée sont disponibles au dernier trimestre de l’année suivante ; en conséquence, les données fournies pour le rapport annuel de performance de l’année N concerneront l’année N – 1.
 
 - le sous-indicateur qui mesure l’écart de non recours au médecin et au dentiste entre les bénéficiaires de la CMU complémentaire et les autres catégories de la population montre une tendance à la baisse depuis sa création en 2000 (9,41) et les données de 2007 (écart de 8,05) ; l’objectif consiste donc à poursuivre ce mouvement de baisse pour les prochaines années. Les données relatives à l’exercice 2008 seront disponibles au dernier trimestre 2009 ;
 

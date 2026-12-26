@@ -52,8 +52,6 @@ MME BARBARA ROMAGNAN,
 
 Députés
 
-——
-
 <!-- p. 3 -->
 
 # AVANT-PROPOS DE M. THIERRY BENOIT, PRÉSIDENT DE LA
@@ -224,7 +222,7 @@ Députés
 
 <!-- p. 9 -->
 
-—  9  —
+- 9 —
 
 # AVANT-PROPOS DE M. THIERRY BENOIT, PRÉSIDENT DE LA COMMISSION D’ENQUÊTE
 
@@ -248,7 +246,7 @@ Je tiens, en conclusion, à saluer le travail sérieux accompli par notre rappor
 
 <!-- p. 11 -->
 
-—  11  —
+- 11 —
 
 # INTRODUCTION ET SYNTHÈSE
 
@@ -268,7 +266,7 @@ parlementaires.
 
 <!-- p. 12 -->
 
-—  12  —
+- 12 —
 
 * *     *
 
@@ -284,9 +282,7 @@ Dans la période de hausse rapide et constante du chômage que notre pays conna�
 
 <!-- p. 13 -->
 
-—  13  —
-
-par l’importante charge de la dette (56,14 milliards d'euros, soit 14,19 % du budget de l'État selon la loi de finances pour 2013).
+- 13 — par l’importante charge de la dette (56,14 milliards d'euros, soit 14,19 % du budget de l'État selon la loi de finances pour 2013).
 
 C’est dans ce contexte que la pertinence et les effets de la réduction du temps de travail sont convoqués. Ils font l’objet d’un débat ancien, qui remonte notamment à l’adoption des lois dites Aubry I de 1998 et Aubry II de 2000. On peut regretter que cette discussion soit plus souvent sous-tendue par des présupposés idéologiques qu’étayée par des éléments précis et chiffrés.
 
@@ -306,21 +302,19 @@ La prise en compte de ces données ne va pas sans difficultés, car il est toujo
 
 Pour autant, il est possible de parvenir à un certain nombre de résultats bien établis, qui permettent de mesurer les effets de la réduction du temps de travail sur plusieurs aspects de la société et de l’économie françaises. Avant même les résultats, nous avons été frappés de constater que presque aucune des personnes auditionnées ne demandait une remise en cause des 35 heures.
 
-● La réduction du temps de travail décidée par la loi de 1998 a contribué à ce que l’économie française crée davantage d’emplois qu’elle ne l’aurait fait sans cette loi sur la même période. Le chiffre de 350 000 est le plus communément
+- La réduction du temps de travail décidée par la loi de 1998 a contribué à ce que l’économie française crée davantage d’emplois qu’elle ne l’aurait fait sans cette loi sur la même période. Le chiffre de 350 000 est le plus communément
 
 <!-- p. 14 -->
 
-—  14  —
+- 14 — admis. Entre 1997 et 2001, l'INSEE estime à 2 millions les créations d'emplois salariés dans le secteur marchand. Il n’est aujourd’hui pas possible de dire combien d’emplois supplémentaires auraient pu être créés si le processus de réduction du temps de travail n’avait pas été interrompu en 2002.
 
-admis. Entre 1997 et 2001, l'INSEE estime à 2 millions les créations d'emplois salariés dans le secteur marchand. Il n’est aujourd’hui pas possible de dire combien d’emplois supplémentaires auraient pu être créés si le processus de réduction du temps de travail n’avait pas été interrompu en 2002.
+- Cette réduction n’a pas coïncidé avec une dégradation de la compétitivité de notre pays – notamment parce qu’elle s’est accompagnée d’une accélération des gains de productivité. La France reste ainsi attractive et se place régulièrement dans le trio de tête des IDE (investissements directs à l’étranger).
 
-● Cette réduction n’a pas coïncidé avec une dégradation de la compétitivité de notre pays – notamment parce qu’elle s’est accompagnée d’une accélération des gains de productivité. La France reste ainsi attractive et se place régulièrement dans le trio de tête des IDE (investissements directs à l’étranger).
+- La réduction du temps de travail, comparée à d’autres politiques publiques mises en œuvre pour stimuler l’emploi, notamment celles qui reposent sur des baisses de cotisations sociales sans conditions, apparaît moins coûteuse pour les finances publiques, au regard du nombre d’emplois qu’elle a permis de créer.
 
-● La réduction du temps de travail, comparée à d’autres politiques publiques mises en œuvre pour stimuler l’emploi, notamment celles qui reposent sur des baisses de cotisations sociales sans conditions, apparaît moins coûteuse pour les finances publiques, au regard du nombre d’emplois qu’elle a permis de créer.
+- Elle a permis une réorganisation du travail dans les entreprises de plus de vingt salariés grâce à la relance et au dynamisme du dialogue social pour aboutir à des accords.
 
-● Elle a permis une réorganisation du travail dans les entreprises de plus de vingt salariés grâce à la relance et au dynamisme du dialogue social pour aboutir à des accords.
-
-● La réduction du temps de travail s’est traduite, pour la majorité des salariés qui en ont bénéficié par une amélioration de l’articulation entre le temps passé au travail et le temps consacré aux activités personnelles, familiales ou associatives. Elle a également permis un rééquilibrage, limité mais réel, des tâches ménagères au sein des familles. Les études disponibles laissent penser que ce processus, s’il avait été mené à son terme, pouvait constituer un puissant élément de recomposition des temps au service de l’égalité hommes-femmes.
+- La réduction du temps de travail s’est traduite, pour la majorité des salariés qui en ont bénéficié par une amélioration de l’articulation entre le temps passé au travail et le temps consacré aux activités personnelles, familiales ou associatives. Elle a également permis un rééquilibrage, limité mais réel, des tâches ménagères au sein des familles. Les études disponibles laissent penser que ce processus, s’il avait été mené à son terme, pouvait constituer un puissant élément de recomposition des temps au service de l’égalité hommes-femmes.
 
 À l’aune de ces auditions et des documents à notre disposition, il apparaît que la réduction du temps de travail a constitué un outil pertinent et efficace de lutte contre le chômage, un outil de transformation de la société et d’amélioration de la qualité de vie.
 
@@ -334,7 +328,7 @@ On peut évoquer à ce titre :
 
 <!-- p. 15 -->
 
-—  15  —
+- 15 —
 
 - les difficultés qu’aurait pu engendrer l’application de la loi aux entreprises de moins de 20 salariés.
 
@@ -2462,13 +2456,13 @@ Le rapport de M. Hervé Novelli détaillait les mécanismes financiers successif
 
 L’estimation du coût pour les finances publiques net des recettes fiscales et sociales induites doit prendre en compte :
 
-– les recettes de cotisations perçues sur la masse salariale des emplois créés par les 35 heures ;
+- les recettes de cotisations perçues sur la masse salariale des emplois créés par les 35 heures ;
 
-– les recettes de taxes perçues sur la consommation et sur l’épargne issues de cette augmentation de la masse salariale ;
+- les recettes de taxes perçues sur la consommation et sur l’épargne issues de cette augmentation de la masse salariale ;
 
-– les recettes des impôts sur les bénéfices des entreprises imputables au surcroît de croissance et aux gains de productivité obtenus par la réduction du temps de travail ;
+- les recettes des impôts sur les bénéfices des entreprises imputables au surcroît de croissance et aux gains de productivité obtenus par la réduction du temps de travail ;
 
-– les économies d’assurance chômage et d’assistance aux bénéficiaires des emplois créés par les 35 heures et qui ont été maintenus.
+- les économies d’assurance chômage et d’assistance aux bénéficiaires des emplois créés par les 35 heures et qui ont été maintenus.
 
 (1) Les allégements de cotisations sociales patronales sur les bas salaires en France de 1993 à 2007, Jean
 
@@ -4724,9 +4718,7 @@ Les travaux de la commission ont permis de relever ces avancées personnelles et
 
 - l’amélioration des conditions de travail ;
 
-- la négociation d’entreprise qui doit respecter toutefois un socle commun
-
-légal.
+- la négociation d’entreprise qui doit respecter toutefois un socle commun légal.
 
 Aussi je souhaite que ces dispositions soient désormais mises en application.
 
@@ -5033,11 +5025,11 @@ Personnels soignants :
 
 ## Vivantes Klinikum Am Urban
 
-# – Dr Johannes Danckert, directeur ;
+- Dr Johannes Danckert, directeur ;
 
 ## Siemens
 
-– M. Schmitt, responsable du site de production de Siemenstadt,  Berlin.
+- M. Schmitt, responsable du site de production de Siemenstadt, Berlin.
 
 <!-- p. 247 -->
 <!-- entete-page: — 247 — -->

@@ -146,7 +146,7 @@ Outre la rationalisation et les économies qui devraient en découler, ces mesur
 
 Enfin et surtout, la réforme vise à améliorer le service rendu aux entreprises. Cet objectif est servi par la mise en place d’outils numériques innovants par Business France : un logiciel de gestion de la relation client (CRM) va permettre d’assurer un meilleur suivi des entreprises tout au long de leur parcours, depuis leurs démarches en France jusqu’aux prestations d’accompagnement à l’étranger, et une plateforme numérique des solutions regroupant l’ensemble des prestataires de services, publics et privés, liés à l’export ainsi que des informations sur les marchés extérieurs. Cette mutualisation des informations sur les entreprises et les marchés permet de rendre plus cohérent le nouveau service public de l’export.
 
-### • Renforcer l’offre de financement faite aux entreprises, et notamment aux PME/ETI
+- Renforcer l’offre de financement faite aux entreprises, et notamment aux PME/ETI
 
 Le MEF/DG Trésor a considérablement étoffé depuis plusieurs années le dispositif et les instruments financiers de soutien public à l’export avec deux objectifs majeurs : renforcer le soutien accordé aux PME qui veulent s’internationaliser et répondre à la vive concurrence exercée par les dispositifs de financement étrangers. Ainsi, 53,3 % des garanties en assurance-crédit acceptées en 2017, et 11,6 % des montants garantis concernaient des projets portés par les PME/ETI, alors qu’elles ne représentaient que 5 % des montants garantis en 2016. L’année 2017 a été marquée par le transfert des garanties publiques de Coface à Bpifrance Assurance Export, qui a permis d’engager une actualisation de l’offre des garanties publiques et une amélioration des relations avec les entreprises.
 
@@ -177,7 +177,7 @@ A noter que le nombre de projets financés par le FASEP a doublé en 2017, en fa
 
 Pour résumer, le gouvernement a revu, modernisé, complété tout l’éventail de financements à l’export ces dernières années, avec toujours à l’esprit le souci d’en faciliter l’usage par les exportateurs, notamment les plus petits d’entre eux. Il est aujourd’hui reconnu par les entreprises comme l’un des plus complets au monde et les fédérations professionnelles ont manifesté leur satisfaction sur les dernières réformes annoncées.
 
-### • Soutenir la diffusion d’une culture de l’export et de l’international au sein des entreprises
+- Soutenir la diffusion d’une culture de l’export et de l’international au sein des entreprises
 
 Cette diffusion passe notamment par le renforcement de la formation initiale et continue aux langues étrangères et au commerce international, soutenu par le gouvernement.
 

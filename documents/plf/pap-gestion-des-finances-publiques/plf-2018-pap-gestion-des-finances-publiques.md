@@ -58,7 +58,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -130,15 +133,15 @@ La mission « Gestion des finances publiques et des ressources humaines » porte
 
 La mission regroupe ainsi deux grandes catégories de programmes : 1) les programmes opérationnels de politique fiscale, comptable et douanière :
 
-– le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » retrace les moyens consacrés aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales, au paiement des dépenses publiques et à la tenue des comptes publics. Il est intégralement mis en œuvre par les services de la direction générale des finances publiques (DGFiP) ;
+- le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » retrace les moyens consacrés aux opérations de recettes (assiette, recouvrement, contrôle) de l’État et des collectivités territoriales, au paiement des dépenses publiques et à la tenue des comptes publics. Il est intégralement mis en œuvre par les services de la direction générale des finances publiques (DGFiP) ;
 
 - le programme 302 « Facilitation et sécurisation des échanges » regroupe l’ensemble des crédits de la direction générale des douanes et droits indirects (DGDDI). Cette direction mène une double mission de lutte contre la fraude et de sécurisation des échanges internationaux. Elle assure également une mission fiscale et de régulation à travers le recouvrement des droits et taxes dans les domaines du dédouanement, de l'énergie, de l'environnement, des transports ou des tabacs et alcools.
 
 2) les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle, ou à des fonctions de soutien :
 
-– le programme 148 « Fonction publique » retrace les crédits consacrés à la formation interministérielle des fonctionnaires de l’État, à l’action sociale interministérielle, à l’appui dans le domaine des « ressources humaines »et à l’apprentissage. Ces crédits sont pilotés par la direction générale de l’administration et de la fonction publique (DGAFP) dont le rôle, en qualité de direction des ressources humaines de l’État dans la fonction publique de l’État, a été confirmé par le décret du 22 décembre 2016 relatif à la DGAFP et au renforcement de la fonction « ressources humaines » ;
+- le programme 148 « Fonction publique » retrace les crédits consacrés à la formation interministérielle des fonctionnaires de l’État, à l’action sociale interministérielle, à l’appui dans le domaine des « ressources humaines »et à l’apprentissage. Ces crédits sont pilotés par la direction générale de l’administration et de la fonction publique (DGAFP) dont le rôle, en qualité de direction des ressources humaines de l’État dans la fonction publique de l’État, a été confirmé par le décret du 22 décembre 2016 relatif à la DGAFP et au renforcement de la fonction « ressources humaines » ;
 
-– le programme 218 « Conduite et pilotage des politiques économiques et financières » regroupe les effectifs et les crédits du secrétariat général des ministères économiques et financiers (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets des ministres et du secrétaire d’État, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (TRACFIN, direction des achats de l’État, centre interministériel de services informatiques relatifs aux ressources humaines - CISIRH, agence du patrimoine immatériel de l'État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation). Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l'agence française anti-corruption (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016 sur la transparence, la lutte contre la corruption et la modernisation de la vie économique.
+- le programme 218 « Conduite et pilotage des politiques économiques et financières » regroupe les effectifs et les crédits du secrétariat général des ministères économiques et financiers (SG), mais également de la direction du budget (DB), de la direction générale de l’administration et de la fonction publique (DGAFP), de la direction des affaires juridiques (DAJ), des cabinets des ministres et du secrétaire d’État, de l’inspection générale des finances (IGF), du contrôle général économique et financier (CGEFI), de l’autorité de régulation des jeux en ligne (ARJEL), de l’agence pour l’informatique financière de l’État (AIFE), et de plusieurs services de taille plus réduite mais porteurs d’enjeux majeurs (TRACFIN, direction des achats de l’État, centre interministériel de services informatiques relatifs aux ressources humaines - CISIRH, agence du patrimoine immatériel de l'État, délégation nationale à la lutte contre la fraude, service des laboratoires, structures de médiation). Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l'agence française anti-corruption (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016 sur la transparence, la lutte contre la corruption et la modernisation de la vie économique.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Gestion des finances publiques et des ressources humaines Mission 9 -->
@@ -6607,7 +6610,7 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent en effet uniquement, dans leur dimension interministérielle, sur les trois actions suivantes, l’action 3 ayant été élargie afin de tenir compte des nouvelles missions de la DGAFP :
 
-### · formation des fonctionnaires · action sociale · appui RH et apprentissage
+- formation des fonctionnaires · action sociale · appui RH et apprentissage
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Fonction publique Programme n° 148 171 -->

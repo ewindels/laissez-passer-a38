@@ -32,7 +32,7 @@ errata: []
 
 ##### ASSEMBLÉE NATIONALE CONSTITUTION DU 4 OCTOBRE 1958 QUATORZIÈME LÉGISLATURE
 
-##### ENREGISTRÉ À LA PRÉSIDENCE DE L’ASSEMBLÉE NATIONALE LE  MAI 201 N° 
+##### ENREGISTRÉ À LA PRÉSIDENCE DE L’ASSEMBLÉE NATIONALE LE  MAI 201 N°
 
 <!-- p. 3 -->
 
@@ -391,7 +391,7 @@ La loi de finances rectificative 2015-1786 du 29 décembre 2015 a réajusté à 
 
  l’impôt sur le revenu : + 0,6 milliard € du fait notamment du dynamisme des dividendes et des plus-values mobilières en 2014, ainsi que d’une révision à la hausse des recettes de lutte contre la fraude au titre du service de traitement des déclarations rectificatives (STDR) ;  l’impôt sur les sociétés : - 0,3 milliard € ;  la TVA : - 0,9 milliard € en raison notamment d’une inflation plus faible qu’anticipée et du transfert de 0,6 milliard € de TVA aux administrations de sécurité sociale.
 
-######  Les autres recettes fiscales nettes : +0,4 milliard €
+###### Les autres recettes fiscales nettes : +0,4 milliard €
 
 La loi de finances rectificative a également intégré en prévision pour le budget général :
 

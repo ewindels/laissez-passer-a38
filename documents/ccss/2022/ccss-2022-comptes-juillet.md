@@ -2618,23 +2618,23 @@ Source : Constat de l’ONDAM/DSS/6B
 
 Ces dépenses sont regroupées dans le graphique 1 et font suite à 18,3 Md€ de surcoûts bruts en 2020. Elles se décomposent comme suit :
 
-• 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
+- 4,3 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France), dont 3,0 Md€ pour l’achat de vaccins et au titre de l’organisation de la campagne de vaccination (matériels, logistique) et 1,3 Md€ de dépenses supplémentaires en lien avec la Covid (traitements Covid, tests, autres dépenses, etc.).
 
-• 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
+- 1,7 Md€ au titre de la campagne de vaccination (rémunérations des personnels en établissements de santé, en centre de vaccination ou en cabinet). Au total, sur l’ensemble du territoire français, près de 125 millions de doses ont été injectées, principalement en cabinet, à domicile ou en centre de vaccination.
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 72 • Les Comptes de la Sécurité Sociale - juillet 2022 -->
 
-• 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
+- 7,1 Md€ au titre des dépenses de dépistage de la covid-19. Environ 160 millions de tests ont été réalisés en ville et à hôpital, dont 85 millions de tests PCR (73 millions en ville, 12 millions à l’hôpital) et 75 millions de tests antigéniques. Plusieurs baisses de prix sont intervenues en 2021, faisant évoluer le prix moyen d’un test PCR de 70€ à 49€ fin 2021 (Cf. fiche 2.3).
 
-• 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
+- 3,6 Md€ de financements supplémentaires pour les établissements sanitaires et médico-sociaux, dont 2,9 Md€ à destination des établissements de santé pour assurer notamment la couverture des charges d’achat de matériel, de réorganisation des établissements et des pertes de recettes. Les établissements médico-sociaux ont quant à eux reçu une dotation de 0,7 Md€ afin de couvrir les surcoûts en lien avec la crise sanitaire (recrutements, achats d’équipements de protection individuelle, compensation de pertes de recettes).
 
-• 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
+- 0,9 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie en lien avec la Covid, comprenant les arrêts dérogatoires (personnes infectées, cas contacts, professions libérales) prescrits notamment via le télé-service « déclare.ameli.fr », et les arrêts maladies non dérogatoires prescrits par un médecin en lien avec la Covid.
 
-• 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crises (contact tracing, primes étudiants, etc.)
+- 0,4 Md€ de dotation complémentaire sur le FIR comprenant des dépenses au titre de la vaccination, du dispositif « tester, alerter, protéger », ainsi que d’autres dépenses de crises (contact tracing, primes étudiants, etc.)
 
-• 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
+- 0,1 Md€ de dépenses au titre de la délivrance des masques. Ces dépenses sont inférieures de 0,6 Md€ à la provision en LFSS pour 2021.
 
 ##### Graphique 1– Synthèse des surcoûts 2021 par sous-objectif
 
@@ -2760,7 +2760,10 @@ La principale source de révision depuis la LFSS 2022 concerne les coûts liés 
 <!-- entete-page: 2 • Les dépenses -->
 <!-- pied-page: 78 • Les Comptes de la Sécurité Sociale - juillet 2022 -->
 
-• 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours). • 2,8 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en plus de la provision de 1,6 Md€ dans la LFSS pour 2022. En moyenne, entre début janvier et mi-juin 2022, 3,4 millions de tests - PCR (1,4 millions) et antigéniques (2 millions) - ont été réalisés chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas de 1 million la dernière semaine de mai. Au total, au cours des six premiers mois de l’année 2021, environ 34 millions de tests PCR et 50 millions de tests antigéniques ont été réalisés en ville et à hôpital. La provision ainsi révisée à la hausse repose sur un rythme moyen d’ici la fin de l’année de 2 millions de tests remboursés par semaine. Cette hypothèse repose sur un niveau endémique engendrant 1,5 millions de tests/semaine, comparable à ce qui a été observé entre deux vagues épidémiques en 2020 et 2021 et à laquelle est ajoutée à titre de provision une vague épidémique d’intensité moyenne en terme d’impact sur le dépistage. • 1,4 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid auraient déjà été d’environ 0,9 Md€ sur le premier trimestre 2022, dont 0,5 Md€ pour le seul mois de janvier 2022 en raison de la cinquième vague épidémique ; • Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). .
+- 1,2 Md€ au titre des dotations de l’assurance maladie à l’agence nationale de santé publique (Santé publique France). Cette dotation complémentaire concerne pour un tiers la campagne vaccinale contre la COVID-19 et pour le reste la gestion courante de l’épidémie (via l’achat de traitements, ainsi que l’abondement de fonds de concours).
+- 2,8 Md€ de surcoûts au titre des dépenses de dépistage de la covid-19, en plus de la provision de 1,6 Md€ dans la LFSS pour 2022. En moyenne, entre début janvier et mi-juin 2022, 3,4 millions de tests - PCR (1,4 millions) et antigéniques (2 millions) - ont été réalisés chaque semaine avec un pic à plus de 10 millions la première quinzaine de janvier, et un point bas de 1 million la dernière semaine de mai. Au total, au cours des six premiers mois de l’année 2021, environ 34 millions de tests PCR et 50 millions de tests antigéniques ont été réalisés en ville et à hôpital. La provision ainsi révisée à la hausse repose sur un rythme moyen d’ici la fin de l’année de 2 millions de tests remboursés par semaine. Cette hypothèse repose sur un niveau endémique engendrant 1,5 millions de tests/semaine, comparable à ce qui a été observé entre deux vagues épidémiques en 2020 et 2021 et à laquelle est ajoutée à titre de provision une vague épidémique d’intensité moyenne en terme d’impact sur le dépistage.
+- 1,4 Md€ de dépenses supplémentaires d’indemnités journalières (IJ) maladie. Les dépenses d’IJ maladie en lien avec la Covid auraient déjà été d’environ 0,9 Md€ sur le premier trimestre 2022, dont 0,5 Md€ pour le seul mois de janvier 2022 en raison de la cinquième vague épidémique ;
+- Une dotation de 230 M€ pour les surcoûts Covid est intégrée au FIR, visant notamment la couverture des dépenses relatives la campagne de vaccination Covid et la stratégie « tester-alerter-protéger » (montant arrêté sur la base des estimations de dépenses au titre du 1er semestre 2022). .
 
 ##### Tableau 3 ● Synthèse des dépenses exceptionnelles de gestion de la crise sanitaire
 
@@ -3013,9 +3016,9 @@ En 2021, les dépenses relevant du champ de l’ONDAM ont atteint 239,8 Md€ se
 
 Par ailleurs, en 2021, si les dépenses relevant du champ de l’ONDAM étaient de 239,4 Md€ (approche comptable), les charges nettes des branches maladie, AT-MP et autonomie se sont élevées au total à 278,0 Md€. L’écart s’explique par plusieurs différences de périmètre entre ces deux agrégats :
 
-• L’ONDAM ne retient pas les charges de gestion courante, financières ou exceptionnelles, ni certaines prestations versées par les branches qui ne sont pas strictement liées aux risques qu’elles portent, comme les indemnités journalières maternité, les pensions d’invalidité ou la prise en charge de l’éducation de l’enfant handicapé (cf. fiche 2.5) ;
+- L’ONDAM ne retient pas les charges de gestion courante, financières ou exceptionnelles, ni certaines prestations versées par les branches qui ne sont pas strictement liées aux risques qu’elles portent, comme les indemnités journalières maternité, les pensions d’invalidité ou la prise en charge de l’éducation de l’enfant handicapé (cf. fiche 2.5) ;
 
-• L’ONDAM tient compte de certains produits venant minorer les dépenses (recettes dites «atténuatives»), comme les remises sur les produits de santé versées par les laboratoires pharmaceutiques à l’assurance maladie.
+- L’ONDAM tient compte de certains produits venant minorer les dépenses (recettes dites «atténuatives»), comme les remises sur les produits de santé versées par les laboratoires pharmaceutiques à l’assurance maladie.
 
 Toujours en 2021, ce même montant de 239,4 Md€ (approche comptable) couvrait l’ensemble des dépenses relevant du champ de l’ONDAM tous régimes, à comparer à 238,4 Md€ (toujours selon l’approche comptable) sur le seul champ PUMa, l’écart s’expliquant par la présence dans l’ONDAM de dépenses hors PUMa, à l’image des indemnités journalières des exploitants agricoles.
 
@@ -4265,11 +4268,11 @@ Afin de renforcer l’attractivité des métiers du secteur sanitaire et médico
 
 Les métiers du soin et du médicosocial sont confrontés à un déficit d’attractivité (cf. encadré 1). Cela s’explique par plusieurs facteurs :
 
-• Des salaires plutôt faibles par rapport à la moyenne européenne : ainsi, en 2015, un infirmier hospitalier perçoit une rémunération équivalente à 94% du salaire moyen, contre 113% en Allemagne, par exemple (OCDE, 2019).
+- Des salaires plutôt faibles par rapport à la moyenne européenne : ainsi, en 2015, un infirmier hospitalier perçoit une rémunération équivalente à 94% du salaire moyen, contre 113% en Allemagne, par exemple (OCDE, 2019).
 
-• De plus, ces métiers sont marqués par de fortes contraintes organisationnelles (travail de nuit, horaires décalés, etc.), ce qui induit un nombre d’accidents du travail et de maladies professionnelles trois fois supérieur à la moyenne nationale.
+- De plus, ces métiers sont marqués par de fortes contraintes organisationnelles (travail de nuit, horaires décalés, etc.), ce qui induit un nombre d’accidents du travail et de maladies professionnelles trois fois supérieur à la moyenne nationale.
 
-• Des analyses de vécu des salariés sur leur situation au travail montrent que 58% des agents de la fonction publique hospitalière déclarent être en manque de reconnaissance.
+- Des analyses de vécu des salariés sur leur situation au travail montrent que 58% des agents de la fonction publique hospitalière déclarent être en manque de reconnaissance.
 
 En conséquence, les candidatures aux diplômes d’aide-soignant et d’accompagnement éducatif et social étaient en baisse de 25% entre 2012 et 2017 (El Khomri, 2019).
 
@@ -4360,11 +4363,11 @@ Le financement des revalorisations salariales peut se faire selon plusieurs circ
 
 Dans les établissements de santé, les financements sont intégrés dans les dispositifs de droit commun de financement de ces établissements (tarifs, dotations, etc.) afin de les orienter vers les établissements en tenant compte à la fois de leur niveau d’activité et des charges globalement supportées. Dans le social et médicosocial, cela a pris des formes différentes :
 
-• Majoration des tarifs, quand la participation des finances publiques à l’aide prend une forme tarifaire. C’est en partie le cas du complément de traitement indiciaire pour les établissements de santé, avec une intégration homothétique partielle dans les tarifs. C’est également ce qu’a fait la Cnav afin de tenir compte de la hausse des salaires dans la branche de l’aide à domicile en revalorisant son tarif horaire de 3,40€ (+16%) pour le porter à 24,50€ depuis le 1er octobre 2021.
+- Majoration des tarifs, quand la participation des finances publiques à l’aide prend une forme tarifaire. C’est en partie le cas du complément de traitement indiciaire pour les établissements de santé, avec une intégration homothétique partielle dans les tarifs. C’est également ce qu’a fait la Cnav afin de tenir compte de la hausse des salaires dans la branche de l’aide à domicile en revalorisant son tarif horaire de 3,40€ (+16%) pour le porter à 24,50€ depuis le 1er octobre 2021.
 
-• Majoration des dotations existantes, quand la participation des finances publiques se fait via ce mode de financement. C’est notamment le cas pour le complément de traitement indiciaire en EHPAD, la dotation soin – donc l’OGD personnes âgées – a été majorée de manière à couvrir la hausse des rémunérations de l’ensemble du personnel, y compris lorsqu’il est rémunéré au titre des sections hébergement et dépendance. C’est également le cas pour les soins de suite et de réadaptation ou les établissements psychiatriques.
+- Majoration des dotations existantes, quand la participation des finances publiques se fait via ce mode de financement. C’est notamment le cas pour le complément de traitement indiciaire en EHPAD, la dotation soin – donc l’OGD personnes âgées – a été majorée de manière à couvrir la hausse des rémunérations de l’ensemble du personnel, y compris lorsqu’il est rémunéré au titre des sections hébergement et dépendance. C’est également le cas pour les soins de suite et de réadaptation ou les établissements psychiatriques.
 
-• Mise en place des dotations spécifiques, afin de compenser les surcoûts : c’est notamment le cas pour les services d’aide à domicile de la BAD, qui se voient attribuer dans la plupart des départements une dotation complémentaire pour chaque heure réalisée au titre d’une prestation financée par les conseils départementaux.  C’est également le cas des accords du Ségur en EHPAD, qui s’est traduit par des financements complémentaires pérennes, hors équations tarifaires.
+- Mise en place des dotations spécifiques, afin de compenser les surcoûts : c’est notamment le cas pour les services d’aide à domicile de la BAD, qui se voient attribuer dans la plupart des départements une dotation complémentaire pour chaque heure réalisée au titre d’une prestation financée par les conseils départementaux. C’est également le cas des accords du Ségur en EHPAD, qui s’est traduit par des financements complémentaires pérennes, hors équations tarifaires.
 
 <!-- p. 121 -->
 <!-- entete-page: 3 • Eclairages -->
@@ -4424,15 +4427,15 @@ Les hausses de rémunération se caractérisent, dans le secteur privé, par des
 
 Afin de tenir compte de la hausse de la masse salariale de manière opérationnelle, la répartition par établissement ou service, si les coûts ne sont pas intégrés via une hausse des tarifs, peut s’appuyer sur :
 
-• Le surcoût estimé dans la structure : le calcul est néanmoins très complexe, puisqu’il exige, pour la comparaison, de s’appuyer sur une situation fictive dans laquelle la hausse, et elle seule, n’aurait pas eu lieu. Ce calcul est d’autant plus complexe à mesure que l’on avancera dans le temps. Ainsi, si cela avait été privilégié dans le cadre de la BAD pour 2021, le décret du 28 avril 2022 prévoit, dès 2022, une dotation forfaitaire par heure prestée.
+- Le surcoût estimé dans la structure : le calcul est néanmoins très complexe, puisqu’il exige, pour la comparaison, de s’appuyer sur une situation fictive dans laquelle la hausse, et elle seule, n’aurait pas eu lieu. Ce calcul est d’autant plus complexe à mesure que l’on avancera dans le temps. Ainsi, si cela avait été privilégié dans le cadre de la BAD pour 2021, le décret du 28 avril 2022 prévoit, dès 2022, une dotation forfaitaire par heure prestée.
 
-• Un surcoût moyen estimé par ETP : en faisant abstraction des différences de coût individuel entre les ETP, en raison des niveaux de salaire ou de la part des titulaires, ce surcoût moyen induit de légers écarts (positifs ou négatifs selon les structures) entre le coût et la compensation. Cela exige de la part des départements ou des ARS, la collecte d’informations complémentaires auprès des structures. C’est notamment ce mécanisme qui est retenu à ce stade pour compenser aux départements les surcoûts pour les établissements médicosociaux pour adultes handicapés sans financement OGD.
+- Un surcoût moyen estimé par ETP : en faisant abstraction des différences de coût individuel entre les ETP, en raison des niveaux de salaire ou de la part des titulaires, ce surcoût moyen induit de légers écarts (positifs ou négatifs selon les structures) entre le coût et la compensation. Cela exige de la part des départements ou des ARS, la collecte d’informations complémentaires auprès des structures. C’est notamment ce mécanisme qui est retenu à ce stade pour compenser aux départements les surcoûts pour les établissements médicosociaux pour adultes handicapés sans financement OGD.
 
-• Un surcoût moyen estimé par nombre de places : comparativement au surcoût moyen par ETP, ce calcul conduit à faire l’hypothèse que les taux d’encadrement, c’est-à-dire le nombre d’ETP rapporté au nombre de places, de lits ou de résidents, varie faiblement entre structures de même catégorie. Ce mode de calcul présente l’avantage de la simplicité de gestion, les données relatives aux capacités d’accueil étant mieux connues. Cela présente cependant l’inconvénient de renforcer les gains et les pertes comparativement au coût réel pour les établissements et services.
+- Un surcoût moyen estimé par nombre de places : comparativement au surcoût moyen par ETP, ce calcul conduit à faire l’hypothèse que les taux d’encadrement, c’est-à-dire le nombre d’ETP rapporté au nombre de places, de lits ou de résidents, varie faiblement entre structures de même catégorie. Ce mode de calcul présente l’avantage de la simplicité de gestion, les données relatives aux capacités d’accueil étant mieux connues. Cela présente cependant l’inconvénient de renforcer les gains et les pertes comparativement au coût réel pour les établissements et services.
 
-• D’autres critères peuvent enfin être retenus. C’est notamment le cas pour les revalorisations des professionnels de la filière socioéducative de la conférence des métiers pour lesquels sont appliqués différents coefficients comme la proportion moyenne des ETP des catégories de personnels éligibles par catégories de structure.
+- D’autres critères peuvent enfin être retenus. C’est notamment le cas pour les revalorisations des professionnels de la filière socioéducative de la conférence des métiers pour lesquels sont appliqués différents coefficients comme la proportion moyenne des ETP des catégories de personnels éligibles par catégories de structure.
 
-• Sur le champ des EHPAD et pour l’application du CTI, les crédits ont été répartis entre les ARS, en fonction du nombre de places, des forfaits cibles dépendance et soin (sans neutralisation des options tarifaires) et des financements complémentaires (FC) au titre des modalités d’accueil particulières (HT, AJ, PASA, UHR).
+- Sur le champ des EHPAD et pour l’application du CTI, les crédits ont été répartis entre les ARS, en fonction du nombre de places, des forfaits cibles dépendance et soin (sans neutralisation des options tarifaires) et des financements complémentaires (FC) au titre des modalités d’accueil particulières (HT, AJ, PASA, UHR).
 
 Les dotations par ESMS sont attribuées par les agences régionales de santé, qui peuvent utiliser les critères fixés pour la répartition régionale de l’enveloppe, ou d’autres éléments dont elles disposeraient grâce à la connaissance fine de leur territoire.
 
@@ -4989,7 +4992,7 @@ Source : DSS/EPF/6C
 
 Plus de neuf salariés sur dix sont couverts par au moins un dispositif d’allègement :
 
-• 57% des salariés (en équivalent temps plein) des entreprises éligibles aux allégements généraux ont des revenus inférieurs à 1,6 Smic (cf. graphique 5). Leur employeur bénéficie donc de la réduction dégressive de cotisations. Les moindres recettes correspondantes, évaluées à 30 Md€, sont mécaniquement concentrées sur les tranches de revenus les plus proches du SMIC  qui regroupent une proportion importante de salariés et pour lesquels l’ampleur de la réduction est la plus forte : ainsi, les deux tiers des allégements généraux concernent des rémunérations inférieures à 1,2 SMIC.
+- 57% des salariés (en équivalent temps plein) des entreprises éligibles aux allégements généraux ont des revenus inférieurs à 1,6 Smic (cf. graphique 5). Leur employeur bénéficie donc de la réduction dégressive de cotisations. Les moindres recettes correspondantes, évaluées à 30 Md€, sont mécaniquement concentrées sur les tranches de revenus les plus proches du SMIC qui regroupent une proportion importante de salariés et pour lesquels l’ampleur de la réduction est la plus forte : ainsi, les deux tiers des allégements généraux concernent des rémunérations inférieures à 1,2 SMIC.
 
 [^1]: 1 La baisse des cotisations chômage et maladie de 2018 (-3,15%) a été
 
@@ -4997,9 +5000,9 @@ Plus de neuf salariés sur dix sont couverts par au moins un dispositif d’all�
 <!-- entete-page: 3 • Eclairages -->
 <!-- pied-page: Les Comptes de la Sécurité Sociale - juillet 2022 • 135 -->
 
-• La réduction de 6 points du taux de cotisation maladie s’appliquant jusqu’aux rémunérations équivalentes à 2,5 SMIC, elle porte sur une part de salariés encore plus importante : près de 8 salariés sur 10 sont ainsi concernés. Cette réduction est proportionnelle au salaire, donc relativement plus faible sur les bas salaires, mais les effectifs étant plus nombreux au début de la distribution des salaires, les moindres recettes induites (23 Md€ au total) par ce dispositif sont également concentrées au début de la distribution des revenus.
+- La réduction de 6 points du taux de cotisation maladie s’appliquant jusqu’aux rémunérations équivalentes à 2,5 SMIC, elle porte sur une part de salariés encore plus importante : près de 8 salariés sur 10 sont ainsi concernés. Cette réduction est proportionnelle au salaire, donc relativement plus faible sur les bas salaires, mais les effectifs étant plus nombreux au début de la distribution des salaires, les moindres recettes induites (23 Md€ au total) par ce dispositif sont également concentrées au début de la distribution des revenus.
 
-• Les salariés dont la rémunération est inférieure à 3,5 Smic ouvrent également droit, pour leur employeur, à la réduction de 1,8 point du taux de cotisation d’allocation familiale qui concerne 92% des salariés des entreprises éligibles aux allégements généraux. Les moindres recettes induites par ce dispositif sont évaluées à 8 Md€. Là encore, les moindres recettes sont concentrées au début de la distribution, compte tenu des effectifs plus nombreux aux alentours du SMIC.
+- Les salariés dont la rémunération est inférieure à 3,5 Smic ouvrent également droit, pour leur employeur, à la réduction de 1,8 point du taux de cotisation d’allocation familiale qui concerne 92% des salariés des entreprises éligibles aux allégements généraux. Les moindres recettes induites par ce dispositif sont évaluées à 8 Md€. Là encore, les moindres recettes sont concentrées au début de la distribution, compte tenu des effectifs plus nombreux aux alentours du SMIC.
 
 ##### Graphique 5 ● Répartition du coût des différents dispositifs d’allégement selon la tranche de salaire, en 2021
 
@@ -5036,11 +5039,11 @@ Le minimum vieillesse, créé en 1956, est le plus ancien des minima sociaux. Av
 
 Pour pouvoir prétendre à l’Aspa, il faut remplir trois conditions.
 
-• Le demandeur doit avoir 65 ans au moins. Il existe cependant des aménagements pour certaines catégories. En particulier, une partie des retraités inaptes, invalides, ou handicapés, peuvent prétendre à l’Aspa dès 62 ans.
+- Le demandeur doit avoir 65 ans au moins. Il existe cependant des aménagements pour certaines catégories. En particulier, une partie des retraités inaptes, invalides, ou handicapés, peuvent prétendre à l’Aspa dès 62 ans.
 
-• La personne doit avoir sa résidence principale en France (à la différence des pensions de retraites). Les étrangers doivent de plus remplir une condition supplémentaire, comme être réfugié ou disposer d’un titre de séjour avec autorisation de travail depuis plus de 10 ans.
+- La personne doit avoir sa résidence principale en France (à la différence des pensions de retraites). Les étrangers doivent de plus remplir une condition supplémentaire, comme être réfugié ou disposer d’un titre de séjour avec autorisation de travail depuis plus de 10 ans.
 
-• Le demandeur (ou le foyer du demandeur s’il est en couple) doit avoir des revenus inférieurs au barème de l’Aspa. Si le demandeur vit en couple et que son conjoint a un très faible revenu, il peut donc bénéficier de l’Aspa même si ses ressources dépassent le barème pour une personne seule, et que son conjoint n’y est pas éligible.
+- Le demandeur (ou le foyer du demandeur s’il est en couple) doit avoir des revenus inférieurs au barème de l’Aspa. Si le demandeur vit en couple et que son conjoint a un très faible revenu, il peut donc bénéficier de l’Aspa même si ses ressources dépassent le barème pour une personne seule, et que son conjoint n’y est pas éligible.
 
 ##### Le calcul de l’Aspa est différentiel
 
@@ -5262,9 +5265,9 @@ Les assurés déjà éligibles reçoivent quant à eux un montant plus élevé d
 
 Grâce à des travaux de micro-simulation (cf. encadré 4), il est possible de mesurer précisément l’impact de ces revalorisations exceptionnelles, par rapport à une situation où seule la revalorisation habituelle aurait été appliquée. On distingue deux effets :
 
-• Le nombre de bénéficiaires de l’Aspa est plus important, car des individus deviennent éligibles. Comme il s’agit de nouveaux éligibles, ils perçoivent tous l’Aspa, l’ASV n’étant plus attribuée.
+- Le nombre de bénéficiaires de l’Aspa est plus important, car des individus deviennent éligibles. Comme il s’agit de nouveaux éligibles, ils perçoivent tous l’Aspa, l’ASV n’étant plus attribuée.
 
-• Les autres bénéficiaires du minimum vieillesse (Aspa comme ASV) perçoivent des montants plus élevés.
+- Les autres bénéficiaires du minimum vieillesse (Aspa comme ASV) perçoivent des montants plus élevés.
 
 Pour le seul régime général, 46 000 personnes ont perçu l’Aspa en 2020 alors qu’elles ne l’auraient pas perçu en l’absence de revalorisation (cf. tableau 5). Ce chiffre ne couvre pas les nouveaux bénéficiaires hors régime général, qui représentent environ un bénéficiaire sur cinq. Il se compare donc à un effectif de bénéficiaires hors réforme de 532 000 retraités du RG en 2020.
 
@@ -7112,7 +7115,11 @@ Source : DSS
 
 ##### Encadré 1 ● Ressources de la CADES
 
-La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de : ● 0,28 point de CSG supplémentaire, auparavant affectés à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; ● 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; ● un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a modifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant celle-ci de 0,48 à 0,60 point. Une modification de la structure de financement est prévue par la loi ordinaire du 7 août 2020. A partir de 2024, 0,45 point de CSG sera affecté à la CADES et le versement annuel du FRR s’élèvera à 1,45 Md€. Au total, les ressources de la caisse, qui se sont élevées à 19,0 Md€ pour l’année 2021 (cf. graphique ci-dessous), devraient atteindre 19,8 Md€ en 2022.
+La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5%. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles permettant de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agit de :
+
+- 0,28 point de CSG supplémentaire, auparavant affectés à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ;
+- 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ;
+- un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a modifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital au profit d’une nouvelle fraction de CSG portant celle-ci de 0,48 à 0,60 point. Une modification de la structure de financement est prévue par la loi ordinaire du 7 août 2020. A partir de 2024, 0,45 point de CSG sera affecté à la CADES et le versement annuel du FRR s’élèvera à 1,45 Md€. Au total, les ressources de la caisse, qui se sont élevées à 19,0 Md€ pour l’année 2021 (cf. graphique ci-dessous), devraient atteindre 19,8 Md€ en 2022.
 
 Versement FRR
 

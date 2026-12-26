@@ -49,9 +49,7 @@ errata: []
 
 ###### Principaux opérateurs :
 
-- Institut national des hautes études de la sécurité et de la justice
-
-(INHES-J)
+- Institut national des hautes études de la sécurité et de la justice (INHES-J)
 
 - Grande chancellerie de la légion d’honneur
 

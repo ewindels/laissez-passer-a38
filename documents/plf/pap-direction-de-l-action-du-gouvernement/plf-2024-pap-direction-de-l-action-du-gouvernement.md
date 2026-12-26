@@ -173,7 +173,7 @@ Deux programmes composent cette mission :
 
 En 2024, la stratégie de la mission « Direction de l’action du Gouvernement » s’articulera autour des priorités suivantes :
 
-##### • Garantir la qualité du travail des services de la Première ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens.
+- Garantir la qualité du travail des services de la Première ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens.
 
 Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité de la Première ministre, à l’organisation du travail interministériel et à sa coordination, ainsi qu’à la programmation de l’activité normative, à sa qualité et à sa cohérence. Il consacre ainsi un soin particulier, dès le stade de rédaction des projets de lois, à la préparation et au suivi des mesures réglementaires d’application des textes adoptés par le Parlement.
 
@@ -184,36 +184,36 @@ Le secrétariat général des affaires européennes (SGAE) assure la coordinatio
 
 Le secrétariat général de la défense et de la sécurité nationale (SGDSN) poursuivra son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
-##### • Coordonner la planification écologique.
+- Coordonner la planification écologique.
 
 Le secrétariat à la planification écologique (SGPE), créé auprès de la Première ministre par le décret n° 2022-990 du 7 juillet 2022, coordonne l’élaboration des stratégies nationales en matière de climat, d’énergie, de biodiversité et d’économie circulaire, en s’assurant du respect des engagements européens et internationaux de la France. Il veille à la mise en œuvre de ces stratégies par l’ensemble des ministères concernés et à leur déclinaison en plans d’actions. Il s’assure de la cohérence de l’ensemble des politiques publiques et de leur évaluation régulière.
 
-##### • Lutter contre les ingérences numériques étrangères.
+- Lutter contre les ingérences numériques étrangères.
 
 Le service de vigilance et de protection contre les ingérences numériques étrangères (VIGINUM), créé par le décret n° 2021-922 du 13 juillet 2021, a pour mission de détecter, analyser et caractériser les opérations d’ingérence numérique étrangères aux fins de manipulation de l’information sur les réseaux sociaux. Il est également chargé de l’animation et la coordination au niveau interministériel des actions de protection de l’État face à de telles opérations. Rattaché au SGDSN, ce service à compétence nationale est pleinement opérationnel depuis 2022.
 
-##### • Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale.
+- Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale.
 
 L’Agence nationale de la sécurité des systèmes d’information (ANSSI) et le Groupement interministériel de contrôle (GIC) disposeront de moyens financiers et d’effectifs nettement accrus en 2024. L’ANSSI bénéficie désormais de nouveaux locaux, situés à Rennes, et le GIC devrait occuper un nouveau bâtiment, pleinement adapté à son activité au cours du premier semestre 2024.
 
-##### • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens.
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens.
 
 La direction interministérielle du numérique (DINUM) disposera, dans le cadre de sa nouvelle feuille de route, de moyens financiers et d’effectifs supplémentaires, notamment pour fiabiliser et sécuriser les communications des administrations par internet, et poursuivra la mise en œuvre du programme « tech.gouv », qui vise à améliorer la qualité, l’efficacité et la fiabilité des systèmes d’information et de communication de l’État, à accompagner le développement des nouveaux services publics numériques et à soutenir la transformation des administrations.
 
 L’effectif de la Commission nationale de l’informatique et des libertés (CNIL) sera renforcé pour faire face à l’accroissement de son activité, notamment liée à l’entrée en vigueur de la loi pour une république numérique (loi n° 2016-1321 du 7 octobre 2016) et du règlement général européen sur la protection des données personnelles (entré en vigueur le 25 mai 2018) et à la numérisation accrue les services publics et privés.
 
-##### • Renforcer la régulation des plateformes numériques et le rôle des régulateurs.
+- Renforcer la régulation des plateformes numériques et le rôle des régulateurs.
 
 L’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), autorité publique indépendante, est compétente sur tout le champ des contenus audiovisuels et numériques. Elle assure la régulation des médias audiovisuels et la protection des œuvres et objets protégés par un droit d’auteur ou un droit voisin. L’ARCOM bénéficiera en 2024 de moyens supplémentaires pour répondre à l’élargissement de son champ d’action à de nouveaux acteurs du numérique et à de nouveaux types ou technologies de piratage.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2024 -->
 
-##### • Renforcer la transparence et le respect du droit.
+- Renforcer la transparence et le respect du droit.
 
 Les moyens et effectifs du Défenseur des droits sont de nouveau augmentés pour permettre la refonte de ses outils numériques afin de faciliter sa saisine par Internet, sécuriser le dispositif d’orientation et de protection des lanceurs d’alerte et engager des actions de communication dans l’objectif de mieux faire connaître les droits d’une part, et l’institution d’autre part, à un public le plus large possible notamment aux personnes les plus vulnérables ou éloignées du droit.
 
-##### • Améliorer le recrutement, la formation et la gestion de l’encadrement supérieur de l’État
+- Améliorer le recrutement, la formation et la gestion de l’encadrement supérieur de l’État
 
 La Délégation interministérielle à l’encadrement supérieur de l’État (DIESE) a été créée par le décret n° 2021-1775 du 24 décembre 2021. Placée sous l’autorité de la Premier ministre, elle est chargée, d’une part, de définir, coordonner et animer la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’État et, d’autre part, de participer à une gestion des ressources humaines individualisée de certains de ces personnels. Les crédits concourant à son action sont retracés dans une nouvelle action du programme 129, qui porte également la subvention pour charges de service public de l’Institut national du service public, opérateur de l’État désormais rattaché aux services de la Première ministre et dont la tutelle est exercée par la DIESE.
 
@@ -5106,8 +5106,6 @@ En 2022, l’Autorité a procédé :
 - à la signature d’un avenant à la convention relative au service Netflix intégrant les stipulations de l’accord interprofessionnel conclu entre l’éditeur et les organisations professionnelles du cinéma en date du 22 février 2022 ;
 
 - à cinq notifications complémentaires concernant les deux services par abonnement (Disney+ et Amazon Prime Video VàDA) et les trois services payants à l’acte (Google Play Movies & TV / YouTube Movies and Shows, Apple TV app- iTunes Store et Amazon Prime Video VàD payante), respectivement pour les obligations en matière de diversité cinématographique et pour les obligations audiovisuelles en matière de sous-quotas indépendants ;
-
-•
 
 En 2023, l’Arcom a procédé à la signature d’un avenant à la convention relative au service Amazon prime vidéo VàDA intégrant les stipulations de l’accord interprofessionnel conclu entre l’éditeur et les organisations professionnelles de l’audiovisuel en date du 30 novembre 2022.
 

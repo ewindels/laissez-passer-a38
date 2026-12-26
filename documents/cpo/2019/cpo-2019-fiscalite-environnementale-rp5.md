@@ -355,13 +355,13 @@ Source : Chiffres clés du climat, MTES et I4CE, édition 2018, d’après CITEP
 
 46] Ainsi, même si la fiscalité énergétique ne résume pas l’intégralité de la fiscalité environnementale, il a été décidé de concentrer l’analyse, pour ce rapport, sur la fiscalité énergétique du fait :
 
-• de l’ambition des objectifs à l’atteinte desquels la fiscalité énergétique contribue ;
+- de l’ambition des objectifs à l’atteinte desquels la fiscalité énergétique contribue ;
 
-• du poids financier prépondérant de la fiscalité énergétique dans l’ensemble de la fiscalité environnementale ;
+- du poids financier prépondérant de la fiscalité énergétique dans l’ensemble de la fiscalité environnementale ;
 
-• des impacts significatifs et généraux qu’a la fiscalité énergétique sur les ménages et sur les entreprises ;
+- des impacts significatifs et généraux qu’a la fiscalité énergétique sur les ménages et sur les entreprises ;
 
-• de l’hétérogénéité des autres dispositifs de fiscalité environnementale, rendant plus difficile – voire impossible – leur appréciation dans le cadre de travaux de modélisation : en effet, les modèles mobilisés dans le cadre de l’élaboration des rapports particuliers économiques du CPO (ThreeMe et Prometheus – voir infra) sont imparfaitement adaptés pour traduire les effets d’autres instruments de fiscalité environnementale que la fiscalité énergétique.
+- de l’hétérogénéité des autres dispositifs de fiscalité environnementale, rendant plus difficile – voire impossible – leur appréciation dans le cadre de travaux de modélisation : en effet, les modèles mobilisés dans le cadre de l’élaboration des rapports particuliers économiques du CPO (ThreeMe et Prometheus – voir infra) sont imparfaitement adaptés pour traduire les effets d’autres instruments de fiscalité environnementale que la fiscalité énergétique.
 
 47] Le rapport n’étudiera pas en détail les secteurs soumis au dispositif d’échanges de quotas carbone européen EU-ETS.
 
@@ -403,9 +403,9 @@ Source : Chiffres clés du climat, MTES et I4CE, édition 2018, d’après CITEP
 
 #### 59] Les simulations réalisées dans ce rapport n’ont pas d’autre ambition que d’éclairer les effets économiques d’une hausse de la composante carbone de la fiscalité énergétique. Elles ne constituent donc :
 
-• ni une proposition de trajectoire de hausse de la fiscalité ;
+- ni une proposition de trajectoire de hausse de la fiscalité ;
 
-• ni des propositions directement opérationnelles de mise en place de mécanismes de compensation de la hausse de cette fiscalité :
+- ni des propositions directement opérationnelles de mise en place de mécanismes de compensation de la hausse de cette fiscalité :
 
 o La faisabilité technique de mise en œuvre de mécanismes de
 
@@ -1871,11 +1871,11 @@ Par ailleurs, l’offre de véhicules électriques ou hybrides se développe et 
 
 155] Quelles caractéristiques des ménages influencent de manière « indirecte » leur mobilité et la taille de leur logement, déterminants directs des factures énergétiques ?
 
-• D’une part, ces déterminants dépendent de la taille du ménage : plus il y a de personnes qui composent le ménage, plus les déplacements et la surface du logement augmentent.
+- D’une part, ces déterminants dépendent de la taille du ménage : plus il y a de personnes qui composent le ménage, plus les déplacements et la surface du logement augmentent.
 
-• D’autre part, la mobilité du ménage et la taille du logement occupé sont fonction de la zone d’habitation où vit le ménage : plus on s’éloigne des centres urbains, plus les logements sont spacieux mais plus les contraintes de déplacements en véhicules sont fortes et les distances parcourues élevées.
+- D’autre part, la mobilité du ménage et la taille du logement occupé sont fonction de la zone d’habitation où vit le ménage : plus on s’éloigne des centres urbains, plus les logements sont spacieux mais plus les contraintes de déplacements en véhicules sont fortes et les distances parcourues élevées.
 
-• Par ailleurs, l’étude de l’hétérogénéité des situations, et en particulier des impacts pour les ménages de la modification de la fiscalité énergétique, nécessite de ne pas raisonner seulement en niveau d’impact (montant en euros) mais également en termes « budgétaire » (en pourcentage dans les revenus du ménages). Le taux d’effort énergétique représente cette part de la facture énergétique dans les revenus57 du ménage et permet par ailleurs de corriger de la taille du ménage. On peut également calculer un taux d’effort de la fiscalité énergétique ou un taux d’effort de la composante carbone.
+- Par ailleurs, l’étude de l’hétérogénéité des situations, et en particulier des impacts pour les ménages de la modification de la fiscalité énergétique, nécessite de ne pas raisonner seulement en niveau d’impact (montant en euros) mais également en termes « budgétaire » (en pourcentage dans les revenus du ménages). Le taux d’effort énergétique représente cette part de la facture énergétique dans les revenus57 du ménage et permet par ailleurs de corriger de la taille du ménage. On peut également calculer un taux d’effort de la fiscalité énergétique ou un taux d’effort de la composante carbone.
 
 156] Dans la suite de l’analyse, on présente des résultats sur les taux d’effort énergétiques selon les revenus des ménages (en l’occurrence leur position dans la distribution des revenus par unité de consommation –UC-, ce qui permet de prendre en considération la taille du ménage58) et selon la taille de l’unité urbaine où ils vivent, qui  permet d’approcher les différences selon la zone d’habitation du ménage59.
 
@@ -2329,9 +2329,9 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 #### 184] Les résultats mis en avant dans l’ensemble de cette section 2.2 La facture énergétique des ménages en 2019, sont à garder en mémoire pour la lecture à venir des chapitres 4 et 5 de ce rapport :
 
-• D’une part, lors de l’analyse des impacts de scénarios de hausse de la fiscalité énergétique, les mêmes facteurs que ceux identifiés dans cette section comme à l’origine des écarts de factures et taux d’effort énergétiques entre ménages (en particulier de la fiscalité carbone) seront à l’origine des écarts de surcoûts induits par la hausse de fiscalité. L’analyse sera donc beaucoup plus succincte sur ce point dans le chapitre 5.
+- D’une part, lors de l’analyse des impacts de scénarios de hausse de la fiscalité énergétique, les mêmes facteurs que ceux identifiés dans cette section comme à l’origine des écarts de factures et taux d’effort énergétiques entre ménages (en particulier de la fiscalité carbone) seront à l’origine des écarts de surcoûts induits par la hausse de fiscalité. L’analyse sera donc beaucoup plus succincte sur ce point dans le chapitre 5.
 
-• D’autre part, ces résultats serviront à déterminer les ménages à cibler et les critères à retenir dans les simulations de modalités de compensation à cette hausse de fiscalité (chapitre 4 pour la définition des modalités testées et 5 pour les résultats).
+- D’autre part, ces résultats serviront à déterminer les ménages à cibler et les critères à retenir dans les simulations de modalités de compensation à cette hausse de fiscalité (chapitre 4 pour la définition des modalités testées et 5 pour les résultats).
 
 Graphique n° 31 :  Part des ménages ayant un taux d’effort de la composante carbone « élevé » (supérieur à
 
@@ -2938,11 +2938,11 @@ Source : I4CE, Point Climat n°56, 2018.
 
 236] L’évaluation du montant des dépenses et mesures fiscales est établie selon la méthodologie suivante :
 
-• pour les produits exonérés ou soumis à un taux réduit de TIC la norme fiscale de référence est la taxation de ces produits au taux de produit de substitution soumis au tarif de droit commun ;
+- pour les produits exonérés ou soumis à un taux réduit de TIC la norme fiscale de référence est la taxation de ces produits au taux de produit de substitution soumis au tarif de droit commun ;
 
-• pour les remboursements partiels autorisés par la directive 2003/96/CE du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité, la norme fiscale de référence est la suppression du remboursement (ex : remboursements à destination des transporteurs routiers, des exploitants de taxis ou des exploitants agricoles) ;
+- pour les remboursements partiels autorisés par la directive 2003/96/CE du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité, la norme fiscale de référence est la suppression du remboursement (ex : remboursements à destination des transporteurs routiers, des exploitants de taxis ou des exploitants agricoles) ;
 
-• les exonérations ou taux réduits imposés par la directive constituent en revanche la norme fiscale de référence dès lors qu’ils s’imposent aux Etats membres (ex : carburant ou combustible à bord des aéronefs – à l’exclusion des aéronefs de tourisme privé– ou exonération pour les produits pétroliers utilisés par certains bateaux). On parle alors de mesure fiscale et non de dépense fiscale.
+- les exonérations ou taux réduits imposés par la directive constituent en revanche la norme fiscale de référence dès lors qu’ils s’imposent aux Etats membres (ex : carburant ou combustible à bord des aéronefs – à l’exclusion des aéronefs de tourisme privé– ou exonération pour les produits pétroliers utilisés par certains bateaux). On parle alors de mesure fiscale et non de dépense fiscale.
 
 237] Les principaux montants associés sont évalués dans le tome 2 de l’évaluation des voies et moyens des projets de lois de finances (PLF). L’analyse du PLF 2019 permet de mettre en exergue les principales dépenses et mesures fiscales valables en 2018 et leurs montants associés. Celles-ci sont résumées dans le tableau n° 6 ci-dessous. Ces mesures représentent environ 95 % des dépenses et mesures fiscales liées aux TICs sur les énergies fossiles évaluées dans le PLF 2019.
 
@@ -3730,11 +3730,11 @@ o Objectif de nombre de perdants par décile de revenu ;
 
 346] Les simulations sont réalisées à l’aide du modèle Prometheus, qui, relativement aux outils utilisés dans les travaux cités ci-avant, a l’avantage de combiner différentes caractéristiques :
 
-• La grande taille de l’échantillon (27 000 ménages), sur un champ complet qu’il s’agisse des besoins énergétiques du logement ou de carburant, permet de tester des ciblages sur plusieurs critères de manière précise.
+- La grande taille de l’échantillon (27 000 ménages), sur un champ complet qu’il s’agisse des besoins énergétiques du logement ou de carburant, permet de tester des ciblages sur plusieurs critères de manière précise.
 
-• Le modèle est actualisé à 2017 pour les parcs de chauffage, de véhicules, et le niveau des consommations, ce qui permet de se placer aussi près que possible de la situation actuelle.
+- Le modèle est actualisé à 2017 pour les parcs de chauffage, de véhicules, et le niveau des consommations, ce qui permet de se placer aussi près que possible de la situation actuelle.
 
-• Le modèle permet de décomposer finement les factures entre les différentes énergies consommées, notamment les 4 énergies soumises à la composante carbone que sont le gaz de ville, le fioul, l’essence et le gazole, et ainsi d’estimer précisément l’impact sur les factures individuelles.
+- Le modèle permet de décomposer finement les factures entre les différentes énergies consommées, notamment les 4 énergies soumises à la composante carbone que sont le gaz de ville, le fioul, l’essence et le gazole, et ainsi d’estimer précisément l’impact sur les factures individuelles.
 
 347] En parallèle avec les critères de dimensionnement étudiés dans la littérature et déjà présentés, voici ci-après les constats qui apparaissent à l’aune de l’état des lieux de la fiscalité présenté dans le chapitre 2 de ce rapport, et qui orientent le choix des critères retenus pour les simulations de compensations présentées dans le chapitre 5.
 
@@ -3774,9 +3774,9 @@ d’effort budgétaire, c’est-à-dire le fait que toute hausse de la fiscalit�
 
 357] Les résultats d’estimations de ces « élasticités-prix » des consommations énergétiques varient selon les études : ils diffèrent en fonction du type d’énergie et d’acteur (ménage ou entreprise) étudiés, du pays, de la période, mais aussi de la méthode d’estimation. Toutefois, certains résultats sont communs à tous les travaux :
 
-• L’élasticité est plus forte à long terme qu’à court terme. Selon les compilations de travaux de recherche les plus récentes (« méta-analyses »119), une hausse de 10 % du coût des énergies permet de réduire de 6 % la consommation d’énergie à long terme. Ceci traduit une adaptation des comportements des ménages et de l’offre qui leur est proposée plus grande sur le long terme (performance énergétique des logements, véhicule ou mode de transport utilisé, etc.).
+- L’élasticité est plus forte à long terme qu’à court terme. Selon les compilations de travaux de recherche les plus récentes (« méta-analyses »119), une hausse de 10 % du coût des énergies permet de réduire de 6 % la consommation d’énergie à long terme. Ceci traduit une adaptation des comportements des ménages et de l’offre qui leur est proposée plus grande sur le long terme (performance énergétique des logements, véhicule ou mode de transport utilisé, etc.).
 
-• L’ajustement de la consommation à la hausse des prix serait plus fort à court terme pour le transport et l’éclairage, que pour le chauffage : il est plus facile et rapide de changer de voiture et d’opter pour un véhicule moins énergivore que de rénover son logement par exemple.
+- L’ajustement de la consommation à la hausse des prix serait plus fort à court terme pour le transport et l’éclairage, que pour le chauffage : il est plus facile et rapide de changer de voiture et d’opter pour un véhicule moins énergivore que de rénover son logement par exemple.
 
 [^119]: 119 Azcona and X. López-Otero (2016): « A Meta-Analysis on the Price Elasticity of Energy Demand », Robert Schuman Centre for Advanced Studies.
 
@@ -3824,13 +3824,13 @@ des résultats sans élasticités ; (2) par ailleurs, la réduction des consomma
 
 367] Dans le chapitre 5 de ce rapport, les résultats des microsimulations sont donc présentés :
 
-#### • Concernant les impacts des trois scénarios (central, variantes 1 et 2) :
+- Concernant les impacts des trois scénarios (central, variantes 1 et 2) :
 
 #### principalement en tenant compte des élasticités ;
 
-#### • Concernant l’estimation du montant de l’enveloppe disponible pour redistribution aux ménages (cf. infra) : en tenant compte des élasticités ;
+- Concernant l’estimation du montant de l’enveloppe disponible pour redistribution aux ménages (cf. infra) : en tenant compte des élasticités ;
 
-#### • Concernant le dimensionnement puis l’impact des compensations pour les ménages : hors élasticités.
+- Concernant le dimensionnement puis l’impact des compensations pour les ménages : hors élasticités.
 
 368] Ainsi, même s’ils représentent mieux l’hétérogénéité des impacts entre les ménages telle que l’on souhaite en rendre compte, les résultats sur les factures nettes des compensations représentent une majoration des impacts en niveau. En réalité, les ménages modifieront bien leurs comportements de consommation énergétique face au signal–prix haussier, leur hausse réelle de facture sera donc moindre que celle qui est présentée dans les résultats. Pour un même niveau de compensation, cela veut dire que le « reste à payer » des ménages pour la hausse des taxes sera moindre que celui présenté dans les simulations.
 
@@ -3975,11 +3975,9 @@ fonction de la mobilité contrainte pour les ménages « contraints » Les donn�
 
 382] Dans les simulations présentées ci-dessous :
 
-• Les résultats sont présentés en euros constants 2019.
+- Les résultats sont présentés en euros constants 2019.
 
-• La situation est présentée en écart à la situation 2019 des ménages (cf. supra), et
-
-seule la fiscalité, la consommation énergétique (modifiée le cas échéant via l’élasticité-prix) et une éventuelle compensation viennent modifier la facture.  Ceci revient à faire l’approximation que les autres composantes (prix hors taxes et revenus) sont constants (en euros constants). Par ailleurs les parcs de chauffage et de véhicules ne sont pas non plus modifiés. Les résultats sont présentés en surcoûts de factures ou en surcoût de taux d’effort énergétique (part du surcoût de facture dans les revenus du ménage).
+- La situation est présentée en écart à la situation 2019 des ménages (cf. supra), et seule la fiscalité, la consommation énergétique (modifiée le cas échéant via l’élasticité-prix) et une éventuelle compensation viennent modifier la facture. Ceci revient à faire l’approximation que les autres composantes (prix hors taxes et revenus) sont constants (en euros constants). Par ailleurs les parcs de chauffage et de véhicules ne sont pas non plus modifiés. Les résultats sont présentés en surcoûts de factures ou en surcoût de taux d’effort énergétique (part du surcoût de facture dans les revenus du ménage).
 
 383] Les effets économiques induits par la hausse des prix des combustibles fossiles du fait de l’augmentation de leur taxation, notamment l’impact qu’une telle augmentation peut avoir sur les salaires, ne peuvent pas être pris en compte dans cet exercice. Ils sont en revanche pris en compte dans l’analyse macroéconomique du cahier n°4.
 
@@ -4282,11 +4280,11 @@ Note : surcoûts en euros constants, avec prise en compte des changements de com
 
 399] Dans le scénario central :
 
-• Ces baisses d’émissions représentent 1,8 million de tonnes de CO2 émis en moins, soit 1,3 % des émissions annuelles actuelles dues aux consommations énergétiques des ménages.
+- Ces baisses d’émissions représentent 1,8 million de tonnes de CO2 émis en moins, soit 1,3 % des émissions annuelles actuelles dues aux consommations énergétiques des ménages.
 
-• La réduction des émissions est nettement plus élevée pour le transport que pour le logement (en lien avec la réaction comportementale plus forte pour ce poste à court terme, cf. surpa) : 1,4 MtCO2 en moins suite à la réduction des consommations de carburants (- 1,7 %) et 0,4 MtCO2 en moins suite à la baisse des consommations des énergies du logement (- 0,7 %).
+- La réduction des émissions est nettement plus élevée pour le transport que pour le logement (en lien avec la réaction comportementale plus forte pour ce poste à court terme, cf. surpa) : 1,4 MtCO2 en moins suite à la réduction des consommations de carburants (- 1,7 %) et 0,4 MtCO2 en moins suite à la baisse des consommations des énergies du logement (- 0,7 %).
 
-• Les 1,4 MtCO2 évitées sur le transport peuvent être symboliquement interprétées comme 600 000 véhicules en moins sur les routes : 400 000 véhicules gazole et 200 000 véhicules essence (même si en pratique, la substitution des véhicules plus anciens et plus énergivores par des véhicules plus performants en termes de consommation énergétique joue aussi un rôle).
+- Les 1,4 MtCO2 évitées sur le transport peuvent être symboliquement interprétées comme 600 000 véhicules en moins sur les routes : 400 000 véhicules gazole et 200 000 véhicules essence (même si en pratique, la substitution des véhicules plus anciens et plus énergivores par des véhicules plus performants en termes de consommation énergétique joue aussi un rôle).
 
 <!-- p. 141 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
@@ -4555,11 +4553,11 @@ Note :  surcoûts avec prise en compte des changements de comportements estimés
 
 407] Comme indiqué supra :
 
-• Seul le scénario « central » fait l’objet de simulations incluant des compensations. Une analyse qualitative des résultats qui pourraient être obtenus pour les autres scénarios est présentée infra.
+- Seul le scénario « central » fait l’objet de simulations incluant des compensations. Une analyse qualitative des résultats qui pourraient être obtenus pour les autres scénarios est présentée infra.
 
-• L’impact des modalités de compensation est présenté à partir des résultats hors élasticités (c’est-à-dire sans prendre en compte la réaction comportementale de baisse des consommations énergétiques induite par le signal-prix, cf. 4.3.1) : les impacts simulés représentent donc un majorant des impacts qui seraient constatés si la hausse de fiscalité était effectivement mise en œuvre (cf. supra).
+- L’impact des modalités de compensation est présenté à partir des résultats hors élasticités (c’est-à-dire sans prendre en compte la réaction comportementale de baisse des consommations énergétiques induite par le signal-prix, cf. 4.3.1) : les impacts simulés représentent donc un majorant des impacts qui seraient constatés si la hausse de fiscalité était effectivement mise en œuvre (cf. supra).
 
-• Les résultats sont représentés pour l’année 2023, relativement à 2019.
+- Les résultats sont représentés pour l’année 2023, relativement à 2019.
 
 ### 5.2.1. Impact moyen des modalités de compensation
 
@@ -6257,29 +6255,29 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 433] Cette modalité de compensation n° 3, qui compense plus les ménages ayant une mobilité contrainte en véhicule, amène plusieurs remarques :
 
-• Elle aurait probablement une acceptabilité forte, car elle repose sur un critère qui reconnaît la difficulté, pour certains ménages, de changer de comportement.
+- Elle aurait probablement une acceptabilité forte, car elle repose sur un critère qui reconnaît la difficulté, pour certains ménages, de changer de comportement.
 
-• Toutefois et comme évoqué au 4.2.1, la mise en place d’une telle modalité de compensation n’apparaît envisageable que de manière transitoire, à moins d’effacer l’effet incitatif de la taxation en ce qui concerne la transition énergétique des ménages modestes en termes de mobilité. Ce caractère transitoire revient alors à accorder plus de temps aux ménages modestes contraints d’utiliser leur voiture pour se rendre à leur travail pour effectuer cette transition, et a vocation à s’accompagner des mesures complémentaires nécessaires à cette transition (prime à la conversion, etc.). En effet les barrières à l’investissement dans des équipements plus sobres en carbone peuvent représenter un obstacle important à l’adaptation des ménages les plus vulnérables.
+- Toutefois et comme évoqué au 4.2.1, la mise en place d’une telle modalité de compensation n’apparaît envisageable que de manière transitoire, à moins d’effacer l’effet incitatif de la taxation en ce qui concerne la transition énergétique des ménages modestes en termes de mobilité. Ce caractère transitoire revient alors à accorder plus de temps aux ménages modestes contraints d’utiliser leur voiture pour se rendre à leur travail pour effectuer cette transition, et a vocation à s’accompagner des mesures complémentaires nécessaires à cette transition (prime à la conversion, etc.). En effet les barrières à l’investissement dans des équipements plus sobres en carbone peuvent représenter un obstacle important à l’adaptation des ménages les plus vulnérables.
 
 <!-- p. 160 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
 <!-- pied-page: - 158 – -->
 
-• De plus, une telle modalité de compensation apparaît plus difficile à mettre en œuvre d’un point de vue opérationnel que la modalité n° 1 sur le seul revenu : elle pourrait par exemple reposer sur les employeurs (les plus à même de connaître la distance domicile-travail de leurs employés), mais nécessiterait une prise en compte en parallèle d’un dispositif ciblé sur  les non-salariés.
+- De plus, une telle modalité de compensation apparaît plus difficile à mettre en œuvre d’un point de vue opérationnel que la modalité n° 1 sur le seul revenu : elle pourrait par exemple reposer sur les employeurs (les plus à même de connaître la distance domicile-travail de leurs employés), mais nécessiterait une prise en compte en parallèle d’un dispositif ciblé sur les non-salariés.
 
-• Par ailleurs, les simulations présentées restent imprécises et le calibrage fin d’une telle modalité de compensation nécessiterait de s’assurer de plusieurs choses :
+- Par ailleurs, les simulations présentées restent imprécises et le calibrage fin d’une telle modalité de compensation nécessiterait de s’assurer de plusieurs choses :
 
-• On ne surcompense pas les ménages contraints (il faut qu’il demeure un surcoût au kilomètre, même minime, lié à la hausse de fiscalité afin de ne pas « subventionner » l’usage de la voiture). La simulation présentée s’est efforcée de respecter cet objectif : les kilométrages ne sont globalement pas compensés au-delà de leur coût, y compris pour les ménages du premier décile, mais ce critère n’est peut-être pas simple à mettre en œuvre en pratique ;
+- On ne surcompense pas les ménages contraints (il faut qu’il demeure un surcoût au kilomètre, même minime, lié à la hausse de fiscalité afin de ne pas « subventionner » l’usage de la voiture). La simulation présentée s’est efforcée de respecter cet objectif : les kilométrages ne sont globalement pas compensés au-delà de leur coût, y compris pour les ménages du premier décile, mais ce critère n’est peut-être pas simple à mettre en œuvre en pratique ;
 
-• Il pourrait être opportun d’établir un seuil minimal de distance domicile-travail déclenchant le droit à compensation (est-il opportun de compenser des trajets inférieurs à 5km, alors que 2/3 des déplacements domicile travail de moins de 5km sont faits en voiture - cf. Encadré au 2.2.4 - ) ;
+- Il pourrait être opportun d’établir un seuil minimal de distance domicile-travail déclenchant le droit à compensation (est-il opportun de compenser des trajets inférieurs à 5km, alors que 2/3 des déplacements domicile travail de moins de 5km sont faits en voiture - cf. Encadré au 2.2.4 - ) ;
 
-• De la même manière, le dimensionnement du seuil haut mérite d’être plus étudié (cf. Encadré au 4.3.3.2) .
+- De la même manière, le dimensionnement du seuil haut mérite d’être plus étudié (cf. Encadré au 4.3.3.2) .
 
 #### 434] Plus généralement, la question de la place du mécanisme compensatoire au sein de la politique de redistribution ou de la politique de transition énergétique peut se poser, et la réponse dépend des objectifs politiques :
 
-• une compensation « énergie » dont l’attribution et le montant dépendraient uniquement du revenu des ménages (comme dans le cas de la première modalité de compensation simulée, mais aussi dans celui du chèque énergie existant) n’a pas de raison particulière d’être « isolée » des autres prestations sociales130.
+- une compensation « énergie » dont l’attribution et le montant dépendraient uniquement du revenu des ménages (comme dans le cas de la première modalité de compensation simulée, mais aussi dans celui du chèque énergie existant) n’a pas de raison particulière d’être « isolée » des autres prestations sociales130.
 
-• De la même manière, une compensation qui dépendrait de la mobilité contrainte (comme la 3e modalité simulée) pourrait être intégrée à d’autres politiques d’indemnisation de la mobilité (prime mobilité envisagée dans le cadre de la loi d’orientation des mobilités par exemple) dans le cadre d’un dispositif construit de manière plus globale.
+- De la même manière, une compensation qui dépendrait de la mobilité contrainte (comme la 3e modalité simulée) pourrait être intégrée à d’autres politiques d’indemnisation de la mobilité (prime mobilité envisagée dans le cadre de la loi d’orientation des mobilités par exemple) dans le cadre d’un dispositif construit de manière plus globale.
 
 [^130]: 130 Plus généralement, ajouter un nouveau mécanisme de redistribution assimilable à une prestation sociale nécessiterait d’étudier son impact sur les taux marginaux d’imposition des différentes catégories de revenu de ménages, ce qui n’a pas pu être analysé dans ce rapport.
 
@@ -6293,7 +6291,7 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 435] Le modèle Elfe du CGDD prend en compte 27 dépenses ou mesures fiscales et permet de prendre en compte leurs chevauchements potentiels. Il intègre non seulement les dépenses identifiées dans les Voies et Moyens du projet de loi de finance mais également des mesures qui ne sont pas quantifiées dans ce rapport. Au total, les mesures retenues sont les suivantes :
 
-• Mesures de fiscalité réduite associées à une composante carbone pleine :
+- Mesures de fiscalité réduite associées à une composante carbone pleine :
 
 -Supercarburants en Corse : réfaction de 1 euro par hectolitre ;
 
@@ -6301,7 +6299,7 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 -E10 : taux réduit par rapport à l’essence ;
 
-• Mesures de fiscalité réduite associées à une composante carbone réduite :
+- Mesures de fiscalité réduite associées à une composante carbone réduite :
 
 -Installations grandes consommatrices d'énergie et soumises à un risque de fuite ;
 
@@ -6315,7 +6313,7 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 -GPL utilisé comme carburant ;
 
-• Mesures de fiscalité plafonnée sans composante carbone (secteurs bénéficiant de tarifs plafonnés dont la trajectoire ne suit pas celle de la composante carbone) :
+- Mesures de fiscalité plafonnée sans composante carbone (secteurs bénéficiant de tarifs plafonnés dont la trajectoire ne suit pas celle de la composante carbone) :
 
 -Taxis ;
 
@@ -6327,7 +6325,7 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 -Installations grandes consommatrices d’énergie et soumises au système d’échange de quotas de carbone bénéficiant du tarif de TIC de 2013 ;
 
-• Exonérations :
+- Exonérations :
 
 -Aviation pour les vols extra-communautaires ;
 
@@ -6373,15 +6371,15 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 437] En particulier, dans l’article « Le choix de la localisation résidentielle des ménages obéit à de bonnes raisons économiques », Jean Cavailhès expliquait :
 
-• « l’étalement urbain s’observe dans tous les pays développés, ce qui appelle des explications qui dépassent le cadre national » ;
+- « l’étalement urbain s’observe dans tous les pays développés, ce qui appelle des explications qui dépassent le cadre national » ;
 
-• « la place de la démographie dans l’extension de l’habitat dans l’espace relève de l’évidence : plus la population est nombreuse, plus il faut de place pour la loger. En plus de la démographie, deux causes économiques essentielles sont retenues par la plupart des auteurs : l’augmentation du niveau de vie, qui se traduit par une demande accrue d’espace résidentiel, et la diminution des coûts de transport qui, en quelque sorte, rétrécit l’espace et permet d’habiter plus loin des villes-centres » ; « la recherche d’aménités ou le rejet de nuisances jouent aussi leur rôle, et ils sont sources de défaillances des marchés qui appellent des interventions publiques correctrices » ;
+- « la place de la démographie dans l’extension de l’habitat dans l’espace relève de l’évidence : plus la population est nombreuse, plus il faut de place pour la loger. En plus de la démographie, deux causes économiques essentielles sont retenues par la plupart des auteurs : l’augmentation du niveau de vie, qui se traduit par une demande accrue d’espace résidentiel, et la diminution des coûts de transport qui, en quelque sorte, rétrécit l’espace et permet d’habiter plus loin des villes-centres » ; « la recherche d’aménités ou le rejet de nuisances jouent aussi leur rôle, et ils sont sources de défaillances des marchés qui appellent des interventions publiques correctrices » ;
 
-• « En cinquante ans, de 1961 à 2011, la population de la France métropolitaine s’est accrue de 17,2 millions d’habitants, soit de près de 40 %, et le nombre de ménages a augmenté bien davantage, passant de 14,6 à 27 millions. C’est presque un doublement, dû aux évolutions de l’institution familiale (la taille moyenne des ménages est passée de 3,1 personnes en 1968 à 2,3 en 2008) », « Il a donc fallu des surfaces résidentielles supplémentaires, puisque chaque ménage occupe un logement et qu’il a une consommation minimum d’espace » ;
+- « En cinquante ans, de 1961 à 2011, la population de la France métropolitaine s’est accrue de 17,2 millions d’habitants, soit de près de 40 %, et le nombre de ménages a augmenté bien davantage, passant de 14,6 à 27 millions. C’est presque un doublement, dû aux évolutions de l’institution familiale (la taille moyenne des ménages est passée de 3,1 personnes en 1968 à 2,3 en 2008) », « Il a donc fallu des surfaces résidentielles supplémentaires, puisque chaque ménage occupe un logement et qu’il a une consommation minimum d’espace » ;
 
-• « Les ménages font un arbitrage entre le coût de leurs migrations alternantes domicile–travail et le coût de leur logement. Un rapprochement du centre-ville, qui réduit le coût de déplacement, se traduit par un renchérissement du coût du logement » ;
+- « Les ménages font un arbitrage entre le coût de leurs migrations alternantes domicile–travail et le coût de leur logement. Un rapprochement du centre-ville, qui réduit le coût de déplacement, se traduit par un renchérissement du coût du logement » ;
 
-• « Ce raisonnement donne raison à Glaeser et Kahn [7] : sans l’automobile, l’étalement périurbain aurait été impossible. En France, la proportion de ménages équipés d’au moins une voiture, qui était de 50 % en 1968 est passée à 82 % en 2007 et elle atteint 91,5 % dans les communes périurbaines. Or, l’accessibilité s’est améliorée avec la qualité du réseau routier, l’essence coûte aujourd’hui moins cher qu’au début des années 1960 et le prix des automobiles a baissé (hors effet qualité) » ;
+- « Ce raisonnement donne raison à Glaeser et Kahn [7] : sans l’automobile, l’étalement périurbain aurait été impossible. En France, la proportion de ménages équipés d’au moins une voiture, qui était de 50 % en 1968 est passée à 82 % en 2007 et elle atteint 91,5 % dans les communes périurbaines. Or, l’accessibilité s’est améliorée avec la qualité du réseau routier, l’essence coûte aujourd’hui moins cher qu’au début des années 1960 et le prix des automobiles a baissé (hors effet qualité) » ;
 
 438]  Dans l’article « L’éloignement des actifs de leur lieu de travail facilité par l’utilisation courante de la voiture », Z. Hassaïne soulignait que « le modèle urbain monocentrique doit (…) être nuancé car, indépendamment de l’aire urbaine de résidence, la distance moyenne parcourue du domicile pour aller travailler est inférieure à la distance moyenne qui sépare le domicile de la ville-centre ». La périurbanisation ne doit pas être vue uniquement sous l’angle de la distance à la ville centre de l’unité ou de l’aire urbaine.
 
@@ -6460,13 +6458,13 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 442] Les énergies de chauffage utilisées par les ménages varient selon le type de logement (appartement ou maison) et le type de chauffage (chauffage individuel ou chauffage collectif, Graphique n° 63) :
 
-• le gaz de réseau alimente à la fois des logements collectifs (en chauffage individuel ou collectif) et des maisons. Il n’est disponible que dans les zones urbaines.
+- le gaz de réseau alimente à la fois des logements collectifs (en chauffage individuel ou collectif) et des maisons. Il n’est disponible que dans les zones urbaines.
 
-• le fioul alimente des maisons ou bien des chauffages collectifs d’appartement.
+- le fioul alimente des maisons ou bien des chauffages collectifs d’appartement.
 
-• le bois ou les autres énergies (géothermie et solaire principalement) alimentent quasi exclusivement des maisons.
+- le bois ou les autres énergies (géothermie et solaire principalement) alimentent quasi exclusivement des maisons.
 
-• le chauffage urbain (réseaux de chaleur) n’alimente que des logements collectifs et souvent dans de très grandes agglomérations.
+- le chauffage urbain (réseaux de chaleur) n’alimente que des logements collectifs et souvent dans de très grandes agglomérations.
 
 <!-- p. 166 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
@@ -6510,17 +6508,17 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 443] Tous les ménages n’ont pas la même marge de manœuvre selon le logement qu’ils habitent :
 
-• en chauffage collectif : c’est la copropriété et pas le ménage qui décide de l’énergie de chauffage.
+- en chauffage collectif : c’est la copropriété et pas le ménage qui décide de l’énergie de chauffage.
 
-• en logement collectif en chauffage individuel : toutes les énergies ne sont pas possibles (le bois ou les autres énergies renouvelables en particulier).
+- en logement collectif en chauffage individuel : toutes les énergies ne sont pas possibles (le bois ou les autres énergies renouvelables en particulier).
 
-• en logement individuel : le ménage dispose de plus de liberté dans son choix.
+- en logement individuel : le ménage dispose de plus de liberté dans son choix.
 
 444] In fine, pour les énergies soumises à la fiscalité carbone, de quelle alternative dispose le ménage ?
 
-• Pour le fioul : en logement individuel la contrainte est « seulement » financière (même si comme ailleurs, le statut d’occupation entre également en ligne de compte).
+- Pour le fioul : en logement individuel la contrainte est « seulement » financière (même si comme ailleurs, le statut d’occupation entre également en ligne de compte).
 
-• Pour le gaz de ville : la transition énergétique portée par la tarification carbone du gaz porte moins sur le changement d’énergie (pour laquelle, s’il s’agit d’un chauffage individuel en appartement, la seule énergie alternative est l’électricité), que sur la décarbonation du gaz de réseau (ie l’introduction d’une part croissante de biogaz, qui pourrait ne pas être soumise à la fiscalité carbone, cf. la Stratégie nationale bas carbone).
+- Pour le gaz de ville : la transition énergétique portée par la tarification carbone du gaz porte moins sur le changement d’énergie (pour laquelle, s’il s’agit d’un chauffage individuel en appartement, la seule énergie alternative est l’électricité), que sur la décarbonation du gaz de réseau (ie l’introduction d’une part croissante de biogaz, qui pourrait ne pas être soumise à la fiscalité carbone, cf. la Stratégie nationale bas carbone).
 
 <!-- p. 167 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->

@@ -46,7 +46,8 @@ La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de
 
 Elle comporte :
 
-– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2017 ; – le développement et la justification des recettes constatées pour le compte.
+- les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2017 ;
+- le développement et la justification des recettes constatées pour le compte.
 
 ### Pour chacun des programmes du compte, la présente annexe :
 
@@ -58,7 +59,10 @@ associées Les crédits consommés (autorisations d’engagement [AE] et crédit
 
 ### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
 
-– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+- le bilan stratégique du programme ;
+- les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ;
+- le tableau de suivi des CP associés aux AE ;
+- la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
 
@@ -1157,7 +1161,7 @@ Après corrections des erreurs d’imputation comptable, les dépenses de foncti
 
 Ont été prises en charge :
 
-### – les dépenses relatives à l’envoi de lettres de notification de points : 18,15 M€ en AE et 18,66 M€ en CP
+- les dépenses relatives à l’envoi de lettres de notification de points : 18,15 M€ en AE et 18,66 M€ en CP
 
 Le montant des dépenses liées à l’édition et l’affranchissement des lettres de retrait et de restitution de points s’est élevé, en 2017, à 18,15 M€ en AE et 18,66 M€ en CP, respectivement en hausse de 31,71 % et 41,15 % par rapport au précédent exercice.
 
@@ -1165,7 +1169,7 @@ L’éditique et l’affranchissement des lettres de retrait et de restitution d
 
 Ce poste porte également les dépenses de fonctionnement du bureau national des droits à conduire générées principalement par le traitement des courriers de réclamation ou de demandes d’explication (0,05 M€ en AE et 0,64 M€ en CP).
 
-### – les dépenses liées au fonctionnement du système national du permis de conduire (SNPC) et à l’assistance à maîtrise d’ouvrage pour la conception d’un nouveau système d’information : 5,67 M€ en AE et 4,36 M€ en CP
+- les dépenses liées au fonctionnement du système national du permis de conduire (SNPC) et à l’assistance à maîtrise d’ouvrage pour la conception d’un nouveau système d’information : 5,67 M€ en AE et 4,36 M€ en CP
 
 Les dépenses de fonctionnement liées au maintien en condition opérationnelle et à la tierce maintenance applicative du SNPC, ainsi qu’à l’assistance à maîtrise d’ouvrage pour la conception d’un nouveau système d’information se sont élevées à 5,67 M€ en AE et 4,36 M€ en CP.
 

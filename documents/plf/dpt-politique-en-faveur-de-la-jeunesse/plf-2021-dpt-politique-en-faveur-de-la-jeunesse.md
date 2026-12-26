@@ -189,7 +189,7 @@ Le déploiement du SNU est une priorité présidentielle et gouvernementale. Pen
 
 - une mission d’intérêt général, obligatoire à terme et inscrite dans une logique d’accompagnement et d’individualisation des parcours. Fondées sur des modalités de réalisation variées, perlées ou continues, les missions proposées permettent d’accompagner les jeunes dans la construction de leur projet personnel et professionnel ;
 
-## • une phase d’engagement volontaire d’au moins 3 mois, qui pourra être réalisée entre 16 et 25 ans, et dont la mise en œuvre s’appuie principalement sur les dispositifs de volontariat civil et en uniforme existants.
+- une phase d’engagement volontaire d’au moins 3 mois, qui pourra être réalisée entre 16 et 25 ans, et dont la mise en œuvre s’appuie principalement sur les dispositifs de volontariat civil et en uniforme existants.
 
 Ces trois phases poursuivent quatre objectifs : le renforcement de la cohésion et de la résilience de la nation par le développement d’une culture de l’engagement ; le brassage social et territorial de l’ensemble d’une classe d’âge ; l’accompagnement des jeunes dans la construction de leurs parcours personnel et professionnel et enfin la valorisation des territoires, de leur dynamique et de leur patrimoine culturel. Leur réalisation s’appuie sur un suivi territorial très étroit des jeunes entre 16 et 18 ans, qui participe de la mise en œuvre de l’obligation de formation 16-18 ans, et sur leur inscription dans une citoyenneté active et éclairée fondée sur les notions de cohésion nationale et d’engagement.
 
@@ -239,11 +239,11 @@ Les politiques de jeunesse relèvent de la responsabilité des États membres de
 
 ## Cette stratégie s’articule autour de trois axes:
 
-## • engager : favoriser la participation des jeunes à la vie civique et démocratique ;
+- engager : favoriser la participation des jeunes à la vie civique et démocratique ;
 
-## • connecter : connecter les jeunes de l'Union européenne et au-delà pour favoriser l'engagement volontaire, l'apprentissage de la mobilité, la solidarité et la compréhension interculturelle ;
+- connecter : connecter les jeunes de l'Union européenne et au-delà pour favoriser l'engagement volontaire, l'apprentissage de la mobilité, la solidarité et la compréhension interculturelle ;
 
-## • autonomiser : soutenir l'autonomie des jeunes, notamment par la qualité, l'innovation et la reconnaissance de l’animation socio-éducative.
+- autonomiser : soutenir l'autonomie des jeunes, notamment par la qualité, l'innovation et la reconnaissance de l’animation socio-éducative.
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Politique en faveur de la jeunesse DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
@@ -252,23 +252,23 @@ Les politiques de jeunesse relèvent de la responsabilité des États membres de
 
 - Connecter l’UE avec la jeunesse : promouvoir le sentiment d’appartenance des jeunes au projet européen et construire des ponts entre l’UE et les jeunes afin de leur redonner confiance en l’UE et d’augmenter leur participation à celle-ci ;
 
-## • Égalité de tous les genres : assurer l’égalité de tous les genres et des approches par genre dans tous les domaines de la vie d’un jeune ;
+- Égalité de tous les genres : assurer l’égalité de tous les genres et des approches par genre dans tous les domaines de la vie d’un jeune ;
 
-## • Sociétés inclusives : rendre possible et assurer l’inclusion de tous les jeunes dans la société ;
+- Sociétés inclusives : rendre possible et assurer l’inclusion de tous les jeunes dans la société ;
 
 - Information et dialogue constructif : garantir aux jeunes un meilleur accès à des informations fiables, encourager leur capacité à évaluer l’information de manière critique et à s’engager dans un dialogue participatif et constructif ;
 
-## • Santé mentale et bien-être : atteindre un meilleur niveau de bien-être mental et mettre un terme à la stigmatisation des problèmes de santé mentale, en promouvant l’inclusion sociale de tous les jeunes ;
+- Santé mentale et bien-être : atteindre un meilleur niveau de bien-être mental et mettre un terme à la stigmatisation des problèmes de santé mentale, en promouvant l’inclusion sociale de tous les jeunes ;
 
-## • Soutenir la jeunesse rurale : créer des conditions favorables à l’accomplissement des jeunes et de leur potentiel dans les zones rurales ;
+- Soutenir la jeunesse rurale : créer des conditions favorables à l’accomplissement des jeunes et de leur potentiel dans les zones rurales ;
 
-## • Qualité de l’emploi pour tous : garantir l’accessibilité du marché du travail pour tous les jeunes avec des débouchés menant à des emplois de qualité ;
+- Qualité de l’emploi pour tous : garantir l’accessibilité du marché du travail pour tous les jeunes avec des débouchés menant à des emplois de qualité ;
 
-## • Éducation de qualité : Inclure et améliorer les différentes formes d’éducation qui préparent les jeunes aux défis du 21e siècle et d’une société en mutation ;
+- Éducation de qualité : Inclure et améliorer les différentes formes d’éducation qui préparent les jeunes aux défis du 21e siècle et d’une société en mutation ;
 
-## • Espaces et participation pour tous : renforcer la participation démocratique et l’autonomie des jeunes tout en fournissant des espaces consacrés à la jeunesse dans toutes les sphères de la société ;
+- Espaces et participation pour tous : renforcer la participation démocratique et l’autonomie des jeunes tout en fournissant des espaces consacrés à la jeunesse dans toutes les sphères de la société ;
 
-## • Une Europe verte et durable : parvenir à une société dans laquelle tous les jeunes sont actifs dans le domaine de l’écologie, sensibilisés et capables de faire la différence dans leur vie quotidienne ;
+- Une Europe verte et durable : parvenir à une société dans laquelle tous les jeunes sont actifs dans le domaine de l’écologie, sensibilisés et capables de faire la différence dans leur vie quotidienne ;
 
 - Organisations de jeunesse et programmes européens : assurer un accès égal aux organisations de jeunesse et aux programmes européens de jeunesse pour tous les jeunes, afin de bâtir une société basée sur des valeurs européennes et une culture communes.
 
@@ -291,21 +291,21 @@ Le présent document de politique transversale « Politique en faveur de la jeu
 
 ## Grâce à une entrée transversale par public, qui transcende la segmentation sectorielle des politiques de l’État, le DPT « Politique en faveur de la jeunesse » répond à deux objectifs :
 
-## • décrire les lignes directrices de la politique de l’État en faveur de la jeunesse ;
+- décrire les lignes directrices de la politique de l’État en faveur de la jeunesse ;
 
-## • présenter les actions et les moyens qui s’inscrivent dans ces lignes directrices, afin de permettre à la représentation nationale de mieux apprécier les choix soumis à son examen.
+- présenter les actions et les moyens qui s’inscrivent dans ces lignes directrices, afin de permettre à la représentation nationale de mieux apprécier les choix soumis à son examen.
 
 ## Les axes stratégiques retenus constituent les lignes de conduite de l’action gouvernementale en matière de politique en faveur de la jeunesse :
 
-## • participer au développement personnel des jeunes, favoriser leur engagement et leur mobilité ;
+- participer au développement personnel des jeunes, favoriser leur engagement et leur mobilité ;
 
-## • donner la priorité à l'éducation, à l'orientation et à la formation ;
+- donner la priorité à l'éducation, à l'orientation et à la formation ;
 
-## • favoriser l'emploi et l'insertion professionnelle ;
+- favoriser l'emploi et l'insertion professionnelle ;
 
-## • lutter contre les inégalités dans le parcours vers l'autonomie ;
+- lutter contre les inégalités dans le parcours vers l'autonomie ;
 
-## • améliorer les conditions de vie.
+- améliorer les conditions de vie.
 
 Pour chacun de ces axes, des objectifs particuliers sont définis et associés à des indicateurs permettant de s’assurer de leur réalisation. Ces indicateurs reprennent les indicateurs présents dans les projets annuels de performance des programmes concernés. Seuls les plus significatifs pour la politique transversale ont été retenus.
 
@@ -3164,17 +3164,17 @@ La formation initiale ou continue est le meilleur atout pour lutter contre le ch
 
 L’ambition du Plan d’investissement dans les compétences se traduit par deux défis majeurs :
 
-·  Former un million de jeunes peu qualifiés et un million de demandeurs d’emplois faiblement qualifiés ;
+- Former un million de jeunes peu qualifiés et un million de demandeurs d’emplois faiblement qualifiés ;
 
-·  Accélérer la transformation du système de formation professionnelle, depuis l’analyse du besoin de compétence à la ré-ingénierie pédagogique, en passant par l’expression de la commande de formation.
+- Accélérer la transformation du système de formation professionnelle, depuis l’analyse du besoin de compétence à la ré-ingénierie pédagogique, en passant par l’expression de la commande de formation.
 
 Pour atteindre ces objectifs, trois leviers d’action sont mis en œuvre :
 
-·  La déclinaison principale du Plan repose sur l’échelon régional. Une contractualisation pluriannuelle 2019-2022 aboutira à la signature de Pactes régionaux d’investissement dans les compétences ;
+- La déclinaison principale du Plan repose sur l’échelon régional. Une contractualisation pluriannuelle 2019-2022 aboutira à la signature de Pactes régionaux d’investissement dans les compétences ;
 
-·  En complément, des programmes nationaux permettront de : disposer d’outils communs à l’ensemble des acteurs pour mutualiser les approches, faciliter les échanges de données, accélérer la diffusion, renforcer les dispositifs d’accompagnement vers l’emploi, soutenir de façon additionnelle les transitions numériques et écologiques, outiller les branches professionnelles pour répondre aux métiers en tension ;
+- En complément, des programmes nationaux permettront de : disposer d’outils communs à l’ensemble des acteurs pour mutualiser les approches, faciliter les échanges de données, accélérer la diffusion, renforcer les dispositifs d’accompagnement vers l’emploi, soutenir de façon additionnelle les transitions numériques et écologiques, outiller les branches professionnelles pour répondre aux métiers en tension ;
 
-·  Des appels à projets d’innovations seront lancés à échéances régulières pour faire prospérer des initiatives publiques et privées, qui ont vocation à essaimer.
+- Des appels à projets d’innovations seront lancés à échéances régulières pour faire prospérer des initiatives publiques et privées, qui ont vocation à essaimer.
 
 L’insertion professionnelle des jeunes représente un enjeu essentiel des politiques publiques menées par l’État dans les départements et collectivités d’outre-mer. Deux acteurs principaux du programme sont mobilisés pour assurer l’insertion durable des jeunes dans le marché du travail : le service militaire adapté (SMA) et l’Agence de l’outre-mer pour la mobilité (LADOM).
 
@@ -3365,9 +3365,9 @@ En effet, il est important de maintenir des objectifs ambitieux en période de c
 
 D’ailleurs, les travaux de recherche empiriques tendent à montrer que les effets négatifs de la formation sont moins importants en période de basse conjoncture. Essentiellement pour deux raisons :
 
-·  Pendant la formation, les DE suspendent leur recherche d’emploi, ce qui réduit le taux de retour à l’emploi pendant la formation.  S’il y a peu d’opportunités d’emploi, il devient plus intéressant d’utiliser ce temps pour se former et pour accroître ses chances de retour vers l’emploi à la sortie.
+- Pendant la formation, les DE suspendent leur recherche d’emploi, ce qui réduit le taux de retour à l’emploi pendant la formation. S’il y a peu d’opportunités d’emploi, il devient plus intéressant d’utiliser ce temps pour se former et pour accroître ses chances de retour vers l’emploi à la sortie.
 
-·  Les périodes de basse conjoncture voient certaines activités décliner et rendent obsolètes certaines compétences tandis que d’autres apparaissent, demandeuses de compétences nouvelles ; dans ces conditions, le maintien d’un effort de formation flexible et réactif est fondamental.
+- Les périodes de basse conjoncture voient certaines activités décliner et rendent obsolètes certaines compétences tandis que d’autres apparaissent, demandeuses de compétences nouvelles ; dans ces conditions, le maintien d’un effort de formation flexible et réactif est fondamental.
 
 Face à la hausse prévisionnelle des entrées au chômage à venir, la formation professionnelle des personnes en recherche d’emploi est donc un levier pertinent de lutte contre le chômage en période basse du cycle économique. Toutefois, il sera nécessaire d’adapter les formations aux caractéristiques des différents publics.
 
@@ -3425,9 +3425,9 @@ En effet, il est important de maintenir des objectifs ambitieux en période de c
 
 D’ailleurs, les travaux de recherche empiriques tendent à montrer que les effets négatifs de la formation sont moins importants en période de basse conjoncture. Essentiellement pour deux raisons :
 
-·  Pendant la formation, les DE suspendent leur recherche d’emploi, ce qui réduit le taux de retour à l’emploi pendant la formation.  S’il y a peu d’opportunités d’emploi, il devient plus intéressant d’utiliser ce temps pour se former et pour accroître ses chances de retour vers l’emploi à la sortie.
+- Pendant la formation, les DE suspendent leur recherche d’emploi, ce qui réduit le taux de retour à l’emploi pendant la formation. S’il y a peu d’opportunités d’emploi, il devient plus intéressant d’utiliser ce temps pour se former et pour accroître ses chances de retour vers l’emploi à la sortie.
 
-·  Les périodes de basse conjoncture voient certaines activités décliner et rendent obsolètes certaines compétences tandis que d’autres apparaissent, demandeuses de compétences nouvelles ; dans ces conditions, le maintien d’un effort de formation flexible et réactif est fondamental.
+- Les périodes de basse conjoncture voient certaines activités décliner et rendent obsolètes certaines compétences tandis que d’autres apparaissent, demandeuses de compétences nouvelles ; dans ces conditions, le maintien d’un effort de formation flexible et réactif est fondamental.
 
 Face à la hausse prévisionnelle des entrées au chômage à venir, la formation professionnelle des personnes en recherche d’emploi est donc un levier pertinent de lutte contre le chômage en période basse du cycle économique. Toutefois, il sera nécessaire d’adapter les formations aux caractéristiques des différents publics.
 
@@ -3485,9 +3485,9 @@ En effet, il est important de maintenir des objectifs ambitieux en période de c
 
 D’ailleurs, les travaux de recherche empiriques tendent à montrer que les effets négatifs de la formation sont moins importants en période de basse conjoncture. Essentiellement pour deux raisons :
 
-·  Pendant la formation, les DE suspendent leur recherche d’emploi, ce qui réduit le taux de retour à l’emploi pendant la formation.  S’il y a peu d’opportunités d’emploi, il devient plus intéressant d’utiliser ce temps pour se former et pour accroître ses chances de retour vers l’emploi à la sortie.
+- Pendant la formation, les DE suspendent leur recherche d’emploi, ce qui réduit le taux de retour à l’emploi pendant la formation. S’il y a peu d’opportunités d’emploi, il devient plus intéressant d’utiliser ce temps pour se former et pour accroître ses chances de retour vers l’emploi à la sortie.
 
-·  Les périodes de basse conjoncture voient certaines activités décliner et rendent obsolètes certaines compétences tandis que d’autres apparaissent, demandeuses de compétences nouvelles ; dans ces conditions, le maintien d’un effort de formation flexible et réactif est fondamental.
+- Les périodes de basse conjoncture voient certaines activités décliner et rendent obsolètes certaines compétences tandis que d’autres apparaissent, demandeuses de compétences nouvelles ; dans ces conditions, le maintien d’un effort de formation flexible et réactif est fondamental.
 
 Face à la hausse prévisionnelle des entrées au chômage à venir, la formation professionnelle des personnes en recherche d’emploi est donc un levier pertinent de lutte contre le chômage en période basse du cycle économique. Toutefois, il sera nécessaire d’adapter les formations aux caractéristiques des différents publics.
 

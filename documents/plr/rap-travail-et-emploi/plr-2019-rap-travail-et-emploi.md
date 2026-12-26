@@ -1441,11 +1441,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 62 149 795 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1523,7 +1519,7 @@ Les crédits inscrits en LFI 2019 pour l’ensemble des dépenses d’interventi
 
 Ces crédits ont couvert la participation de l’État :
 
-### ● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2215,05 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 2215,05 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 2 051,79 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1533,7 +1529,7 @@ Ces crédits ont couvert la participation de l’État :
 
 - aux allocations temporaires d’attente pour un montant de 0,13 M€ en autorisations d’engagement et 0,08 M€ en crédits de paiement ;
 
-### ● au niveau de la sous-action 2 « coordination du service public de l’emploi » :
+- au niveau de la sous-action 2 « coordination du service public de l’emploi » :
 
 - au financement des maisons de l’emploi pour un montant de 4,74 M€ en autorisations d’engagement et de 4,74 M€ en crédits de paiement.
 
@@ -4126,11 +4122,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 3 146 453 491 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6629,11 +6621,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 697 236 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -8527,11 +8515,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 10 511 328 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9205,7 +9189,7 @@ Une dépense de titre 2 est inscrite sur l'exercice 2019 en raison d'une erreur 
 
 Les dépenses de fonctionnement effectuées sur l’action n° 13 s’élèvent à 26,8 M€ en AE et 27,1 M€ en CP et se décomposent de la façon suivante :
 
-### • Les dépenses de fonctionnement hors SCSP : 12,9 M€ en AE et 13,2 M€ en CP
+- Les dépenses de fonctionnement hors SCSP : 12,9 M€ en AE et 13,2 M€ en CP
 
 <!-- tableau id=p235-t434 pages=235 -->
 •  Les dépenses de fonctionnement hors SCSP : 12,9 M€ en AE et 13,2 M€ en CP
@@ -9240,7 +9224,7 @@ Les dépenses relatives à la gestion RH hors titre 2 s’élèvent à 4,4 M€
 
 Les dépenses relatives à l’accompagnement à la gestion des ressources humaines s’élèvent à 0,06 M€ en AE et 0,02 M€ en CP. Elles ont financé en administration centrale principalement des prestations de formations pour améliorer la pratique managériale ainsi que des prestations d’assessment et de coaching.
 
-### • La SCSP versée à l’INTEFP : 13,9 M€ en AE et en CP
+### La SCSP versée à l’INTEFP : 13,9 M€ en AE et en CP
 
 En 2019, cette SCSP s’est élevée à 13,9 M€. Opérateur de l’État, l’INTEFP est en charge de la formation initiale et continue des agents de la mission « Travail et emploi », affectés en administration centrale et en DI(R)ECCTE.
 

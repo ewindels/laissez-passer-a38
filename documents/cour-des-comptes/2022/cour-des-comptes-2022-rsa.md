@@ -29,8 +29,6 @@ errata: []
 
 ##### Janvier 2022
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
@@ -120,8 +118,6 @@ errata: []
 - Annexes — p. 157
 - Réponses des administrations et organismes concernés — p. 165
 <!-- /sommaire -->
-
-•
 
 <!-- p. 7 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
@@ -300,8 +296,6 @@ En ce qui concerne l’accompagnement, il peut être estimé que 60 % des béné
 
 En réponse à la première question évaluative, le RSA bénéficie insuffisamment aux personnes auxquelles il est destiné, avec des taux de couverture d’environ 70 % pour le volet allocation et de 40 % pour le volet accompagnement.
 
-⁂
-
 [^4]: 4 Comme indiqué précédemment, l’objet de la présente évaluation n’était pas de vérifier la bonne application de la règle de droit et donc d’analyser la fraude mais d’estimer dans quelle mesure le RSA répond aux objectifs qui lui sont assignés par la loi. 5 En effet, près de 12 % des sommes versées au titre du RSA, soit 1,4 Md€, l’auraient été à tort en 2019, principalement du fait de fraudes. Cf. La lutte contre les fraudes aux prestations sociales, communication à la commission des affaires sociales du Sénat, septembre 2020.
 
 <!-- p. 17 -->
@@ -344,8 +338,6 @@ Le choix du législateur de privilégier l’activité comme moyen de sortir de 
 Les simulations sur barème montrent que tel a été le cas dès la mise en place du RSA, l’effet positif sur les revenus de la reprise d’activité ayant ensuite été amplifié avec la forte augmentation de la prime d’activité en 2019.
 
 Ainsi, s’il ne permet pas de franchir le seuil de pauvreté monétaire, le RSA permet en revanche de réduire nettement son intensité et il protège efficacement contre la très grande pauvreté, tout en incitant à l’activité professionnelle dans presque toutes les situations.
-
-⁂
 
 <!-- p. 19 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
@@ -396,8 +388,6 @@ SYNTHÈSE
 l’accès à l’emploi parmi les axes d’amélioration du RSA qu’ils appellent de leurs vœux. À rebours de l’idée de palier vers l’emploi mise en avant lors de sa création, le RSA est d’abord, et de plus en plus, vu par ses bénéficiaires et par ceux qui les accompagnent comme un revenu minimum. C’est au regard de cette réalité que l’effectivité des droits et devoirs doit être appréciée.
 
 La réponse à la troisième question évaluative est donc très contrastée : qu’il n’existe aujourd’hui quasiment plus de « trappes à inactivité » peut être considéré comme la principale réussite du RSA au regard des objectifs fixés à sa création ; mais les difficultés rencontrées par ses allocataires pour accéder effectivement à l’emploi restent très importantes. Cette situation pose question dans un modèle où les revenus du travail sont supposés constituer le principal rempart contre la pauvreté : la « promesse » du RSA n’est pas tenue pour près des deux tiers de ses bénéficiaires.
-
-⁂
 
 L’accompagnement est-il réel et efficace ?
 
@@ -457,8 +447,6 @@ Seul l’accompagnement « global », mis en place en partenariat avec les dépa
 Plus généralement, la limitation des capacités d’accueil dans les types d’accompagnement les plus intensifs peut conduire à une forme de sélectivité inverse, en écartant les allocataires les plus en difficulté. L’intensité de l’accompagnement diminue ainsi avec l’ancienneté au chômage, et pour un nombre important de bénéficiaires du RSA au chômage de très longue durée, Pôle emploi n’a plus véritablement de solution.
 
 Ce dernier axe d’évaluation relatif à l’accompagnement met en lumière les défaillances les plus importantes du RSA. En pratique, l’accompagnement des bénéficiaires ne se distingue quasiment pas de l’accompagnement de droit commun, social ou professionnel, susceptible d’être proposé à tous et, lorsqu’il existe, il présente des incohérences par rapport aux besoins dès l’orientation, une faiblesse caractérisée des actions d’accompagnement, une contractualisation souvent de pure forme et un suivi individuel des « droits et devoirs » quasi inexistant.
-
-⁂
 
 Au terme des travaux effectués par les juridictions financières, les résultats du RSA apparaissent contrastés. Deux succès importants peuvent être mis à son actif : la protection des allocataires contre la grande pauvreté et la suppression des trappes à inactivité. Trois faiblesses majeures sont en revanche relevées : une atteinte insuffisante du public cible, qui laisse subsister des situations de précarité et d’exclusion ; une faiblesse de l’accompagnement et de la contractualisation, qui obère les perspectives d’insertion et prend à défaut la logique des droits et devoirs voulue par le législateur ;  et, in fine, un  accès difficile à l’emploi, qui compromet la promesse centrale du dispositif de faire des revenus du travail le principal rempart contre la pauvreté.
 
@@ -664,13 +652,9 @@ Comme l’exige l’approche évaluative, un travail d’exploitation de nombreu
 
 Deux études ont enfin été diligentées pour compléter ce volet quantitatif : la première porte sur les aides connexes, et a été réalisée en partenariat avec l’université Gustave Eiffel ; la seconde a pris la forme d’une enquête auprès d’un échantillon représentatif d’allocataires et d’anciens allocataires du RSA et a été réalisée par l’institut de sondage BVA.
 
-⁂
-
 Le premier chapitre permet d’aborder un ensemble de points préliminaires, importants pour la bonne compréhension du RSA et de son contexte. Il traite du fonctionnement du RSA, rappelle quels sont les acteurs du dispositif, examine l’évolution de la dépense qui lui est consacrée au regard du nombre d’allocataires, avant de faire le point sur son financement.
 
 Les quatre chapitres suivants sont consacrés aux réponses aux questions évaluatives. Le chapitre II traite du public touché par le RSA, de ses visages et du non-recours. Le chapitre III est consacré à la question de la pauvreté et le chapitre IV au thème de l’accès à l’emploi. Enfin, le chapitre V examine l’accompagnement dont bénéficient les allocataires, sous deux axes principaux : son contenu et son efficacité.
-
-•
 
 <!-- p. 37 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
@@ -3118,8 +3102,6 @@ Conséquence des lacunes importantes des outils de suivi, les effets de l’acco
 
 De l’avis des bénéficiaires, l’accompagnement doit être amélioré : 35 % d’entre eux attendent un meilleur suivi (contre seulement 12 % une augmentation du montant de l’allocation RSA). Si la disponibilité et la compréhension du référent d’accompagnement sont largement soulignées, sa capacité d’intervention est jugée plus faible. Le niveau de satisfaction le plus faible concerne le contenu en actions de l’accompagnement.
 
-•
-
 <!-- p. 149 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
@@ -3218,8 +3200,6 @@ En contrepartie de ces droits renforcés, les obligations des allocataires doive
 Les parcours doivent être mieux adaptés à l’évolution des besoins des personnes, pour éviter l’ancrage de longue durée dans le RSA. Il est à cet égard impératif que l’orientation des personnes entre organismes d’accompagnement puisse être réexaminée à l’issue de chaque contrat d’accompagnement. Dans un laps de temps de deux ans au plus après le début de l’accompagnement, l’inscription dans un parcours de formation ou d’emploi doit être systématiquement proposée, au besoin en puisant dans le vivier des emplois soutenus par la puissance publique. La situation des personnes durablement bloquées au RSA doit également être mieux prise en compte, en tenant compte du fait que pour les personnes rencontrant de très grandes difficultés au seuil de l’exclusion, l’accompagnement doit être davantage personnalisé et la logique des droits et devoirs mobilisée avec discernement.
 
 Des mesures complémentaires doivent également être prises afin que ces évolutions soient non seulement possibles, mais aussi convenablement pilotées : échanges des données entre systèmes d’information, mise en place d’un suivi statistique des parcours individuels, coordination des partenaires sous l’égide du Département chef de file de l’action sociale, et mise en place d’un financement durable du RSA.
-
-⁂
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
@@ -3449,9 +3429,7 @@ Source : Juridictions financières d’après données MISSOC (fiches pays et ta
 
 - Madame Emmanuelle COINT, vice-présidente du Département de Côte-d’Or ;
 
-- Monsieur Jean-Claude BURGER, directeur de la Caisse d’allocations familiales
-
-(CAF) du Pas-de-Calais ;
+- Monsieur Jean-Claude BURGER, directeur de la Caisse d’allocations familiales (CAF) du Pas-de-Calais ;
 
 - Madame Virginie COPPENS-MENAGER, directrice régionale de Pôle emploi
 
@@ -4258,7 +4236,7 @@ de lisibilité et l’insuffisance des ressources associées au financement du R
 
 - L’ADF attire particulièrement l’attention de la Cour des comptes sur les difficultés associées à la prise en charge du reste à charge croissant des allocations individuelles de solidarité (RSA, PCH, APA) et plus particulièrement de RSA. En 2020, les Départements ont financé plus de 40% des dépenses de RSA sur leurs fonds propres (reste à charge = 5 Md€). Surtout, les Départements ne disposent que de peu de marges de manœuvre en termes de maîtrise de la dépense de l’allocation elle-même. Malgré les politiques volontaristes mises en place par les Départements pour l’insertion et l’accompagnement des bénéficiaires, les critères du RSA (montant, bénéficiaires...) sont fixés au niveau national. La prégnance du chômage et le vieillissement de la population risquent à terme d’entraîner une hausse globale peu maîtrisable des dépenses sociales obligatoires encore accentuée par la crise Covid-19 et ses conséquences économiques et sociales.
 
-###### • Point de vigilance : l’expérimentation de la dite « recentralisation » du RSA
+- Point de vigilance : l’expérimentation de la dite « recentralisation » du RSA
 
 L’article 12 du projet de loi de finances (PLF) pour 2022 propose aux Départements et aux collectivités exerçant la compétence d’expérimenter le transfert à l’Etat de l’instruction administrative, de la décision d’attribution et du financement du RSA. Cette expérimentation est présentée comme devant permettre le renforcement des politiques d’insertion des collectivités qui s’engageraient dans cette voie. Le Département de la Seine - Saint - Denis procèdera à cette expérimentation dès 2022.
 

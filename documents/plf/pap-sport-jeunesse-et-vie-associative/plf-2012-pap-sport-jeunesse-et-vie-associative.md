@@ -1085,15 +1085,11 @@ La mise en place d’une comptabilité analytique permet de renseigner depuis 20
 
 404 517,45 € / 2 021 = 200,16 Coût moyen global des contrôles et analyses antidopage (5.2.1) : Rappel : ce n’est pas la somme pondérée des deux sous indicateurs précédents. Ce coût moyen est obtenu en prenant en compte également toutes les dépenses concernant les  activités de contrôles et d’analyses qui ne peuvent être réparties entre en et hors compétition (Exemples : les dépenses de formation des préleveurs, des personnels des départements des analyses ou des contrôles, de fonctionnement général de ces départements). Le coût moyen global obtenu pour 2010 est le suivant : 607,46 € Dont Contrôles : 144,80 €
 
-- (Coût contrôle C* Nombre de contrôles C) + (Coût contrôles HC* Nombre de contrôles HC) / Nombre total de contrôles =
-
-(137,74* 8229) + (95,92 * 2214) / 10443 = 128,87 €.
+- (Coût contrôle C* Nombre de contrôles C) + (Coût contrôles HC* Nombre de contrôles HC) / Nombre total de contrôles = (137,74* 8229) + (95,92 * 2214) / 10443 = 128,87 €.
 
 - Cout département des contrôles non ventilé HC ou C / Nombre total de contrôles = 166 326 ,64 € / 10 443 = 15,93 € Ce résultat (144.80 €) peut être obtenu également en divisant le coût total des dépenses relevant du département des contrôles (1 512 137,08 €) par le nombre de contrôles réalisés (10443). Très légère augmentation du coût moyen des contrôles entre 2009 et 2010, il passe de 142 € à 144 €, soit +2 %. Cette hausse est très modeste au regard de l’évolution significative du nombre de contrôles hors compétition, qui passe de 1481 à 2214. L’Agence a, en effet, dans le souci de respect des capacités du laboratoire et des contraintes budgétaires, diminué le nombre de contrôles en compétition qui passe de 8646 à 8229. On notera la hausse du coût unitaire des contrôles en compétition, de 127 € à 137 € (soit +8 %) qui traduit des frais fixes importants. Dont Analyses : 462.65 €
 
-- (Coût Analyse C * Nombre d’analyses C) + (Coût Analyse HC *Nombre d’analyses HC) / Nombre total d’analyses =
-
-(295.13* 8250) + (200.16 * 2021) / 10 271 = 276.44 € - Coût département des analyses non ventilé HC ou C / Nombre total d’analyses = 1 912 553,44 / 10271 = 186,21 €. Ce résultat (462.65 €) peut être obtenu également en divisant le coût total des dépenses relevant du département des analyses (4.752 M€) par le nombre d’analyses réalisées (10 271). L’indicateur 5.2 ne prend pas en compte les contrôles et analyses sur les animaux. Par cohérence avec les années précédentes, le nombre d’analyses indiqué ne comprend pas les analyses spécialisées réalisées sur les mêmes échantillons que les analyses « classiques ». Pour information, cela représente : 314 analyses IRMS, 1015 EPO (urinaires et sanguins). En revanche, sont comptabilisées les analyses de profilage (145) et de recherche de l’hormone de croissance (57), et des HBOCs (26). Bilan et prévision Le coût moyen des contrôles et analyses antidopage baisse de 1,5 % entre 2009 et 2010, il passe de 616,64 € en 2009 à 607,46 € en 2010. Cette quasi-stabilité des chiffres ne traduit pas la politique des contrôles qui a évolué en 2010. Évolution à coût constant qui se traduit par une augmentation significative du nombre de contrôles hors compétition et par une diminution du nombre de contrôles en compétition. Le coût moyen du contrôle / analyse en compétition est en hausse passant de 404,01 à 432,87, soit + 7 %. Cette hausse s’explique par des frais fixes relativement stables et un nombre de contrôles en baisse, passant de 8646 à 8229 en 2010, soit – 5 %.
+- (Coût Analyse C * Nombre d’analyses C) + (Coût Analyse HC *Nombre d’analyses HC) / Nombre total d’analyses = (295.13* 8250) + (200.16 * 2021) / 10 271 = 276.44 € - Coût département des analyses non ventilé HC ou C / Nombre total d’analyses = 1 912 553,44 / 10271 = 186,21 €. Ce résultat (462.65 €) peut être obtenu également en divisant le coût total des dépenses relevant du département des analyses (4.752 M€) par le nombre d’analyses réalisées (10 271). L’indicateur 5.2 ne prend pas en compte les contrôles et analyses sur les animaux. Par cohérence avec les années précédentes, le nombre d’analyses indiqué ne comprend pas les analyses spécialisées réalisées sur les mêmes échantillons que les analyses « classiques ». Pour information, cela représente : 314 analyses IRMS, 1015 EPO (urinaires et sanguins). En revanche, sont comptabilisées les analyses de profilage (145) et de recherche de l’hormone de croissance (57), et des HBOCs (26). Bilan et prévision Le coût moyen des contrôles et analyses antidopage baisse de 1,5 % entre 2009 et 2010, il passe de 616,64 € en 2009 à 607,46 € en 2010. Cette quasi-stabilité des chiffres ne traduit pas la politique des contrôles qui a évolué en 2010. Évolution à coût constant qui se traduit par une augmentation significative du nombre de contrôles hors compétition et par une diminution du nombre de contrôles en compétition. Le coût moyen du contrôle / analyse en compétition est en hausse passant de 404,01 à 432,87, soit + 7 %. Cette hausse s’explique par des frais fixes relativement stables et un nombre de contrôles en baisse, passant de 8646 à 8229 en 2010, soit – 5 %.
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 43 -->
@@ -1329,9 +1325,7 @@ Le montant contractuel initial de 2,8 M€ concerne deux opérations de restruct
 
 - 0,6 M€ pour l’Institut français du cheval et de l’équitation (IFCE) de Saumur, ex-École nationale d’équitation (ENE) ;
 
-- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre
-
-(Guadeloupe). Le calendrier de réalisation de l’ensemble de ces opérations a subi du retard en 2009 et 2010, mais 68 % des autorisations d’engagement devraient être mobilisées à fin 2012 ; les crédits de paiement seront mis en place au fur et à mesure de leur exécution.
+- 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Le calendrier de réalisation de l’ensemble de ces opérations a subi du retard en 2009 et 2010, mais 68 % des autorisations d’engagement devraient être mobilisées à fin 2012 ; les crédits de paiement seront mis en place au fur et à mesure de leur exécution.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
@@ -1713,9 +1707,7 @@ Les principales mesures de l’année 2012 sont :
 
 - le transfert aux CREPS de la gestion complète de leur masse salariale (726 ETP transférés, pour un montant total de 42,592 M€) ;
 
-- la poursuite du financement du plan de rénovation et de modernisation des CREPS et des écoles nationales
-
-(19,5 M€ en AE, 8,1 M€ en CP) ;
+- la poursuite du financement du plan de rénovation et de modernisation des CREPS et des écoles nationales (19,5 M€ en AE, 8,1 M€ en CP) ;
 
 - l’achèvement du redéploiement entre actions des crédits de soutien aux fédérations sportives (- 2 M€ transférés sur l’action 04 « Promotion des métiers du sport »), redéploiement entamé en LFI 2011 dans un souci de sincérité budgétaire et d’adéquation à la réalité de la gestion. ACTION n° 03 : Prévention par le sport et protection des sportifs
 
@@ -2223,9 +2215,7 @@ Les équipements sportifs susceptibles de nécessiter le concours financier du C
 
 3) Équipements de sports de nature :
 
-- un effort en faveur des équipements sportifs pour le développement des sports de nature est prévu en Limousin
-
-(1,75 M€) et dans le bassin de la Loire (0,5 M€) ;
+- un effort en faveur des équipements sportifs pour le développement des sports de nature est prévu en Limousin (1,75 M€) et dans le bassin de la Loire (0,5 M€) ;
 
 - dans le massif alpin, l’effort de modernisation des refuges de montagne sera accompagné.
 

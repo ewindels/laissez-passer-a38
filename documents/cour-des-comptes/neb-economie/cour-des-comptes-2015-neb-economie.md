@@ -117,7 +117,7 @@ dépenses d’intervention dépenses d’investissement dépenses d’opération
 
 #### Principaux opérateurs :
 
-#### • Business France • Agence nationale des fréquences • Institut national de la propriété industrielle
+- Business France • Agence nationale des fréquences • Institut national de la propriété industrielle
 
 #### Plafonds d'emploi et exécution en ETPT pour l’État et ses opérateurs :
 
@@ -344,7 +344,8 @@ En LFI 2015, l’architecture du programme 134 intègre les principales évoluti
 
 - le transfert de deux opérateurs vers d’autres programmes :
 
-• Atout France, dont la subvention pour charges de service public16 (SCSP) est désormais portée par le programme 185 – Action extérieure de l’Etat du ministère des affaires étrangères et du développement international, qui a repris en 2014 des compétences en matière de tourisme international ; • le Laboratoire national d’essais (LNE) est désormais porté par le programme 192 – Recherche et enseignement supérieur. Les dotations correspondantes sont transférées dans cette perspective, à hauteur de 10,2 M€ en HT2 et 290 ETPT ;
+- Atout France, dont la subvention pour charges de service public16 (SCSP) est désormais portée par le programme 185 – Action extérieure de l’Etat du ministère des affaires étrangères et du développement international, qui a repris en 2014 des compétences en matière de tourisme international ;
+- le Laboratoire national d’essais (LNE) est désormais porté par le programme 192 – Recherche et enseignement supérieur. Les dotations correspondantes sont transférées dans cette perspective, à hauteur de 10,2 M€ en HT2 et 290 ETPT ;
 
 - la création d’un nouvel opérateur, Business France, par regroupement d’Ubifrance et de l’agence française pour les investissements internationaux (AFII), par ordonnance n°2014-1555 du 22 décembre 2014. Comme l’ont souligné les débats à l’assemblée nationale dans le cadre du PLF 2015, le placement du portefeuille du commerce extérieur sous l’égide du ministre des affaires étrangères, tout en positionnant l’opérateur Business France chargé du développement économique à l’international au sein du programme 134, confère « une organisation budgétaire peu lisible ». Cette situation est susceptible de poser des problèmes de cohérence dans la conduite des politiques correspondantes ;
 
@@ -574,13 +575,9 @@ En fin d’année, le programme 343 a fait l’objet de mouvements à solde nul 
 
 Ces mouvements n’ont pas fait l’objet d’une information suffisamment transparente et explicite du Parlement lors de la procédure budgétaire : s’agissant d’un mouvement à solde nul, leur impact sur le programme 343 n’est pas mentionné en LFR et les mouvements de crédits sur le programme 731 laissent penser qu’il s’agit d’un redéploiement interne des ressources du CAS PFE. Cette situation appelle deux observations :
 
-• l’ouverture de 800 M€ sur le CAS PFE aurait dû avoir pour
+- l’ouverture de 800 M€ sur le CAS PFE aurait dû avoir pour contrepartie une modification de ses prévisions de recettes, ce qui aurait permis d’expliciter dans la motivation du mouvement inscrit en LFR le versement reçu du budget général (et non une annulation de dépenses) ;
 
-contrepartie une modification de ses prévisions de recettes, ce qui aurait permis d’expliciter dans la motivation du mouvement inscrit en LFR le versement reçu du budget général (et non une annulation de dépenses) ;
-
-• ce redéploiement implique une modification substantielle de
-
-l’autorisation parlementaire relative au PIA puisque la finalité de la plupart des actions et la nature des crédits sont clairement différentes. Il était donc nécessaire d’inscrire en loi de finances l’annulation des crédits concernés sur le programme 343 et les ouvertures correspondantes sur les programmes pertinents avant de procéder au versement sur le CAS PFE37.
+- ce redéploiement implique une modification substantielle de l’autorisation parlementaire relative au PIA puisque la finalité de la plupart des actions et la nature des crédits sont clairement différentes. Il était donc nécessaire d’inscrire en loi de finances l’annulation des crédits concernés sur le programme 343 et les ouvertures correspondantes sur les programmes pertinents avant de procéder au versement sur le CAS PFE37.
 
 La Cour a déjà eu l’occasion de rappeler38 que la transparence des redéploiements était une contrepartie nécessaire à la souplesse de l’affectation des crédits du PIA aux opérations et aux opérateurs, permise par sa gestion extrabudgétaire du PIA.
 
@@ -636,26 +633,18 @@ Source : Cour des comptes, d’après données CBCM
 
 L’exécution budgétaire 2015 (en CP) de la mission Économie s’articule autour de quatre grands types de dépenses :
 
-• les crédits de personnel (titre 2), représentant 57 % du budget de la
-
-mission (contre 40,3% au niveau du budget général de l’Etat en 2014), sont stables par rapport à 2014 (-1 M€ soit -0,1%) et inférieurs à la LFI
+- les crédits de personnel (titre 2), représentant 57 % du budget de la mission (contre 40,3% au niveau du budget général de l’Etat en 2014), sont stables par rapport à 2014 (-1 M€ soit -0,1%) et inférieurs à la LFI
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 27 -->
 
 2015 (-2,4 %) du fait d’une légère surestimation des besoins sur les programmes 134 et 220 ;
 
-• les crédits de fonctionnement (titre 3) représentent 33% du budget de la
+- les crédits de fonctionnement (titre 3) représentent 33% du budget de la mission et continuent à diminuer légèrement (-7 M€ soit -1,2% après - 2,4% l’année dernière)39. Les évolutions sont toutefois contrastées entre les programmes (diminution sensible sur le programme 305, légère augmentation sur le programme 134 et stabilité sur le programme 220). Ces crédits de fonctionnement, plus importants au sein de la mission Économie qu’au niveau de l’Etat (16,5 % des dépenses du budget général de l’Etat en 2014), constituent de fait un enjeu significatif ;
 
-mission et continuent à diminuer légèrement (-7 M€ soit -1,2% après - 2,4% l’année dernière)39. Les évolutions sont toutefois contrastées entre les programmes (diminution sensible sur le programme 305, légère augmentation sur le programme 134 et stabilité sur le programme 220). Ces crédits de fonctionnement, plus importants au sein de la mission Économie qu’au niveau de l’Etat (16,5 % des dépenses du budget général de l’Etat en 2014), constituent de fait un enjeu significatif ;
+- les dépenses d’investissement, essentiellement concentrées sur le programme 220, restent peu significatives (2,48 M€, soit 0,1% des dépenses de la mission) ;
 
-• les dépenses d’investissement, essentiellement concentrées sur le
-
-programme 220, restent peu significatives (2,48 M€, soit 0,1% des dépenses de la mission) ;
-
-• les dépenses d’intervention (titre 6) diminuent également sensiblement
-
-(-30 M€, soit -8,7% par rapport à 2014) et représentent 10% des dépenses de la mission (mais 20% hors retraitement). Essentiellement concentrées sur le programme 134, elles sont partiellement discrétionnaires, ce qui en fait un enjeu essentiel en termes de maîtrise des dépenses publiques
+- les dépenses d’intervention (titre 6) diminuent également sensiblement (-30 M€, soit -8,7% par rapport à 2014) et représentent 10% des dépenses de la mission (mais 20% hors retraitement). Essentiellement concentrées sur le programme 134, elles sont partiellement discrétionnaires, ce qui en fait un enjeu essentiel en termes de maîtrise des dépenses publiques
 
 L’analyse des dépenses par titre montre la forte hétérogénéité de la mission Économie. Si le programme 134 est, à certains égards, un programme d’intervention (31,8% des CP en 2015) donc relativement « discrétionnaire », le programme 220 est très largement rigidifié par les dépenses de personnel (81% du programme, en légère diminution), le programme 305 étant pour sa part plutôt structuré sur les dépenses de fonctionnement (67% des dépenses), qui recouvrent en fait les rémunérations de la Banque de France, et sont de ce fait également assez rigides. Au global, cette mission reste essentiellement structurée par des dépenses de titre 2, ce qui la rigidifie et fait peser davantage la contrainte sur les programmes avec une part plus importante de fonctionnement ou d’intervention (notamment le programme 134).
 
@@ -933,17 +922,11 @@ Ces organismes restent toutefois en forte tension compte tenu de l’extension p
 
 Sur le programme 220, les dépenses de fonctionnement augmentent à la fois par rapport à la LFI 2015, en raison du rattachement des fonds de concours et attributions de produits en cours de gestion, et, dans une moindre mesure, par rapport à l’exécution 2014, du fait du nouveau bail de Metz et de dépenses informatiques reportées de 2014 à 2015. L’INSEE a, malgré cette tendance générale, engagé certains efforts :
 
-• Sur les loyers, qui représentent 33% des crédits de titre 3 en LFI 2015
+- Sur les loyers, qui représentent 33% des crédits de titre 3 en LFI 2015 et 26% des crédits de titre 3 consommés, le partage de locaux avec d’autres services de l’État et la renégociation des baux privés ont permis de baisser les dépenses de 0,9 M€, malgré les indexations et l’implémentation messine supplémentaire.
 
-et 26% des crédits de titre 3 consommés, le partage de locaux avec d’autres services de l’État et la renégociation des baux privés ont permis de baisser les dépenses de 0,9 M€, malgré les indexations et l’implémentation messine supplémentaire.
+- Sur les frais de déplacements, second poste de dépenses de fonctionnement, une action volontariste a permis de limiter l’augmentation à 0,6 M€ entre 2014 et 2015, malgré les déplacements supplémentaires induits par la préparation de la réforme territoriale.
 
-• Sur les frais de déplacements, second poste de dépenses de
-
-fonctionnement, une action volontariste a permis de limiter l’augmentation à 0,6 M€ entre 2014 et 2015, malgré les déplacements supplémentaires induits par la préparation de la réforme territoriale.
-
-• Enfin, une politique d’achat très stricte avec l’établissement de normes,
-
-règles et objectifs de réduction des dépenses devra permettre de prolonger les économies.
+- Enfin, une politique d’achat très stricte avec l’établissement de normes, règles et objectifs de réduction des dépenses devra permettre de prolonger les économies.
 
 Sur le programme 305, les dépenses de fonctionnement constituent l’enjeu majeur. Elles représentent 313,99 M€ ouverts en LFI52 2015, consommés à hauteur de 304,98 M€ en AE et 304,69 M€ en CP53, principalement structurés autour de trois enjeux54 : les crédits alloués à la Banque de France, les crédits alloués aux instituts d’émission d’outre-mer et le fonctionnement des services économiques à l’étranger.
 
@@ -1013,17 +996,11 @@ Source : Cour des comptes, d’après CBCM et PLF 2016
 
 Sur le programme 134, quatre postes sont plus particulièrement significatifs et dépassent les 15 M€ : dotations en faveur de l’activité garantie de Bpifrance (23 M€ en 2015 contre 21,3 M€ en 2014), les subventions du FISAC (12,3 M€ contre 21,3 M€ en 2014), les subventions aux centres techniques industriels (17,4 M€ contre 19,1 M€ en 2014 et 23,7 M€ en 2012) et les subventions à la politique industrielle (30,0 M€ contre 35,2 M€ en 2014). L’analyse des dépenses d’intervention appelle quatre commentaires :
 
-##### • Des dépenses quasi-exclusivement discrétionnaires, la seule dépense
+- Des dépenses quasi-exclusivement discrétionnaires, la seule dépense de guichet étant « l’aide au départ des commerçants et artisans » (8,2 M€, en hausse de 1,5 M€), dispositif désormais supprimé à compter du 1er janvier 2015 mais dont il subsiste un stock de dossiers à apurer ;
 
-de guichet étant « l’aide au départ des commerçants et artisans » (8,2 M€, en hausse de 1,5 M€), dispositif désormais supprimé à compter du 1er janvier 2015 mais dont il subsiste un stock de dossiers à apurer ;
+- Un léger effort de suppression de dispositifs : la suppression de la dotation au comité professionnel de la distribution des carburants (-2,9 M€ de baisse) et l’extinction progressive de l’aide au départ (même si la traduction financière se fera surtout sentir les prochaines années) s’inscrivent dans cette perspective58 ;
 
-##### • Un léger effort de suppression de dispositifs : la suppression de la
-
-dotation au comité professionnel de la distribution des carburants (-2,9 M€ de baisse) et l’extinction progressive de l’aide au départ (même si la traduction financière se fera surtout sentir les prochaines années) s’inscrivent dans cette perspective58 ;
-
-##### • Une rationalisation trop partielle d’autres dispositifs qui traduit
-
-davantage une logique de rabot qu’un véritable choix dans les dispositifs à maintenir. Le FISAC est ainsi préservé, mais fortement revu à la baisse (-63% en CP), suscitant de nombreuses interrogations (le rapporteur du budget elle-même s’interroge sur la nécessité de conserver ce dispositif et, le cas échéant, le maintenir au niveau régional ou national) ; les CTI voient leurs subventions se réduire grâce à l’instauration d’une TFA pour l’ITERG59 et le CTIF60, sans qu’une véritable stratégie ne soit clairement affichée en termes de financements (généralisation de la TFA ou maintien de certaines dotations budgétaires61) ; la relative maîtrise des subventions aux mouvements consuméristes s’inscrit également dans cette logique de rabot, les subventions diminuant mais sans s’inscrire, là encore, dans le cadre d’une véritable stratégie ; les subventions à la politique industrielle (gouvernance des pôles de compétitivité, actions collectives) voient enfin leurs crédits diminuer de 7 M€ par rapport à la LFI, et de 4 9% par rapport à 2014 pour la partie pilotée par les DIRECCTE62. De manière générale, comme le montre le tableau en annexe 2, les réductions importantes sur de nombreux dispositifs doivent amener la mission à se poser la question de la survie de tels dispositifs singulièrement amoindris, notamment ceux avec une taille sous critique63.
+- Une rationalisation trop partielle d’autres dispositifs qui traduit davantage une logique de rabot qu’un véritable choix dans les dispositifs à maintenir. Le FISAC est ainsi préservé, mais fortement revu à la baisse (-63% en CP), suscitant de nombreuses interrogations (le rapporteur du budget elle-même s’interroge sur la nécessité de conserver ce dispositif et, le cas échéant, le maintenir au niveau régional ou national) ; les CTI voient leurs subventions se réduire grâce à l’instauration d’une TFA pour l’ITERG59 et le CTIF60, sans qu’une véritable stratégie ne soit clairement affichée en termes de financements (généralisation de la TFA ou maintien de certaines dotations budgétaires61) ; la relative maîtrise des subventions aux mouvements consuméristes s’inscrit également dans cette logique de rabot, les subventions diminuant mais sans s’inscrire, là encore, dans le cadre d’une véritable stratégie ; les subventions à la politique industrielle (gouvernance des pôles de compétitivité, actions collectives) voient enfin leurs crédits diminuer de 7 M€ par rapport à la LFI, et de 4 9% par rapport à 2014 pour la partie pilotée par les DIRECCTE62. De manière générale, comme le montre le tableau en annexe 2, les réductions importantes sur de nombreux dispositifs doivent amener la mission à se poser la question de la survie de tels dispositifs singulièrement amoindris, notamment ceux avec une taille sous critique63.
 
 [^57]: 57 Après retraitements : hors PIA et hors aides à la presse. 58 Dans une moindre mesure, les lignes consacrées aux actions collectives des DIRECCTE, aux CPER et à la contractualisation régionale en matière de tourisme ont également été supprimés.
 
@@ -1051,7 +1028,7 @@ Fortement critiqué tant par la Cour des comptes que par l’Inspection des fina
 
 Il est encore trop tôt pour avoir un bilan de cette réforme mise en œuvre au 2nd semestre 2015. Une attention particulière devra, par ailleurs, être portée à l’évolution du niveau de trésorerie au RSI.
 
-##### • Le cas particulier d’aide à la presse : cette subvention de 130 M€ en
+- Le cas particulier d’aide à la presse : cette subvention de 130 M€ en
 
 2015 (100 M€ en 2014) recouvre la compensation par l’État des surcoûts de la mission de service public de transport postal de La Poste. Initialement portée par le programme 180 – Presse, cette subvention, qui ne s’inscrit pas véritablement dans les missions de la mission Économie, avait été transférée en 2013 puis maintenue sur le programme 134 contrairement aux recommandations de la Cour. Le protocole d’accord État - La Poste du 23 juillet 2008 ayant pris fin en 2015, il a été décidé que l’évolution des tarifs et de la compensation budgétaire serait désormais arrêtée par l’Etat, qui assumera ainsi ses prérogatives tarifaires et budgétaires. Même si le transport et la distribution de la presse font partie des missions de service public et d’intérêt général de La Poste et appellent, à ce titre, une compensation de l’Etat dont le niveau est souvent lié à des engagements pluriannuels, cette dépense est identifiée comme une dépense discrétionnaire. La baisse de cette subvention sur la gestion  2015 et la fin de la convention pluriannuelle liant l’Etat avec La Poste s’inscrivent dans cette perspective. Cette subvention pose au bilan la double question de son positionnement budgétaire (sur le programme 134, sans doute moins pertinent que le programme 180) et sur son montant ; il serait souhaitable de remettre à plat l’ensemble des aides à la presse, pour apprécier leur véritable efficience et les adapter en conséquence, ce qui n’est pas possible à partir du programme 134.
 
@@ -1329,17 +1306,13 @@ Hors CICE, les dépenses fiscales de la mission étaient estimées au moment du 
 
 5,2 % par rapport à l’exécution 2014. Cette augmentation est notamment due à trois mesures :
 
-##### • la mesure fiscale en faveur de l’investissement dans les entreprises
+- la mesure fiscale en faveur de l’investissement dans les entreprises créée en cours d’année par la « loi Macron » précitée (+ 350 M€)91, dont l’impact devrait encore augmenter en 2016 du fait de l’extension de son champ92 ;
 
-créée en cours d’année par la « loi Macron » précitée (+ 350 M€)91, dont l’impact devrait encore augmenter en 2016 du fait de l’extension de son champ92 ;
-
-##### • la réduction d’impôt au titre des investissements au capital des
+- la réduction d’impôt au titre des investissements au capital des
 
 PME93 (+ 152 M€ par rapport à la prévision), qui augmente significativement depuis 2014 ;
 
-##### • l’exonération des cessions temporaires de titres (+ 280 M€ par rapport
-
-à la prévision)94.
+- l’exonération des cessions temporaires de titres (+ 280 M€ par rapport à la prévision)94.
 
 Ces augmentations très significatives ne sont pas compensées par la baisse des dépenses fiscales liées au taux de TVA réduit pour les ventes à consommer sur place et la fourniture de logement dans les hôtels95 (respectivement -180 M€ et -30 M€ par rapport aux prévisions) et à l’exonération partielle des titres détenus par les salariés et les mandataires sociaux ou objets d’un engagement collectif de conservation96 (respectivement -125 M€ et -70 M€ par rapport aux prévisions).
 
@@ -1360,17 +1333,11 @@ Créé par l’article 66 de la loi de finances rectificative pour 2012, le CICE
 
 Les estimations successives de la dépense fiscale due au CICE se sont heurtées à d’importantes difficultés, liées aux modalités de ce dispositif complexe et qui concernaient :
 
-• le chiffrage de l’assiette et du montant de la créance théorique associée,
+- le chiffrage de l’assiette et du montant de la créance théorique associée, les premières estimations de l’assiette fournies par l’ACOSS n’ayant pu se baser sur des données stabilisées et complètes pour l’année 2013 et ayant intégré un certain nombre d’hypothèses qui se sont avérées maximalistes concernant les entreprises pouvant bénéficier du CICE et les salaires concernés ;
 
-les premières estimations de l’assiette fournies par l’ACOSS n’ayant pu se baser sur des données stabilisées et complètes pour l’année 2013 et ayant intégré un certain nombre d’hypothèses qui se sont avérées maximalistes concernant les entreprises pouvant bénéficier du CICE et les salaires concernés ;
+- la différence entre créance théorique et créance fiscale déclarée, compte tenu des clôtures de comptes parfois tardives des entreprises et du fait que certaines entreprises n’avaient pas déclaré en 2014 leur créance au titre de 2013, soit par méconnaissance du dispositif, soit volontairement ;
 
-• la différence entre créance théorique et créance fiscale déclarée,
-
-compte tenu des clôtures de comptes parfois tardives des entreprises et du fait que certaines entreprises n’avaient pas déclaré en 2014 leur créance au titre de 2013, soit par méconnaissance du dispositif, soit volontairement ;
-
-• le comportement des entreprises pour la consommation de leur créance,
-
-puisqu’elles peuvent en reporter l’imputation sur 3 ans.
+- le comportement des entreprises pour la consommation de leur créance, puisqu’elles peuvent en reporter l’imputation sur 3 ans.
 
 [^97]: 97 Inspection générale des finances. Pour des aides simples et efficaces au service de la compétitivité. Rapport n° 2013-M-016-02. 96 p. Juin 2013. 98 13 sur le programme 134 et 1 sur le programme 305, qui est en outre jugée non-conforme au cadre européen. Les mesures visées sont les mesures n°120131, 110228, 210312, 110245, 230203, 320108, 520209, 140126, 530211, 320134, 120301. 99 Somme des dernières estimations connues, lorsqu’elles existent.
 
@@ -1393,13 +1360,9 @@ D’abord largement surestimées dans le PLF 2014, les évaluations ont été re
 
 Plusieurs évolutions ont progressivement été apportées aux estimations :
 
-• pour le PAP 2015, les prévisions d’évolution moyenne des salaires
+- pour le PAP 2015, les prévisions d’évolution moyenne des salaires entre 2011 et 2013 ont été revues à la baisse (en volume et en valeur) et le champ des entreprises et des salaires concernés par le CICE a été précisé, notamment en ce qui concerne les associations, la MSA et les salaires des gérants et des stagiaires. En outre, la chronique de consommation des créances a été revue pour tenir compte du comportement des entreprises, qui peuvent imputer en priorité d’autres crédits d’impôt, ce qui conduit à reporter une part significative de l’imputation du CICE en année N+2100 ;
 
-entre 2011 et 2013 ont été revues à la baisse (en volume et en valeur) et le champ des entreprises et des salaires concernés par le CICE a été précisé, notamment en ce qui concerne les associations, la MSA et les salaires des gérants et des stagiaires. En outre, la chronique de consommation des créances a été revue pour tenir compte du comportement des entreprises, qui peuvent imputer en priorité d’autres crédits d’impôt, ce qui conduit à reporter une part significative de l’imputation du CICE en année N+2100 ;
-
-• pour le PAP 2016, l’estimation du coût du CICE en 2015 a été revue à
-
-la hausse car la montée en puissance du dispositif est plus rapide qu’anticipé : le taux de recours au CICE a progressé, le rythme de déclaration des créances s’est accéléré et la chronique doit désormais tenir compte de la possibilité d’imputer le CICE sur les acomptes d’IS (ce qui représente un montant estimé à 1 Md€ pour 2015)101.
+- pour le PAP 2016, l’estimation du coût du CICE en 2015 a été revue à la hausse car la montée en puissance du dispositif est plus rapide qu’anticipé : le taux de recours au CICE a progressé, le rythme de déclaration des créances s’est accéléré et la chronique doit désormais tenir compte de la possibilité d’imputer le CICE sur les acomptes d’IS (ce qui représente un montant estimé à 1 Md€ pour 2015)101.
 
 [^100]: 100 Les hypothèses sous-jacentes au PAP 2016, illustrées dans le graphique ci-dessous, sont que l’imputation sur l’IR est totale en année N+1 et que l’imputation sur l’IS se répartit entre les années N+1 (56 à 59 %), N+2 (13 à 16 %) et N+4 (26 à 29 %), le reliquat (environ 1 à 2 %) étant restitué en année N+5. 101 L’administration fiscale a autorisé début 2015 l’imputation des créances reportées des exercices précédents sur les acomptes versés au titre de l’exercice suivant.
 
@@ -1621,20 +1584,16 @@ Le programme 343 induit un fort risque à court et à long terme. Initialement p
 
 Au-delà, trois incertitudes majeures subsistent :
 
-• rien ne garantit que la chronique en AE, telle qu’elle a été révisée fin
+- rien ne garantit que la chronique en AE, telle qu’elle a été révisée fin
 
 2015, ne devra pas être à nouveau revue ;
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-•  le montant total du plan pourrait être significativement supérieur à la
+- le montant total du plan pourrait être significativement supérieur à la prévision actuelle116. En effet, les différentes évaluations des investissements nécessaires au déploiement d’un réseau très haut débit sur l’ensemble du territoire sont, pour la plupart, plus élevées que celles qui sous-tendent le dimensionnement du programme 343. Ainsi, la mission Champsaur de décembre 2014117 a évalué à 34,8 Md€ l’investissement total, ce qui, en retenant les mêmes hypothèses de financement de l’Etat, conduirait à devoir abonder le programme 343 de 2,7 Md€ supplémentaires d’ici à 2022, soit une augmentation de 112 % ;
 
-prévision actuelle116. En effet, les différentes évaluations des investissements nécessaires au déploiement d’un réseau très haut débit sur l’ensemble du territoire sont, pour la plupart, plus élevées que celles qui sous-tendent le dimensionnement du programme 343. Ainsi, la mission Champsaur de décembre 2014117 a évalué à 34,8 Md€ l’investissement total, ce qui, en retenant les mêmes hypothèses de financement de l’Etat, conduirait à devoir abonder le programme 343 de 2,7 Md€ supplémentaires d’ici à 2022, soit une augmentation de 112 % ;
-
-• la chronique en CP reste à ce stade très hypothétique. Elle sera
-
-dépendante du rythme de conduite des projets, sur lequel très peu de retour d’expérience est disponible.
+- la chronique en CP reste à ce stade très hypothétique. Elle sera dépendante du rythme de conduite des projets, sur lequel très peu de retour d’expérience est disponible.
 
 Compte tenu du montant important du plan et des incertitudes sous-jacentes, il apparaît nécessaire qu’il fasse l’objet d’un suivi spécifique permettant de confronter les prévisions aux réalisations et de mettre à jour les chroniques et montants prévisionnels.
 
@@ -1770,13 +1729,13 @@ Il conviendrait donc que le ministère mène une réflexion sur l’architecture
 
 ### 4.1 Le suivi des recommandations formulées au titre de 2014
 
-• Recommandation n°1 : Redéfinir les orientations stratégiques de la mission et en stabiliser en conséquence le périmètre pour lui donner une cohérence et une unité : l’aide au transport de presse devrait notamment être retransférée au programme 180 – Presse.
+- Recommandation n°1 : Redéfinir les orientations stratégiques de la mission et en stabiliser en conséquence le périmètre pour lui donner une cohérence et une unité : l’aide au transport de presse devrait notamment être retransférée au programme 180 – Presse.
 
 Mise en œuvre incomplète : Le périmètre de la mission a été à nouveau modifié en 2015 (transferts d’Atout France et du LNE, création du programme 343,…) et l’aide au transport de presse reste portée par le programme 134. L’instabilité du rattachement des politiques du tourisme ou du développement économique (à la fois l’action économique à l’international mais également celle de Bpifrance) ne contribuent, de la même façon, pas à la stabilité de la mission. La question de l’évolution de la SCSP de Business France peut également être posée.
 
 On peut toutefois noter favorablement à ce stade le fait que le périmètre de la mission est plus stable en 2016, les changements de périmètre étant a priori limités à des transferts de crédits depuis le programme 304 (+ 4,4 M€)131 et d’emplois depuis les programmes 129 et 218 (+ 46 ETPT)132. Le responsable de programme a prévu par ailleurs de poursuivre en 2016 la rationalisation du programme 134 en réduisant le nombre de BOP (de 13 à 10) et d’UO (de 105 à 77).
 
-• Recommandation n°2 : Redonner un caractère contraignant aux différentes normes en matière de personnel, en abaissant notamment les plafonds d’emplois pour les mettre en conformité avec les besoins réels des différents programmes de la mission.
+- Recommandation n°2 : Redonner un caractère contraignant aux différentes normes en matière de personnel, en abaissant notamment les plafonds d’emplois pour les mettre en conformité avec les besoins réels des différents programmes de la mission.
 
 Mise en œuvre en cours : Cette recommandation a été suivie à l’occasion de l’élaboration du PLF 2016. Les plafonds d’emploi des programmes ont été abaissés afin de réduire l’écart entre le plafond d’emplois et les besoins réels des programmes : -14 ETPT sur le programme 134 (soit 10% de l’écart entre LFI et exécution en 2015), -69 ETPT sur le programme 220 (37 %) et -49 ETPT sur le programme 305
 
@@ -1787,13 +1746,13 @@ Mise en œuvre en cours : Cette recommandation a été suivie à l’occasion de
 
 (53 %). Il reste toutefois des marges qu’il conviendra d’apprécier sur l’exécution 2016.
 
-• Recommandation n°3 : A partir des objectifs stratégiques, renforcer la cohérence du dispositif de pilotage depuis la définition des risques en amont (cartographie des risques), la formalisation d’indicateurs réellement mesurables et représentatifs des objectifs  avec des cibles précises et ambitieuses jusqu’au dispositif d’animation et de remontée vers les responsables de programme et de la mission. Ce dispositif doit couvrir l’ensemble des acteurs (grandes directions, opérateurs, AAI).
+- Recommandation n°3 : A partir des objectifs stratégiques, renforcer la cohérence du dispositif de pilotage depuis la définition des risques en amont (cartographie des risques), la formalisation d’indicateurs réellement mesurables et représentatifs des objectifs avec des cibles précises et ambitieuses jusqu’au dispositif d’animation et de remontée vers les responsables de programme et de la mission. Ce dispositif doit couvrir l’ensemble des acteurs (grandes directions, opérateurs, AAI).
 
 Mise en œuvre en cours : un effort de cohérence a été partiellement réalisé en 2015. Une charte de gestion a été validée, un plan d’actions ministériel pour le pilotage des opérateurs et autres organismes contrôlés par l’Etat a été validé et est mis en œuvre à compter de 2016, les opérateurs ont réalisé d’importants efforts, le programme 134 a singulièrement réduit et simplifié ses indicateurs.
 
 Plusieurs difficultés subsistent toutefois : de nombreux indicateurs ne correspondent pas aux attendus en termes de précision des cibles, d’auditabilité et de représentativité des enjeux ; le dispositif de pilotage est en cours de consolidation mais peut et doit progresser dans la précision et le suivi des documents stratégiques, en s’appuyant sur les conseils de pilotage et la charte de gestion.
 
-• Recommandation n°4 : Identifier plus clairement les marges de manœuvre budgétaires à moyen terme sur l’ensemble de la mission, en fixant des cibles d’économies à atteindre, à échéance pluriannuelle et sur l’ensemble des postes de dépense (dépenses immobilières, subventions aux associations, SCSP, opérateurs, ….). Une attention particulière devra être apportée aux dépenses fiscales, en anticipant dès maintenant la suppression des dispositifs jugés inefficaces, en proposant un chiffrage des dépenses fiscales liées à la taxe sur les transactions financières et en fiabilisant celui du CICE.
+- Recommandation n°4 : Identifier plus clairement les marges de manœuvre budgétaires à moyen terme sur l’ensemble de la mission, en fixant des cibles d’économies à atteindre, à échéance pluriannuelle et sur l’ensemble des postes de dépense (dépenses immobilières, subventions aux associations, SCSP, opérateurs, ….). Une attention particulière devra être apportée aux dépenses fiscales, en anticipant dès maintenant la suppression des dispositifs jugés inefficaces, en proposant un chiffrage des dépenses fiscales liées à la taxe sur les transactions financières et en fiabilisant celui du CICE.
 
 Mise en œuvre incomplète : De nets progrès ont été réalisés sur le chiffrage du CICE et, dans une certaine mesure, sur les exonérations de TTF, mais pas pour les autres dépenses fiscales, ce qui pose une vraie difficulté compte tenu du poids des dépenses fiscales par rapport aux crédits budgétaires sur le périmètre de la mission.
 

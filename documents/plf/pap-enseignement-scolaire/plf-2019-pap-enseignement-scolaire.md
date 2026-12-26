@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -211,9 +214,7 @@ Sur les temps scolaire, périscolaire et extrascolaire, quatre axes sont poursui
 
 - Une campagne ambitieuse de mobilisation pluriannuelle en faveur du livre et de la lecture, pour susciter l'envie de lire chez les enfants et les jeunes, a été lancée. Cette mobilisation s'inscrit dans le cadre de la priorité donnée à la maîtrise des savoirs fondamentaux. À ce titre, l'opération "Un livre pour les vacances", expérimentée en 2017 dans trois académies, a été généralisée pour tous les élèves de CM2 au mois de juin 2018. De même, les bibliothèques scolaires les plus éloignées de l’offre culturelle font l’objet d’une rénovation.
 
-- Le développement de la pratique musicale passe par la création d’une chorale dans chaque école et chaque
-
-collège à l'horizon 2019. Cette ambition prend appui, au collège, sur la création d’un enseignement facultatif de chant choral à la rentrée 2018. Les chartes de chant choral vont permettre de déployer une politique territoriale pour financer des projets de chorale, des formations pour les professeurs et la composition de nouveaux répertoires.
+- Le développement de la pratique musicale passe par la création d’une chorale dans chaque école et chaque collège à l'horizon 2019. Cette ambition prend appui, au collège, sur la création d’un enseignement facultatif de chant choral à la rentrée 2018. Les chartes de chant choral vont permettre de déployer une politique territoriale pour financer des projets de chorale, des formations pour les professeurs et la composition de nouveaux répertoires.
 
 - La pratique théâtrale est dynamisée par la création d’un enseignement d’éloquence d’une demi-heure par semaine pour les élèves de 3ème.
 
@@ -10560,9 +10561,7 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 € en
 
 - aux paiements au titre de la protection fonctionnelle (article 11 de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires) ;
 
-- à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante
-
-(FIVA).
+- à l’indemnisation des victimes de l’amiante, par le biais de versements au fonds d’indemnisation des victimes de l’amiante (FIVA).
 
 <!-- p. 313 -->
 <!-- entete-page: PLF 2019 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 313 -->
@@ -10586,9 +10585,7 @@ Cette action regroupe :
 
 - les crédits de formation professionnelle et d’actions de promotion au titre, d’une part, des échanges d’élèves dans le cadre de conventions internationales et, d’autre part, des affaires européennes, internationales et de coopération (francophonie…) ;
 
-- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération
-
-(DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers ;
+- les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération (DREIC), qui coordonne le développement des échanges et de la coopération avec les systèmes scolaires, universitaires et de recherche étrangers ;
 
 - la subvention pour charge de service public du Centre international d’études pédagogiques (CIEP) qui, en tant qu’opérateur du programme, contribue à la mise en œuvre des programmes de coopération en matière d’éducation, assure la formation et le perfectionnement des spécialistes de l’enseignement du français langue étrangère (FLE) et favorise le développement des échanges pédagogiques internationaux. Une description détaillée de ses missions et de son budget est présentée dans la partie « Opérateurs » du présent programme ;
 
@@ -10681,7 +10678,7 @@ Un montant de 2 203 543 € en AE et en CP est prévu pour financer les subventi
 
 - soutien à la structuration de l’offre technique et professionnelle de pays partenaires (Afrique subsaharienne).
 
-### – La représentation de la France dans les instances européennes et internationales multilatérales et lapromotion du système éducatif par des contributions aux activités :
+- La représentation de la France dans les instances européennes et internationales multilatérales et lapromotion du système éducatif par des contributions aux activités :
 
 - de l’OCDE via les programmes PISA et INES WP (INdicators of Educational Systems Working Party), indicateurs de l’éducation ;
 
@@ -11128,7 +11125,7 @@ Les dépenses relatives à la téléphonie sur IP (Internet Protocol) de l’ens
 
 ### 3/ Dépenses d’immobilier : 48 919 738 € en AE et 66 722 877 € en CP
 
-### – Loyers : 21 696 837 € en AE et 36 393 930 € en CP
+### Loyers : 21 696 837 € en AE et 36 393 930 € en CP
 
 <!-- tableau id=p325-t243 pages=325 -->
 – Loyers : 21 696 837 € en AE et 36 393 930 € en CP
@@ -11146,7 +11143,7 @@ La budgétisation en AE est différente de celle en CP, en raison de la comptabi
 
 Les prévisions 2019 intègrent des économies réalisées par l’abandon de surfaces locatives pour des relogements, soit en domanial soit en locatif, dans des locaux moins onéreux. De plus, certains baux seront potentiellement résiliés en 2019 en fonction des orientations gouvernementales (fermeture de certains CIO) et la renégociation de baux significatifs avec la DIE devrait permettre de réaliser des économies non négligeables.
 
-### – Fonctionnement immobilier : 27 222 901 € en AE et 30 328 947 € en CP
+- Fonctionnement immobilier : 27 222 901 € en AE et 30 328 947 € en CP
 
 <!-- tableau id=p325-t492 pages=325 -->
 – Fonctionnement immobilier : 27 222 901 € en AE et 30 328 947 € en CP
@@ -11185,7 +11182,7 @@ Les ressources prévues en 2019 doivent permettre :
 
 - de garantir le fonctionnement des infrastructures et la poursuite de la démarche de rationalisation de l’exploitation.
 
-### – Les grands projets informatiques : 53 979 430 M€ en AE et 58 091 830 M€ en CP
+- Les grands projets informatiques : 53 979 430 M€ en AE et 58 091 830 M€ en CP
 
 <!-- tableau id=p326-t280 pages=326 -->
 – Les grands projets informatiques : 53 979 430 M€ en AE et 58 091 830 M€ en CP
@@ -11371,7 +11368,7 @@ Les pistes de mutualisation identifiées sont :
 
 - les équipements d’infrastructures : la migration des applications vers une infrastructure informatique en nuage sera de nature à faciliter les mutualisations.
 
-### – Le numérique pour l’éducation : 13 280 000 € en AE et CP
+### Le numérique pour l’éducation : 13 280 000 € en AE et CP
 
 <!-- tableau id=p331-t317 pages=331 -->
 – Le numérique pour l’éducation : 13 280 000 € en AE et CP
@@ -12645,7 +12642,7 @@ Ces moyens se répartissent en :
 
 - Moyens d’appui et de modernisation du système d’enseignement public (5 136 500 € en hors titre 2) : financement de l’établissement public national de Rambouillet, moyens attribués aux établissements nationaux pour l’appui aux EPLEFPA et la modernisation du système d’information de l’enseignement agricole. Sont également concernés les moyens de fonctionnement, d’équipement et de construction des établissements des collectivités et territoires d’outre-mer, qui sont à la charge de l’État.
 
-### • Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2).
+- Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2).
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

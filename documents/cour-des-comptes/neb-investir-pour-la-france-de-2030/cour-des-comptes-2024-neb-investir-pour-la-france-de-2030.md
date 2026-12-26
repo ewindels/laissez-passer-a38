@@ -1437,9 +1437,7 @@ La gestion budgétaire des crédits fait principalement intervenir trois acteurs
 
 - la direction des services administratifs et financiers (DSAF) qui coordonne les sujets relevant du Premier ministre et supervise leur mise en œuvre financière ;
 
-- le contrôleur budgétaire et comptable ministériel (CBCM) des services du Premier ministre
-
-(SPM).
+- le contrôleur budgétaire et comptable ministériel (CBCM) des services du Premier ministre (SPM).
 
 Une convention de délégation de gestion encadre les relations et la répartition des compétences avec la DSAF et le SGPI. Le SGPI s’insère par ailleurs dans le réseau du contrôle interne financier (CIF) des services du Premier ministre.
 

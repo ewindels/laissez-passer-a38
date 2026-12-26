@@ -940,9 +940,7 @@ D’après le CBCM du MESRI, la baisse observée pour les quatre programmes port
 
 - L’annulation d’une décision attributive de subvention 2016 au profit du Centre national des œuvres universitaires et scolaires (CNOUS) a conduit mécaniquement à diminuer la charge à payer de 25 M€ (enregistrement en flux de gestion n° 2 de la dépense, où le service fait est concomitant à l’engagement juridique34) ;
 
-- Les charges à payer concernant les contrats de partenariat public privé
-
-(PPP) signés par les opérateurs du MESRI diminuent d’environ 25 M€. Les engagements de l’État à financer les investissements pluriannuels des opérateurs concernés, arrêtés dans le cadre des PPP souscrits par ces derniers, sont suivis en flux de gestion n° 2 dans Chorus par les services d’administration centrale. Une charge à payer a automatiquement été constituée dès la signature des engagements, pour la totalité de la dépense à venir. L’apurement de la dette ainsi constituée s’effectue année après année, à hauteur des loyers annuels à honorer.
+- Les charges à payer concernant les contrats de partenariat public privé (PPP) signés par les opérateurs du MESRI diminuent d’environ 25 M€. Les engagements de l’État à financer les investissements pluriannuels des opérateurs concernés, arrêtés dans le cadre des PPP souscrits par ces derniers, sont suivis en flux de gestion n° 2 dans Chorus par les services d’administration centrale. Une charge à payer a automatiquement été constituée dès la signature des engagements, pour la totalité de la dépense à venir. L’apurement de la dette ainsi constituée s’effectue année après année, à hauteur des loyers annuels à honorer.
 
 Concernant le programme 192, les CAP portent en quasi-totalité sur le Fonds de compétitivité des entreprises (FCE). La direction générale des entreprises (DGE) indique que leur augmentation par rapport à l’année précédente a été anticipée et que les crédits de paiement nécessaires à leur couverture ont été ouverts en LFI 2020 (55 M€ pour le FCE hors dispositif « Nano 2022 »). Le CBCM du MINEFI indique les CAP constatées sont couvertes par 55 M€ ouverts pour financer les restes à payer de dispositifs en extinction.
 
@@ -2304,28 +2302,28 @@ Annexe n° 19 : Le renforcement graduel du continuum
 
 Les publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB figurent ci-dessous.
 
-➢ Cour des comptes, Note d’exécution budgétaire 2018 MIRES, disponible sur www.ccomptes.fr
+- Cour des comptes, Note d’exécution budgétaire 2018 MIRES, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport public annuel 2020, « Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire », février 2020, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2020, « Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire », février 2020, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Référé : Le temps de travail des personnes non-enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
+- Cour des comptes, Référé : Le temps de travail des personnes non-enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
+- Cour des comptes, Communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur les droits d’inscription dans l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Référé sur les initiatives d’excellence et politique de regroupement universitaire, juin 2018, disponible sur www.ccomptes.fr
+- Cour des comptes, Référé sur les initiatives d’excellence et politique de regroupement universitaire, juin 2018, disponible sur www.ccomptes.fr
 
 <!-- p. 125 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 125 -->
 
-➢ Cour des comptes, Référé sur la mise en place des écoles supérieures du professorat et de l’éducation, juin 2018, disponible sur www.ccomptes.fr .
+- Cour des comptes, Référé sur la mise en place des écoles supérieures du professorat et de l’éducation, juin 2018, disponible sur www.ccomptes.fr .
 
-###### ➢ Cour des comptes, Référé les instituts d’études politiques en
+- Cour des comptes, Référé les instituts d’études politiques en
 
 <!-- tableau id=p125-t246 pages=125 -->
 ➢ Cour des comptes, Référé les instituts d’études politiques en
@@ -2341,26 +2339,26 @@ Les publications récentes de la Cour des comptes en lien avec les politiques pu
 
 civile du CEA, 2 décembre 2015, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport sur le programme d’investissements d’avenir, 30 septembre 2015, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur le programme d’investissements d’avenir, 30 septembre 2015, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport l’autonomie financière des universités : une réforme à poursuivre, 30 septembre 2015, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport l’autonomie financière des universités : une réforme à poursuivre, 30 septembre 2015, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport sur l'office national d’études et de recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur l'office national d’études et de recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Référé l’allocation des moyens de l’État aux universités,  27 janvier 2015, disponible sur www.ccomptes.fr
+- Cour des comptes, Référé l’allocation des moyens de l’État aux universités, 27 janvier 2015, disponible sur www.ccomptes.fr
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
 
-➢ Cour des comptes, Rapport public annuel 2017, Tome I, Le projet Paris-Saclay : le risque de dilution d’une grande ambition, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2017, Tome I, Le projet Paris-Saclay : le risque de dilution d’une grande ambition, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport public annuel 2016, Tome I, la réorganisation de l’enseignement supérieur agricole public : une réforme en trompe l’œil, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2016, Tome I, la réorganisation de l’enseignement supérieur agricole public : une réforme en trompe l’œil, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport public Thématique, Sciences po : une forte ambition, une gestion défaillante, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public Thématique, Sciences po : une forte ambition, une gestion défaillante, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport public annuel 2015, Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2015, Le réseau des œuvres universitaires et scolaires : une modernisation indispensable, disponible sur www.ccomptes.fr
 
-➢ Cour des comptes, Rapport public annuel 2019, La politique des lanceurs spatiaux : d’importants défis à relever, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2019, La politique des lanceurs spatiaux : d’importants défis à relever, disponible sur www.ccomptes.fr
 
 <!-- p. 127 -->
 
@@ -2466,7 +2464,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 135
 
 |  |  | 2019. Au-delà du recensement des engagements hors bilan, l’intérêt de l’outil est en effet de connaître globalement le niveau d’endettement direct et indirect du réseau. Il est par exemple prévu que les CROUS puissent bénéficier d’un audit sur l’orientation stratégique de leur dette visant à générer des économies sur leurs charges en la matière. En février 2020, 16 Crous sont bien engagés dans la démarche, qui reste une priorité pour le réseau. |  |  |
 | --- | --- | --- | --- | --- |
-| 9 | (nouvelle, MEF) : Améliorer la budgétisation du dispositif JEI pour éviter les dépassements régulièrement constatés. | En 2019, le dispositif JEI a connu un dépassement de 14,2 M€ entre exécution et LFI. Les dépassements constatés sur ce dispositif régulièrement comme vous l'indiquez, entre les crédits votés en LFI et l’exécution sont liés à plusieurs facteurs : • le mécanisme même de remboursement de la dépense exécutée en N-1. En effet, l’ACOSS établit sa prévision pour permettre le chiffrage en PLF au printemps N-1 alors que la facture définitive est quant à elle connue au printemps N + 1 ; • la budgétisation est issue de la seule prévision mise en place par l’ACOSS, dont le modèle ne peut faire l’objet d’une contre-expertise. Ces dépassements nécessitent des redéploiements internes au programme, au détriment de la dotation de Bpifrance dédiée aux aides individuelles à l’innovation. Pour éviter les effets de ce dépassement sur l’exécution | La Cour salue la mise en œuvre de ce nouveau mécanisme et remarque que la recommandation de 2018 pour « améliorer la budgétisation du dispositif JEI pour éviter les dépassements régulièrement constatés » sera effective dès 2020. | Totalement mise en œuvre |
+| 9 | (nouvelle, MEF) : Améliorer la budgétisation du dispositif JEI pour éviter les dépassements régulièrement constatés. | En 2019, le dispositif JEI a connu un dépassement de 14,2 M€ entre exécution et LFI. Les dépassements constatés sur ce dispositif régulièrement comme vous l'indiquez, entre les crédits votés en LFI et l’exécution sont liés à plusieurs facteurs :<br>- le mécanisme même de remboursement de la dépense exécutée en N-1. En effet, l’ACOSS établit sa prévision pour permettre le chiffrage en PLF au printemps N-1 alors que la facture définitive est quant à elle connue au printemps N + 1 ;<br>- la budgétisation est issue de la seule prévision mise en place par l’ACOSS, dont le modèle ne peut faire l’objet d’une contre-expertise. Ces dépassements nécessitent des redéploiements internes au programme, au détriment de la dotation de Bpifrance dédiée aux aides individuelles à l’innovation. Pour éviter les effets de ce dépassement sur l’exécution | La Cour salue la mise en œuvre de ce nouveau mécanisme et remarque que la recommandation de 2018 pour « améliorer la budgétisation du dispositif JEI pour éviter les dépassements régulièrement constatés » sera effective dès 2020. | Totalement mise en œuvre |
 <!-- /tableau -->
 
 <!-- p. 136 -->
@@ -3817,7 +3815,7 @@ L’année 2019 a été marquée par l’effet de plusieurs mesures de masse sal
 
 Par ailleurs, une nouvelle mesure liée au dispositif du compte épargne-temps (CET) est entrée en vigueur à compter de 2019.
 
-###### •PPCR et ICCSG
+###### PPCR et ICCSG
 
 La mise en œuvre du dispositif PPCR prévoit un reclassement, assorti d’une évolution des grilles indiciaires sur plusieurs années, ainsi qu’un recyclage primes-points. Il convient à ce titre de signaler qu’hormis l’impact majeur sur le CAS Pensions de cette conversion, le montant des contributions patronales hors CAS est plus élevé pour un point de traitement (15.75 %) que pour un point de primes (5 % de contribution au titre du régime additionnel de retraite de la fonction publique (RAFP).
 
@@ -4299,16 +4297,18 @@ Le FNV doté à ce jour de 1194,0 M€ (dotation initiale de 1 Md€ par le PIA 
 <!-- p. 231 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 231 -->
 
-• Volet « société d'accélération de transfert de technologie » (SATT) :
+- Volet « société d'accélération de transfert de technologie » (SATT) :
 
 o 861 millions d’euros (suite à des redéploiements) venant du PIA 1 en fonds propres et quasi-fonds propres ; o Au 31/12/2019, a été décaissé au titre de l’apport en capital (pour l’ensemble des actionnaires) et des apports en Compte Courant d’Associés (CCA) ou recapitalisation, un total de 634 562 425 €. Au total, sur les SATT, il a été décaissé 671 141 925 € ; o À venir en 2020 : le versement de la 3e tranche de financement pour les SATT des vagues « A » et « B » ; en outre, les SATT de la vague « C », Pulsalys, Sayens, Saclay et Linksium, peuvent faire la demande du deuxième versement de leur seconde tranche comme stipulé dans la décision d’engagement du Premier ministre. Dans le cas, le comité de gestion auditionnera les présidents de SATT, qui rédigera un avis pour le comité de pilotage. Le comité de pilotage présidé par le DGRI et où siège le SGPI peut engager maximum le versement des sommes suivantes : Pulsalys (6,0 M€ - versement fait) ; Sayens (6,0 M€ - versement fait) ; Saclay (12,0 M€- versement à venir en 2020) ; Linksium (10,0 M€ - versement à venir en 2020) ;
 
-• Volet « Consortiums de valorisation thématique » (CVT) : 23,0 M€ décaissés ; • Volet « nouvelles structures de valorisation innovante appelées Expérimentations » : 4,4 M€ décaissés ; • Volet « Accélération des SATT » : doté de 200,0 M€ (source NEB 2018), ce volet n’a fait l’objet d’aucun décaissement dans l’attente de l’évaluation des SATT ;
+- Volet « Consortiums de valorisation thématique » (CVT) : 23,0 M€ décaissés ;
+- Volet « nouvelles structures de valorisation innovante appelées Expérimentations » : 4,4 M€ décaissés ;
+- Volet « Accélération des SATT » : doté de 200,0 M€ (source NEB 2018), ce volet n’a fait l’objet d’aucun décaissement dans l’attente de l’évaluation des SATT ;
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
 
-• Volet « soutien au fonds d’investissement France Brevets » : les 50 millions € ont été décaissés en totalité pour la création de la SAS France Brevet.
+- Volet « soutien au fonds d’investissement France Brevets » : les 50 millions € ont été décaissés en totalité pour la création de la SAS France Brevet.
 
 Concernant le programme 231, par convention en date du 23 juillet 2008, l’État a confié à OSEO Garantie (devenu Bpifrance), le mandat de gérer le Fonds de Garantie « Prêts Étudiants » qui soutient les établissements bancaires accordant un crédit bancaire aux étudiants196, par l’octroi d’une garantie à 70 % du prêt. Depuis l’origine jusqu’ début 2019, le fonds de garantie a permis la mise en place plus de 60 000 crédits (pour plus de 540 M€ mis à disposition des étudiants), pour une dotation budgétaire annuelle de 1,94 M€.
 

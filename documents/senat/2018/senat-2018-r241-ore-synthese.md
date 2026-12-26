@@ -52,11 +52,11 @@ Moins de 30 % des inscrits en première année de licence obtiennent leur diplô
 
 La procédure APB a fait progressivement l’objet d’une profonde remise en cause, liée à :
 
-• l’opacité et à la complexité de son fonctionnement, dénoncées par la commission nationale informatique et libertés (CNIL) ;
+- l’opacité et à la complexité de son fonctionnement, dénoncées par la commission nationale informatique et libertés (CNIL) ;
 
-• l’usage du tirage au sort pour départager les candidats aux filières non sélectives à capacité d’accueil limitée faute de critères suffisants prévus par la loi (78 licences publiques ont été concernées par le tirage au sort en 2016 ; 169 en 2017), situation dénoncée par le Conseil d’État ;
+- l’usage du tirage au sort pour départager les candidats aux filières non sélectives à capacité d’accueil limitée faute de critères suffisants prévus par la loi (78 licences publiques ont été concernées par le tirage au sort en 2016 ; 169 en 2017), situation dénoncée par le Conseil d’État ;
 
-• l’accroissement du nombre de candidats sans affectation à l’issue de la procédure (2 571 en 2016 ; 3 729 en 2017)
+- l’accroissement du nombre de candidats sans affectation à l’issue de la procédure (2 571 en 2016 ; 3 729 en 2017)
 
 Au-delà des défaillances grandissantes d’un système technique, c’est bien l’inaction politique qui oblige aujourd’hui à une remise à plat du dispositif d’orientation.
 

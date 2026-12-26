@@ -31,8 +31,6 @@ errata: []
 
 ##### Septembre 2024
 
-•
-
 <!-- p. 3 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le Service national universel - septembre 2024 -->
 
@@ -82,8 +80,6 @@ errata: []
 - Annexes — p. 65
 <!-- /sommaire -->
 
-•
-
 <!-- p. 5 -->
 <!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le Service national universel - septembre 2024 -->
 
@@ -109,8 +105,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du
 
 Gouvernement, la publication d’un rapport est nécessairement précédée par la communication du projet de texte que la Cour se propose de publier aux ministres et aux responsables des organismes concernés, ainsi qu’aux autres personnes morales ou physiques directement intéressées. Leurs réponses sont présentées en annexe du rapport publié par la Cour.
 
-⁂
-
 La Cour s’est attachée à retracer les conditions dans lesquelles le Service national universel (SNU) a été déployé depuis son lancement en 2019 : objectifs assignés, moyens consacrés, gouvernance au niveau central et au niveau déconcentré, modalités de mise en œuvre sur le terrain, poursuite de la montée en charge, perspectives de généralisation.
 
 Le lancement des travaux a été notifié au délégué interministériel à la jeunesse, au ministère de l’éducation nationale et de la jeunesse (secrétaire général ; déléguée générale au SNU ; directeur de la jeunesse, de l’éducation populaire et de la vie associative ; directeur général de l’enseignement scolaire), au ministère des armées (secrétaire général pour l’administration ; directrice du service national et de la jeunesse ; chef d’état-major des armées) et au ministère de l’intérieur et des outre-mer (secrétaire général ; directeur général de la police nationale ; directeur général de la gendarmerie nationale) le 14 juin 2023. Des questionnaires ont été envoyés au cours de l’instruction au ministère de l’éducation nationale et de la jeunesse (services centraux et déconcentrés). Une quarantaine d’entretiens, auprès d’une centaine de personnes, ont été conduits avec les administrations en charge du déploiement de ce dispositif, tant au niveau central qu’au niveau déconcentré, ainsi qu’avec les parties prenantes (autres ministères, associations, etc.).
@@ -124,13 +118,9 @@ PROCÉDURES ET MÉTHODES
 
 7
 
-⁂
-
 Le projet de rapport a été préparé, puis délibéré le 12 février, par la troisième chambre et adressé pour contradiction le 22 février au secrétaire général du ministère de l’éducation nationale et de la jeunesse, à la déléguée générale au SNU, au directeur de la jeunesse, de l’éducation populaire et de la vie associative, au chef du contrôle général des armées et à la directrice du budget. Seul le ministère de l’éducation nationale et de la jeunesse a transmis une réponse. Après examen de celle-ci, les observations définitives ont été délibérées par la troisième chambre le 11 avril 2024 présidée par M Meddah, et composée de MM. Rousselot, Hayez, Lefebvre, conseiller maître, ainsi que, en tant que rapporteure, Mme Fechner, conseillère référendaire en service extraordinaire, assistée de Mme Della Gaspera, vérificatrice, et, en tant que contre-rapporteur, M. Guaino, conseiller maître.
 
 Il a été examiné et approuvé, le 30 avril 2024, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapporteur général, M. Charpy, Mme Camby, Mme Démier, M. Bertucci, Mme Hamayon, M. Meddah et Mme Mercereau, présidentes et présidents de chambre de la Cour, M. Lejeune, M. Serre, Mme Bonnafoux, présidente et présidents de chambre régionale des comptes, M. Gautier, procureur général, entendu en ses avis.
-
-⁂
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 

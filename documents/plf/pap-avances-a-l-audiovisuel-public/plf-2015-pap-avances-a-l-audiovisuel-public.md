@@ -44,11 +44,11 @@ La présente annexe au projet de loi de finances est prévue aux 5° et 6° de l
 
 Conformément aux dispositions de la LOLF, cette annexe, relative à un compte de concours financiers, comporte notamment :
 
-### – les évaluations de recettes annuelles du compte ;
+- les évaluations de recettes annuelles du compte ;
 
-### – les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
+- les crédits annuels (autorisations d’engagement et crédits de paiement) demandés pour chaque programme du compte-mission ;
 
-### – un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
+- un projet annuel de performances (PAP) pour chaque programme, qui se décline en :
 
 - présentation stratégique du PAP du programme ;
 
@@ -2948,7 +2948,7 @@ L’objectif est double : maîtriser l’évolution des charges et maintenir l�
 
 Trois indicateurs de performance permettent de mesurer ces éléments :
 
-### – Part des charges de personnels dans les charges d’exploitation
+- Part des charges de personnels dans les charges d’exploitation
 
 L’INA s’est engagé à poursuivre l’effort de maîtrise salariale réalisé lors des trois premiers COM. Ces frais constituent en effet le poste principal parmi les charges. L’objectif est de limiter le poids des charges salariales dans la structure des dépenses, sans que cette évolution soit obtenue au détriment de la maîtrise des autres charges d’exploitation ou du développement des activités et ressources propres de l’institut. Cet indicateur est complété par le suivi des effectifs permanents et non-permanents exprimés en équivalents temps plein (ETP) (indicateur de suivi 3-1-1).
 

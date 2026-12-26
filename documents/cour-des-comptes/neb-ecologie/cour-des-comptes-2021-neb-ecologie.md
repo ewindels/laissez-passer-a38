@@ -404,8 +404,6 @@ L’essentiel de la sous-exécution des dépenses sur fonds de concours se conce
 
 Source : Cour des comptes, d’après Chorus et données d’exécution hors titre 2 des crédits de paiements de fonds de concours de la mission transmises par le ministère. Les 4,05 Md€ de fonds de concours SNCF rattachés fin 2020 et dont la part non consommée est reportée automatiquement sont présentés dans cette rubrique pour faciliter la compréhension du devenir de ces montants, rattachés mais échappant de fait au réexamen des crédits budgétaires habituels.
 
-⁂
-
 La gestion infra-annuelle des crédits de la mission a été moins perturbée qu’en 2020 malgré la persistance des difficultés liées aux conditions sanitaires. Néanmoins, l’activité a été marquée par les abondements conséquents en cours d’année, en réponse aux impératifs de soutien aux ménages et à l’activité économique.
 
 Hors éléments liés au plan de relance, la gestion apparait maîtrisée à la faveur d’un dialogue de gestion plus fluide notamment avec le MACP.

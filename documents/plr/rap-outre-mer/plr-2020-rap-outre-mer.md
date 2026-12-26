@@ -1395,11 +1395,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 31 216 171 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3302,11 +3298,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2021 pour couvrir les engagements non couverts au 31/12/2020 (P6 = R6 – P5) | 1 308 674 231 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3732,7 +3724,7 @@ Une tranche fonctionnelle a été créée en 2019, le marché de travaux a été
 
 ### DÉPENSES D'INTERVENTION 178 128 093 € EN AE ET 121 742 644 € EN CP
 
-### • OPÉRATIONS CONTRACTUALISÉES AE : 153 916 543 € CP : 99 508 805 €
+- OPÉRATIONS CONTRACTUALISÉES AE : 153 916 543 € CP : 99 508 805 €
 
 Après neutralisation des retraits sur EJ antérieurs, le montant des dépenses consacrées aux opérations contractualisées s’est élevé à 153,9 M€ en AE et 99,5 M€ en CP.
 
@@ -3979,7 +3971,7 @@ En 2020 les opérations engagées concernent :
 <!-- p. 106 -->
 <!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### • OPÉRATIONS NON CONTRACTUALISÉES AE : 24 242 268 € CP : 22 296 099 €
+- OPÉRATIONS NON CONTRACTUALISÉES AE : 24 242 268 € CP : 22 296 099 €
 
 Cette rubrique comprend les interventions du programme pour des opérations non intégrées aux contrats et conventions, mais résultant d’accords ou d’engagements antérieurs de l’État. Les principales opérations sont répertoriées ci-après :
 

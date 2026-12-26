@@ -2398,16 +2398,16 @@ Ensemble des Émissions effectuées au cours des années antérieures (2019-2020
 |  | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2021 | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/2022 | Autres impôts › Situation au 31/12/2021 | Autres impôts › Situation au 31/12/2022 | Total › Situation au 31/12/2021 | Total › Situation au 31/12/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 2 050 | 2 050 | 72 | 72 | 2 122 | 2 122 |
-| › • Majorations et frais de poursuites | 163 | 163 | 1 | 1 | 164 | 164 |
+| › Émissions | 2 050 | 2 050 | 72 | 72 | 2 122 | 2 122 |
+| › Majorations et frais de poursuites | 163 | 163 | 1 | 1 | 164 | 164 |
 | Total A | 2 213 | 2 213 | 73 | 73 | 2 286 | 2 286 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 24,33 | 23,08 | 1,60 | 1,11 | 23,61 | 22,39 |
-| › • en montant (en millions €) | 538 | 511 | 1 | 1 | 540 | 512 |
+| › en % | 24,33 | 23,08 | 1,60 | 1,11 | 23,61 | 22,39 |
+| › en montant (en millions €) | 538 | 511 | 1 | 1 | 540 | 512 |
 | Total B | 538 | 511 | 1 | 1 | 540 | 512 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs | 685 | 752 | 50 | 51 | 735 | 803 |
-| › • Dégrèvements et admissions en non-valeur | 314 | 414 | 20 | 20 | 334 | 434 |
+| › Paiements effectifs | 685 | 752 | 50 | 51 | 735 | 803 |
+| › Dégrèvements et admissions en non-valeur | 314 | 414 | 20 | 20 | 334 | 434 |
 | Total C | 999 | 1 166 | 70 | 71 | 1 069 | 1 237 |
 | D. Restes à recouvrer (en millions €) | 1 214 | 1 048 | 2 | 2 | 1 217 | 1 049 |
 | E. Taux de recouvrement brut C/A (%) | 45,13 | 52,67 | 97,00 | 97,92 | 46,77 | 54,11 |
@@ -2455,12 +2455,12 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 66,95 | 52,67 | 94,75 | 97,92 | 67,58 | 54,11 |
 | C. Cotes restant à solder | 33,05 | 47,33 | 5,25 | 2,08 | 32,42 | 45,89 |
-| • Réclamations suspensives | 29,61 | 41,93 | 49,23 | 53,30 | 29,68 | 41,94 |
-| • Productions aux redressements et liquidations judiciaires | 5,92 | 6,84 | 0,00 | 0,00 | 5,90 | 6,83 |
-| • Admissions en non-valeur | 1,50 | 1,38 | 0,00 | 0,00 | 1,49 | 1,38 |
-| • Dégrèvements en instance | 0,25 | 0,14 | 0,00 | 0,00 | 0,25 | 0,14 |
-| • Moratoires imposés | 2,38 | 1,77 | 0,00 | 0,00 | 2,37 | 1,77 |
-| • Poursuites et délais en cours | 60,34 | 47,94 | 50,77 | 46,70 | 60,30 | 47,93 |
+| Réclamations suspensives | 29,61 | 41,93 | 49,23 | 53,30 | 29,68 | 41,94 |
+| Productions aux redressements et liquidations judiciaires | 5,92 | 6,84 | 0,00 | 0,00 | 5,90 | 6,83 |
+| Admissions en non-valeur | 1,50 | 1,38 | 0,00 | 0,00 | 1,49 | 1,38 |
+| Dégrèvements en instance | 0,25 | 0,14 | 0,00 | 0,00 | 0,25 | 0,14 |
+| Moratoires imposés | 2,38 | 1,77 | 0,00 | 0,00 | 2,37 | 1,77 |
+| Poursuites et délais en cours | 60,34 | 47,94 | 50,77 | 46,70 | 60,30 | 47,93 |
 <!-- /tableau -->
 
 Globalement, le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre, avec près de 46 % du montant des cotes restant à recouvrer, représentant un peu moins du tiers du nombre des émissions. Pour l’impôt sur le revenu et les prélèvements sociaux, 47,3  % du montant des cotes restent à recouvrer, ce qui représente 33,1 % du nombre des émissions. Pour les autres impôts, 2,1 % du montant des cotes restent à recouvrer, ce qui représente 5,3 % du nombre des émissions.
@@ -2476,16 +2476,16 @@ Globalement, le poids des restes à recouvrer dans les émissions est plus impor
 |  | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/20 21 | Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière › Situation au 31/12/20 22 | Autres impôts › Situation au 31/12/20 21 | Autres impôts › Situation au 31/12/20 22 | Total › Situation au 31/12/20 21 | Total › Situation au 31/12/20 22 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › • Émissions | 1 098 | 1 100 | 5 | 5 | 1 102 | 1 105 |
-| › • Majorations et frais de poursuites | 63 | 87 | 0 | 0 | 63 | 87 |
+| › Émissions | 1 098 | 1 100 | 5 | 5 | 1 102 | 1 105 |
+| › Majorations et frais de poursuites | 63 | 87 | 0 | 0 | 63 | 87 |
 | Total A | 1 161 | 1 187 | 5 | 5 | 1 166 | 1 192 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › • en % | 16,05 | 26,07 | 0,00 | 12,33 | 15,98 | 26,02 |
-| › • en montant (en millions €) | 186 | 310 | 0 | 1 | 186 | 310 |
+| › en % | 16,05 | 26,07 | 0,00 | 12,33 | 15,98 | 26,02 |
+| › en montant (en millions €) | 186 | 310 | 0 | 1 | 186 | 310 |
 | Total B | 186 | 310 | 0 | 1 | 186 | 310 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › • Paiements effectifs (C1) | 238 | 352 | 0 | 1 | 238 | 353 |
-| › • Dégrèvements et admissions en non-valeur | 21 | 87 | 0 | 0 | 21 | 87 |
+| › Paiements effectifs (C1) | 238 | 352 | 0 | 1 | 238 | 353 |
+| › Dégrèvements et admissions en non-valeur | 21 | 87 | 0 | 0 | 21 | 87 |
 | › dont dégrèvements (C2) | 20 | 62 | 0 | 0 | 20 | 62 |
 | Total C | 259 | 439 | 0 | 2 | 259 | 441 |
 | D. Taux de recouvrement brut C/A (%) | 22,30 | 36,97 | 7,83 | 33,03 | 22,24 | 36,96 |
@@ -2512,16 +2512,16 @@ En écartant les suspensions légales de paiements des émissions 2021, sur lesq
 |  | Situation au 31/12/2022 › Impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière | Situation au 31/12/2022 › Autres impôts | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › • Émissions | 1 071 | 4 | 1 075 |  |
-| › • Majorations et frais de poursuites | 56 | 0 | 56 |  |
+| › Émissions | 1 071 | 4 | 1 075 |  |
+| › Majorations et frais de poursuites | 56 | 0 | 56 |  |
 | Total A | 1 127 | 4 | 1 131 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › • en % | 13,57 | 1 |  | 13,53 |
-| › • en montant (en millions €) | 153 | 0 | 153 |  |
+| › en % | 13,57 | 1 |  | 13,53 |
+| › en montant (en millions €) | 153 | 0 | 153 |  |
 | Total B | 153 | 0 | 153 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › • Paiements effectifs (C1) | 217 | 1 | 219 | 91,19 |
-| › • Dégrèvements et admissions en non-valeur | 21 | 0 | 21 | 8,81 |
+| › Paiements effectifs (C1) | 217 | 1 | 219 | 91,19 |
+| › Dégrèvements et admissions en non-valeur | 21 | 0 | 21 | 8,81 |
 | › dont dégrèvements (C2) | 18 | 0 | 18 |  |
 | Total C | 238 | 1 | 240 | 100,00 |
 | D. Taux de recouvrement brut C/A (%) | 21,15 | 34,00 |  | 21,19 |
@@ -5031,7 +5031,7 @@ Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détac
 | ›› | • | 1 coordonnateur des antennes régionales |
 | ›› | • | 1 coordonnateur des antennes Paris et Fort-de-France |
 | ›› | • | 1 coordonnateur de l’antenne régionale de Nancy, Lille et Rennes |
-| › | • 4 magistrats en détachement dont : | 1 sous-directeur opérationnel |
+| › | 4 magistrats en détachement dont : | 1 sous-directeur opérationnel |
 | ›› | • | 1 chargé de mission auprès de la sous-direction du contrôle |
 | ››› AFA | • | 1 conseiller juridique |
 | ›› | • | 1 chargé de mission à l’action internationale |
@@ -5043,9 +5043,9 @@ Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détac
 | › | • | 3 à la direction des affaires juridiques |
 | ›› | • | 1 à la DGCCRF |
 | › | • | 3 à la DGDDI : |
-| › |  | • 1 responsable des affaires juridiques et du contrôle interne au sein de la direction générale des douanes et droits indirects |
-| › |  | • 1 directeur SEFJ |
-| ›› MINEFI |  | • 1 chef du service juridique de la DNRED |
+| › |  | 1 responsable des affaires juridiques et du contrôle interne au sein de la direction générale des douanes et droits indirects |
+| › |  | 1 directeur SEFJ |
+| ›› MINEFI |  | 1 chef du service juridique de la DNRED |
 | ›› | • | 3 à la DGE |
 | ›› | • | 1 à la DGFIP : chargé de mission au service de la sécurité juridique et du contrôle fiscal |
 | ›› | • | 1 à la DGT |

@@ -146,23 +146,15 @@ Le programme «Action audiovisuelle extérieure », qui réunit les crédits des
 
 - le passage à la télévision tout numérique. La loi n°86-1067 du 30 septembre 1986 relative à la liberté de communication modifiée par la loi du n° 2007-309 du 5 mars 2007 relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur organise l’extinction de la diffusion analogique et le basculement vers la télévision tout numérique. Il est ainsi prévu :
 
-- une campagne nationale d’information destinée à informer les téléspectateurs des conditions de passage à
+- une campagne nationale d’information destinée à informer les téléspectateurs des conditions de passage à la télévision tout numérique. Cette campagne démarre en septembre 2009 ;
 
-la télévision tout numérique. Cette campagne démarre en septembre 2009 ;
+- un fonds d’aide destiné à assurer la continuité de réception pour les foyers exonérés de redevance audiovisuelle les plus démunis ;
 
-- un fonds d’aide destiné à assurer la continuité de réception pour les foyers exonérés de redevance
-
-audiovisuelle les plus démunis ;
-
-- un fonds d’aide complémentaire, destiné spécifiquement aux foyers ne recevant plus la télévision par voie
-
-terrestre  à l’issue du processus,  annoncé en juillet dernier par le Premier ministre ;
+- un fonds d’aide complémentaire, destiné spécifiquement aux foyers ne recevant plus la télévision par voie terrestre à l’issue du processus, annoncé en juillet dernier par le Premier ministre ;
 
 - un accompagnement renforcé pour venir en aide aux personnes âgées ou handicapées ;
 
-- la participation de l’État au groupement d’intérêt public (GIP) « France télé numérique » : ce groupement
-
-réunissant l’État et les chaînes nationales diffusées par voie hertzienne terrestre en mode analogique (France Télévisions, ARTE France, TF1, Canal+ et M6) a pour mission d’organiser et de financer les actions destinées à informer les téléspectateurs sur les conditions de l’extinction de la diffusion analogique des services de télévision et les mesures prises pour assurer la continuité de la réception au niveau national et local. Les dépenses du GIP sont réparties entre ses membres de la façon suivante : État (50%), France Télévisions (15%), ARTE France (5%), TF1 (10%), Canal+ (10%) et M6 (10%).
+- la participation de l’État au groupement d’intérêt public (GIP) « France télé numérique » : ce groupement réunissant l’État et les chaînes nationales diffusées par voie hertzienne terrestre en mode analogique (France Télévisions, ARTE France, TF1, Canal+ et M6) a pour mission d’organiser et de financer les actions destinées à informer les téléspectateurs sur les conditions de l’extinction de la diffusion analogique des services de télévision et les mesures prises pour assurer la continuité de la réception au niveau national et local. Les dépenses du GIP sont réparties entre ses membres de la façon suivante : État (50%), France Télévisions (15%), ARTE France (5%), TF1 (10%), Canal+ (10%) et M6 (10%).
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Médias 11 -->
@@ -822,7 +814,7 @@ DÉPENSES D’INTERVENTION
 
 #### SOUS-ACTION N°1 : AIDES À LA DIFFUSION
 
-#### • Sous-action n° 1-1 : Aide au transport postal de la presse d’information politique et générale
+- Sous-action n° 1-1 : Aide au transport postal de la presse d’information politique et générale
 
 Le protocole d’accord signé le 23 juillet 2008 entre l’État, la presse et La Poste définit le cadre des relations entre la presse et La Poste pour le transport et la distribution de la presse jusqu’en 2015. L’État y confirme la mission de service public de transport postal de la presse confiée à La Poste et pérennise son engagement financier pour une durée, historiquement longue, de sept ans. L’État souhaite ainsi continuer à garantir le pluralisme de la presse et sa diffusion postale sur l’ensemble du territoire, à des tarifs compatibles avec les équilibres économiques des acteurs. Dans le cadre du nouveau protocole d’accord, des efforts sont demandés à la presse en termes d’augmentation tarifaire et à La Poste en termes de gain de productivité. Tout en proposant la création d’un tarif de service universel pour les éditeurs qui le souhaitent, le nouvel accord prévoit des tarifs différenciés pour la presse d’information politique et générale, qui contribue à la vitalité du débat démocratique dans notre pays. Afin de compenser les surcoûts de la mission de service public de transport postal de la presse, l’État s’engage à apporter à La Poste une contribution annuelle qui sera de 242 M€ en 2009, 2010 et 2011, et évoluera ensuite selon la séquence suivante : 232 M€ en 2012, 217 M€ en 2013, 200 M€ en 2014, 180 M€ en 2015. Cette contribution continuera de faire l’objet d’une répartition des crédits entre le programme « Presse » et le programme « Développement des entreprises et de l’emploi » de la mission « Économie ». En raison du changement radical du contexte économique depuis la signature des accords, le Président de la République a décidé le 23 janvier 2009, lors de la clôture des États généraux de la presse écrite, que « la mise en œuvre de l’accord presse – Poste [serait] reportée d’un an, le manque à gagner pour la Poste étant intégralement compensé par l’État ». Le report implique que les tarifs appliqués en 2009 sont les mêmes que ceux de 2008. Cette disposition exceptionnelle en réponse à la situation d’urgence de la presse écrite, ne remet pas en cause l’accord signé le 23 juillet entre l’État, les éditeurs et La Poste. En conséquence, les tarifs 2009 prévus par l’accord sont appliqués mais les effets des hausses tarifaires (revalorisation et inflation) qui en résultent sont neutralisés pour tous les éditeurs sur la facture, via l’application d’une remise. Une ouverture de crédits d’un montant de 25,4 M€ a été votée en loi de finances rectificative du 20 avril 2009 sur le programme « Presse » pour compenser, en 2009, en faveur de La Poste, le manque à gagner né de l’application des tarifs 2008. Pour 2010, l’aide au transport postal, qui prévoit une contribution budgétaire de 242 M€, est répartie sur le programme « Presse » à hauteur de 83 M€ et sur le programme « Développement des entreprises et de l’emploi » à hauteur de 159 M€. Par ailleurs, la compensation, en faveur de La Poste, du manque à gagner lié au moratoire d’un an, est estimée pour 2010 à 28 M€. Ces crédits sont également inscrits sur le programme « Presse ».
 
@@ -855,7 +847,7 @@ Les conditions d’attribution de l’aide ont été réformées, afin de rendre
 
 #### SOUS-ACTION N° 2 : AIDES AU PLURALISME
 
-#### • Sous-action n°2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires
+- Sous-action n°2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires
 
 L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires vise principalement à soutenir, d’une part, les titres qui, du fait de leur positionnement éditorial, bénéficient structurellement de recettes publicitaires faibles, et d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières. Les règles régissant le fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires sont fixées par le décret n° 86-616 du 12 mars 1986 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. L’aide accordée dans le cadre de cette 1ère section ne peut, à compter de 2008, dépasser 25 % des recettes totales du titre, hors subventions publiques. Les crédits de la 1ère section de l’aide bénéficient en 2008 à cinq publications et représentent la quasi-totalité de la dotation globale.
 
@@ -879,7 +871,7 @@ La 1ère section du fonds est destinée à favoriser la diffusion des publicatio
 
 #### SOUS-ACTION N°3 : AIDES À LA MODERNISATION
 
-#### • Sous-action n°3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale
+- Sous-action n°3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale
 
 L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004 a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. S’agissant de la presse quotidienne nationale, le décret n° 2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse parisienne. La convention cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et la branche a été signée le 30 septembre 2005. S’agissant de la presse quotidienne en régions, le décret n°2006-657 du 2 juin 2006 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale. Les conventions cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1er août 2006. Les crédits ouverts en 2010 au titre de la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale et la presse quotidienne en régions ont été évalués à 22 699 107 €. Le nombre d’allocataires prévus en 2010 s’élève à 350 pour la presse quotidienne nationale et à 1100 pour la presse quotidienne en régions, ce qui correspond au « pic » du dispositif. Ce nombre va décroître ensuite de 2011 à 2015 en raison des départs à la retraite d’une partie des bénéficiaires.
 

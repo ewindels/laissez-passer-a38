@@ -2871,11 +2871,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 939 302 364 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6298,13 +6294,13 @@ Le ministère de l’Enseignement supérieur, de la Recherche et de l’Espace (
 
 Le réseau des œuvres (CNOUS et CROUS) est le principal réseau d’opérateurs rattachés au programme. La DGESIP en exerce la tutelle. Il intervient en coordination avec les établissements d’enseignement supérieur et sous l’égide des rectorats. Les missions premières du réseau sont l’accompagnement social et le soutien matériel des étudiants, notamment à travers les bourses, les résidences et la restauration.
 
-##### • Lutter contre la précarité et soutenir le pouvoir d’achat des étudiants et l’accès aux droits
+- Lutter contre la précarité et soutenir le pouvoir d’achat des étudiants et l’accès aux droits
 
 En 2025, 2,47 milliards d’euros ont été consacrés aux aides financières aux étudiants (bourses sur critères sociaux, aide au mérite, aide à la mobilité internationale, etc.). L’année a été marquée par le déploiement du nouveau système d’information dédié au pilotage et à l’attribution des bourses sur critères sociaux. Cela permet un pilotage plus fin du dispositif et plus de souplesse dans le paramétrage lors des évolutions réglementaires.
 
 Afin de faciliter le recours aux droits, des simplifications réglementaires ont été mises en œuvre cette année. Elles permettent de réduire le nombre de pièces justificatives demandées aux étudiants dont les parents sont divorcés. Le projet « Campus zéro non recours » a également été lancé : cette expérimentation auprès de huit universités vise à renforcer les parcours d’accès aux droits des étudiants. Des efforts ont également été menés pour garantir l’accès des étudiants à une offre de restauration au travers de la poursuite du dispositif CARE, qui permet aux étudiants éloignés d’un site de restauration universitaire de bénéficier d’une carte pré-payée ou d’un accès à une restauration agréée.
 
-##### • Améliorer le bien-être et les conditions de vie des étudiants au travers de la santé et de l’accès au logement
+- Améliorer le bien-être et les conditions de vie des étudiants au travers de la santé et de l’accès au logement
 
 Le déploiement de la réforme des services de santé étudiante se poursuit avec un budget conforté à hauteur de 9,49 M€ pour son accompagnement (soit +1,2 M€ par rapport à 2024). Cela a permis l’augmentation des effectifs et des consultations (+7,5 %) ainsi que la création d’un service de santé étudiante supplémentaire et de 3 nouveaux centres de santé. En outre, le MESRE accompagne les établissements dans la construction de « campus promoteurs de santé ». L’objectif est d’inscrire le bien-être des étudiants et des personnels au cœur des stratégies des établissements. Un programme pilote permettra en 2026 d’accompagner des établissements « pionniers » en la matière pour déployer ensuite la démarche à plus grande échelle. Par ailleurs, le MESRE a poursuivi la mise en œuvre des dispositifs phares de soutien psychologique aux étudiants. La ligne d’écoute pour les étudiants en situation de mal-être (CNAé) connaît entre 2024 et 2025 une montée en puissance significative de 60 % pour sa 2e année d’existence. Le dispositif Santé Psy Étudiant (financé sur le programme 150) connaît une forte augmentation de fréquentation, avec plus de 65 000 étudiants bénéficiaires cette année soit une augmentation de +72 %. Pour atteindre l’objectif de 45 000 nouveaux logements abordables construits d’ici à la fin du quinquennat, des feuilles de route régionales signées des préfets et des recteurs ont été élaborées et seront appuyées par le programme Agir pour le logement étudiant (AgiLE), mobilisant 5 Md€ pour financer 75 000 logements étudiants.
 
@@ -6313,13 +6309,13 @@ Le déploiement de la réforme des services de santé étudiante se poursuit ave
 
 La plateforme « Mon Logement Étudiant » a été lancée permettant de rendre visibles les résidences étudiantes à vocation sociale. 212 215 logements sont référencés sur la plateforme (175 000 logements Crous et 37 215 logements hors Crous).
 
-##### • Améliorer l’accueil des étudiants en situation de handicap ou à besoins particuliers
+- Améliorer l’accueil des étudiants en situation de handicap ou à besoins particuliers
 
 Le budget global d’accompagnement de ces étudiants en situation de handicap a été multiplié par trois entre 2022 et 2024 pour atteindre 21,5 M€. Ce budget a été maintenu en 2025. Dans cette logique, le MESRE a également poursuivi ses efforts pour l’accessibilité du bâti. Les universités lauréates de l’appel à projets « universités inclusives démonstratrices » mettent en œuvre des projets ambitieux. Les premières productions témoignent d’une forte plus-value sur la pédagogie, la formation et la sensibilisation.
 
 De nombreuses actions d’animation de réseau et de formation sont conduites autour de l’accompagnement des étudiants à besoins particuliers (aidants, sportifs, ultramarins, artistes, handicap, etc.). Des séminaires annuels et webinaires à destination des établissements, Crous et rectorats permettent de diffuser de bonnes pratiques. En complément, des actions de communication informent les étudiants sur leurs droits et les possibilités d’accompagnement et d’aménagements.
 
-##### • Conforter le réseau des œuvres dans ses missions et ses moyens
+- Conforter le réseau des œuvres dans ses missions et ses moyens
 
 En sa responsabilité de tutelle, le MESRE soutient particulièrement le développement de l’offre d’hébergement et de restauration du réseau des œuvres universitaires et scolaires.
 
@@ -7115,11 +7111,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 77 018 858 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -9331,11 +9323,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 765 128 899 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -14812,11 +14800,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -16507,11 +16491,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 121 269 445 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18012,7 +17992,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
 <!-- p. 467 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 467 -->
 
-Les principales mesures fiscales contribuant au soutien de l’innovation sont : • Le crédit impôt innovation (CII). Réservé aux PME, il élargit les dépenses éligibles au crédit impôt recherche (CIR) à la conception de prototypes et installations pilotes de produits nouveaux. Ce crédit a pour objectif d’inciter les PME à s’engager davantage dans des démarches d’innovation en intégrant des facteurs différenciateurs comme le design ou l’écoconception, afin de favoriser la montée en gamme de leur offre de biens et services et d’accroître les retombées du CIR sur la croissance et l’emploi. Depuis le 1er janvier 2023, son taux est passé de 20 à 30 % en métropole et de 40 à 60 % dans les DOM. Son assiette est plafonnée à 400 k€ par an, la loi de finances pour 2022 l’a prorogé jusqu’au 31 décembre 2024. Le coût de la mesure est évalué à 330 M€ en 2024 et estimé à 338 M€ en 2025 (dépense fiscale n° 200310) ;
+Les principales mesures fiscales contribuant au soutien de l’innovation sont :
+
+- Le crédit impôt innovation (CII). Réservé aux PME, il élargit les dépenses éligibles au crédit impôt recherche (CIR) à la conception de prototypes et installations pilotes de produits nouveaux. Ce crédit a pour objectif d’inciter les PME à s’engager davantage dans des démarches d’innovation en intégrant des facteurs différenciateurs comme le design ou l’écoconception, afin de favoriser la montée en gamme de leur offre de biens et services et d’accroître les retombées du CIR sur la croissance et l’emploi. Depuis le 1er janvier 2023, son taux est passé de 20 à 30 % en métropole et de 40 à 60 % dans les DOM. Son assiette est plafonnée à 400 k€ par an, la loi de finances pour 2022 l’a prorogé jusqu’au 31 décembre 2024. Le coût de la mesure est évalué à 330 M€ en 2024 et estimé à 338 M€ en 2025 (dépense fiscale n° 200310) ;
 
 - Les exonérations d’impôt du régime de la Jeune entreprise innovante. Depuis le 1er janvier 2004, les jeunes entreprises indépendantes (PME) qui consacrent plus de 15 % de leurs charges à des dépenses de recherche et développement bénéficient d’un soutien qui se décline en deux volets : un volet « social », qui consiste en une exonération de cotisations sociales pour les emplois de personnels de recherche et d’appui à la recherche ; et un volet « fiscal », qui propose des exonérations d’impôt sur les sociétés (IS) ou d’impôt sur le revenu (IR) aux entreprises sur leurs deux premiers exercices bénéficiaires. Le volet social, qui est financé par des crédits budgétaires au titre de la compensation État-sécurité sociale, représente le principal poste de dépense de la JEI (environ 95 % de son coût). Le volet fiscal a été prorogé par la loi de finances pour 2023 jusqu’au 31 décembre 2025 qui a également réduit la période d’éligibilité de l’exonération d’impôt sur les bénéfices en ramenant la condition d’âge des entreprises éligibles de onze à huit ans afin de l’aligner sur le volet social. La loi de finances pour 2024 a supprimé l’exonération d’impôt sur les bénéfices pour les JEI et les JEU créées à compter du 1er janvier 2024 et a complété la définition de la JEI en étendant le champ du dispositif à une nouvelle catégorie d’entreprise dénommée « jeune entreprise de croissance » (JEC). Il s’agit des entreprises qui réalisent entre 5 et 15 % de dépenses de recherche et développement et qui remplissent par ailleurs les conditions de performance économique, pour être qualifiées d’entreprises à fort potentiel de croissance. Les conditions de performance économique ont été précisées par le décret n° 2024-464 du 24 mai 2024 relatif à la définition des indicateurs de performance. Son coût pour l’État est évalué à 11 M€ pour 2024 et estimé à 9 M€ pour 2025 (dépense fiscale n° 230604).
 
@@ -18143,11 +18125,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 17 519 600 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -19463,11 +19441,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -20535,11 +20509,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 8 061 322 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

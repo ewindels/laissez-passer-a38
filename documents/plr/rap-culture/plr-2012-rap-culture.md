@@ -1691,9 +1691,7 @@ A)- CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS » : 245,15 M€ en AE
 
 Les dépenses de fonctionnement correspondent à :
 
-- des dépenses d'entretien des monuments historiques de l’État, assurées par les services déconcentrés
-
-(13,72 M€ en AE et 12,12 M€ en CP), par le centre des monuments nationaux pour l'entretien des monuments dont il a la charge, (5,37 M€ en AE=CP, versés en subvention pour charges de service public) et par l'OPPIC (2,89 M€ en AE=CP), soit un total de 22 M€ en AE et 20,4 M€ en CP. Par rapport à la LFI, les dépenses d'entretien des monuments historiques de l'État ont été sous-exécutées à hauteur de 10,02 M€ et de 11,61 M€ en CP, en raison notamment de l'imputation effective de la dépense (certaines opérations sont requalifiées comptablement en investissement). De plus, le taux d'emploi des crédits destinés à l'entretien des monuments historiques ramenés à l'ensemble des dépenses sur ce domaine (hors grands projets) est conforme aux préconisations de l'audit de modernisation d'avril 2006 sur la modernisation et la rationalisation de la maîtrise d'ouvrage et de la maîtrise d’œuvre sur les monuments historiques, mené conjointement par l'inspection générale de l'architecture et du patrimoine et l'IGF, de 15 %.
+- des dépenses d'entretien des monuments historiques de l’État, assurées par les services déconcentrés (13,72 M€ en AE et 12,12 M€ en CP), par le centre des monuments nationaux pour l'entretien des monuments dont il a la charge, (5,37 M€ en AE=CP, versés en subvention pour charges de service public) et par l'OPPIC (2,89 M€ en AE=CP), soit un total de 22 M€ en AE et 20,4 M€ en CP. Par rapport à la LFI, les dépenses d'entretien des monuments historiques de l'État ont été sous-exécutées à hauteur de 10,02 M€ et de 11,61 M€ en CP, en raison notamment de l'imputation effective de la dépense (certaines opérations sont requalifiées comptablement en investissement). De plus, le taux d'emploi des crédits destinés à l'entretien des monuments historiques ramenés à l'ensemble des dépenses sur ce domaine (hors grands projets) est conforme aux préconisations de l'audit de modernisation d'avril 2006 sur la modernisation et la rationalisation de la maîtrise d'ouvrage et de la maîtrise d’œuvre sur les monuments historiques, mené conjointement par l'inspection générale de l'architecture et du patrimoine et l'IGF, de 15 %.
 
 - des subventions pour charges de service public, hors CMN, destinées à l'entretien des monuments :
 
@@ -2542,9 +2540,7 @@ Le montant des crédits consommés s'élève à 5,57 M€ en AE=CP, répartis co
 
 - une plaque en ivoire, les chefs des douze tribus d’Israël destiné au Musée de Cluny (1,9 M€) ;
 
-- un manuscrit enluminé du Livre d'heures de Jeanne de France, datant de 1452, et destiné à la BNF
-
-(0,25 M€) ;
+- un manuscrit enluminé du Livre d'heures de Jeanne de France, datant de 1452, et destiné à la BNF (0,25 M€) ;
 
 - un secrétaire par Roger Van der Cruse, destiné au musée de Compiègne (0,6 M€).
 
@@ -5780,9 +5776,7 @@ L'écart entre prévision et consommation en CP s'explique principalement par le
 <!-- p. 162 -->
 <!-- entete-page: 162 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-- les dotations d'investissement en faveur des festivals d'Aix-en-Provence (0,06 M€ en AE=CP) et d'Avignon
-
-(0,15 M€ en AE=CP), exécutées conformément à la prévision initiale, ont permis la réalisation d'investissements courants ;
+- les dotations d'investissement en faveur des festivals d'Aix-en-Provence (0,06 M€ en AE=CP) et d'Avignon (0,15 M€ en AE=CP), exécutées conformément à la prévision initiale, ont permis la réalisation d'investissements courants ;
 
 - les dépenses en faveur des orgues non protégés (0,36 M€ en AE et 0,21 M€ en CP) ;
 

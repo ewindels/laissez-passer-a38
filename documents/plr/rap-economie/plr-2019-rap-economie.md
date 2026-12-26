@@ -1760,11 +1760,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 52 095 366 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4049,11 +4045,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 1 979 750 182 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5198,11 +5190,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 33 757 763 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5272,23 +5260,23 @@ La consommation s’élève à 9,1 M€ en AE et 8,7 M€ en CP.
 
 Les dépenses relatives au recensement de la population comprennent :
 
-· 3,4 M€ en AE et 3,5 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ;
+- 3,4 M€ en AE et 3,5 M€ en CP pour la saisie, par lecture optique, des bulletins du recensement et les prestations d’impression ;
 
-· 1,9 M€ en AE et 1,8 M€ en CP pour les frais de déplacement répartis en 1 M€ en AE et 0,9 M€ en CP de dépenses de location de véhicules et 0,9 M€ en AE et en CP d’indemnités de déplacement des superviseurs ;
+- 1,9 M€ en AE et 1,8 M€ en CP pour les frais de déplacement répartis en 1 M€ en AE et 0,9 M€ en CP de dépenses de location de véhicules et 0,9 M€ en AE et en CP d’indemnités de déplacement des superviseurs ;
 
-· 0,3 M€ en AE et en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
+- 0,3 M€ en AE et en CP pour des dépenses diverses (mobilier, fournitures, formation, téléphonie, communication).
 
 ### Dépenses de fonctionnement hors recensement (3,5 M€ en AE et 3,1 M€ en CP) :
 
 Les dépenses concernant les autres activités relatives à cette action, telles que l’élaboration de l’indice des prix à la consommation, la gestion du fichier électoral, de celui de l’État-civil et du répertoire des entreprises et établissements (SIRENE) ou la diffusion de l’information statistique, se ventilent comme suit :
 
-· 0,5 M€ en AE et 0,6 en CP pour l’affranchissement et les prestations d’impression ;
+- 0,5 M€ en AE et 0,6 en CP pour l’affranchissement et les prestations d’impression ;
 
-· 0,8 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ;
+- 0,8 M€ en AE et en CP pour des frais de déplacement dont une partie est afférente aux déplacements des enquêteurs ;
 
-· 1,7 M€ en AE et 1,5 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels…) ;
+- 1,7 M€ en AE et 1,5 M€ en CP de dépenses informatiques (saisie, achat de fichiers, entretiens de logiciels…) ;
 
-· 0,5 M€ en AE et 0,2 en CP de dépenses diverses (mobilier, fournitures, formation, communication).
+- 0,5 M€ en AE et 0,2 en CP de dépenses diverses (mobilier, fournitures, formation, communication).
 
 ### TITRE 5 : DÉPENSES D’INVESTISSEMENT
 
@@ -5342,13 +5330,13 @@ Les statistiques structurelles représentent la part la plus importante des dép
 
 Les dépenses de fonctionnement de cette action, soit 4,1 M€ en AE et 1,3 M€ en CP comprennent :
 
-· 0,3 M€ en AE et 0,2 M€ en CP d’affranchissement ;
+- 0,3 M€ en AE et 0,2 M€ en CP d’affranchissement ;
 
-· 0,6 M€ en AE et 0,5 M€ en CP d’impression et de documentation ;
+- 0,6 M€ en AE et 0,5 M€ en CP d’impression et de documentation ;
 
-· 0,2 M€ en AE et en CP de frais de déplacement des enquêteurs (y compris la location de véhicules) pour la collecte de l’indice des prix de vente industriels ;
+- 0,2 M€ en AE et en CP de frais de déplacement des enquêteurs (y compris la location de véhicules) pour la collecte de l’indice des prix de vente industriels ;
 
-· 2,9 M€ en AE et 0,3 M€ en CP de dépenses informatiques ;
+- 2,9 M€ en AE et 0,3 M€ en CP de dépenses informatiques ;
 
 . 0,1 M€ en AE et en CP de dépenses diverses comprenant notamment des frais de communication et de formation
 
@@ -5398,13 +5386,13 @@ Au titre de cette action, 1 134 ETPT ont été consommés, répartis en 48 
 
 Ces dépenses correspondent notamment à des frais généraux liés aux enquêtes auprès des ménages, aux impressions de documents et à l’achat de fichiers de données pour 3,2 M€ en AE et 3,6 M€ en CP :
 
-· achat de fichiers de données et dépenses informatiques : 0,5 M€ en AE et  0,6 M€ en CP ;
+- achat de fichiers de données et dépenses informatiques : 0,5 M€ en AE et 0,6 M€ en CP ;
 
-· frais de déplacement y compris les déplacements des enquêteurs : 2,1 M€ en AE et 2,2 M€ en CP ;
+- frais de déplacement y compris les déplacements des enquêteurs : 2,1 M€ en AE et 2,2 M€ en CP ;
 
-· impressions de documents et abonnements : 0,2 M€ en AE et 0,4 M€ en CP ;
+- impressions de documents et abonnements : 0,2 M€ en AE et 0,4 M€ en CP ;
 
-· autres frais de fonctionnement courant comme l’achat de mobilier et de fournitures, les frais de réception et de formation : 0,2 M€ en AE et 0,2 M€ en CP ;
+- autres frais de fonctionnement courant comme l’achat de mobilier et de fournitures, les frais de réception et de formation : 0,2 M€ en AE et 0,2 M€ en CP ;
 
 . affranchissement : 0,2 M€ en AE et en CP.
 
@@ -5462,34 +5450,34 @@ Les dépenses de fonctionnement au titre de cette action s’élèvent à 33,8�
 
 ### 1. Les dépenses liées à l’occupation des locaux pour un montant de 12 M€ en AE et 13,6 M€ en CP ventilées en :
 
-· 3,1 M€ en AE et 6,2 M€ en CP de loyers et charges (il est à noter que sans la finalisation erronée dans les derniers jours de décembre de l’engagement d’un bail courant jusqu’en 2024 pour un montant de 5,4 M€ la consommation d’AE aurait été de 8,5 M€) ;
+- 3,1 M€ en AE et 6,2 M€ en CP de loyers et charges (il est à noter que sans la finalisation erronée dans les derniers jours de décembre de l’engagement d’un bail courant jusqu’en 2024 pour un montant de 5,4 M€ la consommation d’AE aurait été de 8,5 M€) ;
 
-· 1,8 M€ en AE et 1,7 M€ en CP pour l’entretien courant des bâtiments ;
+- 1,8 M€ en AE et 1,7 M€ en CP pour l’entretien courant des bâtiments ;
 
-· 0,6 M€ en AE et 1,8 M€ en CP de nettoyage et de gardiennage des locaux ;
+- 0,6 M€ en AE et 1,8 M€ en CP de nettoyage et de gardiennage des locaux ;
 
 <!-- p. 146 -->
 <!-- entete-page: 146 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-· 1,2 M€ en AE et 1,1M€ en CP pour l’achat et la location d’équipement et de fournitures et mobilier ;
+- 1,2 M€ en AE et 1,1M€ en CP pour l’achat et la location d’équipement et de fournitures et mobilier ;
 
-· 3,5 M€ en AE et 1,1 M€ en CP de dépenses de fluides ;
+- 3,5 M€ en AE et 1,1 M€ en CP de dépenses de fluides ;
 
 . 1,8 M€ en AE et 1,7 M€ en CP d’impôts et taxes.
 
 ### 2. Les dépenses informatiques, à hauteur de 11,5 M€ en AE et 12,4 M€ en CP ventilées en :
 
-· 4,6 M€ en AE et 4,3 M€ en CP d’achat, de location et de maintenance de matériel informatique ;
+- 4,6 M€ en AE et 4,3 M€ en CP d’achat, de location et de maintenance de matériel informatique ;
 
-· 6,2 M€ en AE et 7,6 M€ en CP d’études, d’assistance et de redevance ;
+- 6,2 M€ en AE et 7,6 M€ en CP d’études, d’assistance et de redevance ;
 
 . 0,7 M€ en AE et 0,5 M€ en CP de saisie, achat de fichiers.
 
 ### 3. Les frais de déplacement et les dépenses de formation pour un montant de 4 M€ en AE et 3,8 M€ en CP :
 
-· 2,8 M€ en AE et 2,6 M€ en CP pour les frais de déplacement dont 0,3 M€ pour les frais de changement de résidence et les congés bonifiés. Le montant des frais de déplacement est important pour cette action car si, en gestion, les indemnités de déplacement sont ventilées sur toutes les actions, le coût du transport est par convention affecté uniquement à l’action transversale de soutien du fait des modalités de facturation du marché « voyagiste » ;
+- 2,8 M€ en AE et 2,6 M€ en CP pour les frais de déplacement dont 0,3 M€ pour les frais de changement de résidence et les congés bonifiés. Le montant des frais de déplacement est important pour cette action car si, en gestion, les indemnités de déplacement sont ventilées sur toutes les actions, le coût du transport est par convention affecté uniquement à l’action transversale de soutien du fait des modalités de facturation du marché « voyagiste » ;
 
-· 1,2 M€ en AE et en CP pour la formation.
+- 1,2 M€ en AE et en CP pour la formation.
 
 \4. Les dépenses diverses de fonctionnement courant à concurrence de 3,1 M€ en AE et 3 M€ en CP qui couvrent des dépenses d’impression, de documentation, de frais de communication et les subventions aux restaurants administratifs.
 
@@ -6636,11 +6624,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 12 602 418 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

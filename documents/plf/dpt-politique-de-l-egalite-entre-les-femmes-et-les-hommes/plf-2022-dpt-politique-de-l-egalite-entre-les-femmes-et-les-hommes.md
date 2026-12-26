@@ -228,51 +228,51 @@ PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE DPT
 
 ## 34 programmes concourent désormais à l’évaluation des crédits retracés dans le DPT Égalité 2022, contre 28 pour 2021. Plusieurs programmes inscrivent pour la première fois des crédits, notamment les programmes :
 
-## • P143 (enseignement technique agricole) ;
+- P143 (enseignement technique agricole) ;
 
-## • P162 (interventions territoriales de l’État) ;
+- P162 (interventions territoriales de l’État) ;
 
-## • P212 (soutien de la politique de la défense) ;
+- P212 (soutien de la politique de la défense) ;
 
-## • P224 (soutien aux politiques du ministère de la Culture) ;
+- P224 (soutien aux politiques du ministère de la Culture) ;
 
-## • P231 (vie étudiante) ;
+- P231 (vie étudiante) ;
 
-## • P304 (inclusion sociale et protection des personnes).
+- P304 (inclusion sociale et protection des personnes).
 
 ## A contrario, le P138 (emploi outre-mer) ne contribuera pas budgétairement au DPT en 2022.
 
 ## On note par ailleurs des montants sensiblement plus élevés pour certains programmes entre 2021 et 2022, notam-ment, pour les programmes :
 
-## • P137 (Égalité entre les femmes et les hommes) avec +9,1 M€ ;
+- P137 (Égalité entre les femmes et les hommes) avec +9,1 M€ ;
 
-## • P147 (politique de la ville) avec +13,6 M€ ;
+- P147 (politique de la ville) avec +13,6 M€ ;
 
-## • P101 (accès au droit et à la justice) avec +2,9 M€.
+- P101 (accès au droit et à la justice) avec +2,9 M€.
 
 ## Les plus forts contributeurs au DPT Égalité en 2022 sont, en matière d’intervention sur le territoire national, les pro - grammes :
 
-## • P152 (gendarmerie nationale) et 176 (police nationale) portés par le ministère de l’Intérieur ;
+- P152 (gendarmerie nationale) et 176 (police nationale) portés par le ministère de l’Intérieur ;
 
-## • P147 (politique de la ville) ;
+- P147 (politique de la ville) ;
 
-## • P140 (enseignement scolaire public du premier degré) et P141 (enseignement scolaire public du second de-gré) pilotés par le ministère de l’éducation nationale ;
+- P140 (enseignement scolaire public du premier degré) et P141 (enseignement scolaire public du second de-gré) pilotés par le ministère de l’éducation nationale ;
 
-## • P177 (hébergement, parcours vers le logement et insertion des personnes vulnérables).
+- P177 (hébergement, parcours vers le logement et insertion des personnes vulnérables).
 
 Le ministère en charge de l’Égalité a été de nouveau en 2021 auprès des ministères afin qu’ils puissent valoriser leur action en faveur de l’Égalité dans les différents programmes dont ils ont la responsabilité. Il poursuivra ces efforts en 2022 afin que le DPT Égalité puisse toujours mieux retracer l’effort de l’État en faveur des politiques d’Égalité.
 
 Cette progression budgétaire se traduit également dans le budget du ministère en charge de l’Égalité entre les femmes et les hommes. Alors que ses crédits ont vocation à servir de levier en engageant des acteurs et des financements na - tionaux et locaux, le budget du programme 137 s’élèvera à 47,4 M€ en AE, et à 50,6 M€ en CP. Cette hausse permet-tra en 2022 de mieux :
 
-## • répondre aux besoins d’information des femmes sur leurs droits ;
+- répondre aux besoins d’information des femmes sur leurs droits ;
 
-## • écouter, accueillir et accompagner les femmes victimes de violences ;
+- écouter, accueillir et accompagner les femmes victimes de violences ;
 
-## • prévenir la violence conjugale et sa récidive par l’ouverture de centres de prise en charge des auteurs de vio-lences conjugales sur l’ensemble du territoire national ;
+- prévenir la violence conjugale et sa récidive par l’ouverture de centres de prise en charge des auteurs de vio-lences conjugales sur l’ensemble du territoire national ;
 
-## • soutenir l’entreprenariat féminin et de promouvoir la mixité des métiers ;
+- soutenir l’entreprenariat féminin et de promouvoir la mixité des métiers ;
 
-## • guider les femmes dans leur insertion professionnelle et particulièrement pour celles qui sont les plus éloi - gnées de l’emploi.
+- guider les femmes dans leur insertion professionnelle et particulièrement pour celles qui sont les plus éloi - gnées de l’emploi.
 
 ## Les orientations du Gouvernement en matière d’Égalité entre les femmes et les hommes s’inscrivent dans le cadre de la grande cause et plus spécifiquement dans 3 domaines d’action :
 
@@ -291,11 +291,11 @@ DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
 ## 2019 a été marquée par les travaux du Grenelle contre les violences conjugales lancé le 3 septembre. A l’issue d’une large concertation au niveau national et local, 46 mesures ont été retenues. Elles s’articulent autour de 3 axes :
 
-## • Prévenir : il s’agit d’éradiquer dès le plus jeune âge ces stéréotypes sexistes qui contribuent à la reproduction de ces violences, et abaisser le seuil de leur tolérance dans la société ;
+- Prévenir : il s’agit d’éradiquer dès le plus jeune âge ces stéréotypes sexistes qui contribuent à la reproduction de ces violences, et abaisser le seuil de leur tolérance dans la société ;
 
-## • Protéger : il s’agit de garantir le plus haut degré de protection aux victimes et à leurs enfants ;
+- Protéger : il s’agit de garantir le plus haut degré de protection aux victimes et à leurs enfants ;
 
-## • Punir : il s’agit d’en finir avec l’impunité, tout en prévenant la récidive.
+- Punir : il s’agit d’en finir avec l’impunité, tout en prévenant la récidive.
 
 La totalité de ces mesures ont été engagées dès la fin de l’année 2020 pour pouvoir être pleinement effectives au cours de l’année 2021. En effet, outre l’adoption des lois de décembre 2019 et de juillet 2020 et leurs conséquences en termes d’accès ou d’exercice des droits pour les victimes (exemple : autorité parentale), tous les ministères engagés dans les travaux du Grenelle se sont fortement mobilisés en termes d’actions menées et d’implication budgétaire, à titre d’exemple les ministères en charge de l’Égalité (P137), de la Justice (P101, P107 et P166), de l’intérieur (P152, P176 et P216), des transports (P203).
 
@@ -307,15 +307,15 @@ Certaines de ces mesures ont été pérennisées à partir de 2021: points d’a
 
 - la plateforme d’écoute téléphonique pour les femmes victimes de violences « 3919 » a été déployée 24 heures sur 24, avec une meilleure accessibilité aux femmes des territoires ultramarins et aux femmes en situation de handicap ;
 
-## • l’ouverture de 12 nouveaux centres de prise en charge des auteurs de violences conjugales (CPCA) est venue compléter les 18 centres déjà créés en 2020.
+- l’ouverture de 12 nouveaux centres de prise en charge des auteurs de violences conjugales (CPCA) est venue compléter les 18 centres déjà créés en 2020.
 
 ## Afin de consolider ces efforts contre les violences, le ministère en charge de l’Égalité bénéficiera en 2022 de plus de 6,6 M€ d’euros supplémentaires. Plusieurs dispositifs de lutte contre les violences faites aux femmes sont notamment concernés par cet abondement financier :
 
-## • les LEAO et les accueils de jour ;
+- les LEAO et les accueils de jour ;
 
-## • le développement de la mise en sécurité des victimes dans les situations d’urgence ;
+- le développement de la mise en sécurité des victimes dans les situations d’urgence ;
 
-## • la montée en charge des trente Centres de prise en charge des auteurs de violences conjugales (CPCA) dé-sormais en activité et la poursuite de la mise en place d’une coordination interne à ce réseau.
+- la montée en charge des trente Centres de prise en charge des auteurs de violences conjugales (CPCA) dé-sormais en activité et la poursuite de la mise en place d’une coordination interne à ce réseau.
 
 La lutte contre les violences s’inscrit également dans des partenariats associatifs forts. Des conventions pluriannuelles permettent, lorsque cela est possible, de stabiliser ces partenariats. Ainsi le ministère en charge de l’Égalité a signé 7 conventions pluriannuelles en 2021 avec ses principaux interlocuteurs associatifs nationaux, s’ajoutant aux 11 signées en 2020 et représentant près de 3,5 M€ (P137).
 
@@ -703,15 +703,15 @@ A la rentrée 2021, un travail d’analyse et de recherche est engagé par la DG
 |  | Unité | Réal. 2019 | Réal. 2020 | Prév. 2021 (Issue du PAP 2021) | Prév. 2021 actualisée | Prévision 2022 | Cible 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Insertion à 7 mois : • BTSA | % | 72,5 | 71,9 | 65 | 65 | 67 | 69 |
-| • Bac pro | % | 60,2 | 59,4 | 58 | 58 | 60 | 62 |
-| • CAPA | % | 30,8 | 32,9 | 29 | 29 | 31 | 33 |
-| • Hommes | % | 65,4 | 65,3 | 63 | 63 | 65 | 67 |
-| • Femmes | % | 54,7 | 53,2 | 53 | 53 | 57 | 59 |
+| Bac pro | % | 60,2 | 59,4 | 58 | 58 | 60 | 62 |
+| CAPA | % | 30,8 | 32,9 | 29 | 29 | 31 | 33 |
+| Hommes | % | 65,4 | 65,3 | 63 | 63 | 65 | 67 |
+| Femmes | % | 54,7 | 53,2 | 53 | 53 | 57 | 59 |
 | Insertion à 33 mois : • BTSA | % | 92,3 | Sans objet * | 89 | 89 | 91 | 92 |
-| • Bac pro | % | Sans objet | Sans objet * | 82 | 82 | 86 | 90 |
-| • CAPA | % | Sans objet | Sans objet * | 73 | 73 | 75 | 76 |
-| • Hommes | % | 95 | Sans objet * | 85 | 85 | 86 | 87 |
-| • Femmes | % | 88 | Sans objet * | 78 | 78 | 80 | 82 |
+| Bac pro | % | Sans objet | Sans objet * | 82 | 82 | 86 | 90 |
+| CAPA | % | Sans objet | Sans objet * | 73 | 73 | 75 | 76 |
+| Hommes | % | 95 | Sans objet * | 85 | 85 | 86 | 87 |
+| Femmes | % | 88 | Sans objet * | 78 | 78 | 80 | 82 |
 
 *Pas d’enquête en 2020 du fait de la situation sanitaire. Insertion à 33 mois : un seul diplôme enquêté par an.
 <!-- /tableau -->
@@ -2654,8 +2654,6 @@ Modes de calcul  :
 
 - Taux de féminisation des élèves de l’ENAC : part d’étudiantes dans l’effectif total des étudiants de l’ENAC.
 
-•
-
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 La DGAC continue de s'inscrire dans les actions menées par le Ministère de la Transition écologique (MTE) en matière d'Égalité entre les femmes et les hommes.
@@ -4496,10 +4494,10 @@ La répartition par genre des effectifs de l’enseignement agricole en formatio
 | (Y compris Nouvelle Calédonie et Wallis et Futuna) | Effectifs rentrée scolaire 2020-2021 › Femmes | Effectifs rentrée scolaire 2020-2021 › Hommes | Effectifs rentrée scolaire 2020-2021 › Total | Part dans le secteur › Femmes | Part dans le secteur › Hommes |
 | --- | --- | --- | --- | --- | --- |
 | Secteur professionnel, dont | 54 134 | 50 544 | 104 678 | 51,7% | 48,3% |
-| › • Production | 14 634 | 22 342 | 36 976 | 39,6% | 60,4% |
-| › • Aménagement | 3 452 | 16 071 | 19 523 | 17,7% | 82,3% |
-| › • Transformation | 2 617 | 1 956 | 4 573 | 57,2% | 42,8% |
-| › • Services | 33 431 | 10 175 | 43 606 | 76,7% | 23,3% |
+| › Production | 14 634 | 22 342 | 36 976 | 39,6% | 60,4% |
+| › Aménagement | 3 452 | 16 071 | 19 523 | 17,7% | 82,3% |
+| › Transformation | 2 617 | 1 956 | 4 573 | 57,2% | 42,8% |
+| › Services | 33 431 | 10 175 | 43 606 | 76,7% | 23,3% |
 | Formations générales | 21 426 | 29 195 | 50 621 | 42,3% | 57,7% |
 | TOTAL GENERAL | 75 560 | 79 739 | 155 299 | 48,7% | 51,3% |
 <!-- /tableau -->
@@ -8299,9 +8297,7 @@ Enfin, plus de la moitié des familles monoparentales allocataires (53 %) bén�
 
 - Les crédits budgétaires (109-01) engagés au titre de l’année 2020 s’élèvent à 13 ,88 Md€
 
-- Les charges du FNAL (Fonds national d’aide au logement) s’élèvent à 16,95 Md€
-
-(Source DHUP compte financier)
+- Les charges du FNAL (Fonds national d’aide au logement) s’élèvent à 16,95 Md€ (Source DHUP compte financier)
 
 ## P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 

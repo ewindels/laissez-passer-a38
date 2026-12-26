@@ -222,7 +222,7 @@ Le Fonds pour l’innovation et l’industrie a été créé le 15 janvier 2018 
 
 Conformément aux recommandations de la mission sur les aides à l’innovation confiée à MM. Lewiner, Distinguin, Dubertret et Stéphan, et dont le rapport a été rendu public en juillet 2018, les revenus du fonds seront consacrés chaque année aux priorités suivantes :
 
-• 70 M€ d’aides individuelles dans le cadre du plan en faveur des start-ups à forte intensité technologique (« deep tech ») porté par Bpifrance. Cette enveloppe permettra d’offrir à ces start-ups un continuum de financements :
+- 70 M€ d’aides individuelles dans le cadre du plan en faveur des start-ups à forte intensité technologique (« deep tech ») porté par Bpifrance. Cette enveloppe permettra d’offrir à ces start-ups un continuum de financements :
 
 o en revalorisant les Bourses French Tech Emergence, dont le montant pourra aller jusqu’à 90 k€. 9 M€
 
@@ -236,7 +236,7 @@ o en renforçant les aides individuelles à la R&D pour les entreprises fortemen
 
 par Bpifrance à hauteur de 46 M€ par an ;
 
-• 120 M€ pour financer des grands défis, qui permettront de créer ou d’orienter les filières vers des secteurs à forts enjeux technologiques et sociétaux (intelligence artificielle, mobilité, santé, cyber-sécurité), dont 100 M€ sur trois ans sur des sujets touchant à l’intelligence artificielle, conformément au plan annoncé par le Président de la République lors du sommet AI For Humanity. Le Conseil de l’innovation, instance interministérielle de concertation et de définition des axes stratégiques de la politique en faveur de l’innovation coprésidée par les ministres de l’économie et de la recherche, est chargé d’arrêter la liste des grands défis, en s’appuyant sur une consultation des administrations et des acteurs des écosystèmes d’innovation (organismes de recherche, entreprises, etc.). Le Conseil de l’innovation a ainsi lancé cinq grands défis :
+- 120 M€ pour financer des grands défis, qui permettront de créer ou d’orienter les filières vers des secteurs à forts enjeux technologiques et sociétaux (intelligence artificielle, mobilité, santé, cyber-sécurité), dont 100 M€ sur trois ans sur des sujets touchant à l’intelligence artificielle, conformément au plan annoncé par le Président de la République lors du sommet AI For Humanity. Le Conseil de l’innovation, instance interministérielle de concertation et de définition des axes stratégiques de la politique en faveur de l’innovation coprésidée par les ministres de l’économie et de la recherche, est chargé d’arrêter la liste des grands défis, en s’appuyant sur une consultation des administrations et des acteurs des écosystèmes d’innovation (organismes de recherche, entreprises, etc.). Le Conseil de l’innovation a ainsi lancé cinq grands défis :
 
 o « Comment améliorer les diagnostics médicaux par l’intelligence artificielle ? »
 
@@ -250,7 +250,7 @@ o « Comment produire biologiquement et à coût réduit des protéines à forte
 
 Des directeurs de programme sont recrutés pour chaque défi, afin d’assurer leur mise en œuvre, en lien avec l’opérateur compétent et sous l’autorité d’un comité de pilotage en charge de la validation des choix techniques et financiers proposés. Les directeurs de programme des 3 premiers grands défis ont été recrutés durant l’année 2019.
 
-• 60 M€ pour la politique d’industrialisation (filières nanoélectronique et des batteries électriques pour la mobilité notamment).
+- 60 M€ pour la politique d’industrialisation (filières nanoélectronique et des batteries électriques pour la mobilité notamment).
 
 Les interventions du Fonds sont construites dans une approche globale et interministérielle sous l’égide du Conseil de l’innovation, coprésidé par les ministres en charge de l’enseignement supérieur, de la recherche et de l’innovation, et de l’économie et des finances. Cette instance de pilotage stratégique a vocation, en lien étroit avec tous les ministères en première ligne sur l’innovation et avec les initiatives 16, 17 et 18 du Grand plan d’investissement (GPI), à définir les grandes lignes de cette politique. Ses missions viseront également à améliorer la lisibilité de la politique de soutien à l’innovation et à mieux articuler les aides publiques afin de renforcer le continuum de soutien des entreprises innovantes tout au long de leur vie.
 

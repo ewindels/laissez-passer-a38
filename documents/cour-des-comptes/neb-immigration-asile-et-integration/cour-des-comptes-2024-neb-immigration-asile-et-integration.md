@@ -1188,9 +1188,7 @@ Par ailleurs, l’année 2024 a été la première année de paiement de dossier
 
 Les prévisions de rattachement de fonds de concours et d’attributions de produits en 2025 pour la mission IAI sont de 104,9 M€ en AE et en CP répartis de manière suivante :
 
-- pour le Fami : 99,7 M€ en AE et en CP
-
-o dont sur le programme 303 : 79 M€ en AE et en CP ; o dont sur le programme 104 : 20,7 M€ en AE et en CP ;
+- pour le Fami : 99,7 M€ en AE et en CP o dont sur le programme 303 : 79 M€ en AE et en CP ; o dont sur le programme 104 : 20,7 M€ en AE et en CP ;
 
 - pour le FSI : 4,6 M€ en AE et en CP ;
 

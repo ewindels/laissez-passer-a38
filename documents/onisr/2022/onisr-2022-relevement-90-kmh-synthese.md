@@ -57,7 +57,8 @@ En 2018, l’ONISR a mené un étude sur la mortalité des routes bidirectionnel
 
 Afin de mener un bilan de l’impact de la remontée à 90 km/h de la VMA sur les vitesses et la mortalité, deux groupes de départements ont été définis pour effectuer une comparaison sur l’ensemble des routes hors ag-glomération, hors autoroutes :
 
-• Un premier groupe dit « Groupe 90 » constitué des 39 départements ayant relevé tout ou partie de leur réseau à 90 km/h entre le 1er janvier et le 31 décembre 2021. • Un deuxième groupe dit « Groupe 80 » constitué des 57 départements de France métropolitaine ayant une conservé une VMA à 80 km/h sur l’en-semble de leur réseau jusqu’au 31 décembre 2021.
+- Un premier groupe dit « Groupe 90 » constitué des 39 départements ayant relevé tout ou partie de leur réseau à 90 km/h entre le 1er janvier et le 31 décembre 2021.
+- Un deuxième groupe dit « Groupe 80 » constitué des 57 départements de France métropolitaine ayant une conservé une VMA à 80 km/h sur l’en-semble de leur réseau jusqu’au 31 décembre 2021.
 
 [^1]: 1 Bilan 2018 de l’ONISR, page 39
 

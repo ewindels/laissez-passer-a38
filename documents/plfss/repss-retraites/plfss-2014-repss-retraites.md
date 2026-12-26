@@ -1747,9 +1747,7 @@ pensions de base de droit direct autres pensions de droit direct pensions de dro
 
 Source : DREES, comptes de la protection sociale. *Changement de base des comptes nationaux : passage en base 2005 à partir de 2006 Le montant des prestations de retraite rapporté au produit intérieur brut constitue une mesure de la part de la richesse nationale dédiée au financement des retraites. En 2011, le montant des dépenses de retraite (des régimes obligatoires de base et complémentaires) s’élève à 272,8 milliards d’euros, soit 13,6% du PIB, dont 241,7 milliards d’euros au titre des pensions de droit direct de base et complémentaires (soit 12,1% du PIB) et 31,1 milliards d’euros au titre des pensions de droit dérivé (soit 1,6% du PIB). Les pensions de droit direct versées par les régimes de retraite de base représentent, avec 174,0 milliards d’euros en 2011, 64% de l’ensemble des pensions de retraite. Les autres pensions de retraite de droit direct, d’un montant total de 67,7 milliards d’euros, se partagent entre les pensions versées par les régimes de retraite complémentaire obligatoire (65,2 milliards d’euros), et celles versées par les mutuelles et les institutions de retraite supplémentaire et de prévoyance, qui ne représentent en France qu’une très faible part des pensions de retraite (2,4 milliards d’euros soit 0,9%). L’évolution des prestations de retraite est déterminée d’une part par celle du nombre de retraités (effet volume) et d’autre part par celle du niveau de la pension moyen (effet prix). À long terme, le nombre de retraités augmente tendanciellement avec le vieillissement de la population, en raison principalement de l’allongement de l’espérance de vie aux âges élevés. La pension moyenne contribue elle aussi positivement à la croissance des dépenses de retraite de droit direct en raison de l’effet dit de « noria » : les nouveaux retraités perçoivent en effet, en moyenne, des pensions plus élevées que leurs aînés. À court terme, la croissance des effectifs est ralentie par les réformes récentes :
 
-- la restriction, à partir du 1
-
-er janvier 2009, des conditions d’accès au dispositif de retraite anticipée pour carrière longue, qui ralentit la croissance des effectifs depuis son entrée en vigueur ;
+- la restriction, à partir du 1 er janvier 2009, des conditions d’accès au dispositif de retraite anticipée pour carrière longue, qui ralentit la croissance des effectifs depuis son entrée en vigueur ;
 
 - le recul de l’âge de la retraite mis en œuvre dans le cadre de la réforme de 2010 et l’allongement de la durée de cotisation requise pour bénéficier d’une retraite à taux plein, se traduisent par une baisse du flux de départs à la retraite en 2011. Ainsi, le nombre de nouveaux pensionnés de droit direct s’élève à 682 000 en 2011, soit 12,3% de moins qu'en 2010.
 
@@ -1863,9 +1861,7 @@ Source : CCSS septembre 2013
 
 Précisions méthodologiques : Les données sont issues des comptes 2003 à 2011 des branches retraites des régimes de base. Les comptes détaillés du FSV figurent dans le rapport de la Commission des comptes de la Sécurité sociale d’automne chaque année ; les dernières données sont issues du rapport d’octobre 2012. Les charges du FSV sont :
 
-- des prises en charge de cotisations au titre de périodes validées gratuitement par les régimes de base d’assurance vieillesse (chômage, service national légal, maladie à compter du 1
-
-er juillet 2010), ainsi que, depuis 2001, des cotisations de retraite complémentaire (ARRCO et AGIRC) au titre des périodes de préretraite et de chômage indemnisées par l’État ;
+- des prises en charge de cotisations au titre de périodes validées gratuitement par les régimes de base d’assurance vieillesse (chômage, service national légal, maladie à compter du 1 er juillet 2010), ainsi que, depuis 2001, des cotisations de retraite complémentaire (ARRCO et AGIRC) au titre des périodes de préretraite et de chômage indemnisées par l’État ;
 
 - des prises en charge de prestations au titre du minimum vieillesse, des majorations de pension pour enfants et conjoint à charge, et du minimum contributif à compter de 2011 ;
 

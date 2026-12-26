@@ -9642,9 +9642,7 @@ LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAIT
 
 407
 
-- l’équité vis-à-vis des différentes catégories de retraité(e)s. À cet
-
-égard une vigilance particulière est à porter aux éventuels effets cumulatifs, sur certaines situations, des évolutions qui pourraient être apportées aux règles de la réversion. Les différentes pistes de réflexion évoquées ci-après ne sauraient en particulier être considérées comme devant se cumuler entre elles. Il s’agit d’un inventaire de choix alternatifs qui pourraient être envisagées.
+- l’équité vis-à-vis des différentes catégories de retraité(e)s. À cet égard une vigilance particulière est à porter aux éventuels effets cumulatifs, sur certaines situations, des évolutions qui pourraient être apportées aux règles de la réversion. Les différentes pistes de réflexion évoquées ci-après ne sauraient en particulier être considérées comme devant se cumuler entre elles. Il s’agit d’un inventaire de choix alternatifs qui pourraient être envisagées.
 
 C’est au regard de ces garanties indispensables que pourraient être approfondies les pistes d’évolution suivantes.
 
@@ -14380,8 +14378,8 @@ enveloppe des médecins en Allemagne
 
 | Niveau d’organisation | Participants à la négociation | Résultat de la négociation |
 | --- | --- | --- |
-| Bund | • Confédération fédérale des caisses d’assurance maladie • Union fédérale des médecins de caisses (représentées paritairement au sein du Comité d’évaluation) | • Valeur fédérale d’orientation du point • Grille uniforme d’évaluation |
-| › Länder | • Caisses locales d’assurance maladie • Union locale des médecins de caisse | • Adaptation locale de la valeur du point (rare) • Adaptation locale de la grille (rare) • Détermination des volumes de soins conduisant à celle d’une enveloppe de rémunérations globale |
+| Bund | - Confédération fédérale des caisses d’assurance maladie<br>- Union fédérale des médecins de caisses (représentées paritairement au sein du Comité d’évaluation) | - Valeur fédérale d’orientation du point<br>- Grille uniforme d’évaluation |
+| › Länder | - Caisses locales d’assurance maladie<br>- Union locale des médecins de caisse | - Adaptation locale de la valeur du point (rare)<br>- Adaptation locale de la grille (rare)<br>- Détermination des volumes de soins conduisant à celle d’une enveloppe de rémunérations globale |
 <!-- /tableau -->
 
 Source :   Cour des comptes d’après le code social allemand, livre V.

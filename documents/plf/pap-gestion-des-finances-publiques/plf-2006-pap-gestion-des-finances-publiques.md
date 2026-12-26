@@ -616,7 +616,7 @@ La DGDDI poursuivra comme objectif principal la maîtrise des dépenses liées a
 
 En tant qu’opérateur de référence des flux comptables et financiers de l’Etat, le réseau du Trésor public exerce un rôle central dans la chaîne des recettes et dépenses des ministères et autorités déconcentrées de l’Etat et dans la mise en place de la nouvelle fonction comptable de l’Etat, aux normes de la LOLF.
 
-###### • Recettes non fiscales de l’Etat
+###### Recettes non fiscales de l’Etat
 
 Outre son intervention dans le recouvrement fiscal, le réseau du Trésor public assure le recouvrement des recettes non fiscales émises par les autres services de l’Etat, qui doivent être distinguées en deux catégories principales :
 
@@ -628,7 +628,7 @@ Cette fonction fait en outre l’objet d’une modernisation accrue, en partenar
 
 - D’autre part, les services des trésoreries générales assurent, pour le compte des services déconcentrés des ministères, le recouvrement des produits divers du budget de l’Etat, qui regroupent des recettes telles que les retenues et cotisations sociales au profit de l’Etat, les prélèvements sur le produit des jeux, les fonds de concours, la récupération d’indus sur rémunérations et pensions…
 
-###### • Paiement des dépenses de l’Etat
+###### Paiement des dépenses de l’Etat
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
@@ -640,7 +640,7 @@ La fonction de contrôle et paiement des dépenses s’exerce selon des méthode
 
 L’activité spécifique de paiement des pensions de l’Etat est retracée au sein de l’action 6 du programme.
 
-###### • Comptabilité de l’Etat
+###### Comptabilité de l’Etat
 
 Etroitement liée à l’exigence démocratique de transparence des comptes publics, la mission comptable du Trésor public ne se réduit pas au seul enregistrement comptable des flux financiers, mais intègre également la production et la valorisation des informations, issues des systèmes budgétaires et comptables, à destination du Gouvernement (situation hebdomadaire, situation résumée des opérations de trésorerie), du Parlement, des ministères et services déconcentrés, de la Cour des Comptes, ou des instances européennes (comptes nationaux des administrations publiques).
 
@@ -662,7 +662,7 @@ La gestion des pensions des agents de l’Etat (fonctionnaires civils, militaire
 
 - une nouvelle organisation du réseau comptable, articulée autour, d’une part, des départements comptables ministériels (DCM), rapprochant le comptable des gestionnaires centraux, et, d’autre part de la fonction comptable des trésoreries générales à l’égard des services déconcentrés de l’Etat.
 
-###### • Prestations d’expertise
+###### Prestations d’expertise
 
 Le Trésor public offre une gamme diversifiée de prestations d’expertise, encadrées par des engagements de service, dont notamment :
 
@@ -746,7 +746,7 @@ L’exercice des métiers du secteur public local repose sur les unités opérat
 
 La modernisation de l’exercice de ces métiers prendra appui sur la refonte complète et l’unification des applications informatiques dédiées au secteur local, mise en œuvre à travers le programme HELIOS, appelé à être déployé progressivement à partir de fin 2005.
 
-###### • Recettes non fiscales du secteur public local
+###### Recettes non fiscales du secteur public local
 
 Il s’agit du recouvrement des recettes non fiscales directement émises par les collectivités et établissements publics locaux. S’élevant à 45,3 milliards d’euros en 2004 (hors dotations de l’Etat et subventions), ces recettes très diverses comprennent, par exemple, les produits issus d’activités scolaires et périscolaires (cantines, crèches…), les redevances d’eau et d'assainissement des communes, les loyers pour les offices publics d’habitation à loyer modéré (OPHLM), les prestations facturées par les établissements publics de santé.
 
@@ -760,7 +760,7 @@ Des analyses de réingénierie des processus ont permis d’identifier les marge
 
 - l’amélioration de l’efficacité de la chaîne du recouvrement précontentieux et contentieux, en s’appuyant sur des moyens juridiques rénovés (opposition à tiers détenteur, renforcement du droit de communication).
 
-###### • Dépenses du secteur public local
+###### Dépenses du secteur public local
 
 Les trésoreries assurent le contrôle et le paiement de l’intégralité des dépenses des collectivités et établissements publics locaux (301,2 milliards d’euros en 2004).
 
@@ -776,7 +776,7 @@ Parallèlement, des simplifications touchant les procédures de règlement des d
 
 gestionnaires une chaîne entièrement dématérialisée pour exécuter leurs achats de petits montants).
 
-###### • Comptabilité du secteur public local
+###### Comptabilité du secteur public local
 
 La DGCP assure la conception et la modernisation des cadres comptables des collectivités et établissements publics locaux, intégrant les standards de qualité et de sincérité comptable, déclinés en fonction des spécificités des organismes (communes, départements, régions, SPIC, établissements de coopération intercommunale, établissements publics de santé, établissements médico-sociaux, offices d’HLM …).
 
@@ -788,7 +788,7 @@ La fonction de tenue des comptes permet in fine :
 
 - de mettre à la disposition des décideurs publics et des citoyens des données synthétiques ou détaillées sur les finances locales, grâce à la valorisation des données comptables, qui sont par ailleurs mises en ligne sur le site «Minefi collectivités locales ».
 
-###### • Prestations d’expertise et d’appui au secteur public local
+###### Prestations d’expertise et d’appui au secteur public local
 
 La mission d’expertise et d’appui exercée par le Trésor public auprès des élus locaux concerne tous les domaines de l’activité financière locale :
 
@@ -866,7 +866,7 @@ Ces différents axes stratégiques sont traduits par trois objectifs complément
 
 - renforcer la lutte contre la fraude fiscale et le recouvrement offensif des impôts et des amendes (objectif 3).
 
-###### • La volonté de prendre en compte les attentes des citoyens et des contribuables, en rendant les services au meilleur coût et en assurant la transparence des comptes publics.
+- La volonté de prendre en compte les attentes des citoyens et des contribuables, en rendant les services au meilleur coût et en assurant la transparence des comptes publics.
 
 La recherche d’une plus grande efficience de la gestion est déjà largement engagée au sein des réseaux chargés de la mise en œuvre du programme, qui ont conclu dès 2000 leurs premiers contrats de performance. Il s’agit d’accroître la qualité des services rendus tout en maîtrisant leur coût pour la collectivité, ce dont témoignent, de manière complémentaire, d’une part les taux d’intervention des administrations financières et d’autre part la mesure de leur productivité. Cette recherche d’efficience se poursuivra durant les prochaines années, sous l’effet des simplifications, de la réorganisation des processus mais aussi du recours aux nouvelles technologies, vecteur privilégié d’une meilleure qualité de service au meilleur coût.
 
@@ -880,7 +880,7 @@ les services :
 
 - améliorer la qualité comptable, un des enjeux majeurs de la LOLF, afin que les organismes publics restituent une information sincère, transparente et fidèle de leur action à travers leurs comptes (objectif 5).
 
-###### • L’amélioration de la qualité des services rendus aux bénéficiaires et partenaires de l’action des services constitue la troisième finalité centrale du programme.
+- L’amélioration de la qualité des services rendus aux bénéficiaires et partenaires de l’action des services constitue la troisième finalité centrale du programme.
 
 Partagé par tous les services intervenant pour la mise en œuvre du programme, l’axe qualité de service trouve de nombreux échos dans la stratégie inspirant leur action. La rapidité de paiement vis-à-vis des créanciers de l’Etat comme la rapidité de traitement des dossiers de pensions des agents publics, en sont des illustrations très concrètes.
 
@@ -2961,11 +2961,11 @@ Ce programme est structuré autour de  cinq actions :
 
 ##### Action n° 01 : Etat-major, médiation et politiques transversales
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action vise à développer et promouvoir l’unité ministérielle et la coordination entre les programmes. Il s’agit de définir les orientations et d’assurer leur mise en œuvre, en utilisant au mieux les compétences dans les domaines transversaux et en fournissant aux agents et aux services des prestations permettant d’optimiser les coûts et de faciliter la bonne exécution des missions du ministère.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 La mise en œuvre de cette action incombe aux structures d’état-major que constituent les cabinets ministériels et le secrétaire général, ainsi que celles du médiateur et du haut fonctionnaire de défense, de l’agence centrale des achats et d’une partie de la DPMA.
 
@@ -3011,11 +3011,11 @@ Ce pôle assure également la coordination des systèmes d’information et des 
 
 ##### Action n° 02 : Expertise, audit, évaluation et contrôle
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 L’action a pour finalité d’éclairer les décideurs publics aux moyens d’audits, d’avis et de contrôle afin de contribuer à une gestion publique rigoureuse et efficace du secteur public et de l’utilisation des ressources publiques.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Cette action est mise en œuvre par les corps d’inspection et de contrôle du ministère : l’inspection générale des finances, le contrôle général économique et financier, en charge de fonctions de contrôle générales, le conseil général des mines et le conseil général des technologies de l’information, plus spécialisés.
 
@@ -3047,7 +3047,7 @@ la gestion du corps interministériel des ingénieurs des télécommunications, 
 
 ##### Action n° 03 : Promotion de l’action du ministère
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action mise en œuvre par le service de la communication (SIRCOM) poursuit plus particulièrement deux finalités complémentaires :
 
@@ -3063,7 +3063,7 @@ Ces actions concernent le grand public et ses diverses composantes ou des public
 
 Cette finalité s’articule autour de trois axes majeurs : pour le public externe, promouvoir les politiques économiques, financières et industrielles mises en œuvre dans le cadre des programmes du Minéfi,  et  valoriser les missions du Minéfi et, en interne, favoriser le sentiment d'appartenance des agents à une identité ministérielle commune.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 Afin d’atteindre ces finalités, le SIRCOM s’appuie sur la combinaison de quatre moyens d’action principaux que sont :
 
@@ -3111,7 +3111,7 @@ Le SIRCOM répond, par exemple, aux demandes de cette clientèle interne en mati
 
 ##### Action n° 04 : Contribution au respect du droit et à la sécurité juridique
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Cette action vise une triple finalité :
 
@@ -3123,7 +3123,7 @@ Cette action vise une triple finalité :
 
 Ces finalités regroupent quatre grands domaines d’activité que sont l’élaboration du droit interne et la transposition du droit communautaire de la commande publique, l’expertise et le conseil juridiques, la veille juridique et la valorisation, les activités contentieuses.
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 L’action est mise en œuvre par la direction des affaires juridiques (DAJ) qui est organisée en quatre sous-directions comprenant chacune trois bureaux (plus, pour ce qui concerne la 1ère sous-direction, la commission des marchés publics de l’Etat qui lui est rattachée) auxquels s’ajoute le bureau des ressources humaines et des affaires générales.
 
@@ -3157,7 +3157,7 @@ Ses missions transversales et interministérielles en font une structure ouverte
 
 ##### Action n° 05 : Prestations d’appui et support
 
-###### • Finalités de l’action
+###### Finalités de l’action
 
 Le regroupement des fonctions support de l’ensemble des services centraux vise à améliorer la qualité de la dépense dans les domaines transversaux. Il permet d’optimiser le coût de gestion, grâce aux économies d’échelles et à la mutualisation des ressources et des moyens d’action d’intérêt commun. L’expertise acquise dans l’exercice de ces fonctions est parallèlement réinvestie au profit de l’ensemble des services du ministère en appui des fonctions support prises en charge par les programmes de politique.
 
@@ -3165,7 +3165,7 @@ Le regroupement des fonctions support de l’ensemble des services centraux vise
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
 <!-- pied-page: 71 -->
 
-###### • Mise en œuvre de l’action
+###### Mise en œuvre de l’action
 
 1 – Les fonctions support des services centraux La DPMA assure l’ensemble des fonctions support de l’administration centrale et des cabinets ministériels,  en sa qualité de prestataire de services dans les domaines informatique, logistique, immobilier ou de ressources humaines et de formation, ainsi que d’exécution financière et de contrôle de gestion. A ce titre, elle conçoit et met en œuvre la politique informatique et du travail en réseau dans les directions d’administration centrale avec leurs correspondants, et en particulier :
 

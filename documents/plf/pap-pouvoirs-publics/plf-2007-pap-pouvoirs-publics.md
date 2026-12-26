@@ -469,9 +469,7 @@ Les charges de personnel représentent 45 ,76 % des charges brutes, pour un mont
 
 - salaires des 91 contractuels rémunérés sur les crédits de l’Elysée ; outre quelques collaborateurs de cabinet, ces contractuels exercent, à titre permanent, des fonctions de personnel de service ou de personnel administratif en remplacement des militaires du contingent (consécutivement à la suspension du service national) ; s’y ajoute un nombre variable de contractuels occasionnels recrutés pour les réceptions officielles (3 295 700 €) ;
 
-- indemnités pour sujétions particulières versées à tous les personnels en fonctions à la Présidence de la République
-
-(6 950 000 €) ;
+- indemnités pour sujétions particulières versées à tous les personnels en fonctions à la Présidence de la République (6 950 000 €) ;
 
 - charges sociales et diverses (2 980 500 €)
 

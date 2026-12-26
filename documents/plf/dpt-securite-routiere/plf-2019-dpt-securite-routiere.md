@@ -526,66 +526,48 @@ L’ONISR est dirigé par un secrétaire général assisté d'un adjoint. Il com
 
 Au titre de sa compétence statistique, l’ONISR :
 
-✔ anime le réseau des observatoires locaux de sécurité routière, ainsi que des services déconcentrés de l’Etat
+- anime le réseau des observatoires locaux de sécurité routière, ainsi que des services déconcentrés de l’Etat chargés du suivi de l’activité des forces de l’ordre en matière de sécurité routière et de l’analyse des remontées rapides « accidents » ;
 
-chargés du suivi de l’activité des forces de l’ordre en matière de sécurité routière et de l’analyse des remontées rapides « accidents » ;
-
-✔ assure la maîtrise d’ouvrage du système d’information relatif aux accidents et aux infractions au code de la
-
-route et son interfaçage avec d’autres systèmes d’information ;
+- assure la maîtrise d’ouvrage du système d’information relatif aux accidents et aux infractions au code de la route et son interfaçage avec d’autres systèmes d’information ;
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
-✔ garantit la qualité de l’ensemble de la chaîne de remontée et d’analyse des accidents et des infractions au
+- garantit la qualité de l’ensemble de la chaîne de remontée et d’analyse des accidents et des infractions au code de la route ;
 
-code de la route ;
+- collecte, met en forme, interprète et diffuse les données et analyses de l’accidentalité routière et des comportements en circulation ;
 
-✔ collecte, met en forme, interprète et diffuse les données et analyses de l’accidentalité routière et des
-
-comportements en circulation ;
-
-✔ produit des bulletins périodiques et bilans annuels de l’accidentalité routière et des comportements en
-
-circulation, notamment à travers les infractions et leur impact sur le permis à points.
+- produit des bulletins périodiques et bilans annuels de l’accidentalité routière et des comportements en circulation, notamment à travers les infractions et leur impact sur le permis à points.
 
 Au titre de sa compétence de pilotage des études et de la recherche en matière de sécurité routière, l’ONISR :
 
-✔ oriente la recherche et pilote les études d’accidentalité routière et des comportements en circulation ;
+- oriente la recherche et pilote les études d’accidentalité routière et des comportements en circulation ;
 
-✔ coordonne l’évaluation des mesures de sécurité routière en lien avec les services de la DSR ;
+- coordonne l’évaluation des mesures de sécurité routière en lien avec les services de la DSR ;
 
-✔ coordonne les études et enquêtes réalisées ou commanditées par les services déconcentrés de l’Etat en
+- coordonne les études et enquêtes réalisées ou commanditées par les services déconcentrés de l’Etat en matière de sécurité routière ;
 
-matière de sécurité routière ;
+- valorise les résultats des études, projets de recherche et évaluations ;
 
-✔ valorise les résultats des études, projets de recherche et évaluations ;
-
-✔ représente la France au sein des réseaux européens et internationaux s’intéressant à la connaissance de
-
-l’accidentalité routière et des comportements en circulation.
+- représente la France au sein des réseaux européens et internationaux s’intéressant à la connaissance de l’accidentalité routière et des comportements en circulation.
 
 ### 2.2 Le Programme de recherche de la DSR
 
 Pour répondre aux nouveaux enjeux de sécurité routière, la Délégation à la sécurité routière (DSR) a redéfini sa stratégie en matière de recherches et d’études autour de 7 thèmes prioritaires pour 2018– 2022 :
 
-✔ les usagers vulnérables ;
+- les usagers vulnérables ;
 
-✔ les jeunes et les personnes âgées ;
+- les jeunes et les personnes âgées ;
 
-✔ la réduction du nombre de blessés graves ;
+- la réduction du nombre de blessés graves ;
 
-✔ les facteurs comportementaux (la vitesse, l’alcool, les stupéfiants, le non-respect des règles de circulation, le
+- les facteurs comportementaux (la vitesse, l’alcool, les stupéfiants, le non-respect des règles de circulation, le défaut d’attention et la perte de vigilance) ;
 
-défaut d’attention et la perte de vigilance) ;
+- les aides au respect des règles et à la circulation en sécurité ;
 
-✔ les aides au respect des règles et à la circulation en sécurité ;
+- le véhicule intelligent ;
 
-✔ le véhicule intelligent ;
-
-✔ l’évaluation de l’action publique en faveur de la sécurité routière et synergies avec d’autres politiques
-
-publiques.
+- l’évaluation de l’action publique en faveur de la sécurité routière et synergies avec d’autres politiques publiques.
 
 Pour améliorer la visibilité de son offre de financement la DSR a également souhaité publier un appel à projets qui s’adresse à toutes les communautés scientifiques et à tous les acteurs, publics ou privés, impliqués dans la recherche en matière de sécurité routière.
 
@@ -637,31 +619,29 @@ Le troisième axe (« aménager et protéger les territoires ») intègre la que
 
 L’essentiel du champ de la santé, de l’accessibilité, du confort et de la sécurité de l’usager des transports s’inscrit dans le champ scientifique du département TS2 (Transport, Santé et Sécurité). Ce département porte ainsi 7 thématiques stratégiques dans lesquels s’inscrivent les travaux de recherche de l’IFSTTAR en 2017 :
 
-✔ l’évaluation et aide à la décision en matière de transport ;
+- l’évaluation et aide à la décision en matière de transport ;
 
-✔ les facteurs d’insécurité routière primaire et les interactions homme-machine ;
+- les facteurs d’insécurité routière primaire et les interactions homme-machine ;
 
-✔ es conséquences de la mobilité sur la morbidité ;
+- es conséquences de la mobilité sur la morbidité ;
 
-✔ l’Homme virtuel ;
+- l’Homme virtuel ;
 
-✔ l’usager de la voiture automatisée et connectée ;
+- l’usager de la voiture automatisée et connectée ;
 
-✔ la mobilité de l’Homme fragilisé, vieillissement et handicap ;
+- la mobilité de l’Homme fragilisé, vieillissement et handicap ;
 
-✔ la santé et la mobilité du quotidien.
+- la santé et la mobilité du quotidien.
 
 Le département AME (Aménagement, Mobilité et Environnement) fédère également des recherches dans le champ de la mobilité et des transports des personnes et des biens considérés dans leurs interrelations avec les dynamiques technologiques et socio-économiques, l’environnement naturel et construit, et l’aménagement des territoires et de la ville.
 
 Les travaux conduits au sein du département AME se construisent autour :
 
-✔ de l’analyse des interactions entre un système de ressources et un système d’acteurs ;
+- de l’analyse des interactions entre un système de ressources et un système d’acteurs ;
 
-✔ d’une analyse centrée sur l’humain et son milieu environnant anthropisé ou naturel ;
+- d’une analyse centrée sur l’humain et son milieu environnant anthropisé ou naturel ;
 
-✔ d’approches pluri-disciplinaires et systémiques permettant d’articuler les dimensions environnementale,
-
-sociale et économique.
+- d’approches pluri-disciplinaires et systémiques permettant d’articuler les dimensions environnementale, sociale et économique.
 
 ### 2.3. Les travaux réalisées par l’IFSTTAR en sécurité routière pour le compte de la DSR
 
@@ -787,17 +767,17 @@ Le CEREMA y a inscrit son ambition de jouer un rôle de conseil et d’accompagn
 
 CEREMA notamment la mobilité, l’urbanisme et les infrastructures. Son périmètre regroupe alors plusieurs composantes portant sur les infrastructures, les véhicules et les usagers et leurs comportements, croisant des compétences connexes, selon la structuration suivante :
 
-✔ systèmes d’information de la DSR (nouvel outil accident, base de donnée accidents, alimentation et diffusion) ;
+- systèmes d’information de la DSR (nouvel outil accident, base de donnée accidents, alimentation et diffusion) ;
 
-✔ expérimentations et évaluations ;
+- expérimentations et évaluations ;
 
-✔ connaissance de l’accidentalité ;
+- connaissance de l’accidentalité ;
 
-✔ développement de la méthodologie pour les collectivités ;
+- développement de la méthodologie pour les collectivités ;
 
-✔ appui à la diffusion de la méthodologie pour les collectivités ;
+- appui à la diffusion de la méthodologie pour les collectivités ;
 
-✔ « études DGITM » à dominante sécurité routière (exploitation en sécurité du RRN).
+- « études DGITM » à dominante sécurité routière (exploitation en sécurité du RRN).
 
 Le programme des activités du CEREMA comprend à la fois des études centrales et locales. Pour la première fois en
 
@@ -946,17 +926,13 @@ Enfin, l'Organisation Mondiale de la Santé (OMS) suit l'évolution de l'acciden
 
 Un comité des experts a été constitué afind’apporter un éclairage scientifique et technique aux travaux et recommandations du Conseil national de la sécurité routière (CNSR). Ses principales missions consistent à :
 
-✔ identifier des pistes d'actions scientifiquement étayées ;
+- identifier des pistes d'actions scientifiquement étayées ;
 
-✔ dresser un état des connaissances ;
+- dresser un état des connaissances ;
 
-✔ émettre des avis scientifiques et techniques sur des stratégies, des mesures ou des recommandations
+- émettre des avis scientifiques et techniques sur des stratégies, des mesures ou des recommandations envisagées ;
 
-envisagées ;
-
-✔ produire de la synthèse de connaissances, en mobilisant le cas échéant des ressources extérieures sous
-
-forme d'expertises collectives spécifiques.
+- produire de la synthèse de connaissances, en mobilisant le cas échéant des ressources extérieures sous forme d'expertises collectives spécifiques.
 
 Lors de la mandature 2012-2015, le comité des experts est venu en appui de la délégation à la sécurité et à la circulation routières (DSCR) et du Conseil national de la sécurité routière (CNSR) en proposant une stratégie pour réduire le nombre de personnes tuées à l’échéance de 2020. En 2013, ces mesures ont été hiérarchisées dans deux tomes qui précisent également les éléments ayant procédé à ces choix. Ces deux tomes ont été présentés au CNSR en 2013 et 2014.
 
@@ -968,13 +944,13 @@ L’ONISR renforce de plus son programme d’évaluation de la politique publiqu
 
 Le  Registre du Rhône recense l’ensemble des victimes d’accidents de la circulation routière survenus dans le département. Afin de le pérenniser, puis l’étendre à la région Auvergne-Rhône-Alpes, pour disposer ainsi de données relatives à des territoires plus ruraux, une étude externalisée est en cours. Elle prévoit de :
 
-✔ réaliser un diagnostic de l’existant ;
+- réaliser un diagnostic de l’existant ;
 
-✔ identifier des scénarios d’évolution du Registre du Rhône ;
+- identifier des scénarios d’évolution du Registre du Rhône ;
 
-✔ formuler un plan d’action de déploiement du scénario retenu ;
+- formuler un plan d’action de déploiement du scénario retenu ;
 
-✔ assister les parties prenantes au déploiement de ce plan d’action.
+- assister les parties prenantes au déploiement de ce plan d’action.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
@@ -1023,29 +999,29 @@ Ces parcours permettent à l'élève de développer, dans les situations concrè
 
 Ainsi, sont mises en œuvre des actions d’éducation à la sécurité routière centrées sur les compétences psychosociales telles que :
 
-✔ l’influence des pairs ;
+- l’influence des pairs ;
 
-✔ la connaissance de soi ;
+- la connaissance de soi ;
 
-✔ l’estime de soi ;
+- l’estime de soi ;
 
-✔ la maitrise de soi et de ses émotions ;
+- la maitrise de soi et de ses émotions ;
 
-✔ l’autonomie et la prise de décision.
+- l’autonomie et la prise de décision.
 
 À tous les échelons, académique, départemental, inter degrés, inter établissements et dans l’établissement, le comité d'éducation à la santé et à la citoyenneté (CESC) est une instance particulièrement adaptée, donc à privilégier, pour définir et impulser les actions éducatives. La circulaire n° 2016-114 du 10 août 2016 relative aux orientations générales pour les comités d'éducation à la santé et à la citoyenneté a permis de réaffirmer l’importance de mener des actions éducatives impliquant l’ensemble des membres de la communauté éducative ainsi que les partenaires de l’éducation nationale.
 
 Enfin, une convention cadre de partenariat, signée le 6 septembre 2016, renforce la collaboration entre la direction générale de l’enseignement scolaire (DGESCO) et la délégation à la sécurité routière (DSR) dans le domaine de la sensibilisation, de la prévention et de l’ESR des enfants et des jeunes scolarisés. Cette collaboration se traduit par la participation concertée dans plusieurs domaines :
 
-✔ collaborations locales visant à mettre en place des actions en direction des enfants et des jeunes scolarisés ;
+- collaborations locales visant à mettre en place des actions en direction des enfants et des jeunes scolarisés ;
 
-✔ formation des personnels de l’éducation nationale à l’éducation à la sécurité routière ;
+- formation des personnels de l’éducation nationale à l’éducation à la sécurité routière ;
 
-✔ élaboration de ressources en éducation à la sécurité routière ;
+- élaboration de ressources en éducation à la sécurité routière ;
 
-✔ réalisation d’enquêtes et travaux de recherche ;
+- réalisation d’enquêtes et travaux de recherche ;
 
-✔ diffusion de l’information, notamment par des sites internet.
+- diffusion de l’information, notamment par des sites internet.
 
 ### Dans les écoles relevant du premier degré, (programme 140 « Enseignement scolaire public du premier degré »),
 
@@ -1114,21 +1090,13 @@ Le téléchargement des épreuves, perfectionné en 2012 au moyen du « tirage a
 
 Dans l’objectif de généraliser les actions d'éducation à la sécurité routière à l'ensemble des lycées et des formations en apprentissage, la circulaire n° 2015-082 du 22 avril 2015 précise les modalités d’organisation d’une demi-journée obligatoire dédiée à la sensibilisation à la sécurité routière pour l’ensemble des entrants en lycée et en centre de formation d’apprentis (CFA) public. Cette circulaire, en vigueur depuis la rentrée 2015, vise à :
 
-✔ élargir le public concerné à tous les entrants en lycée et non aux seuls élèves de classe de seconde afin
+- élargir le public concerné à tous les entrants en lycée et non aux seuls élèves de classe de seconde afin d’inclure notamment les premières années de CAP ;
 
-d’inclure notamment les premières années de CAP ;
+- faire assurer cette sensibilisation par les équipes éducatives des établissements et l’organiser en cohérence et complémentarité avec l’ensemble des actions de l’établissement visant à une approche transversale de la citoyenneté ; elle s’inscrit donc dans la politique éducative de l’établissement définie dans le cadre du comité d’éducation à la santé et à la citoyenneté (CESC) et doit être intégrée au projet d’établissement ;
 
-✔ faire assurer cette sensibilisation par les équipes éducatives des établissements et l’organiser en cohérence et
+- recourir à un partenariat associatif possible dans la mesure où celui-ci est intégré à un projet pédagogique piloté par l’équipe éducative ;
 
-complémentarité avec l’ensemble des actions de l’établissement visant à une approche transversale de la citoyenneté ; elle s’inscrit donc dans la politique éducative de l’établissement définie dans le cadre du comité d’éducation à la santé et à la citoyenneté (CESC) et doit être intégrée au projet d’établissement ;
-
-✔ recourir à un partenariat associatif possible dans la mesure où celui-ci est intégré à un projet pédagogique
-
-piloté par l’équipe éducative ;
-
-✔ inclure dans le contenu de cette demi-journée obligatoire la prise en compte de la tendance à la prise de
-
-risque caractéristique de la période de l’adolescence et l’appui sur les compétences sociales et civiques.
+- inclure dans le contenu de cette demi-journée obligatoire la prise en compte de la tendance à la prise de risque caractéristique de la période de l’adolescence et l’appui sur les compétences sociales et civiques.
 
 Afin d’accompagner les équipes et en complément des personnes ressources au sein de l’établissement, du département ou de l’académie, une mallette pédagogique dématérialisée a été créée et est disponible sur le site
 
@@ -1171,19 +1139,13 @@ Par ailleurs, depuis plus de dix ans, une part de la subvention pour charge de s
 
 Depuis 2010,  la part dédiée de la subvention est déléguée pour la mise en place d’actions spécifiques telles que :
 
-✔ la réalisation et actualisation d’un portail Internet national recensant les ressources pédagogiques
+- la réalisation et actualisation d’un portail Internet national recensant les ressources pédagogiques disponibles ;
 
-disponibles ;
+- la participation à l’animation du réseau des correspondants académiques sécurité routière ainsi que l’animation du réseau des référents sécurité routière Canopé ;
 
-✔ la participation à l’animation du réseau des correspondants académiques sécurité routière ainsi que
+- la duplication et la distribution du matériel d’examen pour les épreuves des ASSR, notamment pour les élèves scolarisés dans des établissements relevant d’autres ministères ;
 
-l’animation du réseau des référents sécurité routière Canopé ;
-
-✔ la duplication et la distribution du matériel d’examen pour les épreuves des ASSR, notamment pour les élèves
-
-scolarisés dans des établissements relevant d’autres ministères ;
-
-✔ la participation à la mise à jour de la base informatique des questions pour les épreuves ASSR et son suivi.
+- la participation à la mise à jour de la base informatique des questions pour les épreuves ASSR et son suivi.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 41 -->
@@ -1200,13 +1162,11 @@ La mise en œuvre des actions pour l’éducation à la sécurité routière à 
 
 En matière de sécurité routière, la gendarmerie participe principalement à trois actions de prévention à destination des jeunes :
 
-✔ l'opération « permis piéton », qui cible les classes de CE2 ;
+- l'opération « permis piéton », qui cible les classes de CE2 ;
 
-✔ l'opération « 10 de conduite », qui vise les futurs jeunes conducteurs (14-18 ans), menée dans le cadre d'une
+- l'opération « 10 de conduite », qui vise les futurs jeunes conducteurs (14-18 ans), menée dans le cadre d'une convention avec Groupama, Renault et Total ;
 
-convention avec Groupama, Renault et Total ;
-
-✔ les « pistes d'éducation routière », en partenariat avec l’association la Prévention Routière.
+- les « pistes d'éducation routière », en partenariat avec l’association la Prévention Routière.
 
 En 2017, 244 513 jeunes ont été sensibilisés au risque de la sécurité routière et 16 309 missions « actions de prévention partenariat » ont été menées par la gendarmerie.
 
@@ -1256,19 +1216,15 @@ Le soutien au global aux différents projets intégrant des actions de sensibili
 
 La fédération française de cyclisme s’inscrit aussi pleinement dans la sensibilisation de ses publics et de ses jeunes en particulier aux risques de la route. Pour cela elle agit sur trois axes forts en :
 
-✔ développant un réseau d’Ecoles Françaises de Cyclisme permettant de structurer l’apprentissage du vélo et
-
-d’ouvrir les clubs à de nouveaux publics (jeunes enfants, loisirs) et de nouveaux enjeux (autonomie à vélo,
+- développant un réseau d’Ecoles Françaises de Cyclisme permettant de structurer l’apprentissage du vélo et d’ouvrir les clubs à de nouveaux publics (jeunes enfants, loisirs) et de nouveaux enjeux (autonomie à vélo,
 
 Savoir-Rouler)
 
-✔ collaborant avec le secteur scolaire pour développer la pratique du vélo à l’Ecole et promouvoir le SAVOIR-
+- collaborant avec le secteur scolaire pour développer la pratique du vélo à l’Ecole et promouvoir le SAVOIR-
 
 ROULER
 
-✔ mettant en œuvre des actions de détection de talents et de développement des pratiques cyclistes, et pas
-
-seulement les pratiques cyclistes urbaines, avec les maisons de quartier et les centres sociaux-culturels.
+- mettant en œuvre des actions de détection de talents et de développement des pratiques cyclistes, et pas seulement les pratiques cyclistes urbaines, avec les maisons de quartier et les centres sociaux-culturels.
 
 Le soutien au global aux différents projets intégrant des actions de sensibilisation des jeunes usagers est de 200 000 € pour 2018. La quote-part en lien avec les actions de sécurité routière est de 10%, soit 20 000 €
 
@@ -1280,36 +1236,32 @@ Par ailleurs l’UFOLEP s’inscrit dans la campagne « agir pour la sécurité 
 
 La fédération s’engage dans les Plans d’Action à la Sécurité Routière via :
 
-✔ des actions de formation et de prévention aux conduites addictives ;
+- des actions de formation et de prévention aux conduites addictives ;
 
-✔ sur la route (alcool, drogue, …) ;
+- sur la route (alcool, drogue, …) ;
 
-✔ des actions de formation et de prévention aux conduites à risques sur
+- des actions de formation et de prévention aux conduites à risques sur
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
-✔ la route (vitesse, fatigue, …) ;
+- la route (vitesse, fatigue, …) ;
 
-✔ des actions de formation aux gestes de premiers secours (PSC1) ;
+- des actions de formation aux gestes de premiers secours (PSC1) ;
 
-✔ des mises en situation du public en matière de conduite.
+- des mises en situation du public en matière de conduite.
 
 La déclinaison opérationnelle du « savoir rouler à vélo » prévue par la mesure 10 du CISR du 9 janvier 2018 est déjà mise en oeuvre. Pilotée par la Direction des Sports en lien avec les fédérations partenaires, elle s’articule autour de plusieurs axes participant à la sensibilisation des jeunes (6-11 ans) aux risques de la route, à savoir :
 
-✔ la définition d’un socle commun de séances « savoir rouler à vélo », déclinée en deux parties, « savoir pédaler
+- la définition d’un socle commun de séances « savoir rouler à vélo », déclinée en deux parties, « savoir pédaler
 
 » et « savoir circuler à vélo » sur la voie publique en toute sécurité intégrant l’apprentissage des notions liées à la sécurité routière.
 
-✔ la création d’une cartographie à destination des potentiels prescripteurs permettant d’identifier et de
+- la création d’une cartographie à destination des potentiels prescripteurs permettant d’identifier et de communiquer sur l’ensemble des opérations proposées,
 
-communiquer sur l’ensemble des opérations proposées,
+- la création et diffusion d’un kit de communication du « savoir rouler à vélo » (logo, infographies, vidéo, bannières, communiqués de presse),
 
-✔ la création et diffusion d’un kit de communication du « savoir rouler à vélo » (logo, infographies, vidéo,
-
-bannières, communiqués de presse),
-
-✔ la participation à la réalisation des études sur différents types de protection comme les casques. .
+- la participation à la réalisation des études sur différents types de protection comme les casques. .
 
 ### Les actions de prévention organisées par le programme 182 « Protection judiciaire de la jeunesse » s’inscrivent dans les priorités de la délégation à la sécurité routière et de ses partenaires européens, que sont l’enseignement des
 
@@ -1770,28 +1722,18 @@ Des démarches «thématiques» telles la lutte contre les prises à contresens,
 
 En matière de sécurité des personnels intervenant sur zones de chantiers et d’interventions, l’administration centrale mène de nombreuses actions :
 
-✔ l’organisation, chaque année, d’ateliers de la sécurité des agents des DIR qui visent à permettre les échanges
+- l’organisation, chaque année, d’ateliers de la sécurité des agents des DIR qui visent à permettre les échanges des praticiens de ce domaine ;
 
-des praticiens de ce domaine ;
+- le pilotage d’une étude annuelle de l’accidentalité sur les zones de chantiers et d’interventions sur le réseau routier national non concédé et depuis 2016, la tenue d’un observatoire de l’accidentalité et d’un tableau de bord mensuel ;
 
-✔ le pilotage d’une étude annuelle de l’accidentalité sur les zones de chantiers et d’interventions sur le réseau
+- l’animation d’un groupe de travail national avec les professionnels du transport routier de marchandises (fédérations et organismes de formation) suite à la signature le 15 octobre 2015 d’une charte d’engagement à ne pas rendre le métier des agents des DIR mortel ;
 
-routier national non concédé et depuis 2016, la tenue d’un observatoire de l’accidentalité et d’un tableau de bord mensuel ;
-
-✔ l’animation d’un groupe de travail national avec les professionnels du transport routier de marchandises
-
-(fédérations et organismes de formation) suite à la signature le 15 octobre 2015 d’une charte d’engagement à ne pas rendre le métier des agents des DIR mortel ;
-
-✔ l’animation d’un groupe de travail avec les représentants nationaux des personnels au CHSCT ministériel sur
-
-la prévention des risques auxquels sont exposés les agents des DIR ;
+- l’animation d’un groupe de travail avec les représentants nationaux des personnels au CHSCT ministériel sur la prévention des risques auxquels sont exposés les agents des DIR ;
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
-✔ l’animation d’une Commission Nationale de l’Innovation des Matériels (CNIM) qui valorise les innovations
-
-mises en œuvre par les DIR dans le champ de la sécurité des personnels.
+- l’animation d’une Commission Nationale de l’Innovation des Matériels (CNIM) qui valorise les innovations mises en œuvre par les DIR dans le champ de la sécurité des personnels.
 
 Sont par ailleurs déployés des radars autonomes, dits « radars chantiers »  pour assurer un plus grand respect des limitations de vitesse dans les zones de chantier et donc contribuer à la protection des agents intervenant sur les infrastructures routières (programme 751).
 
@@ -1805,26 +1747,20 @@ Le CEREMA se positionne ainsi auprès des collectivités locales qui gèrent env
 
 La contribution du programme 203 « Infrastructures et services de transports » à la politique de sécurité routière est majoritairement concentrée sur l’action n° 04 « Routes-entretien » (anciennement action 12 « Entretien et exploitation du réseau routier national) », qui comprend l’entretien courant et préventif du réseau routier, de ses dépendances et des équipements sur l’ensemble du réseau non concédé. La prise en compte de la sécurité routière est, dans ce domaine, une préoccupation constante, qui concerne notamment :
 
-✔ le maintien en bon état du patrimoine routier national, afin de garantir aux usagers une circulation dans de
+- le maintien en bon état du patrimoine routier national, afin de garantir aux usagers une circulation dans de bonnes conditions de sécurité ;
 
-bonnes conditions de sécurité ;
+- la protection et la sécurité des personnels d’entretien et d’exploitation ;
 
-✔ la protection et la sécurité des personnels d’entretien et d’exploitation ;
+- l’information et la sensibilisation des usagers ;
 
-✔ l’information et la sensibilisation des usagers ;
-
-✔ l’optimisation de l’écoulement du trafic et la réduction des encombrements, en temps normal comme en
-
-situation de crise, grâce aux actions de gestion de trafic ;
+- l’optimisation de l’écoulement du trafic et la réduction des encombrements, en temps normal comme en situation de crise, grâce aux actions de gestion de trafic ;
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité routière DPT 61 -->
 
-✔ la surveillance du réseau par les agents ou de façon automatisée, qui permet de détecter rapidement les
+- la surveillance du réseau par les agents ou de façon automatisée, qui permet de détecter rapidement les incidents et accidents et de réduire les délais d’intervention ;
 
-incidents et accidents et de réduire les délais d’intervention ;
-
-✔ l’intervention des services lors des crises routières ou pour tout incident signalé sur le réseau.
+- l’intervention des services lors des crises routières ou pour tout incident signalé sur le réseau.
 
 Le programme 203 participe également, dans une moindre mesure, à la politique de sécurité routière au travers de son action 50 « Transport routier » et plus spécifiquement la sous-action 50-03 « Contrôle du transport routier ».
 
@@ -1906,19 +1842,15 @@ Les vérifications et épreuves des citernes routières fixes, démontables ou e
 
 Par ailleurs, les études et travaux pré-réglementaires, nécessaires à l’évolution des dispositions administratives et techniques de la réception des véhicules à moteur et de leurs équipements, visent à introduire dans le droit communautaire et la réglementation technique européenne et internationale les propositions prioritaires des experts nationaux et les argumentaires scientifiques correspondants du point de vue de la sécurité des véhicules et de leurs équipements. Ces études et travaux concernent plus particulièrement :
 
-✔ la procédure de réception et d’exploitation des données (amélioration des échanges en matière de réception
+- la procédure de réception et d’exploitation des données (amélioration des échanges en matière de réception européenne, …) ;
 
-européenne, …) ;
+- la participation française au programme Euro NCAP (groupe de travail, amélioration de la qualification des véhicules, …) ;
 
-✔ la participation française au programme Euro NCAP (groupe de travail, amélioration de la qualification des
+- le protocole d’essai WLTP sur les véhicules légers hybrides ;
 
-véhicules, …) ;
+- l’impact de l’évolution de la réglementation RDE (introduction de la mesure de particules en nombre) ;
 
-✔ le protocole d’essai WLTP sur les véhicules légers hybrides ;
-
-✔ l’impact de l’évolution de la réglementation RDE (introduction de la mesure de particules en nombre) ;
-
-✔ le niveau sonore des véhicules.
+- le niveau sonore des véhicules.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
@@ -2262,19 +2194,19 @@ Le 11 octobre 2016, un appel national en faveur de la sécurité routière a ét
 
 207). Afin de favoriser la sécurité de leurs salariés sur les routes, les dirigeants de ces entreprises s’engagent à respecter 7 préceptes :
 
-✔ limiter aux cas d’urgence, les conversations téléphoniques au volant,
+- limiter aux cas d’urgence, les conversations téléphoniques au volant,
 
-✔ prescrire la sobriété sur la route,
+- prescrire la sobriété sur la route,
 
-✔ exiger le port de la ceinture de sécurité,
+- exiger le port de la ceinture de sécurité,
 
-✔ refuser le dépassement des vitesses autorisées,
+- refuser le dépassement des vitesses autorisées,
 
-✔ intégrer des moments de repos dans le calcul des temps de trajet,
+- intégrer des moments de repos dans le calcul des temps de trajet,
 
-✔ favoriser la formation à la sécurité routière,
+- favoriser la formation à la sécurité routière,
 
-✔ encourager les conducteurs de deux-roues à mieux s’équiper.
+- encourager les conducteurs de deux-roues à mieux s’équiper.
 
 Courant septembre, près d’un millier d’entreprises s’étaient engagées en faveur d’une route plus sûre, ce qui représente un peu moins de 3 millions de salariés.
 
@@ -2356,11 +2288,9 @@ Les parquets recourent à l’ensemble des alternatives (stages de sensibilisati
 
 La loi du 18 novembre 2016 de modernisation de la justice a modifié le code de procédure pénale et le code de la route afin que le mécanisme de l’amende forfaitaire déjà applicable à de nombreuses  contraventions des quatre premières classe (qui permet d’éteindre l’action publique si l’auteur des faits, qui ne conteste pas la procédure devant le juge, paie volontairement une amende forfaitaire (AF) ou, en l’absence de paiement volontaire dans un certain délai, reçoit une amende forfaitaire majorée (AFM) qui peut être exécutée de force par le trésor) soit étendu :
 
-✔ à des contraventions de la 5ème classe (C5) dont la liste sera fixée par décret en Conseil d’Etat ;
+- à des contraventions de la 5ème classe (C5) dont la liste sera fixée par décret en Conseil d’Etat ;
 
-✔ aux délits de défaut de permis de conduire ou de défaut d’assurance, selon des modalités devant être
-
-précisées par décret simple et par arrêté.
+- aux délits de défaut de permis de conduire ou de défaut d’assurance, selon des modalités devant être précisées par décret simple et par arrêté.
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Sécurité routière DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
@@ -2383,13 +2313,11 @@ En 2016, 261 800 condamnations et compositions pénales ont sanctionné 344 750 
 
 Plusieurs voies procédurales permettent aujourd’hui de sanctionner les manquements aux règles de la sécurité routière. Ainsi en 2016, sur les 261 800 procédures:
 
-✔ 111 300 sont des jugements du tribunal (dont 37 900 comparutions sur reconnaissance préalable de
+- 111 300 sont des jugements du tribunal (dont 37 900 comparutions sur reconnaissance préalable de culpabilité (CRPC);
 
-culpabilité (CRPC);
+- 119 100 sont des ordonnances pénales ;
 
-✔ 119 100 sont des ordonnances pénales ;
-
-✔ 31 400 sont des compositions pénales dans le cadre des mesures alternatives aux poursuites.
+- 31 400 sont des compositions pénales dans le cadre des mesures alternatives aux poursuites.
 
 Les compositions pénales sont des mesures alternatives, principalement utilisées pour sanctionner des conduites en état alcoolique ou sous l’emprise de stupéfiants (73%) et dans une moindre mesure, des délits « papiers » (19%). Les ordonnances pénales se partagent entre les infractions relatives à la conduite en état alcoolique ou sous l’emprise de stupéfiants (53%) le grand excès de vitesse (8%) et les délits « papiers » (36%). Enfin, les jugements prononcés en audience du tribunal correctionnel sont pour 50% des condamnations pour conduite en état alcoolique ou sous l’emprise de stupéfiants, pour 32% des condamnations pour infractions « papiers », le reste se partageant entre les infractions visant à échapper au contrôle (8%), les atteintes corporelles (6,5%), les grands excès de vitesse (2,9%) et
 
@@ -2522,31 +2450,23 @@ Ces listes ont été fixées par le décret du 28 décembre 2016, qui a inséré
 
 Celle fixée par l’article R.121-6 ajoute aux infractions déjà prévues dans l’ancienne rédaction de l’article L. 121-3, les infractions suivantes, pour lesquelles est donc désormais encourue la responsabilité pécuniaire du titulaire du certificat d’immatriculation (dans le cas où sa responsabilité pénale n’a pu être établie) :
 
-✔ port de la ceinture de sécurité homologuée dès lors que le siège qu'il occupe en est équipé, prévu à l'article R.
+- port de la ceinture de sécurité homologuée dès lors que le siège qu'il occupe en est équipé, prévu à l'article R.
 
 412-1
 
-✔ usage du téléphone tenu en main, prévu aux premier, quatrième et cinquième alinéas de l'article R. 412-6-1 ;
+- usage du téléphone tenu en main, prévu aux premier, quatrième et cinquième alinéas de l'article R. 412-6-1 ;
 
-✔ arrêt, stationnement ou circulation sur les bandes d'arrêt d'urgence prévus à l'article R. 412-8, au 9° du II de
+- arrêt, stationnement ou circulation sur les bandes d'arrêt d'urgence prévus à l'article R. 412-8, au 9° du II de l'article R. 417-10 et à l'article R. 421-7 ;
 
-l'article R. 417-10 et à l'article R. 421-7 ;
+- franchissement et chevauchement des lignes continues, prévus aux articles R. 412-19 et R. 412- 22 ;
 
-✔ franchissement et chevauchement des lignes continues, prévus aux articles R. 412-19 et R. 412- 22 ;
+- dépassements, prévus aux articles R. 414-4, R. 414-6 et R. 414-16 ;
 
-✔ dépassements, prévus aux articles R. 414-4, R. 414-6 et R. 414-16 ;
+- engagement dans l'espace compris entre les deux lignes d'arrêt, prévu aux deuxième et quatrième alinéas de l'article R. 415-2 ;
 
-✔ engagement dans l'espace compris entre les deux lignes d'arrêt, prévu aux deuxième et quatrième alinéas de
+- obligation du port d'un casque homologué d'une motocyclette, d'un tricycle à moteur, d'un quadricycle à moteur ou d'un cyclomoteur, prévue à l'article R. 431-1 ;
 
-l'article R. 415-2 ;
-
-✔ obligation du port d'un casque homologué d'une motocyclette, d'un tricycle à moteur, d'un quadricycle à
-
-moteur ou d'un cyclomoteur, prévue à l'article R. 431-1 ;
-
-✔ obligation, pour faire circuler un véhicule terrestre à moteur, d'être couvert par une assurance garantissant la
-
-responsabilité civile, prévue aux articles L. 211-1 et L. 211-2 du code des assurances et à l'article L. 324-2.
+- obligation, pour faire circuler un véhicule terrestre à moteur, d'être couvert par une assurance garantissant la responsabilité civile, prévue aux articles L. 211-1 et L. 211-2 du code des assurances et à l'article L. 324-2.
 
 Une dépêche DACG du 27 février 2017 précise les modalités d’application de ces nouvelles dispositions.
 
@@ -2598,19 +2518,13 @@ Dans la lutte contre les excès de vitesse, principale source des accidents de r
 
 La politique de déploiement des radars automatiques décidée en 2002 et mise en œuvre à partir de 2003 a fortement contribué à la baisse de la mortalité sur les routes au cours des 10 dernières années. Aussi le Comité interministériel de la sécurité routière (CISR) du 2 octobre 2015 a décidé d’un certain nombre de mesures afin d’approfondir la stratégie radar permettant de mieux respecter les limitations de vitesse et donc d’intensifier la lutte contre les comportements dangereux. Les orientations décidées par le CISR qui consistent à augmenter le nombre de radars, à développer leur mobilité et à accroître le caractère aléatoire du contrôle, reposent sur quatre mesures principales :
 
-✔ multiplier  par 4 le nombre des zones sécurisées par des dispositifs de contrôle automatisé, en créant en
+- multiplier par 4 le nombre des zones sécurisées par des dispositifs de contrôle automatisé, en créant en particulier des zones de contrôle de la vitesse, toujours signalées par un panneau, au sein desquelles des radars sont susceptibles d’être ou non présents (radars « leurres ») ;
 
-particulier des zones de contrôle de la vitesse, toujours signalées par un panneau, au sein desquelles des radars sont susceptibles d’être ou non présents (radars « leurres ») ;
+- augmenter les nombre de radars embarqués dans des véhicules dont la conduite sera confiée sous contrôle de l’État à des prestataires agréés ;
 
-✔ augmenter les nombre de radars embarqués dans des véhicules dont la conduite sera confiée sous
+- augmenter le nombre de radars pour atteindre la cible de 4700 à fin 2018 tout en développant le nombre d’infractions constatables par des équipements multifonctions ;
 
-contrôle de l’État  à des prestataires agréés ;
-
-✔ augmenter le nombre de radars pour atteindre la cible de 4700 à fin 2018 tout en développant le nombre
-
-d’infractions constatables par des équipements multifonctions ;
-
-✔ développer le nombre de radars autonomes déplaçables.
+- développer le nombre de radars autonomes déplaçables.
 
 Le parc de radars automatiques sera constitué à la fin de l’année 2018 d’environ 4 400 équipements ; l’objectif de la mesure du CISR de 4 700 radars sera atteint fin 2019. Cette augmentation du parc des radars ne sera pas effectuée à technologie constante, mais conformément aux orientations du CISR, sera réalisée en mettant en place de nouveaux moyens de contrôles.
 
@@ -2643,11 +2557,11 @@ L’ANTAI poursuivra en 2019 ses efforts de modernisation du processus de traite
 
 Elle finalisera par ailleurs, à l’échelle nationale, la mise en œuvre du projet de forfaitisation des délits, prévu dans le cadre de la loi Justice du XXI siècle pour permettre le traitement de trois délits routiers. Parallèlement, l’Agence mènera le renouvellement de ses principaux marchés qui arrivent à échéance fin 2019/début 2020. Ce renouvellement recouvre de forts enjeux de modernisation et d’innovation comme :
 
-✔ la modernisation de l’architecture de la chaîne de traitement pour permettre l’accueil rapide de nouvelles fonctionnalités et l’adaptation réactive de la chaîne aux nouvelles réformes ;
+- la modernisation de l’architecture de la chaîne de traitement pour permettre l’accueil rapide de nouvelles fonctionnalités et l’adaptation réactive de la chaîne aux nouvelles réformes ;
 
-✔ la dématérialisation accrue des échanges à chaque étape de la chaîne ;
+- la dématérialisation accrue des échanges à chaque étape de la chaîne ;
 
-✔ la poursuite de la transformation de la relation usagers et le développement de services en ligne correspondant à l’évolution des technologies et des usages.
+- la poursuite de la transformation de la relation usagers et le développement de services en ligne correspondant à l’évolution des technologies et des usages.
 
 Concernant le traitement des avis de contravention relevés par équipements radars, le nombre d’avis de contravention a augmenté de 6,1% entre 2016 et 2017 passant de 16,05 millions à 17,03 millions. La hausse globale du nombre de messages d’infraction (+2 % par rapport à 2016) est notamment liée à la diversification du parc de radars. Cette progression est liée  à la mise en service de nouveaux équipements (72 radars autonomes et 32 radars discriminants supplémentaires) et à l’amélioration du taux de transformation de flashs radars en avis de contravention. Cette amélioration repose également en partie sur la poursuite des partenariats mis en œuvre avec les pays européens permettant l’envoi d’avis de contravention aux contrevenants étrangers.
 
@@ -3097,9 +3011,7 @@ Les crédits dédiés à la politique transversale par le programme 152 correspo
 
 La valorisation financière est réalisée en coûts moyens complets sur la base des effectifs agissant en faveur de la politique transversale. Ils sont obtenus à partir des dépenses de personnel définies par l’exécution 2017, la LFI 2018 et le PLF 2019. Les ETPT correspondent principalement à :
 
-- des effectifs des unités spécialisées de sécurité routière relevant des escadrons départementaux de sécurité routière
-
-(EDSR).
+- des effectifs des unités spécialisées de sécurité routière relevant des escadrons départementaux de sécurité routière (EDSR).
 
 - l’activité consacrée à la sécurité routière des effectifs assurant des missions polyvalentes au sein des brigades territoriales.
 
@@ -3356,21 +3268,15 @@ Le programme « Infrastructures et services de transports » (IST) regroupe l'en
 
 Le programme 203 participe à l’objectif n°8 de la politique de sécurité routière « Améliorer la sécurité des infrastructures de transport » au travers :
 
-✔ d’un ensemble de démarches dédiées à la sécurisation des itinéraires routiers (dépenses d’investissement :
+- d’un ensemble de démarches dédiées à la sécurisation des itinéraires routiers (dépenses d’investissement :
 
 sécurisation des tunnels) ;
 
-✔ du maintien de la sécurité d’usage du réseau routier national non concédé (dépenses de fonctionnement et
+- du maintien de la sécurité d’usage du réseau routier national non concédé (dépenses de fonctionnement et d’investissement : surveillance du réseau, entretien courant, interventions sur événements, service hivernal, gestion du trafic, gestion de crise, information routière) et de la qualité de son patrimoine (entretien spécialisé et régénération des routes, ouvrages d’art et équipements) ;
 
-d’investissement : surveillance du réseau, entretien courant, interventions sur événements, service hivernal, gestion du trafic, gestion de crise, information routière) et de la qualité de son patrimoine (entretien spécialisé et régénération des routes, ouvrages d’art et équipements) ;
+- des actions de communication spécifiques auprès des conducteurs automobiles pour les sensibiliser à la sécurité des agents travaillant sur les routes ;
 
-✔ des actions de communication spécifiques auprès des conducteurs automobiles pour les sensibiliser à la
-
-sécurité des agents travaillant sur les routes ;
-
-✔ d’une politique active de contrôle des transports routiers sur l’ensemble du réseau. Pour ce faire le P203
-
-réalise sur son action 50 des dépenses spécifiques à destination des unités de contrôle des transports routiers (dépenses de fonctionnement : équipement de sécurité des contrôleurs, coopérations européennes, fournitures et documentation de contrôle, maintenance des matériels de contrôle et dépenses d’investissement
+- d’une politique active de contrôle des transports routiers sur l’ensemble du réseau. Pour ce faire le P203 réalise sur son action 50 des dépenses spécifiques à destination des unités de contrôle des transports routiers (dépenses de fonctionnement : équipement de sécurité des contrôleurs, coopérations européennes, fournitures et documentation de contrôle, maintenance des matériels de contrôle et dépenses d’investissement
 
 : l’achat des véhicules de type fourgon aménagés en bureaux mobiles ainsi que pour l’équipement en matériel de pesage) et des aires de contrôle (dépenses de fonctionnement ou d’investissement selon qu’il s’agit d’entretien du  matériel de voirie ou d’investissement sur des infrastructures routières).
 
@@ -3390,7 +3296,9 @@ PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
 
 Le programme 204 relève du ministère des affaires sociales et de la santé. Il est placé sous la responsabilité du directeur général de la santé. Ce programme est structuré autour des trois axes des politiques de santé conduites par l’État :
 
-✔ la modernisation de l’offre de soins ; ✔ la prévention ; ✔ la sécurité sanitaire.
+- la modernisation de l’offre de soins ;
+- la prévention ;
+- la sécurité sanitaire.
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité routière 107 DPT -->
@@ -3401,13 +3309,9 @@ Les crédits mobilisés en faveur de la politique de sécurité routière relèv
 
 204 mais également de la nouvelle agence nationale de santé publique (ANSP). Les dépenses prises en compte pour évaluer la contribution de ce programme se répartissent en deux catégories :
 
-✔ les actions de communication et de prévention menées par l’Agence nationale de santé publique, notamment
+- les actions de communication et de prévention menées par l’Agence nationale de santé publique, notamment en ce qui concerne les usages d’alcool et de substances psychoactives illicites,
 
-en ce qui concerne les usages d’alcool et de substances psychoactives illicites,
-
-✔ les dépenses effectuées par la direction générale de la santé (DGS) sous forme de subventions à des
-
-organismes luttant contre usages nocifs de ces substances.
+- les dépenses effectuées par la direction générale de la santé (DGS) sous forme de subventions à des organismes luttant contre usages nocifs de ces substances.
 
 La contribution de la DGS à la politique de sécurité routière consiste essentiellement en une sensibilisation aux conséquences sanitaires et autres des usages nocifs de ces substances psychoactives (alcool et substances illicites).
 

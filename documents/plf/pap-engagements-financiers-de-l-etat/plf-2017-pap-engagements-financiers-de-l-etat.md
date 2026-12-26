@@ -56,7 +56,11 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois ; – la présentation des crédits complets pour chaque action et programme de politique publique et de leur méthode de calcul.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois ;
+- la présentation des crédits complets pour chaque action et programme de politique publique et de leur méthode de calcul.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -566,11 +570,17 @@ Précisions méthodologiques
 
 Nombre d’incidents ou infractions au cadre général d’activité Ce sous-indicateur permet un suivi qualitatif et quantitatif des différents incidents classés selon les trois catégories suivantes :
 
-– non-respect des règles d’habilitation et de délégation ; – dépassement des limites de risques ; – non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
+- non-respect des règles d’habilitation et de délégation ;
+- dépassement des limites de risques ;
+- non-respect des modalités de réalisation des opérations. Il s’agit d’une mesure interne de la qualité de l’organisation de l’AFT et du respect de ses contraintes.
 
 Notation externe du contrôle interne Cette notation repose sur un regard extérieur et professionnel, celui des auditeurs réalisant chaque année l’audit des opérations de l’agence. Elle vise à vérifier l’adéquation des procédures aux activités de l’agence et aux risques associés en prenant comme référence les dispositions réglementaires en vigueur dans les établissements financiers. Elle porte sur les domaines suivants :
 
-– système de contrôle des opérations et des procédures internes ; – organisation comptable et traitement de l’information ; – système de mesure des risques et des résultats ; – système de surveillance et de maîtrise des risques ; – système de documentation et d’information.
+- système de contrôle des opérations et des procédures internes ;
+- organisation comptable et traitement de l’information ;
+- système de mesure des risques et des résultats ;
+- système de surveillance et de maîtrise des risques ;
+- système de documentation et d’information.
 
 Cette évaluation est retranscrite par une note allant de 1 à 4 : — note 1 le dispositif existant permet de couvrir de manière satisfaisante les risques identifiés engendrés par les opérations de l’agence ; — note 2 le dispositif existant doit être complété afin de couvrir les risques identifiés ; — note 3 le dispositif existant présente des faiblesses significatives nécessitant la mise en place d’actions correctrices sans délai afin de couvrir les risques identifiés ; — note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
 
@@ -944,7 +954,10 @@ De 2015 à 2016 (révisé), en dépit d’un effet volume défavorable (+1,2 Md�
 
 Entre 2016 (révisé) et 2017, la charge de la dette croîtrait de 0,3 Md€, en lien avec :
 
-— un effet volume de +0,7 Md€ ; — un effet taux favorable (-1,7 Md€) : en dépit de la remontée des taux prévue pour la fin de l’année 2016, la dette à moyen-long terme amortie cette année sera refinancée par des titres à taux de coupons plus faibles. Dès lors, le taux de coupon moyen de la dette acquise début 2017 sera plus faible que début 2016 ; — un effet inflation défavorable (+1,6 Md€), en lien avec la remontée attendue de l’inflation ; — complétés d’un effet calendaire de -0,3 Md€.
+- un effet volume de +0,7 Md€ ;
+- un effet taux favorable (-1,7 Md€) : en dépit de la remontée des taux prévue pour la fin de l’année 2016, la dette à moyen-long terme amortie cette année sera refinancée par des titres à taux de coupons plus faibles. Dès lors, le taux de coupon moyen de la dette acquise début 2017 sera plus faible que début 2016 ;
+- un effet inflation défavorable (+1,6 Md€), en lien avec la remontée attendue de l’inflation ;
+- complétés d’un effet calendaire de -0,3 Md€.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
@@ -1094,14 +1107,14 @@ Les garanties de l’État portées par ce programme contribuent ainsi à la mis
 
 Plusieurs considérations ont guidé la définition du dispositif de performance du programme :
 
-— les objectifs de performance doivent être maîtrisables par le responsable de programme sur le plan budgétaire et dans la durée. En effet, le champ d’action du gestionnaire est souvent limité : ses leviers d’intervention tiennent à la définition des conditions de la garantie au moment de son octroi, ainsi qu’à la sécurisation des dispositifs dont il a la responsabilité. En particulier, certaines garanties peuvent être le corollaire d’engagements internationaux. En outre, les garanties accordées sont irrévocablement acquises à leurs bénéficiaires et la dépense budgétaire est automatique sitôt la garantie appelée (sauf cas particulier tel que l’assurance-crédit) ;
+- les objectifs de performance doivent être maîtrisables par le responsable de programme sur le plan budgétaire et dans la durée. En effet, le champ d’action du gestionnaire est souvent limité : ses leviers d’intervention tiennent à la définition des conditions de la garantie au moment de son octroi, ainsi qu’à la sécurisation des dispositifs dont il a la responsabilité. En particulier, certaines garanties peuvent être le corollaire d’engagements internationaux. En outre, les garanties accordées sont irrévocablement acquises à leurs bénéficiaires et la dépense budgétaire est automatique sitôt la garantie appelée (sauf cas particulier tel que l’assurance-crédit) ;
 
-— les garanties sont des instruments au service de politiques sectorielles variées qui dépendent pour la plupart d’autorités administratives différentes du responsable de ce programme. La performance d’une garantie doit donc être évaluée à la lumière de la politique sectorielle qui la sous-tend. L’objectif du responsable de programme est de définir les conditions de la garantie propres à maximiser son effet de levier tout en limitant le risque financier encouru par l’État. En effet, les garanties accordées par l’État sont des engagements hors bilan qui exposent l’État à un risque financier à un terme plus ou moins éloigné. Le niveau d’exposition de l’État doit ainsi rester cantonné dans des limites raisonnables qui dépendent de l’analyse des risques et des bénéfices propres à chaque dispositif.
+- les garanties sont des instruments au service de politiques sectorielles variées qui dépendent pour la plupart d’autorités administratives différentes du responsable de ce programme. La performance d’une garantie doit donc être évaluée à la lumière de la politique sectorielle qui la sous-tend. L’objectif du responsable de programme est de définir les conditions de la garantie propres à maximiser son effet de levier tout en limitant le risque financier encouru par l’État. En effet, les garanties accordées par l’État sont des engagements hors bilan qui exposent l’État à un risque financier à un terme plus ou moins éloigné. Le niveau d’exposition de l’État doit ainsi rester cantonné dans des limites raisonnables qui dépendent de l’analyse des risques et des bénéfices propres à chaque dispositif.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2017 Appels en garantie de l’État (crédits évaluatifs) PROJET ANNUEL DE PERFORMANCES Programme n° 114 41 -->
 
-— par ailleurs, l’efficacité des garanties ne peut être appréciée que sur une durée limitée, dans la plupart des cas inférieure à la durée de la garantie, qui est généralement longue. Les objectifs d’efficacité socio-économique de ce programme se rapportent ainsi aux dispositifs toujours actifs et aux garanties nouvellement octroyées.
+- par ailleurs, l’efficacité des garanties ne peut être appréciée que sur une durée limitée, dans la plupart des cas inférieure à la durée de la garantie, qui est généralement longue. Les objectifs d’efficacité socio-économique de ce programme se rapportent ainsi aux dispositifs toujours actifs et aux garanties nouvellement octroyées.
 
 Du fait des contraintes fortes qui pèsent sur le responsable de programme et de l’hétérogénéité des garanties octroyées, il ne peut ainsi être défini un indicateur synthétique de performance des garanties de l’État permettant d’apprécier à la fois l’effet de levier des garanties et le risque encouru par l’État. Les objectifs et indicateurs du programme portent donc sur l’action n°4 « Développement international de l’économie française », sur laquelle la direction générale du Trésor exerce une action directe et continue.
 
@@ -1123,18 +1136,18 @@ Le plan de soutien au secteur bancaire, mis en œuvre à l’automne 2008, repos
 
 En dehors d’un apport en fonds propres de 1 Md€ qui avait transité par la SPPE, l’État a souscrit le 31 décembre 2012 à l’augmentation de capital de la société Dexia SA pour un montant de 2,585 Md€. Suite au versement en juin 2013 d’un dividende en nature sous forme d’actions de la totalité des titres Dexia SA détenus par la SPPE, l’État détient désormais en direct 44,4 % du capital de cette entreprise. Les différentes interventions publiques relatives à Dexia sont les suivantes :
 
-### — dans un premier temps, au moment de la mise en place du plan de soutien, une garantie de financement avait été accordée en octobre 2008 par la Belgique, le Luxembourg et la France, dont l’encours a été totalement remboursé en
+- dans un premier temps, au moment de la mise en place du plan de soutien, une garantie de financement avait été accordée en octobre 2008 par la Belgique, le Luxembourg et la France, dont l’encours a été totalement remboursé en
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 \2014. Parallèlement, le groupe Dexia a été recapitalisé à hauteur de 6 Md€, dont 3 Md€ pour la France (1 Md€ pour l’État français via la SPPE, 1,7 Md€ pour la Caisse des dépôts et 0,3 Md€ pour CNP Assurances). L’encours garanti par la France dans le cadre de la convention de 2008 est intégralement amorti depuis le 29 mai 2014 ;
 
-— en 2011, l’aggravation de la crise des dettes souveraines et les tensions qu’elle a provoquées sur le marché interbancaire ont affecté le groupe Dexia, rendant nécessaire une nouvelle intervention des trois États. Un accord, trouvé en octobre 2011, prévoyait un plan de résolution ordonnée des activités du groupe ainsi qu’une garantie de refinancement accordée par la Belgique, le Luxembourg et la France. Cette garantie, qui porte sur un encours maximum de 90 Md€, était prévue pour une durée de 10 ans avec une quote-part pour la France de 36,5 %, soit un encours maximum de 32,85 Md€. Les encours ont été émis dans le cadre d’une convention temporaire de garantie entre les États garants et le groupe Dexia du 16 décembre 2011, autorisée puis prolongée à deux reprises par la Commission européenne. L’encours garanti par la France dans le cadre de la convention de 2011 s’est intégralement amorti le 28 août 2015 ;
+- en 2011, l’aggravation de la crise des dettes souveraines et les tensions qu’elle a provoquées sur le marché interbancaire ont affecté le groupe Dexia, rendant nécessaire une nouvelle intervention des trois États. Un accord, trouvé en octobre 2011, prévoyait un plan de résolution ordonnée des activités du groupe ainsi qu’une garantie de refinancement accordée par la Belgique, le Luxembourg et la France. Cette garantie, qui porte sur un encours maximum de 90 Md€, était prévue pour une durée de 10 ans avec une quote-part pour la France de 36,5 %, soit un encours maximum de 32,85 Md€. Les encours ont été émis dans le cadre d’une convention temporaire de garantie entre les États garants et le groupe Dexia du 16 décembre 2011, autorisée puis prolongée à deux reprises par la Commission européenne. L’encours garanti par la France dans le cadre de la convention de 2011 s’est intégralement amorti le 28 août 2015 ;
 
-— les pertes enregistrées par Dexia depuis 2011 (notamment à l’occasion des cessions d’actifs), les dépréciations d’actifs du groupe et la modification des hypothèses de refinancement imposée par les banques centrales ont amené le conseil d’administration du 8 novembre 2012 à constater des fonds propres négatifs et un besoin de recapitalisation de 5,5 Md€. L’accord entre les États belge et français a abouti à un partage de l’effort de recapitalisation à hauteur de 53 % pour la Belgique et de 47 % pour la France. Le montant de cette nouvelle recapitalisation pour la France s’élève ainsi à 2,585 Md€ ;
+- les pertes enregistrées par Dexia depuis 2011 (notamment à l’occasion des cessions d’actifs), les dépréciations d’actifs du groupe et la modification des hypothèses de refinancement imposée par les banques centrales ont amené le conseil d’administration du 8 novembre 2012 à constater des fonds propres négatifs et un besoin de recapitalisation de 5,5 Md€. L’accord entre les États belge et français a abouti à un partage de l’effort de recapitalisation à hauteur de 53 % pour la Belgique et de 47 % pour la France. Le montant de cette nouvelle recapitalisation pour la France s’élève ainsi à 2,585 Md€ ;
 
-— ces mêmes accords entre États comprenaient un abaissement du plafond de la garantie accordée à Dexia de 90 Md€ à 85 Md€ ainsi que l’alignement des clés de répartition de la garantie et de la recapitalisation. Compte tenu de la part de 3 % conservée par le Luxembourg, la nouvelle répartition de la garantie est ainsi assumée à 51,41 % par la Belgique et à 45,59 % par la France. Ce nouveau régime de garantie (qui est entré en vigueur le 24 janvier 2013, en remplacement de la garantie temporaire de 2011) ainsi que la recapitalisation du groupe ont fait l’objet d’une autorisation de la Commission européenne le 28 décembre 2012. L’encours garanti par la France dans le cadre de la convention de garantie définitive de 2013 est de 27,9 Md€ au 31 décembre 2015.
+- ces mêmes accords entre États comprenaient un abaissement du plafond de la garantie accordée à Dexia de 90 Md€ à 85 Md€ ainsi que l’alignement des clés de répartition de la garantie et de la recapitalisation. Compte tenu de la part de 3 % conservée par le Luxembourg, la nouvelle répartition de la garantie est ainsi assumée à 51,41 % par la Belgique et à 45,59 % par la France. Ce nouveau régime de garantie (qui est entré en vigueur le 24 janvier 2013, en remplacement de la garantie temporaire de 2011) ainsi que la recapitalisation du groupe ont fait l’objet d’une autorisation de la Commission européenne le 28 décembre 2012. L’encours garanti par la France dans le cadre de la convention de garantie définitive de 2013 est de 27,9 Md€ au 31 décembre 2015.
 
 Sur la période d’octobre 2008 à fin juin 2016, le montant total des rémunérations prévues au titre des différentes garanties accordées à Dexia (rémunération des garanties et commissions de mise en place) s’élève à 979 M€.
 
@@ -1180,12 +1193,12 @@ Le mécanisme de cette « ligne de crédit » est porté par la Société de pri
 
 Les ministres des finances européens ont décidé la mise en place d’un dispositif de 500 Md€ afin de garantir la stabilité financière en Europe lors du Conseil ECOFIN exceptionnel du 9 mai 2010. Ce dispositif repose sur :
 
-— un dispositif inter-gouvernemental, le Fonds européen de stabilité financière (FESF, société anonyme de droit luxembourgeois), fondé par un accord-cadre signé le 7 juin 2010 par les États membres de la zone euro (modifié par un avenant à l’accord-cadre en date du 18 octobre 2011), destiné à apporter des financements aux États membres de la zone euro à hauteur de 440 Md€. Afin d’accomplir les missions prévues par l’accord-cadre, le FESF peut émettre des emprunts bénéficiant de garanties apportées par l’ensemble des États membres de la zone euro (à l’exception du Portugal, de l’Irlande, de la Grèce et de Chypre, qui bénéficient – chacun depuis qu’il a fait l’objet d’une assistance financière européenne – d’une clause de « step-out » du mécanisme de garantie). Le ministre chargé de l’économie a été autorisé à apporter la garantie de l’État, à ce titre, par l’article 3 de la loi n° 2010-606 du 7 juin 2010 de finances rectificative pour 2010, qui a été amendé par l’article 8 de la loi n° 2011-1117 du 19 septembre 2011 de finances rectificative pour 2011 pour permettre à la France d’apporter sa garantie dans les conditions prévues dans l’avenant à l’accord-cadre ;
+- un dispositif inter-gouvernemental, le Fonds européen de stabilité financière (FESF, société anonyme de droit luxembourgeois), fondé par un accord-cadre signé le 7 juin 2010 par les États membres de la zone euro (modifié par un avenant à l’accord-cadre en date du 18 octobre 2011), destiné à apporter des financements aux États membres de la zone euro à hauteur de 440 Md€. Afin d’accomplir les missions prévues par l’accord-cadre, le FESF peut émettre des emprunts bénéficiant de garanties apportées par l’ensemble des États membres de la zone euro (à l’exception du Portugal, de l’Irlande, de la Grèce et de Chypre, qui bénéficient – chacun depuis qu’il a fait l’objet d’une assistance financière européenne – d’une clause de « step-out » du mécanisme de garantie). Le ministre chargé de l’économie a été autorisé à apporter la garantie de l’État, à ce titre, par l’article 3 de la loi n° 2010-606 du 7 juin 2010 de finances rectificative pour 2010, qui a été amendé par l’article 8 de la loi n° 2011-1117 du 19 septembre 2011 de finances rectificative pour 2011 pour permettre à la France d’apporter sa garantie dans les conditions prévues dans l’avenant à l’accord-cadre ;
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
-— un mécanisme communautaire géré par la Commission européenne pour le compte des vingt-sept États membres, le Mécanisme européen de stabilisation financière (MESF), qui permet à l’Union européenne de lever jusqu’à 60 Md€ (garantis par le budget communautaire) pour venir en aide à un État « faisant face à des difficultés liées à des événements exceptionnels échappant à son contrôle » (article 122.2 du TFUE).
+- un mécanisme communautaire géré par la Commission européenne pour le compte des vingt-sept États membres, le Mécanisme européen de stabilisation financière (MESF), qui permet à l’Union européenne de lever jusqu’à 60 Md€ (garantis par le budget communautaire) pour venir en aide à un État « faisant face à des difficultés liées à des événements exceptionnels échappant à son contrôle » (article 122.2 du TFUE).
 
 En plus de sa capacité à accorder des prêts à des pays en difficulté dans le cadre d’un programme et à acheter des titres sur le marché primaire, les chefs d’État et de gouvernement de la zone euro ont également décidé, le 21 juillet 2011, lors d’un sommet exceptionnel, de donner la possibilité au FESF d’intervenir sur la base d’un programme établi à titre de précaution, pour financer la recapitalisation des établissements financiers par des prêts aux gouvernements et d’intervenir sur les marchés secondaires.
 
@@ -2093,7 +2106,7 @@ En conséquence, la stratégie du programme Épargne ne se limite donc pas aux d
 
 #### Cette stratégie a pour objectifs principaux de :
 
-### • favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
+- favoriser l’investissement dans le logement en préservant l’équilibre financier des dispositifs d’épargne réglementée :
 
 - d’une part, en donnant accès aux organismes de logement social à des dispositifs attractifs de financement qui reposent sur l’épargne réglementée centralisée au fonds d’épargne de la Caisse des dépôts et consignations ;
 
@@ -2616,7 +2629,8 @@ Ces dispositions ont commencé à avoir un impact sur la dépense budgétaire en
 
 Une réforme de l’épargne-logement est intervenue au 1 er février 2015 qui concerne uniquement les PEL ouverts à compter de cette date. Cette réforme porte sur deux points :
 
-— Le taux de rémunération a été fixé à 2 % pour les plans ouverts à compter du 1er février 2015 ; — Les frais de gestion et des frais financiers des établissements bancaires ont été plafonnés à 120 points de base au-dessus du taux de rémunération du plan, faisant ressortir le taux d’intérêt des prêts PEL à 3,20 % contre 4,20 % pour les prêts PEL des plans ouverts entre août 2003 et janvier 2015.
+- Le taux de rémunération a été fixé à 2 % pour les plans ouverts à compter du 1er février 2015 ;
+- Les frais de gestion et des frais financiers des établissements bancaires ont été plafonnés à 120 points de base au-dessus du taux de rémunération du plan, faisant ressortir le taux d’intérêt des prêts PEL à 3,20 % contre 4,20 % pour les prêts PEL des plans ouverts entre août 2003 et janvier 2015.
 
 Deux nouvelles modifications des plans d’épargne-logement sont intervenues au cours de l’année 2016 : le taux de rémunération des plans a été fixé à 1,50 % à compter du 1er février 2016 puis à compter du 1er août 2016 le taux a été fixé à 1 %. Ces deux modifications doivent permettre de rendre les prêts PEL plus attractifs et d’améliorer l’accès à la propriété à un horizon de quatre ans – soit au terme de la phase minimale d’épargne des nouveaux plans. En effet, le taux de prêts d’épargne-logement ouverts à compter du 1 er février 2016 est de 2,70 % et pour les plans ouverts à compter du 1er août 2016, de 2,20 %.
 
@@ -2638,7 +2652,7 @@ Deux nouvelles modifications des plans d’épargne-logement sont intervenues au
 
 \1. Frais de gestion : 1 326 000 € en AE en CP.
 
-#### — Frais de gestion du Crédit Foncier (530 000 € en AE et CP) :
+- Frais de gestion du Crédit Foncier (530 000 € en AE et CP) :
 
 Le Crédit Foncier est chargé de verser les primes d’épargne-logement aux établissements bancaires, à charge pour ces derniers de reverser lesdites primes à leurs titulaires. De plus, le Crédit Foncier consolide l’information concernant notamment la répartition en nombre et en montant des primes d’épargne-logement demandées, versées et restituées au titre des PEL et des CEL.
 
@@ -2651,7 +2665,7 @@ Les frais de gestion hors développements informatiques spécifiques sont évalu
 
 Des frais de développements informatiques spécifiques sont évalués pour 2017 à 15 000 €. Ils concernent la fourniture d’un fichier historique à la Société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS) pour l’exercice de son contrôle des opérations de l’épargne-logement.
 
-#### — Frais de gestion de la Société de gestion des financements et de la garantie de l’accession sociale à la propriété pour son intervention dans le suivi des opérations d’épargne-logement (796 000 € en AE et CP) :
+- Frais de gestion de la Société de gestion des financements et de la garantie de l’accession sociale à la propriété pour son intervention dans le suivi des opérations d’épargne-logement (796 000 € en AE et CP) :
 
 Depuis 2014, la SGFGAS est chargée de l’animation réglementaire, du reporting statistique et du contrôle des opérations d’épargne-logement avec une montée en puissance progressive de ces différentes fonctions. Le contrôle des opérations d’épargne-logement s’effectue en coordination entre la SGFGAS et la DGFIP qui exerce de son côté un contrôle sur l’ensemble des produits d’épargne réglementée. En contrepartie des frais exposés pour l’exercice de sa mission relative à l’épargne-logement, la SGFGAS recevra en 2017 un montant de 796 000 € en AE et en CP.
 
@@ -2661,7 +2675,10 @@ En conséquence, les frais de fonctionnement pour l’action 1 incluant les frai
 
 Les dépenses d’intervention de l’action 1 concernent le versement de la prime d’épargne-logement à laquelle ont droit les titulaires de PEL ou de CEL, dans le respect des conditions fixées par la réglementation. Plusieurs événements peuvent ainsi conduire au versement de primes :
 
-— la simple clôture d’un PEL pour les plans ouverts avant le 12 décembre 2002 ; — la clôture d’un PEL et la souscription d’un prêt d’épargne-logement pour les plans ouverts à compter du 12 décembre 2002 ; — la clôture d’un PEL et la souscription d’un prêt d’épargne-logement de 5 000 € minimum pour les plans ouverts à compter du 1er mars 2011 ; — l’utilisation, par le détenteur d’un CEL, de ses droits à prêt à compter du dix-huitième mois suivant l’ouverture du compte.
+- la simple clôture d’un PEL pour les plans ouverts avant le 12 décembre 2002 ;
+- la clôture d’un PEL et la souscription d’un prêt d’épargne-logement pour les plans ouverts à compter du 12 décembre 2002 ;
+- la clôture d’un PEL et la souscription d’un prêt d’épargne-logement de 5 000 € minimum pour les plans ouverts à compter du 1er mars 2011 ;
+- l’utilisation, par le détenteur d’un CEL, de ses droits à prêt à compter du dix-huitième mois suivant l’ouverture du compte.
 
 La dépense budgétaire correspond ainsi au paiement des primes liées aux CEL, des primes liées aux PEL mais aussi au paiement de la commission de gestion (définie à l’article 8 du cahier des clauses particulières du marché du 9 février 2015 correspondant à la rémunération du Crédit foncier (CF) pour le traitement des primes et calculée au taux de 0,0625 % hors taxes sur le montant des primes versées).
 
@@ -2669,22 +2686,25 @@ La liquidation des primes d’épargne-logement est assurée par le CF. Chaque �
 
 L’estimation de la dépense budgétaire associée consiste en deux prévisions : d’une part il est nécessaire de prévoir la dépense de primes CEL ; d’autre part on effectue une estimation de dépense de primes PEL.
 
-#### — Concernant la dépense liée aux comptes épargne-logement :
+- Concernant la dépense liée aux comptes épargne-logement :
 
 La baisse tendancielle constatée depuis plusieurs années s’est accentuée au cours de la période récente : en 2013, 51 676 primes ont été versées pour 13,3 M€, en 2014, 33 654 primes ont été versées pour un montant de 8 M€ et en 2015 13 199 primes versées pour un montant de 2,9 M€. L’exécution prévisionnelle révisée au titre de l’année 2016 (2 M€) est ainsi cohérente au regard de la baisse de l’encours de CEL qui semble être liée à l’évolution des taux de rémunération du CEL. Pour l’année 2017, les éléments d’information concernant l’exécution de la dépense liée au paiement des primes CEL au titre du premier semestre 2016 ont conduit à retenir pour 2017 un montant de primes CEL de 2 M€.
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-— L’évaluation de la dépense liée aux plans d’épargne-logement repose sur les éléments d’information suivants :
+- L’évaluation de la dépense liée aux plans d’épargne-logement repose sur les éléments d’information suivants :
 
-— des statistiques générationnelles semestrielles fournies par les huit principaux établissements bancaires distributeurs qui représentent environ 95 % du marché de l’épargne-logement, statistiques à partir desquelles il est possible de connaître le nombre de PEL ouverts à la fin de chaque année, le montant de l’encours des dépôts PEL ainsi que le montant moyen de prime acquise pour chaque génération de plans ; — l’évolution du montant de primes PEL versées ; — l’évolution du taux de clôture des PEL dans leur ensemble et par génération.
+- des statistiques générationnelles semestrielles fournies par les huit principaux établissements bancaires distributeurs qui représentent environ 95 % du marché de l’épargne-logement, statistiques à partir desquelles il est possible de connaître le nombre de PEL ouverts à la fin de chaque année, le montant de l’encours des dépôts PEL ainsi que le montant moyen de prime acquise pour chaque génération de plans ;
+- l’évolution du montant de primes PEL versées ;
+- l’évolution du taux de clôture des PEL dans leur ensemble et par génération.
 
 L’analyse comparative de l’ensemble de ces données, associée à la prise en compte des effets de la réglementation fiscale en vigueur, permet, dans une certaine mesure d’extrapoler pour l’année à venir les taux de clôture de l’ensemble des générations de PEL et d’en déduire le montant de primes à payer. Néanmoins, compte tenu des nombreuses options dont disposent les détenteurs de plans, la prévision de leur comportement comprend nécessairement une part d’incertitude, source d’imprécision pour la prévision de la dépense budgétaire.
 
 Ainsi :
 
-— le taux de clôture des PEL en 2015 (14,31 %) en nette baisse par rapport à 2014 (17,05 %) a induit une forte diminution (-52 %) du montant de primes PEL payées en 2015 (209,1 M€ contre 437,4 M€ en 2014) ; — l’exécution constatée au 1er semestre 2016 montre une nouvelle baisse de 44 % par rapport à la même période en 2015. Cette baisse s’expliquerait pour partie par les mouvements opérés sur les PEL avant l’entrée en vigueur de la réforme du 1er février 2016. En effet, de nombreuses clôtures de plans sont intervenues à la fin du second semestre 2015 et en janvier 2016 en anticipation de la réforme, entraînant par contrecoup une baisse du nombre de clôtures de plans après la réforme.
+- le taux de clôture des PEL en 2015 (14,31 %) en nette baisse par rapport à 2014 (17,05 %) a induit une forte diminution (-52 %) du montant de primes PEL payées en 2015 (209,1 M€ contre 437,4 M€ en 2014) ;
+- l’exécution constatée au 1er semestre 2016 montre une nouvelle baisse de 44 % par rapport à la même période en 2015. Cette baisse s’expliquerait pour partie par les mouvements opérés sur les PEL avant l’entrée en vigueur de la réforme du 1er février 2016. En effet, de nombreuses clôtures de plans sont intervenues à la fin du second semestre 2015 et en janvier 2016 en anticipation de la réforme, entraînant par contrecoup une baisse du nombre de clôtures de plans après la réforme.
 
 Indépendamment des facteurs conjoncturels ou économiques qui influencent les épargnants dans leur décision de clôturer ou non leur PEL, voire de souscrire ou non un prêt immobilier d’épargne-logement, les clôtures de PEL enregistrent mécaniquement une baisse dès lors que des générations importantes de PEL ont d’ores et déjà fait l’objet de clôtures. Les hypothèses de taux de clôture des PEL en 2017 doivent ainsi tenir compte des effets de la réglementation fiscale7 sur les générations de PEL âgés de 10 ans et 12 ans. Ces effets sont susceptibles d’entraîner une augmentation des taux de clôture desdites générations dont les effectifs sont encore importants. Dès lors, il est possible de retrouver des niveaux de clôture importants constatés au cours des exercices précédents, indépendamment du taux de transformation de PEL en prêt d’épargne-logement qui continue de diminuer : 0,7 % en 2015 comme en 2014.
 
@@ -2692,7 +2712,9 @@ Par ailleurs, la réforme de l’épargne-logement du 1er mars 2011 a eu un impa
 
 Le tableau ci-après montre l’évolution depuis 2010 des encours de PEL par grandes catégories de plans :
 
-— les PEL ouverts avant le 12 décembre 2002, pour lesquels le versement de la prime est automatique à la clôture du plan et dont la part diminue de manière significative entre 2011 et 2015 passant de 50 % des encours à 22 % ; — les PEL de plus de quatre ans ouverts entre le 12 décembre 2002 et le 28 février 2011 pour lesquels le versement de la prime est conditionné à la souscription d’un prêt d’épargne-logement sans fixation de montant et les PEL de plus de quatre ans ouverts à partir du 1er mars 2011 pour lesquels le versement de la prime est conditionné à la souscription d’un prêt d’épargne-logement de 5 000 € minimum, dont la part passe de 31 à 29 % ; — les PEL de moins de quatre ans, qui ne sont pas encore susceptibles de donner lieu à prime, qui passent de 42 % à 49 %.
+- les PEL ouverts avant le 12 décembre 2002, pour lesquels le versement de la prime est automatique à la clôture du plan et dont la part diminue de manière significative entre 2011 et 2015 passant de 50 % des encours à 22 % ;
+- les PEL de plus de quatre ans ouverts entre le 12 décembre 2002 et le 28 février 2011 pour lesquels le versement de la prime est conditionné à la souscription d’un prêt d’épargne-logement sans fixation de montant et les PEL de plus de quatre ans ouverts à partir du 1er mars 2011 pour lesquels le versement de la prime est conditionné à la souscription d’un prêt d’épargne-logement de 5 000 € minimum, dont la part passe de 31 à 29 % ;
+- les PEL de moins de quatre ans, qui ne sont pas encore susceptibles de donner lieu à prime, qui passent de 42 % à 49 %.
 
 7Au 10e anniversaire du PEL, sont soumis aux prélèvements sociaux les intérêts capitalisés depuis l’origine, puis, après 10 ans, et « au fil de l’eau », les nouveaux intérêts générés chaque année (article 10 de la loi n°2005-1579 du 19 décembre 2005 de financement de la sécurité sociale pour 2006). De plus, les nouveaux intérêts générés sur des PEL détenus depuis plus de 12 ans sont assujettis à l’impôt sur le revenu (article 7 de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006).
 
@@ -2701,7 +2723,7 @@ Le tableau ci-après montre l’évolution depuis 2010 des encours de PEL par gr
 
 Sur la base de ces éléments, un montant prévisionnel de primes liées aux plans d’épargne logement a été évalué pour 2017 à 212,206 M€.
 
-#### — Récapitulatif des prévisions pour 2017 de primes d’épargne-logement : 214,206 M€ en AE et en CP
+- Récapitulatif des prévisions pour 2017 de primes d’épargne-logement : 214,206 M€ en AE et en CP
 
 Le montant prévisionnel de primes d’épargne-logement pour les PEL en 2017 s’élève à 212,206 M€. La méthode de prévision retenue pour 2017 s’appuie sur l’exécution budgétaire, les résultats obtenus étant pondérés par la prise en compte de l’évolution mensuelle des dépenses liées aux primes PEL sur la période 2009-2015 et sur le premier semestre de 2016. Le montant budgété correspond à une estimation pour 2017 d’un nombre de 197 865 primes PEL susceptibles d’être versées et d’un montant moyen de prime par PEL de 1072 €.
 
@@ -3022,7 +3044,8 @@ La gestion de ce dispositif repose sur les organismes débirentiers, sociétés 
 
 Les crédits proposés en projet de loi de finances pour 2017 au titre de ce programme, d’un montant de 145,6 M€, se décomposent comme suit :
 
-— la majoration à la charge de l’État pour les rentes servies par les compagnies d’assurance s’élèveront à 136,9 M€ pour plus de 465 463 crédirentiers ; — le montant de la majoration des rentes servies par les mutuelles à la charge de l’État s’élèvera à 8,7 M€ pour plus de 55 683 crédirentiers.
+- la majoration à la charge de l’État pour les rentes servies par les compagnies d’assurance s’élèveront à 136,9 M€ pour plus de 465 463 crédirentiers ;
+- le montant de la majoration des rentes servies par les mutuelles à la charge de l’État s’élèvera à 8,7 M€ pour plus de 55 683 crédirentiers.
 
 Le dispositif des majorations légales est appelé à s’éteindre progressivement. Compte tenu de l’âge moyen de la population concernée (de l’ordre de 77 ans), les versements vont continuer à diminuer progressivement, en fonction de l’évolution de la mortalité de la population des bénéficiaires.
 
@@ -3574,16 +3597,16 @@ Parallèlement, un service à compétence nationale dénommé « Service de pilo
 
 Ce service a pour missions :
 
-— d’élaborer la doctrine d’emploi du fonds de soutien après consultation du CNOS : tandis qu’une première version de la doctrine approuvée par le CNOS en date du 13 novembre 2014 complétait les premiers textes relatifs au fonds de soutien (la loi du 29 décembre 2013 de finances pour 2014 et notamment l’article 92, le décret n°2014-444 du 29 avril 2014 relatif au fonds de soutien aux collectivités territoriales et à certains établissements publics ayant souscrit des contrats de prêt ou des contrats financiers structurés à risque, l’arrêté du 4 novembre 2014 pris en application du décret n°2014-444 du 29 avril 2014) et autorisait de fait les premiers dépôts de dossiers, une seconde version aujourd’hui en vigueur, approuvée par le CNOS le 2 avril 2015, a permis de prendre en compte les évolutions survenues entre-temps (telle que la hausse du franc suisse) et d’apporter des précisions souhaitées par les demandeurs.
+- d’élaborer la doctrine d’emploi du fonds de soutien après consultation du CNOS : tandis qu’une première version de la doctrine approuvée par le CNOS en date du 13 novembre 2014 complétait les premiers textes relatifs au fonds de soutien (la loi du 29 décembre 2013 de finances pour 2014 et notamment l’article 92, le décret n°2014-444 du 29 avril 2014 relatif au fonds de soutien aux collectivités territoriales et à certains établissements publics ayant souscrit des contrats de prêt ou des contrats financiers structurés à risque, l’arrêté du 4 novembre 2014 pris en application du décret n°2014-444 du 29 avril 2014) et autorisait de fait les premiers dépôts de dossiers, une seconde version aujourd’hui en vigueur, approuvée par le CNOS le 2 avril 2015, a permis de prendre en compte les évolutions survenues entre-temps (telle que la hausse du franc suisse) et d’apporter des précisions souhaitées par les demandeurs.
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2017 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PROJET ANNUEL DE PERFORMANCES Programme n° 344 129 -->
 
 Enfin, au titre de ses compétences, et comme l’y autorise l’article 92 de la loi du 29 décembre 2013 de finances pour 2014, le CNOS, par décision en date du 28 janvier 2016, a également posé les conditions de renouvellement au-delà d’une durée initiale de trois ans de l’un des dispositifs d’aide, à savoir la prise en charge dérogatoire au titre du contrat en cause, d’une partie des intérêts dus sur les échéances dégradées au-delà du taux de l’usure.
 
-— d’instruire les dossiers de demande d’aide déposés auprès du représentant de l’État dans le département ou dans la collectivité d’outre-mer au plus tard le 30 avril 2015 ;
+- d’instruire les dossiers de demande d’aide déposés auprès du représentant de l’État dans le département ou dans la collectivité d’outre-mer au plus tard le 30 avril 2015 ;
 
-### — de procéder au calcul des montants d’aide.
+- de procéder au calcul des montants d’aide.
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3887,11 +3910,11 @@ De même, les dépenses de fonctionnement courant sont portées par le programme
 
 Seules les dépenses de fonctionnement spécifiquement liées à l’instruction des demandes de subvention, notamment les études ou audits (entre autres ceux confiés à la Banque de France), peuvent être financées par le fonds, ainsi que les dépenses de fonctionnement liées à la gestion par l’ASP des versements d’aide auprès des entités bénéficiaires de l’aide dans une limite annuelle fixée par arrêté du ministre des finances et des comptes publics. Ainsi, la part des crédits de fonctionnement est évaluée à titre prévisionnel à 92,720 K€ en crédits de paiement répartis comme suit :
 
-— 34,320 K€ au titre des prestations de valorisation des structures et options attachées aux prêts transmis au Fonds de soutien par les collectivités locales et établissements publics locaux confiées à la Banque de France ;
+- 34,320 K€ au titre des prestations de valorisation des structures et options attachées aux prêts transmis au Fonds de soutien par les collectivités locales et établissements publics locaux confiées à la Banque de France ;
 
-— 8,400 K€ au titre des frais de gestion de l’Agence de Services et de Paiement ;
+- 8,400 K€ au titre des frais de gestion de l’Agence de Services et de Paiement ;
 
-— 50,00 K€ au titre des prestations supplémentaires que le SPDSER pourrait être amené à faire réaliser dans le cadre de circonstances particulières.
+- 50,00 K€ au titre des prestations supplémentaires que le SPDSER pourrait être amené à faire réaliser dans le cadre de circonstances particulières.
 
 Concernant les crédits d’intervention, leur évaluation à hauteur de 183,256 M€ (auxquels se rajouteront 11,5 M€ de Fonds de concours) au titre des aides versées aux collectivités locales et autres entités publiques, se justifie comme suit :
 

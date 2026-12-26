@@ -173,13 +173,13 @@ CONTRIBUTION AU PLAN FRANCE RELANCE
 
 ##### Les crédits ouverts par le plan de relance ont permis de financer quatre dispositifs distincts :
 
-##### • la rénovation thermique des logements sociaux construits outre-mer,
+- la rénovation thermique des logements sociaux construits outre-mer,
 
-##### • la construction de centre d’hébergement d’urgence à Mayotte et en Guyane,
+- la construction de centre d’hébergement d’urgence à Mayotte et en Guyane,
 
-##### • l’accélération de la mise en œuvre des contrats de convergence et de transformation,
+- l’accélération de la mise en œuvre des contrats de convergence et de transformation,
 
-##### • l’accompagnement des collectivités territoriales grâce au financement de missions d’ingénierie.
+- l’accompagnement des collectivités territoriales grâce au financement de missions d’ingénierie.
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -1373,11 +1373,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 20 055 123 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3335,11 +3331,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 452 683 406 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -3803,7 +3795,7 @@ Enfin, deux préfectures ont imputé en titre 5 une partie des dépenses de CCT,
 
 ##### DÉPENSES D'INTERVENTION AE : 196,14 M€ CP : 134,74 M€
 
-##### • OPÉRATIONS CONTRACTUALISÉES AE : 164,59 M€ CP : 112,97 M€
+##### OPÉRATIONS CONTRACTUALISÉES AE : 164,59 M€ CP : 112,97 M€
 
 <!-- tableau id=p101-t506 pages=101 -->
 L'exécution des opérations contractualisées se répartit comme suit :
@@ -4157,7 +4149,7 @@ Le plan de relance prévoit une accélération de la mise en œuvre des contrats
 
 - diverses opérations liées aux infrastructures de base en Nouvelle-Calédonie (2,05 M€).
 
-##### • OPÉRATIONS NON CONTRACTUALISÉES AE : 35,39 M€ CP : 24,76 M€
+##### OPÉRATIONS NON CONTRACTUALISÉES AE : 35,39 M€ CP : 24,76 M€
 
 Cette rubrique comprend les interventions du programme pour des opérations non intégrées aux contrats et conventions, mais résultant d’accords ou d’engagements antérieurs de l’État. Les principales opérations sont répertoriées ci-après :
 

@@ -887,9 +887,7 @@ Source : rapports 2018 et 2019 sur l’État actionnaire
 
 - 10,0
 
-- 20,0
-
-capacité d'autofinancement investissements besoin de financement
+- 20,0 capacité d'autofinancement investissements besoin de financement
 
 Source : rapports 2018 et 2019 sur l’État actionnaire
 

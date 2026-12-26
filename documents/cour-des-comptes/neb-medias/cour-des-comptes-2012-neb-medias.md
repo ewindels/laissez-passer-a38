@@ -398,17 +398,17 @@ Le programme 180 contribue aux reports de crédits de 2011 sur 2012 à hauteur d
 
 Sur ce programme, les reports de crédit prévisibles de 2012 sur 2013 devraient être supérieurs aux reports de crédits de 2011 sur 2012 (22,5 M€ en AE et 14,5 M€ en CP). Ils devraient couvrir notamment :
 
-– le second volet de l’aide exceptionnelle de l’État à la restructuration de Presstalis (10 M€) prévu dans l’accord-cadre conclu entre la société de distribution de la presse, les éditeurs de presse et l’État le 5 octobre 2012 ;
+- le second volet de l’aide exceptionnelle de l’État à la restructuration de Presstalis (10 M€) prévu dans l’accord-cadre conclu entre la société de distribution de la presse, les éditeurs de presse et l’État le 5 octobre 2012 ;
 
-– les engagements pris au titre du fonds stratégique (FSDP), soit 6,5 M€ sur une enveloppe initiale de 33,8 M€ en AE en LFI pour 2012. Ce montant devrait toutefois être insuffisant pour couvrir la totalité des besoins, ce qui obligera à procéder à des redéploiements ;
+- les engagements pris au titre du fonds stratégique (FSDP), soit 6,5 M€ sur une enveloppe initiale de 33,8 M€ en AE en LFI pour 2012. Ce montant devrait toutefois être insuffisant pour couvrir la totalité des besoins, ce qui obligera à procéder à des redéploiements ;
 
-– les exonérations de charges pour les porteurs de presse (3,8 M€).
+- les exonérations de charges pour les porteurs de presse (3,8 M€).
 
 Le programme 334 – Livre et industries culturelles bénéficie de reports de crédits 2011 sur 2012 :
 
-– en provenance de ce même programme pour 5 M€ en AE (dont 3,2 M€ correspondent à des crédits affectés et non engagés sur le fonds de concours de la BnF pour le financement de l’opération Richelieu) et 6,6 M€ en CP ;
+- en provenance de ce même programme pour 5 M€ en AE (dont 3,2 M€ correspondent à des crédits affectés et non engagés sur le fonds de concours de la BnF pour le financement de l’opération Richelieu) et 6,6 M€ en CP ;
 
-– en provenance du programme 175 – Patrimoine de la mission Culture pour 1,1 M€. Ces crédits, initialement destinés au CNC pour effectuer des travaux de réhabilitation, ont servi à compléter les crédits d'intervention déconcentrés en faveur du cinéma.
+- en provenance du programme 175 – Patrimoine de la mission Culture pour 1,1 M€. Ces crédits, initialement destinés au CNC pour effectuer des travaux de réhabilitation, ont servi à compléter les crédits d'intervention déconcentrés en faveur du cinéma.
 
 Les crédits à reporter en 2013 correspondent principalement au solde des crédits d'investissement affectés et non engagés sur la tranche fonctionnelle de l'opération de rénovation du quadrilatère Richelieu (3,1 M€ en AE).
 
@@ -476,9 +476,9 @@ Les annulations de crédits s’élèvent à 41,3 M€ en AE et à 51,3 M€ en 
 
 Les crédits inscrits sur le programme 334 ont été annulés à hauteur de 19,4 M€ en AE (soit – 7,5 % des AE inscrites en LFI) et 29,4 M€ en CP (soit - 10,7 % des CP inscrits en LFI). La première annulation est intervenue en LFR (- 11,2 M€ en AE = CP) et a été couverte :
 
-– en AE, par des crédits 2011 désengagés et reportés à hauteur de 9 M€, le solde (2,2 M€) étant prélevé sur la réserve de précaution ;
+- en AE, par des crédits 2011 désengagés et reportés à hauteur de 9 M€, le solde (2,2 M€) étant prélevé sur la réserve de précaution ;
 
-– en CP, par l'utilisation de la réserve de précaution (10,1 M€), le solde (1,1 M€) correspondant à une annulation nette sur les crédits nets de gel du programme.
+- en CP, par l'utilisation de la réserve de précaution (10,1 M€), le solde (1,1 M€) correspondant à une annulation nette sur les crédits nets de gel du programme.
 
 Puis, le décret d’avance a annulé 8,19 M€ en AE et 18,17 M€ en CP. Ces annulations portent sur 13,9 M€ devenus sans objet (cf. supra) et sur une partie des crédits mis en réserve initialement.
 
@@ -486,9 +486,9 @@ Les crédits inscrits sur le programme 313 ont été annulés à hauteur de 22 M
 
 La dotation publique de France Télévisions a été réduite à deux reprises en cours d’exercice :
 
-– 10 M€ lors de la 1ère LFR (en parallèle d’une augmentation de 4 M€ (HT) des crédits issus du programme 841 - France Télévisions de la mission Avances à l’audiovisuel public),
+- 10 M€ lors de la 1ère LFR (en parallèle d’une augmentation de 4 M€ (HT) des crédits issus du programme 841 - France Télévisions de la mission Avances à l’audiovisuel public),
 
-– 6 M€ lors de la 3ème LFR.
+- 6 M€ lors de la 3ème LFR.
 
 L’action du GIP France télé numérique a également fait l’objet de deux annulations de crédits (1 M€ par la 1ère LFR et 5 M€ par la 3ème LFR), après avoir bénéficié de reports de crédits entrants de 2,5 M€ et d’un rétablissement de crédits de 3,5 M€. Celui-ci correspondait à un trop-perçu sur la subvention de fonctionnement de 10,1 M€ versée au titre de l’exercice 2011 au GIP « France Télévisions Numérique » (moindres niveaux de consommation sur les fonds d’aides, économies sur les dépenses de fonctionnement et  moindres coûts des campagnes de communication régionales relatives à l’extinction du signal). La consommation effective a été quasi-nulle (0,04 M€).
 
@@ -497,9 +497,9 @@ L’action du GIP France télé numérique a également fait l’objet de deux a
 
 #### 3- Une fongibilité exercée dans des conditions critiquables
 
-– Programme 334 – Livre et industries culturelles La fongibilité a été utilisée au sein du programme dans des conditions critiquables (cf. partie régularité).
+- Programme 334 – Livre et industries culturelles La fongibilité a été utilisée au sein du programme dans des conditions critiquables (cf. partie régularité).
 
-– Programme 313 – Contribution à l’audiovisuel et à la diversité radiophonique
+- Programme 313 – Contribution à l’audiovisuel et à la diversité radiophonique
 
 Les crédits initialement mis en réserve sur l’action 2 « Passage à la télévision tout numérique » (1,7 M€) ont été consommés par l’action 3 « Soutien à l’expression radiophonique locale ».
 
@@ -591,11 +591,11 @@ La réforme devrait également conduire à renforcer l’évaluation de l’effi
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-– Le programme 334 - Livre et industries culturelles
+- Le programme 334 - Livre et industries culturelles
 
 Les crédits d'intervention du programme 334 sont, pour une large part, mobilisés pour des opérations inscrites dans la durée, qu'il s'agisse de subventions liées à des obligations législatives ou réglementaires (droit de prêt, Centrale de l'édition, HADOPI) ou du soutien à des projets portés par des associations. En 2012, les dépenses d’intervention du programme se sont élevées à 44 M€ et ont baissé de plus de 9 % en crédits de paiement par rapport à 2011. Cette baisse est notamment due à l’annulation de 11,2 M€ de crédits mis en réserve.
 
-– Programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique
+- Programme 313 - Contribution à l’audiovisuel et à la diversité radiophonique
 
 Le programme 313 ne comprend que des dépenses d’intervention, à l’exception de 116 000 € de crédits de fonctionnement pour le Fonds de soutien à l’expression radiophonique.
 
@@ -639,11 +639,11 @@ Le coût estimé du chantier, dont la livraison est prévue pour 2017, a augment
 
 La DGMIC explique cette évolution par :
 
-– l’évolution de l’indice BT018 ;
+- l’évolution de l’indice BT018 ;
 
-– le regroupement en une convention unique de l’opération de réaménagement du quadrilatère avec la restauration du clos, du couvert et des façades ;
+- le regroupement en une convention unique de l’opération de réaménagement du quadrilatère avec la restauration du clos, du couvert et des façades ;
 
-– des études et travaux complémentaires pour 1,8 M€.
+- des études et travaux complémentaires pour 1,8 M€.
 
 [^8]: 8 Indice national du bâtiment tous corps d’état confondus
 
@@ -785,15 +785,15 @@ Source : DGMIC
 
 Le décret n°2012-1333 du 30 novembre 2012 portant ouverture et annulation de crédits à titre d’avance a annulé 18,2 M€ en CP sur le programme 334 - Livre et industries culturelles (dont 13,9 M€ liés à l’arrêt de l’opération « Carte Musique » selon les termes de l’exposé des motifs du décret d’avance). En fait, seuls les CP non consommés de la « carte musique » ont été annulés (soit 4,3 M€). Le solde (9,4 M€) a fait l’objet notamment :
 
-– d’une annulation de crédits affectés à la rénovation du quadrilatère Richelieu « au titre du remboursement d’une partie des crédits versés par anticipation » (- 14,7 M€ sur les 15,6 M€ versés par anticipation) ;
+- d’une annulation de crédits affectés à la rénovation du quadrilatère Richelieu « au titre du remboursement d’une partie des crédits versés par anticipation » (- 14,7 M€ sur les 15,6 M€ versés par anticipation) ;
 
-– d’une levée de la réserve à hauteur de + 3 M€.
+- d’une levée de la réserve à hauteur de + 3 M€.
 
 Cette opération appelle deux critiques :
 
-– la volonté de non report exprimé par la représentation nationale a été contournée ;
+- la volonté de non report exprimé par la représentation nationale a été contournée ;
 
-– le versement, en 2011, par anticipation, de crédits au titre de l’opération Richelieu, crédits qui auraient dû être versés en 2012.
+- le versement, en 2011, par anticipation, de crédits au titre de l’opération Richelieu, crédits qui auraient dû être versés en 2012.
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 31 -->
@@ -891,7 +891,7 @@ Tableau n°14 : Evolution de la dotation globale de France Télévisions (en mil
 
 Source : DGMIC
 
-– Le programme 115 - Action audiovisuelle extérieure
+- Le programme 115 - Action audiovisuelle extérieure
 
 Les dépenses d’intervention du programme 115 ont fortement diminué entre 2011 et 2012, même si au cours du dernier exercice, la dernière loi de finances rectificative a entériné une ouverture de crédit de 8,55 M€ pour couvrir des dépenses exceptionnelles liées notamment à la réorganisation du groupe.
 
@@ -974,13 +974,13 @@ Sources : rapports financiers 2009, 2010, rapport annuel 2011 de France Télévi
 
 Au 31 décembre 2012, les restes à payer sont estimés à 68 M€, en baisse de près de 50 % par rapport à l’exercice précédent, se répartissant comme suit :
 
-– 53,7 M€ au titre du nouveau fonds stratégique pour le développement de la presse ;
+- 53,7 M€ au titre du nouveau fonds stratégique pour le développement de la presse ;
 
-– 12,4 M€ au titre de l'opération Richelieu ;
+- 12,4 M€ au titre de l'opération Richelieu ;
 
-– 1,7 M€ au titre de la subvention d'investissement de la BnF pour 2012 ;
+- 1,7 M€ au titre de la subvention d'investissement de la BnF pour 2012 ;
 
-– 0,2 M€ au titre d'opérations diverses (marchés engagés en fin d'année notamment).
+- 0,2 M€ au titre d'opérations diverses (marchés engagés en fin d'année notamment).
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE MEDIAS LIVRE ET INDUSTRIES CULTURELLES 37 -->

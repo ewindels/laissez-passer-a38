@@ -547,14 +547,14 @@ La direction de l’administration pénitentiaire (DAP) contribue à la politiqu
 
 L’administration pénitentiaire est pleinement engagée en faveur de la préservation des liens familiaux, notamment des liens entre les parents détenus et leurs enfants. En effet, 73 % des adultes détenus auraient des enfants encore mineurs.  Cette action se déploie selon deux modalités principales :
 
-##### • L’élaboration et la mise à disposition d’outils
+##### L’élaboration et la mise à disposition d’outils
 
 Pour accueillir au mieux les familles et notamment les enfants dans les établissements pénitentiaires, il a été mis à disposition plusieurs outils à l’égard des professionnels et des familles. D’une part, un guide de l’accueil des enfants en visite aux parloirs a été édité et diffusé dans l’ensemble des établissements pénitentiaires. Ce guide qui s’accompagne d’une bande dessinée et d’affiches à destination des plus jeunes, a plusieurs objectifs : informer les personnels pénitentiaires sur les besoins des enfants visiteurs, valoriser et harmoniser les bonnes pratiques locales tout en élaborant des préconisations. Diverses commandes ont été passées par l’administration pénitentiaire afin de redistribuer aisément ces documents à l’ensemble des établissements pénitentiaires, selon les besoins. Le coût total de l’opération est d’environ 15 000 euros. D’autre part, un jeu créé spécialement à destination des enfants des personnes détenues, a été distribué à l’ensemble des établissements pénitentiaires. Ce jeu dit « du petit loir » constitue ainsi un support ludique favorisant la communication parent/enfant lors des parloirs. Ainsi, 1 000 jeux ont été commandés par la direction de l’administration pénitentiaire permettant de doter chaque établissement pénitentiaire de cinq jeux. Le coût total de l’opération est de 39 600 euros. Enfin, la DAP participe actuellement à des travaux avec la direction de la protection judiciaire de la jeunesse (DPJJ) et l’union nationale des fédérations régionales des associations de maisons d'accueil de familles et proches de personnes détenues (UFRAMA), association mobilisée auprès des familles de détenus, dans la perspective de créer une bande dessinée, à l’attention des jeunes enfants d’une fratrie concernée par l’incarcération. Elle a pour but d’expliquer l’incarcération d’un aîné, les aider à mettre des mots sur cette situation, évitant ainsi les mensonges ou les non-dits. Des groupes de travail avec des mineurs incarcérés en établissement pénitentiaires pour mineur (EPM) ont été mis en place afin de recueillir leur parole.  Ce projet est financé par l’UFRAMA grâce à diverses subventions. La DAP y contribue à hauteur de 5 000 euros.
 
 <!-- p. 35 -->
 <!-- pied-page: 35 -->
 
-##### • Le soutien financier à nos partenaires
+##### Le soutien financier à nos partenaires
 
 L’exercice de la parentalité doit être encouragé dans l’intérêt de l’enfant, dans la perspective de préparation à la sortie et de la réinsertion du parent détenu. En ce sens, l’appel à projet politiques pénitentiaires « Actions en faveur des enfants des personnes détenues » a pour objectif d’améliorer les conditions d’accueil des enfants visiteurs (via les parloirs, unités de vie familiale, parloirs familiaux ou parloirs médiatisés) mais également de soutenir et de développer l’offre de soutien à la parentalité de ces parents. L’enveloppe budgétaire prévisionnelle pour cet appel à projet est de 100 000 euros en 2024. Par ailleurs, pour assurer cette mission, la DAP s’appuie également sur un réseau associatif, et notamment les partenariats anciens avec l’UFRAMA et la fédération des relais enfants parents (FREP). L’UFRAMA a pour mission de soutenir l’action des associations des maisons d'accueil de familles et proches de personnes incarcérées mais aussi de prendre en compte les difficultés auxquelles se trouvent confrontées les familles, les faire connaître et mettre en place des actions de soutien. La DAP et la fédération ont acté leur premier partenariat en 2004. Depuis de nombreuses années, la subvention versée à l’UFRAMA est de 30 000 euros, à laquelle s’ajoute des subventions complémentaires pour des projets spécifiques. Pour 2022, le montant de la subvention est de 40 000 euros. La FREP fédère et coordonne les actions des différents relais enfants parents et recense 24 relais enfants-parents. Diverses actions locales d’aide aux relations entre l’enfant et son parent détenu sont réalisées : accompagnements d'enfants aux parloirs lorsque les visites ne sont pas assurées par l’autre parent, animation d'espace enfants, organisation d’événements collectifs tels que fête des pères/fêtes des mères, mise en place d'ateliers pour les parents incarcérés ainsi que des groupes de paroles sur la parentalité. La direction de l’administration pénitentiaire et la FREP ont signé leur premier partenariat en 2004. Depuis le partenariat est renouvelé à chaque échéance. En 2022, la subvention de la fédération s’élève à 26 720 euros.
 
@@ -565,7 +565,7 @@ Au sein des établissements pénitentiaires français, une femme détenue peut v
 <!-- p. 36 -->
 <!-- pied-page: 36 -->
 
-##### • Sensibilisation à la santé menstruelle pour les mineures détenues.
+- Sensibilisation à la santé menstruelle pour les mineures détenues.
 
 Depuis juillet 2023, la DAP finance à hauteur de 18 000 euros l’association Règles élémentaires. Ce partenariat vise à sensibiliser les femmes détenues à la santé menstruelle et à lutter contre la précarité menstruelle en détention. Un objectif spécifique est le développement d’interventions auprès des filles mineures en détention, un public particulièrement sensible sur les enjeux de santé menstruelle. Dépenses relatives à la politique de l’enfance :
 
@@ -919,7 +919,7 @@ Plusieurs lignes de crédits sont ainsi dédiées à des actions à destination 
 
 ##### I. Contribution à la politique de l’enfance
 
-##### • Contrat d’engagement jeune
+##### Contrat d’engagement jeune
 
 Mis en œuvre depuis le 1er mars 2022 par Pôle emploi et les missions locales, le contrat d’engagement jeune (CEJ) a pour objectif d’accompagner vers l’emploi durable les jeunes qui en sont les plus éloignés, dans le cadre du droit à l’accompagnement vers l’emploi et l’autonomie garanti par l’État.
 
@@ -948,7 +948,7 @@ Note : Ces chiffres sont une estimation fondée sur le nombre de CEJ contractual
 
 ##### II. Contribution à la politique en faveur des mineurs vulnérables
 
-##### • Promo 16-18
+##### Promo 16-18
 
 L’obligation de formation, entrée en vigueur en septembre 2020, s’impose aux jeunes de 16 à 18 ans, qui ne sont ni en études, ni en formation, ni en emploi.
 
@@ -1477,7 +1477,7 @@ Globalement, au-delà des enjeux de développement de la pratique artistique, le
 
 − Garantir et renforcer la présence du pass sur l’ensemble du territoire avec des offres éditorialisées et adaptées au contexte individuel comme collectif dès la 6ème, proposées par le plus grand nombre d’acteurs culturels. − Maintenir à un haut niveau la dynamique d’inscription des jeunes avec une stratégie spécifique à présenter pour aller vers les jeunes les plus éloignés de l’offre culturelle. − Poursuivre la réflexion, en lien avec les collectivités territoriales et les ministères concernés, sur l’accessibilité physique des offres, en particulier pour la part collective. − Poursuivre les efforts d’évaluation du dispositif.
 
-##### • Politique du livre et de la lecture en faveur de l’enfance
+##### Politique du livre et de la lecture en faveur de l’enfance
 
 Ces actions ont pour objectif de favoriser un accès équitable à la culture notamment grâce au développement de l’éducation artistique et culturelle.
 

@@ -3228,9 +3228,7 @@ Les ressources propres sont constituées des produits suivants :
 
 1)   les ventes (droits d’inscription) de prestations de formation pour un total de 1,1 M€ ; 2) les contributions du ministère des Affaires étrangères, du ministère de la Défense et de la Commission européenne pour un montant global de 0,6 M€ pour les prestations de formation réalisées par l’Institut suivantes :
 
-- la session internationale Euro Méditerranée (SIEM), le Forum de l’IHEDN sur le continent africain
-
-(FICA) et la Session internationale Asie/Moyen-Orient (SIAMO) au bénéfice de la Direction de la coopération de sécurité et de défense (MAEDI) ;
+- la session internationale Euro Méditerranée (SIEM), le Forum de l’IHEDN sur le continent africain (FICA) et la Session internationale Asie/Moyen-Orient (SIAMO) au bénéfice de la Direction de la coopération de sécurité et de défense (MAEDI) ;
 
 - la session internationale pour l’Asie du Sud-Est (SIASE) et un séminaire DEPIS (Defence Equipement
 
@@ -5875,7 +5873,7 @@ Modalités de calcul : Le ratio d’efficience bureautique est établi au niveau
 
 - Numérateur : somme des dépenses bureautiques payées dans l’année N (crédits de paiement consommés).
 
-– Dénominateur : nombre de postes de travail bureautique en DDI. –
+- Dénominateur : nombre de postes de travail bureautique en DDI. –
 
 ### INDICATEUR 1.2 Dépenses de fonctionnement par agent
 
@@ -5896,7 +5894,7 @@ Modalités de calcul :
 
 - Numérateur : ensemble des dépenses de fonctionnement courant des DDI, incluant les dépenses de nettoyage et de gardiennage.
 
-– Dénominateur : plafond d’emplois en ETPT (équivalent temps plein travaillé) des DDI. –
+- Dénominateur : plafond d’emplois en ETPT (équivalent temps plein travaillé) des DDI. –
 
 ### ANALYSE DES RÉSULTATS
 

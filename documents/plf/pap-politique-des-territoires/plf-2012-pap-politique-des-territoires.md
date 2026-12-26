@@ -753,22 +753,22 @@ L’action « attractivité économique et compétitivité des territoires » re
 
 - le soutien à de grandes opérations d’aménagement et d’urbanisme ayant un impact fort en termes d’attractivité économique.
 
-● La politique des pôles de compétitivité est destinée à renforcer le développement économique des territoires par une meilleure complémentarité des acteurs économiques, universitaires et de recherche. Cette politique vise à garantir, dans la durée, le développement d’une industrie innovante. Elle a fait l’objet d’une évaluation complète dont les résultats ont été diffusés en juin 2008. Face à la réussite de cette politique, le Président de la République a décidé de la poursuivre en ajustant certaines de ces modalités pendant trois ans supplémentaires et de reconduire les crédits affectés (soit 1,5 milliards d’euros sur la période 2009-2011). La prolongation de la labellisation jusqu’en 2012 a été décidée lors du CIADT du 11 mai 2010. La DATAR est chargée de l’animation du dispositif en lien avec le ministère de l’économie, des finances et de l’industrie. Elle apporte des financements par des crédits destinés à leur animation et au soutien de leurs projets collectifs. Cette politique est complétée par le soutien porté aux réseaux d’entreprises dans les territoires qui, sans relever du périmètre des pôles de compétitivité, mettent en œuvre des projets coordonnés et structurants de développement économique dans une approche renouvelée.
+- La politique des pôles de compétitivité est destinée à renforcer le développement économique des territoires par une meilleure complémentarité des acteurs économiques, universitaires et de recherche. Cette politique vise à garantir, dans la durée, le développement d’une industrie innovante. Elle a fait l’objet d’une évaluation complète dont les résultats ont été diffusés en juin 2008. Face à la réussite de cette politique, le Président de la République a décidé de la poursuivre en ajustant certaines de ces modalités pendant trois ans supplémentaires et de reconduire les crédits affectés (soit 1,5 milliards d’euros sur la période 2009-2011). La prolongation de la labellisation jusqu’en 2012 a été décidée lors du CIADT du 11 mai 2010. La DATAR est chargée de l’animation du dispositif en lien avec le ministère de l’économie, des finances et de l’industrie. Elle apporte des financements par des crédits destinés à leur animation et au soutien de leurs projets collectifs. Cette politique est complétée par le soutien porté aux réseaux d’entreprises dans les territoires qui, sans relever du périmètre des pôles de compétitivité, mettent en œuvre des projets coordonnés et structurants de développement économique dans une approche renouvelée.
 
-● Le développement d’une logique de réseau et de coopération entre entreprises est un élément clé du renforcement de leur compétitivité et de leur ancrage territorial. Dans le contexte économique actuel, le soutien aux démarches exemplaires de réseaux territorialisés de PME par le dispositif des « grappes d’entreprises »,  tirant parti de l’expérience des pôles de compétitivité et des systèmes productifs locaux, revêt une importance particulière. Elle contribue au maintien d’un tissu productif dans les territoires, et notamment dans les territoires ruraux, souvent fragiles, alors que la mondialisation remet en question les attaches territoriales des entreprises.
+- Le développement d’une logique de réseau et de coopération entre entreprises est un élément clé du renforcement de leur compétitivité et de leur ancrage territorial. Dans le contexte économique actuel, le soutien aux démarches exemplaires de réseaux territorialisés de PME par le dispositif des « grappes d’entreprises », tirant parti de l’expérience des pôles de compétitivité et des systèmes productifs locaux, revêt une importance particulière. Elle contribue au maintien d’un tissu productif dans les territoires, et notamment dans les territoires ruraux, souvent fragiles, alors que la mondialisation remet en question les attaches territoriales des entreprises.
 
-● L’accompagnement des territoires confrontés à des mutations économiques constitue le deuxième volet important de cette action. La création de la DATAR s’est accompagnée d’un renforcement de l’action de la délégation dans ce domaine avec la création d’un pôle dédié à cette mission. Il s’agit d’aider les territoires concernés à définir et à mettre en œuvre des stratégies de développement économique et de reconversion de leur tissu économique, créatrices d’emplois. A cette fin, la DATAR anime, depuis 2006, le réseau interministériel de veille territoriale et coordonne la réponse que l’État apporte aux territoires confrontés aux mutations économiques dans le cadre des contrats de site et contrats de territoire. Elle prépare également les décisions relatives aux contrats de site et aux contrats de territoire, en suit la mise en œuvre et participe à leur financement.
+- L’accompagnement des territoires confrontés à des mutations économiques constitue le deuxième volet important de cette action. La création de la DATAR s’est accompagnée d’un renforcement de l’action de la délégation dans ce domaine avec la création d’un pôle dédié à cette mission. Il s’agit d’aider les territoires concernés à définir et à mettre en œuvre des stratégies de développement économique et de reconversion de leur tissu économique, créatrices d’emplois. A cette fin, la DATAR anime, depuis 2006, le réseau interministériel de veille territoriale et coordonne la réponse que l’État apporte aux territoires confrontés aux mutations économiques dans le cadre des contrats de site et contrats de territoire. Elle prépare également les décisions relatives aux contrats de site et aux contrats de territoire, en suit la mise en œuvre et participe à leur financement.
 
-● Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires est mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrats de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales.
+- Un plan d’accompagnement des territoires confrontés à la fermeture d’installations militaires est mis en œuvre dans le cadre du redéploiement des armées. Il s’agit de favoriser l’émergence de nouvelles stratégies de développement économique par l’adoption de contrats de redynamisation pour les sites les plus particulièrement touchés ou par des plans locaux de redynamisation visant à créer un volume d’emplois et d’activités économiques comparable à celui supprimé par la restructuration. Ces mesures de redynamisation territoriale sont complétées par un programme de délocalisation de services d’administration centrale vers les agglomérations concernées et par des mesures d’exonération fiscales.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
-● La prime d’aménagement du territoire constitue le principal outil d’intervention de la DATAR en faveur de la réalisation d’investissements économiques et de la création ou du maintien d’emplois dans les territoires. Centrée essentiellement sur les territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 2007, elle constitue également un soutien à la réalisation des projets de recherche, de développement et d’innovation des entreprises.
+- La prime d’aménagement du territoire constitue le principal outil d’intervention de la DATAR en faveur de la réalisation d’investissements économiques et de la création ou du maintien d’emplois dans les territoires. Centrée essentiellement sur les territoires confrontés à des mutations économiques, la PAT constitue le levier d’action des pouvoirs publics au bénéfice des projets porteurs d’emplois dans les territoires. Elle contribue également à l’accueil en France des projets internationalement mobiles dont l’intérêt dépasse la seule dimension locale. Depuis 2007, elle constitue également un soutien à la réalisation des projets de recherche, de développement et d’innovation des entreprises.
 
-● Dans le cadre d’une convention d’objectifs passée avec l’un de ses opérateurs, l’Agence Française pour les Investissements Internationaux, la DATAR contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement et suit, en lien avec la DATAR et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire.
+- Dans le cadre d’une convention d’objectifs passée avec l’un de ses opérateurs, l’Agence Française pour les Investissements Internationaux, la DATAR contribue à la définition et à la mise en œuvre de la politique d’attractivité de la France et de ses territoires. L’AFII, à travers ses missions de prospection et d’animation, recherche à l’étranger des projets d’investissement et suit, en lien avec la DATAR et les partenaires territoriaux que constituent les agences régionales de développement, les modalités de leur implantation sur le territoire national, au regard, en particulier, des grandes politiques d’aménagement du territoire.
 
-● Le ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire et la DATAR soutiennent, en lien avec d’autres ministères, de grandes opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central, ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique. ACTION n° 02 Développement solidaire et équilibré des territoires
+- Le ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire et la DATAR soutiennent, en lien avec d’autres ministères, de grandes opérations d’aménagement et d’urbanisme dont l’objet est de contribuer à l’attractivité et à la compétitivité des territoires concernés : à l’échelle d’une métropole comme Marseille pour le projet EUROMED qui contribue à redynamiser, sur les plans urbanistique, économique et social, son espace urbain central, ou à celle d’une région comme le Languedoc-Roussillon pour laquelle la rénovation urbanistique de son littoral et la lutte contre les phénomènes naturels d’érosion contribuent à pérenniser son économie touristique. ACTION n° 02 Développement solidaire et équilibré des territoires
 
 51 %
 
@@ -784,18 +784,18 @@ Ces grandes politiques d’aménagement du territoire se traduisent par :
 
 - la réalisation de projets territoriaux d’envergure.
 
-● Devant le succès recueilli par la première génération des pôles d’excellence rurale (PER), le Premier ministre a décidé de lancer une deuxième génération à partir de 2010. Le premier appel à projets de cette nouvelle vague a retenu 115 nouveaux projets. Les projets sélectionnés visent à aider les territoires ruraux à bâtir des stratégies spécifiques et diversifiées de développement durable en valorisant leurs atouts propres pour renforcer leur attractivité par l’accueil des nouvelles populations, la valorisation des bio-ressources, la promotion des richesses naturelles, culturelles et touristiques, le développement des pôles technologiques pour des productions industrielles et artisanales. 461 candidatures ont été déposées fin octobre 2010 au titre du 2ème appel à projets de la deuxième génération. Ces candidatures portent sur des projets d’investissement favorisant dans un cadre durable l’activité économique ou l’offre de services en fonction des problématiques de chaque territoire concerné. Au titre de ce second appel à projets, le ministre de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire, a annoncé le 11 avril 2011 la labellisation, par le Premier ministre, de 150 projets. La DATAR, qui contribue à hauteur de 115 M€ sur l’enveloppe totale de 240 M€ allouée aux PER sur la période 2010/2013, s’attachera en 2012 à poursuivre la coordination du financement de ces PER.
+- Devant le succès recueilli par la première génération des pôles d’excellence rurale (PER), le Premier ministre a décidé de lancer une deuxième génération à partir de 2010. Le premier appel à projets de cette nouvelle vague a retenu 115 nouveaux projets. Les projets sélectionnés visent à aider les territoires ruraux à bâtir des stratégies spécifiques et diversifiées de développement durable en valorisant leurs atouts propres pour renforcer leur attractivité par l’accueil des nouvelles populations, la valorisation des bio-ressources, la promotion des richesses naturelles, culturelles et touristiques, le développement des pôles technologiques pour des productions industrielles et artisanales. 461 candidatures ont été déposées fin octobre 2010 au titre du 2ème appel à projets de la deuxième génération. Ces candidatures portent sur des projets d’investissement favorisant dans un cadre durable l’activité économique ou l’offre de services en fonction des problématiques de chaque territoire concerné. Au titre de ce second appel à projets, le ministre de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire, a annoncé le 11 avril 2011 la labellisation, par le Premier ministre, de 150 projets. La DATAR, qui contribue à hauteur de 115 M€ sur l’enveloppe totale de 240 M€ allouée aux PER sur la période 2010/2013, s’attachera en 2012 à poursuivre la coordination du financement de ces PER.
 
-● L’ouverture à tous de l’accès aux technologies de l’information et de la communication (TIC) demeure une priorité de l’action de la DATAR en coresponsabilité avec le ministre chargé du développement de l’économie numérique. Le développement constant des technologies pour l’accès au haut débit fixe et mobile justifie le soutien aux opérations inscrites dans les contrats de projets pour favoriser l’accès des populations aux réseaux dans les territoires qui ne sont pas desservis en priorité par les opérateurs intervenant dans ce domaine. Dans le cadre de l’objectif assigné par le
+- L’ouverture à tous de l’accès aux technologies de l’information et de la communication (TIC) demeure une priorité de l’action de la DATAR en coresponsabilité avec le ministre chargé du développement de l’économie numérique. Le développement constant des technologies pour l’accès au haut débit fixe et mobile justifie le soutien aux opérations inscrites dans les contrats de projets pour favoriser l’accès des populations aux réseaux dans les territoires qui ne sont pas desservis en priorité par les opérateurs intervenant dans ce domaine. Dans le cadre de l’objectif assigné par le
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2012 Impulsion et coordination de la politique d’aménagement du territoire PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 112 33 -->
 
 Président de la République de permettre à 100% des foyers d’accéder au très haut débit en 2025, la DATAR assurera le co-pilotage de l’appel à projets financé sur le fonds d’aménagement numérique du territoire (FANT).
 
-● En 2010, la politique d’amélioration de l’égalité d’accès des usagers aux services publics et de l’offre de services aux personnes a été relancée grâce à l’élaboration d’un protocole d’accord avec la plupart des grands services publics et des grandes entreprises en charge des missions de service public tels que la Poste, la SNCF, EDF, la CNAF, la CNAV, la CNAM, Pôle Emploi, GDF Suez, la Caisse des Dépôts et Consignations ainsi que la Mutualité Sociale Agricole. Par ce protocole, les organismes cosignataires s’engagent à diversifier et à mutualiser leurs offres de service public dans les territoires ruraux. En outre, est poursuivie la politique des relais et services publics ainsi que le soutien du FNADT à la modernisation des équipements des collectivités. Par ailleurs, l’amélioration de la vie quotidienne des populations rurales sera également prise en compte par le développement de l’offre de soins et par le financement de maisons de santé pluridisciplinaires.
+- En 2010, la politique d’amélioration de l’égalité d’accès des usagers aux services publics et de l’offre de services aux personnes a été relancée grâce à l’élaboration d’un protocole d’accord avec la plupart des grands services publics et des grandes entreprises en charge des missions de service public tels que la Poste, la SNCF, EDF, la CNAF, la CNAV, la CNAM, Pôle Emploi, GDF Suez, la Caisse des Dépôts et Consignations ainsi que la Mutualité Sociale Agricole. Par ce protocole, les organismes cosignataires s’engagent à diversifier et à mutualiser leurs offres de service public dans les territoires ruraux. En outre, est poursuivie la politique des relais et services publics ainsi que le soutien du FNADT à la modernisation des équipements des collectivités. Par ailleurs, l’amélioration de la vie quotidienne des populations rurales sera également prise en compte par le développement de l’offre de soins et par le financement de maisons de santé pluridisciplinaires.
 
-● La DATAR a également réalisé des projets territoriaux d’envergure dans un cadre interministériel :
+- La DATAR a également réalisé des projets territoriaux d’envergure dans un cadre interministériel :
 
 - le Mont-Saint-Michel : il s’agit de restaurer le caractère maritime de ce site exceptionnel afin de préserver son identité et de consolider son attractivité culturelle et touristique mondiale ;
 
@@ -2005,32 +2005,24 @@ La reconquête de la qualité des eaux constitue un objectif prioritaire de la r
 
 - réduisant les transferts de pollutions diffuses par l’aménagement de l’espace agricole (mesures agro- environnementales) dans les bassins versants prioritaires ;
 
-- Axe 2 : mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives
-
-par l'action réglementaire en :
+- Axe 2 : mesurer l'évolution de la situation environnementale des milieux et faire appliquer les solutions correctives par l'action réglementaire en :
 
 - améliorant l'expertise grâce à des analyses et au suivi de la qualité environnementale des milieux ;
 
 - renforçant l’action de police administrative (instruction des dossiers, organisation des contrôles, rationalisation des moyens, mutualisation des méthodes de travail).
 
-- Axe 3 : améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et
-
-le pilotage à long terme.
+- Axe 3 : améliorer l'évaluation des résultats, développer le retour d'expérience et amplifier la gestion prospective et le pilotage à long terme.
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 162 Interventions territoriales de l’État 67 -->
 
-- Axe 4 : porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence
-
-nitrates ». Il s’agit de :
+- Axe 4 : porter les dispositifs spécifiquement prévus pour les 9 bassins versants visés par le « plan d’urgence nitrates ». Il s’agit de :
 
 - la réduction des apports en azote dans les bassins concernés, par la mise en œuvre d’indemnités compensatrices de contraintes environnementales (ICCE), d’aides à la réduction de cheptel, ou de dispositifs de cessation d’activité (ARVAL), de pré-retraites et de reconversions professionnelles (ARP) – à noter que seules les ICCE sont maintenues en 2012 ;
 
 - la suspension de l’utilisation de quatre prises d’eau et donc de la mise en œuvre des études, procédures et travaux nécessaires.
 
-- Axe 5 : lutter contre la prolifération des algues vertes en application du « plan algues vertes » du 5 février 2010,
-
-par le biais des mesures suivantes :
+- Axe 5 : lutter contre la prolifération des algues vertes en application du « plan algues vertes » du 5 février 2010, par le biais des mesures suivantes :
 
 - développer des projets de territoire visant la reconquête des zones naturelles, l’évolution de l’agriculture vers des systèmes de production à basse fuite d’azote et l’adaptation des acteurs économiques à ces évolutions ;
 
@@ -2048,17 +2040,11 @@ L'inscription de cette action au PITE permet de regrouper et de rendre fongibles
 
 Une deuxième convention d’application du PEI a été signée le 4 mai 2007. Elle porte sur 7 ans (2007/2013) et prévoit un montant total d’investissement de 1 051 M€ réparti selon 3 axes :
 
-- Axe 1 : mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations,
+- Axe 1 : mettre à niveau les réseaux et équipements collectifs de base (eau, assainissement et inondations, déchets, électrification rurale, NTIC) ;
 
-déchets, électrification rurale, NTIC) ;
+- Axe 2 : renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport, développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) ;
 
-- Axe 2 : renforcer les infrastructures de mise en valeur du territoire insulaire (infrastructures de transport,
-
-développement urbain et logement social, agriculture et développement rural, maîtrise du foncier) ;
-
-- Axe 3 : résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture,
-
-patrimoine). Au 1er juillet 2011, 485 M€ d’opérations ont été programmés au titre de la deuxième convention du PEI, soit un taux de programmation de 46 %.
+- Axe 3 : résorber le déficit en services collectifs (enseignement, formation professionnelle, santé, sports, culture, patrimoine). Au 1er juillet 2011, 485 M€ d’opérations ont été programmés au titre de la deuxième convention du PEI, soit un taux de programmation de 46 %.
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
@@ -2480,9 +2466,7 @@ DÉPENSES D’INTERVENTION
 
 La reconquête de la qualité des eaux vise trois objectifs complémentaires :
 
-- l’atteinte, partout en région Bretagne, des obligations de résultat fixées par la directive cadre européenne sur l’eau
-
-(DCE). Il s’agit de concourir à supprimer les sources de pollutions diffuses ou concentrées (interventions à travers les opérations de l’axe 1) ;
+- l’atteinte, partout en région Bretagne, des obligations de résultat fixées par la directive cadre européenne sur l’eau (DCE). Il s’agit de concourir à supprimer les sources de pollutions diffuses ou concentrées (interventions à travers les opérations de l’axe 1) ;
 
 - la fin des engagements pris par la France auprès de la Commission européenne dans le cadre du contentieux nitrates, engagements traduits dans le plan d’actions nitrates (axe 4) ;
 

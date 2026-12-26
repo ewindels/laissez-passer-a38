@@ -177,7 +177,12 @@ Conformément à la priorité donnée à la justice par le Président de la Rép
 
 Les crédits programmés permettront de porter les réformes et les priorités du Gouvernement :
 
-– mettre en œuvre la politique d’aménagements de peine et d’insertion pour prévenir la récidive ; – centrer la politique pénitentiaire sur la réinsertion, en lançant un programme immobilier pénitentiaire de construction et de réhabilitation qui réponde aux situations de vétusté et en donnant plus de moyens aux services d’insertion et de probation ; – développer l’accès au droit par la suppression de la taxe de 35 € mise en place par le précédent gouvernement ; – renforcer la justice civile, justice quotidienne des Français, par le biais des emplois mais aussi des investissements immobiliers ; – rendre plus efficiente la justice des mineurs, priorité du ministère, en réaffirmant sa spécificité ; – conduire de grands projets informatiques permettant, dans le cadre de la politique de modernisation de l’action publique, des gains de productivité, des économies de fonctionnement et la mise à disposition de données.
+- mettre en œuvre la politique d’aménagements de peine et d’insertion pour prévenir la récidive ;
+- centrer la politique pénitentiaire sur la réinsertion, en lançant un programme immobilier pénitentiaire de construction et de réhabilitation qui réponde aux situations de vétusté et en donnant plus de moyens aux services d’insertion et de probation ;
+- développer l’accès au droit par la suppression de la taxe de 35 € mise en place par le précédent gouvernement ;
+- renforcer la justice civile, justice quotidienne des Français, par le biais des emplois mais aussi des investissements immobiliers ;
+- rendre plus efficiente la justice des mineurs, priorité du ministère, en réaffirmant sa spécificité ;
+- conduire de grands projets informatiques permettant, dans le cadre de la politique de modernisation de l’action publique, des gains de productivité, des économies de fonctionnement et la mise à disposition de données.
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 

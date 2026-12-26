@@ -657,9 +657,7 @@ Le plan de relance de 2021 prévoyait pour la mission Outre-mer 70 M€ d’auto
 
 - 15 M€ pour la réhabilitation des logements sociaux, et 5 M€ pour la résorption des habitats insalubres, portés par l’action 1 – Logement.
 
-- 20 M€ abondant l’enveloppe prévue pour les contrats de convergence et de transformation
-
-(CCT) sur la période 2014-2023, rattachés à l’action 2 – Aménagement du territoire.
+- 20 M€ abondant l’enveloppe prévue pour les contrats de convergence et de transformation (CCT) sur la période 2014-2023, rattachés à l’action 2 – Aménagement du territoire.
 
 - 30 M€ abondant le Fonds outre-mer (FOM), sur l’action 9 – Appui à l’accès aux financements bancaires, afin de répondre aux besoins d’accompagnement en ingénierie des collectivités, notamment en matière de programmes d’investissements durables.
 

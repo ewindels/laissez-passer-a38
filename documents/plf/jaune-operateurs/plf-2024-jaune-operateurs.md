@@ -324,24 +324,24 @@ La seconde nécessité découle de l’article 27 de la LOLF qui prévoit la pr�
 
 La notion d’opérateur de l’État structure le cadre de gouvernance budgétaire des entités majoritairement financées par des subventions de l’État ou des taxes affectées et porteuses d’enjeux importants pour l’État. Un organisme qui respecte les critères de qualification suivants peut être intégré dans la liste des opérateurs de l’État :
 
-#### • une activité de service public qui puisse explicitement se rattacher à la mise en œuvre d’une politique définie par l’État et identifiée dans la nomenclature budgétaire par destination selon la répartition en mission-programme-action ;
+- une activité de service public qui puisse explicitement se rattacher à la mise en œuvre d’une politique définie par l’État et identifiée dans la nomenclature budgétaire par destination selon la répartition en mission-programme-action ;
 
-#### • un financement assuré majoritairement par l’État directement sous forme de subventions ou indirectement via des ressources affectées, notamment fiscales. Ceci n’exclut pas la possibilité pour l’opérateur d’exercer des activités marchandes à titre subsidiaire ;
+- un financement assuré majoritairement par l’État directement sous forme de subventions ou indirectement via des ressources affectées, notamment fiscales. Ceci n’exclut pas la possibilité pour l’opérateur d’exercer des activités marchandes à titre subsidiaire ;
 
-#### • un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
+- un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2024 Notion d'opérateur de l’État Opérateurs de l’État 13 -->
 
 #### Il est également possible de qualifier d’opérateur de l’État un organisme ne répondant pas à tous les critères ci-dessus, mais considéré comme porteur d’enjeux importants pour l’État. Ainsi, d’autres critères peuvent être pris en compte, tels que :
 
-#### • le poids de l’organisme dans les crédits ou la réalisation des objectifs du ou des programmes qui le financent ;
+- le poids de l’organisme dans les crédits ou la réalisation des objectifs du ou des programmes qui le financent ;
 
-#### • l’exploitation ou l’occupation de biens patrimoniaux remis en dotation ou mis à disposition par l’État ;
+- l’exploitation ou l’occupation de biens patrimoniaux remis en dotation ou mis à disposition par l’État ;
 
-#### • l’appartenance au périmètre des organismes divers d’administration centrale (ODAC) ;
+- l’appartenance au périmètre des organismes divers d’administration centrale (ODAC) ;
 
-#### • la présence de la direction du budget au sein de l’organe délibérant prévue par les statuts de l’organisme.
+- la présence de la direction du budget au sein de l’organe délibérant prévue par les statuts de l’organisme.
 
 #### C’est sur la base de l’ensemble de ces critères permettant de caractériser la proximité de l’établissement par rapport au budget et aux missions de l’État qu’un organisme est qualifié d’opérateur de l’État.
 
@@ -355,11 +355,11 @@ Depuis l’adoption de la loi organique n° 2021-1836 précitée, les opérateu
 
 Une information dédiée sur les opérateurs de l’État est fournie au Parlement dans le cadre de chaque projet annuel de performances (PAP) avec un volet spécifique au niveau du programme chef de file de l’opérateur et dans le cadre de la présente annexe « jaune opérateurs ». Le volet « opérateurs » des PAP comprend :
 
-#### • la récapitulation des crédits du programme au bénéfice des opérateurs ;
+- la récapitulation des crédits du programme au bénéfice des opérateurs ;
 
-#### • la présentation détaillée de chaque opérateur ou catégorie d’opérateurs rattaché au programme, notamment des missions et des grandes orientations retenues dans le cadre de sa contractualisation avec l’État, ainsi que des informations relatives à la gouvernance et au pilotage stratégique ;
+- la présentation détaillée de chaque opérateur ou catégorie d’opérateurs rattaché au programme, notamment des missions et des grandes orientations retenues dans le cadre de sa contractualisation avec l’État, ainsi que des informations relatives à la gouvernance et au pilotage stratégique ;
 
-#### • la présentation des crédits versés par le budget général à chaque opérateur ou catégorie d’opérateurs, détaillés par programme, ainsi que par imputation budgétaire (subventions pour charges de service public, subventions pour charges d’investissement, transferts et dotations en fonds propres) ;
+- la présentation des crédits versés par le budget général à chaque opérateur ou catégorie d’opérateurs, détaillés par programme, ainsi que par imputation budgétaire (subventions pour charges de service public, subventions pour charges d’investissement, transferts et dotations en fonds propres) ;
 
 - les emplois des opérateurs présentés dans deux tableaux : un tableau de synthèse au niveau du programme et un tableau identifiant les emplois de chaque opérateur au sein du programme concerné. Ces tableaux distinguent clairement les emplois rémunérés par le programme (qui entrent dans le plafond d’emplois de l’État) et les emplois rémunérés par les opérateurs.
 
@@ -393,17 +393,17 @@ En 2024, le périmètre des opérateurs de l’État s’établit à 438 entité
 
 - l’Agence des communications mobiles opérationnelles de sécurité et de secours (ACMOSS) créée par le décret n° 2023-225 du 30 mars 2023 portant création de l’agence des communications mobiles opérationnelles de sécurité et de secours ;
 
-#### • le GIP « France enfance protégée » (arrêté du 10 décembre 2022 portant approbation de la convention constitutive du groupement d’intérêt public « France enfance protégée ») ;
+- le GIP « France enfance protégée » (arrêté du 10 décembre 2022 portant approbation de la convention constitutive du groupement d’intérêt public « France enfance protégée ») ;
 
-#### • l’École d’économie et de sciences quantitatives – TSE créée par le décret n° 2022-1535 du 8 décembre 2022 relatif à l’École d’économie et de sciences sociales quantitatives de Toulouse – TSE.
+- l’École d’économie et de sciences quantitatives – TSE créée par le décret n° 2022-1535 du 8 décembre 2022 relatif à l’École d’économie et de sciences sociales quantitatives de Toulouse – TSE.
 
 #### 3 sorties du périmètre des opérateurs :
 
 - le Centre interprofessionnel technique d’études de la pollution atmosphérique (CITEPA) pour lequel le niveau de contrôle de l’État et les enjeux budgétaires limités ne justifient plus la qualification d’opérateur ;
 
-#### • le GIP « Agence de développement universitaire Drôme Ardèche », pour des motifs analogues ;
+- le GIP « Agence de développement universitaire Drôme Ardèche », pour des motifs analogues ;
 
-#### • l’Institut des Hautes Études pour la Science et la Technologie (IHEST), appelé à devenir en 2024 un service à compétence nationale (ré-internalisation au sein de l’État).
+- l’Institut des Hautes Études pour la Science et la Technologie (IHEST), appelé à devenir en 2024 un service à compétence nationale (ré-internalisation au sein de l’État).
 
 #### DIVERSITÉ ET HÉTÉROGÉNÉITÉ DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -728,13 +728,13 @@ Source : PAP 2024
 
 #### Cette évolution intègre :
 
-#### • l’impact du schéma d’emplois de +1 578 emplois en équivalents temps plein (ETP) sur les plafonds d’emplois, pour +1 701 ETPT ;
+- l’impact du schéma d’emplois de +1 578 emplois en équivalents temps plein (ETP) sur les plafonds d’emplois, pour +1 701 ETPT ;
 
 - des mesures de périmètre, pour +93 ETPT, qui s’expliquent principalement par la qualification comme opérateur du GIP « France enfance protégée » sur la mission « Solidarités, insertion et égalité de chances » ;
 
-#### • des mesures de transfert et des corrections et abattements techniques, pour -463 ETPT ;
+- des mesures de transfert et des corrections et abattements techniques, pour -463 ETPT ;
 
-#### • l’effet en année pleine du schéma d’emplois de l’année 2023 (-36 ETPT).
+- l’effet en année pleine du schéma d’emplois de l’année 2023 (-36 ETPT).
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2024 Financements de l’État et emplois des opérateurs Opérateurs de l’État 27 -->

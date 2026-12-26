@@ -153,7 +153,7 @@ Le programme 359 « Présidence française du Conseil de l’Union européenne
 
 La stratégie de la mission « Direction de l’action du Gouvernement » s’est articulée, comme les années précédentes, autour des priorités suivantes :
 
-##### • Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
+- Garantir la qualité du travail des services du Premier ministre en matière de coordination du travail gouvernemental et de suivi de l’application des lois et des textes européens
 
 <!-- p. 9 -->
 <!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Direction de l'action du Gouvernement Mission 9 -->
@@ -162,25 +162,25 @@ Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité du Pr
 
 Le secrétariat général des affaires européennes (SGAE) assure, sous l’autorité du Premier ministre, la coordination des relations entre les autorités gouvernementales françaises et la représentation française auprès des institutions européennes et suit les mesures de transposition des directives européennes.
 
-##### • Lutter contre les ingérences numériques étrangères
+##### Lutter contre les ingérences numériques étrangères
 
 L’année 2021 a vu la création du service de vigilance et de protection contre les ingérences numériques étrangères (VIGINUM). Créé par le décret n° 2021-922 du 13 juillet 2021, ce service a pour mission de détecter, analyser et caractériser les opérations d’ingérence numérique étrangères aux fins de manipulation de l’information sur les réseaux sociaux. Il est également chargé de l’animation et de la coordination au niveau interministériel des actions de protection de l’État face à de telles opérations. Rattaché au Secrétariat général de la défense et de la sécurité nationale (SGDSN), ce service à compétence nationale sera pleinement opérationnel en 2022.
 
-##### • Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale
+- Renforcer les moyens dévolus à la lutte contre le terrorisme, aux services de renseignement et à la coordination de la politique de sécurité et de défense nationale
 
 Le Groupement interministériel de contrôle (GIC) et l’Agence nationale de la sécurité des systèmes d’information (ANSSI) ont poursuivi leur montée en puissance. Les travaux de la nouvelle emprise de l’ANSSI à Rennes se sont notamment poursuivis, pour une livraison prévue en 2023.
 
 Par ailleurs, le Secrétariat général de la défense et de la sécurité nationale (SGDSN) a poursuivi son travail de coordination interministérielle en matière de sécurité, de défense et de renforcement de la politique de sécurité des systèmes d’information.
 
-##### • Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens
+- Assurer la diffusion et le bon usage des technologies numériques, au service de la transformation des services publics et des droits des citoyens
 
 La direction interministérielle du numérique (DINUM), dans le cadre du programme « tech.gouv », a poursuivi ses actions visant à améliorer la qualité, l’efficacité et la fiabilité des systèmes d’information et de communication de l’État, a accompagné le développement des nouveaux services publics numériques et a soutenu la transformation des administrations. Dans ce cadre, elle a finalisé l’acquisition de 50 000 PC portables pour constituer un stock stratégique interministériel.
 
-##### • Rénover la régulation des plateformes numériques et renforcer le rôle des régulateurs
+- Rénover la régulation des plateformes numériques et renforcer le rôle des régulateurs
 
 Le Conseil supérieur de l’audiovisuel (CSA) a engagé la préfiguration de sa fusion avec la Haute Autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) pour constituer une entité unique, l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), effective au 1 er janvier 2022. Cette autorité publique indépendante, compétente sur tout le champ des contenus audiovisuels et numériques, aura pour mission de lutter contre le piratage sur Internet, la désinformation et la haine en ligne, de protéger les mineurs et d’accompagner les usagers vers des pratiques culturelles responsables, en sensibilisant notamment les plus jeunes.
 
-##### • Renforcer la transparence et le respect du droit
+##### Renforcer la transparence et le respect du droit
 
 Un renforcement des moyens et effectifs de la Commission nationale de l’informatique et des libertés (CNIL) lui a permis de faire face à l’accroissement de son activité résultant de l’entrée en vigueur de la loi pour une république numérique (loi n° 2016-1321 du 7 octobre 2016) et du règlement général européen sur la protection des données personnelles (entré en vigueur le 25 mai 2018).
 
@@ -189,7 +189,7 @@ Un renforcement des moyens et effectifs de la Commission nationale de l’inform
 
 Les moyens du Défenseur des droits ont été relevés pour accompagner le développement du réseau de délégués territoriaux. L’année a été marquée par la création, en février, d’une plateforme anti-discriminations rattachée au Défenseur des droits, service téléphonique et en ligne de signalement et d’accompagnement des victimes de discriminations.
 
-##### • Coordonner la présidence française du Conseil de l’Union européenne (PFUE)
+- Coordonner la présidence française du Conseil de l’Union européenne (PFUE)
 
 L’année 2021 a été une année de préparation de la présidence française du Conseil de l’Union européenne, axée sur quatre grandes priorités : labelliser et programmer près de 400 événements pour les différents ministères et plus de 430 événements pour des organismes tiers, coordonner et appuyer les ministères dans la préparation de ces événements, mettre en place des outils d’organisation mutualisés à échelle interministérielle, concevoir et produire la communication relative à la PFUE.
 
@@ -2456,11 +2456,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 257 909 705 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6069,11 +6065,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 1 073 351 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7013,11 +7005,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

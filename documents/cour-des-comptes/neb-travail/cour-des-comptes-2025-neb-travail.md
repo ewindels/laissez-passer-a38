@@ -232,9 +232,7 @@ Le cadre des services votés
 
 Dans le cadre des services votés, les dépenses prévues par les ministères doivent revêtir un caractère indispensable à l’exécution des services publics et respecter la doctrine définie par l’État13 :
 
-- au sujet des dépenses de personnel (titre 2) : aucune mesure catégorielle ne peut être prévue ; le
-
-schéma d’emploi doit être obligatoirement nul ; les recrutements sont limités à la stricte continuité du service public et les remplacements ne sont autorisés qu’à la condition d’avoir un impact financier similaire ; les mesures de pyramidage sont proscrites ;
+- au sujet des dépenses de personnel (titre 2) : aucune mesure catégorielle ne peut être prévue ; le schéma d’emploi doit être obligatoirement nul ; les recrutements sont limités à la stricte continuité du service public et les remplacements ne sont autorisés qu’à la condition d’avoir un impact financier similaire ; les mesures de pyramidage sont proscrites ;
 
 [^10]: 10 Les services votés, définis à l’article 45 de la LOLF représentent « le minimum de crédits que le Gouvernement juge indispensable pour poursuivre l’exécution des services publics dans les conditions qui ont été approuvées l’année précédente par le Parlement. Ils ne peuvent excéder le montant des crédits ouverts par la dernière loi de finances de l'année ». 11 Loi n° 2024-1188 du 20 décembre 2024 spéciale prévue par l'article 45 de la LOLF. 12 Décret n° 2024-1253 du 30 décembre 2024 portant répartition des crédits relatifs aux services votés pour 2025. 13 Circulaire des ministères économiques et financiers du 30 décembre 2024 relative à la gestion budgétaire de l'État et des organismes publics nationaux et opérateurs financés par l'État ; arrêté du 30 décembre 2024 relatif à la gestion budgétaire pendant la période de mise en œuvre de la loi spéciale du 20 décembre 2024.
 
@@ -243,9 +241,7 @@ schéma d’emploi doit être obligatoirement nul ; les recrutements sont limit�
 
 - les dépenses d’investissement ou de fonctionnement (hors titre 2) qui ne seraient pas indispensables à la continuité du service public sont suspendues ou reportées, de même que les dépenses d’intervention discrétionnaires, sauf engagement contractuel préexistant de l’État14, ou les dépenses engagées relatives à de nouveaux projets d’investissements ou les opérations en capital ;
 
-- les dépenses d’intervention dites « de guichet » continuent de s’exécuter en application des textes
-
-législatifs et réglementaires en vigueur dès lors qu’elles n’impliquent pas de décision discrétionnaire de l’ordonnateur15 ;
+- les dépenses d’intervention dites « de guichet » continuent de s’exécuter en application des textes législatifs et réglementaires en vigueur dès lors qu’elles n’impliquent pas de décision discrétionnaire de l’ordonnateur15 ;
 
 S’agissant des opérateurs, les subventions pour charge de service public (SCSP) ne peuvent couvrir que les dépenses indispensables à la continuité du service public et la réalisation d’investissements déjà engagés.
 
@@ -317,13 +313,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Les mesures d’économies structurelles25 sont particulièrement importantes en 2025 (- 2 217 M€), contrairement à 2024 (- 174 M€), et portent principalement sur les dispositifs suivants :
 
-- sur le champ de la formation professionnelle et de l’apprentissage (programme 103), la
+- sur le champ de la formation professionnelle et de l’apprentissage (programme 103), la dotation de France compétences est réduite de 1 175,8 M€, traduisant notamment les mesures d’économies suivantes : suppression de l’éligibilité au compte personnel de formation (CPF) des formations d’aide à la création et à la reprise d’entreprise (ACRE) ; recentrage de l’exonération de cotisation pour les mutuelles aux seules rémunérations des apprentis ; apprentissage (financement au prorata temporis ; réduction des trop-versés et baisse des niveaux de prise en charge – NPEC - des formations intégralement à distance). L’enveloppe dédiée au plan d’investissement dans les compétences (PIC) et aux pactes régionaux éponymes (PRIC) est également sensiblement réduite (- 293,5 M€), prenant acte des sous-exécutions en CP des précédentes conventions PRIC. La prime à l’embauche est réduite, pour un total de – 263,3 M€. Parmi les autres mesures significatives se trouve la suppression des emplois francs (- 27,6 M€) ;
 
-dotation de France compétences est réduite de 1 175,8 M€, traduisant notamment les mesures d’économies suivantes : suppression de l’éligibilité au compte personnel de formation (CPF) des formations d’aide à la création et à la reprise d’entreprise (ACRE) ; recentrage de l’exonération de cotisation pour les mutuelles aux seules rémunérations des apprentis ; apprentissage (financement au prorata temporis ; réduction des trop-versés et baisse des niveaux de prise en charge – NPEC - des formations intégralement à distance). L’enveloppe dédiée au plan d’investissement dans les compétences (PIC) et aux pactes régionaux éponymes (PRIC) est également sensiblement réduite (- 293,5 M€), prenant acte des sous-exécutions en CP des précédentes conventions PRIC. La prime à l’embauche est réduite, pour un total de – 263,3 M€. Parmi les autres mesures significatives se trouve la suppression des emplois francs (- 27,6 M€) ;
-
-- sur le champ du programme 102, l’insertion par l’activité économique (- 260,2 M€), les
-
-contrats aidés (- 104 M€) et l’expérimentation « Territoire zéro chômeur de longue durée » (- 22,8 M€)26 voient leurs financements diminuer fortement. La subvention pour charges de service public (SCSP) de France Travail est également réduite de 28,9 M€. La direction du budget précise que les missions locales ont fait l’objet d’une mesure ponctuelle de réduction de la trésorerie, considérée comme non-reconductible mais ayant vocation à « rouler d’année en année ».
+- sur le champ du programme 102, l’insertion par l’activité économique (- 260,2 M€), les contrats aidés (- 104 M€) et l’expérimentation « Territoire zéro chômeur de longue durée » (- 22,8 M€)26 voient leurs financements diminuer fortement. La subvention pour charges de service public (SCSP) de France Travail est également réduite de 28,9 M€. La direction du budget précise que les missions locales ont fait l’objet d’une mesure ponctuelle de réduction de la trésorerie, considérée comme non-reconductible mais ayant vocation à « rouler d’année en année ».
 
 ###### 2 - L’évolution tendancielle
 
@@ -376,9 +368,7 @@ Le programme 103 fait l’objet d’un avis défavorable du CBCM en raison d’u
 
 111 M€ étant prévu en programmation initiale en crédits LFI comme en exécution, alors que l’atterrissage anticipé se situe à environ 260 M€ ;
 
-- la programmation initiale prévoit des économies importantes portant sur les financements
-
-versés par l’État à France compétences qui paraissent fragiles à ce stade, notamment du fait de la cible ambitieuse de baisse du nombre de nouveaux bénéficiaires de l’apprentissage (- 60 000 en 2025 par rapport à 2024).
+- la programmation initiale prévoit des économies importantes portant sur les financements versés par l’État à France compétences qui paraissent fragiles à ce stade, notamment du fait de la cible ambitieuse de baisse du nombre de nouveaux bénéficiaires de l’apprentissage (- 60 000 en 2025 par rapport à 2024).
 
 Dans le cadre du nouveau DPU, jusqu’à révision de la programmation et nouvel avis du CBCM, cet avis défavorable induit le maintien du blocage de la part résiduelle des crédits ouverts et le maintien du visa des actes dans le respect des seuils fixés par l’arrêté de contrôle.
 
@@ -431,13 +421,9 @@ Sur le programme 102, le fonds de concours est versé par l’AGEFIPH au titre d
 
 Sur le programme 103, le fonds de concours versé par France compétences pour financer la formation professionnelle des demandeurs d’emploi a été abondé en 2025, avec :
 
-- les reports des crédits non consommés au 31 décembre 2024 à hauteur de 489,2 M€ en AE
+- les reports des crédits non consommés au 31 décembre 2024 à hauteur de 489,2 M€ en AE (contre 276,4 M€ en 2024) et 248,3 M€ en CP (contre 738,3 M€ en 2024) ;
 
-(contre 276,4 M€ en 2024) et 248,3 M€ en CP (contre 738,3 M€ en 2024) ;
-
-- l’ouverture d’AE à hauteur de 800 M€ en raison de la convention 2025 signée entre France
-
-compétences et l’État, comme en 2024 ; cette convention a donné lieu à deux versements effectifs de l’opérateur pour un total de 451 M€, en application de la nouvelle doctrine de modulation des versements mise en œuvre en 2023 ;
+- l’ouverture d’AE à hauteur de 800 M€ en raison de la convention 2025 signée entre France compétences et l’État, comme en 2024 ; cette convention a donné lieu à deux versements effectifs de l’opérateur pour un total de 451 M€, en application de la nouvelle doctrine de modulation des versements mise en œuvre en 2023 ;
 
 - des recyclages à hauteur d’environ 451 M€ d’AE, montant stable par rapport à 2024.
 
@@ -454,9 +440,7 @@ Une réflexion globale, liant l’avenir du PIC et le montant et les modalités 
 
 - la pérennisation du PIC, dans une forme juridique adaptée, permettrait de maintenir les modalités de financements actuelles via un fonds de concours, sans répondre toutefois à la première critique ;
 
-- envisager l’affectation du produit d’une fraction de la contribution unique des entreprises
-
-au financement de la formation professionnelle et de l’alternance (CUFPA)  à un compte
+- envisager l’affectation du produit d’une fraction de la contribution unique des entreprises au financement de la formation professionnelle et de l’alternance (CUFPA) à un compte
 
 <!-- p. 25 -->
 
@@ -867,13 +851,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 39
 
-- programme 102 : 1,17 Md€, en forte augmentation par rapport à 2024 (+ 293 M€). Cette
+- programme 102 : 1,17 Md€, en forte augmentation par rapport à 2024 (+ 293 M€). Cette augmentation s’explique par le changement de mode de gestion, reposant sur une différenciation des AE et des CP des dispositifs relatifs l’IAE (+ 264,2 M€) et aux entreprises adaptées (+ 86,1 M€) ;
 
-augmentation s’explique par le changement de mode de gestion, reposant sur une différenciation des AE et des CP des dispositifs relatifs l’IAE (+ 264,2 M€) et aux entreprises adaptées (+ 86,1 M€) ;
-
-- programme 103 : 7,2 Md€, en baisse par rapport à 2024 (- 773 M€), dont 3,0 Md€ au titre
-
-des aides à l’apprentissage dont le décaissement s’étale sur plusieurs années à compter de l’engagement, 1,7 Md€ relatifs aux PRIC dont le décaissement intervient jusqu’à quatre années après l’engagement des conventions avec les régions et 819 M€ au titre du PIC. Le niveau des restes à payer reste, cette année encore, élevé, ce qui est une constante depuis plusieurs années sur la mission, obérant les marges de manœuvre pour les prochaines années et confirmant le « soclage » de dépenses qui devraient être normalement davantage corrélées à la situation du marché de l’emploi. La DGEFP indique avoir poursuivi en 2025 le travail engagé en 2024 pour réévaluer l’exactitude des montants enregistrés dans sa comptabilité budgétaire. Ce travail sera prolongé en 2026, notamment pour rendre automatiques les retraits sur les engagements juridiques. Un groupe de travail a été constitué fin 2025, dont les travaux doivent aboutir à un bilan en 2026.
+- programme 103 : 7,2 Md€, en baisse par rapport à 2024 (- 773 M€), dont 3,0 Md€ au titre des aides à l’apprentissage dont le décaissement s’étale sur plusieurs années à compter de l’engagement, 1,7 Md€ relatifs aux PRIC dont le décaissement intervient jusqu’à quatre années après l’engagement des conventions avec les régions et 819 M€ au titre du PIC. Le niveau des restes à payer reste, cette année encore, élevé, ce qui est une constante depuis plusieurs années sur la mission, obérant les marges de manœuvre pour les prochaines années et confirmant le « soclage » de dépenses qui devraient être normalement davantage corrélées à la situation du marché de l’emploi. La DGEFP indique avoir poursuivi en 2025 le travail engagé en 2024 pour réévaluer l’exactitude des montants enregistrés dans sa comptabilité budgétaire. Ce travail sera prolongé en 2026, notamment pour rendre automatiques les retraits sur les engagements juridiques. Un groupe de travail a été constitué fin 2025, dont les travaux doivent aboutir à un bilan en 2026.
 
 La Cour insiste pour que ce travail soit effectivement réalisé. Le constat formulé depuis plusieurs exercices d’un risque de pérennisation de dépenses censées être temporaires se confirme, contribuant au maintien à un niveau très élevé des dépenses de la mission.
 
@@ -1072,16 +1052,12 @@ Au total, les dépenses en faveur de l’emploi des jeunes rattachées au progra
 
 - des crédits en faveur des dispositifs spécifiques pour les jeunes (792,9 M€) ;
 
-- des crédits globalisés en faveur du financement des missions locales (474,2 M€ hors
-
-allocation CEJ et PACEA, en baisse de 125,8 M€ par rapport à 2024) ;
+- des crédits globalisés en faveur du financement des missions locales (474,2 M€ hors allocation CEJ et PACEA, en baisse de 125,8 M€ par rapport à 2024) ;
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-- des crédits relatifs au financement des structures d’accompagnement des jeunes vers
-
-l’emploi (établissement pour l’insertion dans l’emploi, école de la deuxième chance, divers programmes PIC) à hauteur de 118,4 M€.
+- des crédits relatifs au financement des structures d’accompagnement des jeunes vers l’emploi (établissement pour l’insertion dans l’emploi, école de la deuxième chance, divers programmes PIC) à hauteur de 118,4 M€.
 
 #### B - Les autres dépenses
 
@@ -1279,17 +1255,13 @@ Le nombre d’indicateurs de performance sur le programme 103 a diminué entre l
 
 - l’indicateur 4.1 relatif à la « part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle » est passé de 2 à 5 sous-indicateurs ;
 
-- l’indicateur 4.2 du PAP 2024 a été supprimé, une partie des éléments suivis étant intégrés
-
-dans l’indicateur 4.1 dont le premier sous-indicateur concerne la part de personnes peu ou pas qualifiées en recherche d'emploi bénéficiaires de la formation professionnelle ;
+- l’indicateur 4.2 du PAP 2024 a été supprimé, une partie des éléments suivis étant intégrés dans l’indicateur 4.1 dont le premier sous-indicateur concerne la part de personnes peu ou pas qualifiées en recherche d'emploi bénéficiaires de la formation professionnelle ;
 
 - l’indicateur 4.3 relatif au « taux de formation certifiante » devient l’indicateur 4.2 du PAP
 
 2025 et reprend les publics ciblés par l’indicateur 4.1 ;
 
-- l’indicateur 4.4 du PAP 2024 relatif au « taux de sorties positives 6 mois après la fin de la
-
-formation » bascule en position 4.3 et s’accompagne d’une modification de la source des données. Initialement construit en s’appuyant sur la base Brest, il est désormais alimenté par Agora, le hub de données de la formation professionnelle, ce qui a aussi permis le renseignement des réalisations des années antérieures.
+- l’indicateur 4.4 du PAP 2024 relatif au « taux de sorties positives 6 mois après la fin de la formation » bascule en position 4.3 et s’accompagne d’une modification de la source des données. Initialement construit en s’appuyant sur la base Brest, il est désormais alimenté par Agora, le hub de données de la formation professionnelle, ce qui a aussi permis le renseignement des réalisations des années antérieures.
 
 Par ailleurs, l’indicateur 2.3 relatif au FNE-formation a été modifié dans le PAP 2025, le suivi s’appuyant sur le « nombre d'actions de formation prises en charge au titre du FNE-Formation » et non plus sur le « nombre de parcours/salariés engagés en FNE-formation ».
 
@@ -1308,15 +1280,11 @@ Sur le champ du programme 111, la LFI 2025 marque une légère baisse des crédi
 
 Les dépenses d’intervention (titre 6) sur le programme 111 s’établissent à 49,84 M€ en CP (57,05 M€ en LFI 2025) contre 51,36 M€ en 2024 et 46,4 M€ en 2023, soit 59 % des crédits du programme ouverts en LFI 2025. Comme en 2024, la direction générale du travail précise que certaines dépenses d’intervention sont affichées en fonctionnement. En effet, certaines dépenses relevant du titre 6 auprès des établissements (ne constituant pas des subventions de fonctionnement) sont requalifiées en subvention pour charge de service public du fait de la nomenclature utilisée par la DGFiP. Cette dernière impose, selon la direction générale du travail, que, dès lors qu'un versement est effectué à une entité contrôlée (opérateur), l’imputation en comptabilité générale soit faite sous le code correspondant à une SCSP. Les dispositifs concernés sont :
 
-- les crédits liés à l’UB1 recherche et exploitation des études, SCSP allouée à des
-
-établissements publics (3,21 M€ en CP);
+- les crédits liés à l’UB1 recherche et exploitation des études, SCSP allouée à des établissements publics (3,21 M€ en CP);
 
 - les crédits du FACT versés à l’ANACT ;
 
-- la formation continue des conseillers prud’homaux, et des SCSP versées à des instituts du
-
-travail rattachés aux universités (7,95 M€ en CP);
+- la formation continue des conseillers prud’homaux, et des SCSP versées à des instituts du travail rattachés aux universités (7,95 M€ en CP);
 
 - les crédits en soutien au paritarisme et à la formation syndicale (34,78 M€ en CP).
 
@@ -1342,13 +1310,9 @@ Les dépenses de fonctionnement sur le programme 111 s’établissent à 29,54 M
 
 10,92 M€ en 2024) pour l’Agence nationale pour l’amélioration des conditions de travail (ANACT) et 8,02 M€ en 2025 (contre 7,97 M€ en 2024) pour l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSES) en AE et en CP ;
 
-- des crédits d’intervention alloués au fonds pour l’amélioration des conditions de travail
+- des crédits d’intervention alloués au fonds pour l’amélioration des conditions de travail (FACT) (2,5 M€ en 2025 contre 1,8 M€ en 2024 en AE et en CP) ;
 
-(FACT) (2,5 M€ en 2025 contre 1,8 M€ en 2024 en AE et en CP) ;
-
-- des dépenses relatives au développement et à la maintenance des systèmes d’information
-
-des élections syndicales et patronales (4,12 M€ en CP en 2025) et au soutien aux acteurs du dialogue social (1,42 M€).
+- des dépenses relatives au développement et à la maintenance des systèmes d’information des élections syndicales et patronales (4,12 M€ en CP en 2025) et au soutien aux acteurs du dialogue social (1,42 M€).
 
 La Cour avait relevé dans ses notes d’exécution budgétaire depuis 2019 que quatre des sept indicateurs de ce programme étaient relatifs à l’activité de l’inspection du travail, alors que ce programme ne finance pas cette activité. La direction générale du travail avait néanmoins insisté sur la nécessité, compte tenu du rôle et des missions qui incombent à l’inspection du travail, de rendre compte de l’action de celle-ci et de son efficience au citoyen et à la représentation nationale, au travers d’indicateurs pertinents et quantifiables. Le changement de l’objectif 4 en 2024 va dans le sens d’une réduction de la place des indicateurs liés à l’inspection du travail. Les indicateurs de performance du programme 111 n’ont pas été modifiés entre 2024 et 2025.
 
@@ -1574,9 +1538,7 @@ Les autres dépenses sont la défiscalisation des heures supplémentaires sous c
 
 Le programme 111 comprend six dépenses fiscales de poids inégaux, pour un coût total estimé de 1,13 Md€ contre 1,06 Md€ en 2024 (+ 6,6 %), soit 9,6 % des dépenses fiscales de la mission TEAMS. Les principales dépenses fiscales portent sur le soutien aux repas et aux transports des salariés, dont :
 
-- l’exonération d’impôt sur le revenu au titre de la participation des employeurs au
-
-financement des titres restaurant (555 M€) ;
+- l’exonération d’impôt sur le revenu au titre de la participation des employeurs au financement des titres restaurant (555 M€) ;
 
 - l’exonération partielle de la prise en charge par l'employeur, une collectivité territoriale ou
 
@@ -1588,9 +1550,7 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PR
 
 67
 
-- le taux réduit de TVA sur la fourniture de repas pour les cantines d’entreprises ou
-
-d’administrations (174 M€).
+- le taux réduit de TVA sur la fourniture de repas pour les cantines d’entreprises ou d’administrations (174 M€).
 
 Une seule dépense fiscale est rattachée au programme 102, relative à l’exonération des associations intermédiaires conventionnées dont la gestion est désintéressée, pour un montant estimé à 37 M€, stable avec la réalisation 2024, en soutien de l’insertion par l’activité économique.
 
@@ -1776,13 +1736,9 @@ depuis le 1er janvier 2025
 
 La loi du 18 décembre 2023 porte l’ambition de renforcer l’accompagnement des personnes en recherche d’emploi, à travers une approche plus individualisée et en renforçant la coordination des acteurs de l’emploi. La loi et ses décrets d’application prévoient que la plupart des mesures entrent en vigueur au plus tard le 1er janvier 2025, notamment :
 
-- l’inscription en qualité de demandeurs d’emploi auprès de France Travail de toutes les personnes
+- l’inscription en qualité de demandeurs d’emploi auprès de France Travail de toutes les personnes en recherche d’emploi ou rencontrant des difficultés d’insertion sociales et professionnelles. Les personnes engagées dans un parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (PACEA) ou un contrat d’engagement jeune (CEJ), suivies par les missions locales, seront également inscrites auprès de l’opérateur. De même, les bénéficiaires du revenu de solidarité active (RSA) non encore inscrits à France Travail au 31 décembre 2024 seront concernés ;
 
-en recherche d’emploi ou rencontrant des difficultés d’insertion sociales et professionnelles. Les personnes engagées dans un parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (PACEA) ou un contrat d’engagement jeune (CEJ), suivies par les missions locales, seront également inscrites auprès de l’opérateur. De même, les bénéficiaires du revenu de solidarité active (RSA) non encore inscrits à France Travail au 31 décembre 2024 seront concernés ;
-
-- un nouveau cadre d’orientation vers les organismes référents en charge de l’accompagnement, fondé
-
-sur un référentiel ayant été adopté par le Comité national pour l’emploi, et s’appuyant sur des procédures et des outils partagés ;
+- un nouveau cadre d’orientation vers les organismes référents en charge de l’accompagnement, fondé sur un référentiel ayant été adopté par le Comité national pour l’emploi, et s’appuyant sur des procédures et des outils partagés ;
 
 - l'amélioration de l'accompagnement dans le cadre d'un contrat d'engagement unifié pour l'ensemble des demandeurs d'emploi, centré sur un socle commun de droits et devoirs actualisé.
 
@@ -1996,13 +1952,9 @@ En dehors du champ de l’apprentissage, France compétences et l’État ont ac
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-- la budgétisation partielle, sur les crédits du programme 103 de l’État, des moyens
+- la budgétisation partielle, sur les crédits du programme 103 de l’État, des moyens nécessaires à la poursuite du plan d’investissement dans les compétences, et la mobilisation des reports de l’exercice précédent, ont permis à France compétences d’éviter d’exécuter entièrement le reversement au fonds de concours prévu à son budget ; toutefois, comme en 2024, France compétences a dû verser 451 M€ (contre 450 M€ en 2024) sur les 800 M€ prévus à son budget ; ces nouvelles modalités de gestion, prévues dès 2023 et évoquées dans la note d’analyse 2024, correspondent aux recommandations de la Cour, dans la continuité des premières évolutions réalisées lors de l’exercice précédent, qui s’étaient limitées à adapter le calendrier de reversement de France compétences aux besoins réels de décaissement des crédits du PIC ;
 
-nécessaires à la poursuite du plan d’investissement dans les compétences, et la mobilisation des reports de l’exercice précédent, ont permis à France compétences d’éviter d’exécuter entièrement le reversement au fonds de concours prévu à son budget ; toutefois, comme en 2024, France compétences a dû verser 451 M€ (contre 450 M€ en 2024) sur les 800 M€ prévus à son budget ; ces nouvelles modalités de gestion, prévues dès 2023 et évoquées dans la note d’analyse 2024, correspondent aux recommandations de la Cour, dans la continuité des premières évolutions réalisées lors de l’exercice précédent, qui s’étaient limitées à adapter le calendrier de reversement de France compétences aux besoins réels de décaissement des crédits du PIC ;
-
-- sur le champ du compte personnel de formation (CPF), deuxième poste des dépenses
-
-d’intervention de l’opérateur, la DGEFP et France compétences dressent un bilan positif des diverses mesures de régulation, de sécurisation de la dépense et de lutte contre la fraude et chiffraient à près de 200 M€ en année pleine les économies réalisées.
+- sur le champ du compte personnel de formation (CPF), deuxième poste des dépenses d’intervention de l’opérateur, la DGEFP et France compétences dressent un bilan positif des diverses mesures de régulation, de sécurisation de la dépense et de lutte contre la fraude et chiffraient à près de 200 M€ en année pleine les économies réalisées.
 
 Ce sont donc 1,96 Md€ qui ont été inscrits au titre du compte personnel de formation au budget initial en prenant en compte les mesures de régulation du dispositif, conduisant à une exécution de 1,97 Md€ en 2025. La réduction des dépenses se poursuit légèrement, après une exécution 2024 à 2,1 Md€, 2023 à 1,8 Md€ et 2022 à 2,08 Md€. Cependant, les volumes restent importants. À nouveau en baisse au budget 2026 (1,32 Md€) contre 1,95 Md€ au budget 2025, le CPF a fait l’objet de nouvelles mesures de régulation, par un décret d’avril 2025, avec l’augmentation du reste à charge minimum pour les salariés (102,23€ contre 100€82), et la modification des modalités d’abondement d’alimentation des comptes CPF83.
 
@@ -2123,22 +2075,16 @@ De nouveau, le besoin de financement de l’AFPA conduit à une dérive budgéta
 
 2023), ont été réalisés dans l’objectif renouvelé d’éviter la cessation de paiement, en fonction des besoins réels de trésorerie de l’AFPA ;
 
-- ces versements ont été effectués à un rythme de huit versements de mai à décembre, pour
-
-un montant moyen de 25 M€ par versement, la réalité de la situation financière de l’opérateur étant bien connue ;
+- ces versements ont été effectués à un rythme de huit versements de mai à décembre, pour un montant moyen de 25 M€ par versement, la réalité de la situation financière de l’opérateur étant bien connue ;
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
 - cette crise pérenne de trésorerie se poursuit alors que les effets du plan de transformation initié en 2018, dans un contexte de déficit cumulé de plusieurs centaines de millions d’euros, étaient censés se traduire sur le plan budgétaire. Bien au contraire, l’AFPA continue de peser fortement sur le budget de l’État. La mise en œuvre du plan de sauvegarde de l’emploi a produit des effets qui ne suffisent manifestement pas à retrouver une trajectoire soutenable sans un soutien massif de l’État. Pour mémoire, le PSE a déjà conduit au départ de 1 217 salariés. La DGEFP met en avant les actions mises en œuvre par l’opérateur pour améliorer sa situation financière, comme par exemple :
 
-- une démarche de densification immobilière, qui repose sur la renégociation du bail du siège
+- une démarche de densification immobilière, qui repose sur la renégociation du bail du siège de l’opérateur, devant permettre de réduire le coût d’occupation de 43 % au 1er janvier 2027 (2,9 M€ d’économies) et l’arrêt de locations immobilières (- 0,86 M€) ;
 
-de l’opérateur, devant permettre de réduire le coût d’occupation de 43 % au 1er janvier 2027 (2,9 M€ d’économies) et l’arrêt de locations immobilières (- 0,86 M€) ;
-
-- la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI) pour 2020-2024
-
-impliquant la fermeture de plusieurs centres, dans l’objectif de réduire les surfaces immobilières et les frais de fonctionnement généraux pour 14 M€ de charges économisées par an et 34 M€ de produits de cession ; un SPSI 2, couvrant la période 2025-2029, est en cours d’élaboration ;
+- la mise en œuvre du schéma pluriannuel de stratégie immobilière (SPSI) pour 2020-2024 impliquant la fermeture de plusieurs centres, dans l’objectif de réduire les surfaces immobilières et les frais de fonctionnement généraux pour 14 M€ de charges économisées par an et 34 M€ de produits de cession ; un SPSI 2, couvrant la période 2025-2029, est en cours d’élaboration ;
 
 - l’arrêt partiel de la restauration d’ici au printemps 2027 (fermeture de 99 restaurants du
 
@@ -2230,21 +2176,13 @@ La DFAS indique qu’en raison de l’inadéquation entre le plafond d’emploi 
 
 D’autres opérateurs sont rattachés à la mission, dont les volumes financiers sont plus modestes et pour lesquels aucune évolution budgétaire majeure n’est à signaler :
 
-- l’ÉPIDE, rattaché au programme 102 et placé sous la tutelle des ministres chargés du
+- l’ÉPIDE, rattaché au programme 102 et placé sous la tutelle des ministres chargés du travail, des armées et de la cohésion des territoires assume une mission d’accompagnement à l’insertion sociale et professionnelle des jeunes en difficulté dans le cadre de contrats de volontariat pour l’insertion d’une durée de six mois renouvelables trois fois. Il dispose d’une SCSP de 80,5 M€ en exécution en 2025 (dont 69,3 M€ fonctionnement sur le programme 102, 9,3M€ intervention, et 1,9M€ investissement, montants auxquels s’ajoutent au titre du programme 147 34,9 M€ de SCSP et 4,5 M€ de crédits d’intervention) ;
 
-travail, des armées et de la cohésion des territoires assume une mission d’accompagnement à l’insertion sociale et professionnelle des jeunes en difficulté dans le cadre de contrats de volontariat pour l’insertion d’une durée de six mois renouvelables trois fois. Il dispose d’une SCSP de 80,5 M€ en exécution en 2025 (dont 69,3 M€ fonctionnement sur le programme 102, 9,3M€ intervention, et 1,9M€ investissement, montants auxquels s’ajoutent au titre du programme 147 34,9 M€ de SCSP et 4,5 M€ de crédits d’intervention) ;
+- le GIP « Plateforme de l’inclusion » : créé par la convention constitutive du 4 avril 2022 entre l’État et Pôle emploi pour construire et déployer des services numériques pour l’inclusion dans l’emploi, dans l’objectif de faciliter le pilotage des politiques publiques (« communs numériques »). Ses résultats sont attendus au service de la fluidification des parcours d’insertion, de formation (« sans couture »), de l’identification des Neets (acronyme anglais correspondant aux jeunes ni en emploi, ni en études, ni en formation), et plus largement à la numérisation et à l’innovation en matière d’emploi et de formation. Rattaché au programme 102, il bénéficie d’une SCSP de 4,4 M€ en 2025 (dont 1,9 M€ de fonctionnement et 2,5 M€ d’investissement) contre 8,8 M€ en 2024 et de 35 ETPT sous plafond, identique entre 2024 et 2025 ;
 
-- le GIP « Plateforme de l’inclusion » : créé par la convention constitutive du 4 avril 2022
+- Centre inffo, opérateur de l’État chargé de l’information et de la documentation dans le domaine de la formation professionnelle, rattaché au programme 103 bénéficie d’une SCSP de 3,75 M€ en exécution en 2025 et 72 ETPT en 2025 ;
 
-entre l’État et Pôle emploi pour construire et déployer des services numériques pour l’inclusion dans l’emploi, dans l’objectif de faciliter le pilotage des politiques publiques (« communs numériques »). Ses résultats sont attendus au service de la fluidification des parcours d’insertion, de formation (« sans couture »), de l’identification des Neets (acronyme anglais correspondant aux jeunes ni en emploi, ni en études, ni en formation), et plus largement à la numérisation et à l’innovation en matière d’emploi et de formation. Rattaché au programme 102, il bénéficie d’une SCSP de 4,4 M€ en 2025 (dont 1,9 M€ de fonctionnement et 2,5 M€ d’investissement) contre 8,8 M€ en 2024 et de 35 ETPT sous plafond, identique entre 2024 et 2025 ;
-
-- Centre inffo, opérateur de l’État chargé de l’information et de la documentation dans le
-
-domaine de la formation professionnelle, rattaché au programme 103 bénéficie d’une SCSP de 3,75 M€ en exécution en 2025 et 72 ETPT en 2025 ;
-
-- le Groupement d’intérêt public (GIP) « Les entreprises s’engagent », opérateur de l’État
-
-qui a pour objet de contribuer à la réflexion et l’animation des politiques publiques d’inclusion et d’insertion professionnelle des publics éloignés du marché du travail « dans le cadre de démarches s’appuyant sur la mobilisation des entreprises et de leurs engagements volontaires ». Il est rattaché au programme 103 et doté de 11 ETPT sous plafond en 2025 et 2024 et d’une SCSP de 1,7 M€ en 2025 (1,6M€ exécutée) contre 2,4 M€ en 2024;
+- le Groupement d’intérêt public (GIP) « Les entreprises s’engagent », opérateur de l’État qui a pour objet de contribuer à la réflexion et l’animation des politiques publiques d’inclusion et d’insertion professionnelle des publics éloignés du marché du travail « dans le cadre de démarches s’appuyant sur la mobilisation des entreprises et de leurs engagements volontaires ». Il est rattaché au programme 103 et doté de 11 ETPT sous plafond en 2025 et 2024 et d’une SCSP de 1,7 M€ en 2025 (1,6M€ exécutée) contre 2,4 M€ en 2024;
 
 [^90]: 90 Cependant, la LFI pour 2026 a fixé le plafond d’emplois des ARS à 8 114 ETPT, soit une baisse de 159 ETPT par rapport à la LFI pour 2025. Cette baisse s’explique par un schéma d’emploi négatif (- 200 ETP) et intègre l’extension en année pleine (- 59 ETPT) de la sortie, initiée en 2025, des 118 emplois alloués dans le cadre de la mise en œuvre du Ségur.
 
@@ -2253,13 +2191,9 @@ qui a pour objet de contribuer à la réflexion et l’animation des politiques 
 
 - l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP), chargé de la formation initiale et continue des agents de la mission Travail, emploi et administration des ministères sociaux, et notamment des futurs inspecteurs du travail, est rattaché au programme 155, et doté d’une dotation de 14 M€ en 2025 (contre 14,8M€ en 2024). Deux opérateurs sont rattachés à titre subsidiaire à la mission Travail, emploi et administration des ministères sociaux :
 
-- le Centre d’études et de recherches sur les qualifications (CEREQ), rattaché à titre principal
+- le Centre d’études et de recherches sur les qualifications (CEREQ), rattaché à titre principal au programme 214 - Soutien de la politique de l’Éducation nationale de la mission Éducation nationale ; il bénéficie au titre du programme 155 d’une SCSP à hauteur de 0,9 M€ en 2025, stable depuis dix ans ;
 
-au programme 214 - Soutien de la politique de l’Éducation nationale de la mission Éducation nationale ; il bénéficie au titre du programme 155 d’une SCSP à hauteur de 0,9 M€ en 2025, stable depuis dix ans ;
-
-- l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail
-
-(ANSES, rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales), qui bénéficie au titre du programme 111 d’une SCSP, stable, qui s’élève 8 M€ en 2025 (8,2 M€ en 2024).
+- l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSES, rattachée à titre principal au programme 206 - Sécurité et qualité sanitaire de l’alimentation de la mission Agriculture, alimentation, forêt et affaires rurales), qui bénéficie au titre du programme 111 d’une SCSP, stable, qui s’élève 8 M€ en 2025 (8,2 M€ en 2024).
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -2308,9 +2242,7 @@ La Cour formule la recommandation suivante :
 
 - Évaluation du plan d’investissement dans les compétences, rapport public thématique, janvier 2025.
 
-- Les mesures d’aide exceptionnelles : une sortie de crise à achever pour le budget de
-
-l’État, note de synthèse, contribution à la revue des dépenses publiques en vue des PLF 2025 et 2026, janvier 2025.
+- Les mesures d’aide exceptionnelles : une sortie de crise à achever pour le budget de l’État, note de synthèse, contribution à la revue des dépenses publiques en vue des PLF 2025 et 2026, janvier 2025.
 
 - Les missions d’inspection-contrôle des ARS : une action à réaffirmer, une approche à rénover, observations définitives, 11 décembre 2024.
 
@@ -2362,9 +2294,7 @@ ANNEXES
 
 - Préserver l'emploi : le ministère du travail face à la crise sanitaire, rapport public thématique, juillet 2021.
 
-- L'évaluation de l’établissement pour l'insertion dans l'emploi (Epide), communication
-
-à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, mai 2021.
+- L'évaluation de l’établissement pour l'insertion dans l'emploi (Epide), communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, mai 2021.
 
 - La conception et les conditions de mise en œuvre du Plan d'investissement dans les compétences (PIC), référé, avril 2021.
 
@@ -2376,9 +2306,7 @@ ANNEXES
 
 - Les dispositifs de l'État en faveur des salariés des entreprises en difficulté, rapport public thématique, juillet 2020.
 
-- Le bilan de la transformation de l'inspection du travail, communication à la
-
-commission des finances de l’Assemblée nationale, mai 2020.
+- Le bilan de la transformation de l'inspection du travail, communication à la commission des finances de l’Assemblée nationale, mai 2020.
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
@@ -2664,9 +2592,7 @@ Emploi et indemnisation du chômage
 
 Les moyens des administrations publiques alloués à la politique de l’emploi et d’indemnisation du chômage sont issus de diverses sources budgétaires (cf. schéma n° 1 ci-après) :
 
-- l’Unédic : financement des allocations du régime d’assurance chômage et financement de
-
-la majorité des dépenses d’intervention et de fonctionnement de France Travail ; cofinancement à hauteur d’un tiers des dépenses d’activité partielle ; et pour la période 2023-2026, le co-financement des dépenses portées par France compétences, d’une part, et du développement des moyens de France travail, d’autre part, via le nouveau mécanisme de prélèvement des excédents de l’Unédic exposé ci-dessus ;
+- l’Unédic : financement des allocations du régime d’assurance chômage et financement de la majorité des dépenses d’intervention et de fonctionnement de France Travail ; cofinancement à hauteur d’un tiers des dépenses d’activité partielle ; et pour la période 2023-2026, le co-financement des dépenses portées par France compétences, d’une part, et du développement des moyens de France travail, d’autre part, via le nouveau mécanisme de prélèvement des excédents de l’Unédic exposé ci-dessus ;
 
 [^96]: 96 Arrêté du 27 décembre 2023 fixant la répartition de la fraction de la taxe sur la valeur ajoutée affectée à l’Agence centrale des organismes de sécurité sociale ainsi que le plafonnement de la compensation prévu au 7° bis de l’article L. 225-1-1 du code de la sécurité sociale
 
@@ -2676,29 +2602,19 @@ ANNEXES
 
 109
 
-- la Sécurité sociale : allègements de charges sociales dont une partie seulement fait l’objet
-
-d’une compensation sur le budget de la mission Travail et emploi ;
+- la Sécurité sociale : allègements de charges sociales dont une partie seulement fait l’objet d’une compensation sur le budget de la mission Travail et emploi ;
 
 - les collectivités territoriales : cofinancement des missions locales par les communes et intercommunalités, par les régions, et dans une moindre mesure par les départements ; cofinancement de contrats aidés en faveur des bénéficiaires du RSA par les départements, etc. ;
 
-- l’Union européenne, à travers les aides du Fonds européen d’ajustement à la mondialisation
+- l’Union européenne, à travers les aides du Fonds européen d’ajustement à la mondialisation et, surtout, les crédits du FSE et de l’initiative pour l’emploi des jeunes (IEJ), dont les crédits ne sont pas rattachés tous les ans au budget de l’État ; entre 2021 et 2023, le fonds React-UE a également financé les politiques publiques de l’emploi, prenant au départ à charge 100 % des budgets des projets retenus, contrairement au principe de cofinancement qui prévaut habituellement ; depuis juillet 2021, des crédits du programme FSE+ 2021-2027 financent des dispositifs des dispositifs en faveur de l’emploi ;
 
-et, surtout, les crédits du FSE et de l’initiative pour l’emploi des jeunes (IEJ), dont les crédits ne sont pas rattachés tous les ans au budget de l’État ; entre 2021 et 2023, le fonds React-UE a également financé les politiques publiques de l’emploi, prenant au départ à charge 100 % des budgets des projets retenus, contrairement au principe de cofinancement qui prévaut habituellement ; depuis juillet 2021, des crédits du programme FSE+ 2021-2027 financent des dispositifs des dispositifs en faveur de l’emploi ;
-
-- le budget de l’État : les moyens sont principalement portés par la mission Travail et emploi
-
-et par les dépenses fiscales qui lui sont rattachées. En 2024, la mission a bénéficié d’un fonds de concours de 40 M€ de l’Agefiph pour le financement des entreprises adaptées., tandis que les crédits du programme 356 correspondant au Plan d’urgence, sont désormais éteints.
+- le budget de l’État : les moyens sont principalement portés par la mission Travail et emploi et par les dépenses fiscales qui lui sont rattachées. En 2024, la mission a bénéficié d’un fonds de concours de 40 M€ de l’Agefiph pour le financement des entreprises adaptées., tandis que les crédits du programme 356 correspondant au Plan d’urgence, sont désormais éteints.
 
 La politique de l’emploi et de l’indemnisation du chômage (hors politique générale d’allègement de cotisations sociales) est principalement constituée :
 
-- des allocations versées aux demandeurs d’emploi : le régime général est financé par
+- des allocations versées aux demandeurs d’emploi : le régime général est financé par l’assurance chômage, et le régime de solidarité (allocation de solidarité spécifique principalement) est financé par les crédits budgétaires de l’État depuis la suppression du fonds de solidarité au 31 décembre 2017 ;
 
-l’assurance chômage, et le régime de solidarité (allocation de solidarité spécifique principalement) est financé par les crédits budgétaires de l’État depuis la suppression du fonds de solidarité au 31 décembre 2017 ;
-
-- des allocations versées aux employeurs au titre de l’activité partielle de droit commun, de
-
-crise (désormais éteinte) ou de longue durée qui permettent la prise en charge d’indemnités d’activité partielle au profit des salariés ;
+- des allocations versées aux employeurs au titre de l’activité partielle de droit commun, de crise (désormais éteinte) ou de longue durée qui permettent la prise en charge d’indemnités d’activité partielle au profit des salariés ;
 
 - du financement des organismes chargés de verser les allocations aux chômeurs (France
 
@@ -2737,13 +2653,9 @@ ANNEXES
 
 111
 
-- du financement de l’organisme d’études spécialisé dans le domaine de l’emploi
+- du financement de l’organisme d’études spécialisé dans le domaine de l’emploi (CEREQ) ;
 
-(CEREQ) ;
-
-- de différentes exonérations de charges sociales compensées sur le budget de la Sécurité
-
-sociale par des crédits budgétaires de l’État : particuliers employeurs et aide à domicile ; aide aux créateurs et repreneurs d’entreprise (ACRE) ; zones à redynamiser ; exonérations de certaines structures d’insertion par l’activité économique ; ces exonérations représentent, depuis les années 2000, l’outil qui représente les moyens budgétaires les plus importants ;
+- de différentes exonérations de charges sociales compensées sur le budget de la Sécurité sociale par des crédits budgétaires de l’État : particuliers employeurs et aide à domicile ; aide aux créateurs et repreneurs d’entreprise (ACRE) ; zones à redynamiser ; exonérations de certaines structures d’insertion par l’activité économique ; ces exonérations représentent, depuis les années 2000, l’outil qui représente les moyens budgétaires les plus importants ;
 
 - d’autres exonérations (d’assiette ou de charges sociales) non compensées par des crédits budgétaires.
 
@@ -2753,25 +2665,15 @@ Le financement de la formation professionnelle a été profondément bouleversé
 
 La majorité des dépenses de formation professionnelle est prise en charge par les entreprises, soit directement via leurs plans de développement des compétences, soit à travers l’imposition de toute nature que constitue la contribution unique à la formation professionnelle et à l’alternance (CUFPA), qui est affectée à France compétences, plafonnée en loi de finances et reversée par France compétences à diverses institutions99. Compétentes depuis leur création en matière de formation professionnelle, les régions sont les principaux financeurs de la formation professionnelle, à hauteur de 3,9 Md€100 (chiffre 2024). L’État joue également un rôle en intervenant par plusieurs dispositifs (cf. schéma en annexe n° 4) :
 
-- en soutenant notamment la dépense des régions, dans le cadre des pactes régionaux pour
+- en soutenant notamment la dépense des régions, dans le cadre des pactes régionaux pour l’investissement dans les compétences (PRIC), également financés par France compétences au travers d’un fonds de concours ;
 
-l’investissement dans les compétences (PRIC), également financés par France compétences au travers d’un fonds de concours ;
+- les appels à projets (soutien aux démarches prospectives compétences à destination des branches professionnelles, préparation opérationnelle à l’emploi collective, etc.) ;
 
-- les appels à projets (soutien aux démarches prospectives compétences à destination des
+- une dépense fiscale : le crédit d’impôt au titre des dépenses engagées pour la formation du chef d’entreprise ;
 
-branches professionnelles, préparation opérationnelle à l’emploi collective, etc.) ;
+- une aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation (sur le modèle de l’aide exceptionnelle aux employeurs d’apprentis) ;
 
-- une dépense fiscale : le crédit d’impôt au titre des dépenses engagées pour la formation du
-
-chef d’entreprise ;
-
-- une aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation (sur
-
-le modèle de l’aide exceptionnelle aux employeurs d’apprentis) ;
-
-- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi
-
-(FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
+- les crédits des conventions de formation et d’adaptation du Fonds national de l’emploi (FNE-Formation) bénéficiant aux salariés à l’emploi fragilisé ou placés en activité partielle ou en activité partielle de longue durée ;
 
 [^99]: 99 Notamment aux opérateurs de compétences (Opco) et à la Caisse des dépôts et consignations. 100 https://dares.travail-emploi.gouv.fr/donnees/serie-longue-sur-la-depense-nationale-pour-la-formation-et-lapprentissage-depuis-2017
 
@@ -2788,19 +2690,11 @@ Dans le cadre du plan de relance, des mesures supplémentaires ont été mises e
 
 Au 1er janvier 2026, la politique de l’apprentissage repose sur (cf. tableau infra) :
 
-- des compensations d’exonérations spécifiques de cotisations sociales salariales des
+- des compensations d’exonérations spécifiques de cotisations sociales salariales des apprentis et de cotisations sociales patronales des employeurs publics d’apprentis (les employeurs privés bénéficiant de la transformation du crédit d’impôt compétitivité des entreprises en allègements généraux de cotisations sociales à compter du 1er janvier 2019) ;
 
-apprentis et de cotisations sociales patronales des employeurs publics d’apprentis (les employeurs privés bénéficiant de la transformation du crédit d’impôt compétitivité des entreprises en allègements généraux de cotisations sociales à compter du 1er janvier 2019) ;
+- pour les contrats antérieurs au 1er janvier 2023: l’aide unique pour les employeurs d’apprentis de moins de 250 salariés préparant des niveaux infrabac et bac (niveaux 3 et 4), et, l’aide exceptionnelle aux employeurs d’apprentis, - créée dans le contexte de la crise sanitaire en 2020 et reconduite par voie réglementaire depuis - pour les employeurs de moins de 250 salariés d’apprentis préparant des formations de niveaux 5 à 7 (jusqu’au niveau master) et les employeurs de plus de 250 salariés d’apprentis préparant des formations de niveaux 3 à 7 ;
 
-- pour les contrats antérieurs au 1er janvier 2023: l’aide unique pour les employeurs
-
-d’apprentis de moins de 250 salariés préparant des niveaux infrabac et bac (niveaux 3 et 4), et, l’aide exceptionnelle aux employeurs d’apprentis,  - créée dans le contexte de la crise sanitaire en 2020 et reconduite par voie réglementaire depuis - pour les employeurs de moins de 250 salariés d’apprentis préparant des formations de niveaux 5 à 7 (jusqu’au niveau master) et les employeurs de plus de 250 salariés d’apprentis préparant des formations de niveaux 3 à 7 ;
-
-- l’aide à l’embauche d’apprentis : pour les contrats conclus entre le 1er janvier 2023 et le 23
-
-février 2025, son montant est de 6 000 €, uniquement pour la première année de contrat (que l’apprenti soit mineur ou majeur ; et quelle que soit la taille de l’entreprise) ; et pour les contrats conclus entre le 24 février 2025 et le 31 décembre 2025, son montant est de  5 000 € pour les entreprises de moins de 250 salariés, 2 000 € pour les entreprises de 250 salariés et plus, et 6 000 € pour l’embauche d’apprentis en situation de handicap quelle que soit la taille de l’entreprise - l’affectation d’une part de la contribution unique à la formation professionnelle et à
-
-l’alternance (qui comprend la plus grande part du produit de la taxe d’apprentissage) aux centres de formation des apprentis (CFA), via les opérateurs de compétences. Cette dépense est destinée à financer les frais de formation et des frais annexes relatifs à l’hébergement, à la restauration et à l’équipement. Le financement est assis sur la définition de niveaux de prise en charge par formation, par les branches professionnelles, les CFA percevant les financements correspondants pour chaque contrat signé.
+- l’aide à l’embauche d’apprentis : pour les contrats conclus entre le 1er janvier 2023 et le 23 février 2025, son montant est de 6 000 €, uniquement pour la première année de contrat (que l’apprenti soit mineur ou majeur ; et quelle que soit la taille de l’entreprise) ; et pour les contrats conclus entre le 24 février 2025 et le 31 décembre 2025, son montant est de 5 000 € pour les entreprises de moins de 250 salariés, 2 000 € pour les entreprises de 250 salariés et plus, et 6 000 € pour l’embauche d’apprentis en situation de handicap quelle que soit la taille de l’entreprise - l’affectation d’une part de la contribution unique à la formation professionnelle et à l’alternance (qui comprend la plus grande part du produit de la taxe d’apprentissage) aux centres de formation des apprentis (CFA), via les opérateurs de compétences. Cette dépense est destinée à financer les frais de formation et des frais annexes relatifs à l’hébergement, à la restauration et à l’équipement. Le financement est assis sur la définition de niveaux de prise en charge par formation, par les branches professionnelles, les CFA percevant les financements correspondants pour chaque contrat signé.
 
 France compétences transfère également aux régions des dotations visant à soutenir l’investissement dans les CFA et permettre un complément de financement du fonctionnement de ces établissements, au titre du développement économique et de l’aménagement du territoire.
 
@@ -2897,9 +2791,7 @@ On constate plusieurs effets de périmètre budgétaire au cours des dernières 
 
 - pour les dépenses budgétaires de la mission Travail emploi et administration des ministères sociaux, les hausses des années 2020, 2021 et 2022 sont liées au déploiement du plan d’investissement dans les compétences et de la stratégie pauvreté, en continu sur les trois ans, mais principalement, en 2021, aux transferts issus du plan de relance (+ 1,2 Md€) et à la subvention exceptionnelle pour France compétences (+ 2 Md€), et enfin, en 2022, au doublement de la subvention exceptionnelle pour France compétences et au déploiement de l’aide exceptionnelle aux employeurs d’apprentis. En neutralisant les subventions à l’opérateur, les dépenses croissent de 0,5 Md€ à 1 Md€ par an de 2019 à 2022, pour atteindre un niveau inédit de plus de 21,4 Md€ en 2024, et diminuer à 19,6 Md€ en 2025 le contexte du marché du travail s’étant amélioré et les entrées en alternance commençant à se réduire.;
 
-- pour les autres dépenses budgétaires, on constate notamment au travers de leur baisse, la
-
-décrue du recours à l’activité partielle et le transfert sur le programme 103 des crédits du plan de relance (en 2022 et en 2023).
+- pour les autres dépenses budgétaires, on constate notamment au travers de leur baisse, la décrue du recours à l’activité partielle et le transfert sur le programme 103 des crédits du plan de relance (en 2022 et en 2023).
 
 <!-- p. 117 -->
 
@@ -2931,9 +2823,9 @@ Revue de dépense IGAS-IGF :
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 et rapport sur les modalités de financement des centres de formation des apprentis juillet 2023 | Budget Mission TEAMS Exécution 2025 |
 | --- | --- | --- | --- |
-| Cibler l’aide à l’embauche des apprentis jusqu’au niveau bac et exclure les entreprises de plus de 250 salariés (retour au périmètre de la réforme de 2018). | • Note 2025 (2,8 Md€ annuels économisés à l’horizon 2027) ; • Note 2023 ; • RPT alternance 2022. | Ciblage jusqu’au niveau bac pour les entreprises de plus de 250 salariés (554 M€ économies 2025). | Décret du 23 février 2025102 : l’aide aux employeurs d'apprentis passe à 5 000 € pour les entreprises de moins de 250 salariés et à 2 000 € pour les autres (sauf handicap : aide maintenue à 6000€) – l’aide exceptionnelle mise en place depuis la pandémie (pour les entreprises de plus de 250 salariés et pour les apprentis jusqu’à bac +5) est donc maintenue. |
-| › Plafonner les niveaux de prise en charge des diplômes de l’enseignement supérieur au coût moyen constaté pour les licences et les masters. | • Note 2025 (économie annuelle de 255 M€). | Proposition de moduler les NPEC en fonction des diplômes de niveau 6 et 7. | Le financement des CFA par les contributions des entreprises étant insuffisant, l’État continue à combler une partie du déficit de France compétences ; 2025 a été marquée par une subvention de 850 M€ à ce titre. |
-| ›› Associer les employeurs à l’effort de financement de l’apprentissage (ex : autoriser les contributions conventionnelles des branches et les concours | • Référé FC 2022. | Rénover le système de financement des contrats encadrant le niveau de financement État et renforcer la participation des branches, avec | Décret du 8 décembre 2025 : simplification de la détermination des NPEC et renforcement du rôle de France compétences - suppression de la phase préalable de positionnement des branches, |
+| Cibler l’aide à l’embauche des apprentis jusqu’au niveau bac et exclure les entreprises de plus de 250 salariés (retour au périmètre de la réforme de 2018). | - Note 2025 (2,8 Md€ annuels économisés à l’horizon 2027) ;<br>- Note 2023 ;<br>- RPT alternance 2022. | Ciblage jusqu’au niveau bac pour les entreprises de plus de 250 salariés (554 M€ économies 2025). | Décret du 23 février 2025102 : l’aide aux employeurs d'apprentis passe à 5 000 € pour les entreprises de moins de 250 salariés et à 2 000 € pour les autres (sauf handicap : aide maintenue à 6000€) – l’aide exceptionnelle mise en place depuis la pandémie (pour les entreprises de plus de 250 salariés et pour les apprentis jusqu’à bac +5) est donc maintenue. |
+| › Plafonner les niveaux de prise en charge des diplômes de l’enseignement supérieur au coût moyen constaté pour les licences et les masters. | Note 2025 (économie annuelle de 255 M€). | Proposition de moduler les NPEC en fonction des diplômes de niveau 6 et 7. | Le financement des CFA par les contributions des entreprises étant insuffisant, l’État continue à combler une partie du déficit de France compétences ; 2025 a été marquée par une subvention de 850 M€ à ce titre. |
+| ›› Associer les employeurs à l’effort de financement de l’apprentissage (ex : autoriser les contributions conventionnelles des branches et les concours | Référé FC 2022. | Rénover le système de financement des contrats encadrant le niveau de financement État et renforcer la participation des branches, avec | Décret du 8 décembre 2025 : simplification de la détermination des NPEC et renforcement du rôle de France compétences - suppression de la phase préalable de positionnement des branches, |
 <!-- /tableau -->
 
 [^102]: 102 Décret n° 2025-174 du 22 février 2025 relatif à l'aide unique aux employeurs d'apprentis et à l'aide exceptionnelle aux employeurs d'apprentis.
@@ -2948,11 +2840,11 @@ ANNEXES
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 et rapport sur les modalités de financement des centres de formation des apprentis juillet 2023 | Budget Mission TEAMS Exécution 2025 |
 | --- | --- | --- | --- |
 | volontaires des entreprises pour le financement des centres de formation des apprentis). |  | des scénarios de modulation des NPEC et des diplômes. | mais allongement des délais pour transmettre leur NPEC . |
-| › Ramener le FNE-Formation à son niveau antérieur à la crise sanitaire et économique. | • Note 2025 (économie annuelle de 86 M€). | Réserver l’accès au FNE-Formation aux entreprises de moins de 250 salariés en adaptant l’enveloppe à due proportion. | Aucun engagement n’a été réalisé en 2025. |
-| ›› Réduire l’objectif quantitatif annuel du contrat engagement jeunes, en particulier dans le cadre des objectifs confiés à France Travail. | • Note 2025 (économie évaluée à 455 M€ à l’horizon 2027 pour une proposition ciblant un objectif de 200 000 jeunes), • RPA 2025. | Selon les scénarios, réduction du nombre d’entrées via les missions locales à 150 000 ou 180 000 en référence à la cible fixée en LPFP à 200 000 entrées. | Le montant inscrit au PLF 2025 est du même ordre que le montant exécuté en 2024. |
-| ››› Compte personnel de formation (CPF) : instaurer une participation modulable des bénéficiaires des formations financées (2022), préciser les critères de modulation du reste à charge instauré par la loi de finances pour 2023 | • Note 2023, RPT formation 2023, • Référé FC 2022. | Mise en place d’un ticket modérateur différencié, moindre pour les formations certifiantes. |  |
-| ››› Resserrer le champ des formations éligibles au CPF sur les formations les plus qualifiantes | • Note 2023, RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens. |  |
-| ››› Lutter contre la fraude au CPF. | • RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens | Des mesures de lutte contre la fraude ont été mises en œuvre. |
+| › Ramener le FNE-Formation à son niveau antérieur à la crise sanitaire et économique. | Note 2025 (économie annuelle de 86 M€). | Réserver l’accès au FNE-Formation aux entreprises de moins de 250 salariés en adaptant l’enveloppe à due proportion. | Aucun engagement n’a été réalisé en 2025. |
+| ›› Réduire l’objectif quantitatif annuel du contrat engagement jeunes, en particulier dans le cadre des objectifs confiés à France Travail. | - Note 2025 (économie évaluée à 455 M€ à l’horizon 2027 pour une proposition ciblant un objectif de 200 000 jeunes),<br>- RPA 2025. | Selon les scénarios, réduction du nombre d’entrées via les missions locales à 150 000 ou 180 000 en référence à la cible fixée en LPFP à 200 000 entrées. | Le montant inscrit au PLF 2025 est du même ordre que le montant exécuté en 2024. |
+| ››› Compte personnel de formation (CPF) : instaurer une participation modulable des bénéficiaires des formations financées (2022), préciser les critères de modulation du reste à charge instauré par la loi de finances pour 2023 | - Note 2023, RPT formation 2023,<br>- Référé FC 2022. | Mise en place d’un ticket modérateur différencié, moindre pour les formations certifiantes. |  |
+| ››› Resserrer le champ des formations éligibles au CPF sur les formations les plus qualifiantes | Note 2023, RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens. |  |
+| ››› Lutter contre la fraude au CPF. | RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens | Des mesures de lutte contre la fraude ont été mises en œuvre. |
 <!-- /tableau -->
 
 ###### 2. Baisses de dépenses fiscales
@@ -2962,8 +2854,8 @@ ANNEXES
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 | Budget Mission TEAMS Exécution 2025 |
 | --- | --- | --- | --- |
-| Supprimer les exonérations spécifiques d’assiette de taxe d’apprentissage et mettre fin au taux modéré dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. | • Note 2025 (économie annuelle estimée à 373 M€) | Rationalisation des dérogations de la taxe d’apprentissage (estimée à 310 M€) | Le PLFSS 2025 proposait deux mesures différentes : l’assujettissement à la CSG-CRDS de la rémunération des apprentis au-delà de 50 % du Smic, d’une part, et l’abaissement du seuil d’exonération de cotisations sociales applicable aux contrats d’apprentissage de 79 % à 50 % du Smic, d’autre part (rendement évalué à 360 M€). |
-| › Économies relatives au soutien de l’État aux services à la personne. 1/ Limiter le recours aux taux réduits de TVA et aux régimes dérogatoires d’exonération de cotisations sociales, 2/ recentrer le crédit d’impôt : - Scénario 1 : sur les seules activités de la vie quotidienne, avec un taux et un plafond revu à la baisse ; - Scénario 2 : moduler les paramètres du crédit d’impôt, selon les activités concernées ou selon les caractéristiques des contribuables. | • RPT SAP 2024 (économies nettes annuelles pour les finances publiques entre 900 M€ et 1,1 Md€ selon les scenarios). |  | Pas de mesure en ce sens. |
+| Supprimer les exonérations spécifiques d’assiette de taxe d’apprentissage et mettre fin au taux modéré dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle. | Note 2025 (économie annuelle estimée à 373 M€) | Rationalisation des dérogations de la taxe d’apprentissage (estimée à 310 M€) | Le PLFSS 2025 proposait deux mesures différentes : l’assujettissement à la CSG-CRDS de la rémunération des apprentis au-delà de 50 % du Smic, d’une part, et l’abaissement du seuil d’exonération de cotisations sociales applicable aux contrats d’apprentissage de 79 % à 50 % du Smic, d’autre part (rendement évalué à 360 M€). |
+| › Économies relatives au soutien de l’État aux services à la personne. 1/ Limiter le recours aux taux réduits de TVA et aux régimes dérogatoires d’exonération de cotisations sociales, 2/ recentrer le crédit d’impôt : - Scénario 1 : sur les seules activités de la vie quotidienne, avec un taux et un plafond revu à la baisse ; - Scénario 2 : moduler les paramètres du crédit d’impôt, selon les activités concernées ou selon les caractéristiques des contribuables. | RPT SAP 2024 (économies nettes annuelles pour les finances publiques entre 900 M€ et 1,1 Md€ selon les scenarios). |  | Pas de mesure en ce sens. |
 <!-- /tableau -->
 
 <!-- p. 120 -->

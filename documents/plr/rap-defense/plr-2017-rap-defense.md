@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -6371,9 +6377,7 @@ OB « Soutien courant des structures » Cette OB présente un écart important p
 
 - le rattrapage tarifaire des « TRV électricité » sur la période 2014-2015 (2,7 M€) ;
 
-- la mise en place de marchés de sous-traitance pour compenser les déflations du personnel de soutien
-
-tout en assurant la montée en puissance de la FOT (7,8 M€) ; - le rattrapage (en CP uniquement) de la majeure partie du retard de facturation datant de 2016 sur les marchés d’énergies (estimé à près de 25 M€).
+- la mise en place de marchés de sous-traitance pour compenser les déflations du personnel de soutien tout en assurant la montée en puissance de la FOT (7,8 M€) ; - le rattrapage (en CP uniquement) de la majeure partie du retard de facturation datant de 2016 sur les marchés d’énergies (estimé à près de 25 M€).
 
 OB « Location de logements familiaux » Cette OB porte le contrat « GOLFEAU » de location pour 30 ans de logements familiaux au profit du personnel affecté aux Émirats Arabes Unis. Rédigé en monnaie locale, il voit son coût fluctuer avec le taux de change (+3 M€).
 
@@ -9004,13 +9008,13 @@ Après transferts de gestion, le nombre d'ETPT consommé par le programme 212 es
 
 La différence entre la réalisation 2016 et la réalisation 2017 du plafond d'emplois s'établit à +1 514 ETPT (hors transferts de gestion) et s'explique par :
 
-● un schéma d'emplois 2017 établit à 1 504 ETPT (y compris SIAé) qui se décompose en une extension année pleine (EAP) 2016 de +3 045 ETPT et un effet année courante (EAC) 2017 de -1 541 ETPT.
+- un schéma d'emplois 2017 établit à 1 504 ETPT (y compris SIAé) qui se décompose en une extension année pleine (EAP) 2016 de +3 045 ETPT et un effet année courante (EAC) 2017 de -1 541 ETPT.
 
-● des mesures de périmètre et de transferts à hauteur de -710 ETPT ;
+- des mesures de périmètre et de transferts à hauteur de -710 ETPT ;
 
-● des corrections techniques à hauteur de +727 ETPT qui prennent en compte deux types de corrections :
+- des corrections techniques à hauteur de +727 ETPT qui prennent en compte deux types de corrections :
 
-○ des corrections de stock (+733 ETPT) :
+- des corrections de stock (+733 ETPT) :
 
 - au titre de la neutralisation des apprentis dans le schéma d'emplois (+442 ETPT) ;
 
@@ -9027,7 +9031,7 @@ La différence entre la réalisation 2016 et la réalisation 2017 du plafond d'e
 
 - au titre de l'écart dû au volume de transfert de gestion (-7 ETPT).
 
-○ des corrections d'arrondis à une décimale liés aux mois moyens (-6 ETPT).
+- des corrections d'arrondis à une décimale liés aux mois moyens (-6 ETPT).
 
 La réalisation 2017 intègre les effectifs de la Présidence de la république (93 ETPT) et du Service industriel de l'aéronautique (4 657 ETPT), qui ne pèsent pas sur le titre 2 du ministère.
 

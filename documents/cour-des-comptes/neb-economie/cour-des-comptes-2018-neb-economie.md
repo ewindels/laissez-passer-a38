@@ -148,12 +148,12 @@ La performance est :
 
 Les responsables de programme ont précisé que :
 
-• pour le programme 134, une trajectoire budgétaire 2018-2022 a été bâtie « en s’appuyant sur une revue de l’ensemble des mesures et dispositifs existants ». Les aides dispensées aux entreprises auraient fait l’objet d’un « examen systématique », de même que les taxes à faible rendement. L’architecture du programme 134 a été simplifié par « la réduction du nombre d’actions et de BOP »;
+- pour le programme 134, une trajectoire budgétaire 2018-2022 a été bâtie « en s’appuyant sur une revue de l’ensemble des mesures et dispositifs existants ». Les aides dispensées aux entreprises auraient fait l’objet d’un « examen systématique », de même que les taxes à faible rendement. L’architecture du programme 134 a été simplifié par « la réduction du nombre d’actions et de BOP »;
 
 <!-- p. 9 -->
 <!-- entete-page: MISSION ÉCONOMIE 9 -->
 
-• pour le programme 305, le plan « Action publique 2022 » comporte une mesure de rationalisation des réseaux de l’État à l’étranger, prévoyant un regroupement auprès du ministère chargé des affaires étrangères des fonctions support et des biens immobiliers de l’État à l’étranger. Les crédits correspondant à la quasi-totalité des dépenses exécutées à l’étranger ont donc été transférés dans la LFI pour 2019 depuis le programme 305 vers le programme 105. Ce transfert porte sur 6,4 M€ en AE=CP et concerne 79 ETP pour un montant de 2,2 M€ de crédits associés en titre 2. De même, la totalité du parc immobilier de la DG Trésor à l’étranger a été transférée au ministère chargé des affaires étrangères à compter du 1er janvier 2019.
+- pour le programme 305, le plan « Action publique 2022 » comporte une mesure de rationalisation des réseaux de l’État à l’étranger, prévoyant un regroupement auprès du ministère chargé des affaires étrangères des fonctions support et des biens immobiliers de l’État à l’étranger. Les crédits correspondant à la quasi-totalité des dépenses exécutées à l’étranger ont donc été transférés dans la LFI pour 2019 depuis le programme 305 vers le programme 105. Ce transfert porte sur 6,4 M€ en AE=CP et concerne 79 ETP pour un montant de 2,2 M€ de crédits associés en titre 2. De même, la totalité du parc immobilier de la DG Trésor à l’étranger a été transférée au ministère chargé des affaires étrangères à compter du 1er janvier 2019.
 
 Ce début de rationalisation dans les programmes 134 et 305 est positif, mais ne représente qu’une mise en œuvre très partielle de la recommandation n°1 de la Cour. Cette recommandation est donc maintenue.
 
@@ -180,14 +180,14 @@ Toutefois, les responsables du programme 134 indiquent qu’en 2018 leur action 
 
 Les services concernés (DB et DGE) sont défavorables à cette recommandation :
 
-• sur le plan juridique, la DB considère que la délégation de crédits à la CDC est certes un mode de gestion « exorbitant du droit public », mais qu’il est légal car « encadré par les habilitations législatives inscrites à l’article 8 de la LFR 2010, et surtout à l’article 122 de la LFR 2015 ». En outre, l’article 40 de la loi du 20 décembre 2014, qui définit le cadre des conventions de mandat, « n’exclut pas la mise en place par le législateur d’autres mécanismes dérogeant au principe d’exclusivité du comptable public dans le maniement des deniers publics, dès lors que ces mécanismes sont suffisamment explicites et précis ». C’est le cas du dispositif prévu par les LFI pour 2010 et 2015. La convention de mandat s’avère donc inutile. Par ailleurs, la convention de gestion passée entre l’État et la CDC en 2010 a déjà été renouvelée deux fois.
+- sur le plan juridique, la DB considère que la délégation de crédits à la CDC est certes un mode de gestion « exorbitant du droit public », mais qu’il est légal car « encadré par les habilitations législatives inscrites à l’article 8 de la LFR 2010, et surtout à l’article 122 de la LFR 2015 ». En outre, l’article 40 de la loi du 20 décembre 2014, qui définit le cadre des conventions de mandat, « n’exclut pas la mise en place par le législateur d’autres mécanismes dérogeant au principe d’exclusivité du comptable public dans le maniement des deniers publics, dès lors que ces mécanismes sont suffisamment explicites et précis ». C’est le cas du dispositif prévu par les LFI pour 2010 et 2015. La convention de mandat s’avère donc inutile. Par ailleurs, la convention de gestion passée entre l’État et la CDC en 2010 a déjà été renouvelée deux fois.
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION ÉCONOMIE 11 -->
 
-• sur le plan de la pratique budgétaire, la DB estime que l’architecture du programme donne au PTHD « une bonne visibilité budgétaire sur la durée », tout en « l’inscrivant pleinement dans la logique de performance et de compte-rendu de gestion comparable aux autres programmes dans les documents de suivi budgétaire » ;
+- sur le plan de la pratique budgétaire, la DB estime que l’architecture du programme donne au PTHD « une bonne visibilité budgétaire sur la durée », tout en « l’inscrivant pleinement dans la logique de performance et de compte-rendu de gestion comparable aux autres programmes dans les documents de suivi budgétaire » ;
 
-• sur le plan opérationnel, la DGE estime n’avoir constaté aucune difficulté particulière dans la gestion de ces crédits, dont les premiers décaissements n’interviendront qu’en 2019. La DB fait valoir de son côté que l’implication de la CDC est précieuse du fait de son rôle historique dans le financement des territoires. Enfin et surtout, les services indiquent que ré-internaliser la gestion soulèverait « les difficultés opérationnelles inhérentes à tout changement en cours de vie d’un dispositif : rupture dans la gestion, perte de savoir et besoin de mobiliser des personnels supplémentaires à la DGE pour assurer la charge de travail ».
+- sur le plan opérationnel, la DGE estime n’avoir constaté aucune difficulté particulière dans la gestion de ces crédits, dont les premiers décaissements n’interviendront qu’en 2019. La DB fait valoir de son côté que l’implication de la CDC est précieuse du fait de son rôle historique dans le financement des territoires. Enfin et surtout, les services indiquent que ré-internaliser la gestion soulèverait « les difficultés opérationnelles inhérentes à tout changement en cours de vie d’un dispositif : rupture dans la gestion, perte de savoir et besoin de mobiliser des personnels supplémentaires à la DGE pour assurer la charge de travail ».
 
 Enfin, l’intégration de la majeure partie de l’Agence du numérique (dont l’intégralité de la mission « très haut débit ») à la future Agence nationale de la cohésion des territoires (ANCT), envisagée par le projet de loi déposé en 2019 et en cours d’examen, va modifier de manière plus générale la répartition institutionnelle, au-delà de la question budgétaire.
 
@@ -1653,13 +1653,16 @@ En d’autres termes, les autres dépenses fiscales de la mission Économie (hor
 
 L’une des caractéristiques majeures et récurrentes des dépenses fiscales est leur très grande instabilité car elles sont sans cesse modifiées par les lois de finances successives et par les lois de règlement. Ainsi, entre le dépôt du PLF pour 2018 et celui du PLF pour 2019, on relève :
 
-• la création de quatre nouvelles dépenses fiscales :
+- la création de quatre nouvelles dépenses fiscales :
 
--la n°090112 relative à l’exonération de la cotisation minimum de CFE les redevables réalisant un très faible chiffre d’affaires (art. 97 de la LFI pour 2018) ; - la n°440101 exonérant d’IFI les immeubles affectés à l’activité professionnelle principale ; - la n°440103 limitant l’imposition à l’IFI des seuls biens situés en France pour les redevables qui n’ont pas été fiscalement domiciliés en France au cours des cinq années précédentes ; - la n°440104 relative à l’exonération d’IFI en faveur des petits porteurs détenant moins de 5% du capital ou des droits de vote d’une société d’investissements immobiliers cotée (art. 31 de la LFI pour 2018) ; • une demi-douzaine de modifications apportées par amendements dans la LFI pour 2018 ;
+-la n°090112 relative à l’exonération de la cotisation minimum de CFE les redevables réalisant un très faible chiffre d’affaires (art. 97 de la LFI pour 2018) ; - la n°440101 exonérant d’IFI les immeubles affectés à l’activité professionnelle principale ; - la n°440103 limitant l’imposition à l’IFI des seuls biens situés en France pour les redevables qui n’ont pas été fiscalement domiciliés en France au cours des cinq années précédentes ; - la n°440104 relative à l’exonération d’IFI en faveur des petits porteurs détenant moins de 5% du capital ou des droits de vote d’une société d’investissements immobiliers cotée (art. 31 de la LFI pour 2018) ;
 
-• deux modifications apportées en LFR pour 2018 ;
+- une demi-douzaine de modifications apportées par amendements dans la LFI pour 2018 ;
 
-• une douzaine de modifications apportées dans la LFI pour 2019 ; • une dizaine de mesures supprimées.
+- deux modifications apportées en LFR pour 2018 ;
+
+- une douzaine de modifications apportées dans la LFI pour 2019 ;
+- une dizaine de mesures supprimées.
 
 Au total, ce sont donc plus d’une trentaine d’ajouts, modifications ou suppressions qui sont intervenus en un an sur un total de 73 mesures, soit une instabilité affectant plus du tiers du dispositif fiscal relevant de deux programmes de la mission Économie 134 et 305, lesquels ont justement pour objectifs « le développement des entreprises » et « la stratégie économique et fiscale ».
 
@@ -1816,9 +1819,9 @@ Ce périmètre a légèrement évolué au cours de l’exercice 2018 :
 
 Ces opérateurs représentent dans la LFI pour 2018 :
 
-• 2 595 ETPT, soit un cinquième des effectifs totaux relevant de la mission et la moitié de ceux relevant du seul programme 134,
+- 2 595 ETPT, soit un cinquième des effectifs totaux relevant de la mission et la moitié de ceux relevant du seul programme 134,
 
-• 133,1 M€ de SCSP, soit 7,1 % des CP de la mission et 13,8 % des CP du programme 134, soit des proportions presque identiques à celles de l’année précédente.
+- 133,1 M€ de SCSP, soit 7,1 % des CP de la mission et 13,8 % des CP du programme 134, soit des proportions presque identiques à celles de l’année précédente.
 
 Parmi ces opérateurs, Business France représente toujours plus de la moitié des effectifs (58 %) et les deux tiers des concours budgétaires (68 %), cette proportion ayant diminué de 5 points entre 2017 et 2018.
 
@@ -1883,11 +1886,11 @@ Comme en 2017, dans la gestion des relations budgétaires avec ces opérateurs �
 
 Ainsi :
 
-• la subvention à l’ANFr (31,5 M€) a été versée en une fois, en septembre, sur un engagement intervenu en mai ;
+- la subvention à l’ANFr (31,5 M€) a été versée en une fois, en septembre, sur un engagement intervenu en mai ;
 
-• concernant Business France, deux versements de 50 % sont intervenus, en juin et en novembre, sur un engagement global de 93,8 M€ effectué en mai ;
+- concernant Business France, deux versements de 50 % sont intervenus, en juin et en novembre, sur un engagement global de 93,8 M€ effectué en mai ;
 
-• la SCSP à l’EPARECA (5,8 M€) n’était pas concernée par ce dispositif. Les versements sont intervenus par quart, en juin, aout, octobre et décembre.
+- la SCSP à l’EPARECA (5,8 M€) n’était pas concernée par ce dispositif. Les versements sont intervenus par quart, en juin, aout, octobre et décembre.
 
 Il faut donc saluer le respect des échéanciers de versement en 2018, alors que l’exécution avait été marquée par des mouvements erratiques en 2017, notamment au détriment de Business France.
 
@@ -1912,7 +1915,9 @@ Pour la période 2018-2022, un nouveau contrat a été négocié. Il porte à la
 
 Dans le cadre d’Action publique 2022, un nouveau contrat pluriannuel d’objectifs et de performance a été élaboré pour l’agence, portant sur la période 2018-2020. Il comprend 28 indicateurs permettant de suivre 9 objectifs eux-mêmes regroupés autour des 3 axes suivants :
 
-• les missions de planification et de gestion du spectre des fréquences au niveau national et international ; • les missions à destination du grand public, pour contrôler l’exposition aux champs électromagnétiques, surveiller les équipements radioélectriques, protéger la réception de la télévision, informer le public sur la nouvelle technologie 5G, sur le « débit d’absorption spécifique » ou encore sur la lutte contre les brouilleurs illicites ; • la modernisation des fonctions supports de l’agence, afin d’accompagner la diversification des missions tout en réduisant les dépenses.
+- les missions de planification et de gestion du spectre des fréquences au niveau national et international ;
+- les missions à destination du grand public, pour contrôler l’exposition aux champs électromagnétiques, surveiller les équipements radioélectriques, protéger la réception de la télévision, informer le public sur la nouvelle technologie 5G, sur le « débit d’absorption spécifique » ou encore sur la lutte contre les brouilleurs illicites ;
+- la modernisation des fonctions supports de l’agence, afin d’accompagner la diversification des missions tout en réduisant les dépenses.
 
 ###### 3.2.2.4 Le COP de l’INPI
 
@@ -2119,9 +2124,9 @@ En dépit de ce constat de satisfaction, l’administration les a profondément 
 
 -deux nouveaux objectifs ont été introduits à compter de 2018 afin d’inscrire la démarche de performance de l’Insee en cohérence avec les orientations de son plan stratégique à l’horizon 2025 :
 
-▪ 2.1 « Développer la dématérialisation des enquêtes dans le but d’alléger la charge de réponses des enquêtés, de gagner en qualité et de réduire les coûts »
+- 2.1 « Développer la dématérialisation des enquêtes dans le but d’alléger la charge de réponses des enquêtés, de gagner en qualité et de réduire les coûts »
 
-▪ 3.1 « Faire parler les chiffres de l’Insee et aller au-devant de tous les publics »
+- 3.1 « Faire parler les chiffres de l’Insee et aller au-devant de tous les publics »
 
 L’objectif 2.1, très louable, est d’inciter les enquêtés à utiliser des moyens digitaux afin d’alléger pour eux la charge des réponses et d’alléger pour l’Insee les coûts de traitement. Il est suivi par trois indicateurs portant sur le degré de dématérialisation des enquêtes et l’utilisation de moyens digitaux.
 
@@ -2181,16 +2186,16 @@ communiquée par l’Insee mais la prévision glissante est restée stable (à +
 
 - les dépenses fiscales rattachées à la mission Économie relèvent des programmes 134 et 305 et sont examinées plus haut. Cependant, la qualité de la prévision de l’ensemble des dépenses fiscales de la loi de finances fait partie des indicateurs de performance du programme 305. Le montant de ces dépenses fiscales pour 2018 a connu plusieurs évolutions :
 
-▪ 99 811 M€ dans le PLF 2018 ;
+- 99 811 M€ dans le PLF 2018 ;
 
-▪ 99 847 M€ (+36 M€) dans la LFI pour 2018 en intégrant les mesures nouvelles votées par amendements42 tant dans la loi de finances pour 2018 que dans la LFR pour 2017 ;
+- 99 847 M€ (+36 M€) dans la LFI pour 2018 en intégrant les mesures nouvelles votées par amendements42 tant dans la loi de finances pour 2018 que dans la LFR pour 2017 ;
 
 [^42]: 42 Il s’agit de trois mesures de dépenses fiscales : la première réduit le périmètre des entreprises éligibles au taux réduit de TICFE (réduisant le coût de -67 M€), les deux
 
 <!-- p. 99 -->
 <!-- entete-page: MISSION ÉCONOMIE 99 -->
 
-▪ 100 166 M€ en exécution (+319 M€), selon les estimations faites lors du PLF 2019, la différence provenant pour -119 M€ de « changements de méthode » 43 et pour +438 M€ de « révision due à l’évolution spontanée des mesures » 44.
+- 100 166 M€ en exécution (+319 M€), selon les estimations faites lors du PLF 2019, la différence provenant pour -119 M€ de « changements de méthode » 43 et pour +438 M€ de « révision due à l’évolution spontanée des mesures » 44.
 
 Au total, la prévision initiale de dépense fiscale n’a été démentie que par une hausse en cours d’exécution de +0,4% du montant total, ce qui est très faible et témoigne donc d’une bonne qualité de prévision, compte tenu des difficultés que connaît l’administration à modéliser et quantifier les mesures de dépenses fiscales (cf. supra).
 
@@ -2206,18 +2211,18 @@ leur indicateur sur la « proportion de services économiques mettant une inform
 
 il enregistre une amélioration sur plusieurs indicateurs :
 
-▪ le délai moyen de traitement s’améliore, bien que seul un indicateur établi en octobre 2018 soit disponible ;
+- le délai moyen de traitement s’améliore, bien que seul un indicateur établi en octobre 2018 soit disponible ;
 
 autres concernent la TICPE avec la création d’un taux réduit pour l’E85 (+67 M€) et l’exonération pour les avions et navires utilisés pour des besoins d’essai (+29 M€). 43 Il s’agit essentiellement de changements concernant les dépenses fiscales relatives aux taux de TVA applicables en Guadeloupe, à la Martinique et à la Réunion, aux taux réduits dont bénéficient les organismes de logements sociaux et aux taux applicables aux travaux portant sur des locaux à usage d’habitation. 44 Il s’agit principalement d’évolutions affectant (i) à la hausse la déduction des dépenses de réparation et d’amélioration, le tarif réduit de TICFE en faveur des sites électro-intensifs, et l’abattement de 10% sur le montant des pensions, (ii) à la baisse le CICE et la taxation au taux réduit d’IS des plus-values à long terme provenant des produits de cession et de concession de brevets.
 
 <!-- p. 100 -->
 <!-- entete-page: 100 -->
 
-▪ l’efficience des plans de surendettement progresse, mesuré par le pourcentage de mesures qui permettent un apurement définitif (85% > cible de 83%) ;
+- l’efficience des plans de surendettement progresse, mesuré par le pourcentage de mesures qui permettent un apurement définitif (85% > cible de 83%) ;
 
-▪ le coût de traitement par dossier baisse sensiblement (956€ au lieu de 1033€ en 2017, année marquée par de fortes perturbations dues au stockage de 20.000 dossiers en attente d’application de la « loi Sapin 2 ») mais reste très supérieur à la cible (811€), les coûts fixes et notamment informatiques étant élevés alors que le nombre de dossiers à traiter baisse ;
+- le coût de traitement par dossier baisse sensiblement (956€ au lieu de 1033€ en 2017, année marquée par de fortes perturbations dues au stockage de 20.000 dossiers en attente d’application de la « loi Sapin 2 ») mais reste très supérieur à la cible (811€), les coûts fixes et notamment informatiques étant élevés alors que le nombre de dossiers à traiter baisse ;
 
-▪ le nombre moyen de dossiers traités par agent progresse à 201 (au lieu de 165 en 2017) par effet mécanique des réductions d’effectifs.
+- le nombre moyen de dossiers traités par agent progresse à 201 (au lieu de 165 en 2017) par effet mécanique des réductions d’effectifs.
 
 On observe donc un progrès indéniable sur cette composante du programme 305, mais la Banque de France et le Trésor n’ont pas encore résolu l’équation entre des coûts fixes de traitement élevés (et accrus par des investissements récents) et une baisse rapide du nombre de dossiers à traiter (-10% sur les neuf premiers mois entre 2017 et 2018 et division par deux depuis 2011).
 

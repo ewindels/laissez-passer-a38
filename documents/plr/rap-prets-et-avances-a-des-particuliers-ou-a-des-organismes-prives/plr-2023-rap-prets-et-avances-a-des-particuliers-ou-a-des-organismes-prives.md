@@ -140,9 +140,11 @@ Ce compte est composé de quatre sections :
 
 - Section n° 1 : « Prêts et avances pour le logement des agents de l’État » Depuis 2014, cette première section ne comporte plus que les « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (action n° 04 du programme 861).
 
-##### • Section n° 2 : « Prêts pour le développement économique et social »
+- Section n° 2 : « Prêts pour le développement économique et social »
 
-La deuxième section correspond : • aux « Prêts pour le développement économique et social », (programme 862) ;
+La deuxième section correspond :
+
+- aux « Prêts pour le développement économique et social », (programme 862) ;
 
 - aux « Prêts et avances pour le développement du commerce avec l’Iran » (programme 868) ;
 
@@ -541,11 +543,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -922,11 +920,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1170,11 +1164,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1390,11 +1380,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 11 000 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -1661,11 +1647,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | -41 302 908 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -2152,11 +2134,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2024 pour couvrir les engagements non couverts au 31/12/2023 (P6 = R6 – P5) | 0 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

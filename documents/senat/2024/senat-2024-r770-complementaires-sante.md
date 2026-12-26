@@ -3846,7 +3846,7 @@ responsabilité qui avait motivé sa création
 
 Peu à peu, le contrat solidaire et responsable s’est élargi et a incorporé de nouveaux objectifs, sans cohérence d’ensemble.
 
-## • Responsabiliser les complémentaires santé
+## Responsabiliser les complémentaires santé
 
 Le législateur a d’abord entrepris d’utiliser cet outil pour responsabiliser les complémentaires santé.
 
@@ -3854,7 +3854,7 @@ Afin de les inciter à davantage de transparence et d’efforts pour limiter leu
 
 Par la suite, le contrat solidaire et responsable est devenu un vecteur pour accélérer le déploiement du tiers payant sur la part complémentaire puisque ses avantages sociaux et fiscaux sont désormais conditionnés au « bénéfice du tiers payant, au moins à hauteur des tarifs de responsabilité »2.
 
-## • Responsabiliser les professionnels de santé
+## Responsabiliser les professionnels de santé
 
 Le contrat solidaire et responsable s’est ensuite vu fixer un autre objectif : la responsabilisation des professionnels de santé et de la modération des dépassements tarifaires par le plafonnement des prestations des complémentaires santé en la matière3. La DSS indique que « le contrat responsable peut jouer un rôle de régulation des pratiques des professionnels de santé en matière de dépassements d’honoraires »4 en prévoyant des conditions de prise en charge des dépassements d’honoraires5.
 
@@ -3867,7 +3867,7 @@ Cette responsabilisation est toutefois indirecte : les pouvoirs publics ont esti
 
 Le caractère indirect de la tentative de responsabilisation des professionnels de santé sur les tarifs pratiqués explique des résultats que France Assureurs estime particulièrement mitigés : « Les tarifs en optique ont continué d’augmenter et le nombre de médecins Optam1 n’a pas augmenté à la différence du montant des dépassements d’honoraires ». Il convient toutefois de rappeler que le précédent système, fondé sur la prise en charge des dépassements d’honoraires aux frais réels par les complémentaires, a fréquemment été décrié pour ses effets inflationnistes.
 
-## • Homogénéiser les niveaux de couverture des assurés
+## Homogénéiser les niveaux de couverture des assurés
 
 Le contrat responsable s’est récemment vu assigner, de manière officieuse, un nouvel objectif d’homogénéisation de la couverture santé des assurés.
 
@@ -4260,9 +4260,9 @@ La directive Solvabilité II repose sur trois piliers :
 
 - les exigences qualitatives : il s’agit d’obligations portant sur les processus internes d’évaluation des risques et visant « la mise en place d’un système de gouvernance efficace dont le but est de garantir une gestion saine et prudente de l’activité »1.
 
-○ Aux termes de l’article R. 354-3 du code des assurances, les assureurs doivent mettre en œuvre un processus interne d’évaluation des risques et de la solvabilité appelé Orsa (Own risk and solvency assessment). Ce document, qui évalue le besoin global de solvabilité, le respect des obligations quantitatives réglementaires et la conformité au réel des hypothèses sur lesquelles repose l’évaluation des risques, est à remettre annuellement à l’ACPR.
+- Aux termes de l’article R. 354-3 du code des assurances, les assureurs doivent mettre en œuvre un processus interne d’évaluation des risques et de la solvabilité appelé Orsa (Own risk and solvency assessment). Ce document, qui évalue le besoin global de solvabilité, le respect des obligations quantitatives réglementaires et la conformité au réel des hypothèses sur lesquelles repose l’évaluation des risques, est à remettre annuellement à l’ACPR.
 
-○ La gouvernance doit être proportionnée à celle de l’organisme et reposer sur une répartition des tâches claires et une séparation des responsabilités. Il est proscrit, pour l’organisme, de n’avoir qu’un dirigeant effectif (principe « des quatre yeux ») et les responsables de quatre fonctions-clés doivent être séparés.
+- La gouvernance doit être proportionnée à celle de l’organisme et reposer sur une répartition des tâches claires et une séparation des responsabilités. Il est proscrit, pour l’organisme, de n’avoir qu’un dirigeant effectif (principe « des quatre yeux ») et les responsables de quatre fonctions-clés doivent être séparés.
 
 Répartition des rôles entre les quatre fonctions-clés
 
@@ -6617,7 +6617,7 @@ Marc Bourquin, conseiller en stratégie
 
 Aurélien Sourdille, responsable adjoint du pôle OFFRES (Offre de soins, Finances, FHF-Data, Recherche, E-Santé)
 
-## • Organisation nationale syndicale des sages-femmes (ONSSF)
+## Organisation nationale syndicale des sages-femmes (ONSSF)
 
 Jimmy Guichard, membre du conseil d’administration
 
@@ -6749,7 +6749,7 @@ Sarah Degiovani-Pasquier, présidente, orthophoniste en Île-de-France
 
 ## 100 % santé
 
-## ❖ Audioprothésistes
+## Audioprothésistes
 
 - Syndicat des audioprothésistes (SDA)
 
@@ -6770,7 +6770,7 @@ Amaury Dutreil, vice-président
 
 Lucie Redonnet, déléguée générale
 
-## ❖Opticiens
+## Opticiens
 
 - Fédération nationale des opticiens français (Fnof)
 
@@ -6792,7 +6792,7 @@ Sandrine Ladoux, administratrice
 
 Lucie Redonnet, déléguée générale
 
-## ❖Chirurgiens-dentistes
+## Chirurgiens-dentistes
 
 - Chirurgiens-dentistes de France (CDF)
 

@@ -372,9 +372,7 @@ Cette revalorisation a augmenté à la fois les recettes et les dépenses du CAS
 
 La revalorisation a ainsi eu pour effet d’augmenter de 966 M€ les recettes du CAS en 2022 ;
 
-- en dépenses, elle conduit à une hausse des pensions versées aux personnes qui liquident
-
-leur droit à retraite à partir du 1er juillet 2022. L’augmentation correspondante des dépenses en 2022 a été de 11 M€.
+- en dépenses, elle conduit à une hausse des pensions versées aux personnes qui liquident leur droit à retraite à partir du 1er juillet 2022. L’augmentation correspondante des dépenses en 2022 a été de 11 M€.
 
 Au total, cette revalorisation a conduit à une amélioration de 955,2 M€ du solde du CAS sur l’exercice. L’incidence sur le programme 742 n’est pas connue. Elle est nulle pour le programme 743.
 
@@ -891,9 +889,7 @@ L’exécution 2022 satisfait l’obligation prévue par l’article 21 de la LO
 
 - 321
 
-- 118 - 110 - 120
-
-janv févr mars avr mai juin juil août sept oct nov déc
+- 118 - 110 - 120 janv févr mars avr mai juin juil août sept oct nov déc
 
 Solde cumulé début de mois solde mensuel
 

@@ -2257,9 +2257,7 @@ Les dépenses d’investissement prévues pour 2015 s’élèvent à 3,1 M€ en
 
 - la restauration du clos et couvert du 36 rue de Babylone (0,3 M€ en AE et 0,2 M€ en CP) ;
 
-- la restauration de la façade sur jardin de l’Hôtel de Cassini ainsi que des travaux d’amélioration énergétique
-
-(1,1 M€ en AE et 0,5 M€ en CP) ;
+- la restauration de la façade sur jardin de l’Hôtel de Cassini ainsi que des travaux d’amélioration énergétique (1,1 M€ en AE et 0,5 M€ en CP) ;
 
 - restauration des façades sur rue de l’hôtel Matignon (0,5 M€ en AE et 0,4 M€ en CP) ;
 
@@ -4537,9 +4535,7 @@ Ventilation des crédits par catégorie de dépenses - Plafond 2015
 
 La prévision d’exécution 2014 hors CAS Pensions s’élève à 52 199 119 €. La mesure de périmètre correspond à la transformation du CSA en API (- 19 979 391 €). L’impact du schéma d’emplois de l’année 2014 (712 080 €) correspond à l’effet extension année pleine du financement de la création de 7 ETP supplémentaires à la CNIL ainsi qu’à la création de la HATVP en 2014. L’impact du schéma d’emplois de l’année 2015 (879 818 €) correspond :
 
-- au coût lié à l’augmentation des effectifs de la Haute autorité pour la transparence de la vie publique
-
-(+10 ETP), au financement de 7 ETP supplémentaires pour la CNIL, de 3 ETP supplémentaires pour le Contrôleur général des lieux de privation de  liberté (CGLPL) ;
+- au coût lié à l’augmentation des effectifs de la Haute autorité pour la transparence de la vie publique (+10 ETP), au financement de 7 ETP supplémentaires pour la CNIL, de 3 ETP supplémentaires pour le Contrôleur général des lieux de privation de liberté (CGLPL) ;
 
 - aux économies liées à la suppression de 2 ETP au Défenseur des droits. Le montant des mesures catégorielles s’élève à 105 520 €. Le montant de la ligne « autres variations des dépenses de personnel » s’élève à 161 831 €, ce qui correspond à la variation, entre 2014 et 2015, des prestations sociales, des dépenses de collaborateurs et dépenses hors PSOP. Enfin, le GVT solde est estimé à 180 843 €.
 

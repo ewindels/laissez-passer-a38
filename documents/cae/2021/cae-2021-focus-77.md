@@ -470,12 +470,12 @@ Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis�
 |  |  | Abattement 75 % Dutreil (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Sans | Avec | Écart | Sans |  | Avec | Écart | Sans | Avec | Écart |  | Sans | Avec | Écart |
 | Héritage | 37 5 37 5 32 40 24 3 21 30 4 26 45 11 45 11 34 45 42 8 34 45 9 36 45 11 45 11 34 45 45 11 34 45 11 34 21 1 21 1 19 33 29 2 27 27 2 25 21 3 21 3 18 33 29 4 25 27 3 23 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › • Actif Dutreil uniquement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › • Actif Dutreil + actif non‐Dutreil du même montant |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › • Actif Dutreil + actif non‐Dutreil du double du montant Dutreil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Actif Dutreil uniquement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Actif Dutreil + actif non‐Dutreil du même montant |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Actif Dutreil + actif non‐Dutreil du double du montant Dutreil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Donation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › • Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| • Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Source : Calculs CAE à partir des données DGFiP (GF‐3).

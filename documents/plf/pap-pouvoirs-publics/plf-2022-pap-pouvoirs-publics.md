@@ -1178,15 +1178,15 @@ Dépenses liées au mandat parlementaire
 
 Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
 
-● Les indemnités des sénateurs
+- Les indemnités des sénateurs
 
 Ce poste des indemnités  demeure parfaitement stable dans ses composantes principales du fait de la stabilité du point d’indice et de l’absence de mesure indiciaire[9]. Il diminue de 1,06 % en raison d’une baisse du montant des allocations de retour à l’emploi au profit de sénateurs non réélus en 2020. En effet, la dépense afférente à cette indemnité dégressive atteint cycliquement son point le plus haut l’année pleine suivant le renouvellement  : évaluée à 545 K€ en 2021, elle passerait à 150 K€ en 2022.
 
-● Les charges de sécurité sociale, de prévoyance, de retraite et les accessoires de pensions pour les sénateurs
+- Les charges de sécurité sociale, de prévoyance, de retraite et les accessoires de pensions pour les sénateurs
 
 Ce poste diminue de 1,17 %, selon une évolution parallèle à celle du poste « Indemnités ». Les caisses de régime autonome de sécurité sociale gèrent des régimes de base et complémentaires de retraite et d’assurance « maladie-maternité-décès » et prestations associées pour les sénateurs et le personnel. Dans le budget du Sénat, les caisses figurent uniquement au titre de la part employeur des cotisations versées (lignes 644, 645, 646, 647) et des accessoires de pension (649)[10].
 
-● Les aides à l’exercice du mandat parlementaire
+- Les aides à l’exercice du mandat parlementaire
 
 Ce poste (104,5 M€) est en hausse de 1,86 % par rapport au budget réparti 2021 (102,6 M€). Les principales dépenses sont la dotation versée à l’association pour la gestion des assistants de sénateurs (AGAS), les avances pour frais de mandat (AFM) des sénateurs, qui couvrent les frais en relation directe avec l’exercice du mandat, et les subventions aux groupes politiques, qui représentent respectivement, en 2022, 61,8 %, 26,7 % et 11,5 % de l’ensemble.
 
@@ -1254,7 +1254,7 @@ En application de l’article 99 ter du Règlement du Sénat, ces procédures pe
 
 ## 1.1.2. Les dépenses de personnel
 
-● Rémunérations
+- Rémunérations
 
 Les effectifs des personnels payés par le Sénat seraient de 1 114 fin 2022, dont 977 emplois budgétaires et 137 contractuels (73 CDI et 64 CDD). Ils seraient de 1 122 fin 2021.
 
@@ -1272,11 +1272,11 @@ Agents et contractuels employés par le Sénat (fin d’année)
 
 Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
 
-● Charges de sécurité sociale et de prévoyance
+- Charges de sécurité sociale et de prévoyance
 
 Les charges sociales relatives aux fonctionnaires diminueraient de 1,54 % et celles relatives au personnel contractuel augmenteraient de 8,32 %, du fait notamment des évolutions respectives de ces deux catégories de personnel.
 
-● Les autres charges de fonctionnement
+- Les autres charges de fonctionnement
 
 Elles figurent pour leur plus grande partie sous deux rubriques « travaux et services extérieurs » (compte 61) et « autres travaux et services extérieurs » (compte 62), qui regroupent des dépenses hétérogènes. Ainsi, le compte 61 comprend, d’une part, les dépenses principalement consacrées à l’immobilier (locations, services, charges locatives et de copropriété) et, d’autre part, des dépenses de « sous-traitance générale » utilisées notamment pour les prestations de services audiovisuels de captation et de retransmission des travaux parlementaires.
 
@@ -1291,7 +1291,7 @@ L’augmentation prévue en 2022 résulte essentiellement de celle  des  créd
 <!-- p. 44 -->
 <!-- entete-page: 44 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
-● Les achats
+- Les achats
 
 Le budget des achats pour 2022 (compte 60) est en baisse de 2,17 % à 4,74 M€. Les variations de ce compte sont imputables principalement au coût des fluides, des fournitures, des carburants, de l’entretien des véhicules et des dépenses d’impression liées à la séance.
 

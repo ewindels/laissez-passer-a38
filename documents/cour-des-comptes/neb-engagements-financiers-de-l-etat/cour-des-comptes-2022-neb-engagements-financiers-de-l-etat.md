@@ -1173,7 +1173,7 @@ ANNEXES
 
 #### Annexe n° 7. Dispositifs du développement international de l’économie française
 
-###### • Assurance-crédit
+###### Assurance-crédit
 
 L’assurance-crédit consiste à couvrir, à moyen ou à long terme, les exportateurs contre le risque d’interruption de leur contrat, et les banques contre le risque de non remboursement des crédits à l’exportation octroyés à un acheteur étranger public ou privé pour l’achat de biens ou de services français.
 
@@ -1181,16 +1181,16 @@ Les principaux risques au titre de l’assurance-crédit consistent en une augme
 
 L’assurance-crédit est un dispositif structurellement largement excédentaire, qui ne nécessite pas d’appel en garantie du P114.
 
-###### • Assurance prospection
+###### Assurance prospection
 
 L’assurance prospection a pour objet d’accompagner les actions de prospection commerciale des PME dans les pays étrangers, en indemnisant les dépenses liées à ces actions en cas d’échec total ou partiel de celles-ci. Cette procédure s’adresse aux entreprises implantées en France, ayant un chiffre d’affaires inférieur à 500 M€.
 
 Le résultat de l’assurance prospection dépend largement du calibrage du dispositif, qui a largement évolué au cours de la période récente (mise en œuvre de l’avance, montant du remboursement forfaitaire, délai du remboursement, etc.). La commercialisation de l’assurance prospection, produit distribuée en partie par le réseau de Bpifrance, est effectuée afin que le déficit du dispositif ne dépasse pas les crédits budgétaires fixés en LFI.
 
-###### • Garantie de change
+###### Garantie de change
 
 La garantie de change permet d’assurer les exportateurs contre la baisse éventuelle du cours des devises de facturation d’un contrat dont la signature et l’entrée en vigueur sont incertaines. Il s’agit d’un dispositif structurellement équilibré. Néanmoins, en fonction de l’évolution de la volatilité des taux de change, un léger déficit peut parfois être constaté en fin d’année. Dès lors, par prudence, 1 M€ de crédits sont prévus chaque année, sous forme de versement depuis le budget général.
 
-###### • Garanties du risque exportateur
+###### Garanties du risque exportateur
 
 La garantie du risque exportateur recouvre deux types de garanties : la garantie des cautions et la garantie des préfinancements. Le dispositif, qui vise notamment les PME, est également globalement équilibré, en dehors de sinistres particulièrement importants, qui peuvent conduire occasionnellement à dégrader son résultat.

@@ -4575,8 +4575,6 @@ Cette OB représente 65 % de l’OS et affiche une variation de +27 % par rappor
 
 - ajustement des crédits en cohérence avec le niveau des dépenses exécutées les années précédentes intégrant notamment la remontée des effectifs et le renforcement de l’activité de la FOT.
 
-•
-
 #### OB « Déplacement et transports »
 
 Cette OB augmente de 0,63 M€ (+5 %) par rapport à 2019 et regroupe trois types de dépenses :

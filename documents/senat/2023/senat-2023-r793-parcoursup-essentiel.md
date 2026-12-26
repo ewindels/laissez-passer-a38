@@ -216,23 +216,15 @@ Au regard de ces constats, le rapporteur estime urgent que l’État revoie les 
 
 Assurer un service public d’accompagnement à l’orientation au lycée adapté à la nouvelle organisation et à la maîtrise de Parcoursup, afin de répondre à l’évolution des besoins des lycéens, réduire les inégalités dans l’accès à l’accompagnement et améliorer le continuum bac -3/bac +3 :
 
-- Mieux former, outiller et doter les professeurs principaux pour accomplir leur mission
-
-d’orientation ;
+- Mieux former, outiller et doter les professeurs principaux pour accomplir leur mission d’orientation ;
 
 - Sanctuariser les 54 heures annuelles dédiées à l’accompagnement à l’orientation au lycée ;
 
-- Reconsidérer, au regard des besoins, les effectifs des autres professionnels intervenant dans
+- Reconsidérer, au regard des besoins, les effectifs des autres professionnels intervenant dans l’orientation (conseillers d’orientation, psychologues de l’éducation nationale, personnels des centres d’information et d’orientation …) ;
 
-l’orientation (conseillers d’orientation, psychologues de l’éducation nationale, personnels des centres d’information et d’orientation …) ;
+- Revoir l’organisation et la gestion du service public de l’orientation, en retravaillant sa dimension territoriale – notamment le rôle des différents acteurs locaux (région, rectorat, lycées, établissements d’enseignement supérieur…) –, la plus à même de répondre au plus près des attentes et des besoins ;
 
-- Revoir l’organisation et la gestion du service public de l’orientation, en retravaillant sa
-
-dimension territoriale – notamment le rôle des différents acteurs locaux (région, rectorat, lycées, établissements d’enseignement supérieur…) –, la plus à même de répondre au plus près des attentes et des besoins ;
-
-- Mettre à profit la période de latence de trois mois entre les épreuves de spécialité du
-
-baccalauréat et les épreuves finales pour préparer les lycéens à leur arrivée dans l’enseignement supérieur.
+- Mettre à profit la période de latence de trois mois entre les épreuves de spécialité du baccalauréat et les épreuves finales pour préparer les lycéens à leur arrivée dans l’enseignement supérieur.
 
 Commission de la culture, de l’éducation
 

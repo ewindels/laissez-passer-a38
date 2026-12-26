@@ -3810,9 +3810,7 @@ L’opération stratégique FAS est stable par rapport à 2014. Elle comprend :
 
 entraînement et qualification des forces permettant l’interopérabilité des forces avec celles de l’OTAN, fonctionnement des états-majors opérationnels et des agences (52,71 M€ en AE et 51,08 M€ en CP) et pensions (8 M€). Il est à noter, comme aux PLF 2013 et 2014, des mesures de réajustement, au sein des contributions, entre la part fonctionnement et la part équipement ;
 
-- 2,2 M€ de contributions françaises à l’Union européenne recouvrant le financement du centre satellitaire de l’UE
-
-(CSUE) de Torrejon (2,20 M€) et la participation française au centre de coordination des mouvements en Europe (MCCE) (0,02 M€) ;
+- 2,2 M€ de contributions françaises à l’Union européenne recouvrant le financement du centre satellitaire de l’UE (CSUE) de Torrejon (2,20 M€) et la participation française au centre de coordination des mouvements en Europe (MCCE) (0,02 M€) ;
 
 - 2,98 M€ de coopération régionale des forces de présence et de souveraineté. Le budget alloué est en hausse par rapport à 2014 afin de tenir compte, notamment, de la transformation des forces françaises au Gabon en pôle opérationnel de coopération – élément français au Gabon (POC-EFG) et de la création des Forces Françaises en Côte d’Ivoire (FFCI) ;
 
@@ -9537,9 +9535,7 @@ Il est prévu :
 <!-- p. 265 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 265 -->
 
-- les travaux préalables d’infrastructure sur de multiples sites pour l’installation de radars haute et moyenne altitude
-
-(HMA), de radars 2D ou 3 D, de radars d’atterrissage et pour le déplacement de moyens d’aide à la navigation (ILS) ;
+- les travaux préalables d’infrastructure sur de multiples sites pour l’installation de radars haute et moyenne altitude (HMA), de radars 2D ou 3 D, de radars d’atterrissage et pour le déplacement de moyens d’aide à la navigation (ILS) ;
 
 - l’installation d’un centre multi-missions (CMM) sur la base aérienne 118 de Mont-de-Marsan. III - DESCRIPTION TECHNIQUE
 

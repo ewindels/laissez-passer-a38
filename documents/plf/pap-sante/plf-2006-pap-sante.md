@@ -348,7 +348,7 @@ Action n°04 (2,33%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Le programme “Santé publique et prévention” (SPP) poursuit cinq finalités générales :
 
@@ -364,15 +364,15 @@ Le programme “Santé publique et prévention” (SPP) poursuit cinq finalités
 
 - réduire les inégalités de santé en réduisant les inégalités d’accès à la prévention.
 
-###### • Environnement dans lequel s’inscrit le programme
+###### Environnement dans lequel s’inscrit le programme
 
 Le programme s’articule avec d’autres missions ou programmes de l’Etat qui traitent également de la mise en œuvre des politiques de santé (travail, écologie et développement durable, enseignement scolaire, drogue et toxicomanie, lutte contre l’exclusion…), les actions organismes d’assurance maladie et certaines missions des collectivités territoriales. Ce programme implique également comme partenaires les professionnels de santé et les associations représentatives des usagers.
 
-###### • Acteurs et pilotage du programme
+###### Acteurs et pilotage du programme
 
 Le responsable du programme est le Directeur Général de la Santé mais les autres acteurs sont étroitement associés soit au sein de réunions bilatérales régulières avec la Caisse Nationale d’Assurance Maladie des Travailleurs Salariés (CNAMTS) et les autres directions du ministère, soit dans le cadre nouveau défini par la loi relative à la politique de santé publique du 9 août 2004 via notamment le Comité national de santé publique qui devrait se mettre en place au cours du second semestre 2005, les programmes régionaux de santé notamment et les Groupements Régionaux de Santé Publique (GRSP) qui devraient être opérationnels au début de l’année 2006, soit encore au moyen de protocoles (Education).
 
-###### • Modalités de gestion du programme
+###### Modalités de gestion du programme
 
 Le programme, se décompose en :
 
@@ -380,13 +380,13 @@ Le programme, se décompose en :
 
 - des BOP régionaux, dans chacune des 22 régions métropolitaines, des 4 départements et des 2 collectivités territoriales d’Outre-mer.
 
-###### • Opérateurs
+###### Opérateurs
 
 L’Institut National de Prévention et d’Éducation pour la Santé (INPES) et l’Institut National du Cancer (INCA) sont subventionnés à partir du BOP d’administration centrale.
 
 Au niveau déconcentré, les GRSP, créés par la loi relative à la politique de santé publique (LPSP), sont subventionnés à partir des BOP des Directions Régionales des Affaires sanitaires et Sociales (DRASS) .
 
-###### • Politique réglementaire
+###### Politique réglementaire
 
 La politique réglementaire est structurée par :
 
@@ -394,7 +394,7 @@ La politique réglementaire est structurée par :
 
 - la loi relative à la bioéthique, la loi du 4 mars 2002 et la loi relative aux droits des malades et à la fin de vie du 22 avril 2005.
 
-###### • Structuration en actions
+###### Structuration en actions
 
 Les constats mentionnés, en particulier par le Haut comité de la santé publique, quant au paradoxe de la santé en France, - une mortalité et une morbidité relativement élevées, notamment avant 65 ans malgré un système de soins des plus performants - relèvent au premier chef d’une politique de prévention. Ils montrent que les faiblesses de la situation française tiennent pour une grande part au déséquilibre entre soins et prévention, cette dernière n’ayant pas fait l’objet d’investissements et de développements suffisants. Ces faiblesses impliquent un besoin de renforcer les fonctions et instruments de pilotage de la politique de santé publique, besoin pris notamment en compte par la LPSP.
 
@@ -414,7 +414,7 @@ Cette politique s ‘inscrit dans une perspective de pluri-annualisation des act
 
 ##### Action n° 01 : Pilotage de la politique de santé publique
 
-###### • Les finalités propres de l’action
+###### Les finalités propres de l’action
 
 Cette action vise à structurer, rationaliser et mieux piloter les actions de santé publique. A cette fin, elle contribue à développer une culture de santé publique au sein de la population et des professionnels de santé et à mieux responsabiliser les citoyens et usagers du système de santé en les associant à la conception et à la mise en œuvre des actions de santé publique. Cette action recouvre toutes les fonctions “d’état-major” (conception, planification/programmation et suivi/évaluation) de la politique de santé publique et en particulier :
 
@@ -440,7 +440,7 @@ Cette action vise à structurer, rationaliser et mieux piloter les actions de sa
 
 - un certain nombre de fonctions support (distinctes des fonctions support assurées par la DAGPB).
 
-###### • Les partenaires et les opérateurs
+###### Les partenaires et les opérateurs
 
 En ne citant que les principaux :
 
@@ -464,7 +464,7 @@ En ne citant que les principaux :
 
 - les associations intervenant dans le champ de la prévention ou bien encore les syndicats professionnels.
 
-###### • Présentation du contenu de l’action
+###### Présentation du contenu de l’action
 
 ###### 1. Actions de partenariats et de soutien destinées à relayer la politique de santé publique
 
@@ -490,11 +490,11 @@ On peut citer parmi les développements en cours la mise en place d’un nouveau
 
 ##### Action n° 02 : Déterminants de santé
 
-###### • Les finalités propres de l’action.
+- Les finalités propres de l’action.
 
 Parmi les modes d’action retenus pour réduire la mortalité prématurée et la morbidité évitable, cette action a pour ambition de modifier les comportements individuels et collectifs des citoyens et d’agir sur leur environnement. Cette action recouvre en particulier les actions d’information et d’éducation portant sur la nutrition et les activités physiques, l’alcool, le tabac, les traumatismes par accident et violence (dont violence routière), les autres pratiques à risques (toxicomanie et risques associés), l’environnement dont le travail.
 
-###### • Présentation des partenaires et opérateurs.
+- Présentation des partenaires et opérateurs.
 
 Les actions de prévention et d’éducation pour la santé reposent sur :
 
@@ -516,11 +516,11 @@ Il s’agit de concevoir les orientations de santé publique dans le domaine des
 
 Cette sous-action regroupe les autres actions transverses aux déterminants et aux pathologies, qui comprennent les actions relatives aux inégalités sociales de santé dont celles des Programmes Régionaux d’Accès à la Prévention et aux Soins (PRAPS).
 
-###### • La politique réglementaire et fiscale
+###### La politique réglementaire et fiscale
 
 Le cadre législatif de cette action est fixé par le rapport annexé à la LPSP qui définit des objectifs propres à chaque déterminant de santé. Certains des déterminants de santé, comme le tabac, font l’objet d’un fort encadrement au niveau international en lien avec l’Organisation Mondiale de la Santé (OMS) et au niveau européen. Cette action s’inscrit dans un cadre juridique structuré (loi Evin de 1991 pour l’alcool et le tabac, loi de 1970 pour la toxicomanie) et est impactée par la politique fiscale s’agissant du tabac et, dans une moindre mesure pour l’alcool, pour les alcopops et autres premix2 par exemple.
 
-###### • Présentation du contenu de l’action
+###### Présentation du contenu de l’action
 
 Les déterminants de santé sont au nombre de six.
 
@@ -570,13 +570,13 @@ Des actions programmées sont engagées dans le cadre de la mise en place d’un
 
 ##### Action n° 03 : Pathologies à forte morbidité/mortalité
 
-###### • Les finalités propres de l’action
+###### Les finalités propres de l’action
 
 Pour diminuer la mortalité prématurée évitable et la morbidité évitable, cette action vise à renforcer la prévention et à différer la survenue des pathologies.
 
 - L’évolution du périmètre de l’action La loi du 13 août 2004 relative aux libertés et responsabilités locales stipule qu’un certain nombre d’actions de prévention sanitaire jusque-là exercées par les départements seront recentralisées à l’Etat à partir du 1er janvier 2006. Ces activités recouvrent d’une part les dépistages des cancers, d’autre part les activités de vaccinations, la lutte contre la tuberculose, la lèpre et les infections sexuellement transmissibles. Il a été laissé aux départements la possibilité de poursuivre ces activités en passant convention avec l’Etat (signature des conventions avant le 31 juillet 2005). A titre conservatoire et dans l’attente d’une connaissance exhaustive du choix des départements et des montants financiers en jeu, 89 millions d’euros sont inscrits à ce titre sur ce programme. Cette somme correspond à 50% du droit à compensation (activités de santé) établi en 1983 lors de la décentralisation de ces mêmes compétences et actualisé en valeur 2005. Ce montant couvre pour partie des crédits de rémunération des personnels pour le pilotage de ces politiques et des crédits de fonctionnement courant qui auront vocation à rejoindre le programme « Conduite et soutien des politiques sanitaires et sociales », lorsque les besoins en personnels seront précisément déterminés. Le transfert à l’Assurance maladie du financement des Centres d’Accueil et d’Accompagnement à la Réduction des risques pour Usagers de Drogues (CAARUD), qui ont été institués par la loi du 9 août 2004 relative à la politique de santé publique, modifie également le périmètre de l’action pour l’exercice budgétaire 2006.
 
-###### • Les partenaires et opérateurs.
+- Les partenaires et opérateurs.
 
 Concernant le cancer et le VIH/Sida, les principaux acteurs sont :
 
@@ -588,7 +588,7 @@ Concernant le cancer et le VIH/Sida, les principaux acteurs sont :
 
 - les associations, notamment celles disposant de structure nationale.
 
-###### • Présentation du contenu de l’action
+###### Présentation du contenu de l’action
 
 Les crédits consacrés par l’Etat aux pathologies sont concentrés sur la lutte contre le cancer et le SIDA. Cette concentration s’explique à la fois par l’importance et la nature de ces pathologies, par les modalités d’action retenues et par le stade d’avancement des programmes.
 
@@ -640,7 +640,7 @@ Cette sous-action repose sur l’amélioration de la connaissance de l’état d
 
 ##### Action n° 04 : Qualité de la vie et handicaps
 
-###### • Les finalités propres de l’action
+###### Les finalités propres de l’action
 
 Cette action recouvre les pathologies jugées à moindre mortalité qui s’inscrivent dans la durée. Il s’agit de réduire les risques de survenue de handicaps ou de réduire leur gravité sur la vie des personnes malades par des actions de prévention et une meilleure prise en charge.
 
@@ -648,11 +648,11 @@ Cette action recouvre les pathologies jugées à moindre mortalité qui s’insc
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 <!-- pied-page: 21 -->
 
-###### • La politique réglementaire et fiscale
+###### La politique réglementaire et fiscale
 
 La loi pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées de février 2005 a pour objet de garantir aux personnes handicapées une réelle égalité d’accès notamment aux soins. Ses dispositions d’application devraient permettre en particulier de mieux coordonner les actions menées pour améliorer la qualité de vie des personnes handicapées, pour prévenir ou réduire les effets des handicaps.
 
-###### • Présentation du contenu de l’action
+###### Présentation du contenu de l’action
 
 L’action se rapporte aux pathologies de l’enfance et à la périnatalité, aux pathologies de l’âge adulte et aux pathologies spécifiques du vieillissement.
 
@@ -2072,23 +2072,23 @@ Action n°03 (29,25%)
 
 ### Présentation du programme
 
-###### • Finalités générales du programme
+###### Finalités générales du programme
 
 Le présent programme a pour finalité d’adapter le système de soins à la demande, dans le respect des contraintes d’environnement juridique, économique et surtout sanitaire, à l’exclusion de l’amont (prévention et éducation à la santé) et du secteur médico-social. Il se propose donc d’améliorer la gestion des établissements et des personnels concourant à l’offre de soins, dans leurs différentes dimensions : administrative, économique, financière et de gestion des ressources humaines, d’optimiser la formation, aussi bien initiale que continue, des personnels de santé, d’encadrer leurs conditions d’exercice en liaison, le cas échéant, avec les instances professionnelles et de veiller à leur répartition harmonieuse tant en termes de compétences que sur le plan géographique.
 
-###### • Environnement
+###### Environnement
 
 La plus grande partie des actions menées au titre du programme sont financées sur le budget de l’assurance maladie, le budget de l’Etat n’intervenant que pour moins de 1 % du total des dépenses effectuées au titre de l’offre de soins. Par ailleurs, plusieurs domaines du programme ont des liens étroits avec d’autres programmes de la même mission (prévention, sécurité sanitaire, etc.). Enfin, on soulignera l’impact croissant de la dimension européenne dans la gestion des personnels de santé.
 
-###### • Pilotage
+###### Pilotage
 
 Le responsable du programme est le directeur de l’hospitalisation et de l’organisation des soins. La direction pilote est la direction de l’hospitalisation et de l’organisation des soins, dont les missions coïncident pour l’essentiel avec le programme.
 
-###### • Modalités de gestion du programme
+###### Modalités de gestion du programme
 
 Le pilotage général se fait au niveau central (cf. ci-dessus). La mise en œuvre se fait par les services déconcentrés et les acteurs énumérés ci-après.
 
-###### • Acteurs
+###### Acteurs
 
 Les services déconcentrés du ministère chargé de la santé (DDASS et DRASS) participent à la mise en œuvre de ce programme.
 
@@ -2096,11 +2096,11 @@ Les acteurs et partenaires du programme ont pour l’essentiel des objectifs com
 
 On remarquera que certains acteurs d’autres programmes de la même mission peuvent avoir une activité impactant le programme (Etablissement français du sang, Agence de biomédecine, Laboratoire français du fractionnement et des biotechnologies).
 
-###### • Politique réglementaire et fiscale
+###### Politique réglementaire et fiscale
 
 La réglementation constitue une partie importante de l’activité de l’administration centrale.
 
-###### • Structuration en actions
+###### Structuration en actions
 
 Deux actions de politiques publiques :
 
@@ -2318,9 +2318,9 @@ Sa convention constitutive sera signée au cours de l’année 2005.
 
 La société consacre une part importante du produit intérieur brut à son système de santé (10 % du PIB). Le présent programme a pour objectif de la faire bénéficier de l’offre de soins la meilleure possible, compte tenu de cette ressource. Garantir la meilleure offre de soins, c’est assurer d’une part une offre de soins de qualité, d’autre part, une offre de soins suffisante et répartie de manière à être accessible aux usagers, dans le cadre du respect des objectifs de dépense déterminés par le législateur. Ce constat fonde les deux actions de politique de santé du programme :
 
-· Garantir la qualité de l’offre de soins (action 1), ce qui implique d’assurer le bon niveau de formation, tant initiale que continue des professionnels de santé, d’optimiser l’organisation des soins, de garantir l’efficacité des mécanismes d’accréditation et d’évaluation, de s’adapter à l’évolution scientifique et technique, d’assurer la sécurité des patients lorsqu’ils reçoivent des soins.
+- Garantir la qualité de l’offre de soins (action 1), ce qui implique d’assurer le bon niveau de formation, tant initiale que continue des professionnels de santé, d’optimiser l’organisation des soins, de garantir l’efficacité des mécanismes d’accréditation et d’évaluation, de s’adapter à l’évolution scientifique et technique, d’assurer la sécurité des patients lorsqu’ils reçoivent des soins.
 
-· Garantir l’accessibilité de l’offre (action 2) c’est, d’une part, assurer que le niveau de l’offre de soins est adéquat par rapport aux besoins estimés de la population, d’autre part, que les usagers ont accès au système de soins dans des conditions satisfaisantes et des délais raisonnables, quelle que soit leur position sur le territoire national.
+- Garantir l’accessibilité de l’offre (action 2) c’est, d’une part, assurer que le niveau de l’offre de soins est adéquat par rapport aux besoins estimés de la population, d’autre part, que les usagers ont accès au système de soins dans des conditions satisfaisantes et des délais raisonnables, quelle que soit leur position sur le territoire national.
 
 L’objectif global du programme est de mettre en mesure le dispositif de soins, dans son acception la plus large, de répondre aux besoins de santé de la population, que ces besoins soient exprimés ou latents.
 
@@ -2965,7 +2965,7 @@ Action n°03 (3,21%)
 
 ### Présentation du programme
 
-###### • Présentation des finalités générales du programme
+###### Présentation des finalités générales du programme
 
 La drogue est aujourd’hui un problème majeur de santé publique et de sécurité, qui touche directement ou indirectement l’ensemble de la population française : en effet, aux dommages sanitaires et sociaux pour l’usager s’ajoutent des dommages pour autrui et la collectivité (accidents, violence, délinquance). La politique de lutte contre les drogues vise donc à réduire les consommations et à réduire l’offre en utilisant tous les leviers de l’action publique et en mobilisant tous les acteurs.
 
@@ -2977,13 +2977,13 @@ Ce plan, validé le 24 juillet 2004 par le Premier ministre, vise à donner une 
 
 Dans ce cadre, la MILDT, à qui le décret du 15 septembre 1999 confie le rôle d’animation et de coordination des actions des ministères compétents en matière de lutte contre la drogue et la toxicomanie, a pour ambition, à travers son propre programme, de susciter l’implication de chaque ministère dans la mise en œuvre du plan et de veiller à la cohérence des actions tant au niveau national qu’international. En effet, la MILDT n’a pas vocation à intervenir directement dans la mise en œuvre des différentes problématiques liées à la lutte contre la drogue mais à impulser et coordonner les différents intervenants du champ en leur donnant les outils nécessaires à la conduite de leurs actions.
 
-###### • Présentation de l’environnement dans lequel s’inscrit le programme
+- Présentation de l’environnement dans lequel s’inscrit le programme
 
 Ce programme, qui relève de la mission Santé, s’inscrit toutefois dans un environnement interministériel fort puisque la lutte contre la drogue implique une vingtaine de départements ministériels.
 
 Par ailleurs, il doit aussi mobiliser les collectivités locales et les associations autour des objectifs du plan gouvernemental, qui constitue le cadre de référence du programme.
 
-###### • Présentation du pilotage du programme
+###### Présentation du pilotage du programme
 
 Le responsable du programme est le Président de la MILDT, mission interministérielle rattachée au Premier ministre.
 
@@ -2991,7 +2991,7 @@ L’optimisation du maillage territorial de la MILDT et de son pilotage s’appu
 
 L’objectif du programme est aussi de conforter le pilotage local, en donnant aux chefs de projet la légitimité et les outils qui leur permettront d’être des relais efficaces de la politique nationale : ils devront coordonner les actions menées par les services déconcentrés et les traduire dans des plans territoriaux de lutte contre les drogues.
 
-###### • Opérateurs participant à la mise en œuvre globale du programme ou de plusieurs actions
+- Opérateurs participant à la mise en œuvre globale du programme ou de plusieurs actions
 
 Le programme s’appuie sur quatre opérateurs : il s’agit des trois groupements d’intérêt public (GIP) et de l’association Toxibase financés par les crédits du programme, l’objectif à terme étant de trouver des cofinancements avec d’autres partenaires publics:
 
@@ -3003,7 +3003,7 @@ Le programme s’appuie sur quatre opérateurs : il s’agit des trois groupemen
 
 - l’association Toxibase qui assure le pilotage technique du volet documentaire des CIRDD.
 
-###### • Présentation de la structuration en actions
+###### Présentation de la structuration en actions
 
 Le programme s’articule autour de trois actions prioritaires :
 
@@ -3021,7 +3021,7 @@ Le programme s’articule autour de trois actions prioritaires :
 
 ###### Introduction - Présentation stratégique :
 
-###### • Contexte
+###### Contexte
 
 La consommation de substances psychoactives est aujourd’hui un phénomène massif et multifactoriel, chaque produit ayant ses propres usagers et ses codes de consommation.
 
@@ -3035,7 +3035,7 @@ S’agissant du tabac, la moitié des jeunes de 18 ans fument, tandis que la non
 
 Par ailleurs, selon le rapport KOPP publié en 2001, le coût social total des drogues en France (alcool, tabac, drogues illicites) est estimé à 33 milliards d’€, soit une dépense par habitant de 566 € ou environ 2,7 % du PIB. Le coût social représente notamment les pertes de productivité (accidents, arrêt de travail…), les dépenses de santé, les dépenses de prévention et de recherche et les dépenses afférentes à l’activité des forces de police et de gendarmerie et des agents de la direction générale des douanes et des droits indirects, chargés d’assurer le respect de la loi.
 
-###### • L’objectif général d’impact
+###### L’objectif général d’impact
 
 Dans ce contexte, le nouveau plan gouvernemental vise à faire reculer la consommation des produits psychoactifs en mettant l’accent sur la spécificité de chacun de ces produits et en privilégiant les jeunes générations. Il vise aussi, parallèlement, à réduire l’offre par une efficacité accrue de la lutte contre les trafics.
 
@@ -3045,7 +3045,7 @@ Il s’agit de proposer une véritable politique de prévention, de faire évolu
 
 Cette politique passe par le renforcement de la coordination interministérielle et des leviers transversaux d’action.
 
-###### • Les objectifs du programme drogue et toxicomanie
+###### Les objectifs du programme drogue et toxicomanie
 
 La définition d’un nouveau plan ambitieux de lutte contre les drogues illicites, le tabac et l’alcool implique une meilleure articulation entre les différents volets (prévention, soin, ordre public).
 
@@ -3059,7 +3059,7 @@ Le programme drogue et toxicomanie piloté par la MILDT s’inscrit dans cet obj
 
 ##### Action n° 01 : Coordination interministérielle des volets préventif, sanitaire et répressif
 
-###### • Finalités propres de l’action
+###### Finalités propres de l’action
 
 Afin de mieux articuler les trois approches de la lutte contre la drogue et de dépasser les cloisonnements et les diversités des cultures au sein des administrations, la MILDT impulsera et coordonnera la réflexion des acteurs publics en leur donnant au niveau national et déconcentré les outils interministériels nécessaires à la conduite d’une politique cohérente et lisible.
 
@@ -3067,7 +3067,7 @@ Afin de mieux articuler les trois approches de la lutte contre la drogue et de d
 
 La MILDT s’appuiera pour la mise en œuvre de cette action sur ses trois GIP, qu’elle finance en quasi-totalité et qui sont administrés par un conseil d’administration interministériel : le GIP de téléphonie DATIS pour les actions de prévention et de rappel de la loi, l’OFDT pour l’observation des évolutions des consommations et l’évaluation régulière des actions menées dans le cadre du plan, le CIFAD pour la diffusion des pratiques de lutte contre le trafic dans une zone géographique prioritaire. Elle s’appuie également sur l’association Toxibase pour constituer un réseau documentaire interministériel de haut niveau.
 
-###### • Principales activités
+###### Principales activités
 
 ###### -Coordination et pilotage national
 
@@ -3204,7 +3204,7 @@ Sources des données : Rapport d’activité des chefs de projet.
 
 ##### Action n° 02 : Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi
 
-###### • Finalités propres de l’action
+###### Finalités propres de l’action
 
 La MILDT n’a pas vocation à pérenniser sur son programme les dispositifs qui relèvent de la compétence des ministères.
 
@@ -3212,15 +3212,15 @@ En revanche, son programme doit lui permettre d’expérimenter sur quelques sit
 
 Si l’évaluation se révèle positive, le programme prévoit que les ministères ou organismes concernés sont invités à reprendre les dispositifs jugés pertinents et à les inclure dans leurs propres dispositifs.
 
-###### • Présentation des partenaires (et des co-financeurs)
+###### Présentation des partenaires (et des co-financeurs)
 
 Les partenaires et co-financeurs de l’action peuvent être, pendant la période de l’expérimentation, le réseau associatif, les organisations professionnelles, les collectivités, puis les ministères, les chefs de projet, l’assurance maladie, etc...
 
-###### • Opérateurs participant à la mise en œuvre de l’action
+###### Opérateurs participant à la mise en œuvre de l’action
 
 Le GIP DATIS pour les dispositifs partenariaux de prévention ; le GIP OFDT pour l’aide méthodologique à l’évaluation des actions expérimentales menées.
 
-###### • Principales activités
+###### Principales activités
 
 ###### -Prévention
 

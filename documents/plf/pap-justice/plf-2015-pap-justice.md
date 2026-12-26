@@ -4927,7 +4927,9 @@ Source des données :
 
 - Pour les dépenses recouvrables de l’année n – 1 :
 
-○ en matières civile et administrative : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / état statistique consolidé des dépenses ; ○ en matière d’assistance de partie civile : UNCA / Aide à l’intervention de l’avocat  / Descriptif synthétique des données ; ○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : Restitution « INF-BUD-05 : Comparaison détaillée programmation / exécution en dépense en AE/CP » de l’application CHORUS. Mode de calcul : Rapport du montant des titres validés dans CHORUS pour transmission aux DDFIP ou DRFIP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
+- en matières civile et administrative : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA) / état statistique consolidé des dépenses ;
+- en matière d’assistance de partie civile : UNCA / Aide à l’intervention de l’avocat / Descriptif synthétique des données ;
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : Restitution « INF-BUD-05 : Comparaison détaillée programmation / exécution en dépense en AE/CP » de l’application CHORUS. Mode de calcul : Rapport du montant des titres validés dans CHORUS pour transmission aux DDFIP ou DRFIP l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et CHORUS.
 
 <!-- p. 166 -->
 <!-- entete-page: 166 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
@@ -5473,7 +5475,7 @@ Les crédits serviront :
 
 - à une contribution au fonds interministériel de prévention de la délinquance pour un montant de 0,3 M€, – au renouvellement, pour un an, des conventions d’objectifs conclues par le ministère de la Justice avec les fédérations et les associations nationales
 
-○ qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou à des groupes de travail chargés de faire des propositions d’amélioration de la situation des victimes, ○ ou qui animent des réseaux locaux d’associations, ○ ou qui participent à des travaux de réflexion sur le droit pénal et sur les victimes, ○ ou qui interviennent dans des domaines spécifiques (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.).
+- qui participent à des instances de concertation comme le conseil national de l’aide aux victimes ou à des groupes de travail chargés de faire des propositions d’amélioration de la situation des victimes, ○ ou qui animent des réseaux locaux d’associations, ○ ou qui participent à des travaux de réflexion sur le droit pénal et sur les victimes, ○ ou qui interviennent dans des domaines spécifiques (ex : violence routière, violences faites aux femmes, discriminations, justice restaurative, etc.).
 
 - à des actions de modernisation de la politique d’aide aux victimes, y compris dans le domaine de la communication (communication sur les dispositifs existants, sur la justice restaurative, etc.).
 

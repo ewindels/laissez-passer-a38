@@ -509,19 +509,19 @@ Concernant les femmes, hormis pour l’usage illicite de stupéfiants et l’occ
 
 liées aux stupéfiants, cela pourrait s’expliquer par des différences de comportements : les femmes auraient des usages moins visibles que les hommes (Obradovic et Beck, 2013).
 
-## • Défenseur des droits, « Amendes, évictions, contrôles : la gestion des « indésirables » par la police en région parisienne », Éclairages, avril 2025.
+- Défenseur des droits, « Amendes, évictions, contrôles : la gestion des « indésirables » par la police en région parisienne », Éclairages, avril 2025.
 
-## • Fumat V. et al, « Amendes forfaitaires délictuelles pour usage de stupéfiants : premiers éléments d’évaluation », Document de travail, n° 2, SSMSI, mars 2022.
+- Fumat V. et al, « Amendes forfaitaires délictuelles pour usage de stupéfiants : premiers éléments d’évaluation », Document de travail, n° 2, SSMSI, mars 2022.
 
-## • Obradovic I., Beck F., « Jeunes femmes sous influence », Travail, Genre-et-Societes, 2013.
+- Obradovic I., Beck F., « Jeunes femmes sous influence », Travail, Genre-et-Societes, 2013.
 
-## • OFDT, « Les drogues à 17 ans. Analyse de l’enquête ESCAPAD 2022 », Tendances, n° 155, mars 2023.
+- OFDT, « Les drogues à 17 ans. Analyse de l’enquête ESCAPAD 2022 », Tendances, n° 155, mars 2023.
 
-## • Salembier L., « Les bases statistiques du SSMSI sur la délinquance enregistrée », Interstats Méthode, n° 26, mai 2024.
+- Salembier L., « Les bases statistiques du SSMSI sur la délinquance enregistrée », Interstats Méthode, n° 26, mai 2024.
 
-## • SSMSI, « Insécurité et délinquance en 2024 : bilan statistique, Interstats Références, SSMSI, juin 2024.
+- SSMSI, « Insécurité et délinquance en 2024 : bilan statistique, Interstats Références, SSMSI, juin 2024.
 
-## • SSMSI, « Insécurité et délinquance en 2021 : bilan statistique », Interstats Références, SSMSI, juin 2022.
+- SSMSI, « Insécurité et délinquance en 2021 : bilan statistique », Interstats Références, SSMSI, juin 2022.
 
 ##### Les données des tableaux, cartes et graphiques associés à cette étude, ainsi que des données complémentaires sont disponibles sur Interstats, le site internet du SSMSI : www.interieur.gouv.fr/interstats
 

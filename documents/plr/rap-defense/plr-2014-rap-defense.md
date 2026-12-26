@@ -6360,7 +6360,7 @@ OB « EPM matériel terrestre »   hors Leclerc : L’écart constaté en AE (16
 
 - 8,1 M€ d’engagements complémentaires visant à améliorer la disponibilité technique opérationnelle des parcs de matériels de l’activité « moyens multifonctions » (lots de déploiements, pneus, piles et batteries) ;
 
-– 22,7 M€ transférés en gestion de l’activité « EPM matériel terrestre : Leclerc » qui ont permis de passer des engagements complémentaires (achats de rechanges) visant à améliorer la disponibilité technique opérationnelle des parcs de matériels des activités « soutien opérationnel » et « appuis ». – S’agissant des paiements, les écarts de consommation (81,6 M€) s’expliquent par les dépenses supplémentaires effectuées au titre des opérations extérieures (68 M€) et dans le cadre des opérations différées de remise en condition des matériels terrestres d’ancienne génération (13,6 M€).
+- 22,7 M€ transférés en gestion de l’activité « EPM matériel terrestre : Leclerc » qui ont permis de passer des engagements complémentaires (achats de rechanges) visant à améliorer la disponibilité technique opérationnelle des parcs de matériels des activités « soutien opérationnel » et « appuis ». – S’agissant des paiements, les écarts de consommation (81,6 M€) s’expliquent par les dépenses supplémentaires effectuées au titre des opérations extérieures (68 M€) et dans le cadre des opérations différées de remise en condition des matériels terrestres d’ancienne génération (13,6 M€).
 
 OB « EPM munitions terrestres »   : Aucune consommation de crédits budgétaires n’est à mentionner en raison de leur transfert, en entrée de gestion, sur l’activité « démantèlement munitions terrestres » relevant de l’OB « démantèlement milieu terrestre ».
 
@@ -7388,7 +7388,7 @@ L’exécution 2014 est inférieure à la prévision (-33,7 M€ en AE et -29,6 
 
 - l’obligation de contraindre certains investissements en matériels techniques pour privilégier les besoins liés à l’activité médicale ;
 
-– une distorsion entre programmation et exécution pour la maintenance et la mise à niveau des équipements acquis dans le cadre du plan d’équipements opérationnels et des unités médicales opérationnelles : programmées sur l’opération stratégique « EAC », elles ont été exécutées sur l’opération stratégique « FAS » (1,4 M€) pour l’acquisition d’ambulances. –
+- une distorsion entre programmation et exécution pour la maintenance et la mise à niveau des équipements acquis dans le cadre du plan d’équipements opérationnels et des unités médicales opérationnelles : programmées sur l’opération stratégique « EAC », elles ont été exécutées sur l’opération stratégique « FAS » (1,4 M€) pour l’acquisition d’ambulances. –
 
 ### FONDS DE CONCOURS, ATTRIBUTIONS DE PRODUITS
 

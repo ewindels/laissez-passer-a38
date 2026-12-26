@@ -566,25 +566,15 @@ Pour la Cour nationale du droit d’asile et la Commission du contentieux du sta
 
 Mode de calcul :
 
-- le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs correspond à la part des décisions des cours administratives
+- le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs correspond à la part des décisions des cours administratives d’appel, rendues sur des recours contre les décisions des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
-d’appel, rendues sur des recours contre les décisions des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
+- le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
 
-- le taux d’annulation par le Conseil d’État des arrêts des cours administratives d’appel correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en
+- le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
-cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant.
+- le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
 
-- le taux d’annulation par le Conseil d’État des jugements des tribunaux administratifs correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en
-
-cassation dirigés contre les jugements et ordonnances des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
-
-- le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile correspond à la part des décisions du Conseil d’État, rendues sur des pourvois
-
-en cassation dirigés contre les décisions de la Cour nationale du droit d’asile, donnant une satisfaction partielle ou totale au requérant.
-
-- le taux d’annulation par le Conseil d’État des décisions du Tribunal du stationnement payant correspond à la part des décisions du Conseil d’État, rendues sur des
-
-pourvois en cassation dirigés contre les décisions du Tribunal du stationnement payant, donnant une satisfaction partielle ou totale au requérant.
+- le taux d’annulation par le Conseil d’État des décisions du Tribunal du stationnement payant correspond à la part des décisions du Conseil d’État, rendues sur des pourvois en cassation dirigés contre les décisions du Tribunal du stationnement payant, donnant une satisfaction partielle ou totale au requérant.
 
 ##### JUSTIFICATION DES CIBLES
 

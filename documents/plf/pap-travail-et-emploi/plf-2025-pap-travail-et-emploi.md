@@ -1527,13 +1527,13 @@ Cette action regroupe les dépenses d’intervention liées aux allocations vers
 
 Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui ne peuvent bénéficier du régime d’assurance chômage. Elles sont intégralement financées par une dotation de l’État versée à France Travail, depuis la suppression à partir de l’exercice 2018 du Fonds de solidarité et de la contribution exceptionnelle de solidarité dont ce dernier assurait la collecte.
 
-##### ● (A) Allocation de solidarité spécifique (ASS)
+##### (A) Allocation de solidarité spécifique (ASS)
 
 L’ASS est versée aux allocataires de l’allocation d’aide au retour à l’emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d’activité salariée, ressources, etc.).
 
-● (B) Allocation équivalent retraite (AER) La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
+- (B) Allocation équivalent retraite (AER) La loi de finances initiale pour 2002 a institué, sous conditions de ressources, l’allocation équivalent retraite (AER) qui garantit un niveau minimum de ressources aux demandeurs d’emploi qui ne peuvent percevoir leur pension de retraite, faute d’avoir 60 ans, alors qu’ils ont validé 160 trimestres au titre de l’assurance vieillesse. La loi de finances pour 2009 a supprimé la possibilité d’ouvrir de nouveaux droits à l’AER, mais le stock de bénéficiaires continue d’être pris en charge par l’État.
 
-● (C) Allocation de solidarité spécifique formation (ASS-F) L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
+- (C) Allocation de solidarité spécifique formation (ASS-F) L’Allocation de solidarité spécifique-formation (ASS-F) est versée :
 
 - aux bénéficiaires de l’ASS qui suivent une formation inscrite dans leur projet personnalisé d’accès à l’emploi (PPAE) et ne peuvent bénéficier d’aucune autre rémunération de formation ;
 
@@ -1542,11 +1542,11 @@ L’ASS est versée aux allocataires de l’allocation d’aide au retour à l�
 <!-- p. 45 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
-##### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 L’ASS-ACCRE permet aux bénéficiaires de l’ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de douze mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
-##### ● (E) Allocation fonds intermittents
+##### (E) Allocation fonds intermittents
 
 Le dispositif d’indemnisation des intermittents du spectacle comprend en 2025 :
 
@@ -1858,11 +1858,11 @@ Le Pacte d’ambition pour l’IAE de 2019 prévoit également des innovations p
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-##### ► Les ACI et les EI en milieu pénitentiaire
+##### Les ACI et les EI en milieu pénitentiaire
 
 Les ACI et les EI peuvent s’implanter dans les établissements pénitentiaires afin de proposer un parcours d’insertion associant mise en situation de travail et actions d’accompagnement social et professionnel aux personnes détenues ayant signé un acte d’engagement. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-##### ► Les contrats de professionnalisation inclusion
+##### Les contrats de professionnalisation inclusion
 
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d’une aide État/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
@@ -1943,7 +1943,7 @@ Les porteurs du projet (CAARUD en grande majorité et CSAPA ou autres associatio
 
 Ce programme bénéficiera d’une dotation de 2,7 M€ en autorisations d’engagement et crédits de paiements en 2025.
 
-##### ► Le fonds de développement de l’inclusion (FDI)
+##### Le fonds de développement de l’inclusion (FDI)
 
 Le FDI a vocation à soutenir la professionnalisation des structures dans la continuité des travaux de concertation avec le secteur et en lien avec les programmes issus de la Stratégie pauvreté. Le soutien des programmes SEVE Emploi, CVG et TAPAJ a en effet été renouvelé en 2023 et 2024 afin de poursuivre leur essaimage, mais aussi de diffuser les bonnes pratiques et les enseignements de ces programmes à l’ensemble des structures de l’IAE. Les finalités sont d’aller chercher les publics les plus éloignés de l’emploi à l’instar de CVG et TAPAJ et de renforcer les sorties en emploi durable via la médiation avec les entreprises à l’instar de SEVE Emploi. Les pistes envisagées en ce sens sont le développement de label spécifique afin de valoriser le travail des SIAE selon différents critères inspirés des composantes des trois programmes (ciblage des plus éloignés, formation des permanents, mutualisation des ressources, qualité de l’accompagnement, culture de la médiation à l’entreprise etc.) et le soutien financier des SIAE s’engageant dans les changements attendus de pratiques et de missions des salariés permanents.
 
@@ -1984,7 +1984,7 @@ Le financement des mesures en faveur de l’emploi des personnes handicapées s�
 
 - les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des travailleurs handicapés et aides individuelles) pour un montant de 4 M€ en autorisations d’engagement et en crédits de paiement ;
 
-##### ● L’aide au poste dans les entreprises adaptées (EA)
+##### L’aide au poste dans les entreprises adaptées (EA)
 
 Le montant des crédits inscrits en projet de loi de finances pour financer les aides au poste des entreprises adaptées s’élèvent à 591,1 M€ en AE, dont 81,5 M€ relèvent d’un ajustement technique ayant pour objectif de mieux tenir compte du rythme des décaissements effectifs (alors que le montant des autorisations d’engagement était fixé à due concurrence des besoins en crédits de paiement anticipés pour l’année considérée, il s’agit désormais de tenir compte des sommes dues sur l’intégralité de la durée de vie du contrat - une partie des autorisations d’engagement de l’année N ne donnant lieu à décaissement qu’au cours de l’année N+1). Le montant affecté au financement de la politique publique, au titre de l’exercice 2025, est donc de 509,6 M€ en autorisations d’engagement et 503,8 M€ en crédits de paiement.
 
@@ -2039,7 +2039,7 @@ Cette enveloppe de 471,8 M€ de crédits de paiement se répartit entre 421,8 M
 
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-##### ● Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
+- Les programmes régionaux pour l’insertion des travailleurs handicapés (PRITH)
 
 Cette ligne budgétaire est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 

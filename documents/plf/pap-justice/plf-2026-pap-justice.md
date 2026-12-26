@@ -5024,7 +5024,7 @@ La mission de la PJJ repose sur l’individualisation de la prise en charge et l
 
 Un bilan de la réforme a été réalisé en 2023. S’il est globalement positif, une évolution des pratiques professionnelles reste d’actualité.
 
-##### • Consolider l’action de la PJJ en protection de l’enfance
+##### Consolider l’action de la PJJ en protection de l’enfance
 
 La DPJJ occupe un rôle essentiel dans la politique de protection de l’enfance, en partenariat avec les conseils départementaux qui en sont les chefs de file. La similarité des publics rend nécessaire une articulation étroite pour garantir la continuité des parcours, et faciliter la réversibilité des prises en charge pénales et civiles.
 
@@ -5032,11 +5032,11 @@ La DPJJ participe à ce titre aux instances de prévention de la délinquance et
 
 Plus largement, alors que la politique publique de la protection de l’enfance est confrontée à des difficultés majeures, et que sa refondation représente un défi collectif, la DPJJ est déterminée à y prendre toute sa part.
 
-##### • Renforcer le pilotage de la complémentarité avec le SAH
+##### Renforcer le pilotage de la complémentarité avec le SAH
 
 En complément de son réseau, la protection judiciaire de la jeunesse s’appuie sur le secteur associatif habilité (SAH) pour accroître son offre et ses capacités d’évaluation des situations civiles. Pour faciliter l’articulation des services, garantir une prise en charge de qualité, allouer les financements nécessaires et en contrôler l’utilisation, la PJJ conduit un dialogue constant avec les fédérations associatives. À cet effet, la charte d’engagements réciproques, conclue au plan national entre la DPJJ et les fédérations en 2023, se décline à présent dans les territoires.
 
-##### • Accroître la visibilité de l’action de la PJJ
+##### Accroître la visibilité de l’action de la PJJ
 
 L’action conduite par la PJJ reste assez méconnue de ses grands partenaires institutionnels et, plus encore, des citoyens. Une stratégie de communication renforcée permettra d’améliorer la visibilité du travail des professionnels engagés sur le terrain, de rendre l’action plus lisible, et de renforcer sa crédibilité.
 
@@ -5044,11 +5044,11 @@ L’action conduite par la PJJ reste assez méconnue de ses grands partenaires i
 
 - Adapter les pratiques de milieu ouvert aux exigences du CJPM Le milieu ouvert garantit la cohérence du suivi du mineur par la désignation d’un éducateur référent, présent tout au long de son parcours et en lien avec tous les acteurs de son environnement. Les professionnels du milieu ouvert sont en première ligne dans la mise en œuvre du CJPM, qui a profondément transformé leurs pratiques professionnelles. En 2024-2025, la DPJJ a engagé une réflexion approfondie « Repenser le Milieu Ouvert (RMO) à l’aune du CJPM » avec le concours de la direction interministérielle de la transformation publique (DITP). Le diagnostic a mis en lumière l’accroissement de la charge de travail des professionnels en milieu ouvert et la direction travaille pour 2026 aux modalités de renforcement de ces services.
 
-##### • Garantir un placement judiciaire sans rupture
+##### Garantir un placement judiciaire sans rupture
 
 À l’issue des États généraux du placement, clôturés en 2022, la DPJJ a engagé un plan d’action visant à améliorer l’offre de placement pénal, et garantir un cadre sécurisé pour les mineurs et les professionnels. Celui-ci prévoit une meilleure préparation des orientations et un assouplissement du fonctionnement des structures. L’expérimentation d’un nouveau modèle d’établissement et la redéfinition du travail de nuit ont été amorcés en 2024. La construction de structures d’hébergement, et notamment de centres éducatifs fermés, se poursuit pour renforcer le maillage territorial. Un bilan à mi-parcours du plan d’action placement sera réalisé fin 2025.
 
-##### • Garantir l’insertion scolaire et professionnelles des jeunes suivis
+- Garantir l’insertion scolaire et professionnelles des jeunes suivis
 
 La réinsertion des mineurs suivis est un des leviers essentiels de sortie de la délinquance et l’une des missions prioritaires de la PJJ. Un plan d’action national dédié à l’insertion a été formalisé en 2022 pour renforcer les dispositifs existants.
 
@@ -9689,9 +9689,7 @@ Autres emplois en fonction dans l’opérateur :
 
 - rémunérés par l'État par d’autres programmes
 
-- rémunérés par d'autres collectivités ou organismes
-
-(1) LFI et LFR le cas échéant
+- rémunérés par d'autres collectivités ou organismes (1) LFI et LFR le cas échéant
 
 Le plafond d’emplois de l’AGRASC reste stable en PLF 2026 à hauteur de 69 ETPT.
 

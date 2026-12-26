@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1486,11 +1489,11 @@ La catégorie « Autres variations des dépenses de personnel » d'un montant de
 
 - l'économie prévue en 2018 par l‘instauration d’un jour de carence pour un montant de -7,4 M€.
 
-● GIPA - Mesures bas salaires
+- GIPA - Mesures bas salaires
 
 En raison des revalorisations indiciaires prévues dans le cadre du protocole PPCR, il n’est prévu aucun versement en 2018 au titre de la garantie individuelle de pouvoir d’achat (décret n°2008-539 du 6 juin 2008), ni au titre des mesures bas salaires.
 
-● Glissement Vieillesse - Technicité (GVT)
+- Glissement Vieillesse - Technicité (GVT)
 
 Le GVT positif est déterminé par la comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point d’indice et aux mesures catégorielles.
 
@@ -5551,7 +5554,7 @@ Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécuri
 
 - le développement de la formation en matière de gestion de crises nucléaires, en particulier avec la montée en puissance du centre national civil et militaire de formation et d’entraînement aux événements NRBC-E ;
 
-### • la poursuite de l’équipement des départements en système d’alerte et d’information de la population (SAIP), en remplacement de l’actuel réseau national d’alerte (RNA). L’effort sera particulièrement marqué en
+- la poursuite de l’équipement des départements en système d’alerte et d’information de la population (SAIP), en remplacement de l’actuel réseau national d’alerte (RNA). L’effort sera particulièrement marqué en
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 151 -->
@@ -5568,13 +5571,13 @@ Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécuri
 
 ### Au titre de sa mission de gestion des crises et des post-crises, la DGSCGC :
 
-### • accentue son travail d’animation interministérielle de la cellule interministérielle de crise , lorsqu’elle est activée par le Premier ministre au sein du centre de crise Beauvau, pour la gestion des crises majeures ;
+- accentue son travail d’animation interministérielle de la cellule interministérielle de crise , lorsqu’elle est activée par le Premier ministre au sein du centre de crise Beauvau, pour la gestion des crises majeures ;
 
 - développe l’outil i-CatNat permettant la dématérialisation des procédures de reconnaissance de l’état de catastrophe naturel qui constituera un gain significatif en efficience pour l’ensemble des acteurs concernés : communes, préfectures, DGSCGC et autres départements ministériels.
 
 ### L’année 2018 sera consacrée à renforcer l’organisation, la préparation et la mise en œuvre des moyens nationaux d’intervention de la sécurité civile en poursuivant leur modernisation. Il s’agira :
 
-### • de renouveler la flotte d’avions avec la commande de 6 appareils de type « multi-rôles » (bombardier d'eau et transport) dont la livraison sera échelonnée entre 2019 et 2022 ;
+- de renouveler la flotte d’avions avec la commande de 6 appareils de type « multi-rôles » (bombardier d'eau et transport) dont la livraison sera échelonnée entre 2019 et 2022 ;
 
 - d’adapter leurs capacités à répondre à l’évolution des menaces et des risques auxquels ils doivent faire face tout particulièrement les attentats terroristes avec tuerie de masse, les conséquences du changement climatique et l’ampleur des mouvements migratoires ;
 
@@ -5597,11 +5600,11 @@ La DGSCGC définit et soutient l’action des sapeurs-pompiers et des acteurs de
 
 - diversifier les parcours professionnels, par l’organisation de mobilités et de passerelles vers l’ensemble de la fonction publique. Elle prévoit l’adaptation du cadre de formation et de qualification de ces cadres supérieurs ;
 
-### • organiser un concours et un examen professionnel de colonel, consacrant ainsi, de façon concrète, la création d'une catégorie de cadre supérieur.
+- organiser un concours et un examen professionnel de colonel, consacrant ainsi, de façon concrète, la création d'une catégorie de cadre supérieur.
 
 ### S’agissant des sapeurs-pompiers volontaires, l’année 2018 sera l’occasion de :
 
-### • continuer à assurer la participation de l’État aux pensions (RISP) et prestations rattachées (NPFR), indemnités aux sapeurs-pompiers volontaires (SPV) et dépenses de personnels mobilisés.
+- continuer à assurer la participation de l’État aux pensions (RISP) et prestations rattachées (NPFR), indemnités aux sapeurs-pompiers volontaires (SPV) et dépenses de personnels mobilisés.
 
 - poursuivre la déclinaison des 25 mesures du plan national d’actions pour le volontariat validé en 2013 en accompagnant les SDIS dans la déclinaison territoriale de cette dynamique, que ce soit au travers du financement d'une campagne nationale de communication ou par l'édiction de nouvelles règles en faveur des SPV (accès au compte engagement citoyen, prise en compte de l'engagement dans le cursus universitaire, politique d'accès au logement social, rénovation du dispositif de prime de reconnaissance). Les efforts de mobilisation engagés depuis 2014 ont conduit à une augmentation du nombre de sapeurs-pompiers volontaires (193 000 en 2013 contre 196 000 en 2016). Ils seront maintenus en 2018.
 

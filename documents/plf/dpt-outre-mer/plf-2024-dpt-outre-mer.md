@@ -199,9 +199,9 @@ Le document de politique transversale des outre-mer reflète l’ensemble des po
 
 Le ministère chargé des outre-mer contribue, au-delà de la gestion de ses propres crédits ministériels, à l’impulsion, la définition, la coordination et l’évaluation des politiques de l’État, en diffusant un véritable « réflexe outre-mer », dans l’ensemble des ministères sectoriels. Ce document de politique transversale poursuit ainsi un double objectif :
 
-##### • décrire les grands axes de la politique transversale de l’État en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
+- décrire les grands axes de la politique transversale de l’État en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
 
-##### • présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
+- présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
 
 ##### Les crédits inscrits dans ce document singulier ne traduisent pas le « coût des outre-mer », mais la mise en œuvre budgétaire des politiques publiques conduites par l’État.
 
@@ -222,15 +222,15 @@ Depuis 2023, le ministère chargé des outre-mer a décidé de recentrer la part
 
 - impôt sur le revenu : réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d’outre-mer ; réduction, dans la limite d’un certain montant, pour les contribuables des DROM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et La Réunion ; 40 % en Guyane et à Mayotte) ;
 
-##### • impôt sur les sociétés : un nouveau dispositif de défiscalisation s’applique aux investissements productifs et aux investissements dans le secteur du logement locatif réalisés par des entreprises soumises à l’impôt sur les sociétés à compter du 1er janvier 2022 ;
+- impôt sur les sociétés : un nouveau dispositif de défiscalisation s’applique aux investissements productifs et aux investissements dans le secteur du logement locatif réalisés par des entreprises soumises à l’impôt sur les sociétés à compter du 1er janvier 2022 ;
 
-##### • non applicabilité provisoire de la TVA en Guyane et à Mayotte ;
+- non applicabilité provisoire de la TVA en Guyane et à Mayotte ;
 
-##### • TVA - régime des départements de la Guadeloupe, de la Martinique et de La Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
+- TVA - régime des départements de la Guadeloupe, de la Martinique et de La Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
 
-##### • TVA - régime particulier des départements d’outre-mer avec une déductibilité de la taxe afférente à certains produits exonérés ;
+- TVA - régime particulier des départements d’outre-mer avec une déductibilité de la taxe afférente à certains produits exonérés ;
 
-##### • dans les DROM, certains dispositifs nationaux sont adaptés, voire remplacés par des mesures applicables uniquement au plan local pour tenir compte des spécificités souvent héritées de l’histoire particulière de ces régions. C’est le cas de l’accise sur les énergies, entrée en vigueur le 1er janvier 2022 et qui, divisée en cinq fractions, remplace les anciennes taxes intérieures de consommation.
+- dans les DROM, certains dispositifs nationaux sont adaptés, voire remplacés par des mesures applicables uniquement au plan local pour tenir compte des spécificités souvent héritées de l’histoire particulière de ces régions. C’est le cas de l’accise sur les énergies, entrée en vigueur le 1er janvier 2022 et qui, divisée en cinq fractions, remplace les anciennes taxes intérieures de consommation.
 
 ##### Ces dépenses fiscales sont estimées pour 2024 à 5,30 Md€. L’effort global de l’État au profit des territoires ultramarins s’élève ainsi au total à près de 26,45 Md€ en AE et 28,11 Md€ en CP.
 
@@ -259,19 +259,19 @@ Sur le volet écologie, développement et mobilité durables (11 % des crédits
 
 - la partie rédactionnelle, qui concernait, dans les éditions précédentes, la totalité des programmes contributeurs, est circonscrite désormais aux seuls programmes budgétaires mettant en œuvre des dispositifs spécifiques dans les territoires ultramarins, dont ceux mobilisés au travers des contrats de convergence et de transformation. 55 programmes sont ainsi concernés pour le DPT 2024 ;
 
-##### • le nombre d’annexes est réduit, notamment, la présentation des crédits par titres est limitée à la distinction Titre 2/Hors Titre 2 ;
+- le nombre d’annexes est réduit, notamment, la présentation des crédits par titres est limitée à la distinction Titre 2/Hors Titre 2 ;
 
-##### • la présentation des crédits par axes stratégiques a été simplifiée, avec 5 axes dans le DPT 2024 :
+- la présentation des crédits par axes stratégiques a été simplifiée, avec 5 axes dans le DPT 2024 :
 
-##### • Axe 1 : développer l’emploi, la production et l’investissement outre-mer ;
+- Axe 1 : développer l’emploi, la production et l’investissement outre-mer ;
 
-##### • Axe 2 : promouvoir l’égalité des chances outre-mer ;
+- Axe 2 : promouvoir l’égalité des chances outre-mer ;
 
-##### • Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ;
+- Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ;
 
-##### • Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ;
+- Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ;
 
-##### • Axe 5 : relations avec les collectivités territoriales ;
+- Axe 5 : relations avec les collectivités territoriales ;
 
 Afin faciliter la saisie et réduire les risques d’erreurs, chaque programme budgétaire contribuant à la politique transversale est rattaché à un axe stratégique unique, à la seule exception des deux programmes de la mission budgétaire outre-mer, dont les dispositifs, variés, sont répartis sur les axes concernés.
 
@@ -287,9 +287,9 @@ La rédaction du document de politique transversale est un travail interministé
 
 - comparaison des données chiffrées globales avec les données produites les années antérieures, afin de détecter les évolutions les plus importantes et d’en connaître les causes (mesures nouvelles, projets d’investissement, mesure d’économie, modification de la politique publique) ;
 
-##### • comparaison de la répartition des données chiffrées par territoires avec les données produites les années antérieures ;
+- comparaison de la répartition des données chiffrées par territoires avec les données produites les années antérieures ;
 
-##### • comparaison des textes produits avec ceux des années antérieures.
+- comparaison des textes produits avec ceux des années antérieures.
 
 ##### Ces contrôles permettent de déceler des erreurs matérielles manifestes qui sont rectifiées par des échanges techniques entre services. Les chiffres produits par les différents responsables de programme le sont sous leur responsabilité, le ministère délégué en charge des outre-mer, chef de file pour l’élaboration du DPT, ne disposant pas d’un accès direct aux données budgétaires des programmes contributeurs.
 
@@ -298,11 +298,11 @@ La rédaction du document de politique transversale est un travail interministé
 
 ##### La direction générale des outre-mer a également mis en œuvre une revue des contributions transmises afin de s’assurer en lien avec les responsables de programme :
 
-##### • de la complétude des données envoyées;
+- de la complétude des données envoyées;
 
-##### • de la cohérence d’ensemble du document (via des aides à la saisie et en s’assurant de l’adéquation de la donnée budgétaire avec les informations littéraires fournies par ailleurs) ;
+- de la cohérence d’ensemble du document (via des aides à la saisie et en s’assurant de l’adéquation de la donnée budgétaire avec les informations littéraires fournies par ailleurs) ;
 
-##### • d’une restitution fidèle des données validées par les différents responsables de programme grâce à une automatisation de la collecte des informations afin de minimiser les erreurs de saisies.
+- d’une restitution fidèle des données validées par les différents responsables de programme grâce à une automatisation de la collecte des informations afin de minimiser les erreurs de saisies.
 
 ##### Le document fait également l’objet d’une relecture par la direction du budget qui effectue un contrôle de cohérence des données du DPT.
 
@@ -312,11 +312,11 @@ La rédaction du document de politique transversale est un travail interministé
 
 ##### Le DPT présente les crédits sur trois exercices successifs :
 
-##### • pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ;
+- pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ;
 
-##### • pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ;
+- pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ;
 
-##### • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
+- pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
 
 ##### Les comparaisons interannuelles doivent donc être réalisées en prenant en compte les différences entre les trois exercices et le fait que certaines dépenses ne peuvent, par nature, faire l’objet d’une répartition territoriale dans le cadre du projet de loi de finances.
 
@@ -5258,9 +5258,7 @@ L’IGN contribue à la politique outre-mer avec un ensemble de partenaires inte
 
 - SHOM
 
-- IRSTEA
-
-(Liste non exhaustive)
+- IRSTEA (Liste non exhaustive)
 
 L’équipe réseau GNSS permanent (RGP) de l’GN est partie prenante de REVOSIMA (réseau de surveillance volcanologique et sismologique de Mayotte) en tant que fédérateur des entités fournissant des informations issues de GNSS.
 

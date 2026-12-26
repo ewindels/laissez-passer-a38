@@ -1277,9 +1277,7 @@ En administration centrale, 0,24M€ en AE et 0,51M€ en CP ont été destinés
 
 - 0,1M€ en AE et CP correspondent à des frais de justice et de contentieux, - 0,06M€ en AE et 0,25M€ en CP ont été consacrés au développement des systèmes d’information relatifs à l’eau, à l’habitat et à l’évaluation des risques sanitaires ;
 
-- 0,008M€ en AE et 0,02M€ en CP ont été consacrés aux travaux du Laboratoire national de métrologie et d’essais
-
-(LNE) notamment en matière de contrôle des installations de bronzage, d’évaluation des performances des détecteurs de monoxyde de carbone, ou de mesure du plomb dans les peintures de l’habitat ;
+- 0,008M€ en AE et 0,02M€ en CP ont été consacrés aux travaux du Laboratoire national de métrologie et d’essais (LNE) notamment en matière de contrôle des installations de bronzage, d’évaluation des performances des détecteurs de monoxyde de carbone, ou de mesure du plomb dans les peintures de l’habitat ;
 
 - 0,04M€ en AE et 0,09M€ en CP ont permis le financement d’actions relatives à l’eau et notamment l’administration du référentiel des points de baignades ainsi que l’étude sur l’élaboration d’un protocole d’évaluation des résines pour le traitement de l’eau potable ;
 

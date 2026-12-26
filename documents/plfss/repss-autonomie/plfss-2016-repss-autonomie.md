@@ -2274,9 +2274,7 @@ A noter que le décret n°2012-1434 du 20 décembre 2012 a introduit deux modifi
 
 - pour l’APA, le nombre de bénéficiaires du revenu de solidarité active (RSA) s’est substitué au nombre de bénéficiaires du revenu minimum d’insertion (RMI),
 
-- le montant du concours au financement de la PCH se voit plafonné au montant de la dépense PCH du département
-
-et que l’article 18 de la loi de finances rectificative pour 2014 a substitué au critère du potentiel fiscal celui du potentiel fiscal corrigé, déjà utilisé pour la répartition du fonds de solidarité départemental alimenté par les DMTO, qui ne tienne pas compte des montants correspondant à la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) et au fonds national de garantie individuelle de ressources (FNGIR), afin de neutraliser l’impact de la réforme de la fiscalité locale intervenue en 2010 sur le montant du concours de chaque département.
+- le montant du concours au financement de la PCH se voit plafonné au montant de la dépense PCH du département et que l’article 18 de la loi de finances rectificative pour 2014 a substitué au critère du potentiel fiscal celui du potentiel fiscal corrigé, déjà utilisé pour la répartition du fonds de solidarité départemental alimenté par les DMTO, qui ne tienne pas compte des montants correspondant à la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) et au fonds national de garantie individuelle de ressources (FNGIR), afin de neutraliser l’impact de la réforme de la fiscalité locale intervenue en 2010 sur le montant du concours de chaque département.
 
 <!-- p. 71 -->
 <!-- pied-page: Programme "Invalidité et dispositifs gérés par la CNSA" • 71 -->

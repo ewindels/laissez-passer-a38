@@ -130,7 +130,7 @@ Le plan « Destination France » est en cours de déploiement et plusieurs act
 
 - les grands évènements sportifs, tels que la Coupe du monde de rugby 2023 et les Jeux Olympiques et Paralympiques de 2024, seront valorisés sous l’angle des retombées économiques, en associant de multiples acteurs publics et privés ;
 
-##### • enfin pour favoriser l’attractivité de la destination France, le droit est constamment adapté et des pistes de modernisation de la réglementation en vigueur sont à l’étude.
+- enfin pour favoriser l’attractivité de la destination France, le droit est constamment adapté et des pistes de modernisation de la réglementation en vigueur sont à l’étude.
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 Présentation stratégique de la politique transversale Politique du tourisme DPT 9 -->
@@ -1858,15 +1858,9 @@ Il s’agit, d’une part, de l’action 04, relative aux « plans d’investis
 
 Le PTIC se décline autour de trois grands axes principaux (cf note SGAC du 10/05/2021) :
 
-➢
-
 le développement et l’aménagement des principaux centres urbains de l’île
 
-➢
-
 la modernisation et le développement des grandes infrastructures de transport
-
-➢
 
 l’amélioration de la résilience du territoire dans un objectif de développement durable.
 

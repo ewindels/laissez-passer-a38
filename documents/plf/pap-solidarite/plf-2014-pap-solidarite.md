@@ -3093,9 +3093,7 @@ Depuis 2008, l’évolution du nombre d’allocataires est notable. Elle résult
 
 - les effets de la revalorisation annuelle (« effet prix ») au 1er septembre 2013 (1,75 %) ainsi que celle de 2014 ;
 
-- les pertes sur créances d’indus (50 % à la charge du budget de l’État), sur la base de la somme due en 2012
-
-(17 M€). En outre, les mesures permettant d’harmoniser les pratiques d’attribution de l’AAH et de réduire les disparités territoriales impactant, notamment, l’évolution du nombre de bénéficiaires de l’AAH accordée au titre de l’application de l’article L821-2 du code de la sécurité sociale seront poursuivies. Ces mesures incluent le renforcement du pilotage de l’AAH par l’État, assuré par les directions départementales interministérielles chargées de la cohésion sociale et par les directions régionales de la jeunesse, des sports et de la cohésion sociale. Enfin, l’insertion des personnes handicapées s’appuie sur des mesures visant à faciliter l’accès et le maintien dans l’emploi des allocataires et à accroître l’efficience de l’AAH :
+- les pertes sur créances d’indus (50 % à la charge du budget de l’État), sur la base de la somme due en 2012 (17 M€). En outre, les mesures permettant d’harmoniser les pratiques d’attribution de l’AAH et de réduire les disparités territoriales impactant, notamment, l’évolution du nombre de bénéficiaires de l’AAH accordée au titre de l’application de l’article L821-2 du code de la sécurité sociale seront poursuivies. Ces mesures incluent le renforcement du pilotage de l’AAH par l’État, assuré par les directions départementales interministérielles chargées de la cohésion sociale et par les directions régionales de la jeunesse, des sports et de la cohésion sociale. Enfin, l’insertion des personnes handicapées s’appuie sur des mesures visant à faciliter l’accès et le maintien dans l’emploi des allocataires et à accroître l’efficience de l’AAH :
 
 - l’examen systématique de la reconnaissance de la qualité de travailleur handicapé (RQTH) pour chaque demandeur de l’AAH ;
 

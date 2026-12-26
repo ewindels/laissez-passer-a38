@@ -5190,9 +5190,7 @@ Volumes et montants facturés en 2015 :
 
 OB « déplacements et transports » Les écarts constatés sur cette OB (+ 5M€ en AE et 4,8 M€ en CP) résultent notamment :
 
-- de la hausse du nombre de transports de candidats à l’engagement dans le cadre de la remontée de la FOT
-
-(1,5 M€) ;
+- de la hausse du nombre de transports de candidats à l’engagement dans le cadre de la remontée de la FOT (1,5 M€) ;
 
 - d’une augmentation du coût des dossiers de concession de passage gratuit (frais de passage des familles outre-mer)
 

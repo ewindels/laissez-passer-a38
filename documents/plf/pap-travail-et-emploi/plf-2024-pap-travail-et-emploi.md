@@ -1675,9 +1675,9 @@ Elles s’élèvent pour 2024 à 1 724,7 M€ en autorisations d’engagement 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Accès et retour à l'emploi Programme n° 102 47 -->
 
-→ Le taux journalier moyen (2) est fourni par Pôle emploi.
+- Le taux journalier moyen (2) est fourni par Pôle emploi.
 
-→ Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
+- Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
 ###### (A) Allocation de solidarité spécifique (ASS)
 
@@ -6821,7 +6821,7 @@ Les crédits de fonctionnement de l’action n° 3, à hauteur de 30,48 M€ e
 
 - Subventionnement des organisations représentatives pour leur propagande et leur campagne électorale ;
 
-##### • de l’accroissement de l’activité sur les systèmes d’information Mars (mesure de la représentativité syndicale) et
+- de l’accroissement de l’activité sur les systèmes d’information Mars (mesure de la représentativité syndicale) et
 
 RP (mesure de la représentativité patronale), en vue du renouvellement des représentativités au 1er janvier 2025 ;
 

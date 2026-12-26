@@ -13584,9 +13584,7 @@ l'Association des professionnels de l’information et de la documentation (ADBS
 
 - Michel FAUCHIÉ, trésorier de l'IABD… et président de l’Association pour le développement des documents numérique en bibliothèque (ADDNB)
 
-- Dominique LAHARY, président de l'IABD… et vice-président de l'Association des bibliothécaires de France
-
-(ABF)
+- Dominique LAHARY, président de l'IABD… et vice-président de l'Association des bibliothécaires de France (ABF)
 
 - Jean-Philippe LEGOIS, secrétaire de l'IABD… et secrétaire de l'Association des archivistes français (AAF)
 

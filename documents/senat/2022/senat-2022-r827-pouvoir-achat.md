@@ -1263,7 +1263,7 @@ La commission a complété cet article afin de fixer à quatre mois la durée ma
 
 L’intéressement en entreprise est un dispositif facultatif d’épargne salariale qui consiste à verser aux salariés une prime dont le montant dépend des résultats ou de la performance de l’entreprise. Il a ainsi pour objet d’associer collectivement les salariés à la performance de l’entreprise1. Il présente un caractère aléatoire et résulte d’une formule de calcul liée aux résultats ou performances de l’entreprise.
 
-### ● Une institution par voie d’accord collectif
+### Une institution par voie d’accord collectif
 
 L’intéressement collectif des salariés peut être institué par voie d’accord, pour une durée comprise entre un an et trois ans, par toute entreprise qui satisfait à ses obligations relatives à la représentation du personnel.
 
@@ -1301,7 +1301,7 @@ Les accords d’intéressement doivent être déposés auprès de l’autorité 
 
 En l’absence d’observation des organismes de recouvrement pendant le délai de trois mois qui leur est imparti, les exonérations sont réputées acquises pour l’exercice en cours. Ces organismes disposent d’un délai supplémentaire de deux mois pour formuler des demandes de retrait ou de modification des éventuelles clauses illégales pour les exercices suivant celui du dépôt2.
 
-### ● Un contenu et des modalités de répartition et de distribution encadrés au profit de l’ensemble des salariés
+- Un contenu et des modalités de répartition et de distribution encadrés au profit de l’ensemble des salariés
 
 L’accord d’intéressement doit définir3 :
 
@@ -1349,7 +1349,7 @@ Le montant des primes distribuées à un même bénéficiaire ne peut, au titre 
 <!-- p. 61 -->
 <!-- entete-page: - 61 - -->
 
-### ● Un régime social et fiscal avantageux
+### Un régime social et fiscal avantageux
 
 Les sommes attribuées aux bénéficiaires en application de l’accord d’intéressement sont exclues des assiettes des cotisations sociales.1 Elles n’ont pas le caractère d’éléments de salaire et ne peuvent se substituer à aucun des éléments de rémunération obligatoire, que cette obligation soit de nature légale ou contractuelle2. Elles sont toutefois soumises à un forfait social, au taux de 20 %, sauf pour les entreprises de moins de 250 salariés. Ces sommes sont également assujetties à la CSG et à la CRDS sur les revenus d’activité, dès le premier euro et sans abattement.
 
@@ -1359,7 +1359,7 @@ Les entreprises peuvent en outre déduire des bases retenues pour l’assiette d
 
 Pour le bénéficiaire, les sommes perçues au titre de l’intéressement sont soumises à l’impôt sur le revenu5, sauf si elles sont placées sur un plan d’épargne d’entreprise, dans la limite d’un montant égal aux trois quarts du plafond annuel de la sécurité sociale6.
 
-### ● Une faible progression de l’intéressement malgré de récentes réformes
+- Une faible progression de l’intéressement malgré de récentes réformes
 
 Les règles encadrant l’intéressement ont été plusieurs fois modifiées depuis 2017, afin d’adapter le régime de l’intéressement aux besoins des entreprises et à les inciter à conclure des accords.
 
@@ -1421,7 +1421,7 @@ Source : commission des affaires sociales d’après les données de la Dares
 
 ### B. Des évolutions paramétriques pour faciliter le développement de l’intéressement
 
-● Le II du présent article apporte trois modifications à l’article L. 3312-5 du code du travail.
+- Le II du présent article apporte trois modifications à l’article L. 3312-5 du code du travail.
 
 - Le a du 1° prévoit d’étendre de trois à cinq ans la durée maximale des accords d’intéressement.
 
@@ -1442,13 +1442,13 @@ du personnel, aucun accord n’a été conclu. Dans ce cas, un procès-verbal de
 
 Il est précisé qu’un régime institué par voie unilatérale vaut accord d’intéressement au même titre que les autres accords.1
 
-● Le I du présent article modifie l’article L. 3312-2 du code du travail aux termes duquel toute entreprise qui  satisfait aux obligations incombant à l’employeur en matière de représentation du personnel peut instituer, par voie d’accord, un intéressement collectif du salarié. La modification proposée précise que l’entreprise pourra également instituer cet intéressement par décision unilatérale de l’employeur dans les conditions prévues à l’article L. 3312-5, tirant ainsi les conséquences des modifications proposées au II du présent article.
+- Le I du présent article modifie l’article L. 3312-2 du code du travail aux termes duquel toute entreprise qui satisfait aux obligations incombant à l’employeur en matière de représentation du personnel peut instituer, par voie d’accord, un intéressement collectif du salarié. La modification proposée précise que l’entreprise pourra également instituer cet intéressement par décision unilatérale de l’employeur dans les conditions prévues à l’article L. 3312-5, tirant ainsi les conséquences des modifications proposées au II du présent article.
 
 Ainsi, seules les entreprises qui satisfont à leur obligation en matière de représentation du personnel pourront mettre en place un régime d’intéressement par voie unilatérale, telles que les entreprises qui n’auraient pas de comité social économique et qui auraient dressé un procès-verbal de carence2, l’installation d’un CSE étant obligatoire dans les entreprises d’au moins onze salariés3.
 
-● Le III modifie l’article L. 331-6 du code du travail afin d’étendre la durée maximale des accords d’intéressement de projet de trois ans à cinq ans, en cohérence avec l’extension à cinq ans de la durée des accords d’intéressement.
+- Le III modifie l’article L. 331-6 du code du travail afin d’étendre la durée maximale des accords d’intéressement de projet de trois ans à cinq ans, en cohérence avec l’extension à cinq ans de la durée des accords d’intéressement.
 
-● Le IV modifie l’article L. 3313-3 du code du travail relatif au dépôt et au contrôle des accords d’intéressement.
+- Le IV modifie l’article L. 3313-3 du code du travail relatif au dépôt et au contrôle des accords d’intéressement.
 
 - Son 1° procède à des coordinations rendues nécessaires par les modifications proposées au V du présent article.
 
@@ -1461,11 +1461,11 @@ Ainsi, seules les entreprises qui satisfont à leur obligation en matière de re
 
 Cette disposition permettra de lever le délai, aujourd’hui fixé à trois mois1, au terme duquel les exonérations sont réputées acquises en l’absence d’observation des organismes de recouvrement pour l’exercice en cours, ce délai pouvant être allongé de deux mois supplémentaires pour que les organismes de recouvrement puissent formuler des demandes de retrait ou de modification des éventuelles clauses illégales au titre des exercices suivant celui du dépôt. La levée de ces délais serait ainsi permise à condition que l’accord puisse être authentifié comme ayant été rédigé conformément à un accord type sur une plateforme dématérialisée. À cette fin, des travaux sont actuellement conduits entre la direction générale du travail et les Urssaf afin, d’une part, de développer l’offre de services de la plateforme « mon intéressement2 » des Urssaf et, d’autre part, d’assurer l’articulation de cette plateforme avec le site Téléaccords3 du ministère du travail.
 
-● Le V propose une réécriture globale de l’article L. 3345-2 du code du travail afin de simplifier la procédure du contrôle préalable exercé sur les accords d’intéressement, de participation et d’épargne salariale.
+- Le V propose une réécriture globale de l’article L. 3345-2 du code du travail afin de simplifier la procédure du contrôle préalable exercé sur les accords d’intéressement, de participation et d’épargne salariale.
 
 La rédaction proposée supprime le contrôle préalable de légalité exercé par les DDETS qui disposent d’un délai d’un mois pour délivrer le récépissé attestant du dépôt de l’accord et du contrôle de la validité de ses modalités de conclusion.4 À compter du dépôt de l’accord auprès de l’autorité administrative, les organismes de recouvrement disposeront directement d’un délai fixé par décret pour demander le retrait ou la modification des clauses contraires aux dispositions légales. Ce délai ne pourra excéder trois mois. Cette nouvelle procédure réduira ainsi d’au moins un mois la durée globale du contrôle préalable des accords.
 
-● Le VI prévoit que les dispositions des IV et V seront applicables aux accords et règlements déposés à compter du 1er janvier 2023.
+- Le VI prévoit que les dispositions des IV et V seront applicables aux accords et règlements déposés à compter du 1er janvier 2023.
 
 ### II - Les modifications adoptées par l’Assemblée nationale
 
@@ -2127,7 +2127,7 @@ D’après l’étude d’impact, cette large revalorisation représente au tota
 
 - Les informations transmises au rapporteur par la direction générale de la cohésion sociale (DGCS) indiquent que la revalorisation anticipée du RSA occasionnerait un surcoût de 90 millions d’euros en 2022, dont environ 10 millions d’euros à la charge de l’État et 80 millions d’euros à la charge des départements, et de 320 millions d’euros en 2023, dont environ 35 millions d’euros pour l’État et 285 millions pour les départements. Au total, le coût pour les départements de cette mesure s’élèverait donc à 365 millions d’euros.
 
-### • Les surcoûts induits pour l’État s’élèveraient en outre :
+- Les surcoûts induits pour l’État s’élèveraient en outre :
 
 - au titre de la prime d’activité, à 190 millions d’euros en 2022 et 660 millions d’euros en 2023, soit 850 millions d’euros au total ;
 
@@ -2649,7 +2649,7 @@ La commission a adopté cet article modifié par deux amendements rédactionnels
 
 À la suite de l’annonce du Président de la République, le 27 novembre 2018, de l’arrêt de l’exploitation des centrales électriques à charbon à l’horizon 2022, la loi du 8 novembre 2019 dite « énergie et climat1 » a instauré un dispositif permettant d’engager la fermeture de ces centrales par la possibilité de restreindre le fonctionnement des installations émettrices de gaz à effet de serre.2
 
-### ● Des mesures d’accompagnement spécifique prévues pour les salariés affectés par la fermeture des centrales à charbon
+- Des mesures d’accompagnement spécifique prévues pour les salariés affectés par la fermeture des centrales à charbon
 
 Afin que les salariés de ces centrales puissent être accompagnés dans de bonnes conditions, l’article 12 de la loi « énergie et climat » a habilité le Gouvernement à légiférer par ordonnance pour définir les modalités d’un accompagnement spécifique pour les salariés affectés par ces fermetures. L’ordonnance du 29 juillet 20203 a prévu ces mesures d’accompagnement, qui s’ajoutent aux obligations de l’employeur découlant du droit du travail, telles que la mise en place d’un plan de sauvegarde de l’emploi (PSE)4.
 
@@ -2695,7 +2695,7 @@ En outre, le congé de reclassement est pris en compte comme une période d’ac
 
 Les bénéficiaires du congé d’accompagnement spécifique régi par l’ordonnance du 29 juillet 2020 sont sous le même statut que celui attaché au congé de reclassement.
 
-### ● Les salariés concernés par cet accompagnement sont employés par l’entreprise Gazel Énergie
+- Les salariés concernés par cet accompagnement sont employés par l’entreprise Gazel Énergie
 
 Quatre centrales à charbon encore en activité étaient concernées par la décision de fermeture intervenue en 2019 :
 
@@ -2712,7 +2712,7 @@ L’entreprise EDF n’a pas mis en œuvre de PSE et a engagé un processus de r
 
 L’entreprise Gazel Énergie a conclu un PSE en 2021 qui a prévu 212 suppressions d’emplois dont 98 sur le site de Gardanne, 87 sur celui de Saint-Avold et 27 au sein du siège de la société1. Ces salariés sont donc concernés par les mesures d’accompagnement prévues par l’ordonnance du 29 juillet 2020.
 
-### ● La reprise d’activité dans un cadre dérogatoire concernerait les salariés de Gazel Énergie qui accepteraient d’assurer le fonctionnement temporaire de la centrale de Saint-Avold
+- La reprise d’activité dans un cadre dérogatoire concernerait les salariés de Gazel Énergie qui accepteraient d’assurer le fonctionnement temporaire de la centrale de Saint-Avold
 
 Pour faire face aux tensions d’approvisionnement à venir l’hiver prochain, le Gouvernement prévoit une reprise temporaire d’activité de centrales à charbon. En l’espèce, outre la centrale d’EDF située à Cordemais qui est toujours en activité, seule serait concernée par cette reprise la centrale de Gazel Énergie située à Saint-Avold.
 

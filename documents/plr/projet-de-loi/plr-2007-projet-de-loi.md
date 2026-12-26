@@ -373,9 +373,7 @@ Les ouvertures de crédits supplémentaires portent sur un total de 1 470 millio
 
 Les trois décrets d’avance, pris au cours de l’année 2007, ont porté sur un montant global de 1 239 millions € en crédits de paiement (1 562 millions € en autorisations d’engagement). Ils ont été pris afin de financer notamment :
 
-- la recherche industrielle, - la prévention de l’exclusion et de l’insertion des personnes vulnérables, - l’accès et le retour à l’emploi, - la valorisation des produits, l’orientation et la régulation des marchés, - la sécurité et la qualité sanitaires de l’alimentation, - la gestion durable de l’agriculture, de la pêche et développement durable, - l’indemnisation des dégâts causés par le passage du cyclone DEAN aux Antilles, - les dépenses électorales, - le financement des prestations de la caisse de retraite du personnel de la RATP, - le financement du surcoût des opérations extérieures et l’ajustement des dotations en crédits de titre 2
-
-entre les programmes de la mission « Défense ».
+- la recherche industrielle, - la prévention de l’exclusion et de l’insertion des personnes vulnérables, - l’accès et le retour à l’emploi, - la valorisation des produits, l’orientation et la régulation des marchés, - la sécurité et la qualité sanitaires de l’alimentation, - la gestion durable de l’agriculture, de la pêche et développement durable, - l’indemnisation des dégâts causés par le passage du cyclone DEAN aux Antilles, - les dépenses électorales, - le financement des prestations de la caisse de retraite du personnel de la RATP, - le financement du surcoût des opérations extérieures et l’ajustement des dotations en crédits de titre 2 entre les programmes de la mission « Défense ».
 
 Ces ouvertures ont été entièrement compensées par des annulations de crédits4 imputées sur le budget général.
 
@@ -1002,9 +1000,7 @@ Dépenses du budget général par titre (hors R et D) :
 
 S’agissant de la nature des dépenses de l’État (exprimée en fonction des titres de dépenses définis par la LOLF, les dépenses d’investissement (titre 5) augmentent, s’établissant en 2007 à 13 milliards € au lieu de 12,7 milliards € en 2006. Elles sont constituées pour la quasi totalité (12 milliards €) par des dépenses pour immobilisations corporelles de l’Etat, dont les équipements militaires (6,9 milliards €). Les dépenses pour immobilisations incorporelles (logiciels, licences,...) de l’Etat s’élèvent pour leur part à 1 milliard €, dont plus des deux tiers au profit des équipements de la défense. Le titre 2 qui correspond aux dépenses de personnel est pour sa part maîtrisé, sa part dans le budget général hors remboursements et dégrèvements passant de 44,3 % en 2006 à 43,8 % en 2007. Elles s’élèvent à 118,4 milliards € au lieu de 120,8 milliards € en 2006 et se répartissent en :
 
-- rémunérations d’activité : 73,8 milliards € dont 42,6 milliards € au titre des rémunérations principales des
-
-personnels titulaires civils et 7,3 milliards € au titre des militaires ;
+- rémunérations d’activité : 73,8 milliards € dont 42,6 milliards € au titre des rémunérations principales des personnels titulaires civils et 7,3 milliards € au titre des militaires ;
 
 - cotisations et contributions sociales : 43,2 milliards € ;
 

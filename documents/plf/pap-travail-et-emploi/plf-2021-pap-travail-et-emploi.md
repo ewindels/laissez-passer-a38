@@ -1446,9 +1446,9 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 | Allocations de solidarité = (A)+(B)+(C)+(D)+(E) | 2335,88 M€ |
 <!-- /tableau -->
 
-→ Le taux journalier moyen (2) est fourni par Pôle emploi.
+- Le taux journalier moyen (2) est fourni par Pôle emploi.
 
-→ Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
+- Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
@@ -1968,7 +1968,7 @@ AI
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### ► Les ateliers et chantiers d’insertion (ACI)
+### Les ateliers et chantiers d’insertion (ACI)
 
 Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide est attribuée aux structures conventionnées porteuses d’ACI, pour renforcer la qualité des actions d’accompagnement réalisées pour les salariés en insertion.
 
@@ -1986,7 +1986,7 @@ ACI
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
-### ► Les entreprises d’insertion (EI)
+### Les entreprises d’insertion (EI)
 
 Les entreprises d’insertion bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail)
 
@@ -2003,7 +2003,7 @@ EI
 <!-- p. 60 -->
 <!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ► Les entreprises de travail temporaire d’insertion (ETTI)
+### Les entreprises de travail temporaire d’insertion (ETTI)
 
 Les entreprises de travail temporaire d’insertion bénéficient d’une aide au poste d’accompagnement.
 
@@ -2019,7 +2019,7 @@ ETTI
 
 Cette dépense constitue un transfert aux entreprises.
 
-### ► Les entreprises d’insertion par le travail indépendant (EITI)
+- Les entreprises d’insertion par le travail indépendant (EITI)
 
 La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a donné à l’État à titre expérimental la capacité de conclure des conventions avec une nouvelle structure de l’insertion par l’activité économique  : l’entreprise d’insertion par le travail indépendant (EITI). Le financement de ces conventions sera réalisé sur l’enveloppe du Programme 102 consacrée à l’IAE.
 
@@ -2031,11 +2031,11 @@ EITI
 | 1 500 | 5 653 € | 0% | 8,48 M€ |
 <!-- /tableau -->
 
-### ► Déploiement des modèles innovants
+### Déploiement des modèles innovants
 
 Le Pacte d’ambition prévoit également des innovations permettant un élargissement de la palette des solutions proposées dans un parcours d’insertion ouvrant des alternatives à l’offre existante plus adaptées pour certains publics. Ces nouveaux outils (contrat de professionnalisation,  CDI Sénior) dont le coût budgétaire est plus faible que le coût moyen, pourront être mobilisées par des personnes qui sans cette possibilité auraient bénéficié des contrats habituels et/ou seraient restées plus longtemps en SIAE :
 
-### ● Les contrats de professionnalisation inclusion
+### Les contrats de professionnalisation inclusion
 
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d'une aide État/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
@@ -2045,7 +2045,7 @@ Les contrats de professionnalisation inclusion sont des dispositifs expérimenta
 | 2 000 | 4 000 € | 0% | 8,00 M€ |
 <!-- /tableau -->
 
-### ● Les « CDI inclusion pour les publics seniors »
+### Les « CDI inclusion pour les publics seniors »
 
 Avec une aide au poste réduite en remplacement du dispositif actuel de renouvellement de CDDI avec une aide à taux plein, les personnes de plus de 55 ans en parcours en ACI et en EI bénéficient avec ce contrat d’une dérogation à la limitation de durée de l’agrément de 24 mois, afin de les amener jusqu’à leur départ en retraite. Plutôt que d’y parvenir par une succession de CDDI, il est proposé de supprimer cette dérogation et de la remplacer par un «  CDI inclusion pour les publics seniors », dont l’aide au poste serait équivalent à 70% de l’aide actuelle, ce qui aboutit à un effet prix de 30%. Cette mesure aura également pour effet de garantir que les postes d’insertion financés à 100% soient intégralement utilisés à un effet « tremplin ».
 
@@ -2058,7 +2058,7 @@ Avec une aide au poste réduite en remplacement du dispositif actuel de renouvel
 | 700 | 12 702 € | 0 % | 8,89 M€ |
 <!-- /tableau -->
 
-### ► L’aide à la création d’entreprises
+### L’aide à la création d’entreprises
 
 Cette aide financière est destinée à l’accompagnement des créateurs d’entreprise. Elle consiste à financer 50% du coût de l’accompagnement par les réseaux, spécialisés dans l’accompagnement à l’entrepreneuriat et à la création d’activité des demandeurs d’emplois, de jeunes travailleurs indépendants par an à compter de 2020. Cette mesure complétera le programme d’accélérateur « entrepreneuriat pour tous » 2019-2022 porté par la BPI et financé par le PIC qui vise à soutenir les structures d’aide à la création d’activité des résidents des QPV.
 
@@ -2070,7 +2070,7 @@ Cette aide financière est destinée à l’accompagnement des créateurs d’en
 
 En 2021, le coût de la mesure sera de 10 M€ en autorisations d’engagements et crédits de paiement. Ce coût correspond à l’accompagnement restant des 10 000 jeunes travailleurs indépendants de 2020. Ces crédits seront complétés par 15 M€ prévus dans le programme 364 de la mission « Plan de relance », afin d’accompagner 15 000 jeunes créateurs d’entreprises supplémentaires en 2021.
 
-### ► Le fonds départemental de l’insertion par l’activité économique (FDI)
+- Le fonds départemental de l’insertion par l’activité économique (FDI)
 
 Le FDI est destiné à soutenir et à développer les structures d’insertion par l’activité économique (EI, ETTI, EITI, AI et ACI).
 
@@ -2094,7 +2094,7 @@ Le FDI bénéficie d’un cofinancement du FSE.
 
 Cette dépense constitue un transfert aux entreprises.
 
-### ► L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI)
+- L’exonération de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI)
 
 L’entrée en vigueur, en 2019, de la bascule du crédit d'impôt compétitivité emploi (CICE) en allègements généraux de cotisations sociales, a conduit à une revue générale de l’ensemble des dispositifs d’exonérations spécifiques, dont ceux qui bénéficiaient auparavant aux associations intermédiaires (AI) et aux ateliers et chantiers d’insertion (ACI).
 
@@ -2121,7 +2121,7 @@ Le financement par l’État des mesures en faveur de l’emploi des personnes h
 
 - les mesures en faveur de l’emploi des travailleurs handicapés (programmes régionaux pour l’insertion des travailleurs handicapés et aides individuelles) pour un montant de 4,61 M€ en autorisations d’engagement et en crédits de paiement.
 
-### ● L’aide au poste dans les entreprises adaptées (EA)
+### L’aide au poste dans les entreprises adaptées (EA)
 
 Dans une logique de simplification, l’aide au poste dans les EA devient désormais l’unique ligne de financement des entreprises adaptées sur le Programme 102.
 
@@ -2217,7 +2217,7 @@ EA pénitentiaires
 
 En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-### ● Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
+- Les mesures en faveur des personnes handicapées (programmes régionaux pour l’insertion des travailleurs handicapés – PRITH – et aides individuelles)
 
 Cette ligne est consacrée au financement de la coordination des PRITH dans chaque région ainsi qu’au financement d’actions spécifiques mises en œuvre dans le cadre de ces plans.
 
@@ -6489,9 +6489,7 @@ a) la poursuite de l’effort de maîtrise des effectifs de l’État sur le qu
 
 - extension en année pleine du schéma d’emplois 2021 sur 2021 : -72 ETPT
 
-- impact du schéma d’emplois 2020 sur 2021 : -138 ETPT
-
-b) Le solde des transferts d’emplois est de - 585 ETPT dont 8 ETPT entrants. Ils sont décrits au paragraphe précédent.
+- impact du schéma d’emplois 2020 sur 2021 : -138 ETPT b) Le solde des transferts d’emplois est de - 585 ETPT dont 8 ETPT entrants. Ils sont décrits au paragraphe précédent.
 
 Par ailleurs, des corrections techniques sont introduites afin de tenir compte de l'exécution constatée dans le RAP 2019.
 

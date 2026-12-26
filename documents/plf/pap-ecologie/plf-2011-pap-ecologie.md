@@ -813,9 +813,7 @@ L’action de l’État consiste à soutenir les professionnels du secteur dans 
 
 Le programme « Infrastructures et services de transport » est mis en œuvre par des agents du ministère répartis entre l’administration centrale, le réseau scientifique et technique du ministère et les services déconcentrés. Les effectifs concernés par son nouveau périmètre sont de 22 649 équivalent temps plein (ETP) à la fin de 2010, en réduction régulière par rapport aux effectifs passés sous le double effet d'une part, des transferts liés à la décentralisation des routes nationales et des ports d'intérêt national, d'autre part, de l'évolution générale des effectifs du ministère dans le cadre de la révision générale des politiques publiques. Ces effectifs et la masse salariale correspondante sont inscrits dans une « action miroir » du programme support n°217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Une grande partie de ces effectifs est consacrée à la gestion des réseaux routiers et fluviaux : 8 209 agents exercent en directions interdépartementales des routes et 4 319 équivalents temps plein agents sont mis à disposition de Voies navigables de France. Hormis le secteur routier, une grande partie du programme est mise en œuvre par des opérateurs et délégataires sur lesquels l'État exerce son contrôle :
 
-- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France
-
-(RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR). Ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance et de l’entretien des réseaux et ouvrages existants et, à ce titre, responsables de la performance de leurs réseaux. Une contractualisation des objectifs et de leur performance se développe, concrétisée par les contrats de performance passés avec RFF et VNF et les projets stratégiques validés des grands ports maritimes, qui seront complétés par le contrat pluriannuel passé entre l’État et chaque grand port maritime ;
+- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France (RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR). Ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance et de l’entretien des réseaux et ouvrages existants et, à ce titre, responsables de la performance de leurs réseaux. Une contractualisation des objectifs et de leur performance se développe, concrétisée par les contrats de performance passés avec RFF et VNF et les projets stratégiques validés des grands ports maritimes, qui seront complétés par le contrat pluriannuel passé entre l’État et chaque grand port maritime ;
 
 - les organismes délégataires de prérogatives régaliennes : l'Établissement public de sécurité ferroviaire (EPSF), opérateur de l’État, et l’Autorité de régulation des activités ferroviaires (ARAF), autorité administrative indépendante;
 
@@ -5187,7 +5185,7 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations corporelles de l’État | 4 645 000 | 4 814 754 |
 <!-- /tableau -->
 
-##### • Dispositif de contrôle et de surveillance
+##### Dispositif de contrôle et de surveillance
 
 Afin de poursuivre les efforts d’amélioration du dispositif de contrôle et de surveillance 3,55 M€ en AE et en CP sont mobilisés pour des investissements et se décomposent notamment comme suit : -2,10 M€ en AE et en CP sont destinés à la surveillance des pêches dans les zones des terres australes et antarctiques françaises (TAAF) par les satellites « ENVISAT » et « RADARSAT 2 » ; -1,05 M€ en AE et en CP permettent l’entretien et le renouvellement des moyens nautiques (achat d’un moyen léger semi-rigide) ainsi que le remplacement de deux bossoirs pour les vedettes régionales ; -0,32 M€ en AE et en CP sont nécessaires pour le développement des systèmes d’information pêches ; -0,08 M€ en AE et en CP pour les équipements des services « cultures marines » (remise à niveau en moyens techniques tels que les véhicules tout terrain, GPS de précision, embarcations à fond plat adaptées aux zones de production).
 
@@ -5201,7 +5199,7 @@ Afin de poursuivre les efforts d’amélioration du dispositif de contrôle et d
 | Total | 3,55 | 3,55 |
 <!-- /tableau -->
 
-##### • Polmar-Terre
+##### Polmar-Terre
 
 <!-- tableau id=p174-t596 pages=174 -->
 • Polmar-Terre
@@ -5508,14 +5506,14 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ##### MODALITÉS DE VENTILATION DES CRÉDITS
 
-##### • Ventilation interne
+##### Ventilation interne
 
 La répartition des crédits inscrits sur l’action « Soutien au programme » s’effectue en majorité au prorata des ETPT du programme, incluant les personnels des services déconcentrés régionaux des affaires maritimes travaillant pour le compte de l’opérateur Établissement national des invalides de la marine – ENIM – du programme « Régimes de retraite et de sécurité sociale des marins ». D’autres clés de ventilation sont utilisées pour les dépenses de développement informatique qui sont réparties entre les actions en fonction du coût réel prévisionnel.
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLF 2011 -->
 
-##### • Ventilation externe
+##### Ventilation externe
 
 Ventilation des crédits en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » et du programme « Moyens mutualisés des administrations déconcentrées »  : Le montant des actions du programme est complété par les déversements en provenance des autres programmes. Le déversement principal vient du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Ce programme regroupe la masse salariale et les crédits des fonctions soutien.
 
@@ -8312,7 +8310,8 @@ Opérateur de l’État, placé sous la tutelle unique du ministère de l'écolo
 
 - Qualité de service :
 
-· variation en % cumulé de bâti occupé ; en 2009 : 65 % ; · 69 % de sites opérationnels disposent d'aménagements à destination du public sur l'ensemble du territoire national.
+- variation en % cumulé de bâti occupé ; en 2009 : 65 % ;
+- 69 % de sites opérationnels disposent d'aménagements à destination du public sur l'ensemble du territoire national.
 
 - Efficience : en 2009, 31 % du budget global et 33 % des ETPT ont été consacrés à cette activité. Le coût moyen de l'hectare de terrain restauré et aménagé a atteint 227 €/ha. Recensement de l'endettement de l'établissement Le Conservatoire du littoral a procédé en 2009 à l’inscription de dettes concernant l’acquisition de la 2e tranche des Salins du Midi en zone Provence-Alpes-Côte d’Azur. Par acte notarié en date du 29/09/2008 et conformément aux échéances de paiement prévues dans l’acte, les dettes inscrites au bilan de l’établissement, au 31 décembre 2009, sont évaluées à 14 877 772 €. Elles sont payables sur 6 années avec une échéance en 2015.
 
@@ -8554,15 +8553,15 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 Établissement public à caractère scientifique, culturel et professionnel, le Muséum national d’histoire naturelle (MNHN) a été créé en 1793. Il est régi par les articles L.711-1 à 8 et L.717-1 et L.719-11 à 19 du Code de l’éducation et le décret n° 2001-916 du 3 octobre 2001. Doté du statut de grand établissement, devenu « Musée de France » le 6 janvier 2002, il est placé sous la tutelle des ministres chargés de l’enseignement supérieur, de l’environnement et de la recherche. Les sites parisiens sont le Jardin des Plantes, le Musée de l’Homme et le Parc zoologique de Paris (zoo de Vincennes). Le Muséum dispose également d’une dizaine de sites provinciaux dont 2 stations marines (Dinard et Concarneau). Le Muséum a pour missions, dans le domaine des sciences naturelles et humaines :
 
-- · la recherche fondamentale et appliquée ;
+- la recherche fondamentale et appliquée ;
 
-- · la conservation et l’enrichissement des collections issues du patrimoine naturel et culturel ;
+- la conservation et l’enrichissement des collections issues du patrimoine naturel et culturel ;
 
-- · l’enseignement et l’expertise ;
+- l’enseignement et l’expertise ;
 
-- · la valorisation, la diffusion des connaissances ;
+- la valorisation, la diffusion des connaissances ;
 
-- · l’action éducative et culturelle à l’intention de tous les publics. Établissement de référence pour l’étude de la biodiversité passée, présente et à venir, il :
+- l’action éducative et culturelle à l’intention de tous les publics. Établissement de référence pour l’étude de la biodiversité passée, présente et à venir, il :
 
 - fournit une expertise indépendante reconnue ;
 

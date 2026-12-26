@@ -1587,9 +1587,9 @@ Le renouvellement des tenues des policiers a été engagé en 2004. Le précéde
 | --- | --- | --- | --- |
 | Renouvellement de l'armement | 30 000 | 500 € | 15 000 000 € |
 | Nouvelles tenues : |  |  |  |
-| › • service général |  |  | 14 715 945 € |
-| › • outre-mer | 3 744 | 500 € | 1 872 000 € |
-| › • motards | 1 750 | 380 € | 665 000 € |
+| › service général |  |  | 14 715 945 € |
+| › outre-mer | 3 744 | 500 € | 1 872 000 € |
+| › motards | 1 750 | 380 € | 665 000 € |
 | › Gilets pare-balles | 5 000 | 260 € | 1 300 000 € |
 | › Casques moto | 861 | 1 162 € | 1 000 000 € |
 | › Multiplexage TESA | 475 | 2 105 € | 1 000 000 € |
@@ -3109,9 +3109,7 @@ Cet indicateur permet de mesurer le taux d’emploi des escadrons de gendarmerie
 
 - service responsable : service des opérations et de l’emploi (SOE)
 
-- mode de calcul : cet indicateur s’obtient à partir d’une moyenne quotidienne, sur une période mensuelle et annuelle. Il n’est
-
-disponible que depuis le 1er novembre 2002, date de mise en œuvre de la nouvelle doctrine d’emploi de la gendarmerie mobile ;
+- mode de calcul : cet indicateur s’obtient à partir d’une moyenne quotidienne, sur une période mensuelle et annuelle. Il n’est disponible que depuis le 1er novembre 2002, date de mise en œuvre de la nouvelle doctrine d’emploi de la gendarmerie mobile ;
 
 - les prévisions relatives à cet indicateur sont délicates en raison du caractère généralement imprévisible de l’activité de la gendarmerie mobile.
 
@@ -3131,9 +3129,7 @@ Cet indicateur permet de mesurer le taux d’emploi des escadrons de gendarmerie
 
 - service responsable : Service des opérations et de l’emploi (SOE)
 
-- mode de calcul : cet indicateur s’obtient à partir d’une moyenne quotidienne, sur une période mensuelle et annuelle. Il n’est
-
-disponible que depuis le 1er novembre 2002, date de mise en œuvre de la nouvelle doctrine d’emploi de la gendarmerie mobile.
+- mode de calcul : cet indicateur s’obtient à partir d’une moyenne quotidienne, sur une période mensuelle et annuelle. Il n’est disponible que depuis le 1er novembre 2002, date de mise en œuvre de la nouvelle doctrine d’emploi de la gendarmerie mobile.
 
 Ces deux indicateurs sont à lire conjointement. L’objectif est de renforcer la participation de la gendarmerie mobile à la sécurité générale.
 

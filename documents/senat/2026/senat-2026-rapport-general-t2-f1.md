@@ -6423,11 +6423,11 @@ Néanmoins, quelques différences sont à relever par rapport au droit actuel da
 
 - ce ne sont pas que les créations d’activités mais aussi les reprises d’activités peuvent également bénéficier du régime d’exonération sur les bénéfices. Le terme de reprise est d’ailleurs défini explicitement au B du I de l’article 44 octies B nouvellement créé ;
 
-## – les plus-values constatées lors de la réévaluation des éléments d’actif sont exclues de l’exonération d’impôt sur les bénéfices ;
+- les plus-values constatées lors de la réévaluation des éléments d’actif sont exclues de l’exonération d’impôt sur les bénéfices ;
 
 - le champ auquel s’applique l’exonération est plus large que celui qui prévaut actuellement en QPV et diffère de celui en vigueur dans les ZFU-TE. Pour être éligible, une entreprise doit exercer une activité commerciale, artisanale, ou qui consiste dans l’exercice d’une profession de santé. Par conséquent, à titre d’exemple, les activités industrielles ne pourront prétendre, comme c’est le cas en ZFU-TE, à une exonération de leurs bénéfices en QPV ;
 
-## – le seuil de moins de 50 salariés est maintenu, mais la condition selon laquelle au moins la moitié d’entre eux doit résider en QPV n’est pas supprimée ;
+- le seuil de moins de 50 salariés est maintenu, mais la condition selon laquelle au moins la moitié d’entre eux doit résider en QPV n’est pas supprimée ;
 
 - le plafonnement du bénéfice exonéré ne l’est qu’en application du règlement européen relatif aux aides de minimis, ce qui correspond à un plafond de 300 000 euros sur trois années glissantes. Le plafonnement actuel de 50 000 euros par contribuable pouvant être majoré en vigueur dans les ZFU-TE n’est pas conservé ;
 
@@ -13474,7 +13474,7 @@ Parlement ont également été renforcés puisque le code de l’entrée et du s
 
 Ainsi, cette taxation est aujourd’hui prévue par les articles L. 436-1 à L. 436-9 du CESEDA et se compose de taxes, d’un éventuel droit de visa de régularisation et de droits de timbre.
 
-## • Les taxes
+## Les taxes
 
 Le tarif de base de la taxe prévue en cas de délivrance ou de renouvellement d’un titre de séjour est de 200 euros en application des dispositions du 1er alinéa de l’article L. 436-1 du CESEDA.
 
@@ -13521,7 +13521,7 @@ Source : commission des finances du Sénat
 <!-- p. 599 -->
 <!-- entete-page: - 599 - -->
 
-## • L’éventuel droit de visa de régularisation
+## L’éventuel droit de visa de régularisation
 
 Une contribution supplémentaire aux taxes susmentionnées, aussi dénommée « droit de visa de régularisation », prévue à l’article L. 436-4 du même code, peut être due par les ressortissants étrangers, préalablement à la délivrance d’un premier titre de séjour, dans deux cas :
 
@@ -13531,7 +13531,7 @@ Une contribution supplémentaire aux taxes susmentionnées, aussi dénommée « 
 
 Son montant est de 200 euros, dont 50 euros à acquitter dès la demande de régularisation1.
 
-## • Le droit de timbre
+## Le droit de timbre
 
 La loi de finances pour 20112 a créé un droit de timbre en vue de financer la production des titres de séjour biométriques délivrés aux étrangers depuis mai 2011. Son montant est fixé, depuis 2020, à 25 euros pour l’ensemble des titres de séjour et sans minoration possible (article L. 436-7 du CESEDA).
 
@@ -14503,19 +14503,19 @@ L’article L. 1615-6 du code général des collectivités territoriales (CGCT) 
 
 étant directement perçue par l’EPCI qui reverse ensuite un montant individuel à chaque commune membre ;
 
-## • aux métropoles de Lyon et du Grand Paris, à la collectivité de Corse, aux collectivités territoriales de Guyane et de Martinique ainsi qu’aux régions issues d’un groupement.
+- aux métropoles de Lyon et du Grand Paris, à la collectivité de Corse, aux collectivités territoriales de Guyane et de Martinique ainsi qu’aux régions issues d’un groupement.
 
 ## - un régime de versement en année N, qui s’opère à trimestre échu et concerne environ 19 % des versements. Il s’applique :
 
-## • aux communes nouvelles ;
+- aux communes nouvelles ;
 
-## • aux communautés de communes ;
+- aux communautés de communes ;
 
-## • aux communautés d’agglomération ;
+- aux communautés d’agglomération ;
 
 - aux métropoles et aux communautés urbaines se substituant à des communautés d’agglomération ;
 
-## • aux établissements publics territoriaux ;
+- aux établissements publics territoriaux ;
 
 - aux dépenses visant à réparer les dommages directement causés par des intempérie exceptionnelles1.
 
@@ -18839,7 +18839,7 @@ Le compte rendu de la réunion sera consultable sur le site du Sénat : http://w
 
 *  *
 
-## – Contribution écrite –
+## Contribution écrite –
 
 ## Union des entreprises de proximité (U2P)
 

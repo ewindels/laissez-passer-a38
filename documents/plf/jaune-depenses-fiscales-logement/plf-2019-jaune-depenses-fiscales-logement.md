@@ -300,9 +300,9 @@ La difficulté à évaluer l’atteinte des objectifs assignés à la TVA à 5,5
 
 Des simulations micro et macro-économiques réalisés par le ministère en charge du logement en 2018, à partir de modèles d’évaluation développés par l’Ademe, permettent d’estimer l’impact positif d’un taux réduit de TVA sur les travaux de rénovation énergétique par rapport au taux de 10 % :
 
-• une augmentation du nombre de rénovations énergétiques : + 127 000 sur une année ;
+- une augmentation du nombre de rénovations énergétiques : + 127 000 sur une année ;
 
-• une augmentation de 10 000 emplois à terme.
+- une augmentation de 10 000 emplois à terme.
 
 D’après le modèle Res-IRF (outil d’évaluation économique de la transition énergétique développé par le Centre International de Recherche sur l’Environnement et le Développement – CIRED – et utilisé par le ministère en charge de l’énergie), le rapport coût-efficacité en énergie conventionnelle s’établit à 0,05 € par kWh évité pour la TVA à 5,5 %.
 
@@ -479,11 +479,11 @@ L’intervention publique ne vise alors plus que des propriétaires de logements
 
 L'analyse des dépôts de dossier « conventionnement avec travaux » pour l'année 2017 laisse apparaître :
 
-• une augmentation nette des dépôts en janvier 2017 (356 contre 165 en 2016 (et 152 en 2015), soit une augmentation de 116%). Elle peut s'expliquer par la période transitoire entre les deux dispositifs fiscaux « Borloo ancien » et « Louer abordable » ;
+- une augmentation nette des dépôts en janvier 2017 (356 contre 165 en 2016 (et 152 en 2015), soit une augmentation de 116%). Elle peut s'expliquer par la période transitoire entre les deux dispositifs fiscaux « Borloo ancien » et « Louer abordable » ;
 
-• suivie d'une période de baisse des dépôts jusqu'à mai 2017 qui peut s'expliquer par un attentisme dû à la parution tardive du décret d'application de Louer abordable (5 mai 2017) ;
+- suivie d'une période de baisse des dépôts jusqu'à mai 2017 qui peut s'expliquer par un attentisme dû à la parution tardive du décret d'application de Louer abordable (5 mai 2017) ;
 
-• et qui s'achève par une période de dépôt de dossiers plus soutenue que les 3 dernières années, de juin à décembre 2017, avec deux pics aux mois de septembre et octobre qui pourraient peut-être trouver un nouvel élément explicatif dans l'éventuelle crainte d'une non-reconduction de la prime d'intermédiation locative. Décembre connaît de manière cyclique une augmentation des dépôts de dossiers notamment en raison des orientations budgétaires.
+- et qui s'achève par une période de dépôt de dossiers plus soutenue que les 3 dernières années, de juin à décembre 2017, avec deux pics aux mois de septembre et octobre qui pourraient peut-être trouver un nouvel élément explicatif dans l'éventuelle crainte d'une non-reconduction de la prime d'intermédiation locative. Décembre connaît de manière cyclique une augmentation des dépôts de dossiers notamment en raison des orientations budgétaires.
 
 Ces constats peuvent trouver des éléments explicatifs au travers des étapes de mise en œuvre de « Louer abordable » par l'Agence.
 

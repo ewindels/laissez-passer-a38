@@ -75,15 +75,11 @@ Les Collectivités locales en chiffres est l’annuaire statistique de la Direct
 
 Les principaux chapitres sur les structures, les finances, les personnels des collectivités locales et les élus locaux donnent, en complément des chiffres, un commentaire succinct et surtout des définitions et des références. Les séries longues sur les divers sujets sont diffusées sous format électronique sur le site https://www.collectivites-locales.gouv.fr/collectivites-locales-chiffres. Un chapitre introductif présente sous forme de graphiques quelques chiffres clés des collectivités locales.
 
-▶ Les chiffres figurant dans cet ouvrage sont ceux disponibles début juillet 2026. Les données des
+- Les chiffres figurant dans cet ouvrage sont ceux disponibles début juillet 2026. Les données des structures communales et intercommunales sont établies au 1er janvier 2026, d’autres peuvent porter sur des années antérieures en fonction de leur cycle de production (comptes et fiscalité en 2025, effectifs en 2024).
 
-structures communales et intercommunales sont établies au 1er janvier 2026, d’autres peuvent porter sur des années antérieures en fonction de leur cycle de production (comptes et fiscalité en 2025, effectifs en 2024).
+- Le champ couvert dans son acception la plus large est celui des administrations publiques locales, qui comprennent les collectivités locales et les organismes divers d’administration locale. On désigne couramment dans cet ouvrage par l’expression « collectivités locales » l’ensemble formé par les collectivités territoriales (terme consacré par la Constitution pour les communes, départements et régions) et les groupements de communes à fiscalité propre (métropoles, communautés urbaines, communautés d’agglomération, communautés de communes). Certaines données portent sur un champ élargi aux syndicats et aux établissements publics locaux.
 
-▶ Le champ couvert dans son acception la plus large est celui des administrations publiques locales,
-
-qui comprennent les collectivités locales et les organismes divers d’administration locale. On désigne couramment dans cet ouvrage par l’expression « collectivités locales » l’ensemble formé par les collectivités territoriales (terme consacré par la Constitution pour les communes, départements et régions) et les groupements de communes à fiscalité propre (métropoles, communautés urbaines, communautés d’agglomération, communautés de communes). Certaines données portent sur un champ élargi aux syndicats et aux établissements publics locaux.
-
-▶ Dans la diffusion des statistiques, on distingue plusieurs ensembles géographiques de la France.
+- Dans la diffusion des statistiques, on distingue plusieurs ensembles géographiques de la France.
 
 La France hexagonale comprend les 96 départements d’Europe. S’y ajoutent les 5 départements d’outre-mer (Dom) : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte. En ajoutant la collectivité de Saint-Martin à cet ensemble formé de la France hexagonale et des cinq départements ou région d’outre-mer, on obtient le territoire économique de référence pour la comptabilité nationale et celui qui fait partie de l’Union européenne. Comme le font couramment les publications statistiques en référence à la définition utilisée par les organismes internationaux, Collectivités locales en chiffres emploie l’expression « France » pour l’ensemble comprenant la France hexagonale et les Dom, auquel s’applique la quasi-totalité des données présentées. Le territoire de la République française com­ prend également la Nouvelle-Calédonie, la Polynésie française, les îles Wallis et Futuna, les Terres australes et antarctiques françaises, les îles éparses de l’Océan indien ainsi que les collectivités à statut particulier, Saint-Barthélemy et Saint-Pierre-et-Miquelon (Saint-Martin étant déjà comptabilisée dans le territoire économique de la France). Ces territoires sont mentionnés dans certains tableaux.
 
@@ -262,7 +258,7 @@ Au 1er janvier 2026, la France métropolitaine et les départements d’Outre-Me
 
 15 000
 
-##### ▶ Voir fiche 2-2
+##### Voir fiche 2-2
 
 10 000
 
@@ -296,7 +292,7 @@ Au cours des années 2010, le nombre d’EPCI à fiscalité propre a baissé, so
 
 1 000
 
-##### ▶ Voir fiche 2-5a
+##### Voir fiche 2-5a
 
 500
 
@@ -332,7 +328,7 @@ Au 1er janvier 2026, les métropoles regroupent 20,1  millions d’habitants (e
 
 20
 
-##### ▶ Voir fiche 2-5a
+##### Voir fiche 2-5a
 
 10
 
@@ -356,7 +352,7 @@ Taux de croissance annuels des principaux agrégats comptables
 
 En 2025, les dépenses de fonctionnement des collectivités locales ont augmenté de + 1,4 % et leurs inves­ tissements de + 1,7 %.
 
-##### ▶ Voir fiche 4-1
+##### Voir fiche 4-1
 
 20
 
@@ -423,7 +419,7 @@ Produits des principales recettes fiscales
 
 Les produits de la fiscalité directe locale sont de 69,5 Md€ en 2025, en hausse de + 1,4 %.
 
-##### ▶ Voir fiche 5-1 (en Md€)
+##### Voir fiche 5-1 (en Md€)
 
 55
 
@@ -507,7 +503,7 @@ Concours de l’État
 
 Fiscalité transférée
 
-##### ▶ Voir fiche 6-1
+##### Voir fiche 6-1
 
 40
 
@@ -595,7 +591,7 @@ Au 31 décembre 2024 on compte 2,1 mil­ lions d’agents dans la fonction publ
 
 0,0
 
-##### ▶ Voir fiche 8-1
+##### Voir fiche 8-1
 
 - 0,2 %
 
@@ -639,7 +635,7 @@ Le nombre d’agents territoriaux par habi­ tant est de 14,5 agents en équiva
 
 0
 
-##### ▶ Voir fiche 8-8
+##### Voir fiche 8-8
 
 Moins de 100 hab.
 
@@ -697,7 +693,7 @@ Par rapport aux autres versants de la fonc­ tion publique, la FPT se caractéri
 
 40
 
-##### ▶ Voir fiche 8-11
+##### Voir fiche 8-11
 
 20
 
@@ -784,19 +780,19 @@ Depuis la révision constitutionnelle du 28 mars 2003, sont définies comme «
 
 - les collectivités d’outre-mer (COM) régies par l’article 74 de la Constitution. Peut s’y ajouter la Nouvelle-Calédonie qui est une collectivité dite sui generis (« de son propre genre ») dont le statut est fixé dans un titre spécial de la Constitution.
 
-▶ La commune C’est la plus petite subdivision administrative française. Certaines communes ont acquis un statut particulier. C’est le cas de Paris, Marseille, Lyon depuis la loi dite « PML » du 31 décembre 1982. La loi no 2010-1563 du 16 décembre 2010 de réforme des col­ lectivités territoriales instaure un nouveau dispositif de fusion de communes aboutissant à la création d’une commune nouvelle soumise aux règles applicables aux communes. La loi no 2015-292 du 16 mars 2015 a complété et modifié le régime des communes nouvelles. Sauf délibérations concordantes contraires des conseils municipaux, des communes déléguées reprenant le nom et les limites territoriales de l’ensemble des anciennes communes dont la commune nouvelle est issue sont instituées au sein de celle-ci. Le conseil municipal de la commune nouvelle peut décider de la sup­ pression des communes déléguées dans un délai qu’il détermine. La commune nouvelle a seule la qualité de collectivité territoriale. La création au sein d’une commune nouvelle de communes déléguées entraîne de plein droit pour chacune d’entre elles :
+- La commune C’est la plus petite subdivision administrative française. Certaines communes ont acquis un statut particulier. C’est le cas de Paris, Marseille, Lyon depuis la loi dite « PML » du 31 décembre 1982. La loi no 2010-1563 du 16 décembre 2010 de réforme des col­ lectivités territoriales instaure un nouveau dispositif de fusion de communes aboutissant à la création d’une commune nouvelle soumise aux règles applicables aux communes. La loi no 2015-292 du 16 mars 2015 a complété et modifié le régime des communes nouvelles. Sauf délibérations concordantes contraires des conseils municipaux, des communes déléguées reprenant le nom et les limites territoriales de l’ensemble des anciennes communes dont la commune nouvelle est issue sont instituées au sein de celle-ci. Le conseil municipal de la commune nouvelle peut décider de la sup­ pression des communes déléguées dans un délai qu’il détermine. La commune nouvelle a seule la qualité de collectivité territoriale. La création au sein d’une commune nouvelle de communes déléguées entraîne de plein droit pour chacune d’entre elles :
 
 - l’institution d’un maire délégué, désigné par le conseil municipal de la commune nouvelle (à titre transitoire et jusqu’au prochain renouvellement du conseil municipal suivant la création de la commune nouvelle, le maire de l’ancienne commune en fonction lors de la création de la commune nouvelle devient de droit maire délégué) ;
 
 - la création d’une annexe de la mairie dans laquelle sont établis les actes de l’état civil concernant les habitants de la commune déléguée.
 
-▶ Le département Créé par la loi du 22 décembre 1789, il devient une collectivité ter­ ritoriale par la loi du 10 août 1871. Les départements d’outre-mer (DOM) ont, quant à eux, été créés par la loi du 19 mars 1946.
+- Le département Créé par la loi du 22 décembre 1789, il devient une collectivité ter­ ritoriale par la loi du 10 août 1871. Les départements d’outre-mer (DOM) ont, quant à eux, été créés par la loi du 19 mars 1946.
 
-▶ La région Elle a été créée par la loi de décentralisation du 2 mars 1982. La première élection des conseillers régionaux au suffrage uni­ versel direct a eu lieu le 16 mars 1986. Leur existence a été consacrée par la révision constitutionnelle du 28 mars 2003 et leur nombre a été réduit, en France métropolitaine, de 22 à 13 par la loi no 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modi­ fiant le calendrier électoral. La collectivité de Corse est dotée d’un statut particulier. Depuis le 1er janvier 2018, elle résulte de la fusion de la collectivité territoriale de Corse et des deux conseils départementaux de Corse.
+- La région Elle a été créée par la loi de décentralisation du 2 mars 1982. La première élection des conseillers régionaux au suffrage uni­ versel direct a eu lieu le 16 mars 1986. Leur existence a été consacrée par la révision constitutionnelle du 28 mars 2003 et leur nombre a été réduit, en France métropolitaine, de 22 à 13 par la loi no 2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modi­ fiant le calendrier électoral. La collectivité de Corse est dotée d’un statut particulier. Depuis le 1er janvier 2018, elle résulte de la fusion de la collectivité territoriale de Corse et des deux conseils départementaux de Corse.
 
-▶ Une collectivité à statut particulier est, en France, une collec­ tivité territoriale qui, en application de l’article 72 de la Constitution, ne relève pas des trois catégories que sont les communes, les départements et les régions, sans pour autant être une collectivité d’outre-mer régie par l’article 73 de la Constitution. Quatre collec­ tivités sont appelées collectivités territoriales uniques (CTU) : la Guyane, la Martinique, Mayotte et la Corse. S’y ajoutent la métro­ pole de Lyon depuis 2015 et la Ville de Paris depuis 2019.
+- Une collectivité à statut particulier est, en France, une collec­ tivité territoriale qui, en application de l’article 72 de la Constitution, ne relève pas des trois catégories que sont les communes, les départements et les régions, sans pour autant être une collectivité d’outre-mer régie par l’article 73 de la Constitution. Quatre collec­ tivités sont appelées collectivités territoriales uniques (CTU) : la Guyane, la Martinique, Mayotte et la Corse. S’y ajoutent la métro­ pole de Lyon depuis 2015 et la Ville de Paris depuis 2019.
 
-▶ Les collectivités d’outre-mer (COM) peuvent être considérées au nombre de 8. Ce sont, aux termes de la révision constitution­ nelle du 28 mars 2003, les cinq territoires de la République fran­ çaise dont le statut est régi par l’article 74 de la Constitution. Ces territoires ont des statuts et une organisation interne très divers régis par la loi organique. Ce sont Saint-Pierre-et-Miquelon (géré par un conseil territorial, et comprenant deux communes), Saint Barthélémy (géré par un conseil territorial), Saint Martin (géré par un conseil territorial), Wallis et Futuna (comprenant trois circonscrip­ tions correspondant chacun à un royaume) et la Polynésie (collec­ tivité d’outre-mer qui comprend 48 communes, regroupées dans 3 EPCi à fiscalité propre). À ces collectivités s’ajoutent la Nouvelle Calédonie, dont le statut est régi par le titre XIII de la Constitution, organisée en trois pro­ vinces et regroupant 33 communes ; les terres australes et antarc­ tiques françaises (TAAF), sans population, découpées en cinq districts (dont les Iles éparses de l’océan Indien rattachées aux TAAF depuis 2007) ; l’île de Clipperton, sans population, placée directement sous l’autorité du gouvernement.
+- Les collectivités d’outre-mer (COM) peuvent être considérées au nombre de 8. Ce sont, aux termes de la révision constitution­ nelle du 28 mars 2003, les cinq territoires de la République fran­ çaise dont le statut est régi par l’article 74 de la Constitution. Ces territoires ont des statuts et une organisation interne très divers régis par la loi organique. Ce sont Saint-Pierre-et-Miquelon (géré par un conseil territorial, et comprenant deux communes), Saint Barthélémy (géré par un conseil territorial), Saint Martin (géré par un conseil territorial), Wallis et Futuna (comprenant trois circonscrip­ tions correspondant chacun à un royaume) et la Polynésie (collec­ tivité d’outre-mer qui comprend 48 communes, regroupées dans 3 EPCi à fiscalité propre). À ces collectivités s’ajoutent la Nouvelle Calédonie, dont le statut est régi par le titre XIII de la Constitution, organisée en trois pro­ vinces et regroupant 33 communes ; les terres australes et antarc­ tiques françaises (TAAF), sans population, découpées en cinq districts (dont les Iles éparses de l’océan Indien rattachées aux TAAF depuis 2007) ; l’île de Clipperton, sans population, placée directement sous l’autorité du gouvernement.
 
 2) Les groupements de collectivités
 
@@ -806,37 +802,37 @@ Les établissements publics de coopération intercommunale (EPCI) désignent les
 
 - les syndicats de communes, i.e. la forme sans fiscalité propre, financée par les contributions des communes qui en sont membres, dont les syndicats intercommunaux à vocation unique (SIVU) et les syndicats intercommunaux à vocation multiple (SIVOM), regroupés sous la dénomination de syndicats de com­ munes. Les 11 établissements publics territoriaux (EPT) de la métropole du Grand Paris sont une forme particulière de syndicat intercommunal. Forment la catégorie des groupements de collectivités territo­ riales les établissements publics de coopération intercommunale (EPCI) et les syndicats mixtes fermés et certains syndicats mixtes ouverts (ceux visés à l’article L. 5721-8 du CGCT), les pôles métro­ politains, les pôles d’équilibre territorial et rural (PETR), les agences départementales, les institutions ou organismes interdépartemen­ taux et les ententes interrégionales.
 
-▶ La communauté de communes (CC) Créée par la loi du 6 février 1992 et renforcée par la loi du 12 juillet 1999, la communauté de communes est un EPCI à fisca­ lité propre regroupant plusieurs communes, associées au sein d’un espace de solidarité, autour d’un projet commun de développement économique et d’aménagement de l’espace.
+- La communauté de communes (CC) Créée par la loi du 6 février 1992 et renforcée par la loi du 12 juillet 1999, la communauté de communes est un EPCI à fisca­ lité propre regroupant plusieurs communes, associées au sein d’un espace de solidarité, autour d’un projet commun de développement économique et d’aménagement de l’espace.
 
 <!-- p. 20 -->
 <!-- entete-page: 2 Les collectivités locales et leur population -->
 <!-- pied-page: 18 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
-▶ La communauté d’agglomération (CA) Créée par la loi du 12 juillet 1999 et modifiée par la loi du 16 décembre 2010, la communauté d’agglomération est un EPCI à fiscalité propre regroupant plusieurs communes formant, à la date de sa création, un ensemble de plus de 50 000 habitants d’un seul tenant et sans enclave, autour d’une ou plusieurs com­ munes-centre de plus de 15 000 habitants (des dérogations existent pour ces deux seuils démographiques).
+- La communauté d’agglomération (CA) Créée par la loi du 12 juillet 1999 et modifiée par la loi du 16 décembre 2010, la communauté d’agglomération est un EPCI à fiscalité propre regroupant plusieurs communes formant, à la date de sa création, un ensemble de plus de 50 000 habitants d’un seul tenant et sans enclave, autour d’une ou plusieurs com­ munes-centre de plus de 15 000 habitants (des dérogations existent pour ces deux seuils démographiques).
 
-▶ La communauté urbaine (CU) La communauté urbaine regroupe depuis la loi du 16 décembre 2010 plusieurs communes formant un ensemble de plus de 450 000 habi­ tants, d’un seul tenant et sans enclave. La loi du 27 janvier 2014 abaisse ce seuil de création de la CU à 250 000 habitants. Les com­ munautés existant antérieurement à la loi de 1999 peuvent avoir des effectifs inférieurs à ce seuil. Forme de coopération plus intégrée que la communauté d’agglomération, la communauté urbaine dis­ pose de compétences plus larges que celle-ci.
+- La communauté urbaine (CU) La communauté urbaine regroupe depuis la loi du 16 décembre 2010 plusieurs communes formant un ensemble de plus de 450 000 habi­ tants, d’un seul tenant et sans enclave. La loi du 27 janvier 2014 abaisse ce seuil de création de la CU à 250 000 habitants. Les com­ munautés existant antérieurement à la loi de 1999 peuvent avoir des effectifs inférieurs à ce seuil. Forme de coopération plus intégrée que la communauté d’agglomération, la communauté urbaine dis­ pose de compétences plus larges que celle-ci.
 
-▶ La métropole Créée par la loi no 2010-1563 du 16 décembre 2010 de réforme des collectivités territoriales, la métropole était initialement un EPCI regroupant des communes, formant à la date de sa création un ensemble de plus de 500 000 habitants d’un seul tenant et sans enclave. La loi no 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) a redéfini les métropoles de droit commun et leurs compétences. Au 1er janvier 2015, ont été transformés automati­ quement en métropole huit EPCI à fiscalité propre qui formaient un ensemble de plus de 400 000 habitants dans une aire urbaine, au sens de l’Insee, de plus de 650 000 habitants. Deux autres EPCI à fiscalité propre ont été transformés en métropole selon un dispositif de transformation facultative. Cette loi comporte également des dispositions spécifiques sur la métropole d’Aix-Marseille-Provence et la métropole du Grand Paris, qui ont été mises en place le 1er jan­ vier 2016. La loi no 2017-257 du 28 février 2017 relative au statut de Paris et à l’aménagement métropolitain a assoupli les conditions de création d’une métropole et a ouvert la possibilité à de nouveaux EPCI de se transformer en métropoles.
+- La métropole Créée par la loi no 2010-1563 du 16 décembre 2010 de réforme des collectivités territoriales, la métropole était initialement un EPCI regroupant des communes, formant à la date de sa création un ensemble de plus de 500 000 habitants d’un seul tenant et sans enclave. La loi no 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) a redéfini les métropoles de droit commun et leurs compétences. Au 1er janvier 2015, ont été transformés automati­ quement en métropole huit EPCI à fiscalité propre qui formaient un ensemble de plus de 400 000 habitants dans une aire urbaine, au sens de l’Insee, de plus de 650 000 habitants. Deux autres EPCI à fiscalité propre ont été transformés en métropole selon un dispositif de transformation facultative. Cette loi comporte également des dispositions spécifiques sur la métropole d’Aix-Marseille-Provence et la métropole du Grand Paris, qui ont été mises en place le 1er jan­ vier 2016. La loi no 2017-257 du 28 février 2017 relative au statut de Paris et à l’aménagement métropolitain a assoupli les conditions de création d’une métropole et a ouvert la possibilité à de nouveaux EPCI de se transformer en métropoles.
 
-▶ La métropole de Lyon Contrairement aux autres métropoles, la métropole de Lyon est une collectivité territoriale à part entière et non un EPCI. La métropole de Lyon est une collectivité à statut particulier, au sens de l’article 72 de la Constitution, qui exerce à la fois les compétences dévolues aux conseils départementaux et celles dévolues aux métropoles. On ne comptabilise pas la métropole de Lyon comme un EPCI à fiscalité propre, mais elle est prise en compte dans la détermination du nombre de communes et du nombre d’habitants couverts par une intercommunalité à fiscalité propre.
+- La métropole de Lyon Contrairement aux autres métropoles, la métropole de Lyon est une collectivité territoriale à part entière et non un EPCI. La métropole de Lyon est une collectivité à statut particulier, au sens de l’article 72 de la Constitution, qui exerce à la fois les compétences dévolues aux conseils départementaux et celles dévolues aux métropoles. On ne comptabilise pas la métropole de Lyon comme un EPCI à fiscalité propre, mais elle est prise en compte dans la détermination du nombre de communes et du nombre d’habitants couverts par une intercommunalité à fiscalité propre.
 
-▶ Le syndicat d’agglomération nouvelle (SAN) Le syndicat d’agglomération nouvelle est une structure de coopé­ ration intercommunale mise en place pour organiser les villes nou­ velles. Il n’existe plus de SAN depuis l’instauration de la loi NOTRe.
+- Le syndicat d’agglomération nouvelle (SAN) Le syndicat d’agglomération nouvelle est une structure de coopé­ ration intercommunale mise en place pour organiser les villes nou­ velles. Il n’existe plus de SAN depuis l’instauration de la loi NOTRe.
 
-▶ Les syndicats intercommunaux à vocation multiple (SIVOM) Les SIVOM sont des EPCI. Leur objet n’est pas limité à une seule œuvre ou à seul objet d’intérêt intercommunal, mais comprend de multiples compétences. Le SIVOM exerce des responsabilités variées qui lui ont été confiées par les différentes communes. Ces dernières participent étroitement au pilotage du SIVOM.
+- Les syndicats intercommunaux à vocation multiple (SIVOM) Les SIVOM sont des EPCI. Leur objet n’est pas limité à une seule œuvre ou à seul objet d’intérêt intercommunal, mais comprend de multiples compétences. Le SIVOM exerce des responsabilités variées qui lui ont été confiées par les différentes communes. Ces dernières participent étroitement au pilotage du SIVOM.
 
-▶ Les syndicats intercommunaux à vocation unique (SIVU) Les SIVU sont des EPCI. Leur fonctionnement est similaire à celui d’un syndicat intercommunal à vocation multiple (SIVOM) à la diffé­ rence près qu’un SIVU ne dispose que d’une unique compétence fixée dans ses statuts : c’est un syndicat spécialisé. Historiquement c’est la plus ancienne structure intercommunale puisqu’elle a été créée par la loi du 22 mars 1890 sur les syndicats de communes. SIVU et SIVOM ne forment qu’une catégorie juridique, celle des syndicats de communes.
+- Les syndicats intercommunaux à vocation unique (SIVU) Les SIVU sont des EPCI. Leur fonctionnement est similaire à celui d’un syndicat intercommunal à vocation multiple (SIVOM) à la diffé­ rence près qu’un SIVU ne dispose que d’une unique compétence fixée dans ses statuts : c’est un syndicat spécialisé. Historiquement c’est la plus ancienne structure intercommunale puisqu’elle a été créée par la loi du 22 mars 1890 sur les syndicats de communes. SIVU et SIVOM ne forment qu’une catégorie juridique, celle des syndicats de communes.
 
-▶ Les syndicats mixtes Ils ont été créés par un décret de 1935 pour donner aux collectivités la capacité de s’associer entre elles ou avec des établissements publics. Plusieurs constructions sont possibles : le syndicat mixte fermé qui associe (sauf exceptions prévues par l’article L. 5711-4) uniquement des communes et des EPCI, et le syndicat mixte ouvert qui inclut parmi ses membres différents échelons de collectivités territoriales ou des établissements publics tels qu’une chambre de commerce et d’industrie (CCI). Bien que soumis aux règles applicables aux EPCI, les syndicats mixtes ne sont pas au sens propre des EPCI, cette qualité étant réservée aux groupements de communes.
+- Les syndicats mixtes Ils ont été créés par un décret de 1935 pour donner aux collectivités la capacité de s’associer entre elles ou avec des établissements publics. Plusieurs constructions sont possibles : le syndicat mixte fermé qui associe (sauf exceptions prévues par l’article L. 5711-4) uniquement des communes et des EPCI, et le syndicat mixte ouvert qui inclut parmi ses membres différents échelons de collectivités territoriales ou des établissements publics tels qu’une chambre de commerce et d’industrie (CCI). Bien que soumis aux règles applicables aux EPCI, les syndicats mixtes ne sont pas au sens propre des EPCI, cette qualité étant réservée aux groupements de communes.
 
-▶ L’établissement public territorial (EPT) L’EPT est un établissement public à statut particulier. La métropole du Grand Paris (MGP) comprend Paris et onze territoires (établis­ sements publics territoriaux, EPT), d’un seul tenant et sans enclave d’au moins 300 000 habitants. Les EPT exercent un certain nombre de compétences de proximité en lieu et place des communes.
+- L’établissement public territorial (EPT) L’EPT est un établissement public à statut particulier. La métropole du Grand Paris (MGP) comprend Paris et onze territoires (établis­ sements publics territoriaux, EPT), d’un seul tenant et sans enclave d’au moins 300 000 habitants. Les EPT exercent un certain nombre de compétences de proximité en lieu et place des communes.
 
-▶ Le pôle métropolitain Il a été créé par la loi no 2010-1563 du 16 décembre 2010. Les conditions d’éligibilité ont été modifiées par la loi du 27 janvier 2014. Actuellement, le pôle métropolitain regroupe des EPCI à fiscalité propre dont au moins un comptant plus de 100 000 habitants. Par dérogation, le pôle métropolitain peut regrouper, sur un territoire d’un seul tenant et sans enclave, des EPCI à fiscalité propre com­ prenant au moins un EPCI de plus de 50 000 habitants limitrophe d’un état étranger. Les départements et régions peuvent également adhérer à un pôle métropolitain.
+- Le pôle métropolitain Il a été créé par la loi no 2010-1563 du 16 décembre 2010. Les conditions d’éligibilité ont été modifiées par la loi du 27 janvier 2014. Actuellement, le pôle métropolitain regroupe des EPCI à fiscalité propre dont au moins un comptant plus de 100 000 habitants. Par dérogation, le pôle métropolitain peut regrouper, sur un territoire d’un seul tenant et sans enclave, des EPCI à fiscalité propre com­ prenant au moins un EPCI de plus de 50 000 habitants limitrophe d’un état étranger. Les départements et régions peuvent également adhérer à un pôle métropolitain.
 
-▶ Le pôle d’équilibre territorial et rural (PETR) Créé par la loi no 2014-58 du 27 janvier 2014, le pôle d’équilibre territorial et rural est un établissement public constitué par accord entre plusieurs EPCI à fiscalité propre, au sein d’un périmètre d’un seul tenant et sans enclave. Un EPCI à fiscalité propre ne peut appartenir à plus d’un pôle d’équilibre territorial et rural. Le PETR est soumis aux règles applicables aux syndicats mixtes. Lorsqu’une commune nouvelle est issue de la fusion de toutes les communes d’un EPCI à fiscalité propre membre d’un PETR, cette commune nouvelle peut rester membre de ce PETR jusqu’à son adhésion à un EPCI à fiscalité propre.
+- Le pôle d’équilibre territorial et rural (PETR) Créé par la loi no 2014-58 du 27 janvier 2014, le pôle d’équilibre territorial et rural est un établissement public constitué par accord entre plusieurs EPCI à fiscalité propre, au sein d’un périmètre d’un seul tenant et sans enclave. Un EPCI à fiscalité propre ne peut appartenir à plus d’un pôle d’équilibre territorial et rural. Le PETR est soumis aux règles applicables aux syndicats mixtes. Lorsqu’une commune nouvelle est issue de la fusion de toutes les communes d’un EPCI à fiscalité propre membre d’un PETR, cette commune nouvelle peut rester membre de ce PETR jusqu’à son adhésion à un EPCI à fiscalité propre.
 
 3) Populations
 
-▶ Le recensement de la population La nouvelle méthode de recensement (voir loi du 27 février 2002) repose sur deux principes :
+- Le recensement de la population La nouvelle méthode de recensement (voir loi du 27 février 2002) repose sur deux principes :
 
 - les communes de moins de 10 000 habitants réalisent désormais une enquête de recensement exhaustive tous les cinq ans, à raison d’un cinquième des communes chaque année ;
 
@@ -848,13 +844,13 @@ Les établissements publics de coopération intercommunale (EPCI) désignent les
 
 Les autres COM ainsi que la Nouvelle-Calédonie procèdent, par dérogation (article 157), à des recensements généraux de la popu­ lation tous les cinq ans. Pour Mayotte, le dernier recensement général a eu lieu en 2017, sous la forme d’une enquête exhaustive dans toutes les communes. À la suite de la loi no 2017–256 du 28 février 2017 relative à l’égalité réelle outre-mer, Mayotte intègre progressivement le même protocole de collecte annuelle que les autres départements français.
 
-▶ Les populations de référence authentifiées par décret regroupent, pour chaque commune, sa population totale, sa population municipale et sa population comptée à part. Le décret no 2003-485 publié au Journal officiel du 8 juin 2003, relatif au recensement de la population fixe les différentes catégories de population et leur composition.
+- Les populations de référence authentifiées par décret regroupent, pour chaque commune, sa population totale, sa population municipale et sa population comptée à part. Le décret no 2003-485 publié au Journal officiel du 8 juin 2003, relatif au recensement de la population fixe les différentes catégories de population et leur composition.
 
-▶ La population municipale comprend les personnes ayant leur résidence habituelle (au sens du décret) sur le territoire de la commune, dans un logement ou une communauté, les personnes détenues dans les établissements pénitentiaires de la commune, les personnes sans-abri recensées sur le territoire de la commune et les personnes résidant habituellement dans une habitation mobile recensée sur le territoire de la commune.
+- La population municipale comprend les personnes ayant leur résidence habituelle (au sens du décret) sur le territoire de la commune, dans un logement ou une communauté, les personnes détenues dans les établissements pénitentiaires de la commune, les personnes sans-abri recensées sur le territoire de la commune et les personnes résidant habituellement dans une habitation mobile recensée sur le territoire de la commune.
 
-▶ La population comptée à part comprend certaines personnes dont la résidence habituelle (au sens du décret) est dans une autre commune mais qui ont conservé une résidence sur le territoire de la commune.
+- La population comptée à part comprend certaines personnes dont la résidence habituelle (au sens du décret) est dans une autre commune mais qui ont conservé une résidence sur le territoire de la commune.
 
-▶ La population totale d’une commune est égale à la somme de la population municipale et de la population comptée à part de la commune.
+- La population totale d’une commune est égale à la somme de la population municipale et de la population comptée à part de la commune.
 
 <!-- p. 22 -->
 <!-- entete-page: 2-1 Le découpage administratif de la République et sa population -->
@@ -1657,31 +1653,31 @@ Les données détaillées sont disponibles sur le site de l’Insee : www.inse
 
 #### DÉFINITIONS
 
-▶ Les administrations publiques (APU) représentent l’ensemble des unités institutionnelles dont la fonction principale est de pro­ duire des services non marchands ou d’effectuer des opérations de redistribution du revenu et des richesses nationales. Elles tirent la majeure partie de leurs ressources de contributions obligatoires. Le secteur des administrations publiques comprend les administra­ tions publiques centrales (État, Organismes divers d’administration centrale), les administrations publiques locales et les administra­ tions de sécurité sociale.
+- Les administrations publiques (APU) représentent l’ensemble des unités institutionnelles dont la fonction principale est de pro­ duire des services non marchands ou d’effectuer des opérations de redistribution du revenu et des richesses nationales. Elles tirent la majeure partie de leurs ressources de contributions obligatoires. Le secteur des administrations publiques comprend les administra­ tions publiques centrales (État, Organismes divers d’administration centrale), les administrations publiques locales et les administra­ tions de sécurité sociale.
 
-▶ Les administrations publiques locales (APUL) comprennent les collectivités locales et les organismes divers d’administration locale (ODAL).
+- Les administrations publiques locales (APUL) comprennent les collectivités locales et les organismes divers d’administration locale (ODAL).
 
-▶ Les collectivités locales au sens de la comptabilité nationale correspondent aux collectivités territoriales (communes, départe­ ments, régions), aux groupements à fiscalité propre (métropoles, communautés urbaines, communautés d’agglomération, com­ munautés de communes et syndicats d’agglomération nouvelle jusqu’en 2015) et à certaines activités des syndicats de communes. En comptabilité nationale, les comptes des collectivités locales présentent des résultats différents de ceux diffusés à partir des comptes de gestion ou des comptes administratifs.
+- Les collectivités locales au sens de la comptabilité nationale correspondent aux collectivités territoriales (communes, départe­ ments, régions), aux groupements à fiscalité propre (métropoles, communautés urbaines, communautés d’agglomération, com­ munautés de communes et syndicats d’agglomération nouvelle jusqu’en 2015) et à certaines activités des syndicats de communes. En comptabilité nationale, les comptes des collectivités locales présentent des résultats différents de ceux diffusés à partir des comptes de gestion ou des comptes administratifs.
 
-▶ Les organismes divers d’administration locale (ODAL) cor­ respondent principalement aux établissements publics locaux (centres communaux ou intercommunaux d’action sociale [CCAS, CIAS], caisses des écoles, services départementaux d’incendie et de secours [SDIS]...) aux établissements publics locaux d’ensei­ gnement (collèges, lycées d’enseignement général et professionnel – hors masse salariale des enseignants), aux associations récréa­ tives et culturelles financées majoritairement par les collectivités territoriales et aux chambres consulaires (commerce et indus­ trie, agriculture et métiers). À noter que deux structures de taille conséquente sont classées en ODAL : Ile-de-France Mobilités et la Société du Grand Paris (SGP).
+- Les organismes divers d’administration locale (ODAL) cor­ respondent principalement aux établissements publics locaux (centres communaux ou intercommunaux d’action sociale [CCAS, CIAS], caisses des écoles, services départementaux d’incendie et de secours [SDIS]...) aux établissements publics locaux d’ensei­ gnement (collèges, lycées d’enseignement général et professionnel – hors masse salariale des enseignants), aux associations récréa­ tives et culturelles financées majoritairement par les collectivités territoriales et aux chambres consulaires (commerce et indus­ trie, agriculture et métiers). À noter que deux structures de taille conséquente sont classées en ODAL : Ile-de-France Mobilités et la Société du Grand Paris (SGP).
 
-▶ Les organismes divers d’administration centrale (ODAC) sont des organismes auxquels l’État a confié une compétence fonction­ nelle, spécialisée, au niveau national : Pôle emploi, Météo-France ou encore l’Inserm sont des ODAC. Ils possèdent des statuts juri­ diques variés – souvent des établissements publics à caractère administratif (EPA), en général dotés de la personnalité juridique. Il existe plus de 700 organismes de ce type.
+- Les organismes divers d’administration centrale (ODAC) sont des organismes auxquels l’État a confié une compétence fonction­ nelle, spécialisée, au niveau national : Pôle emploi, Météo-France ou encore l’Inserm sont des ODAC. Ils possèdent des statuts juri­ diques variés – souvent des établissements publics à caractère administratif (EPA), en général dotés de la personnalité juridique. Il existe plus de 700 organismes de ce type.
 
-▶ Valeur ajoutée Solde du compte de production. Elle est égale à la valeur de la production diminuée de la consommation intermédiaire. La valeur ajoutée des services non marchands est égale à la différence entre le coût total de production de ces services et la valeur des consom­ mations intermédiaires.
+- Valeur ajoutée Solde du compte de production. Elle est égale à la valeur de la production diminuée de la consommation intermédiaire. La valeur ajoutée des services non marchands est égale à la différence entre le coût total de production de ces services et la valeur des consom­ mations intermédiaires.
 
-▶ Formation brute de capital fixe (FBCF) La FBCF ou formation brute de capital fixe est l’agrégat qui mesure en comptabilité nationale l’investissement (acquisitions moins ces­ sions) en capital fixe des différents agents économiques résidents.
+- Formation brute de capital fixe (FBCF) La FBCF ou formation brute de capital fixe est l’agrégat qui mesure en comptabilité nationale l’investissement (acquisitions moins ces­ sions) en capital fixe des différents agents économiques résidents.
 
-▶ Les prélèvements obligatoires sont les impôts et cotisations sociales effectives reçus par les administrations publiques et les institutions européennes. Les prélèvements obligatoires sont nets des montants dus non recouvrables.
+- Les prélèvements obligatoires sont les impôts et cotisations sociales effectives reçus par les administrations publiques et les institutions européennes. Les prélèvements obligatoires sont nets des montants dus non recouvrables.
 
-▶ Les prélèvements obligatoires revenant aux APUL comportent :
+- Les prélèvements obligatoires revenant aux APUL comportent :
 
 - les impôts directement perçus par les APUL à savoir l’ensemble des impôts traditionnels directs et indirects, à l’exception de cer­ tains impôts considérés comme un service à l’instar de la taxe pour l’enlèvement des ordures ménagères ;
 
 - les transferts de recettes fiscales en provenance de l’État corres­ pondant aux compensations de dégrèvements et exonérations au titre des taxes directes locales. Les compensations intégrées aux dotations de l’État (compensation de la part salaire de la taxe professionnelle) ne font pas partie des prélèvements obligatoires.
 
-▶ Capacité ou besoin de financement La capacité de financement est le solde du compte de capital. Ce solde est égal à l’épargne brute augmentée des transferts nets en capital et diminuée des dépenses faites à des fins d’accumulation : FBCF, variations de stocks, acquisitions nettes d’objets de valeur et d’actifs non financiers non produits (terrains, actifs incorporels...). On parle de capacité de financement si le solde est positif, et de besoin de financement s’il est négatif.
+- Capacité ou besoin de financement La capacité de financement est le solde du compte de capital. Ce solde est égal à l’épargne brute augmentée des transferts nets en capital et diminuée des dépenses faites à des fins d’accumulation : FBCF, variations de stocks, acquisitions nettes d’objets de valeur et d’actifs non financiers non produits (terrains, actifs incorporels...). On parle de capacité de financement si le solde est positif, et de besoin de financement s’il est négatif.
 
-▶ Produit intérieur brut aux prix du marché / PIB Agrégat représentant le résultat final de l’activité de production des unités productrices résidentes. Il peut se définir de trois manières :
+- Produit intérieur brut aux prix du marché / PIB Agrégat représentant le résultat final de l’activité de production des unités productrices résidentes. Il peut se définir de trois manières :
 
 - le PIB est égal à la somme des valeurs ajoutées brutes des différents secteurs institutionnels ou des différentes branches d’activité, augmentée des impôts moins les subventions sur les produits (lesquels ne sont pas affectés aux secteurs et aux branches d’activité) ;
 
@@ -2069,9 +2065,9 @@ Tous ces documents sont disponibles sur le site : www.collectivites-locales.gou
 
 #### DÉFINITIONS
 
-▶ Délai de désendettement Cet indicateur (dette au 31/12 rapportée à l’épargne brute) répond à la question : en combien d’années une collectivité peut-elle rem­ bourser sa dette si elle utilise pour cela la totalité de son épargne brute ? Un indicateur qui augmente indique donc une situation qui se dégrade.
+- Délai de désendettement Cet indicateur (dette au 31/12 rapportée à l’épargne brute) répond à la question : en combien d’années une collectivité peut-elle rem­ bourser sa dette si elle utilise pour cela la totalité de son épargne brute ? Un indicateur qui augmente indique donc une situation qui se dégrade.
 
-▶ Les ratios financiers obligatoires Pour les communes de 3 500 habitants ou plus, les données syn­ thétiques sur la situation financière de la collectivité, prévues par l’article L. 2313-1 du code général des collectivités territoriales (CGCT) comprennent onze ratios définis à l’article R. 2313-1. Ces ratios sont aussi calculés pour les groupements à fiscalité propre, les départements (articles L. 3313-1 et R. 3313-1) et les régions (articles L. 4313-2 et R. 4313-1). Toutefois, le ratio 8, qui correspond au coefficient de mobilisation du potentiel fiscal, n’est plus calculé.
+- Les ratios financiers obligatoires Pour les communes de 3 500 habitants ou plus, les données syn­ thétiques sur la situation financière de la collectivité, prévues par l’article L. 2313-1 du code général des collectivités territoriales (CGCT) comprennent onze ratios définis à l’article R. 2313-1. Ces ratios sont aussi calculés pour les groupements à fiscalité propre, les départements (articles L. 3313-1 et R. 3313-1) et les régions (articles L. 4313-2 et R. 4313-1). Toutefois, le ratio 8, qui correspond au coefficient de mobilisation du potentiel fiscal, n’est plus calculé.
 
 À noter : Pour la détermination des montants de dépenses ou recettes réelles de fonctionnement à retenir pour le calcul des ratios, les reversements de fiscalité liés au FNGIR et aux différents fonds de péréquation horizon­ tale sont comptabilisés en moindres recettes.
 
@@ -2109,7 +2105,7 @@ la population totale issue du recensement est forfaitairement majorée d’un ha
 
 - majoration pour places de caravanes dans les aires d’accueil des gens du voyage. Selon la même logique, la population totale est majorée d’un habitant par place de caravane située sur une aire d’accueil des gens du voyage. La majoration de population est portée à deux habitants par place de caravane pour les com­ munes éligibles l’année précédente à la dotation de solidarité urbaine (DSU) ou à la première fraction (bourg-centre) de la dota­ tion de solidarité rurale (DSR). Les caravanes de campings dans le cadre de l’hôtellerie de plein air ne sont pas concernées. Une fois effectuées ces deux majorations de la population totale, on obtient une population forfaitaire, dite « population DGF », car utilisée pour calculer la principale dotation que lui verse l’État pour son fonctionnement, la dotation globale de fonctionnement (DGF). Dans les tableaux du chapitre 4.7b, les ratios relatifs aux communes touristiques sont calculés par rapport à la population DGF. Les ratios des autres chapitres sont calculés par rapport à la popu­ lation totale.
 
-▶ Les communes touristiques Au sein de l’article L. 2334-7 du CGCT, la dénomination « commune touristique » désigne les collectivités qui étaient bénéficiaires de la dotation supplémentaire touristique, aujourd’hui intégrée au sein de la dotation forfaitaire (loi no 93-1436 du 31 décembre 1993) dans la dotation globale de fonctionnement. La dotation touristique se fondait sur la capacité d’accueil et d’hébergement de la commune. Parmi les communes touristiques, on distingue les catégories suivantes :
+- Les communes touristiques Au sein de l’article L. 2334-7 du CGCT, la dénomination « commune touristique » désigne les collectivités qui étaient bénéficiaires de la dotation supplémentaire touristique, aujourd’hui intégrée au sein de la dotation forfaitaire (loi no 93-1436 du 31 décembre 1993) dans la dotation globale de fonctionnement. La dotation touristique se fondait sur la capacité d’accueil et d’hébergement de la commune. Parmi les communes touristiques, on distingue les catégories suivantes :
 
 - les communes touristiques du littoral maritime (source : Service de la donnée et des études statistiques (SDES) du ministère en charge de l’environnement) ;
 
@@ -2117,7 +2113,7 @@ la population totale issue du recensement est forfaitairement majorée d’un ha
 
 - les communes touristiques « supports de station de sports d’hiver », définies à partir de la capacité d’hébergement et de la présence de remontées mécaniques (source : Service d’études d’aménagement touristique de la montagne-2005).
 
-▶ Les communes classées en zone de montagne Le classement des communes en zone de montagne repose sur les dispositions du règlement no  1257/1999 du Conseil de l’UE du 17 mai 1999 concernant le soutien au développement rural et plus particulièrement sur son article 18 pour la montagne, et la directive 76/401/CEE du Conseil du 6 avril 1976 (détermination précise des critères pour le classement en France en zone de montagne).
+- Les communes classées en zone de montagne Le classement des communes en zone de montagne repose sur les dispositions du règlement no 1257/1999 du Conseil de l’UE du 17 mai 1999 concernant le soutien au développement rural et plus particulièrement sur son article 18 pour la montagne, et la directive 76/401/CEE du Conseil du 6 avril 1976 (détermination précise des critères pour le classement en France en zone de montagne).
 
 <!-- p. 47 -->
 <!-- entete-page: et de leurs groupements à fiscalité propre 4-1 Les comptes des collectivités territoriales -->
@@ -3735,37 +3731,37 @@ Aux impôts directs s’ajoutent d’autres taxes locales, dont les plus importa
 
 Taxes « ménages »
 
-▶ Taxe d’habitation sur les résidences secondaires (THRS) Perçue par le bloc communal, elle est due par l’occupant – au 1er janvier de l’année d’imposition – d’un immeuble au titre de la résidence secondaire, et quelle que soit sa qualité : propriétaire ou locataire.
+- Taxe d’habitation sur les résidences secondaires (THRS) Perçue par le bloc communal, elle est due par l’occupant – au 1er janvier de l’année d’imposition – d’un immeuble au titre de la résidence secondaire, et quelle que soit sa qualité : propriétaire ou locataire.
 
-▶ Taxe d’habitation des logements vacants (THLV) Impôt direct facultatif. Depuis 2007, sous réserve que la taxe annuelle sur les logements vacants (TLV) ne soit pas applicable sur leur territoire, les communes peuvent assujettir à la taxe d’habita­ tion des logements vacants (THLV) depuis plus de 5 ans au 1er jan­ vier de l’année d’imposition. À compter de 2012, ce dispositif est étendu aux établissements publics de coopération intercommunale (EPCI) à fiscalité propre lorsqu’ils remplissent certaines conditions.
+- Taxe d’habitation des logements vacants (THLV) Impôt direct facultatif. Depuis 2007, sous réserve que la taxe annuelle sur les logements vacants (TLV) ne soit pas applicable sur leur territoire, les communes peuvent assujettir à la taxe d’habita­ tion des logements vacants (THLV) depuis plus de 5 ans au 1er jan­ vier de l’année d’imposition. À compter de 2012, ce dispositif est étendu aux établissements publics de coopération intercommunale (EPCI) à fiscalité propre lorsqu’ils remplissent certaines conditions.
 
-▶ Majoration de 20 % de la THRS Afin d’inciter à l’affectation des locaux d’habitation à la résidence principale de leurs occupants dans les zones où existe un déséqui­ libre marqué entre l’offre et la demande de logements, l’article 31 de la loi no 2014-1655 du 29 décembre 2014 de finances rectifi­ cative pour 2014 a institué la possibilité pour les communes de majorer de 20 % la part communale de la taxe d’habitation des logements meublés non affectés à l’habitation principale. Les per­ sonnes contraintes de disposer d’un deuxième logement proche de l’endroit où elles exercent leur activité professionnelle bénéficient d’un dégrèvement. Il en est de même des personnes de condition modeste qui s’installent durablement dans une maison de retraite ou un établissement de soins de longue durée et qui bénéficient, pour leur ancienne résidence principale, en application de l’ar­ ticle 1391 B bis du CGI ou de l’article 1414 B du CGI, du maintien des allègements de taxe foncière ou de taxe d’habitation ainsi que, plus généralement, de toute autre personne établissant qu’elle ne peut, pour une cause étrangère à sa volonté, affecter son logement à un usage d’habitation principale. Cette majoration de taxe d’ha­ bitation est codifiée à l’article 1407 ter du CGI et peut être instituée à compter de 2015.
+- Majoration de 20 % de la THRS Afin d’inciter à l’affectation des locaux d’habitation à la résidence principale de leurs occupants dans les zones où existe un déséqui­ libre marqué entre l’offre et la demande de logements, l’article 31 de la loi no 2014-1655 du 29 décembre 2014 de finances rectifi­ cative pour 2014 a institué la possibilité pour les communes de majorer de 20 % la part communale de la taxe d’habitation des logements meublés non affectés à l’habitation principale. Les per­ sonnes contraintes de disposer d’un deuxième logement proche de l’endroit où elles exercent leur activité professionnelle bénéficient d’un dégrèvement. Il en est de même des personnes de condition modeste qui s’installent durablement dans une maison de retraite ou un établissement de soins de longue durée et qui bénéficient, pour leur ancienne résidence principale, en application de l’ar­ ticle 1391 B bis du CGI ou de l’article 1414 B du CGI, du maintien des allègements de taxe foncière ou de taxe d’habitation ainsi que, plus généralement, de toute autre personne établissant qu’elle ne peut, pour une cause étrangère à sa volonté, affecter son logement à un usage d’habitation principale. Cette majoration de taxe d’ha­ bitation est codifiée à l’article 1407 ter du CGI et peut être instituée à compter de 2015.
 
-▶ Taxe foncière sur les propriétés bâties (TFB) Impôt direct qui était, jusqu’en 2020, perçu au profit du bloc communal, des départements et des CTU. Son produit est désor­ mais affecté au seul bloc communal, suite à la suppression de la taxe d’habitation. Cette taxe est due par le propriétaire d’immeuble au 1er janvier de l’année d’imposition et est assise sur la valeur loca­ tive cadastrale de la propriété diminuée des éventuels abattements.
+- Taxe foncière sur les propriétés bâties (TFB) Impôt direct qui était, jusqu’en 2020, perçu au profit du bloc communal, des départements et des CTU. Son produit est désor­ mais affecté au seul bloc communal, suite à la suppression de la taxe d’habitation. Cette taxe est due par le propriétaire d’immeuble au 1er janvier de l’année d’imposition et est assise sur la valeur loca­ tive cadastrale de la propriété diminuée des éventuels abattements.
 
-▶ Taxe foncière sur les propriétés non bâties (TFNB) Impôt direct perçu au profit de toutes les collectivités territoriales (hors le département de Paris) et tous les EPCI à fiscalité addition­ nelle ou mixte jusqu’en 2010, et à partir de 2011 au profit du seul secteur communal. Elle est due par le propriétaire du terrain au 1er janvier de l’année d’imposition. La taxe est assise sur la valeur locative cadastrale de la propriété diminuée d’un abattement for­ faitaire de 20 %.
+- Taxe foncière sur les propriétés non bâties (TFNB) Impôt direct perçu au profit de toutes les collectivités territoriales (hors le département de Paris) et tous les EPCI à fiscalité addition­ nelle ou mixte jusqu’en 2010, et à partir de 2011 au profit du seul secteur communal. Elle est due par le propriétaire du terrain au 1er janvier de l’année d’imposition. La taxe est assise sur la valeur locative cadastrale de la propriété diminuée d’un abattement for­ faitaire de 20 %.
 
-▶ Taxe foncière additionnelle sur les propriétés non bâties (TAFNB) Impôt direct, créé en 2011, perçu au profit du seul secteur com­ munal y compris les EPCI à FPU. Elle résulte du transfert de produit de la TFNB des régions et départements vers le secteur communal. Son taux est définitivement fixé en 2011 à partir des taux 2010 votés par les départements et les régions. Seules les bases évoluent.
+- Taxe foncière additionnelle sur les propriétés non bâties (TAFNB) Impôt direct, créé en 2011, perçu au profit du seul secteur com­ munal y compris les EPCI à FPU. Elle résulte du transfert de produit de la TFNB des régions et départements vers le secteur communal. Son taux est définitivement fixé en 2011 à partir des taux 2010 votés par les départements et les régions. Seules les bases évoluent.
 
 Impôts économiques
 
-▶ Contribution économique territoriale (CET) Impôt créé en 2010 qui concerne toutes les entreprises. Il est com­ posé de la cotisation foncière des entreprises (CFE) et de la cotisa­ tion sur la valeur ajoutée des entreprises (CVAE).
+- Contribution économique territoriale (CET) Impôt créé en 2010 qui concerne toutes les entreprises. Il est com­ posé de la cotisation foncière des entreprises (CFE) et de la cotisa­ tion sur la valeur ajoutée des entreprises (CVAE).
 
-▶ Cotisation foncière des entreprises (CFE) Impôt destiné à partir de 2011 aux communes et aux groupements à fiscalité propre. La CFE est assise sur les valeurs locatives des propriétés bâties et non bâties des entreprises.
+- Cotisation foncière des entreprises (CFE) Impôt destiné à partir de 2011 aux communes et aux groupements à fiscalité propre. La CFE est assise sur les valeurs locatives des propriétés bâties et non bâties des entreprises.
 
-▶ Cotisation sur la valeur ajoutée des entreprises (CVAE) Impôt dont le produit est partagé depuis 2017 conformément à la nouvelle répartition des compétences entre les collectivités issues de la loi portant nouvelle organisation territoriale de la République (NOTRe), à hauteur de 26,5 % pour le secteur communal, 23,5 % pour les départements et 50 % pour les régions. Cette répartition est modifiée en 2021 : le secteur communal en bénéficie désormais 53 % et les départements 47 %.
+- Cotisation sur la valeur ajoutée des entreprises (CVAE) Impôt dont le produit est partagé depuis 2017 conformément à la nouvelle répartition des compétences entre les collectivités issues de la loi portant nouvelle organisation territoriale de la République (NOTRe), à hauteur de 26,5 % pour le secteur communal, 23,5 % pour les départements et 50 % pour les régions. Cette répartition est modifiée en 2021 : le secteur communal en bénéficie désormais 53 % et les départements 47 %.
 
-▶ Imposition forfaitaire sur les entreprises de réseaux (IFER) Impôt qui taxe les grandes entreprises des réseaux d’énergie, de télécommunications et des transports. Son produit est perçu par l’État en 2010, puis à compter de 2011 réparti entre les différentes collectivités selon les catégories d’installation.
+- Imposition forfaitaire sur les entreprises de réseaux (IFER) Impôt qui taxe les grandes entreprises des réseaux d’énergie, de télécommunications et des transports. Son produit est perçu par l’État en 2010, puis à compter de 2011 réparti entre les différentes collectivités selon les catégories d’installation.
 
-▶ Taxe sur les surfaces commerciales (TASCOM) Impôt perçu au profit des collectivités du secteur communal à compter de 2011. Jusqu’en 2010, cette taxe était perçue au profit de l’État. Elle est due par tous les commerces exploitant une surface de vente au détail dépassant 400 m2. Elle peut faire l’objet d’une modulation de coefficients à partir de 2012.
+- Taxe sur les surfaces commerciales (TASCOM) Impôt perçu au profit des collectivités du secteur communal à compter de 2011. Jusqu’en 2010, cette taxe était perçue au profit de l’État. Elle est due par tous les commerces exploitant une surface de vente au détail dépassant 400 m2. Elle peut faire l’objet d’une modulation de coefficients à partir de 2012.
 
 Autres taxes locales
 
-▶ Taxe d’enlèvement des ordures ménagères (TEOM) Impôt direct facultatif, additionnel à la taxe foncière sur les pro­ priétés bâties. La TEOM est due par tout propriétaire d’une pro­ priété imposable à la taxe foncière sur les propriétés bâties dans une zone où les déchets sont collectés. Adossée à l’impôt sur le foncier bâti, la TEOM est destinée à pourvoir aux dépenses du ser­ vice de collecte et de traitement des ordures ménagères. À partir de 2014, certaines collectivités locales ont mis en œuvre une part incitative à la TEOM. Elle a pour but d’encourager la réduction et le tri des déchets des ménages en permettant de compléter  l’assiette de la TEOM par une partie calculée en fonction du volume, du poids, du nombre d’enlèvements ou, le cas échéant, à titre tran­ sitoire pendant cinq ans, du nombre de personnes composant le foyer.
+- Taxe d’enlèvement des ordures ménagères (TEOM) Impôt direct facultatif, additionnel à la taxe foncière sur les pro­ priétés bâties. La TEOM est due par tout propriétaire d’une pro­ priété imposable à la taxe foncière sur les propriétés bâties dans une zone où les déchets sont collectés. Adossée à l’impôt sur le foncier bâti, la TEOM est destinée à pourvoir aux dépenses du ser­ vice de collecte et de traitement des ordures ménagères. À partir de 2014, certaines collectivités locales ont mis en œuvre une part incitative à la TEOM. Elle a pour but d’encourager la réduction et le tri des déchets des ménages en permettant de compléter l’assiette de la TEOM par une partie calculée en fonction du volume, du poids, du nombre d’enlèvements ou, le cas échéant, à titre tran­ sitoire pendant cinq ans, du nombre de personnes composant le foyer.
 
-▶ Taxe Gestion des milieux aquatiques et prévention des inon­ dations (GEMAPI) Instaurée en 2015, à la suite de la loi MAPTAM, au profit des com­ munes et des EPCI, cette taxe est facultative et permet de répondre aux dépenses d’investissements liées à la prévention contre les inondations et à la protection des biens et des personnes. Elle est acquittée par les assujettis aux taxes foncières sur les propriétés bâties et non bâties, à la taxe d’habitation et à la cotisation foncière des entreprises. Elle est plafonnée à 40 € par habitant et par année.
+- Taxe Gestion des milieux aquatiques et prévention des inon­ dations (GEMAPI) Instaurée en 2015, à la suite de la loi MAPTAM, au profit des com­ munes et des EPCI, cette taxe est facultative et permet de répondre aux dépenses d’investissements liées à la prévention contre les inondations et à la protection des biens et des personnes. Elle est acquittée par les assujettis aux taxes foncières sur les propriétés bâties et non bâties, à la taxe d’habitation et à la cotisation foncière des entreprises. Elle est plafonnée à 40 € par habitant et par année.
 
-▶ Taxe additionnelle spéciale annuelle (TASA) Instaurée en 2015 au profit de la région Île-de-France, elle permet de financer les dépenses d’investissements en faveur des transports en commun de la région. Cette taxe prend la forme de deux taxes additionnelles : une à la taxe foncière sur les propriétés bâties et une à la cotisation foncière des entreprises.
+- Taxe additionnelle spéciale annuelle (TASA) Instaurée en 2015 au profit de la région Île-de-France, elle permet de financer les dépenses d’investissements en faveur des transports en commun de la région. Cette taxe prend la forme de deux taxes additionnelles : une à la taxe foncière sur les propriétés bâties et une à la cotisation foncière des entreprises.
 
 <!-- p. 74 -->
 <!-- entete-page: 5 La fiscalité local -->
@@ -3773,31 +3769,31 @@ Autres taxes locales
 
 Autres impôts et taxes
 
-▶ Droits de mutation à titre onéreux (DMTO)
+- Droits de mutation à titre onéreux (DMTO)
 
-▶ Taxe intérieure de consommation sur les produits énergé­ tiques (TICPE)
+- Taxe intérieure de consommation sur les produits énergé­ tiques (TICPE)
 
-▶ Taxe sur les conventions d’assurance (TSCA)
+- Taxe sur les conventions d’assurance (TSCA)
 
-▶ Versement mobilité (ex-versement transport)
+- Versement mobilité (ex-versement transport)
 
-▶ Taxe sur la consommation finale d’électricité (TCFE)
+- Taxe sur la consommation finale d’électricité (TCFE)
 
 Compensations et dégrèvements
 
-▶ Compensations Allocations annuelles versées par l’État aux collectivités locales pour compenser des pertes de recettes fiscales entraînées par les exonérations et allègements de bases décidés par voie législative. Le mécanisme de compensation dépend donc de décisions natio­ nales. Les dotations de compensation dont bénéficient les collecti­ vités locales ne sont pas comptabilisées dans les compensations.
+- Compensations Allocations annuelles versées par l’État aux collectivités locales pour compenser des pertes de recettes fiscales entraînées par les exonérations et allègements de bases décidés par voie législative. Le mécanisme de compensation dépend donc de décisions natio­ nales. Les dotations de compensation dont bénéficient les collecti­ vités locales ne sont pas comptabilisées dans les compensations.
 
-▶ Dégrèvements législatifs Prise en charge par l’État de tout ou partie de la contribution due par les contribuables aux collectivités locales. L’État verse l’inté­ gralité du produit correspondant au coût des dégrèvements aux collectivités locales.
+- Dégrèvements législatifs Prise en charge par l’État de tout ou partie de la contribution due par les contribuables aux collectivités locales. L’État verse l’inté­ gralité du produit correspondant au coût des dégrèvements aux collectivités locales.
 
-▶ Contributions brutes de l’État Somme des compensations et des dégrèvements législatifs.
+- Contributions brutes de l’État Somme des compensations et des dégrèvements législatifs.
 
-▶ Part des recettes fiscales prises en charge par l’État Pour une taxe donnée, c’est le rapport de la somme des compen­ sations et dégrèvements accordés au titre de cette taxe sur la somme des recettes fiscales des collectivités locales perçues au titre de cette taxe.
+- Part des recettes fiscales prises en charge par l’État Pour une taxe donnée, c’est le rapport de la somme des compen­ sations et dégrèvements accordés au titre de cette taxe sur la somme des recettes fiscales des collectivités locales perçues au titre de cette taxe.
 
 Taux d’imposition
 
-▶ Taux d’imposition moyen pour une taxe et un type de collectivité Les « taux statistiques moyens » publiés ici rapportent le produit réellement perçu aux bases. Ainsi, les produits comprennent le cas échéant les « gains et pertes », le lissage depuis 2017, et ils intègrent divers produits supplémentaires : majoration sur les résidences secondaires pour la TH, taxe additionnelle sur le non-bâti, part incitative de la TEOM. Le taux moyen qui en résulte diffère donc légèrement du taux moyen calculé par l’administration fiscale pour déterminer les taux plafonds, et qui se rapproche de la « moyenne des taux de taxe ». Contrairement à cette approche réglementaire, les taux statistiques publiés ici permettent le bouclage entre les bases, les produits et les taux.
+- Taux d’imposition moyen pour une taxe et un type de collectivité Les « taux statistiques moyens » publiés ici rapportent le produit réellement perçu aux bases. Ainsi, les produits comprennent le cas échéant les « gains et pertes », le lissage depuis 2017, et ils intègrent divers produits supplémentaires : majoration sur les résidences secondaires pour la TH, taxe additionnelle sur le non-bâti, part incitative de la TEOM. Le taux moyen qui en résulte diffère donc légèrement du taux moyen calculé par l’administration fiscale pour déterminer les taux plafonds, et qui se rapproche de la « moyenne des taux de taxe ». Contrairement à cette approche réglementaire, les taux statistiques publiés ici permettent le bouclage entre les bases, les produits et les taux.
 
-▶ Effet base, effet taux L’effet base correspond à l’évolution que les produits auraient connue à taux d’imposition constants, c’est-à-dire si les bases avaient été les seules à évoluer ; l’effet taux explique la part res­ tante de l’évolution globale. De cette façon, quand un groupement perçoit une année une taxe alors qu’il ne la percevait pas l’année précédente, l’augmentation du produit qui en résulte est intégra­ lement retranscrite dans l’effet taux : sa base imposable n’a pas changé (à contour du groupement identique, bien sûr) et comme l’effet base est calculé en multipliant cette base inchangée à des taux d’imposition constants, cet effet base est forcément nul. Par déduction, toute l’augmentation du produit provient de l’effet taux.
+- Effet base, effet taux L’effet base correspond à l’évolution que les produits auraient connue à taux d’imposition constants, c’est-à-dire si les bases avaient été les seules à évoluer ; l’effet taux explique la part res­ tante de l’évolution globale. De cette façon, quand un groupement perçoit une année une taxe alors qu’il ne la percevait pas l’année précédente, l’augmentation du produit qui en résulte est intégra­ lement retranscrite dans l’effet taux : sa base imposable n’a pas changé (à contour du groupement identique, bien sûr) et comme l’effet base est calculé en multipliant cette base inchangée à des taux d’imposition constants, cet effet base est forcément nul. Par déduction, toute l’augmentation du produit provient de l’effet taux.
 
 <!-- p. 75 -->
 <!-- entete-page: Vue d’ensemble de la fiscalité locale 5-1 -->
@@ -4237,19 +4233,19 @@ Consulter l’espace dédié aux dotations sur le site www.collectivites-locales
 
 #### DÉFINITIONS
 
-▶ Les prélèvements sur recettes (PSR) correspondent à la rétro­ cession d’un montant déterminé des recettes de l’État au profit des collectivités territoriales afin de couvrir les charges qui leur incombent ou de compenser des exonérations, des réductions ou des plafonnements d’impôts. Ces crédits ne transitent pas en tant que tels par le budget de l’État. La DGF est, en masse, le principal PSR bénéficiant aux collectivités locales.
+- Les prélèvements sur recettes (PSR) correspondent à la rétro­ cession d’un montant déterminé des recettes de l’État au profit des collectivités territoriales afin de couvrir les charges qui leur incombent ou de compenser des exonérations, des réductions ou des plafonnements d’impôts. Ces crédits ne transitent pas en tant que tels par le budget de l’État. La DGF est, en masse, le principal PSR bénéficiant aux collectivités locales.
 
-▶ Les crédits budgétaires relèvent principalement de la mission Relations avec les collectivités territoriales (DETR, subventions spécifiques, …). Ils constituent soit des aides automatiques (par exemple la DGE des départements, qui correspond à un taux de concours sur les dépenses d’investissement réalisées par ces der­ niers), soit des aides décidées par les autorités de l’État.
+- Les crédits budgétaires relèvent principalement de la mission Relations avec les collectivités territoriales (DETR, subventions spécifiques, …). Ils constituent soit des aides automatiques (par exemple la DGE des départements, qui correspond à un taux de concours sur les dépenses d’investissement réalisées par ces der­ niers), soit des aides décidées par les autorités de l’État.
 
-▶ Compensations : allocations annuelles versées par l’État aux collectivités locales pour compenser des pertes de recettes fiscales entraînées par les exonérations et allègements de bases décidés par voie législative. Le mécanisme de compensation dépend donc de décisions nationales.
+- Compensations : allocations annuelles versées par l’État aux collectivités locales pour compenser des pertes de recettes fiscales entraînées par les exonérations et allègements de bases décidés par voie législative. Le mécanisme de compensation dépend donc de décisions nationales.
 
-▶ Dégrèvements législatifs : prise en charge par l’État de tout ou partie de la contribution due par les contribuables aux collectivités locales. L’État prend intégralement à sa charge le coût des dégrè­ vements et verse le produit correspondant aux collectivités locales.
+- Dégrèvements législatifs : prise en charge par l’État de tout ou partie de la contribution due par les contribuables aux collectivités locales. L’État prend intégralement à sa charge le coût des dégrè­ vements et verse le produit correspondant aux collectivités locales.
 
 Les transferts de compétences opérés depuis 1984 ont donné lieu à un transfert concomitant de ressources équivalentes au profit des collectivités territoriales concernées. Ces ressources prennent soit la forme de fiscalité transférée comme c’est le cas avec les fractions de taxe intérieure sur les produits pétroliers (TIPP devenue TICPE) ou de taxe spéciale sur les contrats d’assurance (TSCA) transférées aux départements et aux régions en compensation des transferts de compétences depuis 2005, soit la forme de dotations spécifiques, comme la dotation générale de décentralisation et la DGD formation professionnelle destinée à l’origine au finance­ ment des fonds régionaux de l’apprentissage et de la formation professionnelle. Le périmètre de ces dotations peut évoluer avec le temps ; ainsi 95 % de la DGD a été incluse dans la DGF en 2004. La DGD formation professionnelle a été remplacée en 2014 par un panier de ressources dynamiques.
 
-▶ Dotation globale de fonctionnement (DGF) : la dotation glo­ bale de fonctionnement, instituée par la loi du 3 janvier 1979, est un prélèvement sur recettes distribué aux collectivités locales.
+- Dotation globale de fonctionnement (DGF) : la dotation glo­ bale de fonctionnement, instituée par la loi du 3 janvier 1979, est un prélèvement sur recettes distribué aux collectivités locales.
 
-▶ La DGF des communes est composée d’une dotation forfaitaire et des composantes liées à la péréquation. La dotation forfaitaire comprenait jusqu’en 2014 la dotation de base liée au nombre d’habitants, la dotation proportionnelle à la super­ ficie, le complément de garantie mis en place en 2005 à l’occa sion de la réforme de la dotation forfaitaire, la dotation pour les com­ munes situées au cœur d’un parc national ou d’un parc naturel marin et enfin les montants correspondant à la compensation de la suppression de la part « salaires » de la taxe professionnelle et à la compensation des baisses de DCTP (dotation de compensation de la taxe professionnelle). À compter de 2015, ces composantes historiques sont fusionnées. La dotation forfaitaire des communes est désormais établie sur la base du montant calculé l’année pré­ cédente majoré de la part dynamique de la population. Les dotations de péréquation sont au nombre de trois :
+- La DGF des communes est composée d’une dotation forfaitaire et des composantes liées à la péréquation. La dotation forfaitaire comprenait jusqu’en 2014 la dotation de base liée au nombre d’habitants, la dotation proportionnelle à la super­ ficie, le complément de garantie mis en place en 2005 à l’occa sion de la réforme de la dotation forfaitaire, la dotation pour les com­ munes situées au cœur d’un parc national ou d’un parc naturel marin et enfin les montants correspondant à la compensation de la suppression de la part « salaires » de la taxe professionnelle et à la compensation des baisses de DCTP (dotation de compensation de la taxe professionnelle). À compter de 2015, ces composantes historiques sont fusionnées. La dotation forfaitaire des communes est désormais établie sur la base du montant calculé l’année pré­ cédente majoré de la part dynamique de la population. Les dotations de péréquation sont au nombre de trois :
 
 - la dotation de solidarité urbaine destinée aux communes urbaines défavorisées ;
 
@@ -4257,21 +4253,21 @@ Les transferts de compétences opérés depuis 1984 ont donné lieu à un transf
 
 - la dotation nationale de péréquation destinée à réduire les inéga­ lités de ressources fiscales.
 
-▶ La DGF des EPCI est composée d’une dotation d’intercommu­ nalité et d’une dotation de compensation. La dotation d’intercommunalité est attribuée en fonction du nombre d’habitants du groupement, de son potentiel fiscal, du revenu de ses habitants et de son intégration fiscale. Réformée en 2019, elle comprend une part péréquation (70 % du total) et une dotation de base (30 %). La dotation de compensation correspond à la compensation de la suppression de la part « salaires » de la TP et à la compensa­ tion des baisses de DCTP (dotation de compensation de la taxe professionnelle).
+- La DGF des EPCI est composée d’une dotation d’intercommu­ nalité et d’une dotation de compensation. La dotation d’intercommunalité est attribuée en fonction du nombre d’habitants du groupement, de son potentiel fiscal, du revenu de ses habitants et de son intégration fiscale. Réformée en 2019, elle comprend une part péréquation (70 % du total) et une dotation de base (30 %). La dotation de compensation correspond à la compensation de la suppression de la part « salaires » de la TP et à la compensa­ tion des baisses de DCTP (dotation de compensation de la taxe professionnelle).
 
-▶ La DGF des départements est composée d’une dotation for­ faitaire, d’une dotation de compensation, et de deux dotations de péréquation. Les dotations de péréquation sont la dotation de péré­ quation urbaine destinée aux départements urbains, et la dotation de fonctionnement minimale attribuée aux départements ruraux.
+- La DGF des départements est composée d’une dotation for­ faitaire, d’une dotation de compensation, et de deux dotations de péréquation. Les dotations de péréquation sont la dotation de péré­ quation urbaine destinée aux départements urbains, et la dotation de fonctionnement minimale attribuée aux départements ruraux.
 
-▶ La DGF des régions, créée en 2004, est remplacée, à compter de 2018, par une fraction de TVA.
+- La DGF des régions, créée en 2004, est remplacée, à compter de 2018, par une fraction de TVA.
 
-▶ La dotation d’équipement des territoires ruraux (DETR) a été créée par l’article 179 de la loi de finances pour 2011. Elle résulte de la fusion de la dotation globale d’équipement des communes et de la dotation de développement rural (DDR).
+- La dotation d’équipement des territoires ruraux (DETR) a été créée par l’article 179 de la loi de finances pour 2011. Elle résulte de la fusion de la dotation globale d’équipement des communes et de la dotation de développement rural (DDR).
 
-▶ La dotation de soutien à l’investissement public local (DSIL), créée à titre exceptionnel en 2016, a été pérennisée par l’article 157 de la loi de finances pour 2018.
+- La dotation de soutien à l’investissement public local (DSIL), créée à titre exceptionnel en 2016, a été pérennisée par l’article 157 de la loi de finances pour 2018.
 
-▶ La dotation globale d’équipement (DGE) des départements a été créée par l’article 103 de la loi du 2 mars 1982 et finance les dépenses d’aménagement foncier et d’équipement rural effectuées par les départements. Elle est remplacée à partir de 2019 pour une dotation de soutien à l’investissement des départements (DSID). Elle est composée d’une part péréquation directement versée aux conseils départementaux, et d’une part « projets » attribuée par les préfets de région.
+- La dotation globale d’équipement (DGE) des départements a été créée par l’article 103 de la loi du 2 mars 1982 et finance les dépenses d’aménagement foncier et d’équipement rural effectuées par les départements. Elle est remplacée à partir de 2019 pour une dotation de soutien à l’investissement des départements (DSID). Elle est composée d’une part péréquation directement versée aux conseils départementaux, et d’une part « projets » attribuée par les préfets de région.
 
-▶ La dotation politique de la ville (DPV), ancienne dotation de développement urbaine (DDU), permet de financer des projets d’investissement ou des actions dans le domaine économique et social en lien avec les objectifs poursuivis par la politique de la ville.
+- La dotation politique de la ville (DPV), ancienne dotation de développement urbaine (DDU), permet de financer des projets d’investissement ou des actions dans le domaine économique et social en lien avec les objectifs poursuivis par la politique de la ville.
 
-▶ Le fonds de compensation de la TVA (FCTVA) assure aux collectivités locales, à leurs groupements et aux établissements publics locaux, la compensation, à un taux forfaitaire, de la TVA dont elles s’acquittent pour leurs dépenses d’investissement.
+- Le fonds de compensation de la TVA (FCTVA) assure aux collectivités locales, à leurs groupements et aux établissements publics locaux, la compensation, à un taux forfaitaire, de la TVA dont elles s’acquittent pour leurs dépenses d’investissement.
 
 <!-- p. 86 -->
 <!-- entete-page: 6-1 Transferts financiers de l’État aux collectivités locales -->
@@ -4496,13 +4492,13 @@ La décomposition par région des statistiques est disponible en ligne sur le si
 
 Les données sont recueillies et produites au ministère de l’Intérieur par le bureau des élections et des études politiques (direction de la modernisation et de l’action territoriale).
 
-▶ Mandats Il s’agit des mandats électifs tels qu’ils figurent dans le répertoire national des élus (RNE).
+- Mandats Il s’agit des mandats électifs tels qu’ils figurent dans le répertoire national des élus (RNE).
 
-▶ Répertoire national des élus (RNE) Le RNE, régi par le décret n° 2014-1479 du 9 décembre 2014 relatif à la mise en œuvre de deux traitements automatisés de don­ nées à caractère personnel dénommés « Application élection » et « Répertoire national des élus », constitue une base de données mise à jour en continu par les préfectures, afin d’assurer le suivi des mandats électoraux et des fonctions électives de tous les élus.
+- Répertoire national des élus (RNE) Le RNE, régi par le décret n° 2014-1479 du 9 décembre 2014 relatif à la mise en œuvre de deux traitements automatisés de don­ nées à caractère personnel dénommés « Application élection » et « Répertoire national des élus », constitue une base de données mise à jour en continu par les préfectures, afin d’assurer le suivi des mandats électoraux et des fonctions électives de tous les élus.
 
-▶ Catégories socioprofessionnelles Elles sont déterminées selon 65 postes pour la quasi-totalité des élus. Ces professions ont été reclassées selon la nomenclature des professions et catégories socioprofessionnelles (PCS) de l’Insee, agrégée en 8 postes. Il subsiste un nombre important de décla­ rations « autres professions » qui ne peuvent être reclassées. Par ailleurs, la ventilation par l’Insee de la population selon leur PCS est disponible pour les plus de 15 ans, donc au-delà de la population éligible, et comprend de plus un grand nombre de personnes en formation (« autres sans activité professionnelle »).
+- Catégories socioprofessionnelles Elles sont déterminées selon 65 postes pour la quasi-totalité des élus. Ces professions ont été reclassées selon la nomenclature des professions et catégories socioprofessionnelles (PCS) de l’Insee, agrégée en 8 postes. Il subsiste un nombre important de décla­ rations « autres professions » qui ne peuvent être reclassées. Par ailleurs, la ventilation par l’Insee de la population selon leur PCS est disponible pour les plus de 15 ans, donc au-delà de la population éligible, et comprend de plus un grand nombre de personnes en formation (« autres sans activité professionnelle »).
 
-▶ Parité et conseils communautaires Dans les communes de moins de 1 000 habitants, les conseillers communautaires sont désignés parmi les conseillers municipaux élus en suivant l’ordre du tableau (maire, adjoints, puis conseillers) et dans la limite du nombre de sièges attribués à la commune au sein du conseil communautaire. Dans les communes de 1 000 habitants ou plus, la liste des can­ didats au mandat de conseiller communautaire est établie sur la base des candidats aux élections municipales qui lui correspond : les citoyens utilisent un seul bulletin de vote, mentionnant une liste de candidats aux élections municipales et la liste des candidats au mandat de conseiller communautaire qui lui est liée (quelle que soit la taille de la commune, il n’est pas possible d’être conseiller commu nautaire sans être au préalable conseiller municipal ou conseiller d’arrondissement). Par construction, les groupements ayant beaucoup de communes de 1 000 habitants ou plus intègre­ ront alors davantage de femmes dans leur conseil, puisque les listes se présentant dans ces communes ont l’obligation de respecter la parité.
+- Parité et conseils communautaires Dans les communes de moins de 1 000 habitants, les conseillers communautaires sont désignés parmi les conseillers municipaux élus en suivant l’ordre du tableau (maire, adjoints, puis conseillers) et dans la limite du nombre de sièges attribués à la commune au sein du conseil communautaire. Dans les communes de 1 000 habitants ou plus, la liste des can­ didats au mandat de conseiller communautaire est établie sur la base des candidats aux élections municipales qui lui correspond : les citoyens utilisent un seul bulletin de vote, mentionnant une liste de candidats aux élections municipales et la liste des candidats au mandat de conseiller communautaire qui lui est liée (quelle que soit la taille de la commune, il n’est pas possible d’être conseiller commu nautaire sans être au préalable conseiller municipal ou conseiller d’arrondissement). Par construction, les groupements ayant beaucoup de communes de 1 000 habitants ou plus intègre­ ront alors davantage de femmes dans leur conseil, puisque les listes se présentant dans ces communes ont l’obligation de respecter la parité.
 
 <!-- p. 94 -->
 <!-- entete-page: 7-1 Structure par âge et par catégories socioprofessionnelle des élus locaux -->
@@ -4753,7 +4749,7 @@ Jusqu’au millésime 2021, le système d’information sur les agents des servi
 
 #### DÉFINITIONS
 
-▶ Les trois versants de la fonction publique La fonction publique en France comprend trois composantes : fonction publique de l’État, territoriale et hospitalière. Dans le cadre d’un même statut général des fonctionnaires, chacune est régie par des dispositions particulières à caractère national. Les emplois de la fonction publique d’État (FPE) se répar­ tissent entre les administrations centrales de l’État et ses services déconcentrés. La création de la fonction publique territoriale (FPT) en 1984 a suivi les lois de décentralisation (1983) confiant aux collectivités locales la responsabilité de services d’intérêts locaux. La fonction publique territoriale regroupe l’ensemble des emplois des collecti­ vités territoriales (la commune, le département, la région) et de leurs établissements publics. La fonction publique hospitalière (FPH), telle que définie par la loi du 9 janvier 1986, regroupe, à l’exception du personnel médical (médecins, biologistes, pharmaciens et orthodontistes), l’ensemble des emplois des établissements suivants :
+- Les trois versants de la fonction publique La fonction publique en France comprend trois composantes : fonction publique de l’État, territoriale et hospitalière. Dans le cadre d’un même statut général des fonctionnaires, chacune est régie par des dispositions particulières à caractère national. Les emplois de la fonction publique d’État (FPE) se répar­ tissent entre les administrations centrales de l’État et ses services déconcentrés. La création de la fonction publique territoriale (FPT) en 1984 a suivi les lois de décentralisation (1983) confiant aux collectivités locales la responsabilité de services d’intérêts locaux. La fonction publique territoriale regroupe l’ensemble des emplois des collecti­ vités territoriales (la commune, le département, la région) et de leurs établissements publics. La fonction publique hospitalière (FPH), telle que définie par la loi du 9 janvier 1986, regroupe, à l’exception du personnel médical (médecins, biologistes, pharmaciens et orthodontistes), l’ensemble des emplois des établissements suivants :
 
 - les établissements d’hospitalisation publics ;
 
@@ -4765,27 +4761,27 @@ Jusqu’au millésime 2021, le système d’information sur les agents des servi
 
 - les centres d’hébergement et de réinsertion sociale publics ou à caractère public.
 
-▶ Le système d’information sur les agents des services publics (Siasp) Élaboré par l’Insee pour le suivi des trois versants de la fonction publique (territorial-FPT, de l’État-FPE et hospitalier-FPH), il repose sur la mobilisation de sources administratives DSN.
+- Le système d’information sur les agents des services publics (Siasp) Élaboré par l’Insee pour le suivi des trois versants de la fonction publique (territorial-FPT, de l’État-FPE et hospitalier-FPH), il repose sur la mobilisation de sources administratives DSN.
 
 L’Insee a ainsi changé la notion d’emploi principal dans ses publica­ tions, à savoir que le poste non annexe le plus rémunérateur dans le privé et la fonction publique. Par continuité de champs avec les années antérieures, et pour prendre en compte la spécificité des agents à temps non complet, la DGCL a maintenu pour l’emploi principal le poste le plus rémunérateur uniquement sur le champ de la fonction publique. Du fait de changements déclaratifs, applicatifs et de concepts, les résultats publiés en niveau dans cette publication ne sont pas totalement comparables à ceux de la publication réalisée sur le millésime antérieur. Les données de l’année 2023 ont cependant été recalculées afin de présenter des évolutions annuelles cohé­ rentes et homogènes dans cette publication, entre les années 2023 et 2024. Les changements méthodologiques résultent d’une meilleure estimation des calculs de durée de contrat et des EQTP.
 
 ▶Emploi annexe, emploi non-annexe, emploi principal et emploi secondaire Un emploi est considéré comme annexe s’il génère un faible volume de travail annuel, soit moins de 30 jours ou moins de 120 heures, à l’exception des postes débutant en décembre où le volume de travail doit être de moins de 7,5 jours ou de 30 heures. Au contraire, un emploi générant un volume de travail significatif sera non-an­ nexe. Certains agents exercent deux (voire plusieurs) emplois non- annexes dans la fonction publique. Il est fréquent, en particu­ lier, qu’un agent d’une collectivité territoriale exerce une seconde activité dans une autre collectivité ou dans un autre versant de la fonction publique ou dans le secteur privé. L’un est l’emploi principal (en principe celui dont la rémunération est la plus élevée), l’autre, ou les autres, sont des emplois secondaires. Depuis le millésime 2022, la définition du poste principal se distingue de celle de l’Insee dans la mesure où les publications de la DGCL ne prennent pas en compte la multi-activité entre le secteur public et le secteur privé.
 
-▶ Volume de travail en équivalent temps plein Il prend en compte l’ensemble des emplois qui regroupe les acti­ vités à temps complet, à temps partiel ou au forfait, aux cessations progressives d’activité ou aux périodes de congés de maladie ordi­ naire et aux congés formation. Ces emplois peuvent être annexes ou non annexes.
+- Volume de travail en équivalent temps plein Il prend en compte l’ensemble des emplois qui regroupe les acti­ vités à temps complet, à temps partiel ou au forfait, aux cessations progressives d’activité ou aux périodes de congés de maladie ordi­ naire et aux congés formation. Ces emplois peuvent être annexes ou non annexes.
 
-▶ Les établissements publics à caractère administratif (EPA) Le statut de recrutement des agents dans ces établissements est de droit public. Sont notamment classés en EPA les universités, les établissements publics scientifiques et techniques, dont le per­ sonnel relève surtout de la FPE, les centres communaux d’action sociale, les organismes intercommunaux (FPT), les hôpitaux publics et les maisons de retraite publiques autonomes (FPH).
+- Les établissements publics à caractère administratif (EPA) Le statut de recrutement des agents dans ces établissements est de droit public. Sont notamment classés en EPA les universités, les établissements publics scientifiques et techniques, dont le per­ sonnel relève surtout de la FPE, les centres communaux d’action sociale, les organismes intercommunaux (FPT), les hôpitaux publics et les maisons de retraite publiques autonomes (FPH).
 
 <!-- p. 100 -->
 <!-- entete-page: 8 La fonction publique territoriale -->
 <!-- pied-page: 98 LES COLLECTIVITÉS LOCALES EN CHIFFRES 2026 -->
 
-▶ La métropole de Lyon Elle a été créée au 1er janvier 2015. Elle reprend les compétences de la communauté urbaine (CU) de Lyon et exerce de plus sur son territoire les compétences d’un conseil départemental. Bien que son statut soit unique, ses effectifs ont été comptabilisés avec ceux des EPCI à fiscalité propre.
+- La métropole de Lyon Elle a été créée au 1er janvier 2015. Elle reprend les compétences de la communauté urbaine (CU) de Lyon et exerce de plus sur son territoire les compétences d’un conseil départemental. Bien que son statut soit unique, ses effectifs ont été comptabilisés avec ceux des EPCI à fiscalité propre.
 
-▶ Les établissements publics territoriaux (EPT) Les EPT ont été créés au 1er janvier 2016. Ils correspondent à des sous-ensembles de la métropole du Grand Paris. Même s’il ne s’agit pas de métropoles, leurs effectifs ont été comptés avec celles-ci. Créée au 1er janvier 2016, la collectivité unique de Guyane cor­ respond à la fusion du département et de la région de Guyane. Il en va de même pour la collectivité unique de Martinique. La collectivité de Corse, créée au 1er janvier 2018, correspond à la fusion des deux départements et de la collectivité territoriale. Son effectif est comptabilisé avec ceux des régions. La Ville de Paris, créée au 1er janvier 2019, est une entité corres­ pondant à la fusion du département et de la commune de Paris. Son effectif est comptabilisé avec ceux des communes.
+- Les établissements publics territoriaux (EPT) Les EPT ont été créés au 1er janvier 2016. Ils correspondent à des sous-ensembles de la métropole du Grand Paris. Même s’il ne s’agit pas de métropoles, leurs effectifs ont été comptés avec celles-ci. Créée au 1er janvier 2016, la collectivité unique de Guyane cor­ respond à la fusion du département et de la région de Guyane. Il en va de même pour la collectivité unique de Martinique. La collectivité de Corse, créée au 1er janvier 2018, correspond à la fusion des deux départements et de la collectivité territoriale. Son effectif est comptabilisé avec ceux des régions. La Ville de Paris, créée au 1er janvier 2019, est une entité corres­ pondant à la fusion du département et de la commune de Paris. Son effectif est comptabilisé avec ceux des communes.
 
-▶ Les contrats aidés Un contrat aidé est un contrat de travail dérogatoire au droit commun, pour lequel l’employeur bénéficie d’aides, qui peuvent prendre la forme de subventions à l’embauche, d’exonérations de certaines cotisations sociales ou d’aides à la formation. Le prin­ cipe général est de diminuer, par des aides directes ou indirectes, les coûts d’embauche et/ou de formation pour l’employeur. Ces emplois aidés sont, en général, accessibles prioritairement à des « publics cibles », telles les personnes « en difficulté sur le marché du travail » ou les jeunes. Dans le secteur non marchand, ils sont le plus souvent conclus par des associations, des collectivités territoriales ou des entreprises publiques.
+- Les contrats aidés Un contrat aidé est un contrat de travail dérogatoire au droit commun, pour lequel l’employeur bénéficie d’aides, qui peuvent prendre la forme de subventions à l’embauche, d’exonérations de certaines cotisations sociales ou d’aides à la formation. Le prin­ cipe général est de diminuer, par des aides directes ou indirectes, les coûts d’embauche et/ou de formation pour l’employeur. Ces emplois aidés sont, en général, accessibles prioritairement à des « publics cibles », telles les personnes « en difficulté sur le marché du travail » ou les jeunes. Dans le secteur non marchand, ils sont le plus souvent conclus par des associations, des collectivités territoriales ou des entreprises publiques.
 
-▶ Les notions de cadre d’emplois et de filière La loi du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale définit ainsi le cadre d’emplois : « Un cadre d’emplois regroupe les fonctionnaires soumis au même statut particulier, titulaires d’un grade leur donnant vocation à occuper un ensemble d’emplois. Chaque titulaire d’un grade a vocation à occuper certains des emplois correspondant à ce grade. Le cadre d’emplois peut regrouper plusieurs grades ». La loi précise que les cadres d’emplois sont répartis en catégories hiérarchiques, dési­ gnées, en ordre décroissant, par les lettres A, B, C :
+- Les notions de cadre d’emplois et de filière La loi du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale définit ainsi le cadre d’emplois : « Un cadre d’emplois regroupe les fonctionnaires soumis au même statut particulier, titulaires d’un grade leur donnant vocation à occuper un ensemble d’emplois. Chaque titulaire d’un grade a vocation à occuper certains des emplois correspondant à ce grade. Le cadre d’emplois peut regrouper plusieurs grades ». La loi précise que les cadres d’emplois sont répartis en catégories hiérarchiques, dési­ gnées, en ordre décroissant, par les lettres A, B, C :
 
 - A : fonctions de direction et de conception ;
 
@@ -4795,9 +4791,9 @@ L’Insee a ainsi changé la notion d’emploi principal dans ses publica­ tion
 
 La loi dispose que chaque cadre d’emplois est régi par un statut particulier, établi par décret en Conseil d’État. Le statut particulier définit, pour chaque cadre d’emplois, la hiérarchie des grades, le nombre d’échelons dans chaque grade, les règles d’avance­ ment d’échelon et de promotion au grade supérieur. Il présente un caractère national. Il est donc commun aux fonctionnaires des communes, des départements, des régions et de leurs établisse­ ments publics. Ce statut précise aussi les fonctions que peuvent exercer les fonctionnaires du cadre d’emplois. Par commodité, ces cadres d’emplois sont regroupés en « filières », qui désignent le secteur d’activité commun à plusieurs d’entre eux (filière sportive, culturelle par exemple). Les agents dénommés A+ désignent les agents de catégorie A, dont le cadre d’emploi comporte au moins un échelon de type hors échelle B (HEB). Les emplois fonctionnels des filières admi­ nistratives et techniques sont considérés comme A+, dans le cas où seuls les agents dans des cadres d’emploi de type A+ peuvent y être nommés, selon des critères de taille de population. Les agents dénommés C1 désignent les agents de catégorie C, relevant du grade correspondant à la grille indiciaire de type C1.
 
-▶ Comité social territorial (CST) Un CST est créé dans chaque collectivité ou établissement employant au moins cinquante agents, ainsi qu’auprès de chaque centre de gestion pour les collectivités et établissements affiliés employant moins de cinquante agents. Les représentants titulaires et suppléants du personnel sont élus au scrutin de liste, pour quatre ans, à la proportionnelle avec attribution des restes à la plus forte moyenne. Les comités sociaux territoriaux sont consultés principa­ lement sur des questions relatives à l’organisation et au fonction­ nement des services.
+- Comité social territorial (CST) Un CST est créé dans chaque collectivité ou établissement employant au moins cinquante agents, ainsi qu’auprès de chaque centre de gestion pour les collectivités et établissements affiliés employant moins de cinquante agents. Les représentants titulaires et suppléants du personnel sont élus au scrutin de liste, pour quatre ans, à la proportionnelle avec attribution des restes à la plus forte moyenne. Les comités sociaux territoriaux sont consultés principa­ lement sur des questions relatives à l’organisation et au fonction­ nement des services.
 
-▶ Les centres de gestion Établissements publics à caractère administratif, les centres de gestion sont gérés par des élus des collectivités. Ils sont départe­ mentaux à l’exception de la région parisienne où deux centres inter­ départementaux gèrent l’un la petite couronne (Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne), l’autre la grande couronne (Val d’Oise, Essonne, Yvelines). Les centres de gestion ont pour mission la gestion du personnel territorial et regroupent obligatoirement les collectivités et leurs établissements employant moins de 350 agents et, de façon facultative, toute autre collectivité qui le souhaite.
+- Les centres de gestion Établissements publics à caractère administratif, les centres de gestion sont gérés par des élus des collectivités. Ils sont départe­ mentaux à l’exception de la région parisienne où deux centres inter­ départementaux gèrent l’un la petite couronne (Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne), l’autre la grande couronne (Val d’Oise, Essonne, Yvelines). Les centres de gestion ont pour mission la gestion du personnel territorial et regroupent obligatoirement les collectivités et leurs établissements employant moins de 350 agents et, de façon facultative, toute autre collectivité qui le souhaite.
 
 <!-- p. 101 -->
 <!-- entete-page: dans les collectivités locales Les effectifs totaux 8-1 -->
@@ -6580,11 +6576,11 @@ Pour la liste des unités administratives locales (UAL), voir : http://ec.europ
 
 #### DÉFINITIONS
 
-▶ Le produit intérieur brut (PIB) Le PIB et le PIB par habitant sont des indicateurs de la valeur ajoutée d’un pays ou d’une région en termes d’activité économique totale. Il reflète la valeur totale de tous les biens et services produits, diminuée de celle des biens et services utilisés dans la consomma­ tion intermédiaire pour leur production.
+- Le produit intérieur brut (PIB) Le PIB et le PIB par habitant sont des indicateurs de la valeur ajoutée d’un pays ou d’une région en termes d’activité économique totale. Il reflète la valeur totale de tous les biens et services produits, diminuée de celle des biens et services utilisés dans la consomma­ tion intermédiaire pour leur production.
 
-▶ Standard de pouvoir d’achat (SPA) Le SPA est une monnaie artificielle faisant apparaître les écarts entre les niveaux de prix nationaux. Les agrégats exprimés en SPA sont cal­ culés en divisant les agrégats à prix courants et en monnaie nationale par les parités de pouvoir d’achat (PPA) respectives. En exprimant le PIB en SPA (standards de pouvoir d’achat), on élimine les différences de niveaux de prix entre les pays, permettant des comparaisons significatives du PIB en volume entre les pays. Le PIB n’équivaut pas au revenu dont disposent en définitive les ménages d’une région. L’indice de volume du PIB par habitant en standards de pouvoir d’achat (SPA) est exprimé par rapport à la moyenne de l’Union euro­ péenne (EU-28) fixée à 100. Cet indice est destiné aux comparaisons internationales plutôt qu’aux comparaisons temporelles.
+- Standard de pouvoir d’achat (SPA) Le SPA est une monnaie artificielle faisant apparaître les écarts entre les niveaux de prix nationaux. Les agrégats exprimés en SPA sont cal­ culés en divisant les agrégats à prix courants et en monnaie nationale par les parités de pouvoir d’achat (PPA) respectives. En exprimant le PIB en SPA (standards de pouvoir d’achat), on élimine les différences de niveaux de prix entre les pays, permettant des comparaisons significatives du PIB en volume entre les pays. Le PIB n’équivaut pas au revenu dont disposent en définitive les ménages d’une région. L’indice de volume du PIB par habitant en standards de pouvoir d’achat (SPA) est exprimé par rapport à la moyenne de l’Union euro­ péenne (EU-28) fixée à 100. Cet indice est destiné aux comparaisons internationales plutôt qu’aux comparaisons temporelles.
 
-▶ Nomenclature des unités territoriales statistiques (NUTS) La NUTS 2016, entrée en vigueur au 1er janvier 2018, fournit une ventilation uniforme et cohérente des unités territoriales pour la pro­ duction des statistiques régionales de l’UE. La NUTS, qui privilégie les découpages institutionnels et les unités régionales à caractère général, est une classification à trois niveaux :
+- Nomenclature des unités territoriales statistiques (NUTS) La NUTS 2016, entrée en vigueur au 1er janvier 2018, fournit une ventilation uniforme et cohérente des unités territoriales pour la pro­ duction des statistiques régionales de l’UE. La NUTS, qui privilégie les découpages institutionnels et les unités régionales à caractère général, est une classification à trois niveaux :
 
 - la structure administrative des États membres repose en général sur deux niveaux principaux (régions et départements en France, Länder et Kreise en Allemagne, Comunidades autonomas et provincias en Espagne, regioni et provincie en Italie, etc.). Pour la France, Eurostat retient les nouvelles délimitations régionales comme NUTS1, les anciennes délimitations régionales comme unité NUTS2 et les départements comme NUTS3 ;
 
@@ -7352,9 +7348,9 @@ Les Collectivités locales en chiffres est l’annuaire statistique de la Direct
 
 #### Le lecteur trouvera dans cet ouvrage :
 
-#### ▶les chiffres clés des collectivités locales ;
+#### les chiffres clés des collectivités locales ;
 
-#### ▶des données sur les structures territoriales, les finances et la fiscalité locales, les personnels des collectivités locales et les élus locaux.
+#### des données sur les structures territoriales, les finances et la fiscalité locales, les personnels des collectivités locales et les élus locaux.
 
 #### Pour chacun des thèmes, un commentaire succinct, ainsi que des définitions et des références introduisent les données chiffrées.
 

@@ -52,7 +52,7 @@ Source : Rapport de synthèse de la mission de préfiguration de « France Trava
 
 Ce réseau, principalement composé de l’État, des collectivités territoriales et des opérateurs – Pôle emploi, missions locales, Cap emploi – serait piloté par des « comités France Travail » à tous les échelons : national, régional, départemental et local.
 
-● Au niveau national, le comité France Travail prendra des orientations stratégiques et définira les outils communs pour l’accompagnement des demandeurs d’emploi : socle commun de services pour les personnes et les employeurs, référentiels et méthodologies pour l’accompagnement des personnes, indicateurs de suivi. Cet échelon stratégique réunira tous les acteurs du service public de l’emploi et donnera voix délibérative à l’État, aux collectivités territoriales et aux partenaires sociaux.
+- Au niveau national, le comité France Travail prendra des orientations stratégiques et définira les outils communs pour l’accompagnement des demandeurs d’emploi : socle commun de services pour les personnes et les employeurs, référentiels et méthodologies pour l’accompagnement des personnes, indicateurs de suivi. Cet échelon stratégique réunira tous les acteurs du service public de l’emploi et donnera voix délibérative à l’État, aux collectivités territoriales et aux partenaires sociaux.
 
 Afin de renforcer le pilotage concerté du réseau, la commission a élargi les prérogatives du comité national en prévoyant qu’il puisse :
 
@@ -60,7 +60,7 @@ Afin de renforcer le pilotage concerté du réseau, la commission a élargi les 
 
 -élaborer l’ensemble des référentiels à mettre en place par les acteurs, dont les critères d’orientation des personnes et les modalités de partage d’informations et d’interopérabilité des systèmes d’information, qui seront approuvés par le ministre chargé de l’emploi.
 
-● Des comités France Travail seraient constitués à l’échelon régional, à l’échelon départemental et, en tant que de besoin, à l’échelon local, pour coordonner les acteurs et animer les politiques d’emploi et d’insertion sur le territoire.
+- Des comités France Travail seraient constitués à l’échelon régional, à l’échelon départemental et, en tant que de besoin, à l’échelon local, pour coordonner les acteurs et animer les politiques d’emploi et d’insertion sur le territoire.
 
 <!-- p. 3 -->
 <!-- pied-page: 3 -->
@@ -217,7 +217,7 @@ La commission a donc supprimé cette stratégie nationale.
 
 # La commission a supprimé la stratégie nationale d’accueil du jeune enfant fixée par arrêté ministériel, qui n’est ni utile, ni souhaitable.
 
-● L’article 10 fait des communes les autorités organisatrices de l’accueil du jeune enfant. Elles devront recenser les besoins et les offres d’accueil, informer les familles et planifier le développement de l’offre sur le territoire. Les communes de plus de 3 500 habitants devront élaborer un schéma pluriannuel et celles d’au moins 10 000 habitants mettre en place un relais petite enfance, dont les missions sont par ailleurs renforcées.
+- L’article 10 fait des communes les autorités organisatrices de l’accueil du jeune enfant. Elles devront recenser les besoins et les offres d’accueil, informer les familles et planifier le développement de l’offre sur le territoire. Les communes de plus de 3 500 habitants devront élaborer un schéma pluriannuel et celles d’au moins 10 000 habitants mettre en place un relais petite enfance, dont les missions sont par ailleurs renforcées.
 
 Ces mesures viennent ainsi consacrer des compétences que les communes assurent déjà largement. Par exemple, 85 % des communes de plus de 10 000 habitants disposent d’un relais petite enfance. La commission a donc approuvé l’octroi de ces compétences aux communes, qui sont complémentaires des prérogatives des départements. Elle a reporté leur entrée en vigueur au 1er septembre 2026, pour tenir compte de l’échéance des prochaines élections municipales.
 

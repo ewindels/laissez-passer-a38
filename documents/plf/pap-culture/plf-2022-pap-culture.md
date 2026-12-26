@@ -504,7 +504,7 @@ Elle s’appuie sur le développement des synergies avec les différents acteurs
 
 L’accompagnement des acteurs du patrimoine et le déploiement de ces moyens poursuivront les orientations stratégiques suivantes :
 
-### • mettre en œuvre le plan de relance et soutenir les acteurs et les filières économiques du secteur du patrimoine et de l’architecture pour faire face aux conséquences de la crise sanitaire ;
+- mettre en œuvre le plan de relance et soutenir les acteurs et les filières économiques du secteur du patrimoine et de l’architecture pour faire face aux conséquences de la crise sanitaire ;
 
 - contribuer au projet national d’éducation artistique et culturelle pour favoriser l’appropriation par tous les publics de toutes les formes de patrimoine, en prenant en compte la diversité des attentes des publics et en mettant l’accent sur les conditions d’accueil et la qualité des visites, notamment pour les jeunes et les adolescents ;
 
@@ -531,7 +531,7 @@ L’accompagnement des acteurs du patrimoine et le déploiement de ces moyens po
 
 - mieux articuler les politiques patrimoniales et les politiques en faveur du tourisme avec notamment la promotion de la richesse des collections des musées, de la diversité des monuments historiques et des sites patrimoniaux remarquables auprès des publics touristiques, la mise en valeur des labels patrimoniaux et d’offres diversifiées et la sécurisation des conditions de visite des établissements ;
 
-### • soutenir les projets d’investissement des musées de France par des moyens budgétaires renforcés à cet effet.
+- soutenir les projets d’investissement des musées de France par des moyens budgétaires renforcés à cet effet.
 
 ### Déployer le plan de relance et poursuivre la mobilisation d’une ampleur inédite pour soutenir le secteur du patrimoine et de l’architecture dans le contexte de la crise sanitaire
 
@@ -546,7 +546,7 @@ Les moyens déployés en faveur du patrimoine et de l’architecture dans la LFI
 
 - l’engagement d’un plan ambitieux de restauration des monuments historiques : il s’agit à la fois pour l’État de conduire des investissements exemplaires dans les monuments historiques qui lui appartiennent, en particulier dans les cathédrales et dans les monuments nationaux, et de soutenir les travaux portant sur les monuments historiques qui appartiennent aux collectivités territoriales et aux propriétaires privés. Le secteur des monuments historiques bénéficie de 160 M€, incluant 80 M€ pour les cathédrales, 40 M€ pour les monuments n’appartenant pas à l’État et 40 M€ pour les monuments nationaux (CMN). Au total,119 opérations ont été sélectionnées (53 dans le cadre du plan de relance cathédrales, 52 pour les monuments n’appartenant pas à l’État et 14 pour les monuments nationaux) pour leur maturité, la diversité régionale qu’elles représentent et la nature de l’opération afin de toucher un panel d’entreprises le plus large possible. Afin de garantir les meilleures conditions d’engagement des crédits, des substitutions d’opérations ont pu être opérées. Les enjeux pour 2021 et 2022 résident dans la capacité des DRAC à pouvoir mettre en œuvre les opérations du plan de relance en parallèle de leur programmation « ordinaire », à effectif constant. De plus les entreprises du secteur, fragilisées par la crise sanitaire, devront être en mesure de répondre aux consultations correspondant aux opérations « ordinaires » et « relance » ;
 
-### • le soutien aux investissements des collectivités territoriales dans les institutions patrimoniales qui irriguent le territoire (archives, musées, centres de conservation et d’études archéologiques) ;
+- le soutien aux investissements des collectivités territoriales dans les institutions patrimoniales qui irriguent le territoire (archives, musées, centres de conservation et d’études archéologiques) ;
 
 - le soutien à la reprise d’activité des opérateurs et le renforcement de leur capacité d’investissement pour leur permettre de développer des initiatives culturelles et artistiques innovantes et de contribuer à l’attractivité des territoires avec des retombées sur le secteur du tourisme ;
 
@@ -564,7 +564,7 @@ L’accès au patrimoine constitue un levier majeur de l’éducation artistique
 
 - l’accueil de groupes scolaires et des publics plus éloignés de la culture, le jour habituel de fermeture du musée du Louvre, du château de Versailles et du musée d’Orsay, qui permet à ces publics d’accéder, dans des conditions privilégiées, à des espaces moins fréquentés et de découvrir d’autres facettes des collections et de la vie de ces trois établissements ;
 
-### • le renforcement des conditions de sécurité.
+- le renforcement des conditions de sécurité.
 
 La politique des musées contribuera pleinement à l’objectif d’accès à la culture de tous les publics dans tous les territoires. Le volet muséal du Pass culture, le renforcement du lien entre les jeunes et les musées durant et hors le temps scolaire, les expériences engagées pour atteindre de nouveaux publics par des horaires ou des tarifs adaptés, la réflexion sur la promotion de la circulation des œuvres des musées nationaux ou l’évolution de l’enseignement de l’histoire de l’art seront notamment poursuivis.
 
@@ -583,11 +583,11 @@ Dans ce cadre, le ministère de la Culture se donne notamment pour objectifs :
 
 - d’améliorer la protection, la conservation et la mise en valeur du patrimoine architectural, urbain et paysager, par la mise en œuvre des « sites patrimoniaux remarquables », des plans de gestion et de zones tampon pour les biens inscrits au patrimoine mondial et des périmètres délimités des abords de monuments historiques ;
 
-### • de favoriser la protection des domaines nationaux ayant un lien exceptionnel avec l’histoire de la Nation et des objets mobiliers protégés au titre des monuments historiques ;
+- de favoriser la protection des domaines nationaux ayant un lien exceptionnel avec l’histoire de la Nation et des objets mobiliers protégés au titre des monuments historiques ;
 
 - de contrôler l’exportation des biens culturels, selon un processus de délivrance des certificats d’exportation dont la dématérialisation de la procédure de demande et d’instruction est envisagée, afin de retenir ceux qui ont valeur de trésors nationaux et de renforcer la lutte contre le trafic de biens culturels, en particulier poursuivant une collaboration étroite avec les partenaires nationaux (office central de lutte contre le trafic des biens culturels [OCBC], douanes, police et gendarmerie, etc.) et internationaux (Unesco, Conseil international des musées [ICOM], Interpol, etc.) du ministère ;
 
-### • d’assurer la qualité scientifique et les moyens nécessaires à la réalisation des opérations d’archéologie préventive ;
+- d’assurer la qualité scientifique et les moyens nécessaires à la réalisation des opérations d’archéologie préventive ;
 
 - d’œuvrer à la mise à disposition des citoyens, des chercheurs et des administrations des archives nativement numériques au niveau interministériel (prolongement du programme VITAM) et aux Archives nationales (programme ADAMANT) ainsi que par le soutien au développement de plateformes d’archivage numérique dans les territoires (appel à projets ANET) ou encore au développement d’outils permettant de faciliter le traitement d’ensemble volumineux de données (outils Archifiltre, Octave, Pastis), par le développement de l’accès à distance aux ressources archivistiques (accès ouvert ou sécurisé suivant que les ressources sont ou non librement diffusables sur les réseaux internet) ;
 
@@ -8008,13 +8008,13 @@ Ces crédits se répartissent comme suit :
 
 0,46 M€ en AE=CP destinés à soutenir la recherche en art au sein du réseau des écoles nationales et territoriales supérieures d'art, les recherches menées par les établissements d’enseignement supérieur du spectacle vivant ainsi que les recherches développées par des opérateurs nationaux et par des artistes dans le champ du spectacle vivant. Ces crédits sont affectés au financement :
 
-### • de troisièmes cycles co-construits par les écoles supérieures d’art et des universités ainsi qu’à une trentaine d’unités de recherche ;
+- de troisièmes cycles co-construits par les écoles supérieures d’art et des universités ainsi qu’à une trentaine d’unités de recherche ;
 
 - des activités de recherche du Centre national de la Danse et de la Chaire ICiMa co-portée par le Centre national des arts du cirque et l’Institut international de la Marionnette ;
 
 - de projets de recherche en théâtre, cirque, marionnette, arts de la rue, conte, mime et arts du geste portés par des artistes ;
 
-### • de projets de recherche développés par des établissements d’enseignement supérieur musique.
+- de projets de recherche développés par des établissements d’enseignement supérieur musique.
 
 0,80 M€ en AE et en CP destinés à l'Institut de recherche et coordination acoustique/musique (IRCAM) . Fondé par Pierre Boulez, l’IRCAM est l'un des plus grands centres de recherche publique au monde consacré à la création musicale et à la recherche scientifique, à la pointe des innovations scientifiques et technologiques dans les domaines de la musique et du son. L’IRCAM développe ses missions selon trois axes principaux – création, recherche et transmission – autour de résidences de compositeurs, d'une saison parisienne, d'un festival, de tournées en France et à l'étranger. Partenaire de nombreuses universités et entreprises internationales, ses recherches couvrent un spectre très large : acoustique, traitement du signal, informatique (langages, temps réel, bases de données, interfaces homme – machine), musicologie, cognition musicale. Ces travaux trouvent des applications dans d'autres domaines artistiques comme le multimédia, les arts plastiques ou le spectacle vivant, ainsi que des débouchés industriels (industries culturelles, télécommunications, informatique, automobile et transports).
 

@@ -1798,17 +1798,17 @@ Les 3 transferts entrants en gestion sont issus du programme 147 (Politique de l
 
 L’écart en emplois entre la réalisation et la LFI 2019 (après transferts en gestion) de 1 562 ETPT a pour origine :
 
-— un volume de suppressions d’emplois plus important que la prévision inscrite en LFI (2 203 suppressions contre 2 130 en LFI) résultant de départs en retraite qui n’ont pas été intégralement compensés par des recrutements externes ;
+- un volume de suppressions d’emplois plus important que la prévision inscrite en LFI (2 203 suppressions contre 2 130 en LFI) résultant de départs en retraite qui n’ont pas été intégralement compensés par des recrutements externes ;
 
-— un niveau de vacances récurrentes constatées en exécution qui s’explique par une saisonnalité différente des départs en retraite et des recrutements.
+- un niveau de vacances récurrentes constatées en exécution qui s’explique par une saisonnalité différente des départs en retraite et des recrutements.
 
 Entre 2018 et 2019, l’évolution de la consommation d’emplois à périmètre constant est de -1 887 ETPT contre une prévision initiale de -1 910 ETPT et traduit :
 
-— l’évolution de la consommation du plafond d’emplois corrigé des transferts en gestion entre 2018 et 2019 (-2 133 ETPT) ;
+- l’évolution de la consommation du plafond d’emplois corrigé des transferts en gestion entre 2018 et 2019 (-2 133 ETPT) ;
 
-— la neutralisation de l’effet des mesures de transfert actées en PLF 2019 (-44 ETPT) ;
+- la neutralisation de l’effet des mesures de transfert actées en PLF 2019 (-44 ETPT) ;
 
-— la neutralisation des corrections techniques (+290 ETPT) liées essentiellement à une redistribution des effectifs entre catégories, les promotions inter-catégorielles n’étant pas identifiées dans le tableau de variation des effectifs et, à la variation du volume d’emploi des apprentis et des auxiliaires (contractuels de courte durée) .
+- la neutralisation des corrections techniques (+290 ETPT) liées essentiellement à une redistribution des effectifs entre catégories, les promotions inter-catégorielles n’étant pas identifiées dans le tableau de variation des effectifs et, à la variation du volume d’emploi des apprentis et des auxiliaires (contractuels de courte durée) .
 
 ### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
@@ -1906,21 +1906,21 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Le programme comprend 99 257 ETPT :
 
-— L’action n° 01 “Fiscalité des grandes entreprises” comporte 1 334 ETPT qui correspondent à 1,34 % de l’ensemble des ETPT du programme.
+- L’action n° 01 “Fiscalité des grandes entreprises” comporte 1 334 ETPT qui correspondent à 1,34 % de l’ensemble des ETPT du programme.
 
-— L’action n° 02 “Fiscalité des PME” comporte 20 305 ETPT qui correspondent à 20,46 % de l’ensemble des ETPT du programme.
+- L’action n° 02 “Fiscalité des PME” comporte 20 305 ETPT qui correspondent à 20,46 % de l’ensemble des ETPT du programme.
 
-— L’action n° 03 “Fiscalité des particuliers et fiscalité directe locale” comporte 31 804 ETPT qui correspondent à 32,04 % de l’ensemble des ETPT du programme.
+- L’action n° 03 “Fiscalité des particuliers et fiscalité directe locale” comporte 31 804 ETPT qui correspondent à 32,04 % de l’ensemble des ETPT du programme.
 
-— L’action n° 05 “Gestion financière de l’État hors fiscalité” comporte 10 669 ETPT qui correspondent à 10,75 % de l’ensemble des ETPT du programme.
+- L’action n° 05 “Gestion financière de l’État hors fiscalité” comporte 10 669 ETPT qui correspondent à 10,75 % de l’ensemble des ETPT du programme.
 
-— L’action n° 06 “Gestion des pensions” comporte 990 ETPT qui correspondent à 1,00 % de l’ensemble des ETPT du programme.
+- L’action n° 06 “Gestion des pensions” comporte 990 ETPT qui correspondent à 1,00 % de l’ensemble des ETPT du programme.
 
-— L’action n° 07 “Gestion financière du secteur public local hors fiscalité” comporte 19 202 ETPT qui correspondent à 19,35 % de l’ensemble des ETPT du programme.
+- L’action n° 07 “Gestion financière du secteur public local hors fiscalité” comporte 19 202 ETPT qui correspondent à 19,35 % de l’ensemble des ETPT du programme.
 
-— L’action n° 08 “Gestion des fonds déposés” comporte 886 ETPT qui correspondent à 0,89 % de l’ensemble des ETPT du programme.
+- L’action n° 08 “Gestion des fonds déposés” comporte 886 ETPT qui correspondent à 0,89 % de l’ensemble des ETPT du programme.
 
-— L’action n° 09 “Soutien” comporte 14 067 ETPT qui correspondent à 14,17 % de l’ensemble des ETPT du programme.
+- L’action n° 09 “Soutien” comporte 14 067 ETPT qui correspondent à 14,17 % de l’ensemble des ETPT du programme.
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -1950,23 +1950,23 @@ Les unités de gestionnaires sont exprimées en ETP : l’équivalent temps ple
 
 ### Descriptifs des grandes catégories d’effectifs de gestionnaires
 
-— Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires. Les effectifs chargés des fonctions de liquidation de la paie et de gestion des pensions pour le compte de l’ensemble des autres administrations sont exclus du périmètre de cette étude ;
+- Effectifs administrant et gérant : gestion des carrières administratives, actes de pré-liquidation de la paye, gestion des positions, gestion du temps de travail et des congés, gestion de l’indemnitaire et de la NBI, gestion des frais de mission, gestion des recrutements, organisation des élections professionnelles et gestion des droits syndicaux, constitution et réunion des commissions administratives paritaires et des comités techniques paritaires. Les effectifs chargés des fonctions de liquidation de la paie et de gestion des pensions pour le compte de l’ensemble des autres administrations sont exclus du périmètre de cette étude ;
 
-— Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
+- Effectifs organisant la formation : organisation de la formation continue, organisation de la formation initiale, préparation des reclassements et des reconversions hors du ministère ou de la fonction publique ;
 
-— Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
+- Effectifs consacrés aux conditions de travail : gestion de l’action sociale, insertion et gestion des travailleurs handicapés, organisation de l’hygiène et de la sécurité, gestion de la médecine de prévention ;
 
-— Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
+- Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d’emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 ### Périmètre retenu pour les effectifs gérés
 
 Le périmètre retenu intègre :
 
-— les agents en position d’activité et imputés sur le plafond d’emplois (dont agents en réorientation professionnelle),
+- les agents en position d’activité et imputés sur le plafond d’emplois (dont agents en réorientation professionnelle),
 
-— les contractuels,
+- les contractuels,
 
-— les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
+- les agents des ministères financiers faisant l’objet d’une gestion partagée, et imputés sur le PAE des ministères :
 
 - agents MAD sortants,
 
@@ -2370,11 +2370,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 309 338 134 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5159,11 +5155,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 197 575 833 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7375,11 +7367,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 133 486 831 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7817,9 +7805,9 @@ Les dépenses d’entretien lourd ont également permis la mise en œuvre de dif
 
 - 4 M€ en AE et 5,6 M€ en CP pour l’informatique : les moyens ont été consacrés prioritairement au développement du nouveau portail Internet de la douane (www.douane.gouv.fr) ainsi qu'à l'utilisation des données et de la science des données (datamining) pour faire émerger de nouveaux outils au bénéfice des missions de la douane et de ses usagers ;
 
-### – 8,5 M€ en AE et 8,6 M€ en CP pour le renouvellement du parc de véhicules soit +3,8 M€ par rapport à la prévision. L'écart s'explique notamment par des achats spécifiques liés au Brexit (1,6 M€) et des achats anticipés en fin d'année 2019 ;;
+- 8,5 M€ en AE et 8,6 M€ en CP pour le renouvellement du parc de véhicules soit +3,8 M€ par rapport à la prévision. L'écart s'explique notamment par des achats spécifiques liés au Brexit (1,6 M€) et des achats anticipés en fin d'année 2019 ;;
 
-### – 0,2 M€ en AE et 0,6 M€ en CP d’achat de matériel technique divers et immobilisations corporelles.
+- 0,2 M€ en AE et 0,6 M€ en CP d’achat de matériel technique divers et immobilisations corporelles.
 
 ### 3) Dépenses d’intervention
 
@@ -7934,11 +7922,11 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent en effet uniquement, dans leur dimension interministérielle, sur les trois actions suivantes,afin de tenir compte des nouvelles missions de la DGAFP :
 
-### · formation des fonctionnaires
+- formation des fonctionnaires
 
-### · action sociale
+- action sociale
 
-· appui et innovation RH.
+- appui et innovation RH.
 
 S’agissant de la formation des fonctionnaires, les crédits portés par le programme correspondent essentiellement aux subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État - l’École nationale d’administration (ENA) ainsi que celle des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment par l’échelon interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ». Cette politique est complétée par de nouveaux instruments de coordination de l’utilisation des crédits ministériels en matière de formation continue transverse.
 
@@ -7958,15 +7946,15 @@ Depuis 2019, les crédits dédiés à l’apprentissage dans le cadre d’une ac
 
 La DGAFP a conduit, avec les organisations syndicales représentatives et les employeurs des trois versants de la fonction publique, des concertations engagées dès le printemps 2018 et qui se sont prolongées en 2019. Au terme de ce processus, la loi de transformation de la fonction publique est parue au Journal officiel le 7 août 2019 dont les 5 axes majeurs sont les suivants :
 
-### • Axe 1 - Promouvoir un dialogue social plus stratégique dans le respect des garanties des agents publics ;
+- Axe 1 - Promouvoir un dialogue social plus stratégique dans le respect des garanties des agents publics ;
 
-### • Axe 2 - Développer les leviers managériaux pour une action publique plus réactive et plus efficace ;
+- Axe 2 - Développer les leviers managériaux pour une action publique plus réactive et plus efficace ;
 
-### • Axe 3 - Simplifier et garantir la transparence et l’équité du cadre de gestion des agents publics ;
+- Axe 3 - Simplifier et garantir la transparence et l’équité du cadre de gestion des agents publics ;
 
-### • Axe 4 - Favoriser la mobilité et accompagner les transitions professionnelles des agents publics dans la fonction publique et le secteur privé ;
+- Axe 4 - Favoriser la mobilité et accompagner les transitions professionnelles des agents publics dans la fonction publique et le secteur privé ;
 
-### • Axe 5 - Renforcer l’égalité professionnelle dans la fonction publique.
+- Axe 5 - Renforcer l’égalité professionnelle dans la fonction publique.
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Fonction publique Programme n° 148 BILAN STRATÉGIQUE PLR 2019 -->
@@ -7987,15 +7975,15 @@ Ce schéma directeur est structuré autour de cinq axes stratégiques (transform
 
 L’égalité professionnelle entre les femmes et les hommes, principe constitutionnel, garantit à tous des droits égaux. Dans la dynamique lancée par le Président de la République en faveur de l’égalité professionnelle entre les femmes et les hommes, la fonction publique a signé, le 30 novembre 2018, un accord avec la majorité des organisations syndicales représentatives des agents publics et par des représentants des employeurs des trois versants de la fonction publique, qui s’est appliqué dès 2019. Plusieurs mesures essentielles de l’accord sont prévues par la loi n°2019-928 du 6 août 2019 de transformation de la fonction publique :
 
-### • obligation pour les employeurs publics d’élaborer et de mettre en œuvre un plan d’action égalité professionnelle,
+- obligation pour les employeurs publics d’élaborer et de mettre en œuvre un plan d’action égalité professionnelle,
 
-### • obligation de mettre en place un dispositif de signalement des violences sexuelles et sexistes,
+- obligation de mettre en place un dispositif de signalement des violences sexuelles et sexistes,
 
-### • exclusion de l'application du délai de carence pour les congés maladies pendant la grossesse,
+- exclusion de l'application du délai de carence pour les congés maladies pendant la grossesse,
 
-### • renforcement du dispositif des primo-nominations équilibrées,
+- renforcement du dispositif des primo-nominations équilibrées,
 
-### • conservation des droits à avancement en cas de congé parental ou de disponibilité pour élever un enfant dans le limite d’une durée de cinq ans.
+- conservation des droits à avancement en cas de congé parental ou de disponibilité pour élever un enfant dans le limite d’une durée de cinq ans.
 
 <!-- p. 193 -->
 <!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Fonction publique Programme n° 148 193 -->
@@ -8565,11 +8553,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2020 pour couvrir les engagements non couverts au 31/12/2019 (P6 = R6 – P5) | 17 747 732 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

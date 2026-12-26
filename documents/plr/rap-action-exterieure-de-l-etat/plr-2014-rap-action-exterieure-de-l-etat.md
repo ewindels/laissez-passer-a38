@@ -5092,7 +5092,7 @@ Les crédits destinés à la restructuration du réseau culturel à l’étrange
 
 - La poursuite de l’informatisation des EAF avec le déploiement du progiciel AGE ;
 
-– L’achèvement de la fusion SCAC/EAF pour les postes fusionnés en 2014 (relocalisation, recrutement personnel de direction suite à restructuration de l’Alliance française dans un poste de présence diplomatique). –
+- L’achèvement de la fusion SCAC/EAF pour les postes fusionnés en 2014 (relocalisation, recrutement personnel de direction suite à restructuration de l’Alliance française dans un poste de présence diplomatique). –
 
 ### DÉPENSES D’INVESTISSEMENT
 
@@ -6877,7 +6877,8 @@ Deux transferts de crédits en provenance du ministère de l’Intérieur ont é
 
 Le P151 a connu les mouvements suivants en gestion (Titre 2) :
 
-·         décrets de transfert (Intérieur) : +0,01 M€ ; ·         décret d’annulation (tous programmes) : -1,4 M€.
+- décrets de transfert (Intérieur) : +0,01 M€ ;
+- décret d’annulation (tous programmes) : -1,4 M€.
 
 Le transfert au bénéfice du programme 151 (0,01 M€) correspond à la contribution du ministère de l’Intérieur (programme 232) à l’organisation à l’étranger des élections européennes en mai 2014.
 
@@ -7058,7 +7059,7 @@ La ligne « Autres variations des dépenses de personnel » regroupe les autres 
 
 - la perte au change-prix des rémunérations des personnels expatriés enregistrée entre la période de préparation du PLF 2014 en 2013 et la fin de gestion 2014, ainsi que le gain au change des rémunérations des agents de droit local d'un montant supérieur, soit un solde de -1,3 M€ pour le programme 151 ;
 
-– la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,01 M€ au titre du programme 151. –
+- la variation des dépenses de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de -0,01 M€ au titre du programme 151. –
 
 <!-- p. 189 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 189 -->
@@ -7689,7 +7690,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
 Les modalités de déversement définies lors de la LFI 2014 ont été reconduites dans le cadre du RAP 2014. Les dépenses prises en compte pour l’établissement de la CAC sont les dépenses de personnel (titre 2), de fonctionnement (titre 3) et d’investissement (titre 5). Les personnels chargés des fonctions consulaires participant aux actions diplomatiques et culturelles portées par les autres programmes du ministère, l’action 01 « offre d’un service public de qualité aux français à l’étranger » du programme 151 est déversée vers les actions des autres programmes 105, 185 et 209 du MAEDI (déversements externes). Les clés de ventilation utilisées sont fondées sur:
 
-– les m² des entités concernées, – le nombre d’Equivalent Temps Plein Travaillé (ETPT).
+- les m² des entités concernées, – le nombre d’Equivalent Temps Plein Travaillé (ETPT).
 
 Pour mémoire : quelques erreurs d'imputation comptables viennent résiduellement perturber la lecture des résultats CAC (Soldes de crédits non égaux à zéro après déversements complets). Les travaux de fiabilisation des données budgétaro-comptables engagés fin 2014 dans le cadre de la démarche de contrôle interne budgétaire (avec la mise en œuvre de l'outil OASIS) engagés devraient permettre de corriger, pour l'avenir, ces légères incohérences.
 

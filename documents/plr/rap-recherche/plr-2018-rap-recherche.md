@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2017 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2018, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2017 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1442,7 +1448,9 @@ Pour les trois sous-indicateurs, les résultats sont conformes voire supérieurs
 
 Quant au quatrième sous-indicateur, il est nécessaire de rappeler qu’une analyse à deux ans est biaisée par le fait que la dynamique des publications est relativement lente, en particulier dans certains secteurs scientifiques comme celui des sciences humaines et sociales (SHS). L’analyse atteste d’une progression constante jusqu’en 2013-2014. Le fléchissement observé depuis 2015 est confirmé, ce qui semble cohérent avec l’indicateur mesurant la part des publications de référence internationale des opérateurs du programme dans la production scientifique du monde. Les éléments suivants peuvent être ajoutés pour mieux comprendre l’évolution de ces indicateurs :
 
-· si l’on s’en tient au programme 150, le financement de la recherche doit être compris au travers de la participation au financement des unités de recherche liées aux organismes de recherche (type unité mixte de recherche) mais aussi à celui des équipes d’accueil universitaires (EA) qui ne représentent pas moins de la moitié environ des unités de recherche. Dans ce cadre, les champs disciplinaires financés plus directement par la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) sont principalement les SHS et les sciences sociales, pour une part de 75 % environ du potentiel de recherche national ; · l’impact des publications scientifiques ne doit pas se limiter à l’analyse d’un indice à deux ans, mais s’inscrire dans la durée pour prendre en compte certains champs de recherche dont les innovations et la progression des connaissances présentent des répercussions à plus long terme ; · enfin, l’internationalisation de la recherche est croissante en particulier dans l’espace européen et une même publication relève souvent le fait de plusieurs équipes. Ceci amène à s’interroger à l’avenir sur l’interprétation des indicateurs lorsque les publications impliquent plusieurs pays à la fois, même si l’impact de cette internationalisation reste marginal.
+- si l’on s’en tient au programme 150, le financement de la recherche doit être compris au travers de la participation au financement des unités de recherche liées aux organismes de recherche (type unité mixte de recherche) mais aussi à celui des équipes d’accueil universitaires (EA) qui ne représentent pas moins de la moitié environ des unités de recherche. Dans ce cadre, les champs disciplinaires financés plus directement par la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) sont principalement les SHS et les sciences sociales, pour une part de 75 % environ du potentiel de recherche national ;
+- l’impact des publications scientifiques ne doit pas se limiter à l’analyse d’un indice à deux ans, mais s’inscrire dans la durée pour prendre en compte certains champs de recherche dont les innovations et la progression des connaissances présentent des répercussions à plus long terme ;
+- enfin, l’internationalisation de la recherche est croissante en particulier dans l’espace européen et une même publication relève souvent le fait de plusieurs équipes. Ceci amène à s’interroger à l’avenir sur l’interprétation des indicateurs lorsque les publications impliquent plusieurs pays à la fois, même si l’impact de cette internationalisation reste marginal.
 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 51 -->
@@ -3802,9 +3810,7 @@ Les crédits versés au titre des subventions pour charges de service public sur
 
 - Renforcer les capacités de gouvernance, de pilotage et de gestion de l’activité universitaire : 7 M€
 
-- 5,8 M€ pour l’organisation du conseil national des universités (CNU), - 0,8 M€ pour financer l’enquête sur l’insertion professionnelle des diplômés de master et au titre du fonctionnement de diverses instances, - 0,3 M€ pour le fonctionnement de la coordination de la formation continue, - 0,1 M€ pour l’atelier inter établissements de productique et pôle de ressources informatiques pour la
-
-mécanique (AIP PRIMECA) versés à l’université de technologie de Compiègne.
+- 5,8 M€ pour l’organisation du conseil national des universités (CNU), - 0,8 M€ pour financer l’enquête sur l’insertion professionnelle des diplômés de master et au titre du fonctionnement de diverses instances, - 0,3 M€ pour le fonctionnement de la coordination de la formation continue, - 0,1 M€ pour l’atelier inter établissements de productique et pôle de ressources informatiques pour la mécanique (AIP PRIMECA) versés à l’université de technologie de Compiègne.
 
 - Accompagner les établissements dans leur autonomie et l’organisation des concours : 21 M€
 
@@ -6690,9 +6696,7 @@ Les crédits prévus en CP en LFI au titre des opérations du CPER s’élevaien
 
 - « Transferts aux autres collectivités » : 1,00 M€ en AE et 0,50 M€ en CP
 
-- « Dotations en fonds propres » : 14,13 M€ en AE et 17,60 M€ en CP
-
-soit un total de 16,30 M€ en AE et 22,81 M€ en CP.
+- « Dotations en fonds propres » : 14,13 M€ en AE et 17,60 M€ en CP soit un total de 16,30 M€ en AE et 22,81 M€ en CP.
 
 ### DÉPENSES D’INTERVENTION
 
@@ -7052,23 +7056,23 @@ Ils sont pour l’essentiel composé des ressources propres du réseau, dont l�
 
 ### 3.1. LES RESSOURCES PROPRES : 739,4 M€
 
-·         Le chiffre d’affaires c/70 : 722,1 M€
+- Le chiffre d’affaires c/70 : 722,1 M€
 
-·         La production immobilisée c/72 : 0,2 M€
+- La production immobilisée c/72 : 0,2 M€
 
-·         Les produits gestion courante : c/ 75 : 17,1 M€
+- Les produits gestion courante : c/ 75 : 17,1 M€
 
-·         Les produits financiers c/76 : n.s.
+- Les produits financiers c/76 : n.s.
 
 ### 3.1. LES OPÉRATIONS POUR ORDRE ET LES TRANSFERTS DE CHARGES : 123,1 M€
 
-·         Les opérations pour ordre : 120,1 M€
+- Les opérations pour ordre : 120,1 M€
 
 Les opérations pour ordre sont constituées des produits de cession d’actifs (c/756), de la quote-part reprise au résultat des financements rattachés à des d’actifs (c/7813 et des reprises sur amortissements et provisions (c/7815 hors 7813).
 
 Elle se décompose entre les quotes-parts reprises au résultat des financements rattachés à des actifs, pour 97,1 M€ et en reprise sur provisions pour 23,0 M€.
 
-·         Les transferts de charges : 3,0 M€
+- Les transferts de charges : 3,0 M€
 
 ### LES CHARGES
 
@@ -9119,7 +9123,18 @@ L’Académie a développé sa notoriété, comme l’attestent les nombreux art
 
 Le plan stratégique à horizon 2025, voté en 2017, listait cinq objectifs stratégiques : développer les relations avec l’éducation et le monde économique ainsi que les coopérations en Europe et à l’international ; doubler l’écosystème d’experts et les ressources de l’Académie, grâce au financement par projet.
 
-8Dix pôles, animés par un président et un vice-président remplacent les onze commissions, la commission éthique devenant un comité. Les pôles ont pour mission de développer une vision prospective de leur domaine d’intérêt : ▪ Alimentation et santé ▪ Habitat, mobilité et villes ▪ Éducation, formation, emploi et travail ▪ Culture, loisirs ▪ Énergie ▪ Sécurité et Défense ▪ Numérique ▪ Industrie et services ▪ Environnement et impact du changement climatique ▪ Technologies, économies et sociétés
+8Dix pôles, animés par un président et un vice-président remplacent les onze commissions, la commission éthique devenant un comité. Les pôles ont pour mission de développer une vision prospective de leur domaine d’intérêt :
+
+- Alimentation et santé
+- Habitat, mobilité et villes
+- Éducation, formation, emploi et travail
+- Culture, loisirs
+- Énergie
+- Sécurité et Défense
+- Numérique
+- Industrie et services
+- Environnement et impact du changement climatique
+- Technologies, économies et sociétés
 
 9Les contributions de l’Académie se fondent sur des auditions d’industriels. Elles ont porté sur l’impression 3D, la rénovation énergétique des bâtiments, le projet Hyperloop, les solutions de stockage de l’électricité, les lanceurs spatiaux réutilisables, les perspectives et les enjeux de la technologie 5G, les technologies solaires, les scénarii technologiques possibles en vue de l’arrêt de la vente des véhicules thermiques à horizon 2040, dans le cadre du plan climat gouvernemental.
 
@@ -10176,11 +10191,11 @@ Le compte de résultat est arrêté avec un montant de produits à 193,143 M€ 
 
 Les produits, en diminution par rapport au BI (-3,3 M€, soit -1,7 %), représentent un montant total de 193,1 M€ qui se décomposent comme suit :
 
-▪ produits d’exploitation : 191,9 M€ en baisse de 1,6 %
+- produits d’exploitation : 191,9 M€ en baisse de 1,6 %
 
-▪ produits financiers : 0,9 M€ en baisse de 30 %
+- produits financiers : 0,9 M€ en baisse de 30 %
 
-▪ produits exceptionnels : 0,3 M€ non prévus au BI.
+- produits exceptionnels : 0,3 M€ non prévus au BI.
 
 ### Les produits d’exploitation comprennent :
 
@@ -10207,17 +10222,23 @@ Les produits financiers pour 0,9 M€ sont en baisse de 0,4 M€ par rapport au 
 
 Les charges, en diminution par rapport au BI (-3,7 M€, soit -1,9 %), représentent un montant total de 192,7 M€ qui se décompose comme suit :
 
-▪ charges d’exploitation : 192,2 M€ en diminution de 2 %, ▪ charges financières : 0,3 M€ contre 0,2 M€ prévu, ▪ charges exceptionnelles : 0,2 M€ non prévu.
+- charges d’exploitation : 192,2 M€ en diminution de 2 %,
+- charges financières : 0,3 M€ contre 0,2 M€ prévu,
+- charges exceptionnelles : 0,2 M€ non prévu.
 
 Les charges d’exploitation comprennent les charges de personnel et les charges de fonctionnement.
 
 Les charges de personnel, pour 128,8 M€, sont au même niveau que les prévisions. Elles comprennent notamment :
 
-▪ un niveau d’effectifs plus élevé que prévu de 10 Etpt  (-1 Etpt sous plafond et +11 Etpt hors plafond), soit un impact de +0,3 M€. Ceci provient notamment du nombre important de recrutements de CDD et Allocataires de recherche financés à 100 % par les conventions de recherche compte tenu de l’évolution du portefeuille de contrats, ▪ une variation de la provision pour congés payés et compte épargne temps inférieure de 0,3 M€ due à un déstockage important de jours de congés non prévu au BI.
+- un niveau d’effectifs plus élevé que prévu de 10 Etpt (-1 Etpt sous plafond et +11 Etpt hors plafond), soit un impact de +0,3 M€. Ceci provient notamment du nombre important de recrutements de CDD et Allocataires de recherche financés à 100 % par les conventions de recherche compte tenu de l’évolution du portefeuille de contrats,
+- une variation de la provision pour congés payés et compte épargne temps inférieure de 0,3 M€ due à un déstockage important de jours de congés non prévu au BI.
 
 La réalisation des charges de fonctionnement, pour 63,4 M€, est inférieure de 4 M€ à la prévision, soit 6,1 %. Cette évolution correspond principalement à :
 
-▪ une baisse de la cotraitance pour 2,8 M€ neutre en terme de résultat et en lien avec la diminution des produits de cotraitance, ▪ une baisse du fonctionnement et des frais de mission de 2,3 M€ liée principalement à la baisse de produits externes et à l’amélioration de la marge sur les contrats qui passe de 22,1 M€ au BI à 23,6 M€, niveau le plus élevé jamais atteint, ▪ une diminution des frais liés à la mobilité géographique de 0,5 M€ du fait du nombre inférieur d’agents en mobilité à l’étranger et dans les départements d’outre-mer (313 Etpt prévus contre 311 Etpt en réalisation) ainsi que d’une baisse du coût moyen par agent amorcée fin 2017, ▪ une hausse des dotations aux provisions de 1,5 M€, dont 1,8 M€ liée aux difficultés dans la mise en place du cadre contractuel des projets de recherche aux Antilles nécessitant une dotation sur 2018 non prévue au BI. Elle concerne les contrats Feder Guadeloupe pour 0,9 M€ ainsi que les Plans Banane Durable Guadeloupe (0,4 M€) et Martinique (0,5 M€).
+- une baisse de la cotraitance pour 2,8 M€ neutre en terme de résultat et en lien avec la diminution des produits de cotraitance,
+- une baisse du fonctionnement et des frais de mission de 2,3 M€ liée principalement à la baisse de produits externes et à l’amélioration de la marge sur les contrats qui passe de 22,1 M€ au BI à 23,6 M€, niveau le plus élevé jamais atteint,
+- une diminution des frais liés à la mobilité géographique de 0,5 M€ du fait du nombre inférieur d’agents en mobilité à l’étranger et dans les départements d’outre-mer (313 Etpt prévus contre 311 Etpt en réalisation) ainsi que d’une baisse du coût moyen par agent amorcée fin 2017,
+- une hausse des dotations aux provisions de 1,5 M€, dont 1,8 M€ liée aux difficultés dans la mise en place du cadre contractuel des projets de recherche aux Antilles nécessitant une dotation sur 2018 non prévue au BI. Elle concerne les contrats Feder Guadeloupe pour 0,9 M€ ainsi que les Plans Banane Durable Guadeloupe (0,4 M€) et Martinique (0,5 M€).
 
 Les charges financières comprennent essentiellement les pertes de change pour 0,3 M€.
 
@@ -12385,15 +12406,11 @@ Sud-Nord et Sud-Sud et surtout la création de groupements de recherche internat
 
 - Poursuite de l’évolution du réseau des représentants ;
 
-- Relocalisation des implantations immobilières des représentations IRD prioritairement sur les sites académiques et
-
-scientifiques de nos partenaires dans une logique de mutualisation ;
+- Relocalisation des implantations immobilières des représentations IRD prioritairement sur les sites académiques et scientifiques de nos partenaires dans une logique de mutualisation ;
 
 - Renforcement des responsabilités confiées aux personnels de droit local dans les fonctions d’appui ;
 
-- Recherche de mutualisation des fonctions de représentation avec certains des principaux partenaires de l’ESR
-
-français (CIRAD, CNRS, MNHN, universités).
+- Recherche de mutualisation des fonctions de représentation avec certains des principaux partenaires de l’ESR français (CIRAD, CNRS, MNHN, universités).
 
 La consolidation des stratégies de mutualisation avec l’ensemble des partenaires de l’IRD est un des axes forts du nouveau Schéma pluriannuel de stratégie immobilière (SPSI) transmis aux tutelles en fin d’année 2018 pour approbation.
 
@@ -12409,9 +12426,7 @@ La consolidation des stratégies de mutualisation avec l’ensemble des partenai
 
 - Élaboration d’un nouveau Schéma directeur du numérique 2019-2023 (SDN) pour poursuivre l’optimisation de l’informatique de gestion mais aussi lancer des initiatives ambitieuses en matière d’informatique scientifique et d’infrastructures pour la science des données et des modèles.
 
-- Par ailleurs, en matière d’achat, les actions de rationalisation se poursuivent conformément au plan d’action approuvé
-
-par le conseil d’administration en fin d’année 2017.  A titre d’exemple, dans la continuité de l’adoption du progiciel SIFAC favorisant l’interopérabilité de l’environnement avec les autres tutelles notamment universitaires, l’IRD a souscrit au marché voyagistes porté par l’AMUE et l’UGAP. Celui-ci doit permettre d’optimiser fortement les processus de gestion associé à ce secteur sensible et à forts enjeux. Enfin, après un 1er plan de rationalisation du parc automobile engagé ces dernières années qui a conduit à une réduction significative de la flotte, des coûts associés ainsi que son verdissement, l’IRD a mené un travail d’analyse en 2018 pour finaliser les termes du prochain plan de rationalisation aligné sur celle de son réseau.
+- Par ailleurs, en matière d’achat, les actions de rationalisation se poursuivent conformément au plan d’action approuvé par le conseil d’administration en fin d’année 2017. A titre d’exemple, dans la continuité de l’adoption du progiciel SIFAC favorisant l’interopérabilité de l’environnement avec les autres tutelles notamment universitaires, l’IRD a souscrit au marché voyagistes porté par l’AMUE et l’UGAP. Celui-ci doit permettre d’optimiser fortement les processus de gestion associé à ce secteur sensible et à forts enjeux. Enfin, après un 1er plan de rationalisation du parc automobile engagé ces dernières années qui a conduit à une réduction significative de la flotte, des coûts associés ainsi que son verdissement, l’IRD a mené un travail d’analyse en 2018 pour finaliser les termes du prochain plan de rationalisation aligné sur celle de son réseau.
 
 Autres chiffres clés :
 
@@ -15337,7 +15352,7 @@ Chiffres clés :
 
 La subvention pour charges de service public allouée à l’IRSN au titre du programme 190 s’est élevée à 167,7 M€ pour l’exercice 2018. L’IRSN a disposé également du produit de la taxe affectée acquittée par les exploitants d’INB en vertu de l’article 70 de la loi n°2016-1918 du 29/12/2016 et dont le montant est plafonné à 62,5 M€.
 
-### – Recherche et missions de service public (128,7 M€, dont 108,9 M€ via la SCSP)
+- Recherche et missions de service public (128,7 M€, dont 108,9 M€ via la SCSP)
 
 Les programmes de recherche mis en œuvre par l’IRSN visent principalement la réduction de la sensibilité des installations et activités utilisant des rayonnements ionisants aux différents risques pouvant les affecter, la compréhension des phénomènes qui peuvent être à l’origine d’accidents majeurs, l’amélioration de l’efficacité des parades envisageables, le développement des connaissances qui sous-tendent le cadre des actions de protection et la mise au point des techniques et outils opérationnels dont l’institut a besoin pour remplir ses missions (métrologie des rayonnements ionisants, bases de données, outils de calcul et de modélisation, etc.).
 
@@ -15350,13 +15365,13 @@ Dans le domaine de l’étude du vieillissement des structures, de nouveaux part
 
 Dans le domaine de la radioprotection, les actions menées ont porté à la fois sur la caractérisation des effets biologiques et sanitaires des rayonnements ionisants, sur l’étude de l’effet de situations de co-expositions et le développement d’outils pour la caractérisation, aux échelles tissulaire et cellulaire, des effets associés à la contamination par des radionucléides. L’IRSN a également contribué au développement de contre-mesures médicales et sanitaires notamment grâce à des approches par thérapie cellulaire pour le traitement de lésions tissulaires radio-induites. Ces lésions peuvent être issues d’irradiation accidentelle non maîtrisée ou de complications des traitements par radiothérapie.
 
-### – Appui aux pouvoirs publics (3,7 M€)
+### Appui aux pouvoirs publics (3,7 M€)
 
 L’appui aux pouvoirs publics couvre des activités relevant du domaine de l’environnement, de la gestion des situations d’urgence et de la protection des travailleurs contre les rayonnements ionisants. Ces activités sont programmées au moyen de conventions pluriannuelles et de protocoles annuels liant l’IRSN aux directions ministérielles concernées. En 2018, l’IRSN a apporté sa contribution technique aux travaux d’élaboration et de mise en œuvre des différentes politiques publiques et plans nationaux, notamment, le Plan national santé environnement ou le Plan national de gestion des matières et des déchets radioactifs.
 
 Dans le cadre de ses missions de contribution à la veille permanente en radioprotection et d’appui à la Direction générale du travail, l’IRSN a produit le bilan annuel des expositions professionnelles aux rayonnements ionisants en référence à l’année 2017. A la demande des pouvoirs publics, l’Institut a également réalisé des interventions planifiées ou en urgence visant à réaliser des caractérisations radiologiques ou procéder à des levées de doute dans des lieux publics ou privés, ainsi que sur des sites contaminés du fait d’activités industrielles passées ou à l’utilisation de matériaux radioactifs d’origine naturelle. Enfin l’IRSN a remis à la Direction générale de la santé et à la Direction de la sécurité sociale une étude de l’état du parc national de scanners médicaux, de son évolution et de l’influence de l’âge des appareils sur les doses délivrées aux patients. Les recommandations émises visent à améliorer la radioprotection des patients en imagerie médicale.
 
-### – Appui à l’Autorité de sûreté nucléaire (80,1 M€, dont 37,4 M€ via la SCSP)
+- Appui à l’Autorité de sûreté nucléaire (80,1 M€, dont 37,4 M€ via la SCSP)
 
 Les activités de l’IRSN en appui à l’ASN s’inscrivent, depuis plusieurs années, dans un contexte d’accroissement de la demande d’expertise avec notamment la mise en service du réacteur EPR, l’analyse des dossiers génériques relatifs aux quatrième visites décennales des réacteurs de 900 mégawatts, la mise en œuvre de l’ensemble des modifications matérielles sur les 58 réacteurs en exploitation prescrites dans le cadre du renforcement de la sûreté suite à l’accident de Fukushima, et la généralisation des réexamens de sûreté à l’ensemble des installations du cycle du combustible.
 
@@ -15365,7 +15380,7 @@ L’année 2018 aura été marquée par la poursuite des travaux d’expertise d
 <!-- p. 401 -->
 <!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 401 -->
 
-### – Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (17,7 M€)
+- Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (17,7 M€)
 
 Dans le domaine de la sûreté des installations de défense, l’achèvement du processus d’instruction et d’autorisation de chargement et de divergence du premier sous-marin nucléaire d’attaque le « Suffren », de type Barracuda et de ses infrastructures d’accueil a constitué une des actions d’expertises prioritaires de l’Institut menée en appui à l’Autorité de sûreté nucléaire de défense. S’agissant de la sécurité nucléaire, l’IRSN a réalisé l’ensemble des actions de concours technique qui lui sont confiées concernant la tenue de la comptabilité nationale des matières nucléaires, ainsi que la gestion et le suivi opérationnel des transports de matières nucléaires.
 
@@ -19807,9 +19822,9 @@ DÉPENSES DE FONCTIONNEMENT
 
 Dépenses de fonctionnement autres que celles de personnel : 3,34 M€ en AE et 3,21 M€ en CP Ces crédits de fonctionnement sont destinés aux moyens de recherche :
 
-·         des trois services à compétence nationale (SCN) : le laboratoire de recherche des monuments historiques (LRMH), le centre de recherche et de restauration des musées de France (C2RMF) et le département des recherches archéologiques subaquatiques et sous-marines (DRASSM) ;
+- des trois services à compétence nationale (SCN) : le laboratoire de recherche des monuments historiques (LRMH), le centre de recherche et de restauration des musées de France (C2RMF) et le département des recherches archéologiques subaquatiques et sous-marines (DRASSM) ;
 
-·         des services centraux : la direction générale des patrimoines et le service de la coordination des politiques culturelles et de l’innovation au secrétariat général. La répartition est la suivante :
+- des services centraux : la direction générale des patrimoines et le service de la coordination des politiques culturelles et de l’innovation au secrétariat général. La répartition est la suivante :
 
 Le LRMH se consacre à l’étude scientifique des matériaux constitutifs des monuments historiques, de leurs phénomènes d’altération et des techniques utilisées pour les conserver, les restaurer et les mettre en valeur. Il intervient ainsi en soutien aux maîtres d'œuvre des restaurations (architectes en chef et conservateurs des monuments historiques, architectes des bâtiments de France, conservateurs des antiquités et objets d'art), aux maîtres d'ouvrages (conservateurs régionaux des monuments historiques, collectivités territoriales, propriétaires privés), comme aux restaurateurs, pour établir un constat d'état et un diagnostic des altérations observées, proposer les meilleures techniques à mettre en œuvre, définir les conditions de conservation les plus appropriées et enfin, améliorer la connaissance de l'œuvre dans sa composition, ses techniques et son histoire.
 

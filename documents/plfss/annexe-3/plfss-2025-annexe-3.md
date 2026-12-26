@@ -1042,8 +1042,6 @@ La branche ATMP n’est pas présente sur ce schéma car elle est
 
 ###### Autres taxes
 
-###### •
-
 PLFSS 2025 - Annexe 3 • 23
 
 <!-- p. 26 -->
@@ -1289,7 +1287,7 @@ Les charges financières correspondent aux dépenses engagées par les régimes 
 <!-- tableau id=p030-t423 pages=30 -->
 Les autres charges recouvrent des dépenses de nature diverse, notamment les charges exceptionnelles ou encore d’autres charges techniques.
 
-| Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) |
+| Tableau 12 ● Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | - Tableau 12<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | - Tableau 12<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | - Tableau 12<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | - Tableau 12<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) | - Tableau 12<br>- Répartition des charges nettes des régimes de base et du FSV par type de dépenses (M€) |
 | --- | --- | --- | --- | --- | --- |
 |  | 2022 | 2023 % | Structure 2023 | 2024(p) % | 2025 % |
 | Prestations sociales nettes Prestations légales Prestations extralégales Transferts versés nets Transferts vers les régimes de base Transferts vers les fonds | 556 419 549 208 7 211 21 092 1 205 12 313 | 576 428 3,6 569 172 3,6 7 256 0,6 19 546 -7,3 2 180 80,9 9 238 -25,0 | 94% 93% 1% 3% 0% 2% | 607 931 5,5 600 094 5,4 7 837 8,0 20 206 3,4 2 134 -2,1 9 586 3,8 | 624 661 2,8 616 112 2,7 8 549 9,1 20 616 2,0 2 274 6,5 9 681 1,0 |
@@ -1318,7 +1316,7 @@ L’évolution des prestations dépend de déterminants différents selon le ris
 <!-- pied-page: 30 • PLFSS 2025 - Annexe 3 -->
 
 <!-- tableau id=p032-t070 pages=32 -->
-| Tableau 13 ● Répartition des prestations légales par branche (Md€) | Tableau 13 ● Répartition des prestations légales par branche (Md€) | Tableau 13 ● Répartition des prestations légales par branche (Md€) | Tableau 13 ● Répartition des prestations légales par branche (Md€) | Tableau 13 ● Répartition des prestations légales par branche (Md€) |
+| Tableau 13 ● Répartition des prestations légales par branche (Md€) | - Tableau 13<br>- Répartition des prestations légales par branche (Md€) | - Tableau 13<br>- Répartition des prestations légales par branche (Md€) | - Tableau 13<br>- Répartition des prestations légales par branche (Md€) | - Tableau 13<br>- Répartition des prestations légales par branche (Md€) |
 | --- | --- | --- | --- | --- |
 | Prestations légales nettes versées par les régimes de base Prestations légales nettes maladie Maladie - m aternité ONDAM Maladie - m aternité hors ONDAM Invalidité Prestations légales décès, provisions et pertes sur créances nettes Prestations légales nettes AT-MP Incapacité tem poraire (ONDAM) Incapacité perm anente (hors ONDAM) Autres prestations, provisions et pertes sur créances nettes Prestations légales famille nettes Prestations en faveur de la fam ille Prestations dédiées à la garde d'enfant Autres prestations légales nettes, provisions et pertes sur créances nettes Prestations légales vieillesse nettes Droits propres Droits dérivés Autres prestations, provisions et pertes sur créances nettes Prestations légales nettes autonomie Médico-social (ONDAM) Autres prestations (AEEH), provisions et pertes sur créances nettes | 2022 551 389 221 432 207 172 5 491 8 443 326 11 592 5 594 5 505 493 30 796 19 583 10 850 362 257 991 235 161 22 386 445 29 578 28 207 1 371 | 2023 % 571 449 3,6 225 844 2,0 211 090 1,9 5 496 0,1 8 875 5,1 382 17,3 12 188 5,1 5 975 6,8 5 735 4,2 478 -3,0 32 588 5,8 20 959 7,0 11 208 3,3 421 16,2 269 388 4,4 246 504 4,8 23 064 3,0 -180 --31 441 6,3 29 946 6,2 1 495 9,1 | 2024 (p) % 602 374 5,4 235 021 4,1 219 489 4,0 5 649 2,8 9 495 7,0 388 1,6 12 749 4,6 6 286 5,2 5 909 3,0 554 15,8 33 726 3,5 21 781 3,9 11 529 2,9 416 -1,1 287 940 6,9 263 491 6,9 24 295 5,3 154 ++ 32 937 4,8 31 320 4,6 1 618 8,2 | 2025 (p) % 618 409 2,7 241 429 2,7 225 145 2,6 5 914 4,7 9 980 5,1 389 0,1 13 227 3,8 6 499 3,4 5 989 1,4 740 33,6 34 570 2,5 22 241 2,1 11 909 3,3 419 0,7 294 032 2,1 269 000 2,1 24 878 2,4 153 -0,2 35 152 6,7 33 405 6,7 1 747 8,0 |
 <!-- /tableau -->
@@ -1651,7 +1649,7 @@ Note de lecture : Les montants positifs désignent une dette de l’État, les m
 <!-- pied-page: PLFSS 2025 - Annexe 3 • 39 -->
 
 <!-- tableau id=p041-t054 pages=41 -->
-| Tableau 19 ● Situation arrêtée au 31 décembre 2023 au titre des exercices 2023 et antérieurs, par dispositif (en €) | Tableau 19 ● Situation arrêtée au 31 décembre 2023 au titre des exercices 2023 et antérieurs, par dispositif (en €) |
+| Tableau 19 ● Situation arrêtée au 31 décembre 2023 au titre des exercices 2023 et antérieurs, par dispositif (en €) | - Tableau 19<br>- Situation arrêtée au 31 décembre 2023 au titre des exercices 2023 et antérieurs, par dispositif (en €) |
 | --- | --- |
 |  | o Versements de l'Etat g pour 2023 Situation nette au Versements pour 2022 Coût total de la mesure Situation nette au 31 r comptabilisés entre le DISPOSITIFS 31/12/2022 et antérieurs en 2023 décembre 2023 a 1er janvier et le 31 m décembre 2023 m (a) (b) [c] (d) [e]=(a-b)+(c-d) 1/ PRESTATIONS -12 849 040,43 € -8 940 014,18 € 42 559 764 660,14 € 42 807 766 409,64 € -251 910 775,75 € 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES 478 943 605,43 € 49 743 000,60 € 6 580 939 165,34 € 6 582 158 396,48 € 427 981 373,69 € 3/ EXONERATIONS COMPENSEES PAR RECETTES FISCALES 0,00 € 0,00 € 0,00 € 0,00 € 0,00 € 4/ AUTRES DISPOSITIFS -1 743 191,57 € -75 035,00 € 193 998 976,37 € 194 182 516,37 € -1 851 696,57 € 5/ SUBVENTIONS 1 628 236,73 € 1 628 236,73 € 3 244 764 362,00 € 3 244 200 000,27 € 564 361,73 € 6/ DISPOSITIFS RESIDUELS -479 307 559,32 € -28 799 853,55 € 118 948 321,56 € -1 775 647,26 € -329 783 736,95 € TOTAL GENERAL -13 327 949,16 € 13 556 334,60 € 52 698 415 485,41 € 52 826 531 675,50 € -155 000 473,85 € |
 <!-- /tableau -->

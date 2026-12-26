@@ -7997,7 +7997,7 @@ Pour 2024, le PLF prévoit une dotation de 13 865 878 € au titre du fonds a
 
 ##### Subventions aux associations assurant la mise en œuvre de politiques éducatives : 61 333 015 €
 
-##### – Les conventions pluriannuelles d’objectifs (CPO) : 54 396 650 €
+- Les conventions pluriannuelles d’objectifs (CPO) : 54 396 650 €
 
 Des conventions pluriannuelles d’objectifs (CPO) lient le ministère à certaines associations menant des actions en complémentarité de l’enseignement public.
 
@@ -8013,7 +8013,7 @@ Ces associations sont des partenaires directs de diverses priorités ministérie
 
 En 2023, les conventions pluriannuelles d’objectifs arrivées à échéance ont fait l’objet d’un renouvellement. Cela concerne l’association de la fondation étudiante pour la ville (AFEV), la fédération des Aroéven (AROEVEN-FOEVEN), les centres d’entraînement aux méthodes d’éducation active (CEMEA), L’association éclaireuses, éclaireurs de France (EEDF), la fédération des conseils de parents d’élèves des écoles publiques (FCPE), la fédération générale des associations départementales des pupilles de l’enseignement public (FG-PEP), la fédération Léo Lagrange (FLL), la fédération nationale des Francas, l’IFAC (institut de formation, d’animation et de conseil), la confédération œuvres laïques vacances jeunesse au plein air (JPA), La ligue de l’enseignement, l’office central de la coopération à l’école (OCCE) et la FAPELCF (fédération PEEP).
 
-##### – Les autres associations, les groupements d’intérêt public et établissements publics : 6 936 365 €
+- Les autres associations, les groupements d’intérêt public et établissements publics : 6 936 365 €
 
 Cette dotation permet, entre autres, d’assurer un appui financier plus ponctuel à diverses associations ou établissements dont les actions s’inscrivent dans les objectifs des politiques publiques conduites par le ministère.
 
@@ -9674,7 +9674,7 @@ Pour permettre à tous les élèves d’acquérir les connaissances et compéten
 
 - des sessions d’une heure hebdomadaire de consolidation et d’approfondissement visant à renforcer les compétences en mathématiques et en français sont instaurées à compter de la rentrée 2023 pour les élèves de sixième dans le cadre des 26 heures d’enseignement ;
 
-##### – les activités de découverte des métiers sont, à compter de la rentrée 2023, proposées à tous les collégiens dès la
+- les activités de découverte des métiers sont, à compter de la rentrée 2023, proposées à tous les collégiens dès la
 
 5e. Elles s’appuient prioritairement sur des rencontres avec des professionnels au sein des établissements ou dans leur environnement de travail.
 

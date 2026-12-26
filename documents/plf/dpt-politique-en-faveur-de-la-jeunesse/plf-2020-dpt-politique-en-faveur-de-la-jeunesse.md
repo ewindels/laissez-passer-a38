@@ -213,16 +213,16 @@ Inscrit dans la loi de finances 2014, le programme 411 « Projets innovants en 
 
 Enfin, le service national universel est une nouvelle priorité gouvernementale. Ce dispositif, qui concernera à terme tous les jeunes, a fait l’objet d’une préfiguration de la phase de cohésion (près de 2000 jeunes volontaires dans le cadre d’un séjour en hébergement collectif dans 13 départements) en juin 2019 pour une montée en charge progressive. Il poursuit quatre objectifs :
 
-### • accroitre la cohésion et la résilience de la nation en développant une culture de l’engagement ;
+- accroitre la cohésion et la résilience de la nation en développant une culture de l’engagement ;
 
-### • garantir un brassage social et territorial de l’ensemble d’une classe d’âge ;
+- garantir un brassage social et territorial de l’ensemble d’une classe d’âge ;
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2020 Politique en faveur de la jeunesse LA POLITIQUE TRANSVERSALE DPT 13 -->
 
-### • renforcer l’orientation en amont et l’accompagnement des jeunes dans la construction de leurs parcours personnel et professionnel ;
+- renforcer l’orientation en amont et l’accompagnement des jeunes dans la construction de leurs parcours personnel et professionnel ;
 
-### • valoriser les territoires, leur dynamique et leur patrimoine culturel.
+- valoriser les territoires, leur dynamique et leur patrimoine culturel.
 
 ### Le SNU se décline en 3 phases successives :
 
@@ -230,7 +230,7 @@ Enfin, le service national universel est une nouvelle priorité gouvernementale.
 
 - une mission d’intérêt général, obligatoire et inscrite dans une logique d’accompagnement et d’individualisation des parcours. Fondées sur des modalités de réalisation variées, perlées ou continues, les missions proposées permettront d’accompagner les jeunes dans la construction de leur projet personnel et professionnel ;
 
-### • une phase d’engagement volontaire d’au moins 3 mois, qui pourrait être réalisée entre 16 et 25 ans, et dont la mise en œuvre s’appuiera principalement sur les dispositifs de volontariat civil et en uniforme existants.
+- une phase d’engagement volontaire d’au moins 3 mois, qui pourrait être réalisée entre 16 et 25 ans, et dont la mise en œuvre s’appuiera principalement sur les dispositifs de volontariat civil et en uniforme existants.
 
 ### UNE INSCRIPTION DANS LE CADRE DE LA POLITIQUE EUROPÉENNE
 
@@ -240,33 +240,33 @@ Les politiques de jeunesse relèvent principalement de la responsabilité des É
 
 ### Cette stratégie s’articule autour de trois axes:
 
-### • engager : favoriser la participation des jeunes à la vie civique et démocratique ;
+- engager : favoriser la participation des jeunes à la vie civique et démocratique ;
 
-### • connecter : connecter les jeunes de l'Union européenne et au-delà pour favoriser l'engagement volontaire, l'apprentissage de la mobilité, la solidarité et la compréhension interculturelle ;
+- connecter : connecter les jeunes de l'Union européenne et au-delà pour favoriser l'engagement volontaire, l'apprentissage de la mobilité, la solidarité et la compréhension interculturelle ;
 
-### • autonomiser : soutenir l'autonomie des jeunes, notamment par la qualité, l'innovation et la reconnaissance de l’animation socio-éducative.
+- autonomiser : soutenir l'autonomie des jeunes, notamment par la qualité, l'innovation et la reconnaissance de l’animation socio-éducative.
 
 ### Dans le cadre du dialogue UE–Jeunesse, onze objectifs pour la jeunesse ont été identifiés en vue de constituer l’armature de la stratégie jeunesse 2019-2027. Ces onze objectifs pour la jeunesse sont les suivants :
 
 - Connecter l’UE avec la jeunesse : promouvoir le sentiment d’appartenance des jeunes au projet européen et construire des ponts entre l’UE et les jeunes afin de leur redonner confiance en l’UE et d’augmenter leur participation à celle-ci ;
 
-### • Égalité de tous les genres : assurer l’égalité de tous les genres et des approches par genre dans tous les domaines de la vie d’un jeune ;
+- Égalité de tous les genres : assurer l’égalité de tous les genres et des approches par genre dans tous les domaines de la vie d’un jeune ;
 
-### • Sociétés inclusives : rendre possible et assurer l’inclusion de tous les jeunes dans la société ;
+- Sociétés inclusives : rendre possible et assurer l’inclusion de tous les jeunes dans la société ;
 
 - Information et dialogue constructif : garantir aux jeunes un meilleur accès à des informations fiables, encourager leur capacité à évaluer l’information de manière critique et à s’engager dans un dialogue participatif et constructif ;
 
-### • Santé mentale et bien-être : atteindre un meilleur niveau de bien-être mental et mettre un terme à la stigmatisation des problèmes de santé mentale, en promouvant l’inclusion sociale de tous les jeunes ;
+- Santé mentale et bien-être : atteindre un meilleur niveau de bien-être mental et mettre un terme à la stigmatisation des problèmes de santé mentale, en promouvant l’inclusion sociale de tous les jeunes ;
 
-### • Soutenir la jeunesse rurale : créer des conditions favorables à l’accomplissement des jeunes et de leur potentiel dans les zones rurales ;
+- Soutenir la jeunesse rurale : créer des conditions favorables à l’accomplissement des jeunes et de leur potentiel dans les zones rurales ;
 
-### • Qualité de l’emploi pour tous : garantir l’accessibilité du marché du travail pour tous les jeunes avec des débouchés menant à des emplois de qualité ;
+- Qualité de l’emploi pour tous : garantir l’accessibilité du marché du travail pour tous les jeunes avec des débouchés menant à des emplois de qualité ;
 
-### • Éducation de qualité : Inclure et améliorer les différentes formes d’éducation qui préparent les jeunes aux défis du 21e siècle et d’une société en mutation ;
+- Éducation de qualité : Inclure et améliorer les différentes formes d’éducation qui préparent les jeunes aux défis du 21e siècle et d’une société en mutation ;
 
-### • Espaces et participation pour tous : renforcer la participation démocratique et l’autonomie des jeunes tout en fournissant des espaces consacrés à la jeunesse dans toutes les sphères de la société ;
+- Espaces et participation pour tous : renforcer la participation démocratique et l’autonomie des jeunes tout en fournissant des espaces consacrés à la jeunesse dans toutes les sphères de la société ;
 
-### • Une Europe verte et durable : parvenir à une société dans laquelle tous les jeunes sont actifs dans le domaine de l’écologie, sensibilisés et capables de faire la différence dans leur vie quotidienne ;
+- Une Europe verte et durable : parvenir à une société dans laquelle tous les jeunes sont actifs dans le domaine de l’écologie, sensibilisés et capables de faire la différence dans leur vie quotidienne ;
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Politique en faveur de la jeunesse DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
@@ -289,21 +289,21 @@ Le présent document de politique transversale « Politique en faveur de la jeu
 
 ### Grâce à une entrée transversale par public, qui transcende la segmentation sectorielle des politiques de l’État, le DPT « Politique en faveur de la jeunesse » répond à deux objectifs :
 
-### • décrire les lignes directrices de la politique de l’État en faveur de la jeunesse ;
+- décrire les lignes directrices de la politique de l’État en faveur de la jeunesse ;
 
-### • présenter les actions et les moyens qui s’inscrivent dans ces lignes directrices, afin de permettre à la représentation nationale de mieux apprécier les choix soumis à son examen.
+- présenter les actions et les moyens qui s’inscrivent dans ces lignes directrices, afin de permettre à la représentation nationale de mieux apprécier les choix soumis à son examen.
 
 ### Les axes stratégiques retenus constituent les lignes de conduite de l’action gouvernementale en matière de politique en faveur de la jeunesse :
 
-### • participer au développement personnel des jeunes, favoriser leur engagement et leur mobilité ;
+- participer au développement personnel des jeunes, favoriser leur engagement et leur mobilité ;
 
-### • donner la priorité à l'éducation, à l'orientation et à la formation ;
+- donner la priorité à l'éducation, à l'orientation et à la formation ;
 
-### • favoriser l'emploi et l'insertion professionnelle ;
+- favoriser l'emploi et l'insertion professionnelle ;
 
-### • lutter contre les inégalités dans le parcours vers l'autonomie ;
+- lutter contre les inégalités dans le parcours vers l'autonomie ;
 
-### • améliorer les conditions de vie.
+- améliorer les conditions de vie.
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2020 Politique en faveur de la jeunesse LA POLITIQUE TRANSVERSALE DPT 15 -->

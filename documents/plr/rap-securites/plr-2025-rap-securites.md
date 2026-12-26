@@ -2597,7 +2597,12 @@ Le coût de ce projet a augmenté en raison :
 
 La modernisation des centres d’information et de commandement (MCIC2) vise à remplacer le système actuel devenu obsolète et fournir aux agents comme aux décideurs des moyens opérationnels permettant la pleine gestion des crises. Le projet MCIC2 a pour objet de mettre en place un nouveau système d’information et de communication pour le traitement des appels d’urgence 17PS (police secours) et le pilotage des informations. Cet outil remplacera celui actuellement déployé dans les centres d’information et de commandement (CIC) au titre du projet MCIC/PEGASE initié en 2004, et dotera tous les services territoriaux intervenant dans le champ de la sécurité publique. Il permettra également de tirer profit des fonctionnalités offertes par la révolution numérique (réception de photos, vidéos, textes, utilisation en mobilité, etc.) et accordera une plus grande place à la vidéoprotection.
 
-MCIC2 est déployé sur l’ensemble du territoire, y compris en outre-mer, avec une première version du système reprenant l’essentiel des fonctionnalités existantes dans l’actuel système d’information PEGASE et une seconde version qui fournira des fonctionnalités plus innovantes : • un module de gestion des grands événements et du maintien de l’ordre (GEMO visant également à donner aux utilisateurs un outil de gestion de crise) ; • une intégration des flux vidéo au système d’information lui-même ; • un outil de veille des réseaux sociaux et des médias en ligne ; • une interface avec les systèmes d’information partenaires (gendarmerie, pompiers, SAMU...).
+MCIC2 est déployé sur l’ensemble du territoire, y compris en outre-mer, avec une première version du système reprenant l’essentiel des fonctionnalités existantes dans l’actuel système d’information PEGASE et une seconde version qui fournira des fonctionnalités plus innovantes :
+
+- un module de gestion des grands événements et du maintien de l’ordre (GEMO visant également à donner aux utilisateurs un outil de gestion de crise) ;
+- une intégration des flux vidéo au système d’information lui-même ;
+- un outil de veille des réseaux sociaux et des médias en ligne ;
+- une interface avec les systèmes d’information partenaires (gendarmerie, pompiers, SAMU...).
 
 <!-- tableau id=p068-t528 pages=68 -->
 Sur la durée totale du projet, la part hors titre 2 du programme 176 s’élève à 51,85 M€ en AE et en CP soit 89 %. La contribution du programme 216 s’élève à 6 M€ en AE et en CP soit 10 %.
@@ -2669,11 +2674,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 726 625 360 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5965,11 +5966,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 2 828 363 240 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -6669,7 +6666,7 @@ Les données fournies pour 2025 sont des estimations, considérées comme des r�
 
 Pour mémoire, les résultats définitifs seront connus en mai 2025 à l’issue de la phase de consolidation de la base de données de l’ONISR.
 
-##### • sous-indicateur « Nombre annuel des tués en France métropolitaine »
+- sous-indicateur « Nombre annuel des tués en France métropolitaine »
 
 Les résultats quasi-définitifs de l’accidentalité routière en 2025 établis par l’ONISR font état de 3 260 personnes décédées sur les routes de France métropolitaine, soit 16 personnes de plus qu’en 2019 (soit une hausse de 0,5 %) et 67 personnes de plus qu’en 2024 (soit +2,1 %). La part des hommes dans la mortalité routière reste prépondérante (77,5 % contre 77,2 % en 2024, et 77,3 % en 2019).
 
@@ -7101,11 +7098,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 7 591 521 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7576,7 +7569,7 @@ Ces dépenses couvrent :
 
 Ces crédits permettent de financer les coûts de fonctionnement liés à l’organisation des visites médicales d’aptitude à la conduite des personnes handicapées dans le cadre des commissions médicales situées dans les préfectures, ainsi que les honoraires des médecins de ville agréés pour contrôler l’aptitude à la conduite des personnes handicapées hors commission médicale.
 
-##### – Création et rénovation de centres d’examen du permis de conduire : 0,185 M€ en AE et 0,251 M€ en CP
+- Création et rénovation de centres d’examen du permis de conduire : 0,185 M€ en AE et 0,251 M€ en CP
 
 Ce montant correspond aux dépenses connexes aux travaux d’investissement immobilier, notamment pour couvrir les études et des prestations liées à la conduite d’opérations de rénovation et de construction des centres d’examen.
 
@@ -7601,7 +7594,7 @@ Les dépenses correspondent à des dépenses d’équipements informatiques (acq
 
 ##### DÉPENSES D’INVESTISSEMENT
 
-##### – Entretien courant des bâtiments : 0,528 M€ en AE et 0,259 M€ en CP
+- Entretien courant des bâtiments : 0,528 M€ en AE et 0,259 M€ en CP
 
 Il s’agit des dépenses d’entretien liées à l’immobilier occupant et imputées sur le titre 5.
 
@@ -8818,11 +8811,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2026 pour couvrir les engagements non couverts au 31/12/2025 (P6 = R6 – P5) | 425 069 582 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

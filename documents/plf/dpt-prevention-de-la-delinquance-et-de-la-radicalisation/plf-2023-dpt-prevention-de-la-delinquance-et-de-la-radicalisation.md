@@ -193,7 +193,7 @@ Elle s’articule autour de quatre axes :
 
 - Aller vers les personnes vulnérables pour mieux les protéger : la protection, le plus en amont possible des personnes vulnérables, les personnes âgées, les personnes en situation de handicap, les femmes victimes de violences, les mineurs. Leur accompagnement sera en particulier renforcé par le déploiement des postes d’intervenants sociaux en commissariat et en gendarmerie (ISCG).
 
-##### • La population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique.
+- La population, nouvel acteur de la prévention de la délinquance : une implication plus forte de la population et de la société civile dans la prévention de la délinquance et la production de tranquillité publique.
 
 - Le territoire, vers une nouvelle gouvernance, rénovée et efficace : une gouvernance adaptée à chaque territoire et une coordination entre les différents acteurs (préfets, autorité judiciaire, maires et présidents d’intercommunalités), accompagnée d’un soutien financier rationalisé, ainsi que de nouveaux outils d’évaluation.
 
@@ -3123,9 +3123,7 @@ La poursuite et l’amplification de la mise en œuvre de la loi du 13 avril 201
 
 - Une centaine d’associations ont été agréées pour la mise en œuvre du parcours de sortie de la prostitution.
 
-- 446 parcours de sortie de la prostitution en cours autorisés par décision préfectorale
-
-(403 au 01/01/2021).
+- 446 parcours de sortie de la prostitution en cours autorisés par décision préfectorale (403 au 01/01/2021).
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2023 Prévention de la délinquance et de la radicalisation Présentation des crédits par programme 101 DPT -->

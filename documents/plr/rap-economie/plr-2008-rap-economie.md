@@ -2193,7 +2193,7 @@ Pour faciliter l’accès des PME à la normalisation, le ministère a mis en pl
 <!-- p. 68 -->
 <!-- entete-page: 68 Développement des entreprises et des services Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### ► AAP « services à la personne » (4 projets soutenus, pour un montant de 1 ,2 M€)
+- AAP « services à la personne » (4 projets soutenus, pour un montant de 1 ,2 M€)
 
 En 2008, la direction générale des entreprises a lancé le premier appel à projets dans l’objectif de développer l’offre de services ; 180 candidatures ont été reçues. Les projets retenus portent principalement sur les technologies et services visant à améliorer les échanges de données entre le client, les intervenants, les proches, les organismes de gestion.
 
@@ -2226,7 +2226,7 @@ La direction a participé en 2008 à la création d’un centre de recherche et 
 <!-- p. 69 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et des services 69 -->
 
-### ► Action en faveur de la transmission d’entreprise et de l’entreprenariat (2 M€)
+- Action en faveur de la transmission d’entreprise et de l’entreprenariat (2 M€)
 
 Dans le cadre du programme « transmission d’entreprises » et en complément des dispositions de la loi de modernisation de l’économie, cette action mise en œuvre par l’APCE vise à financer 500 pré-diagnostics de performance pour des entreprises indépendantes de plus de 10 salariés. Le mécanisme a été mis au point avec les experts-comptables, les notaires et les réseaux consulaires.
 

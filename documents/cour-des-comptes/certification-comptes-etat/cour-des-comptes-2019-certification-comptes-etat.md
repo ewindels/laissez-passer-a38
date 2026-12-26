@@ -90,8 +90,6 @@ Enfin, le projet est soumis, pour adoption, à la chambre du conseil où siègen
 
 Ne prennent pas part aux délibérations des formations collégiales, quelles qu’elles soient, les magistrats tenus de s’abstenir en raison des fonctions qu’ils exercent ou ont exercées ou pour tout autre motif déontologique.
 
-⁂
-
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est diffusé par La Documentation Française.
 
 <!-- p. 7 -->
@@ -205,8 +203,6 @@ Le compte général de l’État est accompagné d’un rapport de présentation
 <!-- entete-page: 12 COUR DES COMPTES -->
 <!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
-⁂
-
 L’audit des comptes de l’État de l’exercice 2019 et les constats auxquels ils conduisent s’inscrivent dans la continuité de ceux des années précédentes.
 
 Les échanges soutenus entre la direction générale des finances publiques et la Cour, dans une démarche d’accompagnement du producteur des comptes, se sont poursuivis tout au long de l’année 2019 et au début de 2020. Ils ont pris notamment la forme d’un plan d’action visant à simplifier la production des états financiers et à développer les usages de la comptabilité générale de l’État. Par ailleurs, d’importants travaux normatifs ont été poursuivis ou engagés, au sein du conseil de normalisation des comptes publics (CNOCP), relatifs en particulier aux immobilisations corporelles de l’État (norme n° 6). Les modalités de ces échanges ont été ajustées en fin de campagne pour tenir compte de l’état d’urgence sanitaire entré en vigueur le 24 mars.
@@ -241,8 +237,6 @@ Les vérifications opérées sur les comptes de l’État de l’exercice 2019 c
 - le contrôle interne continue de s’améliorer. Cependant, son degré de maturité reste insuffisant pour prévenir toute anomalie significative sur des processus à enjeux et pour garantir la maîtrise de certains risques susceptibles d’avoir une incidence sur les comptes de l’État.
 
 Même si des progrès sont encore attendus, les données de comptabilité générale devraient d’ores et déjà être davantage utilisées pour apprécier la situation financière de l’État, connaître ses coûts et mieux évaluer ses résultats.
-
-⁂
 
 Le calendrier de dépôt du projet de loi de règlement, auquel sont joints le compte général de l’État et l’acte de certification, progressivement avancé ces dernières années par rapport à la date limite du 31 mai fixée par la loi organique relative aux lois de finances (21 jours en 2019), a été anticipé de 16 jours supplémentaires cette année.
 

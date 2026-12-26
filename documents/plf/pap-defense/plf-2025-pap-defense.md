@@ -2109,9 +2109,7 @@ Le fonds d’investissement « DEFINVEST » continue d’agir pour la sauvegarde
 
 Les crédits de l’opération stratégique « dissuasion » couvrent les études amont au profit de la dissuasion, qui portent sur les thèmes prioritaires suivants :
 
-- assurer la fiabilité dès la conception des systèmes complexes intégrant des technologies le plus souvent non
-
-duales ;
+- assurer la fiabilité dès la conception des systèmes complexes intégrant des technologies le plus souvent non duales ;
 
 - maintenir le niveau de fiabilité et de robustesse des systèmes de transmission stratégiques ;
 

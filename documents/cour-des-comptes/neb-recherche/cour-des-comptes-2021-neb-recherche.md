@@ -3611,40 +3611,36 @@ L’exécution cumulée du budget de la MIRES, des crédits de la mission Plan d
 
 ###### Les publications récentes de la Cour des comptes et des institutions associées en lien avec les politiques publiques concernées par la NEB figurent ci-dessous.
 
-###### ➢ Rapport public annuel 2022 : Les dispositifs en soutien à la vie étudiante en temps de crise, disponible sur www.comptes.fr
+- Rapport public annuel 2022 : Les dispositifs en soutien à la vie étudiante en temps de crise, disponible sur www.comptes.fr
 
-###### ➢ Conseil des prélèvements obligatoires, Redistribution, innovation,
+- Conseil des prélèvements obligatoires, Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire , février 2022, disponible sur https://www.ccomptes.fr/fr/publications/redistribution-innovation-lutte-contre-le-changement-climatique-trois-enjeux-fiscaux
 
-lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire , février 2022, disponible sur https://www.ccomptes.fr/fr/publications/redistribution-innovation-lutte-contre-le-changement-climatique-trois-enjeux-fiscaux
+- Cour des comptes, Les Universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note enjeux structurels, octobre 2021 disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Les Universités à l’horizon 2030 : plus de libertés, plus de responsabilités, note enjeux structurels, octobre 2021 disponible sur www.ccomptes.fr
+- Cour des comptes, Les aides publiques à l’innovation des entreprises, avril 2021, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Les aides publiques à l’innovation des entreprises, avril 2021, disponible sur www.ccomptes.fr
+- Cour des comptes, Note d’exécution budgétaire 2020 MIRES, avril 2021, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Note d’exécution budgétaire 2020 MIRES, avril 2021, disponible sur www.ccomptes.fr
-
-###### ➢ Cour des comptes, Communication à la commission des finances du Sénat, L’enseignement supérieur en arts plastiques, décembre 2020, disponible sur www.ccomptes.fr
+- Cour des comptes, Communication à la commission des finances du Sénat, L’enseignement supérieur en arts plastiques, décembre 2020, disponible sur www.ccomptes.fr
 
 <!-- p. 185 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 185 -->
 
-###### ➢ Cour des comptes, Communication au comité d’évaluation et de
+###### Cour des comptes, Communication au comité d’évaluation et de
 
 contrôle des politiques publiques de l’Assemblée nationale sur un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi orientation et réussite des étudiants, 27 février 2020, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Rapport public annuel 2020, Les infrastructures
+- Cour des comptes, Rapport public annuel 2020, Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire, février 2020, disponible sur www.ccomptes.fr
 
-numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire, février 2020, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2020, L’École polytechnique : une stratégie incertaine, une gestion à redresser, février 2020, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Rapport public annuel 2020, L’École polytechnique : une stratégie incertaine, une gestion à redresser, février 2020, disponible sur www.ccomptes.fr
+- Cour des comptes, Référé : Le temps de travail des personnes non- enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Référé : Le temps de travail des personnes non- enseignants de l’enseignement supérieur, décembre 2019, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Rapport sur les très grandes infrastructures de recherche (TGIR), juillet 2019, disponible sur www.ccomptes.fr
+- Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, février 2019, disponible sur www.ccomptes.fr
 
-###### ➢ Cour des comptes, Rapport public annuel 2019, La nouvelle université de Lille : une fusion à parachever, une stratégie académique et régionale à définir, février 2019, disponible sur www.ccomptes.fr
-
-###### ➢ Cour des comptes, Rapport sur les droits d’inscription dans
+###### Cour des comptes, Rapport sur les droits d’inscription dans
 
 l’enseignement supérieur, novembre 2018, disponible sur www.ccomptes.fr
 
@@ -3748,38 +3744,38 @@ remontées par les établissements est actuellement en cours, conformément aux 
 
 Sur l’ensemble de la mission MIRES, les mesures de périmètre et de transferts représentent un solde négatif de l’ordre de – 220 M€ en AE et en CP (hors changement de périmètre de la MIRES avec le départ du programme 186 et la mise à zéro des crédits du P191).
 
-###### • Pour le programme 150 - Formations supérieures et recherche universitaire
+- Pour le programme 150 - Formations supérieures et recherche universitaire
 
 ###### Sur le programme 150, le solde des mesures de transfert et de périmètre représente – 4,25 M€ en CP (+ 10,89 M€ sur le hors titre 2 et – 15,15 M€ sur le titre 2 dont – 4,19 M€ au titre du CAS Pensions).
 
 Les mouvements de transfert relatif au titre 2 représentent – 213 ETPT. Ces mouvements font principalement suite à la création de l’établissement « Centrale Lille Institut », résultant de la fusion de l’École centrale Lille et de l’école nationale supérieure de chimie de Lille (- 77 ETPT), à la dissolution de différentes COMUE (- 115 ETPT), et au transfert de la gestion des recteurs délégués de l’ESR et de leurs équipes administratives au programme 214 - Soutien de la politique de l'éducation nationale (- 24 ETPT).
 
-###### • Pour le programme 231 - Vie étudiante
+###### Pour le programme 231 - Vie étudiante
 
 ###### Un transfert de 201,8 K€ vers le P144- Environnement et prospective de la politique de défense concerne les bourses sur critères sociaux de l’Institut Polytechnique de Paris.
 
-###### • Pour le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires
+- Pour le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires
 
 Le solde des mesures de périmètre et de transfert est de - 2,7 M€ et se décompose entre une mesure de périmètre entrant de + 3 M€ relatif à la reprise des missions de l’Institut national de la transfusion sanguine (INTS) à l’occasion de sa dissolution par l’Institut national de santé et de recherche médicale (Inserm), et de diverses mesures de transfert sortants pour un total de - 5,7 M€, dont la principale concerne le remboursement des mises à dispositions vers les délégations régionales académiques à la recherche et à l'innovation (DRARI) prises en charge par le programme 214 - Soutien de la politique de l'éducation nationale.
 
 <!-- p. 195 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 195 -->
 
-###### • Pour le programme 193 - Recherche spatiale
+###### Pour le programme 193 - Recherche spatiale
 
 ###### 100 M€ sont transférés au programme 146- Équipement des forces, au titre d’une contribution du ministère des armées à la subvention pour charge de service public du Centre national d’études spatiales (CNES).
 
-###### • Pour le programme 190 - Recherche dans les domaines de l’énergie, du développement et de la mobilité durable
+- Pour le programme 190 - Recherche dans les domaines de l’énergie, du développement et de la mobilité durable
 
 ###### Aucune mesure de périmètre n’est intervenue en 2021 pour le programme 190.
 
-###### • Pour le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle
+- Pour le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle
 
 Un transfert de - 112,9 M€ en AE et CP sur le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle a été acté en LFI 2021 correspondant au transfert des aides à l'innovation de Bpifrance vers le programme 425 Financement structurel des écosystèmes d’innovation du PIA4, permettant ainsi de regrouper l'ensemble des aides à l'innovation sur un seul et même support financier
 
 ###### En LFI 2021 a eu lieu par ailleurs le transfert des emplois et crédits de personnel correspondants de titre 2 du Groupe Mines-Télécom (GMT) vers son titre 3. Cela a concerné 94,1 M€ et 919 ETPT.
 
-###### • Pour le programme 142 - Enseignement supérieur et recherche agricoles
+- Pour le programme 142 - Enseignement supérieur et recherche agricoles
 
 ###### Aucune mesure de périmètre n’est intervenue en 2021 pour le programme 142.
 
@@ -3837,7 +3833,7 @@ Source : DAF MESRI
 
 \3. Les points à relever dans l’évolution de la budgétisation des programmes (mesures tendancielles, mesures nouvelles et économies)
 
-###### • Mesures tendancielles
+###### Mesures tendancielles
 
 Au titre du programme 150 - Formations supérieures et recherche universitaires , la LFI présente une hausse de 0,7 M€ en AE et  69 M€ en CP liée à la poursuite à la fois de la mise en œuvre du protocole PPCR « parcours professionnels, carrières et rémunérations » (+ 15 M€), de la loi ORE, orientation et réussite des étudiants (+ 54 M€), de la réforme des études de santé avec le lancement du 2ème cycle (+ 19 M€), hausse compensée par un recul des dépenses immobilières en raison du lancement d’une nouvelle génération de CPER dont l’impact budgétaire ira grandissant les années suivantes. (- 19 M€).
 
@@ -3850,7 +3846,7 @@ Au titre du programme 150 - Formations supérieures et recherche universitaires 
 
 Au titre du programme 142 - Enseignement supérieur et recherche agricoles, les crédits HT2 connaissent en 2021 une hausse tendancielle de 3,8 M€ permettant la prise en compte de l’augmentation mécanique des étudiants boursiers du fait de l’élargissement des promotions195, des effets prévisibles de la crise en terme d’augmentation du taux de boursiers et du montant moyen des bourses (2,3 M€) et l’augmentation des promotions d’étudiants ainsi que l’ouverture de la première année commune des écoles nationales vétérinaires, ENV, (PACENV) au 1er septembre 2021 induisant une augmentation du soutien au fonctionnement des établissements et à l’investissement nécessaire à l’aménagement des locaux pour 1,4 M€.
 
-###### • Mesures nouvelles
+###### Mesures nouvelles
 
 ###### Au titre du programme 231 - Vie étudiante
 

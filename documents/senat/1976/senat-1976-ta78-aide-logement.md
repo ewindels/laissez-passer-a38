@@ -151,7 +151,9 @@ Art. 12 .
 
 Les recettes du Fonds national de l'habitation sont constituées notamment par des contributions provenant :
 
-— de l'Etat ; — des régimes de prestations familiales ; — du fonds national d'aide au logement ;
+- de l'Etat ;
+- des régimes de prestations familiales ;
+- du fonds national d'aide au logement ;
 
 <!-- p. 8 -->
 <!-- entete-page: — des bailleurs de logements qui ont passé une — 8 — -->
@@ -182,7 +184,7 @@ Art. 14.
 
 L'aide personnalisée au logement est versée : — en cas de location, au bailleur du logement, sous réserve des dispositions des articles 16 et 32 ci-dessous ;
 
-— dans les autres cas, à l'établissement habilité à cette fin.
+- dans les autres cas, à l'établissement habilité à cette fin.
 
 <!-- p. 10 -->
 <!-- entete-page: Dans des cas qui seront précisés par décret, elle — 10 — -->
@@ -294,26 +296,26 @@ Les conventions mentionnées à l'article 7 sont conclues entre l'État et les b
 
 Elles déterminent, dans le cadre des conven­ tions-types mentionnées au même article, les obli­ gations des parties et fixent notamment : — les travaux d'amélioration qui incombent aux bailleurs ;
 
-— les caractéristiques techniques des logements après construction ou amélioration ;
+- les caractéristiques techniques des logements après construction ou amélioration ;
 
-— les conditions et les modalités, le cas échéant, du relogement provisoire pendant la durée des travaux ;
+- les conditions et les modalités, le cas échéant, du relogement provisoire pendant la durée des travaux ;
 
-— les conditions d'occupation et de peuplement desdits logements ;
+- les conditions d'occupation et de peuplement desdits logements ;
 
-— le nombre de logements réservés à des familles ou à des occupants sortant d'habitat insa­ lubre ou d'immeubles menaçant ruine ;
+- le nombre de logements réservés à des familles ou à des occupants sortant d'habitat insa­ lubre ou d'immeubles menaçant ruine ;
 
-— la durée minimale des baux et les modalités selon lesquelles ils pourront être résiliés ou reconduits à là volonté du locataire pendant la durée de la convention ;
+- la durée minimale des baux et les modalités selon lesquelles ils pourront être résiliés ou reconduits à là volonté du locataire pendant la durée de la convention ;
 
-— le montant maximum des loyers, des cau­ tionnements et avances et les modalités de leur évolution ainsi que les charges dont le rembour­ sement incombe aux locataires ;
+- le montant maximum des loyers, des cau­ tionnements et avances et les modalités de leur évolution ainsi que les charges dont le rembour­ sement incombe aux locataires ;
 
-— les obligations des bailleurs à l'égard des ment de l'aide personnalisée au logement ainsi que le montant de leur contribution au Fonds national de l'habitation ;
+- les obligations des bailleurs à l'égard des ment de l'aide personnalisée au logement ainsi que le montant de leur contribution au Fonds national de l'habitation ;
 
 <!-- p. 17 -->
 <!-- entete-page: — 17 — -->
 
-— les conditions de leur revision ainsi que leur durée qui ne peut être inférieure à neuf ans ;
+- les conditions de leur revision ainsi que leur durée qui ne peut être inférieure à neuf ans ;
 
-— les sanctions encourues pour non-respect des engagements conventionnels, y compris la résilia­ tion de la convention aux torts du bailleur après mise en demeure.
+- les sanctions encourues pour non-respect des engagements conventionnels, y compris la résilia­ tion de la convention aux torts du bailleur après mise en demeure.
 
 Art. 26.
 

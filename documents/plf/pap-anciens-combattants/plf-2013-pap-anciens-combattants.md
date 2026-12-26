@@ -1306,9 +1306,7 @@ Le montant de la dotation comprend :
 
 - 0,22 M€ pour le financement des travaux de requalification des sites du champ de bataille de Verdun dans le cadre du contrat de projet État-région 2007-2013 ;
 
-- 6,35 M€ de subvention en faveur de l'ONAC-VG pour l'entretien des nécropoles et des sépultures de guerre
-
-(1,69 M€) et pour les travaux de  rénovation de ces monuments et des hauts lieux de mémoire (4,27 M€) en France métropolitaine et en Afrique du Nord, ainsi que pour la valorisation des lieux de mémoire (0,11 M€) et pour les actions pédagogiques (0,28 M€) ;
+- 6,35 M€ de subvention en faveur de l'ONAC-VG pour l'entretien des nécropoles et des sépultures de guerre (1,69 M€) et pour les travaux de rénovation de ces monuments et des hauts lieux de mémoire (4,27 M€) en France métropolitaine et en Afrique du Nord, ainsi que pour la valorisation des lieux de mémoire (0,11 M€) et pour les actions pédagogiques (0,28 M€) ;
 
 - 1,34 M€ de transferts aux autres collectivités partenaires (associations, fondations, œuvres artistiques et littéraires, etc.) pour la réalisation de cérémonies commémoratives et éducatives, de représentations théâtrales, d'expositions, de documents audiovisuels, d'ouvrages et de films se rapportant aux actions de mémoire ;
 

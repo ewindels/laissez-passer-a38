@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1303,7 +1306,7 @@ Pour l’exercice budgétaire 2019, 25,59 M€ en AE et 26,32M€ en CP sont pr�
 
 Des programmes d’insertion professionnelle ont été mis en place pour répondre aux besoins en formation et en emploi dans les collectivités du Pacifique. Ces mesures d’accompagnement se traduisent par des contrats spécifiques:
 
-### – les chantiers de développement local (CDL) visent :
+- les chantiers de développement local (CDL) visent :
 
 - à favoriser l’insertion professionnelle des populations les plus démunies de Nouvelle-Calédonie, de Polynésie française et des îles Wallis et Futuna ;
 
@@ -1491,9 +1494,7 @@ Différentes mesures d’aide sont mises en œuvre afin de favoriser le dévelop
 
 A titre indicatif, une dotation globale de 6 M€ en AE et 6,5 M€ en CP devrait être allouée au financement de dispositifs.
 
-- Mesures issues des réformes fiscales 2019 (financement par suppression de la TVA NPR et réforme de l’impôt sur le revenu) : 48 M€ AE = CP
-
-(le montant total des crédits issus de ces réformes et reversés au bénéfice du soutien aux entreprises s’élève à 50 M€ répartis à raison de 48 M€ pour le soutien aux entreprises et 2 M€ affectés au micro-crédit dont peuvent bénéficier les associations)
+- Mesures issues des réformes fiscales 2019 (financement par suppression de la TVA NPR et réforme de l’impôt sur le revenu) : 48 M€ AE = CP (le montant total des crédits issus de ces réformes et reversés au bénéfice du soutien aux entreprises s’élève à 50 M€ répartis à raison de 48 M€ pour le soutien aux entreprises et 2 M€ affectés au micro-crédit dont peuvent bénéficier les associations)
 
 ### Avance + : création d’un fonds de garantie doté de 10 M€
 
@@ -2507,13 +2508,13 @@ Les contrats de convergence et de transformation seront élaborés à partir :
 
 Cette rubrique comprend les interventions du programme au profit des collectivités territoriales pour des opérations, non intégrées aux contrats de projets ou de développement, mais répondant à des problématiques spécifiques de certains territoires justifiant une intervention de l’État au regard de leur impact sur les populations ultramarines.
 
-### – Plan séisme Antilles – PSA (AE = 2 000 000 € CP = 2 540 000 €)
+- Plan séisme Antilles – PSA (AE = 2 000 000 € CP = 2 540 000 €)
 
 Le gouvernement a mis en place en 2007 le plan séisme Antilles dont l’objet est de protéger les résidents antillais. Les crédits portés par le programme 123 ne concernent que des mesures de construction ou de renforcement parasismique d’établissements scolaires. La première phase de ce plan a permis d’engager des opérations notables de diagnostics, de démolition et de réhabilitation de bâtiments. Compte tenu de l’importance des travaux restant à conduire, une seconde phase a été initiée pour la période 2016-2020.
 
 En 2019, l’effort budgétaire du ministère des outre-mer est reconduit à hauteur de 2 M€ en AE, et 2,5 M€ en CP sont prévus, notamment au profit des opérations des exercices antérieurs. Ces crédits font l’objet d’une répartition entre la Guadeloupe et la Martinique sur la base d’une programmation établie localement, tenant compte du degré d’urgence et de maturité des projets.
 
-### – Fonds intercommunal de péréquation (FIP) Équipement en Nouvelle-Calédonie (AE=CP : 700 000 €)
+- Fonds intercommunal de péréquation (FIP) Équipement en Nouvelle-Calédonie (AE=CP : 700 000 €)
 
 Institué par l’article 9-2 de la loi du 3 janvier 1969, ce fonds est piloté par un comité de gestion qui définit les modalités de répartition des ressources du fonds, arrête la liste des opérations d’équipement éligibles et décide du taux de participation du fonds au financement de chaque opération.
 
@@ -2522,7 +2523,7 @@ Institué par l’article 9-2 de la loi du 3 janvier 1969, ce fonds est piloté 
 <!-- p. 82 -->
 <!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### – Contrats de village aux îles Wallis et Futuna (AE=CP : 500 000 €)
+- Contrats de village aux îles Wallis et Futuna (AE=CP : 500 000 €)
 
 Le montant 2018 a été reconduit.
 

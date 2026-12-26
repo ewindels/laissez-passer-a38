@@ -56,7 +56,10 @@ Les crédits, constitués d’autorisations d’engagement (AE) et de crédits d
 
 ### Le projet annuel de performances qui regroupe :
 
-– la présentation stratégique du programme ; – la présentation des objectifs et des indicateurs de performance ; – la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ; – une présentation des principaux opérateurs et de leurs emplois.
+- la présentation stratégique du programme ;
+- la présentation des objectifs et des indicateurs de performance ;
+- la justification au premier euro des crédits qui développe le contenu physique et financier du programme ainsi que les déterminants de la dépense et présente un échéancier des crédits de paiement associés aux autorisations d’engagement ;
+- une présentation des principaux opérateurs et de leurs emplois.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -488,9 +491,9 @@ Pour les programmes 166, 107 et 310, les crédits des actions supports sont dév
 
 -programme 166 :
 
-● les crédits de titre 2, de titre 6 et une partie des crédits de titre 3 de l’action 6 « soutien », hors déversement au profit du programme 101, sont répartis sur les actions 1 « Traitement et jugement des contentieux civils », 2 « Conduite de la politique pénale et jugement des affaires pénales », 3 « Cassation » et 5 « Enregistrement des décisions judiciaires » ;
+- les crédits de titre 2, de titre 6 et une partie des crédits de titre 3 de l’action 6 « soutien », hors déversement au profit du programme 101, sont répartis sur les actions 1 « Traitement et jugement des contentieux civils », 2 « Conduite de la politique pénale et jugement des affaires pénales », 3 « Cassation » et 5 « Enregistrement des décisions judiciaires » ;
 
-● l’ensemble des crédits de l’action 7 « Formation », hors déversement au profit du programme 101, sont répartis sur les actions 1, 2, 3 et 5  ;
+- l’ensemble des crédits de l’action 7 « Formation », hors déversement au profit du programme 101, sont répartis sur les actions 1, 2, 3 et 5 ;
 
 -l’action 4 « Soutien et formation » du programme 107 se déverse sur les actions 1 « Garde et contrôle des personnes placées sous main de justice » et 2 « Accueil et accompagnement des personnes placées sous main de justice » ;
 
@@ -6439,9 +6442,9 @@ Source des données :
 
 - Pour les dépenses de l’année n – 1 :
 
-○ dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA),
+- dépenses relatives à l’intervention des avocats (en matières civile, administrative et pénale) : Union nationale des caisses autonomes de règlements pécuniaires des avocats (UNCA),
 
-○ dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP. Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFIP ou DRFIP de l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
+- dépenses relatives à l’intervention des autres auxiliaires de justice (autres qu’avocats) : restitution de l’application Chorus sur la composition détaillée de la programmation / exécution des dépenses en AE et CP. Mode de calcul : Rapport du montant des titres validés dans Chorus pour transmission aux DDFIP ou DRFIP de l’année n au montant des sommes recouvrables de l’année n – 1 issues des sources UNCA et Chorus.
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 

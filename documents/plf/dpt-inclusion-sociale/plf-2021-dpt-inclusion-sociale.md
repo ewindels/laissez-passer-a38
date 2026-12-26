@@ -152,14 +152,14 @@ Après une première enveloppe de 130M€ en 2019, 175M€ ont été consacré
 
 ### Cette contractualisation porte sur un nombre limité d’objectifs qui en constituent le socle, adossé à des indicateurs de résultat :
 
-### • Prévenir toute « sortie sèche » pour les jeunes sortant de l’aide sociale à l’enfance (ASE) ;
+- Prévenir toute « sortie sèche » pour les jeunes sortant de l’aide sociale à l’enfance (ASE) ;
 
-### • Mettre l’accent sur l’insertion des bénéficiaires du revenu de solidarité active ;
+- Mettre l’accent sur l’insertion des bénéficiaires du revenu de solidarité active ;
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Inclusion sociale DPT 11 -->
 
-### • Refonder et revaloriser le travail social au service de toutes les familles, en particulier en généralisant les démarches de premier accueil social inconditionnel de proximité et de référent de parcours.
+- Refonder et revaloriser le travail social au service de toutes les familles, en particulier en généralisant les démarches de premier accueil social inconditionnel de proximité et de référent de parcours.
 
 ### Des crédits sont également consacrés à des initiatives portées par les départements et s’inscrivent dans les axes de la stratégie de prévention et de lutte contre la pauvreté.
 
@@ -167,7 +167,7 @@ Après une première enveloppe de 130M€ en 2019, 175M€ ont été consacré
 
 - La création ou le renforcement de maraudes mixtes associant les compétences logement / hébergement / scolarisation de l’État et les compétences d’action sociale et de protection de l’enfance des départements ;
 
-### • Le renforcement ou la création d’actions de terrain relevant de la prévention spécialisée.
+- Le renforcement ou la création d’actions de terrain relevant de la prévention spécialisée.
 
 ### L’année 2020 concrétise la mise en place du plan de formation des travailleurs sociaux et celui des professionnels de la petite enfance. La contractualisation intègre ces deux volets dans ses objectifs.
 

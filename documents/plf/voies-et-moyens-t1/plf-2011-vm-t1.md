@@ -273,67 +273,67 @@ Les mesures de périmètre ont un impact négatif sur les recettes non fiscales 
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 287 253 | -72 680 |  | -291 000 | -76 427 |
 | Impôt sur le revenu | 1 140 000 |  |  |  | 1 140 000 |
-| › ♦ Suppression du crédit d’impôt sur les dividendes | 645 000 |  |  |  | 645 000 |
-| › ♦ Contribution supplémentaire de 1% sur les hauts revenus | 495 000 |  |  |  | 495 000 |
+| › Suppression du crédit d’impôt sur les dividendes | 645 000 |  |  |  | 645 000 |
+| › Contribution supplémentaire de 1% sur les hauts revenus | 495 000 |  |  |  | 495 000 |
 | Impôt sur les sociétés | 254 218 |  |  |  | 254 218 |
-| › ♦ Neutralisation de la réévaluation du remboursement à la Banque de France | 54 218 |  |  |  | 54 218 |
-| › ♦ Régime des sociétés mères - déplafonnement de la quote-part | 200 000 |  |  |  | 200 000 |
+| › Neutralisation de la réévaluation du remboursement à la Banque de France | 54 218 |  |  |  | 54 218 |
+| › Régime des sociétés mères - déplafonnement de la quote-part | 200 000 |  |  |  | 200 000 |
 | Taxe intérieure sur les produits pétroliers | -132 845 | -72 680 |  |  | -205 525 |
-| › ♦ Contrecoup en 2011 du transfert de TIPP aux régions effectué en 2010 au titre du montant minimum garanti aux régions en 2009 dans le cadre du transfert des compétences. |  | 112 000 |  |  | 112 000 |
-| › ♦ Transferts aux départements au titre de la compensation RSA |  | -100 450 |  |  | -100 450 |
-| › ♦ Transferts aux départements au titre de la correction de leur droit à compensation pour 2009 et 2010. |  | -82 926 |  |  | -82 926 |
-| › ♦ Transferts aux régions au titre de la réforme du cursus infirmier |  | -1 304 |  |  | -1 304 |
-| › ♦ Extension du RSA dans les DOM à compter du 1er janvier 2011 (compensation du transfert de l’API dans les DOM aux conseils généraux) | -132 845 |  |  |  | -132 845 |
+| › Contrecoup en 2011 du transfert de TIPP aux régions effectué en 2010 au titre du montant minimum garanti aux régions en 2009 dans le cadre du transfert des compétences. |  | 112 000 |  |  | 112 000 |
+| › Transferts aux départements au titre de la compensation RSA |  | -100 450 |  |  | -100 450 |
+| › Transferts aux départements au titre de la correction de leur droit à compensation pour 2009 et 2010. |  | -82 926 |  |  | -82 926 |
+| › Transferts aux régions au titre de la réforme du cursus infirmier |  | -1 304 |  |  | -1 304 |
+| › Extension du RSA dans les DOM à compter du 1er janvier 2011 (compensation du transfert de l’API dans les DOM aux conseils généraux) | -132 845 |  |  |  | -132 845 |
 | Taxe sur la valeur ajoutée | -1 304 784 |  |  |  | -1 304 784 |
-| › ♦ Application du taux normal de TVA à l’aide juridictionnelle | 36 000 |  |  |  | 36 000 |
-| › ♦ Transfert de TVA aux ASSO | -1 340 000 |  |  |  | -1 340 000 |
-| › ♦ Compensation de TVA au titre des externalisations | 16 |  |  |  | 16 |
-| › ♦ Désassujettissement de l’agence Atout France à la TVA | -800 |  |  |  | -800 |
+| › Application du taux normal de TVA à l’aide juridictionnelle | 36 000 |  |  |  | 36 000 |
+| › Transfert de TVA aux ASSO | -1 340 000 |  |  |  | -1 340 000 |
+| › Compensation de TVA au titre des externalisations | 16 |  |  |  | 16 |
+| › Désassujettissement de l’agence Atout France à la TVA | -800 |  |  |  | -800 |
 | Taxe de l’aviation civile | -11 385 |  |  |  | -11 385 |
-| › ♦ Décentralisation-SNIA-financé sur BACEA | -11 385 |  |  |  | -11 385 |
+| › Décentralisation-SNIA-financé sur BACEA | -11 385 |  |  |  | -11 385 |
 | Taxe et droits de consommation sur les tabacs | 342 049 |  |  | -291 000 | 51 049 |
-| ♦ Rebudgétisation de la compensation des exonérations de charges sociales TODE | 291 000 |  |  |  | 291 000 |
-| ♦ Assujettissement des taxes sur les salaires météo-France. Contrepartie en termes de droits tabacs. | 2 300 |  |  |  | 2 300 |
-| ♦ Taxe sur les salaires des opérateurs. Contrepartie en termes de droits tabacs. | 375 |  |  |  | 375 |
-| ♦ Rebasage de la taxe sur les salaires des ARS. Contrepartie en termes de droits tabacs. | 29 400 |  |  |  | 29 400 |
-| ♦ Assujettissement d’ENSA et d’ENV à la taxe sur les salaires. Contrepartie en termes de droits tabacs. | 474 |  |  |  | 474 |
-| ♦ Assujettissement d’AEF à la taxe sur les salaires. Contrepartie en termes de droits tabacs. | 7 500 |  |  |  | 7 500 |
-| ♦ Assujettissement de France TV à la taxe sur les salaires. Contrepartie en termes de droits tabacs. | 11 000 |  |  |  | 11 000 |
-| ♦ Transfert de droits tabacs |  |  |  | -291 000 | -291 000 |
+| Rebudgétisation de la compensation des exonérations de charges sociales TODE | 291 000 |  |  |  | 291 000 |
+| Assujettissement des taxes sur les salaires météo-France. Contrepartie en termes de droits tabacs. | 2 300 |  |  |  | 2 300 |
+| Taxe sur les salaires des opérateurs. Contrepartie en termes de droits tabacs. | 375 |  |  |  | 375 |
+| Rebasage de la taxe sur les salaires des ARS. Contrepartie en termes de droits tabacs. | 29 400 |  |  |  | 29 400 |
+| Assujettissement d’ENSA et d’ENV à la taxe sur les salaires. Contrepartie en termes de droits tabacs. | 474 |  |  |  | 474 |
+| Assujettissement d’AEF à la taxe sur les salaires. Contrepartie en termes de droits tabacs. | 7 500 |  |  |  | 7 500 |
+| Assujettissement de France TV à la taxe sur les salaires. Contrepartie en termes de droits tabacs. | 11 000 |  |  |  | 11 000 |
+| Transfert de droits tabacs |  |  |  | -291 000 | -291 000 |
 | Recettes non fiscales | -340 921 |  |  |  | -340 921 |
 | Produits des participations de l’État dans des entreprises financières | 110 079 |  |  |  | 110 079 |
-| › ♦ Compensation de l’Etat à la Banque de France versée suite à la modification de la méthode d’évaluation des missions d’intérêt général de l’organisme | 110 079 |  |  |  | 110 079 |
+| › Compensation de l’Etat à la Banque de France versée suite à la modification de la méthode d’évaluation des missions d’intérêt général de l’organisme | 110 079 |  |  |  | 110 079 |
 | Produits des participations de l’État dans des entreprises non financières et bénéfices des établissements publics non financiers | 189 000 |  |  |  | 189 000 |
-| › ♦ CEA: neutralisation de la remontée de dividendes AREVA affectés aux programmes scientifiques | 189 000 |  |  |  | 189 000 |
+| › CEA: neutralisation de la remontée de dividendes AREVA affectés aux programmes scientifiques | 189 000 |  |  |  | 189 000 |
 | Produits des amendes de la police de la circulation et du stationnement routiers | -199 183 |  |  |  | -199 183 |
-| › ♦ Attribution du produit actuel de cette ligne au CAS «Contrôle de la circulation et du stationnement routiers» | -640 000 |  |  |  | -640 000 |
-| › ♦ Versement par le CAS «contrôle de la circulation et du stationnement routiers» de la part nette revenant au budget général | 440 817 |  |  |  | 440 817 |
+| › Attribution du produit actuel de cette ligne au CAS «Contrôle de la circulation et du stationnement routiers» | -640 000 |  |  |  | -640 000 |
+| › Versement par le CAS «contrôle de la circulation et du stationnement routiers» de la part nette revenant au budget général | 440 817 |  |  |  | 440 817 |
 | Produit des autres amendes et condamnations pécuniaires | -440 817 |  |  |  | -440 817 |
-| ♦ Transfert partiel (à hauteur du montant évalué des AFM) du produit de cette ligne au profit du CAS «Contrôle de la circulation et du stationnement routiers» | -440 817 |  |  |  | -440 817 |
+| Transfert partiel (à hauteur du montant évalué des AFM) du produit de cette ligne au profit du CAS «Contrôle de la circulation et du stationnement routiers» | -440 817 |  |  |  | -440 817 |
 | Prélèvements sur les recettes de l’État | 2 287 646 | -940 |  |  | 2 286 706 |
 | Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement | -44 000 | -940 |  |  | -44 940 |
-| › ♦ Réforme de la TP | -44 000 |  |  |  | -44 000 |
-| › ♦ Recentralisation sanitaire |  | -940 |  |  | -940 |
+| › Réforme de la TP | -44 000 |  |  |  | -44 000 |
+| › Recentralisation sanitaire |  | -940 |  |  | -940 |
 | Prélèvement sur les recettes de l’État du produit des amendes forfaitaires de la police de la circulation et des radars automatiques | -640 000 |  |  |  | -640 000 |
-| › ♦ Transfert au CAS "Contrôle de la circulation et du stationnement routiers" du produit des amendes de la police de circulation et du stationnement routiers. | -640 000 |  |  |  | -640 000 |
+| › Transfert au CAS "Contrôle de la circulation et du stationnement routiers" du produit des amendes de la police de circulation et du stationnement routiers. | -640 000 |  |  |  | -640 000 |
 | Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements | -149 000 |  |  |  | -149 000 |
-| › ♦ Réforme de la TP | -149 000 |  |  |  | -149 000 |
+| › Réforme de la TP | -149 000 |  |  |  | -149 000 |
 | Prélèvement sur les recettes de l’État au titre de la dotation de compensation de la taxe professionnelle | -193 258 |  |  |  | -193 258 |
-| › ♦ Réforme de la TP | -193 258 |  |  |  | -193 258 |
+| › Réforme de la TP | -193 258 |  |  |  | -193 258 |
 | Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale | -278 177 |  |  |  | -278 177 |
-| › ♦ Réforme de la TP | -278 177 |  |  |  | -278 177 |
+| › Réforme de la TP | -278 177 |  |  |  | -278 177 |
 | Compensation de la suppression de la part salaire de la taxe professionnelle | -40 000 |  |  |  | -40 000 |
-| › ♦ Réforme de la TP | -40 000 |  |  |  | -40 000 |
+| › Réforme de la TP | -40 000 |  |  |  | -40 000 |
 | Compensation d’exonération au titre de la réduction de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires de bénéfices non commerciaux | -97 074 |  |  |  | -97 074 |
-| › ♦ Réforme de la TP | -97 074 |  |  |  | -97 074 |
+| › Réforme de la TP | -97 074 |  |  |  | -97 074 |
 | Compensation d’exonération de la taxe foncière relative au non-bâti agricole (hors la Corse) | -203 371 |  |  |  | -203 371 |
-| › ♦ Réforme de la TP | -203 371 |  |  |  | -203 371 |
+| › Réforme de la TP | -203 371 |  |  |  | -203 371 |
 | Dotation de compensation de la réforme de la taxe professionnelle | 2 530 000 |  |  |  | 2 530 000 |
-| › ♦ Réforme de la TP | 2 530 000 |  |  |  | 2 530 000 |
+| › Réforme de la TP | 2 530 000 |  |  |  | 2 530 000 |
 | Dotation pour transferts de compensations d’exonérations de fiscalité directe locale | 984 026 |  |  |  | 984 026 |
-| › ♦ Réforme de la TP | 984 026 |  |  |  | 984 026 |
+| › Réforme de la TP | 984 026 |  |  |  | 984 026 |
 | Dotation de garantie des reversements des fonds départementaux de taxe professionnelle | 418 500 |  |  |  | 418 500 |
-| › ♦ Réforme de la TP | 418 500 |  |  |  | 418 500 |
+| › Réforme de la TP | 418 500 |  |  |  | 418 500 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -349,21 +349,21 @@ Les mesures de périmètre ont un impact négatif sur les recettes non fiscales 
 | --- | --- | --- |
 |  | Recettes fiscales | 1 902 000 |
 | 1101 | Impôt sur le revenu | 70 000 |
-| › | ♦ Aménagement du crédit d’impôt sur le revenu en faveur du développement durable | 63 000 |
-| › | ♦ Réforme des réductions d’impôt sur le revenu (IR) en faveur de l’investissement dans les PME et dans les entreprises innovantes | 7 000 |
+| › | Aménagement du crédit d’impôt sur le revenu en faveur du développement durable | 63 000 |
+| › | Réforme des réductions d’impôt sur le revenu (IR) en faveur de l’investissement dans les PME et dans les entreprises innovantes | 7 000 |
 | 1301 | Impôt sur les sociétés | 200 000 |
-| › | ♦ Retour aux règles de droit commun de l’impôt sur les sociétés pour les sommes désormais dotées ou reprises sur les réserves de capitalisation (non-déduction des dotations, non-taxation des reprises) | 200 000 |
+| › | Retour aux règles de droit commun de l’impôt sur les sociétés pour les sommes désormais dotées ou reprises sur les réserves de capitalisation (non-déduction des dotations, non-taxation des reprises) | 200 000 |
 | 1406 | Impôt de solidarité sur la fortune | 28 000 |
-| › | ♦ Réforme des réductions d’impôt de solidarité sur la fortune (ISF) en faveur de l’investissement dans les PME et dans les entreprises innovantes | 28 000 |
+| › | Réforme des réductions d’impôt de solidarité sur la fortune (ISF) en faveur de l’investissement dans les PME et dans les entreprises innovantes | 28 000 |
 | 1499 | Recettes diverses | 504 000 |
-| › | ♦ Instauration d’une taxe de risque systémique sur les banques | 504 000 |
+| › | Instauration d’une taxe de risque systémique sur les banques | 504 000 |
 | 1601 | Taxe sur la valeur ajoutée | 1 100 000 |
-|  | ♦ Modification du taux de taxe sur la valeur ajoutée (TVA) des abonnements aux services de télévision (application du taux normal) | 1 100 000 |
+|  | Modification du taux de taxe sur la valeur ajoutée (TVA) des abonnements aux services de télévision (application du taux normal) | 1 100 000 |
 |  | Remboursements et dégrèvements | 224 000 |
 | 200-12-02 | Impôt sur le revenu | -87 000 |
-| › | ♦ Aménagement du crédit d’impôt sur le revenu en faveur du développement durable | -87 000 |
+| › | Aménagement du crédit d’impôt sur le revenu en faveur du développement durable | -87 000 |
 | 200-12-03 | Impôt sur les sociétés | 311 000 |
-| › | ♦ Remboursement immédiat des créances de crédit d’impôt recherche aux PME au sens du droit communautaire | 311 000 |
+| › | Remboursement immédiat des créances de crédit d’impôt recherche aux PME au sens du droit communautaire | 311 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -623,24 +623,24 @@ des communes par zone pris en application de la loi de mobilisation pour le loge
 | intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3 750€ pour une personne célibataire, veuve ou divorcée et de 7 500€ pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500€ par personne à charge au sens des articles 196 à 196 bis. La somme de 500€ est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3 750€ est porté à 7 500€ pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7 500€ est porté à 15 000€ pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Création de l’article 200 quaterdecies du CGI. |  |
 | --- | --- |
 | Mesures de la loi de finances rectificative pour 2006 |  |
-| ♦ Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants. Création du c du 2 de l’article 75-0 A du CGI. | 3 000 |
-| ♦ Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac (relevant d’un régime réel) égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Création des articles 244 quater R du CGI (définition du crédit) et 199 ter Q et 220 V du CGI (utilisation du crédit). | 3 000 |
+| Extension du dispositif d’étalement des revenus exceptionnels aux aides attribuées en 2007 à un exploitant agricole au titre du régime des droits à paiement unique (DPU), l’étalement étant effectué sur option, sur l’exercice de réalisation et les six exercices suivants. Création du c du 2 de l’article 75-0 A du CGI. | 3 000 |
+| Création d’un crédit d’impôt en faveur des entreprises exerçant l’activité de débitants de tabac (relevant d’un régime réel) égal à 25 % des dépenses portant sur la rénovation des linéaires, la rénovation des vitrines ou l’acquisition de terminaux informatiques. Les dépenses ouvrant droit au crédit sont prises en compte pour le calcul du crédit d’impôt dans la limite de 10.000 euros au titre des exercices ouverts entre le 1er janvier 2007 et le 31 décembre 2009 (dépenses engagées entre le 15/12/2006 et le 31/12/2009). Création des articles 244 quater R du CGI (définition du crédit) et 199 ter Q et 220 V du CGI (utilisation du crédit). | 3 000 |
 | Mesures de la loi de Financement de la Sécurité Sociale pour 2007 |  |
-| ♦ Suppression de la possibilité pour les branches de conclure des accords abaissant en dessous de 65 ans l’âge à partir duquel les employeurs peuvent recourir à la mise à la retraite d’office de leurs salariés à compter du 31/12/2009. Aménagement d’une période de transition de 2010 à 2013 pour les entreprises ayant signé au préalable une convention ou accord de branche. Pour celles-ci, les départs pourront être décidés en commun entre l’employeur et le salarié et bénéficier du régime fiscal des indemnités de mise à la retraite. A l’issue de la période de transition ou dès 2010 pour les entreprises où aucune convention/accord n’existe, les départs avant 65 ans seront tous décidés à l’initiative du salarié. Les indemnités de départ suivront donc toutes le régime de l’article 81-22° du CGI (taxation pour la partie qui excède 3.050 euros), ce qui revient à une quasi-taxation intégrale. Les gains correspondent au changement progressif de régime fiscal, d’une quasi-exonération à une quasi-taxation des indemnités. | 3 000 |
+| Suppression de la possibilité pour les branches de conclure des accords abaissant en dessous de 65 ans l’âge à partir duquel les employeurs peuvent recourir à la mise à la retraite d’office de leurs salariés à compter du 31/12/2009. Aménagement d’une période de transition de 2010 à 2013 pour les entreprises ayant signé au préalable une convention ou accord de branche. Pour celles-ci, les départs pourront être décidés en commun entre l’employeur et le salarié et bénéficier du régime fiscal des indemnités de mise à la retraite. A l’issue de la période de transition ou dès 2010 pour les entreprises où aucune convention/accord n’existe, les départs avant 65 ans seront tous décidés à l’initiative du salarié. Les indemnités de départ suivront donc toutes le régime de l’article 81-22° du CGI (taxation pour la partie qui excède 3.050 euros), ce qui revient à une quasi-taxation intégrale. Les gains correspondent au changement progressif de régime fiscal, d’une quasi-exonération à une quasi-taxation des indemnités. | 3 000 |
 | Arrêté du 13 novembre 2007 pris pour l’application de l’article 200 quater du code général des impôts relatif aux dépenses d’équipements de l’habitation principale et modifiant l’article 18 bis de l’annexe IV à ce code |  |
-| › ♦ Restriction du champ d’application du crédit d’impôt en faveur du développement durable. | -70 000 |
+| › Restriction du champ d’application du crédit d’impôt en faveur du développement durable. | -70 000 |
 | › Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| › ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Création du e du 1 de l’article 200 quater du code général des impôts. | 15 000 |
+| › Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Création du e du 1 de l’article 200 quater du code général des impôts. | 15 000 |
 | › Mesures de la loi d’orientation agricole |  |
-| › ♦ Plan crédit-transmission : réduction d’impôt pour les agriculteurs acceptant le paiement différé de leur exploitation à l’occasion de la cession de leur exploitation à un jeune agriculteur (vente de l’ensemble des éléments de l’actif affectés à l’exercice de l’activité agricole, d’une branche complète d’activité ou de l’intégralité des parts d’un groupement ou d’une société agricole dans lequel l’activité est exercée). Création de l’article 199 vicies A du CGI. | -1 000 |
-| › ♦ Création d’un crédit d’impôt égal à 50% des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009. Création de l’article 200 undecies du CGI. | 3 000 |
-| › ♦ Création d’un crédit d’impôt égal à 50% des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009. Gain résultant de la taxation à l’IR des salaires des remplaçants. | -5 000 |
+| › Plan crédit-transmission : réduction d’impôt pour les agriculteurs acceptant le paiement différé de leur exploitation à l’occasion de la cession de leur exploitation à un jeune agriculteur (vente de l’ensemble des éléments de l’actif affectés à l’exercice de l’activité agricole, d’une branche complète d’activité ou de l’intégralité des parts d’un groupement ou d’une société agricole dans lequel l’activité est exercée). Création de l’article 199 vicies A du CGI. | -1 000 |
+| › Création d’un crédit d’impôt égal à 50% des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009. Création de l’article 200 undecies du CGI. | 3 000 |
+| › Création d’un crédit d’impôt égal à 50% des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009. Gain résultant de la taxation à l’IR des salaires des remplaçants. | -5 000 |
 | › Mesures de la loi de finances pour 2006 |  |
-| › ♦ BA : Pérennisation de l’abattement de 50% réservé aux jeunes agriculteurs bénéficiant des prêts à moyen terme spéciaux ou de la dotation d’installation (art 73 B-I du CGI). | -4 000 |
-| › ♦ Allègement des revenus fonciers suite à mobilité professionnelle. | 1 000 |
-| › ♦ Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements (200 quater). | 505 000 |
+| › BA : Pérennisation de l’abattement de 50% réservé aux jeunes agriculteurs bénéficiant des prêts à moyen terme spéciaux ou de la dotation d’installation (art 73 B-I du CGI). | -4 000 |
+| › Allègement des revenus fonciers suite à mobilité professionnelle. | 1 000 |
+| › Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements (200 quater). | 505 000 |
 | › Mesures de la loi de finances rectificative pour 2005 |  |
-| › ♦ Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants. Suppression de la déduction immédiate des charges correspondant aux stocks agricoles à rotation lente et lissage de la taxation du revenu exceptionnel lié à cette suppression. Incorporation dans le système de taxation général du revenu exceptionnel des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent | 10 000 |
+| › Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants. Suppression de la déduction immédiate des charges correspondant aux stocks agricoles à rotation lente et lissage de la taxation du revenu exceptionnel lié à cette suppression. Incorporation dans le système de taxation général du revenu exceptionnel des indemnités perçues dans le cadre de l’abattage sanitaire lorsqu’elles excèdent | 10 000 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -1357,7 +1357,7 @@ La prévision des recettes de TVA nette s’élève à 130,6 Md€ (décomposés
 
 Mesures de la loi de modernisation de l’économie
 
-♦ Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI.
+- Actualisation annuelle du seuil de la franchise en base de TVA (bénéfices industriels et commerciaux et bénéfices non commerciaux) dans la même proportion que l’actualisation du barème de l’impôt sur le revenu. Modification des articles 293 B et 293 G du CGI.
 
 -20 000
 
@@ -1770,7 +1770,7 @@ Mesures de la loi relative à l’ouverture à la concurrence et à la régulati
 
 hasard
 
-♦ Instauration d’un droit fixe dû par les opérateurs de jeux ou de paris en ligne : - lors du dépôt d’une demande d’agrément, pour un montant compris entre 2.000 euros et 15.000 euros (le montant du droit dû sera fixé par décret); ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne; - au titre de chaque agrément délivré ou renouvelé, au 1er janvier de chaque année suivant celle au cours de laquelle l’agrément a été délivre renouvelé. Le montant du droit dû fixé par décret, est supérieur à 10.000 euros et inférieur ou égal à 40.000 euros; - lors de la demande de renouvellement de l’agrément, le droit dû fixé par décret, est supérieur à 1.000 euros et inférieur ou égal à 10.000 euros. Ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne. Création de l’article 1012 du CGI.
+- Instauration d’un droit fixe dû par les opérateurs de jeux ou de paris en ligne : - lors du dépôt d’une demande d’agrément, pour un montant compris entre 2.000 euros et 15.000 euros (le montant du droit dû sera fixé par décret); ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne; - au titre de chaque agrément délivré ou renouvelé, au 1er janvier de chaque année suivant celle au cours de laquelle l’agrément a été délivre renouvelé. Le montant du droit dû fixé par décret, est supérieur à 10.000 euros et inférieur ou égal à 40.000 euros; - lors de la demande de renouvellement de l’agrément, le droit dû fixé par décret, est supérieur à 1.000 euros et inférieur ou égal à 10.000 euros. Ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne. Création de l’article 1012 du CGI.
 
 660
 
@@ -2072,25 +2072,25 @@ Impôt sur le revenu : 02
 <!-- tableau id=p061-t121 pages=61 -->
 |  |  |
 | --- | --- |
-| ♦ Prise en compte des caractéristiques thermiques et de la performance énergétique des logements neufs pour l’application du crédit d’impôt sur les intérêts d’emprunt versés au titre de l’acquisition ou la construction de l’habitation principale : verdissement du CI TEPA. Subordination du bénéfice du crédit d’impôt à la justification du respect des normes en vigueur relatives aux caractéristiques thermiques et à la performance énergétique du logement (écoconditionnalité applicable plus tard à compter du 1er janvier 2010). Instauration d’un "bonus" (majoration du taux du CI de 25 à 40 % et allongement de la durée de 5 à 7 ans) aux contribuables qui acquièrent pour les logements répondant à la norme Batiment Basse Consommation (BBC) : dispositions applicables aux acquisitions réalisées à compter du 1er janvier 2009. Modification de l’article 200 quaterdecies du CGI. | 600 |
-| ♦ Quotient familial - demi-part supplémentaire au titre des personnes vivant seules ayant élevé un enfant. Limitation du bénéfice de la demi-part supplémentaire aux seuls contribuables vivant seuls pouvant apporter la preuve qu’ils ont supporté seuls pendant au moins 5 ans la charge principale ou exclusive de leurs enfants. Plafonnement à 855 € de l’avantage fiscal à partir de 2009 puis réduction par tiers de celui-ci chaque année, 570 euros en 2010, 285 euros en 2011, et suppression à compter de l’imposition des revenus de 2012, pour les contribuables seuls qui n’ont pas élevé seuls leurs enfants pendant 5 ans. Modification du 1 de l’article 195 du CGI. | -2 000 |
+| Prise en compte des caractéristiques thermiques et de la performance énergétique des logements neufs pour l’application du crédit d’impôt sur les intérêts d’emprunt versés au titre de l’acquisition ou la construction de l’habitation principale : verdissement du CI TEPA. Subordination du bénéfice du crédit d’impôt à la justification du respect des normes en vigueur relatives aux caractéristiques thermiques et à la performance énergétique du logement (écoconditionnalité applicable plus tard à compter du 1er janvier 2010). Instauration d’un "bonus" (majoration du taux du CI de 25 à 40 % et allongement de la durée de 5 à 7 ans) aux contribuables qui acquièrent pour les logements répondant à la norme Batiment Basse Consommation (BBC) : dispositions applicables aux acquisitions réalisées à compter du 1er janvier 2009. Modification de l’article 200 quaterdecies du CGI. | 600 |
+| Quotient familial - demi-part supplémentaire au titre des personnes vivant seules ayant élevé un enfant. Limitation du bénéfice de la demi-part supplémentaire aux seuls contribuables vivant seuls pouvant apporter la preuve qu’ils ont supporté seuls pendant au moins 5 ans la charge principale ou exclusive de leurs enfants. Plafonnement à 855 € de l’avantage fiscal à partir de 2009 puis réduction par tiers de celui-ci chaque année, 570 euros en 2010, 285 euros en 2011, et suppression à compter de l’imposition des revenus de 2012, pour les contribuables seuls qui n’ont pas élevé seuls leurs enfants pendant 5 ans. Modification du 1 de l’article 195 du CGI. | -2 000 |
 | Mesures de la loi de finances rectificative pour 2007 |  |
-| ♦ Anticipation de la suppression du crédit d’impôt véhicule propre consécutive à la création d’un malus applicable aux voitures particulières les plus polluantes (écopastille). Abrogation de l’article 200 quinquies du CGI. | 5 000 |
+| Anticipation de la suppression du crédit d’impôt véhicule propre consécutive à la création d’un malus applicable aux voitures particulières les plus polluantes (écopastille). Abrogation de l’article 200 quinquies du CGI. | 5 000 |
 | Mesures de la loi en faveur du travail, de l’emploi et du pouvoir d’achat |  |
-| ♦ Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale.Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3.750 € pour une personne célibataire, veuve ou divorcée et de 7.500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3.750 € est porté à 7.500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7.500 € est porté à 15.000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Création de l’article 200 quaterdecies du CGI. | 130 000 |
+| Création d’un crédit d’impôt sur le revenu en faveur des intérêts d’emprunts supportés à raison de l’acquisition ou de la construction de l’habitation principale.Taux du crédit de 20%. Le montant des intérêts ouvrant droit au crédit d’impôt ne peut excéder, au titre de chaque année d’imposition, la somme de 3.750 € pour une personne célibataire, veuve ou divorcée et de 7.500 € pour un couple soumis à imposition commune. Cette somme est majorée chaque année de 500 € par personne à charge au sens des articles 196 à 196 bis. La somme de 500 € est divisée par deux lorsqu’il s’agit d’un enfant réputé à charge égale de l’un et l’autre de ses parents. Le montant de 3.750 € est porté à 7.500 € pour une personne handicapée célibataire, veuve ou divorcée, le montant de 7.500 € est porté à 15.000 € pour un couple soumis à imposition commune lorsque l’un de ses membres est handicapé. Création de l’article 200 quaterdecies du CGI. | 130 000 |
 | Arrêté du 13 novembre 2007 pris pour l’application de l’article 200 quater du code général des impôts relatif aux dépenses d’équipements de l’habitation principale et modifiant l’article 18 bis de l’annexe IV à ce code |  |
-| › ♦ Restriction du champ d’application du crédit d’impôt en faveur du développement durable. | 70 000 |
+| › Restriction du champ d’application du crédit d’impôt en faveur du développement durable. | 70 000 |
 | › Mesures de la loi sur l’eau et les milieux aquatiques |  |
-| › ♦ Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Création du e du 1 de l’article 200 quater du code général des impôts. Mesures de la loi d’orientation agricole | -15 000 |
-| › ♦ Création d’un crédit d’impôt égal à 50% des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009. Création de l’article 200 undecies du | -2 000 |
+| › Création d’un crédit d’impôt en faveur des contribuables installant à leur domicile un système de récupération et de traitement des eaux pluviales. Création du e du 1 de l’article 200 quater du code général des impôts. Mesures de la loi d’orientation agricole | -15 000 |
+| › Création d’un crédit d’impôt égal à 50% des dépenses engagées par des exploitants agricoles pour assurer leur remplacement entre le 01/01/2006 et le 31/12/2009. Création de l’article 200 undecies du | -2 000 |
 | CGI. Mesures de la loi de finances pour 2006 |  |
-| › ♦ Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements (200 quater). | -465 000 |
-| › ♦ Allègement des revenus fonciers suite à mobilité professionnelle. Partie restituée. | -1 000 |
+| › Aménagement du crédit d’impôt pour dépenses d’équipement de l’habitation principale en vue de l’amélioration de la performance énergétique des logements (200 quater). | -465 000 |
+| › Allègement des revenus fonciers suite à mobilité professionnelle. Partie restituée. | -1 000 |
 | › Mesures de la loi de finances rectificative pour 2005 |  |
-| › ♦ Crédit d’impôt au titre des dépenses d’acquisition ou de location de véhicules automobiles propres. | -5 000 |
+| › Crédit d’impôt au titre des dépenses d’acquisition ou de location de véhicules automobiles propres. | -5 000 |
 | Article 220 quinquies du CGI. Mesures de la loi de finances pour 2005 |  |
-| › ♦ Crédit d’impôt en faveur de l’aide aux personnes pour dépenses d’équipements de l’habitation principale (art. 200 quater A). | -10 000 |
-| › ♦ Crédit d’impôt en faveur du développement durable (art. 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale. | -820 000 |
+| › Crédit d’impôt en faveur de l’aide aux personnes pour dépenses d’équipements de l’habitation principale (art. 200 quater A). | -10 000 |
+| › Crédit d’impôt en faveur du développement durable (art. 200 quater du C.G.I) pour les dépenses d’équipements de l’habitation principale. | -820 000 |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -2162,7 +2162,7 @@ Mesures antérieures au présent PLF
 
 Mesures de la loi de finances pour 2010
 
-♦ Précompte. 750 000
+- Précompte. 750 000
 
 #### Autres : 06
 
@@ -2174,7 +2174,7 @@ Mesures antérieures au présent PLF
 
 Mesures de la loi de finances pour 2010
 
-♦ Précompte. 150 000
+- Précompte. 150 000
 
 <!-- p. 64 -->
 <!-- entete-page: 64 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX PLF 2011 -->
@@ -4314,18 +4314,18 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |
 | Impôt net sur le revenu Mesures de la loi de de modernisation agricole ♦ Exonération des intérêts des sommes inscrites sur un un compte épargne d’assurance pour la forêt (CEAF) dans la limite de la fraction des intérêts correspondant à un taux de rémunération de 2%. Création du 23° de l’article 157 du CGI. ♦ Réduction d’impôt sur le revenu pour investissements, travaux forestiers et gestions de parcelles forestières jusqu’au 31 décembre 2055. Elargissement de la liste des intervenants susceptibles de conclure des contrats de gestion de la forêt aux gestionnaires forestiers professionnels dans le cadre d’un mandat de gestion. ♦ Taxation à 18% ou au barème sur option des intérêts des sommes inscrites sur un compte épargne d’assurance pour la forêt (CEAF). Modification du 1° du III bis de l’article 125 A du CGI. Mesures de la loi relative à l’entrepreneur individuel à responsabilité limitée ♦ Possibilité donnée aux entrepreneurs individuels à responsabilité limitée d’opter pour l’imposition à l’impôt sur les sociétés et, partant, d’aligner leur régime fiscal sur celui des entreprises unipersonnelle à responsabilitée limitée. Création de l’article 1655 sexies du CGI Mesures de la loi de finances rectificative pour 2010 (I) ♦ Recettes exceptionnelles liées à l’offre de régularisation fiscale. Impact IR Mesures de la loi de finances rectificative pour 2009 (III) ♦ Prorogation de l’exonération temporaire d’impôt sur les bénéfices des entreprises industrielles, commerciales, artisanales ou libérales lorsqu’elle s’applique aux créations réalisées jusqu’à la date du 31 décembre 2010.Modification de l’article 44 sexies du CGI. Impôt net sur les sociétés Mesures de la loi relative à l’entrepreneur individuel à responsabilité limitée ♦ Possibilité donnée aux entrepreneurs individuels à responsabilité limitée (EIRL) d’opter pour l’imposition à l’impôt sur les sociétés et, partant, d’aligner leur régime fiscal sur celui des entreprises unipersonnelle à responsabilitée limitée (EURL). Création de l’article 1655 sexies du CGI. Mesures de la loi de finances rectificative pour 2009 (III) ♦ Prorogation de l’exonération temporaire d’impôt sur les bénéfices des entreprises industrielles, commerciales, artisanales ou libérales lorsqu’elle s’applique aux créations réalisées jusqu’à la date du 31 décembre 2010. Modification de l’article 44 sexies du CGI. Taxe nette sur la valeur ajoutée Mesures de la loi de finances rectificative pour 2010 (I) ♦ A compter du 11 mars 2010, suppression de l’exonération de TVA prévue pour les apports et cessions de terrains à bâtir effectués par les collectivités locales au profit des offices publics d’HLM. Modification du 2° du 5 de l’article 261 du CGI. | 0 0 0 0 140 0 0 0 9 | -2 -1 5 -15 0 -7 10 -3 15 | -2 -1 5 -15 0 -7 10 -3 15 | -2 -1 5 -15 0 -7 10 -3 15 | -2 -1 5 -15 0 -7 10 -3 15 |
-| ♦ A compter du 11 mars 2010, application du taux réduit de TVA aux apports et cessions de terrains à bâtir effectués par les collectivités locales au profit des offices publics d’HLM. Modification du 1 du I de l’article 278 sexies du CGI. | -11 | -14 | -14 | -14 | -14 |
+| A compter du 11 mars 2010, application du taux réduit de TVA aux apports et cessions de terrains à bâtir effectués par les collectivités locales au profit des offices publics d’HLM. Modification du 1 du I de l’article 278 sexies du CGI. | -11 | -14 | -14 | -14 | -14 |
 | TIPP nette |  |  |  |  |  |
 | Mesures de la loi de finances rectificative pour 2010 (I) |  |  |  |  |  |
-| ♦ Possibilité donnée aux régions d’appliquer la modulation de la première tranche au supercarburant E10 dans la limite de 1,77 €/Hl comme elles peuvent déjà le faire dans la limite de 1,15 €/Hl pour le gazole et 1,77 €/Hl pour le supercarburant sans plomb. | 0 | -11 | -11 | -11 | -11 |
+| Possibilité donnée aux régions d’appliquer la modulation de la première tranche au supercarburant E10 dans la limite de 1,77 €/Hl comme elles peuvent déjà le faire dans la limite de 1,15 €/Hl pour le gazole et 1,77 €/Hl pour le supercarburant sans plomb. | 0 | -11 | -11 | -11 | -11 |
 | Autres recettes fiscales nettes |  |  |  |  |  |
 | Mesures de la loi relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard |  |  |  |  |  |
-| › ♦ Instauration d’un droit fixe dû par les opérateurs de jeux ou de paris en ligne : - lors du dépôt d’une demande d’agrément, pour un montant compris entre 2.000 euros et 15.000 euros (le montant du droit dû sera fixé par décret); ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne; - au titre de chaque agrément délivré ou renouvelé, au 1er janvier de chaque année suivant celle au cours de laquelle l’agrément a été délivre renouvelé. Le montant du droit dû fixé par décret, est supérieur à 10.000 euros et inférieur ou égal à 40.000 euros; - lors de la demande de renouvellement de l’agrément, le droit dû fixé par décret, est supérieur à 1.000 euros et inférieur ou égal à 10.000 euros. Ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne. Création de l’article 1012 du CGI. | 0 | 1 | 1 | 1 | 1 |
+| › Instauration d’un droit fixe dû par les opérateurs de jeux ou de paris en ligne : - lors du dépôt d’une demande d’agrément, pour un montant compris entre 2.000 euros et 15.000 euros (le montant du droit dû sera fixé par décret); ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne; - au titre de chaque agrément délivré ou renouvelé, au 1er janvier de chaque année suivant celle au cours de laquelle l’agrément a été délivre renouvelé. Le montant du droit dû fixé par décret, est supérieur à 10.000 euros et inférieur ou égal à 40.000 euros; - lors de la demande de renouvellement de l’agrément, le droit dû fixé par décret, est supérieur à 1.000 euros et inférieur ou égal à 10.000 euros. Ce droit est exigible le jour du dépôt de la demande auprès de l’Autorité de régulation des jeux en ligne. Création de l’article 1012 du CGI. | 0 | 1 | 1 | 1 | 1 |
 | ›› Mesures de la loi de finances rectificative pour 2010 (I) |  |  |  |  |  |
-| › ♦ Recettes exceptionnelles liées à l’offre de régularisation fiscale. Impact ISF | 350 | 0 | 0 | 0 | 0 |
-| › ♦ Recettes exceptionnelles liées à l’offre de régularisation fiscale. Impact sur les successions. | 210 | 0 | 0 | 0 | 0 |
+| › Recettes exceptionnelles liées à l’offre de régularisation fiscale. Impact ISF | 350 | 0 | 0 | 0 | 0 |
+| › Recettes exceptionnelles liées à l’offre de régularisation fiscale. Impact sur les successions. | 210 | 0 | 0 | 0 | 0 |
 | ›› Mesures de la loi de finances rectificative pour 2009 (III) |  |  |  |  |  |
-| › ♦ Détermination du droit à restitution («bouclier fiscal»). Prise en compte des revenus distribués, notamment les dividendes, non pas pour leur «montant net catégoriel» mais pour leur montant brut, c’est-à-dire avant application des abattements (proportionnel de 40 % et forfaitaire annuel de 1525 € ou 3050 € selon la composition du foyer). Modification de l’article 1649-0 A du CGI. | 0 | -46 | -29 | -16 | 0 |
+| › Détermination du droit à restitution («bouclier fiscal»). Prise en compte des revenus distribués, notamment les dividendes, non pas pour leur «montant net catégoriel» mais pour leur montant brut, c’est-à-dire avant application des abattements (proportionnel de 40 % et forfaitaire annuel de 1525 € ou 3050 € selon la composition du foyer). Modification de l’article 1649-0 A du CGI. | 0 | -46 | -29 | -16 | 0 |
 | › Impositions affectées à des personnes morales autres que l’État |  |  |  |  |  |
 | › Contribution sur les mises jouées sur les paris sportifs en ligne de la Française des jeux et des nouveaux opérateurs agrées Article 51 de la loi n°2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne– article 1609 tricies du CGI Organismes bénéficiaires: Centre national pour le développement du sport (CNDS) Prélèvements inscrits aux Art. L137-20, L137-21 et L137-22 du Code de la sécurité sociale Art. L137-24 du Code de la sécurité sociale Organismes bénéficiaires: Institut national de prévention et d’éducation pour la santé (INPES) [à hauteur de 5% dans la limite de 5 M€] Organismes bénéficiaires: Régimes obligatoires d’assurance maladie [pour le restant des prélèvements] Prélèvement affecté aux communes sur le territoire desquelles sont ouverts au public un ou plusieurs hippodromes Article 47 de la loi n°2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne – Art. 302 bis ZG du CGI. Organismes bénéficiaires: Communes Prélèvement affecté au Centre des monuments nationaux Article 47 de la loi n°2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne – Art. 302 bis ZI du CGI Organisme bénéficiaire: Centre des monuments nationaux Prélèvement affecté aux communes dans le ressort territorial desquelles sont ouverts au public un ou plusieurs casinos Article 47 de la loi n°2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne – Art. 302 bis ZI du CGI Organismes bénéficiaires: Communes Redevance destinée à financer les missions de service public confiées aux sociétés de courses Article 52 de la loi n°2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne – Art.1609 tertricies du CGI Organismes bénéficiaires: sociétés-mères de courses Contribution de 0,1% assise sur les rémunérations retenues pour l'assiette de la taxe d'apprentissage Mesure Art. L6241-3 du Code du travail (dans sa rédaction issue de la loi 2009-1437 du 24 novembre 2009) et art. 230 H-I du Code général des impôts Organismes bénéficiaires: Fonds national de développement et de modernisation de l'apprentissage (FNDMA) Droit dû par les entreprises ferroviaires pour l'autorité de régulation des activités ferroviaires § II de l'article 21 de la loi n°2009-1503 du 8 décembre 2009 relative à l'organisation et à la régulation des transports ferroviaires Organismes bénéficiaires: Autorité de régulation des activités ferroviaires (ARAF) Taxe forfaitaire sur le produit de la valorisation des terrains nus et immeubles bâtis résultant de la réalisation d'infrastructures de transport collectif en site propre ou d'infrastructures ferroviaires hors Île-de-France Article 1531 du code général des impôts (article 64 de la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement) Organismes bénéficiaires : Autorités organisatrices des transports urbains, régions, Agence de financement des infrastructures de transport de France | 14 nd nd 10 4 4 35 10 | 34 nd nd 10 9 9 82 61 11 20 | 43 nd nd 10 10 10 98 65 11 20 | 44 nd nd 10 10 10 108 65 11 20 | 44 nd nd 11 11 11 118 65 11 20 |
 | › Taxe forfaitaire sur le produit de la valorisation des terrains nus et immeubles bâtis résultant de la réalisation d'infrastructures de transport collectif en site propre ou d'infrastructures ferroviaires en Île-de-France Article 1635 ter A . i. du code général des impôts (article 10 de la loi n° 2010-597 du 3 juin 2010 relative au Grand Paris) Organismes bénéficiaires : Syndicat des transports d'Ile de France (STIF) Organismes bénéficiaires: Établissement public Société du Grand Paris Imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP Article 1599 quater A bis du code général des impôts Organismes bénéficiaires: Établissement public Société du Grand Paris ou, à défaut, Agence de financement des infrastructures de transport de France | 60 | 12 nd 60 | 12 nd 60 | 12 nd 60 | 12 nd 60 |
@@ -4347,15 +4347,15 @@ L'article 66 de la loi de finances pour 1976 prévoit que les résultats du cont
 
 Comme les années précédentes, le bilan de l'action menée par les services en 2009 en matière de lutte contre la fraude fiscale est donné dans le présent document. Il traite successivement :
 
-♦ des résultats des opérations de contrôle ;
+- des résultats des opérations de contrôle ;
 
-♦ du recouvrement des impositions émises ;
+- du recouvrement des impositions émises ;
 
-♦ des poursuites pénales ;
+- des poursuites pénales ;
 
-♦ des plaintes pour escroquerie fiscale ;
+- des plaintes pour escroquerie fiscale ;
 
-♦ des procédures d’opposition à fonction.
+- des procédures d’opposition à fonction.
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Les résultats du contrôle fiscal Voies et Moyens I PLF 2011 -->
@@ -4366,9 +4366,9 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 
 Il est précisé que :
 
-♦ les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
+- les renseignements du cadre A proviennent de documents établis par les vérificateurs à l'issue des opérations de contrôle sur place terminées au cours d'une année donnée ;
 
-♦ les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
+- les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
 ##### 1. RÉSULTATS DU CONTRÔLE FISCAL EN DROITS NETS
 
@@ -4442,13 +4442,13 @@ Les résultats de 2009 montrent que l’administration fiscale, tout en maintena
 
 ##### 2. LE CONTRÔLE EXTERNE
 
-♦ Une présence sur place stable sur l’ensemble du tissu fiscal
+- Une présence sur place stable sur l’ensemble du tissu fiscal
 
 Les directions de contrôle s'engagent sur un nombre d'opérations à réaliser. Les objectifs des directions chargées du contrôle externe ont été remplis en 2009 à hauteur de 99,6 % après un taux de réalisation de 100,1 % atteint en 2008.
 
 La présence en contrôle externe est donc stable, malgré une légère baisse du volume global : 51 615 opérations de contrôle externe réalisées en 2009 contre 52 010 l’année précédente, alors que la durée des procédures est allongée par le recours croissant des contribuables à la faculté de prorogation du délai de réponse, ouverte depuis le 1er janvier 2008.
 
-♦ La poursuite de la lutte prioritaire contre les fraudes les plus graves
+- La poursuite de la lutte prioritaire contre les fraudes les plus graves
 
 Cette priorité se concrétise au travers, d’une part, d’un taux d’opérations répressives, portant sur des fraudes significatives, qui atteint 19 % en 2009 pour un objectif fixé à 18 %. D'autre part, la proportion de ces affaires répressives dans le total  de celles proposées au contrôle par les services de recherche atteint 37 % en 2009 contre 36,5 % fin 2008.
 
@@ -4458,7 +4458,7 @@ Au titre des nouveaux outils juridiques mis à disposition des acteurs du contr�
 
 Par ailleurs, la procédure de flagrance fiscale qui permet de constater par procès verbaux des faits frauduleux particulièrement graves avant l’engagement de contrôles fiscaux, connaît une montée en puissance progressive après la phase de sécurisation juridique dans le cadre de la loi de modernisation de l’économie du 4 août 2008.
 
-♦ Une orientation vers les enjeux budgétaires les plus importants
+- Une orientation vers les enjeux budgétaires les plus importants
 
 Les droits nets rappelés ont progressé en 2009 passant de 7,12 milliards d’euros (auxquels s’ajoutent 2,45 milliards de pénalités) à 7,61 milliards d’euros (auxquels s’ajoutent 2,33 milliards de pénalités).
 
@@ -4477,42 +4477,42 @@ Le tableau suivant présente la répartition des rectifications en fonction de l
 | Par tranche de rappels (droits nets) | Directions locales nombre Montant |  | DIRCOFI nombre Montant |  | Directions nationales nombre montant |  | Total nombre montant |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -1 531 |  | -366 |  | -2 |  | -1 899 |
-| › ♦ De 0 € à 1 500 € |  | 999 |  | 236 |  | 6 |  | 1 241 |
-| › ♦ De 1 500 € à 7 500 € |  | 13 264 |  | 3 204 |  | 221 |  | 16 688 |
-| › ♦ De 7 500 € à 30 000 € |  | 69 605 |  | 14 426 |  | 1 418 |  | 85 448 |
-| › ♦ De 30 000 € à 75 000 € |  | 97 173 |  | 24 646 |  | 4 343 |  | 126 162 |
-| › ♦ Supérieur à 75 000 € |  | 221 001 |  | 121 902 |  | 135 296 |  | 478 199 |
+| › Inférieur à zéro (1) |  | -1 531 |  | -366 |  | -2 |  | -1 899 |
+| › De 0 € à 1 500 € |  | 999 |  | 236 |  | 6 |  | 1 241 |
+| › De 1 500 € à 7 500 € |  | 13 264 |  | 3 204 |  | 221 |  | 16 688 |
+| › De 7 500 € à 30 000 € |  | 69 605 |  | 14 426 |  | 1 418 |  | 85 448 |
+| › De 30 000 € à 75 000 € |  | 97 173 |  | 24 646 |  | 4 343 |  | 126 162 |
+| › Supérieur à 75 000 € |  | 221 001 |  | 121 902 |  | 135 296 |  | 478 199 |
 | Total |  | 400 510 |  | 164 048 |  | 141 281 |  | 705 840 |
 | Impôt sur les sociétés : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -2 838 |  | -8 301 |  | -40 202 |  | -51 340 |
-| › ♦ De 0 € à 7 500 € |  | 10 108 |  | 5 307 |  | 178 |  | 15 592 |
-| › ♦ De 7 500 € à 30 000 € |  | 45 449 |  | 29 661 |  | 1 523 |  | 76 633 |
-| › ♦ De 30 000 € à 75 000 € |  | 74 429 |  | 56 746 |  | 3 793 |  | 134 968 |
-| › ♦ De 75 000 € à 150 000 € |  | 66 058 |  | 67 423 |  | 8 600 |  | 142 081 |
-| › ♦ Supérieur à 150 000 € |  | 113 588 |  | 431 412 |  | 1 578 922 |  | 2 123 922 |
+| › Inférieur à zéro (1) |  | -2 838 |  | -8 301 |  | -40 202 |  | -51 340 |
+| › De 0 € à 7 500 € |  | 10 108 |  | 5 307 |  | 178 |  | 15 592 |
+| › De 7 500 € à 30 000 € |  | 45 449 |  | 29 661 |  | 1 523 |  | 76 633 |
+| › De 30 000 € à 75 000 € |  | 74 429 |  | 56 746 |  | 3 793 |  | 134 968 |
+| › De 75 000 € à 150 000 € |  | 66 058 |  | 67 423 |  | 8 600 |  | 142 081 |
+| › Supérieur à 150 000 € |  | 113 588 |  | 431 412 |  | 1 578 922 |  | 2 123 922 |
 | Total |  | 306 794 |  | 582 247 |  | 1 552 814 |  | 2 441 855 |
 | Taxe sur la valeur ajoutée : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) |  | -869 |  | -351 |  | -1 440 |  | -2 661 |
-| › ♦ De 0 € à 7 500 € |  | 16 105 |  | 6 016 |  | 287 |  | 22 407 |
-| › ♦ De 7 500 € à 30 000 € |  | 151 337 |  | 43 030 |  | 1 624 |  | 195 990 |
-| › ♦ De 30 000 € à 75 000 € |  | 254 287 |  | 95 986 |  | 4 836 |  | 355 109 |
-| › ♦ De 75 000 € à 100 000 € |  | 87 625 |  | 46 453 |  | 2 924 |  | 137 003 |
-| › ♦ Supérieur à 100 000 € |  | 458 978 |  | 819 787 |  | 796 847 |  | 2 075 612 |
+| › Inférieur à zéro (1) |  | -869 |  | -351 |  | -1 440 |  | -2 661 |
+| › De 0 € à 7 500 € |  | 16 105 |  | 6 016 |  | 287 |  | 22 407 |
+| › De 7 500 € à 30 000 € |  | 151 337 |  | 43 030 |  | 1 624 |  | 195 990 |
+| › De 30 000 € à 75 000 € |  | 254 287 |  | 95 986 |  | 4 836 |  | 355 109 |
+| › De 75 000 € à 100 000 € |  | 87 625 |  | 46 453 |  | 2 924 |  | 137 003 |
+| › Supérieur à 100 000 € |  | 458 978 |  | 819 787 |  | 796 847 |  | 2 075 612 |
 | Total |  | 967 463 |  | 1 010 921 |  | 805 077 |  | 2 783 460 |
 | Total (2) : |  |  |  |  |  |  |  |  |
-| › ♦ Inférieur à zéro (1) | 82 | -635 | 20 | -422 | 18 | -5 914 | 120 | -6 972 |
-| › ♦ De 0 € à 7 500 € | 8 608 | 15 125 | 3 153 | 4 056 | 415 | 400 | 12 176 | 19 581 |
-| › ♦ De 7 500 € à 30 000 € | 10 516 | 186 431 | 3 163 | 56 171 | 189 | 3 294 | 13 868 | 245 896 |
-| › ♦ De 30 000 € à 75 000 € | 8 184 | 389 927 | 3 609 | 179 777 | 207 | 10 857 | 12 000 | 580 560 |
-| › ♦ De 75 000 € à 150 000 € | 3 687 | 383 860 | 2 562 | 272 248 | 232 | 25 625 | 6 481 | 681 733 |
-| › ♦ Supérieur à 150 000 € | 2 698 | 914 923 | 3 231 | 1 853 521 | 1 041 | 3 316 878 | 6 970 | 6 085 322 |
+| › Inférieur à zéro (1) | 82 | -635 | 20 | -422 | 18 | -5 914 | 120 | -6 972 |
+| › De 0 € à 7 500 € | 8 608 | 15 125 | 3 153 | 4 056 | 415 | 400 | 12 176 | 19 581 |
+| › De 7 500 € à 30 000 € | 10 516 | 186 431 | 3 163 | 56 171 | 189 | 3 294 | 13 868 | 245 896 |
+| › De 30 000 € à 75 000 € | 8 184 | 389 927 | 3 609 | 179 777 | 207 | 10 857 | 12 000 | 580 560 |
+| › De 75 000 € à 150 000 € | 3 687 | 383 860 | 2 562 | 272 248 | 232 | 25 625 | 6 481 | 681 733 |
+| › Supérieur à 150 000 € | 2 698 | 914 923 | 3 231 | 1 853 521 | 1 041 | 3 316 878 | 6 970 | 6 085 322 |
 | Total | 33775 | 1 889 630 | 15 738 | 2 365 351 | 2 102 | 3 351 140 | 51 615 | 7 606 121 |
 <!-- /tableau -->
 
 (1) Dégrèvements, résultant pour leur plus grosse part de compensation entre l’impôt sur le revenu et l’impôt sur les sociétés. (2) Il s’agit du total tous impôts confondus, y compris les impositions directes locales, les droits d’enregistrement et les autres impôts.
 
-♦ Un contrôle mieux accepté
+- Un contrôle mieux accepté
 
 La procédure de régularisation offerte depuis 2005 dans le cadre des vérifications de comptabilité des entreprises continue de progresser puisque le nombre de contribuables y ayant eu recours s’est encore accru de 5 % environ en 2009.
 
@@ -4537,7 +4537,7 @@ Comme pour le contrôle fiscal externe, le contrôle sur pièces (CSP) poursuit 
 
 Le second semestre 2009 a vu le déploiement de l’application Alpage CSP. Elle a pour objet de suivre toute l’activité de CSP des professionnels et une partie du CSP des particuliers (activité des services de fiscalité immobilière et contrôle des dossiers à forts enjeux). Elle permettra de mieux piloter l’activité des services et de valoriser leur action au delà de la simple restitution chiffrée des droits rectifiés.
 
-♦ CSP des professionnels
+- CSP des professionnels
 
 Pour les impôts professionnels, l’objectif est de combiner l’amélioration de l’assiette de l’impôt avant contrôle et le recentrage du contrôle sur les enjeux importants.
 
@@ -4549,7 +4549,7 @@ Les diminutions constatées peuvent trouver en partie une explication par le sur
 
 A l’avenir, la présence des pôles de contrôle et d’expertise, structures orientées vers le CSP des professionnels, devrait se renforcer, accompagnée de l’appropriation de nouveaux outils méthodologiques et informatiques. Elle devrait faciliter une meilleure sélectivité des dossiers soutenue par un pilotage plus fin de la mission grâce à Alpage CSP et la mutualisation des compétences, tout en poursuivant l’objectif d’une couverture plus harmonieuse et équilibrée du tissu fiscal.
 
-♦ CSP des particuliers
+- CSP des particuliers
 
 En impôt sur le revenu, les résultats de l’année 2009 se caractérisent par une diminution du nombre d’articles rectifiés (- 9 %) mais une stabilité des droits rappelés (- 1 %). Le montant des pénalités augmente de 8,2 % par rapport à 2008.
 
@@ -4715,12 +4715,12 @@ Impôt sur le revenu Impôt sur les sociétés Total
 | 2. Majorations et frais de poursuites | 293 | 293 | 13 | 13 | 306 | 306 |
 | Total A | 4 180 | 4 180 | 414 | 414 | 4 592 | 4 592 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| ♦ en % | 24,54 | 21,25 | 5,15 | 4,25 | 22,80 | 19,72 |
-| ♦ en montant (en millions €) | 1 026 | 888 | 21 | 18 | 1 047 | 906 |
+| en % | 24,54 | 21,25 | 5,15 | 4,25 | 22,80 | 19,72 |
+| en montant (en millions €) | 1 026 | 888 | 21 | 18 | 1 047 | 906 |
 | Total B | 1 026 | 888 | 21 | 18 | 1 047 | 906 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| ♦ Paiements effectifs | 1 046 | 1 112 | 326 | 331 | 1 372 | 1 443 |
-| ♦ Dégrèvements et admissions en non-valeur | 1 503 | 1 737 | 60 | 63 | 1 563 | 1 800 |
+| Paiements effectifs | 1 046 | 1 112 | 326 | 331 | 1 372 | 1 443 |
+| Dégrèvements et admissions en non-valeur | 1 503 | 1 737 | 60 | 63 | 1 563 | 1 800 |
 | Total C | 2 549 | 2 849 | 386 | 394 | 2 935 | 3 243 |
 | D. Restes à recouvrer (en millions €) | 1 631 | 1 331 | 26 | 18 | 1 658 | 1 349 |
 | E. Taux de recouvrement brut (C/A) [%]... | 60,98 | 68,15 | 93,60 | 95,57 | 63,91 | 70,62 |
@@ -4731,22 +4731,22 @@ Impôt sur le revenu Impôt sur les sociétés Total
 
 Au cours de l'année 2009, le taux de recouvrement brut sur les émissions des années antérieures (2005 à 2007) a progressé par rapport à l'année 2008 :
 
-♦ de 7,18 points pour l'impôt sur le revenu (68,15 % contre 60,98 %),
+- de 7,18 points pour l'impôt sur le revenu (68,15 % contre 60,98 %),
 
-♦ de 1,97 point pour l'impôt sur les sociétés (95,57 % contre 93,60 %),
+- de 1,97 point pour l'impôt sur les sociétés (95,57 % contre 93,60 %),
 
-♦ de 6,71 points globalement (70,62 % contre 63,91 %)
+- de 6,71 points globalement (70,62 % contre 63,91 %)
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Les résultats du contrôle fiscal Voies et Moyens I PLF 2011 -->
 
 Le taux de recouvrement net des suspensions légales de poursuite, sur les mêmes émissions, a augmenté par rapport à 2008 :
 
-♦ de 5,73 points pour l’impôt sur le revenu (86,54 % contre 80,81 %),
+- de 5,73 points pour l’impôt sur le revenu (86,54 % contre 80,81 %),
 
-♦ de 1,14 point pour l’impôt sur les sociétés (99,82 % contre 98,68 %),
+- de 1,14 point pour l’impôt sur les sociétés (99,82 % contre 98,68 %),
 
-♦ de 5,18 points globalement (87,96 % contre 82,78 %)
+- de 5,18 points globalement (87,96 % contre 82,78 %)
 
 Le montant des paiements effectifs au 31 décembre 2009 progresse de 71 M€ par rapport à celui observé au 31 décembre 2008.
 
@@ -4770,19 +4770,19 @@ Impôt sur le revenu Impôt sur les sociétés Total
 | A. Cotes émises : | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 | 100,00 |
 | B. Cotes entièrement soldées | 82,97 | 68,15 | 97,15 | 95,57 | 83,72 | 70,62 |
 | C. Cotes restant à solder | 17,03 | 31,85 | 2,85 | 4,43 | 16,28 | 29,38 |
-| ♦ Réclamations suspensives | 44,33 | 59,64 | 41,30 | 53,12 | 44,30 | 59,55 |
-| ♦ Productions aux redressements et liquidations judiciaires | 8,43 | 7,08 | 28,99 | 43,00 | 8,62 | 7,57 |
-| ♦ Admissions en non-valeur | 2,12 | 2,23 | 0,72 | 0,18 | 2,11 | 2,20 |
-| ♦ Dégrèvements en instance | 1,50 | 0,54 | 1,45 | 0,60 | 1,50 | 0,54 |
-| ♦ Moratoires imposés | 1,88 | 0,52 | 3,62 | 1,29 | 1,89 | 0,53 |
-| ♦ Poursuites et délais en cours | 41,74 | 29,99 | 23,91 | 1,81 | 41,57 | 29,61 |
+| Réclamations suspensives | 44,33 | 59,64 | 41,30 | 53,12 | 44,30 | 59,55 |
+| Productions aux redressements et liquidations judiciaires | 8,43 | 7,08 | 28,99 | 43,00 | 8,62 | 7,57 |
+| Admissions en non-valeur | 2,12 | 2,23 | 0,72 | 0,18 | 2,11 | 2,20 |
+| Dégrèvements en instance | 1,50 | 0,54 | 1,45 | 0,60 | 1,50 | 0,54 |
+| Moratoires imposés | 1,88 | 0,52 | 3,62 | 1,29 | 1,89 | 0,53 |
+| Poursuites et délais en cours | 41,74 | 29,99 | 23,91 | 1,81 | 41,57 | 29,61 |
 <!-- /tableau -->
 
 Le poids des restes à recouvrer dans les émissions est plus important en montant qu’en nombre :
 
-♦ pour l'impôt sur le revenu environ 32 % des cotes, en montant, restent à recouvrer, ce qui représente un peu plus de 17 % du nombre des émissions ;
+- pour l'impôt sur le revenu environ 32 % des cotes, en montant, restent à recouvrer, ce qui représente un peu plus de 17 % du nombre des émissions ;
 
-♦ pour l'impôt sur les sociétés environ 4,5 % des cotes, en montant, restent à recouvrer ce qui représente près de 3 % du nombre des émissions.
+- pour l'impôt sur les sociétés environ 4,5 % des cotes, en montant, restent à recouvrer ce qui représente près de 3 % du nombre des émissions.
 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2011 Les résultats du contrôle fiscal Voies et Moyens I 169 -->
@@ -4795,16 +4795,16 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 |  | Situation au 31/12/08 | Situation au 31/12/09 | Situation au 31/12/08 | Situation au 31/12/09 | Situation au 31/12/08 | Situation au 31/12/09 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
-| › ♦ Emissions | 1 135 | 1 135 | 64 | 64 | 1 199 | 1 199 |
-| › ♦ Majorations et frais de poursuites | 60 | 88 | 2 | 2 | 62 | 90 |
+| › Emissions | 1 135 | 1 135 | 64 | 64 | 1 199 | 1 199 |
+| › Majorations et frais de poursuites | 60 | 88 | 2 | 2 | 62 | 90 |
 | Total A | 1 195 | 1 223 | 66 | 66 | 1 261 | 1 289 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
-| › ♦ en % | 16,13 | 28,95 | 8,93 | 10,32 | 15,76 | 28,00 |
-| › ♦ en montant (en millions €) | 193 | 354 | 6 | 7 | 199 | 361 |
+| › en % | 16,13 | 28,95 | 8,93 | 10,32 | 15,76 | 28,00 |
+| › en montant (en millions €) | 193 | 354 | 6 | 7 | 199 | 361 |
 | Total B | 193 | 354 | 6 | 7 | 199 | 361 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 207 | 331 | 46 | 50 | 253 | 382 |
-| › ♦ Dégrèvements et admissions en non-valeur | 75 | 299 | 4 | 7 | 79 | 306 |
+| › Paiements effectifs (C1) | 207 | 331 | 46 | 50 | 253 | 382 |
+| › Dégrèvements et admissions en non-valeur | 75 | 299 | 4 | 7 | 79 | 306 |
 | › dont dégrèvements (C2) | 43 | 108 | 4 | 5 | 47 | 113 |
 | Total C | 283 | 630 | 50 | 57 | 333 | 687 |
 | D. Taux de recouvrement brut (C/A) [%]... | 23,64 | 51,51 | 76,41 | 86,80 | 26,39 | 53,31 |
@@ -4833,16 +4833,16 @@ La proportion du montant des suspensions légales de poursuites représente 28 %
 |  | Impôt sur le revenu * | Autres impôts d'Etat ** | Montant | En % |
 | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |
-| › ♦ Emissions | 1 032 | 14 | 1 046 |  |
-| › ♦ Majorations et frais de poursuites | 54 | 1 | 55 |  |
+| › Emissions | 1 032 | 14 | 1 046 |  |
+| › Majorations et frais de poursuites | 54 | 1 | 55 |  |
 | Total A | 1 086 | 15 | 1 101 |  |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |
-| › ♦ en % | 17,30 | 1,13 |  | 17,08 |
-| › ♦ en montant (en millions €) | 188 | 0 | 188 |  |
+| › en % | 17,30 | 1,13 |  | 17,08 |
+| › en montant (en millions €) | 188 | 0 | 188 |  |
 | Total B | 188 | 0 | 188 |  |
 | C. Apurement (en millions €) : |  |  |  |  |
-| › ♦ Paiements effectifs (C1) | 195 | 6 | 200 | 83,15 |
-| › ♦ Dégrèvements et admissions en non-valeur | 36 | 4 | 41 | 16,85 |
+| › Paiements effectifs (C1) | 195 | 6 | 200 | 83,15 |
+| › Dégrèvements et admissions en non-valeur | 36 | 4 | 41 | 16,85 |
 | › dont dégrèvements (C2) | 25 | 4 | 29 |  |
 | Total C | 231 | 10 | 241 | 100,00 |
 | D. Taux de recouvrement brut (C/A) [%]... | 21,29 | 64,55 |  | 21,87 |
@@ -5026,11 +5026,11 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Condamnations prononcées | 1 058 | 1 125 | 1 172 | 1 230 | 1 271 | 1 252 | 1 333 | 1 355 | 1 267 |
 | dont condamnations définitives | 523 | 596 | 514 | 617 | 650 | 697 | 667 | 716 | 629 |
 | Peines de prison : |  |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 471 | 519 | 456 | 544 | 544 | 615 | 588 | 594 | 513 |
-| › ♦ sans sursis | 37 | 33 | 31 | 41 | 71 | 73 | 65 | 59 | 66 |
+| › avec sursis | 471 | 519 | 456 | 544 | 544 | 615 | 588 | 594 | 513 |
+| › sans sursis | 37 | 33 | 31 | 41 | 71 | 73 | 65 | 59 | 66 |
 | Peines d'amendes : |  |  |  |  |  |  |  |  |  |
-| › ♦ avec sursis | 7 | 15 | 8 | 16 | 20 | 7 | 23 | 9 | 18 |
-| › ♦ sans sursis | 225 | 292 | 214 | 246 | 267 | 243 | 246 | 268 | 208 |
+| › avec sursis | 7 | 15 | 8 | 16 | 20 | 7 | 23 | 9 | 18 |
+| › sans sursis | 225 | 292 | 214 | 246 | 267 | 243 | 246 | 268 | 208 |
 | › Interdiction d'exercer une profession commerciale ou libérale (1) | 41 | 46 | 59 | 41 | 33 | 44 | 38 | 55 | 49 |
 <!-- /tableau -->
 
@@ -5063,12 +5063,12 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 | Nature des décisions | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Condamnations prononcées | 60 | 51 | 73 | 44 | 46 | 90 |
-| ♦ dont condamnations définitives | 29 | 21 | 15 | 17 | 30 | 56 |
+| dont condamnations définitives | 29 | 21 | 15 | 17 | 30 | 56 |
 | Sanctions définitivement appliquées |  |  |  |  |  |  |
 | Peine d'emprisonnement sans amende | 17 | 9 | 8 | 20 | 14 | 24 |
-| ♦ dont ferme | 5 | 3 | 5 | 6 | 4 | 9 |
+| dont ferme | 5 | 3 | 5 | 6 | 4 | 9 |
 | Peine d’emprisonnement avec amende | 12 | 8 | 7 | 7 | 12 | 29 |
-| ♦ dont ferme | 9 | 4 | 6 | 7 | 1 | 7 |
+| dont ferme | 9 | 4 | 6 | 7 | 1 | 7 |
 | Amende seule | 0 | 1 | 0 | 0 | 2 | 3 |
 <!-- /tableau -->
 

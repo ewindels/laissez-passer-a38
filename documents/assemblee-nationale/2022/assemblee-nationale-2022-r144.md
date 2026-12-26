@@ -37,8 +37,6 @@ PAR MME CHARLOTTE PARMENTIER-LECOCQ,
 
 ## Députée
 
-——
-
 # A V I S
 
 #### FAIT
@@ -48,8 +46,6 @@ AU NOM DE LA COMMISSION DES AFFAIRES ÉCONOMIQUES
 PAR MMES MAUD BREGEON ET SANDRA MARSAUD,
 
 Députées
-
-——
 
 # A V I S
 
@@ -62,8 +58,6 @@ ET DU CONTRÔLE BUDGÉTAIRE
 PAR M. LOUIS MARGUERITTE,
 
 Député
-
-——
 
 Voir le numéro : 19.
 
@@ -230,22 +224,22 @@ L’article 1er prévoit de créer, en se fondant sur le modèle de la prime exc
 
 A.  DEPUIS 2006, DE RARES DÉROGATIONS À LA RÈGLE D’ASSUJETISSEMENT DES PRIMES À L’IMPÔT ET AUX COTISATIONS SOCIALES
 
-● Les primes et gratifications comprennent plusieurs dispositifs régulièrement utilisés par les employeurs pour accroître le pouvoir d’achat de leurs salariés, notamment les primes de fin d’année, le treizième mois et les primes de vacances, en complément des rémunérations régulièrement versées.
+- Les primes et gratifications comprennent plusieurs dispositifs régulièrement utilisés par les employeurs pour accroître le pouvoir d’achat de leurs salariés, notamment les primes de fin d’année, le treizième mois et les primes de vacances, en complément des rémunérations régulièrement versées.
 
 Elles peuvent être classées en deux catégories, en fonction de leur caractère volontaire – librement fixées par l’employeur en respectant l’égalité entre salariés – ou obligatoire – prévues par accord collectif ou convention, contrat de travail, engagement de l’employeur.
 
-# ● Hors exceptions liées à des situations particulières, les primes versées par l’employeur sont considérées comme des compléments de rémunération soumis à l’impôt sur le revenu (articles 79 et 82 du code général des impôts), aux cotisations sociales (article L. 242-1 du code sécurité sociale) et contributions sociales (par exemple, article L. 136-1-1 du même code pour la contribution sociale généralisée).
+- Hors exceptions liées à des situations particulières, les primes versées par l’employeur sont considérées comme des compléments de rémunération soumis à l’impôt sur le revenu (articles 79 et 82 du code général des impôts), aux cotisations sociales (article L. 242-1 du code sécurité sociale) et contributions sociales (par exemple, article L. 136-1-1 du même code pour la contribution sociale généralisée).
 
 <!-- p. 13 -->
 <!-- entete-page: — 13 — -->
 
 # Avant l’instauration de la prime exceptionnelle de pouvoir d’achat en 2019, les quelques exceptions à ce principe portaient sur trois types de primes :
 
-# – primes liées à l’intéressement et à la participation des salariés aux résultats de l’entreprise, lorsqu’elles sont attribuées dans le cadre d’un accord collectif ;
+- primes liées à l’intéressement et à la participation des salariés aux résultats de l’entreprise, lorsqu’elles sont attribuées dans le cadre d’un accord collectif ;
 
-# – gratifications versées à la remise de la médaille d’honneur du travail ;
+- gratifications versées à la remise de la médaille d’honneur du travail ;
 
-# – indemnités assimilées à des dommages et intérêts, ainsi au licenciement.
+- indemnités assimilées à des dommages et intérêts, ainsi au licenciement.
 
 # Depuis 2006, cinq dispositifs de primes exceptionnelles ont été créés.
 
@@ -268,7 +262,7 @@ Source : Assemblée nationale, rapport fait au nom de la commission des affaires
 
 ### B. LA PRIME EXCEPTIONNELLE DE POUVOIR D’ACHAT : UN DISPOSITIF INÉDIT POUR AMÉLIORER LE POUVOIR D’ACHAT DES FRANÇAIS
 
-# ●D’abord instaurée en 2019 dans le contexte de la crise des « gilets jaunes » (1), la prime exceptionnelle de pouvoir d’achat (PEPA) a été reconduite en 2020 (2), puis en 2021, jusqu’au 31 mars 2022 (3).
+# D’abord instaurée en 2019 dans le contexte de la crise des « gilets jaunes » (1), la prime exceptionnelle de pouvoir d’achat (PEPA) a été reconduite en 2020 (2), puis en 2021, jusqu’au 31 mars 2022 (3).
 
 ●Également appelée « prime Macron », il s’agit d’un dispositif facultatif qui offre la possibilité à tout employeur de verser une prime exceptionnelle à ses salariés. L’employeur est libre d’en fixer le montant. De manière exceptionnelle, cette prime peut être exonérée de cotisations sociales et d’impôt sur le revenu, sous certaines conditions.
 
@@ -278,9 +272,9 @@ Source : Assemblée nationale, rapport fait au nom de la commission des affaires
 
 # La loi a toutefois prévu un certain nombre de conditions au versement de la prime :
 
-# – une limite de 1 000 euros concernant la part faisant l’objet d’une exonération fiscale et sociale ;
+- une limite de 1 000 euros concernant la part faisant l’objet d’une exonération fiscale et sociale ;
 
-# – un plafond de salaire équivalent à trois fois le montant annuel du salaire minimum interprofessionnel de croissance (SMIC) ;
+- un plafond de salaire équivalent à trois fois le montant annuel du salaire minimum interprofessionnel de croissance (SMIC) ;
 
 (1) Loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales (MUES). (2) Loi de financement de la sécurité sociale pour 2020. (3) Loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021. (4) Cotisations (parts employeur et salariés) de sécurité sociale y compris, le cas échéant la cotisation complémentaire au régime local d’Alsace-Moselle ; cotisations (parts employeur et salariés) aux régimes de retraite complémentaire, y compris l’Association pour la gestion du fonds de financement (AGFF) et l’Association pour l’emploi des cadres (APEC) ; cotisations (employeur et salariés) aux régimes d’assurance chômage y compris Assurance garantie des salaires (AGS). (5) Contribution solidarité autonomie ; contribution de versement transport ; contribution au dialogue social ;
 
@@ -291,9 +285,9 @@ unique à la formation professionnelle et à l’alternance ; participation des 
 <!-- p. 15 -->
 <!-- entete-page: — 15 — -->
 
-# – un délai d’application limité (1) ;
+- un délai d’application limité (1) ;
 
-# – une modulation limitée du montant de la prime entre les bénéficiaires (2).
+- une modulation limitée du montant de la prime entre les bénéficiaires (2).
 
 La prime ne peut également pas se substituer à un autre élément de rémunération. Cette question est centrale dans la mesure où, comme l’a noté l’INSEE en 2020 (3) à propos de la prime versée au cours de l’année 2019, il importe de s’assurer que les primes ne font pas obstacle à d’éventuelles augmentations de salaire qui auraient pu avoir lieu en l’absence de prime. En s’appuyant sur l’évolution du salaire moyen par tête (SMPT), l’INSEE note que « sur 1,4 point de croissance annuelle des salaires au premier trimestre 2019 directement imputable à la prime PEPA, environ 40 % (soit 0,6 point) relèverait d’effets d’aubaine. L’effet "net" de la prime ne serait que de 0,8 point. » Pour cette première version de la prime, l’effet d’aubaine serait donc « d’ampleur relativement limitée ».
 
@@ -303,43 +297,41 @@ Source : INSEE, 2020.
 
 ### 2. Une reconduction en 2020 par l’intermédiaire de la loi de financement de la sécurité sociale et adaptée au moment de la crise sanitaire
 
-● À la suite du « Grand débat national », la PEPA a été reconduite en 2020 par l’intermédiaire de l’article 7 de la loi de financement de la sécurité sociale (LFSS) pour 2020 (4), pour la période allant du 1er janvier au 30 juin 2020. Alors que les principales caractéristiques de la PEPA applicable en 2019 ont été
-
-(1) L’exonération était applicable aux primes versées entre le 11 décembre 2018 et le 31 mars 2019 aux salariés présents le 31 décembre 2018 dans l’entreprise ou à la date du versement de la prime si elle était antérieure au 31 décembre 2018. (2) Le montant de la prime ne pouvait être modulé entre les bénéficiaires qu’en fonction de trois critères : le niveau de rémunération, la durée de présence effective au sein de l’entreprise en 2018 et la durée du travail prévue par le contrat de travail. (3) Étienne Frel-Cazenave, Fabien Guggemos, « Prime exceptionnelle de pouvoir d’achat en 2019 : entre hausse des salaires et aubaine pour les entreprises », Emploi, chômage, revenus du travail, édition 2020 - Insee Références, 2 juillet 2020. (4) Loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020.
+- À la suite du « Grand débat national », la PEPA a été reconduite en 2020 par l’intermédiaire de l’article 7 de la loi de financement de la sécurité sociale (LFSS) pour 2020 (4), pour la période allant du 1er janvier au 30 juin 2020. Alors que les principales caractéristiques de la PEPA applicable en 2019 ont été (1) L’exonération était applicable aux primes versées entre le 11 décembre 2018 et le 31 mars 2019 aux salariés présents le 31 décembre 2018 dans l’entreprise ou à la date du versement de la prime si elle était antérieure au 31 décembre 2018. (2) Le montant de la prime ne pouvait être modulé entre les bénéficiaires qu’en fonction de trois critères : le niveau de rémunération, la durée de présence effective au sein de l’entreprise en 2018 et la durée du travail prévue par le contrat de travail. (3) Étienne Frel-Cazenave, Fabien Guggemos, « Prime exceptionnelle de pouvoir d’achat en 2019 : entre hausse des salaires et aubaine pour les entreprises », Emploi, chômage, revenus du travail, édition 2020 - Insee Références, 2 juillet 2020. (4) Loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020.
 
 <!-- p. 16 -->
 <!-- entete-page: — 16 — -->
 
 conservées, cette LFSS en ajoute une nouvelle : la mise en œuvre préalable d’un plan d’intéressement dans l’entreprise, à l’exception des établissements ou service d’aide par le travail (ESAT) et des associations et fondations à but non lucratif et reconnues d’utilité publique.
 
-● Le panel des bénéficiaires est également étendu aux salariés mis temporairement à disposition d’une entreprise utilisatrice (1), aux travailleurs handicapés bénéficiant d’un contrat de soutien et d’aide par le travail et relevant d’un ESAT, aux agents relevant d’un établissement public, administratif ou industriel et commercial, au moment du versement de la prime.
+- Le panel des bénéficiaires est également étendu aux salariés mis temporairement à disposition d’une entreprise utilisatrice (1), aux travailleurs handicapés bénéficiant d’un contrat de soutien et d’aide par le travail et relevant d’un ESAT, aux agents relevant d’un établissement public, administratif ou industriel et commercial, au moment du versement de la prime.
 
-# ● L’ordonnance du 1er avril 2020 (2), prise dans le cadre des mesures d’urgence contre l’épidémie de covid-19, a permis d’assouplir les conditions de versement de la PEPA :
+- L’ordonnance du 1er avril 2020 (2), prise dans le cadre des mesures d’urgence contre l’épidémie de covid-19, a permis d’assouplir les conditions de versement de la PEPA :
 
 - elle supprime la condition liée à la signature d’un accord d’intéressement mais, afin de conserver l’incitation à signer de tels accords, l’ordonnance augmente le plafond de la prime à 2 000 euros pour les entreprises qui remplissent cette condition ;
 
-# – elle ajoute un critère de modulation du montant de la prime (« les conditions de travail liées à l’épidémie de covid-19 »), sans pour autant exclure les salariés qui n’auraient pas été particulièrement mobilisés durant la crise ;
+- elle ajoute un critère de modulation du montant de la prime (« les conditions de travail liées à l’épidémie de covid-19 »), sans pour autant exclure les salariés qui n’auraient pas été particulièrement mobilisés durant la crise ;
 
-# – elle repousse la date limite de versement au 31 août 2020, ensuite prolongée au 31 décembre 2020 par la deuxième loi de finances rectificative pour 2020 (3).
+- elle repousse la date limite de versement au 31 août 2020, ensuite prolongée au 31 décembre 2020 par la deuxième loi de finances rectificative pour 2020 (3).
 
 ### 3. La loi de finances rectificative a reconduit la prime exceptionnelle en 2021
 
-# ● La loi de finances rectificative (LFR) pour 2021 (4) a reconduit le versement de la PEPA pour une période courant entre 1er juin 2021 et le 31 mars 2022. La prime conserve le même champ de bénéficiaires et d’exonérations.
+- La loi de finances rectificative (LFR) pour 2021 (4) a reconduit le versement de la PEPA pour une période courant entre 1er juin 2021 et le 31 mars 2022. La prime conserve le même champ de bénéficiaires et d’exonérations.
 
 # Ainsi, entre 2021 et le début de l’année 2022, la part exonérée de la prime peut atteindre :
 
-# – 1 000 euros, si l’entreprise compte cinquante salariés ou plus et n’a pas mis en place d’accord d’intéressement ;
+- 1 000 euros, si l’entreprise compte cinquante salariés ou plus et n’a pas mis en place d’accord d’intéressement ;
 
-# – 2 000 euros, si l’entreprise respecte l’une des conditions suivantes :
+- 2 000 euros, si l’entreprise respecte l’une des conditions suivantes :
 
-# – compter moins de cinquante salariés ;
+- compter moins de cinquante salariés ;
 
 (1) Au sens de l’article L. 1251-1 du code du travail. (2) Ordonnance n° 2020-385 du 1er avril 2020 modifiant la date limite et les conditions de versement de la prime exceptionnelle de pouvoir d’achat. (3) Article 3 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. (4) Loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021.
 
 <!-- p. 17 -->
 <!-- entete-page: — 17 — -->
 
-# – avoir mis en œuvre un accord d’intéressement ;
+- avoir mis en œuvre un accord d’intéressement ;
 
 - être couverte par un accord de branche ou un accord d’entreprise prévoyant la valorisation du métier des salariés ayant contribué, en 2020 ou 2021, à la continuité de l’activité économique et/ou au maintien de la cohésion sociale durant la crise sanitaire, soit les salariés dits « de deuxième ligne ».
 
@@ -421,9 +413,9 @@ Source : URSSAF.
 
 Source : URSSAF.
 
-● Si les montants moyens évoluent dans toutes les régions à la hausse par rapport à 2019, ces augmentations s’échelonnent, dans l’Hexagone, de 38,2 % en Centre-Val de Loire à 62 % pour les Hauts-de-France. Ces différences s’expliquent, selon l’URSSAF, en raison du fait que « la part des établissements versant la prime tend à décroître lorsque la part dans les effectifs totaux de la région des deux secteurs ayant le plus faible pourcentage d’établissements versant la prime – Hébergement-restauration et autres activités de service – augmente ».
+- Si les montants moyens évoluent dans toutes les régions à la hausse par rapport à 2019, ces augmentations s’échelonnent, dans l’Hexagone, de 38,2 % en Centre-Val de Loire à 62 % pour les Hauts-de-France. Ces différences s’expliquent, selon l’URSSAF, en raison du fait que « la part des établissements versant la prime tend à décroître lorsque la part dans les effectifs totaux de la région des deux secteurs ayant le plus faible pourcentage d’établissements versant la prime – Hébergement-restauration et autres activités de service – augmente ».
 
-● Au total, l’assouplissement permis, au cours de l’année 2020, par l’ordonnance du 1er avril 2020 (1) en lien avec la crise sanitaire, semble avoir eu un effet non négligeable, dans la mesure où les montants versés ont fortement augmenté après les quatre premiers mois de l’année, passant d’une fourchette située entre 140 et 198 millions d’euros à un pic en mai 2020 de 502 millions d’euros (2).
+- Au total, l’assouplissement permis, au cours de l’année 2020, par l’ordonnance du 1er avril 2020 (1) en lien avec la crise sanitaire, semble avoir eu un effet non négligeable, dans la mesure où les montants versés ont fortement augmenté après les quatre premiers mois de l’année, passant d’une fourchette située entre 140 et 198 millions d’euros à un pic en mai 2020 de 502 millions d’euros (2).
 
 ### II. LE DISPOSITIF PROPOSÉ : CRÉATION D’UNE PRIME DE PARTAGE DE LA VALEUR ET MAINTIEN D’UNE PRIME EXCEPTIONNELLE POUR UNE ANNÉE
 
@@ -438,9 +430,9 @@ Ainsi que l’a annoncé le Président de la République, le dispositif proposé
 
 ### A. LA « PRIME DE PARTAGE DE LA VALEUR », UNE NOUVELLE PRIME PÉRENNE DONT LA PART EXONÉRÉE PEUT ATTEINDRE 6 000 EUROS
 
-● La « prime de partage de la valeur » constitue un nouveau type de prime, qui n’est plus exceptionnelle comme l’étaient les différentes versions de la PEPA. Elle sera versée à compter du 1er août 2022. La prime de partage de la valeur, telle que proposée par le présent projet de loi, ne prévoit pas de limite dans le temps pour en bénéficier, lui retirant donc son caractère « exceptionnel » et l’inscrivant comme un dispositif central de soutien pérenne au pouvoir d’achat des Français.
+- La « prime de partage de la valeur » constitue un nouveau type de prime, qui n’est plus exceptionnelle comme l’étaient les différentes versions de la PEPA. Elle sera versée à compter du 1er août 2022. La prime de partage de la valeur, telle que proposée par le présent projet de loi, ne prévoit pas de limite dans le temps pour en bénéficier, lui retirant donc son caractère « exceptionnel » et l’inscrivant comme un dispositif central de soutien pérenne au pouvoir d’achat des Français.
 
-● Cette prime, sous certaines conditions, est exonérée, comme le prévoit le V du présent article, dans la limite de 3 000 euros, de cotisations sociales d’origine légale ou conventionnelle à la charge du salarié et de l’employeur, ainsi que des participations, taxes et contributions (1). Au même V, cette prime est assimilée aux sommes versées au titre de l’intéressement, en particulier pour ce qui concerne l’assujettissement au forfait social (2).
+- Cette prime, sous certaines conditions, est exonérée, comme le prévoit le V du présent article, dans la limite de 3 000 euros, de cotisations sociales d’origine légale ou conventionnelle à la charge du salarié et de l’employeur, ainsi que des participations, taxes et contributions (1). Au même V, cette prime est assimilée aux sommes versées au titre de l’intéressement, en particulier pour ce qui concerne l’assujettissement au forfait social (2).
 
 ### RÉGIME FISCAL ET SOCIAL DES PRIMES D’INTÉRESSEMENT
 
@@ -448,9 +440,9 @@ Les primes d’intéressement sont exonérées de cotisations sociales et patron
 
 Pour l’employeur, les primes et le forfait social sont déductibles du résultat fiscal imposable à l’impôt sur les bénéfices. Pour les salariés, les primes sont soumises à l’impôt sur le revenu (catégorie « traitements et salaires »). Toutefois, dans le cas où elles seraient affectées à un plan d’épargne dans les quinze jours qui suivent le versement, les primes sont exonérées d’impôt sur le revenu dans la limite des trois quarts du plafond annuel de la sécurité sociale (30 852 euros en 2022).
 
-# ● Le II définit le champ des personnes susceptibles de verser la prime, à savoir :
+- Le II définit le champ des personnes susceptibles de verser la prime, à savoir :
 
-# – les employeurs mentionnés à l’article L. 3311-1 du code du travail, c’est-à-dire l’ensemble des employeurs de droit privé ;
+- les employeurs mentionnés à l’article L. 3311-1 du code du travail, c’est-à-dire l’ensemble des employeurs de droit privé ;
 
 - les entreprises ayant recours à des contrats de mise à disposition entre l’entreprise de travail temporaire et un client utilisateur (4), en fonction des conditions fixées par l’accord d’entreprise ou de groupe, afin de déterminer une éventuelle modulation de la prime entre bénéficiaires ;
 
@@ -459,21 +451,19 @@ Pour l’employeur, les primes et le forfait social sont déductibles du résult
 <!-- p. 22 -->
 <!-- entete-page: — 22 — -->
 
-# – les établissements d’aide et les services d’aide par le travail employant des travailleurs handicapés.
+- les établissements d’aide et les services d’aide par le travail employant des travailleurs handicapés.
 
-● Contrairement aux versions antérieures de la prime, dont les bénéficiaires devaient percevoir des rémunérations d’un montant inférieur à trois fois la valeur du SMIC annuel, le II ne définit pas de niveau maximal de rémunération permettant de bénéficier de cette prime.
+- Contrairement aux versions antérieures de la prime, dont les bénéficiaires devaient percevoir des rémunérations d’un montant inférieur à trois fois la valeur du SMIC annuel, le II ne définit pas de niveau maximal de rémunération permettant de bénéficier de cette prime.
 
 En effet, le Conseil d’État a indiqué, dans son avis rendu dans le cadre de la loi « portant mesures d’urgence », que « même si l’instauration d’un tel plafond est susceptible de faire naître, dans certains cas de figure, un effet de seuil, ce dispositif peut, compte tenu notamment de son caractère temporaire et non obligatoire, de sa simplicité, ainsi que de la faculté conférée à l’employeur de moduler le montant de la prime selon les bénéficiaires, être admis au regard du respect du principe d’égalité » (1). Il a donc considéré que seules les exigences nées de l’urgence et du caractère exceptionnel de la mesure autorisaient à définir un plafond de rémunération pouvant donner lieu à certains effets de seuil et, dans certaines situations, à une inversion de la hiérarchie des revenus pour ceux qui sont situés de part et d’autre de ce seuil.
 
-# ● Le III conserve néanmoins des conditions au bénéfice de l’exonération comparables aux versions antérieures de la prime :
+- Le III conserve néanmoins des conditions au bénéfice de l’exonération comparables aux versions antérieures de la prime :
 
 - le 1° du III définit le champ des personnes éligibles au versement de la prime de manière large : il s’agit des salariés liés à l’entreprise par un contrat de travail, des intérimaires mis à disposition de l’entreprise utilisatrice, agents des établissements publics et les travailleurs handicapés ;
 
 - le 2° du même III permet de moduler le montant de la prime attribuée à chaque salarié, en fonction de sa rémunération, du niveau de classification (2), de la durée de présence effective pendant l’année écoulée, de la durée de travail prévue par le contrat de travail, en considérant les congés maternité, paternité, adoption et éducation des enfants mentionnés dans le code du travail comme un temps de présence effective (3) ;
 
-- le 3° prévoit enfin que la prime ne saurait se substituer à aucun élément de rémunération (4), à une augmentation de rémunération ou à des primes prévues par un accord salarial, le contrat de travail ou les usages en vigueur au sein de l’entreprise ou de l’établissement public. La rapporteure y attache une véritable attention, compte tenu du fait que le versement de la prime ne saurait se faire au
-
-(1) Conseil d’État, avis public n° 396509 du 18 décembre 2018. (2) La classification professionnelle d’un salarié permet de définir le niveau du salarié dans l’entreprise en fonction de ses compétences et de son ancienneté dans l’emploi proposé, ainsi que des tâches demandées. (3) Reprenant ainsi un amendement adopté par la commission des affaires sociales de l’Assemblée nationale à l’initiative du rapporteur général lors de l’examen du projet de loi portant mesures d’urgence économiques et sociales. (4) Définis à l’article L. 242-1 du code de la sécurité sociale.
+- le 3° prévoit enfin que la prime ne saurait se substituer à aucun élément de rémunération (4), à une augmentation de rémunération ou à des primes prévues par un accord salarial, le contrat de travail ou les usages en vigueur au sein de l’entreprise ou de l’établissement public. La rapporteure y attache une véritable attention, compte tenu du fait que le versement de la prime ne saurait se faire au (1) Conseil d’État, avis public n° 396509 du 18 décembre 2018. (2) La classification professionnelle d’un salarié permet de définir le niveau du salarié dans l’entreprise en fonction de ses compétences et de son ancienneté dans l’emploi proposé, ainsi que des tâches demandées. (3) Reprenant ainsi un amendement adopté par la commission des affaires sociales de l’Assemblée nationale à l’initiative du rapporteur général lors de l’examen du projet de loi portant mesures d’urgence économiques et sociales. (4) Définis à l’article L. 242-1 du code de la sécurité sociale.
 
 <!-- p. 23 -->
 <!-- entete-page: — 23 — -->
@@ -482,34 +472,34 @@ En effet, le Conseil d’État a indiqué, dans son avis rendu dans le cadre de 
 
 En effet, le Conseil constitutionnel avait indiqué, dès 2007, que « si le principe d’égalité ne fait pas obstacle à ce que le législateur édicte pour des motifs d’intérêt général des mesures d’incitation par l’octroi d’avantages fiscaux, c’est à la condition qu’il fonde son appréciation sur des critères objectifs et rationnels en fonction des buts qu’il se propose et que l’avantage fiscal consenti ne soit pas hors de proportion avec l’effet incitatif attendu » (1). Le Conseil d’État a jugé, dans son avis, que les critères précis qui encadrent la prime de partage de la valeur, en particulier le plafond d’exonérations de cotisations sociales et des diverses taxes, inférieur à ceux qui résultent d’une prime d’intéressement, permettent de ne pas engendrer de rupture d’égalité devant les charges publiques.
 
-● Selon le IV, le montant maximal de la prime et le niveau maximal de rémunération pouvant y donner accès font l’objet d’un accord d’entreprise ou de groupe (2) ou, à défaut, d’une décision unilatérale de l’employeur qui en informe alors le comité social et économique (CSE) lorsqu’il existe (il est obligatoire dans les entreprises de plus de onze salariés). En pratique, cette faculté offerte à l’employeur confère une certaine souplesse dans l’application de la prime. Le Conseil d’État note dans son avis que cette disposition permettant une décision unilatérale de l’employeur peut entrer en contradiction avec le huitième aliéna du Préambule de la Constitution de 1946, qui introduit le principe de participation des travailleurs à la gestion des entreprises (3). Toutefois, le Conseil d’État indique également que cette faculté laissée à l’employeur ne méconnait pas par elle-même le principe de participation. En outre, ces modalités sont identiques à celles qui étaient applicables jusqu’à ce jour et la déclaration unilatérale est très régulièrement utilisée dans les entreprises, en particulier dans le cadre de la mise en place de mutuelle collective obligatoire ou d’un contrat prévoyance. En outre, il faut rappeler la nécessité, pour les employeurs, que la prime soit simple et rapide à mettre en place, afin d’assurer sa pleine efficacité.
+- Selon le IV, le montant maximal de la prime et le niveau maximal de rémunération pouvant y donner accès font l’objet d’un accord d’entreprise ou de groupe (2) ou, à défaut, d’une décision unilatérale de l’employeur qui en informe alors le comité social et économique (CSE) lorsqu’il existe (il est obligatoire dans les entreprises de plus de onze salariés). En pratique, cette faculté offerte à l’employeur confère une certaine souplesse dans l’application de la prime. Le Conseil d’État note dans son avis que cette disposition permettant une décision unilatérale de l’employeur peut entrer en contradiction avec le huitième aliéna du Préambule de la Constitution de 1946, qui introduit le principe de participation des travailleurs à la gestion des entreprises (3). Toutefois, le Conseil d’État indique également que cette faculté laissée à l’employeur ne méconnait pas par elle-même le principe de participation. En outre, ces modalités sont identiques à celles qui étaient applicables jusqu’à ce jour et la déclaration unilatérale est très régulièrement utilisée dans les entreprises, en particulier dans le cadre de la mise en place de mutuelle collective obligatoire ou d’un contrat prévoyance. En outre, il faut rappeler la nécessité, pour les employeurs, que la prime soit simple et rapide à mettre en place, afin d’assurer sa pleine efficacité.
 
-# ● Le V précise également que la part exonérée de la prime de partage de la valeur peut être portée à 6 000 euros, soit le double du montant de droit commun, si, à la date du versement de la prime, les employeurs :
+- Le V précise également que la part exonérée de la prime de partage de la valeur peut être portée à 6 000 euros, soit le double du montant de droit commun, si, à la date du versement de la prime, les employeurs :
 
-# – mettent en œuvre ou ont conclu un dispositif d’intéressement, lorsqu’ils ont l’obligation de mettre en place des dispositifs de participation (4) (pour les entreprises de plus de cinquante salariés) ;
+- mettent en œuvre ou ont conclu un dispositif d’intéressement, lorsqu’ils ont l’obligation de mettre en place des dispositifs de participation (4) (pour les entreprises de plus de cinquante salariés) ;
 
-# – mettent en œuvre ou ont conclu un dispositif d’intéressement ou de participation, lorsqu’ils ne sont pas soumis à l’obligation susmentionnée.
+- mettent en œuvre ou ont conclu un dispositif d’intéressement ou de participation, lorsqu’ils ne sont pas soumis à l’obligation susmentionnée.
 
 (1) Conseil constitutionnel, décision n° 2007-555 DC du 16 août 2007. (2) Article L. 3312-5 du code du travail. (3) « Tout travailleur participe, par l’intermédiaire de ses délégués, à la détermination collective des conditions de travail ainsi qu’à la gestion des entreprises. » (4) Articles L. 3322-1 à L. 3322-5 du code du travail.
 
 <!-- p. 24 -->
 <!-- entete-page: — 24 — -->
 
-● Dans la lignée de ses versions exceptionnelles antérieures, la prime de partage de la valeur ajoutée poursuit en effet l’objectif de développement des plans d’intéressement dans nos entreprises, dispositif concret de partage de la valeur ajoutée entre l’investissement et le travail (1). Il est donc tout à fait pertinent et indispensable que la prime de partage de la valeur reprenne le schéma de la PEPA depuis la LFSS 2020, en incitant les entreprises à conclure de tels accords d’intéressement et leur permettant ainsi de bénéficier d’un montant doublé de la prime de partage de la valeur.
+- Dans la lignée de ses versions exceptionnelles antérieures, la prime de partage de la valeur ajoutée poursuit en effet l’objectif de développement des plans d’intéressement dans nos entreprises, dispositif concret de partage de la valeur ajoutée entre l’investissement et le travail (1). Il est donc tout à fait pertinent et indispensable que la prime de partage de la valeur reprenne le schéma de la PEPA depuis la LFSS 2020, en incitant les entreprises à conclure de tels accords d’intéressement et leur permettant ainsi de bénéficier d’un montant doublé de la prime de partage de la valeur.
 
-● Au même V, sont exclus de ces conditions, de la même manière que pour les versions antérieures de la prime, les associations et fondations (2) et les établissements ou services d’aide par le travail (3) pour les primes versées aux travailleurs handicapés, structures pour lesquelles la mise en place d’une plan d’intéressement ne présente pas d’intérêt.
+- Au même V, sont exclus de ces conditions, de la même manière que pour les versions antérieures de la prime, les associations et fondations (2) et les établissements ou services d’aide par le travail (3) pour les primes versées aux travailleurs handicapés, structures pour lesquelles la mise en place d’une plan d’intéressement ne présente pas d’intérêt.
 
-# ● Ainsi, si elle s’en inspire directement, plusieurs différences existent entre la prime de partage de la valeur prévue par le présent article et la PEPA :
+- Ainsi, si elle s’en inspire directement, plusieurs différences existent entre la prime de partage de la valeur prévue par le présent article et la PEPA :
 
-# – ce dispositif est pérenne, et non plus transitoire et exceptionnel ;
+- ce dispositif est pérenne, et non plus transitoire et exceptionnel ;
 
-# – le montant de la part exonérée de la prime est triplé, autant en ce qui concerne le dispositif de droit commun que celui qui est conditionné à la mise en place d’un dispositif d’intéressement ;
+- le montant de la part exonérée de la prime est triplé, autant en ce qui concerne le dispositif de droit commun que celui qui est conditionné à la mise en place d’un dispositif d’intéressement ;
 
-# – la prime de partage de la valeur n’est pas exonérée d’impôt sur le revenu ni de contributions sociales (CSG et CRDS notamment) et elle est assimilée aux sommes versées au titre de l’intéressement ;
+- la prime de partage de la valeur n’est pas exonérée d’impôt sur le revenu ni de contributions sociales (CSG et CRDS notamment) et elle est assimilée aux sommes versées au titre de l’intéressement ;
 
-# – l’ensemble des salariés peuvent en bénéficier indépendamment de leurs niveaux de revenus, sous réserve de la décision de l’employeur.
+- l’ensemble des salariés peuvent en bénéficier indépendamment de leurs niveaux de revenus, sous réserve de la décision de l’employeur.
 
-● Avec, notamment, le relèvement du plafond de la prime, le Gouvernement anticipe, dans l’étude d’impact du présent projet de loi, une augmentation du montant moyen versé et du nombre de salariés concernés, du fait de l’allégement des conditions de versement pour les entreprises de cinquante salariés et plus. Ainsi, l’étude d’impact indique qu’une « hausse de 50 % seulement des montants moyens versés et du nombre de bénéficiaires représenterait des gains de pouvoir d’achat de plus de 6 milliards d’euros. Pour un salarié rémunéré 1,5 SMIC, soit environ 2 000 euros nets, une prime moyenne de 750 euros représente une hausse de rémunération de plus de 3 %. »
+- Avec, notamment, le relèvement du plafond de la prime, le Gouvernement anticipe, dans l’étude d’impact du présent projet de loi, une augmentation du montant moyen versé et du nombre de salariés concernés, du fait de l’allégement des conditions de versement pour les entreprises de cinquante salariés et plus. Ainsi, l’étude d’impact indique qu’une « hausse de 50 % seulement des montants moyens versés et du nombre de bénéficiaires représenterait des gains de pouvoir d’achat de plus de 6 milliards d’euros. Pour un salarié rémunéré 1,5 SMIC, soit environ 2 000 euros nets, une prime moyenne de 750 euros représente une hausse de rémunération de plus de 3 %. »
 
 (1) Sur ce point, il est possible de référer au commentaire de l’article 3 du présent projet de loi. (2) Articles 200 et 238 bis du code général des impôts. (3) Article L. 344-2 du code de l’action sociale et des familles.
 
@@ -518,11 +508,11 @@ En effet, le Conseil constitutionnel avait indiqué, dès 2007, que « si le pri
 
 ### B. UNE NOUVELLE PRIME EXCEPTIONNELLE VALABLE JUSQU’EN 2023
 
-● Cette nouvelle prime de partage de la valeur, selon le VI, peut également prendre la forme, si elle est versée entre 1er août 2022 et le 31 décembre 2023, d’une prime exceptionnelle, d’un montant maximal de 3 000 euros (ou 6 000 euros en cas d’accord d’intéressement) pour les salariés ayant reçu une rémunération, au cours de l’année précédant le versement, inférieure à trois fois la valeur du SMIC. À la différence de la prime pérenne, celle-ci est exonérée non seulement de cotisations sociales mais aussi des contributions sociales (1) et d’impôt sur le revenu. Elle permet donc de continuer à soutenir massivement le pouvoir d’achat des Français dans la période de forte inflation actuelle et à venir.
+- Cette nouvelle prime de partage de la valeur, selon le VI, peut également prendre la forme, si elle est versée entre 1er août 2022 et le 31 décembre 2023, d’une prime exceptionnelle, d’un montant maximal de 3 000 euros (ou 6 000 euros en cas d’accord d’intéressement) pour les salariés ayant reçu une rémunération, au cours de l’année précédant le versement, inférieure à trois fois la valeur du SMIC. À la différence de la prime pérenne, celle-ci est exonérée non seulement de cotisations sociales mais aussi des contributions sociales (1) et d’impôt sur le revenu. Elle permet donc de continuer à soutenir massivement le pouvoir d’achat des Français dans la période de forte inflation actuelle et à venir.
 
-● Le VI permet également d’inclure la prime de pouvoir d’achat dans le revenu fiscal de référence (2). Il s’agit d’une innovation par rapport aux versions antérieure, dans un souci de juste appréciation des ressources des contribuables. Le VI précise également qu’en cas de cumul entre cette nouvelle prime temporaire de partage de la valeur et la PEPA issue de la LFR 2021, le montant total de prime exonéré d’impôt sur le revenu au titre des revenus de l’année 2022 ne peut excéder 6 000 euros, afin d’éviter tout « effet d’aubaine » lié au cumul de ces deux dispositifs.
+- Le VI permet également d’inclure la prime de pouvoir d’achat dans le revenu fiscal de référence (2). Il s’agit d’une innovation par rapport aux versions antérieure, dans un souci de juste appréciation des ressources des contribuables. Le VI précise également qu’en cas de cumul entre cette nouvelle prime temporaire de partage de la valeur et la PEPA issue de la LFR 2021, le montant total de prime exonéré d’impôt sur le revenu au titre des revenus de l’année 2022 ne peut excéder 6 000 euros, afin d’éviter tout « effet d’aubaine » lié au cumul de ces deux dispositifs.
 
-# ● Enfin, le VII adapte sur le plan légistique les dispositions du présent article aux territoires de Mayotte et de Saint-Pierre-et-Miquelon.
+- Enfin, le VII adapte sur le plan légistique les dispositions du présent article aux territoires de Mayotte et de Saint-Pierre-et-Miquelon.
 
 ### III. MODIFICATIONS APPORTÉES PAR LA COMMISSION
 
@@ -557,30 +547,30 @@ DES TRAVAILLEURS INDÉPENDANTS S’INSCRIVENT DANS LE CONTEXTE D’UN SYSTÈME D
 
 ### 1. Les travailleurs indépendants, une catégorie particulièrement diverse
 
-● Les travailleurs indépendants sont classés dans le code de la sécurité sociale en « négatif », comme n’étant pas des salariés. Le travail indépendant ne donne pas lieu à une définition par les textes juridiques, à l’exception des professions qui le composent. La jurisprudence l’apprécie par opposition au salariat, via la notion de liens de subordination juridique ou de « dépendance ». Plusieurs caractéristiques rassemblent ainsi les travailleurs indépendants :
+- Les travailleurs indépendants sont classés dans le code de la sécurité sociale en « négatif », comme n’étant pas des salariés. Le travail indépendant ne donne pas lieu à une définition par les textes juridiques, à l’exception des professions qui le composent. La jurisprudence l’apprécie par opposition au salariat, via la notion de liens de subordination juridique ou de « dépendance ». Plusieurs caractéristiques rassemblent ainsi les travailleurs indépendants :
 
-# – ils ne sont pas liés par un contrat de travail avec leur propre entreprise ;
+- ils ne sont pas liés par un contrat de travail avec leur propre entreprise ;
 
-# – ils travaillent pour leur propre compte ;
+- ils travaillent pour leur propre compte ;
 
-# – ils sont les seuls contributeurs au financement de leur protection sociale, ne pouvant pas bénéficier, comme les salariés, d’une prise en charge partagée entre employeur et salarié.
+- ils sont les seuls contributeurs au financement de leur protection sociale, ne pouvant pas bénéficier, comme les salariés, d’une prise en charge partagée entre employeur et salarié.
 
 <!-- p. 27 -->
 <!-- entete-page: — 27 — -->
 
-● La catégorie des « travailleurs indépendants » révèle donc une forte hétérogénéité des métiers et secteurs d’activités, allant des professions médicales et paramédicales à l’immobilier, en passant par les services aux entreprises et à la personne, le droit, l’informatique ou l’agriculture. Certaines de ces professions voient leur accès réglementé, notamment les avocats et architectes ainsi qu’une grande partie des professions médicales et paramédicales.
+- La catégorie des « travailleurs indépendants » révèle donc une forte hétérogénéité des métiers et secteurs d’activités, allant des professions médicales et paramédicales à l’immobilier, en passant par les services aux entreprises et à la personne, le droit, l’informatique ou l’agriculture. Certaines de ces professions voient leur accès réglementé, notamment les avocats et architectes ainsi qu’une grande partie des professions médicales et paramédicales.
 
-● De plus, les travailleurs indépendants sont affiliés à différents régimes de la sécurité sociale (MSA, ex-RSI, régime général, CNVAPL, CNBF). Ce panel de possibilités permet aux travailleurs indépendants de ne pas exercer sous le même statut durant toute leur carrière, offrant ainsi une certaine flexibilité, avec parfois des allers-retours ou des cumuls entre activité salariée et activité indépendante. Ainsi, selon l’INSEE, fin 2017, « trois micro-entrepreneurs et un non-salarié classique sur dix cumulent leur activité non salariée avec un emploi salarié » (1).
+- De plus, les travailleurs indépendants sont affiliés à différents régimes de la sécurité sociale (MSA, ex-RSI, régime général, CNVAPL, CNBF). Ce panel de possibilités permet aux travailleurs indépendants de ne pas exercer sous le même statut durant toute leur carrière, offrant ainsi une certaine flexibilité, avec parfois des allers-retours ou des cumuls entre activité salariée et activité indépendante. Ainsi, selon l’INSEE, fin 2017, « trois micro-entrepreneurs et un non-salarié classique sur dix cumulent leur activité non salariée avec un emploi salarié » (1).
 
-● Cette diversité se traduit par des formes juridiques différentes, impliquant de multiples caractéristiques (personnalité morale, nombre d’associés, responsabilité du dirigeant...). Dans son rapport consacré à ce sujet (2), le Haut Conseil pour le financement de la protection sociale (HCFiPS) distingue schématiquement quatre formes juridiques, auxquelles toutes les professions n’ont pas obligatoirement accès :
+- Cette diversité se traduit par des formes juridiques différentes, impliquant de multiples caractéristiques (personnalité morale, nombre d’associés, responsabilité du dirigeant...). Dans son rapport consacré à ce sujet (2), le Haut Conseil pour le financement de la protection sociale (HCFiPS) distingue schématiquement quatre formes juridiques, auxquelles toutes les professions n’ont pas obligatoirement accès :
 
-# – les entrepreneurs individuels (EI, EIRL, 34,7 % fin 2017) ;
+- les entrepreneurs individuels (EI, EIRL, 34,7 % fin 2017) ;
 
-# – les entrepreneurs individuels ayant opté pour le régime micro-fiscal et/ou micro-social, c’est-à-dire les micro-entrepreneurs (3) (30,3 %) ;
+- les entrepreneurs individuels ayant opté pour le régime micro-fiscal et/ou micro-social, c’est-à-dire les micro-entrepreneurs (3) (30,3 %) ;
 
-# – les gérants majoritaires de sociétés soumis à l’impôt sur le revenu (SARL, EURL, 26,3 %) ;
+- les gérants majoritaires de sociétés soumis à l’impôt sur le revenu (SARL, EURL, 26,3 %) ;
 
-# – les dirigeants d’entreprises soumises à l’impôt sur les sociétés (SA, SAS, SASU, SEL, SELARL) et gérants minoritaires de SARS (assimilés salariés au sens de la sécurité sociale, 8,6 %).
+- les dirigeants d’entreprises soumises à l’impôt sur les sociétés (SA, SAS, SASU, SEL, SELARL) et gérants minoritaires de SARS (assimilés salariés au sens de la sécurité sociale, 8,6 %).
 
 (1) https://www.insee.fr/fr/statistiques/4470794?sommaire=4470890#titre-bloc-29 (2)  Haut Conseil pour le financement de la protection sociale, « Rapport sur la protection sociale des travailleurs indépendants », septembre 2020. https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/HCFIPS/2020/HCFiPS%20-
 
@@ -597,7 +587,7 @@ Source : Conseil de la protection sociale des travailleurs indépendants, 2021.
 
 ### 2. Un essor démographique, porté par l’autoentreprise, qui cache d’importantes disparités de revenus
 
-● En décembre 2020, la France comptait environ 3,8 millions de cotisants (1) répertoriés dans cette catégorie de « travailleurs indépendants », constituant le deuxième bloc de bénéficiaires de la sécurité sociale, après les salariés. Il faut noter que, parmi eux, on compte 3,4 millions de comptes cotisants à la sécurité sociale des indépendants, c’est-à-dire en retirant de la catégorie globale des « travailleurs indépendants » les praticiens et auxiliaires médicaux (PAMC) (2), les artistes-auteurs (3) et les marins-pêcheurs (4). Les quatre principales catégories professionnelles principales sont donc : les commerçants (36 %), les artisans (33 %) et les professions libérales hors PAMC (19 %) et les professions libérales non règlementées (11 %).
+- En décembre 2020, la France comptait environ 3,8 millions de cotisants (1) répertoriés dans cette catégorie de « travailleurs indépendants », constituant le deuxième bloc de bénéficiaires de la sécurité sociale, après les salariés. Il faut noter que, parmi eux, on compte 3,4 millions de comptes cotisants à la sécurité sociale des indépendants, c’est-à-dire en retirant de la catégorie globale des « travailleurs indépendants » les praticiens et auxiliaires médicaux (PAMC) (2), les artistes-auteurs (3) et les marins-pêcheurs (4). Les quatre principales catégories professionnelles principales sont donc : les commerçants (36 %), les artisans (33 %) et les professions libérales hors PAMC (19 %) et les professions libérales non règlementées (11 %).
 
 (1) Conseil de la protection sociale des travailleurs indépendants, « Les travailleurs indépendants et leur protection sociale en chiffres », édition 2021/données 2020. (2) Les PAMC dépendent de leur régime propre pour ce qui concerne l’assurance maladie à la double condition d’exercer cette activité professionnelle depuis au moins un mois et dans le cadre d’une convention. (3) Les artistes-auteurs dépendent de la « sécurité sociale des artistes-auteurs », rattachée en pratique au régime général. (4) Les marins-pêcheurs dépendent d’un établissement public administratif dédié pour ce qui concerne leur sécurité sociale, l’Établissement national des invalides de la marine (ENIM).
 
@@ -635,7 +625,7 @@ Source : INSEE, 2022.
 
 En 2020, la proportion d’auto-entrepreneurs progresse chez les artisans et les commerçants par rapport à 2019, (respectivement + 4 et +5 points) et diminue parmi les professions libérales (– 3 points). Elle est stable au sein des professions libérales non réglementées (à un niveau très élevé : 95 %) (4).
 
-● Les travailleurs indépendants se distinguent également par d’importantes disparités de revenu. En 2017, les non-salariés retiraient en moyenne 2 580 euros par mois de leur activité dans l’ensemble des secteurs hors agriculture, et 1 410 euros dans le secteur agricole (5).
+- Les travailleurs indépendants se distinguent également par d’importantes disparités de revenu. En 2017, les non-salariés retiraient en moyenne 2 580 euros par mois de leur activité dans l’ensemble des secteurs hors agriculture, et 1 410 euros dans le secteur agricole (5).
 
 (1) HCFiPS, 2020, op. cit. (2) https://www.URSSAF.org/home/observatoire-economique/publications/acoss-stat/2021/acoss-stat- n321.html#:~:text=Fin%20juin%202020%2C%20le%20r%C3%A9seau,%25%20un%20an%20plus%20t% C3%B4t). (3) https://www.insee.fr/fr/statistiques/6041208#:~:text=Essor%20des%20cr%C3%A9ations%20de%20soci%
 
@@ -661,7 +651,7 @@ Source : INSEE, 2020.
 <!-- p. 32 -->
 <!-- entete-page: — 32 — -->
 
-# ● Cette différence de rémunération peut se lire en fonction des catégories professionnelles et des sexes.
+- Cette différence de rémunération peut se lire en fonction des catégories professionnelles et des sexes.
 
 REVENU MENSUEL MOYEN DES NON-SALARIÉS « CLASSIQUES »
 
@@ -671,11 +661,11 @@ Source : INSEE, 2022.
 
 ### 3. Un système de prélèvement social particulièrement complexe
 
-● Sujet constant de préoccupation pour les travailleurs indépendants, le système de prélèvement social qui s’applique à eux se caractérise par une grande complexité reflétant la diversité des statuts de cette catégorie professionnelle tout comme la nécessité pour eux d’assumer seuls le financement de leur protection sociale, à la différence du financement dual de celles des salariés.
+- Sujet constant de préoccupation pour les travailleurs indépendants, le système de prélèvement social qui s’applique à eux se caractérise par une grande complexité reflétant la diversité des statuts de cette catégorie professionnelle tout comme la nécessité pour eux d’assumer seuls le financement de leur protection sociale, à la différence du financement dual de celles des salariés.
 
 # a. La sécurité sociale des indépendants
 
-● Le régime des travailleurs non salariés non agricoles couvrait, jusqu’au 1er janvier 2018, plusieurs professions indépendantes : artisans, commerçants, industriels, professions libérales. Après une organisation complexe avec trois régimes spécifiques (loi du 17 janvier 1958), le Régime social des indépendants (RSI) a été créé en 2006 afin de simplifier ce système, devenant ainsi l’interlocuteur unique des professions indépendantes pour ce qui concerne le recouvrement des cotisations et contributions sociales, à l’exception de celles permettant le versement des prestations. Les professions libérales ne sont donc pas concernées par cette réforme et restent gérées par des organismes spécifiques (CNAVPL et CNBF).
+- Le régime des travailleurs non salariés non agricoles couvrait, jusqu’au 1er janvier 2018, plusieurs professions indépendantes : artisans, commerçants, industriels, professions libérales. Après une organisation complexe avec trois régimes spécifiques (loi du 17 janvier 1958), le Régime social des indépendants (RSI) a été créé en 2006 afin de simplifier ce système, devenant ainsi l’interlocuteur unique des professions indépendantes pour ce qui concerne le recouvrement des cotisations et contributions sociales, à l’exception de celles permettant le versement des prestations. Les professions libérales ne sont donc pas concernées par cette réforme et restent gérées par des organismes spécifiques (CNAVPL et CNBF).
 
 Le RSI est toutefois rapidement contesté, plaçant notamment les travailleurs indépendants face à une diversité d’institutions qui leur versent leurs prestations sociales (URSSAF, RSI, organismes conventionnés). Le recouvrement et le traitement des cotisations connaissent d’importants dysfonctionnements, dans un
 
@@ -692,7 +682,7 @@ D’après le Conseil de la protection sociale des travailleurs indépendants (C
 
 En termes de dépenses, 4,1 milliards d’euros ont été consacrés aux soins de ville, dont 290 millions d’euros d’indemnités journalières maladie (4). Les pensions de retraite complémentaire ont représenté 2,1 milliards d’euros. En effet, 2,1 millions de retraités de base ont eu une carrière complète de travailleurs indépendants et 1,4 million bénéficient de la retraite complémentaire. Enfin, 4,4 millions de personnes ont bénéficié de prestations maladie. Le régime compte également 39 376 assurés invalides.
 
-● Il faut, pour décrire le système de protection sociale des travailleurs indépendants, distinguer, comme l’a fait le HCFiPS (5), les travailleurs indépendants dits « classiques » (c’est-à-dire non micro-entrepreneurs exerçant sous forme d’entreprise individuelle et les gérants majoritaires de SARS n’ayant pas opté pour l’imposition sur les revenus), les micro-entrepreneurs et les « assimilés salariés », qui sont rattachés au régime général (6).
+- Il faut, pour décrire le système de protection sociale des travailleurs indépendants, distinguer, comme l’a fait le HCFiPS (5), les travailleurs indépendants dits « classiques » (c’est-à-dire non micro-entrepreneurs exerçant sous forme d’entreprise individuelle et les gérants majoritaires de SARS n’ayant pas opté pour l’imposition sur les revenus), les micro-entrepreneurs et les « assimilés salariés », qui sont rattachés au régime général (6).
 
 (1) Cour des comptes, « Certification des comptes du Régime général de la sécurité sociale », exercice 2016, mai 2017. (2) Artisans, commerçants et professions libérales à l’exclusion des praticiens et auxiliaires médicaux conventionnés (PAMC). (3) Conseil de la protection sociale des travailleurs indépendants, op. cit. (4) Hors dispositifs dérogatoires mis en place pour faire face à la crise sanitaire. (5) HCFiPS, op. cit., 2020 (pages 69 et suivantes). (6) Article L. 311-3 du code de la sécurité sociale.
 
@@ -701,21 +691,21 @@ En termes de dépenses, 4,1 milliards d’euros ont été consacrés aux soins d
 
 # b. Les différentes assiettes sociales en fonction des catégories des travailleurs indépendants
 
-# ● Pour les indépendants « classiques », deux assiettes sociales existent :
+- Pour les indépendants « classiques », deux assiettes sociales existent :
 
-# – l’une pour les cotisations, qui correspond à peu près à celle de l’impôt sur le revenu, c’est-à-dire le revenu professionnel (1) ;
+- l’une pour les cotisations, qui correspond à peu près à celle de l’impôt sur le revenu, c’est-à-dire le revenu professionnel (1) ;
 
-# – l’autre pour la contribution sociale généralisée (CSG) et la contribution pour le remboursement de la dette sociale (CRDS), qui correspond à l’assiette des cotisations, majorée du montant de ces cotisations.
+- l’autre pour la contribution sociale généralisée (CSG) et la contribution pour le remboursement de la dette sociale (CRDS), qui correspond à l’assiette des cotisations, majorée du montant de ces cotisations.
 
-● Pour les micro-entrepreneurs, il n’existe qu’une seule assiette pour les cotisations sociales et la CSG-CRDS (2), correspondant au chiffre d’affaires réalisé avec une estimation forfaitaire des frais professionnels, avec un niveau qui diffère selon les catégories d’indépendants (3). Les micro-entrepreneurs n’ont pas à se soumettre aux assiettes minimales forfaitaires (assurance vieillesse et indemnités journalières).
+- Pour les micro-entrepreneurs, il n’existe qu’une seule assiette pour les cotisations sociales et la CSG-CRDS (2), correspondant au chiffre d’affaires réalisé avec une estimation forfaitaire des frais professionnels, avec un niveau qui diffère selon les catégories d’indépendants (3). Les micro-entrepreneurs n’ont pas à se soumettre aux assiettes minimales forfaitaires (assurance vieillesse et indemnités journalières).
 
-● Enfin, pour les dirigeants de sociétés et les gérants minoritaires de SARL (« assimilés salariés »), l’assiette correspond aux rémunérations brutes que la société verse au dirigeant. La société s’acquitte des cotisations employeurs et précompte sur cette rémunération brute les cotisations « salariales » dues par le dirigeant. Il s’agit donc d’un système plus simple que celui des indépendants « classiques ».
+- Enfin, pour les dirigeants de sociétés et les gérants minoritaires de SARL (« assimilés salariés »), l’assiette correspond aux rémunérations brutes que la société verse au dirigeant. La société s’acquitte des cotisations employeurs et précompte sur cette rémunération brute les cotisations « salariales » dues par le dirigeant. Il s’agit donc d’un système plus simple que celui des indépendants « classiques ».
 
 # c. Les taux applicables aux travailleurs indépendants
 
-# ● Les taux sont également très variables :
+- Les taux sont également très variables :
 
-# – le taux de la cotisation d’allocations familiales est un taux nominal identique pour tous les indépendants (3,1 %, contre 3,45 % pour les salariés dont les gains n’excèdent pas 3,5 fois le niveau du SMIC (4)) ;
+- le taux de la cotisation d’allocations familiales est un taux nominal identique pour tous les indépendants (3,1 %, contre 3,45 % pour les salariés dont les gains n’excèdent pas 3,5 fois le niveau du SMIC (4)) ;
 
 - une cotisation de 1,3 % au titre du régime complémentaire d’invalidité-décès (5) s’applique aux indépendants relevant de la Sécurité sociale des indépendants. Tous les indépendants ne bénéficient pas d’un accès aux indemnités journalières (IJ) d’assurance maladie. Ainsi, le taux diffère en fonction de l’accès ou non à ces IJ :
 
@@ -726,9 +716,9 @@ En termes de dépenses, 4,1 milliards d’euros ont été consacrés aux soins d
 
 # 7,2 % pour les artisans-commerçants et 6,5 % pour les professions libérales (1) et les exploitants agricoles ;
 
-# – les indépendants ne sont pas soumis à la contribution de solidarité pour l’autonomie (0,3 % pour les salariés) ;
+- les indépendants ne sont pas soumis à la contribution de solidarité pour l’autonomie (0,3 % pour les salariés) ;
 
-# – seuls les exploitants agricoles s’acquittent d’une cotisation forfaitaire couvrant le risque accidents du travail-maladies professionnelles (AT-MP), dont le montant varie en fonction de l’année et du domaine d’activité ;
+- seuls les exploitants agricoles s’acquittent d’une cotisation forfaitaire couvrant le risque accidents du travail-maladies professionnelles (AT-MP), dont le montant varie en fonction de l’année et du domaine d’activité ;
 
 - les cotisations d’assurance vieillesse sont celles pour lesquelles les taux diffèrent le plus. Pour les artisans, commerçants, professions libérales non réglementées « classiques », ce taux est de 24,75 % (contre 27,77 % pour les salariés) en 2019 (avant allégements et exonérations).
 
@@ -738,7 +728,7 @@ TRAVAILLEURS INDÉPENDANTS
 
 Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 2022.
 
-● Par ailleurs, pour les travailleurs indépendants non agricoles (à l’exception des personnes exerçant une profession libérale réglementée), la possibilité d’opter pour le dispositif microsocial permet de calculer les cotisations en appliquant un taux unique assis directement sur le chiffre d’affaires ou les recettes (et non l’application de taux de cotisations sur les revenus nets), en prenant en compte un abattement forfaitaire représentatif des charges professionnelles. En 2020, ce taux unique de cotisation est de 12,8 % pour les commerçants et de 22 % pour les artisans, les professionnels libéraux non réglementés et les professionnels libéraux rattachés à la CIPAV.
+- Par ailleurs, pour les travailleurs indépendants non agricoles (à l’exception des personnes exerçant une profession libérale réglementée), la possibilité d’opter pour le dispositif microsocial permet de calculer les cotisations en appliquant un taux unique assis directement sur le chiffre d’affaires ou les recettes (et non l’application de taux de cotisations sur les revenus nets), en prenant en compte un abattement forfaitaire représentatif des charges professionnelles. En 2020, ce taux unique de cotisation est de 12,8 % pour les commerçants et de 22 % pour les artisans, les professionnels libéraux non réglementés et les professionnels libéraux rattachés à la CIPAV.
 
 (1) Il faut souligner que, contrairement aux artisans-commerçants, les professions libérales s’acquittent d’une cotisation d’indemnités journalières, qui n’est pas comprise dans la cotisation d’assurance maladie.
 
@@ -799,22 +789,20 @@ Source : étude d’impact.
 
 ### B. LES EXONÉRATIONS DE COTISATIONS SOCIALES
 
-# ● Une exonération peut se définir comme la minoration ou la suppression des taux de cotisations ou contributions applicables sur l’assiette des rémunérations
-
-(1) Ils ne bénéficient donc pas de l’abattement forfaitaire relatif aux frais professionnels.
+- Une exonération peut se définir comme la minoration ou la suppression des taux de cotisations ou contributions applicables sur l’assiette des rémunérations (1) Ils ne bénéficient donc pas de l’abattement forfaitaire relatif aux frais professionnels.
 
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
 
 ou des revenus perçus, et qui prennent la forme soit d’allégements de cotisations, soit de réduction de taux. Les exemptions d’assiette, quant à elles, minorent l’assiette sur laquelle sont calculées les prélèvements sociaux et appliqués ces mêmes taux.
 
-# ● Certains travailleurs indépendants bénéficient, comme les salariés, d’exonérations ou réductions de cotisations sociales, même si les comparaisons entre ces deux catégories font apparaître d’importantes différences.
+- Certains travailleurs indépendants bénéficient, comme les salariés, d’exonérations ou réductions de cotisations sociales, même si les comparaisons entre ces deux catégories font apparaître d’importantes différences.
 
 ### 1. De multiples exonérations au bénéfice des salariés
 
-● Les salariés du secteur privé, en dehors des exonérations propres à certains secteurs, bénéficient de dispositifs généraux d’exonérations. C’est le cas notamment de la réduction générale de cotisations sur les bas salaires – dégressive entre 1 et 1,6 fois le SMIC – dont le renforcement progressif a conduit à ce que, dans la situation actuelle, l’employeur soit totalement exonéré de cotisations patronales sur le champ non seulement de la sécurité sociale mais aussi de l’assurance chômage et de l’assurance vieillesse complémentaire.
+- Les salariés du secteur privé, en dehors des exonérations propres à certains secteurs, bénéficient de dispositifs généraux d’exonérations. C’est le cas notamment de la réduction générale de cotisations sur les bas salaires – dégressive entre 1 et 1,6 fois le SMIC – dont le renforcement progressif a conduit à ce que, dans la situation actuelle, l’employeur soit totalement exonéré de cotisations patronales sur le champ non seulement de la sécurité sociale mais aussi de l’assurance chômage et de l’assurance vieillesse complémentaire.
 
-● S’ajoute à ce dispositif la réduction de 1,8 point du taux de cotisation d’allocations familiales pour les personnes dont la rémunération est inférieure à 3,5 fois le SMIC et, depuis 2019, la réduction de 6 points du taux de cotisation d’assurance maladie pour les rémunérations inférieures à 2,5 SMIC.
+- S’ajoute à ce dispositif la réduction de 1,8 point du taux de cotisation d’allocations familiales pour les personnes dont la rémunération est inférieure à 3,5 fois le SMIC et, depuis 2019, la réduction de 6 points du taux de cotisation d’assurance maladie pour les rémunérations inférieures à 2,5 SMIC.
 
 ### 2. Les exonérations au profit des travailleurs indépendants « classiques »
 
@@ -822,7 +810,7 @@ ou des revenus perçus, et qui prennent la forme soit d’allégements de cotisa
 
 # a. L’exonération relative à la cotisation d’assurance maladie et maternité
 
-● Mise en place par la loi de financement de la sécurité sociale (LFSS) pour 2017 puis modifiée par la LFSS 2018 et aujourd’hui codifiée à l’article L. 621-1 du code de la sécurité sociale, la réduction dégressive, dans la limite de 5 points, du taux de la cotisation d’assurance maladie et maternité due par les travailleurs indépendants s’applique lorsque leur revenu annuel est inférieur à 110 % du plafond annuel de sécurité sociale (PASS), soit 45 250 euros en 2021.
+- Mise en place par la loi de financement de la sécurité sociale (LFSS) pour 2017 puis modifiée par la LFSS 2018 et aujourd’hui codifiée à l’article L. 621-1 du code de la sécurité sociale, la réduction dégressive, dans la limite de 5 points, du taux de la cotisation d’assurance maladie et maternité due par les travailleurs indépendants s’applique lorsque leur revenu annuel est inférieur à 110 % du plafond annuel de sécurité sociale (PASS), soit 45 250 euros en 2021.
 
 En conséquence, le taux de la cotisation croît linéairement de 1,5 % jusqu’à 6,5 % pour les professionnels libéraux et les exploitants agricoles. Le taux de l’exonération décroît en conséquence linéairement jusqu’à 110 % du PASS (45 250 euros) (1).
 
@@ -841,13 +829,13 @@ COMMERÇANTS
 
 Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 2022.
 
-# ● D’après l’annexe 5 au PLFSS 2022, le coût de cette exonération était de 843 millions d’euros en 2020, contre 743 millions d’euros en 2019 et 649 millions d’euros en 2018, au bénéfice d’environ 1,6 million de cotisants.
+- D’après l’annexe 5 au PLFSS 2022, le coût de cette exonération était de 843 millions d’euros en 2020, contre 743 millions d’euros en 2019 et 649 millions d’euros en 2018, au bénéfice d’environ 1,6 million de cotisants.
 
 # b. L’exonération relative à la cotisation d’allocations familiales
 
-● Une exonération ou une réduction du taux de cotisation d’allocations familiales de travailleurs indépendants (y compris des exploitants agricoles) a été introduite la loi de financement rectificative de la sécurité sociale pour 2014, ensuite modifié par la LFSS pour 2019. Cette exonération ou réduction s’applique lorsque le revenu annuel est inférieur à 140 % du PASS, prenant plusieurs formes :
+- Une exonération ou une réduction du taux de cotisation d’allocations familiales de travailleurs indépendants (y compris des exploitants agricoles) a été introduite la loi de financement rectificative de la sécurité sociale pour 2014, ensuite modifié par la LFSS pour 2019. Cette exonération ou réduction s’applique lorsque le revenu annuel est inférieur à 140 % du PASS, prenant plusieurs formes :
 
-# – pour les travailleurs indépendants dont le revenu net est inférieur ou égal à 110 % du plafond annuel de la sécurité sociale (soit 45 250 euros en 2021), l’exonération est totale et le taux de la cotisation est par conséquent nul ;
+- pour les travailleurs indépendants dont le revenu net est inférieur ou égal à 110 % du plafond annuel de la sécurité sociale (soit 45 250 euros en 2021), l’exonération est totale et le taux de la cotisation est par conséquent nul ;
 
 - pour les travailleurs indépendants ayant un revenu compris entre 110 % et 140 % du PASS (soit 57 590 euros en 2021), le taux de la cotisation croît linéairement de 0 % jusqu’à 3,1 %. Le montant de l’exonération décroît en conséquence à partir de ce seuil jusqu’à devenir nul à 140 % du PASS.
 
@@ -858,11 +846,11 @@ EFFET DE L’EXONÉRATION SUR LE TAUX DE COTISATION APPLICABLE
 
 Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 2022.
 
-# ● D’après l’annexe 5 au PLFSS 2022, le coût de ce dispositif est de 698 millions d’euros en 2020, contre 1,2 milliard d’euros en 2019 et 1,07 milliard d’euros en 2018. Il bénéficie également à 1,6 million de cotisants.
+- D’après l’annexe 5 au PLFSS 2022, le coût de ce dispositif est de 698 millions d’euros en 2020, contre 1,2 milliard d’euros en 2019 et 1,07 milliard d’euros en 2018. Il bénéficie également à 1,6 million de cotisants.
 
 # c. Les réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer
 
-● Introduites par la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer, ces réductions ont été plusieurs fois modifiées (1), jusqu’à la LFSS 2017 qui en opère une refonte globale. Ce dispositif a vocation à encourager la création d’activités et d’emploi dans les départements d’outre-mer (DOM) (2). Il distingue trois catégories de travailleurs indépendants :
+- Introduites par la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer, ces réductions ont été plusieurs fois modifiées (1), jusqu’à la LFSS 2017 qui en opère une refonte globale. Ce dispositif a vocation à encourager la création d’activités et d’emploi dans les départements d’outre-mer (DOM) (2). Il distingue trois catégories de travailleurs indépendants :
 
 - les travailleurs indépendants non agricoles non micro-entrepreneurs qui bénéficient, pendant les vingt-quatre premiers mois de leur activité, d’une exonération totale des cotisations et contributions de sécurité sociale, pour un revenu inférieur à 100 % du PASS, pour décroître jusqu’aux revenus atteignant 250 % du PASS. Pour la troisième année d’activité, les cotisations d’assurance maladie, d’assurance vieillesse de base, d’allocations familiales et les contributions de sécurité sociale sont calculées, pour la partie des revenus inférieure au PASS, sur une assiette égale à 25 % de son revenu d’activité – l’abattement varie en fonction du revenu. À partir de la quatrième année, ces cotisations et contributions sont calculées sur une assiette égale à 50 % des revenus. Enfin, les travailleurs indépendants sont exonérés de cotisation d’assurance maladie lorsque leurs revenus sont inférieurs à 13 % du PASS et des cotisations d’assurance vieillesse de base et complémentaire (3) ;
 
@@ -875,25 +863,23 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 <!-- p. 40 -->
 <!-- entete-page: — 40 — -->
 
-# – les micro-entrepreneurs, dont le taux unique de cotisation est réduit de deux tiers pour les micro-entrepreneurs au cours des sept premiers trimestres civils d’activité (1) ;
+- les micro-entrepreneurs, dont le taux unique de cotisation est réduit de deux tiers pour les micro-entrepreneurs au cours des sept premiers trimestres civils d’activité (1) ;
 
 - les exploitants agricoles exerçant dans des exploitations de moins de 40 hectares pondérés, qui bénéficient d’une exonération totale des cotisations d’allocations familiales, d’assurance maladie-maternité, d’assurance invalidité-décès et d’assurance vieillesse.
 
-# ● Selon l’annexe 5 au PLFSS 2022, alors qu’il concernait 85 463 personnes en 2018 (2), ce dispositif avait un coût de 109 millions d’euros en 2020.
+- Selon l’annexe 5 au PLFSS 2022, alors qu’il concernait 85 463 personnes en 2018 (2), ce dispositif avait un coût de 109 millions d’euros en 2020.
 
 # d. Autres dispositifs d’exonération ou de dispense
 
-● Depuis la LFSS 2015, pour les bénéficiaires du revenu de solidarité active (RSA) et de la prime d’activité et, depuis la LFSS 2020, pour les travailleurs indépendants réalisant des activités accessoires saisonnières, a été introduite une dispense d’application des assiettes minimales pour le calcul des cotisations sociales (3). Ces dernières sont donc calculées proportionnellement au revenu déclaré.
+- Depuis la LFSS 2015, pour les bénéficiaires du revenu de solidarité active (RSA) et de la prime d’activité et, depuis la LFSS 2020, pour les travailleurs indépendants réalisant des activités accessoires saisonnières, a été introduite une dispense d’application des assiettes minimales pour le calcul des cotisations sociales (3). Ces dernières sont donc calculées proportionnellement au revenu déclaré.
 
-● En outre, afin de soutenir les travailleurs indépendants particulièrement affectés par la crise, des réductions forfaitaires ont été définies au titre des périodes d’emploi du 1er février au 30 avril ou 31 mai 2020 puis des périodes du 1er septembre ou du 1er octobre 2020 au 30 avril 2021, selon le secteur d’activité, applicables aux montants de cotisations et contributions sociales. Le coût du dispositif est évalué à 0,9 milliard d’euros.
+- En outre, afin de soutenir les travailleurs indépendants particulièrement affectés par la crise, des réductions forfaitaires ont été définies au titre des périodes d’emploi du 1er février au 30 avril ou 31 mai 2020 puis des périodes du 1er septembre ou du 1er octobre 2020 au 30 avril 2021, selon le secteur d’activité, applicables aux montants de cotisations et contributions sociales. Le coût du dispositif est évalué à 0,9 milliard d’euros.
 
 ### 3. L’Acre, seule exonération générale pour l’ensemble des travailleurs indépendants
 
-● Pour les micro-entrepreneurs et les travailleurs indépendants « assimilés salariés », il n’existe aucune exonération spécifique. Le HCFiPS souligne dans son rapport précité que cette absence d’exonération est liée, pour les micro-entrepreneurs, à l’objectif de maintenir un système simple et lisible et, pour les « assimilés salariés », au fait que, n’étant pas couverts pour le risque chômage, ils ne s’acquittent pas de cette cotisation et ne bénéficient donc pas de la réduction générale et des taux réduits (4).
+- Pour les micro-entrepreneurs et les travailleurs indépendants « assimilés salariés », il n’existe aucune exonération spécifique. Le HCFiPS souligne dans son rapport précité que cette absence d’exonération est liée, pour les micro-entrepreneurs, à l’objectif de maintenir un système simple et lisible et, pour les « assimilés salariés », au fait que, n’étant pas couverts pour le risque chômage, ils ne s’acquittent pas de cette cotisation et ne bénéficient donc pas de la réduction générale et des taux réduits (4).
 
-# ● Il faut noter toutefois que tous les travailleurs indépendants peuvent bénéficier du dispositif d’exonération dit « Acre » (aide à la création ou à la reprise
-
-(1) 4,3 % pour les activités vente des commerçants et 7,4 %, pour les prestataires de service commerçants et artisans et pour les personnes exerçant une activité libérale relevant de la CIPAV. (2) Les données issues de l’annexe 5 au PLFSS pour 2022 ne couvrent pas les années 2019 et 2020 en ce qui concerne le nombre de personnes concernées par ce dispositif. (3) Cotisations d’assurance maladie pour la part relative aux indemnités journalières, d’assurance vieillesse de base, d’invalidité-décès et, le cas échéant, de retraite complémentaire dues par les travailleurs indépendants. (4) HCFiPS, op. cit., 2020 (page 79).
+- Il faut noter toutefois que tous les travailleurs indépendants peuvent bénéficier du dispositif d’exonération dit « Acre » (aide à la création ou à la reprise (1) 4,3 % pour les activités vente des commerçants et 7,4 %, pour les prestataires de service commerçants et artisans et pour les personnes exerçant une activité libérale relevant de la CIPAV. (2) Les données issues de l’annexe 5 au PLFSS pour 2022 ne couvrent pas les années 2019 et 2020 en ce qui concerne le nombre de personnes concernées par ce dispositif. (3) Cotisations d’assurance maladie pour la part relative aux indemnités journalières, d’assurance vieillesse de base, d’invalidité-décès et, le cas échéant, de retraite complémentaire dues par les travailleurs indépendants. (4) HCFiPS, op. cit., 2020 (page 79).
 
 <!-- p. 41 -->
 <!-- entete-page: — 41 — -->
@@ -902,7 +888,7 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 
 - les travailleurs indépendants ne relevant du régime microsocial qui en bénéficient sont exonérés pendant douze mois des cotisations d’assurance maladie, maternité, de retraite de base, vieillesse complémentaire, invalidité, décès et d’allocations familiales. Le montant de cette exonération dépend du niveau de revenu annuel : elle est totale si celui-ci est inférieur à 75 % du PASS, dégressive si celui-ci est compris entre 75 % et 100 % du PASS et nulle au-delà de 100 % du PASS ;
 
-# – les travailleurs indépendants relevant du régime microsocial bénéficient d’un taux de cotisation minoré jusqu’à la fin du troisième trimestre civil qui suit celui du début d’activité.
+- les travailleurs indépendants relevant du régime microsocial bénéficient d’un taux de cotisation minoré jusqu’à la fin du troisième trimestre civil qui suit celui du début d’activité.
 
 TAUX DE COTISATION POUR LES MICRO-ENTREPRENEURS BÉNÉFICIAIRES DU
 
@@ -923,7 +909,7 @@ Source : URSSAF.
 
 ### 4. Comparaison des prélèvements sociaux entre salariés et travailleurs indépendants
 
-# ●Selon les calculs du HCFiPS, la comparaison des exonérations appliquées aux salariés et aux travailleurs indépendants permet, malgré des limites méthodologiques (2), de montrer certaines « iniquités » entre ces deux catégories.
+# Selon les calculs du HCFiPS, la comparaison des exonérations appliquées aux salariés et aux travailleurs indépendants permet, malgré des limites méthodologiques (2), de montrer certaines « iniquités » entre ces deux catégories.
 
 (1) Contribution aux unions régionales des professionnels de santé. (2) Le HCFiPS procède en comparant des revenus nets disponibles avant impôts identiques entre les différentes catégories d’assurés, « car c’est ce qui se rapproche le plus et de l’assiette des cotisations des indépendants "classiques", et du salaire net des salariés, de calculer le niveau des prélèvements effectifs dus par les assurés [...] et de rapporter ces prélèvements au revenu "super brut", notion proche du coût du travail » (HCFiPS, op. cit., 2020, page 80).
 
@@ -938,11 +924,11 @@ Source : HCFiPS, « Rapport sur la protection sociale des travailleurs indépend
 
 Si, pour les rémunérations inférieures ou égales au SMIC, le taux de prélèvement est très faible pour les salariés, il est au contraire élevé pour les indépendants et peut varier du simple au triple en fonction du statut. D’après l’étude d’impact, les travailleurs indépendants ayant un niveau de rémunération équivalent au SMIC s’acquittent des niveaux de cotisations effectifs suivants :
 
-# – 30,11 % pour les artisans ou commerçants ;
+- 30,11 % pour les artisans ou commerçants ;
 
-# – 13,63 % pour les professionnels libéraux (hors cotisation pour la retraite complémentaire ou l’invalidité décès (1)) ;
+- 13,63 % pour les professionnels libéraux (hors cotisation pour la retraite complémentaire ou l’invalidité décès (1)) ;
 
-# – 30,53 % pour les chefs d’exploitation ou d’entreprise agricole à titre principal ou exclusif.
+- 30,53 % pour les chefs d’exploitation ou d’entreprise agricole à titre principal ou exclusif.
 
 # À l’inverse, au-delà du niveau du SMIC, notamment pour les rémunérations dépassant le PASS, le taux effectif des salariés se stabilise autour de 41 % alors que celui des indépendants diminue.
 
@@ -953,25 +939,25 @@ Si, pour les rémunérations inférieures ou égales au SMIC, le taux de prélè
 
 ### II. LE DISPOSITIF PROPOSÉ : DE NOUVELLES EXONÉRATIONS DE COTISATIONS SOCIALES POUR LES TRAVAILLEURS INDÉPENDANTS
 
-● Le dispositif proposé prévoit d’accroître les exonérations de cotisations sociales dont bénéficient les travailleurs indépendants, dans un double objectif de faire converger l’effort contributif de ces travailleurs avec celui des salariés, lorsqu’ils ont des rémunérations de niveaux proches, et d’amélioration rapide du pouvoir d’achat des travailleurs indépendants rémunérés au niveau du SMIC, dans un contexte d’inflation.
+- Le dispositif proposé prévoit d’accroître les exonérations de cotisations sociales dont bénéficient les travailleurs indépendants, dans un double objectif de faire converger l’effort contributif de ces travailleurs avec celui des salariés, lorsqu’ils ont des rémunérations de niveaux proches, et d’amélioration rapide du pouvoir d’achat des travailleurs indépendants rémunérés au niveau du SMIC, dans un contexte d’inflation.
 
 Ces derniers sont en effet logiquement exclus des dispositifs mis en place pour faire face à cette situation inflationniste (revalorisation du SMIC et du traitement des agents publics, par exemple). La comparaison, rappelée plus haut, avec la situation des salariés rémunérés au niveau du SMIC, appelle à une action ciblée sur les cotisations des travailleurs indépendants disposant du même niveau de revenu.
 
-● D’après l’étude d’impact du présent projet de loi, le dispositif prévu au présent article permet, conformément aux annonces du Président de la République, que les travailleurs indépendants ayant un revenu équivalent au SMIC (15 632 euros nets avec les conditions proposées par le présent article) bénéficient d’une augmentation annuelle de pouvoir d’achat de 550 euros.
+- D’après l’étude d’impact du présent projet de loi, le dispositif prévu au présent article permet, conformément aux annonces du Président de la République, que les travailleurs indépendants ayant un revenu équivalent au SMIC (15 632 euros nets avec les conditions proposées par le présent article) bénéficient d’une augmentation annuelle de pouvoir d’achat de 550 euros.
 
 ### A. UNE BASE LÉGISLATIVE RENOVÉE POUR ASSURER DE NOUVELLES EXONÉRATIONS DE COTISATIONS D’ASSURANCE MALADIE POUR LES TRAVAILLEURS INDÉPENDANTS
 
-● Le 2° du I propose de refondre l’article L. 621-1 du code de la sécurité sociale (CSS), afin de viser l’ensemble des catégories de travailleurs indépendants, puisque sont concernés tous ceux qui sont mentionnés à l’article L. 611-1 du CSS, c’est-à-dire :
+- Le 2° du I propose de refondre l’article L. 621-1 du code de la sécurité sociale (CSS), afin de viser l’ensemble des catégories de travailleurs indépendants, puisque sont concernés tous ceux qui sont mentionnés à l’article L. 611-1 du CSS, c’est-à-dire :
 
-# – les travailleurs non salariés non agricoles, leurs conjoints et collaborateurs ;
+- les travailleurs non salariés non agricoles, leurs conjoints et collaborateurs ;
 
-# – les débitants de tabacs ;
+- les débitants de tabacs ;
 
-# – pour des raisons impérieuses de sécurité, les moniteurs de ski titulaires d’un brevet d’État ou d’une autorisation d’exercer ;
+- pour des raisons impérieuses de sécurité, les moniteurs de ski titulaires d’un brevet d’État ou d’une autorisation d’exercer ;
 
-# – les personnes bénéficiaires de l’agrément prévu à l’article L. 472-1 du code de l’action sociale et des familles, c’est-à-dire les mandataires judiciaires ;
+- les personnes bénéficiaires de l’agrément prévu à l’article L. 472-1 du code de l’action sociale et des familles, c’est-à-dire les mandataires judiciaires ;
 
-# – les loueurs de chambres d’hôtes (1) dont le revenu imposable de l’activité est supérieur à un montant fixé par décret ;
+- les loueurs de chambres d’hôtes (1) dont le revenu imposable de l’activité est supérieur à un montant fixé par décret ;
 
 (1) Article L. 324-3 du code du tourisme.
 
@@ -980,23 +966,23 @@ Ces derniers sont en effet logiquement exclus des dispositifs mis en place pour 
 
 - les personnes exerçant une activité de location de locaux d’habitation meublés dont les recettes sont supérieures à un certain seuil, lorsque ces locaux sont loués à une clientèle y effectuant un séjour à la journée, à la semaine ou au mois et n’y élisant pas domicile ;
 
-# – les personnes exerçant une activité de location de biens meubles (1) et dont les recettes annuelles tirées de cette activité sont supérieures à 20 % du PASS.
+- les personnes exerçant une activité de location de biens meubles (1) et dont les recettes annuelles tirées de cette activité sont supérieures à 20 % du PASS.
 
-● Le premier alinéa du nouvel article L. 621-1 du code de la sécurité sociale (CSS) tel que proposé par le 2° du I définit les cotisations, assises sur le revenu d’activité, dues au titre des risques d’assurance maladie et maternité, comprenant les indemnités journalières. Les modalités de prélèvements sont, pour les indépendants « classiques », c’est-à-dire hors micro-entrepreneurs et travailleurs non-salariés agricoles, les suivantes :
+- Le premier alinéa du nouvel article L. 621-1 du code de la sécurité sociale (CSS) tel que proposé par le 2° du I définit les cotisations, assises sur le revenu d’activité, dues au titre des risques d’assurance maladie et maternité, comprenant les indemnités journalières. Les modalités de prélèvements sont, pour les indépendants « classiques », c’est-à-dire hors micro-entrepreneurs et travailleurs non-salariés agricoles, les suivantes :
 
-# – les cotisations sont assises sur une assiette nette constituée du montant des revenus d’activité indépendante à retenir pour le calcul de l’impôt sur le revenu (2) ;
+- les cotisations sont assises sur une assiette nette constituée du montant des revenus d’activité indépendante à retenir pour le calcul de l’impôt sur le revenu (2) ;
 
-# – il est possible de ne demander à ce qu’aucune cotisation ou contribution, provisionnelle ou définitive, ne soit exigée pendant les douze premiers mois suivant le début de l’activité non salariée (3) ;
+- il est possible de ne demander à ce qu’aucune cotisation ou contribution, provisionnelle ou définitive, ne soit exigée pendant les douze premiers mois suivant le début de l’activité non salariée (3) ;
 
-# – un report de cotisation est accordé pour toute la période pendant laquelle ils perçoivent une indemnité journalière (4) ;
+- un report de cotisation est accordé pour toute la période pendant laquelle ils perçoivent une indemnité journalière (4) ;
 
-# – les cotisations sont dues annuellement et les taux fixés par décret (5).
+- les cotisations sont dues annuellement et les taux fixés par décret (5).
 
 # Pour les micro-entrepreneurs, les prestations sont calculées sur la base de leur chiffre d’affaires ou de leurs recettes après application de trois taux d’abattement (6).
 
 # L’innovation introduite à cet article consiste à distinguer nettement les taux de cotisations dues par les travailleurs indépendants « classiques » d’un côté, à savoir les artisans et commerçants, et les professions libérales, de l’autre.
 
-● Entre ces deux catégories, le nouvel article L. 621-1 du CSS tel que proposé par le 2° du I prévoit un « couloir » de taux dans lequel pourraient s’intégrer les éventuelles différences de taux entre les professions libérales d’une part et les artisans et commerçants d’autre part, ces derniers ayant toujours un taux de cotisation supérieur à celui applicable aux professions libérales. Ce « couloir » ne s’appliquerait que pour la fraction de revenus inférieure à un certain seuil défini par décret (cinq fois la valeur du PASS). Le 2° du I précise ainsi que ces taux sont égaux pour ce qui concerne les revenus supérieurs à ce seuil.
+- Entre ces deux catégories, le nouvel article L. 621-1 du CSS tel que proposé par le 2° du I prévoit un « couloir » de taux dans lequel pourraient s’intégrer les éventuelles différences de taux entre les professions libérales d’une part et les artisans et commerçants d’autre part, ces derniers ayant toujours un taux de cotisation supérieur à celui applicable aux professions libérales. Ce « couloir » ne s’appliquerait que pour la fraction de revenus inférieure à un certain seuil défini par décret (cinq fois la valeur du PASS). Le 2° du I précise ainsi que ces taux sont égaux pour ce qui concerne les revenus supérieurs à ce seuil.
 
 (1) Mentionnée au 4° de l’article L. 110-1 du code de commerce. (2) Article L. 131-6 du code de la sécurité sociale. (3) Article L. 131-6-1 du code de la sécurité sociale. (4) Article L. 131-6-1-1 du code de la sécurité sociale. (5) Article L. 131-6-2 du code de la sécurité sociale. (6) Article L. 613-7 du code de la sécurité sociale.
 
@@ -1005,7 +991,7 @@ Ces derniers sont en effet logiquement exclus des dispositifs mis en place pour 
 
 En effet, alors que ces deux catégories de travailleurs indépendants ont été intégrées, avec la réforme du régime social des indépendants, dans le même régime pour ce qui concerne l’assurance maladie, le Conseil constitutionnel ne permet qu’une divergence entre taux fondée sur des différences historiques. À ce titre, le 2° du I prévoit que cette différence de taux ne peut être comprise qu’entre 0,3 et 0,7 point sur l’ensemble des revenus.
 
-● À ce titre, en 2019, les artisans, commerçants et professions libérales (1), hors PAMC, qui étaient déjà actifs au 1er janvier sont obligatoirement affiliés à la SSTI pour les risques maladie (prestations en nature) et maternité. Depuis le 1er janvier 2020, la gestion de la population des travailleurs indépendants affiliée à l’assurance maladie est entièrement à la charge du régime général.
+- À ce titre, en 2019, les artisans, commerçants et professions libérales (1), hors PAMC, qui étaient déjà actifs au 1er janvier sont obligatoirement affiliés à la SSTI pour les risques maladie (prestations en nature) et maternité. Depuis le 1er janvier 2020, la gestion de la population des travailleurs indépendants affiliée à l’assurance maladie est entièrement à la charge du régime général.
 
 En ce qui concerne la différence minimale de 0,3 point, elle peut s’expliquer par une différence entre les artisans-commerçants et les professions libérales. Alors que la cotisation pour les indemnités journalières est comprise dans les cotisations maladie pour les artisans-commerçants, ce n’est pas le cas pour les professionnels libéraux, qui s’acquittent d’une cotisation spécifique de 0,3 % pour les revenus inférieurs à trois fois le montant du PASS. Ainsi, dans le cas où le taux de cotisations d’assurance maladie des artisans commerçants venait à être nul (2), alors ce taux serait, en prenant en compte les cotisations IJ pour les professions libérales, égal à celui de ces dernières (0,3 %). En effet, le Conseil constitutionnel avait clairement indiqué en 2017 qu’il peut être prévu une exonération totale de cotisations d’assurance maladie pour les travailleurs indépendants dont les revenus sont les plus faibles, dès lors ces cotisations ne financent pas de prestations en espèces. Or, étant donné que la cotisation pour les IJ a vocation à financer une prestation en espèces, le législateur ne saurait autoriser le pouvoir réglementaire à priver d’IJ une catégorie appartenant à un régime ayant un accès contributif à des IJ. La formulation retenue par le Gouvernement, avec cette limite basse de 0,3 point, permet de respecter une telle exigence.
 
@@ -1020,24 +1006,22 @@ de 2017 (1), que celle-ci « n’aboutisse pas à faire qu’une partie non nég
 
 Le sixième alinéa de l’article L. 621-1 du CSS tel que proposé par le 2° du I reprend les dispositions existantes selon lesquelles, s’agissant des travailleurs indépendants dont les revenus sont inférieurs à 40 % du PASS, ces derniers cotisent sur cette assiette minimale pour la couverture des prestations en espèces de l’assurance maladie. Les indemnités journalières correspondent en effet à une logique contributive, et une telle assiette minimale garantit des prestations d’un niveau suffisant pour assurer une prise en charge décente des travailleurs indépendants concernés.
 
-# ● En cohérence avec la nouvelle rédaction de l’article L. 621-1, le 3° du I supprime le premier alinéa de l’article L. 621-2 du même code (2).
+- En cohérence avec la nouvelle rédaction de l’article L. 621-1, le 3° du I supprime le premier alinéa de l’article L. 621-2 du même code (2).
 
-# ● Le a du 4° du I modifie en profondeur l’article L. 621-3 du même code, relatif à l’exonération de cotisations sociales susmentionnée.
+- Le a du 4° du I modifie en profondeur l’article L. 621-3 du même code, relatif à l’exonération de cotisations sociales susmentionnée.
 
 En ce sens, le a du 4° du I, outre des modifications d’ordre rédactionnel, permettrait d’insérer « les taux » plutôt qu’un taux unique en première phrase de l’article L. 621-3 du CSS qui modifie les modalités de plafonnement des exonérations par le pouvoir réglementaire. Le droit existant permet une réduction « dans la limite de 5 points ». Le droit proposé fixe un montant maximal de rémunération jusqu’auquel les exonérations pourraient s’appliquer, à 1,1 fois le montant du PASS. Ces réductions devraient également respecter les mêmes « règles d’encadrement » que celles mentionnées plus haut, c’est-à-dire l’impossibilité de faire diverger les taux effectifs, soit après l’application de la réduction, dans une proportion supérieure à un « couloir » situé entre 0,3 et 0,7 point. En outre, il est proposé, dans le même alinéa, que, pour les artisans et commerçants qui ont un revenu inférieur à un montant défini par décret, ce taux de cotisations (hors indemnités journalières) soit nul. Cela correspond à la possibilité pour le pouvoir réglementaire de supprimer l’ensemble des cotisations maladie à un niveau inférieur à 40 % du PASS (cf. infra).
 
-# ● D’après l’étude d’impact fournie par le Gouvernement, dans le cadre législatif tel que proposé par le présent article s’il venait à être adopté, plusieurs exonérations seraient définies par voie réglementaire :
+- D’après l’étude d’impact fournie par le Gouvernement, dans le cadre législatif tel que proposé par le présent article s’il venait à être adopté, plusieurs exonérations seraient définies par voie réglementaire :
 
-# – une baisse de la cotisation d’assurance maladie, en la supprimant jusqu’à 40 % du PASS (3) et en rendant son taux progressif entre 40 % et 60 % du PASS. Au-delà de 40 % du PASS, le taux augmenterait de 0 % à 4,5 % pour des revenus
-
-(1) Conseil constitutionnel, décision n° 2017-756 DC, 21 décembre 2017. (2) Celui-ci visait les professions libérales et les avocats, qui sont désormais visés dans le nouvel article L. 621-1 tel que proposé par le 2° du I. (3) Le SMIC 2022 équivaut à environ 38 % du PASS.
+- une baisse de la cotisation d’assurance maladie, en la supprimant jusqu’à 40 % du PASS (3) et en rendant son taux progressif entre 40 % et 60 % du PASS. Au-delà de 40 % du PASS, le taux augmenterait de 0 % à 4,5 % pour des revenus (1) Conseil constitutionnel, décision n° 2017-756 DC, 21 décembre 2017. (2) Celui-ci visait les professions libérales et les avocats, qui sont désormais visés dans le nouvel article L. 621-1 tel que proposé par le 2° du I. (3) Le SMIC 2022 équivaut à environ 38 % du PASS.
 
 <!-- p. 47 -->
 <!-- entete-page: — 47 — -->
 
 correspondant à 60 % (1) du PASS, soit l’équivalent du niveau actuel de cotisation. L’exonération totale de cotisations sociales pour les travailleurs indépendants dont les revenus sont les plus faibles ne s’oppose pas à la doctrine établie par le Conseil constitutionnel depuis 2017 (2) évoquée supra ;
 
-# – une baisse de la cotisation au titre des indemnités journalières, de 0,85 % à 0,50 % pour les artisans commerçants (3).
+- une baisse de la cotisation au titre des indemnités journalières, de 0,85 % à 0,50 % pour les artisans commerçants (3).
 
 <!-- tableau id=p047-t160 pages=47 -->
 – une baisse de la cotisation au titre des indemnités journalières, de 0,85 % à 0,50 % pour les artisans commerçants (3).
@@ -1055,19 +1039,19 @@ correspondant à 60 % (1) du PASS, soit l’équivalent du niveau actuel de coti
 
 Source : étude d’impact.
 
-● En ce qui concerne les personnes non salariées des professions agricoles, le II propose une modification de coordination entre le code rural et de la pêche maritime et le code de la sécurité sociale, pour garantir l’équivalence stricte du régime social entre cette catégorie de travailleurs indépendants et les professions libérales.
+- En ce qui concerne les personnes non salariées des professions agricoles, le II propose une modification de coordination entre le code rural et de la pêche maritime et le code de la sécurité sociale, pour garantir l’équivalence stricte du régime social entre cette catégorie de travailleurs indépendants et les professions libérales.
 
-# ● Pour tirer les conséquences de ces propositions d’évolution, le b du 4° du I, le 5° du I et le 6° du I procèdent à des ajustements rédactionnels.
+- Pour tirer les conséquences de ces propositions d’évolution, le b du 4° du I, le 5° du I et le 6° du I procèdent à des ajustements rédactionnels.
 
-# ● Enfin, le III organise l’entrée en vigueur différée entre :
+- Enfin, le III organise l’entrée en vigueur différée entre :
 
-# – les travailleurs indépendants « classiques », pour qui le nouveau calcul des cotisations entrera en vigueur au titre des cotisations dues sur l’année 2022, qui feront l’objet d’une régularisation au cours de l’année 2023 ;
+- les travailleurs indépendants « classiques », pour qui le nouveau calcul des cotisations entrera en vigueur au titre des cotisations dues sur l’année 2022, qui feront l’objet d’une régularisation au cours de l’année 2023 ;
 
-# – les micro-entrepreneurs, pour qui ce nouveau calcul entrerait en vigueur à partir du 1er octobre 2022, sur la base leurs déclarations de chiffre d’affaires sur une base mensuelle (automatiquement) ou trimestrielle mois (sur demande).
+- les micro-entrepreneurs, pour qui ce nouveau calcul entrerait en vigueur à partir du 1er octobre 2022, sur la base leurs déclarations de chiffre d’affaires sur une base mensuelle (automatiquement) ou trimestrielle mois (sur demande).
 
 ### B. DE NOUVELLES GARANTIES POUR LES MICRO-ENTREPRENEURS
 
-# ● Le I traite de la situation des micro-entrepreneurs en proposant de modifier l’article L. 613-7 du code de la sécurité sociale.
+- Le I traite de la situation des micro-entrepreneurs en proposant de modifier l’article L. 613-7 du code de la sécurité sociale.
 
 Le a du 1° du I propose d’abord d’une modification d’ordre rédactionnel, en définissant un taux « effectif global » plutôt qu’un taux seulement « global » pour lequel les cotisations des micro-entrepreneurs doivent être d’un niveau équivalent à celui des autres travailleurs indépendants, étant donné qu’il est fait mention, à la même phrase du premier alinéa de l’article L. 613-7 du CSS, d’un « taux global ». Ce même a du 1° du I opère également une simplification légistique au premier alinéa de l’article L. 613-7 du CSS, au sujet de la distinction des taux entre les micro-entrepreneurs et les autres travailleurs indépendants.
 
@@ -1118,15 +1102,15 @@ Aux termes de l’article L. 3312-1 du code du travail, l’intéressement est u
 
 ### A. UN DISPOSITIF MIS EN PLACE PAR ACCORD D’ENTREPRISE OU DÉCISION UNILATÉRALE DE L’EMPLOYEUR
 
-● La mise en place d’un dispositif d’intéressement suppose la conclusion d’un « accord d’intéressement » pour une durée comprise entre un an et trois ans (alors qu’elle était fixée à trois ans avant l’entrée en vigueur de la loi du 7 décembre 2020, dite loi ASAP (1)), selon l’une des modalités énoncées au I de l’article L. 3312-5 du code du travail. Ainsi, cela peut se faire :
+- La mise en place d’un dispositif d’intéressement suppose la conclusion d’un « accord d’intéressement » pour une durée comprise entre un an et trois ans (alors qu’elle était fixée à trois ans avant l’entrée en vigueur de la loi du 7 décembre 2020, dite loi ASAP (1)), selon l’une des modalités énoncées au I de l’article L. 3312-5 du code du travail. Ainsi, cela peut se faire :
 
-# – par convention ou accord collectif de travail ;
+- par convention ou accord collectif de travail ;
 
-# – par accord entre l’employeur et les représentants d’organisations syndicales représentatives dans l’entreprise ;
+- par accord entre l’employeur et les représentants d’organisations syndicales représentatives dans l’entreprise ;
 
-# – par accord conclu au sein du comité social et économique (CSE) (2) ;
+- par accord conclu au sein du comité social et économique (CSE) (2) ;
 
-# – à la suite de la ratification, à la majorité des deux tiers du personnel, d’un projet d’accord proposé par l’employeur (3).
+- à la suite de la ratification, à la majorité des deux tiers du personnel, d’un projet d’accord proposé par l’employeur (3).
 
 L’accord peut prévoir son renouvellement par tacite reconduction pour une durée égale à la durée initiale dès lors qu’aucune demande de renégociation n’est présentée par l’une des parties habilitées (4) dans les trois mois précédant la date d’échéance dudit accord.
 
@@ -1165,7 +1149,7 @@ En outre, depuis la loi du 17 juin 2020 (2), l’employeur d’une entreprise de
 
 Selon ses promoteurs, la réforme portée par cette loi devait produire deux types d’effets : favoriser la reprise économique à court terme en soutenant le pouvoir d’achat des salariés, d’une part ; faciliter l’accès des personnels des très petites entreprises à l’épargne salariale et œuvrer de ce fait à une répartition plus équilibrée des fruits des performances économiques de ces dernières, d’autre part.
 
-● L’accord d’intéressement, la décision unilatérale ou le document unilatéral d’adhésion à un accord-type de branche doit être déposé auprès de l’autorité administrative – sur la plateforme TéléAccords du ministère du travail – dans un délai de quinze jours à compter du premier jour de la deuxième moitié de la période de calcul suivant la date de sa prise d’effet (3). L’autorité administrative, chargée d’opérer un contrôle de forme (complétude du dossier et validité des modalités de négociation), dispose d’un délai d’un mois pour délivrer un récépissé de dépôt d’un accord valablement conclu (4). À défaut de demande de pièces complémentaires ou d’observations formulées dans ce délai, l’accord est réputé valablement conclu (5).
+- L’accord d’intéressement, la décision unilatérale ou le document unilatéral d’adhésion à un accord-type de branche doit être déposé auprès de l’autorité administrative – sur la plateforme TéléAccords du ministère du travail – dans un délai de quinze jours à compter du premier jour de la deuxième moitié de la période de calcul suivant la date de sa prise d’effet (3). L’autorité administrative, chargée d’opérer un contrôle de forme (complétude du dossier et validité des modalités de négociation), dispose d’un délai d’un mois pour délivrer un récépissé de dépôt d’un accord valablement conclu (4). À défaut de demande de pièces complémentaires ou d’observations formulées dans ce délai, l’accord est réputé valablement conclu (5).
 
 (1) L’accord de branche doit être agréé par le ministère du travail. (2) Loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d’autres mesures urgentes ainsi qu’au retrait du Royaume-Uni de l’Union européenne. (3) Articles L. 3313-3 et D. 3313-1 du code du travail. (4) Le contrôle est opéré par les directions départementales de l’économie, de l’emploi, du travail et des solidarités (DDETS). (5) Articles L. 3345-2 et D. 3345-5 du code du travail.
 
@@ -1178,7 +1162,7 @@ L’entreprise qui applique un accord de branche d’intéressement se trouve da
 
 ### B. UN DISPOSITIF QUI BÉNÉFICIE À TOUS LES SALARIÉS DE L’ENTREPRISE
 
-● L’intéressement doit bénéficier à tous les salariés compris dans le champ de l’accord qui en définit les modalités de mise en œuvre, en application de l’article L. 3342-1 du code du travail, sous réserve éventuellement que ces derniers disposent d’une ancienneté suffisante dans l’entreprise, laquelle ne peut excéder trois mois (4).
+- L’intéressement doit bénéficier à tous les salariés compris dans le champ de l’accord qui en définit les modalités de mise en œuvre, en application de l’article L. 3342-1 du code du travail, sous réserve éventuellement que ces derniers disposent d’une ancienneté suffisante dans l’entreprise, laquelle ne peut excéder trois mois (4).
 
 (1) Articles L. 3345-2 et D. 3345-5 du code du travail. (2) Article L. 3312-8 du code du travail. (3) Article L. 3345-4 du code du travail. (4) L’article L. 3342-1 du code du travail précise notamment que, « [p]our la détermination de l’ancienneté éventuellement requise, sont pris en compte tous les contrats de travail exécutés au cours de la période de calcul et des douze mois qui la précèdent ».
 
@@ -1187,13 +1171,13 @@ L’entreprise qui applique un accord de branche d’intéressement se trouve da
 
 À l’inverse, il ne bénéficie pas, en principe, aux dirigeants de société. Mais la règle connaît une exception. En effet, l’accord d’intéressement peut prévoir, en ce qui concerne les entreprises qui emploient 1 à 249 salariés, que le dispositif profite également au chef d’entreprise ou, s’il s’agit de personnes morales, au président, directeur général, gérant ou membres du directoire, ou encore au conjoint ou partenaire lié par un pacte civil de solidarité du chef d’entreprise s’il a le statut de conjoint collaborateur ou de conjoint associé mentionné à l’article L. 121-4 du code de commerce ou à l’article L. 321-5 du code rural et de la pêche maritime (1).
 
-● La répartition de l’intéressement entre les bénéficiaires se fait suivant les critères énoncés à l’article L. 3314-5 du code du travail : elle peut être uniforme, proportionnelle à la durée de présence dans l’entreprise au cours de l’exercice ou proportionnelle aux salaires, ces critères étant susceptibles d’être cumulativement retenus par l’accord.
+- La répartition de l’intéressement entre les bénéficiaires se fait suivant les critères énoncés à l’article L. 3314-5 du code du travail : elle peut être uniforme, proportionnelle à la durée de présence dans l’entreprise au cours de l’exercice ou proportionnelle aux salaires, ces critères étant susceptibles d’être cumulativement retenus par l’accord.
 
 En tout état de cause, et conformément à l’article L. 3314-8 du même code, le montant global des primes distribuées ne doit pas dépasser annuellement 20 % du total des salaires bruts versés au personnel de l’entreprise. Quant au montant des primes distribuées à une même personne, il ne peut excéder, au titre d’un exercice, une somme égale aux trois quarts du montant du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale.
 
 ### C. UN DISPOSITIF CARACTÉRISÉ PAR UN RÉGIME D’EXONÉRATIONS FISCALES ET SOCIALES INCITATIF
 
-● Les sommes versées au titre de l’intéressement n’ont pas, aux termes de l’article L. 3312-4 du code du travail, le caractère d’éléments de salaire pour l’application de la législation du travail. Elles ne peuvent se substituer à aucun des éléments de rémunération en vigueur dans l’entreprise ou qui deviennent obligatoires en vertu de dispositions légales ou de clauses contractuelles.
+- Les sommes versées au titre de l’intéressement n’ont pas, aux termes de l’article L. 3312-4 du code du travail, le caractère d’éléments de salaire pour l’application de la législation du travail. Elles ne peuvent se substituer à aucun des éléments de rémunération en vigueur dans l’entreprise ou qui deviennent obligatoires en vertu de dispositions légales ou de clauses contractuelles.
 
 # Elles sont exclues des assiettes des cotisations de sécurité sociale (2) et sont exonérées d’un certain nombre d’autres cotisations et prélèvements assis sur les mêmes assiettes (3).
 
@@ -1206,7 +1190,7 @@ Ces sommes ne sont pas non plus soumises au forfait social dans les entreprises 
 
 # L’intéressement est soumis à la contribution sociale généralisée (CSG) et à la contribution pour le remboursement de la dette sociale (CRDS) (1) ainsi que, le cas échéant, à la taxe sur les salaires (2).
 
-● Par ailleurs, les entreprises qui mettent en œuvre un dispositif d’intéressement peuvent déduire des bases retenues pour l’assiette de l’impôt sur les sociétés ou de l’impôt sur le revenu le montant des sommes versées en espèces aux bénéficiaires (3).
+- Par ailleurs, les entreprises qui mettent en œuvre un dispositif d’intéressement peuvent déduire des bases retenues pour l’assiette de l’impôt sur les sociétés ou de l’impôt sur le revenu le montant des sommes versées en espèces aux bénéficiaires (3).
 
 Ces sommes sont, en revanche, soumises à l’impôt sur le revenu pour les salariés (et autres bénéficiaires) sauf si elles sont versées sur un plan d’épargne, auquel cas elles en sont exonérées dans la limite d’un montant égal aux trois quarts du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale (30 852 euros en 2022) (4).
 
@@ -1296,9 +1280,9 @@ Champ : ensemble des entreprises privées hors agriculture, particuliers employe
 
 Le présent article traduit la volonté du Gouvernement d’accentuer l’effort réalisé au cours des cinq dernières années en faveur de la simplification et de l’assouplissement du cadre juridique de l’intéressement dans la perspective de sa plus grande diffusion, en particulier dans les entreprises de moins de 50 salariés, dans lesquelles elle est freinée par la négociation obligatoire.
 
-● Le I apporte à l’article L. 3312-2 du code du travail la précision bienvenue, suggérée par le Conseil d’État (1), selon laquelle l’intéressement collectif des salariés pourra être institué non seulement par voie d’accord – ce qu’énonce d’ores et déjà le texte – mais aussi par décision unilatérale de l’employeur à la condition que, dans un cas comme dans l’autre, l’entreprise satisfasse à ses obligations en matière de représentation du personnel.
+- Le I apporte à l’article L. 3312-2 du code du travail la précision bienvenue, suggérée par le Conseil d’État (1), selon laquelle l’intéressement collectif des salariés pourra être institué non seulement par voie d’accord – ce qu’énonce d’ores et déjà le texte – mais aussi par décision unilatérale de l’employeur à la condition que, dans un cas comme dans l’autre, l’entreprise satisfasse à ses obligations en matière de représentation du personnel.
 
-# ● Le II effectue plusieurs modifications à l’article L. 3312-5 du même code, qui définit les modalités de mise en œuvre de l’intéressement.
+- Le II effectue plusieurs modifications à l’article L. 3312-5 du même code, qui définit les modalités de mise en œuvre de l’intéressement.
 
 Le 1°, qui modifie le I de cet article, prévoit que l’accord d’intéressement pourra désormais être conclu pour une durée comprise entre un an et cinq ans, et non plus trois ans, afin que l’entreprise puisse opter « pour la durée la plus adaptée à [sa] situation » (2) et que soient mieux pris en compte, par exemple, les objectifs pluriannuels qui seraient les siens (a du 1°).
 
@@ -1326,9 +1310,9 @@ Le 2°, qui réécrit intégralement le II du même article, ouvre l’accès au
 
 Enfin, gage supplémentaire d’assouplissement du cadre juridique, il pourra être reconduit par décision unilatérale de l’employeur et non plus par accord conclu au terme d’une négociation, cette seconde solution apparaissant peu adaptée à la réalité du terrain.
 
-● Le III modifie l’article L. 3312-6 du code du travail pour prévoir, par cohérence avec la rédaction proposée à l’article L. 3312-5, que l’accord d’intéressement de projet pourra produire ses effets pour une durée maximale de cinq ans, contre trois ans à l’heure actuelle.
+- Le III modifie l’article L. 3312-6 du code du travail pour prévoir, par cohérence avec la rédaction proposée à l’article L. 3312-5, que l’accord d’intéressement de projet pourra produire ses effets pour une durée maximale de cinq ans, contre trois ans à l’heure actuelle.
 
-● Le IV complète l’article L. 3313-3 du même code aux fins, là encore, d’encourager la conclusion d’accords d’intéressement par la simplification des normes applicables. À cet effet, le 2° renvoie à un décret en Conseil d’État le soin de fixer les conditions dans lesquelles les exonérations fiscales et sociales seront réputées acquises pour la durée de l’accord dès lors que celui-ci aura été rédigé selon « une procédure dématérialisée permettant de vérifier préalablement sa conformité aux dispositions en vigueur » et qu’il aura été déposé suivant les prescriptions réglementaires (1). Ces exonérations ne sont pour le moment réputées acquises, pour l’exercice en cours, qu’en l’absence d’observation des organismes compétents (URSSAF notamment) au terme d’un délai de trois mois et, pour les exercices ultérieurs, qu’au terme d’un délai supplémentaire de deux mois.
+- Le IV complète l’article L. 3313-3 du même code aux fins, là encore, d’encourager la conclusion d’accords d’intéressement par la simplification des normes applicables. À cet effet, le 2° renvoie à un décret en Conseil d’État le soin de fixer les conditions dans lesquelles les exonérations fiscales et sociales seront réputées acquises pour la durée de l’accord dès lors que celui-ci aura été rédigé selon « une procédure dématérialisée permettant de vérifier préalablement sa conformité aux dispositions en vigueur » et qu’il aura été déposé suivant les prescriptions réglementaires (1). Ces exonérations ne sont pour le moment réputées acquises, pour l’exercice en cours, qu’en l’absence d’observation des organismes compétents (URSSAF notamment) au terme d’un délai de trois mois et, pour les exercices ultérieurs, qu’au terme d’un délai supplémentaire de deux mois.
 
 Ce nouveau dispositif, qui s’appliquera indifféremment en cas d’accord ou de décision unilatérale, devrait avoir pour effet de faciliter la mise en œuvre de l’intéressement dans les entreprises les moins susceptibles de disposer d’une expertise juridique (interne ou non).
 
@@ -1341,11 +1325,11 @@ Il n’aura pas d’incidence, à tout le moins dans l’immédiat, sur les fina
 <!-- p. 61 -->
 <!-- entete-page: — 61 — -->
 
-● Le V procède à une réécriture complète de l’article L. 3345-2 du code du travail dans la perspective d’une simplification de la procédure de contrôle par l’autorité administrative des accords d’intéressement et de participation ainsi que des règlements de plans d’épargne salariale.
+- Le V procède à une réécriture complète de l’article L. 3345-2 du code du travail dans la perspective d’une simplification de la procédure de contrôle par l’autorité administrative des accords d’intéressement et de participation ainsi que des règlements de plans d’épargne salariale.
 
 Dorénavant, les organismes de recouvrement des cotisations sociales (URSSAF, CGSS et CMSA) pourront, dans un délai fixé par décret qui n’excédera pas trois mois à compter du dépôt de l’accord ou du règlement auprès de l’autorité administrative, « demander le retrait ou la modification des clauses contraires aux dispositions légales, à l’exception des règles relatives aux modalités de dénonciation et de révision des accords », sans qu’il soit nécessaire que ladite autorité ait préalablement examiné la validité de l’accord ou du règlement dans le délai d’un mois, la pertinence de cette étape ne paraissant pas avérée. Sa suppression aura donc pour effet de réduire la durée globale du processus de mise en place d’un régime d’intéressement et d’alléger, en parallèle, la charge de travail de l’administration.
 
-● Le VI précise que les dispositions des IV et V s’appliqueront aux accords et règlements déposés auprès de l’autorité administrative à compter du 1er janvier 2023, le caractère différé de cette entrée en vigueur étant justifié par la nécessaire mise à jour des systèmes informatiques.
+- Le VI précise que les dispositions des IV et V s’appliqueront aux accords et règlements déposés auprès de l’autorité administrative à compter du 1er janvier 2023, le caractère différé de cette entrée en vigueur étant justifié par la nécessaire mise à jour des systèmes informatiques.
 
 # Les autres dispositions entreront en vigueur immédiatement.
 
@@ -1376,7 +1360,7 @@ Cette évolution a pour objectif d’inciter toutes les branches à signer des a
 
 ### 1. La nécessité de restructurer le paysage conventionnel en branches fortes
 
-● Aux termes de l’article L. 2232-5-1 du code du travail, la branche a pour mission, d’une part, de définir les conditions d’emploi et de travail des salariés ainsi que les garanties qui leur sont applicables dans les domaines de leur ressort (1) et, d’autre part, de réguler la concurrence entre les entreprises relevant de son champ.
+- Aux termes de l’article L. 2232-5-1 du code du travail, la branche a pour mission, d’une part, de définir les conditions d’emploi et de travail des salariés ainsi que les garanties qui leur sont applicables dans les domaines de leur ressort (1) et, d’autre part, de réguler la concurrence entre les entreprises relevant de son champ.
 
 # La réduction du nombre de branches, qui étaient au nombre de 700 au milieu des années 2010, vise à leur permettre d’exercer pleinement ces compétences dont le contour a été clarifié, notamment par l’ordonnance du 22 septembre 2017 (2).
 
@@ -1389,7 +1373,7 @@ Selon le ministère du travail, il existe, en effet, une corrélation importante
 
 # des branches de plus de 10 000 salariés avaient une activité conventionnelle régulière (1).
 
-● La nécessité de constituer des branches fortes aux moyens techniques, humains et financiers adéquats pour assurer leurs missions s’est logiquement traduite par la fixation d’objectifs de réduction de leur nombre et la mise en place d’outils de restructuration à la main du Gouvernement.
+- La nécessité de constituer des branches fortes aux moyens techniques, humains et financiers adéquats pour assurer leurs missions s’est logiquement traduite par la fixation d’objectifs de réduction de leur nombre et la mise en place d’outils de restructuration à la main du Gouvernement.
 
 # La loi du 5 mars 2014 (2) a confié à l’État les moyens d’inciter et de procéder à des restructurations au travers de différents dispositifs, au nombre desquels figure la possibilité de fusionner deux branches.
 
@@ -1397,7 +1381,7 @@ Codifié à l’article L. 2261-32 du code du travail, cet outil permet au minis
 
 ### 2. La faculté du ministre du travail d’engager la fusion de branches
 
-● Après une réforme limitée du dispositif par la loi du 17 août 2015 (3), le mécanisme de fusion de branches a été redéfini par l’article 25 de la loi du 8 août 2016 (4) afin d’accélérer le rythme et l’ampleur de la restructuration du paysage conventionnel, l’objectif énoncé dans la loi étant d’aboutir à environ deux cents branches professionnelles.
+- Après une réforme limitée du dispositif par la loi du 17 août 2015 (3), le mécanisme de fusion de branches a été redéfini par l’article 25 de la loi du 8 août 2016 (4) afin d’accélérer le rythme et l’ampleur de la restructuration du paysage conventionnel, l’objectif énoncé dans la loi étant d’aboutir à environ deux cents branches professionnelles.
 
 # Aux termes du I de l’article L. 2261-32 du code du travail, la fusion peut désormais intervenir, eu égard à l’intérêt général attaché à la restructuration des branches professionnelles, dès lors que la branche se caractérise soit :
 
@@ -1418,7 +1402,7 @@ Codifié à l’article L. 2261-32 du code du travail, cet outil permet au minis
 
 # 6° par son incapacité à assurer effectivement la plénitude de ses compétences en matière de formation professionnelle et d’apprentissage (1).
 
-● Près de six ans après le vote de la loi du 8 août 2016, l’objectif de restructuration du paysage conventionnel semble être atteint ou en passe de l’être. Alors que le ministère du travail recensait en 2015 près de 700 branches dans le régime général, le nombre de branches s’établit aujourd’hui à moins de 250 grâce à la restructuration de plus de 450 d’entre elles (2). Une quarantaine de branches ont été rattachées par un arrêté de fusion.
+- Près de six ans après le vote de la loi du 8 août 2016, l’objectif de restructuration du paysage conventionnel semble être atteint ou en passe de l’être. Alors que le ministère du travail recensait en 2015 près de 700 branches dans le régime général, le nombre de branches s’établit aujourd’hui à moins de 250 grâce à la restructuration de plus de 450 d’entre elles (2). Une quarantaine de branches ont été rattachées par un arrêté de fusion.
 
 ### B. LA FAIBLE ACTIVITÉ CONVENTIONNELLE QUI PERSISTE DANS CERTAINES BRANCHES PÈSE SUR LA PROGRESSION SALARIALE DES EMPLOYÉS LES MOINS QUALIFIÉS
 
@@ -1441,7 +1425,7 @@ En l’absence d’une nouvelle négociation de branche, un certain nombre de sa
 
 ### 2. Le retour de l’inflation aggrave ce constat et rend nécessaires des négociations régulières sur les salaires
 
-● Malgré le contexte de faible inflation des dernières années, qui ont connu une progression modérée et régulière du SMIC (1), un certain nombre de branches ne disposaient pas d’une grille salariale dans laquelle le niveau du premier coefficient était conforme au SMIC, traduisant une carence d’accords régulièrement négociés sur ce thème.
+- Malgré le contexte de faible inflation des dernières années, qui ont connu une progression modérée et régulière du SMIC (1), un certain nombre de branches ne disposaient pas d’une grille salariale dans laquelle le niveau du premier coefficient était conforme au SMIC, traduisant une carence d’accords régulièrement négociés sur ce thème.
 
 # Ainsi, au 31 décembre 2020, 134 des 171 branches du régime général dont l’effectif est supérieur à 5 000 salariés, soit 78 % d’entre elles, avaient conclu un accord prévoyant un premier coefficient au moins au niveau du SMIC.
 
@@ -1449,7 +1433,7 @@ En l’absence d’une nouvelle négociation de branche, un certain nombre de sa
 
 # En juin 2021, 74 % des branches suivies présentaient une grille salariale comportant au moins le premier coefficient supérieur au SMIC (3).
 
-● Avec l’augmentation substantielle du taux d’inflation (4), et corrélativement du niveau du SMIC, le nombre de branches dans lesquelles le premier coefficient est inférieur au SMIC est désormais majoritaire, conduisant un grand nombre de salariés à subir le phénomène de « plancher collant » (5) dans leur progression salariale.
+- Avec l’augmentation substantielle du taux d’inflation (4), et corrélativement du niveau du SMIC, le nombre de branches dans lesquelles le premier coefficient est inférieur au SMIC est désormais majoritaire, conduisant un grand nombre de salariés à subir le phénomène de « plancher collant » (5) dans leur progression salariale.
 
 # Immédiatement après la revalorisation du SMIC en date du 1er mai 2022, portant à 3,5 % son augmentation sur l’année en cours, 146 des 171 branches de plus de 5 000 salariés comportaient ainsi au moins un coefficient de rémunération
 
@@ -1525,11 +1509,11 @@ Par l’ampleur inédite de son périmètre (pensions de retraites, prestations 
 
 ### A. EN PRINCIPE, LES PRESTATIONS SOCIALES FONT L’OBJET D’UNE REVALORISATION ANNUELLE AFIN DE TENIR COMPTE DU TAUX D’INFLATION CONSTATÉ
 
-● Depuis le 1er janvier 2016, l’article L. 161-25 du code de la sécurité sociale prévoit un principe général de revalorisation annuelle des prestations sociales. Avant cette date, les montants des prestations étaient révisés à des dates différentes et selon des règles variables pour chacun des dispositifs.
+- Depuis le 1er janvier 2016, l’article L. 161-25 du code de la sécurité sociale prévoit un principe général de revalorisation annuelle des prestations sociales. Avant cette date, les montants des prestations étaient révisés à des dates différentes et selon des règles variables pour chacun des dispositifs.
 
 Les modalités de revalorisation des droits et prestations ont été unifiées par l’article 67 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 s’agissant des prestations financées par l’État et les collectivités territoriales et par l’article 89 de la loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016 s’agissant des prestations financées par les organismes de sécurité sociale.
 
-# ● Les dates de mise en œuvre de ces revalorisations ont été harmonisées pour plus de simplicité :
+- Les dates de mise en œuvre de ces revalorisations ont été harmonisées pour plus de simplicité :
 
 - Les pensions de retraite, et certaines prestations sociales assimilées (comme l’allocation de solidarité aux personnes âgées – ASPA – et l’allocation de veuvage) sont revalorisées le 1er janvier de chaque année en application de l’article L. 161-23-1 du code de la sécurité sociale dans sa rédaction résultant de la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
 
@@ -1544,32 +1528,32 @@ Dans un objectif de clarification, la loi de financement de la sécurité social
 <!-- p. 70 -->
 <!-- entete-page: — 70 — -->
 
-● Le législateur a également simplifié le mode de calcul de la revalorisation du montant des droits et prestations, lequel se fonde désormais sur un coefficient égal à l’évolution de la moyenne annuelle des prix à la consommation, hors tabac, constatée sur les douze derniers indices mensuels de ces prix publiés par l’Institut national de la statistique et des études économiques (INSEE).
+- Le législateur a également simplifié le mode de calcul de la revalorisation du montant des droits et prestations, lequel se fonde désormais sur un coefficient égal à l’évolution de la moyenne annuelle des prix à la consommation, hors tabac, constatée sur les douze derniers indices mensuels de ces prix publiés par l’Institut national de la statistique et des études économiques (INSEE).
 
 Ce mode de calcul basé sur l’inflation constatée ex post présente l’avantage de ne pas nécessiter de mécanisme correctif, à la différence d’un mode de calcul fondé sur des taux prévisionnels d’inflation. Le second alinéa de l’article L. 161-25 du code de la sécurité sociale permet en outre d’exclure toute baisse des prestations lorsque l’inflation est négative assurant par un « effet cliquet » que le niveau des prestations concernées ne baisse pas.
 
 Ainsi, en cas d’inflation négative, le coefficient de revalorisation est automatiquement porté à un. Dans cette hypothèse, les allocataires des prestations bénéficient d’une amélioration de pouvoir d’achat, le montant desdites prestations augmentant en termes réels – c’est-à-dire corrigé de l’inflation.
 
-● En application de ce mécanisme, les pensions de retraite et les prestations assimilées ont été revalorisées de 1,1 % le 1er janvier 2022, tandis que les autres prestations sociales et les prestations familiales ont été revalorisées de 1,8 % le 1er avril 2022
+- En application de ce mécanisme, les pensions de retraite et les prestations assimilées ont été revalorisées de 1,1 % le 1er janvier 2022, tandis que les autres prestations sociales et les prestations familiales ont été revalorisées de 1,8 % le 1er avril 2022
 
 ### B. LE MÉCANISME DE DROIT COMMUN N’EXCLUT PAS LA POSSIBILITÉ D’Y DÉROGER PAR DES MESURES CONJONCTURELLES
 
-● Aucun principe de valeur constitutionnelle ou conventionnelle ne contraint le législateur à prévoir la revalorisation automatique des prestations sociales. Le mécanisme de droit commun prévu à l’article L. 161-25 du code de la sécurité sociale n’exclut donc pas la possibilité pour le législateur d’y déroger, notamment en fonction du contexte macroéconomique, ni de prévoir des revalorisations différenciées.
+- Aucun principe de valeur constitutionnelle ou conventionnelle ne contraint le législateur à prévoir la revalorisation automatique des prestations sociales. Le mécanisme de droit commun prévu à l’article L. 161-25 du code de la sécurité sociale n’exclut donc pas la possibilité pour le législateur d’y déroger, notamment en fonction du contexte macroéconomique, ni de prévoir des revalorisations différenciées.
 
 La situation s’est produite à plusieurs reprises sous le précédent quinquennat. Dans un objectif de maîtrise des dépenses publiques liées à un contexte budgétaire défavorable, les lois de finances et de financement de la sécurité sociale pour 2019 et 2020 ont maîtrisé la revalorisation des montants et plafonds des prestations sociales à hauteur de 0,3 %, soit un niveau inférieur à l’évolution de l’indice des prix à la consommation constatée en 2018 (+ 1,6 %) et en 2019 (+ 1 %).
 
-# ● Afin de préserver le pouvoir d’achat des ménages les plus modestes, plusieurs prestations ont toutefois été exclues totalement ou partiellement du champ de cette mesure pour être revalorisées au niveau de l’inflation :
+- Afin de préserver le pouvoir d’achat des ménages les plus modestes, plusieurs prestations ont toutefois été exclues totalement ou partiellement du champ de cette mesure pour être revalorisées au niveau de l’inflation :
 
 <!-- p. 71 -->
 <!-- entete-page: — 71 — -->
 
 - la loi de financement de la sécurité sociale pour 2020 a exclu du champ d’application de la revalorisation maîtrisée, pour l’année 2020, les pensions de retraite et d’invalidité des assurés dont le montant total est inférieur ou égal à 2 000 euros bruts par mois – soit 77 % des pensionnés, représentant 14 millions de personnes selon l’étude d’impact –, les majorations de pensions de retraite afférentes auxdites pensions (minimum contributif, majoration pour conjoint à charge et pension majorée de référence des exploitants agricole) et l’allocation de veuvage ;
 
-# – le montant minimal de pension de réversion mentionné au deuxième alinéa de l’article L. 351-3 du code de la sécurité sociale ;
+- le montant minimal de pension de réversion mentionné au deuxième alinéa de l’article L. 351-3 du code de la sécurité sociale ;
 
 - certaines prestations de solidarité, en particulier les minima sociaux : le revenu de solidarité active (RSA), l’allocation de solidarité spécifique, l’allocation de solidarité aux personnes âgées, l’allocation temporaire d’attente, l’aide à la réinsertion familiale et sociale des anciens migrants, la prestation transitoire de solidarité, l’allocation supplémentaire d’invalidité.
 
-● À l’inverse, conformément aux engagements du Président de la République et de la majorité, plusieurs prestations sociales ont fait l’objet d’une revalorisation exceptionnellement supérieure à l’inflation cumulée sur le précédent quinquennat, traduisant une volonté d’accroître le pouvoir d’achat des ménages concernés :
+- À l’inverse, conformément aux engagements du Président de la République et de la majorité, plusieurs prestations sociales ont fait l’objet d’une revalorisation exceptionnellement supérieure à l’inflation cumulée sur le précédent quinquennat, traduisant une volonté d’accroître le pouvoir d’achat des ménages concernés :
 
 - L’allocation de solidarité aux personnes âgées (ASPA) a fait l’objet d’une revalorisation exceptionnelle entamée dès 2018. Son montant mensuel pour un allocataire est ainsi progressivement passé de 803,20 euros au 1er janvier 2017 à 916,78 euros au 1er janvier 2022, soit une augmentation de 14,1 % ;
 
@@ -1582,11 +1566,11 @@ Si l’on tient compte de l’évolution de l’indice des prix à la consommati
 
 ### C. L’ACCÉLÉRATION HISTORIQUE DE L’INFLATION PLAIDE POUR DES MESURES D’URGENCE EXCEPTIONNELLES
 
-# ● Le mécanisme de revalorisation annuelle des pensions et des prestations sociales, entré en vigueur le 1er janvier 2016, a été conçu dans une période de relative stabilité économique et de faible inflation.
+- Le mécanisme de revalorisation annuelle des pensions et des prestations sociales, entré en vigueur le 1er janvier 2016, a été conçu dans une période de relative stabilité économique et de faible inflation.
 
 # En effet, depuis les années 1990, le taux d’inflation se caractérise par son niveau historiquement bas et sa stabilité. Oscillant généralement entre 0 % et 2 %, il n’a jamais dépassé les 3 % depuis 1991 en variation annuelle (1).
 
-# ● Or, après une baisse continue depuis l’été 2018, force est de constater que l’inflation connaît un regain depuis 2021, lequel s’est fortement accéléré au premier semestre 2022.
+- Or, après une baisse continue depuis l’été 2018, force est de constater que l’inflation connaît un regain depuis 2021, lequel s’est fortement accéléré au premier semestre 2022.
 
 Selon les prévisions de l’INSEE, les prix à la consommation augmenteraient de 5,8 % entre juin 2021 et juin 2022. Le taux d’inflation est particulièrement spectaculaire s’agissant des prix de l’énergie, lesquels sont en hausse de 33,1 % en un an, ce qui en fait le principal facteur de l’inflation. Les produits alimentaires sont également concernés puisque leurs prix augmentent de 5,8 % sur la même période. Dans sa note de conjoncture publiée le 24 juin dernier, l’INSEE prévoit une inflation moyenne de 5,5 % en 2022.
 
@@ -1623,19 +1607,17 @@ Note de lecture : l’indice des prix à la consommation hors tabac a évolué d
 
 - la réouverture de l’économie après les périodes de restrictions liées à l’épidémie de covid-19, qui se caractérise par une forte reprise de la consommation dans un contexte où les entreprises rétablissent peu à peu leurs chaînes d’approvisionnement ;
 
-# – l’augmentation des prix de l’énergie – en particulier du pétrole, du gaz et de l’électricité – liée à la reprise économique, mais aussi à la faiblesse des stocks ;
+- l’augmentation des prix de l’énergie – en particulier du pétrole, du gaz et de l’électricité – liée à la reprise économique, mais aussi à la faiblesse des stocks ;
 
-# – l’invasion de l’Ukraine par la Russie qui, depuis le 24 février 2022, exerce une pression sur les prix, en particulier ceux des denrées alimentaires et de l’énergie.
+- l’invasion de l’Ukraine par la Russie qui, depuis le 24 février 2022, exerce une pression sur les prix, en particulier ceux des denrées alimentaires et de l’énergie.
 
-● Particulièrement vertueux en période de stabilité économique, le mécanisme de revalorisation annuelle des pensions et prestations sociales présente des limites en cas de forte inflation. Le décalage d’un an entre l’évolution des prix et l’accroissement des ressources des retraités et des bénéficiaires de prestations sociales ne leur permet en effet pas de pourvoir à leurs besoins courants lorsque les prix augmentent rapidement.
+- Particulièrement vertueux en période de stabilité économique, le mécanisme de revalorisation annuelle des pensions et prestations sociales présente des limites en cas de forte inflation. Le décalage d’un an entre l’évolution des prix et l’accroissement des ressources des retraités et des bénéficiaires de prestations sociales ne leur permet en effet pas de pourvoir à leurs besoins courants lorsque les prix augmentent rapidement.
 
 Cette situation est d’autant plus problématique que les bénéficiaires des prestations sociales, en particulier des prestations non contributives, sont bien souvent des personnes aux revenus modestes, plus fragiles socialement que la moyenne nationale. Selon les données de la direction de la recherche, des études, de l’évaluation et des statistiques (DREES) (1), plus de 50 % des bénéficiaires de minima sociaux étaient chômeurs ou sans activité en 2018. 30 % des bénéficiaires vivaient dans une famille monoparentale avec deux enfants ou plus.
 
 De plus, les prestations sociales non contributives représentent une part significative des ressources des ménages les plus pauvres. Alors qu’elles ne comptent que pour 5,7 % du revenu disponible de l’ensemble des ménages, elles représentent 12,5 % du revenu disponible des ménages modestes et 40 % de celui des ménages en situation de pauvreté monétaire (2).
 
-● En outre, les sous-jacents actuels de l’inflation affectent particulièrement les ménages modestes qui dépensent une part importante de leurs ressources dans les produits énergétiques et l’alimentation. L’alimentation représente ainsi 18,3 % des dépenses des 20 % des ménages les plus modestes (contre 16 % pour l’ensemble des ménages) (3). De plus, la hausse des prix de l’énergie les affecte davantage puisqu’ils allouent 6 % de leurs dépenses à l’électricité et au chauffage (contre 4,9 % pour l’ensemble des ménages). Enfin, il convient de relever que le poids des
-
-(1) Minima sociaux et prestations sociales, édition 2021, panoramas de la DREES. (2) Données DREES, 2018. Les ménages sont qualifiés de modestes lorsqu’ils appartiennent aux 40 % des personnes dont le niveau de vie est le plus bas. Les ménages pauvres au sens monétaire sont ceux dont le niveau de vie est inférieur à 60 % du niveau de vie médian soit, pour l’année 2018, inférieur à 1 063 euros par mois. (3) Enquête Budget de famille 2017, INSEE.
+- En outre, les sous-jacents actuels de l’inflation affectent particulièrement les ménages modestes qui dépensent une part importante de leurs ressources dans les produits énergétiques et l’alimentation. L’alimentation représente ainsi 18,3 % des dépenses des 20 % des ménages les plus modestes (contre 16 % pour l’ensemble des ménages) (3). De plus, la hausse des prix de l’énergie les affecte davantage puisqu’ils allouent 6 % de leurs dépenses à l’électricité et au chauffage (contre 4,9 % pour l’ensemble des ménages). Enfin, il convient de relever que le poids des (1) Minima sociaux et prestations sociales, édition 2021, panoramas de la DREES. (2) Données DREES, 2018. Les ménages sont qualifiés de modestes lorsqu’ils appartiennent aux 40 % des personnes dont le niveau de vie est le plus bas. Les ménages pauvres au sens monétaire sont ceux dont le niveau de vie est inférieur à 60 % du niveau de vie médian soit, pour l’année 2018, inférieur à 1 063 euros par mois. (3) Enquête Budget de famille 2017, INSEE.
 
 <!-- p. 74 -->
 <!-- entete-page: — 74 — -->
@@ -1644,7 +1626,7 @@ De plus, les prestations sociales non contributives représentent une part signi
 
 Votre rapporteure note également que l’inflation est susceptible de se répercuter sur l’évolution des loyers. Or, le logement constitue déjà le premier poste de dépenses des ménages, en particulier des ménages modestes qui sont plus souvent locataires que les ménages aisés. Afin de préserver leur pouvoir d’achat, le Gouvernement fait le choix d’anticiper la revalorisation des aides personnelles au logement (APL) et de mettre en place un dispositif de plafonnement de l’évolution des loyers. Ces mesures font l’objet de l’article 6 du présent projet de loi, dont l’examen a été délégué à la commission des affaires économiques.
 
-● Les mesures portées depuis 2017 par la majorité et le Gouvernement (revalorisation de l’ASPA et de l’AAH, « bouclier tarifaire » et « remise à la pompe » de 18 centimes d’euros, etc.) ont permis de sauvegarder le pouvoir d’achat des personnes les plus modestes et de contenir partiellement la hausse des prix, en particulier des prix de l’énergie. Votre rapporteure note par ailleurs que le taux d’inflation observé en France est le plus faible de la zone euro et l’un des plus faibles des pays membres de l’Organisation de coopération et de développement économiques (OCDE).
+- Les mesures portées depuis 2017 par la majorité et le Gouvernement (revalorisation de l’ASPA et de l’AAH, « bouclier tarifaire » et « remise à la pompe » de 18 centimes d’euros, etc.) ont permis de sauvegarder le pouvoir d’achat des personnes les plus modestes et de contenir partiellement la hausse des prix, en particulier des prix de l’énergie. Votre rapporteure note par ailleurs que le taux d’inflation observé en France est le plus faible de la zone euro et l’un des plus faibles des pays membres de l’Organisation de coopération et de développement économiques (OCDE).
 
 TAUX D’INFLATION DANS LES PAYS DE LA ZONE EURO EN MAI 2022
 
@@ -1671,7 +1653,7 @@ Note de lecture : entre mai 2021 et mai 2022, l’indice des prix à la consomma
 
 II.  LE DISPOSITIF PROPOSÉ : UN EFFORT INÉDIT PERMETTANT D’ANTICIPER LA REVALORISATION DES PRESTATIONS SOCIALES DÈS LE 1ER JUILLET
 
-● Le présent article prévoit une revalorisation anticipée des prestations sociales avec application rétroactive au 1er juillet 2022 pour prendre en compte l’évolution du coût de la vie dans un contexte de forte reprise de l’inflation. Il tire également les conséquences de la hausse automatique du SMIC – entrée en vigueur le 1er mai 2022 – sur le montant minimal de pensions de retraite complémentaire des exploitants agricoles liquidant leur retraite entre le 1er juillet et le 31 décembre 2022.
+- Le présent article prévoit une revalorisation anticipée des prestations sociales avec application rétroactive au 1er juillet 2022 pour prendre en compte l’évolution du coût de la vie dans un contexte de forte reprise de l’inflation. Il tire également les conséquences de la hausse automatique du SMIC – entrée en vigueur le 1er mai 2022 – sur le montant minimal de pensions de retraite complémentaire des exploitants agricoles liquidant leur retraite entre le 1er juillet et le 31 décembre 2022.
 
 # La revalorisation anticipée des APL fait l’objet d’un article à part – l’article 6 –, qui prévoit également un dispositif de plafonnement de l’évolution des loyers.
 
@@ -1681,7 +1663,7 @@ Le I permet de revaloriser par anticipation de 4 % les montants de l’ensemble 
 
 ### 1. Le champ d’application de cette mesure est particulièrement large
 
-# ● L’ampleur des prestations entrant dans le champ de cette mesure est considérable, que ce soit par le nombre de bénéficiaires ou qu’il s’agisse des montants en jeu. Sont ainsi concernés (1) :
+- L’ampleur des prestations entrant dans le champ de cette mesure est considérable, que ce soit par le nombre de bénéficiaires ou qu’il s’agisse des montants en jeu. Sont ainsi concernés (1) :
 
 # 1° Les pensions de vieillesse servies par le régime général et les régimes alignés (2) ;
 
@@ -1719,32 +1701,32 @@ De façon plus générale, on notera que la rédaction retenue permet d’appliq
 
 4° Les prestations de solidarité et d’insertion, en particulier les minima sociaux : allocation aux adultes handicapés (AAH), allocation supplémentaire d’invalidité (ASI), revenu de solidarité active (RSA), le revenu de solidarité outre-mer (RSO), allocation de solidarité spécifique (ASS), allocation équivalent retraite (AER) et la prime transitoire de solidarité (PTS), allocation temporaire d’attente (ATA), aide à la vie familiale et sociale des anciens migrants dans leur pays d’origine (AVFS) et la prime d’activité (6).
 
-# ● Sans prétendre à l’exhaustivité, on notera également que d’autres droits et prestations sont concernés par la revalorisation prévue au présent article, notamment :
+- Sans prétendre à l’exhaustivité, on notera également que d’autres droits et prestations sont concernés par la revalorisation prévue au présent article, notamment :
 
-# – le plafond de ressources permettant de bénéficier de la protection complémentaire en matière de santé (complémentaire santé solidaire) (7) ;
+- le plafond de ressources permettant de bénéficier de la protection complémentaire en matière de santé (complémentaire santé solidaire) (7) ;
 
 (1) Articles L. 434-1 et L. 434-15 du même code. (2) Article L. 434-2 du même code. (3) Article L. 341-5 du même code. (4) Article L. 551-1 du même code. (5) À l’exception du complément de sixième catégorie dont le calcul ne se fonde pas sur la base mensuelle des allocations familiales. (6) Article L. 842-3 du code de la sécurité sociale. (7) Article L. 861-1 du même code.
 
 <!-- p. 78 -->
 <!-- entete-page: — 78 — -->
 
-# – les allocations versées dans le cadre du « contrat engagement jeune » (1) et de la garantie jeune, ainsi que l’allocation ponctuelle versée en application de l’article L. 5131-5 du code du travail ;
+- les allocations versées dans le cadre du « contrat engagement jeune » (1) et de la garantie jeune, ainsi que l’allocation ponctuelle versée en application de l’article L. 5131-5 du code du travail ;
 
-# – les sommes versées au titre de la rémunération des stagiaires de la formation professionnelle.
+- les sommes versées au titre de la rémunération des stagiaires de la formation professionnelle.
 
-● Compte tenu du champ d’application sans précédent de cette mesure, celle-ci bénéficiera à plus de 18 millions de retraités, 1,6 million de titulaires d’une rente AT-MP et 0,8 million de bénéficiaires d’une pension d’invalidité selon l’étude d’impact annexée au présent projet de loi. La revalorisation des prestations familiales bénéficiera à plus de 6 millions de familles.
+- Compte tenu du champ d’application sans précédent de cette mesure, celle-ci bénéficiera à plus de 18 millions de retraités, 1,6 million de titulaires d’une rente AT-MP et 0,8 million de bénéficiaires d’une pension d’invalidité selon l’étude d’impact annexée au présent projet de loi. La revalorisation des prestations familiales bénéficiera à plus de 6 millions de familles.
 
 # Les 1,9 million de foyers bénéficiaires du RSA et les 1,2 million de bénéficiaires de l’AAH seront concernés par cette revalorisation ainsi que 4,5 millions de foyers bénéficiaires de la prime d’activité.
 
 ### 2. Une revalorisation anticipée qui s’ajoute à celles déjà intervenues depuis le début de l’année
 
-● En application du régime de droit commun, la forte inflation attendue en 2022 n’aurait dû être répercutée sur les prestations sociales précitées qu’entre le 1er octobre 2022 et le 1er avril 2023, à l’exception de celles des prestations revalorisées sur la base du SMIC. L’article 5 permet donc d’anticiper ces revalorisations pour protéger le pouvoir d’achat des bénéficiaires.
+- En application du régime de droit commun, la forte inflation attendue en 2022 n’aurait dû être répercutée sur les prestations sociales précitées qu’entre le 1er octobre 2022 et le 1er avril 2023, à l’exception de celles des prestations revalorisées sur la base du SMIC. L’article 5 permet donc d’anticiper ces revalorisations pour protéger le pouvoir d’achat des bénéficiaires.
 
 # Il est à noter que la revalorisation prévue s’ajoute à celles déjà effectuées depuis le début de l’année.
 
 # La revalorisation totale pour l’année 2022 devrait donc s’établir à 5,1 % pour les pensions de retraite et les prestations assimilées et 5,8 % pour les prestations familiales et les autres prestations sociales.
 
-● À titre d’exemple, pour un retraité dont la pension s’établissait à 1 200 euros par mois en 2021, la revalorisation anticipée permettra un gain de 49 euros par mois dès cet été. Ajoutée à l’augmentation intervenue le 1er janvier 2022 (+ 13 euros), cette revalorisation permet de porter sa pension à 1 262 euros pour une augmentation globale de 62 euros par rapport à 2021.
+- À titre d’exemple, pour un retraité dont la pension s’établissait à 1 200 euros par mois en 2021, la revalorisation anticipée permettra un gain de 49 euros par mois dès cet été. Ajoutée à l’augmentation intervenue le 1er janvier 2022 (+ 13 euros), cette revalorisation permet de porter sa pension à 1 262 euros pour une augmentation globale de 62 euros par rapport à 2021.
 
 # Le tableau ci-dessous présente le gain potentiel induit par la revalorisation anticipée pour les bénéficiaires de minima sociaux.
 
@@ -1769,7 +1751,7 @@ IMPACT DE LA MESURE POUR LES ALLOCATAIRES DE MINIMA SOCIAUX
 
 Note de lecture : le gain mensuel maximal potentiel pour un allocataire de l’AAH induit par la mesure est de 37 euros. Les montants indiqués ne tiennent pas compte des éventuels cumuls de prestations. Le gain peut donc être supérieur. Source : étude d’impact.
 
-● La hausse prévue au présent article correspond à une avance permettant d’anticiper la revalorisation des prestations pour augmenter immédiatement le pouvoir d’achat des ménages concernés et non d’une mesure ponctuelle exceptionnelle
+- La hausse prévue au présent article correspond à une avance permettant d’anticiper la revalorisation des prestations pour augmenter immédiatement le pouvoir d’achat des ménages concernés et non d’une mesure ponctuelle exceptionnelle
 
 Le présent article prévoit ainsi d’imputer le coefficient de revalorisation de 4 % sur celui applicable à la première revalorisation à venir du montant et des éléments entrant dans le calcul de chaque prestation concernée. Comme le mécanisme de revalorisation de droit commun, le dispositif proposé comporte néanmoins une garantie de maintien du niveau des prestations permettant de s’assurer que le montant des pensions et prestations sociales ne puisse pas baisser en valeur absolue.
 
@@ -1784,15 +1766,15 @@ Le présent article prévoit ainsi d’imputer le coefficient de revalorisation 
 <!-- p. 80 -->
 <!-- entete-page: — 80 — -->
 
-# ● Selon l’étude d’impact, cette mesure représente un effort budgétaire considérable de l’ordre de 8 milliards d’euros au total, dont 6,6 milliards d’euros pour l’année 2022 :
+- Selon l’étude d’impact, cette mesure représente un effort budgétaire considérable de l’ordre de 8 milliards d’euros au total, dont 6,6 milliards d’euros pour l’année 2022 :
 
-# – l’application du taux de 4 % aux pensions revalorisées à la date du 1er janvier constitue une dépense de 4,9 milliards d’euros pour 2022 ;
+- l’application du taux de 4 % aux pensions revalorisées à la date du 1er janvier constitue une dépense de 4,9 milliards d’euros pour 2022 ;
 
 - l’application du même taux aux prestations sociales et aux prestations familiales revalorisées à la date du 1er avril représente un coût de 1,6 milliard d’euros pour 2022 et de 1,4 milliard d’euros pour les trois premiers mois de l’année 2023.
 
 Sur le montant total des dépenses pour l’année 2022, 4,6 milliards d’euros sont portés par la sécurité sociale (essentiellement du fait des revalorisations applicables aux pensions de retraites) et 2 milliards d’euros sont portés par l’État et les collectivités territoriales (essentiellement du fait des revalorisations applicables aux pensions de retraites servies pour la retraite des fonctionnaires et par les régimes équilibrés par l’État).
 
-● Par son ampleur, l’impact budgétaire de cette mesure modifiera de facto les grandes lignes de l’équilibre financier de la sécurité sociale pour 2022 telles qu’adoptées lors du vote de la loi de financement de la sécurité sociale pour 2022. Aucune disposition organique n’impose que cette mesure soit adoptée exclusivement à l’occasion d’une loi de financement de la sécurité sociale dès lors qu’une telle loi de financement est encore susceptible d’intervenir dans l’année pour en tirer les conséquences nécessaires (1). Cette mesure a donc toute sa place dans le présent projet de loi.
+- Par son ampleur, l’impact budgétaire de cette mesure modifiera de facto les grandes lignes de l’équilibre financier de la sécurité sociale pour 2022 telles qu’adoptées lors du vote de la loi de financement de la sécurité sociale pour 2022. Aucune disposition organique n’impose que cette mesure soit adoptée exclusivement à l’occasion d’une loi de financement de la sécurité sociale dès lors qu’une telle loi de financement est encore susceptible d’intervenir dans l’année pour en tirer les conséquences nécessaires (1). Cette mesure a donc toute sa place dans le présent projet de loi.
 
 Votre rapporteure note néanmoins qu’une telle prise en compte devra nécessairement intervenir au moment de l’examen de la deuxième partie du projet de loi de financement de la sécurité sociale pour 2023, relative à l’exercice 2022. L’impact sur l’année 2023 devra quant à lui être pris en compte à l’occasion de la quatrième partie dudit PLFSS.
 
@@ -1807,19 +1789,19 @@ Votre rapporteure relève également que les prestations de solidarité et d’i
 
 ### 1. Le montant minimal de retraite des exploitants agricoles se base sur le montant du SMIC
 
-● Le II de l’article modifie, à titre dérogatoire, la date à laquelle s’apprécie le montant du SMIC servant à calculer le montant minimal des droits servis aux personnes non salariées des professions agricoles au titre de leur retraite complémentaire obligatoire (RCO) pour l’année 2022.
+- Le II de l’article modifie, à titre dérogatoire, la date à laquelle s’apprécie le montant du SMIC servant à calculer le montant minimal des droits servis aux personnes non salariées des professions agricoles au titre de leur retraite complémentaire obligatoire (RCO) pour l’année 2022.
 
 L’article 1er de la loi du 2 mars 2002, dite « loi Peiro », a fixé comme objectif de « garantir, après une carrière complète en qualité de chef d’exploitation ou d’entreprise agricole, un montant total de pension de retraite de base et de retraite complémentaire obligatoire au moins égal à 75 % du salaire minimum de croissance net ».
 
 Faute de financement et de mécanisme adaptés, cet objectif est resté largement théorique jusqu’à l’adoption de la loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites et la création de l’article L. 732-63 du code rural et de la pêche maritime.
 
-● Cet article met en œuvre cette garantie minimale de retraite à travers un mécanisme de complément différentiel de points de retraite complémentaire obligatoire servis aux chefs d’exploitation et d’entreprise agricole qui remplissent plusieurs critères d’éligibilité :
+- Cet article met en œuvre cette garantie minimale de retraite à travers un mécanisme de complément différentiel de points de retraite complémentaire obligatoire servis aux chefs d’exploitation et d’entreprise agricole qui remplissent plusieurs critères d’éligibilité :
 
-# – l’assuré doit justifier, à la date d’effet de sa retraite, de la durée d’assurance à taux plein exigé pour sa génération ;
+- l’assuré doit justifier, à la date d’effet de sa retraite, de la durée d’assurance à taux plein exigé pour sa génération ;
 
-# – il doit avoir fait valoir l’intégralité de ses droits auprès des régimes obligatoires de base et complémentaire d’assurance vieillesse ;
+- il doit avoir fait valoir l’intégralité de ses droits auprès des régimes obligatoires de base et complémentaire d’assurance vieillesse ;
 
-# – son niveau de retraite doit être inférieur à un montant minimal fixé par la loi.
+- son niveau de retraite doit être inférieur à un montant minimal fixé par la loi.
 
 Ce complément est calculé de façon à assurer un montant minimal annuel de retraite égal à un pourcentage de 1 820 fois le montant du SMIC net agricole (1). Initialement fixé à 75 %, ce pourcentage a été porté à 85 % à la suite de l’adoption de la loi n° 2020-839 du 3 juillet 2020 visant à assurer la revalorisation des pensions de retraite agricoles en France continentale et dans les outre-mer, dite « loi Chassaigne ».
 
@@ -1869,15 +1851,15 @@ Les barèmes de calcul de l’APL ont été élaborés au regard de cet objectif
 
 # Les aides personnelles au logement sont en effet définies à partir de deux familles de paramètres :
 
-# – les paramètres représentatifs de la dépense de logement, qui sont revalorisés au 1er octobre de chaque année :
+- les paramètres représentatifs de la dépense de logement, qui sont revalorisés au 1er octobre de chaque année :
 
-# • les plafonds de loyer ;
+- les plafonds de loyer ;
 
-# • les plafonds des charges de remboursement de contrats de prêts, dont la signature est postérieure à la date de révision du barème ;
+- les plafonds des charges de remboursement de contrats de prêts, dont la signature est postérieure à la date de révision du barème ;
 
-# • les montants forfaitaires de charges ;
+- les montants forfaitaires de charges ;
 
-# • les équivalences de loyer et de charges locatives ;
+- les équivalences de loyer et de charges locatives ;
 
 <!-- p. 84 -->
 <!-- entete-page: — 84 — -->
@@ -1901,11 +1883,11 @@ Les règles applicables à ces aides, initialement éclatées entre différents 
 <!-- p. 85 -->
 <!-- entete-page: — 85 — -->
 
-# – les paramètres représentatifs des ressources des locataires, qui sont revalorisés au 1er janvier de chaque année :
+- les paramètres représentatifs des ressources des locataires, qui sont revalorisés au 1er janvier de chaque année :
 
-# • le montant forfaitaire R0 du barème locatif ordinaire, revalorisé au 1er janvier selon l’indice des prix à la consommation (IPC) hors taxes hors tabac calculé sur les douze derniers mois d’octobre à octobre ;
+- le montant forfaitaire R0 du barème locatif ordinaire, revalorisé au 1er janvier selon l’indice des prix à la consommation (IPC) hors taxes hors tabac calculé sur les douze derniers mois d’octobre à octobre ;
 
-# • depuis 2020, un montant forfaitaire représentatif des ressources des étudiants.
+- depuis 2020, un montant forfaitaire représentatif des ressources des étudiants.
 
 Le calcul des APL présente certains éléments de complexité et ses modalités sont prévues par plusieurs textes différents. Ses paramètres principaux sont déterminés au chapitre III de l’arrêté du 27 septembre 2019 relatif au calcul des aides personnelles au logement et de la prime de déménagement.
 
@@ -2033,9 +2015,9 @@ Certaines règles prévues par le législateur dans la loi du 24 mars 2014 pour 
 
 - la révision annuelle de loyer ne peut être faite que dans l’année qui suit la date de révision du bail (définie dans le bail ou, à défaut de détermination expresse, correspondant à la date du dernier IRL publié avant la conclusion du bail), sans quoi le bailleur est réputé avoir renoncé au bénéfice de la révision pour l’année écoulée ;
 
-# – la révision de loyer s’applique à compter de la date de la demande, et non pas rétroactivement ;
+- la révision de loyer s’applique à compter de la date de la demande, et non pas rétroactivement ;
 
-# – lorsque le délai d’un an est écoulé, la révision non appliquée est perdue pour le bailleur.
+- lorsque le délai d’un an est écoulé, la révision non appliquée est perdue pour le bailleur.
 
 (1) L’article 87 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale consacre le droit des organismes d’habitations à loyer modéré et des autres bailleurs sociaux à déroger à une application stricte de l’IRL pour la révision de leurs loyers.
 
@@ -2052,9 +2034,9 @@ Il faut ici souligner que l’IRL, dans sa forme actuelle, est structurellement 
 
 # Les loyers sont révisés aux échéances suivantes :
 
-# – dans le parc locatif social, au 1er janvier de chaque année en fonction de l’IRL du deuxième trimestre de l’année précédente ;
+- dans le parc locatif social, au 1er janvier de chaque année en fonction de l’IRL du deuxième trimestre de l’année précédente ;
 
-# – dans le parc locatif privé, à une date prévue par le contrat de bail ou, à défaut, à la date anniversaire du contrat, en fonction du dernier IRL paru.
+- dans le parc locatif privé, à une date prévue par le contrat de bail ou, à défaut, à la date anniversaire du contrat, en fonction du dernier IRL paru.
 
 Au-delà des loyers des logements nus ou meublés, l’IRL s’applique en cours de bail pour les locaux d’habitation dans le cadre du fermage et pour l’encadrement du montant des redevances et du prix de vente dans le cadre des contrats de location-accession.
 
@@ -2165,11 +2147,11 @@ Si les chiffres consolidés manquent afin de quantifier l’ampleur du phénomè
 
 - premièrement, l’identification des interlocuteurs auprès desquels entamer la procédure de résiliation et le canal par lequel la transmettre : suivant un constat partagé entre le représentant de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et plusieurs associations de consommateurs, même si les sites de certains professionnels possèdent bien une fonctionnalité permettant d’engager la procédure de résiliation, rien n’en garantit la visibilité ; il peut également arriver que les consommateurs se trouvent dans l’impossibilité de joindre un interlocuteur par téléphone ;
 
-# – deuxièmement, la dissymétrie entre les modalités de souscription et les modalités de résiliation : les éléments recueillis donnent à penser que de nombreux professionnels exigent l’envoi d’un courrier recommandé en lieu et place du recours au procédé dématérialisé ou à distance utilisé pour la souscription du contrat ;
+- deuxièmement, la dissymétrie entre les modalités de souscription et les modalités de résiliation : les éléments recueillis donnent à penser que de nombreux professionnels exigent l’envoi d’un courrier recommandé en lieu et place du recours au procédé dématérialisé ou à distance utilisé pour la souscription du contrat ;
 
-# – troisièmement, la formalisation de la demande de résiliation : certains professionnels admettent l’envoi d’un courriel librement rédigé tandis que d’autres exigent de renseigner un formulaire ; la nature des informations demandées se révèle également assez variée ;
+- troisièmement, la formalisation de la demande de résiliation : certains professionnels admettent l’envoi d’un courriel librement rédigé tandis que d’autres exigent de renseigner un formulaire ; la nature des informations demandées se révèle également assez variée ;
 
-# – quatrièmement, le traitement de la notification de résiliation : au-delà de délais de réponse inégaux, il ne semble pas rare que l’examen des demandes de résiliation se solde par des demandes de pièces complémentaires et que des professionnels ne donnent pas suite à des notifications, compte tenu d’une appréciation subjective de la volonté exprimée par les consommateurs.
+- quatrièmement, le traitement de la notification de résiliation : au-delà de délais de réponse inégaux, il ne semble pas rare que l’examen des demandes de résiliation se solde par des demandes de pièces complémentaires et que des professionnels ne donnent pas suite à des notifications, compte tenu d’une appréciation subjective de la volonté exprimée par les consommateurs.
 
 En outre, les représentants d’associations de consommateurs alertent sur les risques inhérents à l’absence d’une information claire et circonstanciée sur les effets produits par une résiliation. D’après leur analyse, certains processus dématérialisés ne mettent pas les consommateurs en position de connaître la date à laquelle les contrats prennent fin, ni de déterminer les prestations et garanties conservées ou perdues.
 
@@ -2203,7 +2185,7 @@ La modification proposée consiste à insérer un paragraphe II constitué de de
 
 La première phrase du II de l’article 7 prévoit qu’en cas de contrat souscrit par voie électronique, les professionnels doivent donner aux consommateurs la possibilité de résilier leurs engagements à distance, par le même procédé. Par le terme « consommateur », il faut entendre les personnes physiques qui agissent à des fins qui n’entrent pas dans le cadre d’une activité commerciale, industrielle, artisanale ou libérale.
 
-● Compte tenu du choix d’inscrire ce principe à l’article L. 221-14 du code de la consommation, disposition qui relève d’une section édictant des règles spécifiques, le parallélisme des formes ne vaut pas pour l’ensemble des contrats de consommation.
+- Compte tenu du choix d’inscrire ce principe à l’article L. 221-14 du code de la consommation, disposition qui relève d’une section édictant des règles spécifiques, le parallélisme des formes ne vaut pas pour l’ensemble des contrats de consommation.
 
 Au sens du présent texte, la notion de « contrats conclus par voie électronique » renvoie en effet, pour l’essentiel, aux contrats à distance. Aux termes de l’article L. 221-1 du code de la consommation, entre dans cette catégorie, « tout contrat conclu entre un professionnel et un consommateur, dans le cadre d’un système organisé de vente ou de prestation de services à distance, sans la présence physique simultanée du professionnel et du consommateur, par le recours exclusif à une ou plusieurs techniques de communication à distance jusqu’à la conclusion du contrat ».
 
@@ -2218,13 +2200,13 @@ Au sens du présent texte, la notion de « contrats conclus par voie électroniq
 
 Ainsi que l’ont relevé plusieurs personnes auditionnées, cette notion couvre potentiellement les situations où un consommateur rend visite à un établissement commercial uniquement afin de recueillir des informations sur les biens ou les services, puis négocie et conclut le contrat à distance. Ce dernière interprétation ne parait pas infondée au regard des définitions sur lesquelles repose la directive 2011/83/UE du Parlement européen et du Conseil du 25 octobre 2011 (1). En l’absence de précision, on pourrait également considérer que relèvent du champ d’application de l’article 7 les contrats négociés dans l’établissement commercial du professionnel et finalement conclus en recourant à une technique de communication à distance.
 
-● Du point de vue de l’objet des contrats, il ressort des intentions exprimées par le Gouvernement que l’article 7 du projet de loi a vocation à régir des contrats portant sur la fourniture de biens et de services touchant à la vie quotidienne.
+- Du point de vue de l’objet des contrats, il ressort des intentions exprimées par le Gouvernement que l’article 7 du projet de loi a vocation à régir des contrats portant sur la fourniture de biens et de services touchant à la vie quotidienne.
 
 Au cours de l’audition conjointe organisée par la commission des affaires économiques et la commission des affaires sociales (2), Mme Olivia Grégoire, ministre déléguée chargée des petites et moyennes entreprises, du commerce, de l’artisanat et du tourisme, a ainsi évoqué les abonnements ayant pour objet les services internet, le téléphone, l’usage de sites de vidéo à la demande ou la fourniture de gaz et d’électricité.
 
 # L’étude d’impact annexée au projet de loi (3) précise qu’en conséquence de l’article L. 221-2 du code de la consommation (4), ne font pas partie du champ d’application de l’article 7 :
 
-# – les contrats portant sur les services sociaux, y compris le logement social, l’aide à l’enfance et aux familles, à l’exception des services à la personne mentionnés à l’article L. 723-1 du code du travail ;
+- les contrats portant sur les services sociaux, y compris le logement social, l’aide à l’enfance et aux familles, à l’exception des services à la personne mentionnés à l’article L. 723-1 du code du travail ;
 
 (1) Directive 2011/83/UE du parlement européen et du conseil du 25 octobre 2011 relative aux droits des consommateurs, modifiant la directive 93/13/CEE du Conseil et la directive 1999/44/CE du Parlement européen et du Conseil et abrogeant la directive 85/577/CEE du Conseil et la directive 97/7/CE du Parlement européen et du Conseil, considérant n° 13. (2) Audition de Monsieur Olivier Dussopt, ministre du travail, du plein emploi et de l’insertion, de Mme Agnès
 
@@ -2235,29 +2217,29 @@ contrats conclus à distance et des contrats hors établissement en énumérant 
 <!-- p. 99 -->
 <!-- entete-page: — 99 — -->
 
-# – les contrats portant sur les services de santé fournis par des professionnels de la santé aux patients pour évaluer, maintenir ou rétablir leur état de santé, y compris la prescription, la délivrance et la fourniture de médicaments et de dispositifs médicaux ;
+- les contrats portant sur les services de santé fournis par des professionnels de la santé aux patients pour évaluer, maintenir ou rétablir leur état de santé, y compris la prescription, la délivrance et la fourniture de médicaments et de dispositifs médicaux ;
 
-# – les contrats portant sur les jeux d’argent et hasard mentionnés à l’article L. 320-6 du code de la sécurité intérieure et les transactions portant sur des paris ;
+- les contrats portant sur les jeux d’argent et hasard mentionnés à l’article L. 320-6 du code de la sécurité intérieure et les transactions portant sur des paris ;
 
-# – les contrats portant sur les services financiers ;
+- les contrats portant sur les services financiers ;
 
-# – les contrats portant sur un forfait touristique, au sens de l’article L. 211-2 du code du tourisme ;
+- les contrats portant sur un forfait touristique, au sens de l’article L. 211-2 du code du tourisme ;
 
-# – les contrats portant sur les contrats d’utilisation de biens à temps partagé, les contrats de produits de vacances à long terme et les contrats de revente et d’échange mentionnés aux articles L. 224-69 et L. 224-70 du même code ;
+- les contrats portant sur les contrats d’utilisation de biens à temps partagé, les contrats de produits de vacances à long terme et les contrats de revente et d’échange mentionnés aux articles L. 224-69 et L. 224-70 du même code ;
 
-# – les contrats rédigés par un officier public ;
+- les contrats rédigés par un officier public ;
 
-# – les contrats portant sur la fourniture de denrées alimentaires, de boissons ou d’autres biens ménagers de consommation courante, qui sont livrés physiquement par un professionnel lors de tournées fréquentes et régulières au domicile ou au lieu de résidence ou de travail du consommateur ;
+- les contrats portant sur la fourniture de denrées alimentaires, de boissons ou d’autres biens ménagers de consommation courante, qui sont livrés physiquement par un professionnel lors de tournées fréquentes et régulières au domicile ou au lieu de résidence ou de travail du consommateur ;
 
-# – les contrats portant sur les services de transport de passagers, à l’exception des dispositions prévues à l’article L. 221-14 ;
+- les contrats portant sur les services de transport de passagers, à l’exception des dispositions prévues à l’article L. 221-14 ;
 
-# – les contrats conclus au moyen de distributeurs automatiques ou de sites commerciaux automatisés ;
+- les contrats conclus au moyen de distributeurs automatiques ou de sites commerciaux automatisés ;
 
-# – les contrats conclus avec des opérateurs de télécommunications pour l’utilisation des cabines téléphoniques publiques ou conclus aux fins d’une connexion unique par téléphone, internet ou télécopie, notamment les services et produits à valeur ajoutée accessibles par voie téléphonique ou par message textuel ;
+- les contrats conclus avec des opérateurs de télécommunications pour l’utilisation des cabines téléphoniques publiques ou conclus aux fins d’une connexion unique par téléphone, internet ou télécopie, notamment les services et produits à valeur ajoutée accessibles par voie téléphonique ou par message textuel ;
 
-# – les contrats portant sur la création, l’acquisition ou le transfert de biens immobiliers ou de droits sur des biens immobiliers, la construction d’immeubles neufs, la transformation importante d’immeubles existants ou la location d’un logement à des fins résidentielles ;
+- les contrats portant sur la création, l’acquisition ou le transfert de biens immobiliers ou de droits sur des biens immobiliers, la construction d’immeubles neufs, la transformation importante d’immeubles existants ou la location d’un logement à des fins résidentielles ;
 
-# – les contrats portant sur des biens vendus sur saisie ou de quelque autre manière par autorité de justice.
+- les contrats portant sur des biens vendus sur saisie ou de quelque autre manière par autorité de justice.
 
 <!-- p. 100 -->
 <!-- entete-page: — 100 — -->
@@ -2270,15 +2252,15 @@ La prescription s’impose aux entreprises établies en France et à l’étrang
 
 ### 1. Vers le développement d’un dispositif de résiliation dématérialisée inspiré de la législation allemande
 
-● L’article 7 du projet de loi impose aux professionnels la mise en place d’un dispositif dématérialisé destiné à simplifier l’accomplissement des démarches de résiliation d’un contrat souscrit par voie électronique. Dans le domaine des services numériques, une « fonctionnalité » se définit en effet comme une fonction implantée dans un système informatique permettant à l’utilisateur d’effectuer un traitement. Cette prescription peut être jugée cohérente avec la consécration d’un parallélisme des formes entre les procédés utilisés pour la conclusion d’un contrat électronique et les formalités à réaliser afin d’obtenir la rupture des engagements convenus.
+- L’article 7 du projet de loi impose aux professionnels la mise en place d’un dispositif dématérialisé destiné à simplifier l’accomplissement des démarches de résiliation d’un contrat souscrit par voie électronique. Dans le domaine des services numériques, une « fonctionnalité » se définit en effet comme une fonction implantée dans un système informatique permettant à l’utilisateur d’effectuer un traitement. Cette prescription peut être jugée cohérente avec la consécration d’un parallélisme des formes entre les procédés utilisés pour la conclusion d’un contrat électronique et les formalités à réaliser afin d’obtenir la rupture des engagements convenus.
 
 La troisième phrase du cinquième alinéa établit l’objet de la « fonctionnalité dédiée » dont l’article prévoit le développement en explicitant les trois besoins auxquels doit répondre le dispositif. Ces derniers constituent les trois étapes du processus de résiliation que le texte tend à formaliser en pratique, à savoir :
 
-# – premièrement, la notification par le consommateur de la volonté de résilier le contrat électronique qui le lie à un professionnel ;
+- premièrement, la notification par le consommateur de la volonté de résilier le contrat électronique qui le lie à un professionnel ;
 
-# – deuxièmement, la confirmation par le professionnel de la réception de la notification de résiliation ;
+- deuxièmement, la confirmation par le professionnel de la réception de la notification de résiliation ;
 
-# – troisièmement, l’information de la date à laquelle la résiliation prend effet : l’alinéa 5 de l’article 7 indique que l’information doit être communiquée
+- troisièmement, l’information de la date à laquelle la résiliation prend effet : l’alinéa 5 de l’article 7 indique que l’information doit être communiquée
 
 <!-- p. 101 -->
 <!-- entete-page: — 101 — -->
@@ -2287,7 +2269,7 @@ La troisième phrase du cinquième alinéa établit l’objet de la « fonctionn
 
 L’alinéa 6 de l’article 7 laisse au pouvoir réglementaire le soin de concevoir et d’édicter les caractéristiques et finalités du dispositif en renvoyant à un décret la fixation des « modalités de présentation et d’utilisation de la fonctionnalité ». Du point de vue de la rapporteure, une telle disposition ménage la possibilité de tirer pleinement parti des concertations que le Gouvernement s’apprête à engager avec les professionnels afin de mener un travail nécessairement technique.
 
-● La mise à disposition d’une « fonctionnalité dédiée » fondée sur le présent article pourrait consister en la généralisation d’un « bouton de résiliation » accessible sur les sites internet des professionnels. Ainsi que l’indique l’étude d’impact (1), le projet de loi s’inspire ici très directement du dispositif récemment développé en Allemagne, sur le fondement d’une loi du 10 août 2021 « pour des contrats de consommation équitables » (2).
+- La mise à disposition d’une « fonctionnalité dédiée » fondée sur le présent article pourrait consister en la généralisation d’un « bouton de résiliation » accessible sur les sites internet des professionnels. Ainsi que l’indique l’étude d’impact (1), le projet de loi s’inspire ici très directement du dispositif récemment développé en Allemagne, sur le fondement d’une loi du 10 août 2021 « pour des contrats de consommation équitables » (2).
 
 D’après les éléments recueillis par la rapporteure, la loi allemande fait obligation aux professionnels de mettre à la disposition des consommateurs une déclaration de résiliation accessible par le biais d’un « bouton » sur le site internet du professionnel. Afin de limiter le nombre de pages à consulter, le professionnel ne peut exiger la connexion à un espace personnel ou des étapes additionnelles pour la confirmation de la résiliation. La loi allemande tend au développement d’un dispositif normalisé par ses caractéristiques et le processus qu’il met en œuvre.
 
@@ -2318,7 +2300,7 @@ Le professionnel doit ensuite confirmer immédiatement au consommateur, par voie
 
 Source : direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF).
 
-● Tout professionnel coupable d’un manquement à l’obligation fixée par le I de l’article 7 du projet de loi pourra se voir infliger une amende administrative dont le montant ne peut excéder 15 000 euros pour une personne physique et 75 000 euros pour une personne morale.
+- Tout professionnel coupable d’un manquement à l’obligation fixée par le I de l’article 7 du projet de loi pourra se voir infliger une amende administrative dont le montant ne peut excéder 15 000 euros pour une personne physique et 75 000 euros pour une personne morale.
 
 Cette sanction découle des modifications opérées à l’article L. 242-10 du code de la consommation (par le 2° du I du présent article). En supprimant le mot « information », le projet de loi tire les conséquences du nouveau champ de l’article L. 221-14 du même code auquel la disposition fait référence : celui-ci, en effet, ne comporte pas désormais que des obligations d’information.
 
@@ -2327,7 +2309,7 @@ Cette sanction découle des modifications opérées à l’article L. 242-10 du 
 
 ### C. UNE ENTRÉE EN VIGUEUR EFFECTIVE D’ICI AU DÉBUT DE 2023
 
-● Aux termes de la première phrase du II de l’article 7, le développement de la fonctionnalité facilitant la résiliation des contrats souscrits en ligne ne constituera une obligation qu’à compter d’une date fixée par décret et, au plus tard, au 1er février 2023.
+- Aux termes de la première phrase du II de l’article 7, le développement de la fonctionnalité facilitant la résiliation des contrats souscrits en ligne ne constituera une obligation qu’à compter d’une date fixée par décret et, au plus tard, au 1er février 2023.
 
 Cette disposition se justifie d’un strict point de vue pratique. Certes, aucun des éléments recueillis au cours des travaux préparatoires ne permet d’établir l’existence d’obstacles techniques à la mise en œuvre de cette nouvelle fonctionnalité. Néanmoins, les pouvoirs publics ne sauraient négliger l’importance des adaptations que pourrait nécessiter l’état assez inégal des systèmes d’information des opérateurs économiques.
 
@@ -2335,7 +2317,7 @@ Votre rapporteure considère que l’efficacité du dispositif et sa pleine appr
 
 Au plan juridique, l’échéance assignée pour la prise du décret conditionnant l’application de l’article 7 ne méconnaît pas la compétence du législateur. Il ressort en effet de la jurisprudence du Conseil constitutionnel que l’entrée en vigueur d’une disposition législative ne peut être suspendue à la publication d’un décret (1).
 
-# ● La seconde phrase du II de l’article 7 précise que l’obligation faite aux professionnels vaut pour les contrats en cours d’exécution à la date d’entrée en vigueur du dispositif.
+- La seconde phrase du II de l’article 7 précise que l’obligation faite aux professionnels vaut pour les contrats en cours d’exécution à la date d’entrée en vigueur du dispositif.
 
 Dans une certaine mesure, cette disposition présente une portée rétroactive en ce qu’elle affecte des relations contractuelles préexistantes. Néanmoins, il peut être considéré qu’elle ne porte pas une atteinte disproportionnée à l’économie des conventions passées entre consommateurs et professionnels. Dès lors, elle ne semble pas contrevenir aux exigences constitutionnelles ou conventionnelles (2).
 
@@ -2396,9 +2378,9 @@ Cette volonté se manifeste, depuis le début des années 2000, par une successi
 
 Dans cette optique, le législateur a entendu assurer la protection des droits des consommateurs en améliorant leur information et en réduisant la périodicité à laquelle ils peuvent rompre leurs engagements en toute légalité et bonne foi. Sur ce dernier point, le précédent quinquennat s’inscrit dans la continuité de l’action engagée depuis près de vingt ans.
 
-● Depuis le 1er août 2005, la loi n° 2005-67 du 28 janvier 2005, dite loi « Chatel » (1) fait ainsi obligation aux assureurs de rappeler aux assurés leur faculté de dénoncer un contrat à reconduction tacite (2). Elle prévoit un délai de dénonciation glissant dans l’hypothèse où l’avis d’échéance des contrats ne serait pas adressé en temps utile, soit dans un délai minimal de 15 jours avant la date limite de résiliation. À défaut, l’assuré dispose de 20 jours supplémentaires à compter de cette échéance pour adresser un courrier notifiant sa volonté de résilier. En outre, si aucune date ne figure sur l’avis d’échéance adressé, la loi autorise les assurés à résilier leurs contrats sans préavis.
+- Depuis le 1er août 2005, la loi n° 2005-67 du 28 janvier 2005, dite loi « Chatel » (1) fait ainsi obligation aux assureurs de rappeler aux assurés leur faculté de dénoncer un contrat à reconduction tacite (2). Elle prévoit un délai de dénonciation glissant dans l’hypothèse où l’avis d’échéance des contrats ne serait pas adressé en temps utile, soit dans un délai minimal de 15 jours avant la date limite de résiliation. À défaut, l’assuré dispose de 20 jours supplémentaires à compter de cette échéance pour adresser un courrier notifiant sa volonté de résilier. En outre, si aucune date ne figure sur l’avis d’échéance adressé, la loi autorise les assurés à résilier leurs contrats sans préavis.
 
-● La loi n° 2014-344 du 17 mars 2014, dite loi « Hamon » (3) reconnait aux consommateurs le droit de résilier à tout moment, après la première année de souscription, pour l’assurance habitation (locataire-copropriétaire), l’assurance automobile (responsabilité civile) et l’assurance affinitaire. Inversement, si l’assureur est à l’origine de la résiliation, celui-ci doit désormais motiver sa décision. L’article 61 du texte rend juridiquement possible la résiliation infra-annuelle (ou « RIA ») pour les contrats d’assurance reconductibles, sans frais ni pénalité pour les assurés (4).
+- La loi n° 2014-344 du 17 mars 2014, dite loi « Hamon » (3) reconnait aux consommateurs le droit de résilier à tout moment, après la première année de souscription, pour l’assurance habitation (locataire-copropriétaire), l’assurance automobile (responsabilité civile) et l’assurance affinitaire. Inversement, si l’assureur est à l’origine de la résiliation, celui-ci doit désormais motiver sa décision. L’article 61 du texte rend juridiquement possible la résiliation infra-annuelle (ou « RIA ») pour les contrats d’assurance reconductibles, sans frais ni pénalité pour les assurés (4).
 
 # Le droit à résiliation consacré par la loi s’applique aux contrats couvrant les personnes physiques en dehors de leurs activités professionnelles et relevant de branches définies par décret en Conseil d’État (5).
 
@@ -2407,21 +2389,21 @@ Dans cette optique, le législateur a entendu assurer la protection des droits d
 <!-- p. 107 -->
 <!-- entete-page: — 107 — -->
 
-# ● En dernier lieu, la loi n° 2020-270 du 28 février 2022 (1) prévoit une obligation d’information de même nature en ce qui concerne les contrats d’assurance emprunteurs (2).
+- En dernier lieu, la loi n° 2020-270 du 28 février 2022 (1) prévoit une obligation d’information de même nature en ce qui concerne les contrats d’assurance emprunteurs (2).
 
 ### 2. Une reconnaissance croissante de l’usage des outils et procédures dématérialisés dans les rapports entre assureurs et consommateurs
 
-# ● D’une part, le droit en vigueur accorde aux consommateurs le droit de résilier un contrat d’assurance souscrit par voie électronique suivant le même procédé que celui utilisé pour sa conclusion.
+- D’une part, le droit en vigueur accorde aux consommateurs le droit de résilier un contrat d’assurance souscrit par voie électronique suivant le même procédé que celui utilisé pour sa conclusion.
 
 # L’affermissement du parallélisme des formes découle de dispositions édictées, pour l’essentiel, dans trois textes :
 
-# – la loi précitée n° 2014-344 du 17 mars 2014 : la loi prévoit cette facilité pour la résiliation des garanties obligatoires en matière d’assurance automobile et d’assurance locative ;
+- la loi précitée n° 2014-344 du 17 mars 2014 : la loi prévoit cette facilité pour la résiliation des garanties obligatoires en matière d’assurance automobile et d’assurance locative ;
 
 - la loi n° 2019-733 du 14 juillet 2019 : la loi dispose que les assurés peuvent résilier par lettre simple ou sur tout autre support durable et consacre la nécessaire symétrie des modalités de souscription et de résiliation des contrats d’assurance à l’article L. 113-14 du code des assurances. En conséquence, l’assureur est tenu d’offrir un mode de résiliation similaire à celui de la souscription (3) ;
 
 - la loi n° 2022-270 du 28 février 2022 : ce texte complète l’article L. 221-10 du code de la mutualité afin de prévoir que « si le membre participant fait usage du droit de résiliation mentionné au présent alinéa, il notifie à la mutuelle ou à l’union, dans les conditions prévues à l’article L. 113-14 du code des assurances, la décision du prêteur prévue au deuxième alinéa de l’article L. 313-31 dudit code, ainsi que la date de prise d’effet du contrat d’assurance accepté en substitution par le prêteur ».
 
-# ● D’autre part et de manière assez récente, la loi admet l’emploi d’outils et de procédures dématérialisés dans la communication d’information ou la validation d’actes engageant les parties à un contrat d’assurance.
+- D’autre part et de manière assez récente, la loi admet l’emploi d’outils et de procédures dématérialisés dans la communication d’information ou la validation d’actes engageant les parties à un contrat d’assurance.
 
 # Ainsi, l’ordonnance n° 2017-1433 du 4 octobre 2017 (4) introduit en droit français la notion de « support durable », définie à l’article L. 111-9 du code des
 
@@ -2459,7 +2441,7 @@ A.  UN APPUI JURIDIQUE À LA RÉSILIATION DES CONTRATS D’ASSURANCE PAR VOIE É
 
 ### 1. La réaffirmation d’un parallélisme des formes entre souscription et résiliation des contrats d’assurance souscrits par voie électronique
 
-● En premier lieu, l’alinéa 2 du I de l’article 8 du projet de loi pose le principe suivant lequel les contrats d’assurance souscrits par voie électronique peuvent être résiliés suivant un procédé identique à celui utilisé pour leur conclusion.
+- En premier lieu, l’alinéa 2 du I de l’article 8 du projet de loi pose le principe suivant lequel les contrats d’assurance souscrits par voie électronique peuvent être résiliés suivant un procédé identique à celui utilisé pour leur conclusion.
 
 (1) Voir le commentaire de l’article 7 du projet de loi.
 
@@ -2470,13 +2452,13 @@ A.  UN APPUI JURIDIQUE À LA RÉSILIATION DES CONTRATS D’ASSURANCE PAR VOIE É
 
 - aux contrats conclus dans le cadre de la fourniture à distance à un consommateur d’opérations d’assurance visées par l’article L.112-2-1 du code des assurances : ces contrats portent sur des garanties relatives aux assurances de dommages et aux assurances de personnes ;
 
-# – aux conventions marquant l’adhésion à distance à un règlement ou un contrat collectif à adhésion facultative visée par l’article L. 221-18 du code de la mutualité ;
+- aux conventions marquant l’adhésion à distance à un règlement ou un contrat collectif à adhésion facultative visée par l’article L. 221-18 du code de la mutualité ;
 
 - aux conventions régies par le chapitre II du titre 3 du livre 9 du code de la sécurité sociale : plus précisément, ces contrats portent sur des opérations collectives à adhésion obligatoire et sur des opérations collectives à adhésion facultative.
 
 Les dispositions introduites par le projet de loi régissent donc l’exécution de contrats relatifs à des assurances obligatoires et à des assurances facultatives, telles que les assurances de protection juridique. L’impact exact sur les assurances affinitaires(1) peut être considéré comme plus incertain, en l’absence de toute précision dans l’exposé des motifs ou l’étude d’impact.
 
-● Comme indiqué à propos de l’article 7 du projet de loi, la notion de « contrat souscrit par voie électronique » peut donner lieu à une interprétation potentiellement extensible. Suivant l’analyse des représentants de la Fédération française de l’assurance et en l’absence de précisions complémentaires, elle pourrait aussi inclure dans le champ d’application de l’article 8 des conventions conclues au terme d’une visite à un établissement commercial ou d’échanges afin de recueillir des informations sur les biens ou les services et dont la signature serait réalisée au moyen d’un procédé électronique (2).
+- Comme indiqué à propos de l’article 7 du projet de loi, la notion de « contrat souscrit par voie électronique » peut donner lieu à une interprétation potentiellement extensible. Suivant l’analyse des représentants de la Fédération française de l’assurance et en l’absence de précisions complémentaires, elle pourrait aussi inclure dans le champ d’application de l’article 8 des conventions conclues au terme d’une visite à un établissement commercial ou d’échanges afin de recueillir des informations sur les biens ou les services et dont la signature serait réalisée au moyen d’un procédé électronique (2).
 
 L’obligation consacrée par l’article 8 vaut pour les contrats d’assurance souscrits par des consommateurs. Au sens de l’alinéa 2 de ce texte et en cohérence avec l’article L. 112-2-1 du code des assurances, les souscripteurs doivent donc être des personnes physiques qui agissent à des fins qui n’entrent pas dans le cadre de leur activité commerciale ou professionnelle.
 
@@ -2489,13 +2471,13 @@ L’obligation consacrée par l’article 8 vaut pour les contrats d’assurance
 
 À l’instar de l’alinéa 5 de l’article 7 du projet de loi, le second alinéa du I de l’article 8 consacre au plan législatif l’obligation de mettre à disposition des consommateurs une fonctionnalité de nature à leur permettre d’accomplir les formalités nécessaires à la résiliation de leurs contrats souscrits par voie électronique.
 
-● Dans la rédaction du texte déposé sur le bureau de l’Assemblée nationale, la disposition ne comporte pas de renvoi à un décret d’application. Selon l’étude d’impact, il s’agit d’un choix délibéré motivé par l’organisation particulière des assurances, mutuelles et instituts de prévoyance, ainsi que par la nécessité de ménager les spécificités qui peuvent découler des multiples canaux par le biais desquels les contrats d’assurance peuvent être souscrits (1).
+- Dans la rédaction du texte déposé sur le bureau de l’Assemblée nationale, la disposition ne comporte pas de renvoi à un décret d’application. Selon l’étude d’impact, il s’agit d’un choix délibéré motivé par l’organisation particulière des assurances, mutuelles et instituts de prévoyance, ainsi que par la nécessité de ménager les spécificités qui peuvent découler des multiples canaux par le biais desquels les contrats d’assurance peuvent être souscrits (1).
 
-● En conséquence, l’alinéa 2 de l’article 8 se borne à exiger « un accès facile, direct et permanent » à une fonctionnalité dédiée. Comme précédemment indiqué, la mesure ouvre la voie au développement d’un « bouton de résiliation » sur le modèle du dispositif adopté en Allemagne, sur le fondement d’une loi du 10 août 2021 « pour des contrats de consommation équitable » (2).
+- En conséquence, l’alinéa 2 de l’article 8 se borne à exiger « un accès facile, direct et permanent » à une fonctionnalité dédiée. Comme précédemment indiqué, la mesure ouvre la voie au développement d’un « bouton de résiliation » sur le modèle du dispositif adopté en Allemagne, sur le fondement d’une loi du 10 août 2021 « pour des contrats de consommation équitable » (2).
 
 Ces prescriptions n’emportent d’obligation que pour l’emplacement et la visibilité du dispositif sur le site internet des opérateurs économiques. Contrairement à l’article 7, elles ne tendent pas à formaliser les différentes étapes du processus de résiliation que les consommateurs devront suivre. Si on peut comprendre l’utilité de ménager une certaine souplesse dans la mise en œuvre de la loi au regard de la diversité des situations, l’absence de mention expresse n’en présente pas moins l’inconvénient d’une certaine imprécision quant aux exigences et finalités du dispositif au regard de l’objectif de protection du consommateur.
 
-● En vertu des dispositions d’ordre public qui déterminent la loi applicable aux contrats d’assurance souscrits (3), l’obligation de mettre en place le dispositif prévu par le présent texte s’impose aux opérateurs économiques établis sur le territoire national ou à l’étranger. En effet, il ne peut être dérogé aux prescriptions de la loi française si le consommateur possède sa résidence principale sur le territoire national ou que le risque couvert par le contrat se localise en France. À défaut, les opérateurs proposant les contrats d’assurance s’exposent aux sanctions prévues par les codes applicables suivant leur statut.
+- En vertu des dispositions d’ordre public qui déterminent la loi applicable aux contrats d’assurance souscrits (3), l’obligation de mettre en place le dispositif prévu par le présent texte s’impose aux opérateurs économiques établis sur le territoire national ou à l’étranger. En effet, il ne peut être dérogé aux prescriptions de la loi française si le consommateur possède sa résidence principale sur le territoire national ou que le risque couvert par le contrat se localise en France. À défaut, les opérateurs proposant les contrats d’assurance s’exposent aux sanctions prévues par les codes applicables suivant leur statut.
 
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 121, juillet 2022. (2) Pour les caractéristiques du « bouton de résiliation » développé en Allemagne, voir le commentaire de l’article 7 du projet de loi. (3) Cf. articles L. 112-2-1, L. 232-3 et L.232-4 du code des assurances, L. 181-1, L. 181-3 et L. 221-18 du code de la mutualité et L. 932-26 du code de la sécurité sociale.
 
@@ -2504,7 +2486,7 @@ Ces prescriptions n’emportent d’obligation que pour l’emplacement et la vi
 
 ### B. UNE ENTRÉE EN VIGUEUR EFFECTIVE D’ICI À DÉBUT 2023
 
-● Aux termes de la première phrase du II de l’article 8, le développement de la fonctionnalité facilitant la résiliation des contrats souscrits en ligne ne constituera une obligation qu’à compter d’une date fixée par décret et, au plus tard, au 1er février 2023.
+- Aux termes de la première phrase du II de l’article 8, le développement de la fonctionnalité facilitant la résiliation des contrats souscrits en ligne ne constituera une obligation qu’à compter d’une date fixée par décret et, au plus tard, au 1er février 2023.
 
 # La disposition peut être jugée raisonnable dans la mesure où aucun des éléments recueillis au cours des travaux préparatoires ne permet d’établir l’existence d’obstacles techniques à la mise en œuvre de cette nouvelle fonctionnalité.
 
@@ -2523,7 +2505,7 @@ Pour être ambitieux, le délai fixé par la loi n’apparait pas irréaliste, e
 
 Comme précédemment observé à propos de l’article 7, l’échéance assignée pour la prise du décret conditionnant l’application de l’article 8 ne méconnaît pas la compétence du législateur. Il ressort en effet de la jurisprudence du Conseil constitutionnel que l’entrée en vigueur d’une disposition législative ne peut être suspendue à la publication d’un décret (1).
 
-# ● La seconde phrase du II de l’article 8 précise que l’obligation faite aux professionnels vaut pour les contrats en cours d’exécution à la date d’entrée en vigueur du dispositif.
+- La seconde phrase du II de l’article 8 précise que l’obligation faite aux professionnels vaut pour les contrats en cours d’exécution à la date d’entrée en vigueur du dispositif.
 
 Dans une certaine mesure, cette disposition présente une portée rétroactive en ce qu’elle affecte des relations contractuelles préexistantes. Néanmoins, il peut être considéré qu’elle ne porte pas une atteinte disproportionnée à l’économie des conventions passées entre consommateurs et professionnels et que, dès lors, elle ne contrevient pas aux exigences constitutionnelles ou conventionnelles (2).
 
@@ -2585,20 +2567,20 @@ Au-delà du formalisme encadrant la conclusion et l’exécution des contrats ou
 
 Objet des articles L. 121-1 à L. 121-7 du code de la consommation, les pratiques commerciales déloyales font partie des pratiques commerciales interdites (1). Au sens de l’article L. 121-1 du code de la consommation, il s’agit d’une pratique « contraire aux exigences de la diligence professionnelle » et qui altère – ou est susceptible d’altérer – de manière substantielle le comportement économique du consommateur normalement informé et raisonnablement attentif et avisé, à l’égard d’un bien ou d’un service. La notion se divise en deux sous-catégories.
 
-● Les pratiques commerciales trompeuses constituent la première catégorie, définie notamment aux articles L. 121-2 à L. 121-4 du code de la consommation. Si la notion recouvre de nombreuses pratiques énumérées par le code de la consommation, il ressort des termes de l’article L. 121-2 que, pour l’essentiel, ces pratiques peuvent être caractérisées par deux circonstances :
+- Les pratiques commerciales trompeuses constituent la première catégorie, définie notamment aux articles L. 121-2 à L. 121-4 du code de la consommation. Si la notion recouvre de nombreuses pratiques énumérées par le code de la consommation, il ressort des termes de l’article L. 121-2 que, pour l’essentiel, ces pratiques peuvent être caractérisées par deux circonstances :
 
 (1) Cf. chapitre Ier du titre II du livre Ier du code de la consommation. La catégorie des pratiques commerciales interdites présente un large champ d’application, dont relèvent notamment l’abus de faiblesse ainsi que le refus et la subordination de vente et de prestation de services.
 
 <!-- p. 116 -->
 <!-- entete-page: — 116 — -->
 
-# – en premier lieu, la création d’une confusion avec un autre bien ou service, une marque, un nom commercial ou un autre signe distinctif d’un concurrent ;
+- en premier lieu, la création d’une confusion avec un autre bien ou service, une marque, un nom commercial ou un autre signe distinctif d’un concurrent ;
 
-# – en second lieu, des allégations, indications ou présentations fausses ou de nature à induire en erreur et portant sur des éléments relatifs aux produits ou services vendus.
+- en second lieu, des allégations, indications ou présentations fausses ou de nature à induire en erreur et portant sur des éléments relatifs aux produits ou services vendus.
 
 # L’article L. 121-5 du code de la consommation précise que les pratiques commerciales trompeuses peuvent être caractérisées à l’égard des professionnels et des non-professionnels.
 
-# ● La seconde catégorie est celle des pratiques commerciales agressives, dont la définition résulte des articles L. 121-6 et L. 121-7 du code de la consommation.
+- La seconde catégorie est celle des pratiques commerciales agressives, dont la définition résulte des articles L. 121-6 et L. 121-7 du code de la consommation.
 
 En application de l’article L. 121-6, une pratique peut relever de cette qualification dès lors que, du fait de sollicitations répétées et insistantes ou de l’usage d’une contrainte physique ou morale, et compte tenu des circonstances qui l’entourent :
 
@@ -2639,24 +2621,24 @@ Par ailleurs, la sanction de ces pratiques commerciales déloyales peut donner �
 
 # Le code de la consommation prévoit également des sanctions spécifiques selon la nature du délit :
 
-# – dans le cas d’une condamnation pour pratiques commerciales trompeuses, le code autorise le tribunal à ordonner, par tous moyens appropriés, l’affichage ou la diffusion de l’intégralité ou d’une partie de la décision ou d’un communiqué informant le public des motifs et du dispositif de celle-ci (1) ;
+- dans le cas d’une condamnation pour pratiques commerciales trompeuses, le code autorise le tribunal à ordonner, par tous moyens appropriés, l’affichage ou la diffusion de l’intégralité ou d’une partie de la décision ou d’un communiqué informant le public des motifs et du dispositif de celle-ci (1) ;
 
 (1) Article L. 132-4 du code de la consommation. Sur le fondement de cette disposition, le tribunal peut également ordonner la diffusion, aux frais de la personne condamnée, d’une ou de plusieurs annonces rectificatives.
 
 <!-- p. 118 -->
 <!-- entete-page: — 118 — -->
 
-# – pour la répression des pratiques commerciales agressives, le régime établi par le code de la consommation comporte également des sanctions civiles, en l’occurrence la possibilité d’obtenir la nullité du contrat conclu (en vertu de l’article L. 132-10 du code de la consommation).
+- pour la répression des pratiques commerciales agressives, le régime établi par le code de la consommation comporte également des sanctions civiles, en l’occurrence la possibilité d’obtenir la nullité du contrat conclu (en vertu de l’article L. 132-10 du code de la consommation).
 
 ### B. LES POUVOIRS D’ENQUÊTE ET DE SANCTION DE LA DGCCRF : DES RESSOURCES ÉTENDUES ET SANS CESSE À RENOUVELER
 
 Direction générale du ministère chargé de l’économie et des finances, la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) participe à la préservation de l’ordre public économique (1). À ce titre, ses missions portent sur trois domaines essentiels :
 
-# – la régulation concurrentielle des marchés : relèvent ainsi de sa compétence la lutte contre les ententes et les abus de position dominante (la DGCCRF peut saisir l’Autorité de la concurrence), la modernisation des règles de fonctionnement des marchés, la lutte contre les pratiques commerciales déloyales pour assurer notamment la loyauté des relations entre les fournisseurs et les distributeurs, l’examen de la situation de la commande publique ;
+- la régulation concurrentielle des marchés : relèvent ainsi de sa compétence la lutte contre les ententes et les abus de position dominante (la DGCCRF peut saisir l’Autorité de la concurrence), la modernisation des règles de fonctionnement des marchés, la lutte contre les pratiques commerciales déloyales pour assurer notamment la loyauté des relations entre les fournisseurs et les distributeurs, l’examen de la situation de la commande publique ;
 
-# – la protection économique des consommateurs : il incombe à la DGCCRF de s’assurer de la qualité des produits (alimentaires ou non-alimentaires) et des services vendus (application des règles d’étiquetage, de composition et de dénomination des marchandises, contrôle des falsifications et tromperies, etc.) ;
+- la protection économique des consommateurs : il incombe à la DGCCRF de s’assurer de la qualité des produits (alimentaires ou non-alimentaires) et des services vendus (application des règles d’étiquetage, de composition et de dénomination des marchandises, contrôle des falsifications et tromperies, etc.) ;
 
-# – la préservation de la sécurité des consommateurs, notamment par des actions préventives face aux risques de dangerosité de certains produits.
+- la préservation de la sécurité des consommateurs, notamment par des actions préventives face aux risques de dangerosité de certains produits.
 
 ### 1. Des pouvoirs en rapport avec des missions exigeantes
 
@@ -2675,13 +2657,13 @@ D’après l’étude d’impact (1), un tel dispositif présente l’avantage d
 
 En second lieu, l’efficacité de l’action de la DGCCRF apparait conditionnée par le développement récent de procédures d’injonction dans l’ensemble de ses domaines de compétence. Participe ainsi du renforcement de ses moyens la possibilité de prononcer :
 
-# – des injonctions administratives en matière de protection économique et physique du consommateur (article L. 521-1 du code de la consommation) ;
+- des injonctions administratives en matière de protection économique et physique du consommateur (article L. 521-1 du code de la consommation) ;
 
 - des injonctions de mise en conformité (articles L. 521-1 à L. 521-3-1 du code de la consommation) : en particulier, l’article L. 521-3 autorise la DGCCRF à enjoindre à un professionnel, responsable de plein droit à l’égard du consommateur de la bonne exécution des obligations résultant du contrat conclu à distance et incapable de remplir ses obligations, de ne plus prendre aucun paiement avant la livraison intégrale du bien ou l’exécution effective du service, ainsi que d’informer le consommateur de l’injonction dont il a fait l’objet.
 
 L’article L. 521-3-1 du même code confère à la direction le pouvoir de prononcer des mesures à l’encontre des opérateurs de plateforme qui se sont rendus coupables d’infractions aux règles touchant aux informations précontractuelles, aux pratiques commerciales, ainsi qu’à la conformité et à la sécurité des produits à partir d’une interface en ligne, après une injonction laissée sans suite. Sur ce fondement, il peut notamment être imposé à un opérateur de plateforme en ligne ou de plateformes exploitant des logiciels permettant d’accéder à une interface en ligne, d’afficher un message avertissant les consommateurs du risque de préjudice encouru lorsqu’ils accèdent à un contenu manifestement illicite. En cas d’infraction passible d’une peine d’au moins deux ans d’emprisonnement et de nature à porter une atteinte grave à la loyauté des transactions ou à l’intérêt des consommateurs, l’autorité administrative peut notifier les adresses électroniques des interfaces en ligne dont les contenus sont manifestement illicites pour que toute mesure utile destinée à faire cesser leur référencement soit prise. La loi permet à la DGCCRF, en dernier ressort, d’ordonner aux opérateurs de registre ou aux bureaux d’enregistrement de domaines de prendre une mesure de blocage d’un nom de domaine, d’une durée maximale de trois mois renouvelable une fois, suivie, si l’infraction constatée persiste, d’une mesure de suppression ou de transfert du nom de domaine à l’autorité compétente.
 
-# – des injonctions sous astreinte en matière de pratiques commerciales restrictives de concurrence (article L. 470-1 du code de commerce).
+- des injonctions sous astreinte en matière de pratiques commerciales restrictives de concurrence (article L. 470-1 du code de commerce).
 
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 125, juillet 2022.
 
@@ -2692,13 +2674,13 @@ L’article L. 521-3-1 du même code confère à la direction le pouvoir de pron
 
 Les analyses développées dans le cadre des auditions conduites par la rapporteure accréditent l’idée selon laquelle les dispositions accordant des moyens d’action nouveaux à la DGCCRF s’insèrent parfois malaisément dans le droit en vigueur. Les problèmes évoqués au cours des auditions semblent notamment résulter de procédures n’intégrant pas (ou mal) les spécificités de son action au regard des exigences tenant au respect des principes généraux du droit.
 
-● Ainsi, d’après les éléments recueillis, le droit positif ne prévoit pas de dispositif général d’échange d’informations entre les agents de la DGCCRF et les officiers et agents de police judiciaire. Un tel dispositif n’existe que dans certains domaines, comme la lutte contre la contrefaçon (article L. 512-21 du code de la consommation), la lutte contre les activités lucratives non déclarées portant atteinte à l’ordre et à la sécurité publics (1) ou encore la lutte contre le dopage (2).
+- Ainsi, d’après les éléments recueillis, le droit positif ne prévoit pas de dispositif général d’échange d’informations entre les agents de la DGCCRF et les officiers et agents de police judiciaire. Un tel dispositif n’existe que dans certains domaines, comme la lutte contre la contrefaçon (article L. 512-21 du code de la consommation), la lutte contre les activités lucratives non déclarées portant atteinte à l’ordre et à la sécurité publics (1) ou encore la lutte contre le dopage (2).
 
 Conformément aux dispositions de l’article 28 du code de procédure pénale, les agents de la DGCCRF détiennent certaines prérogatives de police judiciaire, qu’ils exercent dans les conditions et limites prévues par des règles spécifiques figurant notamment dans le code de la consommation. Alors qu’ils sont tenus de respecter le secret de l’enquête pénale, tout comme les officiers et les agents de la police judiciaire, ils ne peuvent pourtant pas échanger spontanément des informations avec ces derniers.
 
-● Dans la mise en œuvre de l’injonction fondée sur l’article L. 521-3-1 du code de la consommation, le secret professionnel et, le cas échéant, le secret de la procédure pénale s’opposent en pratique à la communication des éléments d’information sur les manquements ou infractions dont le constat se trouve à l’origine de la procédure aux prestataires de service d’information identifiés. Or, ces derniers bénéficient des garanties qui découlent du principe du contradictoire.
+- Dans la mise en œuvre de l’injonction fondée sur l’article L. 521-3-1 du code de la consommation, le secret professionnel et, le cas échéant, le secret de la procédure pénale s’opposent en pratique à la communication des éléments d’information sur les manquements ou infractions dont le constat se trouve à l’origine de la procédure aux prestataires de service d’information identifiés. Or, ces derniers bénéficient des garanties qui découlent du principe du contradictoire.
 
-● Des difficultés similaires peuvent également contrarier les actions de communication entreprises par la DGCCRF et destinées à conférer aux mesures prises un impact dissuasif. Suivant l’analyse livrée à la rapporteure, les dispositions en vigueur ne l’autorisent notamment pas à assurer la publicité des injonctions prononcées.
+- Des difficultés similaires peuvent également contrarier les actions de communication entreprises par la DGCCRF et destinées à conférer aux mesures prises un impact dissuasif. Suivant l’analyse livrée à la rapporteure, les dispositions en vigueur ne l’autorisent notamment pas à assurer la publicité des injonctions prononcées.
 
 La question se pose en particulier dans le cadre de la mise en œuvre d’une communication, par les agents de la DGCCRF, sur des faits faisant l’objet d’une procédure judiciaire à laquelle ils peuvent participer. À la suite de la modification opérée par la loi pour la confiance dans l’institution judiciaire (3), l’article 11 du code de procédure pénale accorde aux officiers de police judiciaire (OPJ) la possibilité de communiquer au nom et sous le contrôle du procureur de la République : cette faculté vise à prévenir « la propagation d’informations
 
@@ -2719,7 +2701,7 @@ Le I de l’article 9 du projet de loi insère quatre nouveaux articles au sein 
 
 ### 1. La création de deux circonstances aggravantes nouvelles pour les pratiques commerciales trompeuses et agressives
 
-● En premier lieu, les alinéas 3 et 6 de l’article 9 consacrent dans le code de la consommation la circonstance aggravante tenant à la conclusion d’un ou plusieurs contrats résultant de pratiques commerciales trompeuses ou agressives. Tel est l’objet de la création des articles L. 132-2-1 (pour les pratiques commerciales trompeuses) et L. 132-11-1 (pour les pratiques commerciales agressives).
+- En premier lieu, les alinéas 3 et 6 de l’article 9 consacrent dans le code de la consommation la circonstance aggravante tenant à la conclusion d’un ou plusieurs contrats résultant de pratiques commerciales trompeuses ou agressives. Tel est l’objet de la création des articles L. 132-2-1 (pour les pratiques commerciales trompeuses) et L. 132-11-1 (pour les pratiques commerciales agressives).
 
 Ces articles visent les situations dans lesquelles un professionnel obtient la souscription d’un engagement contractuel par des agissements susceptibles d’altérer le libre consentement d’un consommateur et pouvant relever du champ des pratiques qualifiées de trompeuses ou d’agressives. En cela, la circonstance
 
@@ -2742,7 +2724,7 @@ Aux termes de l’article L. 441-1 du code de la consommation, la tromperie peut
 
 La qualification s’applique pour la fourniture de biens ou de prestations de services.
 
-# ● En second lieu, les alinéas 4 et 7 du I de l’article 9 introduisent dans le régime de sanction des pratiques commerciales déloyales la circonstance aggravante d’infraction commise en « bande organisée ».
+- En second lieu, les alinéas 4 et 7 du I de l’article 9 introduisent dans le régime de sanction des pratiques commerciales déloyales la circonstance aggravante d’infraction commise en « bande organisée ».
 
 Suivant la précision apportée par l’étude d’impact (1), la notion obéit à la même définition que celle figurant à l’article 132-71 du code pénal. Au sens de cet article, constitue une bande organisée au sens de la loi tout groupement formé ou toute entente établie en vue de la préparation, caractérisée par un ou plusieurs faits matériels, d’une ou de plusieurs infractions.
 
@@ -2757,17 +2739,17 @@ Toutefois, au vu des éléments recueillis au cours des auditions, le recours à
 
 ### 2. Un relèvement sensible du quantum des peines encourues en cas de circonstances aggravantes
 
-● Le I de l’article 9 tend à alourdir les peines encourues en cas de pratiques commerciales trompeuses ou agressives dès lors que peut être caractérisée l’une des circonstances aggravantes qu’il insère dans le code de la consommation. Le texte propose d’infliger :
+- Le I de l’article 9 tend à alourdir les peines encourues en cas de pratiques commerciales trompeuses ou agressives dès lors que peut être caractérisée l’une des circonstances aggravantes qu’il insère dans le code de la consommation. Le texte propose d’infliger :
 
-# – trois ans d’emprisonnement pour la conclusion d’un ou plusieurs contrats obtenue par des pratiques commerciales trompeuses ou agressives (en application des articles L. 132-2-1 et L. 132-11-1 nouveaux du code de la consommation créés par les alinéas 3 et 6) ;
+- trois ans d’emprisonnement pour la conclusion d’un ou plusieurs contrats obtenue par des pratiques commerciales trompeuses ou agressives (en application des articles L. 132-2-1 et L. 132-11-1 nouveaux du code de la consommation créés par les alinéas 3 et 6) ;
 
-# – sept ans d’emprisonnement pour une pratique commerciale trompeuse ou agressive en bande organisée (en application des articles L. 132-2-2 et L. 132-11-2 nouveaux insérés dans le code de la consommation par les alinéas 4 et 7).
+- sept ans d’emprisonnement pour une pratique commerciale trompeuse ou agressive en bande organisée (en application des articles L. 132-2-2 et L. 132-11-2 nouveaux insérés dans le code de la consommation par les alinéas 4 et 7).
 
 Le 3° du I de l’article 9 procède au même alourdissement des sanctions applicables en cas de falsifications : en modifiant l’article L. 454-1 du code de la consommation, il porte de deux à trois ans la durée de la peine d’emprisonnement qui sanctionne les pratiques interdites relevant de cette qualification. Cette mesure peut être considérée comme une coordination de cohérence, au regard de la proximité entre les agissements relevant de la falsification et les pratiques commerciales déloyales visées par le présent projet de loi.
 
 # Rappelons qu’en l’état du droit en vigueur, les peines prévues pour ces deux infractions se limitent à 2 ans d’emprisonnement et une amende de 300 000 euros pour les pratiques commerciales trompeuses (article L. 132-2 du code de la consommation) et agressives (article L. 132-11 du même code).
 
-# ● En soi, le quantum des peines présente un caractère proportionné au regard des sanctions encourues pour d’autres infractions établies par le code de la consommation, telles que la tromperie.
+- En soi, le quantum des peines présente un caractère proportionné au regard des sanctions encourues pour d’autres infractions établies par le code de la consommation, telles que la tromperie.
 
 Du reste, le dispositif porté par l’article 9 paraît cohérent avec l’évolution du droit de l’Union européenne. Tout en reconnaissant aux États la prérogative de déterminer le régime des sanctions applicables (1), l’Union en effet tend à renforcer les obligations et sanctions destinées à prévenir et réprimer les pratiques commerciales déloyales attentatoires aux droits des consommateurs.
 
@@ -2788,13 +2770,11 @@ Au regard de son dispositif, ainsi que des précisions apportées par l’étude
 
 ### 1. Une ordonnance destinée à favoriser des améliorations procédurales dans un champ relativement circonscrit
 
-● Aux termes du premier alinéa du II de l’article 9, l’habilitation demandée par le Gouvernement vise à lui permettre de modifier par ordonnance des textes touchant à l’office de la DGCCRF en tant que gardienne de l’ordre public économique. Il s’agit en l’occurrence :
+- Aux termes du premier alinéa du II de l’article 9, l’habilitation demandée par le Gouvernement vise à lui permettre de modifier par ordonnance des textes touchant à l’office de la DGCCRF en tant que gardienne de l’ordre public économique. Il s’agit en l’occurrence :
 
-# – des dispositions relatives aux pouvoirs d’enquête et suites données aux contrôles de la DGCCRF, objet du livre V du code de la consommation (4) ;
+- des dispositions relatives aux pouvoirs d’enquête et suites données aux contrôles de la DGCCRF, objet du livre V du code de la consommation (4) ;
 
-# – des règles organisant la liberté des prix et de la concurrence, fixées par le livre IV du code de commerce (5) : celui-ci rassemble notamment les normes qui fondent la prévention et la répression des pratiques anticoncurrentielles, ainsi que le contrôle des concentrations économiques ; il traite également des conditions
-
-(1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 131, juillet 2022. (2) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, pp. 126-129, juillet 2022. (3) Assemblée générale du Conseil d’État, Avis sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat (NOR : ECOX2217989 L), considérant 25, p. 10, juillet 2022. (4) Articles L. 511 à L. 541-3 du code de la consommation. (5) Articles L. 410-1 à L. 490-14 du code de commerce.
+- des règles organisant la liberté des prix et de la concurrence, fixées par le livre IV du code de commerce (5) : celui-ci rassemble notamment les normes qui fondent la prévention et la répression des pratiques anticoncurrentielles, ainsi que le contrôle des concentrations économiques ; il traite également des conditions (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 131, juillet 2022. (2) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, pp. 126-129, juillet 2022. (3) Assemblée générale du Conseil d’État, Avis sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat (NOR : ECOX2217989 L), considérant 25, p. 10, juillet 2022. (4) Articles L. 511 à L. 541-3 du code de la consommation. (5) Articles L. 410-1 à L. 490-14 du code de commerce.
 
 <!-- p. 125 -->
 <!-- entete-page: — 125 — -->
@@ -2803,9 +2783,9 @@ Au regard de son dispositif, ainsi que des précisions apportées par l’étude
 
 Si elle présente l’inconvénient de donner un caractère extensif à l’habilitation, la mention « et s’il y a lieu, d’autres codes et lois » peut se justifier en réalité par une considération d’ordre pratique : la nécessité d’adapter certains textes affectés par les modifications réalisées dans le cadre de l’habilitation, afin d’assurer, par exemple, une coordination ou une évolution des références.
 
-# ● Ainsi que l’établissent les alinéas 10 à 13 du II de l’article 9, l’habilitation demandée au Parlement poursuit quatre objectifs :
+- Ainsi que l’établissent les alinéas 10 à 13 du II de l’article 9, l’habilitation demandée au Parlement poursuit quatre objectifs :
 
-# – premièrement, permettre l’échange d’informations entre les agents de la DGCCRF et les officiers et agents de police judiciaire : d’après l’étude d’impact (1), la modification réalisée par ordonnance consisterait à rétablir un dispositif général d’information par la création d’un nouvel article L. 512-21-1 du code de la consommation.
+- premièrement, permettre l’échange d’informations entre les agents de la DGCCRF et les officiers et agents de police judiciaire : d’après l’étude d’impact (1), la modification réalisée par ordonnance consisterait à rétablir un dispositif général d’information par la création d’un nouvel article L. 512-21-1 du code de la consommation.
 
 # Cette disposition donnerait aux agents de la DGCCRF le droit de solliciter des renseignements de la part des officiers et agents, comme sous l’empire du droit antérieur ;
 
@@ -2813,7 +2793,7 @@ Si elle présente l’inconvénient de donner un caractère extensif à l’habi
 
 La réalisation de cet objectif donnerait lieu à une modification de l’article L. 521-3-1 du code de la consommation afin d’introduire des dispositions spécifiques au regard du droit commun de la procédure contradictoire prévu par le code des relations entre le public et l’administration, afin de permettre un échange d’informations quant à l’objet d’une enquête en cours avec le prestataire visé ;
 
-# – troisièmement, renforcer les actions de communication de la DGCCRF sur les suites données à ses enquêtes afin de mieux sensibiliser les consommateurs, selon le principe du « name and shame ».
+- troisièmement, renforcer les actions de communication de la DGCCRF sur les suites données à ses enquêtes afin de mieux sensibiliser les consommateurs, selon le principe du « name and shame ».
 
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 130, juillet 2022. (2) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, pp. 128 et 130, juillet 2022.
 
@@ -2822,13 +2802,13 @@ La réalisation de cet objectif donnerait lieu à une modification de l’articl
 
 # Aux termes de l’étude d’impact (1), l’ordonnance aurait pour objet de modifier le code de la consommation, le code de commerce et le code de procédure pénale afin d’instaurer un dispositif de publicité applicable à :
 
-# • l’injonction administrative en matière de protection économique et physique du consommateur (article L. 521-1 du code de la consommation), sur le modèle de celle mentionnée à l’article L. 521-2 du même code ;
+- l’injonction administrative en matière de protection économique et physique du consommateur (article L. 521-1 du code de la consommation), sur le modèle de celle mentionnée à l’article L. 521-2 du même code ;
 
-# • l’injonction numérique (article L. 521-3-1 du même code) ;
+- l’injonction numérique (article L. 521-3-1 du même code) ;
 
-# • l’injonction sous astreinte en matière de pratiques commerciales restrictives de concurrence (article L. 470-1 du code de commerce) ;
+- l’injonction sous astreinte en matière de pratiques commerciales restrictives de concurrence (article L. 470-1 du code de commerce) ;
 
-# • la transaction-injonction en matière de pratique anticoncurrentielle (article L. 464-9 du même code).
+- la transaction-injonction en matière de pratique anticoncurrentielle (article L. 464-9 du même code).
 
 - quatrièmement, accorder aux agents de la DGCCRF la faculté de communiquer sur les procédures pénales auxquelles ils concourent, avec l’accord et sous le contrôle du procureur de la République : d’après l’étude d’impact (2), l’ordonnance introduirait dans le code de la consommation un dispositif reproduisant celui de l’article 11 du code de procédure pénale, ce qui aboutirait à donner aux agents de la direction les mêmes possibilités de s’exprimer sur des constats susceptibles d’entrer dans le cadre d’une procédure judiciaire que les officiers de police judiciaire, à la suite de l’entrée en vigueur de la loi pour la confiance dans l’institution judiciaire (3).
 
@@ -2930,7 +2910,7 @@ L’article 10 réforme les dispositions applicables au stockage du gaz naturel,
 
 Afin d’assurer son approvisionnement, la France est contrainte d’importer la quasi-totalité du gaz naturel qu’elle consomme – la production du dernier gisement encore actif en France, celui de Lacq, n’est en effet plus injectée dans le réseau depuis 2013. Le gaz naturel peut être importé de deux manières :
 
-# – soit par gazoduc, grâce à l’interconnexion des réseaux de transport entre les différents pays ;
+- soit par gazoduc, grâce à l’interconnexion des réseaux de transport entre les différents pays ;
 
 - soit au moyen de terminaux méthaniers. Le gaz naturel est alors acheminé par bateau, depuis les pays producteurs vers les pays importateurs, sous forme liquide. Il est ensuite regazéifié au niveau d’un port grâce à un terminal méthanier, afin de pouvoir être injecté dans les réseaux de transport.
 
@@ -2981,11 +2961,11 @@ Les opérateurs de stockage sont rémunérés par le revenu de ces enchères. Un
 
 L’article L. 421-6 du code de l’énergie dispose que si, à l’issue d’un cycle d’enchères, l’ensemble des capacités souscrites ne correspond pas aux stocks minimaux qui sont prévus, le ministre chargé de l’énergie peut imposer la constitution de stocks complémentaires :
 
-# – soit aux opérateurs ;
+- soit aux opérateurs ;
 
-# – soit aux fournisseurs ;
+- soit aux fournisseurs ;
 
-# – soit aux opérateurs et aux fournisseurs.
+- soit aux opérateurs et aux fournisseurs.
 
 Le même article prévoit une compensation pour les opérateurs de stockage qui seraient tenus de constituer des stocks complémentaires, mais pas pour les fournisseurs. Le ministère de la transition énergétique a précisé à ce sujet à votre rapporteure que la constitution de stocks par les fournisseurs est « directement compensée par la vente du gaz naturel à leurs clients », dans la mesure où ils se servent du gaz stocké pour approvisionner ces derniers.
 
@@ -3025,7 +3005,7 @@ Compte tenu des tensions sur l’approvisionnement en gaz précédemment rappel�
 <!-- p. 135 -->
 <!-- entete-page: — 135 — -->
 
-# – « sécuriser un éventuel remplissage anticipé ou renforcé des infrastructures de stockage », d’autre part.
+- « sécuriser un éventuel remplissage anticipé ou renforcé des infrastructures de stockage », d’autre part.
 
 Quant aux bénéfices pour le consommateur final et selon le ministère de la transition énergétique, la réforme proposée renforce la flexibilité du système d’approvisionnement et sa capacité d’adaptation à la demande des consommateurs, ainsi que la prévention du risque de pénurie de gaz et de flambée des prix.
 
@@ -3056,11 +3036,11 @@ Concrètement, la mesure a pour but de « pouvoir fixer une trajectoire de rempl
 
 - l’article 10 modifie l’article L. 421-6 du code de l’énergie : seuls les fournisseurs devront constituer des stocks complémentaires, sur décision ministérielle, en cas de capacités souscrites insuffisantes. Cela signifie que les opérateurs de stockage ne pourront plus être sollicités pour assurer cette mission ;
 
-# – il est prévu que le ministre chargé de l’énergie ordonne aux opérateurs de constituer les stocks de sécurité nécessaires au respect de la trajectoire de remplissage dans les hypothèses suivantes :
+- il est prévu que le ministre chargé de l’énergie ordonne aux opérateurs de constituer les stocks de sécurité nécessaires au respect de la trajectoire de remplissage dans les hypothèses suivantes :
 
-# • si les capacités de stockage souscrites par les fournisseurs sont insuffisamment élevées, le cas échéant complétées par les stocks complémentaires constitués par les fournisseurs ;
+- si les capacités de stockage souscrites par les fournisseurs sont insuffisamment élevées, le cas échéant complétées par les stocks complémentaires constitués par les fournisseurs ;
 
-# • ou si le niveau d’utilisation des capacités de stockage souscrites laisse craindre que l’objectif minimal de remplissage ne soit pas atteint.
+- ou si le niveau d’utilisation des capacités de stockage souscrites laisse craindre que l’objectif minimal de remplissage ne soit pas atteint.
 
 # Ces stocks de sécurité pourront être constitués en priorité grâce aux capacités de stockage non souscrites par les fournisseurs, puis, au besoin, grâce à la part non utilisée des capacités souscrites.
 
@@ -3185,7 +3165,7 @@ L’équilibre des réseaux peut être menacé par divers facteurs comme, par ex
 
 - parmi les dispositions applicables à tous les types d’énergie, l’article L. 143-1 du code de l’énergie dispose qu’« en vue de remédier à une pénurie énergétique y compris localisée ou à une menace sur l’équilibre des échanges extérieurs, le Gouvernement peut, par décret en conseil des ministres, et pour une période déterminée, soumettre à contrôle et répartition, en tout ou en partie, les ressources en énergie et en produits énergétiques de toute nature » ;
 
-# – parmi les dispositions spécifiquement applicables à l’électricité et au gaz :
+- parmi les dispositions spécifiquement applicables à l’électricité et au gaz :
 
 - l’article L. 143-4 du code de l’énergie dispose que le ministre chargé de l’énergie peut, « en cas de crise grave sur le marché de l’énergie, de menace pour la sécurité ou la sûreté des réseaux et installations électriques, ou de risque pour la sécurité des personnes » prendre « des mesures temporaires de sauvegarde, notamment en matière d’octroi ou de suspension des autorisations d’exploiter des installations de production d’électricité » (3). Ces mesures ne peuvent pas faire l’objet d’une indemnisation ;
 
@@ -3214,9 +3194,9 @@ Compte tenu des risques brièvement rappelés ci-dessus, l’article 12 du proje
 
 Un article L. 143-6-1 nouveau est donc inséré dans le code de l’énergie, qui prévoit que le ministre chargé de l’énergie peut disposer, en cas de besoin, des installations de production d’électricité à partir de gaz naturel, selon les modalités suivantes :
 
-# – s’il existe une menace sur la sécurité d’approvisionnement en gaz naturel, il peut ordonner aux exploitants de telles installations la restriction ou la suspension de l’activité de leurs installations ;
+- s’il existe une menace sur la sécurité d’approvisionnement en gaz naturel, il peut ordonner aux exploitants de telles installations la restriction ou la suspension de l’activité de leurs installations ;
 
-# – si la sécurité d’approvisionnement en électricité est également menacée, le ministre peut réquisitionner les services exploitant ces installations, afin que ces dernières fonctionnent « uniquement selon les directives et sous le contrôle des opérateurs [que le ministre] désigne ».
+- si la sécurité d’approvisionnement en électricité est également menacée, le ministre peut réquisitionner les services exploitant ces installations, afin que ces dernières fonctionnent « uniquement selon les directives et sous le contrôle des opérateurs [que le ministre] désigne ».
 
 <!-- p. 143 -->
 <!-- entete-page: — 143 — -->
@@ -3238,9 +3218,9 @@ Le Conseil d’État souligne également, s’agissant de tels pouvoirs, qu’il
 
 - cette indemnisation tient compte, à titre exclusif, des dépenses « exposées d’une façon effective et nécessaire par l’exploitant, de la rémunération du travail, de l’amortissement et de la rémunération du capital, appréciés sur des bases normales ». Ces dispositions sont rédigées de manière identique à celles de l’article L. 2234-1 du code de la défense, applicables aux réquisitions liées à la défense nationale ;
 
-# – en revanche, l’indemnisation ne couvre pas la privation de profit qui peut résulter, pour l’exploitant, de l’impossibilité d’exploiter librement son installation ;
+- en revanche, l’indemnisation ne couvre pas la privation de profit qui peut résulter, pour l’exploitant, de l’impossibilité d’exploiter librement son installation ;
 
-# – les éventuelles recettes tirées du fonctionnement de l’installation soumise au régime de l’article 12 seront reversées à l’exploitant, en déduction de l’indemnité préalablement mentionnée.
+- les éventuelles recettes tirées du fonctionnement de l’installation soumise au régime de l’article 12 seront reversées à l’exploitant, en déduction de l’indemnité préalablement mentionnée.
 
 # Certaines dispositions du code de la défense relatives aux réquisitions trouvent également à s’appliquer, notamment sur la responsabilité de l’État en cas de dommages causés aux biens et services requis.
 
@@ -3319,17 +3299,17 @@ Le terminal méthanier flottant demeure donc un navire et c’est cette nature p
 
 - « le type de navire qui sera utilisé devra respecter les dispositions du Recueil IGC [Recueil international de règles relatives à la construction et à l’équipement des navires transportant des gaz liquéfiés en vrac], tel que défini à la Règle 11 de la Partie C du Chapitre VII de la Convention SOLAS [Convention internationale de 1974 sur la sauvegarde de la vie humaine en mer] et rendu d’application obligatoire par la Règle 12 de ce même chapitre ». Il est en outre nécessaire de garantir le maintien de la navigabilité du terminal : l’un des avantages du terminal flottant par rapport à un terminal méthanier classique est en effet son caractère réversible. Il faut donc que le navire puisse repartir lorsque le besoin aura cessé ;
 
-# – « les opérations de transfert et déchargement devront respecter les dispositions du règlement général de transport et de manutention des marchandises dangereuses dans les ports maritimes ainsi que celles du règlement local » ;
+- « les opérations de transfert et déchargement devront respecter les dispositions du règlement général de transport et de manutention des marchandises dangereuses dans les ports maritimes ainsi que celles du règlement local » ;
 
-# – enfin, le préfet peut toujours prescrire des mesures complémentaires.
+- enfin, le préfet peut toujours prescrire des mesures complémentaires.
 
 # b. Le régime du droit d’accès des tiers existant pour les terminaux terrestres s’applique aux terminaux flottants
 
 # Les dispositions de droit commun applicables en matière de droit d’accès des tiers à un terminal GNL flottant sont identiques à celles applicables aux terminaux méthaniers terrestres :
 
-# – droit d’accès des tiers régi par les articles L. 111-97 à L. 111-104 du code de l’énergie et tarif d’utilisation de l’installation établi de manière transparente et non discriminatoire (article L. 452-1-2 du même code) ;
+- droit d’accès des tiers régi par les articles L. 111-97 à L. 111-104 du code de l’énergie et tarif d’utilisation de l’installation établi de manière transparente et non discriminatoire (article L. 452-1-2 du même code) ;
 
-# – possibilité d’un régime dérogatoire au droit d’accès des tiers mentionné à l’article L. 111-109 du même code.
+- possibilité d’un régime dérogatoire au droit d’accès des tiers mentionné à l’article L. 111-109 du même code.
 
 <!-- p. 148 -->
 <!-- entete-page: — 148 — -->
@@ -3357,7 +3337,7 @@ Les dispositions sur le droit d’accès des tiers sont adaptées en ce qu’ell
 <!-- p. 149 -->
 <!-- entete-page: — 149 — -->
 
-# – les gestionnaires de réseau de transport de gaz naturel reversent leur dû aux opérateurs, selon des modalités fixées par la CRE ;
+- les gestionnaires de réseau de transport de gaz naturel reversent leur dû aux opérateurs, selon des modalités fixées par la CRE ;
 
 - si les recettes issues de l’exploitation du terminal sont supérieures aux coûts associés à l’obligation de maintien en exploitation, l’excédent de recettes est reversé par l’exploitant au gestionnaire de réseau, selon des modalités fixées par la CRE.
 
@@ -3436,11 +3416,11 @@ Un tel projet peut être soumis, le cas échéant, à évaluation environnementa
 
 Les dispositions encadrant le recours à une telle dérogation figurent à l’article 2, paragraphe 4, de la directive 2011/92/UE (1). La dispense d’évaluation environnementale n’est permise que « lorsque l’application desdites dispositions entraînerait une atteinte à la finalité du projet, pour autant que les objectifs de la présente directive soient atteints ». Un certain nombre d’obligations incombent néanmoins aux États membres lorsqu’une évaluation n’est pas réalisée, afin d’assurer la bonne prise en compte des incidences environnementales du projet, en particulier :
 
-# – examiner si une autre forme d’évaluation conviendrait ;
+- examiner si une autre forme d’évaluation conviendrait ;
 
-# – mettre à la disposition du public, le cas échéant, les informations obtenues grâce à une autre forme d’évaluation, ainsi que celles relatives à la décision d’accorder une dispense et les motivations qui l’accompagnent ;
+- mettre à la disposition du public, le cas échéant, les informations obtenues grâce à une autre forme d’évaluation, ainsi que celles relatives à la décision d’accorder une dispense et les motivations qui l’accompagnent ;
 
-# – informer la Commission européenne des motifs d’une telle exemption et lui fournir les informations mises à disposition de leurs ressortissants.
+- informer la Commission européenne des motifs d’une telle exemption et lui fournir les informations mises à disposition de leurs ressortissants.
 
 # Cette directive n’a pas été transposée en droit interne.
 
@@ -3463,7 +3443,7 @@ Une transposition ponctuelle de dispositions de la directive 2011/92/UE est ains
 
 - le Conseil rappelle que le droit de l’Union européenne ne permet d’instituer un régime d’instruction dérogatoire qu’à titre exceptionnel et pour des projets définis. C’est bien le cas en l’espèce, puisque l’article 14 dispose que les dérogations prévues s’appliquent au projet d’installation d’un terminal méthanier flottant dans la circonscription du grand port fluviomaritime de l’axe Seine (site du Havre) ;
 
-# – le Conseil considère que ces dérogations « trouvent dans l’urgence s’attachant à la mise en service de cet équipement particulier un intérêt général suffisant pour les justifier » ;
+- le Conseil considère que ces dérogations « trouvent dans l’urgence s’attachant à la mise en service de cet équipement particulier un intérêt général suffisant pour les justifier » ;
 
 - enfin, le Conseil admet la possibilité de déroger à la procédure d’évaluation environnementale grâce à une transposition ponctuelle de la directive 2011/92/UE précitée : « La circonstance que cette disposition de la directive, qui ouvre une faculté aux États membres, n’ait pas été transposée, en droit interne, par des dispositions générales introduites dans le code de l’environnement, ne fait pas obstacle à ce que des dispositions particulières, destinées à ne régir qu’un seul projet, opèrent une telle transposition, qui demeure nécessaire ».
 
@@ -3471,9 +3451,9 @@ Une transposition ponctuelle de dispositions de la directive 2011/92/UE est ains
 
 # Le périmètre d’application défini par l’article 14 du projet de loi apparaît particulièrement circonscrit :
 
-# – les dispositions prévues s’appliquent uniquement au projet de terminal méthanier flottant du Havre ;
+- les dispositions prévues s’appliquent uniquement au projet de terminal méthanier flottant du Havre ;
 
-# – les dérogations permises devront être « strictement proportionnées » aux besoins du projet et ne sont valables que jusqu’au 1er janvier 2025 ;
+- les dérogations permises devront être « strictement proportionnées » aux besoins du projet et ne sont valables que jusqu’au 1er janvier 2025 ;
 
 - le type de construction concerné est défini de manière précise et limitative : « une canalisation de transport de gaz naturel d’une longueur de moins de cinq kilomètres ainsi que (…) la construction des installations annexes qui lui sont associées ».
 
@@ -3488,11 +3468,11 @@ Le I de l’article 14 dispose ainsi que l’instruction du projet peut être co
 
 Le II de l’article prévoit la possibilité d’exonérer le projet d’évaluation environnementale, le cas échéant après examen au cas par cas. Cette dispense sera accordée par le ministre chargé de l’environnement. Certaines informations doivent être mises à disposition du public par l’autorité compétente avant d’accorder l’autorisation :
 
-# – le projet de décision de dispense et les motifs qui justifient cette dernière ;
+- le projet de décision de dispense et les motifs qui justifient cette dernière ;
 
-# – un dossier établi par le porteur de projet et qui fait état des incidences notables de celui-ci sur la santé et l’environnement, avec les mesures de compensation prévues le cas échéant ;
+- un dossier établi par le porteur de projet et qui fait état des incidences notables de celui-ci sur la santé et l’environnement, avec les mesures de compensation prévues le cas échéant ;
 
-# – les raisons qui expliquent en quoi l’évaluation environnementale porterait atteinte à la finalité du projet.
+- les raisons qui expliquent en quoi l’évaluation environnementale porterait atteinte à la finalité du projet.
 
 # En application des dispositions de la directive 2011/92/UE, la Commission européenne devra être informée du projet de décision.
 
@@ -3565,9 +3545,9 @@ Le cœur du dispositif de soutien aux salariés des centrales à charbon repose 
 
 # Durant ce congé, le salarié perçoit une allocation versée par l’employeur et prise en charge par l’État. Le montant de cette allocation est égal à :
 
-# – 70 % de la rémunération mensuelle brute moyenne perçue par le salarié au cours des douze mois précédant le congé de reclassement, durant les six premiers mois du CAS ;
+- 70 % de la rémunération mensuelle brute moyenne perçue par le salarié au cours des douze mois précédant le congé de reclassement, durant les six premiers mois du CAS ;
 
-# – puis 65 % de cette rémunération à compter du septième mois du CAS.
+- puis 65 % de cette rémunération à compter du septième mois du CAS.
 
 Dans une logique d’incitation au retour à l’emploi, le salarié bénéficiaire de ce dispositif s’engage à suivre des actions de formation et de validation des acquis de l’expérience professionnelle, l’ordonnance prévoyant notamment un accès facilité au dispositif Pro A et aux formations du répertoire national des certifications professionnelles (RNCP). Le salarié qui retrouve un emploi avant le terme du congé peut poursuivre le CAS auprès d’un nouvel employeur. La prise en charge financière de l’allocation par l’État se trouve alors réduite, le nouvel employeur devant assumer un reste à charge de 10 % durant les six premiers mois de la poursuite du congé et de 20 % à compter du septième mois.
 
@@ -3616,7 +3596,7 @@ Le présent article introduit un article 21 bis au sein de l’ordonnance n° 20
 <!-- p. 160 -->
 <!-- entete-page: — 160 — -->
 
-● Le I ouvre un nouveau cas, très délimité, autorisant le recours aux contrats de travail à durée déterminée (CDD) ou aux contrats de mission aux entreprises ayant mis en œuvre un PSE – en l’espèce, Gazel Énergie –, en sus des cas mentionnés aux articles L. 1242-2, L. 1242-3, L. 1251-6 et L. 1251-7 du code du travail : celui d’une reprise temporaire d’activité résultant de la mise en œuvre, par l’autorité administrative, de la faculté ouverte par l’article 16 du présent projet de loi pour faire face aux menaces sur l’approvisionnement en électricité.
+- Le I ouvre un nouveau cas, très délimité, autorisant le recours aux contrats de travail à durée déterminée (CDD) ou aux contrats de mission aux entreprises ayant mis en œuvre un PSE – en l’espèce, Gazel Énergie –, en sus des cas mentionnés aux articles L. 1242-2, L. 1242-3, L. 1251-6 et L. 1251-7 du code du travail : celui d’une reprise temporaire d’activité résultant de la mise en œuvre, par l’autorité administrative, de la faculté ouverte par l’article 16 du présent projet de loi pour faire face aux menaces sur l’approvisionnement en électricité.
 
 # Le paragraphe I précise par ailleurs les modalités, également dérogatoires, de ces contrats :
 
@@ -3624,11 +3604,11 @@ Le présent article introduit un article 21 bis au sein de l’ordonnance n° 20
 
 - Par dérogation à l’interdiction posée par les articles L. 1242-5 du code du travail relatif aux conditions de passation d’un CDD et L. 1251-9 du même code relatif à la conclusion d’un contrat de travail temporaire, l’employeur peut conclure de tels contrats dans les six mois suivant le licenciement économique (2°). Cette disposition s’applique tant pour la réembauche d’anciens que pour le recrutement de nouveaux salariés.
 
-● Le II fixe une durée maximale dérogatoire de trente-six mois pour la conclusion des CDD ou contrats de mission avec les anciens salariés de centrale à charbon fermée. La durée de trente-six mois doit permettre de couvrir les besoins en énergie de l’hiver 2022-2023 mais surtout l’ensemble des missions induites depuis la maintenance initiale jusqu’à la nouvelle fermeture de la centrale. En revanche, la durée de droit commun de dix-huit mois continuera de s’appliquer pour les éventuels salariés nouvellement recrutés.
+- Le II fixe une durée maximale dérogatoire de trente-six mois pour la conclusion des CDD ou contrats de mission avec les anciens salariés de centrale à charbon fermée. La durée de trente-six mois doit permettre de couvrir les besoins en énergie de l’hiver 2022-2023 mais surtout l’ensemble des missions induites depuis la maintenance initiale jusqu’à la nouvelle fermeture de la centrale. En revanche, la durée de droit commun de dix-huit mois continuera de s’appliquer pour les éventuels salariés nouvellement recrutés.
 
-● En complément, le III vient supprimer le délai de carence qui doit, en vertu des articles L. 1244-3 du code du travail pour le CDD et L. 1251-36 du même code pour le contrat de mission, s’écouler entre la fin du contrat et la réembauche d’un salarié pour le même poste, en cas de contrats successifs. Cette dérogation vise indifféremment les anciens salariés et les nouveaux embauchés afin d’assurer une continuité dans l’exécution des tâches indispensables à l’activité de la centrale.
+- En complément, le III vient supprimer le délai de carence qui doit, en vertu des articles L. 1244-3 du code du travail pour le CDD et L. 1251-36 du même code pour le contrat de mission, s’écouler entre la fin du contrat et la réembauche d’un salarié pour le même poste, en cas de contrats successifs. Cette dérogation vise indifféremment les anciens salariés et les nouveaux embauchés afin d’assurer une continuité dans l’exécution des tâches indispensables à l’activité de la centrale.
 
-# ● Enfin, le IV circonscrit l’application de ce nouvel article 21 bis à la période courant du 1er juillet 2022 au 31 décembre 2023, démontrant le caractère exceptionnel des dérogations apportées au code du travail.
+- Enfin, le IV circonscrit l’application de ce nouvel article 21 bis à la période courant du 1er juillet 2022 au 31 décembre 2023, démontrant le caractère exceptionnel des dérogations apportées au code du travail.
 
 <!-- p. 161 -->
 <!-- entete-page: — 161 — -->
@@ -3691,9 +3671,9 @@ Il faut rappeler que si la loi du 8 novembre 2019 précitée a bien limité le f
 
 Pour sécuriser le passage de l’hiver 2021-2022 dans un contexte d’indisponibilité d’une partie du parc nucléaire (en raison de problèmes de corrosion sous contrainte et des suites de la crise sanitaire), le décret n° 2022-123 du 5 février 2022 a modifié une première fois les dispositions de 2019, en prévoyant un plafond de :
 
-# – 1 kilotonne d’équivalents dioxyde de carbone par mégawatt de puissance électrique installée entre le 1er janvier 2022 et le 28 février 2022 ;
+- 1 kilotonne d’équivalents dioxyde de carbone par mégawatt de puissance électrique installée entre le 1er janvier 2022 et le 28 février 2022 ;
 
-# – 0,6 kilotonne d’équivalents dioxyde de carbone par mégawatt de puissance électrique installée entre le 1er mars 2022 et le 31 décembre 2022.
+- 0,6 kilotonne d’équivalents dioxyde de carbone par mégawatt de puissance électrique installée entre le 1er mars 2022 et le 31 décembre 2022.
 
 <!-- p. 164 -->
 <!-- entete-page: — 164 — -->
@@ -8435,7 +8415,7 @@ Dans ces conditions, si le revenu disponible brut (RDB) des Français doit croî
 
 # * * *
 
-# ● Le chapitre Ier du titre Ier du projet de loi concerne la valorisation du travail et le partage de la valeur.
+- Le chapitre Ier du titre Ier du projet de loi concerne la valorisation du travail et le partage de la valeur.
 
 # L’article 1er institue, à compter du 1er août 2022, une prime de partage de la valeur (PPV). Inspirée de la prime exceptionnelle pour le pouvoir d’achat (PEPA), créée au début de la précédente législature et plusieurs fois reconduite jusqu’au 31 mars dernier (1), elle s’en distingue par son caractère pérenne et par le triplement de ses plafonds ouvrant droit à plusieurs exonérations.
 
@@ -8503,11 +8483,11 @@ Malheureusement, la mise en œuvre de l’intéressement reste, dans les entrepr
 
 - l’employeur pourra instaurer unilatéralement un dispositif d’intéressement dans les entreprises de moins de 50 salariés en l’absence d’institutions représentatives du personnel – si cette absence ne résulte pas d’une carence de sa part – ou en cas d’échec des négociations, si l’entreprise n’est pas couverte par un accord de branche agréé, le dispositif pouvant ensuite être renouvelé par décision unilatérale ;
 
-# – la durée des dispositifs d’intéressement pourra être comprise entre un et cinq ans ;
+- la durée des dispositifs d’intéressement pourra être comprise entre un et cinq ans ;
 
-# – la mise en place d’un dispositif type via une procédure dématérialisée permettra de sécuriser pour la durée de l’accord les exonérations dont bénéficient les sommes versées au titre de l’intéressement dès le dépôt ;
+- la mise en place d’un dispositif type via une procédure dématérialisée permettra de sécuriser pour la durée de l’accord les exonérations dont bénéficient les sommes versées au titre de l’intéressement dès le dépôt ;
 
-# – pour accélérer la procédure, le contrôle formel des directions départementales de l’emploi, du travail et des solidarités sera supprimé.
+- pour accélérer la procédure, le contrôle formel des directions départementales de l’emploi, du travail et des solidarités sera supprimé.
 
 # L’article 4 a pour objet de faciliter la revalorisation des grilles salariales des branches en renforçant l’outil de la procédure de restructuration de celles-ci à la disposition du ministre chargé du travail.
 
@@ -8520,7 +8500,7 @@ Une modification législative paraît cependant nécessaire pour faire de l’im
 <!-- p. 370 -->
 <!-- entete-page: — 370 — -->
 
-# ● Le chapitre II de ce même titre Ier concerne les prestations sociales.
+- Le chapitre II de ce même titre Ier concerne les prestations sociales.
 
 # L’article 5 propose d’anticiper la revalorisation des pensions de retraite et d’une trentaine d’autres dispositifs.
 
@@ -8536,7 +8516,7 @@ La grande majorité des prestations (1) est revalorisée selon les modalités d�
 
 - au 1er avril, selon la progression de la valeur moyenne de l’IPC hors tabac sur la période allant de février de l’année N-1 à janvier de l’année N, par rapport à sa valeur moyenne sur la période allant de février de l’année N-2 à janvier de l’année N-1 ;
 
-# – ou, pour une minorité de prestations, au 1er octobre. C’est le cas de l’aide à la vie familiale des anciens travailleurs migrants (AVIS).
+- ou, pour une minorité de prestations, au 1er octobre. C’est le cas de l’aide à la vie familiale des anciens travailleurs migrants (AVIS).
 
 Dans ce dernier cas de figure, la revalorisation correspond à la progression de la valeur moyenne de l’indice des prix sur la période allant d’août de l’année N-1 à juillet de l’année N par rapport à la valeur moyenne de l’indice sur la période allant d’août de l’année N-2 à juillet de l’année N-1.
 
@@ -8622,23 +8602,23 @@ Le rapporteur admet que la fixation du plafond d’évolution des loyers à 3,5 
 
 inférieur à l’IRL du deuxième trimestre 2022, ne permettaient pas de respecter cet équilibre entre propriétaires et locataires. Fixer un plafond d’évolution des loyers à 1 % dans le parc privé (CF102) aurait ainsi conduit à limiter la revalorisation des loyers à un niveau inférieur à celui constaté en 2019, alors même que le niveau d’inflation était beaucoup plus faible à l’époque. Le rapporteur rappelle que 26 % du parc locatif privé appartient à des propriétaires n’ayant qu’un ou deux logements en location. Il est enfin à noter que le plafonnement de la hausse des loyers à 3,5 % entraînerait un transfert des bailleurs aux locataires de l’ordre de 705 millions d’euros en comparaison de l’évolution spontanée des loyers.
 
-# ● Le chapitre II du titre III comprend des dispositions relatives à la sécurité d’approvisionnement en électricité.
+- Le chapitre II du titre III comprend des dispositions relatives à la sécurité d’approvisionnement en électricité.
 
 L’article 15 modifie l’ordonnance n° 2020-921 du 29 juillet 2020 portant diverses mesures d’accompagnement des salariés dans le cadre de la fermeture des centrales à charbon. Il permet aux centrales à charbon qui ont repris leur activité afin de faire face à une menace pesant sur la sécurité d’approvisionnement en électricité, dont la fermeture était prévue par la loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat et qui ont mis en œuvre un plan de sauvegarde de l’emploi (PSE), de réembaucher sur la base du volontariat en contrat à durée déterminée (CDD) ou en contrat de mission des salariés en congé de reclassement ou de recruter de nouveaux salariés. Plusieurs dérogations au code du travail sont ainsi prévues, dont la portée varie selon les salariés concernés.
 
 # Pour les anciens salariés des centrales en congé de reclassement renforcé ou en congé d’accompagnement spécifique au titre du PSE, l’article 15 :
 
-# – autorise la suspension du congé de reclassement ou d’accompagnement spécifique en cas de réembauche en CDD ou en contrat de mission des salariés volontaires (1° du I du nouvel article 21 bis de l’ordonnance précitée) ;
+- autorise la suspension du congé de reclassement ou d’accompagnement spécifique en cas de réembauche en CDD ou en contrat de mission des salariés volontaires (1° du I du nouvel article 21 bis de l’ordonnance précitée) ;
 
-# – crée une obligation du report du terme initial du congé de reclassement ou du congé d’accompagnement spécifique à due concurrence des périodes de travail effectuées par les salariés concernés (même 1°) ;
+- crée une obligation du report du terme initial du congé de reclassement ou du congé d’accompagnement spécifique à due concurrence des périodes de travail effectuées par les salariés concernés (même 1°) ;
 
-# – autorise la conclusion du CDD ou du contrat de mission pour une durée maximale pouvant atteindre 36 mois (III dudit article 21 bis).
+- autorise la conclusion du CDD ou du contrat de mission pour une durée maximale pouvant atteindre 36 mois (III dudit article 21 bis).
 
 # Pour tous les salariés recrutés, l’article 15 :
 
-# – autorise l’embauche en CDD ou en contrat de mission sur un poste précédemment occupé par un salarié licencié pour motif économique, pendant les six mois qui suivent le licenciement (2° du même I) ;
+- autorise l’embauche en CDD ou en contrat de mission sur un poste précédemment occupé par un salarié licencié pour motif économique, pendant les six mois qui suivent le licenciement (2° du même I) ;
 
-# – autorise le renouvellement, sans délai de carence, des CDD ou des contrats de mission (III dudit article 21 bis).
+- autorise le renouvellement, sans délai de carence, des CDD ou des contrats de mission (III dudit article 21 bis).
 
 <!-- p. 376 -->
 <!-- entete-page: — 376 — -->
@@ -9475,21 +9455,21 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 
 ### ANNEXE N° 1 : LISTE DES PERSONNES AUDITIONNÉES PAR LA RAPPORTEURE DE LA COMMISSION DES AFFAIRES SOCIALES
 
-# – Confédération française démocratique du travail (CFDT) – M. Luc Mathieu, secrétaire national, Mme Mylène Jacquot, secrétaire générale de l’UFFA CFDT, et M. Paul Busi, secrétaire confédéral
+- Confédération française démocratique du travail (CFDT) – M. Luc Mathieu, secrétaire national, Mme Mylène Jacquot, secrétaire générale de l’UFFA CFDT, et M. Paul Busi, secrétaire confédéral
 
-# – Force ouvrière (FO) – M. Frédéric Souillot, secrétaire général, et M. Michel Beaugas, secrétaire confédéral en charge de l’emploi et des retraites
+- Force ouvrière (FO) – M. Frédéric Souillot, secrétaire général, et M. Michel Beaugas, secrétaire confédéral en charge de l’emploi et des retraites
 
-# – Confédération française de l’encadrement-Confédération générale des cadres (CFE-CGC) – Mmes Raphaëlle Bertholon, secrétaire nationale, et Anaïs Filsoofi, chargée d’études Économie et fiscalité
+- Confédération française de l’encadrement-Confédération générale des cadres (CFE-CGC) – Mmes Raphaëlle Bertholon, secrétaire nationale, et Anaïs Filsoofi, chargée d’études Économie et fiscalité
 
-# – Confédération française des travailleurs chrétiens (CFTC) – M. Cyril Chabanier, président
+- Confédération française des travailleurs chrétiens (CFTC) – M. Cyril Chabanier, président
 
-# – Confédération des petites et moyennes entreprises (CPME) (*) – M. François Asselin, président, et M. Adrien Dufour, chargé de mission pour les affaires publiques et l’organisation
+- Confédération des petites et moyennes entreprises (CPME) (*) – M. François Asselin, président, et M. Adrien Dufour, chargé de mission pour les affaires publiques et l’organisation
 
-# – Direction générale du travail (DGT) du ministère du travail, du plein emploi et de l’insertion – Mme Aurore Vitou, adjointe de la sous-directrice des relations individuelles et collectives du travail
+- Direction générale du travail (DGT) du ministère du travail, du plein emploi et de l’insertion – Mme Aurore Vitou, adjointe de la sous-directrice des relations individuelles et collectives du travail
 
 - Conseil de la protection sociale des travailleurs indépendants (CPSTI) – M. Grégoire Leclercq, président de la commission de la communication et qualité de service, M. Éric Le Bont, directeur, et M. Olivier Maillebuau, secrétaire général
 
-# – Direction de la sécurité sociale (DSS) – M. Franck Von Lennep, directeur
+- Direction de la sécurité sociale (DSS) – M. Franck Von Lennep, directeur
 
 # Par ailleurs, la rapporteure a reçu une contribution écrite de la Confédération générale du travail (CGT).
 
@@ -9502,58 +9482,58 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 
 ### Liste des personnes auditionnées par Mme Sandra Marsaud
 
-# – France Assureurs (*) – M. Franck Le Vallois, directeur général, M. François Rosier, directeur juridique, et Mme Viviana Mitrache-Rimbaud, responsable du département affaires parlementaires
+- France Assureurs (*) – M. Franck Le Vallois, directeur général, M. François Rosier, directeur juridique, et Mme Viviana Mitrache-Rimbaud, responsable du département affaires parlementaires
 
-# – La Mutualité française (*) – M. Jean-Philipe Diguet, directeur de l’assurance, et Mme Meriem Bouchefra, responsable des affaires publiques
+- La Mutualité française (*) – M. Jean-Philipe Diguet, directeur de l’assurance, et Mme Meriem Bouchefra, responsable des affaires publiques
 
-# – UFC-Que Choisir (*) – M. Matthieu Robin, responsable adjoint des études La Mutualité française, et M. Damien Barbosa, chargé de mission relations institutionnelles
+- UFC-Que Choisir (*) – M. Matthieu Robin, responsable adjoint des études La Mutualité française, et M. Damien Barbosa, chargé de mission relations institutionnelles
 
-# – Consommation Logement Cadre de vie (CLCV) (*) – M. Olivier Gayraud, juriste
+- Consommation Logement Cadre de vie (CLCV) (*) – M. Olivier Gayraud, juriste
 
-# – Consommation Logement Cadre de vie (CLCV) (*) – M. David Rodrigues, responsable juridique
+- Consommation Logement Cadre de vie (CLCV) (*) – M. David Rodrigues, responsable juridique
 
-# – Confédération nationale du logement (CNL) (*) – M. Eddie Jacquemart, président, et Mme Jocelyne Herbinski, secrétaire confédérale
+- Confédération nationale du logement (CNL) (*) – M. Eddie Jacquemart, président, et Mme Jocelyne Herbinski, secrétaire confédérale
 
-# – Association Force ouvrières consommateurs (AFOC) (*) – M. Alain Misse, juriste, et M. David Rousset, secrétaire général
+- Association Force ouvrières consommateurs (AFOC) (*) – M. Alain Misse, juriste, et M. David Rousset, secrétaire général
 
-# – Union nationale des propriétaires immobiliers (UNPI) (*) – M. Pierre Hautus, directeur général
+- Union nationale des propriétaires immobiliers (UNPI) (*) – M. Pierre Hautus, directeur général
 
-# – Fédération nationale des offices publics de l’habitat (FOPH) (*) – M. Laurent Goyard, directeur général, et M. Jean-Christophe Margelidon, directeur général adjoint
+- Fédération nationale des offices publics de l’habitat (FOPH) (*) – M. Laurent Goyard, directeur général, et M. Jean-Christophe Margelidon, directeur général adjoint
 
-# – Fédération nationale de l’immobilier (FNAIM) (*) – M. Jean-Marc Torollion, président
+- Fédération nationale de l’immobilier (FNAIM) (*) – M. Jean-Marc Torollion, président
 
-# – Union des syndicats de l’immobilier (UNIS) (*) – M. Denis Géniteau, président-adjoint, en charge de la gestion locative, et M. Géraud Delvolvé, délégué général
+- Union des syndicats de l’immobilier (UNIS) (*) – M. Denis Géniteau, président-adjoint, en charge de la gestion locative, et M. Géraud Delvolvé, délégué général
 
-# – Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) – M. Pierre Chambu, administrateur général de l’État, chef du service de la protection des consommateurs et de la régulation des marchés
+- Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) – M. Pierre Chambu, administrateur général de l’État, chef du service de la protection des consommateurs et de la régulation des marchés
 
-# – Direction générale du Trésor – M. Quentin Guerineau, chef du bureau Assur 2, et M. Jérémy Hadjadj, adjoint au chef du bureau
+- Direction générale du Trésor – M. Quentin Guerineau, chef du bureau Assur 2, et M. Jérémy Hadjadj, adjoint au chef du bureau
 
 <!-- p. 412 -->
 <!-- entete-page: — 412 — -->
 
 ### Liste des personnes auditionnées par Mme Maud Bregeon
 
-# – Électricité de France (EDF) (*) – M. Bertrand Le Thiec, directeur des affaires publiques, M. Patrice Bruel, directeur des régulations, et Mme Véronique Loy, directrice adjointe des affaires publiques
+- Électricité de France (EDF) (*) – M. Bertrand Le Thiec, directeur des affaires publiques, M. Patrice Bruel, directeur des régulations, et Mme Véronique Loy, directrice adjointe des affaires publiques
 
-# – Commission de régulation de l’énergie (CRE) – M. Dominique Jamme, directeur général, M. Nicolas Deloge, directeur des réseaux, M. Aodren Munoz, chargé des relations institutionnelles, et Mme Olivia Fritzinger, directrice communication et relations institutionnelles
+- Commission de régulation de l’énergie (CRE) – M. Dominique Jamme, directeur général, M. Nicolas Deloge, directeur des réseaux, M. Aodren Munoz, chargé des relations institutionnelles, et Mme Olivia Fritzinger, directrice communication et relations institutionnelles
 
-# – GRT Gaz (*) – M. Thierry Trouvé, directeur général, Mme Agnès Boulard, responsable des relations institutionnelles, et M. Philippe Madiec, directeur de la stratégie et de la régulation
+- GRT Gaz (*) – M. Thierry Trouvé, directeur général, Mme Agnès Boulard, responsable des relations institutionnelles, et M. Philippe Madiec, directeur de la stratégie et de la régulation
 
-# – GRDF (*) – Mme Laurence Poirier-Dietz, directrice générale, M. Thierry Foix, directeur relations clientèle, et M. Jean-François Blain-Béligon, chef de projet Stratégie et relations parlementaires, direction Stratégie
+- GRDF (*) – Mme Laurence Poirier-Dietz, directrice générale, M. Thierry Foix, directeur relations clientèle, et M. Jean-François Blain-Béligon, chef de projet Stratégie et relations parlementaires, direction Stratégie
 
 - Téréga (*) – Mme Marie-Claire Aoun, directrice de la prospective et des relations institutionnelles, Mme Agnès Butterlin, directrice finance, achats et RSE, M. Olivier Béatrix, secrétaire général, et Mme Mathilde Woringer, responsable du pôle des relations institutionnelles nationales et européennes
 
-# – Union des industries utilisatrices d’énergie (UNIDEN) (*) – M. Nicolas de Warren, président, Mme Sophia Elasri, présidente de la commission pétrole et gaz, M. Gildas Barreyre, président de la commission électricité, et M. Fabrice Alexandre, président de Communication et Institutions
+- Union des industries utilisatrices d’énergie (UNIDEN) (*) – M. Nicolas de Warren, président, Mme Sophia Elasri, présidente de la commission pétrole et gaz, M. Gildas Barreyre, président de la commission électricité, et M. Fabrice Alexandre, président de Communication et Institutions
 
 - Comité de liaison des entreprises consommatrices d’électricité (CLEEE) (*) – M. Frank Roubanovitch, président
 
-# – Ministère de la transition énergétique et ministère de la transition écologique et de la cohésion des territoires – Mme Sophie Mourlon, directrice de l’énergie
+- Ministère de la transition énergétique et ministère de la transition écologique et de la cohésion des territoires – Mme Sophie Mourlon, directrice de l’énergie
 
-# – Association française du gaz (AFG) (*) – M. Thierry Chapuis, délégué général, M. Max-Erwann Gastineau, responsable affaires publiques, et M. Sébastien Lacombe, Storengy
+- Association française du gaz (AFG) (*) – M. Thierry Chapuis, délégué général, M. Max-Erwann Gastineau, responsable affaires publiques, et M. Sébastien Lacombe, Storengy
 
 - Association française indépendante de l’électricité et du gaz (AFIEG) (*) – M. Géry Lecerf, président
 
-# – Union française de l’électricité (UFE) (*) – M. Rudy Cluzel, responsable des relations institutionnelles France
+- Union française de l’électricité (UFE) (*) – M. Rudy Cluzel, responsable des relations institutionnelles France
 
 - Association nationale des opérateurs détaillants en énergie (ANODE) (*) – Mme Naima Idir, directrice des affaires réglementaires et du business development
 

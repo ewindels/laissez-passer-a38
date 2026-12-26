@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2015 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2016, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2015 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros . Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -764,7 +770,7 @@ Le pilotage de la politique d’emploi des travailleurs handicapés a été renf
 
 - la cartographie du maintien en emploi élaborée dans le cadre de la convention multipartite a été mise en ligne sur le site du ministère en novembre 2016. Elle permet d’accéder à une représentation synthétique du parcours d’une personne qui risque de perdre son emploi ou son activité du fait de son état de santé. Elle détaille les outils mobilisables et le rôle des acteurs du maintien en emploi à chaque étape du parcours, quel que soit le statut de la personne.
 
-### – l’accès à la formation des personnes en situation de handicap a été érigé en priorité du plan 500 000 : ce plan a permis à 78 000 demandeurs d’emploi en situation de handicap de bénéficier d’une formation en 2016, contre 44 000 en 2015.
+- l’accès à la formation des personnes en situation de handicap a été érigé en priorité du plan 500 000 : ce plan a permis à 78 000 demandeurs d’emploi en situation de handicap de bénéficier d’une formation en 2016, contre 44 000 en 2015.
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1650,7 +1656,7 @@ Les crédits inscrits en LFI 2016 étaient de 1 811,85 M€ en autorisations d�
 
 Ces crédits couvrent la participation de l’État :
 
-● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 1 774,51 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 1 774,51 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 1 473,20M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ;
 
@@ -1667,7 +1673,7 @@ Ces crédits couvrent la participation de l’État :
 <!-- p. 54 -->
 <!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ● au niveau de la sous-action 2 « coordination du service public de l’emploi »
+- au niveau de la sous-action 2 « coordination du service public de l’emploi »
 
 - au financement des maisons de l’emploi pour un montant de 13,61 M€ en autorisations d’engagement et de 18,84 M€ en crédits de paiement.
 
@@ -1743,7 +1749,7 @@ La différence entre budgétisation et exécution provient de la baisse du nombr
 
 Les bénéficiaires de l’ASS en 2016 ont passé 353 jours en moyenne dans le dispositif.
 
-### ● (B) L’allocation équivalent retraite (AER)
+### (B) L’allocation équivalent retraite (AER)
 
 <!-- tableau id=p055-t502 pages=55 -->
 ● (B) L’allocation équivalent retraite (AER)
@@ -1759,7 +1765,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 
 En 2016, les bénéficiaires de l’AER ont passé en moyenne 365 jours dans le dispositif. L’AER n’enregistre plus d’entrées depuis le 1 er janvier 2009. Toutefois, les effectifs encore présents dans le dispositif ont été plus forts que prévus en loi de finances initiale ce qui se traduit par une dépense supplémentaire de 8,76 M€.
 
-### ● (C) L’allocation de solidarité spécifique – Formation (ASS-F)
+- (C) L’allocation de solidarité spécifique – Formation (ASS-F)
 
 <!-- tableau id=p055-t679 pages=55 -->
 ● (C) L’allocation de solidarité spécifique – Formation (ASS-F)
@@ -1782,7 +1788,7 @@ Les bénéficiaires de l’ASS-F en 2016 ont passé 266 jours en moyenne dans le
 
 La dépense pour l’allocation est supérieure aux crédits prévus en loi de finances initiale. Cette augmentation s’explique principalement par une hausse du nombre de mandatés moyens de l’ASS-F à hauteur de 3 634 allocataires au lieu de 2 632 prévus en LFI. Pour mémoire, l’ASS-F est versée aux bénéficiaires de l’ASS qui suivent une formation inscrite dans un Projet Personnalisé d’Accès à l’Emploi (PPAE) et ne peuvent bénéficier d’aucune autre rémunération de formation. L’augmentation des effectifs est vraisemblablement liée à la mise en œuvre sur l’exercice 2016 du plan d’urgence pour l’emploi, financé par l’État en particulier l'effort de 500 000 formations supplémentaires pour les personnes en recherche d’emploi.
 
-### ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
+- (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p056-t288 pages=56 -->
 ● (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
@@ -1800,7 +1806,7 @@ Les bénéficiaires de l’ASS-ACCRE en 2016 ont passé 346 jours en moyenne dan
 
 La dépense est inférieure aux crédits prévus en loi de finances initiale, du fait d’un nombre de bénéficiaires inférieur à celui prévu en LFI. Par ailleurs, ce dispositif n’est financé par le Fonds de solidarité que pour les cohortes antérieures au 31 décembre 2008.
 
-### ● (E) Intéressement ASS
+### (E) Intéressement ASS
 
 <!-- tableau id=p056-t488 pages=56 -->
 ● (E) Intéressement ASS
@@ -1824,7 +1830,7 @@ Ainsi, en 2016, la prime forfaitaire mensuelle d’intéressement à la reprise 
 <!-- p. 57 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
-### ● (F) L’allocation fonds intermittents
+### (F) L’allocation fonds intermittents
 
 <!-- tableau id=p057-t143 pages=57 -->
 ● (F) L’allocation fonds intermittents
@@ -1878,7 +1884,7 @@ Cette dépense constitue un transfert aux ménages.
 
 ### 3. ALLOCATION ÉQUIVALENT RETRAITE (AER) 2009 ET 2010 ET PRIME TRANSITOIRE DE SOLIDARITÉ (PTS)
 
-### ● L’allocation équivalent retraite (AER)
+### L’allocation équivalent retraite (AER)
 
 Les dépenses dont le détail est présenté ci-dessous ont été engagées afin de couvrir les soldes de paiement au titre des cohortes 2009 et 2010 les entrées dans le dispositif étant clôturées depuis le 1 er janvier 2011 et les dépenses attachées aux cohortes antérieures à la période 2009-2010 étant prises en charge par le Fonds de solidarité.
 
@@ -1915,7 +1921,7 @@ Cette dépense constitue un transfert aux ménages.
 <!-- p. 59 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
-### ● La prime transitoire de solidarité (PTS)
+### La prime transitoire de solidarité (PTS)
 
 Dans le cadre des mesures d’accompagnement des demandeurs d’emploi âgés de plus de 60 ans, le Gouvernement a décidé d’instaurer une prime transitoire de solidarité (PTS) vers la retraite d’un montant de 300 euros par mois instituée par le décret n° 2015-860 du 15 juillet 2015. Les modalités de financement du dispositif sont définies dans une convention entre l’État et Pôle emploi.
 
@@ -1966,7 +1972,7 @@ Cette dépense constitue un transfert aux ménages.
 
 ### 5. PARTICIPATION DE L’ÉTAT À L’INDEMNISATION DE CERTAINES CATÉGORIES DE PUBLICS (ALLOCATION COMPLÉMENTAIRE ET INTERMITTENTS)
 
-● Allocation complémentaire (ACO) L’allocation complémentaire est versée à des demandeurs d’emploi qui ont atteint l’âge de liquidation de leur pension à taux plein dans un régime de retraite, mais qui ne peuvent percevoir qu’une partie de leur pension parce qu’ils ont effectué une partie de leur carrière dans une profession pour laquelle le régime de retraite de base prévoit un âge de départ plus tardif pour bénéficier du taux plein.
+- Allocation complémentaire (ACO) L’allocation complémentaire est versée à des demandeurs d’emploi qui ont atteint l’âge de liquidation de leur pension à taux plein dans un régime de retraite, mais qui ne peuvent percevoir qu’une partie de leur pension parce qu’ils ont effectué une partie de leur carrière dans une profession pour laquelle le régime de retraite de base prévoit un âge de départ plus tardif pour bénéficier du taux plein.
 
 Les crédits inscrits en LFI pour 2016s’élevaient à 0,48M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -1974,7 +1980,7 @@ La dépense 2016 s’est établie à 0,31 M€ en autorisations d’engagement e
 
 Ce dispositif constitue un transfert aux ménages.
 
-### ● Intermittents
+### Intermittents
 
 Dans ce cadre du rapport de la mission sur l’intermittence dans le secteur du spectacle, le décret du 13 octobre 2014 relatif à la prise en charge financière du différé d’indemnisation applicable aux bénéficiaires des annexes VIII et X à la convention du 14 mai 2014 relative à l’indemnisation du chômage précise que l’État prend en charge financièrement la différence entre, d’une part, le montant d’allocations journalières correspondant au nombre de jours de différé d’indemnisation prévus par les règles issues des annexes VIII et X à la convention du 14 mai 2014 relative à l’indemnisation du chômage et, d’autre part, le montant d’allocations journalières correspondant au nombre de jours de différé d’indemnisation déterminé en application des règles issues des annexes VIII et X à la convention du 6 mai 2011 relative à l’indemnisation du chômage. La prise en charge de la non application du différé d’indemnisation pour les intermittents était prévue jusqu’au 30 juin 2016. A ce titre, les crédits inscrits en LFI 2016 s’élevaient à 42 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2131,7 +2137,7 @@ La dotation inscrite en LFI pour 2016 s’établissait à 4 429,86 M€ en autor
 
 Ces crédits couvrent la participation de l’État :
 
-### ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 3 884,14 M€ en autorisations d’engagement et de 3 317 M€ en crédits de paiement :
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 3 884,14 M€ en autorisations d’engagement et de 3 317 M€ en crédits de paiement :
 
 - aux contrats uniques d’insertion pour un montant de 2 314 M€ en autorisations d’engagement et de 2 051,29 M€ en crédits de paiement ;
 
@@ -2144,7 +2150,7 @@ Ces crédits couvrent la participation de l’État :
 
 Il convient de noter que l'Association de gestion du fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH) et le fonds pour l'insertion professionnelle des personnes handicapées dans la fonction publique (FIPHFP) ont contribué au financement des contrats aidés, à hauteur de 29 M€ chacun. Ces financements ont été directement versés à l'ASP en charge de la liquidation des aides attachées à ces emplois.
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »pour un montant de 1 643,24M€ en autorisations d’engagement et de 1 622,20 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »pour un montant de 1 643,24M€ en autorisations d’engagement et de 1 622,20 M€ en crédits de paiement :
 
 - à l’accompagnement renforcé des jeunes vers l’emploi pour un montant de513,01 M€ en autorisations d’engagement et de 491,75 M€ en crédits de paiement ;
 
@@ -2189,7 +2195,7 @@ L’écart entre la prévision et la réalisation sur les CAE s’explique par p
 
 Les prescriptions réalisées sur l’exercice 2016 se sont par ailleurs inscrites dans un mouvement d’amplification du ciblage des publics bénéficiaires des emplois aidés. Au 31 décembre 2016, 67,1 % des bénéficiaires de CAE étaient ainsi des demandeurs d’emploi de très longue durée, des habitants des quartiers prioritaires de la ville, des seniors ou des travailleurs handicapés.
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p066-t349 pages=66 -->
 ● Autorisations d’engagement
@@ -2203,7 +2209,7 @@ Les prescriptions réalisées sur l’exercice 2016 se sont par ailleurs inscrit
 
 Au regard des paramètres des contrats 2016, le niveau théorique d’engagement au titre des contrats de 2016 aurait dû s’élever à 1 964 M€. L’écart entre ce calcul estimatif et l’engagement effectivement réalisé au titre des CAE (1 944,85 M€) s’explique par la contribution du FIPHFP et de l'AGEFIPH au financement des CAE à hauteur de 47,81 M€ et le décalage en N+1 d’une partie de des engagements du mois de novembre et de décembre N.
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p066-t521 pages=66 -->
 ● Crédits de paiement
@@ -2235,7 +2241,7 @@ L’écart entre la prévision et la réalisation sur les CIE s’explique par p
 
 - au total, la prescription de CIE en 2016 s’est établie à 80 323 dont 22 575 CIE Starter dont la prise en charge financière est effectuée à hauteur de 45 % du SMIC. Au vu du rythme de prescription observé sur le début de l’exercice 2016, et de façon à assurer au mieux la tenue de l’enveloppe globale programmée sur l’année à hauteur de 75 000 contrats, le choix a été fait de donner pour instruction aux prescripteurs de limiter sur le dernier trimestre les prescriptions aux seuls CIE conclus sous la forme d’un contrat à durée indéterminée
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p067-t275 pages=67 -->
 ● Autorisations d’engagement
@@ -2251,7 +2257,7 @@ Au regard des paramètres des contrats 2016, le niveau théorique d’engagement
 
 L’écart entre ce calcul estimatif et l’engagement réalisé au titre des CIE (369,15 M€) s’explique par la part de la contribution du FIPHFP et de l'AGEFIPH affectée au financement des CIE (3,14 M€) et les modalités d’engagement des contrats aidés qui conduisent à engager les cohortes sur 7 mois avec un décalage en N+1 des engagements du mois de décembre N. Ainsi, la cohorte du 2nd semestre 2015 a conduit à des engagements en 2016 à hauteur de 53 M€. Par ailleurs, le montant des engagements effectués en 2016 au titre des contrats du mois de décembre 2015 a été plus important que celui correspondant aux engagements effectués en 2017 au titre des contrats réalisés en décembre 2016 (43 M€ contre 13 M€).
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p067-t510 pages=67 -->
 ● Crédits de paiement
@@ -2301,7 +2307,7 @@ L’écart entre la prévision et la réalisation s’explique par plusieurs fac
 
 - un dépassement de la programmation 2016 à hauteur de 9 907 contrats dont 3 733 contrats au cours du 1er semestre.
 
-### ● Autorisations d’engagement
+### Autorisations d’engagement
 
 <!-- tableau id=p068-t609 pages=68 -->
 ● Autorisations d’engagement
@@ -2320,7 +2326,7 @@ L’écart entre ce calcul estimatif et l’engagement réalisé au titre des em
 <!-- p. 69 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p069-t150 pages=69 -->
 ● Crédits de paiement
@@ -2341,7 +2347,7 @@ En nomenclature, ces dépenses constituent un transfert aux entreprises et aux a
 
 La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1 er janvier 2008. Les crédits prévus en LFI 2016 au titre de ces dispositifs s’établissaient à 10,71 M€ en autorisations d’engagement et en crédits de paiement. La consommation s’élève pour 2016 à 5,95 M€ en autorisations d’engagement et à 6,43 M€ en crédits de paiement.
 
-### ● Le contrat d’accès à l’emploi (CAE DOM)
+### Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM était une mesure permettant aux employeurs des départements d’outre-mer (ainsi que de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon) de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat.
 
@@ -2366,7 +2372,7 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 <!-- p. 70 -->
 <!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ● Le stage de formation et d’insertion professionnelle (SFIP)
+### Le stage de formation et d’insertion professionnelle (SFIP)
 
 Le SFIP est un dispositif propre à Mayotte et à Saint-Pierre et Miquelon qui prend la forme d'un stage d’insertion et de formation à l’emploi pour les publics éloignés de l’emploi. Aucun crédit n'était inscrit en LFI 2016 au titre de ce dispositif.
 
@@ -2374,7 +2380,7 @@ La consommation 2016 s’élève à 0,06 M€ en autorisations d’engagement et
 
 En nomenclature ces dépenses constituent un transfert aux autres collectivités.
 
-### ● Les chantiers de développement local (CDL)
+### Les chantiers de développement local (CDL)
 
 Les chantiers de développement local étaient un dispositif propre à Mayotte, visant à favoriser l’insertion professionnelle et à procurer une aide financière à des personnes âgées de plus de 26 ans à la recherche d’un emploi en contrepartie d’un travail d’intérêt général.
 
@@ -2384,13 +2390,13 @@ Une consommation de crédits à hauteur de 0,50 M€ en crédits de paiement a �
 
 En nomenclature, ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
-### ● Le congé de solidarité
+### Le congé de solidarité
 
 Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1 er janvier 2008 et aucun crédit budgétaire n'était prévu en LFI 2016 pour ce dispositif.
 
 La consommation de crédits s’élève en 2016 à 0,16 M€ en autorisations d’engagement et en crédits de paiement. Cependant, une partie de la dépense a été imputée sur le titre 3 et la dépense réelle au titre de ce dispositif s’élève à 0,54 M€ en autorisations d’engagement et en crédits de paiement. Ces dépenses s’expliquent par la durée souvent très importante (parfois plus de dix ans) des conventions conclues. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
-### ● Le contrat d’insertion par l’activité (CIA)
+### Le contrat d’insertion par l’activité (CIA)
 
 Le contrat d’insertion par l’activité était un dispositif prévu à l’article L. 522-8 du code de l’action sociale et des familles et consistait à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale.
 
@@ -4535,14 +4541,14 @@ Instauré par la loi n°2013-185 du 1er mars 2013, le contrat de génération a 
 
 - agir sur la qualité de l’emploi de trois manières :
 
-· privilégier les recrutements en CDI pour les jeunes pour permettre leur insertion durable dans l’emploi,
+- privilégier les recrutements en CDI pour les jeunes pour permettre leur insertion durable dans l’emploi,
 
-· favoriser le maintien en emploi et le recrutement des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail et en valorisant leurs savoir-faire et leurs compétences ;
+- favoriser le maintien en emploi et le recrutement des salariés seniors jusqu’à leur départ en retraite en aménageant leurs conditions de travail et en valorisant leurs savoir-faire et leurs compétences ;
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-· organiser la transmission des compétences au sein de l’entreprise que ce soit des seniors vers les jeunes, ou également des jeunes vers les seniors, ainsi que dans le cadre d’une transmission d’entreprise.
+- organiser la transmission des compétences au sein de l’entreprise que ce soit des seniors vers les jeunes, ou également des jeunes vers les seniors, ainsi que dans le cadre d’une transmission d’entreprise.
 
 Le contrat de génération s’adresse à l’ensemble des entreprises et de leurs salariés selon deux modalités différentes d’incitation :
 
@@ -4564,13 +4570,13 @@ Des nouvelles modalités financières ont été mises en œuvre en 2014 afin de 
 
 - S’agissant de l’aide contrat de génération :
 
-·         dans le cadre de la transmission d’entreprise de moins de 50 salariés, la limite d’âge maximale pour le jeune, fixée jusqu’alors à 26 ans, est relevée à 30 ans ;
+- dans le cadre de la transmission d’entreprise de moins de 50 salariés, la limite d’âge maximale pour le jeune, fixée jusqu’alors à 26 ans, est relevée à 30 ans ;
 
-·         les conditions d’attribution de l’aide financière contrat de génération sont assouplies en ce qui concerne les recrutements de jeunes en CDI à l’issue d’un contrat d’apprentissage. L’âge du jeune est pris en compte au début de la période d’apprentissage et non au début de l’exécution du contrat en CDI comme dans le droit commun ;
+- les conditions d’attribution de l’aide financière contrat de génération sont assouplies en ce qui concerne les recrutements de jeunes en CDI à l’issue d’un contrat d’apprentissage. L’âge du jeune est pris en compte au début de la période d’apprentissage et non au début de l’exécution du contrat en CDI comme dans le droit commun ;
 
-·         le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans.
+- le décret n° 2014-1046 du 12 septembre 2014 portant majoration de l’aide accordée au titre du contrat de génération a permis de porter l’aide versée à 8 000 euros pour les entreprises qui recrutent un jeune de moins de 26 ans en CDI et embauchent, simultanément ou au plus tôt six mois avant ce recrutement, un salarié âgé d’au moins 55 ans.
 
-·         pour les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l'aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
+- pour les entreprises de 50 à 299 salariés, ou appartenant à un groupe de 50 à 299 salariés, les conditions d’accès direct à l'aide sont désormais identiques à celles des moins de 50 salariés, sans nécessité de négociation préalable. Parallèlement, ces entreprises sont incitées à négocier sur le contrat de génération : elles devront ainsi être couvertes par un accord collectif ou, à défaut, par un plan d’action ou par un accord de branche étendu.
 
 S’agissant du volet conventionnel du contrat de génération, les conditions de l’obligation nouvelle de couverture par un accord collectif ou un plan d’action pour les entreprises de 50 à 299 salariés sont facilitées par les dispositions précisées par le décret n° 2015-249 du 3 mars 2015 portant diverses modifications des dispositions relatives au contrat de génération :
 
@@ -4901,11 +4907,11 @@ Les dépenses d’intervention 2016 au titre de cette action se sont élevées �
 
 Ces crédits ont été utilisés pour couvrir la participation de l’État dans les dispositifs suivants :
 
-### ● au niveau de la sous action 1 : « reconnaissance des compétences acquises par les personnes » :
+- au niveau de la sous action 1 : « reconnaissance des compétences acquises par les personnes » :
 
 - la validation des acquis de l’expérience (VAE), à hauteur de 1 M€ en autorisations d’engagement et 1,06 M€ en crédits de paiement.
 
-### ● au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
+- au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
 
 - les dispositifs de développement de l’alternance à tous les âges, à hauteur de 1 542,20 M€ en autorisations d’engagement et 1 397,66 M€ en crédits de paiement ;
 
@@ -6960,15 +6966,18 @@ L’ANSES concourt à la mise en œuvre de l’action n° 1 « Santé et sécuri
 
 Les grandes orientations annuelles, en la matière, sont définies au sein du comité d’orientation thématique (COT) santé-travail associant la direction de l’ANSES, le ou le(s) ministères concerné(s), les membres du conseil d’administration et les parties prenantes extérieures. Ces orientations s’appuient sur celles du COP 2012-2017 et du plan national santé environnement (PNSE 3) ainsi que du PST 3 : 1/ Les travaux relatifs au risque chimique. La prévention du risque chimique (la principale priorité des actions de l’ANSES en matière de santé au travail inscrite dans le COP comme le PST 3) se traduit par des actions concernant :
 
-·   la fixation des valeurs limites d’exposition professionnelle (VLEP) ; ·   la substitution des substances cancérogènes, mutagènes et reprotoxiques pour la reproduction (CMR) et/ou les perturbateurs endocriniens ; ·    les évaluations réglementaires dans le cadre du règlement communautaire (REACH) sur l'enregistrement, l'évaluation, l'autorisation et les restrictions des substances chimiques (5 substances prises en charge en 2016) ; ·   l’évaluation réglementaire des produits phytosanitaires et biocides au niveau européen. 2/ Les travaux sur les risques émergents et des thématiques spécifiques, en particulier : ·   les nanomatériaux (développements méthodologiques, évaluation de nanomatériaux particuliers, notamment la silice et le dioxyde de titane, gestion et exploitation des informations contenues dans la base de données des substances à l’état nanoparticulaire) ; ·   les champs électromagnétiques (CEM), notamment la caractérisation des expositions professionnelles dans le contexte réglementaire de la transposition de la directive européenne 2013/35 sur la prévention des risques liés aux CEM avant le 1er juillet 2016. 3/ La programmation et le soutien à la recherche en santé-travail : l’ANSES procède à la programmation et au soutien financier de la recherche dans le domaine de la santé au travail via, notamment, l’appel à projets de recherche (APR) en santé-environnement-travail qu’elle anime. 4/ Les travaux spécifiques produits sur saisine du ministère chargé du travail en 2016 ont été :
+- la fixation des valeurs limites d’exposition professionnelle (VLEP) ;
+- la substitution des substances cancérogènes, mutagènes et reprotoxiques pour la reproduction (CMR) et/ou les perturbateurs endocriniens ;
+- les évaluations réglementaires dans le cadre du règlement communautaire (REACH) sur l'enregistrement, l'évaluation, l'autorisation et les restrictions des substances chimiques (5 substances prises en charge en 2016) ;
+- l’évaluation réglementaire des produits phytosanitaires et biocides au niveau européen. 2/ Les travaux sur les risques émergents et des thématiques spécifiques, en particulier :
+- les nanomatériaux (développements méthodologiques, évaluation de nanomatériaux particuliers, notamment la silice et le dioxyde de titane, gestion et exploitation des informations contenues dans la base de données des substances à l’état nanoparticulaire) ;
+- les champs électromagnétiques (CEM), notamment la caractérisation des expositions professionnelles dans le contexte réglementaire de la transposition de la directive européenne 2013/35 sur la prévention des risques liés aux CEM avant le 1er juillet 2016. 3/ La programmation et le soutien à la recherche en santé-travail : l’ANSES procède à la programmation et au soutien financier de la recherche dans le domaine de la santé au travail via, notamment, l’appel à projets de recherche (APR) en santé-environnement-travail qu’elle anime. 4/ Les travaux spécifiques produits sur saisine du ministère chargé du travail en 2016 ont été :
 
 - l’évaluation des risques sanitaires pour les travailleurs exposés à des horaires atypiques, en particulier au travail de nuit ;
 
 - l’expertise sur les effets potentiels pour la santé des travailleurs de l’exposition à des fragments de clivage de minéraux (fibres d’amiante) dans les carrières et les chantiers de BTP ;
 
-- l’exploitation des données du réseau national de vigilance et de prévention des pathologies professionnelles
-
-(RNV3P) à des fins de vigilance sur les risques professionnels et les pathologies liées au travail et d’exploitation de données pour les saisines de l’agence ;
+- l’exploitation des données du réseau national de vigilance et de prévention des pathologies professionnelles (RNV3P) à des fins de vigilance sur les risques professionnels et les pathologies liées au travail et d’exploitation de données pour les saisines de l’agence ;
 
 - la poursuite des travaux sur les filières de production et d’utilisation de la silice cristalline ;
 

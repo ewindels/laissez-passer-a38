@@ -204,22 +204,22 @@ Source : Commission des affaires sociales d’après les données de la Dares (2
 
 Les signataires de l’ANI ont donc souhaité que ces entreprises puissent mettre en place plus facilement et plus systématiquement des dispositifs de partage de la valeur au profit de leurs salariés.
 
-● Dans cette logique, l’article 2 permet à titre expérimental aux entreprises de moins de 50 salariés de recourir à une formule de calcul de la réserve spéciale de participation dérogatoire lorsqu’elles mettent volontairement en place un dispositif de participation, qui est obligatoire pour les entreprises d’au moins 50 salariés. Cette formule, qui peut mener à un montant de mise en réserve inférieur au droit commun, permet de prendre en compte la spécificité de ces entreprises – et notamment les contraintes de trésorerie qu’elles peuvent rencontrer – et d’y encourager le recours à la participation.
+- Dans cette logique, l’article 2 permet à titre expérimental aux entreprises de moins de 50 salariés de recourir à une formule de calcul de la réserve spéciale de participation dérogatoire lorsqu’elles mettent volontairement en place un dispositif de participation, qui est obligatoire pour les entreprises d’au moins 50 salariés. Cette formule, qui peut mener à un montant de mise en réserve inférieur au droit commun, permet de prendre en compte la spécificité de ces entreprises – et notamment les contraintes de trésorerie qu’elles peuvent rencontrer – et d’y encourager le recours à la participation.
 
-● Conformément au souhait des partenaires sociaux, l’article 3 prévoit qu’à titre expérimental, pour une durée de 5 ans, les entreprises de 11 à 49 salariés qui réalisent durant trois exercices consécutifs un bénéfice net fiscal au moins égal à 1 % de leur chiffre d’affaires instituent, au cours de l’exercice suivant, un régime de participation ou d’intéressement, ou abondent un plan d’épargne salariale ou versent la prime de partage de la valeur.
+- Conformément au souhait des partenaires sociaux, l’article 3 prévoit qu’à titre expérimental, pour une durée de 5 ans, les entreprises de 11 à 49 salariés qui réalisent durant trois exercices consécutifs un bénéfice net fiscal au moins égal à 1 % de leur chiffre d’affaires instituent, au cours de l’exercice suivant, un régime de participation ou d’intéressement, ou abondent un plan d’épargne salariale ou versent la prime de partage de la valeur.
 
 L’article 3 bis étend ce dispositif aux structures de l’économie sociale et solidaire d’au moins 11 salariés qui réalisent durant trois exercices consécutifs un résultat excédentaire au moins égal à 1 % de leurs recettes. Elles devront instituer un régime d’intéressement ou abonder un plan d’épargne salariale ou verser la prime de partage de la valeur.
 
 Alors que l’ANI prévoit explicitement que « cette obligation entrera en vigueur au 1er janvier 2025 », l’Assemblée nationale l’a rendue applicable aux exercices ouverts après le 31 décembre 2023. Afin de retenir la date choisie par les partenaires sociaux, la commission a prévu que l’obligation s’applique aux exercices ouverts après le 31 décembre 2024.
 
-● Afin de favoriser le développement de la participation dans les entreprises qui atteignent le seuil de 50 salariés, la commission a adopté l’article 4 qui supprime le report de trois ans de l’obligation de mettre en place la participation pour les entreprises qui appliquent déjà un accord d’intéressement.
+- Afin de favoriser le développement de la participation dans les entreprises qui atteignent le seuil de 50 salariés, la commission a adopté l’article 4 qui supprime le report de trois ans de l’obligation de mettre en place la participation pour les entreprises qui appliquent déjà un accord d’intéressement.
 
 <!-- p. 9 -->
 <!-- entete-page: - 9 - -->
 
-● L’article 5 transpose la volonté exprimée dans l’ANI de mettre en place nouveau dispositif de partage de la valeur en cas d’augmentation exceptionnelle du bénéfice net fiscal de l’entreprise. Cet article prévoit ainsi d’imposer aux entreprises d’au moins 50 salariés, qui disposent d’un délégué syndical, de définir, par le biais de leurs accords de participation ou d’intéressement, une augmentation exceptionnelle du bénéfice ainsi que les modalités du partage de la valeur qui en découlera le cas échéant. La commission a approuvé la précision apportée par l’Assemblée nationale concernant les critères qui peuvent être retenus dans la définition d’une augmentation exceptionnelle du bénéfice (taille de l’entreprise, secteur d’activité, bénéfice des années précédents), en ce qu’ils permettent de sécuriser juridiquement ce dispositif.
+- L’article 5 transpose la volonté exprimée dans l’ANI de mettre en place nouveau dispositif de partage de la valeur en cas d’augmentation exceptionnelle du bénéfice net fiscal de l’entreprise. Cet article prévoit ainsi d’imposer aux entreprises d’au moins 50 salariés, qui disposent d’un délégué syndical, de définir, par le biais de leurs accords de participation ou d’intéressement, une augmentation exceptionnelle du bénéfice ainsi que les modalités du partage de la valeur qui en découlera le cas échéant. La commission a approuvé la précision apportée par l’Assemblée nationale concernant les critères qui peuvent être retenus dans la définition d’une augmentation exceptionnelle du bénéfice (taille de l’entreprise, secteur d’activité, bénéfice des années précédents), en ce qu’ils permettent de sécuriser juridiquement ce dispositif.
 
-● L’instauration de la prime exceptionnelle de pouvoir d’achat puis de la prime de partage de la valeur a permis à de nombreux salariés de bénéficier d’une redistribution de la valeur créée par les entreprises, en particulier dans les PME. La simplicité de versement de la prime et son régime social et fiscal incitatif ont permis une large diffusion du dispositif qui a contribué au soutien du pouvoir d’achat des salariés, dans un contexte de forte inflation.
+- L’instauration de la prime exceptionnelle de pouvoir d’achat puis de la prime de partage de la valeur a permis à de nombreux salariés de bénéficier d’une redistribution de la valeur créée par les entreprises, en particulier dans les PME. La simplicité de versement de la prime et son régime social et fiscal incitatif ont permis une large diffusion du dispositif qui a contribué au soutien du pouvoir d’achat des salariés, dans un contexte de forte inflation.
 
 La prime de partage de la valeur (PPV) peut être versée une fois par an à chaque salarié, dans la limite de 3 000 euros ou de 6 000 euros si l’entreprise met en œuvre un accord d’intéressement. Deux régimes d’exonérations distincts sont applicables selon la rémunération du bénéficiaire et le moment du versement de la prime. Elle est exonérée, dans la limite des plafonds :
 
@@ -247,9 +247,9 @@ Le contexte actuel de forte inflation justifie que le régime social et fiscal t
 
 La commission a donc adopté l’article 6, qui assure une transposition fidèle de l’accord.
 
-● L’article 7 concrétise la volonté exprimée dans l’ANI de mettre en place un nouveau dispositif de partage de la valeur permettant d’intéresser les salariés à la valorisation de leur entreprise. À la différence de l’actionnariat-salarié, la prime de partage de la valorisation de l’entreprise (PPVE) vise un public plus large, incluant notamment les salariés des entreprises non cotées. Mise en place via un accord spécifique, elle permet de verser aux salariés une prime qui reflète l’augmentation de la valeur de l’entreprise sur les trois dernières années, en bénéficiant d’un traitement fiscal et social incitatif. La commission a adopté l’article 7, qui transpose fidèlement l’ANI.
+- L’article 7 concrétise la volonté exprimée dans l’ANI de mettre en place un nouveau dispositif de partage de la valeur permettant d’intéresser les salariés à la valorisation de leur entreprise. À la différence de l’actionnariat-salarié, la prime de partage de la valorisation de l’entreprise (PPVE) vise un public plus large, incluant notamment les salariés des entreprises non cotées. Mise en place via un accord spécifique, elle permet de verser aux salariés une prime qui reflète l’augmentation de la valeur de l’entreprise sur les trois dernières années, en bénéficiant d’un traitement fiscal et social incitatif. La commission a adopté l’article 7, qui transpose fidèlement l’ANI.
 
-● La commission a adopté l’article 8 qui prévoit que les sommes perçues au titre de la prime de partage de la valeur et de la prime de partage de la valorisation de l’entreprise pourront être affectées à un plan d’épargne d’entreprise ou à un plan d’épargne retraite.
+- La commission a adopté l’article 8 qui prévoit que les sommes perçues au titre de la prime de partage de la valeur et de la prime de partage de la valorisation de l’entreprise pourront être affectées à un plan d’épargne d’entreprise ou à un plan d’épargne retraite.
 
 <!-- p. 11 -->
 <!-- entete-page: - 11 - -->
@@ -258,17 +258,17 @@ La commission a donc adopté l’article 6, qui assure une transposition fidèle
 
 ## PARTAGE DE LA VALEUR
 
-● La commission a adopté l’article 9, qui permet d’étendre aux accords de participation la possibilité existante pour l’intéressement consistant à prévoir le versement d’avances en cours d’exercice sur les sommes dues.
+- La commission a adopté l’article 9, qui permet d’étendre aux accords de participation la possibilité existante pour l’intéressement consistant à prévoir le versement d’avances en cours d’exercice sur les sommes dues.
 
-● L’article 10 du projet de loi vise à sécuriser la possibilité de fixer des salaires plancher et plafond en cas de choix d’une répartition de l’intéressement en fonction du salaire. La fixation de ces bornes permet une répartition des primes d’intéressement plus favorable aux bas salaires.
+- L’article 10 du projet de loi vise à sécuriser la possibilité de fixer des salaires plancher et plafond en cas de choix d’une répartition de l’intéressement en fonction du salaire. La fixation de ces bornes permet une répartition des primes d’intéressement plus favorable aux bas salaires.
 
 La commission a approuvé l’inscription de cette possibilité dans la loi, au même titre que ce qui est déjà prévu pour les accords de participation.
 
-● L’article 11 propose de simplifier la procédure de révision du contenu des plans d’épargne interentreprises, notamment en accélérant l’entrée en vigueur de la version modifiée du plan. Cet article, qui transpose fidèlement l’ANI, a été adopté par la commission.
+- L’article 11 propose de simplifier la procédure de révision du contenu des plans d’épargne interentreprises, notamment en accélérant l’entrée en vigueur de la version modifiée du plan. Cet article, qui transpose fidèlement l’ANI, a été adopté par la commission.
 
-● L’article 12, adopté par la commission, propose que pour l’attribution de l’intéressement et de la participation, un accord étendu de la branche professionnelle du travail temporaire puisse prévoir une durée d’ancienneté requise pour les salariés temporaires différente de celle des autres salariés, dans la limite de quatre‑vingt‑dix jours. Un tel accord pourra ainsi rehausser, pour les salariés temporaires, la durée d’ancienneté requise pour bénéficier de l’intéressement et de la participation et concentrer ainsi leur versement vers les salariés qui contribuent le plus aux performances de l’entreprise.
+- L’article 12, adopté par la commission, propose que pour l’attribution de l’intéressement et de la participation, un accord étendu de la branche professionnelle du travail temporaire puisse prévoir une durée d’ancienneté requise pour les salariés temporaires différente de celle des autres salariés, dans la limite de quatre‑vingt‑dix jours. Un tel accord pourra ainsi rehausser, pour les salariés temporaires, la durée d’ancienneté requise pour bénéficier de l’intéressement et de la participation et concentrer ainsi leur versement vers les salariés qui contribuent le plus aux performances de l’entreprise.
 
-● En revanche la commission a supprimé les articles 9 bis et 10 bis qui ne relèvent pas de la loi ou s’écartent des stipulations de l’ANI.
+- En revanche la commission a supprimé les articles 9 bis et 10 bis qui ne relèvent pas de la loi ou s’écartent des stipulations de l’ANI.
 
 D’une part, elle a supprimé l’article 9 bis qui prévoit que lorsque la déclaration des résultats d’un exercice est rectifiée par l’administration ou par le juge de l’impôt, le montant de la participation des salariés au bénéfice de cet exercice fasse l’objet d’un nouveau calcul tenant compte des rectifications apportées. Cet article relève manifestement du domaine réglementaire et il ne transpose aucune des stipulations de l’ANI.
 
@@ -431,9 +431,9 @@ Poursuivant l’objectif de transposer l’article 3 de l’ANI, le présent art
 
 ## II - Les modifications adoptées par l’Assemblée nationale
 
-● En commission, les députés ont adopté cet article sans modification.
+- En commission, les députés ont adopté cet article sans modification.
 
-● En séance publique, les députés ont adopté un amendement de M. Matthias Tavel visant à ce que la négociation en vue de l’examen de la nécessité de réviser les classifications permette d’assurer l’égalité professionnelle et d’améliorer la mixité des emplois, alors que ces enjeux ne devaient être, dans la rédaction initiale, que « pris en compte ».
+- En séance publique, les députés ont adopté un amendement de M. Matthias Tavel visant à ce que la négociation en vue de l’examen de la nécessité de réviser les classifications permette d’assurer l’égalité professionnelle et d’améliorer la mixité des emplois, alors que ces enjeux ne devaient être, dans la rédaction initiale, que « pris en compte ».
 
 Un amendement de M. Michel Castellani a également été adopté : il prévoit qu’à défaut d’initiative de la partie patronale, la négociation s’engage dans les quinze jours suivant la demande d’une organisation syndicale représentative dans la branche.
 
@@ -441,7 +441,7 @@ L’Assemblée nationale a adopté cet article ainsi modifié.
 
 ## III - La position de la commission
 
-● Dans un contexte d’inflation, de tensions de recrutement dans de nombreux secteurs d’activité et d’évolution du marché du travail, les classifications de branche revêtent une importance particulière. Disposer de grilles de classification actualisées et adaptées aux réalités du marché du travail permet de favoriser l’attractivité des métiers, notamment par l’évolution des rémunérations, de mieux valoriser les parcours professionnels et d’accompagner les entreprises dans leur gestion des ressources humaines.
+- Dans un contexte d’inflation, de tensions de recrutement dans de nombreux secteurs d’activité et d’évolution du marché du travail, les classifications de branche revêtent une importance particulière. Disposer de grilles de classification actualisées et adaptées aux réalités du marché du travail permet de favoriser l’attractivité des métiers, notamment par l’évolution des rémunérations, de mieux valoriser les parcours professionnels et d’accompagner les entreprises dans leur gestion des ressources humaines.
 
 C’est à ce titre que les signataires de l’accord national interprofessionnel ont rappelé, à l’article 3 de l’accord, que les branches sont tenues d’examiner au moins tous les cinq ans la nécessité de réviser leurs classifications et qu’ils ont demandé aux branches n’ayant pas respecté cette obligation de s’y conformer avant la fin de l’année 2023.
 
@@ -452,7 +452,7 @@ Le rapporteur partage pleinement les objectifs poursuivis par les signataires de
 
 Le rapporteur soutient donc le dispositif proposé, qui assure une transposition fidèle des stipulations de l’accord et qui imposera aux branches de se saisir à court terme de l’enjeu des classifications.
 
-● Toutefois, le rapporteur considère que les modifications apportées par l’Assemblée nationale s’écartent des stipulations de l’ANI.
+- Toutefois, le rapporteur considère que les modifications apportées par l’Assemblée nationale s’écartent des stipulations de l’ANI.
 
 D’une part, ni l’article L. 2241–15 du code du travail relatif aux classifications ni les stipulations de l’ANI ne prévoient qu’à défaut d’initiative de la partie patronale, la négociation s’engage dans les quinze jours suivant la demande d’une organisation syndicale représentative dans la branche.
 
@@ -470,18 +470,18 @@ Cet article propose que les branches professionnelles établissent, avant le 31 
 
 ## I - Le dispositif adopté par l’Assemblée nationale
 
-● Les signataires de l’accord national interprofessionnel du 10 février 2023 ont tenu à rappeler les outils à la disposition des acteurs du dialogue social en faveur de l’égalité professionnelle entre les femmes et les hommes.
+- Les signataires de l’accord national interprofessionnel du 10 février 2023 ont tenu à rappeler les outils à la disposition des acteurs du dialogue social en faveur de l’égalité professionnelle entre les femmes et les hommes.
 
 L’article 4 de l’ANI énumère ainsi les obligations de négociation sur l’égalité professionnelle entre les femmes et les hommes posées par le code du travail, tant au niveau de la branche que de l’entreprise, et prévoit que « afin d’avancer sur les questions d’égalité professionnelle entre les femmes et les hommes, les branches professionnelles lanceront, en lien avec leurs observatoires prospectifs des métiers et des qualifications de branche ou inter-branches lorsqu’ils existent, des travaux sur la mixité de leurs métiers pour favoriser une représentation équilibrée des femmes et des hommes dans l’ensemble des métiers de leur champ, afin d’accompagner les entreprises de leur secteur pour mieux prendre en compte ces enjeux. Les organisations signataires considèrent qu’il convient d’apprécier les niveaux de rémunérations au regard non seulement des classifications mais aussi des métiers repères. »
 
 <!-- p. 20 -->
 <!-- entete-page: - 20 - -->
 
-● Le présent article entend transposer dans la loi cet article 4 de l’ANI. Il a été introduit par l’adoption de trois amendements identiques de Mmes Michèle Peyron, Anne Bergantz et M. François Gernigon lors de l’examen du projet de loi en commission. Il a été modifié en séance publique par deux amendements rédactionnels du rapporteur.
+- Le présent article entend transposer dans la loi cet article 4 de l’ANI. Il a été introduit par l’adoption de trois amendements identiques de Mmes Michèle Peyron, Anne Bergantz et M. François Gernigon lors de l’examen du projet de loi en commission. Il a été modifié en séance publique par deux amendements rédactionnels du rapporteur.
 
 Il dispose que les organisations liées par une convention de branche ou, à défaut, par des accords professionnels établissent, avant le 31 décembre 2024, un bilan de l’action de la branche en faveur de la promotion et de l’amélioration de la mixité des emplois, prévu à l’article L. 2232‑9 du code du travail, assorti de propositions d’actions visant notamment à améliorer l’accompagnement des entreprises dans l’atteinte de cet objectif. Ce bilan et les propositions associées sont élaborés en lien avec l’observatoire prospectif des métiers et des qualifications mentionné à l’article L. 2241‑12 du même code.
 
-● Le présent article s’appuie ainsi sur les dispositions de l’article L. 2232-9 du code du travail, qui prévoit que les commissions paritaires permanentes de négociation et d’interprétation instituées dans chaque branche établissent un rapport annuel d’activité qui comprend notamment « un bilan de l’action de la branche en faveur de l’égalité professionnelle entre les femmes et les hommes, notamment en matière de classifications, de promotion de la mixité des emplois et d’établissement des certificats de qualification professionnelle, des données chiffrées sur la répartition et la nature des postes entre les femmes et les hommes ainsi qu’un bilan des outils mis à disposition des entreprises pour prévenir et agir contre le harcèlement sexuel et les agissements sexistes. »
+- Le présent article s’appuie ainsi sur les dispositions de l’article L. 2232-9 du code du travail, qui prévoit que les commissions paritaires permanentes de négociation et d’interprétation instituées dans chaque branche établissent un rapport annuel d’activité qui comprend notamment « un bilan de l’action de la branche en faveur de l’égalité professionnelle entre les femmes et les hommes, notamment en matière de classifications, de promotion de la mixité des emplois et d’établissement des certificats de qualification professionnelle, des données chiffrées sur la répartition et la nature des postes entre les femmes et les hommes ainsi qu’un bilan des outils mis à disposition des entreprises pour prévenir et agir contre le harcèlement sexuel et les agissements sexistes. »
 
 Il propose en outre, comme le prévoit l’article 4 de l’ANI, que les travaux des branches soient conduits en lien avec les observatoires prospectifs des métiers et des qualifications. Aux termes de l’article 31-3 de l’accord national interprofessionnel du 22 février 2018 relatif à l’accompagnement des évolutions professionnelles, l’investissement dans les compétences et le développement de l’alternance, « l’observatoire prospectif des métiers et des qualifications (OPMQ) constitue un outil technique paritaire d’information, de connaissance et d’analyse des besoins prioritaires des entreprises permettant aux branches professionnelles de conduire une politique d’emploi et de formation professionnelle. Il permet également d’anticiper les évolutions de l’emploi et des métiers, et d’alimenter les politiques nationales d’emploi et de formation. » Cet observatoire est placé sous l’autorité de la commission paritaire nationale emploi et formation professionnelle ou, à défaut, de l’instance paritaire politique désignée par la branche professionnelle.
 
@@ -536,7 +536,7 @@ Le principe de non-substitution trouve un tempérament dans le cas où douze moi
 
 - du point de vue de la collectivité, en ce qu’il participe à préserver l’équilibre financier des régimes de Sécurité sociale, en évitant de substituer aux rémunérations existantes, donc chargées, des primes de participation ou d’intéressement afin de profiter de leur statut fiscal et social avantageux.
 
-## • Ce principe trouve à ce jour à s’appliquer pour l’essentiel des dispositifs relatifs au partage de la valeur :
+- Ce principe trouve à ce jour à s’appliquer pour l’essentiel des dispositifs relatifs au partage de la valeur :
 
 - les sommes attribuées aux bénéficiaires en application de l’accord d’intéressement ou au titre du supplément d’intéressement1 ;
 
@@ -718,7 +718,7 @@ La commission a adopté cet article en prévoyant que l’obligation d’institu
 
 Le partage de la valeur créée par l’entreprise peut se traduire par la mise en place de la participation, de l’intéressement, par l’abondement d’un plan d’épargne salariale ou le versement de la prime de partage de la valeur.
 
-● Obligatoire pour les entreprises d’au moins 50 salariés, la participation a pour objet de garantir collectivement aux salariés le droit de participer aux résultats de l’entreprise et concourt à la mise en œuvre de la gestion participative dans l’entreprise. Elle prend la forme d’une participation financière à effet différé, calculée en fonction du bénéfice net de l’entreprise, constituant la réserve spéciale de participation1.
+- Obligatoire pour les entreprises d’au moins 50 salariés, la participation a pour objet de garantir collectivement aux salariés le droit de participer aux résultats de l’entreprise et concourt à la mise en œuvre de la gestion participative dans l’entreprise. Elle prend la forme d’une participation financière à effet différé, calculée en fonction du bénéfice net de l’entreprise, constituant la réserve spéciale de participation1.
 
 La participation est mise en place :
 
@@ -735,9 +735,9 @@ La participation est mise en place :
 <!-- p. 30 -->
 <!-- entete-page: - 30 - -->
 
-● Institué par l’entreprise à titre facultatif, l’intéressement1 a pour objet d’associer collectivement les salariés aux résultats ou aux performances de l’entreprise. Il présente un caractère aléatoire et résulte d’une formule de calcul liée à ces résultats ou performances. Toute entreprise qui satisfait aux obligations incombant à l’employeur en matière de représentation du personnel peut instituer, par voie d’accord ou par décision unilatérale de l’employeur, un intéressement collectif des salariés.
+- Institué par l’entreprise à titre facultatif, l’intéressement1 a pour objet d’associer collectivement les salariés aux résultats ou aux performances de l’entreprise. Il présente un caractère aléatoire et résulte d’une formule de calcul liée à ces résultats ou performances. Toute entreprise qui satisfait aux obligations incombant à l’employeur en matière de représentation du personnel peut instituer, par voie d’accord ou par décision unilatérale de l’employeur, un intéressement collectif des salariés.
 
-● Le plan d’épargne d’entreprise (PEE)2 est un système d’épargne collectif ouvrant aux salariés de l’entreprise la faculté de participer, avec l’aide de celle-ci, à la constitution d’un portefeuille de valeurs mobilières.
+- Le plan d’épargne d’entreprise (PEE)2 est un système d’épargne collectif ouvrant aux salariés de l’entreprise la faculté de participer, avec l’aide de celle-ci, à la constitution d’un portefeuille de valeurs mobilières.
 
 Le plan d’épargne d’entreprise peut être établi dans l’entreprise à l’initiative de celle-ci ou par un accord avec le personnel, notamment en vue de recevoir les versements effectués au titre de l’intéressement et de la participation. L’employeur peut abonder le plan d’épargne pour le salarié par le versement annuel de sommes pouvant être majorées sous certaines conditions. Les sommes versées sur un plan d’épargne d’entreprise sont bloquées pour une durée de cinq ans, sauf dans certains cas particuliers fixés par décret en Conseil d’État3.
 
@@ -783,7 +783,7 @@ aux salariés
 
 Source : Ministère du travail, du plein emploi et de l’insertion
 
-● Instituée par la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat, la prime de partage de la valeur (PPV) a succédé à la prime exceptionnelle de pouvoir d’achat (Pepa) créée en 2018.
+- Instituée par la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat, la prime de partage de la valeur (PPV) a succédé à la prime exceptionnelle de pouvoir d’achat (Pepa) créée en 2018.
 
 Elle peut être versée par l’employeur une fois par an à chaque salarié, dans la limite de 3 000 euros par salarié ou de 6 000 euros si l’entreprise met en œuvre un accord d’intéressement, et bénéficie d’un régime social et fiscal incitatif1.
 
@@ -911,7 +911,7 @@ Enfin, le IV propose que le Gouvernement remette au Parlement un rapport d’év
 
 ## II - Les modifications adoptées par l’Assemblée nationale
 
-● En commission, les députés ont adopté deux amendements identiques du rapporteur et de Mme Eva Sas tendant à avancer d’un an l’entrée en vigueur du présent article. L’obligation pour les entreprises de moins de cinquante salariés de mettre en place au moins un dispositif de partage de la valeur serait ainsi applicable à compter du 1er janvier 2024, au lieu du 1er janvier 2025.
+- En commission, les députés ont adopté deux amendements identiques du rapporteur et de Mme Eva Sas tendant à avancer d’un an l’entrée en vigueur du présent article. L’obligation pour les entreprises de moins de cinquante salariés de mettre en place au moins un dispositif de partage de la valeur serait ainsi applicable à compter du 1er janvier 2024, au lieu du 1er janvier 2025.
 
 Un amendement du rapporteur a également été adopté afin de préciser, par la modification de références au code du travail, que les dispositifs d’intéressement et de participation mis en place par les entreprises pour satisfaire à l’obligation posée par le présent article pourront être instituées selon les modalités prévues par le droit commun (par accord ou par décision unilatérale) ainsi que par l’article 2 du présent projet de loi, qui vise à développer la participation dans les entreprises de moins de 50 salariés.
 
@@ -919,7 +919,7 @@ Les députés ont en outre adopté un amendement du rapporteur qui ajoute le pla
 
 Enfin, six amendements rédactionnels du rapporteur ont été adoptés.
 
-● Lors  de la discussion en séance publique, les députés ont adopté un amendement de M. Dominique Potier, sous-amendé par deux sous-amendements identiques de M. Arthur Delaporte et Mme Eva Sas, qui exclut les sociétés anonymes à participation ouvrière (SAPO) du champ de l’obligation posée par le présent article.
+- Lors de la discussion en séance publique, les députés ont adopté un amendement de M. Dominique Potier, sous-amendé par deux sous-amendements identiques de M. Arthur Delaporte et Mme Eva Sas, qui exclut les sociétés anonymes à participation ouvrière (SAPO) du champ de l’obligation posée par le présent article.
 
 En outre, un amendement de Mme Véronique Louwagie a été adopté, précisant que le rapport d’évaluation de l’expérimentation instituée par le présent article, devra donner une ventilation sur cinq années des dispositifs choisis et mis en place par les entreprises.
 
@@ -1036,13 +1036,13 @@ La commission a adopté cet article sans modification.
 
 ## I - Le dispositif proposé
 
-## ● Une obligation d’instituer un régime de participation pour les entreprises d’au moins 50 salariés, lorsque ce seuil d’effectif est franchi pendant cinq années consécutives
+- Une obligation d’instituer un régime de participation pour les entreprises d’au moins 50 salariés, lorsque ce seuil d’effectif est franchi pendant cinq années consécutives
 
 Aux termes de l’article L. 3322-2 du code du travail, les entreprises employant au moins cinquante salariés garantissent le droit de leurs salariés à participer aux résultats de l’entreprise. Il en va de même pour les entreprises constituant une unité économique et sociale et composée d’au moins cinquante salariés.
 
 En application de l’article L. 3322-1 du code du travail, cette obligation s’applique à compter du premier exercice ouvert postérieurement à une période de cinq années civiles consécutives au cours desquelles le seuil d’effectif a été atteint ou dépassé.
 
-## ● Une obligation différée de trois ans supplémentaires lorsque l’entreprise a préalablement conclu un accord d’intéressement
+- Une obligation différée de trois ans supplémentaires lorsque l’entreprise a préalablement conclu un accord d’intéressement
 
 L’article L. 3322-3 du code du travail prévoit toutefois que lorsqu’une entreprise ayant conclu un accord d’intéressement vient à employer au moins cinquante salariés, les obligations de mise en place de la participation ne s’appliquent qu’au troisième exercice clos après le franchissement du seuil d’assujettissement à la participation, si l’accord est appliqué sans discontinuité pendant cette période.
 
@@ -1051,7 +1051,7 @@ En conséquence, une entreprise de moins de 50 salariés mettant en œuvre un ac
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
 
-## ● Supprimer le report de trois ans de l’obligation de mettre en place la participation pour les entreprises qui appliquent déjà un accord d’intéressement
+- Supprimer le report de trois ans de l’obligation de mettre en place la participation pour les entreprises qui appliquent déjà un accord d’intéressement
 
 L’article 8 de l’ANI du 10 février 2023 stipule que « pour déclencher l’obligation de participation, les règles actuelles nécessitent que les effectifs de l’entreprise aient été supérieurs à 50 salariés chaque année sur une période de 5 ans consécutifs. Une variation de l’effectif sur une année remet donc le compte des années à zéro. Par ailleurs, la présence d’un accord d’intéressement préalable reporte de 3 ans la mise en place de la participation. Afin de permettre une généralisation plus rapide du dispositif de participation, les organisations signataires proposent de supprimer la règle reportant l’obligation de participation en présence d’un accord d’intéressement. »
 
@@ -1111,7 +1111,7 @@ La définition d’un « bénéfice exceptionnel » est complexe et peu consensu
 
 Cependant ces notions ne permettent pas de dégager une définition univoque du « bénéfice exceptionnel », ce qui a incité les partenaires sociaux à lui préférer l’idée « d’augmentation exceptionnelle du bénéfice ».
 
-## • Dès lors, une entreprise qui souhaite associer ses salariés à la réalisation de bénéfices dits exceptionnels a alors trois solutions :
+- Dès lors, une entreprise qui souhaite associer ses salariés à la réalisation de bénéfices dits exceptionnels a alors trois solutions :
 
 - retenir une formule de calcul dérogatoire de la RSP, plus favorable aux salariés3 : cela ne concerne que 8 % des entreprises concernées par la RSP, et 25 % de ces entreprises qui ont plus de 1 000 salariés ;
 
@@ -1287,13 +1287,13 @@ Après avoir affirmé que la prime de partage de la valeur « ne doit pas se dé
 
 Le présent article a pour objet de transposer dans la loi les stipulations de l’article 10 de l’ANI, en modifiant l’article 1er de la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat.
 
-## ● Possibilité de verser deux primes au titre d’une année civile
+- Possibilité de verser deux primes au titre d’une année civile
 
 Le 2° modifie le IV de l’article 1er de la loi du 16 août 2022 afin de prévoir que deux primes de partage de la valeur peuvent être attribuées au titre d’une même année civile.
 
 Le 3° modifie le V afin que, lorsque deux primes sont versées au cours d’une même année civile, leurs montants cumulés soient exonérés dans la limite globale de 3 000 euros ou de 6 000 euros si l’entreprise est couverte par un accord d’intéressement.
 
-## ● Création de nouveaux régimes d’exonérations
+## Création de nouveaux régimes d’exonérations
 
 Le 5° insère, après le VI du même article 1er, trois paragraphes VI bis, VI ter et VI quater.
 
@@ -1782,15 +1782,15 @@ Cet article propose d’inscrire dans la loi des dispositions figurant dans la p
 
 Le présent article a été introduit à l’Assemblée nationale lors de la discussion du texte en séance publique, par l’adoption d’un amendement de Mme Eva Sas et d’un sous-amendement du rapporteur.
 
-● L’article D. 3324-40 du code du travail, qui figure dans sa partie réglementaire, est ainsi rédigé :
+- L’article D. 3324-40 du code du travail, qui figure dans sa partie réglementaire, est ainsi rédigé :
 
 « Lorsque la déclaration des résultats d’un exercice est rectifiée par l’administration ou par le juge de l’impôt, le montant de la participation des salariés au bénéfice de cet exercice fait l’objet d’un nouveau calcul, compte tenu des rectifications apportées.
 
 « Le montant de la réserve spéciale de participation est modifié en conséquence au cours de l’exercice pendant lequel les rectifications opérées par l’administration ou par le juge de l’impôt sont devenues définitives ou ont été formellement acceptées par l’entreprise. Ce montant est majoré d’un intérêt dont le taux est égal au taux mentionné à l’article 14 de la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération et qui court à partir du premier jour du sixième mois de l’exercice qui suit celui au titre duquel les rectifications ont été opérées. »
 
-● Le présent article propose d’insérer un article L. 3326-1-1 au sein du code du travail pour y reproduire les dispositions figurant à l’article D. 3324-40 du même code, en ajoutant la précision selon laquelle le nouveau calcul du montant de la participation doit s’effectuer « que la rectification donne lieu ou non à l’application de majorations, à des poursuites pénales ou à une convention judiciaire d’intérêt public ».
+- Le présent article propose d’insérer un article L. 3326-1-1 au sein du code du travail pour y reproduire les dispositions figurant à l’article D. 3324-40 du même code, en ajoutant la précision selon laquelle le nouveau calcul du montant de la participation doit s’effectuer « que la rectification donne lieu ou non à l’application de majorations, à des poursuites pénales ou à une convention judiciaire d’intérêt public ».
 
-● Le présent article ne transpose aucune des stipulations de l’accord national interprofessionnel du 10 février 2023.
+- Le présent article ne transpose aucune des stipulations de l’accord national interprofessionnel du 10 février 2023.
 
 <!-- p. 72 -->
 <!-- entete-page: - 72 - -->
@@ -1902,7 +1902,7 @@ Cet article  propose de préciser que les critères de performance retenus dans 
 
 ## A. L’intéressement bénéficie d’exonérations dans les conditions fixées par la loi
 
-## • L’article L. 3312-1 du code du travail caractérise le régime juridique de l’intéressement par trois principes cumulatifs :
+- L’article L. 3312-1 du code du travail caractérise le régime juridique de l’intéressement par trois principes cumulatifs :
 
 - le caractère collectif : l’ensemble des salariés doivent pouvoir en bénéficier, sous réserve éventuelle de l’ancienneté nécessaire ;
 
@@ -2043,7 +2043,7 @@ La commission a adopté cet article sans modification.
 
 ## I - Le dispositif proposé
 
-● Aux termes de l’article L. 3342-1 du code du travail, tous les salariés d’une entreprise compris dans le champ des accords d’intéressement et de participation ou des plans d’épargne salariale bénéficient de leurs dispositions.
+- Aux termes de l’article L. 3342-1 du code du travail, tous les salariés d’une entreprise compris dans le champ des accords d’intéressement et de participation ou des plans d’épargne salariale bénéficient de leurs dispositions.
 
 Toutefois, peut être exigée une condition d’ancienneté dans l’entreprise ou dans le groupe d’entreprises, qui ne peut excéder trois mois. Pour la détermination de l’ancienneté éventuellement requise, sont pris en compte tous les contrats de travail exécutés au cours de la période de calcul et des douze mois qui la précèdent.
 
@@ -2052,7 +2052,7 @@ Cet article L. 3342-1 prévoit une disposition dérogatoire pour les salariés t
 <!-- p. 81 -->
 <!-- entete-page: - 81 - -->
 
-● Les entreprises de travail temporaire emploient deux types de salariés :
+- Les entreprises de travail temporaire emploient deux types de salariés :
 
 - les salariés temporaires qui sont mis à la disposition d’entreprises utilisatrices ;
 
@@ -2090,11 +2090,11 @@ Source : Enquête Prism’emploi
 
 En outre, si 90 % des salariés permanents de ces entreprises bénéficient de la participation, ils ne représentent que 3,1 % de l’ensemble des salariés bénéficiaires, 96,9 % d’entre eux étant des salariés intérimaires1.
 
-● Reprenant ces constats, les signataires de l’accord national interprofessionnel ont souhaité que les règles qui régissent actuellement la distribution de l’intéressement et de la participation dans le secteur du travail temporaire puissent être aménagées.
+- Reprenant ces constats, les signataires de l’accord national interprofessionnel ont souhaité que les règles qui régissent actuellement la distribution de l’intéressement et de la participation dans le secteur du travail temporaire puissent être aménagées.
 
 Ainsi, l’article 20 de l’accord stipule que « les modalités actuelles de calcul de la participation et de l’intéressement sont peu adaptées au secteur du travail temporaire. Elles conduisent d’une part, à un très fort effet de dilution des sommes, et d’autre part, désincitent les entreprises du secteur de s’engager dans la négociation d’accords d’intéressement. Les signataires souhaitent que soit donnée la possibilité aux partenaires sociaux de la branche du travail temporaire d’aménager les modalités d’attribution de l’intéressement et de la participation, afin de tenir compte de la nature de la relation qui lie le salarié à son entreprise. »
 
-● Le présent article entend traduire les stipulations de l’ANI en permettant à la branche du travail temporaire d’aménager la condition d’ancienneté aujourd’hui prévue pour les salariés temporaire.
+- Le présent article entend traduire les stipulations de l’ANI en permettant à la branche du travail temporaire d’aménager la condition d’ancienneté aujourd’hui prévue pour les salariés temporaire.
 
 À cette fin, le présent article complète l’article L. 3342-1 du code du travail afin de prévoir que, par dérogation à la règle d’ancienneté de soixante jours, un accord étendu de la branche professionnelle du travail temporaire pourra prévoir une durée d’ancienneté différente pour les salariés temporaires, dans la limite de 90 jours.
 
@@ -3325,7 +3325,7 @@ En revanche, la commission a estimé que ne présentaient pas de lien, même ind
 
 ___________
 
-## • Confédération des petites et moyennes entreprises (CPME)
+## Confédération des petites et moyennes entreprises (CPME)
 
 Stéphanie Pauzat, vice-présidente déléguée
 
@@ -3335,25 +3335,25 @@ Stéphanie Pauzat, vice-présidente déléguée
 
 Adrien Dufour, responsable des affaires publiques
 
-## • Confédération française démocratique du travail (CFDT)
+## Confédération française démocratique du travail (CFDT)
 
 Luc Mathieu, secrétaire national en charge de la politique des salaires, de pouvoir d’achat, d’épargne salariale et d’ISR
 
 Sandrine Lambert, secrétaire confédérale en charge de la politique des rémunérations et du pouvoir d’achat
 
-## • Confédération générale du travail (CGT)
+## Confédération générale du travail (CGT)
 
 Sandrine Mourey, chargée au bureau confédéral de la négociation collective et démocratie sociale
 
 Maé Geymond, conseillère confédérale, économiste
 
-## • Force ouvrière (FO)
+## Force ouvrière (FO)
 
 Karen Gournay, secrétaire confédérale en charge de la négociation collective et des salaires
 
 Alexia Zaregradsky, conseillère technique
 
-## • Confédération française de l’encadrement – Confédération générale des cadres (CFE-CGC)
+- Confédération française de l’encadrement – Confédération générale des cadres (CFE-CGC)
 
 Nicolas Blanc, délégué national secteur transition économique
 
@@ -3364,7 +3364,7 @@ Louis Delbos, chargé d’études économie
 <!-- p. 136 -->
 <!-- entete-page: - 136 - -->
 
-## • Confédération française des travailleurs chrétiens (CFTC)
+## Confédération française des travailleurs chrétiens (CFTC)
 
 Imane Harraoui, membre du bureau, secrétaire générale de la fédération Communication
 
@@ -3372,38 +3372,38 @@ Julie Bestel, attachée de groupe
 
 Lamia Zikikout, conseillère technique dialogue social
 
-## • Auteurs de la note du Conseil d’analyse économique (CAE), « Que faut-il attendre des mécanismes de partage de la valeur ? »
+- Auteurs de la note du Conseil d’analyse économique (CAE), « Que faut-il attendre des mécanismes de partage de la valeur ? »
 
 Camille Landais, professeur d’économie à la London School of Economics and Political Science
 
 David Sraer, professeur d’économie et de finance à l’Université de Berkeley
 
-## • Ambassadeurs au partage de la valeur
+## Ambassadeurs au partage de la valeur
 
 ## François Perret
 
 ## Agnès Bricard
 
-## • Union des entreprises de proximité (U2P)
+## Union des entreprises de proximité (U2P)
 
 Pierre Burban, secrétaire général
 
 Thérèse Note, conseillère technique chargée des relations avec le Parlement
 
-## • Direction générale du travail (DGT)
+## Direction générale du travail (DGT)
 
 Aurore Vitou, sous-directrice des relations du travail
 
 Éva Jallabert, adjointe à la sous-directrice des relations du travail
 
-## • Direction de la sécurité sociale (DSS)
+## Direction de la sécurité sociale (DSS)
 
 Paul-Antoine Georges, sous-directeur du financement de la sécurité sociale
 
 <!-- p. 137 -->
 <!-- entete-page: - 137 - -->
 
-## • Mouvement des entreprises de France (Medef)
+## Mouvement des entreprises de France (Medef)
 
 ## Hubert Mongon, négociateur
 
@@ -3415,9 +3415,9 @@ Adrien Chouguiat, directeur de mission affaires publiques
 
 # CONTRIBUTIONS ÉCRITES
 
-## • Prism’emploi
+## Prism’emploi
 
-## • Union des employeurs de l’économie sociale et solidaire (UDES)
+- Union des employeurs de l’économie sociale et solidaire (UDES)
 
 <!-- p. 139 -->
 <!-- entete-page: - 139 - -->

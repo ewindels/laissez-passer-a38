@@ -3014,11 +3014,11 @@ Deux axes particuliers d’évolution méritent d'être soulignés :
 
 ### Les objectifs suivis pour 2022 dans le cadre de la démarche de performance s’inscrivent dans la continuité des années précédentes :
 
-### • Respecter les engagements de la France par rapport à l’Europe en matière de diffusion des résultats économiques ;
+- Respecter les engagements de la France par rapport à l’Europe en matière de diffusion des résultats économiques ;
 
-### • Développer la dématérialisation des enquêtes, dans le but d’alléger la charge de réponse des enquêtés, de gagner en qualité et de réduire les coûts ;
+- Développer la dématérialisation des enquêtes, dans le but d’alléger la charge de réponse des enquêtés, de gagner en qualité et de réduire les coûts ;
 
-### • Faire parler les chiffres de l’Insee et aller au-devant de tous les publics.
+- Faire parler les chiffres de l’Insee et aller au-devant de tous les publics.
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 

@@ -152,7 +152,7 @@ La Stratégie nationale pour la mer et le littoral (SNML), édifiée aux article
 
 #### Pour mettre en œuvre cette ambition, la SNML est organisée autour des six thèmes prévus à l’article R. 219-1-1 du code de l’environnement, qui structurent également le présent document :
 
-#### • la protection des milieux, des ressources, des équilibres biologiques et écologiques ainsi que la préservation des sites, des paysages et du patrimoine ;
+- la protection des milieux, des ressources, des équilibres biologiques et écologiques ainsi que la préservation des sites, des paysages et du patrimoine ;
 
 - la prévention des risques et la gestion du trait de côte ;
 
@@ -168,7 +168,7 @@ La Stratégie nationale pour la mer et le littoral (SNML), édifiée aux article
 
 #### En 2025, 2 693,88 M€ seront consacrés à la politique maritime de la France se ventilant ainsi par pôle ministériel (montants en CP) :
 
-#### • Ministères chargés de la transition écologique, énergétique et de l’aménagement du territoire : 415 M€ ;
+- Ministères chargés de la transition écologique, énergétique et de l’aménagement du territoire : 415 M€ ;
 
 - Services du Premier ministre : 1 071,4 M€;
 
@@ -176,12 +176,12 @@ La Stratégie nationale pour la mer et le littoral (SNML), édifiée aux article
 
 - Ministère des Armées : 289,2 M€ ;
 
-#### • Ministère de l’Intérieur : 191,9 M€ ;
+- Ministère de l’Intérieur : 191,9 M€ ;
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### • Ministère de l’Économie et des Finances : 153,5 M€ ;
+- Ministère de l’Économie et des Finances : 153,5 M€ ;
 
 - Autres ministères : 33.2 M€. Il est à noter que ce document de politique transversale ne prend pas en compte la dépense fiscale représentée par les exonérations fiscales diverses adoptées en soutien de l’économie bleue.
 

@@ -181,7 +181,7 @@ La DGAFP assure le pilotage des crédits budgétaires pour accompagner les trans
 
 - La mise en œuvre des mesures du plan santé au travail s’appuyant sur un dialogue social renforcé au sein d’une formation spécialisée dédiée du conseil commun de la fonction publique ;
 
-##### • La poursuite de la codification du statut général de la fonction publique avec l’intégration des dispositions réglementaires du statut général.
+- La poursuite de la codification du statut général de la fonction publique avec l’intégration des dispositions réglementaires du statut général.
 
 ##### 2/ Des leviers pour accélérer la rénovation énergétique et l’optimisation des surfaces du parc immobilier
 
@@ -1577,7 +1577,9 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ; · l’action sociale interministérielle ; · l’appui aux politiques de ressources humaines.
+- la formation des fonctionnaires ;
+- l’action sociale interministérielle ;
+- l’appui aux politiques de ressources humaines.
 
 De la loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique à l’ordonnance n° 2021-702 du 2 juin 2021 portant réforme de l’encadrement supérieur de l’État, la fonction publique a fait l’objet d’une profonde rénovation qui a permis d’en moderniser les principaux champs structurants : ouverture et diversité du recrutement, rénovation du dialogue social, protection sociale complémentaire, haute fonction publique. Le corpus juridique qui définit les principes et l’organisation des carrières de la fonction publique a ainsi été largement rénové : loi du 6 août 2019 portant transformation de la fonction publique et plusieurs dizaines de décrets d’application, ordonnances de 2021 et 2022 sur la négociation collective, la protection sociale complémentaire et la haute fonction publique.
 

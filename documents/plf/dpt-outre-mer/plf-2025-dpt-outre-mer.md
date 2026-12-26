@@ -220,9 +220,9 @@ Au-delà des dépenses budgétaires, il convient de souligner l’effort financi
 
 - le nombre d’annexes est réduit, notamment, la présentation des crédits par titres est limitée à la distinction Titre 2/Hors Titre 2 ;
 
-#### • la présentation des crédits par axes stratégiques a été simplifiée, avec 5 axes dans le DPT 2025 : • Axe 1 : développer l’emploi, la production et l’investissement outre-mer ; • Axe 2 : promouvoir l’égalité des chances outre-mer ;
+- la présentation des crédits par axes stratégiques a été simplifiée, avec 5 axes dans le DPT 2025 : • Axe 1 : développer l’emploi, la production et l’investissement outre-mer ; • Axe 2 : promouvoir l’égalité des chances outre-mer ;
 
-#### • Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ; • Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ; • Axe 5 : relations avec les collectivités territoriales.
+- Axe 3 : valoriser les atouts et favoriser les conditions de vie outre-mer ; • Axe 4 : promouvoir l’aménagement et la transition écologique des territoires ultramarins ; • Axe 5 : relations avec les collectivités territoriales.
 
 Afin faciliter la saisie et réduire les risques d’erreurs, chaque programme budgétaire contribuant à la politique transversale est rattaché à un axe stratégique unique, à la seule exception des deux programmes de la mission budgétaire outre-mer, dont les dispositifs, variés, sont répartis sur les axes concernés.
 
@@ -243,7 +243,7 @@ La rédaction du document de politique transversale est un travail interministé
 
 Ces contrôles permettent de déceler des erreurs matérielles manifestes qui sont rectifiées par des échanges techniques entre services. Les chiffres produits par les différents responsables de programme le sont sous leur responsabilité, le ministère chargé des outre-mer, chef de file pour l’élaboration du DPT, ne disposant pas d’un accès direct aux données budgétaires des programmes contributeurs. La direction générale des outre-mer a également mis en œuvre une revue des contributions transmises afin de s’assurer en lien avec les responsables de programme :
 
-#### • de la complétude des données envoyées ; • de la cohérence d’ensemble du document (via des aides à la saisie et en s’assurant de l’adéquation de la donnée budgétaire avec les informations littéraires fournies par ailleurs) ;
+- de la complétude des données envoyées ; • de la cohérence d’ensemble du document (via des aides à la saisie et en s’assurant de l’adéquation de la donnée budgétaire avec les informations littéraires fournies par ailleurs) ;
 
 - d’une restitution fidèle des données validées par les différents responsables de programme grâce à une automatisation de la collecte des informations afin de minimiser les erreurs de saisies. Le document fait également l’objet d’une relecture par la direction du budget qui effectue un contrôle de cohérence des données du DPT.
 
@@ -251,9 +251,9 @@ Ces contrôles permettent de déceler des erreurs matérielles manifestes qui so
 
 #### 3- Points d’attention Le DPT présente les crédits sur trois exercices successifs :
 
-#### • pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ;
+- pour l’exercice N-2, les chiffres communiqués sont ceux de l’exécution budgétaire ;
 
-#### • pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ; • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
+- pour l’exercice N-1, les chiffres communiqués sont ceux de la loi de finances initiale ; • pour l’exercice N, les chiffres communiqués sont ceux du projet de loi de finances.
 
 Les comparaisons interannuelles doivent donc être réalisées en prenant en compte les différences entre les trois exercices et le fait que certaines dépenses ne peuvent, par nature, faire l’objet d’une répartition territoriale dans le cadre du projet de loi de finances. Dans le corps du document, les données budgétaires présentées dans les tableaux introductifs des programmes sont exprimées en euros et tous titres confondus. Enfin, le ministère délégué en charge des outre-mer sera très attentif aux remarques qui seraient formulées sur ce document dans la perspective des évolutions complémentaires envisagées pour les années à venir, dans l’objectif de rendre toujours plus accessibles les informations relatives à la politique de l’État en faveur des territoires ultramarins.
 
@@ -5940,9 +5940,7 @@ De ce fait c’est un niveau de zéro charges patronales qui est atteint au nive
 | d’affaires annuel inférieur à 50 M€ et qui : soit relèvent des secteurs de l’environnement, de l’industrie, de l’agronutrition, des énergies • renouvelables, des nouvelles technologies de l’information et de la communication, des centres d’appel, de la pêche et des cultures marines, de l’aquaculture, de l’agriculture, du tourisme (y compris les activités de loisirs s’y rapportant, du nautisme, de l’hôtellerie, de la recherche et du développement), de la presse (depuis le 1er janvier 2020) et de la production audiovisuelle (depuis le 1er janvier 2021) ; soit, sont situés en Guyane et exercent une activité principale relevant de l’un des secteurs • d’activité éligibles à la réduction d’impôt prévue à l’article 199 undecies B du code général des impôts, ou correspondant à l’une des activités suivantes : comptabilité, conseil aux entreprises, ingénierie ou études techniques ; régime « innovation croissance » : exonération totale jusqu’à 1,7 SMIC, puis maintien de l’exonération calculée pour un salaire de 1,7 SMIC jusqu’au seuil de 2,5 SMIC, seuil à partir duquel une dégressivité est |
 <!-- /tableau -->
 
-•
-
-• appliquée avec avec un point de sortie fixé à 3,5 SMIC. Sont éligibles à ce régime les employeurs de moins de 250 salariés et ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€, au titre de la rémunération des salariés concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication.
+- appliquée avec avec un point de sortie fixé à 3,5 SMIC. Sont éligibles à ce régime les employeurs de moins de 250 salariés et ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€, au titre de la rémunération des salariés concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication.
 
 <!-- p. 215 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 215 -->

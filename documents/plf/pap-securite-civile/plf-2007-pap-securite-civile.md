@@ -393,9 +393,7 @@ Afin d'assurer principalement le secours à personne par hélicoptère, le group
 
 Service à compétence nationale depuis l’intégration des artificiers de la police nationale en mai 2004, le service du déminage de la sécurité civile a pour mission la neutralisation des engins explosifs. Cette mission se décline en trois grands types d’interventions :
 
-- la collecte et la neutralisation des engins de guerre laissés sur le territoire français au cours des derniers conflits
-
-(“désobusage - débombage ”) ;
+- la collecte et la neutralisation des engins de guerre laissés sur le territoire français au cours des derniers conflits (“désobusage - débombage ”) ;
 
 - la détection, l'enlèvement, le désamorçage ou la destruction d'objets suspects ou de colis piégés ;
 

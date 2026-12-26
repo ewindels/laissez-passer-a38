@@ -141,15 +141,15 @@ Le ministère de la Cohésion des territoires et des Relations avec les collecti
 
 ### De ses débuts, au lendemain de la Seconde Guerre mondiale et jusqu’à nos jours, la politique d’aménagement du territoire a été construite autour de cinq principes fondamentaux :
 
-### • le principe de répartition : assurer la meilleure distribution possible des richesses sur le territoire ;
+- le principe de répartition : assurer la meilleure distribution possible des richesses sur le territoire ;
 
-### • le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
+- le principe de création : instaurer, sur l’ensemble du territoire, les conditions et les mécanismes locaux qui favorisent le développement des activités et des emplois ;
 
-### • le principe de compensation : corriger les inégalités territoriales en soutenant les espaces en difficulté ;
+- le principe de compensation : corriger les inégalités territoriales en soutenant les espaces en difficulté ;
 
-### • le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
+- le principe de protection : préserver les richesses environnementales et culturelles des atteintes potentielles ;
 
-### • le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
+- le principe de coopération : construire la politique d’aménagement du territoire avec l’ensemble des acteurs concernés.
 
 ### Les nouveaux enjeux nécessitent de basculer d’une politique d’aménagement à une politique d’égalité et de cohésion des territoires
 
@@ -174,33 +174,33 @@ Les contrats de plan État-région (CPER) portent une ambition de mise en cohér
 
 ### Les CPER jouent un rôle de catalyseur des investissements. Six volets essentiels pour investir dans l’avenir structurent la génération actuelle des contrats :
 
-### • mobilité multimodale ;
+- mobilité multimodale ;
 
-### • enseignement supérieur, recherche et innovation ;
+- enseignement supérieur, recherche et innovation ;
 
-### • transition écologique et énergétique ;
+- transition écologique et énergétique ;
 
-### • numérique ;
+- numérique ;
 
-### • innovation, filières d’avenir et usine du futur ;
+- innovation, filières d’avenir et usine du futur ;
 
-### • un volet territorial (rendu obligatoire par rapport à la précédente génération).
+- un volet territorial (rendu obligatoire par rapport à la précédente génération).
 
 ### À ces six volets s’ajoute une priorité transversale : l’emploi.
 
 Les contrats de ruralité, lancés en 2016, ont pour objectif d’assurer le déploiement effectif des mesures issues des comités interministériels successifs aux ruralités, de coordonner l’action publique et de mobiliser l’ensemble des acteurs locaux. Ces contrats participent à la politique d’aménagement du territoire à travers les thématiques suivantes :
 
-### • l’attractivité du territoire (développement économique dont agriculture, offre de formation, tourisme, patrimoine naturel, etc.) ;
+- l’attractivité du territoire (développement économique dont agriculture, offre de formation, tourisme, patrimoine naturel, etc.) ;
 
-### • l’accessibilité au territoire et les mobilités locales ;
+- l’accessibilité au territoire et les mobilités locales ;
 
-### • l’accès aux services publics et marchands et aux soins ;
+- l’accès aux services publics et marchands et aux soins ;
 
-### • la revitalisation des bourgs centres, notamment à travers la rénovation de l’habitat et le soutien au commerce de proximité dans les centres-villes/bourgs ;
+- la revitalisation des bourgs centres, notamment à travers la rénovation de l’habitat et le soutien au commerce de proximité dans les centres-villes/bourgs ;
 
-### • la transition écologique et énergétique ;
+- la transition écologique et énergétique ;
 
-### • la cohésion sociale.
+- la cohésion sociale.
 
 ### Les axes stratégiques de la politique d’égalité et de cohésion des territoires
 
@@ -215,11 +215,11 @@ Ces deux orientations expriment la volonté de l’État d’harmoniser, dans un
 
 Chacun de ces programmes n’est pas entièrement consacré à la politique d’aménagement et de développement du territoire. Au sein de chaque programme, une analyse a été conduite pour identifier, parmi les objectifs et indicateurs de performance et les crédits inscrits sur les actions et sous-actions, les données directement concernées et à ce titre devant être intégrées au DPT, à partir des trois critères suivants :
 
-### • cofinancement d’une politique conduite par le CGET ;
+- cofinancement d’une politique conduite par le CGET ;
 
-### • mise en œuvre d’une politique discriminante entre territoires selon leurs caractéristiques ;
+- mise en œuvre d’une politique discriminante entre territoires selon leurs caractéristiques ;
 
-### • impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
+- impact important sur la structuration des territoires en termes d’occupation de l’espace, de localisation des activités économiques et des populations, de mobilité, de préservation des paysages et des milieux naturels.
 
 ### La création d’une Agence nationale de la cohésion des territoires pour répondre au mieux aux enjeux posés et mieux accompagner les collectivités
 

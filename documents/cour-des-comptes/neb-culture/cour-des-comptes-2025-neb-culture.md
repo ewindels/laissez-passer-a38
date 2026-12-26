@@ -348,7 +348,7 @@ Pour l’ensemble de la mission Culture, le plafond connait une diminution de �
 
 - + 19,5 M€ en AE et – 15,4 M€ en CP pour le programme 131 – Création, qui porte notamment les mesures de guichets de soutien à l’emploi ;
 
-- – 315,1 M€ en AE et + 33,3 M€ en CP pour le programme 175 – Patrimoines ;
+- 315,1 M€ en AE et + 33,3 M€ en CP pour le programme 175 – Patrimoines ;
 
 - + 2,5 M€ en AE et + 2,4 M€ en CP hors dépenses de personnel pour le programme
 
@@ -505,9 +505,9 @@ Outre les difficultés de gestion rencontrées durant la période des services v
 
 Les annulations en cours de gestion se sont élevées à un montant total de – 223,5 M€ en AE et – 142,6 M€ en CP réparties de la manière suivante :
 
-- – 99,9 M€ en AE et – 93,8 M€ en CP par le décret n° 2025-374 du 25 avril 2025 ;
+- 99,9 M€ en AE et – 93,8 M€ en CP par le décret n° 2025-374 du 25 avril 2025 ;
 
-- – 123,6 M€ en AE et – 48,8 M€ en CP en loi de finances de fin de gestion du 8 décembre
+- 123,6 M€ en AE et – 48,8 M€ en CP en loi de finances de fin de gestion du 8 décembre
 
 2025.
 
@@ -1171,9 +1171,7 @@ Par ailleurs, le ministère a mis en œuvre l’accord signé avec les organisat
 
 Le GVT solde (2,67 M€) s’est avéré légèrement supérieur à la prévision (2,23 M€) :
 
-- le GVT négatif à – 5,40 M€ a généré une économie supérieure à la prévision LFI
-
-(– 3,78 M€) ;
+- le GVT négatif à – 5,40 M€ a généré une économie supérieure à la prévision LFI (– 3,78 M€) ;
 
 - le montant du GVT positif s’est élevé à + 8,07 M€, ce qui est supérieur à la prévision de
 
@@ -1426,9 +1424,7 @@ Pompidou depuis octobre 2025. Les équipes du CNAC-GP et de la BPI sont déplac�
 
 - Les travaux de traitement des façades du Centre national de danse de Pantin vont démarrer début 2026. Le chantier, qui s’étalera sur 34 mois, se déroulera en quatre temps.
 
-- Le projet de travaux de réhabilitation du Palais des Études sur le site de Paris Malaquais
-
-(ENSBA et ENSA) fait l’objet d'un suivi renforcé par la tutelle, notamment par le biais d'un COPIL ad hoc chargé du suivi des schémas directeurs technique, patrimonial et fonctionnel du site et d'un schéma pluriannuel de stratégie immobilière (SPSI) commun aux deux établissements, ainsi que de l'identification des travaux les plus urgents.
+- Le projet de travaux de réhabilitation du Palais des Études sur le site de Paris Malaquais (ENSBA et ENSA) fait l’objet d'un suivi renforcé par la tutelle, notamment par le biais d'un COPIL ad hoc chargé du suivi des schémas directeurs technique, patrimonial et fonctionnel du site et d'un schéma pluriannuel de stratégie immobilière (SPSI) commun aux deux établissements, ainsi que de l'identification des travaux les plus urgents.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->

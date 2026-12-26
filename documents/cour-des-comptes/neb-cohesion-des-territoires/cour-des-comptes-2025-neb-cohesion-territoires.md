@@ -1250,9 +1250,7 @@ LES POLITIQUES PUBLIQUES
 
 57
 
-- 50 M€ en AE et CP afin de financer l’Agence nationale pour le renouvellement urbain
-
-(ANRU) ;
+- 50 M€ en AE et CP afin de financer l’Agence nationale pour le renouvellement urbain (ANRU) ;
 
 - 5 M€ en AE et CP pour sécuriser le dispositif des cités éducatives ;
 
@@ -2006,9 +2004,7 @@ Depuis la loi « ELAN »169, la commission de péréquation et de réorganisatio
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-- le financement du groupement d’intérêt public gérant le système national d’enregistrement
-
-(SNE) de la demande de logements sociaux (8 M€ en 2025) ;
+- le financement du groupement d’intérêt public gérant le système national d’enregistrement (SNE) de la demande de logements sociaux (8 M€ en 2025) ;
 
 - le financement et la gestion du Fonds de soutien pour l’innovation (FSI) dans le secteur du logement social (9,5 M€ en 2025).
 
@@ -2284,9 +2280,7 @@ Au niveau territorial, le pilotage de l’accompagnement vers et dans le logemen
 
 Il dispose d’un peu plus de 75 M€ de ressources annuelles. Celles-ci proviennent :
 
-- d’une part le produit des astreintes prononcées à l’encontre de l’État dans le cadre du DALO
-
-(44,5 M€ en 2025 ; 95 % des astreintes sont payées en Île-de-France) ;
+- d’une part le produit des astreintes prononcées à l’encontre de l’État dans le cadre du DALO (44,5 M€ en 2025 ; 95 % des astreintes sont payées en Île-de-France) ;
 
 - d’autre part la contribution des bailleurs sociaux via la CGLLS qui est passée de 15 M€ par an en 2023 à 25 M€ par an depuis 2024 (article L.300-2 du CCH) ;
 

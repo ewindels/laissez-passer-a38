@@ -1636,9 +1636,7 @@ S’agissant des principaux facteurs d’évolution de la masse salariale, le d�
 
 - la catégorie « débasage/rebasage dépenses non reconductibles » s’élevant à -737 141 € correspond au débasage de la garantie individuelle de pouvoir d’achat et de l’indemnisation des compte épargne temps de 2011 ;
 
-- La ligne « schéma d’emploi de l’année N » comprend notamment le transfert Etalab (0.3 M€), celui de la DISIC
-
-(2.7 M€) et la saturation du plafond d’emploi de l’Administration territoriale (0.6 M€). Ces 3,6 M€ apparaissaient dans la ligne mesure de transfert du PAP ;
+- La ligne « schéma d’emploi de l’année N » comprend notamment le transfert Etalab (0.3 M€), celui de la DISIC (2.7 M€) et la saturation du plafond d’emploi de l’Administration territoriale (0.6 M€). Ces 3,6 M€ apparaissaient dans la ligne mesure de transfert du PAP ;
 
 - la GIPA s’élève à 160 299 € ;
 
@@ -2590,9 +2588,7 @@ Les postes les plus importants, pour les dépenses récurrentes, sont :
 
 En outre, dans la poursuite de la mise à niveau des infrastructures et logiciels, des dépenses importantes de prestations intellectuelles ont été engagées (1,8 M€ en AE et 0,9 en CP). Ces dépenses recouvrent principalement :
 
-- les prestations d'audit de sécurité et d'étude avant mise en production du Système d'Information Cadres Dirigeants
-
-(0,03 M€ en AE) ainsi que les recommandations techniques de mise en œuvre de solution pour le système d’information (0,44 M€ en AE et 0,31 M€ en CP) ;
+- les prestations d'audit de sécurité et d'étude avant mise en production du Système d'Information Cadres Dirigeants (0,03 M€ en AE) ainsi que les recommandations techniques de mise en œuvre de solution pour le système d’information (0,44 M€ en AE et 0,31 M€ en CP) ;
 
 - l'assistance externalisée dans le cadre de l'outil de gestion des dossiers de la CADA (0,06 M€ en AE) ;
 
@@ -4043,9 +4039,7 @@ Les coûts directs sont constitués des charges (hors immobilisation), des charg
 
 - les dotations aux amortissements (5,13 M€), qui se répartissent entre l’action 01 (0,75 M€), l’action 02 (3,56 M€) et l’action 10 (0,82 M€) ;
 
-- les provisions pour risques et charges, qui s’élèvent à 2,31 M€ et qui se répartissent principalement entre l’action 02
-
-(0,12 M€), l’action 5 (0,52 M€), l’action 10 (1,47 M€) et l’action 11 (0,2 M€) ;
+- les provisions pour risques et charges, qui s’élèvent à 2,31 M€ et qui se répartissent principalement entre l’action 02 (0,12 M€), l’action 5 (0,52 M€), l’action 10 (1,47 M€) et l’action 11 (0,2 M€) ;
 
 - les charges à payer de l’exercice 2012, qui s’élèvent à 6,77 M€ et qui se répartissent principalement entre l’action
 
@@ -4185,9 +4179,7 @@ Mode de calcul Les résultats sont obtenus à partir du quotient suivant :
 
 - numérateur : nombre de dossiers traités par an (4520 pour l’année 2012) ;
 
-- dénominateur : nombre d’ETPT consommés (soit 6,5 agents traitants du 1
-
-er janvier au 15 septembre 2012, 7,5 du 15 septembre au 31 décembre 2012, soit 6,8 sur l’année).
+- dénominateur : nombre d’ETPT consommés (soit 6,5 agents traitants du 1 er janvier au 15 septembre 2012, 7,5 du 15 septembre au 31 décembre 2012, soit 6,8 sur l’année).
 
 ### INDICATEUR 1.2 : Délai moyen d’instruction des dossiers
 
@@ -4275,17 +4267,11 @@ Sous-indicateur 1 : « contribution de la CNCDH sur le plan national » Sources 
 
 - l’audition par les commissions parlementaires ;
 
-- la publication d’une étude de fond assortie de recommandations sur un thème général. Mode de calcul Du 1
-
-er janvier au 31 décembre de l’année N, nombre d’avis et d’études rendus par la CNCDH. Sous-indicateur 2 : « contribution de la CNCDH sur le plan international » Sources de données Sur le plan international, la contribution de la CNCDH revêt les formes suivantes :
+- la publication d’une étude de fond assortie de recommandations sur un thème général. Mode de calcul Du 1 er janvier au 31 décembre de l’année N, nombre d’avis et d’études rendus par la CNCDH. Sous-indicateur 2 : « contribution de la CNCDH sur le plan international » Sources de données Sur le plan international, la contribution de la CNCDH revêt les formes suivantes :
 
 - un avis ou une note sur les rapports que la France présente devant les organisations intergouvernementales au titre de ses obligations conventionnelles dans le domaine des droits de l’homme ;
 
-- une audition par les organes conventionnels ou de contrôle des Nations Unies ou du Conseil de l’Europe. Mode de calcul Numérateur : du 1
-
-er janvier au 31 décembre de l’année N, nombre d’avis rendus par la CNCDH sur les rapports gouvernementaux soumis aux organisations intergouvernementales ; dénominateur : du 1
-
-er janvier au 31 décembre de l’année N, nombre total de rapports soumis par la France aux organisations intergouvernementales. Une réflexion est engagée pour faire évoluer cet indicateur. Sous-indicateur 3 : « contribution du CCNE au débat sur la bioéthique » Sources de données Les données sont fournies par le secrétariat général du comité consultatif national d'éthique (CCNE). Mode de calcul L’indicateur du CCNE rend compte de l’élargissement de la réflexion éthique en mettant en lumière les retombées médiatiques des activités du comité (conférences de presse accompagnant la diffusion d’un avis, entretiens conduits par les membres du CCNE, journées annuelles d’éthique, organisation ou participation à des colloques nationaux ou internationaux, rencontres avec les étudiants). Il est assorti d’un indicateur rendant compte du nombre de visites du site Internet du CCNE. Sous-indicateur 4 : « fréquentation du site du CCNE » Sources de données Les données sont fournies par le secrétariat général du CCNE. Mode de calcul Le nombre de visiteurs uniques par mois est déterminé par l’outil de mesure du trafic Internet « Google Analytics ».
+- une audition par les organes conventionnels ou de contrôle des Nations Unies ou du Conseil de l’Europe. Mode de calcul Numérateur : du 1 er janvier au 31 décembre de l’année N, nombre d’avis rendus par la CNCDH sur les rapports gouvernementaux soumis aux organisations intergouvernementales ; dénominateur : du 1 er janvier au 31 décembre de l’année N, nombre total de rapports soumis par la France aux organisations intergouvernementales. Une réflexion est engagée pour faire évoluer cet indicateur. Sous-indicateur 3 : « contribution du CCNE au débat sur la bioéthique » Sources de données Les données sont fournies par le secrétariat général du comité consultatif national d'éthique (CCNE). Mode de calcul L’indicateur du CCNE rend compte de l’élargissement de la réflexion éthique en mettant en lumière les retombées médiatiques des activités du comité (conférences de presse accompagnant la diffusion d’un avis, entretiens conduits par les membres du CCNE, journées annuelles d’éthique, organisation ou participation à des colloques nationaux ou internationaux, rencontres avec les étudiants). Il est assorti d’un indicateur rendant compte du nombre de visites du site Internet du CCNE. Sous-indicateur 4 : « fréquentation du site du CCNE » Sources de données Les données sont fournies par le secrétariat général du CCNE. Mode de calcul Le nombre de visiteurs uniques par mois est déterminé par l’outil de mesure du trafic Internet « Google Analytics ».
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->

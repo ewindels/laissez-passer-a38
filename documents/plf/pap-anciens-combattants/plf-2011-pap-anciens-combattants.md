@@ -1351,9 +1351,7 @@ Les sites concernés sont ceux dont l'entretien et la rénovation ne sont pas ex
 
 - la restauration des nécropoles nationales de Fleury-devant-Douaumont (7 500 sépultures), Oeuilly 1 159 sépultures), Montdidier (5 789 sépultures), Suippes (1 400 sépultures) et Crouy (1 468 sépultures) ;
 
-- la rénovation de cimetières militaires français à l'étranger, plus particulièrement à Gammarth et Takrouna
-
-(Tunisie), Auvelay (Belgique) et Zeintenlick (Grèce). Concernant la valorisation des Hauts lieux de mémoire, l'année 2011 verra la concrétisation des projets suivants :
+- la rénovation de cimetières militaires français à l'étranger, plus particulièrement à Gammarth et Takrouna (Tunisie), Auvelay (Belgique) et Zeintenlick (Grèce). Concernant la valorisation des Hauts lieux de mémoire, l'année 2011 verra la concrétisation des projets suivants :
 
 - la refonte du parc paysager ainsi que l'installation, le long du parcours du souvenir, d’une signalétique informative au Mont Valérien ;
 
@@ -3343,9 +3341,7 @@ Les surfaces et les personnels des DIAC étant en constante diminution au cours 
 
 MD, avec huit personnels transférés, dans les procédures de contentieux des pensions militaires d’invalidité ;
 
-- 0,01 M€ vers la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense
-
-(DIRISI) – programme 178,  au titre du soutien informatique des CEM/CR. Elle s’accompagne également d’un transfert de crédits de 0,05 M€ correspondant à la formation des agents et anciens agents des DIAC vers la DRH-MD (programme 212). Cette dernière assurera cette prestation par le relais des centres ministériels de gestion instaurés en 2010. Les sept directions interrégionales des anciens combattants, le service des ressortissants résidant à l’étranger, ainsi que la direction interdépartementale d’Ajaccio fermeront progressivement en 2011 (au plus tard le 30 novembre).
+- 0,01 M€ vers la direction interarmées des réseaux d’infrastructure et des systèmes d’information de la défense (DIRISI) – programme 178, au titre du soutien informatique des CEM/CR. Elle s’accompagne également d’un transfert de crédits de 0,05 M€ correspondant à la formation des agents et anciens agents des DIAC vers la DRH-MD (programme 212). Cette dernière assurera cette prestation par le relais des centres ministériels de gestion instaurés en 2010. Les sept directions interrégionales des anciens combattants, le service des ressortissants résidant à l’étranger, ainsi que la direction interdépartementale d’Ajaccio fermeront progressivement en 2011 (au plus tard le 30 novembre).
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2011 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 97 -->
@@ -3990,9 +3986,7 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 
 Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2000 :
 
-- Le décret n° 99-778 du 10 septembre 1999 institue une commission pour l'indemnisation des victimes de spoliations
-
-(CIVS) intervenues du fait des législations antisémites en vigueur pendant l'Occupation, qui propose au Premier ministre les mesures de réparation, de restitution ou d'indemnisation pour la réparation des préjudices consécutifs aux spoliations de biens.
+- Le décret n° 99-778 du 10 septembre 1999 institue une commission pour l'indemnisation des victimes de spoliations (CIVS) intervenues du fait des législations antisémites en vigueur pendant l'Occupation, qui propose au Premier ministre les mesures de réparation, de restitution ou d'indemnisation pour la réparation des préjudices consécutifs aux spoliations de biens.
 
 - Le décret n° 2000-657 du 13 juillet 2000 institue une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites. Au titre de ce dispositif, est indemnisée la personne, mineure de moins de vingt-et-un ans au moment des faits, dont le père ou la mère a été déporté à partir de la France dans le cadre des persécutions antisémites durant l’Occupation et a trouvé la mort en déportation. Sont exclues du bénéfice de ce décret les personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits. Pour ces orphelins, la mesure de réparation prend la forme, au choix du bénéficiaire, d'une indemnité en capital de
 

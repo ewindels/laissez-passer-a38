@@ -2085,11 +2085,11 @@ L’action de la DGAFP couvre donc l’ensemble de la politique conduite en mati
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
-· la formation des fonctionnaires ;
+- la formation des fonctionnaires ;
 
-· l’action sociale ;
+- l’action sociale ;
 
-· l’appui aux politiques de ressources humaines.
+- l’appui aux politiques de ressources humaines.
 
 Au-delà des crédits alloués au programme 148, les actions prioritaires de la DGAFP pour 2021 sont inscrites dans la loi « transformation de la fonction publique », qui constitue une étape majeure de la réforme de l’État et de la modernisation du statut des fonctionnaires et permet aux agents et aux administrations d’exercer pleinement leurs missions :
 

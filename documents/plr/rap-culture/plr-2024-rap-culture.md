@@ -1469,11 +1469,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 714 196 020 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -7140,17 +7136,17 @@ Le programme 131 « Création » soutient la diversité et le renouvellement de 
 
 Le ministère de la Culture a poursuivi en 2024 son soutien au secteur de la création artistique autour des actions ci-dessous.
 
-##### • Déploiement du plan « Mieux produire, mieux diffuser » (MPMD)
+- Déploiement du plan « Mieux produire, mieux diffuser » (MPMD)
 
 L’année 2024 a été consacrée au déploiement du plan « Mieux produire, mieux diffuser » (MPMD) à hauteur de plus de 8,7 M€ de crédits du P131 pour accompagner 256 projets répondant aux objectifs de ce plan visant à dessiner le futur de l’écosystème de la création artistique dans les prochaines années. Au total, ce sont près de 23 M€ mis en place pour soutenir des projets de coopération et de mutualisation entre structures du spectacle vivant et des arts visuels dans tous les territoires, grâce à l’effet de levier obtenu par ce programme sur le cofinancement des collectivités territoriales sur chacun de ces projets.
 
 - Soutien aux festivals et aux structures de la création en régions Le ministère a poursuivi son soutien financier aux festivals, dans le cadre des principes d’engagements définis depuis 2022 à la suite des États généraux des festivals. Ainsi, près de 800 festivals ont été soutenus en 2024 pour 32 M€ sur tout le territoire national, dont 31 % en zones rurales et 8 % en territoires ultramarins. Le ministère a également renforcé le financement des lieux labellisés de la création, plus particulièrement pour les Scènes de musiques actuelles (SMAC) les plus fragilisées par l’inflation de leurs coûts de fonctionnement.
 
-##### • Poursuite de la mise en œuvre de la stratégie nationale en faveur des métiers d’art (SNMA)
+- Poursuite de la mise en œuvre de la stratégie nationale en faveur des métiers d’art (SNMA)
 
 La mise en œuvre du plan de soutien aux métiers d’art s’est poursuivie en 2024, afin de soutenir, promouvoir et structurer la filière des métiers d’art. La création au 1er janvier 2025 de l’établissement public des manufactures nationales Sèvres-Mobilier national vient renforcer le rôle de cet établissement en tant que grand pôle public dédié aux métiers d’art et à la formation des futurs artisans d’art. Des aides à l’installation et à la modernisation d’ateliers pour les artisans d’art ont été également créées dans le cadre de la SNMA, permettant de soutenir 81 artisans d’art en 2024.
 
-##### • Lancement du plan en faveur de la ruralité
+##### Lancement du plan en faveur de la ruralité
 
 Une concertation nationale intitulée « Printemps de la ruralité » a été lancée en janvier 2024 par la ministre de la Culture, portant sur la vie culturelle en milieu rural et visant à réfléchir collectivement à l’évolution de la politique culturelle en ruralité et à ses modalités de mise en œuvre. A l’issue de cette concertation nationale, un « Plan culture et ruralité » a été défini et présenté le 11 juillet 2024, afin de renforcer la place de la culture au cœur des territoires ruraux. S’agissant de la création artistique, deux mesures de ce plan ont été lancées et financées fin 2024 et devraient se déployer pleinement en 2025. Il s’agit :
 
@@ -7161,15 +7157,15 @@ Une concertation nationale intitulée « Printemps de la ruralité » a été la
 
 - du déploiement d’un programme d’artothèques à hauteur de 4 M€, confié au Centre national des arts plastiques (Cnap), permettant de renforcer un accès direct des habitants en zones rurales à l’art contemporain par un service au bénéfice des particuliers ainsi qu’aux mairies, bibliothèques ou écoles.
 
-##### • Soutien à l’emploi artistique et aux artistes-auteurs
+##### Soutien à l’emploi artistique et aux artistes-auteurs
 
 En 2024, le ministère de la Culture a poursuivi son soutien à l’emploi artistique et aux artistes-auteurs, avec notamment le financement des aides du Fonds national pour l’emploi pérenne dans le spectacle (Fonpeps), dont le nombre d’aides augmente de manière continue depuis 2019. 45,8 M€ de crédits ont été mobilisés pour le paiement des aides du Fonpeps (au lieu de 39 M€ prévus en loi de finances initiale 2024).
 
-##### • Le soutien aux opérateurs nationaux et établissements assimilés
+- Le soutien aux opérateurs nationaux et établissements assimilés
 
 354 M€ de crédits ont été versés aux 15 opérateurs nationaux de la création au titre de leur fonctionnement et pour assurer le financement de leurs projets d’investissements. Ces établissements ont par ailleurs contribué à la maîtrise des dépenses publiques à hauteur de 14,5 M€.
 
-##### • La poursuite d’une politique d’investissements pour la création
+- La poursuite d’une politique d’investissements pour la création
 
 Le ministère a poursuivi les chantiers de travaux en cours, notamment s’agissant de la rénovation complète de la salle Jean Vilar au Théâtre national de Chaillot, visant à améliorer les conditions d’accueil des artistes, le confort des spectateurs et les performances énergétiques dans le respect patrimonial du Palais de Chaillot. Les travaux de relocalisation du Centre national des arts plastiques (Cnap) ont également démarré en 2024 afin de regrouper pour 2027, en un lieu unique, le siège de l’établissement ainsi que les réserves abritant les 100 000 œuvres de la collection nationale du Cnap.
 
@@ -8003,11 +7999,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 80 713 026 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -13671,11 +13663,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 40 353 991 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -18717,11 +18705,7 @@ RESTES A PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2025 pour couvrir les engagements non couverts au 31/12/2024 (P6 = R6 – P5) | 12 290 531 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

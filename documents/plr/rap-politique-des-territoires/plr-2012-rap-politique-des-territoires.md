@@ -3049,9 +3049,7 @@ Territoriale de Corse) : 293 255,68 € ;
 
 - Le rempiétement du quai de la chambre de commerce (Chambre de commerce et d'industrie d'Ajaccio et de la Corse du Sud) : 1 147 201,45 € ;
 
-- Les travaux de remise à niveau et de développement de l’aéroport d’Ajaccio : renforcement de l'aire de mouvement
-
-(1ère tranche 2nde partie) (Collectivité Territoriale de Corse) : 526 482,11 € ;
+- Les travaux de remise à niveau et de développement de l’aéroport d’Ajaccio : renforcement de l'aire de mouvement (1ère tranche 2nde partie) (Collectivité Territoriale de Corse) : 526 482,11 € ;
 
 - La modernisation des outils d'abattage (Syndicat Mixte de l'Abattage en Corse) : 322 232,99 € ;
 

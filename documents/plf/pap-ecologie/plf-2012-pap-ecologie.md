@@ -827,9 +827,7 @@ L’action de l’État consiste à soutenir les professionnels du secteur dans 
 
 Le programme « Infrastructures et services de transport » est mis en œuvre par des agents du ministère répartis entre l’administration centrale, le réseau scientifique et technique du ministère et les services déconcentrés. Les effectifs concernés par son nouveau périmètre sont de 16 316 équivalent temps plein (ETP) à la fin de 2011, en réduction régulière par rapport aux effectifs passés sous l’effet des transferts relatifs à la décentralisation des routes nationales et des ports d'intérêt national, au transfert des Parcs de l’équipement aux départements et à l'évolution générale des effectifs du ministère dans le cadre de la révision générale des politiques publiques. Ces effectifs et la masse salariale correspondante sont inscrits dans une « action miroir » du programme support n°217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer ». Une grande partie de ces effectifs est consacrée à la gestion des réseaux routiers et fluviaux : 8 567 agents exercent en directions interdépartementales des routes et 4 461 équivalents temps plein agents sont affectés dans les services de navigation mis à disposition de Voies navigables de France. Hormis le secteur routier, une grande partie du programme est mise en œuvre par des opérateurs et délégataires sur lesquels l'État exerce son contrôle :
 
-- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France
-
-(RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR). Ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance des réseaux et ouvrages existants et, à ce titre, responsables de la performance de leurs réseaux. Une contractualisation des objectifs et de leur performance se développe, concrétisée par les contrats de performance passés avec RFF et VNF et les projets stratégiques validés des grands ports maritimes, qui seront complétés par le contrat pluriannuel passé entre l’État et chaque grand port maritime ;
+- les gestionnaires d’infrastructures : sociétés concessionnaires d'autoroutes ou de tunnels, Réseau ferré de France (RFF), Voies navigables de France (VNF), les grands ports maritimes métropolitains, les ports autonomes maritimes et fluviaux, ainsi que la Compagnie nationale du Rhône (CNR). Ces gestionnaires d’infrastructures sont, généralement, maîtres d’ouvrage des nouveaux projets et, systématiquement, responsables de la maintenance des réseaux et ouvrages existants et, à ce titre, responsables de la performance de leurs réseaux. Une contractualisation des objectifs et de leur performance se développe, concrétisée par les contrats de performance passés avec RFF et VNF et les projets stratégiques validés des grands ports maritimes, qui seront complétés par le contrat pluriannuel passé entre l’État et chaque grand port maritime ;
 
 <!-- p. 36 -->
 <!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
@@ -4114,9 +4112,7 @@ Organisation des examens professionnels et des commissions médicales : 0,53 M�
 
 Des crédits sont délégués aux services déconcentrés (directions départementales des territoires, directions départementales des territoires et de la mer, préfecture) en charge de l’organisation :
 
-- des examens du Brevet Professionnel pour l’Enseignement à la Conduite Automobile et de la Sécurité Routière
-
-(BEPECASER) pour un montant prévu de 0,20 M€ ;
+- des examens du Brevet Professionnel pour l’Enseignement à la Conduite Automobile et de la Sécurité Routière (BEPECASER) pour un montant prévu de 0,20 M€ ;
 
 - des visites médicales dans le cadre des commissions médicales d’aptitude et des visites des personnes handicapées pour un montant prévu de 0,33 M€.
 
@@ -5348,9 +5344,7 @@ Concernant la pêche, les dispositifs CAA et ACR sont liés à la mise en œuvre
 
 Pour 2012, une dépense de 0,30 M€ en AE et 0,50 M€ en CP est prévisible sur la base d’une évaluation du nombre de bénéficiaires potentiels en tenant compte :
 
-- du nombre de bénéficiaires de plans antérieurs dont les dépenses n’ont pas été intégralement couvertes en CP
-
-(0,19 M€ en CP) ;
+- du nombre de bénéficiaires de plans antérieurs dont les dépenses n’ont pas été intégralement couvertes en CP (0,19 M€ en CP) ;
 
 - des bénéficiaires potentiels des plans relatifs au thon rouge et chalutiers méditerranéens (0,30M€ en AE et en CP).
 
@@ -5562,7 +5556,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 176 -->
 <!-- entete-page: 176 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### • Dispositif de contrôle et de surveillance
+#### Dispositif de contrôle et de surveillance
 
 Afin de poursuivre les efforts d’amélioration du dispositif de contrôle et de surveillance 3,52 M€ en AE et en CP sont mobilisés pour des investissements et se décomposent notamment comme suit :
 
@@ -5970,14 +5964,14 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 #### MODALITÉS DE VENTILATION DES CRÉDITS
 
-#### • Ventilation interne
+#### Ventilation interne
 
 La répartition des crédits inscrits sur l’action « Soutien au programme » s’effectue en majorité au prorata des ETPT du programme, incluant les personnels des services déconcentrés régionaux des affaires maritimes travaillant pour le compte de l’opérateur Établissement national des invalides de la marine – ENIM – du programme « Régimes de retraite et de sécurité sociale des marins ». D’autres clés de ventilation sont utilisées pour les dépenses de développement informatique qui sont réparties entre les actions en fonction du coût réel prévisionnel.
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 185 -->
 
-#### • Ventilation externe
+#### Ventilation externe
 
 #### Ventilation des crédits en provenance du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » et du programme 333 « Moyens mutualisés des administrations déconcentrées » :
 
@@ -7909,9 +7903,7 @@ La récente réforme du permis de construire et des autres autorisations adminis
 
 - la numérisation des plans et la mise en place des télé procédures ;
 
-- la conduite du changement : gestion des compétences, programmes de formation des personnels instructeurs
-
-(3 000 agents), accompagnement des réorganisations. Pour ces deux derniers items, la budgétisation a été relevée pour atteindre un montant de 3 M€ en 2012. Ce complément de moyens par rapport à la programmation triennale est apporté par le prélèvement  à hauteur de 1 M€ sur les crédits affectés à la sous-action 107 – ville durable. L’outil Géo-ADS est maintenant à un stade de développement et de vérification avancés. Il sera alimenté en 2012 pour l’utiliser pleinement grâce à la numérisation par l’Etat des servitudes d’utilité publique (de l’ordre de 26 000), mais aussi par la numérisation de certains documents d’urbanisme des petites communes (cartes communales).
+- la conduite du changement : gestion des compétences, programmes de formation des personnels instructeurs (3 000 agents), accompagnement des réorganisations. Pour ces deux derniers items, la budgétisation a été relevée pour atteindre un montant de 3 M€ en 2012. Ce complément de moyens par rapport à la programmation triennale est apporté par le prélèvement à hauteur de 1 M€ sur les crédits affectés à la sous-action 107 – ville durable. L’outil Géo-ADS est maintenant à un stade de développement et de vérification avancés. Il sera alimenté en 2012 pour l’utiliser pleinement grâce à la numérisation par l’Etat des servitudes d’utilité publique (de l’ordre de 26 000), mais aussi par la numérisation de certains documents d’urbanisme des petites communes (cartes communales).
 
 <!-- tableau id=p256-t490 pages=256 -->
 | Dépenses pour immobilisations corporelles de l’État | Titre 5 – Catégorie 51 |
@@ -8197,9 +8189,7 @@ Une mention particulière doit être accordée aux  crédits POLMAR qui prévoie
 
 - les dépenses relatives à la mise à jour des plans POLMAR : élaboration d’annexes techniques (atlas ou liste des sites sensibles du littoral) sous le pilotage des DREAL à la demande des préfets, pour un montant de 0,1 M€ en AE = CP ;
 
-- l’expertise technique des pollutions marines (0,03 M€ en AE = CP) : études menées dans les départements d’outre-
-
-mer sur les causes de certaines pollutions accidentelles. Mesures territoriales dans le domaine de l’eau : 14 554 474 € en AE et 13 841 474 € en CP
+- l’expertise technique des pollutions marines (0,03 M€ en AE = CP) : études menées dans les départements d’outre- mer sur les causes de certaines pollutions accidentelles. Mesures territoriales dans le domaine de l’eau : 14 554 474 € en AE et 13 841 474 € en CP
 
 La bancarisation des données relatives aux eaux superficielles représente un montant de  3,13 M€ en AE et  2,92 M€ en CP. Ce réseau, sous maîtrise d’ouvrage DREAL, est centré sur l’hydrobiologie, les mesures de l’état physico-chimique des masses d’eau étant sous traitées. Il va être progressivement transféré aux établissements publics sous tutelle (agences de l’eau et ONEMA). Le réseau de surveillance pour la qualité des eaux de surface comporte environ 1900 stations de mesure fonctionnant depuis 2007 (1 500 stations pour les cours d’eau de métropole + environ 150 stations pour les canaux, les sites internationaux et les départements d’outre-mer + 250 stations pour les plans d’eau).
 
@@ -8572,9 +8562,7 @@ Ces crédits visent à soutenir les structures ou associations nationales ou int
 
 - des conservatoires botaniques nationaux (3 250 000 € en AE = CP) et de leur fédération : le projet de budget est fondé sur la définition d’une subvention de fonctionnement établie forfaitairement ;
 
-- des partenaires de la DGALN dans le cadre du système d’information sur la nature et les paysages et des
-
-principales associations de protection de la nature (2 000 000 € en AE et 1 800 000 € en CP). Les crédits relatifs à l’Observatoire national de la biodiversité (ONB) soit 500 000 € (AE = CP) sont communs au Grenelle de l’environnement et à la SNB. Sur cette enveloppe 50 000 € seront consacrés au passeport touristique/biodiversité outre mer action commune aux deux politiques. Par ailleurs, 250 000 € (AE = CP) sont ouverts pour le CEMAGREF dans le cadre du Grenelle, hors SNB. Enfin, 400 000 € en crédits de paiement sont affectés à la couverture d’engagements antérieurs pris au titre de la biodiversité potentielle en forêt.
+- des partenaires de la DGALN dans le cadre du système d’information sur la nature et les paysages et des principales associations de protection de la nature (2 000 000 € en AE et 1 800 000 € en CP). Les crédits relatifs à l’Observatoire national de la biodiversité (ONB) soit 500 000 € (AE = CP) sont communs au Grenelle de l’environnement et à la SNB. Sur cette enveloppe 50 000 € seront consacrés au passeport touristique/biodiversité outre mer action commune aux deux politiques. Par ailleurs, 250 000 € (AE = CP) sont ouverts pour le CEMAGREF dans le cadre du Grenelle, hors SNB. Enfin, 400 000 € en crédits de paiement sont affectés à la couverture d’engagements antérieurs pris au titre de la biodiversité potentielle en forêt.
 
 <!-- p. 274 -->
 <!-- entete-page: 274 Urbanisme, paysages, eau et biodiversité Programme n° 113 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
@@ -11695,9 +11683,7 @@ L'évaluation de la fiabilité de la carte de vigilance pour les crues est faite
 
 Mode de calcul :
 
-- numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1 = nombre d’alertes pertinentes publiées) - dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs
-
-(N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés en orange et rouge non pertinents, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections, traduisant l’indice de succès critique ou threat score).
+- numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1 = nombre d’alertes pertinentes publiées) - dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés en orange et rouge non pertinents, c’est-à-dire les fausse alertes et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge, c’est-à-dire les non détections, traduisant l’indice de succès critique ou threat score).
 
 Source des données :
 
@@ -17878,9 +17864,7 @@ Les crédits destinés à la constitution de partenariats susceptibles de faire 
 
 Les crédits d’intervention délégués aux DREAL permettront de financer :
 
-- les observatoires régionaux des transports (ORT) et les cellules économiques régionales de la construction
-
-(CERC), destinés à soutenir les actions partenariales menées avec les entreprises et les collectivités territoriales ;
+- les observatoires régionaux des transports (ORT) et les cellules économiques régionales de la construction (CERC), destinés à soutenir les actions partenariales menées avec les entreprises et les collectivités territoriales ;
 
 - les actions d’animation et les études préalables à la mise en œuvre d’actions environnementales ou de mesures touchant à la gouvernance dans les projets territoriaux de développement durable, dont les agendas 21 locaux. Ces crédits permettent d’aider à la réalisation d’une centaine de projets territoriaux, dont une partie est contractualisée dans le cadre de CPER ;
 
@@ -18175,9 +18159,7 @@ La dotation demandée est destinée au financement des dépenses informatiques r
 
 Pour les systèmes d'information des activités supports, il s’agira, dans la continuité des objectifs de l’exercice précédent de :
 
-- mettre en œuvre les grands projets de refonte des SIRH, en cohérence avec les grands projets interministériels
-
-(ONP et noyau SIRH interministériel, évolution du traitement des droits à Pension, ...) ;
+- mettre en œuvre les grands projets de refonte des SIRH, en cohérence avec les grands projets interministériels (ONP et noyau SIRH interministériel, évolution du traitement des droits à Pension, ...) ;
 
 - développer des SI stratégiques pour le pilotage de la performance des activités support et pour la gestion des connaissances.
 
@@ -18258,9 +18240,7 @@ Les crédits de personnel inscrits à l’action 5 couvrent trois types de dépe
 
 - les dépenses facultatives d’action sociale à titre individuel pour un montant de 3,8 M€ ;
 
-- la contribution du MEDDTL au Fonds spécial des pensions des ouvriers des établissements industriels de l’État
-
-(FSPOEIE) pour un montant s’élevant à 104 010 714 € ;
+- la contribution du MEDDTL au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) pour un montant s’élevant à 104 010 714 € ;
 
 - les dépenses de prévention et indemnisation des risques professionnels liées aux accidents du travail pour les personnels non titulaires (PNT) et les ouvriers des parcs et ateliers, et aux accidents de service pour les fonctionnaires pour un montant de 7,2 M€ qui se décomposent comme suit :
 
@@ -18798,22 +18778,16 @@ Les personnels affectés dans les Centres d’Études Techniques de l’Équipem
 
 3 370 ETPT vont œuvrer à la mise en œuvre des politiques publiques dans les domaines du logement et de l’hébergement, tout en étant rattachés budgétairement au programme support du MEDDTL (Programme 217). Ces emplois sont affectés :
 
-- d’une part, en administration centrale à la direction générale de l’aménagement du logement et de la nature
+- d’une part, en administration centrale à la direction générale de l’aménagement du logement et de la nature (DGALN), à la mission interministérielle d’inspection du logement social (MIILOS), à la délégation interministérielle pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées, structure unique qui reprend, depuis juillet 2010, les activités de la délégation générale pour la coordination de l’hébergement et de l’accès au logement, du pôle national de lutte contre l’habitat indigne (PNLHI) et du comité interministériel pour le développement de l’offre de logements (CIDOL) ;
 
-(DGALN), à la mission interministérielle d’inspection du logement social (MIILOS), à la délégation interministérielle pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées, structure unique qui reprend, depuis juillet 2010, les activités de la délégation générale pour la coordination de l’hébergement et de l’accès au logement, du pôle national de lutte contre l’habitat indigne (PNLHI) et du comité interministériel pour le développement de l’offre de logements (CIDOL) ;
-
-- d’autre part, en services déconcentrés : directions régionales de l’environnement, de l’aménagement et du logement
-
-(DREAL), directions départementales des territoires (DDT et DDTM), directions départementales de la cohésion sociale (DDCS et DDCSPP) agissant dans le domaine du logement.
+- d’autre part, en services déconcentrés : directions régionales de l’environnement, de l’aménagement et du logement (DREAL), directions départementales des territoires (DDT et DDTM), directions départementales de la cohésion sociale (DDCS et DDCSPP) agissant dans le domaine du logement.
 
 <!-- p. 566 -->
 <!-- entete-page: 566 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Ces effectifs contribuent à la réalisation des activités des programmes « Développement et amélioration de l’offre de logement » et « Aide à l’accès au logement » de la mission « Ville et logement » qui recouvrent :
 
-- le pilotage général, l’animation et l’évaluation des politiques du logement et de la construction tant au plan central
-
-(DGALN) qu’au plan local (DREAL, DDI) ;
+- le pilotage général, l’animation et l’évaluation des politiques du logement et de la construction tant au plan central (DGALN) qu’au plan local (DREAL, DDI) ;
 
 - la définition et la mise en œuvre de la politique sociale du logement et l’accompagnement des publics en difficulté (mise en œuvre du droit au logement opposable, aides personnelles au logement, logement des personnes défavorisées, accueil des gens du voyage, …) ;
 
@@ -18823,9 +18797,7 @@ Ces effectifs contribuent à la réalisation des activités des programmes « D�
 
 - la tutelle des organismes de logement social (réglementation des organismes constructeurs de logements sociaux, élaboration et négociation des conventions d’utilité sociale) et le contrôle par la MIILOS de leurs comptes et de leur activité ; les moyens en personnel de la MIILOS sont complétés par des personnels mis à disposition par le ministère chargé des finances, inscrits sur le programme « Soutien et pilotage des politiques économique, financière et industrielle » ;
 
-- la définition et la mise en œuvre de la politique relative à la participation des employeurs à l'effort de construction
-
-(PEEC), les relations avec les partenaires sociaux d’Action logement et le contrôle général assuré pour le compte du Gouvernement sur l’Union d'économie sociale du logement (UESL), l’Association foncière logement (AFL) et l’Association pour l’accès aux garanties locatives (APAGL), qui est en charge de la gestion du dispositif de garantie des risques locatifs (GRL) ;
+- la définition et la mise en œuvre de la politique relative à la participation des employeurs à l'effort de construction (PEEC), les relations avec les partenaires sociaux d’Action logement et le contrôle général assuré pour le compte du Gouvernement sur l’Union d'économie sociale du logement (UESL), l’Association foncière logement (AFL) et l’Association pour l’accès aux garanties locatives (APAGL), qui est en charge de la gestion du dispositif de garantie des risques locatifs (GRL) ;
 
 - le soutien à la construction et à l’amélioration du parc public (aides à la construction et à la réhabilitation des logements sociaux, mise en œuvre des délégations de compétences aux collectivités territoriales, …) ;
 
@@ -19322,9 +19294,7 @@ L’ingénieur diplômé de l’ENTPE possède un profil couvrant un domaine d�
 <!-- p. 580 -->
 <!-- entete-page: 580 Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer Programme n° 217 OPÉRATEURS PLF 2012 -->
 
-- La troisième année est essentiellement consacrée à la voie d’approfondissement choisie. Un travail de fin d'études
-
-(TFE) est demandé à chacun des élèves ; il se déroule à temps plein du 1er avril à la date de soutenance qui a lieu durant la deuxième quinzaine de juin. Un double cursus ingénieur architecte est possible, facilité par la présence de l’École Nationale Supérieure d’Architecture de Lyon (ENSAL) sur le même campus.
+- La troisième année est essentiellement consacrée à la voie d’approfondissement choisie. Un travail de fin d'études (TFE) est demandé à chacun des élèves ; il se déroule à temps plein du 1er avril à la date de soutenance qui a lieu durant la deuxième quinzaine de juin. Un double cursus ingénieur architecte est possible, facilité par la présence de l’École Nationale Supérieure d’Architecture de Lyon (ENSAL) sur le même campus.
 
 L’ENTPE comprend 6 laboratoires dont 5 affiliés au CNRS et une unité mixte de l’INRETS (devenu IFSTTAR par la fusion du LCPC et de l’INRETS au 1er janvier 2011), correspondant aux domaines de compétences de l’école (sciences de l’habitat, géomatériaux, économie des transports, sciences de l’environnement, ville espace et société). Elle regroupe 65 docteurs enseignants-chercheurs – dont 26 habilités à diriger des recherches, 65 doctorants et 26 personnels technique et administratif. La recherche, à la fois fondamentale et appliquée, s’articule autour de la problématique de l’aménagement durable des territoires.
 

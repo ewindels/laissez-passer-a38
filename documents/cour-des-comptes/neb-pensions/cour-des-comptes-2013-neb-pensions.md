@@ -596,9 +596,7 @@ D’autres facteurs expliquent cette situation :
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-- la composante démographique de la prévision, déjà évoquée
-
-(Cf. I-B) explique la moindre dépense s’élevant à 222 M€ (230 M€ en tenant compte de la proportion de décès légèrement supérieure à la prévision) ;
+- la composante démographique de la prévision, déjà évoquée (Cf. I-B) explique la moindre dépense s’élevant à 222 M€ (230 M€ en tenant compte de la proportion de décès légèrement supérieure à la prévision) ;
 
 - une partie de l’écart avec la LFI, soit près de 110 M€, traduit la baisse non anticipée de la pension civile moyenne liquidée au cours de l’année. Selon le SRE et la direction du budget, « cette évolution s’explique par les départs en retraite anticipée pour carrières longues et par des effets de structures tels que les fortes entrées en paiement observées chez Orange et La Poste, l’ensemble de ces sous-populations présentant des pensions plus faibles en moyenne ».
 

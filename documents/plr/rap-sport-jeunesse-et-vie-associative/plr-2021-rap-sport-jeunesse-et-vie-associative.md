@@ -183,7 +183,7 @@ La crise sanitaire a eu des répercussions importantes, tant dans le monde du sp
 
 - enfin, un soutien financier a été apporté au secteur associatif.
 
-##### • SPORT ET JEUX OLYMPIQUES ET PARALYMPIQUES
+##### SPORT ET JEUX OLYMPIQUES ET PARALYMPIQUES
 
 La politique sportive développée au sein du programme « Sport » s’est organisée, en 2021, dans le contexte exceptionnel et mobilisateur de l’organisation par la France des Jeux Olympiques et Paralympiques à Paris en 2024. Elle se décline en six orientations principales :
 
@@ -206,7 +206,7 @@ Le sport vient ainsi au renfort d’autres politiques publiques, notamment en ma
 
 Concernant le programme 350 « Jeux Olympiques et Paralympiques 2024 », l’année 2021 a été caractérisée par la poursuite de la trajectoire prévue pour la SOLIDEO et sa montée en puissance à l’approche des JOP, ainsi que par le décaissement de la première tranche de crédits de paiement pour le financement du déménagement du laboratoire d’analyses antidopage à l’université d’Orsay. Les crédits du programme ont également permis l’indemnisation du Consortium Stade de France pour les pertes d’exploitation liées à des travaux nécessaires à l’accueil des JOP.
 
-##### • JEUNESSE ET VIE ASSOCIATIVE
+##### JEUNESSE ET VIE ASSOCIATIVE
 
 La direction de la jeunesse, de l'Éducation populaire et de la vie associative (DJEPVA) élabore, coordonne et évalue les politiques en faveur de la jeunesse, de l’engagement, de l'Éducation populaire et de la vie associative. Les politiques menées en faveur des jeunes s’inscrivent dans une dynamique transversale, interministérielle et partenariale. Cela suppose une mobilisation de l’ensemble des acteurs des politiques publiques, dans tous les secteurs, pour améliorer la situation des jeunes et les placer en situation de partenaires et d’acteurs des politiques qui les concernent : politique de l’Éducation, politique de l’emploi, politique du logement, politique culturelle, politique de santé. Le dernier document de politique transversale, DPT « Politique en faveur de la jeunesse » dont la DJEPVA assurait la réalisation, décrit l’effort de l’État (tous ministères confondus) en faveur de la jeunesse. Celui-ci s’élevait à 103 Md€ en faveur des 3-30 ans pour l’année 2021.
 
@@ -216,19 +216,19 @@ Malgré la crise sanitaire, le service national universel, mesure phare du progr
 
 Cette politique se décline en trois orientations principales :
 
-##### • Accompagner la jeunesse vers l’autonomie
+##### Accompagner la jeunesse vers l’autonomie
 
 Les actions menées en faveur de la jeunesse répondent notamment à deux objectifs prioritaires : accompagner le parcours des jeunes vers l’autonomie et lutter contre le non recours aux droits sociaux qui leur sont ouverts.  L’accès des jeunes à l’information et à leurs droits fait ainsi l’objet d’une attention particulière.
 
 Cet objectif a été notamment déployé au travers d'un dispositif renouvelé de mentorat en 2021.
 
-##### • Favoriser l’engagement
+##### Favoriser l’engagement
 
 Le développement de l’engagement se fonde sur la volonté de redessiner le corpus social en offrant à chacun l’opportunité de s’impliquer personnellement dans une action collective au service de l’intérêt général sur les territoires, considérant que l’engagement est l’affaire de tous.
 
 Cet objectif se déploie en premier lieu au travers deux dispositifs phares destinés à développer une société de l'engagement : le service civique (environ 145 000 jeunes en 2021) et le service national universel (SNU) qui a poursuivi sa montée en puissance (près de 15 000 jeunes en séjour de cohésion en 2021).
 
-##### • Soutenir le secteur associatif
+##### Soutenir le secteur associatif
 
 S’agissant de la vie associative, l’ambition est, tout d'abord, de sceller un pacte de confiance entre les associations, les pouvoirs publics et les entreprises au travers d’un soutien à l’évolution des modèles socio-économiques associatifs, d’un corpus juridique et fiscal adapté et de mesures de simplification régulières. Il s’agit aussi de développer une société de l’engagement bénévole et volontaire à tous les âges, mais aussi philanthropique, vecteur d’alliances territoriales.
 
@@ -1872,11 +1872,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 47 754 942 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -4352,11 +4348,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 14 694 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 
@@ -5612,11 +5604,7 @@ RESTES À PAYER
 |  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2022 pour couvrir les engagements non couverts au 31/12/2021 (P6 = R6 – P5) | 199 197 000 |
 <!-- /tableau -->
 
-–
-
 =
-
-–
 
 =
 

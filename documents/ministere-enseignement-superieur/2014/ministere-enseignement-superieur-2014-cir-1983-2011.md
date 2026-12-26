@@ -346,13 +346,13 @@ Tableau 1. Principales évolutions du mode de calcul du CIR*, 1983-2011
 | --- | --- | --- | --- |
 | 1983 | 25% [D – D ] n n-1 | - | 0,5 million € ** (3 millions de francs) |
 | 1985 | 50% [D – D ] n n-1 | - | 0,8 million € (5 millions de francs) |
-| 1988 | • 50% [D – D ] n n-1 • 30% [D – D ] n 1987 | - | 1,5 million € (10 millions de francs) |
+| 1988 | - 50% [D – D ] n n-1<br>- 30% [D – D ] n 1987 | - | 1,5 million € (10 millions de francs) |
 | 1991 | 50% [D - [(D + D )/2]] n n-1 n-2 | - | 6,1 millions € (40 millions de francs) |
 | › 2004 | 45% | 5% | 8 millions € |
 | › 2006 | 40% | 10% | 10 millions € |
 | 2007 | 40% | 10% | 16 millions € |
-| › 2008 | - | • 30% en dessous de 100 millions €, 5% au-delà • Pour la 1ère tranche, 50% la 1ère année et 40% la 2ème | - |
-| › 2011 | - | • 30% en dessous de 100 millions, 5% au-delà • Pour la 1ère tranche, 40% la 1ère année et 35% la 2ème | - |
+| › 2008 | - | - 30% en dessous de 100 millions €, 5% au-delà<br>- Pour la 1ère tranche, 50% la 1ère année et 40% la 2ème | - |
+| › 2011 | - | - 30% en dessous de 100 millions, 5% au-delà<br>- Pour la 1ère tranche, 40% la 1ère année et 35% la 2ème | - |
 |  |  | 30% en dessous de 100 millions €, 5% au-delà | - |
 | 2013 | - | 20% pour les dépenses d'innovation pour les PME (au sens communautaire) | 80 000 € |
 <!-- /tableau -->

@@ -298,9 +298,9 @@ Le document de politique transversale des outre-mer reflète l’ensemble des po
 
 ### Ce document de politique transversale a un double objet :
 
-### • décrire les grands axes de la politique transversale de l’État en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
+- décrire les grands axes de la politique transversale de l’État en les déclinant selon une gamme d’objectifs auxquels peuvent se rattacher les indicateurs de performance des programmes concernés ;
 
-### • présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
+- présenter un panorama le plus exhaustif possible des dépenses budgétaires, sociales et fiscales de l’État en outre-mer.
 
 ### Les crédits inscrits dans ce document singulier, les autres régions françaises ne font pas l’objet d’un document territorialisé annexé à la loi de finances, traduisent pas le « coût des outre-mer », mais la mise en œuvre budgétaire des politiques publiques conduites par l’État.
 
@@ -312,11 +312,11 @@ En 2022, la politique transversale de l’État dans les territoires ultramarins
 
 ### Il permet donc d’apprécier la trajectoire budgétaire sur cette même période. Cette appréciation doit cependant être effectuée en gardant à l’esprit les différentes natures de données fournies :
 
-### • pour 2020, il s’agit des données de l’exécution budgétaire, c'est-à-dire les enveloppes effectivement engagées et mandatées durant l’exercice, présentées par ailleurs dans les rapports annuels de performance des différents programmes budgétaires ;
+- pour 2020, il s’agit des données de l’exécution budgétaire, c'est-à-dire les enveloppes effectivement engagées et mandatées durant l’exercice, présentées par ailleurs dans les rapports annuels de performance des différents programmes budgétaires ;
 
-### • pour 2021, il s’agit des données de la loi de finances pour 2021 ;
+- pour 2021, il s’agit des données de la loi de finances pour 2021 ;
 
-### • pour 2022, il s’agit des données du projet de loi de finances, qui ne préjugent donc pas des effets des amendements à venir lors des débats parlementaires.
+- pour 2022, il s’agit des données du projet de loi de finances, qui ne préjugent donc pas des effets des amendements à venir lors des débats parlementaires.
 
 ### Le document de politique transversale comprend, en annexe, une territorialisation de l’effort budgétaire de l’État.
 
@@ -334,15 +334,15 @@ Ce récapitulatif présente de manière détaillée l’effort financier consacr
 
 - impôt sur le revenu - réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités territoriales d’outre-mer, avant le 31 décembre 2020 pour les DROM et Saint-Martin et avant le 31 décembre 2025 pour les COM ;
 
-### • impôt sur le revenu - réduction, dans la limite d’un certain montant, pour les contribuables des DROM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et La Réunion ; 40 % en Guyane) ;
+- impôt sur le revenu - réduction, dans la limite d’un certain montant, pour les contribuables des DROM de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et La Réunion ; 40 % en Guyane) ;
 
-### • impôt sur les sociétés - prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les DROM - dispositions applicables jusqu’au 31 décembre 2020 ;
+- impôt sur les sociétés - prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les DROM - dispositions applicables jusqu’au 31 décembre 2020 ;
 
-### • TVA - régime des départements de la Guadeloupe, de la Martinique et de La Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
+- TVA - régime des départements de la Guadeloupe, de la Martinique et de La Réunion; fixation des taux à 8,5 % pour le taux normal et à 2,1 % pour le taux réduit ;
 
-### • TVA - régime particulier des départements d’outre-mer avec une déductibilité de la taxe afférente à certains produits exonérés ;
+- TVA - régime particulier des départements d’outre-mer avec une déductibilité de la taxe afférente à certains produits exonérés ;
 
-### • taxe intérieure de consommation sur les produits énergétiques - exclusion des DROM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
+- taxe intérieure de consommation sur les produits énergétiques - exclusion des DROM du champ d’application de la taxe intérieure de consommation applicable aux carburants.
 
 ### Enfin, l’exercice 2022 constitue la sixième année d’intégration des dépenses sociales dans une annexe du DPT outre-mer ce qui permet de présenter l’exhaustivité de la dépense de l’État en formant un triptyque budgétaire-fiscal-social de la dépense.
 
@@ -2413,8 +2413,6 @@ L'action n°2 « Aide à l'insertion et à la qualification professionnelle »
 - du passeport pour la mobilité de la formation professionnelle (PMFP) - dont la gestion incombe à l’opérateur LADOM en Guadeloupe, en Guyane, à la Martinique, à La Réunion, à Mayotte, à Saint-Martin et à Saint-Barthélemy et aux services déconcentrés de l’État à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie ;
 
 - des jeunes stagiaires du développement (JSD) en Nouvelle-Calédonie ;
-
-•
 
 des chantiers de développement local (CDL) en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna ;
 
@@ -6020,9 +6018,7 @@ Coûts totaux par nature par type d’équipement en 2020 (€ TTC)
 
 - le plan d’assurance qualité et le pilotage des contrôles afférents
 
-- l’entretien et la tenue à jour des progiciels de supervision
-
-(3) Entretien : il s’agit de la maintenance :
+- l’entretien et la tenue à jour des progiciels de supervision (3) Entretien : il s’agit de la maintenance :
 
 - préventive (nettoyage des vitres, vérifications réglementaires...) ;
 
@@ -10418,7 +10414,7 @@ Enfin, la France dispose en Nouvelle-Calédonie d’une représentation permanen
 <!-- p. 281 -->
 <!-- entete-page: PLF 2022 VALORISER LES ATOUTS DES OUTRE-MER Outre-mer 281 DPT -->
 
-### • ACTIONS ET DEPENSES CONTRIBUANT A LA POLITIQUE TRANSVERSALE OUTRE-MER
+- ACTIONS ET DEPENSES CONTRIBUANT A LA POLITIQUE TRANSVERSALE OUTRE-MER
 
 Sur l’action 1 « Coordination de l’action diplomatique » sont comptabilisées les dépenses de personnel liées aux diplomates en centrale (hors Direction de l’Union européenne) œuvrant pour la politique outre-mer à l’initiative directe des autorités politiques (y compris le Secrétariat Permanent pour le Pacifique basé à Paris).
 
@@ -10693,9 +10689,7 @@ Le programme 172 constitue un instrument majeur pour le pilotage du système fra
 
 Le programme 172 vise à permettre la production de connaissances et de savoir-faire dans tous les champs disciplinaires, et ce à tous les niveaux de la recherche, de la plus théorique et fondamentale à la plus appliquée, ainsi qu’à favoriser leur diffusion auprès de l’ensemble des acteurs économiques et de la société, dans un contexte international de compétition intense. Pour ce faire, le programme :
 
-- soutient les organismes publics de recherche placés sous la tutelle ou la co-tutelle du ministère chargé de la recherche, l’activité de leurs personnels et leur coopération avec les établissements d’enseignement supérieur
-
-et de recherche ainsi qu’avec les partenaires scientifiques publics et privés français, européens et internationaux ;
+- soutient les organismes publics de recherche placés sous la tutelle ou la co-tutelle du ministère chargé de la recherche, l’activité de leurs personnels et leur coopération avec les établissements d’enseignement supérieur et de recherche ainsi qu’avec les partenaires scientifiques publics et privés français, européens et internationaux ;
 
 - alloue des moyens aux meilleurs projets via l’Agence nationale de la recherche (ANR) ;
 

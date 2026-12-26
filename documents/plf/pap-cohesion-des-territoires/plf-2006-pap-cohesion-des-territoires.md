@@ -521,7 +521,7 @@ dans les ZUS (a) dans les unités urbaines correspondantes (b) différentiel ent
 
 - Sources des données : « revenus fiscaux des ménages » INSEE-DGI.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -les données 2001 sur les revenus fiscaux moyens ne sont disponibles que pour les zones urbaines sensibles de plus de 2.000 habitants. Par ailleurs, pour des raisons techniques, certaines ZUS appartenant au territoire de communes de moins de 10.000 habitants sont exclues. L’exploitation porte donc sur 548 ZUS réparties dans 165 unités urbaines ;
 
@@ -564,7 +564,7 @@ indice de satisfaction constaté en ZUS (a) indice de satisfaction constaté dan
 <!-- entete-page: PLF 2006 Programme 202 : Rénovation urbaine -->
 <!-- pied-page: 19 -->
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -l’indicateur doit être fourni annuellement (les données relatives à l’année 2005 devraient pouvoir être fournies au cours de l’été 2005 ; à défaut, elles seront mentionnées dans le projet annuel de performance pour 2007). Les prévisions pour 2006 ainsi que la valeur cible ne peuvent être calculées pour l’instant.
 
@@ -600,7 +600,7 @@ part des crédits réservés aux 188 sites prioritaires part des crédits consac
 
 - Sources des données : délégation interministérielle à la ville - agence nationale pour la rénovation urbaine.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -les 188 sites « prioritaires » sont les quartiers situés dans les zones de redynamisation urbaine de plus de 4.000 habitants, dans les zones urbaines sensibles de plus de 9.000 habitants et les quartiers non classés en ZUS mais ayant antérieurement bénéficié d’un grand projet de ville.
 
@@ -644,7 +644,7 @@ coût moyen du m² de logement social construit coût moyen du m² de logement s
 
 - Sources des données : délégation interministérielle à la ville - agence nationale pour la rénovation urbaine.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -l’indicateur est fourni annuellement. Le coût moyen réel ne pourra être calculé qu’à partir du moment où les premières opérations auront été déclarées terminées.
 
@@ -672,7 +672,7 @@ pourcentage de dépassement des délais pourcentage de dépassements des coûts
 <!-- entete-page: PLF 2006 Programme 202 : Rénovation urbaine -->
 <!-- pied-page: 21 -->
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -l’indicateur sera fourni annuellement, à partir de la livraison des premières opérations, à compter du PLF 2007.
 
@@ -1486,7 +1486,7 @@ dont commerces de détail et services aux particuliers (b’)
 <!-- entete-page: PLF 2006 Programme 147 : Équité sociale et territoriale et soutien -->
 <!-- pied-page: 45 -->
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -le nombre d’établissements est rapporté à la population vivant dans les ZFU et les unités urbaines correspondantes dénombrée au recensement de la population de 1999 ;
 
@@ -1512,7 +1512,7 @@ dans les ZFU (a) dans les unités urbaines ayant une ZFU (b) écart (b-a)
 
 - Champ : sont dénombrés les emplois salariés dans les entreprises ne comptant qu’un seul établissement et exerçant une activité d’industrie, de commerce ou de services dans les ZFU ou dans les unités urbaines correspondantes ; les données 2003 ne tiennent compte que des 38 ZFU (première génération) de France métropolitaine.
 
-###### • Lecture :
+- Lecture :
 
 -entre le 1er janvier 2002 et le 1er janvier 2003, le taux de variation du nombre d’emplois salariés des entreprises mono-établissement exerçant leur activité en ZFU est estimé à + 0,7 %. Ce chiffre est peu significatif car il est relatif à la dernière année de la première génération de ZFU (données France métropolitaine). A partir de 2004, les données relatives à l’ensemble des 85 zones franches urbaines devraient pouvoir être prises en compte ;
 
@@ -1544,7 +1544,7 @@ dans les ZUS des unités urbaines dotées d’au moins une ZFU (a) dans les unit
 
 - Sources des données : données ANPE-INSEE au 31 décembre de l’année précédente. Demandeurs d’emplois en fin de mois inscrits en catégorie 1.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -l’indicateur mesure le différentiel entre l’évolution du nombre de demandeurs d’emplois résidant dans les agglomérations ayant une ZFU et l’évolution du nombre de demandeurs d’emploi résidant dans les ZUS de ces mêmes agglomérations.
 
@@ -1596,11 +1596,11 @@ Indicateur n° 1 : évolution des chances de "réussite scolaire" des élèves d
 
 ###### Précisions méthodologiques :
 
-###### • Sources des données :
+- Sources des données :
 
 -retards en 6ème : DEP – ministère de l’Éducation nationale – 2004 (année scolaire 2003-2004) ; - réussite au brevet des collèges : DEP – ministère de l’Éducation nationale – 2004 (année scolaire 2003-2004) ; - taux d’interruptions prématurées de scolarité : DEP – ministère de l’Éducation nationale – 2004 (année scolaire 2003-2004).
 
-###### • Champ :
+- Champ :
 
 -retards en 6° : élèves des établissements publics uniquement ; - réussite au brevet des collèges : élèves des établissements publics uniquement ; - taux d’interruptions prématurées de scolarité : élèves des établissements publics uniquement.
 
@@ -1647,7 +1647,7 @@ proportion des professionnels de santé concernés participant à des ateliers s
 
 - Champ : sont pris en compte parmi les professionnels concernés les médecins de ville, les médecins du secteur hospitalier, les médecins scolaires, les professionnels paramédicaux publics et privés et les pharmaciens exerçant leur activité dans les secteurs géographiques comportant des zones urbaines sensibles.
 
-###### • Explications sur la construction de l’indicateur :
+- Explications sur la construction de l’indicateur :
 
 -l’indicateur est calculé en rapportant l’effectif total de professionnels de santé participant aux ASV à l’effectif des professionnels de santé concernés (public-cible propre à chaque atelier santé-ville) ;
 
@@ -1715,9 +1715,9 @@ téléchargements depuis les sites internet de la DIV abonnés à la lettre éle
 
 - Source des données : Délégation interministérielle à la ville.
 
-###### • Explications sur la construction de l’indicateur : Statistiques obtenues par l’outil « Web Trends ».
+- Explications sur la construction de l’indicateur : Statistiques obtenues par l’outil « Web Trends ».
 
-###### • Lecture :
+- Lecture :
 
 - nombre de téléchargements : la cible est d’augmenter de 80% le nombre de téléchargements entre 2003 et 2008 pour atteindre celui de 1,2 million à terme ;
 
@@ -2922,9 +2922,7 @@ Il est par ailleurs tenu compte :
 
 - de l’extension en année pleine des mesures décidées en 2005 : revalorisation de 1,8% des loyers plafonds, retour du seuil minimal de versement à 15 € par mois et relèvement de 3 € de la participation minimale ;
 
-- de la revalorisation au 1er juillet 2006 du paramètre R0 qui doit être actualisé sur la valeur des montants du revenu minimum
-
-d’insertion et de la base mensuelle des allocations familiales en vigueur au 1er janvier 2005. Cette mesure d’actualisation représente 22 M€ pour l’APL et 18 M€ pour l’ALS.
+- de la revalorisation au 1er juillet 2006 du paramètre R0 qui doit être actualisé sur la valeur des montants du revenu minimum d’insertion et de la base mensuelle des allocations familiales en vigueur au 1er janvier 2005. Cette mesure d’actualisation représente 22 M€ pour l’APL et 18 M€ pour l’ALS.
 
 ###### Ressources du FNAL en 2006
 
@@ -3103,9 +3101,7 @@ Le regroupement de l’ensemble de ces crédits (personnel et supports) au sein 
 
 Le montant des crédits déversés par l’action « Soutien » du programme « Développement et amélioration de l’offre de logement » dans les actions du programme « Aide à l’accès au logement » s’élève à :
 
-- 27,3 M€ au titre de la masse salariale correspondant
-
-aux 543,5 ETPT prévus en 2006 pour le programme « Aide à l’accès au logement »;
+- 27,3 M€ au titre de la masse salariale correspondant aux 543,5 ETPT prévus en 2006 pour le programme « Aide à l’accès au logement »;
 
 - 1,4 M€ au titre des crédits de fonctionnement courant.
 
@@ -3369,13 +3365,9 @@ Les crédits du programme seront gérés soit dans le cadre de BOP nationaux (ac
 
 ###### Opérateurs du programme
 
-- L’agence nationale pour l’amélioration de l’habitat
+- L’agence nationale pour l’amélioration de l’habitat (ANAH), établissement public administratif dont les ressources proviennent principalement du budget du ministère chargé du logement et, accessoirement, de la taxe sur les logements vacants (TLV), a vocation à intervenir sur l’ensemble du parc privé (propriétaires occupants et propriétaires bailleurs). Les aides de l’agence, versées sous forme de subventions, sont destinées à faciliter le financement de travaux d’amélioration des logements.
 
-(ANAH), établissement public administratif dont les ressources proviennent principalement du budget du ministère chargé du logement et, accessoirement, de la taxe sur les logements vacants (TLV), a vocation à intervenir sur l’ensemble du parc privé (propriétaires occupants et propriétaires bailleurs). Les aides de l’agence, versées sous forme de subventions, sont destinées à faciliter le financement de travaux d’amélioration des logements.
-
-- La caisse de garantie du logement locatif social
-
-(CGLLS), établissement public administratif soumis à la réglementation applicable aux établissements de crédit, gère un fonds de garantie de prêts au logement social ; elle accorde également des concours financiers aux organismes d’HLM pour prévenir leurs difficultés financières et pour les aider à assurer leur redressement ou leur réorganisation.
+- La caisse de garantie du logement locatif social (CGLLS), établissement public administratif soumis à la réglementation applicable aux établissements de crédit, gère un fonds de garantie de prêts au logement social ; elle accorde également des concours financiers aux organismes d’HLM pour prévenir leurs difficultés financières et pour les aider à assurer leur redressement ou leur réorganisation.
 
 ###### Politique réglementaire et fiscale (notamment les dépenses fiscales) liée au programme
 

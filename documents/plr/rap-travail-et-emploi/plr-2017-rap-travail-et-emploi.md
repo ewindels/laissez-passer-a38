@@ -54,11 +54,17 @@ Dans une première partie, le bilan de la programmation pluriannuelle, la récap
 
 ### La présentation de la consommation effective et de la prévision initiale des crédits ainsi que le détail des charges et des dépenses fiscales :
 
-– les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ; – les crédits 2016 ; – les charges du programme, évaluées par action ; – les dépenses fiscales rattachées au programme.
+- les crédits, constitués d’autorisations d’engagement (AE) et de crédits de paiement (CP), sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories). Les fonds de concours ouverts (FDC) et les attributions de produits (ADP) réalisées en 2017, ainsi que leurs évaluations initiales sont précisés ;
+- les crédits 2016 ;
+- les charges du programme, évaluées par action ;
+- les dépenses fiscales rattachées au programme.
 
 ### Le rapport annuel de performances qui regroupe :
 
-– le bilan stratégique du programme ; – pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ; – la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ; – une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
+- le bilan stratégique du programme ;
+- pour chaque objectif de performance, les résultats attendus et obtenus des indicateurs et une analyse de ces résultats ;
+- la justification au premier euro des mouvements de crédits et des dépenses constatées. Elle rappelle le contenu physique et financier du programme, les déterminants de la dépense effective, ainsi que les raisons des écarts avec la prévision initiale. Un échéancier des crédits de paiement associés aux autorisations d’engagement est aussi présenté ;
+- une présentation des réalisations effectives des principaux opérateurs et des emplois effectivement rémunérés.
 
 Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros. Les crédits budgétaires sont présentés, selon l’article 8 de la LOLF, en autorisations d’engagement et en crédits de paiement.
 
@@ -1610,7 +1616,7 @@ Les crédits inscrits en LFI 2017 étaient de 1 500,21 M€ en autorisations d�
 
 Ces crédits couvrent la participation de l’État :
 
-● au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 1 315,5 M€ en autorisations d’engagement et en crédits de paiement :
+- au niveau de la sous-action 1 « indemnisation des demandeurs d’emploi » pour un montant effectif de 1 315,5 M€ en autorisations d’engagement et en crédits de paiement :
 
 - au régime de solidarité d’indemnisation du chômage pour un montant de 1 136,89 M€ en autorisations d’engagement et en crédits de paiement au titre des seules dépenses d’intervention ;
 
@@ -1624,7 +1630,7 @@ Ces crédits couvrent la participation de l’État :
 
 - à l’indemnisation du différé d’indemnisation pour les intermittents du spectacle pour un montant de 23,40 M€ en autorisations d’engagement et en crédits de paiement.
 
-● au niveau de la sous-action 2 « coordination du service public de l’emploi »
+- au niveau de la sous-action 2 « coordination du service public de l’emploi »
 
 - au financement des maisons de l’emploi pour un montant de 13,79 M€ en autorisations d’engagement et de 18,51 M€ en crédits de paiement.
 
@@ -1777,7 +1783,7 @@ Les bénéficiaires de l’APS en 2017 ont passé 248 jours en moyenne dans le d
 
 La dépense réalisée en 2017 est inférieure de 3,75 M€ au montant inscrit en LFI. Cette différence s’explique par un nombre de bénéficiaires pour l’APS et l’AFD inférieur aux prévisions.
 
-### ● Intermittents
+### Intermittents
 
 La décision a été prise de transposer dans la réglementation d’assurance chômage l’accord unanime du 28 avril 2016 conclu par les partenaires sociaux du secteur du spectacle relatif à l’indemnisation du chômage dans les branches du spectacle.
 
@@ -1825,7 +1831,7 @@ Cette dépense constitue un transfert aux ménages.
 
 ### 3. Allocation équivalent retraite (AER) 2009 et 2010 – Allocation transitoire de solidarité (ATS)-Prime transitoire de solidarité (PTS)
 
-### ● L’allocation équivalent retraite (AER)
+### L’allocation équivalent retraite (AER)
 
 Les dépenses dont le détail est présenté ci-dessous ont été engagées afin de couvrir les soldes de paiement au titre des cohortes 2009 et 2010 (rétablissement exceptionnel du dispositif, les cohortes antérieures à cette période sont retracées dans les dépenses du Fonds de solidarité), les entrées dans le dispositif étant clôturées depuis le 1 er janvier 2011. Les crédits inscrits en LFI 2017 s’élevaient à 19 M€ en autorisations d’engagement et en crédits de paiement pour couvrir le coût du stock des entrées antérieures à 2011.
 
@@ -1864,7 +1870,7 @@ Les bénéficiaires de l’AER 2010 en 2017 ont passé 363 jours en moyenne dans
 
 Cette dépense constitue un transfert aux ménages.
 
-### ● La prime transitoire de solidarité (PTS)
+### La prime transitoire de solidarité (PTS)
 
 Dans le cadre des mesures d’accompagnement des demandeurs d’emploi âgés de plus de 60 ans, une prime transitoire de solidarité (PTS) vers la retraite, d’un montant de 300 euros par mois, a été instituée par le décret n° 2015-860 du 15 juillet 2015. Les modalités de financement du dispositif sont définies dans une convention entre l’État et Pôle emploi.
 
@@ -1919,7 +1925,7 @@ L’allocation temporaire d’attente est supprimée depuis le 1 er septembre 20
 
 ### 5. Participation de l’État à l’indemnisation de certaines catégories de publics – allocation complémentaire ACO et intermittents
 
-### ● Allocation complémentaire (ACO)
+### Allocation complémentaire (ACO)
 
 L’allocation complémentaire est versée à des demandeurs d’emploi qui ont atteint l’âge de liquidation de leur pension à taux plein dans un régime de retraite, mais qui ne peuvent percevoir qu’une partie de leur pension parce qu’ils ont effectué une partie de leur carrière dans une profession pour laquelle le régime de retraite de base prévoit un âge de départ plus tardif pour bénéficier du taux plein.
 
@@ -2020,7 +2026,9 @@ La dotation inscrite en LFI pour 2017 s’établissait à 3 988,76 M€ en autor
 <!-- p. 58 -->
 <!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-Ces crédits couvrent la participation de l’État : ● au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 2 451,61 M€ en autorisations d’engagement et de 2 711,07 M€ en crédits de paiement :
+Ces crédits couvrent la participation de l’État :
+
+- au niveau de la sous-action 1 « insertion dans l’emploi au moyen des contrats aidés » pour un montant de 2 451,61 M€ en autorisations d’engagement et de 2 711,07 M€ en crédits de paiement :
 
 - aux contrats uniques d’insertion pour un montant de 1 658,66 M€ en autorisations d’engagement et de 1 794,10 M€ en crédits de paiement ;
 
@@ -2030,7 +2038,7 @@ Ces crédits couvrent la participation de l’État : ● au niveau de la sous-a
 
 Il convient également de noter que l'Association de gestion du fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH) et le fonds pour l'insertion professionnelle des personnes handicapées dans la fonction publique (FIPHFP) ont contribué au financement des contrats aidés, à hauteur de 29 M€ chacun. Ces financements ont été directement versés à l'ASP en charge de la liquidation des aides attachées à ces emplois.
 
-### ● au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »pour un montant de 2 042,38 M€ en autorisations d’engagement et de 2 025,19 M€ en crédits de paiement :
+- au niveau de la sous-action 2 « accompagnement des publics les plus en difficulté »pour un montant de 2 042,38 M€ en autorisations d’engagement et de 2 025,19 M€ en crédits de paiement :
 
 - à l’accompagnement renforcé des jeunes vers l’emploi pour un montant de 638,14 M€ en autorisations d’engagement et de 621,05 M€ en crédits de paiement ;
 
@@ -2100,7 +2108,7 @@ Au regard des paramètres des contrats 2017, le niveau théorique d’engagement
 <!-- p. 60 -->
 <!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p060-t138 pages=60 -->
 ● Crédits de paiement
@@ -2138,7 +2146,7 @@ Au regard des paramètres des contrats 2017, le niveau théorique d’engagement
 <!-- p. 61 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
-### ● Crédits de paiement
+### Crédits de paiement
 
 <!-- tableau id=p061-t138 pages=61 -->
 ● Crédits de paiement
@@ -2176,7 +2184,9 @@ Le dispositif concerne les jeunes de 16 à 25 ans, sans emploi et sans qualifica
 <!-- p. 62 -->
 <!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-Au regard des paramètres des contrats 2017, le niveau théorique d’engagement au titre des contrats de 2017 aurait dû s’élever à 639,99 M€. L’écart entre ce calcul estimatif et l’engagement réalisé au titre des emplois d’avenir (788,1 M€) s’explique par les modalités d’engagement des contrats aidés qui conduisent à engager les cohortes sur 7 mois avec un décalage en N+1 des engagements du mois de décembre N. Ainsi, la cohorte du second semestre 2016 a conduit à des engagements en 2017 à hauteur de 45,07 M€. Par ailleurs, le montant des engagements correspondant aux contrats du mois de décembre 2016 était plus important que celui correspondant aux engagements effectués en 2018 au titre des contrats réalisés en décembre 2017 (45,07 M€ contre 10,84 M€). ● Crédits de paiement
+Au regard des paramètres des contrats 2017, le niveau théorique d’engagement au titre des contrats de 2017 aurait dû s’élever à 639,99 M€. L’écart entre ce calcul estimatif et l’engagement réalisé au titre des emplois d’avenir (788,1 M€) s’explique par les modalités d’engagement des contrats aidés qui conduisent à engager les cohortes sur 7 mois avec un décalage en N+1 des engagements du mois de décembre N. Ainsi, la cohorte du second semestre 2016 a conduit à des engagements en 2017 à hauteur de 45,07 M€. Par ailleurs, le montant des engagements correspondant aux contrats du mois de décembre 2016 était plus important que celui correspondant aux engagements effectués en 2018 au titre des contrats réalisés en décembre 2017 (45,07 M€ contre 10,84 M€).
+
+- Crédits de paiement
 
 <!-- tableau id=p062-t258 pages=62 -->
 | Cohorte | Entrées en EAV 2014 à 2017 | Nombre moyen mensuel de dossiers payés par l’ASP (1) | Coût mensuel moyen unitaire (2) | Coût total 2016 (3)=(1)*(2)*12 |
@@ -2191,7 +2201,9 @@ L’écart entre la dépense réalisée par l’ASP (953,17 M€) et les paiemen
 
 ### 3 - LES CONTRATS AIDÉS D’OUTRE-MER
 
-La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1 er janvier 2008. Aucun crédit n’était inscrit en LFI. La consommation s’élève pour 2017 à 1,84 M€ en autorisations d’engagement et à 1,93 M€ en crédits de paiement. ● Le contrat d’accès à l’emploi (CAE DOM)
+La gestion des contrats aidés d’outre-mer a été confiée au ministère chargé de l’emploi à compter du 1 er janvier 2008. Aucun crédit n’était inscrit en LFI. La consommation s’élève pour 2017 à 1,84 M€ en autorisations d’engagement et à 1,93 M€ en crédits de paiement.
+
+- Le contrat d’accès à l’emploi (CAE DOM)
 
 Le CAE DOM était une mesure permettant aux employeurs des départements d’outre-mer (ainsi que de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon) de bénéficier, en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi, d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat.
 
@@ -2210,7 +2222,11 @@ L'ordonnance n° 2015-1578 du 3 décembre 2015, prise en application de la loi d
 <!-- p. 63 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
-En nomenclature, ces dépenses constituent un transfert aux autres collectivités. ● Le stage de formation et d’insertion professionnelle (SFIP) Le SFIP est un dispositif propre à Mayotte et à Saint-Pierre et Miquelon qui prend la forme d'un stage d’insertion et de formation à l’emploi pour les publics éloignés de l’emploi. Aucun crédit n'était inscrit en LFI 2017 au titre de ce dispositif. La consommation 2017 concerne des restes à payer sur des engagements antérieurs et s’élève à 0,03 M€ en crédits de paiement. En nomenclature ces dépenses constituent un transfert aux autres collectivités. ● Les chantiers de développement local (CDL) Les chantiers de développement local étaient un dispositif propre à Mayotte, visant à favoriser l’insertion professionnelle et à procurer une aide financière à des personnes âgées de plus de 26 ans à la recherche d’un emploi en contrepartie d’un travail d’intérêt général. Jusqu’en 2016, cette ligne budgétaire portait en réalité l’ensemble des dépenses liées à l’insertion par l’activité économique sur le territoire de Mayotte. A la suite du décret du 1 er octobre 2015 relatif à l’insertion par l’activité économique et aux règles relatives à l’organisation et au fonctionnement de Pôle Emploi à Mayotte, ces dépenses sont désormais rattachées aux lignes portant les dépenses « de droit commun » de l’insertion par l’activité économique. Un retrait d’engagement à hauteur de 0,01 M€ et une consommation à hauteur de 0,05 M€ en crédits de paiement ont été constatés en 2017. Cette consommation correspond à des restes à payer. En nomenclature, ces dépenses constituent un transfert aux entreprises et aux autres collectivités. ● Le congé de solidarité Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008 et aucun crédit budgétaire n'était prévue en LFI 2017 pour ce dispositif. La consommation de crédits s’élève en 2016 à 0,03 M€ en autorisations d’engagement et en crédits de paiement. Cependant, cette dépense a été imputée sur le titre 3 alors qu’elle relève du titre 6. Ces dépenses s’expliquent par la durée souvent très importante (parfois plus de dix ans) des conventions conclues. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
+
+- Le stage de formation et d’insertion professionnelle (SFIP) Le SFIP est un dispositif propre à Mayotte et à Saint-Pierre et Miquelon qui prend la forme d'un stage d’insertion et de formation à l’emploi pour les publics éloignés de l’emploi. Aucun crédit n'était inscrit en LFI 2017 au titre de ce dispositif. La consommation 2017 concerne des restes à payer sur des engagements antérieurs et s’élève à 0,03 M€ en crédits de paiement. En nomenclature ces dépenses constituent un transfert aux autres collectivités.
+- Les chantiers de développement local (CDL) Les chantiers de développement local étaient un dispositif propre à Mayotte, visant à favoriser l’insertion professionnelle et à procurer une aide financière à des personnes âgées de plus de 26 ans à la recherche d’un emploi en contrepartie d’un travail d’intérêt général. Jusqu’en 2016, cette ligne budgétaire portait en réalité l’ensemble des dépenses liées à l’insertion par l’activité économique sur le territoire de Mayotte. A la suite du décret du 1 er octobre 2015 relatif à l’insertion par l’activité économique et aux règles relatives à l’organisation et au fonctionnement de Pôle Emploi à Mayotte, ces dépenses sont désormais rattachées aux lignes portant les dépenses « de droit commun » de l’insertion par l’activité économique. Un retrait d’engagement à hauteur de 0,01 M€ et une consommation à hauteur de 0,05 M€ en crédits de paiement ont été constatés en 2017. Cette consommation correspond à des restes à payer. En nomenclature, ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
+- Le congé de solidarité Le congé de solidarité a été mis en place par l’article 15 de la loi n° 2000-1207 du 13 décembre 2000 d’orientation pour l’outre-mer et a pour objectif de favoriser l’embauche de jeunes de moins de 30 ans par la cessation d’activité de salariés âgés de plus de 55 ans. Des conventions conclues, d’une part, entre l’État, les collectivités locales, les organisations syndicales d’employeurs et de salariés représentatives dans le département (convention-cadre), et, d’autre part, entre l’État et l’employeur, définissent les conditions de financement et de mise en œuvre de ce dispositif. Les entrées en congé de solidarité sont supprimées depuis le 1er janvier 2008 et aucun crédit budgétaire n'était prévue en LFI 2017 pour ce dispositif. La consommation de crédits s’élève en 2016 à 0,03 M€ en autorisations d’engagement et en crédits de paiement. Cependant, cette dépense a été imputée sur le titre 3 alors qu’elle relève du titre 6. Ces dépenses s’expliquent par la durée souvent très importante (parfois plus de dix ans) des conventions conclues. En nomenclature, ces dépenses constituent un transfert aux autres collectivités.
 
 ### SOUS ACTION 2 : ACCOMPAGNEMENT DES PUBLICS LES PLUS EN DIFFICULTÉ
 
@@ -2245,7 +2261,7 @@ Ce parcours constitue le nouveau cadre contractuel de l’accompagnement des jeu
 
 La Garantie jeunes constitue une modalité spécifique, la plus intensive, du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie.
 
-### – Allocation aux bénéficiaires d’un parcours contractualisé vers l’emploi et l’autonomie (Allocation
+- Allocation aux bénéficiaires d’un parcours contractualisé vers l’emploi et l’autonomie (Allocation
 
 ### PACEA)
 
@@ -2262,7 +2278,7 @@ La dépense s’établit à 20,29 M€ en autorisations d’engagement et en cr�
 
 - des allocations versées aux jeunes dont le parcours CIVIS était encore en vigueur entre décembre 2016 et novembre 2017 soit 8,35 M€ en autorisations d’engagement et en crédits de paiement pour 27 158 bénéficiaires.
 
-### – Garantie Jeunes
+### Garantie Jeunes
 
 La Garantie Jeunes a pour objet d’amener à l’autonomie les jeunes de 18 à 25 ans révolus en situation de grande précarité et qui ne sont ni étudiants, ni en emploi, ni en formation, par l’organisation d’un parcours intensif individuel et collectif visant un accès à de premières expériences professionnelles et de formation, avec l’appui d’une garantie de ressources. Ce soutien intensif, qui s’appuie sur un dispositif contractuel, est porté par les missions locales avec l’appui d’une commission multi-acteurs. Les jeunes qui relèvent du dispositif de la Garantie Jeunes bénéficient d’une allocation d’un montant maximal équivalent au revenu de solidarité active (RSA), hors forfait logement, financée par l’État. Les missions locales bénéficient du soutien financier de l’État pour leur permettre d’accompagner effectivement les jeunes. Par ailleurs, un co-financement européen (Fonds social européen et Initiative pour l’emploi des jeunes) est également prévu pour les entrées en Garantie jeunes de 2015 à 2017 dans les régions éligibles à l’IEJ, à savoir celles dont le taux de chômage des jeunes est supérieur à 25 % au 31 décembre 2012. Le dispositif, expérimenté depuis 2013, a été généralisé en 2017 à l’ensemble des territoires. Les crédits ouverts en LFI 2017 au titre de la Garantie jeunes s’élevaient à 498,54 M€ en autorisations d’engagement et 420,10 M€ en crédits de paiement et se répartissaient comme suit :
 
@@ -4600,11 +4616,11 @@ Les dépenses d’intervention 2017 au titre de cette action se sont élevées �
 
 Ces crédits ont été utilisés pour couvrir la participation de l’État dans les dispositifs suivants :
 
-### ● au niveau de la sous action 1 : « reconnaissance des compétences acquises par les personnes » :
+- au niveau de la sous action 1 : « reconnaissance des compétences acquises par les personnes » :
 
 - la validation des acquis de l’expérience (VAE), à hauteur de 0,61 M€ en autorisations d’engagement et 0,79 M€ en crédits de paiement.
 
-### ● au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
+- au niveau de la sous action 2 : « amélioration de l’accès à la qualification par le développement de l’alternance et de la certification » :
 
 - les dispositifs de développement de l’alternance, à hauteur de 1 573,86 M€ en autorisations d’engagement et 1 534,87 M€ en crédits de paiement ;
 
