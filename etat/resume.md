@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-82113 anomalies dans 3286 documents.
+87899 anomalies dans 3375 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -22,13 +22,15 @@
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1543 | 704 |
 | `nombres-isoles` | 9328 | 1382 |
-| `plusieurs-montants` | 2513 | 683 |
+| `plusieurs-montants` | 4988 | 1194 |
 | `rangee-coupee` | 909 | 493 |
+| `sommaire-en-tableau` | 3084 | 1018 |
 | `somme-des-actions` | 122 | 37 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-bandeau-fondu` | 253 | 122 |
 | `suivi-cp-en-grille` | 1024 | 367 |
 | `tableau-une-colonne` | 106 | 73 |
+| `titre-courant-en-texte` | 227 | 227 |
 | `titre-ministre-colle` | 912 | 418 |
 | `titre-numero` | 638 | 10 |
 

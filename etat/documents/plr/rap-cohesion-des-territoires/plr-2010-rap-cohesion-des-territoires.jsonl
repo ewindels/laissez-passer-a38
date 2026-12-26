@@ -47,6 +47,7 @@
 {"controle": "en-tete-repete", "tableau": "p210-t221"}
 {"controle": "montant-en-double", "tableau": "p114-t358"}
 {"controle": "montant-en-double", "tableau": "p114-t358-x292"}
+{"controle": "sommaire-en-tableau", "tableau": "p199-t224"}
 {"controle": "suivi-cp-en-grille", "tableau": "p037-t184"}
 {"controle": "suivi-cp-en-grille", "tableau": "p073-t184"}
 {"controle": "suivi-cp-en-grille", "tableau": "p169-t184"}

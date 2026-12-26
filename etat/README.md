@@ -34,9 +34,11 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | `en-tete-repete` | deux colonnes avec le même en-tête |
 | `chevron-seul` | une rangée dont la première cellule n'est que « › » (`docs/format.md`, § 5.5) |
 | `montant-en-double` | une cellule qui imprime deux fois le même montant |
-| `plusieurs-montants` | plusieurs montants dans une cellule : une suite de chiffres au-delà de 10^15, ou une cellule que sa rangée et sa colonne disent faite de deux montants |
+| `plusieurs-montants` | plusieurs montants dans une cellule : une suite de chiffres au-delà de 10^15, plusieurs nombres décimaux, ou une cellule que sa rangée et sa colonne disent faite de deux montants |
 | `rangee-coupee` | un libellé qui continue sur la rangée suivante |
 | `sous-code-sans-niveau` | une sous-action (« 04-60 ») au niveau de son action (« 04 ») |
+| `sommaire-en-tableau` | un sommaire (« intitulé \| page ») écrit en tableau |
+| `titre-courant-en-texte` | le titre courant et le numéro de page lus en paragraphes, en tête d'au moins trois pages (une anomalie par document) |
 | `suivi-cp-en-grille` | le formulaire « Suivi des crédits de paiement » des PAP et RAP lu en grille |
 | `suivi-cp-bandeau-fondu` | le bandeau « AUTORISATIONS D'ENGAGEMENT » de ce formulaire fondu dans un libellé |
 | `masse-salariale-en-texte` | le haut du tableau de la masse salariale des PAP lu en paragraphe |

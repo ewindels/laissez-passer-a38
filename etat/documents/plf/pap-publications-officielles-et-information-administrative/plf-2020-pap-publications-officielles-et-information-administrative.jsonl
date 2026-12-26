@@ -10,3 +10,7 @@
 {"controle": "en-tete-repete", "tableau": "p053-t679"}
 {"controle": "en-tete-repete", "tableau": "p054-t391"}
 {"controle": "montant-en-double", "tableau": "p048-t375"}
+{"controle": "plusieurs-montants", "tableau": "p045-t687"}
+{"controle": "sommaire-en-tableau", "tableau": "p007-t391"}
+{"controle": "sommaire-en-tableau", "tableau": "p019-t450"}
+{"controle": "sommaire-en-tableau", "tableau": "p035-t450"}
