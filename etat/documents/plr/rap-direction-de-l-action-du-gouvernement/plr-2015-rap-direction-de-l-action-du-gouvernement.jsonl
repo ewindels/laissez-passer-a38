@@ -1,4 +1,16 @@
-{"cellule": "77,69 77,69", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2015-rap-direction-de-l-action-du-gouvernement"], "id": "8cbaa74eccdfdde0", "ligne": 7648, "tableau": "p182-t523"}
-{"cellule": "77,30 77,30", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2015-rap-direction-de-l-action-du-gouvernement"], "id": "c0731901fa65b80e", "ligne": 7648, "tableau": "p182-t523"}
-{"cellule": "12,20 12,20", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2015-rap-direction-de-l-action-du-gouvernement"], "id": "ca40d1ad6ab6eab2", "ligne": 7706, "tableau": "p184-t641"}
-{"cellule": "12,20 12,20", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2015-rap-direction-de-l-action-du-gouvernement"], "id": "e8e2fa3f23223a49", "ligne": 7706, "tableau": "p184-t641"}
+{"controle": "en-tete-repete", "tableau": "p096-t154"}
+{"controle": "en-tete-repete", "tableau": "p096-t357"}
+{"controle": "en-tete-repete", "tableau": "p098-t230"}
+{"controle": "en-tete-repete", "tableau": "p098-t433"}
+{"controle": "en-tete-repete", "tableau": "p100-t568"}
+{"controle": "en-tete-repete", "tableau": "p101-t130"}
+{"controle": "en-tete-repete", "tableau": "p103-t406"}
+{"controle": "en-tete-repete", "tableau": "p103-t609"}
+{"controle": "en-tete-repete", "tableau": "p106-t154"}
+{"controle": "en-tete-repete", "tableau": "p106-t357"}
+{"controle": "en-tete-repete", "tableau": "p108-t408"}
+{"controle": "en-tete-repete", "tableau": "p108-t611"}
+{"controle": "en-tete-repete", "tableau": "p184-t472"}
+{"controle": "en-tete-repete", "tableau": "p185-t353"}
+{"controle": "montant-en-double", "tableau": "p182-t523"}
+{"controle": "montant-en-double", "tableau": "p184-t641"}

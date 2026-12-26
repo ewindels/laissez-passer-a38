@@ -1,1 +1,4 @@
-{"cellule": "35 35", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2016-rap-publications-officielles-et-information-administrative", "documents": ["plr-2016-rap-publications-officielles-et-information-administrative"], "id": "bf859dae743bcd74", "ligne": 1544, "tableau": "p053-t272"}
+{"controle": "en-tete-repete", "tableau": "p051-t435"}
+{"controle": "en-tete-repete", "tableau": "p053-t272"}
+{"controle": "en-tete-repete", "tableau": "p061-t526"}
+{"controle": "montant-en-double", "tableau": "p053-t272"}

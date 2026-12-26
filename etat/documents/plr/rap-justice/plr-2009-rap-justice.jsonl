@@ -1,12 +1,65 @@
-{"cellule": "-3 448 446 -3 448 446", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "77d992f095711bb3", "ligne": 2113, "tableau": "p063-t358"}
-{"cellule": "736 717 102 736 717 102", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "997d3883e93cf221", "ligne": 2113, "tableau": "p063-t358"}
-{"cellule": "376 355 589 376 355 589", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "d8e346b613694453", "ligne": 2119, "tableau": "p063-t358-x309"}
-{"cellule": "2 488 825 209 594 486 116", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "3cffab1e4841fb61", "ligne": 2119, "tableau": "p063-t358-x309"}
-{"cellule": "2 864 667 044 970 327 951", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "3fc0e7e1edcaac8b", "ligne": 2113, "tableau": "p063-t358"}
-{"cellule": "2 865 180 798 970 841 705", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "bbcdf45983c5ed5e", "ligne": 2119, "tableau": "p063-t358-x309"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "32bec236191854fb", "ligne": 9239, "tableau": "p266-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "5fb820e11088adf8", "ligne": 10587, "tableau": "p305-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "6cf9cc538be9beb7", "ligne": 7884, "tableau": "p226-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "d5e964b685bd6092", "ligne": 4738, "tableau": "p138-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "e51ae96c466ab7b2", "ligne": 6510, "tableau": "p188-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-justice", "documents": ["plr-2009-rap-justice"], "id": "38cd9e916c99eb3a", "ligne": 10073, "texte": "#### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE MINISTRE CONCERNÉ : MICHELE ALLIOT-MARIE, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS"}
+{"controle": "chevron-seul", "tableau": "p053-t188"}
+{"controle": "chevron-seul", "tableau": "p129-t150"}
+{"controle": "chevron-seul", "tableau": "p183-t276"}
+{"controle": "chevron-seul", "tableau": "p262-t464"}
+{"controle": "chevron-seul", "tableau": "p303-t137"}
+{"controle": "en-tete-repete", "tableau": "p026-t255"}
+{"controle": "en-tete-repete", "tableau": "p026-t534"}
+{"controle": "en-tete-repete", "tableau": "p027-t377"}
+{"controle": "en-tete-repete", "tableau": "p031-t236"}
+{"controle": "en-tete-repete", "tableau": "p049-t462"}
+{"controle": "en-tete-repete", "tableau": "p052-t150"}
+{"controle": "en-tete-repete", "tableau": "p054-t113"}
+{"controle": "en-tete-repete", "tableau": "p087-t400"}
+{"controle": "en-tete-repete", "tableau": "p087-t573"}
+{"controle": "en-tete-repete", "tableau": "p091-t155"}
+{"controle": "en-tete-repete", "tableau": "p091-t328"}
+{"controle": "en-tete-repete", "tableau": "p109-t255"}
+{"controle": "en-tete-repete", "tableau": "p109-t447"}
+{"controle": "en-tete-repete", "tableau": "p110-t377"}
+{"controle": "en-tete-repete", "tableau": "p114-t236"}
+{"controle": "en-tete-repete", "tableau": "p128-t323"}
+{"controle": "en-tete-repete", "tableau": "p128-t458"}
+{"controle": "en-tete-repete", "tableau": "p130-t285"}
+{"controle": "en-tete-repete", "tableau": "p148-t413"}
+{"controle": "en-tete-repete", "tableau": "p148-t586"}
+{"controle": "en-tete-repete", "tableau": "p161-t255"}
+{"controle": "en-tete-repete", "tableau": "p161-t476"}
+{"controle": "en-tete-repete", "tableau": "p162-t377"}
+{"controle": "en-tete-repete", "tableau": "p166-t236"}
+{"controle": "en-tete-repete", "tableau": "p181-t627"}
+{"controle": "en-tete-repete", "tableau": "p182-t580"}
+{"controle": "en-tete-repete", "tableau": "p184-t158"}
+{"controle": "en-tete-repete", "tableau": "p203-t113"}
+{"controle": "en-tete-repete", "tableau": "p211-t255"}
+{"controle": "en-tete-repete", "tableau": "p211-t464"}
+{"controle": "en-tete-repete", "tableau": "p212-t377"}
+{"controle": "en-tete-repete", "tableau": "p215-t342"}
+{"controle": "en-tete-repete", "tableau": "p216-t236"}
+{"controle": "en-tete-repete", "tableau": "p245-t231"}
+{"controle": "en-tete-repete", "tableau": "p245-t510"}
+{"controle": "en-tete-repete", "tableau": "p246-t377"}
+{"controle": "en-tete-repete", "tableau": "p250-t236"}
+{"controle": "en-tete-repete", "tableau": "p261-t556"}
+{"controle": "en-tete-repete", "tableau": "p262-t150"}
+{"controle": "en-tete-repete", "tableau": "p280-t522"}
+{"controle": "en-tete-repete", "tableau": "p280-t695"}
+{"controle": "en-tete-repete", "tableau": "p282-t155"}
+{"controle": "en-tete-repete", "tableau": "p293-t254"}
+{"controle": "en-tete-repete", "tableau": "p293-t456"}
+{"controle": "en-tete-repete", "tableau": "p294-t255"}
+{"controle": "en-tete-repete", "tableau": "p294-t488"}
+{"controle": "en-tete-repete", "tableau": "p295-t377"}
+{"controle": "en-tete-repete", "tableau": "p299-t236"}
+{"controle": "en-tete-repete", "tableau": "p301-t221"}
+{"controle": "en-tete-repete", "tableau": "p302-t674"}
+{"controle": "montant-en-double", "tableau": "p063-t358"}
+{"controle": "montant-en-double", "tableau": "p063-t358-x309"}
+{"controle": "plusieurs-montants", "tableau": "p063-t358"}
+{"controle": "plusieurs-montants", "tableau": "p063-t358-x309"}
+{"controle": "suivi-cp-en-grille", "tableau": "p138-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p188-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p226-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p266-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p305-t184"}
+{"controle": "titre-ministre-colle", "page": 291}

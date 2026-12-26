@@ -1,12 +1,14 @@
-{"cellule": "84 84", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "272ab75a7aa22adc", "ligne": 4014, "tableau": "p103-t714"}
-{"cellule": "88 88", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "4921f9c7381a2939", "ligne": 4014, "tableau": "p103-t714"}
-{"cellule": "88 88", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "8b39fbae80b2688a", "ligne": 4014, "tableau": "p103-t714"}
-{"controle": "nombres-isoles", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "6903df840e465dcd", "ligne": 580, "page": 20, "paragraphes": 10}
-{"cellule": "Total des CP prévus en LFI 245 462 193 287 565 666 107 702 394 46 745 430 2 804 603", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "0f908c7d4f55037e", "ligne": 1517, "tableau": "p039-t136"}
-{"cellule": "Total des AE prévues en LFI 245 462 193 278 025 272 109 541 187 46 676 820 2 804 603", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "553df530a6376a83", "ligne": 1487, "tableau": "p038-t457"}
-{"cellule": "Total des AE ouvertes 223 653 982 491 282 107 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "86d035edb7277e5f", "ligne": 1425, "tableau": "p037-t262"}
-{"cellule": "Total des CP prévus en LFI 225 370 136 298 843 656 117 172 322 45 807 513 2 837 595", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "9068594b36eceabb", "ligne": 1452, "tableau": "p037-t626"}
-{"cellule": "Total des CP consommés 222 209 809 311 574 371 29 500 427 46 561 230 2 301 647", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "9f64502db4e37517", "ligne": 1518, "tableau": "p039-t136"}
-{"cellule": "Total des AE consommées 222 209 809 305 214 793 26 447 135 47 425 279 2 397 647", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "dc14891c46332577", "ligne": 1488, "tableau": "p038-t457"}
-{"cellule": "Total des CP ouverts 223 653 982 459 998 643 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "e8315287a22d3522", "ligne": 1455, "tableau": "p037-t626"}
-{"cellule": "Total des CP consommés 215 178 220 326 445 057 27 583 594 48 128 799 2 489 671", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2020-rap-direction-de-l-action-du-gouvernement"], "id": "ead9f96fb7d7e00b", "ligne": 1456, "tableau": "p037-t626"}
+{"controle": "en-tete-repete", "tableau": "p097-t214"}
+{"controle": "en-tete-repete", "tableau": "p097-t508"}
+{"controle": "en-tete-repete", "tableau": "p101-t282"}
+{"controle": "en-tete-repete", "tableau": "p101-t576"}
+{"controle": "en-tete-repete", "tableau": "p105-t214"}
+{"controle": "en-tete-repete", "tableau": "p105-t508"}
+{"controle": "en-tete-repete", "tableau": "p109-t562"}
+{"controle": "en-tete-repete", "tableau": "p111-t142"}
+{"controle": "montant-en-double", "tableau": "p103-t714"}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "plusieurs-montants", "tableau": "p037-t262"}
+{"controle": "plusieurs-montants", "tableau": "p037-t626"}
+{"controle": "plusieurs-montants", "tableau": "p038-t457"}
+{"controle": "plusieurs-montants", "tableau": "p039-t136"}

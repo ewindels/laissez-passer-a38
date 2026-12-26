@@ -1,3 +1,12 @@
-{"cellule": "86 688 200 000 86 688 200 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2011-pap-avances-aux-collectivites-territoriales"], "id": "24b25f1381c504a5", "ligne": 992, "tableau": "p044-t239"}
-{"cellule": "86 688 200 000 86 688 200 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2011-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2011-pap-avances-aux-collectivites-territoriales"], "id": "5bfdd8fdd795ae58", "ligne": 992, "tableau": "p044-t239"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2011-pap-avances-aux-collectivites-territoriales"], "id": "2154e964205285af", "ligne": 497, "tableau": "p025-t173"}
+{"controle": "chevron-seul", "tableau": "p017-t254"}
+{"controle": "chevron-seul", "tableau": "p017-t497"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t497"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t497"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p036-t236"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "montant-en-double", "tableau": "p044-t239"}
+{"controle": "suivi-cp-en-grille", "tableau": "p025-t173"}

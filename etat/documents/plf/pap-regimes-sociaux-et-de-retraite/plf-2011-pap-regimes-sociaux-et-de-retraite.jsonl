@@ -1,7 +1,30 @@
-{"cellule": "139 420 000 139 420 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "2be0bbf55d837352", "ligne": 2160, "tableau": "p076-t210"}
-{"cellule": "139 420 000 139 420 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "351c8edf3e27b95c", "ligne": 2160, "tableau": "p076-t210"}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "f89fb072c3cf9ec0", "ligne": 1938, "page": 69, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "2969d40c462c36dc", "ligne": 701, "tableau": "p028-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "351a0ae4ea3835d1", "ligne": 2091, "tableau": "p074-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "88ed193b296559d8", "ligne": 1316, "tableau": "p049-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2011-pap-regimes-sociaux-et-de-retraite"], "id": "7c18ab2a939c3b48", "ligne": 1739, "texte": "#### RÉGIMES DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
+{"controle": "en-tete-repete", "tableau": "p008-t496"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p015-t254"}
+{"controle": "en-tete-repete", "tableau": "p015-t413"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t413"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p027-t221"}
+{"controle": "en-tete-repete", "tableau": "p038-t254"}
+{"controle": "en-tete-repete", "tableau": "p038-t392"}
+{"controle": "en-tete-repete", "tableau": "p039-t255"}
+{"controle": "en-tete-repete", "tableau": "p039-t393"}
+{"controle": "en-tete-repete", "tableau": "p041-t236"}
+{"controle": "en-tete-repete", "tableau": "p048-t221"}
+{"controle": "en-tete-repete", "tableau": "p055-t596"}
+{"controle": "en-tete-repete", "tableau": "p056-t153"}
+{"controle": "en-tete-repete", "tableau": "p056-t530"}
+{"controle": "en-tete-repete", "tableau": "p057-t131"}
+{"controle": "en-tete-repete", "tableau": "p063-t254"}
+{"controle": "en-tete-repete", "tableau": "p063-t499"}
+{"controle": "en-tete-repete", "tableau": "p064-t255"}
+{"controle": "en-tete-repete", "tableau": "p064-t499"}
+{"controle": "en-tete-repete", "tableau": "p066-t236"}
+{"controle": "en-tete-repete", "tableau": "p073-t221"}
+{"controle": "montant-en-double", "tableau": "p076-t210"}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "suivi-cp-en-grille", "tableau": "p028-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p049-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p074-t173"}
+{"controle": "titre-ministre-colle", "page": 61}

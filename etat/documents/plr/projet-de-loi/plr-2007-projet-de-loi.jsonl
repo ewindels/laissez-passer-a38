@@ -1,5 +1,27 @@
-{"cellule": "0,00 0,00", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2007-projet-de-loi", "documents": ["plr-2007-projet-de-loi"], "id": "c9569f88021c3542", "ligne": 2007, "tableau": "p070-t277"}
-{"cellule": "185 108 154 215 164 175 178 134 127 199 117", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2007-projet-de-loi", "documents": ["plr-2007-projet-de-loi"], "id": "3e8bbc16c89361e9", "ligne": 1979, "tableau": "p067-t122"}
-{"cellule": "140 141 230 143 156 218 166 213 138 160 231 142 122 200", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2007-projet-de-loi", "documents": ["plr-2007-projet-de-loi"], "id": "c655ed5768c3d751", "ligne": 1980, "tableau": "p067-t122"}
-{"cellule": "128 104 124 221 217 155 Divers Divers", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2007-projet-de-loi", "documents": ["plr-2007-projet-de-loi"], "id": "d01ee4ae861e7318", "ligne": 1981, "tableau": "p067-t122"}
-{"cellule": "712 713 751 741 742 743", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2007-projet-de-loi", "documents": ["plr-2007-projet-de-loi"], "id": "fc9c5f5aa126cda0", "ligne": 2280, "tableau": "p078-t218"}
+{"controle": "chevron-seul", "tableau": "p022-t169"}
+{"controle": "chevron-seul", "tableau": "p049-t234"}
+{"controle": "chevron-seul", "tableau": "p057-t277"}
+{"controle": "chevron-seul", "tableau": "p062-t172"}
+{"controle": "chevron-seul", "tableau": "p070-t538"}
+{"controle": "chevron-seul", "tableau": "p071-t226"}
+{"controle": "chevron-seul", "tableau": "p072-t307"}
+{"controle": "chevron-seul", "tableau": "p073-t125"}
+{"controle": "chevron-seul", "tableau": "p074-t160"}
+{"controle": "chevron-seul", "tableau": "p076-t125"}
+{"controle": "en-tete-repete", "tableau": "p022-t169"}
+{"controle": "en-tete-repete", "tableau": "p027-t132"}
+{"controle": "en-tete-repete", "tableau": "p030-t217"}
+{"controle": "en-tete-repete", "tableau": "p036-t148"}
+{"controle": "en-tete-repete", "tableau": "p053-t286"}
+{"controle": "en-tete-repete", "tableau": "p055-t129"}
+{"controle": "en-tete-repete", "tableau": "p057-t277"}
+{"controle": "en-tete-repete", "tableau": "p062-t172"}
+{"controle": "en-tete-repete", "tableau": "p070-t277"}
+{"controle": "en-tete-repete", "tableau": "p070-t538"}
+{"controle": "en-tete-repete", "tableau": "p072-t307"}
+{"controle": "en-tete-repete", "tableau": "p073-t125"}
+{"controle": "en-tete-repete", "tableau": "p074-t160"}
+{"controle": "en-tete-repete", "tableau": "p076-t125"}
+{"controle": "montant-en-double", "tableau": "p070-t277"}
+{"controle": "plusieurs-montants", "tableau": "p067-t122"}
+{"controle": "plusieurs-montants", "tableau": "p078-t218"}

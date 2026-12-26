@@ -1,4 +1,37 @@
-{"cellule": "12 12", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2015-pap-anciens-combattants", "documents": ["plf-2015-pap-anciens-combattants"], "id": "422216c6829a9c17", "ligne": 2177, "tableau": "p067-t562"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-anciens-combattants", "documents": ["plf-2015-pap-anciens-combattants"], "id": "6c12e7f7fde33d27", "ligne": 3009, "page": 93, "paragraphes": 4}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-anciens-combattants", "documents": ["plf-2015-pap-anciens-combattants"], "id": "37ee1e5fdbbce760", "ligne": 2535, "texte": "### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : MANUEL VALLS, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-anciens-combattants", "documents": ["plf-2015-pap-anciens-combattants"], "id": "9a4f1ff009a5f4d9", "ligne": 240, "texte": "### LIENS ENTRE LA NATION ET SON ARMÉE MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE"}
+{"controle": "chevron-seul", "tableau": "p045-t398"}
+{"controle": "chevron-seul", "tableau": "p054-t316"}
+{"controle": "chevron-seul", "tableau": "p059-t302"}
+{"controle": "chevron-seul", "tableau": "p064-t590"}
+{"controle": "chevron-seul", "tableau": "p086-t342"}
+{"controle": "chevron-seul", "tableau": "p096-t199"}
+{"controle": "chevron-seul", "tableau": "p098-t113"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t384"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t385"}
+{"controle": "en-tete-repete", "tableau": "p021-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t254"}
+{"controle": "en-tete-repete", "tableau": "p041-t254"}
+{"controle": "en-tete-repete", "tableau": "p042-t255"}
+{"controle": "en-tete-repete", "tableau": "p043-t254"}
+{"controle": "en-tete-repete", "tableau": "p045-t398"}
+{"controle": "en-tete-repete", "tableau": "p047-t221"}
+{"controle": "en-tete-repete", "tableau": "p054-t316"}
+{"controle": "en-tete-repete", "tableau": "p056-t156"}
+{"controle": "en-tete-repete", "tableau": "p056-t431"}
+{"controle": "en-tete-repete", "tableau": "p057-t634"}
+{"controle": "en-tete-repete", "tableau": "p058-t470"}
+{"controle": "en-tete-repete", "tableau": "p061-t113"}
+{"controle": "en-tete-repete", "tableau": "p070-t204"}
+{"controle": "en-tete-repete", "tableau": "p070-t394"}
+{"controle": "en-tete-repete", "tableau": "p073-t355"}
+{"controle": "en-tete-repete", "tableau": "p073-t545"}
+{"controle": "en-tete-repete", "tableau": "p086-t342"}
+{"controle": "en-tete-repete", "tableau": "p087-t221"}
+{"controle": "en-tete-repete", "tableau": "p089-t565"}
+{"controle": "montant-en-double", "tableau": "p067-t562"}
+{"controle": "nombres-isoles", "page": 93}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 79}

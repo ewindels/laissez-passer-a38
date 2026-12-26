@@ -1,9 +1,12 @@
-{"cellule": "12% 12%", "colonne": 4, "controle": "montant-en-double", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "fef638b15a5b4d76", "ligne": 2106, "tableau": "p073-t139"}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "04b8185163e0a2fd", "ligne": 1484, "page": 60, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "07a5e2feb1566c44", "ligne": 1317, "page": 57, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "333fccbbcd285327", "ligne": 2318, "page": 78, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "73f01e313756ae1b", "ligne": 1857, "page": 67, "paragraphes": 54}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "99677259a147fc1b", "ligne": 1620, "page": 66, "paragraphes": 90}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "b25d44e7a613dc91", "ligne": 2284, "page": 77, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "c1fb8cfa0a1fd2a7", "ligne": 2200, "page": 76, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "dares-2025-evaluation-loi-plein-emploi", "documents": ["dares-2025-evaluation-loi-plein-emploi"], "id": "dcaecdb26e864519", "ligne": 1375, "page": 59, "paragraphes": 21}
+{"controle": "chevron-seul", "tableau": "p047-t096"}
+{"controle": "chevron-seul", "tableau": "p073-t139"}
+{"controle": "chevron-seul", "tableau": "p075-t396"}
+{"controle": "montant-en-double", "tableau": "p073-t139"}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 60}
+{"controle": "nombres-isoles", "page": 66}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 76}
+{"controle": "nombres-isoles", "page": 77}
+{"controle": "nombres-isoles", "page": 78}

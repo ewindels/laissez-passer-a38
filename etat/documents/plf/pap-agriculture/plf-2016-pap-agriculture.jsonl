@@ -1,2 +1,23 @@
-{"cellule": "79 531 728 79 531 728", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-agriculture", "documents": ["plf-2016-pap-agriculture"], "id": "91edc78963840b3e", "ligne": 4276, "tableau": "p123-t248"}
-{"cellule": "79 150 595 79 150 595", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-agriculture", "documents": ["plf-2016-pap-agriculture"], "id": "b750e4fa69d10089", "ligne": 4276, "tableau": "p123-t248"}
+{"controle": "chevron-seul", "tableau": "p173-t400"}
+{"controle": "en-tete-repete", "tableau": "p058-t506"}
+{"controle": "en-tete-repete", "tableau": "p059-t130"}
+{"controle": "en-tete-repete", "tableau": "p063-t280"}
+{"controle": "en-tete-repete", "tableau": "p063-t468"}
+{"controle": "en-tete-repete", "tableau": "p066-t474"}
+{"controle": "en-tete-repete", "tableau": "p066-t661"}
+{"controle": "en-tete-repete", "tableau": "p069-t154"}
+{"controle": "en-tete-repete", "tableau": "p069-t342"}
+{"controle": "en-tete-repete", "tableau": "p071-t180"}
+{"controle": "en-tete-repete", "tableau": "p071-t368"}
+{"controle": "en-tete-repete", "tableau": "p073-t180"}
+{"controle": "en-tete-repete", "tableau": "p073-t368"}
+{"controle": "en-tete-repete", "tableau": "p099-t314"}
+{"controle": "en-tete-repete", "tableau": "p099-t501"}
+{"controle": "en-tete-repete", "tableau": "p102-t168"}
+{"controle": "en-tete-repete", "tableau": "p102-t354"}
+{"controle": "en-tete-repete", "tableau": "p121-t380"}
+{"controle": "en-tete-repete", "tableau": "p145-t340"}
+{"controle": "en-tete-repete", "tableau": "p145-t526"}
+{"controle": "en-tete-repete", "tableau": "p165-t476"}
+{"controle": "en-tete-repete", "tableau": "p189-t353"}
+{"controle": "montant-en-double", "tableau": "p123-t248"}

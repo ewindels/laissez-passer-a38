@@ -1,4 +1,36 @@
-{"cellule": "81 81", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-politique-des-territoires", "documents": ["plf-2015-pap-politique-des-territoires"], "id": "9c502d114d611591", "ligne": 3271, "tableau": "p119-t428"}
-{"cellule": "81 81", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-politique-des-territoires", "documents": ["plf-2015-pap-politique-des-territoires"], "id": "be0e6d6c07871b96", "ligne": 3269, "tableau": "p119-t428"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-politique-des-territoires", "documents": ["plf-2015-pap-politique-des-territoires"], "id": "448fdef1a50a389e", "ligne": 2416, "page": 93, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-politique-des-territoires", "documents": ["plf-2015-pap-politique-des-territoires"], "id": "fccb76270315b724", "ligne": 2840, "page": 103, "paragraphes": 4}
+{"controle": "chevron-seul", "tableau": "p035-t137"}
+{"controle": "chevron-seul", "tableau": "p035-t459"}
+{"controle": "chevron-seul", "tableau": "p039-t316"}
+{"controle": "chevron-seul", "tableau": "p056-t428"}
+{"controle": "chevron-seul", "tableau": "p097-t342"}
+{"controle": "chevron-seul", "tableau": "p098-t137"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p014-t244"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p029-t413"}
+{"controle": "en-tete-repete", "tableau": "p030-t255"}
+{"controle": "en-tete-repete", "tableau": "p030-t413"}
+{"controle": "en-tete-repete", "tableau": "p032-t342"}
+{"controle": "en-tete-repete", "tableau": "p035-t137"}
+{"controle": "en-tete-repete", "tableau": "p035-t459"}
+{"controle": "en-tete-repete", "tableau": "p036-t221"}
+{"controle": "en-tete-repete", "tableau": "p038-t515"}
+{"controle": "en-tete-repete", "tableau": "p038-t611"}
+{"controle": "en-tete-repete", "tableau": "p071-t254"}
+{"controle": "en-tete-repete", "tableau": "p071-t442"}
+{"controle": "en-tete-repete", "tableau": "p072-t255"}
+{"controle": "en-tete-repete", "tableau": "p072-t442"}
+{"controle": "en-tete-repete", "tableau": "p074-t221"}
+{"controle": "en-tete-repete", "tableau": "p094-t254"}
+{"controle": "en-tete-repete", "tableau": "p094-t442"}
+{"controle": "en-tete-repete", "tableau": "p095-t255"}
+{"controle": "en-tete-repete", "tableau": "p095-t442"}
+{"controle": "en-tete-repete", "tableau": "p097-t342"}
+{"controle": "en-tete-repete", "tableau": "p098-t137"}
+{"controle": "en-tete-repete", "tableau": "p100-t221"}
+{"controle": "en-tete-repete", "tableau": "p101-t576"}
+{"controle": "en-tete-repete", "tableau": "p123-t430"}
+{"controle": "en-tete-repete", "tableau": "p123-t620"}
+{"controle": "montant-en-double", "tableau": "p119-t428"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 93}

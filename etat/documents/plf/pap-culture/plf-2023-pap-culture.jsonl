@@ -1,11 +1,12 @@
-{"cellule": "10 10", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "09e66d77deb1b55c", "ligne": 6729, "tableau": "p185-t370"}
-{"cellule": "47 47", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "305aa350ead4170f", "ligne": 6099, "tableau": "p168-t596"}
-{"cellule": "1 034 1 034", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "65cd05ce0a7c41f6", "ligne": 9982, "tableau": "p275-t484"}
-{"cellule": "47 47", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "66ea6280dd687c59", "ligne": 6099, "tableau": "p168-t596"}
-{"cellule": "62 62", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "8c03e1112aa3b8cf", "ligne": 9828, "tableau": "p271-t190"}
-{"cellule": "1 034 1 034", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "95a0b4fc3227d58f", "ligne": 9982, "tableau": "p275-t484"}
-{"cellule": "92 92", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "9931499cec9c20c8", "ligne": 6800, "tableau": "p187-t278"}
-{"cellule": "62 62", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "9f92fd268e3f538f", "ligne": 9828, "tableau": "p271-t190"}
-{"cellule": "67 67", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "a428342475455774", "ligne": 9906, "tableau": "p273-t306"}
-{"cellule": "92 92", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "b9a6d58f384c0a10", "ligne": 6800, "tableau": "p187-t278"}
-{"cellule": "67 67", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-culture", "documents": ["plf-2023-pap-culture"], "id": "d23c48b1d01602c5", "ligne": 9906, "tableau": "p273-t306"}
+{"controle": "en-tete-repete", "tableau": "p039-t425"}
+{"controle": "en-tete-repete", "tableau": "p044-t288"}
+{"controle": "en-tete-repete", "tableau": "p133-t425"}
+{"controle": "en-tete-repete", "tableau": "p135-t179"}
+{"controle": "en-tete-repete", "tableau": "p137-t417"}
+{"controle": "en-tete-repete", "tableau": "p293-t441"}
+{"controle": "montant-en-double", "tableau": "p168-t596"}
+{"controle": "montant-en-double", "tableau": "p185-t370"}
+{"controle": "montant-en-double", "tableau": "p187-t278"}
+{"controle": "montant-en-double", "tableau": "p271-t190"}
+{"controle": "montant-en-double", "tableau": "p273-t306"}
+{"controle": "montant-en-double", "tableau": "p275-t484"}

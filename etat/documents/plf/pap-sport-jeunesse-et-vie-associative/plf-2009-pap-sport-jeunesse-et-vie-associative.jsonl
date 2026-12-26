@@ -1,8 +1,46 @@
-{"cellule": "14 919 000 14 919 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "32e11afd3fa81e6e", "ligne": 1294, "tableau": "p054-t370"}
-{"cellule": "14 919 000 14 919 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "b11b51f5ae2b683c", "ligne": 1294, "tableau": "p054-t370"}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "1179bdbcc47a1207", "ligne": 3015, "page": 107, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "36772cafa8837074", "ligne": 3751, "page": 130, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "43634a630987d7df", "ligne": 3052, "page": 108, "paragraphes": 8}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "00f95dcd0e6ddc76", "ligne": 1033, "tableau": "p046-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "11ff9ce0c6433d37", "ligne": 4098, "tableau": "p142-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2009-pap-sport-jeunesse-et-vie-associative"], "id": "8ca183d278a3114b", "ligne": 2831, "tableau": "p101-t173"}
+{"controle": "chevron-seul", "tableau": "p021-t342"}
+{"controle": "chevron-seul", "tableau": "p044-t562"}
+{"controle": "chevron-seul", "tableau": "p083-t342"}
+{"controle": "chevron-seul", "tableau": "p085-t137"}
+{"controle": "en-tete-repete", "tableau": "p011-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t434"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t434"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p044-t221"}
+{"controle": "en-tete-repete", "tableau": "p062-t410"}
+{"controle": "en-tete-repete", "tableau": "p062-t588"}
+{"controle": "en-tete-repete", "tableau": "p065-t291"}
+{"controle": "en-tete-repete", "tableau": "p065-t468"}
+{"controle": "en-tete-repete", "tableau": "p068-t168"}
+{"controle": "en-tete-repete", "tableau": "p068-t345"}
+{"controle": "en-tete-repete", "tableau": "p071-t155"}
+{"controle": "en-tete-repete", "tableau": "p071-t332"}
+{"controle": "en-tete-repete", "tableau": "p080-t254"}
+{"controle": "en-tete-repete", "tableau": "p080-t442"}
+{"controle": "en-tete-repete", "tableau": "p081-t255"}
+{"controle": "en-tete-repete", "tableau": "p081-t442"}
+{"controle": "en-tete-repete", "tableau": "p083-t342"}
+{"controle": "en-tete-repete", "tableau": "p085-t137"}
+{"controle": "en-tete-repete", "tableau": "p086-t135"}
+{"controle": "en-tete-repete", "tableau": "p088-t236"}
+{"controle": "en-tete-repete", "tableau": "p100-t221"}
+{"controle": "en-tete-repete", "tableau": "p115-t465"}
+{"controle": "en-tete-repete", "tableau": "p115-t642"}
+{"controle": "en-tete-repete", "tableau": "p124-t254"}
+{"controle": "en-tete-repete", "tableau": "p124-t518"}
+{"controle": "en-tete-repete", "tableau": "p125-t255"}
+{"controle": "en-tete-repete", "tableau": "p125-t519"}
+{"controle": "en-tete-repete", "tableau": "p127-t236"}
+{"controle": "en-tete-repete", "tableau": "p137-t221"}
+{"controle": "en-tete-repete", "tableau": "p139-t167"}
+{"controle": "en-tete-repete", "tableau": "p140-t137"}
+{"controle": "montant-en-double", "tableau": "p054-t370"}
+{"controle": "nombres-isoles", "page": 107}
+{"controle": "nombres-isoles", "page": 108}
+{"controle": "nombres-isoles", "page": 130}
+{"controle": "suivi-cp-en-grille", "tableau": "p046-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p101-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p142-t173"}

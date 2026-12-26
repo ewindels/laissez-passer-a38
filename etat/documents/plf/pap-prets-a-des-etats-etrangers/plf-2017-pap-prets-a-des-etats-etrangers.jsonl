@@ -1,4 +1,2 @@
-{"cellule": "300 000 000 300 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-prets-a-des-etats-etrangers", "documents": ["plf-2017-pap-prets-a-des-etats-etrangers"], "id": "0906d351777fa204", "ligne": 505, "tableau": "p023-t632"}
-{"cellule": "148 000 000 148 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-prets-a-des-etats-etrangers", "documents": ["plf-2017-pap-prets-a-des-etats-etrangers"], "id": "5a4cb192fe78a215", "ligne": 806, "tableau": "p034-t450"}
-{"cellule": "148 000 000 148 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-prets-a-des-etats-etrangers", "documents": ["plf-2017-pap-prets-a-des-etats-etrangers"], "id": "8dd9fc5f5ea59dd2", "ligne": 806, "tableau": "p034-t450"}
-{"cellule": "300 000 000 300 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-prets-a-des-etats-etrangers", "documents": ["plf-2017-pap-prets-a-des-etats-etrangers"], "id": "c1fbbad847cb47c9", "ligne": 505, "tableau": "p023-t632"}
+{"controle": "montant-en-double", "tableau": "p023-t632"}
+{"controle": "montant-en-double", "tableau": "p034-t450"}

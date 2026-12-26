@@ -1,2 +1,1 @@
-{"cellule": "481 000 000 481 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-remboursements-et-degrevements", "documents": ["plf-2017-pap-remboursements-et-degrevements"], "id": "7b3e5f99ce5325ac", "ligne": 1351, "tableau": "p044-t156"}
-{"cellule": "481 000 000 481 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-remboursements-et-degrevements", "documents": ["plf-2017-pap-remboursements-et-degrevements"], "id": "bd702826a95fe22c", "ligne": 1351, "tableau": "p044-t156"}
+{"controle": "montant-en-double", "tableau": "p044-t156"}

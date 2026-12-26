@@ -1,2 +1,12 @@
-{"cellule": "1 195 115 722 1 195 115 722", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2017-rap-enseignement-scolaire", "documents": ["plr-2017-rap-enseignement-scolaire"], "id": "3a6268f823827e7b", "ligne": 2171, "tableau": "p062-t473"}
-{"cellule": "1 281 838 779 1 281 838 779", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2017-rap-enseignement-scolaire", "documents": ["plr-2017-rap-enseignement-scolaire"], "id": "d2eba0fb0a811a2e", "ligne": 2171, "tableau": "p062-t473"}
+{"controle": "en-tete-repete", "tableau": "p062-t473"}
+{"controle": "en-tete-repete", "tableau": "p287-t436"}
+{"controle": "en-tete-repete", "tableau": "p287-t649"}
+{"controle": "en-tete-repete", "tableau": "p292-t154"}
+{"controle": "en-tete-repete", "tableau": "p292-t368"}
+{"controle": "en-tete-repete", "tableau": "p296-t154"}
+{"controle": "en-tete-repete", "tableau": "p296-t368"}
+{"controle": "en-tete-repete", "tableau": "p300-t560"}
+{"controle": "en-tete-repete", "tableau": "p301-t130"}
+{"controle": "en-tete-repete", "tableau": "p305-t514"}
+{"controle": "en-tete-repete", "tableau": "p306-t130"}
+{"controle": "montant-en-double", "tableau": "p062-t473"}

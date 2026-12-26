@@ -1,7 +1,52 @@
-{"controle": "contradiction", "documents": ["plf-2007-pap-anciens-combattants"], "id": "094d950073ddf36a", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2007, "grandeur": "ae", "programme": "p167", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2007-pap-anciens-combattants#p009-t170:r0c3", "plf-2007-pap-anciens-combattants#p015-t255:r4c7", "plf-2007-pap-anciens-combattants#p018-t236:r4c2"], "valeur": 275285672.0}, {"sources": ["plf-2007-pap-anciens-combattants#p025-t221:r4c4"], "valeur": 7275285672.0}]}
-{"controle": "contradiction", "documents": ["plf-2007-pap-anciens-combattants"], "id": "3a5663b49507d3d8", "sens": {"action": "p167-01", "administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2007, "grandeur": "ae", "programme": "p167", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2007-pap-anciens-combattants#p009-t170:r1c3", "plf-2007-pap-anciens-combattants#p015-t255:r0c7", "plf-2007-pap-anciens-combattants#p018-t236:r0c2"], "valeur": 169066836.0}, {"sources": ["plf-2007-pap-anciens-combattants#p025-t221:r0c4"], "valeur": 2169066836.0}]}
-{"controle": "nombres-isoles", "doc": "plf-2007-pap-anciens-combattants", "documents": ["plf-2007-pap-anciens-combattants"], "id": "17f53754f39723cd", "ligne": 358, "page": 20, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2007-pap-anciens-combattants", "documents": ["plf-2007-pap-anciens-combattants"], "id": "4a03b43c98d6c8b7", "ligne": 561, "page": 26, "paragraphes": 6}
-{"cellule": "Affectées Engagements LFI 2006 Demandées non engagées sur années + reports pour 2007 au 31/12/2005 antérieures non couverts par des paiements au 31/12/2005 0 0 207 000 000 147 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2007-pap-anciens-combattants", "documents": ["plf-2007-pap-anciens-combattants"], "id": "156ee039434fa92a", "ligne": 3681, "tableau": "p111-t713"}
-{"cellule": "LFI 2006 Demandés Demandés + reports sur sur autorisations autorisations d’engagement d’engagement antérieures nouvelles 207 000 000 3 000 000 147 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2007-pap-anciens-combattants", "documents": ["plf-2007-pap-anciens-combattants"], "id": "3ead833da4175d57", "ligne": 3681, "tableau": "p111-t713"}
-{"controle": "titre-ministre-colle", "doc": "plf-2007-pap-anciens-combattants", "documents": ["plf-2007-pap-anciens-combattants"], "id": "2aa19c33f6fcde78", "ligne": 3414, "texte": "## INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE DE LA DÉFENSE"}
+{"controle": "chevron-seul", "tableau": "p033-t640"}
+{"controle": "chevron-seul", "tableau": "p034-t379"}
+{"controle": "chevron-seul", "tableau": "p036-t274"}
+{"controle": "chevron-seul", "tableau": "p039-t195"}
+{"controle": "chevron-seul", "tableau": "p040-t327"}
+{"controle": "chevron-seul", "tableau": "p040-t529"}
+{"controle": "chevron-seul", "tableau": "p043-t252"}
+{"controle": "chevron-seul", "tableau": "p044-t223"}
+{"controle": "chevron-seul", "tableau": "p046-t286"}
+{"controle": "chevron-seul", "tableau": "p088-t299"}
+{"controle": "chevron-seul", "tableau": "p089-t508"}
+{"controle": "chevron-seul", "tableau": "p091-t469"}
+{"controle": "contradiction", "tableaux": ["plf-2007-pap-anciens-combattants#p009-t170", "plf-2007-pap-anciens-combattants#p015-t255", "plf-2007-pap-anciens-combattants#p018-t236", "plf-2007-pap-anciens-combattants#p025-t221"]}
+{"controle": "en-tete-repete", "tableau": "p008-t182"}
+{"controle": "en-tete-repete", "tableau": "p009-t170"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p015-t434"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t431"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p031-t137"}
+{"controle": "en-tete-repete", "tableau": "p032-t560"}
+{"controle": "en-tete-repete", "tableau": "p042-t580"}
+{"controle": "en-tete-repete", "tableau": "p047-t221"}
+{"controle": "en-tete-repete", "tableau": "p049-t184"}
+{"controle": "en-tete-repete", "tableau": "p049-t344"}
+{"controle": "en-tete-repete", "tableau": "p054-t255"}
+{"controle": "en-tete-repete", "tableau": "p055-t131"}
+{"controle": "en-tete-repete", "tableau": "p056-t255"}
+{"controle": "en-tete-repete", "tableau": "p057-t131"}
+{"controle": "en-tete-repete", "tableau": "p059-t254"}
+{"controle": "en-tete-repete", "tableau": "p060-t236"}
+{"controle": "en-tete-repete", "tableau": "p072-t221"}
+{"controle": "en-tete-repete", "tableau": "p077-t225"}
+{"controle": "en-tete-repete", "tableau": "p079-t138"}
+{"controle": "en-tete-repete", "tableau": "p081-t288"}
+{"controle": "en-tete-repete", "tableau": "p092-t221"}
+{"controle": "en-tete-repete", "tableau": "p098-t171"}
+{"controle": "en-tete-repete", "tableau": "p098-t346"}
+{"controle": "en-tete-repete", "tableau": "p103-t255"}
+{"controle": "en-tete-repete", "tableau": "p103-t438"}
+{"controle": "en-tete-repete", "tableau": "p104-t255"}
+{"controle": "en-tete-repete", "tableau": "p104-t438"}
+{"controle": "en-tete-repete", "tableau": "p106-t236"}
+{"controle": "en-tete-repete", "tableau": "p109-t221"}
+{"controle": "en-tete-repete", "tableau": "p114-t184"}
+{"controle": "en-tete-repete", "tableau": "p114-t339"}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "plusieurs-montants", "tableau": "p111-t713"}
+{"controle": "titre-ministre-colle", "page": 101}

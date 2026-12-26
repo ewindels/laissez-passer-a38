@@ -1,7 +1,29 @@
-{"cellule": "2,660 2,660", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "4ca603fa6150837e", "ligne": 2843, "tableau": "p077-t554"}
-{"controle": "nombres-isoles", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "8d2d18ba95974abb", "ligne": 3856, "page": 105, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "c2d33cec5b3c5c51", "ligne": 3705, "page": 103, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "d24aabe689180cc9", "ligne": 3795, "page": 104, "paragraphes": 12}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "3cbb771dd761773f", "ligne": 5884, "tableau": "p158-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "4c34c5ad3886e210", "ligne": 1351, "tableau": "p045-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-plan-de-relance-de-l-economie", "documents": ["plr-2009-rap-plan-de-relance-de-l-economie"], "id": "898d8e1dd60bb707", "ligne": 4052, "tableau": "p110-t184"}
+{"controle": "chevron-seul", "tableau": "p048-t132"}
+{"controle": "chevron-seul", "tableau": "p119-t493"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p024-t236"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t624"}
+{"controle": "en-tete-repete", "tableau": "p049-t577"}
+{"controle": "en-tete-repete", "tableau": "p061-t501"}
+{"controle": "en-tete-repete", "tableau": "p063-t158"}
+{"controle": "en-tete-repete", "tableau": "p069-t465"}
+{"controle": "en-tete-repete", "tableau": "p088-t254"}
+{"controle": "en-tete-repete", "tableau": "p089-t254"}
+{"controle": "en-tete-repete", "tableau": "p092-t236"}
+{"controle": "en-tete-repete", "tableau": "p107-t167"}
+{"controle": "en-tete-repete", "tableau": "p109-t221"}
+{"controle": "en-tete-repete", "tableau": "p113-t527"}
+{"controle": "en-tete-repete", "tableau": "p138-t254"}
+{"controle": "en-tete-repete", "tableau": "p139-t254"}
+{"controle": "en-tete-repete", "tableau": "p142-t236"}
+{"controle": "en-tete-repete", "tableau": "p157-t221"}
+{"controle": "en-tete-repete", "tableau": "p159-t204"}
+{"controle": "montant-en-double", "tableau": "p077-t554"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 104}
+{"controle": "nombres-isoles", "page": 105}
+{"controle": "suivi-cp-en-grille", "tableau": "p045-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p110-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p158-t184"}

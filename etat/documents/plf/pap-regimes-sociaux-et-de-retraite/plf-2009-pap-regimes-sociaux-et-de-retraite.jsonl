@@ -1,6 +1,28 @@
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2009-pap-regimes-sociaux-et-de-retraite"], "id": "0c04e029fd39d5dc", "ligne": 1856, "page": 75, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2009-pap-regimes-sociaux-et-de-retraite"], "id": "cd610d8e78073110", "ligne": 2034, "tableau": "p081-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2009-pap-regimes-sociaux-et-de-retraite"], "id": "ee31a9d649f63b4a", "ligne": 724, "tableau": "p033-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2009-pap-regimes-sociaux-et-de-retraite"], "id": "fa2f7d2d29464fd7", "ligne": 1328, "tableau": "p057-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2009-pap-regimes-sociaux-et-de-retraite"], "id": "43c0dc2c3068cf55", "ligne": 1652, "texte": "### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2009-pap-regimes-sociaux-et-de-retraite"], "id": "980dfc55de501e1b", "ligne": 206, "texte": "### RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ÉTAT, MINISTRE DE L’ÉCOLOGIE, DE L’ÉNERGIE, DU DÉVELOPPEMENT DURABLE ET DE L’AMÉNAGEMENT "}
+{"controle": "chevron-seul", "tableau": "p010-t272"}
+{"controle": "en-tete-repete", "tableau": "p011-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t413"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t413"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p032-t221"}
+{"controle": "en-tete-repete", "tableau": "p042-t254"}
+{"controle": "en-tete-repete", "tableau": "p042-t392"}
+{"controle": "en-tete-repete", "tableau": "p043-t255"}
+{"controle": "en-tete-repete", "tableau": "p043-t405"}
+{"controle": "en-tete-repete", "tableau": "p045-t236"}
+{"controle": "en-tete-repete", "tableau": "p056-t221"}
+{"controle": "en-tete-repete", "tableau": "p062-t397"}
+{"controle": "en-tete-repete", "tableau": "p062-t574"}
+{"controle": "en-tete-repete", "tableau": "p069-t254"}
+{"controle": "en-tete-repete", "tableau": "p069-t499"}
+{"controle": "en-tete-repete", "tableau": "p070-t255"}
+{"controle": "en-tete-repete", "tableau": "p070-t499"}
+{"controle": "en-tete-repete", "tableau": "p072-t236"}
+{"controle": "en-tete-repete", "tableau": "p080-t221"}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "suivi-cp-en-grille", "tableau": "p033-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p057-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p081-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 67}

@@ -1,3 +1,17 @@
-{"cellule": "60 000 60 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-publications-officielles-et-information-administrative", "documents": ["plf-2006-pap-publications-officielles-et-information-administrative"], "id": "07fcb57a3ef01d45", "ligne": 1030, "tableau": "p035-t438"}
-{"cellule": "528 250 280 173 808 423", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2006-pap-publications-officielles-et-information-administrative", "documents": ["plf-2006-pap-publications-officielles-et-information-administrative"], "id": "92a5c7f8fc4ecd95", "ligne": 1030, "tableau": "p035-t438"}
-{"cellule": "498 857 210 396 709 253", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2006-pap-publications-officielles-et-information-administrative", "documents": ["plf-2006-pap-publications-officielles-et-information-administrative"], "id": "d58bdc3549504f35", "ligne": 1030, "tableau": "p035-t438"}
+{"controle": "chevron-seul", "tableau": "p048-t183"}
+{"controle": "chevron-seul", "tableau": "p050-t199"}
+{"controle": "en-tete-repete", "tableau": "p008-t159"}
+{"controle": "en-tete-repete", "tableau": "p008-t373"}
+{"controle": "en-tete-repete", "tableau": "p010-t097"}
+{"controle": "en-tete-repete", "tableau": "p012-t153"}
+{"controle": "en-tete-repete", "tableau": "p012-t309"}
+{"controle": "en-tete-repete", "tableau": "p024-t192"}
+{"controle": "en-tete-repete", "tableau": "p025-t182"}
+{"controle": "en-tete-repete", "tableau": "p032-t097"}
+{"controle": "en-tete-repete", "tableau": "p032-t320"}
+{"controle": "en-tete-repete", "tableau": "p032-t580"}
+{"controle": "en-tete-repete", "tableau": "p034-t466"}
+{"controle": "en-tete-repete", "tableau": "p037-t343"}
+{"controle": "en-tete-repete", "tableau": "p053-t339"}
+{"controle": "montant-en-double", "tableau": "p035-t438"}
+{"controle": "plusieurs-montants", "tableau": "p035-t438"}

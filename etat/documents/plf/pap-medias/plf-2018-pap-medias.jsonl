@@ -1,1 +1,3 @@
-{"cellule": "22 22", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-medias", "documents": ["plf-2018-pap-medias"], "id": "8192b2db1bb2749d", "ligne": 2777, "tableau": "p090-t401"}
+{"controle": "chevron-seul", "tableau": "p090-t619"}
+{"controle": "en-tete-repete", "tableau": "p074-t278"}
+{"controle": "montant-en-double", "tableau": "p090-t401"}

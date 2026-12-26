@@ -1,9 +1,14 @@
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "0dd2137e7bb56274", "ligne": 2761, "texte": "-s’agissant des autorisations d’engagement,  d’une part, une baisse de 44,6 % de la dotation destinée au Fonds de compétitivité des entreprises (FCE) hors FUI qui passe de 24,4 M€ à 13,5 M€ ;"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "213d86784435a80d", "ligne": 2768, "texte": "-s’agissant des crédits de paiements,  pour le FCE-hors FUI : une baisse des CP de 46,1 %, en passant de 47,5 M€ à 25,6 M€;  pour le FUI : une baisse de 35,4 %, en passant de 67 M€ à 43,3 M€."}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "7c189ae279ff444c", "ligne": 2766, "texte": " d’autre part, une suppression des crédits accordés au Fonds unique interministériel."}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "4f9607147523e9e5", "ligne": 808, "page": 44, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "68daac3278054685", "ligne": 1976, "page": 106, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "72040f0733092f0b", "ligne": 1756, "page": 97, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "7d6141a02349f261", "ligne": 651, "page": 37, "paragraphes": 7}
-{"cellule": "› Non bornée 120132 50 200 210 220 240 275 280 290 325 332 335 335 ordre de grandeur 2004 Non bornée P231 110242 190 195 195 200 205 185 171 170 165 165 160 160 1992 très bonne 110238 4 3 4 4 3 2 1 1 ", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "00e48eafb1395dff", "ligne": 4333, "tableau": "p233-t286"}
-{"cellule": "200310 68 108 173 157 190 195 200 2012 2022 2023 bonne Non bornée 110218 110 108 95 54 32 29 30 32 32 43 31 32 1996 très bonne 230604 18 16 18 20 13 10 11 9 11 13 13 14 2003 2022 2030 bonne", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2019-neb-recherche", "documents": ["cour-des-comptes-2019-neb-recherche"], "id": "45375ceadab48fdf", "ligne": 4335, "tableau": "p233-t286"}
+{"controle": "caractere-prive", "page": 151}
+{"controle": "caractere-prive", "page": 152}
+{"controle": "chevron-seul", "tableau": "p041-t296"}
+{"controle": "chevron-seul", "tableau": "p178-t226"}
+{"controle": "chevron-seul", "tableau": "p179-t176"}
+{"controle": "en-tete-repete", "tableau": "p066-t448"}
+{"controle": "en-tete-repete", "tableau": "p134-t179"}
+{"controle": "en-tete-repete", "tableau": "p192-t220"}
+{"controle": "en-tete-repete", "tableau": "p207-t193"}
+{"controle": "nombres-isoles", "page": 106}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 97}
+{"controle": "plusieurs-montants", "tableau": "p233-t286"}

@@ -1,5 +1,8 @@
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-relations-etat-protection-sociale", "documents": ["plf-2023-jaune-relations-etat-protection-sociale"], "id": "5adb872d8e3f35df", "ligne": 841, "page": 32, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-relations-etat-protection-sociale", "documents": ["plf-2023-jaune-relations-etat-protection-sociale"], "id": "755c184a8f7b1e5c", "ligne": 349, "page": 15, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-relations-etat-protection-sociale", "documents": ["plf-2023-jaune-relations-etat-protection-sociale"], "id": "76220fc8ca2dad17", "ligne": 165, "page": 9, "paragraphes": 3}
-{"controle": "tableau-une-colonne", "doc": "plf-2023-jaune-relations-etat-protection-sociale", "documents": ["plf-2023-jaune-relations-etat-protection-sociale"], "id": "527ab7093fc5b1b0", "ligne": 1103, "tableau": "p036-t121"}
-{"controle": "tableau-une-colonne", "doc": "plf-2023-jaune-relations-etat-protection-sociale", "documents": ["plf-2023-jaune-relations-etat-protection-sociale"], "id": "569a8a99e3a49e98", "ligne": 934, "tableau": "p034-t155"}
+{"controle": "chevron-seul", "tableau": "p022-t410"}
+{"controle": "en-tete-repete", "tableau": "p010-t221"}
+{"controle": "en-tete-repete", "tableau": "p016-t222"}
+{"controle": "nombres-isoles", "page": 15}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 9}
+{"controle": "tableau-une-colonne", "tableau": "p034-t155"}
+{"controle": "tableau-une-colonne", "tableau": "p036-t121"}

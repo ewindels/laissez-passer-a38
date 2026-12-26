@@ -1,5 +1,20 @@
-{"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2019-pap-enseignement-scolaire", "documents": ["plf-2019-pap-enseignement-scolaire"], "id": "0fb3b4b3b6ffa76a", "ligne": 3771, "tableau": "p123-t431"}
-{"cellule": "354 800 901 354 800 901", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-enseignement-scolaire", "documents": ["plf-2019-pap-enseignement-scolaire"], "id": "af00b7f53d5bc984", "ligne": 12774, "tableau": "p371-t156"}
-{"cellule": "158 078 457 158 078 457", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-enseignement-scolaire", "documents": ["plf-2019-pap-enseignement-scolaire"], "id": "b7901eb818f90c98", "ligne": 10993, "tableau": "p322-t454"}
-{"cellule": "158 078 457 158 078 457", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-enseignement-scolaire", "documents": ["plf-2019-pap-enseignement-scolaire"], "id": "bdc88176576a714e", "ligne": 10993, "tableau": "p322-t454"}
-{"cellule": "354 800 901 354 800 901", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-enseignement-scolaire", "documents": ["plf-2019-pap-enseignement-scolaire"], "id": "d33a081a8811095c", "ligne": 12774, "tableau": "p371-t156"}
+{"controle": "chevron-seul", "tableau": "p033-t442"}
+{"controle": "chevron-seul", "tableau": "p058-t227"}
+{"controle": "chevron-seul", "tableau": "p070-t614"}
+{"controle": "chevron-seul", "tableau": "p071-t599"}
+{"controle": "chevron-seul", "tableau": "p127-t339"}
+{"controle": "chevron-seul", "tableau": "p130-t141"}
+{"controle": "chevron-seul", "tableau": "p133-t433"}
+{"controle": "chevron-seul", "tableau": "p246-t307"}
+{"controle": "chevron-seul", "tableau": "p247-t706"}
+{"controle": "chevron-seul", "tableau": "p249-t660"}
+{"controle": "chevron-seul", "tableau": "p251-t460"}
+{"controle": "en-tete-repete", "tableau": "p053-t305"}
+{"controle": "en-tete-repete", "tableau": "p122-t140"}
+{"controle": "en-tete-repete", "tableau": "p184-t217"}
+{"controle": "en-tete-repete", "tableau": "p238-t561"}
+{"controle": "en-tete-repete", "tableau": "p297-t451"}
+{"controle": "en-tete-repete", "tableau": "p363-t153"}
+{"controle": "montant-en-double", "tableau": "p123-t431"}
+{"controle": "montant-en-double", "tableau": "p322-t454"}
+{"controle": "montant-en-double", "tableau": "p371-t156"}

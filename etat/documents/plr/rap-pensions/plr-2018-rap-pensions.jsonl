@@ -1,4 +1,4 @@
-{"cellule": "1 114 681 761 1 114 681 761", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2018-rap-pensions", "documents": ["plr-2018-rap-pensions"], "id": "7cddcc2f039f3356", "ligne": 1158, "tableau": "p041-t195"}
-{"cellule": "1 849 165 1 849 165", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2018-rap-pensions", "documents": ["plr-2018-rap-pensions"], "id": "c12117dae6f85713", "ligne": 1789, "tableau": "p059-t138"}
-{"cellule": "1 001 373 216 1 001 373 216", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2018-rap-pensions", "documents": ["plr-2018-rap-pensions"], "id": "d6724cf59356a9de", "ligne": 1158, "tableau": "p041-t195"}
-{"cellule": "862 100 000 862 100 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2018-rap-pensions", "documents": ["plr-2018-rap-pensions"], "id": "fff6ad4469607f9d", "ligne": 1158, "tableau": "p041-t195"}
+{"controle": "en-tete-repete", "tableau": "p015-t665"}
+{"controle": "en-tete-repete", "tableau": "p065-t275"}
+{"controle": "montant-en-double", "tableau": "p041-t195"}
+{"controle": "montant-en-double", "tableau": "p059-t138"}

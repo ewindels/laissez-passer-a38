@@ -1,4 +1,15 @@
-{"cellule": "2,48 2,48", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2015-rap-avances-a-l-audiovisuel-public"], "id": "2ee3df90eb15e52f", "ligne": 3372, "tableau": "p096-t158"}
-{"cellule": "0,00 0,00", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2015-rap-avances-a-l-audiovisuel-public"], "id": "52690be667aa4525", "ligne": 3376, "tableau": "p096-t158"}
-{"cellule": "242,00 242,00", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2015-rap-avances-a-l-audiovisuel-public"], "id": "67df8f7cd528eb9e", "ligne": 3369, "tableau": "p096-t158"}
-{"cellule": "252,45 252,45", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2015-rap-avances-a-l-audiovisuel-public", "documents": ["plr-2015-rap-avances-a-l-audiovisuel-public"], "id": "74f2c579c1cc7047", "ligne": 3368, "tableau": "p096-t158"}
+{"controle": "chevron-seul", "tableau": "p031-t161"}
+{"controle": "chevron-seul", "tableau": "p049-t161"}
+{"controle": "chevron-seul", "tableau": "p053-t127"}
+{"controle": "chevron-seul", "tableau": "p054-t126"}
+{"controle": "chevron-seul", "tableau": "p055-t113"}
+{"controle": "chevron-seul", "tableau": "p071-t161"}
+{"controle": "chevron-seul", "tableau": "p093-t161"}
+{"controle": "chevron-seul", "tableau": "p113-t161"}
+{"controle": "chevron-seul", "tableau": "p131-t467"}
+{"controle": "chevron-seul", "tableau": "p137-t161"}
+{"controle": "en-tete-repete", "tableau": "p052-t138"}
+{"controle": "en-tete-repete", "tableau": "p053-t127"}
+{"controle": "en-tete-repete", "tableau": "p054-t126"}
+{"controle": "en-tete-repete", "tableau": "p142-t424"}
+{"controle": "montant-en-double", "tableau": "p096-t158"}

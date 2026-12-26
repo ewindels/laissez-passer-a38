@@ -1,8 +1,35 @@
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "6aac7d2f34865c79", "ligne": 1884, "page": 75, "paragraphes": 4}
-{"cellule": "139 481 884 138 230 073 134 553 084 132 587 575 130 226 845 127 886 400 127 343 049", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "2fd0fafe76fbbe16", "ligne": 1063, "tableau": "p042-t383"}
-{"cellule": "1 015 004 418 1 003 578 932 918 001 624 775 797 488 657 908 903 618 170 752 612 041 255", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "d8f0937c55edafa2", "ligne": 1063, "tableau": "p042-t383"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "a4c801493db5888e", "ligne": 1311, "tableau": "p053-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "ad4be5ca4a7f7954", "ligne": 2059, "tableau": "p081-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "d171c7464306cf3d", "ligne": 621, "tableau": "p027-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "ad94b95aae65e7eb", "ligne": 1651, "texte": "## RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : ERIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2008-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2008-pap-regimes-sociaux-et-de-retraite"], "id": "e12cd0d89dadd726", "ligne": 146, "texte": "## RÉGIMES SOCIAUX ET DE RETRAITE DES TRANSPORTS TERRESTRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ETAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p013-t254"}
+{"controle": "en-tete-repete", "tableau": "p013-t400"}
+{"controle": "en-tete-repete", "tableau": "p014-t255"}
+{"controle": "en-tete-repete", "tableau": "p014-t401"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p015-t401"}
+{"controle": "en-tete-repete", "tableau": "p017-t236"}
+{"controle": "en-tete-repete", "tableau": "p026-t221"}
+{"controle": "en-tete-repete", "tableau": "p036-t254"}
+{"controle": "en-tete-repete", "tableau": "p036-t405"}
+{"controle": "en-tete-repete", "tableau": "p037-t255"}
+{"controle": "en-tete-repete", "tableau": "p037-t405"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p038-t405"}
+{"controle": "en-tete-repete", "tableau": "p040-t236"}
+{"controle": "en-tete-repete", "tableau": "p052-t221"}
+{"controle": "en-tete-repete", "tableau": "p068-t254"}
+{"controle": "en-tete-repete", "tableau": "p068-t470"}
+{"controle": "en-tete-repete", "tableau": "p069-t255"}
+{"controle": "en-tete-repete", "tableau": "p069-t470"}
+{"controle": "en-tete-repete", "tableau": "p070-t255"}
+{"controle": "en-tete-repete", "tableau": "p070-t499"}
+{"controle": "en-tete-repete", "tableau": "p072-t236"}
+{"controle": "en-tete-repete", "tableau": "p080-t221"}
+{"controle": "en-tete-repete", "tableau": "p082-t518"}
+{"controle": "en-tete-repete", "tableau": "p083-t353"}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "plusieurs-montants", "tableau": "p042-t383"}
+{"controle": "suivi-cp-en-grille", "tableau": "p027-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p053-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p081-t173"}
+{"controle": "titre-ministre-colle", "page": 11}
+{"controle": "titre-ministre-colle", "page": 65}

@@ -1,4 +1,23 @@
-{"cellule": "404 773 996 404 773 996", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-securites", "documents": ["plr-2009-rap-securites"], "id": "121a0223b799f8ce", "ligne": 4041, "tableau": "p124-t358-x292"}
-{"cellule": "823 902 601 823 902 601", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-securites", "documents": ["plr-2009-rap-securites"], "id": "1f6b52ee706f240d", "ligne": 4035, "tableau": "p124-t358"}
-{"cellule": "-2 356 538 -2 356 538", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-securites", "documents": ["plr-2009-rap-securites"], "id": "c56d3295deeaa6c1", "ligne": 4035, "tableau": "p124-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-securites", "documents": ["plr-2009-rap-securites"], "id": "14ba887367ea5f5e", "ligne": 1616, "tableau": "p054-t184"}
+{"controle": "chevron-seul", "tableau": "p086-t154"}
+{"controle": "en-tete-repete", "tableau": "p020-t295"}
+{"controle": "en-tete-repete", "tableau": "p020-t551"}
+{"controle": "en-tete-repete", "tableau": "p021-t377"}
+{"controle": "en-tete-repete", "tableau": "p027-t275"}
+{"controle": "en-tete-repete", "tableau": "p027-t477"}
+{"controle": "en-tete-repete", "tableau": "p046-t135"}
+{"controle": "en-tete-repete", "tableau": "p046-t569"}
+{"controle": "en-tete-repete", "tableau": "p070-t408"}
+{"controle": "en-tete-repete", "tableau": "p070-t581"}
+{"controle": "en-tete-repete", "tableau": "p073-t155"}
+{"controle": "en-tete-repete", "tableau": "p073-t328"}
+{"controle": "en-tete-repete", "tableau": "p080-t417"}
+{"controle": "en-tete-repete", "tableau": "p086-t154"}
+{"controle": "en-tete-repete", "tableau": "p088-t255"}
+{"controle": "en-tete-repete", "tableau": "p088-t481"}
+{"controle": "en-tete-repete", "tableau": "p089-t377"}
+{"controle": "en-tete-repete", "tableau": "p094-t342"}
+{"controle": "en-tete-repete", "tableau": "p095-t236"}
+{"controle": "en-tete-repete", "tableau": "p116-t262"}
+{"controle": "montant-en-double", "tableau": "p124-t358"}
+{"controle": "montant-en-double", "tableau": "p124-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p054-t184"}

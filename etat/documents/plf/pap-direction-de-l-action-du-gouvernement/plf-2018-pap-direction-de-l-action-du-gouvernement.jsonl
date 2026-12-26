@@ -1,11 +1,12 @@
-{"cellule": "80 80", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "2f58b69b2dc2fe70", "ligne": 4070, "tableau": "p106-t458"}
-{"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "a9f59e3f311595d0", "ligne": 1982, "tableau": "p058-t479"}
-{"cellule": "63 63", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "c7d227d02351f119", "ligne": 3975, "tableau": "p104-t594"}
-{"cellule": "148 373 599 110 754 867 3 267 521", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "2dfb1a9ec9c814b3", "ligne": 1546, "tableau": "p051-t177"}
-{"cellule": "149 332 459 111 374 740 3 412 735", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "49a1ef8318251aee", "ligne": 1577, "tableau": "p051-t473"}
-{"cellule": "55 223 311 685 131 903", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "7096324ad1b34d4d", "ligne": 1563, "tableau": "p051-t177"}
-{"cellule": "19 185 839 239 795 654", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "9cc873208a3cf119", "ligne": 1563, "tableau": "p051-t177"}
-{"cellule": "19 185 839 239 795 654", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "d1f3cce9c23f0e20", "ligne": 1594, "tableau": "p051-t473"}
-{"cellule": "35 527 472 510 000 286 497 454 112 479 867 43 791 714 445 336 249", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "e672554243649de3", "ligne": 1563, "tableau": "p051-t177"}
-{"cellule": "35 477 472 560 000 313 505 244 113 391 566 43 986 928 473 450 952", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "e812a2bd946282c0", "ligne": 1594, "tableau": "p051-t473"}
-{"cellule": "55 223 311 713 246 606", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2018-pap-direction-de-l-action-du-gouvernement", "documents": ["plf-2018-pap-direction-de-l-action-du-gouvernement"], "id": "fa2b71e0b5bebebb", "ligne": 1594, "tableau": "p051-t473"}
+{"controle": "en-tete-repete", "tableau": "p057-t140"}
+{"controle": "en-tete-repete", "tableau": "p096-t168"}
+{"controle": "en-tete-repete", "tableau": "p096-t373"}
+{"controle": "en-tete-repete", "tableau": "p098-t542"}
+{"controle": "en-tete-repete", "tableau": "p099-t130"}
+{"controle": "en-tete-repete", "tableau": "p143-t463"}
+{"controle": "en-tete-repete", "tableau": "p177-t140"}
+{"controle": "montant-en-double", "tableau": "p058-t479"}
+{"controle": "montant-en-double", "tableau": "p104-t594"}
+{"controle": "montant-en-double", "tableau": "p106-t458"}
+{"controle": "plusieurs-montants", "tableau": "p051-t177"}
+{"controle": "plusieurs-montants", "tableau": "p051-t473"}

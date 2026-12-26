@@ -1,8 +1,41 @@
-{"cellule": "11 11", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "334b834c92125ab1", "ligne": 1650, "tableau": "p062-t428"}
-{"cellule": "2 579 2 579", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "4c98a3b16289419b", "ligne": 1674, "tableau": "p062-t428"}
-{"cellule": "37 37", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "6b3590770483e6be", "ligne": 1652, "tableau": "p062-t428"}
-{"cellule": "15 15", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "8a628965532eef1e", "ligne": 1650, "tableau": "p062-t428"}
-{"cellule": "10 10", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "d8bba3940b7df1f0", "ligne": 1674, "tableau": "p062-t428"}
-{"cellule": "10 10", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "e3ba2bd8c6d21432", "ligne": 1667, "tableau": "p062-t428"}
-{"cellule": "64 64", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "fbd047afd6c31c41", "ligne": 1662, "tableau": "p062-t428"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-sante", "documents": ["plf-2015-pap-sante"], "id": "587a1cd919511a1f", "ligne": 3045, "texte": "### PROTECTION MALADIE MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES, DE LA SANTÉ ET DES DROITS DES FEMMES"}
+{"controle": "chevron-seul", "tableau": "p031-t342"}
+{"controle": "chevron-seul", "tableau": "p063-t162"}
+{"controle": "chevron-seul", "tableau": "p105-t310"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p026-t254"}
+{"controle": "en-tete-repete", "tableau": "p027-t254"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p031-t342"}
+{"controle": "en-tete-repete", "tableau": "p033-t221"}
+{"controle": "en-tete-repete", "tableau": "p066-t155"}
+{"controle": "en-tete-repete", "tableau": "p066-t345"}
+{"controle": "en-tete-repete", "tableau": "p067-t644"}
+{"controle": "en-tete-repete", "tableau": "p068-t157"}
+{"controle": "en-tete-repete", "tableau": "p068-t365"}
+{"controle": "en-tete-repete", "tableau": "p071-t155"}
+{"controle": "en-tete-repete", "tableau": "p071-t345"}
+{"controle": "en-tete-repete", "tableau": "p074-t297"}
+{"controle": "en-tete-repete", "tableau": "p074-t487"}
+{"controle": "en-tete-repete", "tableau": "p075-t467"}
+{"controle": "en-tete-repete", "tableau": "p075-t657"}
+{"controle": "en-tete-repete", "tableau": "p077-t478"}
+{"controle": "en-tete-repete", "tableau": "p077-t668"}
+{"controle": "en-tete-repete", "tableau": "p080-t342"}
+{"controle": "en-tete-repete", "tableau": "p080-t532"}
+{"controle": "en-tete-repete", "tableau": "p084-t155"}
+{"controle": "en-tete-repete", "tableau": "p084-t345"}
+{"controle": "en-tete-repete", "tableau": "p086-t601"}
+{"controle": "en-tete-repete", "tableau": "p087-t131"}
+{"controle": "en-tete-repete", "tableau": "p090-t155"}
+{"controle": "en-tete-repete", "tableau": "p090-t345"}
+{"controle": "en-tete-repete", "tableau": "p102-t254"}
+{"controle": "en-tete-repete", "tableau": "p102-t392"}
+{"controle": "en-tete-repete", "tableau": "p103-t255"}
+{"controle": "en-tete-repete", "tableau": "p103-t393"}
+{"controle": "en-tete-repete", "tableau": "p105-t310"}
+{"controle": "en-tete-repete", "tableau": "p106-t221"}
+{"controle": "en-tete-repete", "tableau": "p112-t488"}
+{"controle": "montant-en-double", "tableau": "p062-t428"}
+{"controle": "titre-ministre-colle", "page": 97}

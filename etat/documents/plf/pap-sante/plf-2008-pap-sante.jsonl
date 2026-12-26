@@ -1,3 +1,33 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-sante", "documents": ["plf-2008-pap-sante"], "id": "45be30d9067f54c4", "ligne": 2352, "tableau": "p087-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-sante", "documents": ["plf-2008-pap-sante"], "id": "f7ebea2fe5fb1a5f", "ligne": 3210, "tableau": "p120-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-sante", "documents": ["plf-2008-pap-sante"], "id": "ff8c47520fbfbcc0", "ligne": 981, "tableau": "p041-t173"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p014-t254"}
+{"controle": "en-tete-repete", "tableau": "p014-t426"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p015-t426"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t426"}
+{"controle": "en-tete-repete", "tableau": "p018-t321"}
+{"controle": "en-tete-repete", "tableau": "p019-t143"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "en-tete-repete", "tableau": "p072-t254"}
+{"controle": "en-tete-repete", "tableau": "p072-t384"}
+{"controle": "en-tete-repete", "tableau": "p073-t255"}
+{"controle": "en-tete-repete", "tableau": "p073-t397"}
+{"controle": "en-tete-repete", "tableau": "p074-t255"}
+{"controle": "en-tete-repete", "tableau": "p074-t397"}
+{"controle": "en-tete-repete", "tableau": "p076-t321"}
+{"controle": "en-tete-repete", "tableau": "p077-t143"}
+{"controle": "en-tete-repete", "tableau": "p078-t236"}
+{"controle": "en-tete-repete", "tableau": "p086-t221"}
+{"controle": "en-tete-repete", "tableau": "p105-t254"}
+{"controle": "en-tete-repete", "tableau": "p105-t437"}
+{"controle": "en-tete-repete", "tableau": "p106-t255"}
+{"controle": "en-tete-repete", "tableau": "p106-t437"}
+{"controle": "en-tete-repete", "tableau": "p107-t255"}
+{"controle": "en-tete-repete", "tableau": "p107-t437"}
+{"controle": "en-tete-repete", "tableau": "p109-t236"}
+{"controle": "en-tete-repete", "tableau": "p119-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p041-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p087-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p120-t173"}

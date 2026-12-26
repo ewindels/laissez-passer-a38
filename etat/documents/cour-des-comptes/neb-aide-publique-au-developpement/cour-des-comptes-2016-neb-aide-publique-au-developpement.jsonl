@@ -1,1 +1,6 @@
-{"cellule": "0,18 0,18", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2016-neb-aide-publique-au-developpement", "documents": ["cour-des-comptes-2016-neb-aide-publique-au-developpement"], "id": "f90fb084b2584e9e", "ligne": 944, "tableau": "p054-t158"}
+{"controle": "en-tete-repete", "tableau": "p017-t248"}
+{"controle": "en-tete-repete", "tableau": "p017-t373"}
+{"controle": "en-tete-repete", "tableau": "p050-t223"}
+{"controle": "en-tete-repete", "tableau": "p051-t343"}
+{"controle": "en-tete-repete", "tableau": "p052-t177"}
+{"controle": "montant-en-double", "tableau": "p054-t158"}

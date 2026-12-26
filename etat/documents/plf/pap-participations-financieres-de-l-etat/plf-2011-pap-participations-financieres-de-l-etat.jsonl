@@ -1,6 +1,12 @@
-{"cellule": "100 000 000 100 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-participations-financieres-de-l-etat", "documents": ["plf-2011-pap-participations-financieres-de-l-etat"], "id": "1edd5e4e13e88521", "ligne": 956, "tableau": "p035-t185"}
-{"cellule": "100 000 000 100 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2011-pap-participations-financieres-de-l-etat", "documents": ["plf-2011-pap-participations-financieres-de-l-etat"], "id": "5e5a83bd9608f6e2", "ligne": 956, "tableau": "p035-t185"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-participations-financieres-de-l-etat", "documents": ["plf-2011-pap-participations-financieres-de-l-etat"], "id": "9a2ac5793096d5d9", "ligne": 836, "tableau": "p032-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-participations-financieres-de-l-etat", "documents": ["plf-2011-pap-participations-financieres-de-l-etat"], "id": "aa928eed014acf2a", "ligne": 1237, "tableau": "p048-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-participations-financieres-de-l-etat", "documents": ["plf-2011-pap-participations-financieres-de-l-etat"], "id": "328013f01ee900ff", "ligne": 982, "texte": "### DÉSENDETTEMENT DE L’ÉTAT ET D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-participations-financieres-de-l-etat", "documents": ["plf-2011-pap-participations-financieres-de-l-etat"], "id": "732eba6ca520905b", "ligne": 219, "texte": "### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L’ÉTAT MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t489"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t489"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p031-t221"}
+{"controle": "en-tete-repete", "tableau": "p047-t221"}
+{"controle": "montant-en-double", "tableau": "p035-t185"}
+{"controle": "suivi-cp-en-grille", "tableau": "p032-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p048-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 37}

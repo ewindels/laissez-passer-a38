@@ -1,6 +1,7 @@
-{"cellule": "608 791 670 608 791 670", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2018-pap-avances-a-l-audiovisuel-public"], "id": "059797884b34d805", "ligne": 1860, "tableau": "p061-t180"}
-{"cellule": "285 372 563 285 372 563", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2018-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2018-pap-avances-a-l-audiovisuel-public"], "id": "2c731539df182c55", "ligne": 1286, "tableau": "p044-t622"}
-{"cellule": "608 791 670 608 791 670", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2018-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2018-pap-avances-a-l-audiovisuel-public"], "id": "5957e17a9c0e374d", "ligne": 1860, "tableau": "p061-t180"}
-{"cellule": "285 372 563 285 372 563", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2018-pap-avances-a-l-audiovisuel-public"], "id": "6e14e498b6e114e0", "ligne": 1286, "tableau": "p044-t622"}
-{"cellule": "263 162 750 263 162 750", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2018-pap-avances-a-l-audiovisuel-public"], "id": "a5ce7517d808cb4f", "ligne": 2544, "tableau": "p083-t182"}
-{"cellule": "263 162 750 263 162 750", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2018-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2018-pap-avances-a-l-audiovisuel-public"], "id": "ca077b17c7935fe3", "ligne": 2544, "tableau": "p083-t182"}
+{"controle": "en-tete-repete", "tableau": "p044-t622"}
+{"controle": "en-tete-repete", "tableau": "p061-t180"}
+{"controle": "en-tete-repete", "tableau": "p071-t138"}
+{"controle": "en-tete-repete", "tableau": "p083-t182"}
+{"controle": "montant-en-double", "tableau": "p044-t622"}
+{"controle": "montant-en-double", "tableau": "p061-t180"}
+{"controle": "montant-en-double", "tableau": "p083-t182"}

@@ -1,36 +1,80 @@
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "024a226bb9277e92", "ligne": 19771, "texte": " 435 071 € sur le solde de la réserve ;"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "1810b3e7ef3086e3", "ligne": 19791, "texte": " 45 M€ en AE et en CP, au titre du financement de la mise en œuvre du régime d’appui pour l’innovation duale (RAPID) destiné aux PME et aux ETI, qui finance la réalisation de projets de recherche ind"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "34d15d51b6c99c52", "ligne": 19789, "texte": " 13 M€ en AE et en CP au titre de la contribution annuelle du ministère de la Défense au fonds unique interministériel (FUI) dans le cadre du soutien aux projets de recherche et développement des pôl"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "4d344beaf82a08ce", "ligne": 19757, "texte": " 39 728 537 € en AE et CP sur les crédits disponibles ;"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "54366e7658087497", "ligne": 19773, "texte": " 666 451 € sur les crédits disponibles."}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "54892fc2418831d0", "ligne": 19759, "texte": " 11 305 652 € en AE et CP sur la réserve de précaution ;"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "df3cf16cf91a880c", "ligne": 19765, "texte": " 39 606 604 € en AE et 41 085 931 € en CP sur le solde de la réserve de précaution ;"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "e990ef6e713876c2", "ligne": 19763, "texte": " 89 564 € sur les crédits disponibles (en AENE) ;"}
-{"cellule": "2 902 2 902", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "05d8f4714980e05c", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "2 465 2 465", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "075f517d2994d1ae", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "60 60", "colonne": 11, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "0b559da70dc0359b", "ligne": 20590, "tableau": "p563-t654"}
-{"cellule": "2 393 2 393", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "10042baf3925d5e4", "ligne": 4057, "tableau": "p116-t215"}
-{"cellule": "6 916 6 916", "colonne": 7, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "1165e66832926d61", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "60 60", "colonne": 7, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "151d2670c88ed336", "ligne": 20590, "tableau": "p563-t654"}
-{"cellule": "2 440 2 440", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "244fb5ea4b781ca0", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "23 922 23 922", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "2ca828d5534bbea8", "ligne": 4063, "tableau": "p116-t215"}
-{"cellule": "6 349 6 349", "colonne": 11, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "3ae7891ee5f2a9ac", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "9 743 9 743", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "3cdbf28fb23668d3", "ligne": 4057, "tableau": "p116-t215"}
-{"cellule": "81 81", "colonne": 7, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "4551841491a08a4c", "ligne": 4059, "tableau": "p116-t215"}
-{"cellule": "15 15", "colonne": 9, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "524f5d17ecbacfca", "ligne": 4057, "tableau": "p116-t215"}
-{"cellule": "19 396 19 396", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "5d35400b26bc3c62", "ligne": 4053, "tableau": "p116-t215"}
-{"cellule": "6 229 6 229", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "5e896d094ce8425b", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "10 584 10 584", "colonne": 7, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "790bf2a4d68942c8", "ligne": 4057, "tableau": "p116-t215"}
-{"cellule": "23 875 23 875", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "7efe3ff7d3a11ad7", "ligne": 4063, "tableau": "p116-t215"}
-{"cellule": "56 56", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "807eae335cfe2d5f", "ligne": 4059, "tableau": "p116-t215"}
-{"cellule": "16 16", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "86c6f60c51d99adf", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "18 600 18 600", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "8ed82255dfc22b4e", "ligne": 4053, "tableau": "p116-t215"}
-{"cellule": "24 695 24 695", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "946d2ef02da00cc9", "ligne": 4063, "tableau": "p116-t215"}
-{"cellule": "22 22", "colonne": 9, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "b2ca5d98fedf5120", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "12 12", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "bd897004e33b6f45", "ligne": 20590, "tableau": "p563-t654"}
-{"cellule": "30 30", "colonne": 13, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "d97532e31b709692", "ligne": 4055, "tableau": "p116-t215"}
-{"cellule": "9 799 9 799", "colonne": 11, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "dd10e9e61dcf9a2a", "ligne": 4057, "tableau": "p116-t215"}
-{"cellule": "18 724 18 724", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "def80588cfd8e1f0", "ligne": 4053, "tableau": "p116-t215"}
-{"cellule": "2 561 2 561", "colonne": 12, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "f03759ba8107ddcc", "ligne": 4057, "tableau": "p116-t215"}
-{"cellule": "90 90", "colonne": 11, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "fcd9cde2781a1849", "ligne": 4059, "tableau": "p116-t215"}
-{"cellule": "2 129 2 129", "colonne": 8, "controle": "montant-en-double", "doc": "plr-2014-rap-recherche", "documents": ["plr-2014-rap-recherche"], "id": "fffe1130a105f89a", "ligne": 4057, "tableau": "p116-t215"}
+{"controle": "caractere-prive", "page": 543}
+{"controle": "chevron-seul", "tableau": "p432-t161"}
+{"controle": "chevron-seul", "tableau": "p519-t161"}
+{"controle": "chevron-seul", "tableau": "p591-t718"}
+{"controle": "chevron-seul", "tableau": "p596-t478"}
+{"controle": "chevron-seul", "tableau": "p601-t662"}
+{"controle": "en-tete-repete", "tableau": "p032-t307"}
+{"controle": "en-tete-repete", "tableau": "p122-t482"}
+{"controle": "en-tete-repete", "tableau": "p122-t668"}
+{"controle": "en-tete-repete", "tableau": "p123-t131"}
+{"controle": "en-tete-repete", "tableau": "p123-t273"}
+{"controle": "en-tete-repete", "tableau": "p123-t458"}
+{"controle": "en-tete-repete", "tableau": "p123-t627"}
+{"controle": "en-tete-repete", "tableau": "p129-t656"}
+{"controle": "en-tete-repete", "tableau": "p130-t156"}
+{"controle": "en-tete-repete", "tableau": "p130-t316"}
+{"controle": "en-tete-repete", "tableau": "p130-t479"}
+{"controle": "en-tete-repete", "tableau": "p130-t666"}
+{"controle": "en-tete-repete", "tableau": "p136-t666"}
+{"controle": "en-tete-repete", "tableau": "p137-t156"}
+{"controle": "en-tete-repete", "tableau": "p137-t309"}
+{"controle": "en-tete-repete", "tableau": "p137-t462"}
+{"controle": "en-tete-repete", "tableau": "p137-t629"}
+{"controle": "en-tete-repete", "tableau": "p138-t129"}
+{"controle": "en-tete-repete", "tableau": "p143-t327"}
+{"controle": "en-tete-repete", "tableau": "p143-t514"}
+{"controle": "en-tete-repete", "tableau": "p147-t666"}
+{"controle": "en-tete-repete", "tableau": "p148-t156"}
+{"controle": "en-tete-repete", "tableau": "p148-t321"}
+{"controle": "en-tete-repete", "tableau": "p148-t604"}
+{"controle": "en-tete-repete", "tableau": "p149-t124"}
+{"controle": "en-tete-repete", "tableau": "p194-t452"}
+{"controle": "en-tete-repete", "tableau": "p194-t639"}
+{"controle": "en-tete-repete", "tableau": "p274-t499"}
+{"controle": "en-tete-repete", "tableau": "p274-t686"}
+{"controle": "en-tete-repete", "tableau": "p279-t154"}
+{"controle": "en-tete-repete", "tableau": "p279-t341"}
+{"controle": "en-tete-repete", "tableau": "p283-t563"}
+{"controle": "en-tete-repete", "tableau": "p284-t130"}
+{"controle": "en-tete-repete", "tableau": "p291-t617"}
+{"controle": "en-tete-repete", "tableau": "p292-t130"}
+{"controle": "en-tete-repete", "tableau": "p295-t300"}
+{"controle": "en-tete-repete", "tableau": "p295-t487"}
+{"controle": "en-tete-repete", "tableau": "p308-t300"}
+{"controle": "en-tete-repete", "tableau": "p308-t487"}
+{"controle": "en-tete-repete", "tableau": "p309-t128"}
+{"controle": "en-tete-repete", "tableau": "p311-t154"}
+{"controle": "en-tete-repete", "tableau": "p311-t341"}
+{"controle": "en-tete-repete", "tableau": "p352-t667"}
+{"controle": "en-tete-repete", "tableau": "p353-t156"}
+{"controle": "en-tete-repete", "tableau": "p357-t154"}
+{"controle": "en-tete-repete", "tableau": "p357-t341"}
+{"controle": "en-tete-repete", "tableau": "p362-t483"}
+{"controle": "en-tete-repete", "tableau": "p362-t670"}
+{"controle": "en-tete-repete", "tableau": "p412-t513"}
+{"controle": "en-tete-repete", "tableau": "p412-t700"}
+{"controle": "en-tete-repete", "tableau": "p496-t336"}
+{"controle": "en-tete-repete", "tableau": "p496-t510"}
+{"controle": "en-tete-repete", "tableau": "p503-t154"}
+{"controle": "en-tete-repete", "tableau": "p503-t341"}
+{"controle": "en-tete-repete", "tableau": "p565-t542"}
+{"controle": "en-tete-repete", "tableau": "p566-t130"}
+{"controle": "en-tete-repete", "tableau": "p566-t480"}
+{"controle": "en-tete-repete", "tableau": "p568-t424"}
+{"controle": "en-tete-repete", "tableau": "p568-t611"}
+{"controle": "en-tete-repete", "tableau": "p570-t200"}
+{"controle": "en-tete-repete", "tableau": "p571-t577"}
+{"controle": "en-tete-repete", "tableau": "p572-t130"}
+{"controle": "en-tete-repete", "tableau": "p572-t479"}
+{"controle": "en-tete-repete", "tableau": "p573-t493"}
+{"controle": "en-tete-repete", "tableau": "p574-t441"}
+{"controle": "en-tete-repete", "tableau": "p574-t628"}
+{"controle": "en-tete-repete", "tableau": "p630-t168"}
+{"controle": "en-tete-repete", "tableau": "p630-t354"}
+{"controle": "en-tete-repete", "tableau": "p668-t154"}
+{"controle": "en-tete-repete", "tableau": "p668-t341"}
+{"controle": "en-tete-repete", "tableau": "p671-t154"}
+{"controle": "en-tete-repete", "tableau": "p671-t341"}
+{"controle": "montant-en-double", "tableau": "p116-t215"}
+{"controle": "montant-en-double", "tableau": "p563-t654"}

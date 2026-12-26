@@ -1,4 +1,13 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-remboursements-et-degrevements", "documents": ["plf-2012-pap-remboursements-et-degrevements"], "id": "199737dd75310aaa", "ligne": 508, "tableau": "p026-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-remboursements-et-degrevements", "documents": ["plf-2012-pap-remboursements-et-degrevements"], "id": "463efe85864ca114", "ligne": 1062, "tableau": "p049-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-remboursements-et-degrevements", "documents": ["plf-2012-pap-remboursements-et-degrevements"], "id": "15f71acb343660e5", "ligne": 791, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVER"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-remboursements-et-degrevements", "documents": ["plf-2012-pap-remboursements-et-degrevements"], "id": "4e21af05874aa804", "ligne": 147, "texte": "### REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT, PORTE-PAROLE DU GOUVER"}
+{"controle": "en-tete-repete", "tableau": "p009-t244"}
+{"controle": "en-tete-repete", "tableau": "p015-t230"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p025-t197"}
+{"controle": "en-tete-repete", "tableau": "p039-t254"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p042-t236"}
+{"controle": "en-tete-repete", "tableau": "p048-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p026-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p049-t173"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 37}

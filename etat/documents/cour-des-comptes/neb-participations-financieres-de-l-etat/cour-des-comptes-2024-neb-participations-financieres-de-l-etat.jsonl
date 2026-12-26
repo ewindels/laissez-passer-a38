@@ -1,5 +1,6 @@
-{"cellule": "49% 49%", "colonne": 1, "controle": "montant-en-double", "doc": "cour-des-comptes-2024-neb-participations-financieres-de-l-etat", "documents": ["cour-des-comptes-2024-neb-participations-financieres-de-l-etat"], "id": "8d98617f5ac26bb8", "ligne": 288, "tableau": "p017-t324"}
-{"cellule": "26% 26%", "colonne": 0, "controle": "montant-en-double", "doc": "cour-des-comptes-2024-neb-participations-financieres-de-l-etat", "documents": ["cour-des-comptes-2024-neb-participations-financieres-de-l-etat"], "id": "8deb82427c98402d", "ligne": 290, "tableau": "p017-t324"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2024-neb-participations-financieres-de-l-etat", "documents": ["cour-des-comptes-2024-neb-participations-financieres-de-l-etat"], "id": "5d5c6f5e0ba49cb3", "ligne": 597, "page": 27, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2024-neb-participations-financieres-de-l-etat", "documents": ["cour-des-comptes-2024-neb-participations-financieres-de-l-etat"], "id": "a698900424ca9664", "ligne": 575, "page": 26, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2024-neb-participations-financieres-de-l-etat", "documents": ["cour-des-comptes-2024-neb-participations-financieres-de-l-etat"], "id": "ff062900456f92a8", "ligne": 1074, "page": 47, "paragraphes": 13}
+{"controle": "chevron-seul", "tableau": "p017-t324"}
+{"controle": "chevron-seul", "tableau": "p019-t148"}
+{"controle": "montant-en-double", "tableau": "p017-t324"}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 47}

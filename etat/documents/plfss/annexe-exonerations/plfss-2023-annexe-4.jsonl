@@ -1,4 +1,20 @@
-{"cellule": "-3 652 213 - 81 345 457 206 972 496 - 12 596 246", "colonne": 3, "controle": "plusieurs-montants", "doc": "plfss-2023-annexe-4", "documents": ["plfss-2023-annexe-4"], "id": "0a57ce2f3df4fba2", "ligne": 1897, "tableau": "p064-t099"}
-{"cellule": "15 452 517 - 19 601 737 148 990 - 252 210 343 32 605 559 - 55 380 342 - 42 188 954 - 35 884 694 37 440 081 69 388 710 19 153 719 9 663 062 392 339 369", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2023-annexe-4", "documents": ["plfss-2023-annexe-4"], "id": "185b2e23e536e11c", "ligne": 1892, "tableau": "p064-t099"}
-{"cellule": "15 450 349 - 19 601 737 148 990 - 252 210 343 32 605 559 - 55 380 342 - 42 188 954 - 35 884 694 37 440 081 69 388 710 19 153 719 9 663 062 352 115 459", "colonne": 3, "controle": "plusieurs-montants", "doc": "plfss-2023-annexe-4", "documents": ["plfss-2023-annexe-4"], "id": "892f1872429438c0", "ligne": 1892, "tableau": "p064-t099"}
-{"cellule": "-3 652 213 - 81 345 457 206 972 496 - 12 596 246", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2023-annexe-4", "documents": ["plfss-2023-annexe-4"], "id": "9021fcba3686d184", "ligne": 1897, "tableau": "p064-t099"}
+{"controle": "chevron-seul", "tableau": "p015-t111"}
+{"controle": "chevron-seul", "tableau": "p043-t274"}
+{"controle": "chevron-seul", "tableau": "p053-t076"}
+{"controle": "chevron-seul", "tableau": "p055-t076"}
+{"controle": "chevron-seul", "tableau": "p056-t054"}
+{"controle": "chevron-seul", "tableau": "p057-t054"}
+{"controle": "chevron-seul", "tableau": "p058-t054"}
+{"controle": "chevron-seul", "tableau": "p059-t054"}
+{"controle": "chevron-seul", "tableau": "p060-t114"}
+{"controle": "chevron-seul", "tableau": "p061-t125"}
+{"controle": "chevron-seul", "tableau": "p063-t204"}
+{"controle": "en-tete-repete", "tableau": "p018-t054"}
+{"controle": "en-tete-repete", "tableau": "p020-t054"}
+{"controle": "en-tete-repete", "tableau": "p036-t100"}
+{"controle": "en-tete-repete", "tableau": "p053-t076"}
+{"controle": "en-tete-repete", "tableau": "p056-t054"}
+{"controle": "en-tete-repete", "tableau": "p060-t114"}
+{"controle": "en-tete-repete", "tableau": "p061-t125"}
+{"controle": "en-tete-repete", "tableau": "p065-t207"}
+{"controle": "plusieurs-montants", "tableau": "p064-t099"}

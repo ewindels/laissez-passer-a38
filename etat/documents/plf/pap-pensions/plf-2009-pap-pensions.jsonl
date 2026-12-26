@@ -1,6 +1,26 @@
-{"cellule": "30 000 30 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2009-pap-pensions", "documents": ["plf-2009-pap-pensions"], "id": "715ee8c2071514c6", "ligne": 1597, "tableau": "p057-t173"}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-pensions", "documents": ["plf-2009-pap-pensions"], "id": "db0058fca34c5f20", "ligne": 1316, "page": 48, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-pensions", "documents": ["plf-2009-pap-pensions"], "id": "4b9b7d2129e65079", "ligne": 2072, "tableau": "p073-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-pensions", "documents": ["plf-2009-pap-pensions"], "id": "ad936a735fd974d0", "ligne": 1540, "tableau": "p055-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-pensions", "documents": ["plf-2009-pap-pensions"], "id": "756e7fc3b14c75fa", "ligne": 463, "texte": "### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-pensions", "documents": ["plf-2009-pap-pensions"], "id": "a1cc7154dbed0851", "ligne": 1103, "texte": "### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
+{"controle": "en-tete-repete", "tableau": "p021-t254"}
+{"controle": "en-tete-repete", "tableau": "p021-t429"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p022-t429"}
+{"controle": "en-tete-repete", "tableau": "p024-t236"}
+{"controle": "en-tete-repete", "tableau": "p034-t221"}
+{"controle": "en-tete-repete", "tableau": "p036-t126"}
+{"controle": "en-tete-repete", "tableau": "p043-t254"}
+{"controle": "en-tete-repete", "tableau": "p043-t438"}
+{"controle": "en-tete-repete", "tableau": "p044-t255"}
+{"controle": "en-tete-repete", "tableau": "p044-t438"}
+{"controle": "en-tete-repete", "tableau": "p046-t236"}
+{"controle": "en-tete-repete", "tableau": "p053-t221"}
+{"controle": "en-tete-repete", "tableau": "p054-t376"}
+{"controle": "en-tete-repete", "tableau": "p062-t254"}
+{"controle": "en-tete-repete", "tableau": "p062-t479"}
+{"controle": "en-tete-repete", "tableau": "p063-t255"}
+{"controle": "en-tete-repete", "tableau": "p063-t480"}
+{"controle": "en-tete-repete", "tableau": "p065-t236"}
+{"controle": "en-tete-repete", "tableau": "p072-t221"}
+{"controle": "montant-en-double", "tableau": "p057-t173"}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "suivi-cp-en-grille", "tableau": "p055-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p073-t173"}
+{"controle": "titre-ministre-colle", "page": 19}
+{"controle": "titre-ministre-colle", "page": 41}

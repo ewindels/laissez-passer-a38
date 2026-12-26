@@ -1,4 +1,16 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-developpement-agricole-et-rural", "documents": ["plf-2011-pap-developpement-agricole-et-rural"], "id": "527463739b1118e5", "ligne": 911, "tableau": "p044-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-developpement-agricole-et-rural", "documents": ["plf-2011-pap-developpement-agricole-et-rural"], "id": "fe5b3d20b7d5802e", "ligne": 459, "tableau": "p025-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-developpement-agricole-et-rural", "documents": ["plf-2011-pap-developpement-agricole-et-rural"], "id": "2b8fe0acd64ccd79", "ligne": 183, "texte": "### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-developpement-agricole-et-rural", "documents": ["plf-2011-pap-developpement-agricole-et-rural"], "id": "f020a1c39a733976", "ligne": 595, "texte": "### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ALIMENTATION, DE L’AGRICULTURE ET DE LA PÊCHE"}
+{"controle": "en-tete-repete", "tableau": "p016-t254"}
+{"controle": "en-tete-repete", "tableau": "p016-t384"}
+{"controle": "en-tete-repete", "tableau": "p017-t255"}
+{"controle": "en-tete-repete", "tableau": "p017-t385"}
+{"controle": "en-tete-repete", "tableau": "p019-t236"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p034-t254"}
+{"controle": "en-tete-repete", "tableau": "p034-t384"}
+{"controle": "en-tete-repete", "tableau": "p035-t255"}
+{"controle": "en-tete-repete", "tableau": "p035-t385"}
+{"controle": "en-tete-repete", "tableau": "p037-t236"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p025-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p044-t173"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 31}

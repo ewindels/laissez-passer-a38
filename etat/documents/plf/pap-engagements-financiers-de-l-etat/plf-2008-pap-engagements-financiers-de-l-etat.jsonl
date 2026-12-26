@@ -1,11 +1,48 @@
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "24c2a2c49b85fc43", "ligne": 1041, "page": 50, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "29a21e061726cc2a", "ligne": 1226, "page": 53, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "5854d89e367e13cf", "ligne": 3063, "page": 116, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "726a95f76bf56f92", "ligne": 1105, "page": 51, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "8db643b4db68c1ff", "ligne": 901, "page": 46, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "d3772775ca6fcc09", "ligne": 987, "page": 49, "paragraphes": 12}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "361352745ef7bb7d", "ligne": 3505, "tableau": "p133-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "5622d8f563064fc1", "ligne": 2121, "tableau": "p082-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "7bfc7dc387550a62", "ligne": 2982, "tableau": "p113-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "d80dc256a4833e0d", "ligne": 1494, "tableau": "p058-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2008-pap-engagements-financiers-de-l-etat", "documents": ["plf-2008-pap-engagements-financiers-de-l-etat"], "id": "f0ce0b84622d236c", "ligne": 3302, "texte": "#### MAJORATION DE RENTES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’EMPLOI"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p014-t254"}
+{"controle": "en-tete-repete", "tableau": "p014-t397"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p015-t397"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t397"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p041-t276"}
+{"controle": "en-tete-repete", "tableau": "p048-t221"}
+{"controle": "en-tete-repete", "tableau": "p066-t254"}
+{"controle": "en-tete-repete", "tableau": "p066-t537"}
+{"controle": "en-tete-repete", "tableau": "p067-t255"}
+{"controle": "en-tete-repete", "tableau": "p067-t517"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t517"}
+{"controle": "en-tete-repete", "tableau": "p070-t236"}
+{"controle": "en-tete-repete", "tableau": "p081-t221"}
+{"controle": "en-tete-repete", "tableau": "p095-t254"}
+{"controle": "en-tete-repete", "tableau": "p095-t392"}
+{"controle": "en-tete-repete", "tableau": "p096-t255"}
+{"controle": "en-tete-repete", "tableau": "p096-t393"}
+{"controle": "en-tete-repete", "tableau": "p097-t255"}
+{"controle": "en-tete-repete", "tableau": "p097-t393"}
+{"controle": "en-tete-repete", "tableau": "p099-t321"}
+{"controle": "en-tete-repete", "tableau": "p102-t321"}
+{"controle": "en-tete-repete", "tableau": "p103-t236"}
+{"controle": "en-tete-repete", "tableau": "p112-t221"}
+{"controle": "en-tete-repete", "tableau": "p125-t254"}
+{"controle": "en-tete-repete", "tableau": "p125-t380"}
+{"controle": "en-tete-repete", "tableau": "p126-t255"}
+{"controle": "en-tete-repete", "tableau": "p126-t380"}
+{"controle": "en-tete-repete", "tableau": "p127-t255"}
+{"controle": "en-tete-repete", "tableau": "p127-t380"}
+{"controle": "en-tete-repete", "tableau": "p129-t236"}
+{"controle": "en-tete-repete", "tableau": "p132-t221"}
+{"controle": "nombres-isoles", "page": 116}
+{"controle": "nombres-isoles", "page": 46}
+{"controle": "nombres-isoles", "page": 49}
+{"controle": "nombres-isoles", "page": 50}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 53}
+{"controle": "suivi-cp-en-grille", "tableau": "p058-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p082-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p113-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p133-t173"}
+{"controle": "titre-ministre-colle", "page": 123}

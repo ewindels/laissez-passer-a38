@@ -1,4 +1,7 @@
-{"cellule": "12 12", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-jaune-grand-plan-investissement", "documents": ["plf-2019-jaune-grand-plan-investissement"], "id": "315771e7b446a906", "ligne": 755, "tableau": "p031-t161"}
-{"cellule": "82 82", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-jaune-grand-plan-investissement", "documents": ["plf-2019-jaune-grand-plan-investissement"], "id": "4b7eead2aa805af0", "ligne": 513, "tableau": "p023-t161"}
-{"cellule": "50 50", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2019-jaune-grand-plan-investissement", "documents": ["plf-2019-jaune-grand-plan-investissement"], "id": "82ad9f5b464cf527", "ligne": 277, "tableau": "p015-t161"}
-{"cellule": "50 50", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-jaune-grand-plan-investissement", "documents": ["plf-2019-jaune-grand-plan-investissement"], "id": "e066e405c911ea9c", "ligne": 510, "tableau": "p023-t161"}
+{"controle": "chevron-seul", "tableau": "p028-t161"}
+{"controle": "chevron-seul", "tableau": "p029-t161"}
+{"controle": "chevron-seul", "tableau": "p036-t161"}
+{"controle": "chevron-seul", "tableau": "p039-t161"}
+{"controle": "montant-en-double", "tableau": "p015-t161"}
+{"controle": "montant-en-double", "tableau": "p023-t161"}
+{"controle": "montant-en-double", "tableau": "p031-t161"}

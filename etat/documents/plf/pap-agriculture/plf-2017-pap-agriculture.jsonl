@@ -1,3 +1,27 @@
-{"cellule": "918 354 327 918 354 327", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-agriculture", "documents": ["plf-2017-pap-agriculture"], "id": "2dcab559745eb5ff", "ligne": 1682, "tableau": "p057-t577"}
-{"cellule": "12 802 12 802", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2017-pap-agriculture", "documents": ["plf-2017-pap-agriculture"], "id": "5ac928a4398d1a0d", "ligne": 5134, "tableau": "p142-t130"}
-{"cellule": "918 354 327 918 354 327", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-agriculture", "documents": ["plf-2017-pap-agriculture"], "id": "7ddf087be619f909", "ligne": 1682, "tableau": "p057-t577"}
+{"controle": "chevron-seul", "tableau": "p074-t130"}
+{"controle": "chevron-seul", "tableau": "p081-t399"}
+{"controle": "chevron-seul", "tableau": "p188-t144"}
+{"controle": "en-tete-repete", "tableau": "p072-t394"}
+{"controle": "en-tete-repete", "tableau": "p072-t599"}
+{"controle": "en-tete-repete", "tableau": "p076-t490"}
+{"controle": "en-tete-repete", "tableau": "p077-t130"}
+{"controle": "en-tete-repete", "tableau": "p080-t256"}
+{"controle": "en-tete-repete", "tableau": "p080-t461"}
+{"controle": "en-tete-repete", "tableau": "p084-t266"}
+{"controle": "en-tete-repete", "tableau": "p084-t471"}
+{"controle": "en-tete-repete", "tableau": "p087-t593"}
+{"controle": "en-tete-repete", "tableau": "p088-t130"}
+{"controle": "en-tete-repete", "tableau": "p091-t168"}
+{"controle": "en-tete-repete", "tableau": "p091-t373"}
+{"controle": "en-tete-repete", "tableau": "p094-t280"}
+{"controle": "en-tete-repete", "tableau": "p094-t486"}
+{"controle": "en-tete-repete", "tableau": "p097-t550"}
+{"controle": "en-tete-repete", "tableau": "p098-t130"}
+{"controle": "en-tete-repete", "tableau": "p116-t457"}
+{"controle": "en-tete-repete", "tableau": "p140-t352"}
+{"controle": "en-tete-repete", "tableau": "p140-t558"}
+{"controle": "en-tete-repete", "tableau": "p161-t618"}
+{"controle": "en-tete-repete", "tableau": "p187-t168"}
+{"controle": "en-tete-repete", "tableau": "p187-t373"}
+{"controle": "montant-en-double", "tableau": "p057-t577"}
+{"controle": "montant-en-double", "tableau": "p142-t130"}

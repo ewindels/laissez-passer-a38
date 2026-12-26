@@ -1,11 +1,16 @@
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "0f45290b6c236f24", "ligne": 1286, "page": 59, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "26bb9e01e9297733", "ligne": 3648, "page": 201, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "4ac3e13f569b1e3a", "ligne": 1016, "page": 46, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "4b3a5d8bef7d7c13", "ligne": 620, "page": 30, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "5acc556e4a90a4eb", "ligne": 956, "page": 44, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "5b728ccae29619e8", "ligne": 3682, "page": 202, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "6a39bc41bd63e821", "ligne": 1190, "page": 54, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "7925af07e8723e92", "ligne": 2667, "page": 144, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "acc3f27125585524", "ligne": 692, "page": 32, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "b8c2a1cf6ab7f410", "ligne": 1342, "page": 61, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2025-imposition-patrimoine", "documents": ["cpo-2025-imposition-patrimoine"], "id": "fe3a805e8dceefcb", "ligne": 1618, "page": 74, "paragraphes": 4}
+{"controle": "chevron-seul", "tableau": "p049-t224"}
+{"controle": "chevron-seul", "tableau": "p225-t176"}
+{"controle": "en-tete-repete", "tableau": "p049-t224"}
+{"controle": "en-tete-repete", "tableau": "p191-t278"}
+{"controle": "en-tete-repete", "tableau": "p192-t212"}
+{"controle": "nombres-isoles", "page": 144}
+{"controle": "nombres-isoles", "page": 201}
+{"controle": "nombres-isoles", "page": 202}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 46}
+{"controle": "nombres-isoles", "page": 54}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 61}
+{"controle": "nombres-isoles", "page": 74}

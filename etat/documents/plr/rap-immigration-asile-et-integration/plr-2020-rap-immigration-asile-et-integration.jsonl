@@ -1,4 +1,6 @@
-{"cellule": "1 168 1 168", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-immigration-asile-et-integration", "documents": ["plr-2020-rap-immigration-asile-et-integration"], "id": "012e2ef5c3a8f9f5", "ligne": 3266, "tableau": "p088-t136"}
-{"cellule": "1 134 1 134", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-immigration-asile-et-integration", "documents": ["plr-2020-rap-immigration-asile-et-integration"], "id": "1ba3836075990048", "ligne": 3266, "tableau": "p088-t136"}
-{"cellule": "1 005 1 005", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-immigration-asile-et-integration", "documents": ["plr-2020-rap-immigration-asile-et-integration"], "id": "38652fe85e7b2445", "ligne": 1894, "tableau": "p054-t248"}
-{"cellule": "1 144 1 144", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-immigration-asile-et-integration", "documents": ["plr-2020-rap-immigration-asile-et-integration"], "id": "ad724b0df48711e5", "ligne": 3266, "tableau": "p088-t136"}
+{"controle": "en-tete-repete", "tableau": "p051-t496"}
+{"controle": "en-tete-repete", "tableau": "p052-t142"}
+{"controle": "en-tete-repete", "tableau": "p085-t205"}
+{"controle": "en-tete-repete", "tableau": "p085-t499"}
+{"controle": "montant-en-double", "tableau": "p054-t248"}
+{"controle": "montant-en-double", "tableau": "p088-t136"}

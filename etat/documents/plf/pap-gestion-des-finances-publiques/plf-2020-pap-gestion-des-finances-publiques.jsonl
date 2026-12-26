@@ -1,8 +1,21 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "d08168c57d5b7d32", "ligne": 1798, "texte": "Socle Exécution 2019 retraitée 4 652,02 Prévision Exécution 2019 hors CAS Pensions 4 712,35 Impact des mesures de transfert et de périmètre 2019-2020 1,06 Débasage de dépenses au profil atypique : -61"}
-{"cellule": "3,90 3,90", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "03c17372b12c1d5b", "ligne": 1925, "tableau": "p052-t602"}
-{"cellule": "2 677 646 288 2 158 275 429 2 156 0 82 677 554 641 1 638 1 11 970 185 518 400 674", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "0148c06f30fe4a01", "ligne": 1780, "tableau": "p048-t554"}
-{"cellule": "2 630 295 814 2 118 725 696 2 116 50 8 411 554 640 1 662 64 5 873 598 510 696 520", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "093f10e4a9eaa18e", "ligne": 1780, "tableau": "p048-t554"}
-{"cellule": "202 913 598 150 655 033 110 873 423 1 500 0 00 38 281 610 60 000 52 198 565", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "5fb982727b0d9666", "ligne": 4240, "tableau": "p109-t345"}
-{"cellule": "205 317 911 150 093 084 110 338 118 900 000 38 854 9 66 60 000 55 164 827", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "6a4a15bb7c3c0c73", "ligne": 4240, "tableau": "p109-t345"}
-{"cellule": "471 748 504 385 443 699 382 967 924 1 000 0 00 1 475 7 75 86 304 805", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "7e9e1a74d914a651", "ligne": 6387, "tableau": "p162-t364"}
-{"cellule": "480 042 688 392 111 363 389 613 485 1 000 00 0 1 497 87 8 87 931 325", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-pap-gestion-des-finances-publiques", "documents": ["plf-2020-pap-gestion-des-finances-publiques"], "id": "8128c205d0a60f2c", "ligne": 6387, "tableau": "p162-t364"}
+{"controle": "chevron-seul", "tableau": "p057-t214"}
+{"controle": "chevron-seul", "tableau": "p156-t566"}
+{"controle": "chevron-seul", "tableau": "p169-t214"}
+{"controle": "chevron-seul", "tableau": "p196-t214"}
+{"controle": "en-tete-repete", "tableau": "p007-t327"}
+{"controle": "en-tete-repete", "tableau": "p041-t425"}
+{"controle": "en-tete-repete", "tableau": "p047-t344"}
+{"controle": "en-tete-repete", "tableau": "p070-t531"}
+{"controle": "en-tete-repete", "tableau": "p073-t509"}
+{"controle": "en-tete-repete", "tableau": "p078-t124"}
+{"controle": "en-tete-repete", "tableau": "p080-t373"}
+{"controle": "en-tete-repete", "tableau": "p082-t124"}
+{"controle": "en-tete-repete", "tableau": "p111-t529"}
+{"controle": "en-tete-repete", "tableau": "p155-t425"}
+{"controle": "en-tete-repete", "tableau": "p160-t507"}
+{"controle": "en-tete-repete", "tableau": "p164-t563"}
+{"controle": "masse-salariale-en-texte", "page": 49}
+{"controle": "montant-en-double", "tableau": "p052-t602"}
+{"controle": "plusieurs-montants", "tableau": "p048-t554"}
+{"controle": "plusieurs-montants", "tableau": "p109-t345"}
+{"controle": "plusieurs-montants", "tableau": "p162-t364"}

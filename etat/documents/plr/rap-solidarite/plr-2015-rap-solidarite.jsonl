@@ -1,3 +1,9 @@
-{"codes": ["U+F0FC"], "controle": "caractere-prive", "doc": "plr-2015-rap-solidarite", "documents": ["plr-2015-rap-solidarite"], "id": "0183149553c87e4a", "ligne": 6478, "texte": " en services déconcentrés (0,41 M€ en AE et CP)"}
-{"codes": ["U+F0FC"], "controle": "caractere-prive", "doc": "plr-2015-rap-solidarite", "documents": ["plr-2015-rap-solidarite"], "id": "cd26d684b65834c1", "ligne": 6472, "texte": "Les dépenses d’intervention concernent les études et statistiques et le soutien à la recherche. Elles sont consacrées pour l’essentiel au financement de partenariats (IRDES – institut de recherche et "}
-{"cellule": "11 11", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2015-rap-solidarite", "documents": ["plr-2015-rap-solidarite"], "id": "364aaaebed80b35a", "ligne": 2046, "tableau": "p071-t571"}
+{"controle": "caractere-prive", "page": 196}
+{"controle": "chevron-seul", "tableau": "p194-t435"}
+{"controle": "en-tete-repete", "tableau": "p074-t154"}
+{"controle": "en-tete-repete", "tableau": "p074-t357"}
+{"controle": "en-tete-repete", "tableau": "p174-t174"}
+{"controle": "en-tete-repete", "tableau": "p175-t148"}
+{"controle": "en-tete-repete", "tableau": "p207-t252"}
+{"controle": "en-tete-repete", "tableau": "p207-t455"}
+{"controle": "montant-en-double", "tableau": "p071-t571"}

@@ -1,6 +1,10 @@
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva-rp4", "documents": ["cpo-2015-tva-rp4"], "id": "12ef3528064c8b8a", "ligne": 1076, "page": 51, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva-rp4", "documents": ["cpo-2015-tva-rp4"], "id": "55c2245f66680f5f", "ligne": 1352, "page": 61, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva-rp4", "documents": ["cpo-2015-tva-rp4"], "id": "5fcf6bab7516ac6c", "ligne": 1702, "page": 74, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva-rp4", "documents": ["cpo-2015-tva-rp4"], "id": "6d62cba793727c9e", "ligne": 2326, "page": 97, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva-rp4", "documents": ["cpo-2015-tva-rp4"], "id": "aaad6ebdd1c8ad1d", "ligne": 2148, "page": 89, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cpo-2015-tva-rp4", "documents": ["cpo-2015-tva-rp4"], "id": "f1ff431547f10ba8", "ligne": 2048, "page": 86, "paragraphes": 10}
+{"controle": "chevron-seul", "tableau": "p040-t109"}
+{"controle": "chevron-seul", "tableau": "p083-t420"}
+{"controle": "chevron-seul", "tableau": "p101-t085"}
+{"controle": "en-tete-repete", "tableau": "p080-t089"}
+{"controle": "nombres-isoles", "page": 51}
+{"controle": "nombres-isoles", "page": 61}
+{"controle": "nombres-isoles", "page": 74}
+{"controle": "nombres-isoles", "page": 86}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "nombres-isoles", "page": 97}

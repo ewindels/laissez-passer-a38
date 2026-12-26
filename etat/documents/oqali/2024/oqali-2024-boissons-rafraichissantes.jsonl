@@ -1,76 +1,211 @@
-{"cellule": "0,10 0,10", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "028123594d0b7e8e", "ligne": 8119, "tableau": "p191-t076"}
-{"cellule": "0,05 0,05", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "033b52aaa5f565d4", "ligne": 8082, "tableau": "p190-t076"}
-{"cellule": "-0,01 -0,01", "colonne": 3, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "03fbb39f535daf71", "ligne": 7887, "tableau": "p187-t076"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "10e134d3aa9338ff", "ligne": 7962, "tableau": "p188-t076"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "18bbda780407c142", "ligne": 7907, "tableau": "p187-t076"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "1ac5cc699abf2f1a", "ligne": 7962, "tableau": "p188-t076"}
-{"cellule": "0,02 0,02", "colonne": 8, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "1e184f6b69ab6cde", "ligne": 7758, "tableau": "p184-t327"}
-{"cellule": "0,04 0,04", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "20f9281cec1da89f", "ligne": 7848, "tableau": "p186-t076"}
-{"cellule": "0,01 0,01", "colonne": 12, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "220494ad0c519ebc", "ligne": 7887, "tableau": "p187-t076"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "2808a7aae2cafae8", "ligne": 7779, "tableau": "p185-t076"}
-{"cellule": "0,00 0,00", "colonne": 8, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "299bd9a47ee70b45", "ligne": 7947, "tableau": "p188-t076"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "315a5731937e7abc", "ligne": 7773, "tableau": "p185-t076"}
-{"cellule": "25 25", "colonne": 12, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "35cbca25e21922a4", "ligne": 6308, "tableau": "p164-t344"}
-{"cellule": "10,4 10,4", "colonne": 10, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "38117ce0e5d03d43", "ligne": 1697, "tableau": "p052-t208"}
-{"cellule": "13 13", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "388c1fb05ecaf2d8", "ligne": 1697, "tableau": "p052-t208"}
-{"cellule": "0,00 0,00", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "3ab11a79e719bbb9", "ligne": 7947, "tableau": "p188-t076"}
-{"cellule": "0,02 0,02", "colonne": 7, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "3cad6acccceaae41", "ligne": 7758, "tableau": "p184-t327"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "4e6ef5b818bbd839", "ligne": 7791, "tableau": "p185-t076"}
-{"cellule": "0,05 0,05", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "583c4886a30a0572", "ligne": 3695, "tableau": "p106-t178"}
-{"cellule": "0,03 0,03", "colonne": 7, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "5f74e2efc4b4995e", "ligne": 8231, "tableau": "p193-t076"}
-{"cellule": "0,01 0,01", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "60f16286a08547cb", "ligne": 7758, "tableau": "p184-t327"}
-{"cellule": "0,01 0,01", "colonne": 12, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "624297c90cde2873", "ligne": 7944, "tableau": "p188-t076"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "66779470a8103f13", "ligne": 7791, "tableau": "p185-t076"}
-{"cellule": "0,04 0,04", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "675a2566ec0fce0c", "ligne": 8068, "tableau": "p190-t076"}
-{"cellule": "35 35", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "6976c17eea60a32f", "ligne": 7758, "tableau": "p184-t327"}
-{"cellule": "0,02 0,02", "colonne": 10, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "7007797c2e69c2b5", "ligne": 7758, "tableau": "p184-t327"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "770d3ade4b4e37ab", "ligne": 7964, "tableau": "p188-t076"}
-{"cellule": "0,08 0,08", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "7b1060cefc5ed5c0", "ligne": 3672, "tableau": "p105-t220"}
-{"cellule": "0,02 0,02", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "7cfa5da0da9aae35", "ligne": 7850, "tableau": "p186-t076"}
-{"cellule": "0,03 0,03", "colonne": 8, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "901511ccf9bb290b", "ligne": 7905, "tableau": "p187-t076"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "9510e3d32b7128ed", "ligne": 7907, "tableau": "p187-t076"}
-{"cellule": "0,01 0,01", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "9b2bb2f389b4242f", "ligne": 7793, "tableau": "p185-t076"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "9fefcfb6f67a2ef4", "ligne": 7793, "tableau": "p185-t076"}
-{"cellule": "0,08 0,08", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "a154640b0f77ddca", "ligne": 4102, "tableau": "p117-t096"}
-{"cellule": "0,03 0,03", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "a5675d8ccc61650d", "ligne": 3695, "tableau": "p106-t178"}
-{"cellule": "0,14 0,14", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "a7c4d943900767ab", "ligne": 3832, "tableau": "p109-t210"}
-{"cellule": "0,05 0,05", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "b675cd9a3e9edb89", "ligne": 7905, "tableau": "p187-t076"}
-{"cellule": "0,02 0,02", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "ce33d4ce217f43d6", "ligne": 7850, "tableau": "p186-t076"}
-{"cellule": "0,06 0,06", "colonne": 15, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "e095f4f473494459", "ligne": 8122, "tableau": "p191-t076"}
-{"cellule": "0,01 0,01", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "e27de80adfecee66", "ligne": 7887, "tableau": "p187-t076"}
-{"cellule": "-0,07 -0,07", "colonne": 5, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "e3197ea28109f74e", "ligne": 7791, "tableau": "p185-t076"}
-{"cellule": "-0,01 -0,01", "colonne": 2, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "e345106fdcdcd190", "ligne": 7758, "tableau": "p184-t327"}
-{"cellule": "0,10 0,10", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "e4a4de497b0b2ac1", "ligne": 3858, "tableau": "p110-t208"}
-{"cellule": "25 25", "colonne": 13, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "ea201a3086f2a910", "ligne": 6003, "tableau": "p159-t282"}
-{"cellule": "13 13", "colonne": 10, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "ebaff9e242eb6ef7", "ligne": 1764, "tableau": "p054-t210"}
-{"cellule": "0,10 0,10", "colonne": 20, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "ef25a66d6d72e9d3", "ligne": 5962, "tableau": "p158-t072"}
-{"cellule": "25 25", "colonne": 10, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "f44bac3c478c9821", "ligne": 2383, "tableau": "p069-t210"}
-{"cellule": "0,09 0,09", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "fcd97f18ffd86f3a", "ligne": 3695, "tableau": "p106-t178"}
-{"cellule": "0,01 0,01", "colonne": 21, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "fe60c7b4d30f095a", "ligne": 5962, "tableau": "p158-t072"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "ff1eda17283f7904", "ligne": 7964, "tableau": "p188-t076"}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "0336f0cc96d860a7", "ligne": 3129, "page": 89, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "178021ee6c1bd622", "ligne": 4340, "page": 126, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "19288d290fc2d797", "ligne": 3718, "page": 107, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "25e7fc6ac15b700c", "ligne": 5081, "page": 139, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "497522af9d5311a6", "ligne": 4765, "page": 133, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "4ae8c1eee0ae0f7a", "ligne": 4454, "page": 128, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "4ce22b73fe242a1a", "ligne": 4710, "page": 132, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "550c01d756883f79", "ligne": 4554, "page": 129, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "720999e4d1d79ab0", "ligne": 1276, "page": 40, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "73e82f20937a56cf", "ligne": 1814, "page": 56, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "75312d1116a9b931", "ligne": 2018, "page": 61, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "7d5555b032812229", "ligne": 2761, "page": 79, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "83089eba4f97bb7e", "ligne": 2150, "page": 64, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "867378c2f8a349d7", "ligne": 682, "page": 25, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "a885cf72fa4fdadd", "ligne": 4658, "page": 131, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "a8f2db085f8a12fa", "ligne": 1154, "page": 37, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "acd35f6746369211", "ligne": 4243, "page": 124, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "bf5015a9ab0f4fab", "ligne": 5136, "page": 140, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "c59957b2cc780d44", "ligne": 4920, "page": 136, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "c66c2f242d2b1bde", "ligne": 5010, "page": 138, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "d5f4d5b8bc6c55f1", "ligne": 1093, "page": 36, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "ddbea43f9a3d4bd4", "ligne": 4879, "page": 135, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "eaafd756d719c9cf", "ligne": 4601, "page": 130, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "eb707dda836f31ad", "ligne": 5384, "page": 150, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "eeeebe112527f6ee", "ligne": 2282, "page": 67, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "oqali-2024-boissons-rafraichissantes", "documents": ["oqali-2024-boissons-rafraichissantes"], "id": "f61d03d214af2563", "ligne": 2479, "page": 72, "paragraphes": 9}
+{"controle": "chevron-seul", "tableau": "p018-t160"}
+{"controle": "chevron-seul", "tableau": "p025-t122"}
+{"controle": "chevron-seul", "tableau": "p026-t148"}
+{"controle": "chevron-seul", "tableau": "p027-t137"}
+{"controle": "chevron-seul", "tableau": "p037-t350"}
+{"controle": "chevron-seul", "tableau": "p051-t208"}
+{"controle": "chevron-seul", "tableau": "p054-t210"}
+{"controle": "chevron-seul", "tableau": "p060-t178"}
+{"controle": "chevron-seul", "tableau": "p063-t180"}
+{"controle": "chevron-seul", "tableau": "p066-t192"}
+{"controle": "chevron-seul", "tableau": "p069-t210"}
+{"controle": "chevron-seul", "tableau": "p074-t180"}
+{"controle": "chevron-seul", "tableau": "p077-t222"}
+{"controle": "chevron-seul", "tableau": "p081-t210"}
+{"controle": "chevron-seul", "tableau": "p082-t208"}
+{"controle": "chevron-seul", "tableau": "p087-t397"}
+{"controle": "chevron-seul", "tableau": "p088-t190"}
+{"controle": "chevron-seul", "tableau": "p091-t214"}
+{"controle": "chevron-seul", "tableau": "p096-t180"}
+{"controle": "chevron-seul", "tableau": "p102-t325"}
+{"controle": "chevron-seul", "tableau": "p105-t220"}
+{"controle": "chevron-seul", "tableau": "p106-t178"}
+{"controle": "chevron-seul", "tableau": "p109-t210"}
+{"controle": "chevron-seul", "tableau": "p110-t208"}
+{"controle": "chevron-seul", "tableau": "p117-t096"}
+{"controle": "chevron-seul", "tableau": "p124-t400"}
+{"controle": "chevron-seul", "tableau": "p126-t224"}
+{"controle": "chevron-seul", "tableau": "p159-t282"}
+{"controle": "chevron-seul", "tableau": "p159-t504"}
+{"controle": "chevron-seul", "tableau": "p160-t072"}
+{"controle": "chevron-seul", "tableau": "p160-t294"}
+{"controle": "chevron-seul", "tableau": "p160-t517"}
+{"controle": "chevron-seul", "tableau": "p161-t072"}
+{"controle": "chevron-seul", "tableau": "p161-t294"}
+{"controle": "chevron-seul", "tableau": "p161-t517"}
+{"controle": "chevron-seul", "tableau": "p162-t072"}
+{"controle": "chevron-seul", "tableau": "p162-t294"}
+{"controle": "chevron-seul", "tableau": "p162-t517"}
+{"controle": "chevron-seul", "tableau": "p163-t072"}
+{"controle": "chevron-seul", "tableau": "p163-t294"}
+{"controle": "chevron-seul", "tableau": "p163-t517"}
+{"controle": "chevron-seul", "tableau": "p164-t344"}
+{"controle": "chevron-seul", "tableau": "p165-t498"}
+{"controle": "chevron-seul", "tableau": "p166-t285"}
+{"controle": "chevron-seul", "tableau": "p166-t498"}
+{"controle": "chevron-seul", "tableau": "p168-t498"}
+{"controle": "chevron-seul", "tableau": "p171-t498"}
+{"controle": "chevron-seul", "tableau": "p173-t285"}
+{"controle": "chevron-seul", "tableau": "p174-t370"}
+{"controle": "chevron-seul", "tableau": "p175-t312"}
+{"controle": "chevron-seul", "tableau": "p175-t552"}
+{"controle": "chevron-seul", "tableau": "p176-t494"}
+{"controle": "chevron-seul", "tableau": "p177-t494"}
+{"controle": "chevron-seul", "tableau": "p178-t494"}
+{"controle": "chevron-seul", "tableau": "p179-t494"}
+{"controle": "chevron-seul", "tableau": "p180-t494"}
+{"controle": "chevron-seul", "tableau": "p181-t494"}
+{"controle": "chevron-seul", "tableau": "p182-t494"}
+{"controle": "chevron-seul", "tableau": "p183-t494"}
+{"controle": "chevron-seul", "tableau": "p184-t327"}
+{"controle": "chevron-seul", "tableau": "p185-t076"}
+{"controle": "chevron-seul", "tableau": "p185-t528"}
+{"controle": "chevron-seul", "tableau": "p186-t076"}
+{"controle": "chevron-seul", "tableau": "p186-t528"}
+{"controle": "chevron-seul", "tableau": "p187-t076"}
+{"controle": "chevron-seul", "tableau": "p187-t528"}
+{"controle": "chevron-seul", "tableau": "p188-t076"}
+{"controle": "chevron-seul", "tableau": "p188-t528"}
+{"controle": "chevron-seul", "tableau": "p189-t076"}
+{"controle": "chevron-seul", "tableau": "p189-t528"}
+{"controle": "chevron-seul", "tableau": "p190-t076"}
+{"controle": "chevron-seul", "tableau": "p190-t528"}
+{"controle": "chevron-seul", "tableau": "p191-t076"}
+{"controle": "chevron-seul", "tableau": "p192-t076"}
+{"controle": "chevron-seul", "tableau": "p193-t076"}
+{"controle": "en-tete-repete", "tableau": "p018-t160"}
+{"controle": "en-tete-repete", "tableau": "p022-t194"}
+{"controle": "en-tete-repete", "tableau": "p026-t148"}
+{"controle": "en-tete-repete", "tableau": "p029-t204"}
+{"controle": "en-tete-repete", "tableau": "p035-t115"}
+{"controle": "en-tete-repete", "tableau": "p051-t208"}
+{"controle": "en-tete-repete", "tableau": "p052-t208"}
+{"controle": "en-tete-repete", "tableau": "p053-t323-x439"}
+{"controle": "en-tete-repete", "tableau": "p054-t210"}
+{"controle": "en-tete-repete", "tableau": "p058-t207"}
+{"controle": "en-tete-repete", "tableau": "p059-t210"}
+{"controle": "en-tete-repete", "tableau": "p060-t178"}
+{"controle": "en-tete-repete", "tableau": "p063-t180"}
+{"controle": "en-tete-repete", "tableau": "p066-t192"}
+{"controle": "en-tete-repete", "tableau": "p068-t323-x439"}
+{"controle": "en-tete-repete", "tableau": "p069-t210"}
+{"controle": "en-tete-repete", "tableau": "p070-t323-x439"}
+{"controle": "en-tete-repete", "tableau": "p071-t180"}
+{"controle": "en-tete-repete", "tableau": "p074-t180"}
+{"controle": "en-tete-repete", "tableau": "p076-t210"}
+{"controle": "en-tete-repete", "tableau": "p077-t222"}
+{"controle": "en-tete-repete", "tableau": "p081-t210"}
+{"controle": "en-tete-repete", "tableau": "p082-t208"}
+{"controle": "en-tete-repete", "tableau": "p085-t108"}
+{"controle": "en-tete-repete", "tableau": "p087-t397"}
+{"controle": "en-tete-repete", "tableau": "p088-t190"}
+{"controle": "en-tete-repete", "tableau": "p091-t214"}
+{"controle": "en-tete-repete", "tableau": "p093-t108"}
+{"controle": "en-tete-repete", "tableau": "p096-t180"}
+{"controle": "en-tete-repete", "tableau": "p098-t214"}
+{"controle": "en-tete-repete", "tableau": "p100-t108"}
+{"controle": "en-tete-repete", "tableau": "p102-t325"}
+{"controle": "en-tete-repete", "tableau": "p105-t220"}
+{"controle": "en-tete-repete", "tableau": "p106-t178"}
+{"controle": "en-tete-repete", "tableau": "p109-t210"}
+{"controle": "en-tete-repete", "tableau": "p110-t208"}
+{"controle": "en-tete-repete", "tableau": "p112-t096"}
+{"controle": "en-tete-repete", "tableau": "p117-t096"}
+{"controle": "en-tete-repete", "tableau": "p151-t119"}
+{"controle": "en-tete-repete", "tableau": "p154-t072"}
+{"controle": "en-tete-repete", "tableau": "p156-t072"}
+{"controle": "en-tete-repete", "tableau": "p157-t072"}
+{"controle": "en-tete-repete", "tableau": "p158-t072"}
+{"controle": "en-tete-repete", "tableau": "p159-t282"}
+{"controle": "en-tete-repete", "tableau": "p159-t504"}
+{"controle": "en-tete-repete", "tableau": "p160-t072"}
+{"controle": "en-tete-repete", "tableau": "p160-t294"}
+{"controle": "en-tete-repete", "tableau": "p160-t517"}
+{"controle": "en-tete-repete", "tableau": "p161-t072"}
+{"controle": "en-tete-repete", "tableau": "p161-t294"}
+{"controle": "en-tete-repete", "tableau": "p161-t517"}
+{"controle": "en-tete-repete", "tableau": "p162-t072"}
+{"controle": "en-tete-repete", "tableau": "p162-t294"}
+{"controle": "en-tete-repete", "tableau": "p162-t517"}
+{"controle": "en-tete-repete", "tableau": "p163-t072"}
+{"controle": "en-tete-repete", "tableau": "p163-t294"}
+{"controle": "en-tete-repete", "tableau": "p163-t517"}
+{"controle": "en-tete-repete", "tableau": "p164-t344"}
+{"controle": "en-tete-repete", "tableau": "p165-t498"}
+{"controle": "en-tete-repete", "tableau": "p166-t285"}
+{"controle": "en-tete-repete", "tableau": "p166-t498"}
+{"controle": "en-tete-repete", "tableau": "p168-t498"}
+{"controle": "en-tete-repete", "tableau": "p171-t498"}
+{"controle": "en-tete-repete", "tableau": "p173-t285"}
+{"controle": "en-tete-repete", "tableau": "p174-t370"}
+{"controle": "en-tete-repete", "tableau": "p175-t312"}
+{"controle": "en-tete-repete", "tableau": "p175-t552"}
+{"controle": "en-tete-repete", "tableau": "p176-t494"}
+{"controle": "en-tete-repete", "tableau": "p177-t494"}
+{"controle": "en-tete-repete", "tableau": "p178-t494"}
+{"controle": "en-tete-repete", "tableau": "p179-t494"}
+{"controle": "en-tete-repete", "tableau": "p180-t494"}
+{"controle": "en-tete-repete", "tableau": "p181-t494"}
+{"controle": "en-tete-repete", "tableau": "p182-t494"}
+{"controle": "en-tete-repete", "tableau": "p183-t494"}
+{"controle": "en-tete-repete", "tableau": "p184-t327"}
+{"controle": "en-tete-repete", "tableau": "p185-t076"}
+{"controle": "en-tete-repete", "tableau": "p185-t528"}
+{"controle": "en-tete-repete", "tableau": "p186-t076"}
+{"controle": "en-tete-repete", "tableau": "p186-t528"}
+{"controle": "en-tete-repete", "tableau": "p187-t076"}
+{"controle": "en-tete-repete", "tableau": "p187-t528"}
+{"controle": "en-tete-repete", "tableau": "p188-t076"}
+{"controle": "en-tete-repete", "tableau": "p188-t528"}
+{"controle": "en-tete-repete", "tableau": "p189-t076"}
+{"controle": "en-tete-repete", "tableau": "p189-t528"}
+{"controle": "en-tete-repete", "tableau": "p190-t076"}
+{"controle": "en-tete-repete", "tableau": "p190-t528"}
+{"controle": "en-tete-repete", "tableau": "p191-t076"}
+{"controle": "en-tete-repete", "tableau": "p192-t076"}
+{"controle": "en-tete-repete", "tableau": "p193-t076"}
+{"controle": "montant-en-double", "tableau": "p052-t208"}
+{"controle": "montant-en-double", "tableau": "p054-t210"}
+{"controle": "montant-en-double", "tableau": "p069-t210"}
+{"controle": "montant-en-double", "tableau": "p105-t220"}
+{"controle": "montant-en-double", "tableau": "p106-t178"}
+{"controle": "montant-en-double", "tableau": "p109-t210"}
+{"controle": "montant-en-double", "tableau": "p110-t208"}
+{"controle": "montant-en-double", "tableau": "p117-t096"}
+{"controle": "montant-en-double", "tableau": "p158-t072"}
+{"controle": "montant-en-double", "tableau": "p159-t282"}
+{"controle": "montant-en-double", "tableau": "p164-t344"}
+{"controle": "montant-en-double", "tableau": "p184-t327"}
+{"controle": "montant-en-double", "tableau": "p185-t076"}
+{"controle": "montant-en-double", "tableau": "p186-t076"}
+{"controle": "montant-en-double", "tableau": "p187-t076"}
+{"controle": "montant-en-double", "tableau": "p188-t076"}
+{"controle": "montant-en-double", "tableau": "p190-t076"}
+{"controle": "montant-en-double", "tableau": "p191-t076"}
+{"controle": "montant-en-double", "tableau": "p193-t076"}
+{"controle": "nombres-isoles", "page": 107}
+{"controle": "nombres-isoles", "page": 124}
+{"controle": "nombres-isoles", "page": 126}
+{"controle": "nombres-isoles", "page": 128}
+{"controle": "nombres-isoles", "page": 129}
+{"controle": "nombres-isoles", "page": 130}
+{"controle": "nombres-isoles", "page": 131}
+{"controle": "nombres-isoles", "page": 132}
+{"controle": "nombres-isoles", "page": 133}
+{"controle": "nombres-isoles", "page": 135}
+{"controle": "nombres-isoles", "page": 136}
+{"controle": "nombres-isoles", "page": 138}
+{"controle": "nombres-isoles", "page": 139}
+{"controle": "nombres-isoles", "page": 140}
+{"controle": "nombres-isoles", "page": 150}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "nombres-isoles", "page": 56}
+{"controle": "nombres-isoles", "page": 61}
+{"controle": "nombres-isoles", "page": 64}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "nombres-isoles", "page": 79}
+{"controle": "nombres-isoles", "page": 89}

@@ -1,3 +1,16 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2023-pap-cohesion-des-territoires", "documents": ["plf-2023-pap-cohesion-des-territoires"], "id": "21a65d42ca7982b3", "ligne": 6096, "texte": "Socle Exécution 2022 retraitée 13,80"}
-{"cellule": "28 28", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-cohesion-des-territoires", "documents": ["plf-2023-pap-cohesion-des-territoires"], "id": "b6f746b9081ec80c", "ligne": 4276, "tableau": "p133-t539"}
-{"cellule": "29 29", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-cohesion-des-territoires", "documents": ["plf-2023-pap-cohesion-des-territoires"], "id": "db1f04fe6b6b261a", "ligne": 4276, "tableau": "p133-t539"}
+{"controle": "chevron-seul", "tableau": "p217-t194"}
+{"controle": "en-tete-repete", "tableau": "p032-t425"}
+{"controle": "en-tete-repete", "tableau": "p032-t601"}
+{"controle": "en-tete-repete", "tableau": "p056-t425"}
+{"controle": "en-tete-repete", "tableau": "p091-t425"}
+{"controle": "en-tete-repete", "tableau": "p097-t150"}
+{"controle": "en-tete-repete", "tableau": "p097-t396"}
+{"controle": "en-tete-repete", "tableau": "p098-t150"}
+{"controle": "en-tete-repete", "tableau": "p149-t425"}
+{"controle": "en-tete-repete", "tableau": "p151-t374"}
+{"controle": "en-tete-repete", "tableau": "p152-t436"}
+{"controle": "en-tete-repete", "tableau": "p184-t425"}
+{"controle": "en-tete-repete", "tableau": "p184-t679"}
+{"controle": "en-tete-repete", "tableau": "p186-t150"}
+{"controle": "masse-salariale-en-texte", "page": 189}
+{"controle": "montant-en-double", "tableau": "p133-t539"}

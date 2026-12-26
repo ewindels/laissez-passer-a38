@@ -1,8 +1,21 @@
-{"cellule": "147 349 391 147 349 391", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "341cbf50f82c47ee", "ligne": 552, "tableau": "p024-t358-x292"}
-{"cellule": "1 123 200 358 1 123 200 358", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "392700133fc3c2d0", "ligne": 546, "tableau": "p024-t358"}
-{"cellule": "1 841 875 562 1 841 875 562", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "5b84d7115237a0fc", "ligne": 546, "tableau": "p024-t358"}
-{"cellule": "718 675 204 718 675 204", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "5ced61a99e09c772", "ligne": 546, "tableau": "p024-t358"}
-{"cellule": "147 349 391 147 349 391", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "93d963689246c8a1", "ligne": 552, "tableau": "p024-t358-x292"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "b280f91814a76d81", "ligne": 896, "tableau": "p040-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "fe42f9687acb3866", "ligne": 1194, "tableau": "p051-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-prets-a-des-etats-etrangers", "documents": ["plr-2009-rap-prets-a-des-etats-etrangers"], "id": "8b28ca79666ad34e", "ligne": 611, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t453"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t416"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p031-t254"}
+{"controle": "en-tete-repete", "tableau": "p031-t461"}
+{"controle": "en-tete-repete", "tableau": "p032-t255"}
+{"controle": "en-tete-repete", "tableau": "p032-t424"}
+{"controle": "en-tete-repete", "tableau": "p035-t236"}
+{"controle": "en-tete-repete", "tableau": "p045-t254"}
+{"controle": "en-tete-repete", "tableau": "p045-t453"}
+{"controle": "en-tete-repete", "tableau": "p046-t255"}
+{"controle": "en-tete-repete", "tableau": "p046-t416"}
+{"controle": "en-tete-repete", "tableau": "p048-t236"}
+{"controle": "en-tete-repete", "tableau": "p050-t052"}
+{"controle": "montant-en-double", "tableau": "p024-t358"}
+{"controle": "montant-en-double", "tableau": "p024-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p040-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p051-t184"}
+{"controle": "titre-ministre-colle", "page": 29}

@@ -1,6 +1,17 @@
-{"controle": "nombres-isoles", "doc": "plf-2007-pap-remboursements-et-degrevements", "documents": ["plf-2007-pap-remboursements-et-degrevements"], "id": "5e0b74ae8669e6c2", "ligne": 537, "page": 30, "paragraphes": 24}
-{"controle": "nombres-isoles", "doc": "plf-2007-pap-remboursements-et-degrevements", "documents": ["plf-2007-pap-remboursements-et-degrevements"], "id": "921fc30b728425b6", "ligne": 701, "page": 33, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2007-pap-remboursements-et-degrevements", "documents": ["plf-2007-pap-remboursements-et-degrevements"], "id": "9721ac51055412a1", "ligne": 645, "page": 32, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2007-pap-remboursements-et-degrevements", "documents": ["plf-2007-pap-remboursements-et-degrevements"], "id": "ee36d45772060454", "ligne": 372, "page": 24, "paragraphes": 3}
-{"controle": "titre-ministre-colle", "doc": "plf-2007-pap-remboursements-et-degrevements", "documents": ["plf-2007-pap-remboursements-et-degrevements"], "id": "7c37039a609c8341", "ligne": 132, "texte": "## REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2007-pap-remboursements-et-degrevements", "documents": ["plf-2007-pap-remboursements-et-degrevements"], "id": "828e73389fa37abd", "ligne": 787, "texte": "## REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p027-t221"}
+{"controle": "en-tete-repete", "tableau": "p008-t182"}
+{"controle": "en-tete-repete", "tableau": "p009-t170"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p017-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p027-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t255"}
+{"controle": "en-tete-repete", "tableau": "p040-t255"}
+{"controle": "en-tete-repete", "tableau": "p042-t236"}
+{"controle": "en-tete-repete", "tableau": "p050-t221"}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 37}

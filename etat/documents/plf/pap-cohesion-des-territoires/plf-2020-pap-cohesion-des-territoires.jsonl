@@ -1,3 +1,21 @@
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-cohesion-des-territoires", "documents": ["plf-2020-pap-cohesion-des-territoires"], "id": "6597352c04c92fa0", "ligne": 4837, "texte": "Socle Exécution 2019 retraitée 0,00 Prévision Exécution 2019 hors CAS Pensions 0,00 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : 0,00 - GIPA"}
-{"controle": "masse-salariale-en-texte", "doc": "plf-2020-pap-cohesion-des-territoires", "documents": ["plf-2020-pap-cohesion-des-territoires"], "id": "ab80eaebd88fa756", "ligne": 7224, "texte": "Socle Exécution 2019 retraitée 14,20 Prévision Exécution 2019 hors CAS Pensions 14,20 Impact des mesures de transfert et de périmètre 2019-2020 0,00 Débasage de dépenses au profil atypique : 0,00 - GI"}
-{"cellule": "5 890 316 5 890 316", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2020-pap-cohesion-des-territoires", "documents": ["plf-2020-pap-cohesion-des-territoires"], "id": "3bcda0295d038535", "ligne": 4821, "tableau": "p154-t136"}
+{"controle": "chevron-seul", "tableau": "p064-t372"}
+{"controle": "chevron-seul", "tableau": "p223-t256"}
+{"controle": "en-tete-repete", "tableau": "p007-t327"}
+{"controle": "en-tete-repete", "tableau": "p033-t425"}
+{"controle": "en-tete-repete", "tableau": "p033-t609"}
+{"controle": "en-tete-repete", "tableau": "p059-t425"}
+{"controle": "en-tete-repete", "tableau": "p059-t601"}
+{"controle": "en-tete-repete", "tableau": "p060-t150"}
+{"controle": "en-tete-repete", "tableau": "p092-t425"}
+{"controle": "en-tete-repete", "tableau": "p098-t342"}
+{"controle": "en-tete-repete", "tableau": "p099-t165"}
+{"controle": "en-tete-repete", "tableau": "p099-t559"}
+{"controle": "en-tete-repete", "tableau": "p145-t425"}
+{"controle": "en-tete-repete", "tableau": "p147-t638"}
+{"controle": "en-tete-repete", "tableau": "p149-t179"}
+{"controle": "en-tete-repete", "tableau": "p213-t425"}
+{"controle": "en-tete-repete", "tableau": "p214-t150"}
+{"controle": "en-tete-repete", "tableau": "p215-t568"}
+{"controle": "masse-salariale-en-texte", "page": 155}
+{"controle": "masse-salariale-en-texte", "page": 222}
+{"controle": "montant-en-double", "tableau": "p154-t136"}

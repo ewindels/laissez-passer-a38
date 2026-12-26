@@ -1,7 +1,9 @@
-{"cellule": "Total des CP prévus en LFI 1 072 843 481 378 693 073 311", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "6216a3f68bfc675b", "ligne": 2784, "tableau": "p079-t602"}
-{"cellule": "Total des AE consommées 13 659 832 2 235 460 875 052 877", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "75f6a65dbaeb4e5d", "ligne": 2820, "tableau": "p080-t410"}
-{"cellule": "Total des AE prévues en LFI 1 089 101 2 421 301 855 266 526", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "77b25b18a477d781", "ligne": 2819, "tableau": "p080-t410"}
-{"cellule": "Total des CP consommés 10 826 740 8 603 053 660 866 522", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "901b2d15c2fd0e3d", "ligne": 2788, "tableau": "p079-t602"}
-{"cellule": "Total des CP consommés 164 620 489 73 286 242 14 790 687 1 419 556 327 711 204", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "a97e6fee2eaadb8a", "ligne": 666, "tableau": "p023-t471"}
-{"cellule": "Total des CP prévus en LFI 1 089 101 481 378 601 704 192", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "aea0eb1f63581837", "ligne": 2849, "tableau": "p081-t164"}
-{"cellule": "Total des CP consommés 12 448 374 11 525 548 674 962 014", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-outre-mer", "documents": ["plr-2022-rap-outre-mer"], "id": "d4151798ba7aea43", "ligne": 2850, "tableau": "p081-t164"}
+{"controle": "chevron-seul", "tableau": "p137-t431"}
+{"controle": "en-tete-repete", "tableau": "p037-t412"}
+{"controle": "en-tete-repete", "tableau": "p068-t495"}
+{"controle": "en-tete-repete", "tableau": "p069-t141"}
+{"controle": "en-tete-repete", "tableau": "p141-t714"}
+{"controle": "plusieurs-montants", "tableau": "p023-t471"}
+{"controle": "plusieurs-montants", "tableau": "p079-t602"}
+{"controle": "plusieurs-montants", "tableau": "p080-t410"}
+{"controle": "plusieurs-montants", "tableau": "p081-t164"}

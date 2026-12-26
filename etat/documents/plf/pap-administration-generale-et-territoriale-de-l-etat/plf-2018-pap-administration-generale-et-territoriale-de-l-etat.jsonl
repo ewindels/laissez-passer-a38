@@ -1,1 +1,4 @@
-{"cellule": "12 700 12 700", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2018-pap-administration-generale-et-territoriale-de-l-etat"], "id": "89a7637263d5aad3", "ligne": 4841, "tableau": "p121-t180"}
+{"controle": "en-tete-repete", "tableau": "p037-t159"}
+{"controle": "en-tete-repete", "tableau": "p068-t407"}
+{"controle": "en-tete-repete", "tableau": "p094-t568"}
+{"controle": "montant-en-double", "tableau": "p121-t180"}

@@ -1,2 +1,4 @@
-{"cellule": "23 23", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2022-pap-sport-jeunesse-et-vie-associative"], "id": "74ed06c5f9174af4", "ligne": 2984, "tableau": "p087-t240"}
-{"cellule": "23 23", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-sport-jeunesse-et-vie-associative", "documents": ["plf-2022-pap-sport-jeunesse-et-vie-associative"], "id": "cb104d99e992cf03", "ligne": 2984, "tableau": "p087-t240"}
+{"controle": "en-tete-repete", "tableau": "p046-t425"}
+{"controle": "en-tete-repete", "tableau": "p054-t318"}
+{"controle": "en-tete-repete", "tableau": "p104-t425"}
+{"controle": "montant-en-double", "tableau": "p087-t240"}

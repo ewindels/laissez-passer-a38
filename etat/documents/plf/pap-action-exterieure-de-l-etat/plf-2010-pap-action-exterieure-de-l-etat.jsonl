@@ -1,5 +1,39 @@
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-action-exterieure-de-l-etat", "documents": ["plf-2010-pap-action-exterieure-de-l-etat"], "id": "11ceff25d83f994d", "ligne": 2693, "page": 77, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-action-exterieure-de-l-etat", "documents": ["plf-2010-pap-action-exterieure-de-l-etat"], "id": "ebf6fd07ea7a99ee", "ligne": 605, "page": 26, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-action-exterieure-de-l-etat", "documents": ["plf-2010-pap-action-exterieure-de-l-etat"], "id": "6d664a3338bcc585", "ligne": 1812, "tableau": "p055-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-action-exterieure-de-l-etat", "documents": ["plf-2010-pap-action-exterieure-de-l-etat"], "id": "c311b0e54dc9cd6a", "ligne": 5968, "tableau": "p174-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-action-exterieure-de-l-etat", "documents": ["plf-2010-pap-action-exterieure-de-l-etat"], "id": "f7a5171d7377a750", "ligne": 4251, "tableau": "p122-t173"}
+{"controle": "chevron-seul", "tableau": "p049-t222"}
+{"controle": "chevron-seul", "tableau": "p112-t436"}
+{"controle": "en-tete-repete", "tableau": "p014-t244"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t450"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t443"}
+{"controle": "en-tete-repete", "tableau": "p023-t236"}
+{"controle": "en-tete-repete", "tableau": "p044-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t334"}
+{"controle": "en-tete-repete", "tableau": "p049-t222"}
+{"controle": "en-tete-repete", "tableau": "p053-t310"}
+{"controle": "en-tete-repete", "tableau": "p089-t254"}
+{"controle": "en-tete-repete", "tableau": "p089-t434"}
+{"controle": "en-tete-repete", "tableau": "p090-t255"}
+{"controle": "en-tete-repete", "tableau": "p090-t434"}
+{"controle": "en-tete-repete", "tableau": "p092-t236"}
+{"controle": "en-tete-repete", "tableau": "p108-t221"}
+{"controle": "en-tete-repete", "tableau": "p110-t396"}
+{"controle": "en-tete-repete", "tableau": "p111-t498"}
+{"controle": "en-tete-repete", "tableau": "p137-t339"}
+{"controle": "en-tete-repete", "tableau": "p137-t516"}
+{"controle": "en-tete-repete", "tableau": "p140-t631"}
+{"controle": "en-tete-repete", "tableau": "p141-t131"}
+{"controle": "en-tete-repete", "tableau": "p143-t465"}
+{"controle": "en-tete-repete", "tableau": "p143-t642"}
+{"controle": "en-tete-repete", "tableau": "p154-t254"}
+{"controle": "en-tete-repete", "tableau": "p154-t413"}
+{"controle": "en-tete-repete", "tableau": "p155-t255"}
+{"controle": "en-tete-repete", "tableau": "p155-t413"}
+{"controle": "en-tete-repete", "tableau": "p157-t236"}
+{"controle": "en-tete-repete", "tableau": "p166-t221"}
+{"controle": "en-tete-repete", "tableau": "p168-t347"}
+{"controle": "en-tete-repete", "tableau": "p169-t300"}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 77}
+{"controle": "suivi-cp-en-grille", "tableau": "p055-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p122-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p174-t173"}

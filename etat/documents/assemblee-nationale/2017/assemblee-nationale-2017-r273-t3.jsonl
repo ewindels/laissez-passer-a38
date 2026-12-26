@@ -1,18 +1,27 @@
-{"codes": ["U+F0B7"], "controle": "caractere-prive", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "4a3a985ce02695b1", "ligne": 1079, "texte": "| › Plus-values mobilières, gain d’acquisition d’actions gratuites, plus-values en report d’imposition | – Imposition au barème de l’IR (depuis le 1er janvier 2013) et prélèvements sociaux de 15,5 %, "}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "12f454f75cafc72d", "ligne": 6838, "page": 203, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "17d8605db091ba6c", "ligne": 5327, "page": 170, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "2997d7b2dde3280b", "ligne": 6056, "page": 187, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "32479901b2deb363", "ligne": 5294, "page": 169, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "32de5366091db30d", "ligne": 5566, "page": 176, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "561809aa38ad8804", "ligne": 5490, "page": 175, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "5a5dee7d5f8dba3d", "ligne": 6329, "page": 193, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "5d4c408fc02a6641", "ligne": 6112, "page": 188, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "5f50514499ae1679", "ligne": 9435, "page": 285, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "706370a486972e9a", "ligne": 4627, "page": 152, "paragraphes": 31}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "7b16f9034da529e7", "ligne": 6567, "page": 196, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "7ec446671d4d6f74", "ligne": 7841, "page": 230, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "87185636978c67be", "ligne": 6784, "page": 202, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "a545ddd90c8a5be8", "ligne": 6274, "page": 192, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "aa883369ad20a174", "ligne": 4431, "page": 146, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "bab4785f21257aea", "ligne": 6618, "page": 197, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "assemblee-nationale-2017-r273-t3", "documents": ["assemblee-nationale-2017-r273-t3"], "id": "e25a49e4a4753a49", "ligne": 4791, "page": 154, "paragraphes": 16}
+{"controle": "caractere-prive", "page": 34}
+{"controle": "chevron-seul", "tableau": "p113-t087"}
+{"controle": "chevron-seul", "tableau": "p189-t158"}
+{"controle": "chevron-seul", "tableau": "p202-t098"}
+{"controle": "chevron-seul", "tableau": "p232-t098"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p053-t098"}
+{"controle": "en-tete-repete", "tableau": "p054-t098"}
+{"controle": "en-tete-repete", "tableau": "p070-t296"}
+{"controle": "en-tete-repete", "tableau": "p189-t158"}
+{"controle": "nombres-isoles", "page": 146}
+{"controle": "nombres-isoles", "page": 152}
+{"controle": "nombres-isoles", "page": 154}
+{"controle": "nombres-isoles", "page": 169}
+{"controle": "nombres-isoles", "page": 170}
+{"controle": "nombres-isoles", "page": 175}
+{"controle": "nombres-isoles", "page": 176}
+{"controle": "nombres-isoles", "page": 187}
+{"controle": "nombres-isoles", "page": 188}
+{"controle": "nombres-isoles", "page": 192}
+{"controle": "nombres-isoles", "page": 193}
+{"controle": "nombres-isoles", "page": 196}
+{"controle": "nombres-isoles", "page": 197}
+{"controle": "nombres-isoles", "page": 202}
+{"controle": "nombres-isoles", "page": 203}
+{"controle": "nombres-isoles", "page": 230}
+{"controle": "nombres-isoles", "page": 285}

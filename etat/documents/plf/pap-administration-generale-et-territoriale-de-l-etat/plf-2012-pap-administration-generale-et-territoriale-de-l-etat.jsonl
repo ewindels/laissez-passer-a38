@@ -1,10 +1,31 @@
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "42e07dc2cb1b259b", "ligne": 998, "page": 36, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "5fe27d55cdccfb08", "ligne": 3669, "page": 110, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "6b072afa24f595ca", "ligne": 3371, "page": 103, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "6bbae74ad1377a72", "ligne": 2305, "page": 71, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "7ca0dbe5ac898d88", "ligne": 3236, "page": 99, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "98c86e8a88e640af", "ligne": 3573, "page": 108, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "ff0427171403ea50", "ligne": 3598, "page": 109, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "3f61ca7fc74d4103", "ligne": 1267, "tableau": "p042-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "43add37cfd646e67", "ligne": 4037, "tableau": "p116-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2012-pap-administration-generale-et-territoriale-de-l-etat"], "id": "7852435bcb282f48", "ligne": 2583, "tableau": "p079-t173"}
+{"controle": "chevron-seul", "tableau": "p110-t686"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p034-t221"}
+{"controle": "en-tete-repete", "tableau": "p036-t712"}
+{"controle": "en-tete-repete", "tableau": "p057-t580"}
+{"controle": "en-tete-repete", "tableau": "p058-t131"}
+{"controle": "en-tete-repete", "tableau": "p065-t254"}
+{"controle": "en-tete-repete", "tableau": "p065-t438"}
+{"controle": "en-tete-repete", "tableau": "p066-t255"}
+{"controle": "en-tete-repete", "tableau": "p066-t438"}
+{"controle": "en-tete-repete", "tableau": "p068-t236"}
+{"controle": "en-tete-repete", "tableau": "p075-t221"}
+{"controle": "en-tete-repete", "tableau": "p077-t135"}
+{"controle": "en-tete-repete", "tableau": "p094-t254"}
+{"controle": "en-tete-repete", "tableau": "p094-t438"}
+{"controle": "en-tete-repete", "tableau": "p095-t255"}
+{"controle": "en-tete-repete", "tableau": "p095-t451"}
+{"controle": "en-tete-repete", "tableau": "p097-t236"}
+{"controle": "en-tete-repete", "tableau": "p106-t221"}
+{"controle": "en-tete-repete", "tableau": "p108-t385"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 108}
+{"controle": "nombres-isoles", "page": 109}
+{"controle": "nombres-isoles", "page": 110}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 71}
+{"controle": "nombres-isoles", "page": 99}
+{"controle": "suivi-cp-en-grille", "tableau": "p042-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p079-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p116-t173"}

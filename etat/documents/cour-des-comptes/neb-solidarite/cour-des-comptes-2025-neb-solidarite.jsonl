@@ -1,9 +1,6 @@
-{"cellule": "0,00 0,00", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "232476fb2d6d2c40", "ligne": 1321, "tableau": "p063-t170"}
-{"cellule": "100,0% 100,0%", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "4f2673cc28cab550", "ligne": 1323, "tableau": "p063-t170"}
-{"cellule": "-0,43 -0,43", "colonne": 1, "controle": "montant-en-double", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "84f0c42af348caca", "ligne": 1321, "tableau": "p063-t170"}
-{"cellule": "-0,09 -0,09", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "8f92520caf7761bf", "ligne": 1321, "tableau": "p063-t170"}
-{"cellule": "29,74 29,74", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "c28a5b43e56966ad", "ligne": 1257, "tableau": "p057-t428"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "1d2e8b3faaf86ca9", "ligne": 362, "page": 18, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "1f643792734747d1", "ligne": 1077, "page": 52, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "38194c4f97082661", "ligne": 167, "page": 10, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2025-neb-solidarite", "documents": ["cour-des-comptes-2025-neb-solidarite"], "id": "b59730b0b3f02a7c", "ligne": 1211, "page": 57, "paragraphes": 19}
+{"controle": "montant-en-double", "tableau": "p057-t428"}
+{"controle": "montant-en-double", "tableau": "p063-t170"}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 18}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 57}

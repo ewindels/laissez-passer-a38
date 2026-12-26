@@ -1,11 +1,40 @@
-{"cellule": "2 464 2 464", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "71f800f74f28a56a", "ligne": 580, "tableau": "p025-t358-x309"}
-{"cellule": "1 000 000 000 1 000 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "8ee9c49908a01644", "ligne": 1633, "tableau": "p067-t358-x309"}
-{"cellule": "10 719 10 719", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "b31afff0a15d1ec0", "ligne": 574, "tableau": "p025-t358"}
-{"cellule": "1 000 000 000 1 000 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "b86b305f24bae12c", "ligne": 1633, "tableau": "p067-t358-x309"}
-{"cellule": "1 000 000 000 1 000 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "bae84ba680d3f23d", "ligne": 1627, "tableau": "p067-t358"}
-{"cellule": "1 000 000 000 1 000 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "f25398676e7ea925", "ligne": 1627, "tableau": "p067-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "065fd32c07dfa17b", "ligne": 992, "tableau": "p042-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "2e603de458e9ec42", "ligne": 1340, "tableau": "p055-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "5aba09224c56be94", "ligne": 704, "texte": "### PRÊTS POUR LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "bec77f0b2194b5d9", "ligne": 1426, "texte": "### PRÊTS AUX PETITES ET MOYENNES ENTREPRISES MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plr-2010-rap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "d66a2bd639e47b07", "ligne": 1056, "texte": "### PRÊTS À LA FILIÈRE AUTOMOBILE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p020-t274"}
+{"controle": "chevron-seul", "tableau": "p020-t403"}
+{"controle": "chevron-seul", "tableau": "p036-t274"}
+{"controle": "chevron-seul", "tableau": "p048-t255"}
+{"controle": "chevron-seul", "tableau": "p048-t402"}
+{"controle": "chevron-seul", "tableau": "p050-t274"}
+{"controle": "chevron-seul", "tableau": "p063-t274"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t525"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t459"}
+{"controle": "en-tete-repete", "tableau": "p020-t274"}
+{"controle": "en-tete-repete", "tableau": "p020-t403"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p034-t255"}
+{"controle": "en-tete-repete", "tableau": "p034-t402"}
+{"controle": "en-tete-repete", "tableau": "p036-t274"}
+{"controle": "en-tete-repete", "tableau": "p037-t236"}
+{"controle": "en-tete-repete", "tableau": "p047-t254"}
+{"controle": "en-tete-repete", "tableau": "p047-t462"}
+{"controle": "en-tete-repete", "tableau": "p048-t255"}
+{"controle": "en-tete-repete", "tableau": "p048-t402"}
+{"controle": "en-tete-repete", "tableau": "p050-t274"}
+{"controle": "en-tete-repete", "tableau": "p051-t236"}
+{"controle": "en-tete-repete", "tableau": "p054-t221"}
+{"controle": "en-tete-repete", "tableau": "p061-t254"}
+{"controle": "en-tete-repete", "tableau": "p061-t439"}
+{"controle": "en-tete-repete", "tableau": "p063-t274"}
+{"controle": "en-tete-repete", "tableau": "p064-t236"}
+{"controle": "en-tete-repete", "tableau": "p066-t221"}
+{"controle": "montant-en-double", "tableau": "p025-t358"}
+{"controle": "montant-en-double", "tableau": "p025-t358-x309"}
+{"controle": "montant-en-double", "tableau": "p067-t358"}
+{"controle": "montant-en-double", "tableau": "p067-t358-x309"}
+{"controle": "suivi-cp-en-grille", "tableau": "p042-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p055-t184"}
+{"controle": "titre-ministre-colle", "page": 31}
+{"controle": "titre-ministre-colle", "page": 45}
+{"controle": "titre-ministre-colle", "page": 59}

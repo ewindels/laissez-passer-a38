@@ -1,9 +1,6 @@
-{"cellule": "Total des AE prévues en LFI 1 000 000 103 688 910 108 102 358 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "2c84dfd0fd8ffc33", "ligne": 692, "tableau": "p026-t244"}
-{"cellule": "Total des AE consommées 97 047 175 385 123 158 425 433 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "473f7c33f7e10639", "ligne": 696, "tableau": "p026-t244"}
-{"cellule": "Total des CP consommés 423 093 289 267 264 103 143 769", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "51167c683fe7d62f", "ligne": 788, "tableau": "p028-t177"}
-{"cellule": "Total des CP consommés 97 047 173 048 500 162 076 397 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "775a0b14e4f80b1b", "ligne": 726, "tableau": "p026-t590"}
-{"cellule": "Total des CP ouverts 1 000 000 430 259 442 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "7f71893f241146e0", "ligne": 725, "tableau": "p026-t590"}
-{"cellule": "Total des CP prévus en LFI 1 000 000 87 109 088 124 668 447", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "9e47cd9d43062d70", "ligne": 787, "tableau": "p028-t177"}
-{"cellule": "Total des AE ouvertes 1 000 000 391 231 895 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "b3bd258e11f64cbb", "ligne": 695, "tableau": "p026-t244"}
-{"cellule": "Total des AE prévues en LFI 1 000 000 87 109 088 121 368 447", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "da36847024cb395e", "ligne": 757, "tableau": "p027-t393"}
-{"cellule": "Total des CP prévus en LFI 1 000 000 103 688 910 111 402 358 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-sante", "documents": ["plr-2023-rap-sante"], "id": "f119e589767f7229", "ligne": 722, "tableau": "p026-t590"}
+{"controle": "en-tete-repete", "tableau": "p064-t229"}
+{"controle": "en-tete-repete", "tableau": "p064-t514"}
+{"controle": "plusieurs-montants", "tableau": "p026-t244"}
+{"controle": "plusieurs-montants", "tableau": "p026-t590"}
+{"controle": "plusieurs-montants", "tableau": "p027-t393"}
+{"controle": "plusieurs-montants", "tableau": "p028-t177"}

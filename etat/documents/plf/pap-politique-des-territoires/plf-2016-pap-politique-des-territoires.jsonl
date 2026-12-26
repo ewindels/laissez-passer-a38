@@ -1,2 +1,6 @@
-{"cellule": "6 000 000 6 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-politique-des-territoires", "documents": ["plf-2016-pap-politique-des-territoires"], "id": "5eb1462e07220bc9", "ligne": 3170, "tableau": "p109-t529"}
-{"cellule": "5 900 000 5 900 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-politique-des-territoires", "documents": ["plf-2016-pap-politique-des-territoires"], "id": "bf8a077e4ec8f251", "ligne": 3170, "tableau": "p109-t529"}
+{"controle": "en-tete-repete", "tableau": "p045-t164"}
+{"controle": "en-tete-repete", "tableau": "p046-t142"}
+{"controle": "en-tete-repete", "tableau": "p108-t571"}
+{"controle": "en-tete-repete", "tableau": "p133-t613"}
+{"controle": "en-tete-repete", "tableau": "p134-t130"}
+{"controle": "montant-en-double", "tableau": "p109-t529"}

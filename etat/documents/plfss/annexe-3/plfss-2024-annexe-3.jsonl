@@ -1,13 +1,26 @@
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "06f8530bb202db88", "ligne": 3238, "page": 85, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "1c8a1b4cbee30acb", "ligne": 2792, "page": 73, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "49b767e293d1f075", "ligne": 2666, "page": 71, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "579e03ce9f3b40d3", "ligne": 848, "page": 28, "paragraphes": 24}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "6eefdaeb1a5b38d9", "ligne": 1320, "page": 39, "paragraphes": 30}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "8360cc1e88b9ef17", "ligne": 1013, "page": 31, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "866478f71b862ee1", "ligne": 2553, "page": 69, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "9fc6a4922a5f17c5", "ligne": 950, "page": 30, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "cb04cc2a3560d54a", "ligne": 2834, "page": 74, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "cbaad0d4f32d2b9e", "ligne": 1926, "page": 52, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "d16366b073ed4949", "ligne": 2732, "page": 72, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "ed1026634ad8fadc", "ligne": 2464, "page": 67, "paragraphes": 6}
-{"cellule": "263 667 261 068 243 458 17 611 872 1 727 2 008", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2024-annexe-3", "documents": ["plfss-2024-annexe-3"], "id": "077c4f1189d54347", "ligne": 1158, "tableau": "p035-t134"}
+{"controle": "chevron-seul", "tableau": "p027-t087"}
+{"controle": "chevron-seul", "tableau": "p031-t380"}
+{"controle": "chevron-seul", "tableau": "p067-t128"}
+{"controle": "chevron-seul", "tableau": "p080-t084"}
+{"controle": "chevron-seul", "tableau": "p084-t071"}
+{"controle": "en-tete-repete", "tableau": "p011-t088"}
+{"controle": "en-tete-repete", "tableau": "p020-t087"}
+{"controle": "en-tete-repete", "tableau": "p040-t470"}
+{"controle": "en-tete-repete", "tableau": "p042-t071"}
+{"controle": "en-tete-repete", "tableau": "p043-t356"}
+{"controle": "en-tete-repete", "tableau": "p049-t442"}
+{"controle": "en-tete-repete", "tableau": "p075-t071"}
+{"controle": "en-tete-repete", "tableau": "p084-t071"}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 31}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "nombres-isoles", "page": 69}
+{"controle": "nombres-isoles", "page": 71}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "nombres-isoles", "page": 73}
+{"controle": "nombres-isoles", "page": 74}
+{"controle": "nombres-isoles", "page": 85}
+{"controle": "plusieurs-montants", "tableau": "p035-t134"}

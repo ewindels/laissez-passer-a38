@@ -1,3 +1,23 @@
-{"cellule": "45 45", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-justice", "documents": ["plf-2022-pap-justice"], "id": "bca37d1e2e82be26", "ligne": 11357, "tableau": "p289-t411"}
-{"cellule": "45 45", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-justice", "documents": ["plf-2022-pap-justice"], "id": "f94e3503a707e4a7", "ligne": 11357, "tableau": "p289-t411"}
-{"cellule": "Estimé 2022* 25 035 848 1 192 432 608 590 43 290 261 914 803 078", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2022-pap-justice", "documents": ["plf-2022-pap-justice"], "id": "78caa45693b55df0", "ligne": 6246, "tableau": "p171-t690"}
+{"controle": "chevron-seul", "tableau": "p074-t188"}
+{"controle": "chevron-seul", "tableau": "p127-t370"}
+{"controle": "chevron-seul", "tableau": "p133-t114"}
+{"controle": "chevron-seul", "tableau": "p136-t154"}
+{"controle": "chevron-seul", "tableau": "p171-t470"}
+{"controle": "chevron-seul", "tableau": "p173-t218"}
+{"controle": "chevron-seul", "tableau": "p173-t452"}
+{"controle": "chevron-seul", "tableau": "p216-t318"}
+{"controle": "chevron-seul", "tableau": "p306-t321"}
+{"controle": "en-tete-repete", "tableau": "p061-t584"}
+{"controle": "en-tete-repete", "tableau": "p065-t164"}
+{"controle": "en-tete-repete", "tableau": "p118-t699"}
+{"controle": "en-tete-repete", "tableau": "p123-t397"}
+{"controle": "en-tete-repete", "tableau": "p172-t114"}
+{"controle": "en-tete-repete", "tableau": "p173-t452"}
+{"controle": "en-tete-repete", "tableau": "p177-t411"}
+{"controle": "en-tete-repete", "tableau": "p181-t182"}
+{"controle": "en-tete-repete", "tableau": "p213-t425"}
+{"controle": "en-tete-repete", "tableau": "p214-t150"}
+{"controle": "en-tete-repete", "tableau": "p214-t343"}
+{"controle": "en-tete-repete", "tableau": "p263-t594"}
+{"controle": "montant-en-double", "tableau": "p289-t411"}
+{"controle": "plusieurs-montants", "tableau": "p171-t690"}

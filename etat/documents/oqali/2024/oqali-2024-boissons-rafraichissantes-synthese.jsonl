@@ -1,11 +1,14 @@
-{"cellule": "0,02 0,02", "colonne": 7, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "01919a535bc632df", "ligne": 461, "tableau": "p019-t096"}
-{"cellule": "0,08 0,08", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "277771c9c8878b37", "ligne": 493, "tableau": "p020-t072"}
-{"cellule": "0,01 0,01", "colonne": 7, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "343974f61ea86baf", "ligne": 469, "tableau": "p019-t096"}
-{"cellule": "0,04 0,04", "colonne": 2, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "7d8cfdf0754cb48f", "ligne": 762, "tableau": "p029-t072"}
-{"cellule": "0,01 0,01", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "952aa03c3e86724b", "ligne": 470, "tableau": "p019-t096"}
-{"cellule": "0,01 0,01", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "a3db39f9fba3b20b", "ligne": 477, "tableau": "p019-t096"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "a7ed5882ba2e02f7", "ligne": 542, "tableau": "p021-t096"}
-{"cellule": "0,01 0,01", "colonne": 14, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "c352c6db5e1d2751", "ligne": 536, "tableau": "p021-t096"}
-{"cellule": "0,02 0,02", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "c4724bea40dce427", "ligne": 536, "tableau": "p021-t096"}
-{"cellule": "0,01 0,01", "colonne": 9, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "d909385d10e6d1ec", "ligne": 472, "tableau": "p019-t096"}
-{"cellule": "0,02 0,02", "colonne": 11, "controle": "montant-en-double", "doc": "oqali-2024-boissons-rafraichissantes-synthese", "documents": ["oqali-2024-boissons-rafraichissantes-synthese"], "id": "de1204dc14849099", "ligne": 542, "tableau": "p021-t096"}
+{"controle": "chevron-seul", "tableau": "p019-t096"}
+{"controle": "chevron-seul", "tableau": "p020-t072"}
+{"controle": "chevron-seul", "tableau": "p021-t096"}
+{"controle": "chevron-seul", "tableau": "p026-t072"}
+{"controle": "en-tete-repete", "tableau": "p011-t108"}
+{"controle": "en-tete-repete", "tableau": "p019-t096"}
+{"controle": "en-tete-repete", "tableau": "p020-t072"}
+{"controle": "en-tete-repete", "tableau": "p021-t096"}
+{"controle": "en-tete-repete", "tableau": "p026-t072"}
+{"controle": "en-tete-repete", "tableau": "p033-t112"}
+{"controle": "montant-en-double", "tableau": "p019-t096"}
+{"controle": "montant-en-double", "tableau": "p020-t072"}
+{"controle": "montant-en-double", "tableau": "p021-t096"}
+{"controle": "montant-en-double", "tableau": "p029-t072"}

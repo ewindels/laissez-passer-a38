@@ -1,4 +1,19 @@
-{"codes": ["U+F0E0"], "controle": "caractere-prive", "doc": "plf-2019-jaune-formation-professionnelle", "documents": ["plf-2019-jaune-formation-professionnelle"], "id": "644b9083aec23772", "ligne": 3276, "texte": "| Durée  | Moins de 40 h | de 40 à 199 h | de 200 à 499h | de 500 à 799 h | de 800 à 1 199 h | 1 200 h et plus | non répartis |"}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-formation-professionnelle", "documents": ["plf-2019-jaune-formation-professionnelle"], "id": "405caca5f404bed0", "ligne": 1660, "page": 51, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-formation-professionnelle", "documents": ["plf-2019-jaune-formation-professionnelle"], "id": "4ddc7d9a6455b57e", "ligne": 5076, "page": 161, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2019-jaune-formation-professionnelle", "documents": ["plf-2019-jaune-formation-professionnelle"], "id": "7ce435c2e0fda238", "ligne": 4939, "page": 156, "paragraphes": 3}
+{"controle": "caractere-prive", "page": 103}
+{"controle": "chevron-seul", "tableau": "p095-t261"}
+{"controle": "chevron-seul", "tableau": "p096-t175"}
+{"controle": "chevron-seul", "tableau": "p119-t644"}
+{"controle": "chevron-seul", "tableau": "p149-t414"}
+{"controle": "chevron-seul", "tableau": "p162-t187"}
+{"controle": "en-tete-repete", "tableau": "p096-t175"}
+{"controle": "en-tete-repete", "tableau": "p124-t244"}
+{"controle": "en-tete-repete", "tableau": "p146-t235"}
+{"controle": "en-tete-repete", "tableau": "p149-t152"}
+{"controle": "en-tete-repete", "tableau": "p149-t267"}
+{"controle": "en-tete-repete", "tableau": "p149-t414"}
+{"controle": "en-tete-repete", "tableau": "p150-t260"}
+{"controle": "en-tete-repete", "tableau": "p150-t534"}
+{"controle": "en-tete-repete", "tableau": "p153-t144"}
+{"controle": "en-tete-repete", "tableau": "p160-t270"}
+{"controle": "nombres-isoles", "page": 156}
+{"controle": "nombres-isoles", "page": 161}
+{"controle": "nombres-isoles", "page": 51}

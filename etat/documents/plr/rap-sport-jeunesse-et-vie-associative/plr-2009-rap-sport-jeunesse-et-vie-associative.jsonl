@@ -1,5 +1,41 @@
-{"cellule": "16 968 682 16 968 682", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-sport-jeunesse-et-vie-associative", "documents": ["plr-2009-rap-sport-jeunesse-et-vie-associative"], "id": "7249145de9f95584", "ligne": 4790, "tableau": "p148-t358"}
-{"cellule": "-90 141 -90 141", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-sport-jeunesse-et-vie-associative", "documents": ["plr-2009-rap-sport-jeunesse-et-vie-associative"], "id": "76cd4fd52c643039", "ligne": 4790, "tableau": "p148-t358"}
-{"cellule": "2 047 202 2 047 202", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-sport-jeunesse-et-vie-associative", "documents": ["plr-2009-rap-sport-jeunesse-et-vie-associative"], "id": "81b652adf9d31b6a", "ligne": 4796, "tableau": "p148-t358-x292"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-sport-jeunesse-et-vie-associative", "documents": ["plr-2009-rap-sport-jeunesse-et-vie-associative"], "id": "1e6de1352d24605c", "ligne": 3233, "tableau": "p100-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-sport-jeunesse-et-vie-associative", "documents": ["plr-2009-rap-sport-jeunesse-et-vie-associative"], "id": "922b878ab9a9e3c6", "ligne": 1378, "tableau": "p048-t184"}
+{"controle": "chevron-seul", "tableau": "p025-t342"}
+{"controle": "chevron-seul", "tableau": "p059-t640"}
+{"controle": "chevron-seul", "tableau": "p085-t342"}
+{"controle": "chevron-seul", "tableau": "p087-t290"}
+{"controle": "chevron-seul", "tableau": "p143-t516"}
+{"controle": "en-tete-repete", "tableau": "p020-t255"}
+{"controle": "en-tete-repete", "tableau": "p020-t464"}
+{"controle": "en-tete-repete", "tableau": "p021-t377"}
+{"controle": "en-tete-repete", "tableau": "p025-t342"}
+{"controle": "en-tete-repete", "tableau": "p026-t236"}
+{"controle": "en-tete-repete", "tableau": "p053-t126"}
+{"controle": "en-tete-repete", "tableau": "p061-t591"}
+{"controle": "en-tete-repete", "tableau": "p062-t131"}
+{"controle": "en-tete-repete", "tableau": "p063-t465"}
+{"controle": "en-tete-repete", "tableau": "p063-t638"}
+{"controle": "en-tete-repete", "tableau": "p064-t498"}
+{"controle": "en-tete-repete", "tableau": "p066-t166"}
+{"controle": "en-tete-repete", "tableau": "p066-t339"}
+{"controle": "en-tete-repete", "tableau": "p068-t495"}
+{"controle": "en-tete-repete", "tableau": "p068-t668"}
+{"controle": "en-tete-repete", "tableau": "p081-t255"}
+{"controle": "en-tete-repete", "tableau": "p081-t488"}
+{"controle": "en-tete-repete", "tableau": "p082-t377"}
+{"controle": "en-tete-repete", "tableau": "p085-t342"}
+{"controle": "en-tete-repete", "tableau": "p087-t290"}
+{"controle": "en-tete-repete", "tableau": "p088-t236"}
+{"controle": "en-tete-repete", "tableau": "p111-t520"}
+{"controle": "en-tete-repete", "tableau": "p111-t693"}
+{"controle": "en-tete-repete", "tableau": "p124-t254"}
+{"controle": "en-tete-repete", "tableau": "p125-t254"}
+{"controle": "en-tete-repete", "tableau": "p126-t255"}
+{"controle": "en-tete-repete", "tableau": "p127-t254"}
+{"controle": "en-tete-repete", "tableau": "p128-t377"}
+{"controle": "en-tete-repete", "tableau": "p132-t236"}
+{"controle": "en-tete-repete", "tableau": "p142-t524"}
+{"controle": "en-tete-repete", "tableau": "p142-t667"}
+{"controle": "en-tete-repete", "tableau": "p144-t113"}
+{"controle": "montant-en-double", "tableau": "p148-t358"}
+{"controle": "montant-en-double", "tableau": "p148-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p048-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p100-t184"}

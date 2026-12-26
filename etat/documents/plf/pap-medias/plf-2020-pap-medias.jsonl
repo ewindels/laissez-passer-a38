@@ -1,3 +1,8 @@
-{"cellule": "9 804 381 244 483 200", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-pap-medias", "documents": ["plf-2020-pap-medias"], "id": "1d0e91aa1747f1cf", "ligne": 1932, "tableau": "p072-t426"}
-{"cellule": "17 516 669 283 304 250", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2020-pap-medias", "documents": ["plf-2020-pap-medias"], "id": "2ffa77888245e677", "ligne": 1932, "tableau": "p072-t426"}
-{"cellule": "1.1. Bibliothèque 210 111 612 210 111 612 nationale de France", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2020-pap-medias", "documents": ["plf-2020-pap-medias"], "id": "39f95b7f57485bfa", "ligne": 1866, "tableau": "p072-t149"}
+{"controle": "chevron-seul", "tableau": "p036-t214"}
+{"controle": "en-tete-repete", "tableau": "p032-t447"}
+{"controle": "en-tete-repete", "tableau": "p033-t281"}
+{"controle": "en-tete-repete", "tableau": "p033-t559"}
+{"controle": "en-tete-repete", "tableau": "p033-t751"}
+{"controle": "en-tete-repete", "tableau": "p064-t517"}
+{"controle": "plusieurs-montants", "tableau": "p072-t149"}
+{"controle": "plusieurs-montants", "tableau": "p072-t426"}

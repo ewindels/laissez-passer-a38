@@ -1,13 +1,77 @@
-{"controle": "nombres-isoles", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "3cc25b8d75b7b471", "ligne": 804, "page": 32, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "48377e3c0b8f5f61", "ligne": 1137, "page": 40, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "666a928193ad1f48", "ligne": 3901, "page": 114, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "a79b8dc91d38da24", "ligne": 5695, "page": 161, "paragraphes": 3}
-{"cellule": "850 157 47 937 29 068 154 443 98 951 125 656 160 884 35 396 50 287 28 411 119 126", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "14b34953fffdab55", "ligne": 2029, "tableau": "p062-t277"}
-{"cellule": "1 039 686 43 862 110 000 225 000 210 000 150 000 91 738 61 000 56 700 17 094 74 292", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "160ac168999476d9", "ligne": 2029, "tableau": "p062-t277"}
-{"cellule": "1 039 686 43 862 110 000 225 000 210 000 150 000 91 738 61 000 56 700 17 094 74 292", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "5d86b6dbc5cec680", "ligne": 2029, "tableau": "p062-t277"}
-{"cellule": "1 371 990 906 990 150 000 155 000 160 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "85f9d80f8a58224c", "ligne": 1640, "tableau": "p052-t226"}
-{"cellule": "942 179 668 158 153 113 59 723 61 185", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "b6229d3a5fa1f97d", "ligne": 1640, "tableau": "p052-t226"}
-{"cellule": "1 271 990 806 990(*) 150 000 155 000 160 000", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "ce594509e028bc30", "ligne": 1640, "tableau": "p052-t226"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "089299d55485dee8", "ligne": 1220, "tableau": "p041-t174"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "2b9364f2da114d80", "ligne": 4000, "tableau": "p116-t174"}
-{"controle": "titre-ministre-colle", "doc": "plr-2007-rap-anciens-combattants", "documents": ["plr-2007-rap-anciens-combattants"], "id": "981bf0e9116f451a", "ligne": 5419, "texte": "### INDEMNISATION DES VICTIMES DES PERSÉCUTIONS ANTISÉMITES ET DES ACTES DE BARBARIE PENDANT LA SECONDE GUERRE MONDIALE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p040-t418"}
+{"controle": "chevron-seul", "tableau": "p040-t572"}
+{"controle": "chevron-seul", "tableau": "p043-t161"}
+{"controle": "chevron-seul", "tableau": "p044-t554"}
+{"controle": "chevron-seul", "tableau": "p049-t543"}
+{"controle": "chevron-seul", "tableau": "p050-t322"}
+{"controle": "chevron-seul", "tableau": "p050-t420"}
+{"controle": "chevron-seul", "tableau": "p051-t669"}
+{"controle": "chevron-seul", "tableau": "p056-t516"}
+{"controle": "chevron-seul", "tableau": "p056-t615"}
+{"controle": "chevron-seul", "tableau": "p060-t139"}
+{"controle": "chevron-seul", "tableau": "p061-t575"}
+{"controle": "chevron-seul", "tableau": "p069-t591"}
+{"controle": "chevron-seul", "tableau": "p069-t673"}
+{"controle": "chevron-seul", "tableau": "p078-t503"}
+{"controle": "chevron-seul", "tableau": "p078-t589"}
+{"controle": "chevron-seul", "tableau": "p096-t336"}
+{"controle": "chevron-seul", "tableau": "p115-t148"}
+{"controle": "chevron-seul", "tableau": "p115-t307"}
+{"controle": "chevron-seul", "tableau": "p119-t377"}
+{"controle": "chevron-seul", "tableau": "p119-t522"}
+{"controle": "chevron-seul", "tableau": "p123-t377"}
+{"controle": "chevron-seul", "tableau": "p123-t522"}
+{"controle": "chevron-seul", "tableau": "p124-t438"}
+{"controle": "chevron-seul", "tableau": "p129-t175"}
+{"controle": "chevron-seul", "tableau": "p129-t336"}
+{"controle": "chevron-seul", "tableau": "p129-t532"}
+{"controle": "chevron-seul", "tableau": "p129-t620"}
+{"controle": "chevron-seul", "tableau": "p131-t533"}
+{"controle": "chevron-seul", "tableau": "p133-t568"}
+{"controle": "chevron-seul", "tableau": "p134-t113"}
+{"controle": "chevron-seul", "tableau": "p137-t190"}
+{"controle": "chevron-seul", "tableau": "p138-t188"}
+{"controle": "chevron-seul", "tableau": "p138-t345"}
+{"controle": "en-tete-repete", "tableau": "p017-t255"}
+{"controle": "en-tete-repete", "tableau": "p017-t464"}
+{"controle": "en-tete-repete", "tableau": "p018-t377"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p036-t617"}
+{"controle": "en-tete-repete", "tableau": "p037-t596"}
+{"controle": "en-tete-repete", "tableau": "p040-t418"}
+{"controle": "en-tete-repete", "tableau": "p050-t322"}
+{"controle": "en-tete-repete", "tableau": "p056-t516"}
+{"controle": "en-tete-repete", "tableau": "p069-t591"}
+{"controle": "en-tete-repete", "tableau": "p078-t503"}
+{"controle": "en-tete-repete", "tableau": "p088-t232"}
+{"controle": "en-tete-repete", "tableau": "p089-t231"}
+{"controle": "en-tete-repete", "tableau": "p090-t255"}
+{"controle": "en-tete-repete", "tableau": "p091-t254"}
+{"controle": "en-tete-repete", "tableau": "p092-t377"}
+{"controle": "en-tete-repete", "tableau": "p096-t336"}
+{"controle": "en-tete-repete", "tableau": "p098-t236"}
+{"controle": "en-tete-repete", "tableau": "p106-t221"}
+{"controle": "en-tete-repete", "tableau": "p109-t678"}
+{"controle": "en-tete-repete", "tableau": "p111-t706"}
+{"controle": "en-tete-repete", "tableau": "p115-t148"}
+{"controle": "en-tete-repete", "tableau": "p121-t135"}
+{"controle": "en-tete-repete", "tableau": "p121-t699"}
+{"controle": "en-tete-repete", "tableau": "p122-t361"}
+{"controle": "en-tete-repete", "tableau": "p124-t637"}
+{"controle": "en-tete-repete", "tableau": "p129-t532"}
+{"controle": "en-tete-repete", "tableau": "p153-t254"}
+{"controle": "en-tete-repete", "tableau": "p153-t483"}
+{"controle": "en-tete-repete", "tableau": "p154-t255"}
+{"controle": "en-tete-repete", "tableau": "p154-t445"}
+{"controle": "en-tete-repete", "tableau": "p155-t377"}
+{"controle": "en-tete-repete", "tableau": "p158-t236"}
+{"controle": "en-tete-repete", "tableau": "p160-t708"}
+{"controle": "nombres-isoles", "page": 114}
+{"controle": "nombres-isoles", "page": 161}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "plusieurs-montants", "tableau": "p052-t226"}
+{"controle": "plusieurs-montants", "tableau": "p062-t277"}
+{"controle": "suivi-cp-en-grille", "tableau": "p041-t174"}
+{"controle": "suivi-cp-en-grille", "tableau": "p116-t174"}
+{"controle": "titre-ministre-colle", "page": 151}

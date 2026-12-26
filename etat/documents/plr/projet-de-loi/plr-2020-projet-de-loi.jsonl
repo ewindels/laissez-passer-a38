@@ -1,17 +1,22 @@
-{"cellule": "39 981 39 981", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "a7963343623c629e", "ligne": 1231, "tableau": "p041-t457"}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "206c8a9c28e4ae51", "ligne": 3242, "page": 101, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "2b771e3f07e91ffe", "ligne": 312, "page": 15, "paragraphes": 23}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "5cdea60c4e8bc7cc", "ligne": 1743, "page": 55, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "76f8b042a364fac1", "ligne": 1517, "page": 50, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "91dd4be8f165671f", "ligne": 1608, "page": 52, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "b2cf86c631918829", "ligne": 2064, "page": 63, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "bb2dfd1f6d18ac8e", "ligne": 1407, "page": 47, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "bdbd6facc663a498", "ligne": 854, "page": 30, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "cb4177963556f84a", "ligne": 397, "page": 16, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "dd03a24bf5afb4af", "ligne": 2162, "page": 67, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "eece3f3c026d7df9", "ligne": 617, "page": 22, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "f812ff718aee5345", "ligne": 764, "page": 27, "paragraphes": 4}
-{"cellule": "210 088 579 231 478 535 140 830 337 705 6 028", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "0be3b85470d73d7f", "ligne": 1233, "tableau": "p041-t457"}
-{"cellule": "593 365 152 168 441 197 5 806", "colonne": 12, "controle": "plusieurs-montants", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "1b6043d356d0d019", "ligne": 1231, "tableau": "p041-t457"}
-{"cellule": "501 835 140 830 361 005 5 806", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "b9f2cf1f031f7a1f", "ligne": 1231, "tableau": "p041-t457"}
-{"cellule": "228 029 677 320 565 581 152 168 413 413 6 028", "colonne": 12, "controle": "plusieurs-montants", "doc": "plr-2020-projet-de-loi", "documents": ["plr-2020-projet-de-loi"], "id": "f001940caf9d0da2", "ligne": 1233, "tableau": "p041-t457"}
+{"controle": "chevron-seul", "tableau": "p050-t143"}
+{"controle": "chevron-seul", "tableau": "p080-t180"}
+{"controle": "chevron-seul", "tableau": "p082-t092"}
+{"controle": "en-tete-repete", "tableau": "p012-t378"}
+{"controle": "en-tete-repete", "tableau": "p014-t248"}
+{"controle": "en-tete-repete", "tableau": "p034-t168"}
+{"controle": "en-tete-repete", "tableau": "p055-t063"}
+{"controle": "en-tete-repete", "tableau": "p057-t063"}
+{"controle": "montant-en-double", "tableau": "p041-t457"}
+{"controle": "nombres-isoles", "page": 101}
+{"controle": "nombres-isoles", "page": 15}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "nombres-isoles", "page": 50}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 55}
+{"controle": "nombres-isoles", "page": 63}
+{"controle": "nombres-isoles", "page": 67}
+{"controle": "plusieurs-montants", "tableau": "p041-t457"}

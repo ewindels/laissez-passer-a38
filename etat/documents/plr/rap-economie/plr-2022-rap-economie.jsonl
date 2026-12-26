@@ -1,14 +1,17 @@
-{"cellule": "Total des CP consommés 377 767 475 203 445 844 800 247 1 947 910 413 3 499 278", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "1861e12265b86c79", "ligne": 900, "tableau": "p029-t682"}
-{"cellule": "Total des AE prévues en LFI 389 162 045 208 730 918 350 000 632 255 254 3 912 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "3bdb4b5dd8544d52", "ligne": 931, "tableau": "p030-t582"}
-{"cellule": "Total des CP prévus en LFI 386 253 978 208 717 701 580 000 1 195 869 171 3 710 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "3f206a682bc27dcf", "ligne": 896, "tableau": "p029-t682"}
-{"cellule": "Total des CP consommés 371 602 251 200 043 961 1 147 611 631 784 213 3 726 376", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "619d0bb39276834d", "ligne": 962, "tableau": "p031-t290"}
-{"cellule": "Total des CP ouverts 130 972 053 290 348 270 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "6f5f06f790d40f48", "ligne": 5966, "tableau": "p156-t518"}
-{"cellule": "Total des AE consommées 127 014 665 266 178 457 35 143 49 661 430", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "809b2adbfc1bbaa2", "ligne": 5989, "tableau": "p157-t259"}
-{"cellule": "Total des CP prévus en LFI 389 162 045 212 632 523 280 000 636 755 254 3 912 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "84ebacb841451d09", "ligne": 961, "tableau": "p031-t290"}
-{"cellule": "609 334 823 435 500 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "8c6e3eb6596866af", "ligne": 3892, "tableau": "p106-t358"}
-{"cellule": "01 – Réseaux d'initiative publique 609 334 823 435 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "9020091ac80b9ba2", "ligne": 3892, "tableau": "p106-t358"}
-{"cellule": "Total des AE consommées 371 602 251 196 705 338 1 095 622 616 383 567 3 726 376", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "94d8f288ed15fbfc", "ligne": 932, "tableau": "p030-t582"}
-{"cellule": "Total des CP consommés 127 014 665 262 850 910 117 099 49 275 812", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "99d1fb887f429505", "ligne": 6006, "tableau": "p157-t466"}
-{"cellule": "Total des CP prévus en LFI 127 599 806 265 081 042 0 24 930 744", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "cfb453e5419dd31b", "ligne": 6005, "tableau": "p157-t466"}
-{"cellule": "Total des AE ouvertes 130 972 053 303 515 238 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "f0ff8e7b69b1b4b4", "ligne": 5946, "tableau": "p156-t263"}
-{"cellule": "Total des AE prévues en LFI 127 599 806 265 081 042 0 24 312 180", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-economie", "documents": ["plr-2022-rap-economie"], "id": "f387f5193d2a1bb1", "ligne": 5988, "tableau": "p157-t259"}
+{"controle": "en-tete-repete", "tableau": "p082-t516"}
+{"controle": "en-tete-repete", "tableau": "p083-t164"}
+{"controle": "en-tete-repete", "tableau": "p088-t417"}
+{"controle": "en-tete-repete", "tableau": "p089-t164"}
+{"controle": "en-tete-repete", "tableau": "p094-t565"}
+{"controle": "en-tete-repete", "tableau": "p095-t141"}
+{"controle": "en-tete-repete", "tableau": "p134-t256"}
+{"controle": "en-tete-repete", "tableau": "p167-t496"}
+{"controle": "en-tete-repete", "tableau": "p169-t119"}
+{"controle": "plusieurs-montants", "tableau": "p029-t682"}
+{"controle": "plusieurs-montants", "tableau": "p030-t582"}
+{"controle": "plusieurs-montants", "tableau": "p031-t290"}
+{"controle": "plusieurs-montants", "tableau": "p106-t358"}
+{"controle": "plusieurs-montants", "tableau": "p156-t263"}
+{"controle": "plusieurs-montants", "tableau": "p156-t518"}
+{"controle": "plusieurs-montants", "tableau": "p157-t259"}
+{"controle": "plusieurs-montants", "tableau": "p157-t466"}

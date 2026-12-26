@@ -1,14 +1,38 @@
-{"cellule": "184 500 139 412 283 514 62 730 188 264 5 932 8 618 14 592 37 629 88 392", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "28167cca1ba7645a", "ligne": 4348, "tableau": "p105-t478"}
-{"cellule": "2 418 500 286 000 17 300 8 130 26 000 204 600 106 703", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "85c6dc14d156829e", "ligne": 4424, "tableau": "p107-t265"}
-{"cellule": "300 000 400 360 117 420 238 000 1 819 400 3 086 020 1 660 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "88b2634e83400ef9", "ligne": 1724, "tableau": "p042-t078"}
-{"cellule": "2 042 028 655 531 365 878", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "ef58a1b0ee43299c", "ligne": 1357, "tableau": "p034-t346"}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r0c5", "plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "1307b2ddd74aa9ae", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p185", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 142000000.0, "tableau": "p052-t416", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r6c5", "valeur": 212764000.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p088-t408:r4c2", "plf-2006-pap-action-exterieure-de-l-etat#p088-t408:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "276d831e8ec96071", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p151", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 51651188.0, "tableau": "p088-t408", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p088-t408:r6c2", "valeur": 196599658.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r0c6", "plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r3c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "46dbe4be6419401b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p185", "statut": "prevision", "unite": "euro"}, "somme": 161920560.0, "tableau": "p052-t244", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r6c6", "valeur": 335092728.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r0c2", "plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r3c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "4b44d18463202a32", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p185", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 17248560.0, "tableau": "p052-t416", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r6c2", "valeur": 89062728.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p088-t408:r4c5", "plf-2006-pap-action-exterieure-de-l-etat#p088-t408:r5c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "79f91b7a40675783", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p151", "statut": "prevision", "unite": "euro"}, "somme": 100972188.0, "tableau": "p088-t408", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p088-t408:r6c5", "valeur": 603620658.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p088-t244:r4c2", "plf-2006-pap-action-exterieure-de-l-etat#p088-t244:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "7f2fc3a551716f1e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p151", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 51651188.0, "tableau": "p088-t244", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p088-t244:r6c2", "valeur": 196599658.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r0c2", "plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r3c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "8648449af19d8b21", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p185", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 17248560.0, "tableau": "p052-t244", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r6c2", "valeur": 89062728.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r0c5", "plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "b003e827d6ac6333", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p185", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 142000000.0, "tableau": "p052-t244", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p052-t244:r6c5", "valeur": 212764000.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r0c6", "plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r3c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "f147982cfdc6ea56", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p185", "statut": "prevision", "unite": "euro"}, "somme": 161920560.0, "tableau": "p052-t416", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p052-t416:r6c6", "valeur": 334062728.0}}
-{"actions": ["plf-2006-pap-action-exterieure-de-l-etat#p088-t244:r4c5", "plf-2006-pap-action-exterieure-de-l-etat#p088-t244:r5c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-action-exterieure-de-l-etat", "documents": ["plf-2006-pap-action-exterieure-de-l-etat"], "id": "f53854c29c816850", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p151", "statut": "prevision", "unite": "euro"}, "somme": 100972188.0, "tableau": "p088-t244", "total": {"source": "plf-2006-pap-action-exterieure-de-l-etat#p088-t244:r6c5", "valeur": 603620658.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "chevron-seul", "tableau": "p036-t387"}
+{"controle": "chevron-seul", "tableau": "p108-t303"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t418"}
+{"controle": "en-tete-repete", "tableau": "p029-t289"}
+{"controle": "en-tete-repete", "tableau": "p046-t374"}
+{"controle": "en-tete-repete", "tableau": "p048-t130"}
+{"controle": "en-tete-repete", "tableau": "p052-t244"}
+{"controle": "en-tete-repete", "tableau": "p052-t416"}
+{"controle": "en-tete-repete", "tableau": "p062-t700"}
+{"controle": "en-tete-repete", "tableau": "p065-t326"}
+{"controle": "en-tete-repete", "tableau": "p065-t430"}
+{"controle": "en-tete-repete", "tableau": "p065-t585"}
+{"controle": "en-tete-repete", "tableau": "p069-t225"}
+{"controle": "en-tete-repete", "tableau": "p078-t495"}
+{"controle": "en-tete-repete", "tableau": "p079-t241"}
+{"controle": "en-tete-repete", "tableau": "p083-t546"}
+{"controle": "en-tete-repete", "tableau": "p088-t244"}
+{"controle": "en-tete-repete", "tableau": "p088-t408"}
+{"controle": "en-tete-repete", "tableau": "p097-t440"}
+{"controle": "en-tete-repete", "tableau": "p097-t626"}
+{"controle": "en-tete-repete", "tableau": "p102-t478"}
+{"controle": "en-tete-repete", "tableau": "p104-t218"}
+{"controle": "en-tete-repete", "tableau": "p111-t383"}
+{"controle": "en-tete-repete", "tableau": "p112-t241"}
+{"controle": "en-tete-repete", "tableau": "p116-t546"}
+{"controle": "plusieurs-montants", "tableau": "p034-t346"}
+{"controle": "plusieurs-montants", "tableau": "p042-t078"}
+{"controle": "plusieurs-montants", "tableau": "p105-t478"}
+{"controle": "plusieurs-montants", "tableau": "p107-t265"}
+{"controle": "somme-des-actions", "tableau": "p052-t244"}
+{"controle": "somme-des-actions", "tableau": "p052-t416"}
+{"controle": "somme-des-actions", "tableau": "p088-t244"}
+{"controle": "somme-des-actions", "tableau": "p088-t408"}

@@ -1,14 +1,39 @@
-{"cellule": "68.437.233 68.437.233", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "38bc242b9a5d4ad3", "ligne": 4649, "tableau": "p100-t531"}
-{"cellule": "34.214.899 34.214.899", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "6cf1ee31631e3b58", "ligne": 6882, "tableau": "p146-t557"}
-{"cellule": "65.996.616 65.996.616", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "9fff2c862e56d827", "ligne": 4649, "tableau": "p100-t531"}
-{"cellule": "32.629.116 32.629.116", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "d3698ed1af051647", "ligne": 6882, "tableau": "p146-t557"}
-{"actions": ["plf-2006-pap-culture#p010-t244:r2c4", "plf-2006-pap-culture#p010-t244:r3c4", "plf-2006-pap-culture#p010-t244:r6c4", "plf-2006-pap-culture#p010-t244:r7c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "135e2c9f98ccd05d", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p175", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 18638207.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-culture#p010-t244:r11c4", "valeur": 210886746.0}}
-{"actions": ["plf-2006-pap-culture#p010-t469:r2c4", "plf-2006-pap-culture#p010-t469:r3c4", "plf-2006-pap-culture#p010-t469:r6c4", "plf-2006-pap-culture#p010-t469:r7c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "2ab8fcba085e4d18", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p175", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 16462818.0, "tableau": "p010-t469", "total": {"source": "plf-2006-pap-culture#p010-t469:r11c4", "valeur": 141471901.0}}
-{"actions": ["plf-2006-pap-culture#p010-t469:r2c3", "plf-2006-pap-culture#p010-t469:r3c3", "plf-2006-pap-culture#p010-t469:r6c3", "plf-2006-pap-culture#p010-t469:r7c3", "plf-2006-pap-culture#p010-t469:r8c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "7414e64d3a2d9324", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p175", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 425675684.0, "tableau": "p010-t469", "total": {"source": "plf-2006-pap-culture#p010-t469:r11c3", "valeur": 460825716.0}}
-{"actions": ["plf-2006-pap-culture#p010-t469:r2c2", "plf-2006-pap-culture#p010-t469:r3c2", "plf-2006-pap-culture#p010-t469:r6c2", "plf-2006-pap-culture#p010-t469:r8c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "8322932997dc71a7", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p175", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 136504630.0, "tableau": "p010-t469", "total": {"source": "plf-2006-pap-culture#p010-t469:r11c2", "valeur": 178207534.0}}
-{"actions": ["plf-2006-pap-culture#p010-t244:r2c6", "plf-2006-pap-culture#p010-t244:r3c6", "plf-2006-pap-culture#p010-t244:r6c6", "plf-2006-pap-culture#p010-t244:r7c6", "plf-2006-pap-culture#p010-t244:r8c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "b2817f1a1f4502b3", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p175", "statut": "prevision", "unite": "euro"}, "somme": 670867129.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-culture#p010-t244:r11c6", "valeur": 1082163806.0}}
-{"actions": ["plf-2006-pap-culture#p010-t244:r2c2", "plf-2006-pap-culture#p010-t244:r3c2", "plf-2006-pap-culture#p010-t244:r6c2", "plf-2006-pap-culture#p010-t244:r8c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "b43d6e0e4bed166e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p175", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 136504630.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-culture#p010-t244:r11c2", "valeur": 178207534.0}}
-{"actions": ["plf-2006-pap-culture#p010-t469:r2c5", "plf-2006-pap-culture#p010-t469:r3c5", "plf-2006-pap-culture#p010-t469:r6c5", "plf-2006-pap-culture#p010-t469:r7c5", "plf-2006-pap-culture#p010-t469:r8c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "b611fb837301e02c", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p175", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 52824059.0, "tableau": "p010-t469", "total": {"source": "plf-2006-pap-culture#p010-t469:r11c5", "valeur": 195695157.0}}
-{"actions": ["plf-2006-pap-culture#p010-t244:r2c5", "plf-2006-pap-culture#p010-t244:r3c5", "plf-2006-pap-culture#p010-t244:r6c5", "plf-2006-pap-culture#p010-t244:r7c5", "plf-2006-pap-culture#p010-t244:r8c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "b65121363133f063", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p175", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 49954223.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-culture#p010-t244:r11c5", "valeur": 192095525.0}}
-{"actions": ["plf-2006-pap-culture#p010-t469:r2c6", "plf-2006-pap-culture#p010-t469:r3c6", "plf-2006-pap-culture#p010-t469:r6c6", "plf-2006-pap-culture#p010-t469:r7c6", "plf-2006-pap-culture#p010-t469:r8c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "bf6d89be67194546", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p175", "statut": "prevision", "unite": "euro"}, "somme": 631467191.0, "tableau": "p010-t469", "total": {"source": "plf-2006-pap-culture#p010-t469:r11c6", "valeur": 976200308.0}}
-{"actions": ["plf-2006-pap-culture#p010-t244:r2c3", "plf-2006-pap-culture#p010-t244:r3c3", "plf-2006-pap-culture#p010-t244:r6c3", "plf-2006-pap-culture#p010-t244:r7c3", "plf-2006-pap-culture#p010-t244:r8c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-culture", "documents": ["plf-2006-pap-culture"], "id": "ef439e8881379ac9", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p175", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 465770069.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-culture#p010-t244:r11c3", "valeur": 500974001.0}}
+{"controle": "chevron-seul", "tableau": "p006-t163"}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "chevron-seul", "tableau": "p091-t220"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t469"}
+{"controle": "en-tete-repete", "tableau": "p026-t229"}
+{"controle": "en-tete-repete", "tableau": "p034-t528"}
+{"controle": "en-tete-repete", "tableau": "p036-t546"}
+{"controle": "en-tete-repete", "tableau": "p051-t412"}
+{"controle": "en-tete-repete", "tableau": "p052-t241"}
+{"controle": "en-tete-repete", "tableau": "p053-t567"}
+{"controle": "en-tete-repete", "tableau": "p059-t130"}
+{"controle": "en-tete-repete", "tableau": "p064-t244"}
+{"controle": "en-tete-repete", "tableau": "p064-t432"}
+{"controle": "en-tete-repete", "tableau": "p065-t174"}
+{"controle": "en-tete-repete", "tableau": "p065-t362"}
+{"controle": "en-tete-repete", "tableau": "p077-t511"}
+{"controle": "en-tete-repete", "tableau": "p079-t556"}
+{"controle": "en-tete-repete", "tableau": "p084-t494"}
+{"controle": "en-tete-repete", "tableau": "p086-t493"}
+{"controle": "en-tete-repete", "tableau": "p096-t456"}
+{"controle": "en-tete-repete", "tableau": "p097-t241"}
+{"controle": "en-tete-repete", "tableau": "p108-t136"}
+{"controle": "en-tete-repete", "tableau": "p112-t244"}
+{"controle": "en-tete-repete", "tableau": "p112-t480"}
+{"controle": "en-tete-repete", "tableau": "p124-t634"}
+{"controle": "en-tete-repete", "tableau": "p132-t122"}
+{"controle": "en-tete-repete", "tableau": "p144-t272"}
+{"controle": "en-tete-repete", "tableau": "p145-t241"}
+{"controle": "en-tete-repete", "tableau": "p148-t498"}
+{"controle": "en-tete-repete", "tableau": "p150-t512"}
+{"controle": "en-tete-repete", "tableau": "p153-t136"}
+{"controle": "montant-en-double", "tableau": "p100-t531"}
+{"controle": "montant-en-double", "tableau": "p146-t557"}
+{"controle": "somme-des-actions", "tableau": "p010-t244"}
+{"controle": "somme-des-actions", "tableau": "p010-t469"}

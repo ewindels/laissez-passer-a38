@@ -1,8 +1,28 @@
-{"cellule": "1.021.836 1.021.836", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "cc084dc89f5b710c", "ligne": 1689, "tableau": "p038-t195"}
-{"cellule": "4.000.000 4.000.000", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "ef6cee4df85de29e", "ligne": 1689, "tableau": "p038-t195"}
-{"actions": ["plf-2006-pap-securite-sanitaire#p010-t244:r0c4", "plf-2006-pap-securite-sanitaire#p010-t244:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "65d4e699a6665337", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p228", "statut": "prevision", "unite": "euro"}, "somme": 63839969.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-securite-sanitaire#p010-t244:r6c4", "valeur": 104062592.0}}
-{"actions": ["plf-2006-pap-securite-sanitaire#p010-t416:r0c2", "plf-2006-pap-securite-sanitaire#p010-t416:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "7f6360a90ca4e23b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p228", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 58623715.0, "tableau": "p010-t416", "total": {"source": "plf-2006-pap-securite-sanitaire#p010-t416:r6c2", "valeur": 86225057.0}}
-{"actions": ["plf-2006-pap-securite-sanitaire#p010-t416:r0c3", "plf-2006-pap-securite-sanitaire#p010-t416:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "835a5564c0113872", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p228", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 5085847.0, "tableau": "p010-t416", "total": {"source": "plf-2006-pap-securite-sanitaire#p010-t416:r6c3", "valeur": 17414443.0}}
-{"actions": ["plf-2006-pap-securite-sanitaire#p010-t244:r0c2", "plf-2006-pap-securite-sanitaire#p010-t244:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "a7f72f6b9edd7a60", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p228", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 58668405.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-securite-sanitaire#p010-t244:r6c2", "valeur": 86406094.0}}
-{"actions": ["plf-2006-pap-securite-sanitaire#p010-t416:r0c4", "plf-2006-pap-securite-sanitaire#p010-t416:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "b9566de735d9c7fe", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p228", "statut": "prevision", "unite": "euro"}, "somme": 63709562.0, "tableau": "p010-t416", "total": {"source": "plf-2006-pap-securite-sanitaire#p010-t416:r6c4", "valeur": 103639500.0}}
-{"actions": ["plf-2006-pap-securite-sanitaire#p010-t244:r0c3", "plf-2006-pap-securite-sanitaire#p010-t244:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-securite-sanitaire", "documents": ["plf-2006-pap-securite-sanitaire"], "id": "e7cfe75826da43c8", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p228", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 5171564.0, "tableau": "p010-t244", "total": {"source": "plf-2006-pap-securite-sanitaire#p010-t244:r6c3", "valeur": 17656498.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t416"}
+{"controle": "en-tete-repete", "tableau": "p020-t714"}
+{"controle": "en-tete-repete", "tableau": "p021-t482"}
+{"controle": "en-tete-repete", "tableau": "p021-t559"}
+{"controle": "en-tete-repete", "tableau": "p022-t297"}
+{"controle": "en-tete-repete", "tableau": "p031-t332"}
+{"controle": "en-tete-repete", "tableau": "p032-t241"}
+{"controle": "en-tete-repete", "tableau": "p032-t574"}
+{"controle": "en-tete-repete", "tableau": "p041-t103"}
+{"controle": "en-tete-repete", "tableau": "p044-t136"}
+{"controle": "en-tete-repete", "tableau": "p046-t244"}
+{"controle": "en-tete-repete", "tableau": "p046-t528"}
+{"controle": "en-tete-repete", "tableau": "p047-t174"}
+{"controle": "en-tete-repete", "tableau": "p047-t458"}
+{"controle": "en-tete-repete", "tableau": "p062-t097"}
+{"controle": "en-tete-repete", "tableau": "p063-t165"}
+{"controle": "en-tete-repete", "tableau": "p081-t414"}
+{"controle": "en-tete-repete", "tableau": "p082-t241"}
+{"controle": "en-tete-repete", "tableau": "p083-t579"}
+{"controle": "en-tete-repete", "tableau": "p087-t106"}
+{"controle": "montant-en-double", "tableau": "p038-t195"}
+{"controle": "somme-des-actions", "tableau": "p010-t244"}
+{"controle": "somme-des-actions", "tableau": "p010-t416"}

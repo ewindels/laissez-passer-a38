@@ -1,12 +1,9 @@
-{"cellule": "80 80", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "01b592d3b7079c52", "ligne": 9991, "tableau": "p184-t138"}
-{"cellule": "15 15", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "0a2e629ccbac668c", "ligne": 9880, "tableau": "p181-t138"}
-{"cellule": "20 20", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "19d592eeba88adff", "ligne": 9922, "tableau": "p182-t138"}
-{"cellule": "10 10", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "3b7001863161dfab", "ligne": 9933, "tableau": "p182-t138"}
-{"cellule": "40 40", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "6378112a20d6d68a", "ligne": 9894, "tableau": "p181-t138"}
-{"cellule": "40 40", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "738bd90c8b0a3185", "ligne": 9925, "tableau": "p182-t138"}
-{"cellule": "20 20", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "9ba3275266608fe6", "ligne": 9962, "tableau": "p183-t138"}
-{"cellule": "70 70", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "a8f6957cc9414f09", "ligne": 9957, "tableau": "p183-t138"}
-{"cellule": "70 70", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "abd2d5a2e5c27189", "ligne": 9928, "tableau": "p182-t138"}
-{"cellule": "20 20", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "b1aaf7f1901acdfd", "ligne": 9973, "tableau": "p183-t138"}
-{"cellule": "35 35", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "c85688e6a679fc0d", "ligne": 9902, "tableau": "p181-t138"}
-{"cellule": "40 40", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2006-vm-t2", "documents": ["plf-2006-vm-t2"], "id": "d7c28160b88345fb", "ligne": 9964, "tableau": "p183-t138"}
+{"controle": "chevron-seul", "tableau": "p143-t140"}
+{"controle": "chevron-seul", "tableau": "p181-t138"}
+{"controle": "chevron-seul", "tableau": "p182-t138"}
+{"controle": "chevron-seul", "tableau": "p183-t138"}
+{"controle": "chevron-seul", "tableau": "p184-t138"}
+{"controle": "montant-en-double", "tableau": "p181-t138"}
+{"controle": "montant-en-double", "tableau": "p182-t138"}
+{"controle": "montant-en-double", "tableau": "p183-t138"}
+{"controle": "montant-en-double", "tableau": "p184-t138"}

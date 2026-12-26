@@ -1,11 +1,26 @@
-{"cellule": "27 045 396 27 045 396", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "33b50d1e1f8ff044", "ligne": 1260, "tableau": "p041-t358"}
-{"cellule": "75 778 314 75 778 314", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "37fea57147a78d21", "ligne": 2649, "tableau": "p082-t358-x292"}
-{"cellule": "76 545 933 76 545 933", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "48510910bd044df7", "ligne": 2643, "tableau": "p082-t358"}
-{"cellule": "75 778 314 75 778 314", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "72e157e68952396e", "ligne": 2649, "tableau": "p082-t358-x292"}
-{"cellule": "17 437 821 17 437 821", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "7934defe728bf3a5", "ligne": 1266, "tableau": "p041-t358-x309"}
-{"cellule": "-115 -115", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "b0d0e70255f9dc86", "ligne": 1260, "tableau": "p041-t358"}
-{"cellule": "76 698 706 76 698 706", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "cc51514e671fd999", "ligne": 2643, "tableau": "p082-t358"}
-{"cellule": "539 093 962 502 924 620", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "0faa888b4de4e514", "ligne": 1260, "tableau": "p041-t358"}
-{"cellule": "512 654 925 476 485 583", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "5f6932f305b9af88", "ligne": 1266, "tableau": "p041-t358-x309"}
-{"cellule": "495 217 104 459 047 762", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "aa8cbecbcd623fb1", "ligne": 1266, "tableau": "p041-t358-x309"}
-{"cellule": "512 048 681 475 879 339", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-immigration-asile-et-integration", "documents": ["plr-2009-rap-immigration-asile-et-integration"], "id": "f9f2985056171a26", "ligne": 1260, "tableau": "p041-t358"}
+{"controle": "chevron-seul", "tableau": "p037-t137"}
+{"controle": "chevron-seul", "tableau": "p072-t342"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t464"}
+{"controle": "en-tete-repete", "tableau": "p020-t377"}
+{"controle": "en-tete-repete", "tableau": "p024-t236"}
+{"controle": "en-tete-repete", "tableau": "p036-t336"}
+{"controle": "en-tete-repete", "tableau": "p036-t459"}
+{"controle": "en-tete-repete", "tableau": "p044-t149"}
+{"controle": "en-tete-repete", "tableau": "p056-t439"}
+{"controle": "en-tete-repete", "tableau": "p056-t612"}
+{"controle": "en-tete-repete", "tableau": "p057-t174"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t499"}
+{"controle": "en-tete-repete", "tableau": "p069-t377"}
+{"controle": "en-tete-repete", "tableau": "p072-t342"}
+{"controle": "en-tete-repete", "tableau": "p073-t236"}
+{"controle": "en-tete-repete", "tableau": "p081-t212"}
+{"controle": "en-tete-repete", "tableau": "p096-t628"}
+{"controle": "en-tete-repete", "tableau": "p097-t131"}
+{"controle": "montant-en-double", "tableau": "p041-t358"}
+{"controle": "montant-en-double", "tableau": "p041-t358-x309"}
+{"controle": "montant-en-double", "tableau": "p082-t358"}
+{"controle": "montant-en-double", "tableau": "p082-t358-x292"}
+{"controle": "plusieurs-montants", "tableau": "p041-t358"}
+{"controle": "plusieurs-montants", "tableau": "p041-t358-x309"}

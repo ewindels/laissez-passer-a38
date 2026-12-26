@@ -1,10 +1,12 @@
-{"cellule": "Total des AE ouvertes 290 231 589 634 073 979 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "01c20b6954f78a6c", "ligne": 1604, "tableau": "p046-t244"}
-{"cellule": "Total des CP consommés 258 867 008 413 670 643 43 281 894 55 750 219 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "0695f3ce8eb33b21", "ligne": 1703, "tableau": "p048-t164"}
-{"cellule": "Total des CP ouverts 290 231 589 702 401 760 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "3725a564e651f3ff", "ligne": 1636, "tableau": "p046-t636"}
-{"cellule": "Total des CP consommés 284 096 804 500 569 772 29 779 403 71 276 193", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "42eb8d9b11ffc801", "ligne": 1637, "tableau": "p046-t636"}
-{"cellule": "Total des AE prévues en LFI 293 331 006 383 311 559 147 938 501 57 112 743", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "8cfeb60a1baede62", "ligne": 1601, "tableau": "p046-t244"}
-{"cellule": "Total des CP prévus en LFI 293 331 006 417 127 637 149 862 462 57 112 743", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "a79f4241d63a9be3", "ligne": 1633, "tableau": "p046-t636"}
-{"cellule": "Total des CP prévus en LFI 281 088 848 338 956 671 131 271 597 50 120 163 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "d39e7b045b8afa69", "ligne": 1702, "tableau": "p048-t164"}
-{"cellule": "Total des AE prévues en LFI 281 088 848 322 988 169 159 897 661 50 098 783 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "d776f87aa855f078", "ligne": 1670, "tableau": "p047-t504"}
-{"cellule": "Total des AE consommées 284 096 804 457 212 578 28 267 775 72 770 963", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "f01b8680e3da026a", "ligne": 1605, "tableau": "p046-t244"}
-{"cellule": "Total des AE consommées 258 867 008 391 753 720 32 525 116 57 112 639 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2024-rap-direction-de-l-action-du-gouvernement"], "id": "f66749bb2721aca4", "ligne": 1671, "tableau": "p047-t504"}
+{"controle": "en-tete-repete", "tableau": "p102-t229"}
+{"controle": "en-tete-repete", "tableau": "p102-t514"}
+{"controle": "en-tete-repete", "tableau": "p107-t229"}
+{"controle": "en-tete-repete", "tableau": "p107-t514"}
+{"controle": "en-tete-repete", "tableau": "p113-t229"}
+{"controle": "en-tete-repete", "tableau": "p113-t514"}
+{"controle": "en-tete-repete", "tableau": "p117-t447"}
+{"controle": "en-tete-repete", "tableau": "p118-t141"}
+{"controle": "plusieurs-montants", "tableau": "p046-t244"}
+{"controle": "plusieurs-montants", "tableau": "p046-t636"}
+{"controle": "plusieurs-montants", "tableau": "p047-t504"}
+{"controle": "plusieurs-montants", "tableau": "p048-t164"}

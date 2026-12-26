@@ -1,3 +1,12 @@
-{"cellule": "0,28 0,28", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2021-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2021-rap-conseil-et-controle-de-l-etat"], "id": "7ed13bc63298f3a9", "ligne": 4983, "tableau": "p130-t400"}
-{"cellule": "Total des AE prévues en LFI 361 415 305 133 375 470 12 300 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2021-rap-conseil-et-controle-de-l-etat"], "id": "a1e6650cc9dd9838", "ligne": 963, "tableau": "p030-t360"}
-{"cellule": "Total des AE ouvertes 365 987 174 239 079 314 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2021-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2021-rap-conseil-et-controle-de-l-etat"], "id": "c97e4450ac6c0779", "ligne": 905, "tableau": "p029-t263"}
+{"controle": "en-tete-repete", "tableau": "p038-t682"}
+{"controle": "en-tete-repete", "tableau": "p040-t119"}
+{"controle": "en-tete-repete", "tableau": "p042-t189"}
+{"controle": "en-tete-repete", "tableau": "p102-t136"}
+{"controle": "en-tete-repete", "tableau": "p102-t258"}
+{"controle": "en-tete-repete", "tableau": "p105-t464"}
+{"controle": "en-tete-repete", "tableau": "p116-t630"}
+{"controle": "en-tete-repete", "tableau": "p118-t320"}
+{"controle": "en-tete-repete", "tableau": "p119-t158"}
+{"controle": "montant-en-double", "tableau": "p130-t400"}
+{"controle": "plusieurs-montants", "tableau": "p029-t263"}
+{"controle": "plusieurs-montants", "tableau": "p030-t360"}

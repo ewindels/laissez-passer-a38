@@ -1,13 +1,25 @@
-{"cellule": "3 633 215 542 3 633 215 542", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "18bf3a89d93e8984", "ligne": 712, "tableau": "p028-t358-x292"}
-{"cellule": "714 363 963 714 363 963", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "1def241e87bd2696", "ligne": 2327, "tableau": "p077-t358-x309"}
-{"cellule": "714 363 963 714 363 963", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "220cbeca9fb4bb70", "ligne": 2327, "tableau": "p077-t358-x309"}
-{"cellule": "714 363 963 714 363 963", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "3917c1b2defec300", "ligne": 2321, "tableau": "p077-t358"}
-{"cellule": "739 999 228 739 999 228", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "666e19e9343509f4", "ligne": 1382, "tableau": "p049-t358-x309"}
-{"cellule": "3 633 215 542 3 633 215 542", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "714873891f8f2a3f", "ligne": 706, "tableau": "p028-t358"}
-{"cellule": "3 634 190 574 3 634 190 574", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "7a0c172b91f7006d", "ligne": 706, "tableau": "p028-t358"}
-{"cellule": "714 363 963 714 363 963", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "82f4191a60b0a074", "ligne": 2321, "tableau": "p077-t358"}
-{"cellule": "739 999 228 739 999 228", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "8889de19545d506e", "ligne": 1382, "tableau": "p049-t358-x309"}
-{"cellule": "739 999 228 739 999 228", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "8c12fb163fc3bfce", "ligne": 1376, "tableau": "p049-t358"}
-{"cellule": "739 999 228 739 999 228", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "d0132bfa44359e0f", "ligne": 1376, "tableau": "p049-t358"}
-{"cellule": "3 633 215 542 3 633 215 542", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "efe4ad259bbfa599", "ligne": 712, "tableau": "p028-t358-x292"}
-{"controle": "titre-ministre-colle", "doc": "plr-2009-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2009-rap-regimes-sociaux-et-de-retraite"], "id": "2ab7945418f77828", "ligne": 1798, "texte": "### RÉGIME DE RETRAITE DES MINES, DE LA SEITA ET DIVERS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
+{"controle": "en-tete-repete", "tableau": "p017-t255"}
+{"controle": "en-tete-repete", "tableau": "p017-t488"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p037-t254"}
+{"controle": "en-tete-repete", "tableau": "p037-t456"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p038-t441"}
+{"controle": "en-tete-repete", "tableau": "p039-t377"}
+{"controle": "en-tete-repete", "tableau": "p042-t236"}
+{"controle": "en-tete-repete", "tableau": "p048-t221"}
+{"controle": "en-tete-repete", "tableau": "p053-t427"}
+{"controle": "en-tete-repete", "tableau": "p053-t600"}
+{"controle": "en-tete-repete", "tableau": "p064-t254"}
+{"controle": "en-tete-repete", "tableau": "p065-t254"}
+{"controle": "en-tete-repete", "tableau": "p066-t255"}
+{"controle": "en-tete-repete", "tableau": "p066-t530"}
+{"controle": "en-tete-repete", "tableau": "p069-t236"}
+{"controle": "en-tete-repete", "tableau": "p075-t221"}
+{"controle": "montant-en-double", "tableau": "p028-t358"}
+{"controle": "montant-en-double", "tableau": "p028-t358-x292"}
+{"controle": "montant-en-double", "tableau": "p049-t358"}
+{"controle": "montant-en-double", "tableau": "p049-t358-x309"}
+{"controle": "montant-en-double", "tableau": "p077-t358"}
+{"controle": "montant-en-double", "tableau": "p077-t358-x309"}
+{"controle": "titre-ministre-colle", "page": 61}

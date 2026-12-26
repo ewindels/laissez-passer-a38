@@ -1,1 +1,7 @@
-{"cellule": "55 55", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-economie", "documents": ["plf-2018-pap-economie"], "id": "5185a8654dc59eea", "ligne": 2664, "tableau": "p080-t616"}
+{"controle": "en-tete-repete", "tableau": "p046-t451"}
+{"controle": "en-tete-repete", "tableau": "p048-t140"}
+{"controle": "en-tete-repete", "tableau": "p111-t150"}
+{"controle": "en-tete-repete", "tableau": "p112-t425"}
+{"controle": "en-tete-repete", "tableau": "p142-t521"}
+{"controle": "en-tete-repete", "tableau": "p143-t389"}
+{"controle": "montant-en-double", "tableau": "p080-t616"}

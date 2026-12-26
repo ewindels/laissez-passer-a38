@@ -1,9 +1,23 @@
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "01f0eabb4f805287", "ligne": 3504, "page": 180, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "1193d8a46304e3e0", "ligne": 1999, "page": 112, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "5b82990959eb3743", "ligne": 4184, "page": 207, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "5fd98148c6fa68eb", "ligne": 2411, "page": 127, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "8983fe2ff1b3cff6", "ligne": 446, "page": 26, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "becd38d663ff2369", "ligne": 384, "page": 25, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "d27a8ea38bc2eb1f", "ligne": 2234, "page": 121, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "f94b005f93ae4e9b", "ligne": 4121, "page": 206, "paragraphes": 16}
-{"cellule": "Objectif initial d'adhésions 435 000 - - - - - Maternité Nombre d'adhésions 434 167 453 485 402 695 201 068 102 379 61 600 (Sortie Taux d'acceptation (1) 92% 94% 94% 93% 92% 90% Standard et 35 000 60 ", "colonne": 0, "controle": "plusieurs-montants", "doc": "placss-2024-repss-maladie", "documents": ["placss-2024-repss-maladie"], "id": "1f5fd66a09e93097", "ligne": 3059, "tableau": "p162-t237"}
+{"controle": "chevron-seul", "tableau": "p176-t078"}
+{"controle": "chevron-seul", "tableau": "p205-t304"}
+{"controle": "chevron-seul", "tableau": "p205-t436"}
+{"controle": "chevron-seul", "tableau": "p229-t126"}
+{"controle": "chevron-seul", "tableau": "p230-t056"}
+{"controle": "chevron-seul", "tableau": "p231-t056"}
+{"controle": "chevron-seul", "tableau": "p232-t056"}
+{"controle": "chevron-seul", "tableau": "p233-t056"}
+{"controle": "chevron-seul", "tableau": "p234-t069"}
+{"controle": "en-tete-repete", "tableau": "p171-t064"}
+{"controle": "en-tete-repete", "tableau": "p171-t491"}
+{"controle": "en-tete-repete", "tableau": "p172-t205"}
+{"controle": "en-tete-repete", "tableau": "p195-t240"}
+{"controle": "en-tete-repete", "tableau": "p219-t213"}
+{"controle": "nombres-isoles", "page": 112}
+{"controle": "nombres-isoles", "page": 121}
+{"controle": "nombres-isoles", "page": 127}
+{"controle": "nombres-isoles", "page": 180}
+{"controle": "nombres-isoles", "page": 206}
+{"controle": "nombres-isoles", "page": 207}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "plusieurs-montants", "tableau": "p162-t237"}

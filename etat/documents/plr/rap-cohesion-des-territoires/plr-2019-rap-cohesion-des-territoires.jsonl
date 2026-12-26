@@ -1,3 +1,12 @@
-{"cellule": "28 28", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2019-rap-cohesion-des-territoires", "documents": ["plr-2019-rap-cohesion-des-territoires"], "id": "088dd506e2d9c05f", "ligne": 5027, "tableau": "p144-t611"}
-{"cellule": "26 26", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2019-rap-cohesion-des-territoires", "documents": ["plr-2019-rap-cohesion-des-territoires"], "id": "61b4feb85547b0f8", "ligne": 5027, "tableau": "p144-t611"}
-{"cellule": "25 25", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2019-rap-cohesion-des-territoires", "documents": ["plr-2019-rap-cohesion-des-territoires"], "id": "e74fc2f4a73c9197", "ligne": 5027, "tableau": "p144-t611"}
+{"controle": "en-tete-repete", "tableau": "p131-t417"}
+{"controle": "en-tete-repete", "tableau": "p136-t390"}
+{"controle": "en-tete-repete", "tableau": "p137-t141"}
+{"controle": "en-tete-repete", "tableau": "p141-t570"}
+{"controle": "en-tete-repete", "tableau": "p142-t213"}
+{"controle": "en-tete-repete", "tableau": "p142-t506"}
+{"controle": "en-tete-repete", "tableau": "p145-t601"}
+{"controle": "en-tete-repete", "tableau": "p146-t506"}
+{"controle": "en-tete-repete", "tableau": "p151-t213"}
+{"controle": "en-tete-repete", "tableau": "p151-t506"}
+{"controle": "en-tete-repete", "tableau": "p180-t481"}
+{"controle": "montant-en-double", "tableau": "p144-t611"}

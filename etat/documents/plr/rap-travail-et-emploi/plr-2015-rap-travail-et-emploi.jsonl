@@ -1,10 +1,21 @@
-{"cellule": "13 13", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "0eb402f06e8f50d2", "ligne": 2462, "tableau": "p070-t497"}
-{"cellule": "1 372 1 372", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "1c5b895e0819175e", "ligne": 2466, "tableau": "p070-t497"}
-{"cellule": "90 90", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "82b27e29d1d400f3", "ligne": 8448, "tableau": "p217-t522"}
-{"cellule": "3 486 3 486", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "97b57ed572f6414a", "ligne": 2464, "tableau": "p070-t497"}
-{"cellule": "87 87", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "a230cbd0de30abb3", "ligne": 5192, "tableau": "p138-t438"}
-{"cellule": "1 372 1 372", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "ba78d057e70f6fd8", "ligne": 2464, "tableau": "p070-t497"}
-{"cellule": "46 634 46 634", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "cf7d31f87683d7b3", "ligne": 2464, "tableau": "p070-t497"}
-{"cellule": "3 486 3 486", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "ea963511ac65b3bd", "ligne": 2466, "tableau": "p070-t497"}
-{"cellule": "- 169 077 215 106 384 183", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "d6ef9967b7329c26", "ligne": 4671, "tableau": "p126-t640"}
-{"cellule": "282 351 274 191 280 052 Estimation du stock fin 2015", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2015-rap-travail-et-emploi", "documents": ["plr-2015-rap-travail-et-emploi"], "id": "f2ec0e6f5552ec24", "ligne": 4671, "tableau": "p126-t640"}
+{"controle": "en-tete-repete", "tableau": "p068-t556"}
+{"controle": "en-tete-repete", "tableau": "p074-t581"}
+{"controle": "en-tete-repete", "tableau": "p075-t130"}
+{"controle": "en-tete-repete", "tableau": "p077-t306"}
+{"controle": "en-tete-repete", "tableau": "p077-t509"}
+{"controle": "en-tete-repete", "tableau": "p080-t476"}
+{"controle": "en-tete-repete", "tableau": "p081-t130"}
+{"controle": "en-tete-repete", "tableau": "p126-t640"}
+{"controle": "en-tete-repete", "tableau": "p139-t591"}
+{"controle": "en-tete-repete", "tableau": "p140-t130"}
+{"controle": "en-tete-repete", "tableau": "p169-t350"}
+{"controle": "en-tete-repete", "tableau": "p169-t553"}
+{"controle": "en-tete-repete", "tableau": "p219-t602"}
+{"controle": "en-tete-repete", "tableau": "p220-t130"}
+{"controle": "en-tete-repete", "tableau": "p222-t370"}
+{"controle": "en-tete-repete", "tableau": "p222-t573"}
+{"controle": "en-tete-repete", "tableau": "p223-t174"}
+{"controle": "montant-en-double", "tableau": "p070-t497"}
+{"controle": "montant-en-double", "tableau": "p138-t438"}
+{"controle": "montant-en-double", "tableau": "p217-t522"}
+{"controle": "plusieurs-montants", "tableau": "p126-t640"}

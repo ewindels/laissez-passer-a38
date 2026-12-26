@@ -1,4 +1,8 @@
-{"cellule": "-16,5 -16,5", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2016-neb-securites", "documents": ["cour-des-comptes-2016-neb-securites"], "id": "48e86fb1908fff6c", "ligne": 525, "tableau": "p030-t417"}
-{"cellule": "-59 -59", "colonne": 10, "controle": "montant-en-double", "doc": "cour-des-comptes-2016-neb-securites", "documents": ["cour-des-comptes-2016-neb-securites"], "id": "a3da3009ba5610cf", "ligne": 525, "tableau": "p030-t417"}
-{"cellule": "-59 -59", "colonne": 9, "controle": "montant-en-double", "doc": "cour-des-comptes-2016-neb-securites", "documents": ["cour-des-comptes-2016-neb-securites"], "id": "d4f636747c679634", "ligne": 525, "tableau": "p030-t417"}
-{"cellule": "-16,5 -16,5", "colonne": 4, "controle": "montant-en-double", "doc": "cour-des-comptes-2016-neb-securites", "documents": ["cour-des-comptes-2016-neb-securites"], "id": "e36f1a5f8825e620", "ligne": 525, "tableau": "p030-t417"}
+{"controle": "chevron-seul", "tableau": "p065-t271"}
+{"controle": "chevron-seul", "tableau": "p066-t255"}
+{"controle": "chevron-seul", "tableau": "p070-t116"}
+{"controle": "en-tete-repete", "tableau": "p027-t203"}
+{"controle": "en-tete-repete", "tableau": "p040-t381"}
+{"controle": "en-tete-repete", "tableau": "p044-t358"}
+{"controle": "en-tete-repete", "tableau": "p070-t116"}
+{"controle": "montant-en-double", "tableau": "p030-t417"}

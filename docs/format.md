@@ -243,6 +243,17 @@ guillemet).
 - **Niveau** : un `›` par niveau sous le premier, en tête de la première cellule, suivi d'une espace
   (`› 03 – …`, `›› 03-31 – …`). Un niveau ne saute pas : une rangée est au plus un niveau sous celle du dessus.
   C'est ce que la source dit par le retrait, le gras ou le code.
+  Une marque de niveau porte toujours un libellé : `›` seul dans la première cellule n'est pas une rangée.
+- **Cellule fusionnée en hauteur** : une cellule que la source étend sur plusieurs rangées se répète dans
+  chacune, comme une cellule fusionnée de l'en-tête se répète dans le chemin de chaque colonne (section 5.4).
+  Chaque rangée dit ainsi tout son sens par elle-même.
+
+  ```markdown
+  | Opérations | Évènements | Dates |
+  | --- | --- | --- |
+  | SCORPION | Lancement du stade de réalisation | octobre 2014 |
+  | SCORPION | Livraison du premier Griffon | juillet 2019 |
+  ```
 - **Ligne suivante d'une même rangée** : `+`, seul dans la première cellule. Elle ne porte pas de libellé :
   seulement ses montants, et son terme (ci-dessous). C'est la forme des PAP et RAP qui impriment deux lignes de
   montants par action.

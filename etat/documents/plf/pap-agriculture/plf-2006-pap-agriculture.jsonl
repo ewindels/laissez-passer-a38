@@ -1,11 +1,42 @@
-{"cellule": "28 635 840 28 635 840", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "75169284f3d52e59", "ligne": 2525, "tableau": "p054-t103"}
-{"cellule": "32 400 000 32 400 000", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "acc0696bdd917163", "ligne": 2351, "tableau": "p051-t103"}
-{"cellule": "32 400 000 32 400 000", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "fbaa7441cae523f6", "ligne": 2351, "tableau": "p051-t103"}
-{"actions": ["plf-2006-pap-agriculture#p126-t408:r0c6", "plf-2006-pap-agriculture#p126-t408:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "47ac495eb205609a", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p215", "statut": "prevision", "unite": "euro"}, "somme": 305367738.0, "tableau": "p126-t408", "total": {"source": "plf-2006-pap-agriculture#p126-t408:r6c6", "valeur": 431992210.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t408:r0c4", "plf-2006-pap-agriculture#p126-t408:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "4c5cabe8be775b87", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p215", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 18836619.0, "tableau": "p126-t408", "total": {"source": "plf-2006-pap-agriculture#p126-t408:r6c4", "valeur": 19859057.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t408:r0c3", "plf-2006-pap-agriculture#p126-t408:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "55cc2a22a2837021", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p215", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 58505462.0, "tableau": "p126-t408", "total": {"source": "plf-2006-pap-agriculture#p126-t408:r6c3", "valeur": 74541079.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t408:r0c2", "plf-2006-pap-agriculture#p126-t408:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "9fe5795de77ef3e7", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p215", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 226640004.0, "tableau": "p126-t408", "total": {"source": "plf-2006-pap-agriculture#p126-t408:r6c2", "valeur": 336206421.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t244:r0c6", "plf-2006-pap-agriculture#p126-t244:r5c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "c0dfed81cb288a5b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p215", "statut": "prevision", "unite": "euro"}, "somme": 335021612.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-agriculture#p126-t244:r6c6", "valeur": 461789421.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t244:r0c4", "plf-2006-pap-agriculture#p126-t244:r5c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "d720d4ccd0fc7740", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p215", "statut": "prevision", "titre": "t5", "unite": "euro"}, "somme": 34933713.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-agriculture#p126-t244:r6c4", "valeur": 36099488.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t244:r0c2", "plf-2006-pap-agriculture#p126-t244:r5c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "da9260a530f5cd54", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p215", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 226640004.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-agriculture#p126-t244:r6c2", "valeur": 336206421.0}}
-{"actions": ["plf-2006-pap-agriculture#p126-t244:r0c3", "plf-2006-pap-agriculture#p126-t244:r5c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-agriculture", "documents": ["plf-2006-pap-agriculture"], "id": "fc11809cb72fd348", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p215", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 72062242.0, "tableau": "p126-t244", "total": {"source": "plf-2006-pap-agriculture#p126-t244:r6c3", "valeur": 88097859.0}}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "chevron-seul", "tableau": "p051-t103"}
+{"controle": "chevron-seul", "tableau": "p154-t413"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t496"}
+{"controle": "en-tete-repete", "tableau": "p011-t174"}
+{"controle": "en-tete-repete", "tableau": "p011-t426"}
+{"controle": "en-tete-repete", "tableau": "p025-t097"}
+{"controle": "en-tete-repete", "tableau": "p026-t271"}
+{"controle": "en-tete-repete", "tableau": "p028-t564"}
+{"controle": "en-tete-repete", "tableau": "p030-t395"}
+{"controle": "en-tete-repete", "tableau": "p047-t523"}
+{"controle": "en-tete-repete", "tableau": "p048-t241"}
+{"controle": "en-tete-repete", "tableau": "p049-t489"}
+{"controle": "en-tete-repete", "tableau": "p051-t103"}
+{"controle": "en-tete-repete", "tableau": "p056-t106"}
+{"controle": "en-tete-repete", "tableau": "p060-t244"}
+{"controle": "en-tete-repete", "tableau": "p060-t416"}
+{"controle": "en-tete-repete", "tableau": "p069-t352"}
+{"controle": "en-tete-repete", "tableau": "p083-t236"}
+{"controle": "en-tete-repete", "tableau": "p084-t241"}
+{"controle": "en-tete-repete", "tableau": "p092-t106"}
+{"controle": "en-tete-repete", "tableau": "p096-t244"}
+{"controle": "en-tete-repete", "tableau": "p096-t416"}
+{"controle": "en-tete-repete", "tableau": "p115-t488"}
+{"controle": "en-tete-repete", "tableau": "p116-t241"}
+{"controle": "en-tete-repete", "tableau": "p120-t637"}
+{"controle": "en-tete-repete", "tableau": "p123-t106"}
+{"controle": "en-tete-repete", "tableau": "p126-t244"}
+{"controle": "en-tete-repete", "tableau": "p126-t408"}
+{"controle": "en-tete-repete", "tableau": "p143-t268"}
+{"controle": "en-tete-repete", "tableau": "p152-t125"}
+{"controle": "en-tete-repete", "tableau": "p153-t241"}
+{"controle": "en-tete-repete", "tableau": "p154-t413"}
+{"controle": "en-tete-repete", "tableau": "p156-t106"}
+{"controle": "montant-en-double", "tableau": "p051-t103"}
+{"controle": "montant-en-double", "tableau": "p054-t103"}
+{"controle": "somme-des-actions", "tableau": "p126-t244"}
+{"controle": "somme-des-actions", "tableau": "p126-t408"}

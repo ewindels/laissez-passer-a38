@@ -1,6 +1,15 @@
-{"cellule": "Total des AE consommées 250 317 244 10 885 000 174 423 598 53 243 887", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-medias", "documents": ["plr-2022-rap-medias"], "id": "0d163aa2ad9b91a8", "ligne": 1882, "tableau": "p064-t189"}
-{"cellule": "Total des CP prévus en LFI 21 782 374 265 576 989", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-medias", "documents": ["plr-2022-rap-medias"], "id": "1293951a6c8c0633", "ligne": 772, "tableau": "p027-t423"}
-{"cellule": "Total des CP consommés 250 327 494 16 533 000 174 548 191 28 016 350", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-medias", "documents": ["plr-2022-rap-medias"], "id": "383223a6a05e5901", "ligne": 1897, "tableau": "p064-t358"}
-{"cellule": "Total des AE prévues en LFI 21 782 374 265 576 989", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-medias", "documents": ["plr-2022-rap-medias"], "id": "a058ae75203f5b55", "ligne": 751, "tableau": "p027-t189"}
-{"cellule": "Total des CP consommés 22 047 987 254 052 307", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-medias", "documents": ["plr-2022-rap-medias"], "id": "a4c19dd6409341d5", "ligne": 773, "tableau": "p027-t423"}
-{"cellule": "Total des AE consommées 21 884 287 253 866 069", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-medias", "documents": ["plr-2022-rap-medias"], "id": "abfe87e1da2878c4", "ligne": 752, "tableau": "p027-t189"}
+{"controle": "en-tete-repete", "tableau": "p039-t136"}
+{"controle": "en-tete-repete", "tableau": "p089-t295"}
+{"controle": "en-tete-repete", "tableau": "p089-t580"}
+{"controle": "en-tete-repete", "tableau": "p095-t204"}
+{"controle": "en-tete-repete", "tableau": "p095-t489"}
+{"controle": "en-tete-repete", "tableau": "p100-t516"}
+{"controle": "en-tete-repete", "tableau": "p101-t141"}
+{"controle": "en-tete-repete", "tableau": "p106-t204"}
+{"controle": "en-tete-repete", "tableau": "p106-t489"}
+{"controle": "en-tete-repete", "tableau": "p112-t204"}
+{"controle": "en-tete-repete", "tableau": "p112-t489"}
+{"controle": "plusieurs-montants", "tableau": "p027-t189"}
+{"controle": "plusieurs-montants", "tableau": "p027-t423"}
+{"controle": "plusieurs-montants", "tableau": "p064-t189"}
+{"controle": "plusieurs-montants", "tableau": "p064-t358"}

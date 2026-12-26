@@ -1,6 +1,9 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2015-neb-pensions", "documents": ["cour-des-comptes-2015-neb-pensions"], "id": "04dcf5c4434d853e", "ligne": 327, "page": 13, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2015-neb-pensions", "documents": ["cour-des-comptes-2015-neb-pensions"], "id": "50f86d36f995e229", "ligne": 605, "page": 21, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2015-neb-pensions", "documents": ["cour-des-comptes-2015-neb-pensions"], "id": "8329e37cb5caf8ff", "ligne": 578, "page": 20, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2015-neb-pensions", "documents": ["cour-des-comptes-2015-neb-pensions"], "id": "cd527810f634a4aa", "ligne": 205, "page": 10, "paragraphes": 19}
-{"controle": "tableau-une-colonne", "doc": "cour-des-comptes-2015-neb-pensions", "documents": ["cour-des-comptes-2015-neb-pensions"], "id": "89157215e6759d22", "ligne": 377, "tableau": "p013-t566"}
-{"controle": "tableau-une-colonne", "doc": "cour-des-comptes-2015-neb-pensions", "documents": ["cour-des-comptes-2015-neb-pensions"], "id": "a1957b6b6f577c62", "ligne": 352, "tableau": "p013-t318"}
+{"controle": "en-tete-repete", "tableau": "p002-t354"}
+{"controle": "en-tete-repete", "tableau": "p014-t378"}
+{"controle": "en-tete-repete", "tableau": "p027-t266"}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 21}
+{"controle": "tableau-une-colonne", "tableau": "p013-t318"}
+{"controle": "tableau-une-colonne", "tableau": "p013-t566"}

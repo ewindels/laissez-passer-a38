@@ -1,13 +1,18 @@
-{"cellule": "63 63", "colonne": 2, "controle": "montant-en-double", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "40e193dd43ab1495", "ligne": 1712, "tableau": "p079-t295"}
-{"cellule": "12 12", "colonne": 0, "controle": "montant-en-double", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "b7d1daad3f446ef7", "ligne": 1071, "tableau": "p055-t482"}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "10d974b517f23528", "ligne": 1224, "page": 60, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "418683e292f9b84a", "ligne": 153, "page": 9, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "5647d1c7584a4832", "ligne": 327, "page": 19, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "5841b53860401feb", "ligne": 1899, "page": 88, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "5a3ad90b6a3ce82a", "ligne": 1956, "page": 89, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "5ec8d968e5b89bc2", "ligne": 1703, "page": 79, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "8c3b854a2d0a3cb5", "ligne": 1582, "page": 76, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "af64604e25933f92", "ligne": 395, "page": 23, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "c206620379c4c268", "ligne": 1556, "page": 75, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "f47a705a6f7bcfca", "ligne": 1061, "page": 55, "paragraphes": 10}
-{"cellule": "20R 977 973 978 974 971 972 93 95 13 84 11 94 66 91 30 06 83 68 34 77 74 09 04 57 10 62 82 81 47 65 02 54 60 05 59 26 90 24 78 42 23 08 03 31 87 07 89 58 46 63 45 51 18 19 27 28 73 76 67 69 64 25 01 4", "colonne": 0, "controle": "plusieurs-montants", "doc": "plfss-2022-repss-famille", "documents": ["plfss-2022-repss-famille"], "id": "d7c7336cb6e3b245", "ligne": 1908, "tableau": "p088-t224"}
+{"controle": "chevron-seul", "tableau": "p056-t075"}
+{"controle": "chevron-seul", "tableau": "p064-t508"}
+{"controle": "chevron-seul", "tableau": "p070-t240"}
+{"controle": "chevron-seul", "tableau": "p098-t537"}
+{"controle": "chevron-seul", "tableau": "p115-t135"}
+{"controle": "montant-en-double", "tableau": "p055-t482"}
+{"controle": "montant-en-double", "tableau": "p079-t295"}
+{"controle": "nombres-isoles", "page": 19}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 55}
+{"controle": "nombres-isoles", "page": 60}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "nombres-isoles", "page": 76}
+{"controle": "nombres-isoles", "page": 79}
+{"controle": "nombres-isoles", "page": 88}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "nombres-isoles", "page": 9}
+{"controle": "plusieurs-montants", "tableau": "p088-t224"}

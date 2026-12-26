@@ -1,7 +1,9 @@
-{"cellule": "Total des CP ouverts 457 028 778 132 613 712 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "20046a693ac08597", "ligne": 846, "tableau": "p026-t622"}
-{"cellule": "457 028 778 132 613 712", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "584b5f72aeee2d04", "ligne": 1084, "tableau": "p032-t254"}
-{"cellule": "51 535 956 141 973 370 48 920 645 130 705 640", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "5907278012dab22b", "ligne": 1078, "tableau": "p032-t254"}
-{"cellule": "193 686 459 179 626 285", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "5ac077888c027687", "ligne": 1078, "tableau": "p032-t254"}
-{"cellule": "439 901 876 130 708 306", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "afd104e0069caac6", "ligne": 1085, "tableau": "p032-t254"}
-{"cellule": "457 005 911 141 973 370", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "b75da18b09a600b1", "ligne": 1082, "tableau": "p032-t254"}
-{"cellule": "105 946 448 105 579 050", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2025-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2025-rap-conseil-et-controle-de-l-etat"], "id": "d5231e086ad8a972", "ligne": 1078, "tableau": "p032-t254"}
+{"controle": "en-tete-repete", "tableau": "p037-t164"}
+{"controle": "en-tete-repete", "tableau": "p040-t560"}
+{"controle": "en-tete-repete", "tableau": "p105-t471"}
+{"controle": "en-tete-repete", "tableau": "p117-t179"}
+{"controle": "en-tete-repete", "tableau": "p118-t457"}
+{"controle": "en-tete-repete", "tableau": "p119-t305"}
+{"controle": "en-tete-repete", "tableau": "p119-t649"}
+{"controle": "plusieurs-montants", "tableau": "p026-t622"}
+{"controle": "plusieurs-montants", "tableau": "p032-t254"}

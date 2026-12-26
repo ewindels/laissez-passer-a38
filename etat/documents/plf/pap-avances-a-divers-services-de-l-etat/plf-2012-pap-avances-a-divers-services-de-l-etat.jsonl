@@ -1,6 +1,15 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2012-pap-avances-a-divers-services-de-l-etat"], "id": "1b4e91cccb7828db", "ligne": 1109, "tableau": "p052-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2012-pap-avances-a-divers-services-de-l-etat"], "id": "31f58e60cedb690f", "ligne": 452, "tableau": "p023-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2012-pap-avances-a-divers-services-de-l-etat"], "id": "940805b45bc43599", "ligne": 782, "tableau": "p038-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2012-pap-avances-a-divers-services-de-l-etat"], "id": "2b7200913241198c", "ligne": 214, "texte": "### AVANCES À L’AGENCE DE SERVICES ET DE PAIEMENT, AU TITRE DU PRÉFINANCEMENT DES AIDES COMMUNAUTAIRES DE LA POLITIQUE AGRICOLE COMMUNE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2012-pap-avances-a-divers-services-de-l-etat"], "id": "3c91f2f4510cf9db", "ligne": 844, "texte": "### AVANCES À DES SERVICES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2012-pap-avances-a-divers-services-de-l-etat"], "id": "ab75c1c487369ea6", "ligne": 512, "texte": "### AVANCES À DES ORGANISMES DISTINCTS DE L’ÉTAT ET GÉRANT DES SERVICES PUBLICS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p022-t221"}
+{"controle": "en-tete-repete", "tableau": "p032-t236"}
+{"controle": "en-tete-repete", "tableau": "p037-t221"}
+{"controle": "en-tete-repete", "tableau": "p043-t254"}
+{"controle": "en-tete-repete", "tableau": "p043-t387"}
+{"controle": "en-tete-repete", "tableau": "p044-t255"}
+{"controle": "en-tete-repete", "tableau": "p044-t387"}
+{"controle": "en-tete-repete", "tableau": "p051-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p023-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p038-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p052-t173"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 27}
+{"controle": "titre-ministre-colle", "page": 41}

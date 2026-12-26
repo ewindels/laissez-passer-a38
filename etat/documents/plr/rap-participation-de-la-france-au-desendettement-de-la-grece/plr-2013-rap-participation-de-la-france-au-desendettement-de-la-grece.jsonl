@@ -1,3 +1,14 @@
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-participation-de-la-france-au-desendettement-de-la-grece", "documents": ["plr-2013-rap-participation-de-la-france-au-desendettement-de-la-grece"], "id": "cfea792bb5b2cd35", "ligne": 424, "page": 22, "paragraphes": 5}
-{"cellule": "149 000 000 599 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2013-rap-participation-de-la-france-au-desendettement-de-la-grece", "documents": ["plr-2013-rap-participation-de-la-france-au-desendettement-de-la-grece"], "id": "b25bcd98dfbe0ed5", "ligne": 136, "tableau": "p009-t242"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-participation-de-la-france-au-desendettement-de-la-grece", "documents": ["plr-2013-rap-participation-de-la-france-au-desendettement-de-la-grece"], "id": "a934987fce04901e", "ligne": 626, "texte": "### RÉTROCESSIONS DE TROP-PERÇUS À LA BANQUE DE FRANCE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p009-t242"}
+{"controle": "chevron-seul", "tableau": "p018-t255"}
+{"controle": "chevron-seul", "tableau": "p018-t417"}
+{"controle": "chevron-seul", "tableau": "p021-t221"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t514"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t417"}
+{"controle": "en-tete-repete", "tableau": "p021-t221"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p029-t439"}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "titre-ministre-colle", "page": 27}

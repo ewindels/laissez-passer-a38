@@ -1,7 +1,56 @@
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "6c3d0cfa3314662e", "ligne": 4543, "page": 167, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "de7dd759276e5d1f", "ligne": 4514, "page": 166, "paragraphes": 3}
-{"cellule": "288 736 400 208 194 085", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "d87c4b68be2c940b", "ligne": 4828, "tableau": "p176-t320"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "225afed4aeae28ae", "ligne": 2726, "tableau": "p105-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "2e041683b685c308", "ligne": 3902, "tableau": "p145-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "3aa2d8b29c012437", "ligne": 5069, "tableau": "p185-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-solidarite", "documents": ["plf-2009-pap-solidarite"], "id": "c5ba36532a5c8d68", "ligne": 1673, "tableau": "p069-t173"}
+{"controle": "chevron-seul", "tableau": "p009-t165"}
+{"controle": "chevron-seul", "tableau": "p011-t272"}
+{"controle": "chevron-seul", "tableau": "p052-t497"}
+{"controle": "chevron-seul", "tableau": "p087-t342"}
+{"controle": "chevron-seul", "tableau": "p089-t137"}
+{"controle": "chevron-seul", "tableau": "p089-t470"}
+{"controle": "chevron-seul", "tableau": "p187-t460"}
+{"controle": "chevron-seul", "tableau": "p191-t113"}
+{"controle": "en-tete-repete", "tableau": "p013-t242"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t421"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t401"}
+{"controle": "en-tete-repete", "tableau": "p023-t236"}
+{"controle": "en-tete-repete", "tableau": "p033-t221"}
+{"controle": "en-tete-repete", "tableau": "p034-t126"}
+{"controle": "en-tete-repete", "tableau": "p048-t254"}
+{"controle": "en-tete-repete", "tableau": "p048-t421"}
+{"controle": "en-tete-repete", "tableau": "p049-t255"}
+{"controle": "en-tete-repete", "tableau": "p049-t421"}
+{"controle": "en-tete-repete", "tableau": "p051-t342"}
+{"controle": "en-tete-repete", "tableau": "p052-t497"}
+{"controle": "en-tete-repete", "tableau": "p055-t236"}
+{"controle": "en-tete-repete", "tableau": "p068-t221"}
+{"controle": "en-tete-repete", "tableau": "p084-t254"}
+{"controle": "en-tete-repete", "tableau": "p084-t467"}
+{"controle": "en-tete-repete", "tableau": "p085-t255"}
+{"controle": "en-tete-repete", "tableau": "p085-t467"}
+{"controle": "en-tete-repete", "tableau": "p087-t342"}
+{"controle": "en-tete-repete", "tableau": "p089-t137"}
+{"controle": "en-tete-repete", "tableau": "p089-t470"}
+{"controle": "en-tete-repete", "tableau": "p091-t236"}
+{"controle": "en-tete-repete", "tableau": "p104-t221"}
+{"controle": "en-tete-repete", "tableau": "p125-t254"}
+{"controle": "en-tete-repete", "tableau": "p125-t446"}
+{"controle": "en-tete-repete", "tableau": "p126-t255"}
+{"controle": "en-tete-repete", "tableau": "p126-t446"}
+{"controle": "en-tete-repete", "tableau": "p128-t342"}
+{"controle": "en-tete-repete", "tableau": "p129-t236"}
+{"controle": "en-tete-repete", "tableau": "p142-t221"}
+{"controle": "en-tete-repete", "tableau": "p143-t598"}
+{"controle": "en-tete-repete", "tableau": "p158-t254"}
+{"controle": "en-tete-repete", "tableau": "p159-t254"}
+{"controle": "en-tete-repete", "tableau": "p160-t255"}
+{"controle": "en-tete-repete", "tableau": "p161-t254"}
+{"controle": "en-tete-repete", "tableau": "p163-t236"}
+{"controle": "en-tete-repete", "tableau": "p175-t221"}
+{"controle": "en-tete-repete", "tableau": "p179-t188"}
+{"controle": "en-tete-repete", "tableau": "p179-t582"}
+{"controle": "nombres-isoles", "page": 166}
+{"controle": "nombres-isoles", "page": 167}
+{"controle": "plusieurs-montants", "tableau": "p176-t320"}
+{"controle": "suivi-cp-en-grille", "tableau": "p069-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p105-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p145-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p185-t173"}

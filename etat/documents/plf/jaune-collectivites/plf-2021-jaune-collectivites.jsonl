@@ -1,93 +1,59 @@
-{"cellule": "6 822 000 6 822 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "0308037371d825fc", "ligne": 1910, "tableau": "p053-t360"}
-{"cellule": "12 12", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "4c16609325dac4be", "ligne": 3595, "tableau": "p123-t140"}
-{"cellule": "76 700 76 700", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "541b7321d5df45f7", "ligne": 3612, "tableau": "p123-t140"}
-{"cellule": "88 200 88 200", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "7979cdfd5a2bf911", "ligne": 3612, "tableau": "p123-t140"}
-{"cellule": "11 360 11 360", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "a8c956044d6263e4", "ligne": 3601, "tableau": "p123-t140"}
-{"cellule": "90 552 000 90 552 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "ac1bc5fb934790b2", "ligne": 1914, "tableau": "p053-t360"}
-{"cellule": "1 752 1 752", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "aca73ae34abf12e3", "ligne": 3598, "tableau": "p123-t140"}
-{"cellule": "25 25", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "aeb12dc05a56ae72", "ligne": 3597, "tableau": "p123-t140"}
-{"cellule": "6 000 6 000", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "bfc8e62c32e1a5a4", "ligne": 3596, "tableau": "p123-t140"}
-{"cellule": "466 980 145 466 980 145", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "edb0782a04b485a9", "ligne": 1902, "tableau": "p053-t360"}
-{"cellule": "10 10", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "f1439578c95560e6", "ligne": 2686, "tableau": "p086-t129"}
-{"cellule": "6 245 6 245", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "fce270591cea1e63", "ligne": 3596, "tableau": "p123-t140"}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "07e5abaee31d3781", "ligne": 1261, "page": 33, "paragraphes": 34}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "1194161ca1f59347", "ligne": 317, "page": 15, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "2fbbe93e235ef367", "ligne": 503, "page": 17, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "31b967bd6e7b4dad", "ligne": 244, "page": 14, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "3432adcf915c920b", "ligne": 2479, "page": 80, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "3534f33fe773b46f", "ligne": 1791, "page": 49, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "4370248cbbfcdd78", "ligne": 2550, "page": 81, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "5013fe5f56ff34af", "ligne": 736, "page": 20, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "57eebeafdf814f48", "ligne": 4266, "page": 153, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "5ef88ad2e1bf3699", "ligne": 1672, "page": 47, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "806520e27c592eac", "ligne": 2134, "page": 65, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "89693a45fd946ccb", "ligne": 921, "page": 24, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "8e361cabe2627a59", "ligne": 460, "page": 16, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "9b79d2c29f4d9028", "ligne": 178, "page": 13, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "9d75a4e52c5b1b50", "ligne": 591, "page": 19, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "a5f0aabb4ee744c4", "ligne": 3892, "page": 136, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "a5f9b1edd1064abe", "ligne": 1045, "page": 27, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "a6c5b016ddc960e8", "ligne": 858, "page": 23, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "c8044a319c25c681", "ligne": 829, "page": 22, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "c94572cf16bb2a28", "ligne": 4399, "page": 157, "paragraphes": 9}
-{"cellule": "Communes 5 786 5 243 5 094 4 983 4 870 5 043 5 006 4 905 7 014 9 798 EPCI 5 728 3 759 3 745 3 699 3 810 3 925 4 294 4 457 5 735 6 911 Départements 6 002 3 241 3 131 2 995 2 917 2 736 3 073 2 042 2 253", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "018aa31d5d6cb244", "ligne": 2534, "tableau": "p080-t589"}
-{"cellule": "224 243 229 315 174 616 201 829", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "081c9ef814e06ef5", "ligne": 3589, "tableau": "p123-t140"}
-{"cellule": "258 535 258 535 287 679 295 857", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "0f365e399402839d", "ligne": 3594, "tableau": "p123-t140"}
-{"cellule": "3 651 763 791 18 0 89 151 1 625 146 266 995 217 1 2 23 51 139", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "11854da734d0ad8a", "ligne": 1741, "tableau": "p048-t141"}
-{"cellule": "181 495 185 725 157 650 211 528", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "1370efbc86bd8ce5", "ligne": 3600, "tableau": "p123-t140"}
-{"cellule": "182 257 182 257 195 283 195 406", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "18f3d6e7ec827fd1", "ligne": 3606, "tableau": "p123-t140"}
-{"cellule": "173 440 173 440 107 615 107 615", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "1aead2a824515cb7", "ligne": 3607, "tableau": "p123-t140"}
-{"cellule": "205 913 229 476 171 623 200 839", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "1d090125b1c41d11", "ligne": 3589, "tableau": "p123-t140"}
-{"cellule": "6 829 6 868 6 480 6 307 6 725 6 970 6 801 6 173 6 510 759 1 190 807 763 711 768 24 12 12 838 844 985 990 1 475 1 508 1 660 1 668 1 668 3 364 3 488 3 556 3 797 3 978 3 674 6 708 10 560 14 457 435 445 4", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "2002ff705e3710db", "ligne": 2443, "tableau": "p078-t129"}
-{"cellule": "288 199 333 077 328 842 378 792", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "2104a32e8a4acf1d", "ligne": 3600, "tableau": "p123-t140"}
-{"cellule": "535 339 489 546 499 482 398 735", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "214acf8872f3d7d3", "ligne": 3599, "tableau": "p123-t140"}
-{"cellule": "- 1 090 502 465 889 643", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "22e6e8f6e3015fd9", "ligne": 1902, "tableau": "p053-t360"}
-{"cellule": "2 692 569 18 0 98 210 1 608 130 271 983 224 3 1 39 145", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "27d864010bbf6e9e", "ligne": 1741, "tableau": "p048-t141"}
-{"cellule": "57 873 63 003 117 695 109 905", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "30964e2e44352163", "ligne": 3607, "tableau": "p123-t140"}
-{"cellule": "1 175 1 175 1 155 1 145 1 145 1 307 1 303 1 273 1 273 1 268 618 579 579 500 493", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "3878ba15eb28bfb7", "ligne": 2698, "tableau": "p086-t129"}
-{"cellule": "157 383 158 482 156 703 155 355", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "38b2aa8bc10c4d56", "ligne": 3586, "tableau": "p123-t140"}
-{"cellule": "177 634 338 362 618 935 565 710", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "3af96f30c3b9247d", "ligne": 3608, "tableau": "p123-t140"}
-{"cellule": "277 665 255 770 268 298 232 284", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "40b26780e55fb7b4", "ligne": 3589, "tableau": "p123-t140"}
-{"cellule": "352 302 761 412 589 537 871 579", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "51142b2b72c66dba", "ligne": 3608, "tableau": "p123-t140"}
-{"cellule": "164 221 169 020 170 093 168 384", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "53152c8fc4c84397", "ligne": 3594, "tableau": "p123-t140"}
-{"cellule": "7 880 8 085 7 779 7 924 9 159 10 263 10 658 1 988 2 051 2 062 2 140 2 174 2 244 2 300 › 5 859 5 861 5 861 5 861 5 861 5 862 5 782 6 442 6 449 6 536 6 727 6 840 6 971 7 027 3 212 3 214 3 213 3 437 3 55", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "581ca83708ad85c4", "ligne": 3839, "tableau": "p134-t140"}
-{"cellule": "651 458 684 623 803 511 705 254", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "5876b911cb791be8", "ligne": 3608, "tableau": "p123-t140"}
-{"cellule": "375 600 375 600 387 015 349 208", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "59fad570c520e249", "ligne": 3611, "tableau": "p123-t140"}
-{"cellule": "118 477 56 899 180 023 122 752", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "5b950de1331eadb4", "ligne": 3592, "tableau": "p123-t140"}
-{"cellule": "67 830 67 830 104 358 115 744", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "5c9fce2da75d4c4f", "ligne": 3607, "tableau": "p123-t140"}
-{"cellule": "178 220 117 123 128 170 212 110 46 50", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "6225b7a72b6e6606", "ligne": 2673, "tableau": "p086-t129"}
-{"cellule": "27 229 67 229 293 877 328 019", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "64f43f8dfb2cff13", "ligne": 3609, "tableau": "p123-t140"}
-{"cellule": "129 810 106 526 124 264 117 250", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "66ade2e63daebfea", "ligne": 3592, "tableau": "p123-t140"}
-{"cellule": "118 256 233 235 230 237 146 148 153 154 160 601 617 650 652 655 695 300 298 305 305 309 309 60 96 96 99", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "687c53a51dfba586", "ligne": 3841, "tableau": "p134-t140"}
-{"cellule": "3 851 967 557 43 - 4 5 142 283 1 546 130 262 918 237 3 41 141 - 1 4 131", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "6b427550580936f1", "ligne": 1741, "tableau": "p048-t141"}
-{"cellule": "448 206 423 859 384 382 375 808", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "72be57c9913e8720", "ligne": 3599, "tableau": "p123-t140"}
-{"cellule": "132 373 127 324 120 260 132 187", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "7f8454eb65a0e792", "ligne": 3607, "tableau": "p123-t140"}
-{"cellule": "175 271 105 721 157 379 91 090", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "8090770440e764e4", "ligne": 3592, "tableau": "p123-t140"}
-{"cellule": "218 451 237 314 215 291 214 321", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "8206870df2b17fd6", "ligne": 3589, "tableau": "p123-t140"}
-{"cellule": "172 146 125 123 116 106 98 483 483 412 406 379 345 316", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "898529266fd80d5c", "ligne": 2695, "tableau": "p086-t129"}
-{"cellule": "566 151 358 024 378 897 261 319", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "93bd3375c132433b", "ligne": 3600, "tableau": "p123-t140"}
-{"cellule": "117 282 121 662 115 639 116 805", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "977e9d6513ff49a1", "ligne": 3605, "tableau": "p123-t140"}
-{"cellule": "343 890 343 890 407 223 394 533", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "9a8d5958e7c4279c", "ligne": 3594, "tableau": "p123-t140"}
-{"cellule": "159 870 92 471 115 001 128 089", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "9d2fe67a15645976", "ligne": 3592, "tableau": "p123-t140"}
-{"cellule": "156 249 158 266 155 253 150 367", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "9dca39f1c7ea8220", "ligne": 3586, "tableau": "p123-t140"}
-{"cellule": "136 844 133 134 124 303 121 196", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "9df1a3cd6b2bb5db", "ligne": 3605, "tableau": "p123-t140"}
-{"cellule": "153 137 122 106 107 2 2 2 2 2 3 3 1 1 1 1 1 0 0 0 0 0 8 7 7 8 9 167 149 133 117 120 4 4 2 1 1", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "a33c0bf167555aa4", "ligne": 2675, "tableau": "p086-t129"}
-{"cellule": "› Communes 4 013 3 505 3 410 3 396 3 382 3 533 3 727 3 424 5 514 8 168 EPCI 5 384 3 212 3 223 3 201 3 329 3 438 3 891 3 971 5 219 6 075 Départements 5 069 2 316 2 281 2 216 2 218 2 137 2 462 1 568 1 7", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "a8cd77eb3a121ea5", "ligne": 2536, "tableau": "p080-t589"}
-{"cellule": "208 323 232 783 220 677 226 538", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "ab79019f817db206", "ligne": 3600, "tableau": "p123-t140"}
-{"cellule": "211 394 236 637 137 476 194 943", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "acc147afa4095902", "ligne": 3600, "tableau": "p123-t140"}
-{"cellule": "462 252 444 694 437 791 426 459", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "b72616c851b7dde6", "ligne": 3599, "tableau": "p123-t140"}
-{"cellule": "Communes 1 773 1 739 1 684 1 587 1 488 1 510 1 279 1 482 1 500 1 631 EPCI 344 547 522 497 481 488 403 485 516 835 Départements 933 926 849 779 698 599 611 474 535 532 Régions 200 190 173 160 147 132 1", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "cbd9c28ab17ec098", "ligne": 2538, "tableau": "p080-t589"}
-{"cellule": "37 238 40 422 117 320 120 731", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "ccc51a048353d58b", "ligne": 3605, "tableau": "p123-t140"}
-{"cellule": "156 164 158 164 157 790 159 144", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "cfb344e4ab377b2f", "ligne": 3586, "tableau": "p123-t140"}
-{"cellule": "- 2 137 802 027 539 632 796", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "d360ebb6558dee25", "ligne": 1898, "tableau": "p053-t360"}
-{"cellule": "325 131 326 431 461 788 465 208", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "d718b32a9b883b0c", "ligne": 3594, "tableau": "p123-t140"}
-{"cellule": "154 316 157 316 155 250 151 911", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "da9ece96bad7b531", "ligne": 3586, "tableau": "p123-t140"}
-{"cellule": "467 003 412 899 423 934 362 192", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "deb5c7859df8f372", "ligne": 3599, "tableau": "p123-t140"}
-{"cellule": "2 905 767 18 0 96 207 1 597 113 264 994 226 2 5 63 150", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "df00a727fa11df08", "ligne": 1741, "tableau": "p048-t141"}
-{"cellule": "494 896 458 938 525 809 485 491", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "dfeb68b094e7a3e0", "ligne": 3599, "tableau": "p123-t140"}
-{"cellule": "238 133 256 596 208 947 210 610", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "e28943fa0309681a", "ligne": 3589, "tableau": "p123-t140"}
-{"cellule": "429 328 429 328 430 380 426 765", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "e50be2a27d81256a", "ligne": 3594, "tableau": "p123-t140"}
-{"cellule": "92 237 102 651 116 868 126 043", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "e862bd1ad4f86023", "ligne": 3605, "tableau": "p123-t140"}
-{"cellule": "157 698 158 674 149 441 147 028", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "ef98f5317162ce62", "ligne": 3586, "tableau": "p123-t140"}
-{"cellule": "3 693 961 614 39 0 4 - 143 189 1 546 130 266 914 236 2 29 140 - 25", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "f1aad09aee846188", "ligne": 1741, "tableau": "p048-t141"}
-{"controle": "tableau-une-colonne", "doc": "plf-2021-jaune-collectivites", "documents": ["plf-2021-jaune-collectivites"], "id": "bcb2af978f1d1177", "ligne": 2532, "tableau": "p080-t589"}
+{"controle": "chevron-seul", "tableau": "p013-t248"}
+{"controle": "chevron-seul", "tableau": "p076-t158"}
+{"controle": "chevron-seul", "tableau": "p086-t129"}
+{"controle": "chevron-seul", "tableau": "p090-t244"}
+{"controle": "chevron-seul", "tableau": "p091-t174"}
+{"controle": "chevron-seul", "tableau": "p100-t176"}
+{"controle": "chevron-seul", "tableau": "p104-t175"}
+{"controle": "chevron-seul", "tableau": "p107-t190"}
+{"controle": "chevron-seul", "tableau": "p111-t175"}
+{"controle": "chevron-seul", "tableau": "p115-t176"}
+{"controle": "en-tete-repete", "tableau": "p046-t129"}
+{"controle": "en-tete-repete", "tableau": "p053-t360"}
+{"controle": "en-tete-repete", "tableau": "p068-t129"}
+{"controle": "en-tete-repete", "tableau": "p086-t129"}
+{"controle": "en-tete-repete", "tableau": "p099-t177"}
+{"controle": "en-tete-repete", "tableau": "p100-t176"}
+{"controle": "en-tete-repete", "tableau": "p102-t175"}
+{"controle": "en-tete-repete", "tableau": "p104-t175"}
+{"controle": "en-tete-repete", "tableau": "p107-t190"}
+{"controle": "en-tete-repete", "tableau": "p111-t175"}
+{"controle": "en-tete-repete", "tableau": "p115-t176"}
+{"controle": "en-tete-repete", "tableau": "p130-t130"}
+{"controle": "en-tete-repete", "tableau": "p133-t500"}
+{"controle": "en-tete-repete", "tableau": "p152-t560"}
+{"controle": "en-tete-repete", "tableau": "p168-t129"}
+{"controle": "en-tete-repete", "tableau": "p168-t347"}
+{"controle": "en-tete-repete", "tableau": "p168-t550"}
+{"controle": "en-tete-repete", "tableau": "p169-t143"}
+{"controle": "montant-en-double", "tableau": "p053-t360"}
+{"controle": "montant-en-double", "tableau": "p086-t129"}
+{"controle": "montant-en-double", "tableau": "p123-t140"}
+{"controle": "nombres-isoles", "page": 136}
+{"controle": "nombres-isoles", "page": 13}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 153}
+{"controle": "nombres-isoles", "page": 157}
+{"controle": "nombres-isoles", "page": 15}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 17}
+{"controle": "nombres-isoles", "page": 19}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "nombres-isoles", "page": 49}
+{"controle": "nombres-isoles", "page": 65}
+{"controle": "nombres-isoles", "page": 80}
+{"controle": "nombres-isoles", "page": 81}
+{"controle": "plusieurs-montants", "tableau": "p048-t141"}
+{"controle": "plusieurs-montants", "tableau": "p053-t360"}
+{"controle": "plusieurs-montants", "tableau": "p078-t129"}
+{"controle": "plusieurs-montants", "tableau": "p080-t589"}
+{"controle": "plusieurs-montants", "tableau": "p086-t129"}
+{"controle": "plusieurs-montants", "tableau": "p123-t140"}
+{"controle": "plusieurs-montants", "tableau": "p134-t140"}
+{"controle": "tableau-une-colonne", "tableau": "p080-t589"}

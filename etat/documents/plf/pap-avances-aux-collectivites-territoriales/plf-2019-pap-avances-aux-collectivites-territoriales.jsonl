@@ -1,4 +1,4 @@
-{"cellule": "102 727 800 351 102 727 800 351", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2019-pap-avances-aux-collectivites-territoriales"], "id": "6ad904eaf3a465ec", "ligne": 788, "tableau": "p034-t359"}
-{"cellule": "102 727 800 351 102 727 800 351", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2019-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2019-pap-avances-aux-collectivites-territoriales"], "id": "708b894616af4458", "ligne": 788, "tableau": "p034-t359"}
-{"cellule": "970 009 914 970 009 914", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2019-pap-avances-aux-collectivites-territoriales"], "id": "b6c1c48dc6382bd7", "ligne": 847, "tableau": "p036-t306"}
-{"cellule": "970 009 914 970 009 914", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2019-pap-avances-aux-collectivites-territoriales", "documents": ["plf-2019-pap-avances-aux-collectivites-territoriales"], "id": "d2a90dec7772a309", "ligne": 847, "tableau": "p036-t306"}
+{"controle": "en-tete-repete", "tableau": "p034-t359"}
+{"controle": "en-tete-repete", "tableau": "p036-t306"}
+{"controle": "montant-en-double", "tableau": "p034-t359"}
+{"controle": "montant-en-double", "tableau": "p036-t306"}

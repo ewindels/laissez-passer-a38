@@ -1,32 +1,56 @@
-{"cellule": "607 918 048 607 918 048", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "03915155a817c1b6", "ligne": 12589, "tableau": "p361-t420"}
-{"cellule": "7 862 7 862", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "078e2aaa67b7679b", "ligne": 4729, "tableau": "p137-t218"}
-{"cellule": "115 001 670 115 001 670", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "0d18f533de54ad8c", "ligne": 11374, "tableau": "p326-t546"}
-{"cellule": "149 019 948 149 019 948", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "1a22491bf607e60d", "ligne": 7509, "tableau": "p223-t694"}
-{"cellule": "2 175 2 175", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "1f0f5e0b15c993ff", "ligne": 16864, "tableau": "p478-t569"}
-{"cellule": "740 000 000 740 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "213193f8c810d04a", "ligne": 13075, "tableau": "p377-t406"}
-{"cellule": "981 985 219 981 985 219", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "2b9cbe7aae75d285", "ligne": 7778, "tableau": "p231-t340"}
-{"cellule": "131 240 000 131 240 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "32bcd80df64fae2b", "ligne": 11243, "tableau": "p323-t501"}
-{"cellule": "177 338 109 177 338 109", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "3d017ab96d5d1475", "ligne": 12720, "tableau": "p365-t722"}
-{"cellule": "166 752 423 166 752 423", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "4b0e74f45b35e644", "ligne": 11242, "tableau": "p323-t501"}
-{"cellule": "357 817 219 357 817 219", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "4e3e56bbf915cde1", "ligne": 7821, "tableau": "p232-t693"}
-{"cellule": "166 752 423 166 752 423", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "56616cf2eb238ceb", "ligne": 11242, "tableau": "p323-t501"}
-{"cellule": "134 551 954 134 551 954", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "58f6a24d52643637", "ligne": 11328, "tableau": "p325-t574"}
-{"cellule": "368 539 059 368 539 059", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "5f706ffe2fbedf60", "ligne": 7820, "tableau": "p232-t693"}
-{"cellule": "125 450 000 125 450 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "6129e51d66c59e5b", "ligne": 11375, "tableau": "p326-t546"}
-{"cellule": "981 985 219 981 985 219", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "737a55bbbbd37d20", "ligne": 7778, "tableau": "p231-t340"}
-{"cellule": "134 551 954 134 551 954", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "76e0f3492147566d", "ligne": 11328, "tableau": "p325-t574"}
-{"cellule": "149 019 948 149 019 948", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "7bd50c095619a6a9", "ligne": 7509, "tableau": "p223-t694"}
-{"cellule": "442 935 000 442 935 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "7bfd7b57de3c7568", "ligne": 11329, "tableau": "p325-t574"}
-{"cellule": "368 539 059 368 539 059", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "805b0c4617eb9e8d", "ligne": 7820, "tableau": "p232-t693"}
-{"cellule": "889 372 248 889 372 248", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "8785734e4ed0d7cb", "ligne": 7663, "tableau": "p227-t419"}
-{"cellule": "366 837 219 366 837 219", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "9ad082351a3e6a15", "ligne": 7821, "tableau": "p232-t693"}
-{"cellule": "125 450 000 125 450 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "9c7b943bfd5f559c", "ligne": 11375, "tableau": "p326-t546"}
-{"cellule": "15,98 15,98", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "a89869a1d596bae8", "ligne": 15809, "tableau": "p449-t298"}
-{"cellule": "442 935 000 442 935 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "b665bc6fa56e36f3", "ligne": 11329, "tableau": "p325-t574"}
-{"cellule": "607 918 048 607 918 048", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "b796bd41bf0d6b0b", "ligne": 12589, "tableau": "p361-t420"}
-{"cellule": "889 372 248 889 372 248", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "c28c90caea2802b3", "ligne": 7663, "tableau": "p227-t419"}
-{"cellule": "26,61 26,61", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "ca9f064dd6fe996e", "ligne": 16046, "tableau": "p454-t255"}
-{"cellule": "740 000 000 740 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "d3dc06fb26071909", "ligne": 13075, "tableau": "p377-t406"}
-{"cellule": "115 001 670 115 001 670", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "d9ad398c60701846", "ligne": 11374, "tableau": "p326-t546"}
-{"cellule": "131 240 000 131 240 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "e2b87a39b1c90a2d", "ligne": 11243, "tableau": "p323-t501"}
-{"cellule": "177 338 109 177 338 109", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-recherche", "documents": ["plf-2018-pap-recherche"], "id": "e3509470398410a9", "ligne": 12720, "tableau": "p365-t722"}
+{"controle": "chevron-seul", "tableau": "p080-t140"}
+{"controle": "chevron-seul", "tableau": "p080-t462"}
+{"controle": "chevron-seul", "tableau": "p081-t143"}
+{"controle": "chevron-seul", "tableau": "p082-t130"}
+{"controle": "chevron-seul", "tableau": "p082-t513"}
+{"controle": "chevron-seul", "tableau": "p083-t181"}
+{"controle": "chevron-seul", "tableau": "p083-t524"}
+{"controle": "chevron-seul", "tableau": "p084-t222"}
+{"controle": "chevron-seul", "tableau": "p084-t581"}
+{"controle": "chevron-seul", "tableau": "p085-t243"}
+{"controle": "chevron-seul", "tableau": "p085-t626"}
+{"controle": "chevron-seul", "tableau": "p086-t287"}
+{"controle": "chevron-seul", "tableau": "p090-t191"}
+{"controle": "chevron-seul", "tableau": "p120-t130"}
+{"controle": "chevron-seul", "tableau": "p125-t130"}
+{"controle": "chevron-seul", "tableau": "p129-t411"}
+{"controle": "chevron-seul", "tableau": "p140-t538"}
+{"controle": "chevron-seul", "tableau": "p278-t606"}
+{"controle": "chevron-seul", "tableau": "p292-t130"}
+{"controle": "chevron-seul", "tableau": "p302-t624"}
+{"controle": "chevron-seul", "tableau": "p332-t636"}
+{"controle": "chevron-seul", "tableau": "p386-t612"}
+{"controle": "chevron-seul", "tableau": "p434-t424"}
+{"controle": "en-tete-repete", "tableau": "p044-t132"}
+{"controle": "en-tete-repete", "tableau": "p077-t376"}
+{"controle": "en-tete-repete", "tableau": "p250-t256"}
+{"controle": "en-tete-repete", "tableau": "p250-t462"}
+{"controle": "en-tete-repete", "tableau": "p254-t557"}
+{"controle": "en-tete-repete", "tableau": "p255-t130"}
+{"controle": "en-tete-repete", "tableau": "p258-t242"}
+{"controle": "en-tete-repete", "tableau": "p258-t448"}
+{"controle": "en-tete-repete", "tableau": "p266-t482"}
+{"controle": "en-tete-repete", "tableau": "p267-t130"}
+{"controle": "en-tete-repete", "tableau": "p381-t321"}
+{"controle": "en-tete-repete", "tableau": "p381-t527"}
+{"controle": "en-tete-repete", "tableau": "p410-t699"}
+{"controle": "en-tete-repete", "tableau": "p411-t598"}
+{"controle": "en-tete-repete", "tableau": "p437-t461"}
+{"controle": "en-tete-repete", "tableau": "p438-t130"}
+{"controle": "en-tete-repete", "tableau": "p494-t394"}
+{"controle": "en-tete-repete", "tableau": "p505-t290"}
+{"controle": "en-tete-repete", "tableau": "p505-t496"}
+{"controle": "montant-en-double", "tableau": "p137-t218"}
+{"controle": "montant-en-double", "tableau": "p223-t694"}
+{"controle": "montant-en-double", "tableau": "p227-t419"}
+{"controle": "montant-en-double", "tableau": "p231-t340"}
+{"controle": "montant-en-double", "tableau": "p232-t693"}
+{"controle": "montant-en-double", "tableau": "p323-t501"}
+{"controle": "montant-en-double", "tableau": "p325-t574"}
+{"controle": "montant-en-double", "tableau": "p326-t546"}
+{"controle": "montant-en-double", "tableau": "p361-t420"}
+{"controle": "montant-en-double", "tableau": "p365-t722"}
+{"controle": "montant-en-double", "tableau": "p377-t406"}
+{"controle": "montant-en-double", "tableau": "p449-t298"}
+{"controle": "montant-en-double", "tableau": "p454-t255"}
+{"controle": "montant-en-double", "tableau": "p478-t569"}

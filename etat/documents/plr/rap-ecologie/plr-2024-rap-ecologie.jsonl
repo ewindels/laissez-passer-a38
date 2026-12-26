@@ -1,69 +1,74 @@
-{"cellule": "99 99", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "f7c8a335fc6e9cbd", "ligne": 4016, "tableau": "p100-t586"}
-{"cellule": "Total des AE prévues en LFI 139 324 017 5 418 420 129 749 263 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "01fd81471117cfb4", "ligne": 7250, "tableau": "p185-t175"}
-{"cellule": "Total des AE consommées 2 757 679 613 190 333 356 5 356 115 12 134 289 24 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "045aaeef48135436", "ligne": 20060, "tableau": "p532-t175"}
-{"cellule": "Total des CP prévus en LFI 144 693 497 5 052 888 124 763 083 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "150f46a41eaff57e", "ligne": 7267, "tableau": "p185-t362"}
-{"cellule": "135 905 743 188 816 100", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "1575014e52183140", "ligne": 1953, "tableau": "p055-t254"}
-{"cellule": "167 252 783 167 510 861", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "19160b32f7691f65", "ligne": 1955, "tableau": "p055-t254"}
-{"cellule": "Total des CP prévus en LFI 84 801 016 16 644 307 139 225 923 198 957", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "21925b69594f326e", "ligne": 5429, "tableau": "p136-t638"}
-{"cellule": "Total des CP prévus en LFI 170 994 040 7 948 329 333 030 246 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "231022b7c89159aa", "ligne": 7225, "tableau": "p184-t481"}
-{"cellule": "Total des AE prévues en LFI 57 036 316 1 052 718 844 13 236 034 233 954 296", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "2f7bd3849c951ba2", "ligne": 13092, "tableau": "p339-t244"}
-{"cellule": "57 420 592 125 543 322", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "324c1651856f8324", "ligne": 1954, "tableau": "p055-t254"}
-{"cellule": "1 025 515 400 969 045 647", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "36366e94071ca9e0", "ligne": 1948, "tableau": "p055-t254"}
-{"cellule": "Total des AE prévues en LFI 2 758 093 000 208 531 979 3 830 000 7 810 761 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "3a7056b85f050579", "ligne": 20059, "tableau": "p532-t175"}
-{"cellule": "Total des CP prévus en LFI 2 831 100 179 204 535 955 52 500 671 7 498 536 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "3d6a94af26e0a2e4", "ligne": 20012, "tableau": "p531-t136"}
-{"cellule": "Total des CP consommés 87 963 960 13 926 472 254 694 349 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "401d7b406c9c84cf", "ligne": 5430, "tableau": "p136-t638"}
-{"cellule": "167 252 783 167 510 861", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "401f67ae5b970775", "ligne": 1955, "tableau": "p055-t254"}
-{"cellule": "Total des CP ouverts 2 839 984 371 258 395 276 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "41414dcd72b69d92", "ligne": 20015, "tableau": "p531-t136"}
-{"cellule": "Total des AE consommées 95 070 594 12 921 728 256 756 785 3 179 286", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "41aa1a9a58876f72", "ligne": 5405, "tableau": "p136-t363"}
-{"cellule": "Total des AE consommées 2 829 145 217 450 174 590 -268 082 669 10 243 001 6 846 900", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "507500832511deac", "ligne": 19971, "tableau": "p530-t244"}
-{"cellule": "167 252 783 167 295 652", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "5fdac88cdec657ff", "ligne": 1955, "tableau": "p055-t254"}
-{"cellule": "Total des AE consommées 47 633 827 978 626 409 15 250 162 231 618 809", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "65e63092e45efa74", "ligne": 13096, "tableau": "p339-t244"}
-{"cellule": "Total des CP consommés 44 330 719 856 457 199 14 601 889 189 962 223 3 920 737", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "66a9d8234430a7b5", "ligne": 13179, "tableau": "p340-t664"}
-{"cellule": "265 280 099 260 443 888", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "6dff48faee31d520", "ligne": 1950, "tableau": "p055-t254"}
-{"cellule": "Total des CP consommés 17 780 400 2 135 000 281 754 172", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "6e764521f9f1855e", "ligne": 22880, "tableau": "p601-t362"}
-{"cellule": "Total des AE consommées 885 341 807 997 439 161 6 230 695 728", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "77f539a900f88557", "ligne": 1624, "tableau": "p045-t558"}
-{"cellule": "Total des AE ouvertes 2 839 984 371 261 425 675 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "7f82c957e13b626b", "ligne": 19970, "tableau": "p530-t244"}
-{"cellule": "Total des CP consommés 47 633 827 1 003 481 279 23 525 730 211 276 703", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "83a98d6dfdfc92dd", "ligne": 13124, "tableau": "p339-t576"}
-{"cellule": "265 280 099 257 426 329", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "89ef985c094f79a3", "ligne": 1950, "tableau": "p055-t254"}
-{"cellule": "Total des AE consommées 166 283 560 10 177 779 274 601 341 3 060 848", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "8b5c9b6ba7cf5f4f", "ligne": 7209, "tableau": "p184-t244"}
-{"cellule": "Total des CP prévus en LFI 53 788 876 866 383 150 25 486 034 197 492 507 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "8dbfb87f09258102", "ligne": 13178, "tableau": "p340-t664"}
-{"cellule": "910 190 293 605 879 635", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "91adcec71b075d47", "ligne": 1947, "tableau": "p055-t254"}
-{"cellule": "Total des CP consommés 2 829 145 217 211 732 846 30 652 783 10 366 715 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "950d51a7e6368cbc", "ligne": 20016, "tableau": "p531-t136"}
-{"cellule": "255 173 879 257 426 329", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "9af4f627377a4746", "ligne": 1950, "tableau": "p055-t254"}
-{"cellule": "331 768 931 270 796 860", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "9f61bc3f7a041f10", "ligne": 1953, "tableau": "p055-t254"}
-{"cellule": "224 357 078 282 563 078", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "a15880bd9c06ff9c", "ligne": 1951, "tableau": "p055-t254"}
-{"cellule": "676 160 000 318 641 575", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "a8f3a6e9c77dec33", "ligne": 1947, "tableau": "p055-t254"}
-{"cellule": "Total des AE prévues en LFI 86 857 928 20 111 816 139 699 403 198 957", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "aae1bbf64c94ef38", "ligne": 5404, "tableau": "p136-t363"}
-{"cellule": "167 252 783 167 295 652", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "aeadcd260db8fdff", "ligne": 1955, "tableau": "p055-t254"}
-{"cellule": "Total des CP prévus en LFI 57 036 316 1 050 468 844 15 936 034 235 142 507", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b116e7d87f79ae1d", "ligne": 13120, "tableau": "p339-t576"}
-{"cellule": "243 298 138 188 816 100", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b2807cf950e57e99", "ligne": 1953, "tableau": "p055-t254"}
-{"cellule": "Total des CP consommés 120 042 558 129 834 216 910 861 2 263 385", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b31ddb812e73cdc0", "ligne": 7268, "tableau": "p185-t362"}
-{"cellule": "336 155 345 903 415 863", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b42507de20113620", "ligne": 1952, "tableau": "p055-t254"}
-{"cellule": "135 905 743 270 796 860", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b6218fb089024904", "ligne": 1953, "tableau": "p055-t254"}
-{"cellule": "59 270 592 125 543 322", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b959fecf7c5eca38", "ligne": 1954, "tableau": "p055-t254"}
-{"cellule": "Total des CP consommés 2 757 679 613 184 194 905 40 466 260 12 053 614 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "b973534c525e6742", "ligne": 20099, "tableau": "p532-t682"}
-{"cellule": "Total des AE consommées 196 397 801 106 951 4 156 146 694 673 392", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "bbd538b3de69440b", "ligne": 16272, "tableau": "p426-t244"}
-{"cellule": "59 270 592 120 330 586", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "bf899a6b81c3afd6", "ligne": 1954, "tableau": "p055-t254"}
-{"cellule": "170 878 310 162 388 148", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "c1e31e751bdba1f8", "ligne": 1951, "tableau": "p055-t254"}
-{"cellule": "255 173 879 260 443 888", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "c75bad5bbf242821", "ligne": 1950, "tableau": "p055-t254"}
-{"cellule": "Total des CP consommés 165 937 522 4 820 009 031 810 502", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "cb83495a324e9208", "ligne": 16349, "tableau": "p427-t428"}
-{"cellule": "92 494 963 162 388 148", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "ccdbde8a76abf120", "ligne": 1951, "tableau": "p055-t254"}
-{"cellule": "Total des AE consommées 44 330 719 858 074 488 18 410 736 183 674 704 2 707 124", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "cd184f3b697d4a98", "ligne": 13154, "tableau": "p340-t350"}
-{"cellule": "Total des CP consommés 95 355 503 12 748 279 205 047 309 40 712", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "cdbd0ff26b7f1737", "ligne": 5375, "tableau": "p135-t568"}
-{"cellule": "Total des CP consommés 166 435 676 9 858 649 201 545 446 1 319 638", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "ce3131c5b9957681", "ligne": 7229, "tableau": "p184-t481"}
-{"cellule": "Total des CP prévus en LFI 2 758 093 000 187 703 254 41 805 854 7 810 761 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "d1c1d1ef9ab1717a", "ligne": 20098, "tableau": "p532-t682"}
-{"cellule": "Total des CP consommés 28 760 628 541 185 901", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "d9532001697143d9", "ligne": 22841, "tableau": "p600-t473"}
-{"cellule": "Total des AE prévues en LFI 2 831 100 179 189 599 812 75 319 023 7 498 536 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "db1e392ef3a1e4d9", "ligne": 19967, "tableau": "p530-t244"}
-{"cellule": "Total des AE consommées 115 958 521 161 544 207 172 281 2 948 645", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "dc68a614c404f778", "ligne": 7251, "tableau": "p185-t175"}
-{"cellule": "970 612 927 903 415 863", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "df17b0bca5f8b6b0", "ligne": 1952, "tableau": "p055-t254"}
-{"cellule": "Total des AE prévues en LFI 78 322 075 51 675 905 219 885 024 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "e2dc039abf79a0f4", "ligne": 5343, "tableau": "p135-t244"}
-{"cellule": "Total des AE prévues en LFI 178 898 866 9 430 618 389 625 363 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "e42026b14f0a7b7f", "ligne": 7205, "tableau": "p184-t244"}
-{"cellule": "Total des AE prévues en LFI 53 788 876 861 233 150 23 736 034 202 754 296 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "e81190667e7c7c77", "ligne": 13153, "tableau": "p340-t350"}
-{"cellule": "293 716 400 969 045 647", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "ead794d89f9cb7dc", "ligne": 1948, "tableau": "p055-t254"}
-{"cellule": "Total des CP prévus en LFI 78 914 424 28 076 086 205 094 593 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "f0a175d8f3a2b337", "ligne": 5371, "tableau": "p135-t568"}
-{"cellule": "Total des AE consommées 96 620 827 36 833 657 207 122 688 -1 811 115", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "f737707e516c1993", "ligne": 5347, "tableau": "p135-t244"}
-{"cellule": "Total des AE consommées 969 285 469 664 198 122 7 016 802 007", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "f748259e9178b9a4", "ligne": 1546, "tableau": "p044-t244"}
-{"cellule": "57 420 592 120 330 586", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "f9a38a4f089b5454", "ligne": 1954, "tableau": "p055-t254"}
-{"cellule": "Total des AE consommées 185 875 783 4 677 661 931 810 502", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "f9b425dbedd03bda", "ligne": 16326, "tableau": "p427-t175"}
-{"cellule": "Total des CP consommés 153 913 750 106 951 3 642 770 167 656 242", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "fc2803b9a1bb52a9", "ligne": 16298, "tableau": "p426-t546"}
-{"cellule": "92 494 963 282 563 078", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2024-rap-ecologie", "documents": ["plr-2024-rap-ecologie"], "id": "ff19f84c536c4784", "ligne": 1951, "tableau": "p055-t254"}
+{"controle": "chevron-seul", "tableau": "p039-t622"}
+{"controle": "chevron-seul", "tableau": "p040-t548"}
+{"controle": "chevron-seul", "tableau": "p041-t519"}
+{"controle": "en-tete-repete", "tableau": "p059-t713"}
+{"controle": "en-tete-repete", "tableau": "p060-t387"}
+{"controle": "en-tete-repete", "tableau": "p060-t698"}
+{"controle": "en-tete-repete", "tableau": "p098-t229"}
+{"controle": "en-tete-repete", "tableau": "p098-t514"}
+{"controle": "en-tete-repete", "tableau": "p104-t373"}
+{"controle": "en-tete-repete", "tableau": "p105-t141"}
+{"controle": "en-tete-repete", "tableau": "p109-t165"}
+{"controle": "en-tete-repete", "tableau": "p109-t448"}
+{"controle": "en-tete-repete", "tableau": "p110-t141"}
+{"controle": "en-tete-repete", "tableau": "p115-t345"}
+{"controle": "en-tete-repete", "tableau": "p115-t630"}
+{"controle": "en-tete-repete", "tableau": "p170-t229"}
+{"controle": "en-tete-repete", "tableau": "p170-t514"}
+{"controle": "en-tete-repete", "tableau": "p225-t514"}
+{"controle": "en-tete-repete", "tableau": "p237-t219"}
+{"controle": "en-tete-repete", "tableau": "p237-t504"}
+{"controle": "en-tete-repete", "tableau": "p244-t219"}
+{"controle": "en-tete-repete", "tableau": "p244-t504"}
+{"controle": "en-tete-repete", "tableau": "p252-t219"}
+{"controle": "en-tete-repete", "tableau": "p252-t504"}
+{"controle": "en-tete-repete", "tableau": "p262-t219"}
+{"controle": "en-tete-repete", "tableau": "p262-t504"}
+{"controle": "en-tete-repete", "tableau": "p311-t219"}
+{"controle": "en-tete-repete", "tableau": "p311-t504"}
+{"controle": "en-tete-repete", "tableau": "p318-t219"}
+{"controle": "en-tete-repete", "tableau": "p318-t504"}
+{"controle": "en-tete-repete", "tableau": "p324-t229"}
+{"controle": "en-tete-repete", "tableau": "p324-t514"}
+{"controle": "en-tete-repete", "tableau": "p354-t156"}
+{"controle": "en-tete-repete", "tableau": "p396-t454"}
+{"controle": "en-tete-repete", "tableau": "p397-t141"}
+{"controle": "en-tete-repete", "tableau": "p405-t514"}
+{"controle": "en-tete-repete", "tableau": "p409-t551"}
+{"controle": "en-tete-repete", "tableau": "p410-t141"}
+{"controle": "en-tete-repete", "tableau": "p470-t229"}
+{"controle": "en-tete-repete", "tableau": "p470-t514"}
+{"controle": "en-tete-repete", "tableau": "p473-t471"}
+{"controle": "en-tete-repete", "tableau": "p474-t141"}
+{"controle": "en-tete-repete", "tableau": "p502-t128"}
+{"controle": "en-tete-repete", "tableau": "p505-t230"}
+{"controle": "en-tete-repete", "tableau": "p581-t229"}
+{"controle": "en-tete-repete", "tableau": "p581-t514"}
+{"controle": "en-tete-repete", "tableau": "p587-t229"}
+{"controle": "en-tete-repete", "tableau": "p587-t514"}
+{"controle": "montant-en-double", "tableau": "p100-t586"}
+{"controle": "plusieurs-montants", "tableau": "p044-t244"}
+{"controle": "plusieurs-montants", "tableau": "p045-t558"}
+{"controle": "plusieurs-montants", "tableau": "p055-t254"}
+{"controle": "plusieurs-montants", "tableau": "p135-t244"}
+{"controle": "plusieurs-montants", "tableau": "p135-t568"}
+{"controle": "plusieurs-montants", "tableau": "p136-t363"}
+{"controle": "plusieurs-montants", "tableau": "p136-t638"}
+{"controle": "plusieurs-montants", "tableau": "p184-t244"}
+{"controle": "plusieurs-montants", "tableau": "p184-t481"}
+{"controle": "plusieurs-montants", "tableau": "p185-t175"}
+{"controle": "plusieurs-montants", "tableau": "p185-t362"}
+{"controle": "plusieurs-montants", "tableau": "p339-t244"}
+{"controle": "plusieurs-montants", "tableau": "p339-t576"}
+{"controle": "plusieurs-montants", "tableau": "p340-t350"}
+{"controle": "plusieurs-montants", "tableau": "p340-t664"}
+{"controle": "plusieurs-montants", "tableau": "p426-t244"}
+{"controle": "plusieurs-montants", "tableau": "p426-t546"}
+{"controle": "plusieurs-montants", "tableau": "p427-t175"}
+{"controle": "plusieurs-montants", "tableau": "p427-t428"}
+{"controle": "plusieurs-montants", "tableau": "p530-t244"}
+{"controle": "plusieurs-montants", "tableau": "p531-t136"}
+{"controle": "plusieurs-montants", "tableau": "p532-t175"}
+{"controle": "plusieurs-montants", "tableau": "p532-t682"}
+{"controle": "plusieurs-montants", "tableau": "p600-t473"}
+{"controle": "plusieurs-montants", "tableau": "p601-t362"}

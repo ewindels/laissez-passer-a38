@@ -1,11 +1,45 @@
-{"cellule": "1 617 003 000 1 617 003 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "c872fe675725cf79", "ligne": 4036, "tableau": "p123-t395"}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "232e5c3086421e1b", "ligne": 980, "page": 33, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "30b20876cc266511", "ligne": 1368, "page": 39, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "897457e166c8cb94", "ligne": 1272, "page": 38, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "e50ad3d646f3f135", "ligne": 868, "page": 32, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "f5f1382072eee68f", "ligne": 1074, "page": 34, "paragraphes": 18}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "023f49bdce357aea", "ligne": 3745, "texte": "### DOTATION EN CAPITAL DU MÉCANISME EUROPÉEN DE STABILITÉ MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "1eaf2da7ba022cce", "ligne": 3491, "texte": "### MAJORATION DE RENTES MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "34a173b173d8fbdf", "ligne": 235, "texte": "### CHARGE DE LA DETTE ET TRÉSORERIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "8f7d59a7cfbfc2b9", "ligne": 2517, "texte": "### ÉPARGNE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-engagements-financiers-de-l-etat", "documents": ["plf-2013-pap-engagements-financiers-de-l-etat"], "id": "be17732343a304cf", "ligne": 1570, "texte": "### APPELS EN GARANTIE DE L’ÉTAT (CRÉDITS ÉVALUATIFS) MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p049-t479"}
+{"controle": "chevron-seul", "tableau": "p068-t536"}
+{"controle": "chevron-seul", "tableau": "p083-t342"}
+{"controle": "chevron-seul", "tableau": "p086-t608"}
+{"controle": "en-tete-repete", "tableau": "p009-t244"}
+{"controle": "en-tete-repete", "tableau": "p027-t254"}
+{"controle": "en-tete-repete", "tableau": "p027-t384"}
+{"controle": "en-tete-repete", "tableau": "p028-t255"}
+{"controle": "en-tete-repete", "tableau": "p028-t397"}
+{"controle": "en-tete-repete", "tableau": "p030-t221"}
+{"controle": "en-tete-repete", "tableau": "p033-t389"}
+{"controle": "en-tete-repete", "tableau": "p049-t479"}
+{"controle": "en-tete-repete", "tableau": "p054-t254"}
+{"controle": "en-tete-repete", "tableau": "p054-t529"}
+{"controle": "en-tete-repete", "tableau": "p055-t255"}
+{"controle": "en-tete-repete", "tableau": "p055-t530"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p080-t254"}
+{"controle": "en-tete-repete", "tableau": "p080-t392"}
+{"controle": "en-tete-repete", "tableau": "p081-t255"}
+{"controle": "en-tete-repete", "tableau": "p081-t393"}
+{"controle": "en-tete-repete", "tableau": "p083-t342"}
+{"controle": "en-tete-repete", "tableau": "p086-t608"}
+{"controle": "en-tete-repete", "tableau": "p088-t221"}
+{"controle": "en-tete-repete", "tableau": "p105-t254"}
+{"controle": "en-tete-repete", "tableau": "p105-t380"}
+{"controle": "en-tete-repete", "tableau": "p106-t255"}
+{"controle": "en-tete-repete", "tableau": "p106-t380"}
+{"controle": "en-tete-repete", "tableau": "p108-t221"}
+{"controle": "en-tete-repete", "tableau": "p116-t255"}
+{"controle": "en-tete-repete", "tableau": "p116-t380"}
+{"controle": "en-tete-repete", "tableau": "p118-t221"}
+{"controle": "en-tete-repete", "tableau": "p123-t254"}
+{"controle": "en-tete-repete", "tableau": "p125-t221"}
+{"controle": "montant-en-double", "tableau": "p123-t395"}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 39}
+{"controle": "titre-ministre-colle", "page": 103}
+{"controle": "titre-ministre-colle", "page": 113}
+{"controle": "titre-ministre-colle", "page": 11}
+{"controle": "titre-ministre-colle", "page": 45}
+{"controle": "titre-ministre-colle", "page": 73}

@@ -1,17 +1,91 @@
-{"codes": ["U+E00C"], "controle": "caractere-prive", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "274c9bab692abcab", "ligne": 16220, "texte": " les produits non décaissables varient de -1,5 M€, composés d’une part des reprises sur provisions, en écart de +2,3 M€ au BI, le périmètre étant plus restreint en phase de construction budgétaire, e"}
-{"codes": ["U+E00C"], "controle": "caractere-prive", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "2f7205f244540bc9", "ligne": 16202, "texte": " Le montant des charges décaissables de l’enveloppe de fonctionnement, budgété à 113,0 M€, est réalisé à hauteur de 108,3 M€, soit un écart de -4,7 M€. L’écart est imputable à une sous-exécution  sur"}
-{"codes": ["U+E00C"], "controle": "caractere-prive", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "45b6f225c499d175", "ligne": 16210, "texte": " Les opérations non décaissables de l’exercice progressent au contraire de 8,9 M€ par rapport au BI, notamment en raison d’une mauvaise estimation de l’amortissement lié à la mise en service en 2018 "}
-{"codes": ["U+E00C"], "controle": "caractere-prive", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "542a7c0389245a7f", "ligne": 16197, "texte": " L’enveloppe de personnel, prévue à hauteur de 153,2 M€, s’élève à 149,1 M€, soit une variation de -4,1 M€ qui s’explique par une sous-exécution des emplois (-32 ETPT hors apprentis) imputable aux di"}
-{"codes": ["U+E00C"], "controle": "caractere-prive", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "7f1251e5b5678d46", "ligne": 16216, "texte": " les subventions et produits assimilés progressent de 0,8 M€, dont -0,3 M€ sur les subventions d’État (dotations liées aux programmes 190 et 212), +0,8 M€ sur les autres entités publiques, et +0,3 M€"}
-{"codes": ["U+E00C"], "controle": "caractere-prive", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "c301887e08909bc8", "ligne": 16218, "texte": " les produits « directs » d’activité sont exécutés à 83 %, soit un écart de -7,5 M€ entre la prévision budgétaire initiale et l’exécution, principalement dû à la surestimation du niveau des produits "}
-{"cellule": "933 730 000 156 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "08f0283f77d4a31d", "ligne": 2883, "tableau": "p083-t501"}
-{"cellule": "74 580 000 553 890 000", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "2b07fdcdcac8505e", "ligne": 2882, "tableau": "p083-t501"}
-{"cellule": "Exécution 2018 10 655 000 18 246 346 5 982 000 15 490 510 50 373 856 › Exécution 2018 23 928 000 109 652 249 14 615 000 100 624 000 248 819 249 › Exécution 2018", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "309812ffb77c961d", "ligne": 14367, "tableau": "p371-t210"}
-{"cellule": "Exécution 2017 13 852 000 16 740 219 5 358 000 16 716 850 52 667 069 › Exécution 2017 27 809 000 105 241 945 13 677 000 100 718 400 247446345 › Exécution 2017", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "319b9ac5a68c584d", "ligne": 14367, "tableau": "p371-t210"}
-{"cellule": "Exécution 2018 23 928 000 109 652 249 14 615 000 100 624 000 248 819 249", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "3360df80674d99cb", "ligne": 14376, "tableau": "p371-t210"}
-{"cellule": "933 730 000 156 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "383427f3b4ca63c2", "ligne": 2882, "tableau": "p083-t501"}
-{"cellule": "Rappel du AE engagées au montant contractualisé 31/12/2018 › 1 952 850 000 138 900 000 2 091 750 000 Prévision 2018 › Rappel du Autorisations", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "4f096a5a631188b1", "ligne": 2879, "tableau": "p083-t501"}
-{"cellule": "2018 Prévision PAP 2018 17 250 000 14 500 000 6 904 300 11 000 000 49 654 300 2018 › Prévision PAP 2018 31 705 000 104 620 000 15 223 300 95 000 000 246 548 300 2018 › Prévision PAP 2018", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "ba71c37827b67720", "ligne": 14367, "tableau": "p371-t210"}
-{"cellule": "Exécution 2017 27 809 000 105 241 945 13 667 000 100 718 400 247 446 345", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "d56e99e244eebaa0", "ligne": 14376, "tableau": "p371-t210"}
-{"cellule": "Prévision PAP 2018 31 705 000 104 620 000 15 223 300 95 000 000 246 548 300 2018", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "dd361aa734681e93", "ligne": 14376, "tableau": "p371-t210"}
-{"cellule": "74 580 000 553 890 000", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2018-rap-recherche", "documents": ["plr-2018-rap-recherche"], "id": "fcd08ad3783477a5", "ligne": 2883, "tableau": "p083-t501"}
+{"controle": "caractere-prive", "page": 419}
+{"controle": "caractere-prive", "page": 420}
+{"controle": "chevron-seul", "tableau": "p078-t217"}
+{"controle": "chevron-seul", "tableau": "p078-t471"}
+{"controle": "chevron-seul", "tableau": "p078-t732"}
+{"controle": "chevron-seul", "tableau": "p079-t300"}
+{"controle": "chevron-seul", "tableau": "p079-t612"}
+{"controle": "chevron-seul", "tableau": "p080-t229"}
+{"controle": "chevron-seul", "tableau": "p080-t516"}
+{"controle": "chevron-seul", "tableau": "p081-t130"}
+{"controle": "chevron-seul", "tableau": "p081-t504"}
+{"controle": "chevron-seul", "tableau": "p082-t130"}
+{"controle": "chevron-seul", "tableau": "p082-t389"}
+{"controle": "chevron-seul", "tableau": "p082-t684"}
+{"controle": "chevron-seul", "tableau": "p083-t348"}
+{"controle": "chevron-seul", "tableau": "p348-t161"}
+{"controle": "chevron-seul", "tableau": "p368-t487"}
+{"controle": "chevron-seul", "tableau": "p487-t161"}
+{"controle": "chevron-seul", "tableau": "p489-t419"}
+{"controle": "chevron-seul", "tableau": "p493-t562"}
+{"controle": "en-tete-repete", "tableau": "p039-t447"}
+{"controle": "en-tete-repete", "tableau": "p099-t318"}
+{"controle": "en-tete-repete", "tableau": "p119-t155"}
+{"controle": "en-tete-repete", "tableau": "p119-t368"}
+{"controle": "en-tete-repete", "tableau": "p125-t206"}
+{"controle": "en-tete-repete", "tableau": "p125-t419"}
+{"controle": "en-tete-repete", "tableau": "p131-t168"}
+{"controle": "en-tete-repete", "tableau": "p131-t381"}
+{"controle": "en-tete-repete", "tableau": "p136-t484"}
+{"controle": "en-tete-repete", "tableau": "p137-t131"}
+{"controle": "en-tete-repete", "tableau": "p141-t155"}
+{"controle": "en-tete-repete", "tableau": "p141-t368"}
+{"controle": "en-tete-repete", "tableau": "p145-t619"}
+{"controle": "en-tete-repete", "tableau": "p146-t138"}
+{"controle": "en-tete-repete", "tableau": "p187-t338"}
+{"controle": "en-tete-repete", "tableau": "p187-t551"}
+{"controle": "en-tete-repete", "tableau": "p248-t602"}
+{"controle": "en-tete-repete", "tableau": "p249-t131"}
+{"controle": "en-tete-repete", "tableau": "p252-t587"}
+{"controle": "en-tete-repete", "tableau": "p253-t131"}
+{"controle": "en-tete-repete", "tableau": "p259-t155"}
+{"controle": "en-tete-repete", "tableau": "p259-t368"}
+{"controle": "en-tete-repete", "tableau": "p266-t619"}
+{"controle": "en-tete-repete", "tableau": "p267-t138"}
+{"controle": "en-tete-repete", "tableau": "p271-t168"}
+{"controle": "en-tete-repete", "tableau": "p271-t381"}
+{"controle": "en-tete-repete", "tableau": "p279-t620"}
+{"controle": "en-tete-repete", "tableau": "p280-t138"}
+{"controle": "en-tete-repete", "tableau": "p280-t728"}
+{"controle": "en-tete-repete", "tableau": "p285-t488"}
+{"controle": "en-tete-repete", "tableau": "p286-t131"}
+{"controle": "en-tete-repete", "tableau": "p290-t155"}
+{"controle": "en-tete-repete", "tableau": "p290-t368"}
+{"controle": "en-tete-repete", "tableau": "p294-t155"}
+{"controle": "en-tete-repete", "tableau": "p294-t368"}
+{"controle": "en-tete-repete", "tableau": "p297-t609"}
+{"controle": "en-tete-repete", "tableau": "p298-t131"}
+{"controle": "en-tete-repete", "tableau": "p303-t155"}
+{"controle": "en-tete-repete", "tableau": "p303-t368"}
+{"controle": "en-tete-repete", "tableau": "p307-t155"}
+{"controle": "en-tete-repete", "tableau": "p307-t368"}
+{"controle": "en-tete-repete", "tableau": "p311-t206"}
+{"controle": "en-tete-repete", "tableau": "p311-t419"}
+{"controle": "en-tete-repete", "tableau": "p316-t155"}
+{"controle": "en-tete-repete", "tableau": "p316-t368"}
+{"controle": "en-tete-repete", "tableau": "p321-t413"}
+{"controle": "en-tete-repete", "tableau": "p321-t626"}
+{"controle": "en-tete-repete", "tableau": "p325-t419"}
+{"controle": "en-tete-repete", "tableau": "p325-t633"}
+{"controle": "en-tete-repete", "tableau": "p356-t513"}
+{"controle": "en-tete-repete", "tableau": "p357-t131"}
+{"controle": "en-tete-repete", "tableau": "p412-t155"}
+{"controle": "en-tete-repete", "tableau": "p412-t368"}
+{"controle": "en-tete-repete", "tableau": "p415-t428"}
+{"controle": "en-tete-repete", "tableau": "p415-t642"}
+{"controle": "en-tete-repete", "tableau": "p419-t280"}
+{"controle": "en-tete-repete", "tableau": "p419-t493"}
+{"controle": "en-tete-repete", "tableau": "p466-t155"}
+{"controle": "en-tete-repete", "tableau": "p466-t368"}
+{"controle": "en-tete-repete", "tableau": "p470-t474"}
+{"controle": "en-tete-repete", "tableau": "p471-t131"}
+{"controle": "en-tete-repete", "tableau": "p475-t155"}
+{"controle": "en-tete-repete", "tableau": "p475-t368"}
+{"controle": "en-tete-repete", "tableau": "p522-t314"}
+{"controle": "en-tete-repete", "tableau": "p522-t527"}
+{"controle": "en-tete-repete", "tableau": "p554-t562"}
+{"controle": "en-tete-repete", "tableau": "p555-t131"}
+{"controle": "en-tete-repete", "tableau": "p557-t298"}
+{"controle": "en-tete-repete", "tableau": "p557-t511"}
+{"controle": "plusieurs-montants", "tableau": "p083-t501"}
+{"controle": "plusieurs-montants", "tableau": "p371-t210"}

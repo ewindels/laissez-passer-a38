@@ -1,12 +1,49 @@
-{"cellule": "2 468 020 687 2 468 020 687", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "5271f9f5fa4a829a", "ligne": 2908, "tableau": "p100-t358"}
-{"cellule": "767 615 651 767 615 651", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "62286f1709919f99", "ligne": 2914, "tableau": "p100-t358-x292"}
-{"cellule": "767 322 951 767 322 951", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "7b1c9b956ed2a223", "ligne": 2908, "tableau": "p100-t358"}
-{"cellule": "-9 650 300 -9 650 300", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "b16065b8a1dec651", "ligne": 2908, "tableau": "p100-t358"}
-{"cellule": "20 782 767 20 782 767", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "d29914e7e189709e", "ligne": 2914, "tableau": "p100-t358-x292"}
-{"cellule": "788 398 418 788 398 418", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "f05e5e4c15597e94", "ligne": 2914, "tableau": "p100-t358-x292"}
-{"cellule": "1 710 348 036 1 710 348 036", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "f07e2b00ca4380bd", "ligne": 2908, "tableau": "p100-t358"}
-{"controle": "nombres-isoles", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "337248b089b7c629", "ligne": 2543, "page": 91, "paragraphes": 3}
-{"cellule": "6 339 14 140 784 830 1 104 806 413 6 246 12 440 855 436 452 874 574 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2008 Prévision 2009 Réalisation 2009 (RAP) (Budget prévisionnel) (Compte financ", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "59eb1546bdbe5b1b", "ligne": 3569, "tableau": "p119-t603"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "b1e8d7760a3e3bb6", "ligne": 5668, "tableau": "p185-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "b27027149cd9051b", "ligne": 1291, "tableau": "p049-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-cohesion-des-territoires", "documents": ["plr-2009-rap-cohesion-des-territoires"], "id": "fbd901e6da0b7046", "ligne": 4311, "tableau": "p143-t184"}
+{"controle": "chevron-seul", "tableau": "p029-t137"}
+{"controle": "chevron-seul", "tableau": "p081-t342"}
+{"controle": "chevron-seul", "tableau": "p082-t306"}
+{"controle": "chevron-seul", "tableau": "p161-t342"}
+{"controle": "chevron-seul", "tableau": "p166-t551"}
+{"controle": "en-tete-repete", "tableau": "p024-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t464"}
+{"controle": "en-tete-repete", "tableau": "p025-t377"}
+{"controle": "en-tete-repete", "tableau": "p028-t342"}
+{"controle": "en-tete-repete", "tableau": "p028-t518"}
+{"controle": "en-tete-repete", "tableau": "p029-t137"}
+{"controle": "en-tete-repete", "tableau": "p031-t236"}
+{"controle": "en-tete-repete", "tableau": "p076-t255"}
+{"controle": "en-tete-repete", "tableau": "p076-t464"}
+{"controle": "en-tete-repete", "tableau": "p077-t377"}
+{"controle": "en-tete-repete", "tableau": "p081-t342"}
+{"controle": "en-tete-repete", "tableau": "p082-t306"}
+{"controle": "en-tete-repete", "tableau": "p084-t236"}
+{"controle": "en-tete-repete", "tableau": "p111-t591"}
+{"controle": "en-tete-repete", "tableau": "p112-t131"}
+{"controle": "en-tete-repete", "tableau": "p119-t155"}
+{"controle": "en-tete-repete", "tableau": "p119-t328"}
+{"controle": "en-tete-repete", "tableau": "p131-t255"}
+{"controle": "en-tete-repete", "tableau": "p131-t418"}
+{"controle": "en-tete-repete", "tableau": "p132-t377"}
+{"controle": "en-tete-repete", "tableau": "p135-t342"}
+{"controle": "en-tete-repete", "tableau": "p136-t236"}
+{"controle": "en-tete-repete", "tableau": "p155-t232"}
+{"controle": "en-tete-repete", "tableau": "p155-t530"}
+{"controle": "en-tete-repete", "tableau": "p156-t255"}
+{"controle": "en-tete-repete", "tableau": "p156-t493"}
+{"controle": "en-tete-repete", "tableau": "p157-t377"}
+{"controle": "en-tete-repete", "tableau": "p161-t342"}
+{"controle": "en-tete-repete", "tableau": "p166-t298"}
+{"controle": "en-tete-repete", "tableau": "p166-t551"}
+{"controle": "en-tete-repete", "tableau": "p168-t236"}
+{"controle": "en-tete-repete", "tableau": "p178-t221"}
+{"controle": "en-tete-repete", "tableau": "p178-t587"}
+{"controle": "en-tete-repete", "tableau": "p179-t175"}
+{"controle": "en-tete-repete", "tableau": "p203-t563"}
+{"controle": "en-tete-repete", "tableau": "p204-t131"}
+{"controle": "en-tete-repete", "tableau": "p208-t200"}
+{"controle": "montant-en-double", "tableau": "p100-t358"}
+{"controle": "montant-en-double", "tableau": "p100-t358-x292"}
+{"controle": "nombres-isoles", "page": 91}
+{"controle": "plusieurs-montants", "tableau": "p119-t603"}
+{"controle": "suivi-cp-en-grille", "tableau": "p049-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p143-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p185-t184"}

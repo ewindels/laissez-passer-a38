@@ -1,8 +1,10 @@
-{"cellule": "75 75", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "1d33256fb3fb8133", "ligne": 4837, "tableau": "p131-t252"}
-{"cellule": "5 742 5 742", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "1ea034f7667ad374", "ligne": 4793, "tableau": "p130-t167"}
-{"cellule": "5 548 5 548", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "22bc1d6f0e0598ac", "ligne": 4793, "tableau": "p130-t167"}
-{"cellule": "74 74", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "3dc5dc88e43522bc", "ligne": 4918, "tableau": "p133-t423"}
-{"cellule": "72 72", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "6504c2d420cf79a8", "ligne": 4837, "tableau": "p131-t252"}
-{"cellule": "86 86", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "6a2b60ff25df1e50", "ligne": 4918, "tableau": "p133-t423"}
-{"cellule": "1 090 1 090", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "70dc0939d644da32", "ligne": 2587, "tableau": "p072-t167"}
-{"cellule": "1 090 1 090", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2022-pap-travail-et-emploi", "documents": ["plf-2022-pap-travail-et-emploi"], "id": "e4d04e5792bef2af", "ligne": 2587, "tableau": "p072-t167"}
+{"controle": "chevron-seul", "tableau": "p040-t321"}
+{"controle": "chevron-seul", "tableau": "p159-t199"}
+{"controle": "chevron-seul", "tableau": "p194-t321"}
+{"controle": "en-tete-repete", "tableau": "p038-t425"}
+{"controle": "en-tete-repete", "tableau": "p097-t425"}
+{"controle": "en-tete-repete", "tableau": "p153-t425"}
+{"controle": "montant-en-double", "tableau": "p072-t167"}
+{"controle": "montant-en-double", "tableau": "p130-t167"}
+{"controle": "montant-en-double", "tableau": "p131-t252"}
+{"controle": "montant-en-double", "tableau": "p133-t423"}

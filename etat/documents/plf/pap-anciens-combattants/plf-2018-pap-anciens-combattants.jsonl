@@ -1,1 +1,8 @@
-{"cellule": "90 90", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-anciens-combattants", "documents": ["plf-2018-pap-anciens-combattants"], "id": "3536c59fc0295281", "ligne": 2480, "tableau": "p070-t434"}
+{"controle": "chevron-seul", "tableau": "p097-t202"}
+{"controle": "chevron-seul", "tableau": "p099-t114"}
+{"controle": "en-tete-repete", "tableau": "p057-t299"}
+{"controle": "en-tete-repete", "tableau": "p057-t538"}
+{"controle": "en-tete-repete", "tableau": "p058-t701"}
+{"controle": "en-tete-repete", "tableau": "p059-t428"}
+{"controle": "en-tete-repete", "tableau": "p091-t470"}
+{"controle": "montant-en-double", "tableau": "p070-t434"}

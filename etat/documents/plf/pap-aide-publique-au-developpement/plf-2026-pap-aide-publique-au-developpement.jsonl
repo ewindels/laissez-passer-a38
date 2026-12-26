@@ -1,2 +1,9 @@
-{"cellule": "1 541 928 976 541 953 757 420 414 800 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-pap-aide-publique-au-developpement", "documents": ["plf-2026-pap-aide-publique-au-developpement"], "id": "a733f0efb0f2a5e7", "ligne": 2160, "tableau": "p074-t357"}
-{"cellule": "1 289 107 524 998 334 646 942 884 152 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-pap-aide-publique-au-developpement", "documents": ["plf-2026-pap-aide-publique-au-developpement"], "id": "ca6b9b59ef767011", "ligne": 853, "tableau": "p028-t357"}
+{"controle": "en-tete-repete", "tableau": "p026-t413"}
+{"controle": "en-tete-repete", "tableau": "p029-t213"}
+{"controle": "en-tete-repete", "tableau": "p040-t172"}
+{"controle": "en-tete-repete", "tableau": "p049-t172"}
+{"controle": "en-tete-repete", "tableau": "p075-t213"}
+{"controle": "en-tete-repete", "tableau": "p092-t570"}
+{"controle": "en-tete-repete", "tableau": "p101-t172"}
+{"controle": "plusieurs-montants", "tableau": "p028-t357"}
+{"controle": "plusieurs-montants", "tableau": "p074-t357"}

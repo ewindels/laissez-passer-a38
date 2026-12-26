@@ -1,3 +1,7 @@
-{"cellule": "1 003 1 003", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2022-rap-immigration-asile-et-integration", "documents": ["plr-2022-rap-immigration-asile-et-integration"], "id": "ebc3d63347fe1742", "ligne": 2032, "tableau": "p061-t495"}
-{"cellule": "Total des AE consommées 229 558 280 109 568 213 436 499", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-immigration-asile-et-integration", "documents": ["plr-2022-rap-immigration-asile-et-integration"], "id": "039a9bb48d36fad9", "ligne": 2368, "tableau": "p073-t259"}
-{"cellule": "Total des CP consommés 229 118 443 113 997 213 020 332", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-immigration-asile-et-integration", "documents": ["plr-2022-rap-immigration-asile-et-integration"], "id": "3292cfae160a5c5a", "ligne": 2389, "tableau": "p073-t493"}
+{"controle": "en-tete-repete", "tableau": "p058-t511"}
+{"controle": "en-tete-repete", "tableau": "p059-t141"}
+{"controle": "en-tete-repete", "tableau": "p096-t264"}
+{"controle": "en-tete-repete", "tableau": "p096-t549"}
+{"controle": "montant-en-double", "tableau": "p061-t495"}
+{"controle": "plusieurs-montants", "tableau": "p073-t259"}
+{"controle": "plusieurs-montants", "tableau": "p073-t493"}

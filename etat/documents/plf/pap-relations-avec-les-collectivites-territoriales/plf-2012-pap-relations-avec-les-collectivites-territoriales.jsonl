@@ -1,7 +1,32 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "37bd1e7999bcf679", "ligne": 1243, "tableau": "p058-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "6fad8ff5dc86ceb3", "ligne": 589, "tableau": "p028-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "73db36ed2d66cd6c", "ligne": 977, "tableau": "p044-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "c856f12dcad25393", "ligne": 1715, "tableau": "p077-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "34a8c42ab815e4f7", "ligne": 1077, "texte": "### CONCOURS FINANCIERS AUX RÉGIONS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "9b59d4eb3584d39a", "ligne": 775, "texte": "### CONCOURS FINANCIERS AUX DÉPARTEMENTS MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION"}
-{"controle": "titre-ministre-colle", "doc": "plf-2012-pap-relations-avec-les-collectivites-territoriales", "documents": ["plf-2012-pap-relations-avec-les-collectivites-territoriales"], "id": "b93f9ecaf42e076f", "ligne": 263, "texte": "### CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES MINISTRE CONCERNÉ : CLAUDE GUÉANT, MINISTRE DE L’INTÉRIEUR, DE L’OUTRE-MER, DES COLLECTIVITÉS TERRITORIALES ET DE L’IMMIGRATION"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t400"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t401"}
+{"controle": "en-tete-repete", "tableau": "p020-t342"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p027-t221"}
+{"controle": "en-tete-repete", "tableau": "p037-t254"}
+{"controle": "en-tete-repete", "tableau": "p037-t400"}
+{"controle": "en-tete-repete", "tableau": "p038-t255"}
+{"controle": "en-tete-repete", "tableau": "p038-t401"}
+{"controle": "en-tete-repete", "tableau": "p040-t236"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "en-tete-repete", "tableau": "p051-t254"}
+{"controle": "en-tete-repete", "tableau": "p051-t380"}
+{"controle": "en-tete-repete", "tableau": "p052-t255"}
+{"controle": "en-tete-repete", "tableau": "p052-t380"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p065-t254"}
+{"controle": "en-tete-repete", "tableau": "p065-t434"}
+{"controle": "en-tete-repete", "tableau": "p066-t255"}
+{"controle": "en-tete-repete", "tableau": "p066-t434"}
+{"controle": "en-tete-repete", "tableau": "p068-t236"}
+{"controle": "en-tete-repete", "tableau": "p075-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p028-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p044-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p058-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p077-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 35}
+{"controle": "titre-ministre-colle", "page": 49}

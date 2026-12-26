@@ -1,6 +1,55 @@
-{"cellule": "18 930 127 18 930 127", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-economie", "documents": ["plf-2015-pap-economie"], "id": "94de0a176ae88cdc", "ligne": 1852, "tableau": "p062-t551"}
-{"cellule": "18 930 127 18 930 127", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2015-pap-economie", "documents": ["plf-2015-pap-economie"], "id": "e74d4b0a26ed23ac", "ligne": 1852, "tableau": "p062-t551"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-economie", "documents": ["plf-2015-pap-economie"], "id": "a5326c739ec7cbfc", "ligne": 3093, "page": 103, "paragraphes": 4}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-economie", "documents": ["plf-2015-pap-economie"], "id": "2a159b15ec5cdd2b", "ligne": 4087, "texte": "### STRATÉGIE ÉCONOMIQUE ET FISCALE MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-economie", "documents": ["plf-2015-pap-economie"], "id": "d7226ef74492cc31", "ligne": 2915, "texte": "### PLAN ’FRANCE TRÈS HAUT DÉBIT’ MINISTRE CONCERNÉ : EMMANUEL MACRON, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DU NUMÉRIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-economie", "documents": ["plf-2015-pap-economie"], "id": "de1bcd1d6bf70526", "ligne": 3192, "texte": "### STATISTIQUES ET ÉTUDES ÉCONOMIQUES MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS"}
+{"controle": "chevron-seul", "tableau": "p033-t342"}
+{"controle": "chevron-seul", "tableau": "p042-t137"}
+{"controle": "chevron-seul", "tableau": "p047-t444"}
+{"controle": "chevron-seul", "tableau": "p082-t339"}
+{"controle": "chevron-seul", "tableau": "p145-t342"}
+{"controle": "chevron-seul", "tableau": "p150-t404"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p013-t257"}
+{"controle": "en-tete-repete", "tableau": "p028-t254"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p030-t255"}
+{"controle": "en-tete-repete", "tableau": "p031-t254"}
+{"controle": "en-tete-repete", "tableau": "p033-t342"}
+{"controle": "en-tete-repete", "tableau": "p042-t137"}
+{"controle": "en-tete-repete", "tableau": "p043-t221"}
+{"controle": "en-tete-repete", "tableau": "p046-t457"}
+{"controle": "en-tete-repete", "tableau": "p047-t230"}
+{"controle": "en-tete-repete", "tableau": "p052-t170"}
+{"controle": "en-tete-repete", "tableau": "p075-t333"}
+{"controle": "en-tete-repete", "tableau": "p075-t522"}
+{"controle": "en-tete-repete", "tableau": "p077-t647"}
+{"controle": "en-tete-repete", "tableau": "p078-t157"}
+{"controle": "en-tete-repete", "tableau": "p080-t155"}
+{"controle": "en-tete-repete", "tableau": "p080-t345"}
+{"controle": "en-tete-repete", "tableau": "p081-t562"}
+{"controle": "en-tete-repete", "tableau": "p082-t131"}
+{"controle": "en-tete-repete", "tableau": "p082-t339"}
+{"controle": "en-tete-repete", "tableau": "p083-t590"}
+{"controle": "en-tete-repete", "tableau": "p084-t131"}
+{"controle": "en-tete-repete", "tableau": "p087-t155"}
+{"controle": "en-tete-repete", "tableau": "p087-t345"}
+{"controle": "en-tete-repete", "tableau": "p100-t254"}
+{"controle": "en-tete-repete", "tableau": "p100-t380"}
+{"controle": "en-tete-repete", "tableau": "p102-t221"}
+{"controle": "en-tete-repete", "tableau": "p113-t254"}
+{"controle": "en-tete-repete", "tableau": "p113-t438"}
+{"controle": "en-tete-repete", "tableau": "p114-t255"}
+{"controle": "en-tete-repete", "tableau": "p114-t438"}
+{"controle": "en-tete-repete", "tableau": "p116-t221"}
+{"controle": "en-tete-repete", "tableau": "p119-t135"}
+{"controle": "en-tete-repete", "tableau": "p119-t281"}
+{"controle": "en-tete-repete", "tableau": "p122-t170"}
+{"controle": "en-tete-repete", "tableau": "p142-t254"}
+{"controle": "en-tete-repete", "tableau": "p142-t429"}
+{"controle": "en-tete-repete", "tableau": "p143-t255"}
+{"controle": "en-tete-repete", "tableau": "p143-t429"}
+{"controle": "en-tete-repete", "tableau": "p145-t342"}
+{"controle": "en-tete-repete", "tableau": "p147-t221"}
+{"controle": "en-tete-repete", "tableau": "p149-t528"}
+{"controle": "en-tete-repete", "tableau": "p150-t150"}
+{"controle": "montant-en-double", "tableau": "p062-t551"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "titre-ministre-colle", "page": 105}
+{"controle": "titre-ministre-colle", "page": 133}
+{"controle": "titre-ministre-colle", "page": 95}

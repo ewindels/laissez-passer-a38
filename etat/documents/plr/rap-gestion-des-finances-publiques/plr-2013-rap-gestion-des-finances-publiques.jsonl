@@ -1,16 +1,63 @@
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "1980ce7e144c64c4", "ligne": 9745, "page": 270, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "608cec1fa70cbfc5", "ligne": 9540, "page": 267, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "628114aeec84bcb9", "ligne": 5867, "page": 170, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "6a812e503fcbae2b", "ligne": 2038, "page": 64, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "89d763f10ff3d174", "ligne": 9499, "page": 266, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "c3b65e4e7d96ec88", "ligne": 9637, "page": 269, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "c79e89ded44837dd", "ligne": 11196, "page": 304, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "df42da0b7748a038", "ligne": 9577, "page": 268, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "f99fa813b020798c", "ligne": 8208, "page": 230, "paragraphes": 5}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "044b0d3dd08efbb1", "ligne": 4172, "tableau": "p123-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "ff60dad4cb0309eb", "ligne": 9803, "tableau": "p271-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "1775c1cd0d7231b3", "ligne": 4755, "texte": "#### CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE ET FINANCIÈRE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "19886d24b786812d", "ligne": 7051, "texte": "#### FACILITATION ET SÉCURISATION DES ÉCHANGES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "4b52cbc3bbabfb36", "ligne": 3289, "texte": "#### STRATÉGIE DES FINANCES PUBLIQUES ET MODERNISATION DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "9756756111e3e61a", "ligne": 9089, "texte": "#### ENTRETIEN DES BÂTIMENTS DE L’ÉTAT MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-gestion-des-finances-publiques", "documents": ["plr-2013-rap-gestion-des-finances-publiques"], "id": "d4b20a2cc057fe78", "ligne": 539, "texte": "#### GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p058-t388"}
+{"controle": "chevron-seul", "tableau": "p129-t560"}
+{"controle": "chevron-seul", "tableau": "p165-t137"}
+{"controle": "chevron-seul", "tableau": "p221-t246"}
+{"controle": "chevron-seul", "tableau": "p266-t350"}
+{"controle": "chevron-seul", "tableau": "p267-t249"}
+{"controle": "chevron-seul", "tableau": "p269-t345"}
+{"controle": "en-tete-repete", "tableau": "p042-t254"}
+{"controle": "en-tete-repete", "tableau": "p043-t254"}
+{"controle": "en-tete-repete", "tableau": "p044-t255"}
+{"controle": "en-tete-repete", "tableau": "p045-t254"}
+{"controle": "en-tete-repete", "tableau": "p046-t377"}
+{"controle": "en-tete-repete", "tableau": "p050-t342"}
+{"controle": "en-tete-repete", "tableau": "p051-t221"}
+{"controle": "en-tete-repete", "tableau": "p056-t352"}
+{"controle": "en-tete-repete", "tableau": "p057-t150"}
+{"controle": "en-tete-repete", "tableau": "p085-t691"}
+{"controle": "en-tete-repete", "tableau": "p107-t232"}
+{"controle": "en-tete-repete", "tableau": "p107-t513"}
+{"controle": "en-tete-repete", "tableau": "p108-t255"}
+{"controle": "en-tete-repete", "tableau": "p108-t522"}
+{"controle": "en-tete-repete", "tableau": "p109-t377"}
+{"controle": "en-tete-repete", "tableau": "p112-t221"}
+{"controle": "en-tete-repete", "tableau": "p116-t352"}
+{"controle": "en-tete-repete", "tableau": "p129-t560"}
+{"controle": "en-tete-repete", "tableau": "p154-t255"}
+{"controle": "en-tete-repete", "tableau": "p154-t488"}
+{"controle": "en-tete-repete", "tableau": "p155-t377"}
+{"controle": "en-tete-repete", "tableau": "p164-t495"}
+{"controle": "en-tete-repete", "tableau": "p209-t254"}
+{"controle": "en-tete-repete", "tableau": "p209-t527"}
+{"controle": "en-tete-repete", "tableau": "p210-t255"}
+{"controle": "en-tete-repete", "tableau": "p210-t535"}
+{"controle": "en-tete-repete", "tableau": "p211-t377"}
+{"controle": "en-tete-repete", "tableau": "p220-t285"}
+{"controle": "en-tete-repete", "tableau": "p220-t629"}
+{"controle": "en-tete-repete", "tableau": "p236-t291"}
+{"controle": "en-tete-repete", "tableau": "p259-t255"}
+{"controle": "en-tete-repete", "tableau": "p259-t488"}
+{"controle": "en-tete-repete", "tableau": "p260-t377"}
+{"controle": "en-tete-repete", "tableau": "p296-t255"}
+{"controle": "en-tete-repete", "tableau": "p296-t418"}
+{"controle": "en-tete-repete", "tableau": "p297-t377"}
+{"controle": "en-tete-repete", "tableau": "p315-t155"}
+{"controle": "en-tete-repete", "tableau": "p315-t346"}
+{"controle": "en-tete-repete", "tableau": "p318-t610"}
+{"controle": "en-tete-repete", "tableau": "p319-t131"}
+{"controle": "nombres-isoles", "page": 170}
+{"controle": "nombres-isoles", "page": 230}
+{"controle": "nombres-isoles", "page": 266}
+{"controle": "nombres-isoles", "page": 267}
+{"controle": "nombres-isoles", "page": 268}
+{"controle": "nombres-isoles", "page": 269}
+{"controle": "nombres-isoles", "page": 270}
+{"controle": "nombres-isoles", "page": 304}
+{"controle": "nombres-isoles", "page": 64}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p123-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p271-t170"}
+{"controle": "titre-ministre-colle", "page": 141}
+{"controle": "titre-ministre-colle", "page": 197}
+{"controle": "titre-ministre-colle", "page": 21}
+{"controle": "titre-ministre-colle", "page": 253}
+{"controle": "titre-ministre-colle", "page": 97}

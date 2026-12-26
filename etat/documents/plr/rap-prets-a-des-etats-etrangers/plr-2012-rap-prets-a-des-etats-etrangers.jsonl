@@ -1,10 +1,26 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "7e842dbde64c4ad6", "ligne": 521, "page": 22, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "b8cb7f576a47c07e", "ligne": 1466, "page": 58, "paragraphes": 4}
-{"cellule": "954 194 992 776 527 320", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "4cf7df79d99fc808", "ligne": 180, "tableau": "p009-t242"}
-{"cellule": "5 588 640 000 754 176 715", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "ace33c8ff8204939", "ligne": 180, "tableau": "p009-t242"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "67bcaba0ffd4ea78", "ligne": 1127, "tableau": "p045-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "ac14e970bf82760f", "ligne": 893, "tableau": "p035-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "41220a353e15bf45", "ligne": 968, "texte": "### PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES F"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "60e0b967e47d0e3d", "ligne": 1200, "texte": "### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "b34d239e809d82db", "ligne": 686, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-prets-a-des-etats-etrangers", "documents": ["plr-2012-rap-prets-a-des-etats-etrangers"], "id": "c4c0820b319420be", "ligne": 314, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANC"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t453"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t416"}
+{"controle": "en-tete-repete", "tableau": "p031-t254"}
+{"controle": "en-tete-repete", "tableau": "p031-t461"}
+{"controle": "en-tete-repete", "tableau": "p032-t255"}
+{"controle": "en-tete-repete", "tableau": "p032-t424"}
+{"controle": "en-tete-repete", "tableau": "p041-t254"}
+{"controle": "en-tete-repete", "tableau": "p041-t453"}
+{"controle": "en-tete-repete", "tableau": "p042-t255"}
+{"controle": "en-tete-repete", "tableau": "p042-t416"}
+{"controle": "en-tete-repete", "tableau": "p053-t254"}
+{"controle": "en-tete-repete", "tableau": "p053-t445"}
+{"controle": "en-tete-repete", "tableau": "p054-t255"}
+{"controle": "en-tete-repete", "tableau": "p054-t408"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 58}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p035-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p045-t170"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 27}
+{"controle": "titre-ministre-colle", "page": 39}
+{"controle": "titre-ministre-colle", "page": 49}

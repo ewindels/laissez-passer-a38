@@ -1,5 +1,12 @@
-{"cellule": "751 650 282 751 650 282", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-travail-et-emploi", "documents": ["plf-2018-pap-travail-et-emploi"], "id": "4487a4302ba31dd5", "ligne": 4084, "tableau": "p125-t551"}
-{"cellule": "428 204 032 428 204 032", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-travail-et-emploi", "documents": ["plf-2018-pap-travail-et-emploi"], "id": "716e74c0e15ed91d", "ligne": 4084, "tableau": "p125-t551"}
-{"cellule": "1 224 1 224", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2018-pap-travail-et-emploi", "documents": ["plf-2018-pap-travail-et-emploi"], "id": "e10aa5082d31d8ab", "ligne": 5389, "tableau": "p163-t422"}
-{"cellule": "7 002 199 820 475 859 095 10 246 024 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2018-pap-travail-et-emploi", "documents": ["plf-2018-pap-travail-et-emploi"], "id": "7f2b847bf72ca99d", "ligne": 3092, "tableau": "p100-t315"}
-{"cellule": "› 5 701 787 918 250 000 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2018-pap-travail-et-emploi", "documents": ["plf-2018-pap-travail-et-emploi"], "id": "eb7f7a0d8da2d591", "ligne": 3091, "tableau": "p100-t315"}
+{"controle": "chevron-seul", "tableau": "p164-t130"}
+{"controle": "en-tete-repete", "tableau": "p060-t729"}
+{"controle": "en-tete-repete", "tableau": "p072-t452"}
+{"controle": "en-tete-repete", "tableau": "p072-t658"}
+{"controle": "en-tete-repete", "tableau": "p129-t624"}
+{"controle": "en-tete-repete", "tableau": "p130-t144"}
+{"controle": "en-tete-repete", "tableau": "p131-t423"}
+{"controle": "en-tete-repete", "tableau": "p131-t629"}
+{"controle": "en-tete-repete", "tableau": "p185-t140"}
+{"controle": "montant-en-double", "tableau": "p125-t551"}
+{"controle": "montant-en-double", "tableau": "p163-t422"}
+{"controle": "plusieurs-montants", "tableau": "p100-t315"}

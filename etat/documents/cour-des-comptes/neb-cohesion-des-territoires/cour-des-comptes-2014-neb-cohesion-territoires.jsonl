@@ -1,1 +1,5 @@
-{"cellule": "0,12 0,12", "colonne": 2, "controle": "montant-en-double", "doc": "cour-des-comptes-2014-neb-cohesion-territoires", "documents": ["cour-des-comptes-2014-neb-cohesion-territoires"], "id": "83d8f5bc1838ebea", "ligne": 236, "tableau": "p010-t173"}
+{"controle": "chevron-seul", "tableau": "p017-t173"}
+{"controle": "en-tete-repete", "tableau": "p002-t436"}
+{"controle": "en-tete-repete", "tableau": "p002-t561"}
+{"controle": "en-tete-repete", "tableau": "p017-t173"}
+{"controle": "montant-en-double", "tableau": "p010-t173"}

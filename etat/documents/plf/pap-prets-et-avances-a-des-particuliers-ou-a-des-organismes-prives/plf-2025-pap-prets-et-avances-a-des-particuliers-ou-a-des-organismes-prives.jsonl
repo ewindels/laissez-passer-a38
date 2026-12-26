@@ -1,1 +1,13 @@
-{"controle": "contradiction", "documents": ["plf-2025-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "f89c302e95ab9ebb", "sens": {"action": "p876-01", "administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "cp", "programme": "p876", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives#p049-t254:r0c6"], "valeur": 0.0}, {"sources": ["plf-2025-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives#p013-t239:r10c4"], "valeur": 11000000.0}]}
+{"controle": "chevron-seul", "tableau": "p039-t555"}
+{"controle": "chevron-seul", "tableau": "p065-t555"}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives#p013-t239", "plf-2025-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives#p049-t254"]}
+{"controle": "en-tete-repete", "tableau": "p023-t213"}
+{"controle": "en-tete-repete", "tableau": "p035-t213"}
+{"controle": "en-tete-repete", "tableau": "p039-t555"}
+{"controle": "en-tete-repete", "tableau": "p040-t152"}
+{"controle": "en-tete-repete", "tableau": "p043-t213"}
+{"controle": "en-tete-repete", "tableau": "p051-t213"}
+{"controle": "en-tete-repete", "tableau": "p060-t227"}
+{"controle": "en-tete-repete", "tableau": "p065-t555"}
+{"controle": "en-tete-repete", "tableau": "p066-t152"}
+{"controle": "en-tete-repete", "tableau": "p069-t227"}

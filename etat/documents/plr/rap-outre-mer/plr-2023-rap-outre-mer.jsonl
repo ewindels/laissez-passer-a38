@@ -1,8 +1,13 @@
-{"cellule": "Total des CP prévus en LFI 2 106 585 12 499 855 769 382 535", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "19d56d22f6ab34e9", "ligne": 2619, "tableau": "p079-t582"}
-{"cellule": "Total des AE consommées 33 257 502 3 444 917 926 996 633", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "298a7bf2b4045245", "ligne": 2593, "tableau": "p079-t244"}
-{"cellule": "Total des CP consommés 10 826 740 8 603 053 660 866 522", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "2d3e4322cd6a802c", "ligne": 2685, "tableau": "p081-t177"}
-{"cellule": "Total des AE prévues en LFI 2 106 585 1 187 559 950 186 526", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "62ade6a70324408f", "ligne": 2589, "tableau": "p079-t244"}
-{"cellule": "Total des AE consommées 10 043 075 4 955 797 768 100 085", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "855f5e2d528fdee2", "ligne": 2655, "tableau": "p080-t384"}
-{"cellule": "Total des CP consommés 20 923 207 4 266 603 804 188 786", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "8bbc217c65b236b8", "ligne": 2623, "tableau": "p079-t582"}
-{"cellule": "Total des AE prévues en LFI 1 072 843 2 421 301 843 056 526", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "968402b742800f4d", "ligne": 2654, "tableau": "p080-t384"}
-{"cellule": "Total des CP prévus en LFI 1 072 843 481 378 693 073 311", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-outre-mer", "documents": ["plr-2023-rap-outre-mer"], "id": "c1aa12da3217da1f", "ligne": 2684, "tableau": "p081-t177"}
+{"controle": "chevron-seul", "tableau": "p096-t214"}
+{"controle": "chevron-seul", "tableau": "p129-t346"}
+{"controle": "chevron-seul", "tableau": "p129-t565"}
+{"controle": "en-tete-repete", "tableau": "p035-t424"}
+{"controle": "en-tete-repete", "tableau": "p041-t119"}
+{"controle": "en-tete-repete", "tableau": "p044-t193"}
+{"controle": "en-tete-repete", "tableau": "p069-t552"}
+{"controle": "en-tete-repete", "tableau": "p070-t141"}
+{"controle": "en-tete-repete", "tableau": "p096-t214"}
+{"controle": "plusieurs-montants", "tableau": "p079-t244"}
+{"controle": "plusieurs-montants", "tableau": "p079-t582"}
+{"controle": "plusieurs-montants", "tableau": "p080-t384"}
+{"controle": "plusieurs-montants", "tableau": "p081-t177"}

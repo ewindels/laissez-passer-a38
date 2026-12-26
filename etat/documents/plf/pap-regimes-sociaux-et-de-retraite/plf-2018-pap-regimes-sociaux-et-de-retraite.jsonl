@@ -1,4 +1,5 @@
-{"cellule": "153 348 211 153 348 211", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2018-pap-regimes-sociaux-et-de-retraite"], "id": "43285672e458c84d", "ligne": 2142, "tableau": "p069-t533"}
-{"cellule": "709 304 659 709 304 659", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2018-pap-regimes-sociaux-et-de-retraite"], "id": "c599fe5c0848aeb2", "ligne": 909, "tableau": "p033-t156"}
-{"cellule": "709 304 659 709 304 659", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2018-pap-regimes-sociaux-et-de-retraite"], "id": "f2b93e3fc52db206", "ligne": 909, "tableau": "p033-t156"}
-{"cellule": "153 348 211 153 348 211", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2018-pap-regimes-sociaux-et-de-retraite", "documents": ["plf-2018-pap-regimes-sociaux-et-de-retraite"], "id": "f5f72abc34cc89b1", "ligne": 2142, "tableau": "p069-t533"}
+{"controle": "en-tete-repete", "tableau": "p031-t134"}
+{"controle": "en-tete-repete", "tableau": "p033-t334"}
+{"controle": "en-tete-repete", "tableau": "p052-t140"}
+{"controle": "montant-en-double", "tableau": "p033-t156"}
+{"controle": "montant-en-double", "tableau": "p069-t533"}

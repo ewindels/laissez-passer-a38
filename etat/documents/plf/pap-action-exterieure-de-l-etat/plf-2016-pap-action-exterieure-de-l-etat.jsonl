@@ -1,7 +1,16 @@
-{"cellule": "10 958 586 10 958 586", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "68059fb394e7f427", "ligne": 3682, "tableau": "p110-t150"}
-{"cellule": "27 27", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "71a5f0afcebd9ba3", "ligne": 4588, "tableau": "p133-t426"}
-{"cellule": "27 514 336 27 514 336", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "7fbd91b71ea40956", "ligne": 5632, "tableau": "p164-t210"}
-{"cellule": "27 118 305 27 118 305", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "a342941772ccede7", "ligne": 5632, "tableau": "p164-t210"}
-{"cellule": "9 933 892 9 933 892", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "c7b46a460578be8e", "ligne": 3682, "tableau": "p110-t150"}
-{"cellule": "3 417 000 2 600 000 260 000 100 000 300 000 157 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "61ed73523367fac2", "ligne": 2565, "tableau": "p073-t274"}
-{"cellule": "3 417 000 2 600 000 260 000 100 000 300 000 157 000", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2016-pap-action-exterieure-de-l-etat", "documents": ["plf-2016-pap-action-exterieure-de-l-etat"], "id": "74b94fec4df79767", "ligne": 2565, "tableau": "p073-t274"}
+{"controle": "chevron-seul", "tableau": "p184-t191"}
+{"controle": "en-tete-repete", "tableau": "p049-t288"}
+{"controle": "en-tete-repete", "tableau": "p108-t477"}
+{"controle": "en-tete-repete", "tableau": "p138-t168"}
+{"controle": "en-tete-repete", "tableau": "p138-t354"}
+{"controle": "en-tete-repete", "tableau": "p141-t280"}
+{"controle": "en-tete-repete", "tableau": "p141-t466"}
+{"controle": "en-tete-repete", "tableau": "p144-t168"}
+{"controle": "en-tete-repete", "tableau": "p144-t354"}
+{"controle": "en-tete-repete", "tableau": "p147-t511"}
+{"controle": "en-tete-repete", "tableau": "p148-t130"}
+{"controle": "en-tete-repete", "tableau": "p162-t427"}
+{"controle": "montant-en-double", "tableau": "p110-t150"}
+{"controle": "montant-en-double", "tableau": "p133-t426"}
+{"controle": "montant-en-double", "tableau": "p164-t210"}
+{"controle": "plusieurs-montants", "tableau": "p073-t274"}

@@ -1,4 +1,24 @@
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plr-2014-rap-justice", "documents": ["plr-2014-rap-justice"], "id": "f57e79b9b99d363c", "ligne": 7511, "texte": " Action 1 : mise en œuvre des décisions judiciaires."}
-{"controle": "nombres-isoles", "doc": "plr-2014-rap-justice", "documents": ["plr-2014-rap-justice"], "id": "6fe289d61432cd01", "ligne": 3223, "page": 75, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2014-rap-justice", "documents": ["plr-2014-rap-justice"], "id": "cd1a50224bb9fe81", "ligne": 2645, "page": 64, "paragraphes": 14}
-{"cellule": "48 538 184 212 677 490", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2014-rap-justice", "documents": ["plr-2014-rap-justice"], "id": "69a80a3906c1b955", "ligne": 5440, "tableau": "p128-t566"}
+{"controle": "caractere-prive", "page": 180}
+{"controle": "chevron-seul", "tableau": "p074-t372"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p053-t490"}
+{"controle": "en-tete-repete", "tableau": "p059-t114"}
+{"controle": "en-tete-repete", "tableau": "p086-t264"}
+{"controle": "en-tete-repete", "tableau": "p086-t450"}
+{"controle": "en-tete-repete", "tableau": "p122-t477"}
+{"controle": "en-tete-repete", "tableau": "p128-t566"}
+{"controle": "en-tete-repete", "tableau": "p146-t154"}
+{"controle": "en-tete-repete", "tableau": "p146-t341"}
+{"controle": "en-tete-repete", "tableau": "p171-t537"}
+{"controle": "en-tete-repete", "tableau": "p175-t114"}
+{"controle": "en-tete-repete", "tableau": "p248-t164"}
+{"controle": "en-tete-repete", "tableau": "p251-t182"}
+{"controle": "en-tete-repete", "tableau": "p274-t473"}
+{"controle": "en-tete-repete", "tableau": "p274-t660"}
+{"controle": "en-tete-repete", "tableau": "p277-t168"}
+{"controle": "en-tete-repete", "tableau": "p277-t354"}
+{"controle": "en-tete-repete", "tableau": "p279-t394"}
+{"controle": "en-tete-repete", "tableau": "p279-t581"}
+{"controle": "nombres-isoles", "page": 64}
+{"controle": "nombres-isoles", "page": 75}
+{"controle": "plusieurs-montants", "tableau": "p128-t566"}

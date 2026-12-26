@@ -1,16 +1,32 @@
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "0091fffd20a5580d", "ligne": 3896, "page": 107, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "1608c85b37667824", "ligne": 1985, "page": 57, "paragraphes": 44}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "176d849b31040883", "ligne": 1899, "page": 55, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "3ad5d469a6741fe8", "ligne": 811, "page": 23, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "42644400f54bf2f0", "ligne": 1239, "page": 35, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "668c6f3d0b5f2b2a", "ligne": 3529, "page": 96, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "7b25027d68f120ed", "ligne": 1584, "page": 47, "paragraphes": 32}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "c710acfde54833e3", "ligne": 762, "page": 22, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "e8b9cda07d76d8e7", "ligne": 922, "page": 24, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "f0662a0ae1113c00", "ligne": 4014, "page": 110, "paragraphes": 7}
-{"cellule": "Projet de budget 2020 CE CP 1 656 1 507 2 646 1 966 3 252 2 777 162 133 201 180 394 350", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "1894166e1f0552c6", "ligne": 2613, "tableau": "p070-t162"}
-{"cellule": "Position du Conseil 2020 CE CP 1 625 1 497 2 623 1 956 3 182 2 757 154 133 197 180 394 350", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "2fb24e512e166553", "ligne": 2613, "tableau": "p070-t162"}
-{"cellule": "Projet de budget 2020 CE CP 1 656 1 507 2 646 1 966 3 252 2 777 162 133 201 180 394 350", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "680d92a45a325bf8", "ligne": 2613, "tableau": "p070-t162"}
-{"cellule": "Budget 2019 (dont BR 1 à 3) CE CP 2 423 1 708 2 677 2 060 3 190 2 796 154 100 197 159 377 321", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "7f39b766e551caa6", "ligne": 2613, "tableau": "p070-t162"}
-{"cellule": "Budget 2019 (dont BR 1 à 3) CE CP 2 423 1 708 2 677 2 060 3 190 2 796 154 100 197 159 377 321", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "9a6530177567fe42", "ligne": 2613, "tableau": "p070-t162"}
-{"cellule": "Position du Conseil 2020 CE CP 1 625 1 497 2 623 1 956 3 182 2 757 154 133 197 180 394 350", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2020-jaune-union-europeenne", "documents": ["plf-2020-jaune-union-europeenne"], "id": "be67163f1008744a", "ligne": 2613, "tableau": "p070-t162"}
+{"controle": "chevron-seul", "tableau": "p015-t375"}
+{"controle": "chevron-seul", "tableau": "p019-t137"}
+{"controle": "chevron-seul", "tableau": "p045-t303"}
+{"controle": "chevron-seul", "tableau": "p110-t147"}
+{"controle": "chevron-seul", "tableau": "p155-t137"}
+{"controle": "en-tete-repete", "tableau": "p015-t375"}
+{"controle": "en-tete-repete", "tableau": "p042-t137"}
+{"controle": "en-tete-repete", "tableau": "p045-t303"}
+{"controle": "en-tete-repete", "tableau": "p064-t561"}
+{"controle": "en-tete-repete", "tableau": "p070-t162"}
+{"controle": "en-tete-repete", "tableau": "p071-t162"}
+{"controle": "en-tete-repete", "tableau": "p074-t137"}
+{"controle": "en-tete-repete", "tableau": "p102-t137"}
+{"controle": "en-tete-repete", "tableau": "p111-t137"}
+{"controle": "en-tete-repete", "tableau": "p118-t137"}
+{"controle": "en-tete-repete", "tableau": "p147-t470"}
+{"controle": "en-tete-repete", "tableau": "p148-t137"}
+{"controle": "en-tete-repete", "tableau": "p148-t444"}
+{"controle": "en-tete-repete", "tableau": "p149-t160"}
+{"controle": "en-tete-repete", "tableau": "p149-t468"}
+{"controle": "en-tete-repete", "tableau": "p150-t137"}
+{"controle": "nombres-isoles", "page": 107}
+{"controle": "nombres-isoles", "page": 110}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 23}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "nombres-isoles", "page": 55}
+{"controle": "nombres-isoles", "page": 57}
+{"controle": "nombres-isoles", "page": 96}
+{"controle": "plusieurs-montants", "tableau": "p070-t162"}

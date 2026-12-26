@@ -1,17 +1,133 @@
-{"cellule": "314.060.000 314.060.000", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "2bfb63e85c09ff7a", "ligne": 8247, "tableau": "p297-t240"}
-{"cellule": "314.060.000 314.060.000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "c5e4a6906a7562ce", "ligne": 8247, "tableau": "p297-t240"}
-{"controle": "nombres-isoles", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "5c87673726af0c4b", "ligne": 3636, "page": 133, "paragraphes": 16}
-{"actions": ["plf-2006-pap-comptes-speciaux#p040-t244:r0c4", "plf-2006-pap-comptes-speciaux#p040-t244:r3c4", "plf-2006-pap-comptes-speciaux#p040-t244:r4c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "08336487a21b38a9", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p712", "statut": "prevision", "unite": "euro"}, "somme": 227540000.0, "tableau": "p040-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p040-t244:r5c4", "valeur": 231770000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p164-t421:r0c5", "plf-2006-pap-comptes-speciaux#p164-t421:r1c5", "plf-2006-pap-comptes-speciaux#p164-t421:r2c5", "plf-2006-pap-comptes-speciaux#p164-t421:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "22a7bfda55f98cfe", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p742", "statut": "prevision", "unite": "euro"}, "somme": 1646400000.0, "tableau": "p164-t421", "total": {"source": "plf-2006-pap-comptes-speciaux#p164-t421:r6c5", "valeur": 1705340000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p178-t464:r0c4", "plf-2006-pap-comptes-speciaux#p178-t464:r1c4", "plf-2006-pap-comptes-speciaux#p178-t464:r2c4", "plf-2006-pap-comptes-speciaux#p178-t464:r9c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "6443051d719d5b95", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p743", "statut": "prevision", "unite": "euro"}, "somme": 2799558287.0, "tableau": "p178-t464", "total": {"source": "plf-2006-pap-comptes-speciaux#p178-t464:r10c4", "valeur": 2911543208.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p040-t244:r0c3", "plf-2006-pap-comptes-speciaux#p040-t244:r3c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "67587c30ea5d7777", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p712", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 216879000.0, "tableau": "p040-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p040-t244:r5c3", "valeur": 221109000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p164-t421:r0c2", "plf-2006-pap-comptes-speciaux#p164-t421:r1c2", "plf-2006-pap-comptes-speciaux#p164-t421:r2c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "8320d15ef1235c2e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p742", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 1637200000.0, "tableau": "p164-t421", "total": {"source": "plf-2006-pap-comptes-speciaux#p164-t421:r6c2", "valeur": 1696140000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p164-t244:r0c5", "plf-2006-pap-comptes-speciaux#p164-t244:r1c5", "plf-2006-pap-comptes-speciaux#p164-t244:r2c5", "plf-2006-pap-comptes-speciaux#p164-t244:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "8d8139b40b99d22a", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p742", "statut": "prevision", "unite": "euro"}, "somme": 1646400000.0, "tableau": "p164-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p164-t244:r6c5", "valeur": 1705340000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p164-t244:r0c2", "plf-2006-pap-comptes-speciaux#p164-t244:r1c2", "plf-2006-pap-comptes-speciaux#p164-t244:r2c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "b2f7c65a02076e18", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p742", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 1637200000.0, "tableau": "p164-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p164-t244:r6c2", "valeur": 1696140000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p178-t244:r0c3", "plf-2006-pap-comptes-speciaux#p178-t244:r1c3", "plf-2006-pap-comptes-speciaux#p178-t244:r9c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "b73c058206afee90", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p743", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 2785628287.0, "tableau": "p178-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p178-t244:r10c3", "valeur": 2897613208.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p072-t387:r0c5", "plf-2006-pap-comptes-speciaux#p072-t387:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "b869a3392a8408a8", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p751", "statut": "prevision", "unite": "euro"}, "somme": 129000000.0, "tableau": "p072-t387", "total": {"source": "plf-2006-pap-comptes-speciaux#p072-t387:r4c5", "valeur": 140000000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p072-t244:r0c5", "plf-2006-pap-comptes-speciaux#p072-t244:r3c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "bd06c2334546cbcb", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p751", "statut": "prevision", "unite": "euro"}, "somme": 129000000.0, "tableau": "p072-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p072-t244:r4c5", "valeur": 140000000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p040-t408:r0c4", "plf-2006-pap-comptes-speciaux#p040-t408:r3c4", "plf-2006-pap-comptes-speciaux#p040-t408:r4c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "f25e8687c27ded78", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p712", "statut": "prevision", "unite": "euro"}, "somme": 227540000.0, "tableau": "p040-t408", "total": {"source": "plf-2006-pap-comptes-speciaux#p040-t408:r5c4", "valeur": 231770000.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p178-t464:r0c3", "plf-2006-pap-comptes-speciaux#p178-t464:r1c3", "plf-2006-pap-comptes-speciaux#p178-t464:r9c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "f8284d212ddbe2ab", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p743", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 2785628287.0, "tableau": "p178-t464", "total": {"source": "plf-2006-pap-comptes-speciaux#p178-t464:r10c3", "valeur": 2897613208.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p178-t244:r0c4", "plf-2006-pap-comptes-speciaux#p178-t244:r1c4", "plf-2006-pap-comptes-speciaux#p178-t244:r2c4", "plf-2006-pap-comptes-speciaux#p178-t244:r9c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "fbc9312935784f00", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p743", "statut": "prevision", "unite": "euro"}, "somme": 2799558287.0, "tableau": "p178-t244", "total": {"source": "plf-2006-pap-comptes-speciaux#p178-t244:r10c4", "valeur": 2911543208.0}}
-{"actions": ["plf-2006-pap-comptes-speciaux#p040-t408:r0c3", "plf-2006-pap-comptes-speciaux#p040-t408:r3c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-comptes-speciaux", "documents": ["plf-2006-pap-comptes-speciaux"], "id": "fdaec6f81aa0f710", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p712", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 216879000.0, "tableau": "p040-t408", "total": {"source": "plf-2006-pap-comptes-speciaux#p040-t408:r5c3", "valeur": 221109000.0}}
+{"controle": "chevron-seul", "tableau": "p009-t157"}
+{"controle": "chevron-seul", "tableau": "p031-t662"}
+{"controle": "chevron-seul", "tableau": "p069-t136"}
+{"controle": "chevron-seul", "tableau": "p103-t136"}
+{"controle": "chevron-seul", "tableau": "p147-t136"}
+{"controle": "chevron-seul", "tableau": "p254-t136"}
+{"controle": "chevron-seul", "tableau": "p280-t136"}
+{"controle": "chevron-seul", "tableau": "p344-t344"}
+{"controle": "en-tete-repete", "tableau": "p009-t157"}
+{"controle": "en-tete-repete", "tableau": "p015-t203"}
+{"controle": "en-tete-repete", "tableau": "p017-t136"}
+{"controle": "en-tete-repete", "tableau": "p018-t136"}
+{"controle": "en-tete-repete", "tableau": "p020-t244"}
+{"controle": "en-tete-repete", "tableau": "p020-t392"}
+{"controle": "en-tete-repete", "tableau": "p033-t661"}
+{"controle": "en-tete-repete", "tableau": "p037-t430"}
+{"controle": "en-tete-repete", "tableau": "p040-t244"}
+{"controle": "en-tete-repete", "tableau": "p040-t408"}
+{"controle": "en-tete-repete", "tableau": "p053-t178"}
+{"controle": "en-tete-repete", "tableau": "p056-t244"}
+{"controle": "en-tete-repete", "tableau": "p056-t374"}
+{"controle": "en-tete-repete", "tableau": "p063-t147"}
+{"controle": "en-tete-repete", "tableau": "p066-t203"}
+{"controle": "en-tete-repete", "tableau": "p072-t244"}
+{"controle": "en-tete-repete", "tableau": "p072-t387"}
+{"controle": "en-tete-repete", "tableau": "p082-t168"}
+{"controle": "en-tete-repete", "tableau": "p084-t203"}
+{"controle": "en-tete-repete", "tableau": "p086-t136"}
+{"controle": "en-tete-repete", "tableau": "p087-t136"}
+{"controle": "en-tete-repete", "tableau": "p090-t244"}
+{"controle": "en-tete-repete", "tableau": "p090-t424"}
+{"controle": "en-tete-repete", "tableau": "p095-t570"}
+{"controle": "en-tete-repete", "tableau": "p096-t358"}
+{"controle": "en-tete-repete", "tableau": "p096-t506"}
+{"controle": "en-tete-repete", "tableau": "p098-t478"}
+{"controle": "en-tete-repete", "tableau": "p100-t203"}
+{"controle": "en-tete-repete", "tableau": "p106-t244"}
+{"controle": "en-tete-repete", "tableau": "p106-t374"}
+{"controle": "en-tete-repete", "tableau": "p113-t228"}
+{"controle": "en-tete-repete", "tableau": "p116-t203"}
+{"controle": "en-tete-repete", "tableau": "p118-t136"}
+{"controle": "en-tete-repete", "tableau": "p119-t136"}
+{"controle": "en-tete-repete", "tableau": "p122-t244"}
+{"controle": "en-tete-repete", "tableau": "p122-t477"}
+{"controle": "en-tete-repete", "tableau": "p138-t125"}
+{"controle": "en-tete-repete", "tableau": "p140-t203"}
+{"controle": "en-tete-repete", "tableau": "p150-t244"}
+{"controle": "en-tete-repete", "tableau": "p150-t403"}
+{"controle": "en-tete-repete", "tableau": "p162-t168"}
+{"controle": "en-tete-repete", "tableau": "p164-t244"}
+{"controle": "en-tete-repete", "tableau": "p164-t421"}
+{"controle": "en-tete-repete", "tableau": "p171-t575"}
+{"controle": "en-tete-repete", "tableau": "p172-t286"}
+{"controle": "en-tete-repete", "tableau": "p176-t402"}
+{"controle": "en-tete-repete", "tableau": "p178-t244"}
+{"controle": "en-tete-repete", "tableau": "p178-t464"}
+{"controle": "en-tete-repete", "tableau": "p190-t160"}
+{"controle": "en-tete-repete", "tableau": "p194-t203"}
+{"controle": "en-tete-repete", "tableau": "p200-t244"}
+{"controle": "en-tete-repete", "tableau": "p200-t369"}
+{"controle": "en-tete-repete", "tableau": "p207-t226"}
+{"controle": "en-tete-repete", "tableau": "p210-t203"}
+{"controle": "en-tete-repete", "tableau": "p216-t405"}
+{"controle": "en-tete-repete", "tableau": "p224-t456"}
+{"controle": "en-tete-repete", "tableau": "p226-t203"}
+{"controle": "en-tete-repete", "tableau": "p232-t244"}
+{"controle": "en-tete-repete", "tableau": "p232-t412"}
+{"controle": "en-tete-repete", "tableau": "p240-t536"}
+{"controle": "en-tete-repete", "tableau": "p249-t239"}
+{"controle": "en-tete-repete", "tableau": "p252-t203"}
+{"controle": "en-tete-repete", "tableau": "p254-t136"}
+{"controle": "en-tete-repete", "tableau": "p255-t136"}
+{"controle": "en-tete-repete", "tableau": "p266-t581"}
+{"controle": "en-tete-repete", "tableau": "p268-t255"}
+{"controle": "en-tete-repete", "tableau": "p268-t394"}
+{"controle": "en-tete-repete", "tableau": "p269-t185"}
+{"controle": "en-tete-repete", "tableau": "p269-t324"}
+{"controle": "en-tete-repete", "tableau": "p275-t179"}
+{"controle": "en-tete-repete", "tableau": "p278-t203"}
+{"controle": "en-tete-repete", "tableau": "p280-t136"}
+{"controle": "en-tete-repete", "tableau": "p281-t136"}
+{"controle": "en-tete-repete", "tableau": "p284-t255"}
+{"controle": "en-tete-repete", "tableau": "p284-t394"}
+{"controle": "en-tete-repete", "tableau": "p285-t185"}
+{"controle": "en-tete-repete", "tableau": "p285-t324"}
+{"controle": "en-tete-repete", "tableau": "p290-t475"}
+{"controle": "en-tete-repete", "tableau": "p292-t244"}
+{"controle": "en-tete-repete", "tableau": "p292-t384"}
+{"controle": "en-tete-repete", "tableau": "p293-t314"}
+{"controle": "en-tete-repete", "tableau": "p297-t240"}
+{"controle": "en-tete-repete", "tableau": "p298-t160"}
+{"controle": "en-tete-repete", "tableau": "p300-t255"}
+{"controle": "en-tete-repete", "tableau": "p300-t394"}
+{"controle": "en-tete-repete", "tableau": "p301-t324"}
+{"controle": "en-tete-repete", "tableau": "p306-t436"}
+{"controle": "en-tete-repete", "tableau": "p308-t203"}
+{"controle": "en-tete-repete", "tableau": "p315-t398"}
+{"controle": "en-tete-repete", "tableau": "p325-t172"}
+{"controle": "en-tete-repete", "tableau": "p330-t381"}
+{"controle": "en-tete-repete", "tableau": "p330-t602"}
+{"controle": "en-tete-repete", "tableau": "p334-t572"}
+{"controle": "en-tete-repete", "tableau": "p335-t093"}
+{"controle": "en-tete-repete", "tableau": "p338-t521"}
+{"controle": "en-tete-repete", "tableau": "p339-t368"}
+{"controle": "en-tete-repete", "tableau": "p344-t344"}
+{"controle": "en-tete-repete", "tableau": "p345-t234"}
+{"controle": "en-tete-repete", "tableau": "p348-t534"}
+{"controle": "en-tete-repete", "tableau": "p349-t136"}
+{"controle": "en-tete-repete", "tableau": "p352-t258"}
+{"controle": "en-tete-repete", "tableau": "p352-t482"}
+{"controle": "en-tete-repete", "tableau": "p354-t543"}
+{"controle": "en-tete-repete", "tableau": "p355-t148"}
+{"controle": "en-tete-repete", "tableau": "p359-t285"}
+{"controle": "en-tete-repete", "tableau": "p361-t093"}
+{"controle": "en-tete-repete", "tableau": "p366-t093"}
+{"controle": "en-tete-repete", "tableau": "p368-t388"}
+{"controle": "en-tete-repete", "tableau": "p369-t276"}
+{"controle": "en-tete-repete", "tableau": "p374-t304"}
+{"controle": "en-tete-repete", "tableau": "p374-t584"}
+{"controle": "en-tete-repete", "tableau": "p378-t482"}
+{"controle": "en-tete-repete", "tableau": "p378-t613"}
+{"controle": "en-tete-repete", "tableau": "p380-t456"}
+{"controle": "en-tete-repete", "tableau": "p380-t631"}
+{"controle": "montant-en-double", "tableau": "p297-t240"}
+{"controle": "nombres-isoles", "page": 133}
+{"controle": "somme-des-actions", "tableau": "p040-t244"}
+{"controle": "somme-des-actions", "tableau": "p040-t408"}
+{"controle": "somme-des-actions", "tableau": "p072-t244"}
+{"controle": "somme-des-actions", "tableau": "p072-t387"}
+{"controle": "somme-des-actions", "tableau": "p164-t244"}
+{"controle": "somme-des-actions", "tableau": "p164-t421"}
+{"controle": "somme-des-actions", "tableau": "p178-t244"}
+{"controle": "somme-des-actions", "tableau": "p178-t464"}

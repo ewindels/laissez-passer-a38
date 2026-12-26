@@ -1,9 +1,8 @@
-{"cellule": "40 336 858 707 754 811 900 828", "colonne": 3, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "10a8ff854349cc06", "ligne": 703, "tableau": "p032-t145"}
-{"cellule": "7 355 383 1 796 317 708 351 595", "colonne": 2, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "40c09d9db555d2a4", "ligne": 701, "tableau": "p032-t145"}
-{"cellule": "7 355 383 1 796 317 853 192 843", "colonne": 2, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "4e2905836dde9c8e", "ligne": 703, "tableau": "p032-t145"}
-{"cellule": "7 158 528 1 800 998 661 863 841", "colonne": 2, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "69310c5ca33c693c", "ligne": 653, "tableau": "p029-t164"}
-{"cellule": "22 014 894 182 260 920 896 695", "colonne": 3, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "8074199f52b255d5", "ligne": 690, "tableau": "p031-t164"}
-{"cellule": "65 891 955 699 297 697 379 934", "colonne": 3, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "abc816fa671fafa8", "ligne": 653, "tableau": "p029-t164"}
-{"cellule": "-6 229 339 2 333 368 444 208 196 1 430", "colonne": 7, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "b0370b26ed876dab", "ligne": 668, "tableau": "p030-t145"}
-{"cellule": "41 867 729 1 972 921 524 070 049 1 430", "colonne": 6, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "b8c9d718b2c023d9", "ligne": 690, "tableau": "p031-t164"}
-{"cellule": "40 336 858 707 754 752 679 416", "colonne": 3, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-cohesion-territoires", "documents": ["cour-des-comptes-2011-neb-cohesion-territoires"], "id": "e4fdfcfc032b13b7", "ligne": 701, "tableau": "p032-t145"}
+{"controle": "chevron-seul", "tableau": "p030-t145"}
+{"controle": "en-tete-repete", "tableau": "p013-t488"}
+{"controle": "en-tete-repete", "tableau": "p029-t164"}
+{"controle": "en-tete-repete", "tableau": "p036-t166"}
+{"controle": "plusieurs-montants", "tableau": "p029-t164"}
+{"controle": "plusieurs-montants", "tableau": "p030-t145"}
+{"controle": "plusieurs-montants", "tableau": "p031-t164"}
+{"controle": "plusieurs-montants", "tableau": "p032-t145"}

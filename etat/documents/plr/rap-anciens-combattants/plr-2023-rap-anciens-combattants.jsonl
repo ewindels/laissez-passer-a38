@@ -1,11 +1,20 @@
-{"cellule": "16 16", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "0dcfee40e75ad39e", "ligne": 3355, "tableau": "p083-t586"}
-{"cellule": "16 16", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "6138b35350bbe96e", "ligne": 3355, "tableau": "p083-t586"}
-{"cellule": "16 16", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "df6e6470c78552fc", "ligne": 3355, "tableau": "p083-t586"}
-{"cellule": "312 427 717 302 414 663 211 414 058 203 018 111 310 000 294 175 50 000 50 000 25 000 000 24 500 000 60 209 293 59 108 011 13 705 000 13 705 000 1 739 366 1 739 366", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "360eca50bc43f4e9", "ligne": 1742, "tableau": "p047-t538"}
-{"cellule": "312 427 717 302 414 663 211 414 058 203 018 111 310 000 294 175 50 000 50 000 25 000 000 24 500 000 60 209 293 59 108 011 13 705 000 13 705 000 1 739 366 1 739 366", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "6676e4f9dd3ed589", "ligne": 1742, "tableau": "p047-t538"}
-{"cellule": "319 167 717 311 724 663 211 414 058 203 018 111 310 000 294 175 50 000 50 000 25 000 000 24 500 000 60 209 293 59 108 011 20 445 000 23 015 000 1 739 366 1 739 366", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "85e62c114d45cc78", "ligne": 1742, "tableau": "p047-t538"}
-{"cellule": "1 264 263 313 1 278 847 095 754 845 956 755 254 557 509 417 357 523 592 538", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "95646f2789bcc3da", "ligne": 1274, "tableau": "p037-t208"}
-{"cellule": "1 264 263 313 1 278 847 095 754 845 956 755 254 557 509 417 357 523 592 538", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "969c8b21c7d68d77", "ligne": 1274, "tableau": "p037-t208"}
-{"cellule": "1 264 263 313 1 278 847 095 754 845 956 755 254 557 509 417 357 523 592 538", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "b4d61e25ab557ac6", "ligne": 1274, "tableau": "p037-t208"}
-{"cellule": "319 167 717 311 724 663 211 414 058 203 018 111 310 000 294 175 50 000 50 000 25 000 000 24 500 000 60 209 293 59 108 011 20 445 000 23 015 000 1 739 366 1 739 366", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "b8aa81ae6eb31667", "ligne": 1742, "tableau": "p047-t538"}
-{"cellule": "1 264 263 313 1 278 847 095 754 845 956 755 254 557 509 417 357 523 592 538", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2023-rap-anciens-combattants", "documents": ["plr-2023-rap-anciens-combattants"], "id": "cf3b20a90dbd1091", "ligne": 1274, "tableau": "p037-t208"}
+{"controle": "chevron-seul", "tableau": "p040-t598"}
+{"controle": "chevron-seul", "tableau": "p047-t136"}
+{"controle": "chevron-seul", "tableau": "p056-t136"}
+{"controle": "chevron-seul", "tableau": "p061-t304"}
+{"controle": "chevron-seul", "tableau": "p064-t400"}
+{"controle": "en-tete-repete", "tableau": "p037-t208"}
+{"controle": "en-tete-repete", "tableau": "p046-t404"}
+{"controle": "en-tete-repete", "tableau": "p046-t695"}
+{"controle": "en-tete-repete", "tableau": "p047-t538"}
+{"controle": "en-tete-repete", "tableau": "p049-t498"}
+{"controle": "en-tete-repete", "tableau": "p061-t163"}
+{"controle": "en-tete-repete", "tableau": "p070-t232"}
+{"controle": "en-tete-repete", "tableau": "p070-t517"}
+{"controle": "en-tete-repete", "tableau": "p075-t493"}
+{"controle": "en-tete-repete", "tableau": "p076-t141"}
+{"controle": "en-tete-repete", "tableau": "p081-t219"}
+{"controle": "en-tete-repete", "tableau": "p081-t504"}
+{"controle": "montant-en-double", "tableau": "p083-t586"}
+{"controle": "plusieurs-montants", "tableau": "p037-t208"}
+{"controle": "plusieurs-montants", "tableau": "p047-t538"}

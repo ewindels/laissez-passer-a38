@@ -1,4 +1,2 @@
-{"cellule": "102 602 000 102 602 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2017-pap-avances-a-divers-services-de-l-etat"], "id": "129c88794c39b191", "ligne": 958, "tableau": "p042-t460"}
-{"cellule": "102 602 000 102 602 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2017-pap-avances-a-divers-services-de-l-etat"], "id": "4ddeded193e444af", "ligne": 958, "tableau": "p042-t460"}
-{"cellule": "346 600 000 346 600 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2017-pap-avances-a-divers-services-de-l-etat"], "id": "51853bbbd7a5a6da", "ligne": 738, "tableau": "p033-t408"}
-{"cellule": "346 600 000 346 600 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-avances-a-divers-services-de-l-etat", "documents": ["plf-2017-pap-avances-a-divers-services-de-l-etat"], "id": "c946c2e5f9f85cfc", "ligne": 738, "tableau": "p033-t408"}
+{"controle": "montant-en-double", "tableau": "p033-t408"}
+{"controle": "montant-en-double", "tableau": "p042-t460"}

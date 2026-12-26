@@ -1,10 +1,34 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "102f1bc64b3e884d", "ligne": 1968, "tableau": "p074-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "1221de891fc13ccf", "ligne": 1363, "tableau": "p053-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "2042b3f59016c211", "ligne": 2862, "tableau": "p110-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "d6ca05da3314f493", "ligne": 2316, "tableau": "p089-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "df1dcb8936533535", "ligne": 791, "tableau": "p032-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "0d73ea120a8d133e", "ligne": 241, "texte": "### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "1dcb0ff8e63405a1", "ligne": 919, "texte": "### ARTE FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "6cce2705eff013e4", "ligne": 1479, "texte": "### RADIO FRANCE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "ae8bade461c496fc", "ligne": 2440, "texte": "### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2011-pap-avances-a-l-audiovisuel-public"], "id": "d4498be0c755c24a", "ligne": 2099, "texte": "### CONTRIBUTION AU FINANCEMENT DE L’ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
+{"controle": "en-tete-repete", "tableau": "p016-t254"}
+{"controle": "en-tete-repete", "tableau": "p016-t379"}
+{"controle": "en-tete-repete", "tableau": "p017-t255"}
+{"controle": "en-tete-repete", "tableau": "p017-t379"}
+{"controle": "en-tete-repete", "tableau": "p019-t342"}
+{"controle": "en-tete-repete", "tableau": "p031-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t254"}
+{"controle": "en-tete-repete", "tableau": "p040-t379"}
+{"controle": "en-tete-repete", "tableau": "p041-t255"}
+{"controle": "en-tete-repete", "tableau": "p041-t379"}
+{"controle": "en-tete-repete", "tableau": "p052-t221"}
+{"controle": "en-tete-repete", "tableau": "p060-t254"}
+{"controle": "en-tete-repete", "tableau": "p060-t379"}
+{"controle": "en-tete-repete", "tableau": "p061-t255"}
+{"controle": "en-tete-repete", "tableau": "p061-t379"}
+{"controle": "en-tete-repete", "tableau": "p063-t342"}
+{"controle": "en-tete-repete", "tableau": "p073-t221"}
+{"controle": "en-tete-repete", "tableau": "p088-t221"}
+{"controle": "en-tete-repete", "tableau": "p098-t254"}
+{"controle": "en-tete-repete", "tableau": "p098-t379"}
+{"controle": "en-tete-repete", "tableau": "p099-t255"}
+{"controle": "en-tete-repete", "tableau": "p099-t379"}
+{"controle": "en-tete-repete", "tableau": "p101-t342"}
+{"controle": "en-tete-repete", "tableau": "p109-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p032-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p053-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p074-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p089-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p110-t173"}
+{"controle": "titre-ministre-colle", "page": 13}
+{"controle": "titre-ministre-colle", "page": 37}
+{"controle": "titre-ministre-colle", "page": 57}
+{"controle": "titre-ministre-colle", "page": 79}
+{"controle": "titre-ministre-colle", "page": 95}

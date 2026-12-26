@@ -1,65 +1,116 @@
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "0f32c176831066f6", "ligne": 3194, "page": 86, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "1a441f42d782ca61", "ligne": 4843, "page": 133, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "1b492c2eab9c4c21", "ligne": 1927, "page": 56, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "50e7f563bd61531c", "ligne": 5884, "page": 144, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "54977a982423c412", "ligne": 5238, "page": 136, "paragraphes": 71}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "5a01a14f64489e8f", "ligne": 4894, "page": 134, "paragraphes": 110}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "61b7c9a0434ddd35", "ligne": 5429, "page": 137, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "631b0e2b99eab1f8", "ligne": 4591, "page": 125, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "827105c73a1502bb", "ligne": 5187, "page": 135, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "acf088ec6715a2b9", "ligne": 921, "page": 29, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "ae8febf8bccb9865", "ligne": 5572, "page": 138, "paragraphes": 36}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "aef3150dc7eee910", "ligne": 4108, "page": 111, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "b3f32d3ba7d85fe0", "ligne": 2420, "page": 68, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "e05834866dec226f", "ligne": 970, "page": 30, "paragraphes": 11}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "019a7cae59d39d1e", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "06c545504df2979c", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "07a546ced386000e", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "1181bac5c3f2ca57", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130", "colonne": 13, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "12ec8481a631ce36", "ligne": 8161, "tableau": "p194-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "19118b018ab82e94", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "2414556a654f3f6a", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "2426e4aad21037cb", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "265010443c1e0897", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "Ensemble des pensions civiles de la FPE total Hommes Femmes 1 531 839 666 284 865 555", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "2a7ca9a1c91bbdb1", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "2bd90433b047adf4", "ligne": 3540, "tableau": "p094-t125"}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "2e20bb612cdabb4c", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 14, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "30f5b012d6842bae", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "36ca95db9c962538", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "36edf11145154d6f", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "Ensemble des pensions de la CNRACL total Hommes Femmes 1 168 308 354 950 813 358", "colonne": 16, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "41ca0b6f1ab0748d", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "4432156906d200b1", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "4546d8d84369d4ca", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "4fc1dceb7c700211", "ligne": 3540, "tableau": "p094-t125"}
-{"cellule": "Pensions de la FPT (CNRACL) (1) total Hommes Femmes 627 394 261 337 366 057", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "50d0c00c553bf74e", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "5327fe996c708049", "ligne": 3540, "tableau": "p094-t125"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242", "colonne": 13, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "590e30666f885cb1", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "1 374 1 475 1 480 1 489 1 498 1 526 1 560 450 465 468 471 472 479 485 57,6% 61,1% 61,3% 61,3% 61,4% 61,5% 61,3% 57,5% 60,5% 60,8% 60,7% 60,7% 60,9% 60,9% 635 648 658 660 661 671 678", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "5e995138b03b24d1", "ligne": 7653, "tableau": "p183-t136"}
-{"cellule": "Ensemble des pensions de la CNRACL total Hommes Femmes 1 168 308 354 950 813 358", "colonne": 17, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "5f7bf53173b6fc79", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "6766358ad7972ac4", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "Pensions de la FPT (CNRACL) (1) total Hommes Femmes 627 394 261 337 366 057", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "6b2ea86ba5eb0e1e", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "Ensemble des pensions civiles de la FPE total Hommes Femmes 1 531 839 666 284 865 555", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "707900cf2c785271", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "78cebfa5971951a2", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "7e5f51852a7b02a7", "ligne": 7651, "tableau": "p183-t136"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "8078e72447f8a74b", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "Pensions de la FPT (CNRACL) (1) total Hommes Femmes 627 394 261 337 366 057", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "908509b78d2573a9", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "99896adb5cb8b776", "ligne": 8161, "tableau": "p194-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130", "colonne": 10, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "99a0498fc3980a8b", "ligne": 8161, "tableau": "p194-t143"}
-{"cellule": "Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "99a43c20099433da", "ligne": 3540, "tableau": "p094-t125"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "9bcd8f4bcb7a57fa", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "a0b10ef1517070ea", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130", "colonne": 12, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "a2f139955bbca69a", "ligne": 8161, "tableau": "p194-t143"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "ac4b4a634a5e3184", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 1 257 488 505 589 751 899", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "b0f196f9af806218", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "b2cae1153145a015", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "b2d314d418085a9b", "ligne": 8161, "tableau": "p194-t143"}
-{"cellule": "Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 1 257 488 505 589 751 899", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "beab914efc96f45b", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "Ensemble des pensions civiles de la FPE total Hommes Femmes 1 531 839 666 284 865 555", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "bebd9535e1eabd98", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "Ensemble des pensions de la CNRACL total Hommes Femmes 1 168 308 354 950 813 358", "colonne": 18, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "c67a008c785eb5df", "ligne": 6927, "tableau": "p169-t165"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 13, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "d06a14ede523f7e8", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "d4bff98bd4bff00e", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "d854b3e06baacbe4", "ligne": 7943, "tableau": "p190-t165"}
-{"cellule": "départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "df385800ac98612d", "ligne": 8064, "tableau": "p192-t143"}
-{"cellule": "1 277 1 332 1 332 1 356 1 355 1 359 1 393 437 443 446 452 454 457 464 54,6% 56,8% 56,8% 57,1% 56,7% 56,5% 56,4% 54,0% 55,4% 55,6% 55,8% 55,4% 55,3% 55,5% 609 626 631 632 635 639 646", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "e698ea8719037632", "ligne": 7654, "tableau": "p183-t136"}
-{"cellule": "départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130", "colonne": 9, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "ed2d9c16db836817", "ligne": 8161, "tableau": "p194-t143"}
-{"cellule": "Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 1 257 488 505 589 751 899", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-jaune-pensions", "documents": ["plf-2023-jaune-pensions"], "id": "f4eb7a27d63c85b6", "ligne": 6927, "tableau": "p169-t165"}
+{"controle": "chevron-seul", "tableau": "p009-t274"}
+{"controle": "chevron-seul", "tableau": "p027-t182"}
+{"controle": "chevron-seul", "tableau": "p029-t441"}
+{"controle": "chevron-seul", "tableau": "p060-t120"}
+{"controle": "chevron-seul", "tableau": "p060-t432"}
+{"controle": "chevron-seul", "tableau": "p062-t263"}
+{"controle": "chevron-seul", "tableau": "p064-t510"}
+{"controle": "chevron-seul", "tableau": "p065-t263"}
+{"controle": "chevron-seul", "tableau": "p070-t270"}
+{"controle": "chevron-seul", "tableau": "p091-t187"}
+{"controle": "chevron-seul", "tableau": "p092-t388"}
+{"controle": "chevron-seul", "tableau": "p095-t163"}
+{"controle": "chevron-seul", "tableau": "p098-t436"}
+{"controle": "chevron-seul", "tableau": "p114-t360"}
+{"controle": "chevron-seul", "tableau": "p115-t164"}
+{"controle": "chevron-seul", "tableau": "p116-t122"}
+{"controle": "chevron-seul", "tableau": "p121-t104"}
+{"controle": "chevron-seul", "tableau": "p123-t140"}
+{"controle": "chevron-seul", "tableau": "p126-t476"}
+{"controle": "chevron-seul", "tableau": "p142-t146"}
+{"controle": "chevron-seul", "tableau": "p143-t128"}
+{"controle": "chevron-seul", "tableau": "p146-t614"}
+{"controle": "chevron-seul", "tableau": "p149-t171"}
+{"controle": "chevron-seul", "tableau": "p149-t434"}
+{"controle": "chevron-seul", "tableau": "p150-t374"}
+{"controle": "chevron-seul", "tableau": "p156-t113"}
+{"controle": "chevron-seul", "tableau": "p165-t136"}
+{"controle": "chevron-seul", "tableau": "p166-t143"}
+{"controle": "chevron-seul", "tableau": "p168-t143"}
+{"controle": "chevron-seul", "tableau": "p180-t143"}
+{"controle": "chevron-seul", "tableau": "p181-t369"}
+{"controle": "chevron-seul", "tableau": "p189-t141"}
+{"controle": "en-tete-repete", "tableau": "p009-t274"}
+{"controle": "en-tete-repete", "tableau": "p010-t096"}
+{"controle": "en-tete-repete", "tableau": "p018-t516"}
+{"controle": "en-tete-repete", "tableau": "p019-t618"}
+{"controle": "en-tete-repete", "tableau": "p021-t175"}
+{"controle": "en-tete-repete", "tableau": "p021-t323"}
+{"controle": "en-tete-repete", "tableau": "p024-t217"}
+{"controle": "en-tete-repete", "tableau": "p028-t227"}
+{"controle": "en-tete-repete", "tableau": "p040-t122"}
+{"controle": "en-tete-repete", "tableau": "p047-t127"}
+{"controle": "en-tete-repete", "tableau": "p050-t731"}
+{"controle": "en-tete-repete", "tableau": "p052-t127"}
+{"controle": "en-tete-repete", "tableau": "p054-t111"}
+{"controle": "en-tete-repete", "tableau": "p058-t122"}
+{"controle": "en-tete-repete", "tableau": "p058-t516"}
+{"controle": "en-tete-repete", "tableau": "p059-t123"}
+{"controle": "en-tete-repete", "tableau": "p060-t432"}
+{"controle": "en-tete-repete", "tableau": "p064-t266"}
+{"controle": "en-tete-repete", "tableau": "p064-t510"}
+{"controle": "en-tete-repete", "tableau": "p069-t475"}
+{"controle": "en-tete-repete", "tableau": "p070-t097"}
+{"controle": "en-tete-repete", "tableau": "p070-t270"}
+{"controle": "en-tete-repete", "tableau": "p070-t545"}
+{"controle": "en-tete-repete", "tableau": "p071-t097"}
+{"controle": "en-tete-repete", "tableau": "p071-t269"}
+{"controle": "en-tete-repete", "tableau": "p071-t476"}
+{"controle": "en-tete-repete", "tableau": "p073-t098"}
+{"controle": "en-tete-repete", "tableau": "p073-t383"}
+{"controle": "en-tete-repete", "tableau": "p074-t447"}
+{"controle": "en-tete-repete", "tableau": "p078-t111"}
+{"controle": "en-tete-repete", "tableau": "p091-t187"}
+{"controle": "en-tete-repete", "tableau": "p093-t335"}
+{"controle": "en-tete-repete", "tableau": "p094-t125"}
+{"controle": "en-tete-repete", "tableau": "p110-t243"}
+{"controle": "en-tete-repete", "tableau": "p115-t164"}
+{"controle": "en-tete-repete", "tableau": "p119-t514"}
+{"controle": "en-tete-repete", "tableau": "p123-t140"}
+{"controle": "en-tete-repete", "tableau": "p127-t104"}
+{"controle": "en-tete-repete", "tableau": "p129-t374"}
+{"controle": "en-tete-repete", "tableau": "p143-t128"}
+{"controle": "en-tete-repete", "tableau": "p147-t200"}
+{"controle": "en-tete-repete", "tableau": "p148-t413"}
+{"controle": "en-tete-repete", "tableau": "p148-t613"}
+{"controle": "en-tete-repete", "tableau": "p156-t113"}
+{"controle": "en-tete-repete", "tableau": "p165-t136"}
+{"controle": "en-tete-repete", "tableau": "p169-t165"}
+{"controle": "en-tete-repete", "tableau": "p169-t357"}
+{"controle": "en-tete-repete", "tableau": "p171-t136"}
+{"controle": "en-tete-repete", "tableau": "p173-t124"}
+{"controle": "en-tete-repete", "tableau": "p176-t143"}
+{"controle": "en-tete-repete", "tableau": "p178-t143"}
+{"controle": "en-tete-repete", "tableau": "p179-t136"}
+{"controle": "en-tete-repete", "tableau": "p181-t136"}
+{"controle": "en-tete-repete", "tableau": "p182-t143"}
+{"controle": "en-tete-repete", "tableau": "p183-t136"}
+{"controle": "en-tete-repete", "tableau": "p187-t136"}
+{"controle": "en-tete-repete", "tableau": "p187-t415"}
+{"controle": "en-tete-repete", "tableau": "p188-t160"}
+{"controle": "en-tete-repete", "tableau": "p188-t344"}
+{"controle": "en-tete-repete", "tableau": "p189-t141"}
+{"controle": "en-tete-repete", "tableau": "p190-t165"}
+{"controle": "en-tete-repete", "tableau": "p192-t143"}
+{"controle": "en-tete-repete", "tableau": "p193-t136"}
+{"controle": "en-tete-repete", "tableau": "p194-t143"}
+{"controle": "nombres-isoles", "page": 111}
+{"controle": "nombres-isoles", "page": 125}
+{"controle": "nombres-isoles", "page": 133}
+{"controle": "nombres-isoles", "page": 134}
+{"controle": "nombres-isoles", "page": 135}
+{"controle": "nombres-isoles", "page": 136}
+{"controle": "nombres-isoles", "page": 137}
+{"controle": "nombres-isoles", "page": 138}
+{"controle": "nombres-isoles", "page": 144}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 56}
+{"controle": "nombres-isoles", "page": 68}
+{"controle": "nombres-isoles", "page": 86}
+{"controle": "plusieurs-montants", "tableau": "p094-t125"}
+{"controle": "plusieurs-montants", "tableau": "p169-t165"}
+{"controle": "plusieurs-montants", "tableau": "p183-t136"}
+{"controle": "plusieurs-montants", "tableau": "p190-t165"}
+{"controle": "plusieurs-montants", "tableau": "p192-t143"}
+{"controle": "plusieurs-montants", "tableau": "p194-t143"}

@@ -1,21 +1,127 @@
-{"cellule": "2 000 000 2 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "14135d434026de4e", "ligne": 10800, "tableau": "p365-t529"}
-{"cellule": "1 770 000 1 770 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "2967fb56d9adc060", "ligne": 10799, "tableau": "p365-t529"}
-{"cellule": "2 000 000 2 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "369258f897d92f1c", "ligne": 10800, "tableau": "p365-t529"}
-{"cellule": "1 740 000 1 740 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "fd861d3325e8609b", "ligne": 10799, "tableau": "p365-t529"}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "27bcfd81dab78775", "ligne": 9799, "page": 335, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "2e57bba8024dcdea", "ligne": 15033, "page": 488, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "418ecf4cacad01a9", "ligne": 6873, "page": 238, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "cbd7af8d76246db6", "ligne": 1427, "page": 56, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "dd71500403262309", "ligne": 12739, "page": 422, "paragraphes": 5}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "03b93570861a131f", "ligne": 3959, "tableau": "p143-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "15701bdc276e7af8", "ligne": 13004, "tableau": "p429-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "1df51b39aa90bab9", "ligne": 2809, "tableau": "p107-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "3e1d30c61dba7687", "ligne": 830, "tableau": "p035-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "5ce6b86a390478d1", "ligne": 8914, "tableau": "p305-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "6bc6edaede8fc2aa", "ligne": 15525, "tableau": "p507-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "a4f8f53bd5a4695c", "ligne": 8088, "tableau": "p278-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "ac7945bc6a140737", "ligne": 5916, "tableau": "p207-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "c708cbff210f224b", "ligne": 7039, "tableau": "p244-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "e335763cc54fa277", "ligne": 1683, "tableau": "p065-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "fe7e8f8e1b9d619d", "ligne": 10114, "tableau": "p347-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2008-pap-ecologie", "documents": ["plf-2008-pap-ecologie"], "id": "82a31b508db8b33d", "ligne": 3686, "texte": "### PASSIFS FINANCIERS FERROVIAIRES MINISTRE CONCERNÉ : JEAN-LOUIS BORLOO, MINISTRE D’ETAT, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT ET DE L’AMÉNAGEMENT DURABLES"}
+{"controle": "chevron-seul", "tableau": "p070-t252"}
+{"controle": "chevron-seul", "tableau": "p365-t529"}
+{"controle": "chevron-seul", "tableau": "p383-t228"}
+{"controle": "chevron-seul", "tableau": "p440-t346"}
+{"controle": "chevron-seul", "tableau": "p444-t542"}
+{"controle": "chevron-seul", "tableau": "p445-t113"}
+{"controle": "en-tete-repete", "tableau": "p009-t239"}
+{"controle": "en-tete-repete", "tableau": "p010-t227"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t421"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t421"}
+{"controle": "en-tete-repete", "tableau": "p023-t236"}
+{"controle": "en-tete-repete", "tableau": "p034-t221"}
+{"controle": "en-tete-repete", "tableau": "p049-t254"}
+{"controle": "en-tete-repete", "tableau": "p049-t442"}
+{"controle": "en-tete-repete", "tableau": "p050-t255"}
+{"controle": "en-tete-repete", "tableau": "p050-t442"}
+{"controle": "en-tete-repete", "tableau": "p052-t236"}
+{"controle": "en-tete-repete", "tableau": "p064-t221"}
+{"controle": "en-tete-repete", "tableau": "p080-t254"}
+{"controle": "en-tete-repete", "tableau": "p080-t478"}
+{"controle": "en-tete-repete", "tableau": "p081-t255"}
+{"controle": "en-tete-repete", "tableau": "p081-t499"}
+{"controle": "en-tete-repete", "tableau": "p083-t321"}
+{"controle": "en-tete-repete", "tableau": "p084-t143"}
+{"controle": "en-tete-repete", "tableau": "p084-t304"}
+{"controle": "en-tete-repete", "tableau": "p085-t236"}
+{"controle": "en-tete-repete", "tableau": "p105-t221"}
+{"controle": "en-tete-repete", "tableau": "p126-t139"}
+{"controle": "en-tete-repete", "tableau": "p133-t254"}
+{"controle": "en-tete-repete", "tableau": "p133-t384"}
+{"controle": "en-tete-repete", "tableau": "p134-t255"}
+{"controle": "en-tete-repete", "tableau": "p134-t385"}
+{"controle": "en-tete-repete", "tableau": "p135-t255"}
+{"controle": "en-tete-repete", "tableau": "p135-t385"}
+{"controle": "en-tete-repete", "tableau": "p137-t236"}
+{"controle": "en-tete-repete", "tableau": "p142-t221"}
+{"controle": "en-tete-repete", "tableau": "p150-t254"}
+{"controle": "en-tete-repete", "tableau": "p150-t430"}
+{"controle": "en-tete-repete", "tableau": "p151-t255"}
+{"controle": "en-tete-repete", "tableau": "p151-t430"}
+{"controle": "en-tete-repete", "tableau": "p153-t481"}
+{"controle": "en-tete-repete", "tableau": "p154-t236"}
+{"controle": "en-tete-repete", "tableau": "p169-t221"}
+{"controle": "en-tete-repete", "tableau": "p190-t254"}
+{"controle": "en-tete-repete", "tableau": "p190-t438"}
+{"controle": "en-tete-repete", "tableau": "p191-t255"}
+{"controle": "en-tete-repete", "tableau": "p191-t438"}
+{"controle": "en-tete-repete", "tableau": "p193-t321"}
+{"controle": "en-tete-repete", "tableau": "p194-t236"}
+{"controle": "en-tete-repete", "tableau": "p205-t221"}
+{"controle": "en-tete-repete", "tableau": "p206-t199"}
+{"controle": "en-tete-repete", "tableau": "p217-t306"}
+{"controle": "en-tete-repete", "tableau": "p228-t254"}
+{"controle": "en-tete-repete", "tableau": "p228-t400"}
+{"controle": "en-tete-repete", "tableau": "p229-t255"}
+{"controle": "en-tete-repete", "tableau": "p229-t401"}
+{"controle": "en-tete-repete", "tableau": "p230-t255"}
+{"controle": "en-tete-repete", "tableau": "p230-t401"}
+{"controle": "en-tete-repete", "tableau": "p232-t236"}
+{"controle": "en-tete-repete", "tableau": "p243-t221"}
+{"controle": "en-tete-repete", "tableau": "p259-t254"}
+{"controle": "en-tete-repete", "tableau": "p259-t436"}
+{"controle": "en-tete-repete", "tableau": "p260-t255"}
+{"controle": "en-tete-repete", "tableau": "p260-t498"}
+{"controle": "en-tete-repete", "tableau": "p262-t321"}
+{"controle": "en-tete-repete", "tableau": "p263-t236"}
+{"controle": "en-tete-repete", "tableau": "p276-t221"}
+{"controle": "en-tete-repete", "tableau": "p277-t199"}
+{"controle": "en-tete-repete", "tableau": "p293-t254"}
+{"controle": "en-tete-repete", "tableau": "p293-t400"}
+{"controle": "en-tete-repete", "tableau": "p294-t255"}
+{"controle": "en-tete-repete", "tableau": "p294-t401"}
+{"controle": "en-tete-repete", "tableau": "p295-t255"}
+{"controle": "en-tete-repete", "tableau": "p295-t401"}
+{"controle": "en-tete-repete", "tableau": "p297-t236"}
+{"controle": "en-tete-repete", "tableau": "p304-t224"}
+{"controle": "en-tete-repete", "tableau": "p318-t254"}
+{"controle": "en-tete-repete", "tableau": "p318-t442"}
+{"controle": "en-tete-repete", "tableau": "p319-t255"}
+{"controle": "en-tete-repete", "tableau": "p319-t508"}
+{"controle": "en-tete-repete", "tableau": "p321-t321"}
+{"controle": "en-tete-repete", "tableau": "p322-t541"}
+{"controle": "en-tete-repete", "tableau": "p323-t156"}
+{"controle": "en-tete-repete", "tableau": "p324-t236"}
+{"controle": "en-tete-repete", "tableau": "p345-t221"}
+{"controle": "en-tete-repete", "tableau": "p345-t741"}
+{"controle": "en-tete-repete", "tableau": "p387-t617"}
+{"controle": "en-tete-repete", "tableau": "p395-t546"}
+{"controle": "en-tete-repete", "tableau": "p407-t254"}
+{"controle": "en-tete-repete", "tableau": "p407-t458"}
+{"controle": "en-tete-repete", "tableau": "p408-t255"}
+{"controle": "en-tete-repete", "tableau": "p408-t458"}
+{"controle": "en-tete-repete", "tableau": "p410-t321"}
+{"controle": "en-tete-repete", "tableau": "p412-t236"}
+{"controle": "en-tete-repete", "tableau": "p428-t221"}
+{"controle": "en-tete-repete", "tableau": "p431-t730"}
+{"controle": "en-tete-repete", "tableau": "p444-t542"}
+{"controle": "en-tete-repete", "tableau": "p445-t113"}
+{"controle": "en-tete-repete", "tableau": "p464-t254"}
+{"controle": "en-tete-repete", "tableau": "p466-t254"}
+{"controle": "en-tete-repete", "tableau": "p468-t255"}
+{"controle": "en-tete-repete", "tableau": "p470-t254"}
+{"controle": "en-tete-repete", "tableau": "p473-t321"}
+{"controle": "en-tete-repete", "tableau": "p474-t330"}
+{"controle": "en-tete-repete", "tableau": "p475-t236"}
+{"controle": "en-tete-repete", "tableau": "p500-t221"}
+{"controle": "en-tete-repete", "tableau": "p504-t555"}
+{"controle": "montant-en-double", "tableau": "p365-t529"}
+{"controle": "nombres-isoles", "page": 238}
+{"controle": "nombres-isoles", "page": 335}
+{"controle": "nombres-isoles", "page": 422}
+{"controle": "nombres-isoles", "page": 488}
+{"controle": "nombres-isoles", "page": 56}
+{"controle": "suivi-cp-en-grille", "tableau": "p035-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p065-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p107-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p143-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p207-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p244-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p278-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p305-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p347-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p429-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p507-t173"}
+{"controle": "titre-ministre-colle", "page": 131}

@@ -1,10 +1,25 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "0e8f644cfdacca54", "ligne": 2848, "page": 94, "paragraphes": 7}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "1a86552ec357759e", "ligne": 1740, "tableau": "p055-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "6343ed13b1228f9c", "ligne": 2575, "tableau": "p083-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "b588c8d2e3d0c1c8", "ligne": 856, "tableau": "p031-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "f6e9fb9fd281704f", "ligne": 2075, "tableau": "p067-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "11b20cc3d4738e03", "ligne": 1829, "texte": "### CONTRÔLE ET MODERNISATION DE LA POLITIQUE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "28ce02870046dcad", "ligne": 2661, "texte": "### DÉSENDETTEMENT DE L’ÉTAT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "6b6390d4b1b9ec2b", "ligne": 2356, "texte": "### CONTRIBUTION À L’ÉQUIPEMENT DES COLLECTIVITÉS TERRITORIALES POUR L’AMÉLIORATION DES TRANSPORTS EN COMMUN, DE LA SÉCURITÉ ET DE LA CIRCULATION ROUTIÈRES MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE D"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "8c913a9a809d42a9", "ligne": 369, "texte": "### RADARS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2012-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "d92f8938aac61e9d", "ligne": 1505, "texte": "### FICHIER NATIONAL DU PERMIS DE CONDUIRE MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR"}
+{"controle": "chevron-seul", "tableau": "p039-t200"}
+{"controle": "en-tete-repete", "tableau": "p024-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t441"}
+{"controle": "en-tete-repete", "tableau": "p051-t255"}
+{"controle": "en-tete-repete", "tableau": "p051-t395"}
+{"controle": "en-tete-repete", "tableau": "p063-t255"}
+{"controle": "en-tete-repete", "tableau": "p063-t395"}
+{"controle": "en-tete-repete", "tableau": "p073-t155"}
+{"controle": "en-tete-repete", "tableau": "p073-t346"}
+{"controle": "en-tete-repete", "tableau": "p077-t254"}
+{"controle": "en-tete-repete", "tableau": "p077-t461"}
+{"controle": "en-tete-repete", "tableau": "p078-t255"}
+{"controle": "en-tete-repete", "tableau": "p078-t417"}
+{"controle": "en-tete-repete", "tableau": "p090-t255"}
+{"controle": "en-tete-repete", "tableau": "p090-t395"}
+{"controle": "nombres-isoles", "page": 94}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p031-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p055-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p067-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p083-t170"}
+{"controle": "titre-ministre-colle", "page": 17}
+{"controle": "titre-ministre-colle", "page": 47}
+{"controle": "titre-ministre-colle", "page": 59}
+{"controle": "titre-ministre-colle", "page": 75}
+{"controle": "titre-ministre-colle", "page": 87}

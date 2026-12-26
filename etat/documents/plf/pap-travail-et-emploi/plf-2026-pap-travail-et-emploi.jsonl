@@ -1,15 +1,12 @@
-{"cellule": "8 114 8 114", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "0d88133cb803c7ae", "ligne": 7778, "tableau": "p240-t314"}
-{"cellule": "5 330 5 330", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "1d954b6ef2943619", "ligne": 4726, "tableau": "p146-t544"}
-{"cellule": "11 11", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "2a8ac8ba56a7d63b", "ligne": 4891, "tableau": "p151-t445"}
-{"cellule": "91 91", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "3e0f19eac892e5e9", "ligne": 4827, "tableau": "p149-t569"}
-{"cellule": "4 824 4 824", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "4ec8015a3180384a", "ligne": 4726, "tableau": "p146-t544"}
-{"cellule": "35 35", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "5fb7cbcfb066690a", "ligne": 2640, "tableau": "p084-t436"}
-{"cellule": "1 142 1 142", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "88ab9a81589a743d", "ligne": 2437, "tableau": "p078-t544"}
-{"cellule": "8 273 8 273", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "9ee03fdf14bb15a3", "ligne": 7778, "tableau": "p240-t314"}
-{"cellule": "35 35", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "a58278144301fc7f", "ligne": 2640, "tableau": "p084-t436"}
-{"cellule": "1 142 1 142", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "be94876e6f04b5c7", "ligne": 2437, "tableau": "p078-t544"}
-{"cellule": "96 96", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "eda3a5061a809032", "ligne": 4827, "tableau": "p149-t569"}
-{"cellule": "11 11", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "fdcf26d13b2605ad", "ligne": 4891, "tableau": "p151-t445"}
-{"cellule": "72 72", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "fe63b349b926b5fd", "ligne": 4763, "tableau": "p147-t570"}
-{"cellule": "9 317 467 735 2 229 242 770 290 757 769 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2026", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "188135e282bf09b4", "ligne": 3735, "tableau": "p116-t309"}
-{"cellule": "6 815 692 415 575 401 734 348 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2026", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-pap-travail-et-emploi", "documents": ["plf-2026-pap-travail-et-emploi"], "id": "c717e6e9832b7e3f", "ligne": 1454, "tableau": "p048-t309"}
+{"controle": "en-tete-repete", "tableau": "p043-t403"}
+{"controle": "en-tete-repete", "tableau": "p109-t403"}
+{"controle": "en-tete-repete", "tableau": "p167-t403"}
+{"controle": "montant-en-double", "tableau": "p078-t544"}
+{"controle": "montant-en-double", "tableau": "p084-t436"}
+{"controle": "montant-en-double", "tableau": "p146-t544"}
+{"controle": "montant-en-double", "tableau": "p147-t570"}
+{"controle": "montant-en-double", "tableau": "p149-t569"}
+{"controle": "montant-en-double", "tableau": "p151-t445"}
+{"controle": "montant-en-double", "tableau": "p240-t314"}
+{"controle": "plusieurs-montants", "tableau": "p048-t309"}
+{"controle": "plusieurs-montants", "tableau": "p116-t309"}

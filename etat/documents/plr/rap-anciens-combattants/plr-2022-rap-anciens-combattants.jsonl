@@ -1,8 +1,15 @@
-{"cellule": "326 410 853 315 555 809 222 535 794 210 985 779 310 000 294 970 50 000 50 000 25 000 000 25 000 000 56 360 059 56 660 059 20 445 000 20 855 000 1 710 000 1 710 000", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "19312cd8f0896f46", "ligne": 1928, "tableau": "p048-t346"}
-{"cellule": "1 412 644 589 1 405 338 444 808 549 719 804 462 391 604 094 870 600 876 053", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "3a22fbfedd361fbc", "ligne": 1338, "tableau": "p039-t213"}
-{"cellule": "1 412 644 589 1 405 338 444 808 549 719 804 462 391 604 094 870 600 876 053", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "462302dab0686fbd", "ligne": 1338, "tableau": "p039-t213"}
-{"cellule": "1 412 644 589 1 405 338 444 808 549 719 804 462 391 604 094 870 600 876 053", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "5db96822407440e9", "ligne": 1338, "tableau": "p039-t213"}
-{"cellule": "326 750 853 315 895 809 222 535 794 210 985 779 310 000 294 970 50 000 50 000 25 000 000 25 000 000 56 360 059 56 660 059 20 785 000 21 195 000 1 710 000 1 710 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "98a73ca52ee33244", "ligne": 1928, "tableau": "p048-t346"}
-{"cellule": "326 750 853 315 895 809 222 535 794 210 985 779 310 000 294 970 50 000 50 000 25 000 000 25 000 000 56 360 059 56 660 059 20 785 000 21 195 000 1 710 000 1 710 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "bdd8a69bd853e3ee", "ligne": 1928, "tableau": "p048-t346"}
-{"cellule": "326 410 853 315 555 809 222 535 794 210 985 779 310 000 294 970 50 000 50 000 25 000 000 25 000 000 56 360 059 56 660 059 20 445 000 20 855 000 1 710 000 1 710 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "bf6fc7f918c44278", "ligne": 1928, "tableau": "p048-t346"}
-{"cellule": "1 412 644 589 1 405 338 444 808 549 719 804 462 391 604 094 870 600 876 053", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2022-rap-anciens-combattants", "documents": ["plr-2022-rap-anciens-combattants"], "id": "d27c7fcb0289f71b", "ligne": 1338, "tableau": "p039-t213"}
+{"controle": "chevron-seul", "tableau": "p047-t716"}
+{"controle": "chevron-seul", "tableau": "p061-t136"}
+{"controle": "chevron-seul", "tableau": "p065-t194"}
+{"controle": "en-tete-repete", "tableau": "p039-t213"}
+{"controle": "en-tete-repete", "tableau": "p048-t346"}
+{"controle": "en-tete-repete", "tableau": "p050-t272"}
+{"controle": "en-tete-repete", "tableau": "p060-t704"}
+{"controle": "en-tete-repete", "tableau": "p070-t204"}
+{"controle": "en-tete-repete", "tableau": "p070-t489"}
+{"controle": "en-tete-repete", "tableau": "p076-t232"}
+{"controle": "en-tete-repete", "tableau": "p076-t517"}
+{"controle": "en-tete-repete", "tableau": "p080-t271"}
+{"controle": "en-tete-repete", "tableau": "p080-t556"}
+{"controle": "plusieurs-montants", "tableau": "p039-t213"}
+{"controle": "plusieurs-montants", "tableau": "p048-t346"}

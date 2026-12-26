@@ -1,8 +1,11 @@
-{"cellule": "Total des CP consommés 238 542 932 353 398 624 30 146 063 58 938 068 2 870 939", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "39553f5e54713cd0", "ligne": 1551, "tableau": "p039-t626"}
-{"cellule": "Total des CP ouverts 253 719 066 570 072 047 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "49dd278fe0929ac2", "ligne": 1550, "tableau": "p039-t626"}
-{"cellule": "Total des CP prévus en LFI 236 548 927 299 527 108 122 699 592 46 037 746 2 549 089", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "658af0482b829623", "ligne": 1612, "tableau": "p041-t164"}
-{"cellule": "Total des AE consommées 225 553 273 309 691 582 44 788 473 51 642 918 2 116 205", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "9806fc65d597f194", "ligne": 1583, "tableau": "p040-t456"}
-{"cellule": "Total des AE ouvertes 253 719 066 520 036 506 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "cb0eb03de82aeb07", "ligne": 1520, "tableau": "p039-t263"}
-{"cellule": "Total des AE prévues en LFI 236 548 927 287 023 697 148 039 738 46 721 305 2 549 089", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "f1fadde7aa507e09", "ligne": 1582, "tableau": "p040-t456"}
-{"cellule": "Total des CP consommés 225 553 273 369 026 949 25 133 809 51 944 628 2 116 205", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "fe37e72e52998b8f", "ligne": 1613, "tableau": "p041-t164"}
-{"cellule": "Total des CP prévus en LFI 249 807 925 299 132 819 140 963 792 47 524 442 2 449 089", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2022-rap-direction-de-l-action-du-gouvernement"], "id": "ff732f5818f5a741", "ligne": 1547, "tableau": "p039-t626"}
+{"controle": "chevron-seul", "tableau": "p172-t328"}
+{"controle": "en-tete-repete", "tableau": "p090-t204"}
+{"controle": "en-tete-repete", "tableau": "p090-t489"}
+{"controle": "en-tete-repete", "tableau": "p094-t512"}
+{"controle": "en-tete-repete", "tableau": "p095-t141"}
+{"controle": "en-tete-repete", "tableau": "p099-t453"}
+{"controle": "en-tete-repete", "tableau": "p100-t141"}
+{"controle": "plusieurs-montants", "tableau": "p039-t263"}
+{"controle": "plusieurs-montants", "tableau": "p039-t626"}
+{"controle": "plusieurs-montants", "tableau": "p040-t456"}
+{"controle": "plusieurs-montants", "tableau": "p041-t164"}

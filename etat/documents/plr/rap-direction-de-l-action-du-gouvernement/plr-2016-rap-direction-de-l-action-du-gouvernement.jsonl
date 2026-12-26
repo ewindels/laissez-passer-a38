@@ -1,4 +1,19 @@
-{"cellule": "7,79 7,79", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2016-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2016-rap-direction-de-l-action-du-gouvernement"], "id": "aa3a9ea55a98c865", "ligne": 8019, "tableau": "p193-t127"}
-{"cellule": "77,60 77,60", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2016-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2016-rap-direction-de-l-action-du-gouvernement"], "id": "abbeea3ef137a715", "ligne": 7965, "tableau": "p191-t114"}
-{"cellule": "77,10 77,10", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2016-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2016-rap-direction-de-l-action-du-gouvernement"], "id": "edd8a5829b5bb651", "ligne": 7965, "tableau": "p191-t114"}
-{"cellule": "7,79 7,79", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2016-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2016-rap-direction-de-l-action-du-gouvernement"], "id": "f1463f615ce2ae78", "ligne": 8019, "tableau": "p193-t127"}
+{"controle": "chevron-seul", "tableau": "p130-t638"}
+{"controle": "en-tete-repete", "tableau": "p053-t164"}
+{"controle": "en-tete-repete", "tableau": "p098-t154"}
+{"controle": "en-tete-repete", "tableau": "p098-t368"}
+{"controle": "en-tete-repete", "tableau": "p100-t430"}
+{"controle": "en-tete-repete", "tableau": "p100-t644"}
+{"controle": "en-tete-repete", "tableau": "p104-t230"}
+{"controle": "en-tete-repete", "tableau": "p104-t444"}
+{"controle": "en-tete-repete", "tableau": "p106-t536"}
+{"controle": "en-tete-repete", "tableau": "p107-t130"}
+{"controle": "en-tete-repete", "tableau": "p110-t331"}
+{"controle": "en-tete-repete", "tableau": "p110-t544"}
+{"controle": "en-tete-repete", "tableau": "p114-t227"}
+{"controle": "en-tete-repete", "tableau": "p114-t440"}
+{"controle": "en-tete-repete", "tableau": "p193-t514"}
+{"controle": "en-tete-repete", "tableau": "p194-t177"}
+{"controle": "en-tete-repete", "tableau": "p197-t501"}
+{"controle": "montant-en-double", "tableau": "p191-t114"}
+{"controle": "montant-en-double", "tableau": "p193-t127"}

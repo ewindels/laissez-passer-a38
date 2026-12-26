@@ -1,16 +1,29 @@
-{"cellule": "Total des CP ouverts 361 164 725 626 987 377 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "46809cf7c5743c52", "ligne": 4861, "tableau": "p127-t584"}
-{"cellule": "Total des CP prévus en LFI 670 105 168 9 980 419 996 446 490 40 035 077", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "4964d21a652b0cd3", "ligne": 975, "tableau": "p031-t671"}
-{"cellule": "Total des AE consommées 676 542 916 41 601 903 2 033 812 917 114 027 284", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "556fd8709cd529e2", "ligne": 893, "tableau": "p030-t244"}
-{"cellule": "Total des CP consommés 677 067 940 41 063 941 2 079 589 171 110 208 312", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "638b877c0aa98ff1", "ligne": 921, "tableau": "p030-t584"}
-{"cellule": "Total des AE ouvertes 582 949 617 121 634 300 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "63b346db0cb55997", "ligne": 7149, "tableau": "p192-t244"}
-{"cellule": "Total des AE consommées 337 657 590 296 176 978 2 606 181 168 308 809 -8 448", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "6b5871cf0e7bf76f", "ligne": 4834, "tableau": "p127-t244"}
-{"cellule": "Total des AE consommées 596 620 781 5 356 591 2 271 370 862 292 444 681", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "6da1b410315c59c3", "ligne": 951, "tableau": "p031-t380"}
-{"cellule": "Total des CP consommés 337 657 590 268 840 212 2 584 462 161 208 247 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "6ee0ec9176ab9504", "ligne": 4862, "tableau": "p127-t584"}
-{"cellule": "Total des CP consommés 323 779 106 257 298 788 191 350 208 069 002 2 342 240", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "81a4043031f60ccd", "ligne": 4917, "tableau": "p128-t668"}
-{"cellule": "Total des CP consommés 596 928 626 4 123 620 2 287 970 439 292 144 252", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "9231d52eb3b50478", "ligne": 976, "tableau": "p031-t671"}
-{"cellule": "Total des CP prévus en LFI 343 157 504 165 838 613 3 341 000 96 588 215 2 372 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "ab70fa0652b15b9a", "ligne": 4916, "tableau": "p128-t668"}
-{"cellule": "Total des CP prévus en LFI 361 164 725 187 249 578 8 900 000 96 172 043 1 130 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "bd6c165d3629a3df", "ligne": 4858, "tableau": "p127-t584"}
-{"cellule": "Total des AE prévues en LFI 343 157 504 166 178 180 3 940 000 98 525 598 2 372 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "be18ec9e227f913d", "ligne": 4891, "tableau": "p128-t385"}
-{"cellule": "Total des AE ouvertes 361 164 725 647 728 463 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "e86dc8dce418ac57", "ligne": 4833, "tableau": "p127-t244"}
-{"cellule": "Total des AE prévues en LFI 361 164 725 187 719 360 9 300 000 99 159 711 200 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "ea32e99844f7c05a", "ligne": 4830, "tableau": "p127-t244"}
-{"cellule": "Total des AE consommées 323 779 106 260 493 352 180 363 210 674 403 2 331 840", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-agriculture", "documents": ["plr-2023-rap-agriculture"], "id": "f426b8e1de307ba4", "ligne": 4892, "tableau": "p128-t385"}
+{"controle": "en-tete-repete", "tableau": "p072-t488"}
+{"controle": "en-tete-repete", "tableau": "p073-t141"}
+{"controle": "en-tete-repete", "tableau": "p078-t229"}
+{"controle": "en-tete-repete", "tableau": "p078-t514"}
+{"controle": "en-tete-repete", "tableau": "p084-t461"}
+{"controle": "en-tete-repete", "tableau": "p085-t141"}
+{"controle": "en-tete-repete", "tableau": "p090-t229"}
+{"controle": "en-tete-repete", "tableau": "p090-t514"}
+{"controle": "en-tete-repete", "tableau": "p095-t219"}
+{"controle": "en-tete-repete", "tableau": "p095-t504"}
+{"controle": "en-tete-repete", "tableau": "p100-t501"}
+{"controle": "en-tete-repete", "tableau": "p101-t141"}
+{"controle": "en-tete-repete", "tableau": "p105-t441"}
+{"controle": "en-tete-repete", "tableau": "p106-t141"}
+{"controle": "en-tete-repete", "tableau": "p111-t426"}
+{"controle": "en-tete-repete", "tableau": "p112-t141"}
+{"controle": "en-tete-repete", "tableau": "p177-t219"}
+{"controle": "en-tete-repete", "tableau": "p177-t504"}
+{"controle": "en-tete-repete", "tableau": "p227-t410"}
+{"controle": "en-tete-repete", "tableau": "p228-t141"}
+{"controle": "plusieurs-montants", "tableau": "p030-t244"}
+{"controle": "plusieurs-montants", "tableau": "p030-t584"}
+{"controle": "plusieurs-montants", "tableau": "p031-t380"}
+{"controle": "plusieurs-montants", "tableau": "p031-t671"}
+{"controle": "plusieurs-montants", "tableau": "p127-t244"}
+{"controle": "plusieurs-montants", "tableau": "p127-t584"}
+{"controle": "plusieurs-montants", "tableau": "p128-t385"}
+{"controle": "plusieurs-montants", "tableau": "p128-t668"}
+{"controle": "plusieurs-montants", "tableau": "p192-t244"}

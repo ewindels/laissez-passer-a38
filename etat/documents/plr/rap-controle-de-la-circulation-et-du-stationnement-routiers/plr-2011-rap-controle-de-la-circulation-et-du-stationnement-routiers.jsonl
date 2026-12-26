@@ -1,8 +1,31 @@
-{"cellule": "21 220 455 21 220 455", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "158b1c8611e4c893", "ligne": 279, "tableau": "p009-t558"}
-{"cellule": "21 220 455 21 220 455", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "1c1679f1cb2947c7", "ligne": 258, "tableau": "p009-t226"}
-{"cellule": "657 091 719 657 091 719", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "3aa901c185423361", "ligne": 259, "tableau": "p009-t226"}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "01a5d1834f0bcfd7", "ligne": 2863, "page": 82, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "4a07b78b080edaff", "ligne": 2524, "page": 70, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "786dd3bb331829c2", "ligne": 1082, "page": 32, "paragraphes": 7}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "07c884509ddb4158", "ligne": 3231, "tableau": "p095-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers", "documents": ["plr-2011-rap-controle-de-la-circulation-et-du-stationnement-routiers"], "id": "18d068554f735d88", "ligne": 2173, "tableau": "p057-t170"}
+{"controle": "chevron-seul", "tableau": "p009-t226"}
+{"controle": "chevron-seul", "tableau": "p009-t558"}
+{"controle": "chevron-seul", "tableau": "p028-t603"}
+{"controle": "chevron-seul", "tableau": "p029-t367"}
+{"controle": "chevron-seul", "tableau": "p029-t690"}
+{"controle": "chevron-seul", "tableau": "p039-t514"}
+{"controle": "chevron-seul", "tableau": "p040-t217"}
+{"controle": "chevron-seul", "tableau": "p065-t274"}
+{"controle": "en-tete-repete", "tableau": "p009-t226"}
+{"controle": "en-tete-repete", "tableau": "p009-t558"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t441"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p028-t603"}
+{"controle": "en-tete-repete", "tableau": "p029-t367"}
+{"controle": "en-tete-repete", "tableau": "p050-t255"}
+{"controle": "en-tete-repete", "tableau": "p050-t395"}
+{"controle": "en-tete-repete", "tableau": "p053-t236"}
+{"controle": "en-tete-repete", "tableau": "p065-t274"}
+{"controle": "en-tete-repete", "tableau": "p066-t236"}
+{"controle": "en-tete-repete", "tableau": "p075-t254"}
+{"controle": "en-tete-repete", "tableau": "p075-t461"}
+{"controle": "en-tete-repete", "tableau": "p078-t236"}
+{"controle": "en-tete-repete", "tableau": "p092-t236"}
+{"controle": "montant-en-double", "tableau": "p009-t226"}
+{"controle": "montant-en-double", "tableau": "p009-t558"}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 70}
+{"controle": "nombres-isoles", "page": 82}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p057-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p095-t170"}

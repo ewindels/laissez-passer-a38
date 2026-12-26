@@ -1,10 +1,40 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "18aec134ddf0cd9e", "ligne": 1852, "tableau": "p072-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "35b750c3e902862f", "ligne": 2761, "tableau": "p107-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "698de5b801630af9", "ligne": 2245, "tableau": "p088-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "ce7e196976a1ea06", "ligne": 1284, "tableau": "p051-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "036ccc96b0bb2df0", "ligne": 266, "texte": "### FRANCE TÉLÉVISIONS MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "1af405cc4299825c", "ligne": 2862, "texte": "### PASSAGE À LA TÉLÉVISION TOUT NUMÉRIQUE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "1beb860a3233bfdc", "ligne": 1383, "texte": "### RADIO FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "52e2577fa5f95e08", "ligne": 902, "texte": "### ARTE FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "d642b07aec2cde65", "ligne": 1994, "texte": "### CONTRIBUTION AU FINANCEMENT D’AUDIOVISUEL EXTÉRIEUR DE LA FRANCE MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2009-pap-avances-a-l-audiovisuel-public", "documents": ["plf-2009-pap-avances-a-l-audiovisuel-public"], "id": "d961433455e596e0", "ligne": 2359, "texte": "### INSTITUT NATIONAL DE L’AUDIOVISUEL MINISTRE CONCERNÉ : ÉRIC WOERTH, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t379"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t379"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p031-t221"}
+{"controle": "en-tete-repete", "tableau": "p040-t254"}
+{"controle": "en-tete-repete", "tableau": "p040-t379"}
+{"controle": "en-tete-repete", "tableau": "p041-t255"}
+{"controle": "en-tete-repete", "tableau": "p041-t379"}
+{"controle": "en-tete-repete", "tableau": "p050-t221"}
+{"controle": "en-tete-repete", "tableau": "p059-t254"}
+{"controle": "en-tete-repete", "tableau": "p059-t379"}
+{"controle": "en-tete-repete", "tableau": "p060-t255"}
+{"controle": "en-tete-repete", "tableau": "p060-t379"}
+{"controle": "en-tete-repete", "tableau": "p062-t342"}
+{"controle": "en-tete-repete", "tableau": "p071-t221"}
+{"controle": "en-tete-repete", "tableau": "p079-t254"}
+{"controle": "en-tete-repete", "tableau": "p079-t395"}
+{"controle": "en-tete-repete", "tableau": "p080-t255"}
+{"controle": "en-tete-repete", "tableau": "p080-t379"}
+{"controle": "en-tete-repete", "tableau": "p082-t236"}
+{"controle": "en-tete-repete", "tableau": "p087-t221"}
+{"controle": "en-tete-repete", "tableau": "p096-t254"}
+{"controle": "en-tete-repete", "tableau": "p096-t379"}
+{"controle": "en-tete-repete", "tableau": "p097-t255"}
+{"controle": "en-tete-repete", "tableau": "p097-t379"}
+{"controle": "en-tete-repete", "tableau": "p099-t342"}
+{"controle": "en-tete-repete", "tableau": "p106-t221"}
+{"controle": "en-tete-repete", "tableau": "p120-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p051-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p072-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p088-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p107-t173"}
+{"controle": "titre-ministre-colle", "page": 111}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 37}
+{"controle": "titre-ministre-colle", "page": 55}
+{"controle": "titre-ministre-colle", "page": 77}
+{"controle": "titre-ministre-colle", "page": 93}

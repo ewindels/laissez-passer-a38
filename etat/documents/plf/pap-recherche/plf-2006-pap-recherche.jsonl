@@ -1,31 +1,115 @@
-{"cellule": "1 646 449 1 646 449", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "1cde2bdd7cbdfab4", "ligne": 19605, "tableau": "p472-t405"}
-{"cellule": "44 190 532 44 190 532", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "26b796495c9a20eb", "ligne": 9069, "tableau": "p216-t078"}
-{"cellule": "8 063 966 8 063 966", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "2cd4996063ef5fcf", "ligne": 9067, "tableau": "p216-t078"}
-{"cellule": "18 547 121 18 547 121", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "32d010a2d948aae1", "ligne": 9058, "tableau": "p216-t078"}
-{"cellule": "43 000 000 43 000 000", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "3adbc9638d00cd58", "ligne": 15506, "tableau": "p370-t502"}
-{"cellule": "44 190 532 44 190 532", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "5a7bc87284d6dfac", "ligne": 9070, "tableau": "p216-t078"}
-{"cellule": "2 903 028 2 903 028", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "5b3729ac55d31c29", "ligne": 9064, "tableau": "p216-t078"}
-{"cellule": "42 942 000 42 942 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "855d7e516816255b", "ligne": 15506, "tableau": "p370-t502"}
-{"cellule": "16.764 16.764", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "857aeec84a131163", "ligne": 4127, "tableau": "p093-t582"}
-{"cellule": "18 547 121 18 547 121", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "a88596127ed97e25", "ligne": 9057, "tableau": "p216-t078"}
-{"cellule": "20 966 311 20 966 311", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "ae2a15012e36ad6f", "ligne": 9061, "tableau": "p216-t078"}
-{"cellule": "36 610 405 36 610 405", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "b1f06d846f7c07cf", "ligne": 9054, "tableau": "p216-t078"}
-{"cellule": "8 063 966 8 063 966", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "b6a3278636fc6cd8", "ligne": 9066, "tableau": "p216-t078"}
-{"cellule": "20 966 311 20 966 311", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "c569d47e1e5e4552", "ligne": 9060, "tableau": "p216-t078"}
-{"cellule": "2 903 028 2 903 028", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "d0a4ae4c2233440a", "ligne": 9063, "tableau": "p216-t078"}
-{"cellule": "29 997 953 29 997 953", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "dcee160d792d6095", "ligne": 9072, "tableau": "p216-t078"}
-{"cellule": "29 997 953 29 997 953", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "fb854486d02edf29", "ligne": 9073, "tableau": "p216-t078"}
-{"actions": ["plf-2006-pap-recherche#p100-t407:r0c6", "plf-2006-pap-recherche#p100-t407:r1c6", "plf-2006-pap-recherche#p100-t407:r4c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "07ba2be8269641cd", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p231", "statut": "prevision", "unite": "euro"}, "somme": 1662822821.0, "tableau": "p100-t407", "total": {"source": "plf-2006-pap-recherche#p100-t407:r5c6", "valeur": 1738392465.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t408:r0c3", "plf-2006-pap-recherche#p420-t408:r1c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "08f9308e4f77e07a", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p186", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 4624037.0, "tableau": "p420-t408", "total": {"source": "plf-2006-pap-recherche#p420-t408:r6c3", "valeur": 105994221.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t408:r0c2", "plf-2006-pap-recherche#p420-t408:r1c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "1cd62dbd17e977d6", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p186", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 5568633.0, "tableau": "p420-t408", "total": {"source": "plf-2006-pap-recherche#p420-t408:r6c2", "valeur": 34429408.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t408:r0c5", "plf-2006-pap-recherche#p420-t408:r1c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "289260100faa26af", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p186", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 4102852.0, "tableau": "p420-t408", "total": {"source": "plf-2006-pap-recherche#p420-t408:r6c5", "valeur": 6327074.0}}
-{"actions": ["plf-2006-pap-recherche#p100-t244:r0c3", "plf-2006-pap-recherche#p100-t244:r1c3", "plf-2006-pap-recherche#p100-t244:r4c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "31fb25564c0d0968", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p231", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 307649918.0, "tableau": "p100-t244", "total": {"source": "plf-2006-pap-recherche#p100-t244:r5c3", "valeur": 334779268.0}}
-{"actions": ["plf-2006-pap-recherche#p100-t407:r0c3", "plf-2006-pap-recherche#p100-t407:r1c3", "plf-2006-pap-recherche#p100-t407:r4c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "3a202c484d519bb0", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p231", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 307649918.0, "tableau": "p100-t407", "total": {"source": "plf-2006-pap-recherche#p100-t407:r5c3", "valeur": 334779268.0}}
-{"actions": ["plf-2006-pap-recherche#p100-t244:r0c6", "plf-2006-pap-recherche#p100-t244:r1c6", "plf-2006-pap-recherche#p100-t244:r4c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "50dbc841a3f76868", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p231", "statut": "prevision", "unite": "euro"}, "somme": 1662822821.0, "tableau": "p100-t244", "total": {"source": "plf-2006-pap-recherche#p100-t244:r5c6", "valeur": 1738392465.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t244:r0c3", "plf-2006-pap-recherche#p420-t244:r1c3"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "56166a8c8db581d2", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p186", "statut": "prevision", "titre": "t3", "unite": "euro"}, "somme": 4657037.0, "tableau": "p420-t244", "total": {"source": "plf-2006-pap-recherche#p420-t244:r6c3", "valeur": 106151221.0}}
-{"actions": ["plf-2006-pap-recherche#p100-t407:r0c4", "plf-2006-pap-recherche#p100-t407:r1c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "6d4fc6495d1a34a8", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p231", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 1348123923.0, "tableau": "p100-t407", "total": {"source": "plf-2006-pap-recherche#p100-t407:r5c4", "valeur": 1352390812.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t244:r0c6", "plf-2006-pap-recherche#p420-t244:r1c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "8606f37c60338f68", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p186", "statut": "prevision", "unite": "euro"}, "somme": 15513744.0, "tableau": "p420-t244", "total": {"source": "plf-2006-pap-recherche#p420-t244:r6c6", "valeur": 148030703.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t408:r0c6", "plf-2006-pap-recherche#p420-t408:r1c6"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "8a928722dd9b0d4e", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "cp", "programme": "p186", "statut": "prevision", "unite": "euro"}, "somme": 15323522.0, "tableau": "p420-t408", "total": {"source": "plf-2006-pap-recherche#p420-t408:r6c6", "valeur": 147778703.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t244:r0c2", "plf-2006-pap-recherche#p420-t244:r1c2"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "bc9832d7ef874dd8", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p186", "statut": "prevision", "titre": "t2", "unite": "euro"}, "somme": 5568633.0, "tableau": "p420-t244", "total": {"source": "plf-2006-pap-recherche#p420-t244:r6c2", "valeur": 34429408.0}}
-{"actions": ["plf-2006-pap-recherche#p100-t244:r0c4", "plf-2006-pap-recherche#p100-t244:r1c4"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "de33b71ae87f3eaf", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p231", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 1348123923.0, "tableau": "p100-t244", "total": {"source": "plf-2006-pap-recherche#p100-t244:r5c4", "valeur": 1352390812.0}}
-{"actions": ["plf-2006-pap-recherche#p420-t244:r0c5", "plf-2006-pap-recherche#p420-t244:r1c5"], "controle": "somme-des-actions", "doc": "plf-2006-pap-recherche", "documents": ["plf-2006-pap-recherche"], "id": "e761f2c9d8a67a06", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2006, "grandeur": "ae", "programme": "p186", "statut": "prevision", "titre": "t6", "unite": "euro"}, "somme": 4084074.0, "tableau": "p420-t244", "total": {"source": "plf-2006-pap-recherche#p420-t244:r6c5", "valeur": 6246074.0}}
+{"controle": "chevron-seul", "tableau": "p010-t154"}
+{"controle": "chevron-seul", "tableau": "p216-t078"}
+{"controle": "chevron-seul", "tableau": "p256-t244"}
+{"controle": "chevron-seul", "tableau": "p256-t441"}
+{"controle": "chevron-seul", "tableau": "p257-t174"}
+{"controle": "chevron-seul", "tableau": "p257-t370"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p010-t154"}
+{"controle": "en-tete-repete", "tableau": "p014-t244"}
+{"controle": "en-tete-repete", "tableau": "p016-t174"}
+{"controle": "en-tete-repete", "tableau": "p036-t708"}
+{"controle": "en-tete-repete", "tableau": "p043-t196"}
+{"controle": "en-tete-repete", "tableau": "p046-t165"}
+{"controle": "en-tete-repete", "tableau": "p050-t135"}
+{"controle": "en-tete-repete", "tableau": "p073-t287"}
+{"controle": "en-tete-repete", "tableau": "p074-t241"}
+{"controle": "en-tete-repete", "tableau": "p096-t106"}
+{"controle": "en-tete-repete", "tableau": "p100-t244"}
+{"controle": "en-tete-repete", "tableau": "p100-t407"}
+{"controle": "en-tete-repete", "tableau": "p109-t310"}
+{"controle": "en-tete-repete", "tableau": "p111-t561"}
+{"controle": "en-tete-repete", "tableau": "p115-t122"}
+{"controle": "en-tete-repete", "tableau": "p122-t125"}
+{"controle": "en-tete-repete", "tableau": "p123-t241"}
+{"controle": "en-tete-repete", "tableau": "p127-t106"}
+{"controle": "en-tete-repete", "tableau": "p130-t244"}
+{"controle": "en-tete-repete", "tableau": "p131-t101"}
+{"controle": "en-tete-repete", "tableau": "p132-t174"}
+{"controle": "en-tete-repete", "tableau": "p133-t101"}
+{"controle": "en-tete-repete", "tableau": "p158-t373"}
+{"controle": "en-tete-repete", "tableau": "p159-t241"}
+{"controle": "en-tete-repete", "tableau": "p177-t106"}
+{"controle": "en-tete-repete", "tableau": "p180-t244"}
+{"controle": "en-tete-repete", "tableau": "p181-t101"}
+{"controle": "en-tete-repete", "tableau": "p182-t174"}
+{"controle": "en-tete-repete", "tableau": "p183-t101"}
+{"controle": "en-tete-repete", "tableau": "p202-t125"}
+{"controle": "en-tete-repete", "tableau": "p203-t241"}
+{"controle": "en-tete-repete", "tableau": "p216-t078"}
+{"controle": "en-tete-repete", "tableau": "p226-t120"}
+{"controle": "en-tete-repete", "tableau": "p230-t244"}
+{"controle": "en-tete-repete", "tableau": "p230-t504"}
+{"controle": "en-tete-repete", "tableau": "p231-t174"}
+{"controle": "en-tete-repete", "tableau": "p231-t434"}
+{"controle": "en-tete-repete", "tableau": "p237-t429"}
+{"controle": "en-tete-repete", "tableau": "p237-t653"}
+{"controle": "en-tete-repete", "tableau": "p239-t415"}
+{"controle": "en-tete-repete", "tableau": "p248-t125"}
+{"controle": "en-tete-repete", "tableau": "p254-t106"}
+{"controle": "en-tete-repete", "tableau": "p256-t244"}
+{"controle": "en-tete-repete", "tableau": "p256-t441"}
+{"controle": "en-tete-repete", "tableau": "p257-t174"}
+{"controle": "en-tete-repete", "tableau": "p257-t370"}
+{"controle": "en-tete-repete", "tableau": "p266-t159"}
+{"controle": "en-tete-repete", "tableau": "p272-t502"}
+{"controle": "en-tete-repete", "tableau": "p273-t122"}
+{"controle": "en-tete-repete", "tableau": "p280-t217"}
+{"controle": "en-tete-repete", "tableau": "p283-t325"}
+{"controle": "en-tete-repete", "tableau": "p283-t455"}
+{"controle": "en-tete-repete", "tableau": "p285-t106"}
+{"controle": "en-tete-repete", "tableau": "p288-t244"}
+{"controle": "en-tete-repete", "tableau": "p288-t486"}
+{"controle": "en-tete-repete", "tableau": "p289-t174"}
+{"controle": "en-tete-repete", "tableau": "p289-t416"}
+{"controle": "en-tete-repete", "tableau": "p294-t296"}
+{"controle": "en-tete-repete", "tableau": "p295-t206"}
+{"controle": "en-tete-repete", "tableau": "p295-t441"}
+{"controle": "en-tete-repete", "tableau": "p295-t631"}
+{"controle": "en-tete-repete", "tableau": "p311-t125"}
+{"controle": "en-tete-repete", "tableau": "p312-t241"}
+{"controle": "en-tete-repete", "tableau": "p316-t106"}
+{"controle": "en-tete-repete", "tableau": "p320-t244"}
+{"controle": "en-tete-repete", "tableau": "p320-t411"}
+{"controle": "en-tete-repete", "tableau": "p340-t325"}
+{"controle": "en-tete-repete", "tableau": "p341-t241"}
+{"controle": "en-tete-repete", "tableau": "p344-t212"}
+{"controle": "en-tete-repete", "tableau": "p347-t136"}
+{"controle": "en-tete-repete", "tableau": "p350-t244"}
+{"controle": "en-tete-repete", "tableau": "p350-t403"}
+{"controle": "en-tete-repete", "tableau": "p368-t571"}
+{"controle": "en-tete-repete", "tableau": "p369-t241"}
+{"controle": "en-tete-repete", "tableau": "p374-t146"}
+{"controle": "en-tete-repete", "tableau": "p378-t244"}
+{"controle": "en-tete-repete", "tableau": "p380-t174"}
+{"controle": "en-tete-repete", "tableau": "p380-t370"}
+{"controle": "en-tete-repete", "tableau": "p397-t310"}
+{"controle": "en-tete-repete", "tableau": "p398-t241"}
+{"controle": "en-tete-repete", "tableau": "p403-t130"}
+{"controle": "en-tete-repete", "tableau": "p406-t424"}
+{"controle": "en-tete-repete", "tableau": "p417-t125"}
+{"controle": "en-tete-repete", "tableau": "p418-t241"}
+{"controle": "en-tete-repete", "tableau": "p420-t244"}
+{"controle": "en-tete-repete", "tableau": "p420-t408"}
+{"controle": "en-tete-repete", "tableau": "p435-t159"}
+{"controle": "en-tete-repete", "tableau": "p440-t324"}
+{"controle": "en-tete-repete", "tableau": "p441-t241"}
+{"controle": "en-tete-repete", "tableau": "p445-t136"}
+{"controle": "en-tete-repete", "tableau": "p448-t244"}
+{"controle": "en-tete-repete", "tableau": "p448-t374"}
+{"controle": "en-tete-repete", "tableau": "p457-t097"}
+{"controle": "en-tete-repete", "tableau": "p457-t600"}
+{"controle": "en-tete-repete", "tableau": "p458-t437"}
+{"controle": "en-tete-repete", "tableau": "p461-t122"}
+{"controle": "en-tete-repete", "tableau": "p467-t606"}
+{"controle": "en-tete-repete", "tableau": "p468-t241"}
+{"controle": "en-tete-repete", "tableau": "p474-t576"}
+{"controle": "montant-en-double", "tableau": "p093-t582"}
+{"controle": "montant-en-double", "tableau": "p216-t078"}
+{"controle": "montant-en-double", "tableau": "p370-t502"}
+{"controle": "montant-en-double", "tableau": "p472-t405"}
+{"controle": "somme-des-actions", "tableau": "p100-t244"}
+{"controle": "somme-des-actions", "tableau": "p100-t407"}
+{"controle": "somme-des-actions", "tableau": "p420-t244"}
+{"controle": "somme-des-actions", "tableau": "p420-t408"}

@@ -1,5 +1,8 @@
-{"controle": "nombres-isoles", "doc": "unedic-2026-panorama-ruptures-conventionnelles", "documents": ["unedic-2026-panorama-ruptures-conventionnelles"], "id": "325d6144e94d84be", "ligne": 226, "page": 6, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "unedic-2026-panorama-ruptures-conventionnelles", "documents": ["unedic-2026-panorama-ruptures-conventionnelles"], "id": "4dd2ec095544002b", "ligne": 391, "page": 10, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "unedic-2026-panorama-ruptures-conventionnelles", "documents": ["unedic-2026-panorama-ruptures-conventionnelles"], "id": "53a9ff44a8dfacc6", "ligne": 102, "page": 4, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "unedic-2026-panorama-ruptures-conventionnelles", "documents": ["unedic-2026-panorama-ruptures-conventionnelles"], "id": "792b74092651c2a8", "ligne": 429, "page": 11, "paragraphes": 16}
-{"cellule": "1 070 000 360 000 375 000 220 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "unedic-2026-panorama-ruptures-conventionnelles", "documents": ["unedic-2026-panorama-ruptures-conventionnelles"], "id": "5bd38b57daaaef8f", "ligne": 512, "tableau": "p013-t123"}
+{"controle": "chevron-seul", "tableau": "p005-t359"}
+{"controle": "chevron-seul", "tableau": "p009-t393"}
+{"controle": "en-tete-repete", "tableau": "p005-t359"}
+{"controle": "nombres-isoles", "page": 10}
+{"controle": "nombres-isoles", "page": 11}
+{"controle": "nombres-isoles", "page": 4}
+{"controle": "nombres-isoles", "page": 6}
+{"controle": "plusieurs-montants", "tableau": "p013-t123"}

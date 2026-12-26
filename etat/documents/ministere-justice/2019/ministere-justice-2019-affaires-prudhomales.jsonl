@@ -1,2 +1,5 @@
-{"codes": ["U+F097"], "controle": "caractere-prive", "doc": "ministere-justice-2019-affaires-prudhomales", "documents": ["ministere-justice-2019-affaires-prudhomales"], "id": "39b8a0367dbba4e5", "ligne": 551, "texte": "- De même, la baisse des entrées en 2016 est concomitante à l’entrée en vigueur au 1er août 2016 du décret du 20 mai 2016 réformant la procédure prud’homale. Ce texte a modifié l’article R.1452-2 du c"}
-{"controle": "nombres-isoles", "doc": "ministere-justice-2019-affaires-prudhomales", "documents": ["ministere-justice-2019-affaires-prudhomales"], "id": "e20dd25d6546dd97", "ligne": 1740, "page": 63, "paragraphes": 6}
+{"controle": "caractere-prive", "page": 22}
+{"controle": "chevron-seul", "tableau": "p028-t583"}
+{"controle": "en-tete-repete", "tableau": "p016-t384"}
+{"controle": "en-tete-repete", "tableau": "p050-t435"}
+{"controle": "nombres-isoles", "page": 63}

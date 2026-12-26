@@ -1,4 +1,5 @@
-{"cellule": "15 381,8 15 381,8", "colonne": 7, "controle": "montant-en-double", "doc": "senat-2024-rapport-general-solidarite", "documents": ["senat-2024-rapport-general-solidarite"], "id": "8eb898a39616ad70", "ligne": 1301, "tableau": "p060-t150"}
-{"cellule": "77,4 77,4", "colonne": 7, "controle": "montant-en-double", "doc": "senat-2024-rapport-general-solidarite", "documents": ["senat-2024-rapport-general-solidarite"], "id": "c84c396864298624", "ligne": 1302, "tableau": "p060-t150"}
-{"cellule": "15 381,8 15 381,8", "colonne": 3, "controle": "montant-en-double", "doc": "senat-2024-rapport-general-solidarite", "documents": ["senat-2024-rapport-general-solidarite"], "id": "f548fe180f96e3d4", "ligne": 1301, "tableau": "p060-t150"}
-{"cellule": "76,0 76,0", "colonne": 3, "controle": "montant-en-double", "doc": "senat-2024-rapport-general-solidarite", "documents": ["senat-2024-rapport-general-solidarite"], "id": "f59833bede306438", "ligne": 1302, "tableau": "p060-t150"}
+{"controle": "chevron-seul", "tableau": "p015-t496"}
+{"controle": "chevron-seul", "tableau": "p060-t150"}
+{"controle": "en-tete-repete", "tableau": "p055-t343"}
+{"controle": "en-tete-repete", "tableau": "p060-t150"}
+{"controle": "montant-en-double", "tableau": "p060-t150"}

@@ -1,2 +1,1 @@
-{"cellule": "100 000 000 100 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2017-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "0c32e363765b3b40", "ligne": 751, "tableau": "p030-t608"}
-{"cellule": "100 000 000 100 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives", "documents": ["plf-2017-pap-prets-et-avances-a-des-particuliers-ou-a-des-organismes-prives"], "id": "e5035bab721250e7", "ligne": 751, "tableau": "p030-t608"}
+{"controle": "montant-en-double", "tableau": "p030-t608"}

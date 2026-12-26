@@ -1,15 +1,19 @@
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "006c46bef7503465", "ligne": 659, "page": 33, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "0182ee39ca447633", "ligne": 1571, "page": 70, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "0526f446baada7c7", "ligne": 969, "page": 44, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "34a8482b6fbcc8f1", "ligne": 2134, "page": 98, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "4995e79838f53e10", "ligne": 1760, "page": 78, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "4aeb1ab075c39a94", "ligne": 1176, "page": 53, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "5040e0f6018dbd51", "ligne": 2238, "page": 103, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "8b58f77790a2eb07", "ligne": 756, "page": 37, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "a48cd5013148b4d9", "ligne": 811, "page": 38, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "b142dd2ffd73ccff", "ligne": 2416, "page": 110, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "c92290c58de10848", "ligne": 2366, "page": 107, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "db78bf319fe8e9c8", "ligne": 2042, "page": 94, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "ecc4526cacd26bfa", "ligne": 1331, "page": 59, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "efeca19b4b296fec", "ligne": 3106, "page": 147, "paragraphes": 16}
-{"controle": "nombres-isoles", "doc": "cpo-2026-fiscalite-locale", "documents": ["cpo-2026-fiscalite-locale"], "id": "fe34099191775d14", "ligne": 928, "page": 43, "paragraphes": 6}
+{"controle": "en-tete-repete", "tableau": "p009-t166"}
+{"controle": "en-tete-repete", "tableau": "p045-t191"}
+{"controle": "en-tete-repete", "tableau": "p048-t191"}
+{"controle": "en-tete-repete", "tableau": "p051-t191"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 107}
+{"controle": "nombres-isoles", "page": 110}
+{"controle": "nombres-isoles", "page": 147}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 53}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 70}
+{"controle": "nombres-isoles", "page": 78}
+{"controle": "nombres-isoles", "page": 94}
+{"controle": "nombres-isoles", "page": 98}

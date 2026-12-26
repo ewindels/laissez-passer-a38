@@ -1,5 +1,19 @@
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-prets-a-des-etats-etrangers", "documents": ["plf-2011-pap-prets-a-des-etats-etrangers"], "id": "2a3eefda9c1fddd5", "ligne": 1045, "tableau": "p052-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-prets-a-des-etats-etrangers", "documents": ["plf-2011-pap-prets-a-des-etats-etrangers"], "id": "7839b3c83f0e900f", "ligne": 498, "tableau": "p025-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-prets-a-des-etats-etrangers", "documents": ["plf-2011-pap-prets-a-des-etats-etrangers"], "id": "f62a6c608bdf0216", "ligne": 791, "tableau": "p039-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-prets-a-des-etats-etrangers", "documents": ["plf-2011-pap-prets-a-des-etats-etrangers"], "id": "b8e9d900dc7a337f", "ligne": 575, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-prets-a-des-etats-etrangers", "documents": ["plf-2011-pap-prets-a-des-etats-etrangers"], "id": "bcf881fa5d7ccd3c", "ligne": 1119, "texte": "### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t403"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t403"}
+{"controle": "en-tete-repete", "tableau": "p020-t236"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p034-t236"}
+{"controle": "en-tete-repete", "tableau": "p038-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t236"}
+{"controle": "en-tete-repete", "tableau": "p051-t221"}
+{"controle": "en-tete-repete", "tableau": "p057-t254"}
+{"controle": "en-tete-repete", "tableau": "p057-t395"}
+{"controle": "en-tete-repete", "tableau": "p060-t236"}
+{"controle": "en-tete-repete", "tableau": "p063-t221"}
+{"controle": "suivi-cp-en-grille", "tableau": "p025-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p039-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p052-t173"}
+{"controle": "titre-ministre-colle", "page": 29}
+{"controle": "titre-ministre-colle", "page": 55}

@@ -1,2 +1,10 @@
-{"cellule": "413 995 206 508 366 459", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2019-rap-gestion-des-finances-publiques", "documents": ["plr-2019-rap-gestion-des-finances-publiques"], "id": "2c97ed888862b8e1", "ligne": 4785, "tableau": "p115-t377"}
-{"cellule": "413 995 206 508 366 459", "colonne": 8, "controle": "plusieurs-montants", "doc": "plr-2019-rap-gestion-des-finances-publiques", "documents": ["plr-2019-rap-gestion-des-finances-publiques"], "id": "f9c00ad060ef8721", "ligne": 4785, "tableau": "p115-t377"}
+{"controle": "chevron-seul", "tableau": "p162-t641"}
+{"controle": "en-tete-repete", "tableau": "p007-t327"}
+{"controle": "en-tete-repete", "tableau": "p052-t653"}
+{"controle": "en-tete-repete", "tableau": "p115-t377"}
+{"controle": "en-tete-repete", "tableau": "p166-t585"}
+{"controle": "en-tete-repete", "tableau": "p222-t204"}
+{"controle": "en-tete-repete", "tableau": "p222-t497"}
+{"controle": "en-tete-repete", "tableau": "p226-t213"}
+{"controle": "en-tete-repete", "tableau": "p226-t506"}
+{"controle": "plusieurs-montants", "tableau": "p115-t377"}

@@ -1,5 +1,18 @@
-{"cellule": "6 375 6 990 2 378 2 771 1 587 1 710 2 410 2 509 763 777 553 557 335 336 408 389 659 203 114 169 545 34 344 396 1 486 1 587 115 379 210 210 681 528", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-dpt-politique-francaise-en-faveur-du-developpement", "documents": ["plf-2019-dpt-politique-francaise-en-faveur-du-developpement"], "id": "60dd14a17889325f", "ligne": 546, "tableau": "p023-t238"}
-{"cellule": "98 118 118 289 354 354 - - 100", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-dpt-politique-francaise-en-faveur-du-developpement", "documents": ["plf-2019-dpt-politique-francaise-en-faveur-du-developpement"], "id": "697b01a3b3b37ada", "ligne": 548, "tableau": "p023-t238"}
-{"cellule": "1 486 1 563 1 563 701 753 753 348 342 342 437 468 468 2 823 3 318 2 393 1 080 955 955 1 744 2 363 1 438 - 208 - 183 92 1 000 1 201 1 201 485 538 538 387 502 502 128 160 160", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-dpt-politique-francaise-en-faveur-du-developpement", "documents": ["plf-2019-dpt-politique-francaise-en-faveur-du-developpement"], "id": "c1ad3a2f16db8400", "ligne": 620, "tableau": "p026-t239"}
-{"cellule": "t 6 319 6 977 5 817 2 217 2 177 2 177 1 799 2 458 1 298 2 303 2 342 2 342 701 753 753 387 502 502 348 342 342 431 429 429 -359 125 448 -55 -95 140 -303 220 308 367 325 325 1 608 1 527 1 527 -208 -183 ", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-dpt-politique-francaise-en-faveur-du-developpement", "documents": ["plf-2019-dpt-politique-francaise-en-faveur-du-developpement"], "id": "c5af3a5d349f3a69", "ligne": 546, "tableau": "p023-t238"}
-{"cellule": "1 507 1 519 763 777 335 336 409 406 2 884 3 377 1 183 1 298 1 700 2 079 115 379 1 270 1 350 535 547 553 557 183 246", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2019-dpt-politique-francaise-en-faveur-du-developpement", "documents": ["plf-2019-dpt-politique-francaise-en-faveur-du-developpement"], "id": "ebe281cbbbf87309", "ligne": 620, "tableau": "p026-t239"}
+{"controle": "chevron-seul", "tableau": "p099-t258"}
+{"controle": "chevron-seul", "tableau": "p099-t419"}
+{"controle": "chevron-seul", "tableau": "p099-t581"}
+{"controle": "chevron-seul", "tableau": "p100-t114"}
+{"controle": "chevron-seul", "tableau": "p100-t298"}
+{"controle": "chevron-seul", "tableau": "p101-t114"}
+{"controle": "chevron-seul", "tableau": "p103-t299"}
+{"controle": "en-tete-repete", "tableau": "p030-t241"}
+{"controle": "en-tete-repete", "tableau": "p098-t161"}
+{"controle": "en-tete-repete", "tableau": "p098-t471"}
+{"controle": "en-tete-repete", "tableau": "p099-t258"}
+{"controle": "en-tete-repete", "tableau": "p099-t419"}
+{"controle": "en-tete-repete", "tableau": "p099-t581"}
+{"controle": "en-tete-repete", "tableau": "p100-t114"}
+{"controle": "en-tete-repete", "tableau": "p100-t298"}
+{"controle": "en-tete-repete", "tableau": "p101-t114"}
+{"controle": "plusieurs-montants", "tableau": "p023-t238"}
+{"controle": "plusieurs-montants", "tableau": "p026-t239"}

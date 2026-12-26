@@ -1,5 +1,35 @@
-{"cellule": "12 12", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2010-rap-direction-de-l-action-du-gouvernement"], "id": "6867a30108e51b44", "ligne": 2962, "tableau": "p089-t408"}
-{"cellule": "12 12", "colonne": 4, "controle": "montant-en-double", "doc": "plr-2010-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2010-rap-direction-de-l-action-du-gouvernement"], "id": "d811e6ea81e30603", "ligne": 2962, "tableau": "p089-t408"}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2010-rap-direction-de-l-action-du-gouvernement"], "id": "d5a6f2d6e0ec763f", "ligne": 5168, "page": 146, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2010-rap-direction-de-l-action-du-gouvernement"], "id": "203099663631f9fb", "ligne": 1555, "tableau": "p052-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-direction-de-l-action-du-gouvernement", "documents": ["plr-2010-rap-direction-de-l-action-du-gouvernement"], "id": "58322913f6cd1cae", "ligne": 4522, "tableau": "p130-t184"}
+{"controle": "chevron-seul", "tableau": "p029-t342"}
+{"controle": "chevron-seul", "tableau": "p046-t348"}
+{"controle": "chevron-seul", "tableau": "p047-t534"}
+{"controle": "chevron-seul", "tableau": "p125-t136"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p023-t254"}
+{"controle": "en-tete-repete", "tableau": "p024-t377"}
+{"controle": "en-tete-repete", "tableau": "p029-t342"}
+{"controle": "en-tete-repete", "tableau": "p030-t236"}
+{"controle": "en-tete-repete", "tableau": "p046-t162"}
+{"controle": "en-tete-repete", "tableau": "p048-t245"}
+{"controle": "en-tete-repete", "tableau": "p078-t624"}
+{"controle": "en-tete-repete", "tableau": "p079-t131"}
+{"controle": "en-tete-repete", "tableau": "p081-t556"}
+{"controle": "en-tete-repete", "tableau": "p082-t131"}
+{"controle": "en-tete-repete", "tableau": "p083-t494"}
+{"controle": "en-tete-repete", "tableau": "p083-t685"}
+{"controle": "en-tete-repete", "tableau": "p085-t356"}
+{"controle": "en-tete-repete", "tableau": "p085-t547"}
+{"controle": "en-tete-repete", "tableau": "p087-t155"}
+{"controle": "en-tete-repete", "tableau": "p087-t346"}
+{"controle": "en-tete-repete", "tableau": "p087-t564"}
+{"controle": "en-tete-repete", "tableau": "p088-t508"}
+{"controle": "en-tete-repete", "tableau": "p089-t131"}
+{"controle": "en-tete-repete", "tableau": "p104-t255"}
+{"controle": "en-tete-repete", "tableau": "p104-t534"}
+{"controle": "en-tete-repete", "tableau": "p105-t377"}
+{"controle": "en-tete-repete", "tableau": "p109-t236"}
+{"controle": "en-tete-repete", "tableau": "p124-t633"}
+{"controle": "en-tete-repete", "tableau": "p126-t150"}
+{"controle": "en-tete-repete", "tableau": "p126-t575"}
+{"controle": "montant-en-double", "tableau": "p089-t408"}
+{"controle": "nombres-isoles", "page": 146}
+{"controle": "suivi-cp-en-grille", "tableau": "p052-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p130-t184"}

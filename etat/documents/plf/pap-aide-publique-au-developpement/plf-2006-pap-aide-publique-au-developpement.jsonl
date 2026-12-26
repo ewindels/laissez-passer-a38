@@ -1,2 +1,22 @@
-{"cellule": "4 550 000 4 550 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2006-pap-aide-publique-au-developpement", "documents": ["plf-2006-pap-aide-publique-au-developpement"], "id": "43e99e6db2ee2133", "ligne": 1250, "tableau": "p035-t544"}
-{"cellule": "4 550 000 4 550 000", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2006-pap-aide-publique-au-developpement", "documents": ["plf-2006-pap-aide-publique-au-developpement"], "id": "4ec84c9b763b7750", "ligne": 1250, "tableau": "p035-t544"}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "chevron-seul", "tableau": "p048-t103"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t410"}
+{"controle": "en-tete-repete", "tableau": "p011-t174"}
+{"controle": "en-tete-repete", "tableau": "p011-t340"}
+{"controle": "en-tete-repete", "tableau": "p032-t218"}
+{"controle": "en-tete-repete", "tableau": "p034-t241"}
+{"controle": "en-tete-repete", "tableau": "p037-t524"}
+{"controle": "en-tete-repete", "tableau": "p042-t244"}
+{"controle": "en-tete-repete", "tableau": "p042-t491"}
+{"controle": "en-tete-repete", "tableau": "p043-t174"}
+{"controle": "en-tete-repete", "tableau": "p043-t421"}
+{"controle": "en-tete-repete", "tableau": "p062-t334"}
+{"controle": "en-tete-repete", "tableau": "p065-t482"}
+{"controle": "en-tete-repete", "tableau": "p078-t564"}
+{"controle": "en-tete-repete", "tableau": "p079-t241"}
+{"controle": "en-tete-repete", "tableau": "p086-t106"}
+{"controle": "montant-en-double", "tableau": "p035-t544"}

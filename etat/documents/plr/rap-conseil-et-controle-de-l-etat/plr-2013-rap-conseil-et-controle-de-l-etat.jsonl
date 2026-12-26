@@ -1,9 +1,31 @@
-{"cellule": "-0,03 -0,03", "colonne": 6, "controle": "montant-en-double", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "aff9629a31ddfda4", "ligne": 3479, "tableau": "p102-t400"}
-{"cellule": "-0,03 -0,03", "colonne": 6, "controle": "montant-en-double", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "dec763153e886b62", "ligne": 3481, "tableau": "p102-t400"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "04704fb1908392f3", "ligne": 4707, "page": 138, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "6fb482bd684f73d6", "ligne": 2609, "page": 80, "paragraphes": 4}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "7014c9737855a991", "ligne": 1405, "tableau": "p045-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "b431af6d36aa8126", "ligne": 1846, "texte": "### CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "bf7021e6be919710", "ligne": 2785, "texte": "### COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "c6d275cfd578c80e", "ligne": 400, "texte": "### CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2013-rap-conseil-et-controle-de-l-etat"], "id": "f76831ac35fd4178", "ligne": 4376, "texte": "### HAUT CONSEIL DES FINANCES PUBLIQUES MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : JEAN-MARC AYRAULT, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p041-t137"}
+{"controle": "chevron-seul", "tableau": "p109-t295"}
+{"controle": "en-tete-repete", "tableau": "p032-t255"}
+{"controle": "en-tete-repete", "tableau": "p032-t524"}
+{"controle": "en-tete-repete", "tableau": "p033-t377"}
+{"controle": "en-tete-repete", "tableau": "p040-t238"}
+{"controle": "en-tete-repete", "tableau": "p040-t442"}
+{"controle": "en-tete-repete", "tableau": "p067-t254"}
+{"controle": "en-tete-repete", "tableau": "p067-t479"}
+{"controle": "en-tete-repete", "tableau": "p068-t255"}
+{"controle": "en-tete-repete", "tableau": "p068-t441"}
+{"controle": "en-tete-repete", "tableau": "p072-t221"}
+{"controle": "en-tete-repete", "tableau": "p076-t135"}
+{"controle": "en-tete-repete", "tableau": "p096-t255"}
+{"controle": "en-tete-repete", "tableau": "p096-t470"}
+{"controle": "en-tete-repete", "tableau": "p097-t377"}
+{"controle": "en-tete-repete", "tableau": "p102-t400"}
+{"controle": "en-tete-repete", "tableau": "p107-t442"}
+{"controle": "en-tete-repete", "tableau": "p131-t254"}
+{"controle": "en-tete-repete", "tableau": "p131-t432"}
+{"controle": "en-tete-repete", "tableau": "p134-t221"}
+{"controle": "en-tete-repete", "tableau": "p134-t571"}
+{"controle": "en-tete-repete", "tableau": "p136-t340"}
+{"controle": "montant-en-double", "tableau": "p102-t400"}
+{"controle": "nombres-isoles", "page": 138}
+{"controle": "nombres-isoles", "page": 80}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p045-t170"}
+{"controle": "titre-ministre-colle", "page": 129}
+{"controle": "titre-ministre-colle", "page": 19}
+{"controle": "titre-ministre-colle", "page": 61}
+{"controle": "titre-ministre-colle", "page": 83}

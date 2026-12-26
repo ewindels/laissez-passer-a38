@@ -1,3 +1,24 @@
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-securite-civile", "documents": ["plf-2010-pap-securite-civile"], "id": "03cf932622e95b44", "ligne": 504, "page": 25, "paragraphes": 3}
-{"cellule": "123 108 725 136 045 907", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2010-pap-securite-civile", "documents": ["plf-2010-pap-securite-civile"], "id": "4433f5a8eb88e446", "ligne": 2299, "tableau": "p077-t160"}
-{"cellule": "123 108 725 136 045 907", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2010-pap-securite-civile", "documents": ["plf-2010-pap-securite-civile"], "id": "47e6e62212867145", "ligne": 2299, "tableau": "p077-t160"}
+{"controle": "chevron-seul", "tableau": "p021-t342"}
+{"controle": "chevron-seul", "tableau": "p035-t382"}
+{"controle": "chevron-seul", "tableau": "p036-t336"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p018-t454"}
+{"controle": "en-tete-repete", "tableau": "p019-t255"}
+{"controle": "en-tete-repete", "tableau": "p019-t434"}
+{"controle": "en-tete-repete", "tableau": "p021-t342"}
+{"controle": "en-tete-repete", "tableau": "p022-t236"}
+{"controle": "en-tete-repete", "tableau": "p032-t221"}
+{"controle": "en-tete-repete", "tableau": "p034-t676"}
+{"controle": "en-tete-repete", "tableau": "p036-t336"}
+{"controle": "en-tete-repete", "tableau": "p058-t254"}
+{"controle": "en-tete-repete", "tableau": "p058-t420"}
+{"controle": "en-tete-repete", "tableau": "p059-t255"}
+{"controle": "en-tete-repete", "tableau": "p059-t417"}
+{"controle": "en-tete-repete", "tableau": "p061-t342"}
+{"controle": "en-tete-repete", "tableau": "p062-t236"}
+{"controle": "en-tete-repete", "tableau": "p069-t221"}
+{"controle": "en-tete-repete", "tableau": "p085-t281"}
+{"controle": "en-tete-repete", "tableau": "p085-t458"}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "plusieurs-montants", "tableau": "p077-t160"}

@@ -1,7 +1,14 @@
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "0c9e65b9f2c82981", "ligne": 4434, "page": 174, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "2ab8d084433c1094", "ligne": 4699, "page": 188, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "7d168d2bc1b19f8d", "ligne": 3418, "page": 135, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "8bf783b8b18ddc2a", "ligne": 4366, "page": 168, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "93f31150b5a93f27", "ligne": 4750, "page": 189, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "b489e1b71b19c760", "ligne": 3355, "page": 134, "paragraphes": 17}
-{"cellule": "100 474 99 980 57 825 56 777 24 731 24 423 2 993 3 051 1 320 1 412 1 173 1 372 188 515 187 015", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2022-jaune-formation-professionnelle", "documents": ["plf-2022-jaune-formation-professionnelle"], "id": "43c5373e877055ef", "ligne": 2830, "tableau": "p116-t147"}
+{"controle": "chevron-seul", "tableau": "p038-t134"}
+{"controle": "chevron-seul", "tableau": "p113-t314"}
+{"controle": "chevron-seul", "tableau": "p141-t180"}
+{"controle": "chevron-seul", "tableau": "p143-t408"}
+{"controle": "chevron-seul", "tableau": "p189-t514"}
+{"controle": "en-tete-repete", "tableau": "p067-t137"}
+{"controle": "en-tete-repete", "tableau": "p180-t114"}
+{"controle": "nombres-isoles", "page": 134}
+{"controle": "nombres-isoles", "page": 135}
+{"controle": "nombres-isoles", "page": 168}
+{"controle": "nombres-isoles", "page": 174}
+{"controle": "nombres-isoles", "page": 188}
+{"controle": "nombres-isoles", "page": 189}
+{"controle": "plusieurs-montants", "tableau": "p116-t147"}

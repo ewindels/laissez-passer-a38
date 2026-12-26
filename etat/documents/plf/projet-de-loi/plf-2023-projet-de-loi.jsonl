@@ -1,8 +1,14 @@
-{"cellule": "76 936 76 936", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "299553d2caffe7ec", "ligne": 9634, "tableau": "p248-t119"}
-{"cellule": "76 936 76 936", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "61ed6d573cab33e3", "ligne": 9635, "tableau": "p248-t119"}
-{"cellule": "174 122 646 198 424 794", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "3c6082627c253c83", "ligne": 9636, "tableau": "p248-t119"}
-{"cellule": "1 684 000 000 800 000 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "804c4d128910e08d", "ligne": 9642, "tableau": "p248-t119"}
-{"cellule": "1 694 785 000 811 320 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "8d0f92c8f57da8fb", "ligne": 9641, "tableau": "p248-t119"}
-{"cellule": "61 376 000 9 754 400 66 308 000 15 838 716 1 205 600 84 677 756 Non chiffrable 12 700 000 210 000 000 528 000 000 57 809 600 16 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "9d29fed22f5f1479", "ligne": 2565, "tableau": "p076-t281"}
-{"cellule": "159 203 055 182 046 779", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "c0872569ee82d6b8", "ligne": 9638, "tableau": "p248-t119"}
-{"cellule": "10 151 000 23 242 000 38 259 000 2 470 000 20 714 000 174 700 000 101 100 000 582 121 000 900 000 31 264 516 28 824 881 Non chiffrable 235 000 000 9 830 000 000 301 050 202 31 364 926 181 168 800", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2023-projet-de-loi", "documents": ["plf-2023-projet-de-loi"], "id": "ca3a7b0ef69c9be8", "ligne": 2564, "tableau": "p076-t281"}
+{"controle": "chevron-seul", "tableau": "p160-t278"}
+{"controle": "chevron-seul", "tableau": "p232-t142"}
+{"controle": "chevron-seul", "tableau": "p233-t128"}
+{"controle": "chevron-seul", "tableau": "p235-t142"}
+{"controle": "chevron-seul", "tableau": "p240-t142"}
+{"controle": "en-tete-repete", "tableau": "p231-t133"}
+{"controle": "en-tete-repete", "tableau": "p232-t142"}
+{"controle": "en-tete-repete", "tableau": "p233-t128"}
+{"controle": "en-tete-repete", "tableau": "p235-t142"}
+{"controle": "en-tete-repete", "tableau": "p240-t142"}
+{"controle": "en-tete-repete", "tableau": "p245-t400"}
+{"controle": "montant-en-double", "tableau": "p248-t119"}
+{"controle": "plusieurs-montants", "tableau": "p076-t281"}
+{"controle": "plusieurs-montants", "tableau": "p248-t119"}

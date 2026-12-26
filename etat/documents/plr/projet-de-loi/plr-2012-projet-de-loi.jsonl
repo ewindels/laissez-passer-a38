@@ -1,5 +1,20 @@
-{"cellule": "46,3 46,3", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2012-projet-de-loi", "documents": ["plr-2012-projet-de-loi"], "id": "40de5bdfcf22917b", "ligne": 653, "tableau": "p027-t463"}
-{"controle": "nombres-isoles", "doc": "plr-2012-projet-de-loi", "documents": ["plr-2012-projet-de-loi"], "id": "03a7a2bea42938f2", "ligne": 1531, "page": 61, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2012-projet-de-loi", "documents": ["plr-2012-projet-de-loi"], "id": "2fd67018986f3788", "ligne": 759, "page": 30, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2012-projet-de-loi", "documents": ["plr-2012-projet-de-loi"], "id": "3d9f702abbbe79a0", "ligne": 889, "page": 33, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2012-projet-de-loi", "documents": ["plr-2012-projet-de-loi"], "id": "d05384fc778f597a", "ligne": 599, "page": 27, "paragraphes": 17}
+{"controle": "chevron-seul", "tableau": "p027-t463"}
+{"controle": "chevron-seul", "tableau": "p051-t188"}
+{"controle": "chevron-seul", "tableau": "p052-t091"}
+{"controle": "chevron-seul", "tableau": "p055-t100"}
+{"controle": "chevron-seul", "tableau": "p055-t531"}
+{"controle": "chevron-seul", "tableau": "p056-t091"}
+{"controle": "chevron-seul", "tableau": "p069-t339"}
+{"controle": "en-tete-repete", "tableau": "p024-t498"}
+{"controle": "en-tete-repete", "tableau": "p051-t188"}
+{"controle": "en-tete-repete", "tableau": "p052-t091"}
+{"controle": "en-tete-repete", "tableau": "p055-t100"}
+{"controle": "en-tete-repete", "tableau": "p055-t531"}
+{"controle": "en-tete-repete", "tableau": "p056-t091"}
+{"controle": "en-tete-repete", "tableau": "p061-t479"}
+{"controle": "en-tete-repete", "tableau": "p068-t088"}
+{"controle": "montant-en-double", "tableau": "p027-t463"}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 61}

@@ -1,4 +1,25 @@
-{"cellule": "59 985 000 000 59 985 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-avances-aux-collectivites-territoriales", "documents": ["plr-2010-rap-avances-aux-collectivites-territoriales"], "id": "a693cdd91ecf9959", "ligne": 121, "tableau": "p008-t226"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-avances-aux-collectivites-territoriales", "documents": ["plr-2010-rap-avances-aux-collectivites-territoriales"], "id": "8704e15538c7e2e8", "ligne": 517, "tableau": "p024-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-avances-aux-collectivites-territoriales", "documents": ["plr-2010-rap-avances-aux-collectivites-territoriales"], "id": "e3ff3ba5df58272e", "ligne": 974, "tableau": "p039-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-avances-aux-collectivites-territoriales", "documents": ["plr-2010-rap-avances-aux-collectivites-territoriales"], "id": "7c18e7f1f18c7863", "ligne": 238, "texte": "### AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDONIE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p020-t274"}
+{"controle": "chevron-seul", "tableau": "p020-t403"}
+{"controle": "chevron-seul", "tableau": "p032-t274"}
+{"controle": "chevron-seul", "tableau": "p032-t403"}
+{"controle": "en-tete-repete", "tableau": "p017-t254"}
+{"controle": "en-tete-repete", "tableau": "p017-t526"}
+{"controle": "en-tete-repete", "tableau": "p018-t255"}
+{"controle": "en-tete-repete", "tableau": "p018-t452"}
+{"controle": "en-tete-repete", "tableau": "p020-t274"}
+{"controle": "en-tete-repete", "tableau": "p020-t403"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p023-t221"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p029-t498"}
+{"controle": "en-tete-repete", "tableau": "p030-t255"}
+{"controle": "en-tete-repete", "tableau": "p030-t460"}
+{"controle": "en-tete-repete", "tableau": "p032-t274"}
+{"controle": "en-tete-repete", "tableau": "p032-t403"}
+{"controle": "en-tete-repete", "tableau": "p033-t236"}
+{"controle": "en-tete-repete", "tableau": "p038-t053"}
+{"controle": "en-tete-repete", "tableau": "p040-t053"}
+{"controle": "montant-en-double", "tableau": "p008-t226"}
+{"controle": "suivi-cp-en-grille", "tableau": "p024-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p039-t184"}
+{"controle": "titre-ministre-colle", "page": 15}

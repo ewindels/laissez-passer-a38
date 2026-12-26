@@ -1,1 +1,13 @@
-{"cellule": "65.000.000 65.000.000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2006-pap-medias", "documents": ["plf-2006-pap-medias"], "id": "8ed4ec3ee80b4277", "ligne": 954, "tableau": "p032-t240"}
+{"controle": "chevron-seul", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p006-t163"}
+{"controle": "en-tete-repete", "tableau": "p007-t153"}
+{"controle": "en-tete-repete", "tableau": "p008-t154"}
+{"controle": "en-tete-repete", "tableau": "p010-t244"}
+{"controle": "en-tete-repete", "tableau": "p010-t366"}
+{"controle": "en-tete-repete", "tableau": "p024-t470"}
+{"controle": "en-tete-repete", "tableau": "p026-t244"}
+{"controle": "en-tete-repete", "tableau": "p026-t353"}
+{"controle": "en-tete-repete", "tableau": "p030-t331"}
+{"controle": "en-tete-repete", "tableau": "p030-t637"}
+{"controle": "en-tete-repete", "tableau": "p033-t125"}
+{"controle": "montant-en-double", "tableau": "p032-t240"}

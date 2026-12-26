@@ -1,3 +1,5 @@
-{"cellule": "-30% -30%", "colonne": 1, "controle": "montant-en-double", "doc": "cereq-2024-bref-451", "documents": ["cereq-2024-bref-451"], "id": "4171d76654e6652b", "ligne": 269, "tableau": "p004-t114"}
-{"controle": "nombres-isoles", "doc": "cereq-2024-bref-451", "documents": ["cereq-2024-bref-451"], "id": "35c6cad4ebccbdfe", "ligne": 121, "page": 3, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cereq-2024-bref-451", "documents": ["cereq-2024-bref-451"], "id": "ff517f7a3994c7f8", "ligne": 259, "page": 4, "paragraphes": 8}
+{"controle": "chevron-seul", "tableau": "p003-t592"}
+{"controle": "chevron-seul", "tableau": "p004-t114"}
+{"controle": "montant-en-double", "tableau": "p004-t114"}
+{"controle": "nombres-isoles", "page": 3}
+{"controle": "nombres-isoles", "page": 4}

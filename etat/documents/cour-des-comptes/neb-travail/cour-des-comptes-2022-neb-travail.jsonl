@@ -1,11 +1,14 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "4cdab0b097613088", "ligne": 2759, "page": 108, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "537c1b5ae36b4261", "ligne": 1010, "page": 44, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "63f6311ae309bfce", "ligne": 1789, "page": 72, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "7efae9f53b371232", "ligne": 1760, "page": 71, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "87d6acbb5407f901", "ligne": 837, "page": 40, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "90e7e258c41d8f79", "ligne": 1634, "page": 65, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "978d7905b6a24d0a", "ligne": 904, "page": 41, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "c6639c986ede684d", "ligne": 1104, "page": 48, "paragraphes": 5}
-{"cellule": "0 0 461 883 1 076 250 5 586 738 6 350 124 1 604 373 850 751 5 499 373 6 350 124 829 626 461 883 225 500 87 365 774 748", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "40d01fe9a19b2139", "ligne": 3127, "tableau": "p122-t096"}
-{"cellule": "1 359 000 365 000 200 000 165 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "b7744bc886f5d63b", "ligne": 3087, "tableau": "p121-t539"}
-{"cellule": "Ecart AE-CP (en €) Total 3 500 000 3 500 000 112 050 000 94 800 000 0 12 000 000 5 250 000 37 972 243 18 372 243 19 600 000 0 17 010 000 6 750 000 1 260 000 9 000 000", "colonne": 8, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2022-neb-travail", "documents": ["cour-des-comptes-2022-neb-travail"], "id": "c11d18a424a5e0ab", "ligne": 3049, "tableau": "p121-t085"}
+{"controle": "chevron-seul", "tableau": "p120-t138"}
+{"controle": "chevron-seul", "tableau": "p121-t085"}
+{"controle": "en-tete-repete", "tableau": "p093-t162"}
+{"controle": "nombres-isoles", "page": 108}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "nombres-isoles", "page": 65}
+{"controle": "nombres-isoles", "page": 71}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "plusieurs-montants", "tableau": "p121-t085"}
+{"controle": "plusieurs-montants", "tableau": "p121-t539"}
+{"controle": "plusieurs-montants", "tableau": "p122-t096"}

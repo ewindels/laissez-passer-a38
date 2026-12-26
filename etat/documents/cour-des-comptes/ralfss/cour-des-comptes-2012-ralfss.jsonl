@@ -1,13 +1,33 @@
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "2fd777ab5c3e8063", "ligne": 8487, "page": 391, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "32821fdccbd2590b", "ligne": 6759, "page": 304, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "39e005a5342409d6", "ligne": 1255, "page": 52, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "4492dec07f5f56c5", "ligne": 8838, "page": 404, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "4593bccff03df78e", "ligne": 10816, "page": 492, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "4da48be277e2e071", "ligne": 9713, "page": 443, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "59b76cd0ed3e54b1", "ligne": 5635, "page": 250, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "6a94da074e2e5449", "ligne": 1116, "page": 48, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "73c8de680a605919", "ligne": 8560, "page": 393, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "d1f82d1cf083d98d", "ligne": 3308, "page": 141, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "ec4ffc765136d102", "ligne": 6688, "page": 302, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "fa87991c77b97efc", "ligne": 10219, "page": 461, "paragraphes": 15}
-{"cellule": "CRP RATP 660 650 650 640 640 630 630 630 630 630", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2012-ralfss", "documents": ["cour-des-comptes-2012-ralfss"], "id": "6bc7a84e8d7a1a9d", "ligne": 4271, "tableau": "p183-t215"}
+{"controle": "chevron-seul", "tableau": "p058-t173"}
+{"controle": "chevron-seul", "tableau": "p064-t447"}
+{"controle": "chevron-seul", "tableau": "p065-t344"}
+{"controle": "chevron-seul", "tableau": "p066-t374"}
+{"controle": "chevron-seul", "tableau": "p068-t286"}
+{"controle": "chevron-seul", "tableau": "p071-t445"}
+{"controle": "chevron-seul", "tableau": "p076-t190"}
+{"controle": "chevron-seul", "tableau": "p080-t260"}
+{"controle": "chevron-seul", "tableau": "p097-t160"}
+{"controle": "chevron-seul", "tableau": "p173-t249"}
+{"controle": "chevron-seul", "tableau": "p286-t213"}
+{"controle": "en-tete-repete", "tableau": "p064-t447"}
+{"controle": "en-tete-repete", "tableau": "p065-t344"}
+{"controle": "en-tete-repete", "tableau": "p066-t374"}
+{"controle": "en-tete-repete", "tableau": "p068-t286"}
+{"controle": "en-tete-repete", "tableau": "p071-t445"}
+{"controle": "en-tete-repete", "tableau": "p075-t257"}
+{"controle": "en-tete-repete", "tableau": "p097-t160"}
+{"controle": "en-tete-repete", "tableau": "p186-t512"}
+{"controle": "en-tete-repete", "tableau": "p447-t207"}
+{"controle": "nombres-isoles", "page": 141}
+{"controle": "nombres-isoles", "page": 250}
+{"controle": "nombres-isoles", "page": 302}
+{"controle": "nombres-isoles", "page": 304}
+{"controle": "nombres-isoles", "page": 391}
+{"controle": "nombres-isoles", "page": 393}
+{"controle": "nombres-isoles", "page": 404}
+{"controle": "nombres-isoles", "page": 443}
+{"controle": "nombres-isoles", "page": 461}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "nombres-isoles", "page": 492}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "plusieurs-montants", "tableau": "p183-t215"}

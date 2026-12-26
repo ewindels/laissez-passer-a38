@@ -1,2 +1,4 @@
-{"cellule": "4 739 949 4 739 949", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-publications-officielles-et-information-administrative", "documents": ["plf-2017-pap-publications-officielles-et-information-administrative"], "id": "1f734b58b08be2ed", "ligne": 1651, "tableau": "p060-t594"}
-{"cellule": "4 954 000 4 954 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-publications-officielles-et-information-administrative", "documents": ["plf-2017-pap-publications-officielles-et-information-administrative"], "id": "8af2a53454bdc7d4", "ligne": 1651, "tableau": "p060-t594"}
+{"controle": "en-tete-repete", "tableau": "p053-t294"}
+{"controle": "en-tete-repete", "tableau": "p056-t445"}
+{"controle": "en-tete-repete", "tableau": "p058-t674"}
+{"controle": "montant-en-double", "tableau": "p060-t594"}

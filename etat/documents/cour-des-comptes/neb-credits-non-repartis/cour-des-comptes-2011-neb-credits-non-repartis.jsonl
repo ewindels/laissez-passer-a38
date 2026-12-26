@@ -1,2 +1,2 @@
-{"cellule": "11 280 000 34 066 098 630 223 098 34 066 098", "colonne": 2, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-credits-non-repartis", "documents": ["cour-des-comptes-2011-neb-credits-non-repartis"], "id": "08cb1db5c867881e", "ligne": 184, "tableau": "p012-t203"}
-{"cellule": "11 280 000 34 066 098 630 223 098 34 066 098", "colonne": 3, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2011-neb-credits-non-repartis", "documents": ["cour-des-comptes-2011-neb-credits-non-repartis"], "id": "f2960a77d3ebda42", "ligne": 184, "tableau": "p012-t203"}
+{"controle": "chevron-seul", "tableau": "p012-t203"}
+{"controle": "plusieurs-montants", "tableau": "p012-t203"}

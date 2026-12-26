@@ -1,20 +1,48 @@
-{"cellule": "10 345 820 10 345 820", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "2fcb56f9a053fce5", "ligne": 6346, "tableau": "p169-t358-x309"}
-{"cellule": "55 306 624 55 306 624", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "42ef5b5adb8e146d", "ligne": 6340, "tableau": "p169-t358"}
-{"cellule": "31 205 781 31 205 781", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "649f5a2ef78e823c", "ligne": 6346, "tableau": "p169-t358-x309"}
-{"cellule": "20 859 961 20 859 961", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "8f77c80d75808e06", "ligne": 6346, "tableau": "p169-t358-x309"}
-{"cellule": "31 927 247 31 927 247", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "94e6748844f248be", "ligne": 6340, "tableau": "p169-t358"}
-{"cellule": "23 379 377 23 379 377", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "a49eec73638089f4", "ligne": 6340, "tableau": "p169-t358"}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "1bb780af6e1b0c91", "ligne": 6529, "page": 173, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "2dc43aa6ff16e15a", "ligne": 6444, "page": 172, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "314f1e8726e25c97", "ligne": 3866, "page": 112, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "337079d33d2d57ff", "ligne": 3480, "page": 105, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "37919d2d4cda1ec7", "ligne": 6658, "page": 176, "paragraphes": 19}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "6c2f3bb10dddadd5", "ligne": 2757, "page": 83, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "a96964db083ecd87", "ligne": 3591, "page": 108, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "bb7b419528a1be74", "ligne": 5155, "page": 137, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "d9a0f21a7ca7777c", "ligne": 5185, "page": 138, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "dafc4c52d79deeeb", "ligne": 5320, "page": 139, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "e790d2ffccf0d3dd", "ligne": 3662, "page": 109, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "ec744064dbec89c1", "ligne": 3445, "page": 104, "paragraphes": 4}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "25062110d4febaca", "ligne": 846, "tableau": "p033-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-aide-publique-au-developpement", "documents": ["plr-2010-rap-aide-publique-au-developpement"], "id": "5ea7558aa06d8a93", "ligne": 3953, "tableau": "p114-t184"}
+{"controle": "chevron-seul", "tableau": "p024-t274"}
+{"controle": "chevron-seul", "tableau": "p025-t342"}
+{"controle": "chevron-seul", "tableau": "p092-t117"}
+{"controle": "chevron-seul", "tableau": "p097-t163"}
+{"controle": "chevron-seul", "tableau": "p101-t512"}
+{"controle": "chevron-seul", "tableau": "p162-t342"}
+{"controle": "en-tete-repete", "tableau": "p021-t255"}
+{"controle": "en-tete-repete", "tableau": "p021-t441"}
+{"controle": "en-tete-repete", "tableau": "p022-t377"}
+{"controle": "en-tete-repete", "tableau": "p024-t274"}
+{"controle": "en-tete-repete", "tableau": "p025-t342"}
+{"controle": "en-tete-repete", "tableau": "p026-t236"}
+{"controle": "en-tete-repete", "tableau": "p065-t254"}
+{"controle": "en-tete-repete", "tableau": "p065-t526"}
+{"controle": "en-tete-repete", "tableau": "p066-t255"}
+{"controle": "en-tete-repete", "tableau": "p066-t512"}
+{"controle": "en-tete-repete", "tableau": "p067-t377"}
+{"controle": "en-tete-repete", "tableau": "p071-t236"}
+{"controle": "en-tete-repete", "tableau": "p100-t324"}
+{"controle": "en-tete-repete", "tableau": "p100-t523"}
+{"controle": "en-tete-repete", "tableau": "p102-t454"}
+{"controle": "en-tete-repete", "tableau": "p141-t626"}
+{"controle": "en-tete-repete", "tableau": "p142-t131"}
+{"controle": "en-tete-repete", "tableau": "p144-t155"}
+{"controle": "en-tete-repete", "tableau": "p144-t346"}
+{"controle": "en-tete-repete", "tableau": "p156-t254"}
+{"controle": "en-tete-repete", "tableau": "p157-t255"}
+{"controle": "en-tete-repete", "tableau": "p157-t441"}
+{"controle": "en-tete-repete", "tableau": "p158-t377"}
+{"controle": "en-tete-repete", "tableau": "p162-t342"}
+{"controle": "en-tete-repete", "tableau": "p163-t236"}
+{"controle": "en-tete-repete", "tableau": "p169-t597"}
+{"controle": "montant-en-double", "tableau": "p169-t358"}
+{"controle": "montant-en-double", "tableau": "p169-t358-x309"}
+{"controle": "nombres-isoles", "page": 104}
+{"controle": "nombres-isoles", "page": 105}
+{"controle": "nombres-isoles", "page": 108}
+{"controle": "nombres-isoles", "page": 109}
+{"controle": "nombres-isoles", "page": 112}
+{"controle": "nombres-isoles", "page": 137}
+{"controle": "nombres-isoles", "page": 138}
+{"controle": "nombres-isoles", "page": 139}
+{"controle": "nombres-isoles", "page": 172}
+{"controle": "nombres-isoles", "page": 173}
+{"controle": "nombres-isoles", "page": 176}
+{"controle": "nombres-isoles", "page": 83}
+{"controle": "suivi-cp-en-grille", "tableau": "p033-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p114-t184"}

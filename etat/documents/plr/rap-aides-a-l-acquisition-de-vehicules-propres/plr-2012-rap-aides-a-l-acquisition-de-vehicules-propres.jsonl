@@ -1,6 +1,5 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres"], "id": "1cded3ea2e1691da", "ligne": 413, "page": 22, "paragraphes": 7}
-{"cellule": "234 000 000 229 565 700", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres"], "id": "05992ae6d9485006", "ligne": 128, "tableau": "p009-t242"}
-{"cellule": "234 000 000 236 307 632", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres"], "id": "7a141a2d76d69023", "ligne": 128, "tableau": "p009-t242"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres"], "id": "ff65dec1ad5b6e33", "ligne": 718, "tableau": "p031-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres"], "id": "0d3335aa1daca9c4", "ligne": 206, "texte": "### CONTRIBUTION AU FINANCEMENT DE L’ATTRIBUTION D’AIDES À L’ACQUISITION DE VÉHICULES PROPRES MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres", "documents": ["plr-2012-rap-aides-a-l-acquisition-de-vehicules-propres"], "id": "4910cbad0162f6cb", "ligne": 561, "texte": "### CONTRIBUTION AU FINANCEMENT DE L’ATTRIBUTION D’AIDES AU RETRAIT DE VÉHICULES POLLUANTS MINISTRE CONCERNÉE : DELPHINE BATHO, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p031-t170"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 25}

@@ -1,3 +1,12 @@
-{"cellule": "0,39 0,39", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2022-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2022-rap-conseil-et-controle-de-l-etat"], "id": "fa2c5899d0d3f093", "ligne": 5182, "tableau": "p132-t440"}
-{"cellule": "Total des AE ouvertes 388 318 855 199 696 453 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2022-rap-conseil-et-controle-de-l-etat"], "id": "2de48705bc33a068", "ligne": 945, "tableau": "p029-t263"}
-{"cellule": "Total des CP ouverts 388 318 855 108 902 805 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-conseil-et-controle-de-l-etat", "documents": ["plr-2022-rap-conseil-et-controle-de-l-etat"], "id": "3a9ca3e25bd4447a", "ligne": 973, "tableau": "p029-t580"}
+{"controle": "en-tete-repete", "tableau": "p039-t310"}
+{"controle": "en-tete-repete", "tableau": "p043-t189"}
+{"controle": "en-tete-repete", "tableau": "p103-t552"}
+{"controle": "en-tete-repete", "tableau": "p103-t688"}
+{"controle": "en-tete-repete", "tableau": "p105-t119"}
+{"controle": "en-tete-repete", "tableau": "p119-t184"}
+{"controle": "en-tete-repete", "tableau": "p120-t534"}
+{"controle": "en-tete-repete", "tableau": "p121-t388"}
+{"controle": "en-tete-repete", "tableau": "p121-t748"}
+{"controle": "montant-en-double", "tableau": "p132-t440"}
+{"controle": "plusieurs-montants", "tableau": "p029-t263"}
+{"controle": "plusieurs-montants", "tableau": "p029-t580"}

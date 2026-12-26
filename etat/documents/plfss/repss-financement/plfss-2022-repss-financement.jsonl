@@ -1,20 +1,27 @@
-{"cellule": "17% 17%", "colonne": 11, "controle": "montant-en-double", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "06e99eff9cafef83", "ligne": 2554, "tableau": "p100-t293"}
-{"cellule": "19% 19%", "colonne": 7, "controle": "montant-en-double", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "a15e010e6980518a", "ligne": 2554, "tableau": "p100-t293"}
-{"cellule": "48 48", "colonne": 2, "controle": "montant-en-double", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "a26696ce9dd2fbbe", "ligne": 717, "tableau": "p036-t087"}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "0cf9f22853b49475", "ligne": 1840, "page": 84, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "26968152e076cea1", "ligne": 2799, "page": 110, "paragraphes": 24}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "27c5d1354e04f8be", "ligne": 2091, "page": 89, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "2bdfa927400f2cba", "ligne": 2868, "page": 111, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "34cc6d71b42e0e4b", "ligne": 1661, "page": 78, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "4b4ccfb8d00f0f98", "ligne": 760, "page": 37, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "4bdeb91e73f9f3f3", "ligne": 2387, "page": 95, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "53e6dd07078ac6f9", "ligne": 3020, "page": 116, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "5fb310fb6eadbc7c", "ligne": 3227, "page": 123, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "834639af5b954938", "ligne": 381, "page": 26, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "9f9439ad380dc327", "ligne": 2296, "page": 92, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "abf93692fa849406", "ligne": 899, "page": 42, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "c0b1058cb7182969", "ligne": 2737, "page": 109, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "c702d1b0eb4587b6", "ligne": 542, "page": 34, "paragraphes": 27}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "ce9ebae7894764be", "ligne": 1961, "page": 88, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "ddf553e873c7ffb0", "ligne": 1349, "page": 62, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2022-repss-financement", "documents": ["plfss-2022-repss-financement"], "id": "ffc98435aae1b898", "ligne": 710, "page": 36, "paragraphes": 6}
+{"controle": "chevron-seul", "tableau": "p059-t506"}
+{"controle": "chevron-seul", "tableau": "p068-t246"}
+{"controle": "chevron-seul", "tableau": "p094-t300"}
+{"controle": "chevron-seul", "tableau": "p129-t122"}
+{"controle": "en-tete-repete", "tableau": "p022-t278"}
+{"controle": "en-tete-repete", "tableau": "p068-t246"}
+{"controle": "en-tete-repete", "tableau": "p077-t117"}
+{"controle": "en-tete-repete", "tableau": "p118-t263"}
+{"controle": "montant-en-double", "tableau": "p036-t087"}
+{"controle": "montant-en-double", "tableau": "p100-t293"}
+{"controle": "nombres-isoles", "page": 109}
+{"controle": "nombres-isoles", "page": 110}
+{"controle": "nombres-isoles", "page": 111}
+{"controle": "nombres-isoles", "page": 116}
+{"controle": "nombres-isoles", "page": 123}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 62}
+{"controle": "nombres-isoles", "page": 78}
+{"controle": "nombres-isoles", "page": 84}
+{"controle": "nombres-isoles", "page": 88}
+{"controle": "nombres-isoles", "page": 89}
+{"controle": "nombres-isoles", "page": 92}
+{"controle": "nombres-isoles", "page": 95}

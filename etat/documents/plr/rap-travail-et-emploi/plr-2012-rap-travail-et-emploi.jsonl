@@ -1,20 +1,54 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "053efb06729eea7d", "ligne": 1200, "page": 38, "paragraphes": 3}
-{"cellule": "0 100 000 000 100 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "07014f01231d518e", "ligne": 2588, "tableau": "p072-t220"}
-{"cellule": "0 100 000 000 100 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "08601e174a39d347", "ligne": 2587, "tableau": "p072-t220"}
-{"cellule": "324 783 229 783 032 154 796 752 550", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "1d6a59d0f7ff2b83", "ligne": 2626, "tableau": "p072-t220"}
-{"cellule": "0 100 000 000 100 000 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "21e1878f9c05fdac", "ligne": 2586, "tableau": "p072-t220"}
-{"cellule": "145 733 229 466 948 926 466 953 196", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "2b21bc5934e2a18a", "ligne": 2572, "tableau": "p072-t220"}
-{"cellule": "87 200 000 126 329 859 139 929 797", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "3aec8a0141521ec9", "ligne": 2604, "tableau": "p072-t220"}
-{"cellule": "179 050 000 316 046 737 329 762 864", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "3f740c7265d8f191", "ligne": 2595, "tableau": "p072-t220"}
-{"cellule": "107 233 229 325 557 941 325 557 941", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "49b2732dd29baa22", "ligne": 2574, "tableau": "p072-t220"}
-{"cellule": "71 850 000 101 057 586 101 162 116", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "798e63e2a2487cf2", "ligne": 2605, "tableau": "p072-t220"}
-{"cellule": "159 050 000 227 390 024 241 106 151", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "7a423ffd2479bbe2", "ligne": 2600, "tableau": "p072-t220"}
-{"cellule": "145 733 229 366 948 926 366 953 196", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "82b075fde3be305e", "ligne": 2573, "tableau": "p072-t220"}
-{"cellule": "145 733 229 466 985 417 466 989 687", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "931122ff357a986a", "ligne": 2571, "tableau": "p072-t220"}
-{"cellule": "145 733 229 466 985 417 466 989 687", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "9d00e6b83c8ae861", "ligne": 2570, "tableau": "p072-t220"}
-{"cellule": "94 947 987 179 639 352 179 639 352", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "a0812077439d28f8", "ligne": 2576, "tableau": "p072-t220"}
-{"cellule": "87 200 000 126 329 859 139 929 797", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "b2e4cdb4a1c05653", "ligne": 2603, "tableau": "p072-t220"}
-{"cellule": "179 050 000 316 046 737 329 762 864", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "cbb4d578b8bbf921", "ligne": 2594, "tableau": "p072-t220"}
-{"cellule": "179 050 000 227 391 024 241 107 151", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "ce5a2eb137028449", "ligne": 2596, "tableau": "p072-t220"}
-{"cellule": "12 285 242 145 918 589 145 918 589", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "d3dbbcb27b4334ae", "ligne": 2575, "tableau": "p072-t220"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-travail-et-emploi", "documents": ["plr-2012-rap-travail-et-emploi"], "id": "148c965853fa077a", "ligne": 8066, "tableau": "p213-t170"}
+{"controle": "chevron-seul", "tableau": "p035-t256"}
+{"controle": "chevron-seul", "tableau": "p072-t220"}
+{"controle": "chevron-seul", "tableau": "p102-t342"}
+{"controle": "chevron-seul", "tableau": "p162-t342"}
+{"controle": "chevron-seul", "tableau": "p207-t534"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p028-t254"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p030-t255"}
+{"controle": "en-tete-repete", "tableau": "p030-t524"}
+{"controle": "en-tete-repete", "tableau": "p031-t377"}
+{"controle": "en-tete-repete", "tableau": "p035-t256"}
+{"controle": "en-tete-repete", "tableau": "p036-t221"}
+{"controle": "en-tete-repete", "tableau": "p048-t562"}
+{"controle": "en-tete-repete", "tableau": "p052-t549"}
+{"controle": "en-tete-repete", "tableau": "p068-t532"}
+{"controle": "en-tete-repete", "tableau": "p069-t131"}
+{"controle": "en-tete-repete", "tableau": "p070-t602"}
+{"controle": "en-tete-repete", "tableau": "p071-t131"}
+{"controle": "en-tete-repete", "tableau": "p074-t155"}
+{"controle": "en-tete-repete", "tableau": "p074-t346"}
+{"controle": "en-tete-repete", "tableau": "p094-t254"}
+{"controle": "en-tete-repete", "tableau": "p095-t254"}
+{"controle": "en-tete-repete", "tableau": "p096-t255"}
+{"controle": "en-tete-repete", "tableau": "p097-t254"}
+{"controle": "en-tete-repete", "tableau": "p098-t377"}
+{"controle": "en-tete-repete", "tableau": "p102-t342"}
+{"controle": "en-tete-repete", "tableau": "p105-t221"}
+{"controle": "en-tete-repete", "tableau": "p136-t326"}
+{"controle": "en-tete-repete", "tableau": "p136-t517"}
+{"controle": "en-tete-repete", "tableau": "p157-t254"}
+{"controle": "en-tete-repete", "tableau": "p157-t525"}
+{"controle": "en-tete-repete", "tableau": "p158-t255"}
+{"controle": "en-tete-repete", "tableau": "p158-t464"}
+{"controle": "en-tete-repete", "tableau": "p159-t377"}
+{"controle": "en-tete-repete", "tableau": "p162-t342"}
+{"controle": "en-tete-repete", "tableau": "p164-t221"}
+{"controle": "en-tete-repete", "tableau": "p175-t310"}
+{"controle": "en-tete-repete", "tableau": "p175-t501"}
+{"controle": "en-tete-repete", "tableau": "p192-t254"}
+{"controle": "en-tete-repete", "tableau": "p193-t254"}
+{"controle": "en-tete-repete", "tableau": "p194-t255"}
+{"controle": "en-tete-repete", "tableau": "p195-t254"}
+{"controle": "en-tete-repete", "tableau": "p196-t377"}
+{"controle": "en-tete-repete", "tableau": "p206-t563"}
+{"controle": "en-tete-repete", "tableau": "p211-t474"}
+{"controle": "en-tete-repete", "tableau": "p228-t310"}
+{"controle": "en-tete-repete", "tableau": "p228-t501"}
+{"controle": "en-tete-repete", "tableau": "p230-t623"}
+{"controle": "en-tete-repete", "tableau": "p231-t131"}
+{"controle": "en-tete-repete", "tableau": "p231-t336"}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "plusieurs-montants", "tableau": "p072-t220"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p213-t170"}

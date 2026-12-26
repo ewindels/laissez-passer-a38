@@ -1,29 +1,24 @@
-{"cellule": "77 77", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "091431d18a367d98", "ligne": 6256, "tableau": "p165-t302"}
-{"cellule": "76 76", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "2542d50ebfc3fd2c", "ligne": 6256, "tableau": "p165-t302"}
-{"cellule": "1 076 1 076", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "450b5ab63ec732e4", "ligne": 3030, "tableau": "p082-t625"}
-{"cellule": "71 71", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "4a8f85094948820e", "ligne": 6256, "tableau": "p165-t302"}
-{"cellule": "1 053 1 053", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "7d83911034493a4f", "ligne": 3030, "tableau": "p082-t625"}
-{"cellule": "70 70", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "85b8ccc3a8ad3f63", "ligne": 6437, "tableau": "p169-t136"}
-{"cellule": "69 69", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "8ad26fca10e8f294", "ligne": 6437, "tableau": "p169-t136"}
-{"cellule": "59 59", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "a8cca548d40ddd0e", "ligne": 6437, "tableau": "p169-t136"}
-{"cellule": "6 571 6 571", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "bdf2bcc7663f07ff", "ligne": 6142, "tableau": "p162-t357"}
-{"cellule": "6 180 6 180", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "cb75b574ae7db934", "ligne": 6142, "tableau": "p162-t357"}
-{"cellule": "1 090 1 090", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "cf894d0a1a2efdd7", "ligne": 3030, "tableau": "p082-t625"}
-{"cellule": "5 985 5 985", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "e02d7481aec7f03d", "ligne": 6142, "tableau": "p162-t357"}
-{"cellule": "579 325 267 680 551 491", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "099cc94575df0cd8", "ligne": 1379, "tableau": "p042-t136"}
-{"cellule": "03 – Plan d'investissement des compétences 586 243 947 655 242 479", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "1b4fb26002d133f6", "ligne": 1356, "tableau": "p041-t429"}
-{"cellule": "199 892 150 214 136 361", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "24785eea289d9c5f", "ligne": 4142, "tableau": "p110-t376"}
-{"cellule": "› 03.02 – Promotion de l'activité 557 175 403 3 024 003 671 640 064", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "26003ed940fa84f5", "ligne": 4149, "tableau": "p110-t376"}
-{"cellule": "557 175 403 674 664 068", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "3198bdc1694870b0", "ligne": 4149, "tableau": "p110-t376"}
-{"cellule": "199 277 221 166 240 981", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "63cdc171500ee304", "ligne": 4143, "tableau": "p110-t376"}
-{"cellule": "Total des AE consommées 602 811 008 78 639 787 331 798 998 539 3 760 143", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "80388cce311d7414", "ligne": 8409, "tableau": "p225-t189"}
-{"cellule": "› 03.02 – Promotion de l'activité 577 467 803 1 728 891 672 224 365", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "940b93583cbd660b", "ligne": 4121, "tableau": "p109-t621"}
-{"cellule": "399 169 371 380 377 343", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "951aa175f734a16c", "ligne": 4141, "tableau": "p110-t376"}
-{"cellule": "› 02.01 – Insertion dans l'emploi au moyen de contrats aidés 45 052 928 429 905 891 3 000 000 43 426 567 -93 607 994 3 210 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "a760341b34a80a58", "ligne": 1354, "tableau": "p041-t429"}
-{"cellule": "› 02.01 – Insertion dans l'emploi au moyen de contrats aidés 45 052 928 600 456 446 3 000 000 43 426 567 525 382 405 3 210 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "b18878df8f5c5f84", "ligne": 1377, "tableau": "p042-t136"}
-{"cellule": "01 – Anticipation et accompagnement des conséquences des mutations 18 000 399 151 371 économiques sur l'emploi 2 586 576 377 790 767", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "b5c48798a6a7198b", "ligne": 4141, "tableau": "p110-t376"}
-{"cellule": "03 – Plan d'investissement des compétences 579 325 267 680 551 491", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "b5cc96c2cdd62f0f", "ligne": 1379, "tableau": "p042-t136"}
-{"cellule": "› 01.01 – Développement de l'emploi en TPE-PME 199 892 150 2 461 748 211 674 613", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "d807c53a475f6372", "ligne": 4142, "tableau": "p110-t376"}
-{"cellule": "648 509 374 572 018 972", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "f1f39e3f1de37c56", "ligne": 1377, "tableau": "p042-t136"}
-{"cellule": "586 243 947 655 242 479", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "f3400b6c3c2f3e66", "ligne": 1356, "tableau": "p041-t429"}
-{"cellule": "577 467 803 673 953 256", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2020-rap-travail-et-emploi", "documents": ["plr-2020-rap-travail-et-emploi"], "id": "f62458e1fc497b6b", "ligne": 4121, "tableau": "p109-t621"}
+{"controle": "en-tete-repete", "tableau": "p080-t205"}
+{"controle": "en-tete-repete", "tableau": "p080-t499"}
+{"controle": "en-tete-repete", "tableau": "p086-t538"}
+{"controle": "en-tete-repete", "tableau": "p087-t142"}
+{"controle": "en-tete-repete", "tableau": "p161-t214"}
+{"controle": "en-tete-repete", "tableau": "p161-t508"}
+{"controle": "en-tete-repete", "tableau": "p164-t205"}
+{"controle": "en-tete-repete", "tableau": "p164-t499"}
+{"controle": "en-tete-repete", "tableau": "p167-t291"}
+{"controle": "en-tete-repete", "tableau": "p167-t585"}
+{"controle": "en-tete-repete", "tableau": "p207-t214"}
+{"controle": "en-tete-repete", "tableau": "p207-t508"}
+{"controle": "en-tete-repete", "tableau": "p237-t126"}
+{"controle": "en-tete-repete", "tableau": "p267-t205"}
+{"controle": "en-tete-repete", "tableau": "p267-t499"}
+{"controle": "montant-en-double", "tableau": "p082-t625"}
+{"controle": "montant-en-double", "tableau": "p162-t357"}
+{"controle": "montant-en-double", "tableau": "p165-t302"}
+{"controle": "montant-en-double", "tableau": "p169-t136"}
+{"controle": "plusieurs-montants", "tableau": "p041-t429"}
+{"controle": "plusieurs-montants", "tableau": "p042-t136"}
+{"controle": "plusieurs-montants", "tableau": "p109-t621"}
+{"controle": "plusieurs-montants", "tableau": "p110-t376"}
+{"controle": "plusieurs-montants", "tableau": "p225-t189"}

@@ -1,14 +1,39 @@
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "971177057de34fac", "ligne": 1439, "texte": " la convention additionnelle au  contrat de plan État-Région CPER au titre du développement de la langue et de la culture corses à hauteur de 0,25 M€ ;  la convention portant sur la politique région"}
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "ec3360fa94f78d41", "ligne": 8774, "texte": " 625 000 € vers le programme 175 « Patrimoines » de la mission « Culture », au titre de la mesure ayant institué la gratuité d’accès aux musées nationaux pour les personnels enseignants ;  427 500 €"}
-{"cellule": "37 397 547 37 397 547", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "4d25ea243e34e45f", "ligne": 8031, "tableau": "p227-t542"}
-{"cellule": "7 460 822 879 7 460 822 879", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "55c9562c57f1fa6c", "ligne": 1818, "tableau": "p057-t536"}
-{"cellule": "220 499 910 220 499 910", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "5db20c85b6479d60", "ligne": 12677, "tableau": "p342-t268"}
-{"cellule": "524 004 851 524 004 851", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "6e27079fcfbeb784", "ligne": 6033, "tableau": "p174-t150"}
-{"cellule": "10 437 540 333 10 437 540 333", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "71b027db0238062c", "ligne": 4055, "tableau": "p120-t690"}
-{"cellule": "38 288 237 38 288 237", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "92039cb29420528c", "ligne": 8031, "tableau": "p227-t542"}
-{"cellule": "528 173 471 528 173 471", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "929e19e89fa4da31", "ligne": 6033, "tableau": "p174-t150"}
-{"cellule": "10 407 377 234 10 407 377 234", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "97f45482043e7b80", "ligne": 4055, "tableau": "p120-t690"}
-{"cellule": "431 652 586 431 652 586", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "c241023f7c977270", "ligne": 10027, "tableau": "p280-t553"}
-{"cellule": "418 075 966 418 075 966", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "c416849f837e1c3b", "ligne": 10027, "tableau": "p280-t553"}
-{"cellule": "7 325 631 375 7 325 631 375", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "c50fe44736c1f090", "ligne": 1818, "tableau": "p057-t536"}
-{"cellule": "218 096 243 218 096 243", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-enseignement-scolaire", "documents": ["plf-2016-pap-enseignement-scolaire"], "id": "fe2b67b9a780e8c1", "ligne": 12677, "tableau": "p342-t268"}
+{"controle": "caractere-prive", "page": 244}
+{"controle": "caractere-prive", "page": 50}
+{"controle": "chevron-seul", "tableau": "p034-t513"}
+{"controle": "chevron-seul", "tableau": "p060-t684"}
+{"controle": "chevron-seul", "tableau": "p069-t242"}
+{"controle": "chevron-seul", "tableau": "p069-t685"}
+{"controle": "chevron-seul", "tableau": "p124-t282"}
+{"controle": "chevron-seul", "tableau": "p126-t288"}
+{"controle": "chevron-seul", "tableau": "p128-t552"}
+{"controle": "chevron-seul", "tableau": "p131-t588"}
+{"controle": "chevron-seul", "tableau": "p233-t352"}
+{"controle": "chevron-seul", "tableau": "p234-t435"}
+{"controle": "chevron-seul", "tableau": "p235-t590"}
+{"controle": "chevron-seul", "tableau": "p236-t598"}
+{"controle": "en-tete-repete", "tableau": "p054-t548"}
+{"controle": "en-tete-repete", "tableau": "p117-t375"}
+{"controle": "en-tete-repete", "tableau": "p131-t588"}
+{"controle": "en-tete-repete", "tableau": "p171-t288"}
+{"controle": "en-tete-repete", "tableau": "p224-t497"}
+{"controle": "en-tete-repete", "tableau": "p236-t598"}
+{"controle": "en-tete-repete", "tableau": "p278-t142"}
+{"controle": "en-tete-repete", "tableau": "p282-t182"}
+{"controle": "en-tete-repete", "tableau": "p312-t614"}
+{"controle": "en-tete-repete", "tableau": "p313-t130"}
+{"controle": "en-tete-repete", "tableau": "p316-t168"}
+{"controle": "en-tete-repete", "tableau": "p316-t354"}
+{"controle": "en-tete-repete", "tableau": "p318-t591"}
+{"controle": "en-tete-repete", "tableau": "p319-t130"}
+{"controle": "en-tete-repete", "tableau": "p321-t652"}
+{"controle": "en-tete-repete", "tableau": "p322-t156"}
+{"controle": "en-tete-repete", "tableau": "p325-t334"}
+{"controle": "en-tete-repete", "tableau": "p325-t522"}
+{"controle": "en-tete-repete", "tableau": "p340-t314"}
+{"controle": "montant-en-double", "tableau": "p057-t536"}
+{"controle": "montant-en-double", "tableau": "p120-t690"}
+{"controle": "montant-en-double", "tableau": "p174-t150"}
+{"controle": "montant-en-double", "tableau": "p227-t542"}
+{"controle": "montant-en-double", "tableau": "p280-t553"}
+{"controle": "montant-en-double", "tableau": "p342-t268"}

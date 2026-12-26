@@ -1,5 +1,12 @@
-{"codes": ["U+F0B7"], "controle": "caractere-prive", "doc": "cour-des-comptes-2020-neb-ecologie", "documents": ["cour-des-comptes-2020-neb-ecologie"], "id": "e01a81df5169e31a", "ligne": 1806, "texte": "| 4 | Avant le 30 juin 2021, réaliser pour chacun des fonds sans personnalité juridique gérés par la caisse des dépôts et consignations une évaluation détaillée des coûts et des économies qu’engendrer"}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-ecologie", "documents": ["cour-des-comptes-2020-neb-ecologie"], "id": "518ad93782fb64eb", "ligne": 1539, "page": 72, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-ecologie", "documents": ["cour-des-comptes-2020-neb-ecologie"], "id": "dcf0ed7789c36141", "ligne": 1998, "page": 99, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "cour-des-comptes-2020-neb-ecologie", "documents": ["cour-des-comptes-2020-neb-ecologie"], "id": "e20b641284254801", "ligne": 440, "page": 26, "paragraphes": 5}
-{"cellule": "Programme 174 203 203 203 203 217 217 217 217 181 159 205 205 205", "colonne": 0, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2020-neb-ecologie", "documents": ["cour-des-comptes-2020-neb-ecologie"], "id": "25e7c74ebfd6b970", "ligne": 2192, "tableau": "p108-t181"}
+{"controle": "caractere-prive", "page": 85}
+{"controle": "chevron-seul", "tableau": "p022-t143"}
+{"controle": "chevron-seul", "tableau": "p093-t240"}
+{"controle": "en-tete-repete", "tableau": "p022-t143"}
+{"controle": "en-tete-repete", "tableau": "p036-t410"}
+{"controle": "en-tete-repete", "tableau": "p050-t188"}
+{"controle": "en-tete-repete", "tableau": "p056-t314"}
+{"controle": "en-tete-repete", "tableau": "p093-t240"}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "nombres-isoles", "page": 99}
+{"controle": "plusieurs-montants", "tableau": "p108-t181"}

@@ -1,3 +1,27 @@
-{"codes": ["U+F095"], "controle": "caractere-prive", "doc": "plf-2016-pap-justice", "documents": ["plf-2016-pap-justice"], "id": "71c8397ac66f63ed", "ligne": 5229, "texte": " mise en place d’une mission de veille et d’information ;  renforcement des services et de la formation des agents ;  prise en charge des publics à risque."}
-{"cellule": "139 350 726 139 350 726", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-justice", "documents": ["plf-2016-pap-justice"], "id": "8aabd71176a1733b", "ligne": 5804, "tableau": "p154-t696"}
-{"cellule": "136 761 324 136 761 324", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-justice", "documents": ["plf-2016-pap-justice"], "id": "fb2648242e62021a", "ligne": 5804, "tableau": "p154-t696"}
+{"controle": "caractere-prive", "page": 139}
+{"controle": "en-tete-repete", "tableau": "p049-t224"}
+{"controle": "en-tete-repete", "tableau": "p052-t143"}
+{"controle": "en-tete-repete", "tableau": "p052-t358"}
+{"controle": "en-tete-repete", "tableau": "p054-t288"}
+{"controle": "en-tete-repete", "tableau": "p058-t375"}
+{"controle": "en-tete-repete", "tableau": "p077-t379"}
+{"controle": "en-tete-repete", "tableau": "p077-t566"}
+{"controle": "en-tete-repete", "tableau": "p106-t336"}
+{"controle": "en-tete-repete", "tableau": "p107-t288"}
+{"controle": "en-tete-repete", "tableau": "p112-t640"}
+{"controle": "en-tete-repete", "tableau": "p134-t313"}
+{"controle": "en-tete-repete", "tableau": "p134-t500"}
+{"controle": "en-tete-repete", "tableau": "p152-t546"}
+{"controle": "en-tete-repete", "tableau": "p153-t288"}
+{"controle": "en-tete-repete", "tableau": "p155-t484"}
+{"controle": "en-tete-repete", "tableau": "p184-t147"}
+{"controle": "en-tete-repete", "tableau": "p210-t114"}
+{"controle": "en-tete-repete", "tableau": "p211-t142"}
+{"controle": "en-tete-repete", "tableau": "p219-t182"}
+{"controle": "en-tete-repete", "tableau": "p239-t168"}
+{"controle": "en-tete-repete", "tableau": "p239-t354"}
+{"controle": "en-tete-repete", "tableau": "p242-t430"}
+{"controle": "en-tete-repete", "tableau": "p242-t618"}
+{"controle": "en-tete-repete", "tableau": "p244-t322"}
+{"controle": "en-tete-repete", "tableau": "p244-t508"}
+{"controle": "montant-en-double", "tableau": "p154-t696"}

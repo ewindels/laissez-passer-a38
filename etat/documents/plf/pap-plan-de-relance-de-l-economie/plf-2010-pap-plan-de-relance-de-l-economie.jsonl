@@ -1,6 +1,28 @@
-{"cellule": "1 400 000 000 1 400 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-plan-de-relance-de-l-economie", "documents": ["plf-2010-pap-plan-de-relance-de-l-economie"], "id": "24cf8b589a32675f", "ligne": 1847, "tableau": "p069-t160"}
-{"cellule": "1 400 000 000 1 400 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2010-pap-plan-de-relance-de-l-economie", "documents": ["plf-2010-pap-plan-de-relance-de-l-economie"], "id": "4b40ebc878fb162f", "ligne": 1847, "tableau": "p069-t160"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-plan-de-relance-de-l-economie", "documents": ["plf-2010-pap-plan-de-relance-de-l-economie"], "id": "df70298fde522176", "ligne": 2676, "tableau": "p096-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-plan-de-relance-de-l-economie", "documents": ["plf-2010-pap-plan-de-relance-de-l-economie"], "id": "0f1beae035f7d211", "ligne": 221, "texte": "### PROGRAMME EXCEPTIONNEL D’INVESTISSEMENT PUBLIC MINISTRE CONCERNÉ : PATRICK DEVEDJIAN, MINISTRE AUPRÈS DU PREMIER MINISTRE, CHARGÉ DE LA MISE EN ŒUVRE DU PLAN DE RELANCE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-plan-de-relance-de-l-economie", "documents": ["plf-2010-pap-plan-de-relance-de-l-economie"], "id": "5fff07740002e8f9", "ligne": 1230, "texte": "### SOUTIEN EXCEPTIONNEL À L’ACTIVITÉ ÉCONOMIQUE ET À L’EMPLOI MINISTRE CONCERNÉ : PATRICK DEVEDJIAN, MINISTRE AUPRÈS DU PREMIER MINISTRE, CHARGÉ DE LA MISE EN ŒUVRE DU PLAN DE RELANCE"}
-{"controle": "titre-ministre-colle", "doc": "plf-2010-pap-plan-de-relance-de-l-economie", "documents": ["plf-2010-pap-plan-de-relance-de-l-economie"], "id": "e0161251a3106f93", "ligne": 2129, "texte": "### EFFORT EXCEPTIONNEL EN FAVEUR DU LOGEMENT ET DE LA SOLIDARITÉ MINISTRE CONCERNÉ : PATRICK DEVEDJIAN, MINISTRE AUPRÈS DU PREMIER MINISTRE, CHARGÉ DE LA MISE EN ŒUVRE DU PLAN DE RELANCE"}
+{"controle": "chevron-seul", "tableau": "p086-t342"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p018-t254"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t254"}
+{"controle": "en-tete-repete", "tableau": "p027-t236"}
+{"controle": "en-tete-repete", "tableau": "p040-t221"}
+{"controle": "en-tete-repete", "tableau": "p052-t254"}
+{"controle": "en-tete-repete", "tableau": "p052-t503"}
+{"controle": "en-tete-repete", "tableau": "p053-t255"}
+{"controle": "en-tete-repete", "tableau": "p053-t504"}
+{"controle": "en-tete-repete", "tableau": "p055-t236"}
+{"controle": "en-tete-repete", "tableau": "p060-t373"}
+{"controle": "en-tete-repete", "tableau": "p065-t221"}
+{"controle": "en-tete-repete", "tableau": "p066-t126"}
+{"controle": "en-tete-repete", "tableau": "p083-t254"}
+{"controle": "en-tete-repete", "tableau": "p083-t495"}
+{"controle": "en-tete-repete", "tableau": "p084-t255"}
+{"controle": "en-tete-repete", "tableau": "p084-t496"}
+{"controle": "en-tete-repete", "tableau": "p086-t342"}
+{"controle": "en-tete-repete", "tableau": "p087-t236"}
+{"controle": "en-tete-repete", "tableau": "p095-t221"}
+{"controle": "montant-en-double", "tableau": "p069-t160"}
+{"controle": "suivi-cp-en-grille", "tableau": "p096-t173"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 49}
+{"controle": "titre-ministre-colle", "page": 79}

@@ -1,5 +1,48 @@
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-cohesion-des-territoires", "documents": ["plf-2008-pap-cohesion-des-territoires"], "id": "1555a9ee49f0f416", "ligne": 3930, "page": 142, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-cohesion-des-territoires", "documents": ["plf-2008-pap-cohesion-des-territoires"], "id": "5af0ecb9430f7976", "ligne": 4210, "page": 149, "paragraphes": 7}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-cohesion-des-territoires", "documents": ["plf-2008-pap-cohesion-des-territoires"], "id": "3ae8e95a377d95d9", "ligne": 1604, "tableau": "p066-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-cohesion-des-territoires", "documents": ["plf-2008-pap-cohesion-des-territoires"], "id": "9ba75355fb4b2c24", "ligne": 644, "tableau": "p030-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-cohesion-des-territoires", "documents": ["plf-2008-pap-cohesion-des-territoires"], "id": "dcbfd32e59d8ed90", "ligne": 4008, "tableau": "p143-t173"}
+{"controle": "chevron-seul", "tableau": "p065-t298"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p014-t254"}
+{"controle": "en-tete-repete", "tableau": "p014-t400"}
+{"controle": "en-tete-repete", "tableau": "p015-t255"}
+{"controle": "en-tete-repete", "tableau": "p015-t401"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t401"}
+{"controle": "en-tete-repete", "tableau": "p018-t321"}
+{"controle": "en-tete-repete", "tableau": "p019-t236"}
+{"controle": "en-tete-repete", "tableau": "p029-t221"}
+{"controle": "en-tete-repete", "tableau": "p046-t254"}
+{"controle": "en-tete-repete", "tableau": "p046-t413"}
+{"controle": "en-tete-repete", "tableau": "p047-t255"}
+{"controle": "en-tete-repete", "tableau": "p047-t413"}
+{"controle": "en-tete-repete", "tableau": "p048-t255"}
+{"controle": "en-tete-repete", "tableau": "p048-t413"}
+{"controle": "en-tete-repete", "tableau": "p050-t321"}
+{"controle": "en-tete-repete", "tableau": "p051-t143"}
+{"controle": "en-tete-repete", "tableau": "p052-t236"}
+{"controle": "en-tete-repete", "tableau": "p064-t221"}
+{"controle": "en-tete-repete", "tableau": "p065-t298"}
+{"controle": "en-tete-repete", "tableau": "p087-t254"}
+{"controle": "en-tete-repete", "tableau": "p087-t392"}
+{"controle": "en-tete-repete", "tableau": "p088-t255"}
+{"controle": "en-tete-repete", "tableau": "p088-t393"}
+{"controle": "en-tete-repete", "tableau": "p089-t255"}
+{"controle": "en-tete-repete", "tableau": "p089-t393"}
+{"controle": "en-tete-repete", "tableau": "p091-t321"}
+{"controle": "en-tete-repete", "tableau": "p092-t236"}
+{"controle": "en-tete-repete", "tableau": "p101-t221"}
+{"controle": "en-tete-repete", "tableau": "p115-t254"}
+{"controle": "en-tete-repete", "tableau": "p115-t446"}
+{"controle": "en-tete-repete", "tableau": "p116-t255"}
+{"controle": "en-tete-repete", "tableau": "p116-t446"}
+{"controle": "en-tete-repete", "tableau": "p117-t255"}
+{"controle": "en-tete-repete", "tableau": "p117-t446"}
+{"controle": "en-tete-repete", "tableau": "p119-t321"}
+{"controle": "en-tete-repete", "tableau": "p123-t369"}
+{"controle": "en-tete-repete", "tableau": "p124-t236"}
+{"controle": "en-tete-repete", "tableau": "p139-t221"}
+{"controle": "en-tete-repete", "tableau": "p140-t576"}
+{"controle": "nombres-isoles", "page": 142}
+{"controle": "nombres-isoles", "page": 149}
+{"controle": "suivi-cp-en-grille", "tableau": "p030-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p066-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p143-t173"}

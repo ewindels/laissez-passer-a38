@@ -1,2 +1,1 @@
-{"cellule": "179 689 222 179 689 222", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-apprentissage", "documents": ["plf-2017-pap-apprentissage"], "id": "073f1298265bf49f", "ligne": 742, "tableau": "p032-t522"}
-{"cellule": "179 689 222 179 689 222", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-apprentissage", "documents": ["plf-2017-pap-apprentissage"], "id": "a0130463f48ec573", "ligne": 742, "tableau": "p032-t522"}
+{"controle": "montant-en-double", "tableau": "p032-t522"}

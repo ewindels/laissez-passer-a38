@@ -1,7 +1,33 @@
-{"cellule": "Réalisation › Titre 2 Autres titres 73 834 063 246 033 985 76 246 046 482 095 456 290 495 005 55 456 850 1 142 360 293 -9 175 781 48 539 895 32 560 498", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "44d004be960e3c33", "ligne": 15720, "tableau": "p396-t114"}
-{"cellule": "Autres titres 376 709 905 159 830 044 1 767 169 135 682 834 382 631 526", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "6f3a959e6f960ad1", "ligne": 17039, "tableau": "p443-t114"}
-{"cellule": "Réalisation › Total 73 834 063 246 033 985 76 246 046 482 095 456 290 495 005 55 456 850 1 142 360 293 -9 175 781 48 539 895 32 560 498", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "90894f057f7b39fe", "ligne": 15720, "tableau": "p396-t114"}
-{"cellule": "Prévision LFI › Total 102 295 877 162 351 745 241 310 000 2 725 280 400 2 900 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "b26bb6046b587936", "ligne": 15720, "tableau": "p396-t114"}
-{"cellule": "Crédits de paiement › Réalisation 39 522 763 10 104 112 159 428 747", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "b736a252fb4b6101", "ligne": 17792, "tableau": "p467-t114"}
-{"cellule": "Total 376 709 905 159 830 044 1 767 169 135 682 834 382 631 526", "colonne": 6, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "e53a27141f09f9a6", "ligne": 17039, "tableau": "p443-t114"}
-{"cellule": "Prévision LFI › Titre 2 Autres titres 102 295 877 162 351 745 241 310 000 2 725 280 400 2 900 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2019-rap-defense", "documents": ["plr-2019-rap-defense"], "id": "f5459cc13544e0f2", "ligne": 15720, "tableau": "p396-t114"}
+{"controle": "chevron-seul", "tableau": "p032-t408"}
+{"controle": "chevron-seul", "tableau": "p237-t444"}
+{"controle": "chevron-seul", "tableau": "p270-t688"}
+{"controle": "chevron-seul", "tableau": "p376-t328"}
+{"controle": "chevron-seul", "tableau": "p457-t140"}
+{"controle": "en-tete-repete", "tableau": "p007-t327"}
+{"controle": "en-tete-repete", "tableau": "p061-t461"}
+{"controle": "en-tete-repete", "tableau": "p062-t141"}
+{"controle": "en-tete-repete", "tableau": "p065-t558"}
+{"controle": "en-tete-repete", "tableau": "p066-t164"}
+{"controle": "en-tete-repete", "tableau": "p070-t342"}
+{"controle": "en-tete-repete", "tableau": "p070-t635"}
+{"controle": "en-tete-repete", "tableau": "p075-t213"}
+{"controle": "en-tete-repete", "tableau": "p075-t506"}
+{"controle": "en-tete-repete", "tableau": "p080-t252"}
+{"controle": "en-tete-repete", "tableau": "p080-t545"}
+{"controle": "en-tete-repete", "tableau": "p184-t213"}
+{"controle": "en-tete-repete", "tableau": "p184-t506"}
+{"controle": "en-tete-repete", "tableau": "p308-t114"}
+{"controle": "en-tete-repete", "tableau": "p326-t213"}
+{"controle": "en-tete-repete", "tableau": "p326-t506"}
+{"controle": "en-tete-repete", "tableau": "p331-t213"}
+{"controle": "en-tete-repete", "tableau": "p331-t506"}
+{"controle": "en-tete-repete", "tableau": "p336-t213"}
+{"controle": "en-tete-repete", "tableau": "p336-t506"}
+{"controle": "en-tete-repete", "tableau": "p341-t213"}
+{"controle": "en-tete-repete", "tableau": "p341-t506"}
+{"controle": "en-tete-repete", "tableau": "p346-t213"}
+{"controle": "en-tete-repete", "tableau": "p346-t506"}
+{"controle": "en-tete-repete", "tableau": "p376-t138"}
+{"controle": "plusieurs-montants", "tableau": "p396-t114"}
+{"controle": "plusieurs-montants", "tableau": "p443-t114"}
+{"controle": "plusieurs-montants", "tableau": "p467-t114"}

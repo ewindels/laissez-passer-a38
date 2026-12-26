@@ -1,45 +1,73 @@
-{"cellule": "25 899 753 25 899 753", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "0e20e33bc9791823", "ligne": 11013, "tableau": "p296-t358-x292"}
-{"cellule": "28 480 891 28 480 891", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "1af3416f33e65d1f", "ligne": 9322, "tableau": "p252-t358-x292"}
-{"cellule": "37 956 560 37 956 560", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "30c1dd5776bccb1d", "ligne": 11007, "tableau": "p296-t358"}
-{"cellule": "102 252 300 102 252 300", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "3ba5d1bf0043cd99", "ligne": 12088, "tableau": "p329-t358-x309"}
-{"cellule": "109 252 300 109 252 300", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "407a4502b71c4fbd", "ligne": 12088, "tableau": "p329-t358-x309"}
-{"cellule": "-99 821 -99 821", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "457b1a5f82386993", "ligne": 12082, "tableau": "p329-t358"}
-{"cellule": "240 780 811 240 780 811", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "5c88268eaf9a2688", "ligne": 12082, "tableau": "p329-t358"}
-{"cellule": "7 000 000 7 000 000", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "616fb03851f70a6c", "ligne": 12088, "tableau": "p329-t358-x309"}
-{"cellule": "233 719 434 233 719 434", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "78e3f951922464be", "ligne": 12082, "tableau": "p329-t358"}
-{"cellule": "-146 102 -146 102", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "8afff0bdc32bd468", "ligne": 11007, "tableau": "p296-t358"}
-{"cellule": "7 161 198 7 161 198", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "8e74fecec378b77b", "ligne": 12082, "tableau": "p329-t358"}
-{"cellule": "49 095 076 49 095 076", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "dc7da7bc9490bbe3", "ligne": 9316, "tableau": "p252-t358"}
-{"cellule": "-6 239 604 -6 239 604", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "fdaab59a08f1cf83", "ligne": 9316, "tableau": "p252-t358"}
-{"controle": "nombres-isoles", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "4e6cd3540dd83c97", "ligne": 12200, "page": 332, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "cff16e0ea7b9440c", "ligne": 1466, "page": 49, "paragraphes": 3}
-{"cellule": "1 574 604 883 558 726 885", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "026d970b846e1d0b", "ligne": 9316, "tableau": "p252-t358"}
-{"cellule": "1 015 877 998 515 871 413 1 531 749 411 1 015 877 998 517 021 821 1 532 899 819", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "0c32b92181db0488", "ligne": 9213, "tableau": "p249-t214"}
-{"cellule": "118 179 246 46 080 221 164 259 467 118 179 246 37 379 053 155 558 299", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "128296b9a55fe3a7", "ligne": 9203, "tableau": "p249-t214"}
-{"cellule": "120 737 765 23 114 981 143 852 746 120 737 765 24 845 586 145 583 351", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "2994b44a0c187d96", "ligne": 9203, "tableau": "p249-t214"}
-{"cellule": "131 459 793 15 963 115 147 422 908 131 459 793 14 974 258 146 434 051", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "39c6dcdbe66de7b4", "ligne": 9201, "tableau": "p249-t214"}
-{"cellule": "215 559 961 23 567 509 239 127 470 215 559 961 27 757 226 243 317 187", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "4849cc7f3dd1b778", "ligne": 9205, "tableau": "p249-t214"}
-{"cellule": "Exécution retraitée Titre 2 Hors titre 2 Total › Action n° 01 : Surveillance douanière des flux de personnes et de marchandises › 261 214 565 28 587 297 289 801 862 261 214 565 30 586 259 291 800 824 ", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "4e75a42f76ea3703", "ligne": 9199, "tableau": "p249-t214"}
-{"cellule": "287 595 884 287 416 634", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "5c880aba00f9835f", "ligne": 11007, "tableau": "p296-t358"}
-{"cellule": "1 504 418 928 488 540 930", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "5dbadefc420882be", "ligne": 9322, "tableau": "p252-t358-x292"}
-{"cellule": "158 483 259 158 483 259 169 027 189 169 027 189", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "60ccc17e035f86a1", "ligne": 9209, "tableau": "p249-t214"}
-{"cellule": "1 015 877 998 515 871 413 1 531 749 411 1 015 877 998 517 021 821 1 532 899 819", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "6d353491f32b3a3d", "ligne": 9213, "tableau": "p249-t214"}
-{"cellule": "960 001 960 001 962 416 962 416", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "806443c140ef22b3", "ligne": 9201, "tableau": "p249-t214"}
-{"cellule": "249 785 426 249 606 176", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "83e95228f54fe7d7", "ligne": 11007, "tableau": "p296-t358"}
-{"cellule": "1 024 817 119 520 206 643 1 545 023 762 1 024 817 119 518 606 643 1 543 423 762", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "8716a63191d242e6", "ligne": 9213, "tableau": "p249-t214"}
-{"cellule": "78 941 721 330 081 872 409 023 593 78 941 721 330 766 690 409 708 411", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "8f83b2c2c8ae8932", "ligne": 9207, "tableau": "p249-t214"}
-{"cellule": "05 944 345 75 021 513 280 965 858 205 944 345 72 054 151 277 998 496", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "a12846bda7cf4e0f", "ligne": 9209, "tableau": "p249-t214"}
-{"cellule": "205 357 591 205 178 341", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "a2a2c720b66308a5", "ligne": 11013, "tableau": "p296-t358-x292"}
-{"cellule": "132 581 703 19 950 042 152 531 745 132 581 703 18 197 969 150 779 672", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "a682203e72a95606", "ligne": 9201, "tableau": "p249-t214"}
-{"cellule": "90 219 993 344 493 479 434 713 472 90 219 993 344 480 811 434 700 804", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "b992c0686d110ef5", "ligne": 9207, "tableau": "p249-t214"}
-{"cellule": "316 764 586 316 764 586 320 388 575 320 388 575", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "d1108ab7c7773e7e", "ligne": 9207, "tableau": "p249-t214"}
-{"cellule": "209 400 802 67 604 472 277 005 274 209 400 802 72 334 624 281 735 426", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "dd5325f02040f25e", "ligne": 9209, "tableau": "p249-t214"}
-{"cellule": "1 532 899 819 517 021 821", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "dde77915dd735e65", "ligne": 9322, "tableau": "p252-t358-x292"}
-{"cellule": "222 967 174 35 110 340 258 077 514 222 967 174 35 749 529 258 716 703", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "e34ed15e454a69b3", "ligne": 9205, "tableau": "p249-t214"}
-{"cellule": "LFI y. compris. FDC et ADP Titre 2 Hors titre 2 Total › Action n° 01 : Surveillance douanière des flux de personnes et de marchandises › 253 488 049 26 503 215 279 991 264 253 488 049 26 502 308 279 9", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "e77bc2cd7fd26ce5", "ligne": 9199, "tableau": "p249-t214"}
-{"cellule": "179 457 838 179 278 588", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "f8798389f3dc789a", "ligne": 11013, "tableau": "p296-t358-x292"}
-{"cellule": "1 531 749 411 515 871 413", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "fe92efef572f2a9f", "ligne": 9316, "tableau": "p252-t358"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "4baa27290be6fc0f", "ligne": 3785, "tableau": "p111-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "a92a6fd2dd9eb7ec", "ligne": 2138, "tableau": "p067-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "ae29c97675ea89f2", "ligne": 7122, "tableau": "p200-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-gestion-des-finances-publiques", "documents": ["plr-2009-rap-gestion-des-finances-publiques"], "id": "b4998244a6d68364", "ligne": 5087, "tableau": "p148-t184"}
+{"controle": "chevron-seul", "tableau": "p038-t137"}
+{"controle": "chevron-seul", "tableau": "p141-t314"}
+{"controle": "chevron-seul", "tableau": "p193-t223"}
+{"controle": "en-tete-repete", "tableau": "p028-t254"}
+{"controle": "en-tete-repete", "tableau": "p029-t254"}
+{"controle": "en-tete-repete", "tableau": "p030-t255"}
+{"controle": "en-tete-repete", "tableau": "p031-t254"}
+{"controle": "en-tete-repete", "tableau": "p032-t377"}
+{"controle": "en-tete-repete", "tableau": "p037-t342"}
+{"controle": "en-tete-repete", "tableau": "p038-t137"}
+{"controle": "en-tete-repete", "tableau": "p039-t236"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p060-t343"}
+{"controle": "en-tete-repete", "tableau": "p061-t188"}
+{"controle": "en-tete-repete", "tableau": "p062-t672"}
+{"controle": "en-tete-repete", "tableau": "p086-t651"}
+{"controle": "en-tete-repete", "tableau": "p102-t254"}
+{"controle": "en-tete-repete", "tableau": "p103-t254"}
+{"controle": "en-tete-repete", "tableau": "p104-t255"}
+{"controle": "en-tete-repete", "tableau": "p104-t518"}
+{"controle": "en-tete-repete", "tableau": "p105-t377"}
+{"controle": "en-tete-repete", "tableau": "p108-t236"}
+{"controle": "en-tete-repete", "tableau": "p110-t221"}
+{"controle": "en-tete-repete", "tableau": "p126-t255"}
+{"controle": "en-tete-repete", "tableau": "p126-t476"}
+{"controle": "en-tete-repete", "tableau": "p127-t377"}
+{"controle": "en-tete-repete", "tableau": "p131-t236"}
+{"controle": "en-tete-repete", "tableau": "p140-t652"}
+{"controle": "en-tete-repete", "tableau": "p172-t255"}
+{"controle": "en-tete-repete", "tableau": "p172-t492"}
+{"controle": "en-tete-repete", "tableau": "p173-t377"}
+{"controle": "en-tete-repete", "tableau": "p180-t236"}
+{"controle": "en-tete-repete", "tableau": "p192-t576"}
+{"controle": "en-tete-repete", "tableau": "p194-t113"}
+{"controle": "en-tete-repete", "tableau": "p226-t254"}
+{"controle": "en-tete-repete", "tableau": "p227-t254"}
+{"controle": "en-tete-repete", "tableau": "p228-t255"}
+{"controle": "en-tete-repete", "tableau": "p228-t527"}
+{"controle": "en-tete-repete", "tableau": "p229-t377"}
+{"controle": "en-tete-repete", "tableau": "p234-t236"}
+{"controle": "en-tete-repete", "tableau": "p243-t135"}
+{"controle": "en-tete-repete", "tableau": "p243-t527"}
+{"controle": "en-tete-repete", "tableau": "p244-t601"}
+{"controle": "en-tete-repete", "tableau": "p248-t305"}
+{"controle": "en-tete-repete", "tableau": "p260-t170"}
+{"controle": "en-tete-repete", "tableau": "p281-t255"}
+{"controle": "en-tete-repete", "tableau": "p281-t418"}
+{"controle": "en-tete-repete", "tableau": "p282-t377"}
+{"controle": "en-tete-repete", "tableau": "p286-t236"}
+{"controle": "en-tete-repete", "tableau": "p305-t505"}
+{"controle": "en-tete-repete", "tableau": "p305-t678"}
+{"controle": "en-tete-repete", "tableau": "p308-t155"}
+{"controle": "en-tete-repete", "tableau": "p308-t328"}
+{"controle": "en-tete-repete", "tableau": "p318-t377"}
+{"controle": "en-tete-repete", "tableau": "p321-t236"}
+{"controle": "en-tete-repete", "tableau": "p330-t512"}
+{"controle": "montant-en-double", "tableau": "p252-t358"}
+{"controle": "montant-en-double", "tableau": "p252-t358-x292"}
+{"controle": "montant-en-double", "tableau": "p296-t358"}
+{"controle": "montant-en-double", "tableau": "p296-t358-x292"}
+{"controle": "montant-en-double", "tableau": "p329-t358"}
+{"controle": "montant-en-double", "tableau": "p329-t358-x309"}
+{"controle": "nombres-isoles", "page": 332}
+{"controle": "nombres-isoles", "page": 49}
+{"controle": "plusieurs-montants", "tableau": "p249-t214"}
+{"controle": "plusieurs-montants", "tableau": "p252-t358"}
+{"controle": "plusieurs-montants", "tableau": "p252-t358-x292"}
+{"controle": "plusieurs-montants", "tableau": "p296-t358"}
+{"controle": "plusieurs-montants", "tableau": "p296-t358-x292"}
+{"controle": "suivi-cp-en-grille", "tableau": "p067-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p111-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p148-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p200-t184"}

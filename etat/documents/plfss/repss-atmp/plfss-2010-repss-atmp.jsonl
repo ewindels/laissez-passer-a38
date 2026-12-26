@@ -1,17 +1,21 @@
-{"cellule": "13,5% 13,5%", "colonne": 1, "controle": "montant-en-double", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "d7c35c0b6ef53dc8", "ligne": 1268, "tableau": "p040-t192"}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "05cf2b6604dfd6ad", "ligne": 258, "page": 12, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "0bc386055b25e882", "ligne": 684, "page": 24, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "1d8688ff0506f539", "ligne": 50, "page": 4, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "1fc0e396017ecc2d", "ligne": 356, "page": 15, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "2cfbc8165c3c3695", "ligne": 771, "page": 26, "paragraphes": 18}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "30f115f47c4b2691", "ligne": 851, "page": 28, "paragraphes": 42}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "37dee270c3b25f72", "ligne": 590, "page": 22, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "38673e96424fb20b", "ligne": 1004, "page": 29, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "38c5b3d9eec84969", "ligne": 822, "page": 27, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "42fc090d1c38c0a1", "ligne": 490, "page": 20, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "4b9d7670819a3a00", "ligne": 1311, "page": 42, "paragraphes": 17}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "7359b057b0797f82", "ligne": 1128, "page": 34, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "951bdef54ce5c87b", "ligne": 320, "page": 14, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "cd7a318aedb2d768", "ligne": 426, "page": 18, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "ded8e7dce61b680d", "ligne": 1259, "page": 40, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plfss-2010-repss-atmp", "documents": ["plfss-2010-repss-atmp"], "id": "f46f367142020e37", "ligne": 1198, "page": 38, "paragraphes": 4}
+{"controle": "chevron-seul", "tableau": "p062-t342"}
+{"controle": "chevron-seul", "tableau": "p064-t362"}
+{"controle": "en-tete-repete", "tableau": "p062-t460"}
+{"controle": "en-tete-repete", "tableau": "p064-t480"}
+{"controle": "montant-en-double", "tableau": "p040-t192"}
+{"controle": "nombres-isoles", "page": 12}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 15}
+{"controle": "nombres-isoles", "page": 18}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 24}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "nombres-isoles", "page": 27}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 29}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 40}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 4}

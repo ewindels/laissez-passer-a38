@@ -1,1 +1,13 @@
-{"cellule": "15 173 064 058 411 674 397 240 206 876 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-pap-recherche", "documents": ["plf-2026-pap-recherche"], "id": "6d69353c5f31c53d", "ligne": 2798, "tableau": "p078-t307"}
+{"controle": "chevron-seul", "tableau": "p078-t307"}
+{"controle": "chevron-seul", "tableau": "p366-t503"}
+{"controle": "chevron-seul", "tableau": "p372-t154"}
+{"controle": "chevron-seul", "tableau": "p373-t606"}
+{"controle": "en-tete-repete", "tableau": "p066-t401"}
+{"controle": "en-tete-repete", "tableau": "p072-t196"}
+{"controle": "en-tete-repete", "tableau": "p135-t401"}
+{"controle": "en-tete-repete", "tableau": "p136-t142"}
+{"controle": "en-tete-repete", "tableau": "p182-t401"}
+{"controle": "en-tete-repete", "tableau": "p342-t401"}
+{"controle": "en-tete-repete", "tableau": "p386-t401"}
+{"controle": "en-tete-repete", "tableau": "p386-t556"}
+{"controle": "plusieurs-montants", "tableau": "p078-t307"}

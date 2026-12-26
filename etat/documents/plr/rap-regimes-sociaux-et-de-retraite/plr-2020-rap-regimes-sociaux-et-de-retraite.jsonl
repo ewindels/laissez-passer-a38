@@ -1,4 +1,6 @@
-{"cellule": "Total des CP consommés 10 674 026 814 923 574", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2020-rap-regimes-sociaux-et-de-retraite"], "id": "6aba964fad550fa2", "ligne": 1252, "tableau": "p036-t337"}
-{"cellule": "Total des CP prévus en LFI 10 674 026 805 023 574", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2020-rap-regimes-sociaux-et-de-retraite"], "id": "8f088d2bc877faa9", "ligne": 1251, "tableau": "p036-t337"}
-{"cellule": "Total des AE consommées 10 674 026 814 923 574", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2020-rap-regimes-sociaux-et-de-retraite"], "id": "afda9d33fc65ab0c", "ligne": 1239, "tableau": "p036-t189"}
-{"cellule": "Total des AE prévues en LFI 10 674 026 805 023 574", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2020-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2020-rap-regimes-sociaux-et-de-retraite"], "id": "c7bcde4648b6708b", "ligne": 1238, "tableau": "p036-t189"}
+{"controle": "en-tete-repete", "tableau": "p028-t114"}
+{"controle": "en-tete-repete", "tableau": "p029-t498"}
+{"controle": "en-tete-repete", "tableau": "p045-t405"}
+{"controle": "en-tete-repete", "tableau": "p046-t142"}
+{"controle": "plusieurs-montants", "tableau": "p036-t189"}
+{"controle": "plusieurs-montants", "tableau": "p036-t337"}

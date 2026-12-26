@@ -1,2 +1,12 @@
-{"cellule": "815 213 193 815 213 193", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2017-pap-sante", "documents": ["plf-2017-pap-sante"], "id": "03ae7327f7eeae2d", "ligne": 3488, "tableau": "p104-t492"}
-{"cellule": "815 213 193 815 213 193", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2017-pap-sante", "documents": ["plf-2017-pap-sante"], "id": "7200cc065c3d6601", "ligne": 3488, "tableau": "p104-t492"}
+{"controle": "chevron-seul", "tableau": "p067-t208"}
+{"controle": "en-tete-repete", "tableau": "p065-t599"}
+{"controle": "en-tete-repete", "tableau": "p066-t130"}
+{"controle": "en-tete-repete", "tableau": "p072-t591"}
+{"controle": "en-tete-repete", "tableau": "p073-t130"}
+{"controle": "en-tete-repete", "tableau": "p078-t168"}
+{"controle": "en-tete-repete", "tableau": "p078-t373"}
+{"controle": "en-tete-repete", "tableau": "p083-t254"}
+{"controle": "en-tete-repete", "tableau": "p083-t459"}
+{"controle": "en-tete-repete", "tableau": "p088-t168"}
+{"controle": "en-tete-repete", "tableau": "p088-t373"}
+{"controle": "montant-en-double", "tableau": "p104-t492"}

@@ -1,8 +1,33 @@
-{"cellule": "20 20", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "3ecc6249813a3048", "ligne": 2115, "tableau": "p062-t184"}
-{"cellule": "20 20", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "fc063dd927b9ec63", "ligne": 2117, "tableau": "p062-t184"}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "77d0516a5c143db7", "ligne": 4351, "page": 124, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "9662a78bd42c032b", "ligne": 4551, "page": 128, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "b6e099b0d11b7ce3", "ligne": 1636, "page": 47, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "fced6683ab578530", "ligne": 1559, "page": 45, "paragraphes": 6}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "d1719aa6b55aff27", "ligne": 3294, "tableau": "p095-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-outre-mer", "documents": ["plr-2013-rap-outre-mer"], "id": "9ce93bef99f92261", "ligne": 2446, "texte": "### CONDITIONS DE VIE OUTRE-MER MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : VICTORIN LUREL, MINISTRE DES OUTRE-MER"}
+{"controle": "chevron-seul", "tableau": "p027-t342"}
+{"controle": "chevron-seul", "tableau": "p030-t176"}
+{"controle": "chevron-seul", "tableau": "p031-t194"}
+{"controle": "chevron-seul", "tableau": "p032-t114"}
+{"controle": "chevron-seul", "tableau": "p033-t153"}
+{"controle": "chevron-seul", "tableau": "p064-t447"}
+{"controle": "chevron-seul", "tableau": "p087-t256"}
+{"controle": "chevron-seul", "tableau": "p089-t221"}
+{"controle": "chevron-seul", "tableau": "p091-t250"}
+{"controle": "chevron-seul", "tableau": "p093-t114"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p022-t422"}
+{"controle": "en-tete-repete", "tableau": "p023-t377"}
+{"controle": "en-tete-repete", "tableau": "p027-t342"}
+{"controle": "en-tete-repete", "tableau": "p031-t194"}
+{"controle": "en-tete-repete", "tableau": "p035-t499"}
+{"controle": "en-tete-repete", "tableau": "p035-t659"}
+{"controle": "en-tete-repete", "tableau": "p060-t114"}
+{"controle": "en-tete-repete", "tableau": "p065-t155"}
+{"controle": "en-tete-repete", "tableau": "p065-t346"}
+{"controle": "en-tete-repete", "tableau": "p082-t255"}
+{"controle": "en-tete-repete", "tableau": "p082-t534"}
+{"controle": "en-tete-repete", "tableau": "p083-t377"}
+{"controle": "en-tete-repete", "tableau": "p087-t256"}
+{"controle": "en-tete-repete", "tableau": "p089-t221"}
+{"controle": "en-tete-repete", "tableau": "p093-t114"}
+{"controle": "montant-en-double", "tableau": "p062-t184"}
+{"controle": "nombres-isoles", "page": 124}
+{"controle": "nombres-isoles", "page": 128}
+{"controle": "nombres-isoles", "page": 45}
+{"controle": "nombres-isoles", "page": 47}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p095-t170"}
+{"controle": "titre-ministre-colle", "page": 71}

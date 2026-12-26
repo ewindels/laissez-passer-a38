@@ -1,7 +1,56 @@
-{"cellule": "25 25", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "2bfffa9838015140", "ligne": 4001, "tableau": "p123-t431"}
-{"cellule": "29 29", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "814d524a19224750", "ligne": 4001, "tableau": "p123-t431"}
-{"cellule": "30 30", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "e285be292514adae", "ligne": 4001, "tableau": "p123-t431"}
-{"controle": "nombres-isoles", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "66c6139f7ee1c164", "ligne": 401, "page": 18, "paragraphes": 3}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "16961d44af089663", "ligne": 5956, "texte": "#### CONDUITE ET PILOTAGE DES POLITIQUES DE L’ÉGALITÉ DES TERRITOIRES, DU LOGEMENT ET DE LA VILLE MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "58773b69526b25cb", "ligne": 1331, "texte": "#### AIDE À L’ACCÈS AU LOGEMENT MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-cohesion-des-territoires", "documents": ["plf-2013-pap-cohesion-des-territoires"], "id": "6e6541d915d3df10", "ligne": 311, "texte": "#### PRÉVENTION DE L’EXCLUSION ET INSERTION DES PERSONNES VULNÉRABLES MINISTRE CONCERNÉ : CÉCILE DUFLOT, MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET DU LOGEMENT"}
+{"controle": "chevron-seul", "tableau": "p026-t137"}
+{"controle": "chevron-seul", "tableau": "p060-t248"}
+{"controle": "chevron-seul", "tableau": "p088-t342"}
+{"controle": "chevron-seul", "tableau": "p094-t384"}
+{"controle": "chevron-seul", "tableau": "p143-t342"}
+{"controle": "chevron-seul", "tableau": "p144-t137"}
+{"controle": "chevron-seul", "tableau": "p189-t150"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p022-t254"}
+{"controle": "en-tete-repete", "tableau": "p022-t426"}
+{"controle": "en-tete-repete", "tableau": "p023-t255"}
+{"controle": "en-tete-repete", "tableau": "p023-t438"}
+{"controle": "en-tete-repete", "tableau": "p025-t342"}
+{"controle": "en-tete-repete", "tableau": "p025-t514"}
+{"controle": "en-tete-repete", "tableau": "p026-t137"}
+{"controle": "en-tete-repete", "tableau": "p028-t221"}
+{"controle": "en-tete-repete", "tableau": "p053-t254"}
+{"controle": "en-tete-repete", "tableau": "p053-t413"}
+{"controle": "en-tete-repete", "tableau": "p054-t255"}
+{"controle": "en-tete-repete", "tableau": "p054-t413"}
+{"controle": "en-tete-repete", "tableau": "p056-t310"}
+{"controle": "en-tete-repete", "tableau": "p056-t549"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p058-t170"}
+{"controle": "en-tete-repete", "tableau": "p085-t254"}
+{"controle": "en-tete-repete", "tableau": "p085-t471"}
+{"controle": "en-tete-repete", "tableau": "p086-t255"}
+{"controle": "en-tete-repete", "tableau": "p086-t478"}
+{"controle": "en-tete-repete", "tableau": "p088-t342"}
+{"controle": "en-tete-repete", "tableau": "p094-t137"}
+{"controle": "en-tete-repete", "tableau": "p094-t384"}
+{"controle": "en-tete-repete", "tableau": "p095-t221"}
+{"controle": "en-tete-repete", "tableau": "p120-t155"}
+{"controle": "en-tete-repete", "tableau": "p120-t345"}
+{"controle": "en-tete-repete", "tableau": "p122-t633"}
+{"controle": "en-tete-repete", "tableau": "p123-t144"}
+{"controle": "en-tete-repete", "tableau": "p124-t474"}
+{"controle": "en-tete-repete", "tableau": "p124-t664"}
+{"controle": "en-tete-repete", "tableau": "p140-t254"}
+{"controle": "en-tete-repete", "tableau": "p140-t442"}
+{"controle": "en-tete-repete", "tableau": "p141-t255"}
+{"controle": "en-tete-repete", "tableau": "p141-t454"}
+{"controle": "en-tete-repete", "tableau": "p143-t342"}
+{"controle": "en-tete-repete", "tableau": "p144-t137"}
+{"controle": "en-tete-repete", "tableau": "p146-t221"}
+{"controle": "en-tete-repete", "tableau": "p171-t446"}
+{"controle": "en-tete-repete", "tableau": "p171-t636"}
+{"controle": "en-tete-repete", "tableau": "p174-t588"}
+{"controle": "en-tete-repete", "tableau": "p175-t131"}
+{"controle": "en-tete-repete", "tableau": "p186-t221"}
+{"controle": "en-tete-repete", "tableau": "p188-t715"}
+{"controle": "montant-en-double", "tableau": "p123-t431"}
+{"controle": "nombres-isoles", "page": 18}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 181}
+{"controle": "titre-ministre-colle", "page": 47}

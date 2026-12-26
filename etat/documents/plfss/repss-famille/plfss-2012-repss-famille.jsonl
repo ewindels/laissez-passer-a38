@@ -1,7 +1,17 @@
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "1a396656eff8fd63", "ligne": 1249, "page": 71, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "35eba4c992ec0d5d", "ligne": 431, "page": 20, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "3e2326cb514e56ce", "ligne": 339, "page": 16, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "d7c31f1187b43305", "ligne": 66, "page": 4, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "ff5b692aa7265f11", "ligne": 243, "page": 14, "paragraphes": 17}
-{"cellule": "184 500 233 300 256 500", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "2207802aa92705c5", "ligne": 586, "tableau": "p030-t546"}
-{"cellule": "246 100 297 700 319 100", "colonne": 1, "controle": "plusieurs-montants", "doc": "plfss-2012-repss-famille", "documents": ["plfss-2012-repss-famille"], "id": "d9fe73508d784d5c", "ligne": 588, "tableau": "p030-t546"}
+{"controle": "chevron-seul", "tableau": "p010-t206"}
+{"controle": "chevron-seul", "tableau": "p012-t071"}
+{"controle": "chevron-seul", "tableau": "p036-t174"}
+{"controle": "chevron-seul", "tableau": "p067-t264"}
+{"controle": "chevron-seul", "tableau": "p069-t160"}
+{"controle": "chevron-seul", "tableau": "p072-t250"}
+{"controle": "chevron-seul", "tableau": "p074-t274"}
+{"controle": "en-tete-repete", "tableau": "p018-t147"}
+{"controle": "en-tete-repete", "tableau": "p021-t286"}
+{"controle": "en-tete-repete", "tableau": "p046-t234"}
+{"controle": "en-tete-repete", "tableau": "p067-t264"}
+{"controle": "nombres-isoles", "page": 14}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 20}
+{"controle": "nombres-isoles", "page": 4}
+{"controle": "nombres-isoles", "page": 71}
+{"controle": "plusieurs-montants", "tableau": "p030-t546"}

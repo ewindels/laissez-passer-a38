@@ -1,7 +1,31 @@
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "243c19b6f82f45ba", "ligne": 2010, "page": 63, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "6c5e05d3ad6ef99b", "ligne": 3143, "page": 97, "paragraphes": 22}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "6d93b779cb63542d", "ligne": 974, "page": 34, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "98f0bf8e648fceba", "ligne": 905, "page": 33, "paragraphes": 7}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "5d4e63b9151659c9", "ligne": 3449, "tableau": "p102-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "7e6f5b1672167bdb", "ligne": 2256, "tableau": "p070-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2010-pap-administration-generale-et-territoriale-de-l-etat"], "id": "f84e1d64cbf4842d", "ligne": 1251, "tableau": "p039-t173"}
+{"controle": "chevron-seul", "tableau": "p098-t512"}
+{"controle": "chevron-seul", "tableau": "p099-t443"}
+{"controle": "chevron-seul", "tableau": "p109-t139"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p021-t236"}
+{"controle": "en-tete-repete", "tableau": "p032-t221"}
+{"controle": "en-tete-repete", "tableau": "p035-t200"}
+{"controle": "en-tete-repete", "tableau": "p049-t577"}
+{"controle": "en-tete-repete", "tableau": "p050-t131"}
+{"controle": "en-tete-repete", "tableau": "p057-t254"}
+{"controle": "en-tete-repete", "tableau": "p057-t438"}
+{"controle": "en-tete-repete", "tableau": "p058-t255"}
+{"controle": "en-tete-repete", "tableau": "p058-t438"}
+{"controle": "en-tete-repete", "tableau": "p060-t236"}
+{"controle": "en-tete-repete", "tableau": "p067-t221"}
+{"controle": "en-tete-repete", "tableau": "p068-t461"}
+{"controle": "en-tete-repete", "tableau": "p084-t254"}
+{"controle": "en-tete-repete", "tableau": "p084-t450"}
+{"controle": "en-tete-repete", "tableau": "p085-t255"}
+{"controle": "en-tete-repete", "tableau": "p085-t451"}
+{"controle": "en-tete-repete", "tableau": "p087-t236"}
+{"controle": "en-tete-repete", "tableau": "p095-t221"}
+{"controle": "en-tete-repete", "tableau": "p096-t635"}
+{"controle": "en-tete-repete", "tableau": "p099-t443"}
+{"controle": "nombres-isoles", "page": 33}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 63}
+{"controle": "nombres-isoles", "page": 97}
+{"controle": "suivi-cp-en-grille", "tableau": "p039-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p070-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p102-t173"}

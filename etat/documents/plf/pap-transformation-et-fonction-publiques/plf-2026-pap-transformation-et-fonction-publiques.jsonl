@@ -1,2 +1,11 @@
-{"cellule": "14 210 14 210", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-transformation-et-fonction-publiques", "documents": ["plf-2026-pap-transformation-et-fonction-publiques"], "id": "1122ccf7ecf81685", "ligne": 1868, "tableau": "p060-t323"}
-{"cellule": "14 210 14 210", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-transformation-et-fonction-publiques", "documents": ["plf-2026-pap-transformation-et-fonction-publiques"], "id": "83c6b2edd45fe622", "ligne": 1868, "tableau": "p060-t323"}
+{"controle": "en-tete-repete", "tableau": "p025-t200"}
+{"controle": "en-tete-repete", "tableau": "p026-t359"}
+{"controle": "en-tete-repete", "tableau": "p041-t213"}
+{"controle": "en-tete-repete", "tableau": "p042-t172"}
+{"controle": "en-tete-repete", "tableau": "p043-t172"}
+{"controle": "en-tete-repete", "tableau": "p063-t200"}
+{"controle": "en-tete-repete", "tableau": "p068-t594"}
+{"controle": "en-tete-repete", "tableau": "p087-t360"}
+{"controle": "en-tete-repete", "tableau": "p090-t200"}
+{"controle": "en-tete-repete", "tableau": "p090-t553"}
+{"controle": "montant-en-double", "tableau": "p060-t323"}

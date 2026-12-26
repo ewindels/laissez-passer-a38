@@ -1,6 +1,7 @@
-{"cellule": "1 001 1 001", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2023-rap-immigration-asile-et-integration", "documents": ["plr-2023-rap-immigration-asile-et-integration"], "id": "38a652d5825e5777", "ligne": 1959, "tableau": "p060-t151"}
-{"cellule": "1 011 1 011", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2023-rap-immigration-asile-et-integration", "documents": ["plr-2023-rap-immigration-asile-et-integration"], "id": "c79dd85620022169", "ligne": 1959, "tableau": "p060-t151"}
-{"cellule": "Total des CP prévus en LFI 256 442 819 10 000 000 276 721 107 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-immigration-asile-et-integration", "documents": ["plr-2023-rap-immigration-asile-et-integration"], "id": "4cae7ad4ed88f404", "ligne": 2307, "tableau": "p071-t525"}
-{"cellule": "Total des AE consommées 326 327 121 4 275 000 240 568 386 5 225 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-immigration-asile-et-integration", "documents": ["plr-2023-rap-immigration-asile-et-integration"], "id": "8bf1f644d68dbe74", "ligne": 2287, "tableau": "p071-t244"}
-{"cellule": "Total des CP consommés 286 197 064 4 275 000 240 449 605 5 225 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-immigration-asile-et-integration", "documents": ["plr-2023-rap-immigration-asile-et-integration"], "id": "ab01c222b71ec016", "ligne": 2311, "tableau": "p071-t525"}
-{"cellule": "Total des AE prévues en LFI 256 389 387 10 000 000 276 721 107 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2023-rap-immigration-asile-et-integration", "documents": ["plr-2023-rap-immigration-asile-et-integration"], "id": "f426fd461d54fabb", "ligne": 2283, "tableau": "p071-t244"}
+{"controle": "en-tete-repete", "tableau": "p057-t229"}
+{"controle": "en-tete-repete", "tableau": "p057-t514"}
+{"controle": "en-tete-repete", "tableau": "p093-t323"}
+{"controle": "en-tete-repete", "tableau": "p093-t608"}
+{"controle": "montant-en-double", "tableau": "p060-t151"}
+{"controle": "plusieurs-montants", "tableau": "p071-t244"}
+{"controle": "plusieurs-montants", "tableau": "p071-t525"}

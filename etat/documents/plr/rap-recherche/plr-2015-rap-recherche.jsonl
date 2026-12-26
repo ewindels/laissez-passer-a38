@@ -1,12 +1,76 @@
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "01093036926ef845", "ligne": 17717, "texte": " CentraleSupélec qui, suite à la fusion le 1er janvier 2015 entre l’École supérieure d’électricité (Supélec) et l’École centrale des arts et manufactures pour constituer un EPSCP-grand établissement,"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "28e553fc600f8509", "ligne": 17158, "texte": " 22 agents de catégorie A+ ;  10 agents de catégorie A ;  25 agents de catégorie B ;  47 agents de catégorie C."}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "4161aef474494395", "ligne": 17719, "texte": " l’école nationale supérieure de création industrielle (ENSCI), rattachée au programme 224 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »."}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "444e2d0a7bfd07fc", "ligne": 17154, "texte": " 11 agents de catégorie A+ ;  6 agents de catégorie A ;  2 agents de catégorie B ;  5 agents de catégorie C ;"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "829caeed28681435", "ligne": 16767, "texte": " 50 M€ en AE et 37 M€ en CP, au titre du financement de la mise en œuvre du régime d’appui pour l’innovation duale (RAPID) destiné aux PME et aux ETI, qui finance la réalisation de projets de recherc"}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "f03a2e0711043de4", "ligne": 16765, "texte": " 13 M€ en AE et CP au titre de la contribution annuelle du ministère de la Défense au fonds unique interministériel (FUI) dans le cadre du soutien aux projets de recherche et développement des pôles "}
-{"codes": ["U+F0D8"], "controle": "caractere-prive", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "f38f0d2dfdb92b98", "ligne": 17669, "texte": "- du surgel de 39 000 000 € décidé dans le cadre du schéma de fin de gestion, suite au tamponné 46 du 23 novembre 2015, répartis comme suit :  11 396 154 € issus du Fonds de compétitivité des entrepr"}
-{"cellule": "11 326 11 326", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "0b01332b5145f590", "ligne": 9439, "tableau": "p257-t600"}
-{"cellule": "13 13", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "231fb64ae447bc67", "ligne": 9467, "tableau": "p258-t114"}
-{"cellule": "22 22", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "45a2a360fd390d39", "ligne": 9474, "tableau": "p258-t114"}
-{"cellule": "10 10", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "79082b7bcd22b2e1", "ligne": 9457, "tableau": "p258-t114"}
-{"cellule": "60 60", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2015-rap-recherche", "documents": ["plr-2015-rap-recherche"], "id": "8ee128b42abe58fc", "ligne": 17739, "tableau": "p471-t185"}
+{"controle": "caractere-prive", "page": 448}
+{"controle": "caractere-prive", "page": 456}
+{"controle": "caractere-prive", "page": 469}
+{"controle": "caractere-prive", "page": 470}
+{"controle": "chevron-seul", "tableau": "p127-t152"}
+{"controle": "chevron-seul", "tableau": "p153-t578"}
+{"controle": "chevron-seul", "tableau": "p344-t161"}
+{"controle": "chevron-seul", "tableau": "p497-t642"}
+{"controle": "chevron-seul", "tableau": "p499-t161"}
+{"controle": "chevron-seul", "tableau": "p501-t428"}
+{"controle": "chevron-seul", "tableau": "p503-t299"}
+{"controle": "chevron-seul", "tableau": "p505-t485"}
+{"controle": "chevron-seul", "tableau": "p507-t325"}
+{"controle": "en-tete-repete", "tableau": "p045-t498"}
+{"controle": "en-tete-repete", "tableau": "p051-t573"}
+{"controle": "en-tete-repete", "tableau": "p084-t322"}
+{"controle": "en-tete-repete", "tableau": "p127-t152"}
+{"controle": "en-tete-repete", "tableau": "p134-t114"}
+{"controle": "en-tete-repete", "tableau": "p135-t620"}
+{"controle": "en-tete-repete", "tableau": "p136-t130"}
+{"controle": "en-tete-repete", "tableau": "p140-t154"}
+{"controle": "en-tete-repete", "tableau": "p140-t357"}
+{"controle": "en-tete-repete", "tableau": "p144-t154"}
+{"controle": "en-tete-repete", "tableau": "p144-t357"}
+{"controle": "en-tete-repete", "tableau": "p147-t252"}
+{"controle": "en-tete-repete", "tableau": "p147-t454"}
+{"controle": "en-tete-repete", "tableau": "p150-t319"}
+{"controle": "en-tete-repete", "tableau": "p150-t522"}
+{"controle": "en-tete-repete", "tableau": "p153-t578"}
+{"controle": "en-tete-repete", "tableau": "p154-t130"}
+{"controle": "en-tete-repete", "tableau": "p192-t154"}
+{"controle": "en-tete-repete", "tableau": "p192-t357"}
+{"controle": "en-tete-repete", "tableau": "p260-t154"}
+{"controle": "en-tete-repete", "tableau": "p260-t357"}
+{"controle": "en-tete-repete", "tableau": "p263-t154"}
+{"controle": "en-tete-repete", "tableau": "p263-t357"}
+{"controle": "en-tete-repete", "tableau": "p267-t651"}
+{"controle": "en-tete-repete", "tableau": "p268-t156"}
+{"controle": "en-tete-repete", "tableau": "p272-t154"}
+{"controle": "en-tete-repete", "tableau": "p272-t357"}
+{"controle": "en-tete-repete", "tableau": "p277-t154"}
+{"controle": "en-tete-repete", "tableau": "p277-t357"}
+{"controle": "en-tete-repete", "tableau": "p286-t597"}
+{"controle": "en-tete-repete", "tableau": "p287-t130"}
+{"controle": "en-tete-repete", "tableau": "p290-t649"}
+{"controle": "en-tete-repete", "tableau": "p291-t156"}
+{"controle": "en-tete-repete", "tableau": "p294-t589"}
+{"controle": "en-tete-repete", "tableau": "p295-t130"}
+{"controle": "en-tete-repete", "tableau": "p313-t314"}
+{"controle": "en-tete-repete", "tableau": "p313-t517"}
+{"controle": "en-tete-repete", "tableau": "p355-t250"}
+{"controle": "en-tete-repete", "tableau": "p355-t453"}
+{"controle": "en-tete-repete", "tableau": "p417-t154"}
+{"controle": "en-tete-repete", "tableau": "p417-t357"}
+{"controle": "en-tete-repete", "tableau": "p425-t154"}
+{"controle": "en-tete-repete", "tableau": "p425-t357"}
+{"controle": "en-tete-repete", "tableau": "p452-t642"}
+{"controle": "en-tete-repete", "tableau": "p473-t502"}
+{"controle": "en-tete-repete", "tableau": "p474-t130"}
+{"controle": "en-tete-repete", "tableau": "p477-t154"}
+{"controle": "en-tete-repete", "tableau": "p477-t357"}
+{"controle": "en-tete-repete", "tableau": "p481-t154"}
+{"controle": "en-tete-repete", "tableau": "p481-t357"}
+{"controle": "en-tete-repete", "tableau": "p484-t154"}
+{"controle": "en-tete-repete", "tableau": "p484-t357"}
+{"controle": "en-tete-repete", "tableau": "p486-t498"}
+{"controle": "en-tete-repete", "tableau": "p487-t130"}
+{"controle": "en-tete-repete", "tableau": "p537-t608"}
+{"controle": "en-tete-repete", "tableau": "p538-t130"}
+{"controle": "en-tete-repete", "tableau": "p573-t456"}
+{"controle": "en-tete-repete", "tableau": "p574-t130"}
+{"controle": "en-tete-repete", "tableau": "p576-t649"}
+{"controle": "en-tete-repete", "tableau": "p577-t156"}
+{"controle": "montant-en-double", "tableau": "p257-t600"}
+{"controle": "montant-en-double", "tableau": "p258-t114"}
+{"controle": "montant-en-double", "tableau": "p471-t185"}

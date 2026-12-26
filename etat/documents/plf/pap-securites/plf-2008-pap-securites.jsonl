@@ -1,5 +1,25 @@
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-securites", "documents": ["plf-2008-pap-securites"], "id": "468dde7719338761", "ligne": 929, "page": 38, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-securites", "documents": ["plf-2008-pap-securites"], "id": "6b41ec6878b3dea5", "ligne": 1028, "page": 41, "paragraphes": 15}
-{"controle": "nombres-isoles", "doc": "plf-2008-pap-securites", "documents": ["plf-2008-pap-securites"], "id": "cf1c43823866f78f", "ligne": 2924, "page": 101, "paragraphes": 13}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-securites", "documents": ["plf-2008-pap-securites"], "id": "ab9da791da1f7e64", "ligne": 3037, "tableau": "p103-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-securites", "documents": ["plf-2008-pap-securites"], "id": "b712556157b8cf16", "ligne": 1203, "tableau": "p045-t173"}
+{"controle": "chevron-seul", "tableau": "p105-t414"}
+{"controle": "chevron-seul", "tableau": "p122-t174"}
+{"controle": "en-tete-repete", "tableau": "p007-t239"}
+{"controle": "en-tete-repete", "tableau": "p008-t227"}
+{"controle": "en-tete-repete", "tableau": "p015-t254"}
+{"controle": "en-tete-repete", "tableau": "p015-t467"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t467"}
+{"controle": "en-tete-repete", "tableau": "p018-t236"}
+{"controle": "en-tete-repete", "tableau": "p036-t221"}
+{"controle": "en-tete-repete", "tableau": "p039-t137"}
+{"controle": "en-tete-repete", "tableau": "p070-t254"}
+{"controle": "en-tete-repete", "tableau": "p070-t438"}
+{"controle": "en-tete-repete", "tableau": "p071-t255"}
+{"controle": "en-tete-repete", "tableau": "p071-t438"}
+{"controle": "en-tete-repete", "tableau": "p074-t236"}
+{"controle": "en-tete-repete", "tableau": "p093-t221"}
+{"controle": "en-tete-repete", "tableau": "p098-t378"}
+{"controle": "en-tete-repete", "tableau": "p120-t498"}
+{"controle": "en-tete-repete", "tableau": "p122-t582"}
+{"controle": "nombres-isoles", "page": 101}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 41}
+{"controle": "suivi-cp-en-grille", "tableau": "p045-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p103-t173"}

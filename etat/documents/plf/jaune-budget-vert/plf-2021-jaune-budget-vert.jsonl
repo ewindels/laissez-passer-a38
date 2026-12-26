@@ -1,14 +1,48 @@
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "1407c93803ca35a1", "ligne": 2784, "page": 99, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "1792031ca2d79beb", "ligne": 2853, "page": 101, "paragraphes": 13}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "2029bb7258dcb105", "ligne": 2320, "page": 83, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "5eb52f7628d1c24c", "ligne": 2668, "page": 96, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "5f7d34aea16009ab", "ligne": 902, "page": 35, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "7c107579bbcbad91", "ligne": 3430, "page": 129, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "84242e28791b101d", "ligne": 733, "page": 30, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "96e7575dfbe04030", "ligne": 1703, "page": 59, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "ab6d17fafb046efe", "ligne": 1155, "page": 43, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "adc34e9cc524227d", "ligne": 522, "page": 22, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "b5661816e74b508d", "ligne": 3462, "page": 130, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "cd1526ed23b8c819", "ligne": 2606, "page": 95, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "df011e6d41cd717d", "ligne": 347, "page": 17, "paragraphes": 28}
-{"controle": "nombres-isoles", "doc": "plf-2021-jaune-budget-vert", "documents": ["plf-2021-jaune-budget-vert"], "id": "eade82eb87d3d8ac", "ligne": 2709, "page": 97, "paragraphes": 16}
+{"controle": "chevron-seul", "tableau": "p017-t544"}
+{"controle": "chevron-seul", "tableau": "p025-t156"}
+{"controle": "chevron-seul", "tableau": "p027-t338"}
+{"controle": "chevron-seul", "tableau": "p032-t085"}
+{"controle": "chevron-seul", "tableau": "p034-t108"}
+{"controle": "chevron-seul", "tableau": "p036-t128"}
+{"controle": "chevron-seul", "tableau": "p038-t085"}
+{"controle": "chevron-seul", "tableau": "p045-t108"}
+{"controle": "chevron-seul", "tableau": "p047-t085"}
+{"controle": "chevron-seul", "tableau": "p048-t085"}
+{"controle": "chevron-seul", "tableau": "p049-t085"}
+{"controle": "chevron-seul", "tableau": "p050-t085"}
+{"controle": "chevron-seul", "tableau": "p060-t108"}
+{"controle": "chevron-seul", "tableau": "p063-t085"}
+{"controle": "chevron-seul", "tableau": "p083-t233"}
+{"controle": "en-tete-repete", "tableau": "p021-t112"}
+{"controle": "en-tete-repete", "tableau": "p029-t594"}
+{"controle": "en-tete-repete", "tableau": "p031-t108"}
+{"controle": "en-tete-repete", "tableau": "p034-t108"}
+{"controle": "en-tete-repete", "tableau": "p036-t128"}
+{"controle": "en-tete-repete", "tableau": "p040-t108"}
+{"controle": "en-tete-repete", "tableau": "p045-t108"}
+{"controle": "en-tete-repete", "tableau": "p052-t108"}
+{"controle": "en-tete-repete", "tableau": "p056-t304"}
+{"controle": "en-tete-repete", "tableau": "p060-t108"}
+{"controle": "en-tete-repete", "tableau": "p062-t265"}
+{"controle": "en-tete-repete", "tableau": "p067-t108"}
+{"controle": "en-tete-repete", "tableau": "p069-t108"}
+{"controle": "en-tete-repete", "tableau": "p073-t335"}
+{"controle": "en-tete-repete", "tableau": "p110-t113"}
+{"controle": "en-tete-repete", "tableau": "p131-t117"}
+{"controle": "en-tete-repete", "tableau": "p131-t407"}
+{"controle": "en-tete-repete", "tableau": "p132-t117"}
+{"controle": "en-tete-repete", "tableau": "p132-t432"}
+{"controle": "nombres-isoles", "page": 101}
+{"controle": "nombres-isoles", "page": 129}
+{"controle": "nombres-isoles", "page": 130}
+{"controle": "nombres-isoles", "page": 17}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 35}
+{"controle": "nombres-isoles", "page": 43}
+{"controle": "nombres-isoles", "page": 59}
+{"controle": "nombres-isoles", "page": 83}
+{"controle": "nombres-isoles", "page": 95}
+{"controle": "nombres-isoles", "page": 96}
+{"controle": "nombres-isoles", "page": 97}
+{"controle": "nombres-isoles", "page": 99}

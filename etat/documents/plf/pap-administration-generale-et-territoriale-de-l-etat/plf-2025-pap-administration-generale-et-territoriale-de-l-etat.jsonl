@@ -1,2 +1,16 @@
-{"cellule": "623 972 475 307 335 119 141 926 366 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2025-pap-administration-generale-et-territoriale-de-l-etat"], "id": "3cd3674c86accdb3", "ligne": 2194, "tableau": "p055-t314"}
-{"cellule": "1 331 489 624 563 009 344 392 460 428 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-administration-generale-et-territoriale-de-l-etat", "documents": ["plf-2025-pap-administration-generale-et-territoriale-de-l-etat"], "id": "aa232b42aaece107", "ligne": 4547, "tableau": "p119-t314"}
+{"controle": "chevron-seul", "tableau": "p127-t113"}
+{"controle": "en-tete-repete", "tableau": "p048-t424"}
+{"controle": "en-tete-repete", "tableau": "p056-t213"}
+{"controle": "en-tete-repete", "tableau": "p058-t339"}
+{"controle": "en-tete-repete", "tableau": "p059-t172"}
+{"controle": "en-tete-repete", "tableau": "p082-t426"}
+{"controle": "en-tete-repete", "tableau": "p086-t166"}
+{"controle": "en-tete-repete", "tableau": "p087-t172"}
+{"controle": "en-tete-repete", "tableau": "p112-t119"}
+{"controle": "en-tete-repete", "tableau": "p128-t261"}
+{"controle": "en-tete-repete", "tableau": "p129-t602"}
+{"controle": "en-tete-repete", "tableau": "p134-t166"}
+{"controle": "en-tete-repete", "tableau": "p135-t172"}
+{"controle": "en-tete-repete", "tableau": "p137-t407"}
+{"controle": "plusieurs-montants", "tableau": "p055-t314"}
+{"controle": "plusieurs-montants", "tableau": "p119-t314"}

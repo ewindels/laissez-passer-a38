@@ -1,2 +1,4 @@
-{"cellule": "827 628 120 827 628 120", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2026-pap-pensions", "documents": ["plf-2026-pap-pensions"], "id": "3af6cc0075b56e8c", "ligne": 1055, "tableau": "p041-t370"}
-{"cellule": "846 581 068 846 581 068", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2026-pap-pensions", "documents": ["plf-2026-pap-pensions"], "id": "ce32cc231ecb7e14", "ligne": 1055, "tableau": "p041-t370"}
+{"controle": "chevron-seul", "tableau": "p042-t278"}
+{"controle": "en-tete-repete", "tableau": "p061-t571"}
+{"controle": "en-tete-repete", "tableau": "p063-t498"}
+{"controle": "montant-en-double", "tableau": "p041-t370"}

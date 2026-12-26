@@ -1,8 +1,8 @@
-{"cellule": "Total des AE prévues en LFI 12 995 065 774 342 095", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "27ec2810ce28953a", "ligne": 1190, "tableau": "p039-t710"}
-{"cellule": "Total des AE consommées 12 995 065 761 491 058", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "477d6776af9fe5a1", "ligne": 1191, "tableau": "p039-t710"}
-{"cellule": "Total des CP consommés 12 861 259 786 219 127", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "544d42eb2cdd06e6", "ligne": 1176, "tableau": "p039-t430"}
-{"cellule": "Total des AE prévues en LFI 12 925 888 759 219 127", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "8fd81d32e081ce75", "ligne": 1156, "tableau": "p039-t244"}
-{"cellule": "Total des CP consommés 12 995 065 761 491 058", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "98f478a0aa15e1a6", "ligne": 1207, "tableau": "p040-t136"}
-{"cellule": "Total des CP prévus en LFI 12 925 888 759 219 127", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "e2f32d4008e884fb", "ligne": 1172, "tableau": "p039-t430"}
-{"cellule": "Total des AE consommées 12 861 259 786 219 127", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "f767c8c836aa67f4", "ligne": 1160, "tableau": "p039-t244"}
-{"cellule": "Total des CP prévus en LFI 12 995 065 774 342 095", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2025-rap-regimes-sociaux-et-de-retraite", "documents": ["plr-2025-rap-regimes-sociaux-et-de-retraite"], "id": "ff8af2196de4b70c", "ligne": 1206, "tableau": "p040-t136"}
+{"controle": "en-tete-repete", "tableau": "p028-t527"}
+{"controle": "en-tete-repete", "tableau": "p030-t181"}
+{"controle": "en-tete-repete", "tableau": "p051-t229"}
+{"controle": "en-tete-repete", "tableau": "p051-t514"}
+{"controle": "plusieurs-montants", "tableau": "p039-t244"}
+{"controle": "plusieurs-montants", "tableau": "p039-t430"}
+{"controle": "plusieurs-montants", "tableau": "p039-t710"}
+{"controle": "plusieurs-montants", "tableau": "p040-t136"}

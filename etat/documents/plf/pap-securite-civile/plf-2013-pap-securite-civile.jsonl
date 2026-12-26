@@ -1,4 +1,20 @@
-{"cellule": "113 881 401 128 689 170", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2013-pap-securite-civile", "documents": ["plf-2013-pap-securite-civile"], "id": "37f38b373f536eb1", "ligne": 2297, "tableau": "p067-t540"}
-{"cellule": "113 881 401 128 689 170", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2013-pap-securite-civile", "documents": ["plf-2013-pap-securite-civile"], "id": "7a038157019a934a", "ligne": 2297, "tableau": "p067-t540"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-securite-civile", "documents": ["plf-2013-pap-securite-civile"], "id": "8550af2f15619b25", "ligne": 289, "texte": "### INTERVENTION DES SERVICES OPÉRATIONNELS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plf-2013-pap-securite-civile", "documents": ["plf-2013-pap-securite-civile"], "id": "8d4d73b1c27591cb", "ligne": 1653, "texte": "### COORDINATION DES MOYENS DE SECOURS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR"}
+{"controle": "chevron-seul", "tableau": "p028-t342"}
+{"controle": "chevron-seul", "tableau": "p032-t137"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p012-t244"}
+{"controle": "en-tete-repete", "tableau": "p025-t254"}
+{"controle": "en-tete-repete", "tableau": "p025-t454"}
+{"controle": "en-tete-repete", "tableau": "p026-t255"}
+{"controle": "en-tete-repete", "tableau": "p026-t454"}
+{"controle": "en-tete-repete", "tableau": "p028-t342"}
+{"controle": "en-tete-repete", "tableau": "p029-t221"}
+{"controle": "en-tete-repete", "tableau": "p031-t379"}
+{"controle": "en-tete-repete", "tableau": "p056-t254"}
+{"controle": "en-tete-repete", "tableau": "p056-t420"}
+{"controle": "en-tete-repete", "tableau": "p057-t255"}
+{"controle": "en-tete-repete", "tableau": "p057-t417"}
+{"controle": "en-tete-repete", "tableau": "p059-t342"}
+{"controle": "en-tete-repete", "tableau": "p060-t221"}
+{"controle": "plusieurs-montants", "tableau": "p067-t540"}
+{"controle": "titre-ministre-colle", "page": 15}
+{"controle": "titre-ministre-colle", "page": 49}

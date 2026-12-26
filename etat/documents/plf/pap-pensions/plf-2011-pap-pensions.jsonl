@@ -1,8 +1,28 @@
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "8130c00cad14a90b", "ligne": 2106, "page": 74, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "b96ab8c45e513f3d", "ligne": 1440, "page": 52, "paragraphes": 3}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "2683ba966e779a0b", "ligne": 2211, "tableau": "p078-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "6e358cfc2e29dbc0", "ligne": 1123, "tableau": "p041-t173"}
-{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "86256843a601abd2", "ligne": 1681, "tableau": "p059-t173"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "00453ac890e07b55", "ligne": 1222, "texte": "### OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "25ad3532888f1842", "ligne": 1818, "texte": "### PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
-{"controle": "titre-ministre-colle", "doc": "plf-2011-pap-pensions", "documents": ["plf-2011-pap-pensions"], "id": "79334d0976019af3", "ligne": 554, "texte": "### PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ MINISTRE CONCERNÉ : FRANÇOIS BAROIN, MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA RÉFORME DE L’ÉTAT"}
+{"controle": "en-tete-repete", "tableau": "p025-t254"}
+{"controle": "en-tete-repete", "tableau": "p025-t429"}
+{"controle": "en-tete-repete", "tableau": "p026-t255"}
+{"controle": "en-tete-repete", "tableau": "p026-t429"}
+{"controle": "en-tete-repete", "tableau": "p028-t236"}
+{"controle": "en-tete-repete", "tableau": "p039-t221"}
+{"controle": "en-tete-repete", "tableau": "p047-t254"}
+{"controle": "en-tete-repete", "tableau": "p047-t438"}
+{"controle": "en-tete-repete", "tableau": "p048-t255"}
+{"controle": "en-tete-repete", "tableau": "p048-t438"}
+{"controle": "en-tete-repete", "tableau": "p050-t236"}
+{"controle": "en-tete-repete", "tableau": "p057-t221"}
+{"controle": "en-tete-repete", "tableau": "p058-t221"}
+{"controle": "en-tete-repete", "tableau": "p058-t371"}
+{"controle": "en-tete-repete", "tableau": "p066-t254"}
+{"controle": "en-tete-repete", "tableau": "p066-t479"}
+{"controle": "en-tete-repete", "tableau": "p067-t255"}
+{"controle": "en-tete-repete", "tableau": "p067-t480"}
+{"controle": "en-tete-repete", "tableau": "p069-t236"}
+{"controle": "en-tete-repete", "tableau": "p077-t221"}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "nombres-isoles", "page": 74}
+{"controle": "suivi-cp-en-grille", "tableau": "p041-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p059-t173"}
+{"controle": "suivi-cp-en-grille", "tableau": "p078-t173"}
+{"controle": "titre-ministre-colle", "page": 23}
+{"controle": "titre-ministre-colle", "page": 45}
+{"controle": "titre-ministre-colle", "page": 65}

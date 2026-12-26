@@ -1,9 +1,39 @@
-{"controle": "contradiction", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "622b5ebb913002eb", "sens": {"action": "p162-11", "administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "ae", "programme": "p162", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-cohesion-des-territoires#p209-t266:r11c4"], "valeur": 0.0}, {"sources": ["plf-2025-pap-cohesion-des-territoires#p024-t239:r59c1"], "valeur": 57002.0}]}
-{"controle": "contradiction", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "f4068f9765bb331a", "sens": {"action": "p162-11", "administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "cp", "programme": "p162", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2025-pap-cohesion-des-territoires#p209-t550:r11c4"], "valeur": 0.0}, {"sources": ["plf-2025-pap-cohesion-des-territoires#p024-t239:r59c4"], "valeur": 658732.0}]}
-{"cellule": "29 29", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "6d8549a09f8bc253", "ligne": 4149, "tableau": "p135-t327"}
-{"cellule": "29 29", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "de942ae6d058808b", "ligne": 4149, "tableau": "p135-t327"}
-{"cellule": "251 615 758 119 008 514 71 263 368 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "600141118ab110df", "ligne": 4885, "tableau": "p159-t314"}
-{"actions": ["plf-2025-pap-cohesion-des-territoires#p024-t239:r50c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r53c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r55c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r57c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r61c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r63c1"], "controle": "somme-des-actions", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "73ffd44b65326830", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2024, "grandeur": "ae", "programme": "p162", "statut": "prevision", "unite": "euro"}, "somme": 32682343.0, "tableau": "p024-t239", "total": {"source": "plf-2025-pap-cohesion-des-territoires#p024-t239:r48c1", "valeur": 80646350.0}}
-{"actions": ["plf-2025-pap-cohesion-des-territoires#p024-t239:r50c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r53c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r55c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r57c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r61c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r63c4"], "controle": "somme-des-actions", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "8b4d841b6478adbc", "sens": {"administration": "etat", "budget": "budget-general", "etape": "lfi", "exercice": 2024, "grandeur": "cp", "programme": "p162", "statut": "prevision", "unite": "euro"}, "somme": 28705261.0, "tableau": "p024-t239", "total": {"source": "plf-2025-pap-cohesion-des-territoires#p024-t239:r48c4", "valeur": 33151556.0}}
-{"actions": ["plf-2025-pap-cohesion-des-territoires#p024-t239:r51c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r54c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r56c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r58c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r59c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r62c4", "plf-2025-pap-cohesion-des-territoires#p024-t239:r64c4"], "controle": "somme-des-actions", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "a43a04083b6aa4cd", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "cp", "programme": "p162", "statut": "prevision", "unite": "euro"}, "somme": 28624034.0, "tableau": "p024-t239", "total": {"source": "plf-2025-pap-cohesion-des-territoires#p024-t239:r49c4", "valeur": 77597672.0}}
-{"actions": ["plf-2025-pap-cohesion-des-territoires#p024-t239:r51c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r54c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r56c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r58c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r59c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r62c1", "plf-2025-pap-cohesion-des-territoires#p024-t239:r64c1"], "controle": "somme-des-actions", "doc": "plf-2025-pap-cohesion-des-territoires", "documents": ["plf-2025-pap-cohesion-des-territoires"], "id": "b212f33ddeeef59b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2025, "grandeur": "ae", "programme": "p162", "statut": "prevision", "unite": "euro"}, "somme": 30749168.0, "tableau": "p024-t239", "total": {"source": "plf-2025-pap-cohesion-des-territoires#p024-t239:r49c1", "valeur": 77325290.0}}
+{"controle": "chevron-seul", "tableau": "p028-t173"}
+{"controle": "chevron-seul", "tableau": "p061-t296"}
+{"controle": "chevron-seul", "tableau": "p102-t314"}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-cohesion-des-territoires#p024-t239", "plf-2025-pap-cohesion-des-territoires#p209-t266"]}
+{"controle": "contradiction", "tableaux": ["plf-2025-pap-cohesion-des-territoires#p024-t239", "plf-2025-pap-cohesion-des-territoires#p209-t550"]}
+{"controle": "en-tete-repete", "tableau": "p028-t173"}
+{"controle": "en-tete-repete", "tableau": "p038-t277"}
+{"controle": "en-tete-repete", "tableau": "p038-t449"}
+{"controle": "en-tete-repete", "tableau": "p049-t632"}
+{"controle": "en-tete-repete", "tableau": "p059-t635"}
+{"controle": "en-tete-repete", "tableau": "p092-t356"}
+{"controle": "en-tete-repete", "tableau": "p097-t339"}
+{"controle": "en-tete-repete", "tableau": "p097-t578"}
+{"controle": "en-tete-repete", "tableau": "p098-t271"}
+{"controle": "en-tete-repete", "tableau": "p105-t702"}
+{"controle": "en-tete-repete", "tableau": "p107-t172"}
+{"controle": "en-tete-repete", "tableau": "p108-t586"}
+{"controle": "en-tete-repete", "tableau": "p111-t464"}
+{"controle": "en-tete-repete", "tableau": "p115-t329"}
+{"controle": "en-tete-repete", "tableau": "p149-t591"}
+{"controle": "en-tete-repete", "tableau": "p151-t491"}
+{"controle": "en-tete-repete", "tableau": "p152-t511"}
+{"controle": "en-tete-repete", "tableau": "p156-t310"}
+{"controle": "en-tete-repete", "tableau": "p158-t469"}
+{"controle": "en-tete-repete", "tableau": "p161-t213"}
+{"controle": "en-tete-repete", "tableau": "p164-t287"}
+{"controle": "en-tete-repete", "tableau": "p165-t287"}
+{"controle": "en-tete-repete", "tableau": "p183-t151"}
+{"controle": "en-tete-repete", "tableau": "p183-t398"}
+{"controle": "en-tete-repete", "tableau": "p184-t331"}
+{"controle": "en-tete-repete", "tableau": "p188-t220"}
+{"controle": "en-tete-repete", "tableau": "p197-t236"}
+{"controle": "en-tete-repete", "tableau": "p198-t495"}
+{"controle": "en-tete-repete", "tableau": "p214-t213"}
+{"controle": "en-tete-repete", "tableau": "p218-t172"}
+{"controle": "en-tete-repete", "tableau": "p220-t313"}
+{"controle": "montant-en-double", "tableau": "p135-t327"}
+{"controle": "plusieurs-montants", "tableau": "p159-t314"}
+{"controle": "somme-des-actions", "tableau": "p024-t239"}

@@ -1,6 +1,29 @@
-{"controle": "contradiction", "documents": ["plf-2024-pap-justice"], "id": "14cf15cfb32c904b", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2024, "grandeur": "ae", "programme": "p335", "statut": "prevision", "titre": "t2", "unite": "euro"}, "valeurs": [{"sources": ["plf-2024-pap-justice#p312-t265:r2c1"], "valeur": 3106298.0}, {"sources": ["plf-2024-pap-justice#p314-t261:r1c1"], "valeur": 3275506.0}]}
-{"controle": "contradiction", "documents": ["plf-2024-pap-justice"], "id": "c5ce064b85688372", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2024, "grandeur": "ae", "programme": "p335", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2024-pap-justice#p312-t265:r2c3"], "valeur": 4082297.0}, {"sources": ["plf-2024-pap-justice#p017-t250:r59c1", "plf-2024-pap-justice#p314-t261:r1c3"], "valeur": 4638029.0}]}
-{"controle": "contradiction", "documents": ["plf-2024-pap-justice"], "id": "dca5576e65ceecd8", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2024, "grandeur": "cp", "programme": "p335", "statut": "prevision", "titre": "t2", "unite": "euro"}, "valeurs": [{"sources": ["plf-2024-pap-justice#p312-t401:r2c1"], "valeur": 3106298.0}, {"sources": ["plf-2024-pap-justice#p314-t261:r1c4"], "valeur": 3275506.0}]}
-{"controle": "contradiction", "documents": ["plf-2024-pap-justice"], "id": "ed37bc1dd7f1a7b8", "sens": {"administration": "etat", "budget": "budget-general", "etape": "plf", "exercice": 2024, "grandeur": "cp", "programme": "p335", "statut": "prevision", "unite": "euro"}, "valeurs": [{"sources": ["plf-2024-pap-justice#p312-t401:r2c3"], "valeur": 4974238.0}, {"sources": ["plf-2024-pap-justice#p017-t250:r59c4", "plf-2024-pap-justice#p314-t261:r1c6"], "valeur": 5720822.0}]}
-{"cellule": "69 69", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2024-pap-justice", "documents": ["plf-2024-pap-justice"], "id": "906f6037270d62b0", "ligne": 11329, "tableau": "p295-t457"}
-{"cellule": "69 69", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2024-pap-justice", "documents": ["plf-2024-pap-justice"], "id": "ccff3944ef980b68", "ligne": 11329, "tableau": "p295-t457"}
+{"controle": "chevron-seul", "tableau": "p122-t275"}
+{"controle": "chevron-seul", "tableau": "p131-t358"}
+{"controle": "chevron-seul", "tableau": "p172-t370"}
+{"controle": "chevron-seul", "tableau": "p172-t634"}
+{"controle": "chevron-seul", "tableau": "p173-t303"}
+{"controle": "chevron-seul", "tableau": "p173-t582"}
+{"controle": "chevron-seul", "tableau": "p174-t250"}
+{"controle": "chevron-seul", "tableau": "p174-t529"}
+{"controle": "chevron-seul", "tableau": "p318-t275"}
+{"controle": "contradiction", "tableaux": ["plf-2024-pap-justice#p017-t250", "plf-2024-pap-justice#p312-t265", "plf-2024-pap-justice#p314-t261"]}
+{"controle": "contradiction", "tableaux": ["plf-2024-pap-justice#p017-t250", "plf-2024-pap-justice#p312-t401", "plf-2024-pap-justice#p314-t261"]}
+{"controle": "contradiction", "tableaux": ["plf-2024-pap-justice#p312-t265", "plf-2024-pap-justice#p314-t261"]}
+{"controle": "contradiction", "tableaux": ["plf-2024-pap-justice#p312-t401", "plf-2024-pap-justice#p314-t261"]}
+{"controle": "en-tete-repete", "tableau": "p058-t691"}
+{"controle": "en-tete-repete", "tableau": "p115-t492"}
+{"controle": "en-tete-repete", "tableau": "p121-t236"}
+{"controle": "en-tete-repete", "tableau": "p172-t370"}
+{"controle": "en-tete-repete", "tableau": "p172-t634"}
+{"controle": "en-tete-repete", "tableau": "p173-t303"}
+{"controle": "en-tete-repete", "tableau": "p173-t582"}
+{"controle": "en-tete-repete", "tableau": "p174-t250"}
+{"controle": "en-tete-repete", "tableau": "p174-t529"}
+{"controle": "en-tete-repete", "tableau": "p178-t436"}
+{"controle": "en-tete-repete", "tableau": "p178-t577"}
+{"controle": "en-tete-repete", "tableau": "p183-t366"}
+{"controle": "en-tete-repete", "tableau": "p214-t446"}
+{"controle": "en-tete-repete", "tableau": "p215-t151"}
+{"controle": "en-tete-repete", "tableau": "p215-t336"}
+{"controle": "montant-en-double", "tableau": "p295-t457"}

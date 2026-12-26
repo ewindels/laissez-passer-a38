@@ -1,4 +1,10 @@
-{"cellule": "2 399 666 2 399 666", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2016-pap-conseil-et-controle-de-l-etat"], "id": "16324ac755e6cdc4", "ligne": 2093, "tableau": "p063-t488"}
-{"cellule": "2 399 667 2 399 667", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2016-pap-conseil-et-controle-de-l-etat"], "id": "598b459d6076788d", "ligne": 2093, "tableau": "p063-t488"}
-{"cellule": "95 972 95 972", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2016-pap-conseil-et-controle-de-l-etat"], "id": "5cdf160171443809", "ligne": 3835, "tableau": "p109-t710"}
-{"cellule": "94 909 94 909", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-conseil-et-controle-de-l-etat", "documents": ["plf-2016-pap-conseil-et-controle-de-l-etat"], "id": "e70a99eea4b3bb70", "ligne": 3835, "tableau": "p109-t710"}
+{"controle": "en-tete-repete", "tableau": "p037-t164"}
+{"controle": "en-tete-repete", "tableau": "p037-t692"}
+{"controle": "en-tete-repete", "tableau": "p040-t182"}
+{"controle": "en-tete-repete", "tableau": "p063-t118"}
+{"controle": "en-tete-repete", "tableau": "p064-t469"}
+{"controle": "en-tete-repete", "tableau": "p088-t288"}
+{"controle": "en-tete-repete", "tableau": "p090-t636"}
+{"controle": "en-tete-repete", "tableau": "p109-t142"}
+{"controle": "montant-en-double", "tableau": "p063-t488"}
+{"controle": "montant-en-double", "tableau": "p109-t710"}

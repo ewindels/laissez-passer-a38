@@ -1,6 +1,34 @@
-{"cellule": "100 % 100 %", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2011-rap-medias", "documents": ["plr-2011-rap-medias"], "id": "7010e4ff576d42c2", "ligne": 1080, "tableau": "p041-t126"}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-medias", "documents": ["plr-2011-rap-medias"], "id": "040c47f059d0b402", "ligne": 1873, "page": 72, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-medias", "documents": ["plr-2011-rap-medias"], "id": "5fbfd880ff630381", "ligne": 4250, "page": 144, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-medias", "documents": ["plr-2011-rap-medias"], "id": "7aa624c4b512ba37", "ligne": 3273, "page": 114, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plr-2011-rap-medias", "documents": ["plr-2011-rap-medias"], "id": "8763ab2dd82ad5d1", "ligne": 874, "page": 36, "paragraphes": 6}
-{"controle": "titre-ministre-colle", "doc": "plr-2011-rap-medias", "documents": ["plr-2011-rap-medias"], "id": "f02e99451e614658", "ligne": 3607, "texte": "### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p025-t137"}
+{"controle": "chevron-seul", "tableau": "p105-t342"}
+{"controle": "chevron-seul", "tableau": "p151-t114"}
+{"controle": "en-tete-repete", "tableau": "p020-t255"}
+{"controle": "en-tete-repete", "tableau": "p020-t471"}
+{"controle": "en-tete-repete", "tableau": "p021-t377"}
+{"controle": "en-tete-repete", "tableau": "p024-t342"}
+{"controle": "en-tete-repete", "tableau": "p025-t137"}
+{"controle": "en-tete-repete", "tableau": "p026-t236"}
+{"controle": "en-tete-repete", "tableau": "p060-t377"}
+{"controle": "en-tete-repete", "tableau": "p063-t236"}
+{"controle": "en-tete-repete", "tableau": "p084-t453"}
+{"controle": "en-tete-repete", "tableau": "p084-t644"}
+{"controle": "en-tete-repete", "tableau": "p087-t155"}
+{"controle": "en-tete-repete", "tableau": "p087-t346"}
+{"controle": "en-tete-repete", "tableau": "p089-t308"}
+{"controle": "en-tete-repete", "tableau": "p089-t499"}
+{"controle": "en-tete-repete", "tableau": "p090-t574"}
+{"controle": "en-tete-repete", "tableau": "p091-t131"}
+{"controle": "en-tete-repete", "tableau": "p091-t336"}
+{"controle": "en-tete-repete", "tableau": "p101-t255"}
+{"controle": "en-tete-repete", "tableau": "p101-t441"}
+{"controle": "en-tete-repete", "tableau": "p102-t377"}
+{"controle": "en-tete-repete", "tableau": "p105-t342"}
+{"controle": "en-tete-repete", "tableau": "p106-t236"}
+{"controle": "en-tete-repete", "tableau": "p127-t255"}
+{"controle": "en-tete-repete", "tableau": "p127-t395"}
+{"controle": "en-tete-repete", "tableau": "p130-t236"}
+{"controle": "montant-en-double", "tableau": "p041-t126"}
+{"controle": "nombres-isoles", "page": 114}
+{"controle": "nombres-isoles", "page": 144}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "titre-ministre-colle", "page": 123}

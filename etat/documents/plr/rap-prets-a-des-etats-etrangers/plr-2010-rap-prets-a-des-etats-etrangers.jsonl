@@ -1,23 +1,41 @@
-{"cellule": "113 681 383 113 681 383", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "155cfa3082cda6c7", "ligne": 968, "tableau": "p042-t358"}
-{"cellule": "124 386 085 124 386 085", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "1cd4f76103240e1e", "ligne": 968, "tableau": "p042-t358"}
-{"cellule": "3 000 000 3 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "218e4206cadedc00", "ligne": 1292, "tableau": "p054-t358-x292"}
-{"cellule": "1 275 860 000 1 275 860 000", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "2b09c8412be5b0c4", "ligne": 1286, "tableau": "p054-t358"}
-{"cellule": "16 800 000 000 16 800 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "32e008e531b7e1cf", "ligne": 1629, "tableau": "p066-t358"}
-{"cellule": "375 000 000 375 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "351fb21d8c3ac805", "ligne": 1286, "tableau": "p054-t358"}
-{"cellule": "4 448 547 068 4 448 547 068", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "3acf6409cd001d2a", "ligne": 1635, "tableau": "p066-t358-x292"}
-{"cellule": "113 681 383 113 681 383", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "514d2e7d336981ca", "ligne": 974, "tableau": "p042-t358-x292"}
-{"cellule": "4 448 547 068 4 448 547 068", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "603ad40d1b2dd9d5", "ligne": 1635, "tableau": "p066-t358-x292"}
-{"cellule": "900 860 000 900 860 000", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "6920febaae06e98c", "ligne": 1286, "tableau": "p054-t358"}
-{"cellule": "119 432 239 119 432 239", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "7272883a7df025fc", "ligne": 974, "tableau": "p042-t358-x292"}
-{"cellule": "10 704 702 10 704 702", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "9c27d9d7e1a3a831", "ligne": 968, "tableau": "p042-t358"}
-{"cellule": "5 750 856 5 750 856", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "abab311a1c2f7a5a", "ligne": 974, "tableau": "p042-t358-x292"}
-{"cellule": "187 200 000 187 200 000", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "ad0c3851e5ac3775", "ligne": 1292, "tableau": "p054-t358-x292"}
-{"cellule": "184 200 000 184 200 000", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "bcb2a911da278064", "ligne": 1292, "tableau": "p054-t358-x292"}
-{"cellule": "16 800 000 000 16 800 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "d36396e0e593df92", "ligne": 1629, "tableau": "p066-t358"}
-{"cellule": "375 000 000 187 200 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "01dd13e9ab25c1f3", "ligne": 179, "tableau": "p009-t169"}
-{"cellule": "400 000 000 300 000 000", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "20bded6f78c77074", "ligne": 151, "tableau": "p008-t226"}
-{"cellule": "142 673 353 105 887 780", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "7ce85afcbcc2dae3", "ligne": 174, "tableau": "p009-t169"}
-{"cellule": "375 000 000 208 000 000", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "bf5d60565e81b5f0", "ligne": 156, "tableau": "p008-t226"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "b9b9a4c7bb0475ee", "ligne": 622, "tableau": "p027-t184"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "332f74d02aea31c4", "ligne": 686, "texte": "### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
-{"controle": "titre-ministre-colle", "doc": "plr-2010-rap-prets-a-des-etats-etrangers", "documents": ["plr-2010-rap-prets-a-des-etats-etrangers"], "id": "e1a074a3a223e63d", "ligne": 1358, "texte": "### PRÊTS AUX ÉTATS MEMBRES DE L’UNION EUROPÉENNE DONT LA MONNAIE EST L’EURO MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE L’INDUSTRIE"}
+{"controle": "chevron-seul", "tableau": "p022-t274"}
+{"controle": "chevron-seul", "tableau": "p036-t274"}
+{"controle": "chevron-seul", "tableau": "p050-t274"}
+{"controle": "chevron-seul", "tableau": "p050-t403"}
+{"controle": "chevron-seul", "tableau": "p061-t274"}
+{"controle": "en-tete-repete", "tableau": "p009-t169"}
+{"controle": "en-tete-repete", "tableau": "p019-t254"}
+{"controle": "en-tete-repete", "tableau": "p019-t453"}
+{"controle": "en-tete-repete", "tableau": "p020-t255"}
+{"controle": "en-tete-repete", "tableau": "p020-t416"}
+{"controle": "en-tete-repete", "tableau": "p022-t274"}
+{"controle": "en-tete-repete", "tableau": "p023-t236"}
+{"controle": "en-tete-repete", "tableau": "p033-t254"}
+{"controle": "en-tete-repete", "tableau": "p033-t461"}
+{"controle": "en-tete-repete", "tableau": "p034-t255"}
+{"controle": "en-tete-repete", "tableau": "p034-t424"}
+{"controle": "en-tete-repete", "tableau": "p036-t274"}
+{"controle": "en-tete-repete", "tableau": "p037-t236"}
+{"controle": "en-tete-repete", "tableau": "p047-t254"}
+{"controle": "en-tete-repete", "tableau": "p047-t453"}
+{"controle": "en-tete-repete", "tableau": "p048-t255"}
+{"controle": "en-tete-repete", "tableau": "p048-t416"}
+{"controle": "en-tete-repete", "tableau": "p050-t274"}
+{"controle": "en-tete-repete", "tableau": "p050-t403"}
+{"controle": "en-tete-repete", "tableau": "p051-t236"}
+{"controle": "en-tete-repete", "tableau": "p059-t254"}
+{"controle": "en-tete-repete", "tableau": "p059-t453"}
+{"controle": "en-tete-repete", "tableau": "p061-t274"}
+{"controle": "en-tete-repete", "tableau": "p062-t236"}
+{"controle": "en-tete-repete", "tableau": "p065-t221"}
+{"controle": "montant-en-double", "tableau": "p042-t358"}
+{"controle": "montant-en-double", "tableau": "p042-t358-x292"}
+{"controle": "montant-en-double", "tableau": "p054-t358"}
+{"controle": "montant-en-double", "tableau": "p054-t358-x292"}
+{"controle": "montant-en-double", "tableau": "p066-t358"}
+{"controle": "montant-en-double", "tableau": "p066-t358-x292"}
+{"controle": "plusieurs-montants", "tableau": "p008-t226"}
+{"controle": "plusieurs-montants", "tableau": "p009-t169"}
+{"controle": "suivi-cp-en-grille", "tableau": "p027-t184"}
+{"controle": "titre-ministre-colle", "page": 31}
+{"controle": "titre-ministre-colle", "page": 57}

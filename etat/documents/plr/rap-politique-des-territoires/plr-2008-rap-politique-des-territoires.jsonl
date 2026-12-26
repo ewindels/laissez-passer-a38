@@ -1,3 +1,19 @@
-{"controle": "nombres-isoles", "doc": "plr-2008-rap-politique-des-territoires", "documents": ["plr-2008-rap-politique-des-territoires"], "id": "94241a58c5b3837a", "ligne": 2107, "page": 70, "paragraphes": 10}
-{"cellule": "174 850 000 188 010 600 Consommation 2008", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2008-rap-politique-des-territoires", "documents": ["plr-2008-rap-politique-des-territoires"], "id": "1b9151edb2c54529", "ligne": 1158, "tableau": "p039-t117"}
-{"controle": "titre-ministre-colle", "doc": "plr-2008-rap-politique-des-territoires", "documents": ["plr-2008-rap-politique-des-territoires"], "id": "60ff0d871d475c92", "ligne": 1675, "texte": "### INTERVENTIONS TERRITORIALES DE L’ÉTAT MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}
+{"controle": "chevron-seul", "tableau": "p021-t372"}
+{"controle": "chevron-seul", "tableau": "p024-t298"}
+{"controle": "chevron-seul", "tableau": "p025-t496"}
+{"controle": "chevron-seul", "tableau": "p037-t504"}
+{"controle": "en-tete-repete", "tableau": "p016-t255"}
+{"controle": "en-tete-repete", "tableau": "p016-t470"}
+{"controle": "en-tete-repete", "tableau": "p017-t377"}
+{"controle": "en-tete-repete", "tableau": "p021-t372"}
+{"controle": "en-tete-repete", "tableau": "p024-t298"}
+{"controle": "en-tete-repete", "tableau": "p025-t496"}
+{"controle": "en-tete-repete", "tableau": "p027-t236"}
+{"controle": "en-tete-repete", "tableau": "p037-t326"}
+{"controle": "en-tete-repete", "tableau": "p037-t504"}
+{"controle": "en-tete-repete", "tableau": "p062-t255"}
+{"controle": "en-tete-repete", "tableau": "p062-t539"}
+{"controle": "en-tete-repete", "tableau": "p066-t236"}
+{"controle": "nombres-isoles", "page": 70}
+{"controle": "plusieurs-montants", "tableau": "p039-t117"}
+{"controle": "titre-ministre-colle", "page": 55}

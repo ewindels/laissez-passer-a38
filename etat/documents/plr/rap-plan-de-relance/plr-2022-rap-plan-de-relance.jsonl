@@ -1,10 +1,9 @@
-{"cellule": "Total des CP consommés 89 837 433 159 052 904 3 201 897 161 358 843 467", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "01aeac4355c2fe73", "ligne": 839, "tableau": "p030-t136"}
-{"cellule": "Total des AE prévues en LFI 2 172 107 776 632 991 715 2 764 000 000 348 500 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "052b45717e9bb144", "ligne": 2660, "tableau": "p078-t381"}
-{"cellule": "Total des CP prévus en LFI 43 034 861 779 000 000 20 000 000 10 499 513 678 24 750 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "6c07b1a9cd01b1f6", "ligne": 4369, "tableau": "p123-t164"}
-{"cellule": "Total des CP prévus en LFI 45 255 988 461 000 000 4 040 100 277", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "725f403b99b51917", "ligne": 4304, "tableau": "p121-t602"}
-{"cellule": "Total des CP consommés 76 928 679 419 511 608 3 962 271 721 553 758 292", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "92e28700cd259593", "ligne": 773, "tableau": "p028-t631"}
-{"cellule": "Total des CP consommés 345 402 555 204 318 558 1 143 160 376 251 392 229", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "9ed4d26e09cea7df", "ligne": 2633, "tableau": "p077-t597"}
-{"cellule": "Total des CP consommés 555 757 958 111 707 484 1 982 485 836 293 429 384", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "a57b58584199ab43", "ligne": 2684, "tableau": "p078-t652"}
-{"cellule": "Total des CP prévus en LFI 61 371 878 286 391 277 4 880 917 304 468 191 475", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "d5fab57b08971406", "ligne": 769, "tableau": "p028-t631"}
-{"cellule": "Total des CP prévus en LFI 1 479 157 680 482 620 071 1 738 100 000 209 800 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "e18d3178dad6a07d", "ligne": 2683, "tableau": "p078-t652"}
-{"cellule": "Total des AE consommées 659 261 000 444 496 409 3 761 016 571 369 973 384", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-plan-de-relance", "documents": ["plr-2022-rap-plan-de-relance"], "id": "e544c88e07efe5ff", "ligne": 2661, "tableau": "p078-t381"}
+{"controle": "chevron-seul", "tableau": "p096-t236"}
+{"controle": "chevron-seul", "tableau": "p097-t114"}
+{"controle": "plusieurs-montants", "tableau": "p028-t631"}
+{"controle": "plusieurs-montants", "tableau": "p030-t136"}
+{"controle": "plusieurs-montants", "tableau": "p077-t597"}
+{"controle": "plusieurs-montants", "tableau": "p078-t381"}
+{"controle": "plusieurs-montants", "tableau": "p078-t652"}
+{"controle": "plusieurs-montants", "tableau": "p121-t602"}
+{"controle": "plusieurs-montants", "tableau": "p123-t164"}

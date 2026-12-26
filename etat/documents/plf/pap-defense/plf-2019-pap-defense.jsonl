@@ -1,23 +1,146 @@
-{"cellule": "0,00 0,00", "colonne": 9, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "0b0b3f05e697afa9", "ligne": 1738, "tableau": "p051-t377"}
-{"cellule": "532,20 532,20", "colonne": 11, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "0c856b1ed3c6f7d9", "ligne": 11799, "tableau": "p310-t719"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "214b25dd840e68cf", "ligne": 1752, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "3553023d259fb6d5", "ligne": 1749, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "4f2499c3077b7371", "ligne": 1738, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "573cec43cfac429f", "ligne": 1743, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "58e83031f9aab498", "ligne": 1751, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "875a4c19a8f72093", "ligne": 1744, "tableau": "p051-t377"}
-{"cellule": "396 567 478 396 567 478", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "88d1698f250e9f83", "ligne": 9979, "tableau": "p268-t606"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "89c656b11e67e1ca", "ligne": 1746, "tableau": "p051-t377"}
-{"cellule": "2 010 650 569 2 010 650 569", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "8b2114a839f6d2ee", "ligne": 9833, "tableau": "p266-t323"}
-{"cellule": "2 010 650 569 2 010 650 569", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "90caec949bb79dcb", "ligne": 9833, "tableau": "p266-t323"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "a20fea36b48f0997", "ligne": 1745, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "aa9fdd643da989d0", "ligne": 1750, "tableau": "p051-t377"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "c2b7263825aa8a88", "ligne": 1748, "tableau": "p051-t377"}
-{"cellule": "174,48 174,48", "colonne": 11, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "c300c4a251f3e446", "ligne": 11305, "tableau": "p302-t550"}
-{"cellule": "917,55 917,55", "colonne": 11, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "cb24b1ca4c9a1bde", "ligne": 15367, "tableau": "p373-t723"}
-{"cellule": "396 567 478 396 567 478", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "cc94eb15c131df03", "ligne": 9979, "tableau": "p268-t606"}
-{"cellule": "0,00 0,00", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "f81a62c47dd4af50", "ligne": 1747, "tableau": "p051-t377"}
-{"cellule": "1 476 379 721 778 739 079 407 455 109 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "324ae0e63cb8caaa", "ligne": 895, "tableau": "p030-t308"}
-{"cellule": "› 08.47 – Assurer la mobilité - Hélicoptère NH 39 372 573 405 753 534 584 408 90", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "829a9412ebeecd85", "ligne": 10870, "tableau": "p292-t168"}
-{"cellule": "11 52 52 132 132 181 181 181 181 1 160 220 220 13 13 1 798 145 316 6 669 15 620 49 82 16 579 34 65", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "96fdd0e4af83763a", "ligne": 8079, "tableau": "p213-t477"}
-{"cellule": "› 08.47 – Assurer la mobilité - Hélicoptère NH 85 701 389 344 703 236 549 909 90", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2019-pap-defense", "documents": ["plf-2019-pap-defense"], "id": "b4ee437b191d680f", "ligne": 10722, "tableau": "p288-t168"}
+{"controle": "chevron-seul", "tableau": "p101-t602"}
+{"controle": "chevron-seul", "tableau": "p108-t139"}
+{"controle": "chevron-seul", "tableau": "p116-t516"}
+{"controle": "chevron-seul", "tableau": "p118-t153"}
+{"controle": "chevron-seul", "tableau": "p126-t203"}
+{"controle": "chevron-seul", "tableau": "p127-t704"}
+{"controle": "chevron-seul", "tableau": "p141-t140"}
+{"controle": "chevron-seul", "tableau": "p142-t638"}
+{"controle": "chevron-seul", "tableau": "p150-t463"}
+{"controle": "chevron-seul", "tableau": "p152-t488"}
+{"controle": "chevron-seul", "tableau": "p153-t447"}
+{"controle": "chevron-seul", "tableau": "p156-t286"}
+{"controle": "chevron-seul", "tableau": "p161-t198"}
+{"controle": "chevron-seul", "tableau": "p163-t238"}
+{"controle": "chevron-seul", "tableau": "p167-t169"}
+{"controle": "chevron-seul", "tableau": "p211-t140"}
+{"controle": "chevron-seul", "tableau": "p300-t545"}
+{"controle": "chevron-seul", "tableau": "p300-t676"}
+{"controle": "chevron-seul", "tableau": "p301-t316"}
+{"controle": "chevron-seul", "tableau": "p302-t166"}
+{"controle": "chevron-seul", "tableau": "p303-t476"}
+{"controle": "chevron-seul", "tableau": "p303-t562"}
+{"controle": "chevron-seul", "tableau": "p304-t134"}
+{"controle": "chevron-seul", "tableau": "p304-t674"}
+{"controle": "chevron-seul", "tableau": "p309-t153"}
+{"controle": "chevron-seul", "tableau": "p310-t474"}
+{"controle": "chevron-seul", "tableau": "p314-t166"}
+{"controle": "chevron-seul", "tableau": "p314-t394"}
+{"controle": "chevron-seul", "tableau": "p317-t166"}
+{"controle": "chevron-seul", "tableau": "p317-t281"}
+{"controle": "chevron-seul", "tableau": "p318-t689"}
+{"controle": "chevron-seul", "tableau": "p319-t140"}
+{"controle": "chevron-seul", "tableau": "p319-t430"}
+{"controle": "chevron-seul", "tableau": "p320-t578"}
+{"controle": "chevron-seul", "tableau": "p321-t396"}
+{"controle": "chevron-seul", "tableau": "p322-t738"}
+{"controle": "chevron-seul", "tableau": "p323-t187"}
+{"controle": "chevron-seul", "tableau": "p323-t477"}
+{"controle": "chevron-seul", "tableau": "p325-t653"}
+{"controle": "chevron-seul", "tableau": "p326-t186"}
+{"controle": "chevron-seul", "tableau": "p329-t519"}
+{"controle": "chevron-seul", "tableau": "p330-t140"}
+{"controle": "chevron-seul", "tableau": "p331-t140"}
+{"controle": "chevron-seul", "tableau": "p333-t269"}
+{"controle": "chevron-seul", "tableau": "p333-t488"}
+{"controle": "chevron-seul", "tableau": "p334-t148"}
+{"controle": "chevron-seul", "tableau": "p338-t114"}
+{"controle": "chevron-seul", "tableau": "p338-t397"}
+{"controle": "chevron-seul", "tableau": "p339-t493"}
+{"controle": "chevron-seul", "tableau": "p341-t611"}
+{"controle": "chevron-seul", "tableau": "p341-t739"}
+{"controle": "chevron-seul", "tableau": "p342-t340"}
+{"controle": "chevron-seul", "tableau": "p343-t586"}
+{"controle": "chevron-seul", "tableau": "p344-t327"}
+{"controle": "chevron-seul", "tableau": "p345-t264"}
+{"controle": "chevron-seul", "tableau": "p345-t397"}
+{"controle": "chevron-seul", "tableau": "p345-t676"}
+{"controle": "chevron-seul", "tableau": "p347-t680"}
+{"controle": "chevron-seul", "tableau": "p348-t140"}
+{"controle": "chevron-seul", "tableau": "p348-t415"}
+{"controle": "chevron-seul", "tableau": "p350-t205"}
+{"controle": "chevron-seul", "tableau": "p350-t363"}
+{"controle": "chevron-seul", "tableau": "p351-t140"}
+{"controle": "chevron-seul", "tableau": "p352-t276"}
+{"controle": "chevron-seul", "tableau": "p352-t435"}
+{"controle": "chevron-seul", "tableau": "p352-t714"}
+{"controle": "chevron-seul", "tableau": "p353-t709"}
+{"controle": "chevron-seul", "tableau": "p354-t136"}
+{"controle": "chevron-seul", "tableau": "p354-t425"}
+{"controle": "chevron-seul", "tableau": "p356-t269"}
+{"controle": "chevron-seul", "tableau": "p356-t377"}
+{"controle": "chevron-seul", "tableau": "p356-t711"}
+{"controle": "chevron-seul", "tableau": "p358-t166"}
+{"controle": "chevron-seul", "tableau": "p358-t264"}
+{"controle": "chevron-seul", "tableau": "p358-t562"}
+{"controle": "chevron-seul", "tableau": "p359-t724"}
+{"controle": "chevron-seul", "tableau": "p360-t257"}
+{"controle": "chevron-seul", "tableau": "p360-t448"}
+{"controle": "chevron-seul", "tableau": "p360-t753"}
+{"controle": "chevron-seul", "tableau": "p361-t748"}
+{"controle": "chevron-seul", "tableau": "p362-t153"}
+{"controle": "chevron-seul", "tableau": "p362-t431"}
+{"controle": "chevron-seul", "tableau": "p364-t285"}
+{"controle": "chevron-seul", "tableau": "p364-t698"}
+{"controle": "chevron-seul", "tableau": "p366-t199"}
+{"controle": "chevron-seul", "tableau": "p366-t389"}
+{"controle": "chevron-seul", "tableau": "p367-t140"}
+{"controle": "chevron-seul", "tableau": "p369-t333"}
+{"controle": "chevron-seul", "tableau": "p369-t553"}
+{"controle": "chevron-seul", "tableau": "p370-t327"}
+{"controle": "chevron-seul", "tableau": "p371-t620"}
+{"controle": "chevron-seul", "tableau": "p371-t706"}
+{"controle": "chevron-seul", "tableau": "p372-t326"}
+{"controle": "chevron-seul", "tableau": "p373-t256"}
+{"controle": "chevron-seul", "tableau": "p373-t381"}
+{"controle": "chevron-seul", "tableau": "p374-t573"}
+{"controle": "chevron-seul", "tableau": "p374-t706"}
+{"controle": "chevron-seul", "tableau": "p375-t344"}
+{"controle": "chevron-seul", "tableau": "p376-t328"}
+{"controle": "chevron-seul", "tableau": "p376-t496"}
+{"controle": "chevron-seul", "tableau": "p377-t140"}
+{"controle": "chevron-seul", "tableau": "p378-t166"}
+{"controle": "chevron-seul", "tableau": "p378-t575"}
+{"controle": "chevron-seul", "tableau": "p379-t553"}
+{"controle": "chevron-seul", "tableau": "p379-t699"}
+{"controle": "chevron-seul", "tableau": "p380-t314"}
+{"controle": "chevron-seul", "tableau": "p384-t179"}
+{"controle": "chevron-seul", "tableau": "p384-t595"}
+{"controle": "chevron-seul", "tableau": "p385-t733"}
+{"controle": "chevron-seul", "tableau": "p388-t307"}
+{"controle": "chevron-seul", "tableau": "p388-t490"}
+{"controle": "chevron-seul", "tableau": "p389-t214"}
+{"controle": "chevron-seul", "tableau": "p390-t179"}
+{"controle": "chevron-seul", "tableau": "p390-t300"}
+{"controle": "chevron-seul", "tableau": "p391-t539"}
+{"controle": "chevron-seul", "tableau": "p391-t662"}
+{"controle": "chevron-seul", "tableau": "p392-t340"}
+{"controle": "chevron-seul", "tableau": "p393-t218"}
+{"controle": "chevron-seul", "tableau": "p393-t317"}
+{"controle": "chevron-seul", "tableau": "p393-t595"}
+{"controle": "chevron-seul", "tableau": "p398-t166"}
+{"controle": "chevron-seul", "tableau": "p399-t140"}
+{"controle": "chevron-seul", "tableau": "p400-t205"}
+{"controle": "chevron-seul", "tableau": "p402-t279"}
+{"controle": "chevron-seul", "tableau": "p402-t425"}
+{"controle": "chevron-seul", "tableau": "p404-t527"}
+{"controle": "chevron-seul", "tableau": "p405-t153"}
+{"controle": "chevron-seul", "tableau": "p407-t298"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p051-t377"}
+{"controle": "en-tete-repete", "tableau": "p108-t139"}
+{"controle": "en-tete-repete", "tableau": "p152-t206"}
+{"controle": "en-tete-repete", "tableau": "p211-t680"}
+{"controle": "en-tete-repete", "tableau": "p338-t114"}
+{"controle": "en-tete-repete", "tableau": "p359-t724"}
+{"controle": "en-tete-repete", "tableau": "p375-t344"}
+{"controle": "montant-en-double", "tableau": "p051-t377"}
+{"controle": "montant-en-double", "tableau": "p266-t323"}
+{"controle": "montant-en-double", "tableau": "p268-t606"}
+{"controle": "montant-en-double", "tableau": "p302-t550"}
+{"controle": "montant-en-double", "tableau": "p310-t719"}
+{"controle": "montant-en-double", "tableau": "p373-t723"}
+{"controle": "plusieurs-montants", "tableau": "p030-t308"}
+{"controle": "plusieurs-montants", "tableau": "p213-t477"}
+{"controle": "plusieurs-montants", "tableau": "p288-t168"}
+{"controle": "plusieurs-montants", "tableau": "p292-t168"}

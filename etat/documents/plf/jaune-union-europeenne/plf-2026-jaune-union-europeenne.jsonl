@@ -1,14 +1,30 @@
-{"cellule": "37 37", "colonne": 10, "controle": "montant-en-double", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "0ec882d8ba588e6b", "ligne": 2075, "tableau": "p079-t362"}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "a1b9b63505611d22", "ligne": 1814, "page": 72, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "e20208d08e13af46", "ligne": 2608, "page": 96, "paragraphes": 26}
-{"cellule": "› Fonds européen de défense (recherche) 218 211 344 206 344 205", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "0c8effacf48404e2", "ligne": 4903, "tableau": "p172-t114"}
-{"cellule": "CFP 2021-2027 400 744 385 221 290 649 87 441 -", "colonne": 8, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "126e7f201d49a1bc", "ligne": 2386, "tableau": "p088-t097"}
-{"cellule": "›› Fonds européen de défense (hors recherche) 420 540 680 547 680 545", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "237ebc3a0ef776f2", "ligne": 4904, "tableau": "p172-t114"}
-{"cellule": "CFP 2021-2027 › 134 100 379 452 355 702 25 109 14 473 101 085 73 102", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "2a0b72b381c3992a", "ligne": 400, "tableau": "p017-t498"}
-{"cellule": "› Mobilité militaire 251 262 251 335 251 335", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "2a8ef5bbcd8edcb8", "ligne": 4905, "tableau": "p172-t114"}
-{"cellule": "› Agences décentralisées 251 251 252 249 252 247", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "305dc2009c68461c", "ligne": 4900, "tableau": "p172-t114"}
-{"cellule": "› Agences décentralisées 251 251 252 249 252 247", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "319463458506b61a", "ligne": 4910, "tableau": "p172-t114"}
-{"cellule": "Total 2021-2027 419 683 393 292 290 649 95 511", "colonne": 11, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "3ea937d20cfd92c3", "ligne": 2386, "tableau": "p088-t097"}
-{"cellule": "› Fonds pour la sécurité intérieure 322 238 323 211 323 209", "colonne": 0, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "668607c44ed3aa24", "ligne": 4895, "tableau": "p172-t114"}
-{"cellule": "CFP 2021-2027 › 150 919 430 944 400 302 28 578 16 425 113 697 82 474", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "a74b206c4fed5c3d", "ligne": 400, "tableau": "p017-t498"}
-{"controle": "tableau-une-colonne", "doc": "plf-2026-jaune-union-europeenne", "documents": ["plf-2026-jaune-union-europeenne"], "id": "94c4f8a2c17871e4", "ligne": 4588, "tableau": "p165-t305"}
+{"controle": "chevron-seul", "tableau": "p013-t495"}
+{"controle": "chevron-seul", "tableau": "p031-t433"}
+{"controle": "chevron-seul", "tableau": "p039-t236"}
+{"controle": "chevron-seul", "tableau": "p131-t358"}
+{"controle": "chevron-seul", "tableau": "p149-t111"}
+{"controle": "chevron-seul", "tableau": "p149-t274"}
+{"controle": "chevron-seul", "tableau": "p164-t167"}
+{"controle": "en-tete-repete", "tableau": "p012-t242"}
+{"controle": "en-tete-repete", "tableau": "p018-t334"}
+{"controle": "en-tete-repete", "tableau": "p063-t125"}
+{"controle": "en-tete-repete", "tableau": "p079-t362"}
+{"controle": "en-tete-repete", "tableau": "p090-t217"}
+{"controle": "en-tete-repete", "tableau": "p102-t272"}
+{"controle": "en-tete-repete", "tableau": "p149-t111"}
+{"controle": "en-tete-repete", "tableau": "p157-t257"}
+{"controle": "en-tete-repete", "tableau": "p169-t111"}
+{"controle": "en-tete-repete", "tableau": "p170-t110"}
+{"controle": "en-tete-repete", "tableau": "p173-t233"}
+{"controle": "en-tete-repete", "tableau": "p174-t135"}
+{"controle": "en-tete-repete", "tableau": "p179-t586"}
+{"controle": "en-tete-repete", "tableau": "p200-t126"}
+{"controle": "en-tete-repete", "tableau": "p214-t089"}
+{"controle": "en-tete-repete", "tableau": "p217-t089"}
+{"controle": "montant-en-double", "tableau": "p079-t362"}
+{"controle": "nombres-isoles", "page": 72}
+{"controle": "nombres-isoles", "page": 96}
+{"controle": "plusieurs-montants", "tableau": "p017-t498"}
+{"controle": "plusieurs-montants", "tableau": "p088-t097"}
+{"controle": "plusieurs-montants", "tableau": "p172-t114"}
+{"controle": "tableau-une-colonne", "tableau": "p165-t305"}

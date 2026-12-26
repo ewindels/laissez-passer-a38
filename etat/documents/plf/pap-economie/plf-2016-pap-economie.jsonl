@@ -1,2 +1,17 @@
-{"cellule": "101 444 937 101 444 937", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2016-pap-economie", "documents": ["plf-2016-pap-economie"], "id": "41f9b45df314d67b", "ligne": 4002, "tableau": "p123-t583"}
-{"cellule": "103 633 613 103 633 613", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2016-pap-economie", "documents": ["plf-2016-pap-economie"], "id": "c0a757aece6747c3", "ligne": 4002, "tableau": "p123-t583"}
+{"controle": "en-tete-repete", "tableau": "p050-t164"}
+{"controle": "en-tete-repete", "tableau": "p050-t581"}
+{"controle": "en-tete-repete", "tableau": "p082-t313"}
+{"controle": "en-tete-repete", "tableau": "p082-t500"}
+{"controle": "en-tete-repete", "tableau": "p085-t168"}
+{"controle": "en-tete-repete", "tableau": "p085-t354"}
+{"controle": "en-tete-repete", "tableau": "p087-t168"}
+{"controle": "en-tete-repete", "tableau": "p087-t354"}
+{"controle": "en-tete-repete", "tableau": "p089-t230"}
+{"controle": "en-tete-repete", "tableau": "p089-t418"}
+{"controle": "en-tete-repete", "tableau": "p092-t348"}
+{"controle": "en-tete-repete", "tableau": "p092-t535"}
+{"controle": "en-tete-repete", "tableau": "p121-t167"}
+{"controle": "en-tete-repete", "tableau": "p122-t155"}
+{"controle": "en-tete-repete", "tableau": "p153-t164"}
+{"controle": "en-tete-repete", "tableau": "p153-t568"}
+{"controle": "montant-en-double", "tableau": "p123-t583"}

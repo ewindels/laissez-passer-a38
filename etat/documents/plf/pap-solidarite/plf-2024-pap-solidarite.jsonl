@@ -1,2 +1,9 @@
-{"cellule": "8 342 8 342", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2024-pap-solidarite", "documents": ["plf-2024-pap-solidarite"], "id": "49e90ce61a4bf2f3", "ligne": 5897, "tableau": "p169-t522"}
-{"cellule": "8 298 8 298", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2024-pap-solidarite", "documents": ["plf-2024-pap-solidarite"], "id": "cbb78e36380005b6", "ligne": 5897, "tableau": "p169-t522"}
+{"controle": "chevron-seul", "tableau": "p110-t275"}
+{"controle": "en-tete-repete", "tableau": "p032-t446"}
+{"controle": "en-tete-repete", "tableau": "p033-t569"}
+{"controle": "en-tete-repete", "tableau": "p076-t446"}
+{"controle": "en-tete-repete", "tableau": "p078-t314"}
+{"controle": "en-tete-repete", "tableau": "p078-t606"}
+{"controle": "en-tete-repete", "tableau": "p079-t515"}
+{"controle": "en-tete-repete", "tableau": "p108-t446"}
+{"controle": "montant-en-double", "tableau": "p169-t522"}

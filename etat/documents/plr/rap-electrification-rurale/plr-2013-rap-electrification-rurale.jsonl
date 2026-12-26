@@ -1,5 +1,14 @@
-{"controle": "nombres-isoles", "doc": "plr-2013-rap-electrification-rurale", "documents": ["plr-2013-rap-electrification-rurale"], "id": "60bf89d5b4dc3545", "ligne": 526, "page": 26, "paragraphes": 5}
-{"cellule": "377 000 000 374 318 726", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2013-rap-electrification-rurale", "documents": ["plr-2013-rap-electrification-rurale"], "id": "258caedbe307baee", "ligne": 134, "tableau": "p009-t242"}
-{"cellule": "377 000 000 347 744 929", "colonne": 4, "controle": "plusieurs-montants", "doc": "plr-2013-rap-electrification-rurale", "documents": ["plr-2013-rap-electrification-rurale"], "id": "6109b07817be1acb", "ligne": 134, "tableau": "p009-t242"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2013-rap-electrification-rurale", "documents": ["plr-2013-rap-electrification-rurale"], "id": "ec3550ead9024247", "ligne": 1046, "tableau": "p041-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2013-rap-electrification-rurale", "documents": ["plr-2013-rap-electrification-rurale"], "id": "bdbf263603348a93", "ligne": 230, "texte": "### ÉLECTRIFICATION RURALE MINISTRE CONCERNÉ AU TITRE DE L'EXERCICE 2013 : PHILIPPE MARTIN, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
+{"controle": "en-tete-repete", "tableau": "p020-t254"}
+{"controle": "en-tete-repete", "tableau": "p021-t254"}
+{"controle": "en-tete-repete", "tableau": "p022-t255"}
+{"controle": "en-tete-repete", "tableau": "p022-t418"}
+{"controle": "en-tete-repete", "tableau": "p025-t221"}
+{"controle": "en-tete-repete", "tableau": "p036-t254"}
+{"controle": "en-tete-repete", "tableau": "p036-t528"}
+{"controle": "en-tete-repete", "tableau": "p037-t255"}
+{"controle": "en-tete-repete", "tableau": "p037-t441"}
+{"controle": "en-tete-repete", "tableau": "p040-t221"}
+{"controle": "nombres-isoles", "page": 26}
+{"controle": "plusieurs-montants", "tableau": "p009-t242"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p041-t170"}
+{"controle": "titre-ministre-colle", "page": 15}

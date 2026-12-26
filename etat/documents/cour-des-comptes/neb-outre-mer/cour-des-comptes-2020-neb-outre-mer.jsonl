@@ -1,1 +1,4 @@
-{"cellule": "20,2 20,2", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2020-neb-outre-mer", "documents": ["cour-des-comptes-2020-neb-outre-mer"], "id": "d2cf5a404fa616fb", "ligne": 467, "tableau": "p026-t443"}
+{"controle": "en-tete-repete", "tableau": "p020-t280"}
+{"controle": "en-tete-repete", "tableau": "p025-t525"}
+{"controle": "en-tete-repete", "tableau": "p072-t455"}
+{"controle": "montant-en-double", "tableau": "p026-t443"}

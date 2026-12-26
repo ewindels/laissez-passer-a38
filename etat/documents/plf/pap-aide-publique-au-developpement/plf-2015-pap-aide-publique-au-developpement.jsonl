@@ -1,4 +1,19 @@
-{"cellule": "26 26", "colonne": 6, "controle": "montant-en-double", "doc": "plf-2015-pap-aide-publique-au-developpement", "documents": ["plf-2015-pap-aide-publique-au-developpement"], "id": "8d92508c768f5ff3", "ligne": 2358, "tableau": "p088-t428"}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-aide-publique-au-developpement", "documents": ["plf-2015-pap-aide-publique-au-developpement"], "id": "645090cf318d1e63", "ligne": 526, "page": 25, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plf-2015-pap-aide-publique-au-developpement", "documents": ["plf-2015-pap-aide-publique-au-developpement"], "id": "f5e9a210cecf5ab1", "ligne": 1117, "page": 52, "paragraphes": 3}
-{"controle": "titre-ministre-colle", "doc": "plf-2015-pap-aide-publique-au-developpement", "documents": ["plf-2015-pap-aide-publique-au-developpement"], "id": "de4ebc3532cff52e", "ligne": 216, "texte": "### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ : MICHEL SAPIN, MINISTRE DES FINANCES ET DES COMPTES PUBLICS"}
+{"controle": "chevron-seul", "tableau": "p023-t342"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p011-t244"}
+{"controle": "en-tete-repete", "tableau": "p023-t342"}
+{"controle": "en-tete-repete", "tableau": "p024-t221"}
+{"controle": "en-tete-repete", "tableau": "p058-t254"}
+{"controle": "en-tete-repete", "tableau": "p058-t446"}
+{"controle": "en-tete-repete", "tableau": "p059-t255"}
+{"controle": "en-tete-repete", "tableau": "p059-t446"}
+{"controle": "en-tete-repete", "tableau": "p061-t221"}
+{"controle": "en-tete-repete", "tableau": "p062-t334"}
+{"controle": "en-tete-repete", "tableau": "p067-t548"}
+{"controle": "en-tete-repete", "tableau": "p072-t170"}
+{"controle": "en-tete-repete", "tableau": "p090-t454"}
+{"controle": "en-tete-repete", "tableau": "p090-t644"}
+{"controle": "montant-en-double", "tableau": "p088-t428"}
+{"controle": "nombres-isoles", "page": 25}
+{"controle": "nombres-isoles", "page": 52}
+{"controle": "titre-ministre-colle", "page": 13}

@@ -1,18 +1,65 @@
-{"cellule": "4 438 908 790 4 438 908 790", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "0de61a68f4dd30e4", "ligne": 1385, "tableau": "p049-t358"}
-{"cellule": "271 548 467 271 548 467", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "1d64b58fb225f85b", "ligne": 1391, "tableau": "p049-t358-x309"}
-{"cellule": "2 194 738 311 2 194 738 311", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "347850e11ecfba0a", "ligne": 1391, "tableau": "p049-t358-x309"}
-{"cellule": "2 466 286 778 2 466 286 778", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "3c868f119bf5e465", "ligne": 1391, "tableau": "p049-t358-x309"}
-{"cellule": "-5 187 915 -5 187 915", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "5fbd5866e3f570a5", "ligne": 1385, "tableau": "p049-t358"}
-{"cellule": "2 590 997 363 2 590 997 363", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "652d32737081bb8e", "ligne": 1385, "tableau": "p049-t358"}
-{"cellule": "1 853 099 342 1 853 099 342", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "c00e58e22f9ac30a", "ligne": 1385, "tableau": "p049-t358"}
-{"cellule": "61 254 835 61 254 835", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "c027e0d002d51480", "ligne": 8408, "tableau": "p255-t358"}
-{"cellule": "36 200 000 36 200 000", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "d741ca447da64755", "ligne": 8414, "tableau": "p255-t358-x309"}
-{"cellule": "225 530 000 282 794 315 CP = 282 794 315 €", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "1681d4ed73d2f746", "ligne": 1713, "tableau": "p057-t313"}
-{"cellule": "260 013 616 260 631 239 263 338 616 AE = 432 470 359 € CP = 435 795 359 € AE = 172 456 743 € CP = 172 456 743 €", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "6b48d17507977280", "ligne": 2314, "tableau": "p072-t627"}
-{"cellule": "828 556 213 152 987 270", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "81c5b1a74269ff52", "ligne": 8408, "tableau": "p255-t358"}
-{"cellule": "800 202 479 124 633 536", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "c46574861ebc06af", "ligne": 8414, "tableau": "p255-t358-x309"}
-{"cellule": "889 811 048 214 242 105", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "d1ff4515f8a39f9a", "ligne": 8408, "tableau": "p255-t358"}
-{"cellule": "836 402 479 160 833 536", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "ed9190eb77dd8b68", "ligne": 8414, "tableau": "p255-t358-x309"}
-{"cellule": "249 100 000 324 788 935 AE = 324 788 935 €", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "ff9d0bb0358818e1", "ligne": 1713, "tableau": "p057-t313"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "7f7dbb40411cdc69", "ligne": 6211, "tableau": "p183-t184"}
-{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "bcf587a116427d45", "ligne": 4137, "tableau": "p124-t184"}
+{"controle": "chevron-seul", "tableau": "p030-t342"}
+{"controle": "chevron-seul", "tableau": "p034-t162"}
+{"controle": "chevron-seul", "tableau": "p115-t342"}
+{"controle": "chevron-seul", "tableau": "p159-t154"}
+{"controle": "chevron-seul", "tableau": "p168-t342"}
+{"controle": "en-tete-repete", "tableau": "p024-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t522"}
+{"controle": "en-tete-repete", "tableau": "p025-t377"}
+{"controle": "en-tete-repete", "tableau": "p030-t342"}
+{"controle": "en-tete-repete", "tableau": "p034-t162"}
+{"controle": "en-tete-repete", "tableau": "p036-t236"}
+{"controle": "en-tete-repete", "tableau": "p057-t313"}
+{"controle": "en-tete-repete", "tableau": "p072-t627"}
+{"controle": "en-tete-repete", "tableau": "p081-t616"}
+{"controle": "en-tete-repete", "tableau": "p082-t131"}
+{"controle": "en-tete-repete", "tableau": "p082-t336"}
+{"controle": "en-tete-repete", "tableau": "p083-t654"}
+{"controle": "en-tete-repete", "tableau": "p084-t157"}
+{"controle": "en-tete-repete", "tableau": "p088-t155"}
+{"controle": "en-tete-repete", "tableau": "p088-t346"}
+{"controle": "en-tete-repete", "tableau": "p095-t228"}
+{"controle": "en-tete-repete", "tableau": "p095-t419"}
+{"controle": "en-tete-repete", "tableau": "p098-t216"}
+{"controle": "en-tete-repete", "tableau": "p098-t407"}
+{"controle": "en-tete-repete", "tableau": "p110-t255"}
+{"controle": "en-tete-repete", "tableau": "p110-t464"}
+{"controle": "en-tete-repete", "tableau": "p111-t377"}
+{"controle": "en-tete-repete", "tableau": "p115-t342"}
+{"controle": "en-tete-repete", "tableau": "p116-t460"}
+{"controle": "en-tete-repete", "tableau": "p117-t236"}
+{"controle": "en-tete-repete", "tableau": "p143-t464"}
+{"controle": "en-tete-repete", "tableau": "p143-t655"}
+{"controle": "en-tete-repete", "tableau": "p146-t155"}
+{"controle": "en-tete-repete", "tableau": "p146-t346"}
+{"controle": "en-tete-repete", "tableau": "p159-t154"}
+{"controle": "en-tete-repete", "tableau": "p160-t254"}
+{"controle": "en-tete-repete", "tableau": "p161-t254"}
+{"controle": "en-tete-repete", "tableau": "p162-t255"}
+{"controle": "en-tete-repete", "tableau": "p162-t535"}
+{"controle": "en-tete-repete", "tableau": "p163-t377"}
+{"controle": "en-tete-repete", "tableau": "p168-t342"}
+{"controle": "en-tete-repete", "tableau": "p169-t236"}
+{"controle": "en-tete-repete", "tableau": "p179-t349"}
+{"controle": "en-tete-repete", "tableau": "p180-t299"}
+{"controle": "en-tete-repete", "tableau": "p216-t280"}
+{"controle": "en-tete-repete", "tableau": "p216-t471"}
+{"controle": "en-tete-repete", "tableau": "p234-t254"}
+{"controle": "en-tete-repete", "tableau": "p235-t254"}
+{"controle": "en-tete-repete", "tableau": "p236-t255"}
+{"controle": "en-tete-repete", "tableau": "p236-t516"}
+{"controle": "en-tete-repete", "tableau": "p237-t377"}
+{"controle": "en-tete-repete", "tableau": "p242-t236"}
+{"controle": "en-tete-repete", "tableau": "p252-t162"}
+{"controle": "en-tete-repete", "tableau": "p271-t412"}
+{"controle": "en-tete-repete", "tableau": "p271-t603"}
+{"controle": "montant-en-double", "tableau": "p049-t358"}
+{"controle": "montant-en-double", "tableau": "p049-t358-x309"}
+{"controle": "montant-en-double", "tableau": "p255-t358"}
+{"controle": "montant-en-double", "tableau": "p255-t358-x309"}
+{"controle": "plusieurs-montants", "tableau": "p057-t313"}
+{"controle": "plusieurs-montants", "tableau": "p072-t627"}
+{"controle": "plusieurs-montants", "tableau": "p255-t358"}
+{"controle": "plusieurs-montants", "tableau": "p255-t358-x309"}
+{"controle": "suivi-cp-en-grille", "tableau": "p124-t184"}
+{"controle": "suivi-cp-en-grille", "tableau": "p183-t184"}

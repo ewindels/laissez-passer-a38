@@ -1,2 +1,10 @@
-{"cellule": "41 197 000 000 41 197 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2018-projet-de-loi", "documents": ["plf-2018-projet-de-loi"], "id": "783ce014b2bff957", "ligne": 6443, "tableau": "p194-t128"}
-{"cellule": "41 548 000 000 41 548 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2018-projet-de-loi", "documents": ["plf-2018-projet-de-loi"], "id": "ab6f6f10b979961e", "ligne": 6443, "tableau": "p194-t128"}
+{"controle": "chevron-seul", "tableau": "p024-t148"}
+{"controle": "chevron-seul", "tableau": "p159-t130"}
+{"controle": "chevron-seul", "tableau": "p162-t178"}
+{"controle": "chevron-seul", "tableau": "p179-t247"}
+{"controle": "chevron-seul", "tableau": "p187-t221"}
+{"controle": "chevron-seul", "tableau": "p194-t128"}
+{"controle": "en-tete-repete", "tableau": "p182-t246"}
+{"controle": "en-tete-repete", "tableau": "p182-t597"}
+{"controle": "en-tete-repete", "tableau": "p187-t221"}
+{"controle": "montant-en-double", "tableau": "p194-t128"}

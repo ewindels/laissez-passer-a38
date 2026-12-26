@@ -1,23 +1,26 @@
-{"cellule": "134,6 134,6", "colonne": 0, "controle": "montant-en-double", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "f85c3d5f6a64e78f", "ligne": 1903, "tableau": "p087-t429"}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "10ba997b957fe14c", "ligne": 1380, "page": 60, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "15381b711a018d96", "ligne": 795, "page": 32, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "1ca3e3a629696c05", "ligne": 1412, "page": 62, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "28a631af3b07b63a", "ligne": 1147, "page": 50, "paragraphes": 9}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "2b71caeed93c972a", "ligne": 871, "page": 36, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "32c9b82de030aa99", "ligne": 743, "page": 30, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "6fb67f60ac1a330a", "ligne": 980, "page": 44, "paragraphes": 10}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "6ff8ce734c5ec33d", "ligne": 1243, "page": 54, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "85e260e4fd106ac2", "ligne": 390, "page": 16, "paragraphes": 20}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "9c7b249a3f5f2fc7", "ligne": 940, "page": 42, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "a974adbe4e38ac70", "ligne": 840, "page": 34, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "aa932545a0e36832", "ligne": 894, "page": 38, "paragraphes": 6}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "b3ed68e7690523e1", "ligne": 1824, "page": 85, "paragraphes": 7}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "c7b10226e6920e7b", "ligne": 199, "page": 7, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "c8eb7a2fb605f6df", "ligne": 1895, "page": 87, "paragraphes": 11}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "d044b170e7ab2c09", "ligne": 2312, "page": 107, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "d6865e0a01263aae", "ligne": 95, "page": 5, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "dc9764b1c74e5925", "ligne": 1116, "page": 48, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "e84904c561b858aa", "ligne": 681, "page": 28, "paragraphes": 12}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "edbac457f25dc6e8", "ligne": 141, "page": 6, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "f2d36d2c60222bd0", "ligne": 557, "page": 22, "paragraphes": 21}
-{"controle": "nombres-isoles", "doc": "plfss-2012-repss-financement", "documents": ["plfss-2012-repss-financement"], "id": "fdc0cdd11ea69308", "ligne": 51, "page": 3, "paragraphes": 6}
+{"controle": "chevron-seul", "tableau": "p084-t501"}
+{"controle": "en-tete-repete", "tableau": "p084-t501"}
+{"controle": "en-tete-repete", "tableau": "p086-t258"}
+{"controle": "montant-en-double", "tableau": "p087-t429"}
+{"controle": "nombres-isoles", "page": 107}
+{"controle": "nombres-isoles", "page": 16}
+{"controle": "nombres-isoles", "page": 22}
+{"controle": "nombres-isoles", "page": 28}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 32}
+{"controle": "nombres-isoles", "page": 34}
+{"controle": "nombres-isoles", "page": 36}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 3}
+{"controle": "nombres-isoles", "page": 42}
+{"controle": "nombres-isoles", "page": 44}
+{"controle": "nombres-isoles", "page": 48}
+{"controle": "nombres-isoles", "page": 50}
+{"controle": "nombres-isoles", "page": 54}
+{"controle": "nombres-isoles", "page": 5}
+{"controle": "nombres-isoles", "page": 60}
+{"controle": "nombres-isoles", "page": 62}
+{"controle": "nombres-isoles", "page": 6}
+{"controle": "nombres-isoles", "page": 7}
+{"controle": "nombres-isoles", "page": 85}
+{"controle": "nombres-isoles", "page": 87}

@@ -1,8 +1,13 @@
-{"controle": "nombres-isoles", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "074020db8ecbb5a2", "ligne": 3566, "page": 93, "paragraphes": 3}
-{"cellule": "1 469 105 1 16 0 0 2 3 0 0 33 717 0 419 102 7 12 128 6 732 4 861 0 129 24 448 7 617 7 197 5 162 400 6 759 2 114 188 490 0 3 789 2 953 100 182 5 019 1 705 129 3 987 967 772 738 105 3 767 602 159 835 64", "colonne": 7, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "00c80b3fc8f3ba3c", "ligne": 3221, "tableau": "p090-t036"}
-{"cellule": "355 178 685 699 138 29 166 479 13 0 1 335 3 513 514 190 222 572 5 489 3 368 314 14 14 5 323 3 609 2 374 2 429 163 1 688 3 333 357 232 0 128 1 667 986 44 443 21 2 332 102 92 8 8 78 5 3 17 1 0 0 22 0 0 ", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "20219c28be721541", "ligne": 3221, "tableau": "p090-t036"}
-{"cellule": "495 931 40 500 149 843 533 112", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "48dc44ab4c5b2835", "ligne": 1020, "tableau": "p034-t080"}
-{"cellule": "-1 457 128 983 861 138 29 305 482 13 0 2 577 13 254 514 -3 392 -301 395 -24 241 -22 836 3 428 14 74 -244 -1 223 -16 767 -10 150 -12 937 -1 453 -7 879 -7 274 -2 423 -293 0 -24 221 -26 662 1 086 226 -2 ", "colonne": 14, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "644d6856f27f10f2", "ligne": 3221, "tableau": "p090-t036"}
-{"cellule": "355 178 685 699 138 29 166 479 13 0 1 335 3 513 514 190 222 572 5 489 3 368 314 14 14 5 323 3 609 2 374 2 429 163 1 688 3 333 357 232 0 128 1 667 986 44 443 21 2 332 102 92 8 8 78 5 3 17 1 0 0 22 0 0 ", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "7e1d909ee0bdad3d", "ligne": 3221, "tableau": "p090-t036"}
-{"cellule": "-1 457 128 983 861 138 29 305 482 13 0 2 577 13 254 514 -3 392 -301 395 -24 241 -22 836 3 428 14 74 -244 -1 223 -16 767 -10 150 -12 937 -1 453 -7 879 -7 274 -2 423 -293 0 -24 221 -26 662 1 086 226 -2 ", "colonne": 15, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "8e4019fe152a1829", "ligne": 3221, "tableau": "p090-t036"}
-{"cellule": "1 469 105 1 16 0 0 2 3 0 0 33 717 0 419 102 7 12 128 6 732 4 861 0 129 24 448 7 617 7 197 5 162 400 6 759 2 114 188 490 0 3 789 2 953 100 182 5 019 1 705 129 3 987 967 772 738 105 3 767 602 159 835 64", "colonne": 6, "controle": "plusieurs-montants", "doc": "plf-2027-jaune-bpifrance", "documents": ["plf-2027-jaune-bpifrance"], "id": "dcea447146e5f799", "ligne": 3221, "tableau": "p090-t036"}
+{"controle": "chevron-seul", "tableau": "p022-t369"}
+{"controle": "chevron-seul", "tableau": "p023-t036"}
+{"controle": "chevron-seul", "tableau": "p029-t567"}
+{"controle": "chevron-seul", "tableau": "p032-t379"}
+{"controle": "chevron-seul", "tableau": "p049-t036"}
+{"controle": "chevron-seul", "tableau": "p089-t349"}
+{"controle": "chevron-seul", "tableau": "p090-t036"}
+{"controle": "en-tete-repete", "tableau": "p022-t369"}
+{"controle": "en-tete-repete", "tableau": "p049-t036"}
+{"controle": "en-tete-repete", "tableau": "p090-t036"}
+{"controle": "nombres-isoles", "page": 93}
+{"controle": "plusieurs-montants", "tableau": "p034-t080"}
+{"controle": "plusieurs-montants", "tableau": "p090-t036"}

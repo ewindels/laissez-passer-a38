@@ -1,2 +1,1 @@
-{"cellule": "200 000 000 200 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2019-pap-participations-financieres-de-l-etat", "documents": ["plf-2019-pap-participations-financieres-de-l-etat"], "id": "4d965646aa45c2cf", "ligne": 900, "tableau": "p031-t156"}
-{"cellule": "200 000 000 200 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2019-pap-participations-financieres-de-l-etat", "documents": ["plf-2019-pap-participations-financieres-de-l-etat"], "id": "5faf8e0246375fe9", "ligne": 900, "tableau": "p031-t156"}
+{"controle": "montant-en-double", "tableau": "p031-t156"}

@@ -1,48 +1,64 @@
-{"cellule": "677 625 077 677 625 077", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "2077129ee7002730", "ligne": 19371, "tableau": "p493-t706"}
-{"cellule": "307 118 058 307 118 058", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "4c64d4b0933eb0cf", "ligne": 19315, "tableau": "p492-t630"}
-{"cellule": "712 560 630 712 560 630", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "4d6fa8619428be74", "ligne": 19314, "tableau": "p492-t630"}
-{"cellule": "307 118 058 307 118 058", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "74048ca435944e3a", "ligne": 19364, "tableau": "p493-t706"}
-{"cellule": "677 625 077 677 625 077", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "76058bbf717b35df", "ligne": 19321, "tableau": "p492-t630"}
-{"cellule": "677 625 077 677 625 077", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "b55f1318b0339c85", "ligne": 19322, "tableau": "p492-t630"}
-{"cellule": "712 560 630 712 560 630", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "bdf63357bae7baae", "ligne": 19363, "tableau": "p493-t706"}
-{"cellule": "2 901 341 881 2 901 341 881", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "c3245bd5474304cd", "ligne": 19313, "tableau": "p492-t630"}
-{"cellule": "2 901 341 881 2 901 341 881", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "ea9e4a206a5c60bb", "ligne": 19362, "tableau": "p493-t706"}
-{"cellule": "677 625 077 677 625 077", "colonne": 5, "controle": "montant-en-double", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "f7ebe46342d6942d", "ligne": 19370, "tableau": "p493-t706"}
-{"cellule": "› 10.01 – Soutien à l'injection de biométhane 543 798 600 496 021 461", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "02f959bc7c7747c4", "ligne": 19366, "tableau": "p493-t706"}
-{"cellule": "Total des AE consommées -18 388 630 2 800 124 860 652 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "0955619a038ae506", "ligne": 17087, "tableau": "p429-t262"}
-{"cellule": "Total des CP consommés 2 647 878 844 169 619 114 42 575 574 12 129 047", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "09634bf5bbfc5ac3", "ligne": 20771, "tableau": "p531-t164"}
-{"cellule": "› 09.04 – Bio-énergies 712 560 630 712 560 630", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "09ae7940e294f78e", "ligne": 19314, "tableau": "p492-t630"}
-{"cellule": "Total des CP ouverts 2 811 822 861 234 440 223 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "14cd23d4cb0957aa", "ligne": 20684, "tableau": "p529-t164"}
-{"cellule": "Total des CP prévus en LFI 50 668 264 772 053 457 37 086 034 212 392 507 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "1d36010bb13e4a32", "ligne": 13863, "tableau": "p349-t636"}
-{"cellule": "› 10.01 – Soutien à l'injection de biométhane 543 798 600 496 021 461", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "274b96a054173841", "ligne": 19317, "tableau": "p492-t630"}
-{"cellule": "› 11.01 – Soutien à la transition énergétique dans les ZNI 678 562 304 628 219 606", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "3a29770738cd95d7", "ligne": 19319, "tableau": "p492-t630"}
-{"cellule": "Total des CP prévus en LFI 97 741 778 3 526 719 123 493 194 4 489 527", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "3a4b5dd298689a30", "ligne": 7090, "tableau": "p177-t450"}
-{"cellule": "› 15.02 – Frais d'intermédiation 735 972 154 712 581 260", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "4416c818c10e8fa8", "ligne": 19380, "tableau": "p493-t706"}
-{"cellule": "543 798 600 496 021 461", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "4573c25b57bac059", "ligne": 19317, "tableau": "p492-t630"}
-{"cellule": "› 11.01 – Soutien à la transition énergétique dans les ZNI 678 562 304 628 219 606", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "4b7ca1736dc81c2c", "ligne": 19368, "tableau": "p493-t706"}
-{"cellule": "543 798 600 496 021 461", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "5a29f94643b2fd91", "ligne": 19365, "tableau": "p493-t706"}
-{"cellule": "10 – Soutien à l'injection de biométhane 543 798 600 496 021 461", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "5e4f302c786debe2", "ligne": 19365, "tableau": "p493-t706"}
-{"cellule": "Total des CP consommés 41 022 619 696 341 858 21 923 927 163 429 243 877 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "618e806d43572001", "ligne": 13925, "tableau": "p351-t164"}
-{"cellule": "10 – Soutien à l'injection de biométhane 543 798 600 496 021 461", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "69303bd983e55501", "ligne": 19316, "tableau": "p492-t630"}
-{"cellule": "543 798 600 496 021 461", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "748edf1017a5d54e", "ligne": 19316, "tableau": "p492-t630"}
-{"cellule": "› 09.05 – Autres énergies 307 118 058 307 118 058", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "7e116c65d0e3742f", "ligne": 19315, "tableau": "p492-t630"}
-{"cellule": "678 562 304 628 219 606", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "84083797c2abd6b8", "ligne": 19368, "tableau": "p493-t706"}
-{"cellule": "Total des AE prévues en LFI 99 035 034 3 594 823 122 109 975 4 493 618", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "8b9d5c57ced7399b", "ligne": 7073, "tableau": "p177-t259"}
-{"cellule": "› 09.05 – Autres énergies 307 118 058 307 118 058", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "9b4264204b28f70b", "ligne": 19364, "tableau": "p493-t706"}
-{"cellule": "Total des AE consommées 2 647 878 844 166 818 616 631 589 12 070 812", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "a5c6e3d9068dd93f", "ligne": 20729, "tableau": "p530-t259"}
-{"cellule": "Total des CP consommés 43 044 504 768 225 497 22 949 879 203 630 019 3 250 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "ad04a5cfe5d56504", "ligne": 13867, "tableau": "p349-t636"}
-{"cellule": "Total des AE consommées 98 435 410 688 352 125 390 665 4 658 687", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "b5cd3dcd259e5d3a", "ligne": 7074, "tableau": "p177-t259"}
-{"cellule": "Total des AE ouvertes 2 811 822 861 194 944 730 (hors titre 2)", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "b68624acd16a170c", "ligne": 20639, "tableau": "p528-t263"}
-{"cellule": "Total des CP prévus en LFI 49 412 485 716 900 752 37 236 034 185 392 507 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "c034b690dd800590", "ligne": 13924, "tableau": "p351-t164"}
-{"cellule": "Total des AE consommées 41 022 619 716 731 231 18 239 751 309 906 956 2 116 200", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "c54669696d69d134", "ligne": 13897, "tableau": "p350-t486"}
-{"cellule": "› 09.04 – Bio-énergies 712 560 630 712 560 630", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "c95bb474453158aa", "ligne": 19363, "tableau": "p493-t706"}
-{"cellule": "543 798 600 496 021 461", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "d5f0a76f4c69e4f1", "ligne": 19366, "tableau": "p493-t706"}
-{"cellule": "Total des CP consommés 111 879 172 660 049 124 026 063 4 214 027", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "e087465fa22553e1", "ligne": 7091, "tableau": "p177-t450"}
-{"cellule": "678 562 304 628 219 606", "colonne": 5, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "e4e2f66224057259", "ligne": 19319, "tableau": "p492-t630"}
-{"cellule": "Total des AE prévues en LFI 2 646 003 027 189 054 093 1 603 507 10 444 965", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "e965109cddf6116f", "ligne": 20728, "tableau": "p530-t259"}
-{"cellule": "12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques 677 625 077 677 625 077", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "eac14a602c28ea4f", "ligne": 19370, "tableau": "p493-t706"}
-{"cellule": "› 15.02 – Frais d'intermédiation 735 972 154 712 581 260", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "f04f059795da0ec4", "ligne": 19331, "tableau": "p492-t630"}
-{"cellule": "Total des CP consommés 93 170 052 2 638 092 746 652 000", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "f493455022633a91", "ligne": 17110, "tableau": "p429-t517"}
-{"cellule": "Total des AE prévues en LFI 49 412 485 764 854 410 59 599 449 365 137 223 0", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "fa9be122f29f85cc", "ligne": 13896, "tableau": "p350-t486"}
-{"cellule": "12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques 677 625 077 677 625 077", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "fb6781ad3aca2408", "ligne": 19321, "tableau": "p492-t630"}
-{"cellule": "Total des CP prévus en LFI 2 646 003 027 199 032 730 11 886 752 10 444 965", "colonne": 0, "controle": "plusieurs-montants", "doc": "plr-2022-rap-ecologie", "documents": ["plr-2022-rap-ecologie"], "id": "fc11a9deb0f70c7a", "ligne": 20770, "tableau": "p531-t164"}
+{"controle": "chevron-seul", "tableau": "p049-t580"}
+{"controle": "chevron-seul", "tableau": "p050-t476"}
+{"controle": "chevron-seul", "tableau": "p051-t234"}
+{"controle": "chevron-seul", "tableau": "p080-t619"}
+{"controle": "chevron-seul", "tableau": "p364-t544"}
+{"controle": "chevron-seul", "tableau": "p386-t490"}
+{"controle": "en-tete-repete", "tableau": "p105-t213"}
+{"controle": "en-tete-repete", "tableau": "p105-t498"}
+{"controle": "en-tete-repete", "tableau": "p111-t241"}
+{"controle": "en-tete-repete", "tableau": "p111-t526"}
+{"controle": "en-tete-repete", "tableau": "p114-t464"}
+{"controle": "en-tete-repete", "tableau": "p115-t213"}
+{"controle": "en-tete-repete", "tableau": "p115-t498"}
+{"controle": "en-tete-repete", "tableau": "p121-t213"}
+{"controle": "en-tete-repete", "tableau": "p121-t498"}
+{"controle": "en-tete-repete", "tableau": "p162-t213"}
+{"controle": "en-tete-repete", "tableau": "p162-t498"}
+{"controle": "en-tete-repete", "tableau": "p198-t300"}
+{"controle": "en-tete-repete", "tableau": "p216-t580"}
+{"controle": "en-tete-repete", "tableau": "p228-t385"}
+{"controle": "en-tete-repete", "tableau": "p229-t141"}
+{"controle": "en-tete-repete", "tableau": "p236-t204"}
+{"controle": "en-tete-repete", "tableau": "p236-t489"}
+{"controle": "en-tete-repete", "tableau": "p246-t269"}
+{"controle": "en-tete-repete", "tableau": "p246-t554"}
+{"controle": "en-tete-repete", "tableau": "p261-t204"}
+{"controle": "en-tete-repete", "tableau": "p261-t489"}
+{"controle": "en-tete-repete", "tableau": "p319-t438"}
+{"controle": "en-tete-repete", "tableau": "p320-t141"}
+{"controle": "en-tete-repete", "tableau": "p327-t213"}
+{"controle": "en-tete-repete", "tableau": "p327-t498"}
+{"controle": "en-tete-repete", "tableau": "p334-t213"}
+{"controle": "en-tete-repete", "tableau": "p334-t498"}
+{"controle": "en-tete-repete", "tableau": "p364-t544"}
+{"controle": "en-tete-repete", "tableau": "p403-t506"}
+{"controle": "en-tete-repete", "tableau": "p404-t141"}
+{"controle": "en-tete-repete", "tableau": "p411-t489"}
+{"controle": "en-tete-repete", "tableau": "p414-t409"}
+{"controle": "en-tete-repete", "tableau": "p415-t141"}
+{"controle": "en-tete-repete", "tableau": "p471-t213"}
+{"controle": "en-tete-repete", "tableau": "p471-t498"}
+{"controle": "en-tete-repete", "tableau": "p474-t204"}
+{"controle": "en-tete-repete", "tableau": "p474-t489"}
+{"controle": "en-tete-repete", "tableau": "p479-t516"}
+{"controle": "en-tete-repete", "tableau": "p480-t141"}
+{"controle": "en-tete-repete", "tableau": "p574-t446"}
+{"controle": "en-tete-repete", "tableau": "p575-t141"}
+{"controle": "en-tete-repete", "tableau": "p581-t308"}
+{"controle": "en-tete-repete", "tableau": "p581-t593"}
+{"controle": "montant-en-double", "tableau": "p492-t630"}
+{"controle": "montant-en-double", "tableau": "p493-t706"}
+{"controle": "plusieurs-montants", "tableau": "p177-t259"}
+{"controle": "plusieurs-montants", "tableau": "p177-t450"}
+{"controle": "plusieurs-montants", "tableau": "p349-t636"}
+{"controle": "plusieurs-montants", "tableau": "p350-t486"}
+{"controle": "plusieurs-montants", "tableau": "p351-t164"}
+{"controle": "plusieurs-montants", "tableau": "p429-t262"}
+{"controle": "plusieurs-montants", "tableau": "p429-t517"}
+{"controle": "plusieurs-montants", "tableau": "p492-t630"}
+{"controle": "plusieurs-montants", "tableau": "p493-t706"}
+{"controle": "plusieurs-montants", "tableau": "p528-t263"}
+{"controle": "plusieurs-montants", "tableau": "p529-t164"}
+{"controle": "plusieurs-montants", "tableau": "p530-t259"}
+{"controle": "plusieurs-montants", "tableau": "p531-t164"}

@@ -1,12 +1,37 @@
-{"cellule": "2 000 000 2 000 000", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "45047bee3ab85840", "ligne": 3844, "tableau": "p101-t293"}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "5f09dc73868294f9", "ligne": 5554, "page": 146, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "7c1a53f10f98d7e2", "ligne": 823, "page": 30, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "c784d88347f1b332", "ligne": 3909, "page": 103, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "c996033d2818b5af", "ligne": 5385, "page": 143, "paragraphes": 27}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "d15c580409d11b9e", "ligne": 3720, "page": 99, "paragraphes": 4}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "fd174a5d89c70f37", "ligne": 3003, "page": 84, "paragraphes": 8}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "fe03c8e23486a66b", "ligne": 3060, "page": 85, "paragraphes": 5}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "0511bc5c27eff742", "ligne": 5284, "tableau": "p139-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "5838bdb906133de0", "ligne": 3246, "tableau": "p089-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "880e2c99ed4aac07", "ligne": 4913, "texte": "#### DÉVELOPPEMENT SOLIDAIRE ET MIGRATIONS MINISTRE CONCERNÉ : MANUEL VALLS, MINISTRE DE L’INTÉRIEUR"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-aide-publique-au-developpement", "documents": ["plr-2012-rap-aide-publique-au-developpement"], "id": "eb45aed585b7badb", "ligne": 335, "texte": "#### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES"}
+{"controle": "chevron-seul", "tableau": "p028-t342"}
+{"controle": "chevron-seul", "tableau": "p080-t597"}
+{"controle": "chevron-seul", "tableau": "p136-t342"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p024-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t448"}
+{"controle": "en-tete-repete", "tableau": "p025-t377"}
+{"controle": "en-tete-repete", "tableau": "p028-t342"}
+{"controle": "en-tete-repete", "tableau": "p071-t255"}
+{"controle": "en-tete-repete", "tableau": "p071-t478"}
+{"controle": "en-tete-repete", "tableau": "p072-t377"}
+{"controle": "en-tete-repete", "tableau": "p079-t531"}
+{"controle": "en-tete-repete", "tableau": "p116-t406"}
+{"controle": "en-tete-repete", "tableau": "p116-t598"}
+{"controle": "en-tete-repete", "tableau": "p119-t477"}
+{"controle": "en-tete-repete", "tableau": "p119-t668"}
+{"controle": "en-tete-repete", "tableau": "p131-t254"}
+{"controle": "en-tete-repete", "tableau": "p131-t479"}
+{"controle": "en-tete-repete", "tableau": "p132-t255"}
+{"controle": "en-tete-repete", "tableau": "p132-t418"}
+{"controle": "en-tete-repete", "tableau": "p133-t377"}
+{"controle": "en-tete-repete", "tableau": "p136-t342"}
+{"controle": "en-tete-repete", "tableau": "p137-t221"}
+{"controle": "en-tete-repete", "tableau": "p141-t576"}
+{"controle": "en-tete-repete", "tableau": "p144-t703"}
+{"controle": "montant-en-double", "tableau": "p101-t293"}
+{"controle": "nombres-isoles", "page": 103}
+{"controle": "nombres-isoles", "page": 143}
+{"controle": "nombres-isoles", "page": 146}
+{"controle": "nombres-isoles", "page": 30}
+{"controle": "nombres-isoles", "page": 84}
+{"controle": "nombres-isoles", "page": 85}
+{"controle": "nombres-isoles", "page": 99}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p089-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p139-t170"}
+{"controle": "titre-ministre-colle", "page": 127}
+{"controle": "titre-ministre-colle", "page": 15}

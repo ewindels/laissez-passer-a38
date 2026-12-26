@@ -1,15 +1,53 @@
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "1871e5028c8b064f", "ligne": 1135, "page": 38, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "75e779bcd9a7bec1", "ligne": 1082, "page": 37, "paragraphes": 14}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "9fdf14a6f9f8273c", "ligne": 1628, "page": 54, "paragraphes": 3}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "cca7d4c920c54eff", "ligne": 6530, "page": 192, "paragraphes": 5}
-{"controle": "nombres-isoles", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "d224e55065838c72", "ligne": 3552, "page": 108, "paragraphes": 3}
-{"cellule": "139 030 841 372 148 218 1 128 620", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "104dd8f0bcf535e0", "ligne": 6203, "tableau": "p185-t176"}
-{"cellule": "630 938 052 153 560 451 13 394 000 462 632 052 1 249 549", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "54df2ba20cacad4c", "ligne": 3480, "tableau": "p107-t298"}
-{"cellule": "629 336 052 153 560 451 13 394 000 461 132 052 1 249 549", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "5f449eaca5cf0aec", "ligne": 3480, "tableau": "p107-t298"}
-{"cellule": "139 030 841 372 148 218 1 128 620", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "e858cc00bb116671", "ligne": 6203, "tableau": "p185-t176"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "c0a05ddeb0877d1a", "ligne": 2106, "tableau": "p067-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "cea6b7f6a4b3234c", "ligne": 874, "tableau": "p031-t170"}
-{"controle": "suivi-cp-bandeau-fondu", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "d40ffdfe06f52563", "ligne": 4831, "tableau": "p145-t170"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "7278dfa33caa0cd5", "ligne": 2617, "texte": "#### HANDICAP ET DÉPENDANCE MINISTRE CONCERNÉ : NAJAT VALLAUD-BELKACEM, MINISTRE DES DROITS DES FEMMES, PORTE-PAROLE DU GOUVERNEMENT"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "cba0c9d788f32726", "ligne": 404, "texte": "#### LUTTE CONTRE LA PAUVRETÉ : REVENU DE SOLIDARITÉ ACTIVE ET EXPÉRIMENTATIONS SOCIALES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ"}
-{"controle": "titre-ministre-colle", "doc": "plr-2012-rap-solidarite", "documents": ["plr-2012-rap-solidarite"], "id": "ef6b29c203eb89fc", "ligne": 4336, "texte": "#### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES MINISTRE CONCERNÉ : MARISOL TOURAINE, MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ"}
+{"controle": "chevron-seul", "tableau": "p065-t137"}
+{"controle": "chevron-seul", "tableau": "p066-t697"}
+{"controle": "chevron-seul", "tableau": "p100-t342"}
+{"controle": "chevron-seul", "tableau": "p102-t375"}
+{"controle": "chevron-seul", "tableau": "p103-t137"}
+{"controle": "chevron-seul", "tableau": "p195-t139"}
+{"controle": "en-tete-repete", "tableau": "p007-t275"}
+{"controle": "en-tete-repete", "tableau": "p024-t255"}
+{"controle": "en-tete-repete", "tableau": "p024-t424"}
+{"controle": "en-tete-repete", "tableau": "p025-t377"}
+{"controle": "en-tete-repete", "tableau": "p028-t342"}
+{"controle": "en-tete-repete", "tableau": "p059-t255"}
+{"controle": "en-tete-repete", "tableau": "p059-t441"}
+{"controle": "en-tete-repete", "tableau": "p060-t377"}
+{"controle": "en-tete-repete", "tableau": "p063-t342"}
+{"controle": "en-tete-repete", "tableau": "p065-t137"}
+{"controle": "en-tete-repete", "tableau": "p076-t155"}
+{"controle": "en-tete-repete", "tableau": "p076-t346"}
+{"controle": "en-tete-repete", "tableau": "p095-t255"}
+{"controle": "en-tete-repete", "tableau": "p095-t516"}
+{"controle": "en-tete-repete", "tableau": "p096-t377"}
+{"controle": "en-tete-repete", "tableau": "p100-t342"}
+{"controle": "en-tete-repete", "tableau": "p102-t375"}
+{"controle": "en-tete-repete", "tableau": "p103-t137"}
+{"controle": "en-tete-repete", "tableau": "p106-t126"}
+{"controle": "en-tete-repete", "tableau": "p136-t254"}
+{"controle": "en-tete-repete", "tableau": "p136-t503"}
+{"controle": "en-tete-repete", "tableau": "p137-t255"}
+{"controle": "en-tete-repete", "tableau": "p137-t493"}
+{"controle": "en-tete-repete", "tableau": "p138-t377"}
+{"controle": "en-tete-repete", "tableau": "p142-t256"}
+{"controle": "en-tete-repete", "tableau": "p169-t254"}
+{"controle": "en-tete-repete", "tableau": "p171-t254"}
+{"controle": "en-tete-repete", "tableau": "p173-t255"}
+{"controle": "en-tete-repete", "tableau": "p175-t202"}
+{"controle": "en-tete-repete", "tableau": "p176-t377"}
+{"controle": "en-tete-repete", "tableau": "p182-t221"}
+{"controle": "en-tete-repete", "tableau": "p188-t135"}
+{"controle": "en-tete-repete", "tableau": "p209-t246"}
+{"controle": "en-tete-repete", "tableau": "p209-t437"}
+{"controle": "nombres-isoles", "page": 108}
+{"controle": "nombres-isoles", "page": 192}
+{"controle": "nombres-isoles", "page": 37}
+{"controle": "nombres-isoles", "page": 38}
+{"controle": "nombres-isoles", "page": 54}
+{"controle": "plusieurs-montants", "tableau": "p107-t298"}
+{"controle": "plusieurs-montants", "tableau": "p185-t176"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p031-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p067-t170"}
+{"controle": "suivi-cp-bandeau-fondu", "tableau": "p145-t170"}
+{"controle": "titre-ministre-colle", "page": 129}
+{"controle": "titre-ministre-colle", "page": 17}
+{"controle": "titre-ministre-colle", "page": 83}
