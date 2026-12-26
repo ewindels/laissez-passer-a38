@@ -45,3 +45,7 @@
 {"cellule": "88 000 88 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "a42e799b6d5c342e", "ligne": 4210, "tableau": "p123-t187"}
 {"cellule": "10 000 000 10 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "bbcb9da71ecdb5b5", "ligne": 4199, "tableau": "p123-t187"}
 {"cellule": "75 000 75 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "fc97dfa45c9ad88e", "ligne": 4210, "tableau": "p123-t187"}
+{"cellule": "259 205 580 56 900 000 2 300 000 200 000 000 5 580", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "1db4dc153532ad64", "ligne": 4208, "tableau": "p123-t187"}
+{"cellule": "200 745 000 43 500 000 7 000 000 150 000 000 245 000", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "730fba132bf560f4", "ligne": 4208, "tableau": "p123-t187"}
+{"cellule": "251 605 580 49 300 000 2 300 000 200 000 000 5 580", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "d59a4f504c2ec22e", "ligne": 4208, "tableau": "p123-t187"}
+{"cellule": "215 545 000 59 800 000 5 500 000 150 000 000 245 000", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2013-vm-t1", "documents": ["plf-2013-vm-t1"], "id": "f372e1a973ce602a", "ligne": 4208, "tableau": "p123-t187"}

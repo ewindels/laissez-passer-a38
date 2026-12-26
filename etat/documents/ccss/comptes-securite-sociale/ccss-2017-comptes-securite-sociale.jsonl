@@ -1,2 +1,4 @@
 {"cellule": "-103 -103", "colonne": 1, "controle": "montant-en-double", "doc": "ccss-2017-comptes-securite-sociale", "documents": ["ccss-2017-comptes-securite-sociale"], "id": "1f30796bc575f473", "ligne": 11104, "tableau": "p253-t423"}
 {"cellule": "-3 884 -3 884", "colonne": 3, "controle": "montant-en-double", "doc": "ccss-2017-comptes-securite-sociale", "documents": ["ccss-2017-comptes-securite-sociale"], "id": "2500d0bc06db03c9", "ligne": 7646, "tableau": "p175-t401"}
+{"cellule": "5 426 4 334 486 3 009 832 356 163 123 905 31 147", "colonne": 1, "controle": "plusieurs-montants", "doc": "ccss-2017-comptes-securite-sociale", "documents": ["ccss-2017-comptes-securite-sociale"], "id": "4477760a0d1c4bc9", "ligne": 3379, "tableau": "p083-t054"}
+{"controle": "tableau-une-colonne", "doc": "ccss-2017-comptes-securite-sociale", "documents": ["ccss-2017-comptes-securite-sociale"], "id": "27157534f8a2d116", "ligne": 4304, "tableau": "p109-t115"}

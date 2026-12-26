@@ -1,2 +1,4 @@
 {"cellule": "20 20", "colonne": 11, "controle": "montant-en-double", "doc": "plr-2006-rap-defense", "documents": ["plr-2006-rap-defense"], "id": "dce085c6d9093e3c", "ligne": 13350, "tableau": "p339-t371"}
 {"cellule": "24 24", "colonne": 11, "controle": "montant-en-double", "doc": "plr-2006-rap-defense", "documents": ["plr-2006-rap-defense"], "id": "e5843a8c438dc33c", "ligne": 13351, "tableau": "p339-t371"}
+{"cellule": "894 984 951 -97 000 000 797 984 951", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2006-rap-defense", "documents": ["plr-2006-rap-defense"], "id": "52c06ab3ed285376", "ligne": 6630, "tableau": "p182-t469"}
+{"cellule": "894 984 951 -97 000 000 797 984 951", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2006-rap-defense", "documents": ["plr-2006-rap-defense"], "id": "b6cef8bd588bad3f", "ligne": 6659, "tableau": "p183-t469"}

@@ -2,3 +2,4 @@
 {"cellule": "1 037 1 037", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2025-pap-ecologie", "documents": ["plf-2025-pap-ecologie"], "id": "328a20d04d9d62d5", "ligne": 3107, "tableau": "p088-t604"}
 {"cellule": "-2 798 500 000 -2 798 500 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2025-pap-ecologie", "documents": ["plf-2025-pap-ecologie"], "id": "a6090edc76dd8738", "ligne": 12050, "tableau": "p366-t136"}
 {"cellule": "-2 798 500 000 -2 798 500 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2025-pap-ecologie", "documents": ["plf-2025-pap-ecologie"], "id": "e1f2f716f9a92dc5", "ligne": 12050, "tableau": "p366-t136"}
+{"cellule": "1 142 916 832 1 007 314 569 645 481 362 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2025-pap-ecologie", "documents": ["plf-2025-pap-ecologie"], "id": "8b1235dc1e37011c", "ligne": 14772, "tableau": "p447-t413"}

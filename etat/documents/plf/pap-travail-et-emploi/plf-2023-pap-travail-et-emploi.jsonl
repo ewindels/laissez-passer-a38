@@ -10,3 +10,5 @@
 {"cellule": "5 548 5 548", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2023-pap-travail-et-emploi", "documents": ["plf-2023-pap-travail-et-emploi"], "id": "d5290b1052890bb5", "ligne": 5207, "tableau": "p141-t437"}
 {"cellule": "11 11", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-travail-et-emploi", "documents": ["plf-2023-pap-travail-et-emploi"], "id": "fd58ef517f198c12", "ligne": 5377, "tableau": "p145-t617"}
 {"cellule": "72 72", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2023-pap-travail-et-emploi", "documents": ["plf-2023-pap-travail-et-emploi"], "id": "fea3c7f4ce0f2185", "ligne": 5252, "tableau": "p142-t555"}
+{"cellule": "233 613 523 418 578 374", "colonne": 5, "controle": "plusieurs-montants", "doc": "plf-2023-pap-travail-et-emploi", "documents": ["plf-2023-pap-travail-et-emploi"], "id": "177f2add9747d105", "ligne": 358, "tableau": "p013-t250"}
+{"cellule": "23 613 523 414 578 374", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2023-pap-travail-et-emploi", "documents": ["plf-2023-pap-travail-et-emploi"], "id": "d4f1769b92849d7e", "ligne": 358, "tableau": "p013-t250"}

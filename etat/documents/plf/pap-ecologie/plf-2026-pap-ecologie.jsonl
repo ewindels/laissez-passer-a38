@@ -6,3 +6,4 @@
 {"cellule": "14,4 14,4", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2026-pap-ecologie", "documents": ["plf-2026-pap-ecologie"], "id": "72923abd163a37e4", "ligne": 2126, "tableau": "p061-t682"}
 {"cellule": "15,4 15,4", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2026-pap-ecologie", "documents": ["plf-2026-pap-ecologie"], "id": "9314f65043466c32", "ligne": 2126, "tableau": "p061-t682"}
 {"cellule": "415,7 415,7", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2026-pap-ecologie", "documents": ["plf-2026-pap-ecologie"], "id": "ac94908b6ee3d688", "ligne": 2126, "tableau": "p061-t682"}
+{"cellule": "1 085 834 766 969 516 553 869 896 701 CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026", "colonne": 1, "controle": "plusieurs-montants", "doc": "plf-2026-pap-ecologie", "documents": ["plf-2026-pap-ecologie"], "id": "14e6742b16c64850", "ligne": 14924, "tableau": "p443-t413"}
