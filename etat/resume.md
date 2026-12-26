@@ -9,21 +9,23 @@
 
 ## Anomalies
 
-87899 anomalies dans 3375 documents.
+88656 anomalies dans 3379 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
 | `caractere-prive` | 161 | 69 |
+| `cascade-de-niveaux` | 473 | 260 |
 | `cellules-indiscernables` | 75 | 18 |
 | `chevron-seul` | 15937 | 2151 |
 | `contradiction` | 113 | 54 |
+| `donnee-en-tete` | 208 | 35 |
 | `en-tete-repete` | 47740 | 2793 |
 | `hors-vocabulaire` | 505 | 27 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1543 | 704 |
 | `nombres-isoles` | 9328 | 1382 |
 | `plusieurs-montants` | 4988 | 1194 |
-| `rangee-coupee` | 909 | 493 |
+| `rangee-coupee` | 985 | 512 |
 | `sommaire-en-tableau` | 3084 | 1018 |
 | `somme-des-actions` | 122 | 37 |
 | `sous-code-sans-niveau` | 191 | 61 |

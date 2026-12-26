@@ -23,6 +23,7 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | Détecteur | Ce qu'il trouve |
 | --- | --- |
 | `hors-vocabulaire` | un tag absent du vocabulaire |
+| `cascade-de-niveaux` | des rangées sœurs lues en cascade, un « › » de plus à chaque rangée |
 | `cellules-indiscernables` | deux cellules d'un tableau avec les mêmes tags de sens |
 | `contradiction` | une même valeur (mêmes tags) imprimée différemment dans deux tableaux |
 | `somme-des-actions` | un total de programme qui n'est pas la somme de ses actions |
@@ -31,11 +32,12 @@ Un détecteur n'entre qu'après 50 anomalies tirées au hasard et vérifiées co
 | `titre-numero` | dans un texte de l'Assemblée, un titre fait d'un seul numéro d'alinéa |
 | `nombres-isoles` | une page avec trois paragraphes ou plus faits d'un seul nombre, hors tableau |
 | `tableau-une-colonne` | un tableau d'une colonne dont deux cellules portent trois nombres ou plus |
+| `donnee-en-tete` | des montants lus dans l'en-tête |
 | `en-tete-repete` | deux colonnes avec le même en-tête |
 | `chevron-seul` | une rangée dont la première cellule n'est que « › » (`docs/format.md`, § 5.5) |
 | `montant-en-double` | une cellule qui imprime deux fois le même montant |
 | `plusieurs-montants` | plusieurs montants dans une cellule : une suite de chiffres au-delà de 10^15, plusieurs nombres décimaux, ou une cellule que sa rangée et sa colonne disent faite de deux montants |
-| `rangee-coupee` | un libellé qui continue sur la rangée suivante |
+| `rangee-coupee` | un libellé ou une cellule de texte qui continue sur la rangée suivante |
 | `sous-code-sans-niveau` | une sous-action (« 04-60 ») au niveau de son action (« 04 ») |
 | `sommaire-en-tableau` | un sommaire (« intitulé \| page ») écrit en tableau |
 | `titre-courant-en-texte` | le titre courant et le numéro de page lus en paragraphes, en tête d'au moins trois pages (une anomalie par document) |
