@@ -70,22 +70,22 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 - Équilibre du compte et évaluation des recettes — p. 9
 - Récapitulation des crédits — p. 11
 - Programme 851 PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE — p. 15
-- Présentation stratégique du projet annuel de performances — p. 16
-- Présentation des crédits et des dépenses fiscales — p. 17
-- Présentation du programme et des actions — p. 20
-- Objectifs et indicateurs de performance — p. 23
-- Justification au premier euro — p. 24
+  - Présentation stratégique du projet annuel de performances — p. 16
+  - Présentation des crédits et des dépenses fiscales — p. 17
+  - Présentation du programme et des actions — p. 20
+  - Objectifs et indicateurs de performance — p. 23
+  - Justification au premier euro — p. 24
 - Programme 852 PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE — p. 29
-- Présentation stratégique du projet annuel de performances — p. 30
-- Présentation des crédits et des dépenses fiscales — p. 31
-- Présentation du programme et des actions — p. 34
-- Objectifs et indicateurs de performance — p. 37
-- Justification au premier euro — p. 38
+  - Présentation stratégique du projet annuel de performances — p. 30
+  - Présentation des crédits et des dépenses fiscales — p. 31
+  - Présentation du programme et des actions — p. 34
+  - Objectifs et indicateurs de performance — p. 37
+  - Justification au premier euro — p. 38
 - Programme 853 PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS — p. 43
-- Présentation stratégique du projet annuel de performances — p. 44
-- Présentation des crédits et des dépenses fiscales — p. 45
-- Présentation du programme et des actions — p. 48
-- Justification au premier euro — p. 51
+  - Présentation stratégique du projet annuel de performances — p. 44
+  - Présentation des crédits et des dépenses fiscales — p. 45
+  - Présentation du programme et des actions — p. 48
+  - Justification au premier euro — p. 51
 <!-- /sommaire -->
 
 <!-- p. 6 -->
@@ -123,7 +123,9 @@ La première section est :
 
 - débitée du montant des prêts consentis à des États étrangers, dans le cadre de la « Réserve pays émergents », pour financer des projets d’infrastructure dont la réalisation fait appel à des biens et services d’origine française ;
 
-- créditée des remboursements en capital sur les prêts ainsi consentis. La deuxième section, qui retrace l’exécution des accords conclus avec les gouvernements étrangers portant consolidation des dettes de leur pays envers la France, est :
+- créditée des remboursements en capital sur les prêts ainsi consentis.
+
+La deuxième section, qui retrace l’exécution des accords conclus avec les gouvernements étrangers portant consolidation des dettes de leur pays envers la France, est :
 
 - débitée des versements opérés par le gouvernement français en vertu de ces accords ;
 
@@ -132,7 +134,7 @@ La première section est :
 <!-- p. 8 -->
 <!-- entete-page: 8 Prêts à des États étrangers Mission PLF 2009 -->
 
-### La troisième section est :
+La troisième section est :
 
 - débitée du montant des prêts accordés à l’Agence française de développement pour des opérations de développement économique et social dans des États étrangers ;
 
@@ -161,9 +163,9 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 | Ministre de l’économie, de l’industrie et de l’emploi |  | 159 000 000 |  |
 | Total des autorisations d’engagement |  | 2 528 960 000 |  |
 | Totaux | 1 049 960 000 | 2 147 960 000 | -1 098 000 000 |
-<!-- /tableau -->
 
 (+ : excédent ;   - : charge)
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2009 -->
@@ -209,10 +211,10 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 | Section 1. Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |  |  |  |  |
 | 851 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 350 000 000 | 350 000 000 |  | 120 000 000 | 180 000 000 |  |
 | › 01 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 350 000 000 | 350 000 000 |  | 120 000 000 | 180 000 000 |  |
-| › Section 2. Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  |  |  |  |
+| Section 2. Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  |  |  |  |
 | 852 Prêts à des États étrangers pour consolidation de dettes envers la France | 1 822 296 000 | 1 808 960 000 |  | 1 822 296 000 | 1 808 960 000 |  |
 | › 01 Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 1 822 296 000 | 1 808 960 000 |  | 1 822 296 000 | 1 808 960 000 |  |
-| › Section 3. Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |  |  |  |
+| Section 3. Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |  |  |  |
 | 853 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 269 000 000 | 370 000 000 |  | 124 000 000 | 159 000 000 |  |
 | › 01 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 269 000 000 | 370 000 000 |  | 124 000 000 | 159 000 000 |  |
 <!-- /tableau -->
@@ -228,10 +230,10 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 | Section 1. Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |  |  |  |  |
 | 851 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 350 000 000 | 350 000 000 |  | 120 000 000 | 180 000 000 |  |
 | › Titre 7 Dépenses d’opérations financières | 350 000 000 | 350 000 000 |  | 120 000 000 | 180 000 000 |  |
-| › Section 2. Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  |  |  |  |
+| Section 2. Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  |  |  |  |
 | 852 Prêts à des États étrangers pour consolidation de dettes envers la France | 1 822 296 000 | 1 808 960 000 |  | 1 822 296 000 | 1 808 960 000 |  |
 | › Titre 7 Dépenses d’opérations financières | 1 822 296 000 | 1 808 960 000 |  | 1 822 296 000 | 1 808 960 000 |  |
-| › Section 3. Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |  |  |  |
+| Section 3. Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |  |  |  |
 | 853 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 269 000 000 | 370 000 000 |  | 124 000 000 | 159 000 000 |  |
 | › Titre 7 Dépenses d’opérations financières | 269 000 000 | 370 000 000 |  | 124 000 000 | 159 000 000 |  |
 <!-- /tableau -->
@@ -300,8 +302,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
-| 01 | Prêts à des États étrangers, de la | 350 000 000 |  |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 350 000 000 |  |
 | Totaux |  | 350 000 000 |  |
 <!-- /tableau -->
 
@@ -312,8 +313,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
-| 01 | Prêts à des États étrangers, de la | 180 000 000 |  |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 180 000 000 |  |
 | Totaux |  | 180 000 000 |  |
 <!-- /tableau -->
 
@@ -329,8 +329,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
-| 01 | Prêts à des États étrangers, de la | 350 000 000 |  |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 350 000 000 |  |
 | Totaux |  | 350 000 000 |  |
 <!-- /tableau -->
 
@@ -341,8 +340,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
-| 01 | Prêts à des États étrangers, de la | 120 000 000 |  |
-|  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
+| 01 | Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 120 000 000 |  |
 | Totaux |  | 120 000 000 |  |
 <!-- /tableau -->
 
@@ -471,7 +469,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  | 350 000 000 |  |  | 120 000 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
 | (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 762 269 344 | 350 000 000 | 178 000 000 | 2 000 000 | 180 000 000 | 1 162 269 344 |
+| 762 269 344 | 350 000 000 | 178 000 000 | 2 000 000 | 180 000 000 | 1 162 269 344 |
 |  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
 |  |  |  |  |  | (9) |
 |  |  |  |  |  | 206 000 000 |
@@ -482,7 +480,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  | 763 269 344 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008.
+
+** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -539,7 +539,9 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 
 ### PROGRAMME 852
 
-### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
+### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
+
+### MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
 <!-- tableau id=p029-t212 pages=29 -->
 PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MINISTRE CONCERNÉ : CHRISTINE LAGARDE, MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
@@ -564,7 +566,9 @@ PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE MI
 
 ### Responsable du programme n° 852 : Prêts à des États étrangers pour consolidation de dettes envers la France
 
-Ce programme contribue à la politique transversale d’Aide publique au développement (APD). Il concourt à la contribution de la France à la réalisation des Objectifs du millénaire pour le développement (OMD) en favorisant l’augmentation de l’effort français d’aide au développement. Il participe au rétablissement de la stabilité macro-économique et à la création des conditions de la croissance des pays en développement. A cet effet, la France, en tant qu’important créancier public bilatéral des pays en développement, contribue au rétablissement d’un niveau d’endettement soutenable dans le cadre de l’initiative en faveur des pays pauvres très endettés (« initiative PPTE »), pour les pays pauvres éligibles à cette initiative et dans le cadre de l’approche définie au sommet d’Évian (dite « approche d’Évian ») pour les pays en développement. L’initiative PPTE, qui a été lancée en 1996 et a été renforcée en septembre 1999, consiste en une action coordonnée de la communauté financière internationale, créanciers bilatéraux et institutions multilatérales, visant à réduire à un niveau soutenable le poids de la dette extérieure de quarante et un pays pauvres très endettés. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+Ce programme contribue à la politique transversale d’Aide publique au développement (APD). Il concourt à la contribution de la France à la réalisation des Objectifs du millénaire pour le développement (OMD) en favorisant l’augmentation de l’effort français d’aide au développement. Il participe au rétablissement de la stabilité macro-économique et à la création des conditions de la croissance des pays en développement. A cet effet, la France, en tant qu’important créancier public bilatéral des pays en développement, contribue au rétablissement d’un niveau d’endettement soutenable dans le cadre de l’initiative en faveur des pays pauvres très endettés (« initiative PPTE »), pour les pays pauvres éligibles à cette initiative et dans le cadre de l’approche définie au sommet d’Évian (dite « approche d’Évian ») pour les pays en développement. L’initiative PPTE, qui a été lancée en 1996 et a été renforcée en septembre 1999, consiste en une action coordonnée de la communauté financière internationale, créanciers bilatéraux et institutions multilatérales, visant à réduire à un niveau soutenable le poids de la dette extérieure de quarante et un pays pauvres très endettés.
+
+### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### OBJECTIF 1 Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement
 
@@ -582,7 +586,7 @@ Ce programme contribue à la politique transversale d’Aide publique au dévelo
 <!-- tableau id=p031-t254 pages=31 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 1 808 960 000 |  |
 | Totaux |  | 1 808 960 000 |  |
@@ -593,7 +597,7 @@ Ce programme contribue à la politique transversale d’Aide publique au dévelo
 <!-- tableau id=p031-t411 pages=31 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 1 808 960 000 |  |
 | Totaux |  | 1 808 960 000 |  |
@@ -609,7 +613,7 @@ Ce programme contribue à la politique transversale d’Aide publique au dévelo
 <!-- tableau id=p032-t255 pages=32 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 1 822 296 000 |  |
 | Totaux |  | 1 822 296 000 |  |
@@ -620,7 +624,7 @@ Ce programme contribue à la politique transversale d’Aide publique au dévelo
 <!-- tableau id=p032-t411 pages=32 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 1 822 296 000 |  |
 | Totaux |  | 1 822 296 000 |  |
@@ -747,7 +751,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  | 1 822 296 000 |  |  | 1 822 296 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
 | (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 796 805 | 1 808 960 000 | 796 805 | 1 808 163 195 | 1 808 960 000 | 0 |
+| 796 805 | 1 808 960 000 | 796 805 | 1 808 163 195 | 1 808 960 000 | 0 |
 |  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
 |  |  |  |  |  | (9) |
 |  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
@@ -756,7 +760,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008.
+
+** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -852,7 +858,7 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 <!-- tableau id=p045-t254 pages=45 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 370 000 000 |  |
 | Totaux |  | 370 000 000 |  |
@@ -863,7 +869,7 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 <!-- tableau id=p045-t403 pages=45 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 159 000 000 |  |
 | Totaux |  | 159 000 000 |  |
@@ -879,7 +885,7 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 <!-- tableau id=p046-t255 pages=46 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 269 000 000 |  |
 | Totaux |  | 269 000 000 |  |
@@ -890,7 +896,7 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 <!-- tableau id=p046-t403 pages=46 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 124 000 000 |  |
 | Totaux |  | 124 000 000 |  |
@@ -940,7 +946,7 @@ Finalités : Les dépenses du programme 853 contribuent, à travers le financeme
 
 Partenaires et co-financeurs : Outre le présent programme, plusieurs autres programmes du ministère de l’économie, de l’industrie et de l’emploi, relevant du budget général, participent à l’aide économique et financière au développement : le programme « Aide économique et financière au développement », qui relève de la mission « Aide publique au développement », ainsi que le programme « Appels en garantie de l’État », inscrit à la mission « Engagements financiers de l’État ».
 
-Par ailleurs, la mission « Aide publique au développement » comporte également le programme « Solidarité à l’égard des pays en développement », qui relève du Ministère des affaires étrangères et européennes, ainsi que le programme « Développement solidaire et migrations  », qui relève du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire.
+Par ailleurs, la mission « Aide publique au développement » comporte également le programme « Solidarité à l’égard des pays en développement », qui relève du Ministère des affaires étrangères et européennes, ainsi que le programme « Développement solidaire et migrations », qui relève du ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire.
 
 L’aide publique au développement (APD) fait l’objet du document de politique transversale (DPT) « Politique française en faveur du développement ».
 
@@ -1001,7 +1007,7 @@ Cette action, unique, concerne les prêts du Trésor accordés à l'AFD à des c
 |  | 269 000 000 |  |  | 124 000 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
 | (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 469 760 000 | 370 000 000 | 145 000 000 | 14 000 000 | 159 000 000 | 761 000 000 |
+| 469 760 000 | 370 000 000 | 145 000 000 | 14 000 000 | 159 000 000 | 761 000 000 |
 |  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
 |  |  |  |  |  | (9) |
 |  |  |  |  |  | 208 000 000 |
@@ -1012,7 +1018,9 @@ Cette action, unique, concerne les prêts du Trésor accordés à l'AFD à des c
 |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  | 330 000 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008.
+
+** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 53 -->
