@@ -411,18 +411,12 @@ Tableau 6 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
-|  | 0,2 | 0,2 | 0,2 | 0,3 | 0,1 |
-| Soutien aux ménages |  |  |  |  |  |
-|  | 0,0 | −0,1 | 0,0 | −0,2 | − |
-| Soutien aux entreprises |  |  |  |  |  |
-|  | −0,9 | −0,7 | −0,7 | −0,8 | −0,7 |
-| Mesures pétrole |  |  |  |  |  |
-|  | −2,0 | −1,7 | −0,9 | −1,1 | −1,7 |
-| Mesures gaz |  |  |  |  |  |
-|  | −3,0 | −1,4 | −2,3 | −1,6 | −1,4 |
-| Mesures électricité |  |  |  |  |  |
-|  | −1,4 | −0,7 | −1,2 | −0,5 | −0,6 |
-| Total des mesures engagées |  |  |  |  |  |
+| Soutien aux ménages | 0,2 | 0,2 | 0,2 | 0,3 | 0,1 |
+| Soutien aux entreprises | 0,0 | −0,1 | 0,0 | −0,2 | − |
+| Mesures pétrole | −0,9 | −0,7 | −0,7 | −0,8 | −0,7 |
+| Mesures gaz | −2,0 | −1,7 | −0,9 | −1,1 | −1,7 |
+| Mesures électricité | −3,0 | −1,4 | −2,3 | −1,6 | −1,4 |
+| Total des mesures engagées | −1,4 | −0,7 | −1,2 | −0,5 | −0,6 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
@@ -435,16 +429,18 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers 
 <!-- tableau id=p021-t095 pages=21 -->
 Tableau 7 : Plans de lutte contre l’inflation – Effets des paquets budgétaires totaux sur l’IPC (cumul 2022-2023, écart en pt)
 
-|  |  |  | Effet sur l'IPC › Zone euro | Effet sur l'IPC › Zone euro | Effet sur l'IPC › France | Effet sur l'IPC › France | Effet sur l'IPC › Espagne | Effet sur l'IPC › Espagne | Effet sur l'IPC › Allemagne | Effet sur l'IPC › Allemagne | Effet sur l'IPC › Italie | Effet sur l'IPC › Italie | Effet sur l'IPC › UK | Effet sur l'IPC › UK |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pays où les mesures sont prises | France |  | −1,0 |  | −4,8 |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,0 |  |
-| › |  | Espagne |  | −0,3 |  | 0,0 |  | −2,6 |  | 0,0 |  | 0,0 |  | 0,0 |
-| › |  | Allemagne |  | −1,6 |  | 0,1 |  | 0,1 |  | −5,5 |  | 0,1 |  | 0,0 |
-| › |  | Italie |  | −0,3 |  | 0,0 |  | 0,0 |  | 0,0 |  | −1,8 |  | 0,0 |
-| › | UK |  | 0,0 |  | 0,0 |  | 0,0 |  | 0,1 |  | 0,0 |  | −2,8 |  |
-|  | Individuel |  | − |  |  | −4,8 |  | −2,6 |  | −5,5 |  | −1,8 |  | −2,8 |
-| › Effet |  | Spillovers |  | − |  | 0,1 |  | 0,1 |  | 0,1 |  | 0,2 |  | 0,0 |
-|  |  | Global |  | −3,0 |  | −4,7 |  | −2,5 |  | −5,3 |  | −1,7 |  | −2,8 |
+|  | Effet sur l'IPC › Zone euro | Effet sur l'IPC › France | Effet sur l'IPC › Espagne | Effet sur l'IPC › Allemagne | Effet sur l'IPC › Italie | Effet sur l'IPC › UK |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pays où les mesures sont prises |  |  |  |  |  |  |
+| › France | −1,0 | −4,8 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › Espagne | −0,3 | 0,0 | −2,6 | 0,0 | 0,0 | 0,0 |
+| › Allemagne | −1,6 | 0,1 | 0,1 | −5,5 | 0,1 | 0,0 |
+| › Italie | −0,3 | 0,0 | 0,0 | 0,0 | −1,8 | 0,0 |
+| › UK | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | −2,8 |
+| Effet |  |  |  |  |  |  |
+| › Individuel | − | −4,8 | −2,6 | −5,5 | −1,8 | −2,8 |
+| › Spillovers | − | 0,1 | 0,1 | 0,1 | 0,2 | 0,0 |
+| › Global | −3,0 | −4,7 | −2,5 | −5,3 | −1,7 | −2,8 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 3.
@@ -469,18 +465,12 @@ Tableau 8 : Plans de lutte contre l’inflation – multiplicateurs budgétaires
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni | Zone euro |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | 0,7 | 0,7 | 0,7 | 0,5 | 0,7 | 0,7 |
-| Soutien aux ménages |  |  |  |  |  |  |
-|  | 0,2 | 0,4 | 0,2 | 0,3 | - | 0,3 |
-| Soutien aux entreprises |  |  |  |  |  |  |
-|  | 0,2 | 0,3 | 0,2 | 0,3 | 0,3 | 0,2 |
-| Mesures pétrole |  |  |  |  |  |  |
-|  | 0,6 | 0,7 | 0,2 | 0,4 | 0,8 | 0,5 |
-| Mesures gaz |  |  |  |  |  |  |
-|  | 0,9 | 0,6 | 0,6 | 0,6 | 0,7 | 0,7 |
-| Mesures électricité |  |  |  |  |  |  |
-|  | 0,7 | 0,5 | 0,5 | 0,4 | 0,7 | 0,6 |
-| Total des mesures engagées |  |  |  |  |  |  |
+| Soutien aux ménages | 0,7 | 0,7 | 0,7 | 0,5 | 0,7 | 0,7 |
+| Soutien aux entreprises | 0,2 | 0,4 | 0,2 | 0,3 | - | 0,3 |
+| Mesures pétrole | 0,2 | 0,3 | 0,2 | 0,3 | 0,3 | 0,2 |
+| Mesures gaz | 0,6 | 0,7 | 0,2 | 0,4 | 0,8 | 0,5 |
+| Mesures électricité | 0,9 | 0,6 | 0,6 | 0,6 | 0,7 | 0,7 |
+| Total des mesures engagées | 0,7 | 0,5 | 0,5 | 0,4 | 0,7 | 0,6 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
@@ -510,17 +500,18 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : En cumulé sur 
 <!-- tableau id=p024-t095 pages=24 -->
 Tableau 9 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur le PIB (cumul 2022-2023, écart en pt)
 
-|  |  |  |  | Effet sur le PIB › Zone euro | Effet sur le PIB › France | Effet sur le PIB › Espagne | Effet sur le PIB › Allemagne | Effet sur le PIB › Italie | Effet sur le PIB › UK |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pays où les mesures sont prises |  |  | France | 0,5 | 2,0 | 0,1 | 0,2 | 0,1 | 0,1 |
-| › |  |  | Espagne | 0,3 | 0,1 | 1,8 | 0,1 | 0,1 | 0,0 |
-| ›› | Paysoùles |  |  |  |  |  |  |  |  |
-| ››› |  |  | Allemagne | 0,9 | 0,2 | 0,1 | 2,7 | 0,1 | 0,1 |
-| ››› |  |  | Italie | 0,3 | 0,1 | 0,1 | 0,1 | 1,7 | 0,0 |
-| ››› |  | UK |  | 0,2 | 0,1 | 0,1 | 0,2 | 0,1 | 2,9 |
-| ››› Effet |  | Individuel |  | - | 2,0 | 1,8 | 2,7 | 1,7 | 2,9 |
-| ››› |  | Spillovers |  | - | 0,5 | 0,4 | 0,6 | 0,3 | 0,2 |
-| ››› |  | Global |  | 2,2 | 2,5 | 2,2 | 3,2 | 2,0 | 3,1 |
+|  | Effet sur le PIB › Zone euro | Effet sur le PIB › France | Effet sur le PIB › Espagne | Effet sur le PIB › Allemagne | Effet sur le PIB › Italie | Effet sur le PIB › UK |
+| --- | --- | --- | --- | --- | --- | --- |
+| Pays où les mesures sont prises |  |  |  |  |  |  |
+| › France | 0,5 | 2,0 | 0,1 | 0,2 | 0,1 | 0,1 |
+| › Espagne | 0,3 | 0,1 | 1,8 | 0,1 | 0,1 | 0,0 |
+| › Allemagne | 0,9 | 0,2 | 0,1 | 2,7 | 0,1 | 0,1 |
+| › Italie | 0,3 | 0,1 | 0,1 | 0,1 | 1,7 | 0,0 |
+| › UK | 0,2 | 0,1 | 0,1 | 0,2 | 0,1 | 2,9 |
+| Effet |  |  |  |  |  |  |
+| › Individuel | - | 2,0 | 1,8 | 2,7 | 1,7 | 2,9 |
+| › Spillovers | - | 0,5 | 0,4 | 0,6 | 0,3 | 0,2 |
+| › Global | 2,2 | 2,5 | 2,2 | 3,2 | 2,0 | 3,1 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 4.
@@ -547,18 +538,12 @@ Tableau 10 : Plans de lutte contre l’inflation – semi-élasticités des coû
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
-|  | −0,1 | 0,1 | −0,1 | −0,1 | −0,2 |
-| Soutien aux ménages |  |  |  |  |  |
-|  | −1,6 | −1,8 | −1,8 | −2,3 | − |
-| Soutien aux entreprises |  |  |  |  |  |
-|  | −1,2 | −1,3 | −1,4 | −1,6 | −1,6 |
-| Mesures pétrole |  |  |  |  |  |
-|  | −2,6 | −3,2 | −1,7 | −2,2 | −3,8 |
-| Mesures gaz |  |  |  |  |  |
-|  | −3,8 | −2,7 | −4,2 | −3,1 | −3,3 |
-| Mesures électricité |  |  |  |  |  |
-|  | −2,0 | −1,7 | −2,5 | −1,8 | −1,6 |
-| Total des mesures engagées |  |  |  |  |  |
+| Soutien aux ménages | −0,1 | 0,1 | −0,1 | −0,1 | −0,2 |
+| Soutien aux entreprises | −1,6 | −1,8 | −1,8 | −2,3 | − |
+| Mesures pétrole | −1,2 | −1,3 | −1,4 | −1,6 | −1,6 |
+| Mesures gaz | −2,6 | −3,2 | −1,7 | −2,2 | −3,8 |
+| Mesures électricité | −3,8 | −2,7 | −4,2 | −3,1 | −3,3 |
+| Total des mesures engagées | −2,0 | −1,7 | −2,5 | −1,8 | −1,6 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
@@ -577,16 +562,18 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : En cumulé sur 
 <!-- tableau id=p026-t401 pages=26 -->
 Tableau 11 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur les coûts relatifs de l’industrie (cumul 2022-2023, écart en pt)
 
-|  |  | Effet sur les coûts relatifs de l’industrie › France | Effet sur les coûts relatifs de l’industrie › France | Effet sur les coûts relatifs de l’industrie › Espagne | Effet sur les coûts relatifs de l’industrie › Espagne | Effet sur les coûts relatifs de l’industrie › Allemagne | Effet sur les coûts relatifs de l’industrie › Italie | Effet sur les coûts relatifs de l’industrie › Italie | Effet sur les coûts relatifs de l’industrie › UK | Effet sur les coûts relatifs de l’industrie › UK |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Pays où les mesures sont prises | France |  | −9,7 |  | 0,9 | 0,6 |  | 0,6 |  | 0,4 |
-| › | Espagne |  | 0,2 |  | −6,2 | 0,1 |  | 0,2 |  | 0,1 |
-| › | Allemagne |  | 1,1 |  | 0,9 | −7,6 |  | 0,9 |  | 0,8 |
-| › | Italie |  | 0,4 |  | 0,5 | 0,3 |  | −7,4 |  | 0,2 |
-| › | UK |  | 0,5 |  | 0,5 | 0,4 |  | 0,3 |  | −7,0 |
-|  | Individuel |  | −9,7 |  | −6,2 | −7,6 |  | −7,4 |  | −7,0 |
-| › Effet | Spillovers |  | 2,2 |  | 2,7 | 1,4 |  | 2,0 |  | 1,5 |
-|  | Global |  | −7,5 |  | −3,4 | −6,1 |  | −5,4 |  | −5,5 |
+|  | Effet sur les coûts relatifs de l’industrie › France | Effet sur les coûts relatifs de l’industrie › Espagne | Effet sur les coûts relatifs de l’industrie › Allemagne | Effet sur les coûts relatifs de l’industrie › Italie | Effet sur les coûts relatifs de l’industrie › UK |
+| --- | --- | --- | --- | --- | --- |
+| Pays où les mesures sont prises |  |  |  |  |  |
+| › France | −9,7 | 0,9 | 0,6 | 0,6 | 0,4 |
+| › Espagne | 0,2 | −6,2 | 0,1 | 0,2 | 0,1 |
+| › Allemagne | 1,1 | 0,9 | −7,6 | 0,9 | 0,8 |
+| › Italie | 0,4 | 0,5 | 0,3 | −7,4 | 0,2 |
+| › UK | 0,5 | 0,5 | 0,4 | 0,3 | −7,0 |
+| Effet |  |  |  |  |  |
+| › Individuel | −9,7 | −6,2 | −7,6 | −7,4 | −7,0 |
+| › Spillovers | 2,2 | 2,7 | 1,4 | 2,0 | 1,5 |
+| › Global | −7,5 | −3,4 | −6,1 | −5,4 | −5,5 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 6.
@@ -611,14 +598,14 @@ Les conséquences d’un arrêt des mesures gouvernementales sur les prix de l�
 <!-- tableau id=p027-t506 pages=27 -->
 Tableau 12 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
 
-|  | Allemagne | Allemagne | Espagne | Espagne | France | France | Italie | Italie | Royaume-Uni | Royaume-Uni |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Soutien aux ménages |  | 0,3 |  | 0,3 |  | 0,2 |  | 0,5 |  | 0,1 |
-| Soutien aux entreprises |  | 0,0 |  | −0,2 |  | −0,1 |  | −0,3 |  | − |
-| Mesures pétrole |  | −0,8 |  | −0,9 |  | −0,7 |  | −0,8 |  | −0,7 |
-| Mesures gaz |  | −1,6 |  | −2,1 |  | −0,8 |  | −1,0 |  | −1,6 |
-| Mesures électricité |  | −2,7 |  | −1,8 |  | −1,9 |  | −1,4 |  | −1,4 |
-| Total des mesures engagées |  | −1,1 |  | −0,8 |  | −0,7 |  | −0,4 |  | −0,5 |
+|  | Allemagne | Espagne | France | Italie | Royaume-Uni |
+| --- | --- | --- | --- | --- | --- |
+| Soutien aux ménages | 0,3 | 0,3 | 0,2 | 0,5 | 0,1 |
+| Soutien aux entreprises | 0,0 | −0,2 | −0,1 | −0,3 | − |
+| Mesures pétrole | −0,8 | −0,9 | −0,7 | −0,8 | −0,7 |
+| Mesures gaz | −1,6 | −2,1 | −0,8 | −1,0 | −1,6 |
+| Mesures électricité | −2,7 | −1,8 | −1,9 | −1,4 | −1,4 |
+| Total des mesures engagées | −1,1 | −0,8 | −0,7 | −0,4 | −0,5 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
@@ -643,18 +630,12 @@ Tableau 13 : Plans de lutte contre l’inflation – multiplicateurs budgétaire
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni | ZE |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | 0,4 | 0,2 | 0,4 | 0,2 | 0,4 | 0,4 |
-| Soutien aux ménages |  |  |  |  |  |  |
-|  | 0,1 | 0,1 | 0,1 | 0,2 | − | 0,2 |
-| Soutien aux entreprises |  |  |  |  |  |  |
-|  | 0,2 | 0,1 | 0,1 | 0,2 | 0,2 | 0,1 |
-| Mesures pétrole |  |  |  |  |  |  |
-|  | 0,3 | 0,3 | 0,1 | 0,2 | 0,5 | 0,3 |
-| Mesures gaz |  |  |  |  |  |  |
-|  | 0,6 | 0,2 | 0,3 | 0,3 | 0,4 | 0,5 |
-| Mesures électricité |  |  |  |  |  |  |
-|  | 0,5 | 0,2 | 0,3 | 0,2 | 0,4 | 0,3 |
-| Total des mesures engagées |  |  |  |  |  |  |
+| Soutien aux ménages | 0,4 | 0,2 | 0,4 | 0,2 | 0,4 | 0,4 |
+| Soutien aux entreprises | 0,1 | 0,1 | 0,1 | 0,2 | − | 0,2 |
+| Mesures pétrole | 0,2 | 0,1 | 0,1 | 0,2 | 0,2 | 0,1 |
+| Mesures gaz | 0,3 | 0,3 | 0,1 | 0,2 | 0,5 | 0,3 |
+| Mesures électricité | 0,6 | 0,2 | 0,3 | 0,3 | 0,4 | 0,5 |
+| Total des mesures engagées | 0,5 | 0,2 | 0,3 | 0,2 | 0,4 | 0,3 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
@@ -679,18 +660,12 @@ Tableau 14 : Plans de lutte contre l’inflation – semi-élasticité des coût
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
-|  | 0,0 | 0,1 | −0,1 | 0,2 | 0,0 |
-| Soutien aux ménages |  |  |  |  |  |
-|  | −1,6 | −1,9 | −1,8 | −2,3 | − |
-| Soutien aux entreprises |  |  |  |  |  |
-|  | −1,1 | −1,4 | −1,4 | −1,5 | −1,5 |
-| Mesures pétrole |  |  |  |  |  |
-|  | −2,0 | −3,3 | −1,6 | −2,0 | −3,5 |
-| Mesures gaz |  |  |  |  |  |
-|  | −3,2 | −2,8 | −3,7 | −2,8 | −3,1 |
-| Mesures électricité |  |  |  |  |  |
-|  | −1,6 | −1,7 | −1,7 | −1,7 | −1,3 |
-| Total des mesures engagées |  |  |  |  |  |
+| Soutien aux ménages | 0,0 | 0,1 | −0,1 | 0,2 | 0,0 |
+| Soutien aux entreprises | −1,6 | −1,9 | −1,8 | −2,3 | − |
+| Mesures pétrole | −1,1 | −1,4 | −1,4 | −1,5 | −1,5 |
+| Mesures gaz | −2,0 | −3,3 | −1,6 | −2,0 | −3,5 |
+| Mesures électricité | −3,2 | −2,8 | −3,7 | −2,8 | −3,1 |
+| Total des mesures engagées | −1,6 | −1,7 | −1,7 | −1,7 | −1,3 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
@@ -830,16 +805,11 @@ Tableau 16 : Mix énergétique apparent des grands pays européens en 2019 (% du
 
 |  | Mix énergétique de vente en volume (%) › Gaz* | Mix énergétique de vente en volume (%) › Pétrole* | Mix énergétique de vente en volume (%) › Charbon | Mix énergétique de vente en volume (%) › Électricité |
 | --- | --- | --- | --- | --- |
-| France |  | 29 | 2 | 57 |
-| + | 12 |  |  |  |
-| Espagne |  | 36 | 1 | 50 |
-| + | 13 |  |  |  |
-| Allemagne |  | 30 | 4 | 49 |
-| + | 18 |  |  |  |
-| Italie |  | 29 | 1 | 51 |
-| + | 20 |  |  |  |
-| UK |  | 32 | 2 | 45 |
-| + | 21 |  |  |  |
+| France | 12 | 29 | 2 | 57 |
+| Espagne | 13 | 36 | 1 | 50 |
+| Allemagne | 18 | 30 | 4 | 49 |
+| Italie | 20 | 29 | 1 | 51 |
+| UK | 21 | 32 | 2 | 45 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les mix énergétiques sont relatifs à la consommation des ménages et des entreprises de chaque pays. *Consommation hors production d’électricité.
@@ -851,16 +821,11 @@ Tableau 17 : Mix électrique apparent des grands pays européens en 2019 (% du t
 
 |  | Production électrique en volume (%) › Gaz | Production électrique en volume (%) › Pétrole | Production électrique en volume (%) › Charbon | Production électrique en volume (%) › Renouvelable | Production électrique en volume (%) › Nucléaire |
 | --- | --- | --- | --- | --- | --- |
-|  | 7 | 1 | 1 | 21 | 70 |
-| France |  |  |  |  |  |
-|  | 31 | 5 | 5 | 38 | 22 |
-| Espagne |  |  |  |  |  |
-|  | 15 | 1 | 30 | 41 | 12 |
-| Allemagne |  |  |  |  |  |
-|  | 49 | 3 | 7 | 41 | 0 |
-| Italie |  |  |  |  |  |
-|  | 41 | 0 | 2 | 39 | 17 |
-| UK |  |  |  |  |  |
+| France | 7 | 1 | 1 | 21 | 70 |
+| Espagne | 31 | 5 | 5 | 38 | 22 |
+| Allemagne | 15 | 1 | 30 | 41 | 12 |
+| Italie | 49 | 3 | 7 | 41 | 0 |
+| UK | 41 | 0 | 2 | 39 | 17 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor.
@@ -881,11 +846,34 @@ Néanmoins, le prix agrégé de l’énergie est un indice de prix construit de 
 ### Tableau 18 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur le PIB domestique
 
 <!-- tableau id=p037-t116 pages=37 -->
-|  | 2022 | 2023 | 2024 | 2025 |
-| --- | --- | --- | --- | --- |
-|  | DE ES FR IT UK ZE | DE ES FR IT UK ZE | DE ES FR IT UK ZE | DE ES FR IT UK ZE |
-| › Effet des mesures sur le PIB (% PIB de l'année N) (1) Effets totaux des mesures ménages Effets dom. des mesures ménages Spillovers des mesures ménages des voisins (2) Effets totaux des mesures entreprises Effets dom. des mesures entreprises Spillovers des mesures entreprises des voisins (3) Effets totaux des mesures gaz Effets dom. des mesures gaz Spillovers des mesures gaz des voisins (4) Effets totaux des mesures pétrole Effets dom. des mesures pétrole Spillovers des mesures pétrole des voisins (5) Effets totaux des mesures électricité Effets dom. des mesures électricité Spillovers des mesures électricité des voisins (6) Effets totaux des paquets budgétaires Total effets domestiques Total des spillovers | 0,6 0,2 0,4 0,5 0,7 0,4 0,5 0,1 0,3 0,4 0,6 0,3 0,1 0,1 0,1 0,1 0,0 0,1 0,0 0,0 0,0 0,3 0,0 0,0 0,0 0,1 0,0 0,3 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,1 0,3 0,1 0,1 0,1 0,1 0,1 0,3 0,1 0,1 0,1 0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,2 0,1 0,1 0,1 0,0 0,0 0,2 0,1 0,1 0,1 0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,2 0,1 0,5 0,3 0,2 0,2 0,2 0,2 0,5 0,3 0,2 0,2 0,0 0,0 0,0 0,0 0,0 0,0 0,9 0,8 1,0 1,2 1,0 0,8 0,9 0,8 0,9 1,2 0,9 0,7 0,1 0,0 0,1 0,0 0,0 0,1 | 0,8 0,7 0,6 0,3 0,9 0,6 0,5 0,4 0,4 0,1 0,8 0,3 0,3 0,3 0,3 0,2 0,1 0,3 0,0 0,1 0,1 0,3 0,0 0,1 0,0 0,1 0,0 0,3 0,0 0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,4 0,2 0,1 0,1 0,3 0,2 0,4 0,2 0,0 0,0 0,3 0,1 0,0 0,0 0,1 0,0 0,0 0,1 0,0 0,1 0,0 0,0 0,2 0,0 0,0 0,1 0,0 0,0 0,2 0,0 0,0 0,0 0,0 0,0 0,0 0,0 1,0 0,3 0,8 0,1 0,7 0,5 0,9 0,2 0,7 0,1 0,6 0,4 0,1 0,0 0,1 0,0 0,0 0,1 2,3 1,4 1,6 0,8 2,2 1,4 1,8 1,1 1,1 0,5 2,0 0,9 0,5 0,4 0,4 0,3 0,2 0,5 | 0,0 -0,4 0,1 -0,2 0,0 0,0 0,0 -0,3 0,1 -0,2 -0,1 -0,1 0,1 -0,1 0,0 0,0 0,1 0,0 0,0 -0,1 0,0 -0,1 0,0 0,0 0,0 -0,1 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 -0,2 0,0 0,0 0,0 0,0 -0,1 -0,2 0,0 0,0 -0,1 -0,1 0,0 0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,2 0,0 -0,3 0,0 -0,1 0,1 0,1 -0,1 -0,4 -0,1 -0,1 -0,1 0,1 0,2 0,1 0,1 0,1 0,1 0,2 -0,7 -0,1 -0,2 -0,1 0,0 -0,1 -0,9 -0,3 -0,4 -0,3 -0,3 0,3 0,2 0,2 0,2 0,2 0,3 | -0,1 -0,2 0,0 -0,1 -0,3 -0,1 0,0 -0,1 0,1 -0,1 -0,3 0,0 -0,1 -0,1 -0,1 0,0 0,0 -0,1 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 -0,1 0,0 0,0 -0,1 0,0 -0,1 -0,1 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 -0,2 -0,1 -0,2 0,0 0,1 -0,1 -0,2 -0,1 -0,2 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,2 -0,5 -0,3 -0,3 -0,7 -0,2 -0,1 -0,3 -0,2 -0,3 -0,7 -0,1 -0,1 -0,2 -0,1 0,0 0,0 -0,1 |
-| ›› Montants investis (% PIB 2022) (1) Soutien aux ménages (2) Soutien aux entreprises (3) Mesures pétrole (4) Mesures gaz (5) Mesures électricité (6) Total des mesures engagées | 0,7 0,2 0,5 0,8 1,3 0,4 0,0 0,1 0,1 1,1 0,0 0,2 0,3 0,4 0,3 0,2 0,2 0,2 0,1 0,6 0,3 0,3 0,4 0,2 0,3 0,3 0,7 0,6 0,4 0,3 1,3 1,6 1,8 2,9 2,2 1,3 | 0,8 0,6 0,5 0,2 0,7 0,4 0,1 0,4 0,2 0,6 0,0 0,2 0,6 0,3 0,1 0,1 0,3 0,2 0,1 0,4 0,0 0,1 0,5 0,1 1,0 0,4 1,3 0,2 0,7 0,6 2,5 2,0 2,1 1,1 2,1 1,5 | 0,4 0,2 0,6 0,0 0,2 0,3 - 0,02 - - - 0,0 - - - - - - - - - - - - 0,3 - - - - 0,1 0,8 0,2 0,6 0,0 0,2 0,4 | 0,4 0,2 0,6 0,0 0,2 0,3 - 0,02 - - - 0,0 - - - - - - - - - - - - 0,3 - - - - 0,1 0,8 0,2 0,6 0,0 0,2 0,4 |
+|  | 2022 › DE | 2022 › ES | 2022 › FR | 2022 › IT | 2022 › UK | 2022 › ZE | 2023 › DE | 2023 › ES | 2023 › FR | 2023 › IT | 2023 › UK | 2023 › ZE | 2024 › DE | 2024 › ES | 2024 › FR | 2024 › IT | 2024 › UK | 2024 › ZE | 2025 › DE | 2025 › ES | 2025 › FR | 2025 › IT | 2025 › UK | 2025 › ZE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Effet des mesures sur le PIB (% PIB de l'année N) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › (1) Effets totaux des mesures ménages | 0,6 | 0,2 | 0,4 | 0,5 | 0,7 | 0,4 | 0,8 | 0,7 | 0,6 | 0,3 | 0,9 | 0,6 | 0,0 | -0,4 | 0,1 | -0,2 | 0,0 | 0,0 | -0,1 | -0,2 | 0,0 | -0,1 | -0,3 | -0,1 |
+| ›› Effets dom. des mesures ménages | 0,5 | 0,1 | 0,3 | 0,4 | 0,6 | 0,3 | 0,5 | 0,4 | 0,4 | 0,1 | 0,8 | 0,3 | 0,0 | -0,3 | 0,1 | -0,2 | -0,1 | -0,1 | 0,0 | -0,1 | 0,1 | -0,1 | -0,3 | 0,0 |
+| ›› Spillovers des mesures ménages des voisins | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,3 | 0,3 | 0,3 | 0,2 | 0,1 | 0,3 | 0,1 | -0,1 | 0,0 | 0,0 | 0,1 | 0,0 | -0,1 | -0,1 | -0,1 | 0,0 | 0,0 | -0,1 |
+| › (2) Effets totaux des mesures entreprises | 0,0 | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,3 | 0,0 | 0,1 | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 |
+| ›› Effets dom. des mesures entreprises | 0,0 | 0,1 | 0,0 | 0,3 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,3 | 0,0 | 0,1 | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 |
+| ›› Spillovers des mesures entreprises des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › (3) Effets totaux des mesures gaz | 0,1 | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 0,4 | 0,2 | 0,1 | 0,1 | 0,3 | 0,2 | -0,1 | -0,2 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | -0,1 | 0,0 | 0,0 | -0,1 | 0,0 |
+| ›› Effets dom. des mesures gaz | 0,1 | 0,3 | 0,1 | 0,1 | 0,1 | 0,1 | 0,4 | 0,2 | 0,0 | 0,0 | 0,3 | 0,1 | -0,1 | -0,2 | 0,0 | 0,0 | -0,1 | -0,1 | -0,1 | -0,1 | 0,0 | 0,0 | -0,1 | 0,0 |
+| ›› Spillovers des mesures gaz des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › (4) Effets totaux des mesures pétrole | 0,0 | 0,2 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 |
+| ›› Effets dom. des mesures pétrole | 0,0 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 |
+| ›› Spillovers des mesures pétrole des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › (5) Effets totaux des mesures électricité | 0,2 | 0,1 | 0,5 | 0,3 | 0,2 | 0,2 | 1,0 | 0,3 | 0,8 | 0,1 | 0,7 | 0,5 | 0,2 | 0,0 | -0,3 | 0,0 | -0,1 | 0,1 | 0,0 | -0,1 | -0,2 | -0,1 | -0,2 | 0,0 |
+| ›› Effets dom. des mesures électricité | 0,2 | 0,2 | 0,5 | 0,3 | 0,2 | 0,2 | 0,9 | 0,2 | 0,7 | 0,1 | 0,6 | 0,4 | 0,1 | -0,1 | -0,4 | -0,1 | -0,1 | -0,1 | 0,1 | -0,1 | -0,2 | -0,1 | -0,2 | 0,0 |
+| ›› Spillovers des mesures électricité des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| › (6) Effets totaux des paquets budgétaires | 0,9 | 0,8 | 1,0 | 1,2 | 1,0 | 0,8 | 2,3 | 1,4 | 1,6 | 0,8 | 2,2 | 1,4 | 0,2 | -0,7 | -0,1 | -0,2 | -0,1 | 0,0 | -0,2 | -0,5 | -0,3 | -0,3 | -0,7 | -0,2 |
+| ›› Total effets domestiques | 0,9 | 0,8 | 0,9 | 1,2 | 0,9 | 0,7 | 1,8 | 1,1 | 1,1 | 0,5 | 2,0 | 0,9 | -0,1 | -0,9 | -0,3 | -0,4 | -0,3 | -0,3 | -0,1 | -0,3 | -0,2 | -0,3 | -0,7 | -0,1 |
+| ›› Total des spillovers | 0,1 | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 | 0,5 | 0,4 | 0,4 | 0,3 | 0,2 | 0,5 | 0,3 | 0,2 | 0,2 | 0,2 | 0,2 | 0,3 | -0,1 | -0,2 | -0,1 | 0,0 | 0,0 | -0,1 |
+| Montants investis (% PIB 2022) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › (1) Soutien aux ménages | 0,7 | 0,2 | 0,5 | 0,8 | 1,3 | 0,4 | 0,8 | 0,6 | 0,5 | 0,2 | 0,7 | 0,4 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | 0,3 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | 0,3 |
+| › (2) Soutien aux entreprises | 0,0 | 0,1 | 0,1 | 1,1 | 0,0 | 0,2 | 0,1 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | - | 0,02 | - | - | - | 0,0 | - | 0,02 | - | - | - | 0,0 |
+| › (3) Mesures pétrole | 0,3 | 0,4 | 0,3 | 0,2 | 0,2 | 0,2 | 0,6 | 0,3 | 0,1 | 0,1 | 0,3 | 0,2 | - | - | - | - | - | - | - | - | - | - | - | - |
+| › (4) Mesures gaz | 0,1 | 0,6 | 0,3 | 0,3 | 0,4 | 0,2 | 0,1 | 0,4 | 0,0 | 0,1 | 0,5 | 0,1 | - | - | - | - | - | - | - | - | - | - | - | - |
+| › (5) Mesures électricité | 0,3 | 0,3 | 0,7 | 0,6 | 0,4 | 0,3 | 1,0 | 0,4 | 1,3 | 0,2 | 0,7 | 0,6 | 0,3 | - | - | - | - | 0,1 | 0,3 | - | - | - | - | 0,1 |
+| › (6) Total des mesures engagées | 1,3 | 1,6 | 1,8 | 2,9 | 2,2 | 1,3 | 2,5 | 2,0 | 2,1 | 1,1 | 2,1 | 1,5 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro.
@@ -896,12 +884,34 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne 
 ### Tableau 19 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur l’IPC domestique
 
 <!-- tableau id=p038-t082 pages=38 -->
-|  | 2022 | 2023 | 2024 | 2025 |
-| --- | --- | --- | --- | --- |
-|  | DE ES FR IT UK ZE | DE ES FR IT UK ZE | DE ES FR IT UK ZE | DE ES FR IT UK ZE |
-| › Effet des mesures sur l'IPC (% IPC moyen de l'année N) (1) Effets totaux des mesures ménages Effets dom. des mesures ménages Spillovers des mesures ménages des voisins (2) Effets totaux des mesures entreprises Effets dom. des mesures entreprises Spillovers des mesures entreprises des voisins (3) Effets totaux des mesures gaz Effets dom. des mesures gaz Spillovers des mesures gaz des voisins (4) Effets totaux des mesures pétrole Effets dom. des mesures pétrole Spillovers des mesures pétrole des voisins (5) Effets totaux des mesures électricité Effets dom. des mesures électricité Spillovers des mesures électricité des voisins | 0,1 0,0 0,0 0,1 0,0 0,0 0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 -0,5 -0,6 -0,2 -0,3 -0,3 -0,3 -0,5 -0,6 -0,2 -0,3 -0,3 0,0 0,0 0,0 0,0 0,0 -0,1 -0,3 -0,2 -0,2 -0,3 -0,1 -0,1 -0,3 -0,2 -0,2 -0,3 0,0 0,0 0,0 0,0 0,0 -0,7 -0,3 -1,5 -0,9 -0,6 -0,7 -0,7 -0,3 -1,5 -0,9 -0,6 0,0 0,0 0,0 0,0 0,0 | 0,3 0,3 0,2 0,4 0,1 0,3 0,2 0,2 0,1 0,2 0,1 0,1 0,2 0,1 0,2 0,0 0,0 0,0 0,0 -0,2 0,0 0,0 0,0 0,0 0,0 -0,2 0,0 0,0 0,0 0,0 0,0 0,0 -1,2 -0,6 -0,1 -0,1 -0,5 -0,4 -1,2 -0,6 -0,1 -0,1 -0,5 0,0 0,0 0,0 0,0 0,0 0,0 -0,3 0,0 -0,1 -0,3 0,0 0,0 -0,3 0,0 -0,1 -0,3 0,0 0,0 0,0 0,0 0,0 -3,1 -0,6 -2,9 -0,3 -0,9 -1,6 -3,1 -0,6 -2,9 -0,3 -0,9 0,0 0,0 0,0 0,0 0,0 | 0,4 0,3 0,2 0,4 0,1 0,3 0,2 0,1 0,1 0,2 0,1 0,1 0,2 0,1 0,2 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,3 -0,1 0,0 0,0 0,0 0,1 0,2 -0,2 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,7 -0,1 0,5 0,1 0,0 -0,1 -0,7 -0,1 0,4 0,1 0,0 0,1 0,1 0,0 0,0 0,0 | 0,2 0,1 0,2 0,2 0,1 0,2 0,2 0,0 0,1 0,1 0,1 0,1 0,1 0,0 0,1 0,0 0,0 -0,1 0,0 -0,1 0,0 0,0 0,0 -0,1 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,2 -0,1 0,0 0,0 0,0 0,0 0,1 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 -0,7 -0,1 0,3 0,1 0,0 -0,1 -0,7 -0,1 0,3 0,0 0,0 0,1 0,1 0,0 0,1 0,0 |
-| ›› (6) Effets totaux des paquets budgétaires Total effets domestiques Total des spillovers | -1,3 -1,3 -2,0 -1,4 -1,2 -1,1 -1,3 -1,3 -2,0 -1,4 -1,2 0,0 0,0 0,0 0,0 0,0 | -4,0 -1,2 -2,7 -0,3 -1,6 -1,9 -4,2 -1,3 -2,8 -0,4 -1,6 0,1 0,1 0,1 0,2 0,0 | 0,0 0,0 0,8 0,5 0,2 0,3 -0,3 -0,3 0,6 0,3 0,2 0,2 0,3 0,2 0,3 0,0 | -0,3 -0,2 0,5 0,3 0,1 0,1 -0,4 -0,3 0,4 0,0 0,1 0,1 0,2 0,1 0,2 0,0 |
-| ››› Montants investis (% PIB 2022) (1) Soutien aux ménages (2) Soutien aux entreprises (3) Mesures pétrole (4) Mesures gaz (5) Mesures électricité (6) Total des mesures engagées | 0,7 0,2 0,5 0,8 1,3 0,4 0,0 0,1 0,1 1,1 0,0 0,2 0,3 0,4 0,3 0,2 0,2 0,2 0,1 0,6 0,3 0,3 0,4 0,2 0,3 0,3 0,7 0,6 0,4 0,3 1,3 1,6 1,8 2,9 2,2 1,3 | 0,8 0,6 0,5 0,2 0,7 0,4 0,1 0,4 0,2 0,6 0,0 0,2 0,6 0,3 0,1 0,1 0,3 0,2 0,1 0,4 0,0 0,1 0,5 0,1 1,0 0,4 1,3 0,2 0,7 0,6 2,5 2,0 2,1 1,1 2,1 1,5 | 0,4 0,2 0,6 0,0 0,2 0,3 - 0,02 - - - 0,0 - - - - - - - - - - - - 0,3 - - - - 0,1 0,8 0,2 0,6 0,0 0,2 0,4 | 0,4 0,2 0,6 0,0 0,2 0,3 - 0,02 - - - 0,0 - - - - - - - - - - - - 0,3 - - - - 0,1 0,8 0,2 0,6 0,0 0,2 0,4 |
+|  | 2022 › DE | 2022 › ES | 2022 › FR | 2022 › IT | 2022 › UK | 2022 › ZE | 2023 › DE | 2023 › ES | 2023 › FR | 2023 › IT | 2023 › UK | 2023 › ZE | 2024 › DE | 2024 › ES | 2024 › FR | 2024 › IT | 2024 › UK | 2024 › ZE | 2025 › DE | 2025 › ES | 2025 › FR | 2025 › IT | 2025 › UK | 2025 › ZE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Effet des mesures sur l'IPC (% IPC moyen de l'année N) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › (1) Effets totaux des mesures ménages | 0,1 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,3 | 0,3 | 0,2 | 0,4 | 0,1 | 0,3 | 0,4 | 0,3 | 0,2 | 0,4 | 0,1 | 0,3 | 0,2 | 0,1 | 0,2 | 0,2 | 0,1 | 0,2 |
+| ›› Effets dom. des mesures ménages | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,2 | 0,2 | 0,1 | 0,2 | 0,1 |  | 0,2 | 0,1 | 0,1 | 0,2 | 0,1 |  | 0,2 | 0,0 | 0,1 | 0,1 | 0,1 |  |
+| ›› Spillovers des mesures ménages des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,1 | 0,2 | 0,1 | 0,2 | 0,0 |  | 0,1 | 0,2 | 0,1 | 0,2 | 0,0 |  | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 |  |
+| › (2) Effets totaux des mesures entreprises | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 | 0,0 |
+| ›› Effets dom. des mesures entreprises | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 |  | 0,0 | 0,0 | 0,0 | -0,2 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 |  |
+| ›› Spillovers des mesures entreprises des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| › (3) Effets totaux des mesures gaz | -0,5 | -0,6 | -0,2 | -0,3 | -0,3 | -0,3 | -1,2 | -0,6 | -0,1 | -0,1 | -0,5 | -0,4 | 0,3 | -0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| ›› Effets dom. des mesures gaz | -0,5 | -0,6 | -0,2 | -0,3 | -0,3 |  | -1,2 | -0,6 | -0,1 | -0,1 | -0,5 |  | 0,2 | -0,2 | 0,0 | 0,0 | 0,0 |  | 0,1 | -0,1 | 0,0 | 0,0 | 0,0 |  |
+| ›› Spillovers des mesures gaz des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| › (4) Effets totaux des mesures pétrole | -0,1 | -0,3 | -0,2 | -0,2 | -0,3 | -0,1 | 0,0 | -0,3 | 0,0 | -0,1 | -0,3 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| ›› Effets dom. des mesures pétrole | -0,1 | -0,3 | -0,2 | -0,2 | -0,3 |  | 0,0 | -0,3 | 0,0 | -0,1 | -0,3 |  | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 |  | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 |  |
+| ›› Spillovers des mesures pétrole des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| › (5) Effets totaux des mesures électricité | -0,7 | -0,3 | -1,5 | -0,9 | -0,6 | -0,7 | -3,1 | -0,6 | -2,9 | -0,3 | -0,9 | -1,6 | -0,7 | -0,1 | 0,5 | 0,1 | 0,0 | -0,1 | -0,7 | -0,1 | 0,3 | 0,1 | 0,0 | -0,1 |
+| ›› Effets dom. des mesures électricité | -0,7 | -0,3 | -1,5 | -0,9 | -0,6 |  | -3,1 | -0,6 | -2,9 | -0,3 | -0,9 |  | -0,7 | -0,1 | 0,4 | 0,1 | 0,0 |  | -0,7 | -0,1 | 0,3 | 0,0 | 0,0 |  |
+| ›› Spillovers des mesures électricité des voisins | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 |  | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 |  |
+| › (6) Effets totaux des paquets budgétaires | -1,3 | -1,3 | -2,0 | -1,4 | -1,2 | -1,1 | -4,0 | -1,2 | -2,7 | -0,3 | -1,6 | -1,9 | 0,0 | 0,0 | 0,8 | 0,5 | 0,2 | 0,3 | -0,3 | -0,2 | 0,5 | 0,3 | 0,1 | 0,1 |
+| ›› Total effets domestiques | -1,3 | -1,3 | -2,0 | -1,4 | -1,2 |  | -4,2 | -1,3 | -2,8 | -0,4 | -1,6 |  | -0,3 | -0,3 | 0,6 | 0,3 | 0,2 |  | -0,4 | -0,3 | 0,4 | 0,0 | 0,1 |  |
+| ›› Total des spillovers | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,1 | 0,1 | 0,1 | 0,2 | 0,0 |  | 0,2 | 0,3 | 0,2 | 0,3 | 0,0 |  | 0,1 | 0,2 | 0,1 | 0,2 | 0,0 |  |
+| Montants investis (% PIB 2022) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › (1) Soutien aux ménages | 0,7 | 0,2 | 0,5 | 0,8 | 1,3 | 0,4 | 0,8 | 0,6 | 0,5 | 0,2 | 0,7 | 0,4 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | 0,3 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | 0,3 |
+| › (2) Soutien aux entreprises | 0,0 | 0,1 | 0,1 | 1,1 | 0,0 | 0,2 | 0,1 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | - | 0,02 | - | - | - | 0,0 | - | 0,02 | - | - | - | 0,0 |
+| › (3) Mesures pétrole | 0,3 | 0,4 | 0,3 | 0,2 | 0,2 | 0,2 | 0,6 | 0,3 | 0,1 | 0,1 | 0,3 | 0,2 | - | - | - | - | - | - | - | - | - | - | - | - |
+| › (4) Mesures gaz | 0,1 | 0,6 | 0,3 | 0,3 | 0,4 | 0,2 | 0,1 | 0,4 | 0,0 | 0,1 | 0,5 | 0,1 | - | - | - | - | - | - | - | - | - | - | - | - |
+| › (5) Mesures électricité | 0,3 | 0,3 | 0,7 | 0,6 | 0,4 | 0,3 | 1,0 | 0,4 | 1,3 | 0,2 | 0,7 | 0,6 | 0,3 | - | - | - | - | 0,1 | 0,3 | - | - | - | - | 0,1 |
+| › (6) Total des mesures engagées | 1,3 | 1,6 | 1,8 | 2,9 | 2,2 | 1,3 | 2,5 | 2,0 | 2,1 | 1,1 | 2,1 | 1,5 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro. Le modèle ne permet pas de distinguer les effets domestiques des mesures et les spillovers pour l’agrégat zone euro.
@@ -914,12 +924,34 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne 
 <!-- tableau id=p039-t082 pages=39 -->
 Tableau 20 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur les coûts relatifs de l’industrie domestique
 
-|  | 2022 | 2023 | 2024 | 2025 |
-| --- | --- | --- | --- | --- |
-|  | DE ES FR IT UK ZE | DE ES FR IT UK ZE | DE ES FR IT UK ZE | DE ES FR IT UK ZE |
-| › Effet des mesures sur les coûts relatifs de l'industrie (% c (1) Effets totaux des mesures ménages Effets dom. des mesures ménages Spillovers des mesures ménages des voisins (2) Effets totaux des mesures entreprises Effets dom. des mesures entreprises Spillovers des mesures entreprises des voisins (3) Effets totaux des mesures gaz Effets dom. des mesures gaz Spillovers des mesures gaz des voisins (4) Effets totaux des mesures pétrole Effets dom. des mesures pétrole Spillovers des mesures pétrole des voisins (5) Effets totaux des mesures électricité Effets dom. des mesures électricité Spillovers des mesures électricité des voisins | oûts l'année N) -0,1 0,1 -0,1 -0,2 -0,5 -0,2 0,0 -0,1 -0,2 -0,5 0,0 0,1 0,1 0,0 0,0 0,1 -0,1 0,1 -2,3 0,1 0,0 -0,2 -0,1 -2,3 0,0 0,1 0,2 0,2 0,0 0,1 -0,6 -1,1 -0,2 -0,3 -0,6 -0,7 -1,3 -0,4 -0,5 -0,7 0,1 0,2 0,2 0,2 0,1 0,0 -0,6 -0,3 -0,3 -0,6 -0,1 -0,7 -0,5 -0,4 -0,6 0,1 0,1 0,1 0,1 0,1 -0,6 -0,1 -2,6 -1,3 -1,1 -1,0 -0,7 -3,0 -1,7 -1,4 0,4 0,6 0,4 0,4 0,3 | 0,0 0,1 0,0 0,0 0,1 0,0 0,1 0,0 0,1 0,2 -0,1 0,0 -0,1 -0,1 -0,1 0,0 -0,5 -0,2 -1,4 0,1 -0,1 -0,7 -0,4 -1,4 0,0 0,1 0,1 0,1 0,1 0,1 -1,4 -0,7 0,2 0,1 -1,0 -1,5 -1,0 -0,1 -0,2 -1,2 0,1 0,3 0,3 0,3 0,2 0,0 -0,4 0,1 -0,1 -0,7 -0,1 -0,5 0,0 -0,1 -0,7 0,1 0,1 0,1 0,0 0,0 -3,4 0,0 -4,4 0,4 -1,4 -3,9 -1,1 -5,1 -0,6 -2,1 0,5 1,1 0,7 1,0 0,7 | 0,1 0,0 -0,1 0,2 0,1 0,1 0,0 0,0 0,2 0,2 0,0 0,0 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 -0,1 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,3 -0,1 0,0 0,0 0,1 0,3 -0,1 0,0 0,0 0,1 0,0 0,0 -0,1 -0,1 0,0 0,0 -0,1 0,0 0,0 0,1 0,0 0,0 0,0 0,0 0,1 0,0 0,0 0,0 0,0 0,0 -0,7 0,0 0,7 0,1 0,2 -0,6 -0,1 0,6 0,1 0,2 0,0 0,0 0,1 0,0 0,0 | 0,0 0,0 0,0 0,2 0,1 - 0,0 0,0 0,0 0,1 0,1 - 0,0 0,0 0,0 0,1 0,0 - 0,0 -0,1 0,0 -0,1 0,0 - 0,0 -0,1 0,0 -0,1 0,0 - 0,0 0,0 0,0 0,0 0,0 - 0,2 0,0 0,0 0,0 0,0 - 0,1 0,0 0,0 0,0 0,0 - 0,0 0,0 0,0 0,0 0,0 - 0,0 0,0 0,0 0,0 0,0 - 0,0 0,0 0,0 0,0 0,0 - 0,0 0,0 0,0 0,0 0,0 - -0,8 0,1 0,4 0,2 0,2 - -0,8 0,0 0,3 0,1 0,0 - 0,0 0,1 0,1 0,1 0,1 - |
-| ›› (6) Effets totaux des paquets budgétaires Total effets domestiques Total des spillovers | -1,3 -1,8 -3,2 -4,5 -2,7 -2,0 -3,0 -4,1 -5,2 -3,3 0,8 1,2 1,0 0,8 0,6 | -4,9 -1,6 -4,3 -0,9 -2,8 -5,5 -3,2 -5,6 -2,2 -3,7 0,7 1,6 1,2 1,3 0,9 | -0,2 -0,3 0,6 0,3 0,6 -0,2 -0,2 0,6 0,4 0,6 0,0 -0,1 0,0 -0,1 0,0 | -0,5 -0,1 0,5 0,4 0,3 - -0,6 -0,2 0,3 0,2 0,1 - 0,1 0,1 0,1 0,2 0,1 - |
-| ››› Montants investis (% PIB 2022) (1) Soutien aux ménages (2) Soutien aux entreprises (3) Mesures pétrole (4) Mesures gaz (5) Mesures électricité (6) Total des mesures engagées | 0,7 0,2 0,5 0,8 1,3 0,4 0,0 0,1 0,1 1,1 0,0 0,2 0,3 0,4 0,3 0,2 0,2 0,2 0,1 0,6 0,3 0,3 0,4 0,2 0,3 0,3 0,7 0,6 0,4 0,3 1,3 1,6 1,8 2,9 2,2 1,3 | 0,8 0,6 0,5 0,2 0,7 0,4 0,1 0,4 0,2 0,6 0,0 0,2 0,6 0,3 0,1 0,1 0,3 0,2 0,1 0,4 0,0 0,1 0,5 0,1 1,0 0,4 1,3 0,2 0,7 0,6 2,5 2,0 2,1 1,1 2,1 1,5 | 0,4 0,2 0,6 0,0 0,2 0,3 - 0,02 - - - 0,0 - - - - - - - - - - - - 0,3 - - - - 0,1 0,8 0,2 0,6 0,0 0,2 0,4 | 0,4 0,2 0,6 0,0 0,2 0,3 - 0,02 - - - 0,0 - - - - - - - - - - - - 0,3 - - - - 0,1 0,8 0,2 0,6 0,0 0,2 0,4 |
+|  | 2022 › DE | 2022 › ES | 2022 › FR | 2022 › IT | 2022 › UK | 2022 › ZE | 2023 › DE | 2023 › ES | 2023 › FR | 2023 › IT | 2023 › UK | 2023 › ZE | 2024 › DE | 2024 › ES | 2024 › FR | 2024 › IT | 2024 › UK | 2024 › ZE | 2025 › DE | 2025 › ES | 2025 › FR | 2025 › IT | 2025 › UK | 2025 › ZE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Effet des mesures sur les coûts relatifs de l'industrie (% coûts l'année N) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › (1) Effets totaux des mesures ménages | -0,1 | 0,1 | -0,1 | -0,2 | -0,5 |  | 0,0 | 0,1 | 0,0 | 0,0 | 0,1 |  | 0,1 | 0,0 | -0,1 | 0,2 | 0,1 |  | 0,0 | 0,0 | 0,0 | 0,2 | 0,1 | - |
+| ›› Effets dom. des mesures ménages | -0,2 | 0,0 | -0,1 | -0,2 | -0,5 |  | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 |  | 0,1 | 0,0 | 0,0 | 0,2 | 0,2 |  | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | - |
+| ›› Spillovers des mesures ménages des voisins | 0,0 | 0,1 | 0,1 | 0,0 | 0,0 |  | -0,1 | 0,0 | -0,1 | -0,1 | -0,1 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | - |
+| › (2) Effets totaux des mesures entreprises | 0,1 | -0,1 | 0,1 | -2,3 | 0,1 |  | 0,0 | -0,5 | -0,2 | -1,4 | 0,1 |  | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 |  | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 | - |
+| ›› Effets dom. des mesures entreprises | 0,0 | -0,2 | -0,1 | -2,3 | 0,0 |  | -0,1 | -0,7 | -0,4 | -1,4 | 0,0 |  | 0,0 | -0,1 | 0,0 | 0,0 | 0,0 |  | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 | - |
+| ›› Spillovers des mesures entreprises des voisins | 0,1 | 0,2 | 0,2 | 0,0 | 0,1 |  | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| › (3) Effets totaux des mesures gaz | -0,6 | -1,1 | -0,2 | -0,3 | -0,6 |  | -1,4 | -0,7 | 0,2 | 0,1 | -1,0 |  | 0,3 | -0,1 | 0,0 | 0,0 | 0,1 |  | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| ›› Effets dom. des mesures gaz | -0,7 | -1,3 | -0,4 | -0,5 | -0,7 |  | -1,5 | -1,0 | -0,1 | -0,2 | -1,2 |  | 0,3 | -0,1 | 0,0 | 0,0 | 0,1 |  | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| ›› Spillovers des mesures gaz des voisins | 0,1 | 0,2 | 0,2 | 0,2 | 0,1 |  | 0,1 | 0,3 | 0,3 | 0,3 | 0,2 |  | 0,0 | 0,0 | -0,1 | -0,1 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| › (4) Effets totaux des mesures pétrole | 0,0 | -0,6 | -0,3 | -0,3 | -0,6 |  | 0,0 | -0,4 | 0,1 | -0,1 | -0,7 |  | 0,0 | -0,1 | 0,0 | 0,0 | 0,1 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| ›› Effets dom. des mesures pétrole | -0,1 | -0,7 | -0,5 | -0,4 | -0,6 |  | -0,1 | -0,5 | 0,0 | -0,1 | -0,7 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| ›› Spillovers des mesures pétrole des voisins | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |  | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | - |
+| › (5) Effets totaux des mesures électricité | -0,6 | -0,1 | -2,6 | -1,3 | -1,1 |  | -3,4 | 0,0 | -4,4 | 0,4 | -1,4 |  | -0,7 | 0,0 | 0,7 | 0,1 | 0,2 |  | -0,8 | 0,1 | 0,4 | 0,2 | 0,2 | - |
+| ›› Effets dom. des mesures électricité | -1,0 | -0,7 | -3,0 | -1,7 | -1,4 |  | -3,9 | -1,1 | -5,1 | -0,6 | -2,1 |  | -0,6 | -0,1 | 0,6 | 0,1 | 0,2 |  | -0,8 | 0,0 | 0,3 | 0,1 | 0,0 | - |
+| ›› Spillovers des mesures électricité des voisins | 0,4 | 0,6 | 0,4 | 0,4 | 0,3 |  | 0,5 | 1,1 | 0,7 | 1,0 | 0,7 |  | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 |  | 0,0 | 0,1 | 0,1 | 0,1 | 0,1 | - |
+| › (6) Effets totaux des paquets budgétaires | -1,3 | -1,8 | -3,2 | -4,5 | -2,7 |  | -4,9 | -1,6 | -4,3 | -0,9 | -2,8 |  | -0,2 | -0,3 | 0,6 | 0,3 | 0,6 |  | -0,5 | -0,1 | 0,5 | 0,4 | 0,3 | - |
+| ›› Total effets domestiques | -2,0 | -3,0 | -4,1 | -5,2 | -3,3 |  | -5,5 | -3,2 | -5,6 | -2,2 | -3,7 |  | -0,2 | -0,2 | 0,6 | 0,4 | 0,6 |  | -0,6 | -0,2 | 0,3 | 0,2 | 0,1 | - |
+| ›› Total des spillovers | 0,8 | 1,2 | 1,0 | 0,8 | 0,6 |  | 0,7 | 1,6 | 1,2 | 1,3 | 0,9 |  | 0,0 | -0,1 | 0,0 | -0,1 | 0,0 |  | 0,1 | 0,1 | 0,1 | 0,2 | 0,1 | - |
+| Montants investis (% PIB 2022) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › (1) Soutien aux ménages | 0,7 | 0,2 | 0,5 | 0,8 | 1,3 | 0,4 | 0,8 | 0,6 | 0,5 | 0,2 | 0,7 | 0,4 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | 0,3 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | 0,3 |
+| › (2) Soutien aux entreprises | 0,0 | 0,1 | 0,1 | 1,1 | 0,0 | 0,2 | 0,1 | 0,4 | 0,2 | 0,6 | 0,0 | 0,2 | - | 0,02 | - | - | - | 0,0 | - | 0,02 | - | - | - | 0,0 |
+| › (3) Mesures pétrole | 0,3 | 0,4 | 0,3 | 0,2 | 0,2 | 0,2 | 0,6 | 0,3 | 0,1 | 0,1 | 0,3 | 0,2 | - | - | - | - | - | - | - | - | - | - | - | - |
+| › (4) Mesures gaz | 0,1 | 0,6 | 0,3 | 0,3 | 0,4 | 0,2 | 0,1 | 0,4 | 0,0 | 0,1 | 0,5 | 0,1 | - | - | - | - | - | - | - | - | - | - | - | - |
+| › (5) Mesures électricité | 0,3 | 0,3 | 0,7 | 0,6 | 0,4 | 0,3 | 1,0 | 0,4 | 1,3 | 0,2 | 0,7 | 0,6 | 0,3 | - | - | - | - | 0,1 | 0,3 | - | - | - | - | 0,1 |
+| › (6) Total des mesures engagées | 1,3 | 1,6 | 1,8 | 2,9 | 2,2 | 1,3 | 2,5 | 2,0 | 2,1 | 1,1 | 2,1 | 1,5 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 |
 <!-- /tableau -->
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro. Le modèle ne permet pas d’estimer les coûts relatifs de l’industrie pour l’agrégat zone euro.
