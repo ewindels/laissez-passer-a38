@@ -2,6 +2,9 @@
 {"cellule": "2 045 777 2 045 777", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "a383130dd4b7e483", "ligne": 2483, "tableau": "p067-t213"}
 {"cellule": "6 198 000 6 198 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "ae9ccbfdbff59bb6", "ligne": 21270, "tableau": "p526-t170"}
 {"cellule": "34 300 000 34 300 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "b4283dd1e9dd6936", "ligne": 16402, "tableau": "p413-t334"}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "413e73d7841d34e6", "ligne": 3720, "page": 100, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "db110cea60bfe6d0", "ligne": 455, "page": 19, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "e09d0f35a613269d", "ligne": 15508, "page": 392, "paragraphes": 5}
 {"cellule": "453 564 500 336 773 667", "colonne": 2, "controle": "plusieurs-montants", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "c4ee3cf436b57ce9", "ligne": 21270, "tableau": "p526-t170"}
 {"cellule": "453 564 500 336 773 667", "colonne": 3, "controle": "plusieurs-montants", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "f3012f76ef67d4a7", "ligne": 21270, "tableau": "p526-t170"}
 {"controle": "titre-ministre-colle", "doc": "plf-2014-pap-defense", "documents": ["plf-2014-pap-defense"], "id": "ec0ae16ef201e888", "ligne": 14729, "texte": "### ÉQUIPEMENT DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE"}

@@ -1,3 +1,15 @@
 {"cellule": "5 138 000 5 138 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "278f787249f53e32", "ligne": 10390, "tableau": "p324-t147"}
 {"cellule": "72 588 097 72 588 097", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "75ead081496bdbcb", "ligne": 10390, "tableau": "p324-t147"}
 {"cellule": "67 450 097 67 450 097", "colonne": 1, "controle": "montant-en-double", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "e76efa94aac09ef2", "ligne": 10390, "tableau": "p324-t147"}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "4d1ecc59f69b2db5", "ligne": 9428, "page": 302, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "56b924855734e5c6", "ligne": 7090, "page": 231, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "c7173551f191b17f", "ligne": 3681, "page": 127, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "e2f2a4b5f03d1941", "ligne": 704, "page": 30, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "ee29f295176c8c1c", "ligne": 2660, "page": 89, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "ffcb5faf0322e902", "ligne": 1176, "page": 46, "paragraphes": 4}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "11ab59ca8a319aff", "ligne": 4521, "tableau": "p149-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "5fda5d01771a7163", "ligne": 10303, "tableau": "p322-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "6e2906b4e3733de1", "ligne": 12737, "tableau": "p383-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "84d4bfa446f8bf61", "ligne": 6250, "tableau": "p202-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "9c68c2c0c5e6752a", "ligne": 1745, "tableau": "p060-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-enseignement-scolaire", "documents": ["plf-2011-pap-enseignement-scolaire"], "id": "9e7b2d5a4d868956", "ligne": 8536, "tableau": "p277-t173"}

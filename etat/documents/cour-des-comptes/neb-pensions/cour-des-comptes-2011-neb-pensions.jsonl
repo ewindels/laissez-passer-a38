@@ -12,3 +12,4 @@
 {"cellule": "169,0 169,0", "colonne": 5, "controle": "montant-en-double", "doc": "cour-des-comptes-2011-neb-pensions", "documents": ["cour-des-comptes-2011-neb-pensions"], "id": "c7f8f2d4fa03b018", "ligne": 591, "tableau": "p033-t176"}
 {"cellule": "1 835,9 1 835,9", "colonne": 1, "controle": "montant-en-double", "doc": "cour-des-comptes-2011-neb-pensions", "documents": ["cour-des-comptes-2011-neb-pensions"], "id": "dd9df8ea2e1826fe", "ligne": 594, "tableau": "p033-t176"}
 {"cellule": "49 307,0 49 307,0", "colonne": 10, "controle": "montant-en-double", "doc": "cour-des-comptes-2011-neb-pensions", "documents": ["cour-des-comptes-2011-neb-pensions"], "id": "e8ec111a1092db10", "ligne": 592, "tableau": "p033-t176"}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2011-neb-pensions", "documents": ["cour-des-comptes-2011-neb-pensions"], "id": "c3bf9c2b09efe8e9", "ligne": 638, "page": 34, "paragraphes": 5}

@@ -12,4 +12,15 @@
 {"cellule": "19 494 391 19 494 391", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "b666d5648ecac138", "ligne": 14860, "tableau": "p416-t358-x292"}
 {"cellule": "527 179 781 527 179 781", "colonne": 3, "controle": "montant-en-double", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "d656a7f7a577abd3", "ligne": 8397, "tableau": "p242-t358"}
 {"cellule": "330 115 940 330 115 940", "colonne": 1, "controle": "montant-en-double", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "eff2086858e810da", "ligne": 8397, "tableau": "p242-t358"}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "10ba7d193d900fcc", "ligne": 6979, "page": 197, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "76d3a1e4c5352205", "ligne": 14669, "page": 411, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "91c5f846f61ede78", "ligne": 1535, "page": 51, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "aa238b666db35ffa", "ligne": 4139, "page": 120, "paragraphes": 3}
 {"cellule": "39 132 080 54 671 556 49 862 579 1 870 000 1 994 988 1 601 325 3 950 000 3 287 424 2 333 774 670 000 636 836 408 871 2 010 000 1 864 757 1 402 621 8 500 000 7 784 005 5 746 591", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "0722b67bd872631c", "ligne": 9146, "tableau": "p265-t135"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "5161b265db7e9c94", "ligne": 10765, "tableau": "p308-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "5c1371615c458348", "ligne": 4229, "tableau": "p123-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "676095211ccd24ab", "ligne": 7185, "tableau": "p203-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "9dde4230145c90a7", "ligne": 5832, "tableau": "p166-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "e9ba6568db5bfb4b", "ligne": 2155, "tableau": "p068-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "ed541fb7161efa67", "ligne": 12407, "tableau": "p357-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-ecologie", "documents": ["plr-2009-rap-ecologie"], "id": "f2a699ecf9bef2f5", "ligne": 17571, "tableau": "p499-t184"}

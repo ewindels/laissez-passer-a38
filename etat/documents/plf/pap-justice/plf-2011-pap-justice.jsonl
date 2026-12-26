@@ -1,3 +1,14 @@
 {"cellule": "95 95", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "5ab861757ac81596", "ligne": 8324, "tableau": "p263-t536"}
 {"cellule": "95 95", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "9a04c586292efd2f", "ligne": 8324, "tableau": "p263-t536"}
 {"cellule": "92 92", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "bac1b197dbef4bee", "ligne": 8324, "tableau": "p263-t536"}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "0045aa8e275c2615", "ligne": 610, "page": 29, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "360347dd134d31c2", "ligne": 4667, "page": 153, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "5a20932f5463bae2", "ligne": 711, "page": 33, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "ab3d726b0fb82b49", "ligne": 7103, "page": 231, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "afcaa4878180b0f4", "ligne": 7132, "page": 232, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "f280f18e4c788a5b", "ligne": 633, "page": 30, "paragraphes": 3}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "0871bad5a38a92b9", "ligne": 1550, "tableau": "p055-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "5a10253ab49f829a", "ligne": 6478, "tableau": "p209-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "717d06f541203f83", "ligne": 3601, "tableau": "p117-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "92bb4e616151b135", "ligne": 7699, "tableau": "p243-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-justice", "documents": ["plf-2011-pap-justice"], "id": "9a9f92799580af81", "ligne": 5308, "tableau": "p172-t173"}

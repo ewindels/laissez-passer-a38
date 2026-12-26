@@ -1,2 +1,9 @@
 {"cellule": "10 563 718 10 563 718", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "6c8046f1335cd894", "ligne": 3882, "tableau": "p140-t160"}
 {"cellule": "10 563 718 10 563 718", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "ac43707daff4ba8e", "ligne": 3882, "tableau": "p140-t160"}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "548814ec105c5a2f", "ligne": 4795, "page": 172, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "9ff33059ff2327ad", "ligne": 4464, "page": 161, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "a6b78dff45ff8d38", "ligne": 4433, "page": 160, "paragraphes": 4}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "2e5e6a43a02176ed", "ligne": 3766, "tableau": "p137-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "401aff760d9b4fc5", "ligne": 2577, "tableau": "p099-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "6b5f53731ee042f0", "ligne": 5134, "tableau": "p182-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-solidarite", "documents": ["plf-2010-pap-solidarite"], "id": "e7e9bb69809ca7aa", "ligne": 1481, "tableau": "p062-t173"}

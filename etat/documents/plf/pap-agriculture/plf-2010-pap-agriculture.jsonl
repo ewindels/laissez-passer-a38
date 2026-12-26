@@ -2,3 +2,7 @@
 {"cellule": "274 631 239 274 631 239", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "55da239f81ca39d7", "ligne": 1814, "tableau": "p065-t409"}
 {"cellule": "2 961 000 2 961 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "5c98c7b1e75e5c35", "ligne": 5854, "tableau": "p190-t173"}
 {"cellule": "2 961 000 2 961 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "61bc2ccf12688006", "ligne": 5854, "tableau": "p190-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "01fe7bb257034b3a", "ligne": 7057, "tableau": "p229-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "3897d8a0425abb72", "ligne": 1293, "tableau": "p050-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "834fb60243deac29", "ligne": 4928, "tableau": "p165-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-agriculture", "documents": ["plf-2010-pap-agriculture"], "id": "f56ca44b7b2777ef", "ligne": 3398, "tableau": "p116-t173"}

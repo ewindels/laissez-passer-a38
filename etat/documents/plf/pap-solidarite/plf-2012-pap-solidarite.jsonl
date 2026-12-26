@@ -1,2 +1,9 @@
 {"cellule": "7 772 200 000 7 772 200 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "33550dc63014fff5", "ligne": 3067, "tableau": "p110-t173"}
 {"cellule": "7 772 200 000 7 772 200 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "55cfa72ee13f7bb7", "ligne": 3067, "tableau": "p110-t173"}
+{"controle": "nombres-isoles", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "b514654a05b5ea3e", "ligne": 4618, "page": 163, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "c6b9ef3227160d21", "ligne": 4585, "page": 162, "paragraphes": 4}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "30979a86487613fe", "ligne": 1619, "tableau": "p063-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "45f6cadadc3226b8", "ligne": 5286, "tableau": "p181-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "540e9e8449be7ccb", "ligne": 3945, "tableau": "p142-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "57c078f527fd275d", "ligne": 2917, "tableau": "p106-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-solidarite", "documents": ["plf-2012-pap-solidarite"], "id": "7f037cbb9e6e8ae7", "ligne": 783, "tableau": "p035-t173"}

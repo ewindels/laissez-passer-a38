@@ -1,2 +1,6 @@
 {"cellule": "207 069 063 207 069 063", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2009-pap-economie", "documents": ["plf-2009-pap-economie"], "id": "0578bd53f966cdb3", "ligne": 2242, "tableau": "p080-t326"}
 {"cellule": "207 069 063 207 069 063", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2009-pap-economie", "documents": ["plf-2009-pap-economie"], "id": "76487aa8dd53a4ac", "ligne": 2242, "tableau": "p080-t326"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-economie", "documents": ["plf-2009-pap-economie"], "id": "0093d26aad731132", "ligne": 5668, "tableau": "p180-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-economie", "documents": ["plf-2009-pap-economie"], "id": "29b31a28230a1dd1", "ligne": 1947, "tableau": "p069-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-economie", "documents": ["plf-2009-pap-economie"], "id": "5dbaba56d41bdf06", "ligne": 6691, "tableau": "p214-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-economie", "documents": ["plf-2009-pap-economie"], "id": "918f42d126c054e5", "ligne": 4427, "tableau": "p140-t173"}

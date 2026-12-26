@@ -1,3 +1,5 @@
 {"cellule": "35 35", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2010-pap-sante", "documents": ["plf-2010-pap-sante"], "id": "14141db08b3fcf35", "ligne": 2508, "tableau": "p091-t536"}
 {"cellule": "29 29", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-sante", "documents": ["plf-2010-pap-sante"], "id": "25211c53e501eb4d", "ligne": 2508, "tableau": "p091-t536"}
 {"cellule": "35 35", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2010-pap-sante", "documents": ["plf-2010-pap-sante"], "id": "a3703116d9c523f0", "ligne": 2508, "tableau": "p091-t536"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-sante", "documents": ["plf-2010-pap-sante"], "id": "1be48501fd0fc09b", "ligne": 3358, "tableau": "p119-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-sante", "documents": ["plf-2010-pap-sante"], "id": "41b1b78a379a80e0", "ligne": 4336, "tableau": "p151-t173"}

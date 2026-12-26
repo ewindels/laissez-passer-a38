@@ -15,6 +15,14 @@
 {"cellule": "12 12", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "edd1f0216d4fbca1", "ligne": 10943, "tableau": "p297-t465"}
 {"cellule": "25 25", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f2eb29d7f79be20b", "ligne": 10949, "tableau": "p297-t465"}
 {"cellule": "47 47", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f6b27bd83511fcf0", "ligne": 10949, "tableau": "p297-t465"}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "33f9b576174c6006", "ligne": 3365, "page": 106, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "5590710d10f9b755", "ligne": 12421, "page": 340, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "75d1a31fb13b6587", "ligne": 7868, "page": 224, "paragraphes": 8}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "a192b0ff7533edf8", "ligne": 10735, "page": 294, "paragraphes": 5}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "a4ea0236fb128269", "ligne": 3398, "page": 107, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "b540d5e7e4609a07", "ligne": 2565, "page": 82, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "cb8d472c4eaa5d72", "ligne": 10862, "page": 296, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "fbd94adaf9bbcee3", "ligne": 10793, "page": 295, "paragraphes": 4}
 {"cellule": "522 068 220 160 000 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "9dcdc86e436b02c4", "ligne": 5035, "tableau": "p144-t553"}
 {"cellule": "1 088 678 064 320 000 000", "colonne": 4, "controle": "plusieurs-montants", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "f77607e4de03e72b", "ligne": 5680, "tableau": "p160-t506"}
 {"controle": "titre-ministre-colle", "doc": "plf-2015-pap-defense", "documents": ["plf-2015-pap-defense"], "id": "1ed7d38de29b2c68", "ligne": 2363, "texte": "###### PRÉPARATION ET EMPLOI DES FORCES MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE LA DÉFENSE"}

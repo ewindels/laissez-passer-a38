@@ -1,2 +1,6 @@
 {"cellule": "490 000 000 490 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2009-pap-sante", "documents": ["plf-2009-pap-sante"], "id": "42f0113763a25903", "ligne": 4797, "tableau": "p161-t185"}
 {"cellule": "490 000 000 490 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2009-pap-sante", "documents": ["plf-2009-pap-sante"], "id": "bab5e8c2445079c4", "ligne": 4797, "tableau": "p161-t185"}
+{"controle": "nombres-isoles", "doc": "plf-2009-pap-sante", "documents": ["plf-2009-pap-sante"], "id": "3b6ee9e8cb3b538e", "ligne": 4564, "page": 155, "paragraphes": 5}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-sante", "documents": ["plf-2009-pap-sante"], "id": "1034f80e5fee37c1", "ligne": 3599, "tableau": "p124-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-sante", "documents": ["plf-2009-pap-sante"], "id": "2cceca0bbc6c3cb8", "ligne": 4726, "tableau": "p159-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2009-pap-sante", "documents": ["plf-2009-pap-sante"], "id": "c8a30cddb024a603", "ligne": 1146, "tableau": "p054-t173"}

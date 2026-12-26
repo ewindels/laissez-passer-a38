@@ -1,3 +1,9 @@
 {"cellule": "98 98", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "0f6a1eec7aa66a8d", "ligne": 4906, "tableau": "p140-t536"}
 {"cellule": "96 96", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "3099964c490903c9", "ligne": 4906, "tableau": "p140-t536"}
 {"cellule": "94 94", "colonne": 5, "controle": "montant-en-double", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "52d6ac31dc084982", "ligne": 4906, "tableau": "p140-t536"}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "2284a8d2124aabc7", "ligne": 1096, "page": 38, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "601e7e89304bc974", "ligne": 6605, "page": 191, "paragraphes": 4}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "1c05147baafefc13", "ligne": 1278, "tableau": "p041-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "1cc870ba4dc23703", "ligne": 7292, "tableau": "p208-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "73c2e2726f783cdd", "ligne": 5800, "tableau": "p168-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2011-pap-travail-et-emploi", "documents": ["plf-2011-pap-travail-et-emploi"], "id": "a989f503152f9941", "ligne": 3817, "tableau": "p112-t173"}

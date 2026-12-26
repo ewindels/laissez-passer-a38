@@ -16,5 +16,7 @@
 {"cellule": "42 42", "colonne": 7, "controle": "montant-en-double", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "cfe94b57ad3c6227", "ligne": 8453, "tableau": "p270-t478"}
 {"cellule": "55 55", "colonne": 8, "controle": "montant-en-double", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "dea6016ccbfda761", "ligne": 6693, "tableau": "p221-t428"}
 {"cellule": "26 26", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "fd8ecb2f94f94da8", "ligne": 6687, "tableau": "p221-t428"}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "e617896d626a6c11", "ligne": 11835, "page": 373, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "f2039c8ced2e5be4", "ligne": 6667, "page": 221, "paragraphes": 3}
 {"controle": "titre-ministre-colle", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "1ded8ace7a47d72f", "ligne": 4915, "texte": "### MÉTÉOROLOGIE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}
 {"controle": "titre-ministre-colle", "doc": "plf-2015-pap-ecologie", "documents": ["plf-2015-pap-ecologie"], "id": "cfab58a5b390b18d", "ligne": 7810, "texte": "### INFORMATION GÉOGRAPHIQUE ET CARTOGRAPHIQUE MINISTRE CONCERNÉ : SEGOLENE ROYAL, MINISTRE DE L’ÉCOLOGIE, DU DÉVELOPPEMENT DURABLE ET DE L’ÉNERGIE"}

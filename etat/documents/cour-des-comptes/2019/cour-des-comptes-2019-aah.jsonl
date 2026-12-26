@@ -1,4 +1,10 @@
 {"cellule": "100 % 100 %", "colonne": 1, "controle": "montant-en-double", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "d17f7557f53c60c1", "ligne": 3446, "tableau": "p165-t397"}
 {"cellule": "100 % 100 %", "colonne": 3, "controle": "montant-en-double", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "e7fc67d1901e8afd", "ligne": 3446, "tableau": "p165-t397"}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "2e1a3cd17d53acda", "ligne": 2852, "page": 146, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "52246a2c498a2803", "ligne": 3023, "page": 152, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "a6c4a16e9323f01a", "ligne": 2767, "page": 144, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "e24f871ec2438c0a", "ligne": 3202, "page": 157, "paragraphes": 11}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "e9dbf91e1a40e3d4", "ligne": 2794, "page": 145, "paragraphes": 12}
+{"controle": "nombres-isoles", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "fda790023d2a91ad", "ligne": 3240, "page": 158, "paragraphes": 6}
 {"cellule": "540 874 629 803 732 839 817851 988 406 1 123 997 17 ‰ 19 ‰ 22 ‰ 24 ‰ 29 ‰ 34 ‰", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "49fcce7e252fef0b", "ligne": 2532, "tableau": "p134-t388"}
 {"cellule": "85 215 97 531 114 388 153 035 215 585 279 698 5 ‰ 6 ‰ 7 ‰ 10 ‰ 13 ‰ 17 ‰", "colonne": 1, "controle": "plusieurs-montants", "doc": "cour-des-comptes-2019-aah", "documents": ["cour-des-comptes-2019-aah"], "id": "8646c64d0d2e87af", "ligne": 2531, "tableau": "p134-t388"}

@@ -1,3 +1,7 @@
 {"cellule": "29 000 000 29 000 000", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "1b1b56c98fa09991", "ligne": 3325, "tableau": "p113-t546"}
 {"cellule": "29 000 000 29 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "251896f38421cb59", "ligne": 3325, "tableau": "p113-t546"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "0ef4c2402f5f8d47", "ligne": 1782, "tableau": "p070-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "35cf228e2da32437", "ligne": 3241, "tableau": "p111-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "63baeef78ffe656c", "ligne": 4149, "tableau": "p142-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "98ae8cbc0bcfceef", "ligne": 845, "tableau": "p037-t173"}
 {"controle": "titre-ministre-colle", "doc": "plf-2012-pap-medias", "documents": ["plf-2012-pap-medias"], "id": "43b9741e066943c8", "ligne": 3543, "texte": "### ACTION AUDIOVISUELLE EXTÉRIEURE MINISTRE CONCERNÉ : FRANÇOIS FILLON, PREMIER MINISTRE"}

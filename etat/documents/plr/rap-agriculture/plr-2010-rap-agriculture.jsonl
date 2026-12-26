@@ -14,3 +14,5 @@
 {"cellule": "889 811 048 214 242 105", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "d1ff4515f8a39f9a", "ligne": 8408, "tableau": "p255-t358"}
 {"cellule": "836 402 479 160 833 536", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "ed9190eb77dd8b68", "ligne": 8414, "tableau": "p255-t358-x309"}
 {"cellule": "249 100 000 324 788 935 AE = 324 788 935 €", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "ff9d0bb0358818e1", "ligne": 1713, "tableau": "p057-t313"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "7f7dbb40411cdc69", "ligne": 6211, "tableau": "p183-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-agriculture", "documents": ["plr-2010-rap-agriculture"], "id": "bcf587a116427d45", "ligne": 4137, "tableau": "p124-t184"}

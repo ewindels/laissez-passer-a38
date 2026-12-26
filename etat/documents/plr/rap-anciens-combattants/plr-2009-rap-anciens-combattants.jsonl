@@ -1,3 +1,9 @@
 {"cellule": "8 013 100 8 013 100", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "957433bd56f9a8a6", "ligne": 1353, "tableau": "p041-t358-x309"}
 {"cellule": "9 925 256 9 925 256", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "af57670e2df217e0", "ligne": 1347, "tableau": "p041-t358"}
 {"cellule": "-6 516 -6 516", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "e186ac4222b56dad", "ligne": 1347, "tableau": "p041-t358"}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "03a2272775c0460b", "ligne": 1583, "page": 46, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "0ac724410c3d651b", "ligne": 3348, "page": 88, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "1276236d21a871c1", "ligne": 1299, "page": 40, "paragraphes": 9}
+{"controle": "nombres-isoles", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "e8921eab799c1927", "ligne": 1794, "page": 50, "paragraphes": 9}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "14ecc17f6adaf838", "ligne": 3439, "tableau": "p089-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2009-rap-anciens-combattants", "documents": ["plr-2009-rap-anciens-combattants"], "id": "f4671f5992728658", "ligne": 5357, "tableau": "p135-t184"}

@@ -1,3 +1,12 @@
 {"cellule": "43 43", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "226d8324a455a8c0", "ligne": 3335, "tableau": "p107-t450"}
 {"cellule": "66 66", "colonne": 2, "controle": "montant-en-double", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "77413ed199fcd8eb", "ligne": 3334, "tableau": "p107-t450"}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "79a9ccab6c6d0c51", "ligne": 693, "page": 29, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "80394cb45fb2ea4e", "ligne": 6886, "page": 225, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "b865c921fe55f56e", "ligne": 4622, "page": 152, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "d23ddd36bbb47804", "ligne": 670, "page": 28, "paragraphes": 3}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "798a13798523509e", "ligne": 6296, "tableau": "p204-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "842aa68da9acfb93", "ligne": 1544, "tableau": "p051-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "89d5278d3a46cb64", "ligne": 8460, "tableau": "p272-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "d762dabb3659d490", "ligne": 5067, "tableau": "p163-t173"}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "de21b2748989818e", "ligne": 3388, "tableau": "p109-t173"}
 {"controle": "titre-ministre-colle", "doc": "plf-2010-pap-justice", "documents": ["plf-2010-pap-justice"], "id": "a6368895699e1f51", "ligne": 8185, "texte": "#### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (HORS CHORUS) MINISTRE CONCERNÉ : MICHÈLE ALLIOT-MARIE, MINISTRE D’ÉTAT, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS"}

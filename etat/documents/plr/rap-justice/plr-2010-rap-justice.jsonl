@@ -4,6 +4,8 @@
 {"cellule": "17 559 270 17 559 270", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "8935a355da53fe46", "ligne": 9904, "tableau": "p274-t358-x292"}
 {"cellule": "-6 236 863 -6 236 863", "colonne": 2, "controle": "montant-en-double", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "9670639371fdc4e4", "ligne": 2168, "tableau": "p068-t358"}
 {"cellule": "427 612 479 427 612 479", "colonne": 0, "controle": "montant-en-double", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "f66e83cfb1dfae12", "ligne": 2174, "tableau": "p068-t358-x292"}
+{"controle": "nombres-isoles", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "1c3bf65bc066c612", "ligne": 1419, "page": 47, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "d4372834ae0ae84d", "ligne": 6344, "page": 182, "paragraphes": 6}
 {"cellule": "2 936 876 671 971 598 550", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "161d8ffa7e988b39", "ligne": 2168, "tableau": "p068-t358"}
 {"cellule": "295 608 374 198 316 539", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "1880f180e1fa7888", "ligne": 9898, "tableau": "p274-t358"}
 {"cellule": "226 914 419 129 622 584", "colonne": 1, "controle": "plusieurs-montants", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "326bcc8080d0c5d5", "ligne": 9904, "tableau": "p274-t358-x292"}
@@ -11,4 +13,7 @@
 {"cellule": "244 473 689 147 181 854", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "8a8a1ca322ff5b8b", "ligne": 9904, "tableau": "p274-t358-x292"}
 {"cellule": "2 859 825 670 894 547 549", "colonne": 2, "controle": "plusieurs-montants", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "8e29fe1355b1ca11", "ligne": 2174, "tableau": "p068-t358-x292"}
 {"cellule": "381 112 993 283 821 158", "colonne": 3, "controle": "plusieurs-montants", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "aa6adc905018ba8e", "ligne": 9898, "tableau": "p274-t358"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "6b2b7c05489e08b7", "ligne": 6848, "tableau": "p194-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "9876b95f35e6a0cf", "ligne": 4962, "tableau": "p144-t184"}
+{"controle": "suivi-cp-en-grille", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "a103919ae595f356", "ligne": 8269, "tableau": "p231-t184"}
 {"controle": "titre-ministre-colle", "doc": "plr-2010-rap-justice", "documents": ["plr-2010-rap-justice"], "id": "f6c3f6b24ec51321", "ligne": 10892, "texte": "##### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (HORS CHORUS) MINISTRE CONCERNÉ : MICHEL MERCIER, GARDE DES SCEAUX, MINISTRE DE LA JUSTICE ET DES LIBERTÉS"}

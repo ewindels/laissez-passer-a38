@@ -12,3 +12,10 @@
 {"cellule": "800 000 000 800 000 000", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "babdc5245ab8fb33", "ligne": 4883, "tableau": "p201-t233"}
 {"cellule": "83 313 600 83 313 600", "colonne": 3, "controle": "montant-en-double", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "d2eb2b3bc469ed5f", "ligne": 9947, "tableau": "p399-t233"}
 {"cellule": "280 809 000 280 809 000", "colonne": 4, "controle": "montant-en-double", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "f12ec26fff18d55e", "ligne": 422, "tableau": "p021-t233"}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "00aaab498522df1f", "ligne": 1720, "page": 66, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "2aa0ca0e64580145", "ligne": 5753, "page": 236, "paragraphes": 7}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "730efabc9cf90977", "ligne": 7101, "page": 279, "paragraphes": 3}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "7c2e57b63ab6b266", "ligne": 9816, "page": 394, "paragraphes": 4}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "b35116500c11c73a", "ligne": 2795, "page": 108, "paragraphes": 6}
+{"controle": "nombres-isoles", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "ffdfe87ec69c4a17", "ligne": 2753, "page": 107, "paragraphes": 8}
+{"controle": "suivi-cp-en-grille", "doc": "plf-2008-pap-comptes-speciaux", "documents": ["plf-2008-pap-comptes-speciaux"], "id": "cc39507441249acd", "ligne": 3706, "tableau": "p146-t173"}
