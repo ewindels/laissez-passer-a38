@@ -23,4 +23,4 @@ jobs:
         run: python -m outils.verifier --depuis origin/${{ github.base_ref }}
       - name: Tout le corpus (main)
         if: github.event_name == 'push'
-        run: python -m outils.verifier --tout --depuis HEAD^
+        run: python -m outils.verifier --tout

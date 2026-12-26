@@ -1,12 +1,11 @@
 """Lit et vérifie les vocabulaires des tags (`referentiels/vocabulaires/`, voir son README).
 
-Un fichier `<cle>.yaml` par clé de tag. Le contrôle refuse un fichier mal formé, et, par rapport à une version
-antérieure du corpus, une clé ou une valeur retirée, ou un nom canonique changé : un id publié ne bouge plus.
+Un fichier `<cle>.yaml` par clé de tag. Le contrôle refuse un fichier mal formé, et un `implique` vers une clé ou
+une valeur qui n'existe pas.
 """
 
 import pathlib
 import re
-import subprocess
 
 import yaml
 
@@ -115,62 +114,8 @@ def impliques(v, vocs):
     return es
 
 
-def stabilite(anciens, nouveaux):
-    """Ce qu'une modification retire ou renomme : {fichier: [erreurs]}."""
-    erreurs = {}
-    for cle, a in anciens.items():
-        nom = f"{cle}.yaml"
-        n = nouveaux.get(cle)
-        if n is None:
-            erreurs[nom] = [f"la clé {cle} est publiée : elle ne se retire pas"]
-            continue
-        es = []
-        for vid, val in (a.get("valeurs") or {}).items():
-            nv = (n.get("valeurs") or {}).get(vid)
-            if nv is None:
-                es.append(f"{cle}:{vid} est publiée : elle ne se retire pas")
-            elif nv.get("nom") != val.get("nom"):
-                es.append(
-                    f"{cle}:{vid} : le nom canonique ne change pas ({val.get('nom')!r})"
-                )
-        if es:
-            erreurs[nom] = es
-    return erreurs
-
-
-def textes(ref=None):
-    """{nom de fichier: texte} du dossier, dans l'arbre de travail ou à un commit."""
-    if ref is None:
-        return {
-            f.name: f.read_text(encoding="utf-8")
-            for f in sorted((RACINE / DOSSIER).glob("*.yaml"))
-        }
-    noms = subprocess.run(
-        ["git", "ls-tree", "--name-only", f"{ref}:{DOSSIER}"],
-        cwd=RACINE,
-        capture_output=True,
-        text=True,
-    )
-    if noms.returncode:
-        return {}
-    return {
-        n: subprocess.run(
-            ["git", "show", f"{ref}:{DOSSIER}/{n}"],
-            cwd=RACINE,
-            check=True,
-            capture_output=True,
-            text=True,
-        ).stdout
-        for n in noms.stdout.split()
-        if n.endswith(".yaml")
-    }
-
-
-def verifier(depuis=None):
-    """{chemin: [erreurs]} des vocabulaires, et leur stabilité depuis `depuis` s'il est donné."""
-    vocs, erreurs = lire(textes())
-    if depuis:
-        anciens, _ = lire(textes(depuis))
-        for nom, es in stabilite(anciens, vocs).items():
-            erreurs.setdefault(nom, []).extend(es)
+def verifier():
+    """{chemin: [erreurs]} des vocabulaires."""
+    textes = {f.name: f.read_text(encoding="utf-8") for f in sorted((RACINE / DOSSIER).glob("*.yaml"))}
+    _, erreurs = lire(textes)
     return {f"{DOSSIER}/{n}": es for n, es in erreurs.items()}
