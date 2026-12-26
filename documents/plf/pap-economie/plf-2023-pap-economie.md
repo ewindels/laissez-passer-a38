@@ -3167,7 +3167,11 @@ Trois subventions pour charges de service public sont versées annuellement à l
 <!-- tableau id=p090-t354 pages=90 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 443 1 443 | 1 433 1 433 |
+| Emplois rémunérés par l'opérateur : | 1 443 | 1 433 |
+| › – sous plafond | 1 443 | 1 433 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3251,7 +3255,11 @@ Le PLF 2023 prévoit un plafonnement de ces redevances affectées à l’INPI à
 <!-- tableau id=p092-t167 pages=92 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 749 749 | 766 766 |
+| Emplois rémunérés par l'opérateur : | 749 | 766 |
+| › – sous plafond | 749 | 766 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

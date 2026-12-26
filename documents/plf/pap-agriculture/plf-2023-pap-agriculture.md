@@ -3078,7 +3078,11 @@ En 2023, le montant de subvention pour charges de service public prévu pour l�
 <!-- tableau id=p088-t167 pages=88 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 233 233 | 233 233 |
+| Emplois rémunérés par l'opérateur : | 233 | 233 |
+| › – sous plafond | 233 | 233 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

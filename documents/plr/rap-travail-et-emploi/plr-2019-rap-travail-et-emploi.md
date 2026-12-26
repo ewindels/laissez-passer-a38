@@ -2680,7 +2680,11 @@ CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 090 1 090 | 1 104 1 104 | 1 076 1 076 |
+| Emplois rémunérés par l'opérateur : | 1 090 | 1 104 | 1 076 |
+| › – sous plafond | 1 090 | 1 104 | 1 076 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 
@@ -5566,7 +5570,11 @@ CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 7 367 7 367 | 6 629 6 629 | 6 571 6 571 |
+| Emplois rémunérés par l'opérateur : | 7 367 | 6 629 | 6 571 |
+| › – sous plafond | 7 367 | 6 629 | 6 571 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 
@@ -5688,7 +5696,11 @@ CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2018 (1) | Prévision 2019 (2) | Réalisation 2019 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 78 78 | 79 79 | 76 76 |
+| Emplois rémunérés par l'opérateur : | 78 | 79 | 76 |
+| › – sous plafond | 78 | 79 | 76 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d'autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |  |
 <!-- /tableau -->
 

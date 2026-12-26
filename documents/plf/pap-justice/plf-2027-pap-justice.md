@@ -9610,7 +9610,11 @@ L’AGRASC voit ponctuellement ses dotations 2027 baisser de 1,73 M€, en compa
 <!-- tableau id=p272-t172 pages=272 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 69 69 | 71 71 |
+| Emplois rémunérés par l'opérateur : | 69 | 71 |
+| › – sous plafond | 69 | 71 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

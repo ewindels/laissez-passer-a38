@@ -3245,7 +3245,11 @@ Il est prévu en 2027 une contribution de la mission « Relance » d’environ 0
 <!-- tableau id=p099-t429 pages=99 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3303,7 +3307,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p101-t172 pages=101 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 106 106 | 108 108 |
+| Emplois rémunérés par l'opérateur : | 106 | 108 |
+| › – sous plafond | 106 | 108 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6366,7 +6374,11 @@ La subvention pour charges de service public (SCSP) allouée à l’Établisseme
 <!-- tableau id=p201-t429 pages=201 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 8 8 | 9 9 |
+| Emplois rémunérés par l'opérateur : | 8 | 9 |
+| › – sous plafond | 8 | 9 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -10006,7 +10018,11 @@ Le montant des recettes pris en compte dans le budget s’élève donc à 6 096 
 <!-- tableau id=p314-t542 pages=314 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 22 | 25 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes |  |  |

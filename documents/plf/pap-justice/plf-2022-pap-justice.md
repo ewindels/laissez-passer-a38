@@ -5694,7 +5694,11 @@ La subvention pour charges de service public couvre les dépenses de fonctionnem
 <!-- tableau id=p151-t167 pages=151 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 267 267 | 267 267 |
+| Emplois rémunérés par l'opérateur : | 267 | 267 |
+| › – sous plafond | 267 | 267 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -11354,7 +11358,11 @@ A l'occasion du PLF 2022, l'Agence de Gestion et de Recouvrement des Avoirs Crim
 <!-- tableau id=p289-t411 pages=289 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 45 45 | 45 45 |
+| Emplois rémunérés par l'opérateur : | 45 | 45 |
+| › – sous plafond | 45 | 45 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

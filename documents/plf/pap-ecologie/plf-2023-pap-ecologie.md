@@ -3990,7 +3990,11 @@ La SCSP de l’EPSF est stable en 2023 pour un montant de 13,2 M€.
 <!-- tableau id=p105-t214 pages=105 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 106 106 | 106 106 |
+| Emplois rémunérés par l'opérateur : | 106 | 106 |
+| › – sous plafond | 106 | 106 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4067,7 +4071,11 @@ La SGP est financée par endettement et par fiscalité affectée mise en place p
 <!-- tableau id=p107-t167 pages=107 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 025 1 025 | 1 025 1 025 |
+| Emplois rémunérés par l'opérateur : | 1 025 | 1 025 |
+| › – sous plafond | 1 025 | 1 025 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7787,7 +7795,11 @@ Par ailleurs l’établissement perçoit une contribution annuelle à son foncti
 <!-- tableau id=p216-t288 pages=216 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 8 8 | 9 9 |
+| Emplois rémunérés par l'opérateur : | 8 | 9 |
+| › – sous plafond | 8 | 9 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -12765,7 +12777,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p345-t603 pages=345 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 22 | 23 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes |  |  |

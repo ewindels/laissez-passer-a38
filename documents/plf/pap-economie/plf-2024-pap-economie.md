@@ -3223,7 +3223,11 @@ Par ailleurs, l’opérateur percevra en 2024 une subvention de 3,7 M€ en pro
 <!-- tableau id=p098-t167 pages=98 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 433 1 433 | 1 433 1 433 |
+| Emplois rémunérés par l'opérateur : | 1 433 | 1 433 |
+| › – sous plafond | 1 433 | 1 433 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3301,7 +3305,11 @@ L’INPI est exclusivement financé par les redevances payées par les entrepris
 <!-- tableau id=p100-t167 pages=100 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 766 766 | 768 768 |
+| Emplois rémunérés par l'opérateur : | 766 | 768 |
+| › – sous plafond | 766 | 768 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

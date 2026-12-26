@@ -2370,7 +2370,11 @@ La SCSP pour 2023 est en légère augmentation et prend en compte la revalorisat
 <!-- tableau id=p061-t427 pages=61 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 16 16 | 16 16 |
+| Emplois rémunérés par l'opérateur : | 16 | 16 |
+| › – sous plafond | 16 | 16 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

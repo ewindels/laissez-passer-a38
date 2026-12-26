@@ -2621,7 +2621,11 @@ Le montant des taxes affectées perçues par l’ANS, reste fixé à 166,1 M€
 <!-- tableau id=p077-t611 pages=77 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 70 70 | 71 71 |
+| Emplois rémunérés par l'opérateur : | 70 | 71 |
+| › – sous plafond | 70 | 71 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5055,7 +5059,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p153-t167 pages=153 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 131 131 | 114 114 |
+| Emplois rémunérés par l'opérateur : | 131 | 114 |
+| › – sous plafond | 131 | 114 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

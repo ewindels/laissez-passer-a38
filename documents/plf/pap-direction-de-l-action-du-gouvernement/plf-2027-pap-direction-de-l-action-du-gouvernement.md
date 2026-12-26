@@ -3140,7 +3140,11 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p094-t327 pages=94 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 360 360 | 356 356 |
+| Emplois rémunérés par l'opérateur : | 360 | 356 |
+| › – sous plafond | 360 | 356 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 3 | 4 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 3 | 4 |

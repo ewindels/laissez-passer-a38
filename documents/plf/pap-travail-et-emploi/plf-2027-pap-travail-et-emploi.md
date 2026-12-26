@@ -2552,7 +2552,11 @@ Le PLF 2027 prévoit sur le programme 102 :
 <!-- tableau id=p083-t343 pages=83 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 142 1 142 | 1 142 1 142 |
+| Emplois rémunérés par l'opérateur : | 1 142 | 1 142 |
+| › – sous plafond | 1 142 | 1 142 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2656,7 +2660,11 @@ L’écart entre le montant des transferts prévu en LFI 2026 (2 158 579 millier
 <!-- tableau id=p086-t172 pages=86 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 48 632 48 632 | 48 232 48 232 |
+| Emplois rémunérés par l'opérateur : | 48 632 | 48 232 |
+| › – sous plafond | 48 632 | 48 232 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2720,7 +2728,11 @@ Le PLF pour 2027 prévoit 1,2 M€ en AE et en CP pour permettre le fonctionneme
 <!-- tableau id=p088-t463 pages=88 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 35 35 | 9 9 |
+| Emplois rémunérés par l'opérateur : | 35 | 9 |
+| › – sous plafond | 35 | 9 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5094,7 +5106,11 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 <!-- tableau id=p159-t172 pages=159 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 4 824 4 824 | 4 691 4 691 |
+| Emplois rémunérés par l'opérateur : | 4 824 | 4 691 |
+| › – sous plafond | 4 824 | 4 691 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5190,7 +5206,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p161-t445 pages=161 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 96 96 | 96 96 |
+| Emplois rémunérés par l'opérateur : | 96 | 96 |
+| › – sous plafond | 96 | 96 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5246,7 +5266,11 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 <!-- tableau id=p163-t167 pages=163 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 11 11 |  |
+| Emplois rémunérés par l'opérateur : | 11 |  |
+| › – sous plafond | 11 |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -8150,7 +8174,11 @@ En dehors de la subvention pour charges de service public versée par le program
 <!-- tableau id=p250-t254 pages=250 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 8 114 8 114 | 7 959 7 959 |
+| Emplois rémunérés par l'opérateur : | 8 114 | 7 959 |
+| › – sous plafond | 8 114 | 7 959 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

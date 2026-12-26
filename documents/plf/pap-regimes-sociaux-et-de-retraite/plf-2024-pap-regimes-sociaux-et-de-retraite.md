@@ -1521,7 +1521,11 @@ L’ÉNIM étant un régime déséquilibré démographiquement, le régime de re
 <!-- tableau id=p046-t566 pages=46 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 290 290 | 287 287 |
+| Emplois rémunérés par l'opérateur : | 290 | 287 |
+| › – sous plafond | 290 | 287 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

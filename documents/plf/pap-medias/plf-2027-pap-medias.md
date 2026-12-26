@@ -2172,7 +2172,11 @@ La Cinémathèque française est financée par le CNC et ne reçoit aucun financ
 <!-- tableau id=p084-t402 pages=84 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 212 212 | 211 211 |
+| Emplois rémunérés par l'opérateur : | 212 | 211 |
+| › – sous plafond | 212 | 211 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2249,7 +2253,11 @@ Le CNC est financé entièrement par neuf taxes affectées : la taxe sur les ser
 <!-- tableau id=p087-t172 pages=87 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 458 458 | 453 453 |
+| Emplois rémunérés par l'opérateur : | 458 | 453 |
+| › – sous plafond | 458 | 453 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

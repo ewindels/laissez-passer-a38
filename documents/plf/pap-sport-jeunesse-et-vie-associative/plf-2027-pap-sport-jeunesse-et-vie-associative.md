@@ -2044,7 +2044,11 @@ Le plafond des taxes affectées perçues par l’ANS est fixé à 240,1 M€ ava
 <!-- tableau id=p068-t172 pages=68 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 67 67 | 65 65 |
+| Emplois rémunérés par l'opérateur : | 67 | 65 |
+| › – sous plafond | 67 | 65 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3765,7 +3769,11 @@ Une erreur affecte les montants affichés d’AE et de CP votés en LFI pour 202
 <!-- tableau id=p127-t172 pages=127 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 62 62 | 73 73 |
+| Emplois rémunérés par l'opérateur : | 62 | 73 |
+| › – sous plafond | 62 | 73 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

@@ -2825,7 +2825,11 @@ Les crédits inscrits en dotation en fonds propres sont destinés à faire face
 <!-- tableau id=p083-t276 pages=83 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 194 194 | 192 192 |
+| Emplois rémunérés par l'opérateur : | 194 | 192 |
+| › – sous plafond | 194 | 192 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2981,7 +2985,11 @@ Cette SCSP sera portée à 3,11 M€ en 2022.
 <!-- tableau id=p087-t240 pages=87 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 23 23 | 23 23 |
+| Emplois rémunérés par l'opérateur : | 23 | 23 |
+| › – sous plafond | 23 | 23 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5141,7 +5149,11 @@ La SOLIDEO n’est pas soumise à la comptabilité budgétaire,en conséquence s
 <!-- tableau id=p153-t167 pages=153 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 104 104 | 107 107 |
+| Emplois rémunérés par l'opérateur : | 104 | 107 |
+| › – sous plafond | 104 | 107 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

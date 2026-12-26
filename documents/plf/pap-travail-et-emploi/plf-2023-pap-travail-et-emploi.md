@@ -2781,7 +2781,11 @@ Les tableaux du budget initial 2022 de l’opérateur figurant dans le « Jaune
 <!-- tableau id=p075-t167 pages=75 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 136 1 136 | 1 142 1 142 |
+| Emplois rémunérés par l'opérateur : | 1 136 | 1 142 |
+| › – sous plafond | 1 136 | 1 142 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2838,7 +2842,11 @@ Pour référence, en 2022, il est prévu de verser au GIP une subvention de 3,8�
 <!-- tableau id=p076-t427 pages=76 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  | 35 35 |
+| Emplois rémunérés par l'opérateur : |  | 35 |
+| › – sous plafond |  | 35 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5204,7 +5212,11 @@ La subvention pour charges de service public de l’État à l’AFPA s’élèv
 <!-- tableau id=p141-t437 pages=141 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 5 548 5 548 | 5 487 5 487 |
+| Emplois rémunérés par l'opérateur : | 5 548 | 5 487 |
+| › – sous plafond | 5 548 | 5 487 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5249,7 +5261,11 @@ La subvention pour charges de service public de l’État à Centre INFFO s’é
 <!-- tableau id=p142-t555 pages=142 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 72 72 | 72 72 |
+| Emplois rémunérés par l'opérateur : | 72 | 72 |
+| › – sous plafond | 72 | 72 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5325,7 +5341,11 @@ Si la loi de finances initiale (LFI) pour 2022 ne prévoyait pas de dotation à 
 <!-- tableau id=p144-t555 pages=144 unite="(en ETPT)" -->
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 86 86 | 91 91 |
+| Emplois rémunérés par l'opérateur : | 86 | 91 |
+| › – sous plafond | 86 | 91 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5374,7 +5394,11 @@ CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  | 11 11 |
+| Emplois rémunérés par l'opérateur : |  | 11 |
+| › – sous plafond |  | 11 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

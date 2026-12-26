@@ -5471,7 +5471,11 @@ En 2025, le montant de la SCSP est revu afin d’assurer la soutenabilité des d
 <!-- tableau id=p144-t316 pages=144 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 221 221 | 217 217 |
+| Emplois rémunérés par l'opérateur : | 221 | 217 |
+| › – sous plafond | 221 | 217 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

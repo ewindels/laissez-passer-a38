@@ -2979,7 +2979,11 @@ Une dotation en fonds propres de 5,63 M€ est destinée à assurer le financem
 <!-- tableau id=p081-t167 pages=81 unite="(en ETPT)" -->
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  |  |
+| Emplois rémunérés par l'opérateur : |  |  |
+| › – sous plafond |  |  |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 869 | 869 |
 | › – rémunérés par l'État par ce programme | 869 | 869 |
 | › – rémunérés par l'État par d’autres programmes |  |  |

@@ -2521,7 +2521,11 @@ Les crédits de transfert du programme 303 sont comptabilisés en opérations en
 <!-- tableau id=p081-t395 pages=81 unite="(en ETPT)" -->
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 227 1 227 | 1 193 1 193 |
+| Emplois rémunérés par l'opérateur : | 1 227 | 1 193 |
+| › – sous plafond | 1 227 | 1 193 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

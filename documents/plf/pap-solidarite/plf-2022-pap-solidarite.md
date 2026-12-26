@@ -5955,7 +5955,11 @@ En dehors de la subvention pour charge de service public versée par le programm
 <!-- tableau id=p171-t356 pages=171 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 8 289 8 289 | 8 248 8 248 |
+| Emplois rémunérés par l'opérateur : | 8 289 | 8 248 |
+| › – sous plafond | 8 289 | 8 248 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

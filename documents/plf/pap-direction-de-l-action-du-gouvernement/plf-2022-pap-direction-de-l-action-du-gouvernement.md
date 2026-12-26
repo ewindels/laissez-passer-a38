@@ -3508,7 +3508,11 @@ D’autre part, l’institution poursuit les projets relatifs à ses missions pr
 <!-- tableau id=p090-t626 pages=90 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 405 405 | 405 405 |
+| Emplois rémunérés par l'opérateur : | 405 | 405 |
+| › – sous plafond | 405 | 405 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 5 | 5 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 5 | 5 |

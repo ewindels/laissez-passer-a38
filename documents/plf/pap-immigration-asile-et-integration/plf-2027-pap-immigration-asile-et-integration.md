@@ -1667,7 +1667,11 @@ La dotation de l’OFPRA inscrite au PLF 2027 s’élève à 106,2 M€, en dimi
 <!-- tableau id=p058-t172 pages=58 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 113 1 113 | 1 113 1 113 |
+| Emplois rémunérés par l'opérateur : | 1 113 | 1 113 |
+| › – sous plafond | 1 113 | 1 113 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2501,7 +2505,11 @@ Ces crédits inscrits en LFI sont sensiblement différents de ceux inscrits au b
 <!-- tableau id=p086-t602 pages=86 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 195 1 195 | 1 203 1 203 |
+| Emplois rémunérés par l'opérateur : | 1 195 | 1 203 |
+| › – sous plafond | 1 195 | 1 203 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

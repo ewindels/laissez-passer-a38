@@ -2053,7 +2053,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 774 774 | 795 795 | 782 782 |
+| Emplois rémunérés par l'opérateur : | 774 | 795 | 782 |
+| › – sous plafond | 774 | 795 | 782 |
+| › – hors plafond |  |  |  |
+| › dont contrats aidés |  |  |  |
+| › dont apprentis |  |  |  |
 | Autres emplois en fonction dans l’opérateur : | 17 | 18 | 17 |
 | › – rémunérés par l'État par ce programme |  |  |  |
 | › – rémunérés par l'État par d’autres programmes | 17 | 18 | 17 |

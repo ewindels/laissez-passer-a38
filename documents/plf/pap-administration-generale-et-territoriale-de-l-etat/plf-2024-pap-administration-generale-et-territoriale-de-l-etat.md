@@ -6294,7 +6294,11 @@ Le montant de la subvention a été évalué en fonction de l’avancement du pr
 <!-- tableau id=p157-t325 pages=157 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  | 76 76 |
+| Emplois rémunérés par l'opérateur : |  | 76 |
+| › – sous plafond |  | 76 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -6399,7 +6403,11 @@ En 2024, le montant demandé de la subvention pour charges de service public s�
 <!-- tableau id=p160-t495 pages=160 unite="(en ETPT)" -->
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 231 231 | 221 221 |
+| Emplois rémunérés par l'opérateur : | 231 | 221 |
+| › – sous plafond | 231 | 221 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

@@ -2245,7 +2245,11 @@ La subvention pour charges d’investissement est de 5 835 k€ en AE et 2 030 k
 <!-- tableau id=p073-t368 pages=73 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 135 135 | 137 137 |
+| Emplois rémunérés par l'opérateur : | 135 | 137 |
+| › – sous plafond | 135 | 137 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 7 | 5 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 7 | 5 |
@@ -2409,7 +2413,11 @@ La subvention pour charges d’investissement (SCI) s’élève à 6 790 k€ en
 <!-- tableau id=p078-t292 pages=78 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 945 945 | 932 932 |
+| Emplois rémunérés par l'opérateur : | 945 | 932 |
+| › – sous plafond | 945 | 932 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2480,7 +2488,11 @@ La subvention pour charges d’investissement en PLF 207 du P175 est en reconduc
 <!-- tableau id=p080-t572 pages=80 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 246 246 | 245 245 |
+| Emplois rémunérés par l'opérateur : | 246 | 245 |
+| › – sous plafond | 246 | 245 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -3141,7 +3153,11 @@ Pour le PLF 2027, la subvention pour charges de service public et la subvention 
 <!-- tableau id=p100-t568 pages=100 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 262 262 | 261 261 |
+| Emplois rémunérés par l'opérateur : | 262 | 261 |
+| › – sous plafond | 262 | 261 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -4971,7 +4987,11 @@ Sur le programme 175 « Patrimoines », la subvention pour charges d’investiss
 <!-- tableau id=p155-t497 pages=155 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 47 47 | 47 47 |
+| Emplois rémunérés par l'opérateur : | 47 | 47 |
+| › – sous plafond | 47 | 47 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5023,7 +5043,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 658 
 <!-- tableau id=p157-t172 pages=157 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 136 136 | 135 135 |
+| Emplois rémunérés par l'opérateur : | 136 | 135 |
+| › – sous plafond | 136 | 135 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5144,7 +5168,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 481 
 <!-- tableau id=p160-t187 pages=160 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 98 98 | 97 97 |
+| Emplois rémunérés par l'opérateur : | 98 | 97 |
+| › – sous plafond | 98 | 97 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5195,7 +5223,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 641 
 <!-- tableau id=p161-t530 pages=161 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 397 397 | 395 395 |
+| Emplois rémunérés par l'opérateur : | 397 | 395 |
+| › – sous plafond | 397 | 395 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5253,7 +5285,11 @@ La subvention pour charges de service public du programme 131 « Création » n�
 <!-- tableau id=p163-t172 pages=163 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 46 46 |  |
+| Emplois rémunérés par l'opérateur : | 46 |  |
+| › – sous plafond | 46 |  |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5302,7 +5338,11 @@ La subvention pour charges de service public du programme 131 « Création » s�
 <!-- tableau id=p164-t530 pages=164 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 496 496 | 540 540 |
+| Emplois rémunérés par l'opérateur : | 496 | 540 |
+| › – sous plafond | 496 | 540 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5363,7 +5403,11 @@ Enfin, sur le programme 361 « Transmission des savoirs et démocratisation de l
 <!-- tableau id=p166-t292 pages=166 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 215 215 | 228 228 |
+| Emplois rémunérés par l'opérateur : | 215 | 228 |
+| › – sous plafond | 215 | 228 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5428,7 +5472,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 3 88
 <!-- tableau id=p167-t622 pages=167 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 591 591 | 594 594 |
+| Emplois rémunérés par l'opérateur : | 591 | 594 |
+| › – sous plafond | 591 | 594 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5492,7 +5540,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 454 
 <!-- tableau id=p169-t227 pages=169 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 93 93 | 92 92 |
+| Emplois rémunérés par l'opérateur : | 93 | 92 |
+| › – sous plafond | 93 | 92 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5605,7 +5657,11 @@ La subvention pour charges de service public du programme 131 « Création » s�
 <!-- tableau id=p172-t172 pages=172 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 95 95 | 94 94 |
+| Emplois rémunérés par l'opérateur : | 95 | 94 |
+| › – sous plafond | 95 | 94 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5656,7 +5712,11 @@ La subvention pour charges d’investissement s’établit quant à elle à 495 
 <!-- tableau id=p173-t490 pages=173 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 130 130 | 129 129 |
+| Emplois rémunérés par l'opérateur : | 130 | 129 |
+| › – sous plafond | 130 | 129 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -5708,7 +5768,11 @@ La subvention pour charges de service public du programme 131 « Création » s�
 <!-- tableau id=p175-t172 pages=175 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 98 98 | 97 97 |
+| Emplois rémunérés par l'opérateur : | 98 | 97 |
+| › – sous plafond | 98 | 97 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7203,7 +7267,11 @@ Pour le PLF 2027, la SCSP est en augmentation de 1,65 k€ au titre de la compen
 <!-- tableau id=p226-t268 pages=226 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 37 37 | 37 37 |
+| Emplois rémunérés par l'opérateur : | 37 | 37 |
+| › – sous plafond | 37 | 37 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7322,7 +7390,11 @@ Au PLF 2027, la subvention pour charge de service public est en augmentation de 
 <!-- tableau id=p229-t604 pages=229 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 206 206 | 205 205 |
+| Emplois rémunérés par l'opérateur : | 206 | 205 |
+| › – sous plafond | 206 | 205 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7386,7 +7458,11 @@ La subvention pour charge d’investissement quant à elle est en baisse de -1,8
 <!-- tableau id=p231-t396 pages=231 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 349 349 | 348 348 |
+| Emplois rémunérés par l'opérateur : | 349 | 348 |
+| › – sous plafond | 349 | 348 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 93 | 92 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 93 | 92 |
@@ -7570,7 +7646,11 @@ Les subventions pour charge d’investissement sont quant à elles en baisse de 
 <!-- tableau id=p237-t172 pages=237 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 789 789 | 762 762 |
+| Emplois rémunérés par l'opérateur : | 789 | 762 |
+| › – sous plafond | 789 | 762 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 1 926 | 1 926 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 1 926 | 1 926 |
@@ -7657,7 +7737,11 @@ Les SCI quant à elles sont en baisse de -2,75 M€.
 <!-- tableau id=p239-t281 pages=239 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 105 105 | 124 124 |
+| Emplois rémunérés par l'opérateur : | 105 | 124 |
+| › – sous plafond | 105 | 124 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 264 | 245 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 264 | 245 |
@@ -7719,7 +7803,11 @@ La SCI est quant à elle en augmentation de 82 k€ au titre de la mise en œuvr
 <!-- tableau id=p240-t606 pages=240 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 152 152 | 151 151 |
+| Emplois rémunérés par l'opérateur : | 152 | 151 |
+| › – sous plafond | 152 | 151 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 65 | 64 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 65 | 64 |
@@ -7788,7 +7876,11 @@ La SCI quant à elle est en baisse de 92 k€.
 <!-- tableau id=p242-t370 pages=242 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 111 111 | 110 110 |
+| Emplois rémunérés par l'opérateur : | 111 | 110 |
+| › – sous plafond | 111 | 110 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : | 97 | 97 |
 | › – rémunérés par l'État par ce programme |  |  |
 | › – rémunérés par l'État par d’autres programmes | 97 | 97 |
@@ -7856,7 +7948,11 @@ La SCI quant à elle est en baisse de -246 k€.
 <!-- tableau id=p244-t172 pages=244 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 68 68 | 68 68 |
+| Emplois rémunérés par l'opérateur : | 68 | 68 |
+| › – sous plafond | 68 | 68 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -7922,7 +8018,11 @@ L’ENSMIS est financée par le Centre national du cinéma et de l’image anim�
 <!-- tableau id=p246-t472 pages=246 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 69 69 | 69 69 |
+| Emplois rémunérés par l'opérateur : | 69 | 69 |
+| › – sous plafond | 69 | 69 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -8068,7 +8168,11 @@ En 2027, la SCSP est en baisse de 224 k€ et les dépenses d’intervention de 
 <!-- tableau id=p251-t343 pages=251 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 176 176 | 173 173 |
+| Emplois rémunérés par l'opérateur : | 176 | 173 |
+| › – sous plafond | 176 | 173 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -8146,7 +8250,11 @@ Un transfert de 0,9 M€ sera opéré en gestion 2027 au titre de la contributio
 <!-- tableau id=p254-t172 pages=254 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 1 014 1 014 | 994 994 |
+| Emplois rémunérés par l'opérateur : | 1 014 | 994 |
+| › – sous plafond | 1 014 | 994 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -9205,7 +9313,11 @@ En PLF 2027, le niveau de subvention pour charges de service public est inchang�
 <!-- tableau id=p285-t187 pages=285 unite="(en ETPT)" -->
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 136 136 | 135 135 |
+| Emplois rémunérés par l'opérateur : | 136 | 135 |
+| › – sous plafond | 136 | 135 |
+| › – hors plafond |  |  |
+| › dont contrats aidés |  |  |
+| › dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 

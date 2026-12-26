@@ -2822,7 +2822,11 @@ CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis |  | 110 110 | 113 113 |
+| Emplois rémunérés par l'opérateur : |  | 110 | 113 |
+| › – sous plafond |  | 110 | 113 |
+| › – hors plafond |  |  |  |
+| dont contrats aidés |  |  |  |
+| dont apprentis |  |  |  |
 | Autres emplois en fonction dans l'opérateur : |  |  | 4 |
 | › – rémunérés par l'État par d'autres programmes |  |  |  |
 | › – rémunérés par d'autres collectivités ou organismes |  |  | 4 |

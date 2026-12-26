@@ -2460,7 +2460,11 @@ Par ailleurs, s’agissant du financement du futur centre de stockage, la BnF a 
 <!-- tableau id=p085-t380 pages=85 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 2 212 2 212 | 2 212 2 212 |
+| Emplois rémunérés par l'opérateur : | 2 212 | 2 212 |
+| › – sous plafond | 2 212 | 2 212 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
@@ -2791,7 +2795,11 @@ La Cinémathèque française ne perçoit pas de subvention pour charges de servi
 <!-- tableau id=p094-t467 pages=94 unite="(en ETPT)" -->
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
-| Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | 213 213 | 213 213 |
+| Emplois rémunérés par l'opérateur : | 213 | 213 |
+| › – sous plafond | 213 | 213 |
+| › – hors plafond |  |  |
+| dont contrats aidés |  |  |
+| dont apprentis |  |  |
 | Autres emplois en fonction dans l’opérateur : – rémunérés par l'État par ce programme – rémunérés par l'État par d’autres programmes – rémunérés par d'autres collectivités ou organismes |  |  |
 <!-- /tableau -->
 
