@@ -80,6 +80,16 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual((lu["termes"], lu["colonne_termes"]), (t["termes"], 1))
         self.assertEqual([r["terme"] for r in lu["rangees"]], ["LFI 2025", "PLF 2026", None, "PLF 2026"])
 
+    def test_en_tete_suite(self):
+        t = {"id": "t1", "chemins": [["Action"], ["Action"], ["AE"]], "suites": [1],
+             "lignes": [["01", "Prime pour l’emploi", "3 284"], ["Total", "", "3 284"]]}
+        md = fmt.ecrire_tableau(t)
+        self.assertIn("| Action | + | AE |", md)
+        lu = fmt.lire(document(md))[1][2]["tableau"]
+        self.assertEqual((lu["chemins"], lu["suites"]), (t["chemins"], [1]))
+        lu = fmt.lire(document(md.replace("| + |", "| \\+ |")))[1][2]["tableau"]
+        self.assertEqual((lu["chemins"][1], lu["suites"]), (["+"], []))
+
     def test_bruit_d_extraction(self):
         md = fmt.ecrire_tableau({"id": "t1", "chemins": [["A"]], "lignes": [["a\r\nb\x03"], ["  + c"]]})
         _, blocs = fmt.lire(fmt.ecrire_document(META, [{"type": "paragraphe", "texte": "x\x02y\rz"}, {"type": "tableau", "md": md}]))
@@ -128,6 +138,11 @@ class TestFormatMarkdown(unittest.TestCase):
             "<!-- tableau id=t1 -->\n| A |\n| -- |\n<!-- /tableau -->", "sépare l'en-tête"
         )
         self.refus("<!-- autre -->", "commentaire inconnu")
+        for tete in ("| A | B | + |", "| + | B | C |", "|  | + | C |"):
+            self.refus(
+                f"<!-- tableau id=t1 -->\n{tete}\n| --- | --- | --- |\n<!-- /tableau -->",
+                "juste après elle",
+            )
         self.refus("Texte\x03 bruité", "caractère de contrôle")
         self.refus("Fin de ligne Windows\r", "caractère de contrôle")
         self.refus(

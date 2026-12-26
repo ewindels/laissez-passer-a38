@@ -227,6 +227,19 @@ guillemet).
   chemin des deux.
 - Un intitulé que la largeur de la cellule coupe sur plusieurs lignes imprimées est **un seul niveau** :
   `Autorisations d'engagement`, pas `Autorisations › d'engagement`. ` › ` ne sépare que des cellules distinctes.
+- **Un libellé imprimé en deux colonnes** sous un seul en-tête (le code et l'intitulé d'une action, sous
+  « Numéro et intitulé de l'action ») : la deuxième colonne a pour en-tête `+`, seul. Elle continue la première,
+  comme une ligne `+` continue la rangée du dessus (section 5.5). Son chemin est celui de la première colonne ; les
+  deux ne font qu'un libellé. `+` ne suit que la première colonne, ou un autre `+` ; `\+` pour un en-tête qui
+  serait « + ».
+
+  ```markdown
+  | Numéro et intitulé de l'action | + | 2014 | 2015 |
+  | --- | --- | --- | --- |
+  | 1 | Recherche duale en sciences du vivant | 11 508 299 | 11 808 299 |
+  | TOTAL |  | 192 074 745 | 192 074 745 |
+  ```
+- Deux colonnes n'ont jamais le même en-tête : chacune a son chemin, ou continue la première par `+`.
 - Une cellule d'en-tête qui coiffe toutes les colonnes n'est pas un en-tête : c'est la légende.
 - Un tableau sans en-tête imprimé a une rangée d'en-tête vide.
 - La légende qui dit le sens des lignes d'une rangée (« Prévision LFI / Consommation » des PAP et RAP,

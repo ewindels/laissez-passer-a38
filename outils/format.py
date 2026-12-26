@@ -10,7 +10,8 @@ import yaml
 
 SEP = " › "  # sépare les niveaux d'un en-tête de colonne
 NIVEAU = "›"  # en tête de libellé : un par niveau de rangée sous le premier
-SUITE = "+"  # seul dans la première cellule : la ligne suivante d'une même rangée
+SUITE = "+"  # seul dans la première cellule : la ligne suivante d'une même rangée ; seul dans une cellule
+# d'en-tête : la colonne continue celle de gauche (un libellé imprimé en deux colonnes sous un seul en-tête)
 
 _PAGE = re.compile(r"^<!-- p\. (\d+) -->$")
 _HORS_FLUX = re.compile(r"^<!-- (entete-page|pied-page): (.*) -->$")  # titre courant, pied de page
@@ -89,7 +90,8 @@ def _pages(pages):
 
 def ecrire_tableau(t, legende=None, niveaux=None):
     """La région Markdown d'un tableau. `t` : `id`, `pages`, `unite`, `titre`, `en_tetes` (chemins de
-    colonnes), `lignes`, `notes`, `termes` (la légende des lignes d'une rangée, section 5.5) ; `legende` : le
+    colonnes), `suites` (les colonnes qui continuent la première, section 5.4), `lignes`, `notes`, `termes`
+    (la légende des lignes d'une rangée, section 5.5) ; `legende` : le
     texte imprimé juste au-dessus ; `niveaux` : pour chaque rangée, (niveau, suite) — niveau 1 au premier rang,
     suite vraie pour la 2e ligne d'une même rangée."""
     chemins, lignes = t.get("chemins") or [], t.get("lignes") or []
@@ -98,6 +100,8 @@ def ecrire_tableau(t, legende=None, niveaux=None):
         SEP.join(_echapper_segment(s) for s in (chemins[j] if j < len(chemins) else []))
         for j in range(largeur)
     ]
+    for j in t.get("suites") or ():
+        tete[j] = SUITE
     out = [
         f"<!-- tableau{_attrs({'id': t['id'], 'pages': None if t.get('feuille') else _pages(t.get('pages')), 'feuille': t.get('feuille'), 'plage': t.get('plage'), 'unite': t.get('unite'), 'titre': t.get('titre'), 'lignes': '|'.join(t.get('termes') or [])})} -->"
     ]
@@ -315,6 +319,14 @@ def _lire_tableau(attrs, contenu, n0, suite_avec_texte=False):
         )
     largeur = len(tete)
     chemins = [_segments(c) for c in tete]
+    suites = [j for j, c in enumerate(tete) if c == SUITE]
+    if suites and (suites != list(range(1, len(suites) + 1)) or not chemins[0]):
+        raise ErreurFormat(
+            n_tete,
+            "« + » dans l'en-tête continue la première colonne, qui a un en-tête : seulement juste après elle",
+        )
+    for j in suites:
+        chemins[j] = list(chemins[0])
     lignes, rangees, pile, rangs = [], [], [], []
     for n, l in grille[2:]:
         cells = _cellules(l, n)
@@ -381,6 +393,7 @@ def _lire_tableau(attrs, contenu, n0, suite_avec_texte=False):
         "feuille": attrs.get("feuille"),
         "plage": attrs.get("plage"),
         "chemins": chemins,
+        "suites": suites,
         "lignes": lignes,
         "termes": termes,
         "colonne_termes": colonne,
