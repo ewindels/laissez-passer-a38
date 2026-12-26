@@ -3481,19 +3481,21 @@ Les crédits ouverts en LFI ont été complétés par les ressources apportées 
 <!-- tableau id=p116-t174 pages=116 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2006 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 2 928 450 410 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2006 |  |  |  |  |  |
-|  | 32 261 191 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2006 (*) |  |  |  | en 2006 (**) |  |
-|  | 87 553 559 |  |  |  | 2 615 982 765 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | AE engagées en 2006 | Total des engagements réalisés au 31/12/2006 | CP consommés en 2006 sur engagements antérieurs à 2006 | CP consommés en 2006 sur engagements 2006 | Total des CP consommés en 2006 | Solde des engagements non couverts par des paiements au 31/12/2006 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 1 533 147 292 | 2 808 635 660 | 4 341 782 952 | 423 682 488 | 2 127 320 034 | 2 551 002 522 | 1 790 780 430 |
-|  | AE reportées sur 2007 |  |  |  | CP reportés sur 2007 |  |
-|  | 118 390 993 |  |  |  | 64 980 240 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2006 (**) |  | 2 928 450 410 |
+| AE non affectées au 31/12/2006 |  | 32 261 191 |
+| AE affectées non engagées au 31/12/2006 (*) |  | 87 553 559 |
+| CP ouverts en 2006 (**) |  | 2 615 982 765 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | (1) | 1 533 147 292 |
+| AE engagées en 2006 | (2) | 2 808 635 660 |
+| Total des engagements réalisés au 31/12/2006 | (3) = (1) + (2) | 4 341 782 952 |
+| CP consommés en 2006 sur engagements antérieurs à 2006 | (4) | 423 682 488 |
+| CP consommés en 2006 sur engagements 2006 | (5) | 2 127 320 034 |
+| Total des CP consommés en 2006 | (6) = (4) + (5) | 2 551 002 522 |
+| Solde des engagements non couverts par des paiements au 31/12/2006 | (7) = (3) - (6) | 1 790 780 430 |
+| AE reportées sur 2007 |  | 118 390 993 |
+| CP reportés sur 2007 |  | 64 980 240 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

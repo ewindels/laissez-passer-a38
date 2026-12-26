@@ -1869,18 +1869,20 @@ Pour le secteur audiovisuel, la part du nombre de jours de tournage de fictions 
 <!-- tableau id=p063-t174 pages=63 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 310 029 319 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2008 (*) |  |  |  | en 2008 (**) |  |
-|  |  |  |  |  | 310 029 319 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 310 029 319 | 310 029 319 | 0 | 310 029 319 | 310 029 319 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 310 029 319 |
+| AE non affectées au 31/12/2008 |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 0 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 310 029 319 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 310 029 319 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 310 029 319 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 310 029 319 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 310 029 319 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
@@ -2390,17 +2392,20 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 <!-- tableau id=p081-t174 pages=81 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 26 381 498 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 194 708 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  |  |  |  |  | 26 381 923 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-|  | 26 186 790 | 26 186 790 | 0 | 26 186 790 | 26 186 790 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 26 381 498 |
+| AE non affectées au 31/12/2008 |  | 194 708 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) |  |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 26 186 790 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 26 186 790 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 26 186 790 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 26 186 790 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 26 381 923 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

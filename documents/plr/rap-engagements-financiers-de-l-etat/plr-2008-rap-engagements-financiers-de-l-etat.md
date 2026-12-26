@@ -3020,18 +3020,20 @@ Les dépenses du programme Épargne ont fortement augmenté depuis les réformes
 <!-- tableau id=p103-t174 pages=103 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 1 278 800 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 24 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  |  |  |  |  | 1 278 800 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 1 278 799 976 | 1 278 799 976 | 0 | 1 278 799 976 | 1 278 799 976 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
-|  | 0 |  |  |  | 0 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 1 278 800 000 |
+| AE non affectées au 31/12/2008 |  | 24 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 0 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 1 278 799 976 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 1 278 799 976 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 1 278 799 976 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 1 278 799 976 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 1 278 800 000 |
+| AE reportées sur 2009 |  | 0 |
+| CP reportés sur 2009 |  | 0 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

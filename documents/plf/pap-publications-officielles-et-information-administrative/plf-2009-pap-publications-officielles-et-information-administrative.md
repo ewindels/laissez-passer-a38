@@ -1070,21 +1070,19 @@ Le rappel des cotisations employeurs concernant les exercices 2006 et 2007 d’u
 <!-- tableau id=p044-t173 pages=44 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 156 767 958 |  |  | 150 144 231 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 14 970 576 | 146 286 102 | 7 833 016 | 140 960 602 | 148 793 618 | 12 290 534 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 5 471 194 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 3 545 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 3 274 340 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 156 767 958 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 150 144 231 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 14 970 576 |
+| AE demandées pour 2009 | (4) | 146 286 102 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 7 833 016 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 140 960 602 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 148 793 618 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 12 290 534 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 5 471 194 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 3 545 000 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 3 274 340 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échelonnement des crédits de paiement associés aux autorisations d’engagement sur plusieurs exercices budgétaires touche désormais le titre 3 et le titre 5. 1°) Titre 3 2009 est la première année de mise en place des crédits avec des autorisations d’engagements différentes des crédits de paiements. Les marchés concernés ont pour objet le site Légifrance et également diverses locations de machines pour la production. 2 °) Titre 5 Comme en 2008, trois opérations d’investissements majeures pour la Direction des Journaux officiels sont concernées : La fiabilisation du courant : opération affectée en 2006 et devant se terminer en 2010
 <!-- /tableau -->
@@ -1766,21 +1764,19 @@ Le montant de la contribution employeur au CAS Pensions est de 4,04 M€ au titr
 <!-- tableau id=p069-t173 pages=69 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 52 003 145 |  |  | 49 893 589 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 9 569 046 | 45 000 000 | 7 000 000 | 36 800 000 | 43 800 000 | 14 500 000 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 6 900 000 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 4 200 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 3 400 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 52 003 145 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 49 893 589 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 9 569 046 |
+| AE demandées pour 2009 | (4) | 45 000 000 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 7 000 000 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 36 800 000 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 43 800 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 14 500 000 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 6 900 000 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 4 200 000 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 3 400 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Par arrêté en date du 28 mars 2008, paru au Journal Officiel du 30 mars 2008, les reports de crédits du programme 622 s’élèvent à 1 461 056 euros en AE et à 811 500 euros en CP. Les engagements à couvrir en CP correspondent aux restes à payer sur actes juridiques engagés.
 <!-- /tableau -->

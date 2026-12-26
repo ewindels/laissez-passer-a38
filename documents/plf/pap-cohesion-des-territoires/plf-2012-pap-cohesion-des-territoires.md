@@ -944,26 +944,30 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- tableau id=p039-t173 pages=39 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 216 215 364 |  |  | 1 217 246 102 |  |
-|  | 1 216 215 364 |  |  | 1 217 246 102 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | AE demandées pour 2012 | CP demandés sur AE antérieures à 2012 | CP demandés sur AE nouvelles en 2012 | Total des CP demandés pour 2012 | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) = (3) + (1) - (2) + (4) - (7) |
-| › 3 596 051 | 1 204 166 797 | 3 596 051 | 1 200 570 746 | 1 204 166 797 | 2 565 313 |
-| › 3 596 051 | 1 204 166 797 | 3 596 051 | 1 200 570 746 | 1 204 166 797 | 2 565 313 |
-|  |  |  |  |  | Estimation des CP 2013 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 813 589 |
-|  |  |  |  |  | 813 589 |
-|  |  |  |  |  | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 310 620 |
-|  |  |  |  |  | 310 620 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 1 441 104 |
-|  |  |  |  |  | 1 441 104 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (1) | 1 216 215 364 |
+| + |  | 1 216 215 364 |
+| CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (2) | 1 217 246 102 |
+| + |  | 1 217 246 102 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | (3) | 3 596 051 |
+| + |  | 3 596 051 |
+| AE demandées pour 2012 | (4) | 1 204 166 797 |
+| + |  | 1 204 166 797 |
+| CP demandés sur AE antérieures à 2012 | (5) = (7) – (6) | 3 596 051 |
+| + |  | 3 596 051 |
+| CP demandés sur AE nouvelles en 2012 | (6) | 1 200 570 746 |
+| + |  | 1 200 570 746 |
+| Total des CP demandés pour 2012 | (7) | 1 204 166 797 |
+| + |  | 1 204 166 797 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** | (8) = (3) + (1) - (2) + (4) - (7) | 2 565 313 |
+| + |  | 2 565 313 |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2012 | (9) | 813 589 |
+| + |  | 813 589 |
+| Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) | 310 620 |
+| + |  | 310 620 |
+| Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 1 441 104 |
+| + |  | 1 441 104 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -1970,26 +1974,30 @@ Sources des données : Agence nationale pour l’information sur le logement (AN
 <!-- tableau id=p073-t173 pages=73 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 5 301 400 434 |  |  | 5 301 955 388 |  |
-|  | 5 301 400 434 |  |  | 5 301 955 388 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | AE demandées pour 2012 | CP demandés sur AE antérieures à 2012 | CP demandés sur AE nouvelles en 2012 | Total des CP demandés pour 2012 | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) = (3) + (1) - (2) + (4) - (7) |
-| › 554 954 | 5 603 134 727 | 0 | 5 603 134 727 | 5 603 134 727 | 0 |
-| › 554 954 | 5 603 134 727 | 0 | 5 603 134 727 | 5 603 134 727 | 0 |
-|  |  |  |  |  | Estimation des CP 2013 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (1) | 5 301 400 434 |
+| + |  | 5 301 400 434 |
+| CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (2) | 5 301 955 388 |
+| + |  | 5 301 955 388 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | (3) | 554 954 |
+| + |  | 554 954 |
+| AE demandées pour 2012 | (4) | 5 603 134 727 |
+| + |  | 5 603 134 727 |
+| CP demandés sur AE antérieures à 2012 | (5) = (7) – (6) | 0 |
+| + |  | 0 |
+| CP demandés sur AE nouvelles en 2012 | (6) | 5 603 134 727 |
+| + |  | 5 603 134 727 |
+| Total des CP demandés pour 2012 | (7) | 5 603 134 727 |
+| + |  | 5 603 134 727 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** | (8) = (3) + (1) - (2) + (4) - (7) | 0 |
+| + |  | 0 |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2012 | (9) | 0 |
+| + |  | 0 |
+| Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) | 0 |
+| + |  | 0 |
+| Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 0 |
+| + |  | 0 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -3305,26 +3313,30 @@ Mode de calcul : La consommation d’énergie comprend notamment les énergies r
 <!-- tableau id=p117-t173 pages=117 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 571 653 610 |  |  | 738 994 317 |  |
-|  | 571 653 610 |  |  | 738 994 317 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | AE demandées pour 2012 | CP demandés sur AE antérieures à 2012 | CP demandés sur AE nouvelles en 2012 | Total des CP demandés pour 2012 | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) = (3) + (1) - (2) + (4) - (7) |
-| › 2 072 708 349 | 501 700 000 | 281 811 275 | 83 602 225 | 365 413 500 | 2 041 654 142 |
-| › 2 072 708 349 | 501 700 000 | 281 811 275 | 83 602 225 | 365 413 500 | 2 041 654 142 |
-|  |  |  |  |  | Estimation des CP 2013 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 475 000 000 |
-|  |  |  |  |  | 475 000 000 |
-|  |  |  |  |  | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 434 000 000 |
-|  |  |  |  |  | 434 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 1 132 654 142 |
-|  |  |  |  |  | 1 132 654 142 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (1) | 571 653 610 |
+| + |  | 571 653 610 |
+| CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (2) | 738 994 317 |
+| + |  | 738 994 317 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | (3) | 2 072 708 349 |
+| + |  | 2 072 708 349 |
+| AE demandées pour 2012 | (4) | 501 700 000 |
+| + |  | 501 700 000 |
+| CP demandés sur AE antérieures à 2012 | (5) = (7) – (6) | 281 811 275 |
+| + |  | 281 811 275 |
+| CP demandés sur AE nouvelles en 2012 | (6) | 83 602 225 |
+| + |  | 83 602 225 |
+| Total des CP demandés pour 2012 | (7) | 365 413 500 |
+| + |  | 365 413 500 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** | (8) = (3) + (1) - (2) + (4) - (7) | 2 041 654 142 |
+| + |  | 2 041 654 142 |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2012 | (9) | 475 000 000 |
+| + |  | 475 000 000 |
+| Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) | 434 000 000 |
+| + |  | 434 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 1 132 654 142 |
+| + |  | 1 132 654 142 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -5184,26 +5196,30 @@ A noter que les crédits ACSé 2012 comprennent les moyens d'interventions de la
 <!-- tableau id=p175-t173 pages=175 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 605 389 309 |  |  | 621 803 401 |  |
-|  | 605 389 309 |  |  | 621 803 401 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | AE demandées pour 2012 | CP demandés sur AE antérieures à 2012 | CP demandés sur AE nouvelles en 2012 | Total des CP demandés pour 2012 | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) = (3) + (1) - (2) + (4) - (7) |
-| › 1 674 622 937 | 535 858 544 | 12 600 000 | 535 800 654 | 548 400 654 | 1 645 666 735 |
-| › 1 674 622 937 | 535 858 544 | 12 600 000 | 535 800 654 | 548 400 654 | 1 645 666 735 |
-|  |  |  |  |  | Estimation des CP 2013 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 3 600 000 |
-|  |  |  |  |  | 3 600 000 |
-|  |  |  |  |  | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 1 000 000 |
-|  |  |  |  |  | 1 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 1 641 066 735 |
-|  |  |  |  |  | 1 641 066 735 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (1) | 605 389 309 |
+| + |  | 605 389 309 |
+| CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (2) | 621 803 401 |
+| + |  | 621 803 401 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | (3) | 1 674 622 937 |
+| + |  | 1 674 622 937 |
+| AE demandées pour 2012 | (4) | 535 858 544 |
+| + |  | 535 858 544 |
+| CP demandés sur AE antérieures à 2012 | (5) = (7) – (6) | 12 600 000 |
+| + |  | 12 600 000 |
+| CP demandés sur AE nouvelles en 2012 | (6) | 535 800 654 |
+| + |  | 535 800 654 |
+| Total des CP demandés pour 2012 | (7) | 548 400 654 |
+| + |  | 548 400 654 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** | (8) = (3) + (1) - (2) + (4) - (7) | 1 645 666 735 |
+| + |  | 1 645 666 735 |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2012 | (9) | 3 600 000 |
+| + |  | 3 600 000 |
+| Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) | 1 000 000 |
+| + |  | 1 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 1 641 066 735 |
+| + |  | 1 641 066 735 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

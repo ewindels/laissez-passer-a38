@@ -876,21 +876,19 @@ Le programme Sport est doté de 186,85 M€ en AE et 207,73 M€ en CP dans le p
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 223 121 651 |  |  | 217 152 629 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 133 258 446 | 186 847 194 | 29 802 417 | 177 923 583 | 207 726 000 | 118 348 662 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 39 327 809 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 18 641 493 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 60 379 360 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 223 121 651 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 217 152 629 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 133 258 446 |
+| AE demandées pour 2008 | (4) | 186 847 194 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 29 802 417 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 177 923 583 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 207 726 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 118 348 662 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 39 327 809 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 18 641 493 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 60 379 360 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Pour l’essentiel, l’écart entre les AE (186,85 M€) et les CP (207,73 M€) demandés en 2008 provient de l’échéancier prévisionnel des crédits d’équipement (investissements) sportifs dont ceux demandés pour la modernisation et la rénovation de l’INSEP (AE = 7,4 M€, CP = 25,61 M€ ) établis selon l’avancement prévisionnel du projet, et ceux relatifs à la modernisation des CREPS (7,7 M€ en AE et 10,26 M€ en CP). Ne sont pas comptabilisés dans la rubrique "engagements sur années antérieures non couverts par des paiements au 31/12/2006" les engagements en cours relatifs aux opérations des établissements qui relevaient en 2006 du programme "conduite et pilotage" pour un montant de 7 805 000 €. Les besoins en CP pour 2009 et 2010 correspondant à ces opérations ont cependant été comptabilisés dans les rubriques "estimations des CP 2009 et 2010". Il en résulte que le solde de CP à recevoir après 2010 (qui est la variable d'ajustement du tableau) est inférieur de 7 805 000 € par rapport aux besoins réels. Le montant global des besoins s’élève à 68 184 360 €, dont 60 M€ pour les financements du loyer d’investissement de l’INSEP et 7,8 M€ pour les autres établissements.
 <!-- /tableau -->
@@ -2345,21 +2343,19 @@ Les données figurant en réalisation 2006 sont issues d’une enquête menée c
 <!-- tableau id=p087-t173 pages=87 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 132 263 435 |  |  | 136 576 382 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 7 181 510 | 132 240 902 | 1 509 341 | 130 580 902 | 132 090 243 | 3 019 222 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 1 549 600 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 850 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 619 622 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 132 263 435 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 136 576 382 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 7 181 510 |
+| AE demandées pour 2008 | (4) | 132 240 902 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 1 509 341 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 130 580 902 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 132 090 243 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 3 019 222 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 1 549 600 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 850 000 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 619 622 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le financement de l’ensemble des dispositifs inscrits au programme « jeunesse et vie associative » correspond à un montant de crédits de paiement identique au montant des autorisations d’engagement. Deux dispositifs font toutefois figure d’exception : la rénovation des centres de vacances et des centres de loisirs (action 04) et la contribution au conseil de l’Europe pour la rénovation du centre européen  de la jeunesse de Strasbourg (action 02). S’agissant de la rénovation des centres de vacances, l’importance des travaux à entreprendre nécessite le versement des crédits de paiement sur plusieurs années :
 <!-- /tableau -->
@@ -3586,21 +3582,19 @@ Les indemnités chômage représentent une dépense d’environ 0,6 M€. Les d�
 <!-- tableau id=p127-t173 pages=127 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 437 765 907 |  |  | 440 111 593 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 12 281 158 | 442 726 423 | 1 618 000 | 441 026 873 | 442 644 873 | 10 017 022 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 1 362 022 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 850 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 7 805 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 437 765 907 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 440 111 593 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 12 281 158 |
+| AE demandées pour 2008 | (4) | 442 726 423 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 1 618 000 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 441 026 873 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 442 644 873 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 10 017 022 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 1 362 022 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 850 000 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 7 805 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier des crédits de paiement pour la partie relative au titre 5 a été calculé sur la base d’un échéancier théorique de 25% des affectations d’autorisations d’engagement la première année, de 25% la deuxième année et de 50% la dernière année. Sont comptabilisés dans la rubrique « engagements sur années antérieures non couverts par des paiements au 31/12/2006 » les engagements en cours relatifs aux opérations des établissements qui ont été reprises en 2007 sur le programme « sport » pour un montant de 7 805 000 €. Il en résulte :
 <!-- /tableau -->

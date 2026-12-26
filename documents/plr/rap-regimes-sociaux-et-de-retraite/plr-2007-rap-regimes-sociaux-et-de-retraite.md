@@ -635,19 +635,20 @@ Les dotations inscrites au programme RSRTT en LFI 2007 ont été consommées dan
 <!-- tableau id=p025-t173 pages=25 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 3 371 536 911 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2007 |  |  |  |  |  |
-|  | 13 005 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2007 (*) |  |  |  | en 2007 (**) |  |
-|  |  |  |  |  | 3 372 357 981 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE engagées en 2007 | Total des engagements réalisés au 31/12/2007 | CP consommés en 2007 sur engagements antérieurs à 2007 | CP consommés en 2007 sur engagements 2007 | Total des CP consommés en 2007 | Solde des engagements non couverts par des paiements au 31/12/2007 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 821 071 | 3 371 523 906 | 3 372 344 977 | 201 944 | 3 371 105 930 | 3 371 307 874 | 1 037 103 |
-|  | AE reportées sur 2008 |  |  |  | CP reportés sur 2008 |  |
-|  | 0 |  |  |  | 1 050 107 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2007 (**) |  | 3 371 536 911 |
+| AE non affectées au 31/12/2007 |  | 13 005 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (1) | 821 071 |
+| AE affectées non engagées au 31/12/2007 (*) AE engagées en 2007 | (2) | 3 371 523 906 |
+| Total des engagements réalisés au 31/12/2007 | (3) = (1) + (2) | 3 372 344 977 |
+| CP consommés en 2007 sur engagements antérieurs à 2007 | (4) | 201 944 |
+| CP consommés en 2007 sur engagements 2007 | (5) | 3 371 105 930 |
+| Total des CP consommés en 2007 | (6) = (4) + (5) | 3 371 307 874 |
+| Solde des engagements non couverts par des paiements au 31/12/2007 | (7) = (3) - (6) | 1 037 103 |
+| CP ouverts en 2007 (**) |  | 3 372 357 981 |
+| AE reportées sur 2008 |  | 0 |
+| CP reportés sur 2008 |  | 1 050 107 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

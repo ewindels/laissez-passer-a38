@@ -1071,19 +1071,19 @@ Précisions méthodologiques (a) : Les avances successivement accordées permett
 <!-- tableau id=p052-t173 pages=52 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 116 816 000 |  |  | 116 816 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 0 | 250 744 588 | 0 | 250 744 588 | 250 744 588 | 0 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 116 816 000 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 116 816 000 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 0 |
+| AE demandées pour 2010 | (4) | 250 744 588 |
+| CP demandés sur AE antérieures à 2010* | (5) | 0 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 250 744 588 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 250 744 588 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 0 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) |  |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->

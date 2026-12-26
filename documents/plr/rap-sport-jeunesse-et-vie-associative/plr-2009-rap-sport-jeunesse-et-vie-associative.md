@@ -1363,24 +1363,34 @@ Des travaux de restructuration du centre d’éducation populaire et de sport (C
 <!-- tableau id=p048-t184 pages=48 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 269 699 443 |  |  |  |  |  |  |
-|  | 269 699 443 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2009 |  |  |  |  |  |  |
-|  | 2 628 617 |  |  |  |  |  |  |
-|  | 2 628 617 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2009 (*) |  |  |  |  | en 2009 (**) |  |
-|  | 21 197 146 |  |  |  |  | 251 198 967 |  |
-|  | 21 197 146 |  |  |  |  | 251 198 967 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE engagées en 2009 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2009 | CP consommés en 2009 sur engagements antérieurs à 2009 | CP consommés en 2009 sur engagements 2009 | Total des CP consommés en 2009 | Solde des engagements non couverts par des paiements au 31/12/2009 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 107 509 484 | 245 873 680 | -129 886 | 353 253 278 | 46 748 665 | 199 919 651 | 246 668 316 | 106 584 962 |
-| › 107 509 484 | 245 873 680 | -129 886 | 353 253 278 | 46 748 665 | 199 919 651 | 246 668 316 | 106 584 962 |
-|  | AE reportées |  |  |  |  | CP reportés |  |
-|  | sur 2010 |  |  |  |  | sur 2010 |  |
-|  | 23 331 960 |  |  |  |  | 4 530 651 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2009 (**) |  | 269 699 443 |
+| + |  | 269 699 443 |
+| AE non affectées au 31/12/2009 |  | 2 628 617 |
+| + |  | 2 628 617 |
+| AE affectées non engagées au 31/12/2009 (*) |  | 21 197 146 |
+| + |  | 21 197 146 |
+| CP ouverts en 2009 (**) |  | 251 198 967 |
+| + |  | 251 198 967 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (1) | 107 509 484 |
+| + |  | 107 509 484 |
+| AE engagées en 2009 | (2) | 245 873 680 |
+| + |  | 245 873 680 |
+| Écart entre AE LR et AE RAP | (3) | -129 886 |
+| + |  | -129 886 |
+| Total des engagements réalisés au 31/12/2009 | (4) = (1)+(2)+(3) | 353 253 278 |
+| + |  | 353 253 278 |
+| CP consommés en 2009 sur engagements antérieurs à 2009 | (5) = (7) - (6) | 46 748 665 |
+| + |  | 46 748 665 |
+| CP consommés en 2009 sur engagements 2009 | (6) | 199 919 651 |
+| + |  | 199 919 651 |
+| Total des CP consommés en 2009 | (7) | 246 668 316 |
+| + |  | 246 668 316 |
+| Solde des engagements non couverts par des paiements au 31/12/2009 | (8) = (4) - (7) | 106 584 962 |
+| + |  | 106 584 962 |
+| AE reportées sur 2010 |  | 23 331 960 |
+| CP reportés sur 2010 |  | 4 530 651 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -3218,23 +3228,34 @@ Pour l’action 3 « promotion de l’animation et de l’encadrement », le ré
 <!-- tableau id=p100-t184 pages=100 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 144 989 183 |  |  |  |  |  |  |
-|  | 144 989 183 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2009 |  |  |  |  |  |  |
-|  | 957 406 |  |  |  |  |  |  |
-|  | 957 406 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2009 (*) |  |  |  |  | en 2009 (**) |  |
-|  | 164 655 |  |  |  |  | 145 754 909 |  |
-|  | 164 655 |  |  |  |  | 145 754 909 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE engagées en 2009 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2009 | CP consommés en 2009 sur engagements antérieurs à 2009 | CP consommés en 2009 sur engagements 2009 | Total des CP consommés en 2009 | Solde des engagements non couverts par des paiements au 31/12/2009 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 2 528 021 | 143 867 122 | -106 895 | 146 288 248 | 1 377 949 | 143 541 511 | 144 919 460 | 1 368 788 |
-| › 2 528 021 | 143 867 122 | -106 895 | 146 288 248 | 1 377 949 | 143 541 511 | 144 919 460 | 1 368 788 |
-|  | AE reportées sur 2010 |  |  |  |  | CP reportés sur 2010 |  |
-|  | 164 655 |  |  |  |  | 627 755 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2009 (**) |  | 144 989 183 |
+| + |  | 144 989 183 |
+| AE non affectées au 31/12/2009 |  | 957 406 |
+| + |  | 957 406 |
+| AE affectées non engagées au 31/12/2009 (*) |  | 164 655 |
+| + |  | 164 655 |
+| CP ouverts en 2009 (**) |  | 145 754 909 |
+| + |  | 145 754 909 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (1) | 2 528 021 |
+| + |  | 2 528 021 |
+| AE engagées en 2009 | (2) | 143 867 122 |
+| + |  | 143 867 122 |
+| Écart entre AE LR et AE RAP | (3) | -106 895 |
+| + |  | -106 895 |
+| Total des engagements réalisés au 31/12/2009 | (4) = (1)+(2)+(3) | 146 288 248 |
+| + |  | 146 288 248 |
+| CP consommés en 2009 sur engagements antérieurs à 2009 | (5) = (7) - (6) | 1 377 949 |
+| + |  | 1 377 949 |
+| CP consommés en 2009 sur engagements 2009 | (6) | 143 541 511 |
+| + |  | 143 541 511 |
+| Total des CP consommés en 2009 | (7) | 144 919 460 |
+| + |  | 144 919 460 |
+| Solde des engagements non couverts par des paiements au 31/12/2009 | (8) = (4) - (7) | 1 368 788 |
+| + |  | 1 368 788 |
+| AE reportées sur 2010 |  | 164 655 |
+| CP reportés sur 2010 |  | 627 755 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

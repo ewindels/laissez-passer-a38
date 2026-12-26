@@ -833,22 +833,32 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 <!-- tableau id=p035-t184 pages=35 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 469 910 751 |  |  |  |  |  |  |
-|  | 469 910 751 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2010 |  |  |  |  |  |  |
-|  | 20 509 278 |  |  |  |  |  |  |
-|  | 20 509 278 |  |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2010 (*) |  |  |  |  | CP ouverts en 2010 (**) |  |
-|  |  |  |  |  |  | 445 188 166 |  |
-|  |  |  |  |  |  | 445 188 166 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | AE engagées en 2010 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2010 | CP consommés en 2010 sur engagements antérieurs à 2010 | CP consommés en 2010 sur engagements 2010 | Total des CP consommés en 2010 | Solde des engagements non couverts par des paiements au 31/12/2010 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 75 430 356 | 449 401 473 | 0 | 524 831 829 | 19 760 627 | 422 715 158 | 442 475 785 | 82 356 044 |
-| › 75 430 356 | 449 401 473 | 0 | 524 831 829 | 19 760 627 | 422 715 158 | 442 475 785 | 82 356 044 |
-|  | AE reportées sur 2011 |  |  |  |  | CP reportés sur 2011 |  |
-|  | 15 856 092 |  |  |  |  | 2 712 381 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2010 (**) |  | 469 910 751 |
+| + |  | 469 910 751 |
+| AE non affectées au 31/12/2010 |  | 20 509 278 |
+| + |  | 20 509 278 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | (1) | 75 430 356 |
+| + |  | 75 430 356 |
+| AE affectées non engagées au 31/12/2010 (*) AE engagées en 2010 | (2) | 449 401 473 |
+| + |  | 449 401 473 |
+| Écart entre AE LR et AE RAP | (3) | 0 |
+| + |  | 0 |
+| Total des engagements réalisés au 31/12/2010 | (4) = (1)+(2)+(3) | 524 831 829 |
+| + |  | 524 831 829 |
+| CP consommés en 2010 sur engagements antérieurs à 2010 | (5) = (7) - (6) | 19 760 627 |
+| + |  | 19 760 627 |
+| CP consommés en 2010 sur engagements 2010 | (6) | 422 715 158 |
+| + |  | 422 715 158 |
+| Total des CP consommés en 2010 | (7) | 442 475 785 |
+| + |  | 442 475 785 |
+| Solde des engagements non couverts par des paiements au 31/12/2010 | (8) = (4) - (7) | 82 356 044 |
+| + |  | 82 356 044 |
+| CP ouverts en 2010 (**) |  | 445 188 166 |
+| + |  | 445 188 166 |
+| AE reportées sur 2011 |  | 15 856 092 |
+| CP reportés sur 2011 |  | 2 712 381 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -2319,23 +2329,32 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 <!-- tableau id=p085-t184 pages=85 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 463 275 000 |  |  |  |  |  |  |
-|  | 463 275 000 |  |  |  |  |  |  |
-|  | AE non affectées au 31/12/2010 |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |  |
-|  | AE affectées |  |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2010 (*) |  |  |  |  | en 2010 (**) |  |
-|  |  |  |  |  |  | 463 275 000 |  |
-|  |  |  |  |  |  | 463 275 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | AE engagées en 2010 | Écart entre AE LR et AE RAP | Total des engagements réalisés au 31/12/2010 | CP consommés en 2010 sur engagements antérieurs à 2010 | CP consommés en 2010 sur engagements 2010 | Total des CP consommés en 2010 | Solde des engagements non couverts par des paiements au 31/12/2010 |
-| (1) | (2) | (3) | (4) = (1)+(2)+(3) | (5) = (7) - (6) | (6) | (7) | (8) = (4) - (7) |
-| › 0 | 463 275 000 | 0 | 463 275 000 | 0 | 463 275 000 | 463 275 000 | 0 |
-| › 0 | 463 275 000 | 0 | 463 275 000 | 0 | 463 275 000 | 463 275 000 | 0 |
-|  | AE reportées sur 2011 |  |  |  |  | CP reportés sur 2011 |  |
-|  | 402 552 |  |  |  |  | 408 239 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2010 (**) |  | 463 275 000 |
+| + |  | 463 275 000 |
+| AE non affectées au 31/12/2010 |  | 0 |
+| + |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 | (1) | 0 |
+| + |  | 0 |
+| AE affectées non engagées au 31/12/2010 (*) AE engagées en 2010 | (2) | 463 275 000 |
+| + |  | 463 275 000 |
+| Écart entre AE LR et AE RAP | (3) | 0 |
+| + |  | 0 |
+| Total des engagements réalisés au 31/12/2010 | (4) = (1)+(2)+(3) | 463 275 000 |
+| + |  | 463 275 000 |
+| CP consommés en 2010 sur engagements antérieurs à 2010 | (5) = (7) - (6) | 0 |
+| + |  | 0 |
+| CP consommés en 2010 sur engagements 2010 | (6) | 463 275 000 |
+| + |  | 463 275 000 |
+| Total des CP consommés en 2010 | (7) | 463 275 000 |
+| + |  | 463 275 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2010 | (8) = (4) - (7) | 0 |
+| + |  | 0 |
+| CP ouverts en 2010 (**) |  | 463 275 000 |
+| + |  | 463 275 000 |
+| AE reportées sur 2011 |  | 402 552 |
+| CP reportés sur 2011 |  | 408 239 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

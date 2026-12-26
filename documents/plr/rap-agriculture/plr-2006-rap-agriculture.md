@@ -1227,21 +1227,21 @@ Concernant le programme 154 « Gestion durable de l’agriculture, de la pêche 
 <!-- tableau id=p041-t174 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2006 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 2 387 000 613 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2006 |  |  |  |  |  |
-|  | 51 946 096 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2006 (*) |  |  |  | en 2006 (**) |  |
-|  | 2 017 780 |  |  |  | 1 494 939 825 |  |
-| Engagements sur | AE engagées | Total des | CP consommés | CP consommés | Total des CP | Solde des |
-| années antérieures non couverts par des paiements au 31/12/2005 | en 2006 | engagements réalisés au 31/12/2006 | en 2006 sur engagements antérieurs à 2006 | en 2006 sur engagements 2006 | consommés en 2006 | engagements non couverts par des paiements au 31/12/2006 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 453 943 761 | 2 333 036 737 | 2 786 980 498 | 302 000 000 | 1 186 753 625 | 1 488 753 625 | 1 298 226 873 |
-|  | AE reportées |  |  |  | CP reportés |  |
-|  | sur 2007 |  |  |  | sur 2007 |  |
-|  | 3 294 794 |  |  |  | 6 186 202 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2006 (**) |  | 2 387 000 613 |
+| AE non affectées au 31/12/2006 |  | 51 946 096 |
+| AE affectées non engagées au 31/12/2006 (*) |  | 2 017 780 |
+| CP ouverts en 2006 (**) |  | 1 494 939 825 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | (1) | 453 943 761 |
+| AE engagées en 2006 | (2) | 2 333 036 737 |
+| Total des engagements réalisés au 31/12/2006 | (3) = (1) + (2) | 2 786 980 498 |
+| CP consommés en 2006 sur engagements antérieurs à 2006 | (4) | 302 000 000 |
+| CP consommés en 2006 sur engagements 2006 | (5) | 1 186 753 625 |
+| Total des CP consommés en 2006 | (6) = (4) + (5) | 1 488 753 625 |
+| Solde des engagements non couverts par des paiements au 31/12/2006 | (7) = (3) - (6) | 1 298 226 873 |
+| AE reportées sur 2007 |  | 3 294 794 |
+| CP reportés sur 2007 |  | 6 186 202 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
@@ -5813,19 +5813,21 @@ Il en résulte que la dotation nette du programme hors titre 2 s’est élevée 
 <!-- tableau id=p183-t174 pages=183 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2006 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 507 508 734 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2006 |  |  |  |  |  |
-|  | 3 017 506 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2006 (*) |  |  |  | en 2006 (**) |  |
-|  | 12 953 563 |  |  |  | 472 708 602 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | AE engagées en 2006 | Total des engagements réalisés au 31/12/2006 | CP consommés en 2006 sur engagements antérieurs à 2006 | CP consommés en 2006 sur engagements 2006 | Total des CP consommés en 2006 | Solde des engagements non couverts par des paiements au 31/12/2006 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 7 789 792 | 491 537 665 | 499 327 457 | 14 887 954 | 454 307 821 | 469 195 775 | 30 131 682 |
-|  | AE reportées sur 2007 |  |  |  | CP reportés sur 2007 |  |
-|  | 13 406 927 |  |  |  | 3 309 681 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2006 (**) |  | 507 508 734 |
+| AE non affectées au 31/12/2006 |  | 3 017 506 |
+| AE affectées non engagées au 31/12/2006 (*) |  | 12 953 563 |
+| CP ouverts en 2006 (**) |  | 472 708 602 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | (1) | 7 789 792 |
+| AE engagées en 2006 | (2) | 491 537 665 |
+| Total des engagements réalisés au 31/12/2006 | (3) = (1) + (2) | 499 327 457 |
+| CP consommés en 2006 sur engagements antérieurs à 2006 | (4) | 14 887 954 |
+| CP consommés en 2006 sur engagements 2006 | (5) | 454 307 821 |
+| Total des CP consommés en 2006 | (6) = (4) + (5) | 469 195 775 |
+| Solde des engagements non couverts par des paiements au 31/12/2006 | (7) = (3) - (6) | 30 131 682 |
+| AE reportées sur 2007 |  | 13 406 927 |
+| CP reportés sur 2007 |  | 3 309 681 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

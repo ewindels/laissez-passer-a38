@@ -9,14 +9,14 @@
 
 ## Anomalies
 
-62960 anomalies dans 3212 documents.
+61945 anomalies dans 3169 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
 | `caractere-prive` | 161 | 69 |
 | `cascade-de-niveaux` | 473 | 260 |
 | `cellules-indiscernables` | 75 | 18 |
-| `chevron-seul` | 15937 | 2151 |
+| `chevron-seul` | 15935 | 2149 |
 | `contradiction` | 113 | 54 |
 | `donnee-en-tete` | 208 | 35 |
 | `en-tete-repete` | 26037 | 2371 |
@@ -29,7 +29,7 @@
 | `somme-des-actions` | 122 | 37 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-bandeau-fondu` | 253 | 122 |
-| `suivi-cp-en-grille` | 1024 | 367 |
+| `suivi-cp-en-grille` | 11 | 10 |
 | `tableau-une-colonne` | 106 | 73 |
 | `titre-courant-en-texte` | 227 | 227 |
 | `titre-numero` | 638 | 10 |

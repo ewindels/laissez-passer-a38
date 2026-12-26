@@ -845,17 +845,20 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 50 000 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 17 500 000 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  |  |  |  |  | 50 000 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 32 500 000 | 32 500 000 | 0 | 32 500 000 | 32 500 000 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 50 000 000 |
+| AE non affectées au 31/12/2008 |  | 17 500 000 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 0 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 32 500 000 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 32 500 000 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 32 500 000 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 32 500 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 50 000 000 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
@@ -1176,17 +1179,20 @@ L'objectif reste celui du strict respect des règles de durée.
 <!-- tableau id=p051-t173 pages=51 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 103 700 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 8 000 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  |  |  |  |  | 103 700 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 103 692 000 | 103 692 000 | 0 | 103 692 000 | 103 692 000 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 103 700 000 |
+| AE non affectées au 31/12/2008 |  | 8 000 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 0 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 103 692 000 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 103 692 000 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 103 692 000 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 103 692 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 103 700 000 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

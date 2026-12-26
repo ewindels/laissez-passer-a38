@@ -1616,19 +1616,21 @@ Investissement : frais de portage financier + coût des travaux au titre de l’
 <!-- tableau id=p057-t174 pages=57 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 1 902 828 265 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 20 465 943 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2008 (*) |  |  |  | en 2008 (**) |  |
-|  | 231 817 413 |  |  |  | 1 662 872 443 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 141 494 360 | 1 650 544 909 | 1 792 039 269 | 0 | 1 657 920 421 | 1 657 920 421 | 134 118 848 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
-|  | 235 731 910 |  |  |  | 5 501 351 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 1 902 828 265 |
+| AE non affectées au 31/12/2008 |  | 20 465 943 |
+| AE affectées non engagées au 31/12/2008 (*) |  | 231 817 413 |
+| CP ouverts en 2008 (**) |  | 1 662 872 443 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 141 494 360 |
+| AE engagées en 2008 | (2) | 1 650 544 909 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 1 792 039 269 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 1 657 920 421 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 1 657 920 421 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 134 118 848 |
+| AE reportées sur 2009 |  | 235 731 910 |
+| CP reportés sur 2009 |  | 5 501 351 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
@@ -3697,19 +3699,20 @@ universitaire
 <!-- tableau id=p121-t174 pages=121 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 476 813 656 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 768 952 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2008 (*) |  |  |  | en 2008 (**) |  |
-|  |  |  |  |  | 476 798 073 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 1 073 426 | 476 044 704 | 477 118 130 | 0 | 474 250 863 | 474 250 863 | 2 867 267 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
-|  | 729 535 |  |  |  | 2 507 794 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 476 813 656 |
+| AE non affectées au 31/12/2008 |  | 768 952 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 1 073 426 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 476 044 704 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 477 118 130 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 474 250 863 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 474 250 863 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 2 867 267 |
+| CP ouverts en 2008 (**) |  | 476 798 073 |
+| AE reportées sur 2009 |  | 729 535 |
+| CP reportés sur 2009 |  | 2 507 794 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

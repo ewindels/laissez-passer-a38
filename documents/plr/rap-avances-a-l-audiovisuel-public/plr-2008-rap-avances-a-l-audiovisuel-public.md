@@ -782,17 +782,20 @@ Les ressources propres hors publicité (parrainage, des recettes diverses des di
 <!-- tableau id=p031-t174 pages=31 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 1 985 845 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  |  |  |  |  | 1 985 845 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 1 985 845 000 | 1 985 845 000 | 0 | 1 985 845 000 | 1 985 845 000 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 1 985 845 000 |
+| AE non affectées au 31/12/2008 |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 0 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 1 985 845 000 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 1 985 845 000 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 1 985 845 000 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 1 985 845 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 1 985 845 000 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
@@ -2771,18 +2774,20 @@ Au total, l’effectif annuel moyen s’élève à 1 135,7 ETP, quasiment stable
 <!-- tableau id=p095-t174 pages=95 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 58 717 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 0 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2008 (*) |  |  |  | en 2008 (**) |  |
-|  |  |  |  |  | 58 717 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 58 717 000 | 58 717 000 | 0 | 58 717 000 | 58 717 000 | 0 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 58 717 000 |
+| AE non affectées au 31/12/2008 |  | 0 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 0 |
+| AE affectées non engagées au 31/12/2008 (*) AE engagées en 2008 | (2) | 58 717 000 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 58 717 000 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 0 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 58 717 000 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 58 717 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2008 (**) |  | 58 717 000 |
+| AE reportées sur 2009 |  |  |
+| CP reportés sur 2009 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

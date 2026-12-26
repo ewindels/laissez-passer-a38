@@ -867,21 +867,19 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- tableau id=p036-t173 pages=36 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 119 776 301 |  |  | 1 121 789 074 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 8 644 888 | 1 099 410 050 | 0 | 1 099 410 050 | 1 099 410 050 | 2 281 888 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 1 081 888 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 1 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 200 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 1 119 776 301 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 1 121 789 074 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 8 644 888 |
+| AE demandées pour 2010 | (4) | 1 099 410 050 |
+| CP demandés sur AE antérieures à 2010* | (5) | 0 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 1 099 410 050 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 1 099 410 050 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 2 281 888 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 1 081 888 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 1 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 200 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision de solde des engagements non couverts par des CP renvoie à des autorisations de programme engagées entre 2000 et 2006 qui n'ont pas encore fait l'objet de début de travaux. Un recensement est en cours auprès des services pour procéder si nécessaire à leur clôture comptable. La case (3) présente un montant d’engagements sur années antérieures n'intégrant pas les opérations dormantes ou clôturées au 23/09/09 ; à cette date, sur les 8 644 888 € initialement recensées au 31 décembre 2008 et mentionnées au RAP 2008, seul subsiste un montant de 4 567 408 € qui intègre les restes à payer sur opérations d'investissement et sur les engagements effectués par la Mission Interministérielle des Rapatriés (MIR). Pour ces derniers, un apurement des crédits en gestion sera réalisé. Le montant de la case (8) s’explique en partie (pour un montant de 2 281 888 €) par des opérations d'investissements qui font l'objet d'un examen en vue de leur paiement ou de leur clôture
 <!-- /tableau -->
@@ -3023,21 +3021,19 @@ Le logement constituant désormais une attribution du ministre de l’écologie,
 <!-- tableau id=p107-t173 pages=107 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 664 856 248 |  |  | 620 906 364 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 3 285 405 851 | 514 825 300 | 570 875 300 | 62 630 000 | 633 505 300 | 2 649 260 900 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 420 000 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 530 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 1 699 260 900 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 664 856 248 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 620 906 364 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 3 285 405 851 |
+| AE demandées pour 2010 | (4) | 514 825 300 |
+| CP demandés sur AE antérieures à 2010* | (5) | 570 875 300 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 62 630 000 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 633 505 300 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 2 649 260 900 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 420 000 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 530 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 1 699 260 900 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le total des AE engagées et non soldées par des CP s’élève à environ 3,2 Mds€ au 31 décembre 2008. Ce montant correspond aux restes à payer sur engagements antérieurs et ne doit pas être confondu avec la notion de dette. Il est issu du rapport annuel de performances du programme pour 2008. L’existence de tels restes à payer est essentiellement due à l’échelonnement des paiements inhérent à la réalisation de travaux. Cet échelonnement a tendance à s’étaler dans le temps du fait de la complexité croissante des opérations (mobilisation du foncier, normes techniques…). Ces restes à payer sont constitués notamment par le financement des aides à la pierre par l’État et par les opérations engagées par l’Agence nationale de l’habitat (Anah) avant 2009. Les CP demandés pour 2010 s’élèvent à 633,51 M€. Sur ce total, 570,88 M€ seront consacrés à la couverture des AE engagées antérieurement. Il convient de noter, à cet égard, qu’un certain nombre de dépenses (moyens de fonctionnement notamment) font l’objet, compte tenu de leur nature, d’une inscription en AE=CP. Concernant les actions pour lesquelles le montant des AE demandées diffère de celui des CP, le versement des CP est fonction du rythme d’avancement réel des opérations. Des indications plus précises sont fournies dans le volet justification des crédits par action avec notamment, le détail par sous-action présentant un paiement pluriannuel de ce reste à payer prévisionnel. Le montant des restes à payer au 31 décembre 2010 (cellule (8)) tient compte des crédits mentionnés ci-dessus mais aussi du transfert en 2009 et en 2010 de 400 M€ d’AE et de 313 M€ de CP depuis le programme 317 « Effort exceptionnel en faveur du logement et de la solidarité » de la mission « Plan de relance de l’économie » au titre des aides à la pierre pour le parc public, de l’humanisation des centres d’hébergement et du dispositif institué en faveur du développement du Pass-Foncier. Comme annoncé dans le projet annuel de performances pour 2009 du programme, l’Union d’économie sociale du logement (UESL) se substituant en grande partie à l’État pour le financement de l’Anah en conséquence de la loi n°2009-323 du 25 mars 2009, ce montant tient également compte du retrait et de l’annulation, à la clôture de l’exercice 2009, de 350 M€ d’AE correspondant aux paiements effectués par l’Anah en 2009 sur des engagements antérieurs au 1er janvier 20099. Par ailleurs, la reprise par l'Anah des opérations engagées par l'État au titre du transfert de compétences en matière de résorption de l’habitat insalubre et de l'humanisation des centres d'hébergement aura également pour conséquence de diminuer le montant des restes à payer au 31 décembre 2010 d’un montant estimé à 50 M€. Enfin, le montant de ces restes à payer intègre les AE qui ont été annulées dans le système d’information NDL depuis 2006, mais qui n’ont pas été prises en compte dans les rapports annuels de performances annexés aux lois de règlement puisque ces AE ne peuvent être réparties par actions et catégories. Leur montant, soit 220,5 M€, correspond aux différences constatées entre les AE figurant dans les rapports annuels de performances et les AE inscrites dans les lois de règlement, soit :
 <!-- /tableau -->
@@ -4708,21 +4704,19 @@ Le tableau ci-dessous récapitule les crédits de paiement du PLF 2010 dédiés 
 <!-- tableau id=p161-t173 pages=161 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 776 790 000 |  |  | 820 668 208 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 735 358 457 | 721 322 864 | 4 990 000 | 703 332 864 | 708 322 864 | 45 794 221 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 5 000 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 40 794 221 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 776 790 000 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 820 668 208 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 1 735 358 457 |
+| AE demandées pour 2010 | (4) | 721 322 864 |
+| CP demandés sur AE antérieures à 2010* | (5) | 4 990 000 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 703 332 864 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 708 322 864 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 45 794 221 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 5 000 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 40 794 221 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Sur le périmètre du programme 147 « politique de la ville » et de l’ex-programme 202 « rénovation urbaine », le montant des engagements antérieurs à 2008 présentant un reste à payer est estimé à 1,7 Md€ au 1er janvier 2009. Ce montant comprend les dettes de l’ex fonds d’intervention pour la ville (FIV), les dettes des projets de ville (GPV), ainsi que les autorisations d’engagement versées à l’ANRU au cours des années antérieures et non couvertes par des crédits de paiement. La loi de finances pour 2009 a ouvert 25 M€ pour couvrir les engagements FIV et GPV, et d’autre part, des reports d’un montant de 18,8 M€ ont été effectués à ce titre de l’exercice 2008 à l’exercice 2009. Sur le périmètre de l’ex programme 202 « rénovation urbaine », les restes à payer relatifs aux grands projets de ville-opérations de renouvellement urbain (GPV-ORU) devraient être retirés au 31 décembre 2009, soit par paiement, soit par annulation lorsque les opérations financées n’ont pas été menées à leur terme. Par ailleurs, le solde des engagements sur années antérieures au titre de l’ANRU, estimé au 31 décembre 2008 à environ 1,6 Md€ devrait faire en 2009 l’objet d’une annulation pour régularisation suite à la rénovation du « 1% logement » prévue dans la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion. En ce qui concerne l’ex-FIV investissement, les 51 M€ de restes à payer résiduels au 1er janvier 2009 devraient être résorbés par retrait des engagements sur des opérations qui n’ont pas abouti et par les ouvertures de crédits prévues de 2009 à 2011. Par conséquent, l’ouverture de 5 M€ de CP en 2010 et 2011 permettra d’apurer les restes à payer antérieurs à 2009. Enfin, le lancement de la rénovation des collèges dégradés par l’ANRU conduira à la création de restes à payer nouveaux à hauteur de 18 M€ au 31 décembre 2010. Le paiement de ces engagements devrait intervenir au cours des deux années suivantes.
 <!-- /tableau -->

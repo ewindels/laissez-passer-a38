@@ -1026,21 +1026,19 @@ pour 2009
 <!-- tableau id=p046-t173 pages=46 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 218 637 402 |  |  | 216 109 382 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 125 792 618 | 199 206 471 | 182 114 471 | 38 363 529 | 220 478 000 | 107 049 109 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 22 900 000 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 8 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 76 149 109 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 218 637 402 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 216 109 382 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 125 792 618 |
+| AE demandées pour 2009 | (4) | 199 206 471 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 182 114 471 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 38 363 529 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 220 478 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 107 049 109 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 22 900 000 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 8 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 76 149 109 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Pour l’essentiel, l’écart entre les AE (199,2 M€) et les CP (220,48 M€) demandés en 2009 provient de l’échéancier prévisionnel des crédits d’équipement (investissements) sportifs dont ceux demandés pour la modernisation et la rénovation de l’INSEP (AE = 10 M€, CP = 29,7 M€ ) établis selon l’avancement prévisionnel du projet, et ceux relatifs à la modernisation des CREPS (12 M€ en AE et 13,7 M€ en CP).
 <!-- /tableau -->
@@ -4091,21 +4089,19 @@ En 2009, le montant de la cotisation employeur au FNAL est évalué à 0,59M€,
 <!-- tableau id=p142-t173 pages=142 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 443 351 384 |  |  | 443 343 177 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 11 707 922 | 485 947 861 | 1 359 284 | 446 120 137 | 447 479 421 | 50 184 569 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 11 207 572 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 9 947 108 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 29 029 889 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 443 351 384 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 443 343 177 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 11 707 922 |
+| AE demandées pour 2009 | (4) | 485 947 861 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 1 359 284 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 446 120 137 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 447 479 421 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 50 184 569 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 11 207 572 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 9 947 108 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 29 029 889 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier des crédits de paiement pour la partie relative au titre 5 a été calculé sur la base d’un échéancier théorique de 25% des affectations d’autorisations d’engagement la première année, de 25% la deuxième année et de 50% la dernière année. Sont comptabilisés dans la rubrique « engagements sur années antérieures non couverts par des paiements au 31/12/2007 » les engagements en cours relatifs aux opérations des établissements qui ont été reprises en 2007 sur le programme « sport » pour un montant de 7 805 000 €. Il en résulte :
 <!-- /tableau -->

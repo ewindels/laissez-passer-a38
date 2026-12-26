@@ -486,21 +486,19 @@ A compter de 2008, l’ensemble des effectifs et des crédits du titre 2 nécess
 <!-- tableau id=p028-t173 pages=28 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 746 545 869 |  |  | 695 794 588 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 256 180 798 | 802 189 499 | 497 000 577 | 242 563 191 | 739 563 768 | 1 369 557 810 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 509 786 465 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 519 534 106 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 340 237 239 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 746 545 869 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 695 794 588 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 1 256 180 798 |
+| AE demandées pour 2009 | (4) | 802 189 499 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 497 000 577 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 242 563 191 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 739 563 768 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 1 369 557 810 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 509 786 465 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 519 534 106 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 340 237 239 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD et des régisseurs de police municipale font l’objet d’une consommation annuelle et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008.
 <!-- /tableau -->
@@ -825,21 +823,19 @@ L’ensemble des effectifs et des crédits de titre 2 nécessaires pour la gesti
 <!-- tableau id=p044-t173 pages=44 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 492 972 198 |  |  | 488 643 457 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 14 949 166 | 488 303 371 | 0 | 484 877 288 | 484 877 288 | 0 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 492 972 198 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 488 643 457 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 14 949 166 |
+| AE demandées pour 2009 | (4) | 488 303 371 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 0 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 484 877 288 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 484 877 288 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 0 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 0 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 0 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2009 ; de même, les crédits de la DGE des départements sont répartis et délégués en AE = CP et consommés sur l’année : le montant des CP constitue donc la limite supérieure des engagements annuels effectués au niveau local. Les engagements sur années antérieures non couverts par des paiements au 31/12/2007 correspondent à des engagements de la dotation départementale d’équipement des collèges (DDEC) transformée en prélèvement sur recettes (PSR) en 2008. Ces engagements ont été repris en PSR.
 <!-- /tableau -->
@@ -1095,21 +1091,19 @@ L’ensemble des effectifs et des crédits de titre 2 nécessaires pour la gesti
 <!-- tableau id=p058-t173 pages=58 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 844 711 353 |  |  | 844 711 486 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 37 709 525 | 799 665 079 | 0 | 799 665 079 | 799 665 079 | 0 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 844 711 353 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 844 711 486 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 37 709 525 |
+| AE demandées pour 2009 | (4) | 799 665 079 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 0 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 799 665 079 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 799 665 079 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 0 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 0 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 0 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD font l’objet d’une consommation annuelle en AE=CP et n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Les engagements sur années antérieures non couverts par des paiements au 31/12/2007 correspondent à des engagements de la dotation régionale d’équipement scolaire (DRES) transformée en prélèvement sur recettes (PSR) en 2008. Ces engagements ont été repris en PSR.
 <!-- /tableau -->
@@ -1658,21 +1652,19 @@ L’article 141 de la loi du 30 décembre 2005 portant loi de finances pour 2006
 <!-- tableau id=p079-t173 pages=79 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 494 669 384 |  |  | 480 912 889 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 403 008 672 | 320 978 376 | 525 000 | 311 370 071 | 311 895 071 | 425 848 472 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 15 850 123 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 400 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 409 598 349 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2008 + reports 2007 vers 2008 | (1) | 494 669 384 |
+| CP LFI 2008 + reports 2007 vers 2008 | (2) | 480 912 889 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (3) | 403 008 672 |
+| AE demandées pour 2009 | (4) | 320 978 376 |
+| CP demandés sur AE antérieures à 2009 * | (5) | 525 000 |
+| CP demandés sur AE nouvelles en 2009 | (6) | 311 370 071 |
+| Total des CP demandés pour 2009 | (7) = (5) + (6) | 311 895 071 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2009 | (8) | 425 848 472 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2009 | (9) | 15 850 123 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 400 000 |
+| Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 409 598 349 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits de la DGD faisant l’objet d’une consommation annuelle, ils n’induisent donc pas de besoins de crédits de paiement au-delà de 2008. Par ailleurs, il convient de souligner le caractère incomplet du présent échéancier, le programme 122 “ Concours spécifiques et administration ” portant les crédits de la réserve parlementaire (composée de crédits versés sous forme de subventions exceptionnelles), traditionnellement ouverts non au stade du PLF mais au cours de la discussion budgétaire au Parlement : les cases (1), (2) et (3) comprennent donc les crédits ouverts à ce titre au cours des années antérieures, alors que les cases relatives à l’exercice 2009 sont hors réserve parlementaire.
 <!-- /tableau -->

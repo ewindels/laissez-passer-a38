@@ -1256,26 +1256,30 @@ Le coût de ces taxes aéronautiques est estimé à 0,23 M€, dont 0,16 M€ su
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 313 294 204 |  |  | 285 584 649 |  |
-|  | 157 342 005 |  |  | 129 632 450 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | AE demandées pour 2012 | CP demandés sur AE antérieures à 2012 | CP demandés sur AE nouvelles en 2012 | Total des CP demandés pour 2012 | Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) = (3) + (1) - (2) + (4) - (7) |
-| › 41 609 265 | 265 057 198 | 41 364 575 | 228 711 623 | 270 076 198 | 64 299 820 |
-| › 41 609 265 | 105 498 954 | 41 364 575 | 69 153 379 | 110 517 954 | 64 299 820 |
-|  |  |  |  |  | Estimation des CP 2013 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 33 576 687 |
-|  |  |  |  |  | 33 576 687 |
-|  |  |  |  |  | Estimation des CP 2014 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 633 999 |
-|  |  |  |  |  | 633 999 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 30 089 134 |
-|  |  |  |  |  | 30 089 134 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (1) | 313 294 204 |
+| + |  | 157 342 005 |
+| CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (2) | 285 584 649 |
+| + |  | 129 632 450 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | (3) | 41 609 265 |
+| + |  | 41 609 265 |
+| AE demandées pour 2012 | (4) | 265 057 198 |
+| + |  | 105 498 954 |
+| CP demandés sur AE antérieures à 2012 | (5) = (7) – (6) | 41 364 575 |
+| + |  | 41 364 575 |
+| CP demandés sur AE nouvelles en 2012 | (6) | 228 711 623 |
+| + |  | 69 153 379 |
+| Total des CP demandés pour 2012 | (7) | 270 076 198 |
+| + |  | 110 517 954 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** | (8) = (3) + (1) - (2) + (4) - (7) | 64 299 820 |
+| + |  | 64 299 820 |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2012 | (9) | 33 576 687 |
+| + |  | 33 576 687 |
+| Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) | 633 999 |
+| + |  | 633 999 |
+| Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 30 089 134 |
+| + |  | 30 089 134 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.
@@ -2276,30 +2280,30 @@ Le programme « Coordination des moyens de secours » regroupe les dépenses de 
 <!-- tableau id=p072-t173 pages=72 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 210 181 197 |  |  | 173 148 807 |  |
-|  | 210 181 197 |  |  | 173 148 807 |  |
-| Engagements sur années antérieures | AE demandées pour 2012 | CP demandés sur AE antérieures | CP demandés sur AE nouvelles | Total des CP demandés | Prévision du solde des engagements |
-| non couverts par |  | à 2012 | en 2012 | pour 2012 | non couverts par |
-| des paiements au 31/12/2010 * |  |  |  |  | des CP au 31/12/2012 ** |
-| (3) | (4) | (5) = (7) – (6) | (6) | (7) | (8) = (3) + (1) - (2) + (4) - (7) |
-| › 106 999 087 | 155 292 602 | 39 300 718 | 139 064 023 | 178 364 741 | 120 959 338 |
-| › 106 999 087 | 155 292 602 | 39 300 718 | 139 064 023 | 178 364 741 | 120 959 338 |
-|  |  |  |  |  | Estimation des CP |
-|  |  |  |  |  | 2013 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 40 115 125 |
-|  |  |  |  |  | 40 115 125 |
-|  |  |  |  |  | Estimation des CP |
-|  |  |  |  |  | 2014 sur engagements non couverts au 31/12/2012 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 32 822 537 |
-|  |  |  |  |  | 32 822 537 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 48 021 676 |
-|  |  |  |  |  | 48 021 676 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (1) | 210 181 197 |
+| + |  | 210 181 197 |
+| CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | (2) | 173 148 807 |
+| + |  | 173 148 807 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2010 * | (3) | 106 999 087 |
+| + |  | 106 999 087 |
+| AE demandées pour 2012 | (4) | 155 292 602 |
+| + |  | 155 292 602 |
+| CP demandés sur AE antérieures à 2012 | (5) = (7) – (6) | 39 300 718 |
+| + |  | 39 300 718 |
+| CP demandés sur AE nouvelles en 2012 | (6) | 139 064 023 |
+| + |  | 139 064 023 |
+| Total des CP demandés pour 2012 | (7) | 178 364 741 |
+| + |  | 178 364 741 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2012 ** | (8) = (3) + (1) - (2) + (4) - (7) | 120 959 338 |
+| + |  | 120 959 338 |
+| Estimation des CP 2013 sur engagements non couverts au 31/12/2012 | (9) | 40 115 125 |
+| + |  | 40 115 125 |
+| Estimation des CP 2014 sur engagements non couverts au 31/12/2012 | (10) | 32 822 537 |
+| + |  | 32 822 537 |
+| Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 48 021 676 |
+| + |  | 48 021 676 |
 <!-- /tableau -->
 
 N.B. : les montants en italiques correspondent aux montants hors T2.

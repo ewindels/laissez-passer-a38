@@ -610,21 +610,19 @@ Il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain fi
 <!-- tableau id=p027-t173 pages=27 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 220 598 313 |  |  | 301 383 379 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 80 785 066 | 196 000 000 | 0 | 196 000 000 | 196 000 000 | 0 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 0 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 220 598 313 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 301 383 379 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 80 785 066 |
+| AE demandées pour 2010 | (4) | 196 000 000 |
+| CP demandés sur AE antérieures à 2010* | (5) | 0 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 196 000 000 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 196 000 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 0 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 0 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Case 1 : le montant des AE indiqué de l’échéancier prend en compte les AE ouvertes en LFI 2009 mais également les AE reportées de 2008 vers 2009. En effet, un désengagement d’AE d’années antérieures à 2008 a été opéré lors de cet exercice pour près de 18,489 M€. Ce désengagement correspond dans sa quasi-totalité à des engagements devenus sans objet. Ces crédits n’ont pas fait l’objet de réengagement en 2008 mais ont fait l’objet d’un report sur la gestion 2009 ainsi que 0,409 M€ d’AE de l’année 2008 non engagés au cours de la gestion 2008. Case 6 : le montant des CP demandés en 2010 permet de couvrir intégralement les engagements nouveaux prévus en PLF 2010. Par ailleurs, le solde des engagements non couverts par des CP au 31/12/2010 est nul. En effet, dans la cadre du CAS « Contrôle et sanction automatisés des infractions au code de la route », l’intégralité des CP est ouverte à la même date que les AE. Case 8 : l’intégralité du solde des engagements non soldés au 31/12 de l’année N sont couverts par les reports de CP de l’année N vers l’année N+1. Par conséquent, le solde des engagements non couverts par des CP au 31/12/2010 est nul.
 <!-- /tableau -->
@@ -1198,21 +1196,19 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 <!-- tableau id=p049-t173 pages=49 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 24 912 041 |  |  | 33 488 472 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 8 576 431 | 16 050 000 | 3 050 000 | 13 000 000 | 16 050 000 | 15 876 430 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 5 000 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 7 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 3 876 430 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 24 912 041 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 33 488 472 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 8 576 431 |
+| AE demandées pour 2010 | (4) | 16 050 000 |
+| CP demandés sur AE antérieures à 2010* | (5) | 3 050 000 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 13 000 000 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 16 050 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 15 876 430 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 5 000 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 7 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 3 876 430 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Case 8 : il s’agit des AE engagées au titre du projet FAETON et non couvertes au 31/12/2010.
 <!-- /tableau -->

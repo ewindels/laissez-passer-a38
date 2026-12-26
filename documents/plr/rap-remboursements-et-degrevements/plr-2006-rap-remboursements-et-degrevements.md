@@ -1026,17 +1026,20 @@ Pour l’ensemble des taxes locales, il convient de préciser que le montant des
 <!-- tableau id=p047-t173 pages=47 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2006 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 12 844 000 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2006 |  |  |  |  |  |
-|  | 101 296 327 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2006 (*) |  |  |  | CP ouverts en 2006 (**) |  |
-|  |  |  |  |  | 12 844 000 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | AE engagées en 2006 | Total des engagements réalisés au 31/12/2006 | CP consommés en 2006 sur engagements antérieurs à 2006 | CP consommés en 2006 sur engagements 2006 | Total des CP consommés en 2006 | Solde des engagements non couverts par des paiements au 31/12/2006 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 0 | 12 742 703 673 | 12 742 703 673 | 0 | 12 742 703 673 | 12 742 703 673 | 0 |
-|  | AE reportées sur 2007 |  |  |  | CP reportés sur 2007 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2006 (**) |  | 12 844 000 000 |
+| AE non affectées au 31/12/2006 |  | 101 296 327 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | (1) | 0 |
+| AE affectées non engagées au 31/12/2006 (*) AE engagées en 2006 | (2) | 12 742 703 673 |
+| Total des engagements réalisés au 31/12/2006 | (3) = (1) + (2) | 12 742 703 673 |
+| CP consommés en 2006 sur engagements antérieurs à 2006 | (4) | 0 |
+| CP consommés en 2006 sur engagements 2006 | (5) | 12 742 703 673 |
+| Total des CP consommés en 2006 | (6) = (4) + (5) | 12 742 703 673 |
+| Solde des engagements non couverts par des paiements au 31/12/2006 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2006 (**) |  | 12 844 000 000 |
+| AE reportées sur 2007 |  |  |
+| CP reportés sur 2007 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

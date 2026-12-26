@@ -3522,19 +3522,21 @@ Au total, l’exécution 2007 s’est élevée en autorisations d’engagements 
 <!-- tableau id=p109-t174 pages=109 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 936 438 950 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2007 |  |  |  |  |  |
-|  | 30 790 331 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2007 (*) |  |  |  | en 2007 (**) |  |
-|  | 153 138 |  |  |  | 898 718 239 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE engagées en 2007 | Total des engagements réalisés au 31/12/2007 | CP consommés en 2007 sur engagements antérieurs à 2007 | CP consommés en 2007 sur engagements 2007 | Total des CP consommés en 2007 | Solde des engagements non couverts par des paiements au 31/12/2007 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 418 712 076 | 905 495 481 | 1 324 207 557 | 136 913 880 | 761 619 761 | 898 533 641 | 425 673 916 |
-|  | AE reportées sur 2008 |  |  |  | CP reportés sur 2008 |  |
-|  | 153 138 |  |  |  | 184 598 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2007 (**) |  | 936 438 950 |
+| AE non affectées au 31/12/2007 |  | 30 790 331 |
+| AE affectées non engagées au 31/12/2007 (*) |  | 153 138 |
+| CP ouverts en 2007 (**) |  | 898 718 239 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (1) | 418 712 076 |
+| AE engagées en 2007 | (2) | 905 495 481 |
+| Total des engagements réalisés au 31/12/2007 | (3) = (1) + (2) | 1 324 207 557 |
+| CP consommés en 2007 sur engagements antérieurs à 2007 | (4) | 136 913 880 |
+| CP consommés en 2007 sur engagements 2007 | (5) | 761 619 761 |
+| Total des CP consommés en 2007 | (6) = (4) + (5) | 898 533 641 |
+| Solde des engagements non couverts par des paiements au 31/12/2007 | (7) = (3) - (6) | 425 673 916 |
+| AE reportées sur 2008 |  | 153 138 |
+| CP reportés sur 2008 |  | 184 598 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
@@ -4930,19 +4932,21 @@ Les dépenses hors personnel du programme 149 se sont élevées en 2007 à 284 8
 <!-- tableau id=p153-t174 pages=153 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 291 842 672 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2007 |  |  |  |  |  |
-|  | 4 228 289 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2007 (*) |  |  |  | en 2007 (**) |  |
-|  | 2 796 696 |  |  |  | 304 835 276 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE engagées en 2007 | Total des engagements réalisés au 31/12/2007 | CP consommés en 2007 sur engagements antérieurs à 2007 | CP consommés en 2007 sur engagements 2007 | Total des CP consommés en 2007 | Solde des engagements non couverts par des paiements au 31/12/2007 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 306 414 049 | 284 817 687 | 591 231 736 | 69 456 002 | 234 077 791 | 303 533 793 | 287 697 943 |
-|  | AE reportées sur 2008 |  |  |  | CP reportés sur 2008 |  |
-|  | 2 796 696 |  |  |  | 1 301 485 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2007 (**) |  | 291 842 672 |
+| AE non affectées au 31/12/2007 |  | 4 228 289 |
+| AE affectées non engagées au 31/12/2007 (*) |  | 2 796 696 |
+| CP ouverts en 2007 (**) |  | 304 835 276 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (1) | 306 414 049 |
+| AE engagées en 2007 | (2) | 284 817 687 |
+| Total des engagements réalisés au 31/12/2007 | (3) = (1) + (2) | 591 231 736 |
+| CP consommés en 2007 sur engagements antérieurs à 2007 | (4) | 69 456 002 |
+| CP consommés en 2007 sur engagements 2007 | (5) | 234 077 791 |
+| Total des CP consommés en 2007 | (6) = (4) + (5) | 303 533 793 |
+| Solde des engagements non couverts par des paiements au 31/12/2007 | (7) = (3) - (6) | 287 697 943 |
+| AE reportées sur 2008 |  | 2 796 696 |
+| CP reportés sur 2008 |  | 1 301 485 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS

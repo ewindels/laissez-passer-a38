@@ -4654,21 +4654,19 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p146-t173 pages=146 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 955 627 628 |  |  | 807 089 647 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 98 221 254 | 823 284 463 | 27 640 000 | 797 508 463 | 825 148 463 | 244 876 972 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 26 422 000 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 15 222 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 203 232 972 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 955 627 628 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 807 089 647 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 98 221 254 |
+| AE demandées pour 2010 | (4) | 823 284 463 |
+| CP demandés sur AE antérieures à 2010* | (5) | 27 640 000 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 797 508 463 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 825 148 463 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 244 876 972 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 26 422 000 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 15 222 000 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 203 232 972 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision de consommation de CP en 2010 sur AE engagées antérieurement s’élève à 27 M€, soit 3 % des CP demandés pour 2010. Ces CP se répartissent entre 23 M€ au titre des restes à payer en DRAC (environ 70 % des CP consommés chaque année sont consacrés à l'apurement des AE antérieures) et 4 M€ au titre des projets d’investissement engagés sur ce programme. L’augmentation du solde des engagements non couverts par des CP au 31/12/2010 s’explique par l'engagement prévu en 2010 de 140 M€ d'AE au titre du projet de la Philharmonie. Hors le projet d’engagement de 140 M€, le solde des engagements non couverts par des CP au 31/12/2010 serait de 105 M€, soit une augmentation de 7 M€ s'expliquant principalement par :
 <!-- /tableau -->
@@ -7229,21 +7227,19 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p231-t173 pages=231 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 872 267 982 |  |  | 856 620 433 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 153 688 083 | 862 414 316 | 10 453 374 | 832 696 279 | 843 149 653 | 188 600 295 |
-|  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 16 199 940 |
-|  |  |  |  |  | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 8 701 245 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 163 699 110 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2009 + reports 2008 vers 2009 | (1) | 872 267 982 |
+| CP LFI 2009+ reports 2008 vers 2009 | (2) | 856 620 433 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | (3) | 153 688 083 |
+| AE demandées pour 2010 | (4) | 862 414 316 |
+| CP demandés sur AE antérieures à 2010* | (5) | 10 453 374 |
+| CP demandés sur AE nouvelles en 2010 | (6) | 832 696 279 |
+| Total des CP demandés pour 2010 | (7) = (5) + (6) | 843 149 653 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2010 | (8) | 188 600 295 |
+| Estimation des CP 2011 sur engagements non couverts au 31/12/2010 | (9) | 16 199 940 |
+| Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 8 701 245 |
+| Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 163 699 110 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision de consommation de CP en 2010 sur AE engagées antérieurement s’élève à 10 M€, soit un peu plus de 1 % des CP demandés pour 2010. Ces CP se répartissent entre 7 M€ au titre des restes à payer en DRAC (environ 45 % des CP consommés chaque année sont consacrés à l'apurement des AE antérieures) et 3 M€ au titre des projets d’investissement engagés sur ce programme. L’augmentation du solde des engagements non couverts par des CP au 31/12/2010 s’explique en partie par l'engagement prévu en 2010 de 18,5 M€ d'AE pour les travaux d’extension et de restructuration de l’école nationale supérieure d’architecture de Strasbourg.
 <!-- /tableau -->

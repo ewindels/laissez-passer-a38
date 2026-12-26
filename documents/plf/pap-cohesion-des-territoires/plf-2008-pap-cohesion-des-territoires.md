@@ -637,21 +637,19 @@ Précisions méthodologiques : Indicateur nouveau Source des données : système
 <!-- tableau id=p030-t173 pages=30 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 397 591 610 |  |  | 390 582 945 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 1 132 938 336 | 385 000 000 | 230 000 000 | 0 | 230 000 000 | 1 294 842 543 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 429 630 007 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 500 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 365 212 536 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 397 591 610 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 390 582 945 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 1 132 938 336 |
+| AE demandées pour 2008 | (4) | 385 000 000 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 230 000 000 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 0 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 230 000 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 1 294 842 543 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 429 630 007 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 500 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 365 212 536 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Incidence des autorisations de programme engagées avant 2008 au titre du PNRU : Les AE ouvertes par l’État sur la période 2004–2007, au titre du programme de rénovation urbaine s’élèvent à 1.640 M€ : 465 M€ en 2004, 413 M€ en 2005, 365 M€ en 2006 et 397 M€ en 2007(LFI). Le montant total des crédits versés sur la même période est estimé à 560 M€ : 35 M€ en 2005, 172 M€ en 2006 et 353 M€ en 2007 (LFI). La dotation 2008 en autorisations d’engagement s’élève à 385 M€. Au regard de la dotation en crédits de paiement demandée pour 2008 (200 M€), 1.265 M€ de crédits de paiement resteront à mobiliser pour solder ces engagements. L’échéancier des crédits de paiement nécessaires au-delà de 2008 est indicatif. Il est à noter que les versements à l’ANRU effectués par l’État au titre des ressources extra-budgétaires (FRU, SACICAP…) n’entrent pas en compte dans ce calcul.
 <!-- /tableau -->
@@ -1597,21 +1595,19 @@ Les crédits gérés par l’État seront consacrés d’une part au financement
 <!-- tableau id=p066-t173 pages=66 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 753 244 285 |  |  | 814 039 864 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 140 250 694 | 760 230 000 | 39 000 000 | 755 230 000 | 794 230 000 | 51 200 694 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 46 200 694 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 5 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 0 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 753 244 285 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 814 039 864 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 140 250 694 |
+| AE demandées pour 2008 | (4) | 760 230 000 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 39 000 000 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 755 230 000 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 794 230 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 51 200 694 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 46 200 694 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 5 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 0 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Incidence des autorisations de programme engagées avant 2008 : le montant des engagements antérieurs à 2008 présentant un reste à liquider est estimé à 140,3 M€ au 31 décembre 2006, dont 134,2 M€ au titre d’opérations d’investissement antérieures. Les crédits de paiement mobilisés en 2007 et 2008 pour couvrir ces engagements sont estimés respectivement à 55,1 M€ (hors mise en œuvre de la fongibilité au plan local) et à 39 M€. Par conséquent, 46,2 M€ resteront à mobiliser en 2009. Les crédits de paiement à mobiliser en 2010 (5 M€) permettront de couvrir les nouveaux engagements 2008 au titre des travaux d’aménagement dans les quartiers.
 <!-- /tableau -->
@@ -4001,21 +3997,19 @@ PCS
 <!-- tableau id=p143-t173 pages=143 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 1 288 633 477 |  |  | 1 040 509 953 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
-| (3) | (4) | (5) | (6) | (7) = (5) + (6) | (8) |
-| › 2 544 466 876 | 1 552 420 000 | 843 285 000 | 314 885 000 | 1 158 170 000 | 2 963 165 000 |
-|  |  |  |  |  | Estimation des CP 2009 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (9) |
-|  |  |  |  |  | 850 000 000 |
-|  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 |
-|  |  |  |  |  | (10) |
-|  |  |  |  |  | 900 000 000 |
-|  |  |  |  |  | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** |
-|  |  |  |  |  | (11) = (8) - (9) - (10) |
-|  |  |  |  |  | 1 213 165 000 |
+|  |  |  |
+| --- | --- | --- |
+| AE LFI 2007 + reports 2006 vers 2007 | (1) | 1 288 633 477 |
+| CP LFI 2007 + reports 2006 vers 2007 | (2) | 1 040 509 953 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (3) | 2 544 466 876 |
+| AE demandées pour 2008 | (4) | 1 552 420 000 |
+| CP demandés sur AE antérieures à 2008 * | (5) | 843 285 000 |
+| CP demandés sur AE nouvelles en 2008 | (6) | 314 885 000 |
+| Total des CP demandés pour 2008 | (7) = (5) + (6) | 1 158 170 000 |
+| Prévision du solde des engagements non couverts par des CP au 31/12/2008 | (8) | 2 963 165 000 |
+| Estimation des CP 2009 sur engagements non couverts au 31/12/2008 | (9) | 850 000 000 |
+| Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 900 000 000 |
+| Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 1 213 165 000 |
 
 * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le total des AE qui seront engagées ou affectées et non soldées au 31 décembre 2008 est estimé à plus de 2,9 Md€. Cette somme correspond aux restes à payer sur engagements et ne doit pas être confondue avec la notion beaucoup plus restrictive de dette. L’existence de tels restes à payer est essentiellement due à l’échelonnement des paiements inhérent à la réalisation de travaux. Cet échelonnement a tendance à s’étaler dans le temps du fait de la complexité croissante des opérations (mobilisation du foncier, normes techniques…). L’échéancier des crédits de paiement nécessaires au-delà de 2008 repose à ce stade sur de simples estimations. L’estimation de ces restes à payer s’appuie, pour les années antérieures à 2006, sur les données issues de la comptabilité spéciale des investissements de l’État, et, pour les années 2006 et suivantes, sur les données extraites du système d’information interministériel INDIA. L’impact des 220 M€ de paiements en faveur des organismes de logement social en métropole mis en œuvre par la Caisse des dépôts et consignations en 2006 a été pris en compte dans cette projection, bien que les régularisations comptables qui s’ensuivent ne soient pas effectivement toutes achevées à ce jour.
 <!-- /tableau -->

@@ -519,17 +519,20 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- tableau id=p025-t173 pages=25 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 930 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2007 |  |  |  |  |  |
-|  | 159 056 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2007 (*) |  |  |  | CP ouverts en 2007 (**) |  |
-|  |  |  |  |  | 930 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE engagées en 2007 | Total des engagements réalisés au 31/12/2007 | CP consommés en 2007 sur engagements antérieurs à 2007 | CP consommés en 2007 sur engagements 2007 | Total des CP consommés en 2007 | Solde des engagements non couverts par des paiements au 31/12/2007 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 14 005 | 770 944 | 784 949 | 8 918 | 766 429 | 775 347 | 9 602 |
-|  | AE reportées sur 2008 |  |  |  | CP reportés sur 2008 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2007 (**) |  | 930 000 |
+| AE non affectées au 31/12/2007 |  | 159 056 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (1) | 14 005 |
+| AE affectées non engagées au 31/12/2007 (*) AE engagées en 2007 | (2) | 770 944 |
+| Total des engagements réalisés au 31/12/2007 | (3) = (1) + (2) | 784 949 |
+| CP consommés en 2007 sur engagements antérieurs à 2007 | (4) | 8 918 |
+| CP consommés en 2007 sur engagements 2007 | (5) | 766 429 |
+| Total des CP consommés en 2007 | (6) = (4) + (5) | 775 347 |
+| Solde des engagements non couverts par des paiements au 31/12/2007 | (7) = (3) - (6) | 9 602 |
+| CP ouverts en 2007 (**) |  | 930 000 |
+| AE reportées sur 2008 |  |  |
+| CP reportés sur 2008 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
@@ -811,18 +814,20 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 10 000 000 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2007 |  |  |  |  |  |
-|  | 900 000 |  |  |  |  |  |
-|  | AE affectées |  |  |  | CP ouverts |  |
-|  | non engagées au 31/12/2007 (*) |  |  |  | en 2007 (**) |  |
-|  |  |  |  |  | 10 000 000 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE engagées en 2007 | Total des engagements réalisés au 31/12/2007 | CP consommés en 2007 sur engagements antérieurs à 2007 | CP consommés en 2007 sur engagements 2007 | Total des CP consommés en 2007 | Solde des engagements non couverts par des paiements au 31/12/2007 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-|  | 9 100 000 | 9 100 000 | 0 | 9 100 000 | 9 100 000 | 0 |
-|  | AE reportées sur 2008 |  |  |  | CP reportés sur 2008 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2007 (**) |  | 10 000 000 |
+| AE non affectées au 31/12/2007 |  | 900 000 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | (1) |  |
+| AE affectées non engagées au 31/12/2007 (*) AE engagées en 2007 | (2) | 9 100 000 |
+| Total des engagements réalisés au 31/12/2007 | (3) = (1) + (2) | 9 100 000 |
+| CP consommés en 2007 sur engagements antérieurs à 2007 | (4) | 0 |
+| CP consommés en 2007 sur engagements 2007 | (5) | 9 100 000 |
+| Total des CP consommés en 2007 | (6) = (4) + (5) | 9 100 000 |
+| Solde des engagements non couverts par des paiements au 31/12/2007 | (7) = (3) - (6) | 0 |
+| CP ouverts en 2007 (**) |  | 10 000 000 |
+| AE reportées sur 2008 |  |  |
+| CP reportés sur 2008 |  |  |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.

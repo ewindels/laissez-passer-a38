@@ -1420,18 +1420,21 @@ Les crédits ouverts hors titre 2 en loi de finances initiale se sont vu appliqu
 <!-- tableau id=p049-t174 pages=49 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | 425 247 441 |  |  |  |  |  |
-|  | AE non affectées au 31/12/2008 |  |  |  |  |  |
-|  | 16 794 043 |  |  |  |  |  |
-|  | AE affectées non engagées au 31/12/2008 (*) |  |  |  | CP ouverts en 2008 (**) |  |
-|  | 18 178 555 |  |  |  | 407 128 667 |  |
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE engagées en 2008 | Total des engagements réalisés au 31/12/2008 | CP consommés en 2008 sur engagements antérieurs à 2008 | CP consommés en 2008 sur engagements 2008 | Total des CP consommés en 2008 | Solde des engagements non couverts par des paiements au 31/12/2008 |
-| (1) | (2) | (3) = (1) + (2) | (4) | (5) | (6) = (4) + (5) | (7) = (3) - (6) |
-| › 49 391 768 | 390 274 843 | 439 666 611 | 27 985 764 | 364 972 989 | 392 958 753 | 46 707 858 |
-|  | AE reportées sur 2009 |  |  |  | CP reportés sur 2009 |  |
-|  | 31 775 593 |  |  |  | 16 657 180 |  |
+|  |  |  |
+| --- | --- | --- |
+| AE ouvertes en 2008 (**) |  | 425 247 441 |
+| AE non affectées au 31/12/2008 |  | 16 794 043 |
+| AE affectées non engagées au 31/12/2008 (*) |  | 18 178 555 |
+| CP ouverts en 2008 (**) |  | 407 128 667 |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | (1) | 49 391 768 |
+| AE engagées en 2008 | (2) | 390 274 843 |
+| Total des engagements réalisés au 31/12/2008 | (3) = (1) + (2) | 439 666 611 |
+| CP consommés en 2008 sur engagements antérieurs à 2008 | (4) | 27 985 764 |
+| CP consommés en 2008 sur engagements 2008 | (5) | 364 972 989 |
+| Total des CP consommés en 2008 | (6) = (4) + (5) | 392 958 753 |
+| Solde des engagements non couverts par des paiements au 31/12/2008 | (7) = (3) - (6) | 46 707 858 |
+| AE reportées sur 2009 |  | 31 775 593 |
+| CP reportés sur 2009 |  | 16 657 180 |
 <!-- /tableau -->
 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires. ANALYSE DES RÉSULTATS
