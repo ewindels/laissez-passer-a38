@@ -1,16 +1,2 @@
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:decalage-comptable"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:exercice-anterieur"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:exercice-courant"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:exercice-precedent"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:hors-prelevement-a-la-source"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:pfo-pfu"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t119", "tag": "composante:plus-values-immobilieres"}
-{"controle": "hors-vocabulaire", "tableau": "p037-t170", "tag": "composante:autres"}
-{"controle": "hors-vocabulaire", "tableau": "p037-t170", "tag": "composante:transfert-a-l-afitf"}
-{"controle": "hors-vocabulaire", "tableau": "p037-t170", "tag": "composante:transfert-ile-de-france-mobilites-ex-stif"}
-{"controle": "hors-vocabulaire", "tableau": "p040-t366", "tag": "composante:compensation-cap"}
-{"controle": "hors-vocabulaire", "tableau": "p046-t119", "tag": "composante:autres-taxes"}
-{"controle": "hors-vocabulaire", "tableau": "p046-t119", "tag": "composante:taxe-interieure-sur-la-consommation-de-gaz-naturel"}
-{"controle": "hors-vocabulaire", "tableau": "p046-t119", "tag": "composante:taxe-interieure-sur-la-consommation-finale-d-electricite"}
 {"controle": "plusieurs-montants", "tableau": "p098-t213"}
 {"controle": "plusieurs-montants", "tableau": "p142-t159"}

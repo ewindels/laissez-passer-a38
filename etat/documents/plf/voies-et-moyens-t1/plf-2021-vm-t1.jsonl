@@ -1,12 +1,4 @@
-{"controle": "cellules-indiscernables", "tableau": "p014-t198"}
-{"controle": "cellules-indiscernables", "tableau": "p016-t201"}
-{"controle": "cellules-indiscernables", "tableau": "p024-t201"}
-{"controle": "cellules-indiscernables", "tableau": "p031-t215"}
-{"controle": "cellules-indiscernables", "tableau": "p043-t215"}
-{"controle": "cellules-indiscernables", "tableau": "p047-t201"}
 {"controle": "chevron-seul", "tableau": "p149-t114"}
-{"controle": "contradiction", "tableaux": ["plf-2021-vm-t1#p014-t198", "plf-2021-vm-t1#p016-t201", "plf-2021-vm-t1#p024-t201", "plf-2021-vm-t1#p031-t215", "plf-2021-vm-t1#p043-t215", "plf-2021-vm-t1#p047-t201"]}
-{"controle": "contradiction", "tableaux": ["plf-2021-vm-t1#p014-t198", "plf-2021-vm-t1#p031-t215"]}
 {"controle": "en-tete-repete", "tableau": "p074-t146"}
 {"controle": "en-tete-repete", "tableau": "p075-t115"}
 {"controle": "en-tete-repete", "tableau": "p075-t247"}
@@ -17,39 +9,6 @@
 {"controle": "en-tete-repete", "tableau": "p168-t118"}
 {"controle": "en-tete-repete", "tableau": "p170-t118"}
 {"controle": "en-tete-repete", "tableau": "p172-t118"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:1-impot-sur-le-revenu"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:1-prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:2-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:2-prelevement-sur-les-recettes-de-l-etat-au-profit-de-l-union-europeenne"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:3-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:3ter-contribution-de-la-caisse-des-depots-et-consignations-representative-de-l-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:4-taxe-interiere-de-consommation-sur-les-produits-energetiques"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:5-taxe-interieure-de-consommation-sur-les-produits-energetiques"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:a-recettes-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:d-recettes-non-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:e-prelevements-sur-les-recettes-de-l-etat"}
-{"controle": "hors-vocabulaire", "tableau": "p014-t198", "tag": "composante:f-fonds-de-concours-et-attributions-de-produits"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:decalage-comptable"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:exercice-anterieur"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:exercice-courant"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:exercice-precedent"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:hors-prelevement-a-la-source"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:pfo-pfu"}
-{"controle": "hors-vocabulaire", "tableau": "p020-t341", "tag": "composante:plus-values-immobilieres"}
-{"controle": "hors-vocabulaire", "tableau": "p023-t215", "tag": "composante:autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p032-t215", "tag": "composante:contribution-de-la-caisse-des-depots-et-consignations-representative-de-l-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p033-t201", "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p051-t215", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p058-t408", "tag": "composante:autres-taxes"}
-{"controle": "hors-vocabulaire", "tableau": "p058-t408", "tag": "composante:taxe-interieure-sur-la-consommation-de-charbon"}
-{"controle": "hors-vocabulaire", "tableau": "p058-t408", "tag": "composante:taxe-interieure-sur-la-consommation-de-gaz-naturel"}
-{"controle": "hors-vocabulaire", "tableau": "p058-t408", "tag": "composante:taxe-interieure-sur-la-consommation-finale-d-electricite"}
-{"controle": "hors-vocabulaire", "tableau": "p058-t408", "tag": "composante:total-autres-taxes-interieures"}
 {"controle": "montant-en-double", "tableau": "p158-t118"}
 {"controle": "montant-en-double", "tableau": "p166-t118"}
 {"controle": "plusieurs-montants", "tableau": "p159-t118"}

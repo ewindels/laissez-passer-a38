@@ -1,30 +1,6 @@
-{"controle": "cellules-indiscernables", "tableau": "p015-t198"}
-{"controle": "cellules-indiscernables", "tableau": "p017-t198"}
-{"controle": "cellules-indiscernables", "tableau": "p026-t198"}
-{"controle": "cellules-indiscernables", "tableau": "p038-t198"}
 {"controle": "chevron-seul", "tableau": "p013-t125"}
 {"controle": "chevron-seul", "tableau": "p014-t188"}
 {"controle": "chevron-seul", "tableau": "p057-t157"}
 {"controle": "en-tete-repete", "tableau": "p152-t512"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:1-impot-sur-le-revenu"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:2-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:3-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:3-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:5-taxe-interieure-sur-les-produits-petroliers"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:a-recettes-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:d-recettes-non-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:dont-ppe"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:e-prelevements-sur-les-recettes-de-l-etat"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:f-fonds-de-concours-et-recettes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t198", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
-{"controle": "hors-vocabulaire", "tableau": "p024-t198", "tag": "composante:autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p033-t198", "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p036-t198", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
-{"controle": "hors-vocabulaire", "tableau": "p040-t212", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
 {"controle": "nombres-isoles", "page": 32}
 {"controle": "nombres-isoles", "page": 39}

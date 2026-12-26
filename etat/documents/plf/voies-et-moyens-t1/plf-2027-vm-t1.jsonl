@@ -1,13 +1,1 @@
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:decalage-comptable"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:exercice-anterieur"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:exercice-courant"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:exercice-precedent"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:hors-prelevement-a-la-source"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:pfo-pfu"}
-{"controle": "hors-vocabulaire", "tableau": "p018-t113", "tag": "composante:plus-values-immobilieres"}
-{"controle": "hors-vocabulaire", "tableau": "p035-t113", "tag": "composante:fraction-zni--fraction-cspe--autres"}
-{"controle": "hors-vocabulaire", "tableau": "p035-t113", "tag": "composante:transfert-a-l-afitf"}
-{"controle": "hors-vocabulaire", "tableau": "p036-t258", "tag": "composante:transferts-zni-et-cea"}
-{"controle": "hors-vocabulaire", "tableau": "p037-t338", "tag": "composante:autres-transferts-zni-cas-face-cea"}
-{"controle": "hors-vocabulaire", "tableau": "p041-t129", "tag": "composante:compensation-audiovisuel-public"}
 {"controle": "plusieurs-montants", "tableau": "p088-t197"}

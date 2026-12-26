@@ -1,9 +1,5 @@
 {"controle": "chevron-seul", "tableau": "p067-t183"}
 {"controle": "chevron-seul", "tableau": "p122-t658"}
-{"controle": "contradiction", "tableaux": ["plf-2027-pap-justice#p018-t193", "plf-2027-pap-justice#p285-t267", "plf-2027-pap-justice#p288-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2027-pap-justice#p018-t193", "plf-2027-pap-justice#p285-t398", "plf-2027-pap-justice#p288-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2027-pap-justice#p285-t267", "plf-2027-pap-justice#p288-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2027-pap-justice#p285-t398", "plf-2027-pap-justice#p288-t254"]}
 {"controle": "en-tete-repete", "tableau": "p054-t676"}
 {"controle": "en-tete-repete", "tableau": "p108-t512"}
 {"controle": "en-tete-repete", "tableau": "p159-t306"}
@@ -12,4 +8,3 @@
 {"controle": "en-tete-repete", "tableau": "p162-t295"}
 {"controle": "en-tete-repete", "tableau": "p224-t246"}
 {"controle": "en-tete-repete", "tableau": "p290-t411"}
-{"controle": "somme-des-actions", "tableau": "p018-t193"}

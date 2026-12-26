@@ -1,6 +1,4 @@
 {"controle": "chevron-seul", "tableau": "p178-t314"}
-{"controle": "contradiction", "tableaux": ["plf-2025-pap-securites#p013-t239", "plf-2025-pap-securites#p038-t266", "plf-2025-pap-securites#p043-t254"]}
-{"controle": "contradiction", "tableaux": ["plf-2025-pap-securites#p013-t239", "plf-2025-pap-securites#p039-t310", "plf-2025-pap-securites#p043-t254"]}
 {"controle": "en-tete-repete", "tableau": "p111-t220"}
 {"controle": "en-tete-repete", "tableau": "p171-t119"}
 {"controle": "plusieurs-montants", "tableau": "p013-t239"}

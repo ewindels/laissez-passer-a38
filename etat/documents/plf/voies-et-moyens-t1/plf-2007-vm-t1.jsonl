@@ -1,4 +1,3 @@
-{"controle": "cellules-indiscernables", "tableau": "p009-t114"}
 {"controle": "chevron-seul", "tableau": "p010-t114"}
 {"controle": "en-tete-repete", "tableau": "p016-t122"}
 {"controle": "en-tete-repete", "tableau": "p036-t122"}
@@ -12,24 +11,6 @@
 {"controle": "en-tete-repete", "tableau": "p090-t122"}
 {"controle": "en-tete-repete", "tableau": "p098-t121"}
 {"controle": "en-tete-repete", "tableau": "p117-t084"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:1-impot-sur-le-revenu"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:1-prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-locales"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:2-prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:3-impot-sur-les-societes-et-csb"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:5-taxe-interieure-sur-les-produits-petroliers"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:a-recettes-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:b-recettes-non-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:c-prelevements-sur-les-recettes-de-l-etat"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:d-fonds-de-concours-et-recettes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:remboursements-de-tva"}
-{"controle": "hors-vocabulaire", "tableau": "p009-t114", "tag": "composante:restitutions-d-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p028-t122", "tag": "composante:impot-sur-les-societes-et-contribution-sociale-sur-les-benefices-des-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p036-t122", "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p046-t104", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
 {"controle": "montant-en-double", "tableau": "p016-t122"}
 {"controle": "montant-en-double", "tableau": "p026-t122"}
 {"controle": "montant-en-double", "tableau": "p040-t122"}

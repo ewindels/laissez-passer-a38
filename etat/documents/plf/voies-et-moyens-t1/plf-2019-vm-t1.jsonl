@@ -1,77 +1,7 @@
 {"controle": "caractere-prive", "page": 66}
-{"controle": "cellules-indiscernables", "tableau": "p015-t200"}
-{"controle": "cellules-indiscernables", "tableau": "p017-t188"}
-{"controle": "cellules-indiscernables", "tableau": "p027-t188"}
-{"controle": "cellules-indiscernables", "tableau": "p030-t500"}
-{"controle": "cellules-indiscernables", "tableau": "p036-t188"}
-{"controle": "cellules-indiscernables", "tableau": "p037-t201"}
-{"controle": "cellules-indiscernables", "tableau": "p040-t188"}
 {"controle": "chevron-seul", "tableau": "p014-t193"}
 {"controle": "chevron-seul", "tableau": "p025-t361"}
-{"controle": "contradiction", "tableaux": ["plf-2019-vm-t1#p017-t188", "plf-2019-vm-t1#p027-t188", "plf-2019-vm-t1#p036-t188", "plf-2019-vm-t1#p040-t188"]}
-{"controle": "contradiction", "tableaux": ["plf-2019-vm-t1#p056-t537", "plf-2019-vm-t1#p057-t312"]}
 {"controle": "en-tete-repete", "tableau": "p191-t234"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:1-impot-sur-le-revenu"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:2-autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:2-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:3-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:3-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:3bis-contribution-sociale-sur-les-benefices"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:4-autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:5-taxe-interieure-de-consommation-sur-les-produits-energetiques"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:6-taxe-sur-la-valeur-ajoutee"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:7-enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:a-recettes-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:d-recettes-non-fiscales"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:e-prelevements-sur-les-recettes-de-l-etat"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:f-fonds-de-concours-et-recettes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:prelevement-sur-les-recettes-de-l-etat-au-profit-de-l-union-europeenne"}
-{"controle": "hors-vocabulaire", "tableau": "p015-t200", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-collectivites-territoriales"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t203", "tag": "composante:exercice-anterieur"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t203", "tag": "composante:exercice-courant"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t203", "tag": "composante:exercice-precedent"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t203", "tag": "composante:pfo-pfu"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t203", "tag": "composante:plus-values-immobilieres"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:acomptes"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:contribution-exceptionnelle"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:contribution-sur-les-revenus-locatifs"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:gestion-des-recouvrements"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:mecanique-de-l-impot"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:penalites-et-autres"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:politiques-publiques"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:recouvrements-sur-titre"}
-{"controle": "hors-vocabulaire", "tableau": "p038-t626", "tag": "composante:transfert-a-l-afitf"}
-{"controle": "hors-vocabulaire", "tableau": "p038-t626", "tag": "composante:transfert-au-cas-transition-energetique"}
-{"controle": "hors-vocabulaire", "tableau": "p042-t526", "tag": "composante:transfert-aux-regions"}
-{"controle": "hors-vocabulaire", "tableau": "p044-t188", "tag": "composante:autres-impots-directs-percus-par-voie-d-emission-de-roles"}
-{"controle": "hors-vocabulaire", "tableau": "p045-t188", "tag": "composante:autres-impots-directs-et-taxes-assimilees"}
-{"controle": "hors-vocabulaire", "tableau": "p053-t358", "tag": "composante:contribution-additionnelle-a-l-impot-sur-les-societes-sur-les-montants-de-dividendes-distribues"}
-{"controle": "hors-vocabulaire", "tableau": "p053-t358", "tag": "composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses"}
-{"controle": "hors-vocabulaire", "tableau": "p053-t358", "tag": "composante:taxe-due-par-les-operateurs-de-communications-electroniques"}
-{"controle": "hors-vocabulaire", "tableau": "p053-t358", "tag": "composante:taxe-sur-les-risques-systemiques-payee-par-les-banques"}
-{"controle": "hors-vocabulaire", "tableau": "p054-t201", "tag": "composante:enregistrement-timbre-autres-contributions-et-taxes-indirectes"}
-{"controle": "hors-vocabulaire", "tableau": "p056-t537", "tag": "composante:donations-hors-stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p056-t537", "tag": "composante:retard-de-comptabilisation"}
-{"controle": "hors-vocabulaire", "tableau": "p056-t537", "tag": "composante:stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p057-t312", "tag": "composante:retard-de-comptabilisation"}
-{"controle": "hors-vocabulaire", "tableau": "p057-t312", "tag": "composante:stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p057-t312", "tag": "composante:successions-hors-stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p060-t420", "tag": "composante:autres"}
-{"controle": "hors-vocabulaire", "tableau": "p060-t420", "tag": "composante:taxe-interieure-de-consommation-sur-le-charbon-ticc"}
-{"controle": "hors-vocabulaire", "tableau": "p060-t420", "tag": "composante:taxe-interieure-de-consommation-sur-le-gaz-naturel-ticgn"}
-{"controle": "hors-vocabulaire", "tableau": "p060-t420", "tag": "composante:taxe-interieure-sur-la-consommation-finale-d-electricite-ticfe"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:agence-francaise-pour-le-developpement-afd"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:effet-de-l-evolution-spontanee"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:etat-ligne-1797"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:fonds-de-solidarite-pour-le-developpement-fsd"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:taxe-sur-les-transactions-financieres"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:3-dividendes"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:contentieux-fiscaux-de-serie"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:de-ruyter"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:messer-cspe"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:steria"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:total"}
 {"controle": "montant-en-double", "tableau": "p129-t178"}
 {"controle": "plusieurs-montants", "tableau": "p140-t151"}
 {"controle": "plusieurs-montants", "tableau": "p143-t155"}
