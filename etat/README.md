@@ -29,7 +29,7 @@ resserre le détecteur, et sa *pull request* montre les anomalies qu'il perd.
 | --- | --- | --- |
 | `hors-vocabulaire` | un tag de sens dont la clé ou la valeur n'est pas dans le vocabulaire (atelier ou vocabulaire) | exacte par construction |
 | `cellules-indiscernables` | deux cellules d'un même tableau ont les mêmes tags de sens : un tag manque (atelier) | exacte par construction |
-| `contradiction` | la même valeur (mêmes tags de sens), imprimée dans deux tableaux, n'a pas la même valeur à l'arrondi imprimé près : un défaut d'extraction, une erreur de la source ou un tag faux | à mesurer |
+| `contradiction` | la même valeur (mêmes tags de sens), imprimée dans deux tableaux, n'a pas la même valeur à l'arrondi imprimé près : un défaut d'extraction (le document), une erreur de la source ou un tag faux (l'atelier) | 50 sur 50 (26 décembre 2026) : 10 défauts du texte (montants collés, étiquettes interverties), 40 tags faux ou manquants de l'atelier |
 | `somme-des-actions` | dans un tableau, le total d'un programme n'est pas la somme de ses actions (le texte du document) | 50 sur 50 (26 décembre 2026) : rangées coupées, montants collés, étiquettes interverties |
 
 Écarté : le contrôle des totaux de l'atelier, qui devine les termes d'un total d'après la mise en page. Sur tout
