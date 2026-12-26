@@ -1,0 +1,715 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p009-t239	0	2	136189146022		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	0	5	136189146022		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	1	2	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	1	5	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	2	2	103358158375		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	2	5	103358158375		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	3	2	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	3	5	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	4	2	11382168515		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p009-t239	4	5	11382168515		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p009-t239	5	2	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p009-t239	5	5	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p009-t239	6	2	79326599860		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p009-t239	6	5	79326599860		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p009-t239	7	2	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p009-t239	7	5	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p009-t239	8	2	390000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p009-t239	8	5	390000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p009-t239	9	2	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p009-t239	9	5	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p009-t239	10	2	200000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p009-t239	10	5	200000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p009-t239	11	2	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p009-t239	11	5	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p009-t239	12	2	11949000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p009-t239	12	5	11949000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p009-t239	13	2	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p009-t239	13	5	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p009-t239	14	2	500000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p009-t239	14	5	500000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p009-t239	15	2	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p009-t239	15	5	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p009-t239	16	2	17803815042		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	16	5	17803815042		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	17	2	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	17	5	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	18	2	2103000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p009-t239	18	5	2103000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p009-t239	19	2	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p009-t239	19	5	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p009-t239	20	2	6337938267		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p009-t239	20	5	6337938267		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p009-t239	21	2	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p009-t239	21	5	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p009-t239	22	2	1989754450		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p009-t239	22	5	1989754450		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p009-t239	23	2	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p009-t239	23	5	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p009-t239	24	2	15000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p009-t239	24	5	15000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p009-t239	25	2	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p009-t239	25	5	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p009-t239	26	2	5370000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p009-t239	26	5	5370000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p009-t239	27	2	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p009-t239	27	5	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p009-t239	28	2	100000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p009-t239	28	5	100000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p009-t239	29	2	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p009-t239	29	5	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p009-t239	30	2	1888122325		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p009-t239	30	5	1888122325		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p009-t239	31	2	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p009-t239	31	5	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p009-t239	32	2	15027172605		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	32	5	15027172605		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	33	2	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	33	5	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p009-t239	34	2	2300000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p009-t239	34	5	2300000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p009-t239	35	2	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p009-t239	35	5	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p009-t239	36	2	1524423588		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p009-t239	36	5	1524423588		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p009-t239	37	2	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p009-t239	37	5	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p009-t239	38	2	2982719649		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p009-t239	38	5	2982719649		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p009-t239	39	2	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p009-t239	39	5	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p009-t239	40	2	4126229999		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p009-t239	40	5	4126229999		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p009-t239	41	2	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p009-t239	41	5	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p009-t239	42	2	680000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p009-t239	42	5	680000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p009-t239	43	2	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p009-t239	43	5	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p009-t239	44	2	715757000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p009-t239	44	5	715757000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p009-t239	45	2	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p009-t239	45	5	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p009-t239	46	2	1968042369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p009-t239	46	5	1968042369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p009-t239	47	2	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p009-t239	47	5	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p009-t239	48	2	630000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p009-t239	48	5	630000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p009-t239	49	2	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p009-t239	49	5	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p009-t239	50	2	100000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p009-t239	50	5	100000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p009-t239	51	2	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p009-t239	51	5	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p009-t239	52	2	4291000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	52	5	4291000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	53	2	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	53	5	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	54	2	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	54	5	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	55	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	55	5	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	56	2	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 unite:euro
+p009-t239	56	5	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 unite:euro
+p009-t239	57	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 unite:euro
+p009-t239	57	5	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 unite:euro
+p009-t239	58	2	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	58	5	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	59	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	59	5	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	60	2	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 unite:euro
+p009-t239	60	5	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 unite:euro
+p009-t239	61	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 unite:euro
+p009-t239	61	5	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 unite:euro
+p009-t239	62	2	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	62	5	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	63	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	63	5	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	64	2	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 unite:euro
+p009-t239	64	5	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 unite:euro
+p009-t239	65	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 unite:euro
+p009-t239	65	5	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 unite:euro
+p009-t239	66	2	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	66	5	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	67	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	67	5	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p009-t239	68	2	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 unite:euro
+p009-t239	68	5	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 unite:euro
+p009-t239	69	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 unite:euro
+p009-t239	69	5	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 unite:euro
+p009-t239	70	2	140480146022		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements unite:euro
+p009-t239	70	5	140480146022		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements unite:euro
+p009-t239	71	2	147140795835		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements unite:euro
+p009-t239	71	5	147140795835		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements unite:euro
+p020-t224	0	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	0	3	103358158375		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	0	4	103358158375		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	1	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	1	3	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	1	4	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	2	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t3 unite:euro
+p020-t224	2	3	11382168515		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t6 unite:euro
+p020-t224	2	4	11382168515		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p020-t224	3	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t3 unite:euro
+p020-t224	3	3	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t6 unite:euro
+p020-t224	3	4	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p020-t224	4	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t3 unite:euro
+p020-t224	4	3	79326599860		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t6 unite:euro
+p020-t224	4	4	79326599860		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p020-t224	5	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t3 unite:euro
+p020-t224	5	3	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t6 unite:euro
+p020-t224	5	4	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p020-t224	6	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t3 unite:euro
+p020-t224	6	3	390000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t6 unite:euro
+p020-t224	6	4	390000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p020-t224	7	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t3 unite:euro
+p020-t224	7	3	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t6 unite:euro
+p020-t224	7	4	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p020-t224	8	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t3 unite:euro
+p020-t224	8	3	200000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t6 unite:euro
+p020-t224	8	4	200000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p020-t224	9	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t3 unite:euro
+p020-t224	9	3	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t6 unite:euro
+p020-t224	9	4	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p020-t224	10	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t3 unite:euro
+p020-t224	10	3	11949000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t6 unite:euro
+p020-t224	10	4	11949000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p020-t224	11	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t3 unite:euro
+p020-t224	11	3	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t6 unite:euro
+p020-t224	11	4	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p020-t224	12	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t3 unite:euro
+p020-t224	12	3	500000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t6 unite:euro
+p020-t224	12	4	500000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p020-t224	13	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t3 unite:euro
+p020-t224	13	3	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t6 unite:euro
+p020-t224	13	4	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p020-t224	14	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	14	3	17803815042		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	14	4	17803815042		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	15	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	15	3	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	15	4	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	16	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t3 unite:euro
+p020-t224	16	3	2103000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t6 unite:euro
+p020-t224	16	4	2103000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p020-t224	17	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t3 unite:euro
+p020-t224	17	3	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t6 unite:euro
+p020-t224	17	4	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p020-t224	18	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t3 unite:euro
+p020-t224	18	3	6337938267		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t6 unite:euro
+p020-t224	18	4	6337938267		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p020-t224	19	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t3 unite:euro
+p020-t224	19	3	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t6 unite:euro
+p020-t224	19	4	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p020-t224	20	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t3 unite:euro
+p020-t224	20	3	1989754450		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t6 unite:euro
+p020-t224	20	4	1989754450		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p020-t224	21	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t3 unite:euro
+p020-t224	21	3	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t6 unite:euro
+p020-t224	21	4	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p020-t224	22	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t3 unite:euro
+p020-t224	22	3	15000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t6 unite:euro
+p020-t224	22	4	15000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p020-t224	23	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t3 unite:euro
+p020-t224	23	3	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t6 unite:euro
+p020-t224	23	4	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p020-t224	24	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t3 unite:euro
+p020-t224	24	3	5370000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t6 unite:euro
+p020-t224	24	4	5370000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p020-t224	25	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t3 unite:euro
+p020-t224	25	3	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t6 unite:euro
+p020-t224	25	4	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p020-t224	26	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t3 unite:euro
+p020-t224	26	3	100000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t6 unite:euro
+p020-t224	26	4	100000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p020-t224	27	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t3 unite:euro
+p020-t224	27	3	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t6 unite:euro
+p020-t224	27	4	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p020-t224	28	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t3 unite:euro
+p020-t224	28	3	1888122325		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t6 unite:euro
+p020-t224	28	4	1888122325		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p020-t224	29	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t3 unite:euro
+p020-t224	29	3	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t6 unite:euro
+p020-t224	29	4	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p020-t224	30	2	3313799369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	30	3	11713373236		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	30	4	15027172605		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	31	2	3657999724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	31	3	10080513920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	31	4	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	32	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t3 unite:euro
+p020-t224	32	3	2300000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t6 unite:euro
+p020-t224	32	4	2300000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p020-t224	33	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t3 unite:euro
+p020-t224	33	3	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t6 unite:euro
+p020-t224	33	4	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p020-t224	34	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t3 unite:euro
+p020-t224	34	3	1524423588		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t6 unite:euro
+p020-t224	34	4	1524423588		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p020-t224	35	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t3 unite:euro
+p020-t224	35	3	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t6 unite:euro
+p020-t224	35	4	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p020-t224	36	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t3 unite:euro
+p020-t224	36	3	2982719649		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t6 unite:euro
+p020-t224	36	4	2982719649		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p020-t224	37	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t3 unite:euro
+p020-t224	37	3	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t6 unite:euro
+p020-t224	37	4	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p020-t224	38	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t3 unite:euro
+p020-t224	38	3	4126229999		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t6 unite:euro
+p020-t224	38	4	4126229999		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p020-t224	39	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t3 unite:euro
+p020-t224	39	3	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t6 unite:euro
+p020-t224	39	4	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p020-t224	40	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t3 unite:euro
+p020-t224	40	3	680000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t6 unite:euro
+p020-t224	40	4	680000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p020-t224	41	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t3 unite:euro
+p020-t224	41	3	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t6 unite:euro
+p020-t224	41	4	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p020-t224	42	2	715757000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t3 unite:euro
+p020-t224	42	3	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t6 unite:euro
+p020-t224	42	4	715757000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p020-t224	43	2	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t3 unite:euro
+p020-t224	43	3	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t6 unite:euro
+p020-t224	43	4	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p020-t224	44	2	1968042369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t3 unite:euro
+p020-t224	44	3	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t6 unite:euro
+p020-t224	44	4	1968042369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p020-t224	45	2	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t3 unite:euro
+p020-t224	45	3	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t6 unite:euro
+p020-t224	45	4	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p020-t224	46	2	630000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t3 unite:euro
+p020-t224	46	3	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t6 unite:euro
+p020-t224	46	4	630000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p020-t224	47	2	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t3 unite:euro
+p020-t224	47	3	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t6 unite:euro
+p020-t224	47	4	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p020-t224	48	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t3 unite:euro
+p020-t224	48	3	100000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t6 unite:euro
+p020-t224	48	4	100000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p020-t224	49	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t3 unite:euro
+p020-t224	49	3	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t6 unite:euro
+p020-t224	49	4	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p020-t224	50	2	3313799369		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	50	3	132875346653		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	50	4	136189146022		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	51	2	3657999724		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p020-t224	51	3	139083971120		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p020-t224	51	4	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	0	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	0	3	103358158375		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	0	4	103358158375		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	1	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	1	3	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	1	4	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	2	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t3 unite:euro
+p021-t245	2	3	11382168515		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t6 unite:euro
+p021-t245	2	4	11382168515		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p021-t245	3	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t3 unite:euro
+p021-t245	3	3	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t6 unite:euro
+p021-t245	3	4	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p021-t245	4	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t3 unite:euro
+p021-t245	4	3	79326599860		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t6 unite:euro
+p021-t245	4	4	79326599860		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p021-t245	5	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t3 unite:euro
+p021-t245	5	3	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t6 unite:euro
+p021-t245	5	4	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p021-t245	6	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t3 unite:euro
+p021-t245	6	3	390000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t6 unite:euro
+p021-t245	6	4	390000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p021-t245	7	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t3 unite:euro
+p021-t245	7	3	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t6 unite:euro
+p021-t245	7	4	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p021-t245	8	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t3 unite:euro
+p021-t245	8	3	200000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t6 unite:euro
+p021-t245	8	4	200000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p021-t245	9	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t3 unite:euro
+p021-t245	9	3	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t6 unite:euro
+p021-t245	9	4	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p021-t245	10	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t3 unite:euro
+p021-t245	10	3	11949000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t6 unite:euro
+p021-t245	10	4	11949000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p021-t245	11	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t3 unite:euro
+p021-t245	11	3	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t6 unite:euro
+p021-t245	11	4	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p021-t245	12	2	0		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t3 unite:euro
+p021-t245	12	3	500000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t6 unite:euro
+p021-t245	12	4	500000000		action:p200-11 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p021-t245	13	2	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t3 unite:euro
+p021-t245	13	3	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t6 unite:euro
+p021-t245	13	4	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p021-t245	14	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	14	3	17803815042		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	14	4	17803815042		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	15	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	15	3	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	15	4	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	16	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t3 unite:euro
+p021-t245	16	3	2103000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t6 unite:euro
+p021-t245	16	4	2103000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p021-t245	17	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t3 unite:euro
+p021-t245	17	3	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t6 unite:euro
+p021-t245	17	4	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p021-t245	18	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t3 unite:euro
+p021-t245	18	3	6337938267		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t6 unite:euro
+p021-t245	18	4	6337938267		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p021-t245	19	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t3 unite:euro
+p021-t245	19	3	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t6 unite:euro
+p021-t245	19	4	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p021-t245	20	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t3 unite:euro
+p021-t245	20	3	1989754450		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t6 unite:euro
+p021-t245	20	4	1989754450		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p021-t245	21	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t3 unite:euro
+p021-t245	21	3	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t6 unite:euro
+p021-t245	21	4	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p021-t245	22	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t3 unite:euro
+p021-t245	22	3	15000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t6 unite:euro
+p021-t245	22	4	15000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p021-t245	23	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t3 unite:euro
+p021-t245	23	3	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t6 unite:euro
+p021-t245	23	4	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p021-t245	24	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t3 unite:euro
+p021-t245	24	3	5370000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t6 unite:euro
+p021-t245	24	4	5370000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p021-t245	25	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t3 unite:euro
+p021-t245	25	3	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t6 unite:euro
+p021-t245	25	4	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p021-t245	26	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t3 unite:euro
+p021-t245	26	3	100000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t6 unite:euro
+p021-t245	26	4	100000000		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p021-t245	27	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t3 unite:euro
+p021-t245	27	3	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t6 unite:euro
+p021-t245	27	4	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p021-t245	28	2	0		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t3 unite:euro
+p021-t245	28	3	1888122325		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t6 unite:euro
+p021-t245	28	4	1888122325		action:p200-12 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p021-t245	29	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t3 unite:euro
+p021-t245	29	3	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t6 unite:euro
+p021-t245	29	4	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p021-t245	30	2	3313799369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	30	3	11713373236		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	30	4	15027172605		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	31	2	3657999724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	31	3	10080513920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	31	4	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	32	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t3 unite:euro
+p021-t245	32	3	2300000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t6 unite:euro
+p021-t245	32	4	2300000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p021-t245	33	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t3 unite:euro
+p021-t245	33	3	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t6 unite:euro
+p021-t245	33	4	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p021-t245	34	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t3 unite:euro
+p021-t245	34	3	1524423588		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t6 unite:euro
+p021-t245	34	4	1524423588		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p021-t245	35	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t3 unite:euro
+p021-t245	35	3	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t6 unite:euro
+p021-t245	35	4	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p021-t245	36	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t3 unite:euro
+p021-t245	36	3	2982719649		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t6 unite:euro
+p021-t245	36	4	2982719649		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p021-t245	37	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t3 unite:euro
+p021-t245	37	3	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t6 unite:euro
+p021-t245	37	4	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p021-t245	38	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t3 unite:euro
+p021-t245	38	3	4126229999		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t6 unite:euro
+p021-t245	38	4	4126229999		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p021-t245	39	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t3 unite:euro
+p021-t245	39	3	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t6 unite:euro
+p021-t245	39	4	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p021-t245	40	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t3 unite:euro
+p021-t245	40	3	680000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t6 unite:euro
+p021-t245	40	4	680000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p021-t245	41	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t3 unite:euro
+p021-t245	41	3	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t6 unite:euro
+p021-t245	41	4	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p021-t245	42	2	715757000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t3 unite:euro
+p021-t245	42	3	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t6 unite:euro
+p021-t245	42	4	715757000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p021-t245	43	2	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t3 unite:euro
+p021-t245	43	3	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t6 unite:euro
+p021-t245	43	4	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p021-t245	44	2	1968042369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t3 unite:euro
+p021-t245	44	3	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t6 unite:euro
+p021-t245	44	4	1968042369		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p021-t245	45	2	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t3 unite:euro
+p021-t245	45	3	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t6 unite:euro
+p021-t245	45	4	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p021-t245	46	2	630000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t3 unite:euro
+p021-t245	46	3	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t6 unite:euro
+p021-t245	46	4	630000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p021-t245	47	2	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t3 unite:euro
+p021-t245	47	3	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t6 unite:euro
+p021-t245	47	4	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p021-t245	48	2	0		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t3 unite:euro
+p021-t245	48	3	100000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t6 unite:euro
+p021-t245	48	4	100000000		action:p200-13 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p021-t245	49	2	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t3 unite:euro
+p021-t245	49	3	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t6 unite:euro
+p021-t245	49	4	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p021-t245	50	2	3313799369		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	50	3	132875346653		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	50	4	136189146022		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	51	2	3657999724		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t3 unite:euro
+p021-t245	51	3	139083971120		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t6 unite:euro
+p021-t245	51	4	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	0	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	0	2	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	0	3	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	0	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	0	5	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	0	6	110182426821		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	1	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t2 unite:euro
+p024-t254	1	2	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:hors-t2 unite:euro
+p024-t254	1	3	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p024-t254	1	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:t2 unite:euro
+p024-t254	1	5	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 titre:hors-t2 unite:euro
+p024-t254	1	6	15521112282		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-01 unite:euro
+p024-t254	2	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t2 unite:euro
+p024-t254	2	2	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:hors-t2 unite:euro
+p024-t254	2	3	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p024-t254	2	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:t2 unite:euro
+p024-t254	2	5	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 titre:hors-t2 unite:euro
+p024-t254	2	6	80315198081		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-02 unite:euro
+p024-t254	3	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t2 unite:euro
+p024-t254	3	2	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:hors-t2 unite:euro
+p024-t254	3	3	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p024-t254	3	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:t2 unite:euro
+p024-t254	3	5	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 titre:hors-t2 unite:euro
+p024-t254	3	6	116458		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-03 unite:euro
+p024-t254	4	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t2 unite:euro
+p024-t254	4	2	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:hors-t2 unite:euro
+p024-t254	4	3	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p024-t254	4	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:t2 unite:euro
+p024-t254	4	5	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 titre:hors-t2 unite:euro
+p024-t254	4	6	523000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-04 unite:euro
+p024-t254	5	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t2 unite:euro
+p024-t254	5	2	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:hors-t2 unite:euro
+p024-t254	5	3	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p024-t254	5	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:t2 unite:euro
+p024-t254	5	5	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 titre:hors-t2 unite:euro
+p024-t254	5	6	13323000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-05 unite:euro
+p024-t254	6	1	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t2 unite:euro
+p024-t254	6	2	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:hors-t2 unite:euro
+p024-t254	6	3	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p024-t254	6	4	0		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:t2 unite:euro
+p024-t254	6	5	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 titre:hors-t2 unite:euro
+p024-t254	6	6	500000000		action:p200-11 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-11-06 unite:euro
+p024-t254	7	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	7	2	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	7	3	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	7	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	7	5	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	7	6	18821030379		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	8	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t2 unite:euro
+p024-t254	8	2	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:hors-t2 unite:euro
+p024-t254	8	3	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p024-t254	8	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:t2 unite:euro
+p024-t254	8	5	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 titre:hors-t2 unite:euro
+p024-t254	8	6	2252000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-02 unite:euro
+p024-t254	9	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t2 unite:euro
+p024-t254	9	2	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:hors-t2 unite:euro
+p024-t254	9	3	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p024-t254	9	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:t2 unite:euro
+p024-t254	9	5	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 titre:hors-t2 unite:euro
+p024-t254	9	6	6702448681		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-03 unite:euro
+p024-t254	10	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t2 unite:euro
+p024-t254	10	2	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:hors-t2 unite:euro
+p024-t254	10	3	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p024-t254	10	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:t2 unite:euro
+p024-t254	10	5	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 titre:hors-t2 unite:euro
+p024-t254	10	6	1562047118		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-04 unite:euro
+p024-t254	11	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t2 unite:euro
+p024-t254	11	2	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:hors-t2 unite:euro
+p024-t254	11	3	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p024-t254	11	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:t2 unite:euro
+p024-t254	11	5	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 titre:hors-t2 unite:euro
+p024-t254	11	6	35302015		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-05 unite:euro
+p024-t254	12	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 titre:t2 unite:euro
+p024-t254	12	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 titre:hors-t2 unite:euro
+p024-t254	12	3	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 unite:euro
+p024-t254	12	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 titre:t2 unite:euro
+p024-t254	12	5	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 titre:hors-t2 unite:euro
+p024-t254	12	6	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-06 unite:euro
+p024-t254	13	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-07 titre:t2 unite:euro
+p024-t254	13	2	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-07 titre:hors-t2 unite:euro
+p024-t254	13	3	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-07 unite:euro
+p024-t254	13	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-07 titre:t2 unite:euro
+p024-t254	13	5	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-07 titre:hors-t2 unite:euro
+p024-t254	13	6	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-07 unite:euro
+p024-t254	14	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t2 unite:euro
+p024-t254	14	2	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:hors-t2 unite:euro
+p024-t254	14	3	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p024-t254	14	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:t2 unite:euro
+p024-t254	14	5	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 titre:hors-t2 unite:euro
+p024-t254	14	6	5729000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-08 unite:euro
+p024-t254	15	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t2 unite:euro
+p024-t254	15	2	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:hors-t2 unite:euro
+p024-t254	15	3	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p024-t254	15	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:t2 unite:euro
+p024-t254	15	5	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 titre:hors-t2 unite:euro
+p024-t254	15	6	150000000		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-09 unite:euro
+p024-t254	16	1	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t2 unite:euro
+p024-t254	16	2	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:hors-t2 unite:euro
+p024-t254	16	3	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p024-t254	16	4	0		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:t2 unite:euro
+p024-t254	16	5	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 titre:hors-t2 unite:euro
+p024-t254	16	6	2390232565		action:p200-12 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-12-10 unite:euro
+p024-t254	17	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	17	2	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	17	3	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	17	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	17	5	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	17	6	13738513644		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	18	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t2 unite:euro
+p024-t254	18	2	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:hors-t2 unite:euro
+p024-t254	18	3	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p024-t254	18	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:t2 unite:euro
+p024-t254	18	5	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 titre:hors-t2 unite:euro
+p024-t254	18	6	2600000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-01 unite:euro
+p024-t254	19	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t2 unite:euro
+p024-t254	19	2	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:hors-t2 unite:euro
+p024-t254	19	3	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p024-t254	19	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:t2 unite:euro
+p024-t254	19	5	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 titre:hors-t2 unite:euro
+p024-t254	19	6	1300000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-02 unite:euro
+p024-t254	20	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t2 unite:euro
+p024-t254	20	2	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:hors-t2 unite:euro
+p024-t254	20	3	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p024-t254	20	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:t2 unite:euro
+p024-t254	20	5	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 titre:hors-t2 unite:euro
+p024-t254	20	6	2017600000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-03 unite:euro
+p024-t254	21	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t2 unite:euro
+p024-t254	21	2	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:hors-t2 unite:euro
+p024-t254	21	3	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p024-t254	21	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:t2 unite:euro
+p024-t254	21	5	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 titre:hors-t2 unite:euro
+p024-t254	21	6	3362913920		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-04 unite:euro
+p024-t254	22	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t2 unite:euro
+p024-t254	22	2	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:hors-t2 unite:euro
+p024-t254	22	3	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p024-t254	22	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:t2 unite:euro
+p024-t254	22	5	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 titre:hors-t2 unite:euro
+p024-t254	22	6	700000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-05 unite:euro
+p024-t254	23	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t2 unite:euro
+p024-t254	23	2	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:hors-t2 unite:euro
+p024-t254	23	3	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p024-t254	23	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:t2 unite:euro
+p024-t254	23	5	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 titre:hors-t2 unite:euro
+p024-t254	23	6	900000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-06 unite:euro
+p024-t254	24	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t2 unite:euro
+p024-t254	24	2	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:hors-t2 unite:euro
+p024-t254	24	3	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p024-t254	24	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:t2 unite:euro
+p024-t254	24	5	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 titre:hors-t2 unite:euro
+p024-t254	24	6	2270599724		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-07 unite:euro
+p024-t254	25	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t2 unite:euro
+p024-t254	25	2	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:hors-t2 unite:euro
+p024-t254	25	3	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p024-t254	25	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:t2 unite:euro
+p024-t254	25	5	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 titre:hors-t2 unite:euro
+p024-t254	25	6	487400000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-08 unite:euro
+p024-t254	26	1	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t2 unite:euro
+p024-t254	26	2	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:hors-t2 unite:euro
+p024-t254	26	3	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p024-t254	26	4	0		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:t2 unite:euro
+p024-t254	26	5	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 titre:hors-t2 unite:euro
+p024-t254	26	6	100000000		action:p200-13 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 sous-action:p200-13-09 unite:euro
+p024-t254	27	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	27	2	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	27	3	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	27	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:t2 unite:euro
+p024-t254	27	5	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 titre:hors-t2 unite:euro
+p024-t254	27	6	142741970844		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p041-t266	0	2	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	1	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	2	2	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:t6 unite:euro
+p041-t266	3	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:t6 unite:euro
+p041-t266	4	2	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	5	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	6	2	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:t6 unite:euro
+p041-t266	7	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:t6 unite:euro
+p041-t266	8	2	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	9	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	10	2	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:t6 unite:euro
+p041-t266	11	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:t6 unite:euro
+p041-t266	12	2	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	13	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	14	2	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:t6 unite:euro
+p041-t266	15	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:t6 unite:euro
+p041-t266	16	2	4291000000		budget:budget-general etape:lfi exercice:2024 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	17	2	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	0	2	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	1	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	2	2	1612000000		action:p201-01 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:t6 unite:euro
+p041-t550	3	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:t6 unite:euro
+p041-t550	4	2	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	5	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	6	2	1925000000		action:p201-02 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:t6 unite:euro
+p041-t550	7	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:t6 unite:euro
+p041-t550	8	2	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	9	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	10	2	311000000		action:p201-03 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:t6 unite:euro
+p041-t550	11	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:t6 unite:euro
+p041-t550	12	2	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	13	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	14	2	443000000		action:p201-04 budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:t6 unite:euro
+p041-t550	15	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:t6 unite:euro
+p041-t550	16	2	4291000000		budget:budget-general etape:lfi exercice:2024 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	17	2	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p043-t254	0	1	0		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	0	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	0	3	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	0	4	0		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	0	5	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	0	6	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	1	1	0		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:t2 unite:euro
+p043-t254	1	2	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:hors-t2 unite:euro
+p043-t254	1	3	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 unite:euro
+p043-t254	1	4	0		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:t2 unite:euro
+p043-t254	1	5	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 titre:hors-t2 unite:euro
+p043-t254	1	6	1421999991		action:p201-01 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-01-01 unite:euro
+p043-t254	2	1	0		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	2	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	2	3	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	2	4	0		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	2	5	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	2	6	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	3	1	0		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:t2 unite:euro
+p043-t254	3	2	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:hors-t2 unite:euro
+p043-t254	3	3	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 unite:euro
+p043-t254	3	4	0		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:t2 unite:euro
+p043-t254	3	5	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 titre:hors-t2 unite:euro
+p043-t254	3	6	2069000000		action:p201-02 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-02-01 unite:euro
+p043-t254	4	1	0		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	4	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	4	3	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	4	4	0		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	4	5	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	4	6	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	5	1	0		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:t2 unite:euro
+p043-t254	5	2	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:hors-t2 unite:euro
+p043-t254	5	3	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 unite:euro
+p043-t254	5	4	0		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:t2 unite:euro
+p043-t254	5	5	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 titre:hors-t2 unite:euro
+p043-t254	5	6	441000000		action:p201-03 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-03-01 unite:euro
+p043-t254	6	1	0		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	6	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	6	3	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	6	4	0		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	6	5	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	6	6	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	7	1	0		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:t2 unite:euro
+p043-t254	7	2	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:hors-t2 unite:euro
+p043-t254	7	3	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 unite:euro
+p043-t254	7	4	0		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:t2 unite:euro
+p043-t254	7	5	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 titre:hors-t2 unite:euro
+p043-t254	7	6	466825000		action:p201-04 budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 sous-action:p201-04-01 unite:euro
+p043-t254	8	1	0		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	8	2	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	8	3	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:ae mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	8	4	0		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t2 unite:euro
+p043-t254	8	5	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:hors-t2 unite:euro
+p043-t254	8	6	4398824991		budget:budget-general etape:plf exercice:2025 grandeur:cp mission:remboursements-et-degrevements programme:p201 unite:euro
