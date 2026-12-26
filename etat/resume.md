@@ -4,14 +4,8 @@
 
 ## Points
 
-| Famille | Documents | Points |
-| --- | --- | --- |
-| credits | 984 | 497995 |
-| recettes | 27 | 11410 |
-| aucune famille taggée | 35 | 0 |
-
-- 509405 points, 372731 valeurs distinctes ; 95307 valeurs imprimées plus d'une fois.
-- Documents en échec : 0.
+- 509405 points dans 1011 documents ; 372731 valeurs distinctes, dont 95307 imprimées plus d'une fois.
+- Documents lus sans aucun point : 35 ; en échec : 0.
 
 ## Anomalies
 
